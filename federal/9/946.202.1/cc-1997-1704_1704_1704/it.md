@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20000101-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° febbraio 2000)
+del 25 giugno 1997 (Stato 13 febbraio 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge
-del 13 dicembre 1996 1 sul controllo dei beni a duplice impiego,
+del 13 dicembre 19961 sul controllo dei beni a duplice impiego,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -105,12 +105,11 @@ Obbligo del permesso
 
 destinazione, di un permesso d’esportazione del Segretariato di Stato dell’economia
 (Seco)3.
-2 Un permesso d’esportazione è parimenti necessario per un bene che non è menzio-
-
-nato negli allegati 2 e 3, ma che contiene componenti ivi menzionati che fanno parte
+2 Un permesso d’esportazione è parimenti necessario per un bene che non è menzionato negli allegati 2 e 3, ma che contiene componenti ivi menzionati che fanno parte
 degli elementi principali del bene o che costituiscono complessivamente oltre il 25
 per cento del valore del bene. Gli impianti non sono considerati come beni ai sensi
 della presente disposizione.
+
 Art. 4
 
 Obbligo di notifica
@@ -127,7 +126,7 @@ a.
 
 l’esportatore sa che tali beni sono destinati o potrebbero essere destinati, totalmente o parzialmente, allo sviluppo, alla produzione o all’utilizzazione di
 armi nucleari, biologiche o chimiche (armi ABC) o di sistemi vettori destiRS 632.14
-Nuova denominazione giusta l'art. 21 n. 11 dell'O del 17 nov. 1999, in vigore dal 1° lug.
+Nuova denominazione giusta l’art. 21 n. 11 dell’O del 17 nov. 1999, in vigore dal 1° lug.
 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente
 testo.
 
@@ -142,7 +141,6 @@ b.
 l’esportatore è stato informato dal Seco che i beni potrebbero essere destinati, totalmente o parzialmente, a uno degli scopi menzionati nella lettera a.
 
 2 L’obbligo di notifica di cui al capoverso 1 si applica pure ai beni degli allegati 2 e
-
 3 per i quali è già stato rilasciato un permesso d’esportazione o per i quali sono previste agevolazioni o deroghe all’obbligo del permesso.
 3 Nei 14 giorni che seguono la notifica, i beni possono essere esportati solo con l’ap-
 
@@ -202,7 +200,6 @@ c.
 contribuiscono all’armamento convenzionale di uno Stato il cui comportamento minaccia la sicurezza regionale o globale.
 
 2 Il permesso individuale per beni militari speciali è inoltre rifiutato se le Nazioni
-
 Unite o Stati che, con la Svizzera, partecipano a misure internazionali di controllo
 delle esportazioni vietano l’esportazione di tali beni e i principali partner commerciali della Svizzera partecipano a tali misure.
 
@@ -216,10 +213,9 @@ RS 514.51; FF 1996 V 850
 
 Commercio
 
-3 La riesportazione di un bene importato può pure essere rifiutata se lo Stato d’ori-
-
-gine informa il Seco che, per la riesportazione, esige il suo consenso e questo
+3 La riesportazione di un bene importato può pure essere rifiutata se lo Stato d’origine informa il Seco che, per la riesportazione, esige il suo consenso e questo
 manca.
+
 Art. 7
 
 Trasferibilità e validità
@@ -320,7 +316,7 @@ esportazioni al fine di eludere l’obbligo del permesso;
 b.
 
 le persone che hanno bisogno delle loro armi o munizioni per la caccia o il
-tiro sportivi all’estero e che le reimportano. 11
+tiro sportivi all’estero e che le reimportano.11
 
 Art. 1412
 
@@ -381,7 +377,7 @@ Consulenza tecnica di periti
 1 Per la consulenza tecnica il Seco può fare appello ad altre autorità federali, alla So-
 
 cietà svizzera dei costruttori di macchine (VSM), alla Società svizzera delle industrie chimiche (SSIC) o ad altre organizzazioni competenti nonché a periti.
-2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’ufficio in virtù dell’articolo 320 del Codice penale 16.
+2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’ufficio in virtù dell’articolo 320 del Codice penale16.
 
 Sezione 5: Obblighi dell’esportatore
 Art. 18
@@ -454,12 +450,9 @@ il richiedente è domiciliato nel territorio doganale svizzero ed è iscritto in
 registro di commercio in Svizzera o nel Liechtenstein.
 
 2 Esso può subordinare il rilascio dei certificati di importazione all’esibizione di
-
 prove relative all’importazione considerata (copie di ordini ecc.) e all’impiego finale
 dei beni.
-3 Esso controlla l’importazione dei beni per i quali ha rilasciato un certificato di im-
-
-portazione.
+3 Esso controlla l’importazione dei beni per i quali ha rilasciato un certificato di importazione.
 
 17
 18
@@ -482,9 +475,9 @@ Oneri
 
 importazione entro sei mesi dal rilascio del certificato. Tale termine può essere prorogato su richiesta scritta fondata.
 2 Egli deve provare al Seco l’avvenuta importazione mediante le ricevute doganali
-
 originali e le relative fatture del fornitore. La prova deve essere esibita immediatamente dopo aver ottenuto le ricevute doganali originali. Le importazioni temporanee
 con carnet ATA o con carta di passo non costituiscono uno sdoganamento dell’importazione.
+
 Art. 24
 
 Certificati di importazione non reclamati o
@@ -516,7 +509,6 @@ provare che la fornitura di beni verso il nuovo Paese destinatario avviene confo
 deve essere addotta al momento dell’entrata dei beni nel territorio doganale svizzero.
 In casi fondati, può essere concessa una proroga del termine.
 4 Il Seco vieta il transito se vi è motivo di supporre che esso contravviene alle misure
-
 di controllo internazionali sostenute dalla Svizzera.
 5 L’uscita da un deposito doganale è parificata al transito.
 
@@ -560,7 +552,7 @@ tecnologie concernenti le armi ABC e i missili;
 
 b.
 
-l’ordinanza del 7 marzo 1983 21 sul traffico delle merci con l’estero;
+l’ordinanza del 7 marzo 198321 sul traffico delle merci con l’estero;
 
 c.
 
@@ -623,7 +615,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1997.
 
 O sul controllo dei beni a duplice impiego
 
-Allegato 1 27
+Allegato 127
 
 Definizioni dei termini
 I riferimenti alla(alle) categoria(e) sono indicati a sinistra delle definizioni.
@@ -650,23 +642,27 @@ Sostanze impiegate nella preparazione di esplosivi per migliorarne le proprietà
 MB 8,
 MB 9,
 MB 10
-1, 7, 9
-MB 10
-
-MB 7
 
 Aeromobile (aircraft):
 Veicolo aereo ad ala fissa, ala a geometria variabile, ala rotante (elicottero), rotore basculante o ala basculante (cfr. anche aeromobile civile).
+
+1, 7, 9
+MB 10
+
 Aeromobile civile (civil aircraft):
-Il termine aeromobile civile comprende solo quei tipi di aeromobili elencati sotto precisa denominazione nelle liste pubbliche di certificazione di
-navigabilità aerea emesse dai servizi dell’aviazione civile per linee commerciali civili nazionali ed internazionali o per uso dichiaratamente civile,
-privato o di affari (cfr. anche aeromobile).
+
+MB 7
+
 Agenti anti-sommossa (riot control agents):
+
+Il termine aeromobile civile comprende solo quei tipi di aeromobili elencati sotto precisa denominazione nelle liste pubbliche di certificazione di
+navigabilità aerea emesse dai servizi dell’aviazione civile per linee commerciali civili nazionali ed internazionali o per uso dichiaratamente
+civile, privato o di affari (cfr. anche aeromobile).
+
 Sostanze che provocano irritazioni all’organismo umano o un’incapacità
 fisica temporanea e che scompaiono nel giro di pochi minuti non appena
 l’esposizione è terminata. Non esistono rischi importanti di lesioni
 permanenti e un trattamento medico è raramente necessario.
-
 5
 
 Agilità di frequenza (salti di frequenza) (frequency agility or frequency
@@ -718,7 +714,7 @@ Analizzatori di segnali (signal analyser):
 Strumento in grado di misurare e visualizzare le proprietà fondamentali
 delle singole componenti di frequenza di segnali multifrequenza.
 Nota:
-Cfr. anche analizzatori dinamici di segnali .
+Cfr. anche analizzatori dinamici di segnali.
 
 3
 
@@ -732,11 +728,11 @@ Cfr. anche analizzatori di segnali.
 
 Antenna ad allineamento di fase a fascio orientabile elettronicamente
 (electronically steerable phased array antenna):
-Antenna che forma un fascio a mezzo di un accoppiamento di fase, cioè la
-direzione del fascio è controllata dai coefficienti complessi di eccitazione
-degli elementi radianti e la direzione del fascio può essere modificata in
-azimut o in elevazione, o in entrambi, mediante l’applicazione di un
-segnale elettrico sia in trasmissione che in ricezione.
+Antenna che forma un fascio a mezzo di un accoppiamento di fase, cioè
+la direzione del fascio è controllata dai coefficienti complessi di
+eccitazione degli elementi radianti e la direzione del fascio può essere
+modificata in azimut o in elevazione, o in entrambi, mediante
+l’applicazione di un segnale elettrico sia in trasmissione che in ricezione.
 
 9
 12
@@ -792,8 +788,7 @@ di un gas disciolto in condizioni di esposizione al vuoto.
 3
 
 Banda passante in tempo reale (real-time bandwidth):
-Per gli analizzatori dinamici di segnale è la più ampia gamma di
-frequenza che l’analizzatore può fornire all’indicatore o alla memoria di
+Per gli analizzatori dinamici di segnale è la più ampia gamma di frequenza che l’analizzatore può fornire all’indicatore o alla memoria di
 massa senza causare discontinuità nell’analisi dei dati di ingresso. Per gli
 analizzatori con più di un canale, si utilizzerà, per effettuare il calcolo, la
 configurazione dei canali che danno la più larga banda passante in tempo
@@ -802,18 +797,18 @@ reale.
 3, 5
 
 Banda passante istantanea (instantaneous bandwidth):
-
-MB 7
-
 Larghezza di banda sulla quale la potenza di uscita rimane costante entro
 3 dB senza variazione degli altri parametri di funzionamento.
-Biocatalizzatori (biocatalysts):
+
 13
 
 946.202.1
 
+MB 7
+
 Commercio
 
+Biocatalizzatori (biocatalysts):
 Enizimi o altri composti biologici che si legano agli agenti C e ne
 accelerano il degrado.
 Nota:
@@ -856,8 +851,8 @@ c. fornire l’uscita di dati.
 Calcolatore neurale (neural computer):
 Dispositivo di calcolo progettato o modificato per imitare il comportamento di un neurone o di una collezione di neuroni (cioè un dispositivo
 di calcolo che si distingue per la sua capacità fisica di modulare i pesi e i
-numeri delle interconnessioni di un gran numero di componenti di calcolo
-basato su dati precedenti).
+numeri delle interconnessioni di un gran numero di componenti di
+calcolo basato su dati precedenti).
 
 4, 5
 
@@ -895,7 +890,7 @@ dinamicamente dall’operatore a livello di porta logica.
 1
 
 Carico di rottura specifico (specific tensile strength):
-Carico di rottura in Pascal, equivalente a N/m 2 diviso per il peso
+Carico di rottura in Pascal, equivalente a N/m2 diviso per il peso
 specifico, espresso in N/m3, misurato alla temperatura di (296 ± 2) K
 [(23 ± 2)° C] e umidità relativa del (50 ± 5) per cento.
 
@@ -903,8 +898,8 @@ specifico, espresso in N/m3, misurato alla temperatura di (296 ± 2) K
 
 Carta personalizzata a microcircuito (personalized smart card):
 Carta a microcircuito, in conformità alle norme ISO/CEI 7816, il cui
-microcircuito è stato programmato all’origine e non può essere modificato
-dall’utilizzatore.
+microcircuito è stato programmato all’origine e non può essere
+modificato dall’utilizzatore.
 
 1
 
@@ -969,8 +964,8 @@ micropiastrina;
 b. considerati come associati in maniera inscindibile; e
 c. in grado di eseguire le funzioni di un circuito.
 Nota:
-Elemento di circuito (circuit element): unità funzionante singola attiva o passiva di
-un circuito elettronico, quale un diodo, un transistor, un resistore, una capacità
+Elemento di circuito (circuit element): unità funzionante singola attiva o passiva
+di un circuito elettronico, quale un diodo, un transistor, un resistore, una capacità
 ecc.
 
 3
@@ -1023,15 +1018,12 @@ la traiettoria.
 
 1, 2, 6,
 8, 9
-
-Composito (composite):
-
 6
 
-Compressione dell’impulso (pulse compression):
-
+Composito (composite):
 Matrice e una o più fasi aggiuntive di particelle, materiali filiformi, fibre
 o loro combinazioni presenti per scopi specifici.
+Compressione dell’impulso (pulse compression):
 Codifica e trattamento di un impulso di un segnale radar di lunga durata
 in un impulso di breve durata, pur conservando i vantaggi di una elevata
 energia impulsiva.
@@ -1070,9 +1062,9 @@ desiderato (Rif. ISO/DIS 2806-1980).
 7
 
 Controllo di volo primario (primary flight control):
-Controllo della stabilità o della manovra di un aeromobile che si avvale di
-generatori di forza/momento, cioè superfici di governo aerodinamiche o
-guida della spinta propulsiva.
+Controllo della stabilità o della manovra di un aeromobile che si avvale
+di generatori di forza/momento, cioè superfici di governo aerodinamiche
+o guida della spinta propulsiva.
 17
 
 946.202.1
@@ -1084,8 +1076,8 @@ Commercio
 Controllo globale del volo (total control of flight):
 Controllo automatizzato dei parametri o della traiettoria di volo di
 aeromobili per conseguire gli obiettivi della missione che risponde alle
-modifiche in tempo reale dei dati relativi agli obiettivi, ai rischi o agli altri
-aeromobili.
+modifiche in tempo reale dei dati relativi agli obiettivi, ai rischi o agli
+altri aeromobili.
 
 2
 
@@ -1147,25 +1139,22 @@ Deviazione di posizione angolare (angular position deviation):
 Differenza massima tra la posizione angolare e la posizione angolare
 reale, misurata con molta precisione, successivamente alla rotazione del
 portapezzo della tavola dalla sua posizione iniziale (Rif. VDI/VDE 2617,
-Foglio 4/Parte 4: ‘Tavole rotanti sulle macchine di misura a coordinate’).
+Foglio 4/Parte 4: ’Tavole rotanti sulle macchine di misura a coordinate’).
 
 NGT
 NTN
 NGS
 1-9
 
-Di pubblico dominio (in the public domain):
-
 2
 MB 17
 
-Dispositivi di estremità (end-effectors):
-
+Di pubblico dominio (in the public domain):
 Si applica al presente elenco e qualifica la tecnologia o il software
 disponibile senza restrizioni per un’ulteriore diffusione (le restrizioni
 conseguenti ai diritti d’autore ) non impediscono a una tecnologia o
 software di essere considerati di pubblico dominio).
-
+Dispositivi di estremità (end-effectors):
 Questi dispositivi comprendono le pinze, le unità attive di lavorazione e
 ogni altro attrezzo collegato alla piastra terminale del braccio di
 manipolazione del robot.
@@ -1187,7 +1176,7 @@ Cfr. Elemento di calcolo.
 4
 
 Elemento di calcolo (computing element, CE):
-La più piccola unità di calcolo che produce un risultato aritmetico o lo gico.
+La più piccola unità di calcolo che produce un risultato aritmetico o logico.
 
 4
 
@@ -1369,8 +1358,7 @@ contenimento, che può essere costituito da fogli di mescola di gomma
 composta, vulcanizzata o semivulcanizzata, contenente materiale isolante
 o refrattario. Può essere anche incorporato come riduttore di sforzo.
 
-2, 3, 5,
-Laser (laser):
+2, 3, 5, Laser (laser):
 6, 7, 8
 Insieme di componenti in grado di produrre nel tempo e nello spazio luce
 9, MB 5 coerente amplificata per emissione stimolata di radiazione.
@@ -1434,8 +1422,8 @@ deviazioni massime.
 Livello di rumore (noise level):
 Segnale elettrico dato in termini di densità spettrale di potenza. La relazione del livello di rumore espresso in picco-picco è data come segue:
 S2pp= 8N0 (f2-f1) dove Spp è il valore picco-picco del segnale (ad esempio
-nanotesla), N0 è la densità spettrale di potenza (ad esempio nanotesla 2/Hz)
-e (f2-f1) definisce la banda passante di interesse.
+nanotesla), N0 è la densità spettrale di potenza (ad esempio
+nanotesla2/Hz) e (f2-f1) definisce la banda passante di interesse.
 
 6
 
@@ -1481,8 +1469,8 @@ Commercio
 
 Matrice sul piano focale (focal plane array):
 Strato piano lineare o a mosaico, o combinazione di strati piani, di
-elementi rivelatori individuali con o senza dispositivi elettronici di lettura,
-che funziona sul piano focale.
+elementi rivelatori individuali con o senza dispositivi elettronici di
+lettura, che funziona sul piano focale.
 Nota:
 La presente definizione non include una pila di elementi rivelatori singoli né di
 rivelatori a due, tre o quattro elementi, a condizione che l’integrazione dei segnali
@@ -1579,17 +1567,17 @@ Modificato per uso bellico (adapted for use in war):
 Qualsiasi modifica o selezione (tale da alterare la purezza, la durata di
 inutilizzo, la virulenza, le caratteristiche di disseminazione o la resistenza
 ai raggi UV) volta ad accrescere l’efficacia nel produrre il numero di
-vittime umane o animali, degradare le attrezzature o danneggiare i raccolti
-o l’ambiente.
+vittime umane o animali, degradare le attrezzature o danneggiare i
+raccolti o l’ambiente.
 Modo di trasferimento asincrono (MTA) (asynchronous transfer mode
 ATM):
-Modo di trasferimento nel quale le informazioni sono organizzate in cellule; è asincrono nel senso che la sequenza periodica delle cellule dipende
-dalla velocità binaria richiesta o istantanea (CCITT Rac. L.113).
+Modo di trasferimento nel quale le informazioni sono organizzate in cellule; è asincrono nel senso che la sequenza periodica delle cellule
+dipende dalla velocità binaria richiesta o istantanea (CCITT Rac. L.113).
 
 1
 
 Modulo specifico (specific modulus):
-Modulo di Young in pascal, equivalente a N/m 2 diviso per il peso
+Modulo di Young in pascal, equivalente a N/m2 diviso per il peso
 specifico espresso in N/m3, misurato alla temperatura di (296 ± 2) K
 [(23 ± 2)° C] e umidità relativa del (50 ± 5) per cento.
 
@@ -1686,8 +1674,8 @@ O sul controllo dei beni a duplice impiego
 
 Precisione (accuracy):
 È definita come la massima deviazione, positiva o negativa, di un valore
-indicato rispetto a una norma accettata o a un valore reale. È normalmente
-misurata in termini di imprecisione.
+indicato rispetto a una norma accettata o a un valore reale. È
+normalmente misurata in termini di imprecisione.
 
 MB 8
 
@@ -1813,8 +1801,8 @@ O sul controllo dei beni a duplice impiego
 
 946.202.1
 
-Ritardo di propagazione della porta di base (basic gate propagation delay
-time):
+Ritardo di propagazione della porta di base (basic gate propagation
+delay time):
 Valore corrispondente alla porta di base utilizzata da una famiglia di
 circuiti integrati monolitici. Questo valore può essere specificato, per una
 data famiglia, sia come ritardo di propagazione per porta tipica sia come
@@ -1895,10 +1883,10 @@ uguale a quella del materiale meno resistente.
 5
 
 Segnalazione su canale comune (common channel signalling):
-Metodo di segnalazione tra centrali nelle quali un canale trasporta, tramite
-messaggi muniti di etichetta, le informazioni di segnalazione relative a
-una pluralità di circuiti o di chiamate e altre informazioni quali quelle
-utilizzate per la gestione della rete.
+Metodo di segnalazione tra centrali nelle quali un canale trasporta,
+tramite messaggi muniti di etichetta, le informazioni di segnalazione
+relative a una pluralità di circuiti o di chiamate e altre informazioni quali
+quelle utilizzate per la gestione della rete.
 
 6
 
@@ -2014,8 +2002,8 @@ Raccolta di uno o più programmi o microprogrammi fissata su qualsiasi
 supporto tangibile di espressione.
 Nota:
 Microprogramma (microprogramme): sequenza di istruzioni elementari, contenuta
-in una memoria speciale, la cui esecuzione è comandata dall’introduzione della sua
-istruzione di riferimento in un registro di istruzioni.
+in una memoria speciale, la cui esecuzione è comandata dall’introduzione della
+sua istruzione di riferimento in un registro di istruzioni.
 
 1
 
@@ -2032,8 +2020,8 @@ in modo dinamico con l’applicazione di coppie o di forze individuali al
 fine di compensare le distorsioni presenti nella forma d’onda ottica
 incidente sullo specchio; o
 b. aventi elementi ottici multipli di riflessione che possono essere riposizionati in modo individuale e dinamico con l’applicazione di coppie o
-di forze al fine di compensare le distorsioni presenti nella forma d’onda
-ottica incidente sullo specchio.
+di forze al fine di compensare le distorsioni presenti nella forma
+d’onda ottica incidente sullo specchio.
 Gli specchi deformabili sono anche conosciuti come specchi ottici
 adattivi.
 
@@ -2261,8 +2249,8 @@ Commercio
 
 Nota:
 Microprogramma (microprogramme): sequenza di istruzioni elementari, contenuta
-in una memoria speciale, la cui esecuzione è comandata dall’introduzione della sua
-istruzione di riferimento in un registro di istruzioni.
+in una memoria speciale, la cui esecuzione è comandata dall’introduzione della
+sua istruzione di riferimento in un registro di istruzioni.
 
 2, 4,
 6, 7
@@ -2305,7 +2293,7 @@ Satelliti attivi e passivi e sonde spaziali.
 7
 
 Velocità di precessione (giroscopi) (drift rate-gyro):
-Velocità della deriva all’uscita di un giroscopio rispetto all’uscita desid erata. Consiste di componenti aleatorie e sistematiche ed è espressa come
+Velocità della deriva all’uscita di un giroscopio rispetto all’uscita desiderata. Consiste di componenti aleatorie e sistematiche ed è espressa come
 un equivalente dello spostamento angolare all’ingresso per unità di tempo
 rispetto allo spazio inerziale.
 
@@ -2334,9 +2322,9 @@ numerica totale).
 
 Velocità di trasferimento numerica totale (total digital transfer rate):
 Numero di bit, compresi i bit di codifica in linea e i bit supplementari
-ecc., per unità di tempo, che passano tra apparecchiature corrispondenti in
-un sistema di trasmissione numerico (cfr. anche velocità di trasferimento
-numerica).
+ecc., per unità di tempo, che passano tra apparecchiature corrispondenti
+in un sistema di trasmissione numerico (cfr. anche velocità di
+trasferimento numerica).
 
 5
 
@@ -2346,7 +2334,7 @@ del fatto che per la modulazione non binaria i baud e i bit al secondo non
 sono equivalenti. Le cifre binarie per le funzioni di codifica, di verifica e
 di sincronizzazione sono incluse.
 Nota:
-1. Nel determinare la velocità di trasmissione dati , devono essere esclusi i canali
+1. Nel determinare la velocità di trasmissione dati, devono essere esclusi i canali
 di servizio e i canali amministrativi.
 2. È la velocità massima in un senso, cioè la velocità massima in trasmissione o in
 ricezione.
@@ -2363,7 +2351,7 @@ genetico in cellule ospitanti.
 
 Commercio
 
-Allegato 2 28
+Allegato 228
 
 Elenco dei beni utilizzabili a fini civili e militari
 Indice
@@ -2418,10 +2406,10 @@ deposizione, ecc.
 
 28
 
-38
+Nuovo testo giusta il n. I dell’O del DFE del 31 ago. 1999 (RU 1999 3148). Aggiornato
+giusta il n. II dell’O del 20 dic. 2000, in vigore dal 1° feb. 2001 (RU 2001 316).
 
-Nuovo testo giusta il n. I dell'O del DFE del 31 ago. 1999, in vigore dal 1° gen. 2000
-(RU 1999 3148).
+38
 
 O sul controllo dei beni a duplice impiego
 
@@ -2532,7 +2520,9 @@ Sistemi, apparecchiature e componenti
 (W)
 
 Componenti costituiti di composti fluorurati, come
+A.4 esente
 segue:
+T:5000
 a) dispositivi di tenuta, guarnizioni, sigillanti o serbatoi
 elastici per carburante appositamente progettati per
 applicazioni spaziali o aeronautiche, costituiti da più
@@ -2546,9 +2536,6 @@ fluoruro di vinilidene specificati in 1C009a:
 40
 
 Agevolazioni
-
-A.4 esente
-T:5000
 
 O sul controllo dei beni a duplice impiego
 
@@ -2584,14 +2571,15 @@ specificati in 1C010c, 1C010d o 1C010e o
 b) aventi una matrice metallica o di carbonio e fabbricati con:
 1. materiali fibrosi o filamentosi al carbonio con:
 a) modulo specifico superiore a
-10,15×10 6 m e
+10,15×106 m e
 b) carico di rottura specifico superiore
-a 17,7×10 4 m o
+a 17,7×104 m o
 2. materiali specificati in 1C010c.
 Note:
 1. L’1A002 non sottopone ad autorizzazione strutture o prodotti laminati compositi costruiti con materiali fibrosi o filamentosi al carbonio impregnati con resine epossidiche
-utilizzati per la riparazione di prodotti laminati o di strutture
-di aerei, a condizione che la dimensione non superi 1 m2.
+utilizzati per la riparazione di prodotti laminati o di
+strutture di aerei, a condizione che la dimensione non superi
+1 m2.
 2. L’1A002 non sottopone ad autorizzazione prodotti lavorati
 o semilavorati appositamente progettati per solo uso civile,
 quali:
@@ -2614,30 +2602,34 @@ a) aventi uno spessore superiore a 0,254 mm, o
 b) rivestiti o laminati con carbonio, grafite, metalli o
 sostanze magnetiche.
 Nota:
-L’1A003 non sottopone ad autorizzazione i manufatti rivestiti
-o laminati con rame e progettati per circuiti elettronici
-stampati.
 
 41
 
 946.202.1
 
-Commercio
-
 N. Elenco
 (Regime)
+
+Commercio
 
 Designazione dei beni
 
 Agevolazioni
 
+L’1A003 non sottopone ad autorizzazione i manufatti rivestiti
+o laminati con rame e progettati per circuiti elettronici
+stampati.
+
 1A004
 (W)
 
 Apparecchiature e componenti di protezione e
+rivelazione diversi da quelli specificati nell’allegato
+3, come segue:
+
 A.4 esente
-rivelazione diversi da quelli specificati nell’allegato 3, T:5000
-come segue:
+T:5000
+
 Nota:
 Confronta anche 2B351 E 2B352.
 
@@ -2700,7 +2692,7 @@ Agevolazioni
 
 Materiali risaturati pirolizzati carbonio-carbonio
 A.4 PGO
-progettati per i veicoli di lancio nello spazio specifi- T:1000
+progettati per i veicoli di lancio nello spazio specifiT:1000
 cati in 9A004 o per i razzi sonda specificati in 9A104.
 
 1A202
@@ -2755,7 +2747,7 @@ progettate:
 A.4 PGO
 T:1000
 
-a) una zona fredda di dimensioni superiori a 0,09 m 2;
+a) una zona fredda di dimensioni superiori a 0,09 m2;
 b) una densità superiore a 3 g/cm3 e
 c) uno spessore uguale o superiore a 100 mm e loro cornici appositamente progettate.
 Nota tecnica:
@@ -2927,9 +2919,9 @@ Designazione dei beni
 
 Agevolazioni
 
-secondo tre o più assi, progettate per fabbricare strutture composite o prodotti laminati utilizzando materiali
-fibrosi o filamentosi, e controlli di coordinazione e di
-programmazione;
+secondo tre o più assi, progettate per fabbricare strutture composite o prodotti laminati utilizzando
+materiali fibrosi o filamentosi, e controlli di
+coordinazione e di programmazione;
 (M)
 
 b) macchine per la messa in opera di nastri i cui movimenti di posizionamento e di messa in opera del
@@ -2975,7 +2967,7 @@ Note:
 1. L’1B115 sottopone ad autorizzazione solo i miscelatori seguenti in grado di mescolare sotto vuoto nella gamma di
 pressioni da 0 a 13,326 kPa e con capacità di controllo della
 temperatura della camera di miscelazione:
-a. miscelatori a colata discontinua aventi una capacità v olumetrica totale uguale o superiore a 110 litri ed almeno
+a. miscelatori a colata discontinua aventi una capacità volumetrica totale uguale o superiore a 110 litri ed almeno
 un albero per miscelare/impastare montato fuori centro;
 b. miscelatori a colata continua aventi due o più alberi per
 miscelare/impastare e la possibilità di aprire la camera di
@@ -3017,10 +3009,13 @@ che si decompongono nella gamma di temperatura da
 1B201
 (N)
 
-Macchine per l’avvolgimento di filamenti, diverse da A.4 PGO
+Macchine per l’avvolgimento di filamenti, diverse da
 quelle specificate in 1B001 o 1B101, e attrezzature
-T:1000
 connesse, come segue:
+
+A.4 PGO
+T:1000
+
 a) macchine per l’avvolgimento di filamenti aventi tutte
 le caratteristiche seguenti:
 1. movimenti di posizionamento, avvolgimento e
@@ -3037,7 +3032,6 @@ le macchine per l’avvoglimento di filamenti
 specificate in 1B201a;
 c) mandrini di precisione per le macchine per
 l’avvolgimento di filamenti specificate in 1B201a.
-
 1B225
 (N)
 
@@ -3059,8 +3053,8 @@ A.4 PGO
 T:1000
 
 Note:
-1. Nell’1B226 sono compresi i separatori in grado di arricchire
-gli isotopi stabili.
+1. Nell’1B226 sono compresi i separatori in grado di
+arricchire gli isotopi stabili.
 2. Nell’1B226 sono compresi i separatori aventi le sorgenti ioniche ed i collettori immersi entrambi nel campo magnetico
 e le configurazioni nelle quali entrambi risultino esterni al
 campo.
@@ -3081,12 +3075,14 @@ Agevolazioni
 1B227
 (N)
 
-Convertitori di sintesi di ammoniaca o unità di sintesi A.4 PGO
-di ammoniaca nei quali il gas di sintesi (azoto ed
-T:1000
-idrogeno) è estratto da una colonna di scambio ad
+Convertitori di sintesi di ammoniaca o unità di
+sintesi di ammoniaca nei quali il gas di sintesi (azoto
+ed idrogeno) è estratto da una colonna di scambio ad
 alta pressione ammoniaca/idrogeno e l’ammoniaca
 sintetizzata è riportata nella suddetta colonna.
+
+A.4 PGO
+T:1000
 
 1B228
 (N)
@@ -3104,8 +3100,8 @@ MPa a 5 MPa,
 c) costruite con:
 1. «acciai inossidabili a grana fine» appartenenti alla
 serie 300 con basso tenore di zolfo o con indice di
-dimensioni della grana austenitica ASTM (o norma
-equivalente) n. 5 o superiore o
+dimensioni della grana austenitica ASTM (o
+norma equivalente) n. 5 o superiore o
 2. materiali equivalenti che sono insieme criogenici e
 compatibili con H2 e
 d) aventi un diametro interno uguale o superiore ad 1 m
@@ -3127,8 +3123,6 @@ b) «contattori interni» delle colonne a piatti per lo
 scambio acqua-idrogeno solforato specificate in
 1B229a.
 
-Nota tecnica:
-
 48
 
 A.4 PGO
@@ -3145,6 +3139,7 @@ Designazione dei beni
 
 Agevolazioni
 
+Nota tecnica:
 1. I contattori interni delle colonne sono piatti segmentati con
 diametro effettivo di assemblaggio uguale o superiore a 1,8
 m, sono progettati per facilitare il contatto controcorrente e
@@ -3161,14 +3156,14 @@ T:1000
 ammoniaca liquida (KNH2/NH3), aventi tutte le
 caratteristiche seguenti:
 a) a tenuta di aria (cioè sigillate ermeticamente);
-b) portata superiore a 8,5 m 3/h e
+b) portata superiore a 8,5 m3/h e
 c) una delle caratteristiche seguenti:
 1. per le soluzioni di ammide di potassio concentrate
 (1% o superiore), pressione di funzionamento
 compresa tra 1,5 e 60 Mpa
 2. per soluzioni di ammide di potassio diluite (inferiori
-all’1%), pressione di funzionamento compresa tra 20
-e 60 Mpa.
+all’1%), pressione di funzionamento compresa tra
+20 e 60 Mpa.
 
 1B231
 (N)
@@ -3193,35 +3188,35 @@ purificazione.
 (N)
 
 Turbine di espansione o gruppi turbina di
+espansione-compressore aventi tutte le
+caratteristiche seguenti:
+
 A.4 PGO
-espansione-compressore aventi tutte le caratteristiche T: 1000
-seguenti:
+T: 1000
+
 a) progettati per funzionare a una temperatura all’uscita
 uguale o inferiore a 35 K (–238°C) e
-b) progettati con un flusso di idrogeno-gas uguale o
-superiore a 1000 Kg/h.
+
 49
 
 946.202.1
 
-Commercio
-
 N. Elenco
 (Regime)
+
+Commercio
 
 Designazione dei beni
 
 Agevolazioni
 
+b) progettati con un flusso di idrogeno-gas uguale o
+superiore a 1000 Kg/h.
 1B233
 (N)
 
 Attrezzature o impianti e relative apparecchiature
 per la separazione degli isotopi del litio, come segue:
-
-A.4 PGO
-T:1000
-
 a) attrezzature o impianti per la separazione degli
 isotopi del litio;
 b) apparecchiature per la separazione degli isotopi del
@@ -3263,6 +3258,9 @@ finiti ma consistenti in realtà in forme grezze o semilavorate.
 
 50
 
+A.4 PGO
+T:1000
+
 O sul controllo dei beni a duplice impiego
 
 946.202.1
@@ -3299,13 +3297,17 @@ prismi e superfici spiraliformi;
 c) materiali assorbenti di tipo planare, aventi tutte le caratteristiche seguenti:
 1. costituiti da almeno uno dei seguenti materiali:
 a) materiali in schiuma plastica (flessibili o non flessibili) a carica di carbonio, o materiali organici,
-compresi i leganti, in grado di produrre una eco che
-superi il 5% del valore dell’eco del metallo su larghezza di banda superiore al ± 15% della frequenza
-centrale dell’energia incidente, e non in grado di
-resistere a temperature superiori a 450 K (177°C) o
+compresi i leganti, in grado di produrre una eco
+che superi il 5% del valore dell’eco del metallo su
+larghezza di banda superiore al ± 15% della
+frequenza centrale dell’energia incidente, e non in
+grado di resistere a temperature superiori a 450 K
+(177°C) o
 b) materiali ceramici in grado di produrre una eco che
-superi il 20% del valore dell’eco del metallo su larghezza di banda superiore al ± 15% della frequenza
-centrale dell’energia incidente e non in grado di resistere a temperature superiori a 800 K (527°C);
+superi il 20% del valore dell’eco del metallo su larghezza di banda superiore al ± 15% della
+frequenza centrale dell’energia incidente e non in
+grado di resistere a temperature superiori a 800 K
+(527°C);
 Nota tecnica:
 I campioni per le prove di assorbimento in 1C001a nota 1c1
 dovranno essere di forma quadrata con un lato di almeno 5
@@ -3324,8 +3326,7 @@ vernici, restano sottoposti ad autorizzazione secondo
 1C001a.
 
 b) materiali per l’assorbimento di frequenze superiori a
-1,5×1014 Hz e inferiori a 3,7×10 14 Hz e non trasparenti nel dominio visibile;
-
+1,5×1014 Hz e inferiori a 3,7×1014 Hz e non trasparenti nel dominio visibile;
 51
 
 946.202.1
@@ -3536,7 +3537,7 @@ materiali dopo completa ricottura.
 
 b) leghe magnetostrittive aventi una qualsiasi delle
 caratteristiche seguenti:
-1. magnetostrizione di saturazione superiore a 5×10 -4
+1. magnetostrizione di saturazione superiore a 5×10-4
 o
 2. fattore di accoppiamento magnetomeccanico (k)
 superiore a 0,8 o
@@ -3597,7 +3598,7 @@ più filamenti al niobio-titanio:
 1. integrati in una matrice diversa da una matrice di
 rame o di una miscela a base di rame o
 2. con sezione trasversale della superficie inferiore a
-0,28×10 -4 mm2 (6 µm di diametro per i filamenti
+0,28×10-4 mm2 (6 µm di diametro per i filamenti
 circolari);
 b) conduttori compositi (composite conductors)
 superconduttori costituiti da uno o più filamenti
@@ -3661,8 +3662,9 @@ esclusivamente carbonio, fluoro e cloro.
 b) sostanze lubrificanti contenenti come ingredienti
 principali uno qualsiasi dei composti o sostanze
 seguenti:
-1. eteri o tio-eteri di fenilene o di alchilfenilene o loro
-miscele contenenti più di due funzioni etere o tioetere o loro miscele o
+1. eteri o tio-eteri di fenilene o di alchilfenilene o
+loro miscele contenenti più di due funzioni etere o
+tio-etere o loro miscele o
 2. fluidi fluorurati al silicone, aventi viscosità
 cinematica, misurata a 298 K (25°C), inferiore a
 5000 mm2/s (5000 centistokes);
@@ -3672,8 +3674,8 @@ particelle di dimensione uguale o superiore a 200 µm
 per 100 ml e costituiti per l’85% almeno di uno
 qualsiasi dei composti o delle sostanze seguenti:
 1. dibromotetrafluoroetano,
-2. policlorotrifluoroetilene (solo modificazioni oleose
-e cerose) o
+2. policlorotrifluoroetilene (solo modificazioni
+oleose e cerose) o
 56
 
 Agevolazioni
@@ -3701,7 +3703,7 @@ d) perfluoroalcani;
 2. densità uguale o superiore a 1,5 g/ml a 298 K
 (25°C);
 3. stato liquido a 273 K (0°C) e
-4. contenuto in peso del 60% o più di fl uoro;
+4. contenuto in peso del 60% o più di fluoro;
 Nota tecnica:
 Ai fini dell’1C006:
 a) il punto di infiammabilità è determinato con il metodo
@@ -3783,7 +3785,7 @@ con un carico di rottura specifico superiore a
 d) materiali compositi ceramica-ceramica, con o senza
 fase metallica continua, contenenti particelle,
 materiale filiforme o fibre nei quali i carburi o i
-nitruri di silicio, di zirconio o di boro costitu iscono la
+nitruri di silicio, di zirconio o di boro costituiscono la
 matrice;
 e) materiali precursori (cioè materiali speciali polimerici
 o metallo-organici), per la produzione di qualsiasi
@@ -3791,7 +3793,7 @@ fase o fasi di materiali specificati in 1C007c, come
 segue:
 1. polidiorganosilani (per la produzione di carburo di
 silicio),
-2. polisilazani (per la produzione di nitruro di sil icio),
+2. polisilazani (per la produzione di nitruro di silicio),
 3. policarbosilazani (per la produzione di ceramiche
 comprendenti componenti di silicio, di carbonio e di
 azoto);
@@ -3818,8 +3820,8 @@ Agevolazioni
 
 Nota:
 L’1C007f non sottopone ad autorizzazione i materiali
-compositi contenenti fibre corrispondenti a detti sistemi con un
-carico di rottura specifico della fibra inferiore a 700 MPa a
+compositi contenenti fibre corrispondenti a detti sistemi con
+un carico di rottura specifico della fibra inferiore a 700 MPa a
 1273 K (1000°C) o una resistenza allo scorrimento della fibra
 superiore all’1% dell’allungamento da scorrimento ad un
 carico di 100 MPa e ad una temperatura di 1273 K (1000°C)
@@ -3919,8 +3921,8 @@ Confronta anche 1C210.
 a) materiali fibrosi o filamentosi organici aventi le due A.4 PGO
 caratteristiche seguenti:
 T:1000
-1. modulo specifico superiore a 12,7×10 6 m e
-2. carico di rottura specifico superiore a 23,5×10 4 m;
+1. modulo specifico superiore a 12,7×106 m e
+2. carico di rottura specifico superiore a 23,5×104 m;
 Nota:
 L’1C010a non sottopone ad autorizzazione il polietilene.
 
@@ -3928,15 +3930,16 @@ L’1C010a non sottopone ad autorizzazione il polietilene.
 
 b) materiali fibrosi o filamentosi al carbonio, aventi le
 A.4 PGO
-due caratteristiche seguenti:
 T:1000
-1. modulo specifico superiore a 12,7×10 6 m e
-2. carico di rottura specifico superiore a 23,5×10 4 m;
+due caratteristiche seguenti:
+1. modulo specifico superiore a 12,7×106 m e
+2. carico di rottura specifico superiore a 23,5×104 m;
 Nota tecnica:
 Le proprietà dei materiali descritti in 1C010b devono essere
-determinate con il metodo SRM 12 fino a 17 raccomandato dalla
-SACMA o norme nazionali equivalenti per il collaudo di cavi di
-filamenti, quale ad esempio Japanese Industrial Standard (JISR-7601, par. 6.6.2), e basate sulla media dei lotti.
+determinate con il metodo SRM 12 fino a 17 raccomandato
+dalla SACMA o norme nazionali equivalenti per il collaudo di
+cavi di filamenti, quale ad esempio Japanese Industrial Standard
+(JIS- R-7601, par. 6.6.2), e basate sulla media dei lotti.
 Nota:
 L’1C010b non sottopone ad autorizzazione tessuti costruiti con
 materiali fibrosi o filamentosi per la riparazione di prodotti
@@ -3950,7 +3953,7 @@ singoli fogli non superi 50 cm×90 cm.
 c) materiali fibrosi o filamentosi inorganici aventi le due A.4 PGO
 caratteristiche seguenti:
 T:1000
-1. modulo specifico superiore a 2,54×10 6 m e
+1. modulo specifico superiore a 2,54×106 m e
 2. punto di fusione, rammollimento, decomposizione o
 sublimazione superiore a 1922 K (1649°C) in
 ambiente inerte;
@@ -3984,13 +3987,16 @@ ambiente inerte è inferiore a 2043 K (1770°C);
 (W,M)
 
 d) materiali fibrosi o filamentosi:
-A.4 PGO
-1. costituiti da uno qualsiasi degli elementi seguenti: T:1000
+1. costituiti da uno qualsiasi degli elementi seguenti:
 a) polieteriimmidi specificate in 1C008a o
 b) materiali specificati in 1C008b a C008f
 2. costituiti da materiali specificati in 1C010d1a o
-1C010d1b e miscelati (commingled) con altre fibre
-specificate in 1C010a, b o c;
+1C010d1b e miscelati (commingled) con altre
+fibre specificate in 1C010a, b o c;
+
+A.4 PGO
+T:1000
+
 e) fibre impregnate di resina o di catrame
 (preimpregnati), fibre rivestite di metallo o di
 carbonio (preformati) o preformati di fibre di
@@ -4001,9 +4007,9 @@ specificati in 1C010a, b o c
 T:1000
 2. costituiti da materiali fibrosi o filamentosi organici A.4 PGO
 o al carbonio, aventi tutte le caratteristiche seguenti: T:1000
-a) carico di rottura specifico superiore a 17,7×10 4
+a) carico di rottura specifico superiore a 17,7×104
 m;
-b) modulo specifico superiore a 10,15×10 6 m,
+b) modulo specifico superiore a 10,15×106 m,
 c) non specificati in 1C010a o b; e
 d) temperatura di transizione vetrosa (Tg) superiore
 a 383 K (110°C) quando impregnati con
@@ -4013,15 +4019,15 @@ superiore a 418 K (145°C) quando impregnati
 con resine fenoliche o epossidiche.
 Nota:
 L’1C010e non sottopone ad autorizzazione:
-1. i materiali fibrosi o filamentosi al carbonio impregnati in
-una matrice di resina epossidica (preimpregnati) per la
+1. i materiali fibrosi o filamentosi al carbonio impregnati
+in una matrice di resina epossidica (preimpregnati) per la
 riparazione di prodotti laminati o di strutture di aerei, nei
 quali la dimensione dei singoli fogli preimpregnati non
 superi 50 cm×90 cm;
-2. i preimpregnati quando impregnati con resine fenoliche o
-epossidiche aventi una temperatura di transizione vetrosa
-(Tg) inferiore a 433 K (160°C) e una temperatura di
-indurimento inferiore alla temperatura di transizione
+2. i preimpregnati quando impregnati con resine fenoliche
+o epossidiche aventi una temperatura di transizione
+vetrosa (Tg) inferiore a 433 K (160°C) e una temperatura
+di indurimento inferiore alla temperatura di transizione
 vetrosa.
 
 61
@@ -4134,9 +4140,12 @@ utilizzati per il controllo termico dei satelliti.
 1C107
 (M)
 
-Grafite e materiali ceramici, diversi da quelli di cui al A.4 PGO
-punto 1C007, come segue:
+Grafite e materiali ceramici, diversi da quelli di cui
+al punto 1C007, come segue:
+
+A.4 PGO
 T:1000
+
 a) grafiti a massa ricristallizzata a grani fini con densità
 di massa uguale o superiore a 1,72 g/cm3 misurata a
 288 K (15°C) ed aventi una dimensione delle
@@ -4150,7 +4159,6 @@ inferiore a 6 per le frequenze comprese tra 100 Hz e
 protezione di antenne (radome) e ceramiche
 rinforzate al carburo di silicio non ossidate lavorabili
 a macchina, utilizzabili per punte di ogive.
-
 1C111
 (M)
 
@@ -4291,7 +4299,7 @@ preimpregnati diversi da quelli specificati in 1C010a, T:1000
 C010b oppure C010e, come segue:
 a) materiali fibrosi o filamentosi al carbonio o aramidici
 aventi una delle caratteristiche seguenti:
-1. un modulo specifico uguale o superiore a 12,7×10 6
+1. un modulo specifico uguale o superiore a 12,7×106
 m; o
 2. un carico di rottura specifico uguale o superiore a
 235×103 m;
@@ -4302,7 +4310,7 @@ di superficie di fibre a base di estere.
 
 b) materiali fibrosi o filamentosi di vetro aventi tutte le
 caratteristiche seguenti::
-1. un modulo specifico uguale o superiore a 3,18×10 6
+1. un modulo specifico uguale o superiore a 3,18×106
 m; e
 
 65
@@ -4319,7 +4327,7 @@ Designazione dei beni
 Agevolazioni
 
 2. un carico di rottura specifico uguale o superiore a
-76,2×10 3 m
+76,2×103 m
 c) filati, fasci di fibre (rovings), cavi o nastri continui
 impregnati di resina termoindurente di larghezza non
 superiore a 15 mm (materiali preimpregnati costituiti
@@ -4481,8 +4489,8 @@ superiore a quello naturale e prodotti o dispositivi
 T:1000
 contenenti litio arricchito come segue: litio
 elementare, leghe, composti, miscele contenenti litio,
-relativi manufatti e scarti o avanzi di uno dei suddetti
-elementi.
+relativi manufatti e scarti o avanzi di uno dei
+suddetti elementi.
 Nota:
 L’1C233 non comprende dosimetri termoluminescenti.
 
@@ -4515,8 +4523,8 @@ A.4 PGO
 T:1000
 
 Nota:
-L’1C234 non include zirconio in lamine aventi spessore uguale
-o inferiore a 0,10 mm.
+L’1C234 non include zirconio in lamine aventi spessore
+uguale o inferiore a 0,10 mm.
 
 1C235
 (N)
@@ -4531,7 +4539,7 @@ T:1000
 
 Nota:
 L’1C235 non comprende prodotti o dispositivi contenenti
-meno di 1,48×10 3 GBq (40 Ci) di trizio.
+meno di 1,48×103 GBq (40 Ci) di trizio.
 
 1C236
 (N)
@@ -4557,11 +4565,13 @@ meno di 3,7 GBq (100 millicurie) di attività alfa.
 (N)
 
 Radio-226 (226Ra), leghe di radio-226, composti di
-A.4 PGO
 radio-226, miscele contenenti radio-226, relativi
+manufatti e prodotti o dispositivi contenenti uno
+degli elementi summenzionati.
+
+A.4 PGO
 T:1000
-manufatti e prodotti o dispositivi contenenti uno degli
-elementi summenzionati.
+
 Nota:
 L’1C237 non comprende:
 a) applicazioni mediche,
@@ -4592,9 +4602,9 @@ Agevolazioni
 1C239
 (N)
 
-Esplosivi ad alto potenziale, diversi da quelli specificatiA.4 PGO
-nell’allegato 3, o sostanze o miscele contenenti più del T:1000
-2% di qualsiasi esplosivo con densità dei cristalli
+Esplosivi ad alto potenziale, diversi da quelli specifica- A.4 PGO
+ti nell’allegato 3, o sostanze o miscele contenenti più T:1000
+del 2% di qualsiasi esplosivo con densità dei cristalli
 superiore a 1,8 g/cm3 ed aventi una velocità di
 detonazione superiore a 8000 m/s.
 Nota:
@@ -4621,7 +4631,7 @@ Nota:
 L’1C240 non comprende:
 a) polveri di nichelio filamentoso;
 b) fogli singoli di nichelio poroso con area uguale o inferiore
-a 1000 cm 2 per foglio.
+a 1000 cm2 per foglio.
 Nota tecnica:
 L’1C240b fa riferimento al metallo poroso fabbricato tramite
 compressione e agglomerazione dei materiali di cui alla voce
@@ -4638,22 +4648,17 @@ A.4 PGO
 T:nessuna
 
 Nota:
-Sono incluse pure le miscele in cui almeno uno dei prodotti
-chimici di seguito riportati supera il 25% in peso della miscela.
-Miscele contenenti le suddette sostanze chimiche in quanto
-ingredienti ordinari e imballati per la vendita al dettaglio per uso
-personale.
-Nota complementare:
-Confronta anche allegato 3.
+Sono incluse le miscele:
+a. che contengono parti dei prodotti chimici menzionati nei
+numeri 4, 23 e 29 della lista qui appresso,
+indipendentemente dalla loro concentrazione;
+b. che contengono uno degli altri prodotti della lista qui
+appresso, almeno in ragione del 30 per cento in peso.
+Non sono incluse le miscele contenenti le suddette sostanze
+chimiche – ad eccezione dei tre prodotti menzionati nella lettera
+a – in quanto ingredienti usuali e imballati per la vendita al
+dettaglio per uso personale.
 
-..1. tiodiglicole (111-48-8),
-..2. ossicloruro di fosforo (10025-87-3),
-3. metilfosfonato di dimetile (756-79-6),
-..4. per il difluoruro di metil-fosfonile (676-99-3)
-Nota: vedi allegato 3,
-5. dicloruro di metil-fosfonile (676-97-1),
-6. fosfito di dimetile (868-85-9),
-7. tricloruro di fosforo (7719-12-2),
 69
 
 946.202.1
@@ -4665,51 +4670,56 @@ Commercio
 
 Designazione dei beni
 
-8. fosfito di trimetile (121-45-9),
-9. cluoruro di tionile (7719-09-07),
-10. 3-idrossi-1-metilpiperidina (3554-74-3),
-11. cloruro di N,N-diisopropile-2-amminoetile (96-797),
-12. N,N-diisopropile-2-amminoetanetiolo (5842-07-9),
-13. chinuclidin-3 olo (1619-34-7),
-14. fluoruro di potassio (7789-23-3),
-15. 2-cloroetanolo (107-07-3),
-16. dimetilammina (124-40-3),
-17. etilfosfonato di dietile (78-38-6),
-18. N,N-dimetilfosforammidato di dietile (2404-03-7),
-19. fosfito di dietile (762-04-9),
+Il trasferimento dei suddetti prodotti chimici da o verso Stati
+Parte alla Convenzione del 13 gennaio 199329 è disciplinato
+dall’ordinanza del 3 settembre 199730 sul controllo dei composti
+chimici.
+Nota complementare:
+Confronta anche allegato 3.
+
+..1.tiodiglicole (111-48-8),
+..2.ossicloruro di fosforo (10025-87-3),
+3.metilfosfonato di dimetile (756-79-6),
+..4.per il difluoruro di metil-fosfonile (676-99-3)
+Nota: vedi allegato 3,
+5.dicloruro di metil-fosfonile (676-97-1),
+6.fosfito di dimetile (868-85-9),
+7.tricloruro di fosforo (7719-12-2),
+8.fosfito di trimetile (121-45-9),
+9.cluoruro di tionile (7719-09-07),
+10.3-idrossi-1-metilpiperidina (3554-74-3),
+11.cloruro di N,N-diisopropile-2-amminoetile (96-797),
+12.N,N-diisopropile-2-amminoetanetiolo (5842-07-9),
+13.chinuclidin-3 olo (1619-34-7),
+14.fluoruro di potassio (7789-23-3),
+15.2-cloroetanolo (107-07-3),
+16.dimetilammina (124-40-3),
+17.etilfosfonato di dietile (78-38-6),
+18.N,N-dimetilfosforammidato di dietile (2404-03-7),
+19.fosfito di dietile (762-04-9),
 20. cloridrato di dimetilammina (506-59-2),
-21. dicloruro di etilfosfinile (1498-40-4),
-22. dicloruro di etilfosfonile (1066-50-8),
-23. difloruro di etilfosfonile (753-98-0),
-24. acido fluoridrico (7664-39-3),
-25. benzilato di metile (76-89-1),
-26. dicloruro di metilfosfinile (676-83-5),
-27. N,N-diisopropile-2-amminoetanolo (96-80-0),
-28. alcool pinacolilico (464-07-3),
+21.dicloruro di etilfosfinile (1498-40-4),
+22.dicloruro di etilfosfonile (1066-50-8),
+23.difloruro di etilfosfonile (753-98-0),
+24.acido fluoridrico (7664-39-3),
+25.benzilato di metile (76-89-1),
+26.dicloruro di metilfosfinile (676-83-5),
+27.N,N-diisopropile-2-amminoetanolo (96-80-0),
+28.alcool pinacolilico (464-07-3),
 29. o-etil-2-diisopropilammino-etil-metilfosfonato
 (57856-11-8)
 Nota: vedi allegato 3,
-30. fosfito di trietile (122-52-1),
-31. tricloruro di arsenico (7784-34-1),
-32. acido benzilico (76-93-7),
-33. metilfosfonito di dietile (15715-41-0),
-34. etilfosfonato di dimetile (6163-75-3),
-35. difluoruro di etilfosfinile (430-78-4),
-36. difluoruro di metilfosfinile (753-59-3),
-37. 3-chinuclidinone (3731-38-2),
-38. pentacloruro di fosforo (10026-13-8),
-39. pinacolone (75-97-8),
-40. cianuro di potassio (151-50-8),
-41. bifluoruro di potassio (7789-29-9),
-42. bifluoruro di ammonio (1341-49-7),
-43. fluoruro di sodio (7681-49-4),
-44. bifluoruro di sodio (1333-83-1),
-45. cianuro di sodio (143-33-9),
-46. trietanolammina (102-71-6),
-47. pentasolfuro di fosforo (1314-80-3),
-48. diisopropilammina (108-18-9),
-49. dietilamminoetanolo (100-37-8),
+30.fosfito di trietile (122-52-1),
+31.tricloruro di arsenico (7784-34-1),
+32.acido benzilico (76-93-7),
+33.metilfosfonito di dietile (15715-41-0),
+29
+30
+
 70
+
+RS 0.515.08
+RS 946.202.21
 
 Agevolazioni
 
@@ -4724,11 +4734,27 @@ Designazione dei beni
 
 Agevolazioni
 
-50. solfuro di sodio (1313-82-2).
-51. monocloruro di zolfo (10025-67-9),
-52. dicloruro di zolfo (10545-99-0),
-53. cloridrato di trietanolamina (637-39-8),
-54. cloridrato di N,N-diisoproprile-2-amminoetilcloruro
+34.etilfosfonato di dimetile (6163-75-3),
+35.difluoruro di etilfosfinile (430-78-4),
+36.difluoruro di metilfosfinile (753-59-3),
+37.3-chinuclidinone (3731-38-2),
+38.pentacloruro di fosforo (10026-13-8),
+39.pinacolone (75-97-8),
+40.cianuro di potassio (151-50-8),
+41.bifluoruro di potassio (7789-29-9),
+42.bifluoruro di ammonio (1341-49-7),
+43.fluoruro di sodio (7681-49-4),
+44.bifluoruro di sodio (1333-83-1),
+45.cianuro di sodio (143-33-9),
+46.trietanolammina (102-71-6),
+47.pentasolfuro di fosforo (1314-80-3),
+48.diisopropilammina (108-18-9),
+49.dietilamminoetanolo (100-37-8),
+50.solfuro di sodio (1313-82-2).
+51.monocloruro di zolfo (10025-67-9),
+52.dicloruro di zolfo (10545-99-0),
+53.cloridrato di trietanolamina (637-39-8),
+54.cloridrato di N,N-diisoproprile-2-amminoetilcloruro
 (4261-68-1).
 1C351
 (A)
@@ -4758,21 +4784,6 @@ contaminato con tali colture) come segue:
 13. virus della febbre valle del Rift,
 14. virus dell’encefalite da zecche (virus dell’encefalite russa primaverile-estiva),
 15. virus del vaiolo,
-16. virus dell’encefalite equina venezuelana,
-17. virus dell’encefalite equina occidentale,
-18. virus del vaiolo bianco,
-19. virus della febbre gialla,
-20. virus dell’encefalite giapponese;
-b) rickettsiae (naturali, potenziate o modificate, sia nella
-forma di colture vive isolate che in quella di materiale
-vivo deliberatamente inoculato o contaminato con tali
-colture) come segue:
-1. coxiella burnetii,
-2. bartonella quintana (rochalimaea quintana,
-rickettsia quintana),
-3. rickettsia prowasecki,
-4. rickettsia rickettsii;
-
 71
 
 946.202.1
@@ -4784,8 +4795,20 @@ Commercio
 
 Designazione dei beni
 
-Agevolazioni
-
+16. virus dell’encefalite equina venezuelana,
+17. virus dell’encefalite equina occidentale,
+18. virus del vaiolo bianco,
+19. virus della febbre gialla,
+20. virus dell’encefalite giapponese;
+b) rickettsiae (naturali, potenziate o modificate, sia nella
+forma di colture vive isolate che in quella di
+materiale vivo deliberatamente inoculato o
+contaminato con tali colture) come segue:
+1. coxiella burnetii,
+2. bartonella quintana (rochalimaea quintana,
+rickettsia quintana),
+3. rickettsia prowasecki,
+4. rickettsia rickettsii;
 c) batteri (naturali, potenziati o modificati, sia nella
 forma di colture vive isolate che in quella di
 materiale vivo deliberatamente inoculato o
@@ -4816,13 +4839,27 @@ d) tossine e le loro sottounità come segue:
 9. verotossina,
 10. microcistina (Cyanginosin);
 11. Aflatossine
+
+72
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 Nota:
 L’1C351 non include i vaccini o le immunotossine.
 
 1C352
 (A)
-
-72
 
 Agenti patogeni per gli animali, come segue:
 
@@ -4837,18 +4874,6 @@ a) non caratterizzato o
 b) appartenente a quelli definiti nella direttiva
 92/40/CEE (GU n. L 167 del 22.06.1992, p. 1)
 ed aventi elevata patogenicità, come segue:
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 1. virus di tipo A con un IVPI (indice di
 patogenicità intravenosa) superiore a 1,2 nei
 polli di 6 settimane o
@@ -4880,20 +4905,6 @@ o contaminato con tali micoidi di micoplasma.
 Nota:
 L’1C352 non include alcun vaccino.
 
-1C353
-(A)
-
-Microrganismi geneticamente modificati, come segue: A.4 PGO
-T:nessuna
-a) microrganismi modificati geneticamente o elementi
-genetici che contengono sequenze di acido nucleico
-associate alla patogenicità di organismi specificati in
-1C351a, b o c, o 1C352 o 1C354;
-b) microrganismi modificati geneticamente o elementi
-genetici che contengono sequenze di acido nucleico
-che codificano una qualsiasi delle tossine specificate
-in 1C351d o le relative sottounità di tossine.
-
 73
 
 946.202.1
@@ -4907,13 +4918,29 @@ Designazione dei beni
 
 Agevolazioni
 
+1C353
+(A)
+
+Microrganismi geneticamente modificati, come
+segue:
+
+A.4 PGO
+T:nessuna
+
+a) microrganismi modificati geneticamente o elementi
+genetici che contengono sequenze di acido nucleico
+associate alla patogenicità di organismi specificati in
+1C351a, b o c, o 1C352 o 1C354;
+b) microrganismi modificati geneticamente o elementi
+genetici che contengono sequenze di acido nucleico
+che codificano una qualsiasi delle tossine specificate
+in 1C351d o le relative sottounità di tossine.
 1C354
 (A)
 
 Agenti patogeni per le piante, come segue:
 
 A.4 PGO
-
 T:nessuna
 a) batteri, naturali, potenziati o modificati, sia nella
 forma di colture vive isolate che in quella di
@@ -4921,8 +4948,8 @@ materiale deliberatamente inoculato o contaminato
 con tali colture, come segue:
 1. Xanthomonas albilineans;
 2. Xanthomonas campestris pv. citri compresi i ceppi
-definiti come Xanthomonas campestris pv. citri tipi
-A, B, C, D, E o invece classificati come
+definiti come Xanthomonas campestris pv. citri
+tipi A, B, C, D, E o invece classificati come
 Xanthomonas citri, Xanthomonas campestris pv.
 aurantifolia o Xanthomonas campestris pv.
 citrumelo;
@@ -4954,8 +4981,21 @@ lo sviluppo, la produzione o l’utilizzazione delle
 apparecchiature specificate in 1B001, 1B002 o
 1B003.
 
+74
+
 A.4 PGO
 T:nessuna
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 1D002
 (W)
@@ -4978,24 +5018,9 @@ T:nessuna
 (M)
 
 Software appositamente progettato per l’analisi di
-A.4 PGO
 caratteristiche osservabili ridotte, quali riflettività
-T:nessuna
 radar, segnatura ultravioletta/infrarossa e segnatura
 acustica.
-
-74
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 1D201
 (N)
@@ -5017,6 +5042,12 @@ tecnologia per lo sviluppo o la produzione di
 apparecchiature o materiali specificati in 1A001b,
 1A001c, 1A002, 1A003, 1A004 e 1A005, 1B o 1C.
 
+A.4 PGO
+T:nessuna
+
+A.4 PGO
+T:nessuna
+
 1E002
 
 Altre tecnologie, come segue:
@@ -5036,13 +5067,8 @@ monomero di viniletere;
 A.4 esente
 T:nessuna
 
-A.4 PGO
-T:nessuna
-
 c) tecnologia per lo sviluppo o la produzione di
-A.4 esente
 materiali di base o di materiali ceramici non
-T:nessuna
 compositi, come segue:
 1. materiali di base aventi tutte le caratteristiche
 seguenti:
@@ -5056,18 +5082,9 @@ boro o
 4. nitruri semplici o complessi di silicio;
 b) impurità metalliche totali, escluse le aggiunte
 intenzionali, inferiori a:
-1. 1000 ppm per gli ossidi semplici o i carburi
-semplici o
-2. 5000 ppm per i composti complessi o i nitruri
-semplici, e
-c) aventi una delle caratteristiche seguenti:
-1. dimensione della particella media uguale
-o inferiore a 5 µm, e non più del 10% delle
-particelle con dimensione superiore a
-10 µm o
-Nota:
-Per l’ossido di zirconio, questi limiti sono
-rispettivamente 1 µm e 5 µm.
+
+A.4 esente
+T:nessuna
 
 75
 
@@ -5082,6 +5099,19 @@ Designazione dei beni
 
 Agevolazioni
 
+1. 1000 ppm per gli ossidi semplici o i carburi
+semplici o
+2. 5000 ppm per i composti complessi o i nitruri
+semplici, e
+c) aventi una delle caratteristiche seguenti:
+1. dimensione della particella media uguale
+o inferiore a 5 µm, e non più del 10% delle
+particelle con dimensione superiore a
+10 µm o
+Nota:
+Per l’ossido di zirconio, questi limiti sono
+rispettivamente 1 µm e 5 µm.
+
 2. aventi le caratteristiche seguenti:
 a) placchette con il rapporto lunghezzaspessore superiore a 5;
 b) materiali filiformi con il rapporto
@@ -5092,13 +5122,15 @@ inferiore a 10 µm;
 2. materiali ceramici non compositi, composti da
 materiali descritti in 1E002c1;
 Nota:
-L’1E002c2 non sottopone ad autorizzazione la tecnologia
-per la progettazione o la produzione di abrasivi.
+L’1E002c2 non sottopone ad autorizzazione la
+tecnologia per la progettazione o la produzione di
+abrasivi.
 
 d) tecnologia per la produzione di fibre di
 poliammidi aromatiche;
-e) tecnologia per l’installazione, la manutenzione o
-la riparazione di materiali specificati in 1C001;
+e) tecnologia per l’installazione, la manutenzione
+o la riparazione di materiali specificati in
+1C001;
 f) tecnologia per la riparazione di strutture
 composite, laminati o materiali specificati in
 1A002, 1C007c o 1C007d.
@@ -5120,13 +5152,25 @@ degli aeromobili.
 1E101
 (M)
 
+76
+
 Tecnologia, in conformità alla Nota generale della
+A.4 PGO
 tecnologia per l’utilizzazione di merci specificate in
+T:nessuna
 1A102, 1B001, 1B101, 1B115, 1B116, 1C001, 1C101,
 1C107, 1C111-1C117, 1D101 o 1D103.
 
-A.4 PGO
-T:nessuna
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 1E102
 (M,N)
@@ -5150,25 +5194,14 @@ materiali compositi parzialmente lavorati.
 1E104
 (M)
 
-Tecnologia per la produzione di materiali derivati per A.4 PGO
-pirolisi formati su stampo, anima o altro supporto a T:nessuna
-partire da gas precursori che si decompongono nella
-gamma di temperature da 1573 K (1.300°C) a 3173 K
-(2900°C) e pressioni da 130 Pa a 20 kPa.
-
-76
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
+Tecnologia per la produzione di materiali derivati
+A.4 PGO
+per pirolisi formati su stampo, anima o altro
+T:nessuna
+supporto a partire da gas precursori che si
+decompongono nella gamma di temperature da 1573
+K (1.300°C) a 3173 K (2900°C) e pressioni da 130 Pa
+a 20 kPa.
 Nota:
 L’1E104 comprende la tecnologia per la composizione dei gas
 precursori, della velocità di flusso e del controllo temporale del
@@ -5229,6 +5262,19 @@ Il 2A001 non sottopone ad autorizzazione sfere aventi
 tolleranze classificate di grado 5 o meno precisate dal
 fabbricante secondo la norma ISO 3290.
 
+77
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 a) cuscinetti a sfere e cuscinetti a rulli pieni aventi
 tolleranze specificate dal fabbricante secondo
 ABEC7, ABEC7P, ABEC7T o norma ISO classe 4 o
@@ -5247,19 +5293,6 @@ Nota:
 Il 2A001b non sottopone ad autorizzazione i cuscinetti a
 rulli conici.
 
-77
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 c) sistemi di cuscinetti magnetici attivi costituiti da uno
 dei seguenti elementi:
 1. materiali con densità di flusso uguali o superiori a
@@ -5274,40 +5307,21 @@ di elettromagneti tridimensionali per attuatori o
 
 Crogioli costruiti con materiali resistenti ai metalli
 attinidi liquidi, come segue:
-
-A.4 PGO
-T:1000
-
 a) crogioli aventi tutte le caratteristiche seguenti:
 1. volume compreso tra 150 cm3 e 8.000 cm3 e
 2. costruiti o rivestiti con uno dei materiali seguenti,
 aventi una purezza del 98% o superiore in peso:
-a. fluoruro di calcio (CaF 2),
+a. fluoruro di calcio (CaF2),
 b. zirconato di calcio (Ca2ZrO3),
 c. solfuro di cerio (Ce2S3),
-d. ossido di erbio (Er 2O3),
+d. ossido di erbio (Er2O3),
 e. ossido di afnio (HfO2),
 f. ossido di magnesio (MgO),
 g. lega nitruro di niobio-titanio-tungsteno (circa
 50% Nb, 30% Ti, 20%W),
-h. ossido di ittrio (Y 2O3) o
-i. ossido di zirconio (ZrO 2);
+h. ossido di ittrio (Y2O3) o
+i. ossido di zirconio (ZrO2);
 b) crogioli aventi tutte le caratteristiche seguenti:
-1. volume compreso tra 50 cm3 e 2.000 cm3 e
-2. costruiti o rivestiti con tantalio, avente una purezza
-del 99,9% o superiore in peso:
-c) crogioli aventi tutte le caratteristiche seguenti:
-1. volume compreso tra 50 cm3 e 2.000 cm3
-2. costruiti o rivestiti con tantalio, avente una purezza
-del 98% o superiore in peso e
-3. ricoperti con carburo di tantalio, nitruro di tantalio
-o boruro di tantalio, o una loro combin azione.
-2A226
-(N)
-
-Valvole aventi tutte le caratteristiche seguenti:
-a) una dimensione nominale uguale o superiore a 5 mm,
-b) tenuta a soffietti e
 
 78
 
@@ -5325,6 +5339,25 @@ Designazione dei beni
 
 Agevolazioni
 
+1. volume compreso tra 50 cm3 e 2.000 cm3 e
+2. costruiti o rivestiti con tantalio, avente una purezza
+del 99,9% o superiore in peso:
+c) crogioli aventi tutte le caratteristiche seguenti:
+1. volume compreso tra 50 cm3 e 2.000 cm3
+2. costruiti o rivestiti con tantalio, avente una purezza
+del 98% o superiore in peso e
+3. ricoperti con carburo di tantalio, nitruro di tantalio
+o boruro di tantalio, o una loro combinazione.
+2A226
+(N)
+
+Valvole aventi tutte le caratteristiche seguenti:
+
+A.4 PGO
+T:1000
+
+a) una dimensione nominale uguale o superiore a 5 mm,
+b) tenuta a soffietti e
 c) interamente costruite o rivestite con alluminio, leghe di
 alluminio, nichelio o leghe di nichelio contenenti oltre
 il 60% in peso di nichelio.
@@ -5338,8 +5371,8 @@ piccolo.
 Apparecchiature di collaudo, di ispezione e di
 produzione
 Note tecniche:
-1. Gli assi di contornatura secondari paralleli (ad es. un asse W
-su fresalesatrici orizzontali o un asse di rotazione
+1. Gli assi di contornatura secondari paralleli (ad es. un asse
+W su fresalesatrici orizzontali o un asse di rotazione
 secondario con l’asse di riferimento parallelo a quello
 dell’asse di rotazione principale) non sono conteggiati nel
 numero totale degli assi di contornatura.
@@ -5357,6 +5390,20 @@ impiegati livelli di precisione di posizionamento
 conseguenti a misurazioni effettuate secondo la norma ISO
 230/2 (1988) o ISO 230/2 (1997), anziché le prove con le
 singole macchine.
+
+79
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 Nota:
 Per precisione di posizionamento dichiarata si intende il livello
 di precisione, rappresentativo della precisione del modello di
@@ -5375,20 +5422,6 @@ modello in questione (Âx, Ây, …);
 5. poiché l’elenco della categoria 2 si riferisce a ciascun asse
 lineare, vi saranno tanti valori dichiarati quanti sono gli assi
 lineari;
-
-79
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 6. se un asse qualsiasi di un modello di macchina non
 sottoposto ad autorizzazione da 2B001-2B001c o da 2B201
 ha una precisione dichiarata Â di 6 micron per le macchine
@@ -5413,9 +5446,9 @@ a) macchine utensili di tornitura aventi tutte le seguenti A.4 PGO
 caratteristiche:
 T:5000
 1. precisione di posizionamento con tutte le compensazioni disponibili uguale o minore (migliore) di
-0,006 mm secondo la norma ISO 230/2 (1988) o di
-0,0045 mm secondo la norma ISO 230/2 (1977) su
-uno qualsiasi degli assi lineari e
+0,006 mm secondo la norma ISO 230/2 (1988) o
+di 0,0045 mm secondo la norma ISO 230/2 (1977)
+su uno qualsiasi degli assi lineari e
 2. due o più assi che possono essere coordinati
 simultaneamente per il controllo di contornatura;
 Nota:
@@ -5428,9 +5461,22 @@ contatto.
 80
 
 b) macchine utensili di fresatura aventi una delle
-A.4 PGO
 seguenti caratteristiche:
+
+A.4 PGO
 T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 1. a) precisione di posizionamento con tutte le
 compensazioni disponibili uguale o minore
 (migliore) di 6 µm secondo la norma ISO 230/2
@@ -5444,18 +5490,6 @@ simultaneamente per il controllo di contornaturao
 3. precisione di posizionamento per alesatrici a coordinate con tutte le compensazioni disponibili uguale o minore (migliore) di 4 µm secondo la norma
 ISO 230/2 (1988) o di 3 µm secondo la norma ISO
 230/2 (1977) su uno qualsiasi degli assi lineari;
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
 (W,N)
 
 c. macchine utensili di rettifica aventi una qualsiasi delle A.4 PGO
@@ -5489,6 +5523,19 @@ limitate alla produzione di utensili o di utensili di taglio;
 4. macchine di rettifica con albero a gomito o albero a camme;
 5. rettificatrici per piani;
 
+81
+
+946.202.1
+
+Commercio
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 (W,N)
 
 d) macchine a scarica elettrica diverse dal tipo a filo
@@ -5517,19 +5564,6 @@ minore (migliore) di 0,003°;
 A.4 esente
 T:5000
 
-81
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
 (W)
 
 f) macchine foratrici per fori profondi e tornitrici
@@ -5543,7 +5577,8 @@ T:5000
 2B003
 (W)
 
-Macchine utensili a controllo numerico o manuale e A.4 PGO
+Macchine utensili a controllo numerico o manuale e
+A.4 PGO
 loro componenti, controlli ed accessori appositaT:5000
 mente progettati, appositamente progettate per
 sbarbare, finire, rettificare o levigare gli ingranaggi
@@ -5569,6 +5604,20 @@ chiusa ed una cavità di lavoro con diametro interno
 uguale o superiore a 406 mm e
 b) una delle caratteristiche seguenti:
 1. pressione di lavoro massima di 207 MPa;
+
+82
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 2. ambiente termicamente controllato a temperature
 superiori a 1773 K (1500°C) o
 3. capacità di impregnazione con idrocarburi ed
@@ -5585,19 +5634,6 @@ due cavità è inserita nell’altra.
 Nota complementare:
 Per stampi, matrici e utensili appositamente progettati, vedere
 1B003, 9B009 e l’allegato 3.
-
-82
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 2B005
 (W)
@@ -5632,6 +5668,18 @@ b) apparecchiature di produzione con processo di
 impiantazione ionica con controllo a programma
 registrato con correnti di fascio uguali o superiori a 5
 mA;
+
+83
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
 c) apparecchiature di produzione con processo di
 deposizione fisica in fase di vapore (PVD = physical
 vapour deposition) per mezzo di fascio elettronico
@@ -5647,17 +5695,6 @@ funzionante sul principio della fotoluminescenza
 degli atomi ionizzati nel flusso evaporante per
 controllare la velocità di deposizione di uno strato
 contenente due o più elementi;
-83
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 d) apparecchiature di produzione con processo di
 polverizzazione per mezzo di plasma con controllo a
 programma registrato aventi una delle caratteristiche
@@ -5686,6 +5723,21 @@ g) apparecchiature di produzione di placcatura ionica
 con controllo a programma registrato che
 permettono la misura in situ di una delle
 caratteristiche seguenti:
+84
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 1. spessore del rivestimento sul substrato e controllo
 della velocità di deposizione o
 2. caratteristiche ottiche.
@@ -5699,23 +5751,8 @@ appositamente progettate per utensili di taglio o di lavorazione.
 
 2B006
 
-84
-
-Sistemi o apparecchiature di controllo dimensionale o
-di misura, come segue:
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
+Sistemi o apparecchiature di controllo dimensionale
+o di misura, come segue:
 
 (W,N)
 
@@ -5734,9 +5771,7 @@ Confronta anche 2B206.
 (W,N)
 
 b) strumenti di misura dello spostamento lineare e
-A.4 PGO
 angolare come segue:
-T:5000
 1. strumenti di misura lineare aventi una delle
 caratteristiche seguenti:
 a) sistemi di misura del tipo non a contatto con
@@ -5758,6 +5793,23 @@ una pressione normale tutte le caratteristiche
 seguenti:
 a) una risoluzione a fondo scala di 0,1
 micrometri o minore (migliore) e
+
+A.4 PGO
+T:5000
+
+85
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 b) una incertezza di misura uguale o minore
 (migliore) di (0,2+L/2000) µm (L
 rappresenta la lunghezza misurata espressa
@@ -5773,24 +5825,11 @@ apparecchiature similari.
 2. strumenti di misura angolare aventi deviazione di
 posizione angolare uguale o minore (migliore) di
 0,00025°.
-85
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 Nota:
-Il 2B006b2 non sottopone ad autorizzazione gli strumenti
-ottici quali gli autocollimatori che utilizzano la luce
-collimata per rivelare lo spostamento angolare di uno
-specchio.
+Il 2B006b2 non sottopone ad autorizzazione gli
+strumenti ottici quali gli autocollimatori che utilizzano la
+luce collimata per rivelare lo spostamento angolare di
+uno specchio.
 
 (W)
 
@@ -5835,36 +5874,7 @@ una ridotta interpretazione della scala dei grigi per la
 percezione della profondità o della trama nell’ambito degli
 obiettivi operativi approvati (2 1/2 D).
 
-(W,N)
-
-b) appositamente progettati per rispondere alle norme
-nazionali di sicurezza relative ad ambienti contenenti
-esplosivi per munizionamento,
-
-(W,N)
-
-A.4 PGO
-c) appositamente progettati o classificati per resistere
-alle radiazioni ad un livello superiore a 5×10 3 Gy (Si) T:1000
-senza degradazione funzionale o
-
-A.4 PGO
-T:1000
-
-Nota tecnica:
-Il termine Gy (silicio) si riferisce all’energia, espressa in
-Joule per Kg, assorbita da un campione di silicio non
-schermato esposto a radiazioni ionizzanti.
-
-(W)
-
 86
-
-d) appositamente progettati per il funzionamento ad
-altitudini superiori a 30000 m.
-
-A.4 esente
-T:5000
 
 O sul controllo dei beni a duplice impiego
 
@@ -5877,6 +5887,32 @@ Designazione dei beni
 
 Agevolazioni
 
+(W,N)
+
+b) appositamente progettati per rispondere alle norme
+A.4 PGO
+nazionali di sicurezza relative ad ambienti contenenti T:1000
+esplosivi per munizionamento,
+
+(W,N)
+
+A.4 PGO
+c) appositamente progettati o classificati per resistere
+alle radiazioni ad un livello superiore a 5×103 Gy (Si) T:1000
+senza degradazione funzionale o
+Nota tecnica:
+Il termine Gy (silicio) si riferisce all’energia, espressa in
+Joule per Kg, assorbita da un campione di silicio non
+schermato esposto a radiazioni ionizzanti.
+
+(W)
+
+d) appositamente progettati per il funzionamento ad
+altitudini superiori a 30000 m.
+
+A.4 esente
+T:5000
+
 2B008
 (W,N)
 
@@ -5886,8 +5922,9 @@ in 2B006 o 2B007, come segue:
 a) unità di ritrasmissione di posizione di tipo lineare (p.
 es. dispositivi di tipo induttivo, scale graduate,
 sistemi a laser o all’infrarosso), aventi una precisione
-globale minore (migliore) di [800 +(600×L×10-3)] nm
-(L rappresenta la lunghezza effettiva espressa in mm);
+globale minore (migliore) di [800 +(600×L×10-3)]
+nm (L rappresenta la lunghezza effettiva espressa in
+mm);
 Nota:
 Per i sistemi a laser confronta anche nota relativa al punto
 2B006b1.
@@ -5907,32 +5944,17 @@ livelli uguali o superiori a quelli specificati in 2B.
 2B009
 (W,N)
 
-Macchine per tornitura in lastra e per fluotornitura A.4 PGO
+Macchine per tornitura in lastra e per fluotornitura
 che possono essere equipaggiate, sulla base delle
-T:5000
 specifiche tecniche del costruttore, con unità di
-controllo numerico o unità di controllo a calcolatore e
-aventi le caratteristiche seguenti:
+controllo numerico o unità di controllo a calcolatore
+e aventi le caratteristiche seguenti:
+
+A.4 PGO
+T:5000
+
 Nota:
 Confronta anche 2B109 e 2B209.
-
-a) due o più assi controllati, almeno due dei quali
-possano essere coordinati simultaneamente per il
-controllo di contornatura e
-b) una forza di rotazione superiore a 60 kN.
-Nota tecnica:
-Ai fini del punto 2B009 sono considerate macchine di
-fluotornitura anche le macchine che combinano la funzione di
-tornitura in lastra e di fluotornitura.
-
-2B104
-(M,N)
-
-Apparecchiature e controlli di processo, progettati o A.4 PGO
-modificati per l’addensamento e la pirolisi dei
-T:1000
-compositi strutturali di ugelli per razzi e di ogive per
-veicoli di rientro.
 
 87
 
@@ -5946,6 +5968,26 @@ Commercio
 Designazione dei beni
 
 Agevolazioni
+
+a) due o più assi controllati, almeno due dei quali
+possano essere coordinati simultaneamente per il
+controllo di contornatura e
+b) una forza di rotazione superiore a 60 kN.
+Nota tecnica:
+Ai fini del punto 2B009 sono considerate macchine di
+fluotornitura anche le macchine che combinano la funzione di
+tornitura in lastra e di fluotornitura.
+
+2B104
+(M,N)
+
+Apparecchiature e controlli di processo, progettati o
+modificati per l’addensamento e la pirolisi dei
+compositi strutturali di ugelli per razzi e di ogive per
+veicoli di rientro.
+
+A.4 PGO
+T:1000
 
 Nota:
 Le uniche presse isostatiche e forni specificati in 2B104 sono i
@@ -5967,9 +6009,8 @@ compositi carbonio-carbonio.
 (M,N)
 
 Macchine per fluotornitura diverse da quelle
-A.4 PGO
-specificate in 2B009 e loro componenti appositamente T:5000
-progettati, che:
+specificate in 2B009 e loro componenti
+appositamente progettati, che:
 Nota:
 Confronta anche 2B209.
 
@@ -5983,33 +6024,11 @@ Note tecniche:
 1. Ai fini del punto 2B109 sono considerate macchine di
 fluotornitura anche le macchine che combinano la funzione
 di tornitura in lastra e di fluotornitura.
-2. Il 2B109 non sottopone ad autorizzazione macchine non
-utilizzabili nella produzione di componenti ed
-apparecchiature per propulsione (cioè corpi di contenimento
-di motori) per sistemi specificati in 9A005, 9A007a o
-9A105a.
-
-2B116
-(M,N)
-
-Sistemi di collaudo a vibrazioni, apparecchiatura e
-loro componenti come segue:
-a) sistemi di collaudo a vibrazione che impiegano
-tecniche a retroazione o ad anello chiuso e
-incorporano un controllore numerico, in grado di far
-vibrare un sistema ad un valore uguale o superiore a
-10 g*) valore efficace nell’intera gamma tra 20 Hz e
-2000 Hz ed in grado di imprimere spinte uguali o
-superiori a 50 kN, misurate a «tavola vuota»;
-
-*)
 
 88
 
-g = accelerazione di gravità (9.81 m/sec2)
-
 A.4 PGO
-T:1000
+T:5000
 
 O sul controllo dei beni a duplice impiego
 
@@ -6022,6 +6041,28 @@ Designazione dei beni
 
 Agevolazioni
 
+2. Il 2B109 non sottopone ad autorizzazione macchine non
+utilizzabili nella produzione di componenti ed
+apparecchiature per propulsione (cioè corpi di
+contenimento di motori) per sistemi specificati in 9A005,
+9A007a o 9A105a.
+
+2B116
+(M,N)
+
+Sistemi di collaudo a vibrazioni, apparecchiatura e
+loro componenti come segue:
+
+A.4 PGO
+T:1000
+
+a) sistemi di collaudo a vibrazione che impiegano
+tecniche a retroazione o ad anello chiuso e
+incorporano un controllore numerico, in grado di far
+vibrare un sistema ad un valore uguale o superiore a
+10 g*) valore efficace nell’intera gamma tra 20 Hz e
+2000 Hz ed in grado di imprimere spinte uguali o
+superiori a 50 kN, misurate a «tavola vuota»;
 b) controllori numerici, combinati con software di
 collaudo a vibrazione appositamente progettato, con
 banda in tempo reale superiore a 5 kHz e progettati
@@ -6045,6 +6086,8 @@ piatta priva di accessori o di attrezzi di fissaggio.
 2B201
 (N)
 
+*)
+
 Macchine utensili, diverse da quelle specificate in
 2B001, per l’asportazione o il taglio di metalli,
 ceramiche o materiali compositi, come segue, che,
@@ -6055,6 +6098,21 @@ simultaneo su due o più assi:
 
 A.4 PGO
 T:5000
+
+g = accelerazione di gravità (9.81 m/sec2)
+
+89
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
 
 a) macchine utensili di fresatura aventi una delle
 seguenti caratteristiche:
@@ -6073,19 +6131,6 @@ maggiore (o meno precisa) di 30 µm.
 
 b) macchine utensili di rettifica aventi una delle
 caratteristiche seguenti:
-89
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 1. precisioni di posizionamento con tutte le
 compensazioni disponibili uguali o minori
 (migliori) di 4 µm secondo la norma ISO 230/2
@@ -6102,8 +6147,8 @@ lavorare di 150 mm;
 3. coordinazione simultanea di non più di 2 assi per
 controllo di contornatura e
 4. non aventi asse c di contornatura;
-b) rettificatrici a coordinate aventi assi limitati agli assi x, y,
-c ed a, essendo l’asse c utilizzato per assicurare la
+b) rettificatrici a coordinate aventi assi limitati agli assi x,
+y, c ed a, essendo l’asse c utilizzato per assicurare la
 perpendicolarità tra la mola e la superficie e l’asse a
 configurato per rettificare tamburi a camme;
 c) macchine per affilare gli utensili o gli utensili di taglio
@@ -6115,9 +6160,26 @@ camme.
 2B204
 (N)
 
+90
+
 Presse isostatiche, diverse da quelle specificate in
 2B004 o 2B104, e relative apparecchiature come
 segue:
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 a. Presse isostatiche aventi tutte le caratteristiche
 seguenti:
 1. in grado di assicurare una pressione di lavoro
@@ -6135,22 +6197,6 @@ dimensione sarà quella minore tra il diametro interno della
 camera pressurizzata e il diametro interno della camera di
 combustione isolata, a seconda di quale delle due si trova
 all’interno dell’altra.
-
-90
-
-A.4 PGO
-T:1000
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 2B206
 (N)
@@ -6174,8 +6220,8 @@ rappresenta la lunghezza misurata espressa in mm)
 (Rif.: VDI/VDE 2617 parti 1 e 2);
 b) sistemi per il controllo simultaneo lineare- angolare
 di semigusci, aventi le due caratteristiche seguenti:
-1. incertezza di misura lungo un asse lineare qualsiasi
-uguale o minore (migliore) di 3,5
+1. incertezza di misura lungo un asse lineare
+qualsiasi uguale o minore (migliore) di 3,5
 µm per 5 mm e
 2. deviazione di posizione angolare uguale o minore
 di 0,02°.
@@ -6185,6 +6231,20 @@ macchine di misura sono sottoposte ad autorizzazione se
 corrispondono ai criteri stabiliti per la funzione di macchine
 utensili o per la funzione di macchine di misura o se
 oltrepassano tali limiti.
+
+91
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 2. Una macchina descritta in 2B206 è sottoposta ad
 autorizzazione se supera la soglia di controllo in un punto
 qualunque della sua gamma di funzionamento.
@@ -6212,19 +6272,6 @@ potenziale (ad es. rispondenti alla classifica del
 codice elettrico per gli esplosivi ad alto potenziale);
 b) unità di controllo appositamente progettate per robot
 o dispositivi di estremità specificati in 2B207a.
-91
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
 2B209
 (N)
 
@@ -6250,6 +6297,8 @@ deformazione.
 2B225
 (N)
 
+92
+
 Manipolatori a distanza che possono essere usati per A.4 PGO
 azioni a distanza nelle operazioni di separazione
 T:1000
@@ -6258,14 +6307,30 @@ caratteristiche seguenti:
 a) capacità di penetrazione uguale o superiore a 0,6 m
 della parete della cella calda (funzionamento
 attraverso la parete) o
-b) capacità di superare la sommità della parete di una
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+b)
+
+946.202.1
+
+Agevolazioni
+
+capacità di superare la sommità della parete di una
 cella calda di spessore uguale o superiore a 0,6 m
 (funzionamento sopra la parete).
+
 Nota:
 I manipolatori a distanza consentono di effettuare una
 traslazione delle azioni di un operatore umano ad un braccio
-operante a distanza e a dispositivi terminali. Possono essere del
-tipo «asservito» o azionati tramite leva di comando o tastiera.
+operante a distanza e a dispositivi terminali. Possono essere
+del tipo «asservito» o azionati tramite leva di comando o
+tastiera.
 
 2B226
 (N)
@@ -6273,6 +6338,10 @@ tipo «asservito» o azionati tramite leva di comando o tastiera.
 Forni ad induzione in atmosfera controllata
 (sottovuoto o gas inerte), e loro sistemi di
 alimentazione elettrica, come segue:
+
+A.4 PGO
+T:1000
+
 Nota: confronta anche 3B.
 a) forni aventi tutte le caratteristiche seguenti:
 1. in grado di funzionare a temperature superiori a 1123 K
@@ -6284,23 +6353,6 @@ kW;
 b) alimentatori aventi potenza di uscita specifica uguale o
 superiore a 5 kW, appositamente progettati per forni
 specificati in 2B226a.
-
-92
-
-A.4 PGO
-T:1000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 Nota:
 Il 2B226 non riguarda i forni progettati per il trattamento di
 placchette di semiconduttori.
@@ -6308,10 +6360,13 @@ placchette di semiconduttori.
 2B227
 (N)
 
-Forni di fusione e di colata di metalli, sottovuoto o in A.4 PGO
+Forni di fusione e di colata di metalli, sottovuoto o in
 altra atmosfera controllata, e relative
-T:1000
 apparecchiature, come segue:
+
+A.4 PGO
+T:1000
+
 a) forni ad arco di rifusione e di colata aventi tutte le
 caratteristiche seguenti:
 1. ad elettrodo consumabile di capacità compresa tra
@@ -6327,6 +6382,19 @@ superiori a 1473 K (1200°C).
 c) sistemi di controllo e monitoraggio a calcolatore
 appositamente configurati per i forni specificati in
 2B227a o in 2B227b.
+
+93
+
+946.202.1
+
+Commercio
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 2B228
 (N)
@@ -6359,20 +6427,6 @@ c) mandrini e matrici di formatura di soffietti, per la
 produzione di soffietti a spira singola.
 Nota tecnica:
 In 2B228c i soffietti hanno tutte le caratteristiche seguenti:
-
-93
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 1. diametro interno compreso tra 75 mm e 400 mm;
 2. lunghezza uguale o superiore a 12,7 mm;
 3. profondità della singola spira maggiore di 2 mm e
@@ -6383,8 +6437,8 @@ resistenza.
 2B229
 (N)
 
-Macchine fisse o portatili, orizzontali o verticali, per A.4 PGO
-il bilanciamento centrifugo su più piani, come segue: T:5000
+Macchine fisse o portatili, orizzontali o verticali, per
+il bilanciamento centrifugo su più piani, come segue:
 a) macchine di bilanciamento centrifugo progettate per
 il bilanciamento di rotori flessibili di lunghezza
 uguale o superiore a 600 mm ed aventi tutte le
@@ -6399,11 +6453,27 @@ il bilanciamento di componenti di rotori cilindrici
 cavi ed aventi tutte le caratteristiche seguenti:
 1. diametro del perno uguale o superiore a 75 mm;
 2. capacità di massa compresa tra 0,9 e 23 kg;
+
+94
+
+A.4 PGO
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 3. in grado di bilanciare fino ad uno sbilanciamento
 residuo uguale o inferiore (migliore) di 0,01 kg
 mm/kg per piano e
 4. azionamento a cinghia.
-
 2B230
 (N)
 
@@ -6429,7 +6499,6 @@ l’isteresi e la ripetibilità a temperatura ambiente.
 
 2B231
 (N)
-94
 
 Pompe a vuoto aventi tutte le caratteristiche
 seguenti:
@@ -6437,20 +6506,9 @@ seguenti:
 A.4 PGO
 T:1000
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 a. dimensione della sezione minima di ingresso uguale
 o superiore a 380 mm;
-b. velocità di pompaggio uguale o superiore a 15 m 3/s e
+b. velocità di pompaggio uguale o superiore a 15 m3/s e
 c. in grado di produrre un vuoto finale migliore di 13
 mPa.
 Note tecniche:
@@ -6480,6 +6538,17 @@ chimiche, come segue:
 A.4 PGO
 T:5000
 
+95
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
 a) contenitori per reazioni o reattori, con o senza
 agitatori di volume totale interno (geometrico)
 superiore a 0,1 m3 (100 l) ma inferiore a 20 m3
@@ -6506,17 +6575,6 @@ seguenti:
 2. fluoropolimeri;
 3. vetro (compresi i rivestimenti vetrificati o smaltati
 o rivestiti in vetro);
-95
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 4. nichelio o leghe contenenti in peso più del 40% di
 nichelio;
 5. tantalio o leghe di tantalio;
@@ -6535,6 +6593,21 @@ o rivestiti in vetro);
 4. nichelio o leghe contenenti in peso più del 40% di
 nichelio;
 5. tantalio o leghe di tantalio;
+96
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 6. titanio o leghe di titanio o
 7. zirconio o leghe di zirconio;
 d) scambiatori di calore o unità di condensazione aventi
@@ -6560,22 +6633,6 @@ da trattare costruite con uno dei materiali seguenti:
 1. leghe contenenti in peso più del 25% di nichelio e
 20% di cromo;
 2. fluoropolimeri;
-
-96
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 3. vetro (compresi i rivestimenti vetrificati o smaltati
 o rivestiti in vetro);
 4. grafite;
@@ -6592,6 +6649,18 @@ materiali seguenti:
 20% di cromo o
 2. nichelio o leghe di nichelio contenenti in peso più
 del 40% di nichelio;
+
+97
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
 g) valvole a tenuta multipla che incorporano una porta
 di rivelazione delle perdite, valvole a soffietto,
 valvole di non ritorno o valvole a diaframma aventi
@@ -6620,20 +6689,6 @@ o rivestiti in vetro);
 4. grafite;
 5. nichelio o leghe contenenti in peso più del 40% di
 nichelio;
-
-97
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 6. tantalio o leghe di tantalio;
 7. titanio o leghe di titanio o
 8. zirconio o leghe di zirconio;
@@ -6650,6 +6705,22 @@ dei materiali seguenti:
 e 20% di cromo;
 2. materiali ceramici;
 3. ferrosilicio;
+
+98
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 4. fluoropolimeri;
 5. vetro (compresi i rivestimenti vetrificati o
 smaltati o rivestiti in vetro);
@@ -6676,24 +6747,11 @@ del 40% di nichelio.
 2B351
 (A)
 
-98
-
 Sistemi di monitoraggio di gas tossico, come segue, e
 loro rilevatori dedicati:
 
 A.4 esente
 T:5000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 a) progettati per funzionamento continuo ed utilizzabili
 per la rivelazione di agenti di guerra chimica o di
@@ -6721,6 +6779,17 @@ b) fermentatori, in grado di coltivare microrganismi
 patogeni, virus o di produrre tossine, senza la
 propagazione di aerosol, aventi capacità uguale o
 superiore a 100 litri;
+99
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
 Nota tecnica:
 I fermentatori includono i bioreattori, i chemostati ed i sistemi a
 flusso continuo.
@@ -6741,26 +6810,12 @@ I separatori centrifughi includono i decantatori.
 d) apparecchiature di filtraggio a flusso incrociato (Crossflow) in grado di effettuare la separazione continua
 senza la propagazione di aerosol, aventi le due
 caratteristiche seguenti:
-1. dimensioni uguali o superiori a 5 m 2 e
+1. dimensioni uguali o superiori a 5 m2 e
 2. in grado di realizzare la sterilizzazione in situ;
 e) apparecchiature di disidratazione per congelamento
 sterilizzabili a vapore con capacità del condensatore
 superiore a 50 kg di ghiaccio in 24 ore e inferiore a
 1000 kg di ghiaccio in 24 ore;
-
-99
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 f) apparecchiatura che incorpora o è contenuta in
 alloggiamento di contenimento P3 o P4, come segue:
 1. abiti protettivi interi o spezzati ventilati in modo
@@ -6773,13 +6828,26 @@ flessibili, i contenitori asciutti (dry boxes), le camere
 anaerobiche, le celle a guanti e le cappe a flusso laminare.
 
 g) camere progettate per il confronto aerosol con
-microrganismi o tossine ed aventi una capacità uguale
-o superiore a 1 m3.
+microrganismi o tossine ed aventi una capacità
+uguale o superiore a 1 m3.
 
 2C
 
 Materiali
 Nessuno
+
+100
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
 
 2D
 
@@ -6792,12 +6860,13 @@ Software
 Software, diverso da quello specificato in 2D002, A.4 PGO
 appositamente progettato o modificato per lo T:nessuna
 sviluppo, la produzione o l’utilizzazione di
-apparecchiature specificate nei punti 2A001 o 2B0012B009.
+apparecchiature specificate nei punti 2A001 o
+2B001-2B009.
 
 2D002
 
-Software per dispositivi elettronici, anche integrato in
-un dispositivo o sistema elettronico, che consenta a
+Software per dispositivi elettronici, anche integrato
+in un dispositivo o sistema elettronico, che consenta a
 tali dispositivi o sistemi di operare come unità di
 controllo numerico in grado di eseguire una delle
 seguenti attività:
@@ -6814,32 +6883,21 @@ ed i dati del mandrino per:
 programma dei pezzi per la lavorazione, secondo
 due o più assi, a mezzo di cicli di misura e
 dell’accesso ai dati di base o
+2. il controllo adattivo con più di una variabile fisica
+misurata e trattamento a mezzo di un modello di
+calcolo (strategia) per modificare una o più
+istruzioni di lavorazione per l’ottimizzazione del
+processo.
 
 (W)
 
-100
+Agevolazioni
 
 A.4 PGO
 T:nessuna
 A.4 esente
 T:nessuna
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
-2. il controllo adattivo con più di una variabile fisica
-misurata e trattamento a mezzo di un modello di
-calcolo (strategia) per modificare una o più
-istruzioni di lavorazione per l’ottimizzazione del
-processo.
 Nota:
 Il 2D002 non sottopone ad autorizzazione il software appositamente progettato o modificato per il funzionamento di
 macchine utensili non sottoposte ad autorizzazione dalla
@@ -6863,12 +6921,28 @@ di apparecchiature specificate in 2B204, 2B206,
 T:nessuna
 2B207, 2B209, 2B227 o 2B229.
 
+101
+
+946.202.1
+
+Commercio
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 2D202
 (N)
 
 Software appositamente progettato o modificato per
 lo sviluppo, la produzione o l’utilizzazione delle
 apparecchiature specificate in 2B201.
+
+A.4 PGO
+T:nessuna
 
 2E
 
@@ -6908,10 +6982,6 @@ a) tecnologia per lo sviluppo di grafica interattiva come
 elemento integrato alle unità di controllo numerico
 per la preparazione o la modifica di programmi
 pezzo;
-
-A.4 PGO
-T:nessuna
-
 b) tecnologia per i processi di fabbricazione per la
 lavorazione dei metalli, come segue:
 1. tecnologia per la progettazione di utensili, matrici o
@@ -6919,17 +6989,6 @@ montaggi appositamente progettati per i processi
 seguenti:
 a) formatura superplastica,
 b) saldatura per diffusione o
-101
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 c) stampaggio idraulico ad azione diretta;
 2. dati tecnici consistenti in parametri o metodi di
 processo sotto elencati ed utilizzati per controllare:
@@ -6948,6 +7007,20 @@ c) lo stampaggio idraulico ad azione diretta di
 leghe di alluminio o leghe di titanio:
 1. pressione,
 2. durata del ciclo;
+
+102
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 d) l’addensamento isostatico a caldo di leghe di
 titanio, leghe di alluminio o superleghe:
 1. temperatura,
@@ -6973,22 +7046,6 @@ successiva tavola) su substrati non elettronici
 (specificati nella colonna 2 della successiva tavola),
 con i processi specificati nella colonna 1 della
 successiva tavola e definiti nella Nota tecnica.
-
-102
-
-Agevolazioni
-
-946.202.1
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
 Nota:
 La tavola e la nota tecnica sono riportate dopo il 2E301.
 
@@ -7021,6 +7078,12 @@ tecnologia per l’utilizzazione delle merci specificate in T:nessuna
 A.4 PGO
 T:nessuna
 
+103
+
+946.202.1
+
+Commercio
+
 Tavola –Metodi di deposizione (cfr. 2E003f)
 (I numeri tra parentesi si riferiscono alle note in calce alla presente tavola)
 Processo di rivestimento1)
@@ -7034,6 +7097,8 @@ di vapore di elementi
 chimici (CVD)
 Ceramiche e vetri a bassa
 dilatazione (14)
+
+104
 
 Rivestimento
 3
@@ -7069,20 +7134,6 @@ Carburi,
 Tungsteni,
 Loro miscele (4)
 Strati dielettrici (15)
-103
-
-946.202.1
-
-Processo di rivestimento1)
-1
-
-Commercio
-
-Substrato
-2
-
-Rivestimento
-3
 
 Molibdeno e leghe
 di molibdeno
@@ -7104,6 +7155,16 @@ Diamante
 Carbionio tipo diamante
 (17)
 
+946.202.1
+
+O sul controllo dei beni a duplice impiego
+
+Processo di rivestimento1)
+1
+
+Substrato
+2
+
 B. Deposizione fisica in fase di vapore
 per evaporazione termica (TE-PVD)
 1. Deposizione fiSuperleghe
@@ -7113,7 +7174,8 @@ per fascio
 elettronico
 (EB-PVD)
 
-104
+Rivestimento
+3
 
 Siliciuri legati
 Alluminuri legati (2)
@@ -7166,25 +7228,15 @@ Strati dielettrici (15)
 Boruri
 Berillio
 
-946.202.1
-
-O sul controllo dei beni a duplice impiego
-
-Processo di rivestimento1)
-1
-
-Substrato
-2
-
-Rivestimento
-3
-
 Materiali per finestre
 di sensori (9)
 
 Strati dielettrici (15)
 
 Leghe di titanio (13)
+
+Boruri Nitruri
+
 B. 2. Deposizione
 Ceramiche (19)e vetri a bassa
 fisica in fase
@@ -7195,10 +7247,17 @@ con resistenza,
 assistita da fascio
 ionico (placcatura
 ionica)
-Materiali compositi
-carbonio-carbonio,
-ceramica ed a matrice
-metallica
+
+Strati dielettrici (15)
+Carbonio tipo diamante
+(17)
+
+105
+
+946.202.1
+
+Processo di rivestimento1)
+1
 
 B. 3. Deposizione
 fisica in fase
@@ -7206,10 +7265,18 @@ di vapore (PVD)
 per evaporazione
 a laser
 
-Boruri Nitruri
-Strati dielettrici (15)
-Carbonio tipo diamante
-(17)
+Commercio
+
+Substrato
+2
+
+Rivestimento
+3
+
+Materiali compositi
+carbonio-carbonio,
+ceramica ed a matrice
+metallica
 
 Strati dielettrici (15)
 
@@ -7266,27 +7333,14 @@ di sensori (9)
 Strati dielettrici (15)
 Carbonio tipo diamante
 
-105
-
-946.202.1
-
-Processo di rivestimento1)
-1
-
-Commercio
-
-Substrato
-2
-
-Rivestimento
-3
-
 B. 4. Deposizione fisica Superleghe
 in fase di vapore
 (PVD): scarica ad
 arco catodico
 Polimeri (11) e compositi
 a matrice organica
+
+106
 
 Siliciuri legati
 Alluminuri legati (2)
@@ -7296,6 +7350,19 @@ Carburi
 Nitruri
 Carbonio tipo diamante
 (17)
+
+946.202.1
+
+O sul controllo dei beni a duplice impiego
+
+Processo di rivestimento1)
+1
+
+Substrato
+2
+
+Rivestimento
+3
 
 C. Cementazione
 in cassetta
@@ -7332,7 +7399,8 @@ Zirconi modificati (12)
 Loro miscele (4)
 Nichelio-grafie soggetto
 ad abrasione
-Materiali contenenti Ni-CrAl-soggetti ad abrasione
+Materiali contenenti NiCr-Al-soggetti ad
+abrasione
 Al-Si-Poliestere soggetto
 ad abrasione
 Alluminuri legati (2)
@@ -7356,32 +7424,6 @@ McrAlX (5)
 Zirconi modificati (12)
 Loro miscele (4)
 
-D.Polverizzazione
-a plasma
-
-106
-
-946.202.1
-
-O sul controllo dei beni a duplice impiego
-
-Processo di rivestimento1)
-1
-
-E. Deposizione
-ad impasto
-liquido
-
-F. Deposizione per
-polverizzazione
-catodica
-
-Substrato
-2
-
-Rivestimento
-3
-
 Leghe di titanio (13)
 
 Carburi
@@ -7390,17 +7432,40 @@ Siliciuri
 Alluminuri legati (2)
 Nichelio-grafite soggetto
 ad abrasione
-Materiali contenenti Ni-CrAl soggetti ad abrasione
+Materiali contenenti NiCr-Al soggetti ad
+abrasione
 Al-Si-Poliestere soggetto
 ad abrasione
+
+D.Polverizzazione
+a plasma
+
+107
+
+946.202.1
+
+Commercio
+
+Processo di rivestimento1)
+1
+
+Substrato
+2
+
+Rivestimento
+3
+
+E. Deposizione
+ad impasto
+liquido
 
 Metalli e leghe refrattari
 (8)
 
 Siliciuri fusi
 Alluminuri fusi esclusi
-gli elementi riscaldatori per
-resistenze
+gli elementi riscaldatori
+per resistenze
 
 Materiali compositi
 carbonio-carbonio,
@@ -7442,24 +7507,6 @@ Alluminuri
 Alluminuri legati (2)
 Carburi
 
-107
-
-946.202.1
-
-Processo di rivestimento1)
-1
-
-G.Impiantazione
-ionica
-
-Commercio
-
-Substrato
-2
-
-Rivestimento
-3
-
 Materiali compositi
 carbonio-carbonio,
 ceramica ed a matrice
@@ -7484,9 +7531,36 @@ Nitruro di boro
 
 Molibdeno e leghe
 di molibdeno
-Berillio e leghe di berillio
 
 Strati dielettrici (15)
+
+F. Deposizione per
+polverizzazione
+catodica
+
+108
+
+946.202.1
+
+O sul controllo dei beni a duplice impiego
+
+Processo di rivestimento1)
+1
+
+G.Impiantazione
+ionica
+
+Substrato
+2
+
+Rivestimento
+3
+
+Berillio e leghe di berillio
+
+Boruri
+Strati dielettrici (15)
+Berillio
 
 Materiali per finestre
 di sensori (9)
@@ -7525,10 +7599,6 @@ cementato (16)
 Carburi
 Nitruri
 
-Boruri
-Strati dielettrici (15)
-Berillio
-
 Note della Tavola – metodi di deposizione
 n1. Il termine «processo di rivestimento» comprende sia strati originali, sia riparazione e
 rimessa a nuovo di strati.
@@ -7537,13 +7607,6 @@ stadi nei quali uno o più elementi sono depositati prima o durante l’applicaz
 rivestimento dell’alluminuro anche se questi elementi sono depositati con altro
 processo di rivestimento. Esso non comprende comunque l’uso multiplo dei processi
 di «cementazione in cassetta» in un solo stadio, per realizzare gli alluminuri legati.
-
-108
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
 n3. Il termine «rivestimento di alluminuro modificato con un metallo nobile» comprende
 anche i rivestimenti realizzati in più stadi nei quali uno o più metalli nobili sono
 depositati con altro processo di rivestimento prima della applicazione del rivestimento
@@ -7551,51 +7614,14 @@ dell’alluminuro.
 n4. Il termine «loro miscele» comprende i materiali infiltrati, le composizioni graduate, i
 depositi simultanei e i depositi multistrato e le miscele sono ottenute con uno o più dei
 processi di rivestimento specificati nella tavola.
-n5. «MCrAlX» rappresenta una lega in cui M equivale a cobalto, ferro, nichelio o
-combinazioni di questi elementi, ed X equivale ad afnio, ittrio, silicio tantalio in
-qualsiasi quantità od altre aggiunte intenzionali superiori a 0,01% in peso in
-proporzioni e combinazioni diverse, con l’esclusione:
+n5. «MCrAlX» rappresenta una lega in cui M equivale a cobalto, ferro, nichelio o combinazioni di questi elementi, ed X equivale ad afnio, ittrio, silicio tantalio in qualsiasi
+quantità od altre aggiunte intenzionali superiori a 0,01% in peso in proporzioni e combinazioni diverse, con l’esclusione:
 a) dei rivestimenti di CoCrAlY contenenti meno del 22% in peso di cromo, meno
 del 7% in peso di alluminio e meno del 2% in peso di ittrio;
 b) dei rivestimenti di CoCrAlY contenenti dal 22 al 24% in peso di cromo, dal 10 al
 12% in peso di alluminio e dallo 0,5 allo 0,7% in peso di ittrio o
 c) dei rivestimenti di NiCrAlY contenenti dal 21 al 23% in peso di cromo, dal 10 al
 12% in peso di alluminio e dallo 0,9 all’1,1% in peso di ittrio.
-n6. Il termine «leghe di alluminio», si riferisce a leghe aventi carico di rottura uguale o
-superiore a 190 MPa misurata alla temperatura di 293 K (20°C).
-n7. Il termine «acciaio anticorrosione» si riferisce agli acciai AISI (American Iron and
-Steel Institute) della serie 300 o agli acciai corrispondenti a norme nazionali
-equivalenti.
-n8. Il termine «metalli e leghe refrattari» comprende i metalli seguenti e loro leghe: niobio
-(columbium), molibdeno, tungsteno e tantalio.
-n9. I «materiali per finestre di sensori» sono i seguenti: allumina, silicio, germanio, solfuro
-di zinco, seleniuro di zinco, arseniuro di gallio, diamante, fosfuro di gallio, zaffiro, ed
-i seguenti alogenuri metallici: materiali per finestre di sensori aventi un diametro
-superiore a 40 mm per il fluoruro di zirconio ed il fluoruro di afnio.
-10. La tecnologia relativa alla cementazione in cassetta in una sola fase dei profili
-aerodinamici di un singolo pezzo non è sottoposta ad autorizzazione dalla Categoria 2.
-11. I polimeri sono i seguenti: poliimmidi, poliesteri, polisolfuri, policarbonati e
-poliuretani.
-12. Per «zirconi modificati», si intendono zirconi che hanno subito aggiunte di altri ossidi
-metallici, cioè ossidi di calcio, di magnesio, di ittrio, di afnio, di terre rare, ecc. al fine
-di stabilizzare certe fasi cristallografiche e composizioni di queste fasi. I rivestimenti
-che servono da barriera termica costituiti da zirconi, modificati con l’aiuto di ossido di
-calcio o di magnesio per miscelazione o fusione, non sono sottoposti ad
-autorizzazione.
-13. Le «leghe di titanio» si riferiscono alle leghe utilizzate nel campo aerospaziale, aventi
-carico di rottura uguale o superiore a 900 MPa, misurato a 293 K (20°C).
-14. I «vetri a bassa dilatazione» si riferiscono a vetri aventi un coefficiente di dilatazione
-termico uguale o inferiore a 1×10-7 K-1 misurato a 293 K (20°C).
-15. Gli «strati dielettrici» sono rivestimenti composti da più strati di materiali isolanti nei
-quali le proprietà di interferenza di un assieme di diversi materiali aventi indici di
-rifrazione diversi sono utilizzati per riflettere, trasmettere o assorbire bande differenti
-di lunghezze d’onda. Gli «strati dielettrici» si riferiscono a più di quattro strati
-dielettrici o strati compositi dielettrico/metallo.
-16. Il «carburo di tungsteno» cementato non comprende i materiali per utensili di taglio e
-di formatura consistenti in carburo di tungsteno/(cobalto, nichelio) carburo di titanio/
-(cobalto, nichelio), carburo di cromo/nichelio-cromo e carburo di cromo/nichelio.
-17. La «tecnologia» destinata specificamente a depositare carbonio tipo diamante su una
-delle apparecchiature o uno dei materiali appresso elencati non è sottoposta ad autorizzazione: unità disco e testine magnetiche, lenti in policarbonato per occhiali, apparecchiature per la fabbricazione di articoli monouso, apparecchiature per panifici, val-
 
 109
 
@@ -7603,144 +7629,144 @@ delle apparecchiature o uno dei materiali appresso elencati non è sottoposta ad
 
 Commercio
 
-vole per rubinetti, diaframmi acustici per altoparlanti, componenti per motori di
-automobili, utensili di taglio, matrici di punzonamento/imbutitura, lenti di alta qualità
-progettate per apparecchi fotografici o telescopi, apparecchiature per l’automazione di
-uffici, microfoni o dispositivi medici.
+n6. Il termine «leghe di alluminio», si riferisce a leghe aventi carico di rottura uguale o
+superiore a 190 MPa misurata alla temperatura di 293 K (20°C).
+n7. Il termine «acciaio anticorrosione» si riferisce agli acciai AISI (American Iron and
+Steel Institute) della serie 300 o agli acciai corrispondenti a norme nazionali equivalenti.
+n8. Il termine «metalli e leghe refrattari» comprende i metalli seguenti e loro leghe: niobio
+(columbium), molibdeno, tungsteno e tantalio.
+n9. I «materiali per finestre di sensori» sono i seguenti: allumina, silicio, germanio, solfuro
+di zinco, seleniuro di zinco, arseniuro di gallio, diamante, fosfuro di gallio, zaffiro, ed
+i seguenti alogenuri metallici: materiali per finestre di sensori aventi un diametro superiore a 40 mm per il fluoruro di zirconio ed il fluoruro di afnio.
+10. La tecnologia relativa alla cementazione in cassetta in una sola fase dei profili aerodinamici di un singolo pezzo non è sottoposta ad autorizzazione dalla Categoria 2.
+11. I polimeri sono i seguenti: poliimmidi, poliesteri, polisolfuri, policarbonati e poliuretani.
+12. Per «zirconi modificati», si intendono zirconi che hanno subito aggiunte di altri ossidi
+metallici, cioè ossidi di calcio, di magnesio, di ittrio, di afnio, di terre rare, ecc. al fine
+di stabilizzare certe fasi cristallografiche e composizioni di queste fasi. I rivestimenti
+che servono da barriera termica costituiti da zirconi, modificati con l’aiuto di ossido di
+calcio o di magnesio per miscelazione o fusione, non sono sottoposti ad autorizzazione.
+13. Le «leghe di titanio» si riferiscono alle leghe utilizzate nel campo aerospaziale, aventi
+carico di rottura uguale o superiore a 900 MPa, misurato a 293 K (20°C).
+14. I «vetri a bassa dilatazione» si riferiscono a vetri aventi un coefficiente di dilatazione
+termico uguale o inferiore a 1×10-7 K-1 misurato a 293 K (20°C).
+15. Gli «strati dielettrici» sono rivestimenti composti da più strati di materiali isolanti nei
+quali le proprietà di interferenza di un assieme di diversi materiali aventi indici di rifrazione diversi sono utilizzati per riflettere, trasmettere o assorbire bande differenti di
+lunghezze d’onda. Gli «strati dielettrici» si riferiscono a più di quattro strati dielettrici
+o strati compositi dielettrico/metallo.
+16. Il «carburo di tungsteno» cementato non comprende i materiali per utensili di taglio e
+di formatura consistenti in carburo di tungsteno/(cobalto, nichelio) carburo di titanio/
+(cobalto, nichelio), carburo di cromo/nichelio-cromo e carburo di cromo/nichelio.
+17. La «tecnologia» destinata specificamente a depositare carbonio tipo diamante su una
+delle apparecchiature o uno dei materiali appresso elencati non è sottoposta ad autorizzazione: unità disco e testine magnetiche, lenti in policarbonato per occhiali, apparecchiature per la fabbricazione di articoli monouso, apparecchiature per panifici, valvole per rubinetti, diaframmi acustici per altoparlanti, componenti per motori di automobili, utensili di taglio, matrici di punzonamento/imbutitura, lenti di alta qualità progettate per apparecchi fotografici o telescopi, apparecchiature per l’automazione di uffici, microfoni o dispositivi medici.
 18. Il «carburo di silicio» non comprende i materiali per utensili di taglio e di formatura.
-19. I substrati ceramici elencati nella tavola non comprendono i materiali ceramici
-contenenti il 5% o più in peso di argilla o cemento, sia come costituenti distinti che in
-combinazione.
+19. I substrati ceramici elencati nella tavola non comprendono i materiali ceramici contenenti il 5% o più in peso di argilla o cemento, sia come costituenti distinti che in combinazione.
 
 Note tecniche della Tavola – metodi di deposizione
 I processi specificati nella colonna 1 della tavola sono definiti come segue:
-a) La deposizione in fase di vapore di elementi chimici (CVD) è un processo di
-rivestimento per ricopertura o rivestimento con modifica della superficie per cui un
-metallo, una lega, un materiale composito, un dielettrico o una ceramica è depositato
-su uno strato riscaldato. I gas reagenti sono ridotti o combinati in prossimità del
-substrato provocando il deposito del materiale elementare, della lega o del materiale
-composito sul substrato. L’energia necessaria a questa decomposizione o reazione
-chimica può essere fornita dal calore del substrato, da un plasma a scarica
-luminescente o da una reazione laser.
-Note:
-1. La deposizione in fase di vapore di elementi chimici comprende i processi
-seguenti: deposizione fuori cassetta con flusso di gas diretto, deposizione in fase
-di vapore di elementi chimici ad impulsi (CVD), deposizione termica per
-nucleazione controllata (CNTD), deposizione in fase di vapore di elementi
-chimici migliorato a plasma o assistito da plasma.
-2. Il termine cassetta indica un substrato immerso in una miscela di polveri.
-3. I gas reagenti utilizzati nel processo fuori cassetta sono ottenuti usando le stesse
-reazioni e parametri elementari del processo di cementazione in cassetta, tranne
-per il substrato da rivestire che non è in contatto con la miscela di polveri.
-b) La deposizione fisica in fase di vapore per evaporazione termica (TE-PVD = thermal
-evaporation physical vapour deposition) è un processo di rivestimento per ricopertura
-sotto vuoto con pressione inferiore a 0,1 Pa per cui una sorgente di energia termica è
-utilizzata per la vaporizzazione del materiale di rivestimento. Questo processo dà
-luogo alla condensazione o alla deposizione del materiale evaporato su substrati
-disposti in modo appropriato.
-L’aggiunta di gas alla camera sotto vuoto durante il processo di rivestimento al fine di
-sintetizzare i rivestimenti composti costituisce una variante corrente del processo.
-L’utilizzazione di fasci di ioni o di elettroni o di plasma, per attivare o assistere la
-deposizione del rivestimento è anche una variante corrente di questa tecnica. Si
-possono anche utilizzare strumenti di controllo per misurare nel corso del processo le
-caratteristiche ottiche e lo spessore dei rivestimenti.
-Le tecniche specifiche di deposizione fisica in fase di vapore per evaporazione termica
-sono le seguenti:
-1. La deposizione fisica in fase di vapore per fascio di elettroni impiega un fascio di
-elettroni per riscaldare il materiale costituente il rivestimento e provocarne
-l’evaporazione.
-2. La deposizione fisica in fase di vapore per riscaldamento tramite resistenza
-impiega resistenze elettriche come sorgenti di riscaldamento in grado di produrre
-un flusso controllato ed uniforme di materiali di rivestimento evaporati.
-3. L’evaporazione a laser impiega fasci laser a impulsi o in onda continua per
-vaporizzare il materiale costituente il rivestimento.
-4. La deposizione ad arco catodico impiega un catodo consumabile di materiale
-costituente il rivestimento che emette una scarica ad arco sulla superficie innescata da un contatto momentaneo con la massa. I movimenti controllati della for-
+a) La deposizione in fase di vapore di elementi chimici (CVD) è un processo di rivestimento per ricopertura o rivestimento con modifica della superficie per cui un metallo,
+una lega, un materiale composito, un dielettrico o una ceramica è depositato su uno
+strato riscaldato. I gas reagenti sono ridotti o combinati in prossimità del substrato
+provocando il deposito del materiale elementare, della lega o del materiale composito
 
 110
 
 O sul controllo dei beni a duplice impiego
 
+b)
+
 c)
-
-d)
-
-e)
-
-f)
 
 946.202.1
 
-mazione dell’arco attaccano la superficie del catodo creando un plasma fortemente ionizzato. L’anodo può essere sia un cono fissato sull’estremità del catodo
-tramite un isolatore sia la camera stessa. La polarizzazione del substrato è usata
-per la deposizione fuori della portata visiva.
+sul substrato. L’energia necessaria a questa decomposizione o reazione chimica può
+essere fornita dal calore del substrato, da un plasma a scarica luminescente o da una
+reazione laser.
+Note:
+1. La deposizione in fase di vapore di elementi chimici comprende i processi seguenti: deposizione fuori cassetta con flusso di gas diretto, deposizione in fase
+di vapore di elementi chimici ad impulsi (CVD), deposizione termica per nucleazione controllata (CNTD), deposizione in fase di vapore di elementi chimici migliorato a plasma o assistito da plasma.
+2. Il termine cassetta indica un substrato immerso in una miscela di polveri.
+3. I gas reagenti utilizzati nel processo fuori cassetta sono ottenuti usando le stesse
+reazioni e parametri elementari del processo di cementazione in cassetta, tranne
+per il substrato da rivestire che non è in contatto con la miscela di polveri.
+La deposizione fisica in fase di vapore per evaporazione termica (TE-PVD = thermal
+evaporation physical vapour deposition) è un processo di rivestimento per ricopertura
+sotto vuoto con pressione inferiore a 0,1 Pa per cui una sorgente di energia termica è
+utilizzata per la vaporizzazione del materiale di rivestimento. Questo processo dà
+luogo alla condensazione o alla deposizione del materiale evaporato su substrati disposti in modo appropriato.
+L’aggiunta di gas alla camera sotto vuoto durante il processo di rivestimento al fine di
+sintetizzare i rivestimenti composti costituisce una variante corrente del processo.
+L’utilizzazione di fasci di ioni o di elettroni o di plasma, per attivare o assistere la deposizione del rivestimento è anche una variante corrente di questa tecnica. Si possono
+anche utilizzare strumenti di controllo per misurare nel corso del processo le caratteristiche ottiche e lo spessore dei rivestimenti.
+Le tecniche specifiche di deposizione fisica in fase di vapore per evaporazione termica
+sono le seguenti:
+1. La deposizione fisica in fase di vapore per fascio di elettroni impiega un fascio di
+elettroni per riscaldare il materiale costituente il rivestimento e provocarne
+l’evaporazione.
+2. La deposizione fisica in fase di vapore per riscaldamento tramite resistenza impiega resistenze elettriche come sorgenti di riscaldamento in grado di produrre un
+flusso controllato ed uniforme di materiali di rivestimento evaporati.
+3. L’evaporazione a laser impiega fasci laser a impulsi o in onda continua per vaporizzare il materiale costituente il rivestimento.
+4. La deposizione ad arco catodico impiega un catodo consumabile di materiale costituente il rivestimento che emette una scarica ad arco sulla superficie innescata
+da un contatto momentaneo con la massa. I movimenti controllati della formazione dell’arco attaccano la superficie del catodo creando un plasma fortemente
+ionizzato. L’anodo può essere sia un cono fissato sull’estremità del catodo tramite
+un isolatore sia la camera stessa. La polarizzazione del substrato è usata per la
+deposizione fuori della portata visiva.
 Nota:
 Questa definizione non comprende la deposizione casuale ad arco catodico con
 substrati non polarizzati.
-5. La placcatura ionica è una variante particolare di un processo generale di
-deposizione fisica in fase di vapore per evaporazione termica (TE-PVD) per cui
-una sorgente di ioni o un plasma è utilizzato per ionizzare il materiale da
-depositare; una polarizzazione negativa viene applicata al substrato per facilitare
-l’estrazione dal plasma del materiale da depositare. L’introduzione di materiali
-reagenti, l’evaporazione di solidi all’interno della camera di trattamento e
-l’impiego di strumenti di controllo per misurare nel corso del processo le
-caratteristiche ottiche e lo spessore dei rivestimenti sono varianti ordinarie di
-questo processo.
-La cementazione in cassetta è un processo di rivestimento con modifica della
-superficie o un processo di rivestimento per ricopertura per cui un substrato viene
-immerso in una miscela di polveri (cassetta) comprendente:
-1. le polveri metalliche che devono essere depositate (generalmente alluminio,
-cromo, silicio o combinazioni di questi metalli);
-2. un attivatore (generalmente un sale alogenuro) e
-3. una polvere inerte (più frequentemente allumina).
-Il substrato e la miscela di polveri sono posti in una storta portata ad una temperatura
-compresa tra 1030 K (757 C) e 1375 K (1102 C) per un tempo sufficiente per
-permettere la deposizione del rivestimento.
-La polverizzazione a plasma è un processo di rivestimento per ricopertura per cui un
-cannone (torcia di vaporizzazione) che produce e controlla un plasma, riceve materiali
-di rivestimento sotto forma di polvere o filo, li fa fondere e li proietta su un substrato
-sul quale si forma un rivestimento integralmente aderente. La polverizzazione a
-plasma può essere una polverizzazione a bassa pressione o una polverizzazione a
-grande velocità.
-Note:
-1. Per bassa pressione si intende una pressione inferiore alla pressione atmosferica
-ambiente.
-2. Per grande velocità si intende una velocità del gas in uscita dalla torcia superiore
-a 750 m/s calcolata a 293 K (20°C) e ad una pressione di 0,1 MPa.
-La deposizione ad impasto liquido è un processo di rivestimento con modifica della
-superficie o un processo di rivestimento per ricopertura per cui una polvere di metallo
-o di ceramica, associata ad un legante organico in sospensione in un liquido, viene
-applicata su un substrato tramite spruzzatura, immersione o verniciatura. L’assieme
-viene essiccato all’aria o in forno e poi sottoposto ad un trattamento termico per
-ottenere il rivestimento desiderato.
-La deposizione per polverizzazione catodica è un processo di rivestimento per
-ricopertura, basato sul fenomeno di trasferimento di energia cinetica, per cui gli ioni
-positivi sono accelerati da un campo elettrico e proiettati su una superficie di un
-bersaglio (materiale di rivestimento). L’energia cinetica ottenuta dall’impatto degli
-ioni è sufficiente perché gli atomi della superficie del bersaglio siano liberati per
-depositarsi sul substrato situato in modo adeguato.
-Note:
-1. La tavola si riferisce solo alla deposizione per polverizzazione catodica tramite un
-triodo, un magnetron o un reagente utilizzato per aumentare l’aderenza del
-rivestimento e la velocità di deposizione nonché alla deposizione per
-polverizzazione catodica aumentata con radiofrequenze, utilizzata per permettere
-la vaporizzazione di materiali di rivestimento non metallici.
+5. La placcatura ionica è una variante particolare di un processo generale di deposizione fisica in fase di vapore per evaporazione termica (TE-PVD) per cui una
+sorgente di ioni o un plasma è utilizzato per ionizzare il materiale da depositare;
+una polarizzazione negativa viene applicata al substrato per facilitare l’estrazione
+dal plasma del materiale da depositare. L’introduzione di materiali reagenti,
+l’evaporazione di solidi all’interno della camera di trattamento e l’impiego di
+strumenti di controllo per misurare nel corso del processo le caratteristiche ottiche
+e lo spessore dei rivestimenti sono varianti ordinarie di questo processo.
+La cementazione in cassetta è un processo di rivestimento con modifica della superficie o un processo di rivestimento per ricopertura per cui un substrato viene immerso in
+una miscela di polveri (cassetta) comprendente:
 
 111
 
 946.202.1
 
+1.
+
 Commercio
 
-2.
-
-Fasci ionici a bassa energia (minore di 5 keV) possono essere utilizzati per
-attivare la deposizione.
+le polveri metalliche che devono essere depositate (generalmente alluminio,
+cromo, silicio o combinazioni di questi metalli);
+2. un attivatore (generalmente un sale alogenuro) e
+3. una polvere inerte (più frequentemente allumina).
+Il substrato e la miscela di polveri sono posti in una storta portata ad una temperatura
+compresa tra 1030 K (757 C) e 1375 K (1102 C) per un tempo sufficiente per permettere la deposizione del rivestimento.
+d) La polverizzazione a plasma è un processo di rivestimento per ricopertura per cui un
+cannone (torcia di vaporizzazione) che produce e controlla un plasma, riceve materiali
+di rivestimento sotto forma di polvere o filo, li fa fondere e li proietta su un substrato
+sul quale si forma un rivestimento integralmente aderente. La polverizzazione a plasma può essere una polverizzazione a bassa pressione o una polverizzazione a grande
+velocità.
+Note:
+1. Per bassa pressione si intende una pressione inferiore alla pressione atmosferica
+ambiente.
+2. Per grande velocità si intende una velocità del gas in uscita dalla torcia superiore
+a 750 m/s calcolata a 293 K (20°C) e ad una pressione di 0,1 MPa.
+e) La deposizione ad impasto liquido è un processo di rivestimento con modifica della
+superficie o un processo di rivestimento per ricopertura per cui una polvere di metallo
+o di ceramica, associata ad un legante organico in sospensione in un liquido, viene applicata su un substrato tramite spruzzatura, immersione o verniciatura. L’assieme
+viene essiccato all’aria o in forno e poi sottoposto ad un trattamento termico per ottenere il rivestimento desiderato.
+f) La deposizione per polverizzazione catodica è un processo di rivestimento per ricopertura, basato sul fenomeno di trasferimento di energia cinetica, per cui gli ioni positivi sono accelerati da un campo elettrico e proiettati su una superficie di un bersaglio
+(materiale di rivestimento). L’energia cinetica ottenuta dall’impatto degli ioni è sufficiente perché gli atomi della superficie del bersaglio siano liberati per depositarsi sul
+substrato situato in modo adeguato.
+Note:
+1. La tavola si riferisce solo alla deposizione per polverizzazione catodica tramite un
+triodo, un magnetron o un reagente utilizzato per aumentare l’aderenza del rivestimento e la velocità di deposizione nonché alla deposizione per polverizzazione
+catodica aumentata con radiofrequenze, utilizzata per permettere la vaporizzazione di materiali di rivestimento non metallici.
+2. Fasci ionici a bassa energia (minore di 5 keV) possono essere utilizzati per attivare la deposizione.
 g)mL’impiantazione ionica è un processo di rivestimento con modifica della superficie per
-cui l’elemento da legare è ionizzato, accelerato da un gradiente di potenziale e
-impiantato nella zona superficiale del substrato. Ciò comprende i processi nei quali
+cui l’elemento da legare è ionizzato, accelerato da un gradiente di potenziale e impiantato nella zona superficiale del substrato. Ciò comprende i processi nei quali
 l’impiantazione ionica viene effettuata contemporaneamente alla deposizione fisica in
 fase di vapore per fascio elettronico o alla deposizione per polverizzazione catodica.
+
+112
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
@@ -7754,6 +7780,11 @@ Materiali elettronici
 3A
 
 Sistemi, apparecchiature e componenti
+
+946.202.1
+
+Agevolazioni
+
 Note relative al n. 3A::
 1. La condizione di esportabilità delle apparecchiature,
 dispositivi e componenti descritti in 3A001 o 3A002, tranne
@@ -7773,8 +7804,8 @@ apparecchiature, la condizione di esportabilità dei
 circuiti integrati è allora determinata in 3A001a33A001a9 o in 3A001a12.
 2. Se il circuito integrato è un microcircuito
 microcalcolatore o un microcircuito microcontrollore a
-base di silicio descritto in 3A001a3 avente una lunghezza
-di parola di operando (dati) di 8 bit o meno, la
+base di silicio descritto in 3A001a3 avente una
+lunghezza di parola di operando (dati) di 8 bit o meno, la
 condizione di esportabilità del circuito integrato è
 determinata in 3A001a3.
 
@@ -7788,37 +7819,36 @@ non finite) nelle quali la funzione sia stata determinata,
 deve essere valutata in funzione dei parametri definiti in
 3A001a;
 2. I circuiti integrati comprendono i tipi seguenti:
-– circuiti integrati monolitici ,
-– circuiti integrati ibridi ,
-– circuiti integrati a micropiastrine multiple ,
+– circuiti integrati monolitici,
+– circuiti integrati ibridi,
+– circuiti integrati a micropiastrine multiple,
 – circuiti integrati a film compresi i circuiti integrati di
 silicio su zaffiro,
-– circuiti integrati ottici ;
-
-112
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
+– circuiti integrati ottici;
 
 (W,M)
-
-(W)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 1. circuiti integrati progettati o previsti come circuiti A.4 PGO
 resistenti alle radiazioni per sopportare:
 T:1000
-a) una dose totale di 5 × 10 3 Gy (Si) o più o
-b) un tasso della dose di 5×10 6 Gy (Si)/s o più;
+a) una dose totale di 5 × 103 Gy (Si) o più o
+b) un tasso della dose di 5×106 Gy (Si)/s o più;
+
+113
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+(W)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 2. Microcircuiti microprocessori, microcircuiti
 A.4 esente
 microcalcolatori, microcircuiti microcontrollori,
@@ -7836,9 +7866,10 @@ dell’apparecchiatura nella quale tali circuiti
 integrati saranno usati, processori di trasformata
 rapida di Fourier (FFT, fast Fourier transform),
 memorie di sola lettura cancellabili e
-programmabili elettricamente (EEPROM), memorie
-flash o memorie statiche ad accesso casuale
-(SRAM), aventi una delle caratteristiche seguenti:
+programmabili elettricamente (EEPROM),
+memorie flash o memorie statiche ad accesso
+casuale (SRAM), aventi una delle caratteristiche
+seguenti:
 a) previsti per funzionare ad una temperatura
 ambiente superiore a 398 K
 (125°C);
@@ -7855,10 +7886,6 @@ applicazioni automobilistiche o ferroviarie civili.
 3. Microcircuiti microprocessori, microcircuiti
 microcalcolatori e microcircuiti microcontrollori,
 aventi una qualsiasi delle caratteristiche seguenti:
-
-A.4 esente
-T:1000
-
 Nota:
 Il 3A001a3 comprende i processori di segnali numerici,
 i processori matriciali numerici ed i coprocessori
@@ -7869,23 +7896,26 @@ superiore a 260 Mopt/s (milioni di operazioni
 teoriche al secondo) e unità logica aritmetica
 (ALU) con larghezza di accesso uguale o
 superiore a 32 bit;
+b) fabbricati a partire da un semiconduttore
+composto e funzionanti con frequenza di
+orologio superiore a 40 MHz o
 
-113
+114
 
-946.202.1
+A.4 esente
+T:1000
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
-b) fabbricati a partire da un semiconduttore
-composto e funzionanti con frequenza di
-orologio superiore a 40 MHz o
 c) più di un bus di dati o di istruzioni o di una
 porta di comunicazioni seriali destinata
 all’interconnessione esterna in un processore
@@ -7946,43 +7976,39 @@ inferiore a 0,4 ns;
 A.4 esente
 T:1000
 
-114
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 (W)
 
 8. reti logiche programmabili dall’utilizzatore,
 aventi una delle caratteristiche seguenti:
+
+A.4 esente
+T:1000
+
+115
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 a) numero di porte di conteggio equivalenti
 utilizzabili (equivalent usable gate count)
 superiore a 30000 (porte a 2 ingressi) o
 b) frequenza di commutazione (toggle frequency)
 di stato superiore a 133 MHz;
-
-A.4 esente
-T:1000
-
 (W)
 
 9. circuiti integrati per reti neurali;
 
-A.4 esente
-T:1000
-
 (W)
 
-10. circuiti integrati costruiti su richiesta del cliente,
-A.4 esente
+10. circuiti integrati costruiti su richiesta del cliente, A.4 esente
 per i quali non è conosciuta dal fabbricante né la T:1000
 funzione né la condizione di esportabilità
 dell’apparecchiatura nella quale tali circuiti
@@ -8023,6 +8049,15 @@ Mhz;
 b) componenti a microonde o ad onde millimetriche,
 come segue:
 1. tubi elettronici a vuoto e catodi come segue:
+Nota:
+Il 3A001b1 non sottopone ad autorizzazione i tubi
+progettati o previsti per funzionare nelle bande UIT
+assegnate a frequenze non superiori a 31 GHz.
+
+116
+
+A.4 esente
+T:1000
 
 A.4 esente
 T:1000
@@ -8033,21 +8068,16 @@ T:1000
 A.4 esente
 T:5000
 
-115
-
-946.202.1
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
 
-Nota:
-Il 3A001b1 non sottopone ad autorizzazione i tubi
-progettati o previsti per funzionare nelle bande UIT
-assegnate a frequenze non superiori a 31 GHz.
+946.202.1
+
+Agevolazioni
 
 a) tubi ad onde progressive, ad impulsi o ad onda
 continua, come segue:
@@ -8078,8 +8108,8 @@ aventi una qualsiasi delle caratteristiche
 seguenti:
 1. tempo tra l’accensione e l’emissione
 nominale inferiore a 3 secondi o
-2. in grado di produrre una densità di corrente in
-emissione continua nelle condizioni di
+2. in grado di produrre una densità di corrente
+in emissione continua nelle condizioni di
 funzionamento nominali superiore a 5 A/cm2;
 2. circuiti integrati a microonde o moduli aventi tutte
 le caratteristiche seguenti:
@@ -8091,25 +8121,24 @@ moduli destinati ad apparecchiature progettate o previste
 per funzionare nelle bande UIT assegnate a frequenze
 non superiori a 31 GHz.
 
-116
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 3. transistor a microonde previsti per funzionare a
 frequenze superiori a 31 GHZ;
 4. amplificatori a microonde a semiconduttore, aventi
 una delle caratteristiche seguenti:
+
+117
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 a) frequenze operative superiori a 10,5 GHz ed una
 banda passante istantanea superiore a una
 semi-ottava o
@@ -8134,8 +8163,8 @@ limiti ivi indicati;
 tubi specificati al punto 3A001b e aventi tutte le
 caratteristiche seguenti:
 a) frequenze operative superiori a 3 GHz;
-b) densità media di potenza di uscita superiore a 80
-W/kg e
+b) densità media di potenza di uscita superiore a
+80 W/kg e
 c) volume inferiore a 400 cm3.
 Nota:
 Il 3A001b8 non sottopone ad autorizzazione le
@@ -8144,8 +8173,11 @@ funzionamento in una banda allocata dall’UIT.
 
 (W)
 
-c) dispositivi utilizzanti le onde acustiche, come segue,
+118
+
+c) dispositivi utilizzanti le onde acustiche, come segue, A.4 esente
 e loro componenti appositamente progettati:
+T:5000
 1. dispositivi utilizzanti le onde acustiche di
 superficie (surface acoustic waves) e le onde
 acustiche rasenti (poco profonde) [surface
@@ -8153,27 +8185,22 @@ skimming (shallow bulk) acoustic waves] (cioè
 dispositivi di trattamento del segnale utilizzanti le
 onde elastiche nei materiali ), aventi una qualsiasi
 delle caratteristiche seguenti:
-
-A.4 esente
-T:5000
-
-117
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 a) frequenza portante superiore a 2,5 GHz;
 b) frequenza portante superiore a 1 GHz ma uguale
 o inferiore a 2,5 GHz, avente una delle
 caratteristiche seguenti:
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 1. reiezione del lobo laterale di frequenza
 superiore a 55 dB;
 2. prodotto del ritardo massimo (espresso in ms)
@@ -8202,8 +8229,6 @@ immagini, compresa l’analisi spettrale, la
 correlazione o la convoluzione;
 (W)
 
-118
-
 d) dispositivi o circuiti elettronici contenenti
 A.4 esente
 componenti, fabbricati a partire da materiali
@@ -8213,36 +8238,40 @@ funzionare a temperature inferiori alla temperatura
 critica di almeno uno dei costituenti superconduttori,
 aventi una qualsiasi delle funzioni seguenti:
 1. amplificazione elettromagnetica:
-a) a frequenze uguali o inferiori a 31 GHz con cifra
-di rumore inferiore a 0,5 dB; o
+a) a frequenze uguali o inferiori a 31 GHz con
+cifra di rumore inferiore a 0,5 dB; o
 b) a frequenze superiori a 31 GHz;
+2. commutazione di corrente per circuiti numerici che
+impiegano porte superconduttrici con prodotto del
+ritardo per porta (espresso in secondi) per la
+potenza dissipata per porta (espressa in W)
+inferiore a 10-14 J o
 
-O sul controllo dei beni a duplice impiego
+119
+
+946.202.1
 
 N. Elenco
 (Regime)
 
 (W)
 
+Commercio
+
 Designazione dei beni
 
-946.202.1
-
-Agevolazioni
-
-2. commutazione di corrente per circuiti numerici che
-impiegano porte superconduttrici con prodotto del
-ritardo per porta (espresso in secondi) per la
-potenza dissipata per porta (espressa in W)
-inferiore a 10-14 J o
 3. selezione di frequenza a tutte le frequenze con
 circuiti risonanti aventi fattori Q superiori a
 10 000;
 e) dispositivi ad alta energia, come segue:
-A.4 esente
-T:5000
 1. batterie e generatori fotovoltaici (photovoltaic
 arrays) come segue:
+
+Agevolazioni
+
+A.4 esente
+T:5000
+
 Nota:
 Il 3A001e1 non sottopone ad autorizzazione le batterie il
 cui volume è uguale o inferiore a 27 cm3 (ad es. batterie
@@ -8251,8 +8280,7 @@ standard C o R14).
 a) elementi di batterie e batterie primarie aventi
 «densità di energia» superiore a 480 Wh/kg e
 previsti per funzionare in una gamma di
-temperature da quelle inferiori a 243 K (- -30°C)
-fino a quelle superiori a 343 K (70°C);
+temperature da quelle inferiori a 243 K (- 30°C) fino a quelle superiori a 343 K (70°C);
 b) elementi di batterie ricaricabili e batterie
 ricaricabili aventi «densità di energia» superiore
 a 150 Wh/kg dopo 75 cicli di carica/scarica ad
@@ -8270,35 +8298,34 @@ espressa in ore, al 75% della tensione a circuito aperto
 e dividendo il prodotto ottenuto per la massa totale
 dell’elemento (o della batteria) espressa in kg.
 
+(W,N)
+
 c) mosaici di generatori fotovoltaici qualificati per
 impiego spaziale (space qualified) e resistenti
-alle radiazioni aventi potenza specifica superiore
-a 160 W/m2 ad una temperatura di
+alle radiazioni aventi potenza specifica
+superiore a 160 W/m2 ad una temperatura di
 funzionamento di 301 K (28°C) sotto un flusso
 luminoso di 1 kW/m2 proveniente da un
 filamento di tungsteno portato a 2800 K
 (2527°C);
-
-119
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-(W,N)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 2. condensatori con elevata capacità di immagazzinare A.4 PGO
 energia, come segue:
 T:1000
 Nota:
 Confronta anche 3A201a.
+
+120
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 a) condensatori con cadenza di ripetizione inferiore
 a 10 Hz (condensatori a scarica in un solo colpo
@@ -8345,29 +8372,29 @@ c) previsti per una induzione magnetica superiore a
 superiore a 300 A/mm2;
 (W)
 
-120
-
 f) codificatori di posizione assoluta ad asse primario di
 tipo rotante, aventi una qualsiasi delle caratteristiche
 seguenti:
+1. risoluzione migliore di 1 su 265i000 (risoluzione
+di 18 bit) a fondo scala o
+2. precisione migliore di ± 2,5 secondi d’arco.
 
 A.4 esente
 T:5000
 
-O sul controllo dei beni a duplice impiego
+121
+
+946.202.1
+
+Commercio
 
 N. Elenco
 (Regime)
 
 Designazione dei beni
 
-946.202.1
-
 Agevolazioni
 
-1. risoluzione migliore di 1 su 265i000 (risoluzione
-di 18 bit) a fondo scala o
-2. precisione migliore di ± 2,5 secondi d’arco.
 3A002
 (W)
 
@@ -8419,24 +8446,24 @@ aventi una delle due caratteristiche seguenti:
 a) velocità di trasferimento numerico massima di
 interfaccia superiore a 175 mio bit/s o
 b) qualificati per impiego spaziale;
-121
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 Nota:
 Il 3A002a3 non sottopone ad autorizzazione i registratori
 analogici a nastro magnetico equipaggiati con elettronica
 di conversione HDDR e configurati per registrare solo
 dati numerici.
+
+122
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 4. apparecchiature con velocità di trasferimento
 numerico massimo di interfaccia superiore a 175
@@ -8451,12 +8478,13 @@ a) velocità di digitalizzazione uguale o superiore a
 risoluzione di 10 bit o più e
 b) flusso continuo di 2 Gbit/s o più.
 Nota tecnica:
-Per gli strumenti aventi una architettura a bus parallelo, il
-flusso continuo è la velocità di parola più elevata (word
-rate) moltiplicata per il numero di bit in una parola.
-Il flusso continuo è il flusso più veloce dei dati (data rate)
-che lo strumento può immagazzinare nella memoria di
-massa senza alcuna perdita di informazione mentre
+Per gli strumenti aventi una architettura a bus parallelo,
+il flusso continuo è la velocità di parola più elevata
+(word rate) moltiplicata per il numero di bit in una
+parola.
+Il flusso continuo è il flusso più veloce dei dati (data
+rate) che lo strumento può immagazzinare nella memoria
+di massa senza alcuna perdita di informazione mentre
 assicura la velocità di campionamento e la conversione
 analogico-digitale.
 
@@ -8489,24 +8517,25 @@ derivate o regolate dalla frequenza campione interna
 ed aventi una qualsiasi delle caratteristiche seguenti:
 1. frequenza massima sintetizzata superiore a 31
 GHz;
-122
+2. tempo di commutazione della frequenza, da una
+frequenza selezionata ad un’altra, inferiore a 1 ms
+o
 
-O sul controllo dei beni a duplice impiego
+123
+
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
-2. tempo di commutazione della frequenza, da una
-frequenza selezionata ad un’altra, inferiore a 1 ms
-o
 3. rumore di fase in banda laterale unica (SSB),
-migliore di –(126 + 20 log 10F-20 log10f), espresso
+migliore di –(126 + 20 log10F-20 log10f), espresso
 in dBc/Hz, dove F rappresenta lo spostamento
 espresso in HZ rispetto alla frequenza di
 funzionamento e f la frequenza di funzionamento
@@ -8544,12 +8573,13 @@ T:5000
 
 Nota:
 Il 3A002g1 non sottopone ad autorizzazione i campioni di
-frequenza al rubidio non qualificati per impiego spaziale .
+frequenza al rubidio non qualificati per impiego spaziale.
 
 3A101
 
-Apparecchiature, componenti e dispositivi elettronici,
-diversi da quelli specificati in 3A001, come segue:
+Apparecchiature, componenti e dispositivi
+elettronici, diversi da quelli specificati in 3A001,
+come segue:
 
 (M)
 
@@ -8571,22 +8601,18 @@ contenenti tali acceleratori.
 A.4 PGO
 T:1000
 
-123
+Nota:
+Il 3A101b non specifica le apparecchiature appositamente
+progettate per usi medicali.
 
-946.202.1
+124
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
-
-Agevolazioni
-
-Nota:
-Il 3A101b non specifica le apparecchiature appositamente
-progettate per usi medicali.
 
 3A201
 
@@ -8617,6 +8643,10 @@ interno;
 
 (N)
 
+946.202.1
+
+Agevolazioni
+
 A.4 PGO
 T:1000
 
@@ -8643,7 +8673,8 @@ serie di caratteristiche seguenti:
 
 2.
 
-124
+A.4 PGO
+T:1000
 
 a. aventi una energia di picco dell’acceleratore di
 elettroni uguale o superiore a 500 keV ma inferiore
@@ -8653,37 +8684,37 @@ a. aventi una energia di picco dell’acceleratore di
 elettroni uguale o superiore a 25 MeV e
 b. una potenza di picco superiore a 50 MW .
 
-A.4 PGO
-T:1000
+125
 
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
 Nota:
 Il 3A201c non sottopone ad autorizzazione gli acceleratori
 che sono parti componenti di dispositivi progettati per scopi
-diversi dal fascio elettronico o dalla radiazione a raggi X (ad
-es. microscopi elettronici), e quelli progettati per impieghi
-medicali.
+diversi dal fascio elettronico o dalla radiazione a raggi X
+(ad es. microscopi elettronici), e quelli progettati per
+impieghi medicali.
 Note tecniche:
 1. Secondo il 3A201c, la «cifra di merito» K è definita
 come segue:
-K = 1,7 × 10 3 × V2,65 × Q,
+K = 1,7 × 103 × V2,65 × Q,
 V = l’energia di picco dell’elettrone espressa in
 milioni di eV
-Se la durata dell’impulso del fascio acceleratore
-è inferiore o uguale a 1µs Q è la carica totale
-accelerata espressa in coulomb. Se la durata
-dell’impulso del fascio acceleratore è superiore
-a 1 µs, Q è la carica accelerata massima in 1 µs
+Se la durata dell’impulso del fascio
+acceleratore è inferiore o uguale a 1µs Q è la
+carica totale accelerata espressa in coulomb. Se
+la durata dell’impulso del fascio acceleratore è
+superiore a 1 µs, Q è la carica accelerata
+massima in 1 µs
 Q.= integrale di i rispetto a t scegliendo per t il
 valore più piccolo tra 1 µs e la durata
 dell’impulso del fascio (Q = idt) in cui i è la
@@ -8707,12 +8738,8 @@ fascio a pacchetti.
 
 Variatori di frequenza o generatori aventi tutte le
 caratteristiche seguenti:
-
-A.4 PGO
-T:1000
-
-a) uscita polifase in grado di erogare una potenza uguale
-o superiore a 40 W;
+a) uscita polifase in grado di erogare una potenza
+uguale o superiore a 40 W;
 b) in grado di funzionare in una gamma di frequenze
 comprese tra 600 Hz e 2000 Hz;
 c) distorsione armonica totale migliore (inferiore) del
@@ -8723,11 +8750,14 @@ Nota tecnica:
 I variatori di frequenza in 3A225 sono sconosciuti anche come
 convertitori o invertitori.
 
-125
+126
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio
 
 N. Elenco
 (Regime)
@@ -8739,15 +8769,17 @@ Agevolazioni
 3A226
 (N)
 
-Alimentatori in corrente continua di elevata potenza A.4 PGO
+Alimentatori in corrente continua di elevata potenza
 aventi tutte le caratteristiche seguenti:
+
+A.4 PGO
 T:1000
+
 a) in grado di erogare costantemente per un periodo di 8
 ore, una tensione uguale o superiore a 100 V con
 corrente di uscita uguale o superiore a 500 A e
 b) regolazione della tensione o della corrente migliore
 dello 0,1% per un periodo di 8 ore.
-
 3A227
 (N)
 
@@ -8776,6 +8808,10 @@ più;
 superiore a 100 A e
 4. tempo di ritardo anodico uguale o inferiore a 10
 µs;
+
+A.4 PGO
+T:1000
+
 Nota:
 Il 3a228 comprende i tubi a gas tipo Krytron e i tubi a vuoto
 tipo Spryton.
@@ -8784,8 +8820,8 @@ b) scintillatori pilotati ad impulso aventi tutte le
 caratteristiche seguenti:
 1. tempo di ritardo anodico uguale o inferiore a 15 µs
 e
-2. corrente nominale di picco uguale o inferiore a 500
-A;
+2. corrente nominale di picco uguale o inferiore a
+500 A;
 c) moduli o assiemi con funzioni di commutazione
 rapida aventi tutte le caratteristiche seguenti:
 1. tensione anodica nominale massima superiore a 2
@@ -8793,14 +8829,11 @@ kV;
 2. corrente anodica nominale di picco uguale o
 superiore a 500 A e
 3. tempo di accensione uguale o inferiore a 1 µs.
-126
-
-A.4 PGO
-T:1000
-
-O sul controllo dei beni a duplice impiego
+127
 
 946.202.1
+
+Commercio
 
 N. Elenco
 (Regime)
@@ -8868,20 +8901,22 @@ del 10% a quello del 90%.
 3A231
 (N)
 
-Sistemi generatori di neutroni, compresi i tubi, aventi A.4 PGO
-tutte le caratteristiche seguenti:
+128
+
+Sistemi generatori di neutroni, compresi i tubi,
+aventi tutte le caratteristiche seguenti:
+
+A.4 PGO
 T:1000
 
-127
-
-946.202.1
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -8943,17 +8978,16 @@ sorgenti di ioni:
 a) spettrometri di massa a plasma ad accoppiamento
 induttivo (ICP/MS);
 b) spettrometri di massa con scarica a bagliore (GDMS);
+129
 
-128
-
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
@@ -8965,8 +8999,9 @@ e) spettrometri di massa a fascio molecolare aventi una
 delle caratteristiche seguenti:
 1. dotati di una camera sorgente costruita, placcata o
 rivestita con acciaio inossidabile o molibdeno ed
-aventi una trappola a freddo in grado di raffreddare
-ad una temperatura uguale o inferiore a 193 K (80°C) o
+aventi una trappola a freddo in grado di
+raffreddare ad una temperatura uguale o inferiore a
+193 K (-80°C) o
 2. dotati di una camera sorgente costruita, placcata o
 rivestita con materiali resistenti all’UF6;
 f) spettrometri di massa equipaggiati con una sorgente
@@ -8981,48 +9016,55 @@ produzione
 3B001
 (W)
 
-Apparecchiature per la fabbricazione di dispositivi o A.4 esente
+Apparecchiature per la fabbricazione di dispositivi o
 di materiali semiconduttori, come segue, e loro
-T:5000
 componenti ed accessori appositamente progettati:
+
+A.4 esente
+T:5000
+
 a) apparecchiature per la crescita epitassiale con
 controllo a programma registrato come segue:
 1. apparecchiature in grado di realizzare l’uniformità
 di spessore dello strato entro ±2,5% su una
 distanza di 75 mm o più;
 2. reattori di deposito in fase di vapore di elementi
-chimici organo-metallici (MOCVD [Metal Organic
-Chemical Vapour Deposition]) appositamente
-progettati per la crescita di cristalli semiconduttori
-composti mediante reazione chimica tra materiali
-specificati in 3C003 o 3C004;
+chimici organo-metallici (MOCVD [Metal
+Organic Chemical Vapour Deposition])
+appositamente progettati per la crescita di cristalli
+semiconduttori composti mediante reazione
+chimica tra materiali specificati in 3C003 o
+3C004;
 3. apparecchiature di crescita epitassiale a fascio
 molecolare che utilizzano sorgenti gassose o
 solide;
 b) apparecchiature con controllo a programma
-A.4 PGO
 registrato progettate per l’impiantazione ionica,
-T:5000
 aventi una delle caratteristiche seguenti:
-1. energia del fascio (tensione di accelerazione)
-superiore a 1 MeV;
-129
 
-946.202.1
+130
+
+A.4 PGO
+T:5000
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
 
+1.
 2.
 3.
 4.
 
+946.202.1
+
 Agevolazioni
 
+energia del fascio (tensione di accelerazione)
+superiore a 1 MeV;
 appositamente progettate ed ottimizzate per
 funzionare come un’energia del fascio
 (tensione di accelerazione) inferiore a 2 keV;
@@ -9068,22 +9110,23 @@ e) sistemi centrali a camere multiple di manipolazione di A.4 esente
 placchette a caricamento automatico con controllo a T:5000
 programma registrato aventi tutte le caratteristiche
 seguenti:
-1. interfacce per l’ingresso e l’uscita delle placchette,
-cui devono essere collegate più di due
-apparecchiature di trattamento di semiconduttori e
-130
 
-O sul controllo dei beni a duplice impiego
+131
+
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
+1. interfacce per l’ingresso e l’uscita delle placchette,
+cui devono essere collegate più di due
+apparecchiature di trattamento di semiconduttori e
 2. progettati in modo da formare un sistema integrato
 per il trattamento sequenziale multiplo delle fette in
 un ambiente sotto vuoto;
@@ -9111,7 +9154,8 @@ Nota tecnica:
 la «dimensione dell’elemento di risoluzione minimo» è
 calcolata con la formula seguente:
 Lambda × (fattore K)
-ERM= ––––––––––––––––––––
+ERM=
+––––––––––––––––––––
 apertura numerica
 dove il fattore K = 0,7.
 ERM = dimensione dell’elemento di risoluzione minimo.
@@ -9131,31 +9175,30 @@ c) precisione di sovrapposizione (overlay
 accuracy) migliore di ± 0,20 µs (3 sigma);
 g) maschere e reticoli progettati per i circuiti integrati
 specificati in 3A001;
+132
 
 A.4 esente
 T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+3B002
+(W)
+
+946.202.1
+
+Designazione dei beni
+
+Agevolazioni
 
 h) maschere multistrato con uno strato a spostamento di
 fase.
 
 A.4 esente
 T:5000
-
-131
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
-3B002
-(W)
 
 Apparecchiature di collaudo con controllo a
 programma registrato appositamente progettate per
@@ -9188,7 +9231,8 @@ Il 3B002c non sottopone ad autorizzazione le
 apparecchiature di collaudo appositamente progettate per il
 collaudo di circuiti integrati a microonde destinati ad
 apparecchiature progettate o previste per funzionare nelle
-bande allocate dall’UIT a frequenze non superiori a 31 GHz.
+bande allocate dall’UIT a frequenze non superiori a 31
+GHz.
 
 d) sistemi a fascio elettronico progettati per funzionare a
 valori inferiori o uguali a 3 keV, o sistemi a fascio
@@ -9206,9 +9250,11 @@ elettronici a scansione salvo quando questi siano
 appositamente progettati ed equipaggiati per il controllo
 senza contatto di dispositivi semiconduttori sotto tensione.
 
-132
+133
 
-O sul controllo dei beni a duplice impiego
+946.202.1
+
+Commercio
 
 N. Elenco
 (Regime)
@@ -9225,8 +9271,6 @@ Materiali
 Materiali etero-epitassiali consistenti in un substrato
 con strati multipli sovrapposti ottenuti per crescita
 epitassiale di uno dei seguenti elementi:
-
-946.202.1
 
 Agevolazioni
 
@@ -9275,6 +9319,8 @@ migliorare le prestazioni di sviluppo sia umido che a secco.
 3C003
 (W)
 
+134
+
 Composti organici-inorganici come segue:
 
 A.4 esente
@@ -9286,16 +9332,14 @@ b) composti organici di arsenico, antimonio e fosforo
 aventi una purezza (purezza dell’elemento inorganico)
 superiore al 99,999%.
 
-133
-
-946.202.1
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -9341,6 +9385,13 @@ registrato specificate in 3B.
 Software di progettazione assistita da calcolatore
 (CAD) per dispositivi semiconduttori o circuiti
 integrati, avente una delle caratteristiche seguenti:
+
+A.4 PGO
+T:nessuna
+
+A.4 esente
+T:nessuna
+
 a) regole di progettazione o regole di verifica dei
 circuiti;
 b) simulazione dei circuiti fisicamente schematizzati o
@@ -9364,17 +9415,11 @@ Sono considerati tecnologie le biblioteche, le caratteristiche di
 progettazione o i dati associati per la progettazione di
 dispositivi semiconduttori o di circuiti integrati.
 
-134
-
-A.4 PGO
-T:nessuna
-
-A.4 esente
-T:nessuna
-
-O sul controllo dei beni a duplice impiego
+135
 
 946.202.1
+
+Commercio
 
 N. Elenco
 (Regime)
@@ -9410,8 +9455,8 @@ T:nessuna
 Nota:
 Il 3E001 non sottopone ad autorizzazione la tecnologia per lo
 sviluppo o la produzione di:
-a) transistor a microonde funzionanti a frequenze inferiori a 31
-GHz;
+a) transistor a microonde funzionanti a frequenze inferiori a
+31 GHz;
 b) circuiti integrati specificati in 3A001a3 fino a 3A001a12,
 aventi tutte le caratteristiche seguenti:
 1. impiego di una tecnologia uguale o superiore a 0,7 µm e
@@ -9431,18 +9476,20 @@ Altre tecnologie per lo sviluppo o la produzione di:
 (M)
 
 Tecnologia in conformità alla Nota generale della
-A.4 PGO
-tecnologia, per l’utilizzazione di apparecchiature o di T:nessuna
+tecnologia, per l’utilizzazione di apparecchiature o di
 software specificati in 3A001a1 o 3A001a2, 3A101 o
 3D101.
 
+136
+
 a) dispositivi microelettronici sotto vuoto;
-b) dispositivi semiconduttori a struttura eterogenea quali
-i transistori ad elevata mobilità di elettroni (HEMT
-high electron mobility transistors), i transistori etero
-bipolari (HBT hetero-bipolar transistors), i dispositivi
-a pozzo quantico (quantum well devices) o a super
-reticolo (super lattice devices);
+b) dispositivi semiconduttori a struttura eterogenea
+quali i transistori ad elevata mobilità di elettroni
+(HEMT high electron mobility transistors), i
+transistori etero bipolari (HBT hetero-bipolar
+transistors), i dispositivi a pozzo quantico (quantum
+well devices) o a super reticolo (super lattice
+devices);
 c) dispositivi elettronici superconduttori;
 d) substrati di film di diamante per componenti
 elettronici;
@@ -9454,11 +9501,12 @@ elettronici.
 A.4 PGO
 T:nessuna
 
-135
+A.4 PGO
+T:nessuna
+
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio
 
 N. Elenco
 (Regime)
@@ -9513,7 +9561,7 @@ certificabile a più livelli o di isolamento certificabile
 dell’utilizzatore, o che limitano la compatibilità
 elettromagnetica (EMC), devono essere valutati anche a
 fronte delle caratteristiche di prestazione definite nella
-categoria 5 (parte 2 – Sicurezza dell’informazione ).
+categoria 5 (parte 2 – Sicurezza dell’informazione).
 
 4A
 
@@ -9522,14 +9570,12 @@ Sistemi, apparecchiature e componenti
 4A001
 
 Calcolatori elettronici ed apparecchiature collegate,
-come segue, e loro assiemi elettronici e loro componenti
-appositamente progettati:
+come segue, e loro assiemi elettronici e loro
+componenti appositamente progettati:
 Nota:
 Confronta anche 4A101.
 
 (W,M)
-
-136
 
 a) appositamente progettati per presentare una delle
 A.4 PGO
@@ -9539,14 +9585,16 @@ T:5000
 inferiore a 228 K (-45°C) o superiore a 358 K
 (85°C).
 
-O sul controllo dei beni a duplice impiego
+137
+
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
@@ -9558,9 +9606,9 @@ civili.
 (W)
 
 2. capacità di resistere a livelli di radiazione (radiationhardened) superiori ad uno dei valori seguenti:
-a) dose totale 5×10 3 Gy (Si)
-b) tasso della dose 5×10 6 Gy (Si)/s o
-c) variazione dell’evento singolo 1×10 -7
+a) dose totale 5×103 Gy (Si)
+b) tasso della dose 5×106 Gy (Si)/s o
+c) variazione dell’evento singolo 1×10-7
 errore/bit/giorno
 b) aventi caratteristiche o in grado di svolgere funzioni A.4 PGO
 superiori ai limiti definiti nella categoria 5 (parte 2 – T:5000
@@ -9575,10 +9623,6 @@ dell’utilizzatore e destinati ad uso personale
 
 Calcolatori ibridi, come segue, assiemi elettronici e
 loro componenti appositamente progettati:
-
-A.4 esente
-T:5000
-
 Nota:
 Confronta anche 4A102.
 
@@ -9602,7 +9646,7 @@ b) processori matriciali,
 c) processori numerici di segnale,
 d) processori logici,
 e) apparecchiature per il miglioramento dell’immagine,
-f) apparecchiature per il trattamento del segnale .
+f) apparecchiature per il trattamento del segnale.
 2. La condizione di esportabilità dei calcolatori numerici o
 apparecchiature collegate descritti in 4A003 è determinata
 dalle condizioni di esportabilità di altre apparecchiature o
@@ -9611,16 +9655,19 @@ a) i calcolatori numerici o apparecchiature collegate siano
 essenziali al funzionamento delle altre apparecchiature o
 sistemi;
 
-137
+138
 
-946.202.1
+A.4 esente
+T:5000
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -9637,8 +9684,8 @@ ultime apparecchiature anche se le apparecchiature
 eccedono il criterio di elemento principale.
 2. La condizione di esportabilità di calcolatori numerici
 o apparecchiature collegate per le apparecchiature di
-telecomunicazione è regolata dalla categoria 5 (parte 1
-– Telecomunicazioni).
+telecomunicazione è regolata dalla categoria 5 (parte
+1 – Telecomunicazioni).
 c) la tecnologia relativa ai calcolatori numerici e
 apparecchiature collegate sia determinata dal 4E.
 
@@ -9671,8 +9718,6 @@ per mezzo di software, in modo che una unità centrale di
 trattamento sappia quando l’altra unità centrale è in
 avaria e ne assuma i compiti.
 
-138
-
 b) calcolatori numerici aventi una prestazione teorica
 composita (PTC) superiore a 2000 milioni di
 operazioni teoriche al secondo (Mopt/s);
@@ -9689,21 +9734,23 @@ superi i limiti di cui in 4A003b;
 A.4 PGO
 T:1000
 
-O sul controllo dei beni a duplice impiego
+139
+
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
 Note:
 1. Il 4A003c si applica solo agli assiemi elettronici e
-interconnessioni programmabili che non superano i limiti
-previsti in 4A003b, quando spediti come assiemi
+interconnessioni programmabili che non superano i
+limiti previsti in 4A003b, quando spediti come assiemi
 elettronici non integrati. Ciò non si applica agli assiemi
 elettronici intrinsecamente limitati per la natura della
 loro progettazione, per essere impiegati come
@@ -9763,6 +9810,8 @@ c) calcolatori ottici.
 4A101
 (M)
 
+140
+
 Calcolatori analogici, calcolatori numerici o
 analizzatori differenziali numerici, diversi da quelli
 specificati in 4A001a1, di tipo rinforzato
@@ -9773,11 +9822,9 @@ in 9A004 o nei razzi sonda specificati in 9A104.
 A.4 PGO
 T:5000
 
-139
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio
 
 N. Elenco
 (Regime)
@@ -9827,11 +9874,13 @@ descritte nella categoria 4 è trattata dalla presente categoria.
 4D001
 (W)
 
-Software appositamente progettato o modificato per A.4 PGO
+Software appositamente progettato o modificato per
 lo sviluppo, la produzione o l’utilizzazione di
+apparecchiature o software specificati in 4A001 fino
+a 4A004 o in 4D.
+
+A.4 PGO
 T:nessuna
-apparecchiature o software specificati in 4A001 fino a
-4A004 o in 4D.
 
 4D002
 (W)
@@ -9858,16 +9907,16 @@ b) sistemi esperti o software per motori inferenziali
 (interference engines) di sistemi esperti che
 forniscono entrambi:
 
-140
+141
 
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
@@ -9883,8 +9932,9 @@ seguito dell’utilizzatore e destinato ad uso personale.
 
 d) sistemi operativi appositamente progettati per
 apparecchiature di trattamento in tempo reale che
-garantiscono un tempo di attesa globale di interruzione
-(global interrupt latencytime) inferiore a 20 µs.
+garantiscono un tempo di attesa globale di
+interruzione (global interrupt latencytime) inferiore a
+20 µs.
 
 4E
 
@@ -9934,19 +9984,20 @@ seguenti sono necessarie per il calcolo della PTCdi una aggregazione di elementi
 calcolo (EC):
 1.
 
+142
+
 Calcolare la velocità effettiva di calcolo (V) per ciascun EC.
+
+946.202.1
+
+O sul controllo dei beni a duplice impiego
 
 2.
 
 Applicare l’adattamento della lunghezza di parola (L) alla velocità effettiva
 di calcolo (V) per ottenere una prestazione teorica (PT) per ogni EC.
-141
-
-946.202.1
 
 3.
-
-Commercio
 
 Se esiste più di un elemento di calcolo (EC) combinare le PT risultanti in
 una PTC per l’aggregazione.
@@ -10007,14 +10058,14 @@ Confronta le note X e Y
 Operazioni in virgola fissa
 e virgola mobile
 
-142
-
 Calcolare entrambe
 Vf, Vm
 
+143
+
 946.202.1
 
-O sul controllo dei beni a duplice impiego
+Commercio
 
 Per elementi di calcolo che realizzano:
 
@@ -10062,10 +10113,9 @@ ORX. In questo caso PT = V.
 
 Selezionare il valore massimo di PT ottenuto per:
 ciascun EC soltanto in virgola fissa (Vf)
-ciascun EC soltanto in virgola mobile (V m)
+ciascun EC soltanto in virgola mobile (Vm)
 ciascun EC in virgola fissa e mobile combinate (V)
-ciascun processore logico semplice che non effettui alcuna delle operazioni
-aritmetiche specificate e
+ciascun processore logico semplice che non effettui alcuna delle operazioni aritmetiche specificate e
 ciascun processore logico speciale che non effettui alcuna delle operazioni logiche o
 aritmetiche specificate.
 Operazione 3:
@@ -10075,11 +10125,11 @@ a)
 Per una UCT avente un solo EC:
 PTC = PT
 
-143
+144
+
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio
 
 Nota complementare:
 Per gli EC che eseguono sia operazioni in virgola fissa che in virgola mobile
@@ -10091,20 +10141,16 @@ La PTC per le aggregazioni di più EC funzionanti simultaneamente viene
 calcolata come segue:
 Nota 1:
 Per le aggregazioni che non permettono il funzionamento simultaneo di tutti gli EC,
-deve essere utilizzata la combinazione possibile di EC che fornisce il più elevato
-valore di PTC. La PT di ciascun EC implicato deve essere calcolata al suo valore
-massimo teoricamente possibile prima che la PTC della combinazione venga valutata.
+deve essere utilizzata la combinazione possibile di EC che fornisce il più elevato valore di PTC. La PT di ciascun EC implicato deve essere calcolata al suo valore massimo teoricamente possibile prima che la PTC della combinazione venga valutata.
 Nota complementare:
 Per determinare le combinazioni possibili di EC che funzionano simultaneamente,
-generare una sequenza di istruzioni che dà inizio alle operazioni in EC multipli,
-iniziando con l’EC “più lento” (quello che necessità del maggior numero di cicli per
+generare una sequenza di istruzioni che dà inizio alle operazioni in EC multipli, iniziando con l’EC “più lento” (quello che necessità del maggior numero di cicli per
 completare la sua operazione) e finendo con l’EC “più veloce”. A ciascun ciclo della
 sequenza, la combinazione di EC che è in funzionamento durante quel ciclo, è una
 combinazione possibile. La sequenza dell’istruzione deve tener conto di tutti i vincoli
 hardware e/o architetturali sulle operazioni in sovrapposizione.
 Nota 2:
-Una singola piastrina di circuito integrato o una carta di circuiti integrati può
-contenere più EC.
+Una singola piastrina di circuito integrato o una carta di circuiti integrati può contenere più EC.
 Nota 3:
 Si suppone che esistano operazioni simultanee quando il costruttore del calcolatore
 dichiara in un manuale o in un opuscolo l’esistenza di funzionamento o di esecuzione
@@ -10114,31 +10160,28 @@ I valori di PTC non devono essere aggregati per combinazioni di EC interconnessi
 mediante reti locali, reti geografiche, connessioni/dispositivi condivisi di ingresso/
 uscita, controllori ingresso/uscita e qualsiasi interconnessione di comunicazioni realizzate da software.
 Nota 5:
-I valori di PTC devono essere aggregati per più EC appositamente progettati per
-aumentare le prestazioni mediante aggregazione, funzionamento simultaneo e condivisione di memoria, o combinazioni di EC a memoria multipla, funzionanti simultaneamente ed utilizzanti hardware appositamente progettato.
+I valori di PTC devono essere aggregati per più EC appositamente progettati per aumentare le prestazioni mediante aggregazione, funzionamento simultaneo e condivisione di memoria, o combinazioni di EC a memoria multipla, funzionanti simultaneamente ed utilizzanti hardware appositamente progettato.
 Questa aggregazione non si applica agli assiemi elettronici descritti in 4A003 c.
 PTC = PT1+C2 * PT2 + ... + Cn * PTn,
 dove le PT sono ordinate per valore, per cui PT1 è il valore più elevato, PT2 il valore
-immediatamente inferiore e PTn è il valore più basso di PT. C1 è un coefficiente
-determinato dal peso dell’interconnessione fra gli EC, come segue:
+immediatamente inferiore e PTn è il valore più basso di PT. C1 è un coefficiente determinato dal peso dell’interconnessione fra gli EC, come segue:
 
 1.
 
 Per l’aggregazione di più EC che funzionano simultaneamente e condividono la memoria:
-C2 = C3 = C4 = ... = C n = 0,75
+C2 = C3 = C4 = ... = Cn = 0,75
 Nota:
 Gli EC condividono la memoria se accedono ad una sezione comune di memoria a
 semiconduttori. Tale memoria può includere memoria “cache”, memoria centrale o
-altra memoria interna. I dispositivi di memoria periferica come unità a disco o a
-nastro o dischi RAM non sono inclusi.
+altra memoria interna. I dispositivi di memoria periferica come unità a disco o a nastro o dischi RAM non sono inclusi.
 
-144
+145
 
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 2.
 
-946.202.1
+Commercio
 
 Per più EC o gruppi di EC che non condividono la memoria ed interconnessi
 per mezzo di uno o più canali di dati:
@@ -10146,13 +10189,10 @@ Ci = 0,75 * ki (i = 2,...,32) (confronta nota sotto indicata)
 = 0,60 * ki (i = 33,...,64)
 = 0,45 * ki (i = 65,...,256)
 = 0,30 * ki (i >256)
-il valore di Ci è basato sul numero degli EC e non sul numero dei nodi,
-essendo:
+il valore di Ci è basato sul numero degli EC e non sul numero dei nodi, essendo:
 ki =.min (Si/Kr,1), e
 Kr = fattore di normalizzazione di 20 MByte/s
-Si = somma delle velocità dati massime (espressa in MByte/s) per tutti i
-canali dati connessi all’iesimo EC o gruppo di EC che condividono la
-memoria.
+Si = somma delle velocità dati massime (espressa in MByte/s) per tutti i canali dati connessi all’iesimo EC o gruppo di EC che condividono la memoria.
 Nel calcolare un Ci per un gruppo di EC il numero del primo EC in un
 gruppo determina il particolare limite per Ci.
 Ad esempio:
@@ -10161,15 +10201,14 @@ conterrà EC64, EC65 ed EC66. Il particolare limite per Ci per questo gruppo è
 0,60.
 L’aggregazione (di EC o gruppi di EC) dovrebbe essere considerata a partire
 dal più veloce verso il più lento, cioè: PT1≥PT2≥PT3 ≥ PTn, e nel caso di PTi
-= PTi + 1 dal più grande al più piccolo, cioè: C i3 Ci + 1
+= PTi + 1 dal più grande al più piccolo, cioè: Ci3 Ci + 1
 Nota:
 Il fattore ki non deve essere applicato dal 2° al 12° EC se la PTi dell’EC o gruppo di
 EC è maggiore di 50 Mopt/s; cioè Ci per gli EC da 2 a 12 è 0,75.
 
 Nota W:
 Per un EC pipeline in grado di eseguire almeno una operazione aritmetica o logica
-ogni ciclo di orologio dopo il riempimento del pipeline è possibile definire una
-velocità pipeline. La velocità di calcolo effettiva (V) per tale EC è la più rapida tra
+ogni ciclo di orologio dopo il riempimento del pipeline è possibile definire una velocità pipeline. La velocità di calcolo effettiva (V) per tale EC è la più rapida tra
 velocità pipeline o velocità di esecuzione non pipeline.
 Nota X:
 Per un EC che esegue operazioni aritmetiche multiple di tipo specifico in un ciclo
@@ -10185,11 +10224,11 @@ un ciclo deve essere trattato come due EC, il primo che esegue una addizione in 
 ciclo ed il secondo che esegue una moltiplicazione in un ciclo).
 Se un EC singolo ha sia la funzione scalare che vettoriale, utilizzare il valore del
 tempo di esecuzione più breve.
-145
+146
+
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio
 
 Nota Y:
 Se l’EC non esegue alcuna addizione in virgola mobile o moltiplicazione in virgola
@@ -10197,8 +10236,7 @@ mobile, ma solo divisioni in virgola mobile:
 1
 Vm = –––––––
 tm div
-Se l’EC esegue la funzione reciproca in virgola mobile ma non l’addizione in
-virgola mobile, la moltiplicazione in virgola mobile o la divisione in virgola mobile,
+Se l’EC esegue la funzione reciproca in virgola mobile ma non l’addizione in virgola mobile, la moltiplicazione in virgola mobile o la divisione in virgola mobile,
 allora:
 1
 Vm = –––––––
@@ -10217,14 +10255,11 @@ basandosi su:
 1.
 
 Operazioni pipeline o da registro a registro. Escludere i tempi di esecuzione
-eccezionalmente brevi ottenuti per operazioni su un predeterminato
-operando o più operandi (ad es. moltiplicazione per 0 o per 1). Se non sono
-eseguite operazioni da registro a registro, applicare il paragrafo 2.
+eccezionalmente brevi ottenuti per operazioni su un predeterminato operando o più operandi (ad es. moltiplicazione per 0 o per 1). Se non sono eseguite operazioni da registro a registro, applicare il paragrafo 2.
 
 2.
 
-La più rapida delle operazioni, da registro a memoria o da memoria a
-registro; se anche queste non esistono, applicare allora il paragrafo 3.
+La più rapida delle operazioni, da registro a memoria o da memoria a registro; se anche queste non esistono, applicare allora il paragrafo 3.
 
 3.
 
@@ -10232,8 +10267,7 @@ Operazioni da memoria a memoria.
 
 In ciascuno dai casi sopra indicati, utilizzare il minor tempo di esecuzione certificato
 dal costruttore.
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -10241,6 +10275,9 @@ Designazione dei beni
 
 Telecomunicazioni e sicurezza
 dell’informazione
+
+Agevolazioni
+
 Parte 1 – Telecomunicazioni
 Note della categoria 5, parte 1:
 1. Le condizioni di esportabilità di componenti, laser,
@@ -10249,18 +10286,15 @@ e software appositamente progettati per apparecchiature o
 sistemi di telecomunicazione sono definite nella presente
 categoria.
 
-146
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+147
 
 946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Agevolazioni
 
@@ -10318,6 +10352,7 @@ del fascio.
 2. apparecchiature radio funzionanti nella banda da
 1,5 MHz a 87,5 MHz ed aventi una delle
 caratteristiche seguenti:
+148
 
 A.4 esente
 T:5000
@@ -10325,16 +10360,13 @@ T:5000
 A.4 esente
 T:5000
 
-147
+O sul controllo dei beni a duplice impiego
 
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
+N. Elenco (Regime)
 
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -10385,16 +10417,15 @@ parte dello spettro elettromagnetico e
 d) identificazione dei segnali ricevuti o del tipo di
 trasmettitore o
 
-148
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+149
 
 946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Agevolazioni
 
@@ -10416,7 +10447,7 @@ T:5000
 1. fibre ottiche di lunghezza superiore a 500 m e
 specificate dal costruttore per sopportare un carico
 di rottura al collaudo della messa in opera, uguale
-o superiore a 2x10 9 N/m2;
+o superiore a 2x109 N/m2;
 Nota tecnica:
 Collaudo della messa in opera (proof test): collaudo di
 produzione in linea o fuori linea basato sull’applicazione
@@ -10424,8 +10455,8 @@ dinamica di una data sollecitazione a trazione su una
 fibra, di lunghezza da 0,5 a 3 m ad una velocità di
 spostamento da 2 a 5 m/s, al suo passaggio fra rulli di
 circa 15 cm di diametro. La temperatura ambiente
-nominale è di 293 K (20°C) e l’umidità relativa nominale
-del 40%.
+nominale è di 293 K (20°C) e l’umidità relativa
+nominale del 40%.
 Nota complementare:
 Sono ammesse anche norme nazionali equivalenti per
 effettuare il collaudo della messa in opera.
@@ -10457,22 +10488,21 @@ atterraggio a microonde (MLS).
 5A101
 (M)
 
+150
+
 Apparecchiature di telemetria e di telecomando
 utilizzabili per missili.
 
 A.4 PGO
 T:1000
 
-149
+O sul controllo dei beni a duplice impiego
 
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
+N. Elenco (Regime)
 
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -10506,8 +10536,8 @@ a semiconduttori.
 b) Apparecchiature, e loro componenti o accessori
 appositamente progettati per lo sviluppo di una delle
 seguenti apparecchiature di trasmissione di
-telecomunicazioni o di commutazione con controllo a
-programma registrato.
+telecomunicazioni o di commutazione con controllo
+a programma registrato.
 1. Apparecchiature utilizzanti tecniche numeriche,
 compreso il modo di trasferimento asincrono
 (MTA), progettate per funzionare ad una velocità
@@ -10530,16 +10560,15 @@ di sistemi televisivi commerciali.
 3. Apparecchiature utilizzanti la commutazione ottica.
 4. Apparecchiature radio aventi una delle
 caratteristiche seguenti:
-150
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+151
 
 946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Agevolazioni
 
@@ -10606,16 +10635,15 @@ comunicazione a memoria programmabile:
 procedimento Asynchronous Transfer Mode
 (ATM), sviluppato per un densità complessiva di
 trasmissione digitale superiore a ,5 Gbit/s,
-151
+152
 
-946.202.1
+O sul controllo dei beni a duplice impiego
 
-N. Elenco
-(Regime)
-
-Commercio
+N. Elenco (Regime)
 
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -10640,8 +10668,8 @@ Nota:
 Il sottonumero 5D001d4b non comprende software
 sviluppato o modificato specialmente per
 l’elaborazione di apparecchi sviluppati o modificati
-per essere messi in esercizio delle bande di frequenza
-stabilite dall’UIT.
+per essere messi in esercizio delle bande di
+frequenza stabilite dall’UIT.
 
 5E1
 
@@ -10676,18 +10704,15 @@ subacquei;
 numerici;
 4. tecnologia per lo sviluppo di tecniche di spettro
 esteso o agilità di frequenza (salti di frequenza).
-152
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+153
 
 946.202.1
 
-Agevolazioni
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 c) tecnologia in conformità alla Nota generale della
 tecnologia per lo sviluppo o la produzione di una
@@ -10736,14 +10761,15 @@ qualsiasi banda assegnata dall’UIT.
 comune funzionanti in modo operativo non
 associato o quasi associato.
 
-153
+154
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 
-Commercio
-
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -10809,21 +10835,18 @@ assicurano la sicurezza dell’informazione, come
 segue, e loro altri componenti appositamente
 progettati:
 
-154
-
 A.4 PGO
 T:5000
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+155
 
 946.202.1
 
-Agevolazioni
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Nota:
 Per le apparecchiature di ricezione di sistemi globali di
@@ -10840,8 +10863,8 @@ comprendono la relativa funzione di gestione delle
 chiavi associate.
 2. L’autenticazione comprende tutti gli aspetti del
 controllo di accesso che non prevedono la cifratura di
-archivi o testi, salvo che questi non siano collegati alla
-protezione delle parole d’ordine, dei numeri di
+archivi o testi, salvo che questi non siano collegati
+alla protezione delle parole d’ordine, dei numeri di
 identificazione personali (PIN) o di dati similari al
 fine di prevenire l’accesso non autorizzato.
 3. La crittografia non comprende tecniche di
@@ -10861,7 +10884,7 @@ RSA);
 moltiplicativo di un campo finito di dimensioni
 superiori a 2512 (per es. Diffie-Hellman su Z/pz) o
 3. logaritmi discreti in un gruppo diverso da quelli
-menzionati nel 5A002a1b2, superiore a 2 112 (per es.
+menzionati nel 5A002a1b2, superiore a 2112 (per es.
 Diffie-Hellman su una curva ellittica);
 2. progettati o modificati per effettuare le funzioni
 crittoanalitiche;
@@ -10874,23 +10897,26 @@ elettromagnetica;
 5. progettati o modificati per utilizzare tecniche
 crittografiche per generare il codice di estensione per
 spettro esteso o il codice per il salto di frequenza per i
-sistemi di agilità di frequenza ;
+sistemi di agilità di frequenza;
 6. progettati o modificati per assicurare una sicurezza a più
 livelli o un isolamento dell’utente certificati o
 certificabili ad un livello superiore alla classe B2 della
 norma TCSEC (Trusted Computer System Evaluation
 Criteria) o norma equivalente;
 
-155
+156
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
 
 946.202.1
 
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
+Agevolazioni
 
 7. sistemi di cavi di telecomunicazioni progettati o
 modificati per rivelare intrusioni surrettizie con impiego
@@ -10945,14 +10971,13 @@ non ritrasmesso tra il terminale e la stazione di base)
 sia inferiore a 400m conformemente alle prescrizioni
 del fabbricante.
 
-156
+157
 
-Agevolazioni
+946.202.1
 
-O sul controllo dei beni a duplice impiego
+Commercio
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -10973,8 +10998,6 @@ collaudo;
 specificate in 5A002, 5B002, 5D002 o 5E002,
 comprese le apparecchiature di misura, di
 collaudo, di riparazione o di produzione;
-
-946.202.1
 
 Agevolazioni
 
@@ -11019,14 +11042,11 @@ b) il software che fornisce una qualsiasi delle funzioni delle
 apparecchiature non sottoposte ad autorizzazione nella nota
 del 5A002.
 
-157
+158
 
-946.202.1
+O sul controllo dei beni a duplice impiego
 
-Commercio
-
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -11054,6 +11074,8 @@ Sistemi, apparecchiature e componenti
 (W)
 
 Apparecchiature acustiche:
+
+946.202.1
 
 Agevolazioni
 
@@ -11095,7 +11117,6 @@ b) assicurare precisioni dei dati migliori dello
 il corridoio, come media delle misure
 individuali effettuate all’interno del
 corridoio;
-158
 
 A.4 esente
 T:5000
@@ -11103,14 +11124,15 @@ T:5000
 A.4 esente
 T:5000
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+159
 
 946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Agevolazioni
 
@@ -11145,37 +11167,35 @@ elettrostrittivi, elettrodinamici o idraulici che
 funzionano individualmente o secondo una
 determinata combinazione, aventi una qualsiasi
 delle caratteristiche seguenti:
-
-A.4 esente
-T:5000
-
 Note:
-1. La condizione di esportabilità dei proiettori acustici
-compresi i trasduttori, appositamente progettati per
-altre apparecchiature, è determinata dalle
-condizioni stabilite per quelle altre
+1. La condizione di esportabilità dei proiettori
+acustici compresi i trasduttori, appositamente
+progettati per altre apparecchiature, è determinata
+dalle condizioni stabilite per quelle altre
 apparecchiature.
 2. Il 6A001a1c non sottopone ad autorizzazione le
 sorgenti elettroniche con direzione del suono
 esclusivamente verticale, o le sorgenti di rumore
-meccaniche (ad es. cannoni pneumatici o cannoni a
-vapore) o chimiche (ad es. esplosivi).
+meccaniche (ad es. cannoni pneumatici o cannoni
+a vapore) o chimiche (ad es. esplosivi).
 
 1. «densità di potenza acustica» istantanea
 irradiata superiore a 0,001 mW/mm2
 /Hz per i dispositivi che funzionano su
 frequenze inferiori a 10 kHz;
 
-159
+160
 
-946.202.1
+A.4 esente
+T:5000
 
-N. Elenco
-(Regime)
+O sul controllo dei beni a duplice impiego
 
-Commercio
+N. Elenco (Regime)
 
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -11234,18 +11254,15 @@ diametro o lunghezza inferiore a 20 mm e
 separazione tra gli elementi inferiore a 20
 mm;
 
-160
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+161
 
 946.202.1
 
-Agevolazioni
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 2. aventi uno qualsiasi degli elementi sensibili
 seguenti:
@@ -11276,11 +11293,11 @@ della tensione efficace di uscita riferita ad 1 V,
 quando il sensore dell’idrofono senza preamplificatore
 è situato in un campo acustico ad onde piane con una
 pressione efficace pari a 1 µPa. Per esempio, un
-idrofono con sensibilità di –160 dB (riferiti ad 1 V per
-µPa) fornirà una tensione di uscita di 10 -8 V in tale
-campo, mentre un idrofono con sensibilità di –180 dB
-produrrà una tensione di uscita di 10 -9 V. Pertanto,
-una sensibilità di –160 dB è migliore di una
+idrofono con sensibilità di –160 dB (riferiti ad 1 V
+per µPa) fornirà una tensione di uscita di 10-8 V in
+tale campo, mentre un idrofono con sensibilità di –
+180 dB produrrà una tensione di uscita di 10-9 V.
+Pertanto, una sensibilità di –160 dB è migliore di una
 sensibilità di –180 dB.
 
 b) cortine di idrofoni acustici rimorchiati aventi
@@ -11292,16 +11309,19 @@ superiore a 12,5 m ma inferiore a 25 m e
 progettati o in «grado di essere modificati»
 per funzionare a profondità superiori a 35 m;
 
-161
+162
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
 
 946.202.1
 
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
+Agevolazioni
 
 Nota tecnica:
 Il termine “in grado di essere modificati” di cui al
@@ -11349,18 +11369,15 @@ aventi un dispositivo di rivelazione della
 profondità che può essere regolabile o
 rimosso per funzionare a profondità
 superiori a 35 m o
-162
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+163
 
 946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Agevolazioni
 
@@ -11420,16 +11437,17 @@ spaziale, come segue:
 a) rivelatori a semiconduttori qualificati per
 impiego spaziale, aventi tutte le caratteristiche
 seguenti:
-163
+164
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
 
 946.202.1
 
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
+Agevolazioni
 
 1. risposta di picco nella gamma di lunghezze
 d’onda superiori a 10 nm ma non superiori a
@@ -11443,7 +11461,8 @@ seguenti:
 1. risposta di picco nella gamma di lunghezze
 d’onda superiori a 900 nm ma non superiori a
 1200 nm e
-2. costante di tempo di risposta di 95 ns o meno;
+2. costante di tempo di risposta di 95 ns o
+meno;
 c) rivelatori a semiconduttori qualificati per
 impiego spaziale aventi una risposta di picco
 nella gamma di lunghezze d’onda superiori a
@@ -11475,24 +11494,20 @@ o inferiore.
 
 b) componenti appositamente progettati, come
 segue:
-1. placche a microcanali aventi una spaziatura
-dei fori (da centro a centro) uguale o inferiore
-a 15 µm;
-164
 
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+165
 
 946.202.1
 
-Agevolazioni
+N. Elenco (Regime)
 
+Commercio
+
+Designazione dei beni
+
+1. placche a microcanali aventi una spaziatura
+dei fori (da centro a centro) uguale o inferiore
+a 15 µm;
 2. fotocatodi di arseniuro di gallio (GaAs) o
 arseniuro di gallio-indio (GaInAs);
 3. altri fotocatodi semiconduttori composti
@@ -11507,14 +11522,14 @@ inferiore.
 impiego spaziale, come segue:
 Nota tecnica:
 Gli assiemi di rivelatori ad elementi multipli lineari o a
-mosaico sono chiamati matrici sul piano focale .
+mosaico sono chiamati matrici sul piano focale.
 Note:
 1. Il 6A002a3 comprende gli assiemi fotoconduttori e gli
 assiemi fotovoltaici.
 2. il 6A002a3 non sottopone ad autorizzazione le matrici
 sul piano focale al silicio o le cellule fotoconduttrici
-incapsulate a elementi multipli (non più di 16 elementi) o
-i rivelatori piroelettrici, che utilizzano uno qualsiasi dei
+incapsulate a elementi multipli (non più di 16 elementi)
+o i rivelatori piroelettrici, che utilizzano uno qualsiasi dei
 materiali seguenti:
 a) solfuro di piombo,
 b) solfato di triglicina e varianti,
@@ -11539,22 +11554,26 @@ nella gamma di lunghezze d’onda superiori a
 1050 nm ma non superiori a 1200 nm e
 2. costante di tempo di risposta di 95 ns o
 minore;
+
+166
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 c) matrici sul piano focale non qualificate per
 impiego spaziale aventi elementi individuali con
 risposta di picco nella gamma di lunghezze
 d’onda superiori a 1200 nm ma non superiori a
 30000 nm;
-165
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 b) sensori di immagini monospettrali e sensori di
 immagini multispettrali progettati per applicazioni di
 telerilevamento, aventi una delle caratteristiche
@@ -11565,8 +11584,8 @@ Field Of View) inferiore a 200 µrad o
 lunghezze d’onda superiori a 400 nm ma non
 superiori a 30000 nm e aventi tutte le
 caratteristiche seguenti:
-a) in grado di fornire una uscita di dati di immagini
-in formato numerico e
+a) in grado di fornire una uscita di dati di
+immagini in formato numerico e
 b) aventi una delle caratteristiche seguenti:
 1. qualificati per impiego spaziale o
 2. progettati per impiego avionico, utilizzanti
@@ -11597,6 +11616,19 @@ a) sistemi di rivelazione di intrusioni e di allarme in
 locali industriali o civili, sistemi di controllo o di
 conteggio della circolazione o dei movimenti
 nell’industria;
+
+167
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 b) apparecchiature medicali;
 c) apparecchiature industriali utilizzate per l’ispezione,
 la cernita o l’analisi delle proprietà dei materiali;
@@ -11604,29 +11636,14 @@ d) rivelatori di fiamma per forni industriali;
 e) apparecchiature appositamente progettate per uso di
 laboratorio;
 
-166
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 d) componenti ausiliari speciali per sensori ottici, come
 segue:
 1. raffreddatori criogenici qualificati per impiego
 spaziale,
-2. raffreddatori criogenici non qualificati per impiego
-spaziale aventi una temperatura della sorgente di
-raffreddamento inferiore a 218 K (–55°C), come
-segue:
+2. raffreddatori criogenici non qualificati per
+impiego spaziale aventi una temperatura della
+sorgente di raffreddamento inferiore a 218 K (–
+55°C), come segue:
 a) tipo a ciclo chiuso con tempo medio specificato
 prima del guasto (MTTF, Mean Time To
 Failure), o tempo medio tra due guasti (MTBF,
@@ -11656,10 +11673,24 @@ modificati per impiego subacqueo, confronta 8A002d e
 Nota complementare:
 Confronta anche 6A203.
 
+a) apparecchi da ripresa per strumentazione come
+segue:
+
+168
+
 A.4 PGO
 T:1000
 
-a) apparecchi da ripresa per strumentazione come segue:
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 1. apparecchi da ripresa ad elevata velocità che
 impiegano qualsiasi pellicola dal formato 8 mm
 fino al formato 16 mm compreso, nelle quali la
@@ -11667,18 +11698,6 @@ pellicola avanza in modo continuo durante tutto il
 periodo di registrazione, ed in grado di registrare
 con cadenze superiori a 13i150 fotogrammi al
 secondo;
-
-167
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 Nota:
 Il 6A003a1 non sottopone ad autorizzazione le cineprese
 destinate ad impieghi civili normali.
@@ -11713,10 +11732,23 @@ la telediffusione.
 1. videocamere che contengono sensori a
 semiconduttore, aventi una delle caratteristiche
 seguenti:
-a) più di 4×10 6 pixel attivi per elemento di
+a) più di 4×106 pixel attivi per elemento di
 superficie sensibile a semiconduttore per le
 videocamere monocromatiche (bianco e nero);
-b) più di 4×10 6 pixel attivi per elemento di
+
+169
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
+b) più di 4×106 pixel attivi per elemento di
 superficie sensibile a semiconduttore per le
 videocamere a colori aventi tre elementi di
 superfici sensibile a semiconduttore o
@@ -11726,21 +11758,6 @@ superficie sensibile a semiconduttore;
 2. apparecchi da ripresa a scansione e sistemi di
 apparecchi da ripresa a scansione aventi tutte le
 caratteristiche seguenti:
-168
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 a) insiemi di rivelatori lineari (linear detector
 arrays) con più di 8192 elementi per insieme e
 b) in grado di effettuare una scansione meccanica
@@ -11770,11 +11787,9 @@ e) apparecchiature medicali.
 6A004
 (W)
 
+170
+
 Apparecchiature ottiche
-
-A.4 esente
-
-T:5000
 a) specchi ottici (riflettori), come segue:
 1. specchi deformabili con superfici continue o ad
 elementi multipli, e loro componenti appositamente
@@ -11784,6 +11799,20 @@ cadenze superiori a 100 Hz;
 2. specchi monolitici leggeri, con densità equivalente
 media minore di 30 kg/m2, e peso totale superiore a
 10 kg;
+
+A.4 esente
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 3. strutture leggere di specchi compositi o cellulari con
 densità equivalente media inferiore a 30 kg/m2 e
 peso totale superiore a 2 kg;
@@ -11793,20 +11822,6 @@ in grado di mantenere una planarità (flatness) di
 lambda/2 o migliore (lambda è uguale a 633 nm) ed
 aventi banda passante di controllo superiore a
 100 Hz;
-
-169
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 b) componenti ottici composti di seleniuro di zinco
 A.4 esente
 (ZnSe) o di solfuro di zinco (ZnS) che trasmettono
@@ -11837,6 +11852,10 @@ ottica singola di diametro di 1 m;
 coefficiente di dilatazione termica lineare uguale o
 inferiore a 5x10-6 in ogni direzione coordinata;
 d) apparecchiature ottiche di controllo, come segue:
+
+A.4 PGO
+T:5000
+
 1. appositamente progettate per preservare la forma
 della superficie (surface figure) o l’orientamento
 dei componenti qualificati per impiego spaziale
@@ -11845,31 +11864,26 @@ specificati in 6A004c1 o 6A004c3;
 inseguimento, di stabilizzazione o di allineamento
 di risonatori uguali o superiori a 100 Hz ed una
 precisione di 10 µrad o migliore;
+171
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 3. sospensioni cardaniche aventi tutte le
 caratteristiche seguenti:
 a) una oscillazione massima superiore a 5°;
 b) una banda passante uguale o superiore a
 100 Hz;
-c) errori di puntamento angolari uguali o inferiori a
-200 ×rad e
+c) errori di puntamento angolari uguali o inferiori
+a 200 ×rad e
 d) aventi una delle caratteristiche seguenti:
-
-170
-
-A.4 PGO
-T:5000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 1. lunghezza dell’asse principale o diametro
 superiore a 0,15 m ma non superiore ad 1 m e
 in grado di effettuare accelerazioni angolari
@@ -11903,7 +11917,7 @@ confronta anche 6A205
 
 (W)
 
-(W,N)
+172
 
 a) laser a gas, come segue:
 1. Laser ad eccimeri, aventi una delle caratteristiche
@@ -11917,6 +11931,23 @@ superiore a 1 W;
 b) lunghezza d’onda di uscita superiore a 150 nm
 ma non superiore a 190 nm e aventi una delle
 caratteristiche seguenti:
+
+A.4 esente
+T:5000
+
+A.4 esente
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+(W,N)
+
+(W)
+
+Designazione dei beni
+
 1. energia di uscita superiore a 1,5 J per impulso
 o
 2. potenza di uscita media o in onda continua
@@ -11924,42 +11955,27 @@ superiore a 120 W;
 c) lunghezza d’onda di uscita superiore a 190 nm
 ma non superiore a 360 nm e aventi una delle
 caratteristiche seguenti:
-
-A.4 esente
-T:5000
-
-A.4 esente
-T:5000
-
-A.4 PGO
-T:1000
-
-171
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-(W)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 1. energia di uscita superiore a 10 J per impulso
 o
 2. potenza di uscita media o in onda continua
 superiore a 500 W o
-d) lunghezza d’onda di uscita superiore a 360 nm e A.4 esente
+d) lunghezza d’onda di uscita superiore a 360 nm e
 aventi una delle caratteristiche seguenti:
-T:5000
 1. energia di uscita superiore a 1,5 J per impulso
 o
 2. potenza di uscita media o in onda continua
 superiore a 30 W;
+
+946.202.1
+
+Agevolazioni
+
+A.4 PGO
+T:1000
+
+A.4 esente
+T:5000
+
 Nota:
 Per i laser ad eccimeri appositamente progettati per
 apparecchiature di litografia vedere 3B001.
@@ -11971,8 +11987,6 @@ apparecchiature di litografia vedere 3B001.
 (W)
 
 (W)
-
-172
 
 2. laser a vapore metallico, come segue:
 a) laser a rame (Cu) con potenza di uscita media o
@@ -11989,8 +12003,8 @@ a) energia emessa superiore a 2 J per impulso e
 potenza di picco impulsiva superiore a 5 kW o
 b) potenza di uscita media o in onda continua
 superiore a 5 Kw;
-4. laser ad anidride carbonica (CO 2) aventi una delle
-caratteristiche seguenti:
+4. laser ad anidride carbonica (CO 2) aventi una
+delle caratteristiche seguenti:
 a) potenza di uscita in onda continua superiore a
 15 kW;
 b) energia impulsiva di uscita per durata
@@ -11999,12 +12013,6 @@ caratteristiche seguenti:
 1. potenza di uscita media superiore a 10 kW o
 2. potenza di picco impulsiva superiore a 100
 kW o
-c) energia impulsiva di uscita con durata
-dell’impulso uguale o inferiore a 10 µs e aventi
-una delle caratteristiche seguenti:
-1. energia impulsiva superiore a 5 J per impulso
-o
-2. potenza di uscita media superiore a 2,5 kW;
 
 A.4 PGO
 T:1000
@@ -12020,24 +12028,33 @@ T:5000
 A.4 esente
 T:5000
 
-O sul controllo dei beni a duplice impiego
+173
 
-N. Elenco
-(Regime)
+946.202.1
+
+N. Elenco (Regime)
+
+(W)
 
 (W)
 
 (W)
 
-(W)
+Commercio
 
 Designazione dei beni
 
+c) energia impulsiva di uscita con durata
+dell’impulso uguale o inferiore a 10 µs e aventi
+una delle caratteristiche seguenti:
+1. energia impulsiva superiore a 5 J per impulso
+o
+2. potenza di uscita media superiore a 2,5 kW;
 5. laser chimici come segue:
 a) laser a fluoruro di idrogeno (HF),
 b) laser a fluoruro di deuterio (DF),
 c) laser a trasferimento, come segue:
-1. laser a biossido di iodio (O 2l),
+1. laser a biossido di iodio (O2l),
 2. laser a fluoruro di deuterio – anidride
 carbonica (DF –CO2);
 6. laser a krypton ionizzato o ad argon ionizzato
@@ -12048,20 +12065,6 @@ b) potenza di uscita media o in onda continua
 superiore a 50 W;
 7. altri laser a gas aventi una delle caratteristiche
 seguenti:
-
-946.202.1
-
-Agevolazioni
-
-A.4 esente
-T:5000
-
-A.4 esente
-T:5000
-
-A.4 esente
-T:5000
-
 Nota:
 Il 6A005a7 non sottopone ad autorizzazione i laser ad
 azoto.
@@ -12087,25 +12090,34 @@ caratteristiche seguenti:
 1. energia di uscita superiore a 0,25 J per
 impulso e potenza di picco impulsiva
 superiore a 10 W o
+174
+
+Agevolazioni
+
+A.4 esente
+T:5000
+
+A.4 esente
+T:5000
+
+A.4 esente
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 2. potenza di uscita media o in onda continua
 superiore a 10 W o
 d) lunghezza d’onda di uscita superiore a 1400 nm
 e potenza di uscita media o in onda continua
 superiore a 1 W;
-
-173
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 b) laser a semiconduttore con lunghezza d’onda
 A.4 esente
 inferiore a 950 nm o superiore a 2000 nm, come
@@ -12153,6 +12165,18 @@ e potenza di picco impulsiva superiore a 1 W o
 2. potenza di uscita media o in onda continua
 superiore a 1 W;
 
+175
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 (W,N)
 
 b) lunghezza d’onda di uscita uguale o superiore a A.4 PGO
@@ -12163,20 +12187,7 @@ potenza di picco impulsiva superiore a 20 W o
 2. potenza di uscita media o in onda continua
 superiore a 20 W o
 
-174
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
 (W)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 c) lunghezza d’onda di uscita superiore a 1400 nm e A.4 esente
 aventi una delle caratteristiche seguenti:
@@ -12193,10 +12204,6 @@ transizione atomica.
 (W)
 
 a) laser a vetro drogati al neodimio come segue:
-
-A.4 esente
-T:5000
-
 1. laser Q commutati aventi una delle
 caratteristiche seguenti:
 a) energia di uscita superiore a 20 J per
@@ -12221,9 +12228,20 @@ neodimio con lunghezza d’onda di uscita non
 superiore a 1000 nm o superiore a 1100 nm, confronta
 6A005c2c.
 
+176
+
+A.4 esente
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
 (W)
 
 (W,N)
+
+Designazione dei beni
 
 1. laser Q commutati eccitati ad impulsi, in
 modo bloccato, con durata dell’impulso
@@ -12235,26 +12253,6 @@ c) energia impulsiva superiore a 0,1 J;
 2. laser Q commutati eccitati ad impulsi, con
 durata dell’impulso uguale o superiore ad 1
 ns e aventi una delle caratteristiche seguenti:
-
-A.4 esente
-T:5000
-
-A.4 PGO
-T:5000
-
-175
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 a) uscita monomodo trasverso (single
 transverse mode) aventi una delle
 caratteristiche seguenti:
@@ -12269,21 +12267,33 @@ caratteristiche seguenti:
 2. potenza di uscita media superiore a 2
 kW o
 3. energia impulsiva superiore a 2 J;
+
+946.202.1
+
+Agevolazioni
+
+A.4 esente
+T:5000
+
+A.4 PGO
+T:5000
+
 (W)
 
 3. laser non Q commutati eccitati ad impulsi,
-A.4 esente
 aventi una delle caratteristiche seguenti:
-T:5000
 a) uscita monomodo trasverso (single
 transverse mode) con:
 1. potenza di picco superiore a 500 kW o
-2. potenza di uscita media superiore a 150 W
-o
+2. potenza di uscita media superiore a 150
+Wo
 b) uscita multimodo trasverso (multiple
 transverse mode) con:
 1. potenza di picco superiore ad 1 MW o
 2. potenza media superiore a 2 kW;
+
+A.4 esente
+T:5000
 
 (W)
 
@@ -12296,31 +12306,26 @@ continua superiore a 150 W o
 b) uscita multimodo trasverso (multiple
 transverse mode) con:
 1. potenza di picco superiore a 1 MW o
+
+A.4 esente
+T:5000
+
+177
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 2. potenza di uscita media o in onda
 continua superiore a 2 kW;
 
 (W)
-
-176
-
-c) altri laser non accordabili aventi una delle
-caratteristiche seguenti:
-1. lunghezza d’onda inferiore a 150 nm e aventi
-una delle caratteristiche seguenti:
-a) energia di uscita superiore a 50 mJ per
-impulso e potenza di picco impulsiva
-superiore a 1 W o
-
-A.4 esente
-T:5000
-
-A.4 esente
-T:5000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
 
 (W)
 (W,N)
@@ -12330,8 +12335,15 @@ N. Elenco
 
 (W)
 
-Designazione dei beni
+178
 
+c) altri laser non accordabili aventi una delle
+caratteristiche seguenti:
+1. lunghezza d’onda inferiore a 150 nm e aventi
+una delle caratteristiche seguenti:
+a) energia di uscita superiore a 50 mJ per
+impulso e potenza di picco impulsiva
+superiore a 1 W o
 b) potenza di uscita media o in onda continua
 superiore a 1 W;
 2. lunghezza d’onda di 150 nm o superiore ma
@@ -12364,10 +12376,11 @@ impulso e potenza di picco impulsiva
 superiore ad 1 W o
 b) potenza di uscita media o in onda continua
 superiore ad 1 W;
+d) laser a coloranti ed altri laser a liquido aventi una
+delle caratteristiche seguenti:
 
-946.202.1
-
-Agevolazioni
+A.4 esente
+T:5000
 
 A.4 esente
 T:5000
@@ -12379,10 +12392,19 @@ T:5000
 A.4 esente
 T:5000
 
-d) laser a coloranti ed altri laser a liquido aventi una
 A.4 esente
-delle caratteristiche seguenti:
 T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 1. lunghezza d’onda inferiore a 150 nm e aventi una
 delle caratteristiche seguenti:
 a) energia di uscita superiore a 50 mJ per impulso
@@ -12392,20 +12414,6 @@ superiore ad 1 W;
 2. lunghezza d’onda uguale o superiore a 150 nm ma
 non superiore a 800 nm e aventi una delle
 caratteristiche seguenti:
-
-177
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 a) energia di uscita superiore a 1,5 J per impulso e
 potenza di picco impulsiva superiore a 20 W;
 b) potenza di uscita media o in onda continua
@@ -12442,16 +12450,33 @@ Nota tecnica:
 Il «raffreddamento attivo» è una tecnica di
 raffreddamento per componenti ottici che utilizza fluidi
 in movimento sotto la superficie dei componenti
-(nominalmente a meno di 1 mm sotto la superficie ottica)
-al fine di eliminare il calore dall’ottica.
+(nominalmente a meno di 1 mm sotto la superficie
+ottica) al fine di eliminare il calore dall’ottica.
 
 2. specchi ottici e componenti ottici ed elettro-ottici
 con trasmissione ottica totale o parziale,
 appositamente progettati per essere utilizzati con i
 lasersottoposti ad autorizzazione da 6A005;
+
+179
+
+946.202.1
+
+Commercio
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 (W)
 
 f) apparecchiature ottiche come segue:
+
+A.4 esente
+T:5000
+
 Nota:
 per gli elementi ottici ad apertura comune in grado di
 funzionare nei laser ad elevatissima potenza (SHPL),
@@ -12461,23 +12486,6 @@ confronta l’allegato 3, numero ML23d.
 d’onda (fase) in grado di rilevare almeno 50
 posizioni su un fronte d’onda di fascio aventi una
 delle caratteristiche seguenti:
-
-178
-
-A.4 esente
-T:5000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 a) cadenze di quadro uguali o superiori a 100 Hz e
 discriminazione di fase di almeno il 5% della
 lunghezza d’onda del fascio o
@@ -12503,25 +12511,37 @@ elevatissima potenza.
 (W)
 
 Magnetometri, gradiometri magnetici, gradiometri
-magnetici intrinseci e sistemi di compensazione, e loro
-componenti appositamente progettati, come segue:
+magnetici intrinseci e sistemi di compensazione, e
+loro componenti appositamente progettati, come
+segue:
 Nota:
 Il 6A006 non sottopone ad autorizzazione gli strumenti
 appositamente progettati per effettuare misure biomagnetiche
 per diagnostiche medicali.
 
 a) magnetometri che utilizzano tecnologie di
+A.4 esente
 superconduttori, di pompaggio ottico o della
+T:5000
 precessione nucleare (protoni/Overhauser), aventi un
 livello di rumore (sensibilità), inferiore a (migliore
 di) 0,05 nT valore efficace per radice quadrata di Hz;
 
-A.4 esente
-T:5000
+180
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 b) magnetometri a bobina di induzione aventi un livello A.4 esente
-T:5000
 di rumore(sensibilità) inferiore a (migliore di):
+T:5000
 1. 0,05 nT valore efficace per radice quadrata di Hz a
 frequenze inferiori ad 1 Hz;
 2. 1×10-3 nT valore efficace per radice quadrata di Hz
@@ -12529,20 +12549,6 @@ a frequenze uguali o superiori ad 1 Hz ma non
 superiori a 10 Hz o
 3. 1×10-4 nT valore efficace per radice quadrata di Hz
 a frequenze superiori a 10 Hz;
-
-179
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 c) magnetometri a fibre ottiche aventi un livello di
 rumore (sensibilità) inferiore a (migliore di) 1 nT
 valore efficace per radice quadrata di Hz;
@@ -12576,18 +12582,34 @@ mobili;
 A.4 PGO
 T:5000
 
-A.4 esente
-T:5000
-
-h) sensori elettromagnetici superconduttori, contenenti A.4 PGO
+h) sensori elettromagnetici superconduttori, contenenti
 componenti fabbricati a partire da materiali
-T:5000
 superconduttori:
 1. progettati per funzionare a temperature inferiori
 alla temperatura critica di almeno uno dei loro
 costituenti superconduttori (compresi i dispositivi
-ad effetto Josephson o i dispositivi superconduttori
-ad interferenza quantistica (SQUIDS );
+ad effetto Josephson o i dispositivi
+superconduttori ad interferenza quantistica
+(SQUIDS );
+
+A.4 PGO
+T:5000
+
+A.4 esente
+T:5000
+
+181
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 2. progettati per rivelare variazioni di campo
 elettromagnetico a frequenza di 1 kHz o meno e
 3. aventi una delle caratteristiche seguenti:
@@ -12604,21 +12626,7 @@ o
 d) aventi un coefficiente di temperatura minore
 (più piccolo) di 0,1 quanto/K di flusso
 magnetico.
-
-180
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
 6A007
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 Gravimetri e gradiometri a gravità, come segue:
 Nota: confronta anche 6A107.
@@ -12665,6 +12673,19 @@ Sistemi, apparecchiature ed assiemi radar aventi una A.4 PGO
 delle caratteristiche seguenti e loro componenti
 T:1000
 appositamente progettati:
+
+182
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 Nota:
 Il 6A008 non sottopone ad autorizzazione:
 a) radar secondari di sorveglianza (SSR, Secondary
@@ -12689,17 +12710,6 @@ metà della somma della frequenza di funzionamento
 specificata più elevata e della frequenza di funzionamento
 specificata più bassa.
 
-181
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 c) in grado di funzionare in modo simultaneo su più di
 due frequenze portanti;
 d) in grado di funzionare in modo di apertura sintetica
@@ -12716,6 +12726,16 @@ Nota:
 Il 6A008f non sottopone ad autorizzazione le apparecchiature
 radar di avvicinamento di precisione (PAR, Precision
 Approach Radar) conformi alle norme dell’ICAO;
+
+183
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 g) appositamente progettati per impiego avionico
 (montati su palloni o cellule di aerei) e con capacità
@@ -12745,21 +12765,6 @@ controllo del traffico in rotta e
 4. siano installate in modo permanente;
 c) radar per il rilevamento di palloni meteorologici.
 
-182
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 j. costituiti da radar a laser o da apparecchiature per la
 rilevazione e la misura della distanza a mezzo della
 luce (LIDAR, Light Detection And Ranging), ed
@@ -12774,6 +12779,20 @@ Il 6A008j non sottopone ad autorizzazione le
 apparecchiature LIDAR appositamente progettate per la
 topografia o per l’osservazione meteorologica, compresa la
 rilevazione degli inquinanti atmosferici .
+
+184
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 k) aventi sottosistemi per il trattamento del segnale
 utilizzante la compressione dell’impulso, con una
@@ -12790,8 +12809,8 @@ del successivo passaggio del fascio di antenna;
 Nota:
 Il 6A008l1 non sottopone ad autorizzazione la capacità
 di segnalare allarmi nel caso di traiettorie tra di loro in
-conflitto nei sistemi di controllo del traffico aereo, navale
-o portuale.
+conflitto nei sistemi di controllo del traffico aereo,
+navale o portuale.
 
 2. calcolo della velocità del bersaglio a partire dal
 radar primario avente velocità di scansione non
@@ -12805,20 +12824,6 @@ classificare i bersagli o
 bersagli, provenienti da due o più sensori radar
 interconnessi e geograficamente distribuiti per
 rinforzare e discriminare i bersagli.
-
-183
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 Nota:
 Il 6A008l4 non sottopone ad autorizzazione sistemi,
 apparecchiature o assiemi utilizzati per il controllo del
@@ -12827,15 +12832,30 @@ traffico marittimo.
 6A102
 (M)
 
-Rilevatori resistenti alle radiazioni, diversi di quelli A.4 PGO
-T:1000
+Rilevatori resistenti alle radiazioni, diversi di quelli
 specificati in 6A002, utilizzabili per la protezione
 contro gli effetti nucleari (ad esempio impulso
 elettromagnetico (EMP), raggi X, effetti combinati
-dell’esplosione e del calore), ed utilizzabili per missili,
-progettati o previsti per resistere a livelli di
+dell’esplosione e del calore), ed utilizzabili per
+missili, progettati o previsti per resistere a livelli di
 radiazione uguali o superiori ad una dose di
 radiazione totale di 5×105 rad (Si).
+
+A.4 PGO
+T:1000
+
+185
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 Nota tecnica:
 Ai fini del 6A102 un rilevatore è definito come un dispositivo
 meccanico, elettrico, ottico o chimico che automaticamente
@@ -12886,23 +12906,6 @@ con sistemi di superficie, avionici o con sistemi
 satellitari di navigazione per la misurazione in
 tempo reale sia della posizione che della velocità
 durante il volo;
-
-A.4 PGO
-T:1000
-
-184
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 2. strumentazione radar per la misura della distanza
 (range instrumentation radars), compresi gli
 inseguitori ottici o all’infrarosso associati, avente
@@ -12913,6 +12916,10 @@ b) portata uguale o superiore a 30 km con una
 risoluzione in distanza migliore di 10 m (valore
 efficace);
 c) risoluzione della velocità migliore di 3 m/sec.
+
+A.4 PGO
+T:1000
+
 6A202
 (N)
 
@@ -12922,14 +12929,29 @@ seguenti:
 A.4 PGO
 T:1000
 
+186
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 a) area del fotocatodo superiore a 20 cm2 e
 b) tempo di salita all’anodo inferiore a 1 ns.
 6A203
 (N)
 
-Apparecchi da ripresa e componenti, diversi da quelli A.4 PGO
-specificati in 6A003, come segue:
+Apparecchi da ripresa e componenti, diversi da
+quelli specificati in 6A003, come segue:
+
+A.4 PGO
 T:1000
+
 a) apparecchi da ripresa a specchio rotante
 meccanicamente, come segue, e loro componenti
 appositamente progettati:
@@ -12956,24 +12978,10 @@ inferiori a 50 ns;
 da ripresa di immagini in grado di ottenere tempi
 di esposizione dell’immagine uguale o inferiore a
 50 ns;
-
-185
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 4. tubi per l’immagine e dispositivi per l’immagine
 allo stato solido per essere utilizzati con gli
-apparecchi da ripresa specificati in 6A203b3, come
-segue:
+apparecchi da ripresa specificati in 6A203b3,
+come segue:
 a) tubi intensificatori di immagini focalizzati per
 prossimità aventi il fotocatodo depositato su un
 rivestimento conduttivo trasparente per
@@ -12983,6 +12991,19 @@ b) tubi vidicon di tipo SIT (silicon intensifier
 target) dotati di sistemi veloci che consentono il
 controllo dei fotoelettroni dal fotocatodo prima
 del loro urto sulla placca dei tubi SIT;
+
+187
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 c) otturatori elettro-ottici a cella di Kerr o di
 Pockels o
 d) altri tubi di immagine e dispositivi di immagine
@@ -12993,7 +13014,7 @@ ripresa specificati in 6A203b3;
 c) apparecchi da ripresa televisivi resistenti alle
 radiazioni o loro lenti, appositamente progettati o
 previsti per resistere alle radiazioni ad un livello
-superiore a 50×10 3 Gy (Si) (5×106 rad (Si)) senza
+superiore a 50×103 Gy (Si) (5×106 rad (Si)) senza
 degradazione funzionale.
 Nota:
 Il termine Gy (silicio) si riferisce all’energia in Joules per kg
@@ -13015,23 +13036,6 @@ ad impulsi aventi tutte le caratteristiche seguenti:
 2. potenza di uscita media superiore ad 1 W;
 3. cadenza di ripetizione superiore ad 1 kHz e
 4. durata dell’impulso inferiore a 100 ns.
-
-186
-
-A.4 PGO
-T:1000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 c) oscillatori ed amplificatori laser ad impulsi a
 coloranti accordabili aventi tutte le caratteristiche
 seguenti:
@@ -13048,6 +13052,21 @@ caratteristiche seguenti:
 1. lunghezza d’onda compresa tra 9.000 nm e 11.000
 nm;
 2. cadenza di ripetizione superiore a 250 Hz;
+188
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 3. potenza di uscita media superiore a 500 W e
 4. durata dell’impulso inferiore a 200 ns.
 e) sfasatori Raman quasi idrogeno progettati per
@@ -13090,17 +13109,6 @@ T:1000
 b) trasduttori di pressioni al quarzo per pressioni
 superiori a 10 GPa.
 
-187
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
 6B
 
 Apparecchiature di collaudo, di ispezione e di
@@ -13114,8 +13122,6 @@ a) apparecchiature per la misurazione del fattore di
 riflessione assoluto con una precisione di ± 0,1% del
 valore di riflessione;
 
-Agevolazioni
-
 A.4 esente
 T:5000
 
@@ -13127,6 +13133,18 @@ precisione uguale o inferiore a (migliore di) 2 nm
 rispetto al profilo richiesto.
 Nota:
 Il 6B004 non sottopone ad autorizzazione i microscopi.
+
+189
+
+946.202.1
+
+Commercio
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 6B007
 (W)
@@ -13170,32 +13188,16 @@ Materiali
 
 Materiali per sensori ottici, come segue:
 
+A.4 esente
+a) tellurio elementare (Te) con livelli di purezza uguale o T:5000
+superiore a 99,9995%;
 b) cristalli singoli di tellururo di cadmio-zinco (CdZnTe)
 con contenuto in zinco inferiore al 6% in peso, di
 tellururo di cadmio (CdTe) o di tellururo di mercuriocadmio (HgCdTe) di qualsiasi livello di purezza, e
 relative fette epitassiali.
-188
-
-A.4 esente
-
-a) tellurio elementare (Te) con livelli di purezza uguale o T:5000
-superiore a 99,9995%;
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
 
 6C004
 (W)
-
-Materiali ottici, come segue:
-
-946.202.1
-
-Agevolazioni
 
 A.4 esente
 a) substrati grezzi in seleniuro di zinco (ZnSe) e solfuro T:5000
@@ -13205,12 +13207,27 @@ caratteristiche seguenti:
 1. di volume superiore a 100 cm3 o
 2. di diametro superiore a 80 mm e con spessore
 uguale o superiore a 20 mm;
+Materiali ottici, come segue:
+
 b) cristalli piriformi grezzi (boules) costituiti dai materiali
 elettro-ottici seguenti:
 1. arseniato di potassio titanile (KTA),
 2. seleniuro di gallio-argento (AgGaSe 2),
-3. seleniuro di tallio-arsenico (TI 3AsSe3, anche
+3. seleniuro di tallio-arsenico (TI3AsSe3, anche
 conosciuto come TAS);
+
+190
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 c) materiali ottici non lineari, aventi tutte le
 caratteristiche seguenti:
 1. suscettibilità del terzo ordine (chi 3) uguale o
@@ -13220,8 +13237,8 @@ d) substrati grezzi di carburo di silicio o di materiali di
 deposito berillio/berillio (Be/Be) di diametro o di
 dimensione dell’asse principale superiore a 300 mm;
 e) vetro, compresa la silice fusa, il vetro fosfatato, il
-vetro fluorofosfatato, il fluoruro di zirconio (ZrF 4) ed
-il fluoruro di afnio (HfF 4) aventi tutte le
+vetro fluorofosfatato, il fluoruro di zirconio (ZrF4) ed
+il fluoruro di afnio (HfF4) aventi tutte le
 caratteristiche seguenti:
 1. concentrazione ione idrossile (OH-) inferiore a 5
 ppm,
@@ -13232,7 +13249,6 @@ f) materiali di diamanti sintetici con tasso di
 assorbimento inferiore a 10-5 cm-1 per lunghezze
 d’onda superiori a 200 nm ma non superiori a 14i000
 nm.
-
 6C005
 (W)
 
@@ -13241,20 +13257,6 @@ Materiali cristallini sintetici ospiti per laser sotto forma
 grezza, come segue:
 a) zaffiro drogato al titanio,
 b) alessandrite.
-
-A.4 esente
-T:5000
-
-189
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
 
 6D
 
@@ -13277,13 +13279,34 @@ T:nessuna
 
 6D003
 
-Altri software, come segue:
+ltri software, come segue:
 A.4 PGO
 a) acustica
 T:nessuna
 1. software appositamente progettato per la formazione
 di fasci acustici destinato al trattamento in tempo
 reale di dati acustici per la ricezione passiva mediante l’impiego di cortine di idrofoni rimorchiati;
+
+(W)
+
+A.4 esente
+T:5000
+
+A.4 PGO
+T:nessuna
+
+191
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 2. codice sorgente per il trattamento in tempo reale di
 dati acustici per la ricezione passiva mediante
 l’impiego di cortine di idrofoni rimorchiati;
@@ -13296,14 +13319,6 @@ di baia;
 dati acustici per la ricezione passiva mediante
 l’impiego di sistemi di cavi di profondità o di baia
 (bottom or bay cable systems).
-
-(W)
-
-Agevolazioni
-
-A.4 PGO
-T:nessuna
-
 b) magnetometro
 A.4 esente
 1. software appositamente progettato per sistemi di
@@ -13317,27 +13332,12 @@ software appositamente progettato per la correzione di T:nessuna
 influenze dinamiche di gravimetri o gradiometri a
 gravità;
 d) radar
-1. programmi di software applicativo per il controllo
+A.4 esente
+1. programmi di software applicativo per il controllo T:nessuna
 del traffico aereo situati in calcolatori di uso
 generale installati in centri di controllo del traffico
 aereo ed in grado di effettuare una delle funzioni
 seguenti:
-190
-
-A.4 esente
-T:nessuna
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 a) trattare e visualizzare più di 150 tracce di sistema
 simultanee o
 b) accettare i dati relativi ai bersagli radar
@@ -13351,6 +13351,19 @@ orientabile elettronicamente specificate in
 b) risultanti in un tracciato dell’antenna avente un
 «livello medio dei lobi laterali» di oltre 40 dB al
 di sotto del picco del livello del fascio principale.
+
+192
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 Nota tecnica:
 Il «livello medio dei lobi laterali» di cui in 6D003d2b è
 misurato sull’intera matrice esclusi l’estensione angolare
@@ -13417,12 +13430,23 @@ T:nessuna
 Nota:
 Confronta anche 2E003f.
 
-191
+2. tecnologie di fabbricazione per materiali ottici che
+utilizzano tecniche di tornitura a punta di diamante
+singola (SPDT, Single-Point Diamond Turning),
+in grado di produrre precisioni di finitura della
+superficie migliori di 10 nm valore efficace su
+superfici non piane superiori a 0,5 m2;
+b) tecnologia necessaria allo sviluppo, alla produzione,
+o all’utilizzazione di strumenti di diagnostica o di
+bersagli appositamente progettati per gli impianti di
+prova per il collaudo di laser ad elevatissima potenza
+o per il collaudo o la valutazione di materiali irradiati
+da fasci di laser ad elevatissima potenza;
+193
 
 946.202.1
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Commercio
 
@@ -13430,18 +13454,6 @@ Designazione dei beni
 
 Agevolazioni
 
-2. tecnologie di fabbricazione per materiali ottici che
-utilizzano tecniche di tornitura a punta di diamante
-singola (SPDT, Single-Point Diamond Turning), in
-grado di produrre precisioni di finitura della
-superficie migliori di 10 nm valore efficace su
-superfici non piane superiori a 0,5 m 2;
-b) tecnologia necessaria allo sviluppo, alla produzione,
-o all’utilizzazione di strumenti di diagnostica o di
-bersagli appositamente progettati per gli impianti di
-prova per il collaudo di laser ad elevatissima potenza
-o per il collaudo o la valutazione di materiali irradiati
-da fasci di laser ad elevatissima potenza;
 c) tecnologia necessaria allo sviluppo o alla produzione
 di sonde a magnetometro (fluxgate magnetometers) o
 di sistemi di sonde a magnetometro aventi una delle
@@ -13465,9 +13477,9 @@ A.4 PGO
 T:nessuna
 
 Nota:
-Il 6E101 sottopone ad autorizzazione soltanto la tecnologia per
-le apparecchiature specificate in 6A008 quando progettate per
-applicazioni avioniche ed utilizzabili in missili.
+Il 6E101 sottopone ad autorizzazione soltanto la tecnologia
+per le apparecchiature specificate in 6A008 quando progettate
+per applicazioni avioniche ed utilizzabili in missili.
 
 6E201
 (N)
@@ -13485,26 +13497,13 @@ Materiale avionico e di navigazione
 7A
 
 Sistemi, apparecchiature e componenti
-Nota:
-1. Per i piloti automatici per veicoli sottomarini, confronta la
-categoria 8. Per i radar confronta la categoria 6.
-
-192
 
 A.4 PGO
 T:nessuna
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
+Nota:
+1. Per i piloti automatici per veicoli sottomarini, confronta la
+categoria 8. Per i radar confronta la categoria 6.
 2. Per le apparecchiature di navigazione inerziale per navi o
 sommergibili, confronta allegato 3.
 
@@ -13515,21 +13514,33 @@ Accelerometri progettati per essere utilizzati in
 sistemi di navigazione inerziale o sistemi di guida ed
 aventi una delle caratteristiche seguenti, e loro
 componenti appositamente progettati:
-
-A.4 PGO
-T:1000
-
 Nota:
 Confronta anche 7A101.
 
 a) stabilità di polarizzazione (bias stability) inferiore a
 (migliore di) 130 µg*) in rapporto ad un valore di
 calibrazione fisso su un periodo di un anno;
+
+194
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 b) stabilità del fattore di scala inferiore a (migliore di)
 130 ppm in rapporto ad un valore di calibrazione
 fisso su un periodo di un anno o
 c) specificati per funzionare a livelli di accelerazione
-lineare superiori a 100 g *).
+lineare superiori a 100 g*).
 7A002
 (W,M)
 
@@ -13552,36 +13563,22 @@ inferiori a 10 g*) o
 per funzionare a livelli di accelerazione lineare da
 10 g*) a 100 g*) compreso o
 b) specificati per funzionare a livelli di accelerazione
-lineare superiori a 100 g *).
+lineare superiori a 100 g*).
 7A003
 (W,M)
 
 Sistemi di navigazione inerziale (cardanici e
-A.4 PGO
-vincolati) ed apparecchiature inerziali progettati per T:1000
+vincolati) ed apparecchiature inerziali progettati per
 aeromobili, veicoli terrestri o veicoli spaziali per
 l’assetto, la guida o il controllo, aventi una delle
 caratteristiche seguenti, e loro componenti
 appositamente progettati:
+
+A.4 PGO
+T:1000
+
 Nota:
 Confronta anche 7A103.
-
-*)
-
-g=accelerazione di gravità (9,81 m/sec2)
-
-193
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
 
 a) errore di navigazione (solo inerziale) dopo un
 normale allineamento di 0,8 miglia nautiche per ora
@@ -13592,12 +13589,29 @@ I parametri di cui al 7A003a sono applicabili in presenza di
 una qualsiasi delle seguenti condizioni ambientali:
 1. vibrazione casuale di ingresso (input random vibration)
 con una grandezza globale di 7,7 g*) valore efficace nella
-prima mezz’ora ed una durata di collaudo totale di un’ora
-e mezzo per asse in ciascuno die tre assi perpendicolari
-se la vibrazione casuale è conforme alle caratteristiche
-seguenti:
+prima mezz’ora ed una durata di collaudo totale di
+un’ora e mezzo per asse in ciascuno die tre assi
+perpendicolari se la vibrazione casuale è conforme alle
+caratteristiche seguenti:
+
+*)
+
+g=accelerazione di gravità (9,81 m/sec2)
+
+195
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 a) valore costante di densità spettrale di potenza (PSD)
-di 0,04 g 2/Hz in un intervallo di frequenze comprese
+di 0,04 g2/Hz in un intervallo di frequenze comprese
 tra 15 e 1000 Hz e
 b) attenuazione della densità spettrale di potenza con
 frequenze comprese tra 0,04 g2/Hz e 0,01 g2/Hz in un
@@ -13608,7 +13622,7 @@ intervallo di frequenze comprese tra 1000 e 2000 Hz o
 ai precedenti punti 1 o 2.
 
 b) specificati per funzionare a livelli di accelerazione
-lineare superiori a 10 g *).
+lineare superiori a 10 g*).
 Nota:
 Il 7A003 non sottopone ad autorizzazione i sistemi di
 navigazione inerziale omologati per essere utilizzati su
@@ -13634,13 +13648,30 @@ Apparecchiature di ricezione di sistemi globali di
 navigazione via satellite (GPS o GLONASS) aventi
 una delle caratteristiche seguenti, e loro componenti
 appositamente progettati:
+
+A.4 PGO
+T:1000
+
 Nota:
 Confronta anche 7A105.
 
 a) uso di decrittografia o
+b) antenna audio-adattiva (null-steerable).
+7A006
+(W,M)
+
+Altimetri avionici funzionanti su frequenze diverse
+da quelle tra 4,2 e 4,4 GHz compresa, ed aventi una
+delle caratteristiche seguenti:
+Nota:
+Confronta anche 7A106.
+
+a) controllo della potenza irradiata o
+b) uso della modulazione a spostamento di fase.
+
 *)
 
-194
+196
 
 g=accelerazione di gravità (9,81 m/sec2).
 
@@ -13649,31 +13680,14 @@ T:1000
 
 O sul controllo dei beni a duplice impiego
 
-N. Elenco
-(Regime)
+946.202.1
+
+N. Elenco (Regime)
 
 Designazione dei beni
 
-946.202.1
-
 Agevolazioni
 
-b) antenna audio-adattiva (null-steerable).
-7A006
-(W,M)
-
-Altimetri avionici funzionanti su frequenze diverse
-da quelle tra 4,2 e 4,4 GHz compresa, ed aventi una
-delle caratteristiche seguenti:
-
-A.4 PGO
-T:1000
-
-Nota:
-Confronta anche 7A106.
-
-a) controllo della potenza irradiata o
-b) uso della modulazione a spostamento di fase.
 7A007
 (W)
 
@@ -13704,14 +13718,17 @@ appositamente progettati.
 7A101
 (M)
 
-Accelerometri, diversi da quelli specificati in 7A001, A.4 PGO
-T:1000
+Accelerometri, diversi da quelli specificati in 7A001,
 con soglia di 0,05 g*) o inferiore, o con errore di
 linearità inferiore allo 0,25% del valore di uscita a
 fondo scala o entrambi, progettati per l’utilizzazione
 nei sistemi di navigazione inerziale o nei sistemi di
 guida di qualsiasi tipo e loro componenti
 appositamente progettati.
+
+A.4 PGO
+T:1000
+
 Nota:
 Il 7A101 non specifica gli accelerometri appositamente
 progettati e sviluppati come sensori per la misura durante la
@@ -13721,29 +13738,13 @@ pozzi con martello in foro.
 7A102
 (M)
 
-*)
-
-Giroscopi di qualsiasi tipo, diversi di quelli specificati A.4 PGO
-in 7A002, utilizzabili in missili, aventi stabilità della
+A.4 PGO
+Giroscopi di qualsiasi tipo, diversi di quelli
 T:1000
-velocità di precessione inferiore a 0,5°/ora (1 sigma o
-valore efficace) nelle condizioni di 1 g*) e loro
-componenti appositamente progettati.
-
-g=accelerazione di gravità (9,81 m/sec2).
-
-195
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
+specificati in 7A002, utilizzabili in missili, aventi
+stabilità della velocità di precessione inferiore a
+0,5°/ora (1 sigma o valore efficace) nelle condizioni di
+1 g*) e loro componenti appositamente progettati.
 
 7A103
 (M)
@@ -13758,18 +13759,35 @@ a) apparecchiature inerziali o altre apparecchiature che
 utilizzano accelerometri o giroscopi specificati in
 7A001, 7A002, 7A101 o 7A102 e sistemi che
 incorporano tali apparecchiature;
+
+*)
+
+g=accelerazione di gravità (9,81 m/sec2).
+
+197
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 Nota:
 Il 7A103a non specifica l’apparecchiatura contenente gli
 accelerometri specificati in 7A001 dove tali accelerometri
-sono appositamente progettati e sviluppati come sensori per la
-misura durante la perforazione MWD (Measurement While
+sono appositamente progettati e sviluppati come sensori per
+la misura durante la perforazione MWD (Measurement While
 Drilling) nelle operazioni di manutenzione di pozzi.
 
 b) sistemi di strumenti di volo integrati, che
 comprendono stabilizzatori giroscopici o piloti
-automatici, progettati o modificati per essere utilizzati
-nei veicoli di lancio nello spazio specificati in 9A004
-o nei razzi sonda specificati in 9A104.
+automatici, progettati o modificati per essere
+utilizzati nei veicoli di lancio nello spazio specificati
+in 9A004 o nei razzi sonda specificati in 9A104.
 7A104
 (M)
 
@@ -13795,10 +13813,8 @@ in 9A004 o nei razzi sonda specificati in 9A104:
 7A106
 (M)
 
-196
-
-A.4 PGO
-T:1000
+7A115
+(M)
 
 a) a velocità superiori a 515 m/s e
 b) ad altezze superiori a 18 km.
@@ -13808,21 +13824,6 @@ tipo radar o radar a laser, progettati o modificati per T:1000
 essere utilizzati nei veicoli di lancio nello spazio
 specificati in 9A004 o nei razzi sonda specificati in
 9A104.
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
-7A115
-(M)
-
 Sensori passivi per la determinazione del rilevamento A.4 PGO
 rispetto a specifiche sorgenti elettromagnetiche
 T:1000
@@ -13837,6 +13838,21 @@ a) apparecchiature per la cartografia delle linee di livello del
 terreno,
 b) apparecchiature sensori di immagini,
 c) apparecchiature per l’interferometria.
+
+198
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 7A116
 (M)
@@ -13890,21 +13906,7 @@ sottosistema corrispondente. Seguendo le istruzioni del
 manuale del costruttore, la causa dell’avaria può essere
 localizzata al livello dell’unità intercambiabile in linea
 (UIL) difettosa. L’operatore provvede quindi alla rimozione
-di questa unità e alla sua sostituzione con una di r icambio.
-
-197
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
+di questa unità e alla sua sostituzione con una di ricambio.
 2. Manutenzione di II livello
 L’unità intercambiabile in linea (UIL) difettosa viene
 spedita al laboratorio di manutenzione (del costruttore o
@@ -13920,6 +13922,18 @@ Nota complementare:
 La manutenzione di II livello non comprende la rimozione
 dall’assieme rimpiazzabile in laboratorio di accelerometri o
 giroscopi sottoposti ad autorizzazione.
+
+199
+
+946.202.1
+
+Commercio
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 7B002
 (W,M)
@@ -13961,10 +13975,12 @@ f) stazioni di allineamento dell’asse degli accelerometri.
 (M)
 
 Riflettometri appositamente progettati per la
-A.4 PGO
-qualificazione di specchi per giroscopi a laser, aventi T:1000
+qualificazione di specchi per giroscopi a laser, aventi
 un livello di precisione di misura uguale o inferiore a
 (migliore di) 50 ppm.
+
+A.4 PGO
+T:1000
 
 7B103
 (M)
@@ -13973,23 +13989,10 @@ Mezzi di produzione appositamente progettati per la
 produzione die complessi di guida specificati in
 7A117.
 
-198
-
 A.4 PGO
 T:1000
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
 7C
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 Materiali
 Nessuno
@@ -14005,13 +14008,26 @@ Software appositamente progettato o modificato per
 lo sviluppo o la produzione di apparecchiature
 specificate in 7A o 7B.
 
+200
+
+A.4 PGO
+T:nessuna
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 7D002
 (W,M)
 
 Software (solo codice sorgente) per l’utilizzazione di
-A.4 PGO
 qualsiasi apparecchiatura di navigazione inerziale,
-T:nessuna
 comprese le apparecchiature inerziali non sottoposte
 ad autorizzazioni in 7A003 o 7A004 o sistemi di
 riferimento di rotta e di assetto (AHRS) cardanici.
@@ -14064,19 +14080,6 @@ dati di sensori e di utilizzare sistemi esperti;
 A.4 PGO
 T:nessuna
 
-199
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 d) software (solo codice sorgente) per lo sviluppodi uno A.4 PGO
 degli elementi seguenti:
 T:nessuna
@@ -14086,6 +14089,19 @@ controllo globale del volo,
 del volo,
 3. sistemi di controllo di volo elettrici (“fly-by-wire”)
 o a fibre ottiche (“fly-by-light”),
+
+201
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 4. sistemi di controllo attivo di volo con tolleranza
 del guasto o autoriconfiguranti,
 5. apparecchiature goniometriche avioniche
@@ -14139,19 +14155,6 @@ L’autorizzazione per l’esportazione del software specificato in
 7D103 è richiesta solo quando detto software è combinato con
 i calcolatori appositamente progettati specificati in 4A102.
 
-200
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
-
 7E
 
 Tecnologia
@@ -14175,6 +14178,18 @@ specificate in 7A o 7B.
 
 A.4 PGO
 T:nessuna
+
+202
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 7E003
 (W,M)
@@ -14208,6 +14223,8 @@ manutenzione di primo livello o di secondo livello.
 
 (W)
 
+(W)
+
 Altre tecnologie, come segue:
 a) tecnologia per lo sviluppo o la produzione di:
 1. apparecchiature goniometriche avioniche
@@ -14230,6 +14247,14 @@ primario;
 control optical sensor array) appositamente
 progettata per il funzionamento di sistemi di
 controllo attivo di volo;
+b) tecnologia di sviluppo, come segue, per i sistemi di
+controllo attivo di volo(compresi i comandi di volo
+elettrici o a fibre ottiche):
+1. progettazione di configurazione per
+l’interconnessione di più elementi di trattamento
+microelettronici (calcolatori di bordo) per ottenere
+il trattamento in tempo reale per l’applicazione
+delle leggi di controllo;
 
 A.4 esente
 T:nessuna
@@ -14245,14 +14270,14 @@ T:nessuna
 A.4 esente
 T:nessuna
 
-201
+A.4 esente
+T:nessuna
+
+203
 
 946.202.1
 
-N. Elenco
-(Regime)
-
-(W)
+N. Elenco (Regime)
 
 (W)
 
@@ -14262,14 +14287,6 @@ Commercio
 
 Designazione dei beni
 
-b) tecnologia di sviluppo, come segue, per i sistemi di
-controllo attivo di volo(compresi i comandi di volo
-elettrici o a fibre ottiche):
-1. progettazione di configurazione per
-l’interconnessione di più elementi di trattamento
-microelettronici (calcolatori di bordo) per ottenere
-il trattamento in tempo reale per l’applicazione
-delle leggi di controllo;
 2. compensazione delle leggi di controllo per tener
 conto della localizzazione di sensori o di carichi
 dinamici della cellula, cioè compensazione
@@ -14282,9 +14299,6 @@ avarie, la tolleranza ai guasti, la localizzazione di
 guasti o la riconfigurazione;
 
 Agevolazioni
-
-A.4 esente
-T:nessuna
 
 A.4 esente
 T:nessuna
@@ -14319,7 +14333,7 @@ Il 7E004b5 non sottopone ad autorizzazione:
 1. la tecnologia di sviluppo per l’integrazione die dati di
 controllo numerico di volo, di navigazione e di propulsione
 in un sistema numerico di gestione del volo per
-l’ottimizzazione della traiettoria di volo ;
+l’ottimizzazione della traiettoria di volo;
 2. Tecnologia per lo sviluppo di sistemi aeronautici di
 strumenti integrati di volo solo per la navigazione o
 l’avvicinamento VOR, DME, ILS o MLS.
@@ -14336,14 +14350,13 @@ Per la tecnologia die sistemi elettronici a controllo numerico per
 la regolazione completamente automatica die motori (FADEC),
 confronta 9E003a9.
 
-202
+204
 
 O sul controllo dei beni a duplice impiego
 
 946.202.1
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -14361,7 +14374,7 @@ a) comandi generali di passo,
 b) comandi ciclici di passo,
 c) comandi di imbardata;
 2. sistema anticoppia con comando di circolazione o
-comando di direzione con comando di circolazione ;
+comando di direzione con comando di circolazione;
 3. pale di rotori di elicotteri che incorporano profili
 aerodinamici a geometria variabile per sistemi che
 utilizzano il comando individuale delle pale.
@@ -14370,12 +14383,10 @@ utilizzano il comando individuale delle pale.
 (M)
 
 Tecnologia, in conformità alla Nota generale della
-A.4 PGO
 tecnologia, per l’utilizzazione di apparecchiature
-T:nessuna
-specificate in 7A001 fino a 7A006, 7A101 fino a 7A106,
-7A115 fino a 7A117, 7B002, 7B003, 7B102, 7B103,
-7D101 fino a 7D103.
+specificate in 7A001 fino a 7A006, 7A101 fino a
+7A106, 7A115 fino a 7A117, 7B002, 7B003, 7B102,
+7B103, 7D101 fino a 7D103.
 
 7E102
 (M)
@@ -14384,6 +14395,10 @@ Tecnologia per la protezione di sottosistemi avionici ed A.4 PGO
 elettrici contro i pericoli dell’impulso elettromagnetico T:nessuna
 (EMP) e dell’interferenza elettromagnetica (EMI) da
 sorgenti esterne, come segue:
+
+A.4 PGO
+T:nessuna
+
 a) tecnologia per la progettazione di sistemi di
 schermatura;
 b) tecnologia per la progettazione di configurazione di
@@ -14391,14 +14406,14 @@ circuiti e sottosistemi elettrici resistenti alle radiazioni;
 c) tecnologia di progettazione per la determinazione die
 criteri per rendere i prodotti di cui ai precedenti
 7E102a e b resistenti alle radiazioni.
-
 7E104
 (M)
 
 Tecnologia per l’integrazione die dati di comando di A.4 PGO
-volo, di guida e di propulsione in un sistema di gestioneT:nessuna
-del volo per l’ottimizzazione della traiettoria di un
-sistema con propulsione a razzo.
+volo, di guida e di propulsione in un sistema di
+T:nessuna
+gestione del volo per l’ottimizzazione della traiettoria
+di un sistema con propulsione a razzo.
 
 8
 
@@ -14413,12 +14428,11 @@ Sistemi, apparecchiature e componenti
 
 Veicoli sommergibili e navi di superficie, come segue:
 
-203
+205
 
 946.202.1
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Commercio
 
@@ -14481,12 +14495,11 @@ seguenti:
 1. progettati per manovrare autonomamente mediante
 l’uso di motori di propulsione o sistemi di spinta
 (thrusters) specificati in 8A002a2 o
-204
+206
 
 O sul controllo dei beni a duplice impiego
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -14496,9 +14509,9 @@ Agevolazioni
 
 2. aventi un collegamento per scambio di dati a fibre
 ottiche;
-d) veicoli sommergibili non collegati (untethered), senza A.4 PGO
-equipaggio aventi una delle caratteristiche seguenti:
-T:1000
+d) veicoli sommergibili non collegati (untethered),
+senza equipaggio aventi una delle caratteristiche
+seguenti:
 1. progettati per determinare una traiettoria relativa a
 un qualsiasi riferimento geografico senza
 assistenza umana in tempo reale;
@@ -14507,8 +14520,14 @@ comando acustici o
 3. aventi un collegamento di scambio di dati o di
 comando a fibre ottiche di lunghezza superiore a
 1000 m;
+
+A.4 PGO
+T:1000
+
 e) sistemi di recupero oceanici aventi una capacità di
+A.4 esente
 sollevamento superiore a 5 MN per il recupero di
+T:5000
 oggetti situati a profondità superiori a 250 m e aventi
 una delle caratteristiche seguenti:
 1. sistemi dinamici di posizionamento in grado di
@@ -14530,13 +14549,9 @@ onda di 1,25 m (stato del mare forza 3) o più;
 carico inferiore a 0,7;
 g) veicoli ad effetto di superficie (del tipo a scafo
 laterale) con velocità massima prevista, a pieno
-carico, superiore a 40 nodi in una altezza significativa
-di onda di 3,25 m (stato del mare forza 5) o più;
-h) aliscafi dotati di sistemi attivi per il controllo
-automatico die sistemi di alette con velocità massima
-prevista, a pieno carico, di 40 nodi o più in una
-altezza significativa di onda di 3,25 m (stato del mare
-forza 5) o più;
+carico, superiore a 40 nodi in una altezza
+significativa di onda di 3,25 m (stato del mare forza
+5) o più;
 
 A.4 esente
 T:5000
@@ -14544,17 +14559,11 @@ T:5000
 A.4 esente
 T:5000
 
-A.4 esente
-T:5000
-A.4 esente
-T:5000
-
-205
+207
 
 946.202.1
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Commercio
 
@@ -14562,9 +14571,14 @@ Designazione dei beni
 
 Agevolazioni
 
-i) navi di superficie a piccola area di galleggiamento
+h) aliscafi dotati di sistemi attivi per il controllo
 A.4 esente
-SWATH (Small Waterplane Area Twin-Hull) aventi T:5000
+automatico die sistemi di alette con velocità massima T:5000
+prevista, a pieno carico, di 40 nodi o più in una
+altezza significativa di onda di 3,25 m (stato del mare
+forza 5) o più;
+i) navi di superficie a piccola area di galleggiamento
+SWATH (Small Waterplane Area Twin-Hull) aventi
 una delle caratteristiche seguenti:
 1. un dislocamento, a pieno carico, superiore a 500
 tonnellate, con una velocità massima prevista, a
@@ -14574,8 +14588,12 @@ forza 5) o più o
 2. un dislocamento a pieno carico superiore a 1500
 tonnellate con una velocità massima prevista, a
 pieno carico, superiore a 25 nodi in un’altezza
-significativa di onda di 4 m (stato del mare forza 6)
-o più;
+significativa di onda di 4 m (stato del mare forza
+6) o più;
+
+A.4 esente
+T:5000
+
 Nota tecnica:
 Le navi di superficie a piccola area di galleggiamento
 sono definite dalla formula seguente: area della
@@ -14592,8 +14610,9 @@ Nota:
 Per i sistemi di comunicazione subacquei, confronta la
 categoria 5, parte 1 – Telecomunicazioni
 
-a) sistemi o apparecchiature appositamente progettati o
+a) sistemi o apparecchiature appositamente progettati o A.4 esente
 modificati per i veicoli sommergibili, progettati per
+T:5000
 funzionare a profondità superiori a 1000 m, come
 segue:
 1. camere pressurizzate o scafi pressurizzati aventi il
@@ -14603,27 +14622,12 @@ superiore a 1,5 m;
 continua;
 3. cavi ombelicali e loro connettori, utilizzanti fibre
 ottiche ed aventi elementi di rinforzo sintetici;
-b) sistemi appositamente progettati o modificati per il
-controllo automatico del moto di apparecchiature per
-veicoli sommergibili specificati in 8A001 mediante
-l’uso di dati di navigazione o dotati di servocomandi
-a circuito chiuso per:
-1. consentire al veicolo di muoversi entro 10 m da un
-punto predeterminato nella colonna d’acqua;
-2. mantenere la posizione del veicolo entro 10 m da
-un punto predeterminato nella colonna d’acqua o
-206
 
-A.4 esente
-T:5000
-
-A.4 PGO
-T:5000
+208
 
 O sul controllo dei beni a duplice impiego
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 Designazione dei beni
 
@@ -14631,6 +14635,16 @@ Designazione dei beni
 
 Agevolazioni
 
+b) sistemi appositamente progettati o modificati per il
+A.4 PGO
+controllo automatico del moto di apparecchiature per T:5000
+veicoli sommergibili specificati in 8A001 mediante
+l’uso di dati di navigazione o dotati di servocomandi
+a circuito chiuso per:
+1. consentire al veicolo di muoversi entro 10 m da un
+punto predeterminato nella colonna d’acqua;
+2. mantenere la posizione del veicolo entro 10 m da
+un punto predeterminato nella colonna d’acqua o
 3. mantenere la posizione del veicolo entro 10 m nel
 seguire un cavo situato sopra o sotto il fondo
 marino;
@@ -14669,6 +14683,18 @@ del numero massimo di righe in rapporto all’altezza del
 quadro discriminato sul diagramma di prova, usando le
 norme standard IEEE 208/1960 o norme equivalenti.
 
+209
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 2. sistemi, appositamente progettati o modificati per
 funzionare con comandi a distanza con un veicolo
 sommergibile, che impiegano tecniche destinate a
@@ -14683,29 +14709,13 @@ maggiore e aventi una delle caratteristiche seguenti:
 1. annotazione sulla pellicola di dati forniti da una
 sorgente esterna all’apparecchio;
 2. correzione automatica della distanza retrofocale o
-
-207
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 3. controllo della compensazione automatica
+A.4 esente
 appositamente progettato per consentire ad un
+T:5000
 contenitore subacqueo dell’apparecchio
 fotografico di essere utilizzabile a profondità
 superiori a 1000 m;
-
-A.4 esente
-T:5000
-
 f) sistemi per l’immagine elettronica appositamente
 progettati o modificati per l’impiego subacqueo in
 grado di immagazzinare numericamente più di 50
@@ -14736,6 +14746,19 @@ informazioni provenienti dai sensori che misurano
 la forza o la coppia applicate ad un oggetto
 esterno, la distanza da un oggetto esterno o la
 percezione tattile tra il robot e l’oggetto esterno o
+
+210
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 2. in grado di esercitare una forza di 250 N o più o
 una coppia di 250 Nm o più ed utilizzanti leghe di
 titanio o di materiali compositi fibrosi o
@@ -14752,21 +14775,9 @@ manipolatore e l’oggetto esterno o
 2. controllati da tecniche proporzionali principalesecondario o mediante l’uso di un calcolatore
 specializzato a programma registrato, ed aventi
 cinque gradi di libertà del movimento o più;
-208
 
 A.4 esente
 T:5000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 Nota:
 Solo le funzioni aventi un controllo proporzionale con
@@ -14798,6 +14809,17 @@ montaggio per ammortizzare gli urti o
 d) sistemi appositamente progettati per:
 1. pressurizzare i prodotti della reazione o per la
 nuova formazione di combustibile;
+
+211
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
 2. immagazzinare i prodotti della reazione e
 3. scaricare (discharge) i prodotti della reazione
 contro una pressione di 100 kPa o più;
@@ -14816,20 +14838,6 @@ c) dispositivi o involucri appositamente progettati
 per ridurre il rumore subacqueo in frequenze
 inferiori a 10 kHz, o appositi dispositivi di
 montaggio per ammortizzare gli urti e
-
-209
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 d) sistemi di scarico appositamente progettati per
 non scaricare in modo continuo i prodotti della
 combustione;
@@ -14857,40 +14865,44 @@ b) sistemi di scarico appositamente progettati per
 scaricare (discharge) i prodotti della
 combustione contro una pressione di 100 kPa o
 più;
-k) gonne, giunti e dita, aventi una delle caratteristiche
-A.4 esente
-seguenti:
-T:5000
-1. progettati per pressioni di cuscino di 3830 Pa o
-più, funzionanti in un’altezza significativa di onda
-di 1,25 m (stato del mare forza 3) o più e
-appositamente progettati per veicoli a effetto di
-superficie (del tipo a gonna completa) specificati in
-8A001f o
-2. progettati per pressioni di cuscino di 6224 Pa o
-più, funzionanti in un’altezza significativa di
-onda di 3,25 m (stato del mare forza 5) o più e
-appositamente progettati per veicoli ad effetto di
-superficie (del tipo a scafo laterale), specificati in
-8A001g;
-l) eliche di sollevamento previste per più di 400 kW
-appositamente progettate per veicoli ad effetto di
-superficie specificati in 8A001f o 8a001g;
-210
+212
 
-A.4 esente
-T:5000
+Agevolazioni
 
 O sul controllo dei beni a duplice impiego
 
-N. Elenco
-(Regime)
+N. Elenco (Regime)
 
 946.202.1
 
 Designazione dei beni
 
 Agevolazioni
+
+k) gonne, giunti e dita, aventi una delle caratteristiche
+seguenti:
+1. progettati per pressioni di cuscino di 3830 Pa o
+più, funzionanti in un’altezza significativa di onda
+di 1,25 m (stato del mare forza 3) o più e
+appositamente progettati per veicoli a effetto di
+superficie (del tipo a gonna completa) specificati
+in 8A001f o
+2. progettati per pressioni di cuscino di 6224 Pa o
+più, funzionanti in un’altezza significativa di
+onda di 3,25 m (stato del mare forza 5) o più e
+appositamente progettati per veicoli ad effetto di
+superficie (del tipo a scafo laterale), specificati in
+8A001g;
+
+A.4 esente
+T:5000
+
+l) eliche di sollevamento previste per più di 400 kW
+appositamente progettate per veicoli ad effetto di
+superficie specificati in 8A001f o 8a001g;
+
+A.4 esente
+T:5000
 
 m) profili idrodinamici totalmente immersi subcavitanti
 e supercavitanti appositamente progettati per le navi
@@ -14908,7 +14920,9 @@ A.4 esente
 T:5000
 
 o) eliche, sistemi di trasmissione di potenza, sistemi di
+A.4 esente
 generazione di potenza e sistemi di riduzione del
+T:5000
 rumore, come segue:
 1. sistemi di eliche propulsive o sistemi di
 trasmissione di potenza, come segue,
@@ -14922,10 +14936,20 @@ parzialmente immerse o penetranti la superficie,
 previste per più di 7,5 MW;
 b) sistemi di eliche controrotanti previste per più di
 15 MW;
-c) sistemi che utilizzano tecniche di distribuzione o
-di raddrizzamento del flusso nelle eliche;
-d) ingranaggi leggeri di riduzione ad alto
-rendimento (fattore K superiore a 300);
+
+213
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+c) sistemi che utilizzano tecniche di distribuzione
+o di raddrizzamento del flusso nelle eliche;
+d) ingranaggi leggeri di riduzione ad alto rendimento (fattore K superiore a 300);
 e) sistemi di alberi di trasmissione di potenza
 comprendenti componenti in materiali
 compositi, in grado di trasmettere più di 1 MW;
@@ -14944,32 +14968,10 @@ permanente, con potenza di uscita superiore a
 d) sistemi di alberi di trasmissione, comprendenti
 componenti in materiali compositi, in grado di
 trasmettere più di 2 MW;
-
-A.4 esente
-T:5000
-
-A.4 esente
-T:5000
-
-211
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 e) sistemi di eliche ventilate o a base ventilata
 previste per più di 2,5 MW;
 3. sistemi di riduzione del rumore progettati per
-A.4 PGO
 l’impiego su navi con dislocamento uguale o
-T:1000
 superiore a 1000 tonnellate, come segue:
 a) sistemi che attenuano il rumore subacqueo a
 frequenze inferiori a 500 Hz e consistenti in
@@ -14982,6 +14984,27 @@ appositamente progettati per l’isolamento del
 suono o delle vibrazioni, aventi una massa
 intermediaria superiore al 30%
 dell’apparecchiatura da montare;
+
+214
+
+Agevolazioni
+
+A.4 esente
+T:5000
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 b) sistemi attivi di riduzione o di cancellazione del
 rumore, o cuscinetti magnetici, appositamente
 progettati per sistemi di trasmissione di potenza,
@@ -14990,16 +15013,12 @@ in grado di ridurre in maniera attiva le
 vibrazioni delle apparecchiature mediante la
 generazione di segnali antirumore o
 antivibrazione direttamente alla sorgente;
-p) sistemi di propulsione a getto d’acqua con potenza di
-uscita superiore a 2,5 MW che utilizzano tecniche di
+p) sistemi di propulsione a getto d’acqua con potenza di A.4 PGO
+uscita superiore a 2,5 MW che utilizzano tecniche di T:5000
 ugelli divergenti e di palette per la regolarizzazione
 del flusso per migliorare l’efficienza propulsiva o
 ridurre il rumore subacqueo generato dalla
 propulsione;
-
-A.4 PGO
-T:5000
-
 q) autorespiratore a circuito chiuso o semichiuso (di
 A.4 esente
 rinnovo dell’aria) per immersioni e nuoto subacqueo. T:5000
@@ -15013,22 +15032,11 @@ produzione
 (W)
 
 Gallerie idrodinamiche aventi un rumore di fondo
-A.4 esente
 inferiore a 100 dB (riferito ad 1 Pa a 1 Hz) nella
-T:5000
 gamma di frequenze comprese tra 0 e 500 Hz,
 progettate per misurare i campi acustici creati da un
 flusso idraulico intorno a modelli di sistemi di
 propulsione.
-
-212
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
 
 8C
 
@@ -15040,9 +15048,8 @@ Materiali
 «Schiuma sintattica» progettata per uso subacqueo,
 avente tutte le caratteristiche seguenti:
 
-946.202.1
-
-Agevolazioni
+A.4 esente
+T:5000
 
 A.4 esente
 T:5000
@@ -15057,6 +15064,18 @@ di vetro annegate in una matrice di resina.
 
 Software
 
+215
+
+946.202.1
+
+Commercio
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 8D001
 (W)
 
@@ -15065,15 +15084,19 @@ lo sviluppo, la produzione o l’utilizzazione di
 apparecchiature o materiali specificati in 8A, 8B o
 8C.
 
+A.4 PGO
+T:nessuna
+
 8D002
 (W)
 
 Software specifico appositamente progettato o
-A.4 PGO
 modificato per lo sviluppo, la produzione, la
-T:nessuna
 riparazione, revisione o rimessa a nuovo (remachining) di eliche appositamente progettate per la
 riduzione del rumore subacqueo.
+
+A.4 PGO
+T:nessuna
 
 8E
 
@@ -15095,9 +15118,6 @@ Altra tecnologia, come segue:
 A.4 PGO
 T:nessuna
 
-A.4 PGO
-T:nessuna
-
 a) tecnologia per lo sviluppo, la produzione, la
 riparazione, la revisione o la rimessa a nuovo (remachining) di eliche appositamente progettate per la
 riduzione del rumore subacqueo;
@@ -15112,25 +15132,12 @@ apparecchiature specificate in 8A001 o 8A002b,
 A.4 esente
 T:nessuna
 
-213
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
 9
 
 Sistemi di propulsione, veicoli spaziali e
 relative apparecchiature
 
 9A
-
-Agevolazioni
 
 Sistemi, apparecchiature e componenti
 Nota:
@@ -15144,15 +15151,27 @@ transitorie, confronta l’allegato 3.
 Motori aeronautici a turbina a gas che incorporano
 almeno una qualsiasi delle tecnologie specificate in
 9E003a, come segue:
-
-A.4 PGO
-T:5000
-
 Nota:
 Confronta anche 9A101.
 
 a) non omologati per gli specifici aeromobili civili ai
 quali sono destinati;
+
+216
+
+A.4 PGO
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 b) non omologati per uso civile dalle autorità
 dell’aviazione civile di uno Stato partecipante;
 c) progettati per assicurare velocità di crociera superiori
@@ -15193,35 +15212,22 @@ partecipanti o sconosciute al costruttore.
 9A004
 (W,M)
 
-214
+9A005
+(W,M)
 
 Veicoli di lancio nello spazio e veicoli spaziali.
 Nota:
 1. Il 9A004 non sottopone ad autorizzazione i carichi utili.
 2. Per le condizioni di esportabilità delle merci contenute nei
 carichi utili dei veicoli spaziali, confronta la categoria 1C.
+Nota complementare:
+Confronta anche 9A104.
 
 A.4 PGO
 T:5000
 
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
-Nota complementare:
-Confronta anche 9A104.
-
-9A005
-(W,M)
-
-Sistemi di propulsione a razzo a propellente liquido A.4 PGO
+Sistemi di propulsione a razzo a propellente liquido
+A.4 PGO
 contenenti uno dei sistemi o componenti specificati in T:5000
 9A006.
 Nota:
@@ -15234,6 +15240,16 @@ sistemi di propulsione a razzo a propellente liquido,
 come segue:
 Nota:
 Confronta anche 9A106 e 9A108.
+
+217
+
+946.202.1
+
+Commercio
+
+N. Elenco (Regime)
+
+Designazione dei beni
 
 (W)
 
@@ -15293,22 +15309,9 @@ T:5000
 g) iniettori di propellente liquido con orifizi individuali A.4 esente
 T:5000
 di diametro uguale o inferiore a 0,381 mm (un’area
-uguale o inferiore a 1,14×10 -3 cm2 per gli orifizi non
+uguale o inferiore a 1,14×10-3 cm2 per gli orifizi non
 circolari) appositamente progettati per motori a razzo
 a propellente liquido;
-
-215
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 (W)
 
@@ -15331,6 +15334,20 @@ T:1000
 
 Nota:
 Confronta anche 9A119.
+
+218
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 a) capacità di impulso totale superiore a 1,1 Mns;
 b) impulso specifico uguale o superiore a 2,4 kNs/kg
@@ -15368,26 +15385,14 @@ assicurare un «forte collegamento meccanico» o per
 costituire una barriera alla migrazione chimica tra il
 propellente solido ed il materiale di isolamento del
 contenitore;
-Nota tecnica:
-Ai fini del 9A008a, un «forte collegamento meccanico» è
-definito come una forza di collegamento uguale o superiore
-alla forza del propellente.
-
-216
 
 A.4 PGO
 T:1000
 
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
+Nota tecnica:
+Ai fini del 9A008a, un «forte collegamento meccanico» è
+definito come una forza di collegamento uguale o superiore
+alla forza del propellente.
 
 (W,M)
 
@@ -15403,11 +15408,26 @@ Il rapporto di rendimento strutturale (PV/W) è il prodotto della
 pressione di scoppio (P) moltiplicato per il volume del
 contenitore (V) diviso per il peso totale (W) del contenitore.
 
+219
+
+946.202.1
+
+Commercio
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 (W,M)
 
 c) ugelli con livelli di spinta superiori a 45 kN o tassi
+d’erosione del collo degli ugelli inferiori a 0,075
+mm/s;
+
 A.4 PGO
-d’erosione del collo degli ugelli inferiori a 0,075 mm/s; T:1000
+T:1000
 
 (W,M)
 
@@ -15441,10 +15461,6 @@ vuoto esterno.
 Componenti, sistemi e strutture appositamente
 progettati per lanciatori e sistemi di propulsione di
 lanciatori o veicoli spaziali, come segue:
-
-A.4 PGO
-T:1000
-
 Nota:
 Confronta anche 1A002 e 9A110.
 
@@ -15463,24 +15479,26 @@ sistemi di propulsione di lanciatori specificati in
 a matrice metallica, materiali compositi organici,
 materiali a matrice ceramica o materiali intermetallici
 rinforzati specificati in 1C007 o 1C010;
-
-217
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 c) componenti strutturali e sistemi di isolamento
 appositamente progettati per controllare attivamente la
 distorsione o la risposta dinamica di strutture di veicoli
 spaziali;
+
+220
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 d) motori a razzo a propellente liquido a impulsi con
 rapporti di spinta/peso uguali o superiori a 1 kN/kg e
 tempo di risposta (tempo necessario per raggiungere
@@ -15504,7 +15522,8 @@ Confronta anche 9A111 e 9A118.
 
 Turboreattori leggeri e turboreattori leggeri a
 A.4 PGO
-soffiante (inclusi motori turbocompositi) utilizzabili T:1000
+soffiante (inclusi motori turbocompositi) utilizzabili
+T:1000
 in missili, diversi da quelli specificati in 9A001, come
 segue:
 a) motori aventi le due caratteristiche seguenti:
@@ -15538,24 +15557,23 @@ Motori a razzo a propellente liquido come segue:
 Nota:
 Confronta anche 9A119.
 
+A.4 PGO
+T:1000
+
 a) motori a razzo a propellente liquido utilizzabili in
 missili, diversi da quelli specificati in 9A005, aventi
 una capacità totale impulsiva uguale o superiore a 1,1
 Mns;
 
-218
-
-A.4 PGO
-T:1000
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
+221
 
 946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
 
 Agevolazioni
 
@@ -15587,10 +15605,12 @@ vettore specificato in 9A106c:
 del getto) o
 5. alette correttrici di spinta.
 
-d) sistemi di controllo per propellente liquido e ad i mpasto liquido (compresi gli ossidanti), e loro componenti appositamente progettati, progettati o modificati
-per funzionare in ambienti con sollecitazione di
-vibrazione di intensità superiore a 10 g *) valore
-efficace e frequenza compresa tra 20 Hz e 2000 Hz.
+d) sistemi di controllo per propellente liquido e ad
+impasto liquido (compresi gli ossidanti), e loro
+componenti appositamente progettati, progettati o
+modificati per funzionare in ambienti con sollecitazione di vibrazione di intensità superiore a 10 g*)
+valore efficace e frequenza compresa tra 20 Hz e
+2000 Hz.
 Nota tecnica:
 Le uniche servovalvole e pompe specificate in 9A106d,
 sono le seguenti:
@@ -15602,33 +15622,33 @@ b) pompe per propellenti liquidi, con velocità dell’albero
 uguale o superiore a 8000 giri/min o con pressioni di
 mandata uguali o superiori a 7 Mpa.
 
-9A107
-(M)
-
 *)
 
-Motori a razzo a propellente solido, utilizzabili in
-A.4 PGO
-sistemi completi a razzo o veicoli aerei senza
-T:1000
-equipaggio, aventi una portata di 300 km, diversi da
-quelli specificati in 9A007, aventi una capacità totale
-impulsiva uguale o superiore a 0,841 MNs.
+222
 
 g=accelerazione di gravità (9,81 m/sec2)
 
-219
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 
-N. Elenco
-(Regime)
-
-Commercio
+N. Elenco (Regime)
 
 Designazione dei beni
 
 Agevolazioni
+
+9A107
+(M)
+
+Motori a razzo a propellente solido, utilizzabili in
+sistemi completi a razzo o veicoli aerei senza
+equipaggio, aventi una portata di 300 km, diversi da
+quelli specificati in 9A007, aventi una capacità totale
+impulsiva uguale o superiore a 0,841 MNs.
+
+A.4 PGO
+T:1000
 
 Nota:
 Confronta anche 9A119.
@@ -15674,16 +15694,29 @@ Confronta anche 9A119.
 Strutture composite, laminati e loro manufatti, diversi A.4 PGO
 da quelli specificati in 9A010, appositamente
 T:1000
-progettati per essere utilizzati nei veicoli di lancio nello
-spazio specificati in 9A004 o nei razzi sonda specificati
-in 9A104 o nei sottosistemi specificati in 9A005,
-9A007, 9A105a, 9A106 fino a 9A108, 9A116 o 9A119,
-e loro impregnati con fibre di resina e manufatti con
-fibre a rivestimento metallico, costruiti con matrice
-organica o con matrice metallica che utilizzano rinforzi
-fibrosi o filamentosi aventi carico di rottura specifico a
-trazione superiore a 7,62×104 m e modulo specifico
-superiore a 3,18×106 m.
+progettati per essere utilizzati nei veicoli di lancio
+nello spazio specificati in 9A004 o nei razzi sonda
+specificati in 9A104 o nei sottosistemi specificati in
+9A005, 9A007, 9A105a, 9A106 fino a 9A108, 9A116 o
+9A119, e loro impregnati con fibre di resina e
+manufatti con fibre a rivestimento metallico, costruiti
+con matrice organica o con matrice metallica che
+utilizzano rinforzi fibrosi o filamentosi aventi carico di
+rottura specifico a trazione superiore a 7,62×104 m e
+modulo specifico superiore a 3,18×106 m.
+
+223
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 Nota:
 Gli unici preimpregnati con fibre impregnate di resina
 specificati in 9A110 sono quelli che utilizzano resine con
@@ -15692,19 +15725,6 @@ superiore a 418 K (145°C) determinata in conformità alla
 ASTM D4065 o norme nazionali equivalenti.
 Nota complementare:
 Confronta anche 1A002, 1C010 e 1C210.
-
-220
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 9A111
 (M)
@@ -15742,8 +15762,8 @@ b) scudi termici e loro componenti fabbricati in
 ceramica o in materiali ablativi;
 c) pozzi di calore e loro componenti fabbricati con
 materiali leggeri e ad alta capacità termica;
-d) apparecchiature elettroniche appositamente progettate
-per veicoli di rientro.
+d) apparecchiature elettroniche appositamente
+progettate per veicoli di rientro.
 
 9A117
 (M)
@@ -15769,6 +15789,20 @@ aventi una portata di 300 km, diversi da quelli
 specificati in 9A005, 9A007, 9A009, 9A105, 9A107 e
 9A109.
 
+224
+
+A.4 PGO
+T:1000
+
+A.4 PGO
+T:1000
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
 9B
 
 Apparecchiature di collaudo, di ispezione e di
@@ -15782,22 +15816,7 @@ progettati, come segue, per la fabbricazione o la
 misura di palette mobili, palette fisse o carenature di
 estremità fuse di turbine a gas (tip shroud castings):
 
-A.4 PGO
-T:1000
-
-A.4 PGO
-T:1000
-
-221
-
 946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
 
 Agevolazioni
 
@@ -15827,13 +15846,15 @@ T:5000
 9B002
 (W)
 
-Sistemi di controllo in linea (tempo reale), strumenta- A.4 esente
-zione (compresi i sensori) o apparecchiature
+Sistemi di controllo in linea (tempo reale),
+A.4 esente
+strumentazione (compresi i sensori) o
 T:5000
-automatiche di acquisizione e trattamento di dati,
-appositamente progettate per lo sviluppo di motori a
-turbina a gas o di loro assiemi o componenti, che
-comportano tecnologie specificate in 9E003a.
+apparecchiature automatiche di acquisizione e
+trattamento di dati, appositamente progettate per lo
+sviluppo di motori a turbina a gas o di loro assiemi o
+componenti, che comportano tecnologie specificate in
+9E003a.
 
 9B003
 (W)
@@ -15849,7 +15870,8 @@ progettati.
 9B004
 (W)
 
-Utensili, matrici o montaggi per l’assemblaggio allo A.4 esente
+Utensili, matrici o montaggi per l’assemblaggio allo
+A.4 esente
 stato solido (solide state joining) di componenti di
 T:5000
 turbine a gas in titanio, in superleghe o combinazioni
@@ -15862,20 +15884,6 @@ Sistemi di controllo in linea (tempo reale),
 strumentazione (compresi i sensori) o apparecchiature automatiche di acquisizione e di trattamento di
 dati, appositamente progettati per l’impiego con
 gallerie aerodinamiche o dispositivi seguenti:
-Nota:
-Confronta anche Confronta anche 9B105.
-
-a) gallerie aerodinamiche progettate per velocità uguali
-o superiori a Mach 1,2, eccetto quelle appositamente
-progettate per scopi didattici ed aventi una
-dimensione del vano (misurato lateralmente) inferiore
-a 250 mm.
-Nota tecnica:
-Per dimensione del vano di cui al 9B005a si intende il
-diametro del cerchio, il lato del quadrato o il lato maggiore del
-rettangolo, misurati lungo la dimensione maggiore del vano.
-
-222
 
 A.4 esente
 T:5000
@@ -15883,25 +15891,39 @@ T:5000
 A.4 PGO
 T:1000
 
-O sul controllo dei beni a duplice impiego
+Nota:
+Confronta anche Confronta anche 9B105.
 
-N. Elenco
-(Regime)
-
-Designazione dei beni
+225
 
 946.202.1
 
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
 Agevolazioni
+
+a) gallerie aerodinamiche progettate per velocità uguali
+o superiori a Mach 1,2, eccetto quelle appositamente
+progettate per scopi didattici ed aventi una
+dimensione del vano (misurato lateralmente)
+inferiore a 250 mm.
+Nota tecnica:
+Per dimensione del vano di cui al 9B005a si intende il
+diametro del cerchio, il lato del quadrato o il lato maggiore del
+rettangolo, misurati lungo la dimensione maggiore del vano.
 
 b) dispositivi per la simulazione di tipologie di flusso a
 velocità superiori a Mach 5, comprese le gallerie ad
 impulso termico, le gallerie ad arco a plasma, i tubi
-ad onde d’urto, le gallerie ad onde d’urto, le gallerie a
-gas ed i cannoni a gas leggero o
+ad onde d’urto, le gallerie ad onde d’urto, le gallerie
+a gas ed i cannoni a gas leggero o
 c) gallerie o dispositivi aerodinamici, diversi da quelli a
 due dimensioni, in grado di simulare flussi con
-numero di Reynolds superiore a 25×10 6.
+numero di Reynolds superiore a 25×106.
 9B006
 (W,M)
 
@@ -15920,15 +15942,15 @@ Confronta anche 9B106.
 (W)
 
 Apparecchiature appositamente progettate per il
-A.4 esente
-controllo dell’integrità dei motori a razzo con tecni- T:5000
-che non distruttive (NDT) diverse dall’analisi planare
-ai raggi X o dall’analisi fisica o chimica di base.
+controllo dell’integrità dei motori a razzo con tecniche non distruttive (NDT) diverse dall’analisi
+planare ai raggi X o dall’analisi fisica o chimica di
+base.
 
 9B008
 (W)
 
-Trasduttori appositamente progettati per la misura A.4 esente
+Trasduttori appositamente progettati per la misura
+A.4 esente
 diretta dell’attrito sul rivestimento delle pareti di un T:5000
 flusso di collaudo avente una temperatura di ristagno
 superiore a 833K (560°C).
@@ -15937,13 +15959,29 @@ superiore a 833K (560°C).
 (W)
 
 Attrezzature appositamente progettate per la
-A.4 esente
 produzione di componenti di rotori di motori a
-T:5000
 turbina ottenuti con la metallurgia delle polveri, in
 grado di funzionare con cariche uguali o superiori al
 60% del carico di rottura (UTS) e a temperature del
 metallo uguali o superiori a 873 K (600°C).
+
+226
+
+A.4 esente
+T:5000
+
+A.4 esente
+T:5000
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 9B105
 (M)
@@ -15959,24 +15997,9 @@ Confronta anche 9B005.
 Camere ambientali e camere anecoiche, come segue:
 
 A.4 PGO
-
 a) camere ambientali in grado di simulare le condizioni di T:1000
 volo seguenti:
-
-223
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
-1. ambienti di vibrazione uguale o superiore a 10g *)
+1. ambienti di vibrazione uguale o superiore a 10g*)
 valore efficace fra 20 Hz e 2000 Hz e capacità di
 imprimere forze uguali o superiori a 5 kN e
 2. altitudini uguali o superiori a 15i000 m o
@@ -15985,12 +16008,13 @@ imprimere forze uguali o superiori a 5 kN e
 b) camere anecoiche in grado di simulare le condizioni di
 volo seguenti:
 1. ambienti acustici con livello globale di pressione del
-suono uguale o superiore a 140 dB (riferiti a 20 µPa)
-o con potenza di uscita nominale uguale o superiore
-a 4 kW e
+suono uguale o superiore a 140 dB (riferiti a 20
+µPa) o con potenza di uscita nominale uguale o
+superiore a 4 kW e
 2. altitudini uguali o superiori a 15i000 m o
 3. temperature da almeno 223 K (–50°C) a 398 K
 (+125°C).
+
 9B115
 (M)
 
@@ -16004,10 +16028,10 @@ specificati in 9A005 fino a 9A009, 9A011, 9A101,
 
 Mezzi di produzione appositamente progettati per i
 A.4 PGO
-veicoli di lancio nello spazio specificati in 9A004 o per iT:1000
-sistemi, sottosistemi e componenti specificati in 9A005
-fino a 9A009, 9A011, 9A101, 9A104 fino a 9A109,
-9A111, 9A116 fino a 9A119.
+veicoli di lancio nello spazio specificati in 9A004 o per T:1000
+i sistemi, sottosistemi e componenti specificati in
+9A005 fino a 9A009, 9A011, 9A101, 9A104 fino a
+9A109, 9A111, 9A116 fino a 9A119.
 
 9B117
 (M)
@@ -16019,13 +16043,29 @@ a) in grado di sostenere più di 90 kN di spinta o
 b) in grado di misurare simultaneamente le tre
 componenti di spinta assiale.
 
+*)
+
+A.4 PGO
+T:1000
+
+A.4 PGO
+T:1000
+
+g=accelerazione di gravità (9,81 m/sec2)
+
+227
+
+946.202.1
+
+N. Elenco (Regime)
+
 9C
 
-A.4 PGO
-T:1000
+Commercio
 
-A.4 PGO
-T:1000
+Designazione dei beni
+
+Agevolazioni
 
 Materiali
 Nessuno
@@ -16041,32 +16081,18 @@ Software appositamente progettato o modificato per
 lo sviluppo delle apparecchiature o della tecnologia
 specificate in 9A, 9B o 9E003.
 
-*)
-
-224
-
-g=accelerazione di gravità (9,81 m/sec2)
-
 A.4 PGO
 T:nessuna
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 9D002
 (W,M)
 
-Software appositamente progettato o modificato per A.4 PGO
-la produzione delle apparecchiature specificate in 9A T:nessuna
+Software appositamente progettato o modificato per
+la produzione delle apparecchiature specificate in 9A
 o 9B.
+
+A.4 PGO
+T:nessuna
 
 9D003
 (W)
@@ -16075,10 +16101,10 @@ Software appositamente progettato o modificato per A.4 esente
 l’utilizzazione di sistemi elettronici a controllo
 T:nessuna
 numerico per la regolazione completamente
-automatica di motori (FADEC , Full Authority Digital
-Electronic Eugine Control) per sistemi di propulsione
-specificati in 9A, o per le apparecchiature specificate
-in 9B, come segue:
+automatica di motori (FADEC, Full Authority Digital
+Electronic Eugine Control) per sistemi di
+propulsione specificati in 9A, o per le
+apparecchiature specificate in 9B, come segue:
 a) software di controlli elettronici numerici per sistemi
 di propulsione, impianti di collaudi aerospaziali o
 impianti di collaudo di motori aeronautici aerobici;
@@ -16115,8 +16141,20 @@ c) software appositamente progettato per il controllo
 della solidificazione direzionale o delle fusioni
 monocristalline;
 
+228
+
 A.4 PGO
 T:nessuna
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+Agevolazioni
 
 (W)
 
@@ -16134,19 +16172,6 @@ integrato in apparecchiature non sottoposte ad autorizzazione o
 necessario alle operazioni di manutenzione legate alla
 calibrazione, alla riparazione o all’aggiornamento dei sistemi
 di controllo del gioco per compensazione attiva.
-
-225
-
-946.202.1
-
-Commercio
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-Agevolazioni
 
 9D101
 (M)
@@ -16182,8 +16207,8 @@ La tecnologia di sviluppo o di produzione specificata in
 9E001-9E003 per motori a turbina a gas, rimane sottoposta ad
 autorizzazione quando viene usata come tecnologia di
 utilizzazione per la riparazione, la revisione o la rimessa a
-nuovo. Non sono sottoposti ad autorizzazione: i dati tecnici, gli
-schemi o la documentazione destinati alle attività di
+nuovo. Non sono sottoposti ad autorizzazione: i dati tecnici,
+gli schemi o la documentazione destinati alle attività di
 manutenzione direttamente connesse con la calibrazione, la
 rimozione o la sostituzione di unità intercambiabili in linea
 danneggiate o inutilizzabili, compresa la sostituzione di interi
@@ -16210,6 +16235,18 @@ specificate in 9A001c, 9A004 fino a 9A011 o 9B;
 A.4 PGO
 T:nessuna
 
+229
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 Nota:
 Per la tecnologia di riparazione di strutture, laminati o
 materiali sottoposti ad autorizzazione, confronta 1E002f.
@@ -16217,97 +16254,93 @@ materiali sottoposti ad autorizzazione, confronta 1E002f.
 9E003
 (W)
 
-226
+230
 
 Altre tecnologie, come segue:
 a) tecnologia necessaria per lo sviluppo o la
 produzione di componenti o sistemi di motori a
 turbina a gas seguenti:
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 n1. palette mobili, palette fisse o carenature di
-A.4 PGO
 estremità di turbine a gas (tip shroud) costruite
-T:nessuna
 con leghe ottenute per solidificazione direzionale
 (SD) o a monocristallo e previste per funzionare
 oltre 400 ore a 1273 K (1000°C) con una
 pressione di 200 Mpa (nell’orientamento
 cristallografico 001);
 2. camere di combustione a duomo multiplo
-A.4 PGO
 funzionanti a temperature medie all’uscita dei
-T:nessuna
 bruciatori, superiori a 1813 K (1540°C) o camere
 di combustione comprendenti camicie di
 combustione termicamente disaccoppiate
 (combustion liner), camicie non metalliche o
 contenitori non metallici;
 3. componenti fabbricati con materiali organici
-A.4 PGO
-compositi progettati per funzionare al di sopra di T:nessuna
+compositi progettati per funzionare al di sopra di
 588 K (315°C), o con materiali compositi a
 matrice metallica, materiali compositi a matrice
 ceramica, intermetallici o intermetallici rinforzati
 specificati in 1A002 o 1C007;
-4. palette mobili, palette fisse o carenature di estre- A.4 PGO
-mità o altri componenti di turbina, non raffredT:nessuna
-dati, progettati per funzionare a temperature del
+4. palette mobili, palette fisse o carenature di estremità o altri componenti di turbina, non raffreddati, progettati per funzionare a temperature del
 gas uguali o superiori a 1323 K (1050°C);
 5. palette mobili, palette fisse o carenature di
-A.4 PGO
-estremità di turbina, raffreddate, diverse da quelle T:nessuna
+estremità di turbina, raffreddate, diverse da quelle
 descritte in 9E003a1 esposte a temperature del
 gas uguali o superiori a 1643 K (1370°C);
 6. combinazioni sistemi di palette-disco con
-A.4 esente
 giunzioni allo stato solido;
-T:nessuna
-7. componenti di motori a turbina a gas che utilizA.4 esente
-zano la tecnologia di saldatura per diffusione
-T:nessuna
+7. componenti di motori a turbina a gas che utilizzano la tecnologia di saldatura per diffusione
 sottoposta ad autorizzazione da 2E003b;
-8. componenti rotanti di motori a turbina a gas con A.4 PGO
-tolleranza ai danni che utilizzano materiali
-T:nessuna
-ottenuti con metallurgia delle polveri sottoposti
-ad autorizzazione da 1C002b;
+
 A.4 PGO
-9. sistemi elettronici a controllo numerico per la
-regolazione completamente automatica dei motori T:nessuna
-(FADEC) per motori a turbina a gas e motori a
-ciclo combinato, loro componenti e sensori di
-diagnostica connessi e loro componenti
-appositamente progettati;
+T:nessuna
 
-227
+A.4 PGO
+T:nessuna
 
-946.202.1
+A.4 PGO
+T:nessuna
 
-N. Elenco
-(Regime)
+A.4 PGO
+T:nessuna
 
-Commercio
+A.4 PGO
+T:nessuna
+
+A.4 esente
+T:nessuna
+A.4 esente
+T:nessuna
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
 
 Designazione dei beni
 
+8. componenti rotanti di motori a turbina a gas con
+tolleranza ai danni che utilizzano materiali
+ottenuti con metallurgia delle polveri sottoposti
+ad autorizzazione da 1C002b;
+9. sistemi elettronici a controllo numerico per la
+regolazione completamente automatica dei
+motori (FADEC) per motori a turbina a gas e
+motori a ciclo combinato, loro componenti e
+sensori di diagnostica connessi e loro componenti
+appositamente progettati;
 10. geometria variabile del flusso e sistemi di
 controllo associati per:
 a) turbine a gas per generatori,
 b) turbine a soffiante o di potenza,
 c) ugelli di propulsione.
 
+946.202.1
+
 Agevolazioni
+
+A.4 PGO
+T:nessuna
+A.4 PGO
+T:nessuna
 
 A.4 esente
 T:nessuna
@@ -16340,18 +16373,32 @@ b) tecnologia necessaria per lo sviluppo o la produzione A.4 esente
 di uno degli elementi seguenti:
 T:nessuna
 1. modelli di gallerie aerodinamiche, equipaggiate
-con sensori senza intrusione in grado di trasmettere
-dati dai sensori al sistema di acquisizione dati o
+con sensori senza intrusione in grado di
+trasmettere dati dai sensori al sistema di
+acquisizione dati o
 2. pale di elica o turbopropulsori in materiali
 compositi in grado di assorbire più di 2000 kW a
 velocità di volo superiori a 0,55 Mach;
+
+231
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 c) tecnologia necessaria per lo sviluppo o la produzione A.4 esente
 di componenti di motori a turbina a gas che
 T:nessuna
 utilizzano processi di foratura a laser, a getto d’acqua
-o a lavorazione elettrochimica (ECM) o elettroerosiva
-(EDM), destinati a realizzare fori aventi una delle
-serie di caratteristiche seguenti:
+o a lavorazione elettrochimica (ECM) o
+elettroerosiva (EDM), destinati a realizzare fori
+aventi una delle serie di caratteristiche seguenti:
 1. Tutto quanto segue:
 a) profondità superiori a 4 volte il loro diametro,
 b) diametri inferiori a 0,76 mm e
@@ -16360,20 +16407,6 @@ c) angoli di incidenza uguali o inferiori a 25° o
 a) profondità superiori a 5 volte il loro diametro,
 b) diametri inferiori a 0,4 mm e
 c) angoli di incidenza superiori a 25°;
-
-228
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 Nota tecnica:
 Ai fini del 9E003c, l’angolo di incidenza è misurato a
 partire da un piano tangente alla superficie di curvatura
@@ -16400,8 +16433,21 @@ inferiore;
 b) potenza di uscita globale superiore a 750 kW
 basata sulla norma CEE/ 80/1269 o sulla norma
 ISO 2534 o norme nazionali equivalenti e
-c) densità di potenza superiore a 700 kW/m 3 di
+c) densità di potenza superiore a 700 kW/m3 di
 «volume del parallelepipedo»;
+
+232
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco (Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 Nota tecnica:
 Il «volume del parallelepipedo» è definito dal prodotto
 delle tre dimensioni perpendicolari misurate nella
@@ -16427,17 +16473,6 @@ a) tecnologia necessaria per la produzione di
 sistemi motori aventi tutti i componenti seguenti
 che utilizzano materiali ceramici specificati in
 1C007:
-229
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 1. camicie dei cilindri,
 2. pistoni,
 3. teste dei cilindri e
@@ -16455,6 +16490,19 @@ seguenti:
 kg/minuto e
 3. superficie variabile di scarico all’interno del
 compressore o delle sezioni della turbina;
+
+233
+
+946.202.1
+
+N. Elenco (Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 c) tecnologia necessaria per la produzione di
 sistemi di iniezione di carburante con capacità
 multicarburante appositamente progettata (ad es.
@@ -16463,7 +16511,7 @@ ricoprono una gamma di viscosità da quella del
 gasolio (2,5 cSt a 318,8 K (37,8°C)) fino a
 quella della benzina (0,5 cSt a 310,8 K
 (37,8°C)), aventi le due caratteristiche seguenti:
-1. quantità iniettata superiore a 230 mm 3 per
+1. quantità iniettata superiore a 230 mm3 per
 iniezione per cilindro e
 2. controllo elettronico delle caratteristiche del
 regolatore di carico appositamente progettato
@@ -16479,28 +16527,12 @@ funzionamento a temperature superiori a 723
 k (450°C) misurate sulla parete del cilindro al
 limite superiore della corsa dell’anello di
 tenuta superiore del pistone.
-
-230
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 Nota tecnica:
-I «motori diesel ad elevate prestazioni» sono motori
-aventi pressione effettiva media specificata al freno
-uguale o superiore a 1,8 MPa alla velocità di 2300
-giri/min, purché la velocità nominale sia uguale o
-superiore a 2300 giri al minuto.
+I «motori diesel ad elevate prestazioni» sono
+motori aventi pressione effettiva media specificata
+al freno uguale o superiore a 1,8 MPa alla velocità
+di 2300 giri/min, purché la velocità nominale sia
+uguale o superiore a 2300 giri al minuto.
 
 9E101
 (M)
@@ -16526,18 +16558,18 @@ spazio specificati in 9A004, o beni specificati in
 A.4 PGO
 T:nessuna
 
-231
+234
 
 946.202.1
 
-Commercio
+O sul controllo dei beni a duplice impiego
 
-Allegato 3 29
+Allegato 331
 
 Elenco dei beni militari speciali
 Nota:
 Tra i beni menzionati nel presente allegato, i seguenti beni rientrano nel campo d’applicazione
-della legge federale del 13 dicembre 199630 sul materiale bellico:
+della legge federale del 13 dicembre 199632 sul materiale bellico:
 a) armi, sistemi d’arma, munizioni ed esplosivi militari;
 b)mattrezzature concepite o modificate specificatamente per il combattimento o per
 l’istruzione al combattimento e che di regola non sono utilizzabili per scopi civili.
@@ -16616,18 +16648,18 @@ MB 13
 
 Materiali speciali o di protezione
 
-29
-30
-
-232
+31
+32
 
 Nuovo testo giusta il n. I dell’O del DFE del 31 ago. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3148).
 RS 514.51
 
-O sul controllo dei beni a duplice impiego
+235
 
 946.202.1
+
+Commercio
 
 N. elenco
 
@@ -16636,8 +16668,8 @@ Designazione dei beni
 MB 14
 
 Materiali specializzati per l’addestramento militare (simulatori,
-velivoli teleguidati, addestratori di armamento, apparecchiature di tiro,
-ecc.)
+velivoli teleguidati, addestratori di armamento, apparecchiature di
+tiro, ecc.)
 
 MB 15
 
@@ -16679,22 +16711,18 @@ Tecnologia
 L’esportazione della tecnologia necessaria per lo sviluppo, la produzione o
 l’utilizzazione di beni specificati nell’allegato 3, è sottoposta ad autorizzazione
 secondo le disposizioni dell’allegato 3.
-La tecnologia necessaria per lo sviluppo, la produzione o l’utilizzazione di beni
-specificati nell’Elenco rimane sottoposta ad autorizzazione anche quando
-utilizzabile per merci non specificate nell’Elenco.
+La tecnologia necessaria per lo sviluppo, la produzione o l’utilizzazione di beni specificati nell’Elenco rimane sottoposta ad autorizzazione anche quando utilizzabile
+per merci non specificate nell’Elenco.
 L’autorizzazione all’esportazione di beni non è richiesta per la quantità minima di
-tecnologia necessaria per l’installazione, il funzionamento, la manutenzione e la
-riparazione dei beni che non sono sottoposti ad autorizzazione o di cui è stata
-autorizzata l’esportazione.
+tecnologia necessaria per l’installazione, il funzionamento, la manutenzione e la riparazione dei beni che non sono sottoposti ad autorizzazione o di cui è stata autorizzata l’esportazione.
 L’autorizzazione all’esportazione di tecnologia non è richiesta per le informazioni di
-pubblico dominio, per la ricerca scientifica di base o per la quantità minima di
-informazioni necessarie per le domande di brevetto.
+pubblico dominio, per la ricerca scientifica di base o per la quantità minima di informazioni necessarie per le domande di brevetto.
 
-233
+236
 
 946.202.1
 
-Commercio
+O sul controllo dei beni a duplice impiego
 
 2.nNota generale del software (NGS) per i beni militari speciali
 Fa stato la Nota generale del software (NGS) di cui all’allegato 2.
@@ -16730,8 +16758,8 @@ utilizzabili;
 Nota:
 MB 1d non sottopone ad autorizzazione le armi seguenti:
 1. moschetti, fucili e carabine anteriori al 1938;
-2. riproduzioni di moschetti, fucili e carabine, i cui originali
-sono anteriori al 1890;
+2. riproduzioni di moschetti, fucili e carabine, i cui
+originali sono anteriori al 1890;
 3. revolver, pistole e mitragliatrici anteriori al 1890 e loro
 riproduzioni.
 Nota:
@@ -16751,24 +16779,24 @@ lanciaproiettili, lanciafiamme, cannoni senza rinculo
 e loro dispositivi mimetici (signature reduction
 devices);
 Nota:
-MB 2a sottopone ad autorizzazione gli iniettori, i dispositivi
-di misura, i serbatoi di stoccaggio e altri componenti
-appositamente progettati per essere utilizzati con cariche
-propulsive liquide per uno dei materiali contemplati da MB
-2a.
+MB 2a sottopone ad autorizzazione gli iniettori, i
+dispositivi di misura, i serbatoi di stoccaggio e altri
+componenti appositamente progettati per essere utilizzati
+con cariche propulsive liquide per uno dei materiali
+contemplati da MB 2a.
 
 b) lanciatori o generatori militari di fumo, gas e
 materiale pirotecnico.
-234
+237
 
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
@@ -16809,10 +16837,6 @@ Bombe, siluri, razzi, missili nonché apparecchiature
 e accessori connessi, come segue, appositamente
 progettati a fini militari, e loro componenti
 appositamente progettati:
-
-A.4 PGO
-T:nessuna
-
 a) bombe, siluri, granate, candelotti fumogeni, razzi,
 mine, missili, cariche di profondità, bombe incendiarie
 e cariche militari da demolizione, prodotti pirotecnici
@@ -16832,16 +16856,19 @@ lancio, il puntamento, il dragaggio, il disinnesco,
 l’inganno, il disturbo, la detonazione o la rilevazione
 dei beni elencati in MB 4a.
 
-235
+238
 
-946.202.1
+A.4 PGO
+T:nessuna
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
 
 Agevolazioni
 
@@ -16882,13 +16909,17 @@ MB 6
 
 Autoveicoli e loro componenti, appositamente
 progettati o modificati a fini militari:
+
+A.4 PGO
+T:nessuna
+
 Nota tecnica:
 Ai fini del numero MB 6, il termine «autoveicoli» comprende
 anche i rimorchi.
 Note:
 1. MB 6 comprende:
-a) carri armati e altri veicoli militari armati e veicoli militari
-muniti di supporti per armi, di attrezzature per il
+a) carri armati e altri veicoli militari armati e veicoli
+militari muniti di supporti per armi, di attrezzature per il
 collocamento di mine o il lancio di munizioni di cui al
 numero MB 4;
 b) veicoli corazzati;
@@ -16902,19 +16933,16 @@ modifica strutturale, elettrica o meccanica che concerne uno
 o più componenti appositamente progettati a fini militari.
 Tali componenti sono:
 
-236
+239
 
-A.4 PGO
-T:nessuna
-
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
@@ -16943,10 +16971,6 @@ MB 7
 Agenti chimici o biologici, agenti antisommossa,
 sostanze radiottavie, relativi materiali, componenti,
 sostanze e tecnologie, come segue:
-
-A.4 PGO
-T:nessuna
-
 Nota:
 I numeri CAS sono indicati solo come esempio. Non
 comprendono tutti i prodotti e le sostanze chimiche
@@ -16960,10 +16984,10 @@ chimici;
 Nota:
 L’esportazione dei beni di cui al numero MB 7a modificati per
 uso bellico è vietata conformemente all’articolo 7 della legge
-federale del 13 dicembre 199631 sul materiale bellico.
+federale del 13 dicembre 199633 sul materiale bellico.
 
-b) precursori binari e precursori chiave di agenti C come
-segue:
+b) precursori binari e precursori chiave di agenti C
+come segue:
 1. difluoruri d’alchile (Me, Et, n-Pr o i-Pr) fosfonile,
 come:
 DF: difluoruro di metilfosfonile (CAS 676-99-3);
@@ -16973,20 +16997,25 @@ O-2-dialchile (Me, Et, n-Pr o i-Pr) -aminoetile
 corrispondenti, come:
 QL: metilfosfonite di O-etile e di O-2-di
 isopropilamminoetile (CAS 57856-11-8);
-31
+33
+
+240
 
 FF 1996 V 850
 
-237
+A.4 PGO
+T:nessuna
 
-946.202.1
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 3. cloro sarin: metilfosfonocloridato di O-isopropile
 (CAS 1445-76-7);
@@ -17033,20 +17062,17 @@ specifiche utilizzate per la loro produzione;
 h) biocatalizzatori per la decontaminazione e la
 degradazione di agenti di guerra chimica, e loro
 sistemi biologici come segue:
-238
 
-Agevolazioni
+241
 
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
+Commercio
+
 Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 1. biocatalizzatori, appositamente progettati per la
 decontaminazione e la degradazione degli agenti di
@@ -17094,16 +17120,20 @@ b) agenti vescicanti:
 solfuro di 2-cloroetile e di clorometile
 (CAS 2625-76-5);
 
-239
+242
 
-946.202.1
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 solfuro di bis (2-cloroetile)
 (CAS 505-60-2);
@@ -17156,26 +17186,24 @@ n) iodoacetato di etile;
 o) iodoacetone;
 p) cloropicrina.
 
-240
+243
 
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
-Designazione dei beni
+Commercio
 
-946.202.1
+Designazione dei beni
 
 Agevolazioni
 
 4. MB 7g, MB 7h2 e MB 7i3 comprendono soltanto
 tecnologie, colture di cellule e sistemi biologici specifici e
 non contemplano le tecnologie, le colture di cellule e i
-sistemi biologici destinati ad impieghi civili per esempio nel
-settore agricolo, farmaceutico, medico, zootecnico,
+sistemi biologici destinati ad impieghi civili per esempio
+nel settore agricolo, farmaceutico, medico, zootecnico,
 ambientale e dell’industria alimentare.
 5. MB 7c non comprende i gas lacrimogeni o altri agenti
 antisommossa imballati singolarmente e utilizzati per
@@ -17193,10 +17221,6 @@ MB 8
 
 Esplosivi militari e combustibili militari, inclusi i
 propellenti e sostanze connesse come segue:
-
-A.4 PGO
-T:nessuna
-
 a) sostanze, come segue, e miscele connesse:
 1. polvere di alluminio di forma sferica (CAS 742990-5) con dimensioni delle particelle di 60
 micrometri o inferiori fabbricate con materiali
@@ -17222,16 +17246,21 @@ carburo di boro (CAS 12069-32-8) di una
 purezza dell’85% o superiore con dimensione
 delle particelle inferiore a 60 micrometri.
 
-241
+244
 
-946.202.1
+A.4 PGO
+T:nessuna
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 3. perclorati, clorati e cromati mescolati con
 polvere di metallo o altri componenti di
@@ -17275,20 +17304,16 @@ del 70% o più; nitrato di idrazina (CAS
 20. ciclotrimetilenetrinitrammina (RDX) (CAS
 121-82-4); ciclonite; T4; esaidro-1, 3, 5trinitro-1, 3 5-triazina; trinitro-1, 3, 5-triazacicloesano (esogeno);
 
-242
+245
 
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
+Commercio
+
 Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 21. nitrato di idrossiammonio (HAN) (CAS
 13465-08-2); perclorato di idrossiammonio
@@ -17327,16 +17352,20 @@ di detonazione di 25 Gpa (250 kbar) o più,
 stabili a temperature di 250°C (523 K) o più
 per un periodo uguale o superiore a 5 minuti;
 
-243
+246
 
-946.202.1
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 3. qualsiasi altro propellente solido (UN Class
 1.1) non elencato in MB 8 con impulso teorico
@@ -17381,20 +17410,16 @@ polimeri;
 2. salicilato di rame basico (CAS 62320-94-9);
 salicilato di piombo (CAS 15748-73-9);
 
-244
+247
 
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
+Commercio
+
 Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 3. derivato bis (2,2 —dinitropropilici) di
 aldeide formica (CAS 5917-61-3) o di
@@ -17435,21 +17460,26 @@ viscosità a 30°C (303 K) inferiore a 47 poise
 (CAS 69102- 90-5);
 19. ossido ferrico sopraffino (ematite Fe 2O 3)
 avente una superficie specifica superiore a
-250 m2/g e una dimensione di particelle media
-uguale o inferiore a 0,003 micrometri
+250 m2/g e una dimensione di particelle
+media uguale o inferiore a 0,003 micrometri
 (CAS 1309-37-1);
-245
 
-946.202.1
+248
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
 
 N. Elenco
 (Regime)
 
-Commercio
-
 Designazione dei beni
 
-20. betaresorcilato di piombo (CAS 20936- 32-7);
+946.202.1
+
+Agevolazioni
+
+20. betaresorcilato di piombo (CAS 20936- 327);
 21. stannato di piombo (CAS 12036-31-6),
 maleato di piombo (CAS 19136-34-6), citrato
 di piombo (CAS 14450-60-3);
@@ -17489,28 +17519,25 @@ ossirano) (Poly-GLYN) (PGN)
 (CAS 68412-45-3), poliammina cianoetilata
 e suoi sali;
 
-246
+249
 
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
+946.202.1
 
 N. Elenco
 (Regime)
 
+Commercio
+
 Designazione dei beni
-
-946.202.1
-
-Agevolazioni
 
 34. tetraetilenepentaminaacrilonitrileglicidile
 (TEPANOL) (CAS 68412-46-4),
 poliammina cianoetilata addotta con
 glicidolo e i suoi sali;
 35. trifenil bismuto (TPB) (CAS 603-33-8);
-36. tris-1(2-metil) aziridil fosfin ossido (MAPO)
-(CAS 57-39-6), ossido di fosfina bis
+36. tris-1(2-metil) aziridil fosfin ossido
+(MAPO) (CAS 57-39-6), ossido di fosfina
+bis
 (2 metil aziridinil) 2 (2-idrossipropanossi)
 propilammino (BOBBA 8) e altri derivati
 del MAPO;
@@ -17518,18 +17545,18 @@ del MAPO;
 propano; (tris vinossi propano addotto,
 TVOPA) (CAS 53159-39-0);
 38. 1, 3, 5 triclorobenzene (CAS 108-70-3);
-39. 1, 2, 4 butanetriol (1, 2, 4 triidrossibut ano);
+39. 1, 2, 4 butanetriol (1, 2, 4 triidrossibutano);
 40. 1, 3, 5, 7-tetraacetil-1, 3, 5, 7-tetraaza cicloottano (TAT) (CAS 41378-98-7);
 41. 1, 4, 5, 8-tetraazadecaline (CAS 5409-42-7);
 42. poliepicloroidrina a funzione alcool a basso
 peso molecolare (minore di 10i000) e
 poliepiclorohydrindiol e triol.
 Note:
-1. Gli esplosivi e i combustibili militari che contengono i metalli
-o le leghe descritti in MB 8a1 e MB 8a2 sono sottoposti ad
-autorizzazione che siano o meno incapsulati in magnesio,
-alluminio, zirconio o berillio. Confronta anche 1C011
-dell’allegato 2.
+1. Gli esplosivi e i combustibili militari che contengono i
+metalli o le leghe descritti in MB 8a1 e MB 8a2 sono
+sottoposti ad autorizzazione che siano o meno incapsulati in
+magnesio, alluminio, zirconio o berillio. Confronta anche
+1C011 dell’allegato 2.
 2. MB 8 non sottopone ad autorizzazione il boro e il carburo di
 boro arricchito con boro-10 (almeno il 20% di boro-10 in
 totale).
@@ -17549,25 +17576,27 @@ f) nitrato di potassio;
 g) tetranitronaftalina;
 h) trinitroanisolo;
 i) trinitronaftalina;
+
+250
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 j) trinitrossilene;
 k) acido nitrico fumante non inibito e non arricchito;
 l) acetilene;
 m)propano;
 n) ossigeno liquido;
-
-247
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 o) perossido di idrogeno di concentrazione inferiore all’85%;
 p) mischmetall;
 q) N-pirrolidinone; 1-metil-2-pirrolidinone;
@@ -17600,10 +17629,14 @@ kk) trifluoruro di cloro.
 
 MB 9
 
-Navi da guerra e apparecchiature navali specializzate A.4 PGO
-e accessori, come segue, e loro componenti,
-T:nessuna
+Navi da guerra e apparecchiature navali
+specializzate e accessori, come segue, e loro
+componenti,
 appositamente progettati a fini militari:
+
+A.4 PGO
+T:nessuna
+
 a) navi da combattimento o navi appositamente
 progettate o modificate per l’attacco o per la difesa
 (di superficie o sottomarine) trasformate o meno in
@@ -17612,6 +17645,20 @@ indipendentemente dal loro stato di manutenzione o
 di servizio e dalla presenza o meno di sistemi di
 lancio di armi o di una corazzatura, e loro carene e
 parti di carene;
+
+251
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 b) motori come segue:
 1. motori diesel appositamente progettati per
 sottomarini, aventi le due caratteristiche seguenti:
@@ -17621,20 +17668,6 @@ b) velocità di rotazione di 700 giri/ min. o più;
 2. motori elettrici appositamente progettati per
 sottomarini aventi le caratteristiche seguenti:
 a) potenza di uscita superiore a 0,75 MW;
-
-248
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 b) inversione rapida;
 c) raffreddati a liquido; e
 d) ermetici;
@@ -17666,6 +17699,8 @@ dei marchi ed apparecchiature contenenti tali
 cuscinetti.
 MB 10
 
+252
+
 Aeromobili, aeromobili senza equipaggio, motori per
 aeromobili, materiali connessi e componenti,
 appositamente progettati o modificati a fini militari,
@@ -17673,6 +17708,17 @@ come segue:
 
 A.4 PGO
 T:nessuna
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
 
 a) aeromobili da combattimento ed elicotteri da attacco
 nonché loro componenti appositamente progettati;
@@ -17684,17 +17730,6 @@ sostegno militare nonché loro componenti
 appositamente progettati;
 Nota:
 Confronta anche 7A099 dell’allegato 2.
-
-249
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
 
 c) motori aeronautici appositamente progettati o
 modificati a fini militari e loro componenti
@@ -17719,9 +17754,21 @@ f) apparecchi e dispositivi per il rifornimento sotto
 pressione di carburante per aeromobili, apparecchi
 appositamente progettati per facilitare le operazioni
 in spazi ristretti ed apparecchiature terrestri,
-appositamente progettate per aeromobili sottoposti ad
-autorizzazione da MB 10a o MB 10b o per motori
+appositamente progettate per aeromobili sottoposti
+ad autorizzazione da MB 10a o MB 10b o per motori
 aeronautici di cui al paragrafo MB 10c;
+
+253
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
 g) apparecchiature di pressurizzazione per la
 respirazione e tute di volo parzialmente pressurizzate,
 tute anti-g, caschi militari, maschere di protezione e
@@ -17736,22 +17783,6 @@ come segue:
 a) il lancio di commando su obbiettivi prescelti;
 b) il lancio di truppe paracadutiste;
 2. paracadute per il lancio di materiale;
-
-250
-
-Agevolazioni
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 3. paracadute frenanti, paracadute stabilizzatori ed
 antiavvitamento per la stabilizzazione ed il
 controllo dell’assetto dei corpi in caduta, ad
@@ -17771,6 +17802,22 @@ paracadutati, apparecchiature appositamente
 progettate o modificate a fini militari per lanci con
 apertura controllata a qualsiasi altezza, comprese le
 apparecchiature per l’ossigeno.
+
+254
+
+Agevolazioni
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 Note:
 1. MB 10b non sottopone ad autorizzazione gli aeromobili o le
 loro varianti appositamente progettati a fini militari che:
@@ -17789,10 +17836,10 @@ appositamente progettati;
 b) i motori alternativi o i loro componenti appositamente
 progettati.
 3. Ai sensi di MB 10b e MB 10c relativi ai componenti
-appositamente progettati e materiali associati per aeromobili
-o motori aeronautici non militari modificati a fini militari,
-sono compresi soltanto i componenti militari e i materiali
-militari associati necessari alla modifica.
+appositamente progettati e materiali associati per
+aeromobili o motori aeronautici non militari modificati a
+fini militari, sono compresi soltanto i componenti militari e
+i materiali militari associati necessari alla modifica.
 
 MB 11
 
@@ -17803,20 +17850,6 @@ a fini militari e loro componenti appositamente
 progettati.
 Nota:
 MB 11 comprende:
-
-251
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 a) le apparecchiature di contromisure elettroniche (ECM) e di
 contro-contromisure elettroniche (ECCM), comprese le
 apparecchiature elettroniche di disturbo e contro disturbo,
@@ -17843,12 +17876,29 @@ caricamento di segni di rocnoscimento (keyloader) ed
 apparecchiature per la gestione, produzione e distribuzione di
 chiavi.
 
+255
+
+946.202.1
+
+Commercio
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 MB 12
 
 Sistemi d’arma ad energia cinetica ad alta velocità
 (high velocity kinetic energy weapon systems) ed
 apparecchiature associate, come segue, e loro
 componenti appositamente progettati:
+
+A.4 PGO
+T:nessuna
+
 a) sistemi d’arma ad energia cinetica ad alta velocità
 (kinetic energy weapon systems) appositamente
 progettati per la distruzione di un bersaglio o per farne
@@ -17865,23 +17915,6 @@ cinetica ad alta velocità:
 a) sistemi di lancio-propulsione in grado di accelerare masse
 più grandi di 0,1 g a velocità maggiori di 1,6 km/sec., a
 fuoco singolo o rapido;
-
-252
-
-A.4 PGO
-T:nessuna
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 b) apparecchiature di produzione di potenza immediatamente
 disponibile, di schermatura elettrica (electric armour), di
 immagazzinamento di energia, di gestione del calore, di
@@ -17909,11 +17942,27 @@ dispositivi di trasporto civile.
 sotto-calibri o utilizzanti solo propulsione chimica, e le loro
 munizioni, confronta MB1, MB2, MB3 e MB4.
 
+256
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+Agevolazioni
+
 MB 13
 
-Materiali o costruzioni speciali o di protezione e loro A.4 PGO
+Materiali o costruzioni speciali o di protezione e loro
 componenti, come segue:
+
+A.4 PGO
 T:nessuna
+
 a) piastre blindate, come segue:
 1. fabbricate per adempiere una norma militare o una
 specificazione militare; o
@@ -17934,20 +17983,6 @@ militari (shelters);
 classico, non equipaggiati con un tipo qualsiasi di
 dispositivo accessorio, modificati o progettati al fine di
 ottenere un tale dispositivo.
-
-253
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
-Agevolazioni
-
 3. MB 13d non comprende i singoli abiti corazzati e i loro
 accessori impiegati dall’utente per la sua protezione
 personale.
@@ -17978,6 +18013,20 @@ addestratori per l’impiego di radar;
 addestratori per l’impiego di strumenti di volo;
 addestratori per la navigazione;
 addestratori per il lancio di missili;
+
+257
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
+Agevolazioni
+
 aeromobili senza equipaggio;
 addestratori di armamento;
 addestratori per la guida di aeromobili senza equipaggio;
@@ -18003,23 +18052,6 @@ d) apparecchiature di immagine a infrarossi o termiche;
 e) apparecchiature radar per captare le immagini;
 f) apparecchiature di contromisure (ECM) o di controcontromisure (ECCM) per le apparecchiature
 sottoposte ad autorizzazione da MB15a-MB15e.
-
-254
-
-A.4 PGO
-T:nessuna
-
-O sul controllo dei beni a duplice impiego
-
-N. Elenco
-(Regime)
-
-Designazione dei beni
-
-946.202.1
-
-Agevolazioni
-
 Nota:
 MB 15f comprende il materiale appositamente progettato per
 degradare il funzionamento e l’efficacia dei sistemi militari
@@ -18045,13 +18077,30 @@ otturatori che costituiscono parti essenziali di apparati
 fotografici ad alta velocità;
 i) gli invertitori d’immagine a fibra ottica;
 j) i fotocatodi a semiconduttori composti.
+
+258
+
+A.4 PGO
+T:nessuna
+
+O sul controllo dei beni a duplice impiego
+
+N. Elenco
+(Regime)
+
+Designazione dei beni
+
+946.202.1
+
+Agevolazioni
+
 2. MB 15 non comprende tubi intensificatori di immagine
 della prima generazione o apparecchiature appositamente
 progettate per l’impiego di tubi intensificatori di immagine
 della prima generazione.
 Nota complementare:
 Per quanto concerne i traguardi di puntamento con tubi
-intensificatori di immagine della prima generazione :
+intensificatori di immagine della prima generazione:
 confronta: MB 1d, MB 2c e MB5a.
 Nota complementare:
 Confronta anche 6A002a2 e 6A002b dell’allegato 2.
@@ -18079,18 +18128,6 @@ T:nessuna
 
 a) apparecchi autonomi per immersione e nuoto
 subacqueo, come segue:
-
-255
-
-946.202.1
-
-N. Elenco
-(Regime)
-
-Commercio
-
-Designazione dei beni
-
 1. apparecchi a circuito chiuso e semichiuso a
 rigenerazione d’aria, appositamente progettati a
 fini militari (p. es. specialmente progettati per
@@ -18102,6 +18139,18 @@ aperto in apparecchi a fini militari;
 usati con le apparecchiature contemplate in MB 17a;
 b) materiale da costruzione appositamente progettato a
 fini militari;
+
+259
+
+946.202.1
+
+N. Elenco
+(Regime)
+
+Commercio
+
+Designazione dei beni
+
 c) infissi (fittings), rivestimenti e trattamenti esterni per
 la soppressione dei marchi appositamente progettati a
 fini militari;
@@ -18122,8 +18171,8 @@ infiammabilità superiori a 839 K (566°C); o
 in un ambiente colpito da impulsi elettromagnetici
 (EMP);
 f) biblioteche (banche dati tecniche parametriche)
-appositamente progettate a fini militari con i materiali
-contemplati nell’allegato 3.
+appositamente progettate a fini militari con i
+materiali contemplati nell’allegato 3.
 g) apparecchiature di produzione di energia e di
 propulsione nucleare, compresi i reattori nucleari,
 appositamente progettati a fini militari nonché loro
@@ -18133,8 +18182,18 @@ h) apparecchiature e materiale, rivestito o trattato, per la
 soppressione dei marchi, appositamente progettati a
 fini militari, se non contemplati in altro modo
 nell’allegato 3;
+Nota:
+MB 17h non comprende singoli prodotti ottenuti con il
+materiale summenzionato, compresi gli indumenti se sono
+destinati all’uso personale.
 
-256
+i) simulatori appositamente progettati per reattori
+nucleari militari;
+j) officine mobili di riparazione, appositamente progettate per la manutenzione di apparecchiature militari;
+k) gruppi elettrogeni mobili, appositamente progettati a
+fini militari;
+l) contenitori appositamente progettati a fini militari.
+260
 
 Agevolazioni
 
@@ -18149,17 +18208,6 @@ Designazione dei beni
 
 Agevolazioni
 
-Nota:
-MB 17h non comprende singoli prodotti ottenuti con il
-materiale summenzionato, compresi gli indumenti se sono
-destinati all’uso personale.
-
-i) simulatori appositamente progettati per reattori
-nucleari militari;
-j) officine mobili di riparazione, appositamente progettate per la manutenzione di apparecchiature militari;
-k) gruppi elettrogeni mobili, appositamente progettati a
-fini militari;
-l) contenitori appositamente progettati a fini militari.
 Nota tecnica:
 «Appositamente progettati a fini militari» ai sensi del numero
 MB 17l sono i contenitori con una delle caratteristiche militari
@@ -18200,7 +18248,8 @@ l’assemblaggio di componenti, l’esercizio, la
 manutenzione e la riparazione di impianti completi di
 produzione, anche se i componenti stessi non sono
 contemplati.
-257
+
+261
 
 946.202.1
 
@@ -18246,8 +18295,8 @@ come segue:
 a) idrazina (cfr. MB 8a18);
 b) esplosivi militari (cfr. MB 8);
 2. i materiali superconduttori non sottoposti ad
-autorizzazione dal paragrafo 1C005 dell’allegato 2, gli
-elettromagneti superconduttori non sottoposti ad
+autorizzazione dal paragrafo 1C005 dell’allegato 2,
+gli elettromagneti superconduttori non sottoposti ad
 autorizzazione dal paragrafo 3A001e3 dell’allegato 2,
 gli equipaggiamenti elettrici superconduttori non
 sottoposti ad autorizzazione dal paragrafo MB 20b;
@@ -18256,8 +18305,8 @@ forma lamellare a partire dalla fase vapore (cfr. MB
 8a2).
 b) Il termine «beni definiti nell’allegato 3» non comprende:
 1. pistole da segnalazione (cfr. MB 2b);
-2. le sostanze non sottoposte ad autorizzazione dalla nota
-3 del paragrafo MB 7;
+2. le sostanze non sottoposte ad autorizzazione dalla
+nota 3 del paragrafo MB 7;
 3. dosimetri di controllo delle radiazioni ad uso
 personale e maschere per la protezione da specifici
 rischi industriali (cfr. MB 7f);
@@ -18265,7 +18314,7 @@ rischi industriali (cfr. MB 7f);
 (HNF2), acido nitrico fumante e polvere di nitrato di
 potassio (cfr. nota 5 del paragrafo MB 8);
 
-258
+262
 
 Agevolazioni
 
@@ -18331,7 +18380,7 @@ duratura nel caso di una osservazione senza ottica
 d’ingrandimento, ossia senza protezione dell’occhio
 o con un’aiuto correttivo della vista.
 
-259
+263
 
 946.202.1
 
@@ -18375,7 +18424,7 @@ f) ottiche adattive e dispositivi di coniugazione di fase
 (phase conjugators);
 g) iniettori di corrente per fasci di ioni di idrogeno negativi;
 h) componenti di acceleratore (accelerator components)
-qualificati per impiego sp aziale;
+qualificati per impiego spaziale;
 i) apparecchiature di focalizzazione di fasci di ioni negativi
 (negative ion beam funnelling equipment);
 j) apparecchiature per il controllo e l’orientamento di un
@@ -18395,7 +18444,7 @@ spaziali, in grado di funzionare durante il moto e di
 produrre o mantenere temperature inferiori a 103 K
 (–170°C);
 
-260
+264
 
 A.4 PGO
 T:nessuna
@@ -18445,8 +18494,8 @@ l’attualizzazione (up- dating) di software integrati
 in sistemi d’arma militari;
 c) modellare o simulare operazioni militari non
 specificate in MB 14;
-d) le applicazioni nell’ambito dei sistemi di gestione,
-d’informazione e di esplorazione (C3l);
+d) le applicazioni nell’ambito dei sistemi di
+gestione, d’informazione e di esplorazione (C3l);
 2. software per determinare gli effetti di armi da guerra
 convenzionali, nucleari, chimiche o biologiche.
 
@@ -18467,13 +18516,13 @@ Nota:
 MB 22 non contempla l’informazione sulla tecnologia la cui
 trasmissione è essenziale in una procedura d’offerta.
 
-261
+265
 
 946.202.1
 
 Commercio
 
-Allegato 4 32
+Allegato 434
 
 Elenco degli Stati di cui agli articoli 8 e 13:
 Argentina
@@ -18502,11 +18551,11 @@ Svezia
 Ungheria
 Stati Uniti d’America
 
-32
+34
 
-262
+266
 
-Nuovo testo giusta il n. I dell'O del DFE del 31 ago. 1999, in vigore dal 1° gen. 2000
+Nuovo testo giusta il n. I dell’O del DFE del 31 ago. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3148).
 
 O sul controllo dei beni a duplice impiego
@@ -18583,7 +18632,8 @@ GLONASS
 Sistemi globali di navigazione via satellite (global navigation
 satellite system)
 GPS
-Posizionamento globale a mezzo satellite (global positioning system)
+Posizionamento globale a mezzo satellite (global positioning
+system)
 HBT
 Transistori etero bipolari (hetero-bipolar transistors)
 HDDR
@@ -18591,8 +18641,7 @@ Modulo di registrazione numerica ad alta densità
 (high density digital recording)
 HEMT
 Transistori ad elevata mobilità di elettroni (high electron
-mobility transistors)
-263
+267
 
 946.202.1
 
@@ -18633,11 +18682,11 @@ SRA
 SRAM
 SRM
 SSB
-SSR
-264
+268
 
 Commercio
 
+mobility transistors)
 Organizzazione per l’aviazione civile internazionale
 (International Civil Aviation Organisation)
 Institute of Electrical and Electronic Engineers
@@ -18683,10 +18732,10 @@ Assieme rimpiazzabile in laboratorio (shop replaceable assembly)
 Memoria statica ad accesso casuale (static random access memory)
 SACMA Recommended Methods
 Single Sideband
-Radar secondari di sorveglianza (secondary surveillance radar)
 
 O sul controllo dei beni a duplice impiego
 
+SSR
 TCSEC
 TIR
 UCV
@@ -18698,6 +18747,7 @@ YAG
 
 946.202.1
 
+Radar secondari di sorveglianza (secondary surveillance radar)
 Trusted Computer System Evaluation Criteria
 Lettura totale del misuratore (total indicated reading)
 Unità di controllo e di visualizzazione (control and display unit)
@@ -18708,7 +18758,7 @@ Carico di rottura (ultimate tensile strength)
 Radiofaro VHF onnidirezionale (very high frequenca omnidirectional range)
 Laser a granato di ittio e alluminio (yttrium/aluminium garnet)
 
-265
+269
 
 946.202.1
 
@@ -18716,8 +18766,7 @@ Commercio
 
 Indice
 L’indice intende fornire un aiuto pratico all’utente. Non fa tuttavia parte dell’elenco
-delle esportazioni e non è giuridicamente vincolante. Eventuali sue lacune non
-giustificano in alcun modo l’omissione del deposito di una domanda di permesso di
+delle esportazioni e non è giuridicamente vincolante. Eventuali sue lacune non giustificano in alcun modo l’omissione del deposito di una domanda di permesso di
 esportazione, se quest’ultimo è obbligatorio.
 Spiegazione dei segni:
 DEF = Definizione dei termini
@@ -18747,7 +18796,7 @@ butanolato-1, tris (diottile) fosfato
 2,2-dinitropropanolo
 2,4,5-trinitrotoluene (TNT)
 2,4,6 trinitroresorcina
-2,4,6,8-tetranitro-2,4,6,8-tetraaza-biciclo (3,3,0)-ottanone-3
+2,4,6,8-tetranitro-2,4,6,8-tetraaza-biciclo (3,3,0)-ottanone3
 2,4,6-trinitro-2,4,6-triaza-ciclo-esanono
 2-nitrodifenilammina (2-NDPA)
 3-azoico 3-nitraza-1,5 pentano diisocianato
@@ -18756,7 +18805,8 @@ butanolato-1, tris (diottile) fosfato
 3-quinuclidinile, benzylato di (BZ)
 4-nitrodifenilammina (4-NDPA)
 5,7-diammino-4,6-dinitrobenzofurazono-1-ossido, CL-14
-7-diammino-4, 6-dinitrobenzofurazono- 1-ossido (ADNBF)
+7-diammino-4, 6-dinitrobenzofurazono- 1-ossido
+(ADNBF)
 ABC, apparecchiature
 abiti protettivi
 – ventilati in modo indipendentemente
@@ -18777,10 +18827,7 @@ MB8e
 MB8a
 MB8e
 
-– stazioni di allineamento degli assi degli
-– tecnologia per
-
-266
+270
 
 MB8a
 1C350
@@ -18807,8 +18854,6 @@ MB8a
 4A003d
 7A001, 7A101, 7A103a,
 7B001
-7B003f
-7E004a
 
 946.202.1
 
@@ -18816,12 +18861,20 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
+Indice
+
+– stazioni di allineamento degli assi degli
+– tecnologia per
 accensione multipunto
 – sistemi di
 accesso
 – controllo dell’
 – unità di a. ai supporti
 – unità di controllo di a. alla rete
+
+7B003f
+7E004a
+
 acciai Maraging
 accoppiamento per forzatura
 – macchine di
@@ -18866,10 +18919,6 @@ aeromobili
 – da addestramento
 – da attacco
 – da combattimento
-– da ricognizione
-– per il lancio con il paracadute di truppe
-
-Indice
 
 3A232
 5A002
@@ -18901,7 +18950,8 @@ MB8, DEF
 MB8a
 MB10, 1A001a, 1A001c,
 1B003b, 7A003, 7A099,
-7e004a, 9A006b, 9E003d, DEF
+7e004a, 9A006b, 9E003d,
+DEF
 MB 10, 1E002f, 7A003,
 7A009, 7E003, 9A001a, DEF
 MB8d
@@ -18917,10 +18967,8 @@ MB10d
 MB10b
 MB10b
 MB10a
-MB10b
-MB10b
 
-267
+271
 
 946.202.1
 
@@ -18930,6 +18978,8 @@ Designazione dei beni
 
 Indice
 
+– da ricognizione
+– per il lancio con il paracadute di truppe
 – per il lancio di materiale militare
 – per il trasporto di truppe
 – senza equipaggio
@@ -18942,6 +18992,8 @@ agenti anti-sommossa
 agenti biologici adatti per l’uso in guerra
 agenti patogeni
 
+MB10b
+MB10b
 MB10b
 MB10b
 MB10d
@@ -18987,10 +19039,8 @@ alluminuri
 altimetri
 – avionici
 – radar
-amalgami
-– pompe per
 
-268
+272
 
 2B352g
 1C231
@@ -19035,7 +19085,6 @@ MB8a, 1C111a
 2E003f
 7A006, 7A106
 7A006, 7A106
-1B233b
 
 946.202.1
 
@@ -19043,8 +19092,8 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
-Indice
-
+amalgami
+– pompe per
 ammidi di aziridina polifunzionali
 AMMO, acidometilossetano
 ammoniaca
@@ -19072,7 +19121,7 @@ analizzatori
 – di segnali
 anello chiuso
 – tecniche ad
-anidride carbonica (CO 2)
+anidride carbonica (CO2)
 – laser ad
 anime
 – apparecchiature di fabbricazione di
@@ -19084,13 +19133,6 @@ antimonio
 – composti organici di
 – idruri di
 apparecchi da ripresa
-
-MB8e
-MB8e
-1B227
-1B227
-1B227
-
 – a elevata velocità
 – elettronici
 – a scansione
@@ -19101,13 +19143,19 @@ apparecchiature acustiche
 – navali
 – software per
 – tecnologia per
-apparecchiature di telecomunicazione per essere utilizzate a
-bordo di satelliti, tecnologia per
+apparecchiature di telecomunicazione per essere utilizzate
+a bordo di satelliti, tecnologia per
 apparecchiature radio
 – software per
-apparecchiature telefoniche senza filo
-aramidici, materiali
 
+Indice
+
+1B233b
+MB8e
+MB8e
+1B227
+1B227
+1B227
 1C350
 MB8a
 MB8a
@@ -19150,15 +19198,19 @@ MB15b, 6A003, 6A003b,
 5E001b
 MB11, 5A001b
 5D001d
-5A002a
-1C210a
 
-269
+273
 
 946.202.1
 
+Commercio
+
 Designazione dei beni
 
+Indice
+
+apparecchiature telefoniche senza filo
+aramidici, materiali
 arco catodico
 – deposizione fisica in fase di vapore per
 argon
@@ -19214,14 +19266,11 @@ autoveicoli militari
 – armati
 – componenti di
 – corazzati
-– in grado di attraversare a guado acque profonde
-– muniti di supporti per armi
 
-270
+5A002a
+1C210a
 
-Commercio
-
-Indice
+274
 
 2E003f
 6A005a, 6A205a
@@ -19265,8 +19314,6 @@ MB6
 MB6
 MB6
 MB6
-MB6
-MB6
 
 946.202.1
 
@@ -19276,6 +19323,8 @@ Designazione dei beni
 
 Indice
 
+– in grado di attraversare a guado acque profonde
+– muniti di supporti per armi
 avionico, materiale
 – software per
 – tecnologia per
@@ -19292,6 +19341,8 @@ banda passante
 – in tempo reale
 – istantanea
 
+MB6
+MB6
 7
 7D
 7E
@@ -19333,8 +19384,6 @@ bismuto
 BNCP, perclorati di cis-bis (5-nitrotetrazolato) pentaamina
 cobalto (III)
 BNO, nitrileossido di butadiene
-BOBBA 8, ossido di fosfina bis (2 metil aziridil) 2
-(2-idrossipropanosi) propilammino
 
 MB8a
 1C111a
@@ -19380,30 +19429,19 @@ MB8e
 1C229
 MB8a
 MB8e
-MB8e
 
-271
+275
 
 946.202.1
 
-Commercio
-
 Designazione dei beni
 
-Indice
-
+BOBBA 8, ossido di fosfina bis (2 metil aziridil) 2
+(2-idrossipropanosi) propilammino
 bobine di induzione
 bombe
 – incendiarie
 boro
-
-2B226
-MB3, MB4, MB4a
-MB4a
-MB8a, 1C011b, 1C111, 1C225
-MB8a, 1C011b
-1C010c
-
 – carburo di
 – fibre di
 braccio
@@ -19450,11 +19488,21 @@ calcolatori
 calibrazione, apparecchiature di
 calibri
 – alla manganina
-calore
-– scambiatori di
 
-272
+276
 
+Commercio
+
+Indice
+
+MB8e
+2B226
+MB3, MB4, MB4a
+MB4a
+MB8a, 1C011b, 1C111,
+1C225
+MB8a, 1C011b
+1C010c
 2B225
 MB7i
 MB7i
@@ -19499,7 +19547,6 @@ MB5a
 4E
 7B001
 6A226a
-2B350d
 
 946.202.1
 
@@ -19507,8 +19554,8 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
-Indice
-
+calore
+– scambiatori di
 – sorgenti nucleari di
 camere
 – ambientali
@@ -19520,9 +19567,6 @@ camere di spinta
 – pressurizzate
 – rivestimenti ablativi per
 – tecnologia per
-
-1C012
-
 – ugelli per
 campioni di frequenza atomici
 canale comune, segnalazione su
@@ -19566,9 +19610,11 @@ caschi militari
 catalizzatori
 – per il recupero del trizio
 – per la produzione dell’acqua pesante
-– platinati
-catapulte per il salvataggio
 
+Indice
+
+2B350d
+1C012
 9B106
 9B106b
 9E003a
@@ -19616,10 +19662,8 @@ MB3
 MB10g
 1A225
 1A225, 1A226
-1A225
-MB10g
 
-273
+277
 
 946.202.1
 
@@ -19629,6 +19673,8 @@ Designazione dei beni
 
 Indice
 
+– platinati
+catapulte per il salvataggio
 catocene
 catodi
 – elementi di
@@ -19640,6 +19686,8 @@ cavi
 a fibre ottiche
 – di comunicazione a fibre ottiche
 
+1A225
+MB10g
 MB8e
 3A001b
 3A001b
@@ -19689,10 +19737,8 @@ circuiti
 circuiti integrati
 – a film
 – a microonde
-– a micropiastrine multiple
-– apparecchiature di collaudo per
 
-274
+278
 
 5A001c
 5A001c
@@ -19737,8 +19783,6 @@ MB8a
 3A, 3A001a, 3A001b, 3A001d
 3A001a, DEF
 3A001b
-3A001a, DEF
-3B002b
 
 946.202.1
 
@@ -19748,6 +19792,8 @@ Designazione dei beni
 
 Indice
 
+– a micropiastrine multiple
+– apparecchiature di collaudo per
 – apparecchiature per il collaudo di c. a microonde
 – costruiti su richiesta del cliente
 – ibridi
@@ -19772,6 +19818,8 @@ codice
 – oggetto
 – sorgente
 
+3A001a, DEF
+3B002b
 3A001b
 3A001a
 3A001a, DEF
@@ -19809,8 +19857,6 @@ comandi di volo a fibre ottiche
 combustibile
 – contenitori di c. per cariche
 – metallico
-– militare
-– per aerei
 
 MB8a
 MB8a
@@ -19851,21 +19897,29 @@ MB7h
 7E004c
 MB3
 MB8a, 1C011, 1C111
-MB8
-MB8d
 
-275
+279
 
 946.202.1
 
+Commercio
+
 Designazione dei beni
 
+Indice
+
+– militare
+– per aerei
 commutatori
 – di circuiti
 commutazione
 – di corrente
 – dispositivi di
 – ottica
+
+MB8
+MB8d
+
 commutazione ottica
 – software per
 commutazione, complesso di
@@ -19902,14 +19956,8 @@ contenimento
 – mezzi di c. biologico
 contornatura
 controllo di
-– tecnologia per il controllo di
-controllo
 
-276
-
-Commercio
-
-Indice
+280
 
 5A001c
 3A001d
@@ -19933,13 +19981,14 @@ DEF
 1B001, 1B101, 1B201
 1A202
 1D002
-1A002, 1A202, 1B001, 1B101,
-1B201, 1B901, 1C007, 1C010,
-1C107b, 1C210, 1D002,
-1E002c, 1E103, 2B001,
-2B104, 2B201, 2E003f,
-6A004, 8A002o, 9A008b,
-9A010, 9A110, 9E003, DEF
+1A002, 1A202, 1B001,
+1B101, 1B201, 1B901, 1C007,
+1C010, 1C107b, 1C210,
+1D002, 1E002c, 1E103,
+2B001, 2B104, 2B201,
+2E003f, 6A004, 8A002o,
+9A008b, 9A010, 9A110,
+9E003, DEF
 1A001
 1C009
 3C003a
@@ -19957,9 +20006,6 @@ DEF
 2B001a, 2B001b, 2B001c,
 2B001d, 2B001e, 2B009a,
 2B109, 2B201, 2D002a, DEF
-2D002a
-2B003, 2B004, 2B009, 2B109,
-2B116, 2B204
 
 946.202.1
 
@@ -19969,12 +20015,15 @@ Designazione dei beni
 
 Indice
 
-– adattivo
-– a programma registrato
+– tecnologia per il controllo di
+controllo
 
+2D002a
+2B003, 2B004, 2B009, 2B109,
+2B116, 2B204
 2D002b, DEF
-2B005, 3B001, 3B002, 3D002,
-DEF
+2B005, 3B001, 3B002,
+3D002, DEF
 7, DEF
 DEF
 2, DEF
@@ -19994,6 +20043,8 @@ MB5a
 2D001, 2D002
 5E001b
 
+– adattivo
+– a programma registrato
 – della potenza irradiata
 – di canali di comunicazione
 – di contorantura
@@ -20042,9 +20093,6 @@ coxiella burnetii
 crescita epitassiale
 – a fascio molecolare
 – apparecchiature per
-– apparecchiature per c. a fascio molecolare
-criorefrigeratore
-cristalli liquidi
 
 7D003d, 7E004b, DEF
 7E004a, DEF
@@ -20076,16 +20124,20 @@ MB3
 1C351b
 3B001a
 3B001a
-3B001a
-9A006a
-1C008b
 
-277
+281
 
 946.202.1
 
+Commercio
+
 Designazione dei beni
 
+Indice
+
+– apparecchiature per c. a fascio molecolare
+criorefrigeratore
+cristalli liquidi
 cristalli singoli
 – di tellururo di cadmio
 – di tellururo di cadmio-zinco
@@ -20099,6 +20151,11 @@ transazioni bancarie
 – numerica
 crittografia
 crogioli
+
+3B001a
+9A006a
+1C008b
+
 CTP, composite theoretical performance
 cupole di protezione di antenne radar
 – software per la produzione di
@@ -20137,14 +20194,8 @@ deposizione
 – apparecchiature per la d. di strati inorganici
 – apparecchiature per la d. in fase di vapore di elementi
 chimici (CVD)
-– apparecchiature per la d. per arco catodico
-– fisica
 
-278
-
-Commercio
-
-Indice
+282
 
 6C002b
 6C002b
@@ -20189,9 +20240,6 @@ MB7i
 2B993a, 3B001d
 2B005
 1B001d, 1B101d, 2B005a,
-2B104, 3B001d
-2B005c
-2B005f
 
 946.202.1
 
@@ -20199,8 +20247,8 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
-Indice
-
+– apparecchiature per la d. per arco catodico
+– fisica
 – fisica in fase di vapore per arco catodico
 – fisica in fase di vapore per evaporazione termica
 (TE-PVD)
@@ -20220,9 +20268,6 @@ detonatori
 – a ponte esplodente
 – a trasmettitore d’impluso
 – per esplosivi
-
-2E003f
-
 deuterio
 – fluoruro di (DF) (laser a)
 deviazione di posizione angolare
@@ -20257,10 +20302,13 @@ dimetile
 – fosfito di
 – metilfosfonato di
 dimetilidrazina
-– asimmetrica
-– simmetrica
-dinitrato glicol dietilenico
 
+Indice
+
+2B104, 3B001d
+2B005c
+2B005f
+2E003f
 2B005
 2E003f
 2B005c, 2B993b
@@ -20304,11 +20352,8 @@ MB8e
 MB8e
 1C350
 1C350
-MB8a
-MB8a
-1C111c
 
-279
+283
 
 946.202.1
 
@@ -20318,6 +20363,9 @@ Designazione dei beni
 
 Indice
 
+– asimmetrica
+– simmetrica
+dinitrato glicol dietilenico
 dinitroglicolurile (DNGU, DINGU)
 diodi laser
 diottimaleato
@@ -20372,17 +20420,17 @@ elettroni
 elettronici, materiali
 eliche
 – controrotanti
-– di sollevamento per veicoli ad effetto di superficie
-– parzialmente immerse
-– penetranti la superficie
 
+MB8a
+MB8a
+1C111c
 MB8a
 3A001a, 6A005b
 MB8e
 MB8a
 MB7i
 
-280
+284
 
 2B352e
 MB4b
@@ -20424,9 +20472,6 @@ MB8e
 3
 8A002o
 8A002o
-8A003l
-8A002o
-8A002o
 
 946.202.1
 
@@ -20436,6 +20481,9 @@ Designazione dei beni
 
 Indice
 
+– di sollevamento per veicoli ad effetto di superficie
+– parzialmente immerse
+– penetranti la superficie
 – sistemi di
 – sistemi di distribuzione del flusso delle
 – sistemi di raddrizzamento del flusso delle
@@ -20480,6 +20528,9 @@ esantema
 esogeno ciclotrimetilenetrinitrammina (RDX)
 esperti, sistemi
 
+8A003l
+8A002o
+8A002o
 8A002o
 8A002o
 8A002o
@@ -20494,9 +20545,6 @@ estrusione
 eteri di fenilene
 etero-epitassiali, materiali
 etietilendiamminodinitrato (EDDN)
-etile
-– bromoacetato di
-– idroacetato di
 
 8D002
 8A002o
@@ -20540,19 +20588,16 @@ MB17e, 2B007, 2B207, DEF
 1C006b
 3C001
 MB8e
-MB7i
-MB7i
 
-281
+285
 
 946.202.1
 
-Commercio
-
 Designazione dei beni
 
-Indice
-
+etile
+– bromoacetato di
+– idroacetato di
 – metilfosfonito di
 etilesilacrilato
 evaporatori
@@ -20598,21 +20643,23 @@ fibre
 – di boro
 – fascio di
 – macchine per l’avvolgimento delle
-
-MB7b
-MB8e
-
 – trattamento speciale della superficie delle
 fibre ottiche
 filamenti
 – macchine per l’avvolgimento di
 – macchine per l’avv. di fil., software per
 – superconduttori
-– superconduttori a f. multipli
-filato
 
-282
+286
 
+Commercio
+
+Indice
+
+MB7i
+MB7i
+MB7b
+MB8e
 1B233
 5A002c
 7, 9, DEF
@@ -20656,9 +20703,6 @@ MB8a
 1B001a, 1B101a, 1B201,
 1D001
 1B901
-1C005b
-1C005a
-1, DEF
 
 946.202.1
 
@@ -20666,6 +20710,15 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
+Indice
+
+– superconduttori a f. multipli
+
+1C005b
+1C005a
+1, DEF
+
+filato
 filtraggio a flusso incrociato
 – apparecchiature di
 filtri
@@ -20720,11 +20773,6 @@ forni
 – di fusione in atmosfera controllata
 – per deposizione in fase di vapore di elementi chimici
 – sottovuoto
-fosfazene fluorurato
-– elastomeri di
-fosgene
-
-Indice
 
 2B352d
 1A226
@@ -20771,15 +20819,16 @@ MB8a
 2B227, 2D201
 2B104
 2B226, 2B227, 2D201
-1C009c
-MB7
 
-283
+287
 
 946.202.1
 
 Designazione dei beni
 
+fosfazene fluorurato
+– elastomeri di
+fosgene
 fosforo
 – composti organici di
 – idruri di
@@ -20832,16 +20881,15 @@ GAP, polimero di azoturo di glicidile
 gas
 – apparecchiature per g. tossici
 – atomizzazione a
-– cannoni multistadio a g. leggero
-– impianti mobili per la liquefazione di
-– inerti
 
-284
+288
 
 Commercio
 
 Indice
 
+1C009c
+MB7
 3C003b
 3C004
 1C350
@@ -20885,9 +20933,6 @@ MB1
 MB8e
 2B351
 1C002b
-2B232, 9B005b
-MB4b
-3C004
 
 946.202.1
 
@@ -20897,6 +20942,9 @@ Designazione dei beni
 
 Indice
 
+– cannoni multistadio a g. leggero
+– impianti mobili per la liquefazione di
+– inerti
 – lacrimogeni
 – lacrimogeni per autodifesa
 – sistemi di monitoraggio per g. tossici
@@ -20915,6 +20963,9 @@ gerarchia numerica sincrona, SDH
 germanio
 giroscopi
 
+2B232, 9B005b
+MB4b
+3C004
 MB7, MB7c, DEF
 MB7i
 2B351
@@ -20954,8 +21005,6 @@ gravimetri
 – componenti per
 – per uso terrestre
 – software per
-guanidina
-– nitrato di
 
 3A229b, 3A230
 3A230
@@ -21002,15 +21051,20 @@ MB4a
 6B007
 6A107
 6A007a, 6B007
-6D003c
-1C011c
 
-285
+289
 
 946.202.1
 
 Designazione dei beni
 
+Commercio
+
+Indice
+
+6D003c
+guanidina
+– nitrato di
 guarnizioni
 – per applicazioni aeronautiche
 guasti, tolleranza ai
@@ -21065,15 +21119,10 @@ impiantazione ionica
 – apparecchiatura per l’
 – tecnologia per l’
 impulso
-– capacità di i. totale
-– durata dell’
 
-286
+290
 
-Commercio
-
-Indice
-
+1C011c
 1A001a, 1A001c
 4A003a, DEF
 7, DEF
@@ -21117,9 +21166,6 @@ MB8a
 2E003f
 2B005b, 3B001b
 2E001, 2E002, 2E003, 3E001
-9A007a, 9A009a
-6A005a, 6A005c, 6A005d,
-DEF
 
 946.202.1
 
@@ -21128,6 +21174,15 @@ O sul controllo dei beni a duplice impiego
 Designazione dei beni
 
 Indice
+
+– capacità di i. totale
+– durata dell’
+
+9A007a, 9A009a
+6A005a, 6A005c, 6A005d,
+DEF
+6B008, 6B108
+9A007a
 
 – sistemi di misura con radar ad
 – specifico
@@ -21183,12 +21238,7 @@ isostatiche, presse
 isotopi
 – separatori elettromagnetici di
 ispezione
-– apparecchiature di i. per la navigazione
-– apparecchiature di i. per materiale avionico
-– non distruttiva
 
-6B008, 6B108
-9A007a
 2B350j
 2, DEF
 9A007e, 9A008a
@@ -21228,16 +21278,20 @@ MB8d
 9, DEF
 2B004, 2B104, 2B204
 1B226
-7B
-7E
-1B001f, 9B007
 
-287
+291
 
 946.202.1
 
+Commercio
+
 Designazione dei beni
 
+Indice
+
+– apparecchiature di i. per la navigazione
+– apparecchiature di i. per materiale avionico
+– non distruttiva
 istruzioni
 – tecnologia per i generatori di
 ittrio
@@ -21248,6 +21302,11 @@ krypton
 – laser a
 krytron
 laminati
+
+7B
+7E
+1B001f, 9B007
+
 – software per
 lanciafiamme
 lanciafumo
@@ -21255,16 +21314,16 @@ lanciagas
 lanciaproiettili
 laser
 
-– a anidride carbonica (CO 2)
+– a anidride carbonica (CO2)
 – a argon
 – a azoto
 – a bario
-– a biossido di iodio (O 2I)
+– a biossido di iodio (O2I)
 – a coloranti
 – a eccimeri
 – a elevatissima potenza
 – a fluoruro di deuterio (DF)
-– a fluoruro di deuterio – anidride carbonica (DF – CO 2)
+– a fluoruro di deuterio – anidride carbonica (DF – CO2)
 – a fluoruro di idrogeno
 – a gas
 – a impulsi
@@ -21285,15 +21344,8 @@ laser
 – allo zaffiro-titanio
 – chimici
 – di YAG-tulio
-– drogati al neodimio
-– eccitati ad impulsi
-– eccitati in continuo
 
-288
-
-Commercio
-
-Indice
+292
 
 2E003d
 2A225a
@@ -21346,9 +21398,6 @@ MB19a, 2B001e, 2B005c,
 6A005c
 6A005a, DEF
 6A005c
-6A005c
-6A005
-6A005c
 
 946.202.1
 
@@ -21358,6 +21407,9 @@ Designazione dei beni
 
 Indice
 
+– drogati al neodimio
+– eccitati ad impulsi
+– eccitati in continuo
 – evaporazione a
 – in alessandrite (Cr:BeAl2O4)
 – non accordabili
@@ -21381,6 +21433,9 @@ leghe
 – meccaniche
 – metalliche
 
+6A005c
+6A005
+6A005c
 2E003f
 6A005c
 6A005c
@@ -21455,18 +21510,12 @@ macchine
 – assiemi per m. utensili
 – inserti per m. utensili
 – per intrallacciare
-– unità per m. utensili
-– utensili
-– utensili di rettifica
 
 2B008
 2B008
 1B001c
-2B008
-2B, 2B001, 2B201
-2B001c, 2B201b
 
-289
+293
 
 946.202.1
 
@@ -21476,6 +21525,9 @@ Designazione dei beni
 
 Indice
 
+– unità per m. utensili
+– utensili
+– utensili di rettifica
 – utensili per ingranaggi
 – utensili per l’asportazione o il taglio di metalli
 – utensili per la produzione di superfici di qualità ottica
@@ -21485,6 +21537,9 @@ magnesio
 – leghe di
 – ossido di
 
+2B008
+2B, 2B001, 2B201
+2B001c, 2B201b
 2B003
 2B001b, 2B201a
 2B002
@@ -21546,10 +21601,8 @@ materiali
 – apparecchiature per la fabbricazione di m. filamentosi
 – apprecchiature per m. biologici
 – aramidici
-– assorbenti
-– ceramici non compositi
 
-290
+294
 
 6, DEF
 1C003b
@@ -21584,8 +21637,6 @@ MB5b
 1B101c
 2B352
 1C210a
-1C001, 1C101
-1C007
 
 946.202.1
 
@@ -21594,6 +21645,12 @@ O sul controllo dei beni a duplice impiego
 Designazione dei beni
 
 Indice
+
+– assorbenti
+– ceramici non compositi
+
+1C001, 1C101
+1C007
 
 – fibrosi
 
@@ -21655,9 +21712,6 @@ metilammino
 metil-N, N-difenilurea
 metile
 – benzilato di
-metiletildifenilurea
-metilfosfonile
-– dicloruro di
 
 3D
 3E
@@ -21691,15 +21745,20 @@ MB8e
 MB8e
 MB8e
 1C350
-MB8e
-1C350
 
-291
+295
 
 946.202.1
 
+Commercio
+
 Designazione dei beni
 
+Indice
+
+metiletildifenilurea
+metilfosfonile
+– dicloruro di
 microcircuito
 – microcalcolatore
 – microprocessore
@@ -21727,6 +21786,8 @@ miscelatori
 – per estendere la gamma di frequenza
 missili
 
+MB8e
+
 – apparecchiature di produzione
 – apparecchiature di supporto per il lancio di
 – mezzi di produzione per
@@ -21748,17 +21809,10 @@ organo-metallici)
 modificato per uso bellico
 modo di trasferimento asincrono, MTA
 modulo specifico
-molibdeno
-– leghe di
-monitoraggio
-– sistemi di
 
-292
+296
 
-Commercio
-
-Indice
-
+1C350
 3A, 3A001a, DEF
 3A001a, DEF
 1C354b
@@ -21783,10 +21837,11 @@ MB3
 MB4, MB4a, MB10d, MB10g,
 1C101, 3A101a, 5A101,
 6A102, 6A108b, 6B108,
-6D103, 6E101, 7A102, 7A117,
-9A101, 9A105a, 9A106,
-9A108, 9A109, 9A116,
-9A117, 9A118, 9B105, DEF
+6D103, 6E101, 7A102,
+7A117, 9A101, 9A105a,
+9A106, 9A108, 9A109,
+9A116, 9A117, 9A118,
+9B105, DEF
 9B115
 9A115
 9B116
@@ -21804,9 +21859,6 @@ MB1
 1, MB7, DEF
 5B001b,
 1A002b, 1C010, 1C210, DEF
-1C010c, 1C117
-1C010c
-2B227, 2D201, 9B002, 9B005
 
 946.202.1
 
@@ -21816,6 +21868,10 @@ Designazione dei beni
 
 Indice
 
+molibdeno
+– leghe di
+monitoraggio
+– sistemi di
 – sistemi di m. per gas tossici
 monofilamento
 monomeri plasticizzanti
@@ -21869,11 +21925,10 @@ nastri
 – software per macchine per la messa in opera di
 navale, materiale
 – software per
-– tecnologia per
-navi
-– da guerra
-– di superficie
 
+1C010c, 1C117
+1C010c
+2B227, 2D201, 9B002, 9B005
 2B351
 1, DEF
 MB8e
@@ -21924,11 +21979,8 @@ MB8e
 1D001b, 1D101b
 8
 8D
-8E
-MB9
-8A001
 
-293
+297
 
 946.202.1
 
@@ -21938,6 +21990,10 @@ Designazione dei beni
 
 Indice
 
+– tecnologia per
+navi
+– da guerra
+– di superficie
 – di superficie a piccola area di galleggiamento
 navigazione
 – apparecchiature di collaudo per la
@@ -21952,21 +22008,7 @@ navigazione inerziale
 – software per la
 – tecnologia per la
 
-8A001i, 8A002o
-7
-7B
-7B
-7A003, 7A103
-6A108b
-7D102
-7D
-7D003a
-7E
-7A001, 7A003, 7A101, 7A103
-7D001, 7D002, 7D003b
-7E001, 7E002, 7E003,
-7E004a, 7E101
-NGT, 1-9, DEF
+8E
 
 necessaria
 neodimio
@@ -22007,13 +22049,26 @@ ogive
 – di vettori di rientro
 – punte di ogive
 – punte di o. per veicoli di rientro
-onde
-– componenti a o. millimetriche
-– dispositivi utilizzanti le o . acustiche di volume
-– tubi a o.progressive
 
-294
+298
 
+MB9
+8A001
+8A001i, 8A002o
+7
+7B
+7B
+7A003, 7A103
+6A108b
+7D102
+7D
+7D003a
+7E
+7A001, 7A003, 7A101, 7A103
+7D001, 7D002, 7D003b
+7E001, 7E002, 7E003,
+7E004a, 7E101
+NGT, 1-9, DEF
 6A005c
 1C012b
 MB7i
@@ -22045,9 +22100,6 @@ MB2a
 MB4a
 1C107b, 9A010a
 MB 4a, 1C107, 2B104
-3A001b
-3A001c
-3A001b
 
 946.202.1
 
@@ -22055,8 +22107,10 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
-Indice
-
+onde
+– componenti a o. millimetriche
+– dispositivi utilizzanti le o . acustiche di volume
+– tubi a o.progressive
 ONTA, 3-nitro-1, 2, 4-triazolo-5-one
 ordinazione telefonica
 orientamento del fascio, tecniche di
@@ -22079,11 +22133,6 @@ ossigeno
 ottiche, apparecchiature
 – tecnologia per
 ottici, elementi
-
-MB8a
-Nota, cat. 5, parte2
-5A001b
-
 ottici, materiali
 ottici, rivelatori
 ottici, sensori
@@ -22114,11 +22163,15 @@ pentaborano
 pentaerittirtetetranitrato, PETN
 penumatici a prova di proiettile
 perclorati
-peste
-– virus della p. bovina
-– virus della p. dei piccoli ruminanti
-– virus della p. suina
 
+Indice
+
+3A001b
+3A001c
+3A001b
+MB8a
+Nota, cat. 5, parte2
+5A001b
 6A005a
 6A205, 6A205c
 6A205b
@@ -22161,20 +22214,17 @@ MB8a
 MB8e
 MB6
 MB8a
-1C351a
-1C352a
-1C352a
 
-295
+299
 
 946.202.1
 
-Commercio
-
 Designazione dei beni
 
-Indice
-
+peste
+– virus della p. bovina
+– virus della p. dei piccoli ruminanti
+– virus della p. suina
 PETN, pentaerittirtetetranitrato
 piante
 – agenti patogeni per le
@@ -22228,15 +22278,17 @@ plutonio
 polarizzazione (accelerometri)
 poliacrilenitrile
 poliammidi
-– tecnoligia per la produzione di fibre di
-poliammidi-immidi
-poliammina cianoetilata
-polianilina
 
+300
+
+Commercio
+
+Indice
+
+1C351a
+1C352a
+1C352a
 MB8e
-
-296
-
 1C354
 1B229
 1B229
@@ -22281,10 +22333,6 @@ MB2b
 1C012a
 7A001a, DEF
 1B001d, 1B101c
-1E002d
-1C008a
-MB8e
-1C001c
 
 946.202.1
 
@@ -22292,6 +22340,12 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
+Indice
+
+– tecnoligia per la produzione di fibre di
+poliammidi-immidi
+poliammina cianoetilata
+polianilina
 poliarilene
 – chetone
 – eteri chetoni
@@ -22341,14 +22395,15 @@ polivinilidene
 – fluoruro di
 polvere nera
 polveri di leghe metalliche
+
+1E002d
+1C008a
+MB8e
+1C001c
+
 – apparecchiature per la produzione di
 polverizzazione
 – per mezzo di plasma
-– tecnologia per la p. catodica
-pompe
-– a comando magnetico
-
-Indice
 
 1C008d
 1C008c
@@ -22398,12 +22453,8 @@ MB8e
 1B002
 1C002b, DEF
 2B005d
-2B005e
-1B230, 1B233b, 2B231,
-2B350i, 9A006d, 9A106d
-2B350i
 
-297
+301
 
 946.202.1
 
@@ -22413,6 +22464,23 @@ Designazione dei beni
 
 Indice
 
+– tecnologia per la p. catodica
+pompe
+
+2B005e
+1B230, 1B233b, 2B231,
+2B350i, 9A006d, 9A106d
+2B350i
+2B350i
+2B350i
+2B350i
+2B231, 2B350i
+9A006d
+1B233b
+1B233b
+1B233b
+
+– a comando magnetico
 – a diaframma
 – a soffietti
 – a tenuta multipla
@@ -22466,20 +22534,8 @@ pressione
 – trasduttori di
 pressurizzazione
 – apparecchiature di
-prestazione teorica composita (PTC)
 
-2B350i
-2B350i
-2B350i
-2B231, 2B350i
-9A006d
-1B233b
-1B233b
-1B233b
-
-previsione e selezione automatica delle frequenze
-
-298
+302
 
 1B230
 2B350i
@@ -22518,9 +22574,6 @@ MB8e
 2B230, 6A226
 2B230, 6A226
 MB10g
-3A001a, 4, 4A003b, 4A003c,
-DEF
-5A001b
 
 946.202.1
 
@@ -22528,6 +22581,15 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
+Indice
+
+prestazione teorica composita (PTC)
+
+3A001a, 4, 4A003b, 4A003c,
+DEF
+5A001b
+
+previsione e selezione automatica delle frequenze
 processori
 – di segnali numerici
 – logici
@@ -22579,11 +22641,6 @@ pseudomonas
 – mallei
 – pseudomallei
 PTC, prestazione teorica composita
-puccinia
-– graminis
-– striiformis
-
-Indice
 
 3A001a
 4A003
@@ -22629,16 +22686,21 @@ MB8e
 1C351c
 1C351c
 3A001a, 4, 4A003b, 4A003c,
-DEF
-1C354b
-1C354b
 
-299
+303
 
 946.202.1
 
 Designazione dei beni
 
+Commercio
+
+Indice
+
+DEF
+puccinia
+– graminis
+– striiformis
 puntamento
 – apparati di
 PYX, picrilamminodinitropiridina
@@ -22685,15 +22747,11 @@ razzi
 
 – sonda
 – ugelli di
-RDX, esogeno ciclotrimetilenetrinitrammina
-read-only media
 
-300
+304
 
-Commercio
-
-Indice
-
+1C354b
+1C354b
 MB5a
 MB8a
 5A001b4
@@ -22741,14 +22799,20 @@ MB2a, MB4, MB4a, 1A001,
 9A104
 1C017a, 2B104, 9A006e,
 9A008c, 9A106b
-MB8a
-5A002a
 
 946.202.1
 
 O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
+
+Indice
+
+RDX, esogeno ciclotrimetilenetrinitrammina
+read-only media
+
+MB8a
+5A002a
 
 reattori
 – MOCVD (di deposito in fase di vapore di elementi
@@ -22799,12 +22863,6 @@ ricevitori
 – di collaudo a microonde
 – satellitari
 ricezione della radiodiffusione
-– apparecchiature di
-ricino
-rickettsia
-– r. prowasecki
-
-Indice
 
 3B001a
 MB17, DEF
@@ -22846,11 +22904,8 @@ MB1
 NGT, DEF
 3A002f
 7A005, 7A105
-5A002a
-1C351d
-1C351b
 
-301
+305
 
 946.202.1
 
@@ -22860,6 +22915,10 @@ Designazione dei beni
 
 Indice
 
+– apparecchiature di
+ricino
+rickettsia
+– r. prowasecki
 – r. quintana
 – r. ricketsii
 riempimento
@@ -22913,16 +22972,15 @@ rotta
 – sistemi di riferimento di
 RPVs (remotely piloted air vehicles
 RSA, procedura di
-rumore
-– livello di
+
+5A002a
+1C351d
+
+306
 
 1C351b
 1C351b
-
-– sistemi di riduzione del
-
-302
-
+1C351b
 2B350f
 1C101
 7B102
@@ -22967,9 +23025,6 @@ MB17e, 2B007, 2B207
 7D002
 MB10d
 5A002a
-6A006b, 6A006c, 6A006e,
-6A006f, DEF
-8A002o
 
 946.202.1
 
@@ -22977,8 +23032,9 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
-Indice
-
+rumore
+– livello di
+– sistemi di riduzione del
 – sistemi di riduzione del r. per navi
 saldatura per diffusione
 – tecnologia per la
@@ -23005,15 +23061,6 @@ segnale
 – analizzatori dinamici di
 – calcolatori per il trattamento del
 – trattamento del
-
-8A002j, 8A002o
-1B003, 2E003b, 9E003a, DEF
-2E003b, 9E003a
-1C351c
-6A008d
-MB7i, O composti
-MB7, O composti
-
 segnatura elettromagnetica
 semiconduttori
 – amplificatori a microonde a
@@ -23037,11 +23084,19 @@ separatori
 – centrifughi
 – di isotopi
 serbatoi
-– blindati
-– di stoccaggio
-– di stoccaggio per sostanze chimiche
-– elastici per carburante
 
+Indice
+
+6A006b, 6A006c, 6A006e,
+6A006f, DEF
+8A002o
+8A002j, 8A002o
+1B003, 2E003b, 9E003a, DEF
+2E003b, 9E003a
+1C351c
+6A008d
+MB7i, O composti
+MB7, O composti
 5E001b
 1C351d, O composti
 8A002a
@@ -23081,12 +23136,8 @@ MB3, 6A001a, 6A002, 6A003,
 1B226
 2B352c
 1B226
-MB6
-MB2a
-2B350c
-1A001a, 9A006f
 
-303
+307
 
 946.202.1
 
@@ -23096,6 +23147,10 @@ Designazione dei beni
 
 Indice
 
+– blindati
+– di stoccaggio
+– di stoccaggio per sostanze chimiche
+– elastici per carburante
 shigella dysenteriae
 sicurezza
 – apparecchiature per s. a più livelli
@@ -23103,6 +23158,10 @@ sicurezza
 – software per la s. dell’informazione
 sicurezza dell’informazione
 
+MB6
+MB2a
+2B350c
+1A001a, 9A006f
 1C351c
 
 – apparecchiature di collaudo per la
@@ -23150,12 +23209,8 @@ di dati
 – di supporto per la tecnologia
 – per apparecchiature acustiche
 – per apparecchiature cellulari
-– per calcolatori
-– per gradiometri a gravità
-– per gravimetri
-– per il controllo adattivo
 
-304
+308
 
 5A002a, DEF
 6D003d
@@ -23204,10 +23259,6 @@ categoria, DEF, NGS
 5D002b
 6D003a
 5D001c
-4A003a
-6D003c
-6D003c
-4D
 
 946.202.1
 
@@ -23217,10 +23268,15 @@ Designazione dei beni
 
 Indice
 
+– per calcolatori
+– per gradiometri a gravità
+– per gravimetri
+– per il controllo adattivo
 – per il controllo numerico
 – per il trattamento e la lavorazione dei materiali
 – per l’instradamento attivo dinamico
-– per la produzione di cupole di protezione di antenne radar
+– per la produzione di cupole di protezione di antenne
+radar
 – per la ricostruzione della posizione
 – per la sicurezza aerea
 – per la sicurezza dell’informazione
@@ -23246,6 +23302,10 @@ soman
 – cloro soman
 sommergibili, veicoli
 
+4A003a
+6D003c
+6D003c
+4D
 2D002b, DEF
 2D002
 5D001c
@@ -23288,11 +23348,6 @@ SORGUYL, tetranitroglicolurile
 sorveglianza
 – sistemi di
 sospensioni cardaniche
-sostanze chimiche
-– apparecchiature per la produzione di
-– mezzi di produzione di
-sostanze polimeriche non fluorate
-sostanze propulsive metalliche
 
 3A001e
 9B001
@@ -23321,21 +23376,18 @@ MB7, O composti
 MB8a
 MB5b
 6A004d
-2B350
-2B350
-1A003
-1C011, 1C111a
 
-305
+309
 
 946.202.1
 
-Commercio
-
 Designazione dei beni
 
-Indice
-
+sostanze chimiche
+– apparecchiature per la produzione di
+– mezzi di produzione di
+sostanze polimeriche non fluorate
+sostanze propulsive metalliche
 sostanze radioattive adatte per l’uso in guerra
 sottomunizioni
 sottovuoto
@@ -23355,10 +23407,6 @@ specie nucleari radioattive
 spettro esteso
 – radar
 – tecniche di s. e., tecnologie per
-
-MB7a
-MB3
-
 spettrometri
 – elettronici
 – di massa
@@ -23389,12 +23437,19 @@ stampaggio idraulico
 – ad azione diretta
 – tecnologia per lo
 stampanti di estratti conto direttamente azionate dall’utente
-stampi
-Stato partecipante
-stearati metallici
 
-306
+310
 
+Commercio
+
+Indice
+
+2B350
+2B350
+1A003
+1C011, 1C111a
+MB7a
+MB3
 1C002b, DEF
 1A226
 8A002b
@@ -23437,11 +23492,6 @@ MB3
 2, DEF
 2E003b
 5A002
-2B004, 2B204, 2B228c,
-2E003b
-MB10b, MB10c, 7A003,
-9A001b, 9A003b, DEF
-MB8d
 
 946.202.1
 
@@ -23449,6 +23499,18 @@ O sul controllo dei beni a duplice impiego
 
 Designazione dei beni
 
+Indice
+
+stampi
+
+2B004, 2B204, 2B228c,
+2E003b
+MB10b, MB10c, 7A003,
+9A001b, 9A003b, DEF
+MB8d
+
+Stato partecipante
+stearati metallici
 stiroimbutitura idraulica
 – macchine di
 – tecnologia per le macchine di
@@ -23488,18 +23550,14 @@ tallio-arsenico
 tasso vettoriale 3-D
 TATB, triamminotrinitrobenzene
 tavole rotanti basculanti
-TCSEC criteri (trusted computer system evaluation criteria)
+TCSEC criteri (trusted computer system evaluation
+criteria)
 TE – PVD
 TEA, trietilalluminio
 tecniche di rilevazione omodine
 tecniche di rilevazione ottica
 tecniche non distruttive
 tecnologia
-– di produzione
-
-– per accelerometri
-
-Indice
 
 2E003c
 2E003c
@@ -23546,13 +23604,8 @@ MB8e
 9B007
 sezione E di ogni categoria,
 DEF
-1E001, 1E002, 2E003, 3E001,
-3E002, 4E001, 5E001, 5E002,
-5E101, 6E002, 6E003, 7E002,
-7E004, 8E001, 8E002a,
-9E002, 9E003, 9E101
 
-307
+311
 
 946.202.1
 
@@ -23562,41 +23615,16 @@ Designazione dei beni
 
 Indice
 
+– di produzione
+
+1E001, 1E002, 2E003, 3E001,
+3E002, 4E001, 5E001, 5E002,
+5E101, 6E002, 6E003, 7E002,
+7E004, 8E001, 8E002a,
+9E002, 9E003, 9E101
+
+– per accelerometri
 – per agenti tossicologici
-
-7E001, 7E002, 7E003,
-7E004a, 7E101
-MB7i
-6E003a
-MB7i
-MB7i
-7A004, 7A104
-4E
-5E001b
-5E001b
-4E001
-2E
-5E001b, DEF
-7E104
-5E001b
-6E003b
-5E002
-5E001b
-1E101, 2E101, 2E201
-6E003c
-3E
-1E
-MB7, MB18, MB22
-5E001b
-6E, 7E101
-6E003c
-5E001b
-5D002b
-1A002, 1C001, 1C001a,
-1C101, 1C107
-MB8e
-8A002d
-
 – per apparecchiature ottiche
 – per biocatalizzatori
 – per bipolimeri o colture di cellule
@@ -23643,15 +23671,41 @@ temperatura critica
 tempo
 – di assestamento
 – di attesa globale di interruzione
-– di commutazione della frequenza
-tempo reale
-– banda passante in
-– sistemi di controllo in linea
-– sistemi operativi per apparecchiature di
-– tecnologia per il trattamento in
 
-308
+312
 
+7E001, 7E002, 7E003,
+7E004a, 7E101
+MB7i
+6E003a
+MB7i
+MB7i
+7A004, 7A104
+4E
+5E001b
+5E001b
+4E001
+2E
+5E001b, DEF
+7E104
+5E001b
+6E003b
+5E002
+5E001b
+1E101, 2E101, 2E201
+6E003c
+3E
+1E
+MB7, MB18, MB22
+5E001b
+6E, 7E101
+6E003c
+5E001b
+5D002b
+1A002, 1C001, 1C001a,
+1C101, 1C107
+MB8e
+8A002d
 5A101
 5
 5B001
@@ -23667,11 +23721,6 @@ MB5b
 DEF
 3, DEF
 4D003d, DEF
-3, 5, DEF
-3A002c, DEF
-9B002
-4A003d
-2D002, 4D003d, 6D003a
 
 946.202.1
 
@@ -23681,10 +23730,15 @@ Designazione dei beni
 
 Indice
 
+– di commutazione della frequenza
+tempo reale
+– banda passante in
+– sistemi di controllo in linea
+– sistemi operativi per apparecchiature di
+– tecnologia per il trattamento in
 – trattamento in
 
-2D002b, 4D003d, 6D003a,
-7E004b, DEF
+3, 5, DEF
 
 tempra
 – rapida
@@ -23733,12 +23787,13 @@ tornitura
 torri
 – di assorbimento
 – di distillazione sottovuoto
-– filtri per le t. di distillazione
-tossine
-– botulinum
-– clostridium
-– dello staffilococco aureo
 
+3A002c, DEF
+9B002
+4A003d
+2D002, 4D003d, 6D003a
+2D002b, 4D003d, 6D003a,
+7E004b, DEF
 1, DEF
 1C002b, 1C002c, DEF
 1B101d
@@ -23780,14 +23835,8 @@ MB8e
 2D001, 2D101, 2D201
 2B350e
 1A226
-1A226
-1C351, 1C351d, 1C353b,
-2B352b, 2B352g, DEF
-1C351d
-1C351d
-1C351d
 
-309
+313
 
 946.202.1
 
@@ -23797,6 +23846,24 @@ Designazione dei beni
 
 Indice
 
+– filtri per le t. di distillazione
+tossine
+
+1A226
+1C351, 1C351d, 1C353b,
+2B352b, 2B352g, DEF
+1C351d
+1C351d
+1C351d
+1C351d
+1C351a, 1C353b, DEF
+MB8e
+6D003d, DEF
+MB5a
+
+– botulinum
+– clostridium
+– dello staffilococco aureo
 – Shiga
 – sottounità di
 TPB, trifenil bismuto
@@ -23826,13 +23893,6 @@ trattamento
 – di flussi multipli di dati
 – in tempo reale
 trattamento del segnale
-
-1C351d
-1C351a, 1C353b, DEF
-MB8e
-6D003d, DEF
-MB5a
-
 – dispositivi di
 triamminoguanidina
 – nitrato di (TAGN)
@@ -23854,14 +23914,8 @@ trinitroanisolo
 trinitrofenilmetilnitramina (tetrile)
 trinitronaftalina
 trinitrossilene
-tris-1(2-metil) aziridil fosfin ossido (MAPO)
-trizio
-– apparecchiature per il recupero del
-– apparecchiature per la produzione del
-– apparecchiature per l’estrazione del
-– catalizzatori per il recupero del
 
-310
+314
 
 7E104
 7, DEF
@@ -23900,12 +23954,6 @@ MB8e
 MB8a
 MB8e
 MB8e
-MB8e
-1C235
-1B231a
-1B231a
-1B231a
-1A225
 
 946.202.1
 
@@ -23915,6 +23963,12 @@ Designazione dei beni
 
 Indice
 
+tris-1(2-metil) aziridil fosfin ossido (MAPO)
+trizio
+– apparecchiature per il recupero del
+– apparecchiature per la produzione del
+– apparecchiature per l’estrazione del
+– catalizzatori per il recupero del
 – composti di
 – miscele di
 – prodotti di
@@ -23966,13 +24020,13 @@ vaiolo
 – virus del
 – virus del v. bianco
 – virus del v. delle scimmie
-valvole
-– a diaframma
-– a soffietto
-– a tenuta multipla
-– con tenuta a soffietti
-– di non ritorno
 
+MB8e
+1C235
+1B231a
+1B231a
+1B231a
+1A225
 1C235
 1C235
 1C235
@@ -24015,14 +24069,8 @@ MB10g
 1C351a
 1C351a
 1C351a
-2A226, 2B350g, 9A106d
-2B350g
-2B350g
-2B350g
-2A226
-2B350g
 
-311
+315
 
 946.202.1
 
@@ -24032,6 +24080,12 @@ Designazione dei beni
 
 Indice
 
+valvole
+– a diaframma
+– a soffietto
+– a tenuta multipla
+– con tenuta a soffietti
+– di non ritorno
 – piatti a
 vasi di Dewar
 veicoli
@@ -24041,6 +24095,12 @@ veicoli
 – punte di ogive per v. di rientro
 – spaziali
 
+2A226, 2B350g, 9A106d
+2B350g
+2B350g
+2B350g
+2A226
+2B350g
 1B229
 9A006a
 
@@ -24086,14 +24146,8 @@ virus
 – della peste suina
 – della stomatite vescicolare
 – dell’encefalite da zecche
-– dell’encefalite equina venezuelana
-– dell’encefalite giapponese
-– dell’encefalite orientale equina
-– dell’encefalite russa primaverile – estiva
-– delle rompiossa o dengue
-– dell’esantema vescicolare dei suini
 
-312
+316
 
 8A001f, 8A001g, 8A002k,
 8A002l, 8A002o
@@ -24138,12 +24192,6 @@ MB7h, 1C351a, 1C352a
 1C352a
 1C352a
 1C351c
-1C351a
-1C351a
-1C351a
-1C351a
-1C351a
-1C352a
 
 946.202.1
 
@@ -24153,6 +24201,12 @@ Designazione dei beni
 
 Indice
 
+– dell’encefalite equina venezuelana
+– dell’encefalite giapponese
+– dell’encefalite orientale equina
+– dell’encefalite russa primaverile – estiva
+– delle rompiossa o dengue
+– dell’esantema vescicolare dei suini
 – dell’herpes porcino
 – dell’influenza avicola
 – del vaiolo
@@ -24201,6 +24255,12 @@ zirconio
 – miscele di
 – ossido di
 
+1C351a
+1C351a
+1C351a
+1C351a
+1C351a
+1C352a
 1C352a
 1C352a
 1C351a
@@ -24216,10 +24276,6 @@ zirconio
 zirconio-lantanio-piombo
 titanato di
 zolfo
-– dicloruro di
-– ipriti allo
-– monocloruro di
-zoonosi
 
 8A002d
 7D003d
@@ -24249,15 +24305,25 @@ MB8a, 1C234
 1C234
 2A225a
 6A002a
+
+317
+
+946.202.1
+
+Commercio
+
+Designazione dei beni
+
+Indice
+
+– dicloruro di
+– ipriti allo
+– monocloruro di
+zoonosi
+
 1C350
 MB7i
 1C350
 1C351, 1C352
 
-313
-
-946.202.1
-
-314
-
-Commercio
+318
