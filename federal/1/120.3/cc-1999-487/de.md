@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/487"
 title: "Verordnung vom 1. Dezember 1999 über das Staatsschutz-Informations-System (ISIS-Verordnung)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000101-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Verordnung
 120.3
 
 (ISIS-Verordnung)
-vom 1. Dezember 1999 (Stand am 28. Dezember 1999)
+vom 1. Dezember 1999 (Stand am 16. Mai 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absätze 3 und 5 und 30 des Bundesgesetzes vom
 21. März 19971 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS),
-Artikel 14 und 39 des Bundesgesetzes vom 20. Juni 1997 2 über Waffen, Waffenzubehör und Munition (WG)
+Artikel 14 und 39 des Bundesgesetzes vom 20. Juni 19972 über Waffen, Waffenzubehör und Munition (WG)
 und Artikel 8 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
 19973 (RVOG),
 verordnet:
@@ -147,8 +147,7 @@ Bezug zur inneren Sicherheit der Schweiz aufweisen;
 
 c.
 
-«Verwaltung» (VE); darin werden Informationen erfasst, die für die
-Geschäftskontrolle notwendig sind;
+«Verwaltung» (VE); darin werden Informationen erfasst, die für die Geschäftskontrolle notwendig sind;
 
 d.
 
@@ -197,8 +196,8 @@ und der kantonalen Organe zur Wahrung der inneren Sicherheit. Sie sind über ein
 Abrufverfahren an das System angeschlossen.
 2 Benutzerinnen und Benutzer des Sicherheitsdienstes der Bundesverwaltung (SID),
 
-der für die Personensicherheitsprüfungen beim Bund zuständigen Stelle und der
-anderen Polizei- und Strafverfolgungsbehörden des Bundes, können für Kurzabfragen über ein Abrufverfahren an das System angeschlossen werden.
+der für die Personensicherheitsprüfungen beim Bund zuständigen Stelle und der anderen Polizei- und Strafverfolgungsbehörden des Bundes, können für Kurzabfragen
+über ein Abrufverfahren an das System angeschlossen werden.
 3 Die Benutzerinnen und Benutzer haben auf die Daten Zugriff, die sie zur Erfüllung
 
 ihrer gesetzlichen Aufgaben benötigen.
@@ -249,9 +248,8 @@ die Vorgangsdaten der präventiven Staatsschutztätigkeit;
 
 c.
 
-die ihre Tätigkeitsgebiete betreffenden Vorgangsdaten der gerichtlichen
-Polizei (Terrorismus/gewalttätiger Extremismus, Spionageabwehr und
-andere staatsschutzrelevante Bereiche);
+die ihre Tätigkeitsgebiete betreffenden Vorgangsdaten der gerichtlichen Polizei (Terrorismus/gewalttätiger Extremismus, Spionageabwehr und andere
+staatsschutzrelevante Bereiche);
 
 d.
 
@@ -272,13 +270,11 @@ die Stamm- und Vorgangsranddaten der übrigen Vorgänge.
 3 Den Bediensteten des Sicherheitsdienstes der Bundesverwaltung (SID) wird auf
 
 Antrag hin die Berechtigung zu Kurzabfragen in der Datenbank ST erteilt.
-4 Andere
+4 Andere Polizei- und Strafverfolgungsbehörden des Bundes werden über ein Ab-
 
-Polizei- und Strafverfolgungsbehörden des Bundes werden über ein
-Abrufverfahren an die Datenbank ST angeschlossen, soweit sie die Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
-
+rufverfahren an die Datenbank ST angeschlossen, soweit sie die Daten zur Erfüllung
+ihrer gesetzlichen Aufgaben benötigen.
 5 Die für die Personensicherheitsprüfung beim Bund zuständige Stelle erhält über
-
 ein Abrufverfahren Zugriff auf die zur Erfüllung ihrer gesetzlichen Aufgaben benötigen Kurzpersonalien der Datenbank ST.
 
 3. Abschnitt: Datenbearbeitung
@@ -289,9 +285,7 @@ Dateneingabe und Qualitätskontrolle
 1 In ISIS dürfen nur Informationen bearbeitet werden, die den Zweckbestimmungen
 
 nach Artikel 2 entsprechen.
-2 Die Bundespolizei gibt die Informationen ins ISIS ein und legt die Vorgangskate-
-
-gorie und die Aufbewahrungsdauer fest.
+2 Die Bundespolizei gibt die Informationen ins ISIS ein und legt die Vorgangskategorie und die Aufbewahrungsdauer fest.
 3 Informationen in den Datenbanken ST und NS werden vorerst provisorisch («p»-
 
 Code) eingegeben und nach Herkunft, Übermittlungsart, Inhalt und bereits vorliegenden Erkenntnissen bewertet («g»-Code für gesicherte Vorgangsdaten bzw. «u»Code für ungesicherte Vorgangsdaten). Bei der Eingabe eines neuen Vorgangs werden die bereits registrierten, ungesicherten Vorgangsdaten im betreffenden Datensatz neu bewertet.
@@ -321,9 +315,10 @@ Art. 11
 
 Abfragen von Daten
 
-1 Die Daten
+1 Die
 
-können abgefragt werden nach Kurzpersonalien, Stammdaten, Vorgangsdaten oder Stamm- und Vorgangsdaten. Bilddaten sind nicht separat abrufbar.
+Daten können abgefragt werden nach Kurzpersonalien, Stammdaten, Vorgangsdaten oder Stamm- und Vorgangsdaten. Bilddaten sind nicht separat abrufbar.
+
 2 Das Abfragen von Vorgangsdaten ist jeweils nur innerhalb einer Datenbank zuläs-
 
 sig.
@@ -348,8 +343,7 @@ strafbarer Handlungen;
 
 c.
 
-das Eidgenössische Departement für auswärtige Angelegenheiten für die
-Beurteilung von Akkreditierungsgesuchen oder der Anwesenheitsrechte von
+das Eidgenössische Departement für auswärtige Angelegenheiten für die Beurteilung von Akkreditierungsgesuchen oder der Anwesenheitsrechte von
 Angehörigen ausländischer Staaten oder internationalen Organisationen und
 dann, wenn es für die Wahrung völkerrechtlicher Schutzpflichten notwendig
 ist, ferner im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts sowie im Zusammenhang mit einem gerichtspolizeilichen Ermittlungs- oder Ermächtigungsverfahren;
@@ -357,8 +351,7 @@ ist, ferner im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtscha
 d.
 
 andere Verwaltungseinheiten des Bundesamtes für Polizei:
-1. im Zusammenhang mit gerichtspolizeilichen Ermittlungsverfahren
-sowie für sachdienliche Vorabklärungen bei der Bekämpfung des organisierten Verbrechens und des unerlaubten Betäubungsmittelverkehrs;
+1. im Zusammenhang mit gerichtspolizeilichen Ermittlungsverfahren sowie für sachdienliche Vorabklärungen bei der Bekämpfung des organisierten Verbrechens und des unerlaubten Betäubungsmittelverkehrs;
 2. im Rahmen einer internationalen Amtshilfe in Strafsachen (INTERPOL);
 3. um ein Rechtshilfeersuchen in Strafsachen zu ergänzen oder auszuführen;
 4. zur Aufnahme ins automatisierte Fahndungsregister RIPOL;
@@ -392,11 +385,9 @@ h.
 den Dienst für militärische Sicherheit:
 1. zur Beurteilung der militärischen Sicherheitslage,
 2. zum Schutz militärischer Informationen und Objekte,
-3. zur Erfüllung kriminal- und sicherheitspolizeilicher Aufgaben im
-Armeebereich und, wenn die Angehörigen des Dienstes zu Aktivdienst
+3. zur Erfüllung kriminal- und sicherheitspolizeilicher Aufgaben im Armeebereich und, wenn die Angehörigen des Dienstes zu Aktivdienst
 aufgeboten sind,
-4. zur präventiven Sicherung der Armee vor Spionage, Sabotage und
-anderen rechtswidrigen Handlungen,
+4. zur präventiven Sicherung der Armee vor Spionage, Sabotage und anderen rechtswidrigen Handlungen,
 5. zur Beschaffung von Nachrichten,
 6. zum Schutz der Mitglieder des Bundesrates, des Bundeskanzlers und
 weiterer Personen;
@@ -409,8 +400,7 @@ bedeutsamen Informationen;
 
 j.
 
-das Eidgenössische Finanzdepartement im Zusammenhang mit einem
-gerichtspolizeilichen Ermittlungsverfahren;
+das Eidgenössische Finanzdepartement im Zusammenhang mit einem gerichtspolizeilichen Ermittlungsverfahren;
 
 k.
 
@@ -437,9 +427,8 @@ das Bundesamt für Zivilluftfahrt und die Schweizerische Post für sicherheitspo
 
 o.
 
-das Bundesamt für Energie für den Vollzug des Atomgesetzes vom 23.
-Dezember 19597 und im Rahmen seiner Mitwirkungsrechte auf dem Gebiet
-des Aussenwirtschaftsrechts;
+das Bundesamt für Energie für den Vollzug des Atomgesetzes vom 23. Dezember 19597 und im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des
+Aussenwirtschaftsrechts;
 
 p.
 
@@ -469,7 +458,6 @@ kann.
 
 oder private Interessen entgegenstehen.
 4 Bei jeder Weitergabe ist der Empfänger über die Bewertung und die Aktualität der
-
 Daten (Art. 9) in Kenntnis zu setzen. Er darf die Daten nur für den Zweck verwenden, für den sie ihm weitergegeben werden. Er ist auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Bundespolizei vorbehält, Auskunft über
 die vorgenommene Verwendung zu verlangen.
 5 Die Weitergabe sowie ihr Adressat, Gegenstand und Grund sind zu registrieren.
@@ -481,11 +469,10 @@ Kopieren von Daten in Datenbanken
 1 ISIS-Daten dürfen weder über Kommunikationseinrichtungen noch über Datenträ-
 
 ger in andere Datenbanken kopiert werden.
-2 Zur
+2 Zur Vornahme spezieller Auswertungen dürfen Daten aus ISIS kurzfristig in Ar-
 
-Vornahme spezieller Auswertungen dürfen Daten aus ISIS kurzfristig in
-Arbeitsdatenbanken überführt werden. Nach Abschluss der Auswertungsarbeiten
-sind diese Daten zu löschen.
+beitsdatenbanken überführt werden. Nach Abschluss der Auswertungsarbeiten sind
+diese Daten zu löschen.
 Art. 14
 
 Auskunftsrecht von betroffenen Personen
@@ -496,7 +483,7 @@ Auskunftsrecht von betroffenen Personen
 Artikel 102bis des Bundesstrafrechtspflegegesetzes8.
 3 Das Auskunftsrecht betreffend Daten der Datenbank DEWA richtet sich nach den
 
-Artikeln 8 und 9 des Bundesgesetzes über den Datenschutz 9.
+Artikeln 8 und 9 des Bundesgesetzes über den Datenschutz9.
 Art. 15
 
 Periodische Gesamtbeurteilung der Daten in den Datenbanken ST
@@ -507,7 +494,6 @@ und NS
 gangs eines Datensatzes respektive drei Jahre nach der letzten Gesamtbeurteilung
 eine neue Gesamtbeurteilung des betreffenden Datensatzes (Stamm- und Vorgangsdaten) durch.
 2 Er beurteilt unter Berücksichtigung der aktuellen Gefahren und Risiken, ob die in
-
 einem Datensatz registrierten Vorgänge bezüglich des Risikos für die innere Sicherheit, bzw. als gerichtspolizeiliche Erkenntnis oder für die administrative Beurteilung, einen erhöhten Plausibilitätsgrad aufweisen und die Daten für die weitere
 Staatsschutztätigkeit benötigt werden.
 3 Vorgangsdaten über eine Person, die seit über drei Jahren als ungesichert gespei-
@@ -541,9 +527,8 @@ Aufbewahrungsdauer
 1 Die präventiv-polizeilichen Daten dürfen in ISIS längstens 15 Jahre gespeichert
 
 werden.
-2 Für Daten aus gerichtspolizeilichen Ermittlungsverfahren gilt folgende Aufbewah-
+2 Für Daten aus gerichtspolizeilichen Ermittlungsverfahren gilt folgende Aufbewahrungsdauer:
 
-rungsdauer:
 a.
 
 Daten aus eingestellten Verfahren: bis zum Ablauf der Verjährungsfristen;
@@ -597,8 +582,8 @@ des Chefs der Bundespolizei oder von deren Stellvertreterin oder dessen
 Stellvertreter unentbehrlich.
 
 2 In den Fällen nach Absatz 1 beträgt die weitere Aufbewahrungsdauer drei Jahre.
-
 Die Verlängerung kann nur einmal erfolgen.
+
 10
 
 8
@@ -626,10 +611,7 @@ Anbietepflicht von Akten
 1 Die Bundespolizei bietet nach der Löschung eines ganzen Datensatzes die zugehö-
 
 rigen Unterlagen beziehungsweise Bilddaten eines persönlichen Dossiers sowie ein
-Ausdruck der gelöschten Stammdaten dem Bundesarchiv zur Archivierung an.
-Unterlagen beziehungsweise Bilddaten, die nicht zu einem persönlichen Dossier
-gehören, werden dem Bundesarchiv angeboten, nachdem der letzte Vorgang im ISIS
-gelöscht wurde, der auf diese Grundlagen Bezug nimmt.
+Ausdruck der gelöschten Stammdaten dem Bundesarchiv zur Archivierung an. Unterlagen beziehungsweise Bilddaten, die nicht zu einem persönlichen Dossier gehören, werden dem Bundesarchiv angeboten, nachdem der letzte Vorgang im ISIS gelöscht wurde, der auf diese Grundlagen Bezug nimmt.
 2 Klassifizierte Daten aus dem direkten Verkehr mit ausländischen Sicherheitsbe-
 
 hörden werden nicht zur Archivierung angeboten.
@@ -637,7 +619,6 @@ hörden werden nicht zur Archivierung angeboten.
 
 vernichtet. Vorbehalten bleiben weitere gesetzlichen Bestimmungen über die Datenvernichtung.
 4 Die Bundespolizei trägt vor der Aktenabgabe der persönlichen Dossiers an das
-
 Bundesarchiv das Ablieferungsdatum, die Registraturnummer sowie die Personalien
 der betroffenen Person in die Datenbank Verwaltung ein, wo sie zehn Jahre aufbewahrt und alsdann gelöscht werden.
 
@@ -646,12 +627,10 @@ Art. 20
 
 Datensicherheit und Protokollierung
 
-1 Für die Gewährleistung der Datensicherheit gilt die Verordnung vom 10. Juni
+1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199111 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung und die Verordnung vom 14. Juni 199312 zum Bundesgesetz über den
-Datenschutz.
+199311 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200012.13
 2 Die Bundespolizei regelt in einem Bearbeitungsreglement die organisatorischen
-
 und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten sowie die
 automatische Protokollierung der eingegebenen Daten.
 3 ISIS-Daten dürfen während des gesamten Übertragungsvorganges nur in chiffrier-
@@ -660,9 +639,12 @@ ter Form übertragen werden.
 
 11
 12
+13
 
-SR 172.010.59
 SR 235.11
+SR 172.010.58...
+Fassung gemäss Anhang Ziff. II 1 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 (SR 172.010.58).
 
 9
 
@@ -700,10 +682,9 @@ b.
 
 die Installations- und Betriebskosten für ihr Feinverteilungsnetz.
 
-3 Der
+3 Der Bund gilt die Geräteanschaffungskosten ab, die durch den erstmaligen An-
 
-Bund gilt die Geräteanschaffungskosten ab, die durch den erstmaligen
-Anschluss verursacht werden.
+schluss verursacht werden.
 Art. 23
 
 Technische Anforderungen
@@ -718,14 +699,14 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. August 199213 über das provisorische Staatsschutz-Informations-System (ISIS-Verordnung) wird aufgehoben.
+Die Verordnung vom 31. August 199214 über das provisorische Staatsschutz-Informations-System (ISIS-Verordnung) wird aufgehoben.
 Art. 25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-13
+14
 
 10
 
