@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20000101-de-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20001001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ Krankenpflegeversicherung
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Februar 2000)
+vom 29. September 1995 (Stand am 26. September 2000)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 33, 38 Absatz 2, 44 Absatz 1 Buchstabe a, 54 Absätze 2–4,
 59a, 62, 65 Absatz 3, 71 Absatz 4, 75 sowie 77 Absatz 4 der Verordnung vom
-27. Juni 1995 1 über die Krankenversicherung (KVV), 2
+27. Juni 19951 über die Krankenversicherung (KVV),2
 verordnet:
 
 1. Titel: Leistungen
@@ -60,8 +60,8 @@ AS 1995 4964
 1
 SR 832.102
 2
-Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS
-1997 2436).
+Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2436).
 
 1
 
@@ -202,6 +202,7 @@ Elektrotherapie:
 3
 
 832.112.31
+
 l.
 
 Krankenversicherung
@@ -335,7 +336,7 @@ psychiatrische oder psychogeriatrische Grundpflege.
 
 werden bei
 
-der Ermittlung der Kosten der Leistungen nicht angerechnet. 6
+der Ermittlung der Kosten der Leistungen nicht angerechnet.6
 Art. 87
 
 Ärztlicher Auftrag, ärztliche Anordnung, Bedarfsabklärung
@@ -351,9 +352,7 @@ oder der Patientin sowie die Abklärung des Umfeldes und des individuellen Pfleg
 3 Die Bedarfsabklärung erfolgt aufgrund einheitlicher Kriterien. Ihr Ergebnis wird
 
 auf einem Formular festgehalten. Dort ist insbesondere der voraussichtliche Zeitbedarf anzugeben. Die Tarifpartner sorgen für die einheitliche Ausgestaltung des Formulars.
-4 Die Bedarfsabklärung in Pflegeheimen erfolgt durch die Ermittlung von Pflegebe-
-
-darfsstufen (Art. 9 Abs. 4). Bestätigt ein Arzt oder eine Ärztin die Einreihung einer
+4 Die Bedarfsabklärung in Pflegeheimen erfolgt durch die Ermittlung von Pflegebedarfsstufen (Art. 9 Abs. 4). Bestätigt ein Arzt oder eine Ärztin die Einreihung einer
 versicherten Person in eine Pflegebedarfsstufe, gilt dies als ärztliche Anordnung
 oder als ärztlicher Auftrag.
 5 Der Versicherer kann verlangen, dass ihm diejenigen Elemente der Bedarfsabklä-
@@ -391,7 +390,7 @@ Krankenpflege-Leistungsverordnung
 
 832.112.31
 
-ben. Im Anschluss an eine derartige Revision ist der ärztliche Auftrag oder die ärztliche Anordnung zu erneuern. 8
+ben. Im Anschluss an eine derartige Revision ist der ärztliche Auftrag oder die ärztliche Anordnung zu erneuern.8
 7 Der ärztliche Auftrag oder die ärztliche Anordnung können wiederholt werden.
 
 Art. 8a9
@@ -421,7 +420,7 @@ KVG11) in Rechnung gestellt werden.
 
 sationen der Krankenpflege und Hilfe zu Hause vereinbaren die Vertragspartner
 oder setzen die zuständigen Behörden Tarife fest, die nach Art und Schwierigkeit
-der notwendigen Leistungen abzustufen sind. 12
+der notwendigen Leistungen abzustufen sind.12
 4 Für die Leistungen der Pflegeheime vereinbaren die Vertragspartner oder setzen
 
 die zuständigen Behörden Tarife fest, die nach dem Pflegebedarf abzustufen sind
@@ -507,8 +506,9 @@ Art. 9b17
 1 Der Ernährungsberater oder die Ernährungsberaterin im Sinne der Artikel 46 und
 
 50a KVV berät auf ärztliche Anordnung hin oder in ärztlichem Auftrag Patienten
-und Patientinnen mit folgenden Krankheiten: 18
+und Patientinnen mit folgenden Krankheiten:18
 a.19 Stoffwechselkrankheiten;
+b.
 
 15
 16
@@ -517,8 +517,6 @@ a.19 Stoffwechselkrankheiten;
 19
 
 8
-
-b.
 
 Adipositas (Body-mass-Index von über 30) und Folgeerkrankungen des
 Übergewichts oder in Kombination mit dem Übergewicht;
@@ -560,7 +558,8 @@ Krankenpflege-Leistungsverordnung
 
 Krankenversicherung übernimmt höchstens sechs vom behandelnden Arzt
 oder der behandelnden Ärztin angeordnete Sitzungen. Bedarf es weiterer Sitzungen,
-so kann die ärztliche Anordnung wiederholt werden. 20
+so kann die ärztliche Anordnung wiederholt werden.20
+
 3 Soll die Ernährungsberatung nach einer Behandlung, die zwölf Sitzungen umfasst
 
 hat, zu Lasten der Krankenversicherung fortgesetzt werden, so muss der behandelnde Arzt oder die behandelnde Ärztin einen begründeten Vorschlag über die
@@ -576,8 +575,7 @@ Anordnung hin oder im ärztlichen Auftrag erbracht wird:
 a.
 
 von Krankenschwestern oder Krankenpflegern (Art. 49 KVV) mit einer vom
-Schweizer Berufsverband der diplomierten Krankenschwestern und
-Krankenpfleger (SBK) anerkannten speziellen Ausbildung;
+Schweizer Berufsverband der diplomierten Krankenschwestern und Krankenpfleger (SBK) anerkannten speziellen Ausbildung;
 
 b.
 
@@ -595,8 +593,7 @@ Jahr dürfen maximal 20 Sitzungen übernommen werden.
 4 In
 
 den Diabetesberatungsstellen der Schweizerischen Diabetes-Gesellschaft
-können Ernährungsberater und Ernährungsberaterinnen (Art. 50a KVV) die
-Leistung nach Artikel 9b Absätze 1 Buchstabe a sowie 2 und 3 erbringen.
+können Ernährungsberater und Ernährungsberaterinnen (Art. 50a KVV) die Leistung nach Artikel 9b Absätze 1 Buchstabe a sowie 2 und 3 erbringen.
 
 20
 21
@@ -643,12 +640,8 @@ Voraussetzungen
 
 zwölf Sitzungen der logopädischen Therapie in einem Zeitraum von längstens drei
 Monaten seit der ärztlichen Anordnung.
-2 Für die Übernahme von weiteren Sitzungen ist eine neue ärztliche Anordnung er-
-
-forderlich.
-3 Soll die logopädische Therapie nach einer Behandlung, die 60 einstündigen Sit-
-
-zungen innert einem Jahr entspricht, zu Lasten der Versicherung fortgesetzt werden,
+2 Für die Übernahme von weiteren Sitzungen ist eine neue ärztliche Anordnung erforderlich.
+3 Soll die logopädische Therapie nach einer Behandlung, die 60 einstündigen Sitzungen innert einem Jahr entspricht, zu Lasten der Versicherung fortgesetzt werden,
 hat der behandelnde Arzt oder die behandelnde Ärztin dem Vertrauensarzt oder der
 Vertrauensärztin zu berichten und einen begründeten Vorschlag über die Fortsetzung der Therapie zu unterbreiten. Der Vertrauensarzt oder die Vertrauensärztin
 prüft den Vorschlag und beantragt, ob und in welchem Umfang die logopädische
@@ -676,44 +669,55 @@ Massnahme
 
 Voraussetzung
 
-a.24 Untersuchung des Gesundheitszu– Gemäss dem von der Schweizerischen
-standes und der normalen kindlichen
-Gesellschaft für Pädiatrie herausgeEntwicklung bei Kindern im Vorgebenen Leitfaden
-schulalter
+a.24 Untersuchung des Gesundheitszustandes und der normalen
+kindlichen Entwicklung bei Kindern
+im Vorschulalter
+
+– Gemäss dem von der Schweizerischen Gesellschaft für Pädiatrie herausgegebenen Leitfaden
 «Vorsorgeuntersuchungen»
 (2. Auflage, Bern, 1993).
 – Total acht Untersuchungen.
-b. Screening auf Phenylketonurie,
 Bei Neugeborenen.
+
+b.
+
+Screening auf Phenylketonurie,
 Galaktosämie, Biotinidasemangel,
 Adrenogenitales Syndrom, Hypothyreose
-Die ersten beiden Untersuchungen inc.25 Gynäkologische Untersuchung
+c.25 Gynäkologische Untersuchung
 inklusive Papanicolau-Test
-klusive Test im Jahresintervall und danach alle drei Jahre. Dies gilt bei normalen Befunden; sonst Untersuchungsintervall nach klinischem Ermessen.
-d. HIV-Test
-Bei Neugeborenen HIV-positiver Mütter und bei Personen, die einer Anstekkungsgefahr ausgesetzt sind, verbunden
-mit einem Beratungsgespräch, das dokumentiert werden muss.
-e. Kolonoskopie
-Bei familiärem Kolonkarzinom (im ersten Verwandtschaftsgrad mindestens
-drei Personen befallen oder eine Person
-vor dem 30. Altersjahr).
-26
-Bei Kindern und Jugendlichen bis
-f. Impfung und Booster gegen
+
+d.
+
+HIV-Test
+
+e.
+
+Kolonoskopie
+
+f.26 Impfung und Booster gegen
 Diphtherie, Tetanus, Pertussis,
-16 Jahre.
 Poliomyelitis;
-MMR-Impfung und PoliomyelitisImpfung (2 Dosen) gegen Masern,
-Grundimmunisierung auch bei nicht
+Impfung (2 Dosen) gegen Masern,
 Mumps, Röteln
-immunen Erwachsenen.
 g. Booster-Impfung: Diphtherie,
-Bei Erwachsenen, alle zehn Jahre.
 Tetanus
 23
 24
 25
 26
+
+Die ersten beiden Untersuchungen inklusive Test im Jahresintervall und danach alle drei Jahre. Dies gilt bei normalen Befunden; sonst Untersuchungsintervall nach klinischem Ermessen.
+Bei Neugeborenen HIV-positiver Mütter und bei Personen, die einer Ansteckungsgefahr ausgesetzt sind, verbunden
+mit einem Beratungsgespräch, das dokumentiert werden muss.
+Bei familiärem Kolonkarzinom (im ersten Verwandtschaftsgrad mindestens
+drei Personen befallen oder eine Person
+vor dem 30. Altersjahr).
+Bei Kindern und Jugendlichen bis
+16 Jahre.
+MMR-Impfung und PoliomyelitisGrundimmunisierung auch bei nicht
+immunen Erwachsenen.
+Bei Erwachsenen, alle zehn Jahre.
 
 SR 832.10
 Fassung gemäss Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
@@ -733,8 +737,8 @@ Voraussetzung
 
 h.
 
-Bei Kleinkindern bis zum Alter von fünf
-Jahren.
+Bei Kleinkindern bis zum Alter von
+fünf Jahren.
 Bei Personen mit einer
 Grunderkrankung, bei welchen eine
 Grippe zu schweren Komplikationen
@@ -777,8 +781,8 @@ n. Untersuchung der Haut
 
 12
 
-Fassung gemäss Ziff. I der V des EDI vom 29. Juni 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 2517).
+Fassung gemäss Ziff. I der V des EDI vom 29. Juni 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 2517).
 Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Sept. 1998
 (AS 1998 2923).
 
@@ -808,7 +812,7 @@ ist, durchgeführt werden. Die
 Sicherheit der Geräte muss den EULeitlinien von 1996 entsprechen
 (European Guidelines for quality
 assurance in mammography
-screening. 2nd edition) 30
+screening. 2nd edition)30
 2. Screening Mammographie:
 Ab dem 50. Altersjahr alle zwei
 Jahre. Im Rahmen eines Programms
@@ -835,8 +839,8 @@ nach Graf bei Neugeborenen
 33
 34
 
-Im Alter von 0–6 Wochen durch speziell in dieser Methode ausgebildete Ärzte
-und Ärztinnen.
+Im Alter von 0–6 Wochen durch speziell in dieser Methode ausgebildete
+Ärzte und Ärztinnen.
 Diese Regelung gilt bis zum
 31. Dezember 2001.
 
@@ -1109,6 +1113,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923).
 17
 
 832.112.31
+
 Art. 1943
 
 Krankenversicherung
@@ -1141,7 +1146,7 @@ Geburtsgebrechen
 1
 
 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
-durch ein Geburtsgebrechen nach Absatz 2 bedingt sind, wenn: 46
+durch ein Geburtsgebrechen nach Absatz 2 bedingt sind, wenn:46
 a.
 
 die Behandlungen nach dem 20. Lebensjahr notwendig sind;
@@ -1330,9 +1335,7 @@ welche die Versicherung eine Vergütung zu leisten hat, sind im Anhang 2 nach Pr
 
 nicht aufgeführt. Ihre Vergütung wird mit der entsprechenden Behandlung in den
 Tarifverträgen geregelt.
-3 Die Mittel-
-
-und Gegenstände-Liste wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht. Sie wird in der Regel jährlich herausgegeben und kann bei der Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern, bestellt werden.51
+3 Die Mittel- und Gegenstände-Liste wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht. Sie wird in der Regel jährlich herausgegeben und kann bei der Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern, bestellt werden.51
 
 51
 
@@ -1342,6 +1345,7 @@ Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 19
 21
 
 832.112.31
+
 Art. 21
 
 Krankenversicherung
@@ -1535,7 +1539,6 @@ und die Zuverlässigkeit eines Arzneimittels in bezug auf
 seine Wirkung und Zusammensetzung werden nach klinisch-pharmakologischen und
 galenischen Erwägungen, nach unerwünschten Wirkungen sowie nach der Gefahr
 missbräuchlicher Verwendung beurteilt.
-
 2 Die Arzneimittelkommission stützt sich für die Beurteilung der Zweckmässigkeit
 
 und der Zuverlässigkeit auf die Unterlagen, welche für die Begutachtung und Registrierung durch die zuständige schweizerische Prüfstelle massgebend waren. Das
@@ -1584,11 +1587,13 @@ drei Länder im Handel, wird die Wirtschaftlichkeit nach den Kriterien gemäss A
 25
 
 832.112.31
+
 Art. 36
 
 Krankenversicherung
 
-Überprüfung der Arzneimittel in den ersten 15 Jahren seit der Aufnahme in die Spezialitätenliste
+Überprüfung der Arzneimittel in den ersten 15 Jahren seit der
+Aufnahme in die Spezialitätenliste
 
 1 Arzneimittel, für die ein Preiserhöhungsgesuch gestellt wird, werden vom BSV
 
@@ -1901,7 +1906,8 @@ Fassung gemäss Ziff. I der V des EDI vom 24. Dez. 1998 (AS 1999 738).
 Krankenpflege-Leistungsverordnung
 
 832.112.31
-Anhang 1 75
+
+Anhang 175
 (Art. 1)
 
 Vergütungspflicht
@@ -1918,20 +1924,16 @@ enthält:
 
 Leistungen, deren Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit
 durch die Leistungskommission geprüft wurde und deren Kosten demgemäss
-übernommen, allenfalls nur unter bestimmten Voraussetzungen
-übernommen oder gar nicht übernommen werden;
+übernommen, allenfalls nur unter bestimmten Voraussetzungen übernommen oder gar nicht übernommen werden;
 
 –
 
 Leistungen, deren Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit
-noch abgeklärt wird, für die jedoch die Kosten unter bestimmten
-Voraussetzungen und in einem festgelegten Umfang übernommen werden;
+noch abgeklärt wird, für die jedoch die Kosten unter bestimmten Voraussetzungen und in einem festgelegten Umfang übernommen werden;
 
 –
 
-besonders kostspielige oder schwierige Leistungen, die von der
-obligatorischen Krankenpflegeversicherung nur vergütet werden, wenn sie
-von hierfür qualifizierten Leistungserbringern durchgeführt werden.
+besonders kostspielige oder schwierige Leistungen, die von der obligatorischen Krankenpflegeversicherung nur vergütet werden, wenn sie von hierfür qualifizierten Leistungserbringern durchgeführt werden.
 
 Fassung gemäss Ziff. II der V des EDI vom 29. Juni 1999 (AS 1999 2517). Bereinigt
 gemäss Ziff. I der V des EDI vom 13. Dez. 1999 (AS 2000 234).
@@ -1939,6 +1941,7 @@ gemäss Ziff. I der V des EDI vom 13. Dez. 1999 (AS 2000 234).
 31
 
 832.112.31
+
 Inhaltsverzeichnis von Anhang 1
 1
 
@@ -2018,7 +2021,11 @@ Krankenversicherung
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
+
+gültig ab
 
 Leistungpflicht
 
@@ -2048,9 +2055,6 @@ Adipositasbehandlung Nein
 mit Magenballons
 
 Voraussetzungen
-
-832.112.31
-gültig ab
 
 Eingeschlossen sind
 1.9.1967
@@ -2216,9 +2220,13 @@ künstlichen Gleitmittels
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
 
 Leistungpflicht
+
+gültig ab
 
 Arthrosebehandlung
 mit intraartikulärer
@@ -2257,13 +2265,9 @@ Nein
 
 Voraussetzungen
 
-832.112.31
-
 Nein
 
 Nein
-
-gültig ab
 
 1.1.1999/
 1.1.2000
@@ -2330,6 +2334,7 @@ Bei schwerer Harninkontinenz
 35
 
 832.112.31
+
 Massnahmen
 
 Embolisationsbehandlung bei
@@ -2444,8 +2449,8 @@ werden kann.
 7.3.1974
 7.3.1974
 7.3.1974
-1.9.1967
 
+1.9.1967
 27.11.1975
 
 Krankenpflege-Leistungsverordnung
@@ -2457,6 +2462,8 @@ Massnahmen
 Leistungpflicht
 
 Voraussetzungen
+
+gültig ab
 
 Peritonealdialyse
 Enterale Ernährung
@@ -2495,8 +2502,6 @@ StammzellTransplantation
 Ja
 Ja
 
-gültig ab
-
 Unter folgenden Voraussetzungen:
 27.8.1987/
 – Der Patient ist ein extrem labiler
@@ -2514,8 +2519,8 @@ Facharzt mit entsprechender Erfahrung.
 Indikationen:
 25.8.1988
 – Hyperviskositätssyndrom
-– Krankheiten des Immunsystems, bei denen
-die Plasmapherese sich als wirksam
+– Krankheiten des Immunsystems, bei
+denen die Plasmapherese sich als wirksam
 erwiesen hat, wie insbesondere
 – myastenia gravis
 – trombotisch trombozytopenische
@@ -2545,14 +2550,14 @@ Beim multiplen Myelom
 31.12.2001
 Beim primären Mammakarzinom mit hohem
 Rezidivrisiko
-In qualifizierten Zentren, gemäss den
-Richtlinien der Swiss Transplant
-Arbeitsgruppe
+In qualifizierten Zentren, gemäss den Richtlinien der Swiss Transplant Arbeitsgruppe
 für Blood and Marrow Transplantation
+(STABMT)
 
 37
 
 832.112.31
+
 Massnahmen
 
 Krankenversicherung
@@ -2567,13 +2572,14 @@ Ja
 
 Ja
 
+Nein
+
 38
 
 Voraussetzungen
 
 gültig ab
 
-(STABMT)
 Beim Keimzell-Tumor in fortgeschrittenem
 Stadium
 Beim Ovarialkarzinom
@@ -2631,27 +2637,30 @@ Versicherers des Empfängers.
 Ausgeschlossen ist eine Haftung des
 Versicherers des Empfängers beim allfälligen
 Tod des Spenders.
+Bei soliden Tumoren
+1.1.1997
 
 Krankenpflege-Leistungsverordnung
 
-Massnahmen
-
-Gallensteinzertrümmerung
-
-Polysomnographie
-Polygraphie
-
 832.112.31
+
+Massnahmen
 
 Leistungpflicht
 
 Voraussetzungen
 
-Nein
+gültig ab
+
+Gallensteinzertrümmerung
+
 Ja
 
-Bei soliden Tumoren
-1.1.1997
+Polysomnographie
+Polygraphie
+
+Ja
+
 Intrahepatische Gallensteine; extrahepatische 1.4.1994
 Gallensteine im Bereich des Pankreas und
 des Choledokus
@@ -2697,8 +2706,6 @@ und des Chronic fatigue syndrome.
 
 Ja
 
-Ja
-
 Nein
 Messung des Melatoninspiegels im Serum
 Multiple Sleep
@@ -2719,8 +2726,6 @@ Ja
 Ja
 Ja
 
-gültig ab
-
 1.1.2000
 Indikationsstellung und Durchführung in
 qualifizierten Zentren, gemäss den
@@ -2736,6 +2741,7 @@ der Analysenliste (AL).
 39
 
 832.112.31
+
 Massnahmen
 
 Krankenversicherung
@@ -2816,7 +2822,11 @@ Defibrillators
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
+
+gültig ab
 
 Leistungpflicht
 
@@ -2830,9 +2840,6 @@ Nein
 Laser-Revaskularisation
 
 Voraussetzungen
-
-832.112.31
-gültig ab
 
 1.1.1997
 
@@ -2901,14 +2908,15 @@ Stimulator an, so vergütet ihm der
 Versicherer die Mietkosten des Apparates
 unter folgenden Voraussetzungen:
 – der Arzt oder auf seine Anordnung der
-Physiotherapeut muss die Wirksamkeit der
-TENS am Patienten erprobt und ihn in den
-Gebrauch des Stimulators eingewiesen
-haben;
+Physiotherapeut muss die Wirksamkeit
+der TENS am Patienten erprobt und ihn in
+den Gebrauch des Stimulators
+eingewiesen haben;
 
 41
 
 832.112.31
+
 Massnahmen
 
 Krankenversicherung
@@ -2998,7 +3006,11 @@ chirurgisch-therapeutische Erfahrung und
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
+
+gültig ab
 
 Leistungpflicht
 
@@ -3006,8 +3018,8 @@ Palliative Chirurgie der Ja
 Epilepsie durch
 – Balkendurchtrennung
 – selektive
-Amygdalohippokamp
-ektomie
+Amygdalohippokam
+pektomie
 – multiple subapiale
 Operation nach
 Morell-Whisler
@@ -3021,9 +3033,6 @@ Diskuskäfigen
 Nein
 
 Voraussetzungen
-
-832.112.31
-gültig ab
 
 adäquate Nachbehandlungsmöglichkeiten
 verfügt.
@@ -3096,6 +3105,7 @@ minimaler Chirurgie
 43
 
 832.112.31
+
 Massnahmen
 
 Krankenversicherung
@@ -3160,16 +3170,14 @@ Sterilisation:
 Ja
 Im Rahmen der ärztlichen Behandlung einer 11.12.1980
 Frau in gebärfähigem Alter ist die Sterilisation eine Pflichtleistung, wenn eine
-Schwangerschaft wegen eines voraussichtlich
-bleibenden krankhaften Zustandes oder einer
-körperlichen Anomalie zu einer Gefährdung
-des Lebens oder zu einer voraussichtlich
-dauernden gesundheitlichen Schädigung der
-Patientin führen müsste und andere
-Methoden der Schwangerschaftsverhütung
-aus medizinischen Gründen (im Sinne
-weitherziger Interpretation) nicht in Betracht
-kommen.
+Schwangerschaft wegen eines voraussichtlich bleibenden krankhaften Zustandes
+oder einer körperlichen Anomalie zu einer
+Gefährdung des Lebens oder zu einer
+voraussichtlich dauernden gesundheitlichen
+Schädigung der Patientin führen müsste und
+andere Methoden der Schwangerschaftsverhütung aus medizinischen Gründen (im
+Sinne weitherziger Interpretation) nicht in
+Betracht kommen.
 – beim Ehemann
 Ja
 Wo die zu vergütende Sterilisation der Frau 1.1.1993
@@ -3200,22 +3208,41 @@ direkter Aufsicht durchgeführt
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
 
 Leistungpflicht
 
+Voraussetzungen
+
+gültig ab
+
 Behandlung bei
-Ja
 Enuresis mit
 Weckapparaten
-Elektrostimulation der Ja
+Elektrostimulation der
 Harnblase
 Gruppenturnen für
-Nein
 übergewichtige Kinder
 Atemmonitoring;
-Ja
 Atem- und Herzfrequenzmonitoring
+
+Ja
+
+Nach dem vollendeten fünften Altersjahr
+
+1.1.1993
+
+Ja
+
+Bei organischen Miktionsstörungen
+
+16.2.1978
+
+Nein
+Ja
+
 5
 Dermatologie
 PUVA-Behandlung
@@ -3264,21 +3291,7 @@ Apoplexia retinae)
 – Kapsulotomie
 Ja
 
-832.112.31
-
-Voraussetzungen
-
-gültig ab
-
-Nach dem vollendeten fünften Altersjahr
-
-1.1.1993
-
-Bei organischen Miktionsstörungen
-
-16.2.1978
 18.1.1979
-
 Bei Risikosäuglingen auf Anordnung eines
 Arztes oder einer Ärztin einer regionalen
 SIDS-Abklärungsstelle
@@ -3421,14 +3434,15 @@ Eingriffes am einzig hörenden Ohr
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
+
+gültig ab
 
 Leistungpflicht
 
 Voraussetzungen
-
-832.112.31
-gültig ab
 
 – Ersatz eines konventionellen Knochenleitungsgerätes bei Auftreten von
 Beschwerden, ungenügendem Halt
@@ -3476,8 +3490,8 @@ mindestens 18 Jahre alt;
 mindestens einem Jahr;
 1.3 nach ärztlicher Fachmeinung ist eine
 Entzugs- oder
-Entwöhnungsbehandlung zur Zeit nicht
-indiziert.
+Entwöhnungsbehandlung zur Zeit
+nicht indiziert.
 2.
 Der behandelnde Arzt bestätigt dem
 Vertrauensarzt des Versicherers,
@@ -3620,14 +3634,15 @@ Spätere DEXA-Untersuchungen werden nur
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
+
+gültig ab
 
 Leistungpflicht
 
 Voraussetzungen
-
-832.112.31
-gültig ab
 
 Behandlung erfolgt, und höchstens jedes
 zweite Jahr.
@@ -3651,7 +3666,9 @@ durchgeführt werden, und
 (DEXA)
 – Vornahme in Zentren, die an der Studie
 teilnehmen.
-– Die Tarifpartner vereinbaren für diese Leistung einen gesamtschweizerischen Tarif.
+– Die Tarifpartner vereinbaren für diese
+Leistung einen gesamtschweizerischen
+Tarif.
 Knochendensitometrie Ja, in
 – Untersuchungen, die im Rahmen der
 1.1.1996 bis
@@ -3706,11 +3723,11 @@ komparativen klinischen und
 wirtschaftlichen Bewertung des
 osteoporotischen Frakturrisikos
 durchgeführt werden,
-und
 
 49
 
 832.112.31
+
 Massnahmen
 
 Krankenversicherung
@@ -3721,9 +3738,12 @@ Voraussetzungen
 
 gültig ab
 
+und
 – Vornahme in Zentren, die an der Studie
 teilnehmen.
-– Die Tarifpartner vereinbaren für diese Leistung einen gesamtschweizerischen Tarif.
+– Die Tarifpartner vereinbaren für diese
+Leistung einen gesamtschweizerischen
+Tarif.
 9.2
 Andere bildgebende Verfahren
 Magnetische KernJa
@@ -3764,8 +3784,7 @@ die jünger als 70 Jahre sind.
 In der Kardiologie
 – Bei einem nuklearkardiologisch, echokardiographisch oder koronarangiographisch dokumentierten Infarkt und Verdacht auf “hibernating myocardium” vor
 einer Intervention (PTCA/CABG) zum
-Nachweis oder Ausschluss einer Ischä-mie
-bei angiographisch dokumentierter
+Nachweis oder Ausschluss einer Ischämie bei angiographisch dokumentierter
 Dreigefässerkrankung, z. B. auch nach
 Bypass bei komplexer Koronaranatomie.
 In folgenden Zentren: Hôpital cantonal
@@ -3781,15 +3800,15 @@ Camera (PET CC)
 
 Krankenpflege-Leistungsverordnung
 
+832.112.31
+
 Massnahmen
+
+gültig ab
 
 Leistungpflicht
 
-832.112.31
-
 Voraussetzungen
-
-gültig ab
 
 9.3
 Interventionelle Radiologie
@@ -3821,9 +3840,10 @@ Leistungserbringer (Gamma Knife und
 LINAC) müssen ein Evaluationsregister
 führen und die Kosten erfassen.
 – Bei primären malignen Hirntumoren mit
-einem Volumen von maximal 25 ccm bzw.
-einem Durchmesser von maximal 3,5 cm,
-wenn der Tumor auf Grund der Lokalisation nicht operabel ist. Die
+einem Volumen von maximal 25 ccm
+bzw. einem Durchmesser von maximal
+3,5 cm, wenn der Tumor auf Grund der
+Lokalisation nicht operabel ist. Die
 Leistungserbringer (Gamma Knife und
 LINAC) müssen ein Evaluationsregister
 führen und die Kosten erfassen.
@@ -4172,6 +4192,7 @@ Weckapparate bei Enuresis (4.)
 Krankenpflege-Leistungsverordnung
 
 832.112.31
+
 Anhang 2
 (Art. 20)
 
@@ -4179,8 +4200,8 @@ Mittel- und Gegenstände-Liste 76
 
 76
 
-In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2000 (siehe AS
-1999 2516).
+In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2000 (siehe
+AS 1999 2516).
 
 59
 
@@ -4197,16 +4218,17 @@ Analysenliste77
 
 60
 
-In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Okt. 1999 (siehe AS
-1999 2505).
+In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Okt. 2000 (siehe
+AS 2000 2312).
 
 Krankenpflege-Leistungsverordnung
 
 832.112.31
+
 Anhang 4
 (Art. 29)
 
-Arzneimittelliste mit Tarif 78
+Arzneimittelliste mit Tarif78
 
 78
 
