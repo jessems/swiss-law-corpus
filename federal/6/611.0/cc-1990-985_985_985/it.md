@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Legge federale del 6 ottobre 1989 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20020901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20020901-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 6 ottobre 1989 (Stato 6 agosto 2001)
+del 6 ottobre 1989 (Stato 25 marzo 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 n. 1, 2 e 10 della Costituzione federale1,2
+visto l’articolo 85 numeri 1, 2 e 10 della Costituzione federale1,2
 visto il messaggio del Consiglio federale del 24 agosto 19883,
 decreta:
 
@@ -30,9 +30,11 @@ Campo di applicazione
 
 1 La presente legge disciplina la compilazione e l’esecuzione del preventivo della
 
-Confederazione Svizzera e delle sue aziende e dei suoi istituti non autonomi, l’approvazione del conto di Stato e la gestione finanziaria.
+Confederazione Svizzera e delle sue aziende e dei suoi istituti non autonomi,
+l’approvazione del conto di Stato e la gestione finanziaria.
 2 ...4
-3 Per il settore dei PF, il Consiglio federale può prevedere deroghe in via d’ordinanza.
+3 Per il settore dei PF, il Consiglio federale può prevedere deroghe in via
+d’ordinanza.
 
 Art. 2
 
@@ -54,16 +56,16 @@ Principi della tenuta dei conti
 I conti sono tenuti secondo i principi dell’universalità, dell’unità, dell’espressione al
 lordo, della specificazione e dell’annualità.
 
+RU 1990 985
 1
+[CS 1 3]. Queste disposizioni corrispondono all’articolo 167 della Costituzione federale
+del 18 aprile 1999 (RS 101).
 2
+Nuovo testo giusta il n. I della LF del 6 ott. 2002, in vigore dal 1° apr. 2003
+(RU 2003 535 536; FF 2000 1641).
 3
-4
-
-Queste disposizioni corrispondono agli articoli 164 cpv. 1 lett. g e 167 della Costituzione
-federale del 18 aprile 1999 (RS 101).
-Nuovo testo giusta il n. I della LF del 22 giu. 2001, in vigore dal 1° set. 2002
-(RU 2002 2471 2473; FF 2000 4047).
 FF 1988 III 721
+4
 Abrogato dal n. 5 dell’all. alla LF sulle ferrovie federali svizzere del 20 mar. 1998
 (RS 742.31).
 
@@ -231,7 +233,9 @@ presunte per l’esercizio relativo, classificate secondo gli uffici e il genere
 2 Le uscite e le entrate sono iscritte per l’ammontare totale, senza compensazione,
 
 nel preventivo concernente l’anno cui si riferiscono.
-3 Le rimunerazioni tra uffici sono di regola vietate. Le eccezioni devono essere menzionate separatamente nel preventivo.
+3 Nell’interesse di un’attività amministrativa economica possono essere ammesse le
+rimunerazioni fra unità amministrative della Confederazione. Le prescrizioni valide
+per le uscite e le entrate giusta l’articolo 5 sono applicabili per analogia.8
 
 Art. 16
 
@@ -240,10 +244,11 @@ Valutazione dei crediti di pagamento
 1 I crediti di pagamento sono stabiliti sul fondamento di una stima diligente del fab-
 
 bisogno finanziario presumibile.
-2 I crediti di pagamento riguardanti uscite presumibili, per le quali, allorché si com-
+2I
 
-pila il preventivo, manchi ancora il fondamento legale, sono stanziati sotto riserva
-dell’entrata in vigore di quest’ultimo e rimangono bloccati nel frattempo.
+crediti di pagamento riguardanti uscite presumibili, per le quali, allorché si
+compila il preventivo, manchi ancora il fondamento legale, sono stanziati sotto
+riserva dell’entrata in vigore di quest’ultimo e rimangono bloccati nel frattempo.
 3 Per i provvedimenti che durano oltre un anno, la domanda di credito deve menzionare, nei motivi, l’ammontare totale della spesa presunta.
 
 Art. 17
@@ -269,22 +274,26 @@ Aggiunte urgenti
 credito di pagamento ma indifferibile, anche prima che l’Assemblea federale abbia
 stanziato il credito aggiuntivo. Se possibile, domanda previamente il consenso della
 Delegazione delle finanze delle Camere federali.
-2 Il Consiglio federale sottopone tali spese urgenti all’approvazione dell’Assemblea
-federale con la successiva aggiunta al bilancio oppure, se ciò non fosse più possibile,
-con il consuntivo.
 
 7
+8
 
 4
 
 Introdotto dal n. 7 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 273 277; FF 1999 4178 4961).
+Nuovo testo giusta il n. I della LF del 6 ott. 2002, in vigore dal 1° apr. 2003
+(RU 2003 535 536; FF 2000 1641).
 
 611.0
 
 Legge federale
 
-Art. 18a8
+2 Il Consiglio federale sottopone tali spese urgenti all’approvazione dell’Assemblea
+federale con la successiva aggiunta al bilancio oppure, se ciò non fosse più possibile,
+con il consuntivo.
+
+Art. 18a9
 
 Crediti non utilizzati
 
@@ -301,10 +310,11 @@ Art. 20
 
 Finanziamenti speciali
 
-1 Vi è finanziamento speciale quando, per l’adempimento di un compito, sono ado-
+1 Vi
 
-perati fondi a destinazione vincolata. Per operare un tale finanziamento è necessaria
-una base legale.
+è finanziamento speciale quando, per l’adempimento di un compito, sono
+adoperati fondi a destinazione vincolata. Per operare un tale finanziamento è necessaria una base legale.
+
 2 Le uscite che non servono per l’acquisto di valori patrimoniali possono essere
 
 capitalizzate soltanto se devono essere coperte da entrate a destinazione vincolata.
@@ -323,22 +333,12 @@ Ammortamenti
 
 della loro durata d’impiego e della possibilità di realizzazione.
 2 I prestiti e le partecipazioni sono di regola valutati secondo principi commerciali.
-3 ...9
+3 ...10
 4 Gli ammortamenti non influiscono sull’esistenza e sull’ammontare delle pretese
 dello Stato verso terzi.
 
-Capitolo 4: Pianificazione finanziaria
-Art. 23
-
-Nozione e contenuto
-
-1 Il Consiglio federale provvede a una pianificazione finanziaria pluriennale.
-2 Dopo l’inizio della legislatura, sottopone per conoscenza all’Assemblea federale,
-
-insieme con le linee direttive della politica di governo, il piano finanziario della
-legislatura.
-8
 9
+10
 
 Introdotto dal n. I della LF del 22 giu. 2001, in vigore dal 1 set. 2002
 (RU 2002 2471 2473; FF 2000 4047).
@@ -351,7 +351,18 @@ Abrogato dal n. 11 dell’all. alla LF del 30 apr. 1997 sull’organizzazione de
 
 Gestione finanziaria
 
-3 Il piano finanziario della legislatura stabilisce il fabbisogno finanziario per la legislatura, giusta l’ordine di priorità delle linee direttive, e indica come dev’essere
+Capitolo 4: Pianificazione finanziaria
+Art. 23
+
+Nozione e contenuto
+
+1 Il Consiglio federale provvede a una pianificazione finanziaria pluriennale.
+2 Dopo l’inizio della legislatura, sottopone per conoscenza all’Assemblea federale,
+
+insieme con le linee direttive della politica di governo, il piano finanziario della
+legislatura.
+3 Il piano finanziario della legislatura stabilisce il fabbisogno finanziario per la
+legislatura, giusta l’ordine di priorità delle linee direttive, e indica come dev’essere
 coperto. È tenuto conto dello stato d’adempimento dei compiti, come anche degli
 imperativi della politica congiunturale.
 4 Di regola con la presentazione del preventivo, il Consiglio federale sottopone
@@ -373,14 +384,15 @@ infrastrutturali dalla presentazione di un programma pluriennale da parte dei Ca
 interessati. Ciò facendo, stabilisce la priorità tenendo conto degli imperativi della
 politica congiunturale.
 
-Capitolo 4a10: Limitazione delle spese
+Capitolo 4a11: Limitazione delle spese
 Art. 24a
 
 Importo massimo delle spese totali
 
 1 L’importo massimo delle spese totali ai sensi dell’articolo 126 capoverso 2 della
 
-Costituzione federale equivale al prodotto delle entrate stimate e di un fattore congiunturale.
+Costituzione federale equivale al prodotto delle entrate stimate e di un fattore
+congiunturale.
 2 Per la determinazione delle entrate stimate non sono tenuti in considerazione
 introiti straordinari, come in particolare quelli da investimenti e quelli provenienti da
 regalie e concessioni.
@@ -388,6 +400,18 @@ regalie e concessioni.
 
 costanti stimato secondo la tendenza a lungo termine epurata da valori estremi e del
 prodotto interno lordo a prezzi costanti stimato per l’anno di preventivo.
+
+11
+
+6
+
+Introdotto dal n. I della LF del 22 giu. 2001, in vigore dal 1 set. 2002
+(RU 2002 2471 2473; FF 2000 4047).
+
+611.0
+
+Legge federale
+
 Art. 24b
 
 Progetti con ripercussioni finanziarie
@@ -399,22 +423,11 @@ Art. 24c
 
 Aumento
 
-In caso di eventi eccezionali che sfuggono al controllo della Confederazione, di adeguamenti del modello contabile e di concentrazioni di pagamenti dovute al sistema
-10
-
-6
-
-Introdotto dal n. I della LF del 22 giu. 2001, in vigore dal 1 set. 2002
-(RU 2002 2471 2473; FF 2000 4047).
-
-611.0
-
-Legge federale
-
-contabile, l’Assemblea federale può, al momento dell’adozione del preventivo o dei
-crediti aggiuntivi, aumentare l’importo massimo di cui all’articolo 126 capoverso 2
-della Costituzione federale, se il fabbisogno finanziario supplementare ammonta
-almeno allo 0,5 per cento di detto importo.
+In caso di eventi eccezionali che sfuggono al controllo della Confederazione, di
+adeguamenti del modello contabile e di concentrazioni di pagamenti dovute al
+sistema contabile, l’Assemblea federale può, al momento dell’adozione del preventivo o dei crediti aggiuntivi, aumentare l’importo massimo di cui all’articolo 126
+capoverso 2 della Costituzione federale, se il fabbisogno finanziario supplementare
+ammonta almeno allo 0,5 per cento di detto importo.
 Art. 24d
 
 Conto di compensazione
@@ -436,8 +449,9 @@ Disavanzi
 
 anni per il tramite della diminuzione dell’importo massimo di cui agli articoli 24a e
 24c.
-2 Se il disavanzo supera il 6 per cento delle uscite totali dell’esercizio annuale precedente, tale compensazione deve essere eseguita entro i tre esercizi annuali successivi.
+2 Se il disavanzo supera il 6 per cento delle uscite totali dell’esercizio annuale
 
+precedente, tale compensazione deve essere eseguita entro i tre esercizi annuali successivi.
 Art. 24f
 
 Misure di risparmio
@@ -460,14 +474,15 @@ pagamento e d’impegno già stanziati. Sono fatte salve le pretese legali e le 
 3 Nel caso dell’articolo 24e capoverso 2, l’Assemblea federale decide in merito alle
 
 proposte del Consiglio federale in virtù del capoverso 1 lettera b durante la stessa
-sessione e pone in vigore la sua decisione conformemente all’articolo 165 della
-Costituzione federale; essa è vincolata dall’importo del risparmio fissato dal Consiglio federale.
-
 7
 
 611.0
 
 Gestione finanziaria
+
+sessione e pone in vigore la sua decisione conformemente all’articolo 165 della
+Costituzione federale; essa è vincolata dall’importo del risparmio fissato dal
+Consiglio federale.
 
 Capitolo 5: Crediti d’impegno e limite di spesa
 Art. 25
@@ -502,15 +517,18 @@ e.
 
 l’assunzione di fideiussioni e di altre garanzie.
 
-5 Il fabbisogno finanziario annuo per gli impegni va iscritto di volta in volta nel preventivo.
+5 Il fabbisogno finanziario annuo per gli impegni va iscritto di volta in volta nel
+preventivo.
 
 Art. 26
 
 Valutazione dei crediti d’impegno
 
-1 I crediti d’impegno sono calcolati sul fondamento di stime dei costi condotte dili-
+1 I crediti d’impegno sono calcolati sul fondamento di stime dei
 
-gentemente e secondo le regole tecniche.
+costi condotte
+
+diligentemente e secondo le regole tecniche.
 2 Il servizio incaricato d’approntare la domanda di credito risponde della sua valuta-
 
 zione. Ove non sia possibile un computo esatto, deve menzionarlo nella domanda,
@@ -572,8 +590,8 @@ basta, dev’essere domandato senza indugio un credito aggiuntivo.
 zione del progetto.
 3 Per i progetti la cui esecuzione non ammette indugi, il Consiglio federale può
 
-autorizzare l’avvio o il proseguimento dei lavori prima dello stanziamento del credito d’impegno. Se possibile, domanda previamente il consenso della Delegazione
-delle finanze delle Camere federali.
+autorizzare l’avvio o il proseguimento dei lavori prima dello stanziamento del
+credito d’impegno. Se possibile, domanda previamente il consenso della Delegazione delle finanze delle Camere federali.
 Art. 32
 
 Limite di spesa
@@ -619,7 +637,8 @@ cura di assicurarne una visione globale.
 2 Prepara, per il Consiglio federale, il preventivo e le sue aggiunte, il consuntivo e il
 piano finanziario, verifica le domande di credito e la stima delle entrate.
 3 Esamina, per il Consiglio federale, ogni progetto avente implicazioni finanziarie,
-per determinare se sia conforme ai principi dell’economicità, se il suo costo sia sopportabile e se risponda agli imperativi della politica congiunturale.
+per determinare se sia conforme ai principi dell’economicità, se il suo costo sia
+sopportabile e se risponda agli imperativi della politica congiunturale.
 4 Verifica periodicamente la necessità e l’opportunità delle spese ricorrenti.
 
 Art. 35
@@ -631,7 +650,7 @@ Amministrazione federale delle finanze
 al servizio di cassa, di pagamento e di contabilità e amministra gli attivi e i passivi
 della Confederazione e dei fondi speciali.
 2 Essa gestisce la tesoreria centrale della Confederazione, delle Ferrovie federali e
-della Posta svizzera.11 Provvede per la continua solvibilità della Confederazione e
+della Posta svizzera.12 Provvede per la continua solvibilità della Confederazione e
 delle aziende e istituti federali. I prestiti e gli anticipi concessi dalla tesoreria centrale della Confederazione alle aziende e agli istituti federali devono essere inclusi nel
 patrimonio finanziario.
 3 I fondi trasmessi dalle aziende e dagli istituti federali all’Amministrazione federale
@@ -639,13 +658,13 @@ delle finanze ed i prestiti loro concessi dalla Confederazione sono rimunerati a
 condizioni di mercato.
 4 Gli ordini emessi dalle unità amministrative della Confederazione ed eseguiti per il
 tramite dell’Amministrazione federale delle finanze costituiscono il fondamento
-delle scritture contabili riguardanti le spese.12
+delle scritture contabili riguardanti le spese.13
 5 L’Amministrazione federale delle finanze è autorizzata a rappresentare in giudizio
 la Confederazione per l’esazione dei crediti contestati o per respingere le pretese
 pecuniarie infondate. Essa può rinunciare all’esazione ove appaia che sarà infruttuosa o che la spesa risulterà sproporzionata all’ammontare litigioso.
 
-11
 12
+13
 
 10
 
@@ -668,14 +687,14 @@ e fruttino un interesse alle condizioni di mercato. Il Consiglio federale emana 
 2 L’acquisto di fondi o di diritti di partecipazione a imprese con fine lucrativo non è
 
 permesso a scopo d’investimento.
-3 La Banca nazionale svizzera custodisce e gestisce gratuitamente i titoli della Con-
+3 La
 
-federazione. Essa consiglia l’Amministrazione federale delle finanze nelle questioni
-d’investimento.
-4 Il denaro di fondi speciali, costituiti in virtù di un atto legislativo, può essere inve-
+Banca nazionale svizzera custodisce e gestisce gratuitamente i titoli della
+Confederazione. Essa consiglia l’Amministrazione federale delle finanze nelle questioni d’investimento.
+4 Il denaro di fondi speciali, costituiti in virtù di un atto legislativo, può essere
 
-stito conformemente alle disposizioni in materia di previdenza professionale.13
-Art. 36a14
+investito conformemente alle disposizioni in materia di previdenza professionale.14
+Art. 36a15
 
 Raccolta di fondi
 
@@ -687,16 +706,17 @@ quello finanziario.
 
 concernente la tesoreria e la raccolta di fondi.
 
-Capitolo 7: Compilazione dei conti in casi speciali15
-Art. 37 ...16
+Capitolo 7: Compilazione dei conti in casi speciali16
+Art. 37 ...17
 Le finanze e la contabilità delle aziende e degli istituti federali non autonomi devono
-essere conformi, salvi restando i principi generali (art. 2 e 3), alle esigenze dell’esercizio. I conti devono essere compilati in modo che sia possibile verificarne con sicurezza e compiutezza lo stato patrimoniale, i debiti, i crediti e il risultato d’esercizio.
-
-13
+essere conformi, salvi restando i principi generali (art. 2 e 3), alle esigenze dell’esercizio. I conti devono essere compilati in modo che sia possibile verificarne con
+sicurezza e compiutezza lo stato patrimoniale, i debiti, i crediti e il risultato d’esercizio.
 
 14
+
 15
 16
+17
 
 Introdotto dal n. I della LF del 18 giu. 1999 (RU 1999 3131; FF 1999 698).Nuovo testo
 giusta l’art. 31 n. 2 della LF del 23 giu. 2000 sulla Cassa pensioni della Confederazione,
@@ -714,14 +734,14 @@ della Confederazione (RS 934.21).
 
 Gestione finanziaria
 
-Art. 3817
-Art. 38a18
+Art. 3818
+Art. 38a19
 
 Unità amministrative che eseguono mandati di prestazioni
 
 1 Riguardo alle unità amministrative incaricate di un mandato di prestazioni in virtù
 
-dell’articolo 44 della legge sull’organizzazione del Governo e dell’Amministrazione19 e disponenti di una contabilità d’esercizio adattata, il Consiglio federale può
+dell’articolo 44 della legge sull’organizzazione del Governo e dell’Amministrazione20 e disponenti di una contabilità d’esercizio adattata, il Consiglio federale può
 sottoporre la compilazione dei conti prevista dalla presente legge a norme speciali
 che assicurino l’efficienza dell’attività dell’Amministrazione. In tal caso, le norme
 speciali possono derogare ai principi contabili enumerati nell’articolo 3 e all’obbligo
@@ -746,7 +766,7 @@ Art. 40
 
 Diritto previgente: abrogazione
 
-La legge federale del 18 dicembre 196820 concernente la gestione finanziaria della
+La legge federale del 18 dicembre 196821 concernente la gestione finanziaria della
 Confederazione è abrogata.
 Art. 41
 
@@ -755,13 +775,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199021
+Data dell’entrata in vigore: 1° luglio 199022
 
-17
 18
 19
 20
 21
+22
 
 12
 
