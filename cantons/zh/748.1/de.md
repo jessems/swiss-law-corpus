@@ -1,0 +1,155 @@
+---
+jurisdiction: "ZH"
+number: "748.1"
+title: "Gesetz über den Flughafen Zürich"
+lang: "de"
+version: "2003-01-01"
+source: "https://zh.odat.ch/cc/748.1-039.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22467"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Gesetz über den Flughafen Zürich (Flughafengesetz)
+
+(vom 12. Juli 1999)[^1][^2]
+
+Der Kantonsrat,
+
+nach Einsichtnahme in einen Antrag des Regierungsrates vom 22. Juli 1998[^3],
+
+beschliesst:
+
+# I. Allgemeines
+
+###### § 1 Grundsatz
+
+Der Staat fördert den Flughafen Zürich zur Sicherstellung seiner volks- und verkehrswirtschaftlichen Interessen. Er berücksichtigt dabei den Schutz der Bevölkerung vor schädlichen oder lästigen Auswirkungen des Flughafenbetriebs.
+
+###### § 2 Rechtsform
+
+Der Flughafen Zürich wird einer Aktiengesellschaft gemäss Art. 762 OR[^4] übertragen, die den Anforderungen dieses Gesetzes genügt.
+
+Vorbehalten bleibt die Zustimmung der Bundesbehörde zur Übertragung der Konzessionen.
+
+###### § 3 Fluglärmbekämpfung
+
+Dem Staat obliegt die Aufsicht über die Einhaltung der An- und Abflugrouten und der Nachtflugordnung des Flughafens Zürich. Er meldet Übertretungen der Aufsichtsbehörde des Bundes.
+
+Die Gesellschaft stellt die im öffentlichen Interesse liegenden Daten zur Verfügung.
+
+###### § 4 Informations- und Meinungsaustausch
+
+Für die Diskussion von Flughafenfragen besteht eine konsultative Konferenz unter der Leitung der Regierungsvertretung im Verwaltungsrat.
+
+###### § 5 Flughafensicherheit
+
+Der Kantonspolizei Zürich obliegt die Gewährleistung der Sicherheitsmassnahmen gemäss Sicherheitsprogramm für den Flughafen Zürich.
+
+Eine Leistungsvereinbarung regelt die besonderen Aufgaben und deren Abgeltung.
+
+# II. Voraussetzungen für die Verselbstständigung
+
+###### § 6 Zweck und Sitz
+
+Der Zweck der Gesellschaft umfasst den Bau und Betrieb des Flughafens Zürich unter Wahrung der gesetzlichen Nachtflugordnung und unter Berücksichtigung der Anliegen der Bevölkerung um den Flughafen.
+
+Die Gesellschaft kann auch andere Aufgaben wahrnehmen.
+
+Die Statuten sehen den Sitz der Gesellschaft im Kanton Zürich vor.
+
+###### § 7 Vertretung im Verwaltungsrat
+
+Die Gesellschaft räumt dem Staat in ihren Statuten das Recht ein, mehr als ein Drittel aller Mitglieder des Verwaltungsrates zu ernennen.
+
+###### § 8 Beteiligung am Aktienkapital
+
+Der Staat ist am Aktienkapital der Gesellschaft beteiligt. Er muss über mehr als ein Drittel des stimmberechtigten Kapitals verfügen.
+
+###### § 9 Statuten
+
+Der Entwurf der ersten Statuten bedarf der Zustimmung des Kantonsrates.
+
+###### § 10 Pistenbau und Betriebsreglement
+
+Die Gesellschaft stellt sicher, dass ohne Zustimmung der Vertretung des Staates im Verwaltungsrat keine Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^5] mit wesentlichen Auswirkungen auf die Fluglärmbelastung beschlossen werden können.
+
+###### § 11 Übernahme von Verpflichtungen
+
+Forderungen aus formellen Enteignungstatbeständen und passiven Schallschutzmassnahmen, soweit sie ihren Entstehungsgrund vor der Übertragung der Betriebskonzession auf die Gesellschaft haben, werden von der Gesellschaft übernommen.
+
+###### § 12 Personal der Flughafendirektion
+
+Die Arbeitsverhältnisse des Personals der Flughafendirektion Zürich werden in privatrechtliche Anstellungsverhältnisse mit der Gesellschaft umgewandelt.
+
+Die Gesellschaft schliesst den Anschlussvertrag mit der Versicherungskasse des Staates ab.
+
+###### § 13 Gründungs- oder Fusionskosten
+
+Die Gesellschaft übernimmt sämtliche Kosten ihrer Gründung oder Fusion mit der Flughafendirektion Zürich.
+
+# III. Verfahren
+
+###### § 14 Einbringung der kantonalen Vermögenswerte
+
+Der Regierungsrat ist ermächtigt, alle Rechtshandlungen vorzunehmen, um die Flughafendirektion Zürich, die dem Betrieb des Flughafens dienenden Sach- und Vermögenswerte und die damit in Zusammenhang stehenden Beteiligungen des Staates nach anerkannten Bewertungsgrundsätzen gegen eine wertmässig gleiche Beteiligung am Aktienkapital in eine Gesellschaft gemäss §§ 2 ff. einzubringen, die entweder neu gegründet oder aus einer bestehenden Aktiengesellschaft gebildet wird.
+
+###### § 15 Haftung des Staates
+
+Der Staat bleibt für seine Verbindlichkeiten als Flughafenhalter haftbar, soweit sie vor der amtlichen Veröffentlichung der Neugründung der Gesellschaft oder ihrer Bildung aus einer bestehenden Aktiengesellschaft begründet worden sind oder ihren Entstehungsgrund vor diesem Zeitpunkt haben.
+
+Die Ansprüche gegen den Staat verjähren spätestens fünf Jahre nach dieser Veröffentlichung. Wird die Forderung erst nach der Veröffentlichung fällig, so beginnt der Lauf der Verjährungsfrist mit der Fälligkeit.
+
+###### § 16 Gesuch um Konzessionsübertragung
+
+Der Regierungsrat stellt bei der Bundesbehörde den Antrag, die Flughafenbetriebskonzession und die Baukonzessionen auf die Gesellschaft zu übertragen.
+
+# IV. Wahrnehmung der Interessen des Staates in der Gesellschaft
+
+###### § 17 Aktionärsrechte und -pflichten
+
+Der Regierungsrat nimmt die Rechte und Pflichten des Staates als Aktionär wahr.
+
+###### § 18 Ernennung in den Verwaltungsrat
+
+Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Staates im Verwaltungsrat und beruft sie ab.
+
+###### § 19 Weisungsrecht des Staates
+
+Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^5] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
+
+Weisungen betreffend die Zustimmung zu Gesuchen an den Bund über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.[^6]
+
+###### § 20 Anteile im Eigentum des Staates
+
+Der Regierungsrat entscheidet über die Verwendung der Aktien und anderer Anteile an der Gesellschaft, soweit die Anteile die gesetzliche Mindestbeteiligung des Staates übersteigen.
+
+###### § 21 Information des Kantonsrates
+
+Die Regierungsvertretung im Verwaltungsrat informiert die zuständige Sachkommission des Kantonsrates über die für die Bevölkerung wesentlichen Flughafenfragen.
+
+# V. Änderungen bisherigen Rechts
+
+###### § 22
+
+Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .[^7]
+
+# VI. Übergangsbestimmungen
+
+###### § 23 Oberaufsicht in der Übergangszeit
+
+Der Staat verfügt so lange über eine Beteiligung von mehr als 50 Prozent des stimmberechtigten Kapitals, bis die Betriebskonzession vom Bund an die Gesellschaft übertragen worden ist.
+
+###### § 24 Pistenverlängerung
+
+Über eine Verlängerung der Piste 16 nach Norden entscheidet der Kantonsrat auf Antrag des Regierungsrates, sofern der entsprechende Antrag vor der Übertragung der Betriebskonzession an die Gesellschaft erfolgt.
+
+Eine Vereinbarung regelt die Abgeltung durch die Gesellschaft.
+
+[^1]: OS 56, 29.
+[^2]: In Kraft seit 1. März 2000 (OS 56, 55).
+[^3]: ABl 1998, 967.
+[^4]: SR 220.
+[^5]: Aufgehoben; OS 52, 376.
+[^6]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
+[^7]: Text siehe OS 56, 32.
