@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20000201-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch die Invalidenversicherung
 831.232.51
 
 (HVI)1
-vom 29. November 1976 (Stand am 14. März 2000)
+vom 29. November 1976 (Stand am 28. Dezember 2000)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 14 der Verordnung vom 17. Januar 19612
@@ -28,7 +28,8 @@ verordnet:
 Art. 1
 1 Die Verordnung umschreibt den Anspruch auf Hilfsmittel sowie auf Ersatzleistun-
 
-gen nach den Artikeln 21 und 21bis des Bundesgesetzes über die Invalidenversicherung3 (im folgenden IVG genannt).
+gen nach den Artikeln 21 und 21bis des Bundesgesetzes vom 19. Juni 1959 über die
+Invalidenversicherung3 (im folgenden IVG genannt).
 2 Für die Abgabe von Behandlungsgeräten, die einen notwendigen Bestandteil einer
 
 medizinischen Eingliederungsmassnahme im Sinne der Artikel 12 und 13 IVG bilden und die nicht in der im Anhang enthaltenen Liste aufgeführt sind, gelten die
@@ -66,16 +67,18 @@ Invalidenversicherung
 für die in der zutreffenden Ziffer des Anhangs ausdrücklich genannte Tätigkeit
 notwendig sind.4
 3 Der Anspruch erstreckt sich auch auf das invaliditätsbedingt notwendige Zubehör
+
 und die invaliditätsbedingten Anpassungen.
 4 Es besteht nur Anspruch auf Hilfsmittel in einfacher und zweckmässiger Ausfüh-
 
 rung. Durch eine andere Ausführung bedingte zusätzliche Kosten hat der Versicherte selbst zu tragen. Beim Fehlen von vertraglich vereinbarten Tarifen können
 vom Bundesamt für Sozialversicherung angemessene Höchstbeiträge im Sinne von
-Artikel 27 IVG festgelegt werden.
-5 Begnügt sich ein Versicherter, der Anspruch auf ein in der Liste des Anhangs aufgeführtes Hilfsmittel hat, mit einem andern, kostengünstigeren Hilfsmittel, das dem
-gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.5
+Artikel 27 IVG5 festgelegt werden.
+5 Begnügt sich ein Versicherter, der Anspruch auf ein in der Liste des Anhangs auf-
 
-Art. 36
+geführtes Hilfsmittel hat, mit einem andern, kostengünstigeren Hilfsmittel, das dem
+gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.6
+Art. 37
 
 Abgabeform
 
@@ -88,10 +91,10 @@ Art. 4
 
 Überlassung zu weiterem Gebrauch
 
-1 Fallen die Anspruchsvoraussetzungen von Artikel 21 Absatz 1 IVG dahin, so kön-
+1 Fallen die Anspruchsvoraussetzungen von Artikel 21 Absatz 1 IVG8 dahin, so kön-
 
 nen leihweise abgegebene Hilfsmittel dem Versicherten zu weiterem Gebrauch überlassen werden, solange er sie zur Fortbewegung, zur Herstellung des Kontaktes mit
-der Umwelt oder zur Selbstsorge benötigt. ...7
+der Umwelt oder zur Selbstsorge benötigt. ...9
 2 Dem Versicherten steht jederzeit das Recht zu, leihweise abgegebene Hilfsmittel
 
 zu einem angemessenen Kaufpreis als Eigentum zu erwerben.
@@ -107,15 +110,19 @@ und von der Versicherung bis zur Weiterverwendung in geeigneten Depots zu lagern
 5
 6
 7
+8
+9
 
 2
 
 Fassung gemäss Ziff. I der V des EDI vom 21. Sept. 1982, in Kraft seit 1. Jan. 1983 (AS
 1982 1931).
+SR 831.20
 Eingefügt durch Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1989 (AS
 1988 2236).
 Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 1985, in Kraft seit 1. Jan. 1986 (AS
 1985 2010).
+SR 831.20
 Letzter Satz aufgehoben durch Ziff. I der V des EDI vom 13. Nov. 1985 (AS 1985 2010).
 
 Abgabe von Hilfsmitteln
@@ -134,7 +141,7 @@ Kilometerquote für nicht berufsbedingte Fahrten verwendet werden.
 2 Wird ein Hilfsmittel wegen schwerer Verletzung der Sorgfaltspflicht oder Nichtbe-
 
 achtung besonderer Auflagen vorzeitig gebrauchsuntauglich, so hat der Versicherte
-eine angemessene Entschädigung zu leisten.8
+eine angemessene Entschädigung zu leisten.10
 Art. 7
 
 Gebrauchstraining, Reparatur und Betrieb
@@ -146,15 +153,15 @@ voraus, so übernimmt die Versicherung die dadurch entstehenden Kosten.
 
 brauch der Reparatur, Anpassung oder teilweisen Erneuerung, so übernimmt die
 Versicherung die Kosten, sofern nicht ein Dritter ersatzpflichtig ist. Bei Motorfahrzeugen werden diese Kosten nur übernommen, wenn die Kilometerquote gemäss
-Artikel 6 Absatz 1 nicht überschritten wurde. ...9.10
+Artikel 6 Absatz 1 nicht überschritten wurde. ...11.12
 3 An die Kosten für den Betrieb und den Unterhalt von Hilfsmitteln gewährt die
 
 Versicherung einen jährlichen Beitrag. Dieser wird vom Bundesamt für Sozialversicherung festgelegt. Betriebs- und Unterhaltskosten für Motorfahrzeuge werden von
-der Versicherung nicht übernommen.11 12
+der Versicherung nicht übernommen.13 14
 4 An die Kosten für die Haltung eines Blindenführhundes gewährt die Versicherung
 
 einen monatlichen Beitrag. Dieser wird vom Bundesamt für Sozialversicherung
-festgelegt.13
+festgelegt.15
 
 3. Abschnitt: Ersatzleistungen
 Art. 8
@@ -164,15 +171,15 @@ Anspruch auf Kostenvergütung für Hilfsmittel
 1 Schafft ein Versicherter ein Hilfsmittel nach der im Anhang aufgeführten Liste sel-
 
 ber an oder kommt er für die Kosten einer invaliditätsbedingten Anpassung selber
-auf, so hat er Anspruch auf Ersatz der Kosten, die der Versicherung bei eigener Anschaffung oder Kostenübernahme entstanden wären.14
+auf, so hat er Anspruch auf Ersatz der Kosten, die der Versicherung bei eigener Anschaffung oder Kostenübernahme entstanden wären.16
 
-8
-9
 10
 11
 12
 13
 14
+15
+16
 
 Fassung gemäss Ziff. I der V des EDI vom 21. Sept. 1982, in Kraft seit 1. Jan. 1983 (AS
 1982 1931).
@@ -192,11 +199,14 @@ Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1
 
 Invalidenversicherung
 
-2 Bei den durch das Bundesamt für Sozialversicherung zu bezeichnenden kostspieligen Hilfsmitteln, die ihrer Art nach auch für andere Versicherte Verwendung finden
-können, wird die Kostenvergütung in Form jährlicher Amortisationsbeiträge geleistet, welche entsprechend den Kosten und der möglichen voraussichtlichen Benützungsdauer festgesetzt werden.15
-3 Die Kostenvergütung kann unter Auflagen erfolgen, welche eine Zweckentfremdung des Hilfsmittels verhindern und bei Nichtgebrauch eine Übereignung des
-Hilfsmittels an die Versicherung vorsehen.
+2 Bei den durch das Bundesamt für Sozialversicherung zu bezeichnenden kostspieli-
 
+gen Hilfsmitteln, die ihrer Art nach auch für andere Versicherte Verwendung finden
+können, wird die Kostenvergütung in Form jährlicher Amortisationsbeiträge geleistet, welche entsprechend den Kosten und der möglichen voraussichtlichen Benützungsdauer festgesetzt werden.17
+3 Die Kostenvergütung kann unter Auflagen erfolgen, welche eine Zweckentfrem-
+
+dung des Hilfsmittels verhindern und bei Nichtgebrauch eine Übereignung des
+Hilfsmittels an die Versicherung vorsehen.
 Art. 9
 
 Anspruch auf Vergütung von Dienstleistungen
@@ -215,24 +225,22 @@ den Beruf auszuüben oder
 
 c.
 
-besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.16
+besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.18
 
-2 Die
+2 Die monatliche Vergütung darf weder den Betrag des monatlichen Erwerbsein-
 
-monatliche Vergütung darf weder den Betrag des monatlichen
-Erwerbseinkommens der versicherten Person noch den anderthalbfachen
-Mindestbetrag der ordentlichen Altersrente übersteigen.17
+kommens der versicherten Person noch den anderthalbfachen Mindestbetrag der ordentlichen Altersrente übersteigen.19
 
 4. Abschnitt: Schlussbestimmung
 Art. 10
-1 Die Verordnung vom 4. August 197218 über die Abgabe von Hilfsmitteln durch die
+1 Die Verordnung vom 4. August 197220 über die Abgabe von Hilfsmitteln durch die
 Invalidenversicherung in Sonderfällen (HV) wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1977 in Kraft.
 
-15
-16
 17
 18
+19
+20
 
 4
 
@@ -248,7 +256,7 @@ Abgabe von Hilfsmitteln
 
 831.232.51
 
-Anhang19
+Anhang21
 
 Liste der Hilfsmittel
 1 Prothesen
@@ -283,19 +291,19 @@ Halsorthesen
 
 4.02
 
-19
+21
 
 Orthopädische Massschuhe und orthopädische Serienschuhe einschliesslich
 Fertigungskosten,
 sofern eine Versorgung gemäss den nachfolgenden Ziffern 4.02–4.04 nicht
-möglich ist. Der versicherten Person ist eine Kostenbeteiligung
-aufzuerlegen.
-Kostspielige orthopädische Änderungen/Schuhzurichtungen an Konfektionsschuhen oder orthopädischen Spezialschuhen
+möglich ist. Der versicherten Person ist eine Kostenbeteiligung aufzuerlegen.
+Kostspielige orthopädische Änderungen/Schuhzurichtungen an
+Konfektionsschuhen oder orthopädischen Spezialschuhen
 Bereinigt gemäss Ziff. I der V des EDI vom 21. Sept. 1982 (AS 1982 1931), 2. Aug.
 1983 (AS 1983 1165), 13. Nov. 1985 (AS 1985 2010), 24. Nov. 1988 (AS 1988 2236),
-9. Okt. 1992 (AS 1992 2406), 8. Jan. 1996 (AS 1996 768), Ziff. II der V des EDI vom
-19.Dez. 1996 (AS 1997 563) und Ziff. I der V des EDI vom 16. Dez. 1999, in Kraft seit
-1. Febr. 2000 (AS 2000 616).
+9. Okt. 1992 (AS 1992 2406), 8. Jan. 1996 (AS 1996 768), II der V des EDI vom 19.
+Dez. 1996 (AS 1997 563), I der V des EDI vom 16. Dez. 1999 (AS 2000 616) und vom
+18. Dez. 2000 (AS 2000 3085).
 
 5
 
@@ -310,8 +318,7 @@ Orthopädische Spezialschuhe
 Der versicherten Person ist eine Kostenbeteiligung aufzuerlegen.
 4.04 Invaliditätsbedingter Mehrverbrauch von Konfektionsschuhen
 4.05* Orthopädische Fusseinlagen,
-sofern sie eine notwendige Ergänzung einer medizinischen
-Eingliederungsmassnahme darstellen.
+sofern sie eine notwendige Ergänzung einer medizinischen Eingliederungsmassnahme darstellen.
 
 5 Hilfsmittel für den Kopfbereich
 5.01
@@ -372,37 +379,32 @@ persönliches Motorfahrzeug angewiesen sind.
 10.03* ...
 10.04* Automobile
 10.05 Invaliditätsbedingte Abänderungen von Motorfahrzeugen,
-sofern die versicherte Person volljährig ist.
 
 11 Hilfsmittel für Blinde und hochgradig Sehschwache
 11.01 Blindenlangstöcke
 11.02 Blindenführhunde,
 sofern die Eignung der versicherten Person als Führhundehalterin erwiesen
-ist und sie sich dank dieser Hilfe ausserhalb des Hauses selbstständig
-fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
+ist und sie sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
 11.03 ...
 11.04 Abspielgeräte für Tonträger
 für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
 gesprochener Literatur.
 11.05* Abspielgeräte für Tonträger,
-sofern diese für Blinde und hochgradig Sehbehinderte bei der Ausübung
-einer Erwerbstätigkeit oder einer Tätigkeit in ihrem Aufgabenbereich
-invaliditätsbedingt notwendig sind.
+sofern diese für Blinde und hochgradig Sehbehinderte bei der Ausübung einer Erwerbstätigkeit oder einer Tätigkeit in ihrem Aufgabenbereich invaliditätsbedingt notwendig sind.
 11.06 Lese- und Schreibsysteme
 für Blinde und hochgradig Sehbehinderte, die nur mit einem solchen System
-lesen oder dadurch mit der Umwelt erheblich leichter Kontakt auf-nehmen
+lesen oder dadurch mit der Umwelt erheblich leichter Kontakt aufnehmen
 können und über die notwendigen intellektuellen Fähigkeiten zu seiner
-Verwendung verfügen. Die Kosten für das Erlernen des
+Verwendung verfügen. Die Kosten für das Erlernen des Maschinenschreibens gehen zu Lasten der versicherten Person.
+
 7
 
 831.232.51
 
 Invalidenversicherung
 
-Maschinenschreibens gehen zu Lasten der versicherten Person.
 11.07 Lupenbrillen, Ferngläser und Filtergläser,
-für hochgradig Sehbehinderte, sofern sie nur mit diesen Behelfen lesen
-können oder dadurch ihre visuelle Situation erheblich verbessert wird.
+für hochgradig Sehbehinderte, sofern sie nur mit diesen Behelfen lesen können oder dadurch ihre visuelle Situation erheblich verbessert wird.
 11.08 ...
 11.09 ...
 
@@ -432,6 +434,7 @@ baulichen Hindernissen im und um den Wohn-, Arbeits-, Ausbildungs- und
 Schulungsbereich,
 sofern damit die Überwindung des Weges zur Arbeits-, Ausbildungs- oder
 Schulungsstätte oder die Tätigkeit im Aufgabenbereich ermöglicht wird.
+
 8
 
 Abgabe von Hilfsmitteln
@@ -479,9 +482,8 @@ Verwendung verfügen.
 Invalidenversicherung
 
 15.03 Abspielgeräte für Tonträger,
-sofern eine gelähmte versicherte Person, welche nicht in der Lage ist,
-selbstständig Bücher zu lesen, zum Abspielen von auf Tonträger
-gesprochener Literatur auf einen solchen Behelf angewiesen ist.
+sofern eine gelähmte versicherte Person, welche nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonträger gesprochener
+Literatur auf einen solchen Behelf angewiesen ist.
 15.04 Seitenwendegeräte,
 sofern ein Versicherter, welcher die Voraussetzungen von 15.03 erfüllt,
 dieses Gerät anstelle eines Tonbandgerätes benötigt.
