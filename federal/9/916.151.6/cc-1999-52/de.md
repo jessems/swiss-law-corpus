@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2001-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20010715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20010715-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 24. Juli 2001)
+vom 7. Dezember 1998 (Stand am 15. Januar 2002)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -1095,7 +1095,7 @@ KWS, Einbeck, D
 KWS, Einbeck, D
 Pioneer Overseas,USA
 Verneuil Recherche,
-Verneuil-l'Etang, F
+Verneuil-l’Etang, F
 RAGT, Rodez, F
 SICA L.G. Services, Riom, F
 SICA L.G. Services, Riom, F
@@ -1240,13 +1240,15 @@ Anhang 26
 Sortenkatalog für Kartoffeln
 Sortenbezeichnung
 
-Registrie- Bemerkungen
-rung
+Registrierung
+
+Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
 Kartoffel/Solanum tuberosum
 Frühe Sorte:
+Agata
 Amandine
 Charlotte
 Christa
@@ -1254,6 +1256,7 @@ Iroise
 Ostara
 Sirtema
 
+2001
 1999
 1984
 1978
@@ -1261,76 +1264,58 @@ Sirtema
 1964
 1952
 
-Mittelfrühe Sorten:
-Agria
-1988
-Appell
-2000
-Artis
-2000
-Astérix
-1998
-Bintje
-1935
-Désirée
-1961
-Ditta
-1998
-Granola
-1982
-Matilda
-1991
-Miriam
-1998
-Nicola
-1981
-Ratte
-1997
-Sempra
-2000
-Stella
-1977
-Urgenta
-1951
-Victoria
-2000
-Mittelspäte bis späte Sorten:
-Eba
-1966
-Erntestolz
-1981
-Fianna
-1998
-Hermes
-1984
-Lady Rosetta
-1999
-Marena
-1998
-Markies
-1998
-Panda
-1990
-Rosella
-1998
-Santana
-1998
-Saturna
-1971
-
-6
-
 Gartensorte
 
-Gartensorte
-Gartensorte
-
+Agrico, NL
 Germicopa, F
 Unicopa et Sté L. Clause, F
 Ragis, D
 Féd. des syndicats bretons, F
 H. Offereins, NL
 J.C. Dorst, NL
+
+Mittelfrühe Sorten:
+Agria
+Appell
+Artis
+Astérix
+Bintje
+Désirée
+Ditta
+Fontane
+Granola
+Matilda
+Miriam
+Naturella
+Nicola
+Ratte
+Sempra
+Stella
+Urgenta
+Victoria
+
+1988
+2000
+2000
+1998
+1935
+1961
+1998
+2001
+1982
+1991
+1998
+2001
+1981
+1997
+2000
+1977
+1951
+2000
+
+Gartensorte
+Gartensorte
+
 Böhm KG, D
 Svalöf AB, S
 Uniplanta, D
@@ -1338,20 +1323,70 @@ ZPV B.V., NL
 K.L. de Vries, NL
 ZPC, NL
 Niederösterreichische Saatbaugeno., A
+Svlöf Weibull, NL
 Saka GbR, D
 Svalöf AB, S
 Nordkartoffel, D
+Bretagne Plants, F
 Saatzucht Soltau Bergen eG, D
 DSP, Delley, CH
 Uniplanta, D
 H. Demesmay, F
 J.C. Dorst, NL
 ZPC, NL
+
+Mittelspäte bis späte Sorten:
+Eba
+Erntestolz
+Fianna
+Hermes
+Lady Rosetta
+6
+
+1966
+1981
+1998
+1984
+1999
+
 Agrico, NL
 Ragis, D
 Agrico, NL
 Niederösterreichische Saatbaugeno., A
 Meyer, NL
+
+Fassung gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75).
+
+9
+
+916.151.6
+
+Landwirtschaft
+
+Sortenbezeichnung
+
+Registrierung
+
+Marena
+Markies
+Panda
+Rosella
+Santana
+Saturna
+
+1998
+1998
+1990
+1998
+1998
+1971
+
+10
+
+Bemerkungen
+
+Verantwortliche für die Erhaltungszüchtung
+
 Böhm KG, D
 Mansholt, NL
 Uniplanta, D
@@ -1359,13 +1394,9 @@ Böhm KG, D
 Van Rijn, NL
 Agricol, NL
 
-Fassung gemäss Ziff. I der V des BLW vom 6. Febr. 2001 (AS 2001 941).
-
-9
-
 916.151.6
 
-Landwirtschaft
+Sortenkatalog-Verordnung
 
 Anhang 37
 (Art. 3)
@@ -1459,15 +1490,15 @@ Pyne Gould, NZ
 
 7
 
-10
-
 Fassung gemäss Ziff. I der V des BLW vom 2. Juli 2001 (AS 2001 1723).
+
+11
 
 916.151.6
 
-Sortenkatalog-Verordnung
-
 Sortenbezeichnung
+
+Landwirtschaft
 
 Registrierung
 
@@ -1617,11 +1648,11 @@ Barenbrug, NL
 KWS, D
 Steinach, D
 
-11
+12
 
 916.151.6
 
-Landwirtschaft
+Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
@@ -1759,8 +1790,6 @@ Labrador
 Lacerta
 Lipresso
 
-12
-
 2001
 1996
 1991
@@ -1789,9 +1818,11 @@ Limagrain Force, NL
 FAL, CH
 DSV Lippstadt, D
 
+13
+
 916.151.6
 
-Sortenkatalog-Verordnung
+Landwirtschaft
 
 Sortenbezeichnung
 
@@ -1958,13 +1989,13 @@ Advanta Seeds, NL
 DSV Lippstadt, D
 Advanta Seeds, NL
 
-13
+14
 
 916.151.6
 
-Sortenbezeichnung
+Sortenkatalog-Verordnung
 
-Landwirtschaft
+Sortenbezeichnung
 
 Registrierung
 
@@ -2111,11 +2142,11 @@ Cebeco Zaden, NL
 Florimond Desprez, F
 Matton N.V., Avelgem, B
 
-14
+15
 
 916.151.6
 
-Sortenkatalog-Verordnung
+Landwirtschaft
 
 Sortenbezeichnung
 
@@ -2271,18 +2302,18 @@ Steinach, D
 Lemke, D
 D.v.P., B
 
+16
+
 1970
 1974
 1974
 1988
 
-15
-
 916.151.6
 
-Sortenbezeichnung
+Sortenkatalog-Verordnung
 
-Landwirtschaft
+Sortenbezeichnung
 
 Registrierung
 
@@ -2424,18 +2455,18 @@ Saatzucht M. Herz, D
 Lochow-Petkus, D
 Cebeco Zalden, NL
 
-16
-
 FAL, CH
 FAL, CH
 Barenbrug, NL
 I.S.C.F. Lodi, I
 
+17
+
 916.151.6
 
-Sortenkatalog-Verordnung
-
 Sortenbezeichnung
+
+Landwirtschaft
 
 Registrierung
 
@@ -2460,21 +2491,21 @@ Nokonova
 2000
 KWS, D
 
-17
+18
+
+Sortenkatalog-Verordnung
 
 916.151.6
-
-Landwirtschaft
 
 B-Liste:
 Sorten, wovon das Saatgut in der Schweiz produziert und anerkannt,
 aber nicht in Verkehr gebracht werden kann
 
-18
+19
 
 916.151.6
 
-Sortenkatalog-Verordnung
+Landwirtschaft
 
 Anhang 48
 (Art. 4)
@@ -2484,53 +2515,50 @@ Sortenbezeichnung
 
 Registrierung
 
-1. Hanf/Cannabis sativa
-
 THC-Gehalt
 (∆ 9-Tetrahydrocannabinol)
-in Prozent
 
+1. Hanf / Cannabis sativa
 Beniko
+1999
 Fasamo
+1998
 Fédora 19
+1998
 Fédrina 74
+1999
 Félina 34
+1998
 Férimon 12
+1999
 Futura 77
+1998
 FxT
+1998
 HelvetiCA CH 03
+1998
 Kompolti
+1998
 Lovrin 110
+1999
 Uniko-B
+1998
 USO 31
-
-1999
-1998
-1998
-1999
-1998
-1999
-1998
-1998
-1998
-1998
-1999
-1998
 1999
 
-< 0,3
-< 0,3
-< 0,3
-< 0,3.
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3.%
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
 
 Sortenbezeichnung
 
@@ -2538,85 +2566,73 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-Rustica, F
-CFIAHPD, CAN
-DSP, CH
-DSP, CH
-DSP, CH
-Rustica, F
-Asgrow I, USA
-Rustica, F
-DSP, CH
-DSP, CH
-
-2. Soja/Glycine max.
+2. Soja / Glycine max.
+Amphor
 Batida
 Ceresia
 CH21415
-CH21432
 CH21507
 CH21509
 CH21511
 CH21539
 Essor
+Estel
 Maple Arrow
 OAC Erin
 Paradis
 Poya
 Pronto
 Quito
-RPS702
 Sierra
 Silvia
 
-3. Raps/Brassica napus L. (partim)
-Constant
-Elan
-Elektra
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+
+Rustica, F
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+Rustica, F
+DSP, CH
+CFIAHPD, CAN
+DSP, CH
+DSP, CH
+DSP, CH
+Rustica, F
+Asgrow I, USA
+DSP, CH
+DSP, CH
+
 8
 
-2001
-2001
-2001
+20
 
-Dekalb, F
-NPZ, D
-Raps Gbr, D
-
-Fassung gemäss Ziff. I der V des BLW vom 6. Febr. 2001 (AS 2001 941).
-
-19
+Fassung gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75).
 
 916.151.6
 
-Landwirtschaft
+Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
@@ -2624,30 +2640,40 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
+3. Raps / Brassica napus L. (partim)
+Constant
+Elan
+Elektra
 Jockey
 Orlando
 WRG 175
 
+2001
+2001
+2001
 2000
 2001
 2001
 
+Dekalb, F
+NPZ, D
+Raps Gbr, D
 CPB Twyford, GB
 Raps Gbr, D
 DSV, D
 
-4. Rübsen/Brassica rapa L. var. silvestris (Lam.) Briggs
+4. Rübsen / Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
-
-20
 
 2000
 
 Freudenberger, D
 
+21
+
 916.151.6
 
-Sortenkatalog-Verordnung
+Landwirtschaft
 
 Anhang 59
 (Art. 4a)
@@ -2659,25 +2685,22 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
-Zuckerrüben/Beta vulgaris L.
+Zuckerrüben / Beta vulgaris L.
+Belinda
 Rayo
 Risana
 
 9
 
+22
+
+2001
 2000
 2000
 
+KWS, Einbeck, D
 Strube-Dieckmann, D
 Hilleshög, S
 
 Eingefügt durch Ziff. II der V des BLW vom 18. Febr. 2000 (AS 2000 626). Fassung
-gemäss Ziff. I der V des BLW vom 6. Febr. 2001 (AS 2001 941).
-
-21
-
-916.151.6
-
-22
-
-Landwirtschaft
+gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75).
