@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20041001-fr-pdf-a.pdf"
+version: "2004-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20041104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20041104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 5 octobre 2004)
+du 7 décembre 1998 (Etat le 16 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -83,7 +83,6 @@ Dédouanement électronique
 1 Le dédouanement des produits agricoles importés s’effectue par traitement électro-
 
 nique des données.
-
 2 D’entente avec l’office, l’Administration générale des douanes peut admettre des
 
 exceptions au dédouanement électronique, par exemple pour les petits envois et les
@@ -96,7 +95,6 @@ Messages
 2 On entend par date de réception de la télécopie ou du message Internet, la date et
 
 l’heure de la transmission imprimée sur la télécopie ou sur le message Internet.
-
 3 Si le message est incomplet ou incorrect, l’autorité compétente accorde au requé-
 
 rant un délai supplémentaire de trois jours ouvrables pour l’adapter.
@@ -159,9 +157,10 @@ b.
 des frais de transport et d’assurance des produits agricoles franco wagon
 frontière suisse.
 
-2 L’office établit le prix des produits agricoles franco frontière suisse non dédouanés. A cet effet, il se base notamment sur les cotations en bourse et des informations
-de prix représentatives communiquées par des partenaires commerciaux.
+2 L’office établit le prix des produits agricoles franco frontière suisse non dédoua-
 
+nés. A cet effet, il se base notamment sur les cotations en bourse et des informations
+de prix représentatives communiquées par des partenaires commerciaux.
 Art. 9
 
 Adaptation des droits de douane
@@ -187,9 +186,10 @@ Art. 11
 Période contingentaire et utilisation
 
 1 La période contingentaire coïncide avec l’année civile.
-2 La part de contingent tarifaire ne peut être utilisée qu’au cours de la période contingentaire ou de la période, de durée limitée, durant laquelle l’importation des parts
-est autorisée.
+2 La part de contingent tarifaire ne peut être utilisée qu’au cours de la période con-
 
+tingentaire ou de la période, de durée limitée, durant laquelle l’importation des parts
+est autorisée.
 Art. 12
 
 Définitions
@@ -216,11 +216,9 @@ de contingent tarifaire.
 1 Peuvent obtenir des parts de contingent tarifaire, les personnes qui sont domiciliées
 
 sur le territoire douanier suisse ou y ont leur siège social.
-
 2 L’attribution d’une part de contingent tarifaire est subordonnée à la détention d’un
 
 PGI.
-
 Art. 14
 
 Entente sur l’utilisation de parts de contingent tarifaire
@@ -228,11 +226,12 @@ Entente sur l’utilisation de parts de contingent tarifaire
 1 Le détenteur d’une part de contingent tarifaire peut convenir avec un autre ayant
 
 droit à une part de contingent que les importations de produits agricoles de ce dernier soient imputées à la part de contingent du détenteur.
-
 2 L’entente sur l’utilisation doit intervenir avant la réception de la déclaration en
+
 douane: le détenteur de la part de contingent tarifaire doit l’annoncer à l’office par
 écrit avant les formalités d’importation.11
 3 Le numéro du PGI de l’ayant droit à une part de contingent tarifaire qui importe le
+
 produit agricole doit être indiqué dans la déclaration en douane.
 4 Lorsque les parts de contingent tarifaire sont attribuées en fonction des quantités
 
@@ -301,7 +300,6 @@ effet ou l’accès Internet sécurisé. L’offre doit parvenir à l’office d
 2 Tout enchérisseur peut, dans les limites de la quantité mise en adjudication, sou-
 
 mettre au maximum cinq offres à des prix et pour des quantités différents.
-
 3 Après l’échéance du délai, les offres ne peuvent être ni modifiées ni retirées.
 
 Art. 18
@@ -317,8 +315,8 @@ cas échéant, en fonction de quantités réduites proportionnellement. Si la qu
 attribuée est plus petite que la quantité minimale, l’enchérisseur peut retirer son
 offre.
 3 Lorsque le contingent tarifaire mis en adjudication n’a pas été entièrement attribué,
-
 le solde peut:
+
 a.
 
 faire l’objet d’un nouvel appel d’offres, par voie de circulaire, auprès des
@@ -340,6 +338,7 @@ d’importations dans le cadre des contingents tarifaires 119 à 123 prévus à 
 de l’ordonnance du 8 mars 2002 sur l’importation et l’exportation de fromage entre
 la Suisse et la Communauté européenne13, n’est autorisée que si le prix d’adjudication a été entièrement payé.14
 3 Sous réserve de l’al. 2, le délai de paiement est de 60 jours dès la date à laquelle
+
 l’adjudication est entrée en force.
 
 12
@@ -359,12 +358,13 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 Agriculture
 
 4 L’importation au taux du contingent (TC) ou au droit zéro est également autorisée
+
 si une garantie bancaire ou une autre garantie admise selon l’art. 43 de l’ordonnance
 du 11 juin 1990 sur les finances de la Confédération15 est parvenue à l’office avant
 l’importation. Le montant de la garantie doit correspondre au prix d’adjudication.16
 5 Les dérogations sont réglées dans les ordonnances relatives à la réglementation des
-
 marchés, par produit.17
+
 Art. 20
 
 Publication de l’attribution
@@ -382,6 +382,7 @@ Art. 21
 durant une période déterminée, de produits agricoles suisses de même nature, de
 qualité marchande.
 2 On ne peut faire valoir une prestation en faveur de la production suisse que si les
+
 produits agricoles sont pris en charge directement du producteur et lui sont payés.
 Les exceptions à la prise en charge directe du producteur sont réglées dans les
 ordonnances spécifiques par produit.
@@ -392,7 +393,6 @@ l’office, d’effectuer les contrôles.
 4 Un produit agricole indigène ne peut faire l’objet qu’une seule fois d’une presta-
 
 tion en faveur de la production suisse.
-
 5 Lorsque l’importation au TC est subordonnée à l’obligation du détenteur d’une part
 
 de contingent tarifaire de fournir une prestation en faveur de la production suisse
@@ -542,8 +542,8 @@ Importations agricoles
 916.01
 
 2 L’art. 5 de l’ordonnance du 30 janvier 2002 sur le trafic des voyageurs23 ne
-
 s’applique pas aux quantités passibles de droits selon le taux hors contingent tarifaire.
+
 Art. 27
 
 Modification des annexes
@@ -563,6 +563,7 @@ l’importation de produits agricoles ou l’application d’accords internation
 les producteurs, les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives ainsi que leurs services centraux, notamment, peuvent être invités à
 prêter leur concours à la collecte et à la communication de données concernant la
 situation du marché.
+
 2 Les données doivent correspondre à l’état de fait au moment où elles ont été rele-
 
 vées et être vérifiables par les services chargés de l’exécution des mesures.
@@ -616,14 +617,12 @@ fédérale des douanes), les mesures d’organisation nécessaires permettant d�
 2 Lorsque, vu l’urgence, l’application d’une mesure de sauvegarde ne saurait atten-
 
 dre la décision du Conseil fédéral, le DFE tranche.
-
 3 Lorsqu’il y a lieu de supposer que les conditions sont remplies, les clauses de sau-
 
 vegarde peuvent exceptionnellement être invoquées avant que toutes les informations relatives à l’accès au marché effectivement accordé et les données statistiques
 nécessaires ne soient disponibles ou évaluées. Si les données statistiques relatives à
 un numéro du tarif font défaut, des données se rapportant à des produits agricoles
 similaires peuvent être utilisées.
-
 4 Afin de tenir compte des particularités de produits agricoles périssables ou saison-
 
 niers, des périodes plus courtes peuvent être fixées pour ces produits.
@@ -639,7 +638,6 @@ Exécution
 1 L’office est chargé de l’exécution, à moins que la présente ordonnance n’en dis-
 
 pose autrement.
-
 2 L’Administration fédérale des douanes exécute la présente ordonnance à la fron-
 
 tière et met à la disposition de l’office les données sur les quantités de produits agricoles importées.
@@ -4038,6 +4036,10 @@ Racines de manioc
 Patates douces
 Topinambours
 
+46.00
+46.00
+43.00
+
 5091
 
 0714.
@@ -4047,9 +4049,6 @@ Désignation de la marchandise
 48.00
 49.00
 49.00
-46.00
-46.00
-43.00
 
 Etablie par le DFE (voir art. 20, al. 3 et 4 LAgr – RS 910.1). Nouvelle teneur selon le
 ch. I de l’O du DFE du 27 avril 2001 (RO 2001 1326). Mise à jour selon le ch. 14 de
@@ -4732,6 +4731,9 @@ Graisses de boeuf, de mouton ou de chèvre, ni fondues, ni autrement extraites
 Graisses brutes de boeuf, de mouton ou de chèvre
 Autres
 
+72.00
+93.00
+
 0010
 
 Stéarine et huile solaires, huile de suif
@@ -4762,9 +4764,6 @@ la lanoline
 
 Simultanément prix-seuils
 
-72.00
-93.00
-
 Importations agricoles
 
 Numéro du tarif
@@ -4772,25 +4771,22 @@ Numéro du tarif
 1506.
 
 0011
+0012
+0019
 
-45.00
+1507.
 
-Huile de soja brute
-Fractions d’huile de soja ayant un point de fusion situé au-dessus de celui de l’huile de soja
-Autres
+1010
+9011
 
-72.00
-117.00
+1509.
+1510.
+1511.
 
 72.00
 117.00
 
 9091
-
-Huile d’arachide
-Fractions d’huile d’arachide ayant un point de fusion situé audessus de celui de l’huile d’arachide
-Autres
-
 1010
 9010
 
@@ -4839,73 +4835,6 @@ Autres
 72.00
 105.00
 
-1010
-9011
-9091
-
-1508.
-
-1509.
-1510.
-1511.
-
-1010
-9011
-
-9091
-1512.
-
-1110
-1911
-1991
-2110
-2910
-
-1513.
-
-1110
-1911
-1991
-2110
-2911
-2991
-
-1514.
-
-1515.
-
-Fr./100 kg
-
-Autres graisses et huiles animales ni fondues ni autrement extraites
-Autres graisses et huiles animales brutes
-Autres
-
-0012
-0019
-1507.
-
-Désignation de la marchandise
-
-916.01
-
-72.00
-93.00
-
-93.00
-
-93.00
-
-93.00
-
-93.00
-72.00
-93.00
-
-93.00
-72.00
-105.00
-93.00
-
 1110
 1910
 9910
@@ -4939,6 +4868,75 @@ Huile de tung (d’abrasin)
 117.00
 72.00
 72.00
+
+1110
+1911
+
+1110
+1911
+1991
+2110
+2911
+2991
+
+1514.
+
+1515.
+
+72.00
+93.00
+
+Huile d’arachide
+Fractions d’huile d’arachide ayant un point de fusion situé audessus de celui de l’huile d’arachide
+Autres
+
+1010
+9011
+
+1991
+2110
+2910
+1513.
+
+45.00
+
+72.00
+117.00
+
+9091
+1512.
+
+Autres graisses et huiles animales ni fondues ni autrement extraites
+Autres graisses et huiles animales brutes
+Autres
+
+Fr./100 kg
+
+Huile de soja brute
+Fractions d’huile de soja ayant un point de fusion situé au-dessus de celui de l’huile de soja
+Autres
+
+9091
+1508.
+
+Désignation de la marchandise
+
+916.01
+
+93.00
+
+93.00
+
+93.00
+
+93.00
+72.00
+93.00
+
+93.00
+72.00
+105.00
+93.00
 
 37
 
@@ -5137,6 +5135,9 @@ Numéro du tarif
 
 *
 
+1011
+1012
+
 Désignation de la marchandise
 
 916.01
@@ -5157,6 +5158,10 @@ ne dépasse pas 30 % en poids
 Autres
 Pulpes de betteraves
 Drêches à l’état sec
+
+65.00
+40.00
+41.00
 
 0010
 
@@ -5198,6 +5203,9 @@ Tourteaux (pression et extraction) de noix de palmiste
 ou de graines de palmiste
 Tourteaux (pression et extraction) de germes de maïs
 Autres
+
+48.00
+48.00
 
 0020
 0031
@@ -5268,16 +5276,6 @@ Autres acides gras à usage technique
 93.00
 93.00
 72.00
-
-1011
-1012
-
-65.00
-40.00
-41.00
-
-48.00
-48.00
 
 88.00
 
@@ -5429,7 +5427,7 @@ le ch. I de l’O du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe 
 ch. I de l’O du 8 mars 2002 (RO 2002 1482), le ch. II de l’O du 26 juin 2002 (RO 2002
 1789), le ch. I de l’O du DFE du 14 oct. 2002 (RO 2002 3353), le ch. II de l’O du
 16 oct. 2002 (RO 2002 3486), le ch. II al. 1 de l’O du 26 nov. 2003 (RO 2003 5397) et le
-ch. I de l’O du DFE du 30 avril 2004 (RO 2004 2413).
+ch. I de l’O du DFE du 2 nov. 2004 (RO 2004 4573).
 
 41
 
@@ -5912,8 +5910,8 @@ Contingent tarifaire
 3910
 de porc, y compris pâté,
 0103. 9120
-granulés pour la fabrication de soupes et
 9220
+granulés pour la fabrication de soupes et
 porcs de boucherie (zones franches)
 0203. 1191
 1291
@@ -6304,6 +6302,8 @@ Augmentation temporaire du contingent tarifaire
 pour 200435
 Augmentation temporaire du contingent tarifaire
 pour 200436
+Augmentation temporaire du contingent tarifaire
+pour 200437
 Produits à base de pommes de terre
 
 0701. 1010
@@ -6316,6 +6316,10 @@ Produits à base de pommes de terre
 
 5 000
 
+0701. 1010
+
+700
+
 0710. 1010
 9021
 0712. 9021
@@ -6326,36 +6330,60 @@ Produits à base de pommes de terre
 1091
 9028
 9051
-2005. 2021
-2022
-2092
-2093
-9021
-9051
 
 4 000
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
-
-18 000
-
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
 
 35
 36
+37
+
+18 000
 
 valable à partir du 22 janvier 2004
 valable à partir du 5 mai 2004
+valable à partir du 4 novembre 2004
 
 49
 
 916.01
 
 Agriculture
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+2005. 2021
+2022
+2092
+2093
+9021
+9051
+[1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
+gras
 
 8. Organisation de marché: légumes
 Numéro du
@@ -6415,23 +6443,6 @@ tarifaire
 1090
 1091
 2010
-2011
-9011
-9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-9063
-9064
-9070
-9071
 
 166 076
 [2]
@@ -6457,6 +6468,23 @@ tarifaire
 
 [1]
 
+2011
+9011
+9018
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+9063
+9064
+9070
+9071
 9080
 9081
 0705. 1111
@@ -6494,6 +6522,30 @@ tarifaire
 2970
 2971
 706. 1010
+
+51
+
+916.01
+
+Numéro du
+contingent
+tarifaire
+
+Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(en tonnes)
+
+[1]
+
+[1]
+
 1011
 1020
 1021
@@ -6511,34 +6563,7 @@ tarifaire
 9051
 9060
 9061
-
-51
-
-916.01
-
-Numéro du
-contingent
-tarifaire
-
-Agriculture
-
-Désignation de la marchandise
-
 ex
-
-52
-
-Numéro(s)
-du tarif
-
-Contingent
-tarifaire
-(en tonnes)
-
-[1]
-
-[1]
-
 9090
 0707. 0010
 0011
@@ -6576,23 +6601,8 @@ tarifaire
 4020
 4021
 4090
-4091
-6011
-6012
-6090
-7010
-7011
-7090
-9011
-9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
+
+52
 
 916.01
 
@@ -6615,6 +6625,23 @@ tarifaire
 
 [1]
 
+4091
+6011
+6012
+6090
+7010
+7011
+7090
+9011
+9018
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
 9060
 9061
 9070
@@ -6679,31 +6706,8 @@ Pommes, poires et coings, frais
 
 0808. 1021
 1022
-1031
-1032
-2021
-2022
-2031
-2032
 
 15 800
-[2]
-
-18
-
-Abricots, cerises, prunes et prunelles
-(y compris quetsches), frais
-
-0809. 1011
-1018
-1091
-1098
-2010
-2011
-4012
-4013
-
-16 340
 [2]
 
 53
@@ -6733,6 +6737,29 @@ tarifaire
 
 [1]
 
+1031
+1032
+2021
+2022
+2031
+2032
+18
+
+Abricots, cerises, prunes et prunelles
+(y compris quetsches), frais
+
+0809. 1011
+1018
+1091
+1098
+2010
+2011
+4012
+4013
+
+16 340
+[2]
+
 4015
 4092
 4095
@@ -6741,6 +6768,7 @@ tarifaire
 Autres fruits, frais
 
 ex 0810. 1010
+ex
 1011
 ex
 2010
@@ -6758,7 +6786,6 @@ ex
 3011
 ex
 3020
-ex
 
 13 360
 [2]
@@ -6776,6 +6803,21 @@ tarifaire
 
 Désignation de la marchandise
 
+[1]
+
+[1]
+
+20
+
+Fruits pour la cidrerie et la distillation
+
+21
+
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins)
+
+54
+
 Numéro(s)
 du tarif
 
@@ -6787,58 +6829,18 @@ tarifaire
 
 [1]
 
-[1]
-
-[1]
-
-20
-
-Fruits pour la cidrerie et la distillation
-
 0808. 1011
+ex
 2011
 
 172
-
-21
-
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
 
 2009. 7111
 7121
 7910
 8028
-8031
-8041
-9011
-9031
-9041
-9051
-9071
-9081
-2202. 9021
-9051
-9071
-2206. 0011
 
 244
-
-29
-
-Pectine, non destinée à être amidifiée,
-hydrolysée, saponifiée, standardisée;
-contingent tarifaire autonome
-
-ex 1302. 2019
-ex
-2029
-
-240
-
-54
-
-ex
 
 916.01
 
@@ -6865,11 +6867,35 @@ tarifaire
 
 [1]
 
+8031
+8041
+9011
+9031
+9041
+9051
+9071
+9081
+2202. 9021
+9051
+9071
+2206. 0011
+29
+
+Pectine, non destinée à être amidifiée,
+hydrolysée, saponifiée, standardisée;
+contingent tarifaire autonome
+
 31
 
 Produits à base de fruits à pépins
 (en équivalents de fruits à pépins);
 contingent tarifaire autonome
+
+ex 1302. 2019
+ex
+2029
+
+240
 
 2009. 7111
 7121
@@ -6925,14 +6951,34 @@ Céréales panifiables
 1001. 9031
 1002. 0031
 1007. 0021
-1008. 1021
-2021
-9021
-9051
 
 70 000
 [2]
 
+55
+
+916.01
+
+Numéro du
+contingent
+tarifaire
+
+Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+1008. 1021
+2021
+9021
+9051
 28
 
 Céréales secondaire destinées à l’alimentation de
@@ -6948,12 +6994,6 @@ l’homme
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Dépassement du contingent tarifaire possible
-
-55
-
-916.01
-
-Agriculture
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -7031,6 +7071,33 @@ des animaux pour les produits provenant de la CE
 
 6000
 
+56
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 
@@ -7059,12 +7126,13 @@ Caséine
 
 [1] Le dépassement du contingent tarifaire est possible
 
-56
-
-Importations agricoles
+57
 
 916.01
-Annexe 537
+
+Agriculture
+
+Annexe 538
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -7106,7 +7174,9 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-37
+38
+
+58
 
 20 kg
 20 kg
@@ -7133,13 +7203,11 @@ illimitée
 Mise à jour selon le ch. 2 de l’annexe 2 à l’O du 30 janv. 2002 sur le trafic des voyageurs,
 en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
-57
-
 916.01
 
-Agriculture
+Importations agricoles
 
-Annexe 638
+Annexe 639
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -7175,9 +7243,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-38
-
-58
+39
 
 au total
 
@@ -7211,16 +7277,18 @@ au total
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 30 janv. 2002 sur le trafic des
 voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
+59
+
 916.01
 
-Importations agricoles
+Agriculture
 
-Annexe 739
+Annexe 740
 (art. 31)
 
 Tarif des émoluments pour le trafic des marchandises
 avec l’étranger
-Pour les importations avec le permis général d’importation, il est prélevé les émoluments administratifs40 suivants:
+Pour les importations avec le permis général d’importation, il est prélevé les émoluments administratifs41 suivants:
 Groupes de marchandises
 
 Emolument par lot de marchandise
@@ -7244,8 +7312,10 @@ i.
 j.
 k.
 
-39
 40
+41
+
+60
 
 Fruits et légumes, y compris légumes congelés et oignons
 à planter
@@ -7302,13 +7372,10 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 26 nov. 2003, en vigueur depui
 le 1er janv. 2004 (RO 2003 5397).
 L’émolument est perçu sur chaque lot de marchandises dédouané.
 
-59
+Importations agricoles
 
 916.01
-
-Agriculture
-
-Annexe 841
+Annexe 842
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -7319,9 +7386,7 @@ Numéro du tarif
 0105. 1200
 0105. 9200
 
-41
-
-60
+42
 
 Désignation de la marchandise
 
@@ -7332,3 +7397,11 @@ Désignation de la marchandise
 – – coqs et poules d’un poids n’excédant pas 2000 g
 
 Introduite par le ch. II al. 3 de l’O du 23 juin 2004 (RO 2004 3055).
+
+61
+
+916.01
+
+62
+
+Agriculture
