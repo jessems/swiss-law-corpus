@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886"
 title: "Loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire (LRCN)"
 short: "LRCN"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20030101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la responsabilité civile en matière nucléaire
 732.44
 
 (LRCN)
-du 18 mars 1983 (Etat le 5 novembre 2002)
+du 18 mars 1983 (Etat le 28 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 24quinquies de la constitution fédérale1;2
+vu l’art. 24quinquies de la constitution1;2
 vu le message du Conseil fédéral du 10 décembre 19793,
 arrête:
 
@@ -36,7 +36,9 @@ Champ d’application
 présente loi règle la responsabilité civile en cas de dommages d’origine
 nucléaire causés par des installations nucléaires ou par le transport de substances
 nucléaires, ainsi que leur couverture.
+
 2 Elle ne s’applique pas aux dommages causés par des radio-isotopes qui sont utilisés
+
 ou destinés à être utilisés en-dehors d’une installation nucléaire à des fins industrielles, artisanales, agricoles, médicales ou scientifiques.
 3 Le Conseil fédéral peut exclure du champ d’application de la présente loi les subs-
 
@@ -49,16 +51,16 @@ Définitions
 
 a.
 
-Le dommage causé par les propriétés dangereuses, notamment radioactives,
-toxiques, détonnantes ou autres propriétés de substances nucléaires;
+le dommage causé par les propriétés dangereuses, notamment radioactives,
+toxiques, détonantes ou autres propriétés de substances nucléaires;
 
-b.4 Le dommage causé par une autre source de rayonnement à l’intérieur d’une
+b.4 le dommage causé par une autre source de rayonnement à l’intérieur d’une
 installation nucléaire;
 
 RO 1983 1886
 1
 [RS 1 3; RO 1957 1041]. A la disposition mentionnée correspondent actuellement les
-art. 90 et 118, al. 2, let. c, de la cst. du 18 avril 1999 (RS 101).
+art. 90 et 118, al. 2, let. c, de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
 droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
@@ -74,7 +76,7 @@ produits, en vigueur depuis le 1er janvier 1994 (RS 221.112.944).
 
 Energie
 
-c.5 Le dommage, à l’exception du gain manqué, qui survient par suite des mesures ordonnées ou recommandées par les autorités afin d’écarter ou de réduire
+c.5 le dommage, à l’exception du gain manqué, qui survient par suite des mesures ordonnées ou recommandées par les autorités afin d’écarter ou de réduire
 un danger nucléaire imminent.
 2 Par substances nucléaires on entend les combustibles nucléaires ainsi que les pro-
 
@@ -84,6 +86,7 @@ duits et déchets radioactifs.
 de métal, d’alliage ou de composé chimique, l’uranium ou le plutonium ainsi que
 toute autre matière fissile désignée par le Conseil fédéral.
 4 Par produits et déchets radioactifs on entend les matières radioactives produites ou
+
 les matières devenues radioactives par exposition aux radiations résultant de la production, de l’utilisation, de l’entreposage, du retraitement ou du transport de combustibles nucléaires.
 5 Par installations nucléaires on entend celles qui servent à produire de l’énergie
 
@@ -110,13 +113,16 @@ d’origine nucléaire causés par des substances nucléaires se trouvant dans s
 2 Il répond également des dommages d’origine nucléaire causés par des substances
 
 nucléaires provenant de son installation, qui, au moment où le dommage s’est produit, n’avaient pas encore été reprises par l’exploitant d’une autre installation
-nucléaire. Les substances nucléaires sont réputées reprises au moment où elles franchissent l’enceinte de l’autre installation nucléaire ou une ligne convenue, située
-hors du territoire suisse.
+nucléaire. Les substances nucléaires sont réputées reprises au moment où elles franchissent l’enceinte de l’autre installation nucléaire ou une ligne convenue, située hors
+du territoire suisse.
 3 Lorsque l’exploitant d’une installation nucléaire reçoit des substances nucléaires de
+
 l’étranger, il répond des dommages d’origine nucléaire se produisant en Suisse, qui
 sont causés par ces substances durant leur transport vers son installation. Le recours
 contre l’expéditeur étranger est réservé.
-4 Si l’installation n’appartient pas à l’exploitant, le propriétaire répond des dommages solidairement avec lui.
+4 Si l’installation n’appartient pas à l’exploitant, le propriétaire répond des domma-
+
+ges solidairement avec lui.
 
 5
 
@@ -130,19 +136,22 @@ Responsabilité civile en matière nucléaire – LF
 732.44
 
 5 Lorsqu’un dommage d’origine nucléaire est causé par des substances nucléaires en
+
 transit par la Suisse, la responsabilité incombe au détenteur de l’autorisation de
 transport. S’il n’a pas de domicile en Suisse, il doit se soumettre par une déclaration
 écrite à la juridiction suisse et élire domicile en Suisse pour les actions fondées sur la
 présente loi.
 6 Aucune personne autre que celles qui sont énumérées aux al. 1 à 5 ne répond des
 
-dommages d’origine nucléaire envers le lésé. Celui qui en répond en vertu de conventions internationales a un recours contre la personne qui est responsable selon la
-présente loi.
+dommages d’origine nucléaire envers le lésé. Celui qui en répond en vertu de
+conventions internationales a un recours contre la personne qui est responsable selon
+la présente loi.
 Art. 4
 
 Coût des mesures prises par les autorités
 
-Le coût des mesures prises par l’autorité compétente, pour écarter ou réduire un danger nucléaire imminent peut être mis à la charge de l’exploitant de l’installation
+Le coût des mesures prises par l’autorité compétente, pour écarter ou réduire un
+danger nucléaire imminent peut être mis à la charge de l’exploitant de l’installation
 nucléaire ou du détenteur de l’autorisation de transport.
 Art. 5
 
@@ -153,9 +162,10 @@ Libération
 d’une installation nucléaire ou le détenteur d’une autorisation de
 transport est libéré de sa responsabilité s’il prouve que le lésé a causé le dommage
 intentionnellement.
-2 Il peut être libéré de sa responsabilité en tout ou en partie s’il prouve que le lésé a
-causé le dommage par négligence grave.
 
+2 Il peut être libéré de sa responsabilité en tout ou en partie s’il prouve que le lésé a
+
+causé le dommage par négligence grave.
 Art. 6
 
 Recours de la personne responsable
@@ -163,16 +173,16 @@ Recours de la personne responsable
 La personne responsable selon l’art. 3 n’a un recours que contre celles des personnes:
 a.
 
-Qui ont causé le dommage de manière intentionnelle;
+qui ont causé le dommage de manière intentionnelle;
 
 b.
 
-Qui ont soustrait ou recelé les substances nucléaires qui sont à l’origine du
+qui ont soustrait ou recelé les substances nucléaires qui sont à l’origine du
 dommage;
 
 c.
 
-Qui lui ont accordé par contrat un droit de recours; toutefois, une telle clause
+qui lui ont accordé par contrat un droit de recours; toutefois, une telle clause
 ne peut être invoquée à l’encontre de l’employé de la personne responsable
 que si celui-ci a causé le dommage de manière intentionnelle.
 
@@ -185,6 +195,7 @@ Dommages-intérêts. Réparation pour tort moral
 réparation morale sont régis par les principes du code des obligations6 concernant les
 actes illicites. L’art. 44, al. 2, du code des obligations n’est pas applicable.
 2 Lorsque la victime du dommage jouissait d’un revenu exceptionnellement élevé, le
+
 juge peut, en tenant compte de toutes les circonstances, réduire équitablement
 l’indemnité.
 
@@ -195,7 +206,6 @@ RS 220
 3
 
 732.44
-
 Art. 8
 
 Energie
@@ -214,14 +224,13 @@ Assurance-accidents
 
 1 Les droits découlant de la présente loi sont garantis aux lésés qui sont assurés
 
-conformément à la loi fédérale du 20 mars 1981 sur l’assurance-accidents7. Les assureurs sont subrogés aux droits des assurés, conformément aux art. 72 à 75 de la loi
-fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales8.9
-2 Les prestations que le lésé retire d’une assurance-accidents non obligatoire, dont
+conformément à la loi fédérale du 20 mars 1981 sur l’assurance-accidents7. Les
+assureurs sont subrogés aux droits des assurés, conformément aux art. 72 à 75 de la
+loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales8.9
+2 Les prestations que le lésé retire d’une assurance-accidents non obligatoire, dont les
 
-les primes ont été payées en tout ou partie par l’exploitant ou le détenteur d’une
-autorisation de transport, seront déduites du montant des réparations dues par cet
-exploitant ou ce détenteur au prorata de la part des primes qu’il a pris en charge, à
-moins que le contrat d’assurance n’en dispose autrement.
+primes ont été payées en tout ou partie par l’exploitant ou le détenteur d’une autorisation de transport, seront déduites du montant des réparations dues par cet exploitant ou ce détenteur au prorata de la part des primes qu’il a pris en charge, à moins
+que le contrat d’assurance n’en dispose autrement.
 Art. 10
 
 Prescription et péremption
@@ -234,6 +243,7 @@ sur les dommages différés (art. 13) si aucune action n’est intentée dans le
 qui suivent l’événement dommageable; lorsque le dommage est dû à une influence
 prolongée, ce délai court à partir du moment où elle cesse.
 2 S’agissant du droit de recours, le délai de trois ans commence à courir le jour où la
+
 personne au bénéfice de ce droit a connaissance du montant des prestations qu’elle
 doit fournir.
 3 Si l’état de santé du lésé empire après le jugement ou la conclusion de la convention, ou si de nouveaux faits apparaissent ou de nouveaux moyens de preuve sont
@@ -266,11 +276,14 @@ Couverture
 Assureur privé
 
 Art. 11
-1 Celui qui encoure une responsabilité aux termes de la présente loi doit, pour couvrir les risques assurables, contracter auprès d’un assureur autorisé à opérer en
-Suisse, une assurance de 300 millions de francs au moins par installation nucléaire,
-plus 30 millions de francs au moins pour les intérêts et les frais de procédure. Pour le
-transit de substances nucléaires par la Suisse, le montant assuré pour chaque transport devra être de 50 millions de francs au moins, plus 5 millions de francs au moins
-pour les intérêts et les frais de procédure.
+1 Celui qui encoure une responsabilité aux termes de la présente loi doit, pour couvrir
+
+les risques assurables, contracter auprès d’un assureur autorisé à opérer en Suisse,
+une assurance de 300 millions de francs au moins par installation nucléaire, plus 30
+millions de francs au moins pour les intérêts et les frais de procédure. Pour le transit
+de substances nucléaires par la Suisse, le montant assuré pour chaque transport devra
+être de 50 millions de francs au moins, plus 5 millions de francs au moins pour les
+intérêts et les frais de procédure.
 2 Lorsque le marché des assurances offre une couverture plus élevée à des conditions
 
 acceptables, le Conseil fédéral est tenu d’augmenter ces montants minimaux.
@@ -288,9 +301,9 @@ Assurance
 
 La Confédération couvre la personne responsable d’un dommage d’origine nucléaire
 à concurrence d’un milliard de francs par installation nucléaire ou par transport, plus
-100 millions de francs pour les intérêts et les frais de procédure, dans la mesure où
-ce dommage est supérieur au montant couvert par l’assureur privé ou s’il a été exclu
-par cet assureur (art. 11, al. 3).
+100 millions de francs pour les intérêts et les frais de procédure, dans la mesure où ce
+dommage est supérieur au montant couvert par l’assureur privé ou s’il a été exclu par
+cet assureur (art. 11, al. 3).
 Art. 13
 
 Dommages différés
@@ -306,10 +319,10 @@ Contributions des personnes responsables
 fédération perçoit des exploitants de centrales nucléaires et des détenteurs d’autorisations de transport des contributions. Leur montant est calculé de manière à garantir
 au mieux la couverture des coûts.
 2 Le Conseil fédéral fixe le montant des contributions.
-3 L’unité administrative désignée par le Conseil fédéral détermine et perçoit les con-
+3 L’unité administrative désignée par le Conseil fédéral détermine et perçoit les
 
-tributions. Ses décisions peuvent être déférées au Tribunal fédéral par un recours de
-droit administratif.
+contributions. Ses décisions peuvent être déférées au Tribunal fédéral par un recours
+de droit administratif.
 
 5
 
@@ -333,24 +346,20 @@ mais à la charge de ses ressources générales, les dommages d’origine nuclé
 le lésé n’a pas causé intentionnellement:
 a.
 
-Lorsqu’il est impossible de déterminer la personne responsable;
+lorsqu’il est impossible de déterminer la personne responsable;
 
 b.
 
-Lorsque le dommage en question a été causé par une installation nucléaire ou
+lorsque le dommage en question a été causé par une installation nucléaire ou
 par un transport pour lesquels aucune assurance n’avait été contractée;
 
-c.
-
-Lorsque l’assureur, insolvable, n’est pas en mesure d’assumer la couverture
+c.10 lorsque le dommage a été causé par un dépôt en profondeur qui ne relève
+plus de la législation sur l’énergie nucléaire;
+d.11 lorsque l’assureur, insolvable, n’est pas en mesure d’assumer la couverture
 du dommage et que la personne responsable en est également incapable;
-
-d.
-
-Lorsqu’une personne, ayant subi en Suisse un dommage d’origine nucléaire
+e.12 lorsqu’une personne, ayant subi en Suisse un dommage d’origine nucléaire
 consécutif à un événement survenu à l’étranger, ne peut obtenir dans le pays
 en cause de réparation conformément à la présente loi.
-
 2 La Confédération peut réduire ses prestations ou même les refuser lorsque le lésé a
 
 causé le dommage par négligence grave.
@@ -380,24 +389,32 @@ Rétablissement de la couverture intégrale
 1 Si l’assureur privé ou la Confédération fournit des prestations ou alimente des
 
 réserves à la suite d’un événement dommageable, la couverture se réduit d’autant.
-Lorsque les prestations ou les réserves atteignent le dixième de la couverture, l’assureur doit en informer le preneur d’assurance ainsi que l’unité administrative fédérale compétente.
-2 Dans ce cas, le preneur d’assurance doit conclure une assurance supplémentaire qui
-
-rétablisse la totalité de la couverture initiale. L’assurance supplémentaire ne couvre
-cependant que les événements dommageables survenant après son entrée en vigueur.
+10
+11
+12
 
 6
+
+Introduite par le ch. II 3 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Anciennement let. c.
+Anciennement let. d.
 
 Responsabilité civile en matière nucléaire – LF
 
 732.44
 
+Lorsque les prestations ou les réserves atteignent le dixième de la couverture, l’assureur doit en informer le preneur d’assurance ainsi que l’unité administrative fédérale compétente.
+2 Dans ce cas, le preneur d’assurance doit conclure une assurance supplémentaire qui
+
+rétablisse la totalité de la couverture initiale. L’assurance supplémentaire ne couvre
+cependant que les événements dommageables survenant après son entrée en vigueur.
 En cas de doute, l’autorité compétente statue sur l’obligation qu’a le preneur
 d’assurance d’augmenter sa couverture, compte tenu du montant des réserves constituées.
 3 Lorsqu’un montant réservé pour la liquidation des cas survenant avant l’entrée en
+
 vigueur de l’assurance supplémentaire n’a pas été utilisé, il ne peut servir à couvrir
 des dommages survenant après l’entrée en vigueur de l’assurance supplémentaire.
-
 Art. 19
 
 Action directe. Exceptions
@@ -407,7 +424,7 @@ Action directe. Exceptions
 dans les limites du montant couvert par l’assurance.
 2 Les exceptions tirées du contrat d’assurance ou de la loi fédérale du 2 avril 1908
 
-sur le contrat d’assurance10 ne peuvent pas lui être opposées.
+sur le contrat d’assurance13 ne peuvent pas lui être opposées.
 Art. 20
 
 Recours des assureurs
@@ -416,7 +433,7 @@ Recours des assureurs
 
 ou contre l’assuré dans la mesure où ils sont habilités à refuser ou à réduire leurs
 prestations en vertu du contrat d’assurance ou de la loi fédérale du 2 avril 1908 sur le
-contrat d’assurance11. Ils ne peuvent faire valoir leur recours que dans la mesure où
+contrat d’assurance14. Ils ne peuvent faire valoir leur recours que dans la mesure où
 ils ne portent pas préjudice aux lésés.
 2 L’assureur privé et la Confédération ne sont subrogés à la personne responsable
 
@@ -441,13 +458,9 @@ Conservation des preuves
 
 un événement dommageable d’une certaine gravité, le Conseil fédéral
 ordonne une enquête. Il invite par publication toutes les personnes qui estiment avoir
-été victimes d’un dommage d’origine nucléaire à s’annoncer dans les trois mois qui
-suivent la publication, en indiquant la date du dommage et l’endroit où elles l’auraient subi, à l’autorité qu’il désigne.
-2 La publication doit indiquer que l’inobservation de l’obligation de s’annoncer
-n’entraîne pas la perte du droit éventuel à la réparation, mais qu’elle peut, par la
 
-10
-11
+13
+14
 
 RS 221.229.1
 RS 221.229.1
@@ -458,6 +471,12 @@ RS 221.229.1
 
 Energie
 
+été victimes d’un dommage d’origine nucléaire à s’annoncer dans les trois mois qui
+suivent la publication, en indiquant la date du dommage et l’endroit où elles l’auraient subi, à l’autorité qu’il désigne.
+2 La
+
+publication doit indiquer que l’inobservation de l’obligation de s’annoncer
+n’entraîne pas la perte du droit éventuel à la réparation, mais qu’elle peut, par la
 suite, rendre plus difficile l’établissement de la preuve qu’il existe un lien entre le
 dommage et l’événement.
 Art. 23
@@ -465,14 +484,14 @@ Art. 23
 Juridiction cantonale unique
 
 Chaque canton est tenu de désigner pour son territoire un tribunal qui sera seul compétent pour statuer sur les actions en réparation de dommages d’origine nucléaire.
-Art. 2412
+Art. 2415
 Art. 25
 
 Recours
 
 Le jugement du tribunal cantonal peut faire l’objet d’un recours devant le Tribunal
 fédéral conformément aux dispositions de la loi fédérale d’organisation judiciaire du
-16 décembre 194313.
+16 décembre 194316.
 Art. 26
 
 Principes applicables à la procédure
@@ -482,9 +501,10 @@ Principes applicables à la procédure
 nécessaires et les apprécie librement. Il n’est pas lié par les conclusions des parties.
 S’il entend statuer au-delà des conclusions du plaignant, il donne préalablement aux
 parties l’occasion de s’exprimer à ce sujet.
-2 Si une action est dirigée contre la personne responsable, l’assureur privé ou la Confédération, le tribunal donne aux deux autres parties concernées la possibilité de
-défendre leurs intérêts dans la procédure.
+2 Si une action est dirigée contre la personne responsable, l’assureur privé ou la Con-
 
+fédération, le tribunal donne aux deux autres parties concernées la possibilité de
+défendre leurs intérêts dans la procédure.
 Art. 27
 
 Fixation des frais judiciaires et des dépens
@@ -495,7 +515,18 @@ Art. 28
 
 Avances
 
-S’il y a lieu de prévoir que la procédure judiciaire durera un certain temps, le tribunal peut accorder des avances qui ne préjugent en rien la décision finale.
+S’il y a lieu de prévoir que la procédure judiciaire durera un certain temps, le tribunal
+peut accorder des avances qui ne préjugent en rien la décision finale.
+
+15
+16
+
+8
+
+Abrogé par le ch. 16 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+RS 173.110
+
+Responsabilité civile en matière nucléaire – LF
 
 Chapitre 5
 
@@ -505,24 +536,15 @@ Art. 29
 
 Principes
 
+732.44
+
 1 S’il y a lieu de prévoir que les moyens financiers dont disposent la personne res-
 
 ponsable, l’assureur privé et la Confédération ne suffisent pas à satisfaire toutes les
 demandes de réparation (grands sinistres), l’Assemblée fédérale établit un régime
-d’indemnisation par un arrêté fédéral de portée générale, qui n’est pas sujet au réfé12
-13
-
-8
-
-Abrogé par le ch. 16 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-RS 173.110
-
-Responsabilité civile en matière nucléaire – LF
-
-732.44
-
-rendum. Cet arrêté peut supprimer le droit de recours de toutes les institutions d’assurance publiques et privées, ainsi que celui des caisses-maladie, contre la personne
-responsable, l’art. 20 étant réservé. Au besoin, la Confédération peut verser des contributions supplémentaires pour les dommages non couverts.
+d’indemnisation par un arrêté fédéral de portée générale, qui n’est pas sujet au référendum. Cet arrêté peut supprimer le droit de recours de toutes les institutions d’assurance publiques et privées, ainsi que celui des caisses-maladie, contre la personne
+responsable, l’art. 20 étant réservé. Au besoin, la Confédération peut verser des
+contributions supplémentaires pour les dommages non couverts.
 2 L’arrêté
 
 fixe les principes généraux en matière d’indemnisation des lésés, de
@@ -544,15 +566,15 @@ Modification des prestations d’assurance. Primes de répartition
 à édicter, dans le domaine de l’assurance privée, des prescriptions:
 a.
 
-Sur la modification des prestations des assureurs;
+sur la modification des prestations des assureurs;
 
 b.
 
-Sur la perception de primes de répartition auprès des preneurs d’assurance;
+sur la perception de primes de répartition auprès des preneurs d’assurance;
 
 c.
 
-Sur la déduction de telles primes des prestations.
+sur la déduction de telles primes des prestations.
 
 2 Cette compétence ne s’étend pas aux assurances en matière de responsabilité civile
 
@@ -573,27 +595,26 @@ Violation de l’obligation de s’assurer ou de constituer des réserves
 constituer des réserves sera puni de l’emprisonnement et de l’amende jusqu’à
 100 000 francs.
 2 Si le coupable a agi par négligence, il sera puni de l’emprisonnement pour un an au
+
 plus ou de l’amende jusqu’à 20 000 francs.
 
+9
+
+732.44
 Art. 32
+
+Energie
 
 Contrevenants
 
 Celui qui, intentionnellement ou par négligence, aura contrevenu à la présente loi, à
 ses dispositions d’exécution ou à une décision de l’autorité se fondant sur ces textes,
 sera puni des arrêts ou de l’amende jusqu’à 20 000 francs.
-
-9
-
-732.44
-
 Art. 33
-
-Energie
 
 Compétence
 
-La loi fédérale du 22 mars 1974 sur le droit pénal administratif14 est applicable.
+La loi fédérale du 22 mars 1974 sur le droit pénal administratif17 est applicable.
 L’Office fédéral de l’énergie est l’autorité administrative compétente pour poursuivre et juger.
 
 Chapitre 7
@@ -621,18 +642,16 @@ Art. 36
 
 Modifications du droit en vigueur
 
-1. La loi fédérale d’organisation judiciaire du 16 décembre 194315 est modifiée
-comme il suit:
-Art. 41, let. b16
+1. La loi fédérale d’organisation judiciaire du 16 décembre 194318
+est modifiée comme il suit:
+Art. 41, let. b19
 ...
 Art. 45, let. c
 ...
-Art. 117, let. abis
-...
 
-14
-15
-16
+17
+18
+19
 
 10
 
@@ -644,10 +663,13 @@ Responsabilité civile en matière nucléaire – LF
 
 732.44
 
-2. La loi fédérale du 23 décembre 195917 sur l’utilisation pacifique de l’énergie atomique et la protection contre les radiations est modifiée comme il suit:
+Art. 117, let. abis
+...
+2. La loi fédérale du 23 décembre 195920 sur l’utilisation pacifique de l’énergie
+atomique et la protection contre les radiations est modifiée comme il suit:
 Art. 12 à 28
 Abrogés
-Art. 35, al. 118
+Art. 35, al. 1
 ...
 Art. 37
 
@@ -659,10 +681,10 @@ de la présente loi mais n’ont été connus qu’après son entrée en vigueur
 personne responsable, dans la mesure où celle-ci n’est pas tenue de les réparer en
 vertu de la législation antérieure.
 2 La fortune du fonds pour dommages atomiques différés (art. 19 de la LF du 23 déc.
-195919 sur l’utilisation pacifique de l’énergie atomique et la protection contre les
+
+195921 sur l’utilisation pacifique de l’énergie atomique et la protection contre les
 radiations) est transférée au fonds pour dommages d’origine nucléaire créé en vertu
 de l’art. 15 de la présente loi.
-
 Art. 38
 
 Référendum et entrée en vigueur
@@ -670,16 +692,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198420
+Date de l’entrée en vigueur: 1er janvier 198422
 
-17
-18
-19
 20
+21
 
-RS 732.0
-Cet art. a actuellement une nouvelle teneur.
-RS 732.0
+22
+
+[RO 1960 585, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954,
+2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719 annexe ch. I 1].
+[RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
+1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4.
+RO 2004 4719 annexe ch. I 1].
 ACF du 5 déc. 1983 (RO 1983 1897)
 
 11
