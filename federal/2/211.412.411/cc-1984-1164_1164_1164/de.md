@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20020901-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.411
 
 (BewV)
-vom 1. Oktober 1984 (Stand am 6. August 2002)
+vom 1. Oktober 1984 (Stand am 24. Juni 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831
@@ -99,8 +99,7 @@ VEP) zur Wohnsitznahme voraus.
 Aufenthalt und Niederlassung der Ausländer; ANAG).
 4 Ausländer, die für ihren rechtmässigen Aufenthalt keiner Bewilligung der Frem-
 
-denpolizei bedürfen (Art. 5 Abs. 3), unterliegen der Bewilligungspflicht für den
-Erwerb von Grundstücken wie Ausländer, die einer Bewilligung der Fremdenpolizei
+denpolizei bedürfen (Art. 5 Abs. 3), unterliegen der Bewilligungspflicht für den Erwerb von Grundstücken wie Ausländer, die einer Bewilligung der Fremdenpolizei
 bedürfen.
 
 2. Kapitel: Bewilligungs- und Verweigerungsgründe
@@ -110,13 +109,8 @@ Erstellung und gewerbsmässige Vermietung von Wohnraum
 
 Die Verwendung des Grundstückes für die Erstellung oder gewerbsmässige Vermietung von Wohnraum, der nicht zu einem Hotel oder Apparthotel gehört, begründet
 keine Betriebsstätte im Sinne von Artikel 2 Absatz 2 Buchstabe a BewG.
-Art. 4
 
-Härtefall
-
-1 Der Veräusserer, der einen Härtefall geltend macht (Art. 8 Abs. 3 BewG), muss au-
-
-sser seiner Notlage nachweisen, dass er die Wohnung erfolglos zu den Geste5
+5
 6
 7
 8
@@ -133,9 +127,15 @@ Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
+Art. 4
+
 211.412.411
 
-hungskosten Personen angeboten hat, die keiner Bewilligung bedürfen; die Gestehungskosten erhöhen sich um den Betrag einer angemessenen Verzinsung, wenn die
+Härtefall
+
+1 Der Veräusserer, der einen Härtefall geltend macht (Art. 8 Abs. 3 BewG), muss au-
+
+sser seiner Notlage nachweisen, dass er die Wohnung erfolglos zu den Gestehungskosten Personen angeboten hat, die keiner Bewilligung bedürfen; die Gestehungskosten erhöhen sich um den Betrag einer angemessenen Verzinsung, wenn die
 Wohnung dem Veräusserer seit mehr als drei Jahren gehört.
 2 Der Erwerb einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel
 
@@ -170,31 +170,29 @@ Zweitwohnung berechtigen (Art. 9 Abs. 1 Bst. c BewG), gelten regelmässige Bezie
 
 Kur-, Studien- oder andere vorübergehende Aufenthalte begründen für sich allein
 keine engen schutzwürdigen Beziehungen.
-Art. 7
-
-Apparthotels
-
-1 ...14
 
 10
 11
 12
 13
-14
 
 SR 210
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
 SR 142.20
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 
 3
 
 211.412.411
 
+Art. 7
+
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Apparthotels
+
+1 ...14
 2 Die dauernde hotelmässige Bewirtschaftung (Art. 10 Bst. b BewG) wird sichergestellt, indem die Stockwerkeigentümer im Begründungsakt und im Verwaltungs- und
 Nutzungsreglement (Art. 712d ff. ZGB15) darauf verpflichtet werden; die Bewilligungen werden unter den dafür vorgeschriebenen Auflagen erteilt (Art. 11 Abs. 2
 Bst. g).
@@ -206,8 +204,7 @@ Art. 816
 Erwerb einer Wohnung durch eine natürliche Person
 
 Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b,
-7 Bst. j, 8 Abs. 3 sowie 9 Abs. 1 Bst. c und Abs. 2 BewG) gilt der unmittelbare
-Erwerb auf deren persönlichen Namen und bei Mieteraktiengesellschaften, deren
+7 Bst. j, 8 Abs. 3 sowie 9 Abs. 1 Bst. c und Abs. 2 BewG) gilt der unmittelbare Erwerb auf deren persönlichen Namen und bei Mieteraktiengesellschaften, deren
 Gründung vor dem 1. Februar 1974 erfolgte, der Erwerb von Anteilen im entsprechenden Umfang.
 Art. 9
 
@@ -226,28 +223,26 @@ durch die zuständige Behörde (Grundsatzbewilligung) oder, wenn keine Zusicheru
 4 Werden sie auch bis zum 31. Oktober des folgenden Jahres nicht gebraucht, so
 
 verteilt sie das Bundesamt für Justiz auf die Kantone, die bis zu diesem Zeitpunkt
-ihr Kontingent ausgeschöpft und um Zuteilung weiterer Einheiten nachgesucht haben.18
+ihr Kontingent ausgeschöpft und um Zuteilung weiterer Einheiten nachgesucht
+haben.18
 5 Die Anzahl der zusätzlichen Einheiten für einen Kanton darf die Hälfte seines Jah-
 
 reskontingents (Anhang 1) nicht überschreiten.19
-6 Verlangen die Kantone mehr zusätzliche Einheiten, als zur Verfügung stehen, so
 
-erfolgt die Verteilung im Verhältnis der Jahreskontingente der ersuchenden Kantone.20
+14
 15
 16
 17
 18
 19
-20
 
 4
 
+Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 SR 210
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
 Fassung gemäss Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
-(AS 1996 2117).
-Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2117).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2117).
@@ -258,6 +253,9 @@ Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
 211.412.411
 
+6 Verlangen die Kantone mehr zusätzliche Einheiten, als zur Verfügung stehen, so
+
+erfolgt die Verteilung im Verhältnis der Jahreskontingente der ersuchenden Kantone.20
 7 Die auf das folgende Jahr übertragenen (Abs. 3) wie auch die vom Bundesamt für
 
 Justiz zugeteilten zusätzlichen Einheiten (Abs. 4) verfallen, wenn sie bis zum
@@ -267,14 +265,11 @@ Art. 10
 Zulässige Fläche
 
 1 ...22
-2 Die Nettowohnfläche von Zweitwohnungen im Sinne von Artikel 9 Absatz 1
-Buchstabe c BewG, von Ferienwohnungen und von Wohneinheiten in Apparthotels
-darf 100 m2 in der Regel nicht übersteigen; sie bestimmt sich in diesem Rahmen
-nach dem Bedarf des Erwerbers und, soweit sie die Wohnung regelmässig mitbenutzen, seiner engsten Angehörigen.23
+2 DieNettowohnfläche von Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG, Ferienwohnungen und Wohneinheiten in Apparthotels darf 200 m2 in
+der Regel nicht übersteigen.23
 3 Ausserdem darf für Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c
 
-BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die
-Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.24
+BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.24
 4 Ein nachträglicher Mehrerwerb darf nur im Rahmen der zulässigen Fläche erfolgen.
 5 Führt ein Tausch von Wohnungen oder eine Grenzbereinigung dazu, dass die zu-
 
@@ -293,22 +288,21 @@ solche Wohnung gehört, nur unter der Bedingung bewilligt werden, dass diese Woh
 2 An die Bewilligungen sind in der Regel mindestens die folgenden, im Grundbuch
 
 anzumerkenden Auflagen zu knüpfen (Art. 14 BewG):
-a.
 
+20
 21
 22
 23
 24
 25
 
-die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
-für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
-
+Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2117).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2117).
 Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1115).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1635).
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
@@ -318,13 +312,17 @@ Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 
 211.412.411
 
-b.
-
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+a.
+
+die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
+für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
+
+b.
+
 bei Bauland die Verpflichtung, den Bau innert bestimmter Frist zu beginnen
-und für alle erheblichen Änderungen der Baupläne die Einwilligung der
-Bewilligungsbehörde einzuholen;
+und für alle erheblichen Änderungen der Baupläne die Einwilligung der Bewilligungsbehörde einzuholen;
 
 c.26 bei Grundstücken, die als Kapitalanlage ausländischer Versicherer, der Personalvorsorge, gemeinnützigen Zwecken oder dem sozialen Wohnungsbau
 dienen, eine vom Erwerb an gerechnete zehnjährige Sperrfrist für die Wiederveräusserung;
@@ -350,8 +348,7 @@ h.
 
 beim Erwerb von Anteilen an Immobiliengesellschaften das Verbot, die
 Anteile während der Sperrfrist (Bst. c) zu veräussern oder zu verpfänden,
-und die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer
-Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
+und die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
 
 3 Die Bewilligungsbehörde kann weitergehende Auflagen verfügen, um die Verwen-
 
@@ -375,27 +372,29 @@ folgt (Art. 14 Abs. 2 BewG).
 
 Bewilligungsbehörde kann diese Frist ausnahmsweise und aus wichtigen
 Gründen erstrecken, wenn der Erwerber vor Ablauf der Frist darum nachsucht.
-3 Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräus-
 
-serer (Grundsatzbewilligungen).
-4 Grundsatzbewilligungen, die nicht befristet worden sind, verfallen
-31. Dezember 2000, soweit von ihnen nicht Gebrauch gemacht worden ist.28
 26
 27
-28
 
 6
 
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
-Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-
-am
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
 211.412.411
+
+3 Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräus-
+
+serer (Grundsatzbewilligungen).
+4 Grundsatzbewilligungen,
+
+die nicht befristet worden sind, verfallen
+31. Dezember 2000, soweit von ihnen nicht Gebrauch gemacht worden ist.28
+
+am
 
 Art. 13–1429
 
@@ -404,13 +403,11 @@ Art. 15
 
 Feststellung der Bewilligungspflicht
 
-1 Der
+1 Der Erwerber ersucht die Bewilligungsbehörde um ihren Entscheid über die Be-
 
-Erwerber ersucht die Bewilligungsbehörde um ihren Entscheid über die
-Bewilligungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres
-ausschliessen lässt (Art. 17 Abs. 1 BewG).30
-
+willigungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres ausschliessen lässt (Art. 17 Abs. 1 BewG).30
 2 Steht der Entscheid einer Bundesbehörde zu (Art. 7 Bst. h, 16 Abs. 1 Bst. a und
+
 Abs. 2 BewG), so richtet der Erwerber sein Gesuch an die kantonale Bewilligungsbehörde zuhanden der Bundesbehörde.
 3 Im
 
@@ -423,8 +420,7 @@ BewG);
 
 b.
 
-eine beschwerdeberechtigte kantonale Behörde oder das Bundesamt für
-Justiz darum ersucht (Art. 22 Abs. 2 BewG);
+eine beschwerdeberechtigte kantonale Behörde oder das Bundesamt für Justiz darum ersucht (Art. 22 Abs. 2 BewG);
 
 c.
 
@@ -447,7 +443,21 @@ Verordnung vorgeschriebenen Angaben in drei Exemplaren und mit den vollständige
 2 Das Eidgenössische Justiz- und Polizeidepartement kann für eine automatisierte
 
 statistische Auswertung ein ergänzendes Formular vorschreiben.
+28
+29
+30
+
+Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+
+7
+
+211.412.411
+
 Art. 18
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Prüfung und Beweiserhebung
 
@@ -456,21 +466,9 @@ Prüfung und Beweiserhebung
 Handelsregisteramt und Steigerungsbehörde überlassen, unter
 Vorbehalt der Artikel 18a und 18b, eine nähere Prüfung der Bewilligungspflicht und
 gegebenenfalls die Beweiserhebung darüber der Bewilligungsbehörde, an die sie den
-
-29
-30
-
-Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-
-7
-
-211.412.411
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 Erwerber verweisen (Art. 18 Abs. 1 und 2 sowie 19 Abs. 2 BewG; Art. 15 Abs. 3
 Bst. a).31
+
 2 Öffentliche Urkunden erbringen für durch sie bezeugte Tatsache vollen Beweis,
 
 wenn die Urkundsperson darin bescheinigt, sich über die Tatsachen aus eigener
@@ -490,9 +488,8 @@ Prüfung durch Grundbuchamt und Steigerungsbehörde
 
 1 Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe a BewG (Betriebsstätte) ver-
 
-zichten das Grundbuchamt und die Steigerungsbehörde auf die Verweisung des
-Erwerbers an die Bewilligungsbehörde zur Abklärung der Bewilligungspflicht
-(Art. 18 Abs. 1), wenn:
+zichten das Grundbuchamt und die Steigerungsbehörde auf die Verweisung des Erwerbers an die Bewilligungsbehörde zur Abklärung der Bewilligungspflicht (Art. 18
+Abs. 1), wenn:
 a.
 
 der Erwerber nachweist, dass das Grundstück für die Ausübung einer wirtschaftlichen Tätigkeit eines Unternehmens dient;
@@ -503,17 +500,23 @@ er bei einem Grundstück, das nicht überbaut ist, schriftlich erklärt, es zu d
 
 c.
 
-die Landreserven für einen Ausbau des Unternehmens einen Drittel der
-gesamten Fläche nicht übersteigen.
+die Landreserven für einen Ausbau des Unternehmens einen Drittel der gesamten Fläche nicht übersteigen.
 
 2 Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe b BewG (Hauptwohnung) ist
 auf die Verweisung zu verzichten, wenn:
 
+31
+32
+33
+34
+35
+
+8
+
 a.
 
 der Erwerber eine gültige Aufenthaltsbewilligung zur Wohnsitznahme
-(Ausländerausweis B, Art. 5 Abs. 2) oder eine andere entsprechende
-Berechtigung (Art. 5 Abs. 3) vorlegt;
+(Ausländerausweis B, Art. 5 Abs. 2) oder eine andere entsprechende Berechtigung (Art. 5 Abs. 3) vorlegt;
 
 b.
 
@@ -523,32 +526,23 @@ c.
 
 die Fläche des Grundstücks 3000 m2 nicht übersteigt.
 
-3 Für den Erwerb einer Zweitwohnung durch einen Grenzgänger in der Region des
-Arbeitsorts (Art. 7 Bst. j BewG) ist auf die Verweisung zu verzichten, wenn:
-
-a.
-
-31
-32
-33
-34
-35
-36
-
-8
-
-der Erwerber eine gültige Grenzgängerbewilligung EG-EFTA (Art. 4 Abs. 1
-VEP36) vorlegt;
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 SR 210
 Zweiter Satzteil eingefügt durch Ziff. I der V vom 10. Sept. 19977 (AS 1997 2122).
 SR 220. Siehe heute Art. 686.
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[AS 2002 1729]. Heute: der V vom 22. Mai 2002 (SR 142.203).
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
 211.412.411
+
+3 Für den Erwerb einer Zweitwohnung durch einen Grenzgänger in der Region des
+Arbeitsorts (Art. 7 Bst. j BewG) ist auf die Verweisung zu verzichten, wenn:
+
+a.
+
+der Erwerber eine gültige Grenzgängerbewilligung EG-EFTA (Art. 4 Abs. 1
+VEP36) vorlegt;
 
 b.
 
@@ -597,15 +591,13 @@ Wohnungsbau dient oder sich darauf solche neuerstellten Wohnungen befinden (Art.
 
 e.39 der zuständigen kantonalen und Bundesbehörden darüber, ob Interessen vorliegen, die den Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1
 Buchstabe c BewG rechtfertigen.
-2 Die Bewilligungsbehörde kann die Stellungnahme anderer Bundes- oder kantona-
 
-len Behörden einholen, um einen Sachverhalt abzuklären (Art. 22 Abs. 1 und 24
-Abs. 1 BewG).
-
+36
 37
 38
 39
 
+[AS 2002 1729]. Heute: der V vom 22. Mai 2002 (SR 142.203).
 Eingefügt durch Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
@@ -616,9 +608,13 @@ Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 
 211.412.411
 
-Art. 20
-
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Die Bewilligungsbehörde kann die Stellungnahme anderer Bundes- oder kantona-
+
+len Behörden einholen, um einen Sachverhalt abzuklären (Art. 22 Abs. 1 und 24
+Abs. 1 BewG).
+Art. 20
 
 Statistik
 
@@ -654,59 +650,55 @@ Aufhebung von Erlassen
 
 1 Es werden aufgehoben:
 
+40
+41
+42
+43
+44
+
+10
+
 a.
 
 die Verordnung vom 21. Dezember 197343 über den Erwerb von Grundstücken durch Personen im Ausland;
 
 b.
 
-die Verfügung vom 25. März 196444 des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger
-militärischer Anlagen durch Personen im Ausland.
-
-2 Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom
-
-23. März 196145 über den Erwerb von Grundstücken durch Personen im Ausland,
-BRB vom 26. Juni 197246 betreffend Verbot der Anlage ausländischer Gelder in
-40
-41
-42
-43
-44
-45
-46
-
-10
+die Verfügung vom 25. März 196444 des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger militärischer Anlagen durch Personen im Ausland.
 
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 [AS 1974 94 1010, 1976 607]
 [AS 1964 322]
-[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
-AS 1984 1148 Art. 37 Abs. 1]
-[AS 1972 1062. AS 1974 94 Art. 26]
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
 211.412.411
 
-inländischen Grundstücken und V vom 10. Nov. 197647 über den Erwerb von
-Grundstücken in Fremdenverkehrsorten durch Personen im Ausland) erteilt worden
-sind, bleiben in Kraft; vorbehalten bleiben Absatz 2 der Schlussbestimmungen der
-Änderung vom 30. April 199748 sowie die Schlussbestimmungen der Änderungen
-vom 8. Oktober 199949 und 14. Dezember 200150 des BewG.51
+2 Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom
+
+23. März 196145 über den Erwerb von Grundstücken durch Personen im Ausland,
+BRB vom 26. Juni 197246 betreffend Verbot der Anlage ausländischer Gelder in inländischen Grundstücken und V vom 10. Nov. 197647 über den Erwerb von Grundstücken in Fremdenverkehrsorten durch Personen im Ausland) erteilt worden sind,
+bleiben in Kraft; vorbehalten bleiben Absatz 2 der Schlussbestimmungen der Änderung vom 30. April 199748 sowie die Schlussbestimmungen der Änderungen vom 8.
+Oktober 199949 und 14. Dezember 200150 des BewG.51
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
+45
+46
 47
 48
 49
 50
 51
 
+[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
+AS 1984 1148 Art. 37 Abs. 1]
+[AS 1972 1062. AS 1974 94 Art. 26]
 [AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
 AS 1997 2086
 AS 2002 701
