@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20000801-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 25 juillet 2000)
+du 28 juin 2000 (Etat le 11 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -121,7 +121,8 @@ Art. 3
 
 a.
 
-soutien du chef de département dans ses fonctions de membre du Conseil fédéral et de chef du département;
+soutien du chef de département dans ses fonctions de membre du Conseil
+fédéral et de chef du département;
 
 b.
 
@@ -133,7 +134,8 @@ recherche d’informations, planification de l’information et communication;
 
 d.
 
-coordination des besoins en matière de ressources, fourniture de services logistiques et informatiques;
+coordination des besoins en matière de ressources, fourniture de services
+logistiques et informatiques;
 
 e.
 
@@ -166,16 +168,19 @@ Dispositions communes aux offices
 
 Art. 4
 1 Les objectifs définis aux art. 5 à 13 de la présente ordonnance constituent pour les
+
 unités administratives du département les lignes directrices qui servent à l’accomplissement des tâches et à l’exercice des compétences fixées par la législation
 fédérale.
-2 La préparation des actes normatifs fédéraux et des conventions internationales relevant de leur propre domaine incombe en principe aux offices; dans le domaine international, ils consultent au préalable le Département fédéral des affaires étrangères
-(DFAE) et le DFE (affaires économiques extérieures).
+2 La préparation des actes normatifs fédéraux et des conventions internationales re-
+
+levant de leur propre domaine incombe en principe aux offices; dans le domaine
+international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le DFE (affaires économiques extérieures).
 3 Dans leur domaine, les offices assument les tâches d’exécution qui leur sont dévolues par la législation fédérale et par les conventions de droit international public.
 4 Dans l’accomplissement de leurs tâches et dans le cadre des objectifs de la Suisse
 en matière de politique extérieure, les offices, après entente avec le DFAE, le DFE
-(affaires économiques extérieures) et, le cas échéant, d’autres départements ou offices, représentent la Suisse au sein d’organisations internationales et participent aux
-travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et
-à l’application de conventions internationales.
+(affaires économiques extérieures) et, le cas échéant, d’autres départements ou
+offices, représentent la Suisse au sein d’organisations internationales et participent
+aux travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et à l’application de conventions internationales.
 
 Section 3
 
@@ -217,13 +222,13 @@ c.
 informer et sensibiliser l’opinion publique en participant à des projets d’importance nationale ou internationale, en organisant des colloques, en éditant
 des publications et en gérant un centre de documentation;
 
-4 Il accomplit en outre les tâches particulières suivantes:
-
 3
 
 172.212.1
 
 Chancellerie fédérale et départements
+
+4 Il accomplit en outre les tâches particulières suivantes:
 
 a.
 
@@ -284,11 +289,11 @@ gérer et encourager les institutions qui ont pour mission de collecter, conserv
 
 4 Il accomplit en outre les tâches particulières suivantes:
 
+a.
+
 3
 
 4
-
-a.
 
 participer à l’élaboration et à la mise en œuvre de la politique en faveur de la
 jeunesse;
@@ -311,9 +316,9 @@ Art. 7
 
 Archives fédérales
 
-1 Les Archives fédérales (AF) sont l’autorité compétente pour l’archivage des do-
+1 Les Archives fédérales (AF) sont l’autorité compétente pour l’archivage des docu-
 
-cuments de la Confédération.
+ments de la Confédération.
 2 Elles poursuivent notamment les objectifs suivants:
 
 a.
@@ -347,7 +352,8 @@ compétence;
 
 d.
 
-déterminer la valeur archivistique des documents en se fondant sur leur valeur historique et scientifique;
+déterminer la valeur archivistique des documents en se fondant sur leur
+valeur historique et scientifique;
 
 e.
 
@@ -378,7 +384,7 @@ les institutions nationales (notamment les cantons, les communes, les hautes
 
 a.
 
-fournir des prestations météorologiques et climatologiques d’intérêt général ;
+fournir des prestations météorologiques et climatologiques d’intérêt général;
 donner notamment l’alerte en cas de phénomènes météorologiques dangereux;
 
 b.
@@ -485,8 +491,8 @@ Office fédéral de la statistique
 
 tistique officielle suisse.
 2 Il poursuit notamment les objectifs suivants de manière indépendante sur le plan
-technique et selon des principes scientifiques:
 
+technique et selon des principes scientifiques:
 a.
 
 produire et diffuser des résultats statistiques représentatifs sur l’état et
@@ -584,7 +590,8 @@ la matière;
 
 c.
 
-fournir des conseils et des informations dans le domaine des assurances sociales;
+fournir des conseils et des informations dans le domaine des assurances
+sociales;
 
 d.
 
@@ -597,9 +604,11 @@ Art. 12
 
 Office fédéral de l’assurance militaire
 
-1 L’Office fédéral de l’assurance militaire (OFAM) est l’autorité compétente en ma-
+1 L’Office fédéral de l’assurance militaire (OFAM)
 
-tière d’assurance militaire.
+est l’autorité compétente en
+
+matière d’assurance militaire.
 2 Il poursuit notamment les objectifs suivants:
 
 a.
@@ -648,9 +657,10 @@ Objectifs du Groupement de la science et de la recherche
 
 d’Etat (art. 14) et de l’Office fédéral de l’éducation et de la science (OFES, art. 15);
 le Conseil des écoles polytechniques fédérales (Conseil des EPF, art. 16) lui est rattaché.
-2 Le GSR traite, en collaboration avec les autres services fédéraux concernés, no-
+2 Le
 
-tamment l’Office fédéral de la formation et de la technologie (OFFT), toutes les
+GSR traite, en collaboration avec les autres services fédéraux concernés,
+notamment l’Office fédéral de la formation et de la technologie (OFFT), toutes les
 questions relevant de la politique nationale et internationale en matière de science,
 de recherche, d’éducation et d’enseignement universitaire.
 3 Il poursuit notamment les objectifs suivants:
@@ -672,7 +682,9 @@ supérieur et de recherche;
 
 d.
 
-développer le secteur de l’enseignement supérieur et de la recherche en visant une répartition claire des tâches, le resserrement des liens entre les hautes écoles et une coopération étroite;
+développer le secteur de l’enseignement supérieur et de la recherche en
+visant une répartition claire des tâches, le resserrement des liens entre les
+hautes écoles et une coopération étroite;
 
 e.
 
@@ -683,9 +695,10 @@ Art. 14
 Secrétariat d’Etat
 
 1 Le Secrétariat d’Etat est dirigé par le secrétaire d’Etat.
-2 Le secrétaire d’Etat exerce les fonctions suivantes, conformément à l’art. 46
-OLOGA:
+2 Le
 
+secrétaire d’Etat exerce les fonctions suivantes, conformément à l’art. 46
+OLOGA:
 a.
 
 diriger le secteur de la politique de la science, de la recherche et de l’enseignement universitaire;
@@ -761,8 +774,9 @@ l’éducation en général et de la formation universitaire ainsi que de la rec
 a.
 
 préparer et mettre en œuvre la politique dans les secteurs de la science, de la
-recherche, de l’enseignement universitaire et de l’éducation; préparer notamment les contrats et les mandats de prestations et en contrôler la mise en
-œuvre;
+recherche, de l’enseignement universitaire et de l’éducation; préparer
+notamment les contrats et les mandats de prestations et en contrôler la mise
+en œuvre;
 
 b.
 
@@ -805,6 +819,21 @@ matière d’enseignement universitaire, de recherche et de technologie et la me
 4 La composition, la mission et les compétences du Conseil des EPF sont réglées
 dans la loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales5.
 
+Art. 16a6
+
+Swissmedic, Institut suisse des produits thérapeutiques
+
+1 Swissmedic,
+
+Institut suisse des produits thérapeutiques (institut), est l’autorité
+chargée de l’autorisation de mise sur le marché, du contrôle de la fabrication et de la
+qualité ainsi que de la surveillance du marché des produits thérapeutiques. L’institut
+est subordonné au département.
+2 Les tâches, le mandat et le contrat de prestations, l’organisation et les compétences
+
+de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques7 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
+suisse des produits thérapeutiques8.
+
 Chapitre 4
 
 Dispositions finales
@@ -819,37 +848,41 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes6 est abrogée.
-Art. 19
+hommes9 est abrogée.
 
-Modification du droit en vigueur
-
-Les actes législatifs ci-dessous sont modifiés comme suit:
-1. Ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
-et des offices 7
-Section 3 (art. 4 et 5)
-Abrogée
-2. Ordonnance du 28 mars 1990 sur la délégation de compétences 8
-Section 2 (art. 5 à 8)
-Abrogée
 5
 6
 7
 8
+9
 
 RS 414.110
+Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.216).
+RS 812.21
+RS 812.216
 [RO 1988 408]
-RS 172.010.15
-RS 172.011
 
 11
 
 172.212.1
 
+Art. 19
+
 Chancellerie fédérale et départements
 
+Modification du droit en vigueur
+
+Les actes législatifs ci-dessous sont modifiés comme suit:
+1. Ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
+et des offices10
+Section 3 (art. 4 et 5)
+Abrogée
+2. Ordonnance du 28 mars 1990 sur la délégation de compétences11
+Section 2 (art. 5 à 8)
+Abrogée
 3. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration 9
+l’administration12
 Annexe
 ...
 Art. 20
@@ -858,8 +891,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-9
+10
+
+11
+12
 
 12
 
+[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
+art. 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3
+291 annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267
+art. 32 let. a]
+[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
+291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let.c]
 RS 172.010.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.

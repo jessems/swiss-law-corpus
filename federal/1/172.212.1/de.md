@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20000801-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 25. Juli 2000)
+vom 28. Juni 2000 (Stand am 11. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -32,8 +32,7 @@ Ziele
 1 Das Eidgenössische Departement des Innern (Departement) fördert die sozialen,
 
 gesundheitlichen und kulturellen Rahmenbedingungen für das Wohlbefinden der
-Einwohnerinnen und Einwohner der Schweiz. Es leistet damit seinen Beitrag für
-eine gerechte, tolerante und weltoffene Schweiz und deren nachhaltige Prosperität.
+Einwohnerinnen und Einwohner der Schweiz. Es leistet damit seinen Beitrag für eine gerechte, tolerante und weltoffene Schweiz und deren nachhaltige Prosperität.
 2 Es verfolgt dabei folgende Ziele:
 
 a.
@@ -221,13 +220,13 @@ c.
 Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt,
 Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle führt.
 
-4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
-
 3
 
 172.212.1
 
 Bundeskanzlei und eidgenössische Departemente
+
+4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
 
 a.
 
@@ -239,9 +238,8 @@ b.
 Es pflegt den Informationsaustausch mit der Eidgenössischen Kommission
 für Frauenfragen.
 
-5 Für Fragen der Gleichstellung von Frau und Mann innerhalb der Bundesverwal-
+5 Für Fragen der Gleichstellung von Frau und Mann innerhalb der Bundesverwaltung ist das Eidgenössische Personalamt zuständig.
 
-tung ist das Eidgenössische Personalamt zuständig.
 Art. 6
 
 Bundesamt für Kultur
@@ -284,8 +282,7 @@ Es regelt den internationalen Kulturgütertransfer.
 
 e.
 
-Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung,
-Erschliessung und Vermittlung von Kulturgut dienen.
+Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschliessung und Vermittlung von Kulturgut dienen.
 
 4 Darüber hinaus erfüllt das BAK folgende besonderen Aufgaben:
 
@@ -295,7 +292,7 @@ Es wirkt mit bei der Gestaltung und Umsetzung der Jugendpolitik.
 
 b.
 
-Es fördert die Ausbildung junger Auslandschweizerinnen und –schweizer.
+Es fördert die Ausbildung junger Auslandschweizerinnen und -schweizer.
 
 c.
 
@@ -308,7 +305,6 @@ Schweizerisches Bundesarchiv
 1 Das Schweizerische Bundesarchiv (BAR) ist die Fachbehörde für die Archivierung
 
 der Unterlagen des Bundes.
-2 Das BAR verfolgt insbesondere folgende Ziele:
 3
 
 4
@@ -318,6 +314,8 @@ SR 151.1
 Organisationsverordnung für das Eidgenössische Departement des Innern
 
 172.212.1
+
+2 Das BAR verfolgt insbesondere folgende Ziele:
 
 a.
 
@@ -377,8 +375,7 @@ b.
 
 bei der Erbringung der Dienstleistungen die Bedürfnisse der Landesteile und
 Sprachregionen berücksichtigen und mit anderen Bundesstellen sowie nationalen und internationalen Institutionen, insbesondere mit den Kantonen,
-Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale
-zusammenarbeiten.
+Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale zusammenarbeiten.
 
 3 Zur Verfolgung dieser Ziele nimmt MeteoSchweiz folgende Funktionen wahr:
 
@@ -397,6 +394,12 @@ c.
 Sie erfüllt die Verpflichtungen der Schweiz gegenüber den internationalen
 meteorologischen und klimatologischen Organisationen.
 
+5
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
 d.
 
 Sie arbeitet mit anderen Wetter- und Klimadiensten Europas zusammen.
@@ -404,13 +407,8 @@ Sie arbeitet mit anderen Wetter- und Klimadiensten Europas zusammen.
 e.
 
 Sie erbringt erweiterte Dienstleistungen für individuelle Auftraggeber.
-5
-
-172.212.1
 
 Art. 9
-
-Bundeskanzlei und eidgenössische Departemente
 
 Bundesamt für Gesundheit
 
@@ -423,8 +421,7 @@ Konsumentenschutzes.
 
 a.
 
-die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und
-sozialen Wohlbefindens schützen und fördern;
+die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und sozialen Wohlbefindens schützen und fördern;
 
 b.
 
@@ -442,6 +439,8 @@ die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor
 Täuschung schützen.
 
 3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
+
+6
 
 a.
 
@@ -478,19 +477,17 @@ f.
 
 Es stellt eine aktive internationale Zusammenarbeit sicher.
 
+Organisationsverordnung für das Eidgenössische Departement des Innern
+
 Art. 10
+
+172.212.1
 
 Bundesamt für Statistik
 
 1 Das Bundesamt für Statistik (BFS) ist die Fachbehörde für die amtliche Statistik in
 
 der Schweiz.
-6
-
-Organisationsverordnung für das Eidgenössische Departement des Innern
-
-172.212.1
-
 2 Das BFS verfolgt in fachlich unabhängiger Weise und nach wissenschaftlichen
 
 Prinzipien insbesondere folgende Ziele:
@@ -564,18 +561,18 @@ c.
 
 die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen und fördern;
 
+7
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
 d.
 
 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
 Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen;
 
-7
-
-172.212.1
-
 e.
-
-Bundeskanzlei und eidgenössische Departemente
 
 auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfähigen Bevölkerungsgruppen hinarbeiten;
 
@@ -642,11 +639,7 @@ Ziele der Gruppe für Wissenschaft und Forschung
 tariat (Art. 14) und dem Bundesamt für Bildung und Wissenschaft (BBW, Art. 15);
 der Rat der Eidgenössischen Technischen Hochschulen (ETH-Rat, Art. 16) ist der
 Gruppe zugeordnet.
-2 Die GWF beschäftigt sich in Zusammenarbeit mit den anderen involvierten Bun-
 
-desstellen, namentlich dem Bundesamt für Berufsbildung und Technologie (BBT),
-mit allen Fragen der nationalen und internationalen Wissenschafts-, Forschungs-,
-Bildungs- und Hochschulpolitik.
 4
 
 8
@@ -657,6 +650,11 @@ Organisationsverordnung für das Eidgenössische Departement des Innern
 
 172.212.1
 
+2 Die GWF beschäftigt sich in Zusammenarbeit mit den anderen involvierten Bun-
+
+desstellen, namentlich dem Bundesamt für Berufsbildung und Technologie (BBT),
+mit allen Fragen der nationalen und internationalen Wissenschafts-, Forschungs-,
+Bildungs- und Hochschulpolitik.
 3 Die GWF verfolgt insbesondere folgende Ziele:
 
 a.
@@ -687,10 +685,9 @@ Art. 14
 
 Das Staatssekretariat
 
-1
+1 Das Staatssekretariat wird durch die Staatssekretärin oder den Staatssekretär ge-
 
-Das Staatssekretariat wird durch die Staatssekretärin oder den Staatssekretär
-geleitet.
+leitet.
 2 Die Staatssekretärin oder der Staatssekretär übt im Sinne von Artikel 46 RVOG
 
 folgende Funktionen aus; sie oder er:
@@ -705,13 +702,12 @@ der Wissenschafts-, Forschungs-, Bildungs- und Hochschulpolitik;
 
 c.
 
-vertritt die Vorsteherin oder den Vorsteher des Departements in diesen
-Bereichen nach innen und nach aussen;
+vertritt die Vorsteherin oder den Vorsteher des Departements in diesen Bereichen nach innen und nach aussen;
 
 d.
 
-stellt die Verbindung zwischen dem Departement und dem ETH-Rat (Art.
-16) sicher;
+stellt die Verbindung zwischen dem Departement und dem ETH-Rat
+(Art. 16) sicher;
 
 e.
 
@@ -730,6 +726,12 @@ Es arbeitet auf eine koordinierte Hochschul- und Forschungspolitik hin und
 stellt eine adäquate Berücksichtigung der Positionen des Bundes in den
 Koordinationsgremien sicher.
 
+9
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
 c.
 
 Es pflegt die Kontakte zu ausländischen Partnern und entwickelt die internationalen Beziehungen namentlich im EU-Rahmen weiter.
@@ -739,16 +741,9 @@ d.
 Es betreut die internationale Zusammenarbeit und die interdepartementale
 Koordination im Weltraumbereich.
 
-9
-
-172.212.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 e.
 
-Es ist Ansprechpartner des ETH-Rates (Art. 16) für alle Geschäfte mit
-Bedeutung für die gesamtschweizerische Wissenschaftspolitik sowie für alle
+Es ist Ansprechpartner des ETH-Rates (Art. 16) für alle Geschäfte mit Bedeutung für die gesamtschweizerische Wissenschaftspolitik sowie für alle
 Belange, welche die Führung des ETH-Rates durch Departement und Bundesrat betreffen. Es bereitet den Leistungsauftrag vor und kontrolliert dessen
 Umsetzung.
 
@@ -766,8 +761,8 @@ Bundesamt für Bildung und Wissenschaft
 Bundes für national und international ausgerichtete Fragen der allgemeinen und der
 universitären Bildung sowie der Forschung.
 2 Zur Verfolgung der Ziele nach Artikel 13 nimmt das BBW folgende Funktionen
-
 wahr:
+
 a.
 
 Es bereitet die Politik im Bereich von Wissenschaft, Forschung, Hochschulen und Bildung vor und setzt sie um. Es bereitet namentlich Leistungsvereinbarungen und Leistungsaufträge vor und kontrolliert deren Umsetzung.
@@ -798,19 +793,28 @@ tement unterstellt.
 2 Der ETH-Rat gewährleistet eine im internationalen Vergleich hohe Qualität von
 
 Lehre, Forschung und Dienstleistung und stellt die Zusammenarbeit der Institutionen des ETH-Bereichs mit anderen schweizerischen und ausländischen Hochschulund Forschungsinstitutionen sicher.
-3 Zur Verfolgung dieses Ziels wirkt der ETH-Rat mit bei der Vorbereitung der
-
-Hochschul-, Forschungs- und Technologiepolitik des Bundes und setzt sie im ETHBereich um.
-
 10
 
 Organisationsverordnung für das Eidgenössische Departement des Innern
 
 172.212.1
 
+3 Zur Verfolgung dieses Ziels wirkt der ETH-Rat mit bei der Vorbereitung der
+
+Hochschul-, Forschungs- und Technologiepolitik des Bundes und setzt sie im ETHBereich um.
 4 Die Zusammensetzung, die Aufgaben und die Zuständigkeiten des ETH-Rates sind
 
 im Einzelnen im ETH-Gesetz vom 4. Oktober 19915 geregelt.
+Art. 16a6
+
+Swissmedic, Schweizerisches Heilmittelinstitut
+
+1 Die Swissmedic, Schweizerisches Heilmittelinstitut (Institut) ist die Fachbehörde
+
+für die Zulassung, für die Herstellungs- und Qualitätskontrolle sowie für die
+Marktüberwachung der Heilmittel. Das Institut ist dem Departement unterstellt.
+2 Aufgaben, Leistungsauftrag und -vereinbarung, Organisation und Zuständigkeiten
+des Instituts sind im Heilmittelgesetz vom 15. Dezember 20007 und in der Organisationsverordnung vom 28. September 20018 für das Schweizerische Heilmittelinstitut geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 17
@@ -822,23 +826,46 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 19886 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 19889 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Verordnung vom 9. Mai 19797 über die Aufgaben der Departemente,
-Gruppen und Ämter
+1. Verordnung vom 9. Mai 197910 über die Aufgaben der Departemente, Gruppen
+und Ämter
 3. Abschnitt (Art. 4 und 5)
 Aufgehoben
-2. Delegationsverordnung vom 28. März 19908
+
+5
+6
+7
+8
+9
+10
+
+SR 414.110
+Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
+Heilmittelinstitut vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (SR 812.216).
+SR 812.21
+SR 812.216
+[AS 1988 408]
+[AS 1979 684,1983 1051, 1990 606 1535 1611, 1992 2 Art. 2 Bst. b 366 Art. 31 Abs. 2,
+1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang Ziff. 3 291
+Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 11837 Art. 19 Ziff. 1]
+
+11
+
+172.212.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+2. Delegationsverordnung vom 28. März 199011
 2. Abschnitt (Art. 5–8)
 Aufgehoben
-
 3. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 19989
+vom 25. November 199812
 Anhang
 ...
 Art. 20
@@ -846,22 +873,12 @@ Art. 20
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
-5
-6
-7
-8
-9
-
-SR 414.110
-[AS 1988 408]
-SR 172.010.15
-SR 172.011
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 11
-
-172.212.1
+12
 
 12
 
-Bundeskanzlei und eidgenössische Departemente
+[1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
+Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2]
+SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
