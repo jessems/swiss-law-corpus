@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20030101-fr-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20040301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ sur les émoluments en matière d’état civil
 172.042.110
 
 (OEEC)
-du 27 octobre 1999 (Etat le 15 octobre 2002)
+du 27 octobre 1999 (Etat le 17 février 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 48 du code civil (CC)1,
-vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées à
-améliorer les finances fédérales2,3
+vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
+à améliorer les finances fédérales2,3
 arrête:
-
 Art. 1
 
 Principe et champ d’application
@@ -35,9 +34,9 @@ de la Suisse à l’étranger dans la mesure où ces autorités effectuent des o
 d’état civil. Elle règle en outre les émoluments perçus par l’Office fédéral de l’état
 civil pour la communication des données relatives à l’ascendance d’enfants conçus
 grâce à un don de sperme (art. 26 de l’O du 4 déc. 2000 sur la procréation médicalement assistée4).5
-2 Les débours font l’objet d’un décompte séparé; en règle générale, ils sont perçus
+2 Les débours font l’objet d’un décompte séparé; en règle générale, ils sont perçus en
 
-en même temps que l’émolument.
+même temps que l’émolument.
 Art. 2
 
 Assujettissement
@@ -77,7 +76,6 @@ assistée (RS 814.902.2).
 1
 
 172.042.110
-
 Art. 3
 
 Emoluments et frais perçus par l'administration fédérale
@@ -86,10 +84,12 @@ Exemption d’émolument
 
 1 Les autorités et les institutions de la Confédération, des cantons et des communes
 
-sont exemptées de tout émolument à moins que la prestation sollicitée ne soit fournie dans l’intérêt direct d’un particulier. Sont réservés d’autres cas d’exemption prévus par le droit fédéral.
+sont exemptées de tout émolument à moins que la prestation sollicitée ne soit fournie
+dans l’intérêt direct d’un particulier. Sont réservés d’autres cas d’exemption prévus
+par le droit fédéral.
 2 Les cantons peuvent prévoir d’exempter de tout ou partie des émoluments relatifs à
-
 la préparation et à la célébration du mariage les fiancés dont l’un au moins est domicilié dans l’arrondissement de l’état civil concerné par l’opération.
+
 Art. 4
 
 Tarifs applicables
@@ -125,9 +125,9 @@ tion de demi-heure compte pour une demi-heure.
 
 page compte pour une page.
 3 Lorsque l’ordonnance fixe une fourchette, l’émolument est calculé en fonction
+
 notamment du temps employé, de la complexité et de l’importance de l’affaire ainsi
 que de l’intérêt et de la faute de l’assujetti.
-
 Art. 6
 
 Supplément
@@ -140,10 +140,11 @@ de 50 % au plus lorsque la demande doit être traitée de manière urgente;
 
 b.
 
-de 100 % au plus lorsqu’une opération doit être exécutée entre 20 heures et
-7 heures, le dimanche ou un jour légalement férié, ou qu’elle requiert un travail particulièrement important.
+de 100 % au plus lorsqu’une opération doit être exécutée entre 20 heures et 7
+heures, le dimanche ou un jour légalement férié, ou qu’elle requiert un travail particulièrement important.
 
 2 La perception d’un supplément doit être motivée et faire l’objet d’un décompte
+
 séparé.
 
 2
@@ -181,10 +182,11 @@ e.
 les frais de location d’une salle des mariages autre que la salle des mariages
 ordinaire.
 
-2 Les autorités et les institutions exemptées du paiement des émoluments selon
+2 Les
+
+autorités et les institutions exemptées du paiement des émoluments selon
 l’art. 3 paient les débours. Font exception les sommes minimes et les frais énumérés
 à l’al. 1, let. a, lorsqu’ils sont causés par une communication directe entre fournisseur et bénéficiaire de la prestation.
-
 Art. 8
 
 Devis et décompte des frais
@@ -207,10 +209,12 @@ Décision d’émolument et voies de droit
 
 1 L’émolument est fixé sitôt la prestation fournie.
 2 Cette décision peut être déférée à l’unité administrative supérieure. Les art. 19 et
+
 20 de l’ordonnance du 1er juin 1953 sur l’état civil (OEC)6 sont applicables.
 3 Les décisions relatives aux émoluments perçus pour la communication des données
+
 contenues dans le registre des donneurs de sperme peuvent faire l’objet d’un recours
-conformément à la loi du 18 décembre 1998 sur la procréation médicalement assistée7.8
+conformément à la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée7.8
 
 6
 7
@@ -224,7 +228,6 @@ Introduit par l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicale
 3
 
 172.042.110
-
 Art. 11
 
 Emoluments et frais perçus par l'administration fédérale
@@ -241,14 +244,15 @@ Encaissement
 
 consent ou que les circonstances le justifient.
 2 A l’étranger, les émoluments sont payables dans la monnaie locale. Le cours de
+
 change est fixé par les représentations selon les instructions du Département fédéral
 des affaires étrangères.
-
 Art. 13
 
 Réduction ou remise d’émoluments
 
-L’émolument et les débours peuvent être réduits ou remis pour de justes motifs, notamment:
+L’émolument et les débours peuvent être réduits ou remis pour de justes motifs,
+notamment:
 a.
 
 lorsque l’assujetti est dans le besoin;
@@ -266,15 +270,16 @@ Art. 14
 Exécution
 
 Les décisions d’émolument sont assimilées dans toute la Suisse à des jugements au
-sens de l’art. 80 de la loi fédérale sur la poursuite pour dettes et la faillite9.
+sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
+faillite9.
 Art. 15
 
 Prescription
 
 1 La créance en paiement de l’émolument se prescrit par cinq ans.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
-auprès de l’assujetti.
 
+auprès de l’assujetti.
 Art. 16
 
 Adaptation des émoluments à l’évolution des prix
@@ -283,6 +288,7 @@ Adaptation des émoluments à l’évolution des prix
 
 des prix, en règle générale tous les quatre ans pour le début de l’année civile.
 2 Il procède plus tôt à l’adaptation des émoluments lorsque l’indice suisse des prix à
+
 la consommation a varié de plus de 5 % par rapport à la dernière indexation.
 3 Les émoluments sont arrondis aux 5 francs supérieurs ou inférieurs.
 
@@ -327,7 +333,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 12
 
 RS 172.041.14. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 191.11. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1985 294, 1988 1910, 1989 220 ch. II, 1996 2976, 2000 1480, 2001 1370,
+2002 3151 art. 60 ch.4. RO 2004 815 art. 16]
 RS 211.112.1
 
 5
@@ -394,10 +401,10 @@ Acte de famille
 – Par personne supplémentaire autre que le titulaire du feuillet
 du registre des familles, en sus
 
-2
-
 25
 5
+
+2
 
 Attestations et certificats
 
@@ -430,25 +437,24 @@ spécial
 
 40
 
-3.2
-
 Copie reproduisant les mentions marginales relatives aux
 changements de prénom
 
 40
 
+3.2
 3.3
 3.3.1
 3.3.2
+
+13
+
+6
 
 Copie complète d’un feuillet du registre des familles
 – Emolument de base
 – Par personne supplémentaire autre que le titulaire du feuillet
 du registre des familles, en sus
-
-13
-
-6
 
 Mise à jour selon l’art. 60 ch. 1 de l’O du 20 sept. 2002 sur les documents d’identité,
 en vigueur depuis le 1er janv. 2003 (RS 143.11).
@@ -491,7 +497,8 @@ exemplaire de substitution)
 
 30
 
-L’émolument concerne la remise d’un livret de famille standard; lorsqu’une édition spéciale est offerte, un supplément
+L’émolument concerne la remise d’un livret de famille standard;
+lorsqu’une édition spéciale est offerte, un supplément
 correspondant à la différence des coûts de production peut être
 réclamé aux intéressés à titre de débours.
 5.2
@@ -543,12 +550,13 @@ d’origine
 
 60
 
+7.3
+
 Réception du consentement des représentants légaux lorsque
 l’auteur de la reconnaissance est mineur ou interdit
 
 20
 
-7.3
 8
 
 Déclarations concernant le nom
@@ -561,12 +569,12 @@ préparatoire du mariage
 
 50
 
-8.2
-
 Réception de déclarations concernant le nom porté après la
 dissolution du mariage
 
 50
+
+8.2
 
 7
 
@@ -624,7 +632,7 @@ préparatoire du mariage présentées par les fiancés comparaissant simultaném
 conseils aux fiancés, la réception des déclarations relatives aux
 conditions du mariage (déposées conformément à l’art. 98,
 al. 3, CC), des déclarations concernant le nom après le mariage
-et desdéclarations de soumission du nom au droit national ainsi
+et des déclarations de soumission du nom au droit national ainsi
 que la communication de la clôture de la procédure préparatoire
 
 60
@@ -642,10 +650,14 @@ préparatoire, pour chaque demande
 
 40
 
+11.3
+
 Examen de l’admissibilité de l’exécution de la procédure
 préparatoire intégralement en la forme écrite
 
 20
+
+11.4
 
 Exécution de la procédure préparatoire intégralement en la
 forme écrite
@@ -664,9 +676,6 @@ Réception et transmission de la demande d’autorisation de
 changement de nom au sens de l’art. 30, al. 2, CC
 
 20
-
-11.3
-11.4
 
 8
 
@@ -723,8 +732,8 @@ Célébration en dehors des heures ordinaires de bureau
 
 12.3
 
-Examen des conditions pour célébrer un mariage de nécessité
-au sens de l’art. 100, al. 2, CC
+Examen des conditions pour célébrer un mariage de nécessité au
+sens de l’art. 100, al. 2, CC
 
 20
 
@@ -751,13 +760,14 @@ Déplacements effectués en relation avec une prestation soumise
 à émolument, par demi-heure de déplacement
 
 14
+15
+
+30
 
 Examen de dossiers où le droit étranger est ou pourrait être
 applicable au nom
 
 30 à 150
-
-15
 
 Examen de pièces étrangères provoquant un surcroît de travail
 important par rapport à l’examen de pièces suisses
@@ -772,6 +782,8 @@ ou traducteur)
 
 20
 
+17
+
 Légalisation d’une signature (effectuée indépendamment de la
 délivrance d’un document soumis à émolument)
 
@@ -785,19 +797,15 @@ ou de copies de pièces justificatives, par page
 
 2
 
-19
-
 Apposition d’un certificat de conformité sur une copie de
 document (par exemple, copie de pièce d’identité jointe au
 dossier de mariage)
 
 15
 
-17
+19
 
 14
-
-30
 
 RS 291
 
@@ -815,9 +823,6 @@ Etablissement d’un devis ou d’un décompte détaillé des frais à
 la demande de l’assujetti selon l’art. 8, par page
 
 10
-
-21.1
-21.2
 
 Commande de documents d’état civil sur mandat de l’assujetti,
 pour chaque service auquel la commande doit être adressée
@@ -838,8 +843,11 @@ Envoi de documents par télécopie, en plus de l’envoi postal
 Recouvrement d’émoluments impayés
 
 21
+21.1
+21.2
 
-Interpellation écrite de l’assujetti au terme du délai de paiement, par rappel (au maximum envoi de trois rappels)
+Interpellation écrite de l’assujetti au terme du délai de paiement,
+par rappel (au maximum envoi de trois rappels)
 
 15
 
@@ -861,7 +869,6 @@ L’annexe 2 est applicable.
 En matière d’état civil
 
 172.042.110
-
 Annexe 2
 (art. 4, let. b)
 
@@ -931,6 +938,7 @@ Préparation et célébration du mariage
 
 Examen d’une demande d’autorisation de mariage présentée par
 des fiancés étrangers non domiciliés en Suisse
+
 50 à 300
 
 5.2
@@ -940,12 +948,12 @@ conformément au droit national de l’un des fiancés
 
 50 à 300
 
+5.3
+
 Examen d’une demande d’autorisation de restituer des pièces
 du dossier de mariage
 
 50
-
-5.3
 
 15
 
@@ -1002,6 +1010,8 @@ par page
 
 2
 
+8.2
+
 Apposition d’un certificat de conformité sur une copie de
 document (p. ex. copie de pièce d’identité jointe au dossier
 de mariage)
@@ -1016,28 +1026,21 @@ traducteur)
 
 20
 
-8.4
-
 Etablissement d’un devis ou d’un décompte détaillé des frais
 à la demande de l’assujetti selon l’art. 8, par page
 
 10
 
+8.4
 8.5
 
 Recouvrement d’émoluments impayés
-
-8.2
-
-Interpellation écrite de l’assujetti au terme du délai de paiement, par rappel (au maximum envoi de trois rappels)
-
-15
+Interpellation écrite de l’assujetti au terme du délai de paiement,
+par rappel (au maximum envoi de trois rappels)
 
 8.6
 
 Avis de droit et renseignements juridiques, par demi-heure
-
-50 à 70
 
 9
 
@@ -1047,11 +1050,14 @@ L’annexe 1 est applicable.
 
 12
 
-En matière d’état civil
+15
+50 à 70
 
 172.042.110
 
-Annexe 3
+En matière d’état civil
+
+Annexe 316
 (art. 4, let. c)
 
 Emoluments pour les prestations des représentations
@@ -1082,7 +1088,7 @@ Démarches visant à l’obtention de documents d’état civil
 lorsqu’une simple demande adressée à l’autorité étrangère ne
 suffit pas, par demi-heure
 
-60
+75
 
 1.3
 
@@ -1092,7 +1098,7 @@ l’état civil (recherche de documentation, investigations menées
 pour élucider un état de fait, entremise pour l’obtention
 d’expertises, etc.), par demi-heure
 
-60
+75
 
 2
 
@@ -1119,20 +1125,18 @@ mariage ou des déclarations relatives aux conditions du mariage
 
 50
 
+3.2
+
 Réception de déclarations concernant le nom porté après
 la dissolution du mariage
 
 50
 
-Réception de déclarations de soumission du nom au droit
-national, lorsqu’elles ne sont pas faites avec une déclaration
-concernant le nom ou la demande en exécution de la procédure
-préparatoire du mariage
+16
 
-50
-
-3.2
-3.3
+Mise à jour selon l'art. 17 de l'O du 28 janv. 2004 sur les émoluments à percevoir par les
+représentations diplomatiques et consulaires suisses, en vigueur depuis le 1er mars 2004
+(RS 191.11).
 
 13
 
@@ -1141,6 +1145,13 @@ préparatoire du mariage
 Emoluments et frais perçus par l'administration fédérale
 
 Francs
+
+3.3
+
+Réception de déclarations de soumission du nom au droit
+national, lorsqu’elles ne sont pas faites avec une déclaration
+concernant le nom ou la demande en exécution de la procédure
+préparatoire du mariage
 
 4
 
@@ -1158,14 +1169,6 @@ déclarations de soumission du nom au droit national
 
 4.2
 
-Mariage prévu à l’étranger
-Commande d’un certificat de capacité matrimoniale dans
-la mesure où la représentation reçoit des déclarations relatives
-aux conditions du mariage (déposée conformément à l’art. 98,
-al. 3, CC)
-
-III.
-
 Prestations des représentations de la Suisse à l’étranger
 auxquelles ont été conférées des attributions d’officiers de
 l’état civil
@@ -1175,13 +1178,23 @@ L’annexe 1 est applicable.
 
 50
 
+Mariage prévu à l’étranger
+Commande d’un certificat de capacité matrimoniale dans
+la mesure où la représentation reçoit des déclarations relatives
+aux conditions du mariage (déposée conformément à l’art. 98,
+al. 3, CC)
+
+III.
+
+50
+
 50
 
 172.042.110
 
 En matière d’état civil
 
-Annexe 416
+Annexe 417
 (art. 4, let. d)
 
 Emoluments pour les prestations de l’Office fédéral
@@ -1201,8 +1214,8 @@ office de l’état civil auquel la commande doit être adressée
 
 1.2
 
-Demande de légalisation auprès de représentations étrangères
-en Suisse, de chancelleries cantonales et de la Chancellerie
+Demande de légalisation auprès de représentations étrangères en
+Suisse, de chancelleries cantonales et de la Chancellerie
 fédérale, pour chaque bureau de légalisation
 
 25
@@ -1260,19 +1273,8 @@ civil
 
 Cet émolument peut être supprimé si la décision à transmettre
 est elle-même rendue gratuitement.
-4
 
-Extraits de registres, ou de leurs doubles, tenus à l’étranger
-par des représentations suisses, complets ou abrégés, établis
-sur formule suisse ou internationale
-
-4.1
-
-Acte de naissance
-
-16
-
-25
+17
 
 Mise à jour selon l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicalement assistée
 (RS 814.902.2) et l’art. 60 ch. 1 de l’O du 20 sept. 2002 sur les documents d’identité, en
@@ -1285,6 +1287,18 @@ vigueur depuis le 1er janv. 2003 (RS 143.11).
 Emoluments et frais perçus par l'administration fédérale
 
 Francs
+
+4
+
+Extraits de registres, ou de leurs doubles, tenus à l’étranger par
+des représentations suisses, complets ou abrégés, établis sur
+formule suisse ou internationale
+
+4.1
+
+Acte de naissance
+
+25
 
 4.2
 
@@ -1329,12 +1343,13 @@ ou traducteur)
 
 20
 
+6.3
+
 Etablissement d’un devis ou d’un décompte détaillé des frais à
 la demande de l’assujetti selon l’art. 8, par page
 
 10
 
-6.3
 6.4
 
 Recouvrement d’émoluments impayés
