@@ -5,25 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)"
 short: "ONAE"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20040401-fr-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20041001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DETEC
 sur la navigabilité des aéronefs
 
 748.215.1
 
-(ONAE)
-du 18 septembre 1995 (Etat le 6 avril 2004)
+(ONAE)1
+du 18 septembre 1995 (Etat le 5 octobre 2004)
 
 Le Département fédéral, de l’environnement, des transports, de l’énergie
-et de la communication1,
-vu les articles 3, 6a, 57 et 58 de la loi fédérale du 21 décembre 19482
-sur l’aviation (LA);
-vu les articles 13, 21, 24, 25, 78 et 138a de l’ordonnance du 14 novembre 19733
-sur l’aviation (OSAv),
+et de la communication2,
+vu les art. 3, 6a, 57 et 58 de la loi fédérale du 21 décembre 1948
+sur l’aviation (LA) 3;
+vu les art. 13, 21, 24, 25, 78 et 138a de l’ordonnance du 14 novembre 1973
+sur l’aviation (OSAv) 4,
 arrête:
 
 Chapitre 1
@@ -51,7 +51,8 @@ c.
 
 éléments d’aéronef qui doivent être montés sur un aéronef suisse ou pour
 lesquels un certificat de type, un certificat de navigabilité, un certificat de
-navigabilité pour l’exportation ou une autre confirmation ou autorisation officielle est nécessaire ou demandée.
+navigabilité pour l’exportation ou une autre confirmation ou autorisation
+officielle est nécessaire ou demandée.
 
 Art. 2
 
@@ -62,10 +63,12 @@ aéronefs et des éléments d’aéronef sont réservés.
 
 RO 1995 4897
 1
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 20 sept. 2004 (RO 2004 4271).
 2
-RS 748.0
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 3
+RS 748.0
+4
 RS 748.01
 
 1
@@ -84,12 +87,13 @@ Principe
 
 1 La conception et la construction d’aéronefs et d’éléments d’aéronef sont régies par
 
-les prescriptions techniques déterminantes (règlement JAR 21)4 émises par les Autorités conjointes de l’aviation (JAA: Joint Aviation Authorities)5.
-2 Le règlement JAR 21 et les exigences de navigabilité qui s’y rapportent peuvent
-être consultés auprès de l’Office fédéral de l’aviation civile (office)6 ou obtenus
-contre paiement auprès du service compétent des JAA7. Ils ne sont pas publiés au
-Recueil officiel des lois fédérales ni traduits.
+les prescriptions techniques déterminantes (règlement JAR 21)5 émises par les Autorités conjointes de l’aviation (JAA: Joint Aviation Authorities)6.
 
+2 Le règlement JAR 21 et les exigences de navigabilité qui s’y rapportent peuvent
+
+être consultés auprès de l’Office fédéral de l’aviation civile (office)7 ou obtenus
+contre paiement auprès du service compétent des JAA8. Ils ne sont pas publiés au
+Recueil officiel des lois fédérales ni traduits.
 Art. 4
 
 Licence d’entreprise
@@ -120,14 +124,15 @@ Principe
 L’office établit sur la base d’un examen officiel le certificat de navigabilité ou le
 certificat de type nécessaires à la certification d’un aéronef ou d’un type d’aéronef.
 
-4
 5
 6
 7
+8
 
 2
 
-Joint Aviation Requirements on Certification Procedures for Aircraft ans Related Products and Parts.
+Joint Aviation Requirements on Certification Procedures for Aircraft ans Related
+Products and Parts.
 Saturnusstraat 8–10, NL–2130 KA Hoofddorp, Hollande.
 Maulbeerstrasse 9, 3003 Berne.
 Adresse: IHS Aviation Information, 15 Inverness Way Est, Englewood, CO 80112. USA.
@@ -160,23 +165,23 @@ Art. 9
 
 Procédures de certification
 
-1 Le règlement JAR 21 régit la procédure de certification des aéronefs de la catégorie
+1 Le règlement JAR 21 régit la procédure de certification des aéronefs de la catégo-
 
-standard ainsi que de leurs moteurs et hélices.
+rie standard ainsi que de leurs moteurs et hélices.
+
 2 L’office fixe dans les cas d’espèce la procédure de certification des aéronefs de la
 
 catégorie spéciale ainsi que de leurs moteurs et hélices (Communication technique,
 art. 50).
 3 Le requérant se procure lui-même les documents sur les exigences de navigabilité
-
 nécessaires à la procédure de certification.
 4 Le requérant remet gratuitement à l’office tous les documents et leurs amende-
 
 ments nécessaires à la certification. Ils doivent être rédigés en anglais ou dans une
 langue officielle.
 5 L’office peut reconnaître les certificats de type étrangers établis conformément aux
-
 exigences de navigabilité qu’il a fixées ou reconnues (art. 10).
+
 Art. 10
 
 Exigences de navigabilité
@@ -184,11 +189,33 @@ Exigences de navigabilité
 1 Les aéronefs de la catégorie standard ainsi que leurs moteurs et hélices doivent en
 
 principe satisfaire aux exigences de navigabilité applicables selon le règlement
-JAR 21.
+JAR 21. Sont notamment réputés exigences de navigabilité les règlements JAR 22,
+23, 25, 27 et 29.9
 2 Dans les autres cas, l’office fixe les exigences de navigabilité à appliquer.
-3 L’office peut, sous réserve du règlement JAR 21, reconnaître des exigences de na-
+3 L’office peut, sous réserve du règlement JAR 21, reconnaître des exigences de
 
-vigabilité étrangères; il peut les compléter par des exigences supplémentaires.
+navigabilité étrangères; il peut les compléter par des exigences supplémentaires. Les
+exigences de navigabilité étrangères reconnues sont notamment CS10 22, 23, 25, 27,
+29, ainsi que FAR11 23, 25, 27 et 29.12
+
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 20 sept. 2004 (RO 2004 4271).
+CS = Certification Specification: exigences de navigabilité de l’AESA
+(Agence européenne de la sécurité aérienne).
+FAR = Federal Aviation Regulation: ici les exigences de navigabilité de la FAA
+(Federal Aviation Administration).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 20 sept. 2004 (RO 2004 4271).
+
+3
+
+748.215.1
+
+Aviation
+
 4 Le requérant doit prouver au moyen de rapports et d’essais que les exigences de
 
 navigabilité sont satisfaites. L’office peut en plus exiger des contrôles, des calculs ou
@@ -199,14 +226,7 @@ Champ d’utilisation
 
 L’office définit le champ d’utilisation dans une annexe au certificat de navigabilité
 et fixe au besoin des limites d’utilisation dans le manuel de vol.
-
-3
-
-748.215.1
-
 Art. 12
-
-Aviation
 
 Reconnaissance de certificats étrangers de navigabilité pour
 l’exportation
@@ -214,13 +234,15 @@ l’exportation
 1 Lors de l’importation d’un aéronef, l’office peut, jusqu’à l’établissement d’un cer-
 
 tificat suisse de navigabilité, reconnaître un certificat de navigabilité pour l’exportation établi par l’Etat exportateur ou des documents équivalents. Le certificat mentionnera toute dérogation par rapport au type d’aéronef concerné.
+
 2 La durée de validité d’un certificat étranger de navigabilité pour l’exportation est
 
 régie par les accords internationaux. En l’absence de tels accords, elle est fixée par
 l’office.
-3 A l’expiration de la durée de validité d’un tel certificat, l’office peut demander
-l’exécution de travaux d’entretien spéciaux.
 
+3 A l’expiration de la durée de validité d’un tel certificat, l’office peut demander
+
+l’exécution de travaux d’entretien spéciaux.
 Art. 13
 
 Dérogations
@@ -229,9 +251,11 @@ Dérogations
 
 certification et aux exigences de navigabilité du règlement JAR 21 lorsqu’une autorité étrangère demande que la certification d’un aéronef placé sous sa surveillance
 soit soumise à d’autres procédures ou à d’autres exigences de navigabilité.
+
 2 Des dérogations aux procédures de certification et aux exigences de navigabilité au
 
-sens du 1er alinéa peuvent être également accordées pour un aéronef dont l’exploitant est soumis à la surveillance d’une autorité qui n’est pas membre des JAA.
+sens de l’al. 1 peuvent être également accordées pour un aéronef dont l’exploitant est
+soumis à la surveillance d’une autorité qui n’est pas membre des JAA.
 Art. 14
 
 Equipement minimal de l’aéronef
@@ -251,10 +275,18 @@ Principe
 
 dans l’industrie aéronautique, telles que notamment DIN, SNV–L, TSO, JAR TSO,
 MIL Spec. AN, MS et NAS.
+
+4
+
+Navigabilité des aéronefs
+
+748.215.1
+
 2 Les éléments d’aéronef qui font partie intégrante d’un aéronef sont en principe
 
 certifiés avec le type d’aéronef concerné. Si de tels éléments sont utilisés pour un
 autre type d’aéronef, ils seront soumis à un examen spécial de type.
+
 3 L’office détermine dans les cas d’espèce les éléments d’aéronef qui doivent faire
 
 l’objet d’un examen spécial de type.
@@ -262,15 +294,9 @@ Art. 16
 
 Exigences de navigabilité
 
-1 L’article 10 s’applique par analogie aux exigences de navigabilité pour les élé-
+1 L’art. 10 s’applique par analogie aux exigences de navigabilité pour les éléments
 
-ments d’aéronef.
-4
-
-Navigabilité des aéronefs
-
-748.215.1
-
+d’aéronef.
 2 Les dispositions particulières sur l’homologation des installations radioélectriques
 
 émettrices et réceptrices sont réservées.
@@ -281,9 +307,9 @@ Certification de type d’un élément d’aéronef
 1 L’office peut confirmer dans un certificat de type et dans la fiche de navigabilité y
 
 afférente qu’un élément d’aéronef satisfait aux exigences de navigabilité.
-2 Les articles 9 et 10 régissent par analogie la procédure relative à l’octroi ou à la
+2 Les art. 9 et 10 régissent par analogie la procédure relative à l’octroi ou à la recon-
 
-reconnaissance d’un certificat de type.
+naissance d’un certificat de type.
 3 Les éléments pour lesquels un certificat de type a été établi doivent être conformes
 
 aux documents de type y afférents. Toute dérogation doit être approuvée par l’office.
@@ -291,9 +317,9 @@ Art. 18
 
 Certification de chaque élément d’aéronef
 
-1 Les éléments d’aéronef qui sont soumis à un examen de type selon l’article 15,
+1 Les éléments d’aéronef qui sont soumis à un examen de type selon l’art. 15, al. 2
 
-2e ou 3e alinéas, peuvent être utilisés s’ils sont conformes aux exigences de navigabilité applicables et:
+ou 3, peuvent être utilisés s’ils sont conformes aux exigences de navigabilité applicables et:
 a.
 
 s’ils sont neufs, ont été entreposés de façon appropriée et entretenus dans la
@@ -303,9 +329,9 @@ b.
 
 si une attestation d’entretien a été établie à leur sujet.
 
-2 Les autres éléments d’aéronef peuvent être utilisés s’ils sont conformes aux exigen-
+2 Les autres éléments d’aéronef peuvent être utilisés s’ils sont conformes aux exi-
 
-ces de navigabilité applicables et:
+gences de navigabilité applicables et:
 a.
 
 s’ils sont neufs et ont été entreposés de façon appropriée, ou
@@ -329,6 +355,11 @@ générale, ce dossier comprend les documents et indications suivants:
 a.
 
 les documents techniques du constructeur exigés par l’office;
+5
+
+748.215.1
+
+Aviation
 
 b.
 
@@ -352,18 +383,17 @@ les attestations d’entretien;
 f.
 
 les contrôles des éléments d’aéronef dont la durée de vie est limitée.
-5
 
-748.215.1
+2 L’office
 
-Aviation
+d’aéronef.
 
-2 L’office peut exiger qu’un dossier technique soit tenu pour d’autres éléments d’aé-
+peut exiger qu’un dossier technique soit tenu pour d’autres éléments
 
-ronef.
-3 Les inscriptions dans le dossier technique ainsi que les avis de réparation des dé-
+3 Les inscriptions dans le dossier technique ainsi que les avis de réparation des
 
-faillances techniques et des défauts adressés à l’office doivent être complets et conformes aux faits (art. 29).
+défaillances techniques et des défauts adressés à l’office doivent être complets et
+conformes aux faits (art. 29).
 Art. 20
 
 Carnet de route et documents analogues
@@ -371,13 +401,14 @@ Carnet de route et documents analogues
 1 Pour les avions, les hélicoptères et les motoplaneurs, il y a lieu de tenir un carnet
 
 de route édité par l’office ou un document équivalent reconnu par l’office.
+
 2 L’équipage procède aux inscriptions au plus tard à l’issue du dernier vol de la jour-
 
-née et les confirme par sa signature. Lorsque, selon l’article 22, 2e alinéa, le carnet
-de bord ne doit pas être pris à bord, l’exploitant veille à ce qu’il soit mis à jour au
-plus tard le lendemain du vol.
-3 Pour les planeurs, il y a lieu d’effectuer un contrôle des heures de vol; pour les
+née et les confirme par sa signature. Lorsque, selon l’art. 22, al. 2, le carnet de bord
+ne doit pas être pris à bord, l’exploitant veille à ce qu’il soit mis à jour au plus tard le
+lendemain du vol.
 
+3 Pour les planeurs, il y a lieu d’effectuer un contrôle des heures de vol; pour les
 ballons libres, il y a lieu de tenir un carnet de route.
 4 Toutes les inscriptions doivent être complètes et conformes aux faits.
 
@@ -415,6 +446,10 @@ d.
 
 l’attestation de l’assurance-responsabilité civile;
 
+Navigabilité des aéronefs
+
+748.215.1
+
 e.
 
 la «licence de station d’aéronefs» pour les aéronefs équipés d’installations
@@ -434,13 +469,7 @@ h.
 pour les avions, les hélicoptères et les motoplaneurs: la liste de contrôle
 (Check list) publiée par le constructeur ou établie par l’exploitant.
 
-Navigabilité des aéronefs
-
-748.215.1
-
-2 Le carnet de route ne doit pas nécessairement être emporté lors d’opérations parti-
-
-culières effectuées en Suisse (telles que vols d’instruction, de remorquage ou de travail).
+2 Le carnet de route ne doit pas nécessairement être emporté lors d’opérations particulières effectuées en Suisse (telles que vols d’instruction, de remorquage ou de travail).
 3 L’office prescrit dans les cas d’espèce les papiers de bord et les documents qui
 
 doivent se trouver à bord des aéronefs dont l’admission à la circulation n’est que
@@ -467,7 +496,7 @@ Art. 24
 
 Entretien suffisant comme condition de la mise en circulation
 
-1 Sous réserve de l’article 41, un aéronef ne sera mis en circulation que si:
+1 Sous réserve de l’art. 41, un aéronef ne sera mis en circulation que si:
 
 a.
 
@@ -489,12 +518,18 @@ les défauts constatés par l’office ont été corrigés dans le délai impart
 
 e.
 
-une attestation d’entretien valable et conforme à l’article 37 a été établie.
+une attestation d’entretien valable et conforme à l’art. 37 a été établie.
 
 2 Si les conditions de mise en circulation ne sont plus remplies, l’exploitant doit
 
 veiller à ce que les équipages en soient informés.
 3 Un élément d’aéronef ne peut être utilisé que si:
+
+7
+
+748.215.1
+
+Aviation
 
 a.
 
@@ -511,21 +546,17 @@ les défauts constatés par l’office ont été corrigés dans le délai impart
 
 d.
 
-une attestation d’entretien valable a été établie, dans la mesure où l’article 37
-le prescrit.
-7
-
-748.215.1
+une attestation d’entretien valable a été établie, dans la mesure où l’art. 37 le
+prescrit.
 
 Art. 25
-
-Aviation
 
 Principes d’entretien
 
 1 Les aéronefs et les éléments d’aéronef doivent être entretenus conformément aux
 
 documents d’entretien tenus à jour, qui sont nécessaires au maintien de la navigabilité ou de l’aptitude à l’emploi.
+
 2 Sont en particulier considérés comme des documents d’entretien nécessaires:
 
 a.
@@ -556,19 +587,19 @@ l’office.
 3 Si les documents d’entretien du détenteur du certificat de type se révèlent insuffi-
 
 sants, l’office peut exiger qu’ils soient modifiés ou complétés.
+
 4 Si aucun document d’entretien n’est disponible pour les travaux de réparation ou
 
 d’autres travaux d’entretien, l’exploitant doit exiger du détenteur du certificat de
-type des documents complémentaires. Si l’on ne peut les obtenir, les articles 42 à 47
+type des documents complémentaires. Si l’on ne peut les obtenir, les art. 42 à 47
 s’appliquent par analogie.
 Art. 26
 
 Consignes de navigabilité
 
-1 L’office peut édicter des consignes de navigabilité ou déclarer obligatoirement ap-
+1 L’office peut édicter des consignes de navigabilité ou déclarer obligatoirement
 
-plicables des consignes de navigabilité étrangères, afin de maintenir la navigabilité
-de certains aéronefs ou l’aptitude à l’emploi de certains éléments d’aéronef.
+applicables des consignes de navigabilité étrangères, afin de maintenir la navigabilité de certains aéronefs ou l’aptitude à l’emploi de certains éléments d’aéronef.
 2 Toute dérogation aux consignes de navigabilité requiert l’approbation de l’office.
 
 Art. 27
@@ -579,10 +610,15 @@ Nature des travaux d’entretien
 
 différence entre:
 a.
+8
 
 les travaux de gros entretien et l’entretien courant;
 
+Navigabilité des aéronefs
+
 b.
+
+748.215.1
 
 les travaux d’entretien et les travaux de préparation.
 
@@ -596,21 +632,17 @@ Montage d’éléments d’aéronef
 Lors des travaux d’entretien, seuls peuvent être montés les éléments d’aéronef qui
 sont certifiés pour le type d’aéronef en question et aptes à l’emploi (art. 15 et 18).
 
-8
-
-Navigabilité des aéronefs
-
-748.215.1
-
 Section 3
 Obligation d’annoncer les défaillances techniques et les défauts
 Art. 29
-1 L’équipage inscrit dans le carnet de route ou dans un document équivalent les dé-
+1 L’équipage inscrit dans le carnet de route ou dans un document équivalent les
 
-faillances techniques, les défauts ou les sollicitations anormales constatés lors de
+défaillances techniques, les défauts ou les sollicitations anormales constatés lors de
 l’exploitation de l’aéronef et les annonce sans retard à l’exploitant ou à l’organe
 qu’il a désigné. S’il n’a rien à signaler, il l’indique également.
-2 Lorsque le carnet de route n’est pas prescrit (art. 20, 3e al.) ou qu’il n’est pas emporté à bord (art. 22, 2e al.), l’exploitant veille à ce que les équipages soient dûment
+2 Lorsque le carnet de route n’est pas prescrit (art. 20, al. 3) ou qu’il n’est pas em-
+
+porté à bord (art. 22, al. 2), l’exploitant veille à ce que les équipages soient dûment
 informés des défaillances techniques, des défauts ou des sollicitations anormales
 ainsi que des travaux de remise en état.
 3 L’exploitant ou l’organe qu’il a désigné annonce sans retard à l’office les défaillances techniques, les défauts ou les sollicitations anormales. L’office édicte des directives à ce sujet (Communication technique, art. 50).
@@ -621,53 +653,47 @@ Section 1
 Exécution des travaux d’entretien
 Principe
 
-Art. 308
+Art. 3013
 Sous réserve de prescriptions plus sévères établies par le titulaire du certificat de
 type, l’autorisation pour l’exécution et l’attestation de travaux d’entretien est régie
 par les art. 31 à 35.
 
-Section 29
+13
+
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises
+d’entretien d’aéronefs (RS 748.127.4).
+
+9
+
+748.215.1
+
+Section 214
+
+Aviation
 
 Aéronefs utilisés pour les vols commerciaux
 
 Art. 31
 1 Seules les entreprises d’entretien habilitées selon l’ordonnance 1 du 20 octobre
 
-1995 sur les entreprises d’entretien d’aéronefs (OJAR-145)10 peuvent effectuer ou
+1995 sur les entreprises d’entretien d’aéronefs (OJAR-145)15 peuvent effectuer ou
 attester les travaux d’entretien sur les aéronefs qui sont utilisés conformément à
 l’ordonnance du 8 septembre 1997 sur l’exploitation d’avions dans le transport
-commercial (OJAR-OPS 1)11.
+commercial (OJAR-OPS 1)16.
+
 2 Seules les entreprises d’entretien habilitées selon l’OJAR-145 peuvent effectuer ou
 
 attester les travaux d’entretien sur les hélicoptères qui sont utilisés pour le transport
-
-8
-9
-10
-11
-
-Nouvelle teneur selon le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises
-d'entretien d'aéronefs (RS 748.127.4).
-Nouvelle teneur selon le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises
-d'entretien d'aéronefs (RS 748.127.4).
-RS 748.127.3
-RS 748.127.8
-
-9
-
-748.215.1
-
-Aviation
-
 de personnes et de biens conformément à l’ordonnance du 23 novembre 1973 sur les
-règles d’exploitation dans le trafic aérien commercial (ORE I)12.
+règles d’exploitation dans le trafic aérien commercial (ORE I)17.
+
 3 Seules les entreprises d’entretien habilitées selon l’OJAR-145 ou selon l’ordon-
 
-nance 2 du 19 mars 2004 sur les entreprises d’entretien d’aéronefs (O 2 EEA)13
+nance 2 du 19 mars 2004 sur les entreprises d’entretien d’aéronefs (O 2 EEA)18
 peuvent effectuer ou attester les travaux d’entretien sur les aéronefs qui sont utilisés
 pour d’autres vols commerciaux que ceux mentionnées aux al. 1 et 2.
 
-Section 314
+Section 319
 
 Autres Aéronefs
 
@@ -675,24 +701,54 @@ Art. 32
 
 Avions et hélicoptères
 
-1 Seules les entreprises d’entretien habilitées selon l’OJAR-14515 peuvent effectuer
+1 Seules les entreprises d’entretien habilitées selon l’OJAR-14520 peuvent effectuer
 
 et attester les travaux d’entretien sur les avions dont la masse maximale au décollage
 est supérieure à 5700 kg ou sur les hélicoptères dont la masse maximale au décollage
 est supérieure à 3175 kg, classés dans la catégorie standard.
-2 Seules les entreprises d’entretien habilitées selon l’OJAR 145 ou l’O 2 EEA16 peuvent, sous réserve de l’al. 1, effectuer et attester les travaux d’entretien sur les aéronefs et les hélicoptères qui sont utilisés régulièrement à des fins d’instruction.
+
+2 Seules les entreprises d’entretien habilitées selon l’OJAR 145 ou l’O 2 EEA21 peu-
+
+vent, sous réserve de l’al. 1, effectuer et attester les travaux d’entretien sur les aéronefs et les hélicoptères qui sont utilisés régulièrement à des fins d’instruction.
 L’office édicte des directives à ce sujet.
 3 Les travaux d’entretien sur les autres avions et hélicoptères peuvent être effectuées
 
 ou attestés par:
 a.
 
+14
+15
+16
+17
+18
+19
+20
+21
+22
+
+10
+
 le personnel d’entretien d’aéronefs pour autant qu’il y soit habilité par
 l’ordonnance du 25 août 2000 sur les licences du personnel préposé à
-l’entretien des aéronefs (OJAR-66)17 ou par l’ordonnance du 25 août 2000
-sur le personnel préposé à l’entretien des aéronefs (OPEA)18 et qu’il dispose
-des documents d’entretien, de l’outillage et des équipements nécessaires;
+l’entretien des aéronefs (OJAR-66)22 ou par l’ordonnance du 25 août 2000
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises
+d’entretien d’aéronefs (RS 748.127.4).
+RS 748.127.3
+RS 748.127.8
+RS 748.127.1
+RS 748.127.4
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises
+d’entretien d’aéronefs (RS 748.127.4).
+RS 748.127.3
+RS 748.127.4
+RS 748.127.22
 
+Navigabilité des aéronefs
+
+748.215.1
+
+sur le personnel préposé à l’entretien des aéronefs (OPEA)23 et qu’il dispose
+des documents d’entretien, de l’outillage et des équipements nécessaires;
 b.
 
 les entreprises d’entretien pour autant qu’elles y soient habilitées par
@@ -703,39 +759,13 @@ c.
 les entreprises de construction pour autant qu’elles y soient habilitées par le
 règlement JAR 21.
 
-Art. 3319
+Art. 3324
 
 Planeurs, motoplaneurs, dirigeables et ballons libres
 
 1 Les travaux d’entretien sur les planeurs, motoplaneurs, dirigeables et ballons libres
 
 peuvent être exécutés ou attestés par:
-12
-13
-14
-15
-16
-17
-18
-19
-
-10
-
-RS 748.127.1
-RS 748.127.4
-Nouvelle teneur selon le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises
-d'entretien d'aéronefs (RS 748.127.4).
-RS 748.127.3
-RS 748.127.4
-RS 748.127.22
-RS 748.127.2
-Nouvelle teneur selon le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises
-d'entretien d'aéronefs (RS 748.127.4).
-
-Navigabilité des aéronefs
-
-748.215.1
-
 a.
 
 l’exploitant pour autant qu’il dispose des connaissances techniques, des
@@ -744,13 +774,13 @@ documents d’entretien, de l’outillage et des installations nécessaires;
 b.
 
 le personnel d’entretien d’aéronefs pour autant qu’il y soit habilité par
-l’OJAR-6620 ou l’OPEA21 et qu’il dispose des documents d’entretien, de
+l’OJAR-6625 ou l’OPEA26 et qu’il dispose des documents d’entretien, de
 l’outillage et des équipements nécessaires;
 
 c.
 
 les entreprises d’entretien pour autant qu’elles y soient habilitées par l’O 2
-EEA22;
+EEA27;
 
 d.
 
@@ -759,8 +789,8 @@ règlement JAR 21.
 
 2 L’art. 34, al. 2 et 4, s’applique par analogie.
 
-Section 4 ...23
-Art. 3424
+Section 4 ...28
+Art. 3429
 
 Cas particuliers
 
@@ -768,34 +798,29 @@ Cas particuliers
 
 nef de la catégorie spéciale à exécuter et à attester personnellement certains travaux
 d’entretien courant sur son aéronef. L’office édicte des directives à ce sujet.
-2 Il peut, à titre exceptionnel, autoriser un exploitant selon l’al. 1 à exécuter égale-
 
-ment certains travaux de gros entretien. Ceux-ci doivent être surveillés et attestés par
+2 Il peut, à titre exceptionnel, autoriser un exploitant selon l’al. 1 à exécuter également certains travaux de gros entretien. Ceux-ci doivent être surveillés et attestés par
 une entreprise d’entretien, un contrôleur d’aéronefs ou un spécialiste habilités à cet
 effet.
-3 Si l’exploitant a construit lui-même un aéronef de la catégorie spéciale, il est habi-
 
-lité à exécuter et à attester personnellement les travaux d’entretien selon les documents d’entretien. Les attestations sont valables aussi longtemps que l’aéronef est
-certifié dans la catégorie spéciale.
-4 La personne responsable de l’entretien d’un aéronef de la catégorie spéciale, sous-
-
-catégorie «historique», doit être nommée par l’exploitant et annoncée à l’office. Elle
-est habilitée à effectuer, surveiller et attester les travaux d’entretien.
-5 L’office peut retirer l’autorisation à la personne concernée s’il constate des carences dans l’entretien décrit aux al. 1 à 3.
-
-20
-21
-22
 23
 24
+25
+26
+27
+28
+29
 
+RS 748.127.2
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises
+d’entretien d’aéronefs (RS 748.127.4).
 RS 748.127.22
 RS 748.127.2
 RS 748.127.4
-Abrogé par le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises d'entretien
-d'aéronefs (RS 748.127.4).
-Nouvelle teneur selon le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises
-d'entretien d'aéronefs (RS 748.127.4).
+Abrogé par le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises d’entretien
+d’aéronefs (RS 748.127.4).
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises
+d’entretien d’aéronefs (RS 748.127.4).
 
 11
 
@@ -803,8 +828,22 @@ d'entretien d'aéronefs (RS 748.127.4).
 
 Aviation
 
-Section 5 ...25
-Art. 3526
+3 Si l’exploitant a construit lui-même un aéronef de la catégorie spéciale, il est habi-
+
+lité à exécuter et à attester personnellement les travaux d’entretien selon les documents d’entretien. Les attestations sont valables aussi longtemps que l’aéronef est
+certifié dans la catégorie spéciale.
+
+4 La personne responsable de l’entretien d’un aéronef de la catégorie spéciale, sous-
+
+catégorie «historique», doit être nommée par l’exploitant et annoncée à l’office. Elle
+est habilitée à effectuer, surveiller et attester les travaux d’entretien.
+
+5 L’office peut retirer l’autorisation à la personne concernée s’il constate des caren-
+
+ces dans l’entretien décrit aux al. 1 à 3.
+
+Section 5 ...30
+Art. 3531
 
 Eléments d’aéronef
 
@@ -818,26 +857,44 @@ Travaux d’entretien à l’étranger
 Art. 36
 1 A l’étranger, seules les entreprises titulaires de la licence d’entreprise d’entretien
 
-selon le règlement JAR 14527 peuvent exécuter et attester des travaux d’entretien sur
+selon le règlement JAR 14532 peuvent exécuter et attester des travaux d’entretien sur
 des aéronefs affectés au trafic commercial et sur des éléments destinés à être montés
 sur de tels aéronefs.
 2 A titre exceptionnel, l’office peut, dans le cadre du règlement JAR 145, autoriser
 
-les entreprises sises à l’étranger qui ne sont pas titulaires de la licence selon ce règlement à exécuter et à attester des travaux d’entretien sur des aéronefs affectés au
+les entreprises sises à l’étranger qui ne sont pas titulaires de la licence selon ce
+règlement à exécuter et à attester des travaux d’entretien sur des aéronefs affectés au
 trafic commercial ou sur des éléments destinés à être montés sur de tels aéronefs.
+
 3 Les travaux d’entretien sur des aéronefs affectés au trafic non commercial et sur
 
 des éléments destinés à être montés sur de tels aéronefs ne peuvent être exécutés et
 attestés à l’étranger que par des entreprises de construction ou d’entretien reconnues
 comme telles par l’autorité aéronautique compétente.
 4 Si des travaux d’entretien sont confiés à des entreprises étrangères de construction
-ou d’entretien, l’exploitant doit exiger que:
 
+ou d’entretien, l’exploitant doit exiger que:
 a.
+
+30
+31
+32
+
+12
 
 les documents déterminants soient utilisés (art. 25);
 
+Abrogé par le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises d’entretien
+d’aéronefs (RS 748.127.4).
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises
+d’entretien d’aéronefs (RS 748.127.4).
+Joint Aviation Requirements on Approved Maintenance Organisations.
+
+Navigabilité des aéronefs
+
 b.
+
+748.215.1
 
 les attestations et les rapports de travail requis soient établis conformément
 aux prescriptions suisses (art. 37 et 38).
@@ -846,13 +903,6 @@ aux prescriptions suisses (art. 37 et 38).
 6 Si l’office constate des carences dans les travaux d’entretien qui ont été exécutés à
 
 l’étranger, il peut décider que:
-
-25
-26
-27
-
-12
-
 a.
 
 l’aéronef ne pourra être remis en circulation ou l’élément d’aéronef réutilisé
@@ -862,16 +912,6 @@ d’entretien requis;
 b.
 
 de tels travaux ne seront plus confiés à l’entreprise étrangère d’entretien concernée.
-
-Abrogé par le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises d'entretien
-d'aéronefs (RS 748.127.4).
-Nouvelle teneur selon le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises
-d'entretien d'aéronefs (RS 748.127.4).
-Joint Aviation Requirements on Approved Maintenance Organisations.
-
-Navigabilité des aéronefs
-
-748.215.1
 
 Section 7
 
@@ -915,15 +955,26 @@ un élément d’aéronef qui n’est pas destiné au montage immédiat n’a pa
 entreposé correctement ou entretenu dans la mesure nécessaire.
 
 5 L’attestation d’entretien ne doit pas être délivrée en cas de non-conformité connue
+mettant gravement en danger la sécurité du vol.33
 
-mettant gravement en danger la sécurité du vol.28
+33
+
+Introduit par le ch. 3 de l’annexe 2 à l’O 2 du 19 mars 2004 sur les entreprises d’entretien
+d’aéronefs (RS 748.127.4).
+
+13
+
+748.215.1
 Art. 38
+
+Aviation
 
 Rapports de travail
 
-1 Un rapport de travail est établi et remis à l’office à l’issue des travaux de gros en-
+1 Un rapport de travail est établi et remis à l’office à l’issue des travaux de gros
 
-tretien effectués sur les aéronefs et après des changements de moteurs ou d’hélices.
+entretien effectués sur les aéronefs et après des changements de moteurs ou d’hélices.
+
 2 Dans les autres cas, l’office édicte des directives complémentaires sur l’établisse-
 
 ment de rapports de travail ainsi que sur la forme et la conservation des rapports
@@ -938,19 +989,7 @@ précise à l’issue des travaux d’entretien.
 2 L’office peut ordonner la pesée de l’aéronef ou y procéder lui-même, indépen-
 
 damment des travaux d’entretien.
-
-28
-
-Introduit par le ch. 3 de l'annexe 2 à l'O 2 du 19 mars 2004 sur les entreprises d'entretien
-d'aéronefs (RS 748.127.4).
-
-13
-
-748.215.1
-
 Art. 40
-
-Aviation
 
 Vol de contrôle
 
@@ -964,9 +1003,7 @@ Section 8
 Vol de transfert d’un aéronef endommagé
 
 Art. 41
-1 Si la navigabilité d’un aéronef est compromise à la suite de dommages, de pertur-
-
-bations techniques, de sollicitations anormales ou pour d’autre motifs et qu’il est
+1 Si la navigabilité d’un aéronef est compromise à la suite de dommages, de perturbations techniques, de sollicitations anormales ou pour d’autre motifs et qu’il est
 impossible de procéder aux réparations nécessaires sur place, l’office peut, sur la
 base d’une déclaration d’aptitude au vol, autoriser le transfert de l’aéronef à un autre
 endroit en vue de sa remise en état. L’autorisation peut être assortie de conditions.
@@ -984,9 +1021,16 @@ d’entretien ou de transport aérien.
 3 D’éventuelles dispositions plus sévères du manuel de vol de l’aéronef (AFM) ou
 
 du manuel d’exploitation (FOM) sont réservées.
+
 4 L’office peut édicter des directives sur la forme et le contenu de la déclaration
 
 (Communication technique, art. 50).
+
+14
+
+Navigabilité des aéronefs
+
+748.215.1
 
 Chapitre 8 Modifications
 Section 1
@@ -997,15 +1041,9 @@ Art. 42
 
 leurs moteurs et hélices sont approuvées conformément au règlement JAR 21 dans la
 mesure où la certification a eu lieu conformément à celui-ci.
-2 Les articles 43 à 48 sont applicables par analogie si le règlement JAR 21 renvoie à
+2 Les art. 43 à 48 sont applicables par analogie si le règlement JAR 21 renvoie à une
 
-une procédure nationale pour l’approbation de modifications effectuées sur les aéronefs.
-
-14
-
-Navigabilité des aéronefs
-
-748.215.1
+procédure nationale pour l’approbation de modifications effectuées sur les aéronefs.
 
 Section 2
 Modifications d’aéronefs et d’éléments d’aéronef qui ne sont pas
@@ -1018,9 +1056,11 @@ Obligation d’approuver
 
 ment d’aéronef spécifiés qui ne relèvent pas du règlement JAR 21 sont, avant leur
 exécution, soumises à l’office pour approbation, avec les documents requis.
+
 2 Les modifications mineures d’un aéronef ou d’un élément d’aéronef spécifiés ne
 
 requièrent aucune approbation.
+
 3 L’office fixe dans les cas d’espèce les modifications d’aéronefs de la catégorie spé-
 
 ciale et de leurs moteurs et hélices qui doivent être approuvées.
@@ -1030,12 +1070,13 @@ Modification du type
 
 1 L’office désigne les documents requis en cas de modification du type.
 2 En cas de modification majeure du type, l’office atteste dans un certificat étendu de
-
 type ou dans un certificat supplémentaire de type que les exigences de navigabilité
 sont satisfaites.
 3 L’office peut reconnaître les certificats étendus ou supplémentaires de type établis
+
 par une autorité aéronautique étrangère.
-4 Les articles 9 et 10 s’appliquent par analogie à la procédure d’octroi d’un certificat
+
+4 Les art. 9 et 10 s’appliquent par analogie à la procédure d’octroi d’un certificat
 
 étendu ou supplémentaire de type ainsi qu’à la reconnaissance d’un certificat étranger.
 Art. 45
@@ -1047,7 +1088,12 @@ Modifications majeures
 définit les exigences de navigabilité et les documents de preuve requis.
 2 L’office confirme que les exigences de navigabilité sont satisfaites.
 
+15
+
+748.215.1
 Art. 46
+
+Aviation
 
 Modifications mineures
 
@@ -1057,20 +1103,14 @@ Art. 47
 Directives
 
 L’office édicte des directives définissant les modifications majeures et les modifications mineures (Communications technique, art. 50).
-
-15
-
-748.215.1
-
 Art. 48
-
-Aviation
 
 Habilitation à effectuer des modifications
 
-1 Les articles 30 à 40 s’appliquent par analogie à l’habilitation à effectuer des tra-
+1 Les art. 30 à 40 s’appliquent par analogie à l’habilitation à effectuer des travaux de
 
-vaux de modification et à l’attestation de leur exécution.
+modification et à l’attestation de leur exécution.
+
 2 Un rapport de travail doit être remis à l’office à l’issue des travaux, qu’il s’agisse
 
 de modifications majeures ou mineures.
@@ -1090,13 +1130,12 @@ Art. 50
 
 Communications techniques
 
-1 L’office édicte sous forme de communications techniques des instructions, des di-
+1 L’office édicte sous forme de communications techniques des instructions, des
 
-rectives et des communications sur la conception, la certification, la construction et
-l’entretien des aéronefs et des éléments d’aéronef.
-2 Les
+directives et des communications sur la conception, la certification, la construction
+et l’entretien des aéronefs et des éléments d’aéronef.
+2 Les communications techniques peuvent être consultées ou obtenues auprès de
 
-communications techniques peuvent être consultées ou obtenues auprès de
 l’office.
 
 3 La liste des instructions figurant dans les communications techniques est annexée à
@@ -1110,6 +1149,13 @@ Consignes de navigabilité
 
 latives périodiques de celles-ci aux entreprises suisses d’entretien ou de construction
 ainsi que, sur demande, aux contrôleurs, aux mécaniciens ou aux spécialistes qui ne
+
+16
+
+Navigabilité des aéronefs
+
+748.215.1
+
 travaillent pas dans une entreprise d’entretien. Les exploitants inscrits dans le registre matricule des aéronefs reçoivent les consignes de navigabilité concernant la cellule, les moteurs et les hélices ainsi que, une fois par année, une liste récapitulative.
 2 L’exploitant peut obtenir les consignes de navigabilité concernant les accessoires
 
@@ -1119,15 +1165,10 @@ navigabilité concernant les accessoires.
 3 Il incombe à l’exploitant d’un aéronef ou à la personne chargée de l’entretien de se
 
 procurer les documents nécessaires à l’exécution des consignes de navigabilité.
-16
-
-Navigabilité des aéronefs
-
-748.215.1
 
 Chapitre 11 Retrait de certificats et d’autorisations
 Art. 52
-En vertu de l’article 92 LA, l’office peut retirer les certificats, les autorisations et les
+En vertu de l’art. 92 LA, l’office peut retirer les certificats, les autorisations et les
 licences, ou en limiter la portée, si les conditions qui prévalaient lors de l’octroi ne
 sont plus remplies.
 
@@ -1136,30 +1177,22 @@ Art. 53
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 juillet 198529 concernant l’admission et l’entretien des aéronefs
+L’ordonnance du 8 juillet 198534 concernant l’admission et l’entretien des aéronefs
 est abrogée.
 Art. 54
 
 Modification du droit en vigueur
 
-L’ordonnance du 5 février 198830 concernant les entreprises de construction d’aéronefs est modifiée comme il suit:
-Art. 1er, 2e al.
+L’ordonnance du 5 février 198835 concernant les entreprises de construction d’aéronefs est modifiée comme il suit:
+Art. 1, al. 2
 Abrogé
-Art. 2, 1er al.
-...
-Art. 4, 1er al.
-...
-Art. 55
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1996.
-
-29
-30
+34
+35
 
 [RO 1985 1567, 1993 2322, 1994 3076 art. 22 ch. 2, 1995 125]
-RS 748.127.5. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 748.127.5. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 17
 
@@ -1167,8 +1200,23 @@ RS 748.127.5. Les modifications mentionnées ci-dessous sont insérées dans lad
 
 Aviation
 
-Annexe31
-(art. 50, 3e al.)
+Art. 2, al. 1
+...
+Art. 4, al. 1
+...
+Art. 55
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1996.
+
+18
+
+Navigabilité des aéronefs
+
+748.215.1
+Annexe36
+(art. 50, al. 3)
 
 Liste des Communications Techniques (CT–I)
 (Etat au 1er janv. 1998)
@@ -1177,6 +1225,9 @@ publication
 
 Contenu
 
+Date de
+l’édition
+
 02.001–60
 02.020–10
 02.020–30
@@ -1184,60 +1235,45 @@ Contenu
 02.020–40
 
 Aéronefs-amateurs
-30. 11. 1987
 Travaux d’entretien minimaux
-30. 11. 1987
 Temps d’exploitation
-31. 03. 1993
 Travaux d’entretien, tolérances admises
-31. 03. 1993
 Grands et petits travaux d’entretien (avec
-31. 03. 1993
 annexe 1)
-Aéronefs de catégorie spéciale, sous-cat. «histori01. 03. 1990
-que»
+Aéronefs de catégorie spéciale, sous-cat.
+«historique»
 Aéronefs de voltige aérienne
-01. 03. 1991
 Exigences minimales/admission d’hélicoptères
-30. 11. 1987
 aux décollages par brouillard au sol ou brouillard
 élevé
 Equipement minimal pour vol de nuit
-15. 11. 1996
 Admission au vol de virtuosité
-31. 03. 1993
-Vol dans les nuages avec les planeurs et motopla30. 11. 1990
-neurs
+Vol dans les nuages avec les planeurs et motoplaneurs
 Exigences minimales pour avions remorqueurs
-01. 03. 1990
 Crochets de remorquage et de treuillage
-31. 05. 1988
 Prescriptions de résistance/avions remorqueurs
-31. 08. 1976
 Papiers de bord/dossier technique pour planeurs
-28. 12. 1973
 Papiers de bord/dossier technique pour ballons
-30. 04. 1982
 libres
 Charge électrostatique des enveloppes de ballons
-29. 02. 1980
 à gaz
 Bouteilles de gaz propane/certification et
-15. 12. 1992
 examen
-Manière d’assurer les cordes des panneaux de dégon- 30. 09. 1971
-flement et des panneaux de dégonflement
+Manière d’assurer les cordes des panneaux de
+dégonflement et des panneaux de dégonflement
 de secours des ballons
 Prescriptions d’entretien spéciales pour moteurs
-31. 03. 1993
 Potentiels calendaires applicables aux moteurs à
-31. 03. 1997
 pistons Lycoming
 Potentiels calendaires applicables aux moteurs à
-31. 03. 1997
 pistons installés dans les motoplaneurs à groupe
 moto-propulseur escamotable (avec annexe 1)
-Admission des récepteurs ILS (LOC), VOR et VHF 01. 08. 1996
+
+30. 11. 1987
+30. 11. 1987
+31. 3. 1993
+31. 3. 1993
+31. 3. 1993
 
 02.030–20
 02.030–21
@@ -1256,63 +1292,80 @@ Admission des récepteurs ILS (LOC), VOR et VHF 01. 08. 1996
 15.000–90
 15.010–91
 15.010–93
-20.000–11
-31
 
-18
+36
 
-Date de
-l’édition
+1. 3. 1990
+1. 3. 1991
+30. 11. 1987
+15. 11. 1996
+31. 3. 1993
+30. 11. 1990
+1. 3. 1990
+31. 5. 1988
+31. 8. 1976
+28. 12. 1973
+30. 4. 1982
+29. 2. 1980
+15. 12. 1992
+30. 9. 1971
+31. 3. 1993
+31. 3. 1997
+31. 3. 1997
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAC du 17 oct. 1997, en vigueur depuis
 le 1er janv. 1998 (RO 1997 2443).
 
-Navigabilité des aéronefs
+19
 
 748.215.1
+
+Aviation
 
 No de la
 publication
 
 Contenu
 
-Date de
-l’édition
-
+20.000–11
 20.010–70
 20.015–15
 
+Admission des récepteurs ILS (LOC), VOR et VHF 1. 8. 1996
 Prises de pression statique (avec annexes I et II)
-01. 08. 1990
-Certification des hélicoptères pour le vol aux instru- 28. 02. 1989
-ments (IFR) (avec annexe A)
-Examen périodique des altimètres, codeurs d’altitude 01. 05. 1994
+1. 8. 1990
+Certification des hélicoptères pour le vol aux
+28. 2. 1989
+instruments (IFR) (avec annexe A)
+Examen périodique des altimètres, codeurs d’altitude 1. 5. 1994
 et dispositifs de prise de la pression statique
-Examen périodique des systèmes de compas magné- 31. 03. 1997
-tiques
+Examen périodique des systèmes de compas
+31. 3. 1997
+magnétiques
 Emetteurs-récepteurs de communication (VHF–
 15. 11. 1996
 COM)
 Emetteurs-récepteurs de communication VHF
-01. 08. 1990
+1. 8. 1990
 Transpondeurs
-28. 04. 1995
+28. 4. 1995
 Emetteurs de secours
-01. 07. 1995
+1. 7. 1995
 Exigences techniques/équipements RNAV et
-28. 02. 1989
+28. 2. 1989
 FMS
 Certificats de type pour les parachutes de
 31. 10. 1974
 sauvetage
-Exigences particulières d’entretien des équipements 28. 04. 1995
+Exigences particulières d’entretien des équipements 28. 4. 1995
 de secours
 Prescriptions d’entretien spéciales pour hélices
-31. 03. 1993
-Emploi de l’essence pour automobiles dans les aéro- 31. 05. 1983
-nefs
+31. 3. 1993
+Emploi de l’essence pour automobiles dans les
+31. 5. 1983
+aéronefs
 Réparations par soudure sur les aéronefs
-01. 05. 1986
+1. 5. 1986
 Traitement des surfaces de pièces d’acier
 31. 10. 1974
 
@@ -1330,10 +1383,7 @@ Traitement des surfaces de pièces d’acier
 73.200–10
 73.405–05
 
-19
-
-748.215.1
-
 20
 
-Aviation
+Date de
+l’édition
