@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20011101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20011101-it-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20031001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 9 ottobre 2001)
+del 17 novembre 1997 (Stato 9 settembre 2003)
 
 La Commissione federale delle comunicazioni,
 visti gli articoli 5 capoverso 2 e 28 capoverso 4 della legge del 30 aprile 19971
@@ -144,9 +144,9 @@ Art. 7
 
 Obblighi dei fornitori di servizi di telecomunicazione
 
-1 I fornitori di servizi di telecomunicazione che offrono la portabilità dei numeri de-
+1 I fornitori di servizi di telecomunicazione che offrono la portabilità dei numeri
 
-vono garantire l’indicazione del numero di chiamata del chiamante e l’indicazione
+devono garantire l’indicazione del numero di chiamata del chiamante e l’indicazione
 del numero di collegamento del chiamato.
 2 I numeri di selezione diretta di un utente possono essere trasferiti solo nella loro
 
@@ -189,7 +189,8 @@ Art. 11
 
 Selezione non valida da parte dell’utilizzatore
 
-Nel caso componga un codice di selezione non valido, l’utilizzatore deve essere immediatamente avvertito.
+Nel caso componga un codice di selezione non valido, l’utilizzatore deve essere
+immediatamente avvertito.
 6
 
 L’obbligo di garantire la libera scelta del fornitore di collegamenti internazionali in modo
@@ -234,11 +235,11 @@ per ogni chiamata, non appena la presente ordinanza entra in vigore;
 b.8 in modo prestabilito, per quanto concerne il servizio telefonico pubblico fisso, a partire dal 1° settembre 1998 per il 50 per cento dei loro utenti e a partire dal 1° gennaio 1999 per tutti i loro utenti, ad eccezione degli utenti della
 Swisscom collegati a un commutatore di tipo Alcatel S12, i quali dovranno
 disporre di questa funzione al più tardi entro il 1° aprile 1999.
-3 I fornitori di servizi di telecomunicazione, che hanno l’obbligo di assicurare la li-
+3 I fornitori di servizi di telecomunicazione, che hanno l’obbligo di assicurare la
+libera scelta dei fornitori di servizi secondo il capoverso 2 lettera b, devono informare entro il 31 marzo 1998 i fornitori di collegamenti nazionali e internazionali nonché l’Ufficio federale circa il loro piano di messa in servizio della libera scelta del
+fornitore di servizi. Tali informazioni contengono, per il primo giorno dei mesi di
+settembre a dicembre 1998, l’indicazione dei gruppi di utenti interessati.
 
-bera scelta dei fornitori di servizi secondo il capoverso 2 lettera b, devono informare
-entro il 31 marzo 1998 i fornitori di collegamenti nazionali e internazionali nonché
-l’Ufficio federale circa il loro piano di messa in servizio della libera scelta del fornitore di servizi. Tali informazioni contengono, per il primo giorno dei mesi di settembre a dicembre 1998, l’indicazione dei gruppi di utenti interessati.
 Art. 15
 
 Entrata in vigore
@@ -266,13 +267,13 @@ numeri tra fornitori di servizi di telecomunicazione
 (5a edizione)
 Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta
 del fornitore di collegamenti nazionali e internazionali
-(4a edizione)
+(5e edizione)
 
 9
 
 Il testo delle appendici modificate non è pubblicato né nella RU né nella RS. Può essere
-ottenuto presso l'Ufficio federale delle comunicazioni, rue de l’Avenir 44,
-casella postale 1003, 2501 Bienne (vedi RU 2001 1652 2432).
+ottenuto presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44,
+casella postale 1003, 2501 Bienne (vedi RU 2001 2432, 2003 3244).
 
 5
 
