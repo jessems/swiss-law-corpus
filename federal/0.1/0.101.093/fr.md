@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20030701-fr-pdf-a.pdf"
+version: "2004-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20040326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20040326-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Vilnius le 3 mai 2002
 Instrument de ratification déposé par la Suisse le 3 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2003
 
-(Etat le 19 août 2003)
+(Etat le 3 août 2004)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 convaincus que le droit de toute personne à la vie est une valeur fondamentale dans
@@ -35,7 +35,6 @@ mort2, signé à Strasbourg le 28 avril 1983, n’exclut pas la peine de mort po
 actes commis en temps de guerre ou de danger imminent de guerre;
 résolus à faire le pas ultime afin d’abolir la peine de mort en toutes circonstances,
 sont convenus de ce qui suit:
-
 Art. 1
 
 Abolition de la peine de mort
@@ -63,7 +62,6 @@ RS 0.101.06
 1
 
 0.101.093
-
 Art. 4
 
 Droits de l'homme et libertés fondamentales
@@ -73,19 +71,21 @@ Application territoriale
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, désigner le ou les territoires
 auxquels s’appliquera le présent Protocole.
 2. Tout Etat peut, à tout autre moment par la suite, par une déclaration adressée au
-Secrétaire général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans la déclaration. Le Protocole entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une
-période de trois mois après la date de réception de la déclaration par le Secrétaire
-général.
+Secrétaire général du Conseil de l’Europe, étendre l’application du présent Protocole
+à tout autre territoire désigné dans la déclaration. Le Protocole entrera en vigueur à
+l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de
+trois mois après la date de réception de la déclaration par le Secrétaire général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée ou modifiée, en ce qui concerne tout territoire désigné dans cette déclaration, par
-notification adressée au Secrétaire général. Le retrait ou la modification prendra effet le premier jour du mois qui suit l’expiration d’une période de trois mois après la
-date de réception de la notification par le Secrétaire général.
+notification adressée au Secrétaire général. Le retrait ou la modification prendra effet
+le premier jour du mois qui suit l’expiration d’une période de trois mois après la date
+de réception de la notification par le Secrétaire général.
 Art. 5
 
 Relations avec la Convention
 
 Les Etats Parties considèrent les art. 1 à 4 du présent Protocole comme des articles
-additionnels à la Convention, et toutes les dispositions de la Convention
-s’appliquent en conséquence.
+additionnels à la Convention, et toutes les dispositions de la Convention s’appliquent
+en conséquence.
 Art. 6
 
 Signature et ratification
@@ -138,8 +138,7 @@ d)
 
 tout autre acte, notification ou communication, ayant trait au présent Protocole.
 
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
-Protocole.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 Fait à Vilnius, le 3 mai 2002, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
@@ -150,99 +149,162 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application du Protocole, le 10 juillet 2003
+Champ d’application du Protocole, le 13 juillet 2004
 Etats parties
 
 Ratification
 
 Andorre
+Autriche
 Belgique
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
-Danemarka
-Géorgieb
+Danemark
+Groenland
+Iles Féroé
+Estonie
+Géorgie*
+Hongrie
 Irlande
 Liechtenstein
+Lituanie
+Macédoine
 Malte
+Portugal
 Roumanie
+Royaume-Uni* a
 Saint-Marin
+Serbie-et-Monténégro
+Slovénie
 Suède
 Suisse
 Ukraine
 
 26 mars
+12 janvier
 23 juin
+29 juillet
 13 février
 12 mars
 3 février
 28 novembre
+1er mai
+1er novembre
+25 février
 22 mai
+16 juillet
 3 mai
 5 décembre
+29 janvier
+13 juillet
 3 mai
+3 octobre
 7 avril
+10 octobre
 25 avril
+3 mars
+4 décembre
 22 avril
 3 mai
 11 mars
 
+*
+
 a
-b
 
 4
 
 Entrée en vigueur
 
 2003
+2004
+2003
 2003
 2003
 2003
 2003
 2002
+2004
+2003
+2004
+2003
 2003
 2002
 2002
+2004
+2004
 2002
 2003
+2003
+2003
+2003
+2004
 2003
 2003
 2002
 2003
 
 1er juillet
+1er mai
 1er octobre
+1er novembre
 1er juillet
 1er juillet
 1er juillet
 1er juillet
+1er mai
+1er novembre
+1er juin
 1er septembre
+1er novembre
 1er juillet
 1er juillet
+1er mai
+1er novembre
 1er juillet
+1er février
 1er août
+1er février
 1er août
+1er juillet
+1er avril
 1er août
 1er juillet
 1er juillet
 
 2003
+2004
 2003
 2003
 2003
 2003
 2003
 2003
+2004
+2003
+2004
 2003
 2003
 2003
 2003
+2004
+2004
 2003
+2004
+2003
+2004
+2003
+2004
+2004
 2003
 2003
 2003
 
-Le Protocole ne s’applique pas aux Iles Féroé et au Groenland.
+Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+Le Protocole s'applique à la zone métropolitaine de la Grande-Bretagne et d'Irlande
+du Nord.
