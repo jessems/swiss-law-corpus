@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010801-it-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 14 agosto 2001)
+del 7 dicembre 1998 (Stato 11 settembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -73,10 +73,9 @@ Sdoganamento elettronico
 1 Lo sdoganamento dei prodotti agricoli importati deve avvenire mediante elabora-
 
 zione dati elettronica.
-2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può con-
-
-cedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
+2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
 importazioni occasionali.
+
 Art. 4
 
 Invii
@@ -186,7 +185,6 @@ Condizione generale per l’attribuzione di quote di contingente
 doganale
 
 1 Le quote di contingente doganale possono essere attribuite a persone con domicilio
-
 o sede sul territorio doganale svizzero.
 2 Per l’attribuzione di una quota di contingente doganale è necessario un PGI.
 
@@ -202,11 +200,10 @@ quota di contingente doganale del titolare.
 2 L’accordo sull’utilizzazione deve avvenire prima dell’accettazione della dichiarazione doganale e deve essere annunciato per scritto all’Ufficio federale prima delle
 operazioni di sdoganamento.
 3 Nella dichiarazione doganale occorre riportare il numero di PGI della persona
-
 avente diritto a una quota di contingente doganale che importa il prodotto agricolo.
 4 Nell’attribuzione di quote di contingente doganale in funzione delle importazioni
-
 (cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere importato il prodotto agricolo, conformemente al capoverso 3.
+
 Art. 15
 
 Pubblicazione
@@ -316,14 +313,12 @@ prodotti specifici.
 Agricoltura
 
 3 Le esigenze qualitative sono rispettate quando i prodotti agricoli corrispondono ai
-
 criteri qualitativi formulati dalle ditte o delle organizzazioni che l’Ufficio federale ha
 incaricato della vigilanza.
 4 Un prodotto agricolo indigeno può essere oggetto una sola volta di una prestazione
 
 all’interno del Paese.
 5 Se l’importazione all’ADC è vincolata alla condizione che il titolare della quota di
-
 contingente doganale fornisca una prestazione all’interno del Paese entro una determinata quantità ed entro il periodo di contingentamento, l’importatore ha la possibilità di continuare ad importare prodotti agricoli all’ADC, anche se il contingente doganale è già esaminato.
 
 Sezione 4: Rinuncia alla ripartizione di contingenti doganali
@@ -431,9 +426,7 @@ Agricoltura
 
 fici centrali possono essere consultati per la rilevazione e la notifica di dati relativi
 alla situazione del mercato.
-2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed es-
-
-sere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
+2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
 Sezione 2: Tasse
 Art. 2910
@@ -457,7 +450,6 @@ Art. 33
 1 D’intesa con il Dipartimento federale delle finanze (Amministrazione federale
 delle dogane) il DFE adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
-
 federale, il DFE decide dell’applicazione.
 3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile ri-
 
@@ -584,8 +576,8 @@ che divergono dalla tariffa generale
 10
 
 Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato giusta il
-n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1° nov. 2000 (RU
-2000 2838), il n. I delle O dell’UFAG del 23 lug. 2001 (RU 2001 1904).
+n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1° nov. 2000
+(RU 2000 2838) e il n. I delle O dell’UFAG del 24 ago. 2001 (RU 2001 2189).
 
 916.01
 
@@ -1985,8 +1977,8 @@ per
 7.00 29.4
 5.00 21.0
 1.20 85.7
-0.00
 –
+0.00
 5.00 96.2
 7.00 31.8
 5.00 25.5
@@ -3062,6 +3054,7 @@ di dazio
 0713.4013
 0713.5013
 0713.9011
+0713.9092
 
 16.00
 15.00
@@ -3076,6 +3069,7 @@ di dazio
 0.35
 1.60
 17.00
+4.85
 
 0508.0091
 0708.9010
@@ -3090,6 +3084,7 @@ di dazio
 0713.4091
 0713.5014
 0713.9012
+0714.1010
 
 14.00
 17.00
@@ -3104,6 +3099,7 @@ di dazio
 16.00
 0.35
 1.70
+23.00
 
 0511.9110
 0709.9091
@@ -3118,6 +3114,7 @@ di dazio
 0713.4092
 0713.5091
 0713.9013
+0714.2010
 
 0.00
 21.00
@@ -3132,6 +3129,7 @@ di dazio
 4.85
 16.00
 0.35
+20.00
 
 0511.9911
 0712.9070
@@ -3146,6 +3144,7 @@ di dazio
 0713.5012
 0713.5092
 0713.9091
+0714.9010
 
 15.00
 21.00
@@ -3160,6 +3159,7 @@ di dazio
 16.00
 4.85
 17.00
+18.00
 
 20
 
@@ -3170,7 +3170,6 @@ Importazione di prodotti agricoli
 Voce di
 tariffa
 
-0713.9092
 0802.2110
 0802.3110
 0813.4081
@@ -3224,6 +3223,9 @@ tariffa
 1205.0054
 1206.0021
 1206.0027
+1206.0054
+1207.1021
+1207.1027
 
 Aliquota
 di dazio
@@ -3232,7 +3234,6 @@ di dazio
 Voce di
 tariffa
 
-4.85 0714.1010
 10.00 0802.2120
 10.00 0802.3120
 8.00 0813.4092
@@ -3245,25 +3246,25 @@ tariffa
 0.95 1004.0031
 4.00 1005.1000
 43.90 1005.9030
-5.00 1006.2010
-8.00 1006.4010
+15.00 * 1006.2010
+18.00 * 1006.4010
 16.00 1007.0040
 0.35 1008.2010
 0.95 1008.3030
 28.35 1008.9031
 20.00 1008.9071
 25.00 1102.1031
-16.00 1102.3021
+22.00 * 1102.3021
 25.00 1103.1111
-26.00 * 1103.1210
+29.00 * 1103.1210
 26.00 1103.1410
 26.00 1103.1991
-26.00 * 1103.2911
+29.00 * 1103.2911
 28.00 1104.1110
 27.00 1104.1911
 32.00 1104.2110
 23.00 1104.2310
-25.00 * 1104.2921
+28.00 * 1104.2921
 30.00 1104.3011
 92.60 1104.3070
 22.00 1105.1021
@@ -3286,6 +3287,9 @@ tariffa
 53.60 1205.0056
 1.10 1206.0023
 1.10 1206.0040
+60.20 1206.0056
+2.40 1207.1023
+2.40 1207.2010
 
 Aliquota
 di dazio
@@ -3294,16 +3298,15 @@ di dazio
 Voce di
 tariffa
 
-23.00 0714.2010
 4.40 0802.2210
 3.15 0802.3210
 8.00 0813.5012
 15.00 0901.9011
-21.00 * 1001.1050
-21.00 * 1001.9050
+24.00 * 1001.1050
+24.00 * 1001.9050
 21.00 1002.0050
-10.50 * 1003.0040
-21.00 * 1003.0080
+10.50 1003.0040
+21.00 1003.0080
 8.00 1004.0039
 49.00 1005.9010
 21.00 1005.9040
@@ -3315,7 +3318,7 @@ tariffa
 22.00 1008.9032
 0.60 1101.0012
 22.00 1102.2012
-16.00 1102.9012
+22.00 * 1102.9012
 4.85 1103.1112
 10.35 1103.1220
 4.85 1103.1420
@@ -3330,8 +3333,8 @@ tariffa
 22.00 1104.3081
 17.00 1105.2021
 22.00 1107.1011
-17.00 * 1107.2011
-19.00 * 1108.1110
+17.00 1107.2011
+19.00 1108.1110
 0.00 1108.1310
 3.00 1108.1911
 5.00 1108.2010
@@ -3341,13 +3344,16 @@ tariffa
 19.00 1202.2021
 1.15 1202.2027
 84.70 1203.0024
-9.00 1204.0021
+4.00 * 1204.0021
 0.10 1204.0027
 53.60 1205.0024
 11.00 1205.0051
 0.10 1205.0057
 60.00 1206.0024
 12.00 1206.0041
+1.10 1206.0057
+63.25 1207.1024
+6.00 1207.2021
 
 Aliquota
 di dazio
@@ -3356,36 +3362,35 @@ di dazio
 Voce di
 tariffa
 
-20.00 0714.9010
 13.00 0802.2220
 13.00 0802.3220
 15.00 0813.5021
 1.00 1001.1011
-2.10 * 1001.9011
-2.10 * 1002.0011
+2.40 * 1001.9011
+2.40 * 1002.0011
 2.10 1003.0010
-0.65 * 1003.0061
-3.15 * 1004.0010
+0.65 1003.0061
+3.15 1004.0010
 43.90 1004.0040
 0.85 1005.9021
 2.10 1006.1010
-6.00 1006.3010
-13.00 1007.0010
+16.00 * 1006.3010
+19.00 * 1007.0010
 0.95 1008.1030
 6.00 1008.2040
 0.50 1008.9013
 2.20 1008.9041
-26.00 * 1101.0031
+29.00 * 1101.0031
 24.00 1102.2021
 25.00 1102.9021
-26.00 * 1103.1191
+29.00 * 1103.1191
 23.00 1103.1310
-17.00 1103.1911
+23.00 * 1103.1911
 28.00 1103.2110
 26.00 1103.2991
-26.00 * 1104.1210
-26.00 * 1104.1991
-22.00 * 1104.2210
+26.00 1104.1210
+29.00 * 1104.1991
+22.00 1104.2210
 26.00 1104.2911
 11.00 1104.2991
 74.10 1104.3021
@@ -3410,12 +3415,14 @@ tariffa
 0.10 1206.0010
 51.25 1206.0026
 1.20 1206.0053
+1.20 1207.1010
+56.20 1207.1026
+0.10 1207.2023
 
 Aliquota
 di dazio
 [1]
 
-18.00
 4.40
 3.15
 15.00
@@ -3423,7 +3430,7 @@ di dazio
 46.00
 61.00
 56.50
-11.95 *
+11.95
 48.00
 16.00
 9.45
@@ -3434,7 +3441,7 @@ di dazio
 0.20
 62.00
 0.95
-23.00 *
+26.00 *
 24.00
 25.00
 38.00
@@ -3450,8 +3457,8 @@ di dazio
 34.60
 10.35
 20.00
-16.00 *
-18.00 *
+16.00
+18.00
 0.00
 0.00
 5.00
@@ -3469,6 +3476,9 @@ di dazio
 6.00
 1.00
 67.45
+9.00
+2.20
+29.00
 
 21
 
@@ -3477,9 +3487,6 @@ di dazio
 Voce di
 tariffa
 
-1206.0054
-1207.1021
-1207.1027
 1207.2024
 1207.3021
 1207.3027
@@ -3536,9 +3543,6 @@ di dazio
 Voce di
 tariffa
 
-60.20 1206.0056
-2.40 1207.1023
-2.40 1207.2010
 21.80 1207.2026
 0.10 1207.3023
 0.10 1207.4010
@@ -3559,7 +3563,7 @@ tariffa
 0.00 1502.0012
 0.00 1504.2010
 19.00 1506.0011
-0.00 * 1507.9011
+0.00 1507.9011
 40.00 1508.9091
 0.00 1511.1010
 0.00 1512.1911
@@ -3571,7 +3575,7 @@ tariffa
 11.00 1516.2010
 20.00 1518.0081
 0.00 1702.4011
-4.00 1802.0010
+0.00 * 1802.0010
 0.00 2102.2021
 27.00 2301.2010
 17.00 2302.3021
@@ -3593,9 +3597,6 @@ di dazio
 Voce di
 tariffa
 
-1.10 1206.0057
-63.25 1207.1024
-6.00 1207.2021
 0.10 1207.2027
 65.15 1207.3024
 15.00 1207.4021
@@ -3616,16 +3617,16 @@ tariffa
 0.00 1502.0019
 0.00 1504.3010
 0.00 1506.0012
-45.00 * 1507.9091
+45.00 1507.9091
 16.00 1509.1010
-4.00 1511.9011
+0.00 * 1511.9011
 26.00 1512.1991
 0.00 1513.1911
 28.00 1513.2991
 0.00 1515.1910
 0.00 1515.4010
 0.00 1515.9011
-27.00 1517.1010
+19.00 * 1517.1010
 16.00 1518.0098
 0.00 1702.6022
 0.00 1905.9021
@@ -3653,13 +3654,6 @@ di dazio
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
-1.20 1207.1010
-56.20 1207.1026
-0.10 1207.2023
 0.10 1207.3010
 57.90 1207.3026
 0.10 1207.4023
@@ -3680,9 +3674,9 @@ di dazio
 21.00 1503.0010
 0.00 1505.1010
 13.00 1506.0019
-21.00 * 1508.1010
+21.00 1508.1010
 0.00 1509.9010
-27.00 1511.9091
+21.00 * 1511.9091
 2.00 1512.2110
 28.00 1513.1991
 16.00 1514.1010
@@ -3706,9 +3700,10 @@ di dazio
 31.00 3823.1110
 28.00 3824.9021
 
-9.00
-2.20
-29.00
+Aliquota
+di dazio
+[1]
+
 17.00
 0.10
 72.40
@@ -3731,7 +3726,7 @@ di dazio
 34.00
 0.00
 16.00
-17.00
+11.00 *
 0.00
 16.00
 0.00
@@ -5027,8 +5022,8 @@ Topinambur
 0714.
 
 16
-17
 
+17
 18
 
 Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
