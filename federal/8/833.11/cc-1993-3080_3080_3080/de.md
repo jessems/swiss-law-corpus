@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20010101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 28. Dezember 2000)
+vom 10. November 1993 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 108 des Bundesgesetzes vom 19. Juni 19921 über die
@@ -136,28 +136,26 @@ Militärtechnische Vorbildung
 
 Als Teilnehmer an der militärtechnischen Vorbildung im Sinne von Artikel 1 Absatz 1 Buchstabe g Ziffer 1 des Gesetzes gilt, wer bei folgenden Kursen zugelassen
 ist oder als Leiter, Funktionär oder Hilfsperson mitwirkt an:
+a.
 
 12
 13
 14
+
 15
 16
 17
 
 2
 
-a.
-
 Kursen für vordienstliche Schiessausbildung (Jungschützenkurse);
-
-b.
-
-Kursen für die Flugzeugerkennung;
 
 Fassung gemäss Ziff. I der V vom 23. Juni 1999 (AS 1999 2172).
 SR 510.10
-SR 512.41
-SR 510.22
+[AS 1990 1943, 1992 388 Art. 14 Abs. 2 Bst. b, 1995 113, 1996 161, 1997 13, 1999
+2903 Art. 121 Ziff. 2, 2000 2429 Ziff. II 2, 2001 190 Ziff. I Art. 121 Ziff. 2. AS 2001
+2197 Anhang Ziff. I 29]
+[1997 171, 2000 2858. AS 2001 2197 Anhang Ziff. I 28]
 Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
 Eingefügt durch Ziff. I der V vom 23. Juni 1999 (AS 1999 2172).
@@ -165,6 +163,10 @@ Eingefügt durch Ziff. I der V vom 23. Juni 1999 (AS 1999 2172).
 833.11
 
 Verordnung
+
+b.
+
+Kursen für die Flugzeugerkennung;
 
 c.
 
@@ -252,18 +254,19 @@ b.
 gesamtschweizerischen, regionalen, kantonalen und örtlichen Kursen, Übungen, Prüfungen und Wettkämpfen der militärischen Verbände, Vereine und
 Organisationen;
 
-c.
-
-internationalen militärischen oder militärsportlichen Wettkämpfen im Inund Ausland;
 SR 512.31
 
 3
 
 833.11
 
-d.
-
 Militärversicherung
+
+c.
+
+internationalen militärischen oder militärsportlichen Wettkämpfen im Inund Ausland;
+
+d.
 
 Katastrophendienst-Einsätzen der militärischen Vereine.
 
@@ -383,9 +386,8 @@ penarztdienst dem Behandlungsanspruch gegenüber der Militärversicherung vor.
 
 ten, welche durch den Truppenarztdienst, den verantwortlichen Arzt des Zivilschutzes oder die zuständige Stelle des Zivildienstes veranlasst oder die in Notfällen vom
 Versicherten direkt in Anspruch genommen werden, wird von der Militärversicherung vergütet.29
-3 Der Aufwand für Abklärungsuntersuchungen sowie für prophylaktische Massnah-
 
-men während des Dienstes oder für medizinische Abklärungen zuhanden von Orga26
+26
 27
 28
 29
@@ -404,7 +406,9 @@ Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept 1996
 
 Militärversicherung
 
-nen der sanitarischen Untersuchungskommissionen wird von der Militärversicherung vergütet.
+3 Der Aufwand für Abklärungsuntersuchungen sowie für prophylaktische Massnah-
+
+men während des Dienstes oder für medizinische Abklärungen zuhanden von Organen der sanitarischen Untersuchungskommissionen wird von der Militärversicherung vergütet.
 4 Solange ein Angehöriger der Armee, ein Zivilschutzdienstleistender oder ein Zi-
 
 vildienstleistender Anspruch auf Sold, auf Taschengeld oder auf Entschädigung
@@ -439,7 +443,6 @@ Anordnung hin Leistungen erbringen (medizinische Hilfspersonen), und Laboratorie
 199533 über die Krankenversicherung zur selbständigen Tätigkeit zugelassen sind,
 können auch für die Militärversicherung tätig sein. Das Eidgenössische Departement
 des Innern (Departement) kann weitere medizinische Hilfspersonen bezeichnen, die
-im Rahmen der kantonalen Bewilligung für die Militärversicherung tätig sein können.
 
 30
 31
@@ -459,6 +462,7 @@ SR 832.102
 
 Verordnung
 
+im Rahmen der kantonalen Bewilligung für die Militärversicherung tätig sein können.
 Art. 13
 
 Vereinbarungen
@@ -738,20 +742,22 @@ Art. 28
 
 Medizinische Untersuchung vor der Aushebung
 
-1 Die zuständigen Militärorgane machen die Stellungspflichtigen bei der Einschrei-
+1 Die zuständigen Militärorgane machen die Stellungspflichtigen bei der Vororien-
 
-bung oder bei der Information zur Aushebung darauf aufmerksam, dass sie sich im
-Sinne von Artikel 63 des Gesetzes vor der Aushebung zu Lasten der Militärversicherung medizinisch untersuchen lassen können.
+tierung oder am Orientierungstag darauf aufmerksam, dass sie sich im Sinne von
+Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversicherung medizinisch untersuchen lassen können.42
 2
 
 Wer eine solche Untersuchung wünscht, muss bei der Untergruppe Sanität ein
-schriftliches Gesuch einreichen.42
+schriftliches Gesuch einreichen.43
 
 41
 42
+43
 
 Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 8. Nov. 2000, in Kraft seit
 1. Jan. 2001 (SR 833.2).
+Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 (AS 2002 723).
 Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
 
@@ -763,7 +769,7 @@ Militärversicherung
 
 3
 
-Die Untergruppe Sanität entscheidet über das Gesuch und bestimmt Art und Umfang der medizinischen Untersuchung.43
+Die Untergruppe Sanität entscheidet über das Gesuch und bestimmt Art und Umfang der medizinischen Untersuchung.44
 
 3. Abschnitt: Verhältnis zu Dritten
 Art. 29
@@ -801,9 +807,11 @@ gung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen un
 
 neue Unfall zu einer Änderung des Invaliditätsgrades, so muss der für den ersten
 Unfall leistungspflichtige Versicherer die frühere Rente weiterhin erbringen. Der
-zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht.
-Richtet die Militärversicherung nach Artikel 4 Absatz 3 des Gesetzes die volle Rente
-für die Schädigung des zweiten paarigen Organes aus, so überweist ihr der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte, den Bar43
+zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der
+Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht. Richtet die Militärversicherung nach Artikel 4 Absatz 3 des Gesetzes die
+volle Rente für die Schädigung des zweiten paarigen Organes aus, so überweist ihr
+der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte,
+44
 
 12
 
@@ -814,7 +822,7 @@ Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 
 Verordnung
 
-wert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.
+den Barwert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.
 4 Steht ein Unfall im Zusammenhang mit einer vorbestandenen Gesundheitsschädi-
 
 gung, so ist der Versicherer, unter dessen Versicherungsschutz sich der neue Unfall
@@ -847,7 +855,7 @@ c.
 Erwerbseinkünfte, die der teilweise erwerbsfähige Bezüger einer Rente der
 Militärversicherung und der Invalidenversicherung oder der Unfallversicherung erzielt oder zumutbarerweise noch erzielen könnte.
 
-2 ...44
+2 ...45
 3 Hilflosenzuschüsse und -entschädigungen werden nicht angerechnet.
 
 4. Abschnitt: Verwaltungsverfahren und Rechtspflege
@@ -859,7 +867,7 @@ Unentgeltlicher Rechtsbeistand im Verwaltungsverfahren
 
 Zustellung des Vorbescheids, wenn folgende Voraussetzungen erfüllt sind:
 
-44
+45
 
 a.
 
@@ -893,7 +901,7 @@ einem Anwalt ihrer Wahl.
 
 Rückforderung der Kosten eines rechtmässig anbegehrten unentgeltlichen
 Rechtsbeistandes beim Versicherten ist ausgeschlossen.
-Art. 3445
+Art. 3446
 
 Einsprachen
 
@@ -901,7 +909,7 @@ Einsprachen nach Artikel 99 des Gesetzes können schriftlich oder bei persönlic
 Vorsprache mündlich erhoben werden. Sie sind zu begründen. Die Militärversicherung hält mündliche Einsprachen in einem Protokoll fest, das vom Einsprecher zu
 unterzeichnen ist.
 
-4a. Abschnitt: 46 Datenbekanntgabe
+4a. Abschnitt:47 Datenbekanntgabe
 Art. 34a
 
 Kosten der Bekanntgabe und Publikation von Daten
@@ -910,7 +918,7 @@ Kosten der Bekanntgabe und Publikation von Daten
 
 wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 196947 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 196948 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 95a Absatz 4 des Gesetzes wird eine kostendek-
 
@@ -923,12 +931,12 @@ Art. 34b
 Streitigkeiten
 
 Bei Streitigkeiten betreffend die Datenbekanntgabe entscheidet die Militärversicherung mit Zwischenverfügung.
-Art. 3548
+Art. 3549
 
-45
 46
 47
 48
+49
 
 14
 
@@ -942,7 +950,7 @@ Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2919).
 
 Verordnung
 
-5. Abschnitt:49
+5. Abschnitt:50
 Aufgaben und Organisation des Bundesamtes für Militärversicherung
 Art. 35a
 
@@ -951,8 +959,8 @@ Aufgaben
 1 Das Bundesamt für Militärversicherung (Bundesamt) führt die Militärversicherung.
 2
 
-Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilpersonen, für die der Bund nach dem Militärgesetz50 haftet, klärt es für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt
-ab und nimmt gegebenenfalls die medizinische Beurteilung vor. Die Verfahrensvorschriften des Militärversicherungsrechts sind anwendbar.51
+Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilpersonen, für die der Bund nach dem Militärgesetz51 haftet, klärt es für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt
+ab und nimmt gegebenenfalls die medizinische Beurteilung vor. Die Verfahrensvorschriften des Militärversicherungsrechts sind anwendbar.52
 
 3 Das Bundesamt führt in Novaggio ein Spital für Patienten der Militärversicherung
 
@@ -967,27 +975,27 @@ Organisation
 1
 
 Das Bundesamt ist dezentral organisiert und führt Verwaltungseinheiten in Bern,
-Genf, St. Gallen und Bellinzona sowie die Eidgenössische Rehabilitationsklinik Novaggio.52
+Genf, St. Gallen und Bellinzona sowie die Eidgenössische Rehabilitationsklinik Novaggio.53
 
 2 Es regelt die interne Organisation seiner Verwaltungseinheiten und legt fest, wel-
 
 che Kompetenzen ihnen im Verwaltungsverfahren und im Verwaltungsgerichtsverfahren nach den Artikeln 85–107 des Gesetzes übertragen werden.
 
-6. Abschnitt:53 Schlussbestimmungen
+6. Abschnitt:54 Schlussbestimmungen
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. März 196454 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196855 betreffend die Unterstellung von Zivilpersonen
+Die Verordnung vom 20. März 196455 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196856 betreffend die Unterstellung von Zivilpersonen
 unter die Militärversicherung werden aufgehoben.
 
-49
 50
 51
 52
 53
 54
 55
+56
 
 Eingefügt durch Ziff. I der V vom 6. Juni 1994 (AS 1994 1400).
 SR 510.10
@@ -1009,23 +1017,23 @@ Militärversicherung
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 28. Oktober 199256 über die Anpassung der Leistungen der
+1. Die Verordnung vom 28. Oktober 199257 über die Anpassung der Leistungen der
 Militärversicherung an die Lohn- und Preisentwicklung wird wie folgt geändert:
 Art. 5 und 7
 Aufgehoben
-2. Die Verordnung vom 22. Februar 198957 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird wie folgt geändert:
+2. Die Verordnung vom 22. Februar 198958 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird wie folgt geändert:
 Art. 8 Abs. 1 und 3
 ...
-Art. 3858
+Art. 3859
 Art. 39
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-56
 57
 58
+59
 
 16
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20010101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 28 décembre 2000)
+du 10 novembre 1993 (Etat le 7 mai 2002)
 
 Le Conseil fédéral suisse,
 vu l’article 108 de la loi fédérale du 19 juin 19921 sur l’assurance militaire (LAM)
@@ -53,7 +53,7 @@ Nouvelle teneur selon le ch. I de l’O du 6 juin 1994 (RO 1994 1400).
 RS 510.10
 5
 [RO 1994 2907, 1996 1182, 1997 143, 1998 1587, 1999 1223. RO 1999 2903
-art. 120 let. b]. Voir actuellement l'O du 20 sept. 1999 sur les services d'instruction
+art. 120 let. b]. Voir actuellement l’O du 20 sept. 1999 sur les services d’instruction
 (RS 512.21).
 6
 [RO 1994 2951, 1995 703 5338, 1997 244 2826, 1999 941 art. 150 1295. RO 1999 2903
@@ -127,13 +127,13 @@ les fonctionnaires nommés simultanément en qualité d’instructeur.
 3 Est également réputé être au service de la Confédération selon l’art. 1, al. 1, let. b,
 
 ch. 1, de la loi, quiconque participe en tant que cadre aux écoles et cours de l’armée
-
 9
 10
 11
 12
 13
 14
+
 15
 16
 
@@ -145,8 +145,10 @@ Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1e
 (RO 1997 2751).
 Nouvelle teneur selon le ch. I de l’O du 23 juin 1999 (RO 1999 2172).
 RS 510.10
-RS 512.41
-RS 510.22
+[RO 1990 1943, 1992 388 art. 14 al. 2 let. b, 1995 113, 1996 161, 1997 13, 1999 2903
+art. 121 ch. 2, 2000 2429 ch. II 2, 2001 190 ch. I art. 121 ch. 2. RO 2001 2197 annexe
+ch. I 29]
+[RO 1997 171, 2000 2858. RO 2001 2197 annexe ch. I 28]
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
 
@@ -364,7 +366,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1e
 (RO 1997 2751).
 RS 824.0
 RS 824.01
-Introduit par le ch.I de l'O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+Introduit par le ch.I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3092).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
@@ -743,22 +745,27 @@ Art. 28
 
 Examen médical avant le recrutement
 
-1 Les organes militaires compétents renseignent les conscrits lors de l’inscription ou
+1 Les organes militaires compétents renseignent les conscrits lors de l’information
 
-lors de l’information au recrutement sur la possibilité de se soumettre, avant le recrutement, à un examen médical au sens de l’article 63 de la loi, aux frais de l’assurance militaire.
+préalable ou de la journée d'information, sur la possibilité de se soumettre, avant les
+journées de recrutement, à un examen médical au sens de l’article 63 de la loi, aux
+frais de l’assurance militaire.43
 2 Quiconque souhaite se soumettre à un tel examen doit en faire la demande par écrit
-auprès du Groupe des affaires sanitaires.43
+auprès du Groupe des affaires sanitaires.44
 3 Le Groupe des affaires sanitaires examine la demande et détermine le genre et
-l’étendue de l’examen médical.44
+l’étendue de l’examen médical.45
 
 42
 43
 44
+45
 
 12
 
 Nouvelle teneur selon l’art. 7 de l’O AM du 8 nov. 2000 sur l’adaptation, en vigueur
 depuis le 1er janv. 2001 (RS 833.2).
+Nouvelle teneur selon le ch. 7 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
+(RS 511.11).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
@@ -848,7 +855,7 @@ c.
 
 les revenus d’une activité lucrative que le bénéficiaire d’une rente de l’assurance militaire et de l’assurance-invalidité ou de l’assurance-accidents touche ou pourrait encore toucher en vertu de sa capacité de gain partielle.
 
-2 ...45
+2 ...46
 3 Les allocations et compléments pour impotence ne sont pas pris en compte.
 
 Section 4: Procédure administrative et voies de droit
@@ -879,7 +886,7 @@ usage, l’assurance militaire engage un avocat de son choix.
 4 La restitution par l’assuré de frais relatifs à l’assistance juridique gratuite à laquelle
 il aurait eu droit est exclue.
 
-45
+46
 
 14
 
@@ -889,13 +896,13 @@ Abrogé par le ch. I de l’O du 18 sept. 2000 (RO 2000 2637).
 
 Ordonnance
 
-Art. 3446
+Art. 3447
 
 Opposition
 
 L’opposition prévue à l’article 99 de la loi peut être formée par écrit ou lors d’un entretien personnel; elle doit être motivée. L’assurance militaire consigne les oppositions présentées oralement dans un procès-verbal que l’opposant doit signer.
 
-Section 4a:47 Communication de données
+Section 4a:48 Communication de données
 Art. 34a
 
 Frais de communication et de publication de données
@@ -905,7 +912,7 @@ Frais de communication et de publication de données
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative48.
+procédure administrative49.
 2 Un émolument couvrant les frais est perçu pour les publications au sens de l’art.
 
 95a, al. 4, de la loi.
@@ -918,9 +925,9 @@ Litiges
 
 En cas de conflit relatif à la communication de données, l’assurance militaire tranche
 par une décision incidente.
-Art. 3549
+Art. 3550
 
-Section 5:50
+Section 5:51
 Tâches et organisation de l’Office fédéral de l’assurance militaire
 Art. 35a
 
@@ -932,13 +939,13 @@ militaire.
 2 Lorsque des demandes d’indemnité concernant des affections causées à des civils
 
 sont, conformément à la loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire51, à la charge de la Confédération, l’office élucide les faits pour le Département fédéral de la défense, de la protection de la population et des sports et, le cas
-46
+militaire52, à la charge de la Confédération, l’office élucide les faits pour le Département fédéral de la défense, de la protection de la population et des sports et, le cas
 47
 48
 49
 50
 51
+52
 
 Anciennement art. 35.
 Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
@@ -955,7 +962,7 @@ RS 510.10
 Assurance militaire
 
 échéant, procède à l’appréciation médicale. Les dispositions de procédure du droit
-de l’assurance militaire sont applicables.52
+de l’assurance militaire sont applicables.53
 3 L’office gère une clinique à Novaggio, qui assure l’examen, le traitement et la réadaptation des assurés de l’assurance militaire et des patients civils.
 4 La clinique fournit en outre des prestations de service à l’armée dans les limites de
 ses attributions.
@@ -966,31 +973,31 @@ Organisation
 
 1 L’office est décentralisé et gère des unités administratives sises à Berne, Genève,
 
-Saint-Gall et Bellinzone, ainsi que la Clinique fédérale de réadaptation de Novaggio.53
+Saint-Gall et Bellinzone, ainsi que la Clinique fédérale de réadaptation de Novaggio.54
 2 Il règle l’organisation interne de ses unités administratives et fixe leurs compétences en matière de procédure administrative et de procédure judiciaire conformément
 aux articles 85 à 107 de la loi.
 
-Section 654: Dispositions finales
+Section 655: Dispositions finales
 Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 196455 sur l’assurance militaire et l’arrêté du Conseil fédéral du 8 mai 196856 mettant les civils au bénéfice de l’assurance militaire sont
+L’ordonnance du 20 mars 196456 sur l’assurance militaire et l’arrêté du Conseil fédéral du 8 mai 196857 mettant les civils au bénéfice de l’assurance militaire sont
 abrogés.
 Art. 37
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 28 octobre 199257 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix est modifiée comme il suit:
+1. L’ordonnance du 28 octobre 199258 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix est modifiée comme il suit:
 Art. 5 et 7
 Abrogés
 
-52
 53
 54
 55
 56
 57
+58
 
 16
 
@@ -1007,18 +1014,18 @@ Anciennement section 5.
 
 Ordonnance
 
-2. L’ordonnance du 22 février 198958 sur l’engagement de personnel dans des actions de maintien de la paix et de bons offices est modifiée comme il suit:
+2. L’ordonnance du 22 février 198959 sur l’engagement de personnel dans des actions de maintien de la paix et de bons offices est modifiée comme il suit:
 Art. 8, 1er et 3e al.
 ...
-Art. 3859
+Art. 3860
 Art. 39
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-58
 59
+60
 
 [RO 1989 350. RO 1996 1343 art. 25 let. a]
 Abrogé par le ch. I de l’O du 19 nov. 1997 (RO 1997 2751).
