@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à Londres le 2 juin 1934"
 lang: "fr"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20040614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20040614-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,10 +25,12 @@ Entré en vigueur pour la Suisse le 24 novembre 1939
 (Etat le 24 août 2004)
 
 Les Soussignés, dûment autorisés à cet effet, ont, d’un commun accord, arrêté le
-texte suivant, qui remplacera l’Arrangement de La Haye du 6 novembre 19253, savoir:
+texte suivant, qui remplacera l’Arrangement de La Haye du 6 novembre 19253,
+savoir:
 Art. 1
-Les ressortissants de chacun des pays contractants, ainsi que les personnes ayant satisfait sur le territoire de l’Union restreinte aux conditions établies par l’article 3 de
-la Convention générale4, pourront s’assurer dans tous les autres pays contractants la
+Les ressortissants de chacun des pays contractants, ainsi que les personnes ayant
+satisfait sur le territoire de l’Union restreinte aux conditions établies par l’art. 3 de la
+Convention générale4, pourront s’assurer dans tous les autres pays contractants la
 protection de leurs dessins ou modèles industriels, au moyen d’un dépôt international effectué au Bureau international pour la protection de la propriété industrielle, à
 Berne5.
 Art. 2
@@ -41,8 +43,8 @@ d’exécution6.
 RS 11 988; FF 1937 III 57
 1
 Le présent arrangement ne reste applicable pour la Suisse que dans les rapports avec les
-Etats contractants qui ne sont pas parties à l’arrangement revisé à La Haye le 28 nov.
-1960 (RS 0.232.121.2 art. 31 al. 1). Voir la liste des Etats parties publiée ci-après.
+Etats contractants qui ne sont pas parties à l’arrangement revisé à La Haye le
+28 nov. 1960 (RS 0.232.121.2 art. 31 al. 1). Voir la liste des Etats parties publiée ci-après.
 2
 Art. 1 er al. 1 ch. 4 de l’AF du 19 juin 1939 (RO 55 1275)
 3
@@ -62,9 +64,10 @@ RS 0.232.121.14
 Propriété industrielle
 
 Art. 3
-(1) Aussitôt que le Bureau international aura reçu la demande de procéder à un dépôt international, il inscrira cette demande dans un registre spécial et la publiera en
-remettant gratuitement à chaque Administration le nombre d’exemplaires voulu de la
-feuille périodique dans laquelle il publiera les inscriptions.
+(1) Aussitôt que le Bureau international aura reçu la demande de procéder à un
+dépôt international, il inscrira cette demande dans un registre spécial et la publiera
+en remettant gratuitement à chaque Administration le nombre d’exemplaires voulu
+de la feuille périodique dans laquelle il publiera les inscriptions.
 (2) Les dépôts seront conservés dans les archives du Bureau international.
 Art. 4
 (1) Celui qui effectue le dépôt international d’un dessin ou modèle industriel est
@@ -76,7 +79,7 @@ règles spéciales établies par le présent Arrangement.
 (3) La publicité mentionnée dans l’article précédent sera considérée dans tous les
 pays contractants comme pleinement suffisante et aucune autre ne pourra être exigée
 du déposant, sous réserve des formalités à remplir pour l’exercice du droit conformément à la loi intérieure.
-(4) Le droit de priorité établi par l’article 4 de la Convention générale7 sera garanti à
+(4) Le droit de priorité établi par l’art. 4 de la Convention générale7 sera garanti à
 tout dessin ou modèle qui a fait l’objet d’un dépôt international, sans l’obligation
 d’aucune des formalités prévues par ce même article.
 Art. 5
@@ -109,7 +112,9 @@ La durée de la protection internationale est fixée à 15 ans, comptés à part
 du dépôt au Bureau international; ce délai est divisé en deux périodes, savoir une
 période de 5 ans et une période de 10 ans.
 Art. 8
-Pendant la première période de protection, les dépôts seront admis soit sous pli ouvert, soit sous pli cacheté-, pendant la deuxième période ils ne seront admis qu’à découvert.
+Pendant la première période de protection, les dépôts seront admis soit sous pli
+ouvert, soit sous pli cacheté-, pendant la deuxième période ils ne seront admis qu’à
+découvert.
 Art. 9
 Au cours de la première période, les dépôts sous pli cacheté pourront être ouverts sur
 la demande du déposant ou d’un tribunal compétent; à l’expiration de la première
@@ -117,7 +122,8 @@ période, ils seront ouverts en vue du passage à la seconde période, sur une d
 de prorogation.
 Art. 10
 Dans les six premiers mois de la cinquième année de la première période, le Bureau
-international donnera un avis officieux de l’échéance au déposant du dessin ou modèle.
+international donnera un avis officieux de l’échéance au déposant du dessin ou
+modèle.
 Art. 11
 (1) Lorsque le déposant désirera obtenir la prolongation de la protection par le passage à la deuxième période, il devra remettre au Bureau international, avant
 l’expiration du délai, une demande de prorogation.
@@ -132,7 +138,7 @@ deux ans.
 Art. 13
 (1) Les déposants pourront à toute époque renoncer à leur dépôt, soit en totalité, soit
 partiellement, au moyen d’une déclaration qui sera adressée au Bureau international;
-ce dernier lui donnera la publicité prévue à l’article 3.
+ce dernier lui donnera la publicité prévue à l’art. 3.
 (2) La renonciation comporte la restitution du dépôt aux frais du déposant.
 
 3
@@ -145,34 +151,37 @@ Art. 14
 Lorsqu’un tribunal ou toute autre autorité compétente ordonnera qu’un dessin ou
 modèle secret lui soit communiqué, le Bureau international, régulièrement requis,
 procédera à l’ouverture du paquet déposé, en extraira le dessin ou modèle demandé
-et le fera parvenir à l’autorité requérante. La même communication aura lieu sur demande pour un dessin ou modèle ouvert. L’objet ainsi communiqué devra être restitué dans le plus bref délai possible et réincorporé, le cas échéant, dans le pli cacheté
-ou dans l’enveloppe. Ces opérations pourront être soumises à une taxe qui sera fixée
-par le Règlement d’exécution.
+et le fera parvenir à l’autorité requérante. La même communication aura lieu sur
+demande pour un dessin ou modèle ouvert. L’objet ainsi communiqué devra être
+restitué dans le plus bref délai possible et réincorporé, le cas échéant, dans le pli
+cacheté ou dans l’enveloppe. Ces opérations pourront être soumises à une taxe qui
+sera fixée par le Règlement d’exécution.
 Art. 158
 Les taxes du dépôt international, et de sa prolongation, à payer avant qu’il puisse
 être procédé à l’inscription du dépôt, ou de la prolongation, sont ainsi fixées:
-1°
+1.
 
 Pour un seul dessin ou modèle et pour la première période de 5 ans: 5 francs;
 
-2°
+2.
 
 Pour un seul dessin ou modèle, à l’expiration de la première période et pour
 la durée de la deuxième période de 10 ans: 10 francs;
 
-3°
+3.
 
 Pour un dépôt multiple et pour la première période de 5 ans: 10 francs;
 
-4°
+4.
 
 Pour un dépôt multiple, à l’expiration de la première période et pour la durée
 de la deuxième période de 10 ans: 50 francs.
 
 Art. 16
 Le produit net annuel des taxes sera réparti, conformément aux modalités prévues
-par l’article 8 du Règlement, entre les pays contractants, par les soins du Bureau international, après déduction des frais communs nécessités par l’exécution du présent
-Arrangement.
+par l’article 8 du Règlement, entre les pays contractants, par les soins du Bureau
+international, après déduction des frais communs nécessités par l’exécution du
+présent Arrangement.
 Art. 17
 (1) Le Bureau international inscrira dans ses registres tous les changements affectant la propriété des dessins ou modèles dont il aura reçu notification de la part des
 intéressés ; il les publiera dans son journal et les dénoncera à toutes les Administrations par la remise du nombre d’exemplaires voulu de ce journal.
@@ -180,8 +189,9 @@ intéressés ; il les publiera dans son journal et les dénoncera à toutes les 
 d’exécution.
 (3) Le titulaire d’un dépôt international peut en céder la propriété pour une partie
 seulement des dessins ou modèles compris dans un dépôt multiple ou pour un ou
-plusieurs pays contractants seulement; mais, dans ces cas, s’il s’agit d’un dépôt effectué sous pli cacheté, le Bureau international devra procéder, avant l’inscription de
-la transmission sur ses registres, à l’ouverture du dépôt.
+plusieurs pays contractants seulement; mais, dans ces cas, s’il s’agit d’un dépôt
+effectué sous pli cacheté, le Bureau international devra procéder, avant l’inscription
+de la transmission sur ses registres, à l’ouverture du dépôt.
 
 8
 
@@ -208,30 +218,31 @@ Art. 19
 Les archives du Bureau international, pour autant qu’elles contiennent des dépôts
 ouverts, sont accessibles au public. Toute personne peut en prendre connaissance, en
 présence d’un des fonctionnaires, ou obtenir de ce Bureau des renseignements écrits
-sur le contenu du Registre, et cela moyennant payement des taxes à fixer par le Règlement.
+sur le contenu du Registre, et cela moyennant payement des taxes à fixer par le
+Règlement.
 Art. 209
 Les détails d’application du présent Arrangement seront déterminés par un Règlement d’exécution dont les prescriptions pourront être, à toute époque, modifiées
 d’un commun accord par les Administrations des pays contractants.
 Art. 21
-Les dispositions du présent Arrangement ne comportent qu’un minimum de protection-, elles n’empêchent pas de revendiquer l’application des prescriptions plus larges qui seraient édictées par la législation intérieure d’un pays contractant ; elles
+Les dispositions du présent Arrangement ne comportent qu’un minimum de protection-, elles n’empêchent pas de revendiquer l’application des prescriptions plus larges qui seraient édictées par la législation intérieure d’un pays contractant; elles
 laissent également subsister l’application des dispositions de la Convention de Berne
 revisée en 192810 relatives à la protection des œuvres artistiques et des œuvres d’art
 appliqué à l’industrie.
 Art. 22
 (1) Les pays membres de l’Union qui n’ont pas pris part au présent Arrangement
-seront admis à y adhérer sur leur demande et dans la forme prescrite par les articles
-16 et 16bis de la Convention générale11.
+seront admis à y adhérer sur leur demande et dans la forme prescrite par les art. 16 et
+16bis de la Convention générale11.
 
 9
 10
 11
 
-Pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967, voir
-toutefois l’art. 6 al. 1 let. c dudit acte (RS 0.232.121.12).
-RS 0.231.12. Pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet
-1967, voir toutefois l’art. 6 al. 1 let. d dudit acte (RS 0.232.121.12).
-RS 0.232.01/.04. Pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet
-1967, voir toutefois l’art. 6 al. 1 let. e dudit acte (RS 0.232.121.12).
+Pour les Etats parties à l’acte complémentaire de Stockholm du 14 juillet 1967,
+voir toutefois l’art. 6 al. 1 let. c dudit acte (RS 0.232.121.12).
+RS 0.231.12. Pour les Etats parties à l’acte complémentaire de Stockholm du
+14 juillet 1967, voir toutefois l’art. 6 al. 1 let. d dudit acte (RS 0.232.121.12).
+RS 0.232.01/.04. Pour les Etats parties à l’acte complémentaire de Stockholm du
+14 juillet 1967, voir toutefois l’art. 6 al. 1 let. e dudit acte (RS 0.232.121.12).
 
 5
 
@@ -239,14 +250,17 @@ RS 0.232.01/.04. Pour les Etats parties à l’acte complémentaire de Stockholm
 
 Propriété industrielle
 
-(2) La notification d’adhésion assurera, par elle-même, sur le territoire du pays adhérent, le bénéfice des dispositions ci-dessus aux dessins ou modèles industriels qui,
-au moment de l’adhésion, bénéficient du dépôt international.
+(2) La notification d’adhésion assurera, par elle-même, sur le territoire du pays
+adhérent, le bénéfice des dispositions ci-dessus aux dessins ou modèles industriels
+qui, au moment de l’adhésion, bénéficient du dépôt international.
 (3) Toutefois, chaque pays, en adhérant au présent Arrangement, pourra déclarer
 que l’application de cet Acte sera limitée aux dessins et modèles qui seront déposés
 à partir du jour où cette adhésion deviendra effective.
-(4) En cas de dénonciation du présent Arrangement, l’article 17bis de la Convention
+(4) En cas de dénonciation du présent Arrangement, l’art. 17bis de la Convention
 générale12 fait règle. Les dessins et modèles internationaux déposés jusqu’à la date à
-laquelle la dénonciation devient effective continueront, pendant la durée de la protection internationale, à bénéficier, dans le pays qui a dénoncé ainsi que dans les autres pays de l’Union restreinte, de la même protection que s’ils y avaient, été directement déposés.
+laquelle la dénonciation devient effective continueront, pendant la durée de la protection internationale, à bénéficier, dans le pays qui a dénoncé ainsi que dans les
+autres pays de l’Union restreinte, de la même protection que s’ils y avaient, été
+directement déposés.
 Art. 23
 (1) Le présent Arrangement sera ratifié et les ratifications en seront déposées à Londres au plus tard le 1er juillet 1938.
 (2) Il entrera en vigueur, entre les pays qui l’auront ratifié, un mois après cette date
@@ -254,7 +268,7 @@ et aura la même force et durée que la Convention générale13.
 (3) Cet Acte remplacera, dans les rapports entre les pays qui l’auront ratifié,
 l’Arrangement de La Haye de 192514. Toutefois, celui-ci restera en vigueur dans les
 rapports avec les pays qui n’auront pas ratifié le présent Acte.
-Fait à Londres, en un seul exemplaire, le 2 juin 1934,
+Fait à Londres, en un seul exemplaire, le 2 juin 1934.
 (Suivent les signatures)
 
 12
@@ -273,7 +287,7 @@ RS 11 983
 Dépôt international des dessins ou modèles industriels –
 Arrangement de La Haye revisé à Londres
 
-Champ d’application de l'arrangement le 14 juin 2004
+Champ d’application de l’arrangement le 14 juin 2004
 Etats parties
 
 Ratification
@@ -285,11 +299,10 @@ Entrée en vigueur
 
 Allemagne
 Bénin
-Côte d'Ivoire
+Côte d’Ivoire
 Egypte
 Espagne
 France
-Hongrie
 Indonésie
 Liechtenstein
 Maroc
@@ -308,7 +321,6 @@ Tunisie
 6 mars
 21 décembre
 16 mai
-7 mars
 15 août
 10 décembre
 26 novembre
@@ -320,7 +332,6 @@ Tunisie
 1951 A
 1955 A
 1939 A
-1984 A
 1950 S
 1950 A
 1940 A
@@ -332,7 +343,6 @@ Tunisie
 1er juillet
 2 mars
 25 juin
-7 avril
 27 décembre
 28 janvier
 21 janvier
@@ -344,7 +354,6 @@ Tunisie
 1952
 1956
 1939
-1984
 1949
 1951
 1941
