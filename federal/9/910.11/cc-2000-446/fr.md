@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Ordonnance du 18 octobre 2000 sur les émoluments perçus par l'Office fédéral de l'agriculture (OEmol OFAG)"
 short: "OEmol OFAG"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’agriculture
 910.11
 
 (OEmol OFAG)
-du 18 octobre 2000 (Etat le 21 janvier 2003)
+du 18 octobre 2000 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -35,7 +35,7 @@ Champ d’application
 
 La présente ordonnance règle la perception d’émoluments par l’Office fédéral de
 l’agriculture y compris les stations fédérales de recherches (office), pour les prestations de services fournies et les décisions rendues en vertu de la loi du 29 avril 1998
-sur l’agriculture3 et des dispositions d’exécution y relatives.
+sur l’agriculture et des dispositions d’exécution y relatives.
 Art. 2
 
 Exclusions du champ d’application
@@ -43,14 +43,14 @@ Exclusions du champ d’application
 1 Les émoluments perçus dans le cadre de procédures d’opposition, d’arbitrage et de
 
 recours de l’office sont régis par l’ordonnance du 10 septembre 1969 sur les frais et
-indemnités en procédure administrative4.
+indemnités en procédure administrative3.
 2 Les émoluments concernant les décharges d’importations de produits agricoles au
 
 moyen d’un permis général d’importation (PGI) sont fixés dans l’annexe 7 de
-l’ordonnance du 7 décembre 1998 sur les importations agricoles5.
+l’ordonnance du 7 décembre 1998 sur les importations agricoles4.
 2bis s’applique aux émoluments perçus pour les contrôles liés à l’établissement d’un
 passeport phytosanitaire de remplacement ou d’un certificat phytosanitaire pour
-l’exportation et aux émoluments perçus pour les contrôles phytosanitaires à la frontière. L’art. 48 de l’ordonnance du 28 février 2001 sur la protection des végétaux6.7
+l’exportation et aux émoluments perçus pour les contrôles phytosanitaires à la frontière. L’art. 48 de l’ordonnance du 28 février 2001 sur la protection des végétaux5.6
 
 RO 2000 2698
 1
@@ -58,14 +58,12 @@ RS 910.1
 2
 RS 611.010
 3
-RS 910.1
-4
 RS 172.041.0
-5
+4
 RS 916.01
-6
+5
 RS 916.20
-7
+6
 Introduit par l’art. 51 ch. 5 de l’O du 28 fév. 2001 sur la protection des végétaux,
 en vigueur depuis le 1er juillet 2001 (RS 916.20).
 
@@ -95,10 +93,11 @@ Exemption d’émoluments
 
 1 Les autorités et, en cas de réciprocité, les institutions de la Confédération, des
 
-cantons et des communes sont exemptées des émoluments et des débours lorsqu’elles sont elles-mêmes concernées par la prestation de services ou par la décision.
+cantons et des communes sont exemptées des émoluments et des débours
+lorsqu’elles sont elles-mêmes concernées par la prestation de services ou par la décision.
 2 Il n’est pas perçu d’émoluments pour les prestations de services et les décisions de
-l’office portant sur des aides financières ou des indemnités.
 
+l’office portant sur des aides financières ou des indemnités.
 Art. 5
 
 Calcul des émoluments
@@ -169,8 +168,9 @@ Art. 10
 
 Avance
 
-L’office peut, pour de justes motifs, exiger une avance appropriée de la personne assujettie, notamment si celle-ci doit s’acquitter d’arriérés ou si elle a son domicile ou
-son siège social à l’étranger.
+L’office peut, pour de justes motifs, exiger une avance appropriée de la personne
+assujettie, notamment si celle-ci doit s’acquitter d’arriérés ou si elle a son domicile
+ou son siège social à l’étranger.
 Art. 11
 
 Décision d’émoluments
@@ -190,6 +190,12 @@ Prescription
 1 Les créances se prescrivent par cinq ans à compter de l’échéance.
 2 Tout acte administratif faisant valoir la créance interrompt la prescription.
 
+3
+
+910.11
+
+Agriculture
+
 Section 2
 
 Dispositions finales
@@ -201,24 +207,15 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-8
-
-l’ordonnance du 17 juin 1996 concernant les émoluments des stations fédérales de recherches agronomiques8;
-
-[RO 1996 1808]
-
-3
-
-910.11
+l’ordonnance du 17 juin 1996 concernant les émoluments des stations fédérales de recherches agronomiques7;
 
 2.
 
+l’ordonnance du 7 décembre 1998 sur les émoluments perçus par l’Office
+fédéral de l’agriculture8.
+
 Art. 15
 
-Agriculture
-
-l’ordonnance du 7 décembre 1998 sur les émoluments perçus par l’Office
-fédéral de l’agriculture9.
 Disposition transitoire
 
 Les dispositions du droit antérieur s’appliquent aux prestations de services et aux
@@ -229,17 +226,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-9
+7
+8
 
 4
 
+[RO 1996 1808]
 [RO 1998 3088]
 
 Emoluments perçus par l'OFAG
 
 910.11
-
-Annexe10
+Annexe9
 (art. 5)
 
 Emoluments perçus pour des prestations de services et décisions
@@ -248,71 +246,107 @@ Francs
 
 1
 
-Ordonnance du 28 mai 1997 sur les AOP et les IGP 11:
-Consultation du registre (art. 13)
+...
 
 2
 
 Ordonnance du 22 septembre 1997 sur l’agriculture
-biologique 12:
+biologique 10:
 
 2.1
 
 Examen relatif à l’autorisation d’une reconversion par
-étapes
-Pour chaque année dépassant la période de reconversion
-normale de deux ans (art. 9)
+étapes (art. 9)
+
+200
+
+Examen de demandes relatives à la garde d’animaux de
+rente concernant: les aliments pour animaux (art. 16a,
+al. 6), l’élevage (art. 16c, al. 3), les mesures zootechniques
+(art. 16e, al. 2) et l’origine des animaux (art. 16f, al. 5 et 6)
+
+30
 
 2.2
 
 2.3
+
 2.4
 
-200
-100
+2.5
 
-Examen d’une demande concernant l’utilisation temporaire
-d’ingrédients d’origine agricole non issus de la production
-biologique (art. 18)
+2.6
 
-200
+Emolument de base pour l’examen d’une demande concernant l’utilisation temporaire d’ingrédients d’origine agricole non issus de la production biologique (art. 18, al. 4)
+Emolument pour l’examen d’une prolongation
+d’autorisation
+Emolument de base pour l’examen d’une demande
+d’autorisation individuelle (art. 24)
+Emolument pour l’examen d’une prolongation
+d’autorisation
 
-Examen d’une demande d’autorisation individuelle
-(art. 24)
-
-200
-
-Examen de demandes de dérogation concernant la
-préparation de denrées alimentaires conforme à l’ancien
-droit (art. 36)
-
+300
 200
 
-3
+30
+
+Etablissement d’un certificat conformément à l’art. 16b,
+al. 2, let. b, de l’ordonnance du DFE du 22 septembre 1997
+sur l’agriculture biologique
+
+50
 
 Ordonnance du 7 décembre 1998 sur les zones
-agricoles13:
+agricoles12:
 
 3.1
 
 Décision de non entrée en matière concernant la
 vérification des limites de zones (art. 6)
 
-3.2
+10
+11
+12
 
-20
+100
+
+Examen de demandes relatives à l’apiculture (art. 8, al. 3,
+de l’O du DFE du 22 sept. 1997 sur l’agriculture biologique11)
+
+3
+
+9
+
+250
+
+300
+
+Mise à jour selon le ch. II de l’O du 18 déc. 2002 (RO 2003 152) et le ch. I de l'O du DFE
+du 15 déc. 2003 (RO 2003 5319).
+RS 910.18
+RS 910.181
+RS 912.1
+
+5
+
+910.11
+
+Agriculture
+
+Francs
+
+3.2
 
 Décision quant au fond concernant la vérification des
 limites de zones, selon l’étendue
 
-300
 200 à 1500
 
 4
 
-Ordonnance de l’OFAG du 7 décembre 1998 concernant
-le contrôle des moûts de raisin, jus de raisin et vins
-destinés à l’exportation 14:
+Ordonnance de l’OFAG du 7 décembre 1998 concernant le
+contrôle des moûts de raisin, jus de raisin et vins
+destinés à l’exportation 13:
 
 4.1
 
@@ -328,28 +362,6 @@ moûts de raisin partiellement fermentés (art. 2)
 
 250
 
-10
-11
-12
-13
-14
-
-Mise à jour selon le ch. II de l'O du 18 déc. 2002 (RO 2003 152).
-RS 910.12
-RS 910.18
-RS 912.1
-RS 916.145.211
-
-5
-
-910.11
-
-Agriculture
-
-Francs
-
-4.3
-
 Autres analyses (art. 2)
 a. Acide sorbique, HPLC
 b. Cendre seule, gravimétrie
@@ -357,9 +369,11 @@ b. Cendre seule, gravimétrie
 50
 80
 
+4.3
+
 5
 
-Ordonnance du 7 décembre 1998 sur les semences15:
+Ordonnance du 7 décembre 1998 sur les semences14:
 
 5.1
 
@@ -379,7 +393,8 @@ Contrôle de la sélection conservatrice (art. 6)
 
 Contrôle de semences et de plants (art. 22, al. 4)
 Analyse complète (pureté, faculté germinative, nombre de
-semences étrangères et teneur en eau) d’échantillons épurés pour la certification de semences
+semences étrangères et teneur en eau) d’échantillons épurés
+pour la certification de semences
 a. de céréales, maïs et légumineuses à grosses graines
 b. d’espèces de trèfles et de graminées
 
@@ -389,7 +404,7 @@ b. d’espèces de trèfles et de graminées
 6
 
 Ordonnance du DFE du 7 décembre 1998 sur les semences
-et plants 16:
+et plants 15:
 
 6.1
 
@@ -399,14 +414,12 @@ Emolument annuel pour:
 a. pommes de terre:
 1. une variété
 2. chaque nouvelle variété du même obtenteur
-
-4000
-4500
-
 b. toutes les autres espèces:
 1. une variété
 2. chaque nouvelle variété du même obtenteur
 
+4000
+4500
 2500
 3000
 
@@ -422,10 +435,26 @@ Contrôle cultural, par échantillon
 
 40
 
+13
+14
+15
+
+6
+
+RS 916.145.211
+RS 916.151
+RS 916.151.1
+
+910.11
+
+Emoluments perçus par l'OFAG
+
+Francs
+
 7
 
 Ordonnance du 23 juin 1999 sur les produits
-phytosanitaires 17:
+phytosanitaires 16:
 
 7.1
 
@@ -439,36 +468,21 @@ titulaire de la première autorisation (art. 14)
 
 700
 
+7.3
+
 Emolument de base pour le traitement d’une demande pour
 une deuxième autorisation sans l’assentiment du titulaire de
 la première autorisation (art. 14)
 
 1400
 
-7.2
-7.3
-
-15
-16
-17
-
-6
-
-RS 916.151
-RS 916.151.1
-RS 916.161
-
-910.11
-
-Emoluments perçus par l'OFAG
-
-Francs
-
 7.4
 
 Examen de produits phytosanitaires (art. 8):
 a. examens chimiques et physico-chimiques
 b. examens biologiques
+
+7.2
 
 30 à 500
 1900 à 11 000
@@ -479,25 +493,33 @@ Etablissement de certificats d’exportation (art. 9, al. 5)
 
 8
 
-Ordonnance du 26 janvier 1994 sur les engrais 18:
+Ordonnance du 10 janvier 2001 sur les engrais17
 
 8.1
 
 Emolument de base pour le traitement d’une demande
-d’autorisation d’un engrais (art. 11)
+d’inscription d’un type d’engrais dans la liste des engrais
+(art. 7)
 
-200
+100
 
 8.2
 
 Emolument de base pour le traitement d’une demande
-d’inscription dans la liste des engrais (art. 8)
+d’autorisation d’un engrais (art. 10)
 
-100
+200
 
 8.3
 
-Analyses de contrôle (art. 23):
+Emolument de base pour le traitement de l’inscription d’un
+engrais (art. 19)
+
+100
+
+8.4
+
+Analyses de contrôle (art. 29):
 Analyse du compost MS, MO, conductibilité, N, P, K,
 Ca, Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
 Analyse des boues
@@ -517,7 +539,7 @@ Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
 9
 
 Ordonnance du 26 mai 1999 sur les aliments pour
-animaux19:
+animaux18:
 
 9.1
 
@@ -528,13 +550,31 @@ la liste des additifs et des aliments diététiques homologués
 
 100
 
-9.2
-
 Emolument de base pour le traitement d’une demande
 d’inscription sur la liste des aliments OGM pour animaux
 (art. 6)
 
 1400
+
+9.2
+
+16
+17
+18
+
+RS 916.161
+RS 916.171
+RS 916.307
+
+7
+
+910.11
+
+Agriculture
+
+Francs
+
+9.3
 
 Emolument de base pour le traitement d’une demande
 d’autorisation d’un aliment pour animaux (art. 8)
@@ -563,110 +603,96 @@ nécessaire
 
 70
 
-9.3
 9.4
-
-18
-19
-
-RS 916.171
-RS 916.307
-
-7
-
-910.11
-
-Agriculture
-
-Francs
 
 10
 
-Ordonnance du 13 avril 1999 réglant l’assurance de la
-qualité dans l’exploitation de production laitière 20:
+Ordonnance du DFE du 13 avril 1999 réglant l’assurance
+de la qualité dans l’exploitation de production laitière 19:
 
 10.1
 
 Emolument de base pour le traitement d’une demande de
 reconnaissance des
-
-10.2
-
 a. produits chimiques de nettoyage et de désinfection
 (art. 22, al. 1, et 25, al. 3)
-
-650
-
 b. produits chimiques de nettoyage (art. 22, al. 1, et 25,
 al. 3)
-
-500
-
 c. produits chimiques de désinfection
 (art. 22, al. 1, et 25, al. 3)
-
-650
-
-d. produits pour l’hygiène des mamelles avant la traite ainsi que des graisses à traire (art. 20, al. 5 et 7)
-
-750
-
+d. produits pour l’hygiène des mamelles avant la traite ainsi
+que des graisses à traire (art. 20, al. 5 et 7)
 e. moyens de lutte contre les mouches à base d’insecticides
 (art. 10, al. 3)
 
-500
+10.2
 
 Octroi d’une deuxième reconnaissance avec l’assentiment
 du titulaire de la première reconnaissance
 
-330
-
 11
 
-Ordonnance du 13 avril 1999 sur l’assurance de la qualité
-pour la transformation artisanale du lait 21:
+Ordonnance du DFE du 13 avril 1999 réglant l’assurance
+de la qualité pour la transformation artisanale du lait 20:
 
 11.1
 
 Emolument de base pour le traitement d’une demande de
 reconnaissance des
-
-11.2
-12
-
 a. produits chimiques de nettoyage et de désinfection
 (art. 29, al. 1, 64, al. 1, et 92, al. 1)
-
-650
-
 b. produits chimiques de nettoyage
 (art. 29, al. 1, 64, al. 1, et 92, al. 1)
-
-500
-
 c. produits chimiques de désinfection
 (art. 29, al. 1, 64, al. 1, et 92, al. 1)
 
-650
-
-Octroi d’une deuxième reconnaissance avec l’assentiment
-du titulaire de la première reconnaissance
-
-330
-
-Ordonnance du 7 décembre 1998 sur le contingentement
-laitier22:
-Emolument de traitement pour une annonce a posteriori
-(art. 11, al. 2bis)
-
+19
 20
-21
-22
 
 8
 
 RS 916.351.021.1
 RS 916.351.021.3
-RS 916.350.1
+
+650
+500
+650
+750
+500
+330
+
+650
+500
+650
+
+Emoluments perçus par l'OFAG
+
+910.11
+
+Francs
+
+11.2
+12
+
+Octroi d’une deuxième reconnaissance avec l’assentiment
+du titulaire de la première reconnaissance
+Ordonnance du 7 décembre 1998 sur le contingentement
+laitier21:
+Emolument de traitement pour une annonce a posteriori
+(art. 11, al. 2bis)
+
+21
+
+330
 
 25
+
+RS 916.350.1
+
+9
+
+910.11
+
+10
+
+Agriculture
