@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20010101-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Administrativmassnahmen-Register
 741.55
 
 (ADMAS-Register-Verordnung)
-vom 18. Oktober 2000 (Stand am 12. Dezember 2000)
+vom 18. Oktober 2000 (Stand am 22. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104b des Strassenverkehrsgesetzes vom 19. Dezember 19581
@@ -130,9 +130,10 @@ c.
 die Eidgenössische Fahrzeugkontrolle bei der Erteilung und dem Entzug von
 militärischen Führerausweisen.
 
-2 Die nach Absatz 1 berechtigten Behörden, die nicht direkt (online) an ADMAS an-
+2 Die nach Absatz 1 berechtigten Behörden, die nicht direkt (online) an ADMAS
 
-geschlossen sind, erhalten darin enthaltene und zur Erfüllung ihrer gesetzlichen Aufgaben notwendige Auskünfte von den zuständigen Entzugsbehörden.
+angeschlossen sind, erhalten darin enthaltene und zur Erfüllung ihrer gesetzlichen
+Aufgaben notwendige Auskünfte von den zuständigen Entzugsbehörden.
 3 Die zugriffsberechtigten Behörden bezeichnen die Personen, die zur Datenabfrage
 
 berechtigt sind.
@@ -162,8 +163,8 @@ Verweigerung und Entzug von:
 2. Fahrlehrerausweisen (Art. 61 der Verordnung vom 27. Okt. 19763 über
 die Zulassung von Personen und Fahrzeugen zum Strassenverkehr,
 VZV),
-3. Bewilligungen zur Ausbildung von Lastwagenführer-Lehrlingen
-(Art. 17 VZV);
+3.4 Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen (Art. 20
+VZV);
 
 b.
 
@@ -182,19 +183,17 @@ e.
 
 Verwarnung (Art. 16 Abs. 2 SVG und Art. 31 Abs. 2 VZV);
 
-f.
+f.5
 
-Anordnung einer medizinischen oder verkehrspsychologischen Untersuchung (Art. 7 und 9 VZV) im Rahmen eines Administrativverfahrens;
+Anordnung einer medizinischen oder verkehrspsychologischen Untersuchung (Art. 7 Abs. 1, 9 Abs. 1, 11a, 11b Abs. 1 Bst. a und b sowie 27
+Abs. 1 VZV) im Rahmen eines Administrativverfahrens;
 
 g.
 
 Anordnung von Auflagen (Art. 10 Abs. 3 SVG) im Rahmen eines Administrativverfahrens;
 
-h.
-
-Anordnung einer neuen Führerprüfung (Art. 14 Abs. 3 SVG und Art. 24
-Abs. 1 VZV);
-
+h.6 Anordnung einer neuen Führerprüfung (Art. 14 Abs. 3 SVG und Art. 28
+Abs. 1 und 2 VZV);
 i.
 
 Aufgebot zur Teilnahme am Verkehrsunterricht zur Nachschulung
@@ -211,6 +210,9 @@ Daten
 Folgende Daten werden in ADMAS erfasst:
 
 3
+4
+5
+6
 
 a.
 
@@ -220,6 +222,20 @@ b.
 
 kantonale Referenznummer;
 
+SR 741.51
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3320).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3320).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3320).
+
+3
+
+741.55
+
+Strassenverkehr
+
 c.
 
 als Personenstammdaten:
@@ -228,25 +244,11 @@ als Personenstammdaten:
 3. Vorname(n),
 4. Geschlecht,
 5. Geburtsdatum,
-SR 741.51
-
-3
-
-741.55
-
-Strassenverkehr
-
-6.
-7.
-8.
-9.
-10.
-
-Heimatort/Geburtsort,
-Nationalität,
-Beruf (fakultativ),
-zu verwendende Amtssprache,
-bei Verwechslungsgefahr: die Identität präzisierende Bemerkungen, wie
+6. Heimatort/Geburtsort,
+7. Nationalität,
+8. Beruf (fakultativ),
+9. zu verwendende Amtssprache,
+10. bei Verwechslungsgefahr: die Identität präzisierende Bemerkungen, wie
 Elternnamen;
 
 d.
@@ -287,7 +289,14 @@ sibilität.
 
 Berichtigung, Ergänzung oder Vernichtung durch die Entzugsbehörden oder nimmt
 nach Rücksprache mit diesen die erforderlichen Anpassungen selbst vor.
+
+4
+
+ADMAS-Register-Verordnung
+
 Art. 10
+
+741.55
 
 Entfernung von Massnahmen
 
@@ -295,9 +304,6 @@ Entfernung von Massnahmen
 
 lehrerausweises sowie Fahrverbote werden zehn Jahre nach deren Ablauf oder deren
 Aufhebung aus ADMAS entfernt, wenn sie verfügt wurden:
-
-4
-
 a.
 
 als Sicherungsmassnahme auf unbestimmte Zeit;
@@ -305,10 +311,6 @@ als Sicherungsmassnahme auf unbestimmte Zeit;
 b.
 
 als Warnungsmassnahme wegen Fahrens in angetrunkenem Zustand, Vereitelung der Blutprobe oder Fahrens unter Betäubungs- oder Arzneimitteleinfluss.
-
-ADMAS-Register-Verordnung
-
-741.55
 
 2 Andere als die in Absatz 1 erwähnten Verweigerungen, Entzüge und Aberkennungen des Lernfahr-, Führer-, oder Fahrlehrerausweises sowie Fahrverbote werden
 fünf Jahre nach deren Aufhebung oder Ablauf aus ADMAS entfernt.
@@ -371,6 +373,11 @@ die Zulassung von Personen zum Strassenverkehr;
 b.
 
 die Auskunftserteilung an Strafverfolgungs- und -gerichtsbehörden betreffend den automobilistischen Leumund einer Person.
+5
+
+741.55
+
+Strassenverkehr
 
 4. Abschnitt: Auskunftsrechte
 Art. 13
@@ -380,13 +387,7 @@ Auskunfts- und Berichtigungsrecht der betroffenen Person
 1 Jede Person hat das Recht, bei der Entzugsbehörde ihres Wohnortes Auskunft über
 
 ihre eigenen Daten zu verlangen. Bei Urteilsunfähigen steht das Auskunftsrecht
-auch dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber aus5
-
-741.55
-
-Strassenverkehr
-
-schliesslich im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat sich auszuweisen und ein schriftliches Gesuch einzureichen.
+auch dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschliesslich im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat sich auszuweisen und ein schriftliches Gesuch einzureichen.
 2 Die Behörde gibt die Daten innert 30 Tagen nach Erhalt des Auskunftsbegehrens
 
 vollständig, unentgeltlich und in der Regel schriftlich bekannt.
@@ -427,7 +428,14 @@ tung im eigenen Bereich.
 2 Sie stellen insbesondere sicher, dass nur richtige und vollständig nachgeführte
 
 Daten in ADMAS eingetragen oder der zuständigen Stelle gemeldet werden.
+
+6
+
+ADMAS-Register-Verordnung
+
 Art. 18
+
+741.55
 
 Organisatorische und technische Massnahmen
 
@@ -435,18 +443,10 @@ Organisatorische und technische Massnahmen
 
 mungen erforderlichen organisatorischen und technischen Massnahmen, damit ihre
 Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder
-Entwendung geschützt sind. Sie regeln insbesondere den Zugang zu den Datensta-
-
-6
-
-ADMAS-Register-Verordnung
-
-741.55
-
-tionen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
+Entwendung geschützt sind. Sie regeln insbesondere den Zugang zu den Datenstationen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19934 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 20005.
+19937 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 20008.
 3 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
@@ -468,40 +468,41 @@ Art. 21
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von in ADMAS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 19936 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 19927.
+14. Juni 19939 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199210.
+
+7
+8
+9
+10
+
+SR 235.11
+SR 172.010.58
+SR 235.11
+SR 431.01
+
+7
+
+741.55
+
+Strassenverkehr
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 19768 über die Zulassung von Personen und
+Die Verordnung vom 27. Oktober 197611 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Art. 118 und 129
 Aufgehoben
-
-4
-5
-6
-7
-8
-
-SR 235.11
-SR 172.010.58
-SR 235.11
-SR 431.01
-SR 741.51
-
-7
-
-741.55
-
 Art. 23
-
-Strassenverkehr
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
+11
+
 8
+
+SR 741.51
