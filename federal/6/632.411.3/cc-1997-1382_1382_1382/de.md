@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 28. Dezember 2001)
+vom 28. Mai 1997 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
@@ -239,7 +239,7 @@ Art. 14
 
 Der Anhang (Gebührentarif) zur Verordnung vom 22. August 19848 über die Gebühren der Zollverwaltung wird wie folgt geändert:
 Ziffern 103 und 104
-...9
+...
 Art. 15
 
 Inkrafttreten
@@ -249,92 +249,90 @@ Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 7
 
 8
-9
 
 4
 
 [AS 1973 703, 1974 1954, 1987 2665, 1992 823 Art. 5 Ziff. 1 1315 Art. 5 Ziff. 1,
 1993 18 Art. 5 Ziff. 1 1319 Art. 5 1482 Art. 5 Ziff. 1 2272 Art. 5 Ziff. 1 2773
 Art. 5 2970 Art. 5, 1994 670 Art. 3]
-SR 631.152.1
-Text eingefügt in der genannten V.
+SR 631.152.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Ausstellung von Ursprungsnachweisen
 
 632.411.3
 
-Anhang10
+Anhang9
 (Art. 1)
 
 Verzeichnis internationaler Abkommen
 
+9
 10
 11
 12
 13
 14
+
 15
 
 16
-
 17
 18
 19
 20
-21
 
 a.
 
-Übereinkommen vom 4. Januar 196011 zur Errichtung der Europäischen
+Übereinkommen vom 4. Januar 196010 zur Errichtung der Europäischen
 Freihandelsassoziation (EFTA); Anhang B zum Übereinkommen;
 
 b.
 
-Abkommen vom 22. Juli 197212 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft; Protokoll Nr. 3
-zum Abkommen13;
+Abkommen vom 22. Juli 197211 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft; Protokoll Nr. 3
+zum Abkommen12;
 
 c.
 
-Abkommen vom 10. Dezember 199114 zwischen den EFTA-Ländern und
+Abkommen vom 10. Dezember 199113 zwischen den EFTA-Ländern und
 der Türkei; Protokoll B zum Abkommen;
 
 d.
 
-Abkommen vom 20. März 199215 zwischen den EFTA-Staaten und der
+Abkommen vom 20. März 199214 zwischen den EFTA-Staaten und der
 Slowakischen Republik; Protokoll B zum Abkommen;
 
 e.
 
-Abkommen vom 20. März 199216 zwischen den EFTA-Staaten und der
+Abkommen vom 20. März 199215 zwischen den EFTA-Staaten und der
 Tschechischen Republik; Protokoll B zum Abkommen;
 
 f.
 
-Abkommen vom 17. September 199217 zwischen den EFTA-Staaten und
+Abkommen vom 17. September 199216 zwischen den EFTA-Staaten und
 Israel; Protokoll B zum Abkommen;
 
 g.
 
-Abkommen vom 10. Dezember 199218 zwischen den EFTA-Staaten und
+Abkommen vom 10. Dezember 199217 zwischen den EFTA-Staaten und
 Rumänien; Protokoll B zum Abkommen;
 
 h.
 
-Abkommen vom 10. Dezember 199219 zwischen den EFTA-Staaten und der
+Abkommen vom 10. Dezember 199218 zwischen den EFTA-Staaten und der
 Republik Polen; Protokoll B zum Abkommen;
 
 i.
 
-Abkommen vom 29. März 199320 zwischen den EFTA-Staaten und Ungarn;
+Abkommen vom 29. März 199319 zwischen den EFTA-Staaten und Ungarn;
 Protokoll B zum Abkommen;
 
 k.
 
-Abkommen vom 29. März 199321 zwischen den EFTA-Staaten und der
+Abkommen vom 29. März 199320 zwischen den EFTA-Staaten und der
 Republik Bulgarien; Protokoll B zum Abkommen;
 
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3376).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001 (AS 2001 3376). Bereinigt gemäss Ziff.
+III 1 der V vom 15. Juni 2001, in Kraft seit 1. Mai 2002 (AS 2002 740).
 SR 0.632.31
 SR 0.632.401
 SR 0.632.401.3
@@ -357,15 +355,16 @@ SR 0.632.312.141
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Abkommen vom 12. Januar 199422 zwischen den Regierungen der Schweiz,
+Abkommen vom 12. Januar 199421 zwischen den Regierungen der Schweiz,
 Dänemarks und der Färöer-Inseln über den Freihandel zwischen der Schweiz
 und den Färöern; Protokoll Nr. 3 zum Abkommen;
 
 l.
 
-m. Abkommen vom 13. Juni 199523 zwischen den EFTA-Staaten und der
+m. Abkommen vom 13. Juni 199522 zwischen den EFTA-Staaten und der
 Republik Slowenien; Protokoll B zum Abkommen;
 
+21
 22
 23
 24
@@ -377,63 +376,62 @@ Republik Slowenien; Protokoll B zum Abkommen;
 30
 31
 32
-33
 
 6
 
 n.
 
-Vereinbarung in Form eines Briefwechsels vom 13. Juni 199524 zwischen
+Vereinbarung in Form eines Briefwechsels vom 13. Juni 199523 zwischen
 der Schweizerischen Eidgenossenschaft und der Republik Slowenien;
 Anhang II zur Vereinbarung;
 
 o.
 
-Abkommen vom 8. Dezember 199525 zwischen den EFTA-Staaten und der
+Abkommen vom 8. Dezember 199524 zwischen den EFTA-Staaten und der
 Republik Estland; Protokoll B zum Abkommen;
 
 p.
 
-Vereinbarung in Form eines Briefwechsels vom 10. Mai 199626 zwischen
+Vereinbarung in Form eines Briefwechsels vom 10. Mai 199625 zwischen
 der Schweizerischen Eidgenossenschaft und der Republik Estland über
 Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 q.
 
-Abkommen vom 8. Dezember 199527 zwischen den EFTA-Staaten und der
+Abkommen vom 8. Dezember 199526 zwischen den EFTA-Staaten und der
 Republik Lettland; Protokoll B zum Abkommen;
 
 r.
 
-Vereinbarung in Form eines Briefwechsels vom 10. Mai 199628 zwischen
+Vereinbarung in Form eines Briefwechsels vom 10. Mai 199627 zwischen
 der Schweizerischen Eidgenossenschaft und der Republik Lettland über
 Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 s.
 
-Abkommen vom 8. Dezember 199529 zwischen den EFTA-Staaten und der
+Abkommen vom 8. Dezember 199528 zwischen den EFTA-Staaten und der
 Republik Litauen; Protokoll B zum Abkommen;
 
 t.
 
-Vereinbarung in Form eines Briefwechsels vom 23. Mai 199630 zwischen
+Vereinbarung in Form eines Briefwechsels vom 23. Mai 199629 zwischen
 der Schweizerischen Eidgenossenschaft und der Republik Litauen über
 Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 u.
 
-Abkommen vom 19. Juni 199731 zwischen den EFTA-Staaten und dem
+Abkommen vom 19. Juni 199730 zwischen den EFTA-Staaten und dem
 Königreich Marokko; Protokoll B zum Abkommen;
 
 v.
 
-Vereinbarung in Form eines Briefwechsels vom 19. Juni 199732 zwischen
+Vereinbarung in Form eines Briefwechsels vom 19. Juni 199731 zwischen
 der Schweizerischen Eidgenossenschaft und und dem Königreich Marokko
 über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 w.
 
-Interimsabkommen vom 30. November 199833 zwischen den EFTA-Staaten
+Interimsabkommen vom 30. November 199832 zwischen den EFTA-Staaten
 und der PLO, handelnd zu Gunsten der Palästinensischen Behörde; Protokoll B zum Abkommen;
 
 SR 0.632.313.141
@@ -455,30 +453,36 @@ Ausstellung von Ursprungsnachweisen
 
 x.
 
-Vereinbarung in Form eines Briefwechsels vom 30. November 199834 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen
+Vereinbarung in Form eines Briefwechsels vom 30. November 199833 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen
 Behörde über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 y.
 
-Freihandelsabkommen vom 27. November 200035 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten; Anhang I zum
+Freihandelsabkommen vom 27. November 200034 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten; Anhang I zum
 Abkommen;
 
 z.
 
-Landwirtschaftsabkommen vom 27. November 200036 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten;
+Landwirtschaftsabkommen vom 27. November 200035 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten;
 Anhang III zum Abkommen;
 
-aa. Abkommen vom 21. Juni 200137 zwischen den EFTA-Staaten und der
+aa. Abkommen vom 21. Juni 200136 zwischen den EFTA-Staaten und der
 Republik Kroatien; Annex III zum Abkommen;
-ab. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200138 zwischen
+ab. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200137 zwischen
 der Schweizerischen Eidgenossenschaft und der Republik Kroatien über
 Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
-ac. Abkommen vom 21. Juni 200139 zwischen den EFTA-Staaten und dem
+ac. Abkommen vom 21. Juni 200138 zwischen den EFTA-Staaten und dem
 Königreich Jordanien; Protokoll B zum Abkommen;
-ad. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200140 zwischen
+ad. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200139 zwischen
 der Schweizerischen Eidgenossenschaft und dem Königreich Jordanien über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
+ae. Abkommen vom 19. Juni 200040 zwischen den EFTA-Staaten und der
+Republik Mazedonien; Protokoll B zum Abkommen;
+af. Vereinbarung in Form eines Briefwechsels vom 19. Juni 200041 zwischen
+der Schweizerischen Eidgenossenschaft und der Reupblik Mazedonien über
 Abmachungen im Agrarbereich; Anhang III zur Vereinbarung.
 
+33
 34
 35
 36
@@ -486,14 +490,17 @@ Abmachungen im Agrarbereich; Anhang III zur Vereinbarung.
 38
 39
 40
+41
 
 BBl 1999 1331
 BBl 2001 1872
 BBl 2001 1938
-BBl ...
-BBl ...
-BBl ...
-BBl ...
+BBl 2002 1379
+BBl 2002 1421
+BBl 2002 1307
+BBl 2002 1344
+BBl 2001 977
+BBl 2001 1014
 
 7
 
