@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Ordonnance du 28 octobre 1992 sur la protection des zones alluviales d'importance nationale (Ordonnance sur les zones alluviales)"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20010801-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importance nationale
 451.31
 
 (Ordonnance sur les zones alluviales)
-du 28 octobre 1992 (Etat le 14 août 2001)
+du 28 octobre 1992 (Etat le 4 février 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 19661
@@ -35,8 +35,7 @@ Description des objets
 1 La description des objets est publiée séparément. En tant qu’annexe 2, elle fait par-
 
 tie intégrante de la présente ordonnance.
-2 Cette publication peut être consultée en tout temps à la Chancellerie fédérale, à
-l’Office fédéral de l’environnement, des forêts et du paysage (office fédéral) et auprès des cantons. Ceux-ci désignent les services concernés.
+2 La publication peut être consultée en tout temps à l’Office fédéral de l’environnement, des forêts et du paysage (office fédéral) et auprès des cantons.2 Ceux-ci désignent les services concernés.
 
 Art. 3
 
@@ -58,12 +57,13 @@ But visé par la protection
 
 servation et le développement de la flore et de la faune indigènes typiques des zones
 alluviales et des éléments écologiques indispensables à leur existence ainsi que la
-conservation et, pour autant que ce soit judicieux et faisable, le rétablissement de la
-dynamique naturelle du régime des eaux et du charriage.
-
 RO 1992 2080
 1
 RS 451
+2
+Nouvelle teneur selon le ch. I 1 de l’O du 15 janv. 2003 concernant la modification de la
+réglementation sur la consultation dans les ordonnances en matière de biotopes selon
+l’art. 18a LPN (RO 2003 249).
 
 1
 
@@ -71,6 +71,8 @@ RS 451
 
 Protection de la nature et du paysage
 
+conservation et, pour autant que ce soit judicieux et faisable, le rétablissement de la
+dynamique naturelle du régime des eaux et du charriage.
 2 On n’admettra de dérogation du but visé par la protection que pour des projets dont
 l’emplacement s’impose directement par leur destination et qui sont destinés à assurer la sécurité de l’homme face aux effets dommageables de l’eau ou qui servent un
 autre intérêt public prépondérant d’importance nationale également. L’auteur de
@@ -125,22 +127,27 @@ trois ans.
 2 Pour les cantons à faible et à moyenne capacité financière, pour lesquels la protec-
 
 tion des zones alluviales représente une charge considérable, ce délai est six ans au
-maximum lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’intérieur désigne ces cantons.
+maximum lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication3 désigne ces cantons.
+
+3
+
+2
+
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1).
+
+Ordonnance sur les zones alluviales
+
 Art. 7
+
+451.31
 
 Protection transitoire
 
 Tant que les cantons n’ont pas pris de mesures de protection et d’entretien, ils
 veillent, par des mesures immédiates et appropriées, à ce que l’état des objets ne se
 dégrade pas.
-
-2
-
-Ordonnance sur les zones alluviales
-
 Art. 8
-
-451.31
 
 Réparation des atteintes
 
@@ -177,14 +184,14 @@ ches prévues par la présente ordonnance.
 2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
 
 présente ordonnance sont régies par les art. 17 et 19 de l’ordonnance du 16 janvier
-19912 sur la protection de la nature et du paysage.
+19914 sur la protection de la nature et du paysage.
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 novembre 1992.
 
-2
+4
 
 RS 451.1
 
@@ -194,7 +201,7 @@ RS 451.1
 
 Protection de la nature et du paysage
 
-Annexe 13
+Annexe 15
 (art. 1er)
 
 Liste des zones alluviales d’importance nationale
@@ -211,10 +218,10 @@ Révision
 Canton de Zurich
 5 Eggrank – Thurspitz
 
-Andelfingen, Flaach, Kleinandelfingen, Marthalen4
+Andelfingen, Flaach, Kleinandelfingen, Marthalen6
 92 Still Rüss – Rickenbach
-Ottenbach5
-95 Ober Schachen – Rüssspitz Obfelden6
+Ottenbach7
+95 Ober Schachen – Rüssspitz Obfelden8
 
 1992
 1992
@@ -243,7 +250,7 @@ gen, Wileroltigen
 1992
 55 Senseauen
 Albligen, Guggisberg, Köniz,
-Wahlern7
+Wahlern9
 58 Teuffengraben – Sackau
 Rüeggisberg, Rüschegg,
 1992
@@ -267,11 +274,11 @@ Kandersteg
 1992
 75 Brünnlisau
 Diemtigen, Erlenbach, Wimmis 1992
-3
-4
 5
 6
 7
+8
+9
 
 4
 
@@ -337,8 +344,8 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Ins8
-Arch9
+Gampelen, Ins10
+Arch11
 Erlach, Twann
 Hagneck, Lüscherz
 Lauenen
@@ -349,7 +356,7 @@ Innertkirchen
 Guttannen
 Schattenhalb
 Guttannen
-Kandersteg10
+Kandersteg12
 Reichenbach im Kandertal
 
 1992
@@ -415,9 +422,9 @@ Canton d’Uri
 1228 Kartigelfirn
 1229 Wallenburfirn
 
-8
-9
 10
+11
+12
 
 2001
 
@@ -440,7 +447,7 @@ Commune(s)
 Inscription
 
 Muotathal
-Rothenthurm11
+Rothenthurm13
 Lachen
 
 1992
@@ -483,11 +490,11 @@ Canton de Glaris
 216 Chrauchbach: Haris
 1302 Oberstafelbach
 Canton de Zoug
-95 Ober Schachen – Rüssspitz Hünenberg12
+95 Ober Schachen – Rüssspitz Hünenberg14
 97 Frauental
 Cham
 110 Biber im Aegeriried
-Oberägeri13
+Oberägeri15
 
 1992
 1992
@@ -495,9 +502,9 @@ Oberägeri13
 
 Canton de Fribourg
 1992
-Villeneuve14
+Villeneuve16
 Heitenried, Plaffeien, St. Antoni, 1992
-Ueberstorf, Zumholz15
+Ueberstorf, Zumholz17
 60 Bois du Dévin
 Marly
 1992
@@ -513,11 +520,11 @@ Grandvillard, Gruyères
 52 Les Iles de Villeneuve
 55 Senseauen
 
-11
-12
 13
 14
 15
+16
+17
 
 6
 
@@ -545,7 +552,7 @@ Inscription
 
 Albeuve, Grandvillard, Lessoc, 1992
 Neirivue, Villars-sous-Mont
-Cheyres16
+Cheyres18
 1992
 
 203 Les Grèves d’Yvonand–
@@ -555,11 +562,11 @@ Cheyres
 Font
 205 Les Grèves d’Estavayer-le- Autavaux, Estavayer-le-Lac Fo- 1992
 Lac – Chevroux
-rel17
-206 Les Grèves de Chevroux – Gletterens, Portalban18
+rel19
+206 Les Grèves de Chevroux – Gletterens, Portalban20
 1992
 Portalban
-207 Les Grèves de Portalban – Delley19
+207 Les Grèves de Portalban – Delley21
 1992
 Cudrefin
 217 La Neirigue et la Glâne
@@ -579,13 +586,13 @@ Canton de Soleure
 221 Aare bei Altreu
 
 Luterbach
-Bettlach20
+Bettlach22
 
 1992
 1992
 
 Schleitheim
-Buchberg, Rüdlingen21
+Buchberg, Rüdlingen23
 
 1992
 1992
@@ -600,12 +607,12 @@ Canton de Schaffhouse
 Canton d’Appenzell RhodesExtérieures
 Sans objet
 
-16
-17
 18
 19
 20
 21
+22
+23
 
 Communes sur le territoire desquelles l’objet est situé: Cheyres FR/Yvonnand VD.
 Communes sur le territoire desquelles l’objet est situé: Autavaux, Estavayer-le-Lac, Forel FR/
@@ -636,7 +643,7 @@ Révision
 Canton d’Appenzell RhodesIntérieures
 Sans objet
 Canton de Saint-Gall
-Niederbüren22
+Niederbüren24
 Flawil, Oberbüren, Oberuzwil,
 Uzwil
 16 Gillhof – Glattbrugg
@@ -680,8 +687,8 @@ Canton des Grisons
 185 Craviz
 187 Blaisch dal Piz dal Ras
 188 San Batrumieu
-22
-23
+24
+25
 
 8
 
@@ -704,7 +711,7 @@ Tujetsch
 Breil/Brigels, Rueun, Wal1992
 tensburg
 1992
-S. Vittore23
+S. Vittore25
 Roveredo, S. Vittore
 1992
 Grono, Leggia
@@ -899,8 +906,8 @@ Künten
 Rottenschwil, Unterlunkhofen
 92 Still Rüss – Rickenbach
 Aristau, Jonen, Merenschwand,
-Rottenschwil24
-95 Ober Schachen – Rüssspitz Merenschwand, Mühlau25
+Rottenschwil26
+95 Ober Schachen – Rüssspitz Merenschwand, Mühlau27
 220 Rossgarten
 Schwaderloch
 
@@ -928,7 +935,7 @@ Frauenfeld
 Frauenfeld
 Felben, Pfyn
 Bischofszell
-Bischofszell26
+Bischofszell28
 
 1992
 1992
@@ -949,7 +956,7 @@ Ponto-Valentino, Prugiasco,
 Torre
 Olivone
 Lumino
-Lumino27
+Lumino29
 Gudo, Sementina
 Cadenazzo, Cugnasco, Gudo,
 Locarno
@@ -983,10 +990,10 @@ Canton du Tessin
 170 Saleggio
 171 Maggia
 172 Somprei – Lovalt
-24
-25
 26
 27
+28
+29
 
 10
 
@@ -1040,14 +1047,14 @@ Canton de Vaud
 68 La Sarine près Châteaud’Oex
 118 Grand Bataillard
 
-28
-29
 30
 31
 32
+33
+34
 
 Le Chenit
-Granges-près-Marnand28
+Granges-près-Marnand30
 Château-d’Oex
 
 1992
@@ -1091,18 +1098,18 @@ Chéseaux-Noréaz, Yverdon-les- 1992
 Yvonand
 Bains, Yvonand
 203 Les Grèves d’Yvonand–
-Yvonand29
+Yvonand31
 1992
 Cheyres
-205 Les Grèves d’Estavayer-le- Chevroux30
+205 Les Grèves d’Estavayer-le- Chevroux32
 1992
 Lac–Chevroux
-206 Les Grèves de Chevroux– Chevroux31
+206 Les Grèves de Chevroux– Chevroux33
 1992
 Portalban
 207 Les Grèves de Portalban– Chabrey, Champmartin, Cudre- 1992
 Cudrefin
-fin32
+fin34
 208 Les Grèves du Chablais de Cudrefin
 1992
 Cudrefin
@@ -1224,7 +1231,7 @@ Nendaz
 1215 Rhonegletscher
 Oberwald
 1354 Spittelmatte
-Leukerbad33
+Leukerbad35
 
 1992
 1992
@@ -1269,12 +1276,12 @@ Leukerbad33
 Canton de Neuchâtel
 209 Seewald – Fanel
 
-33
-34
+35
+36
 
 12
 
-Marin-Epagnier34
+Marin-Epagnier36
 
 1992
 
@@ -1329,12 +1336,12 @@ Canton du Jura
 
 Protection de la nature et du paysage
 
-Annexe 235
+Annexe 237
 (art. 2)
 
 Description des zones alluviales d’importance nationale
 
-35
+37
 
 14
 
