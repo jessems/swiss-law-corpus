@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000501-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 25 avril 2000)
+du 9 décembre 1997 (Etat le 20 juin 2000)
 
 L’Office fédéral de la communication,
-vu les articles 11, 2e alinéa, et 28 de la loi du 30 avril 1997 sur les télécommunications1;
-vu les articles 19, 4e alinéa, 21, 2e alinéa, 35, 1er alinéa, et 63, 1er alinéa, de
-l’ordonnance du 6 octobre 1997 sur les services de télécommunication2;
-vu les articles 2, 1er alinéa, 18, 1er alinéa, 32, et 52, 1er alinéa, de l’ordonnance du
-6 octobre 1997 sur les ressources d’adressage dans le domaine des télécommunications3,
+vu l'article 28 de la loi du 30 avril 1997 sur les télécommunications1;
+vu les articles 3b, al. 4, 18, al. 3, 19, al. 4, 21, al. 2, et 63, al. 1, de l’ordonnance
+du 6 octobre 1997 sur les services de télécommunication2;
+vu les articles 2, al, 1, 18, al. 1, 24a, al. 1, 32, et 52, al. 1, de l’ordonnance
+du 6 octobre 1997 sur les ressources d’adressage dans le domaine des
+télécommunications3,4
 arrête:
 
-Article premier
+Art. 1
 La liste des prescriptions techniques et administratives relatives aux services de télécommunication figure à l’annexe 1.
 Art. 2
 La liste des plans nationaux de numérotation et des prescriptions techniques et administratives relatives aux ressources d’adressage figure à l’annexe 2.
@@ -40,6 +41,9 @@ RS 784.10
 RS 784.101.1
 3
 RS 784.104
+4
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 22 mai 2000, en vigueur depuis le
+1er juillet 2000 (RO 2000 1486).
 
 1
 
@@ -47,18 +51,19 @@ RS 784.104
 
 Télécommunications
 
-Annexe 14
+Annexe 15
 (art. 1er)
 
 Prescriptions techniques et administratives relatives aux services
-de télécommunication5
+de télécommunication6
 1.
 2.
 3.
 4
 
-4
 5
+
+6
 
 2
 
@@ -67,24 +72,24 @@ leur interconnexion
 Prescriptions techniques et administratives concernant la qualité du service
 universel
 Prescriptions techniques et administratives concernant l'acheminement des
-appels d'urgence et leur localisation
+appels d'urgence et leur localisation (2e édition)
 Prescriptions techniques et administratives concernant les interfaces de réseaux de télécommunication
 
-Mise à jour selon le ch. I des O de l'OFCOM du 15 déc. 1998 (RO 1999 600) et du 17
-avril 2000 (RO 2000 1056).
-Le texte des prescriptions techniques et administratives n‘est pas publié au RO. Il peut
-être obtenu auprès de l‘Office fédéral de la communication, rue de l‘Avenir 44,
-case postale, 2501 Bienne
+Mise à jour selon le ch. I des O de l'OFCOM du 15 déc. 1998 (RO 1999 600), du 17 avril
+2000 (RO 2000 1056) et le ch. II de l'O de l'OFCOM du 22 mai 2000, en vigueur depuis
+le 1er juillet 2000 (RO 2000 1486).
+Le texte des prescriptions techniques et administratives n'est publié ni au RO ni au RS. Il
+peut être obtenu auprès de l'OFCOM, rue de l‘Avenir 44, case postale, 2501 Bienne
 
 Services de télécommunication et ressources d’adressage
 
 784.101.113
 
-Annexe 26
+Annexe 27
 (art. 2)
 
 Plans nationaux de numérotation et prescriptions techniques et
-administratives relatives aux ressources d’adressage7
+administratives relatives aux ressources d’adressage8
 1.
 2.
 3.
@@ -95,19 +100,19 @@ administratives relatives aux ressources d’adressage7
 8.
 9
 
-6
-
 7
 
 8
+
 9
 10
 11
+12
 
-Plan de numérotation E.164/1998 (3e édition)8
-Plan de numérotation E.164/2002 (3e édition)9
-Plan de numérotation F.6910
-Plan de numérotation X.12111
+Plan de numérotation E.164/1998 (3e édition)9
+Plan de numérotation E.164/2002 (3e édition)10
+Plan de numérotation F.6911
+Plan de numérotation X.12112
 Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
 Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle
 Prescriptions de gestion des paramètres de communication (2e édition)
@@ -118,8 +123,8 @@ Mise à jour selon le ch. I des O de l'OFCOM du 15 déc. 1998 (RO 1999 600), du 
 1999 (RO 1999 2470), du 5 nov. 1999 (RO 1999 3589) et du 17 avril 2000 (RO 2000
 1056).
 Le texte des plans nationaux de numérotation et des prescriptions techniques et
-administratives n’est pas publié au RO. Il peut être obtenu auprès de l’Office fédéral de la
-communication, rue de l’Avenir 44, case postale, 2501 Bienne.
+administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l'OFCOM,
+rue de l’Avenir 44, case postale, 2501 Bienne.
 Approuvé par la Commission fédérale de la communication le 25 oct. 1999
 Approuvé par la Commission fédérale de la communication le 25 oct. 1999
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997
