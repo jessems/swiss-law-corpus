@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
 title: "Bundesgesetz vom 21. März 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG)"
 short: "WFG"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20031001-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 842
 
 (Wohnraumförderungsgesetz, WFG)
-vom 21. März 2003 (Stand am 2. September 2003)
+vom 21. März 2003 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 108 der Bundesverfassung1,
@@ -63,6 +63,7 @@ Begriffe
 Organisationen des gemeinnützigen Wohnungsbaus gelten die Träger des
 gemeinnützigen Wohnungsbaus, ihre Dachorganisationen, Emissionszentralen sowie
 Hypothekar-Bürgschaftseinrichtungen und andere Institutionen, die sich der Förderung von preisgünstigem Wohnraum widmen.
+
 AS 2003 3083
 1
 SR 101
@@ -94,8 +95,7 @@ die bauliche Qualität und der Gebrauchswert des Wohnraums hoch sind;
 
 c.
 
-der Wohnraum und die unmittelbare Umgebung den Bedürfnissen von
-Familien, Kindern und Jugendlichen, älteren Menschen und Menschen mit
+der Wohnraum und die unmittelbare Umgebung den Bedürfnissen von Familien, Kindern und Jugendlichen, älteren Menschen und Menschen mit
 Behinderungen entsprechen;
 
 d.
@@ -111,8 +111,8 @@ Bedarf und Prioritäten
 
 gewiesenen Bedarf an preisgünstigem Wohnraum.
 2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) kann nach den
-Bedürfnissen des Wohnungsmarktes Prioritäten festlegen.
 
+Bedürfnissen des Wohnungsmarktes Prioritäten festlegen.
 Art. 7
 
 Erneuerung von bestehendem Wohnraum
@@ -135,8 +135,12 @@ Auskunftspflicht
 1 Personen,
 
 die Bundeshilfe beantragen oder empfangen, haben nach Artikel 11
-Absätze 2 und 3 des Subventionsgesetzes vom 5. Oktober 19903 (Subventionsgesetz) die erforderlichen Auskünfte zu erteilen.
-2 Wird die Auskunftspflicht verletzt, so gelangen die verwaltungsrechtlichen Sanktionen nach Artikel 40 des Subventionsgesetzes zur Anwendung.
+Absätze 2 und 3 des Subventionsgesetzes vom 5. Oktober 19903 die erforderlichen
+Auskünfte zu erteilen.
+
+2 Wird die Auskunftspflicht verletzt, so gelangen die verwaltungsrechtlichen Sank-
+
+tionen nach Artikel 40 des Subventionsgesetzes zur Anwendung.
 
 3
 
@@ -168,7 +172,7 @@ b.
 
 Bürgschaften.
 
-Art. 12
+Art. 124
 
 Zinslose oder zinsgünstige Darlehen
 
@@ -225,10 +229,14 @@ Nebenkosten
 
 Die Nebenkosten können der Mieterschaft gesondert in Rechnung gestellt werden.
 
+4
+
+Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003,
+vom 1. Jan. 2005 bis 31. Dez. 2008 (AS 2004 1633 1647; BBl 2003 5615).
+
 3
 
 842
-
 Art. 14
 
 Wohnverhältnisse
@@ -253,8 +261,8 @@ Bemessung der Darlehen
 1 Die Darlehen werden nach der Wohnungsgrösse als Pauschalbeträge festgelegt.
 2 Das Bundesamt legt die Höhe der Pauschalbeträge fest.
 3 Bei bestehendem Wohnraum wird auf den Umfang der Erneuerung abgestellt. Als
-Obergrenze gelten die Pauschalbeträge nach Absatz 1.
 
+Obergrenze gelten die Pauschalbeträge nach Absatz 1.
 Art. 17
 
 Bemessung der Zinsvergünstigung
@@ -262,16 +270,16 @@ Bemessung der Zinsvergünstigung
 1 Die Zinsvergünstigung für die Darlehen ist so zu bemessen, dass die angestrebte
 
 Mietzinsverbilligung erreicht wird.
-2 Das Bundesamt kann den Zinssatz der Wirtschaftslage und der allgemeinen Einkommensentwicklung anpassen.
+2 Das Bundesamt kann den Zinssatz der Wirtschaftslage und der allgemeinen Ein-
 
+kommensentwicklung anpassen.
 Art. 18
 
 Bürgschaften
 
-1 Das
+1 Das Bundesamt kann nachrangige Hypothekardarlehen verbürgen, wenn die Eigen-
 
-Bundesamt kann nachrangige Hypothekardarlehen verbürgen, wenn die
-Eigentümerin oder der Eigentümer über Eigenkapital in einer bestimmten Höhe verfügt.
+tümerin oder der Eigentümer über Eigenkapital in einer bestimmten Höhe verfügt.
 2 Der Mietzins wird auf Grund der Liegenschaftskosten festgelegt.
 
 Art. 19
@@ -284,6 +292,7 @@ Dauer der Bundeshilfe
 beansprucht, so kann das Bundesamt verlangen, dass innert angemessener Frist eine
 Umfinanzierung vorgenommen und die Bundeshilfe beendet wird.
 3 Auf Gesuch hin kann mit Zustimmung des Bundesamtes die Bundeshilfe vorzeitig
+
 beendet werden, sofern die Darlehen zurückbezahlt sind und die Bundesbürgschaft
 abgelöst worden ist.
 
@@ -336,7 +345,7 @@ b.
 
 Rückbürgschaften.
 
-Art. 24
+Art. 245
 
 Zinslose oder zinsgünstige Darlehen
 
@@ -347,13 +356,10 @@ lehen ausrichten.
 3 Sie sind zu amortisieren.
 4 Das Bundesamt legt die Höhe der Pauschalbeträge fest.
 
-Art. 25
+5
 
-Bemessung der Zinsvergünstigung
-
-1 Die Zinsvergünstigung für die Darlehen ist so zu bemessen, dass die Wohnkosten
-
-für die angesprochenen Bewohnergruppen wesentlich verbilligt werden.
+Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003,
+vom 1. Jan. 2005 bis 31. Dez. 2008 (AS 2004 1633 1647; BBl 2003 5615).
 
 5
 
@@ -361,8 +367,16 @@ für die angesprochenen Bewohnergruppen wesentlich verbilligt werden.
 
 Wohnverhältnisse
 
-2 Das Bundesamt kann den Zinssatz der Wirtschaftslage und der allgemeinen Einkommensentwicklung anpassen.
+Art. 25
 
+Bemessung der Zinsvergünstigung
+
+1 Die Zinsvergünstigung für die Darlehen ist so zu bemessen, dass die Wohnkosten
+
+für die angesprochenen Bewohnergruppen wesentlich verbilligt werden.
+2 Das Bundesamt kann den Zinssatz der Wirtschaftslage und der allgemeinen Ein-
+
+kommensentwicklung anpassen.
 Art. 26
 
 Rückbürgschaften
@@ -372,11 +386,12 @@ Rückbürgschaften
 kar-Bürgschaftseinrichtungen, wenn damit die Finanzierung preisgünstigen Wohneigentums sichergestellt wird.
 2 Verbürgt
 
-die Hypothekar-Bürgschaftseinrichtung zusätzlich Vorschüsse, so erstreckt sich die Rückbürgschaft auch auf diese.
+die Hypothekar-Bürgschaftseinrichtung zusätzlich Vorschüsse, so
+erstreckt sich die Rückbürgschaft auch auf diese.
 
-3 Der Bundesrat regelt die angemessene Verteilung der Risiken zwischen den
-Hypothekar-Bürgschaftseinrichtungen und dem Bund.
+3 Der Bundesrat regelt die angemessene Verteilung der Risiken zwischen den Hypo-
 
+thekar-Bürgschaftseinrichtungen und dem Bund.
 Art. 27
 
 Empfängerinnen und Empfänger der Bundeshilfe
@@ -414,6 +429,7 @@ das Vermögen der Eigentümerin oder des Eigentümers eine bestimmte
 Grenze nicht überschreitet.
 
 2 Zusätzlich darf bei der Ausrichtung von Darlehen das Einkommen eine bestimmte
+
 Grenze nicht überschreiten.
 3 Der Bundesrat regelt die Einzelheiten. Er legt insbesondere fest:
 
@@ -510,7 +526,6 @@ Kapitalbeteiligungen.
 7
 
 842
-
 Art. 35
 
 Wohnverhältnisse
@@ -539,9 +554,9 @@ kar-Bürgschaftseinrichtungen, wenn damit die Finanzierung preisgünstiger Mietw
 2 Rückbürgschaften werden gewährt, wenn die Träger des gemeinnützigen Woh-
 
 nungsbaus über Eigenkapital in einer bestimmten Höhe verfügen.
-3 Der Bundesrat regelt die angemessene Verteilung der Risiken zwischen den
-Hypothekar-Bürgschaftseinrichtungen und dem Bund und legt die Höhe des erforderlichen Eigenkapitals fest.
+3 Der Bundesrat regelt die angemessene Verteilung der Risiken zwischen den Hypo-
 
+thekar-Bürgschaftseinrichtungen und dem Bund und legt die Höhe des erforderlichen Eigenkapitals fest.
 Art. 37
 
 Zinslose oder zinsgünstige Darlehen an Dachorganisationen
@@ -594,6 +609,7 @@ Förderung der Forschung
 Bundesamt kann im Rahmen der bewilligten Kredite die Forschung im
 Bereich des Wohnungswesens fördern. Diese soll insbesondere dazu dienen, die
 Markttransparenz zu erhöhen sowie Grundlagen für eine Verbesserung des Wohnraumangebots und des Wohnumfelds zu erarbeiten.
+
 2 Das Bundesamt kann:
 
 a.
@@ -756,11 +772,11 @@ Betroffenen nicht bekannt gegeben werden.
 
 Personendaten, die nicht besonders schützenswert sind, können auch mit
 einem Abrufverfahren zugänglich gemacht werden.
-4 Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die Ver-
 
-antwortung für die Datenverarbeitung, die Kategorien der zu erfassenden Daten
+4 Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die Verantwortung für die Datenverarbeitung, die Kategorien der zu erfassenden Daten
 sowie deren Aufbewahrungsdauer, die Zugriffs- und Bearbeitungsberechtigung und
 die Datensicherheit.
+
 Art. 51
 
 Verwaltungsrechtliche Sanktionen
@@ -770,16 +786,16 @@ Verwaltungsrechtliche Sanktionen
 Behörden durch unrichtige Angaben oder durch Vorspiegelung oder
 Unterdrückung von Tatsachen irregeführt oder wird eine solche Irreführung versucht, so ist die Zusicherung oder Ausrichtung der Bundeshilfe zu verweigern.
 Bereits erfolgte Leistungen sind zurückzufordern.
-2 Personen, die gegen Absatz 1 oder gegen die Artikel 37 und 38 des Subventionsge-
 
-setzes vom 5. Oktober 19904 verstossen, können von der Gewährung von Bundeshilfen nach diesem Gesetz oder nach anderen Erlassen des Bundes ausgeschlossen oder
+2 Personen, die gegen Absatz 1 oder gegen die Artikel 37 und 38 des Subventionsgesetzes vom 5. Oktober 19906 verstossen, können von der Gewährung von Bundeshilfen nach diesem Gesetz oder nach anderen Erlassen des Bundes ausgeschlossen oder
 bei der Vergabe von Arbeiten des Bundes gesperrt werden.
+
 Art. 52
 
 Strafbestimmungen
 
 Für Vergehen, für die Erschleichung eines Vorteils und für die Strafverfolgung
-gelten die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 19905.
+gelten die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 19907.
 Art. 53
 
 Ausserordentliche Massnahmen
@@ -788,8 +804,8 @@ Ist die Empfängerin oder der Empfänger der Bundeshilfe nicht mehr in der Lage,
 finanziellen Verpflichtungen zu erfüllen, so kann das Bundesamt ganz oder teilweise
 auf die Rückzahlung von Darlehen verzichten und Bürgschaften unter Ausschluss
 
-4
-5
+6
+7
 
 SR 616.1
 SR 616.1
@@ -811,24 +827,22 @@ Mietzinskontrolle
 1 Während der Dauer der Bundeshilfe kontrolliert das Bundesamt die Mietzinse in
 
 den nach dem 2. Abschnitt geförderten Liegenschaften.
-2 Die Mieterschaft
+2 Die Mieterschaft kann jederzeit eine Überprüfung beantragen. Das Bundesamt
 
-kann jederzeit eine Überprüfung beantragen. Das Bundesamt
 versucht, unter den Parteien eine Einigung herbeizuführen. Kommt keine Einigung
 zustande, so erlässt das Bundesamt eine Verfügung.
-
 3 Das Verfahren vor dem Bundesamt ist kostenlos; bei mutwilliger Prozessführung
 
 kann die fehlbare Partei zur gänzlichen oder teilweisen Übernahme der Verfahrenskosten verpflichtet werden.
 4 Für die Überprüfung der Nebenkosten sind die Schlichtungsbehörden nach dem
 
-Obligationenrecht6 zuständig.
+Obligationenrecht8 zuständig.
 Art. 55
 
 Gesuchsbehandlung durch beauftragte Dritte
 
 Werden Gesuche nach den Artikeln 24, 26, 36 und 37 durch beauftragte Dritte
-behandelt, so richtet sich das Verfahren nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 19907.
+behandelt, so richtet sich das Verfahren nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 19909.
 Art. 56
 
 Rechtsschutz
@@ -836,8 +850,11 @@ Rechtsschutz
 1 Verfügungen von Hypothekar-Bürgschaftseinrichtungen, Dachorganisationen und
 
 anderen Institutionen unterliegen der Beschwerde an das Bundesamt.
-2 Verfügungen und Beschwerdeentscheide des Bundesamtes unterliegen der
+2 Verfügungen
+
+und Beschwerdeentscheide des Bundesamtes unterliegen der
 Beschwerde an die Rekurskommission EVD.
+
 3 Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 Art. 57
@@ -847,8 +864,8 @@ Streitigkeiten aus Leistungsaufträgen
 Über Streitigkeiten aus Leistungsaufträgen zwischen dem Bundesamt und den
 Beauftragten entscheidet die Rekurskommission EVD als Schiedskommission.
 
-6
-7
+8
+9
 
 12
 
@@ -867,12 +884,12 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Das Bundesgesetz vom 19. März 19658 über Massnahmen zur Förderung des
+Das Bundesgesetz vom 19. März 196510 über Massnahmen zur Förderung des
 Wohnungsbaus.
 
 2.
 
-Der Bundesbeschluss vom 11. März 19719 über die zusätzliche Finanzierung
+Der Bundesbeschluss vom 11. März 197111 über die zusätzliche Finanzierung
 des Wohnungsbaus.
 
 Art. 59
@@ -881,29 +898,27 @@ Art. 59
 
 1 Gesuche, die auf Grund des Wohnbau- und Eigentumsförderungsgesetzes vom
 
-4. Oktober 197410 (WEG) eingereicht wurden und für die vor dem Inkrafttreten
+4. Oktober 197412 (WEG) eingereicht wurden und für die vor dem Inkrafttreten
 dieses Gesetzes keine Verfügung über die Zusicherung von Bundeshilfe erlassen
 wurde, werden nach neuem Recht behandelt.
 2 Die Bundeshilfe nach diesem Gesetz kann auf Gesuch hin auch für Wohnungen
 
 mit Baubeginn ab dem 1. Januar 2003 gewährt werden.
 3 Für Forschungsaufträge, die vor Inkrafttreten dieses Gesetzes erteilt wurden, gilt
+
 das WEG.
 4 Die Eidgenössische Wohnbaukommission nach Artikel 55 WEG wird mit Inkraft-
 
 treten dieses Gesetzes ersetzt durch die Eidgenössische Kommission für Wohnungswesen gemäss Artikel 49 dieses Gesetzes.
-5 Mit Inkrafttreten dieses Gesetzes finden die Vorschriften über die Mietzinskontrolle gemäss Artikel 54 auch für Streitigkeiten Anwendung, die nach dem WEG
+5 Mit Inkrafttreten dieses Gesetzes finden die Vorschriften über die Mietzinskon-
+
+trolle gemäss Artikel 54 auch für Streitigkeiten Anwendung, die nach dem WEG
 beurteilt werden. Im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits hängige
 Streitigkeiten über Nebenkosten werden vom Bundesamt beurteilt.
 6 Der Bund kann Bürgschaften, die er gestützt auf das WEG für Mietliegenschaften
 
 gewährt hat, im Rahmen von finanziellen Sanierungen vorzeitig honorieren und auf
 das Regressrecht als Bürge verzichten, wenn:
-
-8
-9
-10
-
 a.
 
 der Verzicht für den Bund die Risiken insgesamt reduziert;
@@ -916,10 +931,22 @@ c.
 
 die Eigentümerin oder der Eigentümer neue Mittel zur Finanzierung einsetzt.
 
+Art. 60
+
+Altrechtlich gewährte Darlehen
+
+Mit Inkrafttreten dieses Gesetzes verwaltet das Bundesamt die Darlehen, die gestützt
+auf den Bundesbeschluss vom 7. Oktober 194713 über Wohnungsfürsorge für Bundespersonal gewährt wurden.
+10
+11
+12
+13
+
 [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. 2 415,
 1992 288 Anhang Ziff. 40]
 [AS 1971 347]
 SR 843
+[BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
 
 13
 
@@ -927,12 +954,6 @@ SR 843
 
 Wohnverhältnisse
 
-Art. 60
-
-Altrechtlich gewährte Darlehen
-
-Mit Inkrafttreten dieses Gesetzes verwaltet das Bundesamt die Darlehen, die gestützt
-auf den Bundesbeschluss vom 7. Oktober 194711 über Wohnungsfürsorge für Bundespersonal gewährt wurden.
 Art. 61
 
 Referendum und Inkrafttreten
@@ -940,12 +961,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2003 12
-
-11
-12
+Datum des Inkrafttretens: 1. Oktober 200314
 
 14
 
-[BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
+14
+
 BRB vom 19. Aug. 2003 (AS 2003 3096)
