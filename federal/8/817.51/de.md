@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759"
 title: "Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle (VGLek)"
 short: "VGLek"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20040501-de-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20041101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Verordnung
 817.51
 
 (VGLek)
-vom 1. März 1995 (Stand am 2. März 2004)
+vom 1. März 1995 (Stand am 9. November 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 45 Absatz 3 des Lebensmittelgesetzes1,
+gestützt auf Artikel 45 Absatz 3 des Lebensmittelgesetzes vom 9. Oktober 19921,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -282,36 +282,38 @@ Beurteilung, Festlegung der Sachbezeichnung und Zulassung
 1.3 Behandlung von Lebensmitteln nach Artikel 14 LMV
 200–2000
 1.4 Bewilligung neuer Zusätze nach Artikel 184 Absatz 7 LMV
-200–2000
 Prüfung der Zusammensetzung, Bewilligung zum Inverkehrbringen sowie Beurteilung und Bewilligung der Anpreisung
+200–2000
 1.5 Bewilligung nach Artikel 15 LMV
 200–5000
 1.6 Bewilligungen nach Artikel 276 Absatz 4
 200–2000
-1.7 Bewilligungen nach Artikel 9 Absatz 5 der Nährwertverordnung 200–2000
+1.7 Bewilligungen nach Artikel 9 Absatz 5 der Nährwertverordnung
 vom 26. Juni 19957 (NwV)
+200–2000
 1.8 Bewilligungen nach Artikel 1 Absatz 2 der Verordnung
-200–2000
 vom 26. Juni 19958 über Speisepilze (Pilzverordnung, VSp)
-1.9 Bewilligungen nach Artikel 2 der Verordnung des EDI
 200–2000
+1.9 Bewilligungen nach Artikel 2 der Verordnung des EDI
 vom 27. März 20029 über die zulässigen önologischen Verfahren
 und Behandlungen
+200–2000
 2
 Zusatzstoffe
 2.1 Neue Zusatzstoffe:
-200–2000
 Prüfung der Unterlagen hinsichtlich technologischer Notwendigkeit, Anwendungsbereich, Toxikologie und Analytik sowie
 Festlegung einer Höchstkonzentration
-
+200–2000
 5
+
 6
 7
 8
 9
 
-Bereinigt gemäss Ziff. II der V vom 27. März 2002 (AS 2002 679) und Ziff. I der V vom
-15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 1115).
+Bereinigt gemäss Ziff. II der V vom 27. März 2002 (AS 2002 679), Ziff. I der V vom
+15. Dez. 2003 (AS 2004 1115) und Art. 20 Abs. 2 der Tabakverordnung vom 27. Okt.
+2004 (SR 817.06).
 SR 817.02
 SR 817.021.55
 SR 817.022.291
@@ -332,28 +334,30 @@ Prüfung der Unterlagen hinsichtlich technologischer Notwendigkeit und Analytik
 
 3
 Gebrauchsgegenstände
-3.1 Versuchsbewilligung nach Artikel 4 der Verordnung vom 1. März 200–2000
+3.1 Versuchsbewilligung nach Artikel 4 der Verordnung vom 1. März
+200–2000
 199510 über Gebrauchsgegenstände (GebrV)
-3.2 Bewilligung eines Stoffes nach den Artikeln 11 Absatz 2 und 15 200–2000
+3.2 Bewilligung eines Stoffes nach den Artikeln 11 Absatz 2 und 15
 Absatz 2 GebrV
+200–2000
 3.3 Bewilligung eines Treibmittels für Druckgaspackungen
 200–2000
 3.4 Bewilligung von Spielzeug, das Stoffe oder Zubereitungen in
-200–2000
 Mengen enthält, welche für Kinder gesundheitlich nicht
 unbedenklich sind
+200–2000
 4
+
+Raucherwaren mit Tabakersatzstoffen
+Bewilligung für Erzeugnisse nach Artikel 3 Absatz 1 der
+Tabakverordnung vom 27. Oktober 200411
 
 10
 11
 
 6
 
-Tabak und Tabakersatzstoffe
-Bewilligung von Erzeugnissen nach Artikel 16 Absatz 1 der
-Tabakverordnung vom 1. März 199511
-
 SR 817.04
 SR 817.06
 
-200–2000
+500–5000

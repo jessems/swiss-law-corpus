@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 concernant les émoluments perçus pour le contrôle des denrées alimentaires (Oémol)"
 short: "Oémol"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20040501-fr-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20041101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ des denrées alimentaires
 817.51
 
 (Oémol)
-du 1er mars 1995 (Etat le 2 mars 2004)
+du 1er mars 1995 (Etat le 9 novembre 2004)
 
 Le Conseil fédéral suisse,
-vu l’art. 45, al. 3, de la loi du 9 octobre 1992 sur les denrées alimentaires1 (LDAl),
+vu l’art. 45, al. 3, de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
 arrête:
 
 Section 1
@@ -345,12 +345,14 @@ du 26 juin 1995 sur les champignons comestibles (OCh)8
 200–2000
 
 5
+
 6
 7
 8
 
-Mise à jour selon le ch. II de l’O du 27 mars 2002 (RO 2002 679) et le ch. I de l’O du
-15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 1115).
+Mise à jour selon le ch. II de l’O du 27 mars 2002 (RO 2002 679), le ch. I de l’O du
+15 déc. 2003 (RO 2004 1115) et l'art. 20 al. 2 de l'O du 27 oct. 2004 sur le tabac
+(RS 817.06).
 RS 817.02
 RS 817.021.55
 RS 817.022.291
@@ -411,9 +413,10 @@ inoffensives pour la santé de l’enfant
 
 4.
 
-Tabac et produits du tabac
+Produits contenant des succédanés de tabac destinés
+à être fumés
 Autorisation de mise sur le marché des produits au sens de
-l’art. 16, al. 1, de l’ordonnance du 1er mars 1995 sur le
+l’art. 3, al. 1, de l’ordonnance du 27 octobre 2004 sur le
 tabac11
 
 9
@@ -426,4 +429,4 @@ RS 817.022.361
 RS 817.04
 RS 817.06
 
-200 à 2000
+500 à 5000
