@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur les denrées alimentaires (ODAI)"
 short: "ODAl"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040201-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires
 817.02
 
 (ODAl)
-du 1er mars 1995 (Etat le 27 janvier 2004)
+du 1er mars 1995 (Etat le 27 juillet 2004)
 
 Le Conseil fédéral suisse,
 vu la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -24,8 +24,9 @@ vu l’art. 31 de la loi du 18 décembre 1970 sur les épidémies2,
 vu l’art. 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)3,4
 arrête:
 
-Titre premier: Dispositions générales
-Chapitre premier:
+Titre 1
+Dispositions générales
+Chapitre 1
 Champ d’application et exigences auxquelles doivent satisfaire
 les denrées alimentaires
 Art. 1
@@ -50,14 +51,6 @@ des denrées alimentaires.
 
 2 Le tabac, les produits du tabac et les succédanés du tabac sont soumis à l’ordonnance du 1er mars 1995 sur le tabac5.
 
-Art. 2
-
-Exigences générales
-
-1 Les produits nutritifs ne peuvent contenir des substances et des organismes qu’en
-
-quantités ne présentant aucun danger pour la santé de l’homme.
-
 RO 1995 1491
 1
 RS 817.0
@@ -75,9 +68,15 @@ RS 817.06
 1
 
 817.02
+Art. 2
 
 Police des denrées alimentaires et de divers objets usuels
 
+Exigences générales
+
+1 Les produits nutritifs ne peuvent contenir des substances et des organismes qu’en
+
+quantités ne présentant aucun danger pour la santé de l’homme.
 2 Les denrées alimentaires ne doivent pas être altérées ni souillées, ni amoindries
 
 d’une autre façon dans leur valeur intrinsèque.
@@ -85,52 +84,47 @@ Art. 3
 
 Denrées alimentaires admises
 
-1 Sont admises comme denrées alimentaires:
+1 Sont admis comme denrées alimentaires:6
 
 a.
 
 les denrées alimentaires qui sont définies dans la présente sous une dénomination spécifique et qui satisfont aux exigences correspondantes;
 
-b.
+b.7 les mélanges et les préparations de denrées alimentaires visées à la let. a.
+2 Les denrées alimentaires qui ne relèvent pas de l’al. 1 sont soumises à une auto-
 
-les mélanges et les préparations de denrées alimentaires visés à la let. a qui
-se différencient nettement, aux points de vue organoleptique et nutritionnel,
-des denrées alimentaires définies sous une dénomination spécifique dans la
-présente ordonnance.
-
-2 Les denrées alimentaires qui ne relèvent pas de l’al. 1 sont soumises à une autori-
-
-sation octroyée par l’Office fédéral de la santé publique (office).6
+risation octroyée par l’Office fédéral de la santé publique (office).8
 3 Lors de l’appréciation des denrées alimentaires visées à l’al. 2, l’office examine la
 
 composition, la destination et l’étiquetage. A cet effet, il tient compte des normes
-internationales et des législations étrangères.7
+internationales et des législations étrangères.9
 3bis L’autorisation n’est octroyée qu’à des personnes domiciliées ou ayant leur siège
 social en Suisse. Les requérants établis à l’étranger doivent mandater un représentant
 en Suisse pour demander l’autorisation et assumer la responsabilité de l’application
-des prescriptions.8
+des prescriptions.10
 4 L’office peut assortir l’autorisation à la condition que le requérant présente un rap-
 
 port d’expertise, établi à ses frais conformément à l’état des connaissances scientifiques, apportant la preuve que le produit en question est inoffensif, que sa composition est conforme au but recherché et qu’il possède les propriétés revendiquées. Il
 peut, après entente avec le requérant et aux frais de ce dernier, faire appel à des experts externes et exiger d’autres éléments d’appréciation (par ex. un rapport
-d’analyse). 9
+d’analyse).11
 5 L’office fixe la dénomination spécifique dans le libellé de l’autorisation et attribue
 
 à la denrée alimentaire un numéro d’autorisation qui doit figurer sur l’emballage ou
-sur l’étiquette.10
-6 L’autorisation est limitée à 10 ans au maximum. Elle devient caduque à partir du
-
-moment où la denrée alimentaire est définie dans la présente ordonnance sous une
+sur l’étiquette.12
 
 6
 7
 8
-
 9
 10
 
+11
+12
+
 2
 
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
@@ -147,16 +141,24 @@ Ordonnance sur les denrées alimentaires
 
 817.02
 
+6 L’autorisation est limitée à 10 ans au maximum. Elle devient caduque à partir du
+
+moment où la denrée alimentaire est définie dans la présente ordonnance sous une
 dénomination spécifique ou qu’aucune demande de renouvellement n’est présentée
-avant son échéance.11
+avant son échéance.13
 7 L’office peut annuler l’autorisation lorsque les conditions d’octroi ne sont plus
 
 remplies. C’est notamment le cas lorsque, sur la base de nouvelles connaissances
 scientifiques, on ne peut exclure que la denrée alimentaire présente un danger pour
-la santé du consommateur ou que ce dernier soit induit en erreur.12
+la santé du consommateur ou que ce dernier soit induit en erreur.14
 8 L’office publie périodiquement dans la Feuille officielle suisse du commerce la
 
-liste des denrées alimentaires autorisées.13
+liste des denrées alimentaires autorisées.15
+9 Une
+
+denrée alimentaire autorisée en vertu de l’al. 2 peut être ajoutée à titre
+d’ingrédient à une denrée alimentaire composée au sens de l’al. 1, let. b. Les conditions d’autorisation s’appliquent par analogie à la denrée alimentaire composée.16
+
 Art. 4
 
 Tests de marché
@@ -185,17 +187,11 @@ des produits non destinés à la consommation immédiate qui sont transformés e
 2 Ils doivent être de nature telle qu’après traitement ou transformation dans les règles
 
 de l’art, ils permettent d’obtenir une denrée alimentaire irréprochable.
-Art. 6
 
-Addition de substances essentielles ou physiologiquement utiles aux
-denrées alimentaires
-
-Pour maintenir ou améliorer la valeur nutritive d’une denrée alimentaire, ainsi que
-pour des motifs relevant de la santé publique, il est permis d’y ajouter des substances
-essentielles ou physiologiquement utiles telles que des vitamines et des sels minéraux. Le Département fédéral de l’intérieur (DFI) règle par voie d’ordonnance (annexe 1):
-11
-12
 13
+14
+15
+16
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -203,6 +199,7 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 (RO 2002 573).
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
 
 3
 
@@ -210,6 +207,15 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 
 Police des denrées alimentaires et de divers objets usuels
 
+Art. 6
+
+Addition de substances essentielles ou physiologiquement utiles aux
+denrées alimentaires
+
+Pour maintenir ou améliorer la valeur nutritive d’une denrée alimentaire, ainsi que
+pour des motifs relevant de la santé publique, il est permis d’y ajouter des substances
+essentielles ou physiologiquement utiles telles que des vitamines et des sels minéraux. Le Département fédéral de l’intérieur (DFI) règle par voie d’ordonnance
+(annexe 1):
 a.
 
 la déclaration de ces substances;
@@ -222,7 +228,10 @@ c.
 
 les mentions publicitaires admises.
 
-Chapitre 2: Substances et micro-organismes
+Chapitre 2
+
+Substances et micro-organismes
+
 Art. 7
 
 Composants
@@ -260,9 +269,18 @@ Substances étrangères
 qui:
 a.
 
-peuvent parvenir dans les denrées alimentaires lors de l’obtention, de la fabrication, du stockage et de la préparation de celles-ci (produits pour le traitement des plantes, produits pour la protection des denrées alimentaires emmagasinées, médicaments vétérinaires, etc.);
+4
+
+peuvent parvenir dans les denrées alimentaires lors de l’obtention, de la
+fabrication, du stockage et de la préparation de celles-ci (produits pour le
+traitement des plantes, produits pour la protection des denrées alimentaires
+emmagasinées, médicaments vétérinaires, etc.);
+
+Ordonnance sur les denrées alimentaires
 
 b.
+
+817.02
 
 pénètrent dans les denrées alimentaires sous l’influence de l’environnement
 ou y apparaissent à la suite de processus chimiques ou biologiques (hydrocarbures chlorés, métaux lourds, radionucléides, nitrosamines, mycotoxines,
@@ -271,14 +289,8 @@ etc.).
 2 Le DFI règle par voie d’ordonnance (annexe 1) l’appréciation des substances étran-
 
 gères et fixe des concentrations maximales. Il peut interdire l’emploi de certains médicaments vétérinaires pour les animaux qui sont destinés à l’obtention de denrées
-alimentaires si, selon l’état actuel des connaissances scientifiques, il ne peut être ex4
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-clu que les aliments obtenus à partir de ces animaux ne présentent pas de danger
-pour la santé humaine.14
+alimentaires si, selon l’état actuel des connaissances scientifiques, il ne peut être exclu que les aliments obtenus à partir de ces animaux ne présentent pas de danger
+pour la santé humaine.17
 Art. 10
 
 Micro-organismes
@@ -301,11 +313,11 @@ les valeurs maximales des micro-organismes présents dans les denrées alimentai
 c.
 
 les méthodes d’analyse permettant d’établir les valeurs maximales au sens de
-la let. b.15
+la let. b.18
 
-3 ...16
+3 ...19
 
-Chapitre 3:
+Chapitre 3
 Procédés de fabrication et de traitement des denrées alimentaires
 Art. 11
 
@@ -317,25 +329,12 @@ leur durabilité ou d’en augmenter la sécurité au point de vue hygiénique e
 composition ainsi que leurs caractéristiques physiques, nutritionnelles et organoleptiques.
 2 Les produits surgelés doivent être conservés à une température égale ou inférieure
 
-à -18° C. Cette température peut être augmentée pour une courte durée pendant le
-transport et lors du dégivrage des appareils frigorifiques chez le détaillant. La température des produits dans les couches superficielles ne dépassera toutefois pas
--15° C.
-3 Les produits surgelés doivent être préemballés. Sont exceptés les matières premières et les produits intermédiaires destinés à la transformation industrielle ou artisanale.
-4 Seuls les agents frigorigènes suivants peuvent être mis en contact direct avec les
+à –18° C. Cette température peut être augmentée pour une courte durée pendant le
+transport et lors du dégivrage des appareils frigorifiques chez le détaillant. La température des produits dans les couches superficielles ne dépassera toutefois pas 15° C.
 
-denrées alimentaires surgelées:
-
-14
-15
-16
-
-a.
-
-l’air;
-
-b.
-
-l’azote;
+17
+18
+19
 
 Phrase introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
@@ -344,9 +343,22 @@ Abrogé par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 5
 
 817.02
-c.
 
 Police des denrées alimentaires et de divers objets usuels
+
+3 Les produits surgelés doivent être préemballés. Sont exceptés les matières premières et les produits intermédiaires destinés à la transformation industrielle ou artisanale.
+4 Seuls les agents frigorigènes suivants peuvent être mis en contact direct avec les
+
+denrées alimentaires surgelées:
+a.
+
+l’air;
+
+b.
+
+l’azote;
+
+c.
 
 le dioxyde de carbone.
 
@@ -358,7 +370,7 @@ Réfrigération
 
 rapide des micro-organismes à température ambiante (denrées alimentaires très périssables) doivent être réfrigérées aussi rapidement que possible à une température
 égale ou inférieure à 5° C à l’issue de leur obtention, de leur fabrication ou de leur
-préparation et maintenues à cette température jusqu’à leur remise au consommateur.17
+préparation et maintenues à cette température jusqu’à leur remise au consommateur.20
 2 Sont réservées:
 
 a.
@@ -372,15 +384,24 @@ concernant des produits déterminés.
 
 Art. 13
 
-Thermisation, traitement thermique18
+Thermisation, traitement thermique21
 
 1 Les denrées alimentaires qui s’y prêtent peuvent être thermisées, pasteurisées,
 
-chauffées à ultra-haute température ou stérilisées.19 Ces procédés doivent être appliqués de manière à modifier le moins possible leur composition ainsi que leurs caractéristiques physiques, nutritionnelles et organoleptiques.
+chauffées à ultra-haute température ou stérilisées.22 Ces procédés doivent être appliqués de manière à modifier le moins possible leur composition ainsi que leurs caractéristiques physiques, nutritionnelles et organoleptiques.
 2 Les denrées alimentaires sont réputées:
 
-a. 20 thermisées lorsqu’elles ont été portées à une température située entre 57 °C
+a. 23 thermisées lorsqu’elles ont été portées à une température située entre 57° C
 et 68 °C et maintenues à cette température durant 15 secondes au minimum;
+
+20
+21
+22
+23
+24
+
+6
+
 b.
 
 pasteurisées lorsqu’elles ont été portées à une température d’au moins 63° C
@@ -389,25 +410,7 @@ le temps nécessaire à l’élimination de tous les germes végétatifs pathog�
 
 c.
 
-... 21
-
-d. 22 chauffées à ultra-haute température (UHT) lorsqu’elles ont été maintenues
-pendant quelques secondes à des températures situées entre 135° C et 155° C
-de manière à éliminer tous les microorganismes et les spores capables de
-proliférer.
-e.
-
-17
-18
-19
-20
-21
-22
-
-6
-
-stérilisées lorsqu’elles ont été soumises à un procédé de chauffage assurant
-que la denrée alimentaire, dans des conditions normales de stockage, ne
+... 24
 
 RO 1995 3706
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
@@ -417,14 +420,21 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
+d.25 chauffées à ultra-haute température (UHT) lorsqu’elles ont été maintenues
+pendant quelques secondes à des températures situées entre 135° C et 155° C
+de manière à éliminer tous les microorganismes et les spores capables de
+proliférer.
+e.
+
+stérilisées lorsqu’elles ont été soumises à un procédé de chauffage assurant
+que la denrée alimentaire, dans des conditions normales de stockage, ne
 pourra pas s’altérer ni au point de vue microbien ni au point de vue enzymatique.
+
 3 Les prescriptions relatives aux produits qui figurent dans les dispositions spéciales
 
 sont réservées.
@@ -460,17 +470,34 @@ b.
 
 c.
 
-5 MeV dans les autres cas.23
+5 MeV dans les autres cas.26
 
 2 L’autorisation est octroyée si, d’après l’état des connaissances scientifiques, il est
 
 exclu que le traitement puisse présenter un danger pour la santé de l’être humain.
 Elle est limitée à 10 ans au maximum. Elle devient caduque si aucune demande de
-renouvellement n’est présentée avant son échéance.24
+renouvellement n’est présentée avant son échéance.27
 3 L’office publie périodiquement les autorisations dans la Feuille officielle suisse du
 
 commerce.
+
+25
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+7
+
+817.02
 Art. 15
+
+Police des denrées alimentaires et de divers objets usuels
 
 Organismes génétiquement modifiés et produits qui en sont issus
 
@@ -482,25 +509,10 @@ impossible à réaliser par croisement dans des conditions naturelles ou par rec
 
 organismes visés à l’al. 1 ou ont été obtenus à partir de ceux-ci et qui sont destinés à
 être remis au consommateur, sont soumis à une autorisation délivrée par l’office.
-Celui-ci dirige et coordonne la procédure d’autorisation conformément à l’ordon-
-
-23
-24
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-7
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-nance du 25 août 1999 sur la dissémination dans l’environnement25 lorsqu’il s’agit
-de denrées alimentaires, d’additifs et des auxiliaires technologiques qui sont des
-OGM ou en contiennent.26
+Celui-ci dirige et coordonne la procédure d’autorisation conformément à
+l’ordonnance du 25 août 1999 sur la dissémination dans l’environnement28 lorsqu’il
+s’agit de denrées alimentaires, d’additifs et des auxiliaires technologiques qui sont
+des OGM ou en contiennent.29
 3 L’autorisation est octroyée si:
 
 a.
@@ -515,12 +527,11 @@ ordonnance, celles de l’ordonnance sur la dissémination dans l’environnemen
 
 c.
 
-pour les produits obtenus à partir d’OGM, les conditions de la loi du 7 octobre 1983 sur la protection de l’environnement27, de la loi du 18 décembre
-1970 sur les épidémies28, de la loi du 29 avril 1998 sur l’agriculture29, de la
-loi du 1er juillet 1966 sur les épizooties30 et de la loi du 9 mars 1978 sur la
-protection des animaux31 sont remplies.32
+pour les produits obtenus à partir d’OGM, les conditions de la loi du 7 octobre 1983 sur la protection de l’environnement30, de la loi du 18 décembre
+1970 sur les épidémies, de la loi du 29 avril 1998 sur l’agriculture31, de la loi
+du 1er juillet 1966 sur les épizooties32 et de la loi du 9 mars 1978 sur la protection des animaux33 sont remplies.34
 
-4 Le DFI fixe la procédure d’autorisation par voie d’ordonnance.33
+4 Le DFI fixe la procédure d’autorisation par voie d’ordonnance.35
 
 Art. 16
 
@@ -530,22 +541,15 @@ Auxiliaires technologiques
 
 pour des raisons d’ordre technologique lors de la transformation de matières premières, de produits intermédiaires ou de denrées alimentaires. S’ils sont ajoutés à ceuxci, ils doivent en être retirés, dans la mesure où la technique le permet, au cours du
 processus de transformation.
-2 Les résidus ou les dérivés d’auxiliaires technologiques techniquement inévitables
 
-ne doivent présenter aucun risque pour la santé, ni avoir d’effets sur le produit fini.
-3 Le DFI peut régler par voie d’ordonnance (annexe 1) l’appréciation des auxiliaires
-
-technologiques et fixer des concentrations maximales.
-
-25
-26
-27
 28
 29
 30
 31
 32
 33
+34
+35
 
 8
 
@@ -553,7 +557,6 @@ RS 814.911
 Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er nov. 1999 (RS 814.911).
 RS 814.01
-RS 818.101
 RS 910.1
 RS 916.40
 RS 455
@@ -566,7 +569,17 @@ Ordonnance sur les denrées alimentaires
 
 817.02
 
-Chapitre 4: Prescriptions relatives à l’hygiène
+2 Les résidus ou les dérivés d’auxiliaires technologiques techniquement inévitables
+
+ne doivent présenter aucun risque pour la santé, ni avoir d’effets sur le produit fini.
+3 Le DFI peut régler par voie d’ordonnance (annexe 1) l’appréciation des auxiliaires
+
+technologiques et fixer des concentrations maximales.
+
+Chapitre 4
+
+Prescriptions relatives à l’hygiène
+
 Art. 17
 
 Hygiène
@@ -598,19 +611,13 @@ Personnes malades et manipulation des denrées alimentaires
 des agents infectieux pouvant contaminer les denrées alimentaires et en compromettre ainsi la sécurité, ne doivent exécuter, pendant la durée de l’excrétion, que des travaux excluant tout danger de contamination des denrées alimentaires.
 2 Les personnes qui travaillent dans une entreprise du secteur alimentaire doivent
 
-annoncer aux responsables de l’entreprise les maladies, diagnostiquées par un médecin, dues aux agents pathogènes visés à l’al. 1. Les responsables de l’entreprise
-sont tenus d’informer le personnel, au moment de son engagement, de cette obligation d’annoncer et de la possibilité que des mesures de protection particulières soient
-ordonnées.
+annoncer aux responsables de l’entreprise les maladies, diagnostiquées par un médecin, dues aux agents pathogènes visés à l’al. 1. Les responsables de l’entreprise sont
+tenus d’informer le personnel, au moment de son engagement, de cette obligation
+d’annoncer et de la possibilité que des mesures de protection particulières soient ordonnées.
 3 Si plusieurs cas de maladies infectieuses font simultanément leur apparition parmi
 
 le personnel d’une entreprise du secteur alimentaire, le responsable de l’entreprise
 est tenu d’en informer les autorités cantonales d’exécution.
-4 Les autorités cantonales d’exécution peuvent exiger des personnes travaillant dans
-
-une entreprise du secteur alimentaire la preuve médicale qu’elles n’excrètent pas
-d’agents infectieux visés à l’al. 1. A titre de mesures de protection particulières, elles
-peuvent exiger la mise en congé de ces personnes ou leur interdire temporairement
-toute activité en rapport avec des denrées alimentaires non protégées.
 
 9
 
@@ -618,9 +625,17 @@ toute activité en rapport avec des denrées alimentaires non protégées.
 
 Police des denrées alimentaires et de divers objets usuels
 
-Chapitre 5:
+4 Les autorités cantonales d’exécution peuvent exiger des personnes travaillant dans
+
+une entreprise du secteur alimentaire la preuve médicale qu’elles n’excrètent pas
+d’agents infectieux visés à l’al. 1. A titre de mesures de protection particulières, elles
+peuvent exiger la mise en congé de ces personnes ou leur interdire temporairement
+toute activité en rapport avec des denrées alimentaires non protégées.
+
+Chapitre 5
 Informations concernant les denrées alimentaires (étiquetage)
-Section 1: Dispositions générales
+Section 1
+Dispositions générales
 Art. 19
 
 Interdiction de la tromperie
@@ -643,11 +658,16 @@ les indications suggérant qu’une denrée alimentaire possède des propriété
 particulières alors que toutes les denrées alimentaires semblables possèdent
 ces propriétés;
 
-c. 34 les mentions de toute nature, prêtant à une denrée alimentaire des propriétés
+c.36 les mentions de toute nature, prêtant à une denrée alimentaire des propriétés
 favorisant la prévention, le traitement ou la guérison d’une maladie humaine,
 ou présentant cette denrée comme un produit amaigrissant, ou suggérant
 qu’elle possède des propriétés analogues; sont toutefois admises les mentions relatives à l’addition de substances nutritionnelles à des fins utiles ou
 essentielles du point de vue de la santé publique (art. 6);
+
+36
+
+10
+
 d.
 
 les présentations suggérant qu’une denrée alimentaire est un médicament;
@@ -662,32 +682,21 @@ f.
 dans le cas des boissons alcooliques: les indications qui, d’une quelconque
 manière, se réfèrent à la santé, telles que «réconfortant», «fortifiant», «énergisant», «pour votre santé», «tonique»;
 
-g. 35 les données ou présentations pouvant prêter à confusion avec des désignations protégées par l’ordonnance du 28 mai 1997 sur les AOP et les IGP36,
-par des législations cantonales ou des législations étrangères analogues;
-h. 37 la mention à des fins publicitaires de l’autorisation octroyée par l’office dans
-le cas des denrées alimentaires soumises à autorisation.
-2 L’al. 1 s’applique également à la publicité.
-
-34
-35
-36
-37
-
-10
-
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-RS 910.12
-Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
 Ordonnance sur les denrées alimentaires
 
-Art. 20
-
 817.02
+
+g.37 les données ou les présentations pouvant prêter à confusion avec des désignations protégées par l’ordonnance du 28 mai 1997 sur les AOP et les
+IGP38, par une législation cantonale analogue ou par un traité international
+ratifié par la Suisse;
+h.39 la mention à des fins publicitaires de l’autorisation octroyée par l’office dans
+le cas des denrées alimentaires soumises à autorisation.
+2 L’al. 1 s’applique également à la publicité.
+
+Art. 20
 
 Dénomination spécifique
 
@@ -697,7 +706,7 @@ sorte ou aux propriétés de la denrée alimentaire ou aux matières premières 
 pour sa fabrication.
 2 Par dénomination spécifique, on entend la désignation spécialement prévue dans la
 
-présente ordonnance ou celle utilisée dans la définition des différentes denrées alimentaires; les règles suivantes sont applicables: 38
+présente ordonnance ou celle utilisée dans la définition des différentes denrées alimentaires; les règles suivantes sont applicables:40
 a.
 
 lorsqu’un seul type de produits est défini (p. ex. «articles de boulangerie»),
@@ -712,43 +721,33 @@ sont reconnaissables (p. ex. «jus de raisin», «eau-de-vie de poires Williams�
 
 c.
 
-... 39
+... 41
 
-3 Pour les mélanges et les préparations de denrées alimentaires (art. 3, 1er al., let. b),
+3 Pour les mélanges et les préparations de denrées alimentaires (art. 3, al. 1, let. b), la
 
-la dénomination spécifique est la désignation consacrée par les usages commerciaux
-ou une description de la denrée alimentaire et, si nécessaire, de son utilisation.
+dénomination spécifique est la désignation consacrée par les usages commerciaux ou
+une description de la denrée alimentaire et, si nécessaire, de son utilisation.
 3bis Une appellation d’origine protégée par l’ordonnance du 28 mai 1997 sur les
-AOP et les IGP40, une indication géographique protégée ainsi que toute dénomination ou indication analogue protégée par une législation étrangère peuvent remplacer
-la dénomination spécifique. Les dénominations spécifiques de la viande et des produits à base de viande est régie par l’art. 123. 41
-4 La dénomination spécifique ne peut pas être remplacée par une marque de fabrique
+AOP et les IGP42, une indication géographique protégée et toute dénomination ou
+indication analogue protégée par un traité international ratifié par la Suisse peuvent
+remplacer la dénomination spécifique. Les dénominations spécifiques de la viande et
 
-ou de commerce, ni par une dénomination de fantaisie.
-5 L’utilisation de termes tels que «façon», «type», «genre», conjointement à la déno-
-
-mination spécifique, est interdite.
-Art. 20a42
-
-Indication quantitative des ingrédients
-
-1 La quantité d’un ingrédient entrant dans la fabrication d’une denrée alimentaire
-
-composée doit être indiquée:
-
+37
 38
 39
 40
 41
 42
 
+Introduite par le ch. I de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le
+ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+RS 910.12
+Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 RS 910.12
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
 
 11
 
@@ -756,6 +755,21 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 
 Police des denrées alimentaires et de divers objets usuels
 
+des produits à base de viande sont régies par l’art. 123, et celles du vin, par les
+art. 366 et 372.43
+4 La dénomination spécifique ne peut pas être remplacée par une marque de fabrique
+
+ou de commerce, ni par une dénomination de fantaisie.
+5 L’utilisation de termes tels que «façon», «type», «genre», conjointement à la déno-
+
+mination spécifique, est interdite.
+Art. 20a44
+
+Indication quantitative des ingrédients
+
+1 La quantité d’un ingrédient entrant dans la fabrication d’une denrée alimentaire
+
+composée doit être indiquée:
 a.
 
 lorsque l’ingrédient est mis en relief dans la dénomination spécifique de la
@@ -764,7 +778,9 @@ au jambon»);
 
 b.
 
-lorsque l’ingrédient est généralement associé par les consommateurs à la dénomination spécifique de la denrée alimentaire (p. ex. le ragoût de bœuf associé à la goulache); ou
+lorsque l’ingrédient est généralement associé par les consommateurs à la
+dénomination spécifique de la denrée alimentaire (p. ex. le ragoût de bœuf
+associé à la goulache); ou
 
 c.
 
@@ -772,45 +788,62 @@ lorsque l’ingrédient est mis en relief sur l’étiquette ou sur l’emballag
 moyen d’une mention ou d’une représentation graphique (p. ex. «préparé au
 beurre», «aux noix»).
 
-2 L’al. 1 ne s’applique pas aux ingrédients:
+2 L’al. 1 ne s’applique pas:
 
-a.
-
-dont le poids égoutté est indiqué;
-
-b.
-
-dont l’utilisation en faibles quantités sert à conférer une certaine sapidité
-(p. ex. épices ou extraits d’épices);
-
-c.
-
-dont la mention est exigée en vertu d’autres dispositions de la présente ordonnance (p. ex. «avec sucre(s) et édulcorant(s)» selon l’art. 169, al. 4);
-
-d.
-
-dont la quantité doit être indiquée en vertu d’autres dispositions de la présente ordonnance (p. ex. proportion de jus de fruits dans les boissons de table selon l’art. 245);
-
-e.
-
-dont la présence n’influence pas le choix des consommateurs en dépit de leur
-mention dans la dénomination spécifique, dans la mesure où les différences
-de quantités d’ingrédients ne sont ni caractéristiques de la denrée considérée,
-ni distinctives par rapport à d’autres denrées alimentaires analogues.
-
-3 La quantité des ingrédients doit être indiquée en pour-cent masse. Ce pourcentage
-
-est déterminé à la mise en œuvre lors de la fabrication. Font exception les cas suivants:
+43
+44
 
 12
 
 a.
 
+aux ingrédients dont le poids égoutté est indiqué;
+
+b.
+
+aux ingrédients dont l’utilisation en faibles quantités sert à conférer une certaine sapidité (p. ex. épices ou extraits d’épices);
+
+c.
+
+dans les cas où la présence d’édulcorants, d’alcool, de caféine, de quinine,
+d’acide carbonique ou de sucre doit être mentionnée en vertu d’autres dispositions de la présente ordonnance (p. ex. «avec sucre(s) et édulcorant(s)»,
+«contient de l’alcool», «gazeux», «sucré»);
+
+d.
+
+aux ingrédients dont la quantité doit être indiquée en vertu d’autres dispositions de la présente ordonnance (p. ex. proportion de jus de fruits dans les
+boissons de table selon l’art. 245);
+
+e.
+
+aux ingrédients dont la présence n’influence pas le choix des consommateurs
+en dépit de leur mention dans la dénomination spécifique, dès lors que la
+variation de quantité n’est pas essentielle pour caractériser la denrée alimentaire ou qu’elle n’est pas de nature à la distinguer d’autres denrées alimentaires similaires;
+
+Introduit par le ch. I de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le
+ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+f.
+
+817.02
+
+aux vitamines, aux sels minéraux et autres substances essentielles ou physiologiquement utiles dès lors que l’étiquetage nutritionnel selon l’art. 36 en fait
+mention.45
+
+3 La quantité des ingrédients doit être indiquée en pour-cent masse. Ce pourcentage
+
+est déterminé à la mise en œuvre lors de la fabrication. Font exception les cas suivants:
+a.
+
 la quantité des ingrédients doit être indiquée en pour-cent masse, rapportée
 au produit fini, lorsqu’il s’agit de denrées alimentaires perdant une partie de
-leur teneur en eau à la suite d’un traitement thermique ou autre. Si le pourcentage d’un ingrédient ou le pourcentage cumulé des ingrédients dépasse
-100 % masse, il faut indiquer le poids des ingrédients, rapporté à 100 g du
-produit fini;
+leur teneur en eau à la suite d’un traitement thermique ou autre. Si la quantité
+d’un ingrédient ou la quantité cumulée de tous les ingrédients devant figurer
+dans l’étiquetage dépasse 100 % masse, il faut indiquer le poids des ingrédients, rapporté à 100 g du produit fini.46
 
 b.
 
@@ -828,14 +861,10 @@ d.
 lorsqu’il s’agit de denrées alimentaires concentrées ou déshydratées, auxquelles il faut ajouter de l’eau lors de la préparation, la quantité des ingrédients peut être mentionnée en pour-cent masse, rapportée au produit prêt à
 la consommation.
 
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 4 L’indication doit figurer dans la dénomination spécifique, à proximité immédiate
 
 de ladite dénomination ou dans la liste des ingrédients, en regard de l’ingrédient correspondant.
-Art. 20b43
+Art. 20b47
 
 Denrées alimentaires aromatisées
 
@@ -847,7 +876,24 @@ fraise», «au goût de vanille»).
 2 La représentation graphique des ingrédients visés à l’al. 1 n’est pas admise. Les
 
 dispositions de la présente ordonnance spécifiques aux produits sont réservées.
+
+45
+46
+47
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 457).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+13
+
+817.02
 Art. 21
+
+Police des denrées alimentaires et de divers objets usuels
 
 Etiquetage des denrées alimentaires
 
@@ -872,18 +918,13 @@ Indications concernant les denrées alimentaires préemballées
 
 en unités de vente emballées de telle façon qu’elles ne puissent être modifiées sans
 ouvrir ni modifier l’emballage (denrées alimentaires préemballées) doivent, lors de
-la remise au consommateur, porter sur l’emballage ou l’étiquette les indications suivantes:44
+la remise au consommateur, porter sur l’emballage ou l’étiquette les indications suivantes:48
 a.
 
 la dénomination spécifique (art. 20); elle peut être omise si la nature, le
 genre, l’espèce, la sorte et les propriétés de la denrée alimentaire sont clairement identifiables;
 
-b.45 la liste des ingrédients (art. 28);
-
-43
-44
-45
-
+b.49 la liste des ingrédients (art. 28);
 c.
 
 le datage (art. 25 et 26);
@@ -893,36 +934,42 @@ d.
 le nom ou la raison sociale ainsi que l’adresse du fabricant, de l’importateur,
 de l’entreprise de conditionnement ou du vendeur;
 
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-13
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-e.46 le pays de production (art. 22a), s’il n’est pas identifiable par la dénomination spécifique ou par l’adresse visée à la let. d;
+e.50 le pays de production (art. 22a), s’il n’est pas identifiable par la dénomination spécifique ou par l’adresse visée à la let. d;
 f.
 
-«contient de l’alcool», pour les produits nutritifs qui contiennent plus de 0,5
-pour cent masse d’alcool éthylique;
+«contient de l’alcool», pour les produits nutritifs qui contiennent plus de
+0,5 % masse d’alcool éthylique;
 
-g.47 la teneur en alcool, pour les boissons qui contiennent plus de 0,5 % volume
+g.51 la teneur en alcool, pour les boissons qui contiennent plus de 0,5 % volume
 d’alcool éthylique, complétée par le symbole «% vol.»; la marge de tolérance est de 0,5 % volume; l’art. 22c est réservé;
 h.
+
+48
+49
+50
+51
+
+14
 
 la mention de l’état physique de la denrée alimentaire ou du traitement spécial qu’elle a subi (p. ex. en poudre, lyophilisé, concentré, fumé, pasteurisé),
 au cas où l’omission d’une telle mention pourrait donner lieu à tromperie;
 
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
 i.
+
+817.02
 
 la mention «traité aux rayonnements ionisants» ou «irradié», lorsque la denrée alimentaire a subi un traitement de ce type (art. 14);
 
-k.48 l’indication exigée à l’art. 22b pour les denrées alimentaires, les additifs et
+k.52 l’indication exigée à l’art. 22b pour les denrées alimentaires, les additifs et
 les auxiliaires technologiques qui sont des organismes génétiquement modifiés, qui contiennent de tels organismes ou qui en sont issus.
 l.
 
@@ -931,14 +978,14 @@ le mode d’emploi, si son omission ne permet pas d’utiliser la denrée alimen
 m. une mention permettant d’identifier le lot (art. 27);
 n.
 
-...49
+...53
 
 2 Les denrées alimentaires reconstituées par addition d’eau doivent être désignées
 
 comme telles.
 3 Les denrées alimentaires devant être réfrigérées conformément à l’art. 12 doivent
 
-porter l’indication de la température à laquelle elles doivent être conservées.50
+porter l’indication de la température à laquelle elles doivent être conservées.54
 4 Dans le cas des denrées alimentaires surgelées, les indications prescrites à l’al. 1
 
 seront complétées par:
@@ -962,51 +1009,56 @@ une mention telle que «ne pas recongeler après décongélation».
 
 prêtant à l’impression est inférieure à 10 cm2, on peut omettre les indications visées
 à l’al. 1, let. b, d à h, l et m.
-
-46
-47
-48
-49
-50
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 1999 (RO 1999 1848).
-Abrogée par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 5bis Dans le cas d’un emballage multiple (emballage permettant de grouper en une
 seule unité de vente un certain nombre de présentations unitaires du même produit
 ou de produits différents), on peut renoncer à faire figurer sur l’emballage extérieur
-les indications requises par la présente ordonnance lorsque celles-ci figurent sur les
-emballages unitaires compris dans l’emballage multiple et qu’elles sont lisibles de
-l’extérieur pour le consommateur.51
+les indications requises par la présente ordonnance:
+
+a.
+
+si celles-ci figurent sur les emballages unitaires compris dans l’emballage
+multiple; et
+
+b.
+
+si elles sont lisibles à travers l’emballage multiple ou affichées d’une autre
+manière au point de vente.55
+
 6 Si les denrées alimentaires sont remises à des établissements tels que restaurants,
 
 hôpitaux ou cantines, les indications visées à l’al. 1, let. b, e à l, et n, peuvent être
 portées sur un document commercial accompagnant le bulletin de livraison, la facture ou le colis.
+
+52
+53
+54
+55
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 1999 (RO 1999 1848).
+Abrogée par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Introduit par le ch. I de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le
+ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+15
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 7 En ce qui concerne les déclarations de quantité, les prescriptions de l’ordonnance
 
-du 15 juillet 197052 sur les déclarations sont applicables.53
+du 15 juillet 197056 sur les déclarations sont applicables.57
 8 Les prescriptions relatives aux produits qui figurent dans les dispositions spéciales
 
-sont réservées. 54
-Art. 22a55
-1
-
-2
+sont réservées. 58
+Art. 22a59
 
 Pays de production
 
-Une denrée alimentaire est considérée comme étant produite en Suisse:
+1 Une denrée alimentaire est considérée comme étant produite en Suisse:
+
 a.
 
 si elle y a été entièrement obtenue; ou
@@ -1015,7 +1067,8 @@ b.
 
 si elle y a fait l’objet d’une manipulation ou d’une transformation jugée suffisante.
 
-Sont considérés comme étant entièrement obtenus en Suisse:
+2 Sont considérés comme étant entièrement obtenus en Suisse:
+
 a.
 
 les produits minéraux extraits de son sol;
@@ -1042,20 +1095,29 @@ f.
 les denrées alimentaires obtenues exclusivement à partir de produits visés
 aux let. a à e.
 
-3
+3 Est considérée comme ayant fait en Suisse l’objet d’une manipulation ou d’une
 
-Est considérée comme ayant fait en Suisse l’objet d’une manipulation ou d’une
-transformation suffisante toute denrée alimentaire qui y a obtenu ses propriétés ca-
+transformation suffisante toute denrée alimentaire qui y a obtenu ses propriétés caractéristiques ou une nouvelle dénomination spécifique conformément à la présente
+ordonnance.
+4 S’il existe le risque que le consommateur soit, en relation avec l’indication du pays
 
-51
-52
+de production, induit en erreur sur le pays d’où proviennent des matières de base ou
+des ingrédients essentiels, il y a lieu d’indiquer le nom des pays d’où proviennent
+ces matières de base ou ces ingrédients.
+5 Le DFI désigne de manière exhaustive, par voie d’ordonnance, les denrées alimen-
 
-53
-54
-55
+taires pour lesquelles des compléments d’information sont à indiquer, conformément
+à l’al. 4. Il fixe les détails de l’étiquetage. Avant de publier ou de modifier cette ordonnance, il consulte les autorités fédérales concernées, les milieux concernés et les
+organisations de consommateurs.
 
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+56
+
+57
+58
+59
+
+16
+
 [RO 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924, 1995 1491 art. 440 ch. 3.
 RO 1998 1614 art. 32]. Voir actuellement l’O du 8 juin 1998 sur les déclarations
 (RS 941.281).
@@ -1063,36 +1125,19 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
-15
+Ordonnance sur les denrées alimentaires
 
 817.02
 
-Police des denrées alimentaires et de divers objets usuels
+6 Les al. 1 à 5 sont applicables par analogie aux denrées alimentaires qui ont été pro-
 
-ractéristiques ou une nouvelle dénomination spécifique conformément à la présente
-ordonnance.
-4
+duites à l’étranger.
+7 Si, en application des al. 1 à 3, ni le pays de production ni le pays d’où proviennent
 
-S’il existe le risque que le consommateur soit, en relation avec l’indication du pays
-de production, induit en erreur sur le pays d’où proviennent des matières de base ou
-des ingrédients essentiels, il y a lieu d’indiquer le nom des pays d’où proviennent
-ces matières de base ou ces ingrédients.
-
-5
-
-Le DFI désigne de manière exhaustive, par voie d’ordonnance, les denrées alimentaires pour lesquelles des compléments d’information sont à indiquer, conformément
-à l’al. 4. Il fixe les détails de l’étiquetage. Avant de publier ou de modifier cette ordonnance, il consulte les autorités fédérales concernées, les milieux concernés et les
-organisations de consommateurs.
-6
-
-Les al. 1 à 5 sont applicables par analogie aux denrées alimentaires qui ont été produites à l’étranger.
-7
-
-Si, en application des al. 1 à 3, ni le pays de production ni le pays d’où proviennent
 les matières de base ou les ingrédients ne peuvent être déterminés avec précision, il
 y a lieu d’indiquer la plus petite zone géographique d’où sont issus la denrée alimentaire, les matières de base ou les ingrédients (p. ex. laitue à couper provenant de
 l’Union Européenne, poisson de la mer Baltique).
-Art. 22b56
+Art. 22b60
 
 Organismes génétiquement modifiés et produits issus
 de tels organismes
@@ -1100,43 +1145,17 @@ de tels organismes
 1 Les denrées alimentaires, les additifs et les substances visées à l’art. 6 qui sont des
 
 organismes génétiquement modifiés, qui contiennent de tels organismes ou qui en
-sont issus doivent porter l’indication «produit à partir de X génétiquement modifié»57.58
+sont issus doivent porter l’indication «produit à partir de X génétiquement modifié»61.62
 2 Les auxiliaires technologiques commercialisés comme tels qui sont des organismes
 
 génétiquement modifiés, qui contiennent de tels organismes ou qui en sont issus
-doivent porter l’indication «produit à partir de X génétiquement modifié».59
+doivent porter l’indication «produit à partir de X génétiquement modifié».63
 3 Les
 
 denrées alimentaires qui contiennent des micro-organismes génétiquement
 modifiés employés à des fins technologiques doivent porter l’indication «produit à
-partir de Y génétiquement modifié»60. Si les micro-organismes sont commercialisés
-comme tels, ils doivent porter sur l’étiquette l’indication «génétiquement modifié».61
-
-56
-57
-58
-
-59
-60
-61
-
-16
-
-Introduit par le ch. I de l’O du 14 juin 1999 (RO 1999 1848). Voir aussi la disp. fin. mod.
-19.11.2003, à la fin du présent texte.
-X = nom de l’organisme génétiquement modifié.
-Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003 sur les modifications
-d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le
-1er janv. 2004 (RO 2003 4793).
-Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4793).
-Y = nom des micro-organismes génétiquement modifiés.
-Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4793).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
+partir de Y génétiquement modifié»64. Si les micro-organismes sont commercialisés
+comme tels, ils doivent porter sur l’étiquette l’indication «génétiquement modifié».65
 
 4 L’indication doit figurer dans la liste des ingrédients, entre parenthèses, immédia-
 
@@ -1146,12 +1165,42 @@ proximité de la dénomination spécifique du produit.
 5 Lorsqu’un ingrédient ou une substance figure déjà dans la liste des ingrédients ou
 
 dans la dénomination spécifique comme étant produit à partir de X, l’indication peut
-être abrégée en «génétiquement modifié».62
+être abrégée en «génétiquement modifié».66
 6 Si plusieurs ingrédients ou plusieurs substances doivent être indiqués, l’indication
 
 «génétiquement modifié» peut apparaître dans une note au bas de la liste des ingrédients, reliée à l’ingrédient concerné par un astérisque. Les indications figurant dans
+
+60
+61
+62
+
+63
+64
+65
+66
+
+Introduit par le ch. I de l’O du 14 juin 1999 (RO 1999 1848). Voir aussi la disp. fin. mod.
+19.11.2003, à la fin du présent texte.
+X = nom de l’organisme génétiquement modifié.
+Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003 sur les modifications
+d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le
+1er janv. 2004 (RO 2003 4793).
+Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4793).
+Y = nom des micro–organismes génétiquement modifiés.
+Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4793).
+Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4793).
+
+17
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 cette note doivent être imprimées en caractères de taille au moins équivalente à celle
-utilisée pour la liste des ingrédients.63
+utilisée pour la liste des ingrédients.67
 7 On peut renoncer à l’indication:
 
 a.
@@ -1174,44 +1223,39 @@ a.
 s’il peut être prouvé, à l’aide d’une documentation sans faille:
 1. que la denrée alimentaire ou les ingrédients, les substances, les auxiliaires technologiques et les micro-organismes visés aux al. 1 à 3 qui sont
 utilisés pour sa production ne proviennent pas d’organismes génétiquement modifiés;
-2.64 qu’aucun organisme génétiquement modifié n’a été utilisé au cours de
+2.68 qu’aucun organisme génétiquement modifié n’a été utilisé au cours de
 la production de la denrée alimentaire; sont exceptés les médicaments
 vétérinaires;
 
 b. si l’une des deux conditions énoncées à l’al. 7 est remplie; et
-c.65 si des denrées alimentaires, des additifs, des substances, des auxiliaires technologiques ou des micro-organismes visés aux al. 1 à 3:
+c.69 si des denrées alimentaires, des additifs, des substances, des auxiliaires technologiques ou des micro-organismes visés aux al. 1 à 3:
+1. ont fait l’objet d’une autorisation de mise sur le marché conformément
+à l’art 15, al. 2, ou
+2. ont pu être produits conformément au droit suisse au moyen de matières
+auxiliaires de l’agriculture ou de matières premières qui sont des organismes génétiquement modifiés, qui en contiennent ou qui en sont dérivés.
+9 D’autres mentions que celles visées aux al. 1 à 3, 5, 6 ou 8 ne sont pas admises.70
 
-62
-63
-64
-65
+67
+68
+69
+70
 
-Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4793).
+18
+
 Nouvelle teneur selon le ch. I 4 de l’O du 19 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4793).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
 
-17
+Ordonnance sur les denrées alimentaires
+
+Art. 22c71
 
 817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-1.
-2.
-
-ont fait l’objet d’une autorisation de mise sur le marché conformément
-à l’art 15, al. 2, ou
-ont pu être produits conformément au droit suisse au moyen de matières
-auxiliaires de l’agriculture ou de matières premières qui sont des organismes génétiquement modifiés, qui en contiennent ou qui en sont dérivés.
-
-9 D’autres mentions que celles visées aux al. 1 à 3, 5, 6 ou 8 ne sont pas admises.66
-
-Art. 22c67
 
 Boissons sucrées alcoolisées
 
@@ -1227,24 +1271,21 @@ b.
 
 «contient x % vol. d’alcool».
 
-Art. 2368
+Art. 2372
 
 Indications concernant les denrées alimentaires présentées à la vente
 en vrac
 
-1
+1 Les dispositions relatives aux informations concernant les denrées alimentaires
 
-Les dispositions relatives aux informations concernant les denrées alimentaires préemballées (art. 22) s’appliquent par analogie aux denrées alimentaires présentées à la
-vente en vrac ainsi qu’à celles qui sont remises dans des établissements tels que les
-restaurants, les hôpitaux et les entreprises de restauration collective.
-2
+préemballées (art. 22) s’appliquent par analogie aux denrées alimentaires présentées
+à la vente en vrac ainsi qu’à celles qui sont remises dans des établissements tels que
+les restaurants, les hôpitaux et les entreprises de restauration collective.
+2 Il est permis de renoncer à mentionner par écrit les indications visées à l’art. 22,
 
-Il est permis de renoncer à mentionner par écrit les indications visées à l’art. 22, al.
-1, pour autant que l’information du consommateur soit assurée d’une autre manière
-(p. ex. informations données verbalement).
-3
+al. 1, pour autant que l’information du consommateur soit assurée d’une autre manière (p. ex. informations données verbalement).
+3 Dans chaque cas, il faudra cependant mentionner par écrit:
 
-Dans chaque cas, il faudra cependant mentionner par écrit:
 a.
 
 les indications visées à l’art. 22, al. 1, let. i et k;
@@ -1254,39 +1295,42 @@ b.
 le pays de production de la denrée alimentaire si le DFI le prévoit par voie
 d’ordonnance.
 
-4
+4 Dans les établissements tels que les restaurants, les hôpitaux et les entreprises de
 
-Dans les établissements tels que les restaurants, les hôpitaux et les entreprises de
 restauration collective, les indications visées à l’al. 3, let. a et b, doivent être fournies
 sous une forme appropriée (p. ex. sur la carte des menus ou sur un écriteau).
-5
+5 Avant de publier ou de modifier l’ordonnance visée à l’al. 3, let. b, le DFI consulte
 
-Avant de publier ou de modifier l’ordonnance visée à l’al. 3, let. b, le DFI consulte
 les autorités fédérales concernées, les milieux concernés et les organisations de consommateurs.
+6 En ce qui concerne les déclarations de quantité, les prescriptions de l’ordonnance
 
-66
-67
-68
+du 15 juillet 197073 sur les déclarations sont applicables.
+Art. 2474
 
-18
+71
+72
+73
 
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+74
+
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+[RO 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924, 1995 1491 art. 440 ch. 3.
+RO 1998 1614 art. 32]. Voir actuellement l’O du 8 juin 1998 sur les déclarations
+(RS 941.281).
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 
-Ordonnance sur les denrées alimentaires
+19
 
 817.02
 
-6
+Police des denrées alimentaires et de divers objets usuels
 
-En ce qui concerne les déclarations de quantité, les prescriptions de l’ordonnance
-du 15 juillet 197069 sur les déclarations sont applicables.
-Art. 2470
+Section 2
 
-Section 2: Datage
+Datage
+
 Art. 25
 
 Date de durabilité minimale, date limite de consommation
@@ -1302,13 +1346,8 @@ comme telle au consommateur.
 
 male. Dans le cas des denrées alimentaires préemballées devant être réfrigérées
 conformément à l’art. 12, on indiquera la date limite de consommation en lieu et
-place de la date de durabilité minimale.71
+place de la date de durabilité minimale.75
 4 L’indication de la date de durabilité minimale n’est pas requise pour:
-
-69
-
-70
-71
 
 a.
 
@@ -1318,8 +1357,7 @@ et aux produits semblables (p. ex. pousses de légumineuses, etc.);
 
 b.
 
-les boissons alcooliques ayant une teneur en alcool de plus de 7 pour cent
-volume;
+les boissons alcooliques ayant une teneur en alcool de plus de 7 % volume;
 
 c.
 
@@ -1355,30 +1393,29 @@ k.
 les denrées alimentaires remises en vue d’être consommées dans les
 24 heures.
 
-[RO 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924, 1995 1491 art. 440 ch. 3.
-RO 1998 1614 art. 32]. Voir actuellement l’O du 8 juin 1998 sur les déclarations
-(RS 941.281).
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
-1er mai 2002 (RO 2002 573).
+4bis Pour les fruits et les légumes frais très périssables, qui n’ont pas été pelés ou
 
-19
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-4 bis
-
-Pour les fruits et les légumes frais très périssables, qui n’ont pas été pelés ou
 épluchés, coupés ni traités d’une manière analogue, on pourra indiquer sur
 l’étiquette la date de l’emballage ou de la récolte en lieu et place de la date limite de
-consommation. Cette dérogation ne vaut pas pour les graines germées ou autres produits semblables (pousses de légumineuses, etc.).72
-
+consommation. Cette dérogation ne vaut pas pour les graines germées ou autres produits semblables (pousses de légumineuses, etc.).76
 5 Les prescriptions relatives aux produits qui figurent dans les dispositions spéciales
 
 sont réservées.
+
+75
+76
+
+20
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
+1er mai 2002 (RO 2002 573).
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 26
+
+817.02
 
 Indication du datage
 
@@ -1392,11 +1429,10 @@ l’art. 12, par la date limite de consommation exprimée par les mots «à cons
 b.
 
 dans le cas des autres denrées alimentaires, par la date de durabilité minimale exprimée par les mots:
-1. en français: «à consommer de préférence avant le …» ou «à consommer
-de préférence jusqu’au…», si le jour est indiqué, «à consommer avant
-fin …», dans les autres cas;
+1.77 en français: «à consommer de préférence avant le …» ou «à consommer
+de préférence jusqu’au …», si le jour est indiqué, «à consommer de préférence avant fin …», dans les autres cas;
 2. en allemand: «mindestens haltbar bis …», si le jour est indiqué, «mindestens haltbar bis Ende …» dans les autres cas;
-3. en italien «da consumare preferibilmente entro il …» si le jour est indiqué, «da consumare preferibilmente entro fine …» dans les autres cas.73
+3. en italien «da consumare preferibilmente entro il …» si le jour est indiqué, «da consumare preferibilmente entro fine …» dans les autres cas.78
 
 2 A côté du libellé de l’al. 1, il y a lieu d’indiquer la date elle-même ou l’endroit où
 elle figure sur l’emballage. Si nécessaire, ces indications seront complétées par une
@@ -1404,12 +1440,6 @@ mention concernant les conditions de conservation.
 3 La date comprend l’indication, en clair et dans l’ordre, du jour, du mois et de l’an-
 
 née. Dans le cas de denrées alimentaires dont la durabilité est:
-
-72
-73
-
-20
-
 a.
 
 inférieure à trois mois, l’indication du jour et du mois suffit;
@@ -1423,15 +1453,10 @@ c.
 
 supérieure à 18 mois, l’indication de l’année suffit.
 
-Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Section 3
 
-Ordonnance sur les denrées alimentaires
+Lot
 
-817.02
-
-Section 3: Lot
 Art. 27
 1 On entend par lot un ensemble d’unités de production ou de vente d’une denrée
 
@@ -1440,6 +1465,21 @@ identiques.
 2 Les denrées alimentaires doivent porter une indication permettant d’identifier le lot
 
 auquel elles appartiennent.
+
+77
+78
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+21
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 3 L’indication du lot sera précédée par la lettre «L», sauf si elle se distingue claire-
 
 ment des autres indications de l’étiquetage. Lorsque les denrées alimentaires sont
@@ -1454,9 +1494,10 @@ pour les produits agricoles qui, au départ de l’exploitation, sont vendus ou 
 b.
 
 lorsque, sur les lieux de vente, les denrées alimentaires sont emballées à la
-demande du consommateur ou sont préemballées en vue de leur remise immédiate;
+demande du consommateur ou sont préemballées en vue de leur remise
+immédiate;
 
-c.74 lorsque la date de durabilité minimale ou la date limite de consommation ou
+c.79 lorsque la date de durabilité minimale ou la date limite de consommation ou
 encore la date de l’emballage ou la date de la récolte figure sur l’étiquetage,
 et que cette date se compose au moins de l’indication, en clair et dans
 l’ordre, du jour et du mois;
@@ -1465,81 +1506,49 @@ d.
 lorsqu’il s’agit de glace comestible en emballages individuels; dans ce cas,
 l’indication sur l’emballage de groupage suffit.
 
-Section 4: Déclaration de la composition des denrées alimentaires
+Section 4
+
+Déclaration de la composition des denrées alimentaires
+
 Art. 28
 
-Liste des ingrédients75
+Liste des ingrédients80
 
-1 Tous les ingrédients, de même que tous les additifs pour lesquels le DFI prévoit
+1 Tous les ingrédients doivent figurer sur les emballages ou les étiquettes des denrées
 
-une déclaration, doivent figurer sur les emballages ou les étiquettes des denrées alimentaires préemballées, sous leur dénomination et dans l’ordre décroissant de leur
-importance pondérale. Il n’est pas permis d’utiliser des dénominations de fantaisie ni
+alimentaires préemballées, sous leur dénomination et dans l’ordre décroissant de leur
+importance pondérale; font exception les additifs pour lesquels le DFI ne prévoit
+aucune déclaration.81 Il n’est pas permis d’utiliser des dénominations de fantaisie ni
 des noms de marque.
-
-74
-75
-
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-21
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-1bis Les denrées alimentaires figurant ci-après doivent figurer dans la liste des ingrédients même si leur présence dans une denrée alimentaire n’est pas intentionnelle,
-pour autant que leur teneur dépasse 1 g par kilogramme, rapportée au produit fini:
-
-a.
-
-les céréales contenant du gluten, telles que blé, seigle, orge, avoine, épeautre,
-et les produits qui en sont dérivés;
-
-b.
-
-le lait et les produits qui en sont dérivés (y compris le lactose);
-
-c.
-
-les œufs et les produits qui en sont dérivés;
-
-d.
-
-les poissons et les produits qui en sont dérivés;
-
-e.
-
-les crustacés et les produits qui en sont dérivés;
-
-f.
-
-les fèves de soja et les produits qui en sont dérivés;
-
-g.
-
-les arachides et les produits qui en sont dérivés;
-
-h.
-
-les fruits à coque tels que noix, noisettes, amandes, noix de pécan, noix de
-macadam, noix de cajou, pistaches, pignons, et les produits qui en sont dérivés;
-
-i.
-
-les graines de sésame et les produits qui en sont dérivés;
-
-j.
-
-le céleri et les produits qui en sont dérivés (y compris le sel de céleri).76
-
+1bis ...82
 2 La part en masse au moment de la préparation est déterminante. Les art. 31 et 32
 
 sont réservés.
 3 Dans le cas des mélanges de fruits, de légumes ou d’épices et dans le cas des pré-
 
 parations d’épices, les fruits, les légumes ou les épices dont la part en masse ne se
-différencie que d’une manière négligeable peuvent être énumérés dans un autre ordre. Il y aura alors lieu d’insérer dans la liste une mention telle que «parts en poids
+différencie que d’une manière négligeable peuvent être énumérés dans un autre or-
+
+79
+80
+81
+82
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Introduit par le ch. I de l’O du 27 mars 2002 (RO 2002 573). Abrogé par le ch. I de l’O du
+15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457). Voir aussi les disp. fin. de cette
+modification à la fin du présent texte.
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+dre. Il y aura alors lieu d’insérer dans la liste une mention telle que «parts en poids
 variables».
 Art. 29
 
@@ -1548,80 +1557,93 @@ Déclaration des ingrédients
 1 Les ingrédients doivent être déclarés sous leur dénomination spécifique.
 2 Par dérogation à l’al. 1, on peut utiliser les désignations simplifiées figurant ci-
 
-après, pour autant qu’il ne s’agisse pas des denrées alimentaires énumérées à l’art.
-28, al. 1bis:
+après:
 Ingrédients
 
 Désignation simplifiée
 
-Huiles
+Huiles raffinées autres que l’huile
+d’olive, graisses raffinées
 
-«huile végétale» ou «huile animale»,
-complétée par «hydrogénée» pour les
-huiles hydrogénées
+«huile» ou «graisse», complétée:
+– soit par le qualificatif «végétale» ou
+«animale»,
+– soit par l’indication de l’origine
+spécifique végétale ou animale; cette
+mention est requise si l’huile ou la
+graisse a été fabriquée à partir de
+denrées alimentaires visées à l’art. 30,
+al. 3, sous réserve toutefois de
+l’art. 30, al. 4;
+– et par le qualificatif «hydrogénée»,
+lorsque l’huile ou la graisse est
+hydrogénée.
 
-Graisses
+Mélanges de farines provenant de deux
+ou de plusieurs espèces de céréales
 
-«graisse végétale» ou «graisse
-animale», complétée par «hydro-
+«farine», suivie de l’énumération des
+espèces de céréales dont elle provient
+par ordre d’importance pondérale
+décroissante.
 
-76
+Amidons et fécules natifs, amidons et
+fécules modifiés par voie physique ou
+enzymatique ainsi qu’amidons et fécules
+spéciaux (s’ils ne sont pas considérés
+comme additifs)
 
-22
+«amidon(s)/fécule(s)», complétée par
+l’indication de l’origine végétale spécifique lorsqu’on ne peut exclure toute
+présence de «gluten» (p. ex. «amidon
+de froment»).
 
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Toute espèce de poisson, lorsque la
+dénomination et la présentation de la
+denrée alimentaire ne se réfèrent pas à
+une espèce précise de poisson
+
+«poisson(s)»
+
+Toute sorte de fromage, lorsque la
+dénomination et la présentation de la
+denrée alimentaire ne se réfèrent pas à
+une sorte précise de fromage
+
+«fromage(s)»
+
+Toutes épices dont le pourcentage
+cumulé n’excède pas 2 % masse de la
+denrée alimentaire
+
+«épice(s)» ou «mélange d’épices», complétée le cas échéant par la mention des
+denrées alimentaires visées à
+l’art. 30, al. 3.
+
+23
 
 817.02
 
-Ordonnance sur les denrées alimentaires
+Police des denrées alimentaires et de divers objets usuels
 
 Ingrédients
 
 Désignation simplifiée
 
-génée» pour les graisses hydrogénées
-Mélanges de farine provenant de deux
-céréales ou plus (p. ex. farine de froment et
-farine d’avoine))
-
-«farine»
-
-Amidons et fécules natifs, amidons et
-fécules modifiés par un procédé physique ou
-enzymatique ainsi que les amidons et
-fécules spéciaux (s’ils ne sont pas
-considérés comme additifs)
-
-«amidon»
-
-Toute espèce de poisson, lorsque la dénomination et la présentation de la denrée
-alimentaire ne se réfèrent pas à une espèce
-précise de poisson
-
-«poisson»
-
-Toute sorte de fromage, lorsque la dénomination et la présentation de la denrée
-alimentaire ne se réfèrent pas à une sorte
-précise de fromage
-
-«fromage»
-
-Toutes épices n’excédant pas 2 % masse de
-la denrée alimentaire
-
-«épice(s)» ou «mélange d’épices»
-
 Toutes plantes ou parties de plantes
-aromatiques n’excédant pas 2 % masse de
-la denrée alimentaire
+aromatiques dont le pourcentage cumulé
+n’excède pas 2 % masse de la denrée
+alimentaire
 
-«herbes aromatiques» ou «mélanges
-d’herbes aromatiques»
+«herbe(s) aromatique(s)/plante(s)
+aromatique(s)» ou «mélange d’herbes
+aromatiques/mélange de plantes aromatiques», complétée le cas échéant par la
+mention des denrées alimentaires visées
+à l’art. 30, al. 3.
 
-Toute préparation de gomme utilisée dans la
-fabrication de gomme base pour gomme à
-mâcher
+Toute préparation de gomme utilisée
+dans la fabrication de gomme base pour
+gomme à mâcher
 
 «gomme base»
 
@@ -1638,10 +1660,11 @@ Toutes les protéines lactiques (caséines,
 caséinates et protéines de lait) et tout
 mélange de ces protéines
 
-«protéine de lait»
+«protéine(s) de lait»
 
-Tous fruits confits n’excédant pas 10 %
-masse de la denrée alimentaire
+Tous fruits confits dont le pourcentage
+cumulé n’excède pas 10 % masse de la
+denrée alimentaire
 
 «fruits confits»
 
@@ -1649,52 +1672,161 @@ Tous types de vins
 
 «vin»
 
-Tout mélange de légumes n’excédant pas
-10 % masse de la denrée alimentaire
+Tout mélange de légumes dont le pourcentage cumulé n’excède pas 10 %
+masse de la denrée alimentaire
 
-«légumes»
+«légumes», complétée le cas échéant par
+la mention des denrées alimentaires
+visées à l’art. 30, al. 3.
 
 Jus de sureau liquide ou en poudre, etc.,
 à usage colorant
 
-«jus de fruits colorant» ou «colorant
-de fruits»
+«jus de fruits colorant» ou «colorant de
+fruits»
 
-Jus de betterave rouge liquide ou en poudre,
+Jus de betterave rouge liquide ou en
+poudre, etc., à usage colorant
 
-«jus de légumes colorant», «colorant
-23
+«jus de légumes colorant» ou «colorant
+de légumes», complétée le cas échéant
+par la mention des denrées alimentaires
+visées à l’art. 30, al. 3.83
+
+3 Lorsqu’ une denrée alimentaire autorisée en vertu de l’art. 3, al. 2 est ajoutée à titre
+
+d’ingrédient à une denrée alimentaire composée au sens de l’art. 3, al. 1, let. b, il y a
+lieu d’indiquer le numéro d’autorisation prévu à l’art. 3, al. 5, dans la liste des ingrédients, entre parenthèses, immédiatement après l’ingrédient concerné.84
+
+83
+84
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+
+Ordonnance sur les denrées alimentaires
+
+Art. 3085
+
+817.02
+
+Déclaration des ingrédients composés
+
+1 Si un ingrédient se compose de deux ou de plusieurs ingrédients (ingrédient dit
+
+composé; p. ex. chocolat utilisé comme ingrédient et se composant pour sa part des
+ingrédients sucre, beurre de cacao, cacao en pâte, etc.) et qu’il est défini dans la présente ordonnance, il peut être déclaré sous sa dénomination spécifique (p. ex. chocolat), à condition que sa composition figure immédiatement après ladite dénomination.
+2 En dérogation à l’al. 1, seuls doivent être indiqués les additifs qui remplissent en-
+
+core une fonction technologique dans le produit fini lorsque la teneur de l’ingrédient
+composé est inférieure à 5 % masse, rapportée au produit fini; l’al. 3 est réservé.
+3 Doivent être déclarés dans tous les cas les denrées alimentaires énumérées ci-après,
+
+y compris les produits qui en sont dérivés, et les sulfites:
+a.
+
+céréales contenant du gluten, telles que blé, seigle, orge, avoine, épeautre;
+
+b.
+
+lait (y compris le lactose);
+
+c.
+
+œufs;
+
+d.
+
+poissons;
+
+e.
+
+crustacés;
+
+f.
+
+soja;
+
+g.
+
+arachides;
+
+h.
+
+noix (Juglans regia), noix de cajou (Anacardium occidentale), noisettes
+(Corylus avellana), noix de Macadamia ou noix du Queensland (Macadamia
+ternifolia), amandes (Amygdalus communis), noix du Brésil (Bertholletia
+excelsa), noix de pécan (Carya illinoiesis), pistaches (Pistacia vera);
+
+i.
+
+graines de sésame;
+
+j.
+
+céleri;
+
+k.
+
+moutarde;
+
+l.
+
+sulfites (E 220–224, 226–228) en concentrations de plus de 10 mg SO2 par
+kilogramme ou par litre, rapporté à la denrée alimentaire prête à consommer.
+
+4 Si la preuve peut être apportée qu’un produit fabriqué à partir des denrées alimen-
+
+taires visées à l’al. 3 ne déclenche aucune allergie ou intolérance, on peut renoncer à
+déclarer lesdites denrées.
+5 Si un ingrédient entre aussi bien dans la composition de la denrée alimentaire que
+dans celle d’un ingrédient composé figurant sous sa dénomination spécifique dans la
+liste des ingrédients, il suffit de l’indiquer une seule fois dans la liste des ingrédients.
+Il faut toutefois ajouter à proximité immédiate de la liste des ingrédients que ledit
+ingrédient entre aussi bien dans la composition de la denrée alimentaire que dans
+celle de l’ingrédient composé.
+
+85
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
+
+25
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Ingrédients
+Art. 30a86
 
-Désignation simplifiée
+Déclaration des contaminations involontaires
 
-etc., à usage colorant
+1 Les denrées alimentaires et les sulfites visés à l’art. 30, al. 3 doivent également être
 
-de légumes» ou «jus de betterave
-colorant»
+déclarés lorsqu’ils parviennent involontairement dans une denrée alimentaire, pour
+autant que leur teneur, rapportée à ladite denrée alimentaire prête à consommer:
+a.
 
-Art. 3078
+dépasse ou puisse dépasser 1 g par kilogramme ou par litre s’il s’agit de denrées alimentaires;
 
-77
+b.
 
-Déclaration des ingrédients composés
+dépasse ou puisse dépasser 10 mg SO2 par kilogramme ou par litre s’il s’agit
+de sulfites.
 
-1 Si un ingrédient se compose de plusieurs ingrédients et qu’il est défini dans la pré-
+2 Il faut pouvoir démontrer que toutes les mesures inhérentes aux «bonnes pratiques
 
-sente ordonnance, il peut être déclaré sous sa dénomination spécifique, à condition
-que sa composition figure immédiatement après ladite dénomination.
-2 Par dérogation à l’al. 1, seuls les additifs et ingrédients visés à l’art. 28, al. 1bis,
+de fabrication» ont été prises pour éviter ou réduire au maximum toute contamination involontaire au sens de l’al. 1.
+3 La déclaration d’une contamination avec des denrées alimentaires ou sulfites visés
 
-doivent être indiqués si la teneur de l’ingrédient composé est inférieure à 5 % masse,
-rapportée au produit fini.
-3 Si un ingrédient entre aussi bien dans la composition de la denrée alimentaire que
-dans celle de l’ingrédient composé, il suffit de l’indiquer une seule fois dans la liste
-des ingrédients. Il faut toutefois ajouter à proximité immédiate de la liste des ingrédients que ledit ingrédient entre aussi bien dans la composition de la denrée alimentaire que dans celle de l’ingrédient composé.
+à l’art. 30, al. 3, est facultative pour autant que la teneur de ces produits soit inférieure aux valeurs limites fixées à l’al. 1.
+4 Les déclarations fondées sur les al. 1 et 3 (p. ex. «peut contenir de l’arachide»)
+
+doivent figurer à la suite de la liste des ingrédients.
+5 L’art. 30, al. 4 s’applique par analogie.
 
 Art. 31
 
@@ -1703,7 +1835,7 @@ Déclaration de l’eau et des substances volatiles
 1 L’eau et les substances volatiles ajoutées doivent être indiquées en fonction de leur
 
 part en masse dans le produit fini. On peut renoncer à mentionner la part d’eau
-ajoutée si elle ne représente pas plus de 5 pour cent masse du produit fini.
+ajoutée si elle ne représente pas plus de 5 % masse du produit fini.
 2 En dérogation à l’al. 1, la mention de la part d’eau ajoutée lors de la fabrication
 n’est pas requise:
 
@@ -1727,25 +1859,20 @@ mentionnés en fonction de leur part en masse avant la concentration ou la désh
 2 Dans le cas des denrées alimentaires concentrées ou déshydratées, auxquelles il
 
 faut ajouter de l’eau lors de la préparation, les ingrédients et les additifs peuvent être
-mentionnés en fonction de leur part en masse dans le produit prêt à la consomma-
+mentionnés en fonction de leur part en masse dans le produit prêt à la consommation; la liste des ingrédients et des additifs sera alors précédée d’une mention telle
+que: «composition du produit prêt à la consommation: ...».
+86
 
-77
-78
+26
 
-24
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
 
 Ordonnance sur les denrées alimentaires
 
-817.02
+Art. 3387
 
-tion; la liste des ingrédients et des additifs sera alors précédée d’une mention telle
-que: «composition du produit prêt à la consommation: . . .».
-Art. 3379
+817.02
 
 Indications «végétarien» ou «végétalien»
 
@@ -1767,14 +1894,17 @@ d.
 «vegan» ou «végétalien», lorsqu’elle ne contient aucun ingrédient d’origine
 animale.
 
-Art. 3480
+Art. 3488
 Art. 35
 
 Déclaration des produits intermédiaires et des produits semi-finis
 
 Les indications relatives aux produits intermédiaires et aux produits semi-finis doivent être données de manière que la denrée alimentaire fabriquée à partir de ces produits puisse être étiquetée conformément aux prescriptions légales.
 
-Section 5: Etiquetage nutritionnel
+Section 5
+
+Etiquetage nutritionnel
+
 Art. 36
 1 On entend par étiquetage nutritionnel d’une denrée alimentaire les indications rela-
 
@@ -1786,24 +1916,22 @@ denrées alimentaires destinées à une alimentation particulière.
 tés nutritionnelles particulières figure dans la présentation ou sur l’étiquette d’une
 denrée alimentaire ou dans la publicité à son sujet, à l’exclusion des campagnes publicitaires collectives. Ne sont pas considérées comme mentions relatives à des propriétés nutritionnelles les indications fixées par des prescriptions telles que «sucré»
 dans le cas de jus de fruits.
+3 Le DFI fixe par voie d’ordonnance (annexe 1) les indications admises.
 
-79
-80
+87
+88
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 
-25
+27
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-3 Le DFI fixe par voie d’ordonnance (annexe 1) les indications admises.
-
-Chapitre 6:81 Dispositions communes aux boissons contenant de
-l’alcool
+Chapitre 689 Dispositions communes aux boissons contenant de l’alcool
 Art. 37
 
 Publicité relative aux boissons contenant de l’alcool
@@ -1840,13 +1968,13 @@ g.
 
 lors de manifestations culturelles, sportives ou autres, principalement fréquentées par les jeunes.
 
-Art. 37a82
+Art. 37a90
 
 Remise de boissons contenant de l’alcool
 
-1 Les boissons contenant de l’alcool doivent être présentées à la vente de telle ma-
+1 Les boissons contenant de l’alcool doivent être présentées à la vente de telle
 
-nière qu’on ne puisse les confondre avec les boissons sans alcool.
+manière qu’on ne puisse les confondre avec les boissons sans alcool.
 2 Elles ne doivent pas être remises aux enfants ni aux jeunes de moins de 16 ans. Les
 
 dispositions de la législation sur l’alcool sont réservées.
@@ -1859,10 +1987,10 @@ aux enfants et aux jeunes. Cet écriteau doit indiquer les âges seuils de remis
 tation graphique s’adressant spécialement aux jeunes âgés de moins de 18 ans.
 5 L’al. 4 s’applique par analogie à la présentation des boissons contenant de l’alcool.
 
-81
-82
+89
+90
 
-26
+28
 
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -1872,8 +2000,8 @@ Ordonnance sur les denrées alimentaires
 
 817.02
 
-Chapitre 7:83 Obligation d’annoncer
-Art. 37b84
+Chapitre 791 Obligation d’annoncer
+Art. 37b92
 Les autorités cantonales d’exécution sont tenues d’annoncer à l’office les cas de dépassement des valeurs limites au sens de l’art. 10, al. 2, LDAl:
 a.
 
@@ -1885,11 +2013,15 @@ lorsque les denrées alimentaires ou les additifs contestés ont été remis à 
 nombre indéterminé de consommateurs et que la population de plusieurs
 cantons est mise en danger.
 
-Titre deuxième: Dispositions spéciales
-Chapitre 1:85 Lait
-Section 1: Définitions
+Titre 2
+Dispositions spéciales
+Chapitre 193 Lait
+Section 1
+Définitions
 Art. 38
-1 Le lait est le produit de la traite d’une ou de plusieurs vaches régulièrement traites.
+1 Le lait est le produit complet de la traite d’une ou de plusieurs vaches régulière-
+
+ment traites.94
 2 Le lait cru est un lait qui:
 
 a.
@@ -1900,7 +2032,10 @@ b.
 
 qui n’a subi aucune transformation, hormis l’épuration mécanique et la réfrigération.
 
-Section 2: Exigences minimales et critères de composition
+Section 2
+
+Exigences minimales et critères de composition
+
 Art. 39
 
 Lait cru
@@ -1915,16 +2050,19 @@ mécaniquement et refroidi à 6 °C au maximum.
 
 qu’immédiatement après la livraison dans les laiteries ou centres de collecte.
 
-83
-84
-85
+91
+92
+93
+94
 
 Anciennement chap. 6.
 Anciennement art. 37.
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 
-27
+29
 
 817.02
 
@@ -1936,18 +2074,17 @@ elle peut en ordonner le traitement thermique afin de prévenir toute proliféra
 d’agents pathogènes.
 Art. 40
 
-Lait prêt à la consommation, traitement thermique
+Lait prêt à la consommation, traitements95
 
 1 Le lait n’est considéré comme étant prêt à la consommation et ne peut être remis en
+tant que tel au consommateur qu’après avoir subi un traitement suffisant.96
+2 Sont considérés comme traitements suffisants:
 
-tant que tel au consommateur qu’après avoir subi un traitement thermique suffisant.
-2 Sont considérés comme traitements thermiques suffisants:
-
-a.
-
-la pasteurisation à une température minimale de 71,7 °C durant 15 secondes
-ou autres couples température/temps équivalents, la réaction de la phosphatase devant être négative et la réaction de la péroxydase positive;
-
+a.97 la pasteurisation: chauffage à une température minimale de 71,7 °C durant
+15 secondes ou autres couples température/temps équivalents donnant lieu à
+une réaction négative de la phosphatase et à une réaction positive de la
+péroxydase, ou chauffage à une température entre 85 et 134 °C donnant lieu
+en sus à une réaction négative de la péroxydase (pasteurisation haute);
 b.
 
 le chauffage à ultra-haute température au sens de l’art. 13, al. 2, let. d;
@@ -1956,12 +2093,8 @@ c.
 
 la stérilisation au sens de l’art. 13, al. 2, let. e;
 
-d.
-
-tout autre procédé qui conduit à une conservabilité et à une hygiénisation
-équivalentes ou supérieures à celles obtenues grâce aux procédés cités à la
-let. a.
-
+d.98 tout autre procédé permettant d’obtenir une conservabilité et une hygiénisation équivalentes ou supérieures par rapport aux procédés cités à la let. a,
+sous réserve de l’art. 14.
 3 Le lait peut être soumis une unique fois à une pasteurisation avant de subir un
 chauffage à ultra-haute température ou une stérilisation.
 
@@ -1982,7 +2115,28 @@ ne doivent plus être soumis à aucun autre traitement par la chaleur.
 
 une seule fois par injection de vapeur d’eau sèche. Les portions de lait chauffées ne
 doivent pas dépasser 0,5 litre.
+
+95
+96
+97
+98
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 42
+
+817.02
 
 Remise de lait prêt à la consommation
 
@@ -1994,14 +2148,7 @@ qu’à l’état préemballé, excepté dans la restauration et la restauration
 tème de débit (récipient, tireuse, etc.) garantit un prélèvement sans contamination.
 Le détaillant est tenu d’informer les consommateurs sur la durée et les conditions de
 conservation du lait ainsi que sur le nettoyage des récipients.
-
-28
-
-Ordonnance sur les denrées alimentaires
-
 Art. 43
-
-817.02
 
 Lait prêt à la consommation: catégories de teneurs en matière grasse
 admises
@@ -2011,8 +2158,10 @@ admises
 gences suivantes:
 a.
 
-la teneur en matière grasse du lait entier ne doit pas être modifiée, ni par adjonction ou prélèvement de matières grasses du lait, ni par mélange avec du
-lait dont la teneur en matière grasse a été modifiée; cette teneur ne doit toutefois pas être inférieure à 35 g par kilogramme;
+la teneur en matière grasse du lait entier ne doit pas être modifiée, ni par
+adjonction ou prélèvement de matières grasses du lait, ni par mélange avec
+du lait dont la teneur en matière grasse a été modifiée; cette teneur ne doit
+toutefois pas être inférieure à 35 g par kilogramme;
 
 b.
 
@@ -2027,11 +2176,8 @@ d.
 le lait écrémé (lait maigre) doit avoir une teneur en matière grasse égale ou
 inférieure à 5 g par kilogramme;
 
-e.
-
-le lait enrichi en crème (lait enrichi en matière grasse) doit avoir une teneur
-en matière grasse de 50 g au minimum et de 150 g au maximum par kilogramme.
-
+e.99 le lait enrichi en crème (lait enrichi en matière grasse) doit avoir une teneur
+en matière grasse de 50 g au minimum et de moins de 150 g par kilogramme.
 2 L’ajustement de la teneur en matière grasse ne peut s’effectuer que par adjonction
 
 ou prélèvement de crème ou par mélange avec du lait entier ou du lait écrémé.
@@ -2042,10 +2188,14 @@ Art. 44
 Exigences minimales relatives au lait entier
 
 Le lait entier doit:
+
+99
+
 a.
 
 pour une teneur en matière grasse de 35 g par kilogramme et à une température de 20° C, avoir une masse supérieure ou égale à 1028 g par litre ou une
-masse par litre correspondante lorsqu’il s’agit d’un lait d’une teneur en matière grasse différente;
+masse par litre correspondante lorsqu’il s’agit d’un lait d’une teneur en
+matière grasse différente;
 
 b.
 
@@ -2053,7 +2203,15 @@ pour une teneur en matière grasse de 35 g par kilogramme, contenir 28 g au
 minimum par kilogramme de protéines, ou une concentration correspondante
 lorsqu’il s’agit d’un lait d’une teneur en matière grasse différente;
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+31
+
+817.02
 c.
+
+Police des denrées alimentaires et de divers objets usuels
 
 pour une teneur en matière grasse de 35 g par kilogramme, avoir une teneur
 en matière sèche non grasse supérieure ou égale à 85 g par kilogramme, ou
@@ -2071,20 +2229,16 @@ let. a, peut être enrichi conformément à l’art. 6.
 
 supérieure à 38 g par kilogramme. Le lait ne peut être enrichi qu’avec des protéines
 lactiques. Le retrait préalable de protéines lactiques n’est pas autorisé.
-29
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 3 L’abaissement de la teneur en protéines lactiques n’est pas autorisé.
 4 La conversion du lactose en glucose et en galactose est autorisée afin de réduire la
 teneur du lait en lactose.
 
-Art. 46
-Abrogé
+Section 3100 Etiquetage
+Art. 46101
 
-Section 3: Etiquetage
+Dénominations spécifiques du lait
+
+Les dénominations spécifiques du lait sont régies par l’art. 43, al. 1.
 Art. 47
 
 Lait cru
@@ -2103,25 +2257,34 @@ une indication selon laquelle le lait cru doit être porté à une température 
 
 2 Si le lait cru est présenté à la vente en vrac, le détaillant est tenu d’informer les
 
-consommateurs sur le fait que le lait cru doit être chauffé au moins à 70 °C avant
+consommateurs sur le fait que le lait cru doit être chauffé au moins à 70° C avant
 toute consommation. Il est par ailleurs tenu de les informer sur la durée et les conditions de conservation du lait cru.
+
+100
+101
+
+32
+
+Anciennement avant l’art. 47.
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch. I
+de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 48
 
-Lait traité thermiquement
+817.02
 
-Le lait traité thermiquement doit porter les indications suivantes, en plus des informations visées à l’art. 22:
+Lait prêt à la consommation102
 
-30
-
-a.
-
-la nature du traitement thermique; les abréviations du type «Past», «UHT»
-ou «stérilisé» sont admises;
-
+Pour le lait prêt à la consommation, les indications requises par l’art. 22 doivent être
+complétées par les mentions suivantes:103
+a.104 la nature du traitement; les abréviations du type «Past», «UHT» ou «stérilisé» sont admises;
 b.
 
 la teneur en matière grasse en «grammes par kilogramme» ou en pour-cent
-(«%»); dans le cas du lait entier, l’indication de la teneur minimale en matière grasse est admise;
+(«%»); dans le cas du lait entier, l’indication de la teneur minimale en
+matière grasse est admise;
 
 c.
 
@@ -2141,53 +2304,126 @@ f.
 
 l’indication «homogénéisé» lorsque le lait a été soumis à une homogénéisation.
 
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Chapitre 2:86 Produits laitiers
-Section 1: Exigences générales
-Art. 49
+Chapitre 2105 Produits laitiers
+Section 1
+Exigences générales
+Art. 49106
 
 Définition
 
-Les produits laitiers sont des produits obtenus à partir de lait qui peuvent contenir
-des ingrédients et des additifs spécifiques au processus de transformation et aux produits.
-Art. 50
+1 Les produits laitiers sont des produits obtenus par transformation du lait, qui peu-
+
+vent contenir des ingrédients et des additifs spécifiques selon les processus de transformation et les produits.
+2 Les dispositions propres à chaque produit sont réservées.
+
+102
+103
+104
+105
+106
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+33
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Art. 50107
 
 Traitement thermique
 
-1 Le lait destiné à la fabrication de produits laitiers doit être soumis à un traitement
+1 Doivent être soumis à un traitement thermique au sens de l’art. 13, al. 2, let. b à e:
 
-thermique au sens de l’art. 13, al. 2, let. b à e.
-2 Pour la fabrication de fromage, de lait acidulé, de lait acidifié, de yogourt, de kéfir
+a.
 
-et de beurre, on peut renoncer au traitement thermique à condition que la sécurité
-alimentaire soit garantie.
+le lait destiné à la fabrication de produits laitiers; ou
+
+b.
+
+les produits laitiers fabriqués à partir de lait n’ayant subi aucun traitement
+thermique.
+
+2 Pour la fabrication de fromage, de lait acidulé, de lait acidifié, de yogourt, de kéfir,
+
+de beurre et de matières grasses laitières à tartiner, on peut renoncer au traitement
+thermique à condition que la sécurité alimentaire soit garantie.
 Art. 51
 
 Etiquetage
 
-1 Les dispositions sur le lait (chap. 1) s’appliquent par analogie à l’étiquetage des
+1 Pour les produits laitiers, les indications requises par l’art. 22 doivent être complé-
 
-produits laitiers dans la mesure où elles concernent la partie lactée. Les dispositions
-de l’art. 56 concernant l’étiquetage des fromages sont réservées.
+tées par les mentions suivantes:
+a.108 la teneur en matière grasse en grammes par kilogramme, en grammes par
+100 grammes ou en pour-cent («%»);
+b.
+
+en cas de conservation sous réfrigération: l’indication «Conserver à une
+température inférieure ou égale à 6° C» ou le pictogramme visé à l’annexe 8;
+
+c.
+
+la nature du traitement thermique.109
+
+1bis Les règles d’étiquetage propres à chaque produit sont réservées.110
 2 Dans le cas des produits n’excédant pas 20 g par unité et conditionnés en embal-
 
-lage multiple, les indications visées aux art. 22, al. 1, et 80 peuvent figurer sur
-l’emballage multiple. Sont exceptées les indications visées à l’art. 22, al. 1, let. a, i et
-k.
+lage multiple, les indications visées à l’art. 22, al. 1 et 8, peuvent figurer sur
+l’emballage multiple.111 Sont exceptées les indications visées à l’art. 22, al. 1, let. a,
+i et k.
 3 Les produits à base de lait cru au sens de l’art. 50, al. 2, doivent être déclarés en
 
 tant que tels. Les dispositions spécifiques aux produits sont réservées.
-Art. 52
+Art. 52112
 
 Produits laitiers contenant des ingrédients non lactés
 
-Les produits laitiers peuvent contenir au maximum 300 g d’ingrédients non lactés
-par kilogramme. Les dispositions spécifiques aux produits sont réservées.
+1 Les produits laitiers peuvent contenir au maximum 300 g d’ingrédients non lactés
 
-Section 2: Fromage
+par kilogramme. Les ingrédients non lactés ne doivent pas servir à remplacer tout ou
+partie des composants du lait.
+2 Les dispositions propres à chaque produit sont réservées.
+
+107
+108
+109
+110
+111
+112
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Section 2
+
+Fromage
+
 Art. 53
 
 Définitions
@@ -2196,22 +2432,11 @@ Définitions
 
 à l’action de la présure, d’autres agents coagulants ou procédés. Suivant le type de
 produit, il peut être soumis à un traitement ultérieur ou à un affinage.
-
-86
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-31
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
+1bis Outre les substances visées à l’art. 54, seuls les composants du lait peuvent être
+ajoutés lors de la fabrication de fromage affiné.113
 2 Le fromage non affiné ou fromage frais (p. ex. séré, mozzarella, cottage cheese,
 
-fromage blanc, mascarpone) est un fromage prêt à la consommation immédiatement
-après sa fabrication.
+caillé de fromage frais, mascarpone) est un fromage prêt à la consommation immédiatement après sa fabrication.114
 3 Le fromage affiné (p. ex. à croûte fleurie, à croûte lavée, à croûte sèche ou affiné
 
 sans croûte) est un fromage réputé prêt à la consommation uniquement après avoir
@@ -2277,6 +2502,18 @@ fromage trois-quarts gras
 
 de 350 à 449 g/kg
 
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+114 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+113
+
+35
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 e.
 
 fromage demi-gras
@@ -2326,13 +2563,7 @@ plus de 650 g/kg
 
 Pour le caillé de fromage frais, cette teneur est supérieure à 880 g/kg, mais ne doit
 pas dépasser 890 g/kg.
-32
-
-Ordonnance sur les denrées alimentaires
-
 Art. 56
-
-817.02
 
 Etiquetage
 
@@ -2344,7 +2575,8 @@ désignations de provenance, les noms de sorte de même que les indications de p
 
 a.
 
-il est permis d’employer une appellation d’origine lorsque le fromage est fabriqué et mûri dans une région de production traditionnelle, géographiquement délimitée, selon des usages locaux et constants;
+il est permis d’employer une appellation d’origine lorsque le fromage est
+fabriqué et mûri dans une région de production traditionnelle, géographiquement délimitée, selon des usages locaux et constants;
 
 b.
 
@@ -2376,22 +2608,21 @@ non protégée doivent porter la dénomination spécifique «fromage».
 
 a.
 
+36
+
 les ingrédients ou procédés ayant servi à conférer une certaine sapidité: épices, herbes aromatiques, fumage, spiritueux ou autres ingrédients;
 
-b.
+Ordonnance sur les denrées alimentaires
 
-le pourcentage de babeurre en pour-cent masse;
+817.02
 
+b.115 le cas échéant, le pourcentage de babeurre en pour-cent masse;
 c.
 
-la catégorie de teneur en matière grasse conformément à l’art. 55, al. 1;
+...116
 
-d.
-
-pour le fromage affiné, la catégorie de consistance conformément à l’art. 55,
-al. 2, et pour le fromage non affiné, la teneur en eau du fromage dégraissé
-(tefd) conformément à l’art. 55, al. 3, excepté pour le séré et le caillé de fromage frais;
-
+d.117 pour le fromage affiné, la catégorie de consistance conformément à l’art. 55,
+al. 2 (à pâte dure, mi-dure, etc.);
 e.
 
 l’indication «pasteurisé» ou «à base de lait pasteurisé» lorsque, à un moment
@@ -2399,24 +2630,66 @@ donné du processus de fabrication, le lait ou la masse mise en œuvre pour la
 fabrication du fromage a subi une pasteurisation au sens de l’art. 40, al. 2,
 let. a;
 
-f.
-
-l’indication «à base de lait thermisé» lorsque, à un moment donné du processus de fabrication, le lait a subi en tout ou partie une thermisation au sens de
-l’art. 13, al. 2, et qu’il présente une réaction positive au test de la phosphatase.
-
-33
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
+f.118 l’indication «à base de lait thermisé» lorsque, à un moment donné du processus de fabrication, le lait a subi en tout ou partie une thermisation au sens de
+l’art. 13, al. 2, let. a, ou un traitement ayant un effet semblable et qu’il présente une réaction positive au test de la phosphatase.
 5 L’indication «à base de lait cru» ou «fromage au lait cru» ainsi que toute autre in-
 
 dication mettant en relief l’utilisation de lait cru pour la fabrication du fromage ne
 sont admises que si la totalité du lait utilisé pour la fabrication du fromage répond à
 la définition du lait cru au sens de l’art. 38, al. 2.
+6 En lieu et place de la teneur en matière grasse requise par l’art. 51, al. 1, let. a, on
 
-Section 3: Produits à base de fromage
+mentionnera la catégorie de teneur en matière grasse conformément à l’art. 55,
+al. 1.119
+Art. 56a120
+
+Autres dispositions
+
+1 Le fromage frais doit être conservé sous réfrigération à une température n’excédant
+
+pas 6 °C.
+2 Les substances admises pour l’estampillage des fromages sont les suivantes:
+
+115
+116
+117
+118
+119
+120
+
+a.
+
+les additifs autorisés par le DFI pour la coloration des denrées alimentaires;
+
+b.
+
+le bleu d’outremer (no CI 77007);
+
+c.
+
+le violet de méthyle B (no CI 42535).
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+37
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 3
+
+Produits à base de fromage
+
 Art. 57
 
 Fromage râpé et mélanges de fromage
@@ -2435,10 +2708,14 @@ d’ingrédients. La part de fromage doit être supérieure à 500 g par kilogra
 
 permis d’employer une autre dénomination évoquant en des termes non équivoques
 la préparation ou le mélange d’ingrédients mis en œuvre (p. ex. «préparation au
-séré», «salade de fromage» ou «sérac au beurre»).
-3 Outre les indications exigées par l’art. 22, il y a lieu de mentionner les indications
+séré» ou «salade de fromage»).121
+3 Outre les indications requises par l’art. 51, al. 1, il y a lieu de mentionner les ingré-
 
-visées à l’art. 56, al. 4, let. d exceptée.
+dients ou les procédés ayant servi à conférer une certaine sapidité à la part de fromage, tels qu’épices, herbes aromatiques, fumage, spiritueux ou autres ingrédients.122
+4 En lieu et place de la teneur en matière grasse requise par l’art. 51, al. 1, let. a, on
+
+peut indiquer la catégorie de teneur en matière grasse conformément à l’art. 55, al. 1,
+rapportée à la part de fromage.123
 Art. 59
 
 Fondue prête à l’emploi, chips de fromage
@@ -2453,36 +2730,43 @@ l’extrait sec doit être égal ou supérieur à 300 g par kilogramme de produi
 fini, dont au moins 700 g par kilogramme doivent provenir de l’extrait sec
 du fromage;
 
-b.
-
-on distingue les fondues prêtes à l’emploi selon la teneur en matière grasse
+b.124 on distingue les fondues prêtes à l’emploi selon la teneur en matière grasse
 de l’extrait sec (MG/ES):
-1. fondue prête à l’emploi, crémeuse
+1. fondue prête à l’emploi, catégorie crème
 au moins 500 g/kg,
-2. fondue prête à l’emploi, grasse
-de 400 à 499 g/kg,
-3. fondue prête à l’emploi, demi-grasse de 200 à 399 g/kg;
+2. fondue prête à l’emploi, catégorie grasse
+400–499 g/kg,
+3. fondue prête à l’emploi, catégorie demi-grasse
+200–399 g/kg.
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+122 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+123 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+124 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+121
+
+38
+
+817.02
+
+Ordonnance sur les denrées alimentaires
 
 c.
 
-la fondue prête à l’emploi ne doit pas contenir plus de 30 g d’amidon par kilogramme.
+la fondue prête à l’emploi ne doit pas contenir plus de 30 g d’amidon par
+kilogramme.
 
 2 Les chips de fromage sont un produit fabriqué à partir de fromage, d’amidon et,
 
 éventuellement, d’autres ingrédients. L’extrait sec doit être égal ou supérieur à 950 g
 par kilogramme, dont au moins 600 g par kilogramme doivent provenir de l’extrait
 sec du fromage.
+3 ...125
 
-34
-
-817.02
-
-Ordonnance sur les denrées alimentaires
-
-3 Outre les indications exigées par l’art. 22, il y a lieu de mentionner la teneur abso-
-
-lue en matière grasse aussi bien pour la fondue prête à l’emploi que pour les chips de
-fromage.
 Art. 60
 
 Fromage fondu et fromage fondu à tartiner
@@ -2491,8 +2775,9 @@ Fromage fondu et fromage fondu à tartiner
 
 et émulsification de fromages, sous l’action de la chaleur et, en règle générale, de
 sels de fonte.
-2 Pour la fabrication du fromage fondu et du fromage fondu à tartiner, on peut employer, outre du fromage, les produits suivants:
+2 Pour la fabrication du fromage fondu et du fromage fondu à tartiner, on peut
 
+employer, outre du fromage, les produits suivants:
 a.
 
 du lait et des produits laitiers;
@@ -2560,6 +2845,9 @@ moins de 150
 4 Pour le fromage fondu et le fromage fondu à tartiner dont la dénomination com-
 
 prend le nom d’une variété de fromage, seuls les produits suivants peuvent être employés, outre le fromage:
+
+125
+
 a.
 
 des matières grasses lactiques;
@@ -2571,6 +2859,14 @@ du sel comestible;
 c.
 
 de l’eau potable.
+
+Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+
+39
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 5 La composition doit satisfaire aux exigences suivantes:
 
@@ -2585,12 +2881,8 @@ si la dénomination spécifique comprend une désignation de provenance ou
 un nom de sorte fixé par le DFI (art. 56, al. 2, let. e), le mélange utilisé pour
 la fonte doit contenir au moins 750 g par kilogramme de la variété citée. Le
 reste du fromage doit être de consistance semblable;
-35
 
-817.02
 c.
-
-Police des denrées alimentaires et de divers objets usuels
 
 s’il est fait usage d’une autre dénomination de fromage, le mélange utilisé
 pour la fonte doit contenir par kilogramme plus de 500 g du fromage en
@@ -2626,76 +2918,87 @@ b.
 pour une teneur MG/ES inférieure à 450 g/kg: au moins 200 g d’extrait sec
 par kilogramme.
 
-Art. 62
+Art. 62126
 
 Etiquetage des fromages fondus, des fromages fondus à tartiner et
 des préparations à base de fromage fondu
 
-Outre les indications exigées par l’art. 22, il y a lieu de mentionner:
-a.
+1 Outre les indications requises par l’art. 51, al. 1, il y a lieu de mentionner les ingré-
 
-la sapidité conférée au produit;
+dients ou les procédés ayant servi à conférer une certaine sapidité à la part de fromage, tels qu’épices, herbes aromatiques, fumage, spiritueux ou autres ingrédients.
+2 En lieu et place de la teneur en matière grasse requise par l’art. 51, al. 1, let. a, on
 
-b.
+peut aussi indiquer la catégorie de teneur en matière grasse ou la teneur en matière
+grasse minimale de l’extrait sec (MG/ES) conformément à l’art. 60, al. 3.
 
-la catégorie selon la teneur en matière grasse, la teneur en matière grasse minimale de l’extrait sec (MG/ES), ou la teneur absolue en matière grasse.
+126
 
-Section 4: Crème
-Art. 63
-1 La crème est la partie riche en matière grasse du lait, qui est obtenue par séparation
+40
 
-physique. La teneur en matière grasse lactique doit être égale ou supérieure à 150 g
-par kilogramme. La matière sèche lactique non grasse doit être égale ou supérieure à
-85 g par kilogramme.
-2 Dans le cas de la crème préemballée, les indications suivantes doivent figurer sur
-
-l’étiquette, en plus des indications visées à l’art. 22:
-
-36
-
-a.
-
-la nature du traitement thermique;
-
-b.
-
-la teneur en matière grasse lactique.
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 
 Ordonnance sur les denrées alimentaires
 
+Section 4
+
 817.02
 
-3 Pour la stabilisation, la crème peut être enrichie de 30 g par kilogramme, au plus,
+Crème
+
+Art. 63127
+1 La crème est la partie riche en matière grasse du lait, qui est obtenue par séparation
+
+physique. La matière sèche lactique non grasse doit être égale ou supérieure à 85 g
+par kilogramme.
+2 Pour la stabilisation, la crème peut être enrichie de 30 g par kilogramme, au plus,
 
 de composants du lait.
-4 Pour l’étiquetage, les dénominations suivantes peuvent être employées sans indi-
+3 Sont admises les catégories de teneur en matière grasse suivantes:
 
-cation de la teneur en matière grasse:
 a.
 
-«double-crème» pour la crème dont la teneur en matière grasse lactique est
-égale ou supérieure à 450 g/kg;
+«double-crème»: teneur en matière grasse lactique égale ou supérieure à
+450 g/kg;
 
 b.
 
-«crème entière», «crème à fouetter» ou «crème» pour la crème dont la teneur
-en matière grasse lactique est égale ou supérieure à 350 g/kg;
+«crème entière», «crème à fouetter» ou «crème»: teneur en matière grasse
+lactique égale ou supérieure à 350 g/kg;
 
 c.
 
-«demi-crème» ou «crème à café» pour la crème dont la teneur en matière
-grasse lactique est égale ou supérieure à 150 g/kg.
+«demi-crème» ou «crème à café»: teneur en matière grasse lactique égale ou
+supérieure à 150 g/kg.
 
-5 La crème acidulée (y compris la crème fraîche) est une crème traitée thermique-
+4 Les dénominations spécifiques doivent être conformes à l’al. 3.
+5 Dans le cas de la crème préemballée, les indications requises par l’art. 51, al. 1,
 
-ment, acidifiée au moyen de micro-organismes appropriés. Les al. 1 à 4 sont applicables par analogie à la crème acidulée.
-6 La crème épaissie est une crème modifiée à l’aide d’agents épaississants jusqu’à
+doivent être complétées en mentionnant la nature du traitement thermique.
+6 A l’exception de la crème UHT en emballage fermé, la crème doit être conservée
 
-l’obtention d’une consistance permettant le tartinage. Les al. 1, 2, 3 et 5 sont applicables par analogie à la crème épaissie.
+sous réfrigération à une température n’excédant pas 6° C.
+7 La crème acidulée (y compris la crème fraîche) est une crème traitée thermique-
 
-Section 5:
+ment, acidifiée au moyen de micro-organismes appropriés. Les al. 1 à 6 sont applicables par analogie à la crème acidulée.
+8 La crème épaissie est une crème modifiée à l’aide d’agents épaississants jusqu’à
+
+l’obtention d’une consistance permettant le tartinage. Les al. 1, 2 et 5 à 7 sont applicables par analogie à la crème épaissie.
+
+127
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+41
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 5
 Beurre, produits dérivés du beurre, préparations à base de beurre,
-produits à tartiner à base laitière
+matières grasses laitières à tartiner128
 Art. 64
 
 Définitions
@@ -2703,33 +3006,18 @@ Définitions
 1 Le beurre est une émulsion de type eau dans matière grasse lactique. Seuls les
 
 composants définis à l’art. 65 peuvent servir à la fabrication du beurre. L’adjonction
-de sel est admise.87
+de sel est admise.129
 1bis Les matières grasses laitières à tartiner (y compris le beurre trois-quarts gras et le
 beurre demi-gras) sont des produits se présentant sous forme d’émulsion solide et
 malléable, principalement de type eau dans matière grasse, dérivés exclusivement du
 lait ou de certains produits laitiers dont la matière grasse est la partie valorisante essentielle; d’autres substances nécessaires à leur fabrication peuvent être ajoutées,
-pour autant que ces substances ne servent pas à remplacer tout ou partie des composants du lait.88
+pour autant que ces substances ne servent pas à remplacer tout ou partie des composants du lait.130
 2 Les préparations à base de beurre sont des mélanges de beurre et d’ingrédients qui
 
 modifient nettement les propriétés organoleptiques du beurre.
 3 Le beurre déshydraté est un produit à base de beurre qui, hormis la matière grasse
 
 lactique, ne contient plus que des traces de composants lactiques et d’eau.
-
-87
-88
-
-Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 457).
-Introduit par le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 457).
-
-37
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 4 Les fractions de beurre sont des produits obtenus à partir de graisse butyrique, dont
 
 les caractéristiques de fusion ont été modifiées à l’aide de procédés physiques.
@@ -2773,6 +3061,18 @@ beurre demi-gras
 
 min. 390 g et max. 410 g par kilogramme
 
+Nouvelle dénomination selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai
+2005 (RO 2004 457). Il a été tenu compte de cette modification dans tout le présent texte.
+129 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 457).
+130 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 457).
+128
+
+42
+
+Ordonnance sur les denrées alimentaires
+
 d.
 
 beurre salé
@@ -2788,14 +3088,14 @@ min. 620 g par kilogramme
 
 f.
 
-produits à tartiner
-à base laitière
-
-1. plus de 100 g et moins de 390 g par kilogramme,
+matières grasses laitières 1. plus de 100 g et moins de 390 g par kiloà tartiner
+gramme,
 2. plus de 410 g et moins de 600 g par kilo
 gramme,
 3. plus de 620 g et moins de 820 g par kilo
 gramme.
+
+817.02
 
 2 L’acidité de la graisse butyrique ne doit pas dépasser les valeurs suivantes:
 
@@ -2813,24 +3113,13 @@ pour le beurre déshydraté: au maximum 20 mmol NaOH/kg de graisse.
 
 3 Le pH du sérum doit être égal ou supérieur à 6,0 pour le beurre de crème douce et
 
-égal ou inférieur à 5,5 pour le beurre acidifié.89
-4 Le point de fusion correspondant à l’état translucide doit se situer entre 30 et 38°C
+égal ou inférieur à 5,5 pour le beurre acidifié.131
+4 Le point de fusion correspondant à l’état translucide doit se situer entre 30 et 38° C
 
 pour les fractions de beurre.
 5 Le beurre salé peut contenir au maximum 20 g de sel comestible par kilogramme.
 
-89
-
-38
-
-Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 457).
-
-Ordonnance sur les denrées alimentaires
-
 Art. 67
-
-817.02
 
 Dénominations spécifiques
 
@@ -2839,7 +3128,7 @@ Dénominations spécifiques
 a.
 
 «beurre», «beurre trois-quarts gras», «beurre demi-gras», «beurre salé»,
-«préparation de beurre» et «produit à tartiner à base laitière» en fonction de
+«préparation de beurre» et «matière grasse laitière à tartiner» en fonction de
 la teneur en matière grasse conformément à l’art. 66, al. 1;
 
 b.
@@ -2851,13 +3140,24 @@ c.
 
 «fractions de beurre» pour les produits visés à l’art. 64, al. 4.
 
-2 La dénomination spécifique des produits à tartiner à base laitière doit être complé-
+2 La dénomination spécifique des matières grasses laitières à tartiner doit être com-
 
-tée par l’indication en pour-cent de la teneur en matière grasse.
+plétée par l’indication en pour-cent de la teneur en matière grasse.
+
+131
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 457).
+
+43
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 3 Les dénominations spécifiques visées à l’al. 1, let. a, doivent être complétées par
-
 l’indication «non pasteurisé(e)» si les produits ont été fabriqués à partir de matières
-premières ou d’ingrédients non soumis à un traitement thermique.90
+premières ou d’ingrédients non soumis à un traitement thermique.132
 4 Le beurre visé à l’art. 66, al. 1, let. a, peut aussi être dénommé «beurre de crème de
 
 lait», «beurre de crème douce» ou «beurre acidifié» s’il est obtenu à partir des matières premières correspondantes. La dénomination «beurre de crème de petit-lait» peut
@@ -2884,58 +3184,61 @@ Indications complémentaires
 
 1 Outre les indications requises par l’art. 51, al. 1, il y a lieu d’ajouter la mention
 
-«Conserver à l’abri de la lumière».91
+«Conserver à l’abri de la lumière».133
 2 En cas d’utilisation de cultures spéciales dans les cultures mixtes favorisant l’acidi-
 
-fication, une mention à ce sujet n’est admise que si les cultures spéciales sont pré-
-
-90
-91
-
-Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 457).
-Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 457).
-
-39
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-sentes en quantité égale ou supérieure à 1 million d’unités formant colonie par
+fication, une mention à ce sujet n’est admise que si les cultures spéciales sont présentes en quantité égale ou supérieure à 1 million d’unités formant colonie par
 gramme de beurre.
 3 En cas d’adjonction de sel au beurre, au beurre trois-quarts gras, au beurre demi-
 
-gras ou aux produits à tartiner à base laitière, la teneur en sel doit être indiquée en
+gras ou aux matières grasses laitières à tartiner, la teneur en sel doit être indiquée en
 pour-cent dans la liste des ingrédients.
 4 Pour les fractions de beurre, le point de fusion correspondant à l’état translucide
 
 doit être indiqué en degrés Celsius, à proximité immédiate de la dénomination spécifique.
-Art. 68a92
+
+132
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 457).
+133 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 457).
+
+44
+
+Ordonnance sur les denrées alimentaires
+
+Art. 68a134
+
+817.02
 
 Conservation
 
-Le beurre (art. 66, al. 1) et les matières grasses laitières à tartiner (art. 66, al. 1bis)
+Le beurre (art. 64, al. 1) et les matières grasses laitières à tartiner (art. 64, al. 1bis)
 doivent être conservés sous réfrigération à une température n’excédant pas 6 °C.
 
-Section 6: Lait acidulé, lait acidifié, yogourt, kéfir, babeurre
+Section 6
+
+Lait acidulé, lait acidifié, yogourt, kéfir, babeurre
+
 Art. 69
 
 Lait acidulé, lait acidifié
 
-1 Le lait acidulé (lait fermenté) est obtenu par fermentation de lait au moyen de mi-
+1 Le lait acidulé (lait fermenté) est obtenu par fermentation de lait au moyen de
 
-cro-organismes appropriés.
+micro-organismes appropriés.
 2 Le lait acidifié est obtenu par adjonction d’agents acidifiants appropriés.
 3 Pour le lait acidulé, il y a lieu d’indiquer la nature du traitement thermique mis en
 
 œuvre après fermentation lactique. La mention des micro-organismes utilisés n’est
 admise que si leur concentration est d’au moins 1 million d’unités formant colonie
 par gramme.
-4 Pour l’indication de la teneur en matière grasse de la partie lactique, les disposi-
+4 La teneur en matière grasse lactique est régie par les dispositions applicables au
+yogourt (art. 70, al. 3).135
+5 Le lait acidulé doit être conservé sous réfrigération à une température n’excédant
 
-tions relatives au yogourt (art. 70, al. 3) sont applicables par analogie.
+pas 6 °C.136
 Art. 70
 
 Yogourt
@@ -2952,18 +3255,7 @@ formant colonie par gramme.
 
 a.
 
-92
-
-40
-
 yogourt ou yogourt de lait entier: égale ou supérieure à 35 g par kilogramme;
-
-Introduit par le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 457)
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 b.
 
@@ -2979,6 +3271,20 @@ d.
 yogourt à la crème, obtenu à partir de lait et de crème: égale ou supérieure à
 50 g par kilogramme.
 
+134
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 457)
+135 Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+136 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+45
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 4 Pour le yogourt partiellement écrémé et le yogourt à la crème, la teneur en matière
 
 grasse doit être indiquée en pour-cent masse, à proximité immédiate de la dénomination spécifique. L’indication de la teneur en matière grasse se rapporte à la partie
@@ -2988,6 +3294,9 @@ lactique.
 mentionnée dans la dénomination spécifique lorsque les micro-organismes mis en
 œuvre sont présents en quantité égale ou supérieure à 1 million d’unités formant
 colonie par gramme de denrée alimentaire. Si la concentration desdits micro-organismes est inférieure, le terme «yogourt» ne peut figurer que dans la liste des ingrédients.
+6 Le yogourt doit être conservé sous réfrigération à une température n’excédant pas
+
+6 °C.137
 Art. 71
 
 Kéfir
@@ -2998,9 +3307,12 @@ fermentation alcoolique au moyen de levures.
 2 Le kéfir doit contenir au minimum 1 million de bactéries lactiques formant colonie
 
 et 10 000 levures viables par gramme de produit fini.
-3 Pour l’indication de la teneur en matière grasse lactique, les dispositions sur le yo-
+3 La teneur en matière grasse lactique est régie par les dispositions applicables au
 
-gourt (art. 70, al. 3) sont applicables par analogie.
+yogourt (art. 70, al. 3).138
+4 Le kéfir doit être conservé sous réfrigération à une température n’excédant pas
+
+6 °C.139
 Art. 72
 
 Babeurre, babeurre acide
@@ -3015,37 +3327,55 @@ beurre. Il doit contenir au moins 80 g de matière sèche lactique non grasse pa
 3 La teneur en matière sèche lactique non grasse peut être augmentée par concentra-
 
 tion, à partir de babeurre et de babeurre acide.
+4 Le babeurre doit être conservé sous réfrigération à une température n’excédant pas
 
-Section 7: Petit-lait, lactosérum
+6 °C.140
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+138 Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+139 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+140 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+137
+
+46
+
+Ordonnance sur les denrées alimentaires
+
+Section 7
+
+Petit-lait, sérum de lait141
+
 Art. 73
 
 Petit-lait
 
-1 Le petit-lait (petit-lait doux) est le liquide obtenu après la coagulation du lait lors
-
-de la fabrication du fromage ou de la caséine.
-41
-
 817.02
 
-Police des denrées alimentaires et de divers objets usuels
+1 Le petit-lait (petit-lait doux, lactosérum) est le liquide obtenu après la coagulation
 
+du lait lors de la fabrication du fromage ou de la caséine.142
 2 Le petit-lait acidulé est le petit-lait dont le lactose a été entièrement ou partielle-
 
 ment fermenté en acide lactique sous l’effet de micro-organismes appropriés.
 3 Le petit-lait acidifié est obtenu par addition d’agents acidifiants appropriés.
-4 Pour l’étiquetage et la remise, les dispositions sur le lait (chap. 1) sont applicables
-par analogie.
+4 Le petit-lait doit être conservé sous réfrigération à une température n’excédant pas
 
-Art. 74
+6 °C.143
+Art. 74144
 
-Lactosérum
+Sérum de lait
 
-Le lactosérum est le liquide résiduel obtenu à partir de lait ou de petit-lait, après le
+Le sérum de lait est le liquide résiduel obtenu à partir de lait ou de petit-lait, après le
 prélèvement des protéines et de la matière grasse lactique. L’art. 73, al. 2 et 3, est
-applicable par analogie au lactosérum acidulé et au lactosérum acidifié.
+applicable par analogie au sérum de lait acidulé et au sérum de lait acidifié.
 
-Section 8: Sérac
+Section 8
+
+Sérac
+
 Art. 75
 
 Sérac
@@ -3074,6 +3404,22 @@ d.
 
 le sérac maigre doit contenir au maximum 150 g de matière grasse par kilogramme de matière sèche.
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+142 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+143 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+144 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+141
+
+47
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 3 Le sérac est consommable immédiatement après sa fabrication, le sérac affiné et le
 
 sérac maigre affiné ne sont prêts à la consommation qu’après un temps de maturation déterminé.
@@ -3081,8 +3427,6 @@ sérac maigre affiné ne sont prêts à la consommation qu’après un temps de 
 
 l’acide citrique ou l’acide acétique.
 5 Sont autorisés pour conférer une certaine sapidité:
-
-42
 
 a.
 
@@ -3096,11 +3440,7 @@ c.
 
 le fumage.
 
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Section 9:
+Section 9
 Lait concentré, lait en poudre, produits laitiers en poudre,
 protéines lactiques
 Art. 76
@@ -3112,24 +3452,23 @@ Lait concentré
 Il doit présenter les teneurs en matière sèche et en matière grasse suivantes:
 a.
 
-lait entier concentré (lait condensé): au minimum 250 g d’extrait sec par kilogramme et au minimum 75 g de matière grasse par kilogramme;
+lait entier concentré (lait condensé): au minimum 250 g d’extrait sec par
+kilogramme et au minimum 75 g de matière grasse par kilogramme;
 
 b.
 
 lait écrémé concentré (lait écrémé condensé): au minimum 200 g d’extrait
 sec par kilogramme et au maximum 10 g de matière grasse par kilogramme;
 
-c.
-
-lait concentré enrichi en matière grasse: au minimum 150 g de matière
-grasse par kilogramme.
-
+c.145 lait concentré enrichi en matière grasse: au minimum 265 g d’extrait sec par
+kilogramme et au minimum 150 g de matière grasse par kilogramme.
 2 Pour le lait concentré sucré, les teneurs visées à l’al. 1 sont corrigées en fonction
 
 du pourcentage de sucre.
 3 Le lait concentré peut être standardisé jusqu’à une teneur minimale en protéines
 
-lactiques de 34 % par rapport à la matière sèche lactique non grasse.
+lactiques de 34 % par rapport à la matière sèche lactique non grasse. Seuls les composants du lait sont admis pour la standardisation de la teneur en protéines lactiques.
+Le rapport protéines du petit-lait/caséine ne doit pas être modifié.146
 Art. 77
 
 Lait en poudre
@@ -3140,6 +3479,19 @@ siduelle en eau ne doit pas dépasser 50 g par kilogramme.
 2 Le lait écrémé en poudre ne peut avoir une teneur en matière grasse supérieure à
 
 15 g par kilogramme.
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+146 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+145
+
+48
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 3 Le lait en poudre à teneur réduite en matière grasse ou partiellement écrémé doit
 
 avoir une teneur en matière grasse supérieure à 15 g et inférieure à 260 g par kilogramme.
@@ -3152,25 +3504,18 @@ grasse, crème en poudre) doit avoir une teneur en matière grasse égale ou sup
 à 420 g par kilogramme.
 6 Le lait en poudre peut être standardisé jusqu’à une teneur minimale en protéines
 
-lactiques de 34 % par rapport à la matière sèche lactique non grasse.
+lactiques de 34 % par rapport à la matière sèche lactique non grasse. Seuls les composants du lait sont admis pour la standardisation de la teneur en protéines lactiques.
+Le rapport protéines du petit-lait/caséine ne doit pas être modifié.147
 Art. 78
 
 Produits laitiers en poudre
 
 1 Les produits laitiers en poudre (petit-lait en poudre, babeurre en poudre, lait aci-
 
-dulé en poudre, etc.) sont des produits laitiers dont on a éliminé l’eau en grande
-partie.
+dulé en poudre, etc.) sont des produits laitiers dont on a éliminé l’eau en grande partie.
 2 Le yogourt en poudre doit contenir au minimum 1 million d’unités de ferments
 
 lactiques formant colonie par gramme (art. 70, al. 1 et 2).
-
-43
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 Art. 79
 
 Protéines lactiques
@@ -3185,53 +3530,45 @@ Art. 80
 
 Etiquetage
 
-1 Sur les produits destinés à être remis au consommateur, il y a lieu de faire figurer,
+1 Dans le cas des produits destinés à être remis au consommateur, on mentionnera,
 
-outre les indications visées à l’art. 22:
+en lieu et place de la teneur en matière grasse requise par l’art. 51, al. 1, let. a:
 a.
 
-la nature du traitement thermique;
+la teneur en matière sèche non grasse d’origine lactique, sauf pour le lait en
+poudre;
 
-b.
-
-la teneur en matière sèche non grasse, sauf pour le lait en poudre;
-
-c.
-
-la teneur en matière grasse en pour-cent, sauf pour le lait écrémé concentré
-(sucré ou non) et le lait écrémé en poudre.
-
+b.148 la teneur en matière grasse en grammes par kilogramme, en grammes par
+100 grammes ou en pour-cent («%»), sauf pour le lait écrémé concentré
+(sucré ou non) et le lait écrémé en poudre.149
 2 Les indications visées à l’al. 1. let. b et c, doivent figurer dans le même champ vi-
 
 suel que la dénomination spécifique.
-3 Pour le yogourt en poudre, la teneur en matière grasse de la partie lactique doit fi-
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+148 Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+149 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+147
 
-gurer dans la dénomination spécifique (p. ex. «yogourt en poudre aux fraises avec
-26 % de graisse dans la partie lactique»).
+49
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+3 Pour le yogourt en poudre, la teneur en matière grasse de la partie lactique doit être
+
+indiquée dans la dénomination spécifique (p. ex. «yogourt en poudre aux fraises
+avec 260 g de matière grasse par kilogramme de partie lactique»).150
 4 Pour le lait en poudre à forte teneur en matière grasse, la teneur en matière grasse
 
 doit figurer dans la dénomination spécifique.
 
-Section 10: Boissons à base de lait et boissons à base de produits laitiers
-Art. 81
-1 Les boissons à base de lait ou de produits laitiers sont des mélanges de lait ou de
+...
+Art. 81151
 
-produits laitiers à boire et d’ingrédients.
-2 Le pourcentage maximal en ingrédients non lactés est régi par l’art. 52.
-3 Le pourcentage de lait et la teneur en matière grasse de la partie lactique doivent
-
-être indiqués.
-4 Pour l’étiquetage et la remise, les dispositions sur le lait (chap. 1) sont applicables
-
-par analogie.
-
-44
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Chapitre 3:93
+Chapitre 3152
 Lait provenant d’autres mammifères que la vache et
 produits laitiers dérivés
 Art. 82
@@ -3251,6 +3588,13 @@ de lait de chèvre», «lait de brebis avec Y % de lait de vache»). L’indicat
 5 Pour le fromage de chèvre ou de brebis qui n’a pas été obtenu exclusivement à
 
 partir de lait de chèvre ou de brebis, les dénominations spécifiques sont les suivantes:
+
+150
+151
+152
+
+50
+
 a.
 
 «fromage demi-chèvre», «fromage mi-chèvre» ou «fromage demi-lait de
@@ -3263,6 +3607,15 @@ b.
 % de lait de brebis» si le lait destiné à la fabrication a été additionné de
 moins de 500 g de lait de chèvre ou de lait de brebis par kilogramme.
 
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 6 Pour le lait qui, pour des raisons techniques, ne peut pas être soumis à un traite-
 
 ment thermique, (p. ex. le lait de jument), la sécurité alimentaire doit être garantie
@@ -3270,33 +3623,25 @@ par le producteur au moyen d’une assurance-qualité adaptée au produit.
 Art. 83 à 92
 Abrogés
 
-Chapitre 4:94 ...
+Chapitre 4153 ...
 Art. 93 à 97
 
-93
-94
+Chapitre 5
+Section 1
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Huile comestible, graisse comestible
+Huile comestible
 
-45
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Chapitre 5: Huile comestible, graisse comestible
-Section 1: Huile comestible
 Art. 98
 
 Définition
 
 L’huile comestible est de l’huile d’origine animale ou végétale dont les composants
-prédominants sont les esters glycériques des acides gras naturels. Elle est à l’état liquide à la température ambiante.
+prédominants sont les esters glycériques des acides gras naturels. Elle est à l’état
+liquide à la température ambiante.
 Art. 99
 
-Exigences minimales et critères de composition95
+Exigences minimales et critères de composition154
 
 1 Le degré d’acidité ne doit pas dépasser par 100 g d’huile:
 
@@ -3316,7 +3661,8 @@ dans l’huile d’olive désignée comme «extra vierge»: 3,55 ml NaOH
 2 L’huile
 
 comestible peut être aromatisée au moyen d’ingrédients sapides tels
-qu’épices ou herbes aromatiques ou au moyen d’arômes.96
+qu’épices ou herbes aromatiques ou au moyen d’arômes.155
+
 Art. 100
 
 Dénomination spécifique
@@ -3324,13 +3670,29 @@ Dénomination spécifique
 1 Les mélanges d’huiles comestibles doivent être dénommés «huile comestible». La
 
 dénomination «huile végétale» est admise lorsque le mélange est constitué exclusivement d’huiles végétales.
+
+153
+154
+
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+155 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+51
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 2 Les mélanges d’huiles comestibles peuvent aussi être désignés par l’indication des
 
 différentes matières premières utilisées si la quantité de chacune d’elles est indiquée,
 par exemple «huile d’olive avec 15 pour cent d’huile de sésame».
 3 La dénomination spécifique des huiles comestibles aromatisées doit mettre en re-
 
-lief l’aromatisation (p. ex. «aux herbes de Provence» ou «à l’arôme de truffe»).97
+lief l’aromatisation (p. ex. «aux herbes de Provence» ou «à l’arôme de truffe»).156
 Art. 101
 
 Indications complémentaires
@@ -3340,37 +3702,16 @@ Indications complémentaires
 le DFI en ce qui concerne les substances étrangères et les composants, peut être désignée comme suit:
 a.
 
-95
-96
-97
-
-46
-
-«pressée à froid» (ou «battue à froid», «native», «native extra», «à l’état naturel» ou «non raffinée»):
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-1.
-2.
-3.
-
-817.02
-
-si elle a été obtenue par pressage ou centrifugation de matières premières non chauffées préalablement, et
-si la température n’a pas dépassé 50° C lors du pressage, et
-si elle n’a pas été soumise à un raffinage, c’est-à-dire ni à une neutralisation, ni à un traitement aux adsorbants ou à l’argile, ni à une vaporisation.
+«pressée à froid» (ou «battue à froid», «native», «native extra», «à l’état
+naturel» ou «non raffinée»):
+1. si elle a été obtenue par pressage ou centrifugation de matières premières non chauffées préalablement, et
+2. si la température n’a pas dépassé 50 °C lors du pressage, et
+3. si elle n’a pas été soumise à un raffinage, c’est-à-dire ni à une neutralisation, ni à un traitement aux adsorbants ou à l’argile, ni à une vaporisation.
 
 b.
 
 «vaporisée avec ménagement» si le raffinage s’est limité à une vaporisation
-et qu’une température de 130° C n’a pas été dépassée;
+et qu’une température de 130 °C n’a pas été dépassée;
 
 c.
 
@@ -3383,21 +3724,36 @@ d.
 «raffinée avec ménagement» si l’huile a été raffinée dans des conditions
 douces.
 
-2 L’huile totalement ou partiellement hydrogénée doit être désignée comme telle (p.
+2 L’huile totalement ou partiellement hydrogénée doit être désignée comme telle
 
-ex. «huile de tournesol hydrogénée» ou «huile comestible partiellement hydrogénée»).
+(p. ex. «huile de tournesol hydrogénée» ou «huile comestible partiellement hydrogénée»).
 3 L’al. 2 est applicable par analogie à l’huile utilisée comme ingrédient.
 
-Section 2: Graisse comestible
+Section 2
+
+Graisse comestible
+
 Art. 102
 
 Définition
 
 La graisse comestible est de la graisse d’origine animale ou végétale, dont les composants prépondérants sont les esters glycériques des acides gras naturels. Elle est à
 l’état solide à la température ambiante.
+
+156
+
+52
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 103
 
-Exigences minimales et critères de composition98
+817.02
+
+Exigences minimales et critères de composition157
 
 1 Le degré d’acidité ne doit pas dépasser par 100 g de graisse:
 
@@ -3413,22 +3769,7 @@ dans la graisse de coco, la graisse de palmiste et les graisses hydrogénées:
 
 2 La graisse comestible peut être aromatisée au moyen d’ingrédients sapides tels
 
-qu’épices ou herbes aromatiques ou au moyen d’arômes.99
-
-98
-99
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-47
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
+qu’épices ou herbes aromatiques ou au moyen d’arômes.158
 Art. 104
 
 Dénomination spécifique
@@ -3440,7 +3781,7 @@ sont admises, lorsque les mélanges sont constitués exclusivement de graisses v
 2 L’art. 100, al. 2, est applicable par analogie aux mélanges de graisses comestibles.
 3 L’art. 100, al. 3, est applicable par analogie aux graisses comestibles aromati-
 
-sées.100
+sées.159
 Art. 105
 
 Indications complémentaires
@@ -3448,21 +3789,35 @@ Indications complémentaires
 1 La graisse totalement ou partiellement hydrogénée doit être désignée comme telle.
 2 L’al. 1 est applicable par analogie à la graisse utilisée comme ingrédient.
 
-Chapitre 6:101 Margarine, minarine, produits à tartiner
+157
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+158 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+159 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+53
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 6160 Margarine, minarine, matières grasses à tartiner161
 Art. 106
 
 Définition
 
-La margarine, la minarine et les produits à tartiner sont des mélanges aqueux obtenus par l’émulsion de graisses ou d’huiles comestibles végétales ou animales. Ces
-mélanges peuvent contenir d’autres ingrédients tels que lait, matière grasse lactique
-ou produits laitiers (éventuellement acidifiés au moyen de ferments lactiques), ovoproduits, protéines, amidon, sel comestible ou sucres.
+La margarine, la minarine et les matières grasses à tartiner sont des mélanges aqueux
+obtenus par l’émulsion de graisses ou d’huiles comestibles végétales ou animales.
+Ces mélanges peuvent contenir d’autres ingrédients tels que lait, matière grasse lactique ou produits laitiers (éventuellement acidifiés au moyen de ferments lactiques),
+ovoproduits, protéines, amidon, sel comestible ou sucres.
 Art. 107
 
 Exigences minimales et critères de composition
 
 1 La teneur en matière grasse doit avoir les valeurs suivantes:
-
-100
 
 a.
 
@@ -3480,28 +3835,17 @@ maximum 410 g par kilogramme;
 
 d.
 
-produits à tartiner:
+matières grasses à tartiner:
 1. moins de 390 g par kilogramme,
 2. plus de 410 g et moins de 600 g par kilogramme,
 3. plus de 620 g et moins de 800 g par kilogramme.
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-101 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-48
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 2 Le degré d’acidité de la matière grasse doit être au maximum de 5 ml NaOH
 
 (1 mol/l) par 100 g de matière grasse.
 3 La teneur en sel comestible ne doit pas être supérieure à 0,5 %, excepté pour la
 
-margarine salée, la minarine salée et les produits à tartiner salés.
+margarine salée, la minarine salée et les matières grasses à tartiner salés.
 Art. 108
 
 Dénomination spécifique
@@ -3509,23 +3853,39 @@ Dénomination spécifique
 1 Selon la teneur en matière grasse telle qu’indiquée à l’art. 107, al. 1, il y a lieu
 
 d’employer les dénominations spécifiques suivantes: «margarine», «trois-quarts
-margarine», «demi-margarine», «minarine» ou «produit à tartiner».
-2 Pour les produits à tartiner, la dénomination spécifique doit être complétée par
-l’indication en pour-cent de la teneur en matière grasse (X % de produit à tartiner).
-En lieu et place de cette dénomination, on peut aussi utiliser la dénomination «margarine X % de matière grasse»
+margarine», «demi-margarine», «minarine» ou «matière grasse à tartiner».
+2 Pour les matières grasses à tartiner, la dénomination spécifique doit être complétée
+par l’indication en pour-cent de la teneur en matière grasse (X % de matière grasse à
+tartiner). En lieu et place de cette dénomination, on peut aussi utiliser la dénomination «margarine X % de matière grasse»
+
+160
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+161 Nouvelle dénomination selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 457). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+54
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 3 La margarine et la minarine dont la teneur en matière grasse lactique est comprise
 
 entre 10 et 80 % masse de teneur totale en matière grasse peuvent aussi être dénommées «matière grasse composée», «trois-quarts matière grasse composée», etc.
 4 La trois-quarts margarine peut aussi être dénommée «margarine à teneur réduite en
 
 matière grasse» ou «margarine allégée»; la demi-margarine et la minarine peuvent
-aussi être dénommées «margarine à faible teneur en matière grasse», «margarine légère» ou «margarine light».
-5 La margarine, la minarine et les produits à tartiner peuvent être dénommés «marga-
+aussi être dénommées «margarine à faible teneur en matière grasse», «margarine
+légère» ou «margarine light».
+5 La margarine, la minarine et les matières grasses à tartiner peuvent être dénommés
 
-rine végétale», «minarine végétale», «produit à tartiner végétal» ou «végétal», pour
-autant qu’ils aient été fabriqués exclusivement à partir de graisses d’origine végétale,
-compte tenu toutefois d’une marge de tolérance technique de 2 % masse de graisse
-d’origine animale, rapportée à la teneur totale en matière grasse.
+«margarine végétale», «minarine végétale», «matière grasse à tartiner végétal» ou
+«végétal», pour autant qu’ils aient été fabriqués exclusivement à partir de graisses
+d’origine végétale, compte tenu toutefois d’une marge de tolérance technique de 2 %
+masse de graisse d’origine animale, rapportée à la teneur totale en matière grasse.
 Art. 109
 
 Indications complémentaires
@@ -3536,20 +3896,19 @@ visées à l’art. 22.
 2 L’adjonction d’une graisse ou d’une huile définie (p. ex. huile de tournesol) ne
 
 peut être mentionnée que si l’ingrédient utilisé n’a pas été hydrogéné ni transesterifié.
-3 La margarine, la minarine et les produits à tartiner contenant plus de 0,5 % masse
+3 La margarine, la minarine et les matières grasses à tartiner contenant plus de 0,5 %
 
-de sel comestible doivent porter l’indication «salé(e)». La teneur en sel doit être indiquée en pour-cent dans la liste des ingrédients.
+masse de sel comestible doivent porter l’indication «salé(e)». La teneur en sel doit
+être indiquée en pour-cent dans la liste des ingrédients.
 Art. 110 à 113
 Abrogés
 
-49
+Chapitre 7
+Section 1
 
-817.02
+Mayonnaise, sauce à salade
+Mayonnaise, mayonnaise à salade
 
-Police des denrées alimentaires et de divers objets usuels
-
-Chapitre 7: Mayonnaise, sauce à salade
-Section 1: Mayonnaise, mayonnaise à salade
 Art. 114
 
 Définition
@@ -3561,10 +3920,18 @@ Art. 115
 
 Exigences minimales et caractéristiques de composition
 
-La mayonnaise doit contenir au moins 70 pour cent masse d’huile comestible, la
-mayonnaise à salade au moins 50.
+La mayonnaise doit contenir au moins 70 % masse d’huile comestible, la mayonnaise à salade au moins 50.
 
-Section 2: Sauce à salade
+55
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 2
+
+Sauce à salade
+
 Art. 116
 
 Définition
@@ -3584,8 +3951,12 @@ Les sauces à salade doivent contenir au moins 1 pour cent masse d’acide acét
 sous forme de vinaigre de fermentation ou au moins 1 pour cent masse d’acides organiques (acide tartrique, acide citrique, acide lactique), rapportés à la phase
 aqueuse.
 
-Chapitre 8: Viande, produits à base de viande
-Section 1: Définitions
+Chapitre 8
+Section 1
+
+Viande, produits à base de viande
+Définitions
+
 Art. 118
 
 Viande
@@ -3594,8 +3965,6 @@ Viande
 
 n’ont été soumis à aucun traitement.
 2 Ne sont pas considérés comme traitement au sens de l’al. 1:
-
-50
 
 a.
 
@@ -3609,34 +3978,44 @@ c.
 
 le conditionnement;
 
-Ordonnance sur les denrées alimentaires
-
 d.
-
-817.02
 
 l’utilisation d’auxiliaires technologiques lors de l’obtention.
 
-Art. 119102
+Art. 119162
 
 Produits à base de viande
 
 Les produits à base de viande sont des denrées alimentaires dont la teneur en viande
-est supérieure à 20 % masse, qui ont été soumises à un traitement autre que ceux
-visés à l’art. 118, al. 2, et dont les caractéristiques sont déterminées par la part de
+est supérieure à 20 % masse, qui ont été soumises à un traitement autre que ceux visés à l’art. 118, al. 2, et dont les caractéristiques sont déterminées par la part de
 viande.
-Art. 120103
 
-Section 2: Matières premières
+162
+
+56
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Art. 120163
+
+Section 2
+
+Matières premières
+
 Art. 121
 
 Espèces animales admises
 
 La viande doit provenir exclusivement:
-a.104 des animaux domestiques des familles zoologiques des Bovidae (bovidés),
+a.164 des animaux domestiques des familles zoologiques des Bovidae (bovidés),
 des Cervidae (cervidés), des Camelidae (camélidés), des Suidae (suidés) et
 des Equidae (équidés);
-b.105 de la volaille domestique (poules, dindes, pintades, oies, canards, pigeons,
+b.165 de la volaille domestique (poules, dindes, pintades, oies, canards, pigeons,
 cailles d’élevage);
 c.
 
@@ -3660,7 +4039,8 @@ des reptiles d’élevage;
 
 g.
 
-des poissons, à l’exception des poissons appartenant aux familles des Tetraodontidae (poissons-ballons), des Molidae (poissons-lunes), des Diodontidae (poissons porcs-épics) et des Canthigasteridae (compères);
+des poissons, à l’exception des poissons appartenant aux familles des
+Tetraodontidae (poissons-ballons), des Molidae (poissons-lunes), des Diodontidae (poissons porcs-épics) et des Canthigasteridae (compères);
 
 h.
 
@@ -3674,21 +4054,7 @@ k.
 
 des échinodermes.
 
-102
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-103 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-104 Voir les disp. fin. mod. 19 déc. 1997 à la fin du présent texte.
-105 Voir les disp. fin. mod. 19 déc. 1997 à la fin du présent texte.
-
-51
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Art. 122106
+Art. 122166
 
 Parties du corps d’animaux impropres à la consommation
 
@@ -3697,6 +4063,12 @@ Parties du corps d’animaux impropres à la consommation
 Les parties suivantes du corps des animaux visés à l’art. 121, let. a à c, et des
 mammifères terrestres vivant à l’état sauvage ou élevés en enclos ne doivent pas être
 transformées en denrées alimentaires ni remises au consommateur:
+
+163
+164
+165
+166
+
 a.
 
 l’appareil urinaire et génital, à l’exception des reins, de la vessie et des testicules;
@@ -3704,6 +4076,18 @@ l’appareil urinaire et génital, à l’exception des reins, de la vessie et d
 b.
 
 le larynx, les amygdales, la trachée et les bronches extralobulaires;
+
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Voir les disp. fin. mod. 19 déc. 1997 à la fin du présent texte.
+Voir les disp. fin. mod. 19 déc. 1997 à la fin du présent texte.
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108). Voir aussi les disp.
+fin. de cette modification à la fin du présent texte.
+
+57
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 c.
 
@@ -3723,62 +4107,47 @@ les tissus cornés et les poils;
 
 g.
 
-dans le cas de la volaille domestique: les intestins, les organes génitaux femelles et les plumes.
+dans le cas de la volaille domestique: les intestins, les organes génitaux
+femelles et les plumes.
 
-2
+2 Il est interdit d’utiliser dans la production de denrées alimentaires ou de remettre
 
-La viande obtenue par désossage mécanique de la colonne vertébrale des animaux
-appartenant aux espèces bovine, ovine ou caprine (viande séparée mécaniquement)
-ne doit pas être employée pour la fabrication de denrées alimentaires ni remise au
-consommateur en tant que denrée alimentaire.
-3 Il est interdit d’utiliser des parties de carcasse au sens des art. 181 et 182 de
+aux consommateurs comme denrée alimentaire de la viande d’animaux des espèces
+bovine, ovine ou caprine obtenue par désossage mécanique (viande séparée mécaniquement).167
+3 Il est interdit d’utiliser du matériel à risque spécifié visé aux art. 179d, al. 1, et
+180c, al. 1, de l’ordonnance du 27 juin 1995 sur les épizooties168 pour la fabrication
+de gélatine alimentaire, de suif et de produits à base de suif ainsi que pour la production d’acides aminés et de peptides.169
 
-l’ordonnance du 27 juin 1995 sur les épizooties107 pour la fabrication de gélatine, de
-suif et de produits à base de suif et pour l’obtention d’acides aminés et de peptides.108
+Section 3
 
-Section 3: Etiquetage de la viande et des produits à base de viande
+Etiquetage de la viande et des produits à base de viande
+
 Art. 123
 
 Dénomination spécifique
 
-1 La dénomination spécifique de la viande et des produits à base de viande doit
+1 La dénomination spécifique de la viande et des produits à base de viande doit com-
 
-comprendre les éléments ci-après:
+prendre les éléments ci-après:
 a.
 
 la mention des espèces animales desquelles provient la viande;
 
-b.109 selon la nature du produit, l’une des dénominations suivantes:
-1. «viande» ou dénomination du morceau de viande conformément à
-l’usage professionnel,
-
-106
-
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108). Voir aussi les disp.
-fin. de cette modification à la fin du présent texte.
-107 RS 916.401
-108 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-109 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-52
-
-Ordonnance sur les denrées alimentaires
-
+b.170 selon la nature du produit, l’une des dénominations suivantes:
+1.
 2.
 
 3.
 
-4.
+167
+168
+169
+170
 
-5.
-6.
-7.
-8.
+58
 
-817.02
-
+«viande» ou dénomination du morceau de viande conformément à
+l’usage professionnel,
 «produit à base de viande (ou dénomination du morceau de viande
 conformément à l’usage professionnel), à consommer cuit» pour les
 produits à base de viande qui doivent être chauffés avant d’être consommés (p. ex. produits à base de viande hachée crue, saucisses crues,
@@ -3786,20 +4155,30 @@ produits de salaison crus),
 «produit à base de viande (ou dénomination du morceau de viande
 conformément à l’usage professionnel) à consommer cru» pour les produits pouvant être consommés crus (p. ex. produits de salaison crus,
 produits de charcuterie crus),
+
+Nouvelle teneur selon le ch. II 1 de l’O du 23 juin 2004 (RO 2004 3065).
+RS 916.401
+Nouvelle teneur selon le ch. II 1 de l’O du 23 juin 2004 (RO 2004 3065).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+4.
+
 «produit à base de viande (ou dénomination du morceau de viande
 conformément à l’usage professionnel), cuit» pour tous les produits à
 base de viande cuits (p. ex. produits de salaison cuits, saucisses échaudées et produits de charcuterie échaudés, saucisses à chair cuite et produits de charcuterie à chair cuite, pâtés, terrines, mousses),
-«(nom d’espèce animale)» pour la chair de poissons, de crustacés et de
-mollusques,
-«produit à base de (nom d’espèce animale), à consommer cuit» pour les
-produits à base de poissons, de crustacés et de mollusques qui doivent
-être chauffés avant d’être consommés,
-«produit à base de (nom d’espèce animale), à consommer cru» pour les
-produits à base de poissons, de crustacés et de mollusques qui peuvent
-être consommés crus,
-«produit à base de (nom d’espèce animale), cuit» pour les produits cuits
-à base de poissons, de crustacés et de mollusques.
-
+5.171 «(nom d’espèce animale) ou dénomination du morceau de chair conformément à l’usage professionnel» pour les poissons, crustacés et mollusques,
+6.172 «produit à base de (nom d’espèce animale) ou dénomination du morceau de chair conformément à l’usage professionnel, à consommer
+cuit» pour les produits à base de poissons, de crustacés et de mollusques
+qui doivent être chauffés avant d’être consommés,
+7.173 «produit à base de (nom d’espèce animale) ou dénomination du morceau de chair conformément à l’usage professionnel, à consommer cru»
+pour les produits à base de poissons, de crustacés et de mollusques qui
+peuvent être consommés crus,
+8.174 «produit à base de (nom d’espèce animale) ou dénomination du morceau de chair conformément à l’usage professionnel, cuit» pour les produits cuits à base de poissons, de crustacés et de mollusques.
 2 Si un produit ne peut pas être rangé dans l’un des groupes de produits mentionnés à
 
 l’al. 1, let. b, on indiquera la technologie de fabrication ou la nature du traitement.
@@ -3809,27 +4188,40 @@ outre les ingrédients étrangers à la viande et non usuels.
 4 A la place de la dénomination spécifique au sens des al. 1 et 2, il est permis
 
 d’employer, uniquement pour les produits à base de viande cités ci-après, la dénomination usuelle suivante: boudin, boudin à la crème, viande séchée des Grisons,
-cervelas, fromage d’Italie (paysan ou deli), saucisse à rôtir de veau, gendarme, boudin blanc, saucisse au foie, saucisse de Lyon, mortadelle, lard cru, jambon cru, salami (Milano, Nostrano, Varzi), jambon (paysan, de derrière, cuit à l’os, modèle),
+cervelas, fromage d’Italie (paysan ou deli), saucisse à rôtir de veau, gendarme, boudin blanc, saucisse au foie, saucisse de Lyon, mortadelle, lard cru, jambon cru,
+salami (Milano, Nostrano, Varzi), jambon (paysan, de derrière, cuit à l’os, modèle),
 schüblig, saucisse à rôtir de porc, viande séchée du Tessin, viande séchée du Valais,
-saucisse de Vienne.110
+saucisse de Vienne.175
 5 L’indication de l’espèce animale n’est pas nécessaire pour les produits à base de
 
 viande composés exclusivement de viande d’animaux appartenant aux espèces bovine ou porcine, ni lorsqu’une désignation traditionnelle visée à l’al. 4 est utilisée. Si
 l’une des deux espèces est mentionnée dans la dénomination spécifique, la part de la
 
-110
+171
+172
+173
+174
+175
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-53
+59
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
 viande provenant de cette espèce doit être supérieure à 50 pour cent masse de
-l’ensemble de la viande entrant dans la composition du produit à base de viande.111
+l’ensemble de la viande entrant dans la composition du produit à base de viande.176
 Art. 124
 
 Indications complémentaires
@@ -3839,21 +4231,21 @@ Indications complémentaires
 comme suit dans la liste des ingrédients et des additifs:
 a.
 
-viande musculaire, y compris le cœur et la langue: «viande de . . .112 »;
+viande musculaire, y compris le cœur et la langue: «viande de ...177 »;
 
 b.
 
-abats (organes): «. . . (indication de l’organe) de . . .113 »;
+abats (organes): «... (indication de l’organe) de ...178 »;
 
 c.
 
-tissu adipeux: «graisse de . . .114 »;
+tissu adipeux: «graisse de ...179 »;
 
 d.
 
 lard, couenne, sang et plasma peuvent être déclarés sans indication de l’espèce animale.
 
-1bis L’al. 1 s’applique également par analogie aux denrées alimentaires dont la composition comprend une quantité égale ou inférieure à 20 % masse de viande.115
+1bis L’al. 1 s’applique également par analogie aux denrées alimentaires dont la composition comprend une quantité égale ou inférieure à 20 % masse de viande.180
 2 Les boyaux doivent être déclarés comme suit dans la liste des ingrédients et des
 
 additifs:
@@ -3869,13 +4261,13 @@ boyaux colorés ou traités dans une masse d’immersion: «enveloppe colorée»
 3 Doivent être pourvues d’une date limite de consommation au sens de l’art. 26,
 al. 1, let. a, les denrées alimentaires suivantes:
 
-111
-112
-113
-114
-115
+176
+177
+178
+179
+180
 
-54
+60
 
 a.
 
@@ -3892,12 +4284,12 @@ haché, etc.);
 
 d.
 
-les produits de charcuterie échaudés (rubéfiés et coupés en tranches, non rubéfiés) ainsi que leurs composants (chair à saucisse, etc.);
+les produits de charcuterie échaudés (rubéfiés et coupés en tranches, non
+rubéfiés) ainsi que leurs composants (chair à saucisse, etc.);
 
 e.
 
-le boudin, le boudin blanc, la saucisse au foie, le fromage de tête, la tête
-marbrée;
+le boudin, le boudin blanc, la saucisse au foie, le fromage de tête, la tête marbrée;
 
 f.
 
@@ -3932,12 +4324,12 @@ les crustacés, mollusques et échinodermes cuits;
 
 k.
 
-les saucisses à rôtir crues.116
+les saucisses à rôtir crues.181
 
 4 Les denrées alimentaires visées à l’al. 3 peuvent être pourvues d’une date de dura-
 
 bilité minimale au sens de l’art. 26, al. 1, let. b, si elles sont surgelées ou si elles ont
-été soumises à un traitement qui en prolonge nettement la durabilité.117
+été soumises à un traitement qui en prolonge nettement la durabilité.182
 5 La viande emballée et les produits à base de viande emballés qui ne sont pas desti-
 
 nés à être remis au consommateur doivent être datés conformément aux art. 25 et 26.
@@ -3948,17 +4340,20 @@ pour la viande: la date d’emballage;
 
 b.
 
-pour les produits à base de viande: la date de fabrication.118
+pour les produits à base de viande: la date de fabrication.183
 
 6 Le fumage, l’assaisonnement, la marinade, l’enrobage avec de la chapelure ne sont
 
 pas considérés comme une transformation suffisante au sens de l’art. 22a, al. 3, pour
-la viande et les produits à base de viande.119
+la viande et les produits à base de viande.184
 
-Section 4: Transformation, traitement et conservation
+Section 4
+
+Transformation, traitement et conservation
+
 Art. 125
 
-...120
+...185
 
 1 Lors du transport, du stockage et de la vente de viande et de produits à base de
 viande, les températures suivantes ne doivent pas être dépassées:
@@ -3972,39 +4367,39 @@ a.
 
 viande
 
-7° C
+7 °C
 
-2° C
+2 °C
 
-5° C
+5 °C
 
 b.
 
 viande hachée, produits à base de
 viande hachée crue, émincé
 
-5° C
+5 °C
 
-2° C
+2 °C
 
-5° C
+5 °C
 
 c.
 
 autres produits à base de viande
 
-7° C
+7 °C
 
-5° C
+5 °C
 
-5° C
+5° °C
 
-116
-117
-118
-119
+181
+182
+183
+184
 
-120
+185
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -4017,7 +4412,7 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 texte.
 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 
-55
+61
 
 817.02
 
@@ -4027,33 +4422,32 @@ Transport
 
 Stockage
 
-Vente
+2 °C
 
-d.121 poissons, crustacés, mollusques,
+2 °C
+
+2 °C
+
+–18 °C
+
+–18 °C
+
+d.186 poissons, crustacés, mollusques,
 échinodermes, entiers ou découpés,
 excepté les animaux vivants
-
-2° C
-
-2° C
-
-2° C
-
 e.
 
 produits surgelés
 
-–18° C
-
-–18° C
-
-–18° C
+–18 °C
 
 f.
 
 viande congelée destinée à la transformation en tant que produit intermédiaire
 
-–12° C
+–12 °C
+
+Vente
 
 2 Les températures maximales indiquées à l’al. 1 ne sont pas valables pour:
 
@@ -4081,9 +4475,9 @@ e.
 les produits stérilisés, les produits de charcuterie crus à maturation interrompue, les produits de charcuterie crus maturés et les produits de salaison crus
 ainsi que d’autres produits ayant une valeur aw inférieure à 0,93.
 
-Chapitre 9:
-Extrait de viande, bouillon de viande, gelée de viande,
-gélatine alimentaire122
+Chapitre 9
+Extrait de viande, bouillon de viande, consommé de viande, gelée de
+viande, gélatine alimentaire187
 Art. 126
 
 Définitions
@@ -4098,14 +4492,14 @@ teuses ou liquides qui fournissent du potage et qui contiennent de la viande ou 
 l’extrait de viande. Ils peuvent être additionnés d’ingrédients tels que des extraits
 d’os, des graisses animales ou végétales, des condiments, des extraits de levure, des
 
-121
+186
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-122 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+187 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 
-56
+62
 
 Ordonnance sur les denrées alimentaires
 
@@ -4117,19 +4511,19 @@ légumes, des extraits de légumes, des sucres, du sel comestible, des amidons, 
 
 tendons, de cartilage, d’os, etc., avec addition d’ingrédients tels que condiments,
 épices, sel comestible ou sucres. Elle peut également être obtenue à partir de gélatine. Délayée dans de l’eau, puis chauffée et versée dans un moule, la gelée de
-viande doit se transformer en une masse gélatineuse en refroidissant.123
+viande doit se transformer en une masse gélatineuse en refroidissant.188
 4 La gélatine alimentaire est une protéine obtenue par hydrolyse partielle à partir de
 
 collagène de peaux, de tendons, de ligaments, d’os, etc., d’origine animale.
-L’art. 122 est applicable par analogie.124
+L’art. 122 est applicable par analogie.189
 Art. 127
 
 Exigences minimales et caractéristiques de composition
 
 1 L’extrait de viande remis comme tel au consommateur ne doit pas contenir plus de
 
-40 pour cent masse d’eau et sa teneur en créatinine ne doit pas être inférieure à 8,5
-pour cent masse, rapportés à la matière sèche, sans le sel comestible ajouté.
+40 pour cent masse d’eau et sa teneur en créatinine ne doit pas être inférieure à
+8,5 pour cent masse, rapportés à la matière sèche, sans le sel comestible ajouté.
 2 Le bouillon de viande doit contenir, par litre de produit fini préparé selon le mode
 
 d’emploi, au moins 35 mg de créatinine provenant de la viande ou de l’extrait de
@@ -4143,8 +4537,8 @@ ne doit pas dépasser 12,5 g par litre.
 4 L’al. 3 est applicable par analogie au bouillon de poisson.
 5 La gélatine alimentaire doit présenter une teneur en protéines égale ou supérieure à
 
-84 % masse.125
-Art. 128126
+84 % masse.190
+Art. 128191
 
 Etiquetage
 
@@ -4156,18 +4550,18 @@ porc»).
 
 porc doit être dénommée «gélatine alimentaire» ou «gélatine». La gélatine alimen-
 
-123
+188
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-124 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+189 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-125 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+190 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-126 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+191 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-57
+63
 
 817.02
 
@@ -4176,7 +4570,7 @@ Police des denrées alimentaires et de divers objets usuels
 taire qui n’est pas obtenue exclusivement à partir de matières premières d’origine
 porcine doit porter le nom de l’espèce animale mise en œuvre (p. ex. «gélatine alimentaire de bœuf»).
 
-Chapitre 10: Condiment, bouillon, potage, sauce
+Chapitre 10 Condiment, bouillon, potage, sauce
 Art. 129
 
 Définitions
@@ -4188,16 +4582,16 @@ saveur déterminée, il est permis de l’additionner d’ingrédients tels que 
 de viande, de levure, de champignons, d’épices ou de légumes ainsi que de sucres.
 2 Le condiment en poudre est un produit solide, miscible aux aliments, à base de sel
 
-comestible, et qui peut être additionné d’ingrédients tels que levure, légumes, champignons ou épices, et, pour faciliter le saupoudrage, amidon ou matières grasses.127
-3 Le mélange de condiments est un condiment en poudre qui contient au moins 10
+comestible, et qui peut être additionné d’ingrédients tels que levure, légumes, champignons ou épices, et, pour faciliter le saupoudrage, amidon ou matières grasses.192
+3 Le mélange de condiments est un condiment en poudre qui contient au moins 10 %
 
-pour cent masse d’épices, de fines herbes ou de leurs mélanges.
+masse d’épices, de fines herbes ou de leurs mélanges.
 4
 
 La sauce au soja est une sauce semblable à un condiment, obtenue par hydrolyse
 enzymatique et en partie par hydrolyse acide, principalement à partir de fèves de
 soja et de farine de soja dégraissée. Pour agir sur sa saveur, il est permis d’y ajouter
-des ingrédients tels que sel comestible ou sucres.128 129
+des ingrédients tels que sel comestible ou sucres.193 194
 5 Le bouillon (potage clair) est une préparation solide, pâteuse ou liquide, composée
 
 d’ingrédients tels que de l’extrait de levure, des condiments, de la matière grasse,
@@ -4206,56 +4600,58 @@ des sucres, des légumes, des épices, de l’extrait d’épices ou du sel come
 
 Le potage et la sauce sont des produits fabriqués à partir d’ingrédients tels que du
 bouillon, des farines de céréales ou de légumineuses, des amidons, des oeufs ou du
-lait.130
+lait.195
 
 Art. 130
 
 Exigences minimales et caractéristiques de composition
 
-1 Le condiment doit avoir une densité d’au moins 1220 kg/m3 (20° C) et une teneur
+1 Le condiment doit avoir une densité d’au moins 1220 kg/m3 (20 °C) et une teneur
 
-en azote aminé d’au moins 2 pour cent masse et une teneur en azote total d’au moins
-4 pour cent masse dans la matière sèche. La teneur en sel comestible ne doit pas dépasser 50 pour cent masse dans la matière sèche.
-2 La sauce au soja doit avoir une teneur en azote total de 1 pour cent masse, une te-
+en azote aminé d’au moins 2 % masse et une teneur en azote total d’au moins 4 %
+masse dans la matière sèche. La teneur en sel comestible ne doit pas dépasser 50 %
+masse dans la matière sèche.
+2 La sauce au soja doit avoir une teneur en azote total de 1 % masse, une teneur en
 
-neur en azote aminé de 0,4 et une teneur en matière sèche de 25 pour cent masse au
-moins.
+azote aminé de 0,4 et une teneur en matière sèche de 25 % masse au moins.
 
-127
+192
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-128 Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
+193 Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 573).
-129 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-130 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+194 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+195 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
-58
+64
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
-3 Le bouillon (potage clair) ne doit pas contenir, par litre du produit fini préparé se-
+3 Le bouillon (potage clair) ne doit pas contenir moins de 50 mg d’azote total, ni plus
 
-lon le mode d’emploi, moins de 120 mg d’azote aminé, moins de 200 mg d’azote total, ni plus de 12,5 g de sel comestible.
+de 12,5 g de sel comestible par litre de produit fini préparé selon le mode
+d’emploi.196
 4 L’extrait de levure remis comme tel au consommateur ne doit pas contenir plus de
 
-25 pour cent masse d’eau, ni plus de 15 pour cent masse de sel comestible. Sa teneur
-en azote aminé doit être de 3 pour cent masse au moins.
+25 % masse d’eau, ni plus de 15 % masse de sel comestible. Sa teneur en azote
+aminé doit être de 3 % masse au moins.
 5 La sauce pour rôti doit contenir, par litre du produit fini préparé selon le mode
 
 d’emploi, au moins 140 mg de créatinine provenant de la viande ou de l’extrait de
 viande ajouté.
-Art. 131131
+Art. 131197
 
 Etiquetage
 
 Les mentions et les illustrations indiquant la présence de viande sont interdites pour
 le condiment et le bouillon (potage clair).
 
-Chapitre 11: Céréales, légumineuses, produits de la minoterie
-Section 1: Définitions
+Chapitre 11 Céréales, légumineuses, produits de la minoterie
+Section 1
+Définitions
 Art. 132
 
 Céréales
@@ -4286,28 +4682,32 @@ Produits de la minoterie
 niquement, soumises le cas échéant à un traitement supplémentaire.
 2 D’après le procédé de fabrication, on distingue:
 
-131
-
 a.
+
+196
+197
 
 les céréales perlées ou mondées: grains entiers ou particules de grains ronds,
 décortiqués et polis;
 
-b.
-
-le gruau: particules de grains décortiqués, grossièrement broyés ou coupés;
-
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
-59
+65
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
+b.
+
+le gruau: particules de grains décortiqués, grossièrement broyés ou coupés;
+
 c.
 
-les flocons: produit de la minoterie obtenu par traitement à la vapeur et séchage de céréales entières décortiquées, de céréales nues, de gruau ou de céréales perlées ou mondées;
+les flocons: produit de la minoterie obtenu par traitement à la vapeur et
+séchage de céréales entières décortiquées, de céréales nues, de gruau ou de
+céréales perlées ou mondées;
 
 d.
 
@@ -4345,9 +4745,10 @@ l’amidon et des composantes solubles de la pâte;
 
 l.
 
-la farine de gonflement (quellmehl): farine dont la part d’amidon a été agglutinée.
+la farine de gonflement (quellmehl): farine dont la part d’amidon a été
+agglutinée.
 
-Art. 135132
+Art. 135198
 
 Farine normale
 
@@ -4376,9 +4777,9 @@ couches extérieures de l’enveloppe; le rendement total doit être d’au moin
 3 Pour faciliter la panification, il est permis d’incorporer à la farine, jusqu’à concurrence de 5 % masse, des ingrédients tels qu’épeautre, seigle, farines de gonflement,
 gluten, farine de malt enzymatiquement active, poudre d’acérola ou tout autre ingrédient naturellement riche en acide ascorbique.
 
-132
+198
 
-60
+66
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -4405,6 +4806,12 @@ Amidon
 
 L’amidon (amidon de froment, amidon de riz ou fécule de pomme de terre, sagou,
 tapioca, etc.) est un polysaccharide de réserve obtenu à partir de plantes.
+Art. 137a199
+
+Maltodextrine
+
+La maltodextrine est un glucide hydrosoluble, qui est obtenu par hydrolyse partielle
+de l’amidon et qui présente un équivalent-dextrose de 3 à 20 pour cent masse.
 Art. 138
 
 Chapelure
@@ -4422,13 +4829,30 @@ mées et séchées.
 2 L’extrait de malt peut aussi être obtenu à partir d’un mélange de malt et d’orge
 
 avec adjonction d’enzymes naturellement présentes dans le malt. Le taux de malt
-doit toutefois être égal ou supérieur à 25 % masse.133
+doit toutefois être égal ou supérieur à 25 % masse.200
 
-Section 2: Exigences minimales et caractéristiques de composition
+Section 2
+
+Exigences minimales et caractéristiques de composition
+
 Art. 140
-1 La teneur en eau des produits de la minoterie ne doit pas dépasser 16 pour cent
+1 La teneur en eau des produits de la minoterie ne doit pas dépasser 16 % masse.
 
-masse. L’al. 3 est réservé.
+L’al. 3 est réservé.
+
+199
+200
+
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+67
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 2 Les farines normales doivent présenter les teneurs suivantes en sels minéraux (te-
 
 neur en cendres), rapportées à la matière sèche:
@@ -4436,72 +4860,79 @@ a.
 
 farine blanche
 
+au maximum 0,63 % masse
+
 b.
 
 farine mi-blanche
 
-de 0,64 à 0,90 pour cent masse
+de 0,64 à 0,90 % masse
 
 c.
 
 farine bise
 
-de 0,91 à 1,69 pour cent masse
-
-133
-
-au maximum 0,63 pour cent masse
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-61
-
-817.02
+de 0,91 à 1,69 % masse
 
 d.
 
-Police des denrées alimentaires et de divers objets usuels
-
 farine complète
 
-au minimum 1,70 pour cent masse
+au minimum 1,70 % masse
 
 3 Les amidons doivent satisfaire aux exigences suivantes:
 
 a.
 
-la teneur en eau ne doit pas dépasser 15 pour cent masse; pour la fécule de
-pomme de terre, 21 pour cent masse;
+la teneur en eau ne doit pas dépasser 15 % masse; pour la fécule de pomme
+de terre, 21 % masse;
 
 b.
 
-la teneur en cendres, rapportée à la matière sèche, ne doit pas dépasser
-1 pour cent masse.
+la teneur en cendres, rapportée à la matière sèche, ne doit pas dépasser 1 %
+masse.
 
-Section 3: Traitements
+Section 3
+
+Traitements
+
 Art. 141
 1 Il est permis de traiter les céréales (p. ex. le riz et l’orge) avec du sucre d’amidon,
 
 des graisses ou des huiles comestibles, la quantité ajoutée de ces produits ne devant
-pas dépasser 0,8 pour cent masse.
+pas dépasser 0,8 % masse.
 2 Il est interdit de blanchir la farine et de traiter les produits de la minoterie avec des
 
 gaz nitreux, des composés halogènes oxygénés, des persulfates ou d’autres substances dégageant de l’oxygène, avec du chlore ou des substances dégageant du chlore,
 ou avec des composés ayant des propriétés semblables.
 
-Section 4: Etiquetage
+Section 4
+
+Etiquetage
+
 Art. 142
 1 Le malt, la farine de malt et l’extrait de malt qui ne proviennent pas de l’orge doi-
 
 vent porter l’indication de la céréale utilisée.
 2 Toute adjonction au sens de l’art. 135, al. 3, y compris les ingrédients naturelle-
 
-ment riches en acide ascorbique, doit figurer dans la liste des ingrédients.134
+ment riches en acide ascorbique, doit figurer dans la liste des ingrédients.201
 
-Chapitre 12:
+201
+
+68
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Chapitre 12
 Pain, articles de boulangerie, articles de biscuiterie et de biscotterie
-Section 1: Pain
+Section 1
+Pain
 Art. 143
 
 Définitions
@@ -4510,17 +4941,6 @@ Définitions
 
 male (art. 135), d’eau, de sel comestible, de levure de boulangerie ou de levain-chef.
 2 Le pain spécial est:
-
-134
-
-62
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 a.
 
@@ -4532,7 +4952,7 @@ b.
 de la pâte cuite au four, obtenue à partir de farine spéciale (art. 136), additionnée ou non d’ingrédients tels que du lait, des matières grasses ou des
 fruits.
 
-Art. 144135
+Art. 144202
 
 Critères de composition
 
@@ -4542,23 +4962,24 @@ Art. 145
 
 Dénomination spécifique
 
-1 Seul le pain (art. 143, 1er al.) peut porter la dénomination «pain blanc», «pain mi-
+1 Seul le pain (art. 143, al. 1) peut porter la dénomination «pain blanc», «pain
 
-blanc», «pain bis», ou «pain complet».
+miblanc», «pain bis», ou «pain complet».
 2 Le
 
 pain spécial doit porter une dénomination correspondant à sa composition
 (p. ex. pain de seigle, pain d’épeautre, pain de graham, pain aux cinq céréales, pain
 au lait, tresse au beurre, pain pour toasts ou pain aux fruits). La dénomination doit
 satisfaire aux exigences suivantes:
-a.136 si la dénomination d’un pain spécial comporte le nom d’une céréale, le pourcentage de farine provenant de ladite céréale doit être supérieur à 50 %
+a.203 si la dénomination d’un pain spécial comporte le nom d’une céréale, le pourcentage de farine provenant de ladite céréale doit être supérieur à 50 %
 masse s’il s’agit de blé, d’épeautre ou de seigle, et supérieur à 25 % masse
 s’il s’agit de maïs, de riz, d’orge, d’avoine, de sorgho, de millet, de sarrasin,
 de triticale;
 b.
 
 si un pain spécial est désigné comme «pain au lait», on doit utiliser au moins
-autant de lait (ou l’équivalent de poudre de lait entier) que d’eau pour sa fabrication;
+autant de lait (ou l’équivalent de poudre de lait entier) que d’eau pour sa
+fabrication;
 
 c.
 
@@ -4566,34 +4987,32 @@ si un pain spécial est désigné comme «pain au lait écrémé», on doit util
 au moins autant de lait écrémé (ou l’équivalent de poudre de lait écrémé) que
 d’eau pour sa fabrication;
 
-d.
-
-la dénomination spécifique peut mentionner une teneur en beurre (p. ex.
-«tresse au beurre») si le produit en contient au moins 70 g par kilogramme
-de matière sèche. L’addition de graisses ou d’huiles comestibles, de margarine ou de minarine n’est dans ce cas pas permise.137
-
-135
+202
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-136 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+203 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-137 Phrase introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
-63
+69
 
 817.02
+d.
 
 Police des denrées alimentaires et de divers objets usuels
 
-Art. 145a138
+la dénomination spécifique peut mentionner une teneur en beurre (p. ex.
+«tresse au beurre») si le produit en contient au moins 70 g par kilogramme
+de matière sèche. L’addition de graisses ou d’huiles comestibles, de margarine ou de minarine n’est dans ce cas pas permise.204
+
+Art. 145a205
 
 Indication complémentaire
 
 Si du pain normal est fabriqué à partir de farine normale à laquelle ont été incorporés
 des ingrédients visés à l’art. 135, al. 3, ces derniers, y compris les ingrédients naturellement riches en acide ascorbique, doivent figurer sur la liste des ingrédients.
 
-Section 2:
+Section 2
 Articles de boulangerie, articles de biscuiterie et de biscotterie
 Art. 146
 
@@ -4602,9 +5021,8 @@ Définitions
 1 Les articles de boulangerie sont des denrées alimentaires obtenues par cuisson au
 
 four ou par des procédés analogues (p. ex. extrusion) à partir de produits de la minoterie, de sucres, de matières grasses, d’œufs ou de composants de l’œuf, avec ou sans
-masses à fourrer, couvertures, garnitures, etc. Ils peuvent être additionnés d’ingrédients tels que du lait, des produits laitiers, du cacao, du chocolat, une masse de
-couverture, une masse de glaçage, du miel, des épices, des noix ou des préparations
-de fruits.
+masses à fourrer, couvertures, garnitures, etc. Ils peuvent être additionnés d’ingrédients tels que du lait, des produits laitiers, du cacao, du chocolat, une masse de couverture, une masse de glaçage, du miel, des épices, des noix ou des préparations de
+fruits.
 2 Les articles de petite boulangerie sont des articles de boulangerie sucrés ou salés,
 
 tels que les croissants aux noisettes, la brioche, les beignets de Berlin, les bretzels,
@@ -4622,37 +5040,39 @@ a.
 
 lait: 1 kg de la partie biscuit doit contenir au moins 100 g de lait ou la quantité correspondante de poudre de lait entier;
 
-b.139 beurre: 1 kg de la partie biscuit doit contenir au moins 100 g de beurre.
+b.206 beurre: 1 kg de la partie biscuit doit contenir au moins 100 g de beurre.
 L’addition de graisses ou d’huiles comestibles, de margarine ou de minarine
 n’est pas permise, sauf pour le petit-beurre traditionnel. Le petit-beurre doit
 avoir une teneur en beurre d’au moins 25 g par kilogramme du produit fini et
-la graisse de beurre doit représenter au moins 20 pour cent masse de la matière grasse totale;
+
+204
+205
+
+Phrase introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+206 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+
+70
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+la graisse de beurre doit représenter au moins 20 pour cent masse de la
+matière grasse totale;
 c.
 
 œufs: 1 kg de la partie biscuit doit contenir au moins 100 g d’œufs complets
 ou la quantité équivalente d’œufs complets en poudre;
 
-d.140 miel: la partie biscuit doit contenir au moins autant de miel que de sucres;
-138
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-139 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-140 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-64
-
-Ordonnance sur les denrées alimentaires
-
+d.207 miel: la partie biscuit doit contenir au moins autant de miel que de sucres;
 e.
 
-817.02
+céréales complètes: la part de farine doit contenir au moins 70 % masse de
+produit de mouture complet.
 
-céréales complètes: la part de farine doit contenir au moins 70 pour cent
-masse de produit de mouture complet.
-
-Art. 147a141
+Art. 147a208
 
 Indication complémentaire
 
@@ -4661,7 +5081,7 @@ sont fabriqués à partir de farine normale à laquelle ont été incorporés de
 visés à l’art. 135, al. 3, ces derniers, y compris les ingrédients naturellement riches
 en acide ascorbique, doivent figurer sur la liste des ingrédients.
 
-Chapitre 13: Levure de boulangerie
+Chapitre 13 Levure de boulangerie
 Art. 148
 
 Définitions
@@ -4688,28 +5108,30 @@ Exigences minimales et caractéristiques de composition
 
 1 La levure pressée ne doit pas contenir plus de 1 pour cent masse de l’amidon utilisé
 
-comme auxiliaire de filtrage et 0,3 pour cent masse de l’huile comestible utilisée
-pour sa fabrication. La teneur en eau ne doit pas dépasser 75 pour cent masse.
-2 La matière sèche de la levure de boulangerie sèche doit être d’au moins 90 pour
+comme auxiliaire de filtrage et 0,3 % masse de l’huile comestible utilisée pour sa
+fabrication. La teneur en eau ne doit pas dépasser 75 % masse.
 
-cent masse, celle de la levure de boulangerie sèche instantanée d’au moins 93 pour
-cent masse.
-3 La teneur en eau de la levure de boulangerie liquide ne doit pas dépasser 80 pour
+207
 
-cent masse.
-
-141
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+208 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-65
+71
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Chapitre 14: Pouding, crème
+2 La matière sèche de la levure de boulangerie sèche doit être d’au moins 90 %
+
+masse, celle de la levure de boulangerie sèche instantanée d’au moins 93 % masse.
+3 La teneur en eau de la levure de boulangerie liquide ne doit pas dépasser 80 %
+
+masse.
+
+Chapitre 14 Pouding, crème
 Art. 150
 
 Pouding, crème
@@ -4718,7 +5140,7 @@ Pouding, crème
 
 produits de mouture ou d’amidons provenant de céréales, de légumineuses, de
 pommes de terre ou autres tubercules, de lait, de matières grasses, d’œufs, de sucres,
-d’eau ou d’autres ingrédients.142
+d’eau ou d’autres ingrédients.209
 2 Ils peuvent contenir des ingrédients donnant de la saveur tels que du cacao, du jus
 
 de fruits, des amandes ou des noix moulues, des fruits secs, ou des parties de fruits
@@ -4730,18 +5152,19 @@ Poudre pour pouding, poudre pour crème
 La poudre pour pouding et la poudre pour crème doivent donner, lorsqu’elles sont
 préparées selon le mode d’emploi, une denrée alimentaire conforme à l’art. 150.
 
-Chapitre 15: Pâtes
-Art. 152143
+Chapitre 15 Pâtes
+Art. 152210
 
 Définitions
 
 1 Les pâtes alimentaires (pâtes) sont des denrées alimentaires obtenues à partir de
 
 produits de mouture. Elles peuvent contenir des ingrédients tels qu’œufs, lait ou légumes.
-2 Les pâtes fraîches sont des pâtes non déshydratées ou seulement légèrement sé-
+2 Les
 
-chées lors de la fabrication. Elles peuvent être traitées à l’eau chaude ou à la vapeur
-d’eau, et soumises à pasteurisation, à réfrigération ou à surgélation.
+pâtes fraîches sont des pâtes non déshydratées ou seulement légèrement
+séchées lors de la fabrication. Elles peuvent être traitées à l’eau chaude ou à la vapeur d’eau, et soumises à pasteurisation, à réfrigération ou à surgélation.
+
 3 Les pâtes stérilisées sont des pâtes au sens de l’al. 2, qui sont toutefois stérilisées
 
 avant toute mise sur le marché.
@@ -4749,36 +5172,28 @@ Art. 153
 
 Exigences minimales et caractéristiques de composition
 
-1 La teneur en eau des pâtes sèches de toutes sortes ne doit pas dépasser 13 pour cent
+1 La teneur en eau des pâtes sèches de toutes sortes ne doit pas dépasser 13 % masse.
 
-masse.
-2 L’acidité titrable des pâtes sèches, à l’exception des pâtes aux œufs, ne doit pas dé-
-
-passer 10 ml NaOH (1 mol/l) par 100 grammes.
-3 Les pâtes aux œufs doivent contenir au moins 135 g d’œufs en coquille ou d’œufs
-
-congelés ou 36 g d’œufs entiers secs par kilogramme de produit de la minoterie. Si
-on utilise des conserves d’œufs, la proportion du blanc et du jaune d’œuf devra être
-la même que celle de l’œuf entier. L’addition de sel comestible est permise.
-142
+209
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-143 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+210 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-66
+72
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
-4 Les pâtes au lait doivent contenir au moins 20 g de matière sèche provenant du lait
+2 L’acidité titrable des pâtes sèches, à l’exception des pâtes aux œufs, ne doit pas
 
-par kilogramme de produit de la minoterie.
-5 L’adjonction de protéines d’œufs de poule ou de gluten, de graisses ou d’huiles co-
+dépasser 10 ml NaOH (1 mol/l) par 100 grammes.
+3 et 4 ...211
+5 L’adjonction de protéines d’œufs de poule ou de gluten, de graisses ou d’huiles
 
-mestibles ainsi que de sel comestible est permise.
+comestibles ainsi que de sel comestible est permise.
 Art. 154
 
 Dénomination spécifique
@@ -4789,15 +5204,26 @@ de produits de mouture de blé.
 2 Les pâtes fabriquées avec d’autres produits de la minoterie (p. ex. farine de seigle,
 
 d’orge, d’avoine, d’épeautre ou de soja) doivent porter, dans la dénomination spécifique, l’indication de la céréale utilisée.
-3 La dénomination spécifique doit mentionner l’adjonction d’œufs, de lait, de légu-
+3 La dénomination spécifique doit mentionner l’adjonction de légumes ou d’autres
 
-mes ou d’autres ingrédients. Les ingrédients mentionnés à l’art. 153, al. 5, sont exceptés.
+ingrédients. Sont exceptés les ingrédients mentionnés à l’art. 153, al. 5 ainsi que les
+œufs et le lait.212
+3bis La dénomination spécifique peut mentionner les œufs («pâtes aux œufs»), lors-
+
+que le produit contient au moins 135 g d’oeufs en coquille ou d’oeufs congelés ou
+36 g d’oeufs entiers secs par kilogramme de produit de la minoterie. Si on utilise des
+conserves d’oeufs, le rapport entre blanc et jaune d’oeuf devra être le même que
+pour l’oeuf entier.213
+3ter La dénomination spécifique peut mentionner le lait («pâtes au lait»), lorsque le
+produit contient au moins 20 g de matière sèche provenant du lait par kilogramme de
+produit de la minoterie.214
 4 Si des pâtes alimentaires aux œufs contiennent des œufs autres que ceux de poule,
 
 le genre des œufs ajoutés doit être indiqué dans la dénomination spécifique.
 
-Chapitre 16: Oeufs, ovoproduits
-Section 1: Définitions
+Chapitre 16 Oeufs, ovoproduits
+Section 1
+Définitions
 Art. 155
 
 Oeufs
@@ -4807,6 +5233,22 @@ Oeufs
 dans une coquille intacte, de la poule domestique (Gallus domesticus) ou d’autres
 espèces d’oiseaux.
 2 L’œuf se compose:
+
+211
+212
+213
+214
+
+Abrogés par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+
+73
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 a.
 
@@ -4828,13 +5270,10 @@ Ovoproduits
 Les ovoproduits sont des produits obtenus à partir d’œufs de poule, de cane, de
 dinde, de pintade et de caille ou de leurs différents composants. Ils peuvent être liquides, concentrés, séchés, cristallisés, pasteurisés, congelés, surgelés ou coagulés.
 
-67
+Section 2
 
-817.02
+Oeufs de poule
 
-Police des denrées alimentaires et de divers objets usuels
-
-Section 2: Oeufs de poule
 Art. 157
 
 Exigences minimales
@@ -4889,15 +5328,21 @@ b.
 les œufs provenant de la couveuse, non fécondés ou ayant subi un début
 d’incubation et dont l’embryon est mort («œufs couvés»).
 
-3 Lors du contrôle d’un lot d’œufs destinés à être remis au consommateur, 7 pour
+3 Lors du contrôle d’un lot d’œufs destinés à être remis au consommateur, 7 % des
 
-cent des œufs peuvent présenter des défauts, dont au plus:
+œufs peuvent présenter des défauts, dont au plus:
 a.
+
+74
 
 4 pour cent d’œufs éclatés ou d’œufs fêlés chez lesquels le défaut est visible
 à l’œil nu; et
 
+Ordonnance sur les denrées alimentaires
+
 b.
+
+817.02
 
 1 pour cent d’œufs portant des taches de chair ou de sang reconnaissables.
 
@@ -4911,20 +5356,14 @@ Stockage
 1 Les œufs doivent être stockés, dès la ponte, à l’abri de la lumière directe du soleil,
 
 en un endroit sec et bien aéré (exempt d’eau de condensation), à une température
-inférieure à 20° C.
+inférieure à 20 °C.
 2 Les œufs de plus de 20 jours ne peuvent être remis au consommateur que s’ils sont
 
-réfrigérés à 5° C ou moins. Ils doivent être conservés en un endroit parfaitement sec
+réfrigérés à 5 °C ou moins. Ils doivent être conservés en un endroit parfaitement sec
 et bien aéré. La réfrigération ne doit pas être interrompue.
-3 La réfrigération d’œufs de moins de 21 jours, conservés à 5° C ou moins, ne doit
+3 La réfrigération d’œufs de moins de 21 jours, conservés à 5 °C ou moins, ne doit
 
 pas être interrompue jusqu’à la remise au consommateur.
-68
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 4 Les al. 1 à 3 ne s’appliquent pas aux œufs durs dont la coquille est intacte s’ils ont
 
 été traités en surface afin de les protéger contre la pénétration de micro-organismes.
@@ -4942,8 +5381,8 @@ date de ponte);
 
 b.
 
-une mention telle que: «à conserver à 5° C ou moins», si des œufs réfrigérés
-à 5° C sont offerts à la vente;
+une mention telle que: «à conserver à 5 °C ou moins», si des œufs réfrigérés
+à 5 °C sont offerts à la vente;
 
 c.
 
@@ -4951,10 +5390,14 @@ l’indication du nombre de pièces et du poids net ou l’indication du nombre
 de pièces et du poids minimum par œuf en grammes.
 
 2 Si la date de ponte est indiquée, elle doit être aisément reconnaissable.
-3 Il est permis de mentionner le pays de production (art. 22, 1er al., let. e) au moyen
+3 Il est permis de mentionner le pays de production (art. 22, al. 1, let. e) au moyen
+
 d’une abréviation usuelle (p. ex. D pour Allemagne ou PL pour Pologne).
 
-Section 3: Ovoproduits
+Section 3
+
+Ovoproduits
+
 Art. 161
 
 Exigences minimales et caractéristiques de composition
@@ -4964,10 +5407,16 @@ Exigences minimales et caractéristiques de composition
 transformation doivent être pasteurisés avant leur utilisation.
 2 Les ovoproduits pasteurisés doivent être ramenés à une température égale ou infé-
 
-rieure à 5° C immédiatement après le chauffage et maintenus à cette température
+rieure à 5 °C immédiatement après le chauffage et maintenus à cette température
 jusqu’à leur utilisation ultérieure.
 3 La poudre d’œufs ne doit pas être réfrigérée.
 4 Il n’est pas permis de mélanger des œufs de différentes espèces animales.
+
+75
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 Art. 162
 
@@ -4983,13 +5432,10 @@ b.
 
 lorsque d’autres denrées alimentaires sont ajoutées aux ovoproduits: l’indication de la teneur en œuf, en pour-cent masse, rapportée au produit fini.
 
-69
+Section 4
 
-817.02
+Dispositions spéciales
 
-Police des denrées alimentaires et de divers objets usuels
-
-Section 4: Dispositions spéciales
 Art. 163
 
 Oeufs ne provenant pas de poules
@@ -5050,8 +5496,15 @@ l.
 
 le péricarpe de noyer (Juglans regia);
 
-m.144 silicate alumino-potassique (E555).
+m.215
+
+silicate alumino-potassique (E555).
+
 2 Pour marquer les coquilles d’œufs, il est permis d’utiliser:
+
+215
+
+76
 
 a.
 
@@ -5061,20 +5514,6 @@ b.
 
 le violet de méthyle B (no CI 42535).
 
-Chapitre 17: Aliments spéciaux
-Section 1: Dispositions générales
-Art. 165
-
-Définition
-
-1 Les aliments spéciaux sont des denrées alimentaires destinées à une alimentation
-
-particulière qui, du fait de leur composition ou d’un procédé de fabrication spécial:
-
-144
-
-70
-
 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
@@ -5082,6 +5521,16 @@ Ordonnance sur les denrées alimentaires
 
 817.02
 
+Chapitre 17 Aliments spéciaux
+Section 1
+Dispositions générales
+Art. 165
+
+Définition
+
+1 Les aliments spéciaux sont des denrées alimentaires destinées à une alimentation
+
+particulière qui, du fait de leur composition ou d’un procédé de fabrication spécial:
 a.
 
 répondent aux besoins nutritionnels particuliers de personnes qui, pour des
@@ -5123,25 +5572,24 @@ les denrées alimentaires exemptes de sucre (art. 176);
 
 h.
 
-les denrées alimentaires pouvant être consommées par les diabétiques (art.
-177);
+les denrées alimentaires pouvant être consommées par les diabétiques
+(art. 177);
 
-i.145 les denrées alimentaires enrichies en protéines (art. 179);
-j.146 les denrées alimentaires riches en fibres (art. 180);
-k.147 les denrées alimentaires destinées au contrôle du poids (art. 181);
-l.148 les préparations pour nourrissons et les préparations de suite ( art. 182);
-m.149les préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge (art. 183);
-n.150 les aliments destinés aux personnes ayant besoin d’un apport énergétique et
+i.216 les denrées alimentaires enrichies en protéines (art. 179);
+j.217 les denrées alimentaires riches en fibres (art. 180);
+k.218 les denrées alimentaires destinées au contrôle du poids (art. 181);
+l.219 les préparations pour nourrissons et les préparations de suite ( art. 182);
+m.220les préparations à base de céréales et autres aliments pour nourrissons et
+enfants en bas âge (art. 183);
+n.221 les aliments destinés aux personnes ayant besoin d’un apport énergétique et
 nutritionnel accru (art. 184);
-o.151 les aliments contenant de l’extrait de malt (art. 184a);
 
-145
-146
-147
-148
-149
-150
-151
+216
+217
+218
+219
+220
+221
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -5155,17 +5603,16 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 (RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
 
-71
+77
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-p.152 les compléments alimentaires (art. 184b);
-q.153 les boissons spéciales contenant de la caféine (art. 184c).
+o.222 les aliments contenant de l’extrait de malt (art. 184a);
+p.223 les compléments alimentaires (art. 184b);
+q.224 les boissons spéciales contenant de la caféine (art. 184c).
 Art. 166
 
 Exigences générales
@@ -5174,7 +5621,7 @@ Exigences générales
 
 normales (produits normaux) par leur composition et par le procédé de fabrication.
 Ils ne peuvent contenir d’autre alcool que celui qui provient de leur propre fermentation, pour autant que la quantité d’alcool ingérée ne dépasse pas 1 gramme par ration journalière lorsque l’aliment considéré est consommé conformément à l’usage
-auquel il est destiné.154
+auquel il est destiné.225
 2 Les exigences auxquelles doivent satisfaire les produits normaux s’appliquent par
 
 analogie aux aliments spéciaux, à moins que la destination particulière de ces derniers n’exige des dérogations.
@@ -5183,39 +5630,33 @@ analogie aux aliments spéciaux, à moins que la destination particulière de ce
 moins qu’ils ne soient consommés sur place.
 Art. 167
 
-Revendications publicitaires 155
+Revendications publicitaires226
 
 Des indications générales sur la destination particulière et les effets physiologiques
 particuliers d’un aliment spécial, telles que «pour l’alimentation particulière en cas
 de Diabetes mellitus dans le cadre d’un régime», sont admises.
-Art. 168156
+Art. 168227
 Art. 169
 
 Etiquetage
 
 1 Les indications exigées par l’art. 22 doivent être complétées par:
 
-152
-153
-154
-155
-156
-157
-
-72
-
 a.
+
+222
+223
+224
+225
+226
+227
+
+78
 
 une mention au sujet des particularités de la composition qualitative et quantitative ou du procédé spécial de fabrication qui confèrent au produit ses propriétés nutritives particulières;
 
-b.
-
-l’étiquetage nutritionnel selon l’art. 36;
-
-c.
-
-...157
-
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
@@ -5225,9 +5666,16 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 
 Ordonnance sur les denrées alimentaires
+
+b.
+
+l’étiquetage nutritionnel selon l’art. 36;
+
+c.
+
+...228
 
 817.02
 
@@ -5238,23 +5686,20 @@ d’hydrates de carbone (y compris les succédanés du sucre)» ou «X g ou ml c
 
 exceptés les préparations pour nourrissons et les préparations de suite ainsi que les
 préparations à base de céréales et les aliments pour nourrissons et enfants en bas
-âge.158
-4
+âge.229
+4 Les aliments spéciaux qui contiennent des édulcorants doivent porter, à proximité
 
-Les aliments spéciaux qui contiennent des édulcorants ou des succédanés du sucre
-doivent porter, à proximité de la dénomination spécifique, la mention «avec édulcorant(s)». Les produits qui, outre des édulcorants, contiennent des sucres doivent
-porter une mention telle que «avec sucre(s) et édulcorant(s)».159
+de la dénomination spécifique, la mention «avec édulcorant(s)».230 Les produits qui,
+outre des édulcorants, contiennent des sucres doivent porter une mention telle que
+«avec sucre(s) et édulcorant(s)».231
+5 et 6 ... 232
+7 Les produits qui contiennent de l’aspartame doivent porter la mention «contient
+une source de phénylalanine».233
 
-5
+Section 2
 
-et 6 ... 160
+Dispositions spéciales
 
-7
-
-Les produits qui contiennent de l’assarmente doivent porter la mention «contient
-une source de phénylalanine».161
-
-Section 2: Dispositions spéciales
 Art. 170
 
 Denrées alimentaires pauvres en lactose, denrées alimentaires
@@ -5262,12 +5707,35 @@ exemptes de lactose
 
 1 Une denrée alimentaire est réputée pauvre en lactose lorsque la teneur en lactose
 
-du produit prêt à la consommation est réduite de moitié au moins par rapport au
-produit normal correspondant et qu’elle ne dépasse pas 2 g par 100 grammes de matière sèche.
+du produit prêt à la consommation est réduite de moitié au moins par rapport au produit normal correspondant et qu’elle ne dépasse pas 2 g par 100 grammes de matière
+sèche.
 2 Une denrée alimentaire est réputée exempt de lactose lorsque, contrairement au
 
 produit traditionnel correspondant, elle ne contient pas de lactose.
+
+228
+229
+230
+231
+232
+233
+
+Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
+1er mai 2002 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Abrogés par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108). Nouvelle teneur selon le ch. I
+de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+79
+
+817.02
 Art. 171
+
+Police des denrées alimentaires et de divers objets usuels
 
 Denrées alimentaires pauvres en sodium, denrées alimentaires très
 pauvres en sodium, succédanés du sel comestible
@@ -5278,24 +5746,8 @@ plus de 0,12 g par 100 grammes du produit prêt à la consommation. En dérogati
 cette règle, les condiments en poudre, les condiments et la moutarde sont réputés
 pauvres en sodium lorsqu’ils n’en contiennent pas plus de 0,36 g par 100 grammes.
 2 Une denrée alimentaire est réputée très pauvre en sodium lorsqu’elle n’en contient
-pas plus de 0,04 g par 100 grammes du produit prêt à la consommation. En dérogation à cette règle, les condiments en poudre, les condiments et la moutarde sont ré-
-
-158
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
-1er mai 2002 (RO 2002 573).
-159 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-160 Abrogés par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-161 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-73
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-putés très pauvres en sodium lorsqu’ils n’en contiennent pas plus de 0,12 g par 100
-grammes.
+pas plus de 0,04 g par 100 grammes du produit prêt à la consommation. En dérogation à cette règle, les condiments en poudre, les condiments et la moutarde sont réputés très pauvres en sodium lorsqu’ils n’en contiennent pas plus de 0,12 g par
+100 grammes.
 3 Les succédanés du sel comestible ou sels diététiques sont des mélanges de sulfate
 
 de potassium, de sels de potassium, de magnésium, d’ammonium, de calcium et de
@@ -5319,43 +5771,38 @@ Denrées alimentaires exemptes de gluten
 
 Est réputée exempte de gluten la denrée alimentaire dont la matière première contenant du gluten (froment, seigle, avoine, orge, etc.) a été remplacée par une matière
 première qui n’en contient pas naturellement (maïs, millet, riz, pomme de terre, sarrasin, soja, etc.) ou par une matière première dont on l’a extrait. La teneur en prolamine (gliadine) ne doit pas dépasser 10 mg par 100 grammes de matière sèche.
+
+80
+
+Ordonnance sur les denrées alimentaires
+
 Art. 174
+
+817.02
 
 Denrées alimentaires à valeur énergétique réduite, denrées alimentaires à valeur énergétique faible
 
 1 Une denrée alimentaire est réputée à valeur énergétique réduite (denrée alimentaire
 
 à calories réduites) lorsque la valeur énergétique du produit prêt à la consommation
-est réduite de 30 % au moins par rapport au produit traditionnel correspondant.162 La
+est réduite de 30 % au moins par rapport au produit traditionnel correspondant.234 La
 réduction d’énergie ne doit pas être obtenue par une diminution de la teneur en protéines.
 2 Une denrée alimentaire est réputée à valeur énergétique faible (pauvre en calories)
 
 lorsque la valeur énergétique du produit prêt à la consommation est réduite de moitié
 au moins par rapport au produit traditionnel correspondant et qu’elle ne dépasse pas
-210 kJ (50 kcal) par 100 grammes du produit prêt à la consommation et 84 kJ (20
-kcal) par 100 millilitres pour les boissons et les potages. La réduction d’énergie ne
-doit pas être obtenue par une diminution de la teneur en protéines.
-
-162
-
-74
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
+210 kJ (50 kcal) par 100 grammes du produit prêt à la consommation et 84 kJ
+(20 kcal) par 100 millilitres pour les boissons et les potages. La réduction d’énergie
+ne doit pas être obtenue par une diminution de la teneur en protéines.
 Art. 175
-
-817.02
 
 Denrées alimentaires à teneur réduite en hydrates de carbone
 
 Une denrée alimentaire est réputée à teneur réduite en hydrates de carbone (glucides)
 lorsque la teneur en hydrates de carbone assimilables (y compris les succédanés du
-sucre) du produit prêt à la consommation est réduite de 40 pour cent au moins par
-rapport au produit traditionnel correspondant et de 30 pour cent au moins pour le
-pain, les articles de boulangerie, de biscuiterie et de biscotterie et les pâtes.
+sucre) du produit prêt à la consommation est réduite de 40 % au moins par rapport
+au produit traditionnel correspondant et de 30 % au moins pour le pain, les articles
+de boulangerie, de biscuiterie et de biscotterie et les pâtes.
 Art. 176
 
 Denrées alimentaires exemptes de sucre
@@ -5364,7 +5811,7 @@ Denrées alimentaires exemptes de sucre
 
 produit traditionnel correspondant, elle ne contient aucun sucre ou que les sucres ont
 été entièrement remplacés par des édulcorants; la teneur en sucres qu’elle contient
-naturellement ne doit pas dépasser 1 g par 100 grammes de matière sèche.163
+naturellement ne doit pas dépasser 1 g par 100 grammes de matière sèche.235
 2 Les mentions «préserve les dents» et «sympadent» sur les emballages, les étiquet-
 
 tes ou dans la publicité doivent être prouvées par des rapports d’expertises médicodentaires.
@@ -5380,38 +5827,43 @@ la teneur en matière grasse ne doit pas être supérieure à celle du produit t
 b.
 
 elles ne doivent pas contenir les ingrédients suivants:
-1. glucose, sirop de glucose, sucre inverti et disaccharides; elles peuvent
-contenir du lactose pour autant qu’il serve de substance de support
-d’édulcorants et que le mélange ait un pouvoir édulcorant au moins
-équivalent à 20 fois celui du sucre;
-2. maltodextrines, sauf si elles sont utilisées comme substances de support
-et pour autant que la quantité n’excède pas 2 pour cent masse dans le
-produit prêt à la consommation;
 
-c.164 les substances visées à la let. b peuvent être remplacées uniquement par du
-fructose, des édulcorants et du polydextrose.
-
-163
+234
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-164 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+235 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-75
+81
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Art. 178165
+1.
+
+2.
+
+glucose, sirop de glucose, sucre inverti et disaccharides; elles peuvent
+contenir du lactose pour autant qu’il serve de substance de support
+d’édulcorants et que le mélange ait un pouvoir édulcorant au moins
+équivalent à 20 fois celui du sucre;
+maltodextrines, sauf si elles sont utilisées comme substances de support
+et pour autant que la quantité n’excède pas 2 % masse dans le produit
+prêt à la consommation;
+
+c.236 les substances visées à la let. b peuvent être remplacées uniquement par du
+fructose, des édulcorants et du polydextrose.
+Art. 178237
 Art. 179
 
 Denrées alimentaires enrichies en protéines
 
-Une denrée alimentaire est réputée enrichie en protéines lorsque la teneur en protéines du produit prêt à la consommation est augmentée d’au moins 50 pour cent par
-rapport au produit traditionnel correspondant. La teneur en protéines doit être augmentée d’au moins 10 g de protéines équivalentes du point de vue nutritionnel par
-100 g de matière sèche.
+Une denrée alimentaire est réputée enrichie en protéines lorsque la teneur en protéines du produit prêt à la consommation est augmentée d’au moins 50 % par rapport
+au produit traditionnel correspondant. La teneur en protéines doit être augmentée
+d’au moins 10 g de protéines équivalentes du point de vue nutritionnel par 100 g de
+matière sèche.
 Art. 180
 
 Denrées alimentaires riches en fibres alimentaires
@@ -5419,12 +5871,12 @@ Denrées alimentaires riches en fibres alimentaires
 1 Une denrée alimentaire est réputée riche en fibres alimentaires (riche en substances
 
 de lest) lorsque la teneur en fibres alimentaires naturelles ou ajoutées (substances de
-lest) représente au moins 10 pour cent masse du produit prêt à la consommation et
-que la ration journalière en contient 10 g au moins.
+lest) représente au moins 10 % masse du produit prêt à la consommation et que la
+ration journalière en contient 10 g au moins.
 2 Dans les boissons riches en fibres alimentaires, une teneur de 10 g dans la ration
 
 journalière suffit.
-Art. 181166
+Art. 181238
 
 Denrées alimentaires de remplacement pour contrôle du poids
 
@@ -5445,6 +5897,19 @@ les produits destinés à remplacer un ou plusieurs repas.
 3 Tous les éléments constitutifs d’un produit destiné à remplacer la totalité de la ra-
 
 tion journalière doivent être conditionnés dans un seul et même emballage.
+236
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+237 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+238 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+
+82
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 4 La dénomination spécifique est la suivante:
 
 a.
@@ -5454,30 +5919,16 @@ pour les produits destinés à remplacer la totalité de la ration journalière:
 
 b.
 
-pour les produits destinés à remplacer un ou plusieurs repas: «substitut de
-repas pour contrôle du poids».
+pour les produits destinés à remplacer un ou plusieurs repas: «substitut de repas pour contrôle du poids».
 
-5 En dérogation à l’art. 8 de l’ordonnance du 26 juin 1995167 sur la valeur nutritive,
+5 En dérogation à l’art. 8 de l’ordonnance du 26 juin 1995239 sur la valeur nutritive,
+
 la valeur énergétique, la teneur en protéines, en glucides, en lipides et la teneur en
 tous les sels minéraux et en toutes les vitamines répertoriées à l’annexe 7 doivent
 être indiquées par quantité spécifiée du produit prêt à l’emploi, proposé à la consommation. Pour les produits destinés à remplacer un ou plusieurs repas,
-
-165
-166
-167
-
-76
-
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-RS 817.021.55
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 l’information relative aux vitamines et aux sels minéraux, en plus de l’indication de
-la teneur, doit également être exprimée en pourcentage de l’apport journalier recommandé selon l’annexe 1 de l’ordonnance sur la valeur nutritive.168
+la teneur, doit également être exprimée en pourcentage de l’apport journalier
+recommandé selon l’annexe 1 de l’ordonnance sur la valeur nutritive.240
 6 Outre les indications spécifiées à l’art. 169, al. 1, let. a et b, l’étiquetage des produits en question doit porter les indications suivantes:
 
 a.
@@ -5486,9 +5937,9 @@ le cas échéant, le mode d’emploi et une mention indiquant qu’il est import
 
 b.
 
-si un produit, utilisé selon les instructions du fabricant, apporte plus de 20
-grammes de polyols par jour, une mention qu’il comporte un risque d’effet
-laxatif;
+si un produit, utilisé selon les instructions du fabricant, apporte plus de
+20 grammes de polyols par jour, une mention qu’il comporte un risque
+d’effet laxatif;
 
 c.
 
@@ -5516,7 +5967,22 @@ Préparations pour nourrissons et préparations de suite
 
 1 Les préparations pour nourrissons sont des denrées alimentaires destinées à l’ali-
 
-mentation particulière, pendant les quatre à six premiers mois de leur vie, des nourrissons (enfants de moins de douze mois) en bonne santé, et qui répondent à elles
+mentation particulière, pendant les quatre à six premiers mois de leur vie, des nour-
+
+239
+240
+
+RS 817.021.55
+Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
+1er mai 2002 (RO 2002 573).
+
+83
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+rissons (enfants de moins de douze mois) en bonne santé, et qui répondent à elles
 seules aux besoins nutritionnels de cette catégorie de personnes.
 2 Les préparations de suite sont des denrées alimentaires destinées à l’alimentation
 
@@ -5527,22 +5993,16 @@ personnes.
 
 a.
 
-168
-
 la composition doit correspondre aux caractéristiques mentionnées à l’annexe 2;
 
-Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
-1er mai 2002 (RO 2002 573).
-
-77
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
+abis.241elles doivent être fabriquées à partir des sources protéiques définies à
+l’annexe 2 et, le cas échéant, à partir d’autres ingrédients dont il a été
+démontré par des données scientifiques généralement admises qu’ils
+conviennent à l’alimentation particulière des nourrissons dès leur naissance.
+Les interdictions et les limitations prévues à l’annexe 2 doivent être observées;
 b.
 
-elles doivent être prêtes à la consommation après l’adjonction d’eau de boisson;
+elles doivent être prêtes à la consommation après l’adjonction d’eau potable242;
 
 c.
 
@@ -5551,11 +6011,14 @@ mentionnées à l’annexe 3.
 
 4 Les préparations de suite doivent satisfaire aux exigences suivantes:
 
-a.
-
-la composition doit correspondre aux caractéristiques mentionnées à l’annexe 4; d’autres ingrédients sont admis s’il est scientifiquement prouvé
-qu’ils se prêtent à l’alimentation particulière des nourrissons de plus de quatre mois;
-
+a.243 la composition doit correspondre aux caractéristiques mentionnées à
+l’annexe 4;
+abis.244elles doivent être fabriquées à partir des sources protéiques définies à
+l’annexe 4 et, le cas échéant, à partir d’autres ingrédients dont il a été
+démontré par des données scientifiques généralement admises qu’ils
+conviennent à l’alimentation particulière des nourrissons de plus de quatre
+mois. Les interdictions et les limitations prévues à l’annexe 4 doivent être
+observées;
 b.
 
 lors de leur fabrication, il n’est permis d’ajouter que les substances nutritives
@@ -5565,6 +6028,23 @@ mentionnées à l’annexe 3.
 
 suite». Les préparations pour nourrissons et les préparations de suite fabriquées exclusivement à partir de protéines lactiques doivent être dénommées «aliment lacté
 pour nourrissons» ou «lait de suite».
+
+Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+242 Nouvelle dénomination selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai
+2004 (RO 2004 457). Il a été tenu compte de cette modification dans tout le présent texte.
+243 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+244 Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+241
+
+84
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 6 Les indications sur l’emballage, l’étiquette ou la notice d’emballage des prépara-
 
 tions pour nourrissons et des préparations de suite doivent fournir les renseignements nécessaires à l’utilisation appropriée du produit. Les indications exigées par
@@ -5589,7 +6069,7 @@ dans le cas des préparations de suite: par une mention précisant que le produi
 pas être utilisé comme substitut du lait maternel pendant les quatre premiers
 mois de la vie;
 
-d.169 par l’indication de la quantité moyenne de chaque sel minéral et de chaque
+d.245 par l’indication de la quantité moyenne de chaque sel minéral et de chaque
 vitamine figurant aux annexes 2 et 4 et, le cas échéant, de choline, d’inositol,
 de carnitine et de taurine, pour 100 ml de la préparation prête à la consommation;
 e.
@@ -5599,44 +6079,44 @@ une préparation inappropriée peut nuire à la santé.
 
 6bis
 
-Pour les préparations de suite, l’étiquetage peut comporter, en plus des indications concernant la teneur en vitamines et en sels minéraux, des indications expri-
+Pour les préparations de suite, l’étiquetage peut comporter, en plus des indications concernant la teneur en vitamines et en sels minéraux, des indications exprimées en pourcentages des valeurs de référence spécifiées à l’annexe 6, pour autant
+que les quantités présentes soient au moins égales à 15 % des valeurs de référence.246
 
-169
-
-78
-
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-mées en pourcentages des valeurs de référence spécifiées à l’annexe 6, pour autant
-que les quantités présentes soient au moins égales à 15 pour cent des valeurs de référence.170
 7 Des revendications publicitaires quant à une composition particulière peuvent figu-
 
-rer sur l’emballage, l’étiquette ou la notice d’emballage d’une préparation pour
-nourrissons uniquement dans les cas mentionnés à l’annexe 5 de la présente ordonnance et conformément aux conditions qui y sont fixées.171
+rer sur l’emballage, l’étiquette ou la notice d’emballage d’une préparation pour nourrissons uniquement dans les cas mentionnés à l’annexe 5 de la présente ordonnance
+et conformément aux conditions qui y sont fixées.247
 8 Aucune illustration ni aucun texte de nature à idéaliser le produit, en particulier
 
 aucune représentation d’enfant, ne doivent figurer sur l’emballage de préparations
 pour nourrissons.
-Art. 183172
+
+245
+246
+247
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+85
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Art. 183248
 
 Préparations à base de céréales et autres aliments pour nourrissons et
 enfants en bas âge
 
-1 Les préparations à base de céréales et les autres aliments pour nourrissons et en-
+1 Les préparations à base de céréales et autres aliments pour nourrissons et enfants
 
-fants en bas âge sont des aliments destinés à répondre aux besoins nutritionnels particuliers des enfants en bonne santé dont l’âge est:
-a.
-
-pour les nourrissons: de 4 à 12 mois;
-
-b.
-
-pour les enfants en bas âge: de 12 mois à 3 ans.
-
+en bas âge sont des aliments destinés à répondre aux besoins nutritionnels particuliers des nourrissons (de 4 à 12 mois) et des enfants en bas âge (de 12 mois à 3 ans)
+qui sont en bonne santé.249
+1bis N’est pas considéré comme autre aliment le lait destiné aux nourrissons et aux
+enfants en bas âge.250
 2 Les préparations à base de céréales comprennent:
 
 a.
@@ -5648,10 +6128,7 @@ b.
 
 les céréales à complément protéinique qui sont ou qui doivent être reconstituées avec de l’eau ou tout autre liquide exempt de protéines;
 
-c.
-
-les pâtes;
-
+c.251 les pâtes à faire bouillir dans de l’eau ou dans d’autres liquides appropriés;
 d.
 
 les biscottes ou biscuits à utiliser tels quels, ou écrasés, avec de l’eau, du lait
@@ -5671,74 +6148,108 @@ b.
 
 les aliments pour nourrissons et enfants en bas âge autres que les préparations à base de céréales doivent répondre aux exigences fixées à l’annexe 10;
 
-170
-171
-
-Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-172 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-79
-
-817.02
 c.
-
-Police des denrées alimentaires et de divers objets usuels
 
 seules les substances énumérées à l’annexe 11 peuvent entrer dans la fabrication des préparations à base de céréales et des autres aliments pour nourrissons et enfants en bas âge.
 
-4 La dénomination spécifique doit indiquer la destination particulière (p. ex. «Ali-
+4 ...252
+5 En sus des indications requises à l’art. 169, al. 1, l’étiquette, l’emballage ou la no-
 
-ment pour nourrissons à base de céréales», «Aliment pour nourrissons» ou «Aliment
-pour enfants en bas âge»).
-5 Sur l’étiquette, l’emballage ou la notice d’emballage doivent figurer, outre les indications requises par l’art. 169, al. 1, les informations suivantes:
+tice d’emballage doivent comporter les informations suivantes:253
+
+248
+249
+250
+251
+252
+253
+
+86
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
 
 a.
+
+817.02
 
 une mention indiquant l’âge à partir duquel le produit peut être utilisé
 compte tenu de sa composition, de sa texture ou d’autres propriétés particulières;
 
-b.
+b.254 une information concernant la présence de gluten (p. ex. «contient du gluten») ou l’absence de gluten si l’âge indiqué à partir duquel le produit peut
+être utilisé est inférieur à six mois;
+c.255 la quantité moyenne de chaque sel minéral et de chaque vitamine dont la
+teneur spécifique est fixée respectivement à l’annexe 9 pour les préparations
+à base de céréales, et à l’annexe 10 pour les autres aliments, exprimée pour
+100 g ou 100 ml de produit tel qu’il est vendu et, le cas échéant, par quantité
+donnée de produit offerte à la consommation;
+d.256 si nécessaire, des instructions concernant la préparation appropriée du produit, avec mise en évidence de la nécessité de suivre ces instructions.
+5bis Sont admises les informations concernant la quantité moyenne des nutriments
+énumérés à l’annexe 11, exprimée pour 100 g ou 100 ml de produit tel qu’il est
+vendu et, le cas échéant, par quantité donnée de produit offerte à la consommation.257
+6 Sont admises les informations concernant les vitamines et les sels minéraux figu-
 
-une information concernant la présence ou l’absence de gluten si l’âge indiqué à partir duquel le produit peut être utilisé est inférieur à six mois;
+rant à l’annexe 11, exprimées en pourcentage des valeurs de référence figurant à
+l’annexe 6, pour 100 g ou 100 ml du produit tel qu’il est vendu et, le cas échéant, par
+quantité donnée de produit offerte à la consommation, pour autant que les quantités
+présentes soient au moins égales à 15 % des valeurs de référence.258
+7 L’adjonction de vitamines, de sels minéraux et d’oligo-éléments aux préparations à
 
-c.
+base de céréales et aux autres aliments destinés aux nourrissons et aux enfants en bas
+âge doit être conforme aux teneurs maximales fixées à l’annexe 12.259
 
-la quantité moyenne de chaque sel minéral et de chaque vitamine énuméré
-respectivement aux annexes 9 et 10, pour 100 g ou 100 ml de produit tel
-qu’il est vendu et, le cas échéant, par quantité donnée de produit offerte à la
-consommation;
+254
+255
+256
+257
+258
+259
 
-d.
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 
-le cas échéant, les instructions concernant la préparation appropriée du produit, avec mention de la nécessité de suivre ces instructions.
+87
 
-6 Des
+817.02
 
-informations concernant les vitamines et les sels minéraux figurant à
-l’annexe 12 (exprimées en pourcentage des valeurs de référence figurant à
-l’annexe 6) pour 100 g ou 100 ml du produit tel qu’il est vendu et, le cas échéant, par
-quantité donnée de produit offerte à la consommation sont admises, pour autant que
-les quantités présentes soient au moins égales à 15 % des valeurs de référence.
-Art. 184173
+Police des denrées alimentaires et de divers objets usuels
+
+Art. 184260
 
 Aliments destinés aux personnes ayant besoin d’un apport
-énergétique et nutritionnel accru
+énergétique ou nutritionnel accru (aliments d’appoint)261
 
 1 Un aliment est réputé destiné aux personnes ayant besoin d’un apport énergétique
 
-et nutritionnel accru s’il satisfait aux besoins alimentaires particuliers de ces dernières et qu’il couvre leurs besoins nutritionnels supplémentaires. On distingue les catégories suivantes:
+ou nutritionnel accru s’il satisfait aux besoins alimentaires particuliers de ces dernières et qu’il couvre leurs besoins nutritionnels supplémentaires (aliment d’appoint).
+On distingue les catégories suivantes:262
 a.
 
 les produits fournisseurs d’énergie;
 
-b.
-
-les produits ayant une teneur définie en vitamines, en sels minéraux (oligoéléments et éléments-traces) ou en autres substances importantes, destinés
-aux personnes ayant besoin d’un apport énergétique et nutritionnel accru;
-
+b.263 les produits ayant une teneur définie en vitamines, en sels minéraux (macroéléments et oligo-éléments) ou en autres substances importantes, destinés
+aux personnes ayant besoin d’un apport énergétique ou nutritionnel accru;
 c.
 
 les préparations à base de protéines et d’acides aminés;
@@ -5748,17 +6259,6 @@ d.
 les mélanges des produits relevant des catégories précitées.
 
 2 Les produits fournisseurs d’énergie doivent satisfaire aux exigences suivantes:
-
-173
-
-80
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 a.
 
@@ -5782,20 +6282,38 @@ substances nutritives. Leur teneur en énergie doit être d’au moins 190 kJ pa
 100 ml. 50 % au moins de cette énergie doit provenir d’hydrates de carbones
 et 30 % au plus de matières grasses.
 
-3 Les produits ayant une teneur définie en vitamines, en oligo-éléments et en élé-
+3 Les produits ayant une teneur définie en vitamines, en sels minéraux (macro-élé-
 
-ments-traces ou en autres substances importantes destinés aux personnes ayant besoin d’un apport énergétique et nutritionnel accru doivent prendre en compte la perte
-en substances nutritives du fait de l’activité sportive. Les boissons contenant des
-électrolytes doivent contenir, outre des hydrates de carbone facilement assimilables,
-les principaux sels minéraux présents dans la sueur tels que sodium, potassium,
-calcium ou magnésium. Elles peuvent être qualifiées d’isotoniques lorsque leur osmolarité est de 250 à 340 mOsmoles par litre.
+ments et oligo-éléments) ou en autres substances importantes, destinés aux personnes ayant besoin d’un apport énergétique ou nutritionnel accru, doivent prendre en
+compte la perte en substances nutritives du fait de l’activité sportive. Les boissons
+contenant des électrolytes doivent contenir les principaux sels minéraux présents
+dans la sueur tels que sodium, potassium, calcium ou magnésium. Elles peuvent être
+
+260
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+261 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+262 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+263 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+88
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+qualifiées d’isotoniques lorsque leur osmolarité est de 250 à 340 mOsmoles par litre.264
 4 Dans les préparations à base de protéines et d’acides aminés, l’emploi de protéines
 végétales ou animales de grande valeur biologique est admis. Les adjonctions éventuelles de collagène auxdites protéines ne doivent pas dépasser 20 % du taux protéinique. L’apport maximum en protéines, y compris celles qui ne sont pas rajoutées,
 ne doit pas dépasser 2 g par kg de poids corporel et par jour.
 5 Les préparations combinées résultent du mélange des produits visés aux al. 2 à 4.
 6 Les substances admises, leur étiquetage, les teneurs maximales et les mentions pu-
 
-blicitaires admises sont définis à l’annexe 13.
+blicitaires admises sont définis aux annexes 13 et 14.265
 7 L’office peut, sur demande, autoriser d’autres adjonctions. Il examine l’innocuité
 
 de la substance ajoutée, l’opportunité de l’ajout, l’étiquetage ainsi que la mention
@@ -5814,14 +6332,10 @@ un mode d’emploi.
 9 La dénomination spécifique des aliments visés à l’art. 184 doit être conforme à
 
 l’art. 20, al. 2, let. a.
+10 L’étiquetage doit mentionner la teneur en vitamines au terme du délai de conser-
 
-81
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Art. 184a174
+vation.266
+Art. 184a267
 
 Aliments contenant de l’extrait de malt
 
@@ -5837,18 +6351,33 @@ malt, qui contiennent du lait et qui doivent être délayés dans de l’eau, la
 4 Les aliments contenant de l’extrait de malt peuvent contenir les vitamines et sels
 
 minéraux énumérés à l’annexe 14, dans les teneurs indiquées par ladite annexe.
+
+264
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+265 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+266 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+267 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+89
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 5 La ration journalière doit être indiquée sur l’emballage ou sur l’étiquette.
 
-Art. 184b175
+Art. 184b268
 
 Compléments alimentaires
 
 1 Les compléments alimentaires sont des produits:
 
-a.
-
-qui contiennent des vitamines et des sels minéraux sous forme concentrée;
-
+a.269 qui contiennent des vitamines ou des sels minéraux sous forme concentrée;
 b.
 
 qui sont offerts à la consommation sous forme de capsules, de comprimés,
@@ -5866,33 +6395,18 @@ l’annexe 14.
 
 3 La ration journalière recommandée doit contenir au minimum 30 % de l’apport
 
-journalier recommandé pour un adulte, indépendamment du fait que les vitamines ou
-les sels minéraux sont rajoutés, proviennent d’ingrédients ou sont présents à l’état
-naturel dans les compléments alimentaires. La ration journalière recommandée doit
-figurer sur l’emballage ou sur l’étiquette.
+journalier admis pour les adultes selon l’annexe 14.270 La ration journalière recommandée doit figurer sur l’emballage ou sur l’étiquette.
 4 Pour répondre aux besoins nutritionnels spécifiques de certains groupes de popu-
 
-lation, la teneur en vitamines peut être triplée par rapport à l’apport journalier recommandé indiqué à l’annexe 14. Le surdosage maximal autorisé est de 100 % pour
-la vitamine A, et de 50 % pour la vitamine D.
+lation, la teneur en vitamines peut être triplée par rapport à l’apport journalier
+recommandé indiqué à l’annexe 14. Le surdosage maximal autorisé est de 100 %
+pour la vitamine A, et de 50 % pour la vitamine D.
 5 Les compléments alimentaires doivent porter les informations suivantes, en plus
 
 des indications requises à l’art. 169, al. 1:
 a.
 
-174
-
 une indication selon laquelle le produit en question est un complément alimentaire;
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-175 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-82
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 b.
 
@@ -5906,13 +6420,32 @@ dépassée.
 
 6 L’étiquetage doit mentionner la teneur en vitamines au terme du délai de conservation.
 
-Art. 184c176
+Art. 184c271
 
 Boissons spéciales contenant de la caféine
 
 1 Les boissons spéciales contenant de la caféine sont des boissons exemptes d’alcool
 
-qui possèdent une valeur énergétique d’au moins 190 kJ ou 45 kcal par 100 ml, provenant essentiellement des hydrates de carbones et d’une teneur en caféine supérieure à 25 mg par 100 ml. L’adjonction de taurine, de glucuronolactone, d’inositol,
+qui possèdent une valeur énergétique d’au moins 190 kJ ou 45 kcal par 100 ml, pro-
+
+268
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+269 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+270 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+271 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+90
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+venant essentiellement des hydrates de carbones et d’une teneur en caféine supérieure à 25 mg par 100 ml. L’adjonction de taurine, de glucuronolactone, d’inositol,
 de vitamines, de sels minéraux et de dioxyde de carbone est admise.
 2 Les teneurs maximales suivantes doivent être respectées (par 100 ml):
 
@@ -5974,8 +6507,9 @@ caféine;
 
 b.
 
-une indication du type «contient du gaz carbonique» à proximité de la dénomination spécifique pour les boissons qui contiennent plus de 2 g par litre
-de dioxyde de carbone;
+une indication du type «contient du gaz carbonique» à proximité de la
+dénomination spécifique pour les boissons qui contiennent plus de 2 g par
+litre de dioxyde de carbone;
 
 c.
 
@@ -5988,24 +6522,13 @@ la teneur en caféine, en taurine et en glucurolactone en mg par 100 ml.
 4 L’étiquetage doit indiquer la teneur en vitamines au terme du délai de conserva-
 
 tion.
-
-176
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-83
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 5 La mention «Boisson énergisante» ou «Energy Drink» peut être ajoutée à la déno-
 
 mination spécifique «Boisson spéciale contenant de la caféine».
 
-Chapitre 18: Fruits, légumes
-Section 1: Fruits
+Chapitre 18 Fruits, légumes
+Section 1
+Fruits
 Art. 185
 
 Définitions
@@ -6022,9 +6545,16 @@ b.
 les fruits à noyau: abricots, cerises, pêches, prunes, quetsches (pruneaux),
 mirabelles, reines-claudes, etc.;
 
+91
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 c.
 
-les baies: mûres, fraises, myrtilles, framboises, groseilles, groseilles à maquereau, raisin, etc.;
+les baies: mûres, fraises, myrtilles, framboises, groseilles, groseilles à
+maquereau, raisin, etc.;
 
 d.
 
@@ -6068,32 +6598,38 @@ Défauts tolérés
 Le DFI peut définir par voie d’ordonnance les défauts admissibles pour les fruits et
 fixer des valeurs de tolérance.
 
-84
+Section 2
 
-Ordonnance sur les denrées alimentaires
+Légumes
 
-817.02
-
-Section 2: Légumes
 Art. 188
 
 Définition
 
 Les légumes sont des plantes ou des parties de plantes destinées à l’alimentation humaine. On distingue:
+
+92
+
 a.
 
-les légumes-tubercules et les légumes-racines: pommes de terre, carottes, céleris-raves, betteraves rouges, scorsonères, choux-raves, radis, raifort, etc.;
+les légumes-tubercules et les légumes-racines: pommes de terre, carottes,
+cleris-raves, betteraves rouges, scorsonères, choux-raves, radis, raifort, etc.;
 
 b.
 
-les légumes à tiges: bettes à cardes (côtes de bettes), rhubarbe, asperges, fenouil, céleri-branche (céleri à côtes), etc.;
+les légumes à tiges: bettes à cardes (côtes de bettes), rhubarbe, asperges,
+fenouil, céleri-branche (céleri à côtes), etc.;
 
 c.
 
 les légumes à feuilles: choux, épinards, laitues romaines, salades pommées
 et autres salades à feuilles, catalonia, etc.;
 
+Ordonnance sur les denrées alimentaires
+
 d.
+
+817.02
 
 les légumes-fruits: concombres, tomates, courgettes, aubergines, melons,
 etc.;
@@ -6148,13 +6684,6 @@ Stockage, transport, remise
 Les salades mixtes et les légumes prêts à l’emploi doivent être conservés à une température égale ou inférieure à 12° C durant le stockage et le transport, ainsi que lors
 de la remise au consommateur. Une brève élévation de la température est admise
 pendant le transport.
-
-85
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 Art. 192
 
 Défauts tolérés
@@ -6165,10 +6694,20 @@ Art. 193
 
 Augmentation du poids par mouillage
 
-Il est interdit d’augmenter le poids des légumes frais par mouillage. L’humectage effectué selon les usages commerciaux exclusivement pour maintenir les produits à
+Il est interdit d’augmenter le poids des légumes frais par mouillage. L’humectage
+effectué selon les usages commerciaux exclusivement pour maintenir les produits à
 l’état frais n’est pas considéré comme une augmentation du poids.
 
-Section 3: Conserves de fruits ou de légumes
+93
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 3
+
+Conserves de fruits ou de légumes
+
 Art. 194
 
 Définitions
@@ -6195,11 +6734,11 @@ surgélation (art. 11);
 
 b.
 
-pasteurisation (art. 13, 2e al., let. b);
+pasteurisation (art. 13, al. 2, let. b);
 
 c.
 
-stérilisation (art. 13, 2e al., let. e);
+stérilisation (art. 13, al. 2, let. e);
 
 d.
 
@@ -6227,27 +6766,29 @@ Exigences minimales et caractéristiques de composition
 
 1 Les conserves humides (faiblement acides ou acides) peuvent contenir des spiri-
 
-tueux, des huiles végétales, du vinaigre de fermentation, du sel comestible et des sucres aux fins d’assurer la conservation. L’addition d’ingrédients tels que des épices
+tueux, des huiles végétales, du vinaigre de fermentation, du sel comestible et des
+sures aux fins d’assurer la conservation. L’addition d’ingrédients tels que des épices
 et des fines herbes est également admise.
-86
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 2 La teneur en farine, calculée en amidon anhydre, des conserves d’épinards dites
 
-prêtes à être cuisinées ou portant une désignation semblable ne doit pas dépasser 2
-pour cent masse du produit.
+prêtes à être cuisinées ou portant une désignation semblable ne doit pas dépasser 2 %
+masse du produit.
 3 Les fruits secs peuvent contenir comme agents de conservation, outre les additifs
 
 admis, du sel comestible ou des sucres.
 4 Les légumes secs peuvent être additionnés de sel comestible.
 
-Chapitre 18a:177
+94
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Chapitre 18a272
 Tofu, boissons à base de soja, tempeh et autres produits
 à base de protéines végétales
-Section 1: Tofu, boissons à base de soja, tempeh
+Section 1
+Tofu, boissons à base de soja, tempeh
 Art. 196a
 
 Définitions
@@ -6266,9 +6807,6 @@ Art. 196b
 Agents coagulants
 
 Les agents coagulants suivants peuvent être employés:
-
-177
-
 a.
 
 nigari (chlorure de magnésium et sulfate de magnésium);
@@ -6293,16 +6831,10 @@ f.
 
 cultures de ferments lactiques inoffensifs.
 
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Section 2
 
-87
+Autres produits à base de protéines végétales
 
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Section 2: Autres produits à base de protéines végétales
 Art. 196c
 
 Définition
@@ -6318,7 +6850,18 @@ Les produits à base de protéines végétales autres que les produits visés à
 peuvent aussi être dénommés «escalope végétarienne», «burger végétarien», «ragoût
 végétarien», etc.
 
-Chapitre 19: Champignons comestibles
+272
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+95
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 19 Champignons comestibles
 Art. 197
 
 Champignons comestibles
@@ -6341,34 +6884,29 @@ partir de champignons comestibles frais ou en conserve, qui sont conditionnés s
 forme de granulés, de poudre, de pâte, de masse à garnir, d’extrait ou de concentré et
 remis au consommateur en l’état ou sous forme de denrées alimentaires prêtes à être
 cuisinées.
-Art. 198178
+Art. 198273
 Art. 199
 
 Dénomination spécifique
 
 Les récipients et les emballages contenant des champignons comestibles doivent
-porter le nom de l’espèce.179 Si une telle désignation n’existe pas ou qu’elle n’est
+porter le nom de l’espèce.274 Si une telle désignation n’existe pas ou qu’elle n’est
 pas claire, on indiquera la dénomination latine.
-178
-179
-
-88
-
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-Ordonnance sur les denrées alimentaires
-
 Art. 200
-
-817.02
 
 Indications complémentaires
 
 Les indications exigées par l’art. 22 doivent être complétées:
+
+273
+274
+275
+
+96
+
 a.
 
-...180;
+...275;
 
 b.
 
@@ -6379,11 +6917,19 @@ c.
 
 dans le cas des champignons comestibles cultivés qui sont frais: par l’indication de l’entreprise de production.
 
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Abrogée par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 201
+
+817.02
 
 Dispositions d’exécution
 
-Le DFI fixe par voie d’ordonnance (annexe 1) les espèces de champignons comestibles admises et arrête les dispositions concernant:181
+Le DFI fixe par voie d’ordonnance (annexe 1) les espèces de champignons comestibles admises et arrête les dispositions concernant:276
 a.
 
 les exigences auxquelles doivent satisfaire les champignons comestibles frais
@@ -6406,10 +6952,11 @@ e.
 
 le contrôle des champignons comestibles sauvages;
 
-f.182 la formation et les examens pour les personnes qui contrôlent les champignons à titre officiel.
+f.277 la formation et les examens pour les personnes qui contrôlent les champignons à titre officiel.
 
-Chapitre 20: Miel, mélasse, gelée royale, pollen183
-Section 1: Miel
+Chapitre 20 Miel, mélasse, gelée royale, pollen278
+Section 1
+Miel
 Art. 202
 
 Définition
@@ -6421,35 +6968,33 @@ qu’elles butinent, combinent avec des matières spécifiques propres, transfor
 dans leur organisme, emmagasinent et laissent mûrir dans les rayons de la ruche.
 2 Le miel peut être fluide, épais ou cristallisé.
 
-180
-181
+Art. 203
 
-Abrogée par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Exigences minimales et caractéristiques de composition
+
+1 Le miel peut présenter une teneur en eau de 21 % masse au maximum, le miel de
+
+bruyère (Calluna) et le miel de trèfle (Trifolium sp.) de 23 % masse au maximum.
+2 Le miel ne doit pas avoir été surchauffé. La diastase et la teneur en hydroxyméthyl-
+
+furfural du miel sont les critères de surchauffage. Les exigences sont fixées au chapitre 23A «Miel» (édition 1995) du Manuel suisse des denrées alimentaires279.
+
+276
+
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-182 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+277 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-183 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+278 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
+279 Non publié au RO; on peut l’obtenir à l’Office fédéral des constructions et de la logistique, diffusion des publications, 3003 Berne.
 
-89
+97
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Art. 203
-
-Exigences minimales et caractéristiques de composition
-
-1 Le miel peut présenter une teneur en eau de 21 pour cent masse au maximum, le
-
-miel de bruyère (Calluna) et le miel de trèfle (Trifolium sp.) de 23 pour cent masse
-au maximum.
-2 Le miel ne doit pas avoir été surchauffé. La diastase et la teneur en hydroxymé-
-
-thylfurfural du miel sont les critères de surchauffage. Les exigences sont fixées au
-chapitre 23A «Miel» (édition 1995) du Manuel suisse des denrées alimentaires184.
 Art. 204
 
 Dénomination spécifique
@@ -6502,25 +7047,30 @@ tels.
 peut être complétée:
 a.
 
-184
-
-90
-
 par l’indication de l’origine florale ou végétale, si le miel provient principalement de l’origine indiquée et s’il en possède les caractéristiques organoleptiques, physico-chimiques et microscopiques;
 
-Non publié au RO; on peut l’obtenir à l’Office fédéral des constructions et de la logistique, diffusion des publications, 3003 Berne.
+b.280 par un nom régional, territorial ou topographique, si le miel provient de l’origine indiquée. Les dispositions de l’ordonnance du 28 mai 1997 sur les AOP
+et les IGP281 sont réservées.
+
+280
+
+Nouvelle teneur selon l’art. 24 de l’O du 28 mai 1997 sur les AOP et les IGP, en vigueur
+depuis le 1er juillet 1997 (RS 910.12).
+281 RS 910.12
+
+98
 
 Ordonnance sur les denrées alimentaires
 
-817.02
+Section 2
 
-b.185 par un nom régional, territorial ou topographique, si le miel provient de l’origine indiquée. Les dispositions de l’ordonnance du 28 mai 1997186 sur les
-AOP et les IGP sont réservées.
+Mélasse
 
-Section 2: Mélasse
 Art. 205
 
 Définition
+
+817.02
 
 La mélasse est le sous-produit visqueux obtenu lors de la fabrication de sucre ou de
 fructose à partir de maïs.
@@ -6531,7 +7081,7 @@ Dénomination spécifique
 Il n’est pas permis d’utiliser le mot «miel» pour désigner des mélanges de mélasse et
 de miel.
 
-Section 3:187 Gelée royale
+Section 3282 Gelée royale
 Art. 206a
 
 Définition
@@ -6549,21 +7099,7 @@ Exigences minimales et critères de composition
 1 La gelée royale peut contenir au maximum 70 % masse d’eau.
 2 La teneur en acide 10-hydroxy 2-décénoïque doit être d’au moins 1,4 % masse.
 
-185
-
-Nouvelle teneur selon l’art. 24 de l’O du 28 mai 1997 sur les AOP et les IGP, en vigueur
-depuis le 1er juillet 1997 (RS 910.12).
-186 RS 910.12
-187 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-91
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Section 4:188 Pollen
+Section 4283 Pollen
 Art. 206d
 1 Par pollen, on entend les spores mâles (cellules sexuelles mâles) récoltés par les
 
@@ -6574,12 +7110,26 @@ couvain. Il est récolté au moyen d’une trappe placée à l’entrée de la r
 
 mécaniquement l’enveloppe de façon à ce que le contenu soit plus accessible à
 l’organisme humain.
+
+282
+
+Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+283 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+99
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 3 Le pollen peut contenir au maximum 8 % masse d’eau.
 
-Chapitre 21: Sucres
-Section 1:
+Chapitre 21 Sucres
+Section 1
 Définitions, exigences minimales et caractéristiques de composition
-Art. 206e189
+Art. 206e284
 
 Sucres
 
@@ -6594,42 +7144,28 @@ Sucre
 exigences suivantes:
 a.
 
-teneur en saccharose: au moins 99,7 pour cent masse;
+teneur en saccharose: au moins 99,7 % masse;
 
 b.
 
-teneur en sucre inverti: au plus 0,04 pour cent masse;
+teneur en sucre inverti: au plus 0,04 % masse;
 
 c.
 
-perte au séchage: au plus 0,1 pour cent masse.
+perte au séchage: au plus 0,1 % masse.
 
 2 Le sucre brut est le sucre de pureté moindre, extrait prématurément du processus de
 
 cristallisation lors de la fabrication de saccharose. Lors de la remise au consommateur, il doit satisfaire aux exigences suivantes:
-
-188
-
 a.
 
-teneur en saccharose: au moins 90 pour cent masse;
+teneur en saccharose: au moins 90 % masse;
 
 b.
 
-teneur en eau: au plus 1,5 pour cent masse.
-
-Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-189 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-92
-
-Ordonnance sur les denrées alimentaires
+teneur en eau: au plus 1,5 % masse.
 
 Art. 208
-
-817.02
 
 Sucre liquide inverti, sirop de sucre inverti
 
@@ -6639,44 +7175,68 @@ verti par hydrolyse, dans laquelle la proportion de saccharose est prépondéran
 doit satisfaire aux exigences suivantes:
 a.
 
-matière sèche: au moins 62 pour cent masse;
+matière sèche: au moins 62 % masse;
 
 b.
 
-teneur en sucre inverti: au moins 3 pour cent masse, mais au plus 50, rapportés à la matière sèche;
+teneur en sucre inverti: au moins 3 % masse, mais au plus 50, rapportés à la
+matière sèche;
 
 c.
 
-cendres conductimétriques: au plus 0,4 pour cent masse, rapporté à la matière sèche.
+cendres conductimétriques: au plus 0,4 % masse, rapporté à la matière sèche.
 
 2 Le sirop de sucre inverti est une solution aqueuse, parfois cristallisée, de saccha-
 
-rose partiellement inverti par hydrolyse, dans laquelle la teneur en sucre inverti rapportée à la matière sèche est supérieure à 50 pour cent masse. Pour le surplus, il doit
-satisfaire aux exigences fixées à l’al. 1, let. a et c.
+rose partiellement inverti par hydrolyse, dans laquelle la teneur en sucre inverti rapportée à la matière sèche est supérieure à 50 % masse. Pour le surplus, il doit satisfaire aux exigences fixées à l’al. 1, let. a et c.
+
+284
+
+100
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 209
 
-Sirop de glucose (sirop d’amidon), sirop de glucose déshydraté (sucre d’amidon)
+817.02
 
-1 Le sirop de glucose (sirop d’amidon) est une solution aqueuse purifiée et concen-
+Sirop de glucose, sirop de glucose-fructose, sirop de fructoseglucose et sirop de glucose déshydraté, sirop de glucose-fructose
+déshydraté, sirop de fructose-glucose déshydraté285
 
-trée de saccharides nutritives obtenues à partir d’amidon. Il doit satisfaire aux exigences suivantes:
+1 Le sirop de glucose est une solution aqueuse purifiée et concentrée de saccharides
+nutritives obtenues à partir d’amidon ou d’inuline. Il doit satisfaire aux exigences
+suivantes:286
+
 a.
 
-matière sèche: au moins 70 pour cent masse;
+matière sèche: au moins 70 % masse;
 
 b.
 
-équivalent en dextrose: au moins 20 pour cent masse, rapportés à la matière
-sèche, exprimé en D-glucose;
+équivalent en dextrose: au moins 20 % masse, rapportés à la matière sèche,
+exprimé en D-glucose;
 
 c.
 
-cendres sulfatées: au plus 1 pour cent masse, rapporté à la matière sèche.
+cendres sulfatées: au plus 1 pour cent masse, rapporté à la matière sèche;
 
-2 Le sirop de glucose déshydraté (sucre d’amidon) est du sirop de glucose dont la
+d.287 teneur en fructose: au plus 5 pour cent masse, rapportés à la matière sèche.
+1bis Si le sirop de glucose est obtenu exclusivement à partir d’amidon, on peut utili-
 
-matière sèche est d’au moins 93 pour cent masse. Pour le surplus, il doit satisfaire
-aux exigences fixées à l’al. 1, let. b et c.
+ser la désignation «sirop d’amidon».288
+2 Le sirop de glucose déshydraté est du sirop de glucose dont la matière sèche est
+
+d’au moins 93 pour cent masse. Au surplus, il doit satisfaire aux exigences fixées à
+l’al. 1, let. b, c et d. S’il est obtenu exclusivement à partir d’amidon, on peut utiliser
+la désignation «sucre d’amidon».289
+3 Lorsque les denrées alimentaires visées à l’al. 1 ou 2 contiennent plus de 5 pour
+
+cent masse de fructose, rapportés à la matière sèche, elles doivent porter la désignation sirop de glucose-fructose ou sirop de fructose-glucose, sirop de glucose-fructose
+déshydraté ou sirop de fructose-glucose déshydraté, selon que la teneur en glucose
+ou la teneur en fructose est la plus importante.290
 Art. 210
 
 Sucre de raisin (glucose ou dextrose)
@@ -6687,28 +7247,43 @@ D-glucose purifié et cristallisé contenant une molécule d’eau de cristallis
 molécule de D-glucose. Il doit satisfaire aux exigences suivantes:
 a.
 
-teneur: au moins 99,5 pour cent masse, rapportés à la matière sèche;
+teneur: au moins 99,5 % masse, rapportés à la matière sèche;
 
 b.
 
-matière sèche: au moins 90 pour cent masse;
+matière sèche: au moins 90 % masse;
 
 c.
 
-cendres sulfatées: au moins 0,25 pour cent masse, rapporté à la matière sèche.
+cendres sulfatées: au moins 0,25 % masse, rapporté à la matière sèche.
 
 2 Le sucre de raisin exempt d’eau de cristallisation est du D-glucose purifié et cris-
 
 tallisé. Il doit satisfaire aux exigences suivantes:
+
+285
+286
+287
+288
+289
+290
+
 a.
 
-teneur: au moins 99,5 pour cent masse, rapportés à la matière sèche;
+teneur: au moins 99,5 % masse, rapportés à la matière sèche;
 
 b.
 
-matière sèche: au moins 98 pour cent masse;
+matière sèche: au moins 98 % masse;
 
-93
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduite par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+
+101
 
 817.02
 c.
@@ -6726,18 +7301,16 @@ Sucre de fruits (fructose)
 tres végétaux par hydrolyse ou à partir de sucre inverti (art. 208) ou de sirop de glucose isomérisé (art. 209) à l’aide de méthodes physico-chimiques.
 2 Il doit satisfaire aux exigences suivantes:
 
-a.
-
-teneur: au moins 99,5 pour cent masse, rapportés à la matière sèche;
-
+a.291 teneur en fructose: au moins 98 pour cent masse, rapportés à la matière sèche;
 b.
 
-matière sèche: au moins 99,5 pour cent masse;
+matière sèche: au moins 99,5 % masse;
 
 c.
 
-cendres sulfatées: au plus 0,1 pour cent masse, rapporté à la matière sèche.
+cendres sulfatées: au plus 0,1 % masse, rapporté à la matière sèche;
 
+d.292 teneur en glucose: au plus 0,5 pour cent masse.
 Art. 212
 
 Sucre de lait (lactose)
@@ -6758,51 +7331,83 @@ Art. 215
 
 Sucre vanillé, sucre vanilliné
 
-1 Le sucre vanillé est un mélange de sucre et d’au moins 10 pour cent masse de va-
+1 Le sucre vanillé est un mélange de sucre et d’au moins 10 % masse de vanille sé-
 
-nille séchée.
-2 Le sucre vanilliné est un mélange de sucre et d’au moins 2 pour cent masse de va-
-
-nilline.
+chée.
+2 Le sucre vanilliné est un mélange de sucre et d’au moins 2 % masse de vanilline.
 3 Les mélanges de sucre vanillé et de sucre vanilliné ou de vanilline doivent être dé-
 
 signés comme «sucre vanilliné».
 
-Section 2: Etiquetage
+291
+292
+
+102
+
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduite par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+
+Ordonnance sur les denrées alimentaires
+
+Art. 215a293
+
+817.02
+
+Sucre caramélisé (sucre caramel)
+
+Le sucre caramélisé (sucre caramel) est un produit obtenu exclusivement par chauffage contrôlé du saccharose, le cas échéant avec adjonction d’autres sucres, mais
+sans adjonction de bases ni d’acides minéraux, ni d’aucun autre additif chimique.
+
+Section 2
+
+Etiquetage
+
 Art. 216
 L’indication du poids net peut être omise pour les produits visés aux art. 207 à 214
 d’un poids inférieur à 50 g.
 
-94
+Section 3
 
-Ordonnance sur les denrées alimentaires
+Sucres en morceaux
 
-817.02
-
-Section 3: Sucres en morceaux
 Art. 217
 Les sucres présentés à la vente en morceaux peuvent contenir du beurre de cacao et
 de l’amidon. La proportion de ces ingrédients, avec les additifs admis, ne doit pas
-dépasser 5 pour cent masse.
+dépasser 5 % masse.
 
-Chapitre 22: Articles de pâtisserie et de confiserie
+Chapitre 22 Articles de pâtisserie et de confiserie
 Art. 218
 
 Définition
 
 Les articles de pâtisserie et de confiserie sont des denrées alimentaires constituées
 principalement de sucres.
-Art. 218a190
+Art. 218a294
 
 Exigences et critères de composition
 
 L’adjonction de caféine aux articles de pâtisserie et de confiserie est admise jusqu’à
 concurrence de 250 mg par kilogramme, y compris la caféine naturellement présente.
-Art. 219191
+Art. 219295
 
 Dénomination spécifique
 
 1 Les dénominations spécifiques suivantes peuvent être utilisées:
+
+293
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+294 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+295 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+103
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 a.
 
@@ -6833,19 +7438,6 @@ e.
 bonbons à la crème: pour les bonbons contenant au moins 4 % masse de
 graisse de lait, rapportés à la masse totale.
 
-190
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-191 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-95
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 2 En dérogation à l’art. 20b, al. 2, la représentation graphique d’ingrédients est auto-
 
 risée pour les articles de confiserie même si leurs propriétés organoleptiques sont
@@ -6859,15 +7451,16 @@ b.
 que l’indication «à l’arôme de X» ou «au goût de X» (p. ex. «à l’arôme de
 fraise») figure dans le même champ visuel que la représentation graphique.
 
-Art. 219a192
+Art. 219a296
 
 Indication complémentaire
 
 Les produits contenant de la caféine doivent porter, en plus des indications visées à
-l’art. 22, une indication telle que «contient de la caféine», lorsque la teneur en caféine dépasse 30 mg par ration journalière.
+l’art. 22, une indication telle que «contient de la caféine», lorsque la teneur en
+caféine dépasse 30 mg par ration journalière.
 
-Chapitre 23: Glace comestible
-Section 1:
+Chapitre 23 Glace comestible
+Section 1
 Définitions, exigences minimales et caractéristiques de composition
 Art. 220
 
@@ -6875,15 +7468,28 @@ Glace comestible
 
 1 La glace comestible est une préparation gelée ou semi-gelée obtenue à partir de
 
-lait, de produits laitiers, d’eau de boisson, de sucres, d’ovoproduits, de fruits, de jus
-de fruits ou de graisses végétales, ou à partir de mélanges selon l’art. 228. Il est permis d’y ajouter des ingrédients tels que des noix, des articles de boulangerie, des
-articles de confiserie, des conserves de fruits, du miel ou des boissons alcooliques.
+lait, de produits laitiers, d’eau potable, de sucres, d’ovoproduits, de fruits, de jus de
+fruits ou de graisses végétales, ou à partir de mélanges selon l’art. 228. Il est permis
+d’y ajouter des ingrédients tels que des noix, des articles de boulangerie, des articles
+de confiserie, des conserves de fruits, du miel ou des boissons alcooliques.
+
+296
+
+104
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 2 Les mélanges de base destinés à la fabrication de glace comestible doivent être
 
 pasteurisés avant d’être gelés. Sont exceptés les produits visés à l’art. 228.
 3
 
-Le poids de la glace ne doit pas être inférieur à 450 g par litre de produit fini.193
+Le poids de la glace ne doit pas être inférieur à 450 g par litre de produit fini.297
 
 Art. 221
 
@@ -6894,96 +7500,85 @@ Crème glacée
 lange gelé de crème, de lait et de sucres. La crème liquide ou le lait peuvent être
 remplacés par du beurre, de la crème en poudre ou du lait en poudre. A titre de complément, d’autres produits laitiers peuvent y être incorporés. L’adjonction d’autres
 ingrédients tels que noix, composants de boulangerie, composants de confiserie,
-chocolats, fruits ou jus de fruits est admise.194
+chocolats, fruits ou jus de fruits est admise.298
 2 La matière grasse lactique de la crème glacée au sens de l’al. 1 doit être:
 
 a.
 
-192
-
 d’au moins 6 % masse lorsqu’on y ajoute des ingrédients;
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-193 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-194 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-96
-
-Ordonnance sur les denrées alimentaires
 
 b.
 
-817.02
+d’au moins 8 % masse lorsqu’on n’y ajoute aucun ingrédient.299
 
-d’au moins 8 % masse lorsqu’on n’y ajoute aucun ingrédient.195
-
-3 La matière sèche totale ne doit pas être inférieure à 30 pour cent masse.
+3 La matière sèche totale ne doit pas être inférieure à 30 % masse.
 4 La crème glacée ne doit contenir aucune matière grasse issue d’ingrédients non
 
-cités à l’al. 1.196
+cités à l’al. 1.300
 Art. 222
 
 Glace double crème
 
 La glace double crème est de la glace comestible fabriquée selon les prescriptions
-valables pour les crèmes glacées et qui contiennent au moins 12 pour cent masse de
-graisse de lait et 33 pour cent masse de matière sèche totale.
+valables pour les crèmes glacées et qui contiennent au moins 12 % masse de graisse
+de lait et 33 pour cent masse de matière sèche totale.
 Art. 223
 
 Glace au lait
 
 La glace au lait (ice milk) est de la glace comestible fabriquée selon les prescriptions
-valables pour les crèmes glacées et qui contient au moins 3 pour cent masse de
-graisse de lait. Elle doit contenir au moins 8 pour cent masse de matière sèche et dégraissée du lait et une matière sèche totale d’au moins 30 pour cent masse.
+valables pour les crèmes glacées et qui contient au moins 3 % masse de graisse de
+lait. Elle doit contenir au moins 8 % masse de matière sèche et dégraissée du lait et
+une matière sèche totale d’au moins 30 % masse.
 Art. 224
 
 Sorbet
 
-Le sorbet est de la glace comestible dont la matière sèche totale s’élève à 25 pour
-cent masse au moins. La proportion de fruits dans le sorbet aux fruits doit s’élever au
-moins à 20 pour cent masse, pour le citron à 6 pour cent masse et pour les autres
-agrumes à 10 pour cent masse.
+Le sorbet est de la glace comestible dont la matière sèche totale s’élève à 25 %
+masse au moins. La proportion de fruits dans le sorbet aux fruits doit s’élever au
+moins à 20 % masse, pour le citron à 6 % masse et pour les autres agrumes à 10 %
+masse.
+
+297
+298
+
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+299 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+300 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+105
+
+817.02
 Art. 225
+
+Police des denrées alimentaires et de divers objets usuels
 
 Glace à l’eau
 
-La glace à l’eau est de la glace comestible qui contient au moins 15 pour cent masse
-de matière sèche totale et au plus 3 pour cent masse de matière grasse.
+La glace à l’eau est de la glace comestible qui contient au moins 15 % masse de matière sèche totale et au plus 3 % masse de matière grasse.
 Art. 226
 
 Glace
 
-La glace est de la glace comestible qui contient au moins 3 pour cent masse de
-graisse totale. Elle doit contenir au moins 30 pour cent masse de matière sèche totale
-et au moins 8 pour cent masse de matière sèche et dégraissée du lait.
+La glace est de la glace comestible qui contient au moins 3 % masse de graisse totale. Elle doit contenir au moins 30 % masse de matière sèche totale et au moins 8 %
+masse de matière sèche et dégraissée du lait.
 Art. 227
 
 Glace semi-gelée
 
 La soft ice est de la glace comestible semi-gelée destinée à la consommation immédiate.
-
-195
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-196 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-97
-
-817.02
 Art. 228
-
-Police des denrées alimentaires et de divers objets usuels
 
 Poudre pour glace, préparations liquides pour la fabrication de glace
 
 1 La poudre pour glace (poudre pour crème glacée, pour glace au lait, pour sorbet,
 
-pour glace à l’eau, etc.) est un mélange de longue conservation soumis à un traitement par la chaleur qui donne, à l’état gelé ou semi-gelé et après adjonction d’eau de
-boisson, de lait pasteurisé ou de crème pasteurisée, avec ou sans arômes, fruits, jus
+pour glace à l’eau, etc.) est un mélange de longue conservation soumis à un traitement par la chaleur qui donne, à l’état gelé ou semi-gelé et après adjonction d’eau
+potable, de lait pasteurisé ou de crème pasteurisée, avec ou sans arômes, fruits, jus
 de fruits, noix, chocolat, etc., de la glace comestible.
 2 Les préparations liquides destinées à l’élaboration de glace comestible gelée ou
 
@@ -6994,10 +7589,13 @@ fruits, noix, chocolat, etc., de la glace comestible.
 
 la glace comestible préparée selon les al. 1 et 2.
 
-Section 2: Etiquetage
+Section 2
+
+Etiquetage
+
 Art. 229
 
-...197
+...301
 
 1 La dénomination spécifique «glace comestible» peut être remplacée par les déno-
 
@@ -7005,11 +7603,25 @@ minations spécifiques correspondantes visées aux art. 221 à 227.
 2 Les glaces comestibles désignées par le terme yogourt (p. ex. glace comestible au
 
 yogourt, yogourt glacé, frozen yoghurt) doivent contenir suffisamment de yogourt
-pour satisfaire aux exigences fixées par l’art. 57, al. 1198.
-Art. 230199
+pour satisfaire aux exigences fixées par l’art. 57, al. 1302.
 
-Chapitre 24: Jus de fruits, nectar de fruits
-Section 1: Jus de fruits
+301
+302
+
+106
+
+Abrogé par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Actuellement «à l’art. 70 al. 5».
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Art. 230303
+
+Chapitre 24 Jus de fruits, nectar de fruits
+Section 1
+Jus de fruits
 Art. 231
 
 Définitions
@@ -7019,33 +7631,18 @@ Définitions
 mécanique à partir de fruits sains et mûrs, frais ou conservés par le froid, et qui présente la couleur, l’arôme et la saveur caractéristiques des fruits dont il provient.
 2 Le jus de fruits est également du jus obtenu à partir de jus de fruits concentré, dilué
 
-dans de l’eau de boisson et qui présente des caractéristiques organoleptiques et analytiques équivalentes à celles du jus de fruits visé à l’al. 1, obtenu à partir de fruits
-du même genre.
-
-197
-198
-199
-
-98
-
-Abrogé par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Actuellement "à l’art. 70 al. 5".
-Abrogé par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
+dans de l’eau potable et qui présente des caractéristiques organoleptiques et analytiques équivalentes à celles du jus de fruits visé à l’al. 1, obtenu à partir de fruits du
+même genre.
 3 Le jus de fruits concentré est du jus de fruits dont on a retiré une partie de l’eau à
 
 l’aide d’un procédé physique.
 4 Le jus de fruits déshydraté est du jus de fruits dont on a retiré la quasi-totalité de
 
 l’eau à l’aide d’un procédé physique.
-5 Le jus de fruits dilué est une boisson obtenue par addition d’eau de boisson à du jus
+5 Le jus de fruits dilué est une boisson obtenue par addition d’eau potable à du jus de
 
-de fruits, du jus de fruits concentré, de la purée de fruits, de la purée de fruits concentrée ou à un mélange de ces produits. La purée de fruits est de la purée non fermentée mais fermentescible, obtenue par tamisage de la partie comestible du fruit
-entier ou pelé, sans élimination du jus.
+fruits, du jus de fruits concentré, de la purée de fruits, de la purée de fruits concentrée ou à un mélange de ces produits. La purée de fruits est de la purée non fermentée mais fermentescible, obtenue par tamisage de la partie comestible du fruit entier
+ou pelé, sans élimination du jus.
 Art. 232
 
 Exigences minimales et caractéristiques de composition
@@ -7063,10 +7660,9 @@ il est permis de mélanger différents jus ou purées de fruits;
 
 c.
 
-le jus de pomme peut contenir au plus 10 pour cent masse de jus de poire, le
-jus de poire au plus 10 pour cent masse de jus de pomme, le jus d’orange au
-plus 10 pour cent masse de jus de mandarine, ou la quantité de concentré
-correspondante;
+le jus de pomme peut contenir au plus 10 % masse de jus de poire, le jus de
+poire au plus 10 % masse de jus de pomme, le jus d’orange au plus 10 %
+masse de jus de mandarine, ou la quantité de concentré correspondante;
 
 d.
 
@@ -7074,16 +7670,34 @@ l’addition de dioxyde de carbone est autorisée;
 
 e.
 
-la teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume;
+la teneur en alcool éthylique ne doit pas dépasser 0,5 % volume;
 
-f.200 excepté pour le jus de pomme, le jus de poire et le jus de raisin, l’addition de
+f.304 excepté pour le jus de pomme, le jus de poire et le jus de raisin, l’addition de
 sucre, de glucose ou de fructose est admise:
-1. en vue de corriger un manque naturel en sucres: au plus 15 g par litre
+
+303
+304
+
+Abrogé par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+107
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+1.
+2.
+
+en vue de corriger un manque naturel en sucres: au plus 15 g par litre
 (quantité exprimée en matière sèche),
-2. en vue d’obtenir un goût sucré: au plus 100 g par litre de jus (quantité
+en vue d’obtenir un goût sucré: au plus 100 g par litre de jus (quantité
 exprimée en matière sèche); dans le cas du jus de citrons, de limettes,
 de bergamotes, de groseilles rouges ou blanches et de cassis, au plus
 200 g par litre.
+
 g.
 
 l’addition de sucres et d’acides à un même jus est interdite;
@@ -7098,19 +7712,8 @@ moyen des substances aromatiques volatiles récupérées lors de la concentratio
 au consommateur, doivent satisfaire aux exigences suivantes:
 a.
 
-200
-
 le jus de fruits concentré doit être réduit à la moitié au moins du volume du
 jus de fruits de départ;
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-99
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
 
 b.
 
@@ -7119,7 +7722,7 @@ les substances aromatiques récupérées lors de la concentration ou de la désh
 c.
 
 pour le jus de fruits dilué, la proportion de jus de fruits dans le produit fini
-doit être égale ou supérieure à 50 pour cent masse;
+doit être égale ou supérieure à 50 % masse;
 
 d.
 
@@ -7136,7 +7739,7 @@ fruits»). Il est également permis de mentionner, dans l’ordre pondéral déc
 les fruits utilisés (p. ex. «jus d’orange et d’abricot»).
 2 Les mélanges de jus pomme et de jus de poire peuvent être dénommés «jus de
 
-fruits à pépins» ou «cidre doux».201
+fruits à pépins» ou «cidre doux».305
 3 Dans le cas des jus de fruits auxquels des sucres ont été ajoutés à des fins d’édulco-
 
 ration, la dénomination spécifique doit être complétée par une mention telle que
@@ -7150,24 +7753,10 @@ par être inférieure à 80 pour cent masse.
 
 la mention «en poudre» et peut être accompagné ou remplacé par l’indication du
 traitement spécifique utilisé (p. ex. «lyophilisé»).
-Art. 234
 
-Indications complémentaires
+305
 
-Les indications exigées par l’art. 22 doivent être complétées:
-a.
-
-dans le cas des produits contenant plus de 2 g de dioxyde de carbone par litre: par une mention telle que «contient du gaz carbonique», à proximité de
-la dénomination spécifique;
-
-b.
-
-dans le cas du jus de fruits dilué: par la teneur minimale en jus de fruits, en
-purée de fruits ou en mélange de ces composants, à proximité de la dénomination spécifique.
-
-201
-
-100
+108
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
@@ -7175,8 +7764,27 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
 Ordonnance sur les denrées alimentaires
 
-Section 2: Nectar de fruits
-Art. 235202
+Art. 234
+
+Indications complémentaires
+
+Les indications exigées par l’art. 22 doivent être complétées:
+a.
+
+dans le cas des produits contenant plus de 2 g de dioxyde de carbone par
+litre: par une mention telle que «contient du gaz carbonique», à proximité de
+la dénomination spécifique;
+
+b.
+
+dans le cas du jus de fruits dilué: par la teneur minimale en jus de fruits, en
+purée de fruits ou en mélange de ces composants, à proximité de la dénomination spécifique.
+
+Section 2
+
+Nectar de fruits
+
+Art. 235306
 
 Définition
 
@@ -7211,6 +7819,37 @@ Griottes
 Autres cerises
 Myrtilles
 Baies de sureau
+
+306
+
+25
+25
+25
+25
+25
+30
+25
+30
+30
+30
+30
+40
+35
+40
+40
+50
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+109
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Pour-cent masse
+
 Framboises
 Abricots
 Fraises
@@ -7219,78 +7858,50 @@ Airelles
 Coings
 Citrons et limettes
 Autres fruits de cette catégorie
+
+40
+40
+40
+40
+30
+50
+25
+25
+
 b.
-
-202
-
-25
-25
-25
-25
-25
-30
-25
-30
-30
-30
-30
-40
-35
-40
-40
-50
-40
-40
-40
-40
-30
-50
-25
-25
 
 fruits à faible teneur en acide ou ayant une grande quantité de pulpe, ou
 fruits très aromatiques dont le jus n’est pas comestible en l’état:
 Mangues
 35
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-101
-
-817.02
+Bananes
+25
+Goyaves
+25
+Papayes
+25
+Litchis
+25
+Azeroles
+25
+Corossols (Annona Muricata)
+25
+Cachimans (Annona Reticulata)
+25
+Chérimoles
+25
+Grenades
+25
+Pommes cajou
+25
+Prune d’Espagne (Spondias Purpurea)
+25
+Imbus (Spondias Tuberosa Aroda)
+30
+Autres fruits de cette catégorie
+25
 
 c.
-
-Police des denrées alimentaires et de divers objets usuels
-
-Bananes
-Goyaves
-Papayes
-Litchis
-Azeroles
-Corossols (Annona Muricata)
-Cachimans (Annona Reticulata)
-Chérimoles
-Grenades
-Pommes cajou
-Prune d’Espagne (Spondias Purpurea)
-Imbus (Spondias Tuberosa Aroda)
-Autres fruits de cette catégorie
-
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-30
-25
 
 fruits dont le jus est comestible en l’état:
 Pommes
@@ -7307,12 +7918,12 @@ Autres fruits de cette catégorie
 50
 50
 
-2 Les sucres sont admis jusqu’à une proportion maximale de 20 pour cent masse du
+2 Les sucres sont admis jusqu’à une proportion maximale de 20 % masse du produit
 
-produit fini.
+fini.
 3 Il est permis de mélanger le nectar d’une ou de plusieurs sortes de fruits, éventuel-
 
-lement en y ajoutant du jus ou de la purée de fruits. Dans ce cas, la somme des différents quotients (part de jus de fruits et de purée de fruits divisée par la teneur minimale indiquée du fruit correspondant selon le 1er al.) doit être de 1 au moins.
+lement en y ajoutant du jus ou de la purée de fruits. Dans ce cas, la somme des différents quotients (part de jus de fruits et de purée de fruits divisée par la teneur minimale indiquée du fruit correspondant selon l’al. 1) doit être de 1 au moins.
 4 Les sucres peuvent être entièrement remplacés par du miel, la proportion maximale
 
 indiquée à l’al. 2 ne devant pas être dépassée.
@@ -7323,30 +7934,32 @@ Art. 237
 Dénomination spécifique
 
 L’art. 233, al. 1, est applicable par analogie.
+110
+
+Ordonnance sur les denrées alimentaires
+
 Art. 238
+
+817.02
 
 Indications complémentaires
 
 Les indications exigées par l’art. 22 doivent être complétées:
 a.
 
-dans le cas des produits contenant plus de 2 g de dioxyde de carbone par litre: par une mention telle que «contient du gaz carbonique» à proximité de la
-dénomination spécifique;
+dans le cas des produits contenant plus de 2 g de dioxyde de carbone par
+litre: par une mention telle que «contient du gaz carbonique» à proximité de
+la dénomination spécifique;
 
 b.
 
 par la teneur minimale en composants de fruits, à proximité de la dénomination spécifique.
 
-102
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Chapitre 25:
+Chapitre 25
 Sirop de fruits, sirop avec arômes, boisson de table, limonade, poudre et
 concentré pour la préparation de boissons sans alcool
-Section 1: Sirop de fruits, sirop avec arômes
+Section 1
+Sirop de fruits, sirop avec arômes
 Art. 239
 
 Définitions
@@ -7358,9 +7971,9 @@ obtenu par solubilisation à chaud ou à froid.
 2 Le sirop avec arômes est un produit liquide de consistance épaisse, additionné de
 
 sucres et préparé à partir d’eau potable, d’arômes naturels ou d’arômes synthétiques
-identiques aux naturels, d’extraits d’arômes ou de jus de fruits.203
+identiques aux naturels, d’extraits d’arômes ou de jus de fruits.307
 3 Le sirop de grenadine (grenadine) est un sirop au sens de l’al. 2, aromatisé essentiellement avec du jus de fruits rouges, de la vanille ou des extraits de vanille et,
-éventuellement, avec du jus de citron.204
+éventuellement, avec du jus de citron.308
 
 Art. 240
 
@@ -7368,14 +7981,30 @@ Exigences minimales et caractéristiques de composition
 
 1
 
-La matière sèche soluble du sirop doit représenter au moins 60 pour cent masse. Le
-sirop de fruits doit avoir une teneur en jus de fruits de 30 pour cent masse au
-moins.205
-2 Les mélanges de sirops de fruits et les mélanges de sirops avec arômes sont permis.
-3 Le sirop d’agrumes peut contenir des composants aromatiques de leur écorce.
-4 La teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume du produit
+La matière sèche soluble du sirop doit représenter au moins 60 % masse. Le sirop
+de fruits doit avoir une teneur en jus de fruits de 30 % masse au moins.309
 
-prêt à boire.
+2 ...310
+3 Le sirop d’agrumes peut contenir des composants aromatiques de leur écorce.
+4 La teneur en alcool éthylique ne doit pas dépasser 0,5 % volume du produit prêt à
+
+boire.
+
+307
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+308 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+309 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+310 Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+
+111
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Art. 241
 
 Dénomination spécifique
@@ -7387,42 +8016,28 @@ doit en faire ressortir clairement la nature (p. ex. sirop de fruits mélangés)
 utilisés (p. ex. «sirop d’orange et d’abricot»).
 2 L’al. 1 s’applique par analogie aux sirops aromatisés. Le sirop au sens de l’art. 239,
 
-al. 3, peut être dénommé «sirop de grenadine» ou «grenadine».206
+al. 3, peut être dénommé «sirop de grenadine» ou «grenadine».311
 
-203
+Section 2
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-204 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-205 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-206 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Boisson de table au jus de fruits
 
-103
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Section 2: Boisson de table au jus de fruits
 Art. 242
 
 Définition
 
 Une boisson de table au jus de fruits est une boisson obtenue par dilution de jus de
-fruits, de jus de fruits concentré ou de sirop de fruits dans de l’eau de boisson ou de
+fruits, de jus de fruits concentré ou de sirop de fruits dans de l’eau potable ou de
 l’eau minérale naturelle. Il est permis d’ajouter des sucres.
 Art. 243
 
 Exigences minimales et caractéristiques de composition
 
-1 La proportion de jus de fruits dans le produit fini doit être de 10 pour cent masse au
+1 La proportion de jus de fruits dans le produit fini doit être de 10 % masse au moins.
 
-moins. Les boissons de table fabriquées exclusivement avec du jus de citron doivent
-contenir au moins 6 pour cent masse de jus de citron dans le produit fini.
+Les boissons de table fabriquées exclusivement avec du jus de citron doivent contenir au moins 6 pour cent masse de jus de citron dans le produit fini.
 2 Il est permis d’ajouter du dioxyde de carbone.
-3 La teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+3 La teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
 
 Art. 244
 
@@ -7444,22 +8059,31 @@ Indications complémentaires
 Les indications exigées par l’art. 22 doivent être complétées:
 a.
 
+311
+
+112
+
 par la proportion de jus de fruits dans le produit fini, en pour-cent masse, à
 proximité de la dénomination spécifique;
 
-b.
-
-dans le cas des produits contenant plus de 2 g de dioxyde de carbone par litre: par une mention telle que «contient du gaz carbonique», à proximité de
-la dénomination spécifique.
-
-104
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
 
 Ordonnance sur les denrées alimentaires
 
+b.
+
 817.02
 
-Section 3: Limonade
-Art. 246207
+dans le cas des produits contenant plus de 2 g de dioxyde de carbone par
+litre: par une mention telle que «contient du gaz carbonique», à proximité de
+la dénomination spécifique.
+
+Section 3
+
+Limonade
+
+Art. 246312
 
 Définition
 
@@ -7470,8 +8094,8 @@ Art. 247
 
 Exigences minimales et caractéristiques de composition
 
-1 La limonade gazeuse doit contenir au moins 2 g de dioxyde de carbone par litre.208
-2 La teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+1 La limonade gazeuse doit contenir au moins 2 g de dioxyde de carbone par litre.313
+2 La teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
 3 La limonade à la caféine ne doit pas présenter une teneur en caféine supérieure à
 
 150 mg par litre.
@@ -7487,35 +8111,36 @@ Dénomination spécifique
 permis de mentionner la teneur en jus de fruits (p. ex. «limonade au jus de citron» ou
 «limonade au jus d’orange»). La proportion de jus de fruits dans le produit fini doit
 être indiquée en pour-cent masse à proximité de la dénomination spécifique.
-2 Si la proportion de jus de fruits est inférieure à 4 pour cent masse, la dénomination
+2 Si la proportion de jus de fruits est inférieure à 4 % masse, la dénomination spéci-
 
-spécifique sera, par exemple, «limonade à l’arôme de citron». La dénomination spécifique sera imprimée entièrement en lettres de même dimension.
-3 Si de l’eau minérale naturelle a été utilisée à la place d’eau de boisson pour la pré-
+fique sera, par exemple, «limonade à l’arôme de citron». La dénomination spécifique
+sera imprimée entièrement en lettres de même dimension.
+3 Si de l’eau minérale naturelle a été utilisée à la place d’eau potable pour la prépa-
 
-paration du produit, celui-ci peut être désigné par «eau de table» (p. ex. «eau de table
+ration du produit, celui-ci peut être désigné par «eau de table» (p. ex. «eau de table
 au jus de citron» ou «eau de table à l’arôme de citron»), l’origine de l’eau minérale
 pouvant être mentionnée. Il est interdit d’en indiquer les données analytiques détaillées.
 4 La dénomination spécifique du produit contenant plusieurs jus de fruits ou arômes
 
 doit en faire ressortir clairement la nature (p. ex. «limonade aux jus de fruits» ou
 «limonade aux arômes de fruits»). Il est également permis de mentionner, dans l’ordre pondéral décroissant, les jus de fruits ou les arômes utilisés (p. ex. «limonade au
-jus d’orange et au jus de citron» ou «limonade à l’arôme d’orange et à l’arôme de citron»).
-5 La limonade exempte de gaz carbonique doit être étiquetée en tant que telle.209
 
-207
+312
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-208 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-209 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+313 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-105
+113
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
+
+jus d’orange et au jus de citron» ou «limonade à l’arôme d’orange et à l’arôme de
+citron»).
+5 La limonade exempte de gaz carbonique doit être étiquetée en tant que telle.314
 
 Art. 249
 
@@ -7527,7 +8152,8 @@ a.
 dans le cas des produits contenant plus de 30 mg de caféine par litre: par une
 mention telle que «contient de la caféine», à proximité de la dénomination
 spécifique; dans le cas des boissons contenant généralement de la caféine, si
-la teneur est inférieure à 1 mg par litre, on l’indiquera à proximité de la dénomination spécifique (p. ex. par la mention «exempt de caféine»);
+la teneur est inférieure à 1 mg par litre, on l’indiquera à proximité de la
+dénomination spécifique (p. ex. par la mention «exempt de caféine»);
 
 b.
 
@@ -7539,27 +8165,44 @@ c.
 dans le cas des eaux de table additionnées de plus de 2 g de dioxyde de carbone par litre: par une mention telle que «contient du gaz carbonique», à
 proximité de la dénomination spécifique.
 
-Section 4:
-Boisson de table au lait, au petit-lait, au lactosérum ou aux autres
-produits laitiers
+Section 4
+Boisson de table au lait, au petit-lait, au sérum de lait ou aux autres
+produits laitiers315
 Art. 250
 
 Définition
 
-La boisson de table au lait, au petit-lait, au lactosérum ou aux autres produits laitiers
-est une boisson obtenue par dilution de lait fermenté ou non, de lait partiellement
-écrémé, de lait écrémé, de babeurre, de petit-lait ou de lactosérum dans de l’eau potable ou de l’eau minérale naturelle, avec addition éventuelle d’autres ingrédients
-tels que sucres, jus de fruits ou extraits de végétaux.210 Elle peut être claire ou trouble.
+La boisson de table au lait, au petit-lait, au sérum de lait ou aux autres produits laitiers est une boisson obtenue par dilution de lait fermenté ou non, de lait partiellement écrémé, de lait écrémé, de babeurre, de petit-lait ou de sérum de lait dans de
+l’eau potable ou de l’eau minérale naturelle, avec addition éventuelle d’autres ingrédients tels que sucres, jus de fruits ou extraits de végétaux.316 Elle peut être claire ou
+trouble.
 Art. 251
 
 Exigences minimales et caractéristiques de composition
 
 1 La proportion de lait de toute teneur en matière grasse et de babeurre doit être d’au
 
-moins 10 pour cent masse, celle de petit-lait d’au moins 20 pour cent masse, celle de
-lactosérum d’au moins 25 pour cent masse.
+moins 10 % masse, celle de petit-lait d’au moins 20 % masse, celle de sérum de lait
+d’au moins 25 % masse.317
+
+314
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+315 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+316 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+317 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+114
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 2 La boisson peut être additionnée de dioxyde de carbone.
-3 La teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+3 La teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
 
 Art. 252
 
@@ -7568,18 +8211,6 @@ Dénomination spécifique
 1 La dénomination spécifique doit être complétée par l’indication de l’ingrédient de
 
 base utilisé (p. ex. «boisson de table au babeurre»).
-
-210
-
-106
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 2 Lorsqu’une eau minérale naturelle a été utilisée dans la préparation du produit, la
 
 mention de son origine peut figurer dans la dénomination spécifique. Il est interdit
@@ -7589,17 +8220,15 @@ Art. 253
 Indications complémentaires
 
 Les indications exigées par l’art. 22 doivent être complétées:
-a.
-
-par la proportion, en pour-cent masse, de l’ingrédient de base utilisé dans le
-produit fini, à proximité de la dénomination spécifique (p. ex.: «25% de lactosérum»);
-
+a.318 par la proportion, en pour-cent masse, de l’ingrédient de base utilisé dans le
+produit fini, à proximité de la dénomination spécifique (p. ex.: «25 % de
+sérum de lait»);
 b.
 
 dans le cas des produits additionnés de plus de 2 g de dioxyde de carbone
 par litre: par une mention telle que «contient du gaz carbonique», à proximité de la dénomination spécifique.
 
-Section 5:
+Section 5
 Poudre et concentré pour la préparation de boissons sans alcool
 Art. 254
 
@@ -7621,6 +8250,18 @@ au sens des art. 231, al. 5, 235, 242, 246 ou 250.
 2 La poudre peut contenir de l’hydrogénocarbonate de potassium ou de sodium per-
 
 mettant d’obtenir du dioxyde de carbone.
+
+318
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+115
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Art. 256
 
 Dénomination spécifique
@@ -7628,7 +8269,7 @@ Dénomination spécifique
 Les dénominations spécifiques «poudre pour la préparation de limonade» ou «concentré pour la préparation de limonade» peuvent être remplacées par des expressions
 telles que «poudre effervescente» ou «poudre pour limonade».
 
-Chapitre 26: Jus de légumes
+Chapitre 26 Jus de légumes
 Art. 257
 
 Définitions
@@ -7636,21 +8277,13 @@ Définitions
 1 Le jus de légumes est un jus non dilué, fermentescible, non fermenté ou ayant subi
 
 une fermentation lactique, destiné à la remise directe au consommateur, obtenu par
-
-107
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 un procédé mécanique ou par des méthodes enzymatiques et extraction subséquente
 à partir de légumes sains et propres.
 2 Le jus de légumes peut aussi être préparé à partir de jus ou de purée de légumes
 
-purs concentrés ramené à la concentration initiale par adjonction d’eau de boisson.
-La purée de légumes est la partie de légumes, fermentescible, non fermentée ou
-ayant subi une fermentation lactique, obtenue par tamisage de la partie comestible
-du légume, sans élimination du jus.
+purs concentrés ramené à la concentration initiale par adjonction d’eau potable. La
+purée de légumes est la partie de légumes, fermentescible, non fermentée ou ayant
+subi une fermentation lactique, obtenue par tamisage de la partie comestible du légume, sans élimination du jus.
 3 Le concentré de jus de légumes est du jus de légumes dont on a retiré une partie de
 
 l’eau par un procédé physique.
@@ -7659,7 +8292,7 @@ l’eau par un procédé physique.
 la totalité de l’eau par un procédé physique.
 5 Le jus de légumes dilué est une boisson obtenue par dilution de jus de légumes ou
 
-de concentré de jus de légumes dans de l’eau de boisson et conservée par un procédé
+de concentré de jus de légumes dans de l’eau potable et conservée par un procédé
 physique.
 Art. 258
 
@@ -7687,9 +8320,15 @@ les ingrédients suivants sont admis:
 2. sucres ou miel, jusqu’à 50 g par kilogramme au total,
 3. épices, herbes aromatiques et extraits obtenus à partir de ces produits,
 4. jus de fruits,
-5. petit-lait ou lactosérum ayant subi une fermentation lactique, jusqu’à
-100 g par kilogramme.
 
+116
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+5.319 petit-lait ou sérum de lait ayant subi une fermentation lactique, jusqu’à
+100 g par kilogramme.
 2 Le concentré de jus de légumes et le jus de légumes dilué destinés à la remise di-
 
 recte au consommateur doivent satisfaire aux exigences suivantes:
@@ -7697,28 +8336,23 @@ a.
 
 le concentré de jus de légumes doit avoir une teneur en matière sèche soluble
 totale provenant du légume au moins égale au double de celle du jus. Le
-concentré de jus de tomate doit en avoir une d’au moins 8 pour cent masse;
+concentré de jus de tomate doit en avoir une d’au moins 8 % masse;
 
 b.
 
-le concentré de jus de légumes reconstitué doit satisfaire aux exigences applicables aux jus de légumes utilisés;
+le concentré de jus de légumes reconstitué doit satisfaire aux exigences
+applicables aux jus de légumes utilisés;
 
 c.
 
 dans le cas du jus de légumes dilué, la proportion de jus de légumes pur doit
-être d’au moins 40 pour cent masse dans le produit fini;
+être d’au moins 40 % masse dans le produit fini;
 
 d.
 
 les dispositions de l’al. 1, let. b et c, sont applicables par analogie.
 
-108
-
-Ordonnance sur les denrées alimentaires
-
 Art. 259
-
-817.02
 
 Dénomination spécifique
 
@@ -7745,6 +8379,8 @@ Indications complémentaires
 
 a.
 
+319
+
 dans le cas du concentré de jus de légumes: par le nombre de parties d’eau
 qu’il faut ajouter au concentré pour obtenir la densité initiale du jus; dans le
 cas des concentrés de jus de tomate, on peut aussi indiquer, en pour-cent
@@ -7752,17 +8388,28 @@ masse, la teneur minimale de la matière sèche provenant des tomates ou utilise
 1.
 «concentré simple»
 pour une teneur en matière sèche d’au moins
-12 pour cent masse
+12 % masse
 2.
 «concentré double»
 pour une teneur en matière sèche d’au moins
-24 pour cent masse
-3.
-«concentré triple»
-pour une teneur en matière sèche d’au moins
-36 pour cent masse;
+24 % masse
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+117
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+3.
 b.
+
+«concentré triple»
+
+pour une teneur en matière sèche d’au moins
+36 % masse;
 
 dans le cas du jus de légumes dilué: par la proportion de jus de légumes, en
 pour-cent masse, dans le produit fini, à proximité de la dénomination spécifique.
@@ -7771,9 +8418,10 @@ pour-cent masse, dans le produit fini, à proximité de la dénomination spécif
 
 mates» ou «concentré de tomates».
 
-Chapitre 27:
+Chapitre 27
 Confiture, gelée, marmelade, crème de marrons, produit à tartiner
-Section 1: Définitions
+Section 1
+Définitions
 Art. 261
 
 Confitures et gelées
@@ -7781,13 +8429,6 @@ Confitures et gelées
 1 La confiture est une denrée alimentaire obtenue par cuisson de fruits ou d’autres
 
 parties de plantes appropriées avec des sucres.
-
-109
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 2 La gelée est du jus de fruits cuit avec des sucres ou une décoction de fruits ou de
 
 parties de fruits traitée de la même façon, qui prend une consistance gélifiée à température ordinaire. Les fruits qui ne se transforment pas en gelée peuvent être additionnés de jus de pomme uniquement dans la mesure nécessaire pour obtenir la consistance voulue.
@@ -7812,8 +8453,7 @@ traits aqueux d’une seule ou de plusieurs sortes de fruits.
 2 La gelée extra est un mélange suffisamment gélifié de sucres et de jus ou d’extraits
 
 aqueux d’une seule ou de plusieurs sortes de fruits. Il n’est pas permis d’utiliser des
-pommes, des poires, des prunes à noyau adhérent, des melons, des pastèques, du
-raisin, des courges, des concombres, ni des tomates.
+pommes, des poires, des prunes à noyau adhérent, des melons, des pastèques, du raisin, des courges, des concombres, ni des tomates.
 Art. 264
 
 Marmelade, marmelade-gelée
@@ -7821,6 +8461,13 @@ Marmelade, marmelade-gelée
 1 La marmelade est un mélange de sucres et de pulpe, de purée, de jus, d’extraits
 
 aqueux ou d’écorce d’agrumes, porté à la consistance gélifiée appropriée.
+
+118
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 2 La marmelade-gelée est de la marmelade dont on a retiré la totalité des matières
 
 insolubles, excepté d’éventuelles faibles quantités d’écorce finement coupée.
@@ -7830,42 +8477,30 @@ Crème de marrons
 
 La crème de marrons (purée de marrons) est un mélange de sucres et de purée de
 marrons de Castanea sativa, porté à la consistance appropriée.
-Art. 266211
+Art. 266320
 
 Produit à tartiner
 
 Le produit à tartiner est une denrée alimentaire obtenue à partir d’ingrédients tels
-que purée de fruits, concentré de jus de fruits ou pâte de noix et qui, par sa consistance, se prête à être étendue sur du pain. Ne sont pas considérés comme tels le
-beurre, la margarine, la minarine, les produits à tartiner, les produits à tartiner à base
-
-211
-
-110
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-de produits laitiers, la confiture, la gelée, la marmelade, la marmelade-gelée et la
-marmelade de boulangerie.
-Art. 266a212
+que purée de fruits, concentré de jus de fruits ou pâte de noix et qui, par sa consistance, se prête à être étendue sur du pain. Ne sont pas considérées comme tel les
+denrées alimentaires par ailleurs décrites dans la présente ordonnance sous une dénomination spécifique.321
+Art. 266a322
 
 Marmelade de boulangerie
 
 La marmelade de boulangerie est une pâte à base de fruits ou une préparation à base
 de fruits et d’autres ingrédients, qui se prête au fourrage des articles de boulangerie
 ou de pâtisserie.
-Art. 266b213
+Art. 266b323
 
 Confiture de lait
 
-La confiture de lait est une pâte onctueuse obtenue par condensation de lait et de
-sucre, et dont la saveur rappelle le caramel.
+La confiture de lait est une pâte onctueuse obtenue par condensation de lait et de sucre, et dont la saveur rappelle le caramel.
 
-Section 2: Exigences minimales et caractéristiques de composition
+Section 2
+
+Exigences minimales et caractéristiques de composition
+
 Art. 267
 
 Confiture simple et gelée simple
@@ -7886,7 +8521,23 @@ c.
 
 la pomme cajou: 160 g;
 
+320
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+321 Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 457).
+322 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108). Nouvelle teneur selon le
+ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
+323 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+119
+
+817.02
 d.
+
+Police des denrées alimentaires et de divers objets usuels
 
 les fruits de la passion: 60 g.
 
@@ -7917,20 +8568,6 @@ d.
 les fruits de la passion: 80 g.
 
 2 L’art. 267, al. 2, est applicable par analogie.
-
-212
-
-Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108). Nouvelle teneur selon le
-ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
-213 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-111
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 3 La confiture de cynorhodons extra peut être préparée entièrement ou partiellement
 
 à partir de purée de cynorhodons.
@@ -7955,7 +8592,7 @@ Ingrédients admis
 ingrédients suivants:
 a.
 
-eau de boisson;
+eau potable;
 
 b.
 
@@ -7965,27 +8602,31 @@ c.
 
 miel, mélasse ou sucre brun;
 
-d.
-
-spiritueux, vin et vin de liqueur, noix, noisettes, amandes, miel, herbes aromatiques, épices;
-
+d.324 spiritueux, vin et vin de liqueur, noix, noisettes, amandes, herbes aromatiques, épices;
 e.
 
 tout autre ingrédient pour autant qu’il modifie la saveur du produit.
 
 2 Peuvent en outre être additionnés les ingrédients suivants:
 
+324
+
+120
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
+
 a.
 
-produits contenant de la pectine, obtenus à partir de marc de pommes séchées, d’écorces séchées d’agrumes ou d’un mélange des deux, par traitement à l’acide dilué, suivi d’une neutralisation partielle avec des sels de sodium ou de potassium: dans tous les produits définis aux art. 262 à 264;
+817.02
 
-b.
+produits contenant de la pectine, obtenus à partir de marc de pommes
+séchées, d’écorces séchées d’agrumes ou d’un mélange des deux, par traitement à l’acide dilué, suivi d’une neutralisation partielle avec des sels de
+sodium ou de potassium: dans tous les produits définis aux art. 262 à 264;
 
-vanille et extraits de vanille:
-1. dans la confiture extra, la confiture simple, la confiture, la gelée extra,
-la gelée simple et la gelée, lorsqu’elles sont obtenues à partir de pommes, de coings ou de cynorhodons;
-2. dans la crème de marrons;
-
+b.325 vanille et extraits de vanille: dans les produits définis aux art. 261 à 265;
 c.
 
 écorces d’agrumes et feuilles de Pelargonium odoratissimum: dans la confiture extra, dans la confiture simple, la gelée extra et la gelée simple, lorsqu’elles sont obtenues à partir de coings;
@@ -8000,12 +8641,6 @@ e.
 jus de betterave rouge: dans la confiture simple et la gelée simple obtenues à
 partir de fraises, de groseilles à maquereau, de groseilles rouges ou de prunes;
 
-112
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 f.
 
 jus de fruits rouges: dans la confiture extra et la confiture simple obtenues à
@@ -8016,7 +8651,10 @@ g.
 
 jus de fruits: dans la confiture simple.
 
-Section 3: Traitement et conservation des matières premières
+Section 3
+
+Traitement et conservation des matières premières
+
 Art. 272
 1 Les fruits, la pulpe de fruits, la purée de fruits, les écorces d’agrumes et les extraits
 
@@ -8040,7 +8678,20 @@ traitements de déshydratation autres que la lyophilisation.
 3 Les écorces d’agrumes peuvent être conservées dans de la saumure.
 4 Le gingembre peut être séché ou conservé dans du sirop.
 
-Section 4: Etiquetage
+325
+
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+
+121
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 4
+
+Etiquetage
+
 Art. 273
 
 Dénomination spécifique
@@ -8065,21 +8716,17 @@ de l’eau utilisée pour la préparation des extraits aqueux;
 
 b.
 
-par la mention «teneur totale en sucres: ... g par 100 g», le chiffre indiqué représentant la valeur réfractométrique du produit fini, déterminée à 20 C,
-moyennant une tolérance de plus ou moins 3 pour cent masse;
+par la mention «teneur totale en sucres: ... g par 100 g», le chiffre indiqué
+représentant la valeur réfractométrique du produit fini, déterminée à 20 °C,
+moyennant une tolérance de plus ou moins 3 % masse;
 
-113
-
-817.02
 c.
 
-Police des denrées alimentaires et de divers objets usuels
-
 par une mention telle que «à conserver au frais après ouverture», pour les
-produits dont la teneur en matière sèche soluble est inférieure à 63 pour cent
-masse; on peut omettre cette mention pour les produits en petits emballages
-dont le contenu est normalement consommé en une fois ainsi que pour les
-produits auxquels des agents conservateurs ont été ajoutés.
+produits dont la teneur en matière sèche soluble est inférieure à 63 % masse;
+on peut omettre cette mention pour les produits en petits emballages dont le
+contenu est normalement consommé en une fois ainsi que pour les produits
+auxquels des agents conservateurs ont été ajoutés.
 
 2 Dans la liste des ingrédients et des additifs, il y a lieu de mentionner:
 
@@ -8100,11 +8747,18 @@ de prunes: sous la désignation «jus de betterave rouge pour renforcer la color
 ingrédients et des additifs peut être remplacée par la mention «plusieurs fruits», l’indication du nombre de fruits utilisés ou la mention «fruits».
 4 Les confitures obtenues entièrement ou partiellement à partir de fruits séchés doivent porter une dénomination correspondante.
 
-Chapitre 28:
+122
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Chapitre 28
 Eau potable, eau de source, eau minérale naturelle,
-eau minérale artificielle et eau gazeuse214
-Section 1: Eau potable215
-Art. 275216
+eau minérale artificielle et eau gazeuse326
+Section 1
+Eau potable327
+Art. 275328
 
 Définition
 
@@ -8115,23 +8769,7 @@ d’objets entrant en contact avec les denrées alimentaires.
 2 Toute eau utilisée par une entreprise pour fabriquer, traiter ou conserver des pro-
 
 duits et des substances destinées à la consommation humaine doit être potable lorsque la qualité de l’eau est déterminante pour la salubrité du produit fini.
-
-214
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-215 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-216 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-114
-
-Ordonnance sur les denrées alimentaires
-
-Art. 275a217
-
-817.02
+Art. 275a329
 
 Exigences minimales
 
@@ -8155,13 +8793,37 @@ c.
 
 lorsque son goût, son odeur et son aspect sont irréprochables.
 
-Art. 275b218
+Art. 275b330
 
 Glace et vapeur d’eau
 
 La glace et la vapeur d’eau utilisées aux fins visées à l’art. 275 doivent être obtenues
 à partir d’eau potable.
-Art. 275c219
+
+326
+327
+328
+329
+330
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+123
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Art. 275c331
 
 Etiquetage
 
@@ -8177,7 +8839,7 @@ b.
 
 une quelconque revendication relative à la santé.
 
-Art. 275d220
+Art. 275d332
 
 Information
 
@@ -8185,39 +8847,20 @@ Tout distributeur d’eau potable doit informer les consommateurs de la qualité
 l’eau distribuée au moins une fois par année de manière exhaustive.
 Art. 276
 
-Ouvrages, produits et procédés pour eau de boisson
+Ouvrages, produits et procédés pour eau potable
 
 1 Quiconque entend établir, agrandir ou modifier des installations d’alimentation en
 
-eau (ouvrages de captage ou de traitement, de transport, de stockage ou de distribution d’eau de boisson remise à des tiers) doit l’annoncer préalablement à l’autorité
-cantonale compétente.
-
-217
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-218 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-219 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-220 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-115
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
+eau (ouvrages de captage ou de traitement, de transport, de stockage ou de distribution d’eau potable remise à des tiers) doit l’annoncer préalablement à l’autorité cantonale compétente.
 2 Les ouvrages, appareils et installations doivent être aménagés, exploités, agrandis
 
 ou modifiés conformément aux règles reconnues de la technique. L’exploitant est
 tenu de les faire contrôler et entretenir régulièrement par du personnel spécialement
-qualifié.221
+qualifié.333
 3 Les ouvrages, appareils, installations et procédés servant au traitement de l’eau
 
 destinée à la consommation humaine ne peuvent être exploités que si l’eau traitée
-répond en tout temps aux critères fixés à l’art. 275a.222
+répond en tout temps aux critères fixés à l’art. 275a.334
 4 Doivent être autorisés par l’office:
 
 a.
@@ -8230,64 +8873,87 @@ les substances chimiques ajoutées à l’eau lors de son traitement;
 
 c.
 
-les procédés servant au traitement de l’eau.223
+les procédés servant au traitement de l’eau.335
 
-Section 2:
+331
+332
+333
+334
+335
 
-Eau de source224
+124
 
-Art. 277
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+Section 2
+
+Eau de source336
+
+Art. 277337
 
 Définition
+
+817.02
 
 Par eau de source, on entend de l’eau potable conditionnée directement à la source,
 non traitée ou seulement traitée au moyen des procédés admis pour l’eau minérale
 naturelle.
-Art. 278
+Art. 278338
 
 Exigences minimales et critères de composition
 
 1 Lors de sa remise au consommateur, l’eau de source doit remplir les critères de
 
-pureté applicables à l’eau potable. Elle doit de plus satisfaire aux exigences en matière d’hygiène valables pour l’eau minérale naturelle.
+pureté applicables à l’eau potable. Elle doit de plus satisfaire aux exigences en
+matière d’hygiène valables pour l’eau minérale naturelle.
 2 L’eau de source ne doit être soumise à aucun traitement et ne doit faire l’objet
 
 d’aucune adjonction. Sont exceptés les procédés visés à l’art. 281, al. 2.
 3 Les art. 285 et 286 sont applicables par analogie à l’eau de source.
 
-Art. 278a
+Art. 278a339
 
 Etiquetage
 
 1 La dénomination spécifique de l’eau de source est «eau de source».
 2 Le nom de la source et le nom du lieu de son exploitation doivent figurer en plus
 des indications visées à l’art. 22. L’art. 283, al. 3 et 5 à 7, s’applique également à
-
-221
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-222 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-223 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-224 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-116
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 l’eau de source. La dénomination «eau de source avec adjonction de gaz carbonique» est autorisée lorsque du dioxyde de carbone a été ajouté à l’eau de source.
 3 Sont interdites, pour l’eau de source, toute indication et toute présentation suscep-
 
 tibles de créer une confusion avec une eau minérale naturelle. Il en va de même pour
 les illustrations, les dénominations de fantaisie, les marques de fabrique ou de commerce et le matériel publicitaire. Sont notamment interdites la mention «eau minérale» ainsi que toute mention similaire comportant le terme «minéral(e)».
 
-Section 3: 225 Eau minérale naturelle
-Art. 279226
+336
+
+Tit. introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+337 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+338 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+339 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+125
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 3 340 Eau minérale naturelle
+Art. 279341
 
 Définition et champ d’application
 
@@ -8331,24 +8997,11 @@ Traitements admis et exigences de pureté
 1 L’eau minérale naturelle ne doit subir aucun traitement ni aucune adjonction.
 2 En dérogation à l’al. 1, sont permis:
 
-225
-226
-
-Anciennement section 2.
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-117
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 a.
 
-la décantation et la filtration, éventuellement après aération avec de l’air hygiéniquement irréprochable, en vue d’éliminer des composants indésirables
-ou d’en diminuer la quantité, pour autant que l’eau minérale naturelle ne soit
-pas modifiée dans ses composants essentiels;
+la décantation et la filtration, éventuellement après aération avec de l’air
+hygiéniquement irréprochable, en vue d’éliminer des composants indésirables ou d’en diminuer la quantité, pour autant que l’eau minérale naturelle ne
+soit pas modifiée dans ses composants essentiels;
 
 b.
 
@@ -8363,13 +9016,31 @@ d.
 
 d’autres traitements:
 1. s’ils sont impérativement nécessaires,
-2. s’ils ne modifient pas l’eau minérale naturelle dans ses composants essentiels, et
-3. s’ils ne servent pas à améliorer la qualité hygiénique d’une eau minérale
+
+340
+341
+
+126
+
+Anciennement section 2 et avant l’art. 278.
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+2.
+3.
+
+817.02
+
+s’ils ne modifient pas l’eau minérale naturelle dans ses composants
+essentiels, et
+s’ils ne servent pas à améliorer la qualité hygiénique d’une eau minérale
 naturelle qui n’est pas irréprochable à la source.
 
 3 Lors de sa remise au consommateur, l’eau minérale naturelle doit satisfaire au
 
-moins aux exigences de pureté applicables à l’eau de boisson.
+moins aux exigences de pureté applicables à l’eau potable.
 Art. 282
 
 Dénomination spécifique
@@ -8416,10 +9087,6 @@ d.
 
 «sodique» si la teneur en sodium dépasse 200 mg par litre;
 
-118
-
-Ordonnance sur les denrées alimentaires
-
 e.
 
 «calcique» si la teneur en calcium dépasse 150 mg par litre;
@@ -8427,8 +9094,6 @@ e.
 f.
 
 «magnésienne» si la teneur en magnésium dépasse 50 mg par litre;
-
-817.02
 
 g.
 
@@ -8449,6 +9114,11 @@ k.
 l.
 
 «chlorurée» si la teneur en chlorure dépasse 200 mg par litre;
+127
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 m. «acidulée» ou «de source acidulée» si la teneur en dioxyde de carbone libre
 propre à la source dépasse 250 mg par litre;
@@ -8459,7 +9129,8 @@ dépasse 6500 mg par litre;
 
 o.
 
-«contient peu de gaz carbonique» si la teneur en dioxyde de carbone ne dépasse pas 4000 mg par litre;
+«contient peu de gaz carbonique» si la teneur en dioxyde de carbone ne
+dépasse pas 4000 mg par litre;
 
 p.
 
@@ -8472,7 +9143,7 @@ Indications complémentaires
 1 Sur les récipients, les indications exigées par l’art. 22, al. 1, doivent être complé-
 
 tées par la mention du lieu d’émergence de la source.
-2 La liste des ingrédients (art. 28) doit être remplacée:227
+2 La liste des ingrédients (art. 28) doit être remplacée:342
 
 a.
 
@@ -8484,8 +9155,7 @@ par la mention: «composition conforme aux résultats de l’analyse officiellem
 
 3 Lorsqu’une eau minérale naturelle est aérée selon l’art. 281, al. 2, let. a, ou soumise
 
-à un traitement selon la let. d du même article, la nature du traitement doit être
-indiquée.
+à un traitement selon la let. d du même article, la nature du traitement doit être indiquée.
 4 Lorsque de l’eau minérale naturelle présentant des différences importantes dans la
 
 minéralisation totale ou dans le type de minéralisation est exploitée à plusieurs sources d’un même lieu et mise sur le marché, on indiquera en plus le nom de la source.
@@ -8494,18 +9164,6 @@ minéralisation totale ou dans le type de minéralisation est exploitée à plus
 
 minérale portent une dénomination de fantaisie, le lieu ou le nom de la source doit
 être inscrit en caractères au moins aussi grands et aussi visibles que ceux de la dénomination de fantaisie. La même règle s’applique à la publicité.
-
-227
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-119
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 7 Les dispositions concernant l’étiquetage nutritionnel (art. 36) ne sont pas applica-
 
 bles.
@@ -8515,8 +9173,20 @@ Mentions de propriétés particulières
 
 La mention «convient à une alimentation pauvre en sodium» est permise si la teneur
 en sodium est inférieure à 20 mg par litre. D’autres mentions du même genre sont
-permises pour autant que la preuve d’une action physiologique particulière par rapport à de l’eau de boisson normale soit clairement établie.
+permises pour autant que la preuve d’une action physiologique particulière par rapport à de l’eau potable normale soit clairement établie.
+
+342
+
+128
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 285
+
+817.02
 
 Captage et embouteillage
 
@@ -8548,28 +9218,32 @@ Importations
 Les eaux minérales naturelles étrangères ne peuvent être remises au consommateur
 en Suisse que si l’autorité compétente du pays de provenance certifie qu’elles satisfont aux dispositions des art. 279 à 281, 285, al. 2 à 4 et 286.
 
-120
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Section 4:228 Eau minérale artificielle
+Section 4343 Eau minérale artificielle
 Art. 288
 
 Définition
 
-L’eau minérale artificielle est de l’eau de boisson additionnée d’eau minérale naturelle, d’eau-mère, de sels naturels de source ou d’imitations de tels mélanges salins.
-Une eau minérale naturelle additionnée de sels minéraux est également considérée
+L’eau minérale artificielle est de l’eau potable additionnée d’eau minérale naturelle,
+d’eau-mère, de sels naturels de source ou d’imitations de tels mélanges salins. Une
+eau minérale naturelle additionnée de sels minéraux est également considérée
 comme de l’eau minérale artificielle.
+
+343
+
+Anciennement section 3.
+
+129
+
+817.02
 Art. 289
+
+Police des denrées alimentaires et de divers objets usuels
 
 Exigences minimales et caractéristiques de composition
 
 1 Lors de sa remise au consommateur, l’eau minérale artificielle doit satisfaire aux
 
-exigences de pureté applicables à l’eau de boisson. En outre, elle doit satisfaire aux
-exigences en matière d’hygiène fixées par le DFI pour les eaux minérales naturelles.
+exigences de pureté applicables à l’eau potable. En outre, elle doit satisfaire aux exigences en matière d’hygiène fixées par le DFI pour les eaux minérales naturelles.
 2 Il est permis d’additionner l’eau minérale artificielle uniquement de sels purs de
 
 sodium, de potassium, de calcium ou de magnésium des acides carbonique, chlorhydrique ou sulfurique, à l’exception des hydrogénosulfates. L’addition de dioxyde
@@ -8589,7 +9263,7 @@ Indications complémentaires
 
 bone par litre, une mention telle que «contient du gaz carbonique» doit figurer à
 proximité de la dénomination spécifique.
-2 L’art. 275c est applicable par analogie.229
+2 L’art. 275c est applicable par analogie.344
 
 Art. 292
 
@@ -8597,43 +9271,48 @@ Poudre pour la préparation d’eaux minérales artificielles
 
 1 La poudre pour la préparation d’eaux minérales artificielles est de la poudre per-
 
-mettant d’obtenir une eau minérale artificielle par dissolution dans de l’eau de boisson, selon le mode d’emploi.
+mettant d’obtenir une eau minérale artificielle par dissolution dans de l’eau potable,
+selon le mode d’emploi.
 2 Elle
 
 peut contenir de l’hydrogénocarbonate de sodium ou de potassium et de
 l’acide citrique ou tartrique permettant de produire du dioxyde de carbone. Pour le
 surplus, elle doit satisfaire aux exigences fixées à l’art. 289, al. 2.
 
-228
-229
+3 L’art. 275c est applicable par analogie.345
 
-Anciennement section 3.
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-121
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-3 L’art. 275c est applicable par analogie.230
-
-Section 5:231 Eau gazeuse
+Section 5346 Eau gazeuse
 Art. 293
 
 Eau gazeuse
 
-1 L’eau gazeuse est de l’eau de boisson additionnée de dioxyde de carbone. La te-
+1 L’eau gazeuse est de l’eau potable additionnée de dioxyde de carbone. La teneur en
 
-neur en dioxyde de carbone doit être d’au moins 4 g par litre.
+dioxyde de carbone doit être d’au moins 4 g par litre.
+
+344
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+345 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+346 Anciennement section 4.
+
+130
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 2 Lors de sa remise au consommateur, l’eau gazeuse doit satisfaire aux exigences de
 
-pureté applicables à l’eau de boisson.
-3 La dénomination spécifique est «eau gazeuse», «eau de boisson gazeuse» ou «si-
+pureté applicables à l’eau potable.
+3 La
 
-phon».
-4 L’art. 275c est applicable par analogie.232
+dénomination spécifique est «eau gazeuse», «eau potable gazeuse» ou
+«siphon».
+
+4 L’art. 275c est applicable par analogie.347
 
 Art. 294
 
@@ -8642,16 +9321,17 @@ Poudre pour la préparation d’eau gazeuse
 1 La poudre pour la préparation d’eau gazeuse est de la poudre à base d’hydrogéno-
 
 carbonate de sodium ou de potassium et d’acide citrique ou tartrique, permettant
-d’obtenir une eau gazeuse par dissolution dans de l’eau de boisson, selon le mode
+d’obtenir une eau gazeuse par dissolution dans de l’eau potable, selon le mode
 d’emploi.
-2 L’art. 275c est applicable par analogie.233
+2 L’art. 275c est applicable par analogie.348
 
-Chapitre 29: Vermouth sans alcool, bitter, cidre, bière sans alcool
-Section 1: Vermouth sans alcool
+Chapitre 29 Vermouth sans alcool, bitter, cidre, bière sans alcool
+Section 1
+Vermouth sans alcool
 Art. 295
 1 Le vermouth sans alcool est une boisson préparée à partir d’eau potable, de sucres,
 
-d’extrait d’Artemisia et éventuellement d’autres plantes ou parties de plantes aromatiques.234
+d’extrait d’Artemisia et éventuellement d’autres plantes ou parties de plantes aromatiques.349
 2 Il doit satisfaire aux exigences minimales suivantes:
 
 a.
@@ -8660,44 +9340,40 @@ la teneur en extrait exempt de sucre doit être d’au moins 10 g par litre;
 
 b.
 
-la teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+la teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
 
-230
-231
-232
-233
-234
+Section 2
 
-122
+Vermouth sans alcool dilué
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Anciennement section 4.
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Section 2: Vermouth sans alcool dilué
 Art. 296
 
 Définition
 
 Le vermouth sans alcool dilué est une boisson prête à la consommation, préparée à
-partir de vermouth sans alcool (art. 295) diluée dans de l’eau de boisson ou de l’eau
-minérale naturelle.
+partir de vermouth sans alcool (art. 295) diluée dans de l’eau potable ou de l’eau minérale naturelle.
+
+347
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+348 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+349 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+131
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Art. 297
 
 Exigences minimales et caractéristiques de composition
 
 1 La teneur en extrait exempt de sucre doit être d’au moins 2 g par litre.
-2 La teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+2 La teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
 3 Le vermouth sans alcool dilué peut être additionné de dioxyde de carbone.
 
 Art. 298
@@ -8718,12 +9394,15 @@ Indications complémentaires
 Si le vermouth sans alcool dilué a été additionné de plus de 2 g de dioxyde de carbone par litre, une mention telle que «contient du gaz carbonique» doit figurer à
 proximité de la dénomination spécifique.
 
-Section 3: Bitter sans alcool
-Art. 300
-1 Le bitter sans alcool est une boisson préparée à partir d’eau de boisson et d’extraits
+Section 3
 
-de plantes ou de parties de plantes amères et aromatiques. Il est permis d’y ajouter
-des épices, des huiles essentielles, des arômes naturels et des sucres.
+Bitter sans alcool
+
+Art. 300
+1 Le bitter sans alcool est une boisson préparée à partir d’eau potable et d’extraits de
+
+plantes ou de parties de plantes amères et aromatiques. Il est permis d’y ajouter des
+épices, des huiles essentielles, des arômes naturels et des sucres.
 2 Il doit satisfaire aux exigences minimales suivantes:
 
 a.
@@ -8732,28 +9411,31 @@ la teneur en extrait exempt de sucre doit être d’au moins 10 g par litre;
 
 b.
 
-la teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+la teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
 
-123
+Section 4
 
-817.02
+Bitter sans alcool dilué
 
-Police des denrées alimentaires et de divers objets usuels
-
-Section 4: Bitter sans alcool dilué
 Art. 301
 
 Définition
 
 Le bitter sans alcool dilué est une boisson prête à la consommation, préparée à partir
-de bitter sans alcool (art. 300) dilué dans de l’eau de boisson ou de l’eau minérale
-naturelle.
+de bitter sans alcool (art. 300) dilué dans de l’eau potable ou de l’eau minérale naturelle.
 Art. 302
 
 Exigences minimales et caractéristiques de composition
 
 1 La teneur en extrait exempt de sucre doit être d’au moins 2 g par litre.
-2 La teneur en alcool éthylique ne doit pas dépasser 0,5 pour cent volume.
+2 La teneur en alcool éthylique ne doit pas dépasser 0,5 % volume.
+
+132
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 3 Le bitter sans alcool dilué peut être additionné de dioxyde de carbone.
 
 Art. 303
@@ -8775,7 +9457,10 @@ Si le bitter sans alcool dilué a été additionné de plus de 2 g de dioxyde de
 par litre, une mention telle que «contient du gaz carbonique» doit figurer à proximité
 de la dénomination spécifique.
 
-Section 5: Cidre sans alcool
+Section 5
+
+Cidre sans alcool
+
 Art. 305
 
 Définition
@@ -8786,9 +9471,9 @@ Art. 306
 
 Exigences minimales et caractéristiques de composition
 
-1 La teneur en alcool éthylique du cidre sans alcool ne doit pas dépasser 0,5 pour
+1 La teneur en alcool éthylique du cidre sans alcool ne doit pas dépasser 0,5 % vo-
 
-cent volume.
+lume.
 2 Le cidre sans alcool peut être additionné de dioxyde de carbone.
 3 Il est permis de l’additionner de jus de pomme, de jus de poire ou de leurs concen-
 
@@ -8796,14 +9481,7 @@ trés sous forme pure ou ramenés à leur concentration initiale par dilution.
 4 Les composants volatils naturels soustraits au cidre sans alcool peuvent lui être
 
 rajoutés en quantité équivalente à la teneur initiale.
-
-124
-
-Ordonnance sur les denrées alimentaires
-
 Art. 307
-
-817.02
 
 Dénomination spécifique
 
@@ -8816,12 +9494,21 @@ Si le cidre sans alcool a été additionné de plus de 2 g de dioxyde de carbone
 une mention telle que «contient du gaz carbonique» doit figurer à proximité de la
 dénomination spécifique.
 
-Section 6: Bière sans alcool
+133
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 6
+
+Bière sans alcool
+
 Art. 309
 1 La bière sans alcool est une bière (art. 394) dont on a retiré l’alcool ou dont le moût
 
 a subi une fermentation empêchant la production d’alcool. Elle peut être fabriquée
-par reconstitution à partir d’un concentré.235
+par reconstitution à partir d’un concentré.350
 2 Elle doit satisfaire aux exigences minimales suivantes:
 
 a.
@@ -8836,8 +9523,8 @@ l’art. 395 est applicable par analogie.
 
 «bière désalcoolisée».
 
-Chapitre 30: Café, succédanés du café
-Section 1:
+Chapitre 30 Café, succédanés du café
+Section 1
 Définitions, exigences minimales et caractéristiques de composition
 Art. 310
 
@@ -8846,41 +9533,39 @@ Café vert
 1 On entend par café vert les fèves mûres du fruit du caféier (genre Coffea) débar-
 
 rassées complètement de leur coque et presque complètement de leur pellicule argentée.
-2 Le café vert ne doit pas contenir plus de 13 pour cent masse d’eau ni plus de 5 pour
-cent masse d’impuretés (fèves noires, fèves altérées ou endommagées, coques ou
-corps étrangers).
+2 Le café vert ne doit pas contenir plus de 13 % masse d’eau ni plus de 5 % masse
+d’impuretés (fèves noires, fèves altérées ou endommagées, coques ou corps étrangers).
 3 Il est permis de lisser ou de polir mécaniquement le café vert.
-
-235
-
-Phrase introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-125
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
 
 Art. 311
 
 Café torréfié
 
 1 Le café torréfié est du café vert grillé.
-2 Le café torréfié ne doit pas contenir plus de 1 pour cent masse de fèves carbonisées
+2 Le café torréfié ne doit pas contenir plus de 1 % masse de fèves carbonisées ni plus
+de 5 % masse d’eau.
+3 Le café torréfié doit fournir au moins 22 % masse d’extrait hydrosoluble par rap-
 
-ni plus de 5 pour cent masse d’eau.
-3 Le café torréfié doit fournir au moins 22 pour cent masse d’extrait hydrosoluble
-
-par rapport à la matière sèche.
+port à la matière sèche.
 Art. 312
 
 Café décaféiné
 
 1 Le café décaféiné (café sans caféine) est du café vert ou torréfié dont la teneur en
 
-caféine après torréfaction n’excède pas 0,1 pour cent masse par rapport à la matière
-sèche.
+caféine après torréfaction n’excède pas 0,1 % masse par rapport à la matière sèche.
+
+350
+
+134
+
+Phrase introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 2 Il n’est permis d’ajouter au café que des substances ayant été soustraites de façon
 
 indésirée lors de l’extraction. Les quantités ajoutées ne doivent pas excéder les
@@ -8889,15 +9574,15 @@ quantités extraites.
 
 a.
 
-13 pour cent masse dans le café vert décaféiné;
+13 % masse dans le café vert décaféiné;
 
 b.
 
-5 pour cent masse dans le café torréfié décaféiné.
+5 % masse dans le café torréfié décaféiné.
 
-4 Le café décaféiné doit fournir au moins 22 pour cent masse d’extrait hydrosoluble
+4 Le café décaféiné doit fournir au moins 22 % masse d’extrait hydrosoluble par
 
-par rapport à la matière sèche.
+rapport à la matière sèche.
 Art. 313
 
 Café traité
@@ -8913,39 +9598,46 @@ Art. 314
 
 Extrait de café
 
-1 L’extrait de café est l’extrait plus ou moins concentré obtenu exclusivement par ex-
+1 L’extrait de café (extrait de café soluble, café soluble, café instantané) est l’extrait
 
-traction aqueuse à partir de café torréfié. Outre les substances insolubles technologiquement inévitables, il ne doit contenir que les composants solubles et aromatiques
-du café. Les procédés d’hydrolyse avec adjonction d’acides ou de bases sont interdits.
+plus ou moins concentré obtenu exclusivement par extraction aqueuse à partir de
+café torréfié.351 Outre les substances insolubles technologiquement inévitables, il ne
+doit contenir que les composants solubles et aromatiques du café. Les procédés
+d’hydrolyse avec adjonction d’acides ou de bases sont interdits.
 2 La teneur en matière sèche provenant du café doit être:
 
 a.
 
-d’au moins 95 pour cent masse pour l’extrait de café sous forme solide
-(poudre, comprimés, etc.);
+d’au moins 95 % masse pour l’extrait de café sous forme solide (poudre,
+comprimés, etc.);
 
 b.
 
-de 70 à 85 pour cent masse pour l’extrait de café en pâte;
+de 70 à 85 % masse pour l’extrait de café en pâte;
 
 c.
 
-de 15 à 55 pour cent masse pour l’extrait de café sous forme liquide.
-
-126
-
-Ordonnance sur les denrées alimentaires
-
-817.02
+de 15 à 55 % masse pour l’extrait de café sous forme liquide.
 
 3 L’extrait de café sous forme solide ou en pâte ne doit pas contenir d’autres compo-
 
 sants que ceux provenant de l’extraction. L’extrait de café sous forme liquide ne doit
-pas contenir plus de 12 pour cent masse de sucres, torréfiés ou non torréfiés.
-4 L’extrait de café décaféiné ne doit pas contenir plus de 0,3 pour cent masse de ca-
+pas contenir plus de 12 % masse de sucres, torréfiés ou non torréfiés.
+4 L’extrait de café décaféiné ne doit pas contenir plus de 0,3 % masse de caféine par
 
-féine par rapport à la matière sèche.
+rapport à la matière sèche.
 5 L’art. 313 est applicable par analogie aux extraits de café traité.
+
+351
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+135
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 Art. 315
 
@@ -8956,31 +9648,31 @@ Succédanés du café, modificateurs du café
 torréfaction de parties de végétaux appropriées contenant de l’amidon ou des sucres,
 tels que la chicorée, les céréales, les fruits, le malt, les glands, ou par torréfaction de
 sucres ou de mélasse.
-2 Les succédanés du café et les modificateurs du café doivent contenir au moins 95
-pour cent masse de matière sèche.
+2 Les succédanés du café et les modificateurs du café doivent contenir au moins
 
+95 % masse de matière sèche.
 Art. 316
 
 Extrait de chicorée
 
-1 L’extrait de chicorée est l’extrait obtenu exclusivement par extraction aqueuse à
+1 L’extrait de chicorée (extrait de chicorée soluble, chicorée soluble, chicorée ins-
 
-partir de chicorée torréfiée. Les procédés d’hydrolyse avec adjonction d’acides ou de
-bases sont interdits.
+tantanée) est l’extrait obtenu exclusivement par extraction aqueuse à partir de chicorée torréfiée.352 Les procédés d’hydrolyse avec adjonction d’acides ou de bases sont
+interdits.
 2 La teneur en matière sèche provenant de la chicorée doit être:
 
 a.
 
-d’au moins 95 pour cent masse pour l’extrait de chicorée sous forme solide
-(poudre, comprimés, etc.);
+d’au moins 95 % masse pour l’extrait de chicorée sous forme solide (poudre,
+comprimés, etc.);
 
 b.
 
-de 70 à 85 pour cent masse pour l’extrait de chicorée en pâte;
+de 70 à 85 % masse pour l’extrait de chicorée en pâte;
 
 c.
 
-de 25 à 55 pour cent masse pour l’extrait de chicorée sous forme liquide.
+de 25 à 55 % masse pour l’extrait de chicorée sous forme liquide.
 
 3 L’extrait de chicorée sous forme solide ou en pâte ne doit pas contenir d’autres
 
@@ -8995,29 +9687,39 @@ Extraits d’autres succédanés du café
 
 ou avec du café, sont des produits solubles plus ou moins concentrés ou séchés, et
 obtenus par extraction aqueuse à partir des matières premières utilisées. Les procédés d’hydrolyse avec adjonction d’acides ou de bases sont interdits.
-2 Les extraits sous forme solide doivent contenir au moins 95 pour cent masse de
-matière sèche.
+2 Les extraits sous forme solide doivent contenir au moins 95 % masse de matière
 
-127
+sèche.
 
-817.02
+Section 2
 
-Police des denrées alimentaires et de divers objets usuels
+Etiquetage
 
-Section 2: Etiquetage
 Art. 318
 
 Dénomination spécifique
 
 La dénomination spécifique peut être complétée par la mention «concentré»:
+
+352
+
+136
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 a.
 
-pour l’extrait de café sous forme liquide: si sa teneur en matière sèche provenant du café dépasse 25 pour cent masse;
+pour l’extrait de café sous forme liquide: si sa teneur en matière sèche provenant du café dépasse 25 % masse;
 
 b.
 
 pour l’extrait de chicorée sous forme liquide: si sa teneur en matière sèche
-provenant de la chicorée dépasse 45 pour cent masse.
+provenant de la chicorée dépasse 45 % masse.
 
 Art. 319
 
@@ -9028,17 +9730,20 @@ Indications complémentaires
 doivent être complétées:
 a.
 
-pour les extraits correspondants: par la mention «décaféiné» ou «sans caféine»;
+pour les extraits correspondants: par la mention «décaféiné» ou «sans
+caféine»;
 
 b.
 
-pour l’extrait sous forme liquide ou en pâte: par la teneur minimale en matière sèche provenant du café ou des succédanés du café, exprimée en pourcent masse du produit fini;
+pour l’extrait sous forme liquide ou en pâte: par la teneur minimale en
+matière sèche provenant du café ou des succédanés du café, exprimée en
+pour-cent masse du produit fini;
 
-c.236 pour les extraits sous forme liquide provenant du café et pour les extraits de
+c.353 pour les extraits sous forme liquide provenant du café et pour les extraits de
 chicorée: par la mention «torréfié au sucre» si l’extrait a été obtenu à partir
 de matières premières torréfiées au sucre; si d’autres sucres sont utilisés, ils
 doivent être indiqués;
-d.237 par la mention «sucré», «conservé au sucre» ou «additionné de sucre» si du
+d.354 par la mention «sucré», «conservé au sucre» ou «additionné de sucre» si du
 sucre a été ajouté à la matière première après torréfaction; si d’autres sucres
 sont utilisés, ils doivent être indiqués.
 2 Dans le cas des mélanges de café et de succédanés du café, de même que dans le
@@ -9047,21 +9752,8 @@ cas des mélanges d’extraits de café et d’extraits de succédanés du café
 café du mélange de départ doit être indiquée en pour-cent masse sur l’emballage et
 dans les textes publicitaires.
 
-236
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-237 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-128
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-Chapitre 31: Thé, maté, plantes et fruits à infusion
-Section 1:
+Chapitre 31 Thé, maté, plantes et fruits à infusion
+Section 1
 Définitions, exigences minimales et caractéristiques de composition
 Art. 320
 
@@ -9071,14 +9763,26 @@ Thé
 
 bre à thé (Camellia sinensis L.) préparés selon le procédé usuel. Suivant son origine,
 le thé peut contenir de plus ou moins grandes quantités de pétioles des feuilles.
-2 La teneur en eau du thé ne doit pas dépasser 12 pour cent masse.
+2 La teneur en eau du thé ne doit pas dépasser 12 % masse.
 
+353
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+354 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+137
+
+817.02
 Art. 321
+
+Police des denrées alimentaires et de divers objets usuels
 
 Thé décaféiné
 
 Le thé décaféiné ou sans caféine est un thé dont la teneur en caféine ne dépasse pas
-0,1 pour cent masse.
+0,1 % masse.
 Art. 322
 
 Maté
@@ -9087,9 +9791,9 @@ Maté
 
 légèrement torréfiées et broyées, de certaines espèces appartenant au genre Ilex, en
 particulier Ilex paraguayensis.
-2 La teneur en eau du maté ne doit pas dépasser 10 pour cent masse.
-3 La teneur en caféine doit être d’au moins 0,6 pour cent masse.
-4 La teneur en extrait hydrosoluble doit être d’au moins 36 pour cent masse.
+2 La teneur en eau du maté ne doit pas dépasser 10 % masse.
+3 La teneur en caféine doit être d’au moins 0,6 % masse.
+4 La teneur en extrait hydrosoluble doit être d’au moins 36 % masse.
 5 Le maté torréfié doit satisfaire aux exigences applicables au maté.
 
 Art. 323
@@ -9113,60 +9817,63 @@ peau).
 permis d’utiliser des jus de fruits et de légumes ou des concentrés de ces jus pour les
 colorer.
 
-129
+Section 2
 
-817.02
+Etiquetage
 
-Police des denrées alimentaires et de divers objets usuels
-
-Section 2: Etiquetage
 Art. 324
 1 La dénomination spécifique d’un produit constitué d’un mélange de plusieurs plan-
 
 tes ou fruits à infusion doit être explicite (p. ex. «mélanges de plantes à infusion»). Il
 est permis d’indiquer les différentes plantes dans l’ordre décroissant de leur importance pondérale (p. ex. «menthe, citronnelle et pelure de pomme»).
-2 La dénomination spécifique des produits aromatisés à base de thé noir, de plantes à
 
-infusion ou de fruits à infusion est «thé aromatisé», «tisane aromatisée», «infusion
-aromatisée» ou «thé aromatisé aux fruits».238
-3 En dérogation à l’art. 20b, al. 2, la représentation graphique d’ingrédients est auto-
-
-risée pour les produits aromatisés à base de thé noir, de plantes à infusion ou de
-fruits à infusion, même si leurs propriétés organoleptiques sont obtenues essentiellement par adjonction d’arômes, pour autant que l’indication «à l’arôme de X» ou
-«au goût de X» (p. ex. «à l’arôme de fraise») figure dans le même champ visuel que
-la représentation graphique.239
-
-Chapitre 32: Guarana
-Art. 325
-1 Par guarana, on entend les graines de la liane Paullinia cupana var. sorbilis ayant
-
-une teneur en caféine d’au moins 3 pour cent masse. Les graines peuvent être décortiquées, séchées, torréfiées ou moulues.
-2 La teneur en eau de la poudre de guarana ne doit pas dépasser 10 pour cent masse.
-3 Une mention telle que «contient de la caféine» doit figurer à proximité de la déno-
-
-mination spécifique, et la teneur en caféine doit être indiquée en mg par 100 grammes.
-4 Dans le cas des denrées alimentaires qui contiennent du guarana comme ingrédient
-
-(p. ex. gomme à mâcher, articles de confiserie, barres). Une mention telle que «contient de la caféine» doit être indiquée si la teneur en caféine du produit dépasse 30
-mg par ration journalière.
-
-238
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-239 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-130
+138
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
-Chapitre 33:
+2 La dénomination spécifique des produits aromatisés à base de thé noir, de plantes à
+
+infusion ou de fruits à infusion est respectivement «thé aromatisé», «infusion aromatisée» ou «infusion aromatisée de fruits».355
+3 En dérogation à l’art. 20b, al. 2, la représentation graphique d’ingrédients est auto-
+
+risée pour les produits aromatisés à base de thé noir, de plantes à infusion ou de
+fruits à infusion, même si leurs propriétés organoleptiques sont obtenues essentiellement par adjonction d’arômes, pour autant que l’indication «à l’arôme de X» ou
+«au goût de X» (p. ex. «à l’arôme de fraise») figure dans le même champ visuel que
+la représentation graphique.356
+
+Chapitre 32 Guarana
+Art. 325
+1 Par guarana, on entend les graines de la liane Paullinia cupana var. sorbilis ayant
+
+une teneur en caféine d’au moins 3 pour cent masse. Les graines peuvent être décortiquées, séchées, torréfiées ou moulues.
+2 La teneur en eau de la poudre de guarana ne doit pas dépasser 10 % masse.
+3 Une mention telle que «contient de la caféine» doit figurer à proximité de la déno-
+
+mination spécifique, et la teneur en caféine doit être indiquée en mg par 100 grammes.
+4 Dans le cas des denrées alimentaires qui contiennent du guarana comme ingrédient
+
+(p. ex. gomme à mâcher, articles de confiserie, barres). Une mention telle que «contient de la caféine» doit être indiquée si la teneur en caféine du produit dépasse
+30 mg par ration journalière.
+
+355
+
+Introduit par le ch. I de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch.
+I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+356 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+139
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 33
 Boissons instantanées et boissons prêtes à la consommation
 à base d’ingrédients tels que le café, le thé, les plantes,
-les fruits ou le guarana240
+les fruits ou le guarana357
 Art. 326
 
 Définition
@@ -9174,8 +9881,7 @@ Définition
 Les boissons instantanées et les boissons prêtes à la consommation (ex. «ice tea»)
 sont des boissons à préparer ou prêtes à la consommation, à base d’ingrédients tels
 que le café, le succédané du café, le thé, le guarana, les plantes ou les fruits, ou de
-leurs extraits ou concentrés.241 On peut les additionner d’ingrédients tels que des
-sucres, de la maltodextrine, du lait en poudre ou du dioxyde de carbone.
+leurs extraits ou concentrés.358 On peut les additionner d’ingrédients tels que des sucres, de la maltodextrine, du lait en poudre ou du dioxyde de carbone.
 Art. 327
 
 Etiquetage
@@ -9188,14 +9894,15 @@ boire, en grammes par litre;
 
 b.
 
-une mention telle que «contient du gaz carbonique», à proximité de la dénomination spécifique, si le produit contient plus de 2 g de dioxyde de carbone par litre;
+une mention telle que «contient du gaz carbonique», à proximité de la
+dénomination spécifique, si le produit contient plus de 2 g de dioxyde de carbone par litre;
 
-c.242 une mention telle que «contient de la caféine», à proximité de la dénomination spécifique, si le produit contient plus de 30 mg de caféine par litre; en
+c.359 une mention telle que «contient de la caféine», à proximité de la dénomination spécifique, si le produit contient plus de 30 mg de caféine par litre; en
 sont exceptés les produits dont la dénomination spécifique comprend le
 terme thé ou café.
 
-Chapitre 34: Cacao, chocolat, autres produits à base de cacao
-Section 1:
+Chapitre 34 Cacao, chocolat, autres produits à base de cacao
+Section 1
 Définitions, exigences minimales et caractéristiques de composition
 Art. 328
 
@@ -9206,15 +9913,14 @@ Fèves de cacao, cacao en grains, cacao en pâte, beurre de cacao
 et séchées.
 2 Par cacao en grains, on entend les fèves de cacao, torréfiées ou non, nettoyées et
 
-décortiquées.243
-3 Le cacao en pâte est la pâte obtenue à partir de cacao en grains par un procédé mé-
+décortiquées.360
 
-canique et de laquelle aucune matière grasse naturelle n’a été retirée.
+357
+358
+359
+360
 
-240
-241
-242
-243
+140
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
@@ -9222,38 +9928,38 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-131
+Ordonnance sur les denrées alimentaires
 
 817.02
 
-Police des denrées alimentaires et de divers objets usuels
+3 Le cacao en pâte est la pâte obtenue à partir de cacao en grains par un procédé mé-
 
+canique et de laquelle aucune matière grasse naturelle n’a été retirée.
 4 Le beurre de cacao est la matière grasse obtenue à partir de fèves de cacao ou de
-parties de fèves de cacao.
 
+parties de fèves de cacao.
 Art. 329
 
 Cacao en poudre
 
 1 Le cacao en poudre (cacao) est le tourteau de cacao obtenu par pression hydrauli-
 
-que, transformé en poudre par un procédé mécanique et contenant au moins 20 pour
-cent masse de beurre de cacao et pas plus de 9 pour cent masse d’eau, rapportés au
-poids de la matière sèche.
+que, transformé en poudre par un procédé mécanique et contenant au moins 20 %
+masse de beurre de cacao et pas plus de 9 pour cent masse d’eau, rapportés au poids
+de la matière sèche.
 2 Le cacao maigre en poudre (cacao en poudre maigre, cacao pauvre en graisse ou
 
-maigre, cacao en poudre fortement dégraissé, cacao fortement dégraissé) est du cacao en poudre dont la teneur minimale en beurre de cacao est de 8 pour cent masse,
-rapportée au poids de la matière sèche.
+maigre, cacao en poudre fortement dégraissé, cacao fortement dégraissé) est du cacao en poudre dont la teneur minimale en beurre de cacao est de 8 % masse, rapportée au poids de la matière sèche.
 3 Le cacao sucré en poudre (cacao sucré, chocolat en poudre) est le produit obtenu
 par mélange de cacao en poudre et de sucres, et dont la teneur minimale en cacao en
-poudre est de 32 % masse.244
+poudre est de 32 % masse.361
 4 Le cacao sucré en poudre pauvre en graisse ou maigre (cacao sucré pauvre en
 
 graisse ou maigre, cacao sucré en poudre fortement dégraissé, cacao sucré fortement
 dégraissé) est du cacao en poudre obtenu par mélange de cacao maigre en poudre et
 de sucres, et dont la teneur minimale en cacao maigre en poudre est de 32 %
-masse.245
-Art. 330246
+masse.362
+Art. 330363
 
 Cacao de ménage sucré en poudre
 
@@ -9261,27 +9967,26 @@ Cacao de ménage sucré en poudre
 
 en poudre) est un produit obtenu par mélange de cacao en poudre et de sucres, et
 dont la teneur minimale en cacao en poudre est de 25 % masse.
-2 Le cacao de ménage sucré en poudre pauvre en graisse ou maigre (cacao de mé-
+2 Le cacao de ménage sucré en poudre pauvre en graisse ou maigre (cacao de
 
-nage sucré pauvre en graisse ou maigre, cacao de ménage sucré en poudre fortement
-dégraissé, cacao de ménage sucré fortement dégraissé) est un produit obtenu par
-mélange de cacao maigre en poudre et de sucres, et dont la teneur minimale en cacao
-maigre en poudre est de 25 % masse.
+ménage sucré pauvre en graisse ou maigre, cacao de ménage sucré en poudre fortement dégraissé, cacao de ménage sucré fortement dégraissé) est un produit obtenu
+par mélange de cacao maigre en poudre et de sucres, et dont la teneur minimale en
+cacao maigre en poudre est de 25 % masse.
 
-244
+361
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-245 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+362 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-246 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+363 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-132
+141
 
 817.02
 
-Ordonnance sur les denrées alimentaires
+Police des denrées alimentaires et de divers objets usuels
 
 Art. 331
 
@@ -9290,23 +9995,23 @@ Chocolat
 Le chocolat est une denrée alimentaire obtenue à partir de cacao en grains, de cacao
 en pâte, de cacao en poudre, de cacao maigre en poudre et de sucres, additionnée ou
 non de beurre de cacao, et qui possède les caractéristiques de composition suivantes
-(pourcentages calculés selon l’art. 349):247
+(pourcentages calculés selon l’art. 349):364
 a.
 
 matière sèche totale de cacao
 
-au moins 35 pour cent masse
+au moins 35 % masse
 
 b.
 
 matière sèche et dégraissée de
 cacao
 
-au moins 14 pour cent masse
+au moins 14 % masse
 
 beurre de cacao
 
-au moins 18 pour cent masse.
+au moins 18 %cent masse.
 
 c.
 
@@ -9316,27 +10021,27 @@ Chocolat de ménage
 
 Le chocolat de ménage est une denrée alimentaire obtenue à partir de cacao en
 grains, de cacao en pâte, de cacao en poudre ou de cacao maigre en poudre et de sucres, additionnée ou non de beurre de cacao, et qui possède les caractéristiques de
-composition suivantes (pourcentages calculés selon l’art. 349):248
+composition suivantes (pourcentages calculés selon l’art. 349):365
 a.
 
 matière sèche totale de cacao
 
-au moins 30 pour cent masse
+au moins 30 % masse
 
 b.
 
 matière sèche et dégraissée de
 cacao
 
-au moins 12 pour cent masse
+au moins 12 % masse
 
 beurre de cacao
 
-au moins 18 pour cent masse.
+au moins 18 % masse.
 
 c.
 
-Art. 333249
+Art. 333366
 
 Chocolat au lait
 
@@ -9352,11 +10057,10 @@ b.
 
 matière sèche lactique
 
-au moins 14 % masse de lait entier partiellement ou entièrement déshydraté, de
-lait partiellement ou entièrement écrémé,
-de crème partiellement ou entièrement
-déshydratée, de beurre ou de matière
-grasse lactique
+au moins 14 % masse de lait entier
+partiellement ou entièrement déshydraté, de lait partiellement ou entièrement écrémé, de crème partiellement
+ou entièrement déshydratée, de beurre
+ou de matière grasse lactique
 
 c.
 
@@ -9365,34 +10069,35 @@ de cacao
 
 au moins 2,5 % masse
 
+364
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+365 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+366 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+142
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
 d.
 
 matière grasse lactique
 
 au moins 3,5 % masse
 
-247
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-248 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-249 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-133
-
-817.02
-
 e.
 
-Police des denrées alimentaires et de divers objets usuels
-
 matière grasse totale
-au moins 25 % masse
 (beurre de cacao et MG lactique)
 
-Art. 334250
+au moins 25 % masse
+
+Art. 334367
 
 Chocolat de ménage au lait
 
@@ -9408,11 +10113,10 @@ b.
 
 matière sèche lactique
 
-au moins 20 % masse de lait entier partiellement ou entièrement déshydraté, de
-lait partiellement ou entièrement écrémé,
-de crème partiellement ou entièrement
-déshydratée, de beurre ou de matière
-grasse lactique
+au moins 20 % masse de lait entier
+partiellement ou entièrement déshydraté, de lait partiellement ou entièrement écrémé, de crème partiellement
+ou entièrement déshydratée, de beurre
+ou de matière grasse lactique
 
 c.
 
@@ -9430,15 +10134,16 @@ au moins 3,5 % masse
 e.
 
 matière grasse totale
-au moins 25 % masse
 (beurre de cacao et MG lactique)
+
+au moins 25 % masse
 
 Art. 335
 
 Chocolat au lait écrémé
 
 Le chocolat au lait écrémé est une denrée alimentaire obtenue à partir de cacao en
-grains, de cacao en pâte, de cacao en poudre ou de cacao maigre en poudre, de sucres et de lait écrémé (liquide ou déshydraté), additionnée ou non de beurre de cacao, et qui possède les caractéristiques de composition suivantes (pourcentages calculés selon l’art. 349):251
+grains, de cacao en pâte, de cacao en poudre ou de cacao maigre en poudre, de sucres et de lait écrémé (liquide ou déshydraté), additionnée ou non de beurre de cacao, et qui possède les caractéristiques de composition suivantes (pourcentages calculés selon l’art. 349):368
 a.
 
 matière sèche totale de cacao
@@ -9450,35 +10155,35 @@ lait
 
 c.
 
-...252
+...369
 
-250
+au moins 25 % masse; en cas
+d’addition de beurre de cacao, la part
+de cacao en pâte doit représenter au
+moins 10 % masse
+au moins 12,5 % masse
 
-au moins 25 pour cent masse; en cas
-d’addition de beurre de cacao, la part de
-cacao en pâte doit représenter au moins
-10 pour cent masse
-au moins 12,5 pour cent masse
+367
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-251 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+368 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-252 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+369 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 
-134
+143
 
 817.02
 
-Ordonnance sur les denrées alimentaires
+Police des denrées alimentaires et de divers objets usuels
 
-Art. 336253
+Art. 336370
 
 Chocolat à la crème
 
 Le chocolat à la crème est un chocolat au lait qui contient au moins 5,5 % masse de
 matière grasse lactique.
-Art. 337254
+Art. 337371
 
 Chocolat double-crème
 
@@ -9489,7 +10194,7 @@ Art. 338
 Chocolat granulé, chocolat en flocons
 
 Le chocolat granulé et le chocolat en flocons sont des chocolats sous forme de granules ou de flocons, dont la teneur minimale en matière sèche totale de cacao est de
-32 pour cent masse et celle en beurre de cacao de 12 pour cent masse.
+32 % masse et celle en beurre de cacao de 12 % masse.
 Art. 339
 
 Chocolat au lait granulé, chocolat au lait en flocons
@@ -9503,15 +10208,12 @@ matière sèche totale de cacao
 
 b.
 
-matière sèche d’origine lactique provenant des ingrédients
-énumérés à l’art. 333
+matière sèche d’origine
+lactique provenant des ingrédients énumérés à l’art. 333
 
-au moins 20 pour cent masse
-
-au moins 12 pour cent masse
 c.
 
-... 255
+... 372
 
 d.
 
@@ -9519,11 +10221,15 @@ matière grasse totale
 
 e.
 
-... 256.
+... 373.
+
+au moins 20 % masse
+
+au moins 12 % masse
 
 Art. 340
 
-au moins 12 pour cent masse
+au moins 12 % masse
 
 Chocolat aux noisettes gianduja
 
@@ -9534,49 +10240,49 @@ a.
 
 matière sèche totale de cacao
 
-au moins 32 pour cent masse (calculés
-sur la part de chocolat)
+au moins 32 % masse (calculés sur la
+part de chocolat)
 
 b.
 
 matière sèche et dégraissée de
 cacao
 
-au moins 8 pour cent masse (calculés
-sur la part de chocolat)
+au moins 8 % masse (calculés sur la
+part de chocolat)
 
-253
+370
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-254 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+371 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-255 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-256 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+372 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+373 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 
-135
+144
 
 817.02
 
-c.
+Ordonnance sur les denrées alimentaires
 
-Police des denrées alimentaires et de divers objets usuels
+c.
 
 noisettes finement broyées
 
-au moins 20 pour cent masse et au plus
-40 pour cent masse (calculés sur le produit fini).
+au moins 20 % masse et au plus 40 %
+masse (calculés sur le produit fini).
 
 2 Peuvent être ajoutés:
 
-a.257 du lait, du lait partiellement ou entièrement écrémé ou des composants de
-ces produits; le produit fini ne doit pas contenir plus de 5 % masse de matière sèche lactique;
+a.374 du lait, du lait partiellement ou entièrement écrémé ou des composants de
+ces produits; le produit fini ne doit pas contenir plus de 5 % masse de
+matière sèche lactique;
 b.
 
 des amandes, des noisettes et d’autres fruits à coque, entiers ou en morceaux,
 dans une proportion telle que le poids de ces ingrédients, y compris celui des
-noisettes finement broyées, ne dépasse pas 60 pour cent masse du poids du
-produit.
+noisettes finement broyées, ne dépasse pas 60 % masse du poids du produit.
 
 Art. 341
 
@@ -9590,21 +10296,20 @@ a.
 matière sèche totale d’origine
 lactique
 
-10 pour cent masse (calculés sur la part
-de chocolat)
+10 % masse (calculés sur la part de
+chocolat)
 
 b.
 
 noisettes finement broyées
 
-au moins 15 pour cent masse et au plus
-40 pour cent masse (calculés sur le produit fini).
+au moins 15 % masse et au plus 40 %
+masse (calculés sur le produit fini).
 
 2 Peuvent être ajoutés des amandes, des noisettes et d’autres fruits à coque, entiers
 
 ou en morceaux, dans une proportion telle que le poids de ces ingrédients, y compris
-celui des noisettes finement broyées, ne dépasse pas 60 pour cent masse du poids du
-produit.
+celui des noisettes finement broyées, ne dépasse pas 60 % masse du poids du produit.
 Art. 342
 
 Chocolat blanc
@@ -9612,53 +10317,53 @@ Chocolat blanc
 Le chocolat blanc est une denrée alimentaire obtenue à partir de beurre de cacao, de
 sucres, de lait et éventuellement de lait partiellement ou entièrement écrémé, ou de
 leurs composants, et qui possède les caractéristiques de composition suivantes
-(pourcentages calculés selon l’art. 349):258
+(pourcentages calculés selon l’art. 349):375
 a.
 
 beurre de cacao
 
-au moins 20 pour cent masse
+au moins 20 % masse
 
 b.
 
 matière sèche totale d’origine
 lactique provenant des ingrédients énumérés ci-dessus
 
-au moins 14 pour cent masse
-
-257
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-258 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-136
-
-817.02
-
-Ordonnance sur les denrées alimentaires
+au moins 14 % masse
 
 c.
 
 graisse de lait
 
+au moins 3,5 % masse
+
 d.
 
-...259.
+...376.
+
+374
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+375 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+376 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+
+145
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 Art. 343
-
-au moins 3,5 pour cent masse
 
 Chocolat de couverture
 
 Le chocolat de couverture (couverture) est du chocolat dont la teneur minimale en
-beurre de cacao est de 31 pour cent masse et celle en matière sèche et dégraissée de
-cacao de 2,5 pour cent masse. S’il est désigné comme «chocolat de couverture de
-couleur foncée», sa teneur minimale en beurre de cacao doit être de 31 pour cent
-masse et sa teneur minimale en matière sèche et dégraissée de cacao de 16 pour cent
-masse.
+beurre de cacao est de 31 % masse et celle en matière sèche et dégraissée de cacao
+de 2,5 % masse. S’il est désigné comme «chocolat de couverture de couleur foncée»,
+sa teneur minimale en beurre de cacao doit être de 31 % masse et sa teneur minimale
+en matière sèche et dégraissée de cacao de 16 % masse.
 Art. 344
 
 Chocolat de couverture au lait
@@ -9670,7 +10375,7 @@ Art. 345
 Chocolat blanc de couverture
 
 Le chocolat blanc de couverture (couverture blanche) est du chocolat blanc dont la
-teneur minimale en matière grasse est de 31 pour cent masse.
+teneur minimale en matière grasse est de 31 % masse.
 Art. 346
 
 Chocolat fourré
@@ -9678,21 +10383,16 @@ Chocolat fourré
 1 Le chocolat fourré est une denrée alimentaire dont la partie extérieure est consti-
 
 tuée d’un des chocolats mentionnés aux art. 331 à 337 et 340 à 345. Il doit contenir
-au moins 25 pour cent masse du chocolat utilisé.
+au moins 25 % masse du chocolat utilisé.
 2 Les articles de boulangerie, de biscuiterie et de biscotterie dont la partie extérieure
 est conforme à l’al. 1 ne sont pas soumis à cette disposition.
 
 Art. 347
 
-Pralinés, pralines, bonbons de chocolat260
+Pralinés, pralines, bonbons de chocolat377
 
 Les pralinés, pralines ou bonbons de chocolat sont des denrées alimentaires de la
-taille d’une bouchée, constitués:261
-
-259
-260
-261
-
+taille d’une bouchée, constitués:378
 a.
 
 de chocolat fourré;
@@ -9701,31 +10401,36 @@ b.
 
 de couches de chocolats mentionnés aux art. 331 à 337 et 340 à 345 et de
 couches d’autres matières comestibles; les couches de chocolats doivent être,
-au moins en partie, clairement apparentes et représenter au moins 25 pour
-cent masse du produit fini; ou
+au moins en partie, clairement apparentes et représenter au moins 25 %
+masse du produit fini; ou
 
-Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-137
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-c.262 d’un mélange de chocolats visés aux art. 331 à 337 et 342 à 345 et d’autres
+c.379 d’un mélange de chocolats visés aux art. 331 à 337 et 342 à 345 et d’autres
 matières comestibles; la part des chocolats utilisés doit représenter au moins
 25 % masse du produit fini.
+
+377
+378
+379
+
+146
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+Ordonnance sur les denrées alimentaires
+
 Art. 348
+
+817.02
 
 Articles de confiserie au chocolat
 
 Les articles de confiserie au chocolat, à l’exception des pralinés (art. 347), sont des
 denrées alimentaires tels que bouchées, branches ou bâtonnets qui contiennent au
-moins 10 pour cent masse de chocolat (art. 331 à 337 et 342) ou du beurre de cacao,
-ou sont recouverts d’au moins 20 pour cent masse de chocolat de couverture (art.
-343 à 345).
+moins 10 % masse de chocolat (art. 331 à 337 et 342) ou du beurre de cacao, ou sont
+recouverts d’au moins 20 % masse de chocolat de couverture (art. 343 à 345).
 Art. 349
 
 Calcul des pourcentages
@@ -9749,45 +10454,49 @@ les émulsifiants ajoutés.
 
 tage prescrit de chocolat se calcule par rapport au poids total du produit fini, y compris la garniture.
 
-Section 2: Ingrédients admis
-Art. 350263
+Section 2
+
+Ingrédients admis
+
+Art. 350380
 Art. 351
 
 Graisses végétales
 
 Des graisses ou des huiles végétales autres que le beurre de cacao peuvent être
 ajoutées aux chocolats définis aux art. 331 à 335 et 342 à 345, dans une proportion
-maximale de 5 pour cent masse du produit fini.264 La teneur minimale prescrite de
-beurre de cacao ou de matière sèche totale de cacao ne doit pas être réduite.
-
-262
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-263 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-264 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-138
-
-Ordonnance sur les denrées alimentaires
-
+maximale de 5 % masse du produit fini.381 La teneur minimale prescrite de beurre de
+cacao ou de matière sèche totale de cacao ne doit pas être réduite.
 Art. 352
-
-817.02
 
 Autres ingrédients
 
 1 Il est permis d’ajouter d’autres ingrédients aux chocolats définis aux art. 331 à 337
 
-et 342 à 345. La quantité totale ajoutée ne doit pas dépasser 40 pour cent masse du
-poids total.
-2 Il n’est pas permis d’ajouter des farines de céréales, de l’amidon ni des graisses
+et 342 à 345. La quantité totale ajoutée ne doit pas dépasser 40 % masse du poids
+total.
+2 Il n’est pas permis d’ajouter des farines de céréales, de l’amidon ni des graisses ou
 
-ou
+des huiles animales, excepté de la graisse de lait.382
 
-des huiles animales, excepté de la graisse de lait.265
+380
+381
+382
 
-Section 3: Etiquetage
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+
+147
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 3
+
+Etiquetage
+
 Art. 353
 
 Dénomination spécifique
@@ -9825,9 +10534,6 @@ Indications complémentaires
 1 Les indications exigées par l’art. 22 doivent être complétées par l’indication de la
 
 teneur minimale en matière sèche de cacao, en pour-cent masse, pour:
-
-265
-
 a.
 
 le cacao sucré en poudre;
@@ -9864,37 +10570,39 @@ i.
 
 les produits pour la préparation de boissons au cacao (art. 355).
 
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-
-139
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 2 Dans le cas des produits au chocolat vendus à la pièce sous forme d’œufs, de la-
 
 pins, de coccinelles, etc., des pralinés vendus en vrac et des articles de confiserie au
 chocolat vendus à la pièce, dont le poids par unité est inférieur à 50 g, les indications
 prescrites à l’al. 1 doivent figurer au moins sur un écriteau bien visible, placé à
 proximité immédiate du produit correspondant.
-3 Par dérogation à l’art. 22a, al. 3:266
 
-a.267 les chocolats visés aux art. 331 à 341, 343 et 344 sont réputés produits en
+148
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+3 Par dérogation à l’art. 22a, al. 3:383
+
+a.384 les chocolats visés aux art. 331 à 341, 343 et 344 sont réputés produits en
 Suisse s’ils ont été entièrement fabriqués en Suisse à partir de fèves de cacao
 ou de cacao en pâte. Les chocolats blancs visés aux art. 342 et 345 sont réputés produits en Suisse s’ils ont été entièrement fabriqués en Suisse à partir
 de beurre de cacao.
 b.
 
 pour les produits visés aux art. 346 à 348 qui ne sont pas entièrement fabriqués à partir de chocolat défini à la let. a, on indiquera en plus le pays d’où
-provient ce chocolat.268
+provient ce chocolat.385
 
 4 Les produits à base de chocolat qui, outre le beurre de cacao, contiennent aussi
 
 d’autres graisses végétales doivent porter l’indication «contient du beurre de cacao
-et d’autres graisses végétales» dans le même champ visuel que la liste des ingrédients.269
+et d’autres graisses végétales» dans le même champ visuel que la liste des ingrédients.386
 
-Section 4: Autres dispositions
+Section 4
+
+Autres dispositions
+
 Art. 355
 
 Produits pour la préparation de boissons au cacao
@@ -9913,24 +10621,25 @@ d’eau.
 
 de graisse végétale ou de graisse de lait.
 
-266
+383
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-267 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+384 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-268 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-269 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+385 Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+386 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-140
-
-Ordonnance sur les denrées alimentaires
+149
 
 817.02
 
-Chapitre 35: Epices, sel comestible, moutarde
-Section 1: Epices
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 35 Epices, sel comestible, moutarde
+Section 1
+Epices
 Art. 357
 
 Définitions
@@ -9979,45 +10688,51 @@ Pour autant que la présente ordonnance n’en dispose autrement, l’emploi d�
 d’épices au lieu d’épices est autorisé à condition que soient respectées les règles de
 bonnes pratiques de fabrication.
 
-141
+150
 
-817.02
+Ordonnance sur les denrées alimentaires
 
-Police des denrées alimentaires et de divers objets usuels
+Section 2
 
-Section 2: Sel comestible
+Sel comestible
+
 Art. 361
 
 Définitions
 
+817.02
+
 1 Le sel comestible (sel de cuisine) est du sel obtenu à partir de gisements de sel
 
-gemme, d’eau de mer ou de saumure naturelle, qui se prête à l’alimentation humaine.
-2 Le sel comestible additionné d’ingrédients particuliers est un mélange de sel co-
+gemme, d’eau de mer ou de saumure naturelle, qui se prête à l’alimentation
+humaine.
+2 Le
 
-mestible et d’ingrédients tels que des épices (sel épicé) ou des arômes (p. ex. sel à
+sel comestible additionné d’ingrédients particuliers est un mélange de sel
+comestible et d’ingrédients tels que des épices (sel épicé) ou des arômes (p. ex. sel à
 l’arôme de fumée). Il peut contenir encore d’autres ingrédients rehaussant l’arôme et
-la saveur tels que levure, extrait de levure, malt, sucres ou farines riches en amidon.270
+la saveur tels que levure, extrait de levure, malt, sucres ou farines riches en amidon.387
+
 Art. 362
 
 Exigences minimales et caractéristiques de composition
 
 1 Le sel comestible qui n’est pas obtenu à partir d’eau de mer doit contenir au moins
 
-97 pour cent masse de chlorure de sodium par kilogrammes de matière sèche.
-2 La matière sèche du sel comestible ne doit pas contenir plus de 1 pour cent masse
+97 % masse de chlorure de sodium par kilogrammes de matière sèche.
+2 La matière sèche du sel comestible ne doit pas contenir plus de 1 % masse de
 
-de substances d’accompagnement insolubles.
-3 Le sel comestible additionné d’ingrédients particuliers doit contenir plus de 40
+substances d’accompagnement insolubles.
+3 Le sel comestible additionné d’ingrédients particuliers doit contenir plus de 40 %
 
-pour cent masse de sel comestible.
+masse de sel comestible.
 Art. 363
 
 Etiquetage
 
-1 Dans le cas du sel comestible contenant plus de 3 pour cent masse d’eau, la teneur
+1 Dans le cas du sel comestible contenant plus de 3 % masse d’eau, la teneur en eau
 
-en eau doit être indiquée à proximité de la dénomination spécifique.
+doit être indiquée à proximité de la dénomination spécifique.
 2 Le sel comestible obtenu à partir d’eau de mer peut être désigné comme sel marin.
 
 S’il est désigné comme tel, la teneur en chlorure de sodium et en éventuels sels d’accompagnement (principalement les chlorures et sulfates de potassium, de calcium et
@@ -10026,35 +10741,39 @@ de magnésium) doit être indiquée à proximité de la dénomination spécifiqu
 
 sel de table.
 
-Section 3: Moutarde
+Section 3
+
+Moutarde
+
 Art. 364
 
 Définition
 
 La moutarde est un mélange de graines de moutarde (grains de moutarde) et de vinaigre, de vin ou d’eau. Il est permis d’y ajouter des ingrédients tels que du sel comestible, des sucres, des épices, de la farine de riz ou de l’amidon.
 
-270
-
-142
+387
 
 Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 573).
 
-Ordonnance sur les denrées alimentaires
-
-Art. 365
+151
 
 817.02
 
+Police des denrées alimentaires et de divers objets usuels
+
+Art. 365
+
 Exigences minimales et caractéristiques de composition
 
-La teneur en farine de riz et en amidon, rapportée à la matière sèche, ne doit pas dépasser 10 pour cent masse.
+La teneur en farine de riz et en amidon, rapportée à la matière sèche, ne doit pas dépasser 10 % masse.
 
-Chapitre 36:
+Chapitre 36
 Vin, bourru, jus de raisin pasteurisé en cours de fermentation, boissons
 contenant du vin
-Section 1: Vin
-Art. 366271
+Section 1
+Vin
+Art. 366388
 
 Définitions
 
@@ -10069,7 +10788,8 @@ vin: la boisson obtenue par la fermentation alcoolique de raisins frais (fruits
 des espèces appartenant au genre Vitis), foulés ou non, ou de moût de raisins
 frais;
 
-c.272 vin rouge, vin rosé: vin obtenu à partir de raisins rouges, ayant subi une macération plus ou moins longue avant le pressurage et la fermentation;
+c.389 vin rouge, vin rosé: vin obtenu à partir de raisins rouges, ayant subi une
+macération plus ou moins longue avant le pressurage et la fermentation;
 d.
 
 vin blanc: le vin obtenu à partir de raisins blancs ou à partir de raisins rouges
@@ -10077,7 +10797,7 @@ pressurés avant toute fermentation;
 
 e.
 
-... 273
+... 390
 
 f.
 
@@ -10089,45 +10809,45 @@ g.
 vin mousseux: le vin contenant du dioxyde de carbone dissous qui provoque,
 à 20° C, une surpression de 3 bars au moins;
 
-h.274 vin de liqueur: le vin ayant une teneur en alcool d’au moins 15 % volume et
+h.391 vin de liqueur: le vin ayant une teneur en alcool d’au moins 15 % volume et
 d’au plus 22 % volume, obtenu à partir de moût de raisin, de moût de raisin
 en cours de fermentation ou de vin, par addition de vin ou de distillat de raisins secs ou d’alcool neutre d’origine vinique;
-i.275 Schiller: le vin obtenu à partir de raisins rouges et blancs de la catégorie 1,
+i.392 Schiller: le vin obtenu à partir de raisins rouges et blancs de la catégorie 1,
 provenant de la même parcelle et vinifiés ensemble.
 
-271
-272
+388
+389
 
 Voir les disp. fin. mod. 19 déc. 1997 à la fin du présent texte.
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-273 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-274 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+390 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+391 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-275 Introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
+392 Introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
-143
+152
 
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les denrées alimentaires
 
 Art. 367
+
+817.02
 
 Catégories de vins
 
 1 Les vins sont classés en trois catégories:
 
-a.276 catégorie 1: vins avec appellation d’origine contrôlée;
+a.393 catégorie 1: vins avec appellation d’origine contrôlée;
 b.
 
 catégorie 2: vins avec indication de provenance;
 
-c.277 catégorie 3: vins sans appellation d’origine contrôlée ni indication de provenance.
+c.394 catégorie 3: vins sans appellation d’origine contrôlée ni indication de provenance.
 2 Pour la production de vins suisses, il y a lieu d’utiliser les moûts de raisin corres-
 
 pondants à ces catégories, conformément à l’art. 64 al. 1 de la loi du 29 avril 1998
-sur l’agriculture278.279
+sur l’agriculture395.396
 Art. 368
 
 Exigences minimales et caractéristiques de composition
@@ -10135,7 +10855,7 @@ Exigences minimales et caractéristiques de composition
 1
 
 Le vin doit présenter une teneur en alcool totale (acquise et potentielle) d’au moins
-7 pour cent volume et une teneur en alcool acquise d’au moins 5,5 pour cent volume.280
+7 pour cent volume et une teneur en alcool acquise d’au moins 5,5 pour cent volume.397
 2 Les ingrédients suivants peuvent être ajoutés aux vins:
 
 a.
@@ -10157,22 +10877,20 @@ plus de 1,5 pour cent volume sous l’effet de l’addition de liqueur de tirage
 de 0,5 pour cent volume sous l’effet de l’addition de liqueur d’expédition.
 4 Le DFI établit par voie d’ordonnance (annexe 1) les pratiques et traitements oeno-
 
-logiques autorisés.281
-Art. 369282
+logiques autorisés.398
+Art. 369399
 
 Décoloration
 
 La décoloration des vins rouges et des vins rosés est interdite.
 
-276
-277
-278
-279
-280
-281
-282
-
-144
+393
+394
+395
+396
+397
+398
+399
 
 Nouvelle teneur selon le ch. II de l’O du 26 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4915).
@@ -10186,29 +10904,31 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-Ordonnance sur les denrées alimentaires
-
-Art. 370
+153
 
 817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Art. 370
 
 Augmentation de la teneur en alcool
 
 1 Pour augmenter la teneur naturelle en alcool, le moût ou le vin en fermentation
 
 peuvent être additionnés de sucre (sucrage à sec), de moût de raisin concentré ou de
-moût de raisin concentré rectifié.283
-2 La teneur naturelle en alcool des vins suisses ne doit pas, sous l’effet des adjonctions visées à l’al. 1, augmenter de plus de 2,5 pour cent volume.
+moût de raisin concentré rectifié.400
+2 La teneur naturelle en alcool des vins suisses ne doit pas, sous l’effet des adjonctions visées à l’al. 1, augmenter de plus de 2,5 % volume.
 3 La teneur en alcool des vins suisses des catégories 2 et 3 ne doit pas, sous l’effet
 
-des adjonctions visées à l’al. 1, dépasser 12 pour cent volume dans le cas du vin
-blanc et 12,5 pour cent volume dans le cas du vin rouge ou rosé.
+des adjonctions visées à l’al. 1, dépasser 12 % volume dans le cas du vin blanc et
+12,5 % volume dans le cas du vin rouge ou rosé.
 4 L’adjonction de moût de raisin concentré ou de moût de raisin concentré rectifié ne
 
-doit pas contribuer à augmenter le volume initial de plus de 8 pour cent.
+doit pas contribuer à augmenter le volume initial de plus de 8 %.
 5
 
-Les adjonctions visées à l’al. 1 ne sont pas considérées comme un coupage.284
+Les adjonctions visées à l’al. 1 ne sont pas considérées comme un coupage.401
 
 Art. 371
 
@@ -10225,7 +10945,7 @@ le coupage des vins suisses des catégories 1 et 2 avec du vin étranger;
 
 b.
 
-le coupage des vins étrangers des catégories 1 et 2.285
+le coupage des vins étrangers des catégories 1 et 2.402
 
 3 Le coupage des vins suisses avec du vin suisse est soumis aux prescriptions sui-
 
@@ -10238,21 +10958,23 @@ jusqu’à concurrence de 10 %;
 b.
 
 les vins des catégories 2 peuvent être coupés avec des vins de même couleur
-jusqu’à concurrence de 15 %.286
+jusqu’à concurrence de 15 %.403
 
-4 Les vins de la catégorie 3 peuvent être coupés à volonté.287
+4 Les vins de la catégorie 3 peuvent être coupés à volonté.404
 5 Les vins étrangers qui portent une appellation d’origine protégée ou une autre dé-
 
 nomination protégée par une législation étrangère doivent, lors de leur remise et en
 ce qui concerne le coupage et la dénomination spécifique, satisfaire aux exigences
-de la législation étrangère en question.288
+de la législation étrangère en question.405
 
-283
-284
-285
-286
-287
-288
+400
+401
+402
+403
+404
+405
+
+154
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -10266,13 +10988,11 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-145
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les denrées alimentaires
 
 Art. 372
+
+817.02
 
 Dénomination spécifique
 
@@ -10284,11 +11004,11 @@ nomination spécifique «vin».
 complétée par l’indication de la provenance géographique. Cette mention peut être
 complétée par l’indication de la couleur du vin. La dénomination spécifique «vin de
 pays», complétée par l’indication de la provenance géographique, est également admise si la production du raisin est soumise à une limitation de la production en vertu
-de l’art. 14, al. 3, de l’ordonnance du 7 décembre 1998 sur le vin289.290
+de l’art. 14, al. 3, de l’ordonnance du 7 décembre 1998 sur le vin406.407
 3 Les vins de la catégorie 3 doivent porter la dénomination spécifique «vin». Cette
 
 mention peut être complétée par l’indication de la couleur du vin. Est interdite toute
-autre mention relative à l’origine, à la provenance, au cépage ou au millésime.291
+autre mention relative à l’origine, à la provenance, au cépage ou au millésime.408
 4 Si du dioxyde de carbone a été ajouté à du vin pétillant ou perlé ou à du vin mousseux, la dénomination spécifique sera ainsi libellée: «vin pétillant gazéifié» ou «vin
 perlé gazéifié» et «vin mousseux gazéifié».
 
@@ -10308,10 +11028,11 @@ b.
 le nom ou la raison sociale ainsi que l’adresse du producteur, de l’encaveur,
 du négociant, de l’importateur, de l’embouteilleur ou du vendeur;
 
-c.292 le pays de production, pour autant qu’il ne soit pas identifiable d’après la dénomination spécifique, le nom ou la raison sociale et l’adresse du producteur;
+c.409 le pays de production, pour autant qu’il ne soit pas identifiable d’après la
+dénomination spécifique, le nom ou la raison sociale et l’adresse du producteur;
 d.
 
-...293
+...410
 
 e.
 
@@ -10322,17 +11043,15 @@ les indications exigées par l’art. 22, al. 1, let. g, i, k, m et n.
 autre endroit que sur l’étiquette.
 3 L’indication de l’année de récolte n’est admise que si le vin est issu à 85 pour cent
 
-au moins de raisins récoltés dans l’année mentionnée. Les adjonctions visées à l’art.
-370, al. 1, ne sont pas prises en considération.294
+au moins de raisins récoltés dans l’année mentionnée. Les adjonctions visées à
+l’art. 370, al. 1, ne sont pas prises en considération.411
 
-289
-290
-291
-292
-293
-294
-
-146
+406
+407
+408
+409
+410
+411
 
 RS 916.140
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
@@ -10344,15 +11063,17 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
 Phrase introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
+155
+
 817.02
 
-Ordonnance sur les denrées alimentaires
+Police des denrées alimentaires et de divers objets usuels
 
 4
 
 L’indication du nom d’un ou de plusieurs cépages n’est admise que si le vin est
-issu à 85 pour cent au moins du ou des cépages mentionnés. Les adjonctions visées à
-l’art. 370, al. 1, ne sont pas prises en considération. Si plusieurs cépages sont mentionnés, ils le seront dans l’ordre décroissant de leur importance pondérale.295
+issu à 85 % au moins du ou des cépages mentionnés. Les adjonctions visées à
+l’art. 370, al. 1, ne sont pas prises en considération. Si plusieurs cépages sont mentionnés, ils le seront dans l’ordre décroissant de leur importance pondérale.412
 5 Dans le cas du vin mousseux, les indications exigées par l’art. 22 doivent être
 
 complétées, selon la teneur en sucre résiduel par litre, par les mentions suivantes:
@@ -10392,15 +11113,20 @@ de 33 à 50 g
 
 supérieure à 50 g.
 
-6 Dans le cas des autres vins, hormis les vins secs, les indications suivantes doivent
+6 Dans le cas des autres vins, les indications suivantes peuvent figurer sur l’étiquette
 
-figurer sur l’étiquette selon la teneur en sucre résiduel par litre:
+selon la teneur en sucre résiduel par litre:
+–
+
+«sec»
+
 –
 
 «demi-sec», «mi-sec» ou
 «légèrement doux»
 
-de 4 à 12 g
+égale ou inférieure à 4 g
+supérieure à 4 g et égale ou inférieure à 12 g
 
 –
 
@@ -10412,9 +11138,9 @@ supérieure à 12 g et égale ou inférieure à 45 g
 
 «doux»
 
-supérieure à 45 g.296
+supérieure à 45 g.413
 
-Section 2:
+Section 2
 Bourru, jus de raisin et moût de raisin pasteurisés en cours
 de fermentation
 Art. 374
@@ -10422,7 +11148,7 @@ Art. 374
 Bourru, bourru pasteurisé
 
 1 Le bourru est un moût de raisin ou un jus de raisin frais en cours de fermentation.
-2 La teneur en alcool éthylique doit être supérieure à 0,5 pour cent volume.
+2 La teneur en alcool éthylique doit être supérieure à 0,5 % volume.
 3 La dénomination spécifique doit être complétée par l’indication de la provenance
 
 géographique.
@@ -10430,19 +11156,20 @@ géographique.
 5 Dans le cas du bourru non pasteurisé, l’indication de la teneur en alcool éthylique
 doit être remplacée par la mention «contient de l’alcool».
 
-295
-296
+412
+413
+
+156
 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 
-147
+Ordonnance sur les denrées alimentaires
 
-817.02
 Art. 375
 
-Police des denrées alimentaires et de divers objets usuels
+817.02
 
 Jus de raisin et moût de raisin pasteurisé en cours de fermentation
 
@@ -10450,58 +11177,312 @@ Jus de raisin et moût de raisin pasteurisé en cours de fermentation
 
 boissons obtenues par fermentation partielle de jus ou de moût de raisin suivie d’une
 pasteurisation.
-2 La teneur en alcool éthylique doit être supérieure à 0,5 pour cent volume.
+2 La teneur en alcool éthylique doit être supérieure à 0,5 % volume.
 3 La dénomination spécifique est «jus de raisin pasteurisé en cours de fermentation»
 
 ou «moût de raisin pasteurisé en cours de fermentation» ou «jus de raisin partiellement fermenté» et «moût de raisin partiellement fermenté». Elle doit être complétée
 par l’indication de la provenance géographique.
 
-Section 3: Boissons contenant du vin
-Art. 376
+Section 3
 
-Boissons à base de vin
+Boissons contenant du vin
 
-1 Les boissons à base de vin sont des boissons dont le composant principal est du vin
+Art. 376414
 
-et qui peuvent être additionnées d’ingrédients tels qu’eau potable, eau minérale naturelle, jus de fruits, boissons spiritueuses, sucres, miel, extraits de plantes aromatiques ou de parties de plantes aromatiques, arômes naturels ou identiques aux naturels.297
-2 La teneur en vin du produit fini doit être d’au moins 50 pour cent masse. Les dis-
+Boissons aromatisées à base de vin
 
-positions de la présente ordonnance sont applicables aux ingrédients.
-3 La dénomination spécifique est réglée par l’art. 20.
-4 Si une quantité de dioxyde de carbone de plus de 2 g par litre est ajoutée à ces
+1 Les boissons aromatisées à base de vin sont des boissons:
 
-boissons, une mention telle que «contient du gaz carbonique» doit figurer à proximité de la dénomination spécifique.
-Art. 377
+a.
 
-Vermouth ou vin-vermouth
+obtenues à partir de vin;
 
-1 Le vermouth ou vin-vermouth est une boisson fabriquée à partir de vin (art. 366),
+b.
 
-dont l’arôme caractéristique est obtenu par l’utilisation de substances appropriées, en
-particulier de substances extraites des espèces appartenant au genre Artemisia.
-2 La teneur en vin du produit fini doit être d’au moins 75 pour cent masse.
-3 Pour sucrer le vermouth, il est permis d’utiliser uniquement du sucre caramélisé,
+sans addition d’aucun autre alcool, à l’exception de la Zurra;
 
-du sucre, du moût de raisin, du moût de raisin concentré ou du moût de raisin concentré rectifié.
-4 La teneur en alcool doit être d’au moins 14,5 pour cent volume, mais ne pas dépas-
+c.
 
-ser 22,5 pour cent volume.
+aromatisées avec des arômes naturels ou identiques aux naturels, des préparations aromatisantes, des épices, des herbes aromatiques ou toute autre denrée alimentaire sapide;
 
-297
+d.
 
-148
+ayant subi ou non une édulcoration au sens de l’art. 400g; et
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+e.
+
+contenant éventuellement d’autres ingrédients.
+
+2 La teneur en vin du produit fini doit être d’au moins 50 % masse. La teneur en al-
+
+cool doit être d’au moins 7 % volume, mais inférieure à 14,5 % volume.
+3 La dénomination spécifique «boisson aromatisée à base de vin» peut être complé-
+
+tée par les dénominations suivantes:
+
+414
+
+a.
+
+Sangria: pour une boisson obtenue à partir de vin, ayant une teneur en alcool
+inférieure à 12 % volume, aromatisée avec des arômes naturels ou des
+extraits d’agrumes, additionnée ou non de jus d’agrumes, de gaz carbonique
+ou d’épices, et éventuellement édulcorée. La dénomination «sangria» doit
+toujours être complétée par la mention «produite en …» suivie du nom du
+pays de production, sauf si la boisson a été produite en Espagne ou au Portugal.
+
+b.
+
+Clarea: pour une boisson obtenue à partir de vin blanc, aromatisée avec des
+arômes naturels ou des extraits d’agrumes, additionnée ou non de jus
+d’agrumes, de gaz carbonique ou d’épices, et éventuellement édulcorée. La
+dénomination «clarea» doit toujours être complétée par la mention «produite
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
+
+157
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+en …» suivie du nom du pays de production, sauf si la boisson a été produite
+en Espagne.
+c.
+
+Zurra: pour une boisson aromatisée, obtenue à partir de vin, additionnée
+d’eau-de-vie de vin ou de brandy, ayant une teneur en alcool d’au moins 9 %
+volume et inférieure à 14 % volume, contenant éventuellement des morceaux
+de fruits.
+
+d.
+
+Bitter soda: pour une boisson aromatisée, obtenue à partir d’au moins 50 %
+de bitter vino (art. 377, al. 3, let. b), ayant une teneur en alcool d’au moins
+8 % volume et inférieure à 10,5 % volume, et contenant du gaz carbonique.
+
+e.
+
+Kalte Ente: pour une boisson aromatisée obtenue par mélange de vin, de vin
+pétillant et de vin mousseux, additionnée de citron naturel ou d’extraits de
+citron, et dont la teneur en vin mousseux ne doit pas être inférieure à 25 %
+volume, rapporté au produit fini.
+
+f.
+
+Glühwein (vin chaud): pour une boisson obtenue exclusivement à partir de
+vin rouge ou de vin blanc, aromatisée principalement avec de la cannelle ou
+des clous de girofle. En cas d’élaboration à partir de vin blanc, la dénomination doit être complétée par la mention «de vin blanc».
+
+g.
+
+Maiwein: pour une boisson aromatisée à base de vin, additionnée de plantes
+d’asperula odorata ou d’extraits de celle-ci de manière à ce que le goût
+d’asperula odorata soit prédominant.
+
+h.
+
+Maitrank: pour une boisson aromatisée obtenue à partir de vin blanc sec dans
+lequel ont été macérées des plantes d’asperula odorata ou des extraits de
+celle-ci, additionnée d’oranges ou d’autres fruits et de 5 % de sucre au
+maximum. Les fruits peuvent aussi être ajoutés sous forme de jus, de
+concentrés ou d’extraits.
+
+Art. 376a415
+
+Cocktails aromatisés à base de vin
+
+1 Les cocktails aromatisés à base de vin sont des boissons:
+
+a.
+
+obtenues à partir de vin ou de moût de raisin;
+
+b.
+
+sans addition d’aucun autre alcool;
+
+c.
+
+aromatisées avec des arômes naturels ou identiques aux naturels, des préparations aromatisantes, des épices, des herbes aromatiques ou toute autre denrée alimentaire sapide;
+
+d.
+
+ayant subi ou non une édulcoration au sens de l’art. 400g; et
+
+e.
+
+contenant éventuellement d’autres ingrédients.
+
+2 La teneur en vin ou en moût de raisin du produit fini doit être d’au moins 50 %
+
+masse. La teneur en alcool doit être inférieure à 7 % volume.
+
+415
+
+158
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
-Chapitre 37:
+3 La dénomination spécifique «cocktail aromatisé à base de vin» peut être complétée
+
+par les dénominations suivantes:
+a.
+
+cocktail à base de vin: pour un cocktail aromatisé à base de vin, ne contenant
+pas plus de 10 % de moût de raisin concentré par rapport au volume total du
+produit fini, et dont la teneur en sucre, exprimée en sucre inverti, est inférieure à 80 g par litre;
+
+b.
+
+pétillant de raisin aromatisé: pour un cocktail aromatisé obtenu exclusivement à partir de moût de raisin, dont la teneur en alcool est inférieure à 4 %
+volume et dont le gaz carbonique provient exclusivement de la fermentation
+des produits mis en œuvre.
+
+Art. 377416
+
+Vins aromatisés
+
+1 Les vins aromatisés sont des boissons:
+
+a.
+
+obtenues à partir de vins ou de moûts de raisin rectifiés (mutés à l’alcool);
+
+b.
+
+additionnées d’alcool éthylique d’origine agricole, de distillat d’origine agricole, d’eau-de-vie de vin, de brandy ou d’eau-de-vie de marc;
+
+c.
+
+aromatisées avec des arômes naturels ou identiques aux naturels, des préparations aromatisantes, des épices, des herbes aromatiques ou toute autre denrée alimentaire sapide;
+
+d.
+
+ayant généralement subi une édulcoration au sens de l’art. 400g; et
+
+e.
+
+contenant éventuellement d’autres ingrédients.
+
+2 La teneur en vin ou en moût de raisin rectifié (muté à l’alcool) du produit fini doit
+
+être d’au moins 75 % masse. La teneur en alcool doit être d’au moins 14,5 %
+volume, mais inférieure à 22 % volume.
+3 La dénomination spécifique «vin aromatisé» peut être remplacée par les dénomi-
+
+nations suivantes:
+
+416
+
+a.
+
+vermouth ou vin vermouth: pour un vin aromatisé dont l’arôme caractéristique est obtenu par l’emploi de substances appropriées, parmi lesquelles doivent toujours figurer des substances dérivées des espèces d’artemisia; pour
+l’édulcoration, seuls peuvent être utilisés le sucre, le sucre caramélisé, le
+moût de raisin, le moût de raisin concentré et le moût de raisins concentré
+rectifié;
+
+b.
+
+vin aromatisé amer: pour un vin ayant subi une aromatisation amère caractéristique; la dénomination «vin aromatisé amer» peut être complétée par la
+mention de la principale substance aromatisante amère utilisée ou remplacée
+par l’une des dénominations suivantes:
+1. «vin au quinquina», si l’aromatisation principale est obtenue par
+l’arôme naturel de quinquina,
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
+
+159
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+2.
+3.
+
+c.
+
+«bitter vino», si l’aromatisation principale est obtenue par l’arôme naturel de gentiane et si la boisson a subi une coloration jaune ou rouge,
+«Americano», si l’aromatisation est obtenue par des substances aromatisantes naturelles provenant de l’armoise et de la gentiane et si la boisson a subi une coloration jaune ou rouge;
+
+vin aromatisé à l’œuf: pour un vin aromatisé, additionné au minimum de
+10 g de jaune d’œuf et au minimum de 200 g de sucre, exprimé en sucre
+inverti, par litre de produit fini.
+
+4 La dénomination «vin aromatisé» peut être remplacée par celle d’«apéritif à base
+
+de vin».
+Art. 377a417
+
+Disposition générale
+
+1 Lorsque la dénomination des produits visés aux art. 376 et 377 comporte le terme
+
+«mousseux», la teneur en vin mousseux du produit fini doit être au minimum de
+95 %.
+2 Les dénominations visées aux art. 376 et 377 peuvent être complétées, selon la te-
+
+neur en sucre résiduel par litre, par les mentions suivantes:
+–
+
+«extra-sec»
+
+inférieure à 30 g par litre
+
+–
+
+«sec»
+
+inférieure à 50 g par litre
+
+–
+
+«demi-sec»
+
+de 50 à 90 g par litre
+
+–
+
+«demi-doux» de plus de 90 à 130 g par litre
+
+–
+
+«doux»
+
+supérieure à 130 g par litre
+
+3 Les mentions «demi-doux» et «doux» peuvent être remplacées par l’indication de
+
+la teneur en sucre, exprimée en g par litre.
+4 Si l’une de ces boissons est additionnée d’une quantité de gaz carbonique supé-
+
+rieure à 2 g par litre, une mention telle que «contient du gaz carbonique» doit figurer
+à proximité de la dénomination spécifique.
+
+417
+
+160
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Chapitre 37
 Cidre, vin de fruits, jus de fruits à pépins en cours de
-fermentation, boissons à base de fruits ou de vins de fruits, hydromel298
-Section 1: Cidre
+fermentation, boissons à base de fruits ou de vins de fruits, hydromel418
+Section 1
+Cidre
 Art. 378
 
 Définition
@@ -10540,8 +11521,8 @@ bone obtenue par fermentation naturelle est de 4 g par litre au moins.
 de carbone est égale ou supérieure à 4 g par litre, la dénomination sera «cidre mousseux additionné de gaz carbonique».
 3 S’il est fait mention d’une variété de fruit dans la dénomination spécifique (p. ex.
 
-cidre de pomme Sauergrauech), la quantité de jus du fruit considéré doit être de 80
-pour cent masse au moins dans le produit fini.
+cidre de pomme Sauergrauech), la quantité de jus du fruit considéré doit être de
+80 % masse au moins dans le produit fini.
 Art. 381
 
 Indications complémentaires
@@ -10554,7 +11535,7 @@ figurer à proximité de la dénomination spécifique.
 
 liser les désignations suivantes:
 
-298
+418
 
 –
 
@@ -10569,7 +11550,7 @@ pour une teneur en sucre résiduel inférieure à 10 g par litre
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-149
+161
 
 817.02
 
@@ -10591,19 +11572,22 @@ doux
 
 pour une teneur en sucre résiduel supérieure à 65 g par litre.
 
-Section 2: Cidre dilué
+Section 2
+
+Cidre dilué
+
 Art. 382
 
 Définition
 
-Le cidre dilué est du cidre obtenu par la dilution de cidre dans de l’eau de boisson ou
+Le cidre dilué est du cidre obtenu par la dilution de cidre dans de l’eau potable ou
 par la fermentation alcoolique de jus de pomme dilué ou de jus de poire dilué.
 Art. 383
 
 Exigences minimales et caractéristiques de composition
 
-1 La teneur en cidre du produit fini doit être d’au moins 70 pour cent masse.
-2 La teneur en alcool doit être supérieure à 2 pour cent volume.
+1 La teneur en cidre du produit fini doit être d’au moins 70 % masse.
+2 La teneur en alcool doit être supérieure à 2 % volume.
 3 Il est permis d’ajouter:
 
 a.
@@ -10628,12 +11612,16 @@ Si la densité relative (20/20) d’un cidre dilué est supérieure à 1,005, co
 une teneur en sucre inverti de 9 à 11 g par litre, la mention «partiellement fermenté»
 doit figurer à proximité de la dénomination spécifique.
 
-Section 3: Jus de fruits à pépins en cours de fermentation
+Section 3
+
+Jus de fruits à pépins en cours de fermentation
+
 Art. 386
 
 Définition
 
-Le jus de fruits à pépins en cours de fermentation est du cidre (art. 378) partiellement fermenté dont la teneur en alcool éthylique est supérieure à 0,5 pour cent volume et inférieure à 3 pour cent volume.
+Le jus de fruits à pépins en cours de fermentation est du cidre (art. 378) partiellement fermenté dont la teneur en alcool éthylique est supérieure à 0,5 % volume et
+inférieure à 3 % volume.
 Art. 387
 
 Dénomination spécifique
@@ -10642,7 +11630,7 @@ Dénomination spécifique
 
 mination spécifique doit être complétée par le mot «pasteurisé».
 
-150
+162
 
 Ordonnance sur les denrées alimentaires
 
@@ -10659,8 +11647,11 @@ Indications complémentaires
 Dans le cas du jus de fruits à pépins non pasteurisé en cours de fermentation, l’indication de la teneur en alcool éthylique doit être remplacée par la mention «contient
 de l’alcool».
 
-Section 4: Vin de fruits
-Art. 389299
+Section 4
+
+Vin de fruits
+
+Art. 389419
 
 Définition
 
@@ -10673,9 +11664,9 @@ Exigences minimales et caractéristiques de composition
 
 1 Le mélange soumis à fermentation doit contenir au moins 30 % masse de jus de
 
-baies ou de jus de fruits.300
-2 La teneur en alcool doit être de 3 pour cent volume au moins.
-3 Après la fermentation, il est permis d’ajouter: 301
+baies ou de jus de fruits.420
+2 La teneur en alcool doit être de 3 % volume au moins.
+3 Après la fermentation, il est permis d’ajouter:421
 
 a.
 
@@ -10696,19 +11687,19 @@ Dénomination spécifique
 de carbone obtenue par fermentation naturelle est de 4 g par litre au moins.
 2 Si l’on a ajouté du dioxyde de carbone au vin de fruits et que la teneur totale en
 
-dioxyde de carbone est égale ou supérieure à 4 g par litre, la dénomination spécifique sera «vin mousseux de . . .302 additionné de gaz carbonique».
+dioxyde de carbone est égale ou supérieure à 4 g par litre, la dénomination spécifique sera «vin mousseux de ...422 additionné de gaz carbonique».
 
-299
+419
 
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-300 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+420 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-301 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+421 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-302 Fruit ou baie.
+422 Fruit ou baie.
 
-151
+163
 
 817.02
 Art. 392
@@ -10719,22 +11710,25 @@ Indications complémentaires
 
 1 Si le vin de fruits a été obtenu à partir d’un jus de baies ou d’un jus de fruits dilué,
 
-la part de jus doit figurer, en pour-cent masse, à proximité immédiate de la dénomination spécifique, de la manière suivante: «obtenu à partir de . . .303 % de jus de
-. . .304 ».
+la part de jus doit figurer, en pour-cent masse, à proximité immédiate de la dénomination spécifique, de la manière suivante: «obtenu à partir de ...423 % de jus de
+...424».
 2 L’art. 381 est applicable par analogie.
 
-Section 5: Boissons à base de cidre ou de vins de fruits
+Section 5
+
+Boissons à base de cidre ou de vins de fruits
+
 Art. 393
 1 Les boissons à base de cidre ou de vin de fruits sont des boissons dont les compo-
 
 sants principaux sont du cidre ou du vin de fruits et qui peuvent être additionnées
-d’ingrédients tels qu’eau potable, eau minérale naturelle, jus de fruits, boissons spiritueuses, sucres, miel, extraits de plantes ou de parties de plantes aromatiques, arômes naturels ou identiques aux naturels.305
-2 La teneur en cidre ou en vin de fruits du produit fini doit être d’au moins 50 pour
+d’ingrédients tels qu’eau potable, eau minérale naturelle, jus de fruits, boissons spiritueuses, sucres, miel, extraits de plantes ou de parties de plantes aromatiques, arômes naturels ou identiques aux naturels.425
+2 La teneur en cidre ou en vin de fruits du produit fini doit être d’au moins 50 %
 
-cent masse. Les dispositions de la présente ordonnance sont applicables aux ingrédients.
+masse. Les dispositions de la présente ordonnance sont applicables aux ingrédients.
 3 Les dispositions de l’art. 376, al. 3 et 4, sont applicables par analogie.
 
-Section 6:306 Hydromel
+Section 6426 Hydromel
 Art 393a
 
 Définition
@@ -10749,24 +11743,24 @@ Exigences minimales et caractéristiques de composition
 2 L’addition de sucres avant la fermentation est interdite.
 3 L’aromatisation à l’aide d’épices et d’herbes aromatiques est autorisée.
 
-303
-304
-305
+423
+424
+425
 
 Teneur minimale en jus de baies ou en jus de fruits.
 Fruit ou baie.
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-306 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+426 Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-152
+164
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
-Chapitre 38: Bière
+Chapitre 38 Bière
 Art. 394
 
 Définitions
@@ -10774,7 +11768,7 @@ Définitions
 1 La bière est une boisson alcoolique contenant du gaz carbonique obtenue à partir
 
 d’un moût fermenté avec de la levure et additionné de houblon en cône ou des produits du houblon. Le moût est préparé à partir de matières premières amylacées ou
-sucrées et d’eau de boisson.
+sucrées et d’eau potable.
 2 Les produits du houblon sont la poudre de houblon, la poudre de houblon enrichie,
 
 l’extrait de houblon, la poudre d’extrait de houblon et l’extrait de houblon isomérisé.
@@ -10795,21 +11789,21 @@ céréales, tels que l’orge, le froment, le maïs et le riz;
 
 b.
 
-sucre, sucre inverti, dextrose et sirop de glucose à raison de 10 pour cent
-masse au plus;
+sucre, sucre inverti, dextrose et sirop de glucose à raison de 10 % masse au
+plus;
 
 c.
 
-amidon à raison de 20 pour cent masse au plus.
+amidon à raison de 20 % masse au plus.
 
 3 Pour la préparation du moût, on peut utiliser du malt torréfié ou de l’extrait de malt
 
 torréfié.
 4 Lors de la remise au consommateur, le pH de la bière ne doit pas dépasser 5,0.
-5 La teneur en dioxyde de carbone doit être de 0,3 pour cent masse au moins.
-6 La bière doit être fabriquée avec un moût d’origine à raison de 10 pour cent masse
+5 La teneur en dioxyde de carbone doit être de 0,3 % masse au moins.
+6 La bière doit être fabriquée avec un moût d’origine à raison de 10 % masse au
 
-au moins. L’art. 396, al. 3 et 4, est réservé.
+moins. L’art. 396, al. 3 et 4, est réservé.
 Art. 396
 
 Dénomination spécifique
@@ -10822,35 +11816,35 @@ a.
 
 bière normale
 
-10 à 12 pour cent masse
+10 à 12 % masse
 
 b.
 
 bière spéciale
 
-11,5 à 14 pour cent masse
+11,5 à 14 % masse
 
 c.
 
 bière forte
 
-au moins 14 pour cent masse
+au moins 14 % masse
 
-3 La bière ayant une teneur en alcool ne dépassant pas 3 pour cent volume peut être
+3 La bière ayant une teneur en alcool ne dépassant pas 3 % volume peut être dési-
 
-désignée comme «bière légère». Le moût d’origine de la bière légère ne fait l’objet
+gnée comme «bière légère». Le moût d’origine de la bière légère ne fait l’objet
 d’aucune restriction.
 4 La bière ayant une teneur en hydrates de carbone ne dépassant pas 7,5 g par litre et
 
-une teneur en alcool ne dépassant pas 4,5 pour cent volume peut être désignée
-153
+une teneur en alcool ne dépassant pas 4,5 % volume peut être désignée comme
+165
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-comme «pauvre en hydrates de carbone». La teneur en moût d’origine doit être de 8
-à 9 pour cent masse.
+«pauvre en hydrates de carbone». La teneur en moût d’origine doit être de 8 à 9 %
+masse.
 Art. 397
 
 Indications complémentaires
@@ -10872,10 +11866,8 @@ d’une soupape destinée à empêcher le refoulement.
 sons.
 4 Il est interdit de servir de la bière qui a goutté ou des restes de bière.
 
-Chapitre 39:
-Boissons spiritueuses (ou spiritueux), boissons alcooliques diluées
-à base de boissons spiritueuses307
-Section 1:308 Dispositions générales
+Chapitre 39 Spiritueux427
+Section 1428 Dispositions générales
 Art. 399
 
 Boissons spiritueuses
@@ -10891,25 +11883,24 @@ a.
 par distillation de produits fermentés naturels, en présence ou non d’arômes
 naturels ou identiques aux naturels;
 
-b.
-
-par macération de substances végétales dans de l’alcool éthylique d’origine
+b.429 par macération de substances végétales dans de l’alcool éthylique d’origine
 agricole, dans du distillat d’origine agricole ou dans de l’eau-de-vie au sens
-des art. 401 à 424;
-
+des art. 401 à 424, suivie ou non d’une distillation;
 c.
+
+427
 
 par adjonction, à de l’alcool éthylique d’origine agricole, d’arômes naturels
 ou identiques aux naturels, de sucres ou autres édulcorants, ou d’autres produits agricoles;
 
-307
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+428 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-308 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+429 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
 
-154
+166
 
 Ordonnance sur les denrées alimentaires
 
@@ -10931,19 +11922,17 @@ Alcool éthylique d’origine agricole (alcool de bouche)
 distillation, après fermentation alcoolique, de produits agricoles, et qui présente les
 caractéristiques énumérées à l’annexe 15 de la présente ordonnance.
 2 L’alcool éthylique d’origine agricole n’est pas destiné à la consommation directe.
-3 S’il est fait référence à une matière première utilisée, l’alcool éthylique d’origine
+3 ...430
 
-agricole doit provenir exclusivement de cette matière.
 Art. 400a
 
 Distillat d’origine agricole
 
 1 Le distillat d’origine agricole est un liquide alcoolique obtenu par distillation, après
 
-fermentation alcoolique, de produits agricoles et qui ne présente pas les caractéristiques de l’alcool éthylique, ni ceux d’une boisson spiritueuse, mais qui a
-conservé un arôme et un goût provenant des matières premières utilisées.
-2 S’il est fait référence à une matière première utilisée, le distillat d’origine agricole
-doit provenir exclusivement de cette matière.
+fermentation alcoolique, de produits agricoles et qui ne présente pas les caractéristiques de l’alcool éthylique, ni ceux d’une boisson spiritueuse, mais qui a conservé un
+arôme et un goût provenant des matières premières utilisées.
+2 ...431
 
 Art. 400b
 
@@ -10955,14 +11944,26 @@ Art. 400c
 Titre alcoométrique volumique
 
 Le titre alcoométrique volumique d’une boisson spiritueuse est le rapport entre son
-volume d’alcool à l’état pur et le volume total, à la température de 20° C.
+volume d’alcool à l’état pur et le volume total, à la température de 20 °C.
 Art. 400d
 
 Teneur en substances volatiles
 
 La teneur en substances volatiles d’une boisson spiritueuse issue exclusivement
-d’une distillation est la teneur en substances volatiles due exclusivement à la distillation ou à la redistillation des matières premières mises en œuvre. Les alcools
-éthylique et méthylique ne sont pas pris en compte.
+d’une distillation est la teneur en substances volatiles due exclusivement à la distillation ou à la redistillation des matières premières mises en œuvre. Les alcools éthylique et méthylique ne sont pas pris en compte.
+
+430
+431
+
+Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+
+167
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Art. 400e
 
 Assemblage (blend)
@@ -10972,28 +11973,29 @@ Assemblage (blend)
 boissons spiritueuses appartenant à la même catégorie, se distinguant uniquement
 par un ou plusieurs des facteurs suivants:
 a. méthodes d’élaboration;
-155
-
-817.02
-b.
-c.
-d.
-
-Police des denrées alimentaires et de divers objets usuels
-
-appareils de distillation employés;
-durée de maturation ou de vieillissement;
-provenance géographique.
-
+b. appareils de distillation employés;
+c. durée de maturation ou de vieillissement;
+d. provenance géographique.
 2 La boisson spiritueuse obtenue appartient à la même catégorie que les boissons
 spiritueuses initiales avant leur assemblage.
 
-Art. 400f
+Art. 400f432
 
 Coupage
 
-Le coupage est l’opération qui consiste à ajouter de l’alcool éthylique d’origine
-agricole à une boisson spiritueuse.
+Le coupage est l’opération qui consiste à ajouter à une boisson spiritueuse:
+a.
+
+de l’alcool éthylique d’origine agricole;
+
+b.
+
+du distillat d’origine agricole; ou
+
+c.
+
+un, voire plusieurs spiritueux.
+
 Art. 400g
 
 Edulcoration
@@ -11011,13 +12013,19 @@ h. miel;
 i. sirop de caroube;
 j. autres substances glucidiques naturelles ayant un effet analogue à celui des
 produits visés aux let. a à i.
-Art. 400h
 
-Sucre caramélisé
+432
 
-Le sucre caramélisé est un produit obtenu exclusivement par chauffage contrôlé du
-saccharose sans adjonction de bases ni d’acides minéraux, ni d’aucun autre additif
-chimique.
+168
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Art. 400h433
 Art. 400i
 
 Maturation ou vieillissement
@@ -11033,14 +12041,12 @@ La réduction est l’opération qui consiste à rajouter de l’eau à une bois
 afin de réduire son titre alcoométrique volumique. L’eau utilisée doit satisfaire aux
 exigences requises pour l’eau potable au sens de l’art. 275 et peut éventuellement
 être distillée ou déminéralisée.
-156
 
-Ordonnance sur les denrées alimentaires
+Section 1a
 
-817.02
+Catégories de boissons spiritueuses434
 
-Section 1a: Catégories de boissons spiritueuses309
-Art. 401310
+Art. 401435
 
 Eau-de-vie de vin
 
@@ -11051,28 +12057,47 @@ d’un distillat de vin.
 2 Elle doit avoir une teneur en substances volatiles d’au moins 1,25 g par litre
 
 d’alcool pur. La teneur en substances volatiles doit provenir exclusivement des matières premières mises en œuvre.
-Art. 402311
+Art. 402436
 
 Brandy
 
-1 Le brandy est une boisson spiritueuse obtenue à partir d’eaux-de-vie de vin, as-
+1 Le
 
-semblées ou non avec un distillat de vin distillé à moins de 94,8 % volume, à condition que ce distillat ne dépasse pas la limite maximale de 50 % en degré alcoolique
-du produit fini.
+brandy est une boisson spiritueuse obtenue à partir d’eaux-de-vie de vin,
+assemblées ou non avec un distillat de vin distillé à moins de 94,8 % volume, à
+condition que ce distillat ne dépasse pas la limite maximale de 50 % en degré alcoolique du produit fini.
+
 2 Le brandy doit avoir une teneur en substances volatiles d’au moins 1,25 g par litre
 
 d’alcool pur. La teneur en substances volatiles doit provenir exclusivement des matières premières mises en œuvre.
 3 Le brandy doit être vieilli en récipients de chêne pendant au moins un an, ou pen-
 
 dant six mois au minimum si la capacité des fûts de chêne est inférieure à 1000 l.
-Art. 402a312
+
+433
+434
+
+Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+435 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+436 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+169
+
+817.02
+Art. 402a437
+
+Police des denrées alimentaires et de divers objets usuels
 
 Eau-de-vie de bière
 
 L’eau-de-vie de bière est une boisson spiritueuse élaborée exclusivement à partir
 d’un distillat de bière fraîche, contenant moins de 86 % volume d’alcool. Le distillat
 doit avoir conservé les propriétés organoleptiques de la bière.
-Art. 403313
+Art. 403438
 
 Eau-de-vie de marc de raisin ou marc, grappa
 
@@ -11081,30 +12106,6 @@ Eau-de-vie de marc de raisin ou marc, grappa
 de marcs de raisin fermentés, par entraînement à la vapeur ou par distillation, avec
 adjonction éventuelle d’eau ou de lie. Le distillat doit être distillé à moins de 86 %
 volume d’alcool. La redistillation au même titre alcoométrique est autorisée.
-
-309
-310
-311
-312
-313
-
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-157
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 2 L’eau-de-vie de marc de raisin doit avoir une teneur en substances volatiles d’au
 
 moins 1,4 g par litre d’alcool pur.
@@ -11116,14 +12117,14 @@ total contenu dans le produit fini.
 
 canton du Tessin, dans le Val Calanca, le Val Bregaglia, le Val Mesolcina ou dans la
 Valle di Poschiavo, à partir de raisins provenant des régions concernées.
-Art. 404314
+Art. 404439
 Art. 405
 
 Eau-de-vie de lies
 
 L’eau-de-vie de lies est une boisson spiritueuse obtenue par la distillation de lies de
 vin ou d’un mélange de lies de vin et de reliquats de vin.
-Art. 406315
+Art. 406440
 
 Boisson spiritueuse de céréales, eau-de-vie de céréales
 
@@ -11134,7 +12135,24 @@ tion d’un moût fermenté de céréales, présentant des propriétés organole
 
 tillation à moins de 95 % volume d’un moût fermenté de céréales, présentant des
 propriétés organoleptiques provenant des matières premières utilisées.
-Art. 407316
+
+437
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+438 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+439 Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+440 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+170
+
+Ordonnance sur les denrées alimentaires
+
+Art. 407441
+
+817.02
 
 Whisky ou whiskey
 
@@ -11146,28 +12164,11 @@ volume, de telle sorte que le produit de la distillation ait un arôme et un go�
 2 Le whisky (whiskey) doit être vieilli pendant au moins trois ans dans des fûts en
 
 bois d’une capacité inférieure ou égale à 700 l.
-Art. 408317
+Art. 408442
 
 Eau-de-vie de fruit
 
 1 L’eau-de-vie de fruit est une boisson spiritueuse:
-
-314
-315
-
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-316 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-317 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-158
-
-Ordonnance sur les denrées alimentaires
-
-817.02
 
 a.
 
@@ -11181,7 +12182,23 @@ distillée à moins de 86 % volume, de telle sorte que le produit de la distilla
 2 Elle doit avoir une teneur en substances volatiles d’au moins 2,0 g par litre d’alcool
 
 pur.
-Art. 409318
+Art. 408a443
+
+Boisson spiritueuse de fruit
+
+1 La boisson spiritueuse de fruit est une boisson spiritueuse obtenue par macération
+
+d’un fruit dans de l’alcool éthylique d’origine agricole, dans du distillat d’origine
+agricole ou dans de l’eau-de-vie au sens du présent chapitre.
+2 La macération doit être obtenue avec 5 kilogrammes de fruits au minimum par
+
+20 litres d’alcool pur.
+3 L’aromatisation peut être complétée par des arômes naturels ou identiques aux
+
+arômes naturels, autres que ceux provenant du fruit mis en oeuvre. Toutefois, le goût
+caractéristique et la couleur de la boisson spiritueuse doivent provenir exclusivement
+du fruit mis en oeuvre.
+Art. 409444
 
 Eau-de-vie de cidre, eau-de-vie de poiré
 
@@ -11191,14 +12208,30 @@ a.
 
 provenant de la distillation exclusive de cidre ou de poiré, et
 
+441
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+442 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+443 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er juin 2005
+(RO 2004 457).
+444 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+171
+
+817.02
 b.
+
+Police des denrées alimentaires et de divers objets usuels
 
 distillée à moins de 86 % volume, de telle sorte que le produit de la distillation ait un arôme et un goût provenant du fruit.
 
 2 Elle doit avoir une teneur en substances volatiles d’au moins 2,0 g par litre d’alcool
 
 pur.
-Art. 410319
+Art. 410445
 
 Eau-de-vie de marc de fruit
 
@@ -11215,7 +12248,7 @@ Eau-de-vie de lies de fruits
 
 L’eau-de-vie de lies de fruits est une boisson spiritueuse obtenue par la distillation
 de lies de fruits ou d’un mélange de lies de fruits et de reliquats de fruits.
-Art. 412320
+Art. 412446
 
 Eau-de-vie de baies ou d’autres fruits
 
@@ -11228,23 +12261,7 @@ du présent chapitre, suivie d’une distillation.
 2 Pour la macération, 100 kg de fruits au minimum doivent être mis en œuvre par
 
 20 l d’alcool pur.
-
-318
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-319 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-320 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-159
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Art. 413321
+Art. 413447
 
 Rhum
 
@@ -11256,7 +12273,23 @@ volume, de telle sorte que le produit de la distillation présente les propriét
 2 Le rhum obtenu à partir du jus de canne à sucre doit avoir une teneur en substances
 
 volatiles d’au moins 2,25 g par litre d’alcool pur.
-Art. 414322
+
+445
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+446 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+447 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+172
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Art. 414448
 Art. 415
 
 Eau-de-vie de pomme de terre
@@ -11274,12 +12307,12 @@ a.
 par rectification ou filtration sur charbon actif suivie éventuellement d’une
 distillation simple; ou
 
-b.323 par un traitement équivalent ayant pour effet d’atténuer sélectivement les
+b.449 par un traitement équivalent ayant pour effet d’atténuer sélectivement les
 propriétés organoleptiques des matières premières utilisées.
 2 Une aromatisation permet de conférer au produit des propriétés organoleptiques
 
-particulières, notamment un goût mœlleux. 324
-Art. 417325
+particulières, notamment un goût mœlleux.450
+Art. 417451
 
 Boisson spiritueuse au genièvre
 
@@ -11289,29 +12322,6 @@ tisation avec des baies de genièvre (Juniperus communis) d’alcool éthylique
 d’origine agricole, d’eau-de-vie de céréales ou de distillat de céréales.
 2 D’autres arômes naturels ou identiques aux naturels, des préparations aromatisantes ou des plantes aromatiques peuvent être utilisés en complément. Toutefois, les
 propriétés organoleptiques du genièvre doivent être perceptibles.
-
-321
-322
-323
-324
-325
-
-160
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 3 Le gin est une boisson spiritueuse au genièvre obtenue par aromatisation d’un al-
 
 cool éthylique d’origine agricole, ayant les propriétés organoleptiques appropriées,
@@ -11326,6 +12336,23 @@ a.
 le produit mis en œuvre pour la distillation doit titrer, au départ, au moins
 96 % volume;
 
+448
+449
+
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+450 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+451 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+173
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 b.
 
 après la redistillation, le goût de genièvre doit rester prédominant;
@@ -11335,8 +12362,8 @@ c.
 pour l’aromatisation, des arômes naturels, des arômes identiques aux naturels ou des préparations aromatisantes peuvent également être utilisés en
 complément.
 
-Art. 418326
-Art. 419327
+Art. 418452
+Art. 419453
 
 Eau-de-vie de gentiane
 
@@ -11357,28 +12384,12 @@ sens du présent chapitre, dans lequel ont macéré des herbes, ou
 b.
 
 par addition d’un extrait d’herbes à de l’alcool éthylique d’origine agricole,
-ou à une eau-de-vie au sens du présent chapitre.328
+ou à une eau-de-vie au sens du présent chapitre.454
 
 2 La coloration au moyen d’extraits végétaux et l’addition d’huiles essentielles sont
 
 permises.
-
-326
-327
-
-Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-328 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-161
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Art. 421329
+Art. 421455
 
 Carvi, aquavit
 
@@ -11403,6 +12414,21 @@ c.
 
 l’adjonction d’huiles essentielles est interdite;
 
+452
+453
+
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 573).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+454 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+455 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+174
+
+Ordonnance sur les denrées alimentaires
+
 d.
 
 les substances amères ne peuvent dominer sensiblement le goût;
@@ -11411,12 +12437,14 @@ e.
 
 l’extrait sec ne peut dépasser 1,5 g par 100 ml.
 
-Art. 421a330
+Art. 421a456
+
+817.02
 
 Boisson spiritueuse d’agave
 
 La boisson spiritueuse d’agave est une boisson obtenue par distillation et rectification à partir d’au moins 51 % d’agave bleu (Agave tequilana Weber) fermenté.
-Art. 422331
+Art. 422457
 
 Liqueur
 
@@ -11446,28 +12474,12 @@ cidre ou vin aromatisé est autorisée.
 3 La teneur en alcool d’une liqueur dénommée d’après une boisson spiritueuse dé-
 
 terminée (cognac aux œufs, liqueur de kirsch, liqueur d’eau-de-vie de poire Williams, etc.) doit provenir uniquement de cette boisson spiritueuse.
-
-329
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-330 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-331 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-162
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 4 La liqueur doit avoir une teneur en sucre minimale de 100 g par litre, exprimés en
 
 sucre inverti. Par dérogation à cette prescription, les valeurs suivantes sont valables:
 a.
 
-pour la vieille prune: 50 g par litre;
+...458
 
 b.
 
@@ -11483,7 +12495,7 @@ pour la liqueur à base d’œufs et la liqueur aux œufs: 150 g par litre;
 
 e.
 
-pour la «crème de332 »: 250 g par litre
+pour la «crème de459 »: 250 g par litre
 
 f.
 
@@ -11494,12 +12506,29 @@ pour la crème de cassis: 400 g par litre.
 obtenue à partir d’alcool éthylique d’origine agricole, dont les éléments sont du
 jaune d’œuf de qualité, du blanc d’œuf et du sucre ou du miel. La teneur minimale
 en jaune d’œuf doit être de 140 g par litre de produit fini.
+
+456
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+457 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+458 Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
+459 Dénomination «crème de» suivie du nom du fruit ou de la matière première,
+à l’exclusion des produits laitiers
+
+175
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 6 La liqueur aux œufs est une boisson spiritueuse obtenue à partir d’alcool éthylique
 d’origine agricole, dont les éléments sont du jaune d’œuf de qualité, du blanc d’œuf
 et du sucre ou du miel. La teneur minimale en jaune d’œuf doit être de 70 g par litre
 de produit fini.
 
-Art. 423333
+Art. 423460
 
 Apéritif, amer, bitter
 
@@ -11513,7 +12542,7 @@ du chapitre 36 sont réservées.
 2 L’amer (bitter) est une boisson spiritueuse au goût amer, obtenue par aromatisation
 
 d’alcool éthylique d’origine agricole avec des arômes naturels, des arômes identiques aux naturels ou des préparations aromatisantes. Il doit avoir un goût amer.
-Art. 424334
+Art. 424461
 
 Boisson spiritueuse anisée
 
@@ -11527,21 +12556,7 @@ a.
 
 macération ou distillation;
 
-332
-
-Dénomination ”crème de ” suivie du nom du fruit ou de la matière première,
-à l’exclusion des produits laitiers
-333 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-334 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-163
-
-817.02
 b.
-
-Police des denrées alimentaires et de divers objets usuels
 
 redistillation de l’alcool en présence des graines ou autres parties des plantes
 ci-dessus désignées;
@@ -11563,8 +12578,21 @@ rels issus du bois de réglisse (Glycyrrhiza glabra), impliquant la présence de
 doit satisfaire aux exigences suivantes:
 a.
 
+460
+
 la teneur en acide glycyrrhizique doit être au minimum de 0,05 g par litre et
 au maximum de 0,5 g par litre;
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+461 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+
+176
+
+Ordonnance sur les denrées alimentaires
+
+817.02
 
 b.
 
@@ -11584,7 +12612,7 @@ du fenouil (Foeniculum vulgare).
 
 ci-dessus mentionnées, dans une proportion minimale de 20 % de son titre alcoométrique.
 
-Section 2:335 Teneur en alcool, édulcoration, coupage
+Section 2462 Teneur en alcool, édulcoration, coupage
 Art. 425
 
 Titre alcoométrique volumique (ou teneur en alcool)
@@ -11608,17 +12636,6 @@ eau-de-vie de cidre, eau-de-vie de poiré, eau-de-vie de marc de fruit, eau-devi
 au genièvre, gin, gin distillé, eau-de-vie de gentiane, rhum, eau-de-vie
 d’herbes, vodka, aquavit, ouzo: 37,5 %;
 
-335
-
-164
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 d.
 
 weinbrand, brandy: 36,0 %;
@@ -11632,6 +12649,7 @@ f.
 
 carvi (à l’exclusion de l’aquavit): 30,0 %;
 
+fbis.463 boisson spiritueuse de fruit: 25,0 %;
 g.
 
 liqueurs, spiritueux anisés, boissons spiritueuses au goût amer, ainsi que toutes les boissons spiritueuses sans dénomination de catégorie: 15,0 %; font
@@ -11641,6 +12659,20 @@ l’anis (let. e).
 2 Les boissons spiritueuses dont le titre alcoométrique est plus élevé peuvent être
 
 réduites en vertu de l’art. 400j.
+
+462
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+463 Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er juin 2005
+(RO 2004 457).
+
+177
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Art. 426
 
 Edulcoration, adjonction de bonificateurs
@@ -11655,21 +12687,18 @@ taux, de substances colorantes, d’arômes naturels ou d’arômes identiques a
 4 L’extrait total, après édulcoration ou addition de bonificateurs, ne doit pas dépasser
 
 10 g par litre. Pour les eaux-de-vie de fruit, il ne doit pas dépasser 3 g par litre.
+4bis Les spécialités telles que «Vieille Prune» peuvent contenir entre 20 et 80 g de
+
+sucre par litre.464
 5 L’édulcoration ou l’addition de bonificateurs doit figurer sur l’étiquette.
 
-Art. 426a
+Art. 426a465
 
-Coupage
-
-Le coupage avec de l’alcool éthylique d’origine agricole est interdit pour toutes les
-boissons spiritueuses appartenant à une catégorie de boissons spiritueuses au sens de
-la présente ordonnance.
-
-Section 3:
+Section 3
 
 Etiquetage
 
-Art. 427336
+Art. 427466
 
 Dénomination spécifique
 
@@ -11680,17 +12709,70 @@ boissons spiritueuses.
 
 exigences minimales d’une catégorie de boissons spiritueuses ne peuvent pas porter
 le nom de la catégorie correspondante. Elles doivent être dénommées «boisson spiritueuse», «spiritueux» ou «boisson alcoolique».
+2bis En cas de coupage, les boissons spiritueuses suivantes ne peuvent plus porter
+leur dénomination spécifique:
 
-336
+a.
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+eau-de-vie de vin (art. 401);
+
+b.
+
+brandy (art. 402);
+
+c.
+
+eau-de-vie de marc de raisin ou marc, grappa (art. 403);
+
+d.
+
+eau-de-vie de lies (art. 405);
+
+e.
+
+boisson spiritueuse de céréales, eau-de-vie de céréales (art. 406);
+
+f.
+
+whisky, whiskey (art. 407);
+
+g.
+
+eau-de-vie de fruit (art. 408);
+
+464
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+465 Abrogé par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+466 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-165
+178
+
+Ordonnance sur les denrées alimentaires
+
+h.
+
+eau-de-vie de cidre, eau-de-vie de poiré (art. 409);
+
+i.
+
+eau-de-vie de lies de fruits (art. 411);
+
+j.
+
+rhum (art. 413);
+
+k.
+
+eau-de-vie de pomme de terre (art. 415);
+
+l.
+
+eau-de-vie d’herbes (art. 420).467
 
 817.02
-
-Police des denrées alimentaires et de divers objets usuels
 
 3 L’eau-de-vie de fruit porte la dénomination «eau-de-vie» de suivie du fruit utilisé
 
@@ -11748,6 +12830,18 @@ blanc, le sureau, les cynorhodons et le cassis.
 8 Les eaux-de-vie de baies ou autres fruits obtenues par macération de fruits entiers
 
 non fermentés dans de l’alcool éthylique d’origine agricole, suivie d’une distillation,
+467
+
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457 3553). Voir aussi les disp. fin. de cette modification à la fin
+du présent texte.
+
+179
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 peuvent être dénommées «esprit de», ce mot étant suivi du nom du fruit (p. ex. «esprit de framboise»).
 Art. 428
 
@@ -11760,24 +12854,24 @@ se contredisent ou prêtent à confusion.
 2 Si des indications d’ordre géographique sont mentionnées, la phase de production
 
 au cours de laquelle la boisson spiritueuse a acquis son caractère définitif doit s’être
-166
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
-déroulée dans la région indiquée. Les dispositions de l’ordonnance du 28 mai
-1997337 sur les AOP et les IGP sont réservées.338 L’indication du pays de production
-est régie par l’art. 22a.339
+déroulée dans la région indiquée. Les dispositions de l’ordonnance du 28 mai 1997
+sur les AOP et les IGP468 sont réservées.469 L’indication du pays de production est
+régie par l’art. 22a.470
 3 Les dénominations de fantaisie utilisées pour les boissons spiritueuses anisées ne
 
-doivent pas suggérer qu’il puisse s’agir d’absinthe ou d’une imitation d’absinthe.340
+doivent pas suggérer qu’il puisse s’agir d’absinthe ou d’une imitation d’absinthe.471
 4 Lorsque l’étiquetage indique la matière première utilisée pour la fabrication de
 l’alcool éthylique ou du distillat d’origine agricole, l’alcool ou le distillat doit être
-obtenu exclusivement à partir de cette matière première.341
+obtenu exclusivement à partir de cette matière première.472
 5 En dérogation à l’art. 22, al. 1, let. b, la liste des ingrédients n’est pas obligatoire
 
-sur l’étiquette des boissons spiritueuses visées aux art. 401 à 421a.342
+sur l’étiquette des boissons spiritueuses visées aux art. 401 à 421a.473
+6 Sur l’étiquette des boissons spiritueuses visées à l’art. 427, al. 2bis, les mentions se
+
+référant à des catégories de boissons spiritueuses ne sont autorisées qu’en dehors de
+la dénomination spécifique. Le cas échéant, elles doivent être précédées de la dénomination «spiritueux issu d’un mélange» et présentées dans une liste énumérant les
+composants alcooliques et leur part relative en pour-cent volume par rapport à la teneur totale en alcool du mélange, dans l’ordre décroissant des quantités mises en
+œuvre.474
 Art. 429
 
 Etiquetage dans les restaurants
@@ -11785,31 +12879,17 @@ Etiquetage dans les restaurants
 1 Les cartes des boissons dans les restaurants doivent mentionner, pour les boissons
 
 spiritueuses, la dénomination spécifique, la teneur en alcool en pour-cent volume et
-la contenance. L’obligation de faire figurer la contenance et le titre alcoométrique
-volumique sur les cartes de boissons ne s’applique pas aux spiritueux, ni aux boissons alcooliques diluées à base de boissons spiritueuses (art. 432) et qui sont préparées dans le restaurant même.343
-2 Les récipients de boissons spiritueuses vendues dans les restaurants doivent porter
+la contenance L’obligation de faire figurer la contenance et le titre alcoométrique
 
-de façon bien visible et clairement lisible la dénomination spécifique, le pays de
-production et la teneur en alcool en pour-cent volume.
+468
+469
+470
+471
+472
+473
+474
 
-Section 4: Dispositions spéciales
-Art. 430344
-
-Boissons spiritueuses étrangères
-
-1 Sauf disposition contraire de la présente ordonnance, les boissons spiritueuses
-
-étrangères qui portent une appellation d’origine protégée ou toute autre indication
-protégée conformément à une législation étrangère ne peuvent être mises sur le marché que comme produits d’origine provenant de la région indiquée.
-
-337
-338
-339
-340
-341
-342
-343
-344
+180
 
 RS 910.12
 Phrase introduite par l’art. 24 de l’O du 28 mai 1997 sur les AOP et les IGP, en vigueur
@@ -11821,17 +12901,33 @@ Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1e
 (RO 2002 573).
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le
-1er mai 2002 (RO 2002 573).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
 
-167
+Ordonnance sur les denrées alimentaires
 
 817.02
 
-Police des denrées alimentaires et de divers objets usuels
+volumique sur les cartes de boissons ne s’applique pas aux boissons spiritueuses ni
+aux boissons à base de boissons spiritueuses et qui sont préparées dans le restaurant
+même.475
+2 Les récipients de boissons spiritueuses vendues dans les restaurants doivent porter
 
+de façon bien visible et clairement lisible la dénomination spécifique, le pays de
+production et la teneur en alcool en pour-cent volume.
+
+Section 4
+
+Dispositions spéciales
+
+Art. 430476
+
+Boissons spiritueuses étrangères
+
+1 Sauf disposition contraire de la présente ordonnance, les boissons spiritueuses
+
+étrangères qui portent une appellation d’origine protégée ou toute autre indication
+protégée conformément à une législation étrangère ne peuvent être mises sur le marché que comme produits d’origine provenant de la région indiquée.
 2 Pour l’étiquetage des boissons spiritueuses étrangères, les dispositions générales
 
 sont réservées.
@@ -11839,22 +12935,28 @@ Art. 431
 
 Autres dispositions applicables
 
-Les dispositions de la loi fédérale du 21 juin 1932 sur l’alcool345 et les dispositions
+Les dispositions de la loi fédérale du 21 juin 1932 sur l’alcool477 et les dispositions
 d’exécution qui s’y rapportent sont réservées.
 
-Section 5:
-Boissons alcooliques diluées à base de boissons spiritueuses
-Art. 432
-1 La boisson alcoolique diluée à base de boisson spiritueuse est une boisson spiri-
+...
+Art. 432478
 
-tueuse obtenue par mélange d’une boisson spiritueuse au sens des art. 401 à 424 et
-d’une ou de plusieurs autres boissons définies dans la présente ordonnance. 346
-2 La teneur en alcool de ces boissons doit être supérieure à 0,5 pour cent volume et
+475
 
-ne pas dépasser 15 pour cent volume.
-3 La dénomination spécifique est réglée par l’art. 20. 347
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 457).
+476 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+477 RS 680
+478 Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
 
-Chapitre 39a:348 Autres boissons contenant de l’alcool
+181
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 39a479 Autres boissons contenant de l’alcool
 Art. 432a
 
 Définition
@@ -11864,10 +12966,7 @@ a.
 
 dont le titre alcoométrique est supérieur à 0,5 % volume, et
 
-b.
-
-qui ne sont pas réglementées par les art. 366 à 432.
-
+b.480 qui ne sont pas réglementées par les art. 366 à 431.
 Art. 432b
 
 Exigences minimales et critères de composition
@@ -11875,28 +12974,10 @@ Exigences minimales et critères de composition
 1 Les boissons contenant de la caféine ne doivent pas contenir plus de 150 mg de
 
 caféine par litre.
-2 Les boissons contenant de la quinine ne doivent pas contenir plus de 80 mg de
+2 Les boissons contenant de la quinine ne doivent pas contenir plus de 80 mg de qui-
 
-quinine, calculée en chlorhydrate de quinine, par litre.
-
-345
-346
-
-RS 680
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-347 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-348 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-168
-
-Ordonnance sur les denrées alimentaires
-
+nine, calculée en chlorhydrate de quinine, par litre.
 Art. 432c
-
-817.02
 
 Dénomination spécifique
 
@@ -11913,13 +12994,14 @@ carbone a été rajouté à la boisson à raison de plus de 2 g par litre;
 
 b.
 
-une indication du type «contient de la caféine» pour les boissons dont la teneur en caféine est supérieure à 30 mg par litre;
+une indication du type «contient de la caféine» pour les boissons dont la
+teneur en caféine est supérieure à 30 mg par litre;
 
 c.
 
 une indication du type «contient de la quinine» pour les boissons qui contiennent de la quinine.
 
-Chapitre 40: Interdiction de l’absinthe
+Chapitre 40 Interdiction de l’absinthe
 Art. 433
 1 La fabrication, l’importation, le transport et la vente d’absinthe ou d’imitations de
 
@@ -11927,23 +13009,39 @@ l’absinthe, de même que leur détention en vue de la vente sont interdites.
 2 Est réputée absinthe toute boisson spiritueuse qui contient de la thuyone et des
 
 composants aromatiques de la plante absinthe combinés avec d’autres substances
-aromatiques telles que l’anis, le fenouil et d’autres substances aromatiques semblables, qui présente l’odeur de l’anis ou du fenouil et qui louchit lorsqu’on l’additionne
+aromatiques telles que l’anis, le fenouil et d’autres substances aromatiques sembla-
+
+479
+
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 573).
+480 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+182
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+bles, qui présente l’odeur de l’anis ou du fenouil et qui louchit lorsqu’on l’additionne
 d’eau.
 3 Est réputée imitation de l’absinthe toute boisson alcoolique aromatisée avec de
 
 l’anis, du fenouil ou d’autres substances aromatiques semblables:
 a.
 
-qui louchit lorsqu’on l’additionne de 14 parties d’eau distillée à 20° C, sans
-que la turbidité disparaisse complètement après une nouvelle addition de 16
-parties d’eau distillée à 20° C; ou
+qui louchit lorsqu’on l’additionne de 14 parties d’eau distillée à 20 °C, sans
+que la turbidité disparaisse complètement après une nouvelle addition de
+16 parties d’eau distillée à 20 °C; ou
 
 b.
 
-qui a une teneur en alcool éthylique supérieure à 45 pour cent volume.
+qui a une teneur en alcool éthylique supérieure à 45 % volume.
 
-Chapitre 41: Vinaigre de fermentation, acide acétique comestible
-Section 1: Vinaigre de fermentation
+Chapitre 41 Vinaigre de fermentation, acide acétique comestible
+Section 1
+Vinaigre de fermentation
 Art. 434
 
 Définitions
@@ -11952,12 +13050,6 @@ Définitions
 
 liquides alcooliques.
 2 Sont réputés vinaigres de fermentation:
-
-169
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
 
 a.
 
@@ -11977,10 +13069,8 @@ d.
 
 le vinaigre de petit-lait: vinaigre de fermentation obtenu à partir de petit-lait;
 
-e.
-
-le vinaigre de lactosérum: vinaigre de fermentation obtenu à partir de lactosérum ou d’ultra-filtrat (perméat);
-
+e.481 le vinaigre de sérum de lait: vinaigre de fermentation obtenu à partir de
+sérum de lait ou d’ultra-filtrat (perméat);
 f.
 
 autres sortes de vinaigre de fermentation (p. ex. vinaigre de malt, de bière ou
@@ -11988,6 +13078,8 @@ de miel): vinaigre de fermentation obtenu par la fermentation alcoolique et
 acétique de denrées alimentaires contenant des hydrates de carbone.
 
 3 Sont réputés mélanges de vinaigres de fermentation:
+
+481
 
 a.
 
@@ -12001,6 +13093,15 @@ de fermentation par du jus de citron;
 c.
 
 les mélanges des sortes de vinaigre définies à l’al. 2;
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+183
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
 
 d.
 
@@ -12028,7 +13129,8 @@ moins;
 
 b.
 
-la teneur en alcool éthylique ne doit pas être supérieure à 0,5 pour cent volume, celle du vinaigre de vin, 1 pour cent volume;
+la teneur en alcool éthylique ne doit pas être supérieure à 0,5 % volume,
+celle du vinaigre de vin, 1 pour cent volume;
 
 c.
 
@@ -12045,13 +13147,7 @@ e.
 
 il est interdit d’utiliser des jus obtenus en lessivant des marcs pour la fabrication de vinaigre de fermentation;
 
-170
-
-Ordonnance sur les denrées alimentaires
-
 f.
-
-817.02
 
 il est interdit de mélanger du vinaigre de fermentation avec de l’acide acétique.
 
@@ -12061,31 +13157,36 @@ dients doivent satisfaire en outre aux exigences suivantes:
 a.
 
 le vin et le cidre destinés à la fabrication de vinaigre doivent satisfaire aux
-exigences des chapitres 36 et 37, hormis en ce qui concerne la piqûre acétique et la turbidité;
+exigences des chap. 36 et 37, hormis en ce qui concerne la piqûre acétique et
+la turbidité;
 
 b.
 
-le vinaigre de vin doit contenir au moins 14 pour cent masse d’extrait sans
-sucre, rapporté à l’acidité totale calculée en acide acétique. La teneur en cendres, calculée de la même manière, doit être de 1,4 pour cent masse au
-moins;
+le vinaigre de vin doit contenir au moins 14 % masse d’extrait sans sucre,
+rapporté à l’acidité totale calculée en acide acétique. La teneur en cendres,
+calculée de la même manière, doit être de 1,4 % masse au moins;
 
 c.
 
-le vinaigre de cidre doit contenir au moins 28 pour cent masse d’extrait sans
-sucre, rapporté à l’acidité totale calculée en acide acétique; la teneur en cendres, calculée de la même manière, doit être de 3 pour cent masse au moins;
+le vinaigre de cidre doit contenir au moins 28 % masse d’extrait sans sucre,
+rapporté à l’acidité totale calculée en acide acétique; la teneur en cendres,
+calculée de la même manière, doit être de 3 % masse au moins;
 
 d.
 
 le vin vinaigré doit avoir une acidité totale, calculée en acide acétique, de 30
-à 45 g par litre et une teneur en alcool de 3 à 6 pour cent volume;
+à 45 g par litre et une teneur en alcool de 3 à 6 % volume;
 
-e.
+184
 
-le vinaigre de petit-lait ou de lactosérum doit contenir principalement,
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+e.482 le vinaigre de petit-lait ou de sérum de lait doit contenir principalement,
 comme acides, de l’acide acétique et de l’acide lactique, la teneur en acide
 acétique devant être prédominante. La teneur résiduelle en lactose ne doit
 pas dépasser 5 g par litre;
-
 f.
 
 l’alcoolisation des matières premières pour obtenir des vinaigres de fermentation est interdite.
@@ -12114,15 +13215,8 @@ les al. 1 et 2 sont applicables par analogie.
 
 4 L’«aceto balsamico» doit avoir une teneur en acide d’au moins 6 g par 100 ml, une
 
-teneur en alcool ne dépassant pas 1,5 pour cent volume et une teneur en extrait sans
-sucre d’au moins 30 g par litre.
-
-171
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
+teneur en alcool ne dépassant pas 1,5 % volume et une teneur en extrait sans sucre
+d’au moins 30 g par litre.
 Art. 436
 
 Dénomination spécifique
@@ -12141,6 +13235,9 @@ Art. 437
 Indications complémentaires
 
 Les indications exigées par l’art. 22 doivent être complétées:
+
+482
+
 a.
 
 par la teneur en acide, calculée en acide acétique, exprimée en pour-cent
@@ -12151,18 +13248,33 @@ b.
 dans le cas du vin vinaigré: par la teneur en alcool, exprimée en pour-cent
 volume.
 
-Section 2: Acide acétique comestible
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 457).
+
+185
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 2
+
+Acide acétique comestible
+
 Art. 438
 1 L’acide acétique comestible est de l’acide acétique obtenu par un procédé chimi-
 
-que et dilué dans de l’eau de boisson.
-2 Il doit avoir une teneur en acide d’au plus 14 pour cent masse.
+que et dilué dans de l’eau potable.
+2 Il doit avoir une teneur en acide d’au plus 14 % masse.
 3 Les ingrédients aromatiques sont admis.
 4 La dénomination spécifique est «acide acétique comestible». Les dénominations
 
 telles que «vinaigre», sans autre indication ne sont pas admises.
 
-Titre troisième: Dispositions finales
+Titre 3
+
+Dispositions finales
+
 Art. 439
 
 Abrogation du droit en vigueur
@@ -12170,88 +13282,74 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-349
-
-172
-
-l’ordonnance du 26 mai 1936349 sur les denrées alimentaires;
-
-[RS 4 485; RO 1948 543, 1951 137, 1952 909, 1954 1388, 1957 929 art. 120 al. 2 985,
-1960 330, 1963 1158, 1964 921, 1965 417, 1966 529, 1967 1571, 1969 245, 1971 162,
-1972 139 448 art. 91 1797 2488, 1973 962 ch. II, 1975 653 662, 1976 1718, 1978 1585,
-1979 1760, 1980 22 1155 1514, 1981 1364 2004, 1982 1966, 1983 254, 1984 427, 1985
-633, 1986 418 1924 ch. II 1, 1987 530 art. 14 1727, 1988 1345 800 art. 89 ch. 2, 1989
-2365 2498, 1991 370 annexe ch. 7 1981 ch. II 2, 1996 838 art. 37]
-
-Ordonnance sur les denrées alimentaires
-
-817.02
+l’ordonnance du 26 mai 1936483 sur les denrées alimentaires;
 
 b.
 
-l’arrêté du Conseil fédéral du 26 novembre 1940350 autorisant le département de l’intérieur à modifier l’ordonnance sur le commerce des denrées
+l’arrêté du Conseil fédéral du 26 novembre 1940484 autorisant le département de l’intérieur à modifier l’ordonnance sur le commerce des denrées
 alimentaires et de divers objets usuels;
 
 c.
 
-l’ordonnance du DFI du 28 juin 1989351 sur les délais-limites de vente pour
+l’ordonnance du DFI du 28 juin 1989485 sur les délais-limites de vente pour
 la viande et les préparations de viande;
 
 d.
 
-l’ordonnance d’exécution du DFI du 9 avril 1975352 sur le traitement ou conditionnement de l’eau de boisson;
+l’ordonnance d’exécution du DFI du 9 avril 1975486 sur le traitement ou conditionnement de l’eau potable;
 
 e.
 
-l’ordonnance d’exécution du 12 décembre 1912353 de la loi fédérale prohibant le vin artificiel et le cidre artificiel;
+l’ordonnance d’exécution du 12 décembre 1912487 de la loi fédérale prohibant le vin artificiel et le cidre artificiel;
 
 f.
 
-l’ordonnance du 20 août 1965354 sur l’interdiction de l’absinthe.
+l’ordonnance du 20 août 1965488 sur l’interdiction de l’absinthe.
 
-Art. 440
+483
 
-Modification du droit en vigueur
+484
+485
+486
+487
+488
 
-1. L’ordonnance du 15 août 1990355 sur les œufs est modifiée comme il suit:
-Art. 15, 3e al., deuxième phrase
-...
-Art. 17, 1er al.
-...
-Art. 20, 1er et 2e al.
-...
-2. L’ordonnance du 9 juin 1986356 sur les substances est modifiée comme il suit:
-Art. 20, 1er al., let. b
-...
-3. L’ordonnance du 15 juillet 1970357 sur les déclarations est modifiée comme il
-suit:
-Art. 11
-...
+186
 
-350
-351
-352
-353
-354
-355
-356
-357
-
+[RS 4 485; RO 1948 543, 1951 137, 1952 909, 1954 1388, 1957 929 art. 120 al. 2 985,
+1960 330, 1963 1158, 1964 921, 1965 417, 1966 529, 1967 1571, 1969 245, 1971 162,
+1972 139 448 art. 91 1797 2488, 1973 962 ch. II, 1975 653 662, 1976 1718, 1978 1585,
+1979 1760, 1980 22 1155 1514, 1981 1364 2004, 1982 1966, 1983 254, 1984 427,
+1985 633, 1986 418 1924 ch. II 1, 1987 530 art. 14 1727, 1988 1345 800 art. 89 ch. 2,
+1989 2365 2498, 1991 370 annexe ch. 7 1981 ch. II 2, 1996 838 art. 37]
 [RS 4 634]
 [RO 1989 1444]
 [RO 1975 665, 1976 2738]
 [RS 4 714]
 [RO 1965 669, 1991 952]
-[RO 1990 1549, 1992 957, 1995 2093. RO 1996 838 art. 20]
-RS 814.013. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924. RO 1998 1614 art. 32]
 
-173
+Ordonnance sur les denrées alimentaires
+
+Art. 440
 
 817.02
 
-Police des denrées alimentaires et de divers objets usuels
+Modification du droit en vigueur
 
+1. L’ordonnance du 15 août 1990489 sur les œufs est modifiée comme il suit:
+Art. 15, al. 3, deuxième phrase
+...
+Art. 17, al. 1
+...
+Art. 20, al. 1 et 2
+...
+2. L’ordonnance du 9 juin 1986490 sur les substances est modifiée comme il suit:
+Art. 20, al. 1, let. b
+...
+3. L’ordonnance du 15 juillet 1970491 sur les déclarations est modifiée comme il
+suit:
+Art. 11
+...
 Art. 441
 
 Dispositions transitoires
@@ -12259,31 +13357,49 @@ Dispositions transitoires
 1 Les denrées alimentaires peuvent être fabriquées, conditionnées, étiquetées ou im-
 
 portées conformément à l’ancien droit jusqu’au 31 décembre 1997. Elles peuvent
-être remises au consommateur jusqu’au 31 décembre 1998.358
+être remises au consommateur jusqu’au 31 décembre 1998.492
 2 En dérogation à l’al. 1:
 
 a.
 
 le vin selon l’art. 366 et les boissons spiritueuses selon l’art. 399 peuvent
-être fabriqués conformément à l’ancien droit jusqu’au 31 décembre 1997.359
+être fabriqués conformément à l’ancien droit jusqu’au 31 décembre 1997.493
 Les produits fabriqués jusqu’à cette date peuvent être remis au consommateur conformément à l’ancien droit.
 
+489
+490
+491
+492
+
+[RO 1990 1549, 1992 957, 1995 2093. RO 1996 838 art. 20]
+RS 814.013. La modification mentionnée ci–dessous est insérée dans ladite ordonnance.
+[RO 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924. RO 1998 1614 art. 32]
+Nouvelle teneur selon le ch. I de l’O du 21 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1145).
+493 Nouvelle teneur selon le ch. I de l’O du 21 mai 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1145).
+
+187
+
+817.02
 b.
 
-les dispositions transitoires arrêtées par le DFI sont applicables aux concentrations maximales de substances étrangères (art. 9, 2e al.) et aux quantités
-maximales de micro-organismes (art. 10, 2e al.) fixées par ce département
+Police des denrées alimentaires et de divers objets usuels
+
+les dispositions transitoires arrêtées par le DFI sont applicables aux concentrations maximales de substances étrangères (art. 9, al. 2) et aux quantités
+maximales de micro-organismes (art. 10, al. 2) fixées par ce département
 pour les denrées alimentaires.
 
-c.360 les dispositions transitoires ne s’appliquent pas aux art. 15, al. 2, et 22, al. 1,
+c.494 les dispositions transitoires ne s’appliquent pas aux art. 15, al. 2, et 22, al. 1,
 let. k. Par contre, la mention «produit OGM», visée à l’art. 22, al. 1, let. k, au
 lieu d’être apposée sur l’emballage ou sur l’étiquette, peut, jusqu’au 31 décembre 1997, figurer à un autre endroit (p. ex. sur un écriteau placé sur le
-rayonnage ou sur une ardoise ou un tableau).361 En tout état de cause, il y a
-lieu de veiller à ce que cette indication soit bien visible et facilement lisible.362
-d.363 Lors de la remise de viande d’animaux visés à l’art. 121, let. a et b, et de
+rayonnage ou sur une ardoise ou un tableau).495 En tout état de cause, il y a
+lieu de veiller à ce que cette indication soit bien visible et facilement lisible.496
+d.497 Lors de la remise de viande d’animaux visés à l’art. 121, let. a et b, et de
 produits à base de viande de ces animaux, le délai transitoire concernant
-l’indication du pays de production (art. 22, 1er al., let. e) est le 30 avril 1996.
-Pour les autres denrées alimentaires, le délai transitoire est fixé au 31 décembre 1999.364
-e.365 Pour l’art. 17 le délai transitoire est fixé au 30 juin 1997.
+l’indication du pays de production (art. 22, al. 1, let. e) est le 30 avril 1996.
+Pour les autres denrées alimentaires, le délai transitoire est fixé au 31 décembre 1999.498
+e.499 Pour l’art. 17 le délai transitoire est fixé au 30 juin 1997.
 3 Les autorisations de durée illimitée délivrées selon l’ancien droit doivent être re-
 
 nouvelées d’ici au 30 juin 1998. Les autorisations non renouvelées avant cette date
@@ -12294,21 +13410,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-358
-359
-360
-361
-362
-363
-364
-365
+Dispositions finales de la modification du 19 décembre 1997500
+1 Les denrées alimentaires peuvent être remises aux consommateurs conformément
 
-174
+au droit en vigueur (version du 1er mars 1995501) jusqu’au 31 décembre 1999.
+2 L’indication du pays de production de la viande provenant des animaux visés à
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1145).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1145).
+l’art. 121, let. a et b, et des produits à base de viande contenant de la viande de ces
+animaux est régie par le droit en vigueur (y compris la révision du 3 avril 1996502)
+jusqu’à l’échéance du délai transitoire visé à l’al. 1.
+
+494
+495
+496
+497
+498
+499
+
 RO 1996 1532
 Phrase introduite par le ch. I de l’O du 15 janv. 1997 (RO 1997 292).
 Phrase introduite par le ch. I de l’O du 15 janv. 1997 (RO 1997 292).
@@ -12316,33 +13434,23 @@ Introduite par le ch. I de l’O du 3 avril 1996 (RO 1996 1211).
 Phrase introduite par le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 Introduite par le ch. I de l’O du 21 mai 1997, en vigueur depuis le 1er juillet 1997
 (RO 1997 1145).
+500 RO 1998 108
+501 RO 1995 1491
+502 RO 1996 1211
+
+188
 
 Ordonnance sur les denrées alimentaires
 
 817.02
 
-Dispositions finales de la modification du 19 décembre 1997366
-1
+3 Le vin au sens de l’art. 366 ainsi que les spiritueux au sens de l’art. 399 peuvent
 
-Les denrées alimentaires peuvent être remises aux consommateurs conformément
-au droit en vigueur (version du 1er mars 1995367) jusqu’au 31 décembre 1999.
-2
-
-L’indication du pays de production de la viande provenant des animaux visés à
-l’art. 121, let. a et b, et des produits à base de viande contenant de la viande de ces
-animaux est régie par le droit en vigueur (y compris la révision du 3 avril 1996368)
-jusqu’à l’échéance du délai transitoire visé à l’al. 1.
-3
-
-Le vin au sens de l’art. 366 ainsi que les spiritueux au sens de l’art. 399 peuvent
 être fabriqués conformément au droit en vigueur jusqu’au 31 décembre 1999. Les
 produits fabriqués jusqu’à cette date peuvent être remis aux consommateurs conformément au droit en vigueur, même après cette date.
+4 Aucun délai transitoire n’est applicable à l’art. 122, al. 2 et 3.
 
-4
-
-Aucun délai transitoire n’est applicable à l’art. 122, al. 2 et 3.
-
-Disposition finale de la modification du 27 mars 2002369
+Disposition finale de la modification du 27 mars 2002503
 1 Les denrées alimentaires peuvent encore être fabriquées, importées et étiquetées
 
 selon l’ancien droit jusqu’au 30 avril 2004. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks. Les al. 3 à 7 sont réservés.
@@ -12358,31 +13466,11 @@ validité dès le 30 avril 2002. Il en va de même pour les denrées alimentaire
 
 cocktails à base d’alcool aromatisé qui sont protégés en vertu de l’annexe 8 de
 l’Accord du 21 juin 1999 entre la Communauté européenne et la Confédération
-suisse relatif aux échanges de produits agricoles370, et qui sont fabriqués, étiquetés et
+suisse relatif aux échanges de produits agricoles504, et qui sont fabriqués, étiquetés et
 présentés à la vente jusqu’au 30 juin 2002, peuvent encore être remis selon l’ancien
 droit par les grossistes jusqu’au 30 juin 2003 (art. 39, al. 3, de la loi du 21 juin 1932
-sur l’alcool371), et par les détaillants jusqu’à épuisement des stocks (art. 39, al. 4, de
+sur l’alcool505), et par les détaillants jusqu’à épuisement des stocks (art. 39, al. 4, de
 la loi du 21 juin 1932 sur l’alcool).
-366
-367
-368
-369
-370
-371
-
-RO 1998 108
-RO 1995 1491
-RO 1996 1211
-RO 2002 573
-RS 0.916.026.81; FF 1999 5927
-RS 680
-
-175
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 5 Le vin rouge et le vin rosé suisses des catégories 1 et 2 peuvent être coupés con-
 
 formément à l’ancien droit avec des vins étrangers jusqu’au millésime 2005 y compris. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks.
@@ -12390,6 +13478,21 @@ formément à l’ancien droit avec des vins étrangers jusqu’au millésime 20
 
 droit avec des vins étrangers jusqu’au millésime 2001 y compris. Il peut être remis
 au consommateur jusqu’à épuisement des stocks.
+
+503
+504
+505
+
+RO 2002 573
+RS 0.916.026.81
+RS 680
+
+189
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 7 Aucun délai transitoire n’est applicable:
 
 a.
@@ -12404,123 +13507,138 @@ c.
 
 à l’art. 124, al. 6.
 
-Dispositions finales de la modification du 19 novembre 2003372
+Dispositions finales de la modification du 19 novembre 2003506
 Les organismes génétiquement modifiés et les produits issus de ces organismes qui
 portent l’indication «produit à partir de X modifié par génie génétique», «produit à
 partir de Y modifié par génie génétique» ou «produit par génie génétique» selon
 l’art. 22b peuvent être mis en circulation jusqu’au 31 décembre 2004.
 
-372
+Dispositions finales de la modification du 15 décembre 2003507
+1 Les boissons contenant du vin au sens des art. 376 à 377 peuvent encore être remi-
 
-176
+ses aux consommateurs selon l’ancien droit jusqu’au 31 mai 2005.
+2 Les art. 28, al. 1bis,508 29, al. 2, 30, 30a, 427, al. 2bis et 428, al. 6, font l’objet d’un
 
-RO 2003 4793 ch. I 4.
+délai transitoire jusqu’au 31 mai 2005.
+
+Dispositions finales de la modification du 7 juin 2004509
+Les denrées alimentaires peuvent être remises aux consommateurs selon l’ancien
+droit jusqu’au 31 décembre 2005.
+
+506
+507
+508
+509
+
+190
+
+RO 2003 4793 ch. I 4
+RO 2004 457
+RO 2002 573
+RO 2004 3035
+
+817.02
 
 Ordonnance sur les denrées alimentaires
 
-817.02
-Annexe 1373
+Annexe 1510
 
-Liste des ordonnances édictées par le département
-en vertu des dispositions de délégation
-de la présente ordonnance
+Liste des ordonnances édictées par le DFI en vertu des
+dispositions de délégation de la présente ordonnance
 
-373
-374
-375
-376
-377
-378
-379
-380
-381
-382
-383
+510
+511
+512
+513
+514
+515
+516
+517
+518
+519
 
 a.
 
 Ad art. 6 et 36, al. 3:
-ordonnance du 26 juin 1995 sur la valeur nutritive374
+ordonnance du DFI du 26 juin 1995 sur la valeur nutritive511
 
 b.
 
 Ad art. 7, 9, al. 2, et 16, al. 3:
-ordonnance du 26 juin 1995 sur les substances étrangères et les composants375
+ordonnance du 26 juin 1995 sur les substances étrangères et les composants512
 
 c.
 
-Ad art. 8, al. 2, et 178376, al. 3:
-ordonnance du 26 juin 1995 sur les additifs377
+Ad art. 8, al. 2:
+ordonnance du 27 mars 2002 sur les additifs513
 
 d.
 
 Ad art. 10, al. 2, et 17, al. 4:
-ordonnance du 26 juin 1995 sur les exigences en matière d’hygiène et de microbiologie relatives aux denrées alimentaires, aux objets usuels, aux locaux,
-aux installations et au personnel378
+ordonnance du 26 juin 1995 sur l’hygiène514
 
 e.
 
-Ad art. 15, al. 3379:
-ordonnance du 19 novembre 1996 concernant la procédure d’autorisation relative aux denrées alimentaires OGM. aux additifs OGM et aux auxiliaires
-technologiques OGM380
+Ad art. 15, al. 4:
+ordonnance du 19 novembre 1996 concernant la procédure d’autorisation
+relative aux denrées alimentaires OGM, aux additifs OGM et aux auxiliaires
+technologiques OGM515
 
 f.
 
-Ad art. 39, al. 2:
-ordonnance du 11 août 1976 sur le lait spécial381
+Ad art. 22a, al. 5:
+ordonnance du 6 mars 2000 sur l’indication de la provenance des matières de
+base516
 
 g.
 
 Ad art. 56, al. 2, let. e:
-Ordonnnance du DFI du 10 décembre 1981 réglant la désignation des fromages suisses382
+ordonnance du DFI du 10 décembre 1981 réglant la désignation des fromages suisses517
 
 h.
 
 Ad art. 201, let. a à e:
-ordonnance du 26 juin 1995 sur les champignons383
+ordonnance du 26 juin 1995 sur les champignons518
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 19 déc. 1997 (RO 1998 108). Mise à jour
-selon le ch. II de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
+i.
+
+Ad art. 201, let. f:
+ordonnance du 26 juin 1995 sur les experts en champignons519
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 457).
 RS 817.021.55
 RS 817.021.23
-Cet art. est abrogé.
 RS 817.021.22
 RS 817.051
-Actuellelment al. 4.
 RS 817.021.35
-[RO 1976 1722, 1995 2987. RO 2002 573 ch. III al. 1]
+RS 817.021.51
 RS 817.141
 RS 817.022.291
+RS 817.49
 
-177
+191
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-i.
+j.
 
-Ad art. 201, let. f:
-Ordonnance du DFI du 26 juin 1995 sur les qualifications des experts en
-champignons384
+Ad art. 280, al. 2:
+ordonnance du 12 février 1986 sur la reconnaissance des eaux minérales
+naturelles520
 
 k.
 
-Ad art. 280, al. 2:
-ordonnance du 12 février 1986 sur la reconnaissance des eaux minérales naturelles385
-
-l.
-
 Ad art. 368, al. 4:
-Ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements œnologiques autorisés386
+ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements œnologiques autorisés521
 
-384
-385
-386
+520
+521
 
-178
+192
 
-RS 817.49
 RS 817.364
 RS 817.022.361
 
@@ -12528,11 +13646,12 @@ RS 817.022.361
 
 Ordonnance sur les denrées alimentaires
 
-Annexe 2387
-(art. 182, 3e al., let. a)
+Annexe 2522
+(art. 182, al. 3, let. a et abis)
 
 Composition essentielle des préparations pour nourrissons lorsqu’elles sont reconstituées selon les instructions du fabricant
 Remarque: les valeurs indiquées se rapportent aux produits prêts à la consommation.
+
 1
 
 Energie
@@ -12551,66 +13670,74 @@ Teneur en protéines=teneur en azote×6,38 pour les protéines lactiques.
 Teneur en protéines=teneur en azote×6,25 pour les protéines de soja et les
 hydrolysats partiels de protéines.
 On entend par «indice chimique» le plus faible des rapports existant entre la
-quantité de chaque acide aminé essentiel de la protéine considérée et la quantité de chaque acide aminé correspondant de la protéine de référence.
+quantité de chaque acide aminé essentiel de la protéine considérée et la
+quantité de chaque acide aminé correspondant de la protéine de référence.
 
 21
 
 Préparations à base de protéines lactiques
 Minimum
-Maximum
 0,45 g/100 kJ
-0,7 g/100 kJ
 (1,8 g/100 kcal)
-(3 g/100 kcal)
-A valeur énergétique égale, la préparation doit contenir une quantité disponible de chacun des acides aminés essentiels et semi-essentiels au moins égale à
-celle contenue dans la protéine de référence (lait maternel selon ch. 26); toutefois, pour les calculs, les concentrations de méthionine et de cystine peuvent
-être comptées ensemble.
 
+Maximum
+0,7 g/100 kJ
+(3 g/100 kcal)
+
+A valeur énergétique égale, la préparation doit contenir une quantité disponible de chacun des acides aminés essentiels et semi-essentiels au moins égale
+à celle contenue dans la protéine de référence (lait maternel selon ch. 26);
+toutefois, pour les calculs, les concentrations de méthionine et de cystine
+peuvent être comptées ensemble.
 22
 
 Préparations à base d’hydrolysats partiels de protéines
 Minimum
-Maximum
 0,56 g/100 kJ
-0,7 g/100 kJ
 (2,25 g/100 kcal)
+
+Maximum
+0,7 g/100 kJ
 (3 g/100 kcal)
-A valeur énergétique égale, la préparation doit contenir une quantité disponible de chacun des acides aminés essentiels et semi-essentiels au moins égale à
-celle contenue dans la protéine de référence (lait maternel selon ch. 26); toutefois, pour les calculs, les concentrations de méthionine et de cystine peuvent
-être comptées ensemble.
-Le coefficient d’efficacité protéique (PER) et l’utilisation protéique nette
-(NPU) doivent être au moins égaux à ceux de la caséine.
-La teneur en taurine doit être au moins égale à 10 µmoles/100 kJ
-(42 µmoles/100 kJ) et la teneur en L-carnitine doit être au moins égale à
-1,8 µmoles/100 kJ (7,5 µmoles/100 kJ).
 
-387
+A valeur énergétique égale, la préparation doit contenir une quantité disponible de chacun des acides aminés essentiels et semi-essentiels au moins égale
+à celle contenue dans la protéine de référence (lait maternel selon ch. 26);
 
-Nouvelle teneur selon le ch. II de l’O du 19 déc. 1997 (RO 1998 108).
+522
 
-179
+Nouvelle teneur selon le ch. II de l’O du 19 déc. 1997 (RO 1998 108). Mise à jour selon
+le ch. II al. 2 de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+193
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
+toutefois, pour les calculs, les concentrations de méthionine et de cystine
+peuvent être comptées ensemble.
+Le coefficient d’efficacité protéique (PER) et l’utilisation protéique nette
+(NPU) doivent être au moins égaux à ceux de la caséine.
+La teneur en taurine doit être au moins égale à 10 µmoles/100 kJ
+(42 µmoles/100 kJ) et la teneur en L-carnitine doit être au moins égale à
+1,8 µmoles/100 kJ (7,5 µmoles/100 kJ).
 23
 
-Préparations à base de protéines de soja, seules ou mélangées avec des
-protéines lactiques
+Préparations à base de protéines de soja, seules ou mélangées avec des protéines lactiques
 Minimum
-Maximum
 0,56 g/100 kJ
-0,7 g/100 kJ
 (2,25 g/100 kcal)
+
+Maximum
+0,7 g/100 kJ
 (3 g/100 kcal)
-Seules les protéines de soja peuvent être employées pour la fabrication de ces
-préparations.
-L’indice chimique n’est pas inférieur à 80 pour cent masse de celui de la protéine de référence (lait maternel selon ch. 25).
+
+Seules les protéines de soja peuvent être employées pour la fabrication de
+ces préparations.
+L’indice chimique n’est pas inférieur à 80 pour cent masse de celui de la
+protéine de référence (lait maternel selon ch. 25).
 A valeur énergétique égale, la préparation doit contenir une quantité disponible de méthionine au moins égale à celle contenue dans la protéine de référence (lait maternel selon ch. 26).
 La teneur en L-carnitine doit être au moins égale à 1,8 µmol/100 kJ
 (7,5 µmol/100 kcal).
-
 24
 
 Dans tous les cas, des acides aminés ne peuvent être ajoutés que dans le but
@@ -12619,7 +13746,7 @@ d’améliorer la valeur nutritive des protéines et uniquement dans les proport
 25
 
 Les teneurs en acides aminés des protéines du lait maternel sont les suivantes
-(en g/100 g de protéines)1:
+(en g/100 g de protéines)523:
 Arginine
 Cystine
 Histidine
@@ -12632,9 +13759,10 @@ Thréonine
 Tryptophane
 Tyrosine
 Valine
-1
 
-180
+523
+
+194
 
 3,8
 1,3
@@ -12649,8 +13777,8 @@ Valine
 3,2
 4,5
 
-Teneur en acides aminés de denrées alimentaires et données biologiques sur les
-protéines. Etudes de la FAO sur la nutrition, no 24, Rome 1970, art. 375 et 383.
+Teneur en acides aminés de denrées alimentaires et données biologiques sur les protéines.
+Etudes de la FAO sur la nutrition, no 24, Rome 1970, art. 375 et 383.
 
 817.02
 
@@ -12660,7 +13788,6 @@ Ordonnance sur les denrées alimentaires
 
 Les teneurs en acides aminés essentiels et semi-essentiels du lait maternel
 sont les suivantes:
-
 Arginine
 Cystine
 Histidine
@@ -12673,6 +13800,7 @@ Thréonine
 Tryptophane
 Tyrosine
 Valine
+
 3
 
 mg/100 kJ
@@ -12707,14 +13835,14 @@ mg/100 kcal
 
 Lipides
 Minimum
-1,05 g/100 kJ
+1,05g/100 kJ
 (4,4 g/100 kcal)
+
+31
 
 Maximum
 1,5 g/100 kJ
-(6,5 g/100 kcal)
-
-31
+(6,5g/100 kcal)
 
 L’utilisation des substances suivantes est interdite:
 – huile de sésame
@@ -12726,44 +13854,47 @@ Acide laurique
 Minimum
 –
 
-Maximum
-15 pour cent masse de la teneur totale en matières grasses
-
 33
 
 Acide myristique
 Minimum
-Maximum
 –
-15 pour cent masse de la teneur totale en matières
-grasses
 
 34
 
+Maximum
+15 % masse de la teneur totale en matières
+grasses
+
 Acide linoléique (sous forme de glycérides=linoléates)
 Minimum
-Maximum
 70 mg/100 kJ
-285 mg/100 kJ
-(300 mg/100 kcal) (1200 mg/100 kcal)
+(300 mg/100 kcal)
 
 35
+
+Maximum
+15 % masse de la teneur totale en matières
+grasses
+
+Maximum
+285 mg/100 kJ
+(1200 mg/100 kcal)
 
 La teneur en acide alpha-linolénique ne doit pas être inférieure à 12 mg/100
 kJ (50 mg/100 kcal).
 Le rapport acide linoléique/alpha-linolénique ne doit pas être inférieur à 5 ni
 supérieur à 15.
-
-36
-
-La teneur en isomères trans d’acides gras ne doit pas être supérieure à 4 pour
-cent de la teneur totale en matières grasses.
-
-181
+195
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
+
+36
+
+La teneur en isomères trans d’acides gras ne doit pas être supérieure à 4 %
+de la teneur totale en matières grasses.
 
 37
 
@@ -12774,9 +13905,9 @@ teneur totale en matières grasses.
 
 Des acides gras poly-insaturés (LCP) à chaînes longues (20 et 22 atomes de
 carbone) peuvent être ajoutés. Dans ce cas, leur teneur ne doit pas être supérieure:
-– à 1 pour cent de la teneur totale en matières grasses pour les LCP n-3 et
-– à 2 pour cent de la teneur totale en matières grasses pour les LCP n-6 (1 %
-de la teneur totale en matières grasses pour l’acide arachidonique).
+– à 1 % de la teneur totale en matières grasses pour les LCP n-3 et
+– à 2 % de la teneur totale en matières grasses pour les LCP n-6 (1 % de la
+teneur totale en matières grasses pour l’acide arachidonique).
 La teneur en acide eicosapentaténoïque (20:5 n-3) ne doit pas être supérieure
 à la teneur en acide docosahexaénoïque (22:6 n-3).
 
@@ -12787,11 +13918,11 @@ Minimum
 1,7 g/100 kJ
 (7 g/100 kcal)
 
+41
+
 Maximum
 3,4 g/100 kJ
 (14 g/100 kcal)
-
-41
 
 Seuls les glucides ci-après peuvent être utilisés:
 – lactose
@@ -12806,14 +13937,16 @@ Seuls les glucides ci-après peuvent être utilisés:
 
 Lactose
 Minimum
-Maximum
 0,85 g/100 kJ
-–
 (3,5 g/100 kcal)
-–
-La présente disposition n’est pas applicable aux préparations dans lesquelles
-les protéines de soja représentent plus de 50 pour cent masse de la teneur totale en protéines.
 
+Maximum
+–
+–
+
+La présente disposition n’est pas applicable aux préparations dans lesquelles
+les protéines de soja représentent plus de 50 % masse de la teneur totale en
+protéines.
 43
 
 Saccharose
@@ -12822,18 +13955,17 @@ Minimum
 
 44
 
-182
-
-Maximum
-20 pour cent masse de la teneur totale en
-hydrates de carbone
-
 Amidon précuit et/ou amidon gélatinisé
 Minimum
-Maximum
 –
-2 g/100 ml et 30 pour cent masse de la
-teneur totale en hydrates de carbone
+
+196
+
+Maximum
+20 % de la teneur totale en hydrates de carbone
+Maximum
+2 g/100 ml et 30 % masse de la teneur totale en
+hydrates de carbone
 
 817.02
 
@@ -12854,11 +13986,11 @@ Chlore (mg)
 Calcium (mg)
 Phosphore (mg)
 Magnésium (mg)
-Fer (mg)1
+Fer (mg)524
 Zinc (mg)
 Cuivre (µg)
 Iode (µg)
-Sélénium (µg)2
+Sélénium (µg)525
 
 pour 100 kcal
 
@@ -12899,6 +14031,11 @@ Maximum
 50
 50
 25
+
+60
+145
+125
+
 5
 0,5
 0,5
@@ -12906,9 +14043,6 @@ Maximum
 5
 –
 
-60
-145
-125
 –
 90
 15
@@ -12918,18 +14052,17 @@ Maximum
 –
 3
 
-1 Les valeurs limites sont applicables aux préparations enrichies en fer.
-2 Limite applicable aux préparations contenant du sélénium ajouté.
-
 Le rapport calcium/phosphore n’est pas inférieur à 1,2 ni supérieur à 2.
 52
 
 Préparations à base de protéines de soja, seules ou mélangées avec des protéines lactiques
-Toutes les exigences énoncées sous ch. 51 sont applicables, sauf celles relatives au fer et au zinc, qui sont remplacées par les prescriptions suivantes:
+Toutes les exigences énoncées sous ch. 51 sont applicables, sauf celles
+relatives au fer et au zinc, qui sont remplacées par les prescriptions suivantes:
 pour 100 kJ
 
 Fer (mg)
 Zinc (mg)
+
 6
 
 pour 100 kcal
@@ -12957,13 +14090,15 @@ Maximum
 Vitamines
 pour 100 kJ
 
-Vitamine A (µg-ER)1
-Vitamine D (µg)2
+Vitamine A (µg-ER)526
+Vitamine D (µg)527
+
 Thiamine (µg) 12
-Riboflavine (µg)
-Niacine (mg-EN)3
-Acide pantothénique
-(µg)
+
+524
+525
+526
+527
 
 pour 100 kcal
 
@@ -12973,78 +14108,87 @@ Maximum
 
 Minimum
 
-Maximum
-
 14
 0,25
 10
-14
-0,2
-70
 
 43
 0,65
-–
-–
-–
 –
 
 60
 1
 40
-60
-0,8
-300
+
+Maximum
 
 180
+
 2,5
 –
-–
-–
-–
 
-183
+Les valeurs limites sont applicables aux préparations enrichies en fer.
+Limite applicable aux préparations contenant du sélénium ajouté.
+ER=équivalent rétinol all–trans.
+Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg=400 UI de vitamines D.
+
+197
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
 pour 100 kJ
+
+pour 100 kcal
+
 Minimum
 
+7
+
+Maximum
+
+Minimum
+
+Maximum
+
+60
+
+–
+
+Riboflavine (µg)
+
+14
+
+–
+
+Niacine (mg-EN)528
+Acide pantothénique (µg)
 Vitamine B6 (µg)
 Biotine (µg)
 Acide folique (µg)
 Vitamine B12 (µg)
 Vitamine C (mg)
 Vitamine K (µg)
-Vitamine E
-(mg-α-ET) 4
+Vitamine E (mg-α-ET)529
 
-1
-2
-3
-4
-
-7
-
+0,2
+70
 9
 0,4
 1
 0,025
 1,9
-01
-0,5/g d’acides polyinsaturés exprimés en
-acide linoléique,
-mais en
-aucun cas
+1
+0,5/g
+0,5/g d’acides
+polyinsaturés
+exprimés en
+acide linoléique, mais
+en aucun cas
 inférieur à
-0,1 mg
-pour 100 kJ
-disponibles
-
-pour 100 kcal
-Maximum
+0,1 mg pour
+100 kJ disponibles
 
 –
 –
@@ -13053,56 +14197,58 @@ Maximum
 –
 –
 –
+–
+–
 
-Minimum
-
-Maximum
-
+0,8
+300
 35
 1,5
 4
 0,1
 8
 4
-0,5/g d’acides polyinsaturés exprimés en
-acide linoléique,
-mais en
-aucun cas
+0,5/g
+0,5/g d’acides
+polyinsaturés
+exprimés en
+acide linoléique, mais
+en aucun cas
 inférieur à
-0,5 mg
-pour 100 kJ
-disponibles
+0,5 mg pour
+100 kJ disponibles
 
-ER=équivalent rétinol all-trans.
-Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg=400 UI de vitamines D.
-EN=équivalent niacine=mg acide nicotinique+mg tryptophane/60.
-α-ET=d-α-équivalent tocophérol.
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 Les nucléotides suivants peuvent être ajoutés:
-Maximum 1
+Maximum530
 
 Monophosphate 5’ de cytidine
 Monophosphate 5’ de uridine
 Monophosphate 5’ d’adénosine
 Monophosphate 5’ de guanosine
 Monophosphate 5’ d’inosine
-1
 
-184
+528
+529
+530
 
-–
-–
-–
-–
-–
-–
+198
 
 (mg/100 kJ)
 
 mg/100 kcal
 
 0,60
-0.42
+0,42
 0,36
 0,12
 0,24
@@ -13113,15 +14259,16 @@ mg/100 kcal
 0,50
 1,00
 
-La concentration en nucléotides ne doit pas dépasser 1,2 mg/100 kJ
-(5 mg/100 kcal).
+EN=équivalent niacine=mg acide nicotinique+mg tryptophane/60.
+α–ET=d–α–équivalent tocophérol.
+La concentration en nucléotides ne doit pas dépasser 1,2 mg/100 kJ (5 mg/100 kcal).
 
 817.02
 
 Ordonnance sur les denrées alimentaires
 
-Annexe 3388
-(art. 182, 3e al., let. c, et 4e al., let. b)
+Annexe 3531
+(art. 182, al. 3, let. c, et al. 4, let. b)
 
 Substances nutritives
 1. Vitamines
@@ -13179,11 +14326,11 @@ Vitamine E
 
 Vitamine K
 
-388
+531
 
 Nouvelle teneur selon le ch. II de l’O du 19 déc. 1997 (RO 1998 108).
 
-185
+199
 
 817.02
 
@@ -13239,7 +14386,6 @@ oxyde de zinc
 carbonate de manganèse
 chlorure de manganèse
 citrate de manganèse
-sulfate de manganèse
 
 Magnésium (Mg)
 
@@ -13252,7 +14398,7 @@ Zinc (Zn)
 
 Manganèse (Mn)
 
-186
+200
 
 Ordonnance sur les denrées alimentaires
 
@@ -13268,6 +14414,7 @@ Sélénium (Se)
 
 Sels autorisés
 
+sulfate de manganèse
 gluconate de manganèse
 bicarbonate de sodium
 chlorure de sodium
@@ -13309,12 +14456,15 @@ taurine
 monophosphate 5’ de cytidine et ses sels de sodium
 monophosphate 5’ d’uridine et ses sels de sodium
 monophosphate 5’ d’adénosine et ses sels de sodium
+201
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 monophosphate 5’ de guanosine et ses sels de sodium
 monophosphate 5’ d’inosine et ses sels de sodium
 
-187
-
-817.02
 4. Autres
 choline
 chlorure de choline
@@ -13322,20 +14472,19 @@ citrates de choline
 tartrates de choline
 inositol
 
-188
-
-Police des denrées alimentaires et de divers objets usuels
+202
 
 817.02
 
 Ordonnance sur les denrées alimentaires
 
-Annexe 4389
-(art. 182, 4e al., let. a)
+Annexe 4532
+(art. 182, al. 4, let. a et abis)
 
 Composition essentielle des préparations de suite lorsqu’elles
 sont reconstituées selon les instructions du fabricant
 Remarque: les valeurs indiquées se rapportent aux produits prêts à la consommation.
+
 1
 
 Energie
@@ -13350,17 +14499,18 @@ Maximum
 (80 kcal/100 ml)
 
 Protéines
-Teneur en protéines=teneur en azote×6,38 pour les protéines lactiques.
-Teneur en protéines=teneur en azote×6,25 pour les protéines de soja.
+Teneur en protéines = teneur en azote × 6,38 pour les protéines lactiques.
+Teneur en protéines = teneur en azote × 6,25 pour les protéines de soja.
 Minimum
-Maximum
 0,5 g/100 kJ
-1 g/100 kJ
 (2,25 g/100 kcal)
+
+Maximum
+1 g/100 kJ
 (4,5 g/100 kcal)
-L’indice chimique des protéines présentes n’est pas inférieur à 80 pour cent
-de celui de la protéine de référence (caséine ou lait maternel), dont les teneurs
-en acides aminés sont les suivantes (g/100g protéine)1:
+
+L’indice chimique des protéines présentes n’est pas inférieur à 80 % de celui
+de la protéine de référence (caséine ou lait maternel), dont les teneurs en acides aminés sont les suivantes (en g/100 g de protéine)533:
 
 Arginine
 Cystine
@@ -13374,9 +14524,8 @@ Thréonine
 Tryptophane
 Tyrosine
 Valine
-1
 
-Caséine
+Caseine
 
 Lait maternel
 
@@ -13406,22 +14555,22 @@ Lait maternel
 3,2
 4,5
 
-Teneur en acides aminés de denrées alimentaires et données biologiques sur les
-protéines. Etudes de la FAO sur la nutrition, no 24, Rome 1970, art. 375 et 383.
+532
 
-On entend par «indice chimique» le plus faible des rapports existant entre la
-quantité de chaque acide aminé essentiel de la protéine considérée et la quantité de chaque acide aminé correspondant de la protéine de référence.
+Nouvelle teneur selon le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 457).
+533 Teneur en acides aminés de denrées alimentaires et données biologiques sur les protéines.
+Etudes de la FAO sur la nutrition, no 24, Rome 1970, art. 375 et 383.
 
-389
-
-Nouvelle teneur selon le ch. II de l’O du 19 déc. 1997 (RO 1998 108).
-
-189
+203
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
+On entend par «indice chimique» le plus faible des rapports existant entre la
+quantité de chaque acide aminé essentiel de la protéine considérée et la
+quantité de chaque acide aminé correspondant de la protéine de référence.
 Pour les préparations de suite à base de protéines de soja, seules ou mélangées avec des protéines lactiques, seules les protéines de soja peuvent être
 employées.
 Des acides aminés peuvent être ajoutés aux préparations de suite dans le but
@@ -13429,6 +14578,7 @@ d’améliorer la valeur nutritive des protéines, dans les proportions nécessa
 à cet effet.
 A valeur énergétique égale, ces préparations doivent contenir une quantité
 disponible de méthionine au moins égale à celle contenue dans le lait maternel, tel que défini à l’annexe 2, ch. 26.
+
 3
 
 Lipides
@@ -13436,11 +14586,11 @@ Minimum
 0,8 g/100 kJ
 (3,3 g/100 kcal)
 
+31
+
 Maximum
 1,5 g/100 kJ
 (6,5 g/100 kcal)
-
-31
 
 L’utilisation des substances suivantes est interdite:
 – huile de sésame
@@ -13452,37 +14602,46 @@ Acide laurique
 Minimum
 –
 
-Maximum
-15 pour cent masse de la teneur totale en matières grasses
-
 33
 
 Acide myristique
 Minimum
-Maximum
 –
-15 pour cent masse de la teneur totale en matières grasses
 
 34
 
-Acide linoléique (sous forme de glycérides=linoléates)
-Minimum
 Maximum
+15 % masse de la teneur totale en matières
+grasses
+Maximum
+15 % masse de la teneur totale en matières
+grasses
+
+Acide linoléique (sous forme de glycérides = linoléates)
+Minimum
 70 mg/100 kJ
-–
 (300 mg/100 kcal):
+
+Maximum
+–
+
 cette valeur minimale ne s’applique qu’aux laits de suite additionnés d’huiles
 végétales
-
 35
 
-La teneur en isomères trans d’acides gras ne doit pas être supérieure à 4 pour
-cent de la teneur totale en matières grasses.
+La teneur en isomères trans d’acides gras ne doit pas être supérieure à 4 %
+de la teneur totale en matières grasses.
 
 36
 
-La teneur en acide érucique ne doit pas être supérieure à 1 pour cent de la
-teneur totale en matières grasses.
+La teneur en acide érucique ne doit pas être supérieure à 1 % de la teneur
+totale en matières grasses.
+
+204
+
+817.02
+
+Ordonnance sur les denrées alimentaires
 
 4
 
@@ -13491,40 +14650,32 @@ Minimum
 1,7 g/100 kJ
 (7 g/100 kcal)
 
-41
-
-190
-
 Maximum
 3,4 g/100 kJ
 (14 g/100 kcal)
 
+41
+
 L’utilisation d’ingrédients contenant du gluten est interdite.
-
-817.02
-
-Ordonnance sur les denrées alimentaires
 
 42
 
 Lactose
 Minimum
-Maximum
 0,45 g/100 kJ
-–
 (1,8 g/100 kcal)
-La présente disposition n’est pas applicable aux préparations de suite dans
-lesquelles les protéines de soja représentent plus de 50 pour cent masse de la
-teneur totale en protéines.
 
+Maximum
+–
+
+La présente disposition n’est pas applicable aux préparations de suite dans
+lesquelles les protéines de soja représentent plus de 50 % masse de la teneur
+totale en protéines.
 43
 
 Saccharose, fructose, miel
 Minimum
-Maximum
 –
-isolément ou ensemble: 20 pour cent masse de la teneur
-totale en glucides
 
 5
 
@@ -13533,12 +14684,17 @@ Sels minéraux
 51
 
 Fer, iode
-pour 100 kJ
+
+Maximum
+isolément ou ensemble: 20 % masse de la teneur
+totale en glucides
+
+par 100 kJ
 
 Fer (mg)
 Iode (µg)
 
-pour 100 kcal
+par 100 kcal
 
 Minimum
 
@@ -13568,9 +14724,7 @@ Zinc
 
 Préparations de suite entièrement à base de lait
 Minimum
-Maximum
 0,12 mg/100 kJ
-–
 (0,5 mg/100 kcal)
 
 522
@@ -13578,46 +14732,75 @@ Maximum
 Préparations de suite contenant des protéines de soja, seules ou mélangées
 avec du lait
 Minimum
-Maximum
 0,18 mg/100 kJ
-–
 (0,75 mg/100 kcal)
 
 53
 
+Maximum
+–
+
+Maximum
+–
+
 Autres sels minéraux
 Les taux sont au moins égaux à ceux que l’on trouve normalement dans le
 lait, réduits, le cas échéant, dans la même proportion que le taux protéique de
-la préparation de suite par rapport à celui du lait.
 
-54
-
-Le rapport calcium/phosphore n’est pas supérieur à 2.
-
-191
+205
 
 817.02
 
-6
-
 Police des denrées alimentaires et de divers objets usuels
 
+la préparation de suite par rapport à celui du lait. Font référence les teneurs
+en sels minéraux suivantes:
+par 100 g de composants par gramme de protéine
+solides non gras
+
+Sodium (mg)
+Potassium (mg)
+Chlorure (mg)
+Calcium (mg)
+Phosphore (mg)
+Magnésium (mg)
+Cuivre (µg)
+
+550
+1680
+1050
+1350
+1070
+135
+225
+
+15
+43
+28
+35
+28
+3,5
+6
+
+54
+
+Le rapport calcium/phosphore n’est pas supérieur à 2,0.
+
+6
+
 Vitamines
-pour 100 kJ
+par 100 kJ
 Minimum
 
-Vitamine A (µg-ER)1
-Vitamine D (µg)2
+Vitamine A (µg-ER)534
+Vitamine D (µg)535
 Vitamine C (mg)
-Vitamine E (mg-α-ET)1
+Vitamine E (mg-α-ET)536
 
-1
-2
-3
+534
+535
 
-7
-
-pour 100 kcal
+par 100 kcal
 Maximum
 
 14
@@ -13626,17 +14809,27 @@ Maximum
 0,75
 1,9
 –
-0,5/g d’aci- –
-des polyinsaturés exprimés en
-acide linoléique,
-mais en
+0,5/g
+–
+d’acides
+polyinsaturés
+exprimés en
+acide linoléique, mais en
 aucun cas
 inférieur à
-0,1 mg
-pour 100 kJ
-disponibles
+0,1 mg pour
+100 kJ disponibles
 
 Minimum
+
+ER = tous les équivalents trans rétinol.
+Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg = 400 UI
+de vitamine D.
+536 α–ET= δ–α–équivalent tocophérol.
+
+206
+
+Maximum
 
 60
 180
@@ -13644,39 +14837,44 @@ Minimum
 3
 8
 –
-0,5/g d’acides polyinsaturés exprimés en
-acide linoléique,
-mais en
+0,5/g
+–
+d’acides
+polyinsaturés
+exprimés en
+acide linoléique, mais en
 aucun cas
 inférieur à
-0,5 mg
-pour 100 kJ
-disponibles
+0,5 mg pour
+100 kJ disponibles
 
-ER = é quivalent rétinol all-trans.
-Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg = 400 UI de vitamines D.
-α-ET=d-α-équivalent tocophérol.
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+7
 
 Les nucléotides suivants peuvent être ajoutés:
-Maximum1
 
 Monophosphate 5’ de cytidine
-Monophosphate 5’ de uridine
+Monophosphate 5’ d’uridine
 Monophosphate 5’ d’adénosine
 Monophosphate 5’ de guanosine
 Monophosphate 5’ d’inosine
-1
 
-192
+537
+538
 
-Maximum
+Maximum537
+
+Maximum538
 
 (mg/100 kJ)
 
-mg/100 kcal
+(mg/100 kcal)
 
 0,60
-0.42
+0,42
 0,36
 0,12
 0,24
@@ -13687,15 +14885,17 @@ mg/100 kcal
 0,50
 1,00
 
-La concentration en nucléotides ne doit pas dépasser 1,2 mg/100 kJ
-(5 mg/100 kcal)
+La concentration en nucléotides ne doit pas dépasser 1,2 mg/100 kJ (5 mg/100 kcal).
+La concentration en nucléotides ne doit pas dépasser 1,2 mg/100 kJ (5 mg/100 kcal).
+
+207
 
 817.02
 
-Ordonnance sur les denrées alimentaires
+Police des denrées alimentaires et de divers objets usuels
 
-Annexe 5390
-(art. 182, 7e al.)
+Annexe 5539
+(art. 182, al. 7)
 
 Critères de composition des préparations pour nourrissons
 autorisant une revendication
@@ -13703,69 +14903,108 @@ Revendication
 
 Conditions autorisant la revendication
 
-1. Protéines adaptées
+1.
 
-La teneur en protéines est inférieure à 0,6 g/100 kJ
-(2,5 g/100 kcal) et le rapport protéines lactosérum/caséines n’est pas inférieur à 1,0.
-2. Faible teneur en sodium La teneur en sodium est inférieure à 9 mg/100 kJ
-(39 mg/100 kcal).
-3. Sans saccharose
+Protéines adaptées
+
+La teneur en protéines est inférieure
+à 0,6 g/100 kJ (2,5 g/100 kcal) et le rapport
+protéines lactosérum/caséines n’est pas inférieur à 1,0.
+
+2.
+
+Faible teneur en sodium
+
+La teneur en sodium est inférieure à
+9 mg/100 kJ (39 mg/100 kcal).
+
+3.
+
+Sans saccharose
+
 Absence de saccharose
-4. Lactose uniquement
+
+4.
+
+Lactose uniquement
+
 Le lactose est le seul glucide présent.
-5. Sans lactose
-Absence de lactose1
-6. Enrichi en fer
+
+5.
+
+Sans lactose
+
+Absence de lactose540
+
+6.
+
+Enrichi en fer
+
 Addition de fer
-a. Les préparations satisfont aux dispositions établies à
-7. Réduction du risque
-l’annexe 2, ch. 22 et la quantité de protéines imd’allergie aux protéines
-munoréactives mesurée à l’aide de méthodes généde lait. Cette allégation
-ralement acceptées est inférieure à 1 pour cent des
-peut comporter des tersubstances contenant de l’azote dans les préparames faisant référence à
-tions.
-une propriété allergénique réduite ou antigéni- b. Une indication précisant que le produit ne doit pas
-être consommé par des nourrissons allergiques aux
-que réduite.
-protéines intactes qui sont à la base de la préparation doit figurer sur l’étiquette, à moins que des essais cliniques généralement admis démontrent que
-la préparation est tolérée par plus de 90 pour cent
-des nourrissons (intervalle de confiance 95%) souffrant d’hypersensibilité aux protéines qui sont à la
-base de l’hydrolysat.
-c. Les préparations administrées par voie orale ne doivent pas provoquer de réactions de sensibilisation
-chez les animaux auxquels les protéines intactes qui
-sont à la base de la préparation ont été administrées.
-d. Des données objectives et vérifiées scientifiquement
-comme preuves des propriétés d’allégations doivent
-être disponibles.
-1
 
-Lorsque déterminé à l’aide d’une méthode dont la limite de détection sera fixée ultérieurement.
+7.
 
-390
+a. Les préparations satisfont aux dispositions
+Réduction du risque d’allergie
+établies à l’annexe 2, ch. 22 et la quantité
+aux protéines de lait. Cette allégation peut comporter des termes de protéines immunoréactives mesurée à
+l’aide de méthodes généralement accepfaisant référence à une propriété
+tées est inférieure à 1 pour cent des subsallergénique réduite ou antigénitances contenant de l’azote dans les prépaque réduite.
+rations.
+b. Une indication précisant que le produit ne
+doit pas être consommé par des nourrissons allergiques aux protéines intactes qui
+sont à la base de la préparation doit figurer
+sur l’étiquette, à moins que des essais
+cliniques généralement admis démontrent
+que la préparation est tolérée par plus de
+90 % des nourrissons (intervalle de
+confiance 95 %) souffrant d’hypersensibilité aux protéines qui sont à la base
+de l’hydrolysat.
+
+539
 
 Nouvelle teneur selon le ch. II de l’O du 19 déc. 1997 (RO 1998 108). Mise à jour selon
 le ch. II al. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
+540 Lorsque déterminé à l’aide d’une méthode dont la limite de détection sera fixée
+ultérieurement.
 
-193
+208
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Revendication
+
+Conditions autorisant la revendication
+
+c. Les préparations administrées par voie
+orale ne doivent pas provoquer de réactions de sensibilisation chez les animaux
+auxquels les protéines intactes qui sont à
+la base de la préparation ont été administrées.
+d. Des données objectives et vérifiées scientifiquement comme preuves des propriétés
+d’allégations doivent être disponibles.
+
+209
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 6391
-(art. 182, al. 6bis)
+Annexe 6541
+(art. 182, al. 6bis et 183 al. 6)
 
 Valeurs de référence pour l’étiquetage nutritionnel des denrées
-destinées aux nourrissons et aux jeunes enfants
+destinées aux nourrissons et aux enfants en bas âge
 Substance nutritive
 
-Valeur de référence d’étiquetage
+Valeur de référence
 
 Vitamine A
 Vitamine D
 Vitamine C
-Thiamine
-Riboflavine
+Vitamine B1 (thiamine)
+Vitamine B2 (riboflavine)
 Equivalents niacine
 Vitamine B6
 Folate
@@ -13777,39 +15016,57 @@ Iode
 Sélénium
 Cuivre
 
-(µg) 400
-(µg) 10
-(mg) 25
-(mg) 0,5
-(mg) 0,8
-(mg) 9
-(mg) 0,7
-(µg) 100
-(µg) 0,7
-(mg) 400
-(mg) 6
-(mg) 4
-(µg) 70
-(µg) 10
-(mg) 0,4
+(µg)
+(µg)
+(mg)
+(mg)
+(mg)
+(mg)
+(mg)
+(µg)
+(µg)
+(mg)
+(mg)
+(mg)
+(µg)
+(µg)
+(mg)
 
-391
+541
 
-194
+210
 
-Introduite par le ch. II de l’O du 19 déc. 1997 (RO 1998 108).
+400
+10
+25
+0,5
+0,8
+9
+0,7
+100
+0,7
+400
+6
+4
+70
+10
+0,4
+
+Introduite par le ch. II de l’O du 19 déc. 1997 (RO 1998 108). Nouvelle teneur selon le
+ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
 
 817.02
 
 Ordonnance sur les denrées alimentaires
 
-Annexe 7392
-(art. 181, 2e et 5e al.)
+Annexe 7542
+(art. 181, al. 2 et 5)
 
 Critères de composition concernant les denrées alimentaires
 de remplacement pour contrôle du poids
 Les spécifications portent sur les produits prêts à l’emploi qui sont commercialisés
 tels quels ou qui doivent être reconstituées selon les instructions du fabricant.
+
 1
 
 Energie
@@ -13831,8 +15088,10 @@ Protéines
 
 21
 
-L’apport protidique des produits visés à l’art. 181, al. 1, let. a et b, doit représenter entre 25 et 50 pour cent de l’apport énergétique total de ces produits.
-L’apport protidique des produits visés à l’art. 181, al. 1, let. b, ne doit en aucun cas dépasser 125 g.
+L’apport protidique des produits visés à l’art. 181, al. 1, let. a et b, doit
+représenter entre 25 et 50 % de l’apport énergétique total de ces produits.
+L’apport protidique des produits visés à l’art. 181, al. 1, let. b, ne doit en
+aucun cas dépasser 125 g.
 
 22
 
@@ -13840,7 +15099,11 @@ Les dispositions visées ci-dessus concernant les protéines se rapportent aux
 protéines dont l’indice chimique est égal à celui de la protéine de référence
 correspondante à l’OAA/OMS (1985).
 
-Protéine de référence393
+542
+543
+
+Protéine de référence543
+
 g/100 g protéine
 
 Cystine + méthionine
@@ -13848,13 +15111,10 @@ Histidine
 Isoleucine
 Leucine
 Lysine
-Phénylalanine + tyrosine
+Phénylalanine + Tyrosine
 Thréonine
 Tryptophane
 Valine
-
-392
-393
 
 1,7
 1,6
@@ -13871,18 +15131,18 @@ Organisation mondiale de la Santé. Besoins énergétiques et besoins en protéi
 d’une consultation conjointe d’experts FAO/OMS/UNU. Organisation mondiale de la
 Santé, Genève 1985 (série de rapports techniques, 724).
 
-195
+211
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Si l’indice chimique d’une protéine est inférieur à 100 pour cent de celui de la
+Si l’indice chimique d’une protéine est inférieur à 100 % de celui de la
 protéine de référence, la quantité minimale de cette protéine doit être augmentée en conséquence. L’indice chimique de la protéine doit en tout état de
-cause être au moins égal à 80 pour cent de celui de la protéine de référence.
+cause être au moins égal à 80 % de celui de la protéine de référence.
 23
 
-Par "indice chimique", on entend le rapport le plus faible entre la quantité de
+Par «indice chimique», on entend le rapport le plus faible entre la quantité de
 chaque acide aminé essentiel contenue dans la protéine qui fait l’objet de
 l’expérimentation et la quantité de chaque acide aminé correspondant contenue dans la protéine de référence.
 
@@ -13897,8 +15157,8 @@ Lipides
 
 31
 
-L’apport énergétique de la matière grasse ne doit pas dépasser 30 pour cent
-de l’apport énergétique total du produit.
+L’apport énergétique de la matière grasse ne doit pas dépasser 30 % de
+l’apport énergétique total du produit.
 
 32
 
@@ -13923,40 +15183,27 @@ Vitamines et sels minéraux
 51
 
 Pour la ration journalière complète, les produits visés à l’art. 181, al. 1, let. a,
-doivent apporter au moins 100 pour cent des quantités de vitamines et de sels
-minéraux spécifiées dans le tableau suivant.
+doivent apporter au moins 100 % des quantités de vitamines et de sels minéraux spécifiées dans le tableau suivant.
 
 52
 
 Les produits visés à l’art. 181, al. 1, let. b, doivent apporter, par repas, au
-moins 30 pour cent des quantités de vitamines et de sels minéraux spécifiées
-dans le tableau suivant et au minimum 500 mg de potassium.
+moins 30 % des quantités de vitamines et de sels minéraux spécifiées dans le
+tableau suivant et au minimum 500 mg de potassium.
 Vitamine A
 Vitamine D
 Vitamine E
 Vitamine C
 Thiamine
 Riboflavine
-Niacine
-Vitamine B6
-Folate
-Vitamine B12
-Biotine
-Acide pantothénique
 
-196
+212
 
 (µg équivalent rétinol)
 (µg)
 (mg équivalent tocophérol)
 (mg)
 (mg)
-(mg)
-(mg équivalent nicotinamide)
-(mg)
-(µg)
-(µg)
-(µg)
 (mg)
 
 700
@@ -13965,15 +15212,15 @@ Acide pantothénique
 45
 1,1
 1,6
-18
-1,5
-200
-1,4
-15
-3
 
 Ordonnance sur les denrées alimentaires
 
+Niacine
+Vitamine B6
+Folate
+Vitamine B12
+Biotine
+Acide pantothénique
 Calcium
 Phosphore
 Potassium
@@ -13986,6 +15233,12 @@ Sodium
 Magnésium
 Manganèse
 
+(mg équivalent nicotinamide)
+(mg)
+(µg)
+(µg)
+(µg)
+(mg)
 (mg)
 (mg)
 (mg)
@@ -13999,6 +15252,12 @@ Manganèse
 (mg)
 
 817.02
+18
+1,5
+200
+1,4
+15
+3
 700
 550
 3100
@@ -14011,44 +15270,45 @@ Manganèse
 150
 1
 
-197
+213
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 8394
+Annexe 8544
 (art. 47, al. 1, let. a, et art. 48, let. d)
 
-Pictogramme indiquant la température de conservation maximale
-autorisée
+Pictogramme indiquant la température de conservation
+maximale autorisée
 
 6
 
-394
+544
 
-198
+214
 
 Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-817.02
-
 Ordonnance sur les denrées alimentaires
 
-Annexe 9395
+817.02
+Annexe 9545
 (art. 183, al. 3, let. a et 5, let. c)
 
-Composition des préparations à base de céréales destinés
-aux nourrissons et enfants en bas âge
+Composition des préparations à base de céréales destinées aux
+nourrissons et aux enfants en bas âge
 Les exigences relatives aux nutriments portent sur des produits prêts à l’emploi,
 commercialisés en tant que tels ou reconstitués selon les instructions du fabricant.
+
 1
 
 Teneur en céréales
 Les préparations à base de céréales doivent être fabriquées principalement à
-partir d’une ou de plusieurs céréales broyées et/ou de produits à base de racines amylacées. La teneur en céréales et/ou en racines amylacées ne peut
-être inférieure à 25 % masse (en poids sec) du produit fini.
+partir d’une ou de plusieurs céréales broyées et/ou de produits broyés à base
+de racines amylacées. La teneur en céréales et/ou en racines amylacées ne
+peut être inférieure à 25 % masse (en poids sec) du produit fini.
 
 2
 
@@ -14061,26 +15321,36 @@ doit pas dépasser 1,3 g/100 kJ (5,5 g/100 kcal).
 
 22
 
-La quantité de protéines ajoutées ne doit pas être inférieure à 0,48 g/100 kJ
-(2 g/100 kcal).
+Pour les produits visés à l’art. 183, al. 2, let. b, la quantité de protéines ajoutées ne doit pas être inférieure à 0,48 g/100 kJ (2 g/100 kcal).
 
 23
 
-Pour les biscuits visés à l’art. 183, al. 2, let. d, dans lesquels est ajouté un
-aliment riche en protéines, et qui sont présentés comme tels, la quantité de
-protéines ajoutées ne doit pas être inférieure à 0,36 g/100 kJ
+Pour les biscuits visés à l’art. 183, al. 2, let. d, dans lesquels est ajouté
+un aliment riche en protéines, et qui sont présentés comme tels, la quantité
+de protéines ajoutées ne doit pas être inférieure à 0,36 g/100 kJ
 (1,5 g/100 kcal).
 
 24
 
 Il faut que l’indice chimique de la protéine ajoutée soit au moins égal à 80 %
 de celui de la protéine de référence (caséine, cf. tableau sous ch. 25), ou que
-le coefficient d’efficacité protéique (CEP) de la protéine dans le mélange
-soit au moins égal à 70 % de la protéine de référence. En tout état de cause,
-des acides aminés ne peuvent être ajoutés que dans le but d’améliorer la
-valeur nutritionnelle du mélange de protéines et uniquement dans les proportions nécessaires à cet effet.
+le coefficient d’efficacité protéique (CEP) de la protéine dans le mélange soit
+au moins égal à 70 % de la protéine de référence. En tout état de cause, des
+acides aminés ne peuvent être ajoutés que dans le but d’améliorer la valeur
+nutritionnelle du mélange de protéines et uniquement dans les proportions
+nécessaires à cet effet.
 
+545
+
+Introduite par le ch. II al. 3 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon
+le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+215
+
+817.02
 25
+
+Police des denrées alimentaires et de divers objets usuels
 
 Teneur en acides aminés de la caséine
 (g par 100 g de protéines)
@@ -14091,27 +15361,6 @@ Histidine
 Isoleucine
 Leucine
 Lysine
-
-395
-
-3,7
-0,3
-2,9
-5,4
-9,5
-8,1
-
-Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-199
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-(g par 100 g de protéines)
-
 Méthionine
 Phénylalanine
 Thréonine
@@ -14119,6 +15368,12 @@ Tryptophane
 Tyrosine
 Valine
 
+3,7
+0,3
+2,9
+5,4
+9,5
+8,1
 2,8
 5,2
 4,7
@@ -14156,23 +15411,22 @@ doit pas dépasser 0,8 g/100 kJ (3,3 g/100 kcal).
 
 42
 
-Pour les produits visés à l’art. 183, al. 2, let. b, la teneur en lipides ne peut
-dépasser 1,1 g/100 kJ (4,5 g/100 kcal). Si la teneur en lipides dépasse
+Pour les produits visés à l’art. 183, al. 2, let. b, la teneur en lipides ne doit
+pas dépasser 1,1 g/100 kJ (4,5 g/100 kcal). Si la teneur en lipides dépasse
 0,8 g/100 kJ (3,3 g/100 kcal):
-a.
-
-la quantité d’acide laurique ne doit pas dépasser 15 % de la teneur
+a. la quantité d’acide laurique ne doit pas dépasser 15 % de la teneur totale
+en lipides;
+b. la quantité d’acide myristique ne doit pas dépasser 15 % de la teneur
 totale en lipides;
+c. la quantité d’acide linoléique (sous la forme de glycérides = linoléates)
+ne doit pas être inférieure à 70 mg/100 kJ (300 mg/100 kcal) et ne doit
+pas dépasser 285 mg/100 kJ (1200 mg/100 kcal).
 
-b.
+216
 
-la quantité d’acide myristique ne doit pas dépasser 15 % de la teneur
-totale en lipides
+817.02
 
-c.
-
-la quantité d’acide linoléique (sous la forme de glycérides = linoléates) ne doit pas être inférieure à 70mg/100 kJ (300 mg/100 kcal)
-et ne peut dépasser 285 mg/100 kJ (1 200 mg/100 kcal).
+Ordonnance sur les denrées alimentaires
 
 5
 
@@ -14181,36 +15435,19 @@ Sels minéraux
 51
 
 Sodium
-
-200
-
-a.
-
-les sels de sodium ne peuvent être ajoutés aux préparations à base de
+a. les sels de sodium ne peuvent être ajoutés aux préparations à base de
 céréales qu’à des fins technologiques;
-
-b.
-
-la teneur en sodium des préparations à base de céréales ne doit pas
+b. la teneur en sodium des préparations à base de céréales ne doit pas
 dépasser 25 mg/100 kJ (100 mg/100 kcal).
-
-817.02
-
-Ordonnance sur les denrées alimentaires
 
 52
 
 Calcium
-a.
-
-pour les produits visés à l’art. 183, al. 2, let. b, la quantité de calcium
-ne doit pas être inférieure à 20 mg/100 kJ (80 mg/100 kcal);
-
-b.
-
-pour les produits visés à l’art. 183, al. 2, let. d, fabriqués avec du lait
-(biscuits au lait) et présentés comme tels, la quantité de calcium ne
-doit pas être inférieure à 12 mg/100 kJ (50 mg/ 100 kcal).
+a. pour les produits visés à l’art. 183, al. 2, let. b, la quantité de calcium ne
+doit pas être inférieure à 20 mg/100 kJ (80 mg/100 kcal);
+b. pour les produits visés à l’art. 183, al. 2, let. d, fabriqués avec du lait
+(biscuits au lait) et présentés comme tels, la quantité de calcium ne doit
+pas être inférieure à 12 mg/100 kJ (50 mg/ 100 kcal).
 
 6
 
@@ -14226,60 +15463,56 @@ Pour les préparations à base de céréales, la quantité de thiamine ne doit p
 Pour les produits visés à l’art. 183, al. 2, let. b, les teneurs suivantes sont
 applicables:
 par 100 kJ
-min.
 
-max.
-
-min.
-
-max.
-
-Vitamine A (µg RE1)
-
-14
-
-43
-
-60
-
-180
-
-Vitamine D (µg)2)
-
-0,25
-
-0,75
-
-1
-
-3
-
-1)
-2)
+Vitamine A (µg ER)a
+Vitamine D (µg)b
+a
+b
 
 63
 
 par 100 kcal
 
-RE = tous les équivalents trans rétinol
-sous forme de cholécalciférol, dont 10 µg = 400 UI vitamine D.
+min.
+
+max.
+
+min.
+
+max.
+
+14
+0,25
+
+43
+0,75
+
+60
+1
+
+180
+3
+
+ER = tous les équivalents trans rétinol
+sous forme de cholécalciférol, dont 10 µg = 400 UI de vitamine D
 
 Les valeurs fixées au ch. 62 s’appliquent également si des vitamines A et D
 sont ajoutées à d’autres préparations à base de céréales.
 
-201
+217
 
 817.02
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 10396
+Annexe 10546
 (art. 183, al. 3, let. b, et 5, let. c)
 
 Composition des aliments destinés aux nourrissons et enfants
 en bas âge autres que les préparations à base de céréales
 Les exigences relatives aux nutriments portent sur des produits prêts à l’emploi,
 commercialisés en tant que tels ou reconstitués selon les instructions du fabricant.
+
 1
 
 Protéines
@@ -14289,79 +15522,53 @@ Protéines
 Si la viande, le poulet, le poisson, les abats ou une autre source traditionnelle
 de protéines sont les seuls ingrédients mentionnés dans la dénomination du
 produit:
+a. la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines mentionnés doivent au total constituer au moins
+40 % en poids du produit,
+b. la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités ne doivent pas être inférieurs à 25 %, en
+poids, du total des sources protéiniques citées,
+c. la teneur en protéines des sources citées ne doit pas être inférieure à
+1,7 g/100 kJ (7 g/100 kcal).
 
 12
-
-13
-
-396
-
-202
-
-a.
-
-la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines mentionnés doivent au total constituer au
-moins 40 % en poids du produit,
-
-b.
-
-la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités ne doivent pas être inférieurs à 25 %, en
-poids, du total des sources protéiniques citées,
-
-c.
-
-la teneur en protéines des sources citées ne doit pas être inférieure à
-1,7 g/100 kJ (7 g/100 kcal).
 
 Si la viande, le poulet, le poisson, les abats ou une autre source traditionnelle
 de protéines pris séparément ou en combinaison sont mentionnés en premier
 lieu dans la dénomination du produit, que ce dernier soit ou non présenté
 sous forme d’un repas:
-a.
-
-la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités doivent au total constituer au moins 10 %
-en poids du produit;
-
-b.
-
-la viande, le poulet, les abats ou une autre source traditionnelle de
-protéines cités ne doivent pas être inférieurs à 25 %, en poids, des
-sources protéiniques citées;
-
-c.
-
-la teneur en protéines des sources citées ne doit pas être inférieure à
+a. la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités doivent au total constituer au moins 10 % en
+poids du produit;
+b. la viande, le poulet, les abats ou une autre source traditionnelle de protéines cités ne doivent pas être inférieurs à 25 %, en poids, des sources
+protéiniques citées;
+c. la teneur en protéines des sources citées ne doit pas être inférieure à
 1 g/100 kJ (4 g/100 kcal).
 
+13
+
 Si la viande, le poulet, le poisson, les abats ou une autre source traditionnelle
-de protéines, pris séparément ou en combinaison, figurent, mais pas en
-premier lieu, dans la dénomination du produit, que ce dernier soit ou non
-présenté sous forme d’un repas:
+de protéines, pris séparément ou en combinaison, figurent, mais pas en premier lieu, dans la dénomination du produit, que ce dernier soit ou non présenté sous forme d’un repas:
+
+546
+
+218
 
 Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
 Ordonnance sur les denrées alimentaires
 
-817.02
-
 a.
-
-la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités doivent au total constituer au moins 8 %
-en poids du produit;
-
 b.
-
-la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités ne doivent pas être inférieurs à 25 %, en
-poids, du total des sources protéiniques citées;
-
 c.
-
-la teneur en protéines des sources citées ne doit pas être inférieure à
-0,5 g/100 kJ (2,2 g/100 kcal);
-
 d.
 
+817.02
+
+la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités doivent au total constituer au moins 8 % en
+poids du produit;
+la viande, le poulet, le poisson, les abats ou une autre source traditionnelle de protéines cités ne doivent pas être inférieurs à 25 %, en
+poids, du total des sources protéiniques citées;
+la teneur en protéines des sources citées ne doit pas être inférieure à 0,5
+g/100 kJ (2,2 g/100 kcal);
 la quantité totale des protéines contenues dans le produit ne doit pas
 être inférieure à 0,7 g/100 kJ (3 g/100 kcal).
 
@@ -14394,8 +15601,7 @@ doit pas être inférieure à 2,2 g/100 kcal. Les exigences énoncées aux point
 18
 
 L’ajout d’acides aminés n’est autorisé qu’aux fins de l’amélioration de la
-valeur nutritive des protéines présentes et seulement dans les proportions
-nécessaires à cet effet.
+valeur nutritive des protéines présentes et seulement dans les proportions nécessaires à cet effet.
 
 2
 
@@ -14403,28 +15609,15 @@ Glucides
 La teneur globale en glucides des jus de fruits et de légumes et des nectars
 de fruits, des préparations à base de fruits, des desserts ou des puddings ne
 peut dépasser:
-a.
+a. 10 g/100 ml pour les jus de légumes et les boissons à base de légumes,
+b. 15 g/100 ml pour les jus de fruits, les nectars de fruits et les boissons à
+base de fruits,
+c. 20 g/100 g pour les préparations ne contenant que des fruits,
+d. 25 g/100 g pour les desserts et les puddings,
+e. 5 g/100 g pour les autres boissons qui ne sont pas fabriquées à base de
+lait
 
-10 g/100 ml pour les jus de légumes et les boissons à base de légumes,
-
-b.
-
-15 g/100 ml pour les jus de fruits, les nectars de fruits et les boissons
-à base de fruits,
-
-c.
-
-20 g/100 g pour les préparations ne contenant que des fruits,
-
-d.
-
-25 g/100 g pour les desserts et les puddings,
-
-e.
-
-5 g/100 g pour les autres boissons qui ne sont pas fabriquées à base
-de lait
-203
+219
 
 817.02
 
@@ -14478,7 +15671,7 @@ vitamine C du produit fini ne doit pas être inférieure à 6 mg/100 kJ
 
 Vitamine A
 Dans les jus de légumes, la teneur en vitamine A du produit fini ne doit pas
-être inférieure à 25 µg ER/100 kJ (100 µg ER/100 kcal)397. La vitamine A ne
+être inférieure à 25 µg ER/100 kJ (100 µg ER/100 kcal)547. La vitamine A ne
 doit pas être ajoutée aux autres aliments pour bébés.
 
 53
@@ -14486,40 +15679,40 @@ doit pas être ajoutée aux autres aliments pour bébés.
 Vitamine D
 La vitamine D ne doit pas être ajoutée aux aliments autres que les préparations à base de céréales.
 
-397
+547
 
-204
+220
 
 ER: tous les équivalents trans rétinol.
 
 Ordonnance sur les denrées alimentaires
 
 817.02
-Annexe 11398
-(art. 183, al. 3, let. c )
+Annexe 11548
+(art. 183, al. 3, let. c, 5bis et 6)
 
 Substances nutritives
 1. Vitamines
 Vitamine A
 Rétinol
-Acétate de rétinol
-Palmitate de rétinol
+Acétate de rétinyl
+Palmitate de rétinyl
 Bêta-carotène
 Vitamine D
 Vitamine D2 (= ergocalciférol)
 Vitamine D3 (= cholécalciférol)
-Vitamine B1
+Vitamine B1 (thiamine)
 Chlorhydrate de thiamine
 Nitrate de thiamine
-Vitamine B2
+Vitamine B2 (riboflavine)
 Riboflavine
-Riboflavine-5’-phosphate de sodium
+Riboflavine-5-phosphate de sodium
 Niacine
 Nicotinamide
 Acide nicotinique
 Vitamine B6
 Chlorhydrate de pyridoxine
-Pyridoxine-5’-phosphate
+Pyridoxine-5-phosphate
 Dipalmitate de pyridoxine
 Acide pantothénique
 D-pantothénate de calcium
@@ -14527,6 +15720,18 @@ D-pantothénate de sodium
 Pantothénol
 Folate
 Acide folique
+
+548
+
+Introduite par le ch. II al. 3 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon
+le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+221
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Vitamine B12
 Cyanocobalamine
 Hydroxocobalamine
@@ -14535,18 +15740,6 @@ D-biotine
 Vitamine C
 Acide L-ascorbique
 L-ascorbate de sodium
-
-398
-
-Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-205
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 L-ascorbate de calcium
 Acide 6-palmityl-L-ascorbique (L-palmitate d’ascorbyle)
 Ascorbate de potassium
@@ -14559,13 +15752,13 @@ Acétate de D-alpha-tocophérol
 Acétate de DL-alpha-tocophérol
 
 2. Acides aminés
-L-arginine
-L-cystine
-L-histidine
+L-arginine et ses chlorhydrates
+L-cystine et ses chlorhydrates
+L-histidine et ses chlorhydrates
 L-isoleucine et ses chlorhydrates
-L-leucine
-L-lysine
-L-cystéine
+L-leucine et ses chlorhydrates
+L-lysine et ses chlorhydrates
+L-cystéine et ses chlorhydrates
 L-méthionine
 L-phénylalanine
 L-thréonine
@@ -14578,11 +15771,18 @@ Choline
 Chlorure de choline
 Citrate de choline
 Bitartrate de choline
+
+222
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
 Inositol
 L-carnitine
 L-chlorhydrate de carnitine
 
-4. Sels minéraux et oligo-éléments
+4. Sels minéraux (macro-éléments et oligo-éléments)
 Calcium
 Carbonate de calcium
 Chlorure de calcium
@@ -14590,12 +15790,6 @@ Citrates de calcium
 Gluconate de calcium
 Glycérophosphate de calcium
 Lactate de calcium
-206
-
-Ordonnance sur les denrées alimentaires
-
-817.02
-
 Oxyde de calcium
 Hydroxyde de calcium
 Orthophosphates de calcium
@@ -14612,7 +15806,7 @@ Lactate de magnésium
 Glycérophosphate de magnésium
 Potassium
 Chlorure de potassium
-Citrates de calcium
+Citrates de potassium
 Gluconate de potassium
 Lactate de potassium
 Glycérophosphate de potassium
@@ -14625,6 +15819,13 @@ Sulfate de fer(II)
 Fumarate de fer(II)
 Diphosphate de fer(III) (pyrophosphate de fer(III))
 Fer élémentaire (carbonylé + électrolytique + réduit à l’hydrogène)
+
+223
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
 Saccharate de fer(III)
 Diphosphate sodique de fer(III)
 Carbonate de fer(II)
@@ -14643,13 +15844,6 @@ Sulfate de zinc
 Oxyde de zinc
 Gluconate de zinc
 Manganèse
-
-207
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
 Carbonate de manganèse(II)
 Chlorure de manganèse(II)
 Citrate de manganèse(II)
@@ -14662,30 +15856,33 @@ Iodure de potassium
 Iodate de potassium
 Iodate de sodium
 
-208
+224
 
 817.02
 
 Ordonnance sur les denrées alimentaires
 
-Annexe 12399
-(art. 183, al. 6)
+Annexe 12549
+(art. 183, al. 7)
 
 Teneurs maximales pour les vitamines, les sels minéraux et
 les oligo-éléments ajoutés aux préparations à base de céréales et
-aux autres aliments destinés aux nourrissons et aux enfants
-en bas âge
+aux autres aliments destinés aux nourrissons et
+aux enfants en bas âge
 Les exigences relatives aux éléments nutritifs s’appliquent aux produits prêts à
-l’emploi, commercialisés comme tels ou reconstitués selon les instructions du fabricant, à l’exception du potassium et du calcium, pour lesquels les exigences concernent le produit tel qu’il est vendu.
-Eléments nutritifs
+consommer, commercialisés comme tels ou à reconstituer selon les instructions du
+fabricant. Font exception le potassium et le calcium, pour lesquels les exigences
+concernent le produit tel qu’il est remis au consommateur.
+Substances nutritives
 
 Teneur maximale pour 100 kcal
 
 Vitamine A (µg ER)
+Vitamine D (µg)
 Vitamine E (mg a-ET)
 Vitamine C (mg)
-Thiamine (mg)
-Riboflavine (mg)
+Vitamine B1 (thiamine) (mg)
+Vitamine B2 (riboflavine) (mg)
 Niacine (mg EN)
 Vitamine B6 (mg)
 Acide folique (µg)
@@ -14698,11 +15895,14 @@ Magnésium (mg)
 Fer (mg)
 Zinc (mg)
 Cuivre (µg)
+Iode (µg)
+Manganèse (mg)
 
-1801)
+180a
+3a
 3
-12,5/252)/1253)
-0,25/0,54)
+12,5/25b/125c
+0,25/0,5d
 0,4
 4,5
 0,35
@@ -14711,67 +15911,81 @@ Cuivre (µg)
 1,5
 10
 160
-80/1805)/1006)
+80/180e/100f
 40
 3
 2
 40
-
-399
-
-Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
-
-209
-
-817.02
-
-Police des denrées alimentaires et de divers objets usuels
-
-Eléments nutritifs
-
-Teneur maximale pour 100 kcal
-
-Iode (µg)
-Manganèse (mg)
-
 35
 0,6
 
-1)
-2)
-3)
-4)
-5)
-6)
+a
+b
+c
+d
+e
+f
 
-210
+549
 
-Conformément aux dispositions des annexes 10 et 11.
+Conformément aux dispositions des annexes 9 et 10.
 Teneur maximale applicable aux produits enrichis en fer.
-Teneur maximale applicable aux préparations à base de fruits, aux jus de fruits, aux nectars de fruits et aux jus de légumes.
+Teneur maximale applicable aux préparations à base de fruits, aux jus de fruits,
+aux nectars de fruits et aux jus de légumes.
 Teneur maximale applicable aux préparations à base de céréales.
 Teneur maximale applicable aux produits visés à l’art. 183, al. 2, let. a et b.
 Teneur maximale applicable aux produits visés à l’art. 183, al. 2, let. d.
 
-Annexe 13400
+Introduite par le ch. II al. 3 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon
+le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
+
+225
+
+Annexe 13550
 (art. 184, al. 6)
 
 817.02
 
-211
+226
 
-400
+550
 
-Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+Augmentation de la
+performance lors d’une
+dépense musculaire sur
+une courte durée en
+condition anaérobie.
 
-jusqu’à 3 fois l’apport
-journalier par ration journalière; à l’exception des
-vitamines A et D
+Sert à transporter les
+acides gras dans les
+mitochondries et permet
+leur oxydation optimale
+(libération d’énergie).
 
-en mg par 100 g et par
-ration journalière
+Mention admise
+
+Remarques
+
+Ne convient pas aux Mention selon laenfants ni aux jeunes quelle une
+augmentation du
+en période de croissance, ne convient pas poids peut intervepour une prise à long nir.
+terme.
+
+Ne doit pas être revendiqué en tant que produit amaigrissant ou
+pour la réduction de la
+masse graisseuse.
+
+Conditions
+
+Introduite par le ch. II al. 3 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis
+le 1er mai 2004 (RO 2004 457).
+
+jusqu’à 3 fois l’apport journalier par ration journalière;
+à l’exception des vitamines
+A et D
+
+en mg par 100 g/100 ml
+et par ration journalière
 
 Vitamines
 
@@ -14813,58 +16027,29 @@ Sels
 
 Substance
 
-Augmentation de la
-performance lors d’une
-dépense musculaire sur
-une courte durée en
-condition anaérobie.
+Liste des substances admises dans les aliments destinés aux personnes ayant besoin d’un apport énergétique ou
+nutritionnel accru (aliments d’appoint)
 
-Sert à transporter les
-acides gras dans les
-mitochondries et permet
-leur oxydation optimale
-(libération d’énergie).
+Police des denrées alimentaires et de divers objets usuels
 
-Mention admise
-
-Remarques
-
-Ne convient pas aux Mention selon
-enfants ni aux jeunes laquelle une
-en période de croisaugmentation du
-sance, ne convient pas poids peut intervepour une prise à long nir.
-terme.
-
-Ne doit pas être revendiqué en tant que
-produit amaigrissant ou
-pour la réduction de la
-masse graisseuse.
-
-Conditions
-
-Liste des substances admises dans les produits destinés aux personnes ayant besoin d’un apport énergétique et
-nutritionnel accru
-
-Ordonnance sur les denrées alimentaires
-
-en mg par 100 g et par
-ration journalière
+en mg par 100 g/100 ml
+et par ration journalière
 
 Etiquetage
 
 en µg par ration
 journalière
 
-en µg par ration
+en mg par ration
 journalière
 
-en µg par ration
+en mg par ration
 journalière
 
-en µg par ration
+en mg par ration
 journalière
 
-en µg par ration
+en mg par ration
 journalière
 
 Molybdène
@@ -14877,7 +16062,7 @@ L-arginine
 
 L-ornithine
 
-212
+227
 
 Taurine
 
@@ -14898,7 +16083,7 @@ Sels minéraux
 
 Substance
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les denrées alimentaires
 
 jusqu’à 1 g/portion
 
@@ -14933,7 +16118,7 @@ Remarques
 
 817.02
 
-213
+228
 
 Acides aminés
 
@@ -14941,15 +16126,15 @@ Substance
 
 Sels
 
-Ordonnance sur les denrées alimentaires
-
 en mg par ration
 journalière ou en
 mg/100 g protéines
 
 Etiquetage
 
-Apport journalier minimum
+Police des denrées alimentaires et de divers objets usuels
+
+apport journalier minimum
 (l’apport optimal est env. 2
 fois plus élevé):
 L-lysine 700 mg
@@ -14972,16 +16157,16 @@ Remarques
 
 817.02
 
-Police des denrées alimentaires et de divers objets usuels
+Ordonnance sur les denrées alimentaires
 
-Annexe 14401
-(art. 184a, 184b, al. 2 et 4)
+Annexe 14551
+(art. 184, al. 6, 184a, al. 4, et 184b, al. 2 à 4)
 
 Vitamines et sels minéraux admis dans les compléments
-alimentaires et apport journalier recommandé pour les adultes
-Vitamine/Sel minéral
+alimentaires et apport journalier admis pour les adultes
+Vitamine/sel minéral
 
-apport journalier recommandé pour les adultes
+Apport journalier admis pour les adultes
 
 Vitamine A
 β-carotène (provitamine A)
@@ -14991,23 +16176,23 @@ Vitamine C
 Vitamine K
 Vitamine B1 (thiamine)
 Vitamine B2 (riboflavine)
+Niacine (vitamine PP)
 Vitamine B6
-Vitamine B12
-Niacine
 Acide folique/folacine
+Vitamine B12
 Biotine
 Acide pantothénique
 Calcium
-Magnésium
-Iode
-Zinc
+Phosphore
 Fer
+Magnésium
+Zinc
+Iode
+Sélénium
 Cuivre
 Manganèse
-Sélénium
 Chrome
 Molybdène
-Phosphore
 Sodium
 Potassium
 Chlore
@@ -15020,39 +16205,39 @@ Chlore
 0,1 mg
 1,4 mg
 1,6 mg
-2 mg
-1 µg
 18 mg
+2 mg
 200 µg
+1 µg
 150 µg
 6 mg
 800 mg
-300 mg
-150 µg
-15 mg
+800 mg
 14 mg
+300 mg
+15 mg
+150 µg
+50 µg
 1,5 mg
 5 mg
-50 µg
 100 µg
 100 µg
-800 mg
 2500 mg
 4000 mg
 3500 mg
 
-401
+551
 
-214
+Introduite par le ch. II al. 3 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon
+le ch. II al. 1 de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 457).
 
-Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 573).
+229
 
 817.02
 
-Ordonnance sur les denrées alimentaires
+Police des denrées alimentaires et de divers objets usuels
 
-Annexe 15402
+Annexe 15552
 (art. 400, al. 1)
 
 Caractéristiques de l’alcool éthylique d’origine agricole
@@ -15078,7 +16263,9 @@ extrait sec
 bases azotées volatiles, exprimées en azote
 furfural
 
-402
+552
+
+230
 
 0,015
 0,013
@@ -15092,10 +16279,2782 @@ non détectable
 Introduite par le ch. II al. 3 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
-215
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Index des Matières
+Mots clés
+
+Article
+
+Aceto Balsamico di Modena
+Acide acétique comestible
+Additifs
+Additifs alimentaires pour la coloration
+des coquilles
+Agents pathogènes
+Agrumes
+Alcool de bouche
+Alcool éthylique d’origine agricole
+
+434, 435
+438
+8, 15, 22, 22b, 28, 29, 30, 32, 37b
+164
+
+Amidon de froment
+Anis
+Anis distillé
+Apéritif
+Apéritif anisé
+Appareils
+Appellation d’origine
+Aquavit
+Arachides
+Articles de biscuiterie
+Articles de boulangerie
+Articles de confiserie au chocolat
+Articles de pâtisserie
+Augmentation du poids par mouillage
+Autorisation
+Autorités cantonales
+Auxiliaires technologiques
+
+39
+185
+400
+399, 400, 400f, 412, 416, 417, 419–
+424, 427, 428
+184
+165, 166, 167, 169
+1, 6, 19, 167, 176, 275, 284
+19, 275
+30, 30a, 182
+30, 185
+377, 377a
+29, 59, 106, 126, 129, 132, 134, 137,
+140, 149, 150, 196, 209, 213, 217,
+219, 315, 352, 357, 361, 394, 395
+134, 144
+424, 425, 428, 433
+424, 425
+423
+424, 425, 428, 433
+17, 276, 398
+20, 56, 60, 367, 371, 430
+421, 425
+20a, 30, 133, 185
+146, 175, 346
+20, 146, 147a, 175, 220, 221, 346
+218, 218a, 219, 348, 354
+218, 218a, 219, 266a
+193
+3, 4, 14, 15, 19, 276, 441
+4, 18, 37b, 276, 280, 285
+15, 16, 22, 22b, 54, 75, 118
+
+Babeurre
+Babeurre en poudre
+Baies
+Bâtiments
+
+56, 72, 75, 250–252
+78
+185
+17
+
+Aliments d’appoint
+Aliments spéciaux
+Allégations publicitaires
+Allégations relatives à la santé
+Allergie
+Amandes
+Americano
+Amidon
+
+231
 
 817.02
 
-216
+Mots clés
+
+Beurre
 
 Police des denrées alimentaires et de divers objets usuels
+
+Article
+
+20a, 50, 64–68, 147, 221, 266, 333,
+334
+Beurre d’autres mammifères
+82
+Beurre de cacao
+30, 217, 328, 329, 331–335, 338,
+342, 343, 348, 351, 354
+Beurre de chèvre
+82
+Beurre de crème acidulée
+63, 65
+Beurre de crème douce
+64–67
+Beurre de crème de lait
+63
+Beurre déshydraté
+64, 66–68a
+Beurre fondu
+67
+Beurre exempt d’eau
+64
+Beurre fractionné
+66–68
+Beurre, mention d’une adjonction
+145, 147
+Beurre salé
+66–68
+Bière
+394–398, 402a
+Bière égouttée
+398
+Bière en tonneau
+398
+Bière forte
+396
+Bière légère
+396
+Bière normale
+396
+Bière pauvre en hydrates de carbon
+396
+Bière sans alcool
+309
+Bière spéciale
+396
+Bière trouble
+397
+Bitter
+423, 425
+Bitter, sans alcool
+300
+Bitter, sans alcool, prêt à la consommation 303
+Bitter, sans alcool, dilué
+301–304
+Bitter soda
+376, 377a
+Bitter vino
+377, 377a
+Blend
+400e
+Boissons alcooliques, dispositions
+19, 22, 22c, 25, 37, 37a
+particulières
+Boissons à base de cidre et de vin de fruits 393
+Boissons à base de soja
+196a
+Boissons aromatisées à base de vin
+376, 377a
+Boissons au cacao
+354, 355
+Boissons contenant de l’alcool, autres
+432a–432d
+Boissons contenant des électrolytes
+184
+Boissons de table au jus de fruits
+242
+Boissons de table au lactosérum
+250
+Boissons de table au lait
+250
+Boissons de table aux produits laitiers
+250
+Boissons de table au petit-lait
+250
+Boissons instantanées
+326
+232
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Boissons spéciales contenant de la caféine
+Boissons spiritueuses (spiritueux)
+
+165, 184c
+54, 56, 58, 62, 196, 197, 219, 271,
+353, 393, 399–431, 433, 441
+417, 425
+421a, 425
+408a, 425
+430
+219
+219
+426
+129–131
+127
+126–128
+127
+374
+374
+402, 425, 427
+
+Boissons spiritueuses au genièvre
+Boissons spiritueuses d’agave
+Boissons spiritueuses de fruit
+Boissons spiritueuses étrangères
+Bonbons à la crème
+Bonbons au lait
+Bonificateurs
+Bouillon
+Bouillon de poisson
+Bouillon de viande
+Bouillon de volaille
+Bourru
+Bourru pasteurisé
+Brandy
+Cacao
+Cacao en grains
+Cacao maigre en poudre
+Cacao maigre en poudre, sucré
+Cacao de ménage, pauvre en graisse,
+sucré, en poudre
+Cacao de ménage, sucré, en poudre
+Cacao en pâte
+Cacao en poudre
+Cacao sucré en poudre
+Café
+Café décaféiné
+Café soluble (café instantané, extrait de
+café, extrait de café
+soluble)
+Café torréfié
+Café traité
+Café vert
+Caillé de fromage frais
+Cartes de boissons
+Carvi
+Caséinate
+Caséine
+Catégorie de boissons spiritueuses
+Céleri
+Céréales
+Céréales égrugées
+Céréales perlées, mondées
+
+8, 146, 150, 219, 329, 356
+328
+329, 330
+329
+330, 354
+330, 354
+328
+329–332, 335, 354, 355
+329
+8, 310, 312, 313, 319, 326, 327, 353
+312
+314, 318, 319
+311
+313
+310
+53, 55
+429
+421, 425
+29
+29
+400b, 400e, 427, 428
+30, 188, 258
+132, 395
+134
+134
+233
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Mots clés
+
+Article
+
+Champ d’application
+Champignons comestibles
+Champignons comestibles sauvages
+Champignons cultivés
+Chapelure
+Chauffage à ultra-haute température
+Chicorée soluble (chicorée instantaneée,
+extrait de chicorée, extrait de chicorée
+soluble)
+Chips au fromage
+Chocolat
+
+1, 279
+197, 199, 200, 201
+201
+200
+138
+13, 40
+316, 318, 319
+
+Chocolat blanc
+Chocolat de couverture
+Chocolat de couverture au lait
+Chocolat à la crème
+Chocolat double-crème
+Chocolat en flocons
+Chocolat fourré
+Chocolat granulé
+Chocolat au lait
+Chocolat au lait en flocons
+Chocolat au lait granulé
+Chocolat au lait maigre
+Chocolat au lait et aux noisettes gianduja
+Chocolat aux noisettes gianduja
+Chocolat de ménage
+Chocolat de ménage au lait
+Chocolat de ménage en poudre
+Chocolat en poudre
+Cidre
+Cidre sans alcool
+Cidre dilué
+Cidre mousseux
+Cidre de pomme
+Clarea
+Cocktails aromatisés à base de vin
+Composants
+Composition
+Concentré de jus de légumes
+Concentré de tomates
+Concentré de jus de tomate
+
+234
+
+59
+146, 221, 228, 331, 338, 340, 342,
+343, 345, 346, 347, 348, 349, 351,
+352, 353, 354, 356
+342
+343, 345, 344
+344
+336
+337
+338
+346, 347, 353
+338
+333, 334, 336, 337, 339, 341, 344,
+354
+339
+339
+335
+341
+340
+332, 354
+334, 354
+330
+329
+54, 305–308, 378, 380–382, 384–
+386, 422, 434, 435
+305, 307, 308
+379–381
+379, 380, 381
+380, 409
+376, 377a
+376a, 377a
+7, 101, 275a, 286
+22, 28
+257, 258
+260
+258, 260
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Concentrés destinés à la préparation de
+boissons sans alcool
+Concentrés d’hydrates
+Condiments
+Condiment en poudre
+Confiture
+Confiture de lait
+Confiture extra
+Confiture simple
+Contaminations involontaires
+Contient de la caféine
+
+254
+
+Crème à café
+Crème acidulée
+Crème à fouetter
+Crème de marrons
+Crème en poudre
+Crème entière
+Crème épaissie
+Crème fraîche
+Crème glacée
+Crustacés
+Cumin
+Curry
+
+184
+126, 129–131, 171, 309, 394, 395
+129, 171
+261, 266, 271, 274
+266b
+262, 268, 271, 272, 274
+262, 267, 271, 272, 274
+30a
+20a, 165, 184c, 219a, 247, 249, 322,
+325, 327, 432b, 432d
+194, 195, 220
+194, 195
+196
+126
+201
+370, 371, 400f
+371
+343, 344, 345
+43, 60, 63, 65, 66, 70, 72, 123, 221,
+228, 333, 334
+63
+63, 65
+63
+265, 270, 271, 274
+77, 221
+63
+63
+63
+221
+30, 121, 124, 125
+421, 425
+357, 358
+
+Datage
+Date de durabilité minimale
+Date de fabrication
+Date limite de consommation
+Déclaration des additifs
+Déclaration des ingrédients
+Déclaration des produits intermédiaires
+Déclaration des produits semi-finis
+Décolorer un vin
+Délicatesses
+Demi-crème
+
+22, 25, 26
+25, 26, 27, 124
+124
+25, 26, 27
+8, 28, 30, 32
+20a, 28, 29, 30, 32
+35
+35
+369
+194
+63
+
+Conserves de fruits
+Conserves de légumes
+Conserves humides
+Consommé de viande
+Contrôleurs officiels des champignons
+Coupage
+Coupage du vin
+Couverture
+Crème
+
+235
+
+817.02
+
+Mots clés
+
+Police des denrées alimentaires et de divers objets usuels
+
+Article
+
+Demi-crème en poudre
+77
+Dénomination de fantaisie
+20, 28, 75, 90, 283
+Dénomination spécifique
+3, 20, 20a, 22, 22a, 22b, 29, 30
+Denrées alimentaires admises
+3
+Denrées alimentaires aromatisées
+20b
+Denrées alimentaires à base de protéines
+196c
+végétales
+Denrées alimentaires à teneur réduite en
+165, 175
+hydrates et carbone
+Denrées alimentaires à valeur énergétique 165, 174
+réduite ou faible
+Denrées alimentaires convenant aux
+165, 177
+diabétiques
+Denrées alimentaires contenant de l’extrait 165, 184a
+de malt
+Denrées alimentaires de complément
+165, 184
+Denrées alimentaires de remplacement
+165, 181
+pour contrôle du poids
+Denrées alimentaires enrichies en
+165, 179
+protéines
+Denrées alimentaires exemptes de gluten
+165, 173, 183
+Denrées alimentaires exemptes de sucre
+165, 176
+Denrées alimentaires fournisseurs
+184
+d’énergie
+Denrées alimentaires pauvres en protéines 165, 172
+Denrées alimentaires pauvres en lactose,
+165, 170
+exemptes de lactose
+Denrées alimentaires pauvres en sodium
+165, 171
+Denrées alimentaires pour nourrissons
+165, 169, 183
+et enfants en bas âge
+Denrées alimentaires pour personnes ayant
+besoin d’un rapport
+énergétique ou nutritionnel accru
+165, 184
+(aliments d’appoint)
+Denrées alimentaires préemballées
+22, 23, 25, 27, 28
+Denrées alimentaires présentées à la vente 23, 42
+en vrac
+Denrées alimentaires reconstituées par
+22, 232, 258, 306
+addition d’eau
+Denrées alimentaires riches en fibre
+165, 180
+Denrées alimentaires très périssables
+12, 25
+Désignation de fromage
+75, 84, 85
+Désignation de provenance
+56, 60, 367
+Désignations simplifiées
+29
+Désossage mécanique
+122
+Dextrose
+210, 395, 400g
+236
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Distillat d’origine agricole
+Double-crème
+Durabilité
+
+399, 400, 400a, 412, 422, 428
+60, 63
+11, 19, 26, 40, 42, 47, 124, 185, 194,
+195
+
+Eau gazeuse
+Eau gazeuse, poudre pour la préparation
+Eau minérale artificielle
+Eau minérale naturelle
+
+293, 294
+294
+288, 289, 290, 291, 292
+242, 244, 248, 250, 252, 275c, 277,
+278, 278a, 279, 280, 281–283, 285,
+288, 289, 298, 303, 393
+60, 182, 220, 228, 231, 235, 239,
+242, 246, 248, 250, 257, 271, 275–
+296, 300, 301, 382, 389, 393, 394,
+400j, 438
+290
+248, 249
+275c, 277, 278, 278a
+412, 425, 427
+406, 417, 425, 427
+427
+409, 425, 427
+409, 425, 427
+408, 425, 427
+419, 425, 426
+425
+420, 425, 427
+405, 425, 427
+411, 425, 427
+410, 425
+403, 425, 427
+427
+415, 425, 427
+427
+403, 425
+401, 425, 427
+169, 177
+22
+184c
+8, 20a, 28, 29, 54, 56, 58, 60, 62, 75,
+99, 103, 114, 126, 129, 146, 150,
+196, 258, 271, 300, 323, 357, 360,
+361, 364, 376, 376a, 377, 393b, 434,
+435
+121
+56a
+
+Eau potable
+
+Eau de soda
+Eau de table
+Eau de source
+Eau-de-vie de baies ou d’autres fruits
+Eau-de-vie de céréales
+Eau-de-vie de cerises
+Eau-de-vie de cidre de poire
+Eau-de-vie de cidre de pomme
+Eau-de-vie de fruits
+Eau-de-vie de gentiane
+Eau-de-vie de grains
+Eau-de-vie d’herbes
+Eau-de-vie de lies
+Eau-de-vie de lies de fruits
+Eau-de-vie de marc de fruits
+Eau-de-vie de marc de raisin
+Eau-de-vie de poires Williams
+Eau-de-vie de pommes de terre
+Eau-de-vie de pruneaux
+Eau-de-vie de raisins
+Eau-de-vie de vin
+Edulcorants
+Emballage multiple
+Energy Drinks
+Epices
+
+Espèces animales admises
+Estampillage des fromages
+
+237
+
+817.02
+
+Mots clés
+
+Police des denrées alimentaires et de divers objets usuels
+
+Article
+
+Etiquetage des boissons spiritueuses
+429
+dans les restaurants
+Etiquetage concernant les denrées
+19–36
+alimentaires en général
+Etiquetage nutritionnel
+20a, 36, 169, 283
+Exigences, générales
+2
+Extrait de café (extrait de café soluble,
+314, 318, 319
+café soluble, café instantané)
+Extrait de chicorée (extrait de chicorée
+316, 318, 319
+souble, chicorée soluble, chicorée instantanée)
+Extrait d’épices
+129, 357, 360
+Extrait de levure
+126, 129, 130, 357, 361
+Extrait de malt
+139, 142, 184a
+Extrait de viande
+126–128, 130
+Farine
+Farine en amidon
+Farine bise
+Farine blanche
+Farine mi-blanche
+Farine complète
+Farine de gonflement
+Farine de malt
+Farine normale
+Farine de soja
+Farine spéciale
+Fécule
+Fécule de pomme de terre
+Fèves de cacao
+Fèves de soja
+Fin finot
+Flocons
+Fondue
+Fondue prête à l’emploi
+Fractions de beurre
+Fromage
+Fromage de brebis
+Fromage de chèvre
+Fromage double-crème
+Fromage fondu
+Fromage fondu à tartiner
+Fromage frais
+238
+
+29, 134, 135, 136, 141, 145, 148,
+154, 196, 361
+129, 364, 365
+135, 140
+135, 140
+135, 140
+135, 140
+134, 144
+139, 142, 144
+135, 136, 140, 143, 145a, 147a
+129
+136, 143
+29, 59, 106, 126, 129, 134, 137, 140,
+149, 150, 196, 217, 352, 357, 395
+137, 140
+328, 354
+30, 129, 133, 196a
+134
+134, 338, 339
+57
+59
+64, 66–68
+29, 50, 51, 53, 55–60, 82
+82
+82
+55
+60–62
+60, 62
+53, 55
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Fromage aux herbes
+Fromage râpé
+Frozen yoghurt
+Fructose
+Fruits
+
+60
+57
+229
+177, 211, 232, 400g
+8, 28, 29, 143, 150, 185, 211, 220,
+221, 228, 231, 236, 239, 261, 266a,
+271, 272, 274, 323, 326, 357, 366,
+376, 408a, 412, 425, 427
+185
+185
+185
+323, 324
+185
+185
+196
+185
+
+Fruits à conserves
+Fruits à coque
+Fruits à cuire
+Fruits à infusion
+Fruits à noyau
+Fruits à pépins
+Fruits secs
+Fruits de table
+Gélatine
+Gelée
+Gelée de viande
+Gelée extra
+Gelée simple
+Génétique: produits génétiquement
+modifiés
+Gin
+Gin distillé
+Glace
+Glace comestible
+Glace double-crème
+Glace à l’eau
+Glace au lait
+Glace comestible semi-gelée
+Glace comestible désignée par le terme
+yogourt
+Glucose
+Gluten
+Glühwein
+Graisse
+
+Graisse animale
+Graisse comestible
+Graisse de cuisine
+Graisse végétale
+Grappa
+
+122, 126–128
+261, 266, 267, 271
+126
+263, 268, 271, 274
+263, 267, 271, 274
+15, 22, 22b, 441
+417, 425
+417, 425
+226
+25, 27, 220–229
+222
+225
+223
+227, 228
+229
+177, 209, 210, 232, 435
+30, 134, 135, 183
+376, 377a
+29, 55, 59–62, 64, 66, 74, 75, 80,
+102, 103–105, 107–109, 122, 124,
+129, 143, 146, 150, 177, 181, 184,
+221, 225, 328, 357
+29, 102, 104, 108, 126, 351, 354
+102–104, 106, 141, 145, 147, 153
+104
+29, 102, 104, 108, 126, 351, 354
+403, 425, 427
+239
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Mots clés
+
+Article
+
+Gruau
+Guarana
+
+134
+325, 326
+
+Herbes aromatiques
+
+29, 56, 60, 75, 99, 100, 103, 126,
+196, 258, 271, 323, 326, 357, 393b,
+420
+29, 98, 99, 100, 101, 109, 196, 197,
+300, 352, 357, 420, 421
+98, 99, 100, 101, 106, 114, 115, 116,
+141, 149, 153, 271
+300, 420, 421
+101
+29, 101
+29, 99, 100
+101
+29, 100, 351
+393a, 393b
+17
+40
+
+Huile
+Huile comestible
+Huile essentielle
+Huile à l’état naturel
+Huile hydrogénée
+Huile d’olive
+Huile pressée à froid
+Huile végétale
+Hydromel
+Hygiène
+Hygiénisation
+Ice cream
+Ice milk
+Ice-tea
+Illustrations
+Indication d’âge concernant les boissons
+spritueuses
+Indication de provenance
+Indications en général
+Indications géographiques
+Ingrédients
+
+221
+223
+326
+19, 20a, 34, 131, 168, 275
+22, 22c, 374, 388
+
+Ingrédients, composés
+Ingrédients, concentrés
+Ingrédients, déshydratés
+Ingrédients, non lactés
+Ingrédients, volatiles
+Ingrédients étrangers à la viande
+Installations
+Interdiction de l’absinthe
+Interdiction de la tromperie
+Intolérance
+Inuline
+Irradiation
+
+19, 56, 60, 367
+19–36
+19, 20, 22a, 428
+20, 20a, 22, 22a, 22b, 28, 29, 30, 32,
+33
+30
+20a, 32
+20a, 32
+52
+20a
+123
+17
+433, 439
+19
+30, 30a
+209
+14, 22
+
+Jus de betterave rouge
+Jus de carottes
+
+29, 258, 271, 274
+258, 259
+
+240
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Jus de céleri
+Jus de fruits
+
+258
+20a, 29, 150, 231–236, 239, 240,
+241, 242, 243, 244, 245, 246, 248,
+250, 261, 266, 390, 392, 435
+231, 232
+231–233
+231, 232, 234
+233
+386–388
+
+Jus de fruits concentré
+Jus de fruits déshydraté
+Jus de fruits, dilué
+Jus de fruits à pépins
+Jus de fruits à pépins en cours de
+fermentation
+Jus de légumes
+Jus de légumes déshydraté
+Jus de légumes dilué
+Jus de raisins
+Jus de tomate
+
+29, 257, 258, 259, 260
+257
+257, 258, 260
+375
+258
+
+Kalte Ente
+Kéfir
+
+376, 377a
+50, 71
+
+Lactose
+Lactosérum
+Lait
+
+30, 33, 73, 170, 177, 212
+67, 73, 75
+30, 33, 38, 39, 40, 41, 42, 43, 45, 48,
+49, 50, 51, 53, 56, 60, 63, 69, 70, 71,
+73, 75, 76, 77, 79, 80, 82, 106,129,
+143, 145, 146, 147, 150, 152, 154,
+183, 184a, 220, 221, 228, 250, 251,
+266b, 333, 334, 340, 342, 353, 355,
+422
+50, 69
+50
+76
+76
+38, 39, 47, 56
+82
+82
+82
+38
+43
+77
+43, 76
+76
+76
+77, 80, 221, 326
+43, 76
+43–45, 48, 76, 333, 334
+76
+
+Lait acidifié
+Lait acidulé
+Lait concentré, condensé
+Lait condensé sucré
+Lait cru
+Lait d’autres mammifères
+Lait de brebis
+Lait de chèvre
+Lait de vache
+Lait demi-écrémé
+Lait déshydraté
+Lait écrémé
+Lait écrémé condensé
+Lait écrémé condensé sucré
+Lait en poudre
+Lait enrichi de graisse
+Lait entier
+Lait entier condensé
+
+241
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Mots clés
+
+Article
+
+Lait entier condensé sucré
+Lait entier en poudre
+Lait partiellement écrémé
+Lait partiellement écrémé condensé
+Lait partiellement écrémé condensé sucré
+Lait pasteurisé
+Lait prêt à la consommation
+Lait soumis à pasteurisation haute
+Lait spécial
+Lait stérilisé
+Lait traité thermiquement
+Langues officielles
+Légumes
+Légumes secs
+Légumineuses
+Levure
+Levure de boulangerie
+Levure de boulangerie liquide
+Levure de boulangerie sèche
+Levure de boulangerie sèche, instantanée
+Levure pressée
+Limonade
+Liqueur
+Liqueur à la crème
+Liqueur aux oeufs
+Liste des ingrédients
+Locaux
+Lot
+
+76
+77, 145, 147
+43, 76
+76
+76
+41, 42, 48, 56, 228
+40–43
+40–42
+39, 41, 46, 54, 55, 58
+41, 42
+41, 48
+21
+25, 28, 29, 126, 129, 152, 154, 188,
+189, 191, 192, 193, 194, 257, 258,
+323
+196
+25, 133, 134, 188, 196c
+10, 54, 71, 129, 361, 394, 407
+143, 148, 149
+148, 149
+148, 149
+148, 149
+148, 149
+22c, 246–248, 256
+422, 425
+422
+422, 425
+22, 28
+17
+22, 27, 373
+
+Maitrank
+Maiwein
+Malt
+Maltose
+Mannitol
+Marc
+Maltodextrine
+Margarine
+Margarine demi-grasse
+Marmelade
+Marmelade de boulangerie
+Marmelade-gelée
+Mascarpone
+Massepain
+Masses à glacer à l’eau
+
+376, 377a
+376, 377a
+139, 142, 315, 361
+213
+178
+403, 425, 427
+137a
+67, 106–109, 145, 147
+107
+264, 266, 269, 274
+266a
+264
+53
+219
+356
+
+242
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Masses à glacer grasses
+Maté
+Matériel d’emballage
+Matières grasse à tartiner
+Matières grasses laitières à tartiner
+Matières premières
+
+Miel centrifugé
+Miel égoutté
+Miel industriel
+Miel de miellat
+Miel de nectar
+Miel de pâtisserie
+Miel pressé
+Miel en rayons
+Minarine
+Modifications du café
+Mode d’emploi
+Moutarde
+Moût de raisins
+
+356
+322
+17
+106–109,
+64, 67
+5, 16, 20, 22a, 67, 100, 101, 213,
+317, 394, 395, 435
+114, 115
+129
+57
+323, 324
+103, 104
+323, 324
+28, 357
+100
+205, 206, 315, 413
+20a, 22, 22c, 374, 388
+20a, 219a, 249, 322, 325, 327, 432b,
+432d
+20a, 247, 249, 432b, 432d
+20a, 184c, 234, 238, 245, 249, 253,
+291, 299, 304, 308, 327, 377a, 432d
+10, 12, 13, 15, 22b, 63, 69, 70, 73,
+159, 441
+8, 25, 33, 146, 147, 202, 203, 204,
+206, 220, 236, 258, 271, 393, 400g,
+422, 423, 434
+204
+204
+204
+204
+204
+204
+204
+204
+106–109, 145, 147, 266
+315, 317, 319, 326
+22, 184
+30, 114, 171, 364
+375
+
+Nectar de fruits
+Noisettes
+Noix
+Noix de Brésil
+Noix de cajou
+
+235, 236
+30, 185, 340, 341
+30, 185
+30, 185
+30
+
+Mayonnaise
+Mélange de condiments
+Mélange de fromage
+Mélange de fruits à infusion
+Mélange de graisses comestibles
+Mélange de plantes à infusion
+Mélange d’épices
+Mélange d’huiles comestibles
+Mélasse
+Mention «contient de l’alcool»
+Mention «contient de la caféine»
+Mention «contient de la quinine»
+Mention «contient du gaz carbonique»
+Micro-organismes
+Miel
+
+243
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Mots clés
+
+Article
+
+Noix de Macadamia
+Noix de pécan
+Nom de sorte
+
+30
+30
+56, 60
+
+Obligation d’annoncer
+Oeufs
+
+37
+30, 33, 129, 146, 147, 150, 152, 154,
+155, 157–161, 163, 164
+158
+158
+163
+114, 157
+158
+163
+22, 23, 440
+15, 22, 22b
+17
+276, 285
+424, 425
+106, 156, 158, 161, 220
+
+Oeufs avec défauts
+Oeufs couvés
+Oeufs de cane
+Oeufs de poule
+Oeufs fêlés
+Oeufs ne provenant pas de poules
+Ordonnance sur les déclarations
+Organismes génétiquement modifiés
+Outils
+Ouvrages
+Ouzo
+Ovoproduits
+Pain
+Pain bis
+Pain blanc
+Pain complet
+Pain au lait
+Pain au lait écrémé
+Pain mi-blanc
+Pain spécial
+Parties du corps d’animaux imprompres
+à la consommation
+Pasteurisation
+Pastis
+Pâte brute de noyaux
+Pâte pour truffes
+Pâtes
+Pâtes aux oeufs
+Pays de production
+Peptides
+Petit-lait
+Petit-lait acidulé
+Petit-lait en poudre
+Pistaches
+Plantes à infusion
+Plantule
+Point de vente
+244
+
+138, 143, 175, 266
+145
+145
+145
+145
+145
+145
+143–145
+122
+13, 40, 56, 152, 195
+424, 425
+219
+219
+152, 153, 154, 175
+153, 154
+22, 22a, 23, 160, 373, 428, 429, 441,
+disp. fin.
+122
+53, 73, 74, 75, 250, 251, 258, 434
+73
+78
+30, 185, 219
+323, 324
+134
+22, 37a
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Poissons
+Pollen
+Pommes de terre
+Pouding
+Poudre pour crème, pouding
+Poudre pour glace
+Poudre pour la préparation d’eaux
+minérales artificielles
+Poudre pour la préparation de limonade
+Poudre pour la préparation d’eau gazeuse
+Poudre pour la préparation de boissons
+sans alcool
+Potage
+Pralinés
+Préparations à base de céréales pour
+nourrissons
+Préparations à base de beurre
+Préparations à base de fromage fondu
+Préparations à base de protéines et
+d’acides aminés
+Préparations au fromage
+Préparations au séré
+Préparations d’épices
+Préparations de suite
+Préserve les dents
+Pressions à bière
+Présure
+Procédé de fabrication
+Procédé de traitement
+Produits OGM
+Produits à base de suif
+Produits à base de protéines végétales
+Produits à base de viande
+Produits additionnés de fromage
+Produits à tartiner
+Produits de la minoterie
+
+22a, 29, 30, 121, 123, 125
+206d
+150, 173, 188–190
+150, 151
+151
+228
+292
+
+Produits du houblons
+Produits intermédiaires
+Produits laitiers
+Produits laitiers en poudre
+Produits préemballés
+Produits semi-finis
+Protéines de céréales
+Protéines de légumineuses
+
+256
+294
+254
+126, 129–131, 174
+347–349
+165, 169, 183
+64, 66
+61, 62
+122, 184
+58
+58
+28, 357, 359
+165, 169, 182
+176
+398
+53
+16, 134, 166, 395, 400e
+11–14, 141
+15, 22, 22b, 441
+122
+196d
+126–128, 130
+58
+266
+133, 134, 140, 141, 146, 150, 152–
+154
+394
+5, 11, 16, 35
+49, 50, 51, 52, 60, 78, 82, 106, 146,
+220, 221, 250, 422
+78
+22, 25, 27, 28
+5, 35, 124
+196c
+196c
+245
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Mots clés
+
+Article
+
+Protéines du lait
+Protéines végétales
+Provenance
+
+29, 45, 79, 182
+196c
+19, 33, 163, 204, 280, 320, 371, 372,
+374, 375
+19, 37, 283
+265
+260
+260
+
+Publicité
+Purée de marrons
+Purée de tomates
+Purée de tomates partiellement
+déshydratée
+Rayonnements ionisants
+Récipients
+Réfrigération
+Réfrigérations d’oeufs
+Restaurants
+Ricotta
+Rhum
+
+14, 22
+17
+12, 38, 152, 159
+159
+429
+75
+413, 425, 427
+
+Salade de fromage
+Sangria
+Sauces
+Sauce pour rôti
+Sauce à salade
+Sauce au soja
+Schiller
+Sécurité hygiénique et microbiologique
+Sel comestible (sel de cuisine)
+
+58
+376, 377a
+129
+130
+116, 117
+129, 130
+366
+11
+25, 54, 60, 66, 75, 106, 107, 109,
+114, 126, 127, 129, 130, 143, 153,
+196, 258, 357, 358, 359, 361–364,
+435
+361, 362
+
+Sel comestible additionné d’ingrédients
+particuliers
+Sel épicé
+Sel marin
+Sel minéral
+Sel de table
+Semoule
+Sérac
+Séré
+Sérum de lait
+Sésame, graines
+Siphon
+Sirop d’amidon
+Sirop avec arômes
+Sirop de fruits
+246
+
+361
+363
+6, 20a, 181, 182, 183,184, 184a,
+184b,184c,282, 288
+363
+134
+75
+53, 56
+74, 250, 252, 253, 258, 434, 435
+30
+293, 398
+209
+239–241
+239–242
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Sirop de glucose
+Sirop de sucre inverti
+Soft-ice
+Son
+Soja
+Sorbet
+Stériliser
+Stockage d’oeufs
+Substances essentielles
+Substances étrangères
+Substances volatiles
+Succédané du café
+Succédané du sel comestible
+Succédané du sucre
+Sucre
+Sucre brut
+Sucre caramélisé (sucre caramel)
+Sucre d’amidon
+Sucre de fruits
+Sucre en morceau
+Sucre gélifiant
+Sucre de lait
+Sucre liquide inverti
+Sucre de malt
+Sucre de raisin
+Sucre vanillé
+Sucre vanilliné
+Suif
+Sulfites
+Surgélation
+
+29, 177, 209, 211, 395
+208
+227
+134
+154, 173, 188
+224
+13, 40–42, 48, 152, 195
+159
+6, 20a
+9, 441
+31, 306, 401–404, 408, 409, 413
+315, 317, 319, 326
+171
+169, 175
+29, 106, 207ff
+207
+215a, 400g
+141, 209
+211
+217
+214
+212
+208
+213
+210, 350
+215
+215
+122
+30, 30a
+11, 22, 125, 152, 195
+
+Tempeh
+Températures maximales pour viande
+et produits de viande
+Teneur en alcool des boissons alcooliques
+
+196a
+125
+
+Teneur en alcool des boissons sans alcool
+Teneur en alcool, augmentation
+Test de marché
+Thé
+Thé décaféiné, pauvre en caféine
+Thé noir
+Thé du Paraguay
+
+22, 22c, 25, 366, 368, 370, 374–377,
+379, 383, 386, 388, 390, 393b, 396,
+399, 400c, 400j, 402, 403, 410, 417,
+422, 425, 429, 432a, 435, 437
+232, 240, 247, 251, 295, 297, 300,
+302, 306, 309
+370
+4
+320, 322, 323, 324, 326, 327
+321
+320, 323, 324
+322
+247
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Mots clés
+
+Article
+
+Thé vert
+Thermisation
+Tofu
+Traité international
+Traitement
+
+320
+13, 56
+196a
+19, 20
+5, 14, 19, 22, 38, 40, 48, 54, 56, 101,
+118, 119, 123, 141, 152, 197, 271,
+272, 275, 278, 281–283, 285, 368,
+416, 439
+20a, 41, 134, 161, 228, 272,
+276
+14
+13, 20a, 39, 41, 50, 63, 67, 69, 80, 82
+11, 17, 125, 191, 276, 433
+145
+219
+3, 20, 20a, 22, 22a, 22b, 29, 30
+
+Traitement par la chaleur
+Traitement de l’eau potable
+Traitement physiques
+Traitement thermique
+Transport
+Tresse au beurre
+Truffes
+Type de produit
+Valeur nutritive, addition de substances
+essentielles
+Vanille
+Vegan
+Végétalien
+Végétarien
+Vermouth
+Vermouth sans alcool
+Vermouth sans alcool dilué
+Viande
+Viande, dénomination spécifique
+Vieille prune
+Vin
+Vins aromatisés
+Vin, adjonction de sucre
+Vin au quinquina
+Vin de baies
+Vin de fruits
+Vin de fruits mousseux
+Vin de liqueur
+Vin de pays
+Vin de table
+Vin mousseux
+Vin pétillant, perlé
+Vin vermouth
+Vin vinaigré
+Vinaigre
+248
+
+6
+271
+33
+33
+33, 196d
+377
+295
+296–299
+20, 22a, 118, 119, 121–128, 130,
+131, 439, 441
+20, 20a, 123
+426
+29, 54, 271, 364, 366–373, 376–377,
+401, 422, 423, 434, 435, 441
+377, 377a
+370
+377, 377a
+389, 390, 392
+389–393
+391
+371, 366
+372
+372
+366, 368, 372, 373, 376, 377a, 391
+366, 368, 372
+377, 377a
+434, 435, 437
+25, 54, 364, 434, 435, 438
+
+817.02
+
+Ordonnance sur les denrées alimentaires
+
+Mots clés
+
+Article
+
+Vinaigre au citron
+Vinaigre aux épices
+Vinaigre aux plantes aromatiques
+Vinaigre d’alcool
+Vinaigre de bière
+Vinaigre de cidre
+Vinaigre de fermentation
+Vinaigre de lactosérum
+Vinaigre de malt
+Vinaigre de miel
+Vinaigre de petit-lait
+Vinaigre de table
+Vinaigre de vin
+Vinaigre comestible
+Vitamines
+Vodka
+
+434, 435, 436
+436
+436
+434, 436
+434
+434, 435
+114, 116, 117, 196, 197, 434, 435,
+436
+434, 435
+434
+434
+434, 435
+436
+434, 435
+436
+6, 20a, 181–184c
+416, 425
+
+Whisky
+
+407, 425, 427
+
+Yerba
+Yogourt
+Yogourt glacé
+Yogourt en poudre
+
+322
+55, 70, 229
+229
+78, 80
+
+Zurra
+
+376, 377a
+
+249
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Table des matières
+Titre 1 Dispositions générales
+Chapitre 1 Champ d’application et exigences auxquelles
+doivent satisfaire les denrées alimentaires
+Champ d’application...................................................................... Art. 1
+Exigences générales....................................................................... Art. 2
+Denrées alimentaires admises........................................................ Art. 3
+Tests de marché ............................................................................. Art. 4
+Matières premières, produits intermédiaires et produits
+semi-finis ....................................................................................... Art. 5
+Addition de substances essentielles ou physiologiquement
+utiles aux denrées alimentaires ...................................................... Art. 6
+
+Chapitre 2 Substances et micro-organismes
+Composants.................................................................................... Art. 7
+Additifs .......................................................................................... Art. 8
+Substances étrangères .................................................................... Art. 9
+Micro-organismes ........................................................................ Art. 10
+
+Chapitre 3 Procédés de fabrication et de traitement des
+denrées alimentaires
+Surgélation................................................................................... Art. 11
+Réfrigération ................................................................................ Art. 12
+Thermisation, traitement thermique............................................. Art. 13
+Autres traitements physiques ....................................................... Art. 14
+Organismes génétiquement modifiés et produits qui en
+sont issus...................................................................................... Art. 15
+Auxiliaires technologiques .......................................................... Art. 16
+
+Chapitre 4 Prescriptions relatives à l’hygiène
+Hygiène........................................................................................ Art. 17
+Personnes malades et manipulation des denrées
+alimentaires.................................................................................. Art. 18
+
+Chapitre 5 Informations concernant les denrées
+alimentaires (étiquetage)
+Section 1: Dispositions générales
+Interdiction de la tromperie ......................................................... Art. 19
+Dénomination spécifique ............................................................. Art. 20
+Indication quantitative des ingrédients ...................................... Art. 20a
+250
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Denrées alimentaires aromatisées...............................................Art. 20b
+Etiquetage des denrées alimentaires .............................................Art. 21
+Indications concernant les denrées alimentaires
+préemballées .................................................................................Art. 22
+Pays de production......................................................................Art. 22a
+Organismes génétiquement modifiés et produits issus de
+tels organismes ...........................................................................Art. 22b
+Boissons sucrées alcoolisées ......................................................Art. 22c
+Indications concernant les denrées alimentaires présentées
+à la vente en vrac ..........................................................................Art. 23
+......................................................................................................Art. 24
+
+Section 2 Datage
+Date de durabilité minimale, date limite de consommation .........Art. 25
+Indication du datage......................................................................Art. 26
+
+Section 3 Lot
+......................................................................................................Art. 27
+
+Section 4 Déclaration de la composition des denrées
+alimentaires
+Liste des ingrédients .....................................................................Art. 28
+Déclaration des ingrédients ..........................................................Art. 29
+Déclaration des ingrédients composés..........................................Art. 30
+Déclaration des contaminations involontaires............................Art. 30a
+Déclaration de l’eau et des substances volatiles...........................Art. 31
+Déclaration des ingrédients concentrés ou déshydratés ...............Art. 32
+Indications «végétarien» ou «végétalien» ....................................Art. 33
+......................................................................................................Art. 34
+Déclaration des produits intermédiaires et des produits
+semi-finis ......................................................................................Art. 35
+
+Section 5 Etiquetage nutritionnel
+......................................................................................................Art. 36
+
+Chapitre 6 Dispositions communes aux boissons
+contenant de l’alcool
+Publicité relative aux boissons contenant de l’alcool...................Art. 37
+Remise de boissons contenant de l’alcool ..................................Art. 37a
+
+Chapitre 7 Obligation d’annoncer
+....................................................................................................Art. 37b
+
+251
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Titre 2 Dispositions spéciales
+Chapitre 1 Lait
+Section 1 Définitions
+..................................................................................................... Art. 38
+
+Section 2 Exigences minimales et critères de composition
+Lait cru......................................................................................... Art. 39
+Lait prêt à la consommation, traitements..................................... Art. 40
+Traitement consécutif au traitement thermique ........................... Art. 41
+Remise de lait prêt à la consommation ........................................ Art. 42
+Lait prêt à la consommation: catégories de teneurs en
+matière grasse admises ................................................................ Art. 43
+Exigences minimales relatives au lait entier................................ Art. 44
+Modifications admises de la composition du lait ........................ Art. 45
+
+Section 3 Etiquetage
+Dénominations spécifiques du lait............................................... Art. 46
+Lait cru......................................................................................... Art. 47
+Lait prêt à la consommation ........................................................ Art. 48
+
+Chapitre 2 Produits laitiers
+Section 1 Exigences générales
+Définition..................................................................................... Art. 49
+Traitement thermique................................................................... Art. 50
+Etiquetage .................................................................................... Art. 51
+Produits laitiers contenant des ingrédients non lactés ................. Art. 52
+
+Section 2 Fromage
+Définitions ................................................................................... Art. 53
+Auxiliaires technologiques et procédés ....................................... Art. 54
+Catégories selon la teneur en matière grasse et la
+consistance................................................................................... Art. 55
+Etiquetage .................................................................................... Art. 56
+Autres dispositions..................................................................... Art. 56a
+
+Section 3 Produits à base de fromage
+Fromage râpé et mélanges de fromage ........................................ Art. 57
+Préparations au fromage .............................................................. Art. 58
+Fondue prête à l’emploi, chips de fromage ................................. Art. 59
+Fromage fondu et fromage fondu à tartiner ................................. Art. 60
+Préparations à base de fromage fondu ......................................... Art. 61
+252
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Etiquetage des fromages fondus, des fromages fondus
+à tartiner et des préparations à base de fromage fondu.................Art. 62
+
+Section 4 Crème
+......................................................................................................Art. 63
+
+Section 5 Beurre, produits dérivés du beurre, préparations à base de beurre, matières grasses laitières à tartiner
+Définitions ....................................................................................Art. 64
+Beurre de crème douce et beurre acidifié .....................................Art. 65
+Exigences minimales et critères de composition..........................Art. 66
+Dénominations spécifiques...........................................................Art. 67
+Indications complémentaires ........................................................Art. 68
+Conservation...............................................................................Art. 68a
+
+Section 6: Lait acidulé, lait acidifié, yogourt, kéfir,
+babeurre
+Lait acidulé, lait acidifié ...............................................................Art. 69
+Yogourt.........................................................................................Art. 70
+Kéfir..............................................................................................Art. 71
+Babeurre, babeurre acide ..............................................................Art. 72
+
+Section 7 Petit-lait, sérum de lait
+Petit-lait ........................................................................................Art. 73
+Sérum de lait.................................................................................Art. 74
+
+Section 8 Sérac
+Sérac .............................................................................................Art. 75
+
+Section 9 Lait concentré, lait en poudre, produits laitiers
+en poudre, protéines lactiques
+Lait concentré ...............................................................................Art. 76
+Lait en poudre...............................................................................Art. 77
+Produits laitiers en poudre ............................................................Art. 78
+Protéines lactiques ........................................................................Art. 79
+Etiquetage .....................................................................................Art. 80
+
+...
+......................................................................................................Art. 81
+
+Chapitre 3 Lait provenant d’autres mammifères que la
+vache et produits laitiers dérivés
+......................................................................................................Art. 82
+..............................................................................................Art. 83 à 92
+253
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 4 ...
+..............................................................................................Art. 93 à 97
+
+Chapitre 5 Huile comestible, graisse comestible
+Section 1 Huile comestible
+Définition..................................................................................... Art. 98
+Exigences minimales et critères de composition ......................... Art. 99
+Dénomination spécifique ........................................................... Art. 100
+Indications complémentaires ..................................................... Art. 101
+
+Section 2 Graisse comestible
+Définition................................................................................... Art. 102
+Exigences minimales et critères de composition ....................... Art. 103
+Dénomination spécifique ........................................................... Art. 104
+Indications complémentaires ..................................................... Art. 105
+
+Chapitre 6 Margarine, minarine, matières grasses
+à tartiner
+Définition................................................................................... Art. 106
+Exigences minimales et critères de composition ....................... Art. 107
+Dénomination spécifique ........................................................... Art. 108
+Indications complémentaires ..................................................... Art. 109
+..........................................................................................Art. 110 à 113
+
+Chapitre 7 Mayonnaise, sauce à salade
+Section 1 Mayonnaise, mayonnaise à salade
+Définition................................................................................... Art. 114
+Exigences minimales et caractéristiques de composition .......... Art. 115
+
+Section 2 Sauce à salade
+Définition................................................................................... Art. 116
+Exigences minimales et caractéristiques de composition .......... Art. 117
+
+Chapitre 8 Viande, produits à base de viande
+Section 1 Définitions
+Viande........................................................................................ Art. 118
+Produits à base de viande........................................................... Art. 119
+................................................................................................... Art. 120
+
+Section 2 Matières premières
+Espèces animales admises ......................................................... Art. 121
+Parties du corps d’animaux impropres à la consommation ....... Art. 122
+
+254
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Section 3 Etiquetage de la viande et des produits à base
+de viande
+Dénomination spécifique............................................................Art. 123
+Indications complémentaires ......................................................Art. 124
+
+Section 4 Transformation, traitement et conservation
+... .................................................................................................Art. 125
+
+Chapitre 9 Extrait de viande, bouillon de viande,
+consommé de viande, gelée de viande, gélatine alimentaire
+Définitions ..................................................................................Art. 126
+Exigences minimales et caractéristiques de composition...........Art. 127
+Etiquetage ...................................................................................Art. 128
+
+Chapitre 10 Condiment, bouillon, potage, sauce
+Définitions ..................................................................................Art. 129
+Exigences minimales et caractéristiques de composition...........Art. 130
+Etiquetage ...................................................................................Art. 131
+
+Chapitre 11 Céréales, légumineuses, produits de la
+minoterie
+Section 1 Définitions
+Céréales ......................................................................................Art. 132
+Légumineuses .............................................................................Art. 133
+Produits de la minoterie..............................................................Art. 134
+Farine normale............................................................................Art. 135
+Farine spéciale ............................................................................Art. 136
+Amidon .......................................................................................Art. 137
+Maltodextrine............................................................................Art. 137a
+Chapelure....................................................................................Art. 138
+Malt, farine de malt, extrait de malt ...........................................Art. 139
+
+Section 2 Exigences minimales et caractéristiques de
+composition
+....................................................................................................Art. 140
+
+Section 3 Traitements
+....................................................................................................Art. 141
+
+Section 4 Etiquetage
+....................................................................................................Art. 142
+
+255
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 12 Pain, articles de boulangerie, articles de
+biscuiterie et de biscotterie
+Section 1 Pain
+Définitions ................................................................................. Art. 143
+Critères de composition ............................................................. Art. 144
+Dénomination spécifique ........................................................... Art. 145
+Indication complémentaire ...................................................... Art. 145a
+
+Section 2 Articles de boulangerie, articles de biscuiterie
+et de biscotterie
+Définitions ................................................................................. Art. 146
+Dénomination spécifique ........................................................... Art. 147
+Indication complémentaire ...................................................... Art. 147a
+
+Chapitre 13 Levure de boulangerie
+Définitions ................................................................................. Art. 148
+Exigences minimales et caractéristiques de composition .......... Art. 149
+
+Chapitre 14 Pouding, crème
+Pouding, crème .......................................................................... Art. 150
+Poudre pour pouding, poudre pour crème ................................. Art. 151
+
+Chapitre 15 Pâtes
+Définitions ................................................................................. Art. 152
+Exigences minimales et caractéristiques de composition .......... Art. 153
+Dénomination spécifique ........................................................... Art. 154
+
+Chapitre 16 Oeufs, ovoproduits
+Section 1 Définitions
+Oeufs.......................................................................................... Art. 155
+Ovoproduits ............................................................................... Art. 156
+
+Section 2 Oeufs de poule
+Exigences minimales ................................................................. Art. 157
+Oeufs avec défauts..................................................................... Art. 158
+Stockage..................................................................................... Art. 159
+Etiquetage .................................................................................. Art. 160
+
+Section 3 Ovoproduits
+Exigences minimales et caractéristiques de composition .......... Art. 161
+Etiquetage .................................................................................. Art. 162
+
+256
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Section 4 Dispositions spéciales
+Oeufs ne provenant pas de poules ..............................................Art. 163
+Colorants admis ..........................................................................Art. 164
+
+Chapitre 17 Aliments spéciaux
+Section 1 Dispositions générales
+Définition....................................................................................Art. 165
+Exigences générales....................................................................Art. 166
+Revendications publicitaires.......................................................Art. 167
+....................................................................................................Art. 168
+Etiquetage ...................................................................................Art. 169
+
+Section 2 Dispositions spéciales
+Denrées alimentaires pauvres en lactose, denrées
+alimentaires exemptes de lactose................................................Art. 170
+Denrées alimentaires pauvres en sodium, denrées
+alimentaires très pauvres en sodium, succédanés du sel
+comestible...................................................................................Art. 171
+Denrées alimentaires pauvres en protéines.................................Art. 172
+Denrées alimentaires exemptes de gluten...................................Art. 173
+Denrées alimentaires à valeur énergétique réduite, denrées
+alimentaires à valeur énergétique faible .....................................Art. 174
+Denrées alimentaires à teneur réduite en hydrates de
+carbone........................................................................................Art. 175
+Denrées alimentaires exemptes de sucre ....................................Art. 176
+Denrées alimentaires pouvant être consommées par les
+diabétiques ..................................................................................Art. 177
+....................................................................................................Art. 178
+Denrées alimentaires enrichies en protéines...............................Art. 179
+Denrées alimentaires riches en fibres alimentaires.....................Art. 180
+Denrées alimentaires de remplacement pour contrôle du
+poids............................................................................................Art. 181
+Préparations pour nourrissons et préparations de suite ..............Art. 182
+Préparations à base de céréales et autres aliments pour
+nourrissons et enfants en bas âge................................................Art. 183
+Aliments destinés aux personnes ayant besoin d’un apport
+énergétique ou nutritionnel accru (aliments d’appoint)..............Art. 184
+Aliments contenant de l’extrait de malt....................................Art. 184a
+Compléments alimentaires .......................................................Art. 184b
+Boissons spéciales contenant de la caféine...............................Art. 184c
+
+257
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 18 Fruits, légumes
+Section 1 Fruits
+Définitions ................................................................................. Art. 185
+Dénomination spécifique ........................................................... Art. 186
+Défauts tolérés ........................................................................... Art. 187
+
+Section 2 Légumes
+Définition................................................................................... Art. 188
+Exigences minimales ................................................................. Art. 189
+Dénomination spécifique ........................................................... Art. 190
+Stockage, transport, remise........................................................ Art. 191
+Défauts tolérés ........................................................................... Art. 192
+Augmentation du poids par mouillage....................................... Art. 193
+
+Section 3 Conserves de fruits ou de légumes
+Définitions ................................................................................. Art. 194
+Procédés admis, conservation .................................................... Art. 195
+Exigences minimales et caractéristiques de composition .......... Art. 196
+
+Chapitre 18a Tofu, boissons à base de soja, tempeh et
+autres produits à base de protéines végétales
+Section 1 Tofu, boissons à base de soja, tempeh
+Définitions ............................................................................... Art. 196a
+Agents coagulants.................................................................... Art. 196b
+
+Section 2 Autres produits à base de protéines végétales
+Définition..................................................................................Art. 196c
+Dénomination spécifique ......................................................... Art. 196d
+
+Chapitre 19 Champignons comestibles
+Champignons comestibles ......................................................... Art. 197
+................................................................................................... Art. 198
+Dénomination spécifique ........................................................... Art. 199
+Indications complémentaires ..................................................... Art. 200
+Dispositions d’exécution ........................................................... Art. 201
+
+Chapitre 20 Miel, mélasse, gelée royale, pollen
+Section 1 Miel
+Définition................................................................................... Art. 202
+Exigences minimales et caractéristiques de composition .......... Art. 203
+Dénomination spécifique ........................................................... Art. 204
+
+258
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Section 2 Mélasse
+Définition....................................................................................Art. 205
+Dénomination spécifique............................................................Art. 206
+
+Section 3 Gelée royale
+Définition..................................................................................Art. 206a
+Dénomination spécifique..........................................................Art. 206b
+Exigences minimales et critères de composition......................Art. 206c
+
+Section 4 Pollen
+..................................................................................................Art. 206d
+
+Chapitre 21 Sucres
+Section 1 Définitions, exigences minimales et
+caractéristiques de composition
+Sucres........................................................................................Art. 206e
+Sucre ...........................................................................................Art. 207
+Sucre liquide inverti, sirop de sucre inverti................................Art. 208
+Sirop de glucose, sirop de glucose-fructose, sirop de fructose-glucose et sirop de glucose déshydraté, sirop de glucose-fructose déshydraté, sirop de fructose-glucose déshydraté ............................................................................................Art. 209
+Sucre de raisin (glucose ou dextrose) .........................................Art. 210
+Sucre de fruits (fructose) ............................................................Art. 211
+Sucre de lait (lactose) .................................................................Art. 212
+Sucre de malt (maltose) ..............................................................Art. 213
+Sucre gélifiant.............................................................................Art. 214
+Sucre vanillé, sucre vanilliné......................................................Art. 215
+Sucre caramélisé (sucre caramel) .............................................Art. 215a
+
+Section 2 Etiquetage
+....................................................................................................Art. 216
+
+Section 3 Sucres en morceaux
+....................................................................................................Art. 217
+
+Chapitre 22 Articles de pâtisserie et de confiserie
+Définition....................................................................................Art. 218
+Exigences et critères de composition........................................Art. 218a
+Dénomination spécifique............................................................Art. 219
+Indication complémentaire .......................................................Art. 219a
+
+259
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 23 Glace comestible
+Section 1 Définitions, exigences minimales et
+caractéristiques de composition
+Glace comestible........................................................................ Art. 220
+Crème glacée ............................................................................. Art. 221
+Glace double crème ................................................................... Art. 222
+Glace au lait ............................................................................... Art. 223
+Sorbet......................................................................................... Art. 224
+Glace à l’eau .............................................................................. Art. 225
+Glace .......................................................................................... Art. 226
+Glace semi-gelée........................................................................ Art. 227
+Poudre pour glace, préparations liquides pour la
+fabrication de glace.................................................................... Art. 228
+
+Section 2 Etiquetage
+... ................................................................................................ Art. 229
+................................................................................................... Art. 230
+
+Chapitre 24 Jus de fruits, nectar de fruits
+Section 1 Jus de fruits
+Définitions ................................................................................. Art. 231
+Exigences minimales et caractéristiques de composition .......... Art. 232
+Dénomination spécifique ........................................................... Art. 233
+Indications complémentaires ..................................................... Art. 234
+
+Section 2 Nectar de fruits
+Définition................................................................................... Art. 235
+Exigences minimales et caractéristiques de composition .......... Art. 236
+Dénomination spécifique ........................................................... Art. 237
+Indications complémentaires ..................................................... Art. 238
+
+Chapitre 25 Sirop de fruits, sirop avec arômes, boisson de
+table, limonade, poudre et concentré pour la préparation
+de boissons sans alcool
+Section 1 Sirop de fruits, sirop avec arômes
+Définitions ................................................................................. Art. 239
+Exigences minimales et caractéristiques de composition .......... Art. 240
+Dénomination spécifique ........................................................... Art. 241
+
+Section 2 Boisson de table au jus de fruits
+Définition................................................................................... Art. 242
+Exigences minimales et caractéristiques de composition .......... Art. 243
+260
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Dénomination spécifique............................................................Art. 244
+Indications complémentaires ......................................................Art. 245
+
+Section 3 Limonade
+Définition....................................................................................Art. 246
+Exigences minimales et caractéristiques de composition...........Art. 247
+Dénomination spécifique............................................................Art. 248
+Indications complémentaires ......................................................Art. 249
+
+Section 4 Boisson de table au lait, au petit-lait, au sérum
+de lait ou aux autres produits laitiers
+Définition....................................................................................Art. 250
+Exigences minimales et caractéristiques de composition...........Art. 251
+Dénomination spécifique............................................................Art. 252
+Indications complémentaires ......................................................Art. 253
+
+Section 5 Poudre et concentré pour la préparation de
+boissons sans alcool
+Définitions ..................................................................................Art. 254
+Exigences minimales et caractéristiques de composition...........Art. 255
+Dénomination spécifique............................................................Art. 256
+
+Chapitre 26 Jus de légumes
+Définitions ..................................................................................Art. 257
+Exigences minimales et caractéristiques de composition...........Art. 258
+Dénomination spécifique............................................................Art. 259
+Indications complémentaires ......................................................Art. 260
+
+Chapitre 27 Confiture, gelée, marmelade,
+crème de marrons, produit à tartiner
+Section 1 Définitions
+Confitures et gelées ....................................................................Art. 261
+Confiture simple et confiture extra.............................................Art. 262
+Gelée simple et gelée extra.........................................................Art. 263
+Marmelade, marmelade-gelée ....................................................Art. 264
+Crème de marrons.......................................................................Art. 265
+Produit à tartiner .........................................................................Art. 266
+Marmelade de boulangerie .......................................................Art. 266a
+Confiture de lait ........................................................................Art. 266b
+
+261
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 2 Exigences minimales et caractéristiques de
+composition
+Confiture simple et gelée simple ............................................... Art. 267
+Confiture extra et gelée extra..................................................... Art. 268
+Marmelade ................................................................................. Art. 269
+Crème de marrons...................................................................... Art. 270
+Ingrédients admis....................................................................... Art. 271
+
+Section 3 Traitement et conservation des matières
+premières
+................................................................................................... Art. 272
+
+Section 4 Etiquetage
+Dénomination spécifique ........................................................... Art. 273
+Indications complémentaires ..................................................... Art. 274
+
+Chapitre 28 Eau potable, eau de source, eau minérale
+naturelle, eau minérale artificielle et eau gazeuse
+Section 1 Eau potable
+Définition................................................................................... Art. 275
+Exigences minimales ............................................................... Art. 275a
+Glace et vapeur d’eau .............................................................. Art. 275b
+Etiquetage .................................................................................Art. 275c
+Information .............................................................................. Art. 275d
+Ouvrages, produits et procédés pour eau potable ...................... Art. 276
+
+Section 2 Eau de source
+Définition................................................................................... Art. 277
+Exigences minimales et critères de composition ....................... Art. 278
+Etiquetage ................................................................................ Art. 278a
+
+Section 3 Eau minérale naturelle
+Définition et champ d’application ............................................. Art. 279
+Exigences minimales ................................................................. Art. 280
+Traitements admis et exigences de pureté ................................. Art. 281
+Dénomination spécifique ........................................................... Art. 282
+Indications complémentaires ..................................................... Art. 283
+Mentions de propriétés particulières.......................................... Art. 284
+Captage et embouteillage........................................................... Art. 285
+Contrôle ..................................................................................... Art. 286
+Importations............................................................................... Art. 287
+
+262
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Section 4 Eau minérale artificielle
+Définition....................................................................................Art. 288
+Exigences minimales et caractéristiques de composition...........Art. 289
+Dénomination spécifique............................................................Art. 290
+Indications complémentaires ......................................................Art. 291
+Poudre pour la préparation d’eaux minérales artificielles ..........Art. 292
+
+Section 5 Eau gazeuse
+Eau gazeuse ................................................................................Art. 293
+Poudre pour la préparation d’eau gazeuse..................................Art. 294
+
+Chapitre 29 Vermouth sans alcool, bitter, cidre, bière
+sans alcool
+Section 1 Vermouth sans alcool
+....................................................................................................Art. 295
+
+Section 2 Vermouth sans alcool dilué
+Définition....................................................................................Art. 296
+Exigences minimales et caractéristiques de composition...........Art. 297
+Dénomination spécifique............................................................Art. 298
+Indications complémentaires ......................................................Art. 299
+
+Section 3 Bitter sans alcool
+....................................................................................................Art. 300
+
+Section 4 Bitter sans alcool dilué
+Définition....................................................................................Art. 301
+Exigences minimales et caractéristiques de composition...........Art. 302
+Dénomination spécifique............................................................Art. 303
+Indications complémentaires ......................................................Art. 304
+
+Section 5 Cidre sans alcool
+Définition....................................................................................Art. 305
+Exigences minimales et caractéristiques de composition...........Art. 306
+Dénomination spécifique............................................................Art. 307
+Indications complémentaires ......................................................Art. 308
+
+Section 6 Bière sans alcool
+....................................................................................................Art. 309
+
+263
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Chapitre 30 Café, succédanés du café
+Section 1 Définitions, exigences minimales et
+caractéristiques de composition
+Café vert..................................................................................... Art. 310
+Café torréfié ............................................................................... Art. 311
+Café décaféiné ........................................................................... Art. 312
+Café traité................................................................................... Art. 313
+Extrait de café ............................................................................ Art. 314
+Succédanés du café, modificateurs du café ............................... Art. 315
+Extrait de chicorée ..................................................................... Art. 316
+Extraits d’autres succédanés du café ......................................... Art. 317
+
+Section 2 Etiquetage
+Dénomination spécifique ........................................................... Art. 318
+Indications complémentaires ..................................................... Art. 319
+
+Chapitre 31 Thé, maté, plantes et fruits à infusion
+Section 1 Définitions, exigences minimales et
+caractéristiques de composition
+Thé ............................................................................................. Art. 320
+Thé décaféiné............................................................................. Art. 321
+Maté ........................................................................................... Art. 322
+Plantes et fruits à infusion.......................................................... Art. 323
+
+Section 2 Etiquetage
+................................................................................................... Art. 324
+
+Chapitre 32 Guarana
+................................................................................................... Art. 325
+
+Chapitre 33 Boissons instantanées et boissons prêtes à la
+consommation à base d’ingrédients tels que le café, le thé,
+les plantes, les fruits ou le guarana
+Définition................................................................................... Art. 326
+Etiquetage .................................................................................. Art. 327
+
+Chapitre 34 Cacao, chocolat, autres produits à base de
+cacao
+Section 1 Définitions, exigences minimales et
+caractéristiques de composition
+Fèves de cacao, cacao en grains, cacao en pâte, beurre de
+cacao .......................................................................................... Art. 328
+
+264
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Cacao en poudre .........................................................................Art. 329
+Cacao de ménage sucré en poudre..............................................Art. 330
+Chocolat......................................................................................Art. 331
+Chocolat de ménage....................................................................Art. 332
+Chocolat au lait...........................................................................Art. 333
+Chocolat de ménage au lait.........................................................Art. 334
+Chocolat au lait écrémé ..............................................................Art. 335
+Chocolat à la crème ....................................................................Art. 336
+Chocolat double-crème...............................................................Art. 337
+Chocolat granulé, chocolat en flocons........................................Art. 338
+Chocolat au lait granulé, chocolat au lait en flocons..................Art. 339
+Chocolat aux noisettes gianduja .................................................Art. 340
+Chocolat au lait et aux noisettes gianduja ..................................Art. 341
+Chocolat blanc ............................................................................Art. 342
+Chocolat de couverture...............................................................Art. 343
+Chocolat de couverture au lait ....................................................Art. 344
+Chocolat blanc de couverture .....................................................Art. 345
+Chocolat fourré ...........................................................................Art. 346
+Pralinés, pralines, bonbons de chocolat......................................Art. 347
+Articles de confiserie au chocolat...............................................Art. 348
+Calcul des pourcentages .............................................................Art. 349
+
+Section 2 Ingrédients admis
+....................................................................................................Art. 350
+Graisses végétales.......................................................................Art. 351
+Autres ingrédients.......................................................................Art. 352
+
+Section 3 Etiquetage
+Dénomination spécifique............................................................Art. 353
+Indications complémentaires ......................................................Art. 354
+
+Section 4 Autres dispositions
+Produits pour la préparation de boissons au cacao .....................Art. 355
+Masses à glacer à l’eau et masses à glacer grasses.....................Art. 356
+
+Chapitre 35 Epices, sel comestible, moutarde
+Section 1 Epices
+Définitions ..................................................................................Art. 357
+Exigences minimales et caractéristiques de composition...........Art. 358
+Etiquetage ...................................................................................Art. 359
+Emploi d’extraits d’épices au lieu d’épices................................Art. 360
+265
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Section 2 Sel comestible
+Définitions ................................................................................. Art. 361
+Exigences minimales et caractéristiques de composition .......... Art. 362
+Etiquetage .................................................................................. Art. 363
+
+Section 3 Moutarde
+Définition................................................................................... Art. 364
+Exigences minimales et caractéristiques de composition .......... Art. 365
+
+Chapitre 36 Vin, bourru, jus de raisin pasteurisé en cours
+de fermentation, boissons contenant du vin
+Section 1 Vin
+Définitions ................................................................................. Art. 366
+Catégories de vins...................................................................... Art. 367
+Exigences minimales et caractéristiques de composition .......... Art. 368
+Décoloration .............................................................................. Art. 369
+Augmentation de la teneur en alcool ......................................... Art. 370
+Coupage ..................................................................................... Art. 371
+Dénomination spécifique ........................................................... Art. 372
+Etiquetage .................................................................................. Art. 373
+
+Section 2 Bourru, jus de raisin et moût de raisin
+pasteurisés en cours de fermentation
+Bourru, bourru pasteurisé .......................................................... Art. 374
+Jus de raisin et moût de raisin pasteurisé en cours de
+fermentation ............................................................................... Art. 375
+
+Section 3 Boissons contenant du vin
+Boissons aromatisées à base de vin ........................................... Art. 376
+Cocktails aromatisés à base de vin .......................................... Art. 376a
+Vins aromatisés.......................................................................... Art. 377
+Disposition générale ................................................................ Art. 377a
+
+Chapitre 37 Cidre, vin de fruits, jus de fruits à pépins en
+cours de fermentation, boissons à base de fruits ou de vins
+de fruits, hydromel
+Section 1 Cidre
+Définition................................................................................... Art. 378
+Exigences minimales et caractéristiques de composition .......... Art. 379
+Dénomination spécifique ........................................................... Art. 380
+Indications complémentaires ..................................................... Art. 381
+
+266
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Section 2 Cidre dilué
+Définition....................................................................................Art. 382
+Exigences minimales et caractéristiques de composition...........Art. 383
+Dénomination spécifique............................................................Art. 384
+Indications complémentaires ......................................................Art. 385
+
+Section 3 Jus de fruits à pépins en cours de fermentation
+Définition....................................................................................Art. 386
+Dénomination spécifique............................................................Art. 387
+Indications complémentaires ......................................................Art. 388
+
+Section 4 Vin de fruits
+Définition....................................................................................Art. 389
+Exigences minimales et caractéristiques de composition...........Art. 390
+Dénomination spécifique............................................................Art. 391
+Indications complémentaires ......................................................Art. 392
+
+Section 5 Boissons à base de cidre ou de vins de fruits
+....................................................................................................Art. 393
+
+Section 6 Hydromel
+Définition...................................................................................Art 393a
+Exigences minimales et caractéristiques de composition.........Art. 393b
+
+Chapitre 38 Bière
+Définitions ..................................................................................Art. 394
+Exigences minimales et caractéristiques de composition...........Art. 395
+Dénomination spécifique............................................................Art. 396
+Indications complémentaires ......................................................Art. 397
+Débit ...........................................................................................Art. 398
+
+Chapitre 39 Spiritueux
+Section 1 Dispositions générales
+Boissons spiritueuses..................................................................Art. 399
+Alcool éthylique d’origine agricole (alcool de bouche) .............Art. 400
+Distillat d’origine agricole........................................................Art. 400a
+Catégorie de boissons spiritueuses ...........................................Art. 400b
+Titre alcoométrique volumique ................................................Art. 400c
+Teneur en substances volatiles .................................................Art. 400d
+Assemblage (blend) ..................................................................Art. 400e
+Coupage .................................................................................... Art. 400f
+
+267
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Edulcoration............................................................................. Art. 400g
+................................................................................................. Art. 400h
+Maturation ou vieillissement .................................................... Art. 400i
+Réduction.................................................................................. Art. 400j
+
+Section 1a Catégories de boissons spiritueuses
+Eau-de-vie de vin ....................................................................... Art. 401
+Brandy........................................................................................ Art. 402
+Eau-de-vie de bière .................................................................. Art. 402a
+Eau-de-vie de marc de raisin ou marc, grappa .......................... Art. 403
+................................................................................................... Art. 404
+Eau-de-vie de lies ...................................................................... Art. 405
+Boisson spiritueuse de céréales, eau-de-vie de céréales ............ Art. 406
+Whisky ou whiskey.................................................................... Art. 407
+Eau-de-vie de fruit ..................................................................... Art. 408
+Boisson spiritueuse de fruit ..................................................... Art. 408a
+Eau-de-vie de cidre, eau-de-vie de poiré ................................... Art. 409
+Eau-de-vie de marc de fruit ....................................................... Art. 410
+Eau-de-vie de lies de fruits ........................................................ Art. 411
+Eau-de-vie de baies ou d’autres fruits ....................................... Art. 412
+Rhum.......................................................................................... Art. 413
+................................................................................................... Art. 414
+Eau-de-vie de pomme de terre ................................................... Art. 415
+Vodka......................................................................................... Art. 416
+Boisson spiritueuse au genièvre................................................. Art. 417
+................................................................................................... Art. 418
+Eau-de-vie de gentiane .............................................................. Art. 419
+Eau-de-vie d’herbes ................................................................... Art. 420
+Carvi, aquavit............................................................................. Art. 421
+Boisson spiritueuse d’agave .................................................... Art. 421a
+Liqueur....................................................................................... Art. 422
+Apéritif, amer, bitter .................................................................. Art. 423
+Boisson spiritueuse anisée ......................................................... Art. 424
+
+Section 2 Teneur en alcool, édulcoration, coupage
+Titre alcoométrique volumique (ou teneur en alcool) des
+boissons spiritueuses.................................................................. Art. 425
+Edulcoration, adjonction de bonificateurs ................................. Art. 426
+
+268
+
+Ordonnance sur les denrées alimentaires
+
+817.02
+
+Section 3 Etiquetage
+Dénomination spécifique............................................................Art. 427
+Indications complémentaires ......................................................Art. 428
+Etiquetage dans les restaurants ...................................................Art. 429
+
+Section 4 Dispositions spéciales
+Boissons spiritueuses étrangères ................................................Art. 430
+Autres dispositions applicables ..................................................Art. 431
+
+...
+....................................................................................................Art. 432
+
+Chapitre 39a Autres boissons contenant de l’alcool
+Définition..................................................................................Art. 432a
+Exigences minimales et critères de composition......................Art. 432b
+Dénomination spécifique..........................................................Art. 432c
+Etiquetage .................................................................................Art. 432d
+
+Chapitre 40 Interdiction de l’absinthe
+....................................................................................................Art. 433
+
+Chapitre 41 Vinaigre de fermentation, acide acétique
+comestible
+Section 1 Vinaigre de fermentation
+Définitions ..................................................................................Art. 434
+Exigences minimales et caractéristiques de composition...........Art. 435
+Dénomination spécifique............................................................Art. 436
+Indications complémentaires ......................................................Art. 437
+
+Section 2 Acide acétique comestible
+....................................................................................................Art. 438
+
+Titre 3 Dispositions finales
+Abrogation du droit en vigueur ..................................................Art. 439
+Modification du droit en vigueur................................................Art. 440
+Dispositions transitoires .............................................................Art. 441
+Entrée en vigueur........................................................................Art. 442
+
+Dispositions finales de la modification du
+19 décembre 1997
+Disposition finale de la modification du 27 mars 2002
+Dispositions finales de la modification du
+19 novembre 2003
+269
+
+817.02
+
+Police des denrées alimentaires et de divers objets usuels
+
+Dispositions finales de la modification du
+15 décembre 2003
+Dispositions finales de la modification du
+7 juin 2004
+
+270
