@@ -5,16 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1965/157_157_157"
 title: "Beamtenordnung (3) vom 29. Dezember 1964 (BO 3)"
 short: "BO 3"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/157_157_157/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-157_157_157-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/157_157_157/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-157_157_157-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.221.103
 Beamtenordnung (3)1
-(BO 3) 2
 
-vom 29. Dezember 1964 (Stand am 8. Februar 2000)
+172.221.103
+
+(BO 3)2
+vom 29. Dezember 1964 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Beamtengesetz (BtG)3
@@ -80,7 +81,7 @@ Bundespersonal
 –
 
 Pensionskasse, für die Vorsorgeeinrichtung des Bundes für Arbeitnehmerinnen und Arbeitnehmer nach der Verordnung vom 24. August 19946 über
-die Pensionskasse des Bundes (PKB-Statuten); 7
+die Pensionskasse des Bundes (PKB-Statuten);7
 
 –
 
@@ -116,7 +117,7 @@ Artikel des BtG.
 3 Diese Verordnung gilt für die Beamten der Karrieredienste und der allgemeinen
 
 Dienste des Eidgenössischen Departements für auswärtige Angelegenheiten, bei denen die Verpflichtung zur Annahme einer Versetzung ins Ausland Wahlbedingung
-war.11 Artikel 7 dieser Verordnung ist auch auf andere Personen anwendbar. 12
+war.11 Artikel 7 dieser Verordnung ist auch auf andere Personen anwendbar.12
 
 I. Abschnitt: Allgemeine Bestimmungen
 Art. 2
@@ -172,10 +173,9 @@ Beamtenordnung (3)
 
 172.221.103
 
-3 Sind die Voraussetzungen gemäss den auf Grund von Artikel 15 erlassenen Vor-
-
-schriften erfüllt, so kann die Wahlbehörde den Übertritt des Beamten von einem
+3 Sind die Voraussetzungen gemäss den auf Grund von Artikel 15 erlassenen Vorschriften erfüllt, so kann die Wahlbehörde den Übertritt des Beamten von einem
 Dienst zum andern durch Wahl oder Beförderung verfügen.
+
 Art. 3 (3)
 
 Öffentliche Ausschreibung
@@ -211,6 +211,7 @@ fung ab; die Wahl zur Beamtin setzt das Bestehen einer Probezeit voraus.
 einer Probezeit abhängig gemacht werden. Ausserdem gelten die in Artikel 15
 Absatz 1 erwähnten Vorschriften.
 4bis Zum Beamten der Karrieredienste kann nur gewählt werden, wer ausschliesslich
+
 das schweizerische Bürgerrecht besitzt.21
 
 14
@@ -260,11 +261,9 @@ Art. 5a25
 
 entscheidet in den Fällen, in denen nach Artikel 5 Absatz 1 der Bundesrat Wahlbehörde ist, das Departement.
 2 Soweit diese Verordnung die Zuständigkeit zum Entscheid nicht regelt, erlässt das
-
 Departement die Zuständigkeitsregelung.
-3 Das Departement kann in seiner Zuständigkeitsregelung nach Absatz 2 für Ent-
+3 Das Departement kann in seiner Zuständigkeitsregelung nach Absatz 2 für Entscheide, die nach dieser Verordnung der Wahlbehörde obliegen, eine der Wahlbehörde nachgeordnete Instanz als zuständig erklären.
 
-scheide, die nach dieser Verordnung der Wahlbehörde obliegen, eine der Wahlbehörde nachgeordnete Instanz als zuständig erklären.
 Art. 626 (5)
 
 Wahlverfügung
@@ -316,7 +315,7 @@ Verleihung geführt haben, bestehen. Für die Verleihung von Titeln, die dem Ran
 eines Missionschefs entsprechen, ist der Bundesrat zuständig; davon ausgenommen
 sind die Fälle, in welchen der Bundesrat das Departement ermächtigt hat, im
 Einvernehmen mit dem Eidgenössischen Finanzdepartement Botschaftertitel zu
-verleihen.28 In den übrigen Fällen ist das Departement zuständig. 29 30
+verleihen.28 In den übrigen Fällen ist das Departement zuständig.29 30
 2 Der Bundesrat kann diplomatische oder konsularische Titel ad personam verlei-
 
 hen.
@@ -345,10 +344,10 @@ schweizerische Staatsgebiet unter Vorbehalt von Absatz 3 als erteilt.
 
 3 Soweit es der Dienst erfordert, wird die Wohnsitznahme vorgeschrieben oder aus-
 
-serhalb des Dienstortes an Bedingungen geknüpft. 34
+serhalb des Dienstortes an Bedingungen geknüpft.34
 4 Zuständig für die Anweisung des Dienstortes (Abs. 1) und des Wohnsitzes (Abs. 3)
 
-ist unter Vorbehalt von Artikel 10 Absatz 4 die Wahlbehörde. 35
+ist unter Vorbehalt von Artikel 10 Absatz 4 die Wahlbehörde.35
 
 28
 29
@@ -471,9 +470,8 @@ b.
 
 weniger als 41 Stunden, mindestens aber 201/2 Stunden für teilzeitbeschäftigte Beamte.45
 
-1bis Das Departement ordnet in diesem Rahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Besonderheiten. 46
+1bis Das Departement ordnet in diesem Rahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Besonderheiten.46
 1ter Die vollzeitbeschäftigten Beamten erbringen in der Regel eine Arbeitszeit von
-
 42 Stunden pro Woche, teilzeitbeschäftigte Beamte den ihrem Beschäftigungsgrad
 entsprechenden Anteil. Die so zusätzlich geleistete Arbeitszeit wird mit fünf Ausgleichstagen pro Kalenderjahr ausgeglichen, die den Ferientagen gleichgestellt
 sind.47
@@ -489,18 +487,16 @@ die Arbeitszeit nach Absatz 1bis bis zu 5 Prozent über- oder unterschreitet;
 
 c.
 
-die Arbeitszeit in der Form der Gruppenarbeitszeit erbringt. 48
+die Arbeitszeit in der Form der Gruppenarbeitszeit erbringt.48
 
 1quinquies Das Eidgenössische Finanzdepartement regelt das Nähere zu den Vereinba-
 
 rungen nach Absatz 1quater.49
 2 Falls es die Verhältnisse im Aussendienst rechtfertigen, kann das Departement je
-
 nach Dienstort eine kürzere Arbeitszeit festsetzen.
 3 ...50
-4 Reisezeiten bei Dienstreisen im Inland sowie Gänge oder Fahrten zu einem aus-
+4 Reisezeiten bei Dienstreisen im Inland sowie Gänge oder Fahrten zu einem auswärtigen Arbeitsort oder von dort zurück und von einer Arbeitsstelle zur andern
 
-wärtigen Arbeitsort oder von dort zurück und von einer Arbeitsstelle zur andern
 43
 44
 45
@@ -531,7 +527,7 @@ Begrenzung des Zeitausgleichs bei Dienstreisen im Inland. Das Departement ordnet
 die Anrechnung für Reisezeiten für die Beamten im Aussendienst.51
 5 Der Beamte erhält für den Dienst zwischen 20 und 24 Uhr einen Zeitzuschlag von
 
-10 Prozent. 52
+10 Prozent.52
 6 Der Beamte erhält für Nachtdienst zwischen 24 und 4 Uhr einen Zeitzuschlag von
 
 30 Prozent. Dieser wird zudem für Dienst zwischen 4 und 5 Uhr gewährt, sofern ihn
@@ -541,7 +537,7 @@ Prozent erhöht.53
 Art. 11a54 (10 und 20a) Schichtung der Arbeitszeit
 1 Die Schichtung der Arbeitszeit für Beamte der Zentrale wird in der Verordnung
 
-vom 26. März 1980 55 über die Arbeitszeit in der Bundesverwaltung geregelt.
+vom 26. März 198055 über die Arbeitszeit in der Bundesverwaltung geregelt.
 2 Im Aussendienst schichten die Missions- und Postenchefs die Arbeitszeit ihrer Be-
 
 amten im Einvernehmen mit dem Departement.
@@ -562,7 +558,6 @@ mehr als die vereinbarte tägliche Arbeitszeit, aber nicht mehr als 8,4 Stunden
 arbeitet.
 
 3 Überzeitarbeit an der Zentrale liegt vor, wenn mehr als 8,4 Stunden im Tag oder
-
 mehr als 42 Stunden in der Woche oder wenn an einem arbeitsfreien Tag gearbeitet
 werden muss.
 4 Überzeitarbeit darf, ausser an arbeitsfreien Tagen oder bei Notfällen wie höhere
@@ -606,7 +601,9 @@ nach Artikel 73.
 
 zeitarbeit durch eine Barvergütung abgegolten werden. Für den Aussendienst ordnet
 das Departement die besonderen Fälle.57
-6bis Auf das folgende Kalenderjahr können insgesamt höchstens 100 Stunden Mehrarbeit und Überzeitarbeit übertragen werden. Darüber hinausgehende Stunden verfallen am Jahresende ohne Vergütung oder Ausgleich in Freizeit. Die Amtsstelle
+6bis Auf das folgende Kalenderjahr können insgesamt höchstens 100 Stunden Mehr-
+
+arbeit und Überzeitarbeit übertragen werden. Darüber hinausgehende Stunden verfallen am Jahresende ohne Vergütung oder Ausgleich in Freizeit. Die Amtsstelle
 sorgt bei der Anordnung von Mehrarbeit und Überzeitarbeit dafür, dass diese – soweit sie die Höchstzahl nach den Absätzen 6 und 6bis überschreiten – bis zum Ende
 des laufenden Jahres ausgeglichen werden können. In begründeten Einzelfällen kann
 das Departement dem Beamten eine Verschiebung des Verfalltages auf spätestens
@@ -667,7 +664,7 @@ Ausgleichstage nach Artikel 11 Absatz 1ter entsprechend.62
 2 Als Ruhetage gelten für die Beamten im Aussendienst die Sonntage beziehungs-
 
 weise die entsprechenden wöchentlichen dienstfreien Tage und die vom Departement auf Vorschlag des Missions- oder Postenchefs unter Berücksichtigung der
-Verhältnisse am Dienstort bezeichneten üblichen Feiertage. 63
+Verhältnisse am Dienstort bezeichneten üblichen Feiertage.63
 3 Am Nachmittag vor in Absatz 2 genannten ganzen Feiertagen wird die Arbeit eine
 
 Stunde früher beendet als an den übrigen Wochentagen.
@@ -692,7 +689,7 @@ c.
 
 die Schliessung von Büros und Betrieben unmittelbar vor oder nach Feiertagen und den vollen Ausgleich der ausfallenden Arbeitszeit.
 
-Art. 13 (11) 65 Ausbildung
+Art. 13 (11)65 Ausbildung
 1 Der Bund fördert die Ausbildung aller Mitarbeiterinnen und Mitarbeiter, indem er
 
 Ausbildungsveranstaltungen anbietet, Ausbildungsurlaub gewährt und sich an den
@@ -706,7 +703,7 @@ Leitbilder und durch die Legislaturplanung.
 3 Das
 
 Departement erlässt in seinem Kompetenzbereich die erforderlichen Vorschriften. Es berücksichtigt dabei die für die allgemeine Bundesverwaltung
-geltenden Ausführungsvorschriften und die Koordinationsregelung. 67
+geltenden Ausführungsvorschriften und die Koordinationsregelung.67
 
 4 Das Eidgenössische Finanzdepartement regelt die Einzelheiten, insbesondere die
 
@@ -739,20 +736,18 @@ stattungspflichten. Es setzt eine Kommission zur Förderung der Ausbildung
 Vorgesetzten, insbesondere die Missionschefinnen und die Missionschefs
 oder die Postenchefinnen und die Postenchefs, fördern und überwachen die Ausbildung der ihnen zugeteilten Mitarbeiterinnen und Mitarbeiter.
 
-6 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich ihren Fähigkeiten ent-
-
-sprechend auszubilden und den sich wandelnden Anforderungen anzupassen. Sie
+6 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich ihren Fähigkeiten entsprechend auszubilden und den sich wandelnden Anforderungen anzupassen. Sie
 haben im Rahmen ihres Dienstauftrages das Recht auf angemessene Förderung ihrer
 beruflichen und persönlichen Fähigkeiten.
 7 Treten die Mitarbeiterinnen und Mitarbeiter innerhalb von vier Jahren nach Ab-
 
 schluss einer Ausbildung aus dem Bundesdienst aus, kann der Bund die Rückerstattung der von ihm übernommenen Ausbildungskosten fordern.
-Art. 1468 (51 Abs. 3) Personalbeurteilung 69
+Art. 1468 (51 Abs. 3) Personalbeurteilung69
 1 Die Beamten der Besoldungsklassen
 
 1–30 werden in regelmässigen Abständen
 qualifiziert. Die Qualifikation gibt namentlich über ihren Charakter sowie über ihre
-intellektuelle und berufliche Eignung Aufschluss. 70
+intellektuelle und berufliche Eignung Aufschluss.70
 
 2 Nach der Beurteilung übergibt der Vorgesetzte dem Beamten den Qualifikations-
 
@@ -765,7 +760,7 @@ seinem Dienstort eine Überprüfung der Beurteilung verlangen und sich verbeist�
 4 Das Departement bestimmt die zeitlichen Abstände der Qualifikationen sowie das
 
 Qualifikationsverfahren und überwacht die Durchführung. Der Beamte kann von
-sich aus eine Personalbeurteilung verlangen. 71
+sich aus eine Personalbeurteilung verlangen.71
 Art. 1572 (12) Beförderung
 1 Das Departement umschreibt im Einvernehmen mit dem Eidgenössischen Finanz-
 
@@ -814,12 +809,12 @@ oder ein Wahlbüro gewählt wird.
 
 den. Wird die Ermächtigung verweigert, eingeschränkt oder zurückgezogen, so sind
 dem Beamten die Gründe dafür mitzuteilen.
-3 Zuständig für die Ermächtigung ist die Wahlbehörde. 75
+3 Zuständig für die Ermächtigung ist die Wahlbehörde.75
 4 Muss der Beamte für die Ausübung des öffentlichen Amtes den Dienst aussetzen,
 
 so hat er rechtzeitig um Urlaub nachzusuchen. Der Urlaub ist zu bewilligen, wenn
 und soweit der Dienst die Abwesenheit erlaubt. Wo die Beanspruchung 15 Tage
-jährlich übersteigt, bestimmt das Departement, ob und in welchem Umfang ein Abzug an der Besoldung, den Ruhetagen oder den Ferien stattzufinden hat. 76
+jährlich übersteigt, bestimmt das Departement, ob und in welchem Umfang ein Abzug an der Besoldung, den Ruhetagen oder den Ferien stattzufinden hat.76
 5 Im Aussendienst kann der Beamte kein öffentliches Amt bekleiden.
 
 Art. 1877 (15 und 20a) Nebenbeschäftigung
@@ -864,9 +859,8 @@ d.
 
 ihn dauernd in erheblichem Masse in Anspruch nehmen.
 
-2 Unabhängig vom Beschäftigungsgrad hat der Beamte der Zentrale auf dem Dienst-
+2 Unabhängig vom Beschäftigungsgrad hat der Beamte der Zentrale auf dem Dienstweg eine Ermächtigung einzuholen:
 
-weg eine Ermächtigung einzuholen:
 a.
 
 für Nebenbeschäftigungen, die einen Erwerbszweck verfolgen;
@@ -898,16 +892,16 @@ c.
 
 zu Nebenbeschäftigungen, die einem Erwerbszweck dienen, wenn vorbehältlich Buchstabe a der Bund einem teilzeitbeschäftigten Beamten keine Vollzeitbeschäftigung bieten kann.
 
-4 Zuständig für die Ermächtigung ist die Wahlbehörde. 78
+4 Zuständig für die Ermächtigung ist die Wahlbehörde.78
 5 Im Aussendienst ist die Ausübung der in Absatz 2 aufgeführten Nebenbeschäfti-
 
 gungen durch den Beamten mit seiner öffentlichen Stellung unvereinbar. In berücksichtigenswerten Fällen kann die in Absatz 4 erwähnte Behörde eine Ausnahme bewilligen, soweit diese mit den in Artikel 31 genannten Vorrechten und Immunitäten
 vereinbar ist.
 6 Die Erwerbstätigkeit und jede Veränderung der Erwerbstätigkeit der im Haushalt
-
 lebenden Familienmitglieder des Beamten im Aussendienst wird auf vorheriges Gesuch namentlich dann bewilligt, wenn sie mit der dienstlichen Stellung des Beamten.
 seiner Versetzbarkeit, den in Artikel 31 genannten Vorrechten und Immunitäten, den
 Interessen des Departementes und den Gesetzen und Gebräuchen des Residenzlandes vereinbar ist.
+
 Art. 18a79 (15 Abs. 4)
 
 Abgabepflicht
@@ -930,15 +924,13 @@ Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 Bundespersonal
 
 Amtsstelle alle notwendigen Angaben über das Einkommen aus der Nebenbeschäftigung liefern.
-2 Erreicht der Beamte mit dieser Nebenbeschäftigung und seiner Besoldung nach Ar-
-
-tikel 36 des BtG insgesamt ein höheres Einkommen als 110 Prozent des Höchstbetrages seiner Besoldungsklasse, so muss er den Mehrbetrag dem Bund abliefern.
+2 Erreicht der Beamte mit dieser Nebenbeschäftigung und seiner Besoldung nach Artikel 36 des BtG insgesamt ein höheres Einkommen als 110 Prozent des Höchstbetrages seiner Besoldungsklasse, so muss er den Mehrbetrag dem Bund abliefern.
 Das Eidgenössische Finanzdepartement regelt die Einzelheiten des anrechenbaren
 Einkommens und der Ablieferung.
 3 Hat der Bund an der Ausübung einer Nebenbeschäftigung ein wesentliches Inter-
 
 esse, so kann der Beamte von der Ablieferungspflicht teilweise oder ganz befreit
-werden. Zuständig ist die Wahlbehörde. 80
+werden. Zuständig ist die Wahlbehörde.80
 Art. 1981 (16) Erfindungen von Beamten
 Über die Gewährung einer Vergütung oder Belohnung für Erfindungen entscheidet
 die Wahlbehörde.
@@ -959,7 +951,7 @@ Haushalt oder, wo dieser nicht festzustellen ist, pauschal zu bezahlen. Der orde
 4bis Der Beamte im Ausland hat ausser der Kostenbeteiligung nach Absatz 3 einen
 Anteil an die Kosten für elektrischen Strom, Gas und Heizung für den eigenen
 Haushalt zu tragen; dabei werden die Haushaltsgrösse und die Höhe der Besoldung
-nach den Artikeln 36, 40 und 41 BtG berücksichtigt. Der ordentliche Wasserverbrauch ist in der Kostenbeteiligung nach Absatz 3 inbegriffen. 86
+nach den Artikeln 36, 40 und 41 BtG berücksichtigt. Der ordentliche Wasserverbrauch ist in der Kostenbeteiligung nach Absatz 3 inbegriffen.86
 
 80
 81
@@ -992,9 +984,7 @@ Beamtenordnung (3)
 
 besondere Dienstleistungen verlangt, die nicht zu den Amtsobliegenheiten gehören,
 so sind sie angemessen zu entschädigen.
-6 Das Eidgenössische Finanzdepartement bestimmt die Grundsätze betreffend
-
-das
+6 Das Eidgenössische Finanzdepartement bestimmt die Grundsätze betreffend das
 Nutzungsverhältnis an Dienstwohnungen und die Entschädigungen. Das Departement ordnet die Einzelheiten des Nutzungsverhältnisses und die Zuständigkeit zur
 Zuweisung.87
 
@@ -1128,8 +1118,8 @@ jeden Missbrauch zu unterlassen. Er ist verantwortlich für den Gebrauch, den se
 Familienmitglieder und die übrigen seinem Haushalt angehörenden Personen von
 den ihnen zustehenden Vorrechten und Immunitäten machen.
 2 Über den Verzicht auf Vorrechte und Immunitäten entscheidet das Departement.
-
 Droht Gefahr, so obliegt der Entscheid dem Missions- oder Postenchef oder im Verhinderungsfall seinem Stellvertreter.90
+
 Art. 32 (26)
 
 Verbot der Annahme von Geschenken
@@ -1212,7 +1202,6 @@ benachrichtigen, wenn er oder ein in seinem Haushalt lebendes Familienmitglied z
 einer Zeugenaussage aufgefordert wird, die den Verzicht auf die Immunität voraussetzt. Das Departement entscheidet über das weitere Vorgehen und gegebenenfalls
 über den Verzicht auf die Immunität.
 3 Soweit nötig lässt sich das Departement vom Organ der Rechtspflege die Punkte
-
 bezeichnen, über die der Beamte einvernommen werden soll. Die Ermächtigung
 kann allgemein oder nur für einzelne Punkte erteilt werden.
 4 Artikel 28 des BtG und die Absätze 1–3 hievor gelten sinngemäss für die Akten-
@@ -1265,7 +1254,7 @@ verbunden.
 ein Jahr nach der
 Entdeckung des disziplinwidrigen Verhaltens, auf alle Fälle drei Jahre nach der
 letzten Verletzung der Dienstpflicht. Die Verjährung ruht, solange wegen des nämlichen Tatbestandes ein Strafverfahren durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die im Disziplinarverfahren ergriffen wurden (Art.
-22 Abs. 2 und 3 des VG 93).
+22 Abs. 2 und 3 des VG93).
 Art. 37 (31)
 
 Anwendung von Disziplinarmassnahmen
@@ -1280,7 +1269,7 @@ der Beamte wiederum Anspruch auf die frühere Besoldung.
 3 Kürzung oder Einstellung der ordentlichen Besoldungserhöhung kann nur für die
 
 nächste ordentliche Besoldungserhöhung verfügt werden. In der Disziplinarverfügung94 ist zu bestimmen, ob und gegebenenfalls wann der entzogene Anspruch wieder auflebt.
-4 Die Bussen fallen in die Unterstützungskasse der Pensionskasse. 95
+4 Die Bussen fallen in die Unterstützungskasse der Pensionskasse.95
 
 92
 93
@@ -1315,7 +1304,7 @@ Bei Wohlverhalten können sie nach Ablauf eines Jahres auf den Beginn des nächs
 anzeige auf 30 Tage auflösen oder, wenn wichtige Gründe vorliegen, sofort aufheben. In jedem Fall ist dem Betroffenen schriftlich mitzuteilen, ob die Massnahme im
 Sinne von Artikel 43 der PKB-Statuten als Entlassung aus eigenem Verschulden
 gelte.96
-Art. 39 (33) 97 Erstinstanzliche Disziplinarbehörden
+Art. 39 (33)97 Erstinstanzliche Disziplinarbehörden
 1 Das Departement ist erstinstanzliche Disziplinarbehörde für alle Disziplinarmass-
 
 nahmen, für die das Bundesrecht nicht eine Vorinstanz als zuständig bezeichnet.
@@ -1361,7 +1350,7 @@ Beamtenordnung (3)
 
 nach seiner Anordnung von einem oder mehreren damit Beauftragten geführt. Die
 zuständige Disziplinarinstanz kann ausserhalb der Verwaltung stehende Personen
-mit Disziplinaruntersuchungen betrauen. 100
+mit Disziplinaruntersuchungen betrauen.100
 Art. 41 (32)
 
 Verteidigung des Beschuldigten
@@ -1424,7 +1413,7 @@ Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 276).
 
 Bundespersonal
 
-Art. 45–46 107
+Art. 45–46107
 Art. 47108 (60 Abs. 1 und 2) Disziplinarkommission
 Ermächtigt das Departement die Disziplinarkommission, einen im Aussendienst tätigen Beschwerdeführer zu verhören, so gehen dessen Reisekosten zu Lasten des
 Bundes.
@@ -1492,21 +1481,20 @@ Art. 50116 117 (39) Anfangsbesoldung
 
 die Fähigkeiten, das Lebensalter sowie die Arbeitsmarktlage angemessen berücksichtigt. Der Mindestbetrag der massgebenden Besoldungsklasse kann unterschritten
 werden; für über 20jährige kann die Unterschreitung höchstens 10 Prozent betragen.
-3 Über die Festsetzung der Anfangsbesoldung erlässt das Eidgenössische Finanzde-
+3 Über die Festsetzung der Anfangsbesoldung erlässt das Eidgenössische Finanzdepartement Richtlinien.
 
-partement Richtlinien.
-Art. 51118 119(40) Ordentliche Besoldungserhöhung
+Art. 51118 (40) Ordentliche Besoldungserhöhung
 1 Die ordentliche Besoldungserhöhung entspricht einem Achtel des Unterschiedes
 
 zwischen dem Mindest- und dem Höchstbetrag der massgebenden Besoldungsklasse, wenn die Leistungen den Anforderungen vollumfänglich entsprechen. Für die
 untersten Besoldungsklassen kann sie durch das Eidgenössische Finanzdepartement
-höher festgesetzt werden.
+höher festgesetzt werden.119
 2 Bei Leistungen, die den Anforderungen nur grösstenteils entsprechen, kann sie auf
 
-einen Zwölftel reduziert werden.
+einen Zwölftel reduziert werden.120
 3 Bei Leistungen, die die Anforderungen weit übertreffen, kann sie auf einen Sech-
 
-stel erhöht werden. Die Anzahl der ordentlichen Besoldungserhöhungen nach diesem Absatz darf nicht grösser sein als die Anzahl der ordentlichen Besoldungserhöhungen nach Absatz 2 und der verweigerten Besoldungserhöhungen nach Absatz 4.
+stel erhöht werden. Die Anzahl der ordentlichen Besoldungserhöhungen nach diesem Absatz darf nicht grösser sein als die Anzahl der ordentlichen Besoldungserhöhungen nach Absatz 2 und der verweigerten Besoldungserhöhungen nach Absatz 4.121
 4 Bei Leistungen, die den Anforderungen nicht entsprechen (ungenügend), wird die
 
 ordentliche Besoldungserhöhung verweigert (Art. 45 Abs. 2bis Beamtengesetz,
@@ -1518,24 +1506,25 @@ Dienstzeit einen Zwölftel der massgebenden Erhöhung.
 6 War der Beamte im abgelaufenen Kalenderjahr mehr als 30 Tage oder einen Ka-
 
 lendermonat ohne Besoldung beurlaubt, so wird ihm die ordentliche Besoldungserhöhung nur für voll bezahlte Monate ausgerichtet.
-7 Hat der Beamte eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig
-
-herbeigeführt oder die Heilung absichtlich oder grobfahrlässig verzögert, so ist die
 
 115
 116
 117
 118
 119
+120
+121
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-Siehe auch die SchlB vom 20. Dez. 1999 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-Siehe auch die SchlB vom 20. Dez. 1999 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
 
 23
 
@@ -1543,6 +1532,8 @@ Siehe auch die SchlB vom 20. Dez. 1999 am Ende der vorliegenden V.
 
 Bundespersonal
 
+7 Hat der Beamte eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig
+herbeigeführt oder die Heilung absichtlich oder grobfahrlässig verzögert, so ist die
 ordentliche Besoldungserhöhung im Verhältnis zur Dienstabwesenheit ganz oder
 teilweise zu entziehen.
 8 Wird der Beamte auf den 1. Januar befördert, so hat er auf diesen Zeitpunkt auf die
@@ -1551,12 +1542,12 @@ ordentliche Besoldungserhöhung nur soweit Anspruch, als die bisherige Besoldung
 den Höchstbetrag der Besoldungsklasse nicht erreichte, in welche er vor der Beförderung eingereiht war.
 9 Zuständig für die Entscheide nach den Absätzen 1–7 ist die Wahlbehörde.
 
-Art. 52120 (41) Ausserordentliche Besoldungserhöhungen
+Art. 52122 (41) Ausserordentliche Besoldungserhöhungen
 1 Die ausserordentliche Besoldungserhöhung bei Beförderung in eine höhere Besol-
 
 dungsklasse entspricht, die Höchstgrenze der neuen Klasse vorbehalten, einem
 Sechstel des Unterschiedes zwischen dem Mindest- und dem Höchstbetrag der
-neuen Klasse nach Artikel 51 Absatz 1.121 122
+neuen Klasse nach Artikel 51 Absatz 1.123 124
 2 Ausserordentliche
 
 Besoldungserhöhungen ohne Beförderung können bis zum
@@ -1569,11 +1560,10 @@ b.
 
 es um die Erhaltung einer hervorragenden Arbeitskraft geht.
 
-3 Über das Vorhandensein der in Absatz 2 genannten Voraussetzung und gegebe-
-
-nenfalls über das Mass der ausserordentlichen Besoldungserhöhung entscheidet die
+3 Über das Vorhandensein der in Absatz 2 genannten Voraussetzung und gegebenenfalls über das Mass der ausserordentlichen Besoldungserhöhung entscheidet die
 Wahlbehörde.
-Art. 53123 124(37) Orts- und Sonderzuschlag im der Schweiz
+
+Art. 53125 126(37) Orts- und Sonderzuschlag im der Schweiz
 1 Der Ortszuschlag beträgt im Jahr höchstens 4100
 
 Franken, der Sonderzuschlag
@@ -1588,14 +1578,14 @@ Artikel 82c aufgeführt.
 der Beamte Anspruch auf den Ortszuschlag für den Wohnort.
 4 Der Sonderzuschlag ist in einer besonderen Verordnung (Sonderzuschlagsverord-
 
-nung)125 geregelt.
+nung)127 geregelt.
 
-120
-121
 122
 123
 124
 125
+126
+127
 
 24
 
@@ -1603,16 +1593,16 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 
 5087).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Jan. 1997 (AS 1995
 5087).
-Siehe auch die SchlB vom 20. Dez. 1999 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
 Fassung gemäss Ziff. I der V vom 3. Juni 1991 (AS 1991 1391 1642).
-Siehe auch die SchlB vom 20. Dez. 1999 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
 [AS 1989 41, 1990 231 Ziff. II, 1993 2771, 1994 10 Ziff. I 1. AS 1995 532]
 
 172.221.103
 
 Beamtenordnung (3)
 
-Art. 54126 (20a und 42)
+Art. 54128 (20a und 42)
 
 Auslandzulage
 
@@ -1637,7 +1627,7 @@ Die den Beamten im Aussendienst aufgrund internationaler Vereinbarungen gewährt
 Weise berücksichtigt und als Minderkosten mit den in den Artikeln 55–57 vorgesehenen Bestandteilen der Auslandzulage verrechnet. Dabei wird von den ordentlichen
 Bezügen des Beamten an der Zentrale ausgegangen. Der Anhang regelt die
 Einzelheiten.
-Art. 55127 (20a und 42)
+Art. 55129 (20a und 42)
 
 Pauschaler Kostenersatz
 
@@ -1671,11 +1661,11 @@ c.
 
 nicht mehr der Versetzungsdisziplin unterstellt ist.
 
-126
+128
 
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-127 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
+129 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 
 25
@@ -1688,7 +1678,7 @@ Bundespersonal
 
 Der pauschale Kostenersatz, inkl. Ehepartner- und Kinderzuschlag, wird mit dem
 Gehalt ausgerichtet.
-Art. 55a128 (20a und 42)
+Art. 55a130 (20a und 42)
 
 Mobilitäts- und Inkonvenienzentschädigung
 
@@ -1696,14 +1686,13 @@ Mobilitäts- und Inkonvenienzentschädigung
 
 Mobilitäts- und Inkonvenienzentschädigung sind besoldungsunabhängig und richten sich nach dem Alter und nach dem Beschäftigungsgrad. Die Arbeitsmarktlage
 und die gesellschaftspolitischen Entwicklungen in der Schweiz können bei der Anpassung der Entschädigungen berücksichtigt werden.
-
 2
 
 Dem der Versetzungsdisziplin unterstellten Beamten im In- oder Ausland wird mit
 Beginn der dritten Versetzungsperiode eine Mobilitätsentschädigung von 5500
 Franken pro Jahr ausgerichtet. Sie kann vom Departement im Einvernehmen mit
 dem Eidgenössischen Finanzdepartement ganz oder teilweise auch anderen Beamten
-ausgerichtet werden.129
+ausgerichtet werden.131
 
 3
 
@@ -1725,7 +1714,7 @@ die Gründe für deren Ausrichtung nicht mehr gegeben sind;
 
 b.
 
-der Beamte mehr als zehn Jahre am gleichen Ort Dienst geleistet hat.130
+der Beamte mehr als zehn Jahre am gleichen Ort Dienst geleistet hat.132
 
 5
 
@@ -1734,7 +1723,7 @@ Dem verheirateten Beamten wird je ein Zuschlag zur Mobilitäts- und Inkonvenienz
 6
 
 Die Entschädigungen sowie die Zuschläge für den Ehepartner werden mit dem Gehalt ausgerichtet. Sie unterliegen nicht dem Kaufkraftausgleich.
-Art. 56131 (20a und 42)
+Art. 56133 (20a und 42)
 
 Pauschalentschädigung für Interessenwahrung
 
@@ -1743,15 +1732,15 @@ Pauschalentschädigung für Interessenwahrung
 Der Beamte im Aussendienst, dem eine Funktion im Bereiche der Interessenwahrung übertragen wird, erhält zur Deckung der allgemeinen Mehraufwendungen eine
 Pauschalentschädigung. Sie soll den Beamten in die Lage versetzen, die für die
 
-128
+130
 
 Eingefügt durch Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811). ). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-129 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000
+131 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000
 264).
-130 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000
+132 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000
 264).
-131 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
+133 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 
 26
@@ -1771,7 +1760,7 @@ Dem verheirateten Beamten, der eine Pauschalentschädigung für Interessenwahrun
 
 Die Pauschalentschädigung für Interessenwahrung sowie der Zuschlag für den
 Ehepartner werden mit dem Gehalt ausgerichtet.
-Art. 57132 (20a und 42)133 Kaufkraftausgleich
+Art. 57134 (20a und 42)135 Kaufkraftausgleich
 
 1 Sind die Preise der Güter und Dienstleistungen am Dienstort höher oder geringer
 
@@ -1783,15 +1772,15 @@ nach den Lebenshaltungskosten an der Zentrale. Besondere Verhältnisse, die sich
 auf die Lebenshaltungskosten am Dienstort und die Höhe der Auslagen auswirken,
 sowie der Wechselkurs werden berücksichtigt. Ein negativer Kaufkraftausgleich
 wird mit den Auslandszulagen nach den Artikeln 55–56 und falls nötig auch mit der
-Besoldung nach den Artikeln 36, 40 und 41 BtG verrechnet. 134
+Besoldung nach den Artikeln 36, 40 und 41 BtG verrechnet.136
 2 Der Kaufkraftausgleich wird aufgrund periodischer Erhebungen über den allgemei-
 
 nen Stand der Preise bemessen. Zwischen zwei Erhebungen wird er geändert, soweit
-die massgebenden Verhältnisse eine Erhöhung oder Verminderung rechtfertigen.135
+die massgebenden Verhältnisse eine Erhöhung oder Verminderung rechtfertigen.137
 3 Das Departement legt den Kaufkraftausgleich im Einvernehmen mit dem Eidge-
 
-nössischen Finanzdepartement fest.136
-Art. 58137 (20a und 42)
+nössischen Finanzdepartement fest.138
+Art. 58139 (20a und 42)
 
 Repräsentationskredite der Vertretungen
 
@@ -1800,12 +1789,12 @@ Repräsentationskredite der Vertretungen
 Zur Deckung der Repräsentationskosten wird den Vertretungen im Ausland ein
 Kredit zugesprochen.
 
-132
-133
 134
 135
 136
 137
+138
+139
 
 Siehe auch die SchlB Änd. 29. 9. 1997 am Ende dieses Textes.
 Klammerverweis gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS
@@ -1828,15 +1817,15 @@ Bundespersonal
 
 Der Missons- oder Postenchef verwaltet den Kredit und entscheidet über dessen
 Verwendung nach den Weisungen der Zentrale und nach den Grundsätzen von Gesetzmässigkeit, Dringlichkeit, Wirtschaftlichkeit und Sparsamkeit.
-Art. 59138 (20a und 42)139 Vergütung für nichtständige Geschäftsträger und
+Art. 59140 (20a und 42)141 Vergütung für nichtständige Geschäftsträger und
 Verweser
 
-1 ...140
+1 ...142
 2 Die vorübergehende Leitung einer Mission oder eines Postens verleiht keinen An-
 
 spruch auf die Vergütung für Stellvertretung in einem höher eingereihten Amt im
 Sinne von Artikel 74.
-Art. 60141 (43, 43a, 43b) Sozialzulagen
+Art. 60143 (43, 43a, 43b) Sozialzulagen
 1 Der Anspruch auf Sozialzulagen ist vom Beamten auf dem Dienstweg geltend zu
 
 machen und nachzuweisen.
@@ -1853,14 +1842,14 @@ chen Trauung.
 2 Der bei freiwilliger Auflösung des Dienstverhältnisses oder bei verschuldeter Ent-
 
 lassung vor Vollendung von fünf Dienstjahren zurückzuzahlende Teil der Heiratszulage entspricht für jedes fehlende Dienstjahr bis zu fünf Jahren einem Fünftel;
-Bruchteile eines Jahres gelten als fehlendes Dienstjahr. ... 142.143
+Bruchteile eines Jahres gelten als fehlendes Dienstjahr. ...144.145
 
-138
-139
 140
 141
 142
 143
+144
+145
 
 28
 
@@ -1876,12 +1865,12 @@ Fassung gemäss Ziff. I der V vom 20. Dez. 1972 (AS 1973 148).
 
 Beamtenordnung (3)
 
-Art. 62144
-Art. 62a145 (43 Abs. 3 und 4) Ergänzende Bestimmungen über die Familienzulage
+Art. 62146
+Art. 62a147 (43 Abs. 3 und 4) Ergänzende Bestimmungen über die Familienzulage
 1 Erfüllen beide im gemeinsamen Haushalt lebenden Elternteile die Anspruchsvor-
 
 aussetzungen nach Artikel 43 Absatz 3 BtG, so wird die Familienzulage nur einmal
-ausgerichtet. Die Anspruchsberechtigten vereinbaren, wer von ihnen die Zulage bezieht.146
+ausgerichtet. Die Anspruchsberechtigten vereinbaren, wer von ihnen die Zulage bezieht.148
 2 Der Beamte hat auch Anspruch auf die Familienzulage, wenn ihm für ein Kind we-
 
 gen des Doppelbezugsverbotes keine Kinderzulage ausgerichtet wird, er diese aber
@@ -1889,19 +1878,17 @@ beanspruchen könnte.
 3 Die Familienzulage wird nicht gekürzt, wenn auf Grund von Artikel 63 Absatz 3
 
 oder Artikel 63d Absatz 1 nur Anspruch auf eine halbe Kinderzulage besteht. Sie
-wird ebenfalls ungekürzt ausgerichtet, wenn der Anspruch auf Kinderzulage während eines Ausbildungsunterbruchs nach Artikel 63a Absatz 2 vorübergehend entfällt.147
+wird ebenfalls ungekürzt ausgerichtet, wenn der Anspruch auf Kinderzulage während eines Ausbildungsunterbruchs nach Artikel 63a Absatz 2 vorübergehend entfällt.149
 4 Die Voraussetzung der Invalidität (Art. 43 Abs. 3 Bst. b BtG) gilt als erfüllt, wenn
-
 Anspruch auf eine volle Invalidenrente besteht.
 5 Entfällt infolge Ablebens des Kindes der Anspruch auf Kinderzulage, so wird die
-
-Familienzulage im Sinne von Artikel 43 Absatz 4 BtG noch für weitere sechs Monate ausgerichtet, auch wenn grundsätzlich kein Anspruch mehr besteht. 148
+Familienzulage im Sinne von Artikel 43 Absatz 4 BtG noch für weitere sechs Monate ausgerichtet, auch wenn grundsätzlich kein Anspruch mehr besteht.150
 6 Eine Unterstützungspflicht (Art. 43 Abs. 3 Bst. c BtG) erfüllt, wer gegenüber Ver-
 
 wandten in auf- oder absteigender Linie sowie gegenüber Geschwistern wegen Bedürftigkeit von Gesetzes wegen zu Unterstützungsleistungen verpflichtet ist und regelmässig Beiträge leistet. Die Notwendigkeit zur Unterstützung muss von einer zuständigen Amtsstelle bestätigt sein.
-7 ...149
+7 ...151
 
-Art. 63150 (42, 43a und 43b Abs. 2 Bst. a)
+Art. 63152 (42, 43a und 43b Abs. 2 Bst. a)
 
 Anspruch auf Kinderzulagen,
 Grundsätze
@@ -1910,13 +1897,13 @@ Grundsätze
 
 seiner Obhut befinden:
 
-144
-145
 146
 147
 148
 149
 150
+151
+152
 
 a.
 
@@ -1953,15 +1940,15 @@ wenn sie sich nicht in seiner Obhut befinden.
 gesetzlichen Unterhalts- oder Unterstützungspflicht Beiträge an ein Kind leistet, die
 mindestens das Doppelte der massgebenden Kinderzulage ausmachen. Erreichen
 seine Beiträge den einfachen, nicht aber den doppelten Betrag der Kinderzulage, so
-hat er Anspruch auf die halbe Zulage.151
-Art. 63a152 (43a Abs. 3 Bst. a)
+hat er Anspruch auf die halbe Zulage.153
+Art. 63a154 (43a Abs. 3 Bst. a)
 
 Anspruch auf Kinderzulagen während
 der Ausbildung
 
 1 Als Ausbildung gelten Beschäftigungen, die der systematischen Vorbereitung auf
-
 eine zukünftige Erwerbstätigkeit dienen und mindestens einen Monat dauern. Darunter fallen namentlich:
+
 a.
 
 Lehr- und Weiterbildungsverhältnisse;
@@ -1982,8 +1969,8 @@ a.
 wenn nach Abschluss einer Ausbildungsstufe die folgende trotz erfüllter Zulassungsbedingungen nicht bei der nächsten Gelegenheit angetreten wird;
 kann die folgende Stufe nicht innerhalb von sechs Monaten angetreten werden, so entfällt der Anspruch auf die Zulage ab dem siebten Monat;
 
-b.153 während der Rekrutenschule, während Beförderungsdiensten und während
-des Zivildienstes. Besteht unmittelbar vor und nach solchen Dienstabwesenheiten Anspruch auf eine Kinderzulage, entfällt für je 30 Entschädigungstage nach dem Bundesgesetz vom 25. September 1952154 über die
+b.155 während der Rekrutenschule, während Beförderungsdiensten und während
+des Zivildienstes. Besteht unmittelbar vor und nach solchen Dienstabwesenheiten Anspruch auf eine Kinderzulage, entfällt für je 30 Entschädigungstage nach dem Bundesgesetz vom 25. September 1952156 über die
 Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz pro
 Kalenderjahr eine monatliche Zulage. Bruchteile von 30 Tagen werden nicht
 berücksichtigt;
@@ -1992,15 +1979,14 @@ c.
 mit dem Beginn des 13. Monats einer krankheits- oder unfallbedingten Aussetzung der Ausbildung.
 
 3 Erzielt das Kind während der Ausbildung ein Einkommen, kann der Anspruch auf
-
 die Zulage gekürzt werden oder er entfällt. Das massgebende Einkommen richtet
 sich nach Artikel 63d. Erwerbseinkommen während der üblichen Ferien fallen nicht
 in Betracht. Bei einem als Ausbildung geltenden Unterbruch ist das durchschnittliche Monatseinkommen für diese Zeit zu berechnen.
 
-151
-152
 153
 154
+155
+156
 
 30
 
@@ -2013,16 +1999,16 @@ SR 834.1
 
 Beamtenordnung (3)
 
-Art. 63b155 (43b Abs. 2) Anspruchskonkurrenz bei Kinderzulagen
+Art. 63b157 (43b Abs. 2) Anspruchskonkurrenz bei Kinderzulagen
 1 Machen mehrere Beamte einen Anspruch auf die Kinderzulage für dasselbe Kind
 
 geltend, wird höchstens der Betrag einer vollen Zulage ausgerichtet. Die anspruchsberechtigten Beamten einigen sich untereinander, wem und in welchem Ausmasse
 die Zulage ausgerichtet werden soll. Können sie sich nicht einigen, so entscheidet
-die Wahlbehörde.156
+die Wahlbehörde.158
 2 Wird aufgrund einer Kinderzulagenordnung ausserhalb des Beamtenrechts keine
 
 ganze Zulage ausgerichtet, so hat der Beamte Anspruch auf den prozentmässig fehlenden Teil, höchstens aber im Ausmass des eigenen Beschäftigungsgrades. Vorbehalten bleibt Artikel 63e.
-Art. 63c157 (43a Abs. 3 Bst. a)
+Art. 63c159 (43a Abs. 3 Bst. a)
 
 Anspruch auf Kinderzulagen bei
 Erwerbsunfähigkeit
@@ -2033,7 +2019,7 @@ fähig erklärt worden ist.
 2 Übersteigt das Einkommen die Grenzbeträge nach Artikel 63d Absatz 1, wird der
 
 Anspruch auf die Zulage gekürzt oder er entfällt.
-Art. 63d158 (43a Abs. 2 und 3 Bst. a) Einkommensgrenzen für Kinderzulagen
+Art. 63d160 (43a Abs. 2 und 3 Bst. a) Einkommensgrenzen für Kinderzulagen
 1 Erzielt ein Kind zwischen 16 und 18 Jahren, das nicht in Ausbildung ist, oder ein
 
 Kind über 18 Jahren, das sich in Ausbildung befindet oder erwerbsunfähig ist, ein
@@ -2057,14 +2043,14 @@ Mittag-/Nachtessen je 5 Franken,
 4 Franken;
 4. Leistungen der Arbeitslosenversicherung;
 
-155
-156
+157
+158
 
 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-157 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
-158 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
+159 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
+160 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 
 31
 
@@ -2073,8 +2059,8 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 
 Bundespersonal
 
 5. Krankenlohn und Krankengeld;
-6.159 Invalidenrenten und Taggelder der IV einschliesslich Eingliederungszuschlag;
-7.–8. ...160.
+6.161 Invalidenrenten und Taggelder der IV einschliesslich Eingliederungszuschlag;
+7.–8. ...162.
 b.
 
 Abgezogen werden:
@@ -2085,7 +2071,7 @@ sind;
 3 Bei schwankendem Einkommen wird der Durchschnitt für die Dauer der geleiste-
 
 ten Erwerbstätigkeit ermittelt.
-Art. 63e161 (43b Abs. 1)
+Art. 63e163 (43b Abs. 1)
 
 Anspruchsberechtigung auf eine ganze Kinderzulage
 bei Teilzeitbeschäftigung
@@ -2102,28 +2088,28 @@ b.
 das keinen Anspruch auf eine Halb- oder Vollwaisenrente der AHV/IV oder
 nach UVG hat.
 
-Art. 63f162 (43b Abs. 3)
+Art. 63f164 (43b Abs. 3)
 
 Zahlung an Dritte
 
 Macht der Beamte die dem Kinde zustehende Zulage nicht geltend oder verwendet
 er sie nicht für den Unterhalt des Kindes, so kann die Zulage direkt dem Kind, der
 Obhutsperson oder einer Behörde ausgerichtet werden. Zuständig ist die Wahlbehörde.
-Art. 63g163 (43a Abs. 3 Bst. b) Meldepflicht
+Art. 63g165 (43a Abs. 3 Bst. b) Meldepflicht
 Der Beamte muss seiner Verwaltungseinheit jede Änderung der Voraussetzungen
 für den Anspruch auf Kinderzulage schriftlich melden.
 
-159
-160
 161
 162
+163
+164
 
 Fassung gemäss Ziff. I der V vom 12. Dez. 1988 (AS 1989 21).
 Aufgehoben durch Ziff. I der V vom 17. April 1991 (AS 1991 1147).
 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962). Fassung gemäss Ziff. I
 der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5087).
-163 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
+165 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 
 32
 
@@ -2131,7 +2117,7 @@ der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5087).
 
 Beamtenordnung (3)
 
-Art. 63h164 (20a und 42)
+Art. 63h166 (20a und 42)
 
 Kaufkraftausgleich bei Kinderzulagen
 
@@ -2139,7 +2125,7 @@ Die Kinderzulagen für die Beamten im Aussendienst, die Kinderzulagenansätze
 nach den Artikeln 63 Absatz 3 und 63d Absatz 1 sowie die Beträge nach Artikel 63d
 Absatz 2 Buchstabe a Ziffer 3 und Buchstabe b Ziffer 2 unterliegen zu
 30 Prozent dem Kaufkraftausgleich nach Artikel 57.
-Art. 64165 (42) Beitrag an Unterrichtskosten
+Art. 64167 (42) Beitrag an Unterrichtskosten
 1
 
 Dem versetzten Beamten werden angemessene Beiträge an Unterrichts-, Umschulungs- und Berufsberatungskosten sowie an die Mehrkosten eines Hochschulstudiums oder einer auf einer Lehre aufbauenden Berufsausbildung für Kinder gewährt,
@@ -2147,7 +2133,6 @@ die zu ihm in einem Kindesverhältnis stehen, sowie für Stief- und Pflegekinder
 sich in seiner Obhut befinden und an deren Unterhalt er sich massgeblich beteiligt.
 Die Beiträge werden längstens bis zur Maturität oder zu einem ihr vergleichbaren
 Schulabschluss, zur Beendigung der ersten Berufsausbildung, zum ersten Hochschulabschluss oder zum Abschluss der auf die Lehre aufbauenden Berufsausbildung, längstens bis zum vollendeten 25. Altersjahr, gewährt.
-
 2
 
 Wird der der Versetzungsdisziplin unterstellte Beamte in die Schweiz zurückversetzt, so können in besonderen Fällen Beiträge an Unterrichtskosten ausgerichtet
@@ -2156,7 +2141,7 @@ werden. Dabei sind der Ausbildungsstand und die schulischen Bedürfnisse des Kin
 3
 
 Das Departement setzt die Höhe der Beiträge an die Unterrichtskosten und der Kostenbeteiligung der Beamten im Einvernehmen mit dem Eidgenössischen Finanzdepartement fest. Die Beiträge können plafoniert werden.
-Art. 65166 (42) Beitrag an Wohnungskosten
+Art. 65168 (42) Beitrag an Wohnungskosten
 
 1
 
@@ -2174,13 +2159,13 @@ Bern.
 
 Das Departement bestimmt die Zahlungsart zur Übernahme der Miet- und Nebenkosten.
 
-164
+166
 
 Eingefügt durch Ziff. I der V vom 24. Juni 1987 (AS 1987 962). Fassung gemäss Ziff. I
 der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2811).
-165 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
+167 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-166 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
+168 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 
 33
@@ -2189,7 +2174,7 @@ der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2811).
 
 Bundespersonal
 
-Art. 66167 (44 Abs. 1 Bst. a)
+Art. 66169 (44 Abs. 1 Bst. a)
 
 Spesenvergütungen bei dienstlicher
 Abwesenheit in der Schweiz
@@ -2197,7 +2182,6 @@ Abwesenheit in der Schweiz
 1 Bei dienstlichen Einsätzen ausserhalb des Dienst- und Wohnortes werden dem Be-
 
 amten die damit verbundenen Mehrauslagen vergütet.
-
 2 Die Vergütung beträgt unter Vorbehalt von Absatz 10 für:
 
 Beamte
@@ -2273,7 +2257,8 @@ Dritten gilt als tatsächlich ausgerichtete Vergütung.
 8 Erwachsen dem Beamten am Dienst- oder Wohnort infolge ausserordentlicher Be-
 
 anspruchung, Teilnahme an Beratungen, Sitzungen usw. Mehrauslagen für Mahlzeiten, so hat er Anspruch auf die entsprechende Vergütung gemäss Absatz 2. Zuständig ist das Departement.
-167
+
+169
 
 34
 
@@ -2288,8 +2273,9 @@ Beamtenordnung (3)
 
 nen. Es legt zudem die Vergütung für die dienstliche Benützung privater Fahrzeuge
 sowie für die Teilnahme an internationalen Konferenzen fest.
-10 Das Departement regelt im Einvernehmen mit dem Eidgenössischen Finanzdepartement den Vergütungsanspruch in Fällen, in denen von Absatz 2 abweichende Vergütungsansätze angezeigt sind, namentlich:
+10 Das Departement regelt im Einvernehmen mit dem Eidgenössischen Finanzdepar-
 
+tement den Vergütungsanspruch in Fällen, in denen von Absatz 2 abweichende Vergütungsansätze angezeigt sind, namentlich:
 a.
 
 für länger dauernde Einsätze am nämlichen Ort ausserhalb des Dienst- oder
@@ -2325,7 +2311,7 @@ bei Reisen im Ausland für:
 2. Beamte mit diplomatischem oder konsularischem Rang,
 3. übrige Beamte;
 
-b.168 bei Reisen von der Schweiz ins Ausland und vom Ausland in die Schweiz
+b.170 bei Reisen von der Schweiz ins Ausland und vom Ausland in die Schweiz
 für:
 1. Beamte der Überklasse sowie der Besoldungsklassen 31–22,
 2. Beamte der Besoldungsklassen 21–1.
@@ -2335,9 +2321,9 @@ Anspruch auf die Vergütung für die Mahlzeit; an Stelle der Vergütung für das
 Übernachten wird eine Vergütung für Nebenauslagen ausgerichtet. Der weitergehende Anspruch auf Vergütungen für Nebenauslagen richtet sich nach den Abwesenheitszeiten und den tatsächlich ausgerichteten Vergütungen für Mahlzeiten und
 Übernachten. Die Übernahme der Kosten durch den Bund oder einen Dritten gilt als
 tatsächlich ausgerichtete Vergütung. Muss der Beamte zusätzliche Auslagen bestreiten, namentlich wenn er mit der Ermächtigung des Departementes vom Ehepartner
-begleitet wird oder wenn er Vorgesetzte begleitet, so wird die Vergütung angemessen erhöht.169
-168
-169
+begleitet wird oder wenn er Vorgesetzte begleitet, so wird die Vergütung angemessen erhöht.171
+170
+171
 
 Fassung gemäss Ziff. I der V vom 12. Dez. 1988 (AS 1989 21).
 Fassung gemäss Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
@@ -2351,18 +2337,18 @@ Bundespersonal
 3 Die Vergütungen nach Absatz 2 werden nicht ausgerichtet, wenn das Reiseziel mit
 
 dem auswärtigen Wohnsitz des Beamten zusammenfällt. Muss der Beamte in Erfüllung eines dienstlichen Auftrags eine Mahlzeit auswärts einnehmen und sind damit Mehrauslagen verbunden, so wird ihm ein Viertel der Vergütung nach Absatz 2
-ausgerichtet.170
+ausgerichtet.172
 4 Das Departement setzt im Einvernehmen mit dem Eidgenössischen Finanzdeparte-
 
 ment die in Absatz 2 vorgesehenen Vergütungen fest und bestimmt die Fahrauslagen, die dem Beamten vergütet werden.
 5 Zuständig für die Bewilligung der Vergütungen ist das Departement.
 
-Art. 68171
+Art. 68173
 Art. 69 (44 Abs. 1 Bst. c) Reise- und Versetzungskosten
 1 Der Beamte, dem ein anderer Dienstort zugewiesen wird, hat unter Vorbehalt von
 
 Artikel 31 Absatz 1 Ziffer 5 BtG Anspruch:
-a.172 für sich und seine Familienangehörigen auf Bezahlung der Kosten der Reise,
+a.174 für sich und seine Familienangehörigen auf Bezahlung der Kosten der Reise,
 der Beförderung und Versicherung des Gepäcks, des Umzugsgutes und der
 Möbellagerung;
 b.
@@ -2377,25 +2363,25 @@ für jeden weiteren Tag zwischen der Abreise vom alten Dienstort und der
 Ankunft am neuen Dienstort auf das Doppelte der Vergütung für
 Nebenkosten gemäss Buchstabe b. Diese Vergütung kann im Falle von
 obligatorischem Dienst, Dienstreisen oder Urlaub wegen Krankheit oder
-Unfalls gekürzt werden;173
+Unfalls gekürzt werden;175
 
-d.174 auf eine Einrichtungs- und Ausrüstungsvergütung, deren Höhe sich nach der
+d.176 auf eine Einrichtungs- und Ausrüstungsvergütung, deren Höhe sich nach der
 Besoldung nach den Artikeln 36, 40 und 41 BtG und der Haushaltsgrösse
 richtet;
 e.
 
-...175
+...177
 
-f.176 auf Vergütung der Miete und der Nebenauslagen, falls der Beamte aufgrund
+f.178 auf Vergütung der Miete und der Nebenauslagen, falls der Beamte aufgrund
 eines Mietvertrages verpflichtet ist, diese nach dem Umzug weiter am alten
 oder gegebenenfalls auch vor dem Umzug am neuen Dienstort zu entrichten.
-170
-171
 172
 173
 174
 175
 176
+177
+178
 
 36
 
@@ -2418,7 +2404,7 @@ Beamtenordnung (3)
 
 Unterkunfts- oder Unterhaltskosten zu bestreiten oder ist er aus berücksichtigenswerten Gründen gezwungen, seine Familienmitglieder am bisherigen Dienstort zurückzulassen oder an den neuen Dienstort vorauszuschicken, so kann ihm für eine
 begrenzte Zeit ein angemessener Beitrag an die damit verbundenen Mehrauslagen
-bewilligt werden.177
+bewilligt werden.179
 3 Im Aussendienst sind die Bestimmungen von Absatz 1 Buchstaben a und b und
 
 von Absatz 2 zudem anwendbar,
@@ -2459,15 +2445,15 @@ von Auslagen für den Umzug beim Dienstantritt des Beamten.
 
 5 Stirbt der Beamte, sein Ehegatte oder eines seiner minderjährigen bzw. zulagebe-
 
-rechtigten Kinder, so übernimmt der Bund die Kosten für die Überführung der sterblichen Hülle zum Bestattungsort.178
+rechtigten Kinder, so übernimmt der Bund die Kosten für die Überführung der sterblichen Hülle zum Bestattungsort.180
 6 Für die Teilnahme an der Bestattung des Ehe- oder Lebenspartners, der Kinder, der
 
 Eltern, der Geschwister, des Schwagers oder der Schwägerin, der Schwiegereltern,
 der Schwiegertochter oder des Schwiegersohnes des Beamten übernimmt der Bund
 die Reisekosten vom ausländischen Dienstort an den Bestattungsort, jedoch höchstens die Kosten einer Reise vom Dienstort in die Schweiz und zurück. Anspruch
 
-177
-178
+179
+180
 
 Fassung gemäss Ziff. I der V vom 12. Dez. 1988 (AS 1989 21).
 Fassung gemäss Ziff. I der V vom 24. Aug. 1983, in Kraft seit 1. Jan. 1984 (AS 1983
@@ -2479,12 +2465,12 @@ Fassung gemäss Ziff. I der V vom 24. Aug. 1983, in Kraft seit 1. Jan. 1984 (AS 
 
 Bundespersonal
 
-haben der Beamte, sein Ehepartner und die minderjährigen bzw. zulagenberechtigten Kinder.179
+haben der Beamte, sein Ehepartner und die minderjährigen bzw. zulagenberechtigten Kinder.181
 Art. 70 (44 Abs. 1 Bst. b) Vergütung bei unregelmässiger Schichtung
 der Arbeitszeit
 1 Eine Vergütung bei unregelmässiger Schichtung der Arbeitszeit in der Zentrale
-
 wird ausgerichtet, wenn
+
 a.
 
 der Beamte den Dienst in der Zeit von 6 bis 6.30 Uhr (einschliesslich) antritt;
@@ -2498,7 +2484,7 @@ c.
 die Pause über Mittag oder am Abend weniger als eine Stunde dauert und
 ganz oder teilweise in die unter Buchstabe b genannten Zeiten fällt.
 
-Die Vergütung beträgt jedesmal 4.50 Franken. 180 181
+Die Vergütung beträgt jedesmal 4.50 Franken.182 183
 2 Kein Anspruch im Sinne von Absatz 1 besteht, wenn
 
 a.
@@ -2513,11 +2499,11 @@ eine Vergütung für Nachtdienst hat;
 c.
 
 der Beamte im Dienstgebäude wohnt und seine Mahlzeiten in den in Absatz
-1 genannten Zeiten mit seiner Familie einnehmen kann.182
+1 genannten Zeiten mit seiner Familie einnehmen kann.184
 
 3 Im Aussendienst wird die Vergütung nur ausgerichtet, wenn besondere Verhält-
 
-nisse es rechtfertigen.183
+nisse es rechtfertigen.185
 4 Das Departement umschreibt den Kreis der anspruchsberechtigten Beamten und re-
 
 gelt die Ausführungsbestimmungen im Einvernehmen mit dem Eidgenössischen Finanzdepartement.
@@ -2526,14 +2512,14 @@ Art. 71 (44 Abs. 1 Bst. d) Vergütung für Sonntags- und Nachtdienst
 
 Sonntag, an Neujahr, Auffahrt und Weihnachten sowie an fünf weitern vom Eidgenössischen Finanzdepartement bezeichneten Feiertagen ausgerichtet. Sie beträgt für
 jede Arbeitsstunde ein Drittel der auf die Stunde umgerechneten Höchstbesoldung
-der Klasse, in welcher der Beamte eingereiht ist, mindestens jedoch der 4. Klasse.184
+der Klasse, in welcher der Beamte eingereiht ist, mindestens jedoch der 4. Klasse.186
 
-179
-180
 181
 182
 183
 184
+185
+186
 
 38
 
@@ -2551,24 +2537,25 @@ Beamtenordnung (3)
 172.221.103
 
 Für die Ermittlung der vergütungsberechtigten Stunden sind die Arbeitszeiten je
-Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden.185
+Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden.187
 2 In der Zentrale wird die Vergütung für Nachtdienst für die Zeit zwischen 20 und 6
 
-Uhr, am Samstag ab 18 Uhr, ausgerichtet. Sie beträgt für jede Stunde 5.80 Franken.186 Für die Ermittlung der vergütungsberechtigten Stunden sind die in die Zeit
+Uhr, am Samstag ab 18 Uhr, ausgerichtet. Sie beträgt für jede Stunde 5.80 Franken.188 Für die Ermittlung der vergütungsberechtigten Stunden sind die in die Zeit
 zwischen 20 und 6 Uhr, am Samstag ab 18 Uhr, fallenden Arbeitszeiten und Pausen
 je Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden. Bei Pausen
-von mehr als drei Stunden werden nur drei Stunden berücksichtigt. 187
+von mehr als drei Stunden werden nur drei Stunden berücksichtigt.189
 2bis Beamten der Zentrale, die im öffentlichen Verkehrsmittel, im Privatfahrzeug oder
+
 als Beifahrer ohne Arbeitsleistung in Dienstfahrzeugen Dienstfahrten ausführen,
-wird in der Regel keine Vergütung ausgerichtet.188
+wird in der Regel keine Vergütung ausgerichtet.190
 3 Das Departement regelt den Anspruch auf Vergütung für Sonntags- und Nacht-
 
-dienst im Aussendienst unter Berücksichtigung der Verhältnisse am Dienstort. 189
+dienst im Aussendienst unter Berücksichtigung der Verhältnisse am Dienstort.191
 3bis An der Zentrale wird die Vergütung für Sonntagsdienst für Arbeitsleistungen am
 
 Sonntag, an Neujahr, Auffahrt, am Bundesfeiertag und an Weihnachten sowie an
 fünf weiteren vom Eidgenössischen Finanzdepartement bezeichneten Feiertagen
-ausgerichtet.190
+ausgerichtet.192
 4 Das Departement umschreibt den Kreis der anspruchsberechtigten Beamten und re-
 
 gelt die Ausführungsbestimmungen im Einvernehmen mit dem Eidgenössischen Finanzdepartement.
@@ -2579,11 +2566,11 @@ in verschiedenen Zweigen des Bundesdienstes
 desdienstes verwendet und erwächst ihm daraus wesentlich mehr Arbeit und Verantwortung, so hat er dafür Anspruch auf eine Vergütung, deren Höhe nach dem Mass
 der Anforderungen festgesetzt wird. Die Vergütung darf ein Viertel seiner Besoldung nicht übersteigen.
 
-185
-186
 187
 188
 189
+190
+191
 
 Fassung gemäss Ziff. I des BRB vom 8. Jan. 1971 (AS 1971 90).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 18. Dez. 1991 (AS 1992 5).
@@ -2591,7 +2578,7 @@ Fassung gemäss Ziff. I der V vom 21. Dez. 1973 (AS 1974 5).
 Eingefügt durch Ziff. I der V vom 12. Dez. 1988 (AS 1989 21).
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-190 Eingefügt durch Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+192 Eingefügt durch Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
 
 39
@@ -2603,46 +2590,40 @@ Bundespersonal
 2 Über die Bewilligung der Vergütung entscheidet die Wahlbehörde. Wo der Bun-
 
 desrat Wahlbehörde ist, entscheidet das Departement im Einvernehmen mit dem
-Eidgenössischen Finanzdepartement.191
-Art. 73192 193(44 Abs. 1 Bst. f)
+Eidgenössischen Finanzdepartement.193
+Art. 73194 195(44 Abs. 1 Bst. f)
 
 Vergütung für Überzeitarbeit und
 ausserordentlich Dienstleistungen
 
 1 Die Vergütung für angeordnete Überzeitarbeit (Art. 11b) beträgt je Stunde 125
 
-Prozent der auf die Stunde umgerechneten Besoldung. 194 Die Vergütung für die
+Prozent der auf die Stunde umgerechneten Besoldung.196 Die Vergütung für die
 nach Artikel 11b Absatz 3 angeordnete Überzeit beträgt unter Vorbehalt von Absatz
-2 je Stunde 125 Prozent der auf die Stunde umgerechneten Besol dung.195
+2 je Stunde 125 Prozent der auf die Stunde umgerechneten Besoldung.197
 2 Beamte, die höher als in der 23. Besoldungsklasse eingereiht sind, oder Beamte,
 
 die mit Funktionen in der Interessenwahrung betraut werden, dürfen Überzeitarbeit
 nur durch Freizeit ausgleichen. Das Departement regelt die besonderen Verhältnisse
-im Aussendienst.196
+im Aussendienst.198
 3 Wiederkehrende Vergütungen für ausserordentliche Dienstleistungen werden von
 
-der Wahlbehörde festgesetzt. Wiederkehrende Vergütungen an Beamte der Besoldungsklassen 17–31 kann sie nur im Einvernehmen mit dem Eidgenössischen Finanzdepartement ausrichten.197
+der Wahlbehörde festgesetzt. Wiederkehrende Vergütungen an Beamte der Besoldungsklassen 17–31 kann sie nur im Einvernehmen mit dem Eidgenössischen Finanzdepartement ausrichten.199
 4 Einmalige
 
 Vergütungen für ausserordentliche Dienstleistungen werden von der
-Wahlbehörde festgesetzt. Wo der Bundesrat Wahlbehörde ist, entscheidet das Departement im Einvernehmen mit dem Eidgenössischen Finanzdepartement.198
+Wahlbehörde festgesetzt. Wo der Bundesrat Wahlbehörde ist, entscheidet das Departement im Einvernehmen mit dem Eidgenössischen Finanzdepartement.200
 
-Art. 74199 (44 Abs. 1 Bst. g)
-
-Vergütung für Stellvertretung in einem
+Art. 74 (44 Abs. 1 Bst. g) Vergütung für Stellvertretung in einem
 höher eingereihten Amt
-
 1 Wird der Beamte in einem höher eingereihten Amt verwendet, so hat er Anspruch
 
 auf eine Vergütung. Ein Anspruch besteht nicht, wenn die Beschäftigung im höheren Amt zum Pflichtenkreis des Beamten gehört oder wenn sie an den Beamten
-keine wesentlich höheren Anforderungen stellt oder wenn sie der Aus- oder Fortbildung des Beamten dient.
+keine wesentlich höheren Anforderungen stellt oder wenn sie der Aus- oder Fortbildung des Beamten dient. 201
 2 Für den Beamten der Karrieredienste gehört die Stellvertretung in einem höher ein-
 
 gereihten Amt, wenn nicht besondere Umstände vorliegen, zu seinem Pflichtenkreis
-und dient seiner beruflichen Fortbildung.
-
-191
-192
+und dient seiner beruflichen Fortbildung. 202
 193
 194
 195
@@ -2650,6 +2631,9 @@ und dient seiner beruflichen Fortbildung.
 197
 198
 199
+200
+201
+202
 
 40
 
@@ -2665,7 +2649,8 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 
 5087).
 Eingefügt durch Ziff. I der V vom 25. Nov. 1987 (AS 1988 23). Fassung gemäss Ziff. I
 der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5087).
-Siehe auch die SchlB vom 20. Dez. 1999 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
+Siehe indessen die SchlB 11. 12. 2000 am Ende der vorliegenden V.
 
 172.221.103
 
@@ -2676,11 +2661,11 @@ Beamtenordnung (3)
 für jeden Arbeitstag in der Regel 1/250 der ausserordentlichen Besoldungserhöhung,
 die nach Artikel 52 Absatz 1 für die Beförderung in dieses Amt in Betracht kommt.
 Im Aussendienst unterliegt die Vergütung dem Kaufkraftausgleich am Dienstort gemäss Artikel 57.
-4 Über den Anspruch und das Mass der Vergütung entscheidet die Wahlbehörde. 200
+4 Über den Anspruch und das Mass der Vergütung entscheidet die Wahlbehörde.203
 5 Den Rahmen von Absatz 3 übersteigende Vergütungen kann sie nur im Einver-
 
-nehmen mit dem Eidgenössischen Finanzdepartement ausrichten.201
-Art. 75202 (44 Abs. 2) Prämien und Belohnungen
+nehmen mit dem Eidgenössischen Finanzdepartement ausrichten.204
+Art. 75205 (44 Abs. 2) Prämien und Belohnungen
 1 Prämien und Belohnungen können namentlich bewilligt werden für:
 
 a.
@@ -2698,29 +2683,27 @@ Entdeckung missbräuchlicher Benützung eidgenössischer Betriebe und
 Anstalten.
 
 2 Über die Gewährung von Prämien oder Belohnungen und ihr Mass entscheidet die
-
 Wahlbehörde. Prämien über 2000 Franken kann sie nur im Einvernehmen mit dem
 Eidgenössischen Finanzdepartement ausrichten.
-Art. 76203 (45 Abs. 5 Bst. a) Anspruch auf Zulagen und Vergütungen bei Ferien
+
+Art. 76206 (45 Abs. 5 Bst. a) Anspruch auf Zulagen und Vergütungen bei Ferien
 Tritt der Beamte in den Genuss der bezahlten Ferienreise in die Schweiz, so bleiben
 die Zulagen, Entschädigungen und Vergütungen unverändert.
 
-Art. 77204 (45 Abs. 5 Bst. a–b)
+Art. 77207 (45 Abs. 5 Bst. a–b)
 
 Besoldungsanspruch bei Dienstaussetzung
 wegen Krankheit oder Unfalls
 
 1 Bei Dienstaussetzung wegen Krankheit oder Unfalls hat der Beamte unter Vorbe-
 
-halt der Absätze 2–8 Anspruch auf Besoldung, Orts- und Sonderzuschlag, Auslandssowie Familien- und Kinderzulagen.205 Werden die in der Verordnung vom 12. September 1958206 über den ärztlichen Dienst der allgemeinen Bundesverwaltung vor-
-
-200
-201
-202
-203
+halt der Absätze 2–8 Anspruch auf Besoldung, Orts- und Sonderzuschlag, Auslandssowie Familien- und Kinderzulagen.208 Werden die in der Verordnung vom 12. September 1958209 über den ärztlichen Dienst der allgemeinen Bundesverwaltung vor203
 204
 205
 206
+207
+208
+209
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
@@ -2741,19 +2724,19 @@ SR 172.221.19
 Bundespersonal
 
 geschriebenen Meldepflichten nicht erfüllt, so kann die Besoldung nach erfolgloser
-Mahnung gekürzt oder entzogen werden.... 207.208
+Mahnung gekürzt oder entzogen werden....210.211
 2 Dauert die Dienstaussetzung länger als ein Jahr, so wird die Besoldung um die
 
 Hälfte gekürzt; die Summe aus gekürzter Besoldung, ungekürztem Orts- und
 Sonderzuschlag sowie ungekürzten Auslands-, Familien- und Kinderzulagen darf
 nicht geringer sein als die Leistungen aus obligatorischer Unfallversicherung oder
-als die Leistungen, auf die der Beamte bei Invalidität nach den Artikeln 39–41 PKBStatuten Anspruch hätte.209 Eine wenigstens hälftige Wiederaufnahme des Dienstes
+als die Leistungen, auf die der Beamte bei Invalidität nach den Artikeln 39–41 PKBStatuten Anspruch hätte.212 Eine wenigstens hälftige Wiederaufnahme des Dienstes
 während mindestens drei Monaten unterbricht die Dienstaussetzung; eine geringere
-Dienstleistung unterbricht die Dienstaussetzung nur, wenn die erneute Dienstaussetzung nach ärztlichem Zeugnis nicht die nämliche Ursache hat.210
+Dienstleistung unterbricht die Dienstaussetzung nur, wenn die erneute Dienstaussetzung nach ärztlichem Zeugnis nicht die nämliche Ursache hat.213
 3 Die Kürzung nach Absatz 2 unterbleibt, wenn der Beamte den Dienst infolge eines
 
 Berufsunfalles (Art. 7 Abs. 1 UVG) oder einer einem solchen gleichzusetzenden Berufskrankheit (Art. 9 UVG) aussetzt. Sie kann wegen anderer berücksichtigenswerter
-Gründe unterbleiben. 211
+Gründe unterbleiben.214
 4 Wird der Dienst wenigstens zur Hälfte wieder aufgenommen, so wird die unge-
 
 kürzte Besoldung ausgerichtet; in den übrigen Fällen wird der Besoldungsanteil, für
@@ -2762,21 +2745,21 @@ den eine Dienstleistung nicht erbracht wird, gemäss Absatz 2 gekürzt.
 
 Monate der Dienstaussetzung voll ausgerichtet und sodann auf 75 Prozent herabgesetzt; die Absätze 2 zweiter Satz und 4 werden angewendet. Der pauschale Kostenersatz, die Mobilitäts- und Inkonvenienzentschädigung, der Kaufkraftausgleich
 sowie die Beiträge an Unterrichts- und Wohnungskosten nach Artikeln 55–57, 64
-und 65 werden nicht gekürzt. Steht eine Rückkehr an den alten Dienstort ausser Betracht, so kann die Pauschalentschädigung für Interessenwahrung vom Tag der Abreise an eingestellt werden.212 Das Departement kann indessen die Zulagen und
+und 65 werden nicht gekürzt. Steht eine Rückkehr an den alten Dienstort ausser Betracht, so kann die Pauschalentschädigung für Interessenwahrung vom Tag der Abreise an eingestellt werden.215 Das Departement kann indessen die Zulagen und
 Vergütungen des Aussendienstes mit Ausnahme des Beitrages an Unterrichtskosten
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement durch die in Artikel 69 Absatz 1 Buchstabe c vorgesehene Vergütung ersetzen, falls der Beamte sich
-mit Zustimmung des ärztlichen Dienstes der allgemeinen Bundesverwaltung in ärztliche Behandlung in die Schweiz begibt, oder bei Krankheit oder Unfall im obligatorischen Dienst.213 In diesem Fall werden die festen Kosten am Dienstort vergütet.
+mit Zustimmung des ärztlichen Dienstes der allgemeinen Bundesverwaltung in ärztliche Behandlung in die Schweiz begibt, oder bei Krankheit oder Unfall im obligatorischen Dienst.216 In diesem Fall werden die festen Kosten am Dienstort vergütet.
 6 Der Anspruch ist zu kürzen oder zu entziehen, wenn der Beamte die Krankheit
 
 oder den Unfall absichtlich oder grobfahrlässig herbeigeführt oder sich bewusst ei
 ner aussergewöhnlichen Gefahr oder einem Wagnis ausgesetzt hat. Der Anspruch
-207
-208
-209
 210
 211
 212
 213
+214
+215
+216
 
 42
 
@@ -2797,7 +2780,7 @@ Beamtenordnung (3)
 172.221.103
 
 kann bei Ausübung eines Verbrechens oder Vergehens gekürzt oder verweigert
-werden. Massgebend sind die Grundsätze der Artikel 37 und 39 UVG und Artikel 65 des Bundesgesetzes vom 19. Juni 1992 214 über die Militärversicherung. 215 216
+werden. Massgebend sind die Grundsätze der Artikel 37 und 39 UVG und Artikel 65 des Bundesgesetzes vom 19. Juni 1992217 über die Militärversicherung.218 219
 7 Auf den Anspruch nach den Absätzen 1 und 2 werden Taggeldleistungen der Mili-
 
 tärversicherung, der SUVA oder einer andern obligatorischen Unfallversicherung
@@ -2807,32 +2790,29 @@ der angerechneten Leistung der Militärversicherung, der SUVA oder einer andern
 obligatorischen Unfallversicherung und der Fürsorgeleistungen nach Artikel 86 den
 ungekürzten Anspruch nach Absatz 1 übersteigen. Bei einer Ehepaar-IV-Rente wird
 nur der Anspruch des Bediensteten, höchstens aber die Hälfte der Ehepaar-Rente
-angerechnet.217 218
+angerechnet.220 221
 8 Der Anspruch ist nach den Grundsätzen des jeweiligen Versicherungsträgers zu
 
 kürzen, wenn sich der Beamte auf Kosten der Militärversicherung, der SUVA oder
 einer andern obligatorischen Unfallversicherung oder der IV in einer Heilanstalt
 aufhält. Bei Aufenthalt auf Kosten des Bundes ist Artikel 17 Absatz 2 UVG massgebend. Der Anspruch ist ferner im Ausmass der Beiträge zu kürzen, die der Beamte
 infolge der Leistungen der Militärversicherung, der SUVA oder einer andern obligatorischen Unfallversicherung oder der IV nicht an die AHV/IV/EO/ALV und
-SUVA zu entrichten hat. Das Eidgenössische Finanzdepartement erlässt dazu Richtlinien.219
-9 ...220
-10 Zuständig für Kürzung oder Entzug des Anspruchs ist die Wahlbehörde. 221
+SUVA zu entrichten hat. Das Eidgenössische Finanzdepartement erlässt dazu Richtlinien.222
+9 ...223
+10 Zuständig für Kürzung oder Entzug des Anspruchs ist die Wahlbehörde.224
 
-Art. 78222 (45 Abs. 5 Bst. a)
+Art. 78225 (45 Abs. 5 Bst. a)
 
 Besoldungsanspruch bei Dienstaussetzung
-wegen obligatorischem Dienst223
+wegen obligatorischem Dienst226
 
 1 Bei
 
 Dienstaussetzungen wegen obligatorischem schweizerischen Dienst hat der
 Beamte unter Vorbehalt der Absätze 1bis und 2 Anspruch auf die ungekürzten Bezüge. Leistet der Beamte im Aussendienst Militär- oder Zivildienst, zu dem er gehalten
 wäre, wenn er seinen Wohnsitz in der Schweiz hätte, so gilt dies im Sinne dieses
-Artikels als obligatorischer Dienst.224
+Artikels als obligatorischer Dienst.227
 
-214
-215
-216
 217
 218
 219
@@ -2841,6 +2821,9 @@ Artikels als obligatorischer Dienst.224
 222
 223
 224
+225
+226
+227
 
 SR 833.1
 Fassung des Satzes gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996
@@ -2865,10 +2848,12 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 234).
 
 Bundespersonal
 
-1bis Löst der Beamte das Dienstverhältnis freiwillig auf oder wird es vom Bund aufgrund eines Verschuldens des Beamten aufgelöst, so hat der Beamte einen Viertel
+1bis Löst der Beamte das Dienstverhältnis freiwillig auf oder wird es vom Bund auf-
+
+grund eines Verschuldens des Beamten aufgelöst, so hat der Beamte einen Viertel
 der in den zwölf Monaten vor dem Austritt aufgrund von Absatz 1 bezogenen Besoldung, des Orts- und des Sonderzuschlags sowie der Auslandszulage zurückzuzahlen, sofern er nicht fünf Jahre im Dienst des Bundes gestanden hat. Für jedes
 vollendete Dienstjahr wird auf einen Fünftel der Rückzahlung verzichtet. Die während Wiederholungs- oder Ergänzungskursen bezogenen Leistungen nach Absatz 1
-sind nicht zurückzuzahlen.225
+sind nicht zurückzuzahlen.228
 2 Der Anspruch kann gekürzt oder entzogen werden, wenn
 
 a.
@@ -2891,35 +2876,31 @@ d.
 der Bund durch die Auszahlung der vollen Bezüge missbräuchlich in
 Anspruch genommen würde.
 
-Zuständig für Kürzung oder Entzug ist das Departement. 226
+Zuständig für Kürzung oder Entzug ist das Departement.229
 3 Bei Erkrankung oder Unfall während des obligatorischen Dienstes richtet sich der
+Anspruch nach Artikel 77.230
+4 Dienstleistungen in den Schutzorganisationen des Zivilschutzes sind dem Militärdienst gleichgestellt.231
 
-Anspruch nach Artikel 77.227
-4 Dienstleistungen in den Schutzorganisationen des Zivilschutzes sind dem Militär-
-
-dienst gleichgestellt.228
 Art. 79 (45)
 
 Anrechnung von Leistungen der Militärversicherung, der SUVA, der
 IV und von Fürsorgeleistungen des Bundes bei Berufsunfällen auf
-die Besoldung229
+die Besoldung232
 
-1 Hat der Beamte Anspruch auf Leistungen der Militärversicherung, auf Invaliden-
-
-renten der SUVA oder einer anderen obligatorischen Unfallversicherung, auf Leistungen der IV oder auf Fürsorgeleistungen nach Artikel 86, so werden sie nach den
-Absätzen 2–6 auf seine Besoldung angerechnet.230
+1 Hat der Beamte Anspruch auf Leistungen der Militärversicherung, auf Invalidenrenten der SUVA oder einer anderen obligatorischen Unfallversicherung, auf Leistungen der IV oder auf Fürsorgeleistungen nach Artikel 86, so werden sie nach den
+Absätzen 2–6 auf seine Besoldung angerechnet.233
 2 Auf die Besoldung werden Leistungen nach Absatz 1 nicht angerechnet, wenn der
 
 Beamte nach wie vor in der Lage ist, sein bisheriges oder ein anderes, gleichwertiges
 Amt uneingeschränkt auszuüben und wenn sein Invaliditätsgrad nicht mehr als 15
 Prozent beträgt. Bei höherem Invaliditätsgrad wird dem Beamten die Leistung bis 15
 Prozent nicht, ab 15 Prozent zur Hälfte angerechnet. Die Anrechnung kann
-225
-226
-227
 228
 229
 230
+231
+232
+233
 
 44
 
@@ -2937,49 +2918,49 @@ Beamtenordnung (3)
 
 172.221.103
 
-ausnahmsweise, bei Vorliegen besonderer Verhältnisse, ermässigt oder erhöht werden.231
+ausnahmsweise, bei Vorliegen besonderer Verhältnisse, ermässigt oder erhöht werden.234
 3 Auf die Besoldung werden Leistungen nach Absatz 1 angerechnet, wenn der Be-
 
 amte sein bisheriges oder ein neu zugewiesenes Amt nur noch mit Einschränkungen
 auszuüben vermag. Die Anrechnung richtet sich nach dem Ausmass der verminderten Arbeitsleistung. Auf die Anrechnung wird in gleichem Umfang verzichtet, wie
-die Besoldung herabgesetzt wurde oder Besoldungserhöhungen ausbleiben, die sicher in Aussicht gestanden haben. 232
+die Besoldung herabgesetzt wurde oder Besoldungserhöhungen ausbleiben, die sicher in Aussicht gestanden haben.235
 4 Auf die Anrechnung nach Absatz 3 wird ganz oder teilweise verzichtet, wenn das
 
 schädigende Ereignis für den Beamten persönliche Nachteile oder Mehrauslagen zur
 Folge hat, die durch einen überlassenen Anteil an den Leistungen nach Absatz 1
-noch nicht abgegolten sind. 233
+noch nicht abgegolten sind.236
 5 Die Bestimmungen der Absätze 2–4 gelten sinngemäss auch für Rentenansprüche
 
 nach Absatz 1, die vor dem Eintritt in den Bundesdienst entstanden sind, nicht aber
 für vorher bezogene Abfindungen.
 6 Fürsorgeleistungen des Bundes nach Artikel 86 dürfen zusammen mit der Besol-
 
-dung den massgebenden Verdienst nach Artikel 86 Absatz 3 nicht überschreiten.234
+dung den massgebenden Verdienst nach Artikel 86 Absatz 3 nicht überschreiten.237
 7 Über die Anrechnung nach den Absätzen 2 letzter Satz und 3–6 entscheidet das
 
-Departement im Einvernehmen mit dem Eidgenössischen Finanzdepartement.235
-Art. 80236 (49) Dienstaltersgeschenk
+Departement im Einvernehmen mit dem Eidgenössischen Finanzdepartement.238
+Art. 80239 (49) Dienstaltersgeschenk
 1 Die für die Ausrichtung des Dienstaltersgeschenkes massgebende Dienstzeit um-
 
 fasst die gesamte Zeit, die der Beamte in einem Dienstverhältnis zum Bund, zu einer
 vom Bund übernommenen Einrichtung oder in einem der Aufsicht des Bundes unterstehenden Dienstverhältnis verbracht hat. Das Eidgenössische Finanzdepartement
-ordnet die Einzelheiten. 237
+ordnet die Einzelheiten.240
 2 Für die Bemessung des Dienstaltersgeschenkes fallen Orts- und Sonderzuschlag,
 
 Auslands-, Familien- und Kinderzulagen ausser Betracht. Im Aussendienst hat der
-Beamte Anspruch auf das Dienstaltersgeschenk, das ihm an der Zentrale zukäme.238
+Beamte Anspruch auf das Dienstaltersgeschenk, das ihm an der Zentrale zukäme.241
 3 Das Dienstaltersgeschenk wird bei Fälligkeit oder mit der Besoldung für den Mo-
 
 nat ausbezahlt, in dem der Beamte die massgebende Dienstzeit vollendet.
 
-231
-232
-233
 234
 235
 236
 237
 238
+239
+240
+241
 
 Fassung gemäss Ziff. I der V vom 12. März 1984, in Kraft seit 1. Jan. 1984 (AS 1984
 402).
@@ -3002,16 +2983,16 @@ Bundespersonal
 
 4 Das Dienstaltersgeschenk wird nach Rücksprache mit dem Beamten in Form eines
 
-Geldbetrages oder von bezahltem Urlaub gewährt; es sind auch Mischformen möglich. Das Eidgenössische Finanzdepartement ordnet die Einzelheiten. 239
+Geldbetrages oder von bezahltem Urlaub gewährt; es sind auch Mischformen möglich. Das Eidgenössische Finanzdepartement ordnet die Einzelheiten.242
 5 Dem Beamten kann bei 25 und bei 40 Dienstjahren auf seinen Wunsch anstelle des
 
-Geldbetrages oder des Urlaubes nach Absatz 4 ein Gegenstand mit Widmung überreicht werden.240
-6 Der Kreis der Hinterlassenen bestimmt sich nach Artikel 81 Absatz 1.241
+Geldbetrages oder des Urlaubes nach Absatz 4 ein Gegenstand mit Widmung überreicht werden.243
+6 Der Kreis der Hinterlassenen bestimmt sich nach Artikel 81 Absatz 1.244
 7 Die Ausrichtung des Dienstaltersgeschenks kann dem Beamten, dessen Leistung
 
 oder Verhalten ungenügend sind, mit Verfügung ganz oder teilweise verweigert
-werden.242
-8 Zuständig für die Entscheide nach diesem Artikel ist die Wahlbehörde. 243
+werden.245
+8 Zuständig für die Entscheide nach diesem Artikel ist die Wahlbehörde.246
 
 Art. 81 (47)
 
@@ -3027,18 +3008,18 @@ Einzelfall von der Wahlbehörde oder, wo der Bundesrat Wahlbehörde ist, vom Dep
 der Bezüge berechnet, die dem Beamten in der Zentrale zugekommen wären.
 3 Erhalten der Beamte oder seine Hinterbliebenen von der Pensionskasse oder von
 
-der AHV an Stelle der Rente eine Abfindung, so ist Artikel 47 Absatz 3 BtG sinngemäss anzuwenden.244
+der AHV an Stelle der Rente eine Abfindung, so ist Artikel 47 Absatz 3 BtG sinngemäss anzuwenden.247
 4 Gesuche um Bewilligung eines Besoldungsnachgenusses nach Artikel 47 Absatz 2
 
-BtG sind an das Departement zu richten. Über die Gesuche entscheidet die Wahlbehörde oder, wo der Bundesrat Wahlbehörde ist, das Departement. 245
+BtG sind an das Departement zu richten. Über die Gesuche entscheidet die Wahlbehörde oder, wo der Bundesrat Wahlbehörde ist, das Departement.248
 
-239
-240
-241
 242
 243
 244
 245
+246
+247
+248
 
 46
 
@@ -3058,7 +3039,7 @@ Beamtenordnung (3)
 
 172.221.103
 
-Art. 82246 (45) Auszahlung der Besoldung, Zulagen und Vergütungen
+Art. 82249 (45) Auszahlung der Besoldung, Zulagen und Vergütungen
 1
 
 Zwölf Dreizehntel des Gehalts, des Orts- und der Sonderzuschlag sowie die Zulagen werden in der Regel monatlich ausbezahlt. Der 13. Teil des Gehalts wird wie
@@ -3078,7 +3059,8 @@ der Anspruch von Beamten, die vor dem Monat November aus dem Bundesdienst aussch
 1bis
 
 Das Finanzdepartement kann in begründeten Fällen von der Regelung in
-Absatz 1 abweichen.247
+Absatz 1 abweichen.250
+
 2
 
 Diensteintritt und -austritt, Besoldungsänderungen und -kürzungen, Versetzungen
@@ -3106,7 +3088,7 @@ Der Anspruch auf Auszahlung der Zulagen und Vergütungen und auf den Ersatz
 anderer Auslagen nach dieser Verordnung kann gekürzt oder entzogen werden, falls
 der Bund missbräuchlich in Anspruch genommen wird.
 Art. 82a
-Art. 82b248
+Art. 82b251
 
 Anspruch auf Orts- und Sonderzuschlag sowie Zulagen
 bei teilweiser Invalidität
@@ -3116,19 +3098,19 @@ erhält den ungekürzten Orts- und Sonderzuschlag, einschliesslich der Zulage in
 ausländischen Grenzzonen, und die ungekürzten Sozialzulagen. Die Auslandszulage
 wird indessen entsprechend dem neuen Amt ausgerichtet.
 
-246
+249
 
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-247 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 730).
-248 Eingefügt durch Ziff. I der V vom 20. Dez. 1972 (AS 1973 148). Fassung gemäss Ziff. I
+250 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 730).
+251 Eingefügt durch Ziff. I der V vom 20. Dez. 1972 (AS 1973 148). Fassung gemäss Ziff. I
 der V vom 3. Juni 1991 (AS 1991 1391 1642).
 
 47
 
 172.221.103
 
-Art. 82c249 (45 Abs. 3bis)
+Art. 82c252 (45 Abs. 3bis)
 
 Bundespersonal
 
@@ -3136,7 +3118,7 @@ Bekanntgabe der Bezüge
 
 Der Teuerungsausgleich wird jährlich in die massgebenden Bezüge eingebaut. Das
 Eidgenössische Finanzdepartement veröffentlicht die aktuellen Ansätze (inkl. Teuerungsausgleich) in geeigneter Weise.
-Art. 82d250 (45 Abs. 2bis)
+Art. 82d253 (45 Abs. 2bis)
 
 Nichtgewährung der realen und der ordentlichen
 Besoldungserhöhung
@@ -3144,12 +3126,12 @@ Besoldungserhöhung
 1 Die reale Erhöhung der Beträge nach Artikel 36 Absatz 4 BtG sowie die ordentli-
 
 che Besoldungserhöhung nach Artikel 40 BtG werden dem Beamten nicht gewährt,
-dessen Leistungen ungenügend sind. 251
-2 Zuständig ist die Wahlbehörde. 252
-
-zuständige Stelle führt das Verfahren nach dem Verwaltungsverfahrensgesetz253 durch und eröffnet dem Beamten die Verfügung schriftlich unter Angabe der
-Gründe und des Rechtsmittels.
+dessen Leistungen ungenügend sind.254
+2 Zuständig ist die Wahlbehörde.255
 3 Die
+
+zuständige Stelle führt das Verfahren nach dem Verwaltungsverfahrensgesetz256 durch und eröffnet dem Beamten die Verfügung schriftlich unter Angabe der
+Gründe und des Rechtsmittels.
 
 4 Mit
 
@@ -3159,8 +3141,8 @@ ganze ordentliche Besoldungserhöhung nicht gewährt.
 5 Die Verfügung regelt die Nichtgewährung einer ordentlichen Besoldungserhöhung
 
 nach Artikel 40 BtG beziehungsweise der realen Erhöhung nach Artikel 36 Absatz 4
-BtG. Jede weitere Nichtgewährung muss neu verfügt werden.254
-Art. 82e255 (44 Abs. 1bis) Auszeichnung hervorragender persönlicher Leistungen
+BtG. Jede weitere Nichtgewährung muss neu verfügt werden.257
+Art. 82e258 (44 Abs. 1bis) Auszeichnung hervorragender persönlicher Leistungen
 1 Die Wahlbehörde kann einmalige oder über eine längere Zeitdauer erbrachte her-
 
 vorragende persönliche Leistungen eines Beamten oder einer Gruppe auszeichnen.
@@ -3176,13 +3158,13 @@ Bundesrat legt jährlich mit dem Voranschlag den Umfang der für diesen
 Zweck zur Verfügung stehenden finanziellen Mittel fest. In der Regel leiten sich
 diese ab aus der Summe der Besoldungen nach Artikel 36 BtG für das Etat- und
 
-249
-250
-251
 252
 253
 254
 255
+256
+257
+258
 
 48
 
@@ -3212,7 +3194,7 @@ Bildungsurlaub usw., angemessen berücksichtigt werden.
 5 Das Eidgenössische Finanzdepartement regelt die Einzelheiten.
 
 V. Abschnitt: Ferien und Urlaub
-Art. 83256 (50) Ferien an der Zentrale
+Art. 83259 (50) Ferien an der Zentrale
 1 Der Beamte hat je Kalenderjahr Anspruch auf Ferien von
 
 a.
@@ -3235,7 +3217,6 @@ d.
 vollendet.
 
 2 Die Ferien sind derart anzusetzen, dass der Dienstgang nicht beeinträchtigt wird
-
 und die Erholung gewährleistet bleibt.
 3 Die Ferien sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der
 
@@ -3249,7 +3230,7 @@ Verhältnis zur Dienstzeit zu bemessen.
 der Beamte den Dienst während eines Kalenderjahres zusammen länger aussetzt als:
 a.
 
-90 Tage infolge Krankheit, Unfall oder obligatorischem Dienst.257 Bei der
+90 Tage infolge Krankheit, Unfall oder obligatorischem Dienst.260 Bei der
 Berechnung der Kürzung der Ferien fallen die ersten 90 Abwesenheitstage
 ausser Betracht;
 
@@ -3262,8 +3243,8 @@ Abs. 3).
 
 a.
 
-256
-257
+259
+260
 
 die Zuständigkeit zur Zuteilung der Ferien;
 
@@ -3323,29 +3304,29 @@ vollendet;
 c.
 
 8 Wochen vom Beginn des Kalenderjahres, in dem er das 60. Altersjahr
-vollendet.258
+vollendet.261
 
 2 Für Beamte an Dienstorten mit schwierigen Lebensbedingungen erhöht sich der
 
 Anspruch auf Ferien um eine, bei besonders schwierigen Lebensbedingungen um
-zwei Wochen.259
-3 ...260
+zwei Wochen.262
+3 ...263
 4 Der Ferienanspruch der an ihrem Wohnort in Dienst genommenen Beamten der
 
-Allgemeinen Dienste richtet sich nach den Bestimmungen von Artikel 83 Absatz 1.261
+Allgemeinen Dienste richtet sich nach den Bestimmungen von Artikel 83 Absatz 1.264
 5 Der Beamte im Ausland hat alle 12 Monate Anspruch auf eine bezahlte Ferienreise
 
 in die Schweiz. Dieser Anspruch besteht auch für die vom Beamten unterhaltenen
 und in seinem Haushalt lebenden Familienangehörigen. Für Kinder, für die Anspruch auf Kinderzulage besteht und die sich nicht am ausländischen Dienstort aufhalten, können die Kosten für bis zu zwei jährliche Besuchsreisen an den Dienstort
 
-258
+261
 
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-259 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
+262 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-260 Aufgehoben durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2811).
-261 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
+263 Aufgehoben durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2811).
+264 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
 
 50
@@ -3355,24 +3336,24 @@ Beamtenordnung (3)
 172.221.103
 
 des Beamten bezahlt werden, höchstens jedoch im Umfange der Kosten für eine
-Reise von der Schweiz an den ausländischen Dienstort und zurück. 262
+Reise von der Schweiz an den ausländischen Dienstort und zurück.265
 6 Jeder obligatorische Dienst nach Artikel 78 Absatz 2 Buchstabe a kann auf den 28
 
-Tage im Jahr übersteigenden Ferienanspruch angerechnet werden.263
-7 Die Bestimmungen von Artikel 83 Absätze 2–7 sind sinngemäss anzuwenden.264
+Tage im Jahr übersteigenden Ferienanspruch angerechnet werden.266
+7 Die Bestimmungen von Artikel 83 Absätze 2–7 sind sinngemäss anzuwenden.267
 8 Das Departement ordnet im Einvernehmen mit dem Eidgenössischen Finanzdepar-
 
-tement sinngemäss nach Artikel 83 Absatz 7 die Einzelheiten für den Aussendienst.265
+tement sinngemäss nach Artikel 83 Absatz 7 die Einzelheiten für den Aussendienst.268
 9 Das Departement bestimmt im Einvernehmen mit dem Eidgenössischen Finanzde-
 
 partement die Pauschalentschädigungen für die bezahlten Ferienreisen des Beamten
 und der von ihm unterhaltenen Familienangehörigen im Sinne von Absatz 5 und den
-Ausgleich für Reisetage.266
-Art. 85267 (45 Abs. 5 und 50 Abs. 2) Urlaub
+Ausgleich für Reisetage.269
+Art. 85270 (45 Abs. 5 und 50 Abs. 2) Urlaub
 1 Muss der Beamte aus anderen Gründen als Krankheit, Unfall oder obligatorischem
 
 Dienst die Arbeit aussetzen, so hat er rechtzeitig um bezahlten, teilweise bezahlten
-oder unbezahlten Urlaub nachzusuchen. Der Urlaub ist unter angemessener Berücksichtigung des Grundes zu bewilligen, soweit es der Dienst gestattet.268
+oder unbezahlten Urlaub nachzusuchen. Der Urlaub ist unter angemessener Berücksichtigung des Grundes zu bewilligen, soweit es der Dienst gestattet.271
 2 Ganz oder teilweise bezahlter Urlaub von mehr als 30 Kalendertagen oder einem
 
 Kalendermonat jährlich wird nur bewilligt, wenn der Bund ein wesentliches Interesse am Urlaub hat.
@@ -3388,21 +3369,19 @@ b.
 zwei Monaten in allen übrigen Fällen.
 
 Auf Wunsch kann die Beamtin höchstens einen Monat des Urlaubs unmittelbar vor
-der Niederkunft beziehen.269
-3 Zusammenhängender unbezahlter Urlaub von mehr als 30 Kalendertagen oder ei-
-
-nem Kalendermonat innerhalb eines Kalenderjahres gilt nicht als Dienstzeit. Ausnahmen sind zulässig, wenn der Urlaub offensichtlich im Interesse des Bundes liegt.
+der Niederkunft beziehen.272
+3 Zusammenhängender unbezahlter Urlaub von mehr als 30 Kalendertagen oder einem Kalendermonat innerhalb eines Kalenderjahres gilt nicht als Dienstzeit. Ausnahmen sind zulässig, wenn der Urlaub offensichtlich im Interesse des Bundes liegt.
 4 Das Eidgenössische Finanzdepartement ordnet die näheren Voraussetzungen für
 
 die Gewährung von Urlaub.
-262
-263
-264
 265
 266
 267
 268
 269
+270
+271
+272
 
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
@@ -3426,45 +3405,45 @@ Bundespersonal
 5 Zuständig für die Entscheide nach diesem Artikel ist die Wahlbehörde. Ganz oder
 
 teilweise bezahlter Urlaub von mehr als einem Jahr kann nur im Einvernehmen mit
-dem Eidgenössischen Finanzdepartement bewilligt werden.270
-6 Die Verordnung vom 31. März 1993271 über den Einsatz von Bundesbeamten in
-internationalen Organisationen bleibt vorbehalten. 272
+dem Eidgenössischen Finanzdepartement bewilligt werden.273
+6 Die Verordnung vom 31. März 1993274 über den Einsatz von Bundesbeamten in
+internationalen Organisationen bleibt vorbehalten.275
 
 VI. Abschnitt: Beamtenfürsorge
-Art. 86 (48 Abs. 6) Fürsorge bei Berufs- und Nichtberufsunfällen273
+Art. 86 (48 Abs. 6) Fürsorge bei Berufs- und Nichtberufsunfällen276
 1 Bei Körperverletzung, Invalidität oder Tod als Folge eines Berufsunfalles (Art. 7
 
-Abs. 1 UVG) oder bei Schädigung infolge einer einem Berufsunfall gleichzustellenden Berufskrankheit (Art. 9 UVG) entsteht Anspruch auf folgende Leistungen:274
-a.275 für den Invaliden
+Abs. 1 UVG) oder bei Schädigung infolge einer einem Berufsunfall gleichzustellenden Berufskrankheit (Art. 9 UVG) entsteht Anspruch auf folgende Leistungen:277
+a.278 für den Invaliden
 – bei gänzlicher Erwerbsunfähigkeit bis zum Ableben 100 Prozent des
 nach Absatz 3 massgebenden Verdienstes;
 – bei teilweiser Erwerbsunfähigkeit den dem Invaliditätsgrad nach UVG
 entsprechenden Anteil;
-b.276 Für den überlebenden Ehegatten und die Waisen
+b.279 Für den überlebenden Ehegatten und die Waisen
 eine auf Grund der Artikel 35–37 der PKB-Statuten und des nach Absatz 3
 massgebenden Verdienstes berechnete Rente; die Vollwaisenrenten betragen
 indessen für ein Kind 35 Prozent und für zwei Kinder 50 Prozent des
 massgebenden Verdienstes. Heiratet der überlebende Ehegatte wieder, so
 kann er die Abfindung nach Artikel 34 Absatz 3 der PKB-Statuten verlangen;
-c.277 für Bestattungskosten:
+c.280 für Bestattungskosten:
 – 2500 Franken, falls die Bestattung in der Schweiz erfolgt;
 – ein aufgrund der tatsächlichen Kosten zu bestimmender Betrag, aber
 mindestens 2500 Franken, falls die Bestattung im Ausland erfolgt;
 d.
-270
-271
-272
-
 273
 274
 275
+
 276
 277
 278
+279
+280
+281
 
 52
 
-...278;
+...281;
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
@@ -3487,7 +3466,7 @@ Beamtenordnung (3)
 
 172.221.103
 
-...279.
+...282.
 
 e.
 
@@ -3513,36 +3492,37 @@ Ansprüchen nach Absatz 1 den massgebenden Jahresverdienst übersteigen.
 Nicht angerechnet wird der Teil der Waisenrenten, der die Kinderzulage
 über steigt.
 
-d.280 Erzielte Einkommen aus teilweise oder ganz wiederhergestellter Arbeitsfähigkeit werden sinngemäss nach Artikel 20 Absatz 1 Buchstabe c der
-PKB-Statuten angerechnet.281
+d.283 Erzielte Einkommen aus teilweise oder ganz wiederhergestellter Arbeitsfähigkeit werden sinngemäss nach Artikel 20 Absatz 1 Buchstabe c der
+PKB-Statuten angerechnet.284
 3 Das
 
 Eidgenössische Finanzdepartement erlässt Vorschriften darüber, was als
 massgebender Verdienst und entgangener mutmasslicher Jahresverdienst zu gelten
 hat.
 
-4–5 ...282
-6 ...283
+4–5 ...285
+6 ...286
 7 Hat der Verunfallte oder haben seine Hinterbliebenen den Unfall absichtlich her-
 
 beigeführt, so besteht kein Anspruch auf die in diesem Artikel bezeichneten Leistungen. Hat der Verunfallte oder haben seine Hinterbliebenen den Unfall grobfahrlässig herbeigeführt, so werden die in diesem Artikel bezeichneten Leistungen in einem dem Grad des Verschuldens entsprechenden Verhältnis gekürzt.
 8
 
 Der Bund versichert die Beamten bei der SUVA gegen die Folgen von Nichtberufsunfällen (NBU). Die Beamten tragen zwei Drittel, der Bund trägt einen Drittel
-der NBU-Prämien. 284
+der NBU-Prämien. 287
 
 Für den im Ausland diensttuenden Beamten gelten durch Kriegshandlungen, Revolution oder Aufruhr verursachte Körperverletzung, Invalidität oder Tod als Folge
-eines Berufsunfalles285. Die Ausrichtung einer Genugtuungssumme für Verletzung
+eines Berufsunfalles288. Die Ausrichtung einer Genugtuungssumme für Verletzung
 in den persönlichen Verhältnissen bleibt vorbehalten.
+
 9
 
-279
-280
-281
 282
 283
 284
 285
+286
+287
+288
 
 Aufgehoben durch Ziff. I der V vom 12. März 1984 (AS 1984 402).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
@@ -3560,22 +3540,22 @@ Ausdruck gemäss Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 
 Bundespersonal
 
-10 Krankheiten, die mit den hygienischen und besonderen Verhältnissen am Aufenthaltsort im Ausland in ursächlichem Zusammenhang stehen, gelten als einem Berufsunfall286 gleichzustellende Berufskrankheiten. Das Departement befindet nach
+10 Krankheiten, die mit den hygienischen und besonderen Verhältnissen am Aufenthaltsort im Ausland in ursächlichem Zusammenhang stehen, gelten als einem Berufsunfall289 gleichzustellende Berufskrankheiten. Das Departement befindet nach
 Einholen des Gutachtens des ärztlichen Dienstes der allgemeinen Bundesverwaltung, ob und in welchem Masse ein ursächlicher Zusammenhang besteht.
 11 Unfälle und Krankheiten, die dem Beamten während einer vom Bund bezahlten
 Reise im Ausland zustossen und mit dieser in ursächlichem Zusammenhang stehen,
-gelten als Berufsunfall287 oder eine einem Berufsunfall288 gleichzustellende Berufskrankheit. Während der Rückreise in die Schweiz des im Aussendienst in den Ruhestand versetzten Beamten sind die Bestimmungen dieses Artikels sinngemäss anwendbar, wenn die Reise aus zwingenden Gründen nicht vor Beendigung des
+gelten als Berufsunfall290 oder eine einem Berufsunfall291 gleichzustellende Berufskrankheit. Während der Rückreise in die Schweiz des im Aussendienst in den Ruhestand versetzten Beamten sind die Bestimmungen dieses Artikels sinngemäss anwendbar, wenn die Reise aus zwingenden Gründen nicht vor Beendigung des
 Dienstverhältnisses unternommen werden konnte und sofern sie darauf in der kürzestmöglichen Frist erfolgt.
 12 Im Aussendienst übernimmt der Bund für den Ehegatten und die Kinder die Heilungskosten nach den Grundsätzen des UVG und die Bestattungskosten nach Absatz
 1 Buchstabe d, wenn sie einen Unfall oder eine Krankheit im Sinne der Absätze 9–
 11 erleiden, die als Berufsunfall oder eine einem Berufsunfall gleichzustellende Berufskrankheit gegolten hätten, falls sie den Beamten selbst betroffen hätten. Als
 Kinder fallen nur jene in Betracht, die im Haushalt des Beamten leben und für die
-Anspruch auf Kinderzulage besteht.289
+Anspruch auf Kinderzulage besteht.292
 13 Jede Abtretung oder Verpfändung von Leistungen der Verwaltung nach diesem
 Artikel ist ungültig.
 14 Zuständig für Entscheide nach diesem Artikel, unter Vorbehalt von Absatz 10, ist
-die Wahlbehörde.290
 
+die Wahlbehörde.293
 Art. 87 (48)
 
 Krankenfürsorge
@@ -3587,24 +3567,24 @@ der Karrieredienste ist die Versicherung obligatorisch. Das Departement ordnet d
 Aufnahmebedingungen für den Beamten der allgemeinen Dienste, die Familienmitglieder und das Hauspersonal des Beamten.
 2 Der Bund übernimmt die Mehrkosten der Versicherung, die durch den Auslandauf-
 
-enthalt des Beamten, des Ehegatten291 und der Kinder, für welche Anspruch auf
+enthalt des Beamten, des Ehegatten294 und der Kinder, für welche Anspruch auf
 Kinderzulage besteht, bedingt sind.
 3 Die Versicherungspflicht, die Leistungen der Versicherung und der Bundesbeitrag
 
 werden durch das Departement im Einvernehmen mit dem Eidgenössischen Finanzdepartement geordnet.
-286
-287
-288
 289
+290
+291
+292
 
 Ausdruck gemäss Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 Ausdruck gemäss Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 Ausdruck gemäss Ziff. I der V vom 24. Juni 1987 (AS 1987 962).
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2811).
-290 Eingefügt durch Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+293 Eingefügt durch Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-291 Ausdruck gemäss Ziff. I der V vom 12. Dez. 1988 (AS 1989 21).
+294 Ausdruck gemäss Ziff. I der V vom 12. Dez. 1988 (AS 1989 21).
 
 54
 
@@ -3632,18 +3612,16 @@ Art. 90 (56)
 Freiwillige Leistungen an Beamte, die aus eigenem Verschulden
 nicht wiedergewählt oder entlassen werden
 
-1 Gesuche um Gewährung von Leistungen nach Artikel 56 BtG sind dem Departe-
-
-ment einzureichen. Das Departement leitet sie mit seinem Bericht an das Eidgenössische Finanzdepartement.
+1 Gesuche um Gewährung von Leistungen nach Artikel 56 BtG sind dem Departement einzureichen. Das Departement leitet sie mit seinem Bericht an das Eidgenössische Finanzdepartement.
 2 Das Eidgenössische Finanzdepartement setzt die Leistungen fest und entscheidet
 
 auch darüber, ob eine wiederkehrende Leistung wegen veränderter Verhältnisse neu
 festzusetzen oder einzustellen ist. Es ordnet die Auszahlung der Leistungen und das
-Meldewesen.292
-3–4 ...293
+Meldewesen.295
+3–4 ...296
 
 VII. Abschnitt: Umgestaltung und Auflösung des Dienstverhältnisses
-Art. 91294 (52)
+Art. 91297 (52)
 
 Vorläufige Dienstenthebung
 
@@ -3652,9 +3630,9 @@ der übrigen Beamten von der Wahlbehörde oder, wo der Bundesrat Wahlbehörde is
 vom Departement verfügt. Die Ansprüche auf Besoldung, Ortszuschlag und Zulagen, bzw. deren ganzer oder teilweiser Entzug, sind im Einvernehmen mit dem
 Eidgenössischen Finanzdepartement zu regeln.
 
-292
-293
-294
+295
+296
+297
 
 Fassung gemäss Ziff. I des BRB vom 27. Dez. 1967 (AS 1968 124).
 Aufgehoben durch Ziff. I des BRB vom 27. Dez. 1967 (AS 1968 124).
@@ -3664,7 +3642,7 @@ Fassung gemäss Ziff. I der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 
 
 172.221.103
 
-Art. 92295 (53)
+Art. 92298 (53)
 
 Bundespersonal
 
@@ -3681,7 +3659,7 @@ ist spätestens innert der in Artikel 53 BtG genannten Fristen zu bewilligen.
 2 Verlangt ein Beamter, dessen Wahlbehörde der Bundesrat ist, aus dem Dienstver-
 
 hältnis entlassen zu werden, so kann das Departement diesem Begehren entsprechen,
-sofern es sich nicht um einen Direktor296 oder einen Missionschef handelt.
+sofern es sich nicht um einen Direktor299 oder einen Missionschef handelt.
 Art. 93 (54)
 
 Auflösung des Dienstverhältnisses infolge Aufhebung des Amtes
@@ -3712,18 +3690,18 @@ c.
 wenn die im Haushalt des Beamten lebenden Familienmitglieder die Erfüllung seiner Dienstpflichten beeinträchtigen oder die Interessen des Bundes
 in anderer Weise gefährden;
 
-d.297 wenn der Ehegatte sich keine genügende Kenntnis einer Amtssprache angeeignet hat;
-e.298 wenn der Beamte der Karrieredienste das schweizerische Bürgerrecht nicht
+d.300 wenn der Ehegatte sich keine genügende Kenntnis einer Amtssprache angeeignet hat;
+e.301 wenn der Beamte der Karrieredienste das schweizerische Bürgerrecht nicht
 mehr besitzt oder wenn er neben dem schweizerischen Bürgerrecht noch
 eine andere Staatsbürgerschaft besitzt;
 
-295
+298
 
 Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976
 2708).
-296 Bezeichnung gemäss Ziff. II Abs. 2 der V vom 20. Dez. 1972 (AS 1973 148).
-297 Fassung gemäss Ziff. I der V vom 31. März 1976 (AS 1976 969).
-298 Eingefügt durch Ziff. I der V vom 20. Dez. 1972 (AS 1973 148). Fassung gemäss Ziff. I
+299 Bezeichnung gemäss Ziff. II Abs. 2 der V vom 20. Dez. 1972 (AS 1973 148).
+300 Fassung gemäss Ziff. I der V vom 31. März 1976 (AS 1976 969).
+301 Eingefügt durch Ziff. I der V vom 20. Dez. 1972 (AS 1973 148). Fassung gemäss Ziff. I
 der V vom 31. März 1976 (AS 1976 969).
 
 56
@@ -3732,12 +3710,12 @@ Beamtenordnung (3)
 
 172.221.103
 
-f.299 wenn die Wahlbehörde feststellt, dass der Beamte des diplomatischen oder
+f.302 wenn die Wahlbehörde feststellt, dass der Beamte des diplomatischen oder
 konsularischen Dienstes nicht mehr in einer seinem Grad entsprechenden
 Funktion verwendet werden kann.
 1bis Ein Umstand, der im Sinne von Artikel 55 Absatz 2 BtG die Umgestaltung des
 Dienstverhältnisses rechtfertigt, liegt dann vor, wenn der Beamte der Karrieredienste
-während zehn Jahren am gleichen Ort Dienst geleistet hat.300
+während zehn Jahren am gleichen Ort Dienst geleistet hat.303
 2 Will die Wahlbehörde das Dienstverhältnis aus einem wichtigen Grund vor Ablauf
 
 der Amtsdauer umgestalten oder auflösen, so ist dem Beamten Gelegenheit zu geben, sich über den Tatbestand und gegebenenfalls die Frage des Verschuldens zu
@@ -3746,12 +3724,12 @@ der Amtsdauer umgestalten oder auflösen, so ist dem Beamten Gelegenheit zu gebe
 
 aufgelöst und der Beamte nicht in anderer Eigenschaft weiterbeschäftigt, so hat die
 Wahlbehörde oder, wo der Bundesrat Wahlbehörde ist, das Departement dem Beamten schriftlich mitzuteilen, ob die Auflösung des Dienstverhältnisses im Sinne der
-PKB-Statuten als Entlassung aus eigenem Verschulden gelte. 301
+PKB-Statuten als Entlassung aus eigenem Verschulden gelte.304
 4 Will der Beamte im Aussendienst im Anschluss an eine unverschuldete Auflösung
 
 des Dienstverhältnisses in die Schweiz zurückkehren, so bestimmt die Wahlbehörde
 den Zeitpunkt der Abreise. Die Entlassung wird in diesem Falle erst drei Monate
-nach Eintreffen in die Schweiz wirksam.302
+nach Eintreffen in die Schweiz wirksam.305
 Art. 95 (57)
 
 Nichtwiederwahl
@@ -3760,14 +3738,12 @@ Nichtwiederwahl
 
 Bundesrat Wahlbehörde ist, das Departement dem Beamten schriftlich mitzuteilen,
 ob die Massnahme im Sinne der PKB-Statuten als Nichtwiederwahl aus eigenem
-Verschulden des Beamten gelte.303
-2 Der
-
-Beamte im Aussendienst, der ohne sein Verschulden nicht wiedergewählt
+Verschulden des Beamten gelte.306
+2 Der Beamte im Aussendienst, der ohne sein Verschulden nicht wiedergewählt
 wird, kann nach Erhalt der in Artikel 57 Absatz 2 BtG vorgesehenen schriftlichen
 Mitteilung die sofortige Versetzung an die Zentrale verlangen.
 
-VIII. Abschnitt:304 Rechtsschutz
+VIII. Abschnitt:307 Rechtsschutz
 Art. 96
 
 Erstinstanzlich zuständige Behörden
@@ -3775,19 +3751,19 @@ Erstinstanzlich zuständige Behörden
 1 Für Verfügungen auf dem Gebiete des Dienstverhältnisses sind erstinstanzlich zu-
 
 ständig:
-299
-300
-301
+302
+303
+304
 
 Ursprünglich Bst. e.
 Eingefügt durch Ziff. I der V vom 31. März 1976 (AS 1976 969).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-302 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+305 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-303 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+306 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-304 Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 276).
+307 Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 276).
 
 57
 
@@ -3801,7 +3777,7 @@ der Bundesrat, soweit er Wahlbehörde ist und das Bundesrecht die Wahlbehörde a
 
 b.
 
-im übrigen das Departement nach Artikel 5a Absätze 2 und 3. 305
+im übrigen das Departement nach Artikel 5a Absätze 2 und 3.308
 
 2 Vorbehalten
 
@@ -3811,16 +3787,16 @@ erstinstanzlichen Disziplinarbehörden (Art. 39).
 3 In Streitigkeiten mit der Pensionskasse über Leistungen, Beiträge und andere An-
 
 sprüche aus der Personalvorsorge entscheidet erstinstanzlich das kantonale Versicherungsgericht am schweizerischen Sitz oder Wohnsitz der beklagten Partei oder
-am schweizerischen Dienstort des Beamten (Art. 73 des BG vom 25. Juni 1982306
+am schweizerischen Dienstort des Beamten (Art. 73 des BG vom 25. Juni 1982309
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge [BVG]; Art. 19
-PKB-Statuten). 307
+PKB-Statuten).310
 Art. 97
 
 Erstinstanzliche Verfahren
 
 1 Die
 
-erstinstanzlich zuständige Behörde verfährt nach den allgemeinen Bestimmungen über das Verwaltungsverfahren (Art. 7–43 VwVG308).
+erstinstanzlich zuständige Behörde verfährt nach den allgemeinen Bestimmungen über das Verwaltungsverfahren (Art. 7–43 VwVG311).
 
 2 Vorbehalten bleiben weitergehende Bestimmungen über das erstinstanzliche Ver-
 
@@ -3851,14 +3827,14 @@ Jahre nach Entstehung des Anspruchs; leitet sich der Anspruch aus einer strafbar
 Handlung her, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt
 diese Frist.
 
-305
+308
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-306 SR 831.40
-307 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+309 SR 831.40
+310 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-308 SR 172.021
+311 SR 172.021
 
 58
 
@@ -3868,7 +3844,7 @@ Beamtenordnung (3)
 
 3 Die Verjährung der Ansprüche aus der Haftung für Schaden bestimmt sich nach
 
-dem Verantwortlichkeitsgesetz309 (Art. 20, 21 und 23), für Ansprüche aus der Pensionskasse nach dem Bundesgesetz vom 25. Juni 1982310 über die berufliche Alters, Hinterlassenen- und Invalidenvorsorge (Art. 41 BVG, Art. 11 Abs. 4 PKB-Statuten).311
+dem Verantwortlichkeitsgesetz312 (Art. 20, 21 und 23), für Ansprüche aus der Pensionskasse nach dem Bundesgesetz vom 25. Juni 1982313 über die berufliche Alters, Hinterlassenen- und Invalidenvorsorge (Art. 41 BVG, Art. 11 Abs. 4 PKB-Statuten).314
 Art. 100
 Aufgehoben
 
@@ -3880,25 +3856,25 @@ Art. 102 (67) Personalausschuss
 Ein besonderer Bundesratsbeschluss ordnet die Organisation und die Aufgaben des
 Personalausschusses.
 Art. 103 (68) Verwaltungsärztlicher Dienst
-Das Departement ist befugt, im Einvernehmen mit dem Eidgenössischen Finanzdepartement von der Verordnung des Bundesrates vom 12. September 1958312 über
+Das Departement ist befugt, im Einvernehmen mit dem Eidgenössischen Finanzdepartement von der Verordnung des Bundesrates vom 12. September 1958315 über
 den ärztlichen Dienst der allgemeinen Bundesverwaltung abzuweichen, soweit es die
 Verhältnisse im Aussendienst rechtfertigen.
 Art. 104 (63) Zuständigkeit
 1 Sind grundsätzliche oder individuelle Personalangelegenheiten durch das Eidge-
 
 nössische Finanzdepartement oder im Einvernehmen mit dem Eidgenössischen Finanzdepartement zu behandeln, so ist dafür das Eidgenössische Personalamt zuständig, soweit sich das Eidgenössische Finanzdepartement die Behandlung nicht vorbehalten hat.
-2 ...313
+2 ...316
 
-309
-310
-311
+312
+313
+314
 
 SR 170.32
 SR 831.40
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5087).
-312 SR 172.221.19
-313 Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5087).
+315 SR 172.221.19
+316 Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5087).
 
 59
 
@@ -3908,18 +3884,18 @@ Bundespersonal
 
 X. Abschnitt: Übergangs- und Schlussbestimmungen
 Art. 105
-1 ...314
+1 ...317
 2 Leistungen des Bundes für Berufs- und Nichtberufsunfälle, die sich vor dem 1. Ja-
 
 nuar 1984 ereignet haben, oder für Berufskrankheiten, die vor diesem Zeitpunkt ausgebrochen sind, werden nach bisherigem Recht verfügt. Entsprechende Rechte des
-Beamten bleiben auch nach dem 1. Januar 1984 gewahrt. 315
+Beamten bleiben auch nach dem 1. Januar 1984 gewahrt.318
 Art. 106
 Die zuständige Amtsstelle der Zentrale kann vom im Zeitpunkt des Inkrafttretens
 dieser Verordnung verheirateten Beamten Auskunft über seine Ehefrau, insbesondere über deren Staatszugehörigkeit, Bildungsgang und Sprachkenntnisse, verlangen.
 Art. 107
-Diese Verordnung tritt am 1. April 1965 in Kraft und ersetzt alle früheren einschlägigen Bestimmungen, insbesondere das Reglement vom 3. Februar 1914316 betreffend das schweizerische Gesandtschaftspersonal, das Schweizerische Konsularreglement vom 26. Oktober 1923 317, soweit es das Dienstverhältnis von Beamten
+Diese Verordnung tritt am 1. April 1965 in Kraft und ersetzt alle früheren einschlägigen Bestimmungen, insbesondere das Reglement vom 3. Februar 1914319 betreffend das schweizerische Gesandtschaftspersonal, das Schweizerische Konsularreglement vom 26. Oktober 1923320, soweit es das Dienstverhältnis von Beamten
 des Aussendienstes berührt, sowie das Besoldungsreglement für die schweizerischen
-Konsularbeamten vom 26. Oktober 1923318.
+Konsularbeamten vom 26. Oktober 1923321.
 Art. 108
 
 Ausführungsvorschriften
@@ -3927,15 +3903,15 @@ Ausführungsvorschriften
 Soweit das BtG und diese Verordnung nichts Näheres bestimmen, erlässt das Departement im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Vollzugsbestimmungen, setzt die Beträge der Zulagen und Vergütungen fest und ordnet
 die besonderen Fälle.
 
-314
-315
+317
+318
 
 Aufgehoben durch Ziff. I der V vom 26. Nov. 1986 (AS 1986 2095).
 Eingefügt durch Ziff. I der V vom 12. März 1984, in Kraft seit 1. Jan. 1984 (AS 1984
 402).
-316 [BS 1 830]
-317 [BS 1 346; AS 1949 I 829, 1956 1139, 1957 311, 1963 706. SR 191.1 Art. 34 Abs. 2]
-318 [BS 1 832]
+319 [BS 1 830]
+320 [BS 1 346; AS 1949 I 829, 1956 1139, 1957 311, 1963 706. SR 191.1 Art. 34 Abs. 2]
+321 [BS 1 832]
 
 60
 
@@ -3943,7 +3919,7 @@ Beamtenordnung (3)
 
 172.221.103
 
-Schlussbestimmungen der Änderung vom 29. September 1997319
+Schlussbestimmungen der Änderung vom 29. September 1997322
 1
 
 Die Mobilitätsentschädigung nach Artikel 55a Absatz 2 wird im Jahre 1998 von
@@ -3966,15 +3942,31 @@ Auslandszulage nach den Artikeln 55–57 und des Wohnungskostenbeitrages nach
 den Artikeln 20 und 65 nicht übersteigen.
 
 4
-
 Zur Finanzierung der Massnahmen nach den Absätzen 1 und 2 wird die Einrichtungs- und Ausrüstungsvergütung nach Artikel 69 Absatz 1 Buchstabe d bis zum 31.
 Dezember 1998 gekürzt, und für die versetzbaren Beamten in der Schweiz wird bis
 zum 31. Dezember 1999 keine Mobilitätsentschädigung nach Artikel 55a Absatz 2
 ausgerichtet.
 
-319
+Schlussbestimmungen vom 11. Dezember 2000323
+Abweichende Regelungen im Besoldungsbereich für das Jahr 2001
+1 Der Ortszuschlag nach Artikel 53 wird ab Stufe 6 um ein Stufenbetreffnis (381 Fr.)
+
+gekürzt. Für die Pensionskasse gelten die ungekürzten Betreffnisse.
+2 Die Anfangsbesoldungen nach Artikel 50 sind in der Regel 10 Prozent unter dem
+
+Mindestbetrag der massgebenden Besoldungsklasse festzulegen.
+3 Die Betreffnisse der ordentlichen Besoldungserhöhung nach Artikel 51 Absätze
+1–3 und der ausserordentlichen Besoldungserhöhung nach Artikel 52 Absatz 1
+werden per 31. Dezember 2000 um 25 Prozent gekürzt.
+4 Der Anspruch auf eine Vergütung für die Stellvertretung in einem höher einge-
+
+reihten Amt nach Artikel 74 Absatz 1 besteht nur, wenn die Stellvertretung:
+
+322
+323
 
 AS 1997 2811
+AS 2000 2955
 
 61
 
@@ -3982,64 +3974,31 @@ AS 1997 2811
 
 Bundespersonal
 
-Schlussbestimmungen vom 120. Dezember 1999320
-Abweichende Regelungen im Besoldungsbereich für das Jahr 2000
-1 Die
-
-Besoldungen nach Artikel 3 des Bundesbeschlusses vom 16. Dezember
-1994321 über Sparmassnahmen im Lohnbereich des Bundes werden ab 1. Januar
-2000 nicht mehr gekürzt.
-2 Der Ortszuschlag nach Artikel 53 wird ab Stufe 6 um ein Stufenbetreffnis (374 Fr.)
-
-gekürzt. Für die Pensionskasse gelten die ungekürzten Betreffnisse.
-3 Die Anfangsbesoldungen nach Artikel 50 sind in der Regel 10 Prozent unter dem
-
-Mindestbetrag der massgebenden Besoldungsklasse festzulegen.
-4 Die Betreffnisse der
-
-ordentlichen Besoldungserhöhung nach Artikel 51 Absätze 1–3 und der ausserordentlichen Besoldungserhöhung nach Artikel 52 Absatz 1
-werden per 31. Dezember 1999 um 25 Prozent gekürzt.
-
-5 Der
-
-Anspruch auf eine Vergütung für die Stellvertretung in einem höher
-eingereihten Amt nach Artikel 74 Absatz 1 besteht nur, wenn die Stellvertretung:
 a.
 
 nicht Bestandteil des Pflichtenkreises ist und nicht bereits bei der Funktionsbewertung berücksichtigt wurde; und
 
 b.
 
-ununterbrochen während mehr als fünf Arbeitstagen vollumfänglich
-wahrgenommen wird.
+ununterbrochen während mehr als fünf Arbeitstagen vollumfänglich wahrgenommen wird.
 
 Die Vergütung nach Artikel 74 Absatz 2 wird erst ab dem sechsten Arbeitstag in der
 Stellvertretungsfunktion ausgerichtet; massgebend ist die ungekürzte ausserordentliche Besoldungserhöhung nach Artikel 52 Absatz 1.
 
-320
-321
-
 62
-
-AS 2000 260
-SR 172.221.107
 
 172.221.103
 
 Beamtenordnung (3)
 
-Anhang 322
+Anhang324
 (Art. 54 Abs. 3)
 
 Maximale jährliche Abzüge* nach Artikel 54 Absatz 3
 (Berücksichtigung der kantonalen und kommunalen Steuerfreiheit als Minderkosten)
 Besoldungsklassen
 
-Bruttobezüge
-(Max.)
-in Fr.**)
-
-StufeI
+Stufe I
 II
 III
 IV
@@ -4070,47 +4029,21 @@ VII
 10
 9
 8
+7
+6
+5
+4
+3
+2
 
-309 853 66 972 309 853 62 148 313 772 61 704 316 273 61 092 318 774 60 348
-258 751 54 084 258 751 49 404 262 670 48 972 265 171 48 228 267 672 47 628
-243 168 50 196 243 168 45 528 247 087 45 072 249 588 44 328 252 089 43 752
-227 742 46 320 227 742 41 640 231 661 41 328 234 162 40 584 236 663 39 852
-212 478 42 552 212 478 37 896 216 397 37 476 218 898 36 744 221 399 36 012
-197 359 38 676 197 359 34 080 201 278 33 804 203 779 33 072 206 280 32 340
-182 416 35 148 182 416 30 540 186 335 30 120 188 836 29 388 191 337 28 680
-174 977 33 240 174 977 28 680 178 896 28 416 181 397 27 708 183 898 27 000
-167 549 31 500 167 549 27 000 171 468 26 568 173 969 25 932 176 470 25 428
-160 162 29 628 160 162 25 320 164 081 25 056 166 582 24 420 169 083 23 772
-152 790 27 924 152 790 23 796 156 709 23 556 159 210 22 908 161 711 22 284
-146 338 26 376 146 338 22 428 150 257 22 188 152 758 21 540 155 259 20 916
-139 913 24 960 139 913 21 180 143 832 20 820 146 333 20 172 148 834 19 668
-133 476 23 436 133 476 19 812 137 395 19 452 139 896 18 924 142 397 18 300
-127 063 21 912 127 063 18 444 130 982 18 204 133 483 17 556 135 984 16 944
-121 609 20 688 121 609 17 352 125 528 17 088 128 029 16 464 130 530 15 828
-116 157 19 428 116 157 16 224 120 076 15 972 122 577 15 348 125 078 14 724
-111 864 18 468 111 864 15 372 115 783 14 988 118 284 14 496 120 785 13 848
-107 584 17 496 107 584 14 496 111 503 14 136 114 004 13 608 116 505 13 008
-103 303 16 536 103 303 13 632 107 222 13 248 109 723 12 672 112 224 12 204
-99 025 15 564 99 025 12 780 102 944 12 420 105 445 11 844 107 946 11 256
-94 730 14 484 94 730 11 868 98 649 11 616 101 150 11 040 103 651 10 452
-91 120 13 656 91 120 11 172 95 039 10 920 97 540 10 320 100 041 9 756
-87 757 13 008 87 757 10 608 91 676 10 236 94 177 9 672 96 678 9 180
-84 439 12 240 84 439 9 936 88 358 9 684 90 859 9 096 93 360 8 532
-81 655 11 712 81 655 9 516 85 574 9 120 88 075 8 544 90 576 8 004
-78 946 11 100 78 946 8 988 82 865 8 676 85 366 8 124 87 867 7 596
-76 283 10 572 76 283 8 544 80 202 8 184 82 703 7 620 85 204 7 176
-73 682 9 960 73 682 8 064 77 601 7 800 80 102 7 236 82 603 6 660
-71 056 9 456 71 056 7 680 74 975 7 308 77 476 6 840 79 977 6 276
-68 413 8 964 68 413 7 296 72 332 6 924 74 833 6 360 77 334 5 796
-
-322
-
-Ledige
-Beamte
+324
 
 Bruttobezüge
 (Max.)
-in Fr.**)
+in Fr.**
+
+Ledige
+Beamte
 
 Verheiratet
 ohne
@@ -4118,21 +4051,211 @@ Kinder
 
 Bruttobezüge
 (Max.)
-in Fr.**)
+in Fr. **
+
+316 044
+263 920
+248 026
+232 291
+216 722
+201 300
+186 059
+178 471
+170 894
+163 359
+155 840
+149 259
+142 706
+136 140
+129 599
+124 035
+118 474
+114 096
+109 730
+105 363
+101 000
+96 619
+92 937
+89 506
+86 122
+83 282
+80 519
+77 803
+75 150
+72 471
+69 776
+67 149
+64 495
+61 828
+60 217
+59 347
+58 477
+
+67 164
+53 772
+49 860
+45 996
+42 108
+38 268
+34 596
+32 724
+30 828
+29 100
+27 276
+25 716
+24 156
+22 608
+21 084
+19 872
+18 636
+17 676
+16 572
+15 672
+14 796
+13 932
+13 056
+12 420
+11 676
+11 040
+10 548
+9 972
+9 528
+8 964
+8 532
+7 968
+7 524
+7 068
+6 744
+6 528
+6 420
+
+60 252 320 041
+47 328 267 917
+43 668 252 023
+40 044 236 288
+36 456 220 719
+32 892 205 297
+29 544 190 056
+27 828 182 468
+26 076 174 891
+24 528 167 356
+22 860 159 837
+21 432 153 256
+20 004 146 703
+18 648 140 137
+17 268 133 596
+16 176 128 032
+15 048 122 471
+14 196 118 093
+13 284 113 727
+12 492 109 360
+11 712 104 997
+10 956 100 616
+10 164 96 934
+9 600 93 503
+8 976 90 119
+8 496 87 279
+8 112 84 516
+7 656 81 800
+7 296 79 147
+6 828 76 468
+6 468 73 773
+6 000 71 146
+5 640 68 492
+5 256 65 825
+4 980 64 214
+4 788 63 344
+4 716 62 474
 
 Verheiratet
 1 Kind
 
 BruttoVerbezüge heiratet
 (Max.) 2 Kinder
-in Fr.**)
+in Fr. **
+
+59 892 322 592
+46 968 270 468
+43 320 254 574
+39 528 238 839
+35 952 223 270
+32 532 207 848
+29 052 192 607
+27 468 185 019
+25 752 177 442
+24 048 169 907
+22 500 162 388
+21 084 155 807
+19 668 149 254
+18 312 142 688
+16 956 136 147
+15 840 130 583
+14 712 125 022
+13 776 120 644
+12 996 116 278
+12 192 111 911
+11 304 107 548
+10 512 103 167
+9 864 99 485
+9 192 96 054
+8 652 92 670
+8 172 89 830
+7 716 87 067
+7 344 84 351
+6 888 81 698
+6 516 79 019
+6 060 76 324
+5 700 73 697
+5 304 71 043
+4 848 68 376
+4 680 66 765
+4 488 65 895
+4 392 65 025
 
 BruttoVerbezüge heiratet
 (Max.) 3 Kinder
-in Fr.**)
+in Fr. **
 
-Eingefügt durch Ziff. II der V vom 29. Sept. 1997 (AS 1997 2811). Fassung gemäss V
-vom 20. Dez. 1999 (AS 2000 260).
+59 064 325 143 58 236
+46 188 273 019 45 540
+42 540 257 125 41 724
+38 880 241 390 38 088
+35 316 225 821 34 560
+31 776 210 399 31 032
+28 440 195 158 27 696
+26 724 187 570 25 980
+25 008 179 993 24 276
+23 460 172 458 22 728
+21 780 164 939 21 036
+20 352 158 358 19 620
+18 984 151 805 18 408
+17 628 145 239 17 052
+16 260 138 698 15 672
+15 144 133 134 14 460
+14 040 127 573 13 404
+13 260 123 195 12 624
+12 348 118 829 11 820
+11 556 114 462 10 932
+10 776 110 099 10 128
+9 888 105 718 9 336
+9 204 102 036 8 712
+8 688 98 605 8 112
+8 100 95 221 7 524
+7 596 92 381 7 044
+7 212 89 618 6 636
+6 756 86 902 6 180
+6 384 84 249 5 796
+5 928 81 570 5 328
+5 556 78 875 4 968
+5 100 76 248 4 596
+4 728 73 594 4 140
+4 272 70 927 3 804
+4 092 69 316 3 540
+3 912 68 446 3 456
+3 828 67 576 3 300
+
+Eingefügt durch Ziff. II der V vom 29. Sept. 1997 (AS 1997 2811). Fassung gemäss
+Ziff. II der V vom 11. Dez. 2000 (AS 2000 2955).
 
 63
 
@@ -4144,14 +4267,10 @@ Besoldungsklassen
 
 Bruttobezüge
 (Max.)
-in Fr.**)
+in Fr.**
 
 Ledige
 Beamte
-
-Bruttobezüge
-(Max.)
-in Fr.**)
 
 Verheiratet
 ohne
@@ -4159,126 +4278,54 @@ Kinder
 
 Bruttobezüge
 (Max.)
-in Fr.**)
+in Fr. **
 
 Verheiratet
 1 Kind
 
 BruttoVerbezüge heiratet
 (Max.) 2 Kinder
-in Fr.**)
+in Fr. **
 
 BruttoVerbezüge heiratet
 (Max.) 3 Kinder
-in Fr.**)
+in Fr. **
 
-7
-6
-5
-4
-3
-2
 1
 Unterklasse
 
-65 838
-63 236
-60 621
-59 042
-58 172
-57 302
-56 442
-55 832
+57 617
+57 007
 
-8 376
-7 896
-7 452
-7 092
-6 864
-6 744
-6 636
-6 528
+6 312
+6 180
 
-65 838
-63 236
-60 621
-59 042
-58 172
-57 302
-56 442
-55 832
+4 620
+4 524
 
-6 804
-6 420
-6 012
-5 736
-5 532
-5 424
-5 340
-5 244
+61 614
+61 004
 
-69 757
-67 155
-64 540
-62 961
-62 091
-61 221
-60 361
-59 751
+4 212
+4 128
 
-6 516
-6 036
-5 652
-5 364
-5 268
-5 160
-4 980
-4 884
+64 165
+63 555
 
-72 258
-69 656
-67 041
-65 462
-64 592
-63 722
-62 862
-62 252
-
-74 759
-72 157
-69 542
-67 963
-67 093
-66 223
-65 363
-64 753
+66 716 3 216
+66 106 3 120
 
 *
-
-5 976
-5 568
-5 076
-4 896
-4 692
-4 596
-4 416
-4 308
-
-5 400
-5 016
-4 536
-4 332
-4 140
-4 068
-3 900
-3 816
-
-Als Referenzwert gilt die Steuerbelastung in Staat und Gemeinde Bern, der vom
-Departement im Einvernehmen mit dem Eidg. Finanzdepartement jährlich angepasst wird.
-Für verheiratete Beamte mit mehr als drei Kindern gelten die entsprechenden
-Referenzwerte.
-** – Brutto-Jahresbezüge und Ortszuschlag von 4488 Franken.
-– Verheiratete mit einem oder mehreren Kindern inkl. Familienzulage Fr. 1418.– und
-Kinderzulage Fr. 2501.– pro Kind.
+**
 
 64
+
+3 672
+3 576
+
+Als Referenzwert gilt die Steuerbelastung in Staat und Gemeinde Bern, der vom Departement im
+Einvernehmen mit dem Eidgenössischen Finanzdepartement jährlich angepasst wird. Für
+verheiratete Beamte mit mehr als drei Kindern gelten die entsprechenden Referenzwerte.
+Brutto-Jahresbezüge und Ortszuschlag von 4572 Franken.
+Verheiratete mit Kind/er inkl. Familienzulage 1446 Franken und
+Kinderzulage 2551 Franken pro Kind.
