@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit der Eisenbahn
 742.401.6
 
 (RSD)
-vom 3. Dezember 1996 (Stand am 22. Juni 2004)
+vom 3. Dezember 1996 (Stand am 10. August 2004)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation1,
@@ -47,14 +47,6 @@ der Kernanlagen (HSK) in Würenlingen;
 b.4 für alle übrigen Fälle: das Eidgenössische Gefahrgutinspektorat (EGI) in
 Wallisellen unter Aufsicht des Bundesamtes für Verkehr (BAV) oder anstelle des EGI, ein von ihm im Einvernehmen mit dem BAV bezeichneter
 Experte.
-Art. 3
-
-Weisungen, Ausnahmen
-
-1 Das BAV kann für den Vollzug dieser Verordnung Weisungen erlassen und bei
-
-zwingenden Gründen Ausnahmen von einzelnen Bestimmungen gestatten, wenn
-daraus keine erhöhte Gefahr für die betreffenden Transporte entsteht.
 
 AS 1996 3436
 1
@@ -63,9 +55,9 @@ Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 742.401
 3
 Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke mit Einschluss der Änderungen können bei der SBB AG,
-Zentrallager Wyler, Wylerstrasse 121, 3014 Bern, bezogen werden (siehe AS 2000 1656,
-2001 1609, 2004 2967).
+veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für
+Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden
+(siehe AS 2000 1656, 2001 1609, 2004 2967 3631).
 4
 Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 778).
@@ -73,9 +65,16 @@ Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 1998, in Kraft seit 1. Jan. 
 1
 
 742.401.6
+Art. 3
 
 Eisenbahnen
 
+Weisungen, Ausnahmen
+
+1 Das BAV kann für den Vollzug dieser Verordnung Weisungen erlassen und bei
+
+zwingenden Gründen Ausnahmen von einzelnen Bestimmungen gestatten, wenn
+daraus keine erhöhte Gefahr für die betreffenden Transporte entsteht.
 2 ...5
 
 Art. 4
@@ -122,8 +121,10 @@ sowie die besonderen Verpackungsvorschriften der Unterabschnitte 4.1.5.2, 4.1.5.
 3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück
 und 50 kg je Sendung.
 Die zur Beförderung im Huckepackverkehr aufgegebenen
-Strassenfahrzeuge sowie deren Inhalt müssen den Bedingungen der Verordnung vom 17. April 19857 über die
-Beförderung gefährlicher Güter auf der Strasse (SDR) entsprechen.
+Strassenfahrzeuge sowie deren Inhalt müssen den
+Bedingungen der Verordnung vom 17. April 19857 über die
+Beförderung gefährlicher Güter auf der Strasse (SDR)
+entsprechen.
 Zu Tauchzwecken verwendete Gefässe für Gase der Klassifizierungscode 1A und 1O (RID 2.2.2.1.2 und 2.2.2.1.3)
 müssen alle zweieinhalb Jahre einer Sichtprüfung und alle
 fünf Jahre einer vollständigen wiederkehrenden Prüfung
@@ -162,8 +163,8 @@ darf eine entsprechende Sammelbezeichnung verwendet
 werden, sofern dem Frachtbrief eine Liste (z. B. Lieferschein oder Beförderungspapier für Strassentransport) beigeheftet ist, welche die in 5.4.1.1.1 RID vorgeschriebenen
 Angaben enthält. Die Sammelbezeichnung ist mit der
 Abkürzung «RSD» und dem Hinweis «siehe beil. Liste» zu
-ergänzen (z. B. «Chemikalien RSD, siehe beil. Liste»). Das
-Anbringen eines Kreuzes im Frachtbrief entfällt.
+ergänzen (z. B. «Chemikalien RSD, siehe beil. Liste»).
+Das Anbringen eines Kreuzes im Frachtbrief entfällt.
 Übergangsvorschriften
 Tankcontainer, die nach den bis 31. Dezember 1987
 geltenden Vorschriften von Absatz 1.2.8.5 des Anhangs X
