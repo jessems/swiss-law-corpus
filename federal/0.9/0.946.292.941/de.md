@@ -4,21 +4,22 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.946.292.941
+
 Handels-Abkommen
 zwischen der Schweizerischen Eidgenossenschaft
 und der Republik Kuba
 Abgeschlossen am 30. März 1954
 Datum des Inkrafttretens: 14. April 1954
 
-(Stand am 12. August 2003)
+(Stand am 31. August 2004)
 
 Die Regierung der Schweizerischen Eidgenossenschaft
 und
@@ -27,12 +28,12 @@ vom Wunsche geleitet, die bestehenden traditionellen Freundschaftsbande zwischen
 den beiden Ländern durch den Grundsatz der in unbedingter und uneingeschränkter
 Form zu gewährenden Gleichbehandlung enger zu gestalten,
 haben vereinbart, ihre Handelsbeziehungen auf folgende Grundlage zu stellen.
-
 Art. I
 1. Die hohen vertragschliessenden Parteien verpflichten sich, einander gegenseitig
-unbedingt und uneingeschränkt die Behandlung der meistbegünstigten Nation in bezug auf die Zölle, einschliesslich ihrer Zuschlagstaxen, Konsulargebühren und anderen Steuern und Abgaben jeder Art, die bei der Ein- und Ausfuhr von Waren, bei der
-Erhebungsart dieser Zölle sowie für das Verfahren und die Formalitäten bei der
-Verzollung angewendet werden oder angewendet werden könnten, zu gewähren.
+unbedingt und uneingeschränkt die Behandlung der meistbegünstigten Nation in bezug auf die Zölle, einschliesslich ihrer Zuschlagstaxen, Konsulargebühren und
+anderen Steuern und Abgaben jeder Art, die bei der Ein- und Ausfuhr von Waren,
+bei der Erhebungsart dieser Zölle sowie für das Verfahren und die Formalitäten bei
+der Verzollung angewendet werden oder angewendet werden könnten, zu gewähren.
 2. Die hohen vertragschliessenden Parteien vereinbaren, was die Zuteilung ausländischer Devisen für Handelsgeschäfte und die Verwaltung von Kontingenten für die
 mengenmässige Kontrolle der Einfuhren und des Devisenverkehrs anbelangen
 könnte, sich gegenseitig eine nicht weniger günstige Behandlung zu gewähren als
@@ -66,9 +67,9 @@ als solche bezeichnet worden sind, einräumt oder noch einräumen wird.
 b.
 
 Verpflichtungen, die auf Grund einer Zollunion oder einer Freihandelszone
-oder gestützt auf eine Vereinbarung über die Errichtung einer Zollunion
-oder einer Freihandelszone eingegangen worden sind oder noch eingegangen
-werden. Ausgenommen bleiben die Bestimmungen des nachfolgenden Artikels IV.
+oder gestützt auf eine Vereinbarung über die Errichtung einer Zollunion oder
+einer Freihandelszone eingegangen worden sind oder noch eingegangen werden. Ausgenommen bleiben die Bestimmungen des nachfolgenden Artikels
+IV.
 
 c.
 
@@ -93,7 +94,6 @@ diejenigen, die direkt oder indirekt auf ähnlichen Inlandsprodukten lasten, zu 
 Art. VII
 Die Regierung jeder der hohen vertragschliessenden Parteien prüft mit Wohlwollen
 jedes Gesuch, welches ihr unter Berufung auf die Klauseln des vorliegenden Abkommens von der Regierung der andern Partei unterbreitet werden könnte.
-
 2
 
 2
@@ -128,8 +128,8 @@ Miguel Angel Campa
 
 3
 
-Letzte Verlängerung - bis zum 31. Dez. 2003 - durch Briefwechsel vom 30. Dez. 2002
-(AS 2003 2569).
+Letzte Verlängerung - bis zum 31. Dez. 2004 - durch Briefwechsel vom 31. Dez. 2003
+(AS 2004 4025).
 
 3
 
