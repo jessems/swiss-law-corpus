@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Organisationsverordnung vom 11. Dezember 2000 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20030701-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 11. Dezember 2000 (Stand am 22. Juli 2003)
+vom 11. Dezember 2000 (Stand am 21. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -91,7 +91,8 @@ Ziele
 
 1 Das Departement strebt eine Finanzpolitik an, die auf die langfristige Erhaltung
 
-und Stärkung der internationalen Wettbewerbsfähigkeit des Standortes Schweiz ausgerichtet ist und sich an den Grundsätzen der Wirtschaftlichkeit, Wirksamkeit, Gerechtigkeit und Bürgernähe orientiert.
+und Stärkung der internationalen Wettbewerbsfähigkeit des Standortes Schweiz ausgerichtet ist und sich an den Grundsätzen der Wirtschaftlichkeit, Wirksamkeit,
+Gerechtigkeit und Bürgernähe orientiert.
 2 Das Departement sorgt dafür, dass der Bundeshaushalt auf Dauer im Gleichge-
 
 wicht gehalten, das strukturelle Defizit beseitigt und die Verschuldungsquote auf ein
@@ -124,14 +125,15 @@ durchgesetzt werden können;
 
 f.
 
-Querschnittsleistungen: die ausgewiesenen Ressourcenbedürfnisse der Bundesverwaltung in den Bereichen Finanz- und Rechnungswesen, Personal,
-Informatik und Telekommunikation sowie Bauten und Logistik wirtschaftlich und qualitätsbewusst decken;
+Querschnittsleistungen: die ausgewiesenen Ressourcenbedürfnisse der Bundesverwaltung in den Bereichen Finanz- und Rechnungswesen, Personal, Informatik und Telekommunikation sowie Bauten und Logistik wirtschaftlich
+und qualitätsbewusst decken;
 
 g.5 Privatversicherungen: zum Schutz der Versicherten die Versicherungsunternehmen beaufsichtigen, über die Einhaltung der gesetzlichen Vorschriften wachen und Missbräuche verhindern.
-4 Bei der Verfolgung dieser Ziele trägt das Departement der europäischen und welt-
+4 Bei der Verfolgung dieser Ziele trägt das Departement der europäischen und weltweiten Entwicklung Rechnung. Es wahrt in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA), dem Eidgenössischen
+Volkswirtschaftsdepartement (EVD; Aussenwirtschaft) und gegebenenfalls mit
+anderen Departementen die Interessen der Schweiz in internationalen Finanz-,
+Steuer- und Währungsfragen gegenüber dem Ausland.
 
-weiten Entwicklung Rechnung. Es wahrt in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA), dem Eidgenössischen
-Volkswirtschaftsdepartement (EVD; Aussenwirtschaft) und gegebenenfalls mit anderen Departementen die Interessen der Schweiz in internationalen Finanz-, Steuerund Währungsfragen gegenüber dem Ausland.
 5
 
 2
@@ -189,9 +191,7 @@ Gemeinsame Bestimmungen für die Verwaltungseinheiten
 
 Verwaltungseinheiten des Departementes als Richtschnur bei der Erfüllung ihrer
 Aufgaben und bei der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.8
-2 Im
-
-Bereich ihrer Aufgaben und im Rahmen der aussenpolitischen Ziele der
+2 Im Bereich ihrer Aufgaben und im Rahmen der aussenpolitischen Ziele der
 Schweiz vertreten die Verwaltungseinheiten in Zusammenarbeit mit dem EDA, dem
 EVD (Aussenwirtschaft) und gegebenenfalls mit anderen Departementen und deren
 Verwaltungseinheiten die Interessen der Schweiz gegenüber dem Ausland.
@@ -235,24 +235,48 @@ Departement die Führungsrolle in der Kommunikation, Informationsbeschaffung und
 
 d.
 
-Es stellt Logistikdienste bereit und koordiniert die Ressourcenbedürfnisse
-im Departement.
+Es stellt Logistikdienste bereit und koordiniert die Ressourcenbedürfnisse im
+Departement.
 
 e.
 
 Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf
 Departementsstufe.
 
-Art. 8
+Art. 89
 
-Informatik-Strategieorgan Bund
+Informatikstrategieorgan des Bundes (ISB)
 
-1 Die Aufgaben des Informatik-Strategieorgans Bund (ISB) sind in der Bundesin-
+1 Das Informatikstrategieorgan des Bundes (ISB) hat namentlich folgende Aufga-
 
-formatikverordnung vom 23. Februar 20009 (BinfV) und den zugehörigen Weisungen des Bundesrates geregelt.
-2 Das ISB vertritt den Bund in Organisationen, die sich mit strategischen Fragen der
+ben:
+a.
 
-Informatik befassen.
+Es erarbeitet und kommuniziert Strategien, Architekturen, Standards und
+Methoden im Bereich des Einsatzes der Informations- und Kommunikationstechnik (IKT).
+
+b.
+
+Es initialisiert und koordiniert Strategien und Massnahmen der Informationssicherung in der Schweiz.
+
+2 Es arbeitet in seinem Aufgabenbereich mit den Kantonen, mit Organisationen, der
+Wirtschaft und mit ausländischen Partnern zusammen und vertritt den Bund in entsprechenden Organisationen.
+3 Die Aufgaben des ISB als Stabsorgan des Informatikrates des Bundes sind in der
+Bundesinformatikverordnung vom 26. September 200310 geregelt.
+4 Das ISB stellt den Informatiksicherheitsbeauftragten oder die Informatiksicherheitsbeauftragte des Bundes.
+
+9
+10
+
+4
+
+Fassung gemäss Anhang Ziff. II 1 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
+SR 172.010.58
+
+Organisationsverordnung für das EFD
+
+172.215.1
 
 2. Abschnitt: Eidgenössische Finanzverwaltung
 Art. 9
@@ -260,10 +284,6 @@ Art. 9
 Ziele und Funktionen
 
 1 Die Eidgenössische Finanzverwaltung (EFV) verfolgt folgende Ziele:
-
-9
-
-4
 
 a.
 
@@ -279,12 +299,6 @@ c.
 
 Sie sorgt mit einem modernen Tresoreriemanagement für die ständige Zahlungsbereitschaft des Bundes und sichert diesem eine bevorzugte Stellung
 am Geld- und Kapitalmarkt.
-
-SR 172.010.58
-
-Organisationsverordnung für das EFD
-
-172.215.1
 
 d.
 
@@ -322,13 +336,15 @@ Sie besorgt die Geldbeschaffung und -anlage des Bundes.
 
 b.
 
-Sie erarbeitet und vollzieht die Erlasse über den bundesstaatlichen Finanzausgleich10 und erstellt die Finanzstatistik.
+Sie erarbeitet und vollzieht die Erlasse über den bundesstaatlichen Finanzausgleich11 und erstellt die Finanzstatistik.
 
 c.
 
 Sie pflegt die Beziehungen des Bundes zur Schweizerischen Nationalbank.
 
 2 Der EFV unterstellt sind:
+
+11
 
 a.
 
@@ -346,9 +362,16 @@ d.
 
 die IV-Stelle für Versicherte im Ausland.
 
-3 Die Organisation und die Aufgaben der Dienststellen nach Absatz 2 werden be-
+SR 613.1, 613.11, 613.12, 613.13, 613.14
 
-sonders geregelt.
+5
+
+172.215.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+3 Die Organisation und die Aufgaben der Dienststellen nach Absatz 2 werden besonders geregelt.
+
 Art. 11
 
 Besondere Bestimmungen
@@ -359,19 +382,7 @@ wicklung in der Bundesverwaltung. Sie erlässt die dazu erforderlichen Weisungen
 2 Zur Rechnungsführung nach Absatz 1 gehört auch das betriebliche Rechnungswe-
 
 sen, insbesondere jenes der mit Leistungsaufträgen geführten Verwaltungsbereiche
-(Art. 38a Finanzhaushaltgesetz vom 6. Okt. 198911).
-
-10
-11
-
-SR 613.1, 613.11, 613.12, 613.13, 613.14
-SR 611.0
-
-5
-
-172.215.1
-
-Bundeskanzlei und eidgenössische Departemente
+(Art. 38a Finanzhaushaltgesetz vom 6. Okt. 198912).
 
 3. Abschnitt: Eidgenössisches Personalamt
 Art. 12
@@ -400,7 +411,8 @@ d.
 Es sorgt durch Koordination und Beratung dafür, dass die Personalpolitik
 kohärent und qualitätsbewusst umgesetzt wird und dass wirtschaftliche Arbeitsweisen und Reformen zielorientiert gefördert werden.
 
-2 Zur Verfolgung seiner Ziele nimmt das EPA insbesondere folgende Funktionen wahr:
+2 Zur Verfolgung seiner Ziele nimmt das EPA insbesondere folgende Funktionen
+wahr:
 
 a.
 
@@ -418,19 +430,27 @@ Es koordiniert die Beziehungen zu den Sozialpartnern.
 3 Dem
 
 EPA administrativ zugewiesen ist die Organisationseinheit der Senior
-Beratenden nach der Verordnung vom 28. Mai 200312 über die interne Beratung
-durch erfahrene Kader der Bundesverwaltung.13
-
+Beratenden nach der Verordnung vom 28. Mai 200313 über die interne Beratung
+durch erfahrene Kader der Bundesverwaltung.14
 Art. 13
 
 Besondere Aufgaben
 
 Das EPA hat folgende besondere Aufgaben:
-
 12
 13
+14
 
 6
+
+SR 611.0
+SR 172.010.421
+Eingefügt durch Art. 19 der V vom 28. Mai 2003 über die interne Beratung durch
+erfahrene Kader der Bundesverwaltung, in Kraft seit 1. Juli 2003 (SR 172.010.421).
+
+Organisationsverordnung für das EFD
+
+172.215.1
 
 a.
 
@@ -451,14 +471,6 @@ d.
 Es unterstützt die Departemente und die Bundeskanzlei durch die Bereitstellung personalpolitischer Instrumente, bietet Ausbildung und Beratung
 zur Personal-, Führungs- und Organisationspolitik an und sorgt für die Information des Personals.
 
-SR 172.010.421
-Eingefügt durch Art. 19 der V vom 28. Mai 2003 über die interne Beratung durch
-erfahrene Kader der Bundesverwaltung, in Kraft seit 1. Juli 2003 (SR 172.010.421).
-
-Organisationsverordnung für das EFD
-
-172.215.1
-
 e.
 
 Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und
@@ -468,7 +480,7 @@ f.
 
 Es führt eine Personal- und Sozialberatung.
 
-4. Abschnitt:14 ...
+4. Abschnitt:15 ...
 Art. 14–16
 
 5. Abschnitt: Eidgenössische Steuerverwaltung
@@ -500,8 +512,18 @@ Besondere Aufgaben
 Die ESTV hat folgende besondere Aufgaben:
 a.
 
+15
+
 Sie handelt Staatsverträge zur Vermeidung der Doppelbesteuerung aus und
 vollzieht sie.
+
+Aufgehoben durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
+
+7
+
+172.215.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 b.
 
@@ -518,16 +540,6 @@ Ziele und Funktionen
 
 1 Die Eidgenössische Zollverwaltung (EZV) verfolgt folgende Ziele:
 
-14
-
-Aufgehoben durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
-
-7
-
-172.215.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 a.
 
 Sie beschafft dem Bund einen namhaften Teil der zur Finanzierung seiner
@@ -538,8 +550,8 @@ b.
 Sie verhütet und bekämpft illegale Handlungen im Grenzraum und trägt damit zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung bei.
 
 2 Zur Verfolgung ihrer Ziele nimmt die EZV insbesondere folgende Funktionen
-
 wahr:
+
 a.
 
 Sie überwacht den Personen- und Warenverkehr über die Zollgrenze.
@@ -564,75 +576,98 @@ Zollkreise
 2 Die Festlegung der Zollkreise ist Sache des Departements.
 
 7. Abschnitt: Bundesamt für Informatik und Telekommunikation
-Art. 21
+Art. 2116
 
-Ziele und Funktionen
+Ziele
 
-1 Das Bundesamt für Informatik und Telekommunikation (BIT) verfolgt folgende
-
+Das Bundesamt für Informatik und Telekommunikation (BIT) verfolgt folgende
 Ziele:
-a.
 
-Es richtet sein Angebot auf die Bedürfnisse der Leistungsbezüger (Kunden)
-aus.
-
-b.
-
-Es gewährleistet die erforderliche Sicherheit für Informatikmittel und Daten.
-
-c.
-
-Es setzt die verfügbaren Mittel wirtschaftlich und wirksam ein.
-
-d.
-
-Es schafft Kostentransparenz und erbringt Informatik-Leistungen zu konkurrenzfähigen Konditionen.
-
-2 Zur
-
-Verfolgung seiner Ziele nimmt das BIT insbesondere folgende Funktionen
-
-wahr:
+16
 
 8
 
 a.
 
-Es berücksichtigt die Technologieentwicklung am Markt.
+Es erbringt Informatik- und Telekommunikationsleistungen zur Unterstützung der Geschäftsprozesse in der Bundesverwaltung.
 
 b.
 
-Es pflegt die Kontakte mit den Kunden, dem ISB, anderen Leistungserbringern, Herstellern, Lieferanten und den Kantonen.
+Es richtet sein Angebot auf die Bedürfnisse der Leistungsbezüger (Kunden)
+aus.
 
 c.
+
+Es gewährleistet die erforderliche Sicherheit für Informatikmittel und Daten.
+
+d.
+
+Es setzt die verfügbaren Mittel wirtschaftlich und wirksam ein.
+
+Fassung gemäss Anhang Ziff. II 1 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
+
+Organisationsverordnung für das EFD
+
+e.
+
+172.215.1
+
+Es schafft Kostentransparenz und erbringt seine Leistungen zu konkurrenzfähigen Konditionen.
+
+Art. 2217
+
+Besondere Aufgaben
+
+1 Das BIT hat insbesondere folgende Aufgaben:
+
+a.
+
+Es plant, stellt bereit, betreibt und unterhält die zivile Daten- und Sprachkommunikation.
+
+b.
+
+Es plant, stellt bereit, betreibt und unterhält Querschnittsanwendungen.
+
+c.
+
+Es erbringt umfassende Informatikdienstleistungen in Informatikkompetenzzentren (Beratung, Konzeption, Realisierung, Betrieb und Support), insbesondere in den Bereichen SAP und Internet.
+
+d.
+
+Es organisiert Kurse im Rahmen der Informatikausbildung.
+
+e.
+
+Es stellt die bundesweite technische Interoperabilität in der Bürokommunikation sicher.
+
+f.
+
+Es erbringt Querschnittsleistungen im Bereich der operativen Sicherheit.
+
+g.
+
+Es betreibt Katastrophenvorsorge und stellt den Betrieb von Notrechenzentren hoher und mittlerer Verfügbarkeit für die Bundesverwaltung sicher.
+
+h.
 
 Es vertritt den Bund und das Departement in Organisationen, die sich mit
 Fragen der Informatik-Leistungserbringung befassen.
 
-Organisationsverordnung für das EFD
+2 Es ist der interne Leistungserbringer für das Departement und die Bundeskanzlei.
+3 Es
 
-Art. 22
+kann seine Leistungen auch Kantonen und bundesnahen Institutionen mit
+öffentlicher Zweckbestimmung anbieten.
+4 Es
 
-172.215.1
+arbeitet in seinem Aufgabenbereich mit den Informatikorganisationen der
+Kantone und anderer öffentlicher Verwaltungen zusammen.
+5 Bei
 
-Besondere Aufgaben
-
-1 Die Aufgaben des BIT sind in der BinfV15 und den dazugehörigen Weisungen des
-
-Bundesrates geregelt.
-2 Das BIT hat insbesondere folgende Aufgaben:
-
-a.
-
-Es erbringt die überdepartementalen Querschnittsleistungen.
-
-b.
-
-Es ist der Leistungserbringer für das EFD und die Bundeskanzlei.
-
-3 Zur Erfüllung der Aufgabe nach Absatz 2 Buchstabe a betreibt das BIT Informatik-
-
-Kompetenzzentren, insbesondere im Bereich von SAP und Internet.
+Nachweis höherer Wirtschaftlichkeit (besseres Preis-Leistungs-Verhältnis)
+oder bei der Bestimmung einer neuen Querschnittsleistung kann der Informatikrat
+des Bundes die betreffende Querschnittsleistung neu zuweisen.
 
 8. Abschnitt: Bundesamt für Bauten und Logistik
 Art. 23
@@ -640,6 +675,8 @@ Art. 23
 Ziele und Funktionen
 
 1 Das Bundesamt für Bauten und Logistik (BBL) verfolgt folgende Ziele:
+
+17
 
 a.
 
@@ -649,6 +686,15 @@ b.
 
 Es deckt Bedürfnisse der Bundesverwaltung und der Armee im Bereich der
 Logistik.
+
+Fassung gemäss Anhang Ziff. II 1 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
+
+9
+
+172.215.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 c.
 
@@ -660,7 +706,8 @@ d.
 Es versorgt die Öffentlichkeit mit amtlichen und aktuellen Publikationen der
 Bundesverwaltung.
 
-2 Zur Verfolgung seiner Ziele nimmt das BBL insbesondere folgende Funktionen wahr:
+2 Zur Verfolgung seiner Ziele nimmt das BBL insbesondere folgende Funktionen
+wahr:
 
 a.
 
@@ -676,21 +723,9 @@ Art. 24
 Besondere Aufgaben
 
 Die besonderen Aufgaben des BBL sind in der Verordnung vom 14. Dezember
-199816 über das Immobilienmanagement und die Logistik des Bundes geregelt.
+199818 über das Immobilienmanagement und die Logistik des Bundes geregelt.
 
-15
-16
-
-SR 172.010.58
-SR 172.010.21
-
-9
-
-172.215.1
-
-Bundeskanzlei und eidgenössische Departemente
-
-9. Abschnitt:17 Bundesamt für Privatversicherungen
+9. Abschnitt:19 Bundesamt für Privatversicherungen
 Art. 24a
 
 Ziele und Funktionen
@@ -717,6 +752,11 @@ privaten Versicherungswesens hin.
 
 2 Zur Verfolgung dieser Ziele nimmt das BPV folgende Funktionen wahr:
 
+18
+19
+
+10
+
 a.
 
 Es ist Aufsichtsbehörde über die privaten Versicherungseinrichtungen.
@@ -730,7 +770,14 @@ Es erarbeitet die rechtlichen Grundlagen für die Versicherungsaufsicht und
 für den Versicherungsvertrag. Dabei trägt es den Bedürfnissen der Gesellschaft, insbesondere der Versicherten und der Versicherungswirtschaft,
 gebührend Rechnung.
 
+SR 172.010.21
+Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
+
+Organisationsverordnung für das EFD
+
 c.
+
+172.215.1
 
 Es verfolgt die nationale und internationale Entwicklung auf den Gebieten
 der Versicherungsaufsicht und des Versicherungsvertrages und sorgt für
@@ -741,11 +788,6 @@ Art. 24b
 Besondere Aufgaben
 
 Das BPV nimmt neben seinen Kernfunktionen folgende Aufgaben wahr:
-
-17
-
-10
-
 a.
 
 Es veröffentlicht jährlich einen Bericht über die Ergebnisse der privaten
@@ -763,14 +805,8 @@ im Bereich der Privatversicherungen und veröffentlicht diese periodisch.
 
 d.
 
-Es vertritt die Schweiz in der Internationalen Vereinigung der Versicherungsaufseher und wirkt mit bei der Erarbeitung internationaler Standards
-im Bereich der Versicherungsaufsicht.
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
-
-Organisationsverordnung für das EFD
-
-172.215.1
+Es vertritt die Schweiz in der Internationalen Vereinigung der Versicherungsaufseher und wirkt mit bei der Erarbeitung internationaler Standards im
+Bereich der Versicherungsaufsicht.
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
 1. Abschnitt: Eidgenössische Alkoholverwaltung
@@ -800,7 +836,7 @@ des Jugendschutzes.
 
 b.
 
-Sie trennt die Märkte für Alkohol zu Konsum- und zu industriellen Zwecken.
+Sie trennt die Märkte für Alkohol zu Konsum- und zu industriellen Zwekken.
 
 c.
 
@@ -815,15 +851,19 @@ a.
 
 Sie fördert die Zusammenarbeit mit den Kantonen und der Wirtschaft in
 Fragen des Handels und der Werbung im Spirituosenbereich.
+11
+
+172.215.1
 
 b.
+
+Art. 27
+
+Bundeskanzlei und eidgenössische Departemente
 
 Sie stellt den öffentlichen Verwaltungen und der Wirtschaft Grundlagen und
 Informationen für die Qualitätsförderung und -sicherung gebrannter Wasser
 zur Verfügung.
-
-Art. 27
-
 Besondere Bestimmungen
 
 Für den Handel mit hochgradigem Alkohol führt die EAV das Profitcenter alcosuisse als eine ihr unterstellte Verwaltungseinheit.
@@ -844,15 +884,11 @@ den Bundesrat in seiner Aufsicht über die Verwaltung;
 b.
 
 das Parlament in seiner Oberaufsicht über Verwaltung und Rechtspflege.
-11
 
-172.215.1
+2 Mit der Prüfung des Finanzhaushaltes auf allen Stufen des Vollzuges des Voran-
 
-Bundeskanzlei und eidgenössische Departemente
-
-2 Mit der Prüfung des Finanzhaushaltes auf allen Stufen des Vollzuges des Voranschlags sorgt die EFK für ein ordnungsmässiges, rechtmässiges und wirtschaftliches
+schlags sorgt die EFK für ein ordnungsmässiges, rechtmässiges und wirtschaftliches
 Finanzgebaren in dem ihr gesetzlich zugewiesenen Kontrollbereich.
-
 Art. 29
 
 Besondere Bestimmungen
@@ -863,14 +899,24 @@ zu Handen des Bundesrates abgeben.
 3. Abschnitt: Eidgenössische Bankenkommission
 Art. 30
 Die Eidgenössische Bankenkommission (EBK) beaufsichtigt nach Massgabe der
-Spezialgesetze18 selbstständig die Banken, Börsen und Effektenhändler, die Offenlegung bedeutender Beteiligungen, die öffentlichen Kaufangebote, die Anlagefonds
+Spezialgesetze20 selbstständig die Banken, Börsen und Effektenhändler, die Offenlegung bedeutender Beteiligungen, die öffentlichen Kaufangebote, die Anlagefonds
 und das Pfandbriefwesen.
 
-4. Abschnitt:19 Pensionskasse des Bundes PUBLICA
+20
+
+12
+
+SR 211.423.4, 951.31, 952.0, 954.1
+
+Organisationsverordnung für das EFD
+
+172.215.1
+
+4. Abschnitt:21 Pensionskasse des Bundes PUBLICA
 Art. 30a
 1 Die Pensionskasse des Bundes PUBLICA führt für ihre Mitglieder die berufliche
 
-Vorsorge nach dem Bundesgesetz vom 23. Juni 200020 über die Pensionskasse des
+Vorsorge nach dem Bundesgesetz vom 23. Juni 200022 über die Pensionskasse des
 Bundes (PKB-Gesetz) durch.
 2 Sie erfüllt weitere ihr nach Artikel 8 Absatz 4 des PKB-Gesetzes vom Bundesrat
 
@@ -882,89 +928,56 @@ Art. 31
 Geschäftsordnung
 
 Das Departement erlässt nach Artikel 29 RVOV eine Geschäftsordnung.
-
-18
-19
-20
-
-12
-
-SR 211.423.4, 951.31, 952.0, 954.1
-Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
-SR 172.222.0
-
-Organisationsverordnung für das EFD
-
 Art. 32
-
-172.215.1
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
-
-die Verordnung vom 9. Mai 197921 über die Aufgaben der Departemente,
-Gruppen und Ämter;
-
-b.
-
-die Verordnung vom 16. Februar 198322 über Änderungen von Erlassen im
-Zusammenhang mit der Neugliederung der Bundesverwaltung;
-
-c.
-
-die Delegationsverordnung vom 28. März 199023;
-
-d.
-
-der Bundesratsbeschluss vom 13. Oktober 195124 betreffend Aufhebung von
-Zuständigkeiten der Verwaltungsabteilungen zum Erlass allgemein verpflichtender Vorschriften;
-
-e.
-
-der Bundesratsbeschluss vom 30. Oktober 197525 über die Organisation der
-Eidgenössischen Versicherungskasse im Eidgenössischen Finanz- und Zolldepartement;
-
-f.
-
-der Bundesratsbeschluss vom 2. April 196926 über die Organisation der Eidgenössischen Steuerverwaltung;
-
-g.
-
-die Verordnung vom 8. November 194627 über die Organisation der Zollverwaltung;
-
-h.
-
-die Verordnung vom 31. August 199428 über die Zollkreiseinteilung;
-
-i.
-
-die Verordnung vom 21. August 196229 über die Berechnung, die Ausführung und den Unterhalt der der Aufsicht des Bundes unterstellten Bauten
-(Baunormen-Verordnung).
-
-Art. 33
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Erlasse werden wie folgt geändert:
-1. Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199830
-Anhang
-...
 
 21
-
 22
 23
+
 24
 25
 26
 27
 28
-29
-30
 
+a.
+
+die Verordnung vom 9. Mai 197923 über die Aufgaben der Departemente,
+Gruppen und Ämter;
+
+b.
+
+die Verordnung vom 16. Februar 198324 über Änderungen von Erlassen im
+Zusammenhang mit der Neugliederung der Bundesverwaltung;
+
+c.
+
+die Delegationsverordnung vom 28. März 199025;
+
+d.
+
+der Bundesratsbeschluss vom 13. Oktober 195126 betreffend Aufhebung von
+Zuständigkeiten der Verwaltungsabteilungen zum Erlass allgemein verpflichtender Vorschriften;
+
+e.
+
+der Bundesratsbeschluss vom 30. Oktober 197527 über die Organisation der
+Eidgenössischen Versicherungskasse im Eidgenössischen Finanz- und Zolldepartement;
+
+f.
+
+der Bundesratsbeschluss vom 2. April 196928 über die Organisation der Eidgenössischen Steuerverwaltung;
+
+g.
+
+die Verordnung vom 8. November 194629 über die Organisation der Zollverwaltung;
+
+Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
+SR 172.222.0
 [AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
 Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang
 Ziff. 3 291 Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1]
@@ -974,10 +987,6 @@ Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2]
 [AS 1951 968]
 [AS 1975 2301]
 [AS 1969 349]
-[BS 1 412; AS 1957 499, 1996 2243 Ziff. I 41]
-[AS 1994 1068]
-[AS 1962 900, 1997 2779]
-SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 13
 
@@ -985,10 +994,28 @@ SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erla
 
 Bundeskanzlei und eidgenössische Departemente
 
-2. Finanzhaushaltverordnung vom 11. Juni 199031
+h.
+
+die Verordnung vom 31. August 199430 über die Zollkreiseinteilung;
+
+i.
+
+die Verordnung vom 21. August 196231 über die Berechnung, die Ausführung und den Unterhalt der der Aufsicht des Bundes unterstellten Bauten
+(Baunormen-Verordnung).
+
+Art. 33
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert:
+1. Regierungs- und Verwaltungsorganisationsverordnung vom
+25. November 199832
+Anhang
+...
+2. Finanzhaushaltverordnung vom 11. Juni 199033
 Art. 14 Abs. 2
 ...
-3. Verordnung vom 10. Juli 192632 zum Zollgesetz
+3. Verordnung vom 10. Juli 192634 zum Zollgesetz
 Art. 3 Abs. 2, 2bis und 2ter
 ...
 Art. 34
@@ -997,10 +1024,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
+29
+30
 31
 32
+33
+34
 
 14
 
+[BS 1 412; AS 1957 499, 1996 2243 Ziff. I 41]
+[AS 1994 1068]
+[AS 1962 900, 1997 2779]
+SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 611.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 631.01
+SR 631.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
