@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordonnance du DDPS du 28 novembre 2003 sur l'organisation de l'armée (OOA-DDPS)"
 short: "OOA-DDPS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.111
 
 (OOA-DDPS)
-du 28 novembre 2003 (Etat le 22 décembre 2003)
+du 28 novembre 2003 (Etat le 28 décembre 2004)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -126,6 +126,7 @@ Appendices5
 5
 
 Les appendices 1 à 3 et leurs modifications ne sont pas publiés dans le RO.
+(voir RO 2004 5385).
 
 3
 
