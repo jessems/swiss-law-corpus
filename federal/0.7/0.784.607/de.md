@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Übereinkommen vom 3. September 1976 über die Internationale Organisation für mobile Satellitenkommunikation (mit Anhang und Betriebsvereinbarung samt Anhang)"
 lang: "de"
-version: "1994-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19941209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19941209-de-pdf-a.pdf"
+version: "1997-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19970626/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19970626-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ format: "pdf"
 0.784.607
 
 Übereinkommen
-über die Internationale Organisation für
-mobile Satellitenkommunikation (Inmarsat)2
+über die Internationale Fernmeldesatelliten-Organisation
+für die Seeschifffahrt (INMARSAT)
 Abgeschlossen in London am 3. September 1976
-Von der Bundesversammlung genehmigt am 16. Dezember 19883
+Von der Bundesversammlung genehmigt am 16. Dezember 19882
 Schweizerische Beitrittsurkunde hinterlegt am 17. Mai 1989
 In Kraft getreten für die Schweiz am 17. Mai 1989
 
@@ -27,11 +27,11 @@ Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht des in der Entschliessung 1721 (XVI) der Generalversammlung der
 Vereinten Nationen niedergelegten Grundsatzes, dass Nachrichtenverbindungen
 durch Satelliten so bald wie möglich allen Völkern auf der Grundlage der Nichtdiskriminierung weltweit zur Verfügung stehen sollen,
-in Anbetracht der einschlägigen Bestimmungen des am 27. Januar 19674 geschlossenen Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei
+in Anbetracht der einschlägigen Bestimmungen des am 27. Januar 19673 geschlossenen Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei
 der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper, insbesondere des Artikels I, der besagt, dass der Weltraum zum
 Vorteil und im Interesse aller Länder genutzt werden soll,
 im Hinblick darauf, dass der Welthandel auf den Transport auf dem See-, Luft- und
-Landweg angewiesen ist,5
+Landweg angewiesen ist,4
 in dem Bewusstsein, dass durch den Einsatz von Satelliten die Seenot- und Sicherheitsfunksysteme sowie die Nachrichtenverbindungen zwischen Schiffen, zwischen
 Schiffen und ihrer Geschäftsleitung und zwischen Besatzung oder Fahrgästen an
 Bord und Personen an Land erheblich verbessert werden können,
@@ -45,14 +45,12 @@ AS 1989 1926
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
-Fassung gemäss Änd. der Inmarsat-Versammlung vom 9. Dez. 1994 (AS 2007 3949).
-3
 AS 1989 1925
-4
+3
 SR 0.790
-5
-Fassung gemäss Änd. der Inmarsat-Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+4
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
 
 1
 
@@ -62,7 +60,7 @@ Fernmeldeverkehr
 
 in Bekräftigung der Tatsache, dass ein Seefunksatellitensystem zum Nutzen aller
 Staaten auch für den Flugfunkdienst, den beweglichen Landfunkdienst sowie den
-Funkverkehr auf Gewässern, die nicht Teil der Meeresumwelt sind, offen ist,6
+Funkverkehr auf Gewässern, die nicht Teil der Meeresumwelt sind, offen ist,5
 sind wie folgt übereingekommen:
 Art. 1
 
@@ -71,7 +69,7 @@ Begriffsbestimmungen
 In diesem Übereinkommen haben die nachstehenden Ausdrücke folgende Bedeutung:
 a)
 
-«Betriebsvereinbarung» bezeichnet die Betriebsvereinbarung über die Internationale Organisation für mobile Satellitenkommunikation (Inmarsat)7 einschliesslich ihres Anhangs;
+«Betriebsvereinbarung» bezeichnet die Betriebsvereinbarung über die Internationale Fernmeldesatelliten-Organisation für die Seeschifffahrt (INMARSAT) einschliesslich ihres Anhangs;
 
 b)
 
@@ -90,58 +88,56 @@ erforderlichen Bahnverfolgungs-, Telemetrie-, Befehls-, Steuerungs-, Überwachun
 
 e)
 
-«Inmarsat8-Weltraumsegment» bezeichnet das der Inmarsat gehörende oder
-von ihr gemietete Weltraumsegment;
+«INMARSAT-Weltraumsegment» bezeichnet das der INMARSAT gehörende oder von ihr gemietete Weltraumsegment;
 
-f)9 «Schiff» bezeichnet Wasserfahrzeuge jeder Art, die in der Meeresumwelt
+f)6 «Schiff» bezeichnet Wasserfahrzeuge jeder Art, die in der Meeresumwelt
 oder auf Gewässern, die nicht Teil der Meeresumwelt sind, betrieben werden. Der Ausdruck umfasst unter anderem Fahrzeuge mit dynamischem Auftrieb, Unterwassergerät, schwimmendes Gerät und Plattformen ohne dauernde Verankerung;
 g)
 
 «Vermögenswert» bezeichnet alles, was Eigentum sein kann, einschliesslich
 vertraglicher Rechte;
 
-h)10 «Luftfahrzeug» bezeichnet jede Maschine, die sich infolge anderer Reaktionen der Luft als jener auf die Erdoberfläche in der Atmosphäre halten kann;
+h)7 «Luftfahrzeug» bezeichnet jede Maschine, die sich infolge anderer Reaktionen der Luft als jener auf die Erdoberfläche in der Atmosphäre halten kann;
+i)8
+
+5
 
 6
-
 7
 8
-9
-10
 
 2
 
-Von der Inmarsat -Versammlung am 16. Oktober 1985 eingefügt. Fassung gemäss Änd.
-der Inmarsat-Versammlung vom 19. Jan. 1989, für die Schweiz in Kraft getreten am 26.
-Juni 1997
+«Bewegliche Erdfunkstelle» bezeichnet eine Erdfunkstelle des beweglichen
+Funkdienstes über Satelliten, die dazu bestimmt ist, während der Bewegung
+oder während des Haltens an beliebigen Orten betrieben zu werden;
+
+Von der INMARSAT-Versammlung am 16. Oktober 1985 eingefügt. Fassung gemäss
+Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die Schweiz in Kraft getreten am 26. Juni 1997
 (AS 2007 3365).
-Wortlaut gemäss Änd. der Inmarsat-Versammlung am 9. Dez. 1994 (AS 2007 3949). Die
-Anpassung wurde im ganzen Text vorgenommen.
-Wortlaut gemäss Änd. der Inmarsat-Versammlung am 9. Dez. 1994 (AS 2007 3949). Die
-Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Änd. der Inmarsat-Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Von der Inmarsat-Versammlung am 16. Oktober 1985 eingefügt, in Kraft getreten am 13.
-Oktober 1989.
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Von der INMARSAT-Versammlung am 16. Oktober 1985 eingefügt, in Kraft getreten am
+13. Oktober 1989.
+Eingefügt durch Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
-i)11 «Bewegliche Erdfunkstelle» bezeichnet eine Erdfunkstelle des beweglichen
-Funkdienstes über Satelliten, die dazu bestimmt ist, während der Bewegung
-oder während des Haltens an beliebigen Orten betrieben zu werden;
-j)12 «Land-Erdfunkstelle» bezeichnet eine Erdfunkstelle des festen Funkdienstes
+j)9
+
+Art. 2
+
+«Land-Erdfunkstelle» bezeichnet eine Erdfunkstelle des festen Funkdienstes
 über Satelliten oder in bestimmten Fällen des beweglichen Funkdienstes
 über Satelliten, die sich an einem bestimmten festen Punkt oder innerhalb
 eines bestimmten Bereichs an Land befindet und der Bereitstellung einer
 Speiseverbindung für den beweglichen Funkdienst über Satelliten dient.
-Art. 2
+Gründung der INMARSAT
 
-Gründung der Inmarsat
-
-1) Die Internationale Organisation für mobile Satellitenkommunikation (Inmarsat),
-im Folgenden als «Organisation» bezeichnet, wird hiermit gegründet.
+1) Die Internationale Fernmeldesatelliten-Organisation (INMARSAT), im Folgenden als «Organisation» bezeichnet, wird hiermit gegründet.
 2) Die Betriebsvereinbarung wird gemäss diesem Übereinkommen geschlossen und
 wird gleichzeitig damit zur Unterzeichnung aufgelegt.
 3) Jede Vertragspartei unterzeichnet die Betriebsvereinbarung oder bestimmt einen
@@ -160,29 +156,28 @@ soweit möglich, des Flugfunk- und des beweglichen Landfunkverkehrs und des
 Funkverkehrs auf Gewässern, die nicht Teil der Meeresumwelt sind, erforderliche
 Weltraumsegment zur Verfügung zu stellen und dadurch zur Verbesserung der Notund Sicherheitsfunkverbindungen zum Schutz des menschlichen Lebens, der Funkverbindungen für Luftverkehrsdienste, der Leistungsfähigkeit und der Lenkung des
 Transports auf dem See-, Luft- und Landweg, der öffentlichen Seefunk-, Flugfunkund anderer beweglicher Dienste für den öffentlichen Nachrichtenaustausch sowie
-im Bereich Funkortung beizutragen.13
+im Bereich Funkortung beizutragen.10
+2) Die Organisation ist bestrebt, alle Gebiete zu versorgen, in denen ein Bedarf an
+Verbindungen für Seefunk, Flugfunk und andere bewegliche Funkdienste besteht.11
+3) Die Organisation wird nur für friedliche Zwecke tätig.
 
+9
+10
 11
-12
-13
 
-Eingefügt durch Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Eingefügt durch Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Eingefügt durch Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
 
 3
 
 0.784.607
+Art. 4
 
 Fernmeldeverkehr
-
-2) Die Organisation ist bestrebt, alle Gebiete zu versorgen, in denen ein Bedarf an
-Verbindungen für Seefunk, Flugfunk und andere bewegliche Funkdienste besteht.14
-3) Die Organisation wird nur für friedliche Zwecke tätig.
-Art. 4
 
 Beziehungen zwischen einer Vertragspartei
 und dem von ihr bestimmten Rechtsträger
@@ -227,84 +222,78 @@ Art. 6
 Bereitstellung des Weltraumsegments
 
 Die Organisation kann Eigentümer des Weltraumsegments sein oder es mieten.
-
-14
-
-4
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-0.784.607
-
-Inmarsat
-
 Art. 7
 
 Zugang zum Weltraumsegments
 
-1) Das Inmarsat-Weltraumsegment kann zu den vom Rat festzulegenden
+1) Das INMARSAT-Weltraumsegment kann zu den vom Rat festzulegenden
 Bedingungen von Schiffen und Luftfahrzeugen aller Staaten sowie beweglichen
 Erdfunkstellen an Land benutzt werden. Bei der Festlegung der Bedingungen
 behandelt der Rat keine Schiffe, Luftfahrzeuge oder bewegliche Erdfunkstellen an
-Land unterschiedlich aufgrund ihrer Staatszugehörigkeit.15
-2) Der Rat kann den Zugang zu dem Inmarsat-Weltraumsegment für Erdfunkstellen
-genehmigen, die sich auf Konstruktionen befinden, die in der Meeresumwelt betrieben werden und keine Schiffe sind, sowie für bewegliche Erdfunkstellen, die an
-festen Standorten an Land installiert sind, sofern und solange der Betrieb dieser
+Land unterschiedlich aufgrund ihrer Staatszugehörigkeit.12
+2) Der Rat kann den Zugang zu dem INMARSAT-Weltraumsegment für Erdfunkstellen genehmigen, die sich auf Konstruktionen befinden, die in der Meeresumwelt
+12
+
+4
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+0.784.607
+
+INMARSAT
+
+betrieben werden und keine Schiffe sind, sowie für bewegliche Erdfunkstellen, die
+an festen Standorten an Land installiert sind, sofern und solange der Betrieb dieser
 Erdfunkstellen keine wesentlichen negativen Auswirkungen auf die Bereitstellung
-beweglicher Funkdienste über Satelliten hat.16
-3) Erdefunkstellen an Land, die über das Inmarsat-Weltraumsegment Verbindung
-halten, müssen sich auf dem der Hoheitsgewalt einer Vertragspartei unterstehenden
-Landgebiet befinden und in vollem Umfang Eigentum von Vertragsparteien oder
-ihrer Hoheitsgewalt unterstehenden Rechtsträgern sein. Der Rat kann etwas anderes
-genehmigen, wenn er feststellt, dass dies im Interesse der Organisation liegt.
-4) Die Benutzung des Inmarsat-Weltraumsegments durch bewegliche Erdfunkstellen, die sich auf dem der Hoheitsgewalt eines Staates unterstehenden Landgebiet
+beweglicher Funkdienste über Satelliten hat.13
+3) Erdefunkstellen an Land, die über das INMARSAT-Weltraumsegment Verbindung halten, müssen sich auf dem der Hoheitsgewalt einer Vertragspartei unterstehenden Landgebiet befinden und in vollem Umfang Eigentum von Vertragsparteien
+oder ihrer Hoheitsgewalt unterstehenden Rechtsträgern sein. Der Rat kann etwas
+anderes genehmigen, wenn er feststellt, dass dies im Interesse der Organisation liegt.
+4) Die Benutzung des INMARSAT-Weltraumsegments durch bewegliche Erdfunkstellen, die sich auf dem der Hoheitsgewalt eines Staates unterstehenden Landgebiet
 befinden, unterliegt den Funkverkehrsvorschriften dieses Staates und darf der
-Sicherheit dieses Staates nicht schaden.17
+Sicherheit dieses Staates nicht schaden.14
 Art. 8
 
 Sonstige Weltraumsegmente
 
 1) Eine Vertragspartei notifiziert der Organisation, wenn sie selbst oder eine Person
 in ihrem Hoheitsbereich die Absicht hat, einzeln oder gemeinsam getrennte Weltraumsegmentanlagen bereitzustellen oder in Betrieb zu nehmen, um einen oder alle
-Seefunkzwecke des Inmarsat-Weltraumsegments zu erfüllen, damit die technische
-Vereinbarkeit gewährleistet und eine erhebliche wirtschaftliche Schädigung des
-Inmarsat -Systems vermieden wird.18
+Seefunkzwecke des INMARSAT-Weltraumsegments zu erfüllen, damit die technische Vereinbarkeit gewährleistet und eine erhebliche wirtschaftliche Schädigung des
+INMARSAT-Systems vermieden wird.15
 2) Der Rat äussert seine Ansichten hinsichtlich der technischen Vereinbarkeit in
 Form einer Empfehlung ohne verbindlichen Charakter und übermittelt seine Ansichten hinsichtlich der wirtschaftlichen Schädigung der Versammlung.
-3) Land-Erdfunkstellen, die über das Inmarsat-Weltraumsegment Verbindung
+3) Land-Erdfunkstellen, die über das INMARSAT-Weltraumsegment Verbindung
 halten, müssen sich auf dem der Hoheitsgewalt einer Vertragspartei unterstehenden
 Landgebiet befinden und in vollem Umfang Eigentum von Vertragsparteien oder
-
-15
-16
-17
-18
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Eingefügt durch Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Von der Inmarsat-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am 13.
-Oktober 1989.
-
-5
-
-0.784.607
-
-Fernmeldeverkehr
-
 ihrer Hoheitsgewalt unterstehenden Rechtsträgern sein. Der Rat kann etwas anderes
-genehmigen, wenn er feststellt, dass dies im Interesse der Organisation liegt.19
+genehmigen, wenn er feststellt, dass dies im Interesse der Organisation liegt.16
 4) Die Notifikation nach Absatz 1 einschliesslich der Bereitstellung der entsprechenden technischen Informationen sowie die anschliessenden Konsultationen mit
 der Organisation berücksichtigen die einschlägigen Bestimmungen der Vollzugsordnungen für den Funkdienst der Internationalen Fernmelde-Union.
 5) Dieser Artikel gilt nicht für die Errichtung, den Erwerb, die Benutzung oder die
 Fortführung getrennter Weltraumsegmentanlagen, die für Zwecke der nationalen
 Sicherheit bestimmt sind oder die vor Inkrafttreten dieses Übereinkommens in
 Auftrag gegeben, errichtet, erworben oder benutzt worden sind.
+13
+14
+15
+16
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Eingefügt durch Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Von der INMARSAT-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am
+13. Oktober 1989.
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+5
+
+0.784.607
 Art. 9
+
+Fernmeldeverkehr
 
 Struktur
 
@@ -341,18 +330,6 @@ gelten als nicht an der Abstimmung teilnehmend.
 Zweidrittelmehrheit der anwesenden und an der Abstimmung teilnehmenden Vertragsparteien aufgehoben werden.
 4) Die Versammlung ist beschlussfähig, wenn die Mehrheit der Vertragsparteien auf
 einer Sitzung anwesend ist.
-
-19
-
-6
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-0.784.607
-
-Inmarsat
-
 Art. 12
 
 Versammlung – Aufgaben
@@ -369,9 +346,20 @@ sicherzustellen, dass die Tätigkeiten der Organisation mit diesem Übereinkomme
 Nationen sowie mit jedem anderen Vertrag, durch den die Organisation auf
 Grund ihrer Beschlüsse verpflichtet wird, im Einklang stehen;
 
-c) 20 auf Empfehlung des Rates die Errichtung zusätzlicher Weltraumsegmentanlagen zu genehmigen, deren besonderer oder hauptsächlicher Zweck darin
+c) 17 auf Empfehlung des Rates die Errichtung zusätzlicher Weltraumsegmentanlagen zu genehmigen, deren besonderer oder hauptsächlicher Zweck darin
 besteht, Ortungs- oder Sicherheitsfunkdienste bereitzustellen. Jedoch können
 die Weltraumsegmentanlagen, die für öffentliche Seefunk-, Flugfunk- und
+17
+
+6
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 andere bewegliche Dienste für den öffentlichen Nachrichtenaustausch eingerichtet worden sind, ohne eine solche Genehmigung für Fernmeldeverbindungen für Seenot-, Sicherheits- und Funkortungszwecke verwendet werden;
 d)
 
@@ -412,24 +400,12 @@ Rat – Zusammensetzung
 zusammen:
 a)
 
-20
-
 achtzehn Vertretern derjenigen Unterzeichner oder Gruppen von sonst nicht
 vertretenen Unterzeichnern mit vereinbarter Gruppenvertretung, welche die
 grössten Investitionsanteile an der Organisation haben. Haben eine Unterzeichnergruppe und ein einzelner Unterzeichner gleiche Investitionsanteile,
+so hat der letztere Vorrang. Würde dadurch, dass zwei oder mehr Unterzeichner gleiche Investitionsanteile haben, die Zahl der Vertreter im Rat
+zweiundzwanzig überschreiten, so werden ausnahmsweise alle vertreten;
 
-Fassung gemäss Änd. der Inmarsat-Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-7
-
-0.784.607
-
-Fernmeldeverkehr
-
-so hat der letztere Vorrang. Würde dadurch, dass zwei oder mehr Unterzeichner gleiche Investitionsanteile haben, oder aus dem in Absatz 3 dieses
-Artikels aufgeführten Grund die Zahl der Vertreter im Rat zweiundzwanzig
-überschreiten, so werden ausnahmsweise alle vertreten;21
 b)
 
 vier Vertretern von sonst nicht im Rat vertretenen Unterzeichnern, die von
@@ -441,13 +417,13 @@ stattfindenden Sitzung des Rates wirksam und bleibt bis zur nächsten ordentlich
 
 2) Die Zusammensetzung des Rates wird dadurch, dass er bis zur Besetzung eines
 freien Sitzes nicht vollzählig ist, nicht in Frage gestellt.
-3) Um die Kontinuität der Vertretung im Rat sicherzustellen, ist ein einzelner oder
-eine Gruppe von gemäss Absatz (1)(a) dieses Artikels vertretener(n) Unterzeichner(n) auch dann bis zur nächsten offiziellen jährlichen Neufestlegung der Investitionsanteile einzeln oder als Gruppe vertreten, wenn sich die Zusammensetzung des
-Rates durch das Inkrafttreten der Betriebsvereinbarung für einen neuen Unterzeichner oder durch die Bildung einer neuen Gruppe ändert. Die Vertretung als Teil einer
-Gruppe ist jedoch nicht mehr möglich, wenn diese aufgrund des Austritts eines
-Unterzeichners oder mehrerer Unterzeichner gemäss diesem Artikel nicht mehr im
-Rat vertreten sein kann.22
+
+7
+
+0.784.607
 Art. 14
+
+Fernmeldeverkehr
 
 Rat – Verfahren
 
@@ -463,20 +439,6 @@ entschieden. Die Entscheidung des Vorsitzenden kann mit Zweidrittelmehrheit der
 anwesenden und an der Abstimmung teilnehmenden Vertreter, von denen jeder eine
 Stimme hat, aufgehoben werden. Der Rat kann ein anderes Abstimmungsverfahren
 für die Wahl seiner Amtsträger festlegen.
-21
-22
-
-8
-
-Fassung des letzten Satzes gemäss Art. 2 Bst. a der Änd. der Inmarsat-Versammlung am
-9. Dez. 1994 (AS 2007 3949).
-Fassung gemäss Art. 2 Bst. b der Änd. der Inmarsat-Versammlung am 9. Dez. 1994
-(AS 2007 3949).
-
-0.784.607
-
-Inmarsat
-
 3) a)
 
 Jeder Vertreter hat eine Stimmenzahl, die dem oder den von ihm vertretenen
@@ -501,6 +463,12 @@ iv) Soweit der 25 Prozent übersteigende Investitionsanteil eines Unterzeichners
 Absatz vorgesehenen Verfahren verteilt wird, darf die Stimmenzahl des
 Vertreters, des Unterzeichners 25 Prozent übersteigen.
 
+8
+
+0.784.607
+
+INMARSAT
+
 c)
 
 Soweit ein Unterzeichner beschliesst, seinen überschüssigen Investitionsanteil nicht anderen Unterzeichnern anzubieten, wird die 25 Prozent übersteigende entsprechende Stimmenzahl des Unterzeichners gleichmässig auf
@@ -519,30 +487,26 @@ erforderlich ist, um die Zwecke der Organisation auf möglichst wirtschaftliche,
 wirksame und leistungsfähige Weise im Einklang mit diesem Übereinkommen und
 der Betriebsvereinbarung zu erfüllen. Um diese Verantwortlichkeit wahrzunehmen,
 ist der Rat befugt, alle angemessenen Aufgaben auszuführen. Dies schliesst ein
-9
-
-0.784.607
-
-Fernmeldeverkehr
-
-a)23 die Bestimmung des Bedarfs an Fernmeldeverbindungen für den Seefunk,
+a)18 die Bestimmung des Bedarfs an Fernmeldeverbindungen für den Seefunk,
 Flugfunk und andere bewegliche Fernmeldedienste über Satelliten und der
 Annahme von Zielsetzungen, Plänen, Programmen, Verfahren und Massnahmen für die Planung, die Entwicklung, den Bau, die Errichtung, die
 Übernahme durch Kauf oder Miete, den Betrieb, die Unterhaltung und die
-Benutzung des Inmarsat-Weltraumsegments einschliesslich der Beschaffung
-der für diesen Bedarf erforderlichen Startdienste;
+Benutzung des INMARSAT-Weltraumsegments einschliesslich der Beschaffung der für diesen Bedarf erforderlichen Startdienste;
 b)
 
 die Annahme und Durchführung von Regelungen über die Geschäftsführung, auf Grund deren der Generaldirektor Aufträge für technische und
 betriebliche Aufgaben vergeben soll, wenn dies für die Organisation vorteilhafter ist;
 
-c)24 die Annahme technischer Normen und Verfahren für die Zulassung von
+c)19 die Annahme technischer Normen und Verfahren für die Zulassung von
 Land-Erdfunkstellen, beweglichen Erdfunkstellen und Erdfunkstellen auf
-Konstruktionen in der Meeresumwelt, die Zugang zu dem InmarsatWeltraumsegment haben sollen, und für die Überprüfung und Überwachung
-der Funktion der Erdfunkstellen, die Zugang zu dem Inmarsat-Raumsegment
-haben und es benutzen können. Bei beweglichen Erdfunkstellen sollen die
-technischen Normen so ausführlich sein, dass sie von nationalen Zulassungsbehörden nach Belieben für Zwecke der Typenzulassung verwendet
-werden können;
+Konstruktionen in der Meeresumwelt, die Zugang zu dem INMARSATWeltraumsegment haben sollen, und für die Überprüfung und Überwachung
+der Funktion der Erdfunkstellen, die Zugang zu dem INMARSAT-Raumsegment haben und es benutzen können. Bei beweglichen Erdfunkstellen
+sollen die technischen Normen so ausführlich sein, dass sie von nationalen
+Zulassungsbehörden nach Belieben für Zwecke der Typenzulassung verwendet werden können;
+
+18
+19
+
 d)
 
 die Vorlage von Empfehlungen an die Versammlung nach Artikel 12 Absatz
@@ -552,6 +516,17 @@ e)
 
 die Vorlage regelmässiger Berichte über die Tätigkeit der Organisation einschliesslich der finanziellen Angelegenheiten an die Versammlung;
 
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+9
+
+0.784.607
+
+Fernmeldeverkehr
+
 f)
 
 die Annahme von Beschaffungsverfahren, Vorschriften und Vertragsbedingungen und die Genehmigung der Beschaffungsverträge im Einklang mit
@@ -560,29 +535,12 @@ diesem Übereinkommen und der Betriebsvereinbarung;
 g)
 
 die Annahme finanzieller Zielsetzungen; die Genehmigung der Finanzordnung, des Jahreshaushalts und der jährlichen finanziellen Aufstellungen; die
-regelmässige Festsetzung der Gebühren für die Benutzung des InmarsatWeltraumsegments und die Beschlussfassung über alle sonstigen finanziellen Fragen einschliesslich der Investitionsanteile und der Kapitalhöchstgrenze im Einklang mit diesem Übereinkommen und der Betriebsvereinbarung;
+regelmässige Festsetzung der Gebühren für die Benutzung des INMARSATWeltraumsegments und die Beschlussfassung über alle sonstigen finanziellen Fragen einschliesslich der Investitionsanteile und der Kapitalhöchstgrenze im Einklang mit diesem Übereinkommen und der Betriebsvereinbarung;
 
-h)25 die Festlegung von Regelungen für ständige Konsultationen mit Gremien,
+h)20 die Festlegung von Regelungen für ständige Konsultationen mit Gremien,
 die vom Rat als Vertretung von Reedern, von Luft- und Landtransportunternehmen, des Personals im See-, Luft- und Landtransportwesen und von
 anderen Benutzern von Fernmeldeverbindungen für Schifffahrt, Luftfahrt
 und anderen beweglichen Diensten anerkannt sind;
-23
-24
-25
-
-10
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-0.784.607
-
-Inmarsat
-
 i)
 
 die Bestimmung eines Schiedsrichters, wenn die Organisation in Schiedsverfahren Partei ist;
@@ -610,6 +568,18 @@ Gründe für die Absetzung mit.
 vertritt diese nach aussen; er ist dem Rat verantwortlich und untersteht seiner Weisung.
 4) Die personelle Gliederung, der Personalbestand und die Muster-Anstellungsbedingungen für leitende und andere Bedienstete sowie für Gutachter und sonstige
 Berater des Direktoriums bedürfen der Genehmigung durch den Rat.
+
+20
+
+10
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 5) Der Generaldirektor ernennt die Mitglieder des Direktoriums. Die Ernennung
 leitender Bediensteter, die unmittelbar dem Generaldirektor unterstehen, bedarf der
 Genehmigung durch den Rat.
@@ -629,12 +599,6 @@ Art. 18
 Kosten der Sitzungen
 
 1) Jede Vertragspartei und jeder Unterzeichner trägt die Kosten der eigenen Vertretung auf Sitzungen der Organisation.
-11
-
-0.784.607
-
-Fernmeldeverkehr
-
 2) Ausgaben für Sitzungen der Organisation gelten als Verwaltungskosten der
 Organisation. Jedoch darf keine Sitzung der Organisation ausserhalb ihres Sitzes
 abgehalten werden, sofern nicht der vorgesehene Gastgeber sich bereit erklärt, die
@@ -644,14 +608,16 @@ Art. 19
 Festsetzung von Benutzungsgebühren
 
 1) Der Rat bestimmt die Masseinheiten für die verschiedenen Arten der Benutzung
-des Inmarsat-Weltraumsegments und setzt Gebühren für diese Benutzung fest. Diese
-Gebühren sind dazu bestimmt, der Organisation genügend Einnahmen zu verschaffen für die Deckung ihrer Betriebs-, Unterhalts- und Verwaltungskosten, die Bereitstellung der vom Rat für erforderlich erachteten Betriebsmittel, die Tilgung der von
-den Unterzeichnern getätigten Investitionen und die Entschädigung für die Nutzung
-von Kapital gemäss der Betriebsvereinbarung.
+des INMARSAT-Weltraumsegments und setzt Gebühren für diese Benutzung fest.
+Diese Gebühren sind dazu bestimmt, der Organisation genügend Einnahmen zu
+verschaffen für die Deckung ihrer Betriebs-, Unterhalts- und Verwaltungskosten, die
+Bereitstellung der vom Rat für erforderlich erachteten Betriebsmittel, die Tilgung
+der von den Unterzeichnern getätigten Investitionen und die Entschädigung für die
+Nutzung von Kapital gemäss der Betriebsvereinbarung.
 2) Auf alle Unterzeichner findet für jede Benutzungsart der gleiche Gebührensatz
 Anwendung.
 3) Für andere Rechtsträger als Unterzeichner, die nach Artikel 7 befugt sind, das
-Inmarsat-Weltraumsegment zu benutzen, kann der Rat andere Benutzungsgebührensätze als für die Unterzeichner festsetzen. Auf alle derartigen Rechtsträger
+INMARSAT-Weltraumsegment zu benutzen, kann der Rat andere Benutzungsgebührensätze als für die Unterzeichner festsetzen. Auf alle derartigen Rechtsträger
 findet für jede Benutzungsart der gleiche Satz Anwendung.
 Art. 20
 
@@ -660,6 +626,13 @@ Beschaffung
 1) Die Beschaffungspolitik des Rates muss darauf gerichtet sein, den weltweiten
 Wettbewerb bei der Lieferung von Waren und Dienstleistungen im Interesse der
 Organisation zu fördern. Dazu
+
+11
+
+0.784.607
+
+Fernmeldeverkehr
+
 a)
 
 erfolgt die Beschaffung der von der Organisation benötigten Waren und
@@ -679,13 +652,6 @@ die oben dargelegte Beschaffungspolitik verwirklicht wird.
 2) In den nachstehenden Fällen kann von dem Erfordernis der öffentlichen internationalen Ausschreibung nach vom Rat angenommenen Verfahren abgesehen
 werden, sofern der Rat dabei den weltweiten Wettbewerb bei der Lieferung von
 Waren und Dienstleistungen im Interesse der Organisation fördert:
-
-12
-
-0.784.607
-
-Inmarsat
-
 a)
 
 wenn der geschätzte Auftragswert 50 000 US-Dollar nicht übersteigt und die
@@ -726,6 +692,13 @@ Erfindungen und technische Informationen
 im gemeinsamen Interesse der Organisation und der Unterzeichner in ihrer Eigenschaft als solche erforderlich sind, jedoch nicht mehr als diese Rechte. Bei Arbeiten,
 die unter Vertrag ausgeführt werden, werden solche Rechte als nicht ausschliessliche
 Rechte erworben.
+
+12
+
+INMARSAT
+
+0.784.607
+
 2) Für die Zwecke des Absatzes 1 sichert sich die Organisation unter Berücksichtigung ihrer Grundsätze und Ziele und allgemein anerkannter industrieller Gepflogenheiten bei allen solchen Arbeiten, die einen bedeutenden Anteil an Untersuchungs-,
 Forschungs- oder Entwicklungsarbeiten enthalten:
 a)
@@ -733,15 +706,10 @@ a)
 das Recht, von allen Erfindungen und technischen Informationen, die bei
 solchen Arbeiten anfallen, unentgeltlich Kenntnis zu erhalten;
 
-13
-
-0.784.607
-
-Fernmeldeverkehr
-
-b)26 das Recht, diese Erfindungen und technischen Informationen den Vertragsparteien und Unterzeichnern und anderen der Hoheitsgewalt einer Vertragspartei unterstehenden Personen bekanntzugeben und bekanntgeben zu lassen, sie zu verwenden sowie die Vertragsparteien und Unterzeichner und die
+b)21 das Recht, diese Erfindungen und technischen Informationen den Vertragsparteien und Unterzeichnern und anderen der Hoheitsgewalt einer Vertragspartei unterstehenden Personen bekanntzugeben und bekanntgeben zu lassen, sie zu verwenden sowie die Vertragsparteien und Unterzeichner und die
 genannten anderen Personen zu ermächtigen und ermächtigen zu lassen, diese Erfindungen und technischen Informationen im Zusammenhang mit dem
-Inmarsat-Weltraumsegment und jeder damit arbeitenden beweglichen Erdfunkstelle oder Land-Erdfunkstelle ohne Entgelt zu verwenden.
+INMARSAT-Weltraumsegment und jeder damit arbeitenden beweglichen
+Erdfunkstelle oder Land-Erdfunkstelle ohne Entgelt zu verwenden.
 3) Bei Arbeiten, die unter Vertrag ausgeführt werden, bleibt der Auftragnehmer
 Eigentümer der Rechte an den Erfindungen und technischen Informationen, die sich
 auf Grund des Vertrags ergeben.
@@ -772,24 +740,24 @@ wenn und soweit der Auftragnehmer einen solchen Patentschutz nicht innerhalb der
 
 7) Hinsichtlich der Erfindungen und technischen Informationen, an denen die Organisation auf andere Weise als nach Absatz 2 Rechte erwirbt, wird die Organisation,
 soweit sie dazu berechtigt ist, auf Verlangen
+21
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+13
+
+0.784.607
+
+Fernmeldeverkehr
+
 a)
-
-26
-
-14
 
 jeder Vertragspartei oder jedem Unterzeichner die genannten Erfindungen
 und technischen Informationen bekanntgeben oder bekanntgeben lassen,
 vorbehaltlich der Erstattung aller Zahlungen, welche die Organisation für die
 Ausübung dieses Rechts auf Bekanntgabe geleistet hat oder welche von ihr
 gefordert werden;
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-0.784.607
-
-Inmarsat
 
 b)
 
@@ -799,7 +767,8 @@ Vertragspartei unterstehenden Personen bekanntzugeben oder bekanntgeben
 zu lassen, sie zu verwenden sowie die genannten anderen Personen zu
 ermächtigen oder ermächtigen zu lassen, diese Erfindungen und technischen
 Informationen zu verwenden:
-i)27 im Zusammenhang mit dem Inmarsat-Weltraumsegment oder jeder damit arbeitenden Land-Erdfunkstelle oder beweglichen Erdfunkstelle
+i)22 im Zusammenhang mit dem INMARSAT-Weltraumsegment oder jeder
+damit arbeitenden Land-Erdfunkstelle oder beweglichen Erdfunkstelle
 ohne Entgelt;
 ii) für jeden anderen Zweck zu gerechten und angemessenen Bedingungen,
 die zwischen den Unterzeichnern oder anderen der Hoheitsgewalt einer
@@ -825,24 +794,24 @@ Personen, soweit sich diese Haftung aus geltenden Verträgen zwischen der betref
 Nichtvertragspartei oder eine von ihr vertretene natürliche oder juristische Person
 zahlen müsste, nicht daran, sich auf Rechte zu berufen, die ihr nach jenem Vertrag
 gegen eine andere Vertragspartei zustehen.
+22
+
+14
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 Art. 23
 
 Ausgeschlossene Kosten
 
 Steuern auf die Einnahmen eines Unterzeichners aus der Organisation gehören nicht
 zu den Kosten der Organisation.
-
-27
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-15
-
-0.784.607
 Art. 24
-
-Fernmeldeverkehr
 
 Rechnungsprüfung
 
@@ -863,7 +832,8 @@ Art. 26
 Vorrechte und Immunitäten
 
 1) Im Rahmen des durch dieses Obereinkommen genehmigten Tätigkeitsbereichs
-sind die Organisation und ihre Vermögenswerte in allen Vertragsstaaten des Übereinkommens von allen nationalen Einkommensteuern und von allen direkten nationalen Vermögensteuern sowie von Zöllen für das Inmarsat-Weltraumsegment einschliesslich der dazugehörigen Bau- und Einzelteile befreit. Jede Vertragspartei
+sind die Organisation und ihre Vermögenswerte in allen Vertragsstaaten des Übereinkommens von allen nationalen Einkommensteuern und von allen direkten nationalen Vermögensteuern sowie von Zöllen für das INMARSAT-Weltraumsegment
+einschliesslich der dazugehörigen Bau- und Einzelteile befreit. Jede Vertragspartei
 verpflichtet sich, ihr Bestes zu tun, um unter Berücksichtigung des besonderen
 Charakters der Organisation im Einklang mit dem geltenden innerstaatlichen Verfahren alle für wünschenswert erachteten weiteren Befreiungen von Einkommensteuern, direkten Vermögensteuern und Zöllen zu gewähren.
 2) Alle Unterzeichner, die in ihrer Eigenschaft als solche tätig werden – mit Ausnahme des von der Vertragspartei, in deren Hoheitsgebiet sich der Sitz befindet,
@@ -880,22 +850,22 @@ b)
 
 Das Abkommen ist von diesem Übereinkommen unabhängig und tritt ausser
 Kraft, wenn die Gastregierung und die Organisation dies vereinbaren oder
-wenn der Sitz der Organisation aus dem Hoheitsgebiet der Gastregierung
-verlegt wird.
 
-4) Alle Vertragsparteien mit Ausnahme derjenigen, die ein Abkommen nach Absatz
-3 geschlossen haben, schliessen so bald wie möglich nach Inkrafttreten dieses Übereinkommens ein Protokoll über die Vorrechte und Immunitäten der Organisation,
-ihres Generaldirektors, ihres Personals, der im Auftrag der Organisation tätigen
-16
+15
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
+wenn der Sitz der Organisation aus dem Hoheitsgebiet der Gastregierung
+verlegt wird.
+4) Alle Vertragsparteien mit Ausnahme derjenigen, die ein Abkommen nach Absatz
+3 geschlossen haben, schliessen so bald wie möglich nach Inkrafttreten dieses Übereinkommens ein Protokoll über die Vorrechte und Immunitäten der Organisation,
+ihres Generaldirektors, ihres Personals, der im Auftrag der Organisation tätigen
 Sachverständigen und der Vertreter der Vertragsparteien und Unterzeichner, solange
 sie sich zwecks Wahrnehmung ihrer Aufgaben im Hoheitsgebiet der Vertragsparteien befinden. Das Protokoll ist von diesem Übereinkommen unabhängig und enthält
 Bestimmungen für sein Ausserkrafttreten.
-Art. 2728
+Art. 2723
 
 Beziehungen zu anderen internationalen Organisationen
 
@@ -903,8 +873,10 @@ Die Organisation arbeitet mit den Vereinten Nationen und ihren mit der friedlich
 Nutzung des Weltraums und des Weltmeerbereichs befassten Stellen, ihren Sonderorganisationen sowie anderen internationalen Organisationen in Fragen von gemeinsamem Interesse zusammen. Insbesondere berücksichtigt die Organisation die einschlägigen internationalen Normen, Verordnungen, Entschliessungen, Verfahrensregeln und Empfehlungen der Internationalen Seeschifffahrts-Organisation und der
 Internationalen Zivilluftfahrt-Organisation. Die Organisation beachtet die einschlägigen Bestimmungen des Internationalen Fernmeldevertrags und der zugehörigen
 Vollzugsordnungen und zieht bei der Planung, der Entwicklung, dem Bau und der
-Errichtung des Inmarsat-Weltraumsegments sowie bei der Einführung von Verfahren zur Regelung des Betriebs dieses Segments und der Erdefunkstellen die einschlägigen Entschliessungen, Empfehlungen und Verfahrensregeln der Organe der
-Internationalen Fernmelde-Union gebührend in Betracht.
+Errichtung des INMARSAT-Weltraumsegments sowie bei der Einführung von
+Verfahren zur Regelung des Betriebs dieses Segments und der Erdefunkstellen die
+einschlägigen Entschliessungen, Empfehlungen und Verfahrensregeln der Organe
+der Internationalen Fernmelde-Union gebührend in Betracht.
 Art. 28
 
 Notifikation an die Internationale Fernmelde-Union
@@ -924,22 +896,22 @@ dem geltenden innerstaatlichen Recht der Beschluss gefasst worden ist, dass ein
 Unterzeichner austreten kann, notifiziert die Vertragspartei, die den Unterzeichner
 bestimmt hat, dem Depositar den Austritt schriftlich; die Notifikation bedeutet, dass
 die Vertragspartei den Austritt angenommen hat. Der Austritt einer Vertragspartei in
+23
+
+16
+
+Von der INMARSAT-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am
+13. Oktober 1989.
+
+0.784.607
+
+INMARSAT
+
 ihrer Eigenschaft als solche hat gleichzeitig den Austritt jedes von der Vertragspartei
 bestimmten Unterzeichners bzw. der Vertragspartei in ihrer Eigenschaft als Unterzeichner zur Folge.
 2) Mit Eingang einer Austrittsnotifikation beim Depositar verlieren die den Austritt
 notifizierende Vertragspartei und jeder von ihr bestimmte Unterzeichner bzw. der
 Unterzeichner, für den der Austritt notifiziert wurde, sämtliche Vertretungs- und
-28
-
-Von der Inmarsat-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am 13.
-Oktober 1989.
-
-17
-
-0.784.607
-
-Fernmeldeverkehr
-
 Stimmrechte in allen Organen der Organisation, und es entstehen ihnen nach dem
 Tag des Eingangs keine weiteren Verpflichtungen. Jedoch bleibt ein austretender
 Unterzeichner, sofern nicht der Rat nach Artikel XIII der Betriebsvereinbarung
@@ -971,18 +943,19 @@ Suspendierung und Beendigung
 
 1) Frühestens ein Jahr nach Eingang einer schriftlichen Notifikation beim Direktorium, dass eine Vertragspartei anscheinend einer Verpflichtung aus diesem Übereinkommen nicht nachgekommen ist, kann die Versammlung nach Prüfung von Darlegungen der Vertragspartei beschliessen – sofern sie feststellt, dass die Verpflichtung tatsächlich nicht eingehalten wurde und dass dies die wirksame Arbeit der
 Organisation beeinträchtigt –, dass die Mitgliedschaft der Vertragspartei beendet ist.
+
+17
+
+0.784.607
+
+Fernmeldeverkehr
+
 Dieses Übereinkommen tritt für die Vertragspartei mit dem Tag des Beschlusses
 oder zu einem von der Versammlung zu bestimmenden späteren Zeitpunkt ausser
 Kraft. Dazu kann eine ausserordentliche Tagung der Versammlung anberaumt
 werden. Die Beendigung hat gleichzeitig den Austritt jedes von der Vertragspartei
 bestimmten Unterzeichners bzw. der Vertragspartei in ihrer Eigenschaft als Unterzeichner zur Folge. Die Betriebsvereinbarung tritt für den Unterzeichner an dem Tag
-ausser Kraft, an dem das vorliegende Übereinkommen für die betreffende Vertrags18
-
-Inmarsat
-
-0.784.607
-
-partei ausser Kraft tritt, ausser in Bezug auf Kapitalbeiträge, die zur Erfüllung der
+ausser Kraft, an dem das vorliegende Übereinkommen für die betreffende Vertragspartei ausser Kraft tritt, ausser in Bezug auf Kapitalbeiträge, die zur Erfüllung der
 von der Organisation vor der Beendigung ausdrücklich genehmigten vertraglichen
 Verpflichtungen und der aus vor der Beendigung begangenen Handlungen oder
 Unterlassungen herrührenden Verbindlichkeiten erforderlich sind, sowie ausser in
@@ -1009,17 +982,16 @@ nach diesem Übereinkommen und der Betriebsvereinbarung.
 Kapitalbeiträgen zu zahlen, die zur Erfüllung der vor der Beendigung ausdrücklich
 genehmigten vertraglichen Verpflichtungen und der aus vor der Beendigung begangenen Handlungen oder Unterlassungen herrührenden Verbindlichkeiten erforderlich
 sind.
+18
+
+0.784.607
+
+INMARSAT
+
 6) Ist die Mitgliedschaft eines Unterzeichners beendet, so wird die Vertragspartei,
 die ihn bestimmt hatte, innerhalb von drei Monaten vom Tag der Beendigung an und
 mit Wirkung von diesem Tag einen neuen Unterzeichner bestimmen, die Eigenschaft eines Unterzeichners nach Artikel 29 Absatz 4 übernehmen oder austreten. Ist
 die Vertragspartei bis zum Ablauf dieser Frist nicht tätig geworden, so gilt sie mit
-
-19
-
-0.784.607
-
-Fernmeldeverkehr
-
 dem Tag der Beendigung als ausgetreten, und dieses Übereinkommen tritt für die
 Vertragspartei mit Wirkung von diesem Tag ausser Kraft.
 7) Ist dieses Übereinkommen für eine Vertragspartei ausser Kraft getreten, so
@@ -1051,7 +1023,13 @@ solchen Schiedsverfahren zustimmen.
 4) Dieser Artikel findet auf Vertragsparteien oder Unterzeichner, die als solche
 ausscheiden, weiterhin in Bezug auf Streitigkeiten über Rechte und Pflichten
 Anwendung, die sich aus ihrer früheren Eigenschaft als Vertragspartei oder Unterzeichner ergeben.
+
+19
+
+0.784.607
 Art. 32
+
+Fernmeldeverkehr
 
 Unterzeichnung und Ratifikation
 
@@ -1059,14 +1037,8 @@ Unterzeichnung und Ratifikation
 Übereinkommens werden:
 a)
 
-20
-
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
 unterzeichnen;
-
-0.784.607
-
-Inmarsat
 
 b)
 
@@ -1082,7 +1054,7 @@ Hinterlegung der entsprechenden Urkunde beim Depositar.
 3) Ein Staat kann, wenn er Vertragspartei dieses Übereinkommens wird, oder jederzeit danach durch schriftliche Notifikation an den Verwahrer erklären, auf welche
 Register von Schiffen, auf welche Luftfahrzeuge und beweglichen Erdfunkstellen an
 Land, die in seinem Auftrag betrieben werden, und auf welche Landerdfunkstellen
-in seinem Hoheitsbereich das Übereinkommen Anwendung findet.29
+in seinem Hoheitsbereich das Übereinkommen Anwendung findet.24
 4) Ein Staat wird erst dann Vertragspartei dieses Übereinkommens, wenn er oder
 der von ihm bestimmte Rechtsträger die Betriebsvereinbarung unterzeichnet hat.
 5) Vorbehalte zu diesem Übereinkommen oder der Betriebsvereinbarung sind nicht
@@ -1107,22 +1079,22 @@ Art. 34
 1) Änderungen dieses Übereinkommens können von jeder Vertragspartei vorgeschlagen werden. Änderungsvorschläge werden dem Direktorium vorgelegt, das die
 anderen Vertragsparteien und Unterzeichner unterrichtet. Die Prüfung eines Änderungsvorschlags durch den Rat muss drei Monate im Voraus angekündigt werden;
 der Rat legt seine Stellungnahme der Versammlung innerhalb von sechs Monaten
+24
+
+20
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 nach Verteilung des Änderungsvorschlags vor. Die Versammlung berät über den
 Änderungsvorschlag frühestens sechs Monate danach unter Berücksichtigung aller
 vom Rat geäusserten Ansichten. Diese Frist kann im Einzelfall von der Versammlung durch einen Beschluss zur Sache gekürzt werden.
 2) Wird die Änderung von der Versammlung angenommen, so tritt sie einhundertzwanzig Tage nach dem Tag in Kraft, an dem der Depositar die Notifikationen über
 ihre Annahme durch zwei Drittel derjenigen Staaten erhalten hat, die zur Zeit der
-29
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-21
-
-0.784.607
-
-Fernmeldeverkehr
-
 Annahme durch die Versammlung Vertragsparteien waren und mindestens zwei
 Drittel der gesamten Investitionsanteile vertraten. Mit ihrem Inkrafttreten wird die
 Änderung für alle Vertragsparteien und Unterzeichner verbindlich, auch für diejenigen, die sie nicht angenommen haben.
@@ -1130,7 +1102,7 @@ Art. 35
 
 Depositar
 
-1) Der Generalsekretär der Internationalen Seeschifffahrts-Organisation ist Depositar dieses Übereinkommens.30
+1) Der Generalsekretär der Internationalen Seeschifffahrts-Organisation ist Depositar dieses Übereinkommens.25
 2) Der Depositar unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnen
 oder ihm beitreten, sowie alle Unterzeichner umgehend:
 a)
@@ -1169,29 +1141,27 @@ Zu Urkund dessen haben die von ihren Regierungen gehörig befugten Unterzeichnet
 Geschehen zu London am 3. September 1976 in englischer, französischer, russischer
 und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in
 einer Urschrift, die beim Depositar hinterlegt wird; dieser übermittelt der Regierung
-jedes zur Internationalen Konferenz über die Errichtung eines Internationalen Seefunksatellitensystems eingeladenen Staates und der Regierung jedes anderen Staates,
-der dieses Übereinkommen unterzeichnet oder ihm beitritt, eine beglaubigte
-Abschrift.
+jedes zur Internationalen Konferenz über die Errichtung eines Internationalen See25
 
-30
+Von der INMARSAT-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am
+13. Oktober 1989.
 
-22
-
-Von der Inmarsat-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am 13.
-Oktober 1989.
-
-Inmarsat
-
-0.784.607
-
-(Es folgen die Unterschriften)
-
-23
+21
 
 0.784.607
 
 Fernmeldeverkehr
 
+funksatellitensystems eingeladenen Staates und der Regierung jedes anderen Staates,
+der dieses Übereinkommen unterzeichnet oder ihm beitritt, eine beglaubigte
+Abschrift.
+(Es folgen die Unterschriften)
+
+22
+
+INMARSAT
+
+0.784.607
 Anhang
 
 Verfahren zur Beilegung von Streitigkeiten nach Artikel 31 des
@@ -1243,11 +1213,11 @@ aus dem Streitgegenstand ergeben.
 Gerichts haben sich diese auf einen dritten Schiedsrichter zu einigen. Er darf nicht
 dieselbe Staatsangehörigkeit besitzen wie eine Streitpartei oder seinen Aufenthalt in
 ihrem Hoheitsgebiet haben oder in ihrem Dienst stehen.
-24
+23
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
 3) Benennt eine Seite nicht innerhalb der gesetzten Frist einen Schiedsrichter oder
 wird der dritte Schiedsrichter nicht innerhalb der gesetzten Frist ernannt, so kann auf
@@ -1289,11 +1259,11 @@ entschieden.
 4) Das Verfahren ist schriftlich; jede Partei hat das Recht, zur Stützung ihres tatsächlichen und rechtlichen Vorbringens schriftliche Beweismittel vorzulegen.
 Jedoch können, wenn das Gericht dies für zweckmässig hält, mündliche Ausführungen und Zeugenaussagen gemacht werden.
 5) Das Verfahren beginnt mit der Einreichung der Klageschrift, in der die Ausführungen des Klägers, die damit zusammenhängenden Tatsachen, gestützt durch
-25
+24
+
+INMARSAT
 
 0.784.607
-
-Fernmeldeverkehr
 
 Beweismittel, sowie die herangezogenen Rechtsgrundsätze enthalten sind. Darauf
 folgt die Klagebeantwortung. Der Kläger kann auf die Klagebeantwortung eine
@@ -1326,11 +1296,11 @@ Streitparteien.
 Gericht beantragen, dem Verfahren beizutreten und zusätzlich Streitpartei zu werden. Das Gericht gibt dem Antrag statt, wenn es feststellt, dass der Antragsteller ein
 wesentliches Interesse an der Sache hat.
 
-26
+25
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
 Art. 8
 Das Gericht kann auf Ersuchen einer Streitpartei oder von sich aus Sachverständige
@@ -1368,19 +1338,17 @@ Gericht unter die einzelnen Kläger bzw. Beklagten dieser Partei aufgeteilt. Ist
 Organisation Streitpartei, so gelten ihre mit dem Schiedsverfahren verbundenen
 Kosten als Verwaltungskosten der Organisation.
 
-27
+26
 
 0.784.607
 
-Fernmeldeverkehr
+INMARSAT
 
-Betriebsvereinbarung über die Internationale Organisation für
-mobile Satellitenkommunikation (Inmarsat)31
+Betriebsvereinbarung
 
 Die Unterzeichner dieser Betriebsvereinbarung,
-in der Erwägung, dass sich die Vertragsstaaten des Übereinkommens über die Internationale Organisation für mobile Satellitenkommunikation (Inmarsat) in dem
-Übereinkommen verpflichtet haben, diese Betriebsvereinbarung zu unterzeichnen
-oder einen zuständigen Rechtsträger zu bestimmen, der sie unterzeichnet,
+in der Erwägung, dass sich die Vertragsstaaten des Übereinkommens über die Internationale Fernmeldesatelliten-Organisation (INMARSAT) in dem Übereinkommen
+verpflichtet haben, diese Betriebsvereinbarung zu unterzeichnen oder einen zuständigen Rechtsträger zu bestimmen, der sie unterzeichnet,
 sind wie folgt übereingekommen:
 Art. I
 
@@ -1390,12 +1358,12 @@ Begriffsbestimmungen
 a)
 
 «Übereinkommen» bezeichnet das Übereinkommen über die Internationale
-Organisation für mobile Satellitenkommunikation (Inmarsat) einschliesslich
-seines Anhangs;
+Fernmeldesatelliten-Organisation (INMARSAT) einschliesslich seines
+Anhangs;
 
 b)
 
-«Organisation» bezeichnet die durch das Übereinkommen gegründete Internationale Organisation für mobile Satellitenkommunikation (Inmarsat);
+«Organisation» bezeichnet die durch das Übereinkommen gegründete Internationale Fernmeldesatelliten-Organisation (INMARSAT);
 
 c)
 
@@ -1420,23 +1388,18 @@ Kapitalbeiträge
 Kapitalbedarf der Organisation und erhält Kapitalrückzahlungen und eine Entschädigung für die Nutzung des Kapitals, wie sie vom Rat nach dem Übereinkommen
 und dieser Vereinbarung festgelegt werden.
 
-31
-
-28
-
-Fassung gemäss Art. 1 Bst. a der Änd. der Inmarsat-Versammlung am 9. Dez. 1994
-(AS 2007 3949).
+27
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
 2) Der Kapitalbedarf umfasst:
 a)
 
 alle direkten und indirekten Kosten für die Planung, die Entwicklung, den
-Erwerb, den Bau und die Errichtung des Inmarsat-Weltraumsegments, für
-den Erwerb vertraglicher Rechte durch Miete und für sonstige Vermögenswerte der Organisation;
+Erwerb, den Bau und die Errichtung des INMARSAT-Weltraumsegments,
+für den Erwerb vertraglicher Rechte durch Miete und für sonstige Vermögenswerte der Organisation;
 
 b)
 
@@ -1469,17 +1432,18 @@ Art. V
 Investitionsanteile
 
 1) Die Investitionsanteile der Unterzeichner werden auf Grund der Benutzung des
-Inmarsat-Weltraumsegments festgelegt. Der Unterzeichner hat einen Investitionsanteil, der seinem prozentualen Anteil an der gesamten Benutzung des InmarsatWeltraumsegments durch alle Unterzeichner entspricht. Die Benutzung des Inmarsat-Weltraumsegments wird nach den von der Organisation für die Benutzung des
-Inmarsat-Weltraumsegments nach Artikel 19 des Übereinkommens und Artikel VIII
-dieser Vereinbarung erhobenen Gebühren ermittelt.
+INMARSAT-Weltraumsegments festgelegt. Der Unterzeichner hat einen Investitionsanteil, der seinem prozentualen Anteil an der gesamten Benutzung des INMARSAT-Weltraumsegments durch alle Unterzeichner entspricht. Die Benutzung des
+INMARSAT-Weltraumsegments wird nach den von der Organisation für die Benutzung des INMARSAT-Weltraumsegments nach Artikel 19 des Übereinkommens
+und Artikel VIII dieser Vereinbarung erhobenen Gebühren ermittelt.
 2) Zur Festlegung der Investitionsanteile wird die Benutzung in beiden Richtungen
 in zwei gleiche Teile geteilt, einen Teil für die bewegliche Erdfunkstelle und einen
 Landteil. Der Teil, der mit dem Schiff, dem Luftfahrzeug oder der beweglichen
-29
+
+28
+
+INMARSAT
 
 0.784.607
-
-Fernmeldeverkehr
 
 Erdfunkstelle an Land verbunden ist, von wo der Verkehr ausgeht oder wo er endet,
 wird dem Unterzeichner der Vertragspartei zugerechnet, in deren Auftrag das Schiff
@@ -1488,15 +1452,19 @@ Landgebiet, von dem der Verkehr ausgeht oder in dem er endet, verbundene Teil
 wird dem Unterzeichner der Vertragspartei zugerechnet, von deren Hoheitsgebiet
 der Verkehr ausgeht oder in deren Hoheitsgebiet er endet. Übersteigt jedoch in
 Bezug auf einen Unterzeichner das Verhältnis der Teile für die bewegliche Erdfunkstelle zu den Landteilen 20:1, so wird diesem Unterzeichner auf Antrag an den Rat
-eine Benutzung, die dem Doppelten des Landteils entspricht, oder ein Investitionsanteil von 0,1 Prozent zugerechnet, je nachdem, welcher Wert höher ist. Konstruktionen, die in der Meeresumwelt betrieben werden und für die der Zugang zum Inmarsat-Weltraumsegment vom Rat genehmigt worden ist, gelten für die Zwecke dieses
-Absatzes als Schiffe.32
+eine Benutzung, die dem Doppelten des Landteils entspricht, oder ein Investitionsanteil von 0,1 Prozent zugerechnet, je nachdem, welcher Wert höher ist. Konstruktionen, die in der Meeresumwelt betrieben werden und für die der Zugang zum
+INMARSAT-Weltraumsegment vom Rat genehmigt worden ist, gelten für die
+Zwecke dieses Absatzes als Schiffe.26
 3) Vor der Festlegung der Investitionsanteile auf Grund der Benutzung nach den
 Absätzen 1, 2 und 4 wird der Investitionsanteil jedes Unterzeichners nach dem
 Anhang zu dieser Vereinbarung festgelegt.
 4) Die erste Festlegung von Investitionsanteilen auf Grund der Benutzung nach den
 Absätzen 1 und 2 erfolgt frühestens zwei und spätestens drei Jahre nach Beginn der
-betrieblichen Nutzung des Inmarsat-Weltraumsegments in den Bereichen des Atlantischen, Pazifischen und Indischen Ozeans, wobei das genaue Datum der Festlegung
-vom Rat beschlossen wird. Für die Zwecke dieser ersten Festlegung wird die Benutzung während des Zeitabschnitts von einem Jahr vor der Festlegung gemessen.
+betrieblichen Nutzung des INMARSAT-Weltraumsegments in den Bereichen des
+Atlantischen, Pazifischen und Indischen Ozeans, wobei das genaue Datum der
+Festlegung vom Rat beschlossen wird. Für die Zwecke dieser ersten Festlegung wird
+die Benutzung während des Zeitabschnitts von einem Jahr vor der Festlegung
+gemessen.
 5) Nach der ersten Festlegung der Investitionsanteile auf Grund der Benutzung
 werden die Anteile mit Wirkung ab folgenden Zeitpunkten erneut festgelegt:
 a)
@@ -1520,17 +1488,16 @@ festgelegt.
 festgelegt ist, werden die Investitionsanteile aller anderen Unterzeichner in dem
 Verhältnis angeglichen, das vor der Angleichung zwischen ihren Investitionsanteilen
 bestand. Im Fall des Austritts oder der Beendigung der Mitgliedschaft eines Unterzeichners werden die nach Absatz 8 festgelegten Investitionsanteile von 0,05 Prozent nicht erhöht.
+26
 
-32
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
 
-30
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+29
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
 8) Ungeachtet jeder anderen Bestimmung dieses Artikels darf kein Unterzeichner
 einen Investitionsanteil haben, der niedriger ist als 0,05 Prozent des Gesamtbetrags
@@ -1560,6 +1527,9 @@ Ausgleich durchgeführt. Die Ausgleichsbeträge werden für jeden Unterzeichner
 festgelegt, indem bei der Bewertung der Unterschied zwischen dem neuen Investitionsanteil jedes Unterzeichners und seinem Investitionsanteil vor der Festlegung
 berücksichtigt wird.
 2) Die Bewertung wird wie folgt durchgeführt:
+
+30
+
 a)
 
 von den anfänglichen Erwerbskosten aller Vermögenswerte, wie sie zum
@@ -1571,19 +1541,18 @@ eingetragenen aufgelaufenen Tilgungsbeträgen;
 ii) den Darlehen und sonstigen zum Zeitpunkt des Ausgleichs bestehenden
 Verbindlichkeiten der Organisation;
 
-31
-
-0.784.607
 b)
 
-Fernmeldeverkehr
-
 die nach Buchstabe a erzielten Ergebnisse werden bereinigt, indem der Fehlbetrag bzw. Überschuss der Zahlungen, welche die Organisation als Entschädigung für die Nutzung des Kapitals vom Inkrafttreten dieser Vereinbarung bis zum Wirksamwerden der Bewertung geleistet hat, hinzugezählt
+
+0.784.607
+
+INMARSAT
+
 bzw. abgezogen wird, wobei die gesamten Verbindlichkeiten aus dieser Vereinbarung gegenübergestellt werden, wie sie sich auf Grund der Entschädigungssätze ergeben, die während der Zeiträume gültig waren, in denen die
 einschlägigen, vom Rat nach Artikel VIII festgelegten Entschädigungssätze
 anzuwenden waren. Zur Bestimmung des gesamten Fehlbetrags bzw. Überschusses wird die zu zahlende Entschädigung monatlich berechnet und auf
 den Nettobetrag der unter Buchstabe a genannten Faktoren bezogen.
-
 3) Die nach diesem Artikel von den Unterzeichnern geschuldeten oder an diese zu
 zahlenden Beträge sind bis zu einem vom Rat festgelegten Zeitpunkt zu zahlen. Für
 jeden zu diesem Zeitpunkt nicht gezahlten Betrag sind Zinsen zu entrichten, die nach
@@ -1598,8 +1567,7 @@ angenommenen Regelungen zu zahlen. Diese Regelungen haben sich so eng wie
 möglich an anerkannte internationale Fernmelde-Buchungsmethoden zu halten.
 2) Sofern der Rat nichts anderes beschliesst, sind die Unterzeichner und die bevollmächtigten Fernmelde-Rechtsträger für die Bereitstellung von Informationen für die
 Organisation verantwortlich, die es dieser ermöglichen, die gesamte Benutzung des
-Inmarsat-Weltraumsegments zu bestimmen und die Investitionsanteile festzulegen.
-Der Rat nimmt Verfahren für die Vorlage der Informationen an die Organisation an.
+INMARSAT-Weltraumsegments zu bestimmen und die Investitionsanteile festzulegen. Der Rat nimmt Verfahren für die Vorlage der Informationen an die Organisation an.
 3) Sind die Benutzungsgebühren vier Monate nach Fälligkeit nicht gezahlt, verhängt
 der Rat alle geeigneten Sanktionen.
 4) Für jeden nicht zu dem vom Rat festgelegten Zahlungstermin gezahlten Betrag
@@ -1610,9 +1578,6 @@ Art. VIII
 Einnahmen
 
 1) Sofern der Rat nichts anderes beschliesst, werden die Einnahmen der Organisation, soweit ihre Höhe dies erlaubt, in der Regel in folgender Rangordnung verwendet:
-
-32
-
 a)
 
 zur Deckung der Betriebs-, Unterhalts- und Verwaltungskosten;
@@ -1626,23 +1591,23 @@ c)
 zur Zahlung von den jeweiligen Investitionsanteilen entsprechenden Beträgen, die eine Kapitalrückzahlung nach den vom Rat festgelegten Abschreibungsbestimmungen darstellen und die in den Büchern der Organisation
 ausgewiesen sind, an die Unterzeichner;
 
-0.784.607
-
-Inmarsat
-
 d)
 
 zur Zahlung der einem Unterzeichner, der aus der Organisation ausgetreten
 oder dessen Mitgliedschaft beendet ist, nach Artikel XIII gegebenenfalls
 zustehenden Beträge;
+31
 
+0.784.607
 e)
+
+Fernmeldeverkehr
 
 zur Zahlung des verfügbaren Saldos an die Unterzeichner als Entschädigung
 für die Nutzung des Kapitals, und zwar kumulativ entsprechend ihrem jeweiligen Investitionsanteil.
 
 2) Bei der Festlegung des Entschädigungssatzes für die Nutzung des Kapitals der
-Unterzeichner bezieht der Rat einen Zuschlag für das Risiko ein, das mit der Investition von Kapital in die Inmarsat verbunden ist, und setzt den Entschädigungssatz
+Unterzeichner bezieht der Rat einen Zuschlag für das Risiko ein, das mit der Investition von Kapital in die INMARSAT verbunden ist, und setzt den Entschädigungssatz
 unter Berücksichtigung dieses Zuschlags so fest, dass er möglichst nahe an den
 Geldpreis auf dem Weltmarkt herankommt.
 3) Reichen die von der Organisation erzielten Einnahmen nicht aus, um die
@@ -1671,13 +1636,7 @@ bis zum Eingang von Kapitalbeiträgen auszugleichen.
 2) Unter aussergewöhnlichen Umständen kann die Organisation auf Beschluss des
 Rates Kredite aufnehmen, um eine von der Organisation nach Artikel 3 des Übereinkommens ausgeübte Tätigkeit zu finanzieren oder um eine von ihr eingegangene
 Verpflichtung zu erfüllen. Die ausstehenden Beträge dieser Kredite gelten als vertragliche Kapitalverpflichtungen im Sinne des Artikels IV.
-
-33
-
-0.784.607
 Art. XI
-
-Fernmeldeverkehr
 
 Haftung
 
@@ -1685,6 +1644,13 @@ Haftung
 Vergleichs verpflichtet, eine Forderung einschliesslich der damit verbundenen
 Kosten und Ausgaben zu begleichen, die sich aus einer nach dem Übereinkommen
 oder dieser Vereinbarung ausgeführten Handlung oder eingegangenen Verpflichtung
+
+32
+
+0.784.607
+
+INMARSAT
+
 der Organisation ergibt, so haben die Unterzeichner, soweit die Forderung nicht
 durch eine Entschädigung, Versicherung oder sonstige finanzielle Regelung befriedigt wird, ungeachtet jeder durch oder nach Artikel IV festgesetzten Höchstgrenze
 den offenen Betrag der betreffenden Forderung an die Organisation zu zahlen, und
@@ -1720,17 +1686,17 @@ handeln, haften in keiner Weise gegenüber einem Unterzeichner oder der Organisa
 Verzögerung oder Fehlerhaftigkeit von Fernmeldediensten entstanden ist, die nach
 dem Übereinkommen oder dieser Vereinbarung zur Verfügung gestellt worden sind
 oder gestellt werden sollen.
-34
-
-0.784.607
-
-Inmarsat
-
 Art. XIII
 
 Kontenausgleich bei Austritt oder Beendigung
 
 1) Innerhalb von drei Monaten nach Wirksamwerden des Austritts oder der Beendigung der Mitgliedschaft eines Unterzeichners nach Artikel 29 oder 30 des Übereinkommens notifiziert der Rat dem Unterzeichner die vom Rat vorgenommene Feststellung des finanziellen Status des Unterzeichners gegenüber der Organisation zum
+33
+
+0.784.607
+
+Fernmeldeverkehr
+
 Zeitpunkt des Wirksamwerdens des Austritts oder der Beendigung sowie die Bedingungen, die für den Ausgleich nach Absatz 3 vorgeschlagen werden. Die Notifikation hat eine Aufstellung folgender Beträge zu enthalten:
 a)
 
@@ -1771,26 +1737,26 @@ Unterlassungen der Organisation vor Eingang der Notifikation des Austrittsbeschl
 Rechte, die sonst nach dem Wirksamwerden des Austritts oder der Beendigung
 bestehen blieben und für die er nicht durch den Ausgleich nach diesem Artikel
 entschädigt worden ist.
-
-35
-
-0.784.607
 Art. XIV
-
-Fernmeldeverkehr
 
 Zulassung von Erdefunkstellen
 
-1) Um das Inmarsat-Weltraumsegment zu benutzen, bedürfen alle Erdefunkstellen
-der Zulassung durch die Organisation nach technischen Normen und Verfahren, die
-der Rat nach Artikel 15 Buchstabe c des Übereinkommens festlegt.
+1) Um das INMARSAT-Weltraumsegment zu benutzen, bedürfen alle Erdefunkstellen der Zulassung durch die Organisation nach technischen Normen und Verfahren,
+die der Rat nach Artikel 15 Buchstabe c des Übereinkommens festlegt.
+
+34
+
+0.784.607
+
+INMARSAT
+
 2) Jeder Antrag auf Zulassung wird der Organisation von dem Unterzeichner der
 Vertragspartei, in deren Hoheitsgebiet sich die Land-Erdfunkstelle befindet oder
 befinden wird, oder von der Vertragspartei oder dem Unterzeichner der Vertragspartei, nach deren Recht die bewegliche Erdfunkstelle oder die Erdfunkstelle auf einer
 in der Meeresumwelt betriebenen Konstruktion zugelassen ist, oder, wenn sich die
 Land-Erdfunkstelle oder die bewegliche Erdfunkstelle in einem Gebiet oder auf
 einem Schiff oder Luftfahrzeug oder einer in der Meeresumwelt betriebenen Konstruktion befindet, die nicht der Hoheitsgewalt einer Vertragspartei unterstehen, von
-einem bevollmächtigten Fernmelde-Rechtsträger vorgelegt.33
+einem bevollmächtigten Fernmelde-Rechtsträger vorgelegt.27
 3) Jeder in Absatz 2 erwähnte Antragsteller ist in Bezug auf die Erdefunkstellen, für
 die er einen Antrag vorgelegt hat, der Organisation gegenüber verantwortlich für die
 Einhaltung der von der Organisation festgelegten Verfahren und Normen durch
@@ -1798,15 +1764,17 @@ diese Erdefunkstellen, sofern nicht im Fall eines antragstellenden Unterzeichner
 Vertragspartei, die ihn bestimmt hat, diese Verantwortung übernimmt.
 Art. XV
 
-Benutzung des Inmarsat-Weltraumsegments
+Benutzung des INMARSAT-Weltraumsegments
 
-1) Jeder Antrag auf Benutzung des Inmarsat-Weltraumsegments wird der Organisation von einem Unterzeichner oder im Fall eines Gebiets, das nicht der Hoheitsgewalt einer Vertragspartei untersteht, von einem bevollmächtigten FernmeldeRechtsträger vorgelegt.
+1) Jeder Antrag auf Benutzung des INMARSAT-Weltraumsegments wird der
+Organisation von einem Unterzeichner oder im Fall eines Gebiets, das nicht der
+Hoheitsgewalt einer Vertragspartei untersteht, von einem bevollmächtigten Fernmelde- Rechtsträger vorgelegt.
 2) Die Benutzung wird von der Organisation im Einklang mit den vom Rat nach
 Artikel 15 Buchstabe c des Übereinkommens festgelegten technischen Normen und
 Verfahren genehmigt.
 3) Jeder Unterzeichner oder bevollmächtigte Fernmelde-Rechtsträger, der eine
-Genehmigung für die Benutzung des Inmarsat-Weltraumsegments erhalten hat, ist
-für die Erfüllung aller Bedingungen verantwortlich, die von der Organisation in
+Genehmigung für die Benutzung des INMARSAT-Weltraumsegments erhalten hat,
+ist für die Erfüllung aller Bedingungen verantwortlich, die von der Organisation in
 Bezug auf eine solche Benutzung festgelegt worden sind, sofern nicht im Fall eines
 antragstellenden Unterzeichners die Vertragspartei, die ihn bestimmt hat, diese
 Verantwortung für Genehmigungen in Bezug auf alle oder einige Erdefunkstellen
@@ -1819,21 +1787,22 @@ Beilegung von Streitigkeiten
 Organisation über Rechte und Pflichten auf Grund des Übereinkommens oder dieser
 Vereinbarung sollen durch Verhandlungen zwischen den Streitparteien beigelegt
 werden. Ist innerhalb eines Jahres nach Beantragung der Beilegung durch eine
-33
-
-36
-
-Fassung gemäss Änd. der Inmarsat -Versammlung vom 19. Jan. 1989, für die Schweiz in
-Kraft getreten am 26. Juni 1997 (AS 2007 3365).
-
-0.784.607
-
-Inmarsat
-
 Streitpartei keine Beilegung erreicht worden und haben die Streitparteien sich nicht
 auf ein bestimmtes Verfahren zur Beilegung von Streitigkeiten geeinigt, so wird die
 Streitigkeit auf Antrag einer Streitpartei einem Schiedsverfahren gemäss Anhang des
 Übereinkommens unterworfen.
+
+27
+
+Fassung gemäss Änd. der IMMARSAT-Versammlung vom 19. Jan. 1989, für die
+Schweiz in Kraft getreten am 26. Juni 1997 (AS 2007 3365).
+
+35
+
+0.784.607
+
+Fernmeldeverkehr
+
 2) Sofern die Parteien nichts anderes vereinbaren, werden Streitigkeiten zwischen
 der Organisation und einem oder mehreren Unterzeichnern auf Grund zwischen
 ihnen geschlossener Übereinkünfte auf Antrag einer Streitpartei innerhalb eines
@@ -1870,17 +1839,23 @@ besassen. Die Notifikation der Genehmigung einer Änderung wird dem Depositar
 ausschliesslich von der betreffenden Vertragspartei übermittelt. Diese Notifikation
 bedeutet die Annahme der Änderung durch die Vertragspartei. Mit ihrem Inkrafttreten wird die Änderung für alle Unterzeichner verbindlich, auch für diejenigen, die
 sie nicht angenommen haben.
-
-37
-
-0.784.607
 Art. XIX
-
-Fernmeldeverkehr
 
 Depositar
 
-1) Der Generalsekretär der Internationalen Seeschifffahrts-Organisation ist Depositar dieser Betriebsvereinbarung.34
+1) Der Generalsekretär der Internationalen Seeschifffahrts-Organisation ist Depositar dieser Betriebsvereinbarung.28
+
+28
+
+36
+
+Von der INMARSAT-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am
+13. Oktober 1989.
+
+INMARSAT
+
+0.784.607
+
 2) Der Depositar unterrichtet alle Staaten, die diese Vereinbarung unterzeichnen
 oder ihr beitreten, sowie alle Unterzeichner umgehend:
 a)
@@ -1915,19 +1890,13 @@ Geschehen zu London am 3. September 1976 in englischer, französischer, russisch
 und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in
 einer Urschrift, die beim Depositar hinterlegt wird; dieser übermittelt der Regierung
 jedes zur Internationalen Konferenz über die Errichtung eines Internationalen Fernmeldesatellitensystems eingeladenen Staates und der Regierung jedes anderen Staates, der das Übereinkommen unterzeichnet oder ihm beitritt, sowie jedem Unterzeichner eine beglaubigte Abschrift.
-
 (Es folgen die Unterschriften)
 
-34
-
-38
-
-Von der Inmarsat-Versammlung am 16. Oktober 1985 geändert, in Kraft getreten am 13.
-Oktober 1989.
+37
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
 Anhang
 
@@ -1973,6 +1942,8 @@ Thailand
 Türkei
 UdSSR, Weissrussische SSR und Ukrainische SSR
 
+38
+
 0,05
 0,05
 0,75
@@ -2011,11 +1982,9 @@ UdSSR, Weissrussische SSR und Ukrainische SSR
 0,05
 11,00
 
-39
-
 0.784.607
 
-Fernmeldeverkehr
+INMARSAT
 
 Vereinigte Republik Kamerun
 Vereinigte Staaten
@@ -2046,9 +2015,12 @@ der anfänglichen Investitionsanteile ausarbeitet und an alle in der Liste der a
 c) Ein Unterzeichner eines nicht unter Buchstabe a aufgeführten Staates, der die
 Betriebsvereinbarung vor ihrem Inkrafttreten unterzeichnet, teilt dem Depositar
 seinen anfänglichen Investitionsanteil mit, der seinem geplanten Benutzungsanteil
-des Inmarsat-Weltraumsegments entspricht. Der Depositar nimmt den neuen Unterzeichner und seinen anfänglichen Investitionsanteil in die Liste der anfänglichen
-Investitionsanteile unter Buchstabe a auf. Die geänderte Liste wird allen in der Liste
-aufgeführten Staaten übermittelt. Der anfängliche Investitionsanteil des neuen Unterzeichners bedarf der späteren Genehmigung oder Änderung durch den Rat. Ändert der Rat den Anteil, so ändert er die anfänglichen Investitionsanteile aller Unterzeichner und später die Investitionsanteile aller Unterzeichner entsprechend.
+des INMARSAT-Weltraumsegments entspricht. Der Depositar nimmt den neuen
+Unterzeichner und seinen anfänglichen Investitionsanteil in die Liste der anfänglichen Investitionsanteile unter Buchstabe a auf. Die geänderte Liste wird allen in
+der Liste aufgeführten Staaten übermittelt. Der anfängliche Investitionsanteil des
+neuen Unterzeichners bedarf der späteren Genehmigung oder Änderung durch den
+Rat. Ändert der Rat den Anteil, so ändert er die anfänglichen Investitionsanteile aller
+Unterzeichner und später die Investitionsanteile aller Unterzeichner entsprechend.
 d) Mit Inkrafttreten der Betriebsvereinbarung werden die Investitionsanteile der
 Unterzeichner durch entsprechende Änderung der anfänglichen Investitionsanteile
 der Unterzeichner festgelegt, so dass die Summe aller Investitionsanteile 100 Prozent beträgt.
@@ -2063,20 +2035,20 @@ Investitionsanteile aller Unterzeichner dadurch festgelegt, dass die anfänglich
 Investitionsanteile aller Unterzeichner entsprechend geändert werden, so dass die
 Summe aller Investitionsanteile 100 Prozent beträgt.
 
-40
-
-Inmarsat
-
-0.784.607
-
-g) Die nach Artikel V Absatz 8 der Betriebsvereinbarung festgelegten Investitionsanteile von 0,05 Prozent werden nicht nach den Buchstaben c, d, e und f dieses
-Anhangs erhöht.
-
-41
+39
 
 0.784.607
 
 Fernmeldeverkehr
+
+g) Die nach Artikel V Absatz 8 der Betriebsvereinbarung festgelegten Investitionsanteile von 0,05 Prozent werden nicht nach den Buchstaben c, d, e und f dieses
+Anhangs erhöht.
+
+40
+
+0.784.607
+
+INMARSAT
 
 Geltungsbereich des Übereinkommens und der
 Betriebsvereinbarung am 8. November 2002
@@ -2168,8 +2140,6 @@ Komoren
 21. Juli
 28. Oktober
 22. November
-
-42
 
 Inkrafttreten
 
@@ -2292,10 +2262,11 @@ Inkrafttreten
 1998
 1987
 2000
+41
 
 0.784.607
 
-Inmarsat
+Fernmeldeverkehr
 
 Vertragsstaaten
 
@@ -2305,8 +2276,6 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
-
-Inkrafttreten
 
 Korea (Süd-)
 Kroatien
@@ -2437,6 +2406,10 @@ Thailand
 1998 B
 1994 B
 
+42
+
+Inkrafttreten
+
 16. September
 24. November
 25. Juli
@@ -2522,11 +2495,10 @@ Thailand
 1994
 1998
 1994
-43
 
 0.784.607
 
-Fernmeldeverkehr
+INMARSAT
 
 Vertragsstaaten
 
@@ -2612,4 +2584,10 @@ Vereinigtes Königreich
 Das Vereinigte Königreich hat erklärt, dass das Übereinkommen auf die Register
 britischer Schiffe Anwendung findet, die in Registerhäfen im Vereinigten Königreich, in Hongkong und in Bermudas registriert sind.
 
+43
+
+0.784.607
+
 44
+
+Fernmeldeverkehr

@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convention du 3 septembre 1976 portant création de l'Organisation internationale de télécommunications mobiles par satellites (avec ac. d'exploitation et annexes)"
 lang: "fr"
-version: "1994-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19941209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19941209-fr-pdf-a.pdf"
+version: "1997-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19970626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19970626-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,10 @@ Texte original
 
 Convention
 portant création de l’Organisation internationale
-de télécommunications mobiles par satellites (inmarsat)1
+de télécommunications maritimes par satellites
+(INMARSAT)
 Conclue à Londres le 3 septembre 1976
-Approuvée par l’Assemblée fédérale le 16 décembre 19882
+Approuvée par l’Assemblée fédérale le 16 décembre 19881
 Instrument d’adhésion déposé par la Suisse le 17 mai 1989
 Entrée en vigueur pour la Suisse le 17 mai 1989
 
@@ -26,11 +27,11 @@ Entrée en vigueur pour la Suisse le 17 mai 1989
 Les Etats Parties à la présente Convention,
 considérant le principe énoncé dans la résolution 1721 (XVI) de l’Assemblée générale des Nations Unies, selon lequel les nations du monde doivent pouvoir communiquer dès que possible au moyen de satellites sur une base mondiale et non discriminatoire,
 considérant les dispositions pertinentes du Traité sur les principes régissant les
-activités des Etats en matière d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, conclu le 27 janvier 19673,
+activités des Etats en matière d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, conclu le 27 janvier 19672,
 notamment l’article premier qui affirme que l’espace extra-atmosphérique doit être
 utilisé pour le bien et dans l’intérêt de tous les pays,
 tenant compte du fait que le commerce mondial est tributaire des transports par mer,
-par air et par terre,4
+par air et par terre,3
 conscients de la possibilité d’améliorer considérablement le système maritime de
 détresse et de sécurité et la liaison entre les navires, entre les navires et leurs compagnies, ainsi qu’entre les équipages ou les passagers à bord et les personnes à terre en
 utilisant des satellites,
@@ -43,14 +44,11 @@ terriennes mobiles et les stations terriennes à terre que le secteur spatial,
 
 RO 1989 1926
 1
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 9 déc. 1994
-(RO 2007 3949).
-2
 Art. 1 al. 1 de l’AF du 16 déc. 1988 (RO 1989 1925)
-3
+2
 RS 0.790
-4
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+3
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 1
@@ -60,7 +58,7 @@ en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 Télécommunications
 
 déclarant qu’un système maritime à satellites doit être également ouvert aux communications aéronautiques et mobiles terrestres, ainsi qu’aux communications dans
-les eaux ne faisant pas partie du milieu marin, pour le bien de tous les pays,5
+les eaux ne faisant pas partie du milieu marin, pour le bien de tous les pays,4
 sont convenus de ce qui suit:
 Art. 1
 
@@ -95,21 +93,21 @@ e)
 l’expression «secteur spatial d’INMARSAT» désigne le secteur spatial dont
 INMARSAT est propriétaire ou locataire;
 
-f)6 le terme «navire» désigne un bâtiment de quelque type que ce soit, exploité
+f)5 le terme «navire» désigne un bâtiment de quelque type que ce soit, exploité
 en milieu marin ou dans les eaux ne faisant pas partie du milieu marin et englobe, entre autres, les engins à portance dynamique, les engins submersibles, les engins flottants et les plates-formes non ancrées de manière permanente;
 g)
 
 le terme «biens» comprend tout élément à l’égard duquel un droit de propriété peut être exercé, y compris tout droit contractuel;
 
-h)7 le terme «aéronef» désigne tout appareil pouvant se soutenir dans l’atmosphère grâce à des réactions de l’air autres que les réactions de l’air sur la
+h)6 le terme «aéronef» désigne tout appareil pouvant se soutenir dans l’atmosphère grâce à des réactions de l’air autres que les réactions de l’air sur la
 surface de la terre;
-i)8
+i)7
+
+4
 
 5
-
 6
 7
-8
 
 2
 
@@ -118,20 +116,20 @@ mobile par satellites destinée à être utilisée lorsqu’elle est en mouvemen
 pendant des haltes en des points non déterminés;
 
 Introduit par l’Assemblée d’INMARSAT le 16 oct. 1985. Nouvelle teneur selon les
-Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989, en vigueur pour la Suisse
+Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en vigueur pour la Suisse
 depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 Introduit par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le
 13 oct. 1989.
-Introduit par les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989, en
+Introduit par les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en
 vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
-j)9
+j)8
 
 Art. 2
 
@@ -162,21 +160,21 @@ communications de détresse et les communications pour la sauvegarde de la vie
 humaine, les communications pour les services de la circulation aérienne, ainsi que
 l’efficacité et la gestion des transports par mer, par air et par terre, les services
 maritimes, aéronautiques et autres services mobiles de correspondance publique et
-les possibilités de radiorepérage.10
+les possibilités de radiorepérage.9
 2. L’Organisation vise à desservir toutes les zones dans lesquelles le besoin de
 communications maritimes, aéronautiques et autres communications mobiles se fait
-sentir.11
+sentir.10
 3) L’Organisation exerce ses activités à des fins pacifiques exclusivement.
 
+8
 9
 10
-11
 
-Introduit par les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989, en
+Introduit par les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en
 vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 3
@@ -235,32 +233,32 @@ Accès au secteur spatial
 les nations et aux stations terriennes mobiles à terre suivant des conditions à fixer
 par le Conseil. En fixant ces conditions, le Conseil ne doit pas discriminer entre
 navires, entre aéronefs ou entre stations terriennes mobiles à terre pour des raisons
-de nationalité.12
+de nationalité.11
 
-12
+11
 
 4
 
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
 2. Le Conseil peut autoriser l’accès au secteur spatial d’INMARSAT de stations
 terriennes situées sur des structures exploitées en milieu marin, autres que les navires, et de stations terriennes mobiles situées sur des points fixes du sol, à condition et
 tant que l’exploitation de ces stations terriennes ne risque pas d’entraver de façon
-sensible la fourniture des services mobiles par satellites.13
+sensible la fourniture des services mobiles par satellites.12
 3. Les stations terriennes terrestres communiquant par le secteur spatial
 d’INMARSAT doivent être situées sur un territoire terrestre placé sous la juridiction
 d’une Partie et les Parties ou des organismes relevant de leur juridiction doivent en
 avoir l’entière propriété. Le Conseil peut autoriser une dérogation à cette règle s’il
-estime que ce serait dans l’intérêt de l’Organisation.14
+estime que ce serait dans l’intérêt de l’Organisation.13
 4. L’utilisation du secteur spatial d’INMARSAT par des stations terriennes mobiles
 situées dans les limites d’un territoire terrestre placé sous la juridiction d’un Etat est
 soumise aux règles applicables aux radiocommunications de cet Etat et ne doit pas
-porter préjudice à la sécurité de cet Etat.15
+porter préjudice à la sécurité de cet Etat.14
 Art. 8
 
 Autres secteurs spatiaux
@@ -270,7 +268,7 @@ toute personne relevant de leur juridiction se propose de prendre des dispositio
 pour utiliser ou mettre en service, individuellement ou conjointement, des installations d’un secteur spatial distinct pour répondre à certains des objectifs maritimes du
 secteur spatial d’INMARSAT, ou à tous ses objectifs maritimes, afin d’en garantir la
 compatibilité sur le plan technique avec le système INMARSAT et d’éviter que
-celui-ci ne subisse de préjudices économiques importants.16
+celui-ci ne subisse de préjudices économiques importants.15
 2) Le Conseil exprime ses vues sous la forme d’une recommandation de caractère
 non obligatoire relative à la compatibilité technique et fait part de ses vues à l’Assemblée en ce qui concerne les préjudices économiques.
 3) L’Assemblée exprime son opinion, sous forme de recommandations de caractère
@@ -280,16 +278,16 @@ en session extraordinaire à cette fin.
 tiennent compte des dispositions pertinentes du Règlement des radiocommunications
 de l’Union internationale des télécommunications.
 
+12
 13
 14
 15
-16
 
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Introduit par les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989, en
+Introduit par les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en
 vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
 
@@ -364,9 +362,9 @@ liée;
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
-c)17 elle autorise, sur recommandation du Conseil, la mise en place d’installations additionnelles du secteur spatial ayant pour objectif particulier ou
+c)16 elle autorise, sur recommandation du Conseil, la mise en place d’installations additionnelles du secteur spatial ayant pour objectif particulier ou
 primordial d’assurer des services de radiorepérage, de détresse ou de sécurité. Toutefois, les installations du secteur spatial mises en place pour assurer
 des services maritimes et aéronautiques et d’autres services mobiles de correspondance publique peuvent être utilisées sans cette autorisation pour les
 télécommunications à des fins de détresse, de sécurité et de radiorepérage;
@@ -408,8 +406,7 @@ Conseil – Composition
 
 1) Le Conseil est composé de vingt-deux représentants des Signataires comme suit:
 
-17
-18
+16
 
 a)
 
@@ -417,19 +414,18 @@ dix-huit représentants des Signataires ou groupes de Signataires non représent
 ont les parts d’investissement les plus élevées de l’Organisation. Si un
 groupe de Signataires et un Signataire ont des parts d’investissement égales,
 ce dernier a priorité. Si, du fait que deux Signataires ou plus ont des parts
-d’investissement égales, ou pour la raison précisée au par. (3) du présent article, le nombre des représentants au Conseil excède vingt-deux, ces Signataires sont néanmoins tous représentés à titre exceptionnel;18
+d’investissement égales, le nombre de représentants au Conseil excède
+vingt-deux, ces Signataires sont néanmoins tous représentés à titre exceptionnel;
 
 b)
 
 quatre représentants des Signataires non représentés par ailleurs au Conseil,
 élus par l’Assemblée, indépendamment de leurs parts d’investissement, de
 manière à garantir le respect du principe d’une représentation géographique
-équitable, compte dûment tenu des intérêts des pays en voie de développement. Tout Signataire élu pour représenter une région géographique repré-
+équitable, compte dûment tenu des intérêts des pays en voie de développement. Tout Signataire élu pour représenter une région géographique représente chaque Signataire de la région géographique qui est convenue d’être
 
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur de la phrase selon les Amendements de l'Assemblée d'INMARSAT du
-9 déc. 1994 (RO 2007 3949).
 
 7
 
@@ -437,20 +433,11 @@ Nouvelle teneur de la phrase selon les Amendements de l'Assemblée d'INMARSAT du
 
 Télécommunications
 
-sente chaque Signataire de la région géographique qui est convenue d’être
 ainsi représentée et qui n’est pas représentée par ailleurs au Conseil. Une
 élection prend effet à compter de la première réunion du Conseil qui suit
 l’élection et reste valable jusqu’à la session ordinaire suivante de l’Assemblée.
 2) L’insuffisance du nombre de représentants au Conseil, due à une vacance qui n’a
 pu être encore pourvue, n’invalide pas la composition du Conseil.
-3) Afin d’assurer la continuité de la représentation au sein du Conseil, un Signataire
-ou groupe de Signataires représenté en vertu de l’al. (a) du par. 1 du présent article
-ne cessera pas d’être représenté soit à titre individuel, soit en tant que groupe, par
-suite d’un changement quelconque dans la composition du Conseil résultant de
-l’entrée en vigueur de l’Accord d’exploitation pour un nouveau Signataire ou de la
-formation d’un nouveau groupe, tant qu’il ne sera pas procédé à la nouvelle détermination annuelle de toutes les parts d’investissement. Toutefois, la représentation en
-tant que partie d’un groupe cesse si le retrait de ce groupe d’un ou plusieurs Signataire(s) prive ledit groupe des qualités requises pour être représenté au Conseil en
-vertu du présent article.19
 Art. 14
 
 Conseil – Procédure
@@ -470,21 +457,10 @@ voix. Le Conseil peut adopter une procédure de vote différente pour l’élect
 membres de son bureau.
 3) a)
 
-19
-
-8
-
 Chaque représentant dispose d’une pondération des voix équivalant à la part
 ou aux parts d’investissement qu’il représente. Toutefois, aucun représentant
 ne peut utiliser, au nom d’un Signataire, plus de 25 % du total des voix pondérées de l’Organisation, si ce n’est conformément aux dispositions prévues
 à l’al. b) iv) ci-dessous.
-
-Introduit par les Amendements de l'Assemblée d'INMARSAT du 9 déc. 1994
-(RO 2007 3949).
-
-0.784.607
-
-Inmarsat
 
 b)
 
@@ -501,6 +477,13 @@ dernier entre les Signataires conformément aux montants notifiés. Si le
 total des montants notifiés excède le montant disponible pour répartition, le Conseil doit répartir ce dernier conformément aux modalités
 dont les Signataires ayant soumis une notification peuvent convenir, ou,
 faute d’un accord à cet égard, en proportion des montants notifiés;
+
+8
+
+0.784.607
+
+INMARSAT
+
 iii) une telle répartition doit être faite par le Conseil au moment de chaque
 détermination des parts d’investissement effectuée conformément à
 l’art. V de l’Accord d’exploitation. Aucune répartition ne doit porter la
@@ -509,7 +492,6 @@ iv) dans la mesure où la part d’investissement du Signataire qui excède
 25 % et qui est offerte pour répartition n’est pas répartie conformément
 à la procédure énoncée dans le présent paragraphe, la pondération des
 voix du représentant du Signataire peut excéder 25 %.
-
 c)
 
 Dans la mesure où un Signataire décide de ne pas offrir sa part d’investissement excédentaire aux autres Signataires, la pondération des voix correspondante de ce Signataire qui excède 25 % doit être répartie également entre
@@ -528,14 +510,7 @@ l’Organisation de la façon la plus économique et la plus efficace conformém
 dispositions de la présente Convention et de l’Accord d’exploitation. Afin de
 s’acquitter de ces responsabilités, le Conseil a les pouvoirs nécessaires pour exercer
 toutes les fonctions appropriées, y compris les suivantes:
-
-9
-
-0.784.607
-
-Télécommunications
-
-a)20 il détermine les besoins en matière de télécommunications maritimes, aéronautiques et autres télécommunications mobiles par satellites et il adopte les
+a)17 il détermine les besoins en matière de télécommunications maritimes, aéronautiques et autres télécommunications mobiles par satellites et il adopte les
 politiques, les plans, les programmes, les procédures et les mesures concernant la conception, la mise au point, la construction, la mise en place,
 l’acquisition par voie d’achat ou de bail, l’exploitation, l’entretien et
 l’utilisation du secteur spatial d’INMARSAT, y compris la passation de
@@ -545,9 +520,23 @@ b)
 il adopte et met en oeuvre des dispositions relatives à la gestion invitant le
 Directeur général à passer des contrats pour l’exécution des fonctions techniques et d’exploitation lorsque l’Organisation y a avantage;
 
-c)21 il adopte les critères et procédures d’approbation des stations terriennes terrestres, des stations terriennes mobiles et des stations terriennes de structures
+c)18 il adopte les critères et procédures d’approbation des stations terriennes terrestres, des stations terriennes mobiles et des stations terriennes de structures
 en milieu marin devant avoir accès au secteur spatial d’INMARSAT, ainsi
-que de vérification et de surveillance du fonctionnement des stations terriennes qui ont accès à ce secteur et en font usage. Dans le cas des stations terriennes mobiles, les critères doivent être suffisamment précis pour que les
+que de vérification et de surveillance du fonctionnement des stations terriennes qui ont accès à ce secteur et en font usage. Dans le cas des stations ter17
+18
+
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
+en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
+en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+
+9
+
+0.784.607
+
+Télécommunications
+
+riennes mobiles, les critères doivent être suffisamment précis pour que les
 autorités nationales chargées de la délivrance des licences d’exploitation
 puissent les utiliser à leur gré, en vue de l’approbation par type;
 d)
@@ -569,26 +558,9 @@ il adopte la politique à suivre en matière financière; il approuve le Règlem
 périodiquement les redevances d’utilisation du secteur spatial d’INMARSAT et il prend des décisions concernant toutes autres questions financières,
 y compris les parts d’investissement et la limitation du capital, conformément aux dispositions de la présente Convention et de l’Accord d’exploitation;
 
-h)22 il arrête les dispositions à prendre pour la consultation sur une base permanente d’organismes agréés par le Conseil comme représentant les propriétaires de navires, les exploitants d’aéronefs et les transporteurs terrestres, le
+h)19 il arrête les dispositions à prendre pour la consultation sur une base permanente d’organismes agréés par le Conseil comme représentant les propriétaires de navires, les exploitants d’aéronefs et les transporteurs terrestres, le
 personnel des transports maritimes, aéronautiques et terrestres et d’autres
 usagers des télécommunications maritimes et aéronautiques et autres télécommunications mobiles;
-20
-21
-22
-
-10
-
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-0.784.607
-
-Inmarsat
-
 i)
 
 il désigne un arbitre dans les cas où l’Organisation est partie à une procédure
@@ -609,6 +581,18 @@ des Parties n’informent le Dépositaire par écrit, dans un délai de soixante
 compter de la notification, qu’ils s’y opposent. Le Directeur général peut prendre ses
 fonctions dès qu’il a été procédé à sa nomination et en attendant que celle-si soit
 confirmée.
+
+19
+
+10
+
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
+en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 2) Le mandat du Directeur général est de six ans. Toutefois, le Conseil peut mettre
 fin aux fonctions du Directeur général de sa propre autorité. Le Conseil rend compte
 à l’Assemblée des raisons qui ont motivé sa décision.
@@ -631,13 +615,7 @@ Convention ou de l’Accord d’exploitation, d’assister et/ou de participer a
 de l’Organisation doivent être autorisés à assister et/ou à participer à ces réunions
 ainsi qu’à toute autre réunion tenue sous les auspices de l’Organisation, indépendamment du lieu où elles se tiennent. Les dispositions arrêtées avec le pays hôte
 doivent être compatibles avec ces obligations.
-
-11
-
-0.784.607
 Art. 18
-
-Télécommunications
 
 Dépenses afférentes aux réunions
 
@@ -658,6 +636,12 @@ amortir les investissements effectués par les Signataires et pour verser les so
 dues au titre de la rémunération du capital conformément aux dispositions de
 l’Accord d’exploitation.
 2) Les mêmes taux de redevances d’utilisation sont applicables à tous les Signataires pour chaque catégorie d’utilisation.
+11
+
+0.784.607
+
+Télécommunications
+
 3) Pour les organismes autres que les Signataires, qui sont autorisés à utiliser le
 secteur spatial d’INMARSAT conformément aux dispositions de l’art. 7, le Conseil
 peut fixer des taux de redevances d’utilisation différents de ceux qui sont applicables
@@ -690,11 +674,8 @@ contrat de manière à donner effet à la politique de passation des marchés ex
 internationaux publics, conformément aux procédures adoptées par le Conseil, à
 condition que, ce faisant, le Conseil encourage, conformément aux intérêts de l’Organisation, une concurrence à l’échelle mondiale dans la fourniture des biens et des
 services:
+
 12
-
-0.784.607
-
-Inmarsat
 
 a)
 
@@ -719,6 +700,10 @@ l’intérêt de l’Organisation d’engager les dépenses et de consacrer le t
 nécessaire au lancement d’un appel d’offre international public, sous réserve
 qu’au cas où il existerait plus d’une source d’approvisionnement, elles aient
 la possibilité de présenter des soumissions sur un pied d’égalité;
+
+0.784.607
+
+INMARSAT
 
 d)
 
@@ -747,20 +732,8 @@ a)
 le droit d’avoir communication sans redevance de toutes les inventions et de
 tous les renseignements techniques résultant de ces travaux;
 
-b)23 le droit de communiquer et de faire communiquer ces inventions et ces renseignements techniques aux Parties, aux Signataires et à toutes autres personnes relevant de la juridiction de toute Partie, ainsi que le droit d’utiliser,
+b)20 le droit de communiquer et de faire communiquer ces inventions et ces renseignements techniques aux Parties, aux Signataires et à toutes autres personnes relevant de la juridiction de toute Partie, ainsi que le droit d’utiliser,
 d’autoriser ou de faire autoriser des Parties, des Signataires et de telles autres
-
-23
-
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-13
-
-0.784.607
-
-Télécommunications
-
 personnes à utiliser ces inventions et renseignements techniques sans redevance relativement au secteur spatial d’INMARSAT et à toute station terrienne mobile ou station terrienne terrestre fonctionnant en liaison avec celui-ci.
 3) Dans le cas de travaux effectués sous contrat, le contractant conserve la propriété
 des droits aux inventions et renseignements techniques résultant de ce contrat.
@@ -773,6 +746,18 @@ accorder ces droits.
 stipulés à l’al. b) du par. 2) et au par. 4) lorsque, au cours des négociations, il est
 démontré au Conseil que l’absence d’une telle dérogation nuirait à l’intérêt de
 l’Organisation.
+
+20
+
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
+en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+
+13
+
+0.784.607
+
+Télécommunications
+
 6) Le Conseil peut également, dans des cas particuliers, lorsque des circonstances
 exceptionnelles le justifient, accorder une dérogation au principe stipulé au par. 3)
 lorsque toutes les conditions suivantes sont remplies:
@@ -793,9 +778,6 @@ lorsque et dans la mesure où le contractant n’est ni à même ni désireux d�
 7) En ce qui concerne les inventions et renseignements techniques sur lesquels elle a
 acquis des droits autrement qu’en vertu du par. 2), l’Organisation, dans la mesure où
 elle est habilitée à le faire, doit sur demande:
-
-14
-
 a)
 
 communiquer ou faire communiquer lesdites inventions et lesdits renseignements techniques à toute Partie ou à tout Signataire, sous réserve du remboursement de tout paiement effectué par elle ou exigé d’elle dans l’exercice
@@ -807,12 +789,7 @@ faire bénéficier toute Partie ou tout Signataire du droit de communiquer ou
 de faire communiquer lesdites inventions et lesdits renseignements techniques à toutes autres personnes relevant de la juridiction de toute Partie ainsi
 que le droit de les utiliser et d’autoriser ou de faire autoriser ces personnes à
 les utiliser:
-
-0.784.607
-
-Inmarsat
-
-i)24 sans redevance relativement au secteur spatial d’INMARSAT ou à toute
+i)21 sans redevance relativement au secteur spatial d’INMARSAT ou à toute
 autre station terrienne terrestre ou station terrienne mobile fonctionnant
 en liaison avec celui-ci;
 ii) à toute autre fin, selon des modalités et à des conditions équitables et
@@ -821,11 +798,24 @@ desdites inventions et desdits renseignements techniques ou tous autres
 organismes ou personnes autorisés ayant une part de la propriété desdites inventions et desdits renseignements techniques et sous réserve du
 remboursement de tout paiement effectué par l’Organisation ou exigé
 d’elle dans l’exercice desdits droits.
+
 8) La communication et l’utilisation de toutes les inventions et de tous les renseignements techniques sur lesquels l’Organisation a acquis tous droits s’effectuent, de
 par leurs modalités et conditions, sans discrimination à l’égard de tous les Signataires ou d’autres personnes relevant de la juridiction de toute Partie.
 9) Aucune des dispositions du présent article ne saurait empêcher l’Organisation de
 passer, si cela est souhaitable, des marchés avec des personnes assujetties aux lois et
 règlements nationaux relatifs à la communication de renseignements techniques.
+
+21
+
+14
+
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
+en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 Art. 22
 
 Responsabilité
@@ -849,18 +839,7 @@ Vérification des comptes
 Les comptes de l’Organisation sont vérifiés chaque année par un Commissaire aux
 comptes indépendant nommé par le Conseil. Toute Partie ou tout Signataire a droit
 d’accès aux comptes de l’Organisation.
-
-24
-
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-15
-
-0.784.607
 Art. 25
-
-Télécommunications
 
 Personnalité juridique
 
@@ -885,6 +864,13 @@ de l’Organisation.
 2) Tous les Signataires agissant en cette qualité, à l’exception du Signataire désigné
 par la Partie sur le territoire de laquelle le siège est situé, sont exonérés de l’impôt
 national sur le revenu au titre des sommes versées par l’Organisation dans le territoire de ladite Partie.
+
+15
+
+0.784.607
+
+Télécommunications
+
 3) a)
 
 Aussitôt que possible après l’entrée en vigueur de la présente Convention,
@@ -906,14 +892,7 @@ concluent un Protocole sur les privilèges et immunités de l’Organisation, de
 Directeur général, de son personnel, des experts exécutant des missions pour l’Organisation et des représentants des Parties et Signataires pendant qu’ils se trouvent sur
 le territoire des Parties dans le but d’exercer leurs fonctions. Ce Protocole est indépendant de la présente Convention et stipule les conditions dans lesquelles il cesse
 d’avoir effet.
-
-16
-
-0.784.607
-
-Inmarsat
-
-Art. 2725
+Art. 2722
 
 Relations avec les autres organisations internationales
 
@@ -936,6 +915,17 @@ siège de l’Organisation coordonne les fréquences à utiliser pour le secteur
 au nom de chaque Partie qui y consent, notifie à l’Union internationale des télécommunications les fréquences à utiliser à cette fin et lui communique d’autres
 renseignements, ainsi qu’il est prévu dans le Règlement des radiocommunications
 annexé à la Convention internationale des télécommunications.
+
+22
+
+16
+
+Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
+
+0.784.607
+
+INMARSAT
+
 Art. 29
 
 Retrait
@@ -955,16 +945,6 @@ qui se retire reste toutefois tenu, à moins que le Conseil n’en décide autre
 application de l’art. XIII de l’Accord d’exploitation, de verser sa part des contributions au capital nécessaires pour faire face aux engagements contractuels expressément autorisés par l’Organisation avant la réception de la notification et aux responsabilités découlant d’actes ou d’omissions qui ont précédé ladite réception. Sauf en
 ce qui concerne ces contributions au capital et les dispositions de l’art. 31 de la
 présente Convention et de l’art. XVI de l’Accord d’exploitation, le retrait prend
-25
-
-Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
-
-17
-
-0.784.607
-
-Télécommunications
-
 effet, et la présente Convention et/ou l’Accord d’exploitation cessent d’être en
 vigueur à l’égard de la Partie et/ou du Signataire qui se retire, trois mois après la
 date de réception par le Dépositaire de la notification mentionnée au par. 1).
@@ -989,6 +969,12 @@ Suspension et retrait obligatoire
 1) Un an au moins après la date à laquelle l’Organe directeur a reçu une notification
 écrite l’informant qu’apparemment une Partie a manqué à l’une quelconque des
 obligations qui lui incombent aux termes de la présente Convention, l’Assemblée,
+17
+
+0.784.607
+
+Télécommunications
+
 après avoir examiné toute observation présentée par ladite Partie, peut décider, si
 elle constate qu’il y a eu effectivement manquement à une obligation et que ce
 manquement compromet le bon fonctionnement de l’Organisation, que la Partie
@@ -1007,13 +993,6 @@ Convention et de l’art. XVI de l’Accord d’exploitation.
 d’exploitation, autres que les obligations imposées par le par. 1) de l’art. III de
 l’Accord d’exploitation, et s’il n’a pas remédié audit manquement dans les trois
 mois qui suivent la notification écrite qui lui est faite d’une résolution du Conseil
-
-18
-
-0.784.607
-
-Inmarsat
-
 prenant note dudit manquement, le Conseil peut, après examen des observations
 présentées par le Signataire et, le cas échéant, par la Partie intéressée, suspendre les
 droits du Signataire défaillant. Si, à l’issue d’un délai supplémentaire de trois mois et
@@ -1038,6 +1017,12 @@ la présente convention et de l’Accord d’exploitation.
 5) Un Signataire n’assume aucune obligation après qu’on lui a retiré la qualité de
 Membre, sous réserve de l’obligation qui lui revient de verser sa part des contributions au capital nécessaires pour faire face aux engagements contractuels expressément autorisés avant qu’on lui ait retiré la qualité de Membre et aux responsabilités
 découlant d’actes ou d’omissions qui ont précédé ce retrait, et sauf en ce qui
+18
+
+0.784.607
+
+INMARSAT
+
 concerne les dispositions de l’art. 31 de la présente Convention et de l’art. XVI de
 l’Accord d’exploitation.
 6) Si l’on retire la qualité de Membre à un Signataire, la Partie qui l’a désigné
@@ -1059,12 +1044,6 @@ Règlement des différends
 aux droits et obligations découlant de la présente Convention doit être réglé par voie
 de négociation entre les parties intéressées. Si, dans un délai d’un an à compter de la
 date à laquelle l’une quelconque des parties a demandé un règlement, celui-ci n’est
-19
-
-0.784.607
-
-Télécommunications
-
 pas intervenu, et si les parties au différend n’ont pas accepté de soumettre le différend à la Cour internationale de Justice ou n’ont pas approuvé une autre procédure
 de règlement, le différend peut, si les parties y consentent être soumis à l’arbitrage
 conformément à l’Annexe de la présente Convention. Une décision arbitrale au sujet
@@ -1084,7 +1063,13 @@ et le Signataire ou les Signataires en cause y consentent.
 Signataire qui ont cessé de l’être en ce qui concerne les différends relatifs aux droits
 et obligations découlant du fait qu’ils ont été Partie ou Signataire de la présente
 Convention.
+
+19
+
+0.784.607
 Art. 32
+
+Télécommunications
 
 Signature et ratification
 
@@ -1110,19 +1095,7 @@ dépôt de l’instrument approprié auprès du Dépositaire.
 date, un Etat peut faire connaître, par notification écrite adressée au Dépositaire,
 quels sont les registres maritimes, les aéronefs et les stations terriennes mobiles à
 terre relevant de son autorité et les stations terriennes terrestres placées sous sa
-juridiction auxquels la Convention s’applique.26
-
-26
-
-20
-
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-0.784.607
-
-Inmarsat
-
+juridiction auxquels la Convention s’applique.23
 4) Aucun Etat ne devient Partie à la présente Convention avant d’avoir signé
 l’Accord d’exploitation ou avant que l’organisme qu’il a désigné n’ait signé ledit
 Accord.
@@ -1148,6 +1121,17 @@ Amendements
 projets d’amendements sont soumis à l’Organe directeur qui en informe les autres
 Parties et les autres Signataires. Un préavis de trois mois doit s’écouler avant que le
 projet d’amendement ne soit examiné par le Conseil qui saisit l’Assemblée de ses
+23
+
+20
+
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
+en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+
+0.784.607
+
+INMARSAT
+
 vues dans un délai de six mois après la date de diffusion du projet. L’Assemblée
 n’étudie le projet qu’à l’issue d’un délai de six mois en tenant compte des vues
 exprimées par le Conseil. L’Assemblée peut, dans un cas particulier, réduire la durée
@@ -1163,19 +1147,9 @@ Art. 35
 Dépositaire
 
 1) Le Secrétaire général de l’Organisation maritime internationale est le Dépositaire
-de la présente Convention.27
+de la présente Convention.24
 2) Le Dépositaire informe au plus tôt tous les Etats qui signent la Convention ou qui
 y adhèrent et tous les Signataires:
-27
-
-Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
-
-21
-
-0.784.607
-
-Télécommunications
-
 a)
 
 de toute signature de la Convention;
@@ -1211,6 +1185,17 @@ enregistrement et publication, conformément aux dispositions de l’Art. 102 de
 Charte des Nations Unies.
 En foi de quoi, les soussignés, dûment autorisés par leurs Gouvernements respectifs,
 ont signé la présente Convention.
+
+24
+
+Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
+
+21
+
+0.784.607
+
+Télécommunications
+
 Fait à Londres ce trois septembre mil neuf cent soixante-seize en langues anglaise,
 espagnole, française et russe, tous les textes faisant également foi, en un seul exemplaire qui est déposé auprès du Dépositaire qui en adresse une copie certifiée
 conforme au Gouvernement de chacun des Etats qui ont été invités à participer à la
@@ -1221,10 +1206,9 @@ adhère.
 
 22
 
+INMARSAT
+
 0.784.607
-
-Inmarsat
-
 Annexe
 
 Procédures à suivre pour le règlement des différends
@@ -1323,7 +1307,7 @@ témoins entendus.
 les principes juridiques invoqués. Le mémoire de la partie demanderesse est suivi du
 24
 
-Inmarsat
+INMARSAT
 
 0.784.607
 
@@ -1403,7 +1387,7 @@ afférents à l’arbitrage qui lui incombent sont considérés comme une dépen
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
 Accord d’exploitation
 
@@ -1505,7 +1489,7 @@ l’aéronef ou à la station terrienne mobile à terre dont provient le trafic 
 
 28
 
-Inmarsat
+INMARSAT
 
 0.784.607
 
@@ -1515,7 +1499,7 @@ correspondant au territoire du pays dont provient le trafic ou à destination du
 est effectué est affectée au Signataire désigné par la Partie correspondant au territoire dont le trafic provient ou à destination duquel il est effectué. Toutefois, lorsque
 pour un Signataire donné, le rapport entre les parts correspondant à la station terrienne mobile et les parts correspondant au territoire est supérieur à 20:1, ce Signataire se voit affecter, après en avoir fait la demande au Conseil, une utilisation équivalant à deux fois la part correspondant au territoire ou à une part d’investissement
 de 0,1 pour cent, si celle-ci est plus élevée. Aux fins du présent paragraphe, on
-considère comme des navires les structures exploitées en milieu marin pour lesquelles le Conseil a autorisé l’accès au secteur spatial d’INMARSAT.28
+considère comme des navires les structures exploitées en milieu marin pour lesquelles le Conseil a autorisé l’accès au secteur spatial d’INMARSAT.25
 3) Avant de déterminer les parts d’investissement sur la base de l’utilisation
 conformément aux par. 1), 2) et 4), on établit la part d’investissement de chaque
 Signataire conformément à l’Annexe du présent Accord.
@@ -1550,9 +1534,9 @@ dispositions du par. 8) ne sont pas augmentées.
 8) Nonobstant toutes dispositions du présent article, aucun Signataire ne doit avoir
 une part d’investissement inférieure à 0,05 % du total des parts d’investissement.
 
-28
+25
 
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 29
@@ -1609,7 +1593,7 @@ somme représentant toute insuffisance ou tout excès de paiement, la rémuné-
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
 ration exigible est calculée mensuellement et se rapporte au montant net des
 éléments visés à l’al. a).
@@ -1721,7 +1705,7 @@ application de cet article.
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
 2) Si un Signataire, en tant que tel, est tenu en vertu d’un jugement définitif rendu
 par un tribunal compétent ou d’un compromis adopté ou approuvé par le Conseil de
@@ -1819,9 +1803,9 @@ navire, un aéronef ou dans une station terrienne sur une structure exploitée e
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
-marin qui n’est pas sous la juridiction d’une Partie, par un organisme de télécommunications autorisé.29
+marin qui n’est pas sous la juridiction d’une Partie, par un organisme de télécommunications autorisé.26
 3) Chaque demandeur d’approbation visé au par. 2) assume vis-à-vis de l’Organisation, en ce qui concerne les stations terriennes pour lesquelles il a présenté une
 demande, la responsabilité de faire respecter les procédures et normes prévues par
 l’Organisation à moins que, dans le cas où un Signataire a présenté la demande, la
@@ -1860,9 +1844,9 @@ de l’une des parties au différend, dans un délai d’un an à compter de la 
 ce qui concerne les différends relatifs aux droits et obligations découlant du fait qu’il
 a été Signataire du présent Accord.
 
-29
+26
 
-Nouvelle teneur selon les Amendements de l’Assemblée d’INMARSAT du 19 janv. 1989,
+Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
 en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 35
@@ -1901,11 +1885,11 @@ Art. XIX
 Dépositaire
 
 1) Le Secrétaire général de l’Organisation maritime internationale est le Dépositaire
-du présent Accord.30
+du présent Accord.27
 2) Le Dépositaire informe au plus tôt tous les Etats qui signent la Convention ou qui
 y adhèrent et tous les Signataires:
 
-30
+27
 
 36
 
@@ -1935,7 +1919,7 @@ des autres notifications et communications ayant trait au présent Accord.
 
 Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
 
-Inmarsat
+INMARSAT
 
 0.784.607
 
@@ -2041,7 +2025,7 @@ Ghana
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
 Irak
 République-unie du Cameroun
@@ -2294,7 +2278,7 @@ Entrée en vigueur
 
 0.784.607
 
-Inmarsat
+INMARSAT
 
 Etats parties
 
