@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "1997-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/19970426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-19970426-it-pdf-a.pdf"
+version: "2003-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20031120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20031120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19962
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
 Entrata in vigore per la Svizzera il 26 aprile 1997
 
-(Stato 10 agosto 2004)
+(Stato 1° giugno 2004)
 
 Gli Stati parte della presente Convenzione,
 Visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -658,7 +658,7 @@ Fatto a New York il 18 dicembre 1979.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo di applicazione della convenzione l'11 maggio 2004
+Campo di applicazione della convenzione il 20 novembre 2003
 Stati partecipanti
 
 Ratifica
@@ -906,7 +906,7 @@ Ecuador
 Egitto*
 El Salvador*
 Eritrea
-Estonia**
+Estonia
 Etiopia*
 Figi
 Filippine
@@ -1137,7 +1137,6 @@ successione (S)
 
 Kenya
 Kirghizistan
-Kiribati
 Kuwait*
 Laos
 Lesotho*
@@ -1179,10 +1178,10 @@ Pakistan*
 Panama
 Papua Nuova Guinea
 Paraguay
+Perù
 
 9 marzo
 10 febbraio
-17 marzo
 2 settembre
 14 agosto
 22 agosto
@@ -1224,6 +1223,7 @@ Paraguay
 29 ottobre
 12 gennaio
 6 aprile
+13 settembre
 
 16
 
@@ -1231,7 +1231,6 @@ Entrata in vigore
 
 1984 A
 1997 A
-2004 A
 1994 A
 1981
 1995
@@ -1273,10 +1272,10 @@ Entrata in vigore
 1981
 1995 A
 1987 A
+1982
 
 8 aprile
 12 marzo
-16 aprile
 2 ottobre
 13 settembre
 21 settembre
@@ -1318,10 +1317,10 @@ Entrata in vigore
 28 novembre
 11 febbraio
 6 maggio
+13 ottobre
 
 1984
 1997
-2004
 1994
 1981
 1995
@@ -1363,6 +1362,7 @@ Entrata in vigore
 1981
 1995
 1987
+1982
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
 
@@ -1377,7 +1377,6 @@ successione (S)
 
 Entrata in vigore
 
-Perù
 Polonia
 Portogallo**
 Regno Unito* **
@@ -1413,7 +1412,6 @@ Sudafrica
 Suriname
 Svezia**
 Svizzera*
-Swaziland
 Tagikistan
 Tanzania
 Thailandia*
@@ -1421,26 +1419,24 @@ Timor Est
 Togo
 Trinidad e Tobago*
 Tunisia*
+Turchia*
+Turkmenistan
 
-13 settembre
 30 luglio
 30 luglio
 7 aprile
 7 aprile
 
-1982
 1980
 1980
 1986
 1986
 
-13 ottobre
 3 settembre
 3 settembre
 7 maggio
 7 maggio
 
-1982
 1981
 1981
 1986
@@ -1476,7 +1472,6 @@ Tunisia*
 1° marzo
 2 luglio
 27 marzo
-26 marzo
 26 ottobre
 20 agosto
 9 agosto
@@ -1484,6 +1479,8 @@ Tunisia*
 26 settembre
 12 gennaio
 20 settembre
+20 dicembre
+1° maggio
 
 1986
 1986
@@ -1515,7 +1512,6 @@ Tunisia*
 1993 A
 1980
 1997
-2004 A
 1993 A
 1985
 1985 A
@@ -1523,6 +1519,8 @@ Tunisia*
 1983 A
 1990
 1985
+1985 A
+1997 A
 
 7 maggio
 7 maggio
@@ -1554,7 +1552,6 @@ Tunisia*
 31 marzo
 3 settembre
 26 aprile
-25 aprile
 25 novembre
 19 settembre
 8 settembre
@@ -1562,6 +1559,8 @@ Tunisia*
 26 ottobre
 11 febbraio
 20 ottobre
+19 gennaio
+31 maggio
 
 1986
 1986
@@ -1593,7 +1592,6 @@ Tunisia*
 1993
 1981
 1997
-2004
 1993
 1985
 1985
@@ -1601,6 +1599,8 @@ Tunisia*
 1983
 1990
 1985
+1986
+1997
 17
 
 0.108
@@ -1614,8 +1614,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Turchia*
-Turkmenistan
 Tuvalu
 Ucraina
 Uganda
@@ -1629,8 +1627,6 @@ Yemen*
 Zambia
 Zimbabwe
 
-20 dicembre
-1° maggio
 6 ottobre
 12 marzo
 22 luglio
@@ -1651,14 +1647,8 @@ a
 
 b
 
-Svizzera5
-a. Riserva relativa all’articolo 7 lettera b:6
-...
+Entrata in vigore
 
-18
-
-1985 A
-1997 A
 1999 A
 1981
 1985
@@ -1672,8 +1662,6 @@ a. Riserva relativa all’articolo 7 lettera b:6
 1985
 1991 A
 
-19 gennaio
-31 maggio
 5 novembre
 3 settembre
 21 agosto
@@ -1687,8 +1675,6 @@ a. Riserva relativa all’articolo 7 lettera b:6
 21 luglio
 12 giugno
 
-1986
-1997
 1999
 1981
 1985
@@ -1721,14 +1707,16 @@ Cina. In virtù della dichiarazione cinese del 19 ottobre 1999, la Convenzione �
 anche alla RAS Macao dal 20 dicembre 1999.
 
 Riserva
+Svizzera5
+a. Riserva relativa all’articolo 7 lettera b:
+È fatta salva la legislazione militare svizzera, secondo la quale le donne non possono
+esercitare nessuna funzione che implichi l’impiego delle armi, se non per l’autodifesa.
 
 5
-6
 
-Entrata in vigore
+18
 
 Art. 1 cpv. 1 del DF del 4 ott. 1996 (RU 1999 1577).
-RU 2004 3651
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
 
