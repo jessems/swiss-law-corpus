@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Verordnung des EFD vom 1. Februar 2002 über den Zolltarif für den Reisendenverkehr"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20030801-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EFD
 
 631.251.11
 
-vom 1. Februar 2002 (Stand am 22. Dezember 2003)
+vom 1. Februar 2002 (Stand am 9. Januar 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 5 Absatz 2 und 7 Absatz 3 der Reisendenverkehrsverordnung
@@ -36,7 +36,6 @@ Pauschalansätze
 1 In den Pauschalansätzen des Reisendentarifs sind die Zölle, die Bier-, Tabak- und
 
 Mineralölsteuer sowie die Monopolgebühr inbegriffen.
-
 2 In den Pauschalansätzen nicht inbegriffen sind die Mehrwertsteuer und alle übri-
 
 gen Steuern oder Gebühren.
@@ -101,6 +100,21 @@ gesalzen, getrocknet oder geräuchert;
 Würste und ähnliche Erzeugnisse aus Fleisch,
 geniessbaren Schlachtnebenprodukten oder Blut von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel;
+
+3
+
+4
+
+5
+
+6
+
+7
+
+3
+
+2
+
 Fleischzubereitungen und Fleischkonserven von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel:
 – bis 3,5 kg pro Person
@@ -109,16 +123,12 @@ Tieren der Zolltarifgruppe 1 und Hausgeflügel:
 zollfrei
 13.–– je kg
 
-3
-
 Butter und Rahm:
 – bis 1 kg/l pro Person
 – 1 kg/l übersteigende Menge
 
 zollfrei
 16.–– je kg/l
-
-4
 
 Milch, Käse, Quark und andere Milchprodukte:
 – bis 5 kg/l pro Person
@@ -127,16 +137,12 @@ Milch, Käse, Quark und andere Milchprodukte:
 zollfrei
 3.–– je kg/l
 
-5
-
 Vogeleier in der Schale:
 – bis 2,5 kg pro Person
 – 2,5 kg übersteigende Menge
 
 zollfrei
 3.70 je kg
-
-6
 
 Schnittblumen:
 – bis 20 kg pro Person
@@ -145,31 +151,36 @@ Schnittblumen:
 zollfrei
 35.–– je kg
 
-7
-
 Gemüse, frisch oder gefroren:
 – je Sorte bis 20 kg pro Person
-– 20 kg übersteigende Menge
 
 zollfrei
-3.70 je kg
 
-3
-
-2
-
-Bereinigt durch Ziff. I der V des EFD vom 22. Juli 2003 (AS 2003 4743).
+Bereinigt durch Ziff. I der V des EFD vom 22. Juli 2003 (AS 2003 4743) und vom
+8. Dez. 2004 (AS 2007 35).
 
 Zolltarif für den Reisendenverkehr
 
-631.251.11
-
 Zolltarifgruppe
-
-Warenbezeichnung
 
 8
 
+9
+
+10
+
+11
+
+12
+
+13
+
+Warenbezeichnung
+
+Pauschalansatz
+Franken
+
+– 20 kg übersteigende Menge
 Äpfel, Birnen, Quitten, Pflaumen, Zwetschgen,
 Reineclauden, Mirabellen, Aprikosen, Kirschen,
 Erdbeeren, Himbeeren, Johannisbeeren, Brombeeren
@@ -188,16 +199,12 @@ Pommes-Chips, Pommes frites:
 zollfrei
 7.50 je kg
 
-10
-
 Getreide, ausgenommen Reis; Müllereierzeugnisse:
 – je Sorte bis 20 kg pro Person
 – 20 kg übersteigende Menge
 
 zollfrei
 1.50 je kg
-
-11
 
 Öle, Fette und Margarine zu Speisezwecken:
 – bis 4 kg/l pro Person
@@ -213,12 +220,6 @@ Alkohol; Apfel- und Birnenwein:
 
 zollfrei
 –. 90 je l
-
-9
-
-12
-
-13
 
 Wein aus frischen Weintrauben:
 – Schaumwein
@@ -240,10 +241,15 @@ Stoffen aromatisiert, ausgenommen Sangria:
 
 16
 
-17
+631.251.11
 
-Pauschalansatz
-Franken
+Branntwein, Likör und andere Spirituosen:
+– bis 20 % Vol.
+– über 20 bis 40 % Vol.
+– über 40 bis 60 % Vol.
+– über 60 % Vol.
+
+3.70 je kg
 
 1.30 je l
 –.60 je l
@@ -253,26 +259,11 @@ Franken
 3.50 je l
 gemäss
 Zolltarifgruppe 16
-
-Branntwein, Likör und andere Spirituosen:
-– bis 20 % Vol.
-– über 20 bis 40 % Vol.
-– über 40 bis 60 % Vol.
-– über 60 % Vol.
-
 6.–– je l
 12.–– je l
 18.–– je l
 23.–– je l
 
-Tabakwaren:
-– Zigarren
-– Zigaretten
-– Schnitttabak
-
-15.55 je kg
-106.20 je kg
-9.90 je kg
 3
 
 631.251.11
@@ -281,21 +272,33 @@ Zolltarifgruppe
 
 Warenbezeichnung
 
-Zollordnung im allgemeinen
+17
 
-Pauschalansatz
-Franken
+Tabakwaren:
+– Zigarren
+– Zigaretten
+– Schnitttabak
+– Zigarettenpapier
 
 18
 
 Benzin, Dieselöl, zur Verwendung als Treibstoff
 
-–.75 je l
-
 19
 
 Andere Waren
 
-zollfrei
-
 4
+
+Zollordnung im allgemeinen
+
+Pauschalansatz
+Franken
+
+15.55 je kg
+124.05 je kg
+11.70 je kg
+1.50 Rp. je
+Stück
+–.75 je l
+zollfrei

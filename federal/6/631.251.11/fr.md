@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Ordonnance du DFF du 1<sup>er</sup> février 2002 sur le tarif pour le trafic des voyageurs"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20030801-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ sur le tarif pour le trafic des voyageurs
 
 631.251.11
 
-du 1er février 2002 (Etat le 22 décembre 2003)
+du 1er février 2002 (Etat le 9 janvier 2007)
 
 Le Département fédéral des finances,
-vu les art. 5, al. 2, et 7, al. 3, de l’ordonnance du 30 janvier 2002 sur le trafic des
-voyageurs1,
+vu les art. 5, al. 2, et 7, al. 3, de l’ordonnance du 30 janvier 2002 sur le trafic
+des voyageurs1,
 arrête:
 Art. 1
 
@@ -96,8 +96,8 @@ en franchise
 
 Viandes et abats comestibles des animaux du groupe
 tarifaire 1, salés, séchés ou fumés
-Viandes et abats comestibles de volaille de tout
-genre, frais, réfrigérés, congelés, salés, séchés ou fumés;
+Viandes et abats comestibles de volaille de tout genre,
+frais, réfrigérés, congelés, salés, séchés ou fumés;
 Saucisses, saucissons et produits similaires, de
 viande, d’abats comestibles ou de sang d’animaux du
 groupe tarifaire 1 et de volaille;
@@ -159,7 +159,7 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Mise à jour selon le ch. I de l'O du DFF du 22 juillet 2003 (RO 2003 4743)
+Mise à jour selon le ch. I de l'O du DFF du 8 déc. 2004 (RO 2007 35).
 
 Tarif pour le trafic des voyageurs
 
@@ -188,7 +188,7 @@ pommes-chips, pommes frites:
 en franchise
 7.50 par kg
 
-Céréales, à l’exception du riz ; produits de la
+Céréales, à l’exception du riz; produits de la
 minoterie:
 – par sorte jusqu’à 20 kg par personne
 – quantité excédant 20 kg
@@ -269,9 +269,11 @@ Eaux-de-vie, liqueurs et autres spiritueux:
 Tabacs fabriqués:
 – cigares
 – cigarettes
+– tabac coupé
 
 15.55 par kg
-106.20 par kg
+124.05 par kg
+11.70 par kg
 3
 
 631.251.11
@@ -286,9 +288,10 @@ Régime général
 Taux forfaitaire
 Francs
 
-– tabac coupé
+– papier à cigarettes
 
-9.90 par kg
+1.50 ct. par
+pièce
 
 18
 
