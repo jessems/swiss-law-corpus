@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV)"
 short: "GgV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20010101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.232.21
 
 (GgV)
-vom 9. Dezember 1985 (Stand am 5. Dezember 2000)
+vom 9. Dezember 1985 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 13 des Bundesgesetzes vom 19. Juni 19591 über die Invalidenversicherung (IVG),
@@ -91,128 +91,246 @@ Anhang3
 Liste der Geburtsgebrechen
 I. Haut
 101.
-102.
-103.
-104.
-105.
-
-107.
-109.
-
-110.
-111.
-112.
-113.
 
 Cicatrices cutaneae congenitae, sofern Operation notwendig ist (siehe auch
 Ziff. 112)
+
+102.
+
 Pterygien und kutane Syndaktylien
+
+103.
+
 Angeborene Dermoidzysten der Orbita, der Nasenwurzel, des Halses, des
 Mediastinums und des Sacrums
+
+104.
+
 Dysplasia ectodermalis
+
+105.
+
 Angeborene blasenbildende Hautkrankheiten (Epidermolysis bullosa hereditaria, Acrodermatitis enteropathica und Pemphigus benignus familiaris
 chronicus)
+
+107.
+
 Angeborene ichthyosiforme Krankheiten und angeborene palmoplantare Keratosen
+
+109.
+
 Naevus congenitus, sofern eine Behandlung wegen maligner Entartung notwendig ist oder wegen der Grösse oder Lokalisation eine einfache Excision
 nicht genügt.
+
+110.
+
 Angeborene Hautmastocytosen (Urticaria pigmentosa und diffuse Hautmastocytose)
+
+111.
+
 Xeroderma pigmentosum
+
+112.
+
 Angeborene Hautaplasien, sofern Operation oder Spitalbehandlung notwendig ist
+
+113.
+
 Amastia congenita und Athelia congenita
 
 II. Skelett
 A. Systemerkrankungen des Skeletts
-121. Chondrodystrophie (wie Achondroplasie, Hypochondroplasie, Dysplasia
+121.
+
+Chondrodystrophie (wie Achondroplasie, Hypochondroplasie, Dysplasia
 epiphysaria multiplex)
-122. Chondromatosis multiplex
-123. Angeborene Dysostosen
-124. Kartilaginäre Exostosen, sofern Operation notwendig ist
+
+122.
+
+Enchondromatose
+
+123.
+
+Angeborene Dysostosen
+
 3
 
 Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367), 28. Sept.
 1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995 (AS 1995 5244),
 9. Sept. 1997 (AS 1997 2226), 4. Sept. 1998 (AS 1998 2731), 25. Juni 1999 (AS 1999
-2402) und 10. Juli 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2754).
+2402), 10. Juli 2000 (AS 2000 2754) und 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4232).
 
 3
 
 831.232.21
 
-125.
-126.
-127.
-
 Invalidenversicherung
+
+124.
+
+Kartilaginäre Exostosen, sofern Operation notwendig ist
+
+125.
 
 Angeborene Hemihypertrophien und andere Körperasymmetrien, sofern
 Operation notwendig ist
+
+126.
+
 Osteogenesis imperfecta
+
+127.
+
 Osteopetrosis
+
+128.
+
+fibröse Dysplasie
 
 B. Regionale Skelettmissbildungen
 a. Kopf
-141. Angeborene Schädeldefekte
-142. Kraniosynostosen, sofern Operation notwendig ist
-143. Platybasie (basale Impression)
+141.
+
+Angeborene Schädeldefekte
+
+142.
+
+Kraniosynostosen, sofern Operation notwendig ist
+
+143.
+
+Platybasie (basale Impression)
+
 b. Wirbelsäule
-151. ...
-152. Angeborene Wirbelmissbildungen (hochgradige Keilwirbel, Blockwirbel
+151.
+
+...
+
+152.
+
+Angeborene Wirbelmissbildungen (hochgradige Keilwirbel, Blockwirbel
 wie Klippel-Feil, aplastische Wirbel und hochgradig dysplastische Wirbel)
+
 c. Rippen, Thorax, Schulterblätter
-161. Costae cervicales, sofern Operation notwendig ist
-162. Fissura sterni congenita
-163. Trichterbrust, sofern Operation notwendig ist
-164. Hühnerbrust, sofern Operation oder Orthese notwendig sind
-165. Scapula alata congenita und Sprengelsche Deformität
-166. Angeborene Torsion des Sternums, sofern Operation notwendig ist
-167. Angeborene seitliche Thoraxwanddeformitäten, sofern Operation
+161.
+
+Costae cervicales, sofern Operation notwendig ist
+
+162.
+
+Fissura sterni congenita
+
+163.
+
+Trichterbrust, sofern Operation notwendig ist
+
+164.
+
+Hühnerbrust, sofern Operation oder Orthese notwendig sind
+
+165.
+
+Scapula alata congenita und Sprengelsche Deformität
+
+166.
+
+Angeborene Torsion des Sternums, sofern Operation notwendig ist
+
+167.
+
+Angeborene seitliche Thoraxwanddeformitäten, sofern Operation
 notwendig ist
+
 d. Extremitäten
-170. Coxa vara congenita, sofern Operation notwendig ist
-171. Coxa antetorta aut retrotorta congenita, sofern Operation notwendig ist
-172. Angeborene Pseudarthrosen der Extremitäten
-174. ...
-176. Amelien, Dysmelien und Phokomelien
-177. Übrige angeborene Defekte und Missbildungen der Extremitäten, sofern
+170.
+
+Coxa vara congenita, sofern Operation notwendig ist
+
+171.
+
+Coxa antetorta aut retrotorta congenita, sofern Operation notwendig ist
+
+172.
+
+Angeborene Pseudarthrosen der Extremitäten
+
+174.
+
+...
+
+176.
+
+Amelien, Dysmelien und Phokomelien
+
+177.
+
+Übrige angeborene Defekte und Missbildungen der Extremitäten, sofern
 Operation, Apparateversorgung oder Gipsverband notwendig sind
-178. Angeborene Tibia-Innentorsion, ab vollendetem viertem Lebensjahr, sofern
-Operation notwendig ist
 
-III. Gelenke, Muskeln und Sehnen
-180.
-181.
+178.
+
+Angeborene Tibia-Innen- und Aussentorsion, ab vollendetem vierten
+Lebensjahr, sofern Operation notwendig ist
+
 4
-
-Pes adductus aut metatarsus varus congenitus, sofern Operation notwendig
-ist
-Arthromyodysplasia congenita (Arthrogryposis)
 
 Geburtsgebrechen
 
 831.232.21
 
+III. Gelenke, Muskeln und Sehnen
+180.
+
+Pes adductus aut metatarsus varus congenitus, sofern Operation notwendig
+ist
+
+181.
+
+Arthromyodysplasia congenita (Arthrogryposis)
+
 182.
-183.
-184.
-185.
-188.
-189.
-190.
-191.
-192.
-193.
-194.
 
 Pes equinovarus congenitus
+
+183.
+
 Luxatio coxae congenita und Dysplasia coxae congenita
+
+184.
+
 Dystrophia musculorum progressiva und andere congenitale Myopathien
+
+185.
+
 Myasthenia gravis congenita
+
+188.
+
 Torticollis congenita, sofern Operation notwendig ist
+
+189.
+
 Myositis ossificans progressiva congenita
+
+190.
+
 Aplasie und hochgradige Hypoplasie von Skelettmuskeln
+
+191.
+
 Tendovaginosis stenosans congenita
+
+192.
+
 Adynamia episodica hereditaria
+
+193.
+
 Angeborener Plattfuss, sofern Operation oder Gipsverband notwendig sind
+
+194.
+
 Angeborene Luxation des Kniegelenks, sofern Operation, Apparateversorgung oder Gipsverband notwendig sind
 
 195
@@ -222,93 +340,157 @@ Angeborene Patellaluxation, sofern Operation notwendig ist
 IV. Gesicht
 Hängt die Anerkennung eines Geburtsgebrechens von der kephalometrischen Beurteilung ab (Ziff. 208, 209 und 210), so beginnt die Leistungspflicht der IV von dem
 Moment an, wo die entsprechenden Winkelwerte kephalometrisch ausgewiesen sind.
-201. Cheilo-gnatho-palatoschisis (Lippen-, Kiefer-, Gaumenspalte)
-202. Mediane, schräge und quere Gesichtsspalten
-203. Angeborene Nasen- und Lippenfistel
-204. Proboscis lateralis
-205. Angeborene Dysplasie der Zähne, sofern mindestens zwölf Zähne der zweiten Dentition nach Durchbruch hochgradig befallen sind und sofern bei diesen eine definitive Versorgung mittels zirkulärer Umfassungen voraussehbar
-ist
-206. Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen
+201.
+
+Cheilo-gnatho-palatoschisis (Lippen-, Kiefer-, Gaumenspalte)
+
+202.
+
+Mediane, schräge und quere Gesichtsspalten
+
+203.
+
+Angeborene Nasen- und Lippenfistel
+
+204.
+
+Proboscis lateralis
+
+205.
+
+Angeborene Dysplasie der Zähne, sofern mindestens 12 Zähne der zweiten
+Dentition nach Durchbruch hochgradig befallen sind, bei der
+Odontodysplasie (ghost teeth) genügt der Befall von zwei Zähnen in einem
+Quadranten
+
+206.
+
+Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen
 oder vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne
-207. Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine apparative Behandlung verlangt
-208. Micrognathia inferior congenita mit im ersten Lebensjahr auftretenden behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn die kephalometrische Beurteilung eine Diskrepanz der sagittalen Kieferbasenrelation
-mit einem Winkel ANB von mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei Kombination mit einem Kieferbasenwinkel von
+
+207.
+
+Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine apparative Behandlung verlangt
 
 5
 
 831.232.21
 
-209.
-
-210.
-
-211.
-212.
-213.
-214.
-215.
-216
-
-218
-
 Invalidenversicherung
 
-mindestens 37 Grad) ergibt oder wenn bei den bleibenden Zähnen, exklusive Weisheitszähne, eine buccale Nonokklusion von mindestens drei Antagonistenpaaren im Seitenzahnbereich pro Kieferhälfte vorliegt.
+208.
+
+Micrognathia inferior congenita mit im ersten Lebensjahr auftretenden
+behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn die
+kephalometrische Beurteilung nach Durchbruch der bleibenden Incisiven
+eine Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB
+von mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei
+Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad) ergibt
+oder wenn bei den bleibenden Zähnen, exclusive Weisheitszähne, eine
+buccale Nonokklusion von mindestens drei Antagonistenpaaren im
+Seitenzahnbereich pro Kieferhälfte vorliegt
+
+209.
+
 Mordex apertus congenitus, sofern ein vertikal offener Biss nach Durchbruch der bleibenden Incisiven besteht und die kephalometrische Beurteilung einen Kieferbasenwinkel von 40 Grad und mehr (bzw. von mindestens
 37 Grad bei Kombination mit einem Winkel ANB von mindestens 7 Grad)
 ergibt. Mordex clausus congenitus, sofern ein Tiefbiss nach Durchbruch der
 bleibenden Incisiven besteht und die kephalometrische Beurteilung einen
 Kieferbasenwinkel von 12 Grad und weniger (bzw. von 15 Grad und weniger bei Kombination mit einem Winkel ANB von mindestens 7 Grad) ergibt
-Prognathia inferior congenita, sofern die kephalometrische Beurteilung eine
-Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB von
-mindestens – 1 Grad ergibt und sich mindestens zwei Antagonistenpaare der
-zweiten Dentition in frontaler Kopf- oder Kreuzbissrelation befinden oder
-sofern eine Diskrepanz von +1 Grad und weniger bei Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad und mehr, respektive von
-15 Grad und weniger vorliegt
+
+210.
+
+Prognathia inferior congenita, sofern die kephalometrische Beurteilung nach
+Durchbruch der bleibenden Incisiven eine Diskrepanz der sagittalen
+Kieferbasenrelation mit einem Winkel ANB von mindestens –1 Grad ergibt
+und sich mindestens zwei Antagonistenpaare der zweiten Dentition in
+frontaler Kopf- oder Kreuzbissrelation befinden oder sofern eine Diskrepanz
+von +1 Grad und weniger bei Kombination mit einem Kieferbasenwinkel
+von mindestens 37 Grad und mehr, respektive von 15 Grad und weniger
+vorliegt
+
+211.
+
 Epulis des Neugeborenen
+
+212.
+
 Choanalatresie (ein- oder beidseitig)
+
+213.
+
 Glossoschisis
+
+214.
+
 Macro- und Microglossia congenita, sofern Operation der Zunge notwendig
 ist
+
+215.
+
 Angeborene Zungenzysten und -Tumoren
+
+216
+
 Angeborene Speicheldrüsen- und Speichelgangaffektionen
 (Fisteln, Stenosen, Zysten, Tumoren, Ektasien und Hypo- oder Aplasien
 sämtlicher grosser Speicheldrüsen).
-Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren
-oder mindestens zwei nebeneinanderliegende Zähne im Bereich der Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition betroffen
-sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und ankylosierten Zähnen gleichgestellt.
 
-V. Hals
-231.
-232.
+218
+
+Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren
+oder mindestens zwei nebeneinanderliegende Zähne im Bereich der
+Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition
+betroffen sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und
+ankylosierten Zähnen gleichgestellt.
 
 6
-
-Struma congenita
-Angeborene Halszysten, -fisteln, -spalten und -tumoren (Reichertscher
-Knorpel)
 
 Geburtsgebrechen
 
 831.232.21
 
+V. Hals
+231.
+
+Struma congenita
+
+232.
+
+Angeborene Halszysten, -fisteln, -spalten und -tumoren (Reichertscher
+Knorpel)
+
 VI. Lungen
 241.
-242.
-243.
-244.
-245.
-247.
-248.
-249.
 
 Angeborene Bronchiektasien
+
+242.
+
 Angeborenes lobäres Emphysem
+
+243.
+
 Partielle Agenesie und Hypoplasie der Lungen
+
+244.
+
 Angeborene Lungenzysten und -tumoren
+
+245.
+
 Angeborene Lungensequestrierung
+
+247.
+
 Syndrom der hyalinen Membranen
+
+248.
+
 Mikity-Wilson-Syndrom
+
+249.
+
 Primäre ciliäre Dyskinesie (sofern die elektronenmikroskopische Untersuchung in einem infektfreien Intervall durchgeführt wurde)
 
 VII. Luftwege
@@ -323,417 +505,624 @@ Angeborene Mediastinaltumoren und -zysten
 
 IX. Speiseröhre, Magen und Darm
 271.
-272.
-273.
-274.
-275.
-276.
-277.
-278.
-279.
-280.
-281.
-282
 
 Atresia et stenosis oesophagi congenita et fistula oesophagotrachealis
-Megaoesophagus congenitus
-Hypertrophische Pylorusstenose
-Atresia et stenosis ventriculi, intestini, recti et ani congenita
-Angeborene Zysten, Tumoren, Duplikaturen und Divertikel
-Darmlageanomalien exclusive Coecum mobile
-Neugeborenenileus
-Aganglionose und Ganglienzell-Anomalien des Dick- oder Dünndarms
-Coeliakie infolge kongenitaler Gliadinintoleranz
-Kongenitaler gastrooesophagealer Reflux, sofern Operation notwendig ist
-Angeborene Zwerchfellmissbildungen
-Nekrotisierende Enterocolitis bei Frühgeborenen mit einem Geburtsgewicht
-unter 2000 g oder bei Neugeborenen, sofern sie innerhalb von vier Wochen
-nach der Geburt manifest wird.
 
+272.
+
+Megaoesophagus congenitus
+
+273.
+
+Hypertrophische Pylorusstenose
+
+274.
+
+Atresia et stenosis ventriculi, intestini, recti et ani congenita
+
+275.
+
+Angeborene Zysten, Tumoren, Duplikaturen und Divertikel
+
+276.
+
+Darmlageanomalien exclusive Coecum mobile
+
+277.
+
+Neugeborenenileus
+
+278.
+
+Aganglionose und Ganglienzell-Anomalien des Dick- oder Dünndarms
+
+279.
+
+Coeliakie infolge kongenitaler Gliadinintoleranz
 7
 
 831.232.21
 
 Invalidenversicherung
 
+280.
+
+Kongenitaler gastrooesophagealer Reflux, sofern Operation notwendig ist
+
+281.
+
+Angeborene Zwerchfellmissbildungen
+
+282
+
+Nekrotisierende Enterocolitis bei Frühgeborenen mit einem Geburtsgewicht
+unter 2000 g oder bei Neugeborenen, sofern sie innerhalb von vier Wochen
+nach der Geburt manifest wird.
+
 X. Leber, Gallenwege und Pankreas
 291.
-292.
-293.
-294.
-295.
-296.
 
 Angeborene Atresie und Hypoplasie der Gallenwege
+
+292.
+
 Angeborene Choledochuszyste
+
+293.
+
 Angeborene Leberzysten
+
+294.
+
 Angeborene Leberfibrose
+
+295.
+
 Angeborene Lebertumoren
+
+296.
+
 Angeborene Pankreasmissbildungen und -zysten
 
 XI. Bauchwand
 302.
-303
 
 Omphalozele und Laparoschisis
+
+303
+
 Hernia inguinalis lateralis
 
 XII. Herz, Gefäss- und Lymphsystem
 311.
-312.
-313.
-314.
 
 Haemangioma cavernosum aut tuberosum
+
+312.
+
 Lymphangioma congenitum, Lymphangiectasia congenita
+
+313.
+
 Angeborene Herz- und Gefässmissbildungen
+
+314.
+
 Angeborene intestinale Lymphangiektasie
 
 XIII. Milz, Blut und reticuloendotheliales System
 321.
+
+Anämien, Leukopenien und Thrombozytopenien des Neugeborenen
+
 322.
+
+Angeborene hypo- und aregeneratorische Anämien, Leuko- und Thrombozytopenien
+
 323.
+
+Angeborene hämolytische Anämien (Erythrozyto-, Enzymo- und Hämoglobinopathien)
+
 324.
-325.
-326.
-327
-329.
-330.
+
+Angeborene Koagulopathien und Thrombozytopathien (Hämophilien und
+andere Defekte von Gerinnungsfaktoren)
 
 8
 
-Anämien, Leukopenien und Thrombozytopenien des Neugeborenen
-Angeborene hypo- und aregeneratorische Anämien, Leuko- und Thrombozytopenien
-Angeborene hämolytische Anämien (Erythrozyto-, Enzymo- und Hämoglobinopathien)
-Angeborene Koagulopathien und Thrombozytopathien (Hämophilien und
-andere Defekte von Gerinnungsfaktoren)
-Hyperbilirubinaemia neonati verschiedener Ursache, sofern Blutaustauschtransfusion vorgenommen werden musste
-Angeborenes Immun-Defekt-Syndrom (IDS)
-Hereditäres Angioödem
-Leukämie des Neugeborenen
-Histiozytosen (eosinophiles Granulom, Hand-Schüller-Christian und
-Letterer-Siwesche Krankheit)
-
 Geburtsgebrechen
 
-331.
-333.
+325.
 
 831.232.21
 
-Angeborene Polyglobulie, sofern eine therapeutische Blutentnahme (Aderlass) mit Plasmaersatz erfolgen musste
+Hyperbilirubinaemia neonati verschiedener Ursache, sofern Blutaustauschtransfusion vorgenommen werden musste
+
+326.
+
+Angeborenes Immun-Defekt-Syndrom (IDS)
+
+327
+
+Hereditäres Angioödem
+
+329.
+
+Leukämie des Neugeborenen
+
+330.
+
+Histiozytosen (eosinophiles Granulom, Hand-Schüller-Christian und
+Letterer-Siwesche Krankheit)
+
+331.
+
+Angeborene Polyglobulie, sofern eine therapeutische Blutentnahme
+(Aderlass) mit Plasmaersatz erfolgen musste
+
+333.
+
 Angeborene Missbildungen und Ektopien der Milz
 
 XIV. Urogenitalsystem
 341.
-342.
-343.
-344.
-345.
-346.
-348.
-349.
-350.
-351.
-352.
-353.
-354.
-355.
-356.
-357.
-358.
-359.
-361.
 
 Kongenitale Glomerulo- und Tubulopathien
+
+342.
+
 Missbildungen, Doppelbildungen und Defekte der Nieren, inklusive Hypoplasien, Agenesien und Dystopien
+
+343.
+
 Angeborene Nierentumoren und -zysten
+
+344.
+
 Hydronephrosis congenita
+
+345.
+
 Uretermissbildungen (Stenosen, Atresien, Ureterocele, Lageanomalien und
 Megaureter)
+
+346.
+
 Kongenitaler vesico-ureteraler Reflux
+
+348.
+
 Angeborene Missbildungen der Blase (wie Diverticulum vesicae, Megacystis congenita)
+
+349.
+
 Angeborene Blasentumoren
+
+350.
+
 Extrophia vesicae
+
+351.
+
 Atresia et stenosis urethrae congenita, Urethraldivertikel
+
+352.
+
 Hypospadie und Epispadie
+
+353.
+
 Fistula vesico-umbilicalis et cystis congenita urachi
+
+354.
+
 Fistulae recto-urogenitales congenitae
+
+355.
+
 Kryptorchismus (unilateral oder bilateral), sofern Operation notwendig ist
+
+356.
+
 Hydrocele testis et funiculi congenita und Zysten des Ligamentum teres, sofern Operation notwendig ist
+
+357.
+
 Palmure und angeborene Verkrümmung des Penis
+
+358.
+
 Angeborene Atresie von Hymen, Vagina, Zervix oder Uterus und angeborene Stenose der Vagina
+
+359.
+
 Hermaphroditismus verus und Pseudohermaphroditismus
-Doppelbildungen des weiblichen Genitale (Uterus bicornis unicollis seu bicollis, Uterus unicollis und Uterus duplex mit oder ohne Vagina duplex)
-
-XV. Zentrales, peripheres und autonomes Nervensystem
-381.
-
-382.
-
-Missbildungen des Zentralnervensystems und seiner Häute (Encephalocele,
-Arachnoidalzyste, Myelomeningocele, Hydromyelie, Meningocele, Diastematomyelie und Tethered Cord)
-Zentrale Hypoventilationsstörung des Neugeborenen
 
 9
 
 831.232.21
 
-381.
-
-383.
-
-384.
-385.
-386.
-387.
-390.
-395.
-396.
-397.
+361.
 
 Invalidenversicherung
 
+Doppelbildungen des weiblichen Genitale (Uterus bicornis unicollis seu bicollis, Uterus unicollis und Uterus duplex mit oder ohne Vagina duplex)
+
+XV. Zentrales, peripheres und autonomes Nervensystem
+381.
+
 Missbildungen des Zentralnervensystems und seiner Häute (Encephalocele,
-Arachnoidalzyste, Myelomeningocele, Hydromyelie, Meningocele, Megalencephalie, Porencephalie und Diastematomyelie)
+Arachnoidalzyste, Myelomeningocele, Hydromyelie, Meningocele, Diastematomyelie und Tethered Cord)
+
+382.
+
+Zentrale Hypoventilationsstörung des Neugeborenen
+
+383.
+
 Heredo-degenerative Erkrankungen des Nervensystems (wie Friedreichsche
 Ataxie, Leukodystrophien und progrediente Erkrankungen der grauen Substanz, spinale und neurale Muskelatrophien, familiäre Dysautonomie, Analgesia congenita, Rett-Krankheit)
+
+384.
+
 Medulloblastome, Ependymome, Gliome, Plexuspapillome und Chordome
+
+385.
+
 Angeborene Tumoren und Missbildungen der Hypophyse (wie Kraniopharyngeom, Rathkesche Zyste und persistierende Rathkesche Tasche)
+
+386.
+
 Hydrocephalus congenitus
+
+387.
+
 Angeborene Epilepsie
+
+390.
+
 Angeborene cerebrale Lähmungen (spastisch, athetotisch, ataktisch)
+
+395.
+
 Leichte cerebrale Bewegungsstörungen (Behandlung bis Ende des 2. Lebensjahres)
+
+396.
+
 Sympathogoniom (Neuroblastoma sympathicum), Sympathicoblastom,
 Ganglioneuroblastom und Ganglioneurom
+
+397.
+
 Kongenitale Paralysen und Paresen
 
 XVI. Psychische Erkrankungen und schwere Entwicklungsrückstände
 401.
-402.
-403.
-404.
 
 Frühkindliche primäre Psychosen und infantiler Autismus, sofern diese bis
 zum vollendeten 5. Lebensjahr erkennbar werden
+
+402.
+
 ...
+
+403.
+
 Kongenitale Oligophrenie (nur Behandlung erethischen und apathischen
 Verhaltens)
+
+404.
+
 Kongenitale Hirnstörungen mit vorwiegend psychischen und kognitiven
 Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom, kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
 hirnlokales Psychosyndrom), sofern sie mit bereits gestellter Diagnose als
-solche vor Vollendung des 9. Altersjahres behandelt worden sind (kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
+solche vor Vollendung des 9. Altersjahres behandelt worden sind
+(kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
+
+10
+
+Geburtsgebrechen
+
+831.232.21
 
 XVII. Sinnesorgane
 a. Auge
 Wird die Anerkennung als Geburtsgebrechen von einem bestimmten Grad der Visusverminderung abhängig gemacht, so ist der entsprechende Wert nach erfolgter
 optischer Korrektur massgebend. Ist der Visus nicht messbar und kann das betreffende Auge nicht zentral fixieren, so gilt ein Visus von 0,2 oder weniger (Ziff. 416,
 417, 418, 419, 423, 425, 427).
-10
-
-Geburtsgebrechen
-
 411.
-412.
-413.
-415.
-416.
-
-417.
-418.
-
-419.
-
-420.
-421.
-422.
-423.
-
-424.
-425.
-
-426.
-427.
-428.
-
-831.232.21
 
 Lider: Kolobom und Ankyloblepharon
+
+412.
+
 Ptosis palpebrae congenita
+
+413.
+
 Aplasie der Tränenwege
+
+415.
+
 Anophthalmus, Buphthalmus und Glaucoma congenitum
+
+416.
+
 Cornea: angeborene Trübungen mit Visusverminderung auf 0,2 oder weniger an einem Auge (mit Korrektur) oder Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
+
+417.
+
 Angeborener Nystagmus, sofern eine Operation notwendig ist
+
+418.
+
 Angeborene Anomalien der Iris und der Uvea, mit Visusverminderung auf
 0,2 oder weniger an einem Auge (mit Korrektur) oder Visusverminderung
 an beiden Augen auf 0,4 oder weniger (mit Korrektur)
+
+419.
+
 Angeborene Linsen- oder Glaskörpertrübung und Lageanomalien der Linse
 mit Visusverminderung auf 0,2 oder weniger an einem Auge (mit Korrektur)
 oder Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
-Fibroplasia retrolentalis und Pseudoglioma congenitum (inkl. Morbus
+
+420.
+
+Frühgeborenen-Retinopathie und Pseudoglioma congenitum (inkl. Morbus
 Coats)
+
+421.
+
 Retinoblastom
+
+422.
+
 Angeborene tapetoretinale Degenerationen
+
+423.
+
 Missbildungen und angeborene Erkrankungen des Nervus opticus mit Visusverminderung auf 0,2 oder weniger an einem Auge (mit Korrektur) oder
 Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
+
+424.
+
 Angeborene Tumoren der Augenhöhle
+
+425.
+
 Angeborene Refraktionsanomalien, mit Visusverminderung auf 0,2 oder
 weniger an einem Auge (mit Korrektur) oder Visusverminderung an beiden
 Augen auf 0,4 oder weniger (mit Korrektur)
+
+426.
+
 ...
+
+427.
+
 Strabismus und Mikrostrabismus concomitans monolateralis, wenn eine
 Amblyopie von 0,2 oder weniger (mit Korrektur) vorliegt
-Kongenitale Paresen der Augenmuskeln
 
-b. Ohr
-441. Atresia auris congenita inklusive Anotie und Mikrotie
-442. ...
-443. Angeborene Spalte im Ohrbereich, Mittelohrfisteln und Trommelfelldefekte
-444. Angeborene Mittelohrmissbildungen mit ein- oder doppelseitiger Schwerhörigkeit bei einem Hörverlust von durchschnittlich mindestens 30 dB im
-Reintonschwellenaudiogramm der Sprachfrequenzen von 500, 1000, 2000
-und 4000 Hz
-445. Angeborene Taubheit
+428.
+
+Kongenitale Paresen der Augenmuskeln
 
 11
 
 831.232.21
 
+Invalidenversicherung
+
+b. Ohr
+441.
+
+Atresia auris congenita inklusive Anotie und Mikrotie
+
+442.
+
+...
+
+443.
+
+Angeborene Spalte im Ohrbereich, Mittelohrfisteln und Trommelfelldefekte
+
+444.
+
+Angeborene Mittelohrmissbildung mit ein- oder doppelseitiger Schwerhörigkeit bei einem Hörverlust von mindestens 30 Dezibel im
+Reintonschwellenaudiogramm bei zwei Messwerten der Frequenzen von
+500, 1000, 2000 und 4000 Hertz
+
+445.
+
+Angeborene Taubheit
+
 446.
+
+Angeborene Schallempfindungsschwerhörigkeit bei einem Hörverlust im
+Reintonschwellenaudiogramm von mindestens 30 Dezibel bei zwei
+Messwerten der Frequenzen von 500, 1000, 2000 und 4000 Hertz
 
 447
 
-Invalidenversicherung
-
-Angeborene Schallempfindungsschwerhörigkeit bei einem Hörverlust im
-Reintonschwellenaudiogramm von mindestens 30 Dezibel im Bereich der
-Sprachfrequenzen von 500, 1000, 2000 und 4000 Hertz
 Angeborenes Cholesteatom
 
 XVIII. Stoffwechsel und endokrine Organe
 451.
-
-452.
-
-453.
-
-454.
-455.
-456.
-457.
-458.
-459.
-461.
-
-462.
-
-463.
-464.
-
-12
 
 Angeborene Störungen des Kohlehydrat-Stoffwechsels (Glykogenose,
 Galaktosämie, Fruktose-Intoleranz, Hypoglykämie Mac Quarrie, Hypoglykämie Zetterstroem, Leucin-sensible Hypoglykämie, primäre Hyperoxalurie,
 angeborene Störungen des Pyruvat-Stoffwechsels, Laktose-Malabsorption,
 Saccharose-Malabsorption und Diabetes mellitus, sofern dieser innert den
 ersten vier Lebenswochen festgestellt wird oder unzweifelhaft manifest war)
+
+452.
+
 Angeborene Störungen des Aminosäuren- und Eiweissstoffwechsels (wie
 Phenylketonurie, Zystinose, Zystinurie, Oxalose, oculo-cerebrorenales Syndrom Lowe, angeborene Störungen des Harnstoff-Zyklus und andere angeborene Hyperammoniämien)
+
+453.
+
 Angeborene Störungen des Fett- und Lipoprotein-Stoffwechsels (wie Amaurotische Idiotie, Morbus Niemann-Pick, Morbus Gaucher, hereditäre Hypercholesterinämie, hereditäre Hyperlipämie, Leukodystrophien)
+
+454.
+
 Angeborene Störungen des Mucopolysaccharid- und Glykoprotein-Stoffwechsels (wie Morbus Pfaundler-Hurler, Morbus Morquio)
+
+455.
+
 Angeborene Störungen des Purin- und Pyrimidin-Stoffwechsels (Xanthinurie)
+
+456.
+
 Angeborene Störungen des Metall-Stoffwechsels (Wilsonsche Krankheit,
 Hämochromatose und Menkes-Syndrom)
+
+457.
+
 Angeborene Störungen des Myoglobin-, Hämoglobin- und Bilirubin-Stoffwechsels (Porphyrie und Myoglobinurie)
+
+458.
+
 Angeborene Störungen der Leberfunktion (hereditäre, nichthämolytische
 Ikterus-Formen)
+
+459.
+
 Angeborene Störungen der Pankreasfunktion (Mucoviscidosis und primäre
 Pankreasinsuffizienz)
-Angeborene Störungen des Knochen-Stoffwechsels (wie Hypophosphatasie,
-progressive diaphysäre Dysplasie Camurati-Engelmann, Osteodystrophia
-Jaffé-Lichtenstein, Vitamin D-resistente Rachitisformen)
-Angeborene Störungen der hypothalamohypophysären Funktion (hypophysärer Zwergwuchs, Diabetes insipidus, Prader-Willi-Syndrom und Kallmann-Syndrom)
-Angeborene Störungen der Thyreoidea-Funktion (Athyreose, Hypothyreose
-und Kretinismus)
-Angeborene Störungen der Parathyreoidea-Funktion (Hypoparathyreoidismus und Pseudohypoparathyreoidismus)
+
+12
 
 Geburtsgebrechen
 
-465.
-466.
-
-467.
-468.
-
 831.232.21
+
+461.
+
+Angeborene Störungen des Knochen-Stoffwechsels (wie Hypophosphatasie,
+progressive diaphysäre Dysplasie Camurati-Engelmann, Osteodystrophia
+Jaffé-Lichtenstein, Vitamin D-resistente Rachitisformen)
+
+462.
+
+Angeborene Störungen der hypothalamohypophysären Funktion
+(hypophysärer Kleinwuchs, Diabetes insipidus, Prader-Willi-Syndrom und
+Kallmann-Syndrom)
+
+463.
+
+Angeborene Störungen der Thyreoidea-Funktion (Athyreose, Hypothyreose
+und Kretinismus)
+
+464.
+
+Angeborene Störungen der Parathyreoidea-Funktion (Hypoparathyreoidismus und Pseudohypoparathyreoidismus)
+
+465.
 
 Angeborene Störungen der Nebennierenfunktion (adrenogenitales Syndrom
 und Nebenniereninsuffizienz)
+
+466.
+
 Angeborene Störung der Gonaden-Funktion (bei Missbildung des Ovars,
 Anorchie, Klinefelter-Syndrom und angeborener testikulärer Feminisierung,
 siehe auch Ziff. 488)
+
+467.
+
 Angeborene Enzymdefekte des intermediären Stoffwechsels, die in den ersten fünf Lebensjahren manifest werden
+
+468.
+
 Phaeochromozytom und Phaeochromoblastom
 
 XIX. Missbildungen, bei denen mehrere Organsysteme betroffen sind
 481.
-482.
-483.
-484.
-485.
-486.
-
-487.
-488.
 
 Neurofibromatose
+
+482.
+
 Angiomatosis cerebri et retinae (von Hippel-Lindau)
+
+483.
+
 Angiomatosis encephalo-trigeminalis (Sturge-Weber-Krabbe)
+
+484.
+
 Ataxia teleangiectatica (Louis Bar)
+
+485.
+
 Kongenitale Dystrophien des Bindegewebes (wie Marfan-Syndrom, EhlersDanlos-Syndrom, Cutis laxa congenita, Pseudoxanthoma elasticum)
+
+486.
+
 Teratome und andere Keimzelltumoren (wie Dysgerminom, embryonales
 Karzinom, gemischter Keimzelltumor, Dottersacktumor, Choriokarzinom,
 Gonadoblastom)
+
+487.
+
 Tuberöse Hirnsklerose (Bourneville)
+
+488.
+
 Turner-Syndrom (nur Störungen der Gonadenfunktion und des Wachstums)
 
 XX. Weitere Gebrechen
 490.
-491.
-492.
-493.
-
-494.
-495.
-496
 
 Angeborene HIV-Infektion
+
+491.
+
 Tumoren des Neugeborenen
+
+492.
+
 Doppelmissbildungen (wie Siamesische Zwillinge, Epignathus)
-Folgen von Embryo- und Foetopathien (für kongenitale Oligophrenien gilt
-Ziff. 403) sowie angeborene Infektionskrankheiten (wie Lues congenita,
-Toxoplasmose, Tuberkulose, Listeriose, Zytomegalie)
-Neugeborene mit einem Geburtsgewicht unter 2000 g bis zur Erreichung eines Gewichtes von 3000 g
-Schwere neonatale Infekte, sofern sie in den ersten 72 Lebensstunden manifest werden und eine Intensivbehandlung begonnen werden muss
-Neonatale Suchtmittelabhängigkeit, sofern eine Intensivbehandlung begonnen werden muss
 
 13
 
 831.232.21
 
-497.
-
-498.
-
-499.
-
-14
-
 Invalidenversicherung
+
+493.
+
+Folgen von Embryo- und Foetopathien (für kongenitale Oligophrenien gilt
+Ziff. 403) sowie angeborene Infektionskrankheiten (wie Lues congenita,
+Toxoplasmose, Tuberkulose, Listeriose, Zytomegalie)
+
+494.
+
+Neugeborene mit einem Geburtsgewicht unter 2000 g bis zur Erreichung eines Gewichtes von 3000 g
+
+495.
+
+Schwere neonatale Infekte, sofern sie in den ersten 72 Lebensstunden manifest werden und eine Intensivbehandlung begonnen werden muss
+
+496
+
+Neonatale Suchtmittelabhängigkeit, sofern eine Intensivbehandlung begonnen werden muss
+
+497.
 
 Schwere respiratorische Adaptationsstörungen (wie Asphyxie, Atemnotsyndrom, Apnoen), sofern sie in den ersten 72 Lebensstunden manifest werden
 und eine Intensivbehandlung begonnen werden muss
+
+498.
+
 Schwere neonatale metabolische Störungen (Hypoglykämie, Hypocalcämie,
 Hypomagnesiämie), sofern sie in den ersten 72 Lebensstunden auftreten und
 eine Intensivbehandlung begonnen werden muss
+
+499.
+
 Schwere geburtsbedingte Verletzungen, die einer Intensivbehandlung
 bedürfen
+
+14
