@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20000201-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ bestehen (ausgenommen EG und EFTA)
 
 632.319
 
-vom 27. Juni 1995 (Stand am 8. Februar 2000)
+vom 27. Juni 1995 (Stand am 25. April 2000)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 1982 1 über aussenwirtschaftliche Massnahmen,
-und auf die Artikel 4, 5 und 10 des Zolltarifgesetzes vom 9. Oktober 1986 2,
+gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821 über aussenwirtschaftliche Massnahmen,
+und auf die Artikel 4, 5 und 10 des Zolltarifgesetzes vom 9. Oktober 19862,
 sowie in Ausführung der im Anhang 1 aufgeführten Bestimmungen der Abkommen,
 des Verständigungsprotokolls sowie der Vereinbarungen und Abmachungen in
 Form von Briefwechseln,
@@ -312,10 +312,10 @@ Abmachungen im Agrarbereich.
 
 BBl 1999 1331
 
+632.319
+
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
-
-632.319
 
 Anhang 242
 (Art. 1)
@@ -329,136 +329,139 @@ anwend- Normaltarif
 barer
 minus
 
-0101.11 10
+0101 11 10
+.
 19 11
 19 91
-0102.90 11
+0102 90 11
+.
 90 91
-0103.91 10
+0103 91 10
+.
 91 20
 92 10
 92 20
-0104.10 10
+0104 10 10
+.
 10 20
 20 10
 20 20
-0105.99 00
-0106.00 10
+0105 99 00
+.
+0106 00 10
+.
 00 90
-0201.10 11
+0201 10 11
+.
 10 91
 20 11
 20 91
 30 11
 30 91
-0202.10 11
+0202 10 11
+.
 10 91
 20 11
 20 91
 30 11
 30 91
-0203.11 10
+0203 11 10
+.
 11 91
 12 10
 12 91
-19 10
-19 81
-21 10
-21 91
-22 10
-22 91
-29 10
 42
 
 *
 
 frei
-10.—
-frei
-10.—
-frei
-33.—
-33.—
-10.—
-10.—
-5.—
-5.—
-3.—
-3.—
-frei
-frei
-frei
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-frei
-13.—
-frei
-10.—
-frei
-5.—
-10.—
-frei
-13.—
-frei
-5.—
-10.—
-frei
 
 EE, LV, LT, RO, PL
+10.—
+10.—
+
 RO, PL
 PL
 EE, LV, LT, PL
+
+33.—
+
 EE, LV, LT, PL
 BG, PL
+
+33.—
+10.—
+10.—
+5.—
+
 BG, PL
 BG, PL
 BG, PL
 RO, BG, PL
+
+5.—
+3.—
+3.—
+frei
+
 RO, BG, PL
 RO
 RO
 EE, LV, LT, BG, PL
+
+frei
+
 TR, IL
+
+frei
+9.—
+
 (TR, IL)1*, RO, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
+
+9.—
+9.—
+9.—
+9.—
+9.—
+9.—
+
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
+
+9.—
+9.—
+9.—
+9.—
+9.—
+
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
+
+13.—
+
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
-EE, LV, LT, RO, BG, HU, PL
-CZ, SK
-EE, LV, LT, RO, BG, HU, PL
-CZ, SK, EE, LV, LT, RO, BG, HU, PL
-CZ, SK, EE, LV, LT, RO, BG, HU, PL
-EE, LV, LT, RO, BG, HU, PL
-CZ, SK
-EE, LV, LT, RO, BG, HU, PL
-EE, LV, LT, RO, BG, HU, PL
+
+frei
+frei
+
+frei
+frei
+10.—
 
 Fassung gemäss Ziff. II der V vom 14. Juni 1999 (AS 1999 1662). Bereinigt gemäss Art.
-2 der V vom 17. Nov. 1999 (AS 1999 3582) und Ziff. I der V vom 12. Jan. 2000 (AS
-2000 270).
+2 der V vom 17. Nov. 1999 (AS 1999 3582), Ziff. I der V vom 12. Jan. 2000 (AS 2000
+270) und vom 29. März 2000 (AS 2000 1017).
 Die Fussnoten befinden sich am Ende des Anhangs.
 
 7
@@ -477,8 +480,16 @@ anwend- Normaltarif
 barer
 minus
 
+19 10
+19 81
+21 10
+21 91
+22 10
+22 91
+29 10
 29 81
-0204.10 10
+0204 10 10
+.
 21 10
 22 10
 23 10
@@ -487,8 +498,10 @@ minus
 42 10
 43 10
 50 10
-0205.00 10
-0206.10 11
+0205 00 10
+.
+0206 10 11
+.
 10 21
 10 91
 21 10
@@ -502,53 +515,11 @@ minus
 49 91
 80 10
 90 10
-0207.11 10
+0207 11 10
+.
 12 10
 14 81
 14 91
-
-5.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-9.—
-9.—
-9.—
-9.—
-9.—
-40.—
-40.—
-40.—
-frei
-10.—
-frei
-30.—
-frei
-30.—
-9.—
-10.—
-6.—
-15.—
-15.—
-15.—
-45.—
-6.—
-6.—
-15.—
-15.—
-45.—
-6.—
-6.—
-15.—
-15.—
-22.50
-
 24 10
 25 10
 27 81
@@ -557,35 +528,38 @@ frei
 32 91
 33 11
 33 91
-34 00
-36 10
-36 91
-0208.10 00
-20 00
-90 10
-90 90
-0210.11 10
-11 91
-19 10
-19 91
 
 8
 
 frei
-15.—
-45.—
-15.—
-15.—
-15.—
-frei
-frei
-75.—
-frei
-75.—
 
+5.—
+10.—
+10.—
+
+EE, LV, LT, RO, BG, HU, PL
+CZ, SK
+EE, LV, LT, RO, BG, HU, PL
+CZ, SK, EE, LV, LT, RO, BG, HU, PL
+CZ, SK, EE, LV, LT, RO, BG, HU, PL
+EE, LV, LT, RO, BG, HU, PL
+CZ, SK
+EE, LV, LT, RO, BG, HU, PL
+EE, LV, LT, RO, BG, HU, PL
 CZ, SK
 EE, LV, LT, RO, BG, HU, PL
 CZ, SK, RO, BG, HU, PL
+
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+9.—
+9.—
+
 RO, BG, PL
 RO, BG, PL
 RO, BG, PL
@@ -595,7 +569,22 @@ RO, BG, PL
 RO, BG, PL
 RO, BG, PL
 RO, BG, PL
+
+9.—
+
 EE, LV, LT, RO, PL
+
+9.—
+9.—
+40.—
+40.—
+40.—
+
+30.—
+9.—
+10.—
+6.—
+
 EE, LV, LT, RO, PL
 EE, LV, LT, RO, PL
 EE, LV, LT, PL
@@ -610,6 +599,21 @@ PL, SI
 PL
 PL
 EE, LV, LT, RO, BG, PL, SI
+
+15.—
+15.—
+15.—
+45.—
+6.—
+6.—
+15.—
+15.—
+45.—
+6.—
+6.—
+15.—
+15.—
+
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
 TR2, CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
@@ -623,18 +627,21 @@ EE, LV, LT, RO, BG, PL, SI
 EE, LV, LT, RO, BG, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
-TR, CZ, SK, EE, LV, LT, RO, BG, HU, PL
-TR, CZ, SK, EE, LV, LT, RO, BG, HU, PL
-TR2, EE, LV, LT, RO, BG, HU, PL
-(EE, LV, LT, RO, BG, HU, PL)2
-RO, BG, HU, PL
-TR
-(CZ, SK, BG)3, PL4, SI5
-(CZ, SK, RO, BG, HU, PL, MA, XC)6
-PL
-PL
-PL
-PL
+
+5.—
+10.—
+frei
+13.—
+frei
+5.—
+10.—
+frei
+
+frei
+10.—
+frei
+30.—
+frei
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -651,60 +658,78 @@ anwend- Normaltarif
 barer
 minus
 
-0301.10 00/
+34 00
+36 10
+36 91
+0208 10 00
+.
+20 00
+90 10
+90 90
+0210 11 10
+.
+11 91
+19 10
+19 91
+0301 10 00/
+.
 0307. 99 00
-0402.21 11
+0402 21 11
+.
 91 10
-0403.10 10
+0403 10 10
+.
+10 20
+
+22.50
+frei
+15.—
+45.—
+15.—
+
+0501 00 00
+.
+0502 10 00/90 00
+.
+0503 00 10/00 90
+.
+0504 00 10
+.
+
+15.—
+15.—
+
+TR
+(CZ, SK, BG)3, PL4, SI5
+(CZ, SK, RO, BG, HU, PL, MA, XC)6
+PL
+
+75.—
+
+PL
+PL
+PL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, XC
+PL
 
 frei
+frei
+frei
+75.—
+frei
 25.—
-
-10 20
-
-100.—
-
 5.—
-bT
-
-0406.10 10
-10 20
-10 90
-20 10
-20 90
-30 10
-30 90
-0407.00 10
-0408.91 10
-99 10
-0409.00 00
-
-0501.00 00
-0502.10 00/90 00
-0503.00 10/00 90
-0504.00 10
-00 39/00 90
-0505.10 10/10 90
-90 19/90 90
-0506.10 00/90 00
-0507.10 00/90 00
-0508.00 10
-00 91
-00 99
-0509.00 00
-0510.00 00
-0511.10 10, 91 90
-99 90
-0601.10 10
-10 90
-20 20
-20 91
-20 99
-0602.10 00
-40 91
-40 99
 
 6.—
+
+PL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+PL
+
 8.—
 10.—
 16.—
@@ -712,46 +737,7 @@ bT
 16.—
 16.—
 3.—
-16.—
-8.—
-5.—
-12.—
-30.—
-38.—
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-10.—
-frei
-frei
-frei
-frei
-frei
-17.—
-40.—
-20.—
-80.—
-40.—
-–.04
-20.—
-20.—
 
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
-PL, FO, SI, MA, XC
-PL
-PL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL
 PL
 EE, LV, LT, RO, BG, PL
 PL
@@ -759,36 +745,63 @@ PL
 PL
 PL
 CZ, SK, EE, LV, LT, PL, SI
+
+16.—
+
 PL7
+
+8.—
+5.—
+
 PL7
 TR, IL
+
+12.—
+30.—
+
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
 HU, PL, SI8
 XC9
 TR, IL
+
+bT
+100.—
+
+0406 10 10
+.
+10 20
+10 90
+20 10
+20 90
+30 10
+30 90
+0407 00 10
+.
+0408 91 10
+.
+99 10
+0409 00 00
+.
+38.—
+frei
+
+TR, CZ, SK, EE, LV, LT, RO, BG, HU, PL
+TR, CZ, SK, EE, LV, LT, RO, BG, HU, PL
+TR2, EE, LV, LT, RO, BG, HU, PL
+(EE, LV, LT, RO, BG, HU, PL)2
+RO, BG, HU, PL
+
+frei
+
 TR, IL
+
+frei
+
 TR, IL
+
+frei
+
 PL
-TR, IL, PL
-TR, IL, HU, PL
-TR, IL, HU, PL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL, RO
-TR, IL
-TR, IL, PL, SI
-PL, EE, LV, LT
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-PL, EE, LV, LT
-PL, EE, LV, LT
 
 9
 
@@ -806,18 +819,114 @@ anwend- Normaltarif
 barer
 minus
 
+00 39/00 90
+0505 10 10/10 90
+.
+90 19/90 90
+0506 10 00/90 00
+.
+0507 10 00/90 00
+.
+0508 00 10
+.
+00 91
+00 99
+0509 00 00
+.
+0510 00 00
+.
+0511 10 10, 91 90
+.
+99 90
+0601 10 10
+.
+10 90
+20 20
+20 91
+20 99
+0602 10 00
+.
+40 91
+40 99
 90 91
 
+frei
+frei
+
+TR, IL, PL
+TR, IL, HU, PL
+
+frei
+frei
+
+TR, IL, HU, PL
+TR, IL
+
+frei
+
+TR, IL
+
+frei
+
+TR, IL
+
+frei
+frei
+
+10.—
+
+TR, IL
+TR, IL
+TR, IL
+
+frei
+
+TR, IL, RO
+
+frei
+
+TR, IL
+
+frei
+
+90 99
+0603 10 31
+.
+10 41
+10 51/10 59
+90 10
+
+17.—
+
+TR, IL, PL, SI
+PL, EE, LV, LT
+
+40.—
+20.—
+80.—
+40.—
+–.04
+
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+
+20.—
+20.—
 18.—
 4.—
 15.—
 3.—
 
-90 99
-0603.10 31
-10 41
-10 51/10 59
-90 10
+PL, EE, LV, LT
+PL, EE, LV, LT
+(TR, IL)10
+TR, IL
+PL
+TR, IL
+TR, IL, RO, BG, PL, MA, XC
 
 frei
 frei
@@ -826,9 +935,11 @@ frei
 frei
 
 90 90
-0604.10 90
+0604 10 90
+.
 99 90
-0701.10 10
+0701 10 10
+.
 
 50.—
 125.—
@@ -836,14 +947,54 @@ frei
 frei
 50.—
 –.20
+
+IL, PL, MA
+PL, EE, LV, LT
+
+3.—
+
+MA
+PL, EE, LV, LT, MA, XC
+(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
+
+frei
+90 10
+0702 00 10
+
+10
+
 frei
 
-90 10
-0702.00 10
+TR, IL, RO, BG, PL, MA, XC
+TR, IL, RO, BG, PL, MA, XC
+TR
+IL, RO, BG, PL, MA
+TR
+IL, RO, PL
+MA
+PL
+
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+
+632.319
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
+.
 00 20
 00 30
 00 90
-0703.10 11/10 13
+0703 10 11/10 13
+.
 10 20/10 21
 10 30/10 31
 10 40/10 41
@@ -855,7 +1006,8 @@ frei
 90 10/90 11
 90 20/90 21
 90 90
-0704.10 10/10 11
+0704 10 10/10 11
+.
 10 20/10 21
 10 90/10 91
 20 10/20 11
@@ -871,16 +1023,33 @@ frei
 90 70/90 71
 90 80/90 81
 90 90
-0705.11 11
+0705 11 11
+.
+11 18
+11 20
+11 21
+11 91/11 98
+19 10/19 11
+19 20/19 21
+19 30/19 31
+19 40/19 41
+19 50/19 51
+19 90/19 91
+21 10/21 11
+0706 10 10/10 11
+.
+10 20/10 21
 
-10
+frei
+frei
+frei
+frei
 
-3.—
-frei
-frei
-frei
-frei
-frei
+(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
+(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
+(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
+PL, MA
+
 frei
 frei
 frei
@@ -891,8 +1060,21 @@ frei
 frei
 5.—
 5.—
-5.—
 frei
+
+TR, IL, RO, PL, MA
+TR, IL, RO, PL, MA
+TR, IL, RO, PL, MA
+TR, IL, RO, PL, MA
+TR, IL, RO, PL, MA
+TR, IL, RO, PL, MA
+TR, IL, RO, PL, MA
+BG, PL, MA
+TR, PL, MA
+TR, PL, MA
+TR, PL, MA
+EE, LV, LT, RO, BG, PL, MA
+
 frei
 frei
 5.—
@@ -912,40 +1094,6 @@ frei
 5.—
 3.50
 
-(TR, IL)10
-TR, IL
-PL
-TR, IL
-TR, IL, RO, BG, PL, MA, XC
-TR, IL, RO, BG, PL, MA, XC
-TR, IL, RO, BG, PL, MA, XC
-TR
-IL, RO, BG, PL, MA
-TR
-IL, RO, PL
-MA
-PL
-IL, PL, MA
-PL, EE, LV, LT
-MA
-PL, EE, LV, LT, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-BG, PL, MA
-TR, PL, MA
-TR, PL, MA
-TR, PL, MA
-EE, LV, LT, RO, BG, PL, MA
 EE, LV, LT, RO, BG, PL, MA
 EE, LV, LT, RO, BG, PL, MA, XC
 RO, BG, PL, MA
@@ -965,14 +1113,47 @@ EE, LV, LT, RO, PL, MA
 EE, LV, LT, RO, PL, MA
 IL, PL, MA, XC
 
-Zollansätze für Waren im Verkehr mit Staaten, mit denen
-Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
+3.50
+3.50
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+2.10
+
+IL14, PL, MA, XC
+IL, PL, MA
+IL14, PL, MA
+PL, MA, XC
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+EE, LV, LT, PL, MA
+
+2.10
+
+EE, LV, LT, PL, MA
+
+5.—
+
+11
+
+632.319
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
+Zollbehandlung EFTA
 
-632.319
+Präferenz-Zollansatz
 
 Begünstigte Länder (ISO 2-Code)
 
@@ -980,19 +1161,6 @@ anwend- Normaltarif
 barer
 minus
 
-11 18
-11 20
-11 21
-11 91/11 98
-19 10/19 11
-19 20/19 21
-19 30/19 31
-19 40/19 41
-19 50/19 51
-19 90/19 91
-21 10/21 11
-0706.10 10/10 11
-10 20/10 21
 10 30/10 31
 90 11/90 18
 90 21/90 28
@@ -1001,30 +1169,19 @@ minus
 90 50/90 51
 90 60/90 61
 90 90
-0707.00 10/00 11
+0707 00 10/00 11
+.
 00 20/00 21
 00 30/00 31
 00 40/00 41
 00 50
-0708.10 10
+0708 10 10
+.
 10 11
 10 20
 10 21
 20 10
 
-3.50
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-2.10
-2.10
 2.10
 2.—
 3.50
@@ -1055,39 +1212,50 @@ frei
 20 48
 20 91
 20 98
+
+frei
+5.—
+frei
+5.—
+frei
+5.—
+frei
+5.—
+frei
+5.—
+frei
+5.—
+frei
+5.—
+frei
+5.—
+
 90 10
+90 80
+90 81
+90 90
 
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
 10.—
+5.—
+frei
+5.—
+5.—
+frei
+5.—
 
-IL14, PL, MA, XC
-IL, PL, MA
-IL14, PL, MA
-PL, MA, XC
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
+0709 10 10
+.
+10 11
+20 10/20 11
+
+frei
+5.—
+5.—
+3.50
+frei
+
+12
+
 EE, LV, LT, PL, MA
 PL, MA
 PL, MA
@@ -1126,43 +1294,32 @@ RO, BG, PL
 (TR, IL)16, MA, XC
 RO, BG, PL
 (TR, IL)11, MA
+RO, PL
+(TR, IL)11, MA
+RO, PL
+RO, PL, MA
+(TR, IL)11, MA
+RO, PL
+(TR, IL)11, MA
+RO
+RO, MA
+PL
+MA
 
-11
-
-632.319
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
 
 Tarif-Nr.
 
-Zollbehandlung EFTA
-
 Präferenz-Zollansatz
+
+632.319
 
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normaltarif
 barer
 minus
-
-5.—
-90 80
-90 81
-90 90
-
-frei
-5.—
-5.—
-frei
-5.—
-
-0709.10 10
-10 11
-20 10/20 11
-
-frei
-5.—
-5.—
-3.50
-frei
 
 20 90
 30 10
@@ -1181,13 +1338,16 @@ frei
 90 50/90 51
 90 80
 90 99
-0710.40 00
-0711.10 00
+0710 40 00
+.
+0711 10 00
+.
 20 00
 30 00
 40 00
 90 00
-0712.20 00
+0712 20 00
+.
 30 00
 90 21
 
@@ -1234,13 +1394,14 @@ frei
 
 10.—
 
-0713.10 11
+0713 10 11
+.
 10 12
 10 13
 10 19
 10 91
-
-12
+10 92
+10 99
 
 20.—
 15.—
@@ -1249,18 +1410,19 @@ frei
 –.90
 frei
 2.25
+2.25
+2.25
+frei
 
-RO, PL
-(TR, IL)11, MA
-RO, PL
-RO, PL, MA
-(TR, IL)11, MA
-RO, PL
-(TR, IL)11, MA
-RO
-RO, MA
-PL
-MA
+20 91
+20 92
+20 99
+
+2.25
+2.25
+2.25
+frei
+
 PL, MA
 (TR, IL)11, MA
 (TR, IL)17
@@ -1303,37 +1465,29 @@ RO, BG, HU, PL
 RO, BG, HU, PL
 RO, BG, HU, PL, MA
 CZ, SK, RO, HU, PL
+CZ, SK, RO, HU, PL
+CZ, SK, RO, HU, PL
+MA
+TR, IL, PL
+TR, IL, PL
+TR, IL, PL
+MA
 
-Zollansätze für Waren im Verkehr mit Staaten, mit denen
-Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
+13
+
+632.319
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
+Zollbehandlung EFTA
 
-632.319
+Präferenz-Zollansatz
 
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normaltarif
 barer
 minus
-
-10 92
-10 99
-
-2.25
-2.25
-frei
-
-20 91
-20 92
-20 99
-
-2.25
-2.25
-2.25
-frei
 
 31 91
 
@@ -1424,21 +1578,32 @@ frei
 2.25
 frei
 
-0714.10 10
-10 90
+0714 10 10
+.
 
 –.15
 –.75
+
+10 90
+20 10
+20 90
+
+–.60
+–.75
+–.75
+frei
+–.75
+–.15
+–.75
+
+90 10
+90 90
+
 –.60
 –.75
 
-CZ, SK, RO, HU, PL
-CZ, SK, RO, HU, PL
-MA
-TR, IL, PL
-TR, IL, PL
-TR, IL, PL
-MA
+14
+
 TR, IL, BG, HU
 PL
 TR, IL, BG, HU
@@ -1485,16 +1650,22 @@ TR, IL
 MA
 TR, IL
 MA
+RO, BG, PL, MA
+RO, BG, PL
+MA, XC
+TR, IL
+MA
+TR, IL
+MA
 
-13
-
-632.319
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
 
 Tarif-Nr.
 
-Zollbehandlung EFTA
-
 Präferenz-Zollansatz
+
+632.319
 
 Begünstigte Länder (ISO 2-Code)
 
@@ -1502,22 +1673,10 @@ anwend- Normaltarif
 barer
 minus
 
-20 10
-20 90
-
-–.75
-frei
-–.75
-–.15
-–.75
-
-90 10
-90 90
-
-–.60
-
-0801.11 00/32 00
-0802.11 00
+0801 11 00/32 00
+.
+0802 11 00
+.
 12 00
 22 10
 22 20
@@ -1531,15 +1690,19 @@ frei
 40 00
 50 00
 90 10
-0804.10 00/20 10
+0804 10 00/20 10
+.
 20 20
 
 frei
-frei
+
+TR, IL
+
 frei
 
-–.75
+TR, IL, MA30, XC
 
+frei
 12.—
 12.—
 frei
@@ -1559,67 +1722,38 @@ frei
 30 00
 40 00
 50 00
-0805.10 00/20 00
+0805 10 00/20 00
+.
 30 00
 40 00
-0806.10 11
+0806 10 11
+.
 10 12
 20 00
-0807.11 00/19 00
+0807 11 00/19 00
+.
 20 00
-0808.10 11
+0808 10 11
+.
 10 21/10 22
 10 31/10 32
 20 11
 20 21/20 22
 20 31/20 32
-0809.10 11/10 18
+0809 10 11/10 18
+.
 10 91/10 98
 20 10/20 11
 40 12/40 13
 40 15
 40 92/40 93
-40 95
-0810.10 10/10 11
-
-14
 
 6.—
 frei
 frei
 5.—
 frei
-1.50
-frei
-10.—
-15.—
-frei
-frei
-frei
-frei
-frei
-2.50
-frei
-frei
-2.50
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 
-RO, BG, PL, MA
-RO, BG, PL
-MA, XC
-TR, IL
-MA
-TR, IL
-MA
-TR, IL
-TR, IL, MA30, XC
 TR, IL, MA30, XC
 TR
 TR
@@ -1640,198 +1774,56 @@ TR, IL
 TR, IL, MA
 TR, IL
 TR, IL, MA, XC
+
+frei
+10.—
+
 TR, IL, MA
 TR, IL, XC
 MA
 XC
+
+15.—
+frei
+frei
+
 XC
 TR, IL, RO, BG, MA, XC
 TR, IL, RO, BG, HU, MA
+
+frei
+frei
+
 TR, IL
 EE, LV, LT, HU, PL, SI, MA
+
+frei
+2.50
+frei
+frei
+2.50
+frei
+
 EE, LV, LT, HU, PL, SI, MA
 EE, LV, LT, HU, PL, SI, MA
 HU, SI, MA
 HU, SI, MA
 HU, SI, MA
 TR, CZ, SK, RO, BG, HU, PL, MA, XC
+
+frei
+frei
+frei
+frei
+frei
+
 TR, CZ, SK, RO, BG, HU, PL, MA, XC
 BG, HU, PL, MA
 TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
 TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
 TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
 
-Zollansätze für Waren im Verkehr mit Staaten, mit denen
-Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-632.319
-
-Begünstigte Länder (ISO 2-Code)
-
-anwend- Normaltarif
-barer
-minus
-
-20 10/20 11
-20 20/20 21
-20 30
-30 10/30 11
-
-frei
-frei
-frei
-frei
-
-frei
-frei
-frei
-
-EE, LV, LT, RO, BG, HU, PL, MA
-EE, LV, LT, RO, BG, HU, PL, MA
-EE, LV, LT, RO, BG, HU, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-CZ, SK, HU
-EE, LV, LT, RO, BG, PL, MA
-CZ, SK, HU
-EE, LV, LT, RO, PL, MA
-MA
-TR, IL, MA
-IL31, MA
-(BG, PL, SI, MA)32
-(PL, SI)33
-HU, PL, MA
-(PL, SI, MA)32
-HU, (PL, SI)33
-HU, PL, SI, MA
-TR, IL, MA
-(PL, SI, MA) 32
-HU, (PL, SI) 33
-RO, BG, PL, MA
-TR, IL, MA
-IL34, PL35, MA34 + 35
-TR, IL, RO, BG, PL, MA
-RO, BG, PL, MA
-RO, BG, PL, MA
-RO, BG, PL
-RO, BG, PL
-RO, BG, PL
-(TR, IL)36
-(TR, IL)36
-(TR, IL)36
-(TR, IL)36
-(TR, IL)36
-PL
-(TR, IL)36
-PL
-(TR, IL)36
-PL
-(TR, IL)36
-PL
-TR, IL, MA
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL, BG, MA
-CZ, SK, TR, IL, BG, HU, MA
-
-30 20
-
-frei
-
-40 00
-50 00
-90 91
-90 99
-0811.10 00
-
-frei
-frei
-frei
-frei
-
-frei
-
-TR, IL
-
-2.50
-2.50
-
-22.50
-9.—
-8.—
-22.50
-9.—
-20.—
-
-20 10
-20 90
-90 10
-90 21/90 29
-90 90
-0812.20 00
-90 10
-90 90
-0813.10 00
-20 10
-20 90
-30 00
-40 11
-40 19
-40 81
-40 89
-40 92
-40 99
-50 12
-
-frei
-22.50
-9.—
-2.—
-frei
-5.—
-frei
-frei
-7.20
-9.—
-2.40
-9.—
-2.—
-2.—
-8.—
-8.—
-1.—
-1.20
-1.—
-1.20
-2.—
-2.40
-2.—
-2.40
-
-50 19
-50 21
-50 29
-0814.00 00
-0901.12 00
-21 00
-22 00
-0904.11 00/12 00
-20 10
-20 90
-0905.00 00/
-0908.30 90
-
-frei
-21.—
-35.—
-35.—
+1.50
 
 15
 
@@ -1849,163 +1841,170 @@ anwend- Normaltarif
 barer
 minus
 
-0909.10 00
-20 00
-30 00
+40 95
+0810 10 10/10 11
+.
+20 10/20 11
+20 20/20 21
+20 30
+30 10/30 11
+
+frei
+frei
+
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
+
+frei
+frei
+frei
+frei
+
+30 20
+
+frei
+
 40 00
 50 00
-0910.10 00
-20 00
-30 00
-40 00
-50 00/99 00
-1001.10 40
-10 50
-10 90
-90 40
-90 50
-90 90
-1002.00 40
-00 50
-00 90
-1003.00 10
-00 20
-00 30
-00 40
-00 61
-00 70
-00 80
-00 90
-1004.00 10
-00 20
-00 31
-00 40
-00 50
-00 90
-1005.90 10
-90 21
-90 30
-90 40
-90 90
-1006.10 10
-10 20
-10 90
+90 91
+90 99
+0811 10 00
+.
+
+frei
+frei
+frei
+frei
+
+EE, LV, LT, RO, BG, HU, PL, MA
+EE, LV, LT, RO, BG, HU, PL, MA
+EE, LV, LT, RO, BG, HU, PL, MA
+EE, LV, LT, RO, BG, PL, MA
+CZ, SK, HU
+EE, LV, LT, RO, BG, PL, MA
+CZ, SK, HU
+EE, LV, LT, RO, PL, MA
+MA
+TR, IL, MA
+IL31, MA
+(BG, PL, SI, MA)32
+
+2.50
+2.50
+
+22.50
+9.—
+8.—
+22.50
+9.—
+20.—
+
 20 10
-20 20
 20 90
-30 10
-30 20
-30 90
-40 10
-40 20
-40 90
-1007.00 10
+90 10
+90 21/90 29
+90 90
+0812 20 00
+.
+90 10
+90 90
+0813 10 00
+.
+20 10
+20 90
+30 00
+40 11
+40 19
+40 81
+40 89
+40 92
+40 99
+50 12
+
+frei
+22.50
+9.—
+2.—
+frei
+
+50 29
 
 16
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-–.60
-–.60
-frei
-–.60
-–.60
-frei
-–.60
-–.60
-frei
-–.60
-–.60
-–.60
-–.60
-–.60
-–.60
-–.60
-frei
-–.60
-–.60
-–.60
-–.60
-–.60
-frei
-–.50
-–.50
-–.50
-–.50
-frei
-–.60
-–.60
-frei
-–.60
-–.60
-frei
-3.—
-3.—
-frei
-3.—
-3.—
-frei
-–.60
+TR, IL, MA
+IL34, PL35, MA34 + 35
+TR, IL, RO, BG, PL, MA
+
+7.20
+9.—
+2.40
+9.—
+2.—
+2.—
+8.—
+8.—
+1.—
+1.20
+1.—
+1.20
+2.—
+2.40
+2.—
+2.40
+
+RO, BG, PL, MA
+RO, BG, PL, MA
+RO, BG, PL
+RO, BG, PL
+RO, BG, PL
+(TR, IL)36
+(TR, IL)36
+(TR, IL)36
+(TR, IL)36
+(TR, IL)36
+PL
+(TR, IL)36
+PL
+(TR, IL)36
+PL
+(TR, IL)36
+PL
+TR, IL, MA
+
+21.—
 
 TR, IL
-TR, IL, EE, LV, LT, RO, BG, PL, MA
-TR, IL, PL
-TR, IL, EE, LV, LT, BG, PL
-TR, IL, EE, LV, LT, RO, BG, PL, SI
+
+35.—
+
 TR, IL
+
+frei
+
+50 21
+
+0814 00 00
+.
+0901 12 00
+.
+21 00
+
+5.—
+frei
+
+50 19
+
+(PL, SI)33
+HU, PL, MA
+(PL, SI, MA)32
+HU, (PL, SI)33
+HU, PL, SI, MA
 TR, IL, MA
-TR, IL
-TR, IL, RO, BG, PL, MA
-TR, IL
-PL
-PL
-PL
-HU, PL
-HU, PL
-HU, PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-HU
-HU
-HU
-HU
-HU
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-(TR, IL)37
-(TR, IL)37
-HU
+(PL, SI, MA) 32
+HU, (PL, SI) 33
+RO, BG, PL, MA
+
+frei
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -2022,11 +2021,195 @@ anwend- Normaltarif
 barer
 minus
 
+22 00
+0904 11 00/12 00
+.
+20 10
+20 90
+0905 00 00/
+.
+0908.30 90
+0909 10 00
+.
+20 00
+30 00
+40 00
+50 00
+0910 10 00
+.
+20 00
+30 00
+40 00
+50 00/99 00
+1001 10 40
+.
+10 50
+10 90
+90 40
+90 50
+90 90
+1002 00 40
+.
+00 50
+00 90
+1003 00 10
+.
+00 20
+00 30
+00 40
+00 61
+00 70
+00 80
+00 90
+1004 00 10
+.
+00 20
+00 31
+00 40
+00 50
+00 90
+1005 90 10
+.
+90 21
+
+frei
+
+35.—
+
+TR, IL
+TR, IL
+
+frei
+frei
+
+TR, IL, BG, MA
+CZ, SK, TR, IL, BG, HU, MA
+
+frei
+frei
+
+TR, IL
+TR, IL
+
+frei
+frei
+frei
+frei
+frei
+
+TR, IL, EE, LV, LT, RO, BG, PL, MA
+TR, IL, PL
+TR, IL, EE, LV, LT, BG, PL
+TR, IL, EE, LV, LT, RO, BG, PL, SI
+TR, IL
+
+frei
+frei
+frei
+frei
+
+TR, IL, MA
+TR, IL
+TR, IL, RO, BG, PL, MA
+TR, IL
+PL
+
+–.60
+–.60
+frei
+–.60
+–.60
+frei
+–.60
+–.60
+frei
+–.60
+–.60
+–.60
+–.60
+–.60
+–.60
+–.60
+frei
+–.60
+–.60
+–.60
+–.60
+–.60
+
+PL
+PL
+HU, PL
+HU, PL
+HU, PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+
+–.50
+
+PL
+PL
+PL
+PL
+PL
+HU
+
+–.50
+
+HU
+
+frei
+
+17
+
+632.319
+
+Tarif-Nr.
+
+Zollbehandlung EFTA
+
+Präferenz-Zollansatz
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
+90 30
+90 40
+90 90
+1006 10 10
+.
+10 20
+10 90
+20 10
+20 20
+20 90
+30 10
+30 20
+30 90
+40 10
+40 20
+40 90
+1007 00 10
+.
 00 21
 00 30
 00 40
 00 90
-1008.10 10
+1008 10 10
+.
 10 21
 10 30
 10 40
@@ -2049,88 +2232,65 @@ minus
 90 61
 90 71
 90 99
-1103.14 10
+1103 14 10
+.
 14 20
-1104.30 11
+1104 30 11
+.
 30 12
 30 21
-30 39
-30 70
-30 89
-30 91
-30 92
-30 93
-30 99
-1105.10 90
-20 21
-20 90
-1106.20 10
-20 90
-30 90
-1107.10 92
-10 93
-10 99
-1108.11 10
-11 20
-11 90
 
-–.60
-–.60
-–.60
-frei
-–.60
-–.60
-–.60
-–.60
-frei
-–.60
-–.60
-–.60
-–.60
-frei
-–.60
-–.60
-–.60
-–.60
-frei
-–.60
-–.60
-frei
-–.60
-–.60
-–.60
-–.60
-frei
+18
+
 –.50
 –.50
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
 frei
-–.30
-–.30
-–.30
-1.—
-1.—
+–.60
+–.60
 frei
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
+–.60
+–.60
+frei
+3.—
+3.—
+frei
+3.—
+3.—
+frei
+–.60
+–.60
+–.60
+–.60
+frei
+–.60
+–.60
+–.60
+–.60
 
+HU
+HU
+HU
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+(TR, IL)37
+(TR, IL)37
+HU
 HU
 HU
 HU
 HU
 HU, PL
+
+–.50
+
 HU, PL
 HU, PL
 HU, PL
@@ -2154,39 +2314,47 @@ PL
 PL
 PL, MA
 TR, IL
-TR, IL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-PL
-PL
-PL
-TR, IL
-TR, IL
-TR38, IL39
-CZ, SK, PL
-CZ, SK, PL
-CZ, SK, PL
-TR, IL
-TR, IL
-TR, IL
 
-17
+–.50
+10.—
 
-632.319
+TR, IL
+HU, PL
+
+10.—
+10.—
+
+HU, PL
+HU, PL
+
+frei
+–.60
+–.60
+–.60
+–.60
+frei
+–.60
+–.60
+–.60
+–.60
+frei
+–.60
+–.60
+frei
+–.60
+–.60
+–.60
+–.60
+frei
+
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
 
 Tarif-Nr.
 
-Zollbehandlung EFTA
-
 Präferenz-Zollansatz
+
+632.319
 
 Begünstigte Länder (ISO 2-Code)
 
@@ -2194,6 +2362,29 @@ anwend- Normaltarif
 barer
 minus
 
+30 39
+30 70
+30 89
+30 91
+30 92
+30 93
+30 99
+1105 10 90
+.
+20 21
+20 90
+1106 20 10
+.
+20 90
+30 90
+1107 10 92
+.
+10 93
+10 99
+1108 11 10
+.
+11 20
+11 90
 12 10
 12 20
 12 90
@@ -2211,6 +2402,48 @@ minus
 19 99
 20 10
 
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+–.30
+
+HU, PL
+HU, PL
+HU, PL
+HU, PL
+HU, PL
+HU, PL
+HU, PL
+PL
+
+–.30
+–.30
+1.—
+
+PL
+PL
+TR, IL
+
+1.—
+5.—
+
+TR, IL
+TR38, IL39
+CZ, SK, PL
+
+5.—
+5.—
+5.—
+
+CZ, SK, PL
+CZ, SK, PL
+TR, IL
+
+5.—
+5.—
 5.—
 5.—
 5.—
@@ -2232,73 +2465,10 @@ minus
 5.—
 10.—
 5.—
-
-20 20
-20 90
-1202.10 91/10 99
-20 91/20 99
-1203.00 90
-1204.00 99
-1205.00 31/00 39
-00 61/00 69
-1206.00 31/00 39
-00 61/00 69
-1207.10 91/10 99
-30 91/30 99
-40 91
-50 91/50 99
-92 18/92 19
-99 18/99 19
-1208.90 10
-90 90
-1209.11 10
-11 90
-21 00/26 00
-29 19/29 90
-91 00
-99 11
-99 12
-99 19
-99 99
-1210.10 00
-20 00
-1211.10 90
-20 90
-90 10
-
-18
-
-frei
-frei
-–.08
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-–.50
-–.50
-–.50
-frei
-frei
-frei
-frei
-–.50
-–.50
-–.50
-frei
-frei
-frei
-frei
-frei
 frei
 
+TR, IL
+TR, IL
 TR, IL
 TR, IL
 TR, IL
@@ -2321,22 +2491,144 @@ TR, IL
 CZ, SK, HU
 TR, IL
 TR, IL
+
+frei
+–.08
+
 TR, IL, BG
 TR, IL
+
+frei
+
 PL
+
+frei
+
+frei
+
+20 20
+20 90
+1202 10 91/10 99
+.
+20 91/20 99
+1203 00 90
+.
+1204 00 99
+.
+
+19
+
+632.319
+
+Tarif-Nr.
+
+Zollbehandlung EFTA
+
+Präferenz-Zollansatz
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
+1205 00 31/00 39
+.
+00 61/00 69
+1206 00 31/00 39
+.
+00 61/00 69
+1207 10 91/10 99
+.
+30 91/30 99
+40 91
+50 91/50 99
+92 18/92 19
+99 18/99 19
+1208 90 10
+.
+90 90
+1209 11 10
+.
+11 90
+21 00/26 00
+29 19/29 90
+91 00
+99 11
+99 12
+99 19
+99 99
+1210 10 00
+.
+20 00
+1211 10 90
+.
+20 90
+90 10
+90 90
+1212 10 10
+.
+10 99
+20 10
+20 90
+30 00
+91 90
+99 99
+1214 90 90
+.
+1301 10 00
+.
+90 10/90 90
+1302 11 00/14 00
+.
+19 00
+
+20
+
+frei
+
 HU, PL
+
+frei
+frei
+
 HU, PL
 BG, HU, PL
+
+frei
+frei
+
 BG, HU, PL
 TR, IL
+
+frei
+frei
+frei
+frei
+frei
+–.50
+
 TR, IL
 MA
 TR, IL
 TR, IL
 TR, IL
 TR, IL
+
+–.50
+–.50
+
 TR, IL
 PL
+
+frei
+frei
+frei
+frei
+
+frei
+frei
+
 PL
 TR, IL
 TR, IL
@@ -2346,10 +2638,57 @@ PL
 PL
 PL
 CZ, SK, BG, PL, SI
+
+frei
+frei
+
 PL, SI
 TR, IL
+
+frei
+frei
+frei
+frei
+
 TR, IL
 BG, IL, MA
+TR, IL, RO, BG, PL, SI, MA
+TR, MA
+
+–.50
+–.50
+–.50
+
+frei
+frei
+frei
+frei
+frei
+frei
+
+TR, MA
+TR, IL, MA
+TR, IL, MA
+TR, BG, MA
+CZ, SK, HU, PL
+PL
+PL
+
+frei
+
+TR, IL
+
+frei
+frei
+
+TR, IL
+TR, IL, MA
+
+frei
+
+TR, IL40, PL
+
+–.50
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -2366,23 +2705,9 @@ anwend- Normaltarif
 barer
 minus
 
-90 90
-1212.10 10
-10 99
-20 10
-20 90
-30 00
-91 90
-99 99
-1214.90 90
-1301.10 00
-90 10/90 90
-1302.11 00/14 00
-19 00
 20 90
 31 00/32 90
 
-frei
 frei
 frei
 
@@ -2390,29 +2715,50 @@ frei
 
 frei
 
-1401.10 00/
+1401 10 00/
+.
 1402.99 00
-1403.10 00
+1403 10 00
+.
 90 00
-1404.10 00
+1404 10 00
+.
 20 10/20 90
 90 90
-1501.00 18
+1501 00 18
+.
 00 19
-1504.10 98
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
+1504 10 98
+.
 10 99
 
+TR, IL
+(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU, PL,
+SI)41, MA
+(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU, PL,
+SI, MA)41
+
+frei
+frei
+
+TR, IL
+TR, IL, RO, MA
+
+frei
+frei
+
+TR, IL
+TR, IL
+
+frei
+frei
+frei
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL
+TR, IL
+PL42
+
+frei
 frei
 
 20 91
@@ -2431,67 +2777,24 @@ frei
 
 frei
 
-1505.10 90
+1505 10 90
+.
 90 90
-1506.00 91
+1506 00 91
+.
 00 99
-1508.10 90
+1508 10 90
+.
 90 18
 90 19
 90 98
 90 99
-1509.10 10
+1509 10 10
+.
+10 91
 
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 
-–.50
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-5.50
-
-TR, IL, RO, BG, PL, SI, MA
-TR, MA
-TR, MA
-TR, IL, MA
-TR, IL, MA
-TR, BG, MA
-CZ, SK, HU, PL
-PL
-PL
-TR, IL
-TR, IL
-TR, IL, MA
-TR, IL40, PL
-TR, IL
-(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU, PL,
-SI)41, MA
-(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)41
-TR, IL
-TR, IL, RO, MA
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL
-TR, IL
-PL42
 PL42
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
 XC)42
@@ -2506,17 +2809,53 @@ XC)42
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
 XC)42
 TR, IL
+
+frei
+frei
+
 TR, IL
 (TR, IL)43, PL42
+
+frei
+frei
+
 (TR, IL)43, PL42
 (TR, IL)42
+
+frei
+frei
+frei
+frei
+
 (TR, IL)42
 (TR, IL)42
 (TR, IL)42
 (TR, IL)42
 TR, IL, MA, XC
 
-19
+frei
+
+5.50
+frei
+5.50
+
+10 99
+90 10
+90 91
+
+frei
+5.50
+5.50
+frei
+
+(TR, IL, MA)42
+(TR, IL, MA, XC)44
+(TR, IL, MA)42
+(TR, IL, MA, XC)44
+TR, IL, MA, XC
+(TR, IL, MA)42
+
+21
 
 632.319
 
@@ -2532,34 +2871,21 @@ anwend- Normaltarif
 barer
 minus
 
-10 91
-
-frei
-5.50
-
-10 99
-
-frei
-5.50
-5.50
-
-90 10
-90 91
-
-frei
-
 90 99
 
 frei
 
-1510.00 91
+1510 00 91
+.
 00 99
-1511.10 90
+1511 10 90
+.
 90 18
 90 19
 90 98
 90 99
-1512.11 90
+1512 11 90
+.
 19 18
 19 19
 19 98
@@ -2567,7 +2893,8 @@ frei
 21 90
 29 91
 29 99
-1513.11 90
+1513 11 90
+.
 19 18
 19 19
 19 98
@@ -2577,10 +2904,12 @@ frei
 29 19
 29 98
 29 99
-1514.10 90
+1514 10 90
+.
 90 91
 90 99
-1515.11 90
+1515 11 90
+.
 21 90
 29 91
 29 99
@@ -2595,70 +2924,59 @@ frei
 60 91
 
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 
-60 99
-
-frei
-
-5.50
-5.50
-
-12.—
-frei
-12.—
-
-20
-
-(TR, IL, MA)42
-(TR, IL, MA, XC)44
-(TR, IL, MA)42
-(TR, IL, MA, XC)44
-TR, IL, MA, XC
-(TR, IL, MA)42
 (TR, IL, MA, XC)44
 (TR, IL, MA)42
 (TR, IL, MA, XC)44
 (TR, IL, MA)42
+
+frei
+frei
+
 (TR, IL, MA)42
 (TR, IL)42
+
+frei
+frei
+frei
+frei
+frei
+
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+(TR, IL)42
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 (TR, IL)42
 (TR, IL)42
 (TR, IL)42
@@ -2669,22 +2987,26 @@ TR, IL, MA, XC
 (TR, IL)42
 (TR, IL)42
 (TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
-(TR, IL)42
+
+frei
+frei
+frei
+
 (TR, IL)42
 (TR, IL)42
 PL42
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 (TR, IL)42
 (TR, IL)42
 (TR, IL)42
@@ -2699,6 +3021,19 @@ IL
 (TR, MA)42
 IL
 (TR, MA)42
+
+5.50
+5.50
+
+12.—
+frei
+12.—
+
+60 99
+
+22
+
+frei
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -2721,17 +3056,16 @@ minus
 90 19
 90 98
 90 99
-1516.10 91
-
-frei
-frei
-frei
-frei
-frei
-frei
-
+1516 10 91
+.
 10 99
 
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 
 20 10
@@ -2746,57 +3080,14 @@ frei
 frei
 35.—
 
-1518.00 11
+1518 00 11
+.
 00 19
 00 81
 00 89
 00 98
-00 99
-1520.00 00
-1521.10 10
-10 91
-10 92
-90 10
-90 20
-1522.00 00
-1601.00 21
-00 31
-00 49
-1602.10 10
-20 10
-31 10
-39 10
-41 11
-1603.00 00
-1604.11 00/
-1605.90 00
-
-1701.11 00
 
 2.—
-frei
-5.—
-frei
-40.—
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-15.—
-15.—
-15.—
-42.50
-frei
-26.—
-25.—
-25.—
-52.—
-frei
-frei
 
 IL
 (TR, IL)42
@@ -2817,6 +3108,31 @@ SI)46
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI)46
 TR, IL
+
+00 99
+
+frei
+
+1520 00 00
+.
+1521 10 10
+.
+10 91
+10 92
+90 10
+90 20
+1522 00 00
+.
+1601 00 21
+.
+00 31
+00 49
+1602 10 10
+.
+20 10
+
+frei
+
 (TR, IL, PL)42
 TR, IL, PL
 TR, IL, PL
@@ -2825,12 +3141,46 @@ SI)47
 TR, IL, PL, (CZ, SK, EE, LV, LT, RO, BG, HU,
 SI)47
 TR, IL
+
+frei
+
 TR, IL
+
+frei
+frei
+frei
+frei
+frei
+
 TR, IL
 TR, IL
 TR, IL
 TR, IL
 (TR, IL)48
+
+frei
+5.—
+frei
+40.—
+
+15.—
+15.—
+15.—
+42.50
+frei
+26.—
+
+31 10
+39 10
+41 11
+1603 00 00
+.
+
+25.—
+25.—
+52.—
+frei
+
 EE, LV, LT, HU, PL, SI
 EE, LV, LT, HU, PL, SI
 EE, LV, LT, HU, PL, SI
@@ -2842,14 +3192,8 @@ IL49
 EE, LV, LT, RO, PL, SI
 TR, IL, (CZ, SK, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC)50
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
 
-22.—
-
-TR, IL
-
-21
+23
 
 632.319
 
@@ -2865,46 +3209,83 @@ anwend- Normaltarif
 barer
 minus
 
+1604 11 00/
+.
+1605.90 00
+
+1701 11 00
+.
 12 00
 99 99
-1702.50 00
-
-frei
-
+1702 50 00
+.
 90 29
-
-frei
-
-1704.10 10/90 31
-
-bT
-
+1704 10 10/90 31
+.
 90 32
 90 41/90 93
-
-frei
-bT
-
-1801.00 00
-1802.00 90
-1803.10 00/20 00
-1804.00 00
-1805.00 00
-1806.10 10/10 20
-
-frei
-frei
-frei
-frei
-
+1801 00 00
+.
+1802 00 90
+.
+1803 10 00/20 00
+.
+1804 00 00
+.
+1805 00 00
+.
+1806 10 10/10 20
+.
 20 91/90 29
 
+frei
+
+22.—
+
+TR, IL
+
+22.—
+22.—
+
+frei
+
+TR, IL
+(TR, IL)51
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA)52
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL
+
+frei
+
+TR, IL
+
+frei
+
+TR, IL
+
+frei
+
+TR, IL, RO, PL
+
+frei
+frei
+bT
+frei
 bT
 
-1901.10 11/10 22
-
+21.—
+bT
 bT
 
+1901 10 11/10 22
+.
 20 81/20 82
 
 bT
@@ -2937,53 +3318,13 @@ bT
 
 bT
 
-90 91/90 92
+24
 
-bT
-
-90 93/90 96
-
-bT
-
-90 99
-
-frei
-
-1902.11 00/40 90
-
-bT
-
-1903.00 00
-
-1.80
-
-1904.10 10
-
-bT
-
-22
-
-22.—
-22.—
-
-21.—
-bT
-
-TR, IL
-(TR, IL)51
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA)52
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, IL
-TR, IL
-TR, IL, RO, PL
+FO, SI, MA, XC
+
+bT
+
 TR, IL
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
@@ -3005,18 +3346,6 @@ TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA)53
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)53
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
 
@@ -3035,8 +3364,29 @@ anwend- Normaltarif
 barer
 minus
 
+90 91/90 92
+
+bT
+
+90 93/90 96
+
+bT
+
+90 99
+
+frei
+
+1902 11 00/40 90
+.
+1903 00 00
+.
+1904 10 10
+.
 20 00
 
+bT
+1.80
+bT
 bT
 
 90 91
@@ -3047,10 +3397,8 @@ bT
 
 bT
 
-1905.10 10/40 29
-
-bT
-
+1905 10 10/40 29
+.
 90 25/90 39
 
 bT
@@ -3059,26 +3407,58 @@ bT
 
 bT
 
-2001.90 11
+bT
+
+2001 90 11
+.
 90 20
 
 frei
-bT
 
 90 90
 
 frei
 
-2002.10 10
+2002 10 10
+.
 10 20
 90 10
 90 21
 90 29
-2003.10 00
-2004.90 11
+2003 10 00
+.
+2004 90 11
+.
 90 12
 90 13
 
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA)53
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, XC)5482
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL
+
+bT
 25.—
 6.50
 11.50
@@ -3086,15 +3466,33 @@ frei
 frei
 11.50
 frei
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+(TR, MA)55, (IL, XC)19, (EE, LV, LT, PL)24
+TR23 + 24, MA23, (IL, XC)56
+TR, IL, BG, MA
+TR, IL, BG, MA
+TR, IL, RO, BG, HU, PL, MA
+TR, IL, BG, MA
+TR, IL, RO, BG, HU, PL, MA
+EE, LV, LT, PL, MA
+
 8.40
-frei
-bT
+
+PL, HU, MA
 
 90 18
 90 39
 
 10.—
 10.—
+
+TR, IL, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+(PL, MA)57
+(PL, MA)57
 
 90 41
 
@@ -3103,90 +3501,19 @@ bT
 
 90 42
 90 43
-90 49
-90 69
-2005.20 11/20 12
-40 90
-51 90
-60 90
-70 10/70 90
-80 00
-90 11
-90 39
-90 40
-90 69
-2006.00 10
-00 90
 
 frei
 bT
-14.—
-14.—
-bT
-14.—
-14.—
-6.—
-frei
-bT
-25.—
-25.—
-35.—
-35.—
-frei
-9.—
 
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, MA)54, (IL, XC)19, (EE, LV, LT, PL)24
-TR23 + 24, MA23, (IL, XC)55
-TR, IL, BG, MA
-TR, IL, BG, MA
-TR, IL, RO, BG, HU, PL, MA
-TR, IL, BG, MA
-TR, IL, RO, BG, HU, PL, MA
-EE, LV, LT, PL, MA
-PL, HU, MA
-TR, IL, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(PL, MA)56
-(PL, MA)56
+frei
+bT
+
 TR, IL, MA
 HU, PL
 TR, IL, MA, XC
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(PL, MA)56
-(PL, MA)56
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL, MA
-PL, MA
-TR, IL, MA
-TR, IL, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, IL, XC)57, MA58
-(TR, IL)57, MA58
-(TR, IL, XC)57, MA58
-(TR, IL)57, MA58
-TR, IL, MA
-(TR, IL)59
 
-23
+25
 
 632.319
 
@@ -3202,23 +3529,48 @@ anwend- Normaltarif
 barer
 minus
 
+90 49
+90 69
+2005 20 11/20 12
+.
+40 90
+51 90
+60 90
+70 10/70 90
+80 00
+90 11
+90 39
+90 40
+90 69
+2006 00 10
+.
+00 90
+
+14.—
+14.—
+bT
+14.—
+14.—
+6.—
+frei
+bT
+25.—
+25.—
+35.—
+35.—
+frei
+9.—
 22.50
 9.—
 
-2007.10 00
+2007 10 00
+.
 99 11
 99 19
 99 21
 99 29
-2008.11 10
-
-frei
-frei
-frei
-frei
-9.—
-bT
-
+2008 11 10
+.
 11 90
 19 10
 19 90
@@ -3227,7 +3579,14 @@ bT
 80 00
 91 00
 
+9.—
+bT
 frei
+frei
+7.50
+10.—
+12.50
+6.—
 frei
 
 92 11
@@ -3243,26 +3602,22 @@ frei
 
 frei
 
-2009.11 10
+2009 11 10
+.
 11 20
 19 10
 19 20
 20 11
 20 20
 30 11
-30 19
-40 10
-40 20
-50 00
-60 31
-80 10
-80 81
 
-7.50
-10.—
-12.50
-6.—
+26
+
 frei
+frei
+frei
+frei
+
 20.—
 frei
 5.—
@@ -3276,6 +3631,81 @@ bT
 frei
 14.—
 frei
+
+SI, MA
+(PL, MA)57
+(PL, MA)57
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+PL, MA
+PL, MA
+TR, IL, MA
+TR, IL, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+(TR, IL, XC)58, MA59
+(TR, IL)58, MA59
+(TR, IL, XC)58, MA59
+(TR, IL)58, MA59
+TR, IL, MA
+(TR, IL)60
+IL34, PL61, MA62
+(TR, IL)60
+(TR, IL)36
+TR, IL
+TR63
+TR, IL
+(TR, IL)60
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL, MA
+TR, IL, MA
+(TR, IL, MA)64
+TR, IL, MA
+IL, MA
+PL, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL, MA65
+TR, IL, MA65
+TR, IL, MA
+PL, MA
+(TR, IL)66
+TR, IL, MA
+PL, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+(TR, IL, MA, XC)67
+(IL, MA, XC)67
+(TR, IL, MA, XC)67
+(IL, MA, XC)67
+TR, IL, MA
+(IL, MA)67
+(TR, IL)67, MA
+
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+
+632.319
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
+30 19
+40 10
+40 20
+50 00
+60 31
+80 10
+80 81
+
 14.—
 11.—
 28.—
@@ -3307,90 +3737,20 @@ frei
 frei
 
 90 69
-90 98
-
-24
 
 11.—
 5.60
+
+90 98
+90 99
+
 frei
 
-IL34, PL60, MA61
-(TR, IL)59
-(TR, IL)36
-TR, IL
-TR62
-TR, IL
-(TR, IL)59
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL, MA
-TR, IL, MA
-(TR, IL, MA)63
-TR, IL, MA
-IL, MA
-PL, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL, MA64
-TR, IL, MA64
-TR, IL, MA
-PL, MA
-(TR, IL)65
-TR, IL, MA
-PL, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, IL, MA, XC)66
-(IL, MA, XC)66
-(TR, IL, MA, XC)66
-(IL, MA, XC)66
-TR, IL, MA
-(IL, MA)66
-(TR, IL)66, MA
-(TR, IL, MA)66
-TR, IL, MA
-TR, IL, MA
-IL, BG, MA
-TR, IL, BG, HU, MA, XC
-EE, LV, LT, HU, PL, MA
-TR, IL, MA
-HU
-(TR, IL, MA)67
-EE, LV, LT, HU, PL
-TR, IL, HU, MA
-(TR, IL, MA)67
-EE, LV, LT, HU, PL
-PL, MA
-PL, MA
-TR, IL
-(TR, IL)68
-PL69, SI
-TR, IL
-
-Zollansätze für Waren im Verkehr mit Staaten, mit denen
-Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-632.319
-
-Begünstigte Länder (ISO 2-Code)
-
-anwend- Normaltarif
-barer
-minus
-
-90 99
-2101.11 00/12 10
+2101 11 00/12 10
+.
 12 90
 
-28.—
-14.—
 150.—
-bT
 
 20 10
 20 90
@@ -3402,49 +3762,119 @@ bT
 
 frei
 1.60
-29.—
 
-2102.10 91
-10 99
-20 11
+28.—
+14.—
+bT
 
 frei
-
-10.—
 
 20 19
 
 4.—
 
-2103.10 00/20 00
-
-frei
-
+2103 10 00/20 00
+.
 30 11
 30 18/30 19
 90 00
 
 frei
+
+10.—
+
+2104 10 00
+.
+20 00
+2105 00 00
+
 frei
 
 6.—
 
 5.—
-
-2104.10 00
-
 frei
-
-20 00
-2105.00 00
+frei
 
 frei
 47.50
 
-2106.10 11
+(TR, IL)69
+PL70, SI
+TR, IL
+(TR, IL)69
+PL70, SI
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+PL71
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA)72
 
-bT
+29.—
+2102 10 91
+.
+10 99
+20 11
 
+(TR, IL, MA)67
+TR, IL, MA
+TR, IL, MA
+IL, BG, MA
+TR, IL, BG, HU, MA, XC
+EE, LV, LT, HU, PL, MA
+TR, IL, MA
+HU
+(TR, IL, MA)68
+EE, LV, LT, HU, PL
+TR, IL, HU, MA
+(TR, IL, MA)68
+EE, LV, LT, HU, PL
+PL, MA
+PL, MA
+TR, IL
+
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA)73
+TR, IL
+TR, IL
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI)74
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA)74
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, IL
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+PL75
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+
+27
+
+632.319
+
+Tarif-Nr.
+
+Zollbehandlung EFTA
+
+Präferenz-Zollansatz
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
+.
+2106 10 11
+.
 10 19
 
 frei
@@ -3473,44 +3903,92 @@ bT
 
 frei
 
-2201.10 00
+2201 10 00
+.
 90 00
-2203.00 10
+2203 00 10
+.
+00 20
 
 frei
+
+3.50
+
+00 31
+
+6.—
+
+00 39
+
+8.—
+
 frei
 6.—
 
-(TR, IL)68
-PL69, SI
-TR, IL
+2204 10 00
+.
+21 50
+29 50
+2205 10 10/90 20
+.
+2207 10 00
+.
+20 00
+2208 60 10/60 20
+.
+70 00
+90 10
+90 21
+90 22
+90 99
+
+26.—
+17.50
+15.00
+17.50
+
+28
+
+TR, IL, FO, MA
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL70
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)71
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)72
-TR, IL
-TR, IL
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI)73
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)73
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, IL
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
-PL74
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)75
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+TR, CZ, SK, IL, BG, HU, SI, MA
+
+frei
+
+IL, RO, BG, HU, MA
+TR, IL, RO, BG, HU
+MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA
+IL, EE, LV, LT, HU, PL, MA
+
+frei
+frei
+
+IL, HU, PL, MA
+EE, LV, LT, PL
+
+frei
+
+45.—
+frei
+29.—
+40.—
+37.50
+45.—
+
+2301 10 90
+.
+20 90
+
+SI, MA)76
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
@@ -3528,178 +4006,23 @@ SI, MA
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 SI, MA
 TR, IL, EE, LV, LT, HU, FO, MA
-TR, IL, FO, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 
-25
-
-632.319
-
-Tarif-Nr.
-
-Zollbehandlung EFTA
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code)
-
-anwend- Normaltarif
-barer
-minus
-
-00 20
-
-3.50
-
-00 31
-
-6.—
-
-00 39
-
-8.—
-
-2204.10 00
-21 50
-29 50
-
-26.—
-17.50
-15.00
-17.50
-
-2205.10 10/90 20
-
-frei
-
-2207.10 00
-20 00
-2208.60 10/60 20
-70 00
+bT
 
 frei
 frei
-frei
-45.—
 
-90 10
-90 21
-90 22
-90 99
-
-frei
-29.—
-40.—
-37.50
-45.—
-
-2301.10 90
-
-frei
-
-20 90
-2302.10 90
-20 90
-30 90
-40 90
-50 90
-2303.10 90
-20 90
-2304.00 90
-2305.00 90
-2306.10 90
-20 90
-30 90
-40 90
-50 90
-60 90
-70 90
-90 90
-2309.10 21
-10 29
-90 11
-90 19
-90 20
-90 30
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-26
-
-7.50
-7.50
-1.40
-1.40
-frei
-2.—
-
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, BG, HU, SI, MA
-IL, RO, BG, HU, MA
-TR, IL, RO, BG, HU
-MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-IL, EE, LV, LT, HU, PL, MA
-IL, HU, PL, MA
-EE, LV, LT, PL
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)76
+SI, MA)77
 PL
 PL
 PL
-TR77
+TR78
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)78
+SI, MA)79
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC)6
 RO, BG, HU, PL, FO, MA, XC
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-PL
-PL
-TR, IL, PL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL, PL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-PL
-PL
-CZ, SK, IL, RO, BG, HU, PL, FO
-PL
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -3716,16 +4039,83 @@ anwend- Normaltarif
 barer
 minus
 
+2302 10 90
+.
+20 90
+30 90
+40 90
+50 90
+2303 10 90
+.
+20 90
+2304 00 90
+.
+2305 00 90
+.
+2306 10 90
+.
+20 90
+30 90
+40 90
+50 90
+60 90
+70 90
+90 90
+2309 10 21
+.
+10 29
+90 11
+90 19
+90 20
+90 30
 90 49
-2401.10 10
+2401 10 10
+.
 10 90
 20 10
 20 90
 30 10
 30 90
-2402.20 10/90 00
-2501.00 10/
+2402 20 10/90 00
+.
+2501 00 10/
+.
 2621. 00 00
+2701 11 00/
+.
+2706. 00 00
+2708 10 00/20 00
+.
+
+frei
+
+TR, IL
+
+frei
+frei
+frei
+frei
+frei
+
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+PL
+
+frei
+frei
+
+PL
+TR, IL, PL
+
+frei
+
+TR, IL
+
+frei
+
+TR, IL
 
 frei
 frei
@@ -3734,10 +4124,38 @@ frei
 frei
 frei
 frei
+
+TR, IL
+TR, IL
+TR, IL, PL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+
+7.50
+7.50
+1.40
+1.40
+frei
 frei
 
+TR, IL
+PL
+PL
+CZ, SK, IL, RO, BG, HU, PL, FO
+PL
 PL, MA, XC
 TR, IL, BG, HU
+
+frei
+frei
+frei
+frei
+frei
+frei
+
 PL
 TR, IL, BG, HU
 PL
@@ -3750,13 +4168,6 @@ frei
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 
-2701.11 00/
-2706. 00 00
-
-frei
-
-2708.10 00/20 00
-
 frei
 
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
@@ -3764,7 +4175,29 @@ FO, SI, MA, XC
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 
-2712.10 00/
+frei
+2.—
+
+frei
+
+29
+
+632.319
+
+Tarif-Nr.
+
+Zollbehandlung EFTA
+
+Präferenz-Zollansatz
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
+2712 10 00/
+.
 2716. 00 00
 
 frei
@@ -3772,15 +4205,41 @@ frei
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 
-2801.10 00/
+2801 10 00/
+.
 2851. 00 00
 
 frei
 
-2901.10 19
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
 
-frei
-
+2901 10 19
+.
 10 99
 
 frei
@@ -3817,39 +4276,11 @@ frei
 
 frei
 
-2902.11 90
-
-frei
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
+2902 11 90
+.
 19 91/19 99
 
+frei
 frei
 
 20 90
@@ -3859,26 +4290,6 @@ frei
 30 90
 
 frei
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-
-27
-
-632.319
-
-Tarif-Nr.
-
-Zollbehandlung EFTA
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code)
-
-anwend- Normaltarif
-barer
-minus
 
 41 90
 
@@ -3908,15 +4319,53 @@ frei
 
 frei
 
-2903.11 00/
+2903 11 00/
+.
+
+30
+
+frei
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+
+632.319
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
 2904. 90 90
 
 frei
 
-2905.11 90
-
-frei
-
+2905 11 90
+.
 12 90
 
 frei
@@ -3963,16 +4412,18 @@ frei
 frei
 frei
 
-2906.11 10/
+2906 11 10/
+.
 2908. 90 99
 
 frei
 
-2909.11 00
+2909 11 00
+.
 
 frei
 
-28
+frei
 
 19 91/19 99
 
@@ -3982,92 +4433,9 @@ frei
 
 frei
 
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-Zollansätze für Waren im Verkehr mit Staaten, mit denen
-Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-632.319
-
-Begünstigte Länder (ISO 2-Code)
-
-anwend- Normaltarif
-barer
-minus
-
 30 91/30 99
 
 frei
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
 
 41 00
 
@@ -4093,11 +4461,81 @@ frei
 
 frei
 
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+31
+
+632.319
+
+Tarif-Nr.
+
+Zollbehandlung EFTA
+
+Präferenz-Zollansatz
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normaltarif
+barer
+minus
+
 60 90
 
 frei
 
-2910.10 00/
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+2910 10 00/
+.
 2942. 00 90
 
 frei
@@ -4105,7 +4543,8 @@ frei
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 
-3001.10 00/
+3001 10 00/
+.
 3407. 00 00
 
 frei
@@ -4113,24 +4552,23 @@ frei
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)79
+FO, SI, MA, XC)80
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)79
+FO, SI, MA, XC)80
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)79
+FO, SI, MA, XC)80
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)79
+FO, SI, MA, XC)80
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)79
+FO, SI, MA, XC)80
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 
-3502.11 10
-
-80.—
-
+3502 11 10
+.
 11 90
 
+80.—
 80.—
 
 19 10
@@ -4149,12 +4587,14 @@ frei
 
 frei
 
-3503.00 00/
+3503 00 00/
+.
 3504. 00 00
 
 frei
 
-3505.10 10
+3505 10 10
+.
 
 6.—
 1.20
@@ -4171,139 +4611,49 @@ frei
 frei
 1.20
 
-3506.10 00/91 90
+3506 10 00/91 90
+.
+99 10
 
+frei
+
+99 90
+
+frei
+
+3507 10 10/
+.
+3808.90 00
+
+frei
+
+3809 10 10
+.
+10 90/93 00
+
+32
+
+6.—
+
+4.50
 frei
 
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)80
+FO, SI, MA, XC)81
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC)82
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC)81
 (TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)80
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)81
+FO, SI, MA, XC)82
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 MA, XC
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-
-29
-
-632.319
-
-Tarif-Nr.
-
-Zollbehandlung EFTA
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code)
-
-anwend- Normaltarif
-barer
-minus
-
-99 10
-
-6.—
-
-99 90
-
-frei
-
-3507.10 10/
-3808.90 00
-
-frei
-
-3809.10 10
-
-4.50
-
-10 90/93 00
-
-frei
-
-3810.10 00/90 00
-
-frei
-
-3811.11 00/29 00
-
-frei
-
-90 90
-
-frei
-
-3812.10 00/
-3813.00 00
-
-frei
-
-3814.00 90
-
-frei
-
-3815.11 00/
-3816.00 00
-
-frei
-
-3817.10 90
-
-frei
-
-20 90
-
-frei
-
-3818.00 00/
-3822.00 00
-
-frei
-
-3823.11 10
-11 90
-12 10
-12 90
-13 00
-19 10
-19 90
-70 00
-3824.10 10
-
-30
-
-–.50
-frei
-frei
-1.50
-
-90 29
-
-frei
-
-90 91
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-frei
-frei
-
-frei
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
@@ -4314,45 +4664,6 @@ FO, SI, MA, XC
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
 FO, SI, MA, XC
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-1.—
-1.—
-–.50
-
-10 90/90 19
-
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-2.—
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, IL
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -4369,14 +4680,132 @@ anwend- Normaltarif
 barer
 minus
 
+3810 10 00/90 00
+.
+3811 11 00/29 00
+.
+90 90
+3812 10 00/
+.
+3813.00 00
+3814 00 90
+.
+3815 11 00/
+.
+3816.00 00
+3817 10 90
+.
+20 90
+3818 00 00/
+.
+3822.00 00
+3823 11 10
+.
+11 90
+12 10
+12 90
+13 00
+
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+frei
+frei
+frei
+
+frei
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+frei
+
+frei
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+frei
+frei
+
+frei
+1.—
+1.—
+–.50
+frei
+frei
+
+19 10
+19 90
+70 00
+3824 10 10
+.
+10 90/90 19
+
+–.50
+
+frei
+
+90 29
+
+frei
+
+frei
+frei
+1.50
+
+90 91
+
+2.—
+
 90 99
 
 frei
 
-3901.10 00/
+3901 10 00/
+.
 9706.00 00
 
 frei
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, IL
+TR, IL
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, XC
+
+33
+
+632.319
 
 1
 2
@@ -4415,11 +4844,21 @@ frei
 33
 34
 35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
 
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
+34
+
+Zollbehandlung EFTA
 
 Tiere dieser Nr., ausgenommen Kaninchen
 Lebern
@@ -4458,22 +4897,21 @@ Einzelverkauf, für die industrielle Weiterverarbeitung
 andere als die gemäss Fussnote 32
 Zitrusfrüchte
 Himbeeren, Johannisbeeren
+tropische Früchte
+nicht denaturierte Waren
+Bananenmehl; von Haselnüssen
+Bananenmehl
+für die Zubereitung von Getränken
+chemisch modifiziert
+zu technischen Zwecken
+Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken
+nicht zu technischen Zwecken
+zu technischen Zwecken, vollständig aus Fischen oder Meeressäugetieren hergestellt
+hydriertes Rizinusöl (sog. Opalwachs)
 
-31
+Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
 
-632.319
-
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
 47
 48
 49
@@ -4483,12 +4921,13 @@ Himbeeren, Johannisbeeren
 52
 53
 54
+
 55
 56
 57
 58
-
 59
+
 60
 61
 62
@@ -4501,10 +4940,10 @@ Himbeeren, Johannisbeeren
 69
 70
 71
-
 72
 
 73
+
 74
 75
 76
@@ -4512,22 +4951,11 @@ Himbeeren, Johannisbeeren
 78
 79
 80
+81
+82
 
-32
+632.319
 
-Zollbehandlung EFTA
-
-tropische Früchte
-nicht denaturierte Waren
-Bananenmehl; von Haselnüssen
-Bananenmehl
-für die Zubereitung von Getränken
-chemisch modifiziert
-zu technischen Zwecken
-Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken
-nicht zu technischen Zwecken
-zu technischen Zwecken, vollständig aus Fischen oder Meeressäugetieren hergestellt
-hydriertes Rizinusöl (sog. Opalwachs)
 Linoxyn
 Gerberfett (Degras)
 Gänsebrüste, geräuchert
@@ -4536,6 +4964,8 @@ wirbellosen Wassertieren
 Kristallzucker, unbearbeitet
 Maltose, chemisch rein
 in Behältnissen von 2 kg oder weniger
+Getreidekörner, gebrochen und zubereitet für die Herstellung von Corn Flakes und
+dergleichen: anwendbarer Ansatz Fr. 4.80
 Oliven und Kapern
 Früchte der Gattung Capsicum
 Erbsen, Bohnen und Zwiebeln
@@ -4566,17 +4996,9 @@ Raki
 gesüsste, auch aromatisierte gebrannte Wasser: gezuckerte oder Eier enthaltend
 ungeniessbar oder ungeniessbar gemacht
 veresterte oder veretherte Stärken
+andere als die gemäss Fussnote 81
 
-Zollansätze für Waren im Verkehr mit Staaten, mit denen
-Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
-
-81
-
-632.319
-
-andere als die gemäss Fussnote 80
-
-33
+35
 
 632.319
 
@@ -4587,7 +5009,7 @@ Anhang 343
 
 43
 
-34
+36
 
 Dieser Anhang wird in der SR nicht veröffentlicht. Siehe jedoch die Publikation in AS
 1995 2700.
