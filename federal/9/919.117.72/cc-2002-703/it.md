@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040101-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori; OOCOP)
-del 30 ottobre 2002 (Stato 22 dicembre 2003)
+del 30 ottobre 2002 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -27,8 +27,8 @@ ordina:
 Sezione 1: Misure di solidarietà
 Art. 1
 1 Le misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di
-produttori possono essere estese nei seguenti ambiti:
 
+produttori possono essere estese nei seguenti ambiti:
 a.
 
 la promozione della qualità;
@@ -84,6 +84,7 @@ non legata a problemi di natura strutturale.
 
 zazione di categoria o eventualmente da un’organizzazione di produttori qualora non
 esista alcuna organizzazione di categoria.
+
 4 I prodotti venduti direttamente dal produttore al consumatore finale ad uso privato
 
 non soggiacciono alle misure di solidarietà.
@@ -97,6 +98,7 @@ Forma giuridica
 
 dev’essere un’associazione di persone organizzata corporativamente ed adempiere le
 condizioni previste dall’articolo 8 LAgr.
+
 2 Per richiedere l’estensione di misure di solidarietà, un’organizzazione di produttori
 
 dev’essere un’associazione di produttori o di gruppi di produttori organizzata corporativamente. I gruppi di produttori sono costituiti da aziende che producono lo stesso
@@ -200,10 +202,10 @@ Procedura decisionale
 all’assemblea dei rappresentanti dell’organizzazione di categoria o
 dell’organizzazione di produttori accettare una misura di solidarietà e richiedere al
 Consiglio federale la sua estensione.
-
 2 Un’organizzazione di produttori deve prendere decisioni a maggioranza dei due
 
 terzi.
+
 3 Un’organizzazione di categoria deve prendere decisioni a maggioranza dei due
 
 terzi a livello della produzione, della trasformazione ed eventualmente del commercio.
@@ -336,16 +338,16 @@ Esecuzione delle misure
 
 organizzazioni di categoria e le organizzazioni di produttori controllano
 l’esecuzione delle misure.
-
 2 Esse fatturano i contributi ai non membri.
 3 Le aziende o le organizzazioni possono collaborare all’esecuzione.
 4 Le organizzazioni di categoria e le organizzazioni di produttori ordinano, mediante
 
 decisione, l’esecuzione delle misure in caso di mancata esecuzione da parte degli
 interessati o se viene richiesta una decisione sui contributi.
-5 Negli allegati è stabilito se le organizzazioni di categoria e le organizzazioni di
-produttori possono adottare misure amministrative.
 
+5 Negli allegati è stabilito se le organizzazioni di categoria e le organizzazioni di
+
+produttori possono adottare misure amministrative.
 Art. 13
 
 Obbligo di rendere conto
@@ -393,7 +395,7 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 6
 
-[RU 1999 459, 2000 2239, 2001 3574, 2002 3577]
+[RU 1999 459, 2000 2239, 2001 3574, 2002 3577].
 
 Organizzazioni di categoria e di produttori
 
@@ -442,7 +444,7 @@ Tassazione
 
 3
 
-Aggiornato dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Aggiornato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4983).
 
 7
@@ -500,15 +502,15 @@ Allegato 24
 
 A. Organizzazione di produttori Produttori Svizzeri di Latte
 1. Importo dei contributi
-Quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, la Federazione Produttori Svizzeri di latte (PSL) è autorizzata ad incassare dai non membri i
+Quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, la Federazione Produttori Svizzeri di Latte (PSL) è autorizzata ad incassare dai non membri i
 seguenti contributi:
 a.
 
-al massimo 1,5 centesimi per chilogrammo di latte commercializzato a favore delle misure di cui al punto 2.1;
+al massimo 1.3 centesimi per chilogrammo di latte commercializzato a favore delle misure di cui al punto 2.1;
 
 b.
 
-al massimo 0,525 centesimi per chilogrammo di latte commercializzato a
+al massimo 0.725 centesimi per chilogrammo di latte commercializzato a
 favore delle misure di cui al punto 2.5.
 
 2. Utilizzazione dei contributi
@@ -531,9 +533,9 @@ apertura di nuovi sbocchi commerciali.
 bando di concorso.
 2.4 Nel rapporto annuale di cui all’articolo 13 vengono illustrati i mezzi impiegati
 per ogni singola azienda.
-2.5 Il contributo incassato conformemente al punto 1b deve essere impiegato per le
-seguenti misure di solidarietà nazionali o regionali intese a promuovere lo smercio
-indipendentemente dalla marca:
+2.5. Il contributo incassato conformemente al punto 1 lettera b deve essere impiegato
+per le seguenti misure di solidarietà internazionali, nazionali o regionali intese a
+promuovere lo smercio indipendentemente dalla marca in Svizzera e all’estero:
 
 4
 
@@ -547,25 +549,29 @@ pubblicità di base generica;
 
 c.
 
-misure specifiche di promozione delle vendite;
+misure generiche di promozione delle vendite;
 
 d.
 
 campagna informativa sul valore nutritivo, la freschezza e la qualità del latte
 e dei latticini;
 
-e.
-
-misure che interessano più categorie adottate in collaborazione con
-AgroMarketing Suisse (AMS).
-Aggiornato dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4983).
+Aggiornato dai n. I dell’O del 26 nov. 2003 (RU 2003 4983) e del 23 giu. 2004
+(RU 2004 3123).
 
 9
 
 919.117.72
 
 Agricoltura
+
+e.
+
+misure che interessano più categorie adottate in collaborazione con AgroMarketing Suisse (AMS);
+
+f.
+
+misure di marketing adottate da Switzerland Cheese Marketing SCM a favore dei formaggi svizzeri.
 
 3. Trasmissione di dati
 I servizi amministrativi incaricati del contingentamento lattiero e la TSM trasmettono su richiesta alla PSL i seguenti dati:
@@ -610,11 +616,6 @@ nonché i rispettivi effettivi di bestiame.
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2005.
 
-C. Organizzazione di produttori GalloSuisse
-1. Importo dei contributi
-Quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, GalloSuisse
-è autorizzata ad incassare dai non membri i seguenti contributi:
-
 5
 
 10
@@ -625,6 +626,10 @@ Organizzazioni di categoria e di produttori
 
 919.117.72
 
+C. Organizzazione di produttori GalloSuisse
+1. Importo dei contributi
+Quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, GalloSuisse
+è autorizzata ad incassare dai non membri i seguenti contributi:
 a.
 
 al massimo 30 centesimi per animale presso gli acquirenti di pulcini femmina o di pollastrelle;
@@ -662,13 +667,15 @@ massimo di 17 centesimi il chilogrammo di Emmentaler fabbricato.
 2. Utilizzazione dei contributi
 Il contributo incassato conformemente al punto 1 deve essere impiegato per le
 misure seguenti:
-
+a.
 6
 
-a.
-
 pubblicità;
+RS 916.010
 
+11
+
+919.117.72
 b.
 
 relazioni pubbliche;
@@ -676,12 +683,6 @@ relazioni pubbliche;
 c.
 
 fiere ed esposizioni.
-
-RS 916.010
-
-11
-
-919.117.72
 
 Agricoltura
 
@@ -742,6 +743,10 @@ all’ organizzazione di categoria del Vacherin Fribourgeois i seguenti dati:
 
 12
 
+Organizzazioni di categoria e di produttori
+
+919.117.72
+
 a.
 
 gli indirizzi dei produttori e, se disponibili, degli affinatori;
@@ -750,10 +755,6 @@ b.
 
 i quantitativi di Vacherin Fribourgeois fabbricati (peso dopo la pressatura) e
 il numero di forme;
-
-Organizzazioni di categoria e di produttori
-
-919.117.72
 
 c.
 
@@ -817,17 +818,15 @@ d.
 il quantitativo di «altro formaggio a pasta dura, grasso», le cui forme hanno
 un peso compreso fra 20 e 50 chilogrammi (peso dopo la pressatura) e il
 numero di forme;
-
-e.
-
-il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»,
-le cui forme hanno un peso compreso fra 20 e 50 chilogrammi.
-
 13
 
 919.117.72
+e.
 
 Agricoltura
+
+il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»,
+le cui forme hanno un peso compreso fra 20 e 50 chilogrammi.
 
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2005.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040101-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 22 décembre 2003)
+du 30 octobre 2002 (Etat le 29 juin 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -86,8 +86,8 @@ Agriculture
 
 sion, le cas échéant par une organisation de producteurs lorsqu’il n’existe pas
 d’interprofession.
-4 Les produits vendus directement par le producteur au consommateur final pour son
 
+4 Les produits vendus directement par le producteur au consommateur final pour son
 ménage ne sont pas soumis aux mesures d’entraide.
 
 Section 2
@@ -101,6 +101,7 @@ Forme juridique
 1 Une interprofession doit être une association de personnes organisée corporative-
 
 ment et remplir les conditions de l’art. 8 LAgr pour demander l’extension de mesures d’entraide.
+
 2 Une organisation de producteurs doit être une association de producteurs ou de
 
 groupements de producteurs organisée corporativement pour demander l’extension
@@ -211,17 +212,17 @@ Procédure de décision
 appartient à l’assemblée des représentants de l’interprofession ou de
 l’organisation de producteurs d’accepter une mesure d’entraide et de demander au
 Conseil fédéral son extension.
-
 2 Une organisation de producteurs doit prendre les décisions à la majorité des deux
 
 tiers.
+
 3 Une
 
 interprofession doit prendre les décisions à la majorité des deux tiers à
 l’échelon de la production, à celui de la transformation et, le cas échéant, à celui du
 commerce.
-
 4 Lorsqu’une entreprise cumule deux tiers ou plus des droits de vote à son échelon, il
+
 est tenu compte des voix des autres votants du même échelon.
 
 3
@@ -286,7 +287,6 @@ publie dans la Feuille officielle suisse du commerce les demandes
 d’extension des mesures d’entraide présentées par les interprofessions et les organisations de producteurs.
 
 2 Toute personne peut adresser ses commentaires à l’office dans les 30 jours suivant
-
 la publication.
 
 Section 4
@@ -335,16 +335,13 @@ c.
 
 l’utilisation des moyens financiers.
 
-2 Les contributions des non-membres ne doivent pas dépasser le montant des contri-
-
-butions des membres des interprofessions et des organisations de producteurs.
+2 Les contributions des non-membres ne doivent pas dépasser le montant des contributions des membres des interprofessions et des organisations de producteurs.
 3 Elles ne doivent en aucun cas être affectées au financement de mesures dont les
-
 bénéfices sont réservés aux membres des interprofessions et des organisations de
 producteurs.
 4 Les interprofessions et les organisations de producteurs tiennent un compte séparé
-
 dont le contrôle est confié à un organe de révision indépendant.
+
 Art. 12
 
 Exécution des mesures
@@ -352,11 +349,10 @@ Exécution des mesures
 1 Les interprofessions et les organisations de producteurs contrôlent l’exécution des
 
 mesures.
+
 2 Elles facturent les contributions aux non-membres.
 3 Des entreprises ou des organisations peuvent collaborer à l’exécution.
-4 Les interprofessions et les organisations de producteurs ordonnent par voie de dé-
-
-cision l’exécution des mesures lorsque les intéressés ne les exécutent pas ou qu’ils
+4 Les interprofessions et les organisations de producteurs ordonnent par voie de décision l’exécution des mesures lorsque les intéressés ne les exécutent pas ou qu’ils
 demandent une décision concernant leurs contributions.
 5 Les mesures administratives qui peuvent être ordonnées par les interprofessions et
 
@@ -515,15 +511,15 @@ Annexe 24
 
 A. Organisation de producteurs Producteurs Suisses de Lait
 1. Montant des contributions
-La Fédération des Producteurs Suisses de Lait (PSL), en tant qu’organisation de
-producteurs au sens de l’art. 2, al. 2, est habilitée à percevoir auprès des non-membres les contributions suivantes:
+La Fédération des Producteurs Suisses de Lait (PSL), en tant qu’organisation de producteurs au sens de l’art. 2, al. 2, est habilitée à percevoir auprès des non-membres
+les contributions suivantes:
 a.
 
-1.5 ct./kg de lait commercialisé au plus pour les mesures visées au ch. 2.1;
+1.3 ct./kg de lait commercialisé au plus pour les mesures visées au ch. 2.1;
 
 b.
 
-0.525 ct./kg de lait commercialisé au maximum pour les mesures prévues au
+0.725 ct./kg de lait commercialisé au maximum pour les mesures prévues au
 ch. 2.5.
 
 2. Utilisation des contributions
@@ -547,12 +543,11 @@ laitière suisse seront consultées avant l’application des mesures prévues a
 cela est possible sur le plan technique.
 2.4. Les moyens engagés par entreprise doivent être indiqués, à l’attention de
 l’administration, dans le rapport annuel visé à l’art. 13.
-2.5. La contribution perçue en vertu du ch. 1 let. b, doit être utilisée pour les mesures
-d’entraide nationales ou régionales ci-après servant à promouvoir les ventes indépendamment de la marque:
+2.5. La contribution perçue en vertu du ch. 1, let. b, doit être utilisée pour les mesures d’entraide internationales, nationales ou régionales ci-après servant à promouvoir
+les ventes en Suisse et à l’étranger indépendamment de la marque:
+a.
 
 4
-
-a.
 
 la recherche marketing;
 
@@ -572,10 +567,14 @@ qualité du lait et des produits laitiers;
 e.
 
 les mesures portant sur plusieurs branches prises en collaboration avec
-Agro-Marketing Suisse AMS.
+Agro-Marketing Suisse AMS;
 
-Mise à jour selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4983).
+f.
+
+les mesures marketing de Switzerland Cheese Marketing SCM au profit des
+fromages suisses.
+Mise à jour selon le ch. I des O du 26 nov. 2003 (RO 2003 4983) et du 23 juin 2004
+(RO 2004 3123).
 
 9
 
@@ -743,10 +742,9 @@ en Vacherin fribourgeois, le facteur de conversion entre le poids mûr et le lai
 doit être de 11,026.
 2. Mesure d’entraide
 La contribution perçue en vertu du ch. 1 doit être utilisée pour les mesures suivantes:
+a.
 
 12
-
-a.
 
 la publicité;
 
