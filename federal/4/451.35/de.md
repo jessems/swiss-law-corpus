@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung)"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20010801-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über den Schutz der Moorlandschaften
 von besonderer Schönheit und von nationaler Bedeutung
 (Moorlandschaftsverordnung)
-vom 1. Mai 1996 (Stand am 14. August 2001)
+vom 1. Mai 1996 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes
@@ -38,10 +38,10 @@ Umschreibung der Objekte
 1 Die Umschreibung der Objekte ist Gegenstand einer gesonderten Publikation. Sie
 
 bildet als Anhang 2 Bestandteil dieser Verordnung.
-2 Die Publikation kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Um-
+2 Die Publikation kann jederzeit beim Bundesamt für Umwelt, Wald und Landschaft
 
-welt, Wald und Landschaft (Bundesamt) und bei den Kantonen eingesehen werden.
-Die Kantone bezeichnen die entsprechenden Stellen.
+(Bundesamt) und bei den Kantonen eingesehen werden.2 Die Kantone bezeichnen
+die entsprechenden Stellen.
 Art. 3
 
 Abgrenzung der Objekte
@@ -70,12 +70,11 @@ e.
 
 die nach Artikel 12 Absatz 2 NHG beschwerdeberechtigten Organisationen.
 
-2 Im Bereich von Konzepten und Sachplänen des Bundes, die sich auf Bauten und
-
-Anlagen beziehen, hören die Kantone auch die zuständigen Bundesstellen an.
 AS 1996 1839
 1
 SR 451
+2
+Fassung gemäss Ziff. I 5 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
 1
 
@@ -83,11 +82,14 @@ SR 451
 
 Natur- und Heimatschutz
 
+2 Im Bereich von Konzepten und Sachplänen des Bundes, die sich auf Bauten und
+
+Anlagen beziehen, hören die Kantone auch die zuständigen Bundesstellen an.
 3 Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale
+
 Behörde auf Antrag eine Feststellungsverfügung über die Zugehörigkeit eines
 Grundstücks zu einem Objekt. Wer einen Antrag stellt, muss ein schutzwürdiges
 Interesse an der Feststellung nachweisen können.
-
 Art. 4
 
 Schutzziele
@@ -106,7 +108,7 @@ zu erhalten, namentlich geomorphologische Elemente, Biotope, Kulturelemente sowi
 
 c.
 
-ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19912 über den
+ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19913 über den
 Natur- und Heimatschutz (NHV) geschützten Pflanzen- und Tierarten sowie
 die in den vom Bundesamt erlassenen oder genehmigten Roten Listen aufgeführten, gefährdeten und seltenen Pflanzen- und Tierarten besonders Rücksicht zu nehmen;
 
@@ -114,9 +116,9 @@ d.
 
 ist die nachhaltige moor- und moorlandschaftstypische Nutzung zu unterstützen, damit sie so weit als möglich erhalten bleibt.
 
-2 Die
+2 Die Objektbeschreibungen
 
-Objektbeschreibungen in Anhang 2 dienen den Kantonen als verbindliche
+in Anhang 2 dienen den Kantonen als verbindliche
 Grundlage für die Konkretisierung der Schutzziele.
 Art. 5
 
@@ -127,7 +129,7 @@ Schutz- und Unterhaltsmassnahmen
 Erreichen der Schutzziele erforderlichen Schutz- und Unterhaltsmassnahmen.
 2 Die Kantone sorgen insbesondere dafür, dass:
 
-2
+3
 
 2
 
@@ -148,8 +150,6 @@ Erhaltung der für die Moorlandschaften typischen Eigenheiten nicht widerspreche
 d.
 
 Bauten und Anlagen, die weder mit der Gestaltung und Nutzung nach Buchstabe c in Zusammenhang stehen, noch der Biotoppflege oder der Aufrechterhaltung der typischen Besiedlung dienen, nur ausgebaut oder neu errichtet
-werden, wenn sie nationale Bedeutung haben, unmittelbar standortgebunden
-sind und den Schutzzielen nicht widersprechen;
 
 SR 451.1
 
@@ -157,6 +157,8 @@ Moorlandschaftsverordnung
 
 451.35
 
+werden, wenn sie nationale Bedeutung haben, unmittelbar standortgebunden
+sind und den Schutzzielen nicht widersprechen;
 e.
 
 die touristische Nutzung und die Nutzung zur Erholung mit den Schutzzielen in Einklang stehen;
@@ -165,7 +167,7 @@ f.
 
 dort, wo eine Wiederherstellung nach Artikel 25a NHG nicht möglich oder
 für die Erreichung der Schutzziele unverhältnismässig ist, angemessener Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
-der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV3.
+der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV4.
 
 Art. 6
 
@@ -174,9 +176,9 @@ Fristen
 1 Die Massnahmen nach Artikel 3 Absatz 1 und Artikel 5 müssen innert drei Jahren
 
 getroffen werden.
-2 Für
+2 Für die finanzschwachen und mittelstarken Kantone, die durch den Moorland-
 
-die finanzschwachen und mittelstarken Kantone, die durch den Moorlandschaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement des Innern bezeichnet die betreffenden Kantone.
+schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation5 bezeichnet die betreffenden Kantone.
 Art. 7
 
 Vorsorglicher Schutz
@@ -198,24 +200,26 @@ sind bei ihrer Tätigkeit zur Einhaltung der Schutzziele verpflichtet.
 2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in de-
 
 nen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
-Art. 10
 
-Berichterstattung
-
-Solange die Kantone die nach Artikel 3 Absatz 1 und Artikel 5 erforderlichen Massnahmen nicht getroffen haben, erstatten sie dem Bundesamt jeweils am Jahresende
-Bericht über den Stand des Moorlandschaftsschutzes auf ihrem Gebiet.
-
-3
+4
+5
 
 SR 451.1
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
 3
 
 451.35
 
-Art. 11
+Art. 10
 
 Natur- und Heimatschutz
+
+Berichterstattung
+
+Solange die Kantone die nach Artikel 3 Absatz 1 und Artikel 5 erforderlichen Massnahmen nicht getroffen haben, erstatten sie dem Bundesamt jeweils am Jahresende
+Bericht über den Stand des Moorlandschaftsschutzes auf ihrem Gebiet.
+Art. 11
 
 Leistungen des Bundes
 
@@ -224,21 +228,21 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach Artikel 22 NHV4 .
+dieser Verordnung richten sich nach Artikel 22 NHV6 .
 Art. 12
 
 Änderung bisherigen Rechts
 
-Die Öko-Beitragsverordnung vom 24. Januar 19965 wird wie folgt geändert:
+Die Öko-Beitragsverordnung vom 24. Januar 19967 wird wie folgt geändert:
 Art. 7 Abs. 3
-...6
+...
 Art. 13
 
 Übergangsbestimmung
 
 1 Der Schutz des Objektes Nr. 268 Grimsel richtet sich bis zu seiner definitiven Be-
 
-reinigung nach Artikel 29 Absatz 1 Buchstabe c NHV7 sowie nach Artikel 9 dieser
+reinigung nach Artikel 29 Absatz 1 Buchstabe c NHV8 sowie nach Artikel 9 dieser
 Verordnung.
 2 Das Objekt ist im Anhang 3 umschrieben.
 3 Die Leistungen des Bundes richten sich nach Artikel 11.
@@ -249,23 +253,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
-4
-5
 6
 7
+8
 
 4
 
 SR 451.1
-SR 910.132
-Text eingefügt in der genannten V.
+[AS 1996 1007, 1997 2498 Art. 35. AS 1999 295 Art. 6 Bst. b]
 SR 451.1
 
 451.35
 
 Moorlandschaftsverordnung
 
-Anhang 18
+Anhang 19
 (Art. 1)
 
 Liste der Moorlandschaften von besonderer Schönheit
@@ -352,7 +354,7 @@ BE
 Gsteig, Lauenen
 Vallée de Joux
 VD
-L'Abbaye, Le Chenit
+L’Abbaye, Le Chenit
 Gamperfin
 SG
 Grabs
@@ -372,7 +374,7 @@ Aufnahme
 3
 5
 
-8
+9
 
 Kanton(e)
 
@@ -507,7 +509,7 @@ Entlebuch, Flühli, Hasle,
 Schüpfheim
 Col des Mosses/
 VD
-Château-d'Oex, OrmontLa Lécherette
+Château-d’Oex, OrmontLa Lécherette
 Dessous
 Unterägeri
 ZG
@@ -855,13 +857,13 @@ Moorlandschaftsverordnung
 
 451.35
 
-Anhang 29
+Anhang 210
 (Art. 2 und 4)
 
 Umschreibung der Moorlandschaften von besonderer Schönheit
 und von nationaler Bedeutung
 
-9
+10
 
 Der Text des Anhangs und seiner Änderung wird in der AS nicht veröffentlicht
 (AS 1996 1847, 2001 1894). Der Text kann nach Artikel 2 Absatz 2 jederzeit bei der
@@ -878,7 +880,7 @@ Anhang 3
 (Art. 13)
 
 Umschreibung des nicht definitiv bereinigten Objektes Nr. 268
-Grimsel (Gemeinde Guttannen BE)10
+Grimsel (Gemeinde Guttannen BE)11
 ML 268 Grimsel
 Die Moorlandschaft Grimsel liegt im Herzen des Aar-Massives an den linken Ufern
 von Grimselsee und Räterichsbodensee. Am meist steilen Hang haben eiszeitliche
@@ -907,7 +909,7 @@ lockere Wald aus Arven, Föhren, Lärchen und Birken am Ufer des Grimselsees, de
 als Urwald bezeichnet werden kann. Der Arvenwald gilt als der schönste des Berner
 Oberlands und prägt zusammen mit den Rundhöckern und den Mooren ein besonders malerisches Gebiet.
 Die Moorlandschaft ist reich an kleinen Bächen, welche sich durch Moore schlängeln und in kleine vermoorte Tümpel münden; beim Überfliessen der Rundhöcker
-bilden sie vielerorts Wasserfälle. Im allgemeinen werden die Bäche von Hochstaudenfluren und Gehölzen aus Erlen und Birken begleitet. Ein beeindruckender Was10
+bilden sie vielerorts Wasserfälle. Im allgemeinen werden die Bäche von Hochstaudenfluren und Gehölzen aus Erlen und Birken begleitet. Ein beeindruckender Was11
 
 10
 

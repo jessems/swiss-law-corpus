@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordonnance du 1<sup>er</sup> mai 1996 sur la protection des sites marécageux d'une beauté particulière et d'importance nationale (Ordonnance sur les sites marécageux)"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20010801-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ particulière et d’importance nationale
 451.35
 
 (Ordonnance sur les sites marécageux)
-du 1er mai 1996 (Etat le 14 août 2001)
+du 1er mai 1996 (Etat le 4 février 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 23b, al. 3, et 23c, al. 1, de la loi fédérale du 1er juillet 19661 sur la protection de la nature et du paysage (LPN),
@@ -38,10 +38,9 @@ Description des objets
 1 La description des objets est publiée séparément. En tant qu’annexe 2, cette publi-
 
 cation fait partie intégrante de la présente ordonnance.
-2 La publication peut être consultée en tout temps à la Chancellerie fédérale, à l’Of-
+2 La publication peut être consultée en tout temps à l’Office fédéral de l’environne-
 
-fice fédéral de l’environnement, des forêts et du paysage (office fédéral) et auprès
-des cantons. Ceux-ci désignent les services concernés.
+ment, des forêts et du paysage (office fédéral) et auprès des cantons.2 Ceux-ci désignent les services concernés.
 Art. 3
 
 Délimitation des objets
@@ -69,14 +68,14 @@ e.
 
 des organisations habilitées à recourir en vertu de l’art. 12, al. 2 LPN.
 
-2 Dans le secteur des conceptions et des plans sectoriels de la Confédération qui se
-
-réfèrent à des installations et constructions, les cantons prennent également l’avis
-des services fédéraux compétents.
-
 RO 1996 1839
-1
 RS 451
+Nouvelle teneur selon le ch. I 5 de l’O du 15 janv. 2003 concernant la modification de la
+réglementation sur la consultation dans les ordonnances en matière de biotopes selon
+l’art. 18a LPN (RO 2003 249).
+
+1
+2
 
 1
 
@@ -84,6 +83,10 @@ RS 451
 
 Protection de la nature et du paysage
 
+2 Dans le secteur des conceptions et des plans sectoriels de la Confédération qui se
+
+réfèrent à des installations et constructions, les cantons prennent également l’avis
+des services fédéraux compétents.
 3 Lorsque les limites précises n’ont pas encore été fixées, l’autorité cantonale compétente prend, sur demande, une décision de constatation de l’appartenance d’un
 bien-fonds à un objet. Quiconque présente une demande doit pouvoir la fonder sur
 l’existence d’un intérêt digne de protection.
@@ -108,7 +111,7 @@ de l’habitat;
 
 c.
 
-les espèces végétales et animales protégées en vertu de l’art. 20 de l’ordonnance du 16 janvier 19912 sur la protection de la nature et du paysage
+les espèces végétales et animales protégées en vertu de l’art. 20 de l’ordonnance du 16 janvier 19913 sur la protection de la nature et du paysage
 (OPN), ainsi que les espèces végétales et animales menacées et rares figurant
 dans les Listes rouges publiées ou approuvées par l’office fédéral seront particulièrement ménagées;
 
@@ -129,7 +132,7 @@ mesures de protection et d’entretien nécessaires pour atteindre les buts vis�
 protection.
 2 Ils veillent en particulier à ce que:
 
-2
+3
 
 2
 
@@ -152,9 +155,7 @@ portent pas atteinte aux éléments caractéristiques des sites marécageux;
 d.
 
 des installations et constructions, autres que celles relatives à l’aménagement
-et l’exploitation réglés sous lettre c, qui ne servent ni à l’entretien des biotopes, ni au maintien des habitats typiques, ne soient érigées ou agrandies que
-si elles ont une importance nationale, ne puissent être réalisées qu’à l’endroit
-prévu et n’entrent pas en contradiction avec les buts visés par la protection;
+et l’exploitation réglés sous lettre c, qui ne servent ni à l’entretien des bioto-
 
 RS 451.1
 
@@ -162,19 +163,22 @@ Ordonnance sur les sites marécageux
 
 451.35
 
+pes, ni au maintien des habitats typiques, ne soient érigées ou agrandies que
+si elles ont une importance nationale, ne puissent être réalisées qu’à l’endroit
+prévu et n’entrent pas en contradiction avec les buts visés par la protection;
 e.
 
 l’exploitation à des fins touristiques et récréatives soient en accord avec les
 buts visés par la protection;
 
-f.3
+f.4
 
 lorsqu’une remise en état selon l’art. 25b LPN n’est pas possible ou qu’elle
 est disproportionnée par rapport aux buts visés par la protection, il y ait
 remplacement ou compensation adéquats, notamment par la création,
 l’agrandissement ou la revitalisation de biotopes, la revalorisation d’éléments et de structures caractéristiques des sites marécageux, l’amélioration
 de l’exploitation durable et typique des marais et des sites marécageux ou
-par des mesures de compensation écologique selon l’art. 15 OPN4.
+par des mesures de compensation écologique selon l’art. 15 OPN5.
 
 Art. 6
 
@@ -186,7 +190,7 @@ trois ans.
 2 Pour les cantons à faible et à moyenne capacité financière, pour lesquels la protec-
 
 tion des sites marécageux représente une charge considérable, ce délai est de six ans
-lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’intérieur désigne les cantons concernés.
+lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication6 désigne les cantons concernés.
 Art. 7
 
 Protection transitoire
@@ -209,29 +213,31 @@ tenus de respecter les buts visés par la protection.
 2 Ils prennent les mesures prévues aux art. 5, 7 et 8 dans les domaines relevant de
 
 leur compétence en vertu de la législation fédérale spéciale.
+
+4
+5
+6
+
+Nouvelle teneur selon le ch. III de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1869).
+RS 451.1
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1).
+
+3
+
+451.35
+
 Art. 10
+
+Protection de la nature et du paysage
 
 Compte rendu
 
 Tant qu’ils n’ont pas pris les mesures nécessaires selon l’art. 3, al. 1, et l’art. 5, les
 cantons rendent compte à l’office fédéral, à la fin de chaque année, de l’état de la
 protection des sites marécageux sur leur territoire.
-
-3
-
-4
-
-Nouvelle teneur selon le ch. III de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1869).
-RS 451.1
-
-3
-
-451.35
-
 Art. 11
-
-Protection de la nature et du paysage
 
 Prestations de la Confédération
 
@@ -240,12 +246,12 @@ Prestations de la Confédération
 ches prévues par la présente ordonnance.
 2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de
 
-la présente ordonnance sont réglés par l’art. 22 OPN5 .
+la présente ordonnance sont réglés par l’art. 22 OPN7 .
 Art. 12
 
 Modification du droit en vigueur
 
-L’ordonnance du 24 janvier 19966 sur les contributions écologiques est modifiée
+L’ordonnance du 24 janvier 19968 sur les contributions écologiques est modifiée
 comme suit:
 Art. 7, 3e al.
 ...
@@ -255,7 +261,7 @@ Disposition transitoire
 
 1 Jusqu’à la mise au point définitive de l’objet no 268 Grimsel, sa protection est régie
 
-par l’art. 29, al. 1, let. c, OPN7, ainsi que par l’art. 9 de la présente ordonnance.
+par l’art. 29, al. 1, let. c, OPN9, ainsi que par l’art. 9 de la présente ordonnance.
 2 L’objet est décrit dans l’annexe 3.
 3 Les prestations de la Confédération sont régies par l’art. 11.
 
@@ -265,9 +271,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1996.
 
-5
-6
 7
+8
+9
 
 4
 
@@ -279,7 +285,7 @@ RS 451.1
 
 Ordonnance sur les sites marécageux
 
-Annexe 18
+Annexe 110
 (art. 1er)
 
 Liste des sites marécageux d’une beauté particulière
@@ -360,7 +366,7 @@ La Chaux-des-Breuleux
 22
 25
 
-8
+10
 
 Bellelay
 Lauenensee
@@ -395,8 +401,8 @@ Révision
 1996
 1996
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1894).
+Nouvelle teneur selon le ch. I 1 de l’O du 15 juin 2001, en vigueur depuis le 1er août
+2001 (RO 2001 1894).
 
 5
 
@@ -835,13 +841,13 @@ Révision
 
 Ordonnance sur les sites marécageux
 
-Annexe 29
+Annexe 211
 (art. 2 et 4)
 
 Description des sites marécageux d’une beauté particulière
 et d’importance nationale
 
-9
+11
 
 Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
 recueil. Conformément à l’art. 2 al. 2, elle peut être consultée en tout temps à la
@@ -858,11 +864,11 @@ Annexe 3
 (art. 13)
 
 Description de l’objet no 268 Grimsel dont la mise au point
-n’est pas terminée (Commune de Guttannen BE)10
+n’est pas terminée (Commune de Guttannen BE)12
 ML 268 Grimsel
 Le texte original allemand est publié au AS 1996 1847.
 
-10
+12
 
 10
 
