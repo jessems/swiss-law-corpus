@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1008_1008_1008"
 title: "Verordnung vom 9. April 1997 über die elektromagnetische Verträglichkeit (VEMV)"
 short: "VEMV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1008_1008_1008/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1008_1008_1008-20000301-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1008_1008_1008/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1008_1008_1008-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Verordnung
 734.5
 
 (VEMV)
-vom 9. April 1997 (Stand am 28. März 2000)
+vom 9. April 1997 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 des Elektrizitätsgesetzes vom 24. Juni 19021 (EleG)
 sowie in Ausführung des Bundesgesetzes vom 19. März 19762 über die Sicherheit
 von technischen Einrichtungen und Geräten
-und des Bundesgesetzes vom 6. Oktober 19953 über die technischen Handelshemmnisse (THG),
+und des Bundesgesetzes vom 6. Oktober 19953 über die technischen
+Handelshemmnisse (THG),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -91,9 +92,8 @@ Grundlegende Anforderungen
 1 Geräte dürfen nur in Verkehr gebracht werden, wenn sie den grundlegenden An-
 
 forderungen nach Artikel 4 der EG-Richtlinie 89/336 vom 3. Mai 19894 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit (EMV-Richtlinie) in Verbindung mit ihrem Anhang III entsprechen.
-2 Ausgenommen
+2 ...5
 
-sind Sendefunkgeräte, die ausschliesslich für Funkamateure bestimmt und im Handel nicht erhältlich sind.
 Art. 5
 
 Technische Normen
@@ -108,7 +108,7 @@ sind, die grundlegenden Anforderungen zu konkretisieren.
 tragen, technische Normen zu schaffen.
 4 Die bezeichneten technischen Normen werden mit Titel sowie Fundstelle im Bun-
 
-desblatt veröffentlicht5.
+desblatt veröffentlicht6.
 Art. 6
 
 Konformitätserklärung
@@ -116,11 +116,11 @@ Konformitätserklärung
 1 Wer ein Gerät in Verkehr bringt, muss eine Konformitätserklärung vorlegen kön-
 
 nen, aus welcher hervorgeht, dass das Gerät den grundlegenden Anforderungen entspricht.
-2 Fällt das Gerät unter mehrere Regelungen, die eine Konformitätserklärung verlangen, kann eine einzige Erklärung ausgestellt werden.
 
 4
 
 5
+6
 
 2
 
@@ -131,6 +131,8 @@ Nr. L 220/1 vom 30. 8. 1993). Der Text der Richtlinie kann nach der
 Gebührenverordnung EDMZ vom 21. Dezember 1994 (SR 172.041.11) bei der EDMZ,
 3003 Bern, oder beim Schweizerischen Informationszentrum für technische Regeln
 (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
+Aufgehoben durch Art. 34 Abs. 3 der V vom 6. Okt. 1997 über Fernmeldeanlagen, in der
+Fassung der V vom 4. Dez. 2000 (AS 2000 3012).
 Die Listen der Titel der bezeichneten Normen und deren Texte können bei switec
 bezogen werden.
 
@@ -138,6 +140,7 @@ Elektromagnetische Verträglichkeit
 
 734.5
 
+2 Fällt das Gerät unter mehrere Regelungen, die eine Konformitätserklärung verlangen, kann eine einzige Erklärung ausgestellt werden.
 3 Die Konformitätserklärung muss in einer schweizerischen Amtssprache oder in
 Englisch abgefasst sein und folgende Angaben enthalten:
 
@@ -175,7 +178,7 @@ vermutet, dass die grundlegenden Anforderungen erfüllt sind.
 kehrbringer technische Unterlagen zur Verfügung halten, welche es der Kontrollstelle (Art. 21 EleG) erlauben, die Einhaltung der grundlegenden Anforderungen zu
 überprüfen.
 3 Bei Sendefunkgeräten im Sinne des Internationalen Fernmeldevertrages vom
-6. November 19826 ist die Baumusterbescheinigung einer Konformitätsbewertungsstelle erforderlich.
+6. November 19827 ist die Baumusterbescheinigung einer Konformitätsbewertungsstelle erforderlich.
 
 Art. 8
 
@@ -200,8 +203,7 @@ den technischen Bericht oder die Bescheinigung einer Prüf- oder Konformitätsbe
 2 Die technischen Unterlagen können in einer anderen Sprache abgefasst sein, sofern
 
 die zu ihrer Beurteilung erforderlichen Auskünfte in einer schweizerischen Amtssprache oder in Englisch erteilt werden.
-
-6
+7
 
 SR 0.784.16
 
@@ -225,7 +227,7 @@ stellen, müssen:
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-19967 akkreditiert sein; oder
+19968 akkreditiert sein; oder
 
 b.
 
@@ -265,7 +267,7 @@ wonach ein Gerät den Vorschriften nicht entspricht.
 
 Einfuhr genau bezeichneter Geräte verlangen.
 
-7
+8
 
 4
 
@@ -335,7 +337,7 @@ im Rahmen von Artikel 22 THG.
 
 Energie
 
-5. Abschnitt: ... 8
+5. Abschnitt: ... 9
 Art. 14
 
 6. Abschnitt: Schlussbestimmungen
@@ -350,7 +352,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1997 in Kraft.
 
-8
+9
 
 6
 
@@ -363,32 +365,32 @@ Elektromagnetische Verträglichkeit
 Anhang
 
 Änderung bisherigen Rechts
-1. Schwachstromverordnung vom 30. März 19949
+1. Schwachstromverordnung vom 30. März 199410
 Art. 5 Abs. 5
 ...
-2. Starkstromverordnung vom 30. März 199410
+2. Starkstromverordnung vom 30. März 199411
 Art. 5 Abs. 5
 ...
-3. Niederspannungs-Installationsverordnung vom 6. September 198911
+3. Niederspannungs-Installationsverordnung vom 6. September 198912
 Art. 6 Abs. 4
 ...
-4. Leitungsverordnung vom 30. März 199412
+4. Leitungsverordnung vom 30. März 199413
 Art. 7 Abs. 4
 ...
-5. Verordnung vom 5. Dezember 199413 über die elektrischen Einrichtungen
+5. Verordnung vom 5. Dezember 199414 über die elektrischen Einrichtungen
 von Eisenbahnen
 Art. 6 Abs. 4
 ...
-6. Seilbahnverordnung vom 10. März 198614
+6. Seilbahnverordnung vom 10. März 198615
 Art. 5 Abs. 1 Bst. b–d
 ...
 
-9
 10
 11
 12
 13
 14
+15
 
 SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 734.2. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
