@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/442"
 title: "Ordinanza del 25 agosto 1999 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20010301-it-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20010701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,19 @@ sull’utilizzazione di organismi nell’ambiente
 814.911
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
-del 25 agosto 1999 (Stato 6 marzo 2001)
+del 25 agosto 1999 (Stato 8 maggio 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 29b capoverso 3, 29c capoversi 2 e 3, 29e capoversi 2 e 3, 29g, 38
-capoverso 3, 39 capoverso 1, 41 capoverso 2, 44 capoverso 3, 46 capoversi 2 e 3, 48
-capoverso 2 e 59b della legge federale del 7 ottobre 19831 sulla protezione dell’ambiente (LPAmb);
+visti gli articoli 29b capoverso 3, 29c capoversi 2 e 3, 29e capoversi 2 e 3, 29g,
+38 capoverso 3, 39 capoverso 1, 41 capoverso 2, 44 capoverso 3, 46 capoversi 2 e 3,
+48 capoverso 2 e 59b della legge federale del 7 ottobre 19831
+sulla protezione dell’ambiente (LPAmb);
 visti gli articoli 29a capoversi 2 e 3 nonché 29d della legge del 18 dicembre 19702
 sulle epidemie (LEp);
-in esecuzione dell’articolo 19 della Convenzione del 5 giugno 19923 sulla diversità
-biologica;
-in esecuzione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici al commercio,
+in esecuzione dell’articolo 19 della Convenzione del 5 giugno 19923
+sulla diversità biologica;
+in esecuzione della legge federale del 6 ottobre 19954
+sugli ostacoli tecnici al commercio,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -52,19 +54,18 @@ sto 19995 sull’impiego confinato.
 l’ordinanza del 25 agosto 19996 sulla protezione dei lavoratori dal pericolo derivante da microrganismi.
 
 RU 1999 2748
-RS 814.01
-RS 818.101
-RS 0.451.43
-RS 946.51
-RS 814.912
-RS 832.321
-
 1
+RS 814.01
 2
+RS 818.101
 3
+RS 0.451.43
 4
+RS 946.51
 5
+RS 814.912
 6
+RS 832.321
 
 1
 
@@ -74,25 +75,15 @@ Protezione dell’equilibrio ecologico
 
 4 Per la messa in commercio di organismi patogeni, ma non geneticamente modificati, destinati ad essere utilizzati come prodotti per il trattamento delle piante
 nell’agricoltura, vale l’ordinanza del 23 giugno 19997 sui prodotti fitosanitari.
-5 La presente ordinanza non si applica all’utilizzazione di organismi negli esperimenti clinici sull’uomo nonché all’utilizzazione di organismi patogeni, ma non geneticamente modificati, soggetti alle seguenti disposizioni:
+5 La presente ordinanza non si applica all’utilizzazione di:
 
 a.
 
-allegato I dell’ordinanza del 5 marzo 19628 sulla protezione dei vegetali;
+organismi negli esperimenti clinici sull’uomo;
 
 b.
 
-allegato 1 dell’ordinanza del 28 aprile 19829 sulla lotta contro la cocciniglia
-di San José, la necrosi batterica e le virosi degli alberi da frutta, di generale
-pericolo;
-
-c.
-
-allegato 1 dell’ordinanza del 25 gennaio 198210 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale;
-
-d.
-
-allegato 2 dell’ordinanza del 30 novembre 199211 sulla protezione delle essenze forestali.
+organismi patogeni, ma non geneticamente modificati, menzionati negli allegati 1 e 2 dell’ordinanza del 28 febbraio 20018 sulla protezione dei vegetali.9
 
 Art. 3
 
@@ -103,8 +94,6 @@ Ai sensi della presente ordinanza si intende per:
 7
 8
 9
-10
-11
 
 2
 
@@ -143,9 +132,8 @@ commercio la fornitura ai fini dell’attuazione di emissioni sperimentali.
 
 RS 916.161
 RS 916.20
-RS 916.22
-RS 916.201
-RS 921.541
+Nuovo testo giusta l’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
+in vigore dal 1° lug. 2001 (RS 916.20).
 
 Emissione deliberata nell’ambiente
 
@@ -208,8 +196,8 @@ Obbligo dell’autorizzazione
 1 Chi intende immettere nell’ambiente a titolo sperimentale organismi geneticamente
 
 modificati, patogeni o altri organismi considerati potenzialmente pericolosi giusta
-l’articolo 5 dell’ordinanza del 25 agosto 199912 sull’impiego confinato, necessita di
-12
+l’articolo 5 dell’ordinanza del 25 agosto 199910 sull’impiego confinato, necessita di
+10
 
 RS 814.912
 
@@ -266,12 +254,11 @@ provocare la diffusione duratura di proprietà indesiderate in altri organismi.
 
 2 Le emissioni sperimentali in spazi vitali particolarmente sensibili o degni di prote-
 
-zione sono ammissibili soltanto se l’utilizzazione degli organismi nell’ambiente
-serve ad evitare o eliminare effetti nocivi o molesti per l’uomo, la fauna, la flora o
+zione sono ammissibili soltanto se l’utilizzazione degli organismi nell’ambiente serve ad evitare o eliminare effetti nocivi o molesti per l’uomo, la fauna, la flora o
 l’ambiente.
 3 Sono spazi vitali particolarmente sensibili o degni di protezione:
 
-13
+11
 
 4
 
@@ -287,7 +274,7 @@ le acque superficiali e una striscia larga tre metri lungo tali acque;
 c.
 
 le acque sotterranee e la zona di captazione S1 delle zone di protezione delle
-acque sotterranee (art. 29 cpv. 2 dell’ordinanza del 28 ottobre 199813 sulla
+acque sotterranee (art. 29 cpv. 2 dell’ordinanza del 28 ottobre 199811 sulla
 protezione delle acque);
 
 d.
@@ -301,8 +288,7 @@ Emissione deliberata nell’ambiente
 814.911
 
 4 Le emissioni sperimentali con organismi patogeni per l’uomo dei gruppi 3 e 4 ai
-sensi dell’articolo 6 dell’ordinanza del 25 agosto 199914 sull’impiego confinato
-sono vietate in ogni caso.
+sensi dell’articolo 6 dell’ordinanza del 25 agosto 199912 sull’impiego confinato sono vietate in ogni caso.
 
 Art. 9
 
@@ -313,7 +299,7 @@ Domanda di autorizzazione
 necessari alla valutazione dei possibili rischi per l’uomo e l’ambiente, segnatamente:
 a.
 
-per organismi geneticamente modificati, i dati giusta l’allegato II della direttiva 90/220/CEE del Consiglio del 23 aprile 199015 sull’emissione deliberata
+per organismi geneticamente modificati, i dati giusta l’allegato II della direttiva 90/220/CEE del Consiglio del 23 aprile 199013 sull’emissione deliberata
 nell’ambiente di organismi geneticamente modificati, rispettivamente per organismi patogeni, ma non geneticamente modificati, le indicazioni giusta
 l’allegato 3.1 della presente ordinanza;
 
@@ -356,8 +342,8 @@ mento, alla protezione da o all’eliminazione di eventuali effetti nocivi o mol
 
 per un ammontare di 20 milioni di franchi.
 
-14
-15
+12
+13
 
 RS 814.912
 GUCE n. L 117 dell’8 maggio 1990, p. 15 segg. Modificata dalle direttive:
@@ -445,22 +431,19 @@ destinati al settore umano
 Ufficio federale
 della sanità pubblica
 (UFSP)
+UFSP
 
-Ordinanza del 23 agosto 198916
+Ordinanza del 23 agosto 198914
 concernente i prodotti immunobiologici
+Ordinanza del 1° marzo 199515
+sulle derrate alimentari
+Ordinanza del 25 agosto 1999
+sull’emissione deliberata
+nell’ambiente
 
 b. Derrate alimentari
 
-UFSP
-
-Ordinanza del 1° marzo 199517
-sulle derrate alimentari
-Ordinanza del 30 novembre
-199218 sulla protezione delle
-essenze forestali
-
-c. Materiale di moltiplicazione
-UFAFP
+c.16 Materiale di moltiplicazione UFAFP
 vegetale destinato all’impiego
 esclusivo nell’economia forestale
 d. Materiale di moltiplicazione
@@ -484,27 +467,69 @@ per il settore veterinario
 Ufficio federale
 di veterinaria (UFV)
 
-i. Tutti gli altri impieghi
+i.22 Importazione di organismi
+nocivi non geneticamente
+modificati e non particolarmente pericolosi per le
+colture agricole e dell’orticoltura produttrice
+j.24 Tutti gli altri impieghi
 previsti
+
+UFAG
+
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
 
 UFAFP
 
 Ordinanza del 7 dicembre
-199819 sulle sementi
-Ordinanza del 23 giugno 199920
+199817 sulle sementi
+Ordinanza del 23 giugno 199918
 sui prodotti fitosanitari
 Ordinanza del 10 gennaio
-200121 sui concimi
-Ordinanza del 26 maggio 199922
+200119 sui concimi
+Ordinanza del 26 maggio 199920
 sugli alimenti per animali
-Ordinanza del 27 giugno 199523
+Ordinanza del 27 giugno 199521
 concernente i prodotti immunobiologici per uso veterinario
+Ordinanza del 28 febbraio
+200123 sulla protezione dei vegetali
+
 Ordinanza del 25 agosto 1999
 sull’emissione deliberata
 nell’ambiente
 
-3 Nessuna autorizzazione è necessaria per la messa in commercio di materiale vegetale di moltiplicazione secondo l’articolo 14a dell’ordinanza del 7 dicembre 199824
-sulle sementi.25
+RS 812.111
+RS 817.02
+Nuovo testo giusta l’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
+in vigore dal 1° lug. 2001 (RS 916.20).
+RS 916.151
+RS 916.161
+RS 916.171. Nuova espressione giusta il n. 4 dell’all. all’O del 10 gen. 2001 sui concimi,
+in vigore dal 1° mar. 2001 (RS 916.171).
+RS 916.307
+RS 916.445.2
+Introdotta dall’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore
+dal 1° lug. 2001 (RS 916.20).
+RS 916.20
+Originariamente lett. i.
+
+7
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
+3 Nessuna autorizzazione è necessaria per la messa in commercio di materiale vegetale di moltiplicazione secondo l’articolo 14a dell’ordinanza del 7 dicembre 199825
+sulle sementi.26
 
 Art. 14
 
@@ -515,40 +540,10 @@ Domanda di autorizzazione
 dura d’autorizzazione determinante, dev’essere completata con i seguenti dati (dati
 sull’ambiente) al fine di poter valutare i rischi della messa in commercio per l’uomo
 e per l’ambiente:
-
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-RS 812.111
-RS 817.02
-RS 921.541
-RS 916.151
-RS 916.161
-RS 916.171. Nuova espressione giusta il n. 4 dell’all. all’O del 10 gen. 2001 sui concimi,
-in vigore dal 1° mar. 2001 (RS 916.171).
-RS 916.307
-RS 916.445.2
-RS 916.151
-Introdotto dal n. II dell’O del 5 giu. 2000 (RU 2000 1646).
-
-7
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 a.
 
 per gli organismi geneticamente modificati, i dati giusta gli allegati II e III
-della direttiva 90/220/CEE del Consiglio del 23 aprile 199026 sull’emissione
+della direttiva 90/220/CEE del Consiglio del 23 aprile 199027 sull’emissione
 deliberata nell’ambiente di organismi geneticamente modificati, rispettivamente per organismi patogeni, ma non geneticamente modificati, i dati giusta l’allegato 3.2 della presente ordinanza;
 
 b.
@@ -595,6 +590,23 @@ i riferimenti alle misure che si possono adottare in caso di utilizzazione abusi
 3 I dati giusta il capoverso 1 devono essere inoltrati nel numero di copie richiesto.
 Occorre inviare il numero richiesto di altre copie destinate all’informazione del pubblico e contenenti almeno i dati giusta l’articolo 34 capoverso 5.
 
+25
+26
+27
+
+8
+
+RS 916.151
+Introdotto dal n. II dell’O del 5 giu. 2000 (RU 2000 1646).
+GUCE. n. L 117 dell’8 maggio 1990, p. 15, modificata dalle direttive:
+– 94/15/CE (GUCE n. L 103 del 22 aprile 1994, p. 20);
+– 97/35/CE (GUCE n. 169 del 18 giugno 1997, p. 72).
+Ottenibile presso UFAFP, 3003 Berna.
+
+814.911
+
+Emissione deliberata nell’ambiente
+
 Art. 15
 
 Nuove conoscenze
@@ -606,19 +618,6 @@ competente nuove conoscenze che potrebbero richiedere una nuova valutazione dei
 rischi.
 2 Nel contempo occorre verificare le misure elencate nell’autorizzazione e prendere i
 provvedimenti necessari per la protezione dell’uomo e dell’ambiente.
-
-26
-
-8
-
-GUCE. n. L 117 dell’8 maggio 1990, p. 15, modificata dalle direttive:
-– 94/15/CE (GUCE n. L 103 del 22 aprile 1994, p. 20);
-– 97/35/CE (GUCE n. 169 del 18 giugno 1997, p. 72).
-Ottenibile presso UFAFP, 3003 Berna.
-
-814.911
-
-Emissione deliberata nell’ambiente
 
 Art. 16
 
@@ -687,22 +686,21 @@ f.
 
 il numero degli organismi o i volumi di coltura nonché le condizioni fisiche;
 
+9
+
+814.911
+
 g.
 
+Protezione dell’equilibrio ecologico
+
 tutte le esigenze per garantire un’utilizzazione sicura nell’ambiente, incluse
-tutte le misure per l’eliminazione sicura e per la soluzione dei casi
-d’emergenza.
+tutte le misure per l’eliminazione sicura e per la soluzione dei casi d’emergenza.
 
 3 Va tenuto un registro di tali esportazioni, classificate in base al tipo e alla quantità
 
 degli organismi e ai Paesi di destinazione, che deve essere messo a disposizione
 dell’autorità su richiesta.
-
-9
-
-814.911
-
-Protezione dell’equilibrio ecologico
 
 Capitolo 3: Compiti delle autorità
 Sezione 1: Autorizzazione di emissioni sperimentali
@@ -726,7 +724,7 @@ nel Comune in cui è prevista l’emissione sperimentale.
 3 Durante il termine di consultazione, chiunque può esprimersi sugli atti. Tale parere
 
 non conferisce diritti di parte più estesi di quelli previsti dalla legge federale sulla
-procedura amministrativa27.
+procedura amministrativa28.
 4 Nel contempo l’UFAFP inoltra la domanda per parere entro 50 giorni ai seguenti
 
 servizi specializzati:
@@ -737,8 +735,7 @@ all’UFSP, all’UFV e all’UFAG;
 b.
 
 alla Commissione federale di esperti per la sicurezza biologica (CFSB) e alla
-Commissione federale d’etica per l’ingegneria genetica nel settore non
-umano (CENU);
+Commissione federale d’etica per l’ingegneria genetica nel settore non umano (CENU);
 
 c.
 
@@ -756,13 +753,18 @@ Rilascio dell’autorizzazione
 
 1 L’UFAFP esamina e valuta la domanda tenuto conto dei pareri ricevuti, segnata-
 
-mente quelli della CFSB e del servizio specializzato del Cantone. Rilascia l’autorizzazione generalmente entro 90 giorni dalla pubblicazione dell’avviso di deposito nel
-Foglio federale se:
-
-27
+mente quelli della CFSB e del servizio specializzato del Cantone. Rilascia l’autoriz28
 
 10
 
+RS 172.021
+
+Emissione deliberata nell’ambiente
+
+814.911
+
+zazione generalmente entro 90 giorni dalla pubblicazione dell’avviso di deposito nel
+Foglio federale se:
 a.
 
 dalla valutazione della domanda, segnatamente dalla valutazione dei rischi,
@@ -772,12 +774,6 @@ b.
 
 l’UFSP, l’UFV e l’UFAG, in base alla valutazione della domanda, segnatamente alla valutazione dei rischi, danno il loro consenso all’attuazione
 dell’emissione sperimentale.
-
-RS 172.021
-
-Emissione deliberata nell’ambiente
-
-814.911
 
 2 Se nell’esame della domanda risulta che i documenti forniti sono insufficienti,
 l’UFAFP può chiedere ulteriori informazioni al richiedente; in tal caso il termine si
@@ -828,7 +824,13 @@ l’esperimento venga bloccato temporaneamente o, se necessario, definitivamente
 
 2 Consulta al riguardo i servizi specializzati interessati.
 
+11
+
+814.911
+
 Art. 21
+
+Protezione dell’equilibrio ecologico
 
 Procedura di autorizzazione semplificata
 
@@ -848,12 +850,6 @@ rinunciare alla pubblicazione del deposito della domanda sul Foglio federale;
 c.
 
 abbreviare i termini per i pareri.
-
-11
-
-814.911
-
-Protezione dell’equilibrio ecologico
 
 Sezione 2: Autorizzazione di messa in commercio
 Art. 22
@@ -885,12 +881,16 @@ confidenziali per consultazione.
 3 Durante il termine di consultazione, chiunque può esprimersi sugli atti. Tale parere
 
 non conferisce diritti di parte più estesi di quelli previsti dalla legge federale sulla
-procedura amministrativa28.
+procedura amministrativa29.
 Art. 24
 
 Rilascio dell’autorizzazione
 
 1 L’autorità competente rilascia l’autorizzazione se:
+
+29
+
+12
 
 a.
 
@@ -902,7 +902,13 @@ dalla valutazione dei dati sull’ambiente, segnatamente dalla valutazione dei
 rischi, risulta che in base allo stato della scienza e all’esperienza la messa in
 commercio non può mettere in pericolo l’uomo e l’ambiente;
 
+RS 172.021
+
+Emissione deliberata nell’ambiente
+
 c.
+
+814.911
 
 l’UFSP e l’UFAFP e, eventualmente, l’UFV e l’UFAG danno il loro consenso alla messa in commercio.
 
@@ -911,11 +917,6 @@ l’UFSP e l’UFAFP e, eventualmente, l’UFV e l’UFAG danno il loro consenso
 uffici, prima di dare il loro consenso, possono chiedere l’attuazione di
 un’emissione sperimentale se i dati sull’ambiente non dimostrano in misura sufficiente che si può procedere alla messa in commercio senza che siano messi in pericolo l’uomo e l’ambiente. Possono far dipendere il loro consenso da determinati
 oneri. Segnatamente possono:
-
-28
-
-12
-
 a.
 
 limitare l’utilizzazione degli organismi o sottoporla a determinate condizioni;
@@ -925,12 +926,6 @@ b.
 esigere dal richiedente che, oltre al piano di sorveglianza (art. 14 cpv. 1 lett.
 e), effettui a proprie spese altri accertamenti al fine di riconoscere possibili
 effetti ritardati per l’uomo o l’ambiente e presenti un rapporto in merito.
-
-RS 172.021
-
-Emissione deliberata nell’ambiente
-
-814.911
 
 3 L’autorizzazione rispettivamente il consenso in base alla valutazione dei dati
 sull’ambiente è limitata a dieci anni. L’autorizzazione è prorogata di dieci anni se
@@ -973,7 +968,14 @@ organismi nell’ambiente.
 2 Se il controllo dà adito a contestazioni, il Cantone interessato ordina le misure ne-
 
 cessarie.
+
+13
+
+814.911
+
 Art. 27
+
+Protezione dell’equilibrio ecologico
 
 Sorveglianza delle emissioni sperimentali
 
@@ -993,14 +995,7 @@ comunica per scritto all’UFAFP il risultato della sorveglianza.
 3 L’UFAFP informa i servizi specializzati e il richiedente del risultato della sorve-
 
 glianza.
-
-13
-
-814.911
-
 Art. 28
-
-Protezione dell’equilibrio ecologico
 
 Controllo successivo (sorveglianza del mercato) secondo
 altre disposizioni
@@ -1010,59 +1005,17 @@ altre disposizioni
 a.
 
 per i prodotti immunobiologici destinati all’uomo, secondo l’ordinanza del
-23 agosto 198929 concernente i prodotti immunobiologici;
+23 agosto 198930 concernente i prodotti immunobiologici;
 
 b.
 
 per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre
-199230 sulle derrate alimentari;
+199231 sulle derrate alimentari;
 
-c.
+c.32 per il materiale di moltiplicazione vegetale destinato a un impiego esclusivo
+nell’economia forestale, secondo l’ordinanza del 30 novembre 199233 sulle
+foreste;
 
-per il materiale di moltiplicazione vegetale destinato a un impiego esclusivo
-nell’economia forestale, secondo l’ordinanza del 30 novembre 199231 sulla
-protezione delle essenze forestali;
-
-d.
-
-per il materiale di moltiplicazione vegetale destinato a tutti gli altri impieghi,
-secondo l’ordinanza del 7 dicembre 199832 sulle sementi;
-
-e.
-
-per i prodotti per il trattamento delle piante che contengono organismi geneticamente modificati, secondo l’ordinanza del 23 giugno 199933 sui prodotti
-fitosanitari;
-
-f.
-
-per i concimi, secondo l’ordinanza del 26 gennaio 199434 sui concimi;
-
-g.
-
-per gli alimenti per animali, secondo l’ordinanza del 26 maggio 199935 sugli
-alimenti per animali;
-
-h.
-
-per i prodotti immunobiologici impiegati nel settore veterinario, secondo
-l’ordinanza del 27 giugno 199536 concernente i prodotti immunobiologici
-per uso veterinario.
-
-2 L’autorità competente informa l’UFAFP e l’UFSP riguardo alle decisioni da essa
-emanate, se si rifanno alle norme della presente ordinanza.
-
-Art. 29
-
-Controllo successivo (sorveglianza del mercato) secondo
-la presente ordinanza
-
-1 Per il controllo successivo (sorveglianza del mercato) di organismi messi in commercio che non vengono controllati giusta l’articolo 28 la competenza spetta ai
-Cantoni.
-2 I Cantoni controllano, sulla base di campioni prelevati a caso o su richiesta dell’UFAFP, segnatamente se:
-
-a.
-
-29
 30
 31
 32
@@ -1070,14 +1023,41 @@ a.
 34
 35
 36
+37
+38
 
 14
 
-sono rispettate le prescrizioni sull’informazione dell’acquirente (art. 6);
+d.
+
+per il materiale di moltiplicazione vegetale destinato a tutti gli altri impieghi,
+secondo l’ordinanza del 7 dicembre 199834 sulle sementi;
+
+e.
+
+per i prodotti per il trattamento delle piante che contengono organismi geneticamente modificati, secondo l’ordinanza del 23 giugno 199935 sui prodotti
+fitosanitari;
+
+f.
+
+per i concimi, secondo l’ordinanza del 26 gennaio 199436 sui concimi;
+
+g.
+
+per gli alimenti per animali, secondo l’ordinanza del 26 maggio 199937 sugli
+alimenti per animali;
+
+h.
+
+per i prodotti immunobiologici impiegati nel settore veterinario, secondo
+l’ordinanza del 27 giugno 199538 concernente i prodotti immunobiologici
+per uso veterinario;
 
 RS 812.111
 RS 817.0
-RS 921.541
+Nuovo testo giusta l’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
+in vigore dal 1° lug. 2001 (RS 916.20).
+RS 921.01
 RS 916.151
 RS 916.161
 [RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5. RU 2001 522 art. 33]. Vedi ora l’O del
@@ -1088,6 +1068,27 @@ RS 916.445.2
 Emissione deliberata nell’ambiente
 
 814.911
+
+i.39 per l’importazione di organismi nocivi non geneticamente modificati e non
+particolarmente pericolosi per le colture agricole e dell’orticoltura produttrice, secondo l’ordinanza del 28 febbraio 200140 sulla protezione dei vegetali.
+2 L’autorità competente informa l’UFAFP e l’UFSP riguardo alle decisioni da essa
+emanate, se si rifanno alle norme della presente ordinanza.
+
+Art. 29
+
+Controllo successivo (sorveglianza del mercato) secondo
+la presente ordinanza
+
+1 Per il controllo successivo (sorveglianza del mercato) di organismi messi in com-
+
+mercio che non vengono controllati giusta l’articolo 28 la competenza spetta ai
+Cantoni.
+2 I Cantoni controllano, sulla base di campioni prelevati a caso o su richiesta del-
+
+l’UFAFP, segnatamente se:
+a.
+
+sono rispettate le prescrizioni sull’informazione dell’acquirente (art. 6);
 
 b.
 
@@ -1109,7 +1110,7 @@ sono rispettate le misure ordinate dall’UFAFP giusta il capoverso 4.
 
 3 Se dal controllo emerge che sono state violate le disposizioni del capoverso 2 let-
 
-tere b-e, il Cantone nel quale il fornitore ha il domicilio o la sede legale ordina le
+tere b–e, il Cantone nel quale il fornitore ha il domicilio o la sede legale ordina le
 misure necessarie e ne informa l’UFAFP.
 4 Se dal controllo emerge che sono state violate le disposizioni del capoverso 2 let-
 
@@ -1122,7 +1123,21 @@ messi gratuitamente a disposizione delle autorità competenti.
 
 nanza, il responsabile deve assumersi le spese del controllo. L’autorità incaricata del
 controllo provvede a inoltrargli direttamente la fattura.
+
+39
+40
+
+Introdotta dall’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore
+dal 1° lug. 2001 (RS 916.20).
+RS 916.20
+
+15
+
+814.911
+
 Art. 30
+
+Protezione dell’equilibrio ecologico
 
 Sorveglianza dell’esportazione ai sensi della presente ordinanza
 
@@ -1153,13 +1168,7 @@ definire la forma e il contenuto delle informazioni destinate all’acquirente,
 segnatamente le indicazioni relative alle proprietà degli organismi nonché le
 raccomandazioni e le istruzioni per la loro utilizzazione;
 
-15
-
-814.911
-
 c.
-
-Protezione dell’equilibrio ecologico
 
 esigere che vengano tolte iscrizioni e informazioni inappropriate o fuorvianti.
 
@@ -1176,6 +1185,12 @@ piante, i Cantoni possono ordinare le misure necessarie per combatterli e, nella
 di essi.
 3 Restano salve le disposizioni di altri atti normativi federali che regolano la lotta
 contro organismi nocivi.
+
+16
+
+Emissione deliberata nell’ambiente
+
+814.911
 
 Sezione 5: Acquisizione, elaborazione e pubblicazione dei dati
 Art. 33
@@ -1211,13 +1226,6 @@ motivare l’interesse alla tutela del segreto.
 
 segreto l’autorità esamina se l’interesse fatto valere è degno di essere protetto. Se la
 sua valutazione è in contrasto con la richiesta presentata da chi ha fornito
-
-16
-
-Emissione deliberata nell’ambiente
-
-814.911
-
 l’informazione, l’autorità, sentito quest’ultimo, gli comunica mediante decisione per
 quali dati non riconosce un interesse degno di essere protetto.
 5 I seguenti dati non sono in alcun caso confidenziali:
@@ -1255,6 +1263,12 @@ Elenchi
 1 L’UFAFP tiene un elenco di tutte le emissioni sperimentali autorizzate. Dall’e-
 
 lenco deve risultare se, dove, quando, da chi e con che cosa è stata effettuata un’emissione sperimentale.
+17
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
 2 L’UFAFP tiene inoltre un elenco degli organismi geneticamente modificati la cui
 messa in commercio è stata autorizzata. I servizi federali e cantonali competenti per
 l’esecuzione della presente ordinanza gli comunicano i dati necessari.
@@ -1287,12 +1301,6 @@ b.
 
 autorizzazione e parere in merito alla messa in commercio.
 
-17
-
-814.911
-
-Protezione dell’equilibrio ecologico
-
 2 Fissa l’ammontare dell’emolumento:
 
 a.
@@ -1315,9 +1323,14 @@ Spese
 
 Sono considerate spese i costi supplementari in relazione alla singola prestazione,
 segnatamente:
+
+41
+
+18
+
 a.
 
-gli onorari versati in virtù dell’ordinanza del 12 dicembre 199637 sulle diarie
+gli onorari versati in virtù dell’ordinanza del 12 dicembre 199641 sulle diarie
 e indennità dei membri delle commissioni extraparlamentari;
 
 b.
@@ -1329,6 +1342,10 @@ c.
 
 le spese di porto e di telefono nel traffico internazionale;
 
+RS 172.311
+
+Emissione deliberata nell’ambiente
+
 d.
 
 le spese di trasferta e di trasporto;
@@ -1338,6 +1355,8 @@ e.
 le spese dei lavori che l’UFAFP affida a terzi.
 
 Art. 39
+
+814.911
 
 Esigibilità
 
@@ -1362,16 +1381,6 @@ dinanza, segnatamente in merito all’esecuzione e alla registrazione dei contro
 Consulta previamente l’UFSP, l’UFV, l’UFAG, la CFSB e i Cantoni.
 2 In collaborazione con l’UFSP, provvede affinché siano organizzate periodicamente
 manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
-
-37
-
-18
-
-RS 172.311
-
-Emissione deliberata nell’ambiente
-
-814.911
 
 Capitolo 4: Disposizioni finali
 Art. 41
@@ -1470,7 +1479,7 @@ Non necessitano di un’autorizzazione le emissioni sperimentali con microrganis
 non geneticamente modificati che sono patogeni per piante, funghi o licheni, se tali
 microrganismi:
 
-38
+42
 
 a.
 
@@ -1492,7 +1501,7 @@ piante, funghi o licheni contenuti nelle Liste rosse della Svizzera;
 e.
 
 non figurano nell’elenco giusta l’allegato 1 dell’ordinanza del 5 marzo
-196238 sulla protezione dei vegetali;
+196242 sulla protezione dei vegetali;
 
 f.
 
@@ -1504,7 +1513,11 @@ g.
 come isolati, non presentano virulenze specifiche con le quali possono evitare resistenze naturali o indotte delle piante utili, eccetto che tali virulenze
 siano molto diffuse in Svizzera.
 
-RS 916.20
+[RU 1962 202 801, 1968 1453 n. II cpv. 2 n. 9, 1972 2700, 1974 1227, 1977 931,
+1979 750, 1982 1508, 1984 298, 1985 670 n. I 9, 1986 1420, 1989 86 300, 1990 770,
+1993 104 art. 43 n. 1, 1995 2006 4932 art. 3 n. 16 5627, 1997 1219, 1999 303 n. I 15,
+2000 312 n. I art. 24. RU 2001 1191 art. 50 n 1]. Vedi ora l’O del 28 feb. 2001
+(RS 916.20).
 
 21
 
@@ -1572,28 +1585,21 @@ dati tassonomici;
 marcatori fenotipici e genetici;
 
 24
-241
-242
-243
-
-proprietà patologiche, ecologiche e fisiologiche:
-patogenicità;
-resistenza o sensibilità agli antibiotici nonché ad altre sostanze specifiche;
-capacità di sopravvivenza, durata di una generazione, tipo di riproduzione,
+Proprietà patologiche, ecologiche e fisiologiche:
+241 patogenicità;
+242 resistenza o sensibilità agli antibiotici nonché ad altre sostanze specifiche;
+243 capacità di sopravvivenza, durata di una generazione, tipo di riproduzione,
 vie della diffusione biologica;
-partecipazione a processi ambientali;
-diffusione geografica e spazio vitale naturale.
-
-244
-245
+244 partecipazione a processi ambientali;
+245 diffusione geografica e spazio vitale naturale.
 3
 
 Esecuzione dell’emissione sperimentale
 
 31
 
-Descrizione dell’emissione sperimentale, inclusi i metodi e la quantità
-degli organismi da emettere;
+Descrizione dell’emissione sperimentale, inclusi i metodi e la quantità degli
+organismi da emettere;
 
 32
 
@@ -1601,8 +1607,8 @@ programma dell’emissione sperimentale;
 
 33
 
-interventi nel terreno destinato alla sperimentazione, prima, durante
-e dopo l’emissione sperimentale;
+interventi nel terreno destinato alla sperimentazione, prima, durante e dopo
+l’emissione sperimentale;
 
 34
 
@@ -1610,8 +1616,7 @@ misure di protezione degli addetti durante l’emissione sperimentale;
 
 35
 
-tecniche per l’inattivazione degli organismi alla fine
-della sperimentazione.
+tecniche per l’inattivazione degli organismi alla fine della sperimentazione.
 
 4
 
@@ -1619,19 +1624,13 @@ Luogo dell’emissione sperimentale
 
 41
 
-Posizione geografica, superficie del terreno destinato alla sperimentazione
-e descrizione delle immediate vicinanze;
+Posizione geografica, superficie del terreno destinato alla sperimentazione e
+descrizione delle immediate vicinanze;
 
 42
 
 caratteristiche climatiche, geologiche e pedologiche del terreno destinato
 alla sperimentazione e delle immediate vicinanze;
-
-23
-
-814.911
-
-Protezione dell’equilibrio ecologico
 
 43
 
@@ -1640,6 +1639,12 @@ flora e fauna, comprese le piante utili, gli animali utili e le specie migratric
 44
 
 descrizione dell’ecosistema.
+
+23
+
+814.911
+
+Protezione dell’equilibrio ecologico
 
 5
 
@@ -1685,7 +1690,8 @@ durata e frequenza della sorveglianza.
 623
 
 Misure preventive:
-metodi e tecniche per impedire o ridurre al minimo la diffusione degli organismi al di fuori del terreno destinato alla sperimentazione;
+metodi e tecniche per impedire o ridurre al minimo la diffusione degli
+organismi al di fuori del terreno destinato alla sperimentazione;
 metodi e tecniche di protezione del terreno dall’intrusione di persone non
 autorizzate;
 metodi e tecniche per impedire che altri organismi penetrino nel terreno.
@@ -1704,10 +1710,11 @@ descrizione della tecnica di smaltimento prevista.
 641
 
 Piani d’emergenza:
-metodi e tecniche di controllo degli organismi in caso di diffusione imprevista;
+metodi e tecniche di controllo degli organismi in caso di diffusione
+imprevista;
 metodi di decontaminazione delle aree colpite;
-metodi di eliminazione o trattamento di piante, animali, suoli, ecc., esposti
-alla diffusione degli organismi;
+metodi di eliminazione o trattamento di piante, animali, suoli, ecc.,
+esposti alla diffusione degli organismi;
 metodi di isolamento dell’area esposta alla diffusione;
 piani di protezione della salute dell’uomo e dell’ambiente nel caso sorgano
 effetti indesiderati.
@@ -1758,20 +1765,13 @@ dati tassonomici;
 marcatori fenotipici e genetici;
 
 24
-241
-242
-243
-244
-245
-
 proprietà patologiche, ecologiche e fisiologiche:
-patogenicità;
-resistenza o sensibilità agli antibiotici nonché ad altre sostanze specifiche;
-capacità di sopravvivenza, durata di una generazione, tipo di riproduzione,
+241 patogenicità;
+242 resistenza o sensibilità agli antibiotici nonché ad altre sostanze specifiche;
+243 capacità di sopravvivenza, durata di una generazione, tipo di riproduzione,
 vie della diffusione biologica;
-partecipazione a processi ambientali;
-diffusione geografica e spazio vitale naturale.
-
+244 partecipazione a processi ambientali;
+245 diffusione geografica e spazio vitale naturale.
 3
 
 Possibili effetti sull’ambiente
@@ -1813,7 +1813,8 @@ durata e frequenza della sorveglianza.
 42
 
 Misure preventive:
-Metodi e tecniche per impedire o ridurre al minimo la diffusione degli organismi al di fuori della zona di sperimentazione.
+Metodi e tecniche per impedire o ridurre al minimo la diffusione degli
+organismi al di fuori della zona di sperimentazione.
 
 43
 431
@@ -1840,7 +1841,8 @@ smaltimento da parte dell’acquirente conformemente alle disposizioni.
 Protezione dell’equilibrio ecologico
 
 Piani d’emergenza:
-metodi e tecniche per il controllo degli organismi in caso di diffusione imprevista;
+metodi e tecniche per il controllo degli organismi in caso di diffusione
+imprevista;
 metodi per la decontaminazione di spazi vitali colpiti;
 metodi per l’eliminazione o il trattamento di piante, animali, suoli, ecc.,
 esposti alla diffusione degli organismi;
@@ -1889,9 +1891,8 @@ delle interazioni con l’ambiente.
 
 Determinazione dell’entità dei danni
 
-1 L’entità dei possibili danni va rilevata in base al potenziale di danno degli organi-
+1 L’entità dei possibili danni va rilevata in base al potenziale di danno degli organismi. Occorre considerare segnatamente se:
 
-smi. Occorre considerare segnatamente se:
 a.
 
 sono colpiti solo singoli individui o tutta la popolazione di una specie;
@@ -1993,30 +1994,28 @@ Emissione deliberata nell’ambiente
 Allegato 5
 
 Modifica del diritto vigente
-1. L’ordinanza del 23 agosto 198939 concernente i prodotti immunobiologici è modificata come segue:
+1. L’ordinanza del 23 agosto 198943 concernente i prodotti immunobiologici è modificata come segue:
 Art. 12 cpv. 2 lett. m
 ...
 Art. 13 cpv. 1 lett. m
 ...
 Art. 14 cpv. 1
 ...
-Art. 15 cpv. 1bis
+Art. 15 cpv. 1 bis
 ...
-
-2. L’ordinanza del 1° marzo 199540 sulle derrate alimentari è modificata come segue:
-Art. 15 cpv. 2-4
+2. L’ordinanza del 1° marzo 199544 sulle derrate alimentari è modificata come segue:
+Art. 15 cpv. 2–4
 ...
-3. L’ordinanza del 7 dicembre 199841 sulle sementi è modificata come segue:
+3. L’ordinanza del 7 dicembre 199845 sulle sementi è modificata come segue:
 Art. 9a
 ...
 Art. 9b
 ...
-Art. 17 cpv. 4bis
+Art. 17 cpv. 4 bis
 ...
-
-39
-40
-41
+43
+44
+45
 
 RS 812.111. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 817.02. Le modificazioni qui appresso sono inserite nell’O menzionata.
@@ -2028,38 +2027,33 @@ RS 916.151. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Protezione dell’equilibrio ecologico
 
-4. L’ordinanza del 23 giugno 199942 sui prodotti fitosanitari è modificata come segue:
-Art. 10 cpv. 2-4
+4. L’ordinanza del 23 giugno 199946 sui prodotti fitosanitari è modificata come segue:
+Art. 10 cpv. 2–4
 ...
-5. L’ordinanza del 26 gennaio 199443 sui concimi è modificata come segue:
+5. L’ordinanza del 26 gennaio 199447 sui concimi è modificata come segue:
 Art. 11 cpv. 1 lett. c e 3
 ...
 Art. 12a
 ...
-Art. 19 cpv. 1bis
+Art. 19 cpv. 1 bis
 ...
-
-6. L’ordinanza del 26 maggio 199944 sugli alimenti per animali è modificata come
+6. L’ordinanza del 26 maggio 199948 sugli alimenti per animali è modificata come
 segue:
 Art. 6 cpv. 2 lett. b e 4
 ...
 Art. 17 cpv. 3
 ...
-
 Art. 18 cpv. 2
 ...
-
-7. L’ordinanza del 27 giugno 199545 concernente i prodotti immunobiologici per
+7. L’ordinanza del 27 giugno 199549 concernente i prodotti immunobiologici per
 uso veterinario è modificata come segue:
 Art. 11 cpv. 2 lett. l
 ...
-Art. 12 cpv. 1bis
-...
 
-42
-43
-44
-45
+46
+47
+48
+49
 
 30
 
@@ -2072,6 +2066,8 @@ Emissione deliberata nell’ambiente
 
 814.911
 
+Art. 12 cpv. 1 bis
+...
 Art. 13 cpv. 1 secondo periodo
 ...
 Art. 26 cpv. 2
