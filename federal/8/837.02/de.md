@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20020601-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung [AVIV])
-vom 31. August 1983 (Stand am 16. Juli 2002)
+vom 31. August 1983 (Stand am 29. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 109 des Arbeitslosenversicherungsgesetzes (AVIG)1,
@@ -1163,9 +1163,8 @@ aber auf die letzten zwölf Beitragsmonate, abstellen.
 
 rückzuführen sind oder in der Art des Arbeitsverhältnisses liegen, wird der versicherte Verdienst aus den letzten zwölf Monaten, jedoch höchstens aufgrund der
 vertraglich vereinbarten durchschnittlichen Arbeitszeit ermittelt.83
-3ter Wurde die Beitragszeit für einen erneuten Anspruch auf Arbeitslosenentschädi-
 
-gung ausschliesslich in einer abgelaufenen Rahmenfrist für den Leistungsbezug zu79
+79
 
 80
 81
@@ -1189,7 +1188,7 @@ Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 
 Arbeitslosenversicherung
 
-rückgelegt, so berechnet sich der versicherte Verdienst grundsätzlich aus den letzten
+3ter Wurde die Beitragszeit für einen erneuten Anspruch auf Arbeitslosenentschädigung ausschliesslich in einer abgelaufenen Rahmenfrist für den Leistungsbezug zurückgelegt, so berechnet sich der versicherte Verdienst grundsätzlich aus den letzten
 sechs Beitragsmonaten dieser Rahmenfrist (Art. 9 Abs. 3 AVIG). Beitragszeiten mit
 Differenzzahlungen nach Artikel 41a Absatz 4 bleiben dabei unberücksichtigt.84
 4 Der versicherte Verdienst wird auf die nächste Kontrollperiode neu festgesetzt,
@@ -1910,8 +1909,8 @@ Artikel 36 Absatz 2 des Arbeitslosenversicherungsgesetzes einreichen:
 28
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295).
-Eingefügt durch Ziff. I der V vom 25. Juni 1997, in Kraft vom 1. Aug. 1997 bis 30. Juni
-1998 (AS 1997 1547).
+Eingefügt durch Ziff. I der V vom 25. Juni 1997 (AS 1997 1547). Verlängert bis 30. Juni
+2003 durch Ziff. 1 der V vom 30 Sept. 2002 (AS 2002 3352).
 
 837.02
 
@@ -4158,10 +4157,7 @@ rige Recht.
 2 Leistungen, die ein Versicherter aufgrund der Übergangsordnung (BB vom 8. Okt.
 1976225 über die Einführung der obligatorischen Arbeitslosenversicherung) bezogen
 hat, werden auf Höchstansprüche nach neuem Recht nicht angerechnet.
-3 Einstellungstage
 
-(Art. 30 AVIG), die aufgrund der Übergangsordnung verfügt
-wurden und beim Inkrafttreten des Arbeitslosenversicherungsgesetzes noch nicht
 222
 223
 
@@ -4177,6 +4173,10 @@ Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 
 Verordnung
 
+3 Einstellungstage
+
+(Art. 30 AVIG), die aufgrund der Übergangsordnung verfügt
+wurden und beim Inkrafttreten des Arbeitslosenversicherungsgesetzes noch nicht
 bestanden sind, verfallen am 30. Juni 1984. Einstellungstage, die der Versicherte
 erst nach dem Inkrafttreten des AVIG besteht, werden auf die Höchstzahl der Taggelder nach Artikel 27 AVIG angerechnet.
 Art. 132
