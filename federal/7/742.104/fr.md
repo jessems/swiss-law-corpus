@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/47_47_47"
 title: "Loi fédérale du 4 octobre 1991 relative à la construction de la ligne ferroviaire suisse à travers les Alpes (Loi sur le transit alpin, LTrAlp)"
 short: "LTrAlp"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-19990101-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,50 +17,54 @@ suisse à travers les Alpes
 742.104
 
 (Arrêté sur le transit alpin)
-du 4 octobre 1991 (Etat le 23 février 1999)
+du 4 octobre 1991 (Etat le 14 octobre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 23, 26 et 36ter de la constitution fédérale;1
+vu les art. 23, 26 et 36ter de la constitution fédérale;1
 vu les messages du Conseil fédéral du 23 mai 19902 et 26 juin 19913,
 arrête:
 
-Section 1: Principe
+Section 1
+
+Principe
+
 Art. 1
 
 Buts
 
-La Confédération réalise un projet de grande ampleur visant à préserver sa position en
-Europe sur le plan de la politique des transports et à protéger les Alpes de nouvelles
-nuisances. Le projet doit garantir un couloir ferroviaire performant, délester les routes
-du trafic-marchandises sur de grandes distances, servir au transport des personnes et
-entraîner une baisse de la pollution, actuellement excessive.
+La Confédération réalise un projet de grande ampleur visant à préserver sa position
+en Europe sur le plan de la politique des transports et à protéger les Alpes de nouvelles nuisances. Le projet doit garantir un couloir ferroviaire performant, délester
+les routes du trafic-marchandises sur de grandes distances, servir au transport des
+personnes et entraîner une baisse de la pollution, actuellement excessive.
 Art. 24
 
 Mesures de promotion
 
-Afin de promouvoir la réalisation des buts figurant à l’article premier et de parvenir à
-une bonne utilisation de la nouvelle ligne ferroviaire à travers les Alpes (NLFA), des
-mesures d'appoint appropriées seront prises pour que le trafic-marchandises en transit
-à travers les Alpes se déroule principalement par le rail.
+Afin de promouvoir la réalisation des buts figurant à l’art. 1 et de parvenir à une
+bonne utilisation de la nouvelle ligne ferroviaire à travers les Alpes (NLFA), des
+mesures d’appoint appropriées seront prises pour que le trafic-marchandises en transit à travers les Alpes se déroule principalement par le rail.
 
 RO 1993 47
 1
-RS 101
+[RS 1 3; RO 1983 445]
 2
 FF 1990 II 1015
 3
 FF 1991 III 1176
 4
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
 1
 
 742.104
 
+Section 2
+
 Chemins de fer
 
-Section 2: Conception
+Conception
+
 Art. 35
 Art. 3bis6
 
@@ -69,8 +73,7 @@ Projet de la NLFA
 1 Le projet de la NLFA vise à faire de la Suisse une plaque tournante du trafic voya-
 
 geurs européen à haute vitesse. Les derniers progrès technologiques seront appliqués
-à sa réalisation. S’agissant du transport de marchandises, les axes du transport combiné
-non accompagné seront intégrés de façon optimale dans les corridors de fret
+à sa réalisation. S’agissant du transport de marchandises, les axes du transport combiné non accompagné seront intégrés de façon optimale dans les corridors de fret
 européens.
 2 Le projet de la NLFA prévoit l’aménagement des lignes de transit du Saint-Gothard
 
@@ -85,14 +88,13 @@ Art. 5bis8
 
 Investissements financés de la NLFA
 
-Les projets suivants de la NLFA sont inclus dans le financement prévu à l’article 23
-des dispositions transitoires de la constitution fédérale9:
+Les projets suivants de la NLFA sont inclus dans le financement prévu à l’art. 23 des
+dispositions transitoires de la constitution fédérale:
 
 5
 6
 7
 8
-9
 
 2
 
@@ -100,28 +102,27 @@ a.
 
 Saint-Gothard: Le réseau des Chemins de fer fédéraux (CFF) s’accroît du
 tunnel de base du Saint-Gothard entre les régions d’Altdorf/Erstfeld et de
-Bodio/Biasca, d’une nouvelle ligne jusqu’à la région de Giustizia, ainsi que du
-tunnel de base du Monte Ceneri reliant la région de Sant’Antonino/Cadenazzo
-à celle de Lugano (Massagno)/Vezia y compris les raccordements aux lignes
-existantes. Les chantiers de la Surselva seront desservis par le réseau
-ferroviaire actuel, qui sera aménagé en fonction des besoins;
+Bodio/Biasca, d’une nouvelle ligne jusqu’à la région de Giustizia, ainsi que
+du tunnel de base du Monte Ceneri reliant la région de
+Sant’Antonino/Cadenazzo à celle de Lugano (Massagno)/Vezia y compris
+les raccordements aux lignes existantes. Les chantiers de la Surselva seront
+desservis par le réseau ferroviaire actuel, qui sera aménagé en fonction des
+besoins;
 
 b.
 
-Loetschberg: Le réseau de la Société BLS Chemins de fer du Loetschberg SA
-s’accroît du tunnel de base du Loetschberg, en partie à voie unique, reliant la
-région de Frutigen à celle de Steg/Baltschieder y compris les raccordements
-aux lignes existantes. La nouvelle ligne doit être conçue de manière à garantir
-le raccordement à la ligne du Simplon et à rendre possible le chargement des
-véhicules routiers;
+Loetschberg: Le réseau de la Société BLS Chemins de fer du Loetschberg
+SA s’accroît du tunnel de base du Loetschberg, en partie à voie unique,
+reliant la région de Frutigen à celle de Steg/Baltschieder y compris les raccordements aux lignes existantes. La nouvelle ligne doit être conçue de
+manière à garantir le raccordement à la ligne du Simplon et à rendre possible
+le chargement des véhicules routiers;
 
-Abrogé par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-Abrogé par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-RS 101
+Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
+Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
 
 Arrêté sur le transit alpin
 
@@ -135,54 +136,52 @@ complété par le nouveau tunnel du Zimmerberg reliant la région de Thalwil à
 celle de Litti/Baar, y compris les raccordements aux lignes existantes, et par
 une liaison entre la ligne de la rive gauche du lac de Zurich et celle du SaintGothard. Le tronçon entre Saint-Gall et Arth-Goldau est partiellement amélioré.
 
-Art. 6 à 810
-Art. 8bis11
+Art. 6 à 89
+Art. 8bis10
 
 Plan sectoriel
 
 1 La Confédération coordonne les projets pour réaliser un ensemble cohérent. A cette
 
-fin, le Conseil fédéral édicte un plan sectoriel au sens de l’article 13 de la loi sur
-l’aménagement du territoire12. Ce plan comprend au moins:
+fin, le Conseil fédéral édicte un plan sectoriel au sens de l’art. 13 de la loi du 22 juin
+1979 sur l’aménagement du territoire11. Ce plan comprend au moins:
 a.
 
-les liaisons entre les tunnels de base du Saint-Gothard, du Monte Ceneri et du
-Zimmerberg;
+les liaisons entre les tunnels de base du Saint-Gothard, du Monte Ceneri et
+du Zimmerberg;
 
 b.
 
 les installations de chargement des véhicules routiers dans les vallées de la
-Kander et du Rhône ainsi que le raccordement à la ligne de base du
-Loetschberg;
+Kander et du Rhône ainsi que le raccordement à la ligne de base du Loetschberg;
 
 c.
 
 la liaison directe du Valais central avec la ligne de base du Loetschberg et le
 raccordement de cette ligne au tunnel du Simplon.
 
-2 La réalisation et le financement des projets qui ne sont pas mentionnés à l’article 5bis
+2 La réalisation et le financement des projets qui ne sont pas mentionnés à l’art. 5bis
 
 sont régis par des arrêtés fédéraux de portée générale distincts.
-Art. 913
+Art. 912
 
 Adaptation du réseau ferroviaire existant
 
-La Confédération assure en temps utile l’extension des lignes d’accès aux transversales alpines dans la partie centrale du Plateau ainsi que dans le sud du pays et règle le
-financement de cette extension; elle veille à la coordination avec les entreprises de
-chemins de fer privées. Les CFF et les entreprises de chemins de fer privées concernées adaptent leurs réseaux aux nouvelles lignes au plus tard lors de la mise en service
-de celles-ci.
+La Confédération assure en temps utile l’extension des lignes d’accès aux transversales alpines dans la partie centrale du Plateau ainsi que dans le sud du pays et règle
+le financement de cette extension; elle veille à la coordination avec les entreprises de
+chemins de fer privées. Les CFF et les entreprises de chemins de fer privées concernées adaptent leurs réseaux aux nouvelles lignes au plus tard lors de la mise en service de celles-ci.
 
+9
 10
 11
 12
-13
 
-Abrogés par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-RS 700
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+Abrogés par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
+RS 700
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
 3
 
@@ -190,12 +189,12 @@ Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er
 
 Chemins de fer
 
-Art. 1014
-Art. 10bis15
+Art. 1013
+Art. 10bis14
 
 Echelonnement de la NLFA
 
-1 La NLFA prévue aux articles 3 à 9 est réalisée en deux phases:
+1 La NLFA prévue aux art. 3 à 9 est réalisée en deux phases:
 
 a.
 
@@ -212,13 +211,13 @@ du lac de Zurich et celle du Saint-Gothard.
 3 Le plan d’exploitation sera optimisé et tiendra compte des derniers progrès tech-
 
 nologiques dans le domaine ferroviaire.
-Art. 10ter16
+Art. 10ter15
 
-Autres grands projets ferroviaires prévus à l’article 23 des
-dispositions transitoires de la constitution fédérale17
+Autres grands projets ferroviaires prévus à l’art. 23
+des dispositions transitoires de la constitution fédérale
 
 Sont définies par la voie d’arrêtés fédéraux de portée générale distincts les modalités
-de réalisation des grands projets ferroviaires suivants, prévus à l’article 23 des dispositions transitoires de la constitution fédérale:
+de réalisation des grands projets ferroviaires suivants, prévus à l’art. 23 des dispositions transitoires de la constitution fédérale:
 a.
 
 RAIL 2000;
@@ -233,56 +232,56 @@ c.
 l’amélioration, au moyen de mesures actives et passives, de la protection
 contre le bruit le long des voies ferrées.
 
-Section 3: Projets
+Section 3
+
+Projets
+
 Art. 11
 
 Avant-projets
 
-1 Les avant-projets des nouvelles lignes du projet NLFA indiquent en particulier sur le
+1 Les avant-projets des nouvelles lignes du projet NLFA indiquent en particulier sur
 
-tracé, les points de raccordement, la superficie des gares et des terminaux ainsi que les
-ouvrages de croisement.18
+le tracé, les points de raccordement, la superficie des gares et des terminaux ainsi que
+les ouvrages de croisement.16
 2 Ils tiennent compte des intérêts de l’aménagement du territoire, ainsi que de la
 
 protection de l’environnement, de la nature et du paysage et de la défense nationale.
+3 Ils sont soumis à l’Office fédéral des transports.
+13
 14
 15
 16
-17
-18
 
 4
 
-Abrogé par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-RS 101
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
 Arrêté sur le transit alpin
 
 742.104
 
-3 Ils sont soumis à l’Office fédéral des transports.
-4 L’Office fédéral des transports entend les autorités fédérales, les cantons et les en-
+4 L’Office fédéral des transports entend les autorités fédérales, les cantons et les
 
-treprises de chemins de fer intéressés. Les communes sont consultées par les cantons.
+entreprises de chemins de fer intéressés. Les communes sont consultées par les cantons.
 5 Les avant-projets doivent être approuvés par le Conseil fédéral. Celui-ci détermine
 
-le tracé.19
+le tracé.17
 6 En application de la législation sur la protection de l’environnement, la procédure
-
 d’examen et d’approbation des avant-projets inclut également une étude d’impact sur
 l’environnement.
-7 Des mesures préparatoires pour la mise au point du projet ou pour la vérification des
+7 Des mesures préparatoires pour la mise au point du projet ou pour la vérification
 
-bases de décision sont autorisées. Le Département fédéral de l'environnement, des
-transports, de l’énergie et de la communication20 statue sur les objections de tiers. Les
-propriétaires sont avertis au préalable, conformément à la loi fédérale sur
-l’expropriation21. L’indemnisation se règle selon la procédure fédérale sur
+des bases de décision sont autorisées. Le Département fédéral de l’environnement,
+des transports, de l’énergie et de la communication18 statue sur les objections de
+tiers. Les propriétaires sont avertis au préalable, conformément à la loi fédérale sur
+l’expropriation19. L’indemnisation se règle selon la procédure fédérale sur
 l’expropriation.
 Art. 12
 
@@ -290,13 +289,12 @@ Projets mis à l’enquête
 
 1 L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des plans pour les
 
-grands projets de chemins de fer22 s’applique aux projets mis à l’enquête concernant
-les nouvelles lignes du projet NLFA, ouvrages annexes compris.23
+grands projets de chemins de fer20 s’applique aux projets mis à l’enquête concernant
+les nouvelles lignes du projet NLFA, ouvrages annexes compris.21
 2 Le Conseil fédéral peut, afin d’éviter le double emploi avec la procédure d’avant-
 
-projet selon l’article 11, ordonner qu’il soit renoncé à la procédure d’examen préliminaire au sein de l’administration des articles 3 à 9 de l’arrêté fédéral du 21 juin 1991
-sur la procédure d’approbation des plans pour les grands projets de chemins
-de fer.
+projet selon l’art. 11, ordonner qu’il soit renoncé à la procédure d’examen préliminaire au sein de l’administration des art. 3 à 9 de l’arrêté fédéral du 21 juin 1991 sur
+la procédure d’approbation des plans pour les grands projets de chemins de fer.
 3 Ils comportent un rapport détaillé d’impact sur l’environnement, basé sur le tracé
 
 défini.
@@ -304,24 +302,28 @@ Art. 13
 
 Libre concurrence
 
-1 Dans le cadre de la réglementation fédérale sur la soumission, la Confédération as-
+1 Dans le cadre de la réglementation fédérale sur la soumission, la Confédération
 
-sure, pour chaque tronçon de ligne, la libre concurrence dans les domaines de la planification, de l’établissement du projet et de la construction.
-2 Les candidats suisses et étrangers sont soumis aux mêmes conditions de concurrence.
+assure, pour chaque tronçon de ligne, la libre concurrence dans les domaines de la
+planification, de l’établissement du projet et de la construction.
+2 Les candidats suisses et étrangers sont soumis aux mêmes conditions de concur-
 
+rence.
+
+17
+18
 19
 20
 21
-22
-23
 
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 RS 711
-RS 742.100.1
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
+[RO 1991 1319. RO 1999 3071 disp. fin. mod. 18.6.1999 al. 1]. Voir actuellement la LF
+du 20 déc. 1957 sur les chemins de fer (RS 742.101).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
 5
 
@@ -329,8 +331,11 @@ Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er
 
 Chemins de fer
 
-Section 4: Financement
-Art. 1424
+Section 4
+
+Financement
+
+Art. 1422
 
 Conditions de financement
 
@@ -341,17 +346,19 @@ marché ou à taux variables et conditionnellement remboursables, ainsi que sous
 forme de contributions à fonds perdu.
 2 Les prêts rémunérables aux conditions du marché peuvent être accordés à raison de
 
-25 pour cent au plus du coût du projet (coût du capital inclus). Ces prêts sont comptabilisés au bilan. Leurs intérêts sont capitalisés et rémunérés jusqu’à la mise en service des tronçons.
+25 % au plus du coût du projet (coût du capital inclus). Ces prêts sont comptabilisés
+au bilan. Leurs intérêts sont capitalisés et rémunérés jusqu’à la mise en service des
+tronçons.
 3 Le Conseil fédéral et les entreprises de chemins de fer règlent les modalités de
 
 l’octroi des prêts et des contributions à fonds perdu dans le cadre d’une convention.
-4 Les fonds provenant du produit des droits d’entrée sur les carburants prévus à l’article
+4 Les fonds provenant du produit des droits d’entrée sur les carburants prévus à
 
-36ter, 1er alinéa, lettre c, de la constitution fédérale25, sont octroyés aux entreprises de
+l’art. 36ter, al. 1, let. c, de la constitution fédérale, sont octroyés aux entreprises de
 chemins de fer à fonds perdu. Le Conseil fédéral répartit les fonds entre les lignes de
 base.
-Art. 1526
-Art. 1627
+Art. 1523
+Art. 1624
 
 Crédits d’engagement
 
@@ -368,27 +375,28 @@ ainsi que pour la construction et l’exploitation des lignes du Saint-Gothard, 
 Loetschberg et du Zimmerberg/Hirzel.
 2 Le Conseil fédéral édicte les prescriptions nécessaires.
 
+22
+23
 24
-25
-26
-27
 
 6
 
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
-RS 101
-Abrogé par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
+Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
 Arrêté sur le transit alpin
 
+Section 5
+
 742.104
 
-Section 5: Coordination, contrôle, comptes rendus
-Art. 1828
-Art. 1929
+Coordination, contrôle, comptes rendus
+
+Art. 1825
+Art. 1926
 
 Surveillance et contrôle
 
@@ -398,7 +406,7 @@ Surveillance et contrôle
 tives au projet.
 Art. 20
 
-Rapport et haute surveillance30
+Rapport et haute surveillance27
 
 1 Chaque année, pour la première fois en 1992, le Conseil fédéral informe les Cham-
 
@@ -409,16 +417,17 @@ l’état de réalisation du projet;
 
 b.
 
-les dépenses effectuées et imputées sur la base des crédits d’engagement octroyés;
+les dépenses effectuées et imputées sur la base des crédits d’engagement
+octroyés;
 
 c.
 
-la charge qui en a résulté pour la Confédération et les coûts que celle-ci devra
-vraisemblablement supporter durant les cinq années suivantes.
+la charge qui en a résulté pour la Confédération et les coûts que celle-ci
+devra vraisemblablement supporter durant les cinq années suivantes.
 
-2 Chaque fois qu’il sollicite un nouveau crédit, il informe en outre les Chambres fé-
+2 Chaque fois qu’il sollicite un nouveau crédit, il informe en outre les Chambres
 
-dérales sur:
+fédérales sur:
 a.
 
 les coûts globaux prévus pour la réalisation du projet;
@@ -429,32 +438,32 @@ le calcul de rentabilité mis à jour.
 
 3 La haute surveillance de l’Assemblée fédérale est exercée par la délégation de sur-
 
-veillance de la NLFA. Celle-ci est constituée de membres des commissions des finances, des commissions de gestion et des commissions des transports et des télécommunications des deux Chambres. Dans le cadre du présent arrêté, la délégation de
-surveillance de la NLFA exerce les droits et observe les devoirs inscrits aux articles
-47quater et 50 de la loi sur les rapports entre les Conseils31.32
+veillance de la NLFA. Celle-ci est constituée de membres des commissions des
+finances, des commissions de gestion et des commissions des transports et des télécommunications des deux Chambres. Dans le cadre du présent arrêté, la délégation
+de surveillance de la NLFA exerce les droits et respecte les obligations inscrites aux
+art. 51, 154 et 155 de la loi du 13 décembre 2002 sur le Parlement28.29 30
 4 Les commissions des finances, les commissions de gestion et les commissions des
 
 transports et des télécommunications des deux Chambres délèguent chacune deux de
 leurs membres à la délégation de surveillance de la NLFA. La présidence est exercée
-pendant un an à tour de rôle par un député du Conseil national et par un député du
-Conseil des Etats. Pour le reste, la délégation se constitue elle-même.33
+
+25
+26
+27
 28
 29
 30
-31
-32
-33
 
-Abrogé par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
+RS 171.10
+Nouvelle teneur de la phrase selon le ch. II 9 de l’annexe à la loi du 13 déc. 2002 sur le
+Parlement, en vigueur depuis le 1er déc. 2003 (RS 171.10).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
-Nouvelle teneur selon le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
-RS 171.11
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
 
 7
 
@@ -462,35 +471,42 @@ Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1
 
 Chemins de fer
 
+pendant un an à tour de rôle par un député du Conseil national et par un député du
+Conseil des Etats. Pour le reste, la délégation se constitue elle-même.31
 5 La délégation de surveillance de la NLFA fait annuellement rapport sur la sur-
 
 veillance qu’elle exerce aux commissions des finances, aux commissions de gestion
-et aux commissions des transports et des télécommunications des deux Chambres.34
+et aux commissions des transports et des télécommunications des deux Chambres.32
 
-Section 6: Dispositions finales
+Section 6
+
+Dispositions finales
+
 Art. 21
 
 Exécution
 
-Le Conseil fédéral est chargé de l’exécution du présent arrêté. Il édicte les dispositions
-nécessaires.
+Le Conseil fédéral est chargé de l’exécution du présent arrêté. Il édicte les dispositions nécessaires.
 Art. 22
 
 Référendum, entrée en vigueur et validité
 
 1 Le présent arrêté est de portée générale; il est sujet au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 ...35
+3 ...33
 
-Date de l’entrée en vigueur: 1er décembre 199236
+Date de l’entrée en vigueur: 1er décembre 199234
 
+31
+32
+33
 34
-35
-36
 
 8
 
-Introduit par le ch. I de l'AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1999
-769 774; FF 1996 IV 648).
-Abrogé par le ch. I de l'AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
+Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
 ACF du 30 nov. 1992 (RO 1993 53).
