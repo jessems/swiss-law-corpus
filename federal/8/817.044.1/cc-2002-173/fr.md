@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20020501-fr-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20031101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 21 mai 2002)
+du 27 mars 2002 (Etat le 21 octobre 2003)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 27, al. 3, de l’ordonnance du 1er mars 1995 sur les objets usuels (OUs)1,
@@ -315,7 +315,7 @@ A l’exception des amorces à percussion conçues spécialement pour des jouets
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 2
+Annexe 26
 (art. 3 et 7, al. 1, 4 et 6)
 
 Exigences essentielles de sécurité auxquelles doivent satisfaire
@@ -331,7 +331,8 @@ qui sont liés à la conception, à la construction et à l’assemblage du joue
 
 b.
 
-qui sont inhérents à l’utilisation du jouet et que l’on ne peut éviter sans modifier les caractéristiques essentielles de celui-ci.
+qui sont inhérents à l’utilisation du jouet et que l’on ne peut éviter sans
+modifier les caractéristiques essentielles de celui-ci.
 
 2. Le degré du risque lié à l’utilisation d’un jouet doit être en relation avec la capacité des utilisateurs et, le cas échéant, de leurs surveillants, à faire face audit risque.
 C’est particulièrement le cas pour les jouets qui, en vertu de leurs fonctions, dimensions et caractéristiques, sont destinés aux enfants de moins de 36 mois.
@@ -349,11 +350,12 @@ Exigences particulières
 
 6
 
+6
+
 a.
 
-Les jouets, leurs parties et leurs fixations doivent avoir la résistance et la
-stabilité requises pour éviter tout risque de blessure s’ils se cassent ou se
-déforment en cours d’utilisation.
+Les jouets, leurs parties et leurs fixations doivent avoir la résistance mécanique et, le cas échéant, la stabilité requises pour éviter tout risque de blessure
+s’ils se cassent ou se déforment en cours d’utilisation.
 
 b.
 
@@ -372,6 +374,12 @@ d.
 Les jouets, leurs parties et les emballages dans lesquels ils sont contenus ne
 doivent présenter aucun risque d’étranglement ou de suffocation.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 2 oct. 2003 (RO 2003 3733).
+
+Jouets
+
+817.044.1
+
 e.
 
 Les jouets destinés à porter ou à supporter un enfant sur l’eau doivent être
@@ -379,22 +387,19 @@ conçus de façon à réduire, dans la mesure du possible et compte tenu de
 l’usage préconisé des jouets, tout risque lié à la perte de flottabilité du jouet
 ou à la perte de l’appui donné à l’enfant.
 
-Jouets
-
-817.044.1
-
 f.
 
 Les jouets qui constituent un espace clos doivent posséder une sortie pouvant être facilement ouverte de l’intérieur.
 
 g.
 
-Les jouets conférant la mobilité doivent, dans la mesure du possible, comporter un système de freinage sûr et facile à actionner, adapté à l’énergie cinétique du jouet. Ce système doit être conçu de façon à pouvoir être facilement utilisé et ne pas présenter de risque d’éjection.
+Les jouets conférant la mobilité doivent, dans la mesure du possible, comporter un système de freinage sûr et facile à actionner, adapté à l’énergie
+cinétique du jouet. Ce système doit être conçu de façon à pouvoir être facilement utilisé et ne pas présenter de risque d’éjection.
 
 h.
 
 Les jouets munis d’un dispositif de lancement de projectiles doivent être
-conçus de façon à limiter raisonnablement tout risque de blessure de l’utilisateur et de tiers.
+conçus de façon à limiter raisonnablement tout risque de blessure de l’utilisateur et de tiers par ces projectiles ou par l’énergie cinétique qu’ils peuvent développer lors de leur lancement.
 
 i.
 
@@ -431,23 +436,22 @@ Les jouets ne doivent pas engendrer de risque d’explosion ni contenir des
 éléments ou des substances qui engendreraient un tel risque. Font exception
 les amorces à percussion conçues spécialement pour des jouets.
 
-d.
-
-Les jouets, et notamment les jouets chimiques (boîtes d’expériences chimiques, etc.), ne doivent pas contenir de substances ni de préparations:
-– qui peuvent exploser par réaction chimique lorsqu’elles sont mélangées
-entre elles ou avec des substances oxydantes, ou
-– qui contiennent des composés volatiles inflammables, susceptibles de
-former des mélanges gaz/air inflammables ou explosifs.
-
 7
 
 817.044.1
 
+d.
+
 Police des denrées alimentaires et de divers objets usuels
+
+Les jouets, et notamment les jouets chimiques (boîtes d’expériences chimiques, etc.), ne doivent pas contenir de substances ni de préparations:
+– qui peuvent exploser par échauffement ou par réaction chimique lorsqu’elles sont mélangées entre elles ou avec des substances oxydantes,
+ou
+– qui contiennent des composés volatiles inflammables, susceptibles de
+former des mélanges gaz/air inflammables ou explosifs.
 
 3. Exigences d’ordre chimique
 
-6
 7
 
 8
@@ -461,45 +465,28 @@ contact avec la peau, les muqueuses ou les yeux.
 b.
 
 Lors de leur utilisation, les jouets ne doivent pas libérer les substances mentionnées ci-après au-delà des valeurs limites quotidiennes suivantes:
-– 0,2 µg antimoine;
-µg arsenic;
-
 –
-
+0,2
+µg antimoine;
+–
 0,1
-
+µg arsenic;
+– 25,0
+µg baryum;
 –
-
-25,0 µg baryum;
-
-–
-
 0,6
-
 µg cadmium;
-
 –
-
 0,3
-
 µg chrome;
-
 –
-
 0,7
-
 µg plomb;
-
 –
-
 0,5
-
 µg mercure;
-
 –
-
 5,0
-
 µg sélénium.
 
 c.
@@ -509,7 +496,7 @@ l’office peut donner aux autorités cantonales d’exécution des instructions
 les restrictions applicables à la biodisponibilité d’autres substances, dans
 l’attente d’une modification de la présente ordonnance par le Département
 fédéral de l’intérieur. Ces instructions sont publiées dans la Feuille officielle
-suisse de commerce.
+suisse du commerce.
 
 d.
 
@@ -519,34 +506,31 @@ de benzène libre.
 e.
 
 Les jouets ne doivent pas contenir les fibres d’amiante suivantes:
-– crocydolite, CAS6 no 12001-28-4;
+– crocydolite, CAS7 no 12001-28-4;
 – amosite, CAS no 12172-73-5;
 – anthophyllite, CAS no 77536-67-5;
 – actinolite, CAS no 77536-66-4;
 – trémolite, CAS no 77536-68-6;
 – chrysotile, CAS no 12001-29-5.
 
-f.
-
-Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 19677
-
 CAS = Chemical Abstract System Number
-J.O. no B 196 du 16 août 1967, p. 1, modifiée par la Directive 2001/59/CE du
-6 août 2001 (J.O. no L 225 du 21 août 2001). Le texte de cette directive peut être consulté
-à l’Office fédéral de la santé publique, 3003 Berne, ou commandé auprès de l’OFCL,
-Diffusion des publications, 3003 Berne, ou auprès du Centre suisse d’information pour
-les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour.
-
-817.044.1
 
 Jouets
 
-et de l’art. 3 de la directive 99/45/CE du 31 mai 19998 en quantités risquant
-de nuire à la santé des enfants. L’office peut autoriser l’emploi de plus grandes quantités de ces substances ou de ces préparations lorsqu’elles sont indispensables au fonctionnement du jouet. L’autorisation est temporaire et est
-publiée dans la Feuille officielle suisse du commerce.
+817.044.1
+
+f.
+
+Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 19678
+et de l’art. 3 de la directive 99/45/CE du 31 mai 19999 en quantités risquant
+de nuire à la santé des enfants. L’office peut autoriser l’emploi de plus grandes quantités de ces substances ou de ces préparations lorsqu’elles sont
+indispensables au fonctionnement du jouet. L’autorisation est temporaire et
+est publiée dans la Feuille officielle suisse du commerce.
+
 g.
 
-Les prescriptions de l’ordonnance du 9 juin 1986 sur les substances9 sont réservées.
+Les prescriptions de l’ordonnance du 9 juin 1986 sur les substances10 sont
+réservées.
 
 4. Propriétés électriques et thermiques
 a.
@@ -568,24 +552,31 @@ directement accessibles ne causent pas de brûlures lors d’un contact.
 
 d.
 
-Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension10 sont applicables.
+Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension11 sont applicables.
 
 5. Hygiène
 Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
 de maladie et de contamination puissent être évités.
 6. Radioactivité
 Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants. Pour le
-reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection11 sont
+reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection12 sont
 applicables.
 
 8
 
 9
+
 10
 11
+12
 
-J.O. no L 200 du 30 juillet 1999, modifiée par la Directive 2001/60/CE du 7 août 2001
-(J.O. L 226 du 22 août 2001). Le texte de cette directive peut être consulté à l’Office
+J.O. L 196 du 16 août 1967, p. 1, modifiée par la Directive 2001/59/CE du
+6 août 2001 (J.O. L 225 du 21 août 2001, p. 1). Le texte de cette directive peut être
+consulté à l’Office fédéral de la santé publique, 3003 Berne, ou commandé auprès de
+l’OFCL, Diffusion des publications, 3003 Berne, ou auprès du Centre suisse
+d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour.
+J.O. L 200 du 30 juillet 1999, p. 1, modifiée par la Directive 2001/60/CE du 7 août 2001
+(J.O. L 226 du 22 août 2001, p. 5). Le texte de cette directive peut être consulté à l’Office
 fédéral de la santé publique, 3003 Berne, ou commandé auprès de l’OFCL, Diffusion des
 publications, 3003 Berne, ou auprès du Centre suisse d’information pour les règles
 techniques (switec), Bürglistrasse 29, 8400 Winterthour.
