@@ -4,8 +4,8 @@ sr: "946.208.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/430"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2002-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021004-it-pdf-a.pdf"
+version: "2002-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Myanmar
 
 946.208.2
 
-del 2 ottobre 2000 (Stato 8 ottobre 2002)
+del 2 ottobre 2000 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -337,145 +337,136 @@ Provvedimenti nei confronti del Myanmar
 
 Commercio con l’estero
 
-Allegato 2
-(art. 2 cpv. 1 e 2 nonché art. 4)
+Allegato 211
+(art. 2 cpv. 1 e 2 nonché art. 4 cpv. 1)
 
 Elenco delle persone interessate dai provvedimenti
 di cui agli articoli 2 e 4
+(*: modifiche a partire dal 20 novembre 2002)
 1. Consiglio di Stato per la pace e lo sviluppo (SPDC):
-Comandante in capo dell’esercito
-Generale Than Shwe
+Gen. Than Shwe
+Gen. Maung Aye, Vicecomandante
+delle forze armate
+Gen. Khin Nyunt
+Ten. Gen. Thura Shwe Mann
+Ten. Gen. Ye Myint
+Ten. Gen. Aung Htwe
+Ten. Gen. Khin Maung Than
+Ten. Gen. Maung Bo
+Ten. Gen. Soe Win
+Ten. Gen. Kyaw Win
+Ten. Gen. Thein Sein
+Ten. Gen. (Thiha Thura)
+Tin Aung Myint Oo
+Ten. Gen. Tin Aye
 
-Presidente, anche primo ministro
-e ministro della difesa (2.2.1933,
-Kyaukse)
+Presidente; primo ministro e ministro
+della Difesa (2.2.1933, Kyaukse)
+Vicepresidente (25.12.1937, Kon Balu)
+Primo segretario e consigliere politico
+(11.10.1939, Kyauktan)
+Capo di Stato maggiore coordinatore
+delle operazioni speciali
+Operazioni speciali 1
+Operazioni speciali 2
+Operazioni speciali 3
+Operazioni speciali 4
+Capo della difesa aerea
+Capo dell’addestramento delle forze
+armate
+Aiutante generale
+Generale responsabile della logistica di
+supporto
+Capo dell’approvvigionamento militare e
+responsabile dell’UMEH
 
-Generale Maung Aye
-
-Vicepresidente (25.12.1937, Kon
-Balu)
-
-Tenente generale Khin Nyunt
-
-Primo segretario (11.10.1939, Kyauktan)
-
-Tenente generale Tin Oo
-
-Secondo segretario (13.5.1933)
-
-Tenente generale Win Myint
-
-Terzo segretario
-
-Contrammiraglio Nyunt Thein
-
-Comandante in capo della marina
-
-Generale di brigata Kyaw Than
-
-Comandante in capo delle forze aeree
-(14.6.1941, Bago)
-
-Maggiore generale Aung Htwe
-
-Comandante regione Ovest
-
-Maggiore generale Ye Myint
-
-Comandante regione centrale
-
-Maggiore generale Khin Maung Than
-
-Comandante Yangon
-
-Tenente generale Kyaw Win
-
-Comandante Nord
-
-Maggiore generale Thein Sein
-
-Comandante regione del Triangolo
-
-Maggiore generale Thura Thiha Thura
-Sit Maung
-
-Comandante regione costiera
-
-Generale di brigata Thura Shwe Mann
-
-Comandante regione Sud-Ovest
-
-Generale di brigata Myint Aung
-
-Comandante regione Sud-Est
-(10.2.1932)
-
-Generale di brigata Maung Bo
-
-Comandante regione Est
-
-Generale di brigata Thiha Thura Tin
-Aung Myint Oo
-
-Comandante regione Nord-Est
-
-Generale di brigata Soe Win
-
-Comandante regione Nord-Ovest
-
-Generale di brigata Tin Aye
-
-Comandante regione Sud
+2. Ex membri dello SLORC:
+Ten. Gen. Phone Myint (5.1.1931)
+Ten. Gen. Aung Ye Kyaw (12.12.1930)
+Ten. Gen. Sein Aung (11.11.1931)
+Ten. Gen. Chit Swe (18.1.1932)
+Ten. Gen. Mya Thin (31.12.1931)
+Ten. Gen. Kyaw Ba (7.6.1932)
+Ten. Gen. Tun Kyi (1.5.1938)
+Ten. Gen. Myo Nyunt (30.9.1930)
+Ten. Gen. Maung Thint (25.8.1932)
+11
 
 8
+
+Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2002 (RU 2002 4350).
 
 946.208.2
 
 Provvedimenti nei confronti del Myanmar
 
-2. Ex membri dello SLORC (gruppo consultivo):
-Tenente generale Phone Myint (5.1.1931)
-Tenente generale Aung Ye Kyaw (12.12.1930)
-Tenente generale Sein Aung (11.11.1931)
-Tenente generale Chit Swe (18.1.1932)
-Tenente generale Mya Thin (31.12.1931)
-Tenente generale Kyaw Ba (7.6.1932)
-Tenente generale Tun Kyi (1.5.1938)
-Tenente generale Myo Nyunt (30.9.1930)
-Tenente generale Maung Thint (25.8.1932)
-Tenente generale Aye Thoung (13.3.1930)
-Tenente generale Kyaw Min (22.6.1932, Hanlada)
-Tenente generale Maung Hla
-Maggiore generale Soe Myint
-Tenente generale Mying Aung
-3. Comandanti regionali supplenti:
-Generale di brigata Aung Thein (regione Ovest)
-Colonnello Nay Win (regione centrale)
-Colonnello Hsan Hsint (Rangoon)
-Colonnello Myint Swe (regione del Triangolo)
-Generale di brigata Tin Latt (regione costiera)
-Colonnello Tint Swe (regione Sud-Ovest)
-Generale di brigata Aung Thein (regione Sud-Est)
-Generale di brigata Myint Thein (regione Est)
-Generale di brigata San Thein (regione Nord-Est)
-Generale di brigata Soe Myint (regione Nord-Ovest)
-Generale di brigata Thura Maung Nyi (regione Sud)
-4. Altri comandanti, responsabili per gli Stati/le Province:
-Colonnello Thein Kyaing
+Ten. Gen. Aye Thoung (13.3.1930)
+Ten. Gen. Kyaw Min (22.6.1932, Hanzada)
+Ten. Gen. Maung Hla
+Magg. Gen. Soe Myint
+Ten. Gen. Myint Aung
+3. Ex membri dello SPDC:
+Ammiraglio Nyunt Thein
+Magg. Gen. Kyaw Than
 
-Provincia Magwe
+Ex comandante in capo della marina
+Ex comandante in capo dell’aeronautica
+(14.6.1941, Bago)
 
-Colonnello Aung Thwin
+4. Comandanti regionali:
+Magg. Gen. Myint Swe
+Brig. Gen. Ye Myint
+*Brig. Gen. Maung Oo
+*Brig. Gen. Maung Maung Swe
+*Brig. Gen. Khin Maung Myint
+*Brig. Gen. Khin Zaw
+*Brig. Gen. Thar Aye
+*Brig. Gen. Htay Oo
+*Brig. Gen. Thura Myint Aung
+*Brig. Gen. Myint Hlaing
+*Brig. Gen. Soe Naing
+*Brig. Gen. Aung Min
 
-Stato Chin
+Comando Yangon
+Comando centro
+Comando ovest
+Comando nord
+Comando est
+Comando triangolo
+Comando costa
+Comando sud-ovest
+Comando sud-est
+Comando nord-est
+Comando nord-ovest
+Comando sud
 
-Colonnello Saw Khin Soe
+5. Vicecomandati regionali:
+Brig. Gen. Nay Win
+Brig. Gen. Tin Latt
+Col. Myint Aung
+Brig. Gen. San Thein
+*Brig. Gen. San Tun
+Brig. Gen. Soe Myint
+*Brig. Gen. Myo Hla
+Brig. Gen. Tint Swe
+Brig. Gen. Aung Thein
+Brig. Gen. Thura Maung Ni
+Brig. Gen. Hsan Hsint
+Col. Myint Aung
 
-Stato Karen
-
-Colonnello Kyaw Win
-
-Stato Kayah
+Comando centro
+Comando costa
+Comando est
+Comando nord-est
+Comando nord
+Comando nord-ovest, ex vicecomandante
+regionale del comando nord
+Comando sud-est
+Comando sud-ovest
+Comando ovest
+Comando sud
+Comando Rangoon
+Comando triangolo
 
 9
 
@@ -483,424 +474,293 @@ Stato Kayah
 
 Commercio con l’estero
 
-5. Ex militari d’alto rango:
-Colonnello Thein Lwin
+6. Altri ufficiali di Stato maggiore/comandanti di divisione:
+Col. Thein Kyaing
+Col. Aung Thwin
+Col. Saw Khin Soe
+Col. Kyaw Win
 
-Ex comandante territoriale
+Provincia di Magwe
+Stato Chin
+Stato Karen
+Stato Kayah
 
-Colonnello Aye Myint Kyu
-
-Ex comandante regionale supplente
-
-Generale di brigata Pyay Sone
-
-Ex comandante regionale
-
-6. Ministri:
-Viceammiraglio Maung Maung
-Khin
-
-Vice primo ministro
-(23.11.1929)
-
-Tenente generale Tin Tun
-
-Vice primo ministro
-(28.3.1930)
-
-Tenente generale Tin Hla
-
-Vice primo ministro,
-ministro degli affari militari
-
-Maggiore generale Nyunt Tin
-
-Ministro dell’agricoltura e l’irrigazione
-
+7. Ministri:
+Magg. Gen. Nyunt Tin
 U Aung Thaung
-
-Ministro dell’industria I
-
-Maggiore generale Hla Myint Swe
-
-Ministro dei trasporti
-
+Magg. Gen. Saw Lwin
+Magg. Gen. Hla Myint Swe
 U Win Aung
-
-Ministro degli affari esteri (28.2.1944,
-Dawei)
-
 U Soe Tha
-
-Ministro della pianificazione statale
-e dello sviluppo economico
-
-Viceammiraglio Tin Aye
-
-Ministro del lavoro
-
-U Aung San
-
-Ministro delle cooperative
-
+Ten. Gen. Tin Ngwe
+U Than Shwe
+*U Tin Win
 U Pan Aung
-
-Ministro dei trasporti ferroviari
-
-Generale di brigata Lun Thi
-
-Ministro dell’energia
-
+Brig. Gen. Lun Thi
 U Than Aung
-
-Ministro dell’istruzione
-
-Maggiore generale Ket Sein
-
-Ministro della sanità
-
-Generale di brigata Pyi Zon (Sone)
-
-Ministro del commercio
-
-Maggiore generale Saw Lwin
-
-Ministro dell’albergheria e del turismo
-(1939)
-
-Generale di brigata Win Tin
-
-Ministro delle telecomunicazioni, delle poste
-e dei telegrafi (1935, Moulmein)
+Magg. Gen. Ket Sein
+Brig. Gen. Pyi Sone
+*Magg. Gen. Thein Zaw
 
 U Khin Maung Thein
-
-Ministro delle finanze e delle contribuzioni
-11.11.1934, Mandalay)
-
 U Aung Khin
-
-Ministro delle questioni religiose
-
-Maggiore generale Saw Tun
-
-Ministro dell’edilizia
-
+Magg. Gen. Saw Tun
 U Thaung
+Magg. Gen. Kyi Aung
+Magg. Gen. Sein Htwa
 
-Ministro della scienza e della tecnica
-
-U Win Sein
-
-Ministro della cultura (10.10.1940,
-Kyaukky)
+*Brig. Gen. Kyaw Hsan
 
 10
+
+Ministro dell’Agricoltura e
+dell’irrigazione
+Ministro dell’Industria I
+Ministro dell’Industria II (1939)
+Ministro dei Trasporti
+Ministro degli Affari esteri
+(28.2.1944, Dawei)
+Ministro della Pianificazione nazionale e
+dello sviluppo economico
+Ministro delle Cooperative
+Ministro presso il Gabinetto del primo
+ministro
+Ministro del Lavoro ed ex ambasciatore
+presso gli Stati Uniti
+Ministro dei Trasporti ferroviari
+Ministro dell’Energia
+Ministro dell’Istruzione
+Ministro della Sanità
+Ministro del Commercio
+Ministro del Settore alberghiero e del
+turismo e ministro delle Telecomunicazioni, poste e telegrafi
+Ministro delle Finanze e delle entrate
+dello Stato (11.11.1934, Mandalay)
+Ministro per gli Affari religiosi
+Ministro dell’Edilizia
+Ministro della Scienza e della tecnologia
+Ministro della Cultura
+Ministro dell’Immigrazione e delle forze
+lavoro e ministro della Previdenza
+sociale, degli aiuti e del reinsediamento
+Ministro dell’Informazione,
+ex viceministro del Commercio
 
 946.208.2
 
 Provvedimenti nei confronti del Myanmar
 
-U Saw Tun
+Col. Thein Nyunt
 
-Ministro dell’immigrazione e della
-popolazione
-
-Maggiore generale Kyi Aung
-
-Ministro dell’informazione
-
-Colonnello Thein Nyunt
-
-Ministro del progresso nelle zone frontaliere,
-delle etnie nazionali e dello sviluppo
-
-Maggiore generale Tin Htut
-
-Ministro dell’elettricità
-
-Generale di brigata Thura Aye Myint Ministro dello sport
+Magg. Gen. Tin Htut
+Brig. Gen. Thura Aye Myint
 U Aung Phone
+Col. Tin Hlaing
+Brig. Gen. Ohn Myint
+Brig. Gen. Maung Maung Thein
+Ten. Gen. Min Thein
+Brig. Gen. David Abel
 
-Ministro dell’economia forestale
+Ministro per gli Affari riguardanti il
+progresso delle zone di confine, i gruppi
+etnici nazionali e lo sviluppo
+Ministro dell’Energia elettrica
+Ministro dello Sport
+Ministro delle Foreste
+Ministro degli Affari interni
+Ministro delle Miniere
+Ministro dell’Allevamento e della pesca
+Ministro della Presidenza dello SPDC
+Ministro della Presidenza dello SPDC
+(28.2.1935, Maymyo)
 
-Colonnello Tin Hlaing
+8. Altre autorità in materia di turismo:
+Brig. Gen. Aye Myint Kyu
+U Aung Myint
+Ten. Col. Khin Maung Latt
+*U Myo Lwin
 
-Ministro dell’interno
+Ministro aggiunto per il Settore
+alberghiero e il turismo
+Capo Gabinetto del ministro per il Settore alberghiero e del turismo
+Direttore generale, ministero del Settore
+alberghiero e del turismo
+Direttore generale aggiunto, ministero
+del Settore alberghiero e del turismo
 
-Generale di brigata Ohn Myint
+9. Altri alti ufficiali del Ministero della difesa:
+Ammiraglio di squadra Kyi Min
+*Brig. Gen. Myat Hein
+Col. Khin Aung Myint
+Brig. Gen. Win Hlaing
+*Col. Thein Tun
+*Col. Hla Tun
+Col. Than Htay
+Brig. Gen. Maung Nyo
+Brig. Gen. Kyaw Win
+Magg. Gen. Tin Ngwe
+Col. Khin Maung Sann
 
-Ministro dell’industria mineraria
-
-Maggiore generale Sein Htwa
-
-Ministro delle questioni sociali,
-dell’assistenza sociale e del ripopolamento
-
-Generale di brigata Maung
-Maung Thein
-
-Ministero dell’allevamento di bestiame e
-della pesca
-
-Tenente generale Min Thein
-
-Ministro nell’ufficio del presidente del
-SPDC
-
-Generale di brigata Lun Maung
-
-Ministro nel gabinetto del primo ministro
-
-Maggiore generale Tin Ngwe
-
-Ministro nel gabinetto del primo ministro
-
-Generale di brigata David Abel
-
-Ministro nell’ufficio del presidente del
-SPDC (28.2.1935, Mamyo)
-
-Maggiore generale Saw Lwin
-
-Ministro dell’industria II (1939)
-
-7. Altri funzionari nel settore del turismo:
-Generale di brigata Aye Myint Kyu
-
-Ministro supplente dell’albergheria e del
-turismo
-
-U Aung (Ohn) Myint
-
-Capoufficio del ministro dell’albergheria e
-del turismo
-
-Tenente colonnello Khin
-Maung Latt
-
-Direttore generale nel ministero
-dell’albergheria e del turismo
-
-U Naing Bwa
-
-Direttore generale supplente nel ministero
-dell’albergheria e del turismo
-
-8. Altri ufficiali d’alto rango nel Ministero della difesa:
-Capitano di vascello Kyi Min
-
-Capo dello stato maggiore della marina
-
-Generale di brigata Myint Swe
-
-Capo dello stato maggiore delle forze
-aeree
-
-Maggiore generale Tin Ngwe
-
-Generale nell’ufficio delle risorse
-personali
-
+Comandante in capo della Marina.
+Coniugato con Daw Aye Aye
+Comandante in capo dell’aeronautica
+Direttore delle relazioni pubbliche e
+della guerra psicologica
+Direttore generale, direzione del
+materiale di difesa
+Direttore delle teletrasmissioni
+Direttore dei servizi del materiale
+militare
+Direttore delle forniture e dei trasporti
+Vice aiutante generale
+Vice generale responsabile della
+logistica di supporto
+Generale responsabile dell’assegnazione
+del personale militare
+Colonnello responsabile
 11
 
 946.208.2
 
+Magg. Gen. Thein Soe
+Brig. Gen. Saw Hla
+*Contrammiraglio Soe Thane
+Col. Myint Swe
+*Ten. Col. Zin Aye
+*Cap. Kyaw Naing Myint
+*Brig.Gen. Khi Yi
+
 Commercio con l’estero
 
-Generale di brigata Thein Soe
-
-Capo della giustizia militare
-
-Generale di brigata Lun Maung
-
-Ispettore generale
-
-Generale di brigata Khin
-Aung Myint
-
-Pubbliche relazioni e guerra psicologica
-
-Generale di brigata Win Hlaing
-
-Acquisti
-
-Colonnello Than Htay
-
-Rifornimento e trasporto
-
-Generale di brigata Khi Win
-
-Artiglieria e truppe corazzate
-
-Generale di brigata Aung Myint
-
-Telecomunicazioni
-
-Generale di brigata Chit Than
-
-Equipaggiamento
-
-Generale di brigata Khin
-Maung Win
-
-Industria dell’armamento
-
-Colonnello Saw Hla
-
+dell’assegnazione del personale militare
+Giudice, avvocato generale
 Capo della polizia militare
+Capo di Stato maggiore della marina
+Capo di Stato maggiore dell’aeronautica
+Colonnello, arma aeronautica
+Direzione del materiale di difesa,
+ministero della Difesa
+Direttore generale delle forze di polizia
+della Birmania/Myanmar
+(ex comandante MOMC 21 con base
+a Mong Mit)
 
-Generale di brigata Aung Kyi
-
-Istruzione militare
-
-Generale di brigata Maung Nyo
-
-Aiutante generale supplente
-
-Generale di brigata Kyaw Win
-
-Quartiermastro generale supplente
-
-Colonnello Khin Maung Sann
-
-Colonnello nell’ufficio delle risorse
-personali
-
-9. Membri della Direzione dei servizi d’informazione militare (DDSI):
-Generale di brigata Kyaw Win
-
-Direttore supplente
-
-Tenente colonnello Sann Pwint
-
-Direttore supplente
-
-Tenente colonnello Maung Than
-
-Direttore supplente
-
-Tenente colonnello Tin Hla
-
-Direttore supplente
-
-Tenente colonnello Nyan Lin
-
-Direttore supplente
-
-Tenente colonnello Myint Aung Kyaw Direttore supplente
-Tenente colonnello Ko Ko Maung
-
-Direttore supplente
-
-Maggiore Myo Lwin
-
-Direttore supplente
-
+10. Membri dell’ufficio del capo dei servizi di informazione militare (OCMI):
+Magg. Gen. Kyaw Win
+*Brig. Gen. Myint Zaw
+*Brig. Gen. Hla Aung
+*Brig. Gen. Kyaw Han
+*Col. San Pwint
+*Magg. Shwe Moe
+*Lt- Col Khin Maung Thein
+Brig. Gen. Thein Swe
+Brig. Gen. Kyaw Thein
+Brig. Gen. Si Thu
+Ten. Col. Than Aye
+Col. Than Tun
+*Ten. Col. Maung Htay
+Ten. Col. Hla Min
 Comandante Ngwe Tun
+*Magg. Myo Khine
+*Cap. Ko Ko Oo
+Ten. Htin Aung Kyaw
+Cap. Soe Than
 
-Responsabile del servizio di collegamento,
-DDSI
+Capodivisione
+Capodivisione
 
-Maggiore Myo Khins
+11.11.1934 – Mandalay
+Capodivisione
 
-Sostituto del responsabile del servizio di
-collegamento, DDSI
+Capodivisione
 
-Capitano Soe Than
+Capo delle relazioni con l’estero OCMI
+Vicecapo delle relazioni con l’estero,
+OCMI
+Ufficiale di collegamento con l’estero,
+OCMI
+Ufficiale di collegamento con l’estero,
+OCMI
+Ufficiale di collegamento con l’estero,
+OCMI
 
-Ufficiale di collegamento, DDSI
-
-Tenente Htin Aung Kyaw
-
-Ufficiale di collegamento, DDSI
-
-Capitano Moe Kyaw
-
-Ufficiale di collegamento, DDSI
+11. Ex membri del governo:
+Ten. Gen. Thein Win
+Brig. Gen. Myo Thant
 
 12
+
+Ex ministro dei Trasporti (1937)
+Ex ministro presso il Gabinetto del
+primo ministro
 
 946.208.2
 
 Provvedimenti nei confronti del Myanmar
 
-10. Ufficio di studi strategici (OSS):
-Colonnello Thein Swe
-
-Capodivisione
-
-Colonnello Kyaw Thein
-
-Capodivisione
-
-Colonnello San Maung
-
-Capodivisione
-
-Colonnello Than Tun
-
-Capodivisione
-
-Colonnello Than Aye
-
-Capodivisione
-
-Tenente colonnello Tin Oo
-
-Ufficiale di stato maggiore generale
-
-Tenente colonnello Hla Min
-
-Ufficiale di stato maggiore generale
-
-Tenente colonnello Si Thu
-
-Ufficiale di stato maggiore generale
-
-Tenente colonnello Than Aung
-
-Ufficiale di stato maggiore generale
-
-Tenente colonnello Min Lwin
-
-Ufficiale di stato maggiore generale
-
-11. Ex membri del Governo:
-Tenente generale Thein Win
-
-Ex ministro dei trasporti (1937)
-
-Generale di brigata Myo Thant
-
-Ex ministro nel gabinetto del primo ministro
-
 U Kyin Maung Yin
-
-Ex ministro nel gabinetto del vice primo
-ministro (9.4.1931)
-
 U Ohn Gyaw
+Magg. Gen. Kyaw Than
+Brig. Gen. Sein Win
+Col. Thein Lwin
+Col. Aye Myint Kyu
+Brig. Gen. Pyay Sone
 
-Ex ministro degli affari esteri (3.3.1932)
+Ex ministro presso il Gabinetto del vice
+primo ministro (9.4.1931)
+Ex ministro degli Affari esteri (3.3.1932)
+Ex ministro del Commercio
+Ex ministro dello Sport
+Ex comandante regionale di settore
+Ex vice comandante regionale
+Ex comandante regionale
 
-Maggiore generale Kyaw Than
+12. Ex membri del governo aggiunti dal 2000:
+Ammiraglio di squadra
+Maung Maung Khin
+Ten. Gen. Tin Tun
+Ten. Gen. Win Myint
+Ten. Gen. Tin Hla
 
-Ex ministro del commercio
+U Aung San
+Ammiraglio di squadra Tin Aye
+Magg. Gen. Saw Lwin
+Brig. Gen. Win Tin
+U Win Sein
+Magg. Gen. Lun Maung
+*Brig. Gen. Kyaw Saw
+Brig. Gen. Maung Maung
 
-Generale di brigata Sein Win
+*Then Saw
+Brig. Gen. Chit Than
+*Brig. Gen. Aye Kyway
 
-Ex ministro dello sport
-
-U Than Shwe
-
-Ex ministro nel gabinetto del primo ministro
-(14.12.1936)
-
-Generale di brigata Maung Maung
-
-Ex ministro nell’ufficio del presidente del
-SPDC
+Vice primo ministro – 23.11.1929
+Vice primo ministro — 28.3.1930
+Ex terzo segretario dell’SPDC
+Ex vice primo ministro e ministro per
+gli Affari militari; ex generale del
+commissario
+Ex ministro delle Cooperative
+Ex ministro del Lavoro
+Ex ministro per il Settore alberghiero e
+del turismo – 1939
+Ex ministro delle Telecomunicazioni,
+poste e telegrafi
+Ex ministro della Cultura – 10.10.1940
+Kyaukkyi
+Ex ministro del Gabinetto del primo
+ministro
+Ex ministro dell’informazione
+Ex vice comandante regionale, Comando
+sud; ex ministro presso il Presidente
+dello SPDC
+Ministro per il Settore alberghiero e del
+turismo – 1939
+Ex comandante regionale, Comando
+della regione del triangolo
+Ex comandante regionale, Comando
+della regione costiera
 
 13
 
