@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20000801-de-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20010801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 431.903
 
-vom 30. Juni 1993 (Stand am 11. Juli 2000)
+vom 30. Juni 1993 (Stand am 24. Juli 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19921,
@@ -40,7 +40,7 @@ erlässt das Bundesamt die erforderlichen technischen Weisungen.
 
 a.
 
-die Verwaltungseinheiten und Organe nach Artikel 2 des Bundesstatistikgesetzes2 ;
+die Verwaltungseinheiten und Organe nach Artikel 2 des Bundesstatistikgesetzes vom 9. Oktober 1992;
 
 b.
 
@@ -70,8 +70,6 @@ Gemeindenummer des Standorts gemäss dem «Amtlichen Gemeindeverzeichnis der Sch
 
 AS 1993 2253
 1
-SR 431.01
-2
 SR 431.01
 
 1
@@ -119,48 +117,79 @@ für die Landwirtschaftsbetriebe: die Zahl der Grossvieheinheiten, Angaben
 
 m. für die öffentlichen Forstbetriebe: Angaben über die Waldfläche und die
 Holzabgaben.
-3 Im weiteren können von den Unternehmen und Betrieben folgende Daten aufge-
+3 Im weiteren können von den Unternehmen und Betrieben folgende Daten aufgenommen werden:
 
-nommen werden:
 a.
 
 Telefonnummer;
 
 b.
 
-Gebäudekoordinaten;
+elektronische Adresse;
 
 c.
 
-Zugehörigkeit zu Produktions- und Planungszonen;
+Gebäudekoordinaten;
 
 d.
 
-Umsatzzahlen;
+Zugehörigkeit zu Produktions- und Planungszonen;
 
 e.
+
+Zahl der Lehrlinge;
+
+f.
+
+Institutioneller Sektor;
+
+g.
+
+Struktur der Unternehmen (Hauptsitz, Nebenbetrieb);
+
+h.
+
+internationale Verflechtung;
+
+i.
+
+Umsatzzahlen;
+
+j.
 
 Kennzeichen für statistische Erhebungen und Zusatzdaten für die Führung
 des Registers;
 
-f.3
+k.
 
-finanzielle Mehrheitsbeteiligungen in Prozent an anderen Unternehmen.
+finanzielle Mehrheitsbeteiligungen in Prozent an anderen Unternehmen.2
 
 Art. 4
 
 Quellen
 
 Die im BUR gespeicherten Daten stammen aus folgenden Quellen:
+
+2
+3
+
+2
+
 a.
 
 Befragung neu entstandener Unternehmen nach der Verordnung vom
-30. Juni 19934 über die Durchführung von statistischen Erhebungen des
+30. Juni 19933 über die Durchführung von statistischen Erhebungen des
 Bundes;
 
 b.
 
 weitere statistische Erhebungen bei Unternehmen und Betrieben;
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
+SR 431.012.1
+
+Betriebs- und Unternehmensregister
 
 c.
 
@@ -170,22 +199,12 @@ d.
 
 Register von Bund, Kantonen und Gemeinden;
 
-e.5 Meldungen von Zustellpersonal der Schweizerischen Post;
-f.
-3
-4
-5
+431.903
 
-2
+e.4 Meldungen von Zustellpersonal der Schweizerischen Post;
+f.
 
 öffentliche Adressverzeichnisse;
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-SR 431.012.1
-Fassung gemäss Ziff. II 25 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2779).
-
-Betriebs- und Unternehmensregister
 
 g.
 
@@ -195,19 +214,20 @@ h.
 
 Meldungen von Benützern der Daten des Registers;
 
-i.6
+i.5
 
 Register der kantonalen Ausgleichskassen KAK;
 
-431.903
+j.6
 
-j. 7 Register der Verbandsausgleichskassen VAK;
-k.8 private Unternehmensdatenbanken;
-l.9
+Register der Verbandsausgleichskassen VAK;
+
+k.7 private Unternehmensdatenbanken;
+l.8
 
 Mehrwertsteuer-Register der Eidgenössischen Steuerverwaltung;
 
-m.10 STOLIS-Datenbank der Eidgenössischen Steuerverwaltung.
+m.9 STOLIS-Datenbank der Eidgenössischen Steuerverwaltung.
 Art. 5
 
 Zugriff auf Daten
@@ -220,7 +240,7 @@ Eingeben und Mutieren der Daten
 1 Die Daten werden vom Bundesamt eingegeben und mutiert, nachdem die nötigen
 
 Überprüfungen vorgenommen worden sind.
-2 ...11
+2 ...10
 
 Art. 7
 
@@ -228,6 +248,34 @@ Archivierung
 
 Die Daten werden von der für ihre technische Bearbeitung zuständigen Stelle während zehn Jahren aufbewahrt und dann vollständig vernichtet, sofern sie nicht dem
 Bundesarchiv übergeben werden müssen. Die anonymisierten Daten, die zu statistischen Zwecken erarbeitet worden sind, dürfen länger aufbewahrt werden.
+
+4
+5
+6
+7
+8
+9
+10
+
+Fassung gemäss Ziff. II 25 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Aufgehoben durch Ziff. I der V vom 29. Juni 1994 (AS 1994 1585).
+
+3
+
+431.903
+
+Statistik
 
 3. Abschnitt: Verwendung und Weitergabe der Daten
 Art. 8
@@ -240,39 +288,12 @@ Unternehmen und Betrieben.
 2 Das Bundesamt kann auf der Grundlage des BUR Stichproben ziehen für statisti-
 
 sche Erhebungen.
-
-6
-7
-8
-9
-10
-11
-
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Aufgehoben durch Ziff. I der V vom 29. Juni 1994 (AS 1994 1585).
-
-3
-
-431.903
-
-Statistik
-
 3 Das BUR dient dem Bundesamt insbesondere zu statistischen Auswertungen über
 
 Unternehmen und Betriebe.
 4 Das Bundesamt kann, um seine statistischen Aufgaben zu erfüllen, für eine befri-
 
-stete Zeit nach Artikel 4 des Bundesstatistikgesetzes12 statistische Informationen mit
-dem BUR-Inhalt ergänzen.
+stete Zeit nach Artikel 4 des Bundesstatistikgesetzes vom 9. Oktober 1992 statistische Informationen mit dem BUR-Inhalt ergänzen.
 Art. 9
 
 Weitergabe der Daten zu statistischen Zwecken
@@ -280,37 +301,61 @@ Weitergabe der Daten zu statistischen Zwecken
 1 Um den in Artikel 2 Absatz 2 Buchstabe a erwähnten Verwaltungseinheiten und
 
 Organen sowie den Kantonen und Gemeinden die Durchführung von statistischen
-Arbeiten zu ermöglichen, kann das Bundesamt nach Artikel 19 des Bundesstatistikgesetzes13 die im BUR registrierten Daten, mit Ausnahme des Umsatzes, bekanntgeben.
+Arbeiten zu ermöglichen, kann das Bundesamt nach Artikel 19 des Bundesstatistikgesetzes vom 9. Oktober 1992 die im BUR registrierten Daten, mit Ausnahme des
+Umsatzes, bekanntgeben.
 2 Das Bundesamt kann Name, Adresse, BUR-Nummer, Art der wirtschaftlichen Tä-
 
-tigkeit, Grössenklasse, Zugehörigkeit zu Produktions- und Planungszonen, Gebäudekoordinaten und die Rechtsform von Unternehmen und Betrieben Amtsstellen und
-Privaten nach Artikel 19 des Bundesstatistikgesetzes bekanntgeben.
-Art. 10
+tigkeit, Grössenklasse, Zugehörigkeit zu Produktions- und Planungszonen, Gebäudekoordinaten, Unternehmensstruktur sowie die Rechtsform von Unternehmen und
+Betrieben, Amtsstellen und Privaten nach Artikel 19 des Bundesstatistikgesetzes
+vom 9. Oktober 1992 bekanntgeben.11
+Art. 1012
 
 Weitergabe der Daten zu anderen Zwecken
 
-1 Das Bundesamt kann Name, Adresse, BUR-Nummer, Art der wirtschaftlichen Tä-
+1 Das Bundesamt kann die BUR-Nummer, die Art der wirtschaftlichen Tätigkeit und
 
-tigkeit, Grössenklasse, Zugehörigkeit zu Produktions- und Planungszonen, Gebäudekoordinaten und Rechtsform von Unternehmen und Betrieben, Amtsstellen und
-Privaten für personenbezogene Zwecke im öffentlichen Interesse weitergeben, wenn:
+die Unternehmensstruktur generell bekannt geben, sofern die Betroffenen dies nicht
+ausdrücklich untersagen.
+2 Es kann ferner Name, Adresse, BUR-Nummer, Art der wirtschaftlichen Tätigkeit,
+
+Grössenklasse, Zugehörigkeit zu Produktions- und Planungszonen, Gebäudekoordinaten, Unternehmensstruktur sowie Rechtsform von Unternehmen und Betrieben,
+Amtsstellen und Privaten für personenbezogene Zwecke im öffentlichen Interesse
+weitergeben, wenn:
+
+11
+12
+
+4
+
 a.
 
 die Daten für solche Arbeiten notwendig sind;
 
 b.
 
-sie nicht zu anderen Zwecken verwendet oder an Dritte weitergegeben werden;
+sie für den gleichen Zweck verwendet und nicht an Dritte weitergegeben
+werden;
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
+Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
+
+Betriebs- und Unternehmensregister
 
 c.
+
+431.903
 
 die organisatorischen und technischen Massnahmen zur Gewährleistung des
 Datenschutzes getroffen worden sind.
 
-2 Die dauerhafte Verwendung dieser Daten sowie die Zugriffsmodalitäten sind im
-Anhang geregelt.
-3 Im übrigen gelten für das Bearbeiten der Daten die Bestimmungen des Bundesge-
+3 Die dauerhafte Verwendung der Daten nach Absatz 2 sowie die Zugriffsmodalitä-
 
-setzes vom 19. Juni 199214 über den Datenschutz.
+ten sind im Anhang geregelt.
+4 Im Übrigen gelten für das Bearbeiten der Daten die Bestimmungen des Bundesge-
+
+setzes vom 19. Juni 199213 über den Datenschutz.
 Art. 11
 
 Zugriffsberechtigte Amtsstellen
@@ -321,22 +366,7 @@ a.
 
 das Bundesamt;
 
-b.15 Staatssekretariat für Wirtschaft (seco);
-12
-13
-14
-15
-
-4
-
-SR 431.01
-SR 431.01
-SR 235.1
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-
-Betriebs- und Unternehmensregister
-
+b.14 Staatssekretariat für Wirtschaft (seco);
 c.
 
 Bundesamt für Ausländerfragen (BFA);
@@ -347,7 +377,7 @@ Bundesamt für Sozialversicherung (BSV);
 
 e.
 
-Bundesamt für Energie (BFE)16;
+Bundesamt für Energie (BFE)15;
 
 f.
 
@@ -361,18 +391,25 @@ h.
 
 regionale und kommunale Arbeitsämter (AA);
 
-431.903
-
-i.17 Eidgenössische Steuerverwaltung (ESTV);
+i.16 Eidgenössische Steuerverwaltung (ESTV);
 k.
 
 ...
 
-1.18 kantonale Landwirtschaftsämter (KLA);
-m.19 Eidgenössische Alkoholverwaltung (EAV).
+1.17 kantonale Landwirtschaftsämter (KLA);
+m.18 Eidgenössische Alkoholverwaltung (EAV).
 2 Folgende Amtsstellen sind für andere Zwecke an das System angeschlossen:
 
-a.20 seco;
+a.19 seco;
+
+13
+14
+15
+16
+17
+18
+19
+
 b.
 
 BFA;
@@ -392,6 +429,24 @@ Bundesamt für Landwirtschaft (BLW);
 f.
 
 Geschäftsstelle des Ernährungsamtes (EA);
+SR 235.1
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Eingefügt durch Ziff. I der V vom 29. Juni 1994, in Kraft seit 1. Aug. 1994
+(AS 1994 1585).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+
+5
+
+431.903
+
+Statistik
 
 g.
 
@@ -401,52 +456,18 @@ h.
 
 AA;
 
-i.21
+i.20
 
 Bundesamt für Veterinärwesen (BVET);
 
-k.22 Institut für Viruskrankheiten und Immunprophylaxe (IVI);
-1.23 KLA;
-m.24 Kantonale Veterinärämter (KVA);
-
-16
-17
-18
-19
-20
-21
-22
-23
-24
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Eingefügt durch Ziff. I der V vom 29. Juni 1994, in Kraft seit 1. Aug. 1994 (AS 1994
-1585).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2274).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2274).
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995
-3502).
-Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995
-3502).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2274).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2274).
-
-5
-
-431.903
-
-Statistik
-
-n.25 EAV;
-o.26 Eidgenössische Zollverwaltung (EZV);
-p.27 Kantonale Ausgleichskassen (KAK);
-q.28 Verbandsausgleichskassen (VAK).
+k.21 Institut für Viruskrankheiten und Immunprophylaxe (IVI);
+1.22 KLA;
+m.23 Kantonale Veterinärämter (KVA);
+n.24 EAV;
+o.25 Eidgenössische Zollverwaltung (EZV);
+p.26 Kantonale Ausgleichskassen (KAK);
+q.27 Verbandsausgleichskassen (VAK);
+r.28 Schweizerische Nationalbank (SNB).
 3 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen
 
 wird im Anhang festgelegt.
@@ -464,6 +485,45 @@ Gebühren
 1 Für die Weitergabe von Daten aus dem BUR erhebt das Bundesamt grundsätzlich
 
 eine Gebühr.
+
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+
+6
+
+Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3502).
+Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995
+(AS 1995 3502).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+
+Betriebs- und Unternehmensregister
+
+431.903
+
 2 Die Weitergabe von Daten aus dem BUR an Bundesstellen und Statistikstellen der
 
 Kantone und Gemeinden sowie an übrige Stellen, die Bundesaufgaben durchführen,
@@ -484,34 +544,7 @@ schungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni
 199231 über den Datenschutz.
 2 Unrichtige Daten sind zu berichtigen.
 
-25
-26
-27
-28
-29
-30
-31
-
-6
-
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2274).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2274).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
-SR 431.09
-SR 235.1
-
-Betriebs- und Unternehmensregister
-
 Art. 1532
-
-431.903
 
 Datensicherheit
 
@@ -522,14 +555,14 @@ Art. 16
 Strafbestimmungen
 
 Die Verletzung der Auskunftspflicht, des Datenschutzes und die Strafverfolgung
-sind im Bundesstatistikgesetz35 geregelt.
+sind im Bundesstatistikgesetz vom 9. Oktober 1992 geregelt.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Dezember 198836 über die Führung eines Betriebs- und
+Die Verordnung vom 12. Dezember 198835 über die Führung eines Betriebs- und
 Unternehmensregisters wird aufgehoben.
 Art. 18
 
@@ -537,17 +570,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
+30
+31
 32
 33
 34
 35
-36
 
+SR 431.09
+SR 235.1
 Fassung gemäss Anhang Ziff. II 11 der Bundesinformatikverordnung vom 23. Febr. 2000,
 in Kraft seit 1. April 2000 (SR 172.010.58).
 SR 235.11
 SR 172.010.58
-SR 431.01
 [AS 1988 2187, 1990 521]
 
 7
@@ -556,141 +591,233 @@ SR 431.01
 
 Statistik
 
-Anhang37
+Anhang36
 (Art. 5, 9, 10)
 
 Inhalt und Zugriff zum BUR
-Abkürzungen und Erklärungen:
-AA
-ALK
-BFA
-BFE
-BFS
-BLW
-BSV
+Abkürzungen und Erklärungen
 BUR-AGR
 BUR-UNT
+BFS
+BFE
+BFA
+seco
+BLW
+BSV
 BUWAL
 BVET
 EA
-EAV
 ESTV
-EZV
 IVI
+SNB
+SUVA
+EAV
+EZV
+AA
 KAA
-KAK
 KAS
 KLA
 KVA
-seco
-SUVA
+KAK
 VAK
+ALK
 1
 2
 3
 4
 5
-6
-37
+36
 
 8
 
-Arbeitsämter (regionale und kommunale)
-Anerkannte Arbeitslosenkassen
-Bundesamt für Ausländerfragen
-Bundesamt für Energie
+Betriebs- und Unternehmensregister des primären Wirtschaftssektors
+Betriebs- und Unternehmensregister der zweiten und dritten Wirtschaftssektoren
 Bundesamt für Statistik
+Bundesamt für Energie
+Bundesamt für Ausländerfragen
+Staatssekretariat für Wirtschaft
 Bundesamt für Landwirtschaft
 Bundesamt für Sozialversicherung
-Betriebs- und Unternehmensregister des primären Wirtschaftssektors
-Betriebs- und Unternehmensregister der zweiten und dritten
-Wirtschaftssektoren
 Bundesamt für Umwelt, Wald und Landschaft
 Bundesamt für Veterinärwesen
 Geschäftsstelle des Ernährungsamtes (EA)
-Eidgenössische Alkoholverwaltung
 Eidgenössische Steuerverwaltung
-Eidgenössische Zollverwaltung
 Institut für Viruskrankheiten und Immunprophylaxe
+Schweizerische Nationalbank
+Schweizerische Unfallversicherungsanstalt
+Eidgenössische Alkoholverwaltung
+Eidgenössische Zollverwaltung
+Arbeitsämter (regionale und kommunale)
 Kantonale Arbeitsämter
-Kantonale Ausgleichskassen
 Statistische Ämter (kantonale und kommunale)
 Kantonale Landwirtschaftsämter
 Kantonale Veterinärämter
-Staatssekretariat für Wirtschaft
-Schweizerische Unfallversicherungsanstalt
+Kantonale Ausgleichskassen
 Verbandsausgleichskassen
+Anerkannte Arbeitslosenkassen
 System AGIS Agrarpolitisches Informationssystem (BLW)
 System SILAK Sicherstellung landwirtschaftlicher Arbeitskräfte in
 Krisenzeiten (EA)
 System AVAM Arbeitsvermittlung und Arbeitsmarktstatistik (seco)
 System ZAR Zentrales Ausländerregister (BFA)
 System Sonderabfälle (BUWAL)
-System Mehrwertsteuer-Register (ESTV)
 
-Fassung gemäss Ziff. II der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000
-1735).
+Fassung gemäss Ziff. II der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
 
 Betriebs- und Unternehmensregister
 
+6
 7
 8
+X
+F
 –
 A
 B
 C
 D
-F
-X
 
 431.903
 
+System Mehrwertsteuer-Register (ESTV)
 System STOLIS (ESTV)
 System ASAL Auszahlungssystem der Arbeitslosenkassen (seco)
+Obligatorischer Inhalt
+Fakultativer Inhalt
 Kein Inhalt
 Direktzugriff, sichten und Mutationsmeldungen möglich
 Direktzugriff, sichten und erfassen von Mutationen
 Zugriff via gemeinsamen Schlüssel (BUR-Nummer)
 Zugriff auf andere Formen (Listen, Kopien und Datenträger)
-Fakultativer Inhalt
-Obligatorischer Inhalt
 
 9
 
-Inhalt
-BURAGR
+EAV
+
+EZV
 
 10
 
+B
+B
+
+B
+
+F
+
+X
+
+X
+
+B
+
+A,D
+
+A,D
+
+A,D
+
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A,D D
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A,D D
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A,D D
+A,D
+A,D
+
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A,D D
+A,D
+A,D A,D
+
+A,D
+
+431.903
+
+A,C
+A,C
+A,C
+
+A,C
+
+A,C
+A,C
+
+KVA ESTV SUVA ALK
+
+4
+
+BFA
+
+F
+
+BVET IVI
+
+1,2,3,4,6,8 B
+1,2,3,4,6,8 B
+1,2,3,4,6,8 B
+4
+B
+
+AA
+
+X
+X
+X
+F
+
+KAS
+
+1,2,3,4,6,8 B
+4
+B
+
+KAA KLA
+
+X
+X
+
+seco
+
+1,2,3,4,6,8 A,D A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A,D D
+1,2,3,4,6,8 B
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A,D D
+
+BLW EA
+
+X
+X
+
+BFS
+
 BUR-Nummer
-X
-Name und Adresse des X
-Unternehmens
+Name und Adresse des Unternehmens
 Gemeindenummer
-X
-X
-Zahl der beschäftigten
-Personen nach Geschlecht
-sowie Voll- und
+Zahl der beschäftigten Personen
+nach Geschlecht sowie Voll- und
 Teilzeitbeschäftigung
-Art der wirtschaftlichen X
-Tätigkeit
+Art der wirtschaftlichen Tätigkeit
 Rechtsform
-X
-Datum der Aufnahme in X
-das BUR
-Datum des Eintrags bzw. F
-der Löschung im
-Handelsregister
-Datum des
-F
-Bekanntwerdens der
-Schliessung eines
-Unternehmens oder
-Betriebes
-Grundkapital der
-F
-Aktiengesellschaften
+Datum der Aufnahme in das BUR
+Datum des Eintrags bzw. der
+Löschung im Handelsregister
+Datum des Bekanntwerdens der
+Schliessung eines Unternehmens
+oder Betriebes
+Grundkapital der Aktiengesellschaften
+Für die Landwirtschaftsbetriebe:
+die Zahl der Grossvieheinheiten,
+Angaben über die Bodennutzung,
+den Beruf und das Alter des
+Betriebsleiters
+Für die öffentlichen Forstbetriebe:
+Angaben über die Waldfläche und
+die Holzabgaben
+
+Benutzer
+
+Inhalt
+Austausch
+BUR-AGR mit anderen
+Systemen
 
 Zugriffsart und Inhalt
 
@@ -699,461 +826,134 @@ Zugriffsart und Inhalt
 Statistik
 
 B
-
-B
-
-4
-
-A,D
-
-A,D
-A,D
-
-1,2,3,4,6,8 B
 1,2,3,4,6,8 B
 B
-
-A,D
-
-1,2,3,4,6,8 B
-
-4
-
-A,D
-
-1,2,3,4,6,8 B
-4
-B
-
-BLW
-
-A,D
-A,D
-
-BFS
-
-Benutzer
-
-1,2,3,4,6,8 A,D
-1,2,3,4,6,8 B
-
-Austausch
-mit anderen
-Systemen
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-EA
-
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
-seco
-
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
-KAA
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-KLA
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-KAS
-
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
-AA
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-BVET IVI
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-BFA
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-EAV
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-EZV
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-KVA
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-ESTV
-
-D
-D
-
-D
-
-D
-
-D
-D
-
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
-SUVA ALK
-
-431.903
-
-Inhalt
-BURAGR
+1,2,3,4,8 B
+
+F
+F
+F
+F
 
 11
-
-Für die
-X
-Landwirtschaftsbetriebe:
-die Zahl der
-Grossvieheinheiten,
-Angaben über die Bodennutzung, den Beruf und
-das Alter des Betriebsleiters
-Für die öffentlichen
-X
-Forstbetriebe: Angaben
-über die Waldfläche und
-die Holzabgaben
-Telefonnummer
-F
-Gebäudekoordinaten
-F
-Zugehörigkeit zu ProF
-duktions- und Planungszonen
-Umsatz
-F
-Kennzeichen und
-F
-Zusatzdaten für die
-Führung und Benützung
-des Registers
-
-Zugriffsart und Inhalt
-
-A,D
-A,D
-A,D
-
-A,D
-
-B
-B
-
-1,2,3,4,8
-
-BLW
-
-B
-B
-B
-
-B
-
-B
-
-BFS
-
-Benutzer
 
 1
 1
 1,2
 
-Austausch
-mit anderen
-Systemen
+F
+F
+F
 
-Betriebs- und Unternehmensregister
+Telefonnummer
+Gebäudekoordinaten
+Zugehörigkeit zu Produktions- und
+Planungszonen
+Institutioneller Sektor
+Struktur der Unternehmen
+Umsatz
+Kennzeichen und Zusatzdaten für
+die Führung und Benützung des
+Registers
 
-A,D
+B
+B
+B
 
-A,D
+BFS
 
-EA
-
-A,C
-
-seco
-
-A,C
-
-A,C
-
-KAA
-
-A,D
+KAS
 
 A,D
 D
-A,D
+D
+A,D D
 
-KLA
+BVET IVI
 
-A,D
+BFA
 
-A,D
-A,D
-A,D
+EZV
 
-KAS
+KVA ESTV SUVA ALK
+
+A,D A,D A,D A, D
+D
+D
+D
+D
+A,D A,D A,D A, D
+
+EAV
 
 A,C
 
 AA
 
-A,D
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A, D D
 
-A,D
+A,D A,D
 D
 A,D
+A,C A,D A,D
 
-A,D
-
-D
-D
-
-BVET IVI
-
-A,D
-
-BFA
-
-A,D
-
-A,D
-D
-A,D
-
-EAV
-
-A,D
-
-A,D
-D
-A,D
-
-EZV
-
-A,D
-
-A,D
-D
-A,D
-
-KVA
+KAA KLA
 
 A,C
 
-SUVA ALK
-
-A, D D
-
-A, D
-D
-A, D
-
-ESTV
+seco
 
 431.903
 
+A,D A,D A,C A,C A,D A,D A,C A,D A,D A,D A,D A,D A,D A, D D
+
+A,D
+A,D
+A,D A,D
+
+BLW EA
+
+Benutzer
+
 Inhalt
-BURUNT
-
-12
-
-BUR-Nummer
-X
-Name und Adresse des
-X
-Unternehmens
-Gemeindenummer
-X
-Zahl der beschäftigten PerX
-sonen nach Geschlecht sowie
-Voll- und Teilzeitbeschäftigung
-Art der wirtschaftlichen
-X
-Tätigkeit
-Rechtsform
-X
-Datum der Aufnahme in das
-X
-BUR
-Datum des Eintrags bzw. der X
-Löschung im Handelsregister
-Datum des Bekanntwerdens
-X
-der Schliessung eines
-Unternehmens oder Betriebes
-Grundkapital der
-X
-Aktiengesellschaften
-Für die Landwirtschafts–
-betriebe: die Zahl der Grossvieheinheiten, Angaben über
-die Bodennutzung, den Beruf
-und das Alter des
-Betriebsleiters
+Austausch
+BUR-AGR mit anderen
+Systemen
 
 Zugriffsart und Inhalt
 
-2. BUR-UNT
+Betriebs- und Unternehmensregister
 
-Statistik
-
-B
+12
 
 B
 
 4
-
-A,C
-A,C
-
-3,4,5,6,7,8 B
-3,4,5,6,7,8 B
 B
 
-A,C
+B
+A,D
 
+A,D
+
+A,C A,D A
+A,C A,D A
+
+3,4,5,6,7,8 B
 3,4,5,6,7,8 B
 
 4
 
-A,C
+A,C A,D A
+
+3,4,5,6,7,8 B
+
+BSV
+
+A,C A,D A
+A,D
+
+BFA
 
 3,4,5,6,7,8 B
 4
@@ -1161,8 +961,8 @@ B
 
 seco
 
-A,C
-A,C
+A,C A,D A
+A,C A,D A
 
 BFS
 
@@ -1171,38 +971,42 @@ Benutzer
 3,4,5,6,7,8 A
 3,4,5,6,7,8 B
 
+Inhalt
 Austausch
-mit anderen
+BUR-UNT mit anderen
 Systemen
 
-A,D
+BUR-Nummer
+X
+Name und Adresse des
+X
+Unternehmens
+Gemeindenummer
+X
+Zahl der beschäftigten
+X
+Personen nach Geschlecht
+sowie Voll- und Teilzeitbeschäftigung
+Art der wirtschaftlichen
+X
+Tätigkeit
+Rechtsform
+X
+Datum der Aufnahme in das X
+BUR
+Datum des Eintrags bzw.
+X
+der Löschung im Handelsregister
+Datum des Bekanntwerdens X
+der Schliessung eines Unternehmens oder Betriebes
+Grundkapital der Aktienge- X
+sellschaften
 
-A,D
+Zugriffsart und Inhalt
 
-A,D
-A,D
+2. BUR-UNT
 
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-BFA
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-BSV
+Statistik
 
 A
 A
@@ -1236,229 +1040,158 @@ D
 D
 D
 
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
-SUVA KAA
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-KAS
-
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
 AA
 
-A,D
-A,D
+ESTV BVET IVI
+
+KAK VAK ALK
+
+SNB
+
+EAV
 
 A,D
 
 A,D
 
 A,D
-A,D
 
-ESTV
-
-A,D
-A,D
+A.D
 
 A,D
 
-A,D
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C A,D
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C A,D
 
-A,D
-A,D
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C A,D
 
-A,D
-A,D
-
-A,D
-
-A,D
-
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C A,D
 A,D
 A,D
 
-BVET IVI
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C A,D
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C A,D
 
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-KAK
-
-A,D
-A,D
-
-A,D
-
-A,D
-
-A,D
-A,D
-
-VAK
-
-A,C
-A,C
-
-A,C
-
-A,C
-
-A,C
-A,C
-
-ALK
+SUVA KAA KAS
 
 431.903
 
-Inhalt
-BURUNT
-
 13
-
-Für die öffentlichen Forstbetriebe: Angaben über die
-Waldfläche und die Holzabgaben
-Telefonnummer
-F
-Gebäudekoordinaten
-F
-Zugehörigkeit zu Produktions- F
-und Planungszonen
-Umsatz
-F
-Finanzielle
-F
-Mehrheitsbeteiligungen in
-Prozent an anderen
-Unternehmen
-Kennzeichen und Zusatzdaten F
-für die Führung und Benützung
-des Registers
-
-Zugriffsart und Inhalt
-
-Betriebs- und Unternehmensregister
-
-B
-B
-
-B
-B
-B
 
 BFS
 
+BFA
+
+BSV
+
+A,C A,D A
 A,C
+
+A,C A,D A
+
+B
+B
+3,4,5,6,7,8 B
+8
+B
+B
+B
+
+3,4,5,6,7,8 B
+
+A
+
+A
+
+SUVA KAA KAS
+
+AA
+
+ESTV BVET IVI
+
+KAK VAK ALK
+
+SNB
+
+EAV
+
+431.903
+
+A
+
+A
+
+D
+
+D
+
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C
+
+A,C A,D A,C A,D A,D A,D A,D A,D A,C A,C
+A,D
+
+A,D
+
+A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D
+A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D A,D
+A,D
+D
+D
+A,D
+
+BUWAL BFE
+
+A,D A,D A,D A,D
+A,D A,D A,D A,D
 
 seco
 
 Benutzer
 
 3,4,5,6,7,8 B
+B
+B
+B
 
+Inhalt
 Austausch
-mit anderen
+BUR-UNT mit anderen
 Systemen
 
-A,D
+Für die Landwirtschaftsbe- –
+triebe: die Zahl der Grossvieheinheiten, Angaben
+über die Bodennutzung,
+den Beruf und das Alter
+des Betriebsleiters
+Für die öffentlichen Forst- –
+betriebe: Angaben über die
+Waldfläche und die Holzabgaben
+Telefonnummer
+F
+Elektronische Adresse
+F
+Gebäudekoordinaten
+F
+Zugehörigkeit zu ProdukF
+tions- und Planungszonen
+Zahl der Lehrlinge
+F
+Institutioneller Sektor
+F
+Struktur der Unternehmen F
+Internationale Verflechtung F
+Umsatz
+F
+Finanzielle Mehrheitsbeteili- F
+gungen in Prozent an
+anderen Unternehmen
+Kennzeichen und ZusatzF
+daten für die Führung und
+Benützung des Registers
 
-BFA
+Zugriffsart und Inhalt
 
-A
-
-BSV
-
-A
-
-A
-
-BUWAL BFE
-
-D
-
-A,C
-
-SUVA KAA
-
-A,D
-
-A,D
-A,D
-A,D
-
-KAS
-
-A,C
-
-AA
-
-A,D
-
-ESTV
-
-A,D
-
-D
-
-A,D
-
-D
-
-BVET IVI
-
-A,D
-
-KAK
-
-A,D
-
-VAK
-
-A,C
-
-ALK
-
-431.903
+Betriebs- und Unternehmensregister
 
 14
 
