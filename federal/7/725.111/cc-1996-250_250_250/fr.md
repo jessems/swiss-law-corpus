@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/250_250_250"
 title: "Ordonnance du 18 décembre 1995 sur les routes nationales (ORN)"
 short: "ORN"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/250_250_250/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-250_250_250-20020601-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/250_250_250/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-250_250_250-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ sur les routes nationales
 du 18 décembre 1995 (Etat le 4 juin 2002)
 
 Le Conseil fédéral suisse,
-vu les articles 7, 2e alinéa, 21, 2e alinéa, 41, 2e alinéa, 44, 2e alinéa, et 60
+vu les art. 7, 2e al. 2, 21, al. 2, 41, al. 2, 44, al. 2, et 60
 de la loi fédérale du 8 mars 19601 sur les routes nationales (LRN);
-vu les articles 7 à 11 et 38 de la loi fédérale du 22 mars 19852 concernant
+vu les art. 7 à 11 et 38 de la loi fédérale du 22 mars 19852 concernant
 l’utilisation du produit des droits d’entrée sur les carburants,
 arrête:
 
@@ -46,10 +46,10 @@ d’une route existante.
 res qui servent à maintenir en bon état la route et ses installations techniques en tant
 qu’ouvrage construit.
 3 Par exploitation, on entend l’entretien courant et les services de protection (lutte
+
 contre les incendies, les hydrocarbures et la pollution par les matières chimiques ou
 radioactives), soit toutes les mesures qui servent à assurer la sécurité ainsi que le bon
 fonctionnement de la route et de ses installations techniques.
-
 Art. 3
 
 Parties intégrantes des routes nationales
@@ -144,19 +144,19 @@ au ravitaillement, à la restauration et à l’hébergement ainsi que les place
 
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999 (RO 2000 345).
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999 (RO 2000 345).
-Introduite par le ch. I de l'O du 8 mai 2002 (RO 2002 1177).
-Introduite par le ch. I de l'O du 8 mai 2002 (RO 2002 1177).
+Introduite par le ch. I de l’O du 8 mai 2002 (RO 2002 1177).
+Introduite par le ch. I de l’O du 8 mai 2002 (RO 2002 1177).
 
 Routes nationales - O
 
 725.111
 
 destinés au ravitaillement, à la restauration et à l’hébergement peuvent être construits séparément ou rattachés les uns aux autres.7
-2 Les stations-service comprendront suffisamment de postes distribuant les carbu-
-
-rants usuels. Elles fourniront les types d’huile les plus courantes. Les installations
-annexes seront équipées de toilettes et de cabines téléphoniques publiques, accessibles aux handicapés. Les stations-service, les toilettes et les téléphones seront ouverts au public 24 heures sur 24.
+2 Les stations-service comprendront suffisamment de postes distribuant les carburants usuels. Elles fourniront les types d’huile les plus courantes. Les installations
+annexes seront équipées de toilettes et de cabines téléphoniques publiques, accessibles aux handicapés. Les stations-service, les toilettes et les téléphones seront
+ouverts au public 24 heures sur 24.
 3 De par leur aménagement et les prestations offertes, les établissements destinés au
+
 ravitaillement, à la restauration et à l’hébergement doivent répondre aux besoins des
 usagers de la route. Il est interdit d’y vendre ou d’y servir de l’alcool.
 4 Après consultation des cantons, le Département fédéral de l’environnement, des
@@ -174,22 +174,27 @@ Aires de repos
 
 pause de courte durée.
 2 Moyennant l’autorisation du canton, les installations destinées au ravitaillement et
+
 à la restauration, telles que kiosques, véhicules des marchands ambulants ou stands
 de vente, peuvent être dressées sur les aires de repos. Les autorisations sont délivrées pour une durée maximale de cinq ans.
 3 Les installations ne doivent pas être fixées au sol. Chaque soir, elles doivent quitter
-l’aire de repos; le canton peut, dans les cas où les circonstances le justifient, autoriser des exceptions.
-4 De par leur aménagement et les prestations offertes, les installations doivent répondre aux besoins des usagers de la route. Il est interdit d’y vendre ou d’y servir de
-l’alcool.
-5 Les cantons déterminent, en accord avec l’Office fédéral des routes (office), quelles
-aires de repos sont appropriées pour ce genre d’installations. Il est interdit de poser
-le long de la chaussée des panneaux signalant ces possibilités de restauration.
 
+l’aire de repos; le canton peut, dans les cas où les circonstances le justifient, autoriser des exceptions.
+4 De
+
+par leur aménagement et les prestations offertes, les installations doivent
+répondre aux besoins des usagers de la route. Il est interdit d’y vendre ou d’y servir
+de l’alcool.
+5 Les cantons déterminent, en accord avec l’Office fédéral des routes (office), quel-
+
+les aires de repos sont appropriées pour ce genre d’installations. Il est interdit de
+poser le long de la chaussée des panneaux signalant ces possibilités de restauration.
 Art. 5
 
 Signalisation des chantiers
 
-Les chantiers doivent être signalés. En outre, les dispositions de l’ordonnance du 5
-septembre 197910 sur la signalisation routière sont applicables (OSR).
+Les chantiers doivent être signalés. En outre, les dispositions de l’ordonnance du
+5 septembre 197910 sur la signalisation routière sont applicables (OSR).
 
 7
 8
@@ -245,7 +250,7 @@ routes nationales dans les agglomérations:
 
 2 Pour les jonctions et les bifurcations, la distance entre l’alignement et la chaussée
 
-doit, en règle générale, être fixée d’après le 1er alinéa.
+doit, en règle générale, être fixée d’après l’al. 1.
 3 Lorsque les circonstances l’exigent, des distances peuvent être fixées en dérogation
 à ces dispositions et les alignements peuvent être limités verticalement.
 
@@ -300,10 +305,9 @@ Routes nationales - O
 
 725.111
 
-2 Si le tracé général d’une route nationale n’est pas encore fixé ou si plusieurs va-
+2 Si le tracé général d’une route nationale n’est pas encore fixé ou si plusieurs
 
-riantes du tracé sont à l’examen, les zones réservées seront élargies en conséquence
-ou déterminées pour chaque variante.
+variantes du tracé sont à l’examen, les zones réservées seront élargies en conséquence ou déterminées pour chaque variante.
 Art. 9
 
 Effets
@@ -394,11 +398,11 @@ de la sauvegarde des intérêts archéologiques.13
 
 projet.
 3 Si au cours de l’élaboration du projet définitif, on constate que les coûts dépassent
-
 ceux du projet général de plus de 10 %, sans le renchérissement, ces augmentations
 doivent être soumises à la décision du Conseil fédéral. Dans le cas des projets de
 moins de 100 millions de francs, les dépassements de coûts de plus de 10 millions
 de francs, sans le renchérissement, doivent être approuvés par le Conseil fédéral.14
+
 Art. 1315
 
 Projet définitif
@@ -488,8 +492,8 @@ tableau des droits expropriés;
 m. documents relatifs à d’autres autorisations relevant de la compétence de la
 Confédération.
 2 Le département vérifie dans un délai de dix jours si le dossier est complet, puis le
-transmet au canton pour avis et mise à l’enquête.
 
+transmet au canton pour avis et mise à l’enquête.
 Art. 13b17
 
 Piquetage
@@ -497,8 +501,7 @@ Piquetage
 Les prescriptions suivantes s’appliquent au piquetage visé à l’art. 27a LRN:
 a.
 
-le périmètre du terrain à acquérir doit être marqué ainsi que toutes les surfaces rattachées à ce terrain qui sont nécessaires aux mesures de compensation
-écologiques;
+le périmètre du terrain à acquérir doit être marqué ainsi que toutes les surfaces rattachées à ce terrain qui sont nécessaires aux mesures de compensation écologiques;
 
 b.
 
@@ -521,22 +524,22 @@ Art. 14
 
 Projet de détail
 
-1 L’office détermine les éléments de l’ouvrage pour lesquels un projet de détail de-
+1 L’office détermine les
 
-vra lui être soumis pour approbation.
+éléments de l’ouvrage pour lesquels un projet de détail
+devra lui être soumis pour approbation.
 2 Le canton peut confier l’examen des projets de détail à des ingénieurs de contrôle.
 Cet examen ne constitue toutefois pas une réception de l’ouvrage et ne décharge pas
 l’auteur du projet de ses responsabilités.19
 
 Art. 15
 
-Etude de l’impact sur l’environnement et réception écologique des
-ouvrages20
+Etude de l’impact sur l’environnement et réception écologique
+des ouvrages20
 
 1 Au cours de la planification et de l’établissement des projets, l’impact sur
-l’environnement est examiné en plusieurs étapes selon le chiffre 11.1 de l’annexe de
+l’environnement est examiné en plusieurs étapes selon le ch. 11.1 de l’annexe de
 l’ordonnance du 19 octobre 198821 relative à l’étude de l’impact sur l’environnement (OEIE).
-
 17
 18
 19
@@ -569,13 +572,13 @@ Art. 15a24
 Coûts
 
 1 L’office fixe pour chaque étape du projet la manière de déterminer les coûts.
-2 Il convient d’évaluer les coûts et les avantages du projet général et du projet défi-
-
-nitif ainsi que de présenter séparément les coûts de construction, d’entretien et d’exploitation. Cela s’applique également aux mesures qui se fondent sur le droit matériel en dehors des normes de construction routière.
+2 Il convient d’évaluer les coûts et les avantages du projet général et du projet définitif ainsi que de présenter séparément les coûts de construction, d’entretien et d’exploitation. Cela s’applique également aux mesures qui se fondent sur le droit matériel en dehors des normes de construction routière.
 3 L’autorité compétente répertorie, à chaque étape du projet, les revendications de
+
 tiers exigeant des modifications du projet et les évalue du point de vue technique et
 écologique ainsi que du point de vue des coûts et des avantages.
 4 Le canton adapte les indications aux coûts du projet définitif après d’éventuelles
+
 modifications résultant des décisions prises à la suite d’oppositions ou de recours.
 5 L’office édicte des instructions en accord avec l’Administration fédérale des finan-
 
@@ -588,7 +591,6 @@ Délais
 
 département soumet le projet général au Conseil fédéral pour décision.
 2 Le département approuve le projet définitif dans les six mois qui suivent la clôture
-
 de la procédure d’instruction. Il informe les parties de la clôture de cette procédure
 d’instruction.25
 3 L’office statue sur les projets de détail dans les deux mois suivant l’envoi de tous
@@ -678,12 +680,15 @@ Expropriation
 
 Art. 23
 1 Si le terrain est acquis par voie d’expropriation, le département transmet les plans
+
 approuvés au président de la commission d’estimation compétente.27 Ils ont valeur
-de plans d’ouvrage au sens de l’article 27, 1er alinéa, de la loi du 20 juin 1930 sur
-l’expropriation28 . En outre, le plan d’expropriation et les tableaux des droits expropriés prévus à l’article 27, 2e alinéa, de ladite loi doivent également être remis au
-président.
-2 La mise à l’enquête prévue par la loi sur l’expropriation a pour seul but de permettre aux expropriés de faire valoir leurs prétentions à une indemnité.
+de plans d’ouvrage au sens de l’art. 27, al. 1, de la loi du 20 juin 1930 sur
+l’expropriation28. En outre, le plan d’expropriation et les tableaux des droits expropriés prévus à l’art. 27, al. 2, de ladite loi doivent également être remis au président.
+2 La mise à l’enquête prévue par la loi sur l’expropriation a pour seul but de permet-
+
+tre aux expropriés de faire valoir leurs prétentions à une indemnité.
 3 Si, après la mise à l’enquête prévue par la loi sur l’expropriation, il est nécessaire
+
 de disposer, à titre définitif ou temporaire, de terrains ou de parcelles supplémentaires pour la construction des routes et pour des installations, des décharges de matériaux ou des travaux d’adaptation, il ne sera procédé à une nouvelle mise à l’enquête
 que si l’extension touche les droits de tiers et si les intéressés ne peuvent pas s’entendre à l’amiable.
 
@@ -694,9 +699,9 @@ Taxes
 Art. 24
 1 Des émoluments calculés sur les taux des tarifs cantonaux du registre foncier peu-
 
-vent être prélevés pour la constitution des droits réels nécessités par les remembrements dans le périmètre des routes nationales. Par contre, des émoluments ne peuvent être prélevés pour les inscriptions au registre foncier (art. 954 CC29), à moins
-que celles-ci résultent de la construction routière ou concernent des exploitations
-non agricoles.
+vent être prélevés pour la constitution des droits réels nécessités par les remembrements dans le périmètre des routes nationales. Par contre, des émoluments ne
+peuvent être prélevés pour les inscriptions au registre foncier (art. 954 CC29), à
+moins que celles-ci résultent de la construction routière ou concernent des exploitations non agricoles.
 2 Les dispositions du droit fédéral sur les émoluments et les indemnités dans la pro-
 
 cédure d’expropriation s’appliquent aux émoluments perçus pour les opérations du
@@ -709,6 +714,7 @@ Art. 24a31
 Programme de construction annuel
 
 Le département fixe le programme de construction annuel.
+
 27
 28
 29
@@ -732,10 +738,10 @@ Art. 25
 
 Début et avancement des travaux
 
-1 Les travaux ne peuvent débuter que lorsque l’office a donné les approbations né-
+1 Les travaux ne peuvent débuter que lorsque l’office a donné les approbations
 
-cessaires au projet, y compris aux éventuelles conventions avec des tiers, ainsi qu’à
-l’adjudication.32
+nécessaires au projet, y compris aux éventuelles conventions avec des tiers, ainsi
+qu’à l’adjudication.32
 2 L’office est informé périodiquement de l’état des travaux par les cantons. Il pourra
 définir la forme et le contenu du rapport dans des directives.
 
@@ -772,14 +778,14 @@ Réaménagements
 
 Art. 28
 
-Réaménagements des routes et mesures relevant de la technique du
-trafic
+Réaménagements des routes et mesures relevant de la technique
+du trafic
 
 1 Les dispositions régissant l’établissement et l’approbation des projets généraux et
+
 des projets définitifs ainsi que la construction des routes nationales, s’appliquent aux
 réaménagements des routes nationales.
 2 Les dispositions de l’OSR35 sont applicables aux mesures relevant de la technique
-
 du trafic, telles que l’installation, la modification ou la suppression de marquages et
 de signalisations. Les interventions importantes, exception faite des mesures provi-
 
@@ -805,9 +811,8 @@ Art. 29
 
 Ouvrages de tiers situés entre les alignements
 
-1 Les ouvrages projetés entre les alignements doivent
+1 Les ouvrages projetés entre les alignements doivent être autorisés, pour autant
 
-être autorisés, pour autant
 qu’ils ne portent pas atteinte à la sécurité du trafic, à l’affectation de l’ouvrage et à
 un élargissement futur de la route. C’est notamment le cas pour:
 a.
@@ -824,12 +829,13 @@ c.
 
 les remaniements de terrains tels que l’exploitation de gravières.
 
-2 Sous réserve des articles 34 et 35, les autorités désignées par les cantons statuent
+2 Sous réserve des art. 34 et 35, les autorités désignées par les cantons statuent sur
 
-sur les demandes d’autorisation. L’autorisation doit être approuvée par l’office.36
+les demandes d’autorisation. L’autorisation doit être approuvée par l’office.36
 3 L’autorité octroyant l’autorisation veille à ce que les mesures nécessaires soient
 mises en œuvre pour garantir la sécurité de la circulation sur la route nationale et
-écarter tout danger pour les personnes et les biens. Les frais sont à la charge du requérant.
+écarter tout danger pour les personnes et les biens. Les frais sont à la charge du
+requérant.
 
 Art. 30
 
@@ -871,7 +877,8 @@ Art. 32
 Construction routière touchant les intérêts de services fédéraux
 
 Si la construction des routes nationales touche des ouvrages ou des compétences
-d’autres services fédéraux et si des différends surviennent entre les départements intéressés quant à l’approbation des projets définitifs, le Conseil fédéral statue.
+d’autres services fédéraux et si des différends surviennent entre les départements
+intéressés quant à l’approbation des projets définitifs, le Conseil fédéral statue.
 Art. 33
 
 Construction routière touchant les intérêts d’entreprises de transports
@@ -895,7 +902,8 @@ intéressés après avoir consulté le canton concerné. A défaut d’un accord
 fédéral statue.
 Art. 35
 
-Projets de construction d’entreprises de transports touchant les routes nationales
+Projets de construction d’entreprises de transports touchant
+les routes nationales
 
 Pour les entreprises de transports publics qui projettent de construire ou de remanier
 le terrain dans les zones réservées, à l’intérieur des alignements ou encore à proximité des routes nationales, la procédure d’approbation des plans sera appliquée
@@ -915,8 +923,9 @@ Construction et entretien des ouvrages d’intersection
 Avant d’entreprendre des travaux, il y a lieu de régler par des accords les aspects
 techniques de la construction et de l’entretien des ouvrages, des aménagements et
 des installations servant aux croisements de routes nationales avec les voies de
-communication d’entreprises de transports publics. D’entente avec l’office, les autorités de surveillance des entreprises de transports publics régleront les litiges quant
-à la nécessité d’exécuter des travaux ou de prendre des mesures de sécurité.
+communication d’entreprises de transports publics. D’entente avec l’office, les
+autorités de surveillance des entreprises de transports publics régleront les litiges
+quant à la nécessité d’exécuter des travaux ou de prendre des mesures de sécurité.
 
 Chapitre 6
 
@@ -1066,8 +1075,8 @@ b.40 lorsque la valeur du marché de fournitures et de services est supérieure 
 égale à 248 950 francs.
 3 Les autres marchés peuvent faire l’objet d’une adjudication de gré à gré.
 4 Le marché est adjugé au soumissionnaire ayant présenté l’offre la plus avantageuse
-économiquement.
 
+économiquement.
 Art. 46
 
 Droit applicable
@@ -1127,7 +1136,8 @@ concernent l’entretien et l’exploitation sont calculés à partir des indica
 a.
 
 Charges:
-1. entretien: les longueurs des sections du réseau achevé pondérées en tenant compte des classes de routes, ponts et tunnels, par habitant;
+1. entretien: les longueurs des sections du réseau achevé pondérées en
+tenant compte des classes de routes, ponts et tunnels, par habitant;
 2. exploitation: les frais d’exploitation escomptés pour l’année qui précède le réexamen périodique des taux, par habitant;
 
 b.
@@ -1183,7 +1193,7 @@ Entretien
 
 a.
 
-des parties intégrantes des routes nationales énumérées à l’article 3, à l’exception des installations annexes;
+des parties intégrantes des routes nationales énumérées à l’art. 3, à l’exception des installations annexes;
 
 b.
 
@@ -1192,9 +1202,13 @@ ouvrages de consolidation du terrain, les talus, les croisements avec d’autres
 voies de communication et conduites, les chemins et accès servant aux travaux d’entretien, les fossés, les systèmes de drainage, les aménagements de
 ruisseaux et de rivières, quel que soit leur propriétaire.
 
-2 Si les installations telles que conduites, canaux, fossés, séparateurs d’huile et ouvrages de consolidation du terrain sont utilisées également par des tiers, les frais seront répartis en fonction de l’intérêt des parties concernées. Les accords nécessaires
-requièrent l’approbation de l’office.
-3 Après consultation des cantons, l’office fixe dans chaque cas d’espèce les frais imputables.
+2 Si
+
+les installations telles que conduites, canaux, fossés, séparateurs d’huile et
+ouvrages de consolidation du terrain sont utilisées également par des tiers, les frais
+seront répartis en fonction de l’intérêt des parties concernées. Les accords nécessaires requièrent l’approbation de l’office.
+3 Après consultation des cantons, l’office fixe dans chaque cas d’espèce les frais
+imputables.
 
 Art. 5243
 
@@ -1226,10 +1240,11 @@ un décompte basé sur des principes uniformes de gestion, qui sera bouclé une 
 par an au moins.
 2 Les cantons opèrent les investissements d’acquisitions initiales et de remplacement
 des véhicules, machines et appareils nécessaires à l’exploitation. Il s’agit en particulier des camions, des fourgons-pompe (accessoires inclus), des véhicules spéciaux,
-des voitures, des véhicules utilitaires pour l’entretien hivernal, des engins de nettoyage, ainsi que, le cas échéant, des équipements d’intervention spéciaux. Ces investissements sont remboursés par des amortissements annuels inscrits au décompte
-d’exploitation. Dans les cas dûment justifiés, notamment lorsqu’il y va de la sécurité
-de l’exploitation, l’office peut, d’entente avec l’Administration fédérale des finances, financer d’avance l’acquisition de véhicules, machines et appareils; en pareil
-
+des voitures, des véhicules utilitaires pour l’entretien hivernal, des engins de nettoyage, ainsi que, le cas échéant, des équipements d’intervention spéciaux. Ces
+investissements sont remboursés par des amortissements annuels inscrits au
+décompte d’exploitation. Dans les cas dûment justifiés, notamment lorsqu’il y va de
+la sécurité de l’exploitation, l’office peut, d’entente avec l’Administration fédérale
+des finances, financer d’avance l’acquisition de véhicules, machines et appareils; en
 43
 
 18
@@ -1240,8 +1255,8 @@ Routes nationales - O
 
 725.111
 
-cas, les amortissements annuels doivent être déduits des frais donnant droit à une
-participation fédérale.
+pareil cas, les amortissements annuels doivent être déduits des frais donnant droit à
+une participation fédérale.
 Art. 54
 
 Paiement
@@ -1253,7 +1268,9 @@ s’agissant de l’exploitation, lors de l’établissement des frais.
 2 Concernant le paiement des participations aux frais de construction et d’entretien,
 
 le service cantonal compétent établit les ordonnances et transmet directement l’ordre
-à l’office de paiement. A cet effet, la Confédération accrédite le service cantonal auprès d’un institut bancaire à désigner. La Banque nationale couvre aussitôt les dépenses bancaires et les impute, par des opérations de virement, à l’Administration
+à l’office de paiement. A cet effet, la Confédération accrédite le service cantonal
+auprès d’un institut bancaire à désigner. La Banque nationale couvre aussitôt les
+dépenses bancaires et les impute, par des opérations de virement, à l’Administration
 fédérale des finances (services de caisse et de comptabilité). La Confédération ne
 prend pas à sa charge les frais de banque ou les intérêts résultant des opérations de
 paiement.
@@ -1263,13 +1280,9 @@ final est effectué dans l’année suivante sur la base des décomptes d’expl
 services cantonaux établissent les ordonnances de paiement nécessaires pour les
 paiements finals. L’indemnisation des services de protection s’effectue à la fin du
 premier semestre sur la base des ordonnances de dépenses établies par les cantons.
-4 Dans
-certains cas, l’office peut également autoriser, d’entente
-l’Administration fédérale des finances, d’autres modes de paiement.
+4 Dans certains cas, l’office peut également autoriser, d’entente avec l’Administration fédérale des finances, d’autres modes de paiement.
 
 Art. 55
-
-avec
 
 Exigences
 
@@ -1299,19 +1312,18 @@ Travaux publics
 
 Mesures préparatoires
 
-Dans les limites de l’article 15 de la loi fédérale du 20 juin 1930 sur
-l’expropriation44, les organes compétents pour établir les plans et les projets des
-routes nationales, de même que pour construire, entretenir et exploiter lesdites routes
-sont autorisés à visiter les lieux et à effectuer les relevés, les sondages, les piquetages et les mesurages du terrain nécessaires.
+Dans les limites de l’art. 15 de la loi fédérale du 20 juin 1930 sur l’expropriation44,
+les organes compétents pour établir les plans et les projets des routes nationales, de
+même que pour construire, entretenir et exploiter lesdites routes sont autorisés à
+visiter les lieux et à effectuer les relevés, les sondages, les piquetages et les mesurages du terrain nécessaires.
 Art. 58
 
 Dispositions d’exécution
 
-1 Le département édicte les prescriptions nécessaires à l’exécution de la présente or-
+1 Le département édicte les prescriptions nécessaires à l’exécution de la présente
 
-donnance.
+ordonnance.
 2 Il peut édicter des instructions et, après consultation des cantons, des directives ou
-
 des normes pour l’établissement, la publication et le dépôt des projets généraux et
 définitifs ainsi que pour les installations annexes et les aires de repos.45
 3 L’office peut édicter des instructions ou, après consultation des cantons, des directives relatives à l’établissement et à l’approbation des projets de détail et des mesures d’entretien, à la soumission, à l’adjudication, à l’élaboration des contrats, à
@@ -1484,7 +1496,8 @@ Exploitation
 40
 95
 
-Nouvelle teneur selon le ch. II de l’O du 13 déc. 1999 (RO 2000 345).
+Nouvelle teneur selon le ch. II de l’O du 8 mai 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 1177).
 
 21
 
