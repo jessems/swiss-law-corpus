@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836"
 title: "Bundesgesetz vom 23. Juni 1978 betreffend die Aufsicht über die privaten Versicherungseinrichtungen (Versicherungsaufsichtsgesetz, VAG)"
 short: "VAG"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1836_1836_1836-20030201-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1836_1836_1836-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ betreffend die Aufsicht
 961.01
 
 (Versicherungsaufsichtsgesetz [VAG])
-vom 23. Juni 1978 (Stand am 28. Januar 2003)
+vom 23. Juni 1978 (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34 Absatz 2, 34bis und 37bis der Bundesverfassung1,2
@@ -43,6 +43,7 @@ Aufsichtspflichtige Versicherungseinrichtungen
 Aufsicht unterstehen die privaten Versicherungseinrichtungen, die in der
 Schweiz oder von der Schweiz aus im direkten Geschäft oder im Rückversicherungsgeschäft tätig sind. Der Bundesrat bestimmt, was zum direkten Geschäft in der
 Schweiz gehört.
+
 2 ...5
 
 Art. 4
@@ -69,11 +70,13 @@ Aufgehoben durch Ziff. I des BG vom 9. Okt. 1987 (AS 1988 414; BBl 1986 III 121)
 
 961.01
 
-a.
-
 Privatversicherung
 
-die ausländischen Versicherungseinrichtungen, die in der Schweiz nur das Rückversicherungsgeschäft betreiben;
+a.
+
+die ausländischen Versicherungseinrichtungen, die in der Schweiz nur das
+Rückversicherungsgeschäft betreiben;
+
 b.
 
 die Versicherungseinrichtungen von geringer wirtschaftlicher Bedeutung,
@@ -89,8 +92,7 @@ die wirtschaftlich oder finanziell eng miteinander verbunden sind;
 cbis.6 die Personalversicherungseinrichtungen von beruflichen oder zwischenberuflichen Verbänden oder ähnlichen Institutionen, wenn diese die Versicherung nur als Nebenaufgabe betreiben und allein ihr Personal und ihre Mitglieder sowie deren Arbeitnehmer versichern; diese Personalversicherungseinrichtungen müssen im Register für die berufliche Vorsorge (Art. 48
 Abs. 1 des Bundesgesetzes vom 25. Juni 19827 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge [BVG]) eingetragen sein, wenn es
-sich nicht um Personalfürsorgestiftungen handelt, die auf dem Gebiet der
-Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind;
+sich nicht um Personalfürsorgestiftungen handelt, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind;
 cter.8 die Auffangeinrichtung nach Artikel 60 BVG;
 d.
 
@@ -100,8 +102,11 @@ e.
 
 ...9
 
-f.10 die Krankenkassen im Sinne von Artikel 12 des Bundesgesetzes über die
+f.10
+
+die Krankenkassen im Sinne von Artikel 12 des Bundesgesetzes über die
 Krankenversicherung (KVG)11;
+
 g.12 die den Krankenkassen in Anwendung von Artikel 14 Absatz 2 KVG gleichgestellten Rückversicherer.
 2 Das Eidgenössische Justiz- und Polizeidepartement kann weitere Versicherungsein-
 
@@ -125,10 +130,10 @@ Eingefügt durch Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. April 1988
 Aufgehoben durch Ziff. I 12 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517; BBl 1995 I 89).
 Fassung gemäss Anhang Ziff. 2 des Bundesgesetzes über die Krankenversicherung, in
-Kraft seit seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
+Kraft seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
 SR 832.10
 Fassung gemäss Anhang Ziff. 2 des Bundesgesetzes über die Krankenversicherung, in
-Kraft seit seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
+Kraft seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
 
 961.01
 
@@ -193,8 +198,8 @@ den Voranschlag;
 Aufgehoben durch Anhang Ziff. 2 des Bundesgesetzes über die Krankenversicherung
 (SR 832.10).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3204; BBl 1993 I 805).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 SR 961.71
 SR 961.61
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
@@ -213,7 +218,9 @@ g.
 Angaben über die technischen Rückstellungen, die Rückversicherung und
 gegebenenfalls über die Abfindungswerte sowie die Gewinnbeteiligung.
 
-2 Inländische Versicherungseinrichtungen haben ferner einen Auszug ihrer Eintragung im Handelsregister beizufügen.
+2 Inländische Versicherungseinrichtungen haben ferner einen Auszug ihrer Eintra-
+
+gung im Handelsregister beizufügen.
 2bis Versicherungseinrichtungen, welche die Motorfahrzeug-Haftpflichtversicherung
 
 betreiben wollen, müssen ausserdem:
@@ -232,9 +239,9 @@ bekannt geben.21
 
 der ausländischen Geschäftstätigkeit auf Angaben beschränkt, die für die Beurteilung
 international tätiger Versicherungseinrichtungen insbesondere hinsichtlich der Solvenz von Bedeutung sind.
-4 Für Rückversicherungseinrichtungen gilt Absatz 1 Buchstabe f nicht und Buch-
+4 Für Rückversicherungseinrichtungen gilt Absatz 1 Buchstabe f nicht und Buchstabe
 
-stabe g nur insoweit, als die Angaben für die Beurteilung solcher Versicherungseinrichtungen insbesondere hinsichtlich Solvenz von Bedeutung sind.
+g nur insoweit, als die Angaben für die Beurteilung solcher Versicherungseinrichtungen insbesondere hinsichtlich Solvenz von Bedeutung sind.
 Art. 922
 
 Voraussetzungen der Bewilligung
@@ -245,34 +252,42 @@ Erfordernissen, insbesondere den Artikeln 10–14, genügt und wenn dem genehmig
 2 Der Bundesrat bestimmt, was zum genehmigungspflichtigen Teil des Geschäfts-
 
 plans gehört.
-Art. 10
+Art. 9a23
 
-Garantie
+Fusion, Spaltung und Umwandlung
 
-Die Versicherungseinrichtungen müssen für die Versicherten, insbesondere in bezug
-auf Solvenz, Organisation und Geschäftsführung, die notwendige Garantie bieten.
-
+Fusionen, Spaltungen und Umwandlungen von Versicherungseinrichtungen bedürfen
+der Genehmigung durch die Aufsichtsbehörde.
 19
 20
 21
 
 22
+23
 
 4
 
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 SR 741.01
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995 (AS 1995 5679; BBl 1995 I 49).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003
 232 233; BBl 2002 4397).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
+Eingefügt durch Anhang Ziff. 12 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
 
 961.01
 
 Aufsichtsgesetz
 
+Art. 10
+
+Garantie
+
+Die Versicherungseinrichtungen müssen für die Versicherten, insbesondere in Bezug
+auf Solvenz, Organisation und Geschäftsführung, die notwendige Garantie bieten.
 Art. 11
 
 Rechtsform
@@ -280,7 +295,7 @@ Rechtsform
 1 Versicherungseinrichtungen müssen die Rechtsform einer Aktiengesellschaft oder
 
 Genossenschaft haben. Begründete Ausnahmefälle bleiben vorbehalten.
-2 ...23
+2 ...24
 
 Art. 12
 
@@ -292,6 +307,7 @@ ben. Der Bundesrat kann Ausnahmen vorsehen.
 2 Massgebende
 
 Beteiligungen von Versicherungseinrichtungen an versicherungsfremden Unternehmungen bedürfen einer Bewilligung. Der Bundesrat regelt die Einzelheiten.
+
 3 Die Bewilligung wird erteilt, wenn die Beteiligung nach Art und Umfang die In-
 
 teressen der Versicherten nicht gefährdet. Die Bewilligung kann an Bedingungen
@@ -304,10 +320,12 @@ Spartentrennung
 
 welche die direkte Lebensversicherung betreiben,
 dürfen ausser der Invaliditäts-, der Unfalltod- und der Krankenzusatzversicherung
-sowie der Kranken- und Invaliditätsversicherung keine weiteren Versicherungszweige betreiben.24
-2 ...25
-3 Der Bundesrat bestimmt, wieweit die Sterbegeldversicherung als Zusatz zu der Unfall-, der Kranken- und der Invaliditätsversicherung betrieben werden darf.26
+sowie der Kranken- und Invaliditätsversicherung keine weiteren Versicherungszweige betreiben.25
 
+2 ...26
+3 Der Bundesrat bestimmt, wieweit die Sterbegeldversicherung als Zusatz zu der Un-
+
+fall-, der Kranken- und der Invaliditätsversicherung betrieben werden darf.27
 Art. 14
 
 Ausländische Versicherungseinrichtungen
@@ -315,42 +333,43 @@ Ausländische Versicherungseinrichtungen
 1 Ausländische Versicherungseinrichtungen müssen ausserdem in ihrem Heimatstaat
 
 zum Betrieb von Versicherungsgeschäften ermächtigt und dort im Zeitpunkt der Gesuchstellung seit mindestens drei Jahren im direkten Geschäft tätig sein. Die dreijährige Tätigkeit ist nicht erforderlich, wenn es sich um ein Unternehmen handelt, das:
-a. aus der Fusion bestehender Unternehmen hervorgegangen ist oder
-b. durch ein bestehendes oder mehrere bestehende Unternehmen errichtet worden
-ist mit dem Zweck, einen bestimmten, von einem dieser Unternehmen vorher
-betriebenen Versicherungszweig auszuüben.27
-2 Sie müssen in der Schweiz eine Geschäftsstelle für das gesamte schweizerische Ge-
+a.
 
-schäft unterhalten und als ihren Leiter einen Generalbevollmächtigten bestellen.
-23
 24
 25
 26
 27
 
+aus der Fusion bestehender Unternehmen hervorgegangen ist oder
+
 Aufgehoben durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3204; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3204 3207; BBl 1993 I 805).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3204; BBl 1993 I 805).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 
 5
 
 961.01
+b.
 
 Privatversicherung
 
+durch ein bestehendes oder mehrere bestehende Unternehmen errichtet worden ist mit dem Zweck, einen bestimmten, von einem dieser Unternehmen
+vorher betriebenen Versicherungszweig auszuüben.28
+
+2 Sie müssen in der Schweiz eine Geschäftsstelle für das gesamte schweizerische Ge-
+
+schäft unterhalten und als ihren Leiter einen Generalbevollmächtigten bestellen.
 Dessen Ernennung und Vollmacht bedürfen der Genehmigung durch die Aufsichtsbehörde.
 3 Der Bundesrat bestimmt Stellung, Rechte und Pflichten des Generalbevollmächtig-
 
 ten.
 4 Vorbehalten bleiben die besonderen Bestimmungen für Schadenversicherungsein-
 
-richtungen nach dem Schadenversicherungsgesetz vom 20. März 199228 und für Lebensversicherungseinrichtungen nach dem Lebensversicherungsgesetz vom 18. Juni
-199329.30
+richtungen nach dem Schadenversicherungsgesetz vom 20. März 199229 und für Lebensversicherungseinrichtungen nach dem Lebensversicherungsgesetz vom 18. Juni
+199330.31
 Art. 15
 
 Deckung für Personalversicherungseinrichtungen
@@ -359,7 +378,7 @@ Der Bundesrat bestimmt, unter welchen Voraussetzungen und in welchem Umfang
 in- oder ausländische Versicherungseinrichtungen ohne Bewilligung zum Betrieb der
 Lebensversicherung die von Personalversicherungseinrichtungen (Art. 4 Abs. 1 Bst.
 c) übernommenen Risiken decken können.
-Art. 1631
+Art. 1632
 
 Vermittlungstätigkeit
 
@@ -376,18 +395,20 @@ Inländische Versicherungseinrichtungen
 
 rungseinrichtungen. Sie wacht darüber, dass die Solvenz erhalten bleibt, der genehmigte Geschäftsplan beachtet und die schweizerische Aufsichtsgesetzgebung befolgt
 wird.
-2 Sie wacht in bezug auf die Geschäftstätigkeit im Inland ausserdem darüber, dass
+2 Sie wacht in Bezug auf die Geschäftstätigkeit im Inland ausserdem darüber, dass
 
 das schweizerische Recht über das private Versicherungswesen beachtet wird, und
 schreitet gegen Missstände ein, welche die Interessen der Versicherten gefährden.
-
 28
 29
 30
 31
+32
 
 6
 
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 SR 961.71
 SR 961.61
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
@@ -407,47 +428,47 @@ Ausländische Versicherungseinrichtungen
 
 cherungseinrichtungen in der Schweiz. Sie wacht darüber, dass die Solvenz erhalten
 bleibt, der Geschäftsplan beachtet und die schweizerische Aufsichtsgesetzgebung
-befolgt wird.32
+befolgt wird.33
 2 Artikel 17 Absatz 2 gilt sinngemäss.
 3 Ausländische Versicherungseinrichtungen haben der Aufsichtsbehörde unverzüg-
 
 lich zu melden, wenn in ihrem Heimatstaat die Ermächtigung zum Betrieb von Versicherungsgeschäften dahinfällt.
-Art. 1933 Änderung des Geschäftsplans
+Art. 1934 Änderung des Geschäftsplans
 Geänderte genehmigungspflichtige Teile des Geschäftsplans (Art. 9) dürfen von den
 Versicherungseinrichtungen erst verwendet werden, nachdem ihnen die Aufsichtsbehörde zugestimmt hat.
 Art. 20
 
-Prüfung der genehmigungspflichtigen Tarife34
+Prüfung der genehmigungspflichtigen Tarife35
 
 Die Aufsichtsbehörde prüft im Genehmigungsverfahren aufgrund der von den Versicherungseinrichtungen vorgelegten Tarifberechnungen, ob sich die vorgesehenen
-Prämien in einem Rahmen halten, der einerseits die Solvenz der einzelnen Versicherungseinrichtungen und anderseits den Schutz der Versicherten vor Missbrauch gewährleistet. Artikel 38a Absatz 3 bleibt vorbehalten.35
+Prämien in einem Rahmen halten, der einerseits die Solvenz der einzelnen Versicherungseinrichtungen und anderseits den Schutz der Versicherten vor Missbrauch gewährleistet. Artikel 38a Absatz 3 bleibt vorbehalten.36
 Art. 21
 
 Bilanz
 
 1 Die in der Schweiz niedergelassenen Versicherungseinrichtungen haben die Bilanz
 
-jährlich auf den 31. Dezember aufzustellen.36
-2 Die aktienrechtlichen Vorschriften über die Bildung und Auflösung stiller Reser-
+jährlich auf den 31. Dezember aufzustellen.37
+2 Die aktienrechtlichen Vorschriften über die Bildung und Auflösung stiller Reserven
 
-ven gelten nicht für die technischen Rückstellungen.37
+gelten nicht für die technischen Rückstellungen.38
 3 Der Bundesrat kann für Versicherungseinrichtungen vom Obligationenrecht abwei-
 
 chende Vorschriften über die Abschreibung der Gründungs-, Kapitalerhöhungs- und
 
-32
 33
 34
 35
 36
 37
+38
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3204 3207; BBl 1993 I 805).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 Fassung des letzten Satzes gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan.
 1996 (AS 1995 5679 5680; BBl 1995 I 49).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
@@ -463,9 +484,10 @@ XXVI).
 Privatversicherung
 
 Organisationskosten sowie über die Bewertung der Aktiven und die Bilanzierung
-von Mehrwerten aufstellen.38
-4 Die Aufsichtsbehörde veranlasst, dass die Bilanzen im Schweizerischen Handelsamtsblatt veröffentlicht werden.39
+von Mehrwerten aufstellen.39
+4 Die Aufsichtsbehörde veranlasst, dass die Bilanzen im Schweizerischen Handels-
 
+amtsblatt veröffentlicht werden.40
 Art. 22
 
 Berichterstattung
@@ -475,7 +497,9 @@ Berichterstattung
 Versicherungseinrichtungen haben der Aufsichtsbehörde jährlich bis zum
 30. Juni einen Bericht über das abgelaufene Geschäftsjahr einzureichen. Die Frist
 kann erstreckt werden.
+
 2 Ausländische Versicherungseinrichtungen haben jährlich Bericht zu erstatten über
+
 das Gesamtgeschäft, den Stand der Guthaben und Verpflichtungen in der Schweiz
 sowie über die Einnahmen und Ausgaben des schweizerischen Geschäfts.
 3 Diese Berichte sind nach den Richtlinien der Aufsichtsbehörde abzufassen.
@@ -496,19 +520,19 @@ Aufsicht unterstehenden Versicherungseinrichtungen jährliche Gebühren, die der
 Bundesrat festsetzt.
 2 Der Bundesrat kann für Rückversicherungseinrichtungen eine von der gesamten
 
-Prämieneinnahme abhängige Gebühr festlegen.40
-Art. 2541
+Prämieneinnahme abhängige Gebühr festlegen.41
+Art. 2542
 
 Bericht der Aufsichtsbehörde
 
 Die Aufsichtsbehörde veröffentlicht jährlich einen Bericht über den Stand der beaufsichtigten Versicherungseinrichtungen.
 
-38
-
 39
 
 40
+
 41
+42
 
 8
 
@@ -528,8 +552,8 @@ Fassung gemäss Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. April 1988
 
 Aufsichtsgesetz
 
-Fünftes Kapitel: Erfüllungsort42
-Art. 2643
+Fünftes Kapitel: Erfüllungsort43
+Art. 2644
 
 Anwendbarkeit
 
@@ -539,25 +563,25 @@ Art. 27
 Erfüllungsort
 
 Die Versicherungseinrichtungen haben ihre Verbindlichkeiten aus Versicherungsverträgen am schweizerischen Wohnsitz des Versicherten zu erfüllen.
-Art. 28—2944
-Art. 3045
+Art. 28—2945
+Art. 3046
 
 Widersprechende Vertragsbestimmungen
 
 Bestimmungen in Versicherungsverträgen, die mit diesem Kapitel in Widerspruch
-stehen, sind nichtig. Vorbehalten bleiben die Artikel 101b und 101c des Bundesgesetzes vom 2. April 190846 über den Versicherungsvertrag betreffend die Rechtswahlfreiheit sowie die Möglichkeiten der Gerichtsstandsvereinbarung bei Grossrisiken gemäss dem Lugano-Übereinkommen vom 16. September 198847 die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und
+stehen, sind nichtig. Vorbehalten bleiben die Artikel 101b und 101c des Bundesgesetzes vom 2. April 190847 über den Versicherungsvertrag betreffend die Rechtswahlfreiheit sowie die Möglichkeiten der Gerichtsstandsvereinbarung bei Grossrisiken gemäss dem Lugano-Übereinkommen vom 16. September 198848 die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und
 Handelssachen.
 
 Sechstes Kapitel: ...
-Art. 31–3648
+Art. 31–3649
 
-42
 43
 44
 45
 46
 47
 48
+49
 
 Fassung gemäss Anhang Ziff. 28 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
@@ -578,17 +602,18 @@ Aufgehoben durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3204; BBl 1993 I 805)
 Privatversicherung
 
 Siebtes Kapitel:
-Besondere Bestimmungen für einzelne Versicherungsarten49
+Besondere Bestimmungen für einzelne Versicherungsarten50
 1. Abschnitt:...
-Art. 37–3850
+Art. 37–3851
 
-2. Abschnitt:51 Elementarschadenversicherung
+2. Abschnitt:52 Elementarschadenversicherung
 Art. 38a
 1 Die Versicherungseinrichtungen dürfen für in der Schweiz gelegene Risiken die
 
 Feuerversicherung nur abschliessen, wenn sie die Deckung von Elementarschäden in
 die Feuerversicherung einschliessen.
 2 Deckungsumfang und Prämientarif der Elementarschadenversicherung sind für die
+
 Versicherungseinrichtung einheitlich und verbindlich.
 3 Die Aufsichtsbehörde prüft aufgrund der von den Versicherungseinrichtungen vor-
 
@@ -610,9 +635,9 @@ Statistiken.
 
 5 Der Bundesrat kann:
 
-49
 50
 51
+52
 
 10
 
@@ -626,20 +651,21 @@ zur Erreichung des Ausgleichs der Schadenbelastung unter den Versicherungseinric
 den Beitritt in eine von den Versicherungseinrichtungen selbst betriebene
 privatrechtliche Organisation anordnen.
 
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 Aufgehoben durch Ziff. I des BG vom 23. Juni 1995 (AS 1995 5679; BBl 1995 I 49).
-Eingefügt durch Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Eingefügt durch Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 
 961.01
 
 Aufsichtsgesetz
 
-3. Abschnitt:52
+3. Abschnitt:53
 Schadenregulierung in der Motorfahrzeug-Haftpflichtversicherung
 Art. 38b
-Die Aufsichtsbehörde überwacht den ordungsgemässen Vollzug der Schadenregulierung, die in den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195853 über die Motorfahrzeughaftpflichtversicherung geregelt ist.
+Die Aufsichtsbehörde überwacht den ordnungsgemässen Vollzug der Schadenregulierung, die in den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember
+195854 über die Motorfahrzeughaftpflichtversicherung geregelt ist.
 
 Achtes Kapitel: Beendigung des Geschäftsbetriebs
 Art. 39
@@ -647,6 +673,7 @@ Art. 39
 Freiwillige Übertragung des schweizerischen Versicherungsbestandes
 
 1 Mit Zustimmung des Eidgenössischen Justiz- und Polizeidepartements kann eine
+
 Versicherungseinrichtung ihren schweizerischen Versicherungsbestand, d. h. Versicherungsverträge, die in der Schweiz zu erfüllen sind (Art. 27), ganz oder teilweise
 mit Rechten und Pflichten auf eine andere der Aufsicht unterstellte Versicherungseinrichtung übertragen.
 2 Die Übertragung ist dreimal auf Kosten der Versicherungseinrichtung im Schwei-
@@ -658,21 +685,21 @@ Monaten seit der ersten Veröffentlichung Einsprache gegen die Übertragung erhe
 wenn die Interessen der Gesamtheit der Versicherten gewahrt sind.
 4 Wenn das Eidgenössische Justiz- und Polizeidepartement nichts anderes verfügt,
 
-gehen die Kautionen nach Bundesgesetz vom 4. Februar 191954 über die Kautionen
+gehen die Kautionen nach Bundesgesetz vom 4. Februar 191955 über die Kautionen
 der ausländischen Versicherungsgesellschaften, die Werte des Sicherungsfonds nach
-Bundesgesetz vom 25. Juni 193055 über die Sicherstellung von Ansprüchen aus Lebensversicherungen inländischer Lebensversicherungsgesellschaften sowie das gebundene Vermögen nach dem Schadenversicherungsgesetz vom 20. März 199256 auf
-die übernehmende Versicherungseinrichtung über.57
+Bundesgesetz vom 25. Juni 193056 über die Sicherstellung von Ansprüchen aus Lebensversicherungen inländischer Lebensversicherungsgesellschaften sowie das gebundene Vermögen nach dem Schadenversicherungsgesetz vom 20. März 199257 auf
+die übernehmende Versicherungseinrichtung über.58
 5 Nach jeder Bestandesübertragung hat der Versicherungsnehmer das Recht, den
 
 Versicherungsvertrag innerhalb von drei Monaten seit der Übertragung zu kündigen.
 Die übernehmende Versicherungseinrichtung ist verpflichtet, die übernommenen
 
-52
 53
 54
 55
 56
 57
+58
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 232 233; BBl 2002 4397).
@@ -681,8 +708,8 @@ SR 961.02
 SR 961.03. Heute: BG über die Sicherstellung von Ansprüchen aus
 Lebensversicherungen.
 SR 961.71
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 
 11
 
@@ -690,7 +717,7 @@ in Kraft seit 1. Jan. 1993 (SR 961.71).
 
 Privatversicherung
 
-Versicherungsnehmer individuell über die erfolgte Bestandesübertragung zu informieren.58
+Versicherungsnehmer individuell über die erfolgte Bestandesübertragung zu informieren.59
 Art. 40
 
 Entzug der Bewilligung; Verzicht
@@ -701,16 +728,16 @@ fordert das Eidgenössische Justiz- und Polizeidepartement sie auf, innert einer
 Aufforderung nicht Folge, so entzieht ihr das Eidgenössische Justiz- und Polizeidepartement die Bewilligung.
 2 Verzichtet eine Versicherungseinrichtung auf die Bewilligung, so entlässt sie das
 
-Eidgenössische Justiz- und Polizeidepartement aus der Aufsicht und erstattet geleistete Kautionen zurück, sobald sie alle Pflichten aus dem Aufsichtsrecht erfüllt hat.59
+Eidgenössische Justiz- und Polizeidepartement aus der Aufsicht und erstattet geleistete Kautionen zurück, sobald sie alle Pflichten aus dem Aufsichtsrecht erfüllt hat.60
 3 Genügt eine Versicherungseinrichtung, die auf die Bewilligung verzichtet, den ge-
 
 setzlichen Erfordernissen nicht mehr, so kann das Eidgenössische Justiz- und Polizeidepartement verlangen, dass sie trotz ihrem Verzicht den gesetzmässigen Zustand
 wiederherstellt.
 4 Kautionen dürfen nur zurückerstattet werden, wenn die Versicherungseinrichtung
 
-alle in Artikel 2 des Bundesgesetzes vom 4. Februar 191960 über die Kautionen der
+alle in Artikel 2 des Bundesgesetzes vom 4. Februar 191961 über die Kautionen der
 ausländischen Versicherungsgesellschaften genannten Verbindlichkeiten erfüllt
-hat.61
+hat.62
 Art. 41
 
 Veröffentlichung
@@ -723,27 +750,29 @@ nicht wieder her (Art. 40 Abs. 1–3), so wird den Versicherten durch Veröffent
 
 kel 40 Absatz 2, wobei den Versicherten Gelegenheit gegeben wird, innert drei Monaten seit der ersten Veröffentlichung Einsprache gegen die Rückerstattung der
 Kaution zu erheben.
-3 Überträgt eine Versicherungseinrichtung ihren schweizerischen Versicherungsbestand nach Artikel 39 Absatz 1 ganz mit Rechten und Pflichten auf eine andere der
+3 Überträgt eine Versicherungseinrichtung ihren schweizerischen Versicherungsbe-
+
+stand nach Artikel 39 Absatz 1 ganz mit Rechten und Pflichten auf eine andere der
 Aufsicht unterstellte Versicherungseinrichtung und verzichtet sie nach Artikel 40
 Absatz 2 gleichzeitig auf die Bewilligung, so kann von der Veröffentlichung nach
 Absatz 2 dieses Artikels Umgang genommen werden.
 4 Die Veröffentlichungen erfolgen auf Kosten der Versicherungseinrichtung dreimal
 
 im Schweizerischen Handelsamtsblatt.
-58
 59
 60
 61
+62
 
 12
 
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3204 3207; BBl 1993 I 805).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 SR 961.02
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 
 961.01
 
@@ -756,18 +785,20 @@ Bundesrat
 
 1 Der Bundesrat erlässt:
 
-a.62 ergänzende Bestimmungen:
-1. zu den Artikeln 3 Absatz 1, 5 Absatz 3, 12, 13 Absatz 3, 14 Absatz 3,
-15, 21 Absatz 3, 24, 38a Absätze 4 und 5, 39 Absatz 5 und 44 dieses
-Gesetzes;
+a.63 ergänzende Bestimmungen:
+1.64 zu den Artikeln 3 Absatz 1, 5 Absatz 3, 9a, 12, 13 Absatz 3, 14
+Absatz 3, 15, 21 Absatz 3, 24, 38a Absätze 4 und 5, 39 Absatz 5 und 44
+dieses Gesetzes;
 2. zum Einschreiten gegen Missstände, welche die Interessen der Versicherten gefährden;
-b. die Ausführungsbestimmungen.
+b.
+
+die Ausführungsbestimmungen.
+
 2 Er hört vorher die interessierten Organisationen an.
 
 Art. 43
 
-Justiz- und Polizeidepartement; Bundesamt für
-Privatversicherungen63
+Justiz- und Polizeidepartement; Bundesamt für Privatversicherungen65
 
 1 Wo nicht ausdrücklich das Eidgenössische Justiz- und Polizeidepartement als zu-
 
@@ -783,23 +814,24 @@ Aufsicht kraft mehrerer Gesetze
 
 Übt der Bund die Aufsicht über Versicherungseinrichtungen kraft mehrerer Gesetze
 aus, so sorgt der Bundesrat dafür, dass eine einzige Aufsichtsbehörde die Beziehungen mit den Versicherungseinrichtungen wahrnimmt.
-Art. 4564
-Art. 45a65
+Art. 4566
+Art. 45a67
 
 Rekurskommission
 
 1 Die Rekurskommission für die Aufsicht über die Privatversicherung entscheidet als
 
 erste Beschwerdeinstanz über Beschwerden gegen Verfügungen des Bundesamtes
-für Privatversicherungen und des Eidgenössischen Justiz- und Polizeidepartementes
-
-62
 63
 64
 65
+66
+67
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5679 5680; BBl 1995 I 49).
+Fassung gemäss Anhang Ziff. 12 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 Aufgehoben durch Ziff. I des BG vom 23. Juni 1995 (AS 1995 5679; BBl 1995 I 49).
@@ -812,18 +844,20 @@ Eingefügt durch Anhang Ziff. 66 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 
 
 Privatversicherung
 
+für Privatversicherungen und des Eidgenössischen Justiz- und Polizeidepartementes
 in Anwendung dieses Gesetzes und der anderen Erlasse über die Versicherungsaufsicht.
-2 Ihre Entscheide unterliegen der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+2 Ihre Entscheide unterliegen der Verwaltungsgerichtsbeschwerde an das Bundesge-
 
+richt.
 Art. 46
 
-Verfahren66
+Verfahren68
 
-1–2 ...67
+1–2 ...69
 3 Im Bundesblatt wird mitgeteilt, wenn eine Verfügung über Tarife ergeht, die lau-
 
 fende Versicherungsverträge berührt. Diese Mitteilung gilt für die Versicherten als
-Eröffnung der Verfügung nach Artikel 36 des Verwaltungsverfahrensgesetzes68. Beschwerden sind in den folgenden 30 Tagen einzureichen. Während der Beschwerdefrist können die Verfügungen auf dem Bundesamt für Privatversicherungen eingesehen werden.
+Eröffnung der Verfügung nach Artikel 36 des Verwaltungsverfahrensgesetzes70. Beschwerden sind in den folgenden 30 Tagen einzureichen. Während der Beschwerdefrist können die Verfügungen auf dem Bundesamt für Privatversicherungen eingesehen werden.
 4 Beschwerden gegen Verfügungen über Tarife haben keine aufschiebende Wirkung.
 
 Zehntes Kapitel: Weitere Zuständigkeiten
@@ -834,24 +868,28 @@ Gerichte
 1 Privatrechtliche Streitigkeiten zwischen Versicherungseinrichtungen oder zwischen
 
 solchen und den Versicherten entscheidet der Richter.
-2 Für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung
-nach dem KVG69 sehen die Kantone ein einfaches und rasches Verfahren vor, in
-dem der Richter den Sachverhalt von Amtes wegen feststellt und die Beweise nach
-freiem Ermessen würdigt.70
-3 Bei Streitigkeiten im Sinne von Absatz 2 dürfen den Parteien keine Verfahrenskosten auferlegt werden; jedoch kann bei mutwilliger Prozessführung der Richter der
-fehlbaren Partei solche Kosten ganz oder teilweise auferlegen.71
-4 Die schweizerischen Gerichte haben der Aufsichtsbehörde von allen Zivilurteilen,
-soweit sie Bestimmungen des Versicherungsvertragsrechts zum Gegenstand haben,
-eine Kopie unentgeltlich zuzustellen.72 73
+2 Für
 
-66
-67
+Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung
+nach dem KVG71 sehen die Kantone ein einfaches und rasches Verfahren vor, in
+dem der Richter den Sachverhalt von Amtes wegen feststellt und die Beweise nach
+freiem Ermessen würdigt.72
+3 Bei Streitigkeiten im Sinne von Absatz 2 dürfen den Parteien keine Verfahrensko-
+
+sten auferlegt werden; jedoch kann bei mutwilliger Prozessführung der Richter der
+fehlbaren Partei solche Kosten ganz oder teilweise auferlegen.73
+4 Die schweizerischen Gerichte haben der Aufsichtsbehörde von allen Zivilurteilen,
+
+soweit sie Bestimmungen des Versicherungsvertragsrechts zum Gegenstand haben,
+eine Kopie unentgeltlich zuzustellen.74 75
 68
 69
 70
 71
 72
 73
+74
+75
 
 14
 
@@ -862,12 +900,12 @@ Aufgehoben durch Anhang Ziff. 66 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 
 SR 172.021
 SR 832.10
 Eingefügt durch Anhang Ziff. 2 des Bundesgesetzes über die Krankenversicherung, in
-Kraft seit seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
+Kraft seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
 Eingefügt durch Anhang Ziff. 2 des Bundesgesetzes über die Krankenversicherung, in
-Kraft seit seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
-Eingefügt durch Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
-Ursprünglich Abs.2.
+Kraft seit 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
+Eingefügt durch Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
+Ursprünglich Abs. 2.
 
 961.01
 
@@ -881,8 +919,10 @@ Kantone
 
 schriften zu erlassen. Sie können den Feuerversicherungseinrichtungen für den
 schweizerischen Versicherungsbestand mässige Beiträge an den Brandschutz, die auf
-den Feuerversicherungsprämien erhoben werden, auferlegen und von ihnen zu diesem Zweck Angaben über die auf ihr Kantonsgebiet entfallenden Feuerversicherungsprämien einholen.74
-2 In bezug auf die kantonalen Versicherungsanstalten bleiben die gesetzlichen Bestimmungen der Kantone vorbehalten.
+den Feuerversicherungsprämien erhoben werden, auferlegen und von ihnen zu diesem Zweck Angaben über die auf ihr Kantonsgebiet entfallenden Feuerversicherungsprämien einholen.76
+2 In Bezug auf die kantonalen Versicherungsanstalten bleiben die gesetzlichen Be-
+
+stimmungen der Kantone vorbehalten.
 
 Elftes Kapitel: Strafbestimmungen
 Art. 49
@@ -894,13 +934,13 @@ Ordnungswidrigkeiten
 ordnung, einer aufgrund solcher Vorschriften erlassenen allgemeinen Weisung oder
 einer unter Hinweis auf die Strafdrohung dieses Artikels an sie gerichteten Einzelverfügung zuwiderhandeln, werden mit Ordnungsbusse bis zu 5000 Franken bestraft.
 In geringfügigen Fällen kann anstelle der Strafe eine Verwarnung ausgesprochen
-werden.75
-1bis Absatz 1 ist auch auf Verstösse gegen den ordnungsgemässen Vollzug der Scha-
+werden.77
+1bis Absatz 1 ist auch auf Verstösse gegen den ordnungsgemässen Vollzug der Schadenregulierung in der Motorfahrzeughaftpflichtversicherung nach Artikel 79c Absatz
+1 des Strassenverkehrsgesetzes vom 19. Dezember 195878 anwendbar.79
+2 Das Bundesamt für Privatversicherungen verfolgt und beurteilt diese Widerhand-
 
-denregulierung in der Motorfahrzeughaftpflichtversicherung nach Artikel 79c Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 195876 anwendbar.77
-2 Das Bundesamt für Privatversicherungen verfolgt und beurteilt diese Widerhandlungen nach dem Verwaltungsstrafrechtsgesetz78.Dessen allgemeine Bestimmungen
+lungen nach dem Verwaltungsstrafrechtsgesetz80.Dessen allgemeine Bestimmungen
 (Art. 2–13) sind anwendbar.
-
 Art. 50
 
 Vergehen und Übertretungen
@@ -908,21 +948,25 @@ Vergehen und Übertretungen
 1. Wer das Versicherungsgeschäft ohne die vorgeschriebene Bewilligung betreibt,
 wer im direkten Geschäft für eine in der Schweiz zum Geschäftsbetrieb nicht ermächtigte Versicherungseinrichtung Versicherungen vermittelt,
 wer gegenüber der Aufsichtsbehörde die Geschäftsverhältnisse der Versicherungseinrichtung unwahr darstellt oder verschleiert,
-
-74
-75
-76
+wer nach Artikel 7d des Schadenversicherungsgesetzes vom 20. März 199281 oder
+nach Artikel 12 des Lebensversicherungsgesetzes vom 18. Juni 199382 ohne Bewilli76
 77
 78
+79
+80
+81
+82
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3204 3207; BBl 1993 I 805).
-Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992,
-in Kraft seit 1. Jan. 1993 (SR 961.71).
+Fassung gemäss Anhang Ziff. 2 des Schadenversicherungsgesetzes vom 20. März 1992, in
+Kraft seit 1. Jan. 1993 (SR 961.71).
 SR 741.01
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
 (AS 2003 232 233; BBl 2002 4397).
 SR 313.0
+SR 961.71
+SR 961.61
 
 15
 
@@ -930,17 +974,16 @@ SR 313.0
 
 Privatversicherung
 
-wer nach Artikel 7d des Schadenversicherungsgesetzes vom 20. März 199279 oder
-nach Artikel 12 des Lebensversicherungsgesetzes vom 18. Juni 199380 ohne Bewilligung im freien Dienstleistungsverkehr tätig ist und der Aufsichtsbehörde die vorgeschriebenen Unterlagen nicht einreicht,81
+gung im freien Dienstleistungsverkehr tätig ist und der Aufsichtsbehörde die vorgeschriebenen Unterlagen nicht einreicht,83
 wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 3. Der Richter kann dem zu einer Gefängnisstrafe Verurteilten jede Tätigkeit in leitender Stellung bei einer diesem Gesetz unterstellten Versicherungseinrichtung bis
 zu fünf Jahren untersagen.
 4. Die Untersuchung und Beurteilung der in diesem Artikel umschriebenen Straftatbestände obliegt den Kantonen. Das Bundesamt für Privatversicherungen kann nach
-Artikel 258 des Bundesstrafrechtspflegegesetzes82 die Untersuchung verlangen.
+Artikel 258 des Bundesstrafrechtspflegegesetzes84 die Untersuchung verlangen.
 5. Eine Übertretung verjährt in zwei Jahren, die Strafe einer Übertretung in fünf Jahren.
 6. Auf Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und Vertreter, ist
-Artikel 6 des Verwaltungsstrafrechtsgesetzes83 anwendbar.
+Artikel 6 des Verwaltungsstrafrechtsgesetzes85 anwendbar.
 
 Zwölftes Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung und Änderung von Bundesgesetzen
@@ -948,8 +991,8 @@ Art. 51
 
 Aufhebung von Bundesrecht
 
-Das Bundesgesetz vom 25. Juni 188584 betreffend Beaufsichtigung von Privatunternehmungen im Gebiete des Versicherungswesens sowie die Artikel 12, 13, 18 und
-25 Absatz 2 des Bundesgesetzes vom 4. Februar 191985 über die Kautionen der Versicherungsgesellschaften (Kautionsgesetz) werden aufgehoben.
+Das Bundesgesetz vom 25. Juni 188586 betreffend Beaufsichtigung von Privatunternehmungen im Gebiete des Versicherungswesens sowie die Artikel 12, 13, 18 und
+25 Absatz 2 des Bundesgesetzes vom 4. Februar 191987 über die Kautionen der Versicherungsgesellschaften (Kautionsgesetz) werden aufgehoben.
 Art. 52
 
 Änderung von Bundeserlassen
@@ -957,25 +1000,20 @@ Art. 52
 Änderungen des geltenden Bundesrechtes stehen im Anhang; dieser ist Bestandteil
 des Gesetzes.
 
-79
-80
-81
-82
 83
 84
 85
+86
+87
 
 16
 
-SR 961.71
-SR 961.61
 Viertes Lemma eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan.
 1994 (AS 1993 3204 3207; BBl 1993 3204).
 SR 312.0
 SR 313.0
 [BS 10 289; AS 1974 1857 Anhang Ziff. 23]
-SR 961.02. Heute: des BG über die Kautionen der ausländischen
-Versicherungsgesellschaften.
+SR 961.02. Heute: des BG über die Kautionen der ausländischen Versicherungsgesellschaften.
 
 961.01
 
@@ -984,20 +1022,24 @@ Aufsichtsgesetz
 2. Abschnitt: Übergangsbestimmungen und Inkrafttreten
 Art. 53
 
-Vereinfachte Aufsicht86
+Vereinfachte Aufsicht88
 
-1 Versicherungseinrichtungen, die der vereinfachten Aufsicht nach Artikel 6 unterstehen und beim Inkrafttreten dieses Gesetzes ohne Bewilligung des Eidgenössischen Justiz- und Polizeidepartements in der Schweiz tätig sind, haben innert Jahresfrist die Bewilligung nach Artikel 7 zu beantragen und sich innert zehn Jahren an
-das Gesetz anzupassen.
+1 Versicherungseinrichtungen, die der vereinfachten Aufsicht nach Artikel 6 unter-
+
+stehen und beim Inkrafttreten dieses Gesetzes ohne Bewilligung des Eidgenössischen
+Justiz- und Polizeidepartements in der Schweiz tätig sind, haben innert Jahresfrist die
+Bewilligung nach Artikel 7 zu beantragen und sich innert zehn Jahren an das Gesetz
+anzupassen.
 2 Versicherungseinrichtungen, die nach Ablauf der Anpassungsfrist nicht im Besitze
 
 der Bewilligung sind, dürfen keine neuen Versicherungen mehr eingehen.
 Für die Abwicklung der laufenden Versicherungen unterstehen sie diesem Gesetze
 nicht.
 3 Versicherungseinrichtungen, die bisher der vereinfachten Aufsicht unterstanden,
-
 müssen sich innerhalb von zehn Jahren nach Inkrafttreten der Änderung vom
-18. Juni 199387 des Versicherungsaufsichtsgesetzes vom 23. Juni 1978 an dieses Gesetz anpassen.88
-Art. 53a89
+18. Juni 199389 des Versicherungsaufsichtsgesetzes vom 23. Juni 1978 an dieses Gesetz anpassen.90
+
+Art. 53a91
 
 Motorfahrzeug-Haftpflichtversicherung
 
@@ -1015,14 +1057,15 @@ len Nachkalkulation des letzten Rechnungsjahres ergeben, werden den Versicherung
 
 zeug-Haftpflichtversicherung steht sowohl dem Versicherungsnehmer als auch dem
 Versicherer das Recht zu, den Versicherungsvertrag mindestens drei Monate vor
-dem Ende des laufenden Versicherungsjahres auf diesen Zeitpunkt, spätestens jedoch auf den 31. Dezember 1996 zu kündigen. Dieses Kündigungsrecht gilt für
-Verträge, welche die Haftpflichtversicherung miteinschliessen und vor dem 1. Januar
-1996 in Kraft getreten sind.
+dem Ende des laufenden Versicherungsjahres auf diesen Zeitpunkt, spätestens jedoch
+auf den 31. Dezember 1996 zu kündigen. Dieses Kündigungsrecht gilt für Verträge,
+welche die Haftpflichtversicherung miteinschliessen und vor dem 1. Januar 1996 in
+Kraft getreten sind.
 
-86
-87
 88
 89
+90
+91
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5679 5680; BBl 1995 I 49).
@@ -1035,7 +1078,6 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 17
 
 961.01
-
 Art. 54
 
 Privatversicherung
@@ -1045,9 +1087,9 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Datum des Inkrafttretens: 1. Januar 197990
+Datum des Inkrafttretens: 1. Januar 197992
 
-90
+92
 
 18
 
@@ -1056,19 +1098,18 @@ Art. 1 des BRB vom 22. Nov. 1978 (SR 961.011)
 Aufsichtsgesetz
 
 961.01
-
 Anhang
 
 Änderung von Bundeserlassen
-1. Kautionsgesetz91
-Art. 1 Abs. 1 und 392
+1. Kautionsgesetz93
+Art. 1 Abs. 1 und 394
 ...
 Art. 10 Abs. 1
 ...
 Art. 19
 ...
 
-2. Bundesgesetz vom 25. Juni 193093 über die Sicherstellung
+2. Bundesgesetz vom 25. Juni 193095 über die Sicherstellung
 von Ansprüchen aus Lebensversicherungen inländischer
 Lebensversicherungsgesellschaften
 Art. 1 Abs. 1
@@ -1080,14 +1121,13 @@ Art. 4 Abs. 1
 Art. 19 und 31
 ...
 
-3. Versicherungsvertragsgesetz94
+3. Versicherungsvertragsgesetz96
 Art. 22
 ...
-
-91
-92
 93
 94
+95
+96
 
 SR 961.02. . Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. Heute:
 des BG über die Kautionen der ausländischen Versicherungsgesellschaften.
@@ -1110,24 +1150,24 @@ Art. 98 Abs. 1
 Art. 101
 ...
 
-4. Kranken- und Unfallversicherungsgesetz95
+4. Kranken- und Unfallversicherungsgesetz97
 Art. 3 Abs. 5
 ...
 Art. 33 Abs. 4 Bst. c
 ...
 
-5. Verwaltungsverfahrensgesetz96
+5. Verwaltungsverfahrensgesetz98
 Art. 55 Abs. 5
 ...
 
-95
+97
 
-96
+98
 
 20
 
 [BS 8 281; BS 2 199 Schl- und UeB zum X. Tit. Art. 6 Ziff. 2, AS 1959 858, 1964 965
 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1982 196 2184 Art. 114, 1982 1676 Anhang
-Ziff. 1, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511
-1328 Anhang Ziff. 1]
+Ziff. 1, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511 1328
+Anhang Ziff. 1]
 SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
