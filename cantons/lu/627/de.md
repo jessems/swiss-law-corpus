@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "627"
 title: "Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/51650/de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/51652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9785"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ auf Antrag des Justizdepartementes,
 beschliesst:
 
 I. Katasterschatzung
+
 1. Schatzungsgegenstand
 
 §1
@@ -68,9 +69,6 @@ Grundpfandrechte.
 1
 
 Voraussetzungen der Revisionsschatzung 6
-6
-
-1
 
 Revisionsgründe gemäss § 9 Absatz 1 des Schatzungsgesetzes sind insbesondere: 6
 
@@ -84,7 +82,7 @@ c.
 d. Handänderungen von landwirtschaftlichen Grundstücken gemäss § 14 des Schatzungsgesetzes zu einem
 nicht durch die landwirtschaftliche Nutzung bestimmten Erwerbspreis oder Anrechnungswert, 7
 e. Aufgabe der land- oder forstwirtschaftlichen Nutzung; wird die landwirtschaftliche Nutzung weniger als
-sechs Jahre unterbrochen, ist kein Revisionsgrund gegeben,6a
+sechs Jahre unterbrochen, ist kein Revisionsgrund gegeben, 6a
 f. Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in ihrer Gesamtheit eine
 Wertveränderung erfahren,
 g.
@@ -94,7 +92,7 @@ Aufnahme der Ausbeutung von Naturvorteilen, Errichtung von Deponien, Rekultivier
 h. Begründung oder Aufhebung von Baurechten, Stockwerkeigentum oder selbständigem Miteigentum. 6
 
 Hat sich der Real- oder der Ertragswert um weniger als 5 Prozent verändert, ist in der Regel keine
-Revisionsschatzung vorzunehmen.6
+Revisionsschatzung vorzunehmen. 6
 2
 
 §4
@@ -113,11 +111,11 @@ weniger als acht Jahre zurückliegt. 8
 Bei landwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als
 möglich zu übernehmen, wenn sich der Ertragswert des Betriebs, zu dem sie gehören, durch den
 Revisionsgrund um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die
-letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt.8
+letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt. 8
 3
 
 Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu
-zu laufen.8
+zu laufen. 8
 4
 
 3. Bewertung
@@ -128,8 +126,6 @@ Stichtag
 
 Massgebend für die Bewertung sind die Verhältnisse (Zustand, Nutzung usw.) im Zeitpunkt, auf den der
 neue Katasterwert in Kraft zu setzen ist (§ 8 Abs. 3, § 9 Abs. 3, § 10 Abs. 2 SchG).
-9
-
 §69
 
 Nichtlandwirtschaftliche Grundstücke
@@ -181,21 +177,27 @@ d. Kleinbauten von Fr. 5000.– bis Fr. 50 000.–
 Nichtlandwirtschaftliche Grundstücke mit Kleinbauten, deren Neubauwert gemäss Gebäudeschatzung
 gesamthaft Fr. 5000.– bis Fr. 50 000.– beträgt, sind in der Regel nach dem Realwert (§ 19 SchG) zu
 schätzen.
-§ 9 bis13
+§ 9 bis 13
 
-§ 10 14 Land- und forstwirtschaftliche Grundstücke
-Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der
-Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 15 und der dazugehörigen
-Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. 16
+§ 10 14
 1
 
-2
+Land- und forstwirtschaftliche Grundstücke
+
+Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der
+
+Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 15 und der dazugehörigen
+Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. 16
 
 Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im Eigentum juristischer
-
 Personen stehen, ist zusätzlich deren Verwaltungsaufwand zu berücksichtigen; der Mindestertragswert pro
 Hektare beträgt Fr. 100.–.
-§ 11 17 Bauten auf fremdem Boden
+2
+
+§ 11 17
+
+Bauten auf fremdem Boden
+
 Dauerbauten auf fremdem Boden (§ 1) sind ohne den Wert des von ihnen beanspruchten Bodens nach der
 auf sie anwendbaren Bewertungsvorschrift (§ 15 oder § 17 SchG) zu schätzen.
 1
@@ -205,7 +207,6 @@ auf sie anwendbaren Bewertungsvorschrift (§ 15 oder § 17 SchG) zu schätzen.
 Der Wert des beanspruchten Bodens ist nach § 7 Absatz 1 dieser Verordnung zu schätzen.
 
 Zwischentitel 18
-
 § 11 bis 19
 
 II. Organisation
@@ -252,14 +253,13 @@ nichtlandwirtschaftlichen Grundstücke notwendigen Schätzer zu.
 Bei der Zuteilung ist eine gleichmässige Belastung und ein rationeller Einsatz der Schätzer anzustreben.
 
 § 16
-1
 
 b. Zuständigkeit
 
 Der Schätzer ist zuständig für die Ermittlung des Katasterwertes bei Neuschatzungen (§ 1 Ziff. 1, § 8 SchG)
-
 und Revisionsschatzungen (§ 9 SchG), sofern nicht die Schatzungskommission oder das Schatzungsamt
 zuständig sind. 21
+1
 
 2
 
@@ -327,7 +327,6 @@ Akten feststellen lässt,
 c.
 
 des Katasterwertes bei Berichtigungen (§ 10 SchG),
-26a
 
 Unterabsatz d 26a
 e.
@@ -343,10 +342,14 @@ beratend zur Seite. 26
 3
 
 § 20 27
-§ 21 28 Ausstand, Stellvertretung
-Schätzer, Schatzungsobmänner, Mitglieder von Schatzungskommissionen, Beamte des Schatzungsamtes,
-Gemeindesachverständige sowie andere zu den Schatzungen beigezogene Sachverständige haben nach den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 29 in Ausstand zu treten.
+§ 21 28
+
+Ausstand, Stellvertretung
+
+Schätzer, Schatzungsobmänner, Mitglieder von Schatzungskommissionen, Angestellte des
+Schatzungsamtes, Gemeindesachverständige sowie andere zu den Schatzungen beigezogene Sachverständige
+haben nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 29 in
+Ausstand zu treten. 29a
 1
 
 Bei Ausstand oder Verhinderung ordnet das Schatzungsamt oder der Schatzungsobmann die notwendige
@@ -378,18 +381,18 @@ a.
 die Art der vorzunehmenden Schatzung (Neuschatzung, Revisionsschatzung, Berichtigung),
 
 b. der Schatzungsgegenstand,
+
 c. die beauftragte Schatzungsbehörde unter Hinweis auf das Recht, innert fünf Tagen seit Zustellung des
 Schatzungsauftrags dem Schatzungsamt Ausstands- oder Ablehnungsgründe gemäss § 21 Absatz 1 zu
 melden,
 d. der Zeitpunkt, auf den der neue Katasterwert in Kraft tritt (§§ 8–10 SchG).
 § 26
-1
 
 Augenschein 31
 
 Die Schatzungsbehörde, bei Kommissionen deren Präsident, hat den Zeitpunkt eines Augenscheins den
-
 Parteien rechtzeitig mitzuteilen unter Hinweis auf ihr Recht, daran teilzunehmen.
+1
 
 Absatz 2 31
 § 27
@@ -404,7 +407,10 @@ Das Protokoll ist mit den übrigen Akten unverzüglich dem Schatzungsamt zuzuste
 selbst die Schatzung vorgenommen hat.
 2
 
-§ 28 32 Schatzungsentscheid
+§ 28 32
+
+Schatzungsentscheid
+
 Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat das Ergebnis der Schatzung in einem
 schriftlichen Entscheid.
 1
@@ -429,15 +435,18 @@ zuständigen Schatzungsbehörde zur Behandlung.
 
 Einspracheverfahren 33
 
-Bei der Behandlung der Einsprache wirkt ein Beamter des Schatzungsamtes oder ein Schatzungsobmann
-beratend mit. 33
+Bei der Behandlung der Einsprache wirkt ein Angestellter des Schatzungsamtes oder ein Schatzungsobmann
+beratend mit. 33a
 1
 
 2
 
 Im übrigen gelten die gleichen Bestimmungen wie für das Schatzungsverfahren (§§ 26 und 27).
 
-§ 31 34 Eröffnung des Einspracheentscheids
+§ 31 34
+
+Eröffnung des Einspracheentscheids
+
 Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat den Einspracheentscheid der
 Schatzungsbehörde.
 1
@@ -503,12 +512,14 @@ b. Schatzungsentscheide
 Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen
 Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen
 nach dem Bundesgesetz über das bäuerliche Bodenrecht 40a , 41 .
-§ 39 42 c. Schatzungsaufteilungen
+
+§ 39 42
+
+c. Schatzungsaufteilungen
+
 Die Gemeinderäte melden den Grundbuchämtern bzw. den Hypothekarkanzleien die gemäss § 45 SchG
 vorgenommenen Schatzungsaufteilungen.
 1
-
-2
 
 Soweit diese Aufgabe dem Schatzungsamt übertragen worden ist (§ 45 Abs. 3 SchG), obliegt diesem die
 Meldepflicht.
@@ -551,7 +562,6 @@ Luzern, 24. Juli 1967
 
 Im Namen des Regierungsrates
 Der Schultheiss: Isenschmid
-
 Der Staatsschreiber: Krieger
 
 Übergangsbestimmung der Änderung vom 30. Mai 1989 (G 1989 252).
@@ -591,6 +601,7 @@ wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G
 Unterabsätze b und c zu den Unterabsätzen c und d.
 21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+
 23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 24 SR 211.412.11
 25 Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
@@ -598,17 +609,18 @@ Unterabsätze b und c zu den Unterabsätzen c und d.
 25b Aufgehoben durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 26 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz e von Absatz 1 geändert,
 ein neuer Absatz 2 eingefügt und der bisherige Absatz 2 zu Absatz 3.
-
 26a Gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), wurde der Unterabsatz d aufgehoben und
 der Unterabsatz e neu gefasst.
 27 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 28 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 29 SRL Nr. 40
+29a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 30 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 31 Gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299), wurden die Marginalien neu gefasst und Absatz 2
 aufgehoben.
 32 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 33 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+33a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 34 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 35 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden Absatz 1 geändert und Absatz 2
 aufgehoben.
@@ -621,6 +633,7 @@ aufgehoben.
 41 SR 211.412.11
 42 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 43 V XIV 849
+
 44 V XV 537
 45 V XIV 65
 46 V XVI 287
@@ -636,19 +649,6 @@ Nr. der
 Ändernder Erlass
 
 Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang/Band
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
 
 1.
 
@@ -670,6 +670,43 @@ zum G über die
 amtliche Schatzung des unbeweglichen Vermögens
 Änderung
 30. 5. 89
+
+5.
+6.
+
+Änderung
+Änderung
+
+Seite
+
+2.
+
+3.
+
+7.
+8.
+
+Steuerverordnung
+Änderung
+
+13. 7. 90
+5. 12. 95
+
+12. 12. 00
+16. 1. 04
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang/Band
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
 
 K 1969 235
 
@@ -706,20 +743,11 @@ G 1989 252
 aufgehoben
 geändert
 
-13. 7. 90
-5. 12. 95
-
 —
 —
 
 G 1990 469
 G 1995 517
-
-12. 12. 00
-
-—
-
-G 2000 430
 
 §§ 9bis, 20, 23, 35, 37
 Ingress, §§ 1, 3, 4, 6–11,
@@ -733,27 +761,19 @@ Titel vor § 11bis,
 § 11bis
 §§ 5, 10, 18, 19, 38
 §3
+§§ 21, 30
 
-5.
-6.
+—
+—
 
-Änderung
-Änderung
-
-7.
-
-Steuerverordnung
-
-Seite
-
-2.
-
-3.
+G 2000 430
+G 2004 19
 
 1
 
 eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 geändert
