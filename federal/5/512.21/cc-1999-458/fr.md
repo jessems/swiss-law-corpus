@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/458"
 title: "Ordonnance du 20 septembre 1999 concernant la durée du service militaire, les services d'instruction ainsi que les promotions et les mutations dans l'armée (Ordonnance sur les services d'instruction, OSI)"
 short: "OSI"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/458/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-458-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/458/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-458-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant la durée du service militaire,
 les services d’instruction ainsi que les promotions
 et les mutations dans l’armée
 (Ordonnance sur les services d’instruction; OSI)
-du 20 septembre 1999 (Etat le 6 février 2001)
+du 20 septembre 1999 (Etat le 18 septembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 6, 13, al. 3 et 5, 24, al. 2, 41, al. 3, 42, al. 2, 43, 49, al. 2 et 3, 51,
@@ -68,9 +68,9 @@ b.
 aux Suisses et aux Suissesses qui se présentent volontairement au recrutement et qui, par la suite, sont astreints au service militaire;
 
 c.
-aux militaires qui sont maintenus dans l’armée, avec leur accord écrit,
-après l’accomplissement du service militaire.
-2 Sont réservées les dispositions particulières des autres actes concernant:
+
+aux militaires qui sont maintenus dans l’armée, avec leur accord écrit, après
+l’accomplissement du service militaire.
 
 RO 1999 2903
 1
@@ -83,6 +83,8 @@ RS 520.1
 512.21
 
 Instruction. Avancement
+
+2 Sont réservées les dispositions particulières des autres actes concernant:
 
 a.
 
@@ -120,21 +122,18 @@ i.
 
 les activités hors du service de la troupe.
 
-3
+3 La présente ordonnance est applicable durant le service d’appui et le service actif
 
-La présente ordonnance est applicable durant le service d’appui et le service actif
 tant que le Conseil fédéral, dans le cas du service actif, et le Département fédéral de
 la défense, de la protection de la population et des sports (DDPS), dans le cas du
 service d’appui, n’en disposent pas autrement.
-
 4 Dans la présente ordonnance, les chefs des fractions d’état-major de l’armée, le
 commandant du groupe d’engagement aviation, le commandant du service d’entretien des Forces aériennes, les commandants des régions télécom, le commandant du
 commandement de ville, les présidents des tribunaux militaires, et les commandants
 des places de mobilisation ,sont soumis au même droit que les commandants des
 régiments.3
-5
+5 Lorsque, dans la présente ordonnance, des formulations telles que «le militaire»,
 
-Lorsque, dans la présente ordonnance, des formulations telles que «le militaire»,
 «le candidat», «le commandant», «le supérieur», etc. sont utilisées, elles s’appliquent
 tant aux militaires masculins que féminins.
 Art. 3
@@ -170,9 +169,9 @@ Service d’instruction
 512.21
 
 3 Le service militaire pour les capitaines occupant des fonctions spéciales ou ayant
+
 des aptitudes particulières selon l’appendice 2 dure jusqu’à la fin de l’année au
 cours de laquelle ils atteignent l’âge de 52 ans.
-
 Art. 5
 
 Prolongation du service militaire
@@ -220,11 +219,8 @@ fonction avec leur accord écrit s’ils rendent à l’armée, à la réserve d
 états-majors du Conseil fédéral ou à d’autres domaines de la défense générale des
 services importants dans l’exercice de leur fonction militaire, et s’ils sont les seuls à
 pouvoir rendre ces services.
-2 Les
-
-personnes qui peuvent être maintenues dans leur fonction après
+2 Les personnes qui peuvent être maintenues dans leur fonction après
 l’accomplissement du service militaire sont mentionnées à l’appendice 3, section 2.
-
 3 Elles peuvent être maintenues dans leur fonction au plus tard jusqu’à la fin de
 
 l’année au cours de laquelle elles atteignent l’âge de 65 ans.
@@ -244,13 +240,17 @@ Procédure concernant le consentement écrit
 prévoit de maintenir dans leur fonction après l’accomplissement du service militaire
 en sont avisés durant le premier trimestre de l’année en cours par l’organe chargé de
 l’administration ou par l’autorité militaire cantonale et sont consultés sur leur volonté d’être maintenus dans leur fonction.
-2 Les soldats, appointés, sous-officiers, officiers subalternes et capitaines qui, en raison de leur activité ou de leur situation professionnelles, doivent être maintenus
+2 Les soldats, appointés, sous-officiers, officiers subalternes et capitaines qui, en rai-
+
+son de leur activité ou de leur situation professionnelles, doivent être maintenus
 dans l’armée, sont consultés par l’intermédiaire de leur employeur.
 3 L’employeur confirme l’activité professionnelle de l’intéressé.
 4 Les militaires envoient leur réponse, accompagnée de la prise de position de
 l’employeur, au plus tard le 15 juillet de l’année en cours, à l’autorité militaire qui a
 fait la demande.
-5 Le service responsable de l’arme ou le service auxiliaire annonce par écrit aux officiers supérieurs le besoin relatif à leur maintien dans l’armée au début de l’année
+5 Le service responsable de l’arme ou le service auxiliaire annonce par écrit aux of-
+
+ficiers supérieurs le besoin relatif à leur maintien dans l’armée au début de l’année
 civile au cours de laquelle ils atteignent l’âge de 52 ans.
 6 Si les officiers supérieurs ne déposent pas une demande écrite de libération du service militaire au plus tard le 15 août de l’année concernée, leur consentement écrit
 est considéré comme donné.
@@ -290,8 +290,8 @@ lorsqu’ils ont 65 ans révolus.
 avant l’âge de 65 ans présentent, au plus tard le 15 août de l’année souhaitée pour la
 libération, une demande à l’autorité militaire dont ils dépendent.
 3 Les militaires qui sont maintenus dans leur fonction en raison de leur profession
-sont libérés lorsqu’ils cessent l’activité professionnelle concernée. Ils annoncent
 
+sont libérés lorsqu’ils cessent l’activité professionnelle concernée. Ils annoncent
 4
 
 Service d’instruction
@@ -300,7 +300,9 @@ Service d’instruction
 
 immédiatement à l’autorité militaire dont ils dépendent, par écrit et par
 l’intermédiaire de leur employeur, la cessation de cette activité.
-4 Les libérations s’effectuent au moment opportun le plus proche; le Groupe du personnel veille à l’exécution de la libération dans les cas visés à l’al. 1, let. c.
+4 Les libérations s’effectuent au moment opportun le plus proche; le Groupe du per-
+
+sonnel veille à l’exécution de la libération dans les cas visés à l’al. 1, let. c.
 
 Chapitre 3
 
@@ -348,9 +350,13 @@ Art. 12
 
 Définition
 
-1 L’obligation de servir comprend l’obligation d’accomplir des services d’instruction
+1 L’obligation
 
-de base et des services de perfectionnement de la troupe.
+de servir comprend l’obligation d’accomplir des
+d’instruction de base et des services de perfectionnement de la troupe.
+
+services
+
 2 L’appendice 4 fixe les genres de service d’instruction.
 
 Art. 13
@@ -528,12 +534,10 @@ particulières et militaires maintenus dans leur fonction
 1 Les capitaines occupant des fonctions spéciales ou ayant des aptitudes particulières
 selon l’appendice 2 ainsi que les militaires maintenus dans leur fonction selon
 l’appendice 3, section 2, accomplissent les services en fonction des besoins des formations dans lesquelles ils sont incorporés.
-2 A partir de 43 ans, ils accomplissent au maximum 38 jours de service dans une pé-
-
-riode de deux ans.
+2 A partir de 43 ans, ils accomplissent au maximum 38 jours de service dans une période de deux ans.
 3 Si des fonctions selon l’appendice 2 sont énumérées dans les tableaux d’effectif
-
 réglementaire avec le double grade capitaine/major, les majors exerçant ces fonctions sont soumis à l’obligation de servir des al. 1 et 2.
+
 Art. 18
 
 Militaires dont la durée du service est prolongée
@@ -603,9 +607,8 @@ Durée de l’astreinte aux services extraordinaires
 1 Les capitaines et les officiers supérieurs sont astreints aux services extraordinaires
 
 pour une durée de deux ans.
-2 L’astreinte peut être renouvelée à deux reprises au plus, chaque fois pour une durée
+2 L’astreinte peut être renouvelée à deux reprises au plus, chaque fois pour une durée de deux ans.
 
-de deux ans.
 Art. 21
 
 Limites maximales
@@ -657,14 +660,18 @@ Procédure
 compétents en matière de questions relatives au personnel, désignent les officiers qui
 doivent accomplir un service extraordinaire.
 2 Ils déterminent, en accord avec les personnes concernées, la date et la durée des
+
 services extraordinaires. Leur décision doit être approuvée par le Groupe du personnel.
 3 Si aucun accord ne peut être trouvé avec la personne concernée, le service compé-
 
 tent propose au Groupe du personnel d’astreindre cette personne à accomplir un service extraordinaire. Le Groupe du personnel statue sur la proposition au plus tard le
 30 septembre de l’année courante puis notifie sa décision à l’officier concerné, à
 l’auteur de la proposition et au teneur du contrôle de corps.
-4 Après l’entrée en force de la décision, le service compétent détermine, conjointement avec la personne concernée, la durée et la date des jours de service à accomplir.
+4 Après l’entrée en force de la décision, le service compétent détermine, conjointe-
+
+ment avec la personne concernée, la durée et la date des jours de service à accomplir.
 5 Le Groupe du personnel introduit dans le système de gestion du personnel de
+
 l’armée (PISA), pour tous les officiers concernés, l’obligation d’accomplir des services extraordinaires.
 
 Titre 4
@@ -703,9 +710,10 @@ c.
 les autres particularités inhérentes à l’accomplissement de certains services
 d’instruction.
 
-2 En cas de modification des besoins de l’instruction, le DDPS peut exceptionnellement prescrire, en lieu et place de certains services d’instruction spécifiés dans la
-présente ordonnance, l’accomplissement d’autres services de durée égale ou inférieure.
+2 En cas de modification des besoins de l’instruction, le DDPS peut exceptionnelle-
 
+ment prescrire, en lieu et place de certains services d’instruction spécifiés dans la
+présente ordonnance, l’accomplissement d’autres services de durée égale ou inférieure.
 Art. 24
 
 Imputation des services d’instruction
@@ -714,6 +722,7 @@ Imputation des services d’instruction
 
 tés sur l’obligation de servir du militaire qui les accomplit.
 2 Le DDPS peut imputer partiellement ou, à titre exceptionnel, totalement sur les
+
 services d’instruction l’engagement et la formation de militaires à l’étranger, dans la
 mesure où ils permettent d’acquérir des connaissances et une expérience utiles à une
 activité militaire future.
@@ -745,8 +754,7 @@ peuvent ordonner, à titre exceptionnel, de fractionner des écoles et des
 cours, notamment en cas de besoins particuliers en matière d’instruction ou
 en cas de réorganisations.
 
-3 Pour des mesures exceptionnelles et dans le but d’augmenter leur degré de disponibilité, le DDPS peut prévoir de convoquer certaines formations ou certains détachements avant la date prévue dans les tableaux des écoles et des cours, ou de les
-licencier après cette date. Les militaires touchés par cette mesure doivent en être avisés le plus rapidement possible par les commandants de troupe.
+3 Pour des mesures exceptionnelles et dans le but d’augmenter leur degré de disponibilité, le DDPS peut prévoir de convoquer certaines formations ou certains détachements avant la date prévue dans les tableaux des écoles et des cours, ou de les licencier après cette date. Les militaires touchés par cette mesure doivent en être avisés le plus rapidement possible par les commandants de troupe.
 4 Des cadres peuvent être convoqués à l’avance pour cinq jours supplémentaires au
 
 plus en vue de la préparation d’écoles et de cours, sous réserve que le nombre
@@ -779,10 +787,14 @@ b.
 
 après avoir accompli au moins 57 jours de service d’instruction des formations dans le grade et la fonction acquis en dernier lieu.
 
-2 L’exemption des services d’instruction est décidée par l’organe chargé de
+2 L’exemption
+
+des services d’instruction est décidée par l’organe chargé de
 l’administration ou par le teneur du contrôle de corps, en accord avec le chef des
 Femmes dans l’armée.
+
 3 Les militaires féminins exemptés sont incorporés dans la réserve de personnel. Ils
+
 peuvent être réincorporés dans des formations lorsque les motifs de l’exemption du
 service d’instruction sont caducs; l’art. 6, al. 2, demeure réservé.
 
@@ -816,6 +828,7 @@ Forme et compétence
 tions de mise sur pied publiques de l’armée, un ordre de marche personnel ou, dans
 des cas particuliers, oralement, par téléphone ou par d’autres moyens de transmission.
 2 En règle générale, l’ordre de marche est envoyé aux militaires astreints au plus tard
+
 six semaines avant le début du service.
 3 La compétence et la procédure en matière de convocation sont fixées à l’appen-
 
@@ -837,6 +850,7 @@ Instruction. Avancement
 
 2 Elle impose aux militaires astreints d’inclure leurs activités militaires dans la planification de leurs activités civiles.
 3 L’information de mise sur pied est publiée au plus tard à la fin septembre de
+
 l’année précédente, dans toutes les communes politiques et dans les médias.
 4 L’ordre de marche personnel règle les détails de l’entrée au service.
 
@@ -890,8 +904,7 @@ Les militaires astreints qui sont tenus d’entrer au service selon l’informat
 sur pied publique de l’armée, ou auxquels un service a été annoncé et qui n’ont pas
 encore reçu l’ordre de marche deux semaines avant le début du service, en informent
 immédiatement le commandant de leur formation d’incorporation ou l’office qui
-leur a annoncé le service. Ceux-ci examinent la situation et prennent les mesures
-nécessaires.
+leur a annoncé le service. Ceux-ci examinent la situation et prennent les mesures nécessaires.
 Art. 32
 
 Convocation en cas de procédure pénale ouverte pour refus de servir
@@ -949,6 +962,7 @@ Les journées partielles sont comptées comme jours entiers.
 4 Lors de l’introduction de nouveaux systèmes au service d’instruction pour les formations, l’inspecteur ou directeur compétent fixe les exigences qui doivent être
 remplies pour que l’instruction soit considérée comme accomplie.
 5 Il incombe au commandant du cours de décider si les exigences selon l’al. 4 sont
+
 remplies. Il décide pour chaque participant d’un éventuel licenciement anticipé ou
 d’une répétition des modules d’instruction qui n’ont pas été réussis.
 6 Les Forces terrestres, en accord avec les Forces aériennes, règlent les détails.
@@ -1062,8 +1076,8 @@ Imputation de la fin de semaine entre le cours de cadres et le cours
 de répétition ou le cours tactique/technique
 
 1 La fin de semaine entre le cours de cadres et le cours de répétition est imputée à
-raison de deux jours sur la durée totale des services obligatoires des militaires astreints, dans les cas ci-après:
 
+raison de deux jours sur la durée totale des services obligatoires des militaires astreints, dans les cas ci-après:
 a.
 
 lorsque, en qualité de cadres, ils accomplissent intégralement ou en partie le
@@ -1077,7 +1091,9 @@ cadres puis accomplissent intégralement ou en partie le cours de répétition
 qui suit, et qu’il n’existe que des jours de fin de semaine entre ces deux
 cours.
 
-2 La fin de semaine entre le cours de cadres et le cours tactique/technique est imputée sur la durée totale des services obligatoires des militaires nécessaires à la préparation des cours, mais non sur celle des participants aux cours.
+2 La fin de semaine entre le cours de cadres et le cours tactique/technique est impu-
+
+tée sur la durée totale des services obligatoires des militaires nécessaires à la préparation des cours, mais non sur celle des participants aux cours.
 
 Section 4
 
@@ -1167,9 +1183,9 @@ Remplacement de services non accomplis
 
 une nouvelle fonction, la période d’instruction manquée doit être remplacée.
 2 Dans des cas particuliers, l’inspecteur ou le directeur responsable de l’instruction
+
 des militaires qui doivent remplacer un service peut ordonner que le service soit
 remplacé dans une autre période d’instruction.
-
 Art. 43
 
 Période du service de remplacement
@@ -1181,11 +1197,12 @@ remplacement doit être fixée.
 
 riode de remplacement.
 3 Le service d’instruction des formations non effectué ou réputé non accompli est
-
 remplacé en règle générale les années dans lesquelles, selon le tableau des cours, les
 militaires concernés ne sont pas astreints au service; les services dans la même année
 selon l’art. 45, al. 2, ainsi que les art. 44, 45 et 59 LAAM demeurent réservés.
-4 Les sous-officiers supérieurs et les officiers incorporés dans des formations accomplissant chaque année le service d’instruction des formations peuvent être convoqués pour accomplir un service de remplacement la même année que le service
+4 Les sous-officiers supérieurs et les officiers incorporés dans des formations ac-
+
+complissant chaque année le service d’instruction des formations peuvent être convoqués pour accomplir un service de remplacement la même année que le service
 d’instruction ordinaire de la formation; cette prescription est valable pour les soldats, appointés, caporaux et sergents uniquement dans le cas où, consécutivement à
 un déplacement de service, ils n’ont pas accompli un service d’instruction de la formation.
 
@@ -1213,8 +1230,9 @@ Motifs
 1 Un déplacement du service ou un service anticipé peut être ordonné pour des rai-
 
 sons d’ordre militaire par les autorités responsables ou autorisé sur demande du militaire astreint, pour des raisons personnelles.
-2 Un déplacement du service ou un service anticipé peut être ordonné pour des raisons d’ordre militaire, notamment:
+2 Un déplacement du service ou un service anticipé peut être ordonné pour des rai-
 
+sons d’ordre militaire, notamment:
 a.
 
 pour répondre au besoin en spécialistes et en cadres dans les services
@@ -1249,9 +1267,7 @@ Demandes
 
 service ou de service anticipé aux autorités figurant à l’appendice 7, en principe
 deux mois au plus tard avant le début du service.
-2 Les demandes doivent être motivées et accompagnées des moyens de preuve né-
-
-cessaires; les étudiants joignent à la demande une confirmation de la direction de
+2 Les demandes doivent être motivées et accompagnées des moyens de preuve nécessaires; les étudiants joignent à la demande une confirmation de la direction de
 l’école ou de la personne mandatée à cet effet. La confirmation doit mentionner sans
 équivoque le risque que fait encourir une absence prolongée pour la poursuite et la
 réussite des études. Les certificats médicaux doivent être présentés sous pli fermé.
@@ -1280,8 +1296,8 @@ les réglementations particulières pour les membres des formations d’alarme a
 que pour la convocation de sous-officiers supérieurs et d’officiers aux services
 d’instruction de base.
 7 Le commandant examine et décide si un congé personnel accordé dans les limites
-de la durée admissible est suffisant ou si un licenciement est nécessaire.
 
+de la durée admissible est suffisant ou si un licenciement est nécessaire.
 Art. 47
 
 Effet de la demande et du déplacement du service
@@ -1300,33 +1316,37 @@ Procédure et compétences
 1 La procédure et les compétences en matière de présentation et de traitement des
 
 demandes sont réglées à l’appendice 7.
-2 La décision concernant une demande de déplacement du service ou de service anticipé est notifiée par écrit aux militaires astreints; une décision négative doit être
-motivée avec indication d’une possibilité de réexamen unique.
+2 La décision concernant une demande de déplacement du service ou de service anti-
 
+cipé est notifiée par écrit aux militaires astreints; une décision négative doit être
+motivée avec indication d’une possibilité de réexamen unique.
 Art. 49
 
 Directives pour la décision
 
-1 Les demandes ne peuvent être admises, eu égard à l’intérêt général, que lorsque des
+1 Les demandes ne peuvent être admises, eu égard à l’intérêt général, que lorsque
 
-motifs impératifs existent ou qu’un refus créerait une situation intolérable pour le
-militaire astreint ou son employeur.
+des motifs impératifs existent ou qu’un refus créerait une situation intolérable pour
+le militaire astreint ou son employeur.
 2 Les demandes en vue d’accomplir l’école de recrues par anticipation en raison de
+
 la formation civile sont en règle générale admises.
 3 Les commandants des formations d’incorporation des militaires concernés doivent
+
 être appelés à collaborer dans tous les cas de requête relatifs à des services
 d’instruction des formations qui ne sont pas régis par l’al. 5 ou par l’art. 52.
 4 Les demandes de déplacement du service doivent être rejetées si les besoins invo-
 
 qués par le requérant peuvent être satisfaits par l’octroi d’un congé personnel dans le
 cadre de la durée autorisée.
-5 Sont notamment considérées comme raisons impératives pour déplacer un service:
 
 18
 
 Service d’instruction
 
 512.21
+
+5 Sont notamment considérées comme raisons impératives pour déplacer un service:
 
 a.
 
@@ -1373,7 +1393,6 @@ un séjour ininterrompu à l’étranger de plus de six mois, dans la mesure où
 les conditions d’octroi d’un congé pour l’étranger font défaut.
 
 6 Lors de décisions concernant un déplacement du service ou un service anticipé, il
-
 est tenu compte des recommandations du Comité Olympique Suisse et des offices de
 liaison entre l’armée et les universités ou écoles techniques supérieures et hautes
 écoles spécialisées.
@@ -1391,7 +1410,9 @@ b.
 le service d’instruction avec la formation d’incorporation a la priorité sur les
 cours avec une autre formation; l’art. 45, al. 2, est réservé.
 
-8 Lorsque des militaires astreints sont en retard dans l’accomplissement de leur obligation de servir, l’octroi d’un déplacement du service peut être conditionné à une
+8 Lorsque des militaires astreints sont en retard dans l’accomplissement de leur obli-
+
+gation de servir, l’octroi d’un déplacement du service peut être conditionné à une
 date impérative pour le remplacement de ce service.
 
 19
@@ -1515,10 +1536,13 @@ c.
 la participation au service d’honneur, ainsi que l’engagement des fanfares
 militaires lors de fêtes et de manifestations.
 
-4 En dehors des écoles, les militaires peuvent être convoqués chaque année à un service volontaire d’une durée de 38 jours au maximum en vertu de l’al. 3.
-5 Les militaires qui sont en retard dans l’accomplissement de leur obligation de servir ne sont en principe convoqués à des services volontaires qu’après la fixation du
-service de remplacement.
+4 En dehors des écoles, les militaires peuvent être convoqués chaque année à un ser-
 
+vice volontaire d’une durée de 38 jours au maximum en vertu de l’al. 3.
+5 Les militaires qui sont en retard dans l’accomplissement de leur obligation de ser-
+
+vir ne sont en principe convoqués à des services volontaires qu’après la fixation du
+service de remplacement.
 Art. 54
 
 Imputation et contrôles militaires
@@ -1527,10 +1551,11 @@ Imputation et contrôles militaires
 
 res, sous réserve d’autres dispositions du DDPS.
 2 Les services volontaires sont inscrits dans le livret de service et dans PISA selon
+
 les dispositions sur les contrôles militaires.
 3 Si un militaire accomplit des services volontaires sans qu’ils soient imputés sur la
-durée totale des services obligatoires, il ne bénéficiera d’aucun avantage:
 
+durée totale des services obligatoires, il ne bénéficiera d’aucun avantage:
 a.
 
 lors des procédures de déplacement de service ou de promotion;
@@ -1564,12 +1589,10 @@ b.
 par les militaires cantonaux ou pour ceux-ci,
 à l’autorité militaire cantonale.
 
-2 Les demandes doivent être motivées, accompagnées des moyens de preuve néces-
-
-saires et signées par l’auteur de la demande. Dans tous les cas, le consentement écrit
+2 Les demandes doivent être motivées, accompagnées des moyens de preuve nécessaires et signées par l’auteur de la demande. Dans tous les cas, le consentement écrit
 du militaire à accomplir des services volontaires doit être remis avec la demande.
-3 Concernant les services pour l’amélioration de l’encadrement dans les écoles ou les
-cours, la demande doit être accompagnée:
+3 Concernant les services pour l’amélioration de l’encadrement dans les écoles ou
+les cours, la demande doit être accompagnée:
 
 a.
 
@@ -1696,9 +1719,9 @@ Art. 59
 
 Décision
 
-1 Le commandant directement supérieur du service dans lequel se trouve le requérant
+1 Le commandant directement supérieur du service dans lequel se trouve le requé-
 
-décide au sujet de la demande dans la mesure où les commandants des Grandes
+rant décide au sujet de la demande dans la mesure où les commandants des Grandes
 Unités n’en décident pas autrement.
 2 La décision est communiquée par écrit aux requérants.
 
@@ -1750,7 +1773,11 @@ suivent l’approbation de la proposition d’avancement.
 accomplissent en cette qualité le service pratique directement après le service
 d’instruction pour le grade supérieur, mais au plus tard dans les trois ans qui suivent
 la promotion.
-3 Le service pratique selon la présente ordonnance que doivent accomplir les militaires astreints est effectué:
+3 Le service pratique selon la présente ordonnance que doivent accomplir les militai-
+
+res astreints est effectué:
+
+24
 
 a.
 
@@ -1762,13 +1789,11 @@ b.
 conformément aux directives du Groupe du personnel après entente avec les
 services responsables de l’instruction et de son application.
 
-4 Des exceptions aux al. 1 et 2 peuvent être décidées:
-
-24
-
 Service d’instruction
 
 512.21
+
+4 Des exceptions aux al. 1 et 2 peuvent être décidées:
 
 a.
 
@@ -1827,17 +1852,17 @@ b.
 Cours tactiques/techniques: deux jours de semaine au plus pour les aides de
 commandement et les commandants.
 
-2 Le commandant de la Grande Unité peut réduire à trois jours au plus la durée des
-
-cours de cadres des officiers pour les cours de répétition dans le modèle d’exception
-qui prévoit des cours tactiques/techniques réduits.
 25
 
 512.21
 
-Art. 65
-
 Instruction. Avancement
+
+2 Le commandant de la Grande Unité peut réduire à trois jours au plus la durée des
+
+cours de cadres des officiers pour les cours de répétition dans le modèle d’exception
+qui prévoit des cours tactiques/techniques réduits.
+Art. 65
 
 Cours de répétition
 
@@ -1845,15 +1870,15 @@ Cours de répétition
 
 19 jours (modèle de base), soit chaque année à un cours de répétition de douze jours
 (modèle d’exception); la réglementation spéciale de l’art. 15 demeure réservée.
-2 Les soldats, les appointés et les sous-officiers effectuent les cours de répétition cor-
-
-respondant à leur incorporation, grade et fonction, jusqu’à l’accomplissement de la
+2 Les soldats, les appointés et les sous-officiers effectuent les cours de répétition correspondant à leur incorporation, grade et fonction, jusqu’à l’accomplissement de la
 durée totale des services obligatoires.
-3 Les soldats, les appointés et les sous-officiers ne sont plus convoqués à des services d’instruction dans la dernière année de leur obligation de servir; la convocation
+3 Les soldats, les appointés et les sous-officiers ne sont plus convoqués à des servi-
+
+ces d’instruction dans la dernière année de leur obligation de servir; la convocation
 relative au remplacement de services d’instruction renvoyés sur demande du militaire astreint, demeure réservée.
 4 Les officiers effectuent en règle générale tous les cours de leur formation jusqu’à
-
 l’accomplissement de la durée totale des services obligatoires.
+
 Art. 66
 
 Convocation au service d’instruction des formations en dehors
@@ -1883,10 +1908,16 @@ d’incorporation n’a pas de cours de répétition;
 
 b.
 
+26
+
 dans le modèle d’exception,
 1. sous forme de cours tactiques/techniques réduits tous les deux ans,
 2. sous forme d’instruction tactique/technique annuelle dans le contexte
 du cours de cadres ou du cours de répétition.
+
+Service d’instruction
+
+512.21
 
 2 Les cours tactiques/techniques durent:
 
@@ -1900,13 +1931,6 @@ b.
 dans le modèle d’exception, cinq jours au plus pour les officiers.
 
 3 En cas de besoin, ils peuvent être effectués en deux parties.
-
-26
-
-Service d’instruction
-
-512.21
-
 4 Des sous-officiers peuvent être convoqués à des cours tactiques/techniques en cas
 
 de besoin.
@@ -1917,9 +1941,9 @@ Art. 69
 
 Cours de reconversion
 
-1 Les formations recevant une nouvelle organisation ou un nouveau matériel sont
+1 Les formations recevant une nouvelle organisation ou un nouveau matériel sont re-
 
-reconverties, selon les possibilités, durant les cours de répétition. Si nécessaire, le
+converties, selon les possibilités, durant les cours de répétition. Si nécessaire, le
 Conseil fédéral ordonne l’accomplissement de services supplémentaires dans le cadre des cours de reconversion.
 2 Le DDPS décide qui est compétent pour la direction du cours de reconversion.
 
@@ -1931,8 +1955,8 @@ Services d’assistance à l’instruction
 
 en règle générale le nombre de jours qu’ils doivent accomplir avec leur propre formation.
 2 Peuvent, en cas de besoin, accomplir des services d’assistance à l’instruction dans
-des écoles de recrues:
 
+des écoles de recrues:
 a.
 
 les commandants d’unités de troupe, avec l’accord du commandant de leur
@@ -1969,6 +1993,12 @@ e.
 
 les contrôles et l’avancement.
 
+27
+
+512.21
+
+Instruction. Avancement
+
 Chapitre 4
 
 Autres services de la troupe6
@@ -1977,19 +2007,8 @@ Art. 71
 1 Peuvent être convoqués pour des visites d’écoles, de cours et d’exercices, pour le
 contrôle d’écoles, de cours et d’exercices, pour la reconnaissance en vue du cours
 préparatoire de cadres et du cours de répétition, pour le contrôle d’installations, pour
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 190).
-
-27
-
-512.21
-
-Instruction. Avancement
-
 des rapports et des services d’arbitrage ainsi que pour les remises de commandement:
+
 a.
 
 jusqu’à trois jours, les appointés exerçant la fonction justifiant la convocation, les sous-officiers et les sous-officiers supérieurs;
@@ -2006,10 +2025,11 @@ d.
 
 jusqu’à sept jours, les officiers supérieurs.
 
-2 Les militaires astreints au service peuvent être convoqués à des services
+2 Les
+
+militaires astreints au service peuvent être convoqués à des services
 d’instruction des formations pour sept jours de service supplémentaires au plus
 pour:
-
 a.
 
 des travaux durant le cours préparatoire de cadres et des préparatifs tels que
@@ -2036,6 +2056,8 @@ période de 300 jours. Il s’agit d’un service volontaire pour un nombre limi
 en seule période nécessite l’engagement de sous-officiers, de sous-officiers supérieurs et d’officiers afin de renforcer les effectifs du personnel enseignant.
 3 Le chef des Forces terrestres règle les détails, notamment:
 
+6
+
 28
 
 a.
@@ -2050,6 +2072,11 @@ c.
 
 les écoles responsables;
 
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+
+Service d’instruction
+
 d.
 
 l’occupation et la logistique;
@@ -2061,8 +2088,6 @@ les contrôles et les promotions;
 f.
 
 l’engagement du personnel enseignant.
-
-Service d’instruction
 
 512.21
 
@@ -2078,9 +2103,10 @@ Art. 73
 
 Contenu
 
-1 La qualification est l’appréciation militaire de la façon dont ceux qui accomplissent
+1 La qualification est l’appréciation militaire de la façon dont ceux qui accomplis-
 
-du service exercent leur fonction. Elle donne des renseignements sur leurs prestations et leurs aptitudes, ainsi que sur leur personnalité.
+sent du service exercent leur fonction. Elle donne des renseignements sur leurs
+prestations et leurs aptitudes, ainsi que sur leur personnalité.
 2 Elle donne également des renseignements sur l’aptitude à occuper la position pré-
 
 vue des candidats à un grade supérieur ou à une nouvelle fonction.
@@ -2121,7 +2147,13 @@ quel le militaire concerné effectue du service. Avant d’établir la qualifica
 spécialiste, il consulte les supérieurs techniques compétents.
 2 Les qualifications établies ne peuvent plus être modifiées.
 
+29
+
+512.21
+
 Art. 76
+
+Instruction. Avancement
 
 Communication
 
@@ -2132,12 +2164,6 @@ Communication
 a.
 
 aux soldats, s’ils sont proposés comme appointés ou pour l’instruction menant au grade de caporal;
-
-29
-
-512.21
-
-Instruction. Avancement
 
 b.
 
@@ -2190,21 +2216,27 @@ Remise, approbation et annulation de propositions
 
 fonction sont remises à la fin du service, exceptionnellement aussi hors d’un service
 s’il existe des éléments permettant de prendre une décision.
-2 Les compétences en matière de remise et d’approbation de propositions pour
+2 Les
+
+compétences en matière de remise et d’approbation de propositions pour
 l’obtention d’un grade supérieur sont régies par les dispositions de l’appendice 8.
+
 3 Les organes responsables de l’approbation selon l’appendice 8 annulent la proposition s’ils ne peuvent l’approuver ou la maintenir.
-4 En cas de condamnation en raison d’une non-entrée dans un service d’instruction
-pour un grade supérieur, les tribunaux de division de la justice militaire peuvent
-également, à titre exceptionnel, annuler une proposition.
-5 Les Forces terrestres édictent des directives sur la procédure en matière de propositions.
 
 30
 
 Service d’instruction
 
-Art. 80
-
 512.21
+
+4 En cas de condamnation en raison d’une non-entrée dans un service d’instruction
+
+pour un grade supérieur, les tribunaux de division de la justice militaire peuvent
+également, à titre exceptionnel, annuler une proposition.
+5 Les Forces terrestres édictent des directives sur la procédure en matière de propo-
+
+sitions.
+Art. 80
 
 Contrôle
 
@@ -2214,8 +2246,8 @@ des de sous-officier, de sous-officier supérieur et de lieutenant tiennent un c
 des propositions pour l’instruction en vue d’un grade supérieur ou d’une nouvelle
 fonction.
 2 S’agissant des officiers, le contrôle est du ressort du commandant de la Grande
-
 Unité ou du supérieur responsable des affaires de personnel.
+
 Art. 81
 
 Approbation en matière de convocation
@@ -2260,7 +2292,13 @@ promotion.
 4 Les compétences nécessaires à l’établissement de la proposition d’avancement et à
 l’exécution de la promotion sont déterminées à l’appendice 8.
 
+31
+
+512.21
+
 Art. 83
+
+Instruction. Avancement
 
 Conditions spécifiques pour la promotion
 
@@ -2271,18 +2309,8 @@ l’appendice 5.
 2 Pour les fonctions d’aides de commandement, la promotion est admise uniquement
 
 au grade immédiatement supérieur.7
-7
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 190).
-
-31
-
-512.21
-
-Instruction. Avancement
-
 3 Ne peut être promue au grade d’officier d’état-major que la personne qui a revêtu
+
 le grade d’officier pendant au moins six ans.8
 4 Pour les fonctions d’officier, deux promotions au maximum sont possibles au sein
 de l’état-major de l’armée. Les fonctions de commandant et celles des régiments de
@@ -2324,9 +2352,26 @@ lieutenant et d’officier d’état-major général a lieu à la fin du dernier
 être accompli pour la promotion.
 2 Les promotions selon l’al. 1 sont effectives le jour qui suit le licenciement;
 l’inscription dans le livret de service et dans les contrôles porte la date de ce jour-là.
-3 La promotion aux grades de capitaine, de major, de lieutenant-colonel et de colonel
-a lieu, en règle générale, chaque trimestre.
+3 La promotion aux grades de capitaine, de major, de lieutenant-colonel et de colo-
+
+nel a lieu, en règle générale, chaque trimestre.
+
+7
+8
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+
+Service d’instruction
+
+512.21
+
 4 La promotion aux grades de lieutenant-colonel et de colonel avec fonction de
+
 commandant de régiment a lieu le 1er janvier ou le 1er juillet.
 5 Le moment de la promotion au grade d’officier supérieur est déterminé en fonction
 
@@ -2336,26 +2381,16 @@ Art. 86
 Notification
 
 La promotion est notifiée au militaire par l’inscription dans le livret de service.
-
-8
-
-32
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 190).
-
-Service d’instruction
-
 Art. 87
-
-512.21
 
 Acte de promotion
 
 1 La personne promue reçoit un acte de promotion. Aucun acte n’est délivré en cas
 
 de promotion au grade de premier-lieutenant.
-2 L’acte de promotion mentionne la date de la promotion, le grade et, en cas de promotion jusqu’au grade de colonel compris, l’appartenance à l’Etat-major général,
+2 L’acte de promotion mentionne la date de la promotion, le grade et, en cas de pro-
+
+motion jusqu’au grade de colonel compris, l’appartenance à l’Etat-major général,
 l’arme ou le service auxiliaire.
 3 L’acte de promotion est délivré:
 
@@ -2396,7 +2431,19 @@ stage de formation technique avant de revêtir sa nouvelle fonction peut la rev�
 malgré tout s’il s’engage par écrit, envers le commandant de la Grande Unité dont il
 fait partie ou envers un supérieur du même échelon hiérarchique, à suivre l’instruction technique requise dans les deux ans à compter de la date à laquelle il aura
 revêtu sa nouvelle fonction.9
+
+9
+
+Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+
+33
+
+512.21
+
 Art. 89
+
+Instruction. Avancement
 
 Compétences lors de nouvelles incorporations et de transferts
 d’officiers
@@ -2408,19 +2455,7 @@ Art. 90
 Période des nouvelles incorporations et des transferts d’officiers
 
 Les nouvelles incorporations et les transferts peuvent avoir lieu chaque trimestre.
-
-9
-
-Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2001 190).
-
-33
-
-512.21
-
 Art. 91
-
-Instruction. Avancement
 
 Attribution d’un commandement ou d’une fonction ad intérim
 
@@ -2451,12 +2486,22 @@ Ajournement en raison d’une procédure en cours
 1 Lorsqu’une procédure pénale est ouverte contre un candidat, celui-ci ne peut pas
 
 être promu durant cette période. L’accomplissement d’un service d’instruction en
-vue d’un grade plus élevé ou d’une nouvelle fonction ne sont admis, durant cette
-période, qu’avec l’accord du Groupe du personnel.
+vue d’un grade plus élevé ou d’une nouvelle fonction ne sont admis, durant cette période, qu’avec l’accord du Groupe du personnel.
 2 Si la procédure pénale est suspendue, ou lorsqu’il y a acquittement ou condamnation à une amende ou à des arrêts, la promotion peut avoir lieu rétroactivement à la
 date prévue initialement.
 3 Un candidat ne peut accomplir un service d’instruction en vue d’un grade plus élevé, assumer une nouvelle fonction ou être promu qu’avec l’accord du Groupe du
 personnel, si ce dernier a été informé:
+
+10
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+
+Service d’instruction
+
+512.21
 
 a.
 
@@ -2474,17 +2519,6 @@ la procédure de poursuite ou de mise en faillite est suspendue, le candidat peu
 admis au service d’instruction en vue d’un grade plus élevé, ou la nouvelle fonction
 peut lui être attribuée. Dans de tels cas, la promotion peut avoir lieu rétroactivement
 à la date prévue initialement.
-10
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 190).
-
-Service d’instruction
-
-512.21
-
 5 Dans les cas cités à l’al. 3, les services administratifs compétents sont autorisés à
 effectuer des examens plus détaillés.
 
@@ -2494,8 +2528,7 @@ Ajournement et transfert en raison d’une condamnation
 
 1 La personne qui a été condamnée pour un crime ou un délit à une peine privative
 
-de liberté ou à une mesure de sûreté conformément au code pénal suisse peut, en
-règle générale, être autorisée à faire le service d’instruction en vue d’un grade plus
+de liberté ou à une mesure de sûreté conformément au code pénal suisse peut, en règle générale, être autorisée à faire le service d’instruction en vue d’un grade plus
 élevé, ou le service pratique, ou être promue, uniquement:
 a.
 
@@ -2509,9 +2542,9 @@ si la peine a été radiée du casier judiciaire, en cas de condamnation sans su
 à la demande du condamné, de son commandant de troupe ou de l’organe chargé de
 l’administration, lorsque le comportement du condamné le justifie.
 3 Le Groupe du personnel peut transférer un condamné dans une nouvelle fonction
+
 ou lui attribuer une nouvelle incorporation. Il procède à l’audition préalable du
 commandant de la Grande Unité ou du supérieur responsable du traitement des affaires de personnel. L’audition des autorités militaires cantonales responsables est nécessaire lorsqu’il s’agit de militaires affectés à une formation cantonale.
-
 Art. 95
 
 Promotions ou mutations illicites
@@ -2531,6 +2564,12 @@ b.
 pour les commandants de régiment, le Conseil fédéral sur proposition du
 DDPS.
 
+35
+
+512.21
+
+Instruction. Avancement
+
 Section 6
 
 Réglementations particulières
@@ -2545,25 +2584,18 @@ sonnel de service de la réserve de personnel (office fédéral, région d’ins
 Grande Unité, etc.):
 a.
 
-au maximum 30 % de l’effectif réglementaire des soldats au grade
-d’appointé, et
+au maximum 30 % de l’effectif réglementaire des soldats au grade d’appointé, et
 
 b.
 
-au maximum 40 % de l’effectif réglementaire des caporaux au grade de
-sergent.
-
-35
-
-512.21
-
-Instruction. Avancement
+au maximum 40 % de l’effectif réglementaire des caporaux au grade de sergent.
 
 2 Dans les détachements de police militaire, les caporaux engagés en qualité de chefs
+
 de postes peuvent, en dérogation à l’al. 1, être promus au grade de sergent.
 3 Les projets de promotion aux grades d’appointé et de sergent doivent être remis à
-temps à l’organe qui tient les contrôles de corps. Celui-ci interdit la promotion lorsque les conditions de l’art. 82 ne sont pas remplies.
 
+temps à l’organe qui tient les contrôles de corps. Celui-ci interdit la promotion lorsque les conditions de l’art. 82 ne sont pas remplies.
 Art. 9711
 
 Double grade et grade multiple
@@ -2581,9 +2613,15 @@ Art. 98
 Prise en charge d’un nouveau commandement ou d’une nouvelle
 fonction
 
-1 Les sous-officiers ou les officiers qui prennent en charge un nouveau commandement ou une nouvelle fonction doivent accomplir les services d’instruction prescrits
+1 Les sous-officiers ou les officiers qui prennent en charge un nouveau commande-
+
+ment ou une nouvelle fonction doivent accomplir les services d’instruction prescrits
 par l’appendice 5.
 2 Les dispositions ci-après dérogent à l’al. 1:
+
+11
+
+36
 
 a.
 
@@ -2599,9 +2637,17 @@ change de fonction pour assumer une fonction d’aide de commandement de
 même échelon (corps de troupe ou Grande Unité), il est dispensé
 d’accomplir le stage de formation d’état-major prévu par l’appendice 5.
 
-3 Si un aide de commandement ayant le grade de capitaine prend en charge un commandement d’unité, il doit impérativement accomplir le stage de commandement I et
-le service pratique avant la prise en charge du commandement.
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
 
+512.21
+
+Service d’instruction
+
+3 Si un aide de commandement ayant le grade de capitaine prend en charge un com-
+
+mandement d’unité, il doit impérativement accomplir le stage de commandement I et
+le service pratique avant la prise en charge du commandement.
 Art. 99
 
 Consentement en vue de la remise des propositions pour un grade
@@ -2609,33 +2655,78 @@ supérieur
 
 Si seul un certain nombre d’années de grade sont nécessaires pour la promotion à un
 grade supérieur, le consentement du militaire concerné doit être obtenu avant la remise des propositions pour le grade supérieur.
-
-11
-
-36
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 190).
-
-Service d’instruction
-
 Art. 100
-
-512.21
 
 Corps des instructeurs, escadre de surveillance et Corps
 des gardes-fortifications
 
 1 Les membres du Corps des instructeurs, de l’escadre de surveillance et du Corps
+
 des gardes-fortifications doivent remplir les conditions prescrites dans la présente
 ordonnance pour des promotions à des commandements et à des fonctions de
 l’armée.
 2 S’ils ont enseigné des blocs d’instruction dans des écoles, ils sont dispensés de
 l’accomplissement de ces blocs d’instruction pour une promotion ou pour la prise en
 charge d’une fonction.
-3 Les officiers de carrière peuvent accomplir les stages de formation de commande-
+3 Les officiers de carrière peuvent accomplir les stages de formation de commandement au lieu des stages de formation d’état-major prévus et inversement.
 
-ment au lieu des stages de formation d’état-major prévus et inversement.
+Art. 100a12
+
+Promotion au grade d’adjudant sous-officier
+
+1 Les futurs sous-officiers de carrière qui revêtent le grade de fourrier ou de sergent-
+
+major sont promus sans autre condition au grade d’adjudant sous-officier après avoir
+accompli le stage de formation de base I à l’Ecole des sous-officiers de carrière de
+l’armée. Il n’est pas nécessaire de leur confier une fonction au grade d’adjudant
+sous-officier à la troupe.
+2 Ils accomplissent les services d’instruction des formations (SIF) dans les sept (mo-
+
+dèle de base) ou quatre (modèle d’exception) premières années de fonction en qualité de sous-officiers supérieurs, en règle générale comme fourrier ou comme sergent-major de l’unité de troupe.
+3 Ils accomplissent le reste de leur service obligatoire dans les services d’instruction
+
+des formations en qualité d’instructeurs de la troupe conformément à leur formation
+spécifique en qualité d’instructeurs. Leur incorporation militaire est régie par leur
+engagement.
+
+12
+
+Introduit par le ch. II 7 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de la LPers
+pour l’administration fédérale, en vigueur depuis le 1er janv. 2002 (RS 172.220.111.2)
+
+37
+
+512.21
+
+Art. 100b13
+
+Instruction. Avancement
+
+Promotion au grade d’adjudant d’état major
+
+1 Les sous-officiers de carrière qui revêtent le grade d’adjudant sous-officier sont
+
+promus au grade d’adjudant d’état-major après avoir accompli l’instruction complémentaire selon les dispositions de l’ordonnance du DDPS du 9 décembre 1996
+concernant l’Ecole des sous-officiers de carrière de l’armée14. Il n’est pas nécessaire
+de leur confier à la troupe une fonction au grade d’adjudant d’état-major.
+2 La promotion a lieu le 1er janvier ou le 1er juillet.
+3 Les sous-officiers de carrière qui sont promus au grade d’adjudant d’état-major en
+vertu de la présente disposition sont, en règle générale, incorporés dans la réserve de
+personnel. Le chef des Forces terrestres règle les modalités en accord avec le commandant des Forces aériennes.
+4 Au maximum 45 jours peuvent être comptabilisés dans la durée totale des services
+obligatoires à titre de jours d’instruction accomplis dans les stages de formation
+d’état-major, dans les stages de formation de commandement, dans les stages de
+formation technique et au cours de l’instruction complémentaire visée à l’al. 1.
+
+Art. 100c15
+
+Assistants des attachés de défense
+
+1 Les sous-officiers de carrière qui sont prévus pour devenir assistants d’un attaché
+
+de défense et qui ne possèdent pas déjà le grade d’adjudant d’état-major peuvent revêtir ce grade pour la durée de leur fonction.
+2 Le chef de l’Etat-major général réglemente l’instruction.
+
 Art. 101
 
 Attribution du grade pour une durée limitée
@@ -2650,8 +2741,24 @@ de l’exercice de leur charge ou de leur fonction à l’étranger.
 l’engagement ou l’exercice de la charge ou de la fonction. Les militaires reprennent
 leur grade initial.
 
+13
+14
+15
+
+38
+
+Introduit par le ch. II 7 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de la LPers
+pour l’administration fédérale, en vigueur depuis le 1er janv. 2002 (RS 172.220.111.2)
+RS 512.413
+Introduit par le ch. II 7 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de la LPers
+pour l’administration fédérale, en vigueur depuis le 1er janv. 2002 (RS 172.220.111.2)
+
+Service d’instruction
+
 Chapitre 2
 Section 1
+
+512.21
 
 Nomination au grade d’officier spécialiste
 Champ d’application
@@ -2678,12 +2785,6 @@ b.
 
 la personne concernée est compétente en raison de sa formation civile ainsi
 que de son activité et de sa situation professionnelles.
-
-37
-
-512.21
-
-Instruction. Avancement
 
 Art. 104
 
@@ -2713,6 +2814,12 @@ plus.
 
 même niveau dont les tableaux d’effectif réglementaire comprennent des officiers
 spécialistes.
+
+39
+
+512.21
+
+Instruction. Avancement
 
 Section 3
 
@@ -2748,14 +2855,9 @@ cide de la nouvelle affectation.
 4 Dans le cas des officiers spécialistes dont la nomination a été retirée, le Groupe du
 
 personnel examine s’ils peuvent être maintenus dans l’armée.
+5 S’ils ne peuvent plus être maintenus dans l’armée, ils doivent être libérés du ser-
 
-38
-
-Service d’instruction
-
-512.21
-
-5 S’ils ne peuvent plus être maintenus dans l’armée, ils doivent être libérés du service militaire; le Groupe du personnel en informe l’organe de protection civile de la
+vice militaire; le Groupe du personnel en informe l’organe de protection civile de la
 commune de domicile selon les dispositions sur les contrôles militaires.
 6 La personne concernée est entendue au sujet du retrait de la fonction d’officier et
 du maintien dans l’armée.
@@ -2770,6 +2872,9 @@ Conditions
 
 Outre l’accomplissement de l’école de recrues, l’instruction technique pour aumôniers de 19 jours, l’aptitude au service militaire et la recommandation par l’autorité
 militaire du canton de domicile, les conditions ci-après doivent être remplies.
+
+40
+
 a.
 
 Pour les aumôniers évangéliques-réformés:
@@ -2782,7 +2887,11 @@ Pour les aumôniers catholiques-romains:
 1. être reconnu en qualité de prêtre par l’ordinariat épiscopal ou le supérieur religieux compétent;
 2. être recommandé par l’ordinariat épiscopal compétent.
 
+Service d’instruction
+
 c.
+
+512.21
 
 Pour les diacres et les assistants pastoraux catholiques-romains officiant
 dans l’armée:
@@ -2804,6 +2913,7 @@ Droits et devoirs
 diacre catholique-romain devient capitaine diacre et l’assistant pastoral est nommé
 capitaine assistant pastoral. Ils ont alors les droits et les devoirs d’un officier.
 2 Les candidats aumôniers chefs de service reçoivent une instruction technique de
+
 cinq jours au maximum.
 3 Le chef de l’Etat-major général règle, dans le domaine de l’aumônerie militaire:
 
@@ -2811,13 +2921,7 @@ a.
 
 la mission et l’organisation de l’aumônerie de l’armée;
 
-39
-
-512.21
-
 b.
-
-Instruction. Avancement
 
 les détails lors du recrutement, de la nomination, de l’incorporation, de
 l’instruction ainsi que les tâches incombant aux aumôniers et aux aumôniers
@@ -2846,19 +2950,26 @@ Manière d’agir
 
 mandement ou d’une fonction, parce que cette personne ne satisfait plus aux exigences de la fonction, l’en avertit le plus tôt possible par écrit en lui signalant les raisons de sa décision.
 2 Si l’avertissement reste sans effet, la personne concernée est mise une nouvelle fois
+
 à l’épreuve, généralement dans le délai d’une année.
+41
+
+512.21
+
+Instruction. Avancement
+
 3 Si le service probatoire confirme l’incapacité, le retrait du commandement ou de la
 fonction est prononcé.
-4 Le retrait du commandement ou de la fonction est prononcé sans examen lorsque le
+4 Le retrait du commandement ou de la fonction est prononcé sans examen lorsque
 
-service probatoire ne peut être accompli dans le délai de deux ans.
+le service probatoire ne peut être accompli dans le délai de deux ans.
 5 Le retrait du commandement ou de la fonction est prononcé sans procédure pro-
 
 batoire s’il ne peut être envisagé de continuer à employer la personne concernée ou
 si sa relève immédiate s’impose dans l’intérêt de la troupe.
 6 La personne concernée est entendue avant d’être démise de son commandement ou
-de sa fonction.
 
+de sa fonction.
 Art. 114
 
 Examen et service probatoire
@@ -2867,16 +2978,11 @@ Examen et service probatoire
 
 en un service probatoire.
 2 Le service probatoire est accompli conformément aux ordres du commandant du
+
 régiment ou de la Grande Unité hiérarchiquement supérieur, ou, dans les troupes
 d’armée, du supérieur responsable du traitement des affaires de personnel; il est effectué sous les ordres d’un autre commandant particulièrement qualifié.
-
-40
-
-Service d’instruction
-
-512.21
-
 3 Pour les capitaines et les officiers supérieurs, la nature de l’examen est fixée par le
+
 commandant de la Grande Unité, dans les troupes d’armée par le supérieur responsable du traitement des affaires de personnel.
 4 Le supérieur du commandant de la formation dans laquelle la personne concernée
 est incorporée indique les raisons de l’avertissement au commandant sous les ordres
@@ -2893,6 +2999,9 @@ Art. 115
 Retrait du commandement ou de la fonction, compétence
 
 Ont la compétence de prononcer le retrait du commandement ou de la fonction:
+
+42
+
 a.
 
 pour les sous-officiers,
@@ -2912,7 +3021,11 @@ pour les officiers fédéraux,
 sous réserve du ch. 3,
 3. le Conseil fédéral pour les commandants de régiment.
 
+Service d’instruction
+
 Art. 116
+
+512.21
 
 Demande et exécution
 
@@ -2921,25 +3034,18 @@ Demande et exécution
 tion présente, par la voie hiérarchique, la demande de retrait du commandement ou
 de la fonction aux autorités responsables de la prononciation du retrait.
 2 Pour les commandants de régiment, la demande émane du Conseil de direction du
+
 DDPS.
 3 La décision de retrait du commandement ou de la fonction doit contenir, outre les
+
 motifs et les voies de recours, les remarques relatives aux effets du retrait selon l’art.
 118.
 4 La décision du commandant relative au retrait du commandement ou de la fonction
+
 d’un sous-officier est sujette au recours administratif auprès du DDPS.
 5 Pour le surplus, la procédure est réglée par la loi fédérale du 20 décembre 1968 sur
-la procédure administrative12 et celle des autorités cantonales par le droit cantonal;
 
-12
-
-RS 172.021
-
-41
-
-512.21
-
-Instruction. Avancement
-
+la procédure administrative16 et celle des autorités cantonales par le droit cantonal;
 l’autorité cantonale qui décide en dernière instance peut également retirer l’effet
 suspensif à un recours qui lui est présenté ou qui est formé contre sa décision.
 Art. 117
@@ -2950,7 +3056,8 @@ Inscription dans le livret de service
 
 que lorsqu’il est exécutoire.
 2 La compétence relative à l’inscription et à la forme de cette dernière est fondée sur
-les prescriptions concernant les contrôles militaires13.
+
+les prescriptions concernant les contrôles militaires17.
 
 Section 3
 
@@ -2959,7 +3066,7 @@ Exclusion du service militaire
 Art. 118
 1 Le DDPS peut ordonner l’exclusion du service militaire en se fondant sur la décision exécutoire de retrait du commandement ou de la fonction.
 2 La décision concernant l’exclusion est définitive.
-3 L’exécution est fondée sur les prescriptions concernant les contrôles militaires14.
+3 L’exécution est fondée sur les prescriptions concernant les contrôles militaires18.
 
 Titre 6
 Chapitre 1
@@ -2974,65 +3081,83 @@ Exécution
 1 Le DDPS, l’Etat-major général et les Forces terrestres sont chargés de l’exécution
 
 de la présente ordonnance et édictent les directives nécessaires.
-2 Il incombe à la Chancellerie fédérale et au Département fédéral de justice et police
-d’en assurer l’exécution dans le domaine de leurs états-majors.
+16
+17
+18
 
+RS 172.021
+RS 511.22
+RS 511.22
+
+43
+
+512.21
+
+Instruction. Avancement
+
+2 Il incombe à la Chancellerie fédérale et au Département fédéral de justice et police
+
+d’en assurer l’exécution dans le domaine de leurs états-majors.
 Art. 120
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-13
-14
-15
-16
-17
-
-42
-
 a.
 
-l’ordonnance du 24 août 199415 concernant la durée du service militaire
+l’ordonnance du 24 août 199419 concernant la durée du service militaire
 (ODSM);
 
 b.
 
-l’ordonnance du 31 août 199416 sur les services d’instruction (OSI);
+l’ordonnance du 31 août 199420 sur les services d’instruction (OSI);
 
 c.
 
-l’ordonnance du 24 août 199417 sur l’accomplissement des services
+l’ordonnance du 24 août 199421 sur l’accomplissement des services
 d’instruction (OASI);
-
-RS 511.22
-RS 511.22
-[RO 1994 2894, 1998 1430]
-[RO 1994 2907, 1996 1182, 1997 143, 1998 1587, 1999 1323]
-[RO 1994 2951, 1995 5338, 1997 244 2826, 1999 941 art. 150 1295]
-
-Service d’instruction
 
 d.
 
-512.21
-
-l’ordonnance du 24 août 199418 sur l’avancement et les mutations dans
+l’ordonnance du 24 août 199422 sur l’avancement et les mutations dans
 l’armée (OAMA).
 
 Chapitre 2
 
 Modification du droit en vigueur
 
-Art. 12119
-1. Ordonnance du 7 décembre 1998 sur les contrôles militaires (OCoM)20
+Art. 12123
+1. Ordonnance du 7 décembre 1998 sur les contrôles militaires (OCoM)24
 Art. 66, al. 2
 ...
 Art. 120a
 ...
 Appendice 2
 ...
-2. Ordonnance du 21 novembre 1990 concernant le corps des instructeurs21
+
+19
+20
+21
+22
+23
+24
+
+44
+
+[RO 1994 2894, 1998 1430]
+[RO 1994 2907, 1996 1182, 1997 143, 1998 1587, 1999 1323]
+[RO 1994 2951, 1995 5338, 1997 244 2826, 1999 941 art. 150 1295]
+[RO 1995 290, 1996 399, 1997 347, 1998 1868]
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+RS 511.22. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Service d’instruction
+
+512.21
+
+2. Ordonnance du 21 novembre 1990 concernant le corps des instructeurs25
 Art. 35a
 ...
 Art. 36b, al. 3 et 4
@@ -3047,29 +3172,8 @@ Art. 122
 Détermination de la durée totale des services obligatoires pour
 le passage de l’armée 61 à l’armée 95
 
-Dès le 1er janvier 1995, la durée totale des services obligatoires est réputée accomplie pour la personne qui a effectué selon l’ancien droit et en application des art.
-
-18
-19
-20
-21
-
-[RO 1995 290, 1996 399, 1997 347, 1998 1868]
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 190).
-RS 511.22. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 512.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-43
-
-512.21
-
-Instruction. Avancement
-
-124, al. 1 et 128, al. 1, le nombre de jours de service imputables indiqués ci-après
-dans des cours de répétition et des cours de complément:
+Dès le 1er janvier 1995, la durée totale des services obligatoires est réputée accomplie pour la personne qui a effectué selon l’ancien droit et en application des
+art. 124, al. 1 et 128, al. 1, le nombre de jours de service imputables indiqués ciaprès dans des cours de répétition et des cours de complément:
 a.
 
 soldats, appointés et caporaux, 173 jours (huit cours de répétition de 20
@@ -3101,7 +3205,20 @@ service pratique comme les caporaux nouvellement nommés.
 jours, effectuent, dès 1995, une école d’officiers sanitaires de 117 jours, après déduction des 27 jours d’école d’officiers sanitaires I déjà accomplis. Ils entrent au
 service au début de la 5e semaine de la nouvelle école d’officiers sanitaires.
 4 La partie de l’école d’officiers sanitaires I accomplie selon l’ancien droit par les
-aspirants médecins, dentistes et pharmaciens des troupes sanitaires n’est pas imputée; dès 1995, ils doivent accomplir l’ensemble des 61 jours de la nouvelle école
+aspirants médecins, dentistes et pharmaciens des troupes sanitaires n’est pas impu-
+
+25
+
+[RO 1990 1943, 1992 388 art. 14 al. 2 let. b, 1995 113, 1996 161, 1997 13, 2000 2429
+ch. II 2. RO 2001 2197 annexe ch. I 29]
+
+45
+
+512.21
+
+Instruction. Avancement
+
+tée; dès 1995, ils doivent accomplir l’ensemble des 61 jours de la nouvelle école
 d’officiers sanitaires.
 5 La différence des jours de service par rapport à la durée normale, non raccourcie,
 de l’instruction de base de lieutenant prévue par l’ancien droit est ultérieurement
@@ -3122,12 +3239,6 @@ Imputation en cas de services de perfectionnement de la troupe
 
 de complément accomplis selon l’ancien droit sont imputés sur la durée totale des
 services obligatoires selon le nouveau droit.
-44
-
-Service d’instruction
-
-512.21
-
 2 Il est compté 20 jours de service imputables comme un cours de répétition de
 
 20 jours et 13 jours de service imputables comme un cours de complément de
@@ -3141,9 +3252,9 @@ services.
 l’état-major de l’armée et de formations d’alarme qui sont incorporés le 1er janvier
 1995 ou ultérieurement dans une autre formation.
 4 Ne sont pas comptés les jours que les militaires ont accomplis volontairement ou
+
 comme jours dans des cours de cadres, pour les reconnaissances, pour la préparation
 de cours et pour des travaux d’organisation et de licenciement.
-
 Art. 125
 
 Imputation ultérieure des services
@@ -3151,7 +3262,14 @@ Imputation ultérieure des services
 Les services de plus de 22 jours accomplis par des soldats et des appointés dans des
 cours de répétition selon l’ancien droit sont imputés ultérieurement sur la durée totale des services obligatoires. Cette disposition n’est pas applicable pour les jours de
 service supplémentaires accomplis dans des cours techniques et en cas de réorganisation ou de nouvel armement de formations.
+
+46
+
+Service d’instruction
+
 Art. 126
+
+512.21
 
 Imputation particulière pour les services accomplis par des officiers
 lors du passage de l’armée 61 à l’armée 95
@@ -3174,43 +3292,50 @@ Remplacement de services
 1 Les militaires astreints remplacent les cours de troupe qu’ils n’ont pas effectués ou
 
 pas accomplis dans une classe de l’armée selon l’ancien droit uniquement s’ils doivent également les remplacer selon ce droit ou lorsque le cours de troupe a été déplacé sur demande du militaire.
+2 Les militaires astreints ne remplacent pas les cours de troupe qu’ils n’ont pas effectués jusqu’au 31 décembre 1999 en raison de leur inaptitude au service. Ils se
+voient imputer jusqu’à cette date, eu égard à leur âge, à leur grade et à leur incorporation, le même nombre de jours de service dans des cours de troupe que ceux accomplis par les militaires n’ayant jamais été inaptes au service; cette imputation exclut le remboursement de la taxe d’exemption de l’obligation de servir perçue en raison de leur inaptitude.
+3 Les officiers remplacent les cours de troupe qu’ils n’ont pas effectués ou qui n’ont
+pas été accomplis lorsqu’ils étaient soldats, appointés ou sous-officiers uniquement
+si, selon l’ancien droit, ils ont accompli du service dans le cadre de la durée totale
+des services obligatoires (art. 11, al. 2, de l’O du 19 janv. 198326 sur les cours de répétition, de complément et du landsturm, OCRCL).
+4 Pour les services extraordinaires qu’ils auront accomplis à partir du 1er janvier
 
-45
+2001, les officiers concernés se verront rembourser la taxe d’exemption du service
+militaire dont ils se seront acquittés, selon les principes relatifs au rattrapage de
+services.27
+
+26
+27
+
+[RO 1983 178, 1984 1292, 1990 120 art. 19 ch. 1 2021 art. 6, 1992 454]
+Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2001 190).
+
+47
 
 512.21
 
 Instruction. Avancement
 
-2 Les militaires astreints ne remplacent pas les cours de troupe qu’ils n’ont pas effectués jusqu’au 31 décembre 1999 en raison de leur inaptitude au service. Ils se
-voient imputer jusqu’à cette date, eu égard à leur âge, à leur grade et à leur incorporation, le même nombre de jours de service dans des cours de troupe que ceux accomplis par les militaires n’ayant jamais été inaptes au service; cette imputation exclut le remboursement de la taxe d’exemption de l’obligation de servir perçue en
-raison de leur inaptitude.
-3 Les officiers remplacent les cours de troupe qu’ils n’ont pas effectués ou qui n’ont
-pas été accomplis lorsqu’ils étaient soldats, appointés ou sous-officiers uniquement
-si, selon l’ancien droit, ils ont accompli du service dans le cadre de la durée totale
-des services obligatoires (art. 11, al. 2, de l’O du 19 janv. 198322 sur les cours de
-répétition, de complément et du landsturm, OCRCL).
-4 Pour les services extraordinaires qu’ils auront accomplis à partir du 1er janvier
-2001, les officiers concernés se verront rembourser la taxe d’exemption du service
-militaire dont ils se seront acquittés, selon les principes relatifs au rattrapage de
-services.23
-
 Art. 129
 
 Promotions et mutations sans promotion
 
-1 Si des conditions de promotion ou de prise en charge de fonction sont modifiées ou
+1 Si des conditions de promotion ou de prise en charge de fonction sont modifiées
 
-que des fonctions sont supprimées ou modifiées dans le grade, des promotions et des
-modifications de fonction ne peuvent être effectuées qu’en application du nouveau
-droit à partir de son entrée en vigueur.
+ou que des fonctions sont supprimées ou modifiées dans le grade, des promotions et
+des modifications de fonction ne peuvent être effectuées qu’en application du nouveau droit à partir de son entrée en vigueur.
 2 Les conditions de promotion ou de prise en charge de fonction qui ont été com-
 
 plétées dans le nouveau droit sont considérées comme remplies si elles sont satisfaites selon l’ancien droit.
 3 Un stage de formation d’état-major II ou III accompli selon l’ancien droit est imputé comme stage de formation d’état-major II selon le nouveau droit.
 4 Les services d’instruction sont considérés comme accomplis selon le nouveau droit
+
 lorsqu’un service d’instruction de même niveau ou de contenu comparable a été accompli selon l’ancien droit. Les Forces terrestres ou les Forces aériennes décident de
 l’accomplissement de ces services d’instruction dans les cas individuels et concrets.
-5 Les lieutenants qui, au 1er janvier 2000, remplissent toutes les conditions de promotion selon l’appendice 5 et ont accompli le service pratique en qualité de lieutenant, peuvent être promus au grade de capitaine en dérogation à l’art. 83, al. 2.
+5 Les lieutenants qui, au 1er janvier 2000, remplissent toutes les conditions de pro-
+
+motion selon l’appendice 5 et ont accompli le service pratique en qualité de lieutenant, peuvent être promus au grade de capitaine en dérogation à l’art. 83, al. 2.
 6 Le Conseil de direction du DDPS décide des cas d’accomplissement d’importance
 fondamentale qui ne sont par réglés par la présente ordonnance.
 
@@ -3221,24 +3346,11 @@ Commandants de bataillon/groupe et leurs remplaçants
 1 Les officiers ayant accompli le stage de formation de commandement II selon
 
 l’ancien droit peuvent, dans la fonction d’un commandant de bataillon/groupe et
-22
-23
-
-46
-
-[RO 1983 178, 1984 1292, 1990 120 art. 19 ch. 1 2021 art. 6, 1992 454]
-Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2001 190).
-
-Service d’instruction
-
-512.21
-
 dans sa fonction de remplaçant, être promus au 1er janvier 2000 au grade de lieutenant-colonel ou de major sans satisfaire aux autres conditions selon l’appendice 5.
 2 Peuvent être promus au grade de lieutenant-colonel les commandants qui, à la fin
-
 de l’année 1999, remettent le commandement du bataillon/groupe, dans la mesure
 où:
+
 a.
 
 ils continuent dès l’année 2000 à accomplir des services auprès de la troupe;
@@ -3259,13 +3371,13 @@ Entrée en vigueur
 Art. 131
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-47
+48
 
 512.21
 
-Instruction. Avancement
+Service d’instruction
 
-Appendice 124
+Appendice 128
 (art. 3)
 
 Définitions et abréviations
@@ -3297,7 +3409,8 @@ certains domaines techniques
 Cours d’état-major
 (C EM)
 
-Sert à la préparation des services d’instruction des formations ainsi qu’à l’entraînement des états-majors des
+Sert à la préparation des services d’instruction des
+formations ainsi qu’à l’entraînement des états-majors des
 Grandes Unités.
 
 Cours d’introduction
@@ -3334,21 +3447,22 @@ de l’instruction est mis non seulement sur la répétition et
 l’amélioration de l’instruction de base en général, mais
 également sur l’instruction des unités.
 
-24
+28
 
-48
+Mise à jour selon le ch. II al. 1 de l’O du 27 nov. 2000, en vigueur depuis
+le 1er janv. 2001 (RO 2001 190).
 
-Mise à jour selon le ch. II al. 1 de l'O du 27 nov. 2000, en vigueur depuis le 1er janv.
-2001 (RO 2001 190).
+49
 
 512.21
 
-Service d’instruction
+Instruction. Avancement
 
 Cours de spécialistes
 (C spéc)
 
-Sert au perfectionnement technique de certaines fonctions.
+Sert au perfectionnement technique de certaines
+fonctions.
 
 Cours de sport militaire
 (C sport mil)
@@ -3360,7 +3474,8 @@ sur l’obligation de servir.
 Cours préparatoire
 (C prép)
 
-Service d’instruction des spécialistes, qui précède immédiatement un service d’instruction d’une formation.
+Service d’instruction des spécialistes, qui précède
+immédiatement un service d’instruction d’une formation.
 
 Cours préparatoire de
 cadres (CC)
@@ -3368,12 +3483,14 @@ cadres (CC)
 Cours destiné à la préparation des services d’instruction.
 Il s’agit d’un service précédant immédiatement le cours.
 Les participants sont les cadres de même que les soldats
-et les appointés indispensables pour les travaux préparatoires.
+et les appointés indispensables pour les travaux
+préparatoires.
 
 Cours tactique/technique Service d’instruction des formations destiné aux officiers
 (CTT)
 (le cas échéant aux sous-officiers) dans le cadre d’une
-Grande Unité en vue d’engagements et de missions possibles.
+Grande Unité en vue d’engagements et de missions
+possibles.
 Cours technique
 (C tech)
 
@@ -3383,7 +3500,8 @@ spécialistes.
 Déplacement de service
 
 Accomplissement d’un service d’instruction non pas
-selon la convocation, mais à une autre date, la même année ou une année ultérieure.
+selon la convocation, mais à une autre date, la même
+année ou une année ultérieure.
 
 Exercice d’état-major
 (ex EM)
@@ -3393,12 +3511,13 @@ et leurs états-majors.
 
 Hautes écoles spécialisée Ecoles techniques supérieures déclarées «hautes écoles
 spécialisées» conformément à la loi du 6 octobre 1995
-sur les hautes écoles spécialisées25.
+sur les hautes écoles spécialisées29.
 Militaire astreint
 
 Toute personne de nationalité suisse qui, à l’issue du
 recrutement, est apte au service et prête à reprendre la
-fonction prévue pour elle, jusqu’à la libération des obligations militaires.
+fonction prévue pour elle, jusqu’à la libération des
+obligations militaires.
 
 Nouvelle incorporation
 
@@ -3419,15 +3538,15 @@ Rapport (rap)
 Sert notamment à examiner des questions de commandement, d’instruction et d’information; les rapports
 techniques pour aides de commandement en font partie.
 
-25
+29
+
+50
 
 RS 414.71
 
-49
+Service d’instruction
 
 512.21
-
-Instruction. Avancement
 
 Reconnaissance (rec)
 
@@ -3464,14 +3583,17 @@ Service de promotion
 de la paix (Spp)
 
 Fait partie de la mission de politique de sécurité. Sert
-aux opérations de maintien de la paix dans le cadre international. Le service de promotion de la paix est un
-service volontaire. La Confédération passe avec le militaire un contrat de travail de droit public fondé sur le
+aux opérations de maintien de la paix dans le cadre
+international. Le service de promotion de la paix est un
+service volontaire. La Confédération passe avec le
+militaire un contrat de travail de droit public fondé sur le
 statut des fonctionnaires.
 
 Service militaire (SM)
 
 Comprend les devoirs hors du service, les services
-d’instruction, le service de promotion de la paix, le service d’appui et le service actif.
+d’instruction, le service de promotion de la paix, le
+service d’appui et le service actif.
 
 Service pratique (S prat)
 
@@ -3480,7 +3602,8 @@ l’état-major de l’armée ou en dehors de leur formation
 par des militaires qui sont engagés selon leurs aptitudes
 dans le cadre de leur obligation de servir comme personnel enseignant, pour l’exploitation des installations
 d’instruction (soutien à l’infrastructure et à l’instruction
-pendant les écoles et les cours), pour l’entretien des appareils, des véhicules, des installations et de
+pendant les écoles et les cours), pour l’entretien des
+appareils, des véhicules, des installations et de
 l’infrastructure nécessaires à l’instruction ou, en cas de
 besoin impératif au sens de l’art. 59, al. 3, LAAM, dans
 l’administration militaire.
@@ -3491,34 +3614,41 @@ complémentaire (SIC)
 Servent à l’entraînement des militaires dans un domaine
 technique nouveau ou complémentaire.
 
-50
+51
 
 512.21
 
-Service d’instruction
+Instruction. Avancement
 
 Services d’instruction de
 base (SIB)
 
 Instruction de base pour les recrues et instruction pour
-les sous-officiers et les officiers en vue d’un grade supérieur ou d’une nouvelle fonction. Est accompli en général dans une école, sous forme de stage ou dans un cours
-technique.
+les sous-officiers et les officiers en vue d’un grade
+supérieur ou d’une nouvelle fonction. Est accompli en
+géné-ral dans une école, sous forme de stage ou dans un
+cours technique.
 
-Services d’instruction des Services accomplis dans le cadre d’un état-major ou
-formations (SIF)
+Services d’instruction
+des formations (SIF)
+
+Services accomplis dans le cadre d’un état-major ou
 d’une unité, y compris les travaux préparatoires et de
 licenciement, également en dehors de la troupe.
+
 Stage de formation
 d’état-major (SFEM)
 
-Service d’instruction de base pour les aides de commandement.
+Service d’instruction de base pour les aides de
+commandement.
 
 Stage de formation
 d’état-major général
 (SFEMG)
 
 Service d’instruction de base d’officiers EMG, comme
-aides de commandement dans les états-majors des Grandes Unités.
+aides de commandement dans les états-majors des
+Grandes Unités.
 
 Stage de formation de
 commandement (SFC)
@@ -3528,7 +3658,8 @@ Service d’instruction de base pour commandants.
 Stage de formation
 technique (SFT)
 
-Service d’instruction de base pour cadres dans le domaine technique.
+Service d’instruction de base pour cadres dans le
+domaine technique.
 
 Transfert
 
@@ -3572,11 +3703,11 @@ ordre de notification de service sous forme écrite
 
 Les abréviations selon le règlement du chef de l’Etat-major général sur les documents militaires, du 5 décembre 1997, sont applicables pour le surplus.
 
-51
+52
 
 512.21
 
-Instruction. Avancement
+Service d’instruction
 
 Appendice 2
 (art. 4, al. 3, et 17, al. 1)
@@ -3586,11 +3717,9 @@ des fonctions spéciales ou ayant des aptitudes particulières
 Sont astreints au service militaire jusqu’à la fin de l’année au cours de laquelle ils
 atteignent l’âge de 52 ans:
 1
-
-les capitaines occupant les fonctions suivantes (selon OCTF):
-
 1.1
 
+les capitaines occupant les fonctions suivantes (selon OCTF):
 Forces aériennes
 Etat-major du corps d’armée de campagne, du corps d’armée de montagne et
 des Forces aériennes (ORG FA):
@@ -3598,16 +3727,21 @@ chef de la reconnaissance aérienne, pilote (de milice, de carrière, d’usine)
 pilote de drone, officier responsable de la charge utile
 brigade d’aviation 31:
 officier de renseignements d’aviation, officier de sécurité aérienne, chef
-d’engagement de transports aériens, officier de défense contre avions, officier radar, officier contrôleur d’interception, officier interprétateur, officier
-de répartition des buts, officier de reconnaissance aérienne, officier photographe, officier éclaireur parachutiste, officier préposé à la guerre électronique, officier d’engagement de transports aériens, officier technique, remplaçant du chef d’identification, chef de groupe, pilote (de milice, de carrière,
-d’usine), officier opérateur de bord, officier d’engagement, pilote de drone,
-officier responsable de la charge utile
+d’engagement de transports aériens, officier de défense contre avions,
+officier radar, officier contrôleur d’interception, officier interprétateur,
+officier de répartition des buts, officier de reconnaissance aérienne, officier
+photographe, officier éclaireur parachutiste, officier préposé à la guerre
+électronique, officier d’engagement de transports aériens, officier technique,
+remplaçant du chef d’identification, chef de groupe, pilote (de milice,
+de carrière, d’usine), officier opérateur de bord, officier d’engagement,
+pilote de drone, officier responsable de la charge utile
 brigade d’aérodrome 32:
 officier technique, officier météo
 brigade informatique 34:
 officier de sécurité d’ouvrage, commandant d’ouvrage, officier préposé à la
 guerre électronique, officier de renseignements informatiques, officier
-transmission, officier radar, officier météo, officier d’exploration électronique, officier ondes dirigées
+transmission, officier radar, officier météo, officier d’exploration
+électronique, officier ondes dirigées
 état-major du service d’entretien des Forces aériennes 35 et états-majors des
 groupes d’exploitation des Forces aériennes:
 officier technique, chef du service du matériel d’aviation, chef du service du
@@ -3622,7 +3756,9 @@ capitaines de la brigade télécom 40, officier télécom
 
 troupes sanitaires
 
-commandant, remplaçant du commandant, médecin de toutes les fonctions, pharmacien, pharmacologue, chef du service laboratoire
+commandant, remplaçant du commandant,
+médecin de toutes les fonctions, pharmacien,
+pharmacologue, chef du service laboratoire
 d’hôpital, officier biologiste
 
 1.4
@@ -3630,19 +3766,18 @@ d’hôpital, officier biologiste
 police militaire
 
 capitaines de la police militaire
-
-52
+53
 
 512.21
 
-Service d’instruction
-
-capitaines du Service de la poste de campagne
+Instruction. Avancement
 
 1.5
 
 Service de la poste de
 campagne
+
+capitaines du Service de la poste de campagne
 
 1.6
 
@@ -3678,23 +3813,24 @@ capitaines des états-majors du Conseil fédéral dans des fonctions propres à
 l’état-major selon les tableaux d’effectif réglementaire de ces états-majors,
 sans l’exploitation et sans les fonctions d’aide de commandement des armes
 et des services auxiliaires capitaines de l’état-major de l’armée dans des
-fonctions propres à l’état-major selon les tableaux d’effectif réglementaire de
-l’état-major de l’armée, p. ex. des collaborateurs spécialistes, sans les fonctions d’exploitation et d’aide de commandement des armes et des services
-auxiliaires
+fonctions propres à l’état-major selon les tableaux d’effectif réglementaire
+de l’état-major de l’armée, p. ex. des collaborateurs spécialistes, sans les
+fonctions d’exploitation et d’aide de commandement des armes et des
+services auxiliaires
 capitaines dans une fonction d’officier supérieur
 
 2
 
+54
+
 capitaines ayant des aptitudes particulières leur permettant d’instruire des
 militaires.
 
-53
-
 512.21
 
-Instruction. Avancement
+Service d’instruction
 
-Appendice 326
+Appendice 330
 (art. 5, al. 1 et 3, 7, al. 2, 17, al. 1 et 18, al. 1)
 
 Prolongation du service militaire et de l’engagement après
@@ -3706,33 +3842,39 @@ Prolongation du service militaire
 1
 
 Les conditions de prolongation du service militaire jusqu’à la fin de l’année
-au cours de laquelle les militaires atteignent 52 ans, conformément à l’art. 13,
-al. 3, LAAM, valent, avec incorporation correspondante, pour les personnes
-ci-après si elles ont le grade de soldat, d’appointé, de sous-officier ou
-d’officier subalterne, ainsi que s’il s’agit de capitaines qui ne sont pas concernés par l’art. 4, al. 3, de la présente ordonnance:
+au cours de laquelle les militaires atteignent 52 ans, conformément à
+l’art. 13, al. 3, LAAM, valent, avec incorporation correspondante, pour les
+personnes ci-après si elles ont le grade de soldat, d’appointé, de sousofficier ou d’officier subalterne, ainsi que s’il s’agit de capitaines qui ne
+sont pas concernés par l’art. 4, al. 3, de la présente ordonnance:
 
 1.1
 
-les personnes travaillant au DDPS, dans les directions et départements militaires cantonaux ainsi que dans leurs exploitations et qui sont incorporées en
-tant que personnel de service dans la réserve de personnel ou dans des formations d’unités administratives et d’exploitations qui sont militarisées en période de service actif ou qui forment des parties de formation militaires;
+les personnes travaillant au DDPS, dans les directions et départements
+militaires cantonaux ainsi que dans leurs exploitations et qui sont
+incorporées en tant que personnel de service dans la réserve de personnel ou
+dans des formations d’unités administratives et d’exploitations qui sont
+militarisées en période de service actif ou qui forment des parties de
+formation militaires;
 
 1.2
 
 les personnes du Groupement de l’armement, de l’Entreprise suisse
-d’aéronautique et de systèmes SF, de l’Entreprise suisse de munitions SM, de
-l’Entreprise suisse d’armement SW et de l’Entreprise suisse d’électronique
-SE, incorporées en tant que personnel de service dans la réserve de personnel
-ou dans des formations de l’armée et dont on a besoin au service actif en qualité de spécialistes de l’entretien;
+d’aéronautique et de systèmes SF, de l’Entreprise suisse de munitions SM,
+de l’Entreprise suisse d’armement SW et de l’Entreprise suisse
+d’électronique SE, incorporées en tant que personnel de service dans la
+réserve de personnel ou dans des formations de l’armée et dont on a besoin
+au service actif en qualité de spécialistes de l’entretien;
 
 1.3
 
 les personnes des Forces aériennes qui sont incorporées dans les fonctions
-suivantes: officier de renseignements d’aviation, pilote, officier interprétateur,
-officier opérateur de bord et officier éclaireur parachutiste de la brigade
+suivantes: officier de renseignements d’aviation, pilote, officier interprétateur, officier opérateur de bord et officier éclaireur parachutiste de la brigade
 d’aviation 31; sous-officier technique de la brigade d’aérodrome 32; officier
 d’avalanches, sous-officier d’avalanches, soldat d’avalanches, officier radar,
-officier météo, officier de renseignements informatiques, officier d’exploration électronique et officier préposé à la guerre électronique de la brigade informatique 34; officier d’aviation, officier adjoint, sous-officier et soldat du
-personnel spécialisé ainsi que sous-officier technique de l’état-major du service d’entretien des Forces aériennes 35 et des états-majors des groupes
+officier météo, officier de renseignements informatiques, officier d’exploration électronique et officier préposé à la guerre électronique de la brigade
+informatique 34; officier d’aviation, officier adjoint, sous-officier et soldat
+du personnel spécialisé ainsi que sous-officier technique de l’état-major du
+service d’entretien des Forces aériennes 35 et des états-majors des groupes
 d’exploitation des Forces aériennes;
 
 1.4
@@ -3741,91 +3883,160 @@ les personnes de MétéoSuisse, de l’Institut suisse pour l’étude de la nei
 des avalanches, du Service séismologique suisse et du Laboratoire de la
 physique de l’atmosphère de l’Ecole polytechnique fédérale de Zurich, de la
 Centrale nationale d’alarme et de la Division principale pour la sécurité des
-installations nucléaires qui sont incorporées dans des formations assumant, en
 
-26
+30
 
-54
+Mise à jour selon le ch. II al. 1 de l’O du 27 nov. 2000, en vigueur depuis
+le 1er janv. 2001 (RO 2001 190).
 
-Mise à jour selon le ch. II al. 1 de l'O du 27 nov. 2000, en vigueur depuis le 1er janv.
-2001 (RO 2001 190).
-
-Service d’instruction
-
-512.21
-
-période de service actif, des tâches dans les organisations et dans les
-institutions susmentionnées;
-1.5
-
-les personnes de Swisscontrol incorporées dans des formations qui sont engagées, en période de service actif, dans le contrôle du trafic aérien;
-
-1.6
-
-les personnes travaillant dans des ouvrages de retenue d’eau qui sont incorporées dans des formations des Forces aériennes pour assurer l’alarme eaux
-
-1.7
-
-les personnes dans les fonctions de commandant de l’état-major d’ingénieurs,
-d’ingénieur des constructions, d’architecte ou de géologue des états-majors de
-construction des troupes du génie et des formations des troupes de sauvetage;
-
-1.8
-
-les personnes de l’entreprise «La Poste Suisse» qui sont incorporées dans des
-formations de la poste de campagne;
-
-1.9
-
-les personnes des fournisseurs de services de télécommunication qui sont incorporées dans la brigade télécom 40; si ces personnes sont cadres, leur engagement demeure réservé jusqu’à ce qu’elles quittent leur fonction de cadre.
-
-1.10 les personnes de l’Office fédéral de la communication qui sont incorporées
-dans des formations de la brigade de transmission 41 afin d’assurer la surveillance radio;
-1.11 les médecins, médecins spécialistes FMH, pharmaciens et biologistes occupant des fonctions propres à l’état-major ou à l’unité selon les tableaux
-d’effectif réglementaire des états-majors et des unités;
-1.12 les vétérinaires faisant partie des troupes vétérinaires ainsi que les militaires
-exerçant la fonction de conducteur de chiens;
-1.13 le personnel spécialisé des installations civiles et militaires pour les carburants incorporé dans des formations des troupes de soutien;
-1.14 les personnes conductrices de chiens de catastrophe et les personnes qui sont
-formées comme conseillers chimistes ou comme automobilistes de sauvetage
-et qui sont incorporées dans le régiment d’aide en cas de catastrophe ou dans
-les troupes de sauvetage;
-1.15 les fonctionnaires de police incorporés dans la police militaire;
-1.16 les membres de la justice militaire, les juges et les juges suppléants des tribunaux militaires;
-1.17 les militaires engagés dans l’aumônerie de l’armée;
-1.18 les spécialistes des médias engagés dans les états-majors des Grandes Unités
-comme officier d’information;
-1.19 les personnes des entreprises de transports publics incorporées dans des formations du Service militaire des chemins de fer et les membres du Service
-militaire des chemins de fer;
-1.20 les officiers subalternes des états-majors de mobilisation et les officiers de la
-mobilisation incorporés dans les secteurs de mobilisation et dans les cp mob;
-1.21 les membres des états-majors du Conseil fédéral occupant des fonctions propres à l’état-major selon les tableaux d’effectif réglementaire de ces états55
+55
 
 512.21
 
 Instruction. Avancement
 
-majors, à l’exception de l’exploitation et des fonctions d’aides de commandement des armes et des services auxiliaires;
-1.22 les membres de l’état-major de l’armée occupant des fonctions propres à
+installations nucléaires qui sont incorporées dans des formations assumant,
+en période de service actif, des tâches dans les organisations et dans les
+institutions susmentionnées;
+1.5
+
+les personnes de Swisscontrol incorporées dans des formations qui sont
+engagées, en période de service actif, dans le contrôle du trafic aérien;
+
+1.6
+
+les personnes travaillant dans des ouvrages de retenue d’eau qui sont
+incorporées dans des formations des Forces aériennes pour assurer l’alarme
+eaux
+
+1.7
+
+les personnes dans les fonctions de commandant de l’état-major
+d’ingénieurs, d’ingénieur des constructions, d’architecte ou de géologue des
+états-majors de construction des troupes du génie et des formations des
+troupes de sauvetage;
+
+1.8
+
+les personnes de l’entreprise «La Poste Suisse» qui sont incorporées dans
+des formations de la poste de campagne;
+
+1.9
+
+les personnes des fournisseurs de services de télécommunication qui sont
+incorporées dans la brigade télécom 40; si ces personnes sont cadres, leur
+engagement demeure réservé jusqu’à ce qu’elles quittent leur fonction de
+cadre.
+
+1.10
+
+les personnes de l’Office fédéral de la communication qui sont incorporées
+dans des formations de la brigade de transmission 41 afin d’assurer la
+surveillance radio;
+
+1.11
+
+les médecins, médecins spécialistes FMH, pharmaciens et biologistes
+occupant des fonctions propres à l’état-major ou à l’unité selon les tableaux
+d’effectif réglementaire des états-majors et des unités;
+
+1.12
+
+les vétérinaires faisant partie des troupes vétérinaires ainsi que les militaires
+exerçant la fonction de conducteur de chiens;
+
+1.13
+
+le personnel spécialisé des installations civiles et militaires pour les
+carburants incorporé dans des formations des troupes de soutien;
+
+1.14
+
+les personnes conductrices de chiens de catastrophe et les personnes qui
+sont formées comme conseillers chimistes ou comme automobilistes de
+sauvetage et qui sont incorporées dans le régiment d’aide en cas de
+catastrophe ou dans les troupes de sauvetage;
+
+1.15
+
+les fonctionnaires de police incorporés dans la police militaire;
+
+1.16
+
+les membres de la justice militaire, les juges et les juges suppléants des
+tribunaux militaires;
+
+1.17
+
+les militaires engagés dans l’aumônerie de l’armée;
+
+1.18
+
+les spécialistes des médias engagés dans les états-majors des Grandes Unités
+comme officier d’information;
+
+1.19
+
+les personnes des entreprises de transports publics incorporées dans des
+formations du Service militaire des chemins de fer et les membres du
+Service militaire des chemins de fer;
+
+56
+
+Service d’instruction
+
+512.21
+
+1.20
+
+les officiers subalternes des états-majors de mobilisation et les officiers de la
+mobilisation incorporés dans les secteurs de mobilisation et dans les cp
+mob;
+
+1.21
+
+les membres des états-majors du Conseil fédéral occupant des fonctions
+propres à l’état-major selon les tableaux d’effectif réglementaire de ces
+états-majors, à l’exception de l’exploitation et des fonctions d’aides de
+commandement des armes et des services auxiliaires;
+
+1.22
+
+les membres de l’état-major de l’armée occupant des fonctions propres à
 l’état-major selon les tableaux d’effectif réglementaire de l’état-major de
-l’armée, p. ex. celles de collaborateurs spécialistes, à l’exception des fonctions d’exploitation et d’aides de commandement des armes et des services
-auxiliaires;
-1.23 les membres de la réserve de personnel engagés comme enseignants ou
-comme instructeurs de milice, ou travaillant dans le Groupe de travail scientifique de l'armée (MWA) ou dans le Service psycho-pédagogique;
-1.24 les militaires mis à la disposition des organes civiles de conduite.
-1.25 les militaires destinés à combler les places de l’effectif réglementaire qui ne
-peuvent être occupées, pour des raisons d’effectifs, par des militaires astreints
-au service qui répondent aux exigences;.
-1.26 les militaires dont l’incorporation militaire est indispensable pour les activités
-hors du service;
+l’armée, p. ex. celles de collaborateurs spécialistes, à l’exception des
+fonctions d’exploitation et d’aides de commandement des armes et des
+services auxiliaires;
+
+1.23
+
+les membres de la réserve de personnel engagés comme enseignants ou
+comme instructeurs de milice, ou travaillant dans le Groupe de travail scientifique de l’armée (MWA) ou dans le Service psycho-pédagogique;
+
+1.24
+
+les militaires mis à la disposition des organes civiles de conduite.
+
+1.25
+
+les militaires destinés à combler les places de l’effectif réglementaire qui ne
+peuvent être occupées, pour des raisons d’effectifs, par des militaires
+astreints au service qui répondent aux exigences;.
+
+1.26
+
+les militaires dont l’incorporation militaire est indispensable pour les
+activités hors du service;
 
 Section 2
 Prolongation de l’engagement après l’accomplissement du service
 militaire
 2
 
-Les conditions de prolongation de l’engagement sur une base volontaire après
-l’accomplissement du service militaire, conformément à l’art. 14 LAAM, valent, avec incorporation correspondante, pour les personnes suivantes:
+Les conditions de prolongation de l’engagement sur une base volontaire
+après l’accomplissement du service militaire, conformément à l’art. 14
+LAAM, valent, avec incorporation correspondante, pour les personnes
+suivantes:
 
 2.1
 
@@ -3845,9 +4056,56 @@ les officiers supérieurs et les officiers généraux;
 
 les officiers de carrière et les sous-officiers de carrière.
 
-56
+57
 
-Cours de reconversion (C reconv)
+512.21
+
+Instruction. Avancement
+
+Appendice 4
+(art. 12, al. 2)
+
+Aperçu des genres de services d’instruction
+Services d’instruction (S instr)
+Services d’instruction de base (SIB)
+
+Services de perfectionnement de la troupe S P trp)
+
+Ecoles (E)
+
+Cours (C)
+Services d’instruction des formations (SIF)
+
+Services spéciaux de la troupe (S spéc trp)
+
+Services d’instruction complémentaires (SIC)
+
+Ecole de recrues (ER)
+
+Reconnaissances (rec)
+
+Cours de sport militaire (C sport mil)
+
+Ecole de sous-officiers (ESO)
+
+Cours préparatoire de
+cadres (CC)
+Cours de répétition (CR)
+Cours tactique/technique (CTT)
+
+Service d’arbitrage
+(S arb)
+Exercice d’état-major
+(Ex EM)
+Cours d’état-major (C EM)
+Rapport (Rap)
+
+Ecole de fourriers (E four)
+Ecole de sergent-major (E sgtm)
+Ecole d’officiers (EO)
+
+Cours d’entraînement
+(C entr)
 
 Stage de formation d’état-major
 (SFEM)
@@ -3859,83 +4117,30 @@ général (SFEMG)
 Service pratique (S prat)
 Cours technique (C tech)
 
+Cours de reconversion (C reconv)
+
+58
+
+Cours préparatoire (C prép)
 Cours de spécialistes (C spéc)
 Services d’assistance
 à l’instruction (SAI)
 
-Cours préparatoire (C prép)
-
-Cours d’entraînement
-(C entr)
-
-Ecole d’officiers (EO)
-
-Ecole de fourriers (E four)
-Ecole de sergent-major (E sgtm)
-
-Cours préparatoire de
-cadres (CC)
-Cours de répétition (CR)
-Cours tactique/technique (CTT)
-
-Ecole de sous-officiers (ESO)
-
-Cours de moniteurs pour l’instruction
-hors du service (C mon)
-
-57
-
+Cours de défense générale (CDG)
 Cours de base (CB)
 Cours d’introduction
 (C intro)
 Cours de base pour l’engagement au
 service de promotion de la paix (CBSpp)
 
-Cours de défense générale (CDG)
+Cours de moniteurs pour l’instruction
+hors du service (C mon)
 
-Services d’instruction complémentaires (SIC)
-
-Cours de sport militaire (C sport mil)
-
-Services spéciaux de la troupe (S spéc trp)
-
-Service d’arbitrage
-(S arb)
-Exercice d’état-major
-(Ex EM)
-Cours d’état-major (C EM)
-Rapport (Rap)
-
-Services d’instruction des formations (SIF)
-
-Reconnaissances (rec)
-
-Ecoles (E)
-
-Appendice 4
-(art. 12, al. 2)
+Ordonnance sur les services d’instruction
 
 512.21
 
-Ecole de recrues (ER)
-
-Services de perfectionnement de la troupe S P trp)
-
-Cours (C)
-
-Services d’instruction de base (SIB)
-
-Services d’instruction (S instr)
-
-Aperçu des genres de services d’instruction
-
-Service d’instruction
-
-Instruction. Avancement
-
-512.21
-
-Appendice 527
+Appendice 531
 (art. 23, al. 1, 83, al. 1, 88, al. 1, 98, al. 1 et 2, 129, al. 5 et 130, al. 1)
 
 Service d’instruction
@@ -4016,25 +4221,26 @@ PM, rempl cdt DPCF, rempl cdt rég CGF (maj)
 4.7
 4.8
 
-27
+31
 
-58
+Nouvelle teneur selon le ch. II al. 2 de l’O du 27 nov. 2000, en vigueur depuis
+le 1er janv. 2001 (RO 2001 190).
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 27 nov. 2000, en vigueur depuis le 1er janv.
-2001 (RO 2001 190).
+59
 
-Ordonnance sur les services d’instruction
+Instruction. Avancement
 
 4.9
 4.10
+
+512.21
+
 4.11
 4.12
 4.13
 4.14
 4.15
 4.16
-
-512.21
 
 Rempl cdt esca (maj)
 Cdt bat/gr, cdt sect mob, cdt gr exploit FA, cdt zo PM, cdt DPCF, cdt lab A
@@ -4089,9 +4295,9 @@ Présidents et aides de commandement de la justice militaire (cap à col)
 
 6.8
 
-59
+60
 
-Instruction. Avancement
+Ordonnance sur les services d’instruction
 
 512.21
 
@@ -4123,7 +4329,7 @@ Cours d’entraînement (C entr) et cours de reconversion (C reconv)
 C entr
 C reconv
 
-3.
+3
 
 Cours d’introduction (C intro)
 
@@ -4143,82 +4349,11 @@ C intro services auxiliaires et divers services administratifs
 
 Autres SP trp
 
-60
+61
 
 512.21
 
-Jours
-
-Participants et candidats
-
-61
-
-1.2 Cours techniques
-– C tech LIB sécurité
-– C tech pour batteurs
-– C tech pour mar
-– C tech pour candidats four
-
-2 × 19
-19
-19
-12
-
-– app
-– sdt
-– sdt
-– caporaux
-
-– cond mach chantier trp sauv
-
-1. Ecole de recrues/Cours techniques/Instruction des futurs sous-officiers
-1.1 Ecole de recrues
-– ER
-103
-– recrues
-Exceptions:
-54
-– cond féminins, secr, ord
-bureau et recr cuis trp
-– auto, motoc
-96
-– futurs chefs cuis
-– spéc mont
-
-I. Services d’instruction de base
-
-+ 3 ans en tant que pers tech
-à la place du 1er CR
-à la place du 1er CR
-seulement pour les sof qui n’ont pas accompli ce C
-tech comme partie intégrante de leur S prat ou qui,
-en tant que recrues, n’ont pas été instruits comme
-aides four
-
-accomplissent l’ER en deux parties (parties été et
-hiver)
-peuvent accomplir l’ER en deux parties
-
-peuvent accomplir l’ER en deux parties
-
-Remarques
-
-CGF
-FT
-OFARSL
-OFARSL
-
-OFARSL
-
-OF
-OF
-OFARC
-
-OF
-
-FT/OF
-
-Responsable
+Instruction. Avancement
 
 Remarques fondamentales:
 *
@@ -4235,22 +4370,100 @@ Jours
 =
 Nombre de jours de service d’instruction selon les tableaux des écoles et des cours; en cas d’accomplissement du service d’instruction en
 plusieurs parties, le nombre de fins de semaine non imputables est déduit de ce nombre.
+I. Services d’instruction de base
+
+Jours
+
+Participants et candidats
+
+1. Ecole de recrues/Cours techniques/Instruction des futurs sous-officiers
+1.1 Ecole de recrues
+– ER
+103
+– recrues
+Exceptions:
+54
+– cond féminins, secr, ord
+bureau et recr cuis trp
+– auto, motoc
+96
+– futurs chefs cuis
+– spéc mont
+– cond mach chantier trp sauv
+1.2 Cours techniques
+– C tech LIB sécurité
+– C tech pour batteurs
+– C tech pour mar
+– C tech pour candidats four
+
+62
+
+2 × 19
+19
+19
+12
+
+– app
+– sdt
+– sdt
+– caporaux
+
+Remarques
+
+Responsable
+
+FT/OF
+OF
+peuvent accomplir l’ER en deux parties
+accomplissent l’ER en deux parties (parties été et
+hiver)
+peuvent accomplir l’ER en deux parties
++ 3 ans en tant que pers tech
+à la place du 1er CR
+à la place du 1er CR
+seulement pour les sof qui n’ont pas accompli ce C
+tech comme partie intégrante de leur S prat ou qui,
+en tant que recrues, n’ont pas été instruits comme
+aides four
+
+OF
+OF
+OFARC
+OFARSL
+CGF
+FT
+OFARSL
+OFARSL
+
+512.21
 
 Services d’instruction
 
-19
-12/19
-19
+I. Services d’instruction de base
 
-40
-12
-24
-19
-12
+Jours
+
+Participants et candidats
+
+Remarques
+
+Responsable
+
+– C tech pour candidats sgtm
+
+11
+
+– caporaux
+
+OFARSL
 
 – C tech prép engins et maintenance
 – C tech spéc High Tech
 – C tech pour sdt san/hôp
+
+19
+12/19
+19
 
 – C tech éclr pch
 – C tech drone élo
@@ -4258,18 +4471,12 @@ Services d’instruction
 – C tech CUF
 – C tech méc ap trm FA
 
-62
+40
+12
+24
+19
+12
 
-1.4 Service pratique en tant que cpl
-– S prat
-
-– C tech méc ap radar TAF FA
-1.3 Ecole de sous-officiers
-– ESO
-
-11
-
-– C tech pour candidats sgtm
 – sdt
 – spéc High Tech
 – sdt san, sdt/cond san, sdt hôp
@@ -4284,12 +4491,43 @@ Services d’instruction
 (TAF)
 – sdt
 
-– caporaux
+seulement pour les sof qui n’ont pas accompli ce C
+tech comme partie intégrante de leur S prat
+à la place du 1er CR
+à la place du 1er CR
+à la place du 1er CR, dans une école; sans mil avec
+proposition ESO
 
-Participants et candidats
+24
+– C tech méc ap radar TAF FA
+1.3 Ecole de sous-officiers
+– ESO
 
-82/961
-– caporaux
+1.4 Service pratique en tant que cpl
+– S prat
+
+63
+
+24
+
+à la place du 1er CR
+à la place du 1er et du 2e CR
+à la place du 1er CR
+à la place du 1er CR
+
+OFIFA
+OFIFA
+OFIFA
+OFIFA
+OFIFA
+
+à la place du 1er et du 2e CR
+
+OFIFA
+
+à la place du 1er et du 2e CR
+
+OFIFA
 
 40*
 – futurs caporaux
@@ -4300,96 +4538,33 @@ d’armée
 24*
 – futurs chefs cuis
 
-24
+en deux parties
 
-24
-
-Jours
-
-I. Services d’instruction de base
-
-Instruction. Avancement
-
-OFIFA
-
-à la place du 1er et du 2e CR
+82/961
 
 spéc mont en deux parties
 
-en deux parties
+– caporaux
 
-OFIFA
+OFARSL
+OFARSL
+OFARSL
 
-à la place du 1er et du 2e CR
-
+OF
+FT
+OFARSL
 FT/OF
 OFARC
 
-OFARSL
-
-FT
-
-OF
-
-OFIFA
-OFIFA
-OFIFA
-OFIFA
-OFIFA
-
-OFARSL
-OFARSL
-OFARSL
-
-OFARSL
-
-Responsable
-
-à la place du 1er CR
-à la place du 1er et du 2e CR
-à la place du 1er CR
-à la place du 1er CR
-
-seulement pour les sof qui n’ont pas accompli ce C
-tech comme partie intégrante de leur S prat
-à la place du 1er CR
-à la place du 1er CR
-à la place du 1er CR, dans une école; sans mil avec
-proposition ESO
-
-Remarques
-
 512.21
 
+Instruction. Avancement
+
+I. Services d’instruction de base
+
+Jours
+
 Participants et candidats
-
-40/471
-
-105
-63/77
-
-63
-
-2.2 Instruction des futurs sergents-majors d’unité
-– Ecole de sgtm
-33*
-– sous-officiers
-– S prat en tant que sgtm
-108
-– sergents-majors
-Exceptions:
-26
-– sgtm CGF
-
-– sous-officiers
-– fourriers
-– fourriers
-– fourriers
-
-– chefs de cuisine
-– chefs cuis avec proposition
-four
-– cpl trp san
 
 Exceptions:
 103
@@ -4403,8 +4578,12 @@ sof cam cit
 – sof vét avec proposition of
 40/541
 – futurs fourriers d’unité
+105
+63/77
+1 valable uniquement pour ESO
+modèles 3+3 et 5+1 selon FT
 
-Jours
+40/471
 
 2. Instruction des futurs sous-officiers supérieurs
 2.1 Instruction des futurs fourriers d’unité
@@ -4417,36 +4596,36 @@ Jours
 – Reste S prat
 30
 
-1 valable uniquement pour ESO
-modèles 3+3 et 5+1 selon FT
+– chefs de cuisine
+– chefs cuis avec proposition
+four
+– cpl trp san
 
-I. Services d’instruction de base
+– sous-officiers
+– fourriers
+– fourriers
+– fourriers
 
-Services d’instruction
+2.2 Instruction des futurs sergents-majors d’unité
+– Ecole de sgtm
+33*
+– sous-officiers
+– S prat en tant que sgtm
+108
+– sergents-majors
+Exceptions:
+26
+– sgtm CGF
 
-OFARSL
-OFARSL
-CGF
+64
 
-après 32 ans révolus
+Remarques
 
-OFARSL
-OFARSL
-OFARSL
-Grpa/OFARSL
+Responsable
 
-OFARSL
+peut également être accompli en deux parties
 
-dont 5 jours de CC
-
-dont 5 jours de CC
-dont 5 jours de CC
-pour les mil qui n’ont accompli que 40 ou 63 jours
-de S prat en tant que cand four
-
-CGF
-OFARSL
-OFARSL
+OF
 
 après 28 ans révolus
 futurs vétérinaires
@@ -4458,38 +4637,58 @@ Qm
 étudiants/cand méd, méd dent, pharm ou méd, dent,
 pharm avec proposition pour EO san
 
+CGF
 OFARSL
 OFARSL
 
-OF
+dont 5 jours de CC
+dont 5 jours de CC
+pour les mil qui n’ont accompli que 40 ou 63 jours
+de S prat en tant que cand four
 
-Responsable
+OFARSL
+OFARSL
+OFARSL
 
-peut également être accompli en deux parties
+OFARSL
+OFARSL
+OFARSL
+Grpa/OFARSL
 
-Remarques
+dont 5 jours de CC
+
+OFARSL
+OFARSL
+
+après 32 ans révolus
+
+CGF
 
 512.21
 
+Services d’instruction
+
+I. Services d’instruction de base
+
 Jours
-
-64
-
-– S prat
-
-82
 
 2.3 Instruction des futurs sgtm techniques
 – SFT
 36*
 
-I. Services d’instruction de base
+– S prat
 
-Instruction. Avancement
+65
 
-– sous-officiers
+82
 
 Participants et candidats
+
+Remarques
+
+Responsable
+
+– sous-officiers
 
 autres SFT ou SFT supplémentaires:
 – SFT I pour rempl dir fanfare =
@@ -4531,15 +4730,13 @@ sans S prat:
 – sof tech av, élo et TS
 – sof tech S P camp
 
-Remarques
-
+OF
+FT
+OFARSA
+OFARSA
+OFARSA
 OFARSA
 OFARSL
-OFIFA
-S P camp
-
-OFARSL
-
 OFARSL
 OFIFA
 OFIFA
@@ -4548,27 +4745,23 @@ S P camp
 OF
 FT
 OFARSA
-
-OFARSA
+OFARSL
 OFARSA
 OFARSL
-
-OF
-FT
-OFARSA
-OFARSA
-
-Responsable
+OFIFA
+S P camp
 
 512.21
+
+Instruction. Avancement
+
+I. Services d’instruction de base
 
 Jours
 
 Participants et candidats
 
 Remarques
-
-65
 
 2.4 Instruction des futurs adjudants sous-officiers
 2.4.1 Porte-drapeau
@@ -4597,34 +4790,32 @@ Promotion après 5 ans en tant que sgtm
 26*
 Promotion après 5 ans en tant que adj/sgtm de la trp ou du CGF
 
-I. Services d’instruction de base
+66
 
-Services d’instruction
-
-OFARSL
-CIAL
-
-OFIFA
-OFIFA
+Responsable
 
 OFARSL
 
 FT/OF
 OFARC
+OFARSL
+OFIFA
+OFIFA
 
 OFARSL
-
-Responsable
+CIAL
 
 512.21
+
+Services d’instruction
+
+I. Services d’instruction de base
 
 Jours
 
 Participants et candidats
 
 Remarques
-
-66
 
 3. Instruction des futurs officiers subalternes et des futurs capitaines (pilotes et opérateurs de bord seulement)
 3.1 Instruction des futurs lieutenants
@@ -4666,67 +4857,69 @@ sans S prat:
 3.2 Instruction des futurs premiers-lieutenants
 La promotion a lieu après l’accomplissement du service pratique en tant que lt ou 2 ans après la remise des brevets de lt pour les of du SMC
 
-I. Services d’instruction de base
+67
 
-Instruction. Avancement
+Responsable
 
-Insp/dir
-Grpa/ct
-
-SMC
-
+FT/OF
+OFARSA
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+FT/OF
+Grasan
 OFARSA
 OFARSA
 OFARSA
 OFARSL
 S P camp
-
-Grasan
-
-OFARSL
-OFARSL
-FT/OF
-
-FT/OF
-OFARSA
-OFARSL
-OFARSL
-
-Responsable
+SMC
+Insp/dir
+Grpa/ct
 
 512.21
 
-67
+Instruction. Avancement
+
+I. Services d’instruction de base
+
+Jours
+
+Participants et candidats
+
+3.3 Instruction des futurs pilotes (capitaines)
+– SFC I pil
+24*
+– of sub pil
+– S prat (instr tactique 4)
+26*
+3.4 Instruction des futurs opérateurs de bord (capitaines)
+– SFC I FA
+26*
+– of sub
+4. Instruction des futurs commandants (y compris rempl cdt et of généraux)
+4.1 Cdt U (cap)
+– SFT I
+12*
+– of sub
+– aides cdmt cap
 
 – SFC I
 
+68
+
 26*
 
-– aides cdmt cap
-
-512.21
-
-Grop
-OFARSL
-OFARSL
-OFIFA
-GU
-OFARSA
-OFARSA
-
-Grop
-OFARC
-OFARC
-OFARSA
-OFARSL
-OFIFA
-
-FA
-FA
+Remarques
 
 Responsable
 
-OF
+– en deux parties (SFC I FA et instr tactique 3)
+
+FA
+FA
+FA
 
 autres SFT ou SFT
 supplémentaires:
@@ -4751,49 +4944,45 @@ Exceptions**:
 – of du S tc = selon OFARSA
 – cdt EM ing = SFEM I de 26* jours
 
-– en deux parties (SFC I FA et instr tactique 3)
+OF
+Grop
+OFARC
+OFARC
+OFARSA
+OFARSL
+OFIFA
+Grop
+OFARSL
+OFARSL
+OFIFA
+GU
+OFARSA
+OFARSA
 
-Remarques
-
-4. Instruction des futurs commandants (y compris rempl cdt et of généraux)
-4.1 Cdt U (cap)
-– SFT I
-12*
-– of sub
-
-Participants et candidats
-
-FA
-
-Jours
-
-3.3 Instruction des futurs pilotes (capitaines)
-– SFC I pil
-24*
-– of sub pil
-– S prat (instr tactique 4)
-26*
-3.4 Instruction des futurs opérateurs de bord (capitaines)
-– SFC I FA
-26*
-– of sub
-
-I. Services d’instruction de base
+512.21
 
 Services d’instruction
 
-82*
+I. Services d’instruction de base
+
+Jours
 
 – S prat
 
+82*
+
 Participants et candidats
+
+Remarques
+
+Responsable
+
 sans S prat:
 – cdt EM ing
 – of du S P camp
 
-Remarques
-
-68
+OFARSA
+S P camp
 
 4.2 Cdt dét PM (B), rempl cdt dét PM (A), rempl cdt dét SSPM (cap)
 – SFT I séc mil
@@ -4837,12 +5026,11 @@ Exceptions**:
 82*
 dont 5 jours de CC
 
-Jours
+69
 
-I. Services d’instruction de base
-
-Instruction. Avancement
-
+Grop
+GU
+FT
 OF
 Grop
 Grlog
@@ -4857,24 +5045,23 @@ GU
 OFARSA
 OF
 
-FT
-
-Grop
-GU
-
-OFARSA
-S P camp
-
-Responsable
-
 512.21
+
+Instruction. Avancement
+
+I. Services d’instruction de base
 
 Jours
 
 Participants et candidats
 
-69
+Remarques
 
+Exceptions:
+– sans aides cdmt maj
+– sans com SSPM et com DPCF
+– cdt cp S FA après 5 ans d’activité
+professionnelle à l’OFEFA
 Promotion au grade de maj après 5 ans en tant que cap
 4.5 Cdt dét PM (A), cdt dét SSPM (maj)
 – SFT I/A séc mil
@@ -4891,43 +5078,8 @@ Promotion au grade de maj après 5 ans en tant que cap
 26*
 – pil cap
 
-I. Services d’instruction de base
-
-Services d’instruction
-
 en deux parties: (module 1 du SFC II + instr
 tactique)
-
-Exceptions:
-– sans aides cdmt maj
-– sans com SSPM et com DPCF
-– cdt cp S FA après 5 ans d’activité
-professionnelle à l’OFEFA
-
-Remarques
-
-CIAL/FA
-
-FT
-
-Grop
-GU
-
-Grop
-FA
-
-Responsable
-
-512.21
-
-Jours
-
-Participants et candidats
-
-Remarques
-
-70
-
 4.8 Rempl cdt bat/gr, rempl cdt sect mob, rempl cdt gr exploit FA, rempl cdt zo PM, rempl cdt DPCF, rempl cdt rég CGF (maj)
 – SFT II
 12*
@@ -4946,23 +5098,51 @@ sans SFT:
 – rempl cdt trp fort
 – rempl cdt bat san, gr hôp (mob), gr mat san, bat
 trsp, gr vét
-– rempl cdt bat sout
-– rempl cdt FA
-– SFC II
-26*
-Exceptions**:
-– of du S tc = selon OFARSA
-– rempl cdt sect mob = selon SCEM op
-4.9 Rempl cdt esca (maj)
-– SFC II
-26*
-– pil cap, cdt esc maj
+
+70
+
+Responsable
+
+Grop
+FA
+
+Grop
+GU
+FT
+CIAL/FA
+
+OF
+Grop
+OFARC
+
+Grop
+CGF
+OFARSA
+OFARSL
+
+512.21
+
+Services d’instruction
 
 I. Services d’instruction de base
 
-Instruction. Avancement
+– SFC II
 
-CIAL
+Jours
+
+26*
+
+Participants et candidats
+
+Remarques
+
+Responsable
+
+– rempl cdt bat sout
+– rempl cdt FA
+Exceptions**:
+– of du S tc = selon OFARSA
+– rempl cdt sect mob = selon SCEM op
 
 OFARSL
 OFIFA
@@ -4970,50 +5150,10 @@ CIAL
 OFARSA
 Grop
 
-Grop
-CGF
-OFARSA
-OFARSL
-
-OF
-Grop
-OFARC
-
-Responsable
-
-512.21
-
-Jours
-
-Participants et candidats
-
-Remarques
-
-26*
-
-4.11 Cdt esca (lt col)
+4.9 Rempl cdt esca (maj)
 – SFC II
-
-71
-
 26*
-
-– SFC II
-
-– cdt esc maj
-– rempl cdt esca
-
-sans SFT:
-– cdt sect mob
-– cdt trp fort
-– cdt bat san, gr hôp (mob), gr mat san, SBA, bat
-trsp
-– cdt bat sout
-– cdt br infm (sauf cdt bat fus FA)
-Exceptions:
-– of du S tc = selon OFARSA
-– cdt sect mob = selon SCEM op
-
+– pil cap, cdt esc maj
 4.10 Cdt bat/gr, cdt sect mob, cdt gr exploit FA, cdt zo PM, cdt DPCF, cdt lab A SPAC (lt col)
 – SFT II
 12*
@@ -5031,34 +5171,49 @@ autres SFT ou SFT supplémentaires:
 (2 × 4)
 – SFT II aérod/DCA =
 4* jours
+sans SFT:
+– cdt sect mob
+– cdt trp fort
+– cdt bat san, gr hôp (mob), gr mat san, SBA, bat
+trsp
+– cdt bat sout
+– cdt br infm (sauf cdt bat fus FA)
+– SFC II
+26*
+Exceptions:
+– of du S tc = selon OFARSA
+– cdt sect mob = selon SCEM op
 
-I. Services d’instruction de base
-
-Services d’instruction
+71
 
 CIAL
-
-OFARSL
-OFIFA
-CIAL
-OFARSA
-Grop
-
-Grop
-OFARSA
-OFARSL
-
 OF
 Grop
 OFARC
 OFARC
 OFIFA
 
-Responsable
+Grop
+OFARSA
+OFARSL
+OFARSL
+OFIFA
+CIAL
+OFARSA
+Grop
 
 512.21
 
+Instruction. Avancement
+
+I. Services d’instruction de base
+
 Jours
+
+4.11 Cdt esca (lt col)
+– SFC II
+
+26*
 
 Participants et candidats
 
@@ -5066,10 +5221,9 @@ Remarques
 
 Responsable
 
-512.21
-
-72
-
+– cdt esc maj
+CIAL
+– rempl cdt esca
 4.12 Cdt/chef frac EMA (lt col) ou (col), sans cdt rgt QG
 – rempl cdt maj à col
 EMG
@@ -5078,7 +5232,8 @@ EMG
 SFC/SFEM **:
 selon la provenance ou la future fonction, le supérieur responsable du traitement des affaires de personnel peut ordonner un SFEM ou un SFC, ou encore un
 service d’instruction spéc de même durée.
-of EMG: pour devenir lt col EMG = avoir accompli le SFEMG III de 19* jours
+of EMG:
+pour devenir lt col EMG = avoir accompli le SFEMG III de 19* jours
 pour devenir col EMG = avoir accompli les SFEMG III et IV de 19* jours chacun
 4.13 Rempl cdt rgt, cdt rég CGF, rempl cdt gr eng av, rempl cdt S entr FA (lt col)
 – SFT III
@@ -5112,26 +5267,36 @@ CIAL
 OFARSA
 Pour les of EMG: avoir accompli le SFEMG III de 19 jours et le SFEMG IV de 19* jours
 
-I. Services d’instruction de base
+72
 
-Instruction. Avancement
+512.21
+
+Services d’instruction
+
+I. Services d’instruction de base
 
 Jours
 
 Participants et candidats
 
-73
+Remarques
 
-5. Instruction des officiers EMG
-5.1 Of EMG, instruction de base
-– SFEMG I
+Responsable
 
-26
+(7 semaines, par parties)
 
-– cdt cap/maj/lt col
-– rempl cdt (maj)
-– pil (cap)
+SCEM DIO
 
+Autres conditions:
+– SFC II accompli
+– conduite d’un cdmt U pendant:
+2 CR dans le modèle de base
+3 CR dans le modèle d’exception
+– pilotes: 3 années de grade en tant que cap
+
+CIAL
+
+4.15 Rempl cdt GU (col)
 – rempl cdt lt col
 – CEM GU col EMG
 – cdt lt col/col
@@ -5150,66 +5315,29 @@ formation continue pour
 devenir cdt GU)
 Pour les of EMG: avoir accompli le SFEMG III de 19 jours et le SFEMG IV de 19* jours
 La promotion au grade de cdt C n’est possible qu’à partir des grades de br et de div.
+5. Instruction des officiers EMG
+5.1 Of EMG, instruction de base
+– SFEMG I
 
-4.15 Rempl cdt GU (col)
+73
 
-I. Services d’instruction de base
+26
 
-Services d’instruction
-
-Autres conditions:
-– SFC II accompli
-– conduite d’un cdmt U pendant:
-2 CR dans le modèle de base
-
-(7 semaines, par parties)
-
-Remarques
-
-CIAL
-
-SCEM DIO
-
-Responsable
+– cdt cap/maj/lt col
+– rempl cdt (maj)
+– pil (cap)
 
 512.21
+
+Instruction. Avancement
+
+I. Services d’instruction de base
 
 Jours
 
 Participants et candidats
-3 CR dans le modèle d’exception
-– pilotes: 3 années de grade en tant que cap
 
 Remarques
-
-74
-
-6. Instruction des futurs aides de commandement
-6.1 Aides de commandement des corps de troupe (cap) et (cap/maj)
-– SFT A
-12
-– of sub
-– cdt U cap/maj
-– rempl cdt maj
-– aides cdmt cap
-
-autres SFT ou SFT supplémentaires:
-– SFT A adj; SFT A of rens =
-19* jours
-– SFT A SIT =
-5 jours
-– SFT I/A séc mil =
-5 jours
-– SFT A SPAC =
-19* jours
-– SFT I et II pour fanfare =
-19 jours
-– SFT A TML =
-8 jours (2 × 4)
-– SFT A trp G =
-5 jours
-– SFT A trp mat =
-5 jours
 
 SFEMG II
 26*
@@ -5231,10 +5359,44 @@ promotion au grade de lt col EMG après 5 ans en tant que maj EMG.
 promotion au grade de col EMG après 2 ans en tant que lt col EMG
 – La promotion au grade de CEM (col EMG) n’est possible qu’à partir du grade de lt col EMG.
 5.4 Cdt/rempl cdt et of généraux: réglementation selon ch. 4
+6. Instruction des futurs aides de commandement
+6.1 Aides de commandement des corps de troupe (cap) et (cap/maj)
+– SFT A
+12
+– of sub
+– cdt U cap/maj
+– rempl cdt maj
+– aides cdmt cap
 
-I. Services d’instruction de base
+74
 
-Instruction. Avancement
+autres SFT ou SFT supplémentaires:
+– SFT A adj; SFT A of rens =
+19* jours
+– SFT A SIT =
+5 jours
+– SFT I/A séc mil =
+5 jours
+– SFT A SPAC =
+19* jours
+– SFT I et II pour fanfare =
+19 jours
+– SFT A TML =
+8 jours (2 × 4)
+– SFT A trp G =
+5 jours
+– SFT A trp mat =
+5 jours
+– SFT A aérod/infm/DCA =
+4 jours
+
+Responsable
+
+CIAL
+CIAL
+
+CIAL
+CIAL
 
 OF
 CIAL
@@ -5245,18 +5407,13 @@ FT
 OFARC
 OFARSA
 OFARSL
-
-CIAL
-CIAL
-
-CIAL
-CIAL
-
-Responsable
+OFIFA
 
 512.21
 
-26*
+Services d’instruction
+
+I. Services d’instruction de base
 
 – SFEM I
 
@@ -5264,18 +5421,12 @@ Responsable
 
 Jours
 
-I. Services d’instruction de base
-
-Services d’instruction
+26*
 
 Participants et candidats
 
-sans SFEM**:
+Remarques
 
-OFIFA
-
-– SFT A aérod/infm/DCA =
-4 jours
 sans SFT:
 – of mob
 – of du S ter
@@ -5297,32 +5448,41 @@ br trm 41
 – of de la br av (sauf adj, of rens, Qm, méd, etc.)
 selon FA**
 – of du SMC selon SMC**
+sans SFEM**:
+– chef fourn chev, of ars
+– chef tech, chef de domaine
+– of spéc langues, chef chanc et collab spéc rgt QG
+– of fonct trp san (sauf méd, chef méd EM, of rens
+S san, of trm, of li, of hosp, of trp san, of tech)
 
-SMC
+Responsable
 
-FA
-
+Grop
+Grlog
+OFARC
 OFARSA
-OFARSA
-OFARSA
-FA
-
 OFARSL
 OFIFA
 S P camp
 SMC
 CIAL
 
-Grop
-Grlog
-OFARC
 OFARSA
-
-Responsable
-
-Remarques
+OFARSA
+OFARSA
+FA
+FA
+SMC
+Grop
+CGF
+OFARSA
+OFARSL
 
 512.21
+
+Instruction. Avancement
+
+I. Services d’instruction de base
 
 Jours
 
@@ -5330,29 +5490,25 @@ Participants et candidats
 
 Remarques
 
-CIAL
-
-OFARSL
-FA
-S P camp
-
-Grop
-CGF
-OFARSA
-OFARSL
-
 Responsable
 
-512.21
-
-76
-
-– SFT B san =
-
-5 jours
-
+– of subs
 OFARSL
-
+– chef constr br infm
+FA
+– of du S P camp
+S P camp
+Aides cdmt selon OCTF avec double grade (cap/maj): promotion au grade de maj après 5 ans en tant que cap
+6.2 Aides de commandement des corps de troupe (maj/lt col), (lt col), (lt col/col) et (col)
+– SFEM I
+26*
+– cdt cap à col
+Exceptions:
+CIAL
+– rempl cdt maj/lt col
+– sans les of ayant accompli le SFC II ou III ou le
+SFEM II
+– aides cdmt cap à col
 – of du CGF selon CGF
 CGF
 SFC/SFEM**: selon la provenance ou la future fonction, le supérieur responsable du traitement des affaires de personnel peut ordonner un SFEM ou un SFC, ou
@@ -5382,49 +5538,43 @@ OFARC
 – SFT B trm =
 5 jours
 OFARSA
-
-– chef fourn chev, of ars
-– chef tech, chef de domaine
-– of spéc langues, chef chanc et collab spéc rgt QG
-– of fonct trp san (sauf méd, chef méd EM, of rens
-S san, of trm, of li, of hosp, of trp san, of tech)
-– of subs
-– chef constr br infm
+– SFT B san =
+5 jours
+OFARSL
+– SFT B trsp =
+5 jours
+OFARSL
+– SFT B FA =
+4 jours
+OFIFA
+sans SFT:
+– chef chanc
+OFARSA
+– of tc
+OFARSA
+– of des FA (sauf adj, of rens, Qm, méd, etc.)
+FA
 – of du S P camp
-Aides cdmt selon OCTF avec double grade (cap/maj): promotion au grade de maj après 5 ans en tant que cap
-6.2 Aides de commandement des corps de troupe (maj/lt col), (lt col), (lt col/col) et (col)
-– SFEM I
-26*
-– cdt cap à col
-Exceptions:
-– rempl cdt maj/lt col
-– sans les of ayant accompli le SFC II ou III ou le
-SFEM II
-– aides cdmt cap à col
+S P camp
+
+76
+
+512.21
+
+Services d’instruction
 
 I. Services d’instruction de base
 
-Instruction. Avancement
-
 Jours
+
+– SFEM II
+
+19*
 
 Participants et candidats
 
 Remarques
 
-77
-
-– SFT B trsp =
-5 jours
-– SFT B FA =
-4 jours
-sans SFT:
-– chef chanc
-– of tc
-– of des FA (sauf adj, of rens, Qm, méd, etc.)
-– of du S P camp
-– SFEM II
-19*
 Exceptions:
 – sans les of ayant accompli le SFC II
 – of du S tc selon OFARSA**
@@ -5459,61 +5609,6 @@ accompli)
 5 jours
 – SFT B trm =
 5 jours
-
-I. Services d’instruction de base
-
-Services d’instruction
-
-EMG SIT
-Grop
-OFARC
-OFARSA
-OFARSA
-
-OF/CIAL
-CIAL
-
-OFARSA
-S P camp
-
-OFARSA
-SMC
-FA
-
-OFARSA
-OFARSA
-FA
-S P camp
-CIAL
-
-OFARSL
-OFIFA
-
-Responsable
-
-512.21
-
-19*
-
-– SFEM II
-
-78
-
-Jours
-
-I. Services d’instruction de base
-
-Instruction. Avancement
-
-Participants et candidats
-
-sans SFEM**:
-
-OFARSL
-OFARSL
-OFIFA
-OFIFA
-
 – SFT B san =
 5 jours
 – SFT B trsp =
@@ -5522,6 +5617,43 @@ OFIFA
 4 jours
 – SFT B DCA =
 4 jours
+
+77
+
+Responsable
+
+CIAL
+OFARSA
+SMC
+FA
+
+OFARSA
+S P camp
+
+OF/CIAL
+CIAL
+EMG SIT
+Grop
+OFARC
+OFARSA
+OFARSA
+OFARSL
+OFARSL
+OFIFA
+OFIFA
+
+512.21
+
+Instruction. Avancement
+
+I. Services d’instruction de base
+
+Jours
+
+Participants et candidats
+
+Remarques
+
 sans SFT:
 – of du S ter
 – chef TML
@@ -5531,16 +5663,25 @@ sans SFT:
 – Qm, chef sout, of rép, chef S mat
 – of des FA (sauf of DCA, adj, of rens, méd, etc.)
 – of du S P camp
+– SFEM II
+19*
 Exceptions:
 – sans les of ayant accompli le SFC II
 – of du S tc selon OFARSA**
 – of du SMC selon SMC**
 – of de la br av (sauf adj, of rens, Qm, méd, etc.)
 selon FA**
+sans SFEM**:
+– chef S juridique
+– of hosp
+– chef S subs, chef S carb
+– chef S tech
+– of du S P camp
+Aides cdmt selon OCTF avec double grade (maj/lt col): promotion au grade de lt col après 5 ans en tant que maj
 
-OFARSA
-SMC
-FA
+78
+
+Responsable
 
 Grlog
 OFARC
@@ -5551,43 +5692,55 @@ OFARSL
 FA
 S P camp
 CIAL
+OFARSA
+SMC
+FA
 
-Responsable
-
-Remarques
+Grlog
+OFARSL
+OFARSL
+FA
+S P camp
 
 512.21
+
+Services d’instruction
+
+I. Services d’instruction de base
 
 Jours
 
 Participants et candidats
 
-Remarques
-
-79
-
-– of trp fort
-
-– chef S juridique
-– of hosp
-– chef S subs, chef S carb
-– chef S tech
-– of du S P camp
-Aides cdmt selon OCTF avec double grade (maj/lt col): promotion au grade de lt col après 5 ans en tant que maj
 6.5 Aides de commandement des Grandes Unités (lt col) et (lt col/col)
 – SFT B
 12
 – aides cdmt maj
-autres SFT ou SFT supplémentaires:
 – SFT B of rens (si le SFT A a été
 12*
 – cdt maj à col
-– SFT A adj =
-19* jours
 accompli)
 – SFT B SPAC
 12*
 – rempl cdt maj/lt col
+
+– SFEM II
+
+79
+
+19*
+
+Remarques
+
+Responsable
+
+autres SFT ou SFT supplémentaires:
+– SFT A adj =
+19* jours
+
+OF/CIAL
+CIAL
+
 – SFT B SIT =
 5 jours
 – SFT of alpin =
@@ -5605,17 +5758,16 @@ sans SFT:
 – chef sout et chef TML
 – of tc
 – chef G
-
-I. Services d’instruction de base
-
-Services d’instruction
-
-OFARSA
-
-Grlog
-OFARC
-OFARSA
-OFARSA
+– of trp fort
+– chef S mun / S com / sout et S mat
+– of des FA (sauf adj, of rens, Qm, méd, etc.)
+– of du S P camp
+Exceptions:
+– sans les of ayant accompli le SFC II
+– of du S tc selon OFARSA**
+– of du SMC selon SMC**
+– of de la br av (sauf adj, of rens, Qm, méd, etc.)
+selon FA**
 
 EMG SIT
 OFARC
@@ -5623,19 +5775,24 @@ OFARSA
 OFARSL
 OFIFA
 OFARSL
-
-OF/CIAL
-CIAL
-
 Grlog
-OFARSL
+OFARC
+OFARSA
+OFARSA
+OFARSA
 OFARSL
 FA
 S P camp
-
-Responsable
+CIAL
+OFARSA
+SMC
+FA
 
 512.21
+
+Instruction. Avancement
+
+I. Services d’instruction de base
 
 Jours
 
@@ -5643,19 +5800,6 @@ Participants et candidats
 
 Remarques
 
-80
-
-– chef S mun / S com / sout et S mat
-– of des FA (sauf adj, of rens, Qm, méd, etc.)
-– of du S P camp
-– SFEM II
-19*
-Exceptions:
-– sans les of ayant accompli le SFC II
-– of du S tc selon OFARSA**
-– of du SMC selon SMC**
-– of de la br av (sauf adj, of rens, Qm, méd, etc.)
-selon FA**
 sans SFEM**:
 – of hosp, méd C, chef S san FA, méd div ter
 – chef S vét, vét div
@@ -5688,98 +5832,47 @@ accompli)
 – SFT B trsp =
 5 jours
 sans SFT:
+– Chef TML
+– chef S mun / S com et sout
+– of des FA (sauf adj, of rens, Qm, méd, etc.)
+– of du S P camp
+– SFEM II
+19*
+Exceptions:
+– sans les of ayant accompli le SFC II
+– of du S tc selon OFARSA
+– of du SMC selon SMC
 
-I. Services d’instruction de base
+80
 
-Instruction. Avancement
+Responsable
 
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+FA
+S P camp
+
+OF/CIAL
+EMG SIT
 Grlog
 OFARSA
 OFARSL
 OFARSL
-
-OF/CIAL
-EMG SIT
-
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-FA
-S P camp
-
-OFARSA
-SMC
-FA
-
-OFARSL
-FA
-S P camp
-CIAL
-
-Responsable
-
-512.21
-
-19*
-
-– SFEM II
-
-Participants et candidats
-
 OFARC
 OFARSL
 FA
 S P camp
 CIAL
-
-– Chef TML
-– chef S mun / S com et sout
-– of des FA (sauf adj, of rens, Qm, méd, etc.)
-– of du S P camp
-Exceptions:
-– sans les of ayant accompli le SFC II
-– of du S tc selon OFARSA
-– of du SMC selon SMC
-– of des FA (sauf adj, of rens, Qm, méd, etc.)
-selon FA**
-sans SFEM**:
-– of hosp, méd C, chef S san, méd div ter
-– chef S vét, vét C
-– chef sauv
-– chef S mat
-– chef circ et trsp
-– chef S tech
-– of du S P camp
-
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-OFIFA
-S P camp
-
 OFARSA
 SMC
-FA
-
-Responsable
-
-Remarques
 
 512.21
 
-81
-
-6.7 Aides de commandement (y compris rempl cdt et rempl chef) de l’EMA (sans rgt QG) et officiers de la réserve de personnel (cap à col), sans les aides
-de commandement des armes et des services auxiliaires (p. ex. of EMG, adj, of rens, Qm, et méd)
-
-Jours
+Services d’instruction
 
 I. Services d’instruction de base
-
-Services d’instruction
 
 Jours
 
@@ -5789,10 +5882,26 @@ Remarques
 
 Responsable
 
-512.21
-
-82
-
+– of des FA (sauf adj, of rens, Qm, méd, etc.)
+FA
+selon FA**
+sans SFEM**:
+– of hosp, méd C, chef S san, méd div ter
+OFARSL
+– chef S vét, vét C
+OFARSL
+– chef sauv
+OFARSL
+– chef S mat
+OFARSL
+– chef circ et trsp
+OFARSL
+– chef S tech
+OFIFA
+– of du S P camp
+S P camp
+6.7 Aides de commandement (y compris rempl cdt et rempl chef) de l’EMA (sans rgt QG) et officiers de la réserve de personnel (cap à col), sans les aides
+de commandement des armes et des services auxiliaires (p. ex. of EMG, adj, of rens, Qm, et méd)
 – of sub à col
 EMG
 SFC/SFEM**:
@@ -5811,29 +5920,62 @@ selon la provenance ou la future fonction, l’auditeur en chef peut ordonner un
 Promotions d’aides de commandement (sans les présidents) aux fonctions de la JM selon OCTF (jusqu’au grade de col au max.):
 après chaque fois 5 années de grade (pour la promotion au grade de col, après 2 années de grade) dans le grade inférieur.
 
-I. Services d’instruction de base
+81
+
+512.21
 
 Instruction. Avancement
 
-3
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
 
-C spéc 1 of rép
+Jours
 
-83
+Participants et candidats
 
-max. 5
-19
+Remarques
+
+Responsable
+
+1. Cours de spécialistes (C spéc)
+1.1 C spéc OFARC
+C spéc pour spéc mont
+
 5
-2
-1
-1
 
-12
-5
+tous les 2 ans
 
-5
+OFARC
 
 C spéc pour tir lm
+
+5
+
+mil ayant accompli l’ER spéc
+mont
+of sub lm (ld) de l’inf, des TML
+et des trp fort, tous les 6 ans;
+futurs cdt cp fus ld, cp aérop et
+lm ld, dans la mesure où ils ne
+reçoivent pas d’instr aux lm en
+tant qu’of sub
+sdt/sof/of
+
+selon les besoins
+tous les 2 ans comme partie de CR
+
+OFARSA
+OFARSA
+
+tous les 2 ans
+
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+OFARSL
 
 1.2 C spéc OFARSA
 C spéc I/II/III trp trm
@@ -5845,20 +5987,19 @@ C spéc cond chiens
 C spéc 1 S carb
 C spéc 3 pour chefs sct sout
 C spéc 4 pour chefs sct sout
+C spéc 1 of rép
 
+82
+
+12
 5
-
-Jours
-
-1. Cours de spécialistes (C spéc)
-1.1 C spéc OFARC
-C spéc pour spéc mont
-
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
-
-Services d’instruction
+max. 5
+19
+5
+2
+1
+1
+3
 
 chefs sct sout trp (TML, art)
 chefs sct sout trp CA camp 1 et 2
@@ -5866,80 +6007,49 @@ chefs sct sout trp CA mont 3, CA
 camp 4 et FA
 of sub, cap
 
-sdt/sof/of
+OFARC
 
-mil ayant accompli l’ER spéc
-mont
-of sub lm (ld) de l’inf, des TML
-et des trp fort, tous les 6 ans;
-futurs cdt cp fus ld, cp aérop et
-lm ld, dans la mesure où ils ne
-reçoivent pas d’instr aux lm en
-tant qu’of sub
-
-Participants et candidats
-
+responsable de l’eng d’engins de manutention
+responsable de l’eng d’engins de manutention
 en cas de prise en charge d’une fonction en qualité
 d’of rép (reconversion)
 
-responsable de l’eng d’engins de manutention
-responsable de l’eng d’engins de manutention
-
-tous les 2 ans
-
-selon les besoins
-tous les 2 ans comme partie de CR
-
-tous les 2 ans
-
-Remarques
-
 OFARSL
-
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-
-OFARSA
-OFARSA
-
-OFARC
-
-OFARC
-
-Responsable
 
 512.21
 
+Services d’instruction
+
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
+
+Jours
+
+Participants et candidats
+
+C spéc 2 trp mat
+
 2
+
+futurs of rép EM rgt, chefs S mat
+EM rgt sout
+
+OFARSL
+
+C spéc arti trp
+C spéc aide mil cata
 
 5
 max. 19
 
-max. 2
-max. 2
-max. 3
-max. 4
-max. 3
-5
-4
+arti trp sdt et sof
+selon les besoins
+mil nouvellement incorporés dans au lieu du 1er CR avec le rgt acc
+le rgt acc
 
-3
-max. 5
-max. 5
-
-max. 12
-max. 2
-2
-max. 3
-
-C spéc 2 trp mat
-
-C spéc arti trp
-C spéc aide mil cata
+OFARSL
+OFARSL
 
 1.4 C spéc FA
 C spéc aides cdmt GU FA
@@ -5950,26 +6060,39 @@ C spéc chefs DCA
 C spéc of rens br av
 C spéc chefs constr FA
 
+max. 2
+max. 2
+max. 3
+max. 4
+max. 3
+5
+4
+
+FA
+FA
+FA
+FA
+FA
+FA
+FA
+
 C spéc of sport FA
 C spéc S rens FA
 C spéc sauv héli
+
+3
+max. 5
+max. 5
 
 C spéc pil drone et op chg utile
 C spéc of ouv
 C spéc dir eng piquet sauv
 C spéc br DCA
 
-84
-
-Jours
-
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
-
-Instruction. Avancement
-
-Remarques
+max. 12
+max. 2
+2
+max. 3
 
 aides cdmt GU FA
 aides cdmt C trp
@@ -5987,64 +6110,50 @@ futurs pil drone et op chg utile
 officiers d’ouvrage
 dir eng piquet sauv
 aides cdmt
-selon les besoins
-selon les besoins
 
-selon les besoins
+83
 
+Remarques
+
+tous les 2 ans, selon les besoins
+tous les 2 ans, selon les besoins
+tous les 2 ans
+selon les besoins
+tous les 2 ans
 tous les 3 ans
 
-tous les 2 ans, selon les besoins
-tous les 2 ans, selon les besoins
-tous les 2 ans
 selon les besoins
-tous les 2 ans
 
-arti trp sdt et sof
 selon les besoins
-mil nouvellement incorporés dans au lieu du 1er CR avec le rgt acc
-le rgt acc
-
-futurs of rép EM rgt, chefs S mat
-EM rgt sout
-
-Participants et candidats
-
-FA
-FA
-FA
-FA
-
-FA
-FA
-FA
-
-FA
-FA
-FA
-FA
-FA
-FA
-FA
-
-OFARSL
-OFARSL
-
-OFARSL
+selon les besoins
 
 Responsable
 
+FA
+FA
+FA
+FA
+FA
+FA
+FA
+
 512.21
 
-2
+Instruction. Avancement
+
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
+
+Jours
 
 C spéc drone élo / méc drone
+
+2
 
 Participants et candidats
 
 Remarques
-
-85
 
 sdt et sof drone élo et méc drone tous les 2 ans, comme partie de CR
 élo
@@ -6108,87 +6217,41 @@ C spéc pour sof tamb
 5
 sof tamb, cand sgt après 2 CR
 
-Jours
+84
 
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
+Responsable
+
+OFIFA
+OFIFA
+aud chef
+aud chef
+aud chef
+EMG SIT
+EMG SIT
+EMG SIT
+Grpa
+Grop
+Grop
+Grop
+Grop
+Grasan
+Grasan
+FT
+FT
+
+512.21
 
 Services d’instruction
 
-Grop
-Grop
-Grop
-Grasan
-Grasan
-FT
-FT
-
-Grop
-
-EMG SIT
-Grpa
-
-EMG SIT
-EMG SIT
-
-aud chef
-
-aud chef
-aud chef
-
-OFIFA
-
-OFIFA
-
-Responsable
-
-512.21
-
-5
-
-C intro S sect avl
-
-86
-
-OFARC
-
-mil de tous grades qui sont
-titulaires d’un brevet civil de
-guide de montagne et qui n’ont
-pas accompli d’ER spéc mont
-mil du gr avl A 1
-
-OFARC
-
-OFARSL
-OFARSL
-OFARSL
-FA
-FA
-
-Grop
-Grop
-OFARC
-OFARSL
-
-Responsable
-
-19
-
-Remarques
-
-3. Cours d’introduction (C intro)
-3.1 C intro OFARC
-C intro pour guides mil de montagne
-
-Participants et candidats
-
-OFARSL
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
 
 Jours
 
-512.21
+Participants et candidats
+
+Remarques
 
 2. Cours d’entraînement (C entr) et cours de reconversion (C reconv)
 2.1 C entr
@@ -6223,63 +6286,106 @@ C reconv arti trp
 max. 19
 selon les besoins
 lors d’un rééquipement
+3. Cours d’introduction (C intro)
+3.1 C intro OFARC
+C intro pour guides mil de montagne
 
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
+19
 
-Instruction. Avancement
+C intro S sect avl
 
 5
 
-12
-3
-12
-12
+85
 
-max. 5
+mil de tous grades qui sont
+titulaires d’un brevet civil de
+guide de montagne et qui n’ont
+pas accompli d’ER spéc mont
+mil du gr avl A 1
 
-12
+Responsable
 
-max. 5
+Grop
+Grop
+OFARC
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+FA
+FA
+OFARSL
 
-max. 12
-max. 12
-max. 5
+OFARC
+
+OFARC
+
+512.21
+
+Instruction. Avancement
+
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
+
+Jours
+
+Participants et candidats
+
+3.2 C intro OFARSA
+C intro cdt tir art + lm 12cm
+
+19
 
 C intro pour cdt tir drone
+
+5
+
+tous les of de l’inf/TML/art/fort
+qui deviennent cdt tir
+cdt tir trp art/fort qui deviennent
+cdt tir drone
 
 C intro pour chefs pos météo GU
 C intro armes appui
 C intro pour of rens art
 C intro pour of trp fort
 
+12
+3
+12
+12
+
 C intro pour cdt cp chars, cp fort et cp
 trm br fort
 
+max. 5
+
 C intro sof/of S tc
 
+12
+
 C intro of spéc trp trm
+
+max. 5
 
 C intro pour spéc TED
 C intro pour spéc crypt
 C intro pour org cond
 
-87
+max. 12
+max. 12
+max. 5
 
-19
+86
 
-Jours
-
-3.2 C intro OFARSA
-C intro cdt tir art + lm 12cm
-
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
-
-Services d’instruction
-
+cdt br/div nouvellement nommés
+futurs of rens art (of sub)
+of nouvellement incorporés dans
+les trp fort
+personnes ayant une nouvelle
+fonction
 sof et of nouvellement incorporés
 dans le S tc
 personnes ayant une nouvelle
@@ -6289,107 +6395,118 @@ futurs spéc crypt
 personnes ayant une nouvelle
 fonction
 
-cdt br/div nouvellement nommés
-futurs of rens art (of sub)
-of nouvellement incorporés dans
-les trp fort
-personnes ayant une nouvelle
-fonction
-
-tous les of de l’inf/TML/art/fort
-qui deviennent cdt tir
-cdt tir trp art/fort qui deviennent
-cdt tir drone
-
-Participants et candidats
-
-instr comme chef po eng télématique
-
-a lieu au SFT trp fort
-
 Remarques
-
-OFARSA
-OFARSA
-OFARSA
-
-OFARSA
-
-OFARSA
-
-OFARSA
-
-OFARSA
-OFARSA
-OFARSA
-OFARSA
-
-OFARSA
-
-OFARSA
 
 Responsable
 
+OFARSA
+OFARSA
+
+a lieu au SFT trp fort
+
+OFARSA
+OFARSA
+OFARSA
+OFARSA
+
+instr comme chef po eng télématique
+
+OFARSA
+OFARSA
+OFARSA
+OFARSA
+OFARSA
+OFARSA
+
 512.21
 
-4
+Services d’instruction
 
-4
-
-4
-
-3
-
-10
-
-5
-
-12
-
-12
-
-5
-
-12
-5
-
-C intro I pour of mun
-
-C intro II pour of mun
-
-C intro III pour of mun
-
-C intro IV pour cdt U EM
-
-C intro V pour chefs sct sout
-
-C intro engins manut camp
-
-C intro 1 spéc carb
-
-C intro 2 spéc carb
-
-C intro élv fche
-
-C intro pour cond chiens
-C intro assort eng décombres
-
-88
-
-19
-19
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
 
 Jours
+
+Participants et candidats
+
+Remarques
+
+Responsable
 
 3.3 C intro OFARSL
 C intro S san
 C intro pour cand of trp trsp 1/2
 
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
+19
+19
 
-Instruction. Avancement
+sans méd, dent et pharm
+sans mil ayant le permis de conduire de la cat III
+
+OFARSL
+OFARSL
+
+C intro I pour of mun
+
+4
+
+seulement fo sout
+
+OFARSL
+
+C intro II pour of mun
+
+4
+
+sans bat sout
+
+OFARSL
+
+C intro III pour of mun
+
+4
+
+sans rgt sout
+
+OFARSL
+
+C intro IV pour cdt U EM
+
+3
+10
+
+pour cdt cp EM et cp mun comme deuxième
+fonction
+seulement pour les of qui n’ont pas effectué d’instr
+sout à l’EO
+
+OFARSL
+
+C intro V pour chefs sct sout
+C intro engins manut camp
+
+5
+
+C intro 1 spéc carb
+
+12
+
+C intro 2 spéc carb
+
+12
+
+C intro élv fche
+
+5
+
+C intro pour cond chiens
+C intro assort eng décombres
+C intro trp sauv
+
+12
+5
+19
 
 sdt/sof mutés dans les trp san
 cand of trp trsp et cand of circ et
@@ -6414,61 +6531,31 @@ mil de toutes les armes équipées
 d’élv fche
 futurs cond chiens prot et cata
 
-Participants et candidats
+87
 
-pour cdt cp EM et cp mun comme deuxième
-fonction
-seulement pour les of qui n’ont pas effectué d’instr
-sout à l’EO
-
-sans rgt sout
-
-sans bat sout
-
-seulement fo sout
-
-sans méd, dent et pharm
-sans mil ayant le permis de conduire de la cat III
-
-Remarques
+cand of d’autres armes
 
 OFARSL
 OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
-OFARSL
-
 OFARSL
 OFARSL
-
-Responsable
+OFARSL
+OFARSL
+OFARSL
+OFARSL
 
 512.21
+
+Instruction. Avancement
+
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
 
 Jours
 
 Participants et candidats
 
-89
-
-C intro trp sauv
-19
-cand of d’autres armes
 C intro ord of
 5
 mil de toutes les armes
@@ -6523,58 +6610,47 @@ C intro pour of chf
 of nouvellement incorporés dans
 le SMC
 
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
-
-Services d’instruction
-
-seulement mil ayant accompli une EO pour of chf
-
-avant le transfert au S ter
-
-avant le transfert à la mob; exceptionnellement, au
-plus tard la 1re année d’incorporation
-
-avant l’incorporation comme spéc lab AC; pour les
-futurs chefs sct, après le SFT A SPAC
+88
 
 Remarques
 
-FT
-FT
-SMC
-SMC
+Responsable
+
+OFARSL
+OFARSL
+OFIFA
+
+avant l’incorporation comme spéc lab AC; pour les
+futurs chefs sct, après le SFT A SPAC
+avant le transfert à la mob; exceptionnellement, au
+plus tard la 1re année d’incorporation
+
+Grop
+Grop
+Grop
+
+Grop
+Grop
+
+avant le transfert au S ter
+
+seulement mil ayant accompli une EO pour of chf
 
 Grlog
 Grlog
 SCEM DIO
-
-Grop
-
-Grop
-
-Grop
-Grop
-Grop
-
-OFIFA
-
-OFARSL
-OFARSL
-OFARSL
-
-Responsable
+FT
+FT
+SMC
+SMC
 
 512.21
 
-90
+Services d’instruction
 
-insp chev sur pl mob
-CB tech explo pour trp sauv
-CB tech sauv
-CB tech sauv prot respiratoire
-CB tech sauv place sinistrée
+II. Services de perfectionnement de la troupe
+(SP trp), sans les rec/CC/CR/CTT/SAI et S
+spéc)
 
 4. Autres SP trp
 S prat pour aum
@@ -6583,17 +6659,17 @@ C sport mil GU
 C sport mil sportifs qual
 Cours de base de combat
 
-II. Services de perfectionnement de
-la troupe (SP trp), sans les rec/
-CC/CR/CTT/SAI et S spéc)
+insp chev sur pl mob
+CB tech explo pour trp sauv
+CB tech sauv
+CB tech sauv prot respiratoire
+CB tech sauv place sinistrée
 
-Instruction. Avancement
+89
 
-3
-12
-12
-5
-5
+Jours
+
+Participants et candidats
 
 5
 24
@@ -6601,7 +6677,11 @@ max. 12
 max. 12
 19
 
-Jours
+3
+12
+12
+5
+5
 
 of sport GU
 futurs moniteurs de sport U
@@ -6616,15 +6696,9 @@ of sub trp sauv
 of sub trp sauv
 of sub trp sauv
 
-Participants et candidats
-
 Remarques
 
-OFARSL
-OFARSL
-OFARSL
-OFARSL
-OFARSL
+Responsable
 
 Grpa
 GU
@@ -6632,16 +6706,34 @@ GU
 FT
 OFARC
 
-Responsable
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+OFARSL
+
+Instruction. Avancement
 
 512.21
 
+Appendice 6
+(art. 28, al. 3)
+
+Compétence et procédure pour la convocation
+Section 1
+
 Introduction des données dans PISA
 
-91
+Les données servant à la convocation par PISA sont introduites dans PISA de la manière suivante:
+
+90
+
+a.
 
 données provenant du tableau annuel des écoles et du tableau annuel des cours du DDPS: par le Groupe de la direction de l’instruction des
 Forces terrestres;
+
+b.
 
 données détaillées pour l’ordre de marche:
 1. pour les services d’instruction, sans service d’instruction des formations:
@@ -6649,27 +6741,52 @@ par l’unité administrative responsable de l’école ou du cours;
 2. pour le service d’instruction des formations (sans CTT):
 par le teneur du contrôle de corps;
 
+c.
+
 données personnelles de la notification de service et de l’ordre de notification de service: par les unités administratives selon la section 2,
 colonne no 2 du tableau.
 
-b.
-
-c.
-
-Appendice 6
-(art. 28, al. 3)
-
 512.21
 
-a.
-
-Les données servant à la convocation par PISA sont introduites dans PISA de la manière suivante:
-
-Section 1
-
-Compétence et procédure pour la convocation
-
 Services d’instruction
+
+Section 2
+
+Compétence et procédure
+
+Colonne no 1
+
+Colonne no 2
+
+Colonne no 3
+
+Colonne no 4
+
+Colonne no 5
+
+Genre de service
+
+Responsable de l’introduction des données
+pers dans PISA
+
+Genre d’exécution
+
+Envoi des OM
+
+Remarques
+
+1.
+
+Ecole de recrues en tant
+que recrue
+
+Ct
+
+1 Pour recr auto de toutes les
+armes et recr pol rte selon
+directives OFARSL
+
+2.
 
 Accomplissement reste
 école recrues dans les cas
@@ -6677,716 +6794,706 @@ d’écoles en 2 parties
 comme p. ex. trp trsp
 Ecole de sous-officiers
 
-2.
-
-92
-
-4.
-
-3.
-
-Recrues féd: ct=NS selon directi- PISA avec OM pour recrues
-ves Grpa1
+Recrues féd: ct=NS selon
+PISA avec OM pour recrues
+directives Grpa1
 (recr féminines incl)
-
-Ecole de recrues en tant
-que recrue
-
-1.
-
-pour cand sof circ et trsp: selon
-ONS OFARSL
-SFT pour adj EM et spécia- mil astr féd: inst adm=NS
-PISA
-listes et S prat pour candiavec OM
-dats sof tech
-mil astr ct: TCC ct=NS selon ONS
-inst adm responsable de
-l’instruction
-
-pour candidats de l’infanterie et
-des trp sauv selon directives
-Grpa4;
-
 Recrues ct: ct=NS selon directives
 Grpa
-PISA
 mil astr féd: Grpa2=NS
-avec OM
+PISA avec OM
 mil astr ct: TCC ct=NS selon ONS
 Grpa
-PISA
-mil astr féd: inst adm3=NS
-avec OM
-mil astr ct: TCC ct=NS
-
-Responsable de l’introduction des données Genre d’exécution
-pers dans PISA
-
-Genre de service
-
-Colonne no 3
-
-Colonne no 2
-
-Compétence et procédure
-
-Colonne no 1
-
-Section 2
-
-Instruction. Avancement
-
-TCC ct
-
-inst adm
-
-inst adm
-
-TCC ct
 
 Grpa
-
-Ct
-
-Envoi des OM
-
-Colonne no 4
-
-4 En cas d’ESO pour chefs
-cuis et d’ESO trm pour cpl
-bureau: selon ONS Grpa
-
-3 Pour cand sof circ et trsp de
-toutes les armes selon ONS
-OFARSL
+TCC ct
 
 2 Pour recr auto de toutes les
 armes selon ONS OFARSL
 
-1 Pour recr auto de toutes les
-armes et recr pol rte selon
-directives OFARSL
+PISA avec OM
+mil astr féd: inst adm3=NS
+mil astr ct: TCC ct=NS
+pour candidats de l’infanterie et
+des trp sauv selon directives
+Grpa4;
+pour cand sof circ et trsp: selon
+ONS OFARSL
+mil astr féd: inst adm=NS
+PISA avec OM
+mil astr ct: TCC ct=NS selon ONS
+inst adm responsable de
+l’instruction
+mil astr féd: inst adm=NS
+PISA avec OM
+mil astr ct: TCC ct=NS pour
+candidats de l’infanterie et des trp
+sauv: selon ONS Grpa
 
-Remarques
+inst adm
 
-Colonne no 5
+3 Pour cand sof circ et trsp de
+toutes les armes selon ONS
+OFARSL
+4 En cas d’ESO pour chefs
+cuis et d’ESO trm pour cpl
+bureau: selon ONS Grpa
 
-512.21
+3.
 
-Service pratique
+4.
 
-Service d’instruction des of mil astr féd: inst adm=NS
-selon l’OSI ainsi que des
-corps de troupe sous réserve
-de l’OSV et de l’OSCR
-mil astr ct: TCC ct=NS7 selon
-ONS inst responsable de l’instr;
-par cdmt GU pour SFC I des
-div=NS
-Service d’instruction des
-mil astr féd: cdmt GU=NS
-officiers dans des ex et des
-cours des Grandes Unités
-selon OSI
-mil astr ct: cdmt GU=NS
-Services spéciaux selon OSI mil astr féd: inst adm=NS
-
-6.
-
-7.
-
-93
-
-9.
-
-8.
-
-Ecole de fourriers, de sergents-majors et d’officiers
+SFT pour adj EM et
+spécialistes et S prat pour
+candidats sof tech
 
 5.
 
-éventuellement pour certains services: cdmt GU=NS
+Ecole de fourriers, de sergents-majors et d’officiers
 
-mil astr ct: TCC ct=NS
+91
 
-PISA ou TCC féd ou ct ou
-cdmt des Grandes Unités
-avec OM établis par eux
+inst adm
+TCC ct
+inst adm
+TCC ct
 
-PISA
-avec OM
+512.21
 
-PISA
-avec OM
-
-mil astr ct: TCC ct=NS pour candidats de l’infanterie et des trp
-sauv: selon ONS Grpa
-PISA
-mil astr féd: inst adm5=NS
-avec OM
-mil astr ct: TCC ct=NS selon ONS
-de l’inst adm ou cdmt responsable
-de l’école6; pour sof circ et trsp
-selon ONS OFARSL
-
-PISA
-avec OM
-
-mil astr féd: inst adm=NS
-
-Genre de service
-
-Colonne no 3
-
-Colonne no 2
-
-Responsable de l’introduction des données Genre d’exécution
-pers dans PISA
+Instruction. Avancement
 
 Colonne no 1
 
-Services d’instruction
+Colonne no 2
 
+Colonne no 3
+
+Colonne no 4
+
+Colonne no 5
+
+Genre de service
+
+Responsable de l’introduction des données
+pers dans PISA
+
+Genre d’exécution
+
+Envoi des OM
+
+Remarques
+
+inst adm
+TCC ct
+
+5 pour sof circ et trsp de toutes
+les armes selon ONS OFARSL
 6 pour cpl chefs cuis, cpl sof
-bureau, sof sup et of de l’inf
-et des trp sauv: selon ONS
-Grpa
+bureau, sof sup et of de l’inf et
+des trp sauv: selon ONS Grpa
 7 pour officiers de l’infanterie
 et des trp sauv: selon ONS
 Grpa pour écoles de l’OFARC
 et de l’OFARSL
 
+mil astr féd: inst adm5=NS
+PISA avec OM
+mil astr ct: TCC ct=NS selon ONS
+de l’inst adm ou cdmt responsable
+de l’école6; pour sof circ et trsp selon ONS OFARSL
+7. Service d’instruction des of mil astr féd: inst adm=NS
+PISA avec OM
+selon l’OSI ainsi que des
+mil astr ct: TCC ct=NS7 selon ONS
+corps de troupe sous réserve inst responsable de l’instr; par cdmt
+de l’OSV et de l’OSCR
+GU pour SFC I des div=NS
+8. Service d’instruction des
+mil astr féd: cdmt GU=NS
+PISA avec OM
+officiers dans des ex et des mil astr ct: cdmt GU=NS
+cours des Grandes Unités
+selon OSI
+PISA ou TCC féd ou ct ou
+9. Services spéciaux selon
+mil astr féd: inst adm=NS
+cdmt des Grandes Unités
+OSI
+mil astr ct: TCC ct=NS
+avec OM établis par eux
+éventuellement pour certains services: cdmt GU=NS
+10. Service d’instruction des
+de PISA ainsi que TCC féd et ct
+PISA ou, dans des cas partiformations
+selon indications des
+culiers, TCC féd ou ct avec
+commandants de troupe
+OM établis par eux
+6.
+
+Service pratique
+
+11. CTT
+12. Personnel d’entretien et
+d’exploit dans les écoles et
+les cours, sans les membres
+de la réserve de personnel
+selon ch. 16
+
+92
+
+cdmt GU=NS
+mil astr féd: inst adm=NS
+mil astr ct: TCC ct=NS
+
+PISA avec OM
+inst adm, TCC féd et ct avec
+OM établis par eux
+
+inst adm
 TCC ct
+
+cdmt des Grandes Unités
 
 inst adm, TCC ct, cdmt des
 Grandes Unités
 
-cdmt des Grandes Unités
+Cdt trp, dans des cas particuliers, TCC féd ou ct
 
-TCC ct
+cdmt GU
+inst adm, TCC féd et ct qui
+établissent les OM
 
-inst adm
-
-5 pour sof circ et trsp de toutes les armes selon ONS
-OFARSL
-
-Remarques
-
-Colonne no 5
-
-inst adm
-
-TCC ct
-
-inst adm
-
-Envoi des OM
-
-Colonne no 4
+Les OM sont envoyés aux cdt
+trp par la Division principale
+de l’informatique du DDPS par
+l’intermédiaire du teneur du
+contrôle de corps
 
 512.21
 
-Envoi des OM
+Services d’instruction
+
+Colonne no 1
+
+Colonne no 2
+
+Colonne no 3
 
 Colonne no 4
 
-11. CTT
-cdmt GU=NS
-12. Personnel d’entretien et
-mil astr féd: inst adm=NS
-d’exploit dans les écoles et
-les cours, sans les membres
-de la réserve de personnel mil astr ct: TCC ct=NS
-selon ch. 16
+Colonne no 5
+
+Genre de service
+
+Responsable de l’introduction des données
+pers dans PISA
+
+Genre d’exécution
+
+Envoi des OM
+
+Remarques
+
 13. Cours de reconversion et
-mil astr féd: inst adm=NS
-PISA, inst adm ou TCC féd inst adm ou TCC féd ou ct
 services techniques des OF
-ou ct avec OM établis par eux
-mil astr ct: TCC ct=NS selon ONS
+
+mil astr féd: inst adm=NS
+PISA, inst adm ou TCC féd
+inst adm ou TCC féd ou ct
+mil astr ct: TCC ct=NS selon ONS ou ct avec OM établis par eux
 inst responsable des cours de reconversion ou cours techniques
-14. Reconnaissances
 mil astr féd: inst adm=NS
 PISA, TCC féd ou ct ainsi
 inst adm, TCC féd et ct ainsi
 que commandants de troupe que commandants de troupe
-mil astr ct: TCC ct=NS selon indi- avec OM établis par eux
+mil astr ct: TCC ct=NS selon
+avec OM établis par eux
 qui établissent les OM
-cations des commandants de
+indications des commandants de
 troupe
-15. S instr qui ne tombent pas
-inst adm, TCC féd et ct et cdt inst adm, TCC féd et ct et
-sous ch. 1 à 13
-trp, avec OM établis par eux cdt trp qui établis sent les
-OM
-16. Services de mil de la réserve mil astr féd: TCC=NS
-PISA
+inst adm, TCC féd et ct et cdt inst adm, TCC féd et ct et cdt
+trp, avec OM établis par eux trp qui établis sent les OM
+mil astr féd: TCC=NS
+PISA avec OM
 TCC
-de personnel, sans ch. 3 à 15
-avec OM
 
-94
+14. Reconnaissances
 
-Remarques
+15. S instr qui ne tombent pas
+sous ch. 1 à 13
+16. Services de mil de la
+réserve de personnel, sans
+ch. 3 à 15
 
-Colonne no 5
+93
 
 512.21
 
-Cdt trp, dans des cas parti- Les OM sont envoyés aux cdt
-culiers, TCC féd ou ct
-trp par la Division principale
-de l’informatique du DDPS
-par l’intermédiaire du teneur
-du contrôle de corps
-PISA avec OM
-cdmt GU
-inst adm, TCC féd et ct avec inst adm, TCC féd et ct qui
-OM établis par eux
-établissent les OM
+Instruction. Avancement
 
-10. Service d’instruction des
-formations
+Appendice 7
+(art. 46, al. 1 et 48, al. 1)
 
-PISA ou, dans des cas particuliers, TCC féd ou ct avec
-OM établis par eux
+Procédures et compétences en matière de déplacement de service et de service anticipé
+Colonne no
+1
 
-de PISA ainsi que TCC féd et ct
-selon indications des commandants de troupe
+2
+
+3
+
+5
+
+6
+
+7
 
 Genre de service
 
-Colonne no 3
+Auteur de la demande
 
-Colonne no 2
+Destinataire de la demande Offices/services impliqués
 
-Responsable de l’introduction des données Genre d’exécution
-pers dans PISA
+Décision
 
-Colonne no 1
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
 
-Instruction. Avancement
+Remarques
 
-4
+1.
+
+Ecole de recrues
+comme recrue
 
 recrue
 
-95
+canton
 
-2. Accomplissement
-militaire astreint
+canton2
+canton2
+
+Grpa
+Grpa
+
+2.
+
+Accomplissement
 reste de l’école de
 recrues dans les cas
 d’écoles en deux
 parties
 
-1. Ecole de recrues
-comme recrue
-
-mil astr ct: ct
+militaire astreint
 
 mil astr féd: Grpa
+mil astr ct: ct
 
-canton
-
-5
-Décision
-
-7
-
-canton
-
-Grpa
-
-Grpa
-
-512.21
-
-Appendice 7
-(art. 46, al. 1 et 48, al. 1)
-
+1 Pour recr circ et trsp de
+toutes les armes selon
+directives de l’OFARSL
 2 Pour recr fém après
 entente avec le Service
 des FDA
-3 Pour recr circ et trsp
-de toutes les armes selon directives de
-l’OFARSL
+3 Pour recr circ et trsp de
+toutes les armes selon
+directives de l’OFARSL
 
-1 Pour recr circ et trsp
-de toutes les armes selon directives de
-l’OFARSL
+94
 
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
+4
 
-6
+recrues féd: Grpa émet
+directives1
+recrues ct:
+Grpa émet directives1
 
+Grpa3
+canton
 ct3
 Grpa
 selon directives
 Grpa
 
-Grpa3
-
-recrues féd: Grpa émet canton2
-directives1
-recrues ct:
-Grpa émet directives1 canton2
-
-Genre de service
-
-3
-
-2
-
-Auteur de la demande Destinataire de la demande Offices/services impliqués
-
-1
-
-Colonne no
-
-Procédures et compétences en matière de déplacement de service et de service anticipé
+512.21
 
 Services d’instruction
 
-4
+Colonne no
+1
+
+2
+
+3
+
+Genre de service
+
+Auteur de la demande
+
+Destinataire de la demande Offices/services impliqués
+
+3.
+
+Ecole de sousofficiers
 
 candidat sousofficier
 
-96
+mil astr féd: inst adm
 
-4. SFT pour adj EM et militaire astreint
+4.
+
+SFT pour adj EM et militaire astreint
 pour spécialistes et S
 prat pour sousofficiers tech
 
-3. Ecole de sousofficiers
+95
+
+4
 
 5
-Décision
 
-ct5
-
-mil astr ct: ct
-inst adm responsable
-de l’instruction
-
-inst adm5
-
-mil astr féd: inst adm
+6
 
 7
 
-inst adm responsable
-de l’instruction
-OF ou cdmt d’école
+Décision
 
-canton
-OF ou cdmt d’école
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
 
-512.21
+Remarques
 
-4 Pour chefs cuis et
-candidats sof bureau de
-l’inf et des trp sauv:
-décision du Grpa; lors
-de demandes de réexamen: accord avec ct;
-copie de la décision au
-ct et à l’OFARSL
+pour cand sof circ et trsp inst adm
+canton / OF ou cdmt
+Pour candidats chefs de
+de toutes les armes, sed’école
+cuisine, et cand sof circ
+lon directives de
+et trsp de toutes les arl’OFARSL inst adm
+mes copie à l’OFARSL
+mil astr ct: ct
+responsable de l’école ct, sans
+inst adm responsable de 4 Pour chefs cuis et canédicte directives; pour candidats chef l’école
+didats sof bureau de l’inf
+cand sof circ et trsp de cuis et candidats OF ou cdmt d’école
+et des trp sauv: décision
+toutes les armes
+sof bureau de
+du Grpa; lors de demanselon directives de
+l’infanterie et
+des de réexamen: accord
+l’OFARSL
+des trp sauv4
+avec ct; copie de la décision au ct et à
+l’OFARSL
 5 pour adj EM, après
+canton
+kt MDP: Kt
+inst adm5
+OF ou cdmt d’école
 entente avec cdt GU ou
 supérieur de même
 échelon
-
-Pour candidats chefs de
-cuisine, et cand sof circ
-et trsp de toutes les armes
-copie à l’OFARSL
-
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
-
-6
-
-mil astr féd: inst adm pour cand sof circ et
-inst adm
-canton / OF ou cdmt
-trsp de toutes les armes,
-d’école
-selon directives de
-l’OFARSL
+mil astr féd: inst adm inst adm responsable
+ct5
+inst adm responsable de
 mil astr ct: ct
-inst adm responsable
-de l’école édicte direc- ct, sans
-inst adm responsable
-tives; pour cand
-candidats chef de l’école
-sof circ et trsp de
-cuis et candidats OF ou cdmt d’école
-toutes les armes
-sof bureau de
-selon directives de
-l’infanterie et
-l’OFARSL
-des trp sauv4
-
-Genre de service
-
-3
-
-2
-
-Auteur de la demande Destinataire de la demande Offices/services impliqués
-
-1
-
-Colonne no
-
-Instruction. Avancement
-
-4
-
-candidat fourrier
-
-fourrier
-
-6. Ecole de fourriers
-
-7. Service pratique
-comme fourrier
-
-97
-
-caporal
-
-5. Service pratique
-comme caporal
-
-5
-Décision
-
-mil astr ct: ct
-
-mil astr féd: inst adm
-
-mil astr ct: ct
-
-mil astr féd: inst adm
-
-mil astr ct: ct
-
-canton
-OF/cdmt d’école
-
-canton / OF ou cdmt
-d’école
-
-inst adm
-
-canton
-
-ct, sans fourriers OF ou cdmt d’école
-de l’infanterie et
-des trp sauv8
-
-ct, sans
-candidats de
-l’infanterie et
-des trp sauv7
-inst adm
-
-inst adm
-
-7
+de l’instruction
+l’instruction
+OF ou cdmt d’école
 
 512.21
 
-6 Pour chefs de cuisine
-et sof de l’inf et des trp
-sauv: décision du Grpa;
-lors de demandes de
-réexamen: accord avec
-ct; copie de la décision
-au ct et à l’OFARSL.
-Pour cpl circ et trsp,
-copie à OFARSL
-7 Pour candidats de l’inf
-et des trp sauv: décision
-du Grpa; lors de demandes de réexamen:
-en accord avec ct; copie
-de la décision au ct et à
-l’OFARSL
-8 Pour fourriers de l’inf
-et des trp sauv: décision
-du Grpa; lors de demandes de réexamen:
-en accord avec ct; copie
-de la décision au ct et à
-l’OF ou au cdmt d’école
+Instruction. Avancement
 
-Pour cpl circ et trsp,
-copie à l’OFARSL
-
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
-
-6
-
-inst adm responsable ct, sans
-inst adm responsable
-du S prat; pour cpl circ candidats chef du service pratique
-et trsp de toutes les ar- cuis et candidats OF/cdmt d’école
-mes selon directives de sof bureau de
-l’OFARSL
-l’infanterie et
-des trp sauv6
-
-mil astr féd: inst adm pour cpl circ et trsp de inst adm
-toutes les armes selon
-directives de l’OFARSL
-
-Genre de service
-
-3
+Colonne no
+1
 
 2
 
-Auteur de la demande Destinataire de la demande Offices/services impliqués
+3
 
-1
+Genre de service
 
-Colonne no
+Auteur de la demande
 
-Services d’instruction
+Destinataire de la demande Offices/services impliqués
+
+5.
+
+Service pratique
+comme caporal
+
+caporal
+
+6.
+
+Ecole de fourriers
+
+candidat fourrier
+
+7.
+
+Service pratique
+comme fourrier
+
+fourrier
+
+mil astr féd: inst adm pour cpl circ et trsp de
+inst adm
+canton
+Pour cpl circ et trsp, cotoutes les armes selon diOF/cdmt d’école
+pie à l’OFARSL
+rectives de l’OFARSL
+mil astr ct: ct
+inst adm responsable
+ct, sans
+inst adm responsable du 6 Pour chefs de cuisine
+du S prat; pour cpl circ et candidats chef service pratique
+et sof de l’inf et des trp
+trsp de toutes les armes cuis et candidats OF/cdmt d’école
+sauv: décision du Grpa;
+selon directives de
+sof bureau de
+lors de demandes de rél’OFARSL
+l’infanterie et
+examen: accord avec ct;
+des trp sauv6
+copie de la décision au ct
+et à l’OFARSL. Pour cpl
+circ et trsp, copie à
+OFARSL
+7 Pour candidats de l’inf
+canton
+mil astr féd: inst adm
+inst adm
+et des trp sauv: décision
+inst adm
+mil astr ct: ct
+ct, sans
+du Grpa; lors de demancandidats de
+des de réexamen: en
+l’infanterie et
+accord avec ct; copie de
+des trp sauv7
+la décision au ct et à
+l’OFARSL
+8 Pour fourriers de l’inf
+mil astr féd: inst adm
+inst adm
+canton / OF ou cdmt
+et des trp sauv: décision
+mil astr ct: ct
+ct, sans fourriers d’école
+du Grpa; lors de demande l’infanterie et OF ou cdmt d’école
+des de réexamen: en
+des trp sauv8
+accord avec ct; copie de
+la décision au ct et à
+l’OF ou au cdmt d’école
+
+96
 
 4
 
-officier
+5
 
-11. Service pratique
-comme lieutenant
+6
 
-98
+7
 
-candidat officier
+Décision
+
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
+
+Remarques
+
+512.21
+
+Services d’instruction
+
+Colonne no
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+Genre de service
+
+Auteur de la demande
+
+Destinataire de la demande Offices/services impliqués
+
+Décision
+
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
+
+Remarques
+
+8.
+
+Ecole de sergentsmajors
+
+candidat sergentmajor d’unité
+
+mil astr féd: inst adm
+mil astr ct: ct
+
+inst adm
+ct, sans candidats de
+l’infanterie et
+des trp sauv9
+
+canton
+
+9 Pour candidats de l’inf
+
+Service pratique
+comme sergentmajor
+
+sergent-major
+d’unité
+
+mil astr féd: inst adm
+mil astr ct: ct
 
 10. Ecole
 d’officiers
 
-5
-
-ct, sans candidats de
-l’infanterie et
-des trp sauv9
-inst adm
-
-inst adm
-
-Décision
-
-7
-
-canton / OF ou cdmt
-d’école
-
-canton
-
-10 Pour les sgtm de l’inf
-
-et des trp sauv: décision
-du Grpa; lors de demandes de réexamen:
-en accord avec ct; copie
-de la décision au ct
-
-9 Pour candidats de l’inf
-
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
-
-6
-
-512.21
-
-mil astr ct: ct
-
-et des trp sauv: décision
-du Grpa; lors de demandes de réexamen:
-ct, sans sergents- OF ou cdmt d’école
-en accord avec ct; copie
-majors de
-de la décision au ct et à
-l’infanterie et
-l’OF ou au cdmt d’école
-des trp sauv10
-11 Pour candidats offimil astr féd: inst adm OF en cas de transfert inst adm selon inst adm
-du candidat, sous forme appartenance
-canton, sans mil astr ct ciers de l’inf et des trp
-de consultation
-du candidat en OF ou cdmt d’école
-sauv: décision du Grpa;
-mil astr ct: ct
-sa qualité de
-lors de demandes de
-ct en cas de transfert
-lieutenant11
-OF ou cdmt d’école
-réexamen: en accord
-du candidat, sous forme
-avec ct
-de consultation
-12 Pour of de l’inf et des
-of féd: inst adm
-inst adm
-canton / OF / cdmt
-d’école
-trp sauv: décision du
-Grpa; lors de demandes
-of ct: ct
-ct, sans of de
-OF ou cdmt d’école
-de réexamen: en accord
-l’infanterie et
-avec ct; copie de la dédes trp sauv12
-cision au ct et à
-l’OF/cdmt d’école
+candidat officier
 
 mil astr féd: inst adm
-
-candidat sergent- mil astr féd: inst adm
-major d’unité
 mil astr ct: ct
 
-9. Service pratique
-sergent-major
-comme sergent-major d’unité
+11. Service pratique
+comme lieutenant
 
-8. Ecole de sergentsmajors
+officier
 
-Genre de service
+of féd: inst adm
+of ct: ct
 
-3
+inst adm
+ct, sans of de
+l’infanterie et
+des trp sauv12
 
-2
+canton / OF / cdmt
+d’école
+OF ou cdmt d’école
 
-Auteur de la demande Destinataire de la demande Offices/services impliqués
+9.
 
-1
-
-Colonne no
-
-Instruction. Avancement
+97
 
 4
 
-99
+et des trp sauv: décision
+du Grpa; lors de demandes de réexamen: en
+accord avec ct; copie de
+la décision au ct
+10 Pour les sgtm de l’inf
+canton / OF ou cdmt
+inst adm
+et des trp sauv: décision
+ct, sans sergents- d’école
+du Grpa; lors de demanOF ou cdmt d’école
+majors de
+des de réexamen: en
+l’infanterie et
+accord avec ct; copie de
+des trp sauv10
+la décision au ct et à
+l’OF ou au cdmt d’école
+11 Pour candidats
+OF en cas de transfert du inst adm selon inst adm
+candidat, sous forme de appartenance
+canton, sans mil astr
+officiers de l’inf et des
+consultation
+du candidat en ct OF ou cdmt d’école trp sauv: décision du
+sa qualité de
+Grpa; lors de demandes
+ct en cas de transfert
+OF ou cdmt d’école
+11
+de réexamen: en accord
+du candidat, sous forme lieutenant
+avec ct
+de consultation
+12 Pour of de l’inf et des
 
-15. Services spéciaux
-selon OSI
+trp sauv: décision du
+Grpa; lors de demandes
+de réexamen: en accord
+avec ct; copie de la
+décision au ct et à
+l’OF/cdmt d’école
 
-militaire astreint
+512.21
+
+Instruction. Avancement
+
+Colonne no
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+Genre de service
+
+Auteur de la demande
+
+Destinataire de la demande Offices/services impliqués
+
+Décision
+
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
+
+Remarques
+
+12. Service pratique
+officier
+comme premierlieutenant pour la promotion au grade de
+capitaine en qualité de
+cdt
+
+of féd: inst adm
+of ct: ct
+
+inst adm
+ct, sans of de
+l’infanterie et
+des trp sauv13
+
+canton / OF / cdmt
+d’école
+OF ou cdmt d’école
+
+13 Pour of de l’inf et des
 
 13. Service d’instruction militaire astreint
 pour officiers selon
@@ -7395,426 +7502,416 @@ ou de la Défense générale sous réserve
 des ch. 12, 13, 15, 16
 et 17 ainsi que S prat
 ou SFT selon OSI
-ainsi que des corps
-de troupes
+ainsi que des corps de
+troupes
 14. Service d’instruction militaire astreint
 pour officiers dans
 des exercices et des
 cours selon OSI des
 Grandes Unités
+15. Services spéciaux
+militaire astreint
+selon OSI
 
-12. Service pratique
-officier
-comme premierlieutenant pour la
-promotion au grade
-de capitaine en qualité de cdt
+mil astr féd: inst adm
+mil astr ct: ct
 
-5
-
-ct, sans of de
-l’infanterie et
-des trp sauv13
-
-of ct: ct
-
-unité administrative
-ou cdmt qui a établi
-l’ordre de marche
+unités administratives inst adm
+ou cdmt qui organisent ct14
+les services; sont
+onsultés si nécessaire
 
 cdmt de la Grande
 Unité
 
+mil astr féd: inst adm
 mil astr ct: ct
 
-mil astr féd: inst adm
+98
 
-7
+unité administrative ou
+cdmt qui a établi
+l’ordre de marche
 
+4
+
+canton, sans mil astr
+ct
 unité administrative
 ou cdmt qui organise
 les services
 
-canton, sans mil astr
-ct
-
-OF ou cdmt d’école
-
-canton / OF / cdmt
-d’école
-
-unité adminis- mil astr féd: inst adm
+cdmt de la
+mil astr féd: inst adm et
+Grande Unité
+TCC féd
+dans laquelle
+canton
+est incorporé le
+militaire15
+unité adminis- mil astr féd: inst adm et
 trative
-et TCC féd
+TCC féd
 ou cdmt qui a
 mil astr ct: ct
 établi l’ordre de
 marche
 
-512.21
-
 trp sauv: décision du
 Grpa; lors de demandes
 de réexamen: en accord
-avec ct; copie de la décision au ct et à l’OF ou
-au cdmt d’école
-14 Pour militaires de
-l’inf et des trp sauv:
-accord du Grpa
+avec ct; copie de la
+décision au ct et à l’OF
+ou au cdmt d’école
+14 Pour militaires de l’inf
+et des trp sauv: accord
+du Grpa
 
-13 Pour of de l’inf et des
-
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
-
-6
-
-cdmt de la
-mil astr féd: inst adm
-Grande Unité
-et TCC féd
-dans laquelle
-canton
-est incorporé le
-militaire15
-
-mil astr féd: inst adm unités administratives inst adm
-ou cdmt qui organisent
-mil astr ct: ct
-les services; sont consultés si nécessaire
-ct14
-
-inst adm
-
-Décision
-
-of féd: inst adm
-
-Genre de service
-
-3
-
-2
-
-Auteur de la demande Destinataire de la demande Offices/services impliqués
-
-1
-
-Colonne no
+512.21
 
 Services d’instruction
 
-4
+Colonne no
+1
 
-100
+2
 
-17. CTT
+3
 
-officier
+Genre de service
 
-officier
+Auteur de la demande
+
+Destinataire de la demande Offices/services impliqués
 
 16. Service d’instruction soldat, appointé,
 des formations
 sous-officier
 
-5
-Décision
+officier
 
-of féd: inst adm par la organes de cdmt, aux- inst adm
-voie hiérarchique
-quels sont subordonnés
-of ct: ct par la voie
-les of: expertise
-hiérarchique
-ct
-cdmt GU
-cdt supérieur:
-cdmt GU
-pvh
-expertise
+17. CTT
 
-mil astr féd: TCC féd commandant formation TCC féd
-d’incorporation: avis en
-mil astr ct: ct
-règle générale pour sof
-et spécialistes
-ct
+officier
 
-Genre de service
+18. Service d’instruction soldat, appointé,
+des formations qui
+sous-officier
+n’est pas accompli
+officier
+dans des formations,
+p. ex. cours de recon- of ct: ct
+version et cours technique ou en tant que
+personnel auxiliaire
+dans des écoles et des
+cours
 
-3
-
-2
-
-Auteur de la demande Destinataire de la demande Offices/services impliqués
-
-1
-
-Colonne no
-
-Instruction. Avancement
-
-7
-
-commandant de la
-formation avec laquelle
-le mil astreint aurait dû
-accomplir le service
-organes de cdmt supérieurs par la voie hiérarchique
-canton
-oganes de cdmt supérieurs / év. ct
-
-commandant formation
-d’incorporation
-canton pour mil astr
-féd
-
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
-
-6
-
-512.21
+99
 
 4
 
 5
 
-101
-
-TCC
-
-19. Service dans le cadre mil astr
-de la réserve de personnel
-
-TCC
-
-mil astr féd: inst adm unité administrative ou inst adm
-cdmt où le service demil astr ct: ct
-vrait être accompli, est ct
-consulté
-inst adm
-of féd: inst adm
-ct
-
-Décision
-
-18. Service d’instruction soldat, appointé,
-des formations qui sous-officier
-n’est pas accompli
-dans des formations, officier
-p. ex. cours de reconversion et cours tech- of ct: ct
-nique ou en tant que
-personnel auxiliaire
-dans des écoles et des
-cours
-
-Genre de service
-
-3
-
-2
-
-Auteur de la demande Destinataire de la demande Offices/services impliqués
-
-1
-
-Colonne no
-
-Services d’instruction
+6
 
 7
 
+Décision
+
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
+
+Remarques
+
+mil astr féd: TCC féd commandant formation TCC féd
+d’incorporation: avis
+mil astr ct: ct
+ct
+en règle générale pour
+sof et spécialistes
+
+of féd: inst adm par la
+voie hiérarchique
+of ct: ct par la voie
+hiérarchique
+cdmt GU
+pvh
+mil astr féd: inst adm
+mil astr ct: ct
+of féd: inst adm
+
+organes de cdmt, aux- inst adm
+quels sont subordonnés ct
+les of: expertise
+cdt supérieur:
+expertise
 unité administrative ou
-cdmt dans laquelle ou
-lequel le service aurait
-dû être accompli
+cdmt où le service devrait être accompli, est
+consulté
+
+cdmt GU
 inst adm
-OF
-
-canton, pour of féd
-
-organe cdmt supérieur
-par la voie hiérarchique
-
-unité administrative ou
-cdmt dans laquelle ou
-lequel le service aurait
-dû être accompli
-
-ct pour mil astr féd
+ct
+inst adm
+ct
 
 commandant formation
 d’incorporation
-
-Destinataire copie ou anRemarques
-nonce protocolaire PISA sur
-décision «déplacement»
-
-6
+canton pour mil astr féd
+commandant de la formation avec laquelle le
+mil astreint aurait dû
+accomplir le service
+organes de cdmt supérieurs par la voie hiérarchique
+canton
+oganes de cdmt supérieurs/év. ct
+commandant formation
+d’incorporation
+ct pour mil astr féd
+unité administrative ou
+cdmt dans laquelle ou
+lequel le service aurait
+dû être accompli
+organe cdmt supérieur
+par la voie hiérarchique
+canton, pour of féd
+unité administrative ou
+cdmt dans laquelle ou
+lequel le service aurait
+dû être accompli
 
 512.21
 
-SP trp
+Instruction. Avancement
 
-SIB et SP trp
+Colonne no
+1
 
+2
+
+3
+
+5
+
+6
+
+7
+
+Genre de service
+
+Auteur de la demande
+
+Destinataire de la demande Offices/services impliqués
+
+Décision
+
+Destinataire copie ou
+annonce protocolaire PISA
+sur décision «déplacement»
+
+Remarques
+
+TCC
+
+TCC
+
+inst adm
+OF
+
+19. Service dans le cadre mil astr
+de la réserve de
+personnel
+
+100
+
+4
+
+512.21
+
+Services d’instruction
+
+Appendice 8
+(art. 79, al. 2 et 82, al. 4)
+
+Compétences en matière de remise de propositions et d’approbation des propositions et des promotions
+Section 1
+
+App à adj EM (de milice)
+
+Remise de la
+proposition
+
+Approbation de la
+proposition et
 proposition
 d’avancement
-
 Promotion
 
-102
+101
+
+Genre du service
+
+app, cpl et sgt
 
 SIB
+
+instructeur d’unité ou cdt/supérieur sous les ordres
+duquel la personne à proposer accomplit son service
 
 SP trp
 SP trp hors de la
 formation
 d’incorporation
-
 SIB
+SP trp
 
-Genre du service
+SIB et SP trp
 
 four et sgtm
 
 adj sof (de milice) et adj
 EM (de milice)
 
-inspecteur / directeur compétent
+cdt d’école ou cdt/supérieur
+sous les ordres duquel la personne à proposer accomplit
+son service
+cdt de la formation d’incorporation
+cdt bat/gr ou supérieur de même échelon
+cdt ou supérieur du service en cours; le cdt de la formation d’incorporation décide du traitement ultérieur
+
+cdt d’école
+
+inspecteur/directeur compétent
+inspecteur/directeur compétent
 
 cpl: inspecteur / directeur compétent
-inspecteur / directeur compétent
 app et sgt: cdt ou supérieur de la formation
 d’incorporation
 cdt ou supérieur sous le cdmt duquel le candidat accomplit le service d’instruction
 pour maréchaux-ferrants: chef du service vétérinaire de l’armée
 
-cdt d’école
-
-cdt de la formation
-dans laquelle le candidat va être incorporé après la promotion
-
 cdt rgt ou supérieur
 de même échelon
-
-cdt d’école ou cdt/supérieur
-sous les ordres duquel la
-personne à proposer accomplit son service
-cdt de la formation d’incorporation
-cdt bat/gr ou supérieur de même échelon
-cdt ou supérieur du service en cours; le cdt de la formation d’incorporation décide du traitement ultérieur
-
-instructeur d’unité ou cdt/supérieur sous les ordres duquel la personne à proposer accomplit son service
-
-app, cpl et sgt
-
-App à adj EM (de milice)
-
-Approbation de la
-proposition et
-
-Remise de la
-proposition
-
-Section 1
+cdt de la formation
+dans laquelle le
+candidat va être
+incorporé après la
+promotion
 
 512.21
 
-Appendice 8
-(art. 79, al. 2 et 82, al. 4)
-
-Compétences en matière de remise de propositions et d’approbation des propositions et des promotions
-
 Instruction. Avancement
 
-Officiers
+Section 2
 
+Officiers
 lt
 
-mil féd: inspecteur / directeur
+cdt ER ou cdt/supérieur sous
+les ordres duquel la personne
+à proposer accomplit son
+service
+Approbation de la
+approbation par:
+proposition et proposition inspecteur/directeur
+d’avancement
+proposition d’avancement:
+cdt EO
+Approbation pour les officiers supérieurs
+Promotion
+mil féd: inspecteur/directeur
 mil ct: autorité mil ct
+
+plt
+
+Remise de la proposition
+
+1
+
+102
+
+cdt d’école ou supérieur
+du S prat
 
 mil féd: inspecteur / directeur
 mil ct: autorité mil ct
 of sans S prat: Grpa
 
-cdt d’école ou supérieur
-du S prat
+Aides de commandement et commandants
+(de cap à col); y compris of de la réserve de
+personnel des GU
 
-plt
+Officiers de la réserve
+de personnel
+(de cap à col)
 
-cdt CA / FA ou CEMG / CFT
+Officiers
+généraux
+
+cdt supérieur
+
+supérieur
+
+CD DDPS
+
+cdt GU ou personne compétente
+selon appendice 1 OOA-DDPS
+
+SCEM ou directeur
+/ inspecteur
+
+CD DDPS
+
+cdt CA/FA ou CEMG/CFT
 pour cdt rgt: CD DDPS
 of féd: chef du DDPS
 of ct: autorité mil ct
 cdt rgt: Conseil fédéral
 
-cdt GU ou personne compétente
-selon appendice 1 OOA-DDPS
-
-cdt supérieur
-
-Aides de commandement et commandants
-(de cap à col); y compris of de la réserve
-de personnel des GU
-
-CEMG1/ CFT /
+CEMG1/CFT/
 cdt FA
 chef du DDPS
-
-SCEM ou directeur / inspecteur
-
-supérieur
-
-Officiers de la réserve
-de personnel (de cap à
-col)
-
-512.21
 
 Conseil
 fédéral
 
-CD DDPS
-
-CD DDPS
-
-Officiers
-généraux
-
 Pour les contingents de la réserve de personnel (p. ex.: OCD, OAC), qui n’entrent pas dans la sphère de compétence du CFT ni dans celle du cdt FA
 l’approbation est donnée par le CEMG.
 
-103
-
-1
-
-Approbation pour les
-officiers supérieurs
-Promotion
-
-Remise de la proposition cdt ER ou cdt/supérieur
-sous les ordres duquel la
-personne à proposer accomplit son service
-Approbation de la proapprobation par:
-position et proposition
-inspecteur / directeur
-d’avancement
-proposition d’avancement:
-cdt EO
-
-Section 2
+512.21
 
 Services d’instruction
 
-mil ct:
-autorité mil ct
+Appendice 9
+(art. 81)
+
+Approbation en matière de convocation aux services d’instruction pour l’obtention d’un grade supérieur
+Pour la convocation à...
+
+ESO, E four, E
+sgtm et stages de
+formation pour sof
+sup
+
+EO
+
+SFC I1
+
+SFC II et III
+
+SFC IV
+
+SFEM I1
+
+SFEM II
+
+SFEMG
+I à IV
 
 Décision
+
+mil ct:
+autorité mil ct
 
 inspecteur ou
 directeur qui
@@ -7824,49 +7921,34 @@ l’arme ou du
 service auxiliaire du candidat comme
 lieutenant
 
-EO
-
-cdt GU ou
-supérieur
-compétent
-pour le traitement des affaires de personnel
-
-SFC I1
+cdt GU ou supérieur compétent pour le
+traitement des
+affaires de personnel
 
 cdt GU ou supérieur compétent
-pour le traitement des affaires
-de personnel,
-après entente
-avec le CEEMC
-
-SFC II et III
+pour le traitement
+des affaires de
+personnel, après
+entente avec le
+CEEMC
 
 CD DDPS,
 après entente
 avec le
 CEEMC
 
-SFC IV
-
 cdt GU ou supérieur compétent
-pour le traitement des affaires
-de personnel,
-après entente
-avec le CEEMC
-
-SFEM I1
-
-cdt GU ou
-supérieur
-compétent
-pour le traitement des
-affaires de
-personnel,
-après entente
-avec le
+pour le traitement
+des affaires de
+personnel, après
+entente avec le
 CEEMC
 
-SFEM II
+cdt GU ou supérieur compétent pour le
+traitement des
+affaires de personnel, après
+entente avec le
+CEEMC
 
 CEMG sur
 demande
@@ -7874,150 +7956,133 @@ du cdt CA
 ou du cdt
 FA compétent
 
-SFEMG
-I à IV
+mil féd:
+inst adm
+
+Demeure réservée l’approbation du Grpa en ce qui concerne les procédures pénales en cours ou les condamnations (art. 93 et 94).
+1
+
+103
 
 La convocation aux stages de formation d’état-major I et aux stages de formation de commandement I ne peut avoir lieu qu’après l’accomplissement du
 service pratique en tant que lieutenant.
 
-104
-
-1
-
-Demeure réservée l’approbation du Grpa en ce qui concerne les procédures pénales en cours ou les condamnations (art. 93 et 94).
-
-mil féd:
-inst adm
-
-ESO, E four, E
-sgtm et stages de
-formation pour sof
-sup
-
-Pour la convocation à...
-
 512.21
-
-Appendice 9
-(art. 81)
-
-Approbation en matière de convocation aux services d’instruction pour l’obtention d’un grade supérieur
 
 Instruction. Avancement
 
-105
+Appendice 1032
+(art. 89)
 
-28
+Compétences en matière de nouvelle incorporation et de transfert
+Section 1
 
-DDPS
-DDPS
+Nouvelle incorporation
 
-Grpa
-Grpa
+Pour la nouvelle incorporation
+de ...
 
-l’autorité mil ct actuellement compétente et celle qui le sera à
-l’avenir
+of sub
 
-l’autorité mil ct compétente à l’avenir
+Auteur de la demande
 
-Mise à jour selon le ch. II al. 1 de l'O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2001 190).
+cdt GU; pour les trp A: le supérieur compétent pour le traitement
+des affaires de personnel
+
+Sont consultés en matière
+de demandes
+Approbation de
 
 la demande
 
-Approbation de
+32
 
-de demandes
-
-l’autorité mil ct actuellement compétente
-
-Sont consultés en matière
+104
 
 of ct et of EMG des EM ct pour
-les nouvelles incorporations
-dans une formation féd
+les nouvelles incorporations dans
+une formation féd
 of féd pour les nouvelles incorporations dans une formation ct
 of ct et of EMG des EM ct pour
-les nouvelles incorporations
-dans une formation ct
-of ct pour les nouvelles incorporations dans une formation féd
-ou dans la réserve de personnel
-of féd
-
-cdt GU; pour les trp A: le supérieur compétent pour le traitement des affaires de personnel
-
-Auteur de la demande
+les nouvelles incorporations dans
+une formation ct
+of ct pour les nouvelles incorporations dans une formation féd ou
+dans la réserve de personnel
 
 Aides de commandements et commandants
 (de cap à col); sans les cdt rgt
 
-of sub
+cdt rgt et officiers généraux
 
-Nouvelle incorporation
+CD DDPS sur proposition du
+cdt GU; pour les trp A: le supérieur compétent pour le
+traitement des affaires de personnel1
 
-Pour la nouvelle incorporation de ...
+l’autorité mil ct actuellement compétente
 
-Section 1
+l’autorité mil ct compétente à l’avenir
+l’autorité mil ct actuellement compétente et celle qui le sera à
+l’avenir
+Grpa
 
-Compétences en matière de nouvelle incorporation et de transfert
+DDPS
 
-Services d’instruction
+Mise à jour selon le ch. II al. 1 de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2001 190).
 
 CF
 
-CD DDPS sur proposition
-du cdt GU; pour les trp A: le
-supérieur compétent pour le
-traitement des affaires de
-personnel1
+512.21
+
+Services d’instruction
+
+Pour la nouvelle incorporation
+de ...
+
+of féd
+of EMG avec fonct of EMG et of
+dans les EM du CF, l’EMA (sans
+chef frac EMA) et la rés pers et
+entre ces unités
+
+Section 2
+
+of sub
+
+Aides de commandements et commandants
+(de cap à col); sans les cdt rgt
+
+Grpa
+Grpa
+
+DDPS
 
 cdt rgt et officiers généraux
 
-Appendice 1028
-(art. 89)
+Transfert
 
-512.21
+Pour le transfert de ...
+
+of sub ainsi qu’aides de commandement et commandants (de cap à col) sans cdt rgt
+
+cdt rgt
+
+Sont compétents pour le transfert dans d’autres armes ou
+d’autres services auxiliaires
+Décision du transfert par
+
+les organes fédéraux impliqués, après entente réciproque
 
 CF
 
 le DDPS
 pour les of sub: l’organe de prise en charge
 
-106
-
 CF
 
-les organes fédéraux impliqués, après entente réciproque
-
-cdt rgt
-
-cdt rgt et officiers généraux
-
-Sont compétents pour le transfert dans d’autres armes ou
-d’autres services auxiliaires
-Décision du transfert par
-
-Grpa
-
-Aides de commandements et commandants
-(de cap à col); sans les cdt rgt
-
-of sub ainsi qu’aides de commandement et commandants (de cap à col) sans cdt rgt
-
-Transfert
-
-of EMG avec fonct of EMG et
-of dans les EM du CF, l’EMA
-(sans chef frac EMA) et la rés
-pers et entre ces unités
-
-of sub
-
-Pour le transfert de ...
-
-Section 2
-
-Pour la nouvelle incorporation de ...
+105
 
 Instruction. Avancement
+
+106
 
 512.21
