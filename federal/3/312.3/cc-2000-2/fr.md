@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/2"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 réglant la communication des décisions pénales prises par les autorités cantonales (Ordonnance sur la communication)"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20000101-fr-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20001001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ prises par les autorités cantonales
 312.3
 
 (Ordonnance sur la communication)
-du 1er décembre 1999 (Etat le 11 janvier 2000)
+du 1er décembre 1999 (Etat le 29 août 2000)
 
 Le Conseil fédéral suisse,
-vu l’art. 265, al. 1, de la loi fédérale sur la procédure pénale (PPF) 1,
+vu l’art. 265, al. 1, de la loi fédérale sur la procédure pénale (PPF)1,
 arrête:
 
 Art. 1
@@ -27,7 +27,7 @@ Art. 1
 Dispositions du code pénal suisse
 
 Les autorités cantonales sont tenues de communiquer tous les jugements, prononcés
-administratifs et ordonnances de non-lieu rendus en application des dispositions ciaprès du code pénal suisse (CP) 2:
+administratifs et ordonnances de non-lieu rendus en application des dispositions ciaprès du code pénal suisse (CP)2:
 1.
 
 art. 111 et suivants (infractions contre la vie et l’intégrité corporelle, dans la
@@ -83,20 +83,18 @@ RS 311.0
 
 Procédure pénale fédérale
 
-9.
-
-art. 238 (entrave au service des chemins de fer): Communication à l’Office
-fédéral des transports;
-
-10. art. 239 (entrave aux services d’intérêt général, en tant qu’elle est en relation
+9.3 art. 238 (entrave au service des chemins de fer): Communication à l’Office
+fédéral des transports et au Service d’enquête en cas d'accidents en vertu de
+l’art. 15 de la loi du 20 décembre 1957 sur les chemins de fer (RS 742.101).
+10.4 art. 239 (entrave aux services d’intérêt général, en tant qu’elle est en relation
 avec des entreprises de transport): Communication à l’Office fédéral des
-transports;
+transports et au Service d’enquête en cas d'accidents en vertu de l’art. 15 de
+la loi du 20 décembre 1957 sur les chemins de fer.
 11. art. 258, 259, 260, 260ter, 261 et 261bis (menaces alarmant la population,
 provocation publique au crime ou à la violence, émeute, organisation criminelle, atteinte à la liberté de croyance et des cultes, discrimination raciale):
 Communication à l’Office fédéral de la police;
 12. art. 305bis et 305ter (blanchiment d’argent, défaut de vigilance en matière
-d’opérations financières et droit de communication): Communication à
-l’Office fédéral de la police;
+d’opérations financières et droit de communication): Communication à l’Office fédéral de la police;
 13. art. 327 (reproduction et imitation de billets de banque et timbres officiels de
 valeur sans dessein de faux): Communication à l’Office fédéral de la police.
 Art. 2
@@ -106,7 +104,7 @@ Dispositions de la loi sur la responsabilité
 Les autorités cantonales sont en outre tenues de communiquer au Ministère public
 de la Confédération tous les jugements, prononcés administratifs et ordonnances de
 non-lieu relatifs aux infractions commises par des représentants de la Confédération
-visées par les art. 14, 14bis et 15 de la loi du 14 mars 1958 sur la responsabilité 3.
+visées par les art. 14, 14bis et 15 de la loi du 14 mars 1958 sur la responsabilité5.
 Art. 3
 
 Autres prescriptions fédérales
@@ -115,6 +113,8 @@ Les autorités cantonales sont tenues de communiquer tous les jugements, prononc
 administratifs et ordonnances de non-lieu rendus en application des dispositions suivantes:
 
 3
+4
+5
 
 2
 
@@ -137,6 +137,16 @@ loi fédérale du 9 octobre 1992 sur le droit d’auteur et les droits voisins
 loi fédérale du 9 octobre 1992 sur la protection des topographies de produits
 semi-conducteurs (RS 231.2): Communication à l’Institut fédéral de la propriété intellectuelle;
 
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 28 juin 2000 sur les enquêtes en cas
+d'accidents des transports publics, en vigueur depuis le 1er oct. 2000 (RS 742.161).
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 28 juin 2000 sur les enquêtes en cas
+d'accidents des transports publics, en vigueur depuis le 1er oct. 2000 (RS 742.161).
+RS 170.32
+
+O sur la communication
+
+312.3
+
 5.
 
 loi fédérale du 28 août 1992 sur la protection des marques et des indications
@@ -146,12 +156,6 @@ de provenance (RS 232.11): Communication à l’Institut fédéral de la propri�
 
 loi fédérale du 30 mars 1900 sur les dessins et modèles industriels
 (RS 232.12): Communication à l’Institut fédéral de la propriété intellectuelle;
-
-RS 170.32
-
-O sur la communication
-
-312.3
 
 7.
 
@@ -189,11 +193,6 @@ publique;
 19. loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le
 commerce (RS 822.11): Communication au Secrétariat d’Etat à l’économie;
 20. loi fédérale du 20 mars 1981 sur le travail à domicile (RS 822.31): Communication au Secrétariat d’Etat à l’économie;
-21. loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de
-services (RS 823.11): Communication au Secrétariat d’Etat à l’économie;
-22. loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (RS 831.40): Communication à l’Office fédéral des
-assurances sociales;
 
 3
 
@@ -201,6 +200,9 @@ assurances sociales;
 
 Procédure pénale fédérale
 
+21. loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de
+services (RS 823.11): Communication au Secrétariat d’Etat à l’économie;
+22. loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40): Communication à l’Office fédéral des assurances sociales;
 23. loi fédérale du 25 juin 1982 sur l’assurance-chômage obligatoire et
 l’indemnité en cas d’insolvabilité (RS 837.0): Communication au Secrétariat
 d’Etat à l’économie;
@@ -248,12 +250,12 @@ Dispositions finales
 
 1 Les décisions pénales prises après le 1er janvier 2000 en vertu d’actes législatifs qui
 
-sont mentionnés dans l’ordonnance du 28 novembre 1994 4 réglant la communication des décisions pénales prises par les autorités cantonales, et qui ont été révisés
+sont mentionnés dans l’ordonnance du 28 novembre 19946 réglant la communication des décisions pénales prises par les autorités cantonales, et qui ont été révisés
 alors qu’elle était encore en vigueur, sont soumises à l’ancien droit.
 2 La présente ordonnance entre en vigueur le 1er janvier 2000 et elle a effet jusqu’au
 31 décembre 2004.
 
-4
+6
 
 [RO 1995 92 1211, 1996 1861 art. 9, 1997 808 art. 9]
 

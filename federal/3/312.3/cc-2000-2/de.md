@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/2"
 title: "Verordnung vom 1. Dezember 1999 über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20000101-de-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20001001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 312.3
 
 (Mitteilungsverordnung)
-vom 1. Dezember 1999 (Stand am 11. Januar 2000)
+vom 1. Dezember 1999 (Stand am 29. August 2000)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 265 Absatz 1 des Bundesstrafrechtspflegegesetzes (BStP) vom
-15. Juni 1934 1
+gestützt auf Artikel 265 Absatz 1 des Bundesstrafrechtspflegegesetzes (BStP)
+vom 15. Juni 19341
 verordnet:
 
 Art. 1
@@ -78,12 +78,9 @@ SR 311.0
 
 Bundesstrafprozess
 
-9.
-
-Artikel 238 (Störung des Eisenbahnverkehrs): Einsendung an das Bundesamt für Verkehr;
-
-10. Artikel 239 (Störung von Betrieben, die der Allgemeinheit dienen, sofern sie
-mit Transportbetrieben im Zusammenhang steht): Einsendung an das Bundesamt für Verkehr;
+9.3 Artikel 238 (Störung des Eisenbahnverkehrs): Einsendung an das Bundesamt für Verkehr und an die Unfalluntersuchungsstelle nach Artikel 15 Eisenbahngesetz vom 20. Dezember 1957 (SR 742.101);
+10.4 Artikel 239 (Störung von Betrieben, die der Allgemeinheit dienen, sofern sie
+mit Transportbetrieben im Zusammenhang steht): Einsendung an das Bundesamt für Verkehr und an die Unfalluntersuchungsstelle nach Artikel 15 Eisenbahngesetz vom 20. Dezember 1957;
 11. Artikel 258, 259, 260, 260ter, 261 und 261bis (Schreckung der Bevölkerung,
 öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, Kriminelle Organisation, Störung der Glaubens- und Kultusfreiheit, Rassendiskriminierung): Einsendung an das Bundesamt für Polizei;
 12. Artikel 305bis, 305ter (Geldwäscherei, mangelnde Sorgfalt bei Finanzgeschäften und Melderecht): Einsendung an das Bundesamt für Polizei;
@@ -94,7 +91,7 @@ Art. 2
 
 Bestimmungen des Verantwortlichkeitsgesetzes
 
-Die kantonalen Behörden teilen ferner sämtliche Urteile, Strafbescheide der Verwaltungsbehörden und Einstellungsbeschlüsse über strafbare Handlungen von Vertretern des Bundes nach den Artikeln 14, 14bis und 15 des Verantwortlichkeitsgesetzes vom 14. März 19583 der Bundesanwaltschaft mit.
+Die kantonalen Behörden teilen ferner sämtliche Urteile, Strafbescheide der Verwaltungsbehörden und Einstellungsbeschlüsse über strafbare Handlungen von Vertretern des Bundes nach den Artikeln 14, 14bis und 15 des Verantwortlichkeitsgesetzes vom 14. März 19585 der Bundesanwaltschaft mit.
 Art. 3
 
 Andere Bundesvorschriften
@@ -102,6 +99,8 @@ Andere Bundesvorschriften
 Die kantonalen Behörden teilen ferner sämtliche Urteile, Strafbescheide der Verwaltungsbehörden und Einstellungsbeschlüsse mit, die nach den folgenden Bestimmungen ergangen sind:
 
 3
+4
+5
 
 2
 
@@ -130,21 +129,24 @@ Eidgenössische Institut für Geistiges Eigentum;
 Markenschutzgesetz vom 28. August 1992 (SR 232.11): Einsendung an das
 Eidgenössische Institut für Geistiges Eigentum;
 
-6.
-
-Bundesgesetz vom 30. März 1900 betreffend die gewerblichen Muster und
-Modelle (SR 232.12): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
-
+Fassung gemäss Anhang Ziff. II 1 der Unfalluntersuchungsverordnung vom 28. Juni
+2000, in Kraft seit 1. Okt. 2000 (SR 742.161).
+Fassung gemäss Anhang Ziff. II 1 der Unfalluntersuchungsverordnung vom 28. Juni
+2000, in Kraft seit 1. Okt. 2000 (SR 742.161).
 SR 170.32
 
 Mitteilungsverordnung
 
 312.3
 
+6.
+
+Bundesgesetz vom 30. März 1900 betreffend die gewerblichen Muster und
+Modelle (SR 232.12): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
+
 7.
 
-Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen (SR 232.21): Einsendung an das Eidgenössische
-Institut für Geistiges Eigentum;
+Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen (SR 232.21): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
 
 8.
 
@@ -156,10 +158,8 @@ Einsendung an das Bundesamt für Umwelt, Wald und Landschaft;
 Tierschutzgesetz vom 9. März 1978 (SR 455): Einsendung an das Bundesamt für Veterinärwesen;
 
 10. Waffengesetz vom 20. Juni 1997 (SR 514.54): Einsendung an das Bundesamt für Polizei;
-11. Bundesgesetz vom 6. Oktober 1966 über den Schutz der Kulturgüter bei
-bewaffneten Konflikten (SR 520.3): Einsendung an das Bundesamt für Kultur;
-12. Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer,
-soweit sie die Artikel 186 bis 188 betreffen (SR 642.11): Einsendung an die
+11. Bundesgesetz vom 6. Oktober 1966 über den Schutz der Kulturgüter bei bewaffneten Konflikten (SR 520.3): Einsendung an das Bundesamt für Kultur;
+12. Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer, soweit sie die Artikel 186 bis 188 betreffen (SR 642.11): Einsendung an die
 Eidgenössische Steuerverwaltung;
 13. Alkoholgesetz vom 21. Juni 1932 (SR 680), soweit es sich um Handelsverbote gemäss Artikel 41 handelt: Einsendung an die Eidgenössische Alkoholverwaltung;
 14. Pharmakopöegesetz vom 6. Oktober 1989 (SR 812.21): Einsendung an das
@@ -177,17 +177,16 @@ Bundesamt für Gesundheit;
 Staatssekretariat für Wirtschaft;
 21. Arbeitsvermittlungsgesetz vom 6. Oktober 1989 (SR 823.11): Einsendung
 an das Staatssekretariat für Wirtschaft;
-22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für
-Sozialversicherung;
+22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherung;
 23. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 (SR 837.0): Einsendung
 an das Staatssekretariat für Wirtschaft;
-24. Tierseuchengesetz vom 1. Juli 1966 (SR 916.40): Einsendung an das Bundesamt für Veterinärwesen;
 3
 
 312.3
 
 Bundesstrafprozess
 
+24. Tierseuchengesetz vom 1. Juli 1966 (SR 916.40): Einsendung an das Bundesamt für Veterinärwesen;
 25. Waldgesetz vom 4. Oktober 1991 (SR 921.0): Einsendung an das Bundesamt für Umwelt, Wald und Landschaft;
 26. Jagdgesetz vom 20. Juni 1986 (SR 922.0): Einsendung an das Bundesamt
 für Umwelt, Wald und Landschaft;
@@ -218,12 +217,12 @@ Schlussbestimmungen
 
 1 Für Strafentscheide, die nach dem 1. Januar 2000 aufgrund von Erlassen ergehen,
 
-die in der Mitteilungsverordnung vom 28. November 19944 genannt sind und während deren Geltungsdauer revidiert wurden, gilt das alte Recht.
+die in der Mitteilungsverordnung vom 28. November 19946 genannt sind und während deren Geltungsdauer revidiert wurden, gilt das alte Recht.
 2 Diese Verordnung tritt am 1. Januar 2000 in Kraft und gilt bis zum 31. Dezember
 
 2004.
 
-4
+6
 
 4
 
