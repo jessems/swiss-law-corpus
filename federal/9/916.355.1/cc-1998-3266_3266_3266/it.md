@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266"
 title: "Ordinanza del 7 dicembre 1998 sull'importazione di latte e latticini, di oli e grassi commestibili, nonché di caseina e caseinati (Ordinanza sull'importazione di latte e oli commestibili, OILOC)"
 short: "OILOC"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20040501-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ commestibili, nonché di caseina e caseinati
 916.355.1
 
 (Ordinanza sull’importazione di latte e oli commestibili, OILOC)
-del 7 dicembre 1998 (Stato 27 gennaio 2004)
+del 7 dicembre 1998 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981
@@ -28,11 +28,8 @@ Art. 1
 Oggetto
 
 La presente ordinanza disciplina:
-a.
-
-l’importazione di latte e latticini delle voci di tariffa2 0401-0404, 0405.2010/
-2090 e 0406;
-
+a.2 l’importazione di latte e latticini delle voci di tariffa3 0401–0404,
+0405.2011/2099 e 0406;
 b.
 
 l’importazione degli oli e grassi commestibili menzionati nei capitoli 11, 12
@@ -50,7 +47,7 @@ Permesso generale d’importazione
 1 Réservesuisse rilascia un permesso generale d’importazione (PGI) per l’impor-
 
 tazione di oli e grassi commestibili nonché materie prime e prodotti semilavorati
-destinati alla loro fabbricazione.3
+destinati alla loro fabbricazione.4
 2 Sono esenti dall’obbligo del PGI:
 
 a.
@@ -75,8 +72,13 @@ RU 1998 3266
 1
 RS 910.1
 2
-RS 632.10 allegato
+Nuovo testo giusta il n. 8 dell’all. all’O del 22 dic. 2004 concernente la modifica della
+tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
+l'Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in
+vigore dal 1° feb. 2005 (RU 2005 503).
 3
+RS 632.10 allegato
+4
 Nuovo testo giusta il n. 10 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
 
@@ -92,14 +94,14 @@ doganale per il latte e i latticini
 
 La suddivisione del contingente doganale aggregato per il latte e i latticini (C - n. 7)
 in sei contingenti doganali parziali (CP n. 7.1–7.6) è fissata nell’allegato 4
-dell’ordinanza del 7 dicembre 19984 sull’importazione di prodotti agricoli.
+dell’ordinanza del 7 dicembre 19985 sull’importazione di prodotti agricoli.
 Art. 4
 
 Assegnazione delle quote dei contingenti doganali parziali
 
 1 Le quote del CP n. 7.1 vengono assegnate agli aventi diritto a quote del contingente
 
-doganale secondo il regolamento del 1° gennaio 19345 concernente le importazioni
+doganale secondo il regolamento del 1° gennaio 19346 concernente le importazioni
 in Svizzera dei prodotti delle zone franche.
 2 Le quote del CP n. 7.2 vengono assegnate in una determinata proporzione rispetto
 
@@ -109,11 +111,11 @@ federale dell’economia (DFE) determina la proporzione del ritiro ed emana le d
 3
 
 Le quote del CP n. 7.3 vengono assegnate secondo l’ordine di arrivo delle domande
-presso il servizio che rilascia i permessi.6
+presso il servizio che rilascia i permessi.7
 
 4
 
-Le quote del CP n. 7.5 vengono assegnate tramite vendita all’asta.7
+Le quote del CP n. 7.5 vengono assegnate tramite vendita all’asta.8
 
 5 La ripartizione del CP n. 7.6 non è disciplinata.
 
@@ -134,16 +136,16 @@ quanto riguarda l’importazione di formaggio fuso della voce di tariffa
 usati per la fabbricazione sono stati prodotti nel Paese d’origine e che il formaggio è
 stato spedito direttamente dal Paese d’origine verso la Svizzera.
 
-3 ...8
+3 ...9
 4 Il DFE determina il contenuto degli attestati e dei certificati di cui nei capoversi 1 e
 
-2 e riconosce i servizi competenti per l’emissione di questi documenti.9
-4
+2 e riconosce i servizi competenti per l’emissione di questi documenti.10
 5
 6
 7
 8
 9
+10
 
 2
 
@@ -162,7 +164,7 @@ Importazione di latte e oli commestibili
 
 916.355.1
 
-5 e 6 ...10
+5 e 6 ...11
 
 Art. 6
 
@@ -171,15 +173,15 @@ nonché di colle a base di caseina
 
 La ripartizione del contingente doganale per la caseina di cui all’allegato 2 della
 tariffa generale (CP n. 8) non è disciplinato.
-Art. 711
+Art. 712
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-10
 11
+12
 
 Abrogati dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la CE
 (RS 632.110.411).
@@ -192,10 +194,10 @@ CE (RS 632.110.411).
 
 Agricoltura
 
-Allegato12
+Allegato13
 (art. 5 cpv. 6)
 
-12
+13
 
 4
 

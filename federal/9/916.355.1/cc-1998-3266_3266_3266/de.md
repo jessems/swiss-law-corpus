@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266"
 title: "Verordnung vom 7. Dezember 1998 über die Einfuhr von Milch und Milchprodukten, Speiseöl und Speisefetten sowie von Kaseinen und Kaseinaten (Milch- und Speiseöleinfuhrverordnung, VEMSK)"
 short: "VEMSK"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20040501-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ und Kaseinaten
 916.355.1
 
 (Milch- und Speiseöleinfuhrverordnung, VEMSK)
-vom 7. Dezember 1998 (Stand am 27. Januar 2004)
+vom 7. Dezember 1998 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 des Landwirtschaftsgesetzes vom 29. April 19981,
@@ -28,15 +28,12 @@ Art. 1
 Gegenstand
 
 Diese Verordnung regelt:
-a.
-
-die Einfuhr von Milch und Milchprodukten der Tarifnummern2 0401–0404,
-0405.2010/2090 und 0406;
-
+a.2 die Einfuhr von Milch und Milchprodukten der Tarifnummern3 0401–0404,
+0405.2011/2099 und 0406;
 b.
 
-die Einfuhr der in den Kapiteln 11, 12 und 15 des Generaltarifes aufgeführten Speiseöle, Speisefette und der zu ihrer Herstellung dienenden
-Rohstoffe und Halbfabrikate;
+die Einfuhr der in den Kapiteln 11, 12 und 15 des Generaltarifes aufgeführten Speiseöle, Speisefette und der zu ihrer Herstellung dienenden Rohstoffe
+und Halbfabrikate;
 
 c.
 
@@ -50,7 +47,7 @@ Generaleinfuhrbewilligung
 1 Die Generaleinfuhrbewilligung (GEB) zur Einfuhr von Speiseölen, Speisefetten
 
 und der zu ihrer Herstellung dienenden Rohstoffe und Halbfabrikate wird von der
-réservesuisse erteilt.3
+réservesuisse erteilt.4
 2 Ohne GEB können eingeführt werden:
 
 a.
@@ -74,8 +71,12 @@ AS 1998 3266
 1
 SR 910.1
 2
-SR 632.10 Anhang
+Fassung gemäss Anhang Ziff. 8 der V vom 22. Dez. 2004 über die Änderung des
+Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
+Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
 3
+SR 632.10 Anhang
+4
 Fassung gemäss Anhang Ziff. 10 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 
 1
@@ -90,7 +91,7 @@ in Teilzollkontingente
 
 Die Aufteilung des aggregierten Zollkontingents für Milch und Milchprodukte
 (K-Nr. 7) in sechs Teilzollkontingente (T-K Nr. 7.1 bis 7.6) ist im Anhang 4 der
-Agrareinfuhrverordnung vom 7. Dezember 19984 festgelegt.
+Agrareinfuhrverordnung vom 7. Dezember 19985 festgelegt.
 Art. 4
 
 Zuteilung der Anteile an den Teilzollkontingenten
@@ -98,7 +99,7 @@ Zuteilung der Anteile an den Teilzollkontingenten
 1 Die Anteile am T-K Nr. 7.1 werden nach dem Reglement am 1. Januar 1934 in
 
 Kraft getreten über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz an die
-Zollkontingentanteilsberechtigten5 zugeteilt.
+Zollkontingentanteilsberechtigten6 zugeteilt.
 2 Anteile am T-K Nr. 7.2 werden in einem bestimmten Verhältnis zur Übernahme
 
 von Inlandware zugeteilt. Die Übernahme kann in einem Verhältnis von höchstens
@@ -106,8 +107,8 @@ vier Teilen Inland- zu einem Teil Importware angeordnet werden. Das Eidgenössis
 erlässt die Ausführungsbestimmungen.
 3 Anteile am T-K Nr. 7.3 werden entsprechend der Reihenfolge der bei der Bewilli-
 
-gungsstelle eingegangenen Gesuche zugeteilt.6
-4 Anteile am T-K Nr. 7.5 werden durch Versteigerung zugeteilt.7
+gungsstelle eingegangenen Gesuche zugeteilt.7
+4 Anteile am T-K Nr. 7.5 werden durch Versteigerung zugeteilt.8
 5 Beim T-K Nr. 7.6 wird auf eine Regelung zur Verteilung verzichtet.
 
 Art. 5
@@ -125,15 +126,13 @@ der Schweiz versandt worden ist.
 zulegen, worin bestätigt wird, dass alle zur Fabrikation verwendeten Milchprodukte
 im Ursprungsland erzeugt worden sind und dass der Käse unmittelbar aus dem
 Ursprungsland nach der Schweiz versandt worden ist.
-3 ...8
-4 Das EVD bestimmt den Inhalt der in den Absätzen 1 und 2 erwähnten Bescheini-
+3 ...9
 
-gungen und Zeugnisse und anerkennt die zur Ausgabe dieser Dokumente zuständigen Stellen.9
-4
 5
 6
 7
 8
+9
 
 2
 
@@ -150,7 +149,10 @@ Milch- und Speiseöleinfuhrverordnung
 
 916.355.1
 
-5–6 ... 10
+4 Das EVD bestimmt den Inhalt der in den Absätzen 1 und 2 erwähnten Bescheini-
+
+gungen und Zeugnisse und anerkennt die zur Ausgabe dieser Dokumente zuständigen Stellen.10
+5–6 ... 11
 
 Art. 6
 
@@ -159,16 +161,16 @@ sowie Kaseinleimen
 
 Beim Zollkontingent für Kaseine im Anhang 2 des Generaltarifes (K-Nr. 8) wird auf
 eine Regelung zur Verteilung verzichtet.
-Art. 711
+Art. 712
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-9
 10
 11
+12
 
 Fassung gemäss Art. 6 Abs. 2 der V vom 8. März 2002 über den Käsehandel mit der EG,
 in Kraft vom 1. Juni 2002 bis zum 31. Mai 2007 (SR 632.110.411).
@@ -183,9 +185,9 @@ EG (SR 632.110.411).
 
 Landwirtschaft
 
-Anhang12
+Anhang13
 
-12
+13
 
 4
 
