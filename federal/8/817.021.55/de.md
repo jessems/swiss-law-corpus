@@ -5,20 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329"
 title: "Nährwertverordnung des EDI vom 26. Juni 1995 (NwV)"
 short: "NwV"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3329_3329_3329-20020501-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3329_3329_3329-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+Nährwertverordnung des EDI1
+
 817.021.55
 
-Nährwertverordnung des EDI1
 (NwV)
-vom 26. Juni 1995 (Stand am 7. Mai 2002)
+vom 26. Juni 1995 (Stand am 2. März 2004)
 
 Das Eidgenössische Departement des Innern,
-gestützt auf die Artikel 6 und 36 Absatz 3 der Lebensmittelverordnung vom 1. März
-19952 (LMV),
+gestützt auf die Artikel 6 und 36 Absatz 3 der Lebensmittelverordnung
+vom 1. März 19952 (LMV),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -55,36 +56,29 @@ Nährstoffe:
 – Fett,
 – Nahrungsfasern (Ballaststoffe),
 – Natrium,
-– Vitamine, Mineralstoffe und andere essentielle oder physiologisch
-nützliche Stoffe;
-
-b.
-
-Eiweiss: der nach der Formel Eiweiss
-Kjeldahl) × 6,25 berechnete Eiweissgehalt;
-
-=
-
-Gesamtstickstoff
-
-(nach
+– Vitamine, Mineralstoffe und andere essentielle oder physiologisch nützliche Stoffe;
 
 AS 1995 3329
 1
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
 2
 SR 817.02
 3
-SR 817.021.22
+[AS 1995 3218, 1997 1481, 1995 530, 2000 351]. Heute: die V des EDI vom
+27. März 2002 (SR 817.021.22).
 
 1
 
 817.021.55
 
-c.
-
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+b.
+
+Eiweiss: der nach der Formel Eiweiss = Gesamtstickstoff (nach Kjeldahl) × 6,25 berechnete Eiweissgehalt;
+
+c.
 
 Kohlenhydrat: jegliches Kohlenhydrat, das im menschlichen Stoffwechsel
 umgesetzt wird, einschliesslich mehrwertige Alkohole;
@@ -139,42 +133,43 @@ Reihenfolge und wo möglich in einer Tabelle zusammengefasst, folgende Angaben
 enthalten:
 a.
 
-Energiewert und Gehalt an Eiweiss, Kohlenhydraten und Fett; oder
+Energiewert (Brennwert) und Gehalt an Eiweiss, Kohlenhydraten und Fett;
+oder
 
 b.
 
-Energiewert und Gehalt an Eiweiss, Kohlenhydraten, Zucker, Fett, gesättigten Fettsäuren, Nahrungsfasern und Natrium.
+Energiewert (Brennwert) und Gehalt an Eiweiss, Kohlenhydraten, Zucker,
+Fett, gesättigten Fettsäuren, Nahrungsfasern und Natrium.5
 
 2 Wird der Gehalt an Zucker, mehrwertigen Alkoholen oder Stärke angegeben, so
 
 muss diese Angabe unmittelbar nach der Angabe des Kohlenhydratgehalts in folgender Weise aufgeführt werden:
-–
-
 4
+5
 
 2
 
-Kohlenhydrate
-davon
-– Zucker, bzw.
-
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1095).
 
 Nährwertverordnung
 
 –
-–
 
 817.021.55
 
-mehrwertige Alkohole, bzw.
-Stärke.
+Kohlenhydrate
+davon
+– Zucker, bzw.
+– mehrwertige Alkohole, bzw.
+– Stärke.
 
-3 Wird der Gehalt oder die Art der Fettsäuren oder der Gehalt des Cholesterins an-
+3 Wird der Gehalt oder die Art der Fettsäuren oder der Gehalt des Cholesterins
 
-gegeben, so müssen diese Angaben unmittelbar nach der Angabe des Gesamtfetts in
-folgender Weise aufgeführt werden:
+angegeben, so müssen diese Angaben unmittelbar nach der Angabe des Gesamtfetts
+in folgender Weise aufgeführt werden:
 –
 
 Fett
@@ -187,12 +182,12 @@ davon
 4 Für die aufzuführenden Angaben sind Durchschnittswerte zu verwenden, welche
 
 aus der Lebensmittelanalyse, aus der Berechnung auf der Grundlage der Werte der
-verwendeten Zutaten oder aus der Berechnung auf Grundlage von generell nachgewiesenen und akzeptierten Daten herzuleiten sind. Sie müssen die im Lebensmittel
-enthaltenen Nährstoffe so gut wie möglich repräsentieren. Jahreszeitlich bedingte
+verwendeten Zutaten oder aus der Berechnung auf Grundlage von generell nachgewiesenen und akzeptierten Daten herzuleiten sind. Sie müssen die im Lebensmittel enthaltenen Nährstoffe so gut wie möglich repräsentieren. Jahreszeitlich bedingte
 Unterschiede und sonstige Faktoren können berücksichtigt werden.
-5 Die Angaben müssen sich auf das Lebensmittel im Zeitpunkt der Abgabe oder, sofern ausreichend genaue Angaben über die Zubereitungsweise gemacht werden, auf
-das genussfertige Lebensmittel beziehen.
+5 Die Angaben müssen sich auf das Lebensmittel im Zeitpunkt der Abgabe oder,
 
+sofern ausreichend genaue Angaben über die Zubereitungsweise gemacht werden,
+auf das genussfertige Lebensmittel beziehen.
 Art. 5
 
 Nährwertkennzeichnung bei Vitaminen und Mineralstoffen
@@ -210,9 +205,9 @@ b.
 
 einer Packung, sofern sie nur eine einzige Portion enthält.
 
-2 Wird bei einem Lebensmittel auf einen besonders hohen Gehalt wie «reich an Vit-
+2 Wird bei einem Lebensmittel auf einen besonders hohen Gehalt wie «reich an Vita-
 
-amin C» hingewiesen, muss in der Tagesration nach Anhang 2 die Tagesdosis nach
+min C» hingewiesen, muss in der Tagesration nach Anhang 2 die Tagesdosis nach
 Anhang 1 enthalten sein.
 Art. 6
 
@@ -222,10 +217,6 @@ Sonderbestimmungen
 
 Lebensmittels dessen besonderer Gehalt an Zucker, gesättigten Fettsäuren, Nahrungsfasern oder Natrium hervorgehoben, sind in der Nährwertkennzeichnung die in
 Artikel 4 Absatz 1 Buchstabe b genannten Angaben aufzuführen.
-2 Bezieht sich die werbemässige Hervorhebung auf Vitamine, Mineralstoffe oder
-Stoffe, die einer der in Artikel 3 Absatz 2 genannten Nährstoffgruppen angehören
-oder deren Bestandteil bilden, so muss deren Gehalt in der Nährwertkennzeichnung
-aufgeführt werden.
 
 3
 
@@ -233,11 +224,17 @@ aufgeführt werden.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+2 Bezieht sich die werbemässige Hervorhebung auf Vitamine, Mineralstoffe oder
+
+Stoffe, die einer der in Artikel 3 Absatz 2 genannten Nährstoffgruppen angehören
+oder deren Bestandteil bilden, so muss deren Gehalt in der Nährwertkennzeichnung
+aufgeführt werden.
 3 Wird werbemässig auf den Gehalt eines Lebensmittels an einfach oder mehrfach
 
-ungesättigten Fettsäuren oder Cholesterin hingewiesen, so ist auch der Gehalt an gesättigten Fettsäuren anzugeben; allein dessen Angabe führt jedoch nicht zur Pflicht,
-den Nährwert im Sinne von Artikel 4 Absatz 1 Buchstabe b zu deklarieren.
-Art. 75
+ungesättigten Fettsäuren oder Cholesterin hingewiesen, so ist auch der Gehalt an
+gesättigten Fettsäuren anzugeben; allein dessen Angabe führt jedoch nicht zur
+Pflicht, den Nährwert im Sinne von Artikel 4 Absatz 1 Buchstabe b zu deklarieren.
+Art. 76
 
 Berechnung des Energiewerts
 
@@ -253,7 +250,7 @@ Ethylalkohol
 organische Säuren
 Fructooligosaccharide
 Inulin
-Art. 86
+Art. 87
 
 17 kJ/g bzw. 4 kcal/g
 10 kJ/g bzw. 2,4 kcal/g
@@ -285,55 +282,49 @@ g
 Milligramm (mg)
 
 2 Der Energiewert und der Gehalt an Nährstoffen oder Nährstoffbestandteilen ist je
+
 100 g oder 100 ml anzugeben. Zusätzlich kann diese Angabe je Portion erfolgen,
 wenn sie mengenmässig auf der Etikette festgelegt ist oder wenn die Anzahl der in
 der Packung enthaltenen Portionen angegeben ist.
-3 Bei der Deklaration des Vitamin- oder Mineralstoffgehalts sind die in Anhang 1
-genannten Bezeichnungen zu verwenden. Zudem ist bildlich oder in Zahlen der prozentuale Anteil an der empfohlenen Tagesdosis anzugeben.
-4 Bei Säuglingsanfangsnahrung und Folgenahrung (Art. 182 LMV) sowie bei
-Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder (Art. 183 LMV)
 
-5
 6
+7
 
 4
 
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
 Siehe jedoch Art. 181 Abs. 5 LMV (SR 817.02).
 
 Nährwertverordnung
 
 817.021.55
 
-kann auf die Angabe des prozentualen Anteils der Vitamine und Mineralstoffe an
-der empfohlenen Tagesdosis verzichtet werden.7
-5 Bei Nahrungsergänzungen (Art. 184b LMV) haben die Angaben nach den Absät-
+3 Bei der Deklaration des Vitamin- oder Mineralstoffgehalts sind die in Anhang 1
 
-zen 2 und 3 zusätzlich je Portion (z.B. je Tablette) zu erfolgen.8
+genannten Bezeichnungen zu verwenden. Zudem ist bildlich oder in Zahlen der prozentuale Anteil an der empfohlenen Tagesdosis anzugeben.
+4 Bei
+
+Säuglingsanfangsnahrung und Folgenahrung (Art. 182 LMV) sowie bei
+Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder (Art. 183 LMV)
+kann auf die Angabe des prozentualen Anteils der Vitamine und Mineralstoffe an
+der empfohlenen Tagesdosis verzichtet werden.8
+
+5 Bei Nahrungsergänzungen (Art. 184b LMV) haben die Angaben nach den Absätzen 2 und 3 zusätzlich je Portion (z. B. je Tablette) zu erfolgen.9
 
 3. Abschnitt: Zusatz von essentiellen oder physiologisch nützlichen
 Stoffen zu Lebensmitteln
-Art. 99
+Art. 910
 
 Erhaltung oder Verbesserung des Nährwertes
 
-1 Vorbehältlich der Bestimmungen der Lebensmittelverordnung zu den einzelnen
+1 Zur Erhaltung oder Verbesserung des Nährwertes oder aus Gründen der Volks-
 
-Lebensmitteln dürfen zur Erhaltung oder Verbesserung des Nährwertes oder aus
-Gründen der Volksgesundheit Lebensmitteln zugesetzt werden:
-a.
+gesundheit dürfen Lebensmitteln die in Anhang 1 aufgeführten Vitamine und Mineralstoffe zugesetzt werden. Vorbehalten bleiben die Bestimmungen der Lebensmittelverordnung zu den einzelnen Lebensmitteln.11
+2 Der Zusatz der Stoffe nach Absatz 1 muss so bemessen sein, dass die empfohlene
 
-die in Anhang 1 aufgeführten Vitamine und Mineralstoffe;
-
-b.
-
-andere ernährungsphysiologisch nützliche Stoffe.
-
-2 Der Zusatz der Stoffe nach Absatz 1 Buchstabe a muss so bemessen sein, dass die
-
-empfohlene Tagesdosis nach Anhang 1 mit der Tagesration nach Anhang 2 nicht
-überschritten wird. Vorbehalten bleiben die Absätze 3 und 4.
+Tagesdosis nach Anhang 1 mit der Tagesration nach Anhang 2 nicht überschritten
+wird.12 Vorbehalten bleiben die Absätze 3 und 4.
 3 Damit Verluste an Vitaminen während der Lagerung ausgeglichen werden können,
 
 darf der Anfangsgehalt für jedes Vitamin in der Tagesration höchstens das Dreifache
@@ -341,11 +332,37 @@ der empfohlenen Tagesdosis betragen. Bei Vitamin A ist nur eine Überdosierung b
 zu 100 Prozent, bei Vitamin D bis zu 50 Prozent gestattet.
 4 Bei Speziallebensmitteln nach den Artikeln 184 und 184b LMV darf die empfohlene Tagesdosis an Vitaminen um das Dreifache überschritten werden. Bezüglich
 des Zusatzes der Vitamine A und D gilt Absatz 3.
-5 Das Bundesamt für Gesundheit kann auf Gesuch hin weitere Stoffe nach Absatz 1
+5 Das
 
-zulassen. Es prüft die gesundheitliche Unbedenklichkeit, die Zweckmässigkeit,
-die Kennzeichnung sowie die Anpreisung der betreffenden Zusätze. Artikel 3 Absätze 3–4 und 6–8 LMV gilt sinngemäss.
+Bundesamt für Gesundheit kann auf Gesuch hin weitere essenzielle oder
+physiologisch nützliche Stoffe zulassen.13 Es prüft die gesundheitliche Unbedenklichkeit, die Zweckmässigkeit, die Kennzeichnung sowie die Anpreisung der betreffenden Zusätze. Artikel 3 Absätze 3–4 und 6–8 LMV gilt sinngemäss.
+
+8
+9
+10
+11
+12
+13
+
+Eingefügt durch Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 294). Fassung gemäss
+Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 777).
+Eingefügt durch Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1095).
+Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1095).
+Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1095).
+
+5
+
+817.021.55
 Art. 10
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Zusätze zu Speisesalz und Trinkwasser
 
@@ -354,26 +371,8 @@ Zusätze zu Speisesalz und Trinkwasser
 zugesetzt werden, soweit dies aus Gründen der Volksgesundheit angezeigt ist.
 2 Speisesalz nach Absatz 1 muss pro kg 20–30 mg Jodid oder Jodat, berechnet als
 
-Jod, oder 250 mg Fluorid, berechnet als Fluor, enthalten.10 Trinkwasser nach Absatz 1 darf pro l höchstens 1 mg Fluorid, berechnet als Fluor, enthalten.
-7
-8
-9
-10
-
-Eingefügt durch Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 294). Fassung gemäss
-Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 777).
-Eingefügt durch Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
-Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 294).
-
-5
-
-817.021.55
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
+Jod, oder 250 mg Fluorid, berechnet als Fluor, enthalten.14 Trinkwasser nach
+Absatz 1 darf pro l höchstens 1 mg Fluorid, berechnet als Fluor, enthalten.
 3 Bei Speisesalz sind folgende Anpreisungen zulässig:
 
 a.
@@ -388,56 +387,61 @@ Art. 11
 
 Kennzeichnung
 
-1 Im Verzeichnis der Zusammensetzung eines Lebensmittels ist auf den Zusatz es-
+1 Im
 
-sentieller oder physiologisch nützlicher Stoffe hinzuweisen.
+Verzeichnis der Zusammensetzung eines Lebensmittels ist auf den Zusatz
+essentieller oder physiologisch nützlicher Stoffe hinzuweisen.
+
 2 Der aufgeführte Vitamingehalt darf auch bei einer Überdosierung nach Artikel 9
 
 Absatz 3 nicht grösser sein als die empfohlene Tagesdosis. Bei Speziallebensmitteln
-nach den Artikeln 184 und 184b LMV ist auf den Vitamingehalt am Ende der Haltbarkeitsfrist hinzuweisen.11
+nach den Artikeln 184 und 184b LMV ist auf den Vitamingehalt am Ende der Haltbarkeitsfrist hinzuweisen.15
 3 Jodiertes oder fluoridiertes Speisesalz muss als solches bezeichnet werden.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 12
-1Die Verfügung des EDI vom 7. März 195712 über Zusatz und Anpreisung von Vit-
+1 Die Verfügung des EDI vom 7. März 195716 über Zusatz und Anpreisung von
 
-aminen bei Lebensmitteln wird aufgehoben.
+Vitaminen bei Lebensmitteln wird aufgehoben.
 2 Lebensmittel dürfen noch bis zum 31. Dezember 1997 nach altem Recht herge-
 
 stellt, gekennzeichnet und importiert werden. Sie dürfen noch bis zum 31. Dezember
-1998 an Konsumentinnen oder Konsumenten abgegeben werden.13
+1998 an Konsumentinnen oder Konsumenten abgegeben werden.17
 3 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 30. Januar 199814
-Lebensmittel dürfen noch bis zum 31. Dezember 1999 nach bisherigem Recht (Fassung vom 26. Juni 199515) an Konsumentinnen und Konsumenten abgegeben werden.
-
-11
-12
-13
 14
 15
+16
+17
 
 6
 
-Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
+Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 294).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
 [AS 1957 452]
 Fassung gemäss Ziff. I der V des EDI vom 13. Juni 1997 (AS 1997 1482).
-AS 1998 294
-AS 1995 3329
 
 Nährwertverordnung
 
 817.021.55
 
-Schlussbestimmung der Änderung vom 27. März 200216
-Lebensmittel dürfen noch bis zum 31. Dezember 1999 nach bisherigem Recht (Fassung vom 26. Juni 199517) an Konsumentinnen und Konsumenten abgegeben werden.
+Schlussbestimmung der Änderung vom 30. Januar 199818
+Lebensmittel dürfen noch bis zum 31. Dezember 1999 nach bisherigem Recht (Fassung vom 26. Juni 199519) an Konsumentinnen und Konsumenten abgegeben werden.
 
-16
-17
+Schlussbestimmung der Änderung vom 27. März 200220
+Lebensmittel dürfen noch bis zum 30. April 2004 nach bisherigem Recht hergestellt,
+importiert und gekennzeichnet werden. Sie dürfen darüber hinaus noch bis zum
+Ablauf des Haltbarkeitsdatums an Konsumentinnen und Konsumenten abgegeben
+werden.
 
-AS 2002 777
+18
+19
+20
+
+AS 1998 294
 AS 1995 3329
+AS 2002 777
 
 7
 
@@ -445,7 +449,7 @@ AS 1995 3329
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 118
+Anhang 121
 (Art. 5 Abs. 2, 8 Abs. 3 und 9 Abs. 1 und 2)
 
 Empfohlene Tagesdosen
@@ -454,7 +458,6 @@ zur Erhaltung oder Verbesserung des Nährwertes zugesetzt werden dürfen:
 Stoff
 
 empfohlene Tagesdosis
-für Erwachsene
 
 Vitamin A
 β-Carotin (Provitamin A)
@@ -462,8 +465,8 @@ Vitamin D
 Vitamin E
 Vitamin C
 Vitamin K
-Thiamin (Vitamin B1)
-Riboflavin (Vitamin B2)
+Vitamin B1 (Thiamin)
+Vitamin B2 (Riboflavin)
 Niacin (Vitamin PP)
 Vitamin B6
 Folsäure/Folacin
@@ -478,40 +481,62 @@ Zink
 Jod
 Selen
 
-800 µg
-4,8 mg
-5 µg
-10 mg
-60 mg
-0,1 mg
-1,4 mg
-1,6 mg
-18 mg
-2 mg
-200 µg
-1 µg
-150 µg
-6 mg
-800 mg
-800 mg
-14 mg
-300 mg
-15 mg
-150 µg
-50 µg
-
+800
+4,8
+5
+10
+60
+0,1
+1,4
+1,6
 18
+2
+200
+1
+150
+6
+800
+800
+14
+300
+15
+150
+50
+
+21
 
 8
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 27. März 2002, in Kraft seit 1. Mai
-2002 (AS 2002 777).
+µg
+mg
+µg
+mg
+mg
+mg
+mg
+mg
+mg
+mg
+µg
+µg
+µg
+mg
+mg
+mg
+mg
+mg
+mg
+µg
+µg
+
+Fassung gemäss Ziff. II der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1095).
 
 817.021.55
 
 Nährwertverordnung
 
-Anhang 219
+Anhang 222
 (Art. 5 Abs. 2 und 9 Abs. 2)
 
 Tagesrationen
@@ -552,7 +577,7 @@ warme Getränke
 30
 10
 
-19
+22
 
 30
 100
@@ -573,8 +598,8 @@ warme Getränke
 300
 
 Fassung gemäss Ziff. II der V des EDI vom 30. Jan. 1998 (AS 1998 294). Bereinigt
-gemäss Ziff. II Abs. 2 der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
-2002 777).
+gemäss Ziff. II Abs. 2 der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 777).
 
 9
 
