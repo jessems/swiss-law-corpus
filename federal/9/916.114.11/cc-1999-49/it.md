@@ -4,8 +4,8 @@ sr: "916.114.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/49"
 title: "Ordinanza del 7 dicembre 1998 concernente la coltivazione e la trasformazione di barbabietole da zucchero (Ordinanza sullo zucchero)"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20000301-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 

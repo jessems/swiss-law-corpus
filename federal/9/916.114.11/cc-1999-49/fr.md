@@ -4,8 +4,8 @@ sr: "916.114.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/49"
 title: "Ordonnance du 7 décembre 1998 sur la culture et la transformation des betteraves sucrières (Ordonnance sur le sucre)"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20000301-fr-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20010301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,23 +16,25 @@ des betteraves sucrières
 916.114.11
 
 (Ordonnance sur le sucre)
-du 7 décembre 1998 (Etat le 22 février 2000)
+du 7 décembre 1998 (Etat le 20 février 2001)
 
 Le Conseil fédéral suisse,
-vu l’art. 54 de la loi sur l’agriculture (LAgr) 1,
+vu l’art. 54 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
 arrête:
 
-Art. 1
+Art. 12
 
 Production sucrière
 
 1 La SA Sucreries Aarberg et Frauenfeld (SAF) produit annuellement un minimum
 
 de 120 000 tonnes et un maximum de 185 000 tonnes de sucre à partir de betteraves
-sucrières suisses.
-2 Seules des fluctuations dans les récoltes permettent de dépasser la quantité maximum fixée. La production dépassant la quantité maximale doit être reportée sur
-l’année suivante ou être mise en valeur en dehors du mandat de transformation.
+sucrières suisses. De plus, la SAF est autorisée à produire une quantité maximale de
+2 000 tonnes de sucre issu de betteraves sucrières de culture biologique.
+2
 
+Les quantités maximales fixées ne peuvent être dépassées qu’en raison des fluctuations dans les récoltes. La production dépassant l’une ou l’autre des quantités maximales doit être reportée sur l'année suivante ou mise en valeur en dehors du mandat
+de transformation.
 Art. 2
 
 Rémunération
@@ -46,22 +48,18 @@ la Confédération un montant annuel de 45 millions de francs entre le 1er octob
 au 30 septembre) se situe en dehors d’une fourchette de 35 à 45 francs/100 kg de
 sucre après déduction des prélèvements à la frontière, le solde lié au surplus ou à la
 perte de recettes sera pris en compte lors de la fixation du montant prévu pour la période de rémunération suivante. En cas de pertes de recettes substantielles, la SAF
-peut bénéficier d'un acompte.2 Celui-ci sera imputé à la prochaine période de décompte.3
-Art. 3
-
-Organisation des planteurs; production suisse
-
-1 Par organisation des planteurs au sens de l’art. 54, al. 2, let. a, LAgr, on entend la
-
-Fédération suisse des betteraviers.
+peut bénéficier d’un acompte.3 Celui-ci sera imputé à la prochaine période de décompte.4
 
 RO 1999 413
 1
 RS 910.1
 2
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 329).
+3
 Phrase introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 391).
-3
+4
 Phrase introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 391).
 
@@ -69,11 +67,18 @@ Phrase introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1
 
 916.114.11
 
+Art. 3
+
 Agriculture
 
-2 Par production du pays, on entend les betteraves sucrières cultivées sur le territoire
-douanier suisse, dans les enclaves douanières suisses, ainsi que sur les surfaces exploitées par tradition dans la zone limitrophe étrangère.
+Organisation des planteurs; production suisse
 
+1 Par organisation des planteurs au sens de l’art. 54, al. 2, let. a, LAgr, on entend la
+
+Fédération suisse des betteraviers.
+2 Par production du pays, on entend les betteraves sucrières cultivées sur le territoire
+
+douanier suisse, dans les enclaves douanières suisses, ainsi que sur les surfaces exploitées par tradition dans la zone limitrophe étrangère.
 Art. 4
 
 Exécution; contrôle
@@ -98,6 +103,6 @@ Art. 6
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er janvier 1999.
+La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 2

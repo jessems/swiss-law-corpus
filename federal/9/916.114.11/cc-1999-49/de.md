@@ -4,8 +4,8 @@ sr: "916.114.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/49"
 title: "Verordnung vom 7. Dezember 1998 über den Anbau und die Verarbeitung von Zuckerrüben (Zuckerverordnung)"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20000301-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,25 +13,26 @@ format: "pdf"
 Verordnung
 über den Anbau und die Verarbeitung von Zuckerrüben
 (Zuckerverordnung)
-vom 7. Dezember 1998 (Stand am 22. Februar 2000)
+vom 7. Dezember 1998 (Stand am 20. Februar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 54 des Landwirtschaftsgesetzes (LwG)1 ,
 verordnet:
 
-Art. 1
+Art. 12
 
 Zuckerproduktion
 
-1 Die
+1 Die “Zuckerfabriken Aarberg und Frauenfeld AG” (ZAF) stellt aus den im Inland
 
-«Zuckerfabriken Aarberg und Frauenfeld AG» (ZAF) stellt aus den im Inland
 produzierten Zuckerrüben jährlich mindestens 120 000 Tonnen und höchstens
-185 000 Tonnen Zucker her.
-2 Die Höchstmenge darf nur auf Grund von Ernteschwankungen überschritten wer-
+185 000 Tonnen Zucker her. Zusätzlich kann die ZAF maximal 2 000 Tonnen
+Zucker aus biologisch produzierten Zuckerrüben herstellen.
+2 Die Höchstmengen dürfen nur auf Grund von Ernteschwankungen überschritten
 
-den. Die Produktion, welche die Höchstmenge übersteigt, ist auf das folgende Jahr
-zu übertragen oder ausserhalb des Verarbeitungsauftrags zu verwerten.
+werden. Die Produktion, welche eine dieser Höchstmengen übersteigt, ist auf das
+folgende Jahr zu übertragen oder ausserhalb des Verarbeitungsauftrags zu
+verwerten.
 Art. 2
 
 Abgeltung
@@ -39,10 +40,10 @@ Abgeltung
 1 Die ZAF erhält vom Bund für die Erfüllung des Verarbeitungsauftrags nach Arti-
 
 kel 54 des LwG in der Zeit vom 1. Oktober 1999 bis zum 30. September 2003 (Abgeltungsperiode) jährlich 45 Millionen Franken.
-2 Erzielt sie in einem Zuckerjahr (1. Okt.–30. Sept.) einen durchschnittlichen Zuk-
+2 Erzielt sie in einem Zuckerjahr (1. Okt.–30. Sept.) einen durchschnittlichen Zuc-
 
 kerpreis, der nach Abzug der Grenzbelastungen ausserhalb der Bandbreite von 35–
-45 Franken je Dezitonne Zucker liegt, so wird der Saldo der Mehr- oder Mindererträge bei der Festlegung der Abgeltung für die nächste Abgeltungsperiode berücksichtigt. Bei bedeutenden Mindererträgen kann der ZAF eine Vorauszahlung gewährt werden. Diese wird der nächsten Abgeltungsperiode angerechnet.2
+45 Franken je Dezitonne Zucker liegt, so wird der Saldo der Mehr- oder Mindererträge bei der Festlegung der Abgeltung für die nächste Abgeltungsperiode berücksichtigt. Bei bedeutenden Mindererträgen kann der ZAF eine Vorauszahlung gewährt werden. Diese wird der nächsten Abgeltungsperiode angerechnet.3
 Art. 3
 
 Pflanzerorganisation; inländische Produktion
@@ -50,23 +51,27 @@ Pflanzerorganisation; inländische Produktion
 1 Als Pflanzerorganisation im Sinne von Artikel 54 Absatz 2 Buchstabe a des LwG
 
 gilt der Schweizerische Verband der Zuckerrübenpflanzer.
-2 Als inländische Produktion gilt der Anbau im schweizerischen Zollgebiet, in den
-
-Zollausschlussgebieten sowie auf angestammten Flächen in der ausländischen Wirtschaftszone.
 
 AS 1999 413
 1
 SR 910.1
 2
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
+(AS 2001 329).
+3
 Zweiter und dritter Satz eingefügt durch Ziff. I der V vom 12. Jan. 2000, in Kraft seit
 1. März 2000 (AS 2000 391).
 
 1
 
 916.114.11
-Art. 4
 
 Landwirtschaft
+
+2 Als inländische Produktion gilt der Anbau im schweizerischen Zollgebiet, in den
+Zollausschlussgebieten sowie auf angestammten Flächen in der ausländischen Wirtschaftszone.
+
+Art. 4
 
 Vollzug; Kontrolle
 
