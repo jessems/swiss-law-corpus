@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010901-it-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 18 settembre 2001)
+del 20 settembre 1999 (Stato 16 ottobre 2001)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -77,7 +77,6 @@ Nuovo testo giusta il n. I dell’O del DFF del 10 dic. 1999 (RU 2000 209).
 Fondamenti per la riscossione del dazio
 
 4 Hanno diritto a una restituzione gli agricoltori indigeni ingrassatori di volatili che
-
 producono annualmente nella propria azienda almeno 500 kg di volatili (peso vivo)
 nutriti con foraggi importati.
 5 Le domande di restituzione vanno presentate all’Ufficio federale dell’agricoltura.
@@ -227,13 +226,13 @@ Sono considerati animali da reddito quelli delle specie equina, bovina, suina, o
 
 Aggiornato dal n. I delle O del DFF del 29 set. 1999 (RU 1999 2706), del 30 nov. 1999
 (RU 1999 3550 ), dal n. II dell’O del DFF del 10 dic. 1999 (RU 2000 209), dal n. I delle
-O del DFF del 19 gen. 2000 (RU 2000 321), del 30 marzo 2000 (RU 2000 1016), del
-7 apr. 2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000
-(RU 2000 1752), del 12 set. 2000 (RU 2000 2483), del 29 sett. 2000 (RU 2000 2533),
-dal n. II dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8
-gen. 2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001
-(RU 2001 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974) e
-del 28 ago. 2001 (RU 2001 2268).
+O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016), del 7 apr.
+2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000 (RU 2000
+1752), del 12 set. 2000 (RU 2000 2483), del 29 set. 2000 (RU 2000 2533), dal n. II
+dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8 gen. 2001
+(RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001 (RU 2001
+1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974), del 28 ago.
+2001 (RU 2001 2268) e del 28 set. 2001 (RU 2001 2448).
 
 3
 
@@ -455,7 +454,7 @@ esenti
 
 6. —
 
-3. —
+1.50
 
 8.—
 
@@ -496,26 +495,6 @@ residui per il foraggiamento
 per la fabbricazione
 di amido
 per usi tecnici
-
-11. —
-
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-10.—
-40.—
-20.—
 
 90 29
 1008.
@@ -560,6 +539,20 @@ di pellets, di cereali
 
 6
 
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
 per la fabbricazione
 di pasta
 per usi tecnici
@@ -581,11 +574,15 @@ favore
 Fr. / 100 kg
 peso lordo
 
+11. —
+
 10. —
 
 —.60
 40.—
-
+10.—
+40.—
+20.—
 20.—
 40.—
 20.—
@@ -721,14 +718,14 @@ per la fabbricazione di
 derrate alimentari, con
 residui per il foraggiamento
 
-13.20
+14.40
 
 10.—
 
 10.—
 
 10.—
-13.80
+12.00
 15.60
 
 7
@@ -825,7 +822,7 @@ per la sgrassatura
 parziale, per l’alimentazione umana
 per usi tecnici
 
-5.50
+4.00
 
 per l’alimentazione
 umana, senza residui
@@ -1083,8 +1080,6 @@ Frazioni dell’olio di soia, non modificate per la fabbricazione
 
 1507.
 
-1507/
-
 10
 
 Dazio di
@@ -1103,11 +1098,6 @@ Osservazioni
 L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
 90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
 piccoli o in determinate forme per la vendita al minuto, non basta.
-Grassi e oli vegetali, greggi
-
-per la raffinazione e
-
-1.—
 
 631.146.31
 
@@ -1118,6 +1108,13 @@ Voce di tariffa
 Designazione della merce
 
 Impiego
+
+1507/
+1515
+
+Grassi e oli vegetali, greggi
+
+1.—
 
 1507/
 1515
@@ -1133,6 +1130,7 @@ Olio di arachide e sue frazioni, anche
 90 99
 90 98 – semiraffinati
 
+per la raffinazione e
 la fabbricazione di
 maionese, salse per
 insalata e prodotti simili
@@ -1147,7 +1145,14 @@ ai sensi degli art. 114–
 derrate alimentari
 per usi tecnici
 
-1515
+per la fabbricazione
+di grassi o di oli
+commestibili
+per la fabbricazione di
+grassi o di oli
+commestibili
+
+139.70
 
 1508.
 
@@ -1176,13 +1181,6 @@ Olio di palma e sue frazioni, semiraffi90 98 nati, ma non modificati chimicament
 1508.
 .
 
-per la fabbricazione
-di grassi o di oli
-commestibili
-per la fabbricazione di
-grassi o di oli
-commestibili
-
 Dazio di
 favore
 Fr. / 100 kg
@@ -1191,8 +1189,6 @@ peso lordo
 1.—
 
 1.—
-
-139.70
 
 per usi tecnici
 
@@ -1215,11 +1211,6 @@ Osservazioni
 L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
 90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
 piccoli o in determinate forme per la vendita al minuto, non basta.
-10 90 – anche raffinati
-
-per usi tecnici
-
-1.—
 
 11
 
@@ -1231,6 +1222,7 @@ Fondamenti per la riscossione del dazio
 
 Designazione della merce
 
+10 90 – anche raffinati
 90 18
 90 19
 90 98
@@ -1271,12 +1263,18 @@ Oli di cocco (olio di copra), di palmisti o
 
 *
 
+1511.
+
 Impiego
+
+per usi tecnici
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+1.—
 
 per la fabbricazione di
 grassi o di oli
@@ -1300,19 +1298,14 @@ per usi tecnici
 
 Osservazioni
 
-1511.
-
 L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
 90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
 1512.
 piccoli o in determinate forme per la vendita al minuto, non basta.
 90 18
 90 19
-19 98 – semiraffinati
 
 12
-
-per la fabbricazione di
 
 631.146.31
 
@@ -1322,6 +1315,7 @@ Voce di tariffa
 
 Designazione della merce
 
+19 98 – semiraffinati
 29 98
 *29 18 Frazioni dell’olio di babassù, non
 *29 19 modificate chimicamente, aventi un
@@ -1375,6 +1369,7 @@ Altri grassi e oli vegetali (compreso
 
 Impiego
 
+per la fabbricazione di
 grassi o di oli
 commestibili
 per la fabbricazione di
@@ -1456,8 +1451,8 @@ Zucchero cristallizzato, allo stato
 1702.
 Glucosio, allo stato solido, chimica30 29 mente puro o no
 30 38
-Grani di cereali, frantumati e preparati
 1904.
+Grani di cereali, frantumati e preparati
 *90 99
 2001.
 
