@@ -1,0 +1,438 @@
+---
+jurisdiction: "SZ"
+number: "154.100"
+title: "Gesetz über den Finanzausgleich"
+lang: "de"
+version: "2002-01-01"
+source: "https://www.lexfind.ch/tolv/83355/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16875"
+format: "pdf"
+---
+
+154.100
+Gesetz über den Finanzausgleich
+(Vom 7. Februar 2001)
+
+1
+
+2
+
+Der Kantonsrat des Kantons Schwyz
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
+
+beschliesst:
+
+I. Allgemeine Bestimmungen
+§1
+
+1. Gegenstand
+
+Dieses Gesetz regelt den Finanzausgleich zwischen Kanton, Bezirken und Gemeinden.
+§2
+
+2. Ziele
+
+Der Finanzausgleich fördert:
+a) die bedarfsgerechte Versorgung der Bevölkerung mit öffentlichen Gütern und
+Dienstleistungen;
+b) die wirksame und wirtschaftliche Aufgabenerfüllung;
+c) die Autonomie, Eigenverantwortung und Zusammenarbeit von Bezirken und
+Gemeinden;
+d) den vorrangigen Abbau übermässiger Unterschiede der Steuerbelastung von
+Bezirken und Gemeinden.
+§3
+
+3. Instrumente
+
+1
+
+Die Ziele werden mit dem indirekten, horizontalen und direkten Finanzausgleich verfolgt.
+2
+Die Instrumente werden aufeinander abgestimmt und gezielt eingesetzt.
+
+II. Indirekter Finanzausgleich
+§4
+
+1. Begriff
+
+Der Kanton richtet den Bezirken und Gemeinden zweckgebundene Beiträge nach
+Massgabe der Spezialgesetzgebung aus.
+§5
+
+2. Zweck
+
+Die Kantonsbeiträge dienen der Lenkung und dem Vollzug der Spezialgesetzgebung in Bezirken und Gemeinden und tragen zu einer bedarfsgerechten Versorgung der Bevölkerung mit öffentlichen Gütern und Dienstleistungen bei.
+SRSZ 31.1.2002
+
+1
+
+154.100
+§6
+
+3. Form und Höhe
+
+1
+
+Form und Höhe der Kantonsbeiträge schaffen Anreize für eine wirksame, wirtschaftliche und regionale Aufgabenerfüllung.
+2
+Die Kantonsbeiträge werden nicht nach der Steuerkraft oder dem Steuerfuss
+der Bezirke und Gemeinden abgestuft.
+
+III. Horizontaler Finanzausgleich
+§7
+
+1. Begriffe
+a) Elemente
+
+Unter den Bezirken und Gemeinden wird voneinander getrennt ein Steuerkraftausgleich vorgenommen sowie ein Teil des Ertrages der Grundstückgewinnsteuer
+verteilt.
+§8
+
+b) Steuerkraft
+
+1
+
+Die absolute Steuerkraft der Bezirke und Gemeinden entspricht dem Steuerertrag der einfachen Steuer der natürlichen und juristischen Personen, einschliesslich der Kapitalabfindungen, der besonderen Kapitalleistungen, der
+Lotteriegewinne und der Quellensteuern, abzüglich der Steuerminderungen.
+2
+Die relative Steuerkraft wird ermittelt, indem die absolute Steuerkraft durch die
+Zahl der Einwohner der Bezirke und Gemeinden geteilt wird.
+§9
+
+2. Zweck
+
+Mit dem horizontalen Finanzausgleich wird die unterschiedliche relative Steuerkraft der Bezirke und Gemeinden einander angenähert.
+§ 10
+
+3. Steuerkraftausgleich
+a) Bezirke
+
+1
+
+Übersteigt die relative Steuerkraft einzelner Bezirke den gewichteten Mittelwert
+aller Bezirke um einen bestimmten Prozentsatz, werden 20 Prozent des Steuerkraftüberhangs abgeschöpft und auf Bezirke mit einer tiefen relativen Steuerkraft umverteilt, indem deren relative Steuerkraft auf einen einheitlichen Prozentsatz des Durchschnittswerts angehoben wird.
+2
+Der als Abschöpfungsgrenze massgebliche Prozentsatz und die Berechnungsart
+werden vom Regierungsrat geregelt.
+§ 11
+1
+
+b) Gemeinden
+
+Übersteigt die relative Steuerkraft einzelner Gemeinden den gewichteten Mittelwert aller Gemeinden, werden mindestens 10 und höchstens 50 Prozent des
+Steuerkraftüberhangs abgeschöpft und auf Gemeinden mit einer tiefen relativen
+Steuerkraft umverteilt, indem deren relative Steuerkraft auf einen einheitlichen
+Prozentsatz des Durchschnittswerts angehoben wird.
+2
+Der Abschöpfungssatz steigt von 10 bis 50 Prozent linear an.
+2
+
+154.100
+3
+
+Die als untere und obere Abschöpfungsgrenzen massgeblichen Prozentsätze
+sowie die Berechnungsart werden vom Regierungsrat geregelt.
+§ 12
+
+4. Verteilung der Grundstückgewinnsteuer
+
+1
+
+Die Hälfte des Ertrages der Grundstückgewinnsteuer wird vom Kanton zu einem
+Drittel den Bezirken und zu zwei Dritteln den Gemeinden abgetreten.
+2
+Die getrennten Bezirks- und Gemeindeanteile werden je hälftig nach der Einwohnerzahl und nach der relativen Steuerkraft auf die einzelnen Bezirke und
+Gemeinden verteilt.
+3
+Der Betrag, der zur Verteilung nach der relativen Steuerkraft zur Verfügung
+steht, wird zusammen mit dem Steuerkraftausgleich nach §§ 10 und 11 dazu
+verwendet, um die tiefe relative Steuerkraft einzelner Bezirke und Gemeinden
+anzuheben.
+§ 13
+
+5. Verfahren
+
+1
+
+Die Beiträge der Bezirke und Gemeinden zugunsten des Steuerkraftausgleichs
+und die Bezirks- und Gemeindeanteile am Ertrag der Grundstückgewinnsteuer,
+die für den Steuerkraftausgleich zur Verfügung stehen, werden in getrennte
+Spezialfinanzierungen des Kantons für die Bezirke und die Gemeinden eingelegt.
+2
+Der Regierungsrat ermittelt auf der Grundlage der Vorjahreswerte die jährlichen
+Einlagen der Bezirke und Gemeinden in die Spezialfinanzierungen und das
+zuständige Departement bezieht die Beiträge der Bezirke und Gemeinden zugunsten des Steuerkraftausgleichs.
+3
+Der Regierungsrat sichert den Bezirken und Gemeinden auf der Grundlage der
+Vorjahreswerte die Auszahlungen aus den Spezialfinanzierungen zum Voraus für
+das kommende Rechnungsjahr zu. Das zuständige Departement nimmt die
+Auszahlungen vor.
+
+IV. Direkter Finanzausgleich
+§ 14
+
+1. Begriffe
+a) Normaufwandausgleich
+
+1
+
+Der Kanton richtet jenen Gemeinden jährlich einen Beitrag zweckungebunden
+als Normaufwandausgleich aus, deren Normaufwand den Normertrag in der
+Laufenden Rechnung übersteigt und welcher der Differenz zwischen Normaufwand und Normertrag entspricht.
+2
+Den Gemeinden sind Bezirke gleichgestellt, soweit sie die Aufgaben einer
+Gemeinde erfüllen.
+§ 15
+
+b) Normaufwand
+
+1
+
+Der Normaufwand wird nach Normaufwandgruppen der Laufenden Rechnung
+und geeigneten Verursacherkriterien ermittelt und entspricht in der Regel den
+gewichteten Durchschnittswerten aller Gemeinden.
+
+SRSZ 31.1.2002
+
+3
+
+154.100
+2
+
+Um für die einzelnen Gemeinden den Anspruch auf einen Beitrag als Normaufwandausgleich festzustellen, wird die Summe des Normaufwandes aus allen
+Normaufwandgruppen gebildet.
+3
+Der Normaufwand entspricht nach Abzug der direkten Erträge dem Nettoaufwand für die einzelnen Normaufwandgruppen. Gemeindeaufgaben, die nach der
+Gesetzgebung eigenwirtschaftlich zu finanzieren sind, werden nicht berücksichtigt.
+§ 16
+
+c) Strukturzuschläge
+
+1
+
+Gemeinden mit weit unterdurchschnittlicher Einwohnerzahl werden angemessene Strukturzuschläge zum Normaufwand angerechnet und können Einlagen in
+Spezialfinanzierungen abgegolten werden, soweit sonst die marktüblichen Abgaben und Gebühren deutlich überschritten werden müssten.
+2
+Der Regierungsrat regelt die Strukturzuschläge und bewilligt die Einlagen in
+Spezialfinanzierungen.
+§ 17
+
+d) Normertrag
+
+1
+
+Der Normertrag der einzelnen Gemeinden umfasst die Kantonsbeiträge, Beiträge zugunsten oder aus dem Steuerkraftausgleich, den Anteil am Ertrag der
+Grundstückgewinnsteuer, ausserordentliche Erträge sowie den Normertrag der
+Steuern der Laufenden Rechnung.
+2
+Der Normertrag der Steuern berechnet sich aus dem Steuerertrag des jeweiligen Rechnungsjahres und einem einheitlichen Normsteuerfuss.
+3
+Der Regierungsrat setzt den Normsteuerfuss fest. Er berücksichtigt dabei das
+Steuerfussmittel aller Gemeinden.
+§ 18
+
+2. Zweck
+
+Mit dem direkten Finanzausgleich werden die bezugsberechtigten Gemeinden
+mit zusätzlichen Eigenmitteln ausgestattet, über die sie eigenverantwortlich
+verfügen können.
+§ 19
+
+3. Verfahren
+
+1
+
+Der Regierungsrat sichert den bezugsberechtigten Gemeinden die Beiträge zum
+Voraus für das kommende Rechnungsjahr zu.
+2
+Das zuständige Departement erstellt jährlich eine Gemeindefinanzstatistik und
+nimmt die Auszahlungen vor.
+
+V. Übergangs- und Schlussbestimmungen
+§ 20
+
+1. Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert:
+4
+
+154.100
+a) Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte vom
+3
+27. März 1980:
+
+§4
+wird aufgehoben.
+4
+
+b) Gesetz über die Sozialhilfe vom 18. Mai 1983:
+
+§ 29 Abs. 3
+3
+Der Kantonsbeitrag beträgt 20 %.
+c) Gesetz betreffend die Einführung des Bundesgesetzes über die Familienzula5
+gen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 1953:
+
+§3
+Die Beitragsleistung an den Bund für die Familienzulagen trägt der Kanton.
+6
+
+d) Allgemeine Landwirtschaftsverordnung vom 27. April 1977:
+
+§ 14 Abs. 2
+wird aufgehoben.
+e) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von
+7
+Tierseuchen vom 28. November 1991:
+
+§ 22 Buchstaben b und c
+(Als zweckgebundene Einnahmen werden in die Spezialfinanzierung eingelegt:)
+b) ein jährlicher Beitrag des Kantons von Fr. 6.-- je Einwohner;
+Buchstabe c wird aufgehoben.
+Buchstaben d-f werden zu Buchstaben c-e.
+f) Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom
+8
+20. November 1968:
+
+§ 9 Abs. 2 und 3
+2
+Die Schulträger erhalten an die Besoldung der Lehrkräfte, die in der Volksschule Unterricht erteilen, einen Beitrag von 20 Prozent.
+Abs. 3 wird aufgehoben.
+Abs. 4-6 werden zu Abs. 3-5.
+9
+
+g) Verordnung über Beiträge an Schulanlagen vom 26. November 1986:
+
+§ 3 Abs. 2
+2
+Gemeinden mit Anspruch auf Strukturzuschläge im Finanzausgleich erhalten
+einen Zuschlag von 30 Prozent zum ordentlichen Beitrag.
+SRSZ 31.1.2002
+
+5
+
+154.100
+
+§ 13 Abs. 2 Übergangsbestimmung zur Teilrevision 2000
+2
+Gemeinden, die vor dem Inkrafttreten des Gesetzes über den Finanzausgleich
+vom 7. Februar 2001 Leistungen nach §§ 6 oder 7 des Gesetzes über den Fi13
+nanzausgleich vom 14. Mai 1986 bezogen haben, erhalten einen Zuschlag von
+60 Prozent zum ordentlichen Beitrag nach § 3 Abs. 1, wenn sie die neu gebaute
+Schulanlage vor dem 1. September 2002 bezogen und in Betrieb genommen
+haben und wenn sie dem zuständigen Departement die Bauabrechnung vor dem
+1. August 2003 einreichen.
+10
+
+h) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983:
+
+§ 11 Abs. 2
+2
+Je ein Mitglied ist als Arbeitgeber- und Arbeitnehmervertreter aus einem Lehrbetrieb zu wählen.
+§ 28 Abs. 1
+1
+Den nach Abzug der Bundesbeiträge, der Beiträge Dritter und des Schulgeldes
+ungedeckten Betriebsaufwand der kantonalen Berufsschulen und der nach § 18
+beauftragten Schulen trägt der Kanton.
+§ 29
+Der Kanton leistet die Beiträge an Schulen im Sinne der §§ 25 Abs. 2 und 26
+Abs. 1.
+Abs. 2 wird aufgehoben.
+11
+
+i) Verordnung über Stipendien und Studiendarlehen vom 12. September 1975:
+
+§ 12
+Der Kantonsrat bewilligt die Voranschlagskredite, die jährlich für Stipendien
+sowie Verzinsung und Erlass von Studiendarlehen zur Verfügung stehen.
+12
+
+k) Verordnung über die Bibliotheken vom 20. Oktober 1983:
+
+§5
+wird aufgehoben.
+§ 7 Abs. 1 und 3
+1
+Der Erziehungsrat erlässt Richtlinien über die Führung der übrigen Bibliotheken.
+Abs. 3 wird aufgehoben.
+13
+
+l) Verordnung über die Schadenwehr vom 27. Januar 1994:
+
+§ 31 Abs. 3
+3
+Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25 Prozent
+und können bis auf 50 Prozent erhöht werden, wenn ein Objekt oder eine Beschaffung einem regionalen Nutzen dient.
+6
+
+154.100
+14
+
+m) Steuergesetz vom 9. Februar 2000:
+
+§ 199 Abs. 1
+1
+Der Ertrag der Grundstückgewinnsteuer wird zur Hälfte nach Massgabe des
+Gesetzes über den Finanzausgleich auf die Bezirke und Gemeinden verteilt.
+§ 21
+
+2. Aufhebung bisherigen Rechts
+
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzausgleich vom
+15
+14. Mai 1986 aufgehoben.
+§ 22
+
+3. Übergangsbestimmung
+
+Der Regierungsrat prüft und genehmigt nach den Grundsätzen der Sparsamkeit
+und Wirtschaftlichkeit den Voranschlag und Steuerfuss 2002 von Gemeinden,
+die für das Rechnungsjahr 2001 eine Zusicherung für Leistungen des Finanzausgleichs eingeholt haben.
+§ 23
+
+4. Inkrafttreten und Vollzug
+
+1
+
+Dieses Gesetz wird der Volksabstimmung unterbreitet. Es wird im Amtsblatt
+veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+2
+Es tritt nach Annahme durch das Volk am 1. Januar 2002 in Kraft.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt.
+1
+
+Abl 2001 277.
+Angenommen in der Volksabstimmung vom 10. Juni 2001 mit 31619 Ja gegen 9651 Nein (Abl
+2001 970).
+3
+SRSZ 362.400.
+4
+SRSZ 380.100.
+5
+SRSZ 370.200.
+6
+SRSZ 312.110.
+7
+SRSZ 312.420.
+8
+SRSZ 612.110.
+9
+SRSZ 611.310.
+10
+SRSZ 622.110.
+11
+SRSZ 661.110.
+12
+SRSZ 672.110.
+13
+SRSZ 530.110.
+14
+SRSZ 172.200
+15
+GS 17-593.
+2
+
+SRSZ 31.1.2002
+
+7
