@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/910_910_910"
 title: "Legge federale del 5 ottobre 1990 sull'informazione dei consumatori (LIC)"
 short: "LIC"
 lang: "it"
-version: "1992-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/910_910_910/19920501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-910_910_910-19920501-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/910_910_910/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-910_910_910-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -58,11 +58,11 @@ della dichiarazione.
 
 RU 1992 910
 1
-[CS 1 3; RU 1981 1244]. Questa disp. corrisponde all’art. 97 della Cost. del 18 apr. 1999
-(RS 101).
+[CS 1 3; RU 1981 1244]. Questa disposizione corrisponde all’art. 97 della Cost. del
+18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. II 10 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
-in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
+in vigore dal 1° gen. 2002 (RS 812.21).
 3
 FF 1986 II 231
 
@@ -109,7 +109,8 @@ esclusivamente alla protezione dei consumatori, un aiuto finanziario non superio
 50 per cento delle spese computabili per:
 a.
 
-l’informazione oggettiva e corretta dei consumatori nei media stampati o elettronici;
+l’informazione oggettiva e corretta dei consumatori nei media stampati o
+elettronici;
 
 b.
 
@@ -122,7 +123,8 @@ la negoziazione di accordi sulle dichiarazioni.
 
 2 La Confederazione può accordare l’aiuto finanziario di cui al capoverso 1 lettera a
 
-anche ad altre organizzazioni con attività d’importanza nazionale che statutariamente si dedicano all’informazione dei consumatori.5
+anche ad altre organizzazioni con attività d’importanza nazionale che statutariamente
+si dedicano alla protezione dei consumatori.
 Art. 6
 
 Aiuto finanziario per l’esecuzione di test comparativi
@@ -130,14 +132,13 @@ Aiuto finanziario per l’esecuzione di test comparativi
 1 La Confederazione concede un aiuto finanziario per l’esecuzione di test compara-
 
 tivi soltanto se l’organizzazione di consumatori, per l’insieme dei test ch’essa effettua:
+
 4
-5
 
 2
 
 Nuovo testo giusta il n. II 10 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
-in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
-RU 2012 3409
+in vigore dal 1° gen. 2002 (RS 812.21).
 
 Promovimento dell’informazione dei consumatori
 
@@ -169,16 +170,13 @@ Art. 7
 Indipendenza nell’esecuzione dei test
 
 Un’organizzazione che ottiene, secondo l’articolo 5 capoverso 1 lettera b, un aiuto
-finanziario per l’esecuzione di test comparativi non deve trovarsi in una situazione
-di dipendenza che non le permetta più di garantire l’esecuzione obiettiva dei test.
+finanziario per l’esecuzione di test comparativi non deve trovarsi in una situazione di
+dipendenza che non le permetta più di garantire l’esecuzione obiettiva dei test.
 
 Sezione 4: Obbligo d’informare
 Art. 8
-1 Le organizzazioni che chiedono l’aiuto finanziario devono fornire all’unità ammi-
-
-nistrativa competente ogni utile informazione e permetterle di consultare gli atti.
+1 Le organizzazioni che chiedono l’aiuto finanziario devono fornire all’unità amministrativa competente ogni utile informazione e permetterle di consultare gli atti.
 2 Le organizzazioni interessate dell’economia e dei consumatori, come anche gli
-
 offerenti di merci e di servizi devono comunicare all’unità amministrativa competente ogni informazione necessaria per l’esecuzione delle prescrizioni del Consiglio
 federale riguardanti la dichiarazione di merci e di servizi (art. 4).
 
@@ -231,9 +229,8 @@ Rapporto con la legge federale sul diritto penale amministrativo
 
 1 Al procedimento penale e al giudizio dei reati è applicabile la legge federale sul
 
-diritto penale amministrativo6.
+diritto penale amministrativo5.
 2 L’unità amministrativa incaricata del procedimento e del giudizio è il Dipartimento
-
 federale dell’economia pubblica.
 
 Sezione 7: Disposizioni finali
@@ -245,8 +242,8 @@ Esecuzione
 
 cutive.
 2 Può far capo, per l’esecuzione delle prescrizioni, alle organizzazioni interessate
-
 dell’economia e dei consumatori.
+
 Art. 14
 
 Referendum ed entrata in vigore
@@ -254,12 +251,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 19927
+Data dell’entrata in vigore: 1° maggio 19926
 
+5
 6
-7
 
 4
 
 RS 313.0
-DCF del 1° apr. 1992
+DCF del 1° apr. 1992 (RU 1992 913).
