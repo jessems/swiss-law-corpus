@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)"
 short: "LCP"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20030201-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.0
 
 (Legge sulla caccia, LCP)
-del 20 giugno 1986 (Stato 28 gennaio 2003)
+del 20 giugno 1986 (Stato 22 dicembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies capoverso 4, 24septies, 25 e 25bis della Costituzione federale1;2
@@ -78,8 +78,7 @@ castori, marmotte e scoiattoli.
 
 RU 1988 506
 1
-[CS 1 3; RU 1962 803, 1971 905, 1974 721, 1988 352]. Queste disposizioni corrispondono ora agli art. 74, 78 capoverso 4, 79 e 80 della Cost. federale del 18 apr. 1999 (RS
-101).
+[CS 1 3; RU 1962 803, 1971 905, 1974 721, 1988 352]. A queste disposizioni corrispondono ora gli art. 74, 78 cpv. 4, 79 e 80 della Cost. federale del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. VIII 1 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
@@ -103,7 +102,9 @@ Principi
 locali, delle esigenze dell’agricoltura e della protezione della natura. La gestione
 continuativa delle foreste e la rigenerazione naturale con essenze stanziali devono
 essere assicurate.
-2 I Cantoni stabiliscono le premesse per l’autorizzazione di caccia, determinano il sistema e le zone di caccia e provvedono ad un’efficace sorveglianza.
+
+2 I Cantoni stabiliscono le premesse per l’autorizzazione di caccia, determinano il
+sistema e le zone di caccia e provvedono ad un’efficace sorveglianza.
 3 Essi tengono, conformemente alle prescrizioni del Consiglio federale, una statistica
 
 dei capi uccisi e degli effettivi delle specie più importanti.
@@ -115,10 +116,14 @@ Art. 4
 Autorizzazione di caccia
 
 1 Chiunque voglia cacciare deve avere un’autorizzazione del Cantone.
-2 L’autorizzazione è rilasciata a chi abbia dimostrato, in un esame stabilito dal Cantone, di possedere le conoscenze necessarie.
-3 I Cantoni possono rilasciare a persone che si preparano all’esame e a cacciatori
-ospiti un’autorizzazione di caccia limitata ad alcuni giorni.
+2 L’autorizzazione
 
+è rilasciata a chi abbia dimostrato, in un esame stabilito dal
+Cantone, di possedere le conoscenze necessarie.
+
+3 I Cantoni possono rilasciare a persone che si preparano all’esame e a cacciatori
+
+ospiti un’autorizzazione di caccia limitata ad alcuni giorni.
 Art. 5
 
 Specie cacciabili e periodi di protezione
@@ -203,10 +208,11 @@ p.
 beccaccia
 dal 15 dicembre al 15 settembre.
 
-2 Le specie seguenti di anatre selvatiche sono protette: oca selvatica, tadorna, ca-
+2 Le
 
-sarca, smergo e cigno, anatra marmorizzata, edredone di Steller, moretta arlecchina,
-gobbo rugginoso, quattrocchi d’Islanda e fistone turco.
+specie seguenti di anatre selvatiche sono protette: oca selvatica, tadorna,
+casarca, smergo e cigno, anatra marmorizzata, edredone di Steller, moretta arlecchina, gobbo rugginoso, quattrocchi d’Islanda e fistone turco.
+
 3 Le specie seguenti possono essere cacciate tutto l’anno:
 
 a.
@@ -217,16 +223,16 @@ b.
 
 cornacchia nera, gazza, ghiandaia e tortora domestica inselvatichita.
 
-4 I Cantoni possono prolungare i periodi di protezione o restringere la lista delle spe-
+4 I Cantoni possono prolungare i periodi di protezione o restringere la lista delle
 
-cie cacciabili. Ne hanno il dovere qualora lo esiga la protezione di specie localmente
-minacciate.
-5 Essi possono, previo consenso del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento)4, accorciare provvisoriamente i periodi di protezione al fine di ridurre effettivi troppo alti o salvaguardare la
+specie cacciabili. Ne hanno il dovere qualora lo esiga la protezione di specie localmente minacciate.
+5 Essi possono, previo consenso del Dipartimento federale dell’ambiente, dei
+trasporti, dell’energia e delle comunicazioni (Dipartimento)4, accorciare provvisoriamente i periodi di protezione al fine di ridurre effettivi troppo alti o salvaguardare la
 diversità delle specie.
 6 Il Consiglio federale può, sentiti i Cantoni, restringere, su piano nazionale, la lista
-
 delle specie cacciabili, qualora sia necessario alla conservazione di specie minacciate, oppure allargarla, indicando i periodi di protezione, quando il ristabilimento
 degli effettivi di specie protette permette nuovamente la caccia.
+
 Art. 6
 
 Messa in libertà di selvaggina
@@ -234,8 +240,9 @@ Messa in libertà di selvaggina
 1 I Cantoni possono mettere in libertà selvaggina soltanto se è assicurato un biotopo
 
 adeguato ed è garantita una protezione sufficiente.
-2 Non possono essere messi in libertà animali che causano danni ingenti o minacciano la diversità delle specie indigene. Il Consiglio federale designa tali animali.
+2 Non possono essere messi in libertà animali che causano danni ingenti o minac-
 
+ciano la diversità delle specie indigene. Il Consiglio federale designa tali animali.
 4
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
@@ -255,6 +262,7 @@ Specie protette
 1 Tutti gli animali di cui all’articolo 2, non appartenenti a una specie cacciabile, sono
 
 protetti (specie protette).
+
 2 I Cantoni possono, previo consenso dell’Ufficio federale dell’ambiente, delle fore-
 
 ste e del paesaggio (Ufficio federale)5, prevedere l’abbattimento di animali protetti se
@@ -262,22 +270,23 @@ necessario per la protezione del biotopo o per la conservazione della diversità
 specie. Il Consiglio federale stabilisce le specie cui questa norma è applicabile.
 3 Gli stambecchi possono essere cacciati dal 1° settembre al 30 novembre a scopo di
 
-regolazione degli effettivi. I Cantoni presentano ogni anno al Dipartimento, per approvazione, una pianificazione degli abbattimenti. Il Consiglio federale emana le relative prescrizioni.
+regolazione degli effettivi. I Cantoni presentano ogni anno al Dipartimento, per approvazione, una pianificazione degli abbattimenti. Il Consiglio federale emana le
+relative prescrizioni.
 4 I Cantoni provvedono a proteggere sufficientemente dai disturbi i mammiferi e gli
-
 uccelli selvatici.
 5 Essi disciplinano segnatamente la protezione dei giovani animali e delle loro madri
-
 durante i periodi di caccia e degli uccelli adulti, durante il periodo della cova.
 6 Nella pianificazione ed esecuzione di costruzioni e impianti che possono pregiu-
 
-dicare la protezione dei mammiferi e degli uccelli selvatici, la Confederazione consulta i Cantoni. Per progetti che pregiudicano zone protette d’importanza internazionale o nazionale, dev’essere chiesto il preavviso dell’Ufficio federale.
+dicare la protezione dei mammiferi e degli uccelli selvatici, la Confederazione
+consulta i Cantoni. Per progetti che pregiudicano zone protette d’importanza internazionale o nazionale, dev’essere chiesto il preavviso dell’Ufficio federale.
 Art. 8
 
 Abbattimento di animali ammalati o feriti
 
 I guardacaccia, i badatori e gli affittuari di una riserva sono autorizzati ad abbattere
-anche e fuori del periodo di caccia gli animali feriti o ammalati. I capi abbattuti devono essere annunciati senza indugio all’autorità cantonale della caccia.
+anche e fuori del periodo di caccia gli animali feriti o ammalati. I capi abbattuti
+devono essere annunciati senza indugio all’autorità cantonale della caccia.
 Art. 9
 
 Autorizzazioni della Confederazione
@@ -322,30 +331,27 @@ Animali protetti tenuti in cattività
 1 Chi vuole tenere in cattività animali protetti necessita di un’autorizzazione canto-
 
 nale.
-2 Il Consiglio federale stabilisce a quali condizioni possono essere tenuti in cattività
-animali protetti.
 
+2 Il Consiglio federale stabilisce a quali condizioni possono essere tenuti in cattività
+
+animali protetti.
 Art. 11
 
 Zone protette
 
-1 Il Consiglio federale, dopo aver sentito i Cantoni, delimita riserve per uccelli ac-
+1 Il
 
-quatici e di passo, d’importanza internazionale.
+Consiglio federale, dopo aver sentito i Cantoni, delimita riserve per uccelli
+acquatici e di passo, d’importanza internazionale.
 2 Esso delimita, d’intesa con i Cantoni, bandite federali di caccia come pure riserve
-
 per uccelli acquatici e di passo, d’interesse nazionale.
-3 Le bandite federali
-
-di caccia possono essere soppresse o sostituite con bandite
+3 Le bandite federali di caccia possono essere soppresse o sostituite con bandite
 equivalenti soltanto d’intesa con il Consiglio federale.
-
 4 I Cantoni possono creare altre bandite di caccia e riserve per gli uccelli.
 5 Nelle bandite di caccia e nelle riserve per gli uccelli la caccia è proibita. Gli organi
 
 esecutivi cantonali possono tuttavia permettere l’abbattimento di selvaggina se necessario per la protezione del biotopo, per la conservazione della diversità delle specie, per la cura della selvaggina o per la prevenzione di eccessivi danni da essa provocati.
 6 Il Consiglio federale emana disposizioni per la protezione delle bandite federali di
-
 caccia e delle riserve per gli uccelli acquatici e di passo, d’importanza internazionale
 e nazionale. La Confederazione sopporta il 30–50 per cento delle spese di sorveglianza.
 
@@ -356,7 +362,6 @@ Prevenzione dei danni causati dalla selvaggina
 
 1 I Cantoni prendono misure preventive contro i danni causati dalla selvaggina.
 2 Essi possono ognora ordinare o permettere misure contro singoli animali protetti o
-
 cacciabili che causano danni rilevanti. Possono affidare l’esecuzione di queste misure unicamente a persone titolari di un’autorizzazione di caccia o a organi di sorveglianza.6
 2bis Il
 
@@ -381,7 +386,6 @@ disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 Caccia
 
 3 I Cantoni stabiliscono le misure ammesse di autodifesa contro la selvaggina per la
-
 protezione di animali domestici, beni immobili e colture agricole. Il Consiglio federale designa le specie protette contro le quali possono essere prese queste misure di
 autodifesa.
 4 Se una specie protetta presenta un effettivo eccessivo per cui causa danni ingenti
@@ -396,14 +400,14 @@ Risarcimento dei danni causati dalla selvaggina
 reddito è corrisposto un equo risarcimento. Sono eccettuati i danni causati da animali
 contro i quali sono ammesse misure di autodifesa a tenore dell’articolo 12 capoverso
 3.
+
 2 I Cantoni disciplinano l’obbligo di risarcimento. Il risarcimento è dovuto soltanto
 per quanto non si tratti di danni insignificanti e siano state prese le misure che si potevano ragionevolmente pretendere per prevenire il danno. Le spese per siffatte misure possono essere computate nel calcolo dell’indennità.
-3 Per i danni causati dalla selvaggina di una bandita federale, la Confederazione sop-
-
-porta il 30–50 per cento del risarcimento.
+3 Per i danni causati dalla selvaggina di una bandita federale, la Confederazione sopporta il 30–50 per cento del risarcimento.
 4 Confederazione e Cantoni partecipano al risarcimento dei danni causati da certi
 
-animali protetti. Il Consiglio federale, sentiti i Cantoni, designa queste specie protette e determina le condizioni dell’obbligo di risarcimento.
+animali protetti. Il Consiglio federale, sentiti i Cantoni, designa queste specie protette
+e determina le condizioni dell’obbligo di risarcimento.
 
 Capitolo 5: Informazione, formazione e ricerca
 Art. 14
@@ -413,23 +417,26 @@ modo di vita degli animali selvatici, sui loro bisogni e sulla loro protezione.
 2 Essi disciplinano la formazione e il perfezionamento degli organi di protezione
 
 della selvaggina e dei cacciatori. La Confederazione tiene corsi per la formazione
-complementare degli organi di protezione della selvaggina delle zone federali protette.
+complementare degli organi di protezione della selvaggina delle zone federali
+protette.
 3 La Confederazione promuove lo studio sugli animali selvatici, sulle loro malattie e
-
-sul loro biotopo. Per questo scopo, l’Ufficio federale può consentire deroghe alle disposizioni della presente legge concernenti gli animali protetti. Per le deroghe riguardanti gli animali cacciabili sono competenti i Cantoni.
+sul loro biotopo. Per questo scopo, l’Ufficio federale può consentire deroghe alle
+disposizioni della presente legge concernenti gli animali protetti. Per le deroghe
+riguardanti gli animali cacciabili sono competenti i Cantoni.
 4 La Confederazione gestisce il Centro svizzero di documentazione per la ricerca
-
 sulla selvaggina. Essa promuove l’informazione del pubblico e può assegnare sussidi
 a centri di ricerca e ad altre istituzioni di importanza nazionale che sono al servizio
 della formazione e della ricerca.
-5 Il Consiglio federale emana prescrizioni concernenti la marcatura di mammiferi e
 
-uccelli selvatici.
 6
 
 922.0
 
 LF
+
+5 Il Consiglio federale emana prescrizioni concernenti la marcatura di mammiferi e
+
+uccelli selvatici.
 
 Capitolo 6: Responsabilità civile e assicurazione
 Art. 15
@@ -447,10 +454,16 @@ Assicurazione
 1 Chi è titolare di un’autorizzazione di caccia deve concludere un’assicurazione per
 
 la responsabilità civile. Il Consiglio federale stabilisce la somma minima di copertura.
-2 Il danneggiato può intentare direttamente l’azione contro l’assicuratore per l’ammontare della somma assicurata.
+2 Il
+
+danneggiato può intentare direttamente l’azione contro l’assicuratore per
+l’ammontare della somma assicurata.
+
 3 Le eccezioni derivanti dal contratto d’assicurazione o dalla legge federale del 2
 aprile 19089 sul contratto d’assicurazione non sono opponibili al danneggiato.
-4 L’assicuratore ha un diritto di regresso contro lo stipulante o l’assicurato nella misura in cui egli potrebbe negare o ridurre la sua prestazione secondo il contratto
+4 L’assicuratore ha un diritto di regresso contro lo stipulante o l’assicurato nella mi-
+
+sura in cui egli potrebbe negare o ridurre la sua prestazione secondo il contratto
 d’assicurazione o la legge federale sul contratto d’assicurazione.
 
 Capitolo 7: Disposizioni penali
@@ -485,6 +498,15 @@ acquista, accetta in dono o in pegno, prende in custodia, dissimula, smercia o
 aiuta a smerciare animali vivi o morti oppure prodotti dei medesimi, di cui sa
 oppure dovrebbe presumere che sono stati ottenuti con un reato;
 
+RS 220
+RS 221.229.1
+
+7
+
+922.0
+
+Caccia
+
 e.
 
 entra, senza un motivo sufficiente, in una zona protetta munito di un’arma da
@@ -497,15 +519,6 @@ scaccia o attira animali fuori delle zone protette;
 g.
 
 mette in libertà animali;
-
-RS 220
-RS 221.229.1
-
-7
-
-922.0
-
-Caccia
 
 h.
 
@@ -527,7 +540,8 @@ Contravvenzioni
 mente e senza autorizzazione:
 a.
 
-cattura selvaggina, la tiene in cattività, se ne appropria o la importa allo scopo di metterla in libertà;
+cattura selvaggina, la tiene in cattività, se ne appropria o la importa allo
+scopo di metterla in libertà;
 
 b.
 
@@ -536,7 +550,8 @@ da tiro;
 
 c.
 
-detiene, fuori dei periodi di caccia, armi o trappole sui maggenghi o sugli alpi;
+detiene, fuori dei periodi di caccia, armi o trappole sui maggenghi o sugli
+alpi;
 
 d.
 
@@ -560,40 +575,46 @@ ostacola l’esercizio della caccia.
 
 2 Il tentativo e la complicità sono punibili.
 3 Se, nei casi previsti nel capoverso 1 lettere a-g, l’autore ha agito per negligenza, la
+
 pena è della multa.
+
 4 Chiunque, durante la caccia, non reca seco i documenti prescritti o si rifiuta di esi-
 
 birli agli organi di sorveglianza competenti è punito con la multa.
+
 5 I Cantoni possono reprimere come contravvenzioni altre infrazioni al diritto can-
 
 tonale.
+
 Art. 19
 
 Applicazione alle persone giuridiche e alle società commerciali
 
 È applicabile l’articolo 6 della legge federale del 22 marzo 197410 sul diritto penale
 amministrativo.
-Art. 20
-
-Ritiro e diniego dell’autorizzazione di caccia
-
-1 Chi ha un’autorizzazione di caccia ne è privato dal giudice per uno sino a dieci an-
-
-ni se:
-a.
 
 10
 
 8
-
-intenzionalmente o per negligenza, uccide o ferisce gravemente una persona
-durante l’esercizio della caccia;
 
 RS 313.0
 
 922.0
 
 LF
+
+Art. 20
+
+Ritiro e diniego dell’autorizzazione di caccia
+
+1 Chi ha un’autorizzazione di caccia ne è privato dal giudice per uno sino a dieci anni
+
+se:
+
+a.
+
+intenzionalmente o per negligenza, uccide o ferisce gravemente una persona
+durante l’esercizio della caccia;
 
 b.
 
@@ -602,6 +623,7 @@ all’articolo 17, in qualità di autore, istigatore o complice.
 
 2 Il ritiro dell’autorizzazione vale per tutta la Svizzera.
 3 I Cantoni possono prevedere altri motivi di ritiro o diniego dell’autorizzazione di
+
 caccia. Le pertinenti disposizioni amministrative valgono unicamente per il Cantone
 di cui si tratta.
 
@@ -632,11 +654,6 @@ nicato all’Ufficio federale.
 2 L’Ufficio federale comunica ai Cantoni un elenco delle persone cui l’autorizza-
 
 zione è stata ritirata; questo elenco permette ai Cantoni di assicurare il ritiro dell’autorizzazione sul loro territorio.
-3 L’Ufficio federale può conservare tali dati in una collezione elettronica di dati. Una
-
-volta scaduto il termine per il ritiro dell’autorizzazione di caccia, cancella le registrazioni elettroniche e distrugge le relative decisioni cantonali. Può conservare queste
-ultime dopo averle rese anonime per scopi scientifici o statistici.
-
 11
 12
 13
@@ -645,8 +662,8 @@ ultime dopo averle rese anonime per scopi scientifici o statistici.
 
 RS 631.0
 RS 455
-[CS 4 475; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404. RU 1995 1469 art. 58
-lett. a]. Vedi ora la LF del 9 ott. 1992 (RS 817.0).
+[CS 4 475; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404. RU 1995 1469
+art. 58 lett. a]. Vedi ora la LF del 9 ott. 1992 (RS 817.0).
 RS 916.40
 Nuovo testo giusta il n. VIII 1 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
@@ -656,38 +673,84 @@ l’adeguamento di basi legali per il trattamento di dati personali, in vigore d
 
 922.0
 
-Art. 23
-
 Caccia
+
+3 L’Ufficio federale può conservare tali dati in una collezione elettronica di dati. Una
+
+volta scaduto il termine per il ritiro dell’autorizzazione di caccia, cancella le registrazioni elettroniche e distrugge le relative decisioni cantonali. Può conservare queste
+ultime dopo averle rese anonime per scopi scientifici o statistici.
+Art. 23
 
 Risarcimento di danni
 
-L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia o
-da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice delle
-obbligazioni16.
+L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre
+zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia
+o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice
+delle obbligazioni16.
 
-Capitolo 9: Esecuzione
+Capitolo 9: Esecuzione e procedura17
 Art. 24
 
-Confederazione
+Esecuzione da parte della Confederazione18
 
 Il Consiglio federale emana le disposizioni esecutive.
 Art. 25
 
-Cantoni
+Esecuzione da parte dei Cantoni19
 
 1 L’esecuzione della presente legge incombe ai Cantoni sotto la sorveglianza della
 
 Confederazione: Essi rilasciano tutte le autorizzazioni che non competono a un’autorità federale in virtù della presente legge.
-2 Le disposizioni cantonali d’esecuzione concernenti la proroga del periodo di pro-
 
-tezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione
-degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle
-loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa
-(art. 12 cpv. 3) devono essere approvate dalla Confederazione17.
+2 Le
+
+disposizioni cantonali d’esecuzione concernenti la proroga del periodo di
+protezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali,
+delle loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa (art. 12 cpv. 3) devono essere approvate dalla Confederazione20.
+
 3 Tutti gli atti normativi cantonali concernenti la caccia devono essere comunicati
 
 all’Ufficio federale prima della loro entrata in vigore.
+
+16
+17
+18
+19
+20
+
+10
+
+RS 220
+Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, in
+vigore dal 1° gen. 2004 (RS 814.91).
+Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, in
+vigore dal 1° gen. 2004 (RS 814.91).
+Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, in
+vigore dal 1° gen. 2004 (RS 814.91).
+Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991
+362 369; FF 1988 II 1149).
+
+922.0
+
+LF
+
+Art. 25a21
+
+Rimedi giuridici
+
+1 La procedura di ricorso è retta dalla legge federale del 20 dicembre 196822 sulla
+
+procedura amministrativa e da quella del 16 dicembre 194323 sull’organizzazione
+giudiziaria.
+2 Le decisioni dell’Ufficio federale prese in applicazione della presente legge posso-
+
+no essere impugnate mediante ricorso presso la Commissione di ricorso DATEC.
+
+3 Prima di decidere, le autorità di ricorso di prima istanza consultano l’Ufficio fede-
+
+rale.
+
 Art. 26
 
 Diritto di perquisizione e di sequestro
@@ -701,45 +764,51 @@ Art. 27
 
 Abrogazione e modificazione di leggi federali
 
-1. La legge federale del 10 giugno 192518 sulla caccia e la protezione degli uccelli è
+1. La legge federale del 10 giugno 192524 sulla caccia e la protezione degli uccelli è
 abrogata.
-
-16
-17
-
-18
-
-10
-
-RS 220
-Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991
-362 369; FF 1988 II 1149).
-[CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977
-1907 art. 1, 2, 1981 497 art. 1]
-
-922.0
-
-LF
-
-2. La legge federale del 1° luglio 196619 sulla protezione della natura e del paesaggio
+2. La legge federale del 1° luglio 196625 sulla protezione della natura e del paesaggio
 è modificata come segue:
 Art. 23
-...20
-3. Il Codice delle obbligazioni21 è modificato come segue:
+...26
+3. Il Codice delle obbligazioni27 è modificato come segue:
 Art. 56 cpv. 3
 Abrogato
+
+21
+22
+23
+24
+25
+26
+27
+
+Introdotto dal n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, in vigore
+dal 1° gen. 2004 (RS 814.91).
+RS 172.021
+RS 173.110
+[CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977 1907
+art. 1, 2, 1981 497 art. 1]
+RS 451
+Testo inserito nella L menzionata.
+RS 220
+
+11
+
+922.0
 Art. 28
+
+Caccia
 
 Disposizioni transitorie
 
-1 I Cantoni disciplinano la validità delle autorizzazioni
+1I
 
-di caccia rilasciate prima
-
+Cantoni disciplinano la validità delle autorizzazioni di caccia rilasciate prima
 dell’introduzione dell’esame.
-2 Salvo l’articolo 5 capoversi 4 a 6, la pernice grigia può essere cacciata soltanto do-
 
-po dieci anni dall’entrata in vigore della presente legge.
+2 Salvo l’articolo 5 capoversi 4 a 6, la pernice grigia può essere cacciata soltanto
+dopo dieci anni dall’entrata in vigore della presente legge.
+
 Art. 29
 
 Referendum e entrata in vigore
@@ -747,22 +816,10 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° aprile 198822
+Data dell’entrata in vigore 1° aprile 198828
 
-19
-20
-21
-22
-
-RS 451
-Testo inserito nella L menzionata.
-RS 220
-DCF del 29 feb. 1988 (RU 1988 516).
-
-11
-
-922.0
+28
 
 12
 
-Caccia
+DCF del 29 feb. 1988 (RU 1988 516).
