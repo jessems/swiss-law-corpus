@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/442"
 title: "Ordinanza del 25 agosto 1999 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20010701-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione di organismi nell’ambiente
 814.911
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
-del 25 agosto 1999 (Stato 8 maggio 2001)
+del 25 agosto 1999 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29b capoverso 3, 29c capoversi 2 e 3, 29e capoversi 2 e 3, 29g,
@@ -425,56 +425,62 @@ Autorità competente
 
 Procedura d’autorizzazione determinante
 
-a. Prodotti immunobiologici
-destinati al settore umano
-
-Ufficio federale
-della sanità pubblica
-(UFSP)
-UFSP
-
-Ordinanza del 23 agosto 198914
-concernente i prodotti immunobiologici
-Ordinanza del 1° marzo 199515
-sulle derrate alimentari
-Ordinanza del 25 agosto 1999
-sull’emissione deliberata
-nell’ambiente
-
+a.14 Medicamenti con organismi
+geneticamente modificati
 b. Derrate alimentari
 
-c.16 Materiale di moltiplicazione UFAFP
+Istituto svizzero
+Ordinanza del 17 ottobre 200115
+per gli agenti terapeutici sui medicamenti
+UFSP
+Ordinanza del 1° marzo 199516
+sulle derrate alimentari
+c.17 Materiale di moltiplicazione UFAFP
+Ordinanza del 25 agosto 1999
 vegetale destinato all’impiego
-esclusivo nell’economia forestale
+sull’emissione deliberata
+esclusivo nell’economia forenell’ambiente
+stale
 d. Materiale di moltiplicazione
 Ufficio federale
+Ordinanza del 7 dicembre
 vegetale per tutti gli impieghi dell’agricoltura
+199818 sulle sementi
 (UFAG)
 e. Prodotti per il trattamento
 UFAG
+Ordinanza del 23 giugno 199919
 delle piante che contengono
+sui prodotti fitosanitari
 organismi geneticamente
 modificati
 f. Concimi
 UFAG
+Ordinanza del 10 gennaio
+200120 sui concimi
 g. Alimenti per animali
-
 UFAG
-
-h. Prodotti immunobiologici
-per il settore veterinario
-
-Ufficio federale
+Ordinanza del 26 maggio 199921
+sugli alimenti per animali
+h.22 Medicamenti immunobiolo- Ufficio federale
+Ordinanza del 17 ottobre 2001
+gici per uso veterinario che
 di veterinaria (UFV)
-
-i.22 Importazione di organismi
-nocivi non geneticamente
-modificati e non particolarmente pericolosi per le
-colture agricole e dell’orticoltura produttrice
-j.24 Tutti gli altri impieghi
-previsti
-
+sui medicamenti
+contengono organismi geneticamente modificati
+i.23 Importazione di organismi
 UFAG
+Ordinanza del 28 febbraio
+nocivi non geneticamente
+200124 sulla protezione dei vemodificati e non particolargetali
+mente pericolosi per le
+colture agricole e dell’orticoltura produttrice
+j.25 Tutti gli altri impieghi
+UFAFP
+Ordinanza del 25 agosto 1999
+previsti
+sull’emissione deliberata
+nell’ambiente
 
 14
 15
@@ -487,27 +493,11 @@ UFAG
 22
 23
 24
+25
 
-UFAFP
-
-Ordinanza del 7 dicembre
-199817 sulle sementi
-Ordinanza del 23 giugno 199918
-sui prodotti fitosanitari
-Ordinanza del 10 gennaio
-200119 sui concimi
-Ordinanza del 26 maggio 199920
-sugli alimenti per animali
-Ordinanza del 27 giugno 199521
-concernente i prodotti immunobiologici per uso veterinario
-Ordinanza del 28 febbraio
-200123 sulla protezione dei vegetali
-
-Ordinanza del 25 agosto 1999
-sull’emissione deliberata
-nell’ambiente
-
-RS 812.111
+Nuovo testo giusta il n. II 9 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
+RS 812.212.21
 RS 817.02
 Nuovo testo giusta l’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
 in vigore dal 1° lug. 2001 (RS 916.20).
@@ -516,7 +506,8 @@ RS 916.161
 RS 916.171. Nuova espressione giusta il n. 4 dell’all. all’O del 10 gen. 2001 sui concimi,
 in vigore dal 1° mar. 2001 (RS 916.171).
 RS 916.307
-RS 916.445.2
+Nuovo testo giusta il n. II 9 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
 Introdotta dall’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore
 dal 1° lug. 2001 (RS 916.20).
 RS 916.20
@@ -528,8 +519,8 @@ Originariamente lett. i.
 
 Protezione dell’equilibrio ecologico
 
-3 Nessuna autorizzazione è necessaria per la messa in commercio di materiale vegetale di moltiplicazione secondo l’articolo 14a dell’ordinanza del 7 dicembre 199825
-sulle sementi.26
+3 Nessuna autorizzazione è necessaria per la messa in commercio di materiale vegetale di moltiplicazione secondo l’articolo 14a dell’ordinanza del 7 dicembre 199826
+sulle sementi.27
 
 Art. 14
 
@@ -543,7 +534,7 @@ e per l’ambiente:
 a.
 
 per gli organismi geneticamente modificati, i dati giusta gli allegati II e III
-della direttiva 90/220/CEE del Consiglio del 23 aprile 199027 sull’emissione
+della direttiva 90/220/CEE del Consiglio del 23 aprile 199028 sull’emissione
 deliberata nell’ambiente di organismi geneticamente modificati, rispettivamente per organismi patogeni, ma non geneticamente modificati, i dati giusta l’allegato 3.2 della presente ordinanza;
 
 b.
@@ -590,9 +581,9 @@ i riferimenti alle misure che si possono adottare in caso di utilizzazione abusi
 3 I dati giusta il capoverso 1 devono essere inoltrati nel numero di copie richiesto.
 Occorre inviare il numero richiesto di altre copie destinate all’informazione del pubblico e contenenti almeno i dati giusta l’articolo 34 capoverso 5.
 
-25
 26
 27
+28
 
 8
 
@@ -641,10 +632,8 @@ che non contengono organismi geneticamente modificati o ne contengono
 tutt’al più solo tracce; in tal caso all’acquirente può essere fornita l’informazione che le miscele o gli oggetti non contengono organismi geneticamente
 modificati.
 
-3 Restano salve le disposizioni in merito alla caratterizzazione di organismi geneti-
-
-camente modificati giusta la legislazione sulle derrate alimentari e la legislazione
-sulle sostanze ausiliarie dell’agricoltura.
+3 Sono fatte salve le disposizioni in merito alla caratterizzazione di organismi geneticamente modificati giusta la legislazione sulle derrate alimentari, la legislazione
+sugli agenti terapeutici e la legislazione sulle sostanze ausiliarie dell’agricoltura.29
 
 Sezione 4: Esportazione di organismi geneticamente modificati
 Art. 17
@@ -660,6 +649,8 @@ b.
 inviare all’UFAFP una copia della notificazione.
 
 2 Occorre fornire al Paese importatore le seguenti indicazioni:
+
+29
 
 a.
 
@@ -678,6 +669,15 @@ d.
 indicazioni riassuntive sui possibili effetti sull’uomo e sull’ambiente nel
 Paese importatore;
 
+Nuovo testo giusta il n. II 9 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
+
+9
+
+814.911
+
+Protezione dell’equilibrio ecologico
+
 e.
 
 la data della prevista importazione;
@@ -686,13 +686,7 @@ f.
 
 il numero degli organismi o i volumi di coltura nonché le condizioni fisiche;
 
-9
-
-814.911
-
 g.
-
-Protezione dell’equilibrio ecologico
 
 tutte le esigenze per garantire un’utilizzazione sicura nell’ambiente, incluse
 tutte le misure per l’eliminazione sicura e per la soluzione dei casi d’emergenza.
@@ -724,7 +718,7 @@ nel Comune in cui è prevista l’emissione sperimentale.
 3 Durante il termine di consultazione, chiunque può esprimersi sugli atti. Tale parere
 
 non conferisce diritti di parte più estesi di quelli previsti dalla legge federale sulla
-procedura amministrativa28.
+procedura amministrativa30.
 4 Nel contempo l’UFAFP inoltra la domanda per parere entro 50 giorni ai seguenti
 
 servizi specializzati:
@@ -744,16 +738,11 @@ al servizio specializzato designato dal Cantone interessato.
 5 Su richiesta informa il Segretariato di Stato dell’economia (Seco) e l’Istituto na-
 
 zionale svizzero di assicurazione contro gli infortuni (INSAI).
-6 Può partecipare a incontri d’informazione aperti al pubblico o organizzarli se lo
+6 Può partecipare a incontri d’informazione aperti al pubblico o organizzarli se lo ri-
 
-ritiene necessario o su richiesta del Cantone.
-Art. 19
+tiene necessario o su richiesta del Cantone.
 
-Rilascio dell’autorizzazione
-
-1 L’UFAFP esamina e valuta la domanda tenuto conto dei pareri ricevuti, segnata-
-
-mente quelli della CFSB e del servizio specializzato del Cantone. Rilascia l’autoriz28
+30
 
 10
 
@@ -761,9 +750,15 @@ RS 172.021
 
 Emissione deliberata nell’ambiente
 
+Art. 19
+
 814.911
 
-zazione generalmente entro 90 giorni dalla pubblicazione dell’avviso di deposito nel
+Rilascio dell’autorizzazione
+
+1 L’UFAFP esamina e valuta la domanda tenuto conto dei pareri ricevuti, segnata-
+
+mente quelli della CFSB e del servizio specializzato del Cantone. Rilascia l’autorizzazione generalmente entro 90 giorni dalla pubblicazione dell’avviso di deposito nel
 Foglio federale se:
 a.
 
@@ -881,14 +876,14 @@ confidenziali per consultazione.
 3 Durante il termine di consultazione, chiunque può esprimersi sugli atti. Tale parere
 
 non conferisce diritti di parte più estesi di quelli previsti dalla legge federale sulla
-procedura amministrativa29.
+procedura amministrativa31.
 Art. 24
 
 Rilascio dell’autorizzazione
 
 1 L’autorità competente rilascia l’autorizzazione se:
 
-29
+31
 
 12
 
@@ -1002,22 +997,17 @@ altre disposizioni
 
 1 Il controllo successivo (sorveglianza del mercato) è effettuato:
 
-a.
-
-per i prodotti immunobiologici destinati all’uomo, secondo l’ordinanza del
-23 agosto 198930 concernente i prodotti immunobiologici;
-
+a.32 per i medicamenti, secondo la legge federale del 15 dicembre 200033 sugli
+agenti terapeutici;
 b.
 
 per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre
-199231 sulle derrate alimentari;
+199234 sulle derrate alimentari;
 
-c.32 per il materiale di moltiplicazione vegetale destinato a un impiego esclusivo
-nell’economia forestale, secondo l’ordinanza del 30 novembre 199233 sulle
+c.35 per il materiale di moltiplicazione vegetale destinato a un impiego esclusivo
+nell’economia forestale, secondo l’ordinanza del 30 novembre 199236 sulle
 foreste;
 
-30
-31
 32
 33
 34
@@ -1025,35 +1015,33 @@ foreste;
 36
 37
 38
+39
+40
 
 14
 
 d.
 
 per il materiale di moltiplicazione vegetale destinato a tutti gli altri impieghi,
-secondo l’ordinanza del 7 dicembre 199834 sulle sementi;
+secondo l’ordinanza del 7 dicembre 199837 sulle sementi;
 
 e.
 
-per i prodotti per il trattamento delle piante che contengono organismi geneticamente modificati, secondo l’ordinanza del 23 giugno 199935 sui prodotti
+per i prodotti per il trattamento delle piante che contengono organismi geneticamente modificati, secondo l’ordinanza del 23 giugno 199938 sui prodotti
 fitosanitari;
 
 f.
 
-per i concimi, secondo l’ordinanza del 26 gennaio 199436 sui concimi;
+per i concimi, secondo l’ordinanza del 26 gennaio 199439 sui concimi;
 
 g.
 
-per gli alimenti per animali, secondo l’ordinanza del 26 maggio 199937 sugli
+per gli alimenti per animali, secondo l’ordinanza del 26 maggio 199940 sugli
 alimenti per animali;
 
-h.
-
-per i prodotti immunobiologici impiegati nel settore veterinario, secondo
-l’ordinanza del 27 giugno 199538 concernente i prodotti immunobiologici
-per uso veterinario;
-
-RS 812.111
+Nuovo testo giusta il n. II 9 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
+RS 812. 21
 RS 817.0
 Nuovo testo giusta l’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
 in vigore dal 1° lug. 2001 (RS 916.20).
@@ -1063,14 +1051,15 @@ RS 916.161
 [RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5. RU 2001 522 art. 33]. Vedi ora l’O del
 10 gen. 2001 sui concimi (RS 916.171).
 RS 916.307
-RS 916.445.2
 
 Emissione deliberata nell’ambiente
 
 814.911
 
-i.39 per l’importazione di organismi nocivi non geneticamente modificati e non
-particolarmente pericolosi per le colture agricole e dell’orticoltura produttrice, secondo l’ordinanza del 28 febbraio 200140 sulla protezione dei vegetali.
+h.41 per i medicamenti immunobiologici per uso veterinario, secondo la legge
+sugli agenti terapeutici;
+i.42 per l’importazione di organismi nocivi non geneticamente modificati e non
+particolarmente pericolosi per le colture agricole e dell’orticoltura produttrice, secondo l’ordinanza del 28 febbraio 200143 sulla protezione dei vegetali.
 2 L’autorità competente informa l’UFAFP e l’UFSP riguardo alle decisioni da essa
 emanate, se si rifanno alle norme della presente ordinanza.
 
@@ -1123,10 +1112,12 @@ messi gratuitamente a disposizione delle autorità competenti.
 
 nanza, il responsabile deve assumersi le spese del controllo. L’autorità incaricata del
 controllo provvede a inoltrargli direttamente la fattura.
+41
+42
+43
 
-39
-40
-
+Nuovo testo giusta il n. II 9 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
 Introdotta dall’art. 51 n. 2 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore
 dal 1° lug. 2001 (RS 916.20).
 RS 916.20
@@ -1283,9 +1274,9 @@ Obbligo di pagare emolumenti
 1 Chi chiede una prestazione o una decisione dell’UFAFP giusta la presente ordi-
 
 nanza deve pagare un emolumento. Le spese sono calcolate a parte.
-2 Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ne
-rispondono solidalmente.
+2 Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ne ri-
 
+spondono solidalmente.
 Art. 37
 
 Calcolo degli emolumenti
@@ -1324,13 +1315,13 @@ Spese
 Sono considerate spese i costi supplementari in relazione alla singola prestazione,
 segnatamente:
 
-41
+44
 
 18
 
 a.
 
-gli onorari versati in virtù dell’ordinanza del 12 dicembre 199641 sulle diarie
+gli onorari versati in virtù dell’ordinanza del 12 dicembre 199644 sulle diarie
 e indennità dei membri delle commissioni extraparlamentari;
 
 b.
@@ -1378,8 +1369,9 @@ Art. 40
 1 L’UFAFP può, se necessario, emanare direttive per l’esecuzione della presente or-
 
 dinanza, segnatamente in merito all’esecuzione e alla registrazione dei controlli autonomi nonché al contenuto e all’estensione dell’informazione degli acquirenti.
-Consulta previamente l’UFSP, l’UFV, l’UFAG, la CFSB e i Cantoni.
+Consulta previamente l’UFSP, l’UFV, l’UFAG, l’Istituto svizzero per gli agenti terapeutici, la CFSB e i Cantoni.45
 2 In collaborazione con l’UFSP, provvede affinché siano organizzate periodicamente
+
 manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
 Capitolo 4: Disposizioni finali
@@ -1400,6 +1392,11 @@ Art. 42
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1999.
+
+45
+
+Nuovo testo del per. giusta il n. II 9 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3294).
 
 19
 
@@ -1479,7 +1476,7 @@ Non necessitano di un’autorizzazione le emissioni sperimentali con microrganis
 non geneticamente modificati che sono patogeni per piante, funghi o licheni, se tali
 microrganismi:
 
-42
+46
 
 a.
 
@@ -1501,7 +1498,7 @@ piante, funghi o licheni contenuti nelle Liste rosse della Svizzera;
 e.
 
 non figurano nell’elenco giusta l’allegato 1 dell’ordinanza del 5 marzo
-196242 sulla protezione dei vegetali;
+196246 sulla protezione dei vegetali;
 
 f.
 
@@ -1946,9 +1943,9 @@ del tipo e dell’entità dell’utilizzazione nell’ambiente, in particolare d
 
 Determinazione delle misure di sicurezza necessarie
 
-1 Le misure necessarie a garantire la sicurezza dell’uomo e dell’ambiente devono
+1 Le misure necessarie a garantire la sicurezza dell’uomo e dell’ambiente devono es-
 
-essere determinate in base:
+sere determinate in base:
 a.
 
 al potenziale di danno constatato degli organismi;
@@ -1994,7 +1991,7 @@ Emissione deliberata nell’ambiente
 Allegato 5
 
 Modifica del diritto vigente
-1. L’ordinanza del 23 agosto 198943 concernente i prodotti immunobiologici è modificata come segue:
+1. L’ordinanza del 23 agosto 198947 concernente i prodotti immunobiologici è modificata come segue:
 Art. 12 cpv. 2 lett. m
 ...
 Art. 13 cpv. 1 lett. m
@@ -2003,21 +2000,21 @@ Art. 14 cpv. 1
 ...
 Art. 15 cpv. 1 bis
 ...
-2. L’ordinanza del 1° marzo 199544 sulle derrate alimentari è modificata come segue:
+2. L’ordinanza del 1° marzo 199548 sulle derrate alimentari è modificata come segue:
 Art. 15 cpv. 2–4
 ...
-3. L’ordinanza del 7 dicembre 199845 sulle sementi è modificata come segue:
+3. L’ordinanza del 7 dicembre 199849 sulle sementi è modificata come segue:
 Art. 9a
 ...
 Art. 9b
 ...
 Art. 17 cpv. 4 bis
 ...
-43
-44
-45
+47
+48
+49
 
-RS 812.111. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1989 1797, 1993 963, 1996 2342 art. 17, 1999 2748 all. n. 1. RU 2001 3294 n. I 1]
 RS 817.02. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 916.151. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
@@ -2027,17 +2024,17 @@ RS 916.151. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Protezione dell’equilibrio ecologico
 
-4. L’ordinanza del 23 giugno 199946 sui prodotti fitosanitari è modificata come segue:
+4. L’ordinanza del 23 giugno 199950 sui prodotti fitosanitari è modificata come segue:
 Art. 10 cpv. 2–4
 ...
-5. L’ordinanza del 26 gennaio 199447 sui concimi è modificata come segue:
+5. L’ordinanza del 26 gennaio 199451 sui concimi è modificata come segue:
 Art. 11 cpv. 1 lett. c e 3
 ...
 Art. 12a
 ...
 Art. 19 cpv. 1 bis
 ...
-6. L’ordinanza del 26 maggio 199948 sugli alimenti per animali è modificata come
+6. L’ordinanza del 26 maggio 199952 sugli alimenti per animali è modificata come
 segue:
 Art. 6 cpv. 2 lett. b e 4
 ...
@@ -2045,22 +2042,22 @@ Art. 17 cpv. 3
 ...
 Art. 18 cpv. 2
 ...
-7. L’ordinanza del 27 giugno 199549 concernente i prodotti immunobiologici per
+7. L’ordinanza del 27 giugno 199553 concernente i prodotti immunobiologici per
 uso veterinario è modificata come segue:
 Art. 11 cpv. 2 lett. l
 ...
 
-46
-47
-48
-49
+50
+51
+52
+53
 
 30
 
 RS 916.161. Le modificazioni qui appresso sono inserite nell’O menzionata.
 [RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5. RU 2001 522 art. 33].
 RS 916.307. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 916.445.2. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1989 1797, 1993 963, 1996 2342 art. 17, 1999 2748 all. n. 1. RU 2001 3294 n. I 1]
 
 Emissione deliberata nell’ambiente
 
