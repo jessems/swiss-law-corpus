@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG)"
 short: "VwVG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20010101-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.021
 
-vom 20. Dezember 1968 (Stand am 27. März 2001)
+vom 20. Dezember 1968 (Stand am 23. Januar 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 103 der Bundesverfassung1,2
@@ -51,11 +51,11 @@ andere Instanzen oder Organisationen ausserhalb der Bundesverwaltung, soweit sie
 
 AS 1969 737
 1
-[BS 1 3]. Der genannten Bestimmung entsprechen heute Art. 177 und 187 Abs. 1 Bst. d
-der BV vom 18. April 1999 (SR 101).
+[BS 1 3]. Der genannten Bestimmung entsprechen heute Art. 177 Abs. 3 und 187 Abs. 1
+Bst. d der BV vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Art. 40 Ziff. 1 des Bundespersonalgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 172.220.1).
+Fassung gemäss Ziff. I 1 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr.
+2001 (AS 2001 118 120; BBl 1999 7966).
 3
 BBl 1965 II 1348
 4
@@ -149,13 +149,13 @@ III. Ergänzende
 Bestimmungen
 
 Bestimmungen des Bundesrechts, die ein Verfahren eingehender regeln, finden Anwendung, soweit sie den Bestimmungen dieses Gesetzes nicht widersprechen.
-Art. 5
 
 B. Begriffe
 I. Verfügungen
 
 1 Als Verfügungen gelten Anordnungen der Behörden im Einzelfall,
 
+Art. 5
 die sich auf öffentliches Recht des Bundes stützen und zum Gegenstand haben:
 a.
 
@@ -1588,7 +1588,7 @@ Richter nach dem Bundesrecht über die Mitglieder ausserparlamentarischer Kommis
 
 4 Das Dienstverhältnis der vollamtlichen Richter bestimmt sich sinngemäss nach dem Bundesrecht über das Dienstverhältnis der Bundesbeamten, soweit dessen Anwendung die richterliche Unabhängigkeit
 nicht beeinträchtigen kann; der Bundesrat erlässt die nötigen Bestimmungen. Er kann ausserdem die Amtszeit und die Altersgrenze für die
-vollamtlichen und nebenamtlichen Richter vereinheitlichen.56
+vollamtlichen und nebenamtlichen Richter vereinheitlichen.
 
 50
 51
@@ -1599,7 +1599,6 @@ vollamtlichen und nebenamtlichen Richter vereinheitlichen.56
 
 54
 55
-56
 
 24
 
@@ -1620,9 +1619,7 @@ Eidgenössische Datenschutzkommission auf den 1. Juli 1993.
 Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
 Inkrafttreten für die Eidgenössische Datenschutzkommission: 1. Juli 1993 (siehe
-SR 173.110.01 Art. 2 Abs. 3).
-Siehe jedoch die für die SBB anwendbaren Bestimmungen am Schluss des vorliegenden
-Erlasses.
+SR 173.110.01 Art. 2 Abs. 3)
 
 172.021
 
@@ -1634,7 +1631,7 @@ Kommissionspräsidenten unterstellt.
 6 Der Bundesrat übt die administrative Aufsicht über die Geschäftsfüh-
 
 rung der Kommissionen aus; diese erstatten ihm über ihre Geschäftsführung alljährlich Bericht zuhanden der Bundesversammlung.
-Art. 71d57
+Art. 71d56
 3. Ausnahmen
 
 Die Artikel 71 b und 71 c finden keine Anwendung auf folgende
@@ -1669,18 +1666,18 @@ g.
 
 die Beschwerdeinstanz für die Verwaltungskostenentschädigung in der Arbeitslosenversicherung;
 
-h.58 die regionalen Rekurskommissionen für die Milchkontingentierung.
+h.57 die regionalen Rekurskommissionen für die Milchkontingentierung.
 Art. 72
 B. Bundesrat
 I. Als Beschwerdeinstanz
 1. Zulässigkeit
 der Beschwerde
-a. Im allgemeinen59
+a. Im allgemeinen58
+
+56
 
 57
-
 58
-59
 
 Die Beschwerde an den Bundesrat ist zulässig gegen Verfügungen:
 a.
@@ -1712,11 +1709,11 @@ Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 19
 
 Verwaltungsverfahren
 
-d.60 letzter kantonaler Instanzen.
-Art. 7361
+d.59 letzter kantonaler Instanzen.
+Art. 7360
 Art. 74
 2. Unzulässigkeit
-der Beschwerde62
+der Beschwerde61
 
 Die Beschwerde an den Bundesrat ist unzulässig gegen:
 a.
@@ -1734,7 +1731,7 @@ Verfügungen der eidgenössischen Rekurs- und Schiedskommissionen;
 
 d.
 
-...63
+...62
 
 e.
 
@@ -1742,7 +1739,7 @@ Verfügungen, die nach anderen Bundesgesetzen endgültig
 sind.
 
 Art. 75
-3. Instruktion der 1 Das Eidgenössische Justiz- und Polizeidepartement besorgt die InBeschwerde64
+3. Instruktion der 1 Das Eidgenössische Justiz- und Polizeidepartement besorgt die InBeschwerde63
 
 struktion der Beschwerde.
 
@@ -1754,11 +1751,11 @@ anderes Departement.
 
 bis zum Entscheid die dem Bundesrat als Beschwerdeinstanz zustehenden Befugnisse aus.
 
+59
 60
 61
 62
 63
-64
 
 26
 
@@ -1777,8 +1774,8 @@ Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 19
 
 Bundesgesetz
 
-Art. 7665
-4. Ausstand66
+Art. 7664
+4. Ausstand65
 
 1 Das Mitglied des Bundesrates, gegen dessen Departement sich die
 
@@ -1786,7 +1783,7 @@ Beschwerde richtet, tritt für den Entscheid des Bundesrates in den
 Ausstand.
 2 Sein Departement kann sich am Verfahren des Bundesrates wie ein
 
-Beschwerdeführer und ausserdem im Rahmen des Mitberichtsverfahrens nach Artikel 54 des Verwaltungsorganisationsgesetzes67 beteiligen.
+Beschwerdeführer und ausserdem im Rahmen des Mitberichtsverfahrens nach Artikel 54 des Verwaltungsorganisationsgesetzes66 beteiligen.
 3 Führt es im Mitberichtsverfahren neue tatsächliche oder rechtliche
 
 Vorbringen an, so sind der Beschwerdeführer, allfällige Gegenparteien
@@ -1797,11 +1794,11 @@ Verfahrensbe-
 
 Im übrigen finden die Artikel 45–70 Anwendung.
 
-stimmungen68
+stimmungen67
 
 Art. 78
 II. Als einzige
-oder erste Instanz69
+oder erste Instanz68
 
 1 Verfügt der Bundesrat als einzige oder als erste Instanz, so stellt ihm
 
@@ -1812,20 +1809,20 @@ stehen.
 3 Im übrigen finden die Artikel 7–43 Anwendung.
 
 Art. 79
-C. Bundesversammlung 70
+C. Bundesversammlung 69
 
+64
 65
 66
-67
 
+67
 68
 69
 70
-71
 
 1 Gegen Beschwerdeentscheide und Verfügungen ist die Beschwerde
 
-an die Bundesversammlung zulässig, wenn ein Bundesgesetz dies vorsieht.71
+an die Bundesversammlung zulässig, wenn ein Bundesgesetz dies vorsieht.70
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
@@ -1867,12 +1864,12 @@ von Bestimmungen
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 a.
 
-Artikel 23bis des Bundesgesetzes vom 26. März 191472 über
+Artikel 23bis des Bundesgesetzes vom 26. März 191471 über
 die Organisation der Bundesverwaltung;
 
 b.
 
-die Artikel 124–134, 158 und 164 des Bundesrechtspflegegesetzes73;
+die Artikel 124–134, 158 und 164 des Bundesrechtspflegegesetzes72;
 
 c.
 
@@ -1888,47 +1885,22 @@ Art. 82
 
 C. Inkrafttreten
 
-72
-73
-
-28
-
 Der Bundesrat bestimmt den Zeitpunkt, in dem dieses Gesetz in Kraft
 tritt.
 
-[BS 1 261. AS 1979 114 Art. 72 Bst. a]
-SR 173.110
-
-172.021
-
-Bundesgesetz
-
-Schlussbestimmung der Änderung vom 18. März 199474
+Schlussbestimmung der Änderung vom 18. März 199473
 Das neue Recht findet auf alle Beschwerden Anwendung, die nach
 dem Inkrafttreten der Änderung vom 18. März 1994 der Beschwerdeinstanz eingereicht werden.
-Datum des Inkrafttretens: 1. Oktober 196975
+Datum des Inkrafttretens: 1. Oktober 196974
 
-Ab 1. Januar 2001 für die SBB anwendbare Änderungen
-Art. 71c Abs. 4
-4 Die Richter werden für eine Amtsdauer von jeweils vier Jahren ge-
-
-wählt. Der Bundesrat regelt die Rechtsstellung der vollamtlichen
-Richter im Rahmen des Bundespersonalgesetzes vom 24. März 2000;
-er schützt dabei insbesondere die richterliche Unabhängigkeit.76
-
+71
+72
+73
 74
-75
-76
 
+28
+
+[BS 1 261. AS 1979 114 Art. 72 Bst. a]
+SR 173.110
 AS 1994 1634 Ziff. I 8.2; BBl 1993 IV 293
 BRB vom 10. Sept. 1969 (AS 1969 759)
-Fassung gemäss Art. 40 Ziff. 1 des Bundespersonalgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 172.220.1).
-
-29
-
-172.021
-
-30
-
-Verwaltungsverfahren
