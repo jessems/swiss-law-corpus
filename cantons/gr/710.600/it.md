@@ -1,0 +1,239 @@
+---
+jurisdiction: "GR"
+number: "710.600"
+title: "Reglement für die Ausrichtung von Beiträgen aus dem Landeslotteriefonds"
+lang: "it"
+version: "1998-01-01"
+source: "https://www.lexfind.ch/tolv/43486/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
+format: "pdf"
+---
+
+710.600 Regolamento concernente l'erogazione di sussidi dal Fondo della lotteria intercantonale (Regolamento
+sul Fondo della Lotteria, RFL)
+emanato dal Governo il 17 marzo 1998
+in virtù dell'Accordo intercantonale concernente l'esecuzione collettiva delle lotterie del 26 maggio 1937/17 gennaio
+1944/4 settembre 1976 nonché dell'art. 34bis della Legge sulla gestione finanziaria del Cantone dei Grigioni del 20
+marzo 1988 1
+I.
+Art.
+
+Disposizioni generali
+1
+
+Mezzi del fondo
+
+1 L'aliquota del Cantone dei Grigioni all'utile netto della lotteria intercantonale costituisce, unitamente agli interessi dal
+
+patrimonio del fondo e agli ulteriori redditi, il Fondo della lotteria intercantonale. Questo fondo è gestito quale
+finanziamento speciale ai sensi della legge sulla gestione finanziaria 2 .
+2 Il patrimonio del fondo rende un interesse relativo all'aliquota stabilita dal Dipartimento finanze e militare.
+
+Art.
+
+2
+
+Impiego dei fondi
+
+1 Le risorse del Fondo della lotteria intercantonale possono essere impiegate esclusivamente per scopi di pubblica utilità
+
+e di beneficenza.
+2 È escluso l'impiego delle risorse del Fondo per l'adempimento d'impegni di diritto pubblico.
+3 Sono a disposizione della promozione della cultura e della protezione della natura e del patrimonio culturale almeno
+
+due quinti ciascuna dell'aliquota annua dell'utile netto.
+Art.
+
+3
+
+Vigilanza, bilancio, versamento
+
+1 Il Fondo della lotteria intercantonale è soggetto alla vigilanza del Dipartimento dell'educazione, della cultura e della
+
+protezione dell'ambiente (Dipartimento) e all'alta vigilanza del Governo.
+2 Il Dipartimento è competente della stesura del bilancio preventivo e del controllo dell'effettivo del fondo nonché del
+
+pagamento dei contributi.
+Art.
+
+4
+
+Concessione di sussidi
+
+1 Non sussiste alcun diritto inalienabile alla concessione di sussidi dal Fondo della lotteria intercantonale.
+2 I sussidi si calcolano di regola sulla base delle possibilità finanziarie dei richiedenti e possono essere subordinati alle
+
+prestazioni dei comuni, di altre corporazioni di diritto pubblico e di istituzioni nonché a prestazioni proprie adeguate.
+Art.
+
+5
+
+Sussidi unici
+
+1 È esclusa l'erogazione di sussidi annui ricorrenti.
+2 I progetti che si estendono su più anni sono considerati unici se comportano una tematica uniforme e sono chiaramente
+
+limitati. Il sussidio totale è stabilito anticipatamente.
+Art.
+
+6
+
+Oneri, condizioni, limitazioni
+
+1 I sussidi possono essere legati a condizioni e subordinati all'adempimento di oneri e termini.
+2 Se manca una limitazione esplicita del termine, la garanzia vale al massimo per tre anni.
+
+Art.
+
+7
+
+Rifiuto, restituzione
+
+I sussidi vengono rifiutati o devono essere restituiti se:
+a.
+
+la domanda non corrisponde ai principi d'impiego del Fondo della lotteria intercantonale;
+
+b.
+
+il sussidio è stato ottenuto mediante indicazioni false o ingannevoli nella domanda;
+
+c.
+
+i richiedenti non soddisfano le condizioni e gli oneri;
+
+d.
+
+il sussidio non è stato impiegato per attività nell'ambito della domanda sottoposta.
+
+II.
+
+Domande
+
+Art.
+
+8
+
+Principi
+
+1 Le domande di sussidio devono essere sottoposte per iscritto al Governo o al dipartimento al momento competente
+
+prima della messa in opera di eventuali progetti e provvedimenti, unitamente alla documentazione necessaria.
+2 Per la messa a pubblico concorso possono essere fissati i termini per la presentazione di una domanda.
+3 Non sono considerate le domande presentate in ritardo.
+
+Art.
+
+9
+
+Documenti da allegare alla domanda
+
+1 Le domande di sussidio devono contenere in particolare:
+
+a.
+
+informazioni sui richiedenti;
+
+b.
+
+una esatta descrizione del progetto;
+
+c.
+
+un preventivo dei costi dettagliato nonché un piano di finanziamento con le indicazioni relative a tutti i sussidi di terzi
+secondo le aspettative e i sussidi già assicurati.
+
+2 Se la documentazione non è sufficiente per la valutazione della domanda, possono essere richieste ulteriori
+
+informazioni o documenti.
+III.
+
+Procedura
+
+Art.
+
+10
+
+Protezione della natura e del patrimonio culturale
+
+Per l'erogazione di sussidi a provvedimenti di protezione della natura e del patrimonio culturale fanno stato le
+disposizioni particolari giusta gli articoli 9 e 10 della Legge sulla promozione della natura e del patrimonio culturale nel
+Cantone dei Grigioni 3 nonché l'articolo 2 sgg. del Regolamento per l'erogazione di sussidi a provvedimenti della
+protezione della natura e del patrimonio culturale del 19 febbraio 1991 4 .
+Art.
+
+11
+
+Esame della domanda
+
+1 Il segretariato del Dipartimento esamina la completezza dei documenti allegati alla domanda nonché la conformità della
+
+domanda con i principi d'impiego del Fondo per la lotteria intercantonale.
+2 Esso può respingere una domanda se questa è incompleta o ovviamente non corrisponde ai principi d'impiego del
+
+Fondo. Su istanza del richiedente, il capo del Dipartimento decide in merito al rinvio della domanda.
+Art.
+
+12
+
+Decisione
+1. Operato culturale e scientifico
+
+Per quanto concerne la competenza nell'erogare i sussidi per i provvedimenti atti a mantenere e promuovere la cultura e
+le lingue, fanno stato le disposizioni della legge sulla promozione della cultura (LPCult) del 28 settembre 1997 5 nonché
+l'ordinanza concernente la legge sulla promozione della cultura (OLPCult) del 12 gennaio 1998 6 .
+Art.
+
+13
+
+2. Ulteriori sussidi
+
+1 Il Governo decide, su proposta del Dipartimento, in merito all'impiego delle ulteriori risorse dal Fondo della lotteria
+
+intercantonale.
+2 In singoli casi il Dipartimento può concedere sussidi fino a franchi 5 000.
+
+Art.
+
+14
+
+Versamento del sussidio
+
+1 Il sussidio è versato di regola dopo l'esecuzione del progetto in base ad un conteggio finale.
+2 Se le circostanze lo giustificano, su richiesta possono essere versati anticipatamente fino a due terzi del sussidio.
+
+IV.
+
+Disposizioni finali
+
+Art.
+
+15
+
+Entrata in vigore
+
+La regolamentazione entra in vigore con effetto retroattivo al 1° gennaio 1998.
+Note finali
+1
+
+Corretto: nonché art. 14 della legge sulla gestione finanziaria del Cantone dei Grigioni del 18 giu. 2004; CSC710.100
+
+2
+
+CSC 710.100
+
+3
+
+CSC 496.000
+
+4
+
+CSC 496.200
+
+5
+
+CSC 494.300
+
+6
+
+CSC 494.310
