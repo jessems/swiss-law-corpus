@@ -4,22 +4,20 @@ sr: "0.631.256.934.952"
 eli: "https://fedlex.data.admin.ch/eli/cc/49/1003_1028_"
 title: "Sentence arbitrale du 1<sup>er</sup> décembre 1933 concernant les importations en Suisse des produits des zones franches de la Haute-Savoie et du Pays de Gex"
 lang: "fr"
-version: "1933-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/1003_1028_/19331201/fr/xml/fedlex-data-admin-ch-eli-cc-49-1003_1028_-19331201-fr-xml-4.xml"
+version: "1962-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/1003_1028_/19620323/fr/xml/fedlex-data-admin-ch-eli-cc-49-1003_1028_-19620323-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.631.256.934.952
 
-<sup></sup>AS ..........
+<sup></sup>RS **11**120
 
 Texte original
 
 Sentence arbitrale[^1]<br>concernant les importations en Suisse<br>des produits des zones franches<br>de la Haute‑Savoie et du Pays de Gex
 
-du 1<sup>er</sup> décembre 1933
-
-(État le 1<sup>er</sup> décembre 1933)
+du 1<sup>er</sup> décembre 1933 (État le 23 mars 1962)
 
 I
 
@@ -223,8 +221,8 @@ arrêtent le Règlement et l’Annexe ci‑joints[^12] concernant les importatio
 
 Fait et signé le 1<sup>er</sup> décembre 1933, en trois exemplaires, dont deux seront Gouvernement français et au Gouvernement suisse.
 
-|  | Osten Undén<br>John Baldwin<br>J. Lopez Olivan<br>Staffan Söderblom |
-|---|---|
+| Osten Undén<br>John Baldwin<br>J. Lopez Olivan<br>Staffan Söderblom |
+|---|
 
 [^1]: Cet arbitrage a été institué, sur proposition de la Suisse devant la Cour permanente de justice internationale, afin de régler les échanges entre les zones franches et la Suisse (voir ci‑après la déclaration du gouvernement suisse).
 [^2]: RS 0.631.256.934.951
@@ -237,4 +235,4 @@ Fait et signé le 1<sup>er</sup> décembre 1933, en trois exemplaires, dont deux
 [^9]: RS 0.631.256.934.951
 [^10]: RS 0.631.256.934.953
 [^11]: RS 0.631.256.934.953
-[^12]: Ce règlement est publié au RS 0.631.256.934.953.
+[^12]: Ce règlement est publié au RS 0.631.256.934.953

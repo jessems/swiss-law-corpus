@@ -4,8 +4,8 @@ sr: "0.631.256.934.952"
 eli: "https://fedlex.data.admin.ch/eli/cc/49/1003_1028_"
 title: "Schiedsspruch vom 1. Dezember 1933 betreffend die Einfuhr der Erzeugnisse der Freizonen Hochsavoyens und der Landschaft Gex in die Schweiz"
 lang: "de"
-version: "1933-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/1003_1028_/19331201/de/xml/fedlex-data-admin-ch-eli-cc-49-1003_1028_-19331201-de-xml-2.xml"
+version: "1962-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/1003_1028_/19620323/de/xml/fedlex-data-admin-ch-eli-cc-49-1003_1028_-19620323-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,7 @@ format: "akn"
 
 Schiedsspruch<sup>[^2]</sup><br>betreffend die Einfuhr der Erzeugnisse<br>der Freizonen Hochsavoyens und der Landschaft Gex<br>in die Schweiz
 
-vom 1. Dezember 1933
-
-(Stand am 1. Dezember 1933)
+vom 1. Dezember 1933 (Stand am 23. März 1962)
 
 I
 
@@ -223,8 +221,8 @@ das beiliegende Reglement[^13] nebst Anlage für die Einfuhr der Erzeugnisse der
 
 So geschehen und unterzeichnet am 1. Dezember 1933, in drei Ausfertigungen, von denen je eine der französischen und der schweizerischen Regierung zuzustellen sind.
 
-|  | Osten Undén<br>John Baldwin<br>J. Lopez Olivan<br>Staffan Söderblom |
-|---|---|
+| Osten Undén<br>John Baldwin<br>J. Lopez Olivan<br>Staffan Söderblom |
+|---|
 
 [^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
 [^2]: Dieses Schiedsgericht wurde eingesetzt auf Vorschlag der schweizerischen Regierung vor dem Ständigen Internationalen Gerichtshof, um den Güteraustausch zwischen der Schweiz und den Freizonen zu regeln. Siehe die Erklärung des schweizerischen Rechtsvertreters hiernach.
