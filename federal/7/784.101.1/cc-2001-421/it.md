@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/421"
 title: "Ordinanza del 31 ottobre 2001 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/421/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-421-20031201-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/421/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-421-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+784.101.1
 Ordinanza
 sui servizi di telecomunicazione
-
-784.101.1
-
 (OST)
-del 31 ottobre 2001 (Stato 25 marzo 2003)
+del 31 ottobre 2001 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 3, 11 capoverso 1 e 2, 16 capoversi 2 e 3, 17
@@ -33,27 +31,21 @@ a.
 
 utenti: clienti che hanno concluso con un fornitore di servizi di telecomunicazione un contratto sull’utilizzo di tali servizi;
 
-b.
-
-linea affittata: offerta di capacità di trasmissione ai sensi della Direttiva del
-Consiglio del 5 giugno 1992 (92/44/CEE)2 sull’applicazione della fornitura
-di una rete aperta alle linee affittate;
-
+b.2 linee affittate: la fornitura di capacità di trasmissione trasparenti tra collegamenti punto–punto;
 c.3 accesso a flusso di bit ad alta velocità (Bitstream Access): lo stabilimento di
 comunicazioni ad alta velocità verso il cliente finale da parte del fornitore di
 servizi di telecomunicazione sottoposto all’obbligo d’interconnessione e il
 trasferimento delle comunicazioni al fornitore di servizi di telecomunicazione abilitato per la rivendita;
 d.4 accesso condiviso alla rete locale (Shared Line Access): la fornitura al fornitore di servizi di telecomunicazione abilitato dell’accesso alla rete locale del
-fornitore di servizi di telecomunicazione sottoposto all’obbligo d’interconnessione, che permetta l’uso di frequenze non vocali dello spettro di freRU 2001 2759
+fornitore di servizi di telecomunicazione sottoposto all’obbligo d’interconnessione, che permetta l’uso di frequenze non vocali dello spettro di frequenze disponibile sulla coppia elicoidale metallica; la rete locale continua
+ad essere impiegata dal fornitore di servizi di telecomunicazione sottoposto
+all’obbligo d’interconnessione per fornire il servizio telefonico;
+
+RU 2001 2759
 1
 RS 784.10
 2
-GU n. L 165 del 19.6.1992, p. 27, modificata dalla decisione della Commissione CE
-94/439 (GU n. L 181 del 15.7.1994), modificata dalla direttiva CE 97/51 del Parlamento
-europeo e del Consiglio del 6 ottobre 1997 (GU n. L 295 del 29.10.97, p. 23)
-e modificata dalla decisione della Commissione CE 98/80 del 7 gennaio 1998
-(GU n. L 14 del 20.1.1998, p 27). I testi di queste direttive sono ottenibili presso l’Ufficio
-federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4767).
 3
 Introdotta dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 4
@@ -65,9 +57,6 @@ Introdotta dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
 Telecomunicazioni
 
-quenze disponibile sulla coppia elicoidale metallica; la rete locale continua
-ad essere impiegata dal fornitore di servizi di telecomunicazione sottoposto
-all’obbligo d’interconnessione per fornire il servizio telefonico;
 e.5 accesso completamente disaggregato alla rete locale (Full Access): la fornitura al fornitore di servizi di telecomunicazione abilitato, che ne fa un uso
 esclusivo, dell’accesso alla rete locale da parte del fornitore di servizi di
 telecomunicazione sottoposto all’obbligo d’interconnessione.
@@ -111,13 +100,17 @@ Diritto di collegamento di un impianto terminale
 di telecomunicazione
 
 1 Il fornitore di servizi di telecomunicazione non può rifiutare per motivi tecnici il
+
 collegamento d’impianti terminali di telecomunicazione alle relative interfacce se
 tali impianti soddisfano le esigenze di cui all’articolo 7 dell’ordinanza del 14 giugno
 20026 sugli impianti di telecomunicazione (OIT).7
 2 L’Ufficio federale delle comunicazioni (Ufficio federale) può autorizzare un forni-
 
 tore di servizi di telecomunicazione a rifiutare o sopprimere il collegamento di un
-impianto terminale di telecomunicazione che soddisfa le esigenze di cui all’artico5
+impianto terminale di telecomunicazione che soddisfa le esigenze di cui all’articolo 7 OIT oppure a non fornire più alcun servizio a tale impianto, qualora vi sia il
+pericolo che quest’ultimo provochi danni gravi alla rete, interferenze radiotecniche o
+
+5
 6
 7
 
@@ -131,16 +124,13 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
 Ordinanza
 
-lo 7 OIT oppure a non fornire più alcun servizio a tale impianto, qualora vi sia il
-pericolo che quest’ultimo provochi danni gravi alla rete, interferenze radiotecniche o
 un effetto dannoso per la rete e il suo funzionamento. L’Ufficio federale può inoltre
 adottare altre misure appropriate.8
-3 In caso d’emergenza, un fornitore di servizi di telecomunicazione può immediata-
-
-mente scollegare un impianto di telecomunicazione dalla rete, se è necessario per la
+3 In caso d’emergenza, un fornitore di servizi di telecomunicazione può immediatamente scollegare un impianto di telecomunicazione dalla rete, se è necessario per la
 protezione di quest’ultima e se è possibile fornire gratuitamente e senza indugio
 un’alternativa all’utente. Il fornitore di servizi di telecomunicazione ne informa
 immediatamente l’Ufficio federale.
+
 Art. 5
 
 Interfacce delle reti di telecomunicazione
@@ -166,10 +156,9 @@ Utilizzo dello spettro delle radiofrequenze
 sione di servizi ai fornitori che utilizzano lo spettro delle radiofrequenze per fornire i
 loro servizi. In questo contesto si applicano le disposizioni tecniche dell’ordinanza
 del 6 ottobre 19979 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione.
-2 I fornitori devono provare che il rilascio della concessione non sopprime né pre-
-
-giudica considerevolmente una concorrenza efficace. Devono presentare il modo di
+2 I fornitori devono provare che il rilascio della concessione non sopprime né pregiudica considerevolmente una concorrenza efficace. Devono presentare il modo di
 ripartizione del loro capitale e le partecipazioni che detengono come pure, su richiesta, la pianificazione aziendale per l’intera durata della concessione.
+
 Art. 7
 
 Trattamento dei dati personali
@@ -179,8 +168,8 @@ Trattamento dei dati personali
 possono trattare dati personali per adempiere i loro compiti conformemente alla
 legislazione sulle telecomunicazioni.
 2 L’Ufficio federale fornisce su richiesta oppure pubblica i dati personali relativi ai
-
 concessionari e ad altri fornitori di servizi di telecomunicazione. I dati che possono
+essere forniti e pubblicati sono stabiliti conformemente ai principi di cui all’articolo 13 LTC.
 
 8
 9
@@ -194,9 +183,7 @@ RS 784.102.1
 
 Telecomunicazioni
 
-essere forniti e pubblicati sono stabiliti conformemente ai principi di cui all’articolo 13 LTC.
 3 L’Ufficio federale può permettere l’accesso a dati personali concernenti i fornitori
-
 di servizi di telecomunicazione mediante una procedura di richiamo. I dati ai quali si
 può accedere mediante una procedura di richiamo sono stabiliti conformemente ai
 principi di cui all’articolo 13 capoverso 2 LTC.
@@ -216,6 +203,7 @@ Condizioni per il rilascio della concessione
 1 Il richiedente deve presentare all’Ufficio federale un progetto per i suoi servizi e
 
 per la sua pianificazione tecnica.
+
 2 La parte tecnica contiene indicazioni sul rispetto degli obblighi legali quali la por-
 
 tabilità dei numeri, la libera scelta del fornitore per le comunicazioni nazionali e
@@ -257,9 +245,9 @@ Rilascio della concessione
 offerte in base ai criteri contenuti e ponderati nella documentazione relativa alla
 pubblica gara.
 2 In caso di asta pubblica, il provento della vendita deve essere adeguato. L’autorità
-
 concedente può fissare a tale scopo un’offerta minima. Il limite inferiore dell’offerta
 minima corrisponde alla somma:
+
 a.
 
 delle tasse di concessione per l’intera durata della concessione, scontate del
@@ -298,9 +286,10 @@ Durata
 
 sponda all’abituale durata media per l’ammortamento dell’oggetto della concessione
 sul mercato e nel settore.
-2 Il concessionario deve chiedere per scritto all’autorità concedente il rinnovo della
-concessione almeno sei mesi prima della sua scadenza.
 
+2 Il concessionario deve chiedere per scritto all’autorità concedente il rinnovo della
+
+concessione almeno sei mesi prima della sua scadenza.
 10
 11
 12
@@ -328,15 +317,16 @@ Obblighi e prescrizioni tecniche
 
 1 Se, nonostante una domanda sufficiente, in una determinata regione non sono
 
-disponibili i tipi di linee affittate descritti nell’Allegato della Direttiva del Consiglio
-del 5 giugno 199215 (92/44/CEE), o se lo sono solo in parte, l’autorità concedente
-obbliga il concessionario dei servizi di telecomunicazione a offrirle nella sua regione, aggiungendo a posteriori quest’obbligo nella concessione. A tale proposito, essa
-tiene conto dell’infrastruttura esistente nella regione in questione e impone
-quest’obbligo al concessionario più adatto.
-2 La fornitura di linee affittate deve garantire la comunicazione punto a punto.
+disponibili i tipi di linee affittate descritti nell’Allegato della decisione del 24 luglio
+200315 della Commissione delle Comunità europee o se lo sono solo in parte,
+l’autorità concedente obbliga il concessionario a offrirle nella sua regione, aggiungendo a posteriori quest’obbligo nella concessione. A tale proposito, essa tiene conto
+dell’infrastruttura esistente nella regione in questione e impone quest’obbligo al
+concessionario più adatto.16
+2 ... 17
 3 Se una determinata regione non è servita da nessun concessionario, l’autorità con-
 
 cedente obbliga il concessionario più adatto e con l’infrastruttura più vicina a servirla.
+
 4 L’Ufficio federale stabilisce le prescrizioni tecniche per le interfacce e la qualità
 
 dei servizi.
@@ -349,9 +339,7 @@ Rendiconto e tariffe
 separatamente dagli altri settori d’attività. Le tariffe vanno stabilite in funzione dei
 costi (art. 12 LTC). Il sistema di fatturazione dei costi si basa sui principi stabiliti per
 l’interconnessione.
-2 Le tariffe e le condizioni di consegna devono essere comunicate all’autorità conce-
-
-dente. L’Ufficio federale può pubblicarle conformemente all’articolo 13 LTC.
+2 Le tariffe e le condizioni di consegna devono essere comunicate all’autorità concedente. L’Ufficio federale può pubblicarle conformemente all’articolo 13 LTC.
 
 Capitolo 2: Servizio universale
 Sezione 1: Concessione per il servizio universale
@@ -362,34 +350,35 @@ Rilascio della concessione
 1 Le concessioni per il servizio universale sono sempre attribuite in base a un con-
 
 corso fondato su determinati criteri.
+
 2 Il richiedente di una concessione per il servizio universale deve allegare al suo
 
 progetto la pianificazione aziendale per l’intera durata della concessione indicando
 una stima dei prezzi e degli investimenti previsti.
 
+3 La concessione per il servizio universale è rilasciata al candidato che non chiede
+
+contributi d’investimento e soddisfa al meglio i criteri di selezione.
+
 15
+16
+17
 
 6
 
-GU n. L 165 del 19.6.1992, p. 27, modificato dalla decisione della Commissione CE
-94/439 (GU n. L 181 del 15.7.1994), modificata dalla direttiva CE 97/51 del Parlamento
-europeo e del Consiglio del 6 ottobre 1997 (GU n. L 295 del 29.10.97, p. 23)
-e modificata dalla decisione della Commissione CE 98/80 del 7 gennaio 1998
-(GU n. L 14 del 20.1.1998, p. 27). I testi di queste direttive sono ottenibili presso
-l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
+GU L 186/43 del 25.7.2003, p. 43
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4767).
+Abrogato dal n. I dell'O del 5 dic. 2003 (RU 2003 4767).
 
 784.101.1
 
 Ordinanza
 
-3 La concessione per il servizio universale è rilasciata al candidato che non chiede
-
-contributi d’investimento e soddisfa al meglio i criteri di selezione.
 4 Se tutti i candidati chiedono un contributo d’investimento, si aggiudica la conces-
 
 sione colui la cui offerta presenta il rapporto più vantaggioso tra la prestazione fornita e i contributi d’investimento necessari.
-5 Se nessun candidato soddisfa i criteri selezione indicati nei documenti relativi alla
 
+5 Se nessun candidato soddisfa i criteri selezione indicati nei documenti relativi alla
 pubblica gara o se la pubblica gara si è svolta in condizioni non concorrenziali,
 segnatamente se vi è stata una sola candidatura, l’autorità concedente designa un
 concessionario che dovrà garantire il servizio universale e fissa l’importo dei contributi cui detto concessionario ha diritto per finanziare i costi non coperti del servizio
@@ -404,6 +393,7 @@ Contributo d’investimento
 1 Il contributo d’investimento serve esclusivamente a finanziare i costi non coperti
 
 del servizio universale.
+
 2 I costi non coperti corrispondono al costo totale netto del servizio universale. Il
 
 costo totale netto equivale alla differenza tra il costo netto sostenuto dall’azienda che
@@ -436,16 +426,19 @@ il metodo d’ammortamento tiene conto della durata di vita degli investimenti, 
 
 e.
 
-i proventi diretti e indiretti sono dedotti dai costi.16
+i proventi diretti e indiretti sono dedotti dai costi.18
 
 2 Il costo totale netto del servizio universale corrisponde alla somma dei costi netti
 
 calcolati separatamente per ogni prestazione, dedotti i benefici immateriali.
+
 3 I dati utilizzati per il calcolo devono aver un fondamento, ossia essere trasparenti e
 
 provenire da fonti sicure. A tale scopo, il candidato si attiene alle Raccomandazioni
 per la presentazione dei conti (RPC), alla norma contabile internazionale (IAS) o a
-16
+prescrizioni analoghe sulla presentazione dei conti, riconosciute sul piano internazionale.
+
+18
 
 RU 2001 3170
 
@@ -454,8 +447,6 @@ RU 2001 3170
 784.101.1
 
 Telecomunicazioni
-
-prescrizioni analoghe sulla presentazione dei conti, riconosciute sul piano internazionale.
 
 Sezione 2: Obblighi del concessionario del servizio universale
 Art. 19
@@ -504,14 +495,22 @@ f.
 servizio di trascrizione per audiolesi: messa a disposizione di un servizio di
 trascrizione per audiolesi, compresi i servizi d’emergenza, 24 ore su 24;
 
-g.17 elenco e servizio di commutazione per ipovedenti: accesso, sotto forma di
+g.19 elenco e servizio di commutazione per ipovedenti: accesso, sotto forma di
 servizio informazioni nelle tre lingue ufficiali, agli elenchi di tutti i fornitori
 di prestazioni del servizio universale in Svizzera e messa a disposizione di
 un servizio di commutazione per ipovedenti.
 2 L’Ufficio federale determina le specifiche che devono essere rispettate al punto
-terminale di rete; queste sono conformi alle norme internazionali armonizzate.
 
-17
+terminale di rete; queste sono conformi alle norme internazionali armonizzate.
+Art. 20
+
+Collegamento
+
+1 Il concessionario del servizio universale è tenuto a fornire all’interno dei locali
+
+abitativi o commerciali dell’utente tutte le prestazioni del servizio universale mediante un’interfaccia analogica su filo.
+
+19
 
 8
 
@@ -521,13 +520,6 @@ RU 2002 1728
 
 Ordinanza
 
-Art. 20
-
-Collegamento
-
-1 Il concessionario del servizio universale è tenuto a fornire all’interno dei locali
-
-abitativi o commerciali dell’utente tutte le prestazioni del servizio universale mediante un’interfaccia analogica su filo.
 2 Se l’utente lo richiede, il concessionario del servizio universale è tenuto a fornire
 
 all’interno dei locali abitativi o commerciali dell’utente tutte le prestazioni del servizio universale mediante un’interfaccia digitale su filo, ad esempio di tipo ISDN o
@@ -541,11 +533,11 @@ Punto d’entrata nell’edificio
 telecomunicazione necessari a fornire le prestazioni del servizio universale fino al
 punto d’entrata nell’edificio. Non è tenuto a fornire gli impianti domestici.
 2 Per la prima messa a disposizione degli impianti, il proprietario può scegliere dove
-
 situare il punto d’entrata nell’edificio.
 3 Per gli impianti già messi a disposizione, il concessionario non può esigere il cam-
 
 biamento del punto d’entrata nell’edificio.
+
 4 L’Ufficio federale emana delle prescrizioni tecniche relative al punto d’entrata
 
 nell’edificio.
@@ -558,6 +550,7 @@ Collegamenti al di fuori dei centri abitati
 provoca costi particolarmente elevati o se è particolarmente dispendioso garantire
 l’offerta del servizio universale, il committente può essere obbligato ad assumere
 una parte dei costi oppure può essere ridotta la gamma delle prestazioni.
+
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
 zioni (Dipartimento) disciplina i particolari.
@@ -568,49 +561,43 @@ Blocco delle comunicazioni uscenti
 1 Il concessionario del servizio universale deve offrire la possibilità di bloccare in
 
 modo permanente tutte le comunicazioni uscenti; può esigere il pagamento di un
-importo unico ragionevole soltanto per le spese di attivazione del blocco. Quest’importo non è esigibile se il blocco è richiesto alla conclusione del contratto.18
+importo unico ragionevole soltanto per le spese di attivazione del blocco. Quest’importo non è esigibile se il blocco è richiesto alla conclusione del contratto.20
 2 Per il ripristino di tutte le comunicazioni uscenti, il concessionario del servizio
 
 universale può chiedere il pagamento di un unico importo ragionevole destinato a
 coprire solo le spese generate dalla disattivazione del blocco.
-
-18
-
-RU 2001 3170
-
-9
-
-784.101.1
 Art. 24
-
-Telecomunicazioni
 
 Localizzazione dei telefoni pubblici
 
 1 L’autorità concedente definisce periodicamente per ogni comune il numero mini-
 
 mo di luoghi in cui deve essere installato almeno un telefono pubblico. Essa garantisce l’installazione di almeno un telefono pubblico in ogni comune politico. Per
-determinare il numero di luoghi obbligatori per comune, essa tiene conto segnatamente del numero di abitanti, della superficie e delle particolarità dei comuni politici.
+determinare il numero di luoghi obbligatori per comune, essa tiene conto segnata20
+
+RU 2001 3170
+
+9
+
+784.101.1
+
+Telecomunicazioni
+
+mente del numero di abitanti, della superficie e delle particolarità dei comuni politici.
 2 L’autorità concedente designa, su proposta congiunta del concessionario del servi-
 
-zio universale e dell’autorità comunale, i luoghi esatti cui il comune ha diritto.19
+zio universale e dell’autorità comunale, i luoghi esatti cui il comune ha diritto.21
+
 3 Se l’autorità comunale e il concessionario del servizio universale non giungono ad
 
-un accordo sui luoghi, l’autorità concedente decide in ultima istanza.20
+un accordo sui luoghi, l’autorità concedente decide in ultima istanza.22
 Art. 25
 
 Criteri qualitativi
 
 1 In una media annuale e in ogni parte della zona di concessione le prestazioni del
 
-servizio universale (art. 19 cpv. 1) sono valutate secondo i seguenti criteri qualitativi:21
-
-19
-20
-21
-
-10
-
+servizio universale (art. 19 cpv. 1) sono valutate secondo i seguenti criteri qualitativi:23
 a.
 
 per quanto concerne il collegamento:
@@ -642,6 +629,21 @@ per quanto concerne gli altri obblighi:
 2. il tempo di reazione dei servizi d’informazione,
 3. la proporzione dei telefoni pubblici funzionanti.
 
+2 L’Ufficio federale disciplina i particolari tecnici e stabilisce i valori mirati dei cri-
+
+teri qualitativi. Esso tiene conto della qualità e dei progressi tecnologici.24
+3 Il concessionario del servizio universale è tenuto a garantire all’autorità concedente
+
+l’accesso agli impianti affinché quest’ultima possa controllare il raggiungimento dei
+valori mirati dei criteri qualitativi.25
+21
+22
+23
+24
+
+10
+
+RU 2001 3170
 RU 2001 3170
 RU 2001 3170
 RU 2001 3170
@@ -650,17 +652,10 @@ RU 2001 3170
 
 Ordinanza
 
-2 L’Ufficio federale disciplina i particolari tecnici e stabilisce i valori mirati dei cri-
-
-teri qualitativi. Esso tiene conto della qualità e dei progressi tecnologici.22
-3 Il concessionario del servizio universale è tenuto a garantire all’autorità concedente
-
-l’accesso agli impianti affinché quest’ultima possa controllare il raggiungimento dei
-valori mirati dei criteri qualitativi.23
 4 L’autorità concedente può avvalersi di un perito indipendente per controllare il
-raggiungimento dei valori mirati dei criteri qualitativi. I risultati di questa perizia
-possono essere pubblicati.24
 
+raggiungimento dei valori mirati dei criteri qualitativi. I risultati di questa perizia
+possono essere pubblicati.26
 Art. 26
 
 Limiti superiori dei prezzi
@@ -668,7 +663,7 @@ Limiti superiori dei prezzi
 1 Dal 1° maggio 2003 si applicano i seguenti limiti superiori dei prezzi (IVA inclu-
 
 sa):
-a.25 collegamento (art. 19 cpv. 1 lett. a):
+a.27 collegamento (art. 19 cpv. 1 lett. a):
 1. tassa unica di 40 franchi per la messa in servizio del collegamento,
 2. 23,45 franchi al mese mediante un’interfaccia analogica,
 3. 40 franchi al mese mediante un’interfaccia digitale;
@@ -699,31 +694,32 @@ lunedì di Pasqua, l’Ascensione, il lunedì di Pentecoste, il 1° agosto, il 2
 3 Le tariffe per le comunicazioni stabilite da telefoni pubblici devono essere uguali a
 
 quelle applicate a tutti gli altri utenti del servizio telefonico pubblico.
+3bis Se,
 
-22
-23
-24
+per l’utilizzo di un telefono pubblico, l’introduzione di un supplemento
+proporzionale alla durata della comunicazione non può essere realizzato dal punto di
+vista tecnico con un dispendio ragionevole, è esigibile un supplemento unico di
+50 centesimi (IVA inclusa).28
+4 Il concessionario del servizio universale notifica all’Ufficio federale tutti i cam-
+
+biamenti delle sue tariffe almeno 30 giorni prima della loro introduzione.
+
 25
+26
+27
+28
 
 RU 2001 3170
 RU 2001 3170
 RU 2001 3170
-RU 2001 3170
+Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
 11
 
 784.101.1
+Art. 27
 
 Telecomunicazioni
-
-3bis Se, per l’utilizzo di un telefono pubblico, l’introduzione di un supplemento
-proporzionale alla durata della comunicazione non può essere realizzato dal punto di
-vista tecnico con un dispendio ragionevole, è esigibile un supplemento unico di
-50 centesimi (IVA inclusa).26
-4 Il concessionario del servizio universale notifica all’Ufficio federale tutti i cam-
-
-biamenti delle sue tariffe almeno 30 giorni prima della loro introduzione.
-Art. 27
 
 Fatture non pagate e cauzione
 
@@ -732,6 +728,7 @@ Fatture non pagate e cauzione
 fornite nell’ambito della concessione per il servizio universale, il concessionario del
 servizio universale è tenuto a inviargli un richiamo indicando le misure cui l’utente
 si espone.
+
 2 In caso di contestazione fondata della fattura o se la fattura non riguarda le presta-
 
 zioni fornite nell’ambito della concessione per il servizio universale, il concessionario del servizio universale non è autorizzato a bloccare il collegamento o a rescindere il contratto prima di aver composto la controversia.
@@ -752,23 +749,16 @@ Chiamate d’emergenza
 tito da ogni collegamento telefonico, compresi i telefoni pubblici. L’accesso ai
 numeri 112, 117, 118 e 144 deve essere gratuito e possibile senza l’uso di mezzi di
 pagamento (monete o carte). Per i numeri 143 e 147 si può riscuotere una tassa forfetaria di 20 centesimi e il supplemento di cui all’articolo 26 capoverso 1 lettera c.
+
 2 I fornitori di servizi di telecomunicazione mobili via satellite che dipendono dal
+
 servizio universale ai quali l’Unione internazionale delle telecomunicazioni ha attribuito elementi d’indirizzo devono solo garantire l’accesso gratuito al numero 112.
+
 3 Nella misura in cui la tecnica scelta lo permetta, deve essere garantita online la
 
 possibilità di localizzare chi chiama i numeri 112, 117, 118 e 144. Questo vale anche
 per gli utenti che hanno rinunciato all’iscrizione negli elenchi pubblici (art. 21 cpv. 3
 LTC). Su richiesta, l’Ufficio federale può designare altri numeri destinati esclusivamente a servizi d’emergenza (polizia, pompieri, autoambulanze e servizi di salvataggio), per i quali la localizzazione di chi chiama deve essere garantita. Esso pubblica la lista di tali numeri.
-26
-
-12
-
-Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
-
-784.101.1
-
-Ordinanza
-
 4 Il concessionario del servizio universale fornisce, in collaborazione con gli altri
 
 fornitori di prestazioni del servizio universale e a favore delle centrali d’allarme, un
@@ -776,6 +766,12 @@ servizio che permetta di localizzare tutti gli utenti delle prestazioni del serv
 alle centrali d’allarme che non sono collegate al concessionario del servizio universale. La collaborazione tra quest’ultimo e gli altri fornitori di prestazioni del servizio
 universale è disciplinata secondo il principio del calcolo in funzione dei costi giusta
 l’articolo 45. Se vi sono più concessionari del servizio universale, l’autorità concedente può obbligare uno di essi a fornire il servizio di localizzazione.
+12
+
+784.101.1
+
+Ordinanza
+
 5 L’Ufficio federale può emanare prescrizioni sull’istradamento e sulla localizza-
 
 zione delle chiamate d’emergenza.
@@ -788,12 +784,36 @@ Elenchi
 fonico pubblico mediante un collegamento identificato da un numero E.164 è obbligato a tenere un elenco dei suoi utenti del servizio telefonico pubblico nella misura
 in cui questi ultimi abbiano acconsentito a figurare in quest’elenco (art. 21 cpv. 3
 LTC).
-2 L’iscrizione nell’elenco degli utenti del servizio telefonico pubblico comprende
+2 L’iscrizione nell’elenco degli utenti comprende almeno:
 
-almeno il nome e il cognome dell’utente o il nome della ditta, il suo indirizzo completo, la rubrica nella quale ha deciso di figurare, il suo numero E.164 e il simbolo
-che gli permette di segnalare che non desidera ricevere messaggi pubblicitari e che i
-dati che lo concernono non possono essere comunicati ai fini della pubblicità diretta
-(art. 65 cpv. 1);
+a.
+
+il nome e il cognome dell’utente o il nome della ditta;
+
+b.
+
+l’indirizzo completo;
+
+c.
+
+la rubrica nella quale ha deciso di figurare;
+
+d.
+
+il suo numero E.164;
+
+e.
+
+eventualmente il simbolo che gli permette di segnalare che non desidera
+ricevere messaggi pubblicitari e che i dati che lo concernono non possono
+essere comunicati ai fini della pubblicità diretta (art. 65 cpv. 1);
+
+f.
+
+nel caso di un numero di un servizio a valore aggiunto a pagamento:
+l’indicazione del prezzo conformemente all’articolo 13 capoverso 1bis
+dell’ordinanza dell’11 dicembre 197829 sull’indicazione dei prezzi.30
+
 3 Se non sussistono rischi di confusione con altre persone che figurano nell’elenco,
 
 gli utenti possono chiedere che il loro nome o il loro indirizzo siano iscritti gratuitamente nell’elenco in forma abbreviata.
@@ -810,13 +830,17 @@ nire, dietro pagamento e a chiunque lo richieda, sia l’accesso online a dati
 dell’elenco dei loro utenti sia il loro trasferimento in blocco con l’opzione
 d’aggiornamento perlomeno quotidiano.
 6 Allo scopo di adempiere i loro obblighi giusta i capoversi 1-5, i fornitori di servizi
-
 di telecomunicazione di cui al capoverso 1 possono avvalersi di terzi nell’ambito di
 una relazione contrattuale.
 7 Chi ha ottenuto i dati dell’elenco giusta il capoverso 5 deve rispettare l’integrità dei
 
 dati messi a disposizione dai fornitori di servizi di telecomunicazione; non può in
 alcun caso modificarne il contenuto.
+29
+30
+
+RS 942.211
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4767).
 
 13
 
@@ -836,11 +860,12 @@ Servizi per audiolesi e ipovedenti
 
 che i fornitori di prestazioni del servizio universale li offrano agli audiolesi e agli
 ipovedenti sia che forniscano a questi ultimi l’accesso a servizi di terzi.
+
 2 Il prezzo delle comunicazioni fatturate agli audiolesi e agli ipovedenti nell’ambito
 
 di questi servizi non deve essere discriminatorio rispetto alle tariffe applicate agli
 altri utenti.
-Art. 3127
+Art. 3131
 
 Blocco delle comunicazioni uscenti verso i servizi a valore aggiunto
 a tariffa maggiorata
@@ -850,9 +875,11 @@ a tariffa maggiorata
 possibilità di bloccare gratuitamente le comunicazioni uscenti verso tutti i servizi a
 valore aggiunto a tariffa maggiorata (numeri 090x) o soltanto verso i servizi a valore
 aggiunto a tariffa maggiorata a carattere erotico o pornografico (numeri 0906).
-2 I blocchi installati devono poter essere attivati e disattivati gratuitamente dagli
 
-utenti stessi mediante adeguate procedure.
+2 I blocchi installati devono poter essere attivati o disattivati dagli utenti in modo
+
+semplice e gratuito.32
+
 3 Alla conclusione del contratto e in seguito almeno una volta l’anno, i fornitori di
 
 servizi di telecomunicazione indicano ai loro utenti la possibilità di bloccare le
@@ -871,18 +898,21 @@ Determinazione dei contributi d’investimento
 1 Il costo totale netto è calcolato annualmente in base ai principi di cui all’arti-
 
 colo 18.
+
 2 Il costo previsionale deve essere presentato all’autorità concedente entro il 31 lu-
 
 glio dell’anno che precede quello per il quale viene compilato il bilancio. Durante i
 primi due anni della concessione, il costo previsionale è precisato direttamente nella
 pubblica gara.
 
-27
+31
+32
 
 14
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° dic. 2003
 (RU 2003 544).
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4767).
 
 784.101.1
 
@@ -896,6 +926,7 @@ la fine dell’anno. Il concessionario del servizio universale è tenuto a forni
 essere compensate, le differenze tra il costo previsionale e il costo effettivo devono
 essere giustificate con motivi validi.
 5 Il concessionario anticipa l’importo del contributo annuo. L’anticipo è rimunerato
+
 al tasso di mercato.
 6
 
@@ -914,7 +945,6 @@ amministrative relative alla determinazione della cifra d’affari.
 indicazioni relative alla cifra d’affari dell’anno precedente entro il 31 gennaio, la
 prima volta nel 2004.
 3 Se un concessionario non fornisce i dati necessari a calcolare la tassa, l’Ufficio
-
 fissa l’importo basandosi sulla cifra d’affari totale soggetta all’imposta sul valore
 aggiunto.
 4 L’Ufficio federale può prevedere un sistema di controllo esterno per verificare
@@ -927,9 +957,11 @@ Gestione del meccanismo di finanziamento
 1 L’Ufficio federale gestisce il meccanismo di finanziamento. A tal fine, può ema-
 
 nare prescrizioni tecniche e amministrative.
+
 2 L’Ufficio federale pubblica periodicamente un rapporto sul finanziamento del ser-
 
 vizio universale.
+
 3 Le spese per la gestione del meccanismo di finanziamento sono coperte dalle tasse
 
 di concessione per servizi di telecomunicazione.
@@ -952,10 +984,10 @@ pregiudizio provvisorio per l’impiego cui il fondo in questione è destinato.
 Telecomunicazioni
 
 2 I proprietari possono chiedere al concessionario che si informi presso altre aziende
-
 sui progetti di costruzione previsti sul e nel fondo nell’uso comune. Stabiliscono
 quali aziende debbano fornire tali accertamenti. I concessionari possono chiedere tali
 informazioni ad altre aziende; queste devono rispondere entro quattro settimane.
+
 Art. 37
 
 Spostamento di linee e telefoni pubblici
@@ -965,6 +997,7 @@ Spostamento di linee e telefoni pubblici
 spostamento di linee e telefoni pubblici, indicandone i motivi. Il concessionario è
 tenuto a pronunciarsi in merito alle modalità di spostamento, ai costi e all’assunzione di questi ultimi. Se non si giunge ad alcun accordo sullo spostamento e
 sulle sue modalità, il proprietario ordina lo spostamento tenendo conto delle indicazioni del concessionario.
+
 2 I costi dello spostamento sono di regola assunti dal concessionario. Tuttavia, il
 
 proprietario del fondo nell’uso comune vi partecipa in modo adeguato se:
@@ -997,10 +1030,11 @@ Fondi delle ferrovie
 1 L’articolo 35 LTC si applica per analogia anche al più breve attraversamento pos-
 
 sibile di fondi delle ferrovie da parte di linee di telecomunicazione.
+
 2 Il concessionario risarcisce i danni arrecati a una società ferroviaria dalla costru-
 
 zione o dalla manutenzione delle linee.
-Art. 38a28
+Art. 38a33
 
 Utilizzo di impianti stradali
 
@@ -1008,12 +1042,14 @@ Utilizzo di impianti stradali
 
 dove i concessionari posano le loro linee all’interno del perimetro dell’impianto
 stradale.
+
 2 Sempreché sia plausibile per il concessionario, i proprietari di cui al capoverso 1
 
 possono esigere che le loro infrastrutture disponibili siano utilizzate dietro pagamento di un’adeguata indennità. L’indennità non può superare i costi che il concessionario dovrebbe sostenere per la posa di una linea di sua proprietà.
+
 3 Sono salvi accordi contrari conclusi tra le parti sull’utilizzo dei fondi.
 
-28
+33
 
 16
 
@@ -1023,9 +1059,8 @@ Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
 Ordinanza
 
-4 L’articolo 37 capoverso 2 lettera a non si applica agli impianti stradali, ad eccezio-
+4 L’articolo 37 capoverso 2 lettera a non si applica agli impianti stradali, ad eccezione delle strade di accesso.
 
-ne delle strade di accesso.
 Art. 39
 
 Diritto di coutenza
@@ -1070,8 +1105,8 @@ a.
 generazione, terminazione e transito delle comunicazioni di tutte le prestazioni del servizio universale (Originating, Terminating Access and Tandem
 Service);
 
-abis.29 linee affittate;
-29
+abis.34 linee affittate;
+34
 
 Introdotta dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
@@ -1081,9 +1116,9 @@ Introdotta dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
 Telecomunicazioni
 
-ater.30 accesso a flusso di bit ad alta velocità (Bitstream Access);
-aquater. 31 accesso condiviso alla rete locale (Shared Line Access);
-aquinquies.32 accesso completamente disaggregato alla rete locale (FullAccess);
+ater.35 accesso a flusso di bit ad alta velocità (Bitstream Access);
+aquater. 36 accesso condiviso alla rete locale (Shared Line Access);
+aquinquies.37 accesso completamente disaggregato alla rete locale (FullAccess);
 b.
 
 accesso ad altre prestazioni per le quali il fornitore occupa una posizione
@@ -1131,9 +1166,9 @@ la descrizione completa delle interfacce d’interconnessione e dei protocolli
 di segnalazione utilizzati.
 
 2 Devono essere rese note in anticipo le modifiche di un’offerta che un fornitore in
-
 posizione dominante sul mercato prevede di effettuare nel corso dei successivi
 dodici mesi.
+
 Art. 45
 
 Formazione dei prezzi in funzione dei costi
@@ -1142,9 +1177,9 @@ Formazione dei prezzi in funzione dei costi
 
 a.
 
-30
-31
-32
+35
+36
+37
 
 18
 
@@ -1219,7 +1254,7 @@ Occorre rispettare i seguenti principi:
 
 Telecomunicazioni
 
-a.33 l’offerta di base (art. 43, fatto salvo il cpv. 1 lett. abis – aquinquies e b);
+a.38 l’offerta di base (art. 43, fatto salvo il cpv. 1 lett. abis – aquinquies e b);
 b.
 
 l’indicazione delle condizioni tecniche e commerciali nei confronti dei fornitori che chiedono l’interconnessione;
@@ -1259,12 +1294,10 @@ Confidenzialità delle informazioni
 
 informazioni sui negoziati per l’interconnessione sono confidenziali. Non
 devono essere trasmesse ad altre unità aziendali, filiali, aziende partner o ad altri.
-2 Le informazioni sugli utenti possono essere utilizzate solo nell’ambito dell’inter-
 
-connessione.
-3 L’obbligo di confidenzialità di cui al capoverso 1 non si applica né alla Commis-
+2 Le informazioni sugli utenti possono essere utilizzate solo nell’ambito dell’interconnessione.
+3 L’obbligo di confidenzialità di cui al capoverso 1 non si applica né alla Commissione né all’Ufficio federale.
 
-sione né all’Ufficio federale.
 Art. 51
 
 Notifica dell’apertura dei negoziati
@@ -1278,14 +1311,16 @@ Obbligo di notifica
 1 Gli accordi d’interconnessione vanno comunicati integralmente all’Ufficio federale
 
 entro due settimane dalla loro firma; lo stesso vale per le modifiche o per le disdette.
+
 2 Se sommariamente riassunti, i segreti d’affari possono essere rivelati. Se il rias-
 
 sunto è incompleto, l’Ufficio federale può chiedere ulteriori informazioni.
+
 3 Le parti con domicilio o sede all’estero devono indicare un indirizzo di notifica in
 
 Svizzera.
 
-33
+38
 
 20
 
@@ -1357,12 +1392,11 @@ Decisione d’interconnessione
 1 Se la procedura di conciliazione fallisce, l’Ufficio federale presenta alla Commis-
 
 sione una proposta d’adozione di una decisione d’interconnessione.
-2 La Commissione fissa le condizioni d’interconnessione e stabilisce i prezzi. In caso
 
+2 La Commissione fissa le condizioni d’interconnessione e stabilisce i prezzi. In caso
 di capacità insufficienti, adotta le disposizioni necessarie nell’ambito della sua
 decisione.
 3 Se il fornitore obbligato a garantire l’interconnessione non può provare che rispetta
-
 il principio del calcolo in funzione dei costi secondo l’articolo 45, la Commissione
 decide in base a valori di confronto usuali sul mercato e nel settore.
 
@@ -1386,9 +1420,9 @@ Dati relativi al traffico e alla fattura
 
 1 I fornitori di servizi di telecomunicazione possono elaborare i dati personali degli
 
-utenti, se e fintantoché questo è necessario per stabilire le comunicazioni, per rilasciare informazioni sulla corrispondenza postale o sul traffico delle telecomunicazioni in virtù dell’articolo 5 capoverso 2 della legge federale del 6 ottobre 200034
+utenti, se e fintantoché questo è necessario per stabilire le comunicazioni, per rilasciare informazioni sulla corrispondenza postale o sul traffico delle telecomunicazioni in virtù dell’articolo 5 capoverso 2 della legge federale del 6 ottobre 200039
 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(LSCPT), nonché per ottenere la retribuzione dovuta per le loro prestazioni.35
+(LSCPT), nonché per ottenere la retribuzione dovuta per le loro prestazioni.40
 2 Finché sussiste la possibilità di contestare la fattura, gli utenti possono chiedere al
 
 fornitore di servizi di telecomunicazione che comunichi loro i seguenti dati, a condizione che siano utilizzati per l’allestimento della fattura:
@@ -1405,23 +1439,24 @@ c.
 
 la retribuzione dovuta per le singole comunicazioni.
 
-...36
-2ter In occasione della fatturazione i fornitori di servizi di telecomunicazione indica-
+2bis I dati di cui al capoverso 2 non possono essere comunicati per le chiamate effet-
 
-no in modo adeguato agli utenti la possibilità di consultare nel sito Internet
+tuate verso il numero 147.41
+
+2ter In occasione della fatturazione i fornitori di servizi di telecomunicazione indicano in modo adeguato agli utenti la possibilità di consultare nel sito Internet
 dell’Ufficio federale le informazioni relative ai titolari di numeri attribuiti individualmente che sottostanno al principio della trasparenza ai sensi dell’articolo 9
-dell’ordinanza del 6 ottobre 199737 concernente gli elementi d’indirizzo nel settore
-delle telecomunicazioni (ORAT).38
+dell’ordinanza del 6 ottobre 199742 concernente gli elementi d’indirizzo nel settore
+delle telecomunicazioni (ORAT).43
 3 Se un utente rende plausibile per scritto che il suo collegamento ha ricevuto comu-
 
 nicazioni abusive, il fornitore di servizi di telecomunicazione deve comunicargli, se
 disponibili, i seguenti dati:
 
-34
-35
-36
-37
-38
+39
+40
+41
+42
+43
 
 22
 
@@ -1436,7 +1471,7 @@ collegamenti sono state stabilite le comunicazioni.
 
 RS 780.1
 RU 2002 158
-Introdotto dal n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2004 (AS 2003 544).
+Introdotto dal n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2004 (RU 2003 544).
 RS 784.104
 Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 544).
 
@@ -1462,9 +1497,7 @@ numero sull’impianto chiamato.
 2 Devono parimenti offrire agli utenti chiamati la possibilità di rifiutare le chiamate
 
 in entrata di chi ha soppresso l’indicazione del numero chiamante.
-3 Alla conclusione del contratto d’abbonamento, i fornitori di servizi di telecomuni-
-
-cazione devono indicare esplicitamente ai loro utenti le possibilità di cui ai capoversi
+3 Alla conclusione del contratto d’abbonamento, i fornitori di servizi di telecomunicazione devono indicare esplicitamente ai loro utenti le possibilità di cui ai capoversi
 1 e 2.
 4 In ogni caso, essi devono garantire l’indicazione del numero chiamante per le
 
@@ -1530,6 +1563,7 @@ permettere all’utente di consultare l’intero elenco alla ricerca d’informa
 nali e alle prescrizioni dell’Ufficio federale; il fornitore di un simile elenco deve
 adottare i provvedimenti necessari per impedire che ne pervengano copie in Paesi in
 cui il livello di protezione dei dati personali non è comparabile a quello svizzero.
+
 4 Il fornitore di un elenco elettronico online deve adottare i provvedimenti tecnici e
 
 organizzativi adeguati per impedire che il contenuto di un’iscrizione o una di parte
@@ -1561,14 +1595,13 @@ la messa a disposizione di linee affittate.
 fornitori di servizi di telecomunicazione sottoposti alle condizioni di cui
 all’articolo 68 devono adottare a tal fine i necessari provvedimenti preparatori e
 garantire che la necessaria infrastruttura possa essere esercitata all’interno del Paese
-e in modo indipendente.39
+e in modo indipendente.44
 
 3 In caso di bisogno essi devono permettere la coutenza dei loro locali e dei loro
-
 impianti, nonché lo svolgimento di esercitazioni, nella misura in cui la gestione
 ordinaria dei loro servizi non ne risulti pregiudicata.
 
-39
+44
 
 24
 
@@ -1596,7 +1629,7 @@ salvataggio e di assistenza sanitaria;
 c.
 
 gli organi cui può essere affidato il compito di assistere le autorità civili
-secondo l’articolo 67 della legge federale del 3 febbraio 199540 sull’esercito
+secondo l’articolo 67 della legge federale del 3 febbraio 199545 sull’esercito
 e sull’amministrazione militare.
 
 Art. 68
@@ -1628,7 +1661,7 @@ zioni è fissata in via contrattuale con gli organi incaricati della preparazion
 trasmissione in situazioni straordinarie. Si prendono in considerazione i seguenti
 elementi di costo:
 
-40
+45
 
 a.
 
@@ -1682,15 +1715,17 @@ tato agli utenti che devono svolgere incarichi importanti in situazioni straordi
 
 delle telecomunicazioni in situazioni straordinarie per 36 ore al massimo. Ne informa immediatamente l’Ufficio federale.
 3 In caso di sovraccarico della loro rete, i fornitori di servizi di telecomunicazione
-
 possono limitare parzialmente il traffico per 36 ore al massimo.
+
 Art. 72
 
 Provvedimenti preparatori
 
-1 L’incaricato del Consiglio federale per la coordinazione della trasmissione nel-
+1 Gli organi per il coordinamento della telematica designati dal Consiglio federale
 
-l’ambito della difesa generale prepara i provvedimenti secondo l’articolo 71 capoverso 1 insieme ai fornitori di servizi di telecomunicazione.
+preparano i provvedimenti secondo l’articolo 71 capoverso 1 insieme ai fornitori di
+servizi di telecomunicazione.46
+
 2 La Confederazione sostiene i costi dei provvedimenti preparatori.
 
 Capitolo 7: Statistica ufficiale sulle telecomunicazioni
@@ -1705,7 +1740,11 @@ colare al fine di procedere alla valutazione della legislazione sulle telecomuni
 
 l’ambito del capoverso 1.
 
+46
+
 26
+
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4767).
 
 784.101.1
 
@@ -1713,7 +1752,7 @@ Ordinanza
 
 3 Collabora e coordina i suoi lavori statistici con l’Ufficio federale di statistica in
 
-applicazione dell’ordinanza del 30 giugno 199341 sull’organizzazione della statistica
+applicazione dell’ordinanza del 30 giugno 199347 sull’organizzazione della statistica
 federale.
 Art. 74
 
@@ -1780,7 +1819,7 @@ gli effettivi.
 
 stionari unici.
 
-41
+47
 
 RS 431.011
 
@@ -1807,6 +1846,7 @@ Utilizzo dei dati
 
 scopi, a meno che una legge federale autorizzi espressamente un’altra utilizzazione,
 la persona in questione vi abbia acconsentito per scritto o si tratti di valutare la legislazione sulle telecomunicazioni.
+
 2 I dati personali raccolti possono essere messi a disposizione di servizi pubblici o
 
 privati e di servizi statistici di organizzazioni internazionali che ne hanno bisogno
@@ -1854,6 +1894,7 @@ Diffusione dei risultati statistici
 1 L’Ufficio federale pubblica o rende accessibili mediante una procedura di richiamo
 
 i risultati statistici d’interesse pubblico. Esso può fornire, su richiesta e dietro pagamento, i risultati non pubblicati o non accessibili mediante una procedura di richiamo se nessun interesse pubblico o privato vi si oppone.
+
 28
 
 784.101.1
@@ -1864,6 +1905,7 @@ Ordinanza
 
 dere impossibile qualsiasi deduzione sulla situazione di una persona fisica o giuridica, a meno che i dati siano stati resi pubblici dalla persona in questione oppure che
 essa vi abbia acconsentito.
+
 3 L’utilizzazione o la riproduzione dei risultati di cui al capoverso 1 è libera a condi-
 
 zione d’indicarne la fonte. L’Ufficio federale può prevedere eccezioni.
@@ -1884,8 +1926,8 @@ Esecuzione
 
 1 L’Ufficio federale emana le necessarie prescrizioni amministrative e tecniche.
 2 Può concludere accordi internazionali dal contenuto tecnico o amministrativo che
-
 rientrano nel campo d’applicazione della presente ordinanza.
+
 Art. 82
 
 Partecipazione alle attività dell’Unione internazionale
@@ -1895,34 +1937,34 @@ delle telecomunicazioni (UIT)
 
 potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute»
 secondo l’Unione internazionale delle telecomunicazioni (art. 19 della Convenzione
-del 22 dic. 199242 dell’UIT).
+del 22 dic. 199248 dell’UIT).
+
 2 L’Ufficio federale può riconoscere la qualità di «membro dei Settori» (art. 19 della
 
 Convenzione UIT) agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se
 questi garantiscono di adempire le esigenze dell’Unione internazionale delle telecomunicazioni.
+
+48
+
+RS 0.784.02
+
+29
+
+784.101.1
+
+Telecomunicazioni
 
 Sezione 2: Abrogazione e modifica del diritto vigente
 Art. 83
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 6 ottobre 199743 sui servizi di telecomunicazione è abrogata.
-42
-43
-
-RS 0.784.02
-[RU 1997 2833, 2000 1044]
-
-29
-
-784.101.1
+L’ordinanza del 6 ottobre 199749 sui servizi di telecomunicazione è abrogata.
 Art. 84
-
-Telecomunicazioni
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 ottobre 199744 sulle tasse nel settore delle telecomunicazioni
+L’ordinanza del 6 ottobre 199750 sulle tasse nel settore delle telecomunicazioni
 (OTST) è modificata come segue:
 Art. 1 cpv. 2
 ...
@@ -1936,8 +1978,9 @@ Limiti superiori dei prezzi
 
 dei prezzi (imposta sul valore aggiunto inclusa):
 
-44
-45
+49
+50
+51
 
 30
 
@@ -1948,7 +1991,7 @@ collegamento (art. 19 cpv. 1 lett. a): 25,25 franchi al mese;
 b.
 
 comunicazioni all’interno dell’area con il medesimo prefisso conformemente
-al piano di numerazione E164/199845 (area locale): 10 centesimi per i
+al piano di numerazione E164/199851 (area locale): 10 centesimi per i
 seguenti intervalli di tempo interi o iniziati:
 1. dal lunedì al venerdì tra le ore 8 e le 17 (tariffa normale): 90 secondi,
 2. dal lunedì al venerdì tra le ore 6 e le 8, tra le ore 17 e le 22, nonché il
@@ -1970,17 +2013,18 @@ d.
 
 supplemento per l’utilizzo di un telefono pubblico: 50 centesimi;
 
-e.
-
-utilizzo del servizio di trascrizione (art. 19 cpv. 1 lett. f): alla tariffa della
-all’area più vantaggiosa.
-
+[RU 1997 2833, 2000 1044]
 RS 784.106. La modificazione qui appresso è stata inserita nel testo menzionato.
 RS 784.101.113, allegato 2 numero 1.
 
 784.101.1
 
 Ordinanza
+
+e.
+
+utilizzo del servizio di trascrizione (art. 19 cpv. 1 lett. f): alla tariffa della
+all’area più vantaggiosa.
 
 2 Dal 29 marzo 2002 al 31 dicembre 2002, si applicano i seguenti limiti superiori dei
 
@@ -2013,13 +2057,11 @@ sabato, la domenica e nei giorni festivi generali tra le ore 6 e le 22
 (tariffa ridotta): 180 secondi,
 3. dal lunedì alla domenica tra le ore 22 e le 6 (tariffa notturna): 360 secondi.
 
-Art. 86
+Art. 8652
 
-Aggiornamento dei dati degli elenchi
+Indicazione negli elenchi dei prezzi per servizi a valore aggiunto
 
-Entro il 1° ottobre 2002, i fornitori di servizi di telecomunicazione di cui all’articolo
-29 capoverso 1, devono offrire l’opzione d’aggiornamento perlomeno quotidiano dei
-dati degli elenchi come previsto all’articolo 29 capoverso 5.
+L’indicazione dei prezzi per servizi a valore aggiunto secondo l’articolo 29 capoverso 2 lettera f deve essere garantita dal 1° gennaio 2005.
 Art. 87
 
 Concessione per il servizio universale
@@ -2031,6 +2073,10 @@ l’articolo 85 della presente ordinanza.
 Sezione 4: Entrata in vigore
 Art. 88
 La presente ordinanza entra in vigore il 15 novembre 2001.
+
+52
+
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4767).
 
 31
 
