@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20020301-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul materiale bellico
 514.51
 
 (LMB)
-del 13 dicembre 1996 (Stato 19 febbraio 2002)
+del 13 dicembre 1996 (Stato 26 novembre 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 41 capoversi 2 e 3 nonché 64bis della Costituzione federale1;
@@ -30,7 +30,8 @@ Art. 1
 Scopo
 
 La legge ha per scopo la tutela degli obblighi internazionali nonché dei principi di
-politica estera della Svizzera mediante il controllo della fabbricazione e del trasferimento di materiale bellico e della relativa tecnologia; nel medesimo tempo deve poter essere mantenuta, in Svizzera, una capacità industriale adeguata alle esigenze
+politica estera della Svizzera mediante il controllo della fabbricazione e del trasferimento di materiale bellico e della relativa tecnologia; nel medesimo tempo deve
+poter essere mantenuta, in Svizzera, una capacità industriale adeguata alle esigenze
 della sua difesa nazionale.
 Art. 2
 
@@ -64,13 +65,13 @@ RU 1998 794
 [CS 1 3]. A queste disposizioni corrispondono gli art. 107 cpv. 2 e 123 della Cost. del
 18 apr. 1999 (RS 101)
 2
-A questa attribuzione di competenza corrisponde l’art. 54 cpv. 1 della Cost. del 18 apr.
-1999 (RS 101).
+A questa attribuzione di competenza corrisponde l’art. 54 cpv. 1 della Cost. del
+18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 4
 FF 1995 II 864
 
@@ -91,7 +92,8 @@ Art. 4
 Applicazione alle aziende d’armamento della Confederazione
 
 Le disposizioni relative all’autorizzazione di principio (art. 9-11) non si applicano
-alle aziende d’armamento della Confederazione.6 Le disposizioni relative alla mediazione (art. 15 e 16), all’importazione e all’esportazione (art. 17-19) e al trasferimento di beni immateriali o al conferimento di diritti sugli stessi beni (art. 20 e 21)
+alle aziende d’armamento della Confederazione.6 Le disposizioni relative alla
+mediazione (art. 15 e 16), all’importazione e all’esportazione (art. 17-19) e al trasferimento di beni immateriali o al conferimento di diritti sugli stessi beni (art. 20 e 21)
 non si applicano alle aziende d’armamento della Confederazione, qualora le loro
 operazioni siano in relazione con le acquisizioni di materiale bellico per l’esercito
 svizzero.
@@ -112,7 +114,6 @@ per l’istruzione al combattimento e che di regola non vengono utilizzate per
 scopi civili.
 
 2 Sono considerati materiale bellico anche le componenti e gli assemblaggi, anche
-
 parzialmente lavorati, qualora manifestamente non siano utilizzabili nella medesima
 versione anche per scopi civili.
 3 Il Consiglio federale designa il materiale bellico in un’ordinanza.
@@ -139,18 +140,19 @@ a.
 le attività intese a creare le condizioni necessarie alla conclusione di contratti che vertono sulla fabbricazione, l’offerta, l’acquisto o il trasferimento
 di materiale bellico, il trasferimento di beni immateriali, «know how» comNuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 
 Materiale bellico - LF
 
 514.51
 
-preso, o il conferimento di diritti sugli stessi beni in quanto concernano materiale bellico;
+preso, o il conferimento di diritti sugli stessi beni in quanto concernano
+materiale bellico;
 b.
 
 la conclusione di siffatti contratti, qualora le prestazioni siano fornite da terzi.
@@ -184,9 +186,11 @@ consentire agli organi competenti di distruggere armi ABC; oppure
 
 b.
 
-assicurare protezione contro gli effetti delle armi ABC o a combattere tali effetti.
+assicurare protezione contro gli effetti delle armi ABC o a combattere tali
+effetti.
 
-3 Il divieto s’applica anche agli atti commessi all’estero, indipendentemente dal diritto del luogo del reato, qualora:
+3 Il divieto s’applica anche agli atti commessi all’estero, indipendentemente dal
+diritto del luogo del reato, qualora:
 
 a.
 
@@ -255,7 +259,9 @@ all’esercito svizzero;
 
 c.
 
-fabbrica, commercia o procura a titolo di mediatore professionale a destinatari all’estero armi da fuoco portatili secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni e, a tale scopo, dispone di una patente di commercio di armi secondo la legislazione sulle armi;
+fabbrica, commercia o procura a titolo di mediatore professionale a destinatari all’estero armi da fuoco portatili secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni e, a tale scopo,
+dispone di una patente di commercio di armi secondo la legislazione sulle
+armi;
 
 d.
 
@@ -268,6 +274,13 @@ Condizioni
 
 1 L’autorizzazione di principio è rilasciata a persone fisiche o giuridiche:
 
+7
+8
+
+9
+
+4
+
 a.
 
 che offrono le necessarie garanzie di una gestione regolare degli affari, e
@@ -276,31 +289,24 @@ b.
 
 la cui attività prevista non lede gli interessi del Paese.
 
-2 Qualora il richiedente, per poter esercitare la sua attività, debba essere titolare an-
-
-che di un’autorizzazione conformemente alla legislazione federale o cantonale in
-7
-8
-
-9
-
-4
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999 (RU 1999
-1155 1156; FF 1998 489).
+Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999
+(RU 1999 1155 1156; FF 1998 489).
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 
 Materiale bellico - LF
 
 514.51
 
+2 Qualora il richiedente, per poter esercitare la sua attività, debba essere titolare
+
+anche di un’autorizzazione conformemente alla legislazione federale o cantonale in
 materia di armi, l’autorizzazione di principio è rilasciata a condizione che sia stata
 accordata l’autorizzazione giusta detta legislazione.
 Art. 11
@@ -314,14 +320,14 @@ essere vincolato a condizioni e oneri.
 2 Può essere revocata, in tutto o in parte, se non sono più adempiute le condizioni
 
 per il rilascio.
-3 Essa non sostituisce l’autorizzazione prescritta da altre disposizioni del diritto fe-
-
-derale o cantonale.
+3 Essa non sostituisce l’autorizzazione prescritta da altre disposizioni del diritto
+federale o cantonale.
 
 Capitolo 4: Autorizzazioni specifiche
 Sezione 1: Tipi d’autorizzazione
 Art. 12
-Per le attività sottoposte ad autorizzazione conformemente alla presente legge si distingue tra le seguenti autorizzazioni specifiche:
+Per le attività sottoposte ad autorizzazione conformemente alla presente legge si
+distingue tra le seguenti autorizzazioni specifiche:
 a.
 
 ...10
@@ -359,8 +365,8 @@ legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui b
 utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
 Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 
 5
 
@@ -381,7 +387,6 @@ Oggetto
 
 natario all’estero, senza gestire una propria officina di produzione di materiale bellico in Svizzera, deve essere titolare di un’autorizzazione di principio secondo l’articolo 9 e di un’autorizzazione specifica13 per ogni singolo caso.
 2 Il Consiglio federale può prevedere eccezioni per determinati Paesi.
-
 3 Chiunque, a titolo di mediatore professionale, procura a destinatari all’estero armi
 
 da fuoco portatili secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni, ottiene un’autorizzazione specifica solo se fornisce la
@@ -390,9 +395,9 @@ Art. 16
 
 Validità
 
-1 L’autorizzazione di mediazione può essere di durata limitata ed il rilascio può es-
+1 L’autorizzazione di mediazione può essere di durata limitata ed il rilascio può
 
-sere vincolato a condizioni e oneri.
+essere vincolato a condizioni e oneri.
 2 L’autorizzazione di mediazione può essere sospesa o revocata, qualora circostanze
 
 eccezionali lo esigano.
@@ -420,12 +425,12 @@ utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
 Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 
 Materiale bellico - LF
 
@@ -446,7 +451,6 @@ Validità
 
 condizioni e oneri.
 2 Qualora circostanze straordinarie lo richiedano, la patente di commercio può essere
-
 sospesa o revocata.
 
 Sezione 4: Autorizzazione d’importazione, d’esportazione e di transito
@@ -462,7 +466,6 @@ un’autorizzazione della Confederazione.
 svizzero, nonché per le forniture da un siffatto deposito verso l’estero.
 3 Il Consiglio federale disciplina il regime dell’autorizzazione e la procedura relativa
 al transito di materiale bellico nello spazio aereo.
-
 3bis Esso può prevedere per transiti da o verso determinati Paesi procedure agevolate
 
 per l’ottenimento dell’autorizzazione o eccezioni all’obbligo dell’autorizzazione.16
@@ -474,12 +477,12 @@ per l’ottenimento dell’autorizzazione o eccezioni all’obbligo dell’autor
 
 Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 
 7
 
@@ -513,7 +516,8 @@ niture ad un Governo estero o ad un’azienda che agisce per conto di quest’ul
 a condizione che tale Governo dichiari che il materiale non sarà riesportato (dichiarazione di non riesportazione).
 2 Si può rinunciare alla dichiarazione di non riesportazione per le componenti o gli
 
-assemblaggi di materiale bellico, qualora sia appurato che all’estero essi saranno integrati in un prodotto e non saranno riesportati senza modifiche, oppure qualora si
+assemblaggi di materiale bellico, qualora sia appurato che all’estero essi saranno
+integrati in un prodotto e non saranno riesportati senza modifiche, oppure qualora si
 tratti di parti staccate il cui valore, rispetto al materiale bellico finito, è trascurabile.
 Art. 19
 
@@ -543,16 +547,16 @@ diritti sugli stessi beni è sottoposta ad autorizzazione se il trasferimento o 
 
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
 
 Materiale bellico - LF
 
 514.51
 
 2 Non cadono sotto tale definizione in particolare i beni immateriali, «know how»
-
 compreso, che:
+
 a.
 
 sono necessari per la realizzazione di routine dell’impianto, la manutenzione, il controllo o la riparazione di materiale bellico la cui esportazione è
@@ -585,7 +589,8 @@ Art. 22
 Fabbricazione, attività di mediazione, esportazione e transito
 
 La fabbricazione, le attività di mediazione, l’esportazione e il transito di materiale
-bellico per destinatari all’estero sono permessi se non violano il diritto internazionale pubblico, non ledono i principi della politica estera svizzera e gli impegni internazionali da essa contratti.
+bellico per destinatari all’estero sono permessi se non violano il diritto internazionale pubblico, non ledono i principi della politica estera svizzera e gli impegni
+internazionali da essa contratti.
 Art. 23
 
 Esportazione di pezzi di ricambio
@@ -600,16 +605,16 @@ Importazione
 L’importazione di materiale bellico è permessa se non viola il diritto internazionale
 pubblico e non lede gli interessi del Paese.
 
-Sezione 7: Embargo
-Art. 25
-Il Consiglio federale può decidere, al fine di tener conto delle deliberazioni della
-Comunità internazionale, che non vengano rilasciate autorizzazioni per un determinato Paese o gruppo di Paesi.
-
 9
 
 514.51
 
 Equipaggiamento
+
+Sezione 7: Embargo
+Art. 2519
+L’autorizzazione è esclusa se sono state ordinate misure coercitive conformemente
+alla legge sugli embarghi del 22 marzo 200220.
 
 Capitolo 5: Controlli, procedure, emolumenti
 Art. 26
@@ -632,25 +637,35 @@ Art. 28
 
 Attribuzioni degli organi di controllo
 
-1 Gli organi di controllo sono autorizzati ad accedere, durante le ore normali di la-
+1 Gli organi di controllo sono autorizzati ad accedere, durante le ore normali di
 
-voro e senza preavviso, nei locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a prendere atto dei documenti utili. Sequestrano il materiale
+lavoro e senza preavviso, nei locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a prendere atto dei documenti utili. Sequestrano il materiale
 a carico. Sono fatte salve le prescrizioni più severe che si applicano se vi è sospetto
 di infrazioni.
-2 Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comu-
-
-nali, dagli organi d’inchiesta dell’Amministrazione delle dogane, come pure dalla
+2 Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comunali, dagli organi d’inchiesta dell’Amministrazione delle dogane, come pure dalla
 polizia federale.
 3 Gli organi di controllo possono, nel quadro degli obiettivi della presente legge,
-
 trattare dati personali. Tra i dati personali degni di particolare protezione, possono
 essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrativi o
 penali. Possono essere trattati ulteriori dati personali degni di particolare protezione,
 se indispensabili per la trattazione del singolo caso.
 4 Essi sono tenuti al segreto d’ufficio e adottano nel loro ambito tutte le precauzioni
-
 necessarie per evitare lo spionaggio economico.
+
+19
+20
+
+10
+
+Nuovo testo giusta l’art. 17 n. 1 della legge del 22 mar. 2002 sugli embarghi, in vigore
+dal 1° gen. 2003 (RS 946.231).
+RS 946.231
+
+Materiale bellico - LF
+
 Art. 29
+
+514.51
 
 Responsabilità e procedura
 
@@ -659,28 +674,17 @@ Responsabilità e procedura
 cedura. Il controllo alla frontiera è di competenza degli organi doganali.
 2 Decide in merito a domande che pongono una questione di principio o di portata
 
-politica. Per il resto valgono le disposizioni della legge sulla procedura amministrativa19.
-
-19
-
-10
-
-RS 172.021
-
-Materiale bellico - LF
-
-514.51
-
+politica. Per il resto valgono le disposizioni della legge sulla procedura amministrativa21.
 3 La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle
 
-disposizioni generali della procedura amministrativa federale.20
+disposizioni generali della procedura amministrativa federale.22
 Art. 30
 
 Ufficio centrale
 
-1 Il Consiglio federale designa un Ufficio centrale per la repressione delle attività il-
+1 Il Consiglio federale designa un Ufficio centrale per la repressione delle attività
 
-legali concernenti materiale bellico.
+illegali concernenti materiale bellico.
 2 L’Ufficio centrale collabora all’esecuzione e alla prevenzione dei reati ed esegue
 inchieste di polizia. Esso è autorizzato a trattare dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, nella misura e per
 il periodo richiesti dal suo mandato.
@@ -705,15 +709,28 @@ Inosservanza degli obblighi dell’autorizzazione e della dichiarazione
 
 1 Chiunque, intenzionalmente:
 
-20
-
 a.
+
+21
+22
 
 senza autorizzazione o contravvenendo alle condizioni o oneri stabiliti
 nell’autorizzazione fabbrica, importa, fa transitare, esporta, commercia o
 procura materiale bellico, oppure stipula contratti per il trasferimento di beni
 immateriali, «know how» compreso, che concernono materiale bellico o per
 il conferimento di diritti sugli stessi beni;
+
+RS 172.021
+Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
+FF 2000 2971).
+
+11
+
+514.51
+
+Equipaggiamento
 
 b.
 
@@ -729,17 +746,6 @@ d.
 
 fornisce, trasferisce o procura materiale bellico a un destinatario o a un luogo di destinazione diverso da quello menzionato nell’autorizzazione;
 
-Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
-
-11
-
-514.51
-
-Equipaggiamento
-
 e.
 
 trasferisce beni immateriali, «know how» compreso, o conferisce diritti sugli
@@ -752,15 +758,16 @@ partecipa al finanziamento di un traffico illecito di materiale bellico o svolge
 attività di mediazione per il finanziamento di un tale traffico
 
 è punito con la detenzione o con la multa fino a un milione di franchi.
-2 Nei casi gravi, la pena è della reclusione fino a dieci anni. In via accessoria può es-
-
-sere pronunciata la multa fino a cinque milioni di franchi.
+2 Nei casi gravi, la pena è della reclusione fino a dieci anni. In via accessoria può
+essere pronunciata la multa fino a cinque milioni di franchi.
 3 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
 
 della multa fino a 100 000 franchi.
-4 Ove si tratti di importazione o di transito non permessi, è parimenti punibile
-l’infrazione commessa all’estero.
+4 Ove si tratti di importazione o di transito non
 
+permessi, è parimenti punibile
+
+l’infrazione commessa all’estero.
 Art. 34
 
 Inosservanza del divieto di armi atomiche, biologiche e chimiche
@@ -776,7 +783,8 @@ ne dispone in altro modo;
 
 b.
 
-induce un terzo a commettere una delle infrazioni definite nella lettera a, oppure
+induce un terzo a commettere una delle infrazioni definite nella lettera a,
+oppure
 
 c.
 
@@ -787,9 +795,10 @@ favorisce una delle infrazioni definite nella lettera a,
 
 milioni di franchi.
 3 Se l’autore ha agito per negligenza, la pena è della detenzione fino a dodici mesi o
-
 della multa fino a 500 000 franchi.
 4 L’infrazione commessa all’estero è punibile, indipendentemente dal diritto del luogo di commissione, se:
+
+12
 
 a.
 
@@ -799,16 +808,17 @@ b.
 
 l’autore è cittadino svizzero o è domiciliato in Svizzera.
 
+Materiale bellico - LF
+
 Art. 35
+
+514.51
 
 Inosservanza del divieto di mine antiuomo
 
-1 Chiunque, intenzionalmente e senza poter far valere una deroga secondo l’articolo
+1 Chiunque, intenzionalmente e senza poter far valere una deroga secondo l’arti-
 
-8a capoverso 2:
-
-12
-
+colo 8a capoverso 2:
 a.
 
 sviluppa, fabbrica, procura, acquista, fornisce ad alcuno, importa, esporta, fa
@@ -822,17 +832,13 @@ c.
 
 favorisce una delle infrazioni definite nella lettera a,
 
-Materiale bellico - LF
-
-514.51
-
 è punito con la reclusione fino a dieci anni o con la detenzione.
 2 Con la pena privativa della libertà può essere pronunciata la multa fino a cinque
 
 milioni di franchi.
 3 Se l’autore ha agito per negligenza, la pena è della detenzione fino a dodici mesi o
-
 della multa fino a 500 000 franchi.
+
 Art. 36
 
 Contravvenzioni
@@ -842,7 +848,8 @@ Contravvenzioni
 a.
 
 rifiuta di fornire informazioni, documenti o l’accesso ai locali commerciali
-secondo gli articoli 27 e 28 capoverso 1 o fornisce false indicazioni in merito;
+secondo gli articoli 27 e 28 capoverso 1 o fornisce false indicazioni in
+merito;
 
 b.
 
@@ -861,14 +868,26 @@ Art. 37
 Infrazioni commesse nell’ambito della conduzione aziendale
 
 Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile
-l’articolo 6 della legge sul diritto penale amministrativo21.
+l’articolo 6 della legge sul diritto penale amministrativo23.
 Art. 38
 
 Confisca di materiale bellico
 
 Il giudice, indipendentemente dalla punibilità di una determinata persona, ordina la
-confisca del materiale bellico in questione se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale bellico confiscato come pure il prodotto eventuale della realizzazione sono devoluti alla Confederazione.
+confisca del materiale bellico in questione se e nella misura in cui non è data la
+garanzia di un ulteriore impiego conforme al diritto. Il materiale bellico confiscato
+come pure il prodotto eventuale della realizzazione sono devoluti alla Confederazione.
+23
+
+RS 313.0
+
+13
+
+514.51
+
 Art. 39
+
+Equipaggiamento
 
 Confisca di valori patrimoniali
 
@@ -877,20 +896,13 @@ Art. 40
 
 Giurisdizione, obbligo di denuncia
 
-1 Il perseguimento e il giudizio delle infrazioni soggiacciono alla giurisdizione pe-
+1 Il
 
-nale federale.
-21
+perseguimento e il giudizio delle infrazioni soggiacciono alla giurisdizione
+penale federale.
+2 Le autorità federali e cantonali preposte al rilascio delle autorizzazioni e al con-
 
-RS 313.0
-
-13
-
-514.51
-
-Equipaggiamento
-
-2 Le autorità federali e cantonali preposte al rilascio delle autorizzazioni e al controllo, gli organi di polizia cantonali e comunali, nonché le autorità doganali, sono
+trollo, gli organi di polizia cantonali e comunali, nonché le autorità doganali, sono
 tenuti a denunciare al Ministero pubblico della Confederazione le infrazioni alla
 presente legge che hanno accertato o di cui hanno avuto notizia nell’esercizio delle
 loro funzioni.
@@ -910,7 +922,8 @@ Assistenza amministrativa tra autorità svizzere ed estere
 1 Le autorità federali competenti in materia di esecuzione, di controllo, di preven-
 
 zione dei reati e di perseguimento penale possono collaborare con le autorità estere
-competenti nonché con organizzazioni e consessi internazionali e coordinare le indagini qualora:
+competenti nonché con organizzazioni e consessi internazionali e coordinare le
+indagini qualora:
 a.
 
 sia necessario all’applicazione della presente legge o di prescrizioni straniere
@@ -926,10 +939,14 @@ garantiscono una protezione dallo spionaggio economico.
 
 sessi internazionali la comunicazione dei dati necessari. A tale scopo, esse possono
 fornire loro dati concernenti:
+
+14
+
 a.
 
 la natura, la quantità, il luogo di destinazione e d’utilizzazione, l’impiego
-previsto nonché il destinatario della merce, delle componenti, dei beni immateriali, «know how» compreso, o dei diritti sugli stessi beni;
+previsto nonché il destinatario della merce, delle componenti, dei beni
+immateriali, «know how» compreso, o dei diritti sugli stessi beni;
 
 b.
 
@@ -940,13 +957,14 @@ c.
 
 le modalità finanziarie dell’operazione.
 
+Materiale bellico - LF
+
+514.51
+
 3 Se lo Stato estero accorda la reciprocità, le autorità federali di cui al capoverso 1
 
 possono, di propria iniziativa o su domanda, comunicare i dati secondo il capoverso
 2, a condizione che l’autorità estera assicuri che tali dati:
-
-14
-
 a.
 
 saranno trattati unicamente per scopi conformi alla presente legge e che
@@ -955,14 +973,14 @@ b.
 
 saranno utilizzati in un procedimento penale soltanto se ottenuti successivamente, secondo le disposizioni sull’assistenza giudiziaria internazionale.
 
-Materiale bellico - LF
-
-514.51
-
 4 Esse possono comunicare i dati anche a organizzazioni o a consessi internazionali
 
 alle condizioni previste al capoverso 3; in tal caso si può tuttavia rinunciare al requisito della reciprocità.
-5 Sono salve le disposizioni sull’assistenza giudiziaria internazionale in materia penale.
+5 Sono
+
+salve le disposizioni sull’assistenza giudiziaria internazionale in materia
+
+penale.
 
 Capitolo 8: Disposizioni finali
 Art. 43
@@ -970,24 +988,41 @@ Art. 43
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 ...22
+2 ...24
 
 Art. 44
 
 Diritto previgente: abrogazione
 
-La legge federale del 30 giugno 197223 sul materiale bellico è abrogata.
+La legge federale del 30 giugno 197225 sul materiale bellico è abrogata.
 Art. 45
 
 Modifica di altri atti legislativi
 
-Legge federale del 25 marzo 1977 sugli esplosivi24
+Legge federale del 25 marzo 1977 sugli esplosivi26
 Art. 9 cpv. 1
 ...
-
-Art. 40 cpv. 2-3
+Art. 40 cpv. 2–3
 Abrogati
+
+24
+
+25
+26
+
+Abrogato dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
+[RU 1973 113]
+RS 941.41. Le modificazioni qui appresso sono inserite nella LF menzionata.
+
+15
+
+514.51
+
 Art. 46
+
+Equipaggiamento
 
 Disposizioni transitorie
 
@@ -995,33 +1030,13 @@ Disposizioni transitorie
 
 sottoposte a permesso e che non sono state stipulate contrattualmente prima dell’entrata in vigore della presente legge, possono essere proseguite senza autorizzazione
 per un periodo transitorio di cinque anni a decorrere dall’entrata in vigore di
-quest’ultima. Sono salve le disposizioni della legge federale del 25 giugno 198225
+quest’ultima. Sono salve le disposizioni della legge federale del 25 giugno 198227
 sulle misure economiche esterne.
 2 I contratti relativi al trasferimento di beni immateriali, «know how» compreso, o al
 
 conferimento di diritti sugli stessi beni conclusi prima dell’entrata in vigore della
 presente legge non sono sottoposti ad autorizzazione secondo la presente legge.
-
-22
-
-23
-24
-25
-
-Abrogato dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
-[RU 1973 113]
-RS 941.41. Le modificazioni qui appresso sono inserite nella LF menzionata.
-RS 946.201
-
-15
-
-514.51
-
 Art. 47
-
-Equipaggiamento
 
 Referendum ed entrata in vigore
 
@@ -1030,12 +1045,14 @@ Referendum ed entrata in vigore
 una legislazione federale sugli armamenti, esso può derogare all’entrata in vigore di
 singole disposizioni.
 3 Il Consiglio federale disciplina il commercio di polvere da sparo destinata ad usi
-
 civili, fintanto che saranno entrate in vigore norme legislative specifiche.
-Data dell’entrata in vigore: 1° aprile 199826
 
-26
+Data dell’entrata in vigore: 1° aprile 199828
+
+27
+28
 
 16
 
+RS 946.201
 DCF del 25 feb. 1998 (RU 1998 806).
