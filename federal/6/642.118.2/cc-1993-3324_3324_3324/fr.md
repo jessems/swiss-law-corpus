@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 4 septembre 2001)
+du 19 octobre 1993 (Etat le 9 juillet 2002)
 
 Le Département fédéral des finances,
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
@@ -122,7 +122,8 @@ en tenant lieu.
 l’art. 1, al. 1:
 a.
 
-les indemnités en capital remplaçant des prestations périodiques, compte tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
+les indemnités en capital remplaçant des prestations périodiques, compte
+tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
 rente annuelle était versée au lieu de la prestation unique;
 
 b.
@@ -234,13 +235,13 @@ Art. 10
 
 Bénéficiaires de rentes domiciliés à l’étranger
 
-1 Selon les art. 95 et 96 LIFD, les rentes sont soumises à l’impôt à la source sous ré-
+1 Selon les art. 95 et 96 LIFD, les rentes sont soumises à l’impôt à la source sous
 
-serve des dispositions contraires des conventions de double imposition.
+réserve des dispositions contraires des conventions de double imposition.
 2 Si la retenue à la source n’a pas lieu parce que la compétence d’imposer appartient
+
 à l’autre Etat, le débiteur de la prestation imposable se fera confirmer par écrit que le
 domicile du bénéficiaire est à l’étranger et le vérifiera périodiquement.
-
 Art. 11
 
 Bénéficiaires de prestations en capital domiciliés à l’étranger
@@ -285,6 +286,12 @@ de perception (art. 88, al. 4, et 100, al. 3, LIFD) dont le taux et les modalit�
 fixés par les cantons, mais qui ne peut toutefois être inférieure à 2 % ni excéder 4 %
 du montant de l’impôt à la source perçu; son taux peut être échelonné en fonction de
 la nature et du montant des recettes imposables.
+Art. 13a5
+
+Obligation d’annoncer des employeurs
+
+Les employeurs qui engagent des ressortissants des Etats membres de la Communauté européenne (CE) et de l’Association européenne de libre échange (AELE) ont
+l’obligation de les annoncer à l’autorité fiscale compétente, dans les huit jours suivant le début de leur occupation, au moyen de la formule prévue à cet effet.
 Art. 14
 
 Compétence territoriale
@@ -324,8 +331,9 @@ nécessite des travaux disproportionnés, le décompte se fait sur une base forf
 2 L’Administration fédérale des contributions fixe cette part forfaitaire d’entente
 
 avec le canton et sur la base de critères de calcul uniformes.
-3 Conformément à l’art. 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
-pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
+5
+
+Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621).
 
 5
 
@@ -333,12 +341,16 @@ pour verser à la Confédération la part qui lui revient des montants qu’ils 
 
 Impôts
 
+3 Conformément à l’art. 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
+pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
+
 Section 4: Dispositions finales
 Art. 18
 
 Dispositions d’exécution
 
-Se fondant sur l’art. 102, al. 2, LIFD, l’Administration fédérale des contributions arrête les prescriptions nécessaires au prélèvement à la source correct et uniforme de
+Se fondant sur l’art. 102, al. 2, LIFD, l’Administration fédérale des contributions
+arrête les prescriptions nécessaires au prélèvement à la source correct et uniforme de
 l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet et
 les délais à respecter.
 Art. 19
@@ -353,7 +365,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1995.
 
 Imposition à la source
 
-Appendice5
+Appendice6
 
 1.
 
@@ -377,12 +389,12 @@ art. 36, 38 et 204 LIFD:
 – sur les
 – sur les
 
-25 000 Franken
-25 000 Franken
-25 000 Franken
-25 000 Franken
-25 000 Franken
-600 000 Franken
+25 000 francs
+25 000 francs suivants
+25 000 francs suivants
+25 000 francs suivants
+25 000 francs suivants
+600 000 francs suivants
 
 0,00 %
 0,25 %
@@ -395,7 +407,7 @@ L’impôt à la source sur les prestations en capital supérieures à 725 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
-5
+6
 
 L’impôt à la source n’est pas prélevé conformément à l’art. 12 OIS, lorsque
 les revenus bruts imposables sont inférieurs à:
