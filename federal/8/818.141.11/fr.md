@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire"
 lang: "fr"
-version: "1999-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/19990301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-19990301-fr-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20010201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,22 +14,23 @@ sur les déclarations de médecin et de laboratoire
 
 818.141.11
 
-du 13 janvier 1999 (Etat le 9 mars 1999)
+du 13 janvier 1999 (Etat le 13 février 2001)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 3, al. 3, de l’ordonnance du 13 janvier 1999 sur la déclaration1,
 arrête:
+
 Art. 1
 
 Objet
 
 1 La présente ordonnance détermine les observations sur les maladies transmissibles
 
-de l'homme que les médecins et les laboratoires sont tenus de déclarer. Elle fixe les
+de l’homme que les médecins et les laboratoires sont tenus de déclarer. Elle fixe les
 critères de déclaration, les délais de déclaration et les déclarations qui doivent permettre d’identifier les personnes en cause (annexe 1).
-2 Les médecins cantonaux et l’Office fédéral de la santé publique sont également tenus
+2 Les médecins cantonaux et l’Office fédéral de la santé publique sont également
+tenus de respecter les délais de déclaration mentionnés dans les annexes.
 
-de respecter les délais de déclaration mentionnés dans les annexes.
 Art. 2
 
 Déclarations initiales
@@ -44,8 +45,8 @@ Art. 4
 
 Déclarations complémentaires
 
-Les déclarations complémentaires que les médecins cantonaux demandent aux médecins après avoir reçu les déclarations initiales et les déclarations de laboratoire sont
-mentionnées dans l’annexe 4.
+Les déclarations complémentaires que les médecins cantonaux demandent aux médecins après avoir reçu les déclarations initiales et les déclarations de laboratoire
+sont mentionnées dans l’annexe 4.
 Art. 5
 
 Entrée en vigueur
@@ -63,150 +64,184 @@ RS 814.141.1
 
 Lutte contre les maladies
 
-Annexe 1
+Annexe 12
 (art. 1)
 
-Déclarations permettant d’identifier les personnes (état janvier 1999)
+Déclarations permettant d’identifier les personnes
+(état février 2001)
 Liste des déclarations pour lesquelles les médecins et les laboratoires sont tenus de
-toujours fournir des données permettant d’identifier la personne en cause.
+toujours fournir des données permettant d’identifier la personne en cause (nom et
+prénom de la personne).
 Déclaration initiale de médecin
 
 No a
 
 Déclaration de laboratoire
 
-No a
-
 – Méningite bactérienne
-– Diphthérie
+– Diphtérie
 – Epiglottite
-– Syndrome neurologique
 
 2
 3
 4
-5–7
-
-– Fièvres hémorragiques virales/
-fièvre jaune
-– Tuberculose
-– Maladie de Creutzfeldt-Jakob
-
-8
 
 – Neisseria meningitidis
 – Corynebacterium diphtheriae
 – Haemophilus influenzae
-– Clostridium botulinum
-– Virus de la poliomyélite
-– Virus de la rage
-– Virus de fièvres hémorragiques
 
 2
 3
 4
+
+– Suspicion clinique de
+botulisme
+poliomyélite
+rage
+
 5
 6
 7
+
+– Clostridium botulinum
+– Virus de la poliomyélite
+– Virus de la rage
+
+5
+6
+7
+
+– Fièvres hémorragiques virales/ fièvre jaune
+
 8
 
-– Mycobacterium tuberculosis
+– Fièvres hémorragiques virales
+
+8
+
+– Tuberculose
 
 14
 
+– Mycobacterium tuberculosis com- 14
+plexe
+
+– Maladie de CreutzfeldtJakob
+
+15
 – Virus de l’hépatite A
 – Virus de l’hépatite B
 – Virus de l’hépatite C
 – Salmonella
+
+a
+
+2
+
+2
+
+No
 
 23
 24
 25
 30
 
-a
-
-2
-
 Numéro de déclaration
 
-14
-15
+Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+2001 (RO 2001 285).
 
 Déclarations de médecin et de laboratoire
 
 818.141.11
-Annexe 2
+
+Annexe 23
 (art. 2)
 
-Déclaration initiale du médecin (état janvier 1999)
-Liste des observations que les médecins doivent déclarer de leur propre initiative aux
-médecins cantonaux.
+Déclaration initiale du médecin
+(état février 2001)
+Liste des observations que les médecins doivent déclarer de leur propre initiative
+aux médecins cantonaux.
 Observation
 
 No a
 
-Critères de déclaration
-
-IPb /DCc
+Critères de déclaration et compléments nécessaires
 
 A déclarer dans le délai d’un jour
 Poussée de cas
+
 1
-2 cas inattendus ou menaçants au même endroit, ev. DC
-même s’ils sont dus à des agents pathogènes non
-soumis à la déclaration; cas inattendus pour la saison, les personnes en cause, etc.
+
+2 cas inattendus (pour la saison, les
+personnes en cause, etc.) ou menaçants
+au même endroit, même s’ils sont dus
+à des agents pathogènes non soumis à
+la déclaration
+
 Méningite
-2
-triade fièvre, méningisme, polynucléaires dans le IP, DC
 bactérienne
-LCR
-Diphthérie
+
+2
+
+triade: 1. fièvre, 2. méningisme, 3.
+leucocytes polynucléaires dans le LCR
+
+Diphtérie
+
 3
+
 administration d’antitoxine
-IP, DC
+
 Epiglottite
+
 4
-triade fièvre, maux de gorge, stridor inspiratoire IP, DC
-(ne pas déclarer les cas de pseudocroup)
-Syndrome
-5–7 suspicion clinique de [5]botulisme,
-IP, DC
-neurologique
-[6]poliomyélite, [7]rage
-Fièvres hémorragi- 8
-fièvre depuis 3 semaines après un séjour dans
-IP, DC
-ques virales/fièvre
-une zone d’endémie, exclusion du paludisme mais
-jaune
-pétéchies ou signes évolutifs graves.
+
+triade: 1. fièvre, 2. maux de gorge, 3.
+stridor inspiratoire (ne pas déclarer les
+cas de pseudocroup)
+
+Suspicion clinique de 5–7
+
+[5]botulisme, [6] poliomyélite, [7]
+rage
+
+Fièvres hémorragiques 8
+virales/
+fièvre jaune
+
+triade: 1. fièvre depuis 3 semaines
+après un séjour dans une zone
+d’endémie, 2. exclusion du paludisme,
+3. pétéchies ou signes évolutifs graves.
+Indiquer le diagnostic et le pays où la
+personne a séjourné
+
 A déclarer dans le délai d’une semaine
 Sida
-11 test VIH positif et première maladie définissant le DC
-sidad, et chaque décès de sida
+
+11
+
+test VIH positif et première maladie
+définissant le sida d’après les critères
+européens, et chaque décès de sida
+
 Maladie de
-15 après examen neurologique à l’hôpital selon critè- IP, DC
 Creutzfeldt-Jakob
-res européense (ne pas attendre la confirmation
-histopathologique)
-Erythème migrant 16 s’étendant excentriquement, avec ou sans anamnèse de tique
-Réactions
-17 – réaction locale marquée (p. ex. abcès stérile)
-DC
-vaccinales
-– réaction systémique (p. ex.temp. >39,5°C,
-urticaire)
-– réaction organique (p.ex. névrite, arthrite,
-thrombopénie)
-– hospitalisation (urgence/prolongation)
-– dommage persistant ou décès.
-Paludisme
-12 fièvre et test positif (microscopie ou test rapide)
-DC
-Rougeole
-13 triade fièvre, exanthème maculopapuleux, conDC
-jonctivite
+
+15
+
+après examen neurologique à l’hôpital
+selon critères européens de MCJ sporadique: 1. démence progressive, 2.
+résultat EEG et 3. 2 signes cliniques
+sur 4
+
+3
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+2001 (RO 2001 285).
+
 3
 
 818.141.11
@@ -217,80 +252,101 @@ Observation
 
 No a
 
-Critères de déclaration
+Critères de déclaration et compléments nécessaires
 
-Syndrome
-neurologique
-Rubéole
+Erythème migrant
+
+16
+
+s’étendant excentriquement, avec ou
+sans anamnèse de tique
+
+Réactions
+vaccinales
+
+17
+
+indépendamment de l’examen d’une
+relation causale, il y a toujours lieu de
+déclarer les événements graves: 1. qui
+se manifestent en règle générale dans
+les 4 à 8 semaines après la vaccination
+et 2. qui sont le motif principal de la
+consultation et 3. que l’on ne peut attribuer de manière certaine à une autre
+cause
+en particulier, il y a lieu de déclarer les
+réactions locales marquées; les réactions systémiques (p. ex. fièvre
+>39,5°C, urticaire); les réactions organiques (p.ex. névrite, arthrite,
+thrombopénie); les réactions donnant
+lieu à une hospitalisation, à des dommages persistants ou au décès, ainsi
+que les événements mentionnés dans
+le Compendium suisse des médicaments (spécifier)
+
+Paludisme
+
+12
+
+fièvre et test positif
+(microscopie ou test rapide)
+
+Rougeole
+
+13
+
+triade: 1. fièvre, 2. exanthème maculopapuleux, 3. toux, rhinite ou conjonctivite
+
+Tétanos
 
 18
 
-suspicion clinique de tétanos
+diagnostic clinique
+
+Rubéole
 
 19
 
-manifestation clinique et confirmation par examen DC
-de laboratoire chez la femme enceinte ou
+confirmation par examen de laboratoire chez la femme enceinte ou
 le nouveau-né
-début du traitement suite à un diagnostic clinique, IP, DC
-radiologique ou de laboratoire (ne pas déclarer la
-chimiothérapie préventive ou un test Mantoux positif).
 
 Tuberculose
 
-a
-b
-c
-d
+14
 
-e
+début du traitement avec 3 antituberculeux différents ou mise en évidence
+par culture des mycobactéries du complexe M. tuberculosis (ne pas déclarer
+chimiothérapie préventive ou test de
+Mantoux positif)
+
+a
 
 4
 
-IPb /DCc
-
-DC
-
-Numéro de déclaration.
-IP=Identité de la personne, donc indication du nom.
-DC=Déclaration complémentaire.
-Critères européens du VIH; les 10 plus fréquentes sont: candidose (25%), pneumonie
-à P. carinii, sarcome de Kaposi, pneumonie bactérienne récidivante, encéphalopathie
-VIH, toxoplasmose cérébrale, wasting VIH, tuberculose, cytomégalie et lymphome.
-Critères européens de MCJ sporadique: démence progressive, résultat EEG et 2 sur 4:
-1 myoclonie, 2 troubles de la vue/ataxie, 3 dysfonctionnement (extra)pyramidal, 4
-mutisme akinétique.
+Numéro de déclaration
 
 818.141.11
 
 Déclarations de médecin et de laboratoire
 
-Annexe 3
+Annexe 34
 (art. 3)
 
-Déclaration de laboratoire (état janvier 1999)
+Déclaration de laboratoire
+(état février 2001)
 Liste des observations que les laboratoires doivent déclarer spontanément aux médecins cantonaux et à l’OFSP.
-No a Evidenceb
+No a
 
-Commentaire
+Méthodeb
 
-Compléments nécessaires
+Commentaire et compléments nécessaires
 
 Déclaration quotidienne
-Pousséec
+Poussée c
+N. meningitidis
 
 1
+2
 
-C G A  
-
-B. anthracis
-C. botulinum
-
-34
-5
-
-C
-C
+C G
 
 C. diphtheriae
 
@@ -299,136 +355,93 @@ C. diphtheriae
 C
 
 H. influenzae
-Virus de fièvres
-hémorragiques
-N. meningitidis
+
+4
+
+C
+
+C. botulinum
+
+5
+
+C
+
 Virus de la
 poliomyélite
 Virus de la rage
+Fièvres hémorragiques virales
 V. cholerae
 Y. pestis
+B. anthracis
 
-4
+6
+
+C G
+
+7
 8
 
 C
 C G
 
-2
-6
-
-Ce G
-C G
-
-7
 9
 10
+34
 
 C
 C
 C
 
-quoi, qui, combien, depuis
-quand?
-également mise en évidence de la toxine
-seulement si test positif
-
-materiel, type, IPd
-
-
-
-matériel, méthode, type,
-IPd
-seulement d’un site stérile matériel, type, IPd
-pas de titres ac élevés seuls IPd
-
-
-
-seulement d’un site stérile matériel, type, IPd
-matériel, type IPd
-aussi histologie
-
-IPd
-Type
-
-seulement C
-
-espèce, matériel
-espèce
-matériel, méthode
+détails: quoi, qui, combien, depuis quand?
+seulement d’un site stérile, envoyer les
+isolats au centre national
+date du prélèvement, matériel, groupe sérologique
+date du prélèvement, matériel, méthode,
+type, mise en évidence de la toxine
+seulement d’un site stérile; date du prélèvement, matériel, type
+date du prélèvement, matériel, méthode,
+type, mise en évidence de la toxine
+S
+S ne pas déclarer les titres d’anticorps élevés
+seuls; date du prélèvement
 
 Déclaration hebdomadaire
-Brucella
-Campylobacter
-C. trachomatis
-
-35
-20
-21
-
-C
-C
-C G A
-
-EHEC
-22
-Virus de l’hépatite23
-A
-Virus de l’hépatite24
-B
-Virus de l’hépatite25
-C
 VIH
+
 11
 
-C G
+Plasmodium
 
-Virus Influenza
-Legionella
+12
 
-seulement du tractus
-génital
-seulement vérotoxine pos. méthode, type
-IPd
+Virus de la rougeole
+M. tuberculosis
+complexe
 
-
-A 
-
-HBsAg ou IgM anti-HBc
-
-G
-
-
+13
 
 C G A
 
-
-
-26
-27
-
-C
-C
-
-
-
-L. monocytogenes 28
+14
 
 C
 
-A
-A
+4
 
-IPd
+C G A
 
-ac seulement si confirma- méthode, IPd
-tion positive
-ac seulement si confirmation positivef
-type
-matériel, méthode, titre,
-espèce
+S selon le concept de test VIH (Bull. OFSP
+1998;27.4.:7 et 1999;29.11.:890); type.
+date du prélèvement, espèce, méthode
+(microscopie, test rapide)
+S date du prélèvement, méthode sérologique,
+titre d’anticorps
+date du prélèvement, matériel, espèce,
+mise en évidence de bacilles résistant aux
+acides dans les expectorations, test de résistance
 
-matériel
+Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+2001 (RO 2001 285).
 
 5
 
@@ -436,119 +449,143 @@ matériel
 
 Lutte contre les maladies
 
-No a Evidenceb
+No a
 
-Virus de la
-rougeole
-M. tuberculosis
-complexe
+Méthodeb
+
+Commentaire et compléments nécessaires
+
+Campylobacter
+
+20
+
+C
+
+date du prélèvement, espèce
+
+C. trachomatis
+
+21
+
+C G A
+
+EHEC vérotoxine 22
+pos.
+Virus de l’hépatite 23
+A
+Virus de l’hépatite 24
+B
+Virus de l’hépatite 25
+C
+Virus Influenza
+26
+Legionella
+27
+
+C G
+
+L. monocytogenes 28
 N. gonorrhoeae
-Plasmodium
+29
 Salmonella
+30
 Shigella
+31
 S. pneumoniae
-Virus de
-l’encéphalite à
-tiques
+32
+
+C
+C G
+C
+C
+C
+
+Brucella
+
+35
+
+Virus de l’encéphalite à tiques
+
+33
+
 a
 b
-
 c
-d
-e
-f
-g
-h
 
 6
 
-Commentaire
-
-Compléments nécessaires
-
-13
-
-C G A  
-
-matériel, méthode, titre
-
-14
-
-C G
-
-matériel, espèce, résistanceg, IP
-
-29
-12
-30
-31
-32
-33
-
-C G
 A
+G
 C
 C
-C
- 
 
-microscopie ou test rapide espèce
-type, IPd
-espèce
-seulement de site stérile
-matériel, type, résistanceh
-méthode
+C
+
+A
+A
+
+uniquement des voies génitales; date du
+prélèvement, matériel, méthode
+date du prélèvement, méthode, sérotype,
+type de toxine
+S IgM anti-HA; date du prélèvement
+S HBsAg ou IgM anti-HBc; date du prélèvement
+S anti-HC plus test de confirmation positif,
+date du prélèvement, méthode
+date du prélèvement, matériel, type
+S date du prélèvement, matériel, méthode,
+titre d’anticorps, espèce
+date du prélèvement, matériel
+date du prélèvement
+date du prélèvement, matériel, espèce, type
+date du prélèvement, espèce
+seulement d’un site stérile; date du prélèvement, matériel, type
+date du prélèvement, espèce, matériel, résultat
+S date du prélèvement, méthode, résultat
 
 Numéro de déclaration.
-C=culture/isolat;
-G=génome (ADN/ARN);
-A=antigène;
-ac=anticorps;
-=IgM dans le sérum; =augmentation du titre (4) ou séroconversion.
-2 cas inattendus ou menaçants au même endroit, même si dus à des agents pathogènes
-non soumis à la déclaration; cas inattendus pour la saison, les personnes en cause, etc.
-IP=identité de la personne, c.-à-d. nécessité d’indiquer le nom.
-Prière d’envoyer tous les isolats au Centre national pour méningocoques.
-Voir concept de tests VIH dans Bull OFSP 1998; 27.4.: 7.
-Résistance à isoniazide, rifampicine, pyrazinamide, éthambutol. Prière d’envoyer tous
-les isolats résistants à rifampicine au centre national pour mycobactéries.
-Disque à l'oxacilline (diamètre en mm) et, si effectué, CMI (g/ml); prière de joindre
-une copie de l'antibiogramme.
+C=culture/isolat; G=génome (ADN/ARN); A=antigène; S=sérologie (augmentation du titre
+4x, séroconversion, ou IgM).
+2 cas inattendus (pour la saison, les personnes en cause, etc.) ou menaçants au même endroit, même si dus à des agents pathogènes non soumis à la déclaration.
 
 818.141.11
 
 Déclarations de médecin et de laboratoire
 
-Annexe 4
+Annexe 45
 (art. 4)
 
-Déclarations complémentaires des médecins (état janvier 1999)
+Déclarations complémentaires des médecins
+(état février 2001)
 Liste des déclarations complémentaires que les médecins cantonaux demandent.
-Délai
-
 Après déclaration initiale
 
-1 jour Poussée (si besoin
+1 jour
+– Poussée (si besoin
 d’éclaircissement)
-Méningite bactérienne
-Diphthérie
-Epiglottite
-Syndrome neurologique avec
-suspicion de botulisme
+– Méningite bactérienne
+– Diphtérie
+– Epiglottite
+– Suspicion clinique de
+botulisme
 poliomyélite
 rage
-Fièvres hémorragiques virales/
+– Fièvres hémorragiques
+virales/
 fièvre jaune
 
-1 se- Sida
-maine Paludisme
-Rougeole
-Tuberculose
-Maladie de Creutzfeldt-Jakob
-Réactions à un vaccin
-Syndrome neurologique avec
-suspicion de tétanos
-Rougeole
+1 semaine
+– Sida
+– Paludisme
+– Rougeole
+– Tuberculose
+– Maladie de CreutzfeldtJakob
+– Réactions à un vaccin
+– Syndrome neurologique
+avec suspicion de tétanos
+– Rubéole
+
+5
 
 No a
 
@@ -563,81 +600,98 @@ No a
 2
 3
 4
-5
 
-Poussée (si besoin
+– Poussée (si besoin
 d’éclaircissement)
-Neisseria meningitidis
-Corynebacterium diphtheriae
-Haemophilus influenzae
-Clostridium botulinum
-
-6
-7
-8
-
-Virus de la polio
-Virus de la rage
-Virus de fièvres hémorragiques
-
-6
-7
-8
-
-Vibrio cholerae
-Yersinia pestis
-
-9
-10
-
-VIH
-Plasmodium
-Virus de la rougeole
-Mycobacterium tuberculosis
-complexe
-
-11
-12
-13
-14
-
-11
-12
-13
-14
+– Neisseria meningitidis
+– Corynebacterium diphtheriae
+– Haemophilus influenzae
 
 2
 3
 4
-5
 
+5
+6
+7
+8
+
+– Clostridium botulinum
+– Virus de la polio
+– Virus de la rage
+– Fièvres hémorragiques virales
+
+5
+6
+7
+8
+
+– Vibrio cholerae
+– Yersinia pestis
+
+9
+10
+
+– VIH
+– Plasmodium
+– Virus de la rougeole
+– Mycobacterium tuberculosis complexe
+
+11
+12
+13
+14
+
+– Escherichia coli
+entérohémorragiques
+– Virus de l’hépatite A
+– Virus de l’hépatite B
+
+22
+
+11
+12
+13
+14
 15
 17
 18
 19
-Escherichia coli entérohémorrha- 22
-giques
-Virus de l’hépatite A
+
 23
-Virus de l’hépatite B
 24
-Virus de l’hépatite C
-25
-Legionella
-27
-Salmonella (para)typhi
-30
-Virus de l’encéphalite à tiques
-33
 
-a
-
-Numéro de déclaration
+Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+2001 (RO 2001 285).
 
 7
 
 818.141.11
 
+Après déclaration initiale
+
+a
+
 8
 
+Numéro de déclaration
+
 Lutte contre les maladies
+
+No a
+
+Après déclaration du laboratoire
+
+No a
+
+– Virus de l’hépatite C
+– Legionella
+– Salmonella (para)typhi
+– S. pneumoniae
+Virus de l’encéphalite à tiques
+
+25
+27
+30
+32
+33
