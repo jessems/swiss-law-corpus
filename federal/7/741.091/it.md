@@ -4,19 +4,19 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Ordinanza del 19 giugno 1995 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA)"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20030101-it-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20031001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-concernente gli emolumenti
-dell’Ufficio federale delle strade1 in materia
-di legislazione sulla circolazione stradale
+concernente gli emolumenti dell’Ufficio federale
+delle strade
 
 741.091
 
-del 19 giugno 1995 (Stato 24 dicembre 2002)
+(Ordinanza sugli emolumenti USTRA)1
+del 19 giugno 1995 (Stato 23 settembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 della legge federale del 4 ottobre 19742
@@ -29,17 +29,13 @@ Campo d’applicazione
 
 1 La presente ordinanza si applica agli emolumenti per prestazioni e decisioni del-
 
-l’Ufficio federale delle strade (Ufficio federale) in materia di legislazione sulla circolazione stradale.
+l’Ufficio federale delle strade (Ufficio federale).3
 2 Si riscuotono emolumenti per:
 
-a.
-
-conferimento o diniego delle autorizzazioni speciali previste nelle ordinanze
-e nei decreti del Consiglio federale relativi alla legge sulla circolazione stradale3;
-
+a.4 decisioni dell’Ufficio federale;
 b.
 
-rilascio di attestati in base all’accordo del 1° settembre 19704 relativo ai trasporti internazionali di derrate facilmente deteriorabili e ai mezzi di trasporto
+rilascio di attestati in base all’accordo del 1° settembre 19705 relativo ai trasporti internazionali di derrate facilmente deteriorabili e ai mezzi di trasporto
 speciali da utilizzare per tali trasporti (ATP);
 
 c.
@@ -48,7 +44,11 @@ prestazioni del servizio documentazione;
 
 d.
 
-perizie.
+perizie;
+
+e.6
+
+informazioni del Controllo federale dei veicoli.
 
 Art. 2
 
@@ -56,25 +56,28 @@ Eccezioni
 
 1 Gli emolumenti per la procedura d’approvazione del tipo di veicoli stradali si
 
-basano sull’articolo 32 e sull’appendice 3 dell’ordinanza del 19 giugno 19955 concernente l’approvazione del tipo di veicoli stradali.
-2 I prezzi di vendita degli stampati si basano sull’ordinanza del 21 dicembre 19946
+basano sull’articolo 32 e sull’appendice 3 dell’ordinanza del 19 giugno 19957 concernente l’approvazione del tipo di veicoli stradali.
+2 I prezzi di vendita degli stampati si basano sull’ordinanza del 21 dicembre 19948
 
 sulle tasse UCFSM.
 
 RU 1995 3991
 1
-Nuova espressione giusta l’art. 1 n. 3 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
-(RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 3 set. 2003 (RU 2003 3369).
 2
 RS 611.010
 3
-RS 741.01
+Nuovo testo giusta il n. I dell’O del 3 set. 2003 (RU 2003 3369).
 4
+Nuovo testo giusta il n. I dell’O del 3 set. 2003 (RU 2003 3369).
+5
 Non pubblicato nella RU. Il testo dell’accordo E/ECE 810, E/ECE/TRANS/563 Rev. 1
 può essere consultato presso l’Ufficio federale delle strade.
-5
-RS 741.511
 6
+Introdotta dal n. I dell’O del 3 set. 2003 (RU 2003 3369).
+7
+RS 741.511
+8
 RS 172.041.11
 
 1
@@ -103,9 +106,10 @@ Art. 5
 Determinazione degli emolumenti
 
 1 Gli emolumenti sono stabiliti secondo il dispendio.
-2 Gli emolumenti per autorizzazioni speciali e attestati ai sensi dell’articolo 1 capoverso 2 lettere a e b e per l’interrogazione della banca dei dati «DIRR» del servizio
-documentazione sono stabiliti nell’allegato.
+2 Gli emolumenti per prestazioni e decisioni ai sensi dell’articolo 1 capoverso 2
 
+lettere a, b ed e, come pure per l’interrogazione della banca dei dati «DIRR» del
+servizio documentazione, sono stabiliti nell’allegato.9
 Art. 6
 
 Emolumenti secondo il dispendio
@@ -126,7 +130,12 @@ Art. 8
 
 Riduzione o condono
 
-Per importanti motivi, l’Ufficio federale può ridurre o condonare l’emolumento stabilito in base al dispendio o ai sensi del numero 5 dell’allegato, segnatamente allorché:
+Per importanti motivi, l’Ufficio federale10 può ridurre o condonare l’emolumento
+stabilito in base al dispendio o ai sensi del numero 5 dell’allegato, segnatamente
+allorché:
+
+9
+10
 
 2
 
@@ -147,8 +156,11 @@ d.
 la prestazione di persone o istituzioni private è effettuata gratuitamente nei
 confronti dell’Ufficio federale.
 
+Nuovo testo giusta il n. I dell’O del 3 set. 2003 (RU 2003 3369).
+Nuova espr. giusta l’art. 1 n. 3 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
+(RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
 Emolumenti dell’USTRA
-di legislazione sulla circolazione stradale
 
 Art. 9
 
@@ -189,9 +201,8 @@ Art. 11
 Anticipo
 
 In casi motivati (p. es. domicilio all’estero, arretrati), l’Ufficio federale può esigere
-dall’assoggettato un anticipo adeguato per le prestazioni o decisioni. Le prestazioni
-o le decisioni non sono effettuate, rispettivamente emanate, se l’anticipo non è
-pagato.
+dall’assoggettato un anticipo adeguato per le prestazioni o decisioni. Le prestazioni o
+le decisioni non sono effettuate, rispettivamente emanate, se l’anticipo non è pagato.
 Art. 12
 
 Decisione dell’emolumento e rimedi giuridici
@@ -201,7 +212,7 @@ Decisione dell’emolumento e rimedi giuridici
 effettuata.
 2 La relativa decisione può essere impugnata con ricorso al Dipartimento dell’am-
 
-biente, dei trasporti, dell’energia e delle comunicazioni7 nei 30 giorni successivi.
+biente, dei trasporti, dell’energia e delle comunicazioni11 nei 30 giorni successivi.
 Sono applicabili le disposizioni della procedura amministrativa federale.
 Art. 13
 
@@ -217,11 +228,9 @@ b.
 
 in caso d’impugnazione, quando la decisione su ricorso è passata in giudicato.
 
-2 Il termine di pagamento è di 30 giorni a partire dall’esigibilità. È fatto salvo
+2 Il termine di pagamento è di 30 giorni a partire dall’esigibilità. È fatto salvo l’articolo 14 capoverso 3.
 
-l’articolo 14 capoverso 3.
-
-7
+11
 
 Nuova espressione giusta l’art. 1 n. 3 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796).
@@ -238,19 +247,21 @@ Riscossione
 
 1 L’Ufficio federale decide il modo di pagamento.
 2 L’emolumento per un’autorizzazione speciale contemplata dai numeri 1 a 4
-dell’allegato può essere richiesto in anticipo. In questo caso l’autorizzazione speciale non viene concessa fino a quando l’emolumento non sarà pagato. Non viene
-effettuato alcun rimborso se l’autorizzazione speciale non è utilizzata.
+dell’allegato può essere richiesto in anticipo. In questo caso l’autorizzazione speciale
+non viene concessa fino a quando l’emolumento non sarà pagato. Non viene effettuato alcun rimborso se l’autorizzazione speciale non è utilizzata.
 3 Fatto salvo il capoverso 2, ai sensi dei numeri 1 e 2 dell’allegato gli emolumenti
-devono essere pagati all’ufficio doganale al momento dell’entrata in Svizzera.
 
+devono essere pagati all’ufficio doganale al momento dell’entrata in Svizzera.
+4 L’emolumento di cui al numero 7 dell’allegato può essere richiesto in anticipo o
+
+contro rimborso.12
 Art. 15
 
 Prescrizione
 
 1 Il credito di pagamento si prescrive in cinque anni.
-2 La prescrizione è interrotta da qualsiasi atto amministrativo con cui l’Ufficio fede-
+2 La prescrizione è interrotta da qualsiasi atto amministrativo con cui l’Ufficio federale fa valere il credito nei confronti dell’assoggettato.
 
-rale fa valere il credito nei confronti dell’assoggettato.
 Art. 16
 
 Disposizione transitoria
@@ -263,15 +274,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
+12
+
 4
+
+Introdotto dal n. I dell’O del 3 set. 2003 (RU 2003 3369).
 
 741.091
 
 Emolumenti dell’USTRA
-di legislazione sulla circolazione stradale
 
-Allegato8
-(art. 5 cpv. 2, 8 e 14 cpv. 2 e 3)
+Allegato13
+(art. 5 cpv. 2; 6, 8 e 14 cpv. 2 e 3)
 
 Tasse per prestazioni e autorizzazioni speciali
 Fr.
@@ -281,7 +295,7 @@ Fr.
 Conferimento o diniego di autorizzazioni per dimensioni e
 pesi eccezionali nel traffico internazionale (art. 78 cpv. 2,
 art. 79 cpv. 3 e art. 80 cpv. 4 dell’ordinanza del 13 novembre
-1962 sulle norme della circolazione stradale9, ONC)
+1962 sulle norme della circolazione stradale14, ONC)
 
 1.1
 
@@ -293,28 +307,28 @@ indivisibile:
 Fino a un peso effettivo di 40 t o una larghezza di 3 m o una
 lunghezza di 30 m
 
-80
+80.—
 
 1.1.2
 
 In caso di deroghe molteplici alle dimensioni o al peso,
 tuttavia nei limiti contemplati in 1.1.1
 
-120
+120.—
 
 1.1.3
 
 oltre 40 t di peso effettivo o 3 m di larghezza o 30 m di
 lunghezza o 4 m di altezza
 
-160
+160.—
 
 1.1.4
 
 In caso di deroghe molteplici alla dimensione o al peso,
 appena è superato uno dei limiti contemplati in 1.1.3
 
-200
+200.—
 
 1.2
 
@@ -342,7 +356,7 @@ ritorno)
 3
 
 Conferimento o diniego di autorizzazioni ai sensi
-dell’ordinanza del 29 novemrbe 200210 concernente
+dell’ordinanza del 29 novembre 200215 concernente
 il trasporto di merci pericolose su strada (SDR)
 
 3.1
@@ -351,25 +365,27 @@ Per eccezioni in casi particolari (art. 5 cpv. 2 SDR)
 
 4
 
-Rilascio o dinniego di attestati ATP
+Rilascio o diniego di attestati ATP
 
 4.1
 
 Per attestato
 
-8
-9
-10
+13
 
-400
+14
+15
 
-60
+400.—
 
-100
-100
+60.—
+
+100.—
+100.—
 
 Aggiornato giusta l’art. 29 cpv. 2 n. 3. dell’O del 29 nov. 2002 concernente il trasporto di
-merci su strada, in vigore dal 1° gen. 2003 (RS 741.621).
+merci su strada, in vigore dal 1° gen. 2003 (RS 741.621) e giusta il n. II dell’O del
+3 set. 2003 (RU 2003 3369).
 RS 741.11
 RS 741.621
 
@@ -385,10 +401,8 @@ Ulteriori autorizzazioni e decisioni
 
 5.1
 
-Negli altri casi si applicano le autorizzazioni speciali concesse
-o negate ai sensi delle ordinanze e dei decreti del Consiglio
-federale relativi alla legge sulla circolazione stradale, secondo
-la materia e l’ampiezza fino a
+Altre decisioni secondo l’importanza della materia e
+l’ampiezza fino a
 
 6
 
@@ -396,9 +410,125 @@ Documentazione
 
 6.1
 
-Interrogazione della banca dei dati «Documentation Internationale de Recherche Routière» (DIRR)
+Interrogazione della banca dei dati «Documentation
+Internationale de Recherche Routière» (DIRR)
+
+5000.—
+
+150.—
+
+7
+
+Controllo federale dei veicoli
+
+7.1
+
+Dati sui detentori nelle procedure per multe disciplinari, per
+ogni indirizzo
+
+7.2
+
+Accertamento per il controllo dell’immatricolazione
+
+In funzione degli
+oneri (art. 6)
+
+7.3
+
+Estratto dei dati per la reimmatricolazione di veicoli,
+da MOFIS
+
+18.—
+
+7.4
+
+Estratto dei dati per la reimmatricolazione di veicoli,
+da microfilm
+
+28.—
+
+7.5
+
+Storia dei veicoli
+
+23.—
+
+7.6
+
+Informazioni sui detentori a banche
+
+18.—
+
+7.7
+
+Informazioni a periti delle assicurazioni (formulario fax)
+
+10.—
+
+7.8
+
+Storia del veicolo per periti delle assicurazioni (formulario
+fax)
+
+20.—
+
+7.9
+
+Blocco/cancellazione di veicoli in leasing
+
+2.—
+
+7.10
+
+Annuncio di mutazioni concernenti veicoli bloccati/in
+leasing
+
+8.—
+
+7.11
+
+Estratto MO 16/17 concernente veicoli bloccati/in leasing
+
+8.—
+
+7.12
+
+Informazioni sui detentori di veicoli bloccati/in leasing
+
+18.—
+
+7.13
+
+Storia del veicolo concernente veicoli bloccati/in leasing
+
+18.—
+
+–.50
+
+7.14
+
+Richiamo del veicolo per motivi di sicurezza
+
+2500.—
+
+7.15
+
+Valutazione mediante una FDC (forma della
+carrozzeria)/GDV (genere del veicolo) (carta, dischetto)
+
+100.—
+
+7.16
+
+Valutazione mediante più FDC/GDV (carta, dischetto)
+
+425.—
+
+7.17
+
+Valutazione MOFI N60 su supporto di dati (CD-Rom,
+dischetto, cassetta, nastro)
+
+2100.—
 
 6
-
-5000
-150
