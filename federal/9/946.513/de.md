@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Interkantonale Vereinbarung vom 23. Oktober 1998 zum Abbau technischer Handelshemmnisse (IVTH)"
 short: "IVTH"
 lang: "de"
-version: "2003-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030408/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030408-de-pdf-a.pdf"
+version: "2003-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030422-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Abbau technischer Handelshemmnisse
 946.513
 
 (IVTH)
-vom 23. Oktober 1998 (Stand am 8. April 2003)
+vom 23. Oktober 1998 (Stand am 27. Mai 2003)
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -93,7 +93,8 @@ Technische Handelshemmnisse gebildet, das sich mittels einer Geschäftsordnung
 selbst organisiert.
 2 Jede Kantonsregierung der an der Vereinbarung teilnehmenden Kantone delegiert
 aus ihrer Mitte ein Mitglied in dieses Interkantonale Organ.
-3 Das Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner Geschäfte
+3 Das Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner
+Geschäfte
 
 a.
 
@@ -108,7 +109,8 @@ c.
 ständige oder nichtständige Fachkommissionen
 
 bezeichnen.
-4 Das Interkantonale Organ regelt deren Aufgaben und Kompetenzen in einem Organisationsreglement.
+4 Das Interkantonale Organ regelt deren Aufgaben und Kompetenzen in einem
+Organisationsreglement.
 
 Art. 4
 
@@ -266,7 +268,7 @@ Abbau technischer Handelshemmnisse – Interkant. Vereinbarung
 946.513
 
 Beitritte
-(Stand 08. April 2003)
+(Stand 22. April 2003)
 Kanton
 
 Datum des Beitrittes
@@ -279,6 +281,7 @@ Luzern
 Uri
 Schwyz
 Obwalden
+Nidwalden
 Glarus
 Zug
 Freiburg
@@ -301,6 +304,7 @@ Genf
 01.10.2002
 16.08.2000
 27.10.2000
+13.03.2002
 07.05.2000
 10.04.2001
 01.01.2000
@@ -323,6 +327,7 @@ Genf
 04.02.2003
 04.02.2003
 04.02.2003
+22.04.20036
 04.02.2003
 04.02.2003
 04.02.2003
@@ -333,15 +338,17 @@ Genf
 04.02.2003
 04.02.2003
 04.02.2003
-04.02.2003
-08.04.20036
 04.02.2003
 08.04.20037
+04.02.2003
+08.04.20038
 04.02.2003
 
 6
 7
+8
 
+AS 2003 786 1270
 AS 2003 625
 AS 2003 625
 
