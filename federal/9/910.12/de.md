@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20000101-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ Verordnung
 und geographischen Angaben für landwirtschaftliche Erzeugnisse
 und verarbeitete landwirtschaftliche Erzeugnisse
 (GUB/GGA-Verordnung)
-vom 28. Mai 1997 (Stand am 22. Februar 2000)
+vom 28. Mai 1997 (Stand am 23. Januar 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 14 Absatz 1 Buchstabe d und 16 des Landwirtschaftsgesetzes1,2
+gestützt auf die Artikel 14 Absatz 1 Buchstabe d und 16 des
+Landwirtschaftsgesetzes1,2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -42,9 +43,10 @@ Art. 2
 
 Ursprungsbezeichnung
 
-1 Als Ursprungsbezeichnung kann der Name einer Gegend oder eines Ortes einge-
+1 Als Ursprungsbezeichnung kann der Name einer Gegend oder eines Ortes eingetra-
 
-tragen werden, der dazu dient, ein landwirtschaftliches Erzeugnis oder ein verarbeitetes landwirtschaftliches Erzeugnis zu bezeichnen, das:
+gen werden, der dazu dient, ein landwirtschaftliches Erzeugnis oder ein verarbeitetes
+landwirtschaftliches Erzeugnis zu bezeichnen, das:
 
 1
 2
@@ -132,7 +134,7 @@ Berechtigung zur Einreichung eines Eintragungsgesuchs
 beim Bundesamt für Landwirtschaft (Bundesamt) ein Gesuch um Eintragung einreichen.
 2 Bei Ursprungsbezeichnungen muss eine Gruppierung die Produzenten aller Pro-
 
-duktionschritte umfassen, und zwar je nach Erzeugnis:
+duktionsschritte umfassen, und zwar je nach Erzeugnis:
 
 2
 
@@ -163,8 +165,7 @@ ordnung für den Schutz der entsprechenden Ursprungsbezeichnung oder geographisc
 
 a.
 
-den Namen der gesuchstellenden Gruppierung und den Nachweis ihrer
-Repräsentativität;
+den Namen der gesuchstellenden Gruppierung und den Nachweis ihrer Repräsentativität;
 
 b.
 
@@ -172,8 +173,7 @@ die einzutragende Ursprungsbezeichnung oder geographische Angabe;
 
 c.
 
-den Nachweis, dass es sich bei der einzutragenden Bezeichnung nicht um
-eine Gattungsbezeichnung handelt;
+den Nachweis, dass es sich bei der einzutragenden Bezeichnung nicht um eine Gattungsbezeichnung handelt;
 
 d.
 
@@ -183,8 +183,7 @@ Erzeugnisses und dessen Rückverfolgbarkeit);
 e.
 
 Angaben, aus denen sich der Zusammenhang mit den geographischen Verhältnissen oder dem geographischen Ursprung nach Artikel 2 oder 3 ergibt
-(Herleitung der typischen Eigenschaften des Erzeugnisses aus den besonderen geographisch bedingten natürlichen und menschlichen Faktoren
-[Terroir]);
+(Herleitung der typischen Eigenschaften des Erzeugnisses aus den besonderen geographisch bedingten natürlichen und menschlichen Faktoren [Terroir]);
 
 f.
 
@@ -230,6 +229,7 @@ Stellungnahmen
 1 Das Bundesamt holt die Stellungnahme der
 
 Kommission für Ursprungsbezeichnungen und geographische Angaben (Kommission, Art. 22) ein.
+
 4
 5
 
@@ -362,9 +362,10 @@ Gesuche um Änderung des Pflichtenheftes
 1 Für Änderungen des Pflichtenheftes gilt das gleiche Verfahren wie für Eintragun-
 
 gen.
-2 Wenn die Gruppierung die Aufnahme neuer oder die Streichung bisheriger Zerti-
+2 Wenn die Gruppierung die Aufnahme neuer oder die Streichung bisheriger Zertifi-
 
-fizierungsstellen beantragt, entscheidet das Bundesamt ohne das Eintragungsverfahren anzuwenden.
+zierungsstellen beantragt, entscheidet das Bundesamt ohne das Eintragungsverfahren
+anzuwenden.
 Art. 156
 
 3. Abschnitt: Schutz
@@ -376,10 +377,9 @@ Verwendung des Vermerks GUB oder GGA
 
 eine eingetragene Ursprungsbezeichnung darf den Vermerk Ursprungsbezeichnung (UB), geschützte Ursprungsbezeichnung (GUB) oder kontrollierte Ursprungsbezeichnung (KUB) tragen.
 
-2 Nur
+2 Nur eine eingetragene geographische Angabe darf den Vermerk geographische An-
 
-eine eingetragene geographische Angabe darf den Vermerk geographische
-Angabe (GA) oder geschützte geographische Angabe (GGA) tragen.
+gabe (GA) oder geschützte geographische Angabe (GGA) tragen.
 Art. 17
 
 Schutzumfang
@@ -418,8 +418,7 @@ wenn sie übersetzt wird;
 
 c.
 
-wenn sie zusammen mit Ausdrücken wie «Art», «Typ», «Verfahren»,
-«Fasson», «Nachahmung», «nach Rezept» oder dergleichen verwendet wird;
+wenn sie zusammen mit Ausdrücken wie «Art», «Typ», «Verfahren», «Fasson», «Nachahmung», «nach Rezept» oder dergleichen verwendet wird;
 
 d.
 
@@ -429,14 +428,13 @@ wenn die Herkunft des Erzeugnisses angegeben wird.
 
 a.
 
-jede falsche oder irreführende Angabe in der Aufmachung, auf der Verpakkung, in der Werbung oder in den Unterlagen des Erzeugnisses über den
+jede falsche oder irreführende Angabe in der Aufmachung, auf der Verpackung, in der Werbung oder in den Unterlagen des Erzeugnisses über den
 wirklichen Ursprung, die Herkunft, das Herstellungsverfahren, die Natur
 oder die wesentlichen Eigenschaften.
 
 b.
 
-jede Verwendung eines Behältnisses oder einer Verpackung, die einen
-irreführenden Eindruck über den Ursprung des Erzeugnisses machen kann;
+jede Verwendung eines Behältnisses oder einer Verpackung, die einen irreführenden Eindruck über den Ursprung des Erzeugnisses machen kann;
 
 c.
 
@@ -450,7 +448,7 @@ Landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse
 für welche die Voraussetzungen zur Verwendung einer eingetragenen Ursprungsbezeichnung oder geographischen Angabe nicht erfüllt sind, die jedoch vor der Veröffentlichung des Eintragungsgesuches während mindestens fünf Jahren rechtmässig
 unter dieser Bezeichnung in Verkehr gebracht worden sind, dürfen noch bis zu fünf
 Jahre nach der Veröffentlichung der Eintragung produziert, verpackt und in Verkehr
-gebracht werden, wenn aus der Etikettierung klar ersichtlich ist, dass die Voraussetzungen zur Verwendung der Bezeichnung nicht erfüllt sind.
+gebracht werden.
 
 4. Abschnitt: Kontrolle
 Art. 18
@@ -469,7 +467,8 @@ an die Kontrolle fest.8
 
 6
 
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I
+der V vom 10. Jan. 2001 (AS 2001 143).
 Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
 
 GUB/GGA-Verordnung
@@ -482,7 +481,7 @@ Zertifizierungsstellen
 
 1 Die Zertifizierungsstelle muss gemäss der Akkreditierungs- und Bezeichnungsver-
 
-ordnung vom 17. Juni 1996 9 akkreditiert sein.
+ordnung vom 17. Juni 19969 akkreditiert sein.
 2 Das Bundesamt anerkennt nach Rücksprache mit der Schweizerischen Akkreditie-
 
 rungsstelle ausländische Zertifizierungsstellen zur Tätigkeit auf schweizerischem
@@ -586,7 +585,7 @@ GUB/GGA-Verordnung
 
 910.12
 
-Anhang 15
+Anhang15
 
 15
 
