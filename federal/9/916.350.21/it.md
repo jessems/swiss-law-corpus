@@ -4,30 +4,27 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20031201-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.350.21
 Ordinanza del DFE
-concernente l’importo degli aiuti per i latticini
-nonché le prescrizioni relative al settore del burro
-e all’importazione di latte intero in polvere
-del 7 dicembre 1998 (Stato 25 novembre 2003)
+concernente l’importo degli aiuti per i latticini e le prescrizioni relative all’importazione di latte intero in polvere1
+del 7 dicembre 1998 (Stato 30 dicembre 2003)
 
 Il Dipartimento federale dell’economia,
-visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19981 concernente il prezzo
-d’obiettivo, i supplementi e gli aiuti nel settore lattiero (OSL);
-visti gli articoli 9 capoverso 2, 10 capoverso 3, 12 capoverso 4, 14 capoverso 2 e 16
-capoverso 2 dell’ordinanza del 7 dicembre 19982 concernente la transizione al
-nuovo disciplinamento del mercato lattiero (ordinanza di transizione nel settore
-del latte);
-visto l’articolo 4 capoverso 2 dell’ordinanza del 7 dicembre 19983
-sull’importazione di latte e latticini, di oli e grassi commestibili, nonché di caseina
-e caseinati (OILOC),
+visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 concernente
+i supplementi e gli aiuti nel settore lattiero (OSL),
+visto l’articolo 10 capoverso 3 dell’ordinanza del 7 dicembre 19983 concernente la
+transizione al nuovo disciplinamento del mercato lattiero (ordinanza di transizione
+nel settore del latte)
+e visto l’articolo 4 capoverso 2 dell’ordinanza del 7 dicembre 19984
+sull’importazione di latte e latticini, di oli e grassi commestibili, nonché di caseina e
+caseinati (OILOC),5
 ordina.
-Art. 14
+Art. 16
 
 Importo degli aiuti
 
@@ -36,38 +33,41 @@ Importo degli aiuti
 e l’importo degli aiuti all’esportazione per il formaggio sono fissati nell’allegato.
 2 L’aiuto all’esportazione per i latticini secondo l’articolo 12 capoverso 1 lettera b
 
-OSL ammonta a 31 centesimi per equivalente-composizione. Un equivalentecomposizione corrisponde al contenuto in grasso e proteine di un chilogrammo di
-latte (73 g).
-Art. 2
-
-Procedimento per la fabbricazione di mescolanze di burro
-
-1 Per la fabbricazione di mescolanze di burro sono autorizzati i seguenti procedi-
-
-menti:
+OSL ammonta, per equivalente-composizione, a:
 a.
 
-miscelazione di burro stoccato;
+31 centesimi dal 1° gennaio 2004 al 30 aprile 2004;
 
 b.
 
-procedimento diretto.
+29 centesimi dal 1° maggio 2004.7
 
-2 Nell’ambito della miscelazione di burro stoccato le componenti del burro devono
+3 Un equivalente-composizione corrisponde al contenuto in grasso e proteine di un
 
-subire un trattamento meccanico che consenta di evitare la rottura della struttura e
-garantisca una sufficiente ripartizione dell’acqua. Il burro dev’essere impastato fino
+chilogrammo di latte (73 g).8
 
 RU 1999 1220
 1
-RS 916.350.2
+Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5495).
 2
-RS 916.350.3
+RS 916.350.2
 3
-RS 916.355.1
+RS 916.350.3
 4
+RS 916.355.1
+5
+Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5495).
+6
 Nuovo testo giusta il n. I dell’O del DFE del 21 dic. 2001, del 1° mag. 2002
 (RU 2002 1100).
+7
+Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5495).
+8
+Introdotto dal n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5495).
 
 1
 
@@ -75,31 +75,7 @@ Nuovo testo giusta il n. I dell’O del DFE del 21 dic. 2001, del 1° mag. 2002
 
 Agricoltura
 
-alla completa asciugatura (controllo con una carta reattiva). La mescolanza di burro
-non può essere modellata prima di essere stata sottoposta alla trasformazione.
-3 Nel procedimento diretto:
-
-a.
-
-il burro speciale è miscelato immediatamente dopo la fabbricazione con burro importato, con burro di panna di siero o con entrambe le sorte di burro;
-oppure
-
-b.
-
-la panna di latte è mescolata direttamente con la panna di siero.
-
-4 È autorizzata soltanto l’aggiunta di burro di panna di siero non acidificato.
-
-Art. 3
-
-Compiti nel settore del burro
-
-1 L’organizzazione dei fabbricanti di burro controlla la qualità del burro speciale e lo
-
-valuta in conformità dell’allegato 2 dell’ordinanza del 7 dicembre 1998 di transizione nel settore del latte.
-2 L’organizzazione dei fabbricanti di burro controlla la qualità e gestisce il marchio
-
-«Il Burro».
+Art. 2 e 39
 Art. 4
 
 Prestazione all’interno del Paese per l’importazione di latte intero
@@ -135,15 +111,7 @@ oltre 18 mesi prima dell’importazione.
 
 valere come prestazione all’interno del Paese i quantitativi di latte intero in polvere
 acquistati o prodotti in proprio nel periodo durante il quale aveva rinunciato all’importazione.
-
-2
-
-Importo degli aiuti per i latticini nonché prescrizioni relative
-al settore del burro e all’importazione di latte intero in polvere
-
 Art. 5
-
-916.350.21
 
 Prova del rispetto dell’obbligo di ritiro
 
@@ -163,7 +131,20 @@ Art. 6
 Esecuzione
 
 L’Ufficio federale dell’agricoltura esegue la presente ordinanza.
+
+9
+
+2
+
+Abrogati dal n. I dell'O del DFE del 26 nov. 2003, con effetto dal 1° gen. 2004
+(RU 2003 5495).
+
+Importo degli aiuti per i latticini nonché prescrizioni relative
+al settore del burro e all’importazione di latte intero in polvere
+
 Art. 7
+
+916.350.21
 
 Entrata in vigore
 
@@ -175,41 +156,22 @@ La presente ordinanza entra in vigore il 1° maggio 1999.
 
 Agricoltura
 
-Allegato5
+Allegato10
 (art. 1 cpv. 1)
 
 Importo degli aiuti
 Designazione del prodotto
 
-Aiuto in franchi
-al chilogrammo
-dal 1° dicembre 2003
-
 1
 
-Aiuti per promuovere lo smercio all’interno del Paese
+Aiuti per promuovere lo smercio all’interno
+del Paese
 
 1.1
 
-Burro
-– Mescolanze di burro
-– piccoli imballaggi (fino a 1 chilogrammo)
+Burro (per uso artigianale e industriale)
 – grandi imballaggi (a partire da 1 chilogrammo)
-
--.-2.95
-
-Burro disidratato
-– Burro fuso (BF) e frazioni semplici del grasso del latte
-– Crema per arrostire
-
-4.30
-4.30
-
-Grasso di latte nel gelato commestibile
-– Trasformazione di panna 35 % grasso in gelato
-commestibile
-
-1.51
+– grandi imballaggi (a partire da 1 chilogrammo)
 
 1.2
 
@@ -217,12 +179,22 @@ commestibile
 
 1.4
 
-1.5
-
-5
+10
 
 4
 
+Burro disidratato
+– burro fuso (BF) e frazioni semplici del grasso
+del latte
+– burro fuso (BF) e frazioni semplici del grasso
+del latte
+– crema per arrostire
+– crema per arrostire
+Grasso di latte nel gelato commestibile
+– trasformazione di panna 35% grasso in gelato
+commestibile
+– trasformazione di panna 35% grasso in gelato
+commestibile
 Latte scremato
 – Somministrato fresco agli animali
 – Succedanei del latte da foraggio
@@ -230,31 +202,65 @@ Latte scremato
 – per kg di latte scremato in polvere
 – Per kg di latte scremato trasformato in:
 – caseina acida
+– caseina acida
+– caseina al presame
 – caseina al presame
 – caseinati
+– caseinati
+– Promilk®
 – Promilk®
 – Miprotein®
-Latte intero in polvere e latte condensato
-– Latte intero in polvere 26 % grasso s.s., in caso
-di rinuncia all’importazione
+– Miprotein®
 
+Aiuto in franchi
+al chilogrammo
+dal 1° gennaio 2004
+
+2.95
+2.74 dal 1.5.2004
+
+4.30
+4.06 dal 1.5.2004
+4.30
+4.06 dal 1.5.2004
+
+1.51
+1.42 dal 1.5.2004
 0.08
 0.08
 0.88
 0.115
+0.11 dal 1.5.2004
 0.115
+0.11 dal 1.5.2004
 0.115
+0.11 dal 1.5.2004
 0.115
+0.11 dal 1.5.2004
 0.115
+0.11 dal 1.5.2004
 
-0.80
-
-Nuovo testo giusta il n. I dell’O del DFE del 17 nov. 2003 (RU 2003 4071).
+Nuovo testo giusta il n. II dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5495).
 
 916.350.21
 
 Importo degli aiuti per i latticini nonché prescrizioni relative
 al settore del burro e all’importazione di latte intero in polvere
+
+Designazione del prodotto
+
+1.5
+
+Aiuto in franchi
+al chilogrammo
+dal 1° gennaio 2004
+
+Latte intero in polvere e latte condensato
+– Latte intero in polvere 26 % grasso s.s., in caso
+di rinuncia all’importazione
+– Latte intero in polvere 26 % grasso s.s., in caso
+di rinuncia all’importazione
 
 2
 
@@ -262,58 +268,93 @@ Aiuti all’esportazione
 
 2.1
 
-Esportazione di formaggio nella CE
-Voci di tariffa6
+Esportazione di formaggio nell’UE
 
-2.2
+0.80
+0.70 dal 1.5.2004
 
-6
+Voci di tariffa
 
 – Sbrinz
+– Sbrinz
 – Formaggio a pasta molle
+– Formaggio a pasta molle
+2.2
 
 ex 0406.9099
+ex 0406.9099
+0406.4029, 9019
 0406.4029, 9019
 
 1.00
+–.— dal 1.5.2004
 0.60
+–.— dal 1.5.2004
 
-Esportazione di formaggio
-in altri Paesi
-– Emmental
+Esportazione di formaggio in altri Paesi
+(senza i Paesi che aderiranno
+all’UE il 1° maggio 2004)
+– Emmentaler
+ex 0406.9099
+– Emmentaler
+ex 0406.9099
 – Switzerland Swiss
+ex 0406.9099
+– Switzerland Swiss
+ex 0406.9099
 – Gruyère
+ex 0406.9099
+– Gruyère
+ex 0406.9099
 – Sbrinz
+ex 0406.9099
+– Sbrinz
+ex 0406.9099
 – Formaggio fresco
-– Formaggio grattugiato
-– Formaggio fuso
-– Formaggio a pasta molle
-– Formaggio a pasta semidura
-– Altri formaggi
-
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
 0406.10
+– Formaggio fresco
+0406.10
+– Formaggio grattugiato
 0406.20
+– Formaggio grattugiato
+0406.20
+– Formaggio fuso
 0406.30
+– Formaggio fuso
+0406.30
+– Formaggio a pasta molle
 0406.4029, 9019
+– Formaggio a pasta molle
+0406.4029, 9019
+– Formaggio a pasta semidura
 0406.4081, 9091
+– Formaggio a pasta semidura
+0406.4081, 9091
+– Altri formaggi
+0406.4089, 9099
+– Altri formaggi
 0406.4089, 9099
 
 2.30
+1.80 dal 1.5.2004
 2.30
+1.80 dal 1.5.2004
 1.50
+1.00 dal 1.5.2004
 2.30
+1.80 dal 1.5.2004
 1.10
+0.60 dal 1.5.2004
 1.10
+0.60 dal 1.5.2004
 2.30
+1.80 dal 1.5.2004
 1.10
+0.60 dal 1.5.2004
 1.10
+0.60 dal 1.5.2004
 1.10
-
-RS 632.10 allegato
+0.60 dal 1.5.2004
 
 5
 
