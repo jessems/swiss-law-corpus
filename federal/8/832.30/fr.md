@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20010101-fr-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20010601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20010601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents [OPA])
-du 19 décembre 1983 (Etat le 19 décembre 2000)
+du 19 décembre 1983 (Etat le 22 mai 2001)
 
 Le Conseil fédéral suisse,
 vu les articles 81 à 88 de la loi fédérale du 20 mars 19811 sur l’assurance-accidents
@@ -40,7 +40,7 @@ qui emploient des travailleurs en Suisse.3
 2 Il y a entreprise au sens de la présente ordonnance lorsqu’un employeur occupe un
 
 ou plusieurs travailleurs de façon durable ou temporaire, qu’il fasse usage ou non
-d’installations ou de locaux particuliers.
+d’installations ou d’équipements fixes.4
 Art. 2
 
 Exceptions
@@ -67,6 +67,9 @@ RS 822.11
 3
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3138).
+4
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 
 1
 
@@ -74,7 +77,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1e
 
 Prévention des accidents et des maladies professionnels
 
-a.4 Au service de circulation des Chemins de fer fédéraux suisses (CFF) et des
+a.5 Au service de circulation des Chemins de fer fédéraux suisses (CFF) et des
 chemins de fer concessionnaires, des téléphériques et funiculaires à concession fédérale, des entreprises automobiles et de trolleybus concessionnaires,
 ainsi que des entreprises de navigation à concession fédérale;
 b.
@@ -87,42 +90,35 @@ c.
 
 Aux installations nucléaires, en ce qui concerne la protection technique contre les radiations, la sûreté et la sécurité nucléaire ainsi que, pour la protection technique contre les radiations, aux entreprises soumises au contrôle de
 l’Office fédéral de la santé publique en vertu de l’ordonnance du 30 juin
-19765 concernant la protection contre les radiations;
+19766 concernant la protection contre les radiations;
 
 d.
 
 Aux entreprises qui construisent ou utilisent des installations au sens de la
-loi du 4 octobre 19636 sur les installations de transport par conduites, en ce
+loi du 4 octobre 19637 sur les installations de transport par conduites, en ce
 qui concerne la sécurité des installations de transport par conduites.
 
 3 Les prescriptions sur la sécurité au travail s’appliquent toutefois:
-
-4
-5
-6
-
-2
 
 a.
 
 Aux entreprises militaires en régie et à ceux des installations et appareils
 techniques de l’armée qui, en temps de paix, sont entretenus par des travailleurs des entreprises en régie;
 
-b.
-
-Aux ateliers, dépôts, stations motrices, chantiers et autres installations des
-entreprises mentionnées au 2e alinéa, lettre b, ainsi qu’aux activités qui n’ont
+b.8 aux ateliers, dépôts, stations motrices, chantiers navals et autres installations
+des entreprises mentionnées à l’al. 2, let. a, ainsi qu’aux activités qui n’ont
 pas de rapport direct avec le service de circulation;
-
-c.
-
-Aux hangars, ateliers, équipements techniques, installations et appareils
-d’entretien et d’essais d’aéronefs et de véhicules à moteur, appartenant aux
-entreprises de navigation aérienne, ainsi qu’aux entrepôts de carburants et de
-lubrifiants, y compris les installations de vidange des wagons-citernes et les
-autres installations pour le ravitaillement des aéronefs en carburant;
-
+c.9 aux hangars, ateliers, équipements techniques, installations et appareils d’entretien et d’essais d’aéronefs et de véhicules à moteur appartenant aux entreprises de navigation aérienne, ainsi qu’aux entrepôts de carburants et de lubrifiants, y compris les installations de remplissage des wagons-citernes et
+les autres installations pour le ravitaillement des aéronefs en carburant;
 d.
+
+5
+6
+7
+8
+9
+
+2
 
 Aux installations de sécurité aérienne situées dans l’enceinte et à l’extérieur
 des aérodromes, ainsi qu’à la préparation, à l’utilisation et à l’entretien du
@@ -134,6 +130,10 @@ Nouvelle teneur selon le ch. II 29 de l’O du 25 nov. 1998, en vigueur depuis l
 [RO 1976 1573 1961, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 art. 21 ch. 4,
 1988 1561, 1991 1459 art. 22 ch. 2. RO 1994 1947 art. 140 al. 1 ch. 1]
 RS 746.1
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 
 832.30
 
@@ -151,9 +151,12 @@ positions et mesures de protection qui répondent aux prescriptions de la prése
 travail.
 2 L’employeur doit veiller à ce que l’efficacité des mesures et des installations de
 protection ne soit pas entravée.
-3 Si des constructions, des parties de bâtiment, des installations et appareils techniques, ou des procédés de travail sont modifiés, ou si des matières nouvelles sont utilisées dans l’entreprise, l’employeur doit adapter les mesures et les installations de
-protection aux nouvelles conditions. Les procédures d’approbation des plans et
-d’autorisation d’exploiter au sens des articles 7 et 8 de la loi sur le travail sont réservées.
+
+3 Si des constructions, des parties de bâtiment, des équipements de travail (machines, appareils, outils ou installations utilisés au travail) ou des procédés de travail
+sont modifiés, ou si des matières nouvelles sont utilisées dans l’entreprise,
+l’employeur doit adapter les mesures et les installations de protection aux nouvelles
+conditions. Les procédures d’approbation des plans et d’autorisation d’exploiter au
+sens des art. 7 et 8 de la LTr sont réservées.10
 
 Art. 4
 
@@ -163,16 +166,32 @@ Si la sécurité des travailleurs ne peut plus être assurée d’une autre mani
 emplacements de travail ou aux installations touchés jusqu’à ce que le dommage ait
 été réparé ou le défaut supprimé, à moins que l’interruption du travail n’accroisse le
 danger.
-Art. 5
+Art. 511
 
-Equipements individuels de protection
+Equipements de protection individuelle
 
 Si les risques d’accidents ou d’atteintes à la santé ne peuvent pas être éliminés par
-des mesures d’ordre technique ou administratif, ou ne peuvent l’être que partiellement, l’employeur mettra à la disposition des travailleurs des équipements individuels de protection tels que vêtements, casques et chaussures de protection, lunettes
-et écrans de protection, appareils de protection des voies respiratoires, protecteurs de
-l’ouïe, produits pour la protection de la peau et, au besoin, des sous-vêtements spéciaux, dont l’utilisation peut raisonnablement être exigée. L’employeur doit veiller à
-ce que les équipements soient toujours en parfait état et prêts à être utilisés.
-Art. 67
+des mesures d’ordre technique ou organisationnel, ou ne peuvent l’être que partiellement, l’employeur mettra à la disposition des travailleurs des équipements de protection individuelle (EPI) tels que casques de protection, protège-cheveux,
+lunettes et écrans de protection, protecteurs d’ouïe, appareils de protection des voies
+respiratoires, chaussures, gants et vêtements de protection, dispositifs de protection
+contre les chutes et la noyade, produits de protection de la peau et, au besoin, sousvêtements spéciaux, dont l’utilisation peut être raisonnablement exigée. L’employeur doit veiller à ce que ces équipements soient toujours en parfait état et prêts à
+être utilisés.
+
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+3
+
+832.30
+
+Art. 612
+
+Prévention des accidents et des maladies professionnels
 
 Information et instruction des travailleurs
 
@@ -182,17 +201,6 @@ L’employeur veille à ce que tous les travailleurs occupés dans son entrepris
 compris ceux provenant d’une entreprise tierce, soient informés des risques auxquels
 ils sont exposés dans l’exercice de leur activité et instruits des mesures à prendre
 pour les prévenir. Cette information et cette instruction doivent être dispensées lors
-7
-
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
-
-3
-
-832.30
-
-Prévention des accidents et des maladies professionnels
-
 de l’entrée en service ainsi qu’à chaque modification importante des conditions de
 travail; elles doivent être répétées si nécessaire.
 2
@@ -205,7 +213,7 @@ L’employeur veille à ce que les travailleurs observent les mesures relatives 
 L’information et l’instruction doivent se dérouler pendant les heures de travail et
 ne peuvent être mises à la charge des travailleurs.
 
-Art. 6a8
+Art. 6a13
 
 Droit d’être consulté
 
@@ -239,13 +247,15 @@ des travailleurs ayant été formés spécialement à cet effet. L’employeur f
 tout travailleur qui exécute seul un travail dangereux.
 2 Lorsque des travaux comportant des dangers particuliers sont exécutés, l’effectif
 
-des travailleurs occupés à ces travaux ainsi que le nombre ou la quantité des installations, appareils et matières qui présentent des dangers doivent être limités au strict
-nécessaire.
+des travailleurs occupés à ces travaux ainsi que le nombre ou la quantité des instal-
 
-8
+12
+13
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
 Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
 2374).
 
@@ -253,7 +263,9 @@ Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1
 
 Ordonnance
 
-Art. 99
+lations, équipements de travail et matières qui présentent des dangers doivent être
+limités au nécessaire.14
+Art. 915
 
 Coopération de plusieurs entreprises
 
@@ -266,13 +278,12 @@ Les employeurs sont tenus de s’informer réciproquement et d’informer leurs 
 L’employeur doit expressément attirer l’attention d’un tiers sur les exigences de la
 sécurité au travail au sein de l’entreprise lorsqu’il lui donne mandat, pour son entreprise:
 
-a.
-
-de concevoir, de construire, de modifier ou de remettre en état des installations;
-
+a.16 de concevoir, de construire, de modifier ou d'entretenir des équipements de
+travail ainsi que des bâtiments et autres constructions;
 b.
 
-de livrer des installations et appareils techniques ou des matières dangereuses pour la santé;
+de livrer des équipements de travail17 ou des matières dangereuses pour la
+santé;
 
 c.
 
@@ -288,17 +299,27 @@ Section 2: Obligations du travailleur
 Art. 11
 1 Le travailleur est tenu de suivre les directives de l’employeur en matière de sécurité
 
-au travail et d’observer les règles de sécurité généralement reconnues. Il doit en particulier utiliser les équipements individuels de protection et s’abstenir de porter atteinte à l’efficacité des mesures de sécurité.
-2 Lorsqu’un travailleur constate des défauts qui compromettent la sécurité au travail,
-il doit immédiatement les éliminer. S’il n’est pas en mesure de le faire ou s’il n’y est
-pas autorisé, il doit aviser l’employeur dans les meilleurs délais.
-3 Le travailleur ne doit pas se mettre dans un état tel qu’il expose sa personne ou
-celle d’autres travailleurs à un danger. Cela vaut en particulier pour la consommation d’alcool ou d’autres produits enivrants.
+au travail et d’observer les règles de sécurité généralement reconnues. Il doit en particulier utiliser les EPI et s’abstenir de porter atteinte à l’efficacité des installations
+de protection.18
 
-9
+14
+15
+16
+17
 
+18
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle expression selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin
+2001 (RO 2001 1393). Il a été tenu compte de cette modification dans tout le présent
+texte.
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 
 5
 
@@ -306,7 +327,13 @@ Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er
 
 Prévention des accidents et des maladies professionnels
 
-Chapitre 2a:10
+2 Lorsqu’un travailleur constate des défauts qui compromettent la sécurité au travail,
+il doit immédiatement les éliminer. S’il n’est pas en mesure de le faire ou s’il n’y est
+pas autorisé, il doit aviser l’employeur sans délai.19
+3 Le travailleur ne doit pas se mettre dans un état tel qu’il expose sa personne ou
+celle d’autres travailleurs à un danger. Cela vaut en particulier pour la consommation d’alcool ou d’autres produits enivrants.
+
+Chapitre 2a:20
 Appel à des médecins du travail et autres spécialistes de la sécurité
 au travail
 Art. 11a
@@ -335,7 +362,7 @@ dans l’entreprise.
 3 Faire appel à des spécialistes de la sécurité au travail ne décharge pas l’employeur
 de sa responsabilité en matière de sécurité au travail.
 
-Art. 11b11
+Art. 11b21
 
 Directives sur l’obligation de faire appel à des spécialistes
 de la sécurité au travail
@@ -343,10 +370,28 @@ de la sécurité au travail
 1 La commission de coordination prévue à l’article 85, 2e alinéa, de la loi (commis-
 
 sion de coordination) édicte des directives au sujet de l’article 11a, 1er et
-2e alinéas.12
+2e alinéas.22
 2 Si l’employeur se conforme aux directives, il est présumé avoir satisfait à l’obligation de faire appel à des spécialistes de la sécurité au travail.
 3 L’employeur peut satisfaire à l’obligation de faire appel à des spécialistes de la sécurité au travail d’une autre manière que celle qui est prévue par les directives s’il
 prouve que la protection de la santé des travailleurs et que leur sécurité sont garanties.
+
+19
+20
+21
+22
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
+Voir aussi la disp. fin. mod. 1er juin 1993, à la fin du présent texte.
+Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
+spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
+
+832.30
+
+Ordonnance
 
 Art. 11c
 
@@ -357,30 +402,14 @@ de la sécurité au travail
 
 de la sécurité au travail, l’organe d’exécution compétent prévu aux articles 47 à 51
 peut prendre, relativement à cette obligation, une décision conformément à l’article 64.
-
-10
-11
-12
-
-6
-
-Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
-Voir aussi la disp. fin. mod. 1er juin 1993, à la fin du présent texte.
-Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
-spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
-
-832.30
-
-Ordonnance
-
 2 Si l’organe d’exécution compétent en matière de prévention des accidents profes-
 
 sionnels n’est pas le même que celui qui est compétent pour la prévention des maladies professionnelles, les deux organes s’entendent sur la décision à prendre.
-Art. 11d13 Qualification des spécialistes de la sécurité au travail
+Art. 11d23 Qualification des spécialistes de la sécurité au travail
 1 Sont réputés spécialistes de la sécurité au travail les médecins du travail, les hygié-
 
 nistes du travail, les ingénieurs de sécurité et les chargés de sécurité qui satisfont aux
-exigences de l’ordonnance du 25 novembre 199614 sur les qualifications des spécialistes de la sécurité au travail.
+exigences de l’ordonnance du 25 novembre 199624 sur les qualifications des spécialistes de la sécurité au travail.
 2 La preuve d’une formation suffisante est considérée comme apportée si l’employeur ou la personne concernée peut produire des certificats attestant l’acquisition
 d’une formation de base et d’une formation complémentaire ou postgraduée conformes à l’ordonnance visée au 1er alinéa.
 3 Si de tels certificats ne peuvent pas être produits, l’employeur ou la personne concernée doit donner la preuve que la formation acquise est équivalente. Des formations de base et des formations complémentaires ou postgraduées accomplies en
@@ -389,32 +418,22 @@ moins les exigences de l’ordonnance visée au 1er alinéa.
 4 Les organes d’exécution procèdent au contrôle des qualifications des spécialistes
 de la sécurité au travail.
 
-Art. 11dbis15
+Art. 11dbis25
 
 Décisions relatives aux qualifications des spécialistes de la sécurité
 au travail
 
 1 Avant de rendre leurs décisions, les organes d’exécution doivent consulter l’Office
-fédéral des assurances sociales (office fédéral) et le Secrétariat d’Etat à l’Economie16
+fédéral des assurances sociales (office fédéral) et le Secrétariat d’Etat à l’Economie26
 (seco).
 2 Les décisions doivent être notifiées à l’employeur ainsi qu’à la personne concernée
 et communiquées à l’office fédéral. La personne concernée dispose des mêmes voies
 de recours que l’employeur.
 
-Art. 11e
-
-Tâches des spécialistes de la sécurité au travail
-
-1 Les spécialistes de la sécurité au travail ont notamment les fonctions suivantes:
-
-a.17 Ils procèdent, en collaboration avec l’employeur et après avoir consulté les
-travailleurs ou leurs représentants au sein de l’entreprise et les supérieurs
-13
-14
-15
-16
-
-17
+23
+24
+25
+26
 
 Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
 spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
@@ -424,8 +443,6 @@ sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
 Nouvelle dénomination selon l’art. 22 al. 1 ch. 15 de l’O du 17 nov. 1999, en vigueur
 depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
 tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
 
 7
 
@@ -433,22 +450,31 @@ Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er
 
 Prévention des accidents et des maladies professionnels
 
+Art. 11e
+
+Tâches des spécialistes de la sécurité au travail
+
+1 Les spécialistes de la sécurité au travail ont notamment les fonctions suivantes:
+
+a.27 Ils procèdent, en collaboration avec l’employeur et après avoir consulté les
+travailleurs ou leurs représentants au sein de l’entreprise et les supérieurs
 compétents, à une évaluation des risques pour la sécurité et la santé des travailleurs;
 b.
 
 Ils conseillent l’employeur sur les questions de sécurité au travail et le renseignent en particulier sur:
 1. Les mesures destinées à remédier aux défauts et à réduire les risques,
-2. L’acquisition de nouvelles installations et de nouveaux appareils ainsi
-que l’introduction de nouvelles méthodes de travail, de nouveaux équipements de travail, de nouveaux matériaux et de nouvelles substances
-chimiques,
-3. Le choix des installations de sécurité et des équipements de protection
-individuelle,
-4. La formation et l’information des travailleurs sur les dangers professionnels auxquels ils sont exposés et sur l’utilisation des installations de
-sécurité et des équipements de protection ainsi que sur les autres mesures à prendre,
+2.28 l’acquisition de nouvelles installations et de nouveaux équipements
+de travail ainsi que sur l’introduction de nouvelles méthodes de travail,
+de nouveaux moyens d’exploitation, de nouveaux matériaux et de
+nouvelles substances chimiques,
+3.29 le choix des installations de protection et des EPI,
+4.30 l’instruction des travailleurs sur les dangers professionnels auxquels ils
+sont exposés et sur l’utilisation des installations de protection et des
+EPI ainsi que sur les autres mesures à prendre,
 5. L’organisation des premiers secours, de l’assistance médicale
 d’urgence, du sauvetage et de la lutte contre l’incendie;
 
-c.18 Ils sont à la disposition des travailleurs ou de leurs représentants au sein de
+c.31 Ils sont à la disposition des travailleurs ou de leurs représentants au sein de
 l’entreprise pour les questions relatives à leur sécurité et à leur santé sur le
 lieu de travail et les conseillent.
 2 Les médecins du travail procèdent aux examens médicaux qu’implique l’accom-
@@ -457,7 +483,33 @@ plissement de leurs tâches. Ils peuvent en outre, sur mandat de la Caisse natio
 suisse d’assurance en cas d’accidents (CNA), se charger des examens préventifs
 dans le domaine de la médecine du travail, visés aux articles 71 à 77.
 3 L’employeur délimite les attributions de chacun des spécialistes de la sécurité au
-travail dans son entreprise et fixe par écrit leurs tâches et compétences; il doit consulter au préalable, conformément à l’article 6a, les travailleurs ou leurs représentants au sein de l’entreprise.19
+travail dans son entreprise et fixe par écrit leurs tâches et compétences; il doit consulter au préalable, conformément à l’article 6a, les travailleurs ou leurs représentants au sein de l’entreprise.32
+
+27
+28
+29
+30
+31
+32
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
+
+832.30
+
+Ordonnance
 
 Art. 11f
 
@@ -476,21 +528,6 @@ doit entraîner pour eux aucun préjudice.
 
 travail doivent pouvoir entrer directement en
 contact avec les travailleurs et avoir libre accès aux postes de travail; ils doivent en
-
-18
-19
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
-
-832.30
-
-Ordonnance
-
 outre pouvoir consulter les dossiers de l’employeur dont ils ont besoin pour exercer
 leur activité. L’employeur doit faire appel à eux avant de prendre des décisions ayant
 trait à la sécurité au travail, notamment avant de prendre des décisions concernant la
@@ -527,6 +564,13 @@ Aménagement et nettoyage
 
 substances nocives, inflammables ou explosives ne puissent s’y fixer ou s’y déposer
 en quantités qui mettent en danger la vie et la santé des travailleurs.
+
+9
+
+832.30
+
+Prévention des accidents et des maladies professionnels
+
 2 Dans la mesure où ces phénomènes ne peuvent être évités, les bâtiments et autres
 constructions doivent être conçus de manière à pouvoir être nettoyés facilement. Ils
 doivent en outre être nettoyés à intervalles réguliers.
@@ -540,13 +584,7 @@ Sols
 d’obstacles pouvant causer des chutes.
 2 Les obstacles qui ne peuvent être supprimés seront signalés de façon bien visible.
 
-9
-
-832.30
-
 Art. 15
-
-Prévention des accidents et des maladies professionnels
 
 Parois et portes vitrées
 
@@ -574,12 +612,12 @@ inhérents à l’exploitation, seront conçus de telle sorte qu’ils soient pr
 toute sécurité.
 2 Si les travailleurs doivent monter sur d’autres toits, des mesures destinées à prévenir les chutes seront prises auparavant.
 
-Art. 18
+Art. 1833
 
 Echelles fixes
 
 Les échelles fixes doivent être conçues et disposées de sorte qu’elles soient praticables en toute sécurité. Si la hauteur est importante, elles doivent être pourvues d’une
-protection dorsale et, au besoin, de glissières de sécurité ou de paliers.
+protection dorsale et, au besoin, de paliers intermédiaires ou d’une glissière de sécurité.
 Art. 19
 
 Passages
@@ -587,33 +625,33 @@ Passages
 1 Le nombre, la situation, les dimensions et la configuration des passages tels que
 
 routes, rampes, voies ferrées, couloirs, entrées, sorties et escaliers, tant à l’intérieur
-des bâtiments que dans l’enceinte de l’entreprise, doivent être tels que ces passages
-soient praticables en toute sécurité; au besoin, ils doivent être signalés.
-2 Les parties de bâtiment ou d’installations qui ne sont pas au niveau du sol doivent
-être accessibles au moyen d’escaliers ou de rampes. Des échelles fixes sont autorisées s’il s’agit de parties de bâtiment ou d’installations peu fréquentées ou si les différences de niveau sont faibles.
-3 Si les prescriptions relatives aux passages ne peuvent être entièrement observées
-sur certains lieux de travail, des mesures garantissant une sécurité équivalente doivent être prises.20
-
-20
+33
 
 10
 
-Nouvelle teneur selon l’art. 55 de l’O du 29 mars 2000 sur les travaux de construction, en
-vigueur depuis le 1er juillet 2000 (RS 832.311.141).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 
 832.30
 
 Ordonnance
 
+des bâtiments que dans l’enceinte de l’entreprise, doivent être tels que ces passages
+soient praticables en toute sécurité; au besoin, ils doivent être signalés.
+2 Les parties de bâtiment ou d’installations qui ne sont pas au niveau du sol doivent
+être accessibles au moyen d’escaliers ou de rampes. Des échelles fixes sont autorisées s’il s’agit de parties de bâtiment ou d’installations peu fréquentées ou si les différences de niveau sont faibles.
+3 Si les prescriptions relatives aux passages ne peuvent être entièrement observées
+sur certains lieux de travail, des mesures garantissant une sécurité équivalente doivent être prises.34
+
 Art. 20
 
 Voies d’évacuation et issues de secours
 
-1 Les postes de travail, locaux et bâtiments ainsi que l’enceinte de l’entreprise doi-
+1 En cas de danger les postes de travail, locaux et bâtiments ainsi que l’enceinte de
 
-vent pouvoir être évacués rapidement et sûrement en tout temps. Les passages qui
-servent également de voies d’évacuation en cas de danger doivent rester libres. Les
-voies d’évacuation seront signalées de manière appropriée.
+l’entreprise doivent pouvoir être évacués rapidement et sûrement à tout moment.35
+Les passages qui servent également de voies d’évacuation en cas de danger doivent
+rester libres. Les voies d’évacuation seront signalées de manière appropriée.
 2 En règle générale, les portes à un ou deux battants qui donnent sur une voie d’évacuation doivent s’ouvrir en direction de la sortie. D’autres portes ne sont en principe
 autorisées que s’il existe au moins encore une porte à un ou deux battants judicieusement disposée.
 3 Le nombre, la disposition et la conception des sorties et des cages d’escaliers doivent être adaptés à l’étendue et à l’affectation des bâtiments ou parties de bâtiment,
@@ -632,7 +670,21 @@ plates-formes, postes de travail placés au-dessus du sol, canaux ouverts, rése
 ainsi que les emplacements analogues seront munis de garde-corps ou de balustrades.
 2 Il est possible de renoncer aux garde-corps ou balustrades ou d’en réduire la hauteur, lorsque l’exécution de transports ou les opérations de fabrication le rendent indispensable et qu’une solution équivalente est adoptée.
 
+34
+35
+
+Nouvelle teneur selon l’art. 55 de l’O du 29 mars 2000 sur les travaux de construction, en
+vigueur depuis le 1er juillet 2000 (RS 832.311.141).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+11
+
+832.30
+
 Art. 22
+
+Prévention des accidents et des maladies professionnels
 
 Quais de chargement et rampes d’accès
 
@@ -654,96 +706,144 @@ manière à assurer une exploitation exempte de risques.
 lisés, sauf celles qui se trouvent sur des chantiers, doivent être noyées au niveau du
 sol. Elles seront disposées de telle sorte que les travailleurs puissent éviter les véhicules.
 
-11
-
-832.30
-
-Prévention des accidents et des maladies professionnels
-
-Section 2: Installations et appareils techniques
-Art. 24
+Section 2: Equipements de travail36
+Art. 2437
 
 Principe
 
-Les installations et appareils techniques doivent être conçus, montés, disposés, entretenus et protégés de telle manière que, lorsqu’ils sont utilisés conformément aux
-prescriptions et avec tout le soin requis, ils ne mettent pas en danger la vie et la santé
-des travailleurs.
+1 Des équipements de travail ne peuvent être employés dans les entreprises au sens
+
+de la présente ordonnance que dans la mesure où ils ne mettent pas en danger, s’ils
+sont utilisés avec soin et conformément à leur destination, la sécurité et la santé des
+travailleurs.
+2 L’exigence visée à l’al. 1 est notamment considérée comme remplie si l’employeur
+emploie des équipements de travail qui répondent aux exigences des prescriptions
+relatives à la mise en circulation.
+3 Les équipements de travail pour lesquels il n’existe aucune réglementation sur la
+
+mise en circulation doivent au moins répondre aux exigences fixées aux art. 25 à 32
+et 34, al. 2. Il en va de même pour les équipements de travail qui ont été utilisés
+pour la première fois avant le 31 décembre 1996 (art. 18, al. 1, de l’O du 12 juin
+1995 sur la sécurité d’installations et d’appareils techniques38).
 Art. 25
 
 Capacité de charge
 
-Les installations et appareils techniques doivent être conçus de manière à supporter
-les charges et les contraintes auxquelles ils sont soumis lorsqu’ils sont utilisés conformément aux prescriptions. La capacité de charge sera, au besoin, indiquée de manière bien visible.
-Art. 26
+Les équipements de travail doivent être conçus de manière à supporter les charges et
+les contraintes auxquelles ils sont soumis lorsqu’ils sont utilisés conformément aux
+prescriptions. La capacité de charge sera, au besoin, indiquée de manière bien visible.
 
-Aménagement et nettoyage
-
-1 Les installations et appareils techniques doivent être conçus de telle sorte que des
-
-substances nocives, inflammables ou explosives, ne puissent s’y fixer ou s’y déposer
-en quantités qui mettent en danger la vie ou la santé des travailleurs.
-2 Dans la mesure où ces phénomènes ne peuvent être évités, les installations et appareils techniques doivent être conçus de manière à pouvoir être nettoyés facilement.
-Ils doivent en outre être nettoyés à intervalles réguliers.
-
-Art. 27
-
-Accessibilité
-
-Les installations et appareils techniques doivent être accessibles sans danger pour les
-besoins de l’exploitation et de l’entretien; à défaut, les mesures de sécurité nécessaires doivent être prises.
-Art. 28
-
-Dispositifs de protection
-
-Les installations et appareils techniques munis de dispositifs de protection ne doivent pouvoir être utilisés que si ces dispositifs sont en position de sécurité.
-Art. 29
-
-Sources d’inflammation
-
-1 Dans les zones exposées à un danger d’incendie ou d’explosion, les installations et
-
-appareils techniques doivent être conçus et utilisés de telle manière qu’ils ne constituent pas des sources d’inflammation et qu’aucune substance ne puisse s’enflammer
-ou se décomposer.
-2 Les mesures de sécurité nécessaires seront prises pour prévenir la formation de
-charges électrostatiques.
+36
+37
+38
 
 12
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+RS 819.11
 
 832.30
 
 Ordonnance
 
-Art. 30
+Art. 26
+
+Aménagement et nettoyage
+
+1 Les équipements de travail doivent être conçus de telle sorte que des substances
+
+nocives, inflammables ou explosives, ne puissent s’y fixer ou s’y déposer en quantités qui mettent en danger la vie ou la santé des travailleurs.
+2 Dans la mesure où ces phénomènes ne peuvent être évités, les équipements de tra-
+
+vail doivent être conçus de manière à pouvoir être nettoyés facilement. Ils doivent en
+outre être nettoyés à intervalles réguliers.
+Art. 2739
+
+Accessibilité
+
+Les équipements de travail doivent être accessibles sans danger pour les besoins de
+l’exploitation en conditions de service normales ou particulières (art. 43) et de l’entretien; à défaut, les mesures de protection nécessaires doivent être prises. Les exigences en matière d’hygiène requises aux termes de l’ordonnance 3 du 18 août 1993
+relative à la loi sur le travail (OLT 3)40, notamment en ce qui concerne les principes
+ergonomiques, doivent être remplies.
+Art. 2841
+
+Dispositifs et mesures de protection
+
+1 Les équipements de travail constituant, lors de leur utilisation, un danger pour les
+
+travailleurs dû à des éléments en mouvement, doivent être munis de dispositifs de
+protection appropriés empêchant l’accès ou les interventions dans la zone dangereuse où se trouvent les éléments en mouvement.
+2 Si le mode de fonctionnement prévu exige des interventions avec les mains dans
+
+les zones où se trouvent des outils en mouvement, les équipements de travail doivent
+être munis de dispositifs de protection adéquats, et des mesures de protection doivent être prises pour interdire l’accès involontaire à la zone.
+3 Les équipements de travail constituant un danger pour les travailleurs dû au contact corporel involontaire avec des parties à température élevée ou très basse, à des
+chutes ou à des projections d’objets, ou à des fuites de substances ou de gaz, doivent
+être munis de dispositifs de protection, ou des mesures de protection appropriées
+doivent être prises.
+4 Les équipements de travail munis de dispositifs de protection ne doivent pouvoir
+
+être utilisés que si ces dispositifs sont en position de sécurité ou si, en conditions de
+service particulières, la sécurité est garantie d’une autre manière.
+Art. 29
+
+Sources d’inflammation
+
+1 Dans les zones exposées à un danger d’incendie ou d’explosion, les équipements
+
+de travail doivent être conçus et utilisés de telle manière qu’ils ne constituent pas
+
+39
+40
+41
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+RS 822.113
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+13
+
+832.30
+
+Prévention des accidents et des maladies professionnels
+
+des sources d’inflammation et qu’aucune substance ne puisse s’enflammer ou se décomposer.42
+2 Les mesures de sécurité nécessaires seront prises pour prévenir la formation de
+charges électrostatiques.
+
+Art. 3043
 
 Dispositifs de commande
 
-1 Les dispositifs de commande des installations et appareils techniques doivent être
+1 Les équipements de travail et, au besoin, leurs unités fonctionnelles doivent être
 
-disposés, conçus ou protégés de manière à empêcher toute manipulation compromettant la sécurité.
-2 Ils doivent être facilement reconnaissables et accessibles du poste de surveillance
+munis de dispositifs permettant de les séparer ou de les déconnecter de n’importe
+quelles sources d’énergie. Toute énergie résiduelle dangereuse doit pouvoir, le cas
+échéant, être éliminée. Les dispositifs doivent être protégés contre tout réenclenchement susceptible de présenter un danger pour les travailleurs.
+2 Les dispositifs de commande qui ont une influence sur la sécurité de fonctionne-
 
-et de service des installations techniques.
-3 Les unités fonctionnelles d’une installation technique doivent pouvoir être arrêtées
+ment des équipements de travail doivent remplir leur fonction avec fiabilité, être
+installés de façon à être bien visibles et aisément identifiables, et être munis d’un
+marquage correspondant.
+3 La mise en marche des équipements de travail ne doit pouvoir s’effectuer que par
+une action volontaire sur le système de commande prévu à cet effet.
+4 Chaque équipement de travail doit être muni des dispositifs nécessaires permettant
 
-séparément si la sécurité l’exige.
-4 Si la sécurité l’exige, les installations techniques et, au besoin leurs unités fonc-
-
-tionnelles, seront munies, pour permettre l’exécution des travaux d’entretien, de dispositifs de commande de sécurité judicieusement placés. Ces dispositifs doivent
-pouvoir être verrouillés en position d’arrêt lorsque l’unité fonctionnelle ne peut être
-embrassée du regard.
-5 Les installations techniques et, au besoin, leurs unités fonctionnelles. doivent être
-munies de dispositifs de déclenchement d’urgence si, pour des raisons de sécurité,
-un déclenchement ou un arrêt rapides sont nécessaires.
-
+d’effectuer les mises à l’arrêt nécessaires.
 Art. 31
 
 Réservoirs et conduites
 
 1 Les réservoirs, récipients, silos et tuyauteries doivent être munis des dispositifs de
 
-fermeture et de sécurité nécessaires. Ceux-ci seront disposés de façon à pouvoir être
-embrassés d’un coup d’oeil. Les mesures de sécurité appropriées doivent être prises
-lors des travaux de remplissage, de vidange ou d’entretien.
+fermeture et de protection nécessaires. Ceux-ci seront disposés de façon à être bien
+visibles. Les mesures de protection appropriées doivent être prises lors des travaux
+de remplissage, de vidange, d’entretien ou de nettoyage.44
 2 Les réservoirs, récipients et tuyauteries doivent être signalés de façon claire et indélébile si le contenu, la température, la pression ou des risques de confusion présentent un danger pour les travailleurs. Si le sens du courant n’est pas clairement reconnaissable, il doit être indiqué sur les tuyauteries.
 3 Les galeries destinées au passage de conduites doivent être conçues de façon à ga-
 
@@ -755,7 +855,24 @@ Installations de chauffage pour les besoins techniques
 
 1 Les installations de chauffage pour les besoins techniques doivent être aménagées
 
-et exploitées de manière à éviter, en particulier les incendies, les explosions, les retours de flammes et les intoxications. Une amenée d’air suffisante sera assurée dans
+et exploitées de manière à éviter, en particulier les incendies, les explosions, les re42
+43
+44
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
+
+tours de flammes et les intoxications. Une amenée d’air suffisante sera assurée dans
 les locaux où sont installés les foyers.
 2 Si des combustibles pouvant provoquer des explosions sont utilisés, des dispositifs
 
@@ -763,8 +880,49 @@ de décompression, en particulier des clapets d’explosion, doivent être insta
 des zones de travail et de passage. Leur efficacité ne doit pas être entravée. Lorsque
 des raisons d’ordre technique empêchent l’installation de tels dispositifs, d’autres
 mesures de sécurité doivent être prises.
+Art. 32a45
 
-13
+Utilisation des équipements de travail
+
+1 Les équipements de travail doivent être employés conformément à leur destination.
+
+Ils ne seront en particulier utilisés que pour les travaux et aux emplacements prévus
+à cet effet. Les instructions du fabricant concernant leur utilisation doivent être prises en considération.
+2 Les équipements de travail doivent être installés et intégrés dans l’environnement
+
+de travail de telle sorte que la sécurité et la santé des travailleurs soient garanties.
+Les exigences en matière d’hygiène requises aux termes de l’OLT 346, notamment en
+ce qui concerne les principes ergonomiques, doivent être remplies.
+3 Les équipements de travail utilisés sur différents sites doivent être soumis après
+chaque montage à un contrôle en vue de s’assurer de leur installation correcte, de
+leur parfait fonctionnement et du fait qu’ils peuvent être utilisés conformément à
+leur destination. Les résultats des contrôles doivent être consignés.
+4 Les nouveaux risques que présentent les équipements de travail qui ont subi d’importantes modifications ou qui sont utilisés à d’autres fins que celles qui sont prévues par le fabricant ou non conformément à leur destination, doivent être réduits de
+façon à garantir la sécurité et la santé des travailleurs.
+
+Art. 32b47
+
+Entretien des équipements de travail
+
+1 Les équipements de travail doivent être entretenus conformément aux instructions
+
+du fabricant. Il convient à cet égard de tenir compte de leur destination et du site
+d’exploitation. Les résultats des opérations d’entretien doivent être consignés.
+2 Les équipements de travail exposés à des influences nuisibles, comme la chaleur, le
+froid, les substances et les gaz corrosifs, doivent être contrôlés régulièrement selon
+un plan préétabli. Des contrôles doivent également être effectués lorsque des événements exceptionnels susceptibles d’avoir une incidence sur la sécurité des équipements de travail se sont produits. Les résultats des contrôles doivent être consignés.
+
+45
+46
+47
+
+Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001 (RO 2001
+1393).
+RS 822.113
+Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001 (RO 2001
+1393).
+
+15
 
 832.30
 
@@ -785,11 +943,12 @@ Bruit et vibrations
 1 Les bâtiments et parties de bâtiment doivent être aménagés de manière que le bruit
 
 ou les vibrations ne portent pas atteinte à la santé ou à la sécurité.
-2 Les installations et appareils techniques doivent être conçus, montés, disposés, entretenus et utilisés de façon que le bruit ou les vibrations ne portent pas atteinte à la
-santé ou à la sécurité.
-3 Les procédés de travail et de production doivent être conçus et appliqués de telle
-sorte que le bruit ou les vibrations ne portent pas atteinte à la santé ou a la sécurité.
+2 Les équipements de travail doivent être conçus de telle façon que le bruit ou les
 
+vibrations ne portent pas atteinte à la santé ou à la sécurité.48
+3 Les procédés de travail et de production doivent être conçus et appliqués de telle
+
+sorte que le bruit ou les vibrations ne portent pas atteinte à la santé ou a la sécurité.
 Art. 35
 
 Eclairage
@@ -802,7 +961,7 @@ garanties.
 
 Art. 36
 
-Dangers d’explosion ou d’incendie
+Dangers d’explosion et d’incendie49
 
 1 Dans les entreprises ou parties d’entreprise comportant un danger d’explosion ou
 
@@ -817,6 +976,20 @@ prises pour prévenir les explosions ou les incendies.
 3 Des mesures appropriées seront prises pour empêcher que des sources d’inflammation ne pénètrent dans des zones comportant un danger particulier d’explosion ou
 d’incendie et ne puissent y produire leurs effets.
 
+48
+49
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
+
 Art. 37
 
 Evacuation des déchets et entretien
@@ -825,14 +998,7 @@ Evacuation des déchets et entretien
 
 un état de propreté tel que la vie et la santé des travailleurs ne soient pas mises en
 danger.
-
-14
-
-832.30
-
-Ordonnance
-
-2 Lors de travaux d’entretien ou de nettoyage, toutes les mesures de protection nécessaires doivent être prises. Les installations, appareils, outils et autres moyens nécessaires à l’entretien et au nettoyage seront tenus à disposition.
+2 Lors de travaux d’entretien et de nettoyage, toutes les mesures de protection nécessaires doivent être prises. Les installations, appareils, outils et autres moyens nécessaires à l’entretien et au nettoyage doivent être tenus à disposition.50
 3 Les déchets seront évacués de manière appropriée et entreposés ou éliminés de
 telle sorte que les travailleurs ne courent pas de danger.
 4 Les travailleurs ne peuvent circuler dans les canalisations et installations sembla-
@@ -842,18 +1008,16 @@ bles que si les mesures de protection nécessaires ont été prises.
 Section 4: Organisation du travail
 Art. 38
 
-Vêtements de travail et équipements individuels de protection
+Vêtements de travail et EPI51
 
 1 Les
 
 travailleurs doivent porter des vêtements de travail appropriés à l’activité
 qu’ils exercent. Les vêtements de travail souillés ou endommagés doivent être nettoyés ou réparés lorsqu’ils présentent un danger pour celui qui les porte ou pour
 d’autres travailleurs.
-2 Les vêtements de travail et les équipements individuels de protection
+2 Les vêtements de travail et les EPI auxquels adhèrent des substances nocives doi-
 
-auxquels
-adhèrent des substances nocives ne doivent pas être rangés avec les autres vêtements
-et équipements individuels de protection.
+vent être rangés séparément des autres vêtements et des EPI.52
 Art. 39
 
 Accès interdit
@@ -871,38 +1035,53 @@ accessibles, signalés de manière bien visible et prêts à fonctionner.
 2 Les travailleurs doivent être instruits à intervalles convenables, en règle générale
 
 pendant le temps de travail, sur la conduite à observer en cas d’incendie.
+
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+17
+
+832.30
+
 Art. 41
+
+Prévention des accidents et des maladies professionnels
 
 Transport et entreposage
 
 1 Les objets et matériaux doivent être transportés et entreposés de façon qu’ils ne
 
 puissent pas se renverser, tomber ou glisser et par là constituer un danger.
-2 Des installations et appareils techniques appropriés doivent être mis à disposition
-et utilisés pour lever, porter et déplacer des charges lourdes ou encombrantes.
-3 Lors de l’empilage et de l’entreposage de colis et de marchandises en vrac, les mesures nécessaires doivent être prises dans chaque cas pour garantir la sécurité des
-travailleurs.
+2 Des équipements de travail appropriés doivent être mis à disposition et utilisés
 
-15
+pour lever, porter et déplacer des charges lourdes ou encombrantes.
+3 Lors de l’empilage et de l’entreposage de colis et de marchandises en vrac, les
 
-832.30
-
-Art. 42
-
-Prévention des accidents et des maladies professionnels
+mesures nécessaires doivent être prises selon les cas pour garantir la sécurité des
+travailleurs.53
+Art. 4254
 
 Transport de personnes
 
-Les installations et appareils techniques destinés exclusivement au transport de marchandises ne doivent pas être utilisés pour le transport de personnes. Ils doivent, au
-besoin, être signalés comme tel.
-Art. 43
+Les équipements de travail destinés exclusivement au transport de marchandises ne
+doivent pas être utilisés pour le transport de personnes. Ils doivent, au besoin, être
+signalés en conséquence.
+Art. 4355
 
-Travaux effectués sur des installations et appareils techniques
+Travaux effectués sur des équipements de travail
 
-L’ajustage et le réglage d’outils, la mise en place de dispositifs, l’introduction et le
-prélèvement des matières à traiter ainsi que les opérations analogues ne doivent être
-effectués, s’ils présentent un risque particulier d’accident, que sur des installations et
-appareils techniques dont les dangers auront été préalablement écartés.
+Les opérations exécutées en conditions de service particulières comme l’ajustage ou
+le changement de processus de fabrication, la mise au point ou le réglage, l’apprentissage (la programmation), la recherche ou l’élimination des défauts, le nettoyage et
+les travaux d’entretien, ne doivent être effectuées que sur des équipements de travail
+dont les dangers ont préalablement été écartés.
 Art. 44
 
 Emploi de substances nocives
@@ -918,21 +1097,38 @@ Dans ces cas, le temps utilisé à cet effet compte comme temps de travail.
 3 Les produits de consommation tels qu’aliments, boissons et tabac ne doivent pas
 entrer en contact avec des substances nocives.
 
-Art. 45
+Art. 4556
 
-Protection contre les radiations nocives
+Protection contre les rayonnements nocifs
 
 Toutes les mesures de protection nécessaires doivent être prises lors de l’utilisation
-de substances radioactives ou d’installations émettant des radiations ionisantes ainsi
-qu’en cas d’émission de radiations non ionisantes présentant un danger pour la
-santé.
-Art. 46
+de substances radioactives ou d’équipements de travail émettant des rayonnements
+53
+54
+55
+56
 
-Liquides inflammables
+18
 
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
+
+ionisants ainsi qu’en cas d’émission de rayonnements non ionisants présentant un
+danger pour la santé.
+Art. 4657
 Lorsque des liquides présentant un danger d’incendie sont produits, transformés,
 manipulés ou entreposés, il y a lieu de veiller à ce que ces liquides ou leurs vapeurs
-ne s’accumulent ou ne se répandent de manière à présenter un danger.
+ne puissent pas s’accumuler ou se répandre de manière dangereuse.
 
 Titre deuxième: Organisation
 Chapitre premier: Sécurité au travail
@@ -942,15 +1138,9 @@ Art. 47
 Organes cantonaux d’exécution de la loi sur le travail
 
 Les organes cantonaux d’exécution de la loi sur le travail surveillent l’application
-des prescriptions sur la sécurité au travail dans les entreprises et quant aux installa-
-
-16
-
-832.30
-
-Ordonnance
-
-tions et appareils techniques, à moins qu’un autre organe d’exécution ne soit compétent. Leur compétence en matière d’approbation des plans et d’autorisation d’exploiter découle des articles 7 et 8 de la loi sur le travail.
+des prescriptions sur la sécurité au travail dans les entreprises et quant aux équipements de travail, à moins qu’un autre organe d’exécution ne soit compétent. Leur
+compétence en matière d’approbation des plans et d’autorisation d’exploiter découle
+des articles 7 et 8 de la loi sur le travail.
 Art. 48
 
 Organes fédéraux d’exécution de la loi sur le travail
@@ -959,13 +1149,31 @@ Organes fédéraux d’exécution de la loi sur le travail
 
 fédéraux d’exécution de celle-ci collaborent à la surveillance de l’application des
 prescriptions sur la prévention des accidents dans le domaine qui ressortit à la
-CNA21 en vertu de l’article 49. La commission de coordination règle, sur proposition commune du seco et de la CNA, les détails de cette collaboration, notamment
-en ce qui concerne la compétence de prendre des décisions.22
+CNA58 en vertu de l’article 49. La commission de coordination règle, sur proposition commune du seco et de la CNA, les détails de cette collaboration, notamment
+en ce qui concerne la compétence de prendre des décisions.59
 2 Les organes fédéraux d’exécution de la loi sur le travail veillent à ce que les organes cantonaux appliquent les prescriptions sur la sécurité au travail de manière uniforme et à ce que cette activité soit coordonnée avec l’exécution des dispositions de
 la loi sur le travail relatives à l’hygiène et à l’approbation des plans. Si un organe
 cantonal n’observe pas les prescriptions, l’inspection fédérale du travail compétente
 attire son attention sur les règles en question et l’invite à les respecter. Le seco peut,
 au besoin, donner des instructions à l’organe cantonal. En cas d’inobservation persistante ou répétée des prescriptions, la commission de coordination doit être informée.
+
+57
+58
+59
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle expression selon le ch. I de l’O du 1er juin 1993 (RO 1993 1835).
+Nouvelle teneur de la phrase selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications
+des spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS
+822.116).
+
+19
+
+832.30
+
+Prévention des accidents et des maladies professionnels
+
 3 Les organes fédéraux d’exécution de la loi sur le travail surveillent l’application
 des prescriptions sur la prévention des accidents professionnels dans les administrations, les entreprises et les établissements de la Confédération, pour autant que la
 CNA ne soit pas compétente.
@@ -977,9 +1185,6 @@ a. Prévention des accidents professionnels
 
 1 La CNA surveille l’application des prescriptions sur la prévention des accidents
 professionnels dans les entreprises suivantes:
-
-21
-22
 
 1.
 
@@ -1010,17 +1215,6 @@ Entreprises de l’industrie des machines, de la métallurgie et de l’horloger
 
 Entreprises fabriquant du papier;
 
-Nouvelle expression selon le ch. I de l’O du 1er juin 1993 (RO 1993 1835).
-Nouvelle teneur de la phrase selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications
-des spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS
-822.116).
-
-17
-
-832.30
-
-Prévention des accidents et des maladies professionnels
-
 8.
 
 Tanneries et fabriques d’articles de cuir ou de chaussures;
@@ -1030,7 +1224,8 @@ Tanneries et fabriques d’articles de cuir ou de chaussures;
 Imprimeries;
 
 10. Exploitations forestières;
-11. Entreprises de l’industrie de la construction et travaux exécutés sur les chantiers de celles-ci par d’autres entreprises;
+11.60 Entreprises de l’industrie du bâtiment et travaux exécutés sur les chantiers
+de celles-ci par d’autres entreprises;
 12. Entreprises qui, à ciel ouvert ou sous terre, exploitent, traitent ou travaillent
 la pierre ou d’autres matériaux;
 13. Tuileries et entreprises de l’industrie de la céramique;
@@ -1043,31 +1238,35 @@ spéciaux ou industriels;
 (art. 2, 3e al., let. b);
 19. Entreprises auxiliaires ou accessoires des entreprises de navigation aérienne
 (art. 2, 3e al., let. c);
+60
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+Ordonnance
+
+832.30
+
 20. Entreprises qui fabriquent des produits contenant de l’amiante;
-21. Installations nucléaires et autres entreprises dans lesquelles sont utilisées des
-matières radioactives ou sont émises des radiations ionisantes; l’article 2, 2e
-alinéa, lettre c, est réservé;
+21.61 Installations nucléaires et autres entreprises dans lesquelles sont manipulées des matières radioactives ou dans lesquelles sont émis des rayonnements
+ionisantes; l’article 2, al. 2, let. c, est réservé;
 22. Entreprises de l’industrie textile;
 23. Entreprises qui produisent ou distribuent du gaz ou de l’électricité;
 24. Entreprises qui traitent ou distribuent de l’eau;
 25. Entreprises de l’industrie du bois.
 2 La CNA surveille en outre l’application des prescriptions sur la prévention des ac-
 
-cidents professionnels pour les installations et appareils techniques suivants:
-
-18
-
+cidents professionnels pour les équipements de travail suivants:62
 1.
 
 Installations de production automatiques ou à commande centrale, telles que
 groupes de fabrication et chaînes d’emballage ou de conditionnement;
 
-2.
-
-Systèmes de transport combinés comprenant notamment des transporteurs à
-bande ou à chaîne, des chaînes à godets, des transporteurs suspendus ou à
+2.63 Systèmes de transport combinés comprenant notamment des transporteurs à
+bande ou à chaîne, des élévateurs à godets, des transporteurs suspendus ou à
 rouleaux, des dispositifs pivotants, convoyeurs ou basculants, des montecharge spéciaux, des plates-formes de levage ou des gerbeurs;
-
 3.
 
 Ponts roulants, grues à portique ou pivotantes et grues sur camions;
@@ -1077,24 +1276,14 @@ Ponts roulants, grues à portique ou pivotantes et grues sur camions;
 Installations intérieures ou extérieures de nacelles ou sièges mobiles suspendus librement qui servent à effectuer des nettoyages, des crépissages ou
 d’autres travaux;
 
-832.30
-
-Ordonnance
-
 5.
 
 Ponts mobiles avec plates-formes ou sièges de travail levables ou orientables
 qui servent à exécuter des travaux;
 
-6.
-
-Magasins à hauts rayonnages dotés d’engins de manutention pour l’entreposage de charges uniformisées (emballages, marchandises sur palettes) dans
-les rayonnages;
-
-7.
-
-Installations mécaniques pour le parcage de véhicules;
-
+6.64 Magasins à hauts rayonnages dotés d’engins de manutention pour l’entreposage de charges uniformisées (fûts, marchandises sur palettes) dans les
+rayonnages;
+7.65 Installations mécaniques pour le parcage de véhicules routiers;
 8.
 
 Téléphériques de chantiers;
@@ -1107,6 +1296,30 @@ ou exploitées par les travailleurs des entreprises en régie;
 10. Installations de sécurité aérienne (art. 2, 3e al., let. d).
 3 La CNA surveille dans toutes les entreprises l’application des prescriptions sur la
 prévention des risques particuliers d’accidents inhérents à la personne du travailleur.
+
+61
+62
+63
+64
+65
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+21
+
+832.30
+
+Prévention des accidents et des maladies professionnels
+
 4 La CNA informe l’organe cantonal d’exécution de la loi sur le travail des interventions auxquelles elle procède en vertu du 2e alinéa.
 
 Art. 50
@@ -1122,8 +1335,8 @@ professionnelles dans toutes les entreprises.
 d’annoncer des travaux particulièrement dangereux pour la santé; il consulte au préalable la CNA et les organisations intéressées.
 3 La CNA peut émettre des directives sur les valeurs limites de concentration des
 
-substances toxiques aux postes de travail et sur les valeurs admissibles des agents
-physiques aux postes de travail.
+substances toxiques et sur les valeurs admissibles des agents physiques aux postes
+de travail.66
 Art. 51
 
 Organisations spécialisées
@@ -1148,20 +1361,15 @@ b.
 Organiser, d’entente avec la CNA, la collaboration des organes cantonaux
 d’exécution de la loi sur le travail dans le domaine de compétence de la
 CNA;
-19
-
-832.30
 
 c.
-
-Prévention des accidents et des maladies professionnels
 
 Confier aux organes fédéraux d’exécution de la loi sur le travail ou à la CNA
 des tâches qu’un organe cantonal n’est pas en mesure de remplir, faute de
 personnel ou de moyens matériels ou techniques, et cela jusqu’à ce que cet
 organe dispose des moyens nécessaires.
 
-Art. 52a23
+Art. 52a67
 
 Directives de la commission de coordination
 
@@ -1169,23 +1377,31 @@ Directives de la commission de coordination
 
 sécurité au travail, la commission de coordination peut élaborer des directives. Elle
 tient compte du droit international en la matière.
+
+66
+67
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Introduit par le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
+
+832.30
+
+Ordonnance
+
 2 L’employeur est présumé se conformer aux prescriptions sur la sécurité au travail
 concrétisées par les directives, s’il observe ces dernières.
 3 L’employeur peut se conformer aux prescriptions sur la sécurité au travail d’une
 autre manière que celle qui est prévue par les directives, s’il prouve que la sécurité
 des travailleurs est également garantie.
 
-Art. 5324
+Art. 5368
 
 Compétences de la commission de coordination
 
 La commission de coordination peut notamment:
-
-23
-24
-
-20
-
 a.
 
 arrêter la procédure que doivent suivre les organes d’exécution lorsqu’ils
@@ -1202,10 +1418,8 @@ c.
 promouvoir l’information et l’instruction des employeurs et des travailleurs
 dans l’entreprise, l’information des organes d’exécution ainsi que la formation et le perfectionnement de leurs agents;
 
-d.
-
-charger les organes d’exécution de la loi sur le travail d’annoncer des entreprises, installations, appareils et travaux de construction déterminés qui relèvent du domaine de compétence de la CNA ainsi que certains travaux dangereux pour la santé;
-
+d.69 charger les organes d’exécution de la loi sur le travail d’annoncer des entreprises, installations, équipements de travail et travaux de construction déterminés qui relèvent du domaine de compétence de la CNA ainsi que certains
+travaux dangereux pour la santé;
 e.
 
 développer la coordination entre l’exécution de la présente ordonnance et
@@ -1215,13 +1429,6 @@ f.
 
 organiser et coordonner avec d’autres institutions la formation complémentaire ou postgraduée et la formation continue des spécialistes de la sécurité
 au travail dans le cadre des prescriptions du Conseil fédéral.
-
-Introduit par le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
-Nouvelle teneur selon le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
-
-832.30
-
-Ordonnance
 
 Art. 54
 
@@ -1235,13 +1442,30 @@ Organisation
 
 1 La commission de coordination se donne un règlement intérieur, qu’elle soumet à
 
-l’approbation du département. Elle peut, selon les besoins, charger des sous-commissions d’examiner des questions particulières et se faire assister par des experts et
-des représentants d’organisations intéressées.
+l’approbation du département. Elle peut, selon les besoins, charger des commissions
+spécialisées d’examiner des questions particulières et se faire assister par des experts
+et des représentants d’organisations intéressées.70
+68
+69
+70
+
+Nouvelle teneur selon le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+23
+
+832.30
+
+Prévention des accidents et des maladies professionnels
+
 2 La CNA assure le secrétariat de la commission de coordination.
 
 Art. 56
 
-Fourniture de données
+Acquisition de données71
 
 Les organes d’exécution et les assureurs doivent fournir à la commission de coordination les renseignements lui permettant de constituer les bases nécessaires à son
 action, notamment à l’établissement de statistiques et au calcul du supplément de
@@ -1254,7 +1478,7 @@ Consultation des organisations intéressées
 
 La commission de coordination doit consulter les organisations intéressées avant
 toute décision importante. Par décisions importantes on entend notamment:
-a.25 L’émission de directives;
+a.72 L’émission de directives;
 b.
 
 L’élaboration de programmes de sécurité;
@@ -1284,25 +1508,32 @@ un rapport sur leur activité en matière de sécurité au travail.
 
 soumet à l’approbation du Conseil fédéral un rapport sur son activité de l’année précédente. Une fois approuvé, ce rapport est rendu public.
 
-25
-
-Nouvelle teneur selon le ch. I du l’O du 5 mai 1999 (RO 1999 1752).
-
-21
-
-832.30
-
-Prévention des accidents et des maladies professionnels
-
 Chapitre 2: Prévention des accidents non professionnels
 Art. 59
 1 La CNA et les autres assureurs gèrent une institution de droit privé appelée «Bu-
 
-reau suisse de prévention des accidents» (BPA) dont le champ d’activité s’étend à
-toute la Suisse.
-2 Le BPA encourage la prévention des accidents non professionnels, en particulier
+reau suisse de prévention des accidents» (bpa), dont le champ d’activité s’étend à
+toute la Suisse.73
 
-des accidents de la circulation, de sport et au foyer, notamment:
+71
+72
+73
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I du l’O du 5 mai 1999 (RO 1999 1752).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
+
+2 Le bpa encourage la prévention des accidents non professionnels, en particulier des
+
+accidents de la circulation, de sport et au foyer, notamment:74
 a.
 
 En informant le public des dangers d’accidents;
@@ -1314,11 +1545,10 @@ En conseillant d’autres organisations qui s’occupent de la prévention des a
 3 Il collabore avec les pouvoirs publics et les organisations à but analogue et coor-
 
 donne les efforts entrepris dans ce domaine.
-4 Chaque année, jusqu’à la fin juillet au plus tard, le BPA présente au Conseil fédé-
+4 Chaque année, jusqu’à la fin juillet au plus tard, le bpa présente au Conseil fédéral
 
-ral un rapport sur l’activité qu’il a déployée durant l’année précédente à charge du
-supplément de prime pour la prévention des accidents et maladies professionnels
-(art. 88, 2e al., LAA). Ce rapport est rendu public.
+un rapport sur l’activité qu’il a déployée durant l’année précédente à charge du supplément de prime pour la prévention des accidents et maladies professionnels (art.
+88, 2e al., LAA). Ce rapport est rendu public.75
 
 Titre troisième: Exécution des prescriptions sur la sécurité au travail
 Chapitre premier: Contrôles, instructions et exécution
@@ -1329,7 +1559,7 @@ Conseils
 
 1 Les organes d’exécution informent de manière appropriée les employeurs et les
 
-travailleurs ou leurs représentants au sein de l’entreprise des obligations leur incombant et des possibilités s’offrant à eux en matière de sécurité au travail.26
+travailleurs ou leurs représentants au sein de l’entreprise des obligations leur incombant et des possibilités s’offrant à eux en matière de sécurité au travail.76
 2 L’employeur a le droit de demander conseil à l’organe d’exécution compétent au
 sujet des mesures de sécurité qu’il doit prendre.
 
@@ -1343,15 +1573,29 @@ tenu de permettre aux organes d’exécution compétents, pendant les heures de 
 et, en cas d’urgence, également en dehors de celles-ci, d’accéder à tous les locaux et
 postes de travail, d’effectuer des vérifications et de prélever des échantillons.
 1bis Les travailleurs ou leurs représentants au sein de l’entreprise doivent, à leur demande, être associés d’une manière appropriée aux visites d’entreprises et enquêtes
-effectuées par les organes d’exécution.27
+effectuées par les organes d’exécution.77
+2 Les organes d’exécution sont autorisés à interroger l’employeur et, hors de la présence de tiers, les travailleurs occupés dans l’entreprise, sur l’application des prescriptions relatives à la sécurité au travail.
 
-22
+74
+75
+76
+77
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
+Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
+2374).
+
+25
 
 832.30
 
-Ordonnance
+Prévention des accidents et des maladies professionnels
 
-2 Les organes d’exécution sont autorisés à interroger l’employeur et, hors de la présence de tiers, les travailleurs occupés dans l’entreprise, sur l’application des prescriptions relatives à la sécurité au travail.
 3 Les employeurs et les travailleurs sont tenus de fournir aux organes d’exécution
 tous les renseignements dont ils ont besoin pour surveiller l’application des prescriptions sur la sécurité au travail. Si des investigations spéciales sont nécessaires,
 l’organe d’exécution peut exiger de l’employeur un rapport d’expertise technique.
@@ -1379,7 +1623,7 @@ de prescriptions sur la sécurité au travail et, lorsqu’elles sont fondées, 
 conformément aux articles 62, 64 à 69.
 
 Section 2: Instructions
-Art. 6428
+Art. 6478
 
 Décision
 
@@ -1391,32 +1635,28 @@ convenable pour les exécuter.
 2 L’employeur doit informer les travailleurs ou leurs représentants au sein de
 l’entreprise des exigences formulées par les organes d’exécution.
 
-26
-27
-28
-
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
-Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
-2374).
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
-
-23
-
-832.30
-
 Art. 65
 
-Prévention des accidents et des maladies professionnels
-
-Obligation de rendre compte
+Confirmation d'exécution de l'employeur79
 
 1 L’employeur doit aviser l’organe d’exécution qui a pris la décision, au plus tard à
-
 l’expiration du délai qui lui a été imparti, de l’exécution des mesures ordonnées.
 2 S’il ne peut pas respecter ce délai, il doit, avant l’expiration de celui-ci, présenter
 une demande de prolongation dûment motivée et en informer les travailleurs intéressés.
+
+78
+79
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
 
 Section 3: Exécution
 Art. 66
@@ -1430,7 +1670,7 @@ d’une autre manière aux prescriptions sur la sécurité au travail, son entre
 En cas d’urgence, les mesures nécessaires de contrainte (art. 67) seront prises.
 2 L’augmentation de prime est fixée conformément à l’article 113, 2e alinéa, de l’or-
 
-donnance du 20 décembre 198229 sur l’assurance-accidents et ordonnée par l’organe
+donnance du 20 décembre 198280 sur l’assurance-accidents et ordonnée par l’organe
 d’exécution compétent qui indiquera à partir de quand et pour quelle durée elle est
 valable. L’assureur doit prendre immédiatement la décision d’augmentation. Il
 adresse un double de celle-ci à l’organe d’exécution.
@@ -1446,7 +1686,8 @@ Mesures de contrainte
 
 tion compétent peut, au besoin avec le concours de l’autorité cantonale (art. 68),
 prendre les mesures nécessaires au rétablissement de l’ordre légal (art. 41 de la LF
-sur la procédure administrative30; ces mesures peuvent s’accompagner d’une augmentation de prime.
+du 20 déc. 1968 sur la procédure administrative81; ces mesures peuvent
+s’accompagner d’une augmentation de prime.
 2 Si la vie ou la santé de travailleurs est directement et sérieusement menacée, l’organe d’exécution compétent demande à l’autorité cantonale (art. 68) de prendre les
 mesures provisoires prévues à l’article 86, 2e alinéa, de la loi. L’autorité cantonale
 informe l’organe d’exécution compétent des mesures qu’elle a prises.
@@ -1458,44 +1699,40 @@ Autorité cantonale
 Les cantons désignent l’autorité compétente pour prendre les mesures de contrainte
 administrative prévues à l’article 86 de la loi et en informent la commission de coordination.
 
-29
-30
-
-24
-
-RS 832.202
-RS 172.021
-
-Ordonnance
-
-832.30
-
 Chapitre 2: Autorisation de déroger aux prescriptions
 Art. 69
 1 Les organes d’exécution peuvent, à la demande écrite de l’employeur, autoriser, à
 titre exceptionnel et dans le cas d’espèce, des dérogations aux prescriptions sur la
 sécurité au travail lorsque:
 
+80
+81
+
+RS 832.202
+RS 172.021
+
+27
+
+832.30
+
 a.
+
+Prévention des accidents et des maladies professionnels
 
 L’employeur prend une autre mesure aussi efficace, ou
 
-b.
-
-L’application de la prescription conduirait à une rigueur excessive et que la
-dérogation ne compromet pas la protection des travailleurs.
-
+b.82 l’application de la prescription serait d’une rigueur excessive et que la dérogation demandée est compatible avec la protection des travailleurs.
 2 Avant
 
 de présenter sa demande, l’employeur doit consulter, conformément à
 l’article 6a, les travailleurs touchés ou leurs représentants au sein de l’entreprise. Il
-doit consigner le résultat de cette consultation dans sa requête.31
+doit consigner le résultat de cette consultation dans sa requête.83
 3 L’octroi ou le refus de l’autorisation est notifié à l’employeur au moyen d’une décision. L’employeur doit porter à la connaissance des travailleurs intéressés, de manière appropriée, l’autorisation qui lui a été accordée.
-4 Lorsqu’un organe cantonal d’exécution de la loi sur le travail est compétent pour
-accorder une autorisation, il requiert au préalable le rapport de l’organe d’exécution
-fédéral et, par son intermédiaire, celui de la CNA.
 
-Chapitre 3:32 Banque de données de la commission de coordination
+4 Lorsque c’est l’organe cantonal d’exécution de la loi sur le travail qui est compétent pour accorder une autorisation, il requiert au préalable le rapport de l’organe
+d’exécution fédéral et, par son intermédiaire, celui de la CNA.84
+
+Chapitre 3:85 Banque de données de la commission de coordination
 Art. 69a
 1 La banque de données relatives à l’exécution des prescriptions sur la sécurité au
 travail de la commission de coordination est gérée par la CNA.
@@ -1503,10 +1740,6 @@ travail de la commission de coordination est gérée par la CNA.
 
 données pour surveiller l’observation des prescriptions sur la sécurité au travail et
 sur la sécurité des installations et appareils techniques ainsi que pour les exécuter:
-
-31
-32
-
 a.
 
 la CNA;
@@ -1520,21 +1753,31 @@ c.
 les organes spécialisés si le contrat passé avec la CNA en vertu de l’art. 51
 leur accorde un droit d’accès.
 
-Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2374).
-Introduit par le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2917).
-
-25
-
-832.30
-
-Prévention des accidents et des maladies professionnels
-
 Titre quatrième: Prévention dans le domaine de la médecine du travail
 Chapitre premier: Assujettissement
 Art. 70
 1 Afin de prévenir des maladies professionnelles propres à des catégories d’entreprises ou à des genres de travaux déterminés ainsi que pour prévenir certains risques
+
+82
+83
+84
+85
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2917).
+
+832.30
+
+Ordonnance
+
 d’accidents inhérents à la personne du travailleur, la CNA peut, par une décision, assujettir une entreprise, une partie d’entreprise ou un travailleur aux prescriptions sur
 la prévention dans le domaine de la médecine du travail.
 2 Lors de l’assujettissement, la CNA doit tenir compte de la nature des travaux effectués, de l’expérience acquise et des enseignements de la science. Si les conditions
@@ -1556,55 +1799,65 @@ Généralités
 criptions sur la prévention dans le domaine de la médecine du travail soient soumis à
 des examens médicaux préventifs. Un examen préventif doit en outre être demandé à
 la CNA dès qu’il apparaît qu’un travailleur court un danger accru.
-2 La CNA détermine le genre des examens et surveille leur déroulement.
-3 L’employeur doit confier l’exécution de ces examens au médecin le plus proche
-qui soit apte à y procéder. La CNA peut aussi procéder elle-même aux examens ou y
-faire procéder.
-4 Après chaque examen, le médecin adresse à la CNA le rapport qui lui est demandé
+2 La CNA détermine le genre des examens et surveille leur exécution.86
+3 L’employeur doit confier ces examens au médecin le plus proche qui soit apte à y
+procéder. La CNA peut aussi les faire elle-même ou y faire procéder.87
+4 Les examens faits, le médecin adresse à la CNA le rapport qui lui est demandé,
 
 dans lequel il fait part de son avis quant à l’aptitude du travailleur (art. 78). S’il y a
-des raisons pour que le travailleur doive cesser immédiatement d’exercer l’activité
-dangereuse, le médecin en informe la CNA dans les plus brefs délais.
+des raisons pour que le travailleur cesse immédiatement d’exercer l’activité dangereuse, le médecin en informe la CNA sans délai.88
 Art. 72
 
 Examens d’embauche
 
-1 L’employeur doit annoncer à la CNA, au plus tard 30 jours après l’entrée en ser-
+1 L’employeur doit annoncer à la CNA, au plus tard 30 jours après le début des tra-
 
-vice, tout nouveau travailleur auquel s’appliquent les prescriptions sur la prévention
+vaux, tout nouveau travailleur auquel s’appliquent les prescriptions sur la prévention
 dans le domaine de la médecine du travail. Celle-ci examine si le travailleur a déjà
 fait l’objet d’une décision quant à son aptitude à exécuter les travaux en cause
 
-26
+86
+87
+88
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+29
 
 832.30
 
-Ordonnance
+Prévention des accidents et des maladies professionnels
 
 (art. 78) et indique à l’employeur si un examen d’embauche est nécessaire. La CNA
-peut autoriser des dérogations à l’obligation d’annoncer les nouveaux travailleurs.
+peut autoriser des dérogations à l’obligation d’annoncer les nouveaux travailleurs.89
 2 Les travailleurs auxquels s’appliquent les prescriptions sur les examens préventifs
 et qui n’ont pas fait l’objet d’une décision quant à leur aptitude, doivent subir un
-examen au plus tard 30 jours après réception de la communication de la CNA.
-3 Les travailleurs appelés à exécuter des tâches dans l’air comprimé, tels que les tra-
+examen médical au plus tard 30 jours après réception de la communication de la
+CNA.90
+3 Les travailleurs appelés à exécuter des travaux dans l’air comprimé, comme les tra-
 
-vaux réalisés à l’aide de scaphandres ou de caissons, doivent immédiatement être
-annoncés. L’examen d’embauche doit avoir lieu avant l’entrée en service. Le travailleur ne doit pas être occupé à de tels travaux avant que la CNA ne se soit prononcée sur son aptitude.
+vaux en plongée ou en caissons, doivent être immédiatement annoncés. L’examen
+d’embauche doit avoir lieu avant le début des travaux. Le travailleur ne doit pas être
+occupé à de tels travaux avant que la CNA ne se soit prononcée sur son aptitude.91
 4 La CNA peut également, pour d’autres activités et expositions, faire procéder à un
 
-examen d’embauche avant le début des travaux ou y procéder elle-même si une occupation, même de courte durée, peut mettre en danger le travailleur ou que la poursuite de sa formation dépende de la décision d’aptitude.33
+examen d’embauche avant le début des travaux ou y procéder elle-même si une occupation, même de courte durée, peut mettre en danger le travailleur ou que la poursuite de sa formation dépende de la décision d’aptitude.92
 Art. 73
 
 Examens de contrôle
 
-1 Selon le résultat de l’examen médical et les conditions dans lesquelles les tra-
+1 Selon le résultat de l’examen médical et les conditions de travail, la CNA prescrit
 
-vailleurs doivent travailler, la CNA prescrit à certains intervalles des examens de
-contrôle.
+des examens de contrôle périodiques.93
 2 Les travailleurs qui, à la date fixée pour un examen de contrôle, n’exercent pas de
-travaux rendant ce contrôle obligatoire, ne doivent être examinés que lorsqu’ils sont
-réaffectés à de tels travaux. Dans ce cas, l’examen de contrôle doit avoir lieu dans
-les 30 jours qui suivent la reprise de l’activité en cause.
+travaux rendant ce contrôle obligatoire, ne doivent être réexaminés que lorsqu’ils
+sont réaffectés à de tels travaux. Dans ce cas, l’examen de contrôle doit avoir lieu
+dans les 30 jours qui suivent la reprise de l’activité en cause.94
 
 Art. 74
 
@@ -1619,6 +1872,32 @@ Indemnisation
 La CNA indemnise le travailleur pour les frais nécessaires de voyage, de logement et
 d’entretien occasionnés par les examens préventifs et compense sa perte de salaire
 dans les limites du gain maximum assuré (art. 15 LAA).
+
+89
+90
+91
+92
+93
+94
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
+
 Art. 76
 
 Livrets de contrôle
@@ -1627,17 +1906,6 @@ Livrets de contrôle
 
 ventifs et qui sont exposés à des risques particuliers, la CNA peut introduire des livrets personnels de contrôle.
 2 L’employeur doit inscrire dans le livret la nature du danger et la durée pendant laquelle le travailleur a été exposé à celui-ci. La CNA y consigne les décisions quant à
-
-33
-
-Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
-
-27
-
-832.30
-
-Prévention des accidents et des maladies professionnels
-
 l’aptitude du travailleur (art. 78) et la date du prochain examen de contrôle ou du
 prochain examen ultérieur.
 3 L’employeur conserve le livret de contrôle. A la fin des rapports de travail, il le remet au travailleur, à l’intention du nouvel employeur.
@@ -1662,25 +1930,41 @@ Art. 78
 
 Décision quant à l’aptitude d’un travailleur
 
-1 La CNA peut décider d’exclure d’un travail dangereux un travailleur auquel s’ap-
+1 La CNA peut décider d’exclure d’un travail dangereux (inaptitude) un travailleur
 
-pliquent les prescriptions sur la prévention dans le domaine de la médecine du travail (inaptitude) ou de l’autoriser à exécuter ce travail à certaines conditions (aptitude conditionnelle). L’employeur reçoit une copie de la décision. Si le travailleur
-est en mesure d’exécuter sans condition le travail considéré (aptitude), la CNA en
-informe le travailleur et l’employeur.
-2 L’inaptitude ne peut être prononcée que si la santé du travailleur est sérieusement
-menacée par la poursuite de l’activité exercée jusqu’alors. Elle peut être temporaire
-ou permanente. La décision doit attirer l’attention du travailleur sur les possibilités
-qu’il a d’être conseillé et indemnisé (art. 82, 83 et 86).
+auquel s’appliquent les prescriptions sur la prévention dans le domaine de la médecine du travail, ou de l’autoriser à exécuter ce travail à certaines conditions (aptitude
+conditionnelle). L’employeur reçoit une copie de la décision. Si le travailleur est en
+mesure d’exécuter sans condition le travail considéré (aptitude), la CNA l’en informe ainsi que l’employeur.95
+2 L’inaptitude ne peut être prononcée que si le travailleur est sérieusement menacé
+
+par la poursuite de l’activité exercée jusqu’alors. Elle peut être temporaire ou permanente. La décision doit attirer l’attention du travailleur sur les possibilités qu’il a
+d’être conseillé et indemnisé (art. 82, 83 et 86).96
 3
 
-...34
+95
+96
+97
 
-Art. 79
+...97
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Abrogé par l’art. 140 al. 2 de l’O du 22 juin 1994 sur la radioprotection (RS 814.501).
+
+31
+
+832.30
+
+Art. 7998
+
+Prévention des accidents et des maladies professionnels
 
 Obligation d’annoncer
 
-Les autres organes d’exécution, les assureurs et les employeurs annoncent la CNA
-les travailleurs qui leur paraissent devoir être déclarés inaptes à certains travaux,
+Les autres organes d’exécution, les assureurs et les employeurs annoncent à la CNA
+les travailleurs auxquels les prescriptions sur l’inaptitude leur paraissent applicables,
 même s’il s’agit de travailleurs d’une entreprise non assujettie aux prescriptions sur
 la prévention dans le domaine de la médecine du travail.
 Art. 80
@@ -1689,19 +1973,8 @@ Effets des décisions
 
 1 Si une décision constate l’aptitude, elle est valable jusqu’à la date fixée pour un
 
-nouvel examen de contrôle ou jusqu’à l’expiration du délai au terme duquel un exa34
-
-28
-
-Abrogé par l’art. 140 al. 2 de l’O du 22 juin 1994 sur la radioprotection (RS 814.501).
-
-832.30
-
-Ordonnance
-
-men de contrôle est prévu (art. 73). Sa validité expire de manière anticipée lorsque
-des symptômes de maladie ou un accident viennent entre-temps remettre en cause
-l’aptitude. Dans ce cas, l’employeur doit informer la CNA.
+nouvel examen de contrôle ou jusqu’à l’expiration du délai au terme duquel un examen de contrôle est prévu (art. 73). Sa validité expire cependant de manière anticipée lorsque des symptômes de maladie ou un accident viennent entre-temps remettre
+en cause l’aptitude. Dans ce cas, l’employeur doit informer la CNA.99
 2 Si une décision constate une aptitude conditionnelle, le travailleur doit respecter
 
 les conditions qui lui sont imposées en vue de protéger sa santé.
@@ -1727,29 +2000,36 @@ Art. 82
 Le travailleur qui est définitivement ou temporairement exclu d’un travail peut demander conseil à la CNA. Celle-ci doit le renseigner de manière complète sur la
 portée pratique de l’exclusion et lui indiquer les organismes auxquels il peut s’adresser dans la recherche d’un emploi approprié.
 
-Section 2: Indemnité journalière pour changement d’occupation
-Art. 83
+98
+99
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+832.30
+
+Ordonnance
+
+Section 2: Indemnité journalière de transition100
+Art. 83101
 
 Droit
 
 Le travailleur qui est définitivement ou temporairement exclu d’un travail reçoit de
-l’assureur une indemnité journalière si cette exclusion lui cause, à court terme, de
-graves difficultés économiques, notamment parce qu’il doit quitter son emploi et n’a
-plus droit au salaire.
+l’assureur une indemnité journalière de transition si cette exclusion lui cause, à court
+terme, de graves difficultés économiques, notamment parce qu’il doit quitter immédiatement son emploi et n’a plus droit au salaire.
 Art. 84
 
 Montant et durée
 
-1 L’indemnité journalière pour changement d’occupation correspond à la pleine in-
+1 L’indemnité journalière pour changement de transition correspond à la pleine in-
 
-demnité journalière prévue à l’article 17, 1er alinéa, de la loi.
+demnité journalière prévue à l’art. 17, al. 1, de la loi.102
 2 Elle est versée pendant quatre mois au plus.
-
-29
-
-832.30
-
-Prévention des accidents et des maladies professionnels
 
 Art. 85
 
@@ -1770,32 +2050,44 @@ Droit
 1 Le travailleur qui a été définitivement ou temporairement exclu d’un travail ou qui
 
 a été déclaré apte à l’accomplir à certaines conditions reçoit de l’assureur une indemnité pour changement d’occupation lorsque:
-a.
-
-Du fait de la décision et malgré des conseils personnels et le versement
-d’une indemnité journalière pour changement d’occupation et compte tenu
-de l’effort que l’on peut raisonnablement attendre de lui pour qu’il compense le préjudice qu’il subit sur le marché du travail, ses possibilités de
-gain demeurent considérablement réduites;
-
+a.103 du fait de la décision et malgré des conseils personnels et le versement d’une
+indemnité journalière de transition, et compte tenu par ailleurs de l’effort
+que l’on peut raisonnablement attendre de lui pour qu’il compense le préjudice qu’il subit sur le marché du travail, ses possibilités de gain demeurent
+considérablement réduites;
 b.
 
 Il a exercé, chez un employeur assujetti à l’assurance, l’activité dangereuse
 pendant au moins 300 jours au cours des deux années qui ont précédé immédiatement la notification de la décision ou le changement d’occupation effectivement survenu pour raisons médicales;
 
-c.
+100
 
-Il présente à l’assureur de l’employeur qui l’occupait au moment où la décision a été prise, une demande à cet effet dans une période de deux ans à
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+101 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+102 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+103 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+33
+
+832.30
+
+Prévention des accidents et des maladies professionnels
+
+c.104 Il présente à l’assureur de l’employeur qui l’occupait au moment où la décision a été prise, une demande à cet effet dans une période de deux ans à
 compter du moment où la décision est passée en force ou de l’extinction du
-droit à une indemnité journalière pour changement d’occupation.
-
+droit à une indemnité journalière de transition.
 2 Si durant le délai de deux ans prévu au 1er alinéa, lettre b, le travailleur a été empêché d’exercer l’activité dangereuse pendant plus d’un mois pour cause de maladie,
 de maternité, d’accident, de service militaire ou de chômage, ledit délai est prolongé
 d’une période équivalente à celle de l’incapacité de travail.
-3 Si le travailleur n’a pas exercé l’activité dangereuse pendant la durée de 300 jours
-prévue au 1er alinéa, lettre b, pour la seule raison que le genre de ce travail ne le
-permettait pratiquement pas, il a néanmoins droit à l’indemnité pour changement
-d’occupation s’il a exercé régulièrement cette activité.
 
+3 Si le travailleur n’a pas exercé l’activité dangereuse pendant la durée de 300 jours
+
+prévue à l’al. 1, let. b, pour la seule raison que le genre de ce travail ne le permettait
+pratiquement pas, il a néanmoins droit à l’indemnité pour changement d’occupation
+s’il a régulièrement travaillé.105
 Art. 87
 
 Montant et durée
@@ -1804,34 +2096,46 @@ Montant et durée
 
 salaire que subit le travailleur sur le marché du travail par suite de la décision d’inaptitude temporaire ou permanente ou de la décision d’aptitude conditionnelle. Est
 réputé salaire le gain assuré au sens de l’article 15 de la loi.
-2 Si le bénéficiaire d’une indemnité pour changement d’occupation reçoit ultérieurement des indemnités journalières ou une rente pour les suites d’un accident ou d’une
-maladie professionnels en rapport avec l’activité qui a fait l’objet de la décision,
+2 Si le bénéficiaire d’une indemnité pour changement d’occupation reçoit ultérieurement des indemnités journalières ou une rente pour les suites d’un accident ou
+d’une maladie professionnels en rapport avec l’activité qui avait fait l’objet de la
+décision, l’indemnité pour changement d’occupation peut être imputée totalement
+ou partiellement sur ces prestations.106
+3 L’indemnité pour changement d’occupation est versée pendant quatre ans au plus.
 
-30
+Art. 88107
+
+Versement
+
+L’indemnité pour changement d’occupation est payable d'avance chaque mois.
+
+104
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+105 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+106 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+107 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+34
 
 832.30
 
 Ordonnance
 
-l’indemnité pour changement d’occupation peut être imputée totalement ou partiellement sur ces prestations.
-3 L’indemnité pour changement d’occupation est versée pendant quatre ans au plus.
-
-Art. 88
-
-Versement
-
-L’indemnité pour changement d’occupation est versée une fois par an, a l’avance.
-
 Section 4:
-Réduction des indemnités journalières ou des indemnités
-pour changement d’occupation
+Réduction des indemnités journalières de transition ou des indemnités
+pour changement d’occupation108
 Art. 89
-1 Si l’indemnité journalière pour changement d’occupation ou l’indemnité pour
-changement d’occupation concourt avec les prestations d’autres assurances sociales,
-elle est réduite conformément à l’article 40 de la loi.
+1 Si
+
+l’indemnité journalière de transition ou l’indemnité pour changement
+d’occupation concourt avec les prestations d’autres assurances sociales, elle est réduite conformément à l’art. 40 de la loi.109
 2 L’indemnité pour changement d’occupation est réduite ou refusée conformément à
-l’article 37, 1er et 2e alinéas, de la loi, si l’ayant-droit a aggravé sa situation sur le
-marché du travail:
+l’art. 37, al. 1 et 2, de la loi, si l’ayant droit a aggravé sa situation sur le marché du
+travail:110
 
 a.
 
@@ -1841,9 +2145,8 @@ b.
 
 En n’abandonnant pas l’activité interdite ou
 
-c.
-
-En ne se conformant pas à une décision d’aptitude conditionnelle.
+c.111 En ne se respectant pas les conditions figurant dans une décision d’aptitude
+conditionnelle.
 
 Titre cinquième: Financement
 Chapitre premier: Sécurité au travail
@@ -1868,7 +2171,18 @@ b.
 
 Les frais occasionnés à la CNA par:
 
-31
+108
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+109 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+110 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+111 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+35
 
 832.30
 
@@ -1940,7 +2254,7 @@ suit leur encaissement.
 
 terne, la perception et le virement du supplément de prime. Le rapport de cet organe
 doit au moins donner des renseignements sur le montant du supplément de prime
-32
+36
 
 832.30
 
@@ -1973,52 +2287,57 @@ Art. 98
 
 Calcul du supplément de prime
 
-1 Le supplément de prime pour la prévention des accidents non professionnels (art.
+1 Le
 
-88, 2e al., LAA) doit être calculé de manière à permettre aux assureurs qui participent à la gestion de l’assurance-accidents de payer au moins leur quote-part annuelle
-au BPA (art. 59).
+supplément de prime pour la prévention des accidents non professionnels
+(art. 88, al. 2, LAA) doit être calculé de manière à permettre aux assureurs qui participent à la gestion de l’assurance-accidents de payer au moins leur quote-part
+annuelle au bpa (art. 59).112
+
 2 La CNA et les autres assureurs présentent leur proposition concernant la fixation
 du supplément de prime au Conseil fédéral. Celui-ci consulte les organisations intéressées.
 
-Art. 99
+Art. 99113
 
 Fixation du supplément de prime
 
 Le Conseil fédéral fixe le supplément de prime dans une ordonnance spéciale. En
-règle générale, le supplément de prime sera adapté aux circonstances tous les cinq
-ans.
+règle générale, ce supplément sera adapté aux circonstances tous les cinq ans.
 Art. 100
 
 Affectation du supplément de prime
 
 1 Les assureurs ne peuvent utiliser le supplément de prime que pour:
 
-a.
+a.114 Payer leur quote-part au bpa;
 
-Payer leur quote-part au BPA;
+112
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+113 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+114 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+
+37
+
+832.30
 
 b.
+
+Prévention des accidents et des maladies professionnels
 
 Financer des mesures de prévention des accidents non professionnels prises
 par eux-mêmes ou par des tiers;
 
-c.
-
-Réunir des données statistiques spéciales destinées au BPA, aux fins de prévenir des accidents non professionnels.
-
+c.115 Réunir des données statistiques spéciales destinées au bpa, aux fins de prévenir des accidents non professionnels.
 2 Les assureurs tiennent un compte séparé au sujet de l’affectation du supplément de
 prime.
 
-33
+...116
+Art. 101117
 
-832.30
-
-Prévention des accidents et des maladies professionnels
-
-...35
-Art. 10136
-
-Titre sixième : Voies de droit37
+Titre sixième : Voies de droit118
 Art. 102
 
 Oppositions
@@ -2026,15 +2345,41 @@ Oppositions
 1 Les oppositions (art. 105, 1er al., LAA) contre des décisions des organes d’exécu-
 
 tion doivent être formées par écrit. Elles doivent être motivées.
-2 La procédure d’opposition est gratuite. Il n’est alloué aucun dépens.
+2 La procédure d’opposition est gratuite. Il n’est alloué aucun dépens.119
 3 La décision sur opposition est notifiée par écrit à l’opposant. Elle doit être motivée
 et doit indiquer les voies de recours.
 
-Art. 10338
+Art. 103120
 
 Recours
 
-La procédure de recours devant la Commission fédérale de recours en matière d’assurance-accidents (art. 109 LAA) est régie par la loi fédérale sur la procédure administrative39.
+La procédure de recours devant la Commission fédérale de recours en matière d’assurance-accidents (art. 109 LAA) est régie par la loi fédérale du 20 décembre 1968
+sur la procédure administrative121.
+
+115
+116
+117
+118
+119
+120
+121
+
+38
+
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Titres abrogés par le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
+Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
+Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
+spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
+RS 172.021
+
+832.30
+
+Ordonnance
 
 Titre septième: Dispositions finales
 Art. 104
@@ -2048,49 +2393,25 @@ Art. 105
 Abrogation de dispositions en vigueur
 
 Sont abrogées:
-
-35
-36
-37
-38
-39
-40
-41
-
-34
-
 a.
 
-L’ordonnance du 23 décembre 196040 relative à la prévention des maladies
+L’ordonnance du 23 décembre 1960122 relative à la prévention des maladies
 professionnelles;
 
 b.
 
-L’ordonnance du 8 mai 196841 sur la coordination de l’exécution de la loi
+L’ordonnance du 8 mai 1968123 sur la coordination de l’exécution de la loi
 sur l’assurance en cas de maladie et d’accidents et de la loi sur le travail dans
 le domaine de la prévention des accidents et des maladies professionnelles;
 
-Titres abrogés par le ch. I de l'O du 22 nov. 2000 (RO 2000 2917).
-Abrogé par le ch. I de l'O du 22 nov. 2000 (RO 2000 2917).
-Nouvelle teneur selon le ch. I de l'O du 22 nov. 2000 (RO 2000 2917).
-Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
-spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
-RS 172.021
-[RO 1960 1720, 1962 96]
-[RO 1968 641]
-
-832.30
-
-Ordonnance
-
 c.
 
-L’ordonnance du Département fédéral de l’intérieur du 9 février 197042 relative à l’exécution des mesures de prévention des accidents dans
+L’ordonnance du Département fédéral de l’intérieur du 9 février 1970124 relative à l’exécution des mesures de prévention des accidents dans
 l’agriculture;
 
 d.
 
-L’ordonnance du Département fédéral de l’intérieur du 14 janvier 196543
+L’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965125
 concernant la composition de la Commission technique prévue à l’article 22
 de l’ordonnance II sur l’assurance-accidents, du 3 décembre 1917, et les indemnités à verser à ses membres.
 
@@ -2098,81 +2419,73 @@ Art. 106
 
 Modifications de dispositions existantes
 
-1 L’ordonnance du 14 novembre 197944 réglant la communication des décisions pé-
+1 L’ordonnance du 14 novembre 1979126 réglant la communication des décisions pé-
 
 nales prises par les autorités cantonales est modifiée comme il suit:
 Art. 4, ch. 19bis
 ...
-2 L’ordonnance du 26 janvier 197245 relative à la loi sur la durée du travail est modi-
+2 L’ordonnance du 26 janvier 1972127 relative à la loi sur la durée du travail est mo-
 
-fiée comme il suit:
+difiée comme il suit:
 Art. 24, 1er al., let. a et b
 ...
-Art. 107
 
-Maintien en vigueur de dispositions existantes
+122
+123
+124
+125
+126
+127
 
-Demeurent provisoirement en vigueur:
-
-42
-43
-44
-45
-46
-47
-48
-
-49
-
-a.
-
-L’ordonnance III du 26 mars 196946 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et
-prévention des accidents dans les entreprises industrielles), en ce qui concerne la procédure d’approbation des plans et d’autorisation d’exploiter ainsi
-que l’hygiène;
-
-b.
-
-Les ordonnances concernant la prévention des accidents et des maladies professionnelles47 qui ont été édictées en application de la loi fédérale du 13
-juin 191148 sur l’assurance en cas de maladie et d’accidents;
-
-c.
-
-L’ordonnance du 12 mai 197149 sur les mesures de prévention des accidents
-à prendre en cas de construction ou de transformation de bâtiments ruraux;
-
+[RO 1960 1720, 1962 96]
+[RO 1968 641]
 [RO 1970 287]
 [RO 1965 85]
 [RO 1979 1953, 1980 1031, 1981 572 art. 72 ch. 1. RO 1984 1350 art. 6 al. 1]
 RS 822.211. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1969 569. RO 1993 2553 art. 41 al. 1]
-RS 832.311.11/.16, 832.311.19/.314.12
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 , 1977 2249
-ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990
-1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe
-ch. 1]
-RS 832.311.142
 
-35
+39
 
 832.30
 
 Prévention des accidents et des maladies professionnels
 
+Art. 107
+
+Maintien en vigueur de dispositions existantes
+
+Demeurent provisoirement en vigueur:
+a.
+
+L’ordonnance III du 26 mars 1969128 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et
+prévention des accidents dans les entreprises industrielles), en ce qui concerne la procédure d’approbation des plans et d’autorisation d’exploiter ainsi
+que l’hygiène;
+
+b.
+
+Les ordonnances concernant la prévention des accidents et des maladies professionnelles129 qui ont été édictées en application de la loi fédérale du 13
+juin 1911130 sur l’assurance en cas de maladie et d’accidents;
+
+c.
+
+L’ordonnance du 12 mai 1971131 sur les mesures de prévention des accidents
+à prendre en cas de construction ou de transformation de bâtiments ruraux;
+
 d.
 
-L’ordonnance du Département fédéral de l’intérieur du 26 décembre 196050
+L’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960132
 concernant les mesures techniques pour la prévention des maladies professionnelles provoquées par des substances chimiques;
 
 e.
 
 L’ordonnance I du Département fédéral de l’économie du 8 septembre
-194851 concernant les mesures techniques de protection et de lutte contre la
+1948133 concernant les mesures techniques de protection et de lutte contre la
 silicose;
 
 f.
 
 L’ordonnance II du Département fédéral de l’économie du 10 octobre
-195152 concernant les mesures techniques de protection et de lutte contre la
+1951134 concernant les mesures techniques de protection et de lutte contre la
 silicose.
 
 Art. 108
@@ -2182,9 +2495,38 @@ Dispositions transitoires
 1 Les directives d’ordre technique et administratif édictées avant l’entrée en vigueur
 
 de la présente ordonnance ainsi que les décisions passées en force concernant la
-soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 196053 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
+soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960135 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
 2 Les bâtiments et autres constructions existants ainsi que les installations et appareils techniques existants qui ne répondent pas aux exigences de la présente ordonnance ne peuvent continuer d’être utilisés que si la sécurité des travailleurs est garantie par d’autres mesures aussi efficaces, ceci jusqu’au 31 décembre 1987 au plus
 tard.
+
+128
+129
+130
+
+131
+132
+133
+134
+135
+
+40
+
+[RO 1969 569. RO 1993 2553 art. 41 al. 1]
+RS 832.311.11/.16, 832.311.19/.314.12
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 , 1977 2249
+ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990
+1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe
+ch. 1]
+RS 832.311.142
+RS 832.321.11
+RS 832.323.111
+RS 832.323.112
+[RO 1960 1720, 1962 96]
+
+832.30
+
+Ordonnance
+
 3 Le délai de deux ans prévu à l’article 86, 1er alinéa, lettre b (droit à une indemnité
 
 pour changement d’occupation) vaut également lorsque le travailleur a exercé, avant
@@ -2196,21 +2538,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-Disposition finale de la modification du 1er juin 199354
+Disposition finale de la modification du 1er juin 1993136
 La commission de coordination informe le Département fédéral de l’intérieur, dans
 le délai d’un an à compter de l’entrée en vigueur de la présente modification, de
 l’état d’avancement des travaux d’élaboration des directives prévues à l’article 11b.
 
-50
-51
-52
-53
-54
+136
 
-36
-
-RS 832.321.11
-RS 832.323.111
-RS 832.323.112
-[RO 1960 1720, 1962 96]
 RO 1993 1895
+
+41
+
+832.30
+
+42
+
+Prévention des accidents et des maladies professionnels
