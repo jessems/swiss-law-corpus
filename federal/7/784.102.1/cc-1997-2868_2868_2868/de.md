@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Verordnung vom 6. Oktober 1997 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20000501-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 6. Oktober 1997 (Stand am 25. April 2000)
+vom 6. Oktober 1997 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 22, 24, 26, 62 und 64 des Fernmeldegesetzes vom
@@ -98,8 +98,7 @@ gegebenen Ort erforderlich sind;
 
 b.
 
-Störung: Auswirkung einer durch eine Aussendung, Ausstrahlung oder
-Induktion entstehenden unerwünschten Energie auf den Empfang in einem
+Störung: Auswirkung einer durch eine Aussendung, Ausstrahlung oder Induktion entstehenden unerwünschten Energie auf den Empfang in einem
 Funksystem. Diese Auswirkung macht sich bemerkbar durch Verschlechterung der Übertragungsgüte oder durch Entstellung oder Verlust von Nachrichteninhalt, welcher bei Fehlen dieser unerwünschten Energie verfügbar
 wäre.
 
@@ -234,8 +233,7 @@ Schweiz nicht länger als drei Monate benützt werden, wenn das Bundesamt
 mit der zuständigen ausländischen Fernmeldeverwaltung eine entsprechende
 Vereinbarung abgeschlossen hat;
 
-c.8 Anlagen, die als Funktelefonanlagen ausschliesslich in Verbindung mit
-einem leitungsgebundenen Fernmeldenetz als drahtlose Verlängerung des
+c.8 Anlagen, die als Funktelefonanlagen ausschliesslich in Verbindung mit einem leitungsgebundenen Fernmeldenetz als drahtlose Verlängerung des
 drahtgebundenen Anschlusses auf den entsprechenden Frequenzen benützt
 werden;
 d.9 Funkempfangsanlagen, die ausschliesslich für den Empfang von öffentlichen
@@ -501,7 +499,9 @@ Inhalt
 Die Amateurfunkkonzession 1 berechtigt die Konzessionärin, eine Funkanlage auf
 den Frequenzbändern des Amateurfunks in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu benützen.
 
-14
+2 Die Amateurfunkkonzession 2 berechtigt die Konzessionärin, eine Funkanlage auf
+
+den Frequenzbändern des Amateurfunks über 30 MHz in den Betriebsarten Morse14
 
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 
@@ -511,20 +511,17 @@ Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 
 Fernmeldeverkehr
 
-2
-
-Die Amateurfunkkonzession 2 berechtigt die Konzessionärin, eine Funkanlage auf
-den Frequenzbändern des Amateurfunks über 30 MHz in den Betriebsarten für Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu benützen.
-
+telegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu
+benützen.15
 3
 
 Die Amateurfunkkonzession 3 berechtigt die Konzessionärin, eine Funkanlage auf
-den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.15
+den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.16
 
 4 Die Spitzenleistung beim Senderausgang darf für die Amateurfunkkonzessionen 1
 
 und 2 höchstens 1000 Watt und für die Amateurfunkkonzession 3 höchstens 25 Watt
-betragen.16
+betragen.17
 Art. 24
 1
 
@@ -548,7 +545,7 @@ b.
 
 für die Amateurfunkkonzession 2 den Radiotelegrafisten- oder den Radiotelefonistenausweis für Funkamateure;
 
-c.17 für die Amateurfunkkonzession 3 den Radiotelegrafistenausweis, den Radiotelefonistenausweis oder den Einsteigerausweis für Funkamateure.
+c.18 für die Amateurfunkkonzession 3 den Radiotelegrafistenausweis, den Radiotelefonistenausweis oder den Einsteigerausweis für Funkamateure.
 4
 
 Das Bundesamt regelt den Erwerb der Fähigkeitsausweise und die Anerkennung
@@ -577,9 +574,11 @@ und Mitteilungen in Notfällen verwenden.
 15
 16
 17
+18
 
 8
 
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3020).
 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
@@ -616,12 +615,12 @@ allen Höhen erlaubt.
 5
 
 Die Funkanlage der Inhaberin oder des Inhabers einer Amateurfunkkonzession 1
-oder 2 darf ohne Zustimmung der Konzessionsbehörde geändert werden.18
+oder 2 darf ohne Zustimmung der Konzessionsbehörde geändert werden.19
 
 6 Inhaberinnen und Inhaber einer Amateurfunkkonzession 3 dürfen nur im Handel
 
 erhältliche Funkanlagen betreiben. Anpassungen an diesen Geräten sind zulässig,
-sofern sie nicht den Senderteil betreffen.19
+sofern sie nicht den Senderteil betreffen.20
 Art. 28
 
 Dokumentation über die Funkanlage
@@ -631,8 +630,7 @@ Konzessionsbehörde auf Verlangen zur Verfügung stellen. Die Dokumentation muss
 enthalten:
 a.
 
-ein Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbänder, die Sendearten und die Leistung sowie die Charakteristiken der
-Antennenanlage;
+ein Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbänder, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage;
 
 b.
 
@@ -661,8 +659,8 @@ Das Bundesamt kann ein Verzeichnis der Amateurfunker erstellen. Das Verzeichnis 
 
 Der Eintrag in das Verzeichnis ist freiwillig.
 
-18
 19
+20
 
 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
@@ -777,21 +775,21 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Fernmelde-Konzessionsverordnung vom 25. März 199220;
+die Fernmelde-Konzessionsverordnung vom 25. März 199221;
 
 b.
 
-die Verordnung des EVED vom 31. März 199221 zur Fernmelde-Konzessionsverordnung;
+die Verordnung des EVED vom 31. März 199222 zur Fernmelde-Konzessionsverordnung;
 
 c.
 
-die Fernmelde- und Rundfunk-Prüfungsverordnung vom 25. März 199222.
+die Fernmelde- und Rundfunk-Prüfungsverordnung vom 25. März 199223.
 
 Art. 40
 
 Änderung geltenden Rechts
 
-Die Binnenschiffahrtsverordnung vom 8. November 197823 wird wie folgt geändert:
+Die Binnenschifffahrtsverordnung vom 8. November 197824 wird wie folgt geändert:
 Art. 133 Abs. 1
 Aufgehoben
 Art. 41
@@ -802,10 +800,10 @@ Vor dem Inkrafttreten dieser Verordnung eingereichte Konzessionsgesuche, die bei
 Inkrafttreten dieser Verordnung hängig sind, werden von der Konzessionsbehörde
 nach neuem Recht geprüft und beurteilt.
 
-20
 21
 22
 23
+24
 
 [AS 1992 873, 1993 2548, 1995 747 5239]
 [AS 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
@@ -826,16 +824,16 @@ Die Rechte und Pflichten der Inhaberinnen und Inhaber von Konzessionen nach bish
 folgenden Regelungen:
 a.
 
-Die bisherige Leitungskonzession nach Artikel 51 der Fernmelde-Konzessionsverordnung vom 25. März 199224 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+Die bisherige Leitungskonzession nach Artikel 51 der Fernmelde-Konzessionsverordnung vom 25. März 199225 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
 
 b.
 
-Die bisherige Funk-Installationskonzession nach Artikel 49 der FernmeldeKonzessionsverordnung vom 25. März 199225 wird mit Inkrafttreten der
+Die bisherige Funk-Installationskonzession nach Artikel 49 der FernmeldeKonzessionsverordnung vom 25. März 199226 wird mit Inkrafttreten der
 vorliegenden Verordnung ersetzt durch die Funkkonzession für Vorführungen.
 
 c.
 
-Die Konzession für Hausinstallationen nach Artikel 22 der Fernmelde-Konzessionsverordnung vom 25. März 199226 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+Die Konzession für Hausinstallationen nach Artikel 22 der Fernmelde-Konzessionsverordnung vom 25. März 199227 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
 
 Art. 43
 
@@ -843,9 +841,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-24
 25
 26
+27
 
 12
 

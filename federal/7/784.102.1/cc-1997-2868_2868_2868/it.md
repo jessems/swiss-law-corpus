@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Ordinanza del 6 ottobre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20000501-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 6 ottobre 1997 (Stato 25 aprile 2000)
+del 6 ottobre 1997 (Stato 28 dicembre 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 22, 24, 26, 62 e 64 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC);
@@ -71,6 +71,7 @@ RS 784.401
 1
 
 784.102.1
+
 d.
 
 Art. 2
@@ -179,6 +180,7 @@ dell’articolo 22 capoverso 2 LTC.
 3
 
 784.102.1
+
 Art. 8
 
 Telecomunicazioni
@@ -450,13 +452,14 @@ Contenuto
 pianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
 di dati a pacchetti (packet radio), radiotelefonia, facsimile e televisione sulle bande
 di frequenze assegnate ai radioamatori.
-2 La concessione per radioamatori 2 autorizza il concessionario a utilizzare un impianto di radiocomunicazione mediante telescrivente, trasmissione di dati a pacchetti
-(packet radio), radiotelefonia, facsimile e televisione sulle bande di frequenze superiori a 30 Mhz assegnate ai radioamatori.
+2 La concessione per radioamatori 2 autorizza il concessionario a utilizzare un impianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
+di dati a pacchetti (packet radio), radiotelefonia, facsimile e televisione sulle bande
+di frequenze superiori a 30 Mhz assegnate ai radioamatori.15
 3 La concessione per radioamatori 3 autorizza il concessionario a utilizzare un impianto di radiocomunicazione mediante telescrivente, trasmissione di dati a pacchetti
 (packet radio), radiotelefonia e facsimile sulle bande di frequenze 144-146 MHz e
-430-440 MHz.15
+430-440 MHz.16
 4 La potenza massima all’uscita del trasmettitore non deve superare 1000 Watt per le
-concessioni per radioamatori 1 e 2 e 25 Watt per la concessione per radioamatori 3.16
+concessioni per radioamatori 1 e 2 e 25 Watt per la concessione per radioamatori 3.17
 
 Art. 24
 
@@ -480,7 +483,7 @@ b.
 per la concessione per radioamatori 2, del certificato di radiotelegrafista o di
 radiotelefonista per radioamatori;
 
-c.17 per la concessione per radioamatori 3, del certificato di radiotelegrafista, di
+c.18 per la concessione per radioamatori 3, del certificato di radiotelegrafista, di
 radiotelefonista o di radioamatore principiante.
 4 L’Ufficio federale disciplina le condizioni relative all’ottenimento dei certificati di
 capacità e al riconoscimento dei certificati esteri.
@@ -488,9 +491,11 @@ capacità e al riconoscimento dei certificati esteri.
 15
 16
 17
+18
 
 8
 
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
 Nuovo testo giusta il n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 Introdotta dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
@@ -516,8 +521,7 @@ Utilizzazione dell’impianto di radiocomunicazione
 
 1 Il concessionario può utilizzare il suo impianto di radiocomunicazione solo per
 
-trasmettere messaggi di carattere tecnico sulle prove di trasmissione e di ricezione,
-per messaggi personali e per messaggi in casi di emergenza.
+trasmettere informazioni di carattere tecnico sulle prove di trasmissione e di ricezione, per messaggi personali e per messaggi in casi di emergenza.19
 2 Non sono ammessi:
 
 a.
@@ -532,16 +536,16 @@ c.
 
 l’impiego di segnali internazionali d’emergenza, d’urgenza e di sicurezza.
 
-3 Se riceve messaggi di un radioamatore destinati a un altro radioamatore, il conces-
+3 Se riceve informazioni di un radioamatore destinate a un altro radioamatore, il con-
 
-sionario può trasmetterli a quest’ultimo.
+cessionario può trasmetterle a quest’ultimo.20
 4 L’utilizzazione negli aeromobili è autorizzata con il consenso del pilota a tutte le
 altezze di volo.
 5 L’impianto di radiocomunicazione del titolare di una concessione per radioamatori
-1 o 2 può essere modificato senza l’accordo dell’autorità concedente.18
+1 o 2 può essere modificato senza l’accordo dell’autorità concedente.21
 6 I titolari di una concessione per radioamatori 3 possono esercitare solo impianti di
 radiocomunicazione che si trovano in commercio. Sono autorizzati gli adattamenti
-di questi apparecchi solo se non concernono la parte trasmittente.19
+di questi apparecchi solo se non concernono la parte trasmittente.22
 
 Art. 28
 
@@ -549,29 +553,32 @@ Documentazione relativa all’impianto di radiocomunicazione
 
 Il concessionario deve tenere una documentazione relativa al suo impianto di radiocomunicazione e, su richiesta, metterla a disposizione dell’autorità concedente. La
 documentazione deve comprendere:
-
-18
-19
-
 a.
+
+19
+20
+21
+22
 
 una lista dei trasmettitori e dei ricevitori con indicazioni riguardanti le bande
 di frequenze, i generi di trasmissione e la potenza come pure le caratteristiche dell’impianto d’antenna;
 
-b.
-
-uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati industrialmente.
-
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
 Nuovo testo giusta il n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 
 9
 
 784.102.1
+
+b.
+
 Art. 29
 
 Telecomunicazioni
 
+uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati industrialmente.
 Registrazioni relative al traffico di radiocomunicazione
 
 L’autorità concedente può obbligare il concessionario a effettuare registrazioni relative al proprio traffico di radiocomunicazione.
@@ -670,6 +677,7 @@ utilizzazioni militari è controllata dagli organi militari.
 11
 
 784.102.1
+
 Art. 39
 
 Telecomunicazioni
@@ -679,23 +687,23 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 25 marzo 199220 sulle concessioni per le telecomunicazioni;
+l’ordinanza del 25 marzo 199223 sulle concessioni per le telecomunicazioni;
 
 b.
 
-l’ordinanza del DFTCE del 31 marzo 199221 concernente l’ordinanza sulle
+l’ordinanza del DFTCE del 31 marzo 199224 concernente l’ordinanza sulle
 concessioni per le telecomunicazioni;
 
 c.
 
-l’ordinanza del 25 marzo 199222 sugli esami in materia di telecomunicazione
+l’ordinanza del 25 marzo 199225 sugli esami in materia di telecomunicazione
 e di radiodiffusione.
 
 Art. 40
 
 Modifica del diritto vigente
 
-L’ordinanza dell’8 novembre 197823 sulla navigazione interna è modificata come
+L’ordinanza dell’8 novembre 197826 sulla navigazione interna è modificata come
 segue:
 Art. 133 cpv. 1
 Abrogato
@@ -713,7 +721,7 @@ retti dalla presente ordinanza. In particolare si applicano i seguenti disciplin
 a.
 
 la concessione per linee ai sensi dell’articolo 51 dell’ordinanza del 25 marzo
-199224 sulle concessioni per le telecomunicazioni è abrogata con l’entrata in
+199227 sulle concessioni per le telecomunicazioni è abrogata con l’entrata in
 vigore della presente ordinanza;
 
 b.
@@ -733,11 +741,11 @@ Art. 43
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
-20
-21
-22
 23
 24
+25
+26
+27
 
 12
 
