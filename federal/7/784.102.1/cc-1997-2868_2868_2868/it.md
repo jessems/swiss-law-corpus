@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Ordinanza del 6 ottobre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20020701-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 6 ottobre 1997 (Stato 30 luglio 2002)
+del 6 ottobre 1997 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 22 capoverso 3, 24 capoverso 2, 26 capoverso 2, 62 e 64 della legge
@@ -40,7 +40,8 @@ sione, sono fatte salve le disposizioni derogatorie dell’ordinanza del 31 otto
 3 Se le frequenze sono utilizzate per diffondere o ridiffondere senza filo programmi
 
 radiotelevisivi, rimangono salve le disposizioni derogatorie della legge federale del
-21 giugno 1991 sulla radiotelevisione e dell’ordinanza del 6 ottobre 19976 sulla radiotelevisione.
+21 giugno 1991 sulla radiotelevisione e dell’ordinanza del 6 ottobre 19976 sulla
+radiotelevisione.
 4 La presente ordinanza si applica in particolare all’utilizzazione di:
 
 a.
@@ -73,14 +74,14 @@ RS 784.401
 1
 
 784.102.1
-
 d.
-
-Art. 2
 
 Telecomunicazioni
 
 impianti di radiocomunicazione installati su satelliti, che la Svizzera ha il diritto di usare.
+
+Art. 2
+
 Definizioni
 
 Nella presente ordinanza si intende per:
@@ -103,10 +104,11 @@ Piano di attribuzione delle frequenze
 1 Il piano di attribuzione delle frequenze deriva dall’attribuzione (allocation) di de-
 
 terminate bande di frequenze per l’utilizzazione per uno o più scopi (services) o mediante uno o più sistemi secondo condizioni stabilite con precisione.
-2 L’Ufficio federale delle comunicazioni (Ufficio federale) stabilisce il piano nazionale di attribuzione delle frequenze e lo sottopone per approvazione alla Commissione delle comunicazioni (Commissione).
-3 Il piano di attribuzione delle frequenze è basato sul Regolamento internazionale
+2 L’Ufficio federale delle comunicazioni (Ufficio federale) stabilisce il piano nazio-
 
-del 21 dicembre 1959 delle radiocomunicazioni8 e su altri accordi internazionali. Le
+nale di attribuzione delle frequenze e lo sottopone per approvazione alla Commissione delle comunicazioni (Commissione).
+3 Il piano di attribuzione delle frequenze è basato sul Regolamento internazionale del
+21 dicembre 1959 delle radiocomunicazioni8 e su altri accordi internazionali. Le
 esigenze dell’esercito sono adeguatamente considerate.
 4 Il piano è regolarmente adeguato e reso accessibile al pubblico in modo appro-
 
@@ -118,9 +120,11 @@ Ripartizione delle frequenze
 1 La ripartizione delle frequenze (allotment) è l’iscrizione di una determinata fre-
 
 quenza o di una determinata banda di frequenze in un piano adottato nell’ambito di
-un accordo, per l’utilizzazione da parte di uno o più utilizzatori di frequenze in uno
-o più Paesi o zone geografiche, secondo condizioni stabilite con precisione.
-2 L’Ufficio federale stabilisce piani nazionali di ripartizione delle frequenze
+un accordo, per l’utilizzazione da parte di uno o più utilizzatori di frequenze in uno o
+più Paesi o zone geografiche, secondo condizioni stabilite con precisione.
+2 L’Ufficio
+
+federale stabilisce piani nazionali di ripartizione delle frequenze
 nell’ambito di accordi internazionali.
 
 7
@@ -143,8 +147,10 @@ Assegnazione delle frequenze
 
 radiocomunicazione per l’utilizzazione mediante un impianto di radiocomunicazione, secondo condizioni stabilite con precisione.
 2 L’Ufficio federale assegna le singole frequenze agli utilizzatori sulla base del piano
+
 di attribuzione delle frequenze e dei piani di ripartizione delle frequenze.
 3 L’organo militare competente e l’Ufficio federale dell’aviazione civile assegnano
+
 le frequenze loro attribuite agli utilizzatori, sulla base del piano di attribuzione delle
 frequenze e dei piani di ripartizione delle frequenze.
 4 Per quanto riguarda le bande di frequenze attribuite in comune all’esercito e al
@@ -156,14 +162,17 @@ Art. 6
 
 Classi di frequenze
 
-1 Le frequenze esclusive sono assegnate in una determinata zona d’impiego a un
+1 Le frequenze esclusive sono assegnate in una determinata zona d’impiego a un solo
 
-solo concessionario (classe di frequenze 1).
-2 Le frequenze comuni sono assegnate in una determinata zona d’impiego a un numero limitato di concessionari (classe di frequenze 2).
+concessionario (classe di frequenze 1).
+2 Le frequenze comuni sono assegnate in una determinata zona d’impiego a un nu-
+
+mero limitato di concessionari (classe di frequenze 2).
 3 Le frequenze collettive sono assegnate in una determinata zona d’impiego a un
 
 numero indeterminato di concessionari (classe di frequenze 3).
 4 L’assegnazione dipende dal grado di sicurezza richiesto in materia di chiamata e di
+
 trasmissione.
 
 Capitolo 3: Utilizzazione delle frequenze
@@ -176,6 +185,7 @@ Estensione dell’obbligo di concessione
 
 all’obbligo di concessione.
 2 L’utilizzazione delle frequenze da parte dell’amministrazione civile dell’esercito o
+
 della protezione civile nell’ambito dei loro compiti abituali non costituisce
 un’utilizzazione delle frequenze nell’ambito delle attività di servizio ai sensi
 dell’articolo 22 capoverso 2 LTC.
@@ -183,7 +193,6 @@ dell’articolo 22 capoverso 2 LTC.
 3
 
 784.102.1
-
 Art. 8
 
 Telecomunicazioni
@@ -207,8 +216,8 @@ impianti di radiocomunicazione utilizzati esclusivamente per le chiamate
 d’emergenza sulle frequenze appositamente assegnate.
 
 2 L’Ufficio determina le frequenze collettive conformemente al capoverso 1 lettera a
-e le frequenze esclusive conformemente al capoverso 1 lettere c, d ed e.12
 
+e le frequenze esclusive conformemente al capoverso 1 lettere c, d ed e.12
 Art. 9
 
 Controllo per verificare l’obbligo di concessione
@@ -225,9 +234,10 @@ Art. 10
 
 Identificazione delle emissioni
 
-1 Tutte le emissioni, eccettuate quelle di cui all’articolo 22 capoverso 2 LTC, de-
+1 Tutte le emissioni, eccettuate quelle di cui all’articolo 22 capoverso 2 LTC, devono
 
-vono essere identificate ai fini del controllo tecnico. Le emissioni con un’identificazione falsa o che induce in inganno sono vietate.
+essere identificate ai fini del controllo tecnico. Le emissioni con un’identificazione
+falsa o che induce in inganno sono vietate.
 2 Se il concessionario non svolge il traffico di radiocomunicazione in linguaggio
 
 chiaro oppure trasmette dati o voce digitalizzata, l’autorità concedente stabilisce nel
@@ -246,15 +256,16 @@ Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 199
 376).
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999
 376).
-Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 376). Nuovo testo giusta il n. I
-dell’O del 14 giu. 2002 (RU 2002 2121).
-
-784.102.1
+Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 376). Nuovo testo giusta il n. I dell’O
+del 14 giu. 2002 (RU 2002 2121).
 
 Gestione delle frequenze e concessioni
 
-3 Se l’identificazione non è possibile altrimenti o se lo è soltanto con un onere sproporzionato, l’autorità concedente può esigere che le sia messo a disposizione il contenuto del traffico di radiocomunicazione.
+784.102.1
 
+3 Se l’identificazione non è possibile altrimenti o se lo è soltanto con un onere spro-
+
+porzionato, l’autorità concedente può esigere che le sia messo a disposizione il contenuto del traffico di radiocomunicazione.
 Art. 11
 
 Prescrizioni sul traffico di radiocomunicazione
@@ -264,14 +275,12 @@ Art. 12
 
 Utilizzazione dell’impianto di radiocomunicazione
 
-1 L’autorità concedente determina i
-
-parametri necessari all’utilizzazione dell’im-
+1 L’autorità concedente determina i parametri necessari all’utilizzazione dell’im-
 
 pianto di radiocomunicazione.
 2 Il concessionario può modificare questi parametri soltanto con l’autorizzazione
-dell’autorità concedente.
 
+dell’autorità concedente.
 Art. 13
 
 Descrizioni tecniche delle reti di radiocomunicazione
@@ -281,9 +290,9 @@ Descrizioni tecniche delle reti di radiocomunicazione
 cazione le caratteristiche tecniche e d’esercizio quali la frequenza, la larghezza di
 banda occupata, la potenza, l’ubicazione, le ore di emissione ecc. dell’impianto di
 radiocomunicazione.
-2 La descrizione tecnica costituisce parte integrante di ogni concessione contenente
+2 La descrizione tecnica costituisce parte integrante di ogni concessione contenente il
 
-il diritto di utilizzare lo spettro delle frequenze di radiocomunicazione.
+diritto di utilizzare lo spettro delle frequenze di radiocomunicazione.
 Art. 14
 
 Utilizzazione dell’impianto di radiocomunicazione a bordo di aeromobili
@@ -298,11 +307,6 @@ Art. 15
 Prevenzione di interferenze
 
 Il concessionario deve evitare emissioni inutili e utilizzare per le prove di trasmissione, se possibile, un’antenna di sostituzione non irradiante.
-Art. 16
-
-Interferenze nel traffico delle telecomunicazioni o della radiodiffusione
-
-1 L’Ufficio federale cerca, su richiesta, di determinare la causa di un’interferenza.
 
 13
 
@@ -311,9 +315,13 @@ RS 0.784.403
 5
 
 784.102.1
+Art. 16
 
 Telecomunicazioni
 
+Interferenze nel traffico delle telecomunicazioni o della radiodiffusione
+
+1 L’Ufficio federale cerca, su richiesta, di determinare la causa di un’interferenza.
 2 Se la causa dell’interferenza è da ascrivere al fatto che l’impianto che interferisce o
 
 subisce interferenze non corrisponde allo stato attuale della tecnica o non è stato
@@ -331,9 +339,9 @@ municazione, sono applicabili le disposizioni dell’ordinanza sui servizi di te
 2 Se la concessione di radiocomunicazione è richiesta per diffondere o ridiffondere
 
 programmi radiotelevisivi, sono applicabili le disposizioni della legge federale del
-21 giugno 1991 sulla radiotelevisione e dell’ordinanza del 6 ottobre 199714 sulla radiotelevisione.
+21 giugno 1991 sulla radiotelevisione e dell’ordinanza del 6 ottobre 199714 sulla
+radiotelevisione.
 3 Chi vuole ottenere una concessione deve inoltrare una domanda scritta all’autorità
-
 concedente.
 4 Il richiedente può utilizzare l’impianto di radiocomunicazione soltanto dopo che
 
@@ -354,9 +362,6 @@ economica delle frequenze.
 3 Può utilizzare le frequenze assegnategli dall’autorità concedente soltanto se sono
 
 libere.
-4 Deve informare gratuitamente l’autorità concedente sulle questioni relative alla
-
-concessione.
 
 14
 
@@ -366,9 +371,12 @@ RS 784.401
 
 Gestione delle frequenze e concessioni
 
-Art. 19
-
 784.102.1
+
+4 Deve informare gratuitamente l’autorità concedente sulle questioni relative alla
+
+concessione.
+Art. 19
 
 Utilizzazione da parte di terzi
 
@@ -418,53 +426,47 @@ esercita il diritto che gli è stato accordato per un periodo di oltre sei mesi,
 concedente può revocare la concessione.
 Art. 22
 
-Disposizioni speciali per le radiocomunicazioni aeronautiche e marittime e la navigazione interna
+Disposizioni speciali per le radiocomunicazioni aeronautiche e
+marittime e la navigazione interna
 
 L’Ufficio federale determina le condizioni particolari per l’utilizzazione di:
+a.
 
 15
 16
 
-a.
-
 impianti di radiocomunicazione a bordo di navi, battelli sul Reno o aeromobili;
-
-b.
-
-impianti delle radiocomunicazioni mobili aeronautiche, marittime o renane
-nonché per impianti radar a bordo di battelli della navigazione interna.
-
 Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2725).
 
 7
 
 784.102.1
+b.
 
 Telecomunicazioni
 
+impianti delle radiocomunicazioni mobili aeronautiche, marittime o renane
+nonché per impianti radar a bordo di battelli della navigazione interna.
+
 Sezione 3: Concessione per le radiocomunicazioni dei radioamatori
-Art. 23
+Art. 2317
 
 Contenuto
 
-1 La concessione per radioamatori 1 autorizza il concessionario a utilizzare un im-
+1 La concessione per radioamatori della CEPT e le concessioni per radioamatori 1 e
+
+2 autorizzano il concessionario a utilizzare un impianto di radiocomunicazione
+mediante telegrafia Morse, telescrivente, trasmissione di dati a pacchetti (packet
+radio), radiotelefonia e facsimile sulle bande di frequenze assegnate ai radioamatori.
+2 La concessione per radioamatori 3 autorizza il concessionario a utilizzare un im-
 
 pianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
-di dati a pacchetti (packet radio), radiotelefonia, facsimile e televisione sulle bande
-di frequenze assegnate ai radioamatori.
-2 La concessione per radioamatori 2 autorizza il concessionario a utilizzare un im-
-
-pianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
-di dati a pacchetti (packet radio), radiotelefonia, facsimile e televisione sulle bande
-di frequenze superiori a 30 Mhz assegnate ai radioamatori.17
-3 La concessione per radioamatori 3 autorizza il concessionario a utilizzare un im-
-
-pianto di radiocomunicazione mediante telescrivente, trasmissione di dati a pacchetti
-(packet radio), radiotelefonia e facsimile sulle bande di frequenze 144-146 MHz e
-430-440 MHz.18
-4 La potenza massima all’uscita del trasmettitore non deve superare 1000 Watt per le
-concessioni per radioamatori 1 e 2 e 25 Watt per la concessione per radioamatori 3.19
+di dati a pacchetti (packet radio), radiotelefonia e facsimile sulle bande di frequenze
+144–146 MHz e 430–440 MHz.
+3 La potenza massima all’uscita del trasmettitore non deve superare 1000 Watt per la
+concessione per radioamatori CEPT e per le concessioni per radioamatori 1 e 2 e
+25 Watt per la concessione per radioamatori 3.
 
 Art. 24
 
@@ -474,23 +476,19 @@ Condizioni particolari
 
 di radioamatori.
 2 La concessione per l’utilizzazione di impianti di radiocomunicazione incustoditi è
+
 accordata soltanto alle associazioni di radioamatori.
 3 Le persone fisiche che vogliono ottenere una concessione per radioamatori devono
 
 essere titolari di uno dei seguenti certificati di capacità:
-a.
-
-per la concessione per radioamatori 1, del certificato di radiotelegrafista per
-radioamatori;
-
-b.
-
-per la concessione per radioamatori 2, del certificato di radiotelegrafista o di
-radiotelefonista per radioamatori;
-
+a.18 per la concessione per radioamatori CEPT, del certificato di capacità per le
+radiocomunicazioni di radioamatori, del certificato di radiotelegrafista o del
+certificato di radiotelefonista per le radiocomunicazioni di radioamatori;
+b.19 per la concessione per radioamatori 3, del certificato di capacità per le radiocomunicazioni di radioamatori, del certificato di radiotelegrafista, del certificato di radiotelefonista o del certificato di radioamatore principiante.
 c.20 per la concessione per radioamatori 3, del certificato di radiotelegrafista, di
 radiotelefonista o di radioamatore principiante.
 4 L’Ufficio federale disciplina le condizioni relative all’ottenimento dei certificati di
+
 capacità e al riconoscimento dei certificati esteri.
 
 17
@@ -500,9 +498,9 @@ capacità e al riconoscimento dei certificati esteri.
 
 8
 
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
-Nuovo testo giusta il n. I dell’O del 15 apr. 2000 (RU 2000 1088).
-Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
 Introdotta dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 
 Gestione delle frequenze e concessioni
@@ -524,10 +522,9 @@ Art. 27
 
 Utilizzazione dell’impianto di radiocomunicazione
 
-1 Il concessionario può utilizzare il suo impianto di radiocomunicazione solo per tra-
+1 Il concessionario può utilizzare il suo impianto di radiocomunicazione solo per
 
-smettere informazioni di carattere tecnico sulle prove di trasmissione e di ricezione,
-per messaggi personali e per messaggi in casi di emergenza.21
+trasmettere informazioni di carattere tecnico sulle prove di trasmissione e di ricezione, per messaggi personali e per messaggi in casi di emergenza.21
 2 Non sono ammessi:
 
 a.
@@ -546,13 +543,16 @@ l’impiego di segnali internazionali d’emergenza, d’urgenza e di sicurezza.
 
 cessionario può trasmetterle a quest’ultimo.22
 4 L’utilizzazione negli aeromobili è autorizzata con il consenso del pilota a tutte le
+
 altezze di volo.
 5 L’impianto di radiocomunicazione del titolare di una concessione per radioamatori
-1 o 2 può essere modificato senza l’accordo dell’autorità concedente.23
-6 I titolari di una concessione per radioamatori 3 possono esercitare solo impianti di
-radiocomunicazione che si trovano in commercio. Sono autorizzati gli adattamenti
-di questi apparecchi solo se non concernono la parte trasmittente.24
 
+CEPT o di una concessione per radioamatori 1 o 2 può essere modificato senza
+l’accordo dell’autorità concedente.23
+6 I titolari di una concessione per radioamatori 3 possono esercitare solo impianti di
+
+radiocomunicazione che si trovano in commercio. Sono autorizzati gli adattamenti di
+questi apparecchi solo se non concernono la parte trasmittente.24
 Art. 28
 
 Documentazione relativa all’impianto di radiocomunicazione
@@ -561,7 +561,7 @@ Il concessionario deve tenere una documentazione relativa al suo impianto di rad
 documentazione deve comprendere:
 a. una lista dei trasmettitori e dei ricevitori con indicazioni riguardanti le bande
 di frequenze, i generi di trasmissione e la potenza come pure le caratteristiche dell’impianto d’antenna;
-b. uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati industrialmente.
+
 21
 22
 23
@@ -569,17 +569,19 @@ b. uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati ind
 
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
-Nuovo testo giusta il n. I dell’O del 15 apr. 2000 (RU 2000 1088).
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
 Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 
 9
 
 784.102.1
+b.
 
 Art. 29
 
 Telecomunicazioni
 
+uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati industrialmente.
 Registrazioni relative al traffico di radiocomunicazione
 
 L’autorità concedente può obbligare il concessionario a effettuare registrazioni relative al proprio traffico di radiocomunicazione.
@@ -622,9 +624,7 @@ Obblighi particolari del concessionario
 
 un verbale, il quale informa in merito allo scopo, alla modalità di esecuzione nonché
 all’inizio e al termine delle prove.
-2 Il verbale è conservato per tre anni e tenuto a disposizione dell’autorità conce-
-
-dente.
+2 Il verbale è conservato per tre anni e tenuto a disposizione dell’autorità concedente.
 
 10
 
@@ -646,10 +646,10 @@ Sezione 6: Concessione per le radiocomunicazioni a uso generale
 Art. 36
 1 La concessione per le radiocomunicazioni a uso generale autorizza il concessiona-
 
-rio a partecipare alla radiotelefonia a breve distanza e alle radiocomunicazioni di
-dati a breve distanza con al massimo tre impianti per le radiocomunicazioni a uso
-generale.
+rio a partecipare alla radiotelefonia a breve distanza e alle radiocomunicazioni di dati
+a breve distanza con al massimo tre impianti per le radiocomunicazioni a uso generale.
 2 L’Ufficio federale determina le bande di frequenze e le altre particolarità tecniche
+
 di radiocomunicazione.
 
 Capitolo 5: Disposizioni finali
@@ -661,9 +661,9 @@ Esecuzione
 
 le relative disposizioni esecutive.
 2 È autorizzato a concludere accordi internazionali riguardanti questioni tecniche o
+
 amministrative che rientrano nel campo d’applicazione della presente ordinanza.
 Collabora con le amministrazioni delle telecomunicazioni estere.
-
 Art. 38
 
 Collaborazione con altri organi
@@ -678,7 +678,6 @@ utilizzazioni militari è controllata dagli organi militari.
 11
 
 784.102.1
-
 Art. 39
 
 Telecomunicazioni
@@ -728,13 +727,13 @@ vigore della presente ordinanza;
 b.
 
 la concessione per l’installazione di impianti di radiocomunicazione ai sensi
-dell’articolo 49 dell’ordinanza del 25 marzo 1992 sulle concessioni per le
-telecomunicazioni è sostituita, con l’entrata in vigore della presente ordinanza, con la concessione di radiocomunicazione per dimostrazioni;
+dell’articolo 49 dell’ordinanza del 25 marzo 1992 sulle concessioni per le telecomunicazioni è sostituita, con l’entrata in vigore della presente ordinanza,
+con la concessione di radiocomunicazione per dimostrazioni;
 
 c.
 
-la concessione per impianti interni ai sensi dell’articolo 22 dell’ordinanza
-del 25 marzo 1992 sulle concessioni per le telecomunicazioni è abrogata con
+la concessione per impianti interni ai sensi dell’articolo 22 dell’ordinanza del
+25 marzo 1992 sulle concessioni per le telecomunicazioni è abrogata con
 l’entrata in vigore della presente ordinanza.
 
 Art. 43
