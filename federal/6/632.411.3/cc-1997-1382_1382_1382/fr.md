@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 28 décembre 2001)
+du 28 mai 1997 (Etat le 7 mai 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1;
@@ -133,8 +133,7 @@ Responsabilité et obligations des chambres de commerce
 1 Les organes, employés et mandataires des chambres de commerce sont soumis,
 
 selon l’art. 4, al. 3, de la loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures, aux prescriptions régissant la responsabilité pénale et financière et le
-secret de fonction des fonctionnaires fédéraux.
+extérieures, aux prescriptions régissant la responsabilité pénale et financière et le secret de fonction des fonctionnaires fédéraux.
 
 2
 
@@ -330,8 +329,8 @@ k.
 
 Accord du 29 mars 1993 entre les Etats de l’AELE et la République de Bulgarie; Protocole B à l’accord19;
 
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3376).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001 (RO 2001 3376). Mise à jour selon
+le ch. III 1 de l'O du 15 juin 2001, en vigueur depuis le 1er mai 2002 (RO 2002 740).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
@@ -464,13 +463,17 @@ Accord agricole du 27 novembre 2000 entre la Confédération suisse et les
 Etats-Unis du Mexique; Annexe III à l’accord34;
 
 aa. Accord du 21 juin 2001 entre les Etats de l’AELE et la République de Croatie; Annexe III à l’accord35;
-bb. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
+ab. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
 Confédération suisse et la République de Croatie relatif au commerce des
 produits agricoles; Annexe III à l’arrangement36;
-cc. Accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de Jordanie; Protocole B à l’accord37;
-dd. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
+ac. Accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de Jordanie; Protocole B à l’accord37;
+ad. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
 Confédération suisse et le Royaume de Jordanie relatif au commerce des
 produits agricoles; Annexe III à l’arrangement38;
+ae. Accord du 19 juin 2000 entre les Etats de l’AELE et la République de Macédoine39; Protocole B à l’accord;
+af. Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la
+Confédération suisse et la République de Macédoine relatif au commerce des
+produits agricoles40; Annexe III à l’arrangement.
 
 32
 33
@@ -479,14 +482,18 @@ produits agricoles; Annexe III à l’arrangement38;
 36
 37
 38
+39
+40
 
 FF 1999 1182
 FF 2001 1767
 FF 2001 1831
-FF ...
-FF ...
-FF ...
-FF ...
+FF 2002 1303
+FF 2002 1303
+FF 2002 1232
+FF 2002 1232
+FF 2001 926
+FF 2001 960
 
 7
 
