@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/169"
 title: "Verordnung der EBK vom 24. Januar 2001 über die Anlagefonds (AFV-EBK)"
 short: "AFV-EBK"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20010501-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der EBK
 951.311.1
 
 (AFV-EBK)
-vom 24. Januar 2001 (Stand am 1. Mai 2001)
+vom 24. Januar 2001 (Stand am 22. März 2005)
 
 Die Eidgenössische Bankenkommission (EBK),
 gestützt auf die Artikel 43 Absatz 2 und 53 Absatz 4 des Bundesgesetzes
@@ -32,31 +32,30 @@ Art. 1
 
 Begriffe
 
-1 Als derivative Finanzinstrumente (Derivate) im Sinn von Artikel 36 der AFV gel-
+1 Als derivative Finanzinstrumente (Derivate) im Sinn von Artikel 36 der AFV
 
-ten Finanzkontrakte, deren Wert vom Preis von Effekten im Sinn von Artikel 32 Absatz 1 des Gesetzes oder von Referenzsätzen wie Zinssätzen, Devisenkursen und Indizes abgeleitet wird.
+gelten Instrumente, deren Wert von Anlagen im Sinn von Artikel 31 Absatz 1 Buchstaben a–e der AFV oder von Finanzindizes, Zinssätzen, Wechselkursen oder Währungen abgeleitet wird.3
 2 In diesem Abschnitt bedeuten:
 
-a.
-
-Derivat-Grundform:
+a.4 Derivat-Grundform:
 1. Derivate wie:
 – Call- oder Put-Option auf eine Aktie, einen Aktienbasket, einen
-Aktienindex, einen Aktien- oder Aktienindex-Future, einen Aktien-Swap, eine Obligation, einen Zinssatz, einen Obligationenoder Zinssatzindex, einen Zinssatz-Future oder -Swap, eine Devise, einen Devisen-Future oder -Swap,
-– Aktien-, Zinssatz- oder Devisen-Swap,
-– Forward oder Future auf eine Aktie, einen Aktienbasket oder
--index, eine Obligation, einen Obligationen- oder Zinssatzindex
-oder eine Devise,
-– Forward Rate Agreement (Zinstermingeschäft).
-2. Die Derivat-Grundform kann:
-– standardisiert oder nichtstandardisiert (massgeschneidert) sein,
-– ein Wertpapier (Warrant) oder ein Wertrecht sein,
+Aktienindex, einen Aktien- oder Aktienindex-Future, einen Aktien-Swap, eine Obligation, einen Zinssatz, einen Obligationenoder Zinssatzindex, einen Zinssatz-Future oder -Swap, einen
+Wechselkurs, einen Währungs-Future oder -Swap, einen CreditDefault-Swap,
+– Aktien-, Zinssatz-, Währungs-Swap sowie Credit-Default- oder
+Total-Return-Swap,
 
 AS 2001 1130
 1
 SR 951.31
 2
 SR 951.311
+3
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+4
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
 1
 
@@ -66,14 +65,21 @@ Kredit
 
 –
 
-an einer Börse oder an einem anderen geregelten, dem Publikum
-offen stehenden Markt oder OTC (over-the-counter) gehandelt
-sein.
+2.
 
-b.
+Forward oder Future auf eine Aktie, einen Aktienbasket oder
+-index, eine Obligation, einen Obligationen- oder Zinssatzindex
+oder eine Devise,
+– Forward Rate Agreement (Zinstermingeschäft).
+Die Derivat-Grundform kann:
+– standardisiert oder nichtstandardisiert (massgeschneidert) sein,
+– ein Wertpapier (Warrant) oder ein Wertrecht sein,
+– an einer Börse oder an einem anderen geregelten, dem Publikum
+offen stehenden Markt gehandelt oder OTC (over-the-counter)
+abgeschlossen sein.
 
-Basiswert: Effekte oder Referenzsatz, von der bzw. dem ein Derivat abgeleitet wird.
-
+b.5 Basiswert: Anlage, Finanzindex, Zinssatz, Wechselkurs oder Währung, von
+der bzw. dem ein Derivat abgeleitet wird.
 c.
 
 Kombination: Verbindung von mehreren Derivat-Grundformen, denen der
@@ -83,30 +89,49 @@ d.
 
 Exotisches Derivat: Derivat, dessen Wirkungsweise weder durch eine Derivat-Grundform noch durch eine Kombination beschrieben werden kann.
 
-e.
+e.6 Engagementreduzierende Derivatposition: Derivatposition, die in ihrer ökonomischen Wirkung dem Verkauf eines Basiswertes ähnlich ist (z. B. der
+Verkauf einer Call-Option, der Verkauf eines Futures, der Kauf einer PutOption, der Tausch von fixen gegen variable Zinszahlungen oder der
+Abschluss eines Credit-Default-Swaps als Sicherungsnehmer).
+f.7
 
-Engagementreduzierende Derivatposition: Derivatposition, die in ihrer ökonomischen Wirkung dem Verkauf eines Basiswertes ähnlich ist (z. B. der
-Verkauf einer Call-Option, der Verkauf eines Futures, der Kauf einer PutOption oder die «pay»-Seite eines Swaps).
-
-f.
-
-Engagementerhöhende Derivatposition: Derivatposition, die in ihrer ökonomischen Wirkung dem Kauf eines Basiswertes ähnlich ist (z. B. der Kauf einer Call-Option, der Kauf eines Futures, der Verkauf einer Put-Option oder
-die «receive»-Seite eines Swaps).
+Engagementerhöhende Derivatposition: Derivatposition, die in ihrer ökonomischen Wirkung dem Kauf eines Basiswertes ähnlich ist (z. B. der Kauf
+einer Call-Option, der Kauf eines Futures, der Verkauf einer Put-Option, der
+Tausch von variablen gegen fixe Zinszahlungen oder der Abschluss eines
+Credit-Default-Swaps als Sicherungsgeber).
 
 g.
 
 Symmetrisches Derivat: Derivat, dessen Gewinn- und Verlustpotential identisch sind (z. B. Future).
 
-h.
+h.8 Asymmetrisches Derivat: Derivat, dessen Gewinn- und Verlustpotential
+nicht identisch sind (z. B. Option oder Credit-Default-Swap). Bei einer positiven Asymmetrie ist das Gewinnpotential grösser (z. B. gekaufte Call- oder
+Put-Option oder Sicherungsnehmer eines Credit-Default-Swap), bei einer
+negativen Asymmetrie das Verlustpotential (z. B. verkaufte Call- oder PutOption oder Sicherungsgeber eines Credit-Default-Swap).
 
-Asymmetrisches Derivat: Derivat, dessen Gewinn- und Verlustpotential
-nicht identisch sind (z. B. Option). Bei einer positiven Asymmetrie ist das
-Gewinnpotential grösser (z. B. gekaufte Call- oder Put-Option), bei einer negativen Asymmetrie das Verlustpotential (z. B. verkaufte Call- oder Put-Option).
+5
+6
+7
+8
 
-i.
+2
 
-Forward: Nichtstandardisiertes, OTC gehandeltes Termingeschäft, dessen
-Preisschwankungen erst bei Glattstellung bzw. Fälligkeit ausgeglichen werden.
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
+951.311.1
+
+i.9
+
+Forward: Nichtstandardisiertes, OTC abgeschlossenes Termingeschäft, dessen Preisschwankungen erst bei Glattstellung bzw. Fälligkeit ausgeglichen
+werden.
 
 j.
 
@@ -115,31 +140,20 @@ dem Publikum offen stehenden Markt gehandeltes Termingeschäft, wobei
 dessen Marktwert täglich bestimmt wird und die Wertschwankungen täglich
 ausgeglichen werden (mark-to-market).
 
-k.
-
-Swap: Vereinbarung über den Austausch von Zahlungen an bestimmten
-künftigen Terminen. Die Höhe der einzelnen Zahlung wird entweder fix vereinbart oder abhängig vom Preis eines Basiswerts oder mehrerer Basiswerte
-gemacht. Die zu leistenden Zahlungen werden als «pay»-Seite und die zu erhaltenden Zahlungen als «receive»-Seite eines Swaps bezeichnet. Die «pay»Seite der einen Partei bildet die «receive»-Seite der jeweiligen Gegenpartei
-und umgekehrt.
-
+k.10 Swap: Vereinbarung über den Austausch von Zahlungen an bestimmten
+künftigen Terminen oder beim Eintritt eines Kreditereignisses. Die Höhe der
+einzelnen Zahlung wird entweder fix vereinbart oder leitet sich vom jeweiligen Wert eines Basiswerts oder mehrerer Basiswerte ab.
 l.
 
 Zinssatz-Derivat: Derivat auf eine Obligation, einen Zinssatz oder –index
 usw.
 
+lbis. Kreditderivat: Vereinbarung, bei welcher eine Partei (Sicherungsnehmer) ein
+Kreditrisiko auf eine Gegenpartei (Sicherungsgeber) überträgt.11
 m. Kontraktwert: Entspricht bei:
 1. einem Swap dem Produkt aus dem Nominalwert des Basiswertes und
 dem Multiplikator,
-2
-
-Anlagefonds - V der EBK
-
-2.
-
-951.311.1
-
-allen anderen Derivaten dem Produkt aus dem Verkehrswert des Basiswertes und dem Multiplikator.
-
+2. allen anderen Derivaten dem Produkt aus dem Verkehrswert des Basiswertes und dem Multiplikator.
 n.
 
 Multiplikator: Anzahl Basiswerte, die in einem Derivat-Kontrakt enthalten
@@ -168,9 +182,29 @@ Art. 2
 
 Grundsätze
 
-1 Derivate dürfen nur im Rahmen der ordentlichen Verwaltung des Fondsvermögens
+1 Derivate dürfen nur im Hinblick auf eine effiziente Verwaltung des Fondsvermö-
 
-sowie zur Deckung von Währungsrisiken eingesetzt werden.
+gens eingesetzt werden.12
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+3
+
+951.311.1
+
+Kredit
+
 2 Der Einsatz von Derivaten ist nur erlaubt, wenn:
 
 a.
@@ -212,22 +246,18 @@ ist mindestens einmal jährlich zu aktualisieren.
 3 Die interne Richtlinie regelt, soweit die Struktur und die Geschäftstätigkeit der
 
 Fondsleitung es erfordern, Folgendes:
+
+13
+
+4
+
 a.
 
 Organisation:
 1. Aufbau- und Ablauforganisation,
-2. Internes Kontrollsystem (IKS),
-3
-
-951.311.1
-
-3.
-4.
-
-Kredit
-
-Instruktion, Überwachung und Kontrolle der Beauftragten,
-Genehmigungsverfahren der Richtlinie;
+2. Internes Kontrollsystem (IKS) und Compliance,13
+3. Instruktion, Überwachung und Kontrolle der Beauftragten,
+4. Genehmigungsverfahren der Richtlinie;
 
 b.
 
@@ -243,26 +273,44 @@ Risikopolitik:
 2. Anforderungen an die Gegenparteien,
 3. Anforderungen an die Liquidität der Märkte,
 4. Unterschiede zwischen der Laufzeit und/oder der Währung der geldnahen Mittel einerseits und der eingegangenen Derivatpositionen anderseits im Sinn von Artikel 10 Absatz 3,
-5. Steuerung der Modified Duration und des Risikos nichtparalleler Verschiebungen der Renditekurve,
-6. Anforderungen an die Korrelation beim Einsatz von Index- oder Basketprodukten sowie Zinssatz-Derivaten;
 
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
+5.
+6.
 d.
+
+951.311.1
+
+Steuerung der Modified Duration und des Risikos nichtparalleler Verschiebungen der Renditekurve,
+Anforderungen an die Korrelation beim Einsatz von Index- oder Basketprodukten sowie Zinssatz-Derivaten;
 
 Abwicklung und Bewertung:
 1. Dokumentation der Geschäfte,
 2. einzusetzende Bewertungsmodelle,
 3. zu verwendende Daten und Datenlieferanten.
 
-Art. 4
+Art. 414
 
 Offenlegung
 
-1 Das Reglement und der Prospekt des Anlagefonds umschreiben die Derivate, die
+1 Das Reglement und der Prospekt des Effektenfonds umschreiben die Derivate, die
 
 zur Umsetzung der Anlagepolitik eingesetzt werden können.
-2 Sind mit dem Einsatz von Derivaten Risiken verbunden, die diejenigen von Direktanlagen übersteigen, oder kommt dem Einsatz von Derivaten in der Anlagepolitik eine besondere Bedeutung zu, so sind die entsprechenden Risiken offen zu
-legen.
+2 Im Prospekt und im vereinfachten Prospekt ist anzugeben, ob die Derivate enga-
 
+gementreduzierend oder engagementerhöhend eingesetzt werden können. Zudem ist
+im Prospekt zu erläutern, wie sich deren Einsatz auf das Risikoprofil des Effektenfonds auswirkt.
+3 Kann ein Effektenfonds auf Grund des Einsatzes von Derivaten eine erhöhte Vola-
+
+tilität aufweisen, so ist auf diese Eigenschaft im Prospekt und im vereinfachten
+Prospekt sowie in den Werbeunterlagen besonders hinzuweisen.
+4 Können Kreditderivate eingesetzt werden, so ist im Prospekt und im vereinfachten
+
+Prospekt auf deren spezifische Risiken hinzuweisen.
 Art. 5
 
 Abschluss
@@ -271,27 +319,35 @@ Abschluss
 
 anderen geregelten, dem Publikum offen stehenden Markt ab.
 2 OTC-Geschäfte sind zulässig, wenn die Voraussetzungen nach den Artikeln 6 und
-7 erfüllt sind.
 
-Art. 6
+7 erfüllt sind.
+Art. 615
 
 OTC-Geschäft
 
 1 OTC-Geschäfte dürfen nur auf der Grundlage eines standardisierten Rahmenver-
 
 trags abgeschlossen werden, der den einschlägigen internationalen Standards entspricht.
-
-4
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 2 Die Gegenpartei muss:
 
 a.
 
-ein auf diese Geschäftsarten spezialisiertes Bank- oder Finanzinstitut sein;
+14
+15
+
+ein beaufsichtigtes und auf diese Geschäftsarten spezialisiertes Bank- oder
+Finanzinstitut sein;
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+5
+
+951.311.1
+
+Kredit
 
 b.
 
@@ -301,24 +357,24 @@ c.
 
 die Bonitätsanforderungen gemäss Artikel 7 Absatz 1 erfüllen.
 
-3 Ist für ein OTC gehandeltes Derivat kein Marktpreis erhältlich, so:
+3 Ein OTC-Derivat muss täglich zuverlässig und überprüfbar bewertet und jederzeit
+
+zum Verkehrswert veräussert, liquidiert oder durch ein Gegengeschäft glattgestellt
+werden können.
+4 Ist für ein OTC abgeschlossenes Derivat kein Marktpreis erhältlich, so:
 
 a.
-
-muss der Preis im Zeitpunkt des Kaufs und Verkaufs sowie an jedem Bewertungstag transparent bestimmt werden können;
-
-b.
 
 muss der Preis jederzeit anhand von Bewertungsmodellen, die angemessen
 und in der Praxis anerkannt sind, auf Grund des Verkehrswerts der Basiswerte nachvollziehbar sein;
 
-c.
+b.
 
 müssen vor einem Abschluss konkrete Offerten von mindestens zwei möglichen Gegenparteien eingeholt und unter Berücksichtigung der Bonität, der
 Risikoverteilung und des Dienstleistungsangebots der Gegenparteien das
 vorteilhafteste Angebot akzeptiert werden; und
 
-d.
+c.
 
 ist der Abschluss und die Preisbestimmung zu dokumentieren.
 
@@ -359,24 +415,29 @@ a.
 die eingegangenen Verpflichtungen dauernd durch die den Derivaten zu
 Grunde liegenden Basiswerte gedeckt sind; und
 
-b.
+b.16 die Fondsleitung jederzeit uneingeschränkt über diese Basiswerte verfügen
+kann; diese dürfen nicht Gegenstand eines Effektenleihe-Geschäfts oder
+Pensionsgeschäfts sein, ausgenommen bei Derivaten auf einen Wechselkurs
+oder eine Währung.
 
-die Fondsleitung jederzeit uneingeschränkt über diese Basiswerte verfügen
-kann und letztere nicht Gegenstand eines Effektenleihe-Geschäfts oder Pensionsgeschäfts sind.
+16
 
-2 Engagementreduzierende
+6
 
-Derivatpositionen auf einen Index oder einen Basket
-dürfen nur eingegangen werden, wenn zwischen der Zusammensetzung des Indexes
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
-5
+Anlagefonds - V der EBK
 
 951.311.1
 
-Kredit
+1bis Basiswerte können gleichzeitig als Deckung für mehrere engagementreduzierende Derivatpositionen herangezogen werden, wenn diese ein Markt-, ein Kredit- oder
+ein Währungsrisiko beinhalten und sich auf die gleichen Basiswerte beziehen.17
+2 Engagementreduzierende Derivatpositionen auf Indizes wie Aktien- oder Kreditin-
 
-oder Baskets und der Zusammensetzung der zur Deckung dienenden Basiswerte eine
-weitgehende Korrelation besteht.
+dizes oder auf Baskets wie Aktien- oder Forderungsbaskets dürfen nur eingegangen
+werden, wenn zwischen der Zusammensetzung des Indexes oder Baskets und der
+Zusammensetzung der zur Deckung dienenden Basiswerte eine weitgehende Korrelation besteht.18
 3 Engagementreduzierende Positionen in Zinssatz-Derivaten dürfen nur eingegangen
 
 werden, wenn:
@@ -402,35 +463,56 @@ Deckung der engagementreduzierenden Derivatpositionen
 
 wertpapieren und –rechten sind gedeckt, wenn die Anzahl Basiswerte folgenden
 Werten entspricht:
-a.
-
-bei verkauften Call-Optionen, Futures und Forwards oder bei Swaps («pay»Seite) dem Produkt aus der Anzahl Kontrakte und dem Multiplikator;
-
+a.19 bei verkauften Call-Optionen, Futures und Forwards oder bei Swaps dem
+Produkt aus der Anzahl Kontrakte und dem Multiplikator;
 b.
 
 bei gekauften Put-Optionen dem Produkt aus der Anzahl Kontrakte, dem
 Multiplikator und dem Betrag des Deltas. Wird das Delta nicht berechnet, so
 ist ein Deltabetrag von eins einzusetzen.
 
-2 Engagementreduzierende Derivatpositionen in Aktienindizes, Aktienbaskets und
-Devisen sind gedeckt, wenn der Verkehrswert der Basiswerte folgenden Werten entspricht:
+2 Engagementreduzierende
+
+Derivatpositionen in Aktienindizes, Aktienbaskets,
+Wechselkursen und Währungen sind gedeckt, wenn der Verkehrswert der Basiswerte folgenden Werten entspricht:
+
+17
+18
+19
+20
 
 a.
 
-bei verkauften Call-Optionen, Futures und Forwards oder bei Swaps («pay»Seite) dem Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
+bei verkauften Call-Optionen, Futures und Forwards oder bei Swaps dem
+Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
 
 b.
 
 bei gekauften Put-Optionen dem Produkt aus der Anzahl Kontrakte, dem
 Kontraktwert und dem Betrag des Deltas. Wird das Delta nicht berechnet, so
-ist ein Deltabetrag von eins einzusetzen.
+ist ein Deltabetrag von eins einzusetzen.20
 
-3 Für die Deckung engagementreduzierender Positionen in Zinssatz-Derivaten sind
-die Bestimmungen nach den Absätzen 1 oder 2 sinngemäss anwendbar.
-4 Engagementreduzierende Positionen in Zinssatz-Derivaten müssen nicht vollumfänglich durch Basiswerte gedeckt sein, wenn:
+Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
-6
+7
 
+951.311.1
+
+Kredit
+
+3 Für die Deckung engagementreduzierender Positionen in Zinssatz- oder Kredit-
+
+derivaten sind die Bestimmungen nach den Absätzen 1 oder 2 sinngemäss anwendbar.21
+4 Engagementreduzierende Positionen in Zinssatz-Derivaten müssen nicht vollum-
+
+fänglich durch Basiswerte gedeckt sein, wenn:
 a.
 
 sie gezielt zur Reduktion der Modified Duration eines Obligationen-Portefeuilles eines Anlagefonds eingegangen werden;
@@ -445,11 +527,7 @@ c.
 die Modified Duration des Obligationen-Portefeuilles, einschliesslich der
 eingesetzten Zinssatz-Derivate, nie unter 0 Prozent fällt.
 
-Anlagefonds - V der EBK
-
 Art. 10
-
-951.311.1
 
 Engagementerhöhende Derivatpositionen
 
@@ -487,11 +565,30 @@ Rahmen der gesetzlichen und reglementarischen Maximallimiten.
 3 Unterscheiden sich die Laufzeit und/oder die Währung der geldnahen Mittel einer-
 
 seits und der engagementerhöhenden Derivatpositionen anderseits, ist den entsprechenden Risiken Rechnung zu tragen.
-4 Die Summe sämtlicher engagementerhöhender Derivatpositionen, berechnet ge-
+4 ...22
+5 Geldnahe Mittel können gleichzeitig als Deckung für mehrere engagementerhö-
 
-mäss Artikel 17 Absatz 1, darf dauernd 49 Prozent des Gesamtfondsvermögens nicht
-übersteigen.
+hende Derivatpositionen herangezogen werden, wenn diese ein Markt- oder ein
+Kreditrisiko beinhalten und sich auf die gleichen Basiswerte beziehen.23
+
+21
+22
+23
+
+8
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
+1. April 2005 (AS 2005 1449).
+Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
 Art. 11
+
+951.311.1
 
 Deckung der engagementerhöhenden Derivatpositionen
 
@@ -511,28 +608,18 @@ c.
 
 bei gekauften Forwards dem Produkt aus der Anzahl Kontrakte, dem Multiplikator und dem bezahlten Terminkurs zum Zeitpunkt des Abschlusses;
 
-d.
-
-bei Swaps («receive»-Seite) dem Produkt aus der Anzahl Kontrakte und dem
-Kontraktwert;
-
+d.24 bei Swaps dem Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
 e.
 
 bei verkauften Put-Optionen dem Produkt aus der Anzahl Kontrakte, dem
 Multiplikator und dem Ausübungspreis.
 
-2 Für die Deckung engagementerhöhender Positionen in Zinssatz-Derivaten sind die
+2 Für die Deckung engagementerhöhender Positionen in Zinssatz- oder Kreditderi-
 
-Bestimmungen nach Absatz 1 sinngemäss anwendbar.
+vaten sind die Bestimmungen nach Absatz 1 sinngemäss anwendbar.25
 3 Engagementerhöhende
 
 Positionen in Zinssatz-Derivaten müssen nicht vollumfänglich durch geldnahe Mittel gedeckt sein, wenn:
-7
-
-951.311.1
-
-Kredit
-
 a.
 
 sie gezielt zur Erhöhung der Modified Duration eines Obligationen-Portefeuilles eines Anlagefonds eingegangen werden;
@@ -549,19 +636,37 @@ eingesetzten Zinssatz-Derivate, nie mehr als 8 Prozent beträgt. Das Fondsreglem
 
 Art. 12
 
-Derivate auf Devisen
+Derivate auf Wechselkurse und Währungen26
 
-1 Die engagementreduzierende Seite eines Derivats auf eine Devise muss gemäss
+1 Die engagementreduzierende Seite eines Derivats auf einen Wechselkurs oder eine
 
-Artikel 9 Absatz 2 gedeckt sein.
+Währung muss gemäss Artikel 9 Absatz 2 gedeckt sein.27
 2 In der Währung der engagementerhöhenden Seite müssen gemäss Fondsreglement
 
 Anlagen oder das Halten flüssiger Mittel nach Artikel 32 der AFV zulässig sein.
 3 Transaktionen über eine Drittwährung sind nur zulässig, wenn:
 
 a.
+24
+25
+26
+27
 
 ausschliesslich symmetrische Derivate eingesetzt werden;
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+9
+
+951.311.1
+
+Kredit
 
 b.
 
@@ -571,6 +676,20 @@ c.
 
 gegenüber einer direkten Transaktion gesamthaft keine Mehrkosten entstehen.
 
+Art. 12a28
+
+Kreditderivate
+
+1 Ein engagementerhöhendes Kreditderivat gilt nicht als Bürgschaft im Sinn von
+
+Artikel 35 Absatz 2 der AFV.
+2 Der Referenzschuldner eines Kreditderivats muss Beteiligungs- oder Forderungs-
+
+wertpapiere oder -wertrechte ausstehend haben, die an einer Börse oder an einem
+anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden.
+3 Eine Credit Linked Note ist als Anlage zulässig, wenn das zugehörige Kreditderi-
+
+vat gemäss dieser Verordnung zulässig ist. Wird bei Fälligkeit eine Nachschusszahlung fällig, so muss diese durch geldnahe Mittel gedeckt sein.
 Art. 13
 
 Kombinationen
@@ -581,9 +700,6 @@ stimmungen dieser Verordnung erfüllen.
 2 Liegt das Delta einer Kombination über das gesamte Preis-Spektrum der Basis-
 
 werte immer zwischen minus eins und null, so kann von Absatz 1 wie folgt abgewichen werden:
-
-8
-
 a.
 
 Von den engagementreduzierenden Derivatpositionen einer Kombination
@@ -606,18 +722,23 @@ Von den Derivat-Grundformen der Kombination muss bei der Einhaltung
 der reglementarischen Minimallimiten gemäss Artikel 17 Absatz 2 nur diejenige mit dem höchsten Produkt aus der Anzahl Kontrakte und dem Kontraktwert mit diesem Produkt, multipliziert mit minus eins, berücksichtigt
 werden.
 
+3 Liegt das Delta einer Kombination über das gesamte Preis-Spektrum der Basiswerte immer zwischen null und eins, so kann von Absatz 1 wie folgt abgewichen
+werden:
+
+a.
+
+28
+
+10
+
+Engagementreduzierende Derivatpositionen einer Kombination müssen nicht
+durch Basiswerte gedeckt sein.
+Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
 Anlagefonds - V der EBK
 
 951.311.1
-
-3 Liegt das Delta einer Kombination über das gesamte Preis-Spektrum der Basis-
-
-werte immer zwischen null und eins, so kann von Absatz 1 wie folgt abgewichen
-werden:
-a.
-
-Engagementreduzierende Derivatpositionen einer Kombination müssen
-nicht durch Basiswerte gedeckt sein.
 
 b.
 
@@ -651,8 +772,8 @@ seine Wirkungsweise kennt wie auch die Faktoren, die seine Preisbildung
 beeinflussen.
 
 2 Ist das maximale Delta positiv, so muss das exotische Derivat, mit dem maximalen
-
 Delta gewichtet:
+
 a.
 
 dauernd durch geldnahe Mittel gedeckt sein; und
@@ -663,8 +784,8 @@ bei der Einhaltung der gesetzlichen und reglementarischen Maximallimiten
 gemäss Artikel 17 Absatz 1 berücksichtigt werden.
 
 3 Ist das minimale Delta negativ, so muss das exotische Derivat, mit dem minimalen
-
 Delta gewichtet:
+
 a.
 
 dauernd durch entsprechende Basiswerte gedeckt sein; und
@@ -684,20 +805,24 @@ handeln.
 2 Bei einer Optionsanleihe ist die zugehörige Option (Warrant) als Derivat gemäss
 
 den Bestimmungen dieser Verordnung zu behandeln.
-3 Wird bei einer Wandelanleihe anlässlich der Wandlung eine Zuschusszahlung fäl-
+3 Wird bei einer Wandelanleihe anlässlich der Wandlung eine Nachschusszahlung
 
-lig, so muss diese durch geldnahe Mittel gedeckt sein.
-
-9
-
-951.311.1
-
-Kredit
-
+fällig, so muss diese durch geldnahe Mittel gedeckt sein.29
 4 Strukturierte Produkte sind als Kombination oder exotisches Derivat gemäss den
 
 Bestimmungen dieser Verordnung zu behandeln.
+
+29
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+11
+
+951.311.1
 Art. 16
+
+Kredit
 
 Allgemeine Anrechnungsvorschriften
 
@@ -708,18 +833,15 @@ a.
 
 die Anlagen im Sinn von Artikel 31 der AFV;
 
-b.
+b.30
 
-die flüssigen Mittel im Sinn von Artikel 32 der AFV, die nicht bei der Depotbank gehalten werden;
+die flüssigen Mittel im Sinn von Artikel 32 der AFV;
 
 c.
 
 die Derivate;
 
-d.
-
-die Forderungen gegen Gegenparteien aus Geschäften mit Derivaten.
-
+d.31 die Forderungen gegen Gegenparteien aus OTC-Geschäften.
 2 Wird eine Anlagebeschränkung durch Marktveränderungen oder Veränderungen
 
 des Fondsvermögens überschritten, so ist Artikel 29 Absatz 2 der AFV anwendbar.
@@ -737,20 +859,22 @@ Anrechnung von Derivaten
 1 Derivate sind bei der Einhaltung der gesetzlichen und reglementarischen Maxi-
 
 mallimiten, namentlich der Risikoverteilungsvorschriften, wie folgt zu berücksichtigen:
-a.
+a.32 gekaufte Futures und Forwards oder Swaps (engagementerhöhende Seite)
+mit dem Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
+b.33 verkaufte Futures und Forwards oder Swaps (engagementreduzierende Seite)
+mit dem Produkt aus der Anzahl Kontrakte (negativ) und dem Kontraktwert;
 
-gekaufte Futures und Forwards oder Swaps («receive»-Seite) mit dem Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
+30
+31
+32
+33
 
-b.
-
-verkaufte Futures und Forwards oder Swaps («pay»-Seite) mit dem Produkt
-aus der Anzahl Kontrakte (negativ) und dem Kontraktwert;
+12
 
 c.
 
 gekaufte Call-Optionen mit dem Produkt aus der Anzahl Kontrakte, dem
-Kontraktwert und dem Delta. Wird das Delta nicht berechnet, so ist ein
-Delta von eins einzusetzen;
+Kontraktwert und dem Delta. Wird das Delta nicht berechnet, so ist ein Delta von eins einzusetzen;
 
 d.
 
@@ -766,25 +890,26 @@ f.
 
 verkaufte Put-Optionen mit dem Produkt aus der Anzahl Kontrakte und dem
 Kontraktwert.
-
-2 Derivate sind bei der Einhaltung der reglementarischen Minimallimiten wie folgt
-zu berücksichtigen:
-
-10
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
 Anlagefonds - V der EBK
 
 951.311.1
 
-a.
+2 Derivate sind bei der Einhaltung der reglementarischen Minimallimiten wie folgt
 
-gekaufte Futures und Forwards oder Swaps («receive»-Seite) mit dem Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
-
-b.
-
-verkaufte Futures und Forwards oder Swaps («pay»-Seite) mit dem Produkt
-aus der Anzahl Kontrakte (negativ) und dem Kontraktwert;
-
+zu berücksichtigen:
+a.34 gekaufte Futures und Forwards oder Swaps (engagementerhöhende Seite)
+mit dem Produkt aus der Anzahl Kontrakte und dem Kontraktwert;
+b.35 verkaufte Futures und Forwards oder Swaps (engagementreduzierende Seite)
+mit dem Produkt aus der Anzahl Kontrakte (negativ) und dem Kontraktwert;
 c.
 
 gekaufte Call-Optionen mit dem Produkt aus der Anzahl Kontrakte, dem
@@ -799,8 +924,8 @@ Kontraktwert und minus eins;
 e.
 
 gekaufte Put-Optionen mit dem Produkt aus der Anzahl Kontrakte, dem
-Kontraktwert und dem Delta (negativ). Wird das Delta nicht berechnet, so
-ist ein Delta von minus eins einzusetzen;
+Kontraktwert und dem Delta (negativ). Wird das Delta nicht berechnet, so ist
+ein Delta von minus eins einzusetzen;
 
 f.
 
@@ -820,19 +945,9 @@ Basis der aktuellen Wiederbeschaffungswerte zu berechnen.
 2 Positive und negative Wiederbeschaffungswerte aus Geschäften mit Derivaten mit
 
 derselben Gegenpartei können aufgerechnet werden, wenn mit dieser Gegenpartei
-eine Vereinbarung (Nettingvertrag) besteht, welche die Voraussetzungen von Artikel 12f der Bankenverordnung vom 17. Mai 19723 erfüllt.
-3 Forderungen aus Geschäften mit Derivaten gegen eine zentrale Clearingstelle einer
-Börse oder eines anderen geregelten, dem Publikum offen stehenden Marktes sind
-nicht zu berücksichtigen, wenn:
-
-a.
-
-diese einer angemessenen Aufsicht untersteht; und
-
-b.
-
-die Kontrakte sowie die Deckung einer täglichen Bewertung zu Marktkursen
-mit täglichem Margenausgleich unterliegen.
+eine Vereinbarung (Nettingvertrag) besteht, welche die Voraussetzungen von Artikel
+12f der Bankenverordnung vom 17. Mai 197236 erfüllt.
+3 ...37
 
 Art. 19
 
@@ -841,44 +956,53 @@ Glattstellung
 1 Sind bei einer engagementerhöhenden und einer engagementreduzierenden Deri-
 
 vatposition die Menge und die Kontraktspezifikationen identisch, besteht für diese
-Derivatpositionen keine Deckungspflicht nach den Artikeln 9 und 11 und sie müssen nicht in die gesetzlichen und reglementarischen Anlagebeschränkungen einbezogen werden.
+Derivatpositionen keine Deckungspflicht nach den Artikeln 9 und 11 und sie müssen
+nicht in die gesetzlichen und reglementarischen Anlagebeschränkungen einbezogen
+werden.
 2 Für die Gegenparteien dieser Derivate bleiben die Artikel 16 - 18 anwendbar.
+34
+35
+36
+37
 
-3
-
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 SR 952.02
+Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
+1. April 2005 (AS 2005 1449).
 
-11
+13
 
 951.311.1
-
-Art. 20
+Art. 2038
 
 Kredit
 
 Bewertung
 
-1 Derivate, die an einer Börse oder an einem anderen geregelten, dem Publikum of-
+1 Derivate, die an einer Börse oder an einem anderen geregelten, dem Publikum
 
-fen stehenden Markt gehandelt werden, sowie OTC gehandelte Derivate, für die
-Marktpreise erhältlich sind, sind mit den am Hauptmarkt bezahlten, aktuellen Kursen zu bewerten. Die Kurse müssen von einer externen, von der Fondsleitung und
+offen stehenden Markt gehandelt werden, sowie OTC abgeschlossene Derivate, für
+die Marktpreise erhältlich sind, sind mit den am Hauptmarkt zuletzt bezahlten Kursen zu bewerten. Die Kurse müssen von einer externen, von der Fondsleitung und
 ihren Beauftragten unabhängigen und auf diese Geschäftsart spezialisierten Quelle
 bezogen werden.
-2 Sind für Derivate keine aktuellen Kurse verfügbar oder sind für OTC gehandelte
+2 Sind für Derivate keine aktuellen Kurse verfügbar oder sind für OTC abgeschlos-
 
-Derivate keine Marktpreise erhältlich, so müssen sie anhand von Bewertungsmodellen, die angemessen und in der Praxis anerkannt sind, auf Grund der Verkehrswerte der Basiswerte, von denen die Derivate abgeleitet sind, bewertet werden. Die
-Bewertungen müssen dokumentiert werden und jederzeit nachvollziehbar sein.
+sene Derivate keine Marktpreise erhältlich, so müssen sie anhand von Bewertungsmodellen, die angemessen und in der Praxis anerkannt sind, auf Grund der Verkehrswerte der Basiswerte, von denen die Derivate abgeleitet sind, bewertet werden.
+Die Bewertungen müssen dokumentiert werden und jederzeit nachvollziehbar sein.
 
 2. Abschnitt: Effektenleihe («Securities Lending»)
-Art. 21
+Art. 2139
 
 Begriff
 
 In diesem Abschnitt bedeutet Effektenleihe: darlehensähnliches Rechtsgeschäft, mit
 welchem sich die Fondsleitung als Darleiher dem Borger gegenüber vorübergehend
 zur Übertragung des Eigentums an bestimmten Effekten verpflichtet, während der
-Borger zur Rückerstattung von Effekten gleicher Art (Titelgattung und Valor),
-Menge und Güte verpflichtet ist und die während der Dauer der Effektenleihe anfallenden Erträge dem Darleiher zu überweisen hat.
+Borger zur Rückerstattung von Effekten gleicher Art (Valorennummer), Menge und
+Güte verpflichtet ist und die während der Dauer der Effektenleihe anfallenden Erträge dem Darleiher zu überweisen hat.
 Art. 22
 
 Grundsätze
@@ -887,11 +1011,28 @@ Grundsätze
 
 nem Borger ausleihen («Principal») oder einen Vermittler damit beauftragen, die Effekten entweder treuhänderisch in indirekter Stellvertretung («Agent») oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses Abschnitts
 einem Borger zur Verfügung zu stellen.
-2 Die Fondsleitung schliesst mit jedem Borger bzw. mit jedem Vermittler einen standardisierten Rahmenvertrag über die Effektenleihe ab.
+2 Die Fondsleitung schliesst mit jedem Borger bzw. mit jedem Vermittler einen stan-
+
+dardisierten Rahmenvertrag über die Effektenleihe ab.
 3 Die Fondsleitung regelt die Effektenleihe in einer internen Richtlinie. Diese ist
+
 mindestens einmal jährlich zu aktualisieren.
 
+38
+39
+
+14
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
 Art. 23
+
+951.311.1
 
 Zulässige Borger und Vermittler
 
@@ -899,15 +1040,11 @@ Zulässige Borger und Vermittler
 
 sierten, erstklassigen Borgern bzw. Vermittlern wie Banken, Brokern und Versicherungsgesellschaften sowie anerkannten Effektenclearing-Organisationen, die eine
 einwandfreie Durchführung der Effektenleihe gewährleisten.
-2 Die Fondsleitung hat die Zustimmung der Depotbank einzuholen, wenn diese weder als Borger noch als Vermittler an der Effektenleihe beteiligt werden soll. Die
+2 Die
+
+Fondsleitung hat die Zustimmung der Depotbank einzuholen, wenn diese
+weder als Borger noch als Vermittler an der Effektenleihe beteiligt werden soll. Die
 Depotbank kann ihre Zustimmung nur verweigern, wenn nicht sichergestellt ist, dass
-
-12
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 sie ihren gesetzlichen und vertraglichen Abwicklungs-, Verwahr-, Informations- und
 Kontrollaufgaben nachkommen kann.
 Art. 24
@@ -917,27 +1054,47 @@ Ausleihfähige Effekten
 1 Die Fondsleitung darf sämtliche Arten von Effekten im Sinn von Artikel 32 Absatz
 
 1 des Gesetzes ausleihen.
-2 Sie darf Effekten, welche als Basiswerte im Zusammenhang mit derivativen Fin-
+2 Sie
 
-anzinstrumenten jeder Art gebunden oder im Rahmen von Reverse Repos übernommen worden sind, während der Dauer dieser Geschäfte nicht ausleihen.
+darf Effekten, welche als Basiswerte im Zusammenhang mit derivativen
+Finanzinstrumenten gebunden oder im Rahmen von Reverse Repos übernommen
+worden sind, während der Dauer dieser Geschäfte nicht ausleihen. Nicht als gebunden gelten Effekten, die Derivaten auf einen Wechselkurs oder eine Währung als
+Deckung dienen.40
 Art. 25
 
 Kündigungstermine und -fristen
 
 Das Einzelgeschäft wie auch der standardisierte Rahmenvertrag der Effektenleihe
 müssen jederzeit gekündigt werden können. Wird die Einhaltung einer Kündigungsfrist vereinbart, so darf deren Dauer höchstens zehn Bankwerktage betragen.
-Art. 26
+Art. 2641
 
 Umfang und Dauer
 
-1 Wenn die Fondsleitung eine Kündigungsfrist einhalten muss, bevor sie wieder
+1 Wenn die Fondsleitung eine Kündigungsfrist einhalten muss, bevor sie wieder über
 
-über die ausgeliehenen Effekten rechtlich verfügen kann, darf sie vom ausleihfähigen Bestand einer Titelgattung (Valor) nicht mehr als 50 Prozent ausleihen. Die effektive Dauer der Effektenleihe ist in diesem Fall auf 30 Kalendertage beschränkt.
+die ausgeliehenen Effekten rechtlich verfügen kann, darf sie vom ausleihfähigen
+Bestand einer Art (Valorennummer) nicht mehr als 50 Prozent ausleihen. Die effektive Dauer der Effektenleihe ist in diesem Fall auf 30 Kalendertage beschränkt.
 2 Sichert hingegen der Borger bzw. der Vermittler der Fondsleitung vertraglich zu,
 
 dass diese noch am gleichen oder am nächsten Bankwerktag wieder rechtlich über
-die ausgeliehenen Effekten verfügen kann, so darf der gesamte ausleihfähige Bestand einer Titelgattung (Valor) ausgeliehen werden. Die effektive Dauer der Effektenleihe ist in diesem Fall unbeschränkt.
+die ausgeliehenen Effekten verfügen kann, so darf der gesamte ausleihfähige
+Bestand einer Art (Valorennummer) ausgeliehen werden. Die effektive Dauer der
+Effektenleihe ist in diesem Fall unbeschränkt.
+
+40
+41
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+15
+
+951.311.1
 Art. 27
+
+Kredit
 
 Mindestinhalt des standardisierten Rahmenvertrags
 
@@ -967,22 +1124,10 @@ die Sicherheiten die Anforderungen nach Artikel 28 erfüllen müssen;
 d.
 
 dieser der Fondsleitung haftet für:
+1. die pünktliche und uneingeschränkte Vergütung der während der Ausleihe anfallenden Erträge,
+2. die Geltendmachung anderer Rechte wie z. B. Wandel- und Bezugsrechte, und
+3. die vertragskonforme Rückerstattung von Effekten gleicher Art (Valorennummer), Menge und Güte;42
 
-13
-
-951.311.1
-
-Kredit
-
-1.
-
-die pünktliche und uneingeschränkte Vergütung der während der Ausleihe anfallenden Erträge,
-die Geltendmachung anderer Rechte wie z. B. Wandel- und Bezugsrechte, und
-die vertragskonforme Rückerstattung von Effekten gleicher Art, Menge
-und Güte;
-
-2.
-3.
 e.
 
 dieser die Zuteilung der für die Effektenleihe verfügbaren Effekten auf die
@@ -990,14 +1135,18 @@ einzelnen Darleiher nach fairen Kriterien regelt;
 
 f.
 
-das Risiko der Verrechnung der ausgeliehenen Effekten mit Forderungen
-des Borgers bzw. des Vermittlers ausgeschlossen wird.
+das Risiko der Verrechnung der ausgeliehenen Effekten mit Forderungen des
+Borgers bzw. des Vermittlers ausgeschlossen wird.
 
 Art. 28
 
 Sicherheiten
 
 1 Als Sicherheiten werden zugelassen:
+
+42
+
+16
 
 a.
 
@@ -1022,28 +1171,32 @@ e.
 
 Aktien, die an einer Börse oder an einem anderen geregelten, dem Publikum
 offen stehenden Markt der Schweiz, eines Mitgliedstaates der Europäischen
-Union, eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Vereinigten Staaten von Amerika (USA) gehandelt
-werden und die von Gesellschaften begeben wurden, die in einem repräsentativen Index für hochkapitalisierte Werte vertreten sind.
-
-2 Verfügt ein Emittent oder Garant oder eine Drittbank über Ratings mehrerer von
-
-der EBK anerkannter Rating-Agenturen, so ist das tiefste Rating massgebend.
-3 Sinkt das Rating eines Emittenten oder Garanten oder einer Drittbank unter das ge-
-
-forderte Mindestrating, so sind neue, die Anforderungen erfüllende Sicherheiten zu
-leisten, es sei denn, das betreffende Geschäft wird unverzüglich gekündigt.
-4 Aktien dürfen nur als Sicherheit angerechnet werden, wenn sie täglich bewertbar
-
-und leicht handelbar sind. Sie dürfen nur mit einem um eine Sicherheitsmarge reduzierten Verkehrswert angerechnet werden. Die Sicherheitsmarge hat der Volatilität
-der entsprechenden Aktie Rechnung zu tragen und muss mindestens 15 Prozent betragen.
-5 Die Fondsleitung darf Sicherheiten, die ihr verpfändet oder zu Eigentum übertragen wurden, weder ausleihen, weiterverpfänden oder verkaufen noch im Rahmen eines Pensionsgeschäfts oder als Deckung von Verpflichtungen aus derivativen Finanzinstrumenten jeder Art verwenden.
-
-14
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
 Anlagefonds - V der EBK
 
 951.311.1
 
+Union, eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Vereinigten Staaten von Amerika (USA) gehandelt
+werden und die von Gesellschaften begeben wurden, die in einem repräsentativen Index für hochkapitalisierte Werte vertreten sind.
+2 Verfügen ein Emittent bzw. die zur Sicherheit übertragenen Effekten, ein Garant
+
+oder eine Drittbank über Ratings mehrerer von der EBK anerkannter RatingAgenturen, so ist das tiefste Rating massgebend.43
+3 Sinkt dieses Rating unter das geforderte Mindestrating, so sind neue, die Anforde-
+
+rungen erfüllende Sicherheiten zu leisten, es sei denn, das betreffende Geschäft wird
+unverzüglich gekündigt.44
+4 Aktien dürfen nur als Sicherheit angerechnet werden, wenn sie täglich bewertbar
+
+und leicht handelbar sind. Sie dürfen nur mit einem um eine Sicherheitsmarge reduzierten Verkehrswert angerechnet werden. Die Sicherheitsmarge hat der Volatilität
+der entsprechenden Aktie Rechnung zu tragen und muss mindestens 15 Prozent
+betragen.
+5 Die Fondsleitung darf Sicherheiten, die ihr verpfändet oder zu Eigentum über-
+
+tragen wurden, weder ausleihen, weiterverpfänden oder verkaufen noch im Rahmen
+eines Pensionsgeschäfts oder als Deckung von Verpflichtungen aus derivativen
+Finanzinstrumenten verwenden.45
 6 Die Fondsleitung muss in der Lage sein, allfällige, nach Verwertung von Sicher-
 
 heiten ungedeckte Ansprüche denjenigen Anlagefonds zuzuordnen, deren Effekten
@@ -1054,6 +1207,11 @@ Besondere Pflichten der Depotbank
 
 Der Depotbank obliegen im Zusammenhang mit der Abwicklung der Effektenleihe
 folgende besondere Pflichten:
+
+43
+44
+45
+
 a.
 
 Sie informiert die Fondsleitung regelmässig über die getätigten Leihgeschäfte.
@@ -1068,11 +1226,22 @@ c.
 Sie sorgt für eine sichere und vertragskonforme Abwicklung der Effektenleihe und überwacht namentlich die Einhaltung der Anforderungen an die
 Sicherheiten.
 
-d.
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
-Sie besorgt auch während der Dauer der Leihgeschäfte die ihr gemäss Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung
-sämtlicher Rechte auf den ausgeliehenen Effekten.
+17
 
+951.311.1
+
+Kredit
+
+d.46 Sie besorgt auch während der Dauer der Leihgeschäfte die ihr gemäss
+Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den ausgeliehenen Effekten, soweit diese
+nicht gemäss Rahmenvertrag abgetreten wurden.
 Art. 30
 
 Inventar und Vermögensrechnung, Anrechnung an
@@ -1098,23 +1267,16 @@ a.
 Pensionsgeschäft: Oberbegriff für Repo oder Sale and Repurchase Agreement und Reverse Repo oder Reverse Sale and Repurchase Agreement als
 entgegengesetztes Geschäft.
 
-b.
-
-Repo: Rechtsgeschäft, das den Verkauf von Effekten durch den Pensionsgeber an den Pensionsnehmer, verbunden mit dem gleichzeitigen Rückkauf
-von Effekten gleicher Art (Titelgattung und Valor), Menge und Güte auf einen zukünftigen, bestimmten oder unbestimmten Zeitpunkt hin, bezeichnet.
-Der Pensionsnehmer hat die während der Dauer des Pensionsgeschäfts anfallenden Erträge dem Pensionsgeber zu überweisen. Das Kursrisiko der
-Effekten verbleibt beim Pensionsgeber.
-
+b.47 Repo: Rechtsgeschäft, das den Verkauf von Effekten durch den Pensionsgeber an den Pensionsnehmer, verbunden mit dem gleichzeitigen Rückkauf
+von Effekten gleicher Art (Valorennummer), Menge und Güte auf einen
+zukünftigen, bestimmten oder unbestimmten Zeitpunkt hin, bezeichnet. Der
+Pensionsnehmer hat die während der Dauer des Pensionsgeschäfts anfallenden Erträge dem Pensionsgeber zu überweisen. Das Kursrisiko der Effekten
+verbleibt beim Pensionsgeber.
 c.
 
 Reverse Repo: Repo aus Sicht der Gegenpartei (Pensionsnehmer).
-15
-
-951.311.1
 
 d.
-
-Kredit
 
 Repo-Zins: Differenz zwischen dem Verkaufspreis und dem Kaufpreis der
 Effekten.
@@ -1130,7 +1292,23 @@ Rechnung mit einer Gegenpartei abschliessen («Principal») oder einen Vermittle
 damit beauftragen, entweder treuhänderisch in indirekter Stellvertretung («Agent»)
 oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses
 Abschnitts Pensionsgeschäfte mit einer Gegenpartei zu tätigen.
+
+46
+47
+
+18
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
+951.311.1
+
 2 Die Fondsleitung schliesst mit jeder Gegenpartei bzw. mit jedem Vermittler einen
+
 standardisierten Rahmenvertrag über das Pensionsgeschäft ab.
 3 Die Fondsleitung regelt das Pensionsgeschäft in einer internen Richtlinie. Diese ist
 
@@ -1144,10 +1322,12 @@ Zulässige Gegenparteien und Vermittler
 sierten, erstklassigen Gegenparteien bzw. Vermittlern wie Banken, Brokern und
 Versicherungsgesellschaften sowie anerkannten Effektenclearing-Organisationen,
 die eine einwandfreie Durchführung des Pensionsgeschäfts gewährleisten.
-2 Die Fondsleitung hat die Zustimmung der Depotbank einzuholen, wenn diese weder als Gegenpartei noch als Vermittler am Pensionsgeschäft beteiligt werden soll.
-Die Depotbank kann ihre Zustimmung nur verweigern, wenn nicht sichergestellt ist,
-dass sie ihren gesetzlichen und vertraglichen Abwicklungs-, Verwahr-, Informations- und Kontrollaufgaben nachkommen kann.
+2 Die
 
+Fondsleitung hat die Zustimmung der Depotbank einzuholen, wenn diese
+weder als Gegenpartei noch als Vermittler am Pensionsgeschäft beteiligt werden
+soll. Die Depotbank kann ihre Zustimmung nur verweigern, wenn nicht sichergestellt ist, dass sie ihren gesetzlichen und vertraglichen Abwicklungs-, Verwahr-,
+Informations- und Kontrollaufgaben nachkommen kann.
 Art. 34
 
 Repofähige Effekten
@@ -1155,10 +1335,13 @@ Repofähige Effekten
 1 Die Fondsleitung darf für Repos sämtliche Arten von Effekten im Sinn von Artikel
 
 32 Absatz 1 des Gesetzes verwenden.
-2 Sie darf Effekten, welche als Basiswerte im Zusammenhang mit derivativen Fin-
+2 Sie
 
-anzinstrumenten jeder Art gebunden, ausgeliehen oder im Rahmen von Reverse Repos übernommen worden sind, während der Dauer dieser Geschäfte nicht für Repos
-verwenden.
+darf Effekten, welche als Basiswerte im Zusammenhang mit derivativen
+Finanzinstrumenten gebunden, ausgeliehen oder im Rahmen von Reverse Repos
+übernommen worden sind, während der Dauer dieser Geschäfte nicht für Repos
+verwenden. Nicht als gebunden gelten Effekten, die Derivaten auf einen Wechselkurs oder eine Währung als Deckung dienen.48
+
 Art. 35
 
 Zulässigkeit von Reverse Repos
@@ -1166,9 +1349,6 @@ Zulässigkeit von Reverse Repos
 1 Eine Fondsleitung darf im Rahmen von Reverse Repos nur folgende Effekten er-
 
 werben:
-
-16
-
 a.
 
 fest oder variabel verzinsliche Effekten von Bund, Kantonen und Gemeinden;
@@ -1179,42 +1359,54 @@ fest oder variabel verzinsliche Effekten, welche ein langfristiges aktuelles
 Rating einer von der EBK anerkannten Rating-Agentur von mindestens
 «A-», «A3» oder gleichwertig aufweisen.
 
-Anlagefonds - V der EBK
+2 Verfügen ein Emittent bzw. die erworbenen Effekten oder ein Garant über Ratings
+
+mehrerer von der EBK anerkannter Rating-Agenturen, so ist das tiefste Rating
+massgebend.49
+
+48
+49
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+19
 
 951.311.1
 
-2 Verfügt ein Emittent oder Garant über Ratings mehrerer von der EBK anerkannter
+Kredit
 
-Rating-Agenturen, so ist das tiefste Rating massgebend.
-3 Sinkt das Rating eines Emittenten oder Garanten unter das geforderte Mindest-
+3 Sinkt dieses Rating unter das geforderte Mindestrating, so ist das Reverse Repo
 
-rating, so ist das Reverse Repo unter Wahrung der Interessen der Anleger innerhalb
-einer angemessenen Frist zu kündigen.
+unter Wahrung der Interessen der Anleger innerhalb einer angemessenen Frist zu
+kündigen.50
 4 Reverse Repos dürfen nur insoweit abgeschlossen werden, als dies im Rahmen der
 
 Haltung von angemessenen flüssigen Mitteln des Anlagefonds erfolgt.
-5 Die Fondsleitung darf Effekten, die sie im Zusammenhang mit Reverse Repos er-
+5 Die Fondsleitung darf Effekten, die sie im Zusammenhang mit Reverse Repos
 
-worben hat, weder ausleihen oder verkaufen noch als Deckung von Verpflichtungen
-aus derivativen Finanzinstrumenten jeder Art verwenden.
+erworben hat, weder ausleihen oder verkaufen noch als Deckung von Verpflichtungen aus derivativen Finanzinstrumenten verwenden.51
 Art. 36
 
 Kündigungstermine und -fristen
 
 Das Einzelgeschäft wie auch der standardisierte Rahmenvertrag des Pensionsgeschäfts müssen jederzeit gekündigt werden können. Wird die Einhaltung einer
 Kündigungsfrist vereinbart, so darf deren Dauer höchstens zehn Bankwerktage betragen.
-Art. 37
+Art. 3752
 
 Umfang und Dauer des Repos
 
-1 Wenn die Fondsleitung eine Kündigungsfrist einhalten muss, bevor sie wieder
+1 Wenn die Fondsleitung eine Kündigungsfrist einhalten muss, bevor sie wieder über
 
-über die in Pension gegebenen Effekten rechtlich verfügen kann, darf sie vom repofähigen Bestand einer Titelgattung (Valor) nicht mehr als 50 Prozent für Repos verwenden. Die effektive Dauer des Repos ist in diesem Fall auf 30 Kalendertage beschränkt.
+die in Pension gegebenen Effekten rechtlich verfügen kann, darf sie vom repofähigen Bestand einer Art (Valorennummer) nicht mehr als 50 Prozent für Repos
+verwenden. Die effektive Dauer des Repos ist in diesem Fall auf 30 Kalendertage
+beschränkt.
 2 Sichert hingegen die Gegenpartei bzw. der Vermittler der Fondsleitung vertraglich
 
 zu, dass diese noch am gleichen oder am nächsten Bankwerktag wieder rechtlich
-über die in Pension gegebenen Effekten verfügen kann, so darf der gesamte repofähige Bestand einer Titelgattung (Valor) für Repos verwendet werden. Die effektive
-Dauer des Repos ist in diesem Fall unbeschränkt.
+über die in Pension gegebenen Effekten verfügen kann, so darf der gesamte repofähige Bestand einer Art (Valorennummer) für Repos verwendet werden. Die effektive Dauer des Repos ist in diesem Fall unbeschränkt.
 Art. 38
 
 Sicherstellung der geld- und titelmässigen Forderungen
@@ -1226,33 +1418,44 @@ aktuellen Marktkurs zu bewerten und die Differenz täglich auszugleichen (mark-t
 2 Der Ausgleich hat in Geld oder in Effekten zu erfolgen. Die Effekten müssen be-
 
 züglich Art und Güte denjenigen vergleichbar sein, die im Pensionsgeschäft verwendet werden.
+
+50
+51
+52
+
+20
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
 Art. 39
+
+951.311.1
 
 Mindestinhalt des standardisierten Rahmenvertrags
 
 1 Der standardisierte Rahmenvertrag muss den einschlägigen internationalen Stan-
 
 dards entsprechen.
-
-17
-
-951.311.1
-
-Kredit
-
 2 Im standardisierten Rahmenvertrag sind sowohl die Anlagefonds zu bezeichnen,
 
 für die Pensionsgeschäfte grundsätzlich abgeschlossen werden dürfen, wie auch die
 Effekten, die vom Pensionsgeschäft ausgeschlossen sind.
-3 Die Fondsleitung vereinbart im standardisierten Rahmenvertrag mit der Gegenpartei oder dem Vermittler, dass:
+3 Die Fondsleitung vereinbart im standardisierten Rahmenvertrag mit der Gegen-
 
+partei oder dem Vermittler, dass:
 a.
 
 der Pensionsnehmer dem Pensionsgeber haftet für:
 1. die pünktliche und uneingeschränkte Vergütung der während des Pensionsgeschäfts anfallenden Erträge und der gemäss Artikel 38 zu erbringenden Ausgleichsleistungen,
 2. die Geltendmachung anderer Rechte wie z. B. Wandel- und Bezugsrechte, und
-3. die vertragskonforme Rückerstattung von Effekten gleicher Art, Menge
-und Güte;
+3. die vertragskonforme Rückerstattung von Effekten gleicher Art (Valorennummer), Menge und Güte;53
 
 b.
 
@@ -1279,12 +1482,24 @@ b.
 
 Sie sorgt für den täglichen Ausgleich in Geld oder Effekten der Wertveränderungen der im Pensionsgeschäft verwendeten Effekten (mark-to-market).
 
-c.
+c.54 Sie besorgt auch während der Dauer des Pensionsgeschäfts die ihr gemäss
+Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den im Pensionsgeschäft verwendeten
+Effekten, soweit diese nicht gemäss Rahmenvertrag abgetreten wurden.
 
-Sie besorgt auch während der Dauer des Pensionsgeschäfts die ihr gemäss
-Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den im Pensionsgeschäft verwendeten Effekten.
+53
+54
 
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+21
+
+951.311.1
 Art. 41
+
+Kredit
 
 Kreditaufnahme mittels Repos
 
@@ -1294,13 +1509,6 @@ von Artikel 34 Absatz 2 der AFV.
 2 Die geldmässigen Verpflichtungen aus Repos haben zusammen mit den allfälligen
 
 anderen aufgenommenen Krediten den gesetzlichen und reglementarischen Beschränkungen der Kreditaufnahme zu entsprechen.
-
-18
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 3 Verwendet die Fondsleitung die beim Abschluss eines Repos erhaltenen Mittel für
 
 die Übernahme von Effekten gleicher Art, Güte, Bonität und Laufzeit in Verbindung
@@ -1312,8 +1520,9 @@ Abgrenzung von Reverse Repos zur Kreditgewährung
 1 Der Abschluss von Reverse Repos gilt nicht als Kreditgewährung im Sinn von Ar-
 
 tikel 34 Absatz 1 der AFV.
-2 Die geldmässigen Forderungen im Zusammenhang mit dem Abschluss von Reverse Repos gelten als flüssige Mittel im Sinn von Artikel 32 der AFV.
+2 Die geldmässigen Forderungen im Zusammenhang mit dem Abschluss von Re-
 
+verse Repos gelten als flüssige Mittel im Sinn von Artikel 32 der AFV.
 Art. 43
 
 Anrechnung an Anlagebeschränkungen
@@ -1348,6 +1557,12 @@ der Annahme einer linearen Wertentwicklung im Berechnungszeitpunkt zukommt.
 
 Reverse Repos» auszuweisen.
 
+22
+
+Anlagefonds - V der EBK
+
+951.311.1
+
 2. Kapitel: Übrige Fonds
 Art. 45
 
@@ -1356,13 +1571,6 @@ Derivate, Effektenleihe und Pensionsgeschäft
 1 Die Vorschriften für Effektenfonds bezüglich Derivate (Art. 1 ff.), Effektenleihe
 
 (Art. 21 ff.) und Pensionsgeschäft (Art. 31 ff.) gelten für Übrige Fonds analog.
-
-19
-
-951.311.1
-
-Kredit
-
 2 Die Aufsichtsbehörde kann in begründeten Einzelfällen Ausnahmen von diesen
 
 Vorschriften zulassen.
@@ -1381,8 +1589,12 @@ tatsächlichen Verhältnissen entsprechendes Bild der Vermögenslage und des Erf
 
 schliesslich der Ausserbilanzgeschäfte, sofort nach Vertragsabschluss gemäss den
 Grundsätzen der ordnungsmässigen Rechnungslegung.
-3 Sie zeichnet diese Transaktionen so auf, dass die Revisionsstelle und die Aufsichtsbehörde diese nachvollziehen und überprüfen können.
-4 Sie stellt sicher, dass durch Geschäfte in derivativen Finanzinstrumenten, Effektenleihe und Pensionsgeschäfte gebundene Basiswerte erkennbar sind.
+3 Sie zeichnet diese Transaktionen so auf, dass die Revisionsstelle und die Auf-
+
+sichtsbehörde diese nachvollziehen und überprüfen können.
+4 Sie stellt sicher, dass durch Geschäfte in derivativen Finanzinstrumenten, Effek-
+
+tenleihe und Pensionsgeschäfte gebundene Basiswerte erkennbar sind.
 5 Sie stellt die Vermögens- und Erfolgsrechnung nach dem Abschlusstagprinzip dar.
 6 Aktiven und Passiven bzw. Aufwand- und Ertragspositionen dürfen vorbehältlich
 
@@ -1393,7 +1605,13 @@ Mindestgliederung der Kontenpläne
 
 Die Fondsleitung ist im Rahmen der Bestimmungen von Artikel 46 in der Gestaltung der Kontenpläne frei. Die Kontenpläne haben jedoch mindestens die Konten
 nach den Artikeln 48 - 50 zu umfassen.
+
+23
+
+951.311.1
 Art. 48
+
+Kredit
 
 Effektenfonds
 
@@ -1401,38 +1619,41 @@ Die Kontenpläne für Effektenfonds weisen folgende Mindestgliederung auf:
 1. Aktiven
 1.1
 1.2
-1.3
-1.4
-1.5
-1.6
-1.7
 
 Geldmarktinstrumente
 Forderungen aus Pensionsgeschäften
-Effekten (inkl. ausgeliehene und pensionierte Effekten)
-Andere Wertpapiere und Wertrechte
-Sonstige, den Effekten gleichgestellte Rechte
+
+1.355
+1.3.1
+
+Effekten (inkl. ausgeliehene und pensionierte Effekten), aufgeteilt in:
+Obligationen, Wandelobligationen, Optionsanleihen und sonstige
+Forderungswertpapiere und -rechte
+Aktien und sonstige Beteiligungswertpapiere und -rechte
+Anteile anderer Anlagefonds
+Andere Anlagen
+...
 Derivative Finanzinstrumente
 Angesammelte realisierte Kapitalgewinne und -verluste (Sollsaldo)
+
+1.3.2
+1.3.3
+1.456
+1.557
+1.6
+1.7
 
 2. Passiven
 2.1
 2.2
-20
-
-Kreditoren
-Verbindlichkeiten aus Pensionsgeschäften
-
-Anlagefonds - V der EBK
-
 2.3
 2.4
 2.5
 2.6
 2.7
 
-951.311.1
-
+Kreditoren
+Verbindlichkeiten aus Pensionsgeschäften
 Anteilskonto
 Angesammelte realisierte Kapitalgewinne und -verluste (Habensaldo)
 Zur Wiederanlage zurückbehaltene Erträge
@@ -1460,6 +1681,12 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 5.6
 5.7
 
+55
+56
+57
+
+24
+
 Passivzinsen
 Revisionsaufwand
 Reglementarische Vergütungen an die Fondsleitung
@@ -1468,7 +1695,18 @@ Sonstige Aufwendungen
 Ausrichtung laufender Erträge bei der Rücknahme von Anteilen
 Realisierte Kapitalgewinne und -verluste (Sollsaldo)
 
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
+1. April 2005 (AS 2005 1449).
+
+Anlagefonds - V der EBK
+
 Art. 49
+
+951.311.1
 
 Übrige Fonds
 
@@ -1506,23 +1744,16 @@ Angesammelte realisierte Kapitalgewinne und -verluste (Sollsaldo)
 2.3
 2.4
 2.5
+2.6
+2.7
+2.8
+2.9
 
 Hypothekarschulden (inkl. hypothekarisch gesicherte Darlehen)
 Kreditoren
 Anteilskonto
 Abschreibungskonto der Grundstücke
 Rückstellungskonto für künftige Reparaturen
-21
-
-951.311.1
-
-2.6
-2.7
-2.8
-2.9
-
-Kredit
-
 Angesammelte realisierte Kapitalgewinne und -verluste (Habensaldo)
 Zur Wiederanlage zurückbehaltene Erträge
 Ausschüttungskonten
@@ -1554,6 +1785,16 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 4.4
 4.5
 4.6
+
+Hypothekarzinsen (inkl. Zinsen hypothekarisch gesicherter Darlehen)
+Sonstige Passivzinsen
+Unterhalt und Reparaturen
+Sonstiger Liegenschaftsaufwand
+Steuern und Abgaben
+Verwaltungsaufwand
+25
+
+951.311.1
 4.7
 4.8
 4.9
@@ -1563,12 +1804,8 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 4.13
 4.14
 
-Hypothekarzinsen (inkl. Zinsen hypothekarisch gesicherter Darlehen)
-Sonstige Passivzinsen
-Unterhalt und Reparaturen
-Sonstiger Liegenschaftsaufwand
-Steuern und Abgaben
-Verwaltungsaufwand
+Kredit
+
 Schätzungs- und Revisionsaufwand
 Abschreibungen auf Grundstücken
 Rückstellungen für künftige Reparaturen
@@ -1598,13 +1835,6 @@ die Anlagen zum Gestehungspreis (inkl. Nebenkosten) einzusetzen sind.
 
 Preis, als es dem Buchwert der Gesellschaftsaktiven entspricht, so brauchen diese in
 der Buchhaltung der Gesellschaft nicht aufgewertet zu werden.
-
-22
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 3 Aufwertungen der Anlagen zu Gunsten und Abschreibungen zu Lasten der Er-
 
 folgsrechnung sind nicht zulässig. Ausgenommen sind:
@@ -1630,6 +1860,9 @@ Anteil- und Anteilscheinkontrolle
 1 Die Depotbank zeichnet die Ausgabe und die Rücknahme der Anteile (inkl. Frak-
 
 tionen) fortlaufend in einem Journal auf. Dabei erfasst sie folgende Angaben:
+
+26
+
 a.
 
 das Datum der Ausgabe bzw. der Rücknahme;
@@ -1654,6 +1887,8 @@ f.
 
 der Inventarwert des Anteils;
 
+Anlagefonds - V der EBK
+
 g.
 
 die Nettoauszahlung an den Anleger; und
@@ -1661,6 +1896,8 @@ die Nettoauszahlung an den Anleger; und
 h.
 
 der dem Anlagefonds belastete Betrag.
+
+951.311.1
 
 2 Lauten die Anteile auf den Namen, so ist zusätzlich die Identität des Anlegers im
 
@@ -1681,19 +1918,14 @@ rung von Sachen und Rechten anfallenden Gewinne und Verluste auf dem Konto
 belastet den unmittelbar mit dem Verkauf zusammenhängenden Aufwand
 (Verkaufskommissionen an den Vermittler, reglementarische Kommissionen der
 Fondsleitung, Courtagen, Abgaben usw.) dem gleichen Konto.
+
 3 Sie überträgt den Saldo des Kontos vor Abschluss der Rechnung auf das Bilanz-
 
 konto «Angesammelte realisierte Kapitalgewinne und -verluste».
 4 Nimmt sie aus dem Bilanzkonto «Angesammelte realisierte Kapitalgewinne und
+
 -verluste» Ausschüttungen vor, so gibt sie in der Aufstellung über die Verwendung
-des Erfolges (Art. 70 AFV) an, in welchem Umfang der zur Ausschüttung bestimmte
-Kapitalgewinn aus früheren Rechnungsjahren stammt.
-
-23
-
-951.311.1
-
-Kredit
+des Erfolges (Art. 70 AFV) an, in welchem Umfang der zur Ausschüttung bestimmte Kapitalgewinn aus früheren Rechnungsjahren stammt.
 
 2. Kapitel: Jahresrechnung
 Art. 55
@@ -1714,24 +1946,40 @@ Die Vermögens- und Erfolgsrechnung für Effektenfonds weist folgende Mindestgli
 1.1.2
 1.2
 1.3
-1.4
-1.5
-1.6
-1.7
-1.8
-1.9
 
 Bankguthaben (einschliesslich Treuhandanlagen bei Drittbanken), aufgeteilt in:
 Sichtguthaben
 Zeitguthaben
 Geldmarktinstrumente
 Forderungen aus Pensionsgeschäften
-Effekten (inkl. ausgeliehene und pensionierte Effekten)
-Andere Wertpapiere und Wertrechte
-Sonstige, den Effekten gleichgestellte Rechte
+
+27
+
+951.311.1
+
+1.458
+1.4.1
+1.4.2
+1.4.3
+1.559
+1.660
+1.7
+1.8
+1.9
+
+Kredit
+
+Effekten (inkl. ausgeliehene und pensionierte Effekten), aufgeteilt in:
+Obligationen, Wandelobligationen, Optionsanleihen und sonstige
+Forderungswertpapiere und -rechte
+Aktien und sonstige Beteiligungswertpapiere und -rechte
+Anteile anderer Anlagefonds
+Andere Anlagen
+...
 Derivative Finanzinstrumente
 Sonstige Vermögenswerte
 Gesamtfondsvermögen
+abzüglich:
 
 1.10
 1.11
@@ -1745,8 +1993,6 @@ Nettofondsvermögen
 Anzahl Anteile im Umlauf
 Inventarwert pro Anteil
 
-abzüglich:
-
 2. Weitere Informationen
 2.1
 2.2
@@ -1754,53 +2000,60 @@ abzüglich:
 2.4
 2.5
 2.6
-24
+2.7
 
 Angaben über das Volumen der am Bilanzstichtag offenen Kontrakte in
 derivativen Finanzinstrumenten, aufgeteilt nach Geschäftsarten
-Angaben über Art und Umfang der geldnahen Mittel (Art. 10 Abs. 2), welche durch am Bilanzstichtag offene Kontrakte in derivativen Finanzinstrumenten gebunden sind
-Angaben über Art und Umfang der Basiswerte, welche durch am Bilanzstichtag offene Kontrakte in derivativen Finanzinstrumenten gebunden
-sind
+Angaben über Art und Umfang der geldnahen Mittel (Art. 10 Abs. 2),
+welche durch am Bilanzstichtag offene Kontrakte in derivativen Finanzinstrumenten gebunden sind
+Angaben über Art und Umfang der Basiswerte, welche durch am Bilanzstichtag offene Kontrakte in derivativen Finanzinstrumenten gebunden sind
 Angaben über die Summe der am Bilanzstichtag aufgenommenen Kredite
 (Art. 34 AFV)
 Angaben über die Belastung des Fondsvermögens am Bilanzstichtag inkl.
 Margendepots für Kontrakte in derivativen Finanzinstrumenten (Art. 35
 AFV)
-Angaben über Art und Umfang der am Bilanzstichtag ausgeliehenen Effek-
-
-Anlagefonds - V der EBK
-
-2.7
-
-951.311.1
-
-ten und die Höhe der durch die Effektenleihe im Rechnungsjahr vereinnahmten Kommissionen
+Angaben über Art und Umfang der am Bilanzstichtag ausgeliehenen Effekten und die Höhe der durch die Effektenleihe im Rechnungsjahr vereinnahmten Kommissionen
 Angaben über Art und Umfang der am Bilanzstichtag in Pension gegebenen Effekten
 
 3. Erfolgsrechnung
 3.1
 3.2
 3.3
-3.4
-3.4.1
-3.4.2
-3.4.3
-3.5
-3.6
-3.7
-3.8
-3.9
+58
+59
+60
+
+28
 
 Erträge der Bankguthaben
 Erträge der Geldmarktinstrumente
 Erträge der Reverse Repos
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
+1. April 2005 (AS 2005 1449).
+
+Anlagefonds - V der EBK
+
+951.311.1
+
+3.4.3
+3.562
+3.663
+3.7
+3.8
+3.9
+
 Erträge der Effekten, aufgeteilt in:
-Obligationen, Wandelobligationen, Optionsanleihen
-Aktien und sonstige Beteiligungswertpapiere einschliesslich Erträge aus
-Gratisaktien
+Obligationen, Wandelobligationen, Optionsanleihen und sonstige
+Forderungswertpapiere und -rechte
+Aktien und sonstige Beteiligungswertpapiere und -rechte, einschliesslich
+Erträge aus Gratisaktien
 Anteile anderer Anlagefonds
-Erträge der anderen Wertpapiere und Wertrechte
-Erträge der sonstigen, den Effekten gleichgestellten Rechte
+Erträge der anderen Anlagen
+...
 Sonstige Erträge
 Einkauf in laufende Erträge bei der Ausgabe von Anteilen
 Total Erträge
@@ -1830,6 +2083,10 @@ Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und -verluste
 Gesamterfolg
 
+3.461
+3.4.1
+3.4.2
+
 Art. 57
 
 Übrige Fonds
@@ -1845,14 +2102,24 @@ Die Vermögens- und Erfolgsrechnung für Immobilienfonds weist folgende Mindestg
 1. Vermögensrechnung
 1.1
 1.2
+1.3
+61
+62
+63
 
 Kasse, Post- und Bankguthaben auf Sicht (einschliesslich Treuhandanlagen bei Drittbanken)
 Bankguthaben auf Zeit (einschliesslich Treuhandanlagen bei Drittbanken)
-25
+Kurzfristige festverzinsliche Effekten
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
+1. April 2005 (AS 2005 1449).
+
+29
 
 951.311.1
-
-1.3
 1.4
 1.4.1
 1.4.2
@@ -1860,7 +2127,6 @@ Bankguthaben auf Zeit (einschliesslich Treuhandanlagen bei Drittbanken)
 1.5
 1.6
 
-Kurzfristige festverzinsliche Effekten
 Grundstücke, aufgeteilt in:
 Bauland (inkl. Abbruchobjekte)
 Angefangene Bauten (inkl. Land)
@@ -1932,6 +2198,7 @@ Total Erträge
 3.18
 3.19
 3.20
+3.21
 
 abzüglich:
 Hypothekarzinsen (inkl. Zinsen hypothekarisch gesicherter Darlehen)
@@ -1949,12 +2216,12 @@ Sonstige Aufwendungen
 Ausrichtung laufender Erträge bei der Rücknahme von Anteilen
 Anteile der Minderheitsaktionäre an Immobiliengesellschaften
 Nettoertrag
+Realisierte Kapitalgewinne und –verluste
 
-26
+30
 
 Anlagefonds - V der EBK
 
-3.21
 3.22
 3.23
 3.24
@@ -1962,7 +2229,6 @@ Art. 59
 
 951.311.1
 
-Realisierte Kapitalgewinne und –verluste
 Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und –verluste
 Gesamterfolg
@@ -2023,7 +2289,7 @@ e.
 
 die Anlagevorschriften eingehalten werden;
 
-27
+31
 
 951.311.1
 
@@ -2038,13 +2304,16 @@ g.
 
 die unbelehnten Schuldbriefe unbelastet von der Depotbank aufbewahrt werden.
 
-3 Ergibt die Zwischenrevision uneingeschränkte Ordnungsmässigkeit, so ist das Ergebnis in den Revisionsbericht über die Fondsleitung und die Anlagefonds zu übernehmen. Andernfalls benachrichtigt die Revisionsstelle unverzüglich die Aufsichtsbehörde und reicht ihr innert 30 Tagen einen Bericht über die Zwischenrevision ein.
-4
+3 Ergibt die Zwischenrevision uneingeschränkte Ordnungsmässigkeit, so ist das Er-
 
+gebnis in den Revisionsbericht über die Fondsleitung und die Anlagefonds zu übernehmen. Andernfalls benachrichtigt die Revisionsstelle unverzüglich die Aufsichtsbehörde und reicht ihr innert 30 Tagen einen Bericht über die Zwischenrevision ein.
 Die Revisionsstelle kann bei Verstössen oder Missständen von nur geringfügiger
 Bedeutung, welche das Fondsvermögen in keiner Weise gefährden, anstelle der sofortigen Benachrichtigung der Aufsichtsbehörde der Fondsleitung eine angemessene
 Frist zur Herstellung des ordnungsgemässen Zustands ansetzen. Wird die Frist nicht
 eingehalten, so benachrichtigt die Revisionsstelle die Aufsichtsbehörde. Die Bereinigung solcher geringfügiger Verstösse oder Missstände ist im Revisionsbericht aufzuführen.
+
+4
+
 Art. 62
 
 Revision bei der Depotbank
@@ -2052,12 +2321,14 @@ Revision bei der Depotbank
 1 Die Revisionsstelle der Depotbank prüft von sich aus, ob die Depotbank ihre
 
 Pflichten gemäss Gesetz, Verordnungen und Fondsreglement einhält.
-2 Die Revisionsstelle der Depotbank äussert sich in ihrem Bericht über die Einhaltung der Voraussetzungen für die Bewilligung als Depotbank, und zwar namentlich
+2 Die Revisionsstelle der Depotbank äussert sich in ihrem Bericht über die Einhal-
+
+tung der Voraussetzungen für die Bewilligung als Depotbank, und zwar namentlich
 über:
 
-4
+64
 
-28
+32
 
 a.
 
@@ -2076,7 +2347,7 @@ AFG; Art. 19 AFV);
 d.
 
 die Zweckmässigkeit der Organisation der Depotverwaltung (Art. 19 AFG;
-Art. 44 Bst. p der Bankenverordnung vom 17. Mai 19724);
+Art. 44 Bst. p der Bankenverordnung vom 17. Mai 197264);
 
 e.
 
@@ -2099,22 +2370,18 @@ Anlagefonds - V der EBK
 
 2.
 3.
+h.
 
 951.311.1
 
 der Berechnung des Wertes der Anteile,
 der Verwendung der Erträge des Fondsvermögens;
 
-h.
-
 die Ordnungsmässigkeit der Ausgabe und Rücknahme der Fondsanteile
 (Art. 19 Abs. 3 AFG);
 
-i.
-
-die Ordnungsmässigkeit der Anteil- und Anteilscheinkontrolle (Art. 64
-AFV; Art. 53 AFV-EBK);
-
+i.65 die Ordnungsmässigkeit der Anteil- und Anteilscheinkontrolle (Art. 53
+AFV-EBK);
 j.
 
 die Sicherheit der Aufbewahrung nicht ausgegebener Anteilscheine (Art. 19
@@ -2152,6 +2419,17 @@ tes im Rahmen ihrer eigenen Prüfungen.
 
 festgelegten Punkten zusätzliche Angaben anfordern.
 
+65
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+33
+
+951.311.1
+
+Kredit
+
 2. Kapitel:
 Revisionsbericht über den Anlagefonds und die Fondsleitung
 1. Abschnitt: Grundsätze
@@ -2163,14 +2441,8 @@ Verfahrensvorschriften
 
 schluss des Rechnungsjahres. Die Aufsichtsbehörde kann aus besonderen Gründen
 diese Frist verkürzen oder erstrecken.
-
-29
-
-951.311.1
-
-Kredit
-
-2 Die Revisionsstelle sowie der leitende Revisor unterzeichnen die Revisionsberichte rechtsverbindlich.
+2 Die Revisionsstelle sowie der leitende Revisor unterzeichnen die Revisionsberichte
+rechtsverbindlich.
 3 Die Revisionsstelle stellt die Revisionsberichte direkt dem Präsidenten des Ver-
 
 waltungsrates der Fondsleitung sowie der Aufsichtsbehörde zu. Sie stellt die Revisionsberichte über Anlagefonds zusätzlich der Geschäftsleitung sowie der Revisionsstelle der Depotbank zu.
@@ -2190,8 +2462,8 @@ Inhalt
 
 alle für die diversen Adressaten wesentlichen Feststellungen.
 2 Die Revisionsberichte enthalten zu Beginn eine Zusammenfassung der Ergebnisse
-der Zwischen- und Abschlussrevision hinsichtlich:
 
+der Zwischen- und Abschlussrevision hinsichtlich:
 a.
 
 Beanstandungen und Vorbehalte mit Hinweis auf die entsprechenden Stellen
@@ -2210,6 +2482,12 @@ Beanstandungen, Vorbehalte und Fristansetzungen des Vorjahres.
 Depotbank und den Immobiliengesellschaften, die zum Immobilienfonds gehören,
 ohne weiteres die verlangten Aufschlüsse und Unterlagen erhalten hat.
 
+34
+
+Anlagefonds - V der EBK
+
+951.311.1
+
 2. Abschnitt: Revisionsbericht über den Anlagefonds
 Art. 66
 
@@ -2225,14 +2503,8 @@ wertungsmethoden, insbesondere in Bezug auf diejenigen Anlagen und derivativen
 Finanzinstrumente, welche nur beschränkt marktgängig sind oder deren Bewertung
 erschwert ist.
 3 Sie äussert sich bei Immobilienfonds über die Prüfung und die Konsolidierung der
+
 einzelnen Immobiliengesellschaften, die Angemessenheit der geschätzten Liquidationssteuern sowie eingehend über die Vertretbarkeit der angewandten Schätzungsmethoden, der Kapitalisierungssätze und der Schätzwerte.
-
-30
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 4 Sie berichtet über jedes Segment einzeln.
 
 Art. 67
@@ -2268,9 +2540,15 @@ das besondere Risiko in den Veröffentlichungen (Art. 35 AFG; Art. 42,
 43 und 45 AFV),
 10. der Zulässigkeit der Anlagen für Immobilienfonds (Art. 36 und 40
 AFG; Art. 46–48 AFV),
+
+35
+
+951.311.1
+
+Kredit
+
 11. des Abschlusses von Geschäften mit derivativen Finanzinstrumenten
 (Art. 5-7 AFV-EBK);
-
 c.
 
 die Beschränkung des Kreises der Anleger ausschliesslich auf institutionelle
@@ -2295,20 +2573,11 @@ g.
 die Einhaltung der Anforderungen an die Verkehrswertschätzung von Immobilienwerten, namentlich hinsichtlich:
 1. des Erwerbs über bzw. des Verkaufs unter dem Schätzwert (Art. 39
 Abs. 2 AFG),
-31
-
-951.311.1
-
-Kredit
-
-2.
-
-der Abweichungen der Schätzwerte der Fondsleitung von denjenigen
+2. der Abweichungen der Schätzwerte der Fondsleitung von denjenigen
 der Schätzungsexperten (Art. 39 Abs. 4 AFG),
-der Vertretbarkeit der angewandten Schätzungsmethode (Art. 39 Abs. 5
+3. der Vertretbarkeit der angewandten Schätzungsmethode (Art. 39 Abs. 5
 AFG);
 
-3.
 h.
 
 die Rechtmässigkeit und Angemessenheit der Aufwertungen und Abschreibungen bei Immobilienfonds (Art. 65 AFV; Art. 52 AFV-EBK);
@@ -2339,11 +2608,25 @@ m. die Ordnungsmässigkeit der Rechnungslegung, namentlich hinsichtlich:
 2. des Vorhandenseins der in der Vermögensrechnung des Anlagefonds
 aufgeführten Werte,
 3. des Eigentums der Fondsleitung an den Werten;
-n.
+n.66 die Vollständigkeit und Richtigkeit:
 
-die Vollständigkeit und Richtigkeit:
-1. des Prospekts (Art. 50 AFG; Art. 77 AFV),
-2. der Ausgabe- und Rücknahmepreise (Art. 51 AFG; Art. 78 AFV);
+66
+
+36
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
+1.
+2.
+
+951.311.1
+
+des Prospekts und bei Effektenfonds des vereinfachten Prospekts
+(Art. 50 AFG; Art. 77 und 77a AFV),
+der Ausgabe- und Rücknahmepreise (Art. 51 AFG; Art. 78 AFV);
 
 o.
 
@@ -2368,12 +2651,6 @@ durch die Verwaltungsräte der Fondsleitung.
 
 telbar anschliessend oder, mit entsprechendem Verweis, an anderer Stelle im Revisionsbericht an.
 
-32
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 3. Abschnitt: Revisionsbericht über die Fondsleitung
 Art. 68
 
@@ -2384,6 +2661,8 @@ Grundsätze
 zelnen Positionen der Bilanz, der Erfolgsrechnung, des Anhangs sowie zu den entsprechenden Zusammenhängen.
 2 Sie äussert sich ferner über:
 
+67
+
 a.
 
 die ausschliessliche Beschränkung auf das Fondsgeschäft (Art. 9 Abs. 1
@@ -2393,8 +2672,9 @@ b.
 
 die Zweckmässigkeit und Angemessenheit der Organisation, namentlich hinsichtlich:
 1. der Erfüllung der Aufgaben (Art. 9 Abs. 4 und 11 AFG; Art. 12 AFV),
-2. des internen Kontrollsystems (IKS) und der «Compliance» sowie, wenn
-vorhanden, der internen Revision,
+2.67 des Risk Management, des internen Kontrollsystems (IKS) und der
+Compliance (Art. 12 Abs. 2 AFV) sowie, wenn vorhanden, der internen
+Revision,
 3. der Funktionentrennung,
 4. der Delegation von Anlageentscheiden und weiteren Teilaufgaben an
 Dritte und der Instruktion, Überwachung und Kontrolle der Beauftragten (Art. 11 Abs. 2 AFG),
@@ -2404,6 +2684,15 @@ und der Depotbank (Art. 9, 11, 17 und 19 AFG);
 c.
 
 die Einhaltung der einschlägigen Rundschreiben der Aufsichtsbehörde;
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+37
+
+951.311.1
+
+Kredit
 
 d.
 
@@ -2450,12 +2739,6 @@ g.
 
 die Einhaltung der Meldepflichten (Art. 10 Abs. 2 AFG; Art. 13 AFV);
 
-33
-
-951.311.1
-
-Kredit
-
 h.
 
 die Einhaltung der Vorschriften über die eigenen Mittel (Art. 9 Abs. 2 und
@@ -2484,7 +2767,12 @@ die Einhaltung der Voraussetzungen für die Zusammenarbeit mit Vertriebsträgern
 2. des Abschlusses von schriftlichen Vertriebsverträgen (Art. 22 Abs. 1
 AFV);
 
-m. die Abgabe des Berichtes der Revisionsstelle zur Jahresrechnung der Fondsleitung ohne Einschränkung (Art. 729 Obligationenrecht5);
+m. die Abgabe des Berichtes der Revisionsstelle zur Jahresrechnung der Fondsleitung ohne Einschränkung (Art. 729 Obligationenrecht68);
+
+68
+
+38
+
 n.
 
 den Erhalt einer Vollständigkeitserklärung für die Revision;
@@ -2493,6 +2781,12 @@ o.
 
 die unterschriftliche Kenntnisnahme vom Revisionsbericht des Vorjahres
 durch die Verwaltungsräte der Fondsleitung.
+
+SR 220
+
+Anlagefonds - V der EBK
+
+951.311.1
 
 2 Die Revisionsstelle bringt Zusatzangaben oder ergänzende Bemerkungen unmittel-
 
@@ -2503,7 +2797,8 @@ Art. 70
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung der EBK vom 27. Oktober 19946 über die Anlagefonds wird aufgehoben.
+Die Verordnung der EBK vom 27. Oktober 199469 über die Anlagefonds wird
+aufgehoben.
 Art. 71
 
 Übergangsbestimmungen
@@ -2511,34 +2806,42 @@ Art. 71
 1 Innerhalb eines Jahres ab Inkrafttreten dieser Verordnung müssen die Fondsleitun-
 
 gen und Depotbanken gemeinsam die angepassten Fondsreglemente bei der Aufsichtsbehörde zur Genehmigung einreichen. Ausgenommen sind Immobilienfonds
-und Übrige Fonds mit besonderem Risiko im Sinn von Artikel 35 Absatz 6 des Gesetzes.
-
-5
-6
-
-34
-
-SR 220
-[AS 1994 3125, 1996 711]
-
-Anlagefonds - V der EBK
-
-951.311.1
-
+und Übrige Fonds mit besonderem Risiko im Sinn von Artikel 35 Absatz 6 des
+Gesetzes.
 2 Die Vorschriften dieser Verordnung über die Buchführung und Jahresrechnung
 
 sowie die Revision und den Revisionsbericht gelten für die Jahresrechnungen, die
 nach dem Inkrafttreten dieser Verordnung abschliessen.
+Art. 71a70
+
+Übergangsbestimmungen zu den Änderungen vom
+24. November 2004
+
+1 Fondsleitungen und Depotbanken müssen gemeinsam die an die geänderten Vor-
+
+schriften angepassten Fondsreglemente bestehender Effektenfonds bis spätestens
+31. Dezember 2005 bei der Aufsichtsbehörde zur Genehmigung einreichen.
+2 Fondsleitungen müssen die an die geänderten Vorschriften angepassten Prospekte
+
+bestehender Effektenfonds mit dem Inkrafttreten der Reglementsänderungen gemäss
+Absatz 1 veröffentlichen und bei der Aufsichtsbehörde einreichen.
 Art. 72
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2001 in Kraft.
 
-35
+69
+70
+
+[AS 1994 3125, 1996 711]
+Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+39
 
 951.311.1
 
-36
+40
 
 Kredit
