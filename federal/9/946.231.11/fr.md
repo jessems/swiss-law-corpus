@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2003-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030121-fr-pdf-a.pdf"
+version: "2003-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 11 février 2003)
+du 29 novembre 2002 (Etat le 27 mai 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -226,15 +226,20 @@ Annexe5
 
 Liste des participants
 Afrique du Sud
+Algérie*
 Angola
-Arménie*
+Arménie
 Australie
+Bélarus*
 Botswana
 Brésil
 Burkina Faso
+Cameroun*
 Canada
 Chine
+Chypre*
 Communauté européenne
+Congo*
 Corée du Sud
 Côte d’Ivoire
 Emirats arabes unis
@@ -242,36 +247,51 @@ Etats-Unis d’Amérique
 Gabon
 Ghana
 Guinée
+Guyana*
+Hongrie*
 Inde
 Israël
-Japon*
-
-Laos*
+Japon
+Laos
 Lesotho
+*
+
+Liban*
+Malaisie*
+Mali*
+Malte*
 Maurice
 Mexique
 Namibie
 Norvège
 Philippines
-République centrafricaine*
+Pologne*
+République centrafricaine
 République démocratique du Congo
+République populaire démocratique de Corée*
+République tchèque*
 Russie
 Sierra Leone
-Sri Lanka*
+Slovénie*
+Sri Lanka
 Suisse
 Swaziland
 Tanzanie
-Thaïlande*
-Ukraine*
-Vietnam*
+Thaïlande
+Togo*
+Tunisie*
+Turquie*
+Ukraine
+Venezuela*
+Vietnam
 Zimbabwe
 
-*
+Nouveaux participants depuis le 21 mai 2003
 
-Nouveaux participants depuis le 21 janvier 2003
+Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
 5
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 20 janv. 2003 (RO 2003 287).
-
 4
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200).

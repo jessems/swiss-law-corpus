@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2003-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030121-de-pdf-a.pdf"
+version: "2003-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 11. Februar 2003)
+vom 29. November 2002 (Stand am 27. Mai 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -229,53 +229,73 @@ Anhang5
 (Art. 2 Bst. b)
 
 Liste der Teilnehmer
+Algerien*
 Angola
-Armenien*
+Armenien
 Australien
+Belarus*
 Botswana
 Brasilien
 Burkina Faso
 China
 Côte d’Ivoire (Elfenbeinküste)
 Demokratische Republik Kongo
+Demokratische Volksrepublik Korea*
 Europäische Gemeinschaft
 Gabun
 Ghana
 Guinea
+Guyana*
 Indien
 Israel
-Japan*
+Japan
+Kamerun*
 Kanada
-Laos*
+Laos
 Lesotho
+Libanon*
+Malaysia*
+Mali*
+Malta*
 Mauritius
+*
 
 Mexiko
 Namibia
 Norwegen
 Philippinen
+Polen*
+Republik Kongo*
 Republik Korea
 Russland
 Schweiz
 Sierra Leone
 Simbabwe
-Sri Lanka*
+Slowenien*
+Sri Lanka
 Südafrika
 Swasiland
 Tansania
-Thailand*
-Ukraine*
+Thailand
+Togo*
+Tschechische Republik*
+Tunesien*
+Türkei*
+Ukraine
+Ungarn*
+Venezuela*
 Vereinigte Arabische Emirate
 Vereinigte Staaten von Amerika
-Vietnam*
-Zentralafrikanische Republik*
+Vietnam
+Zentralafrikanische Republik
+Zypern*
 
-*
+Neue Teilnehmer seit 21. Mai 2003
 
-Neue Teilnehmer seit 21. Januar 2003
+Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
 5
 
-Fassung gemäss Ziff. I der V des EVD vom 20. Jan. 2003 (AS 2003 287).
-
 4
+
+Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200).
