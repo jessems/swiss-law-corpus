@@ -1,0 +1,836 @@
+---
+jurisdiction: "CH"
+sr: "743.12"
+eli: "https://fedlex.data.admin.ch/eli/cc/1986/632_632_632"
+title: "Verordnung vom 10. März 1986 über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen (Seilbahnverordnung)"
+lang: "de"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001001-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+über den Bau und Betrieb
+der eidgenössisch konzessionierten Seilbahnen
+
+743.12
+
+(Seilbahnverordnung)
+vom 10. März 1986 (Stand am 29. August 2000)
+
+Der Schweizerische Bundesrat,
+gestützt auf Artikel 21 des Personenbeförderungsgesetzes vom 18. Juni 19931,2
+und Artikel 97 des Eisenbahngesetzes vom 20. Dezember 19573,
+verordnet:
+
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 1
+
+Gegenstand und Zweck
+
+1 Diese Verordnung regelt Bau, Betrieb und Instandhaltung der eidgenössisch kon-
+
+zessionierten Seilbahnen.
+2 Sie bezweckt insbesondere deren Sicherheit.
+
+Art. 2
+
+Seilbahnen
+
+1 Als Seilbahnen gelten Luftseilbahnen, Standseilbahnen, Schlittenseilbahnen, Auf-
+
+züge und ähnliche Transportanlagen mit Seilantrieb oder Seilfahrbahn.
+2 Es werden folgende Arten von Luftseilbahnen unterschieden: Pendelbahnen, Um-
+
+laufbahnen mit kuppelbaren Klemmen, Umlaufbahnen mit festen Klemmen (Sesselbahnen) sowie Umlaufbahnen, die zeitweise als Skilift betrieben werden.
+Art. 3
+
+Regeln der Technik, Sorgfaltsregeln
+
+1 Die Vorschriften dieser Verordnung und ihre Ausführungsbestimmungen sind zu-
+
+sammen mit den anerkannten Regeln der Technik anzuwenden.
+2 Planung, Berechnung, Fabrikation und Erstellung von Seilbahnen müssen unter der
+
+Leitung von Fachleuten stehen.
+3 Die verwendeten Bau-, Anlagen- und Fahrzeugteile müssen für den sicheren Be-
+
+trieb tauglich sowie instandhaltungsgerecht konstruiert sein.
+
+AS 1986 632
+1
+SR 744.10
+2
+Fassung gemäss Ziff. II 26 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+704).
+3
+SR 742.101
+
+1
+
+743.12
+
+Luftseilbahnen
+
+4 Bei den für die Sicherheit wesentlichen Teilen müssen funktionsgerechte Eigen-
+
+schaften und einwandfreier Zustand der verwendeten Werkstoffe nachgewiesen werden können.
+Art. 4
+
+Berücksichtigung anderer Interessen
+
+1 Den Belangen der Raumplanung, des Umweltschutzes und des Natur- und Heimat-
+
+schutzes ist bereits bei der Planung und Projektierung Rechnung zu tragen.
+2 Die Bedürfnisse der Behinderten sind angemessen zu beachten.
+
+Art. 5
+
+Ergänzende Vorschriften
+
+1 Bau, Betrieb und Instandhaltung der elektrischen Anlagen von Seilbahnen richten
+
+sich nach der Elektrizitätsgesetzgebung, insbesondere nach
+a.4 der Verordnung vom 26. Juni 19915 über das Plangenehmigungsverfahren
+für Starkstromanlagen (VPS);
+b.6 der Schwachstromverordnung vom 30. März 19947
+c.8 der Starkstromverordnung vom 30. März 19949
+d.10 der Verordnung vom 9. April 199711 über die elektromagnetische Verträglichkeit.
+2 Für Parallelführungen
+
+und Kreuzungen mit elektrischen Leitungen gilt die Leitungsverordnung vom 30. März 199412 (LeV).13
+
+3 Für die Seile gilt die Verordnung vom 21. Mai 194614 über die Drahtseile von Seil-
+
+bahnen.
+4 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
+
+199815.16
+
+4
+5
+
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+2
+
+Fassung gemäss Art. 34 Ziff. 4 VPS, in Kraft seit 1. Aug. 1991 (SR 734.25).
+[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54, Anhang
+Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]. Siehe heute die V vom 2. Febr. 2000 über
+das Plangenehmigungsverfahren für elektrische Anlagen (SR 734.25).
+Fassung gemäss Ziff. 6 des Anhanges der V über die elektromagnetische Verträglichkeit
+vom 9. April 1997 (SR 734.5).
+SR 734.1
+Fassung gemäss Ziff. 6 des Anhanges der V über die elektromagnetische Verträglichkeit
+vom 9. April 1997 (SR 734.5).
+SR 734.2
+Fassung gemäss Ziff. 6 des Anhanges der V über die elektromagnetische Verträglichkeit
+vom 9. April 1997 (SR 734.5).
+SR 734.5
+SR 734.31
+Fassung gemäss Art. 145 der Leitungsverordnung vom 30. März 1994, in Kraft seit 1.
+Juni 1994 (SR 734.31).
+SR 743.122
+SR 742.102
+Eingefügt durch Art. 52 Bst. f der Gebührenverordnung BAV vom 1. Juli 1987 [AS 1987
+1052]. Fassung gemäss Anhang Ziff. 5 der Gebührenverordnung BAV vom 25. Nov.
+1998, in Kraft seit 1. Jan. 1999 (SR 742.102).
+
+Seilbahnverordnung
+
+Art. 6
+
+743.12
+
+Abweichungen von den Vorschriften
+
+1 Das Bundesamt für Verkehr (Bundesamt) kann in Ausnahmefällen Abweichungen
+
+von Vorschriften dieser Verordnung anordnen, um Gefahren für Menschen, Sachen
+oder wichtige Rechtsgüter abzuwenden.
+2 Es kann in Einzelfällen Abweichungen bewilligen, wenn einfache Verhältnisse oder
+
+neue Erkenntnisse dies mit dem gleichen Grad an Sicherheit erlauben.
+Art. 7
+
+Aufsicht
+
+1 Das Bundesamt überwacht Bau, Betrieb und Instandhaltung der Seilbahnen mit
+
+Stichproben. Gegebenenfalls ordnet es die Herstellung des vorschriftsgemässen Zustandes an.
+2 Bei Unfällen oder ausserordentlichen Betriebsstörungen überwacht das Bundesamt
+
+die technische Untersuchung.
+3 Die Seilbahnunternehmen haben den Beamten des Bundesamtes jederzeit Auskunft
+
+zu erteilen, freien Zutritt zu allen Teilen der Seilbahnen zu gewähren und sie bei ihren Prüfungen kostenlos zu unterstützen.
+Art. 8
+
+Verantwortlichkeit der Seilbahnunternehmen
+
+1 Die Seilbahnunternehmen sorgen für die vorschriftsgemässe Erstellung der Seil-
+
+bahn sowie für deren sicheren Betrieb und Instandhaltung.
+2 Dritte, die im Auftrag der Seilbahnunternehmen dem Bundesamt gegenüber han-
+
+deln, müssen eine schriftliche Vollmacht besitzen.
+Art. 9
+
+Meldungen an die Aufsichtsbehörde
+
+1 Die Seilbahnunternehmen orientieren das Bundesamt über den Zustand ihrer Bau-
+
+ten, Anlagen und Fahrzeuge. Das Eidgenössische Departement für Umwelt, Verkehr,
+Energie und Kommunikation17 bestimmt, welche Meldungen sie dem Bundesamt periodisch übermitteln müssen.
+2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200018.19
+
+17
+18
+19
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+SR 742.161
+Fassung gemäss Anhang Ziff. II 3 der Unfalluntersuchungsverordnung vom 28. Juni
+2000, in Kraft seit 1. Okt. 2000 (SR 742.161).
+
+3
+
+743.12
+
+Luftseilbahnen
+
+2. Abschnitt: Bauvorschriften
+Art. 10
+
+Wahl der Seilbahnart
+
+Die Seilbahnart ist nach der Geländebeschaffenheit, dem grössten Bodenabstand, der
+Länge des Transportweges und der Fahrzeit, den Bergungs- und Abtransportmöglichkeiten sowie den klimatischen Verhältnissen zu wählen.
+Art. 11
+
+Linienführung und Bahnlänge
+
+1 Es ist eine für die Sicherheit der Seilbahn und für den Betrieb günstige Linienfüh-
+
+rung und Bahnlänge zu wählen.
+2 Lawinen,
+
+Steinschlag, Erdrutschen, starkem Wind, Vereisung oder Brandgefahr
+ausgesetzte Gebiete sind zu meiden. Das Bundesamt kann Schutzeinrichtungen anordnen.
+
+3 Luftseilbahnen dürfen in der Regel nicht über Wald und Gebäude geführt werden.
+
+Das Bundesamt kann Ausnahmen bewilligen; es schreibt die notwendigen Schutzmassnahmen vor.
+Art. 12
+
+Seitliche Abstände
+
+1 Bei Standseilbahnen ist auf der ganzen Strecke ein Lichtraumprofil einzuhalten, das
+
+mindestens auf einer Seite genügende Sicherheitsräume offen lässt.
+2 Bei Luftseilbahnen muss gewährleistet sein, dass die Fahrzeuge auch bei den
+grössten im Betrieb auftretenden Längs- und Querpendelungen kein Hindernis berühren.
+3 Das Lichtraumprofil darf nachträglich nicht durch Bauten, Bäume oder Gebüsche
+eingeengt werden.
+
+Art. 13
+
+Parallelführungen und Kreuzungen
+
+Unvermeidliche Parallelführungen und Kreuzungen mit anderen Transportanlagen,
+Strassen oder elektrischen Leitungen sind so auszuführen, dass eine gegenseitige
+Behinderung oder Gefährdung bei Betrieb und bei der Instandhaltung der Seilbahn
+sowie bei der Bergung von Reisenden ausgeschlossen ist.
+Art. 14
+
+Fahrgeschwindigkeit und Fahrzeugabstand
+
+1 Die zulässige Fahrgeschwindigkeit muss der Linienführung und dem Längenprofil,
+
+der Seilbahnart sowie dem technischen Stand der Seilbahn entsprechen.
+2 Bei Umlaufbahnen muss der Fahrzeugabstand jederzeit so gross sein, dass eine si-
+
+chere Aus- und Einfahrt der Fahrzeuge sowie ein sicheres Besteigen und Verlassen
+der Fahrzeuge gewährleistet ist.
+
+4
+
+Seilbahnverordnung
+
+Art. 15
+
+743.12
+
+Bodenabstand
+
+1 Bei Luftseilbahnen muss der kleinste Bodenabstand so bemessen sein, dass die
+
+Fahrzeuge und Seile den Erdboden, die Schneedecke und bahnfremde Gegenstände
+bei den grössten Seildurchhängen, die im Betrieb auftreten können, nicht berühren.
+2 Der grösste Bodenabstand der Fahrzeuge von Luftseilbahnen richtet sich nach der
+
+Art der Fahrzeuge und den gewählten Bergungseinrichtungen.
+Art. 16
+
+Bergungseinrichtungen
+
+1 Luftseilbahnen und Aufzüge sind mit Bergungseinrichtungen auszurüsten, mit de-
+
+ren Hilfe die Reisenden in der Regel ohne ihre Mithilfe innert nützlicher Frist in Sicherheit gebracht werden können.
+2 Es dürfen nur Bergungsgeräte verwendet werden, die vom Bundesamt oder einer
+
+von ihm anerkannten Stelle zugelassen sind.
+Art. 17
+
+Belastungsannahmen
+
+1 Berechnung und Bemessung der Bauten, Anlagen und Fahrzeuge haben alle mass-
+
+gebenden Lastkombinationen einzubeziehen.
+2 Bei den einzelnen Belastungsannahmen müssen die Zustände in und ausser Betrieb
+
+berücksichtigt werden.
+3 Die für die Betriebssicherheit wichtigen Teile der mechanischen Einrichtungen und
+
+die tragenden Teile der Fahrzeuge müssen eine ausreichende Sicherheit gegen Ermüdung aufweisen.
+Art. 18
+
+Seile
+
+1 Die Seile müssen in ihrer Machart dem Verwendungszweck entsprechen und eine
+
+ausreichende Zugsicherheit aufweisen.
+2 Die Seile von Luftseilbahnen sind in der Regel durch Gewichte zu spannen. Die
+
+Spannvorrichtungen müssen die erforderlichen Längenänderungen zulassen.
+Art. 19
+
+Seilführung und Führungseinrichtungen für die Fahrzeuge
+
+1 Die mechanischen Einrichtungen zur Seilführung sind so zu bemessen und zu kon-
+
+struieren, dass sie Seilentgleisungen verhindern und die Seile möglichst schonen.
+2 An den Stützen und bei den Stationseinfahrten von Luftseilbahnen sind wenn nötig
+
+Führungseinrichtungen anzubringen, welche die Querpendelung der Fahrzeuge verhindern.
+Art. 20
+
+Antriebe und Bremsen
+
+1 Für den Antrieb müssen in der Regel zwei voneinander unabhängige Energiequel-
+
+len und entsprechende Motoren zur Verfügung stehen. Für den Hauptantrieb ist in
+der Regel ein Elektromotor, für den Hilfs- oder Notantrieb in der Regel ein Verbrennungsmotor vorzusehen.
+5
+
+743.12
+
+Luftseilbahnen
+
+2 Der Antrieb einer Seilbahn muss unter allen im Betrieb auftretenden Belastungen
+
+eine gefahrlose Fahrt gewährleisten.
+3 Die Fahrgeschwindigkeit soll über den ganzen Geschwindigkeitsbereich stufenlos
+
+einstellbar sein.
+4 Der Hauptantrieb ist mit zwei voneinander unabhängigen, automatisch wirkenden
+
+Bremsen auszurüsten.
+5 Jede Bremse muss die Seilbahn bei ungünstigster Belastung mit angemessener Ver-
+
+zögerung allein stillsetzen können.
+Art. 21
+
+Elektrische Betriebsmittel und Anlagen
+
+1 Elektrische Betriebsmittel müssen so beschaffen und montiert sein, dass sie allen
+
+zu erwartenden Einsatzbedingungen zuverlässig und sicher genügen.
+2 Die Seilbahn muss von einem Kommandostand aus gesteuert und überwacht wer-
+
+den können. Fernsteuerung ist zulässig.
+3 Die elektrischen Anlagen einer Bahn dürfen die bahntechnischen Einrichtungen
+
+nicht nachteilig beeinflussen. Beeinflussungen durch das speisende Netz, atmosphärische Einwirkungen sowie induktive oder kapazitive Eigen- oder Fremdeinwirkungen dürfen die Sicherheit nicht beeinträchtigen.
+4 Gegen atmosphärische Überspannungen sind ausreichende Schutzmassnahmen zu
+
+treffen.
+5 Luftseilbahnen müssen, ausser in begründeten Fällen, über eine Windmessanlage
+
+verfügen.
+Art. 22
+
+Sicherheitseinrichtungen
+
+1 Eine Seilbahn darf sich nicht ungewollt in Bewegung setzen können. Sie ist mit Si-
+
+cherheitseinrichtungen auszurüsten, die sie automatisch stillsetzen, wenn ein Zustand
+eintritt, der die Reisenden gefährdet oder den normalen Betrieb stört.
+2 Sicherheitseinrichtungen, Sicherheitsstromkreise und Überwachungskreise müssen
+
+im Interesse der Sicherheit auf die Steuerung einwirken.
+3 Mit Ausnahme der Förderseile, der Tragseile und der tief abgelegten Zugseile sind
+
+sämtliche über die Stützen geführten Seile, Leiter usw. durch Überwachungskreise
+auf Unterbruch, gegenseitige Berührung und Erdschluss zu überwachen.
+Art. 23
+
+Fernmeldeeinrichtungen
+
+1 Die Stationen, einschliesslich der Zwischenhaltestellen, und in der Regel auch die
+
+Fahrzeuge sind durch eine Betriebstelefonanlage miteinander zu verbinden. In der
+Regel ist mindestens eine Station an das öffentliche Telefonnetz anzuschliessen.
+2 Luftseilbahnbetriebe haben tragbare Funkgeräte bereitzuhalten.
+
+6
+
+Seilbahnverordnung
+
+Art. 24
+
+743.12
+
+Fahrzeuge
+
+1 Die Fahrzeuge sind so zu bemessen, zu konstruieren und auszurüsten, dass die Rei-
+
+senden sicher transportiert werden können. Das Fassungsvermögen der Fahrzeuge
+richtet sich nach der Art und dem technischen Stand der Seilbahn sowie den Bergungsmöglichkeiten.
+2 Die Befestigung der Fahrzeuge am Zug- oder Förderseil soll periodisch überprüft
+
+werden können. Zugseilschwingungen sind von der Befestigungsstelle fernzuhalten.
+3 Klemmen sind so zu bemessen, dass sie das Seil schonen und auch bei grösster
+
+Seilneigung, bei geschmiertem Seil und bei einer Abnahme des Seildurchmessers
+nicht gleiten können.
+4 Kuppelbare Klemmen sind so auszubilden, dass ihr Umriss eindeutig und leicht
+
+kontrollierbar anzeigt, wann die Verbindung mit dem Seil nicht in Ordnung ist.
+5 Die
+
+Fahrzeuge von Standseilbahnen und Zweiseil-Pendelbahnen sind mit einer
+Fangbremse auszurüsten, wenn nicht andere Einrichtungen einen vollwertigen Ersatz
+bieten.
+Art. 25
+
+Stationen
+
+1 Die Stationen sind so zu gestalten und auszurüsten, dass sie dem sicheren Betrieb
+
+und der Instandhaltung genügen. Sie müssen die Reisenden, das Personal und die
+Fahrzeuge hinreichend schützen.
+2 Gebäudeteile, welche mechanische Einrichtungen tragen oder Seilkräfte aufnehmen
+
+oder ableiten, sind in dafür geeignetem Material auszuführen.
+Art. 26
+
+Stützen
+
+1 Standort und Höhe der Stützen von Luftseilbahnen sind so zu wählen, dass die Sei-
+
+le bei den ungünstigsten Betriebsverhältnissen sicher aufliegen. Die Stützen sollen
+vom Boden her zugänglich sein.
+2 Stützen sind genügend steif auszubilden und dürfen auch unter Inbetriebslasten nur
+
+geringe Verformungen erleiden. Die Fundamente müssen gegen das Abheben, Verschieben und Kippen eine ausreichende Sicherheit bieten.
+3 Stützen
+
+sind aus witterungsbeständigem Material herzustellen sowie instandhaltungsgerecht zu gestalten.
+
+3. Abschnitt: Plangenehmigung
+Art. 27
+
+Grundsatz
+
+1 Eine Seilbahn darf nur nach Plänen erstellt oder erneuert werden, die das Bundes-
+
+amt genehmigt hat.
+
+7
+
+743.12
+
+Luftseilbahnen
+
+2 Für
+
+Fahrzeuge und Bauelemente, die in genau gleicher Weise und in gleicher
+Funktion wiederverwendet werden, kann das Bundesamt eine Typenzulassung erteilen.
+
+3 Die Genehmigung der Pläne für die festen Anlagen von Standseilbahnen richtet
+
+sich nach Artikel 18 des Eisenbahngesetzes vom 20. Dezember 195720 und nach der
+Verordnung vom 23. Dezember 193221 über die Planvorlagen von Eisenbahnbauten.
+Art. 28
+
+Plangenehmigungsverfahren
+
+1 Bei der Einleitung des Plangenehmigungsverfahrens müssen die zum Bau und Be-
+
+trieb erforderlichen Rechte erworben oder zugesichert sein.
+2 Die Pläne, Unterlagen und Berechnungen der dem Betrieb der Seilbahn dienenden
+
+Bauten, Anlagen und Fahrzeuge sind dem Bundesamt rechtzeitig vorzulegen.
+3 Das Bundesamt hört vor der Genehmigung der Pläne für Bauten und feste Anlagen
+
+die interessierten eidgenössischen und kantonalen Behörden an. Das Anhören der
+Gemeinden ist Sache der Kantone. Das Vernehmlassungsverfahren wird befristet.
+4 Das Bundesamt berücksichtigt die auf die kantonale Gesetzgebung gestützten An-
+
+träge, namentlich über die Bau-, Feuer-, Forst- und Gesundheitspolizei, soweit sie
+mit den bundesrechtlichen Bestimmungen über die Seilbahnen und den Bedürfnissen
+des Seilbahnbaues und des sicheren Betriebes vereinbar sind.
+Art. 29
+
+Bedeutung der Plangenehmigung
+
+1 Mit der Genehmigung der Pläne wird festgestellt, dass die Vorschriften dieser Ver-
+
+ordnung und der Ausführungsbestimmungen eingehalten sind. Nach kantonalem
+oder kommunalem Recht erforderliche Baubewilligungen bleiben vorbehalten.
+2 Die Plangenehmigung kann Auflagen enthalten.
+
+Art. 30
+
+Beginn der Erstellung der Seilbahn
+
+Der Erstellungsbeginn ist dem Bundesamt schriftlich zu melden.
+Art. 31
+
+Erneuerung
+
+Werden für den Ersatz, den Umbau oder die Instandsetzung neue Pläne erstellt oder
+bestehende geändert, so sind sie dem Bundesamt zur Genehmigung vorzulegen.
+
+20
+21
+
+8
+
+SR 742.101
+[BS 7 31; AS 1984 1436, 1991 1476 Art. 34 Ziff. 2, 1999 689 Art. 11 Abs. 2 704 Ziff. II
+24]. Siehe heute die V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen (SR 742.142.1)
+
+Seilbahnverordnung
+
+743.12
+
+4. Abschnitt: Betriebsbewilligung
+Art. 32
+
+Grundsatz
+
+Eine Seilbahn darf nur mit schriftlicher Bewilligung des Bundesamtes in Betrieb genommen werden.
+Art. 33
+
+Prüfung durch das Bundesamt
+
+1 Das Bundesamt prüft die Seilbahn, bevor es die Betriebsbewilligung erteilt.
+2 Das Seilbahnunternehmen meldet die Seilbahn dem Bundesamt frühzeitig, in der
+
+Regel mindestens zwei Monate vor der geplanten Betriebsaufnahme, zur Prüfung an.
+Das Bundesamt legt nach Anhören des Seilbahnunternehmens den Prüfungsplan fest.
+Dieser berücksichtigt den Stand des Plangenehmigungsverfahrens, den Ablauf der
+Erstellung der Seilbahn sowie die Prüfungen des Seilbahnunternehmens oder von
+dessen Beauftragten.
+3 Das Bundesamt prüft die Seilbahn oder Teile davon nur in prüfbereitem Zustand.
+
+Art. 34
+
+Erteilung der Betriebsbewilligung
+
+1 Einer Seilbahn wird die Betriebsbewilligung erteilt, wenn
+
+a.
+
+die Pläne genehmigt oder, für die elektrischen Anlagen, bereinigt vorgelegt
+sind;
+
+b.
+
+die für die Betriebsaufnahme bedeutsamen Auflagen aus der Konzession und
+der Plangenehmigung erfüllt sind;
+
+c.
+
+die Prüfungen des Bundesamtes abgeschlossen sind und die in den Ausführungsbestimmungen vorgesehenen Nachweise vorliegen;
+
+d.
+
+die Betriebs- und Instandhaltungsorganisation, die Bergungsorganisation sowie das ausgebildete Personal bereit sind;
+
+e.
+
+die Betriebsvorschriften eingereicht sind.
+
+2 In der Betriebsbewilligung kann das Bundesamt Auflagen festlegen.
+3 In besonderen Fällen, namentlich wenn für die Sicherheit des Betriebes unerhebli-
+
+che Auflagen streitig sind, kann das Bundesamt eine vorläufige Betriebsbewilligung
+ausstellen.
+Art. 35
+
+Gültigkeitsdauer und Verlängerung der Betriebsbewilligung
+
+1 Die Betriebsbewilligung ist 20 Jahre gültig.
+2 Soll eine Seilbahn nach Ablauf der Betriebsbewilligung weiterhin in Betrieb blei-
+
+ben, hat das Seilbahnunternehmen unaufgefordert und rechtzeitig das Gesuch um deren Verlängerung zu stellen. Gleichzeitig sind die Pläne der auf diesen Zeitpunkt
+vorgesehenen Erneuerungen einzureichen.
+3 Die Betriebsbewilligung wird verlängert, wenn die Seilbahn aufgrund der Betriebserfahrung und des Standes der Technik als betriebssicher gelten kann. Das
+
+9
+
+743.12
+
+Luftseilbahnen
+
+Bundesamt setzt die Gültigkeitsdauer der Verlängerung fest; in der Regel beträgt sie
+wiederum 20 Jahre.
+Art. 36
+
+Betriebsaufnahme
+
+1 Das Datum der Betriebsaufnahme von neuen oder umgebauten Seilbahnen darf vor
+
+Erteilen der Betriebsbewilligung nur öffentlich angekündigt werden, wenn darauf
+hingewiesen wird, dass die Betriebsbewilligung noch ausstehe. Die Ankündigung
+bindet das Bundesamt nicht.
+2 Vor der Erteilung der Betriebsbewilligung dürfen nur Personen befördert werden,
+
+die am Bau oder an der Erprobung beteiligt sind.
+Art. 37
+
+Betriebseinstellung
+
+1 Die Betriebsbewilligung wird ohne Entschädigung entzogen, wenn die Betriebssi-
+
+cherheit nicht gewährleistet werden kann.
+2 Das Bundesamt kann eine vorübergehende Betriebseinstellung anordnen.
+
+Art. 38
+
+Umgebaute Seilbahnen
+
+1 Eine umgebaute Seilbahn benötigt eine neue Betriebsbewilligung, wenn durch den
+
+Umbau die Abmessungen der Bauten wesentlich verändert, wichtige Teile ersetzt
+oder die Förderleistungen massgeblich gesteigert wurden. Die Änderung der Konzession bleibt vorbehalten.
+2 Neu eingebaute oder erneuerte Teile der Seilbahn, die für die Sicherheit von we-
+
+sentlicher Bedeutung sind, müssen vom Bundesamt geprüft und zur Inbetriebnahme
+zugelassen werden. Diesem ist rechtzeitig Meldung zu erstatten.
+
+5. Abschnitt: Betriebsorganisation
+Art. 39
+
+Allgemeine Anforderungen
+
+Die Organisation für Betrieb und Instandhaltung (Betriebsorganisation) muss der
+Grösse, den technischen Eigenschaften sowie den Risiken des Standortes der Seilbahn angepasst sein und die einwandfreie Erfüllung der Aufgaben gewährleisten.
+Art. 40
+
+Betriebsvorschriften
+
+1 Die Seilbahnunternehmen erlassen die für die Bedienung und Instandhaltung not-
+
+wendigen Betriebsvorschriften und legen sie dem Bundesamt vor.
+2 Die Beschreibung der Funktionen sowie die Hinweise betreffend Bedienung und
+
+Instandhaltung für eine Seilbahn und ihre Teile sollen zusammen eine geeignete Betriebsanleitung ergeben.
+3 Das Bundesamt sorgt für die notwendige Einheitlichkeit der Betriebsvorschriften.
+
+10
+
+Seilbahnverordnung
+
+Art. 41
+
+743.12
+
+Sicherheitsvorkehren
+
+1 Die Seilbahn darf nur fahren, wenn der Technische Leiter oder sein Stellvertreter
+
+jederzeit erreichbar ist, das Personal für die Bedienung der Anlagen und Fahrzeuge
+sowie die Betreuung der Reisenden im Dienst steht und es die Witterungsverhältnisse erlauben.
+2 Ist die Sicherheit nicht mehr im erforderlichen Mass gewährleistet, ist der Betrieb
+
+einzustellen.
+3 Reisende, die durch ihren Zustand oder ihr Benehmen den Betrieb, sich selbst oder
+
+andere Reisende gefährden könnten, dürfen nicht befördert werden.
+Art. 42
+
+Bergungsorganisation
+
+Die Seilbahnunternehmen müssen durch periodische Übungen nachweisen, dass die
+Bergungsorganisation den Anforderungen genügt.
+
+6. Abschnitt: Betriebspersonal
+Art. 43
+
+Personal
+
+1 Betrieb und Instandhaltung dürfen nur Personal übertragen werden, das entspre-
+
+chend ausgebildet, auf seine Eignung geprüft und mit der Seilbahn und deren Bedienung vertraut ist. Die Seilbahnunternehmen überprüfen periodisch, mindestens
+alle zwei Jahre, die Dienstkenntnisse sowie den Gesundheitszustand des Personals.
+Sie verbieten den Alkoholgenuss vor Dienstantritt und während der Dienstzeit.
+2 Der Personalbestand muss so gross sein, dass ein sicherer Betrieb und eine vor-
+
+schriftsgemässe Instandhaltung gewährleistet werden können.
+Art. 44
+
+Technischer Leiter
+
+1 Jedes Seilbahnunternehmen ernennt einen Technischen Leiter sowie einen Stell-
+
+vertreter, die zur Bedienung und zur Instandhaltung der Bauten, Anlagen und Fahrzeuge die nötigen Kenntnisse und Betriebserfahrungen besitzen müssen.
+2 Das Seilbahnunternehmen überträgt dem Technischen Leiter die Verantwortung für
+
+den Betrieb und die Instandhaltung der Seilbahn bezüglich Sicherheit und räumt ihm
+sowie seinem Stellvertreter die entsprechenden Kompetenzen ausdrücklich ein. Bei
+Störungen und Unfällen trifft der Technische Leiter die nötigen Anordnungen.
+Art. 45
+
+Anerkennung des Technischen Leiters
+
+1 Der Technische Leiter bedarf der Anerkennung des Bundesamtes. Sie setzt den
+
+Nachweis genügender beruflicher Vorbildung und seilbahnspezifischer Ausbildung
+voraus.
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+
+tion erlässt nach Anhören des Schweizerischen Verbandes der Seilbahnunterneh-
+
+11
+
+743.12
+
+Luftseilbahnen
+
+mungen Vorschriften über die Ausbildung des Technischen Leiters und dessen Stellvertreter.
+3 Die Funktionen des Technischen Leiters und des Betriebsleiters können von der
+
+gleichen Person ausgeübt werden.
+
+7. Abschnitt: Instandhaltung
+Art. 46
+
+Grundsätze
+
+1 Instandhaltung und Erneuerung müssen den für die Betriebssicherheit erforderli-
+
+chen Zustand der Bauten, Anlagen und Fahrzeuge gewährleisten.
+2 Die Instandhaltung ist so zu organisieren, dass
+
+a.
+
+die gesetzlichen und betriebsinternen Vorschriften eingehalten werden;
+
+b.
+
+die Verantwortlichen jederzeit den Zustand der Bauten, Anlagen und Fahrzeuge überblicken.
+
+3 Die Instandhaltung ist zu planen und durch Arbeitsabläufe und -anweisungen zu
+regeln.
+
+Art. 47
+
+Prüfungen durch die Seilbahnunternehmen
+
+1 Die Seilbahnunternehmen sorgen für die termingerechte und fachmännische Durch-
+
+führung der in den Ausführungsbestimmungen und den Betriebsvorschriften vorgeschriebenen Prüfungen.
+2 Die Seilbahnunternehmen führen Aufzeichnungen, aus denen das Ergebnis der In-
+
+standhaltetätigkeiten, festgestellte Mängel und Störungen, ungewöhnliche Betriebsereignisse sowie getroffene Massnahmen ersichtlich sind. Die Aufzeichnungen sind
+dem Bundesamt auf Verlangen vorzulegen.
+Art. 48
+
+Beizug von Dritten
+
+1 Die
+
+Seilbahnunternehmen können einzelne Instandhaltungstätigkeiten, insbesondere Prüfungen, die spezielles Fachwissen und Geräte erfordern, ausgewiesenen
+fachkundigen Dritten übertragen.
+
+2 Genügt die betriebseigene Überwachung der Instandhaltung nicht, kann das Bun-
+
+desamt den Beizug aussenstehender Dritter anordnen.
+3 Das Bundesamt kann zerstörungsfreie Seiluntersuchungen anordnen. Solche Unter-
+
+suchungen sind der Eidgenössischen Materialprüfungs- und Versuchsanstalt für Industrie, Bauwesen und Gewerbe (EMPA) übertragen.
+
+12
+
+Seilbahnverordnung
+
+743.12
+
+8. Abschnitt: Streitigkeiten und Widerhandlungen
+Art. 49
+
+Beschwerden
+
+Gegen Verfügungen des Bundesamtes kann nach den allgemeinen Bestimmungen
+über die Bundesverwaltungsrechtspflege Beschwerde geführt werden.
+Art. 50
+
+Strafbestimmungen und Verwaltungsmassnahmen
+
+Bei Widerhandlungen gegen die Vorschriften dieser Verordnung, die dazu erlassenen Ausführungsbestimmungen sowie die Verfügungen und Weisungen des Bundesamtes gelten die Artikel 88 und 89 des Eisenbahngesetzes vom 20. Dezember
+195722.
+
+9. Abschnitt: Schlussbestimmungen
+Art. 51
+
+Ausführungsbestimmungen
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation erlässt die Ausführungsbestimmungen. Es umschreibt darin insbesondere die
+technischen Sicherheitsanforderungen an die einzelnen Seilbahnarten.
+Art. 52
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 23. September 196323 über Bau und Betrieb von eidgenössisch
+konzessionierten Seilbahnen wird aufgehoben.
+Art. 53
+
+Übergangsbestimmung
+
+Das Bundesamt legt innerhalb eines Jahres nach Inkrafttreten dieser Verordnung für
+alle bestehenden Seilbahnen fest, wann sie das Gesuch um Verlängerung der Betriebsbewilligung zu stellen haben. Die kürzeste Frist beträgt zwei, die längste Frist
+20 Jahre. Für die neue Betriebsbewilligung gilt Artikel 35.
+Art. 54
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 1986 in Kraft.
+
+22
+23
+
+SR 742.101
+[AS 1963 803]
+
+13
+
+743.12
+
+14
+
+Luftseilbahnen
