@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Ordinanza del 16 marzo 1998 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000401-it-pdf-a.pdf"
+version: "2000-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di riciclaggio di denaro
 955.23
 
 (OURD)
-del 16 marzo 1998 (Stato 16 maggio 2000)
+del 16 marzo 1998 (Stato 6 giugno 2000)
 
 Il Consiglio federale svizzero,
 in applicazione dell’articolo 23 della legge federale del 10 ottobre 19971
@@ -62,7 +62,7 @@ RU 1998 905
 1
 RS 955.0
 2
-RS 172.213.71
+RS 360
 
 1
 
@@ -89,14 +89,11 @@ c.
 
 l’indice centrale delle pratiche ZAN;
 
-d.
-
-il sistema di trattamento dei dati in materia di lotta contro la criminalità organizzata ISOK;
-
+d. 3 il sistema di trattamento dei dati degli Uffici centrali di polizia giudiziaria
+della Confederazione (JANUS);
 e.
 
-il sistema di trattamento dei dati in materia di lotta contro il traffico illegale
-di stupefacenti DOSIS;
+...4
 
 f.
 
@@ -116,7 +113,7 @@ Provvedimenti
 
 1 Se, analizzando le informazioni raccolte, ha il sospetto fondato che sia stato commesso un reato ai sensi degli articoli 260ter numero 1, 305bis o 305ter del Codice pe-
 
-nale3 (CP) oppure che i valori patrimoniali provengano da un crimine o sottostiano
+nale5 (CP) oppure che i valori patrimoniali provengano da un crimine o sottostiano
 alla facoltà di disporre di un’organizzazione criminale, l’Ufficio di comunicazione
 denuncia senza indugio il fatto alla competente autorità di perseguimento penale.
 2 Ogni denuncia e ogni comunicazione è registrata. Il registro serve per il controllo
@@ -127,9 +124,15 @@ dei termini.
 mare l’intermediario finanziario della denuncia alle autorità preposte al perseguimento penale.
 
 3
+4
+5
 
 2
 
+Nuovo testo giusta l’art. 30 n. 2 dell’O del 17 mag. 2000 sul sistema d’informazione degli
+Uffici centrali di polizia giudiziaria della Confederazione (RS 360.2).
+Abrogata dall’art. 30 n. 2 dell’O del 17 mag. 2000 sul sistema d’informazione degli Uffici
+centrali di polizia giudiziaria della Confederazione (RS 360.2).
 RS 311.0
 
 Ufficio di comunicazione
@@ -214,11 +217,11 @@ riciclaggio di denaro;
 
 c.
 
-le persone, nei riguardi delle quali esiste un sospetto fondato che appartengano a un’organizzazione criminale secondo l’articolo 260ter CP4, che si presume preparino, commettano o favoriscano il riciclaggio di denaro, oppure
+le persone, nei riguardi delle quali esiste un sospetto fondato che appartengano a un’organizzazione criminale secondo l’articolo 260ter CP6, che si presume preparino, commettano o favoriscano il riciclaggio di denaro, oppure
 sostengano una siffatta organizzazione.
 
 3 Può registrare dati che concernono terze persone soltanto se lo scopo secondo l’articolo 5 lo esige.
-4
+6
 
 RS 311.0
 
@@ -468,9 +471,9 @@ Art. 17
 
 Sicurezza dei dati e verbalizzazione automatica
 
-1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 19935 relativa alla
+1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 19937 relativa alla
 
-legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23 febbraio 20006 sull’informatica nell’Amministrazione federale (OIAF).7
+legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23 febbraio 20008 sull’informatica nell’Amministrazione federale (OIAF).9
 2 Il Dipartimento disciplina, in un regolamento sul trattamento, le misure organizza-
 
 tive e tecniche da adottare per evitare il trattamento non autorizzato dei dati nonché
@@ -534,9 +537,9 @@ attinge dati personali per l’adempimento dei suoi compiti legali.
 
 cessari in materia di trattamento dei dati.
 
-5
-6
 7
+8
+9
 
 RS 235.11
 RS 172.010.58

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000401-fr-pdf-a.pdf"
+version: "2000-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en matière de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 16 mars 1998 (Etat le 16 mai 2000)
+du 16 mars 1998 (Etat le 6 juin 2000)
 
 Le Conseil fédéral suisse,
 vu l’article 23 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1;
@@ -66,7 +66,7 @@ RO 1998 905
 1
 RS 955.0
 2
-RS 172.213.71
+RS 360
 
 1
 
@@ -87,14 +87,11 @@ c.
 
 l’index central des dossiers ZAN;
 
-d.
+d.3
 
-le système de traitement des données en matière de lutte contre le crime organisé (ISOK);
+le système de traitement des données en matière des Offices centraux de police criminelle de la Confédération (JANUS);
 
-e.
-
-le système de traitement des données en matière de lutte contre le trafic illicite des stupéfiants (DOSIS);
-
+e....4
 f.
 
 le casier judiciaire informatisé (VOSTRA).
@@ -120,7 +117,7 @@ Mesures
 
 Lorsque, sur la base de l’exploitation des informations récoltées, le bureau a des
 motifs de soupçonner qu’une infraction au sens des articles 260ter, chiffre 1, 305bis
-ou 305ter du code pénal3 (CP) a été commise, que des valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle exerce un pouvoir de disposition
+ou 305ter du code pénal5 (CP) a été commise, que des valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle exerce un pouvoir de disposition
 sur ces valeurs, il dénonce immédiatement le cas à l’autorité de poursuite pénale
 compétente.
 2
@@ -137,6 +134,8 @@ But
 Le bureau utilise GEWA pour:
 
 3
+4
+5
 
 2
 
@@ -152,7 +151,8 @@ c.
 
 collaborer avec les autorités de poursuite pénale de la Confédération et des
 cantons, les autorités de surveillance instituées par des lois spéciales et
-
+Nouvelle teneur selon l’art. 30 ch. 2 de l’O JANUS du 17 mai 2000 (RS 360.2).
+Abrogée par l'art. 30 ch. 2 de l'O JANUS du 17 mai 2000 (RS 360.2).
 RS 311.0
 
 Bureau de communication
@@ -223,7 +223,7 @@ des actes préparatoires au blanchiment d’argent;
 c.
 
 les personnes que l’on peut raisonnablement soupçonner d’appartenir ou
-d’apporter leur soutien à une organisation au sens de l’article 260ter CP4
+d’apporter leur soutien à une organisation au sens de l’article 260ter CP6
 soupçonnée de préparer, de commettre ou de faciliter le blanchiment d’argent.
 
 3
@@ -239,7 +239,7 @@ Provenance des données
 
 Le bureau enregistre dans GEWA des données provenant:
 
-4
+6
 
 RS 311.0
 
@@ -299,9 +299,9 @@ Accès
 Le personnel du bureau a accès à GEWA.
 
 2
-
 Les services suivants sont raccordés à GEWA au moyen d’une procédure d’appel
 informatique:
+
 a.
 
 le bureau;
@@ -393,8 +393,8 @@ informés de leur fiabilité et de leur actualité. Ils ne doivent les utiliser 
 but en vue duquel elles leur ont été transmises. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau se réserve le droit d’exiger
 des informations sur l’utilisation qui en a été faite.
 2
-Les données transmises, ainsi que les destinataires, l’objet et le motif de la demande de renseignements, doivent être enregistrés dans GEWA.
 
+Les données transmises, ainsi que les destinataires, l’objet et le motif de la demande de renseignements, doivent être enregistrés dans GEWA.
 Art. 12
 
 Refus de transmission de données
@@ -466,7 +466,6 @@ Tout bloc de données doit être effacé dans son intégralité en même temps q
 dernier antécédent.
 
 2
-
 Les données recueillies concernant des personnes sur lesquelles pesaient des soupçons qui se sont définitivement révélés infondés doivent être effacées au plus tard
 après cinq ans.
 3
@@ -493,9 +492,9 @@ Art. 17
 Sécurité des données et journalisation
 
 La sauvegarde de la sécurité des données est régie par l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données5 et le chapitre 3 de
+1993 relative à la loi fédérale sur la protection des données7 et le chapitre 3 de
 
-5
+7
 
 6
 
@@ -506,7 +505,7 @@ Bureau de communication
 955.23
 
 l’ordonnance du 23 février 2000 sur l'informatique dans l'administration fédérale
-(OIAF)6.7
+(OIAF)8.9
 2
 
 Le département fixe, dans un règlement sur le traitement des données, les mesures
@@ -577,8 +576,8 @@ de la mention des banques de données auxquelles recourt le bureau pour obtenir 
 Le rapport sert de base à toute adaptation éventuelle des bases légales nécessaires
 au traitement des données.
 
-6
-7
+8
+9
 
 RS 172.010.58
 Nouvelle teneur selon le ch. II 18 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
