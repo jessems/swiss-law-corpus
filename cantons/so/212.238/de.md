@@ -1,0 +1,78 @@
+---
+jurisdiction: "SO"
+number: "212.238"
+title: "Bevormundung der zu Freiheitsstrafen verurteilten Personen"
+lang: "de"
+version: "1924-04-01"
+source: "https://www.lexfind.ch/tolv/78609/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15779"
+format: "pdf"
+---
+
+212.238
+Bevormundung der zu Freiheitsstrafen
+verurteilten Personen
+Vom 1. März 1924 (Stand 1. April 1924)
+
+Der Regierungsrat des Kantons Solothurn
+unter Hinweis auf Artikel 371 und 432 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 und auf § 136 Absatz 1 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19111), im Hinblick auf die am 1. April 1924 beginnende Übergabe
+des Vollzuges der mehr als viermonatigen Freiheitsstrafen an die Anstalt
+Witzwil des Kantons Bern, in Ersetzung seines Beschlusses vom 20. Februar
+1923, auf Antrag des Polizei-Departementes
+beschliesst:
+§ 1
+1
+Das Polizei-Departement wird angewiesen, den Strafantritt von Personen,
+welche von solothurnischen Gerichten zu einer Freiheitsstrafe von 1 Jahr
+oder darüber verurteilt worden sind, zu melden, und zwar.
+a)
+von Kantonsbewohnern an das zuständige Oberamt;
+b)
+von Bewohnern anderer Kantone an die betreffende Justizdirektion;
+c)
+von Nichtkantonsbürgern ohne Wohnsitz an die Justizdirektion des
+Heimatkantons.
+§ 2
+1
+Das Oberamt verfügt die Bevormundung2). Es tut dies auch dann, wenn
+ihm der Strafantritt von Personen gemeldet wird, welche durch ausserkantonale Gerichte zu einer Freiheitsstrafe von 1 Jahr oder darüber verurteilt
+worden sind, sofern wenigstens die betreffenden Inhaftierten im Kanton
+Solothurn Wohnsitz haben oder aber Solothurner Kantonsbürger sind und
+kein festes Domizil in einem anderen Kanton aufweisen.
+§ 3
+1
+Die Vormundschaft über eine zu Freiheitsstrafe verurteilte Person hört
+auf mit der Beendigung der Haft. Das Polizei-Departement hat dem zuständigen Oberamt oder der Justizdirektion des Wohnsitz- oder Heimatkantons Kenntnis von der Beendigung der Haft zu geben. Die Veröffentlichung der Entmündigung und deren Aufhebung im Sinne von §§ 124 und
+160 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 liegt im Pflichtenkreis des Oberamtes.
+
+1)
+2)
+
+Heute G über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April
+1954 (EG ZGB; BGS 211.1).
+Vergleiche § 122 EG ZGB (BGS 211.1).
+
+GS 69, 190
+
+1
+
+212.238
+§ 4
+1
+Verfügen die Oberämter die Bevormundung von Personen, welche durch
+ausserkantonale Gerichte verurteilt worden sind, so haben sie sich nötigenfalls selber über die Beendigung der Haft zu vergewissern.
+§ 5
+1
+Erfolgt eine Strafvollzugsunterbrechung oder wird die Person, welche zu
+einer Freiheitsstrafe von 1 Jahr oder darüber verurteilt worden ist, vorzeitig bedingt auf Wohlverhalten hin entlassen, so wird die Vormundschaft
+nicht aufgehoben. Dieselbe dauert bei Vollzugsunterbrechung bis zur seinerzeitigen Beendigung der Reststrafe, bei vorzeitiger bedingter Entlassung auf Wohlverhalten hin bis nach Ablauf der Bewährungszeit oder bei
+Rückfälligkeit ebenfalls bis nach Beendigung der Reststrafe.
+§ 6
+1
+Das Polizei-Departement hat dem zuständigen Oberamt oder der Justizdirektion des Wohnsitz- oder Heimatkantons Mitteilung von der Vollzugsunterbrechung oder von der vorzeitigen bedingten Entlassung auf Wohlverhalten hin zu machen; es hat zudem auch in diesen Fällen anzuzeigen,
+wann die Aufhebung der Vormundschaft erfolgen kann.
+§ 7
+1
+Diese Ordnung greift ab 1. April 1924 Platz.
+
+2
