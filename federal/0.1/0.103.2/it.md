@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2003-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20031105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20031105-it-pdf-a.pdf"
+version: "2004-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20040123/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20040123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 25 novembre 2003)
+(Stato 16 marzo 2004)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -33,7 +33,8 @@ l’ideale dell’essere umano libero, che goda delle libertà civili e politich
 libertà dal timore e dalla miseria, può essere conseguito soltanto se vengono create
 condizioni le quali permettano ad ognuno di godere dei propri diritti civili e politici,
 nonché dei propri diritti economici, sociali e culturali;
-considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
+considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di
+promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
 considerato infine che l’individuo, in quanto ha dei doveri verso gli altri e verso la
 collettività alla quale appartiene, è tenuto a sforzarsi di promuovere e di rispettare i
 diritti riconosciuti nel presente Patto;
@@ -41,8 +42,8 @@ hanno convenuto quanto segue:
 
 Parte prima
 Art. 1
-1. Tutti i popoli hanno il diritto di autodeterminazione. In virtù di questo diritto,
-essi decidono liberamente del loro statuto politico e perseguono liberamente il loro
+1. Tutti i popoli hanno il diritto di autodeterminazione. In virtù di questo diritto, essi
+decidono liberamente del loro statuto politico e perseguono liberamente il loro
 sviluppo economico, sociale e culturale.
 2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle
 proprie ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi
@@ -72,19 +73,17 @@ Nazioni Unite.
 
 Parte seconda
 Art. 2
-1. Ciascuno degli Stati parti del presente Patto si impegna a rispettare ed a garantire a tutti gli individui che si trovino sul suo territorio e siano sottoposti alla sua
-giurisdizione i diritti riconosciuti nel presente Patto, senza distinzione alcuna, sia
-essa fondata sulla razza, il colore, il sesso, la lingua, la religione, l’opinione politica
-o qualsiasi altra opinione, l’origine nazionale o sociale, la condizione economica, la
+1. Ciascuno degli Stati parti del presente Patto si impegna a rispettare ed a garantire
+a tutti gli individui che si trovino sul suo territorio e siano sottoposti alla sua giurisdizione i diritti riconosciuti nel presente Patto, senza distinzione alcuna, sia essa
+fondata sulla razza, il colore, il sesso, la lingua, la religione, l’opinione politica o
+qualsiasi altra opinione, l’origine nazionale o sociale, la condizione economica, la
 nascita o qualsiasi altra condizione.
 2. Ciascuno degli Stati parti del presente Patto si impegna a compiere, in armonia
 con le proprie procedure costituzionali e con le disposizioni del presente Patto, i
 passi necessari per l’adozione delle misure legislative o d’altro genere che possano
 occorrere per rendere effettivi i diritti riconosciuti nel presente Patto.. qualora non vi
 provvedano già le misure legislative o d’altro genere, in vigore.
-3.
-
-Ciascuno degli Stati parti del presente Patto s’impegna a:
+3. Ciascuno degli Stati parti del presente Patto s’impegna a:
 a)
 
 garantire che qualsiasi persona, i cui diritti o libertà riconosciuti dal presente
@@ -142,8 +141,7 @@ non li riconosce o li riconosce in minor misura.
 
 Parte terza
 Art. 6
-1. Il diritto alla vita è inerente alla persona umana. Questo diritto deve essere
-protetto dalla legge. Nessuno può essere arbitrariamente privato della vita.
+1. Il diritto alla vita è inerente alla persona umana. Questo diritto deve essere protetto dalla legge. Nessuno può essere arbitrariamente privato della vita.
 2. Nei Paesi in cui la pena di morte non è stata abolita, una sentenza capitale può
 essere pronunciata soltanto per i delitti più gravi, in conformità alle leggi vigenti al
 momento in cui il delitto fu commesso e purché ciò non sia in contrasto né con le
@@ -161,21 +159,17 @@ Diritti dell’uomo e libertà fondamentali
 4. Ogni condannato a morte ha il diritto di chiedere la grazia o la commutazione
 della pena. L’amnistia, la grazia o la commutazione della pena di morte possono
 essere accordate in tutti i casi.
-5. Una sentenza capitale non può essere pronunciata per delitti commessi dai
-minori di 18 anni e non può essere eseguita nei confronti di donne incinte.
-6. Nessuna disposizione di questo articolo può essere invocata per ritardare o
-impedire l’abolizione della pena di morte ad opera di uno Stato parte del presente
-Patto.
+5. Una sentenza capitale non può essere pronunciata per delitti commessi dai minori
+di 18 anni e non può essere eseguita nei confronti di donne incinte.
+6. Nessuna disposizione di questo articolo può essere invocata per ritardare o impedire l’abolizione della pena di morte ad opera di uno Stato parte del presente Patto.
 Art. 7
 Nessuno può essere sottoposto alla tortura né a punizioni o trattamenti crudeli,
-disumani o degradanti. In particolare, nessuno può essere sottoposto, senza il suo libero consenso, ad un esperimento medico o scientifico.
+disumani o degradanti. In particolare, nessuno può essere sottoposto, senza il suo
+libero consenso, ad un esperimento medico o scientifico.
 Art. 8
-1. Nessuno può esser tenuto in stato di schiavitù; la schiavitù e la tratta degli
-schiavi sono proibite sotto qualsiasi forma.
-2.
-
-Nessuno può essere tenuto in stato di servitù.
-
+1. Nessuno può esser tenuto in stato di schiavitù; la schiavitù e la tratta degli schiavi
+sono proibite sotto qualsiasi forma.
+2. Nessuno può essere tenuto in stato di servitù.
 3. a)
 
 nessuno può essere costretto a compiere un lavoro forzato od obbligatorio;
@@ -200,8 +194,7 @@ minacciano la vita o il benessere della comunità;
 iv) qualsiasi lavoro o servizio che faccia parte dei normali obblighi civici.
 
 Art. 9
-1. Ogni individuo ha diritto alla libertà e alla sicurezza della propria persona.
-Nessuno può essere arbitrariamente arrestato o detenuto. Nessuno può essere privato
+1. Ogni individuo ha diritto alla libertà e alla sicurezza della propria persona. Nessuno può essere arbitrariamente arrestato o detenuto. Nessuno può essere privato
 della propria libertà, se non per i motivi e secondo la procedura previsti dalla legge.
 
 4
@@ -225,35 +218,32 @@ ricorrere ad un tribunale, affinché questo possa decidere senza indugio sulla l
 della sua detenzione e, nel caso questa risulti illegale, possa ordinare il suo rilascio.
 5. Chiunque sia stato vittima di arresto o detenzione illegali ha diritto a un indennizzo.
 Art. 10
-1. Qualsiasi individuo privato della propria libertà deve essere trattato con umanità
-e col rispetto della dignità inerente alla persona umana.
+1. Qualsiasi individuo privato della propria libertà deve essere trattato con umanità e
+col rispetto della dignità inerente alla persona umana.
 2. a)
 
-gli imputati, salvo circostanze eccezionali, devono essere separati dai condannati e sottoposti a un trattamento diverso, consono alla loro condizione di
-persone non condannate;
+gli imputati, salvo circostanze eccezionali, devono essere separati dai
+condannati e sottoposti a un trattamento diverso, consono alla loro condizione di persone non condannate;
 
 b)
 
 gli imputati minorenni devono essere separati dagli adulti e il loro caso deve
 essere giudicato il più rapidamente possibile.
 
-3. Il regime penitenziario deve comportare un trattamento dei detenuti che abbia
-per fine essenziale il loro ravvedimento e la loro riabilitazione sociale. I rei minorenni devono essere separati dagli adulti e deve essere loro accordato un trattamento
-adatto alla loro età e al loro stato giuridico.
+3. Il regime penitenziario deve comportare un trattamento dei detenuti che abbia per
+fine essenziale il loro ravvedimento e la loro riabilitazione sociale. I rei minorenni
+devono essere separati dagli adulti e deve essere loro accordato un trattamento adatto
+alla loro età e al loro stato giuridico.
 Art. 11
 Nessuno può essere imprigionato per il solo motivo che non è in grado di adempiere
 a un obbligo contrattuale.
 Art. 12
 1. Ogni individuo che si trovi legalmente nel territorio di uno Stato ha diritto alla
 libertà di movimento e alla libertà di scelta della residenza in quel territorio.
-2.
-
-Ogni individuo è libero di lasciare qualsiasi Paese, incluso il proprio.
-
-3. I suddetti diritti non possono essere sottoposti ad alcuna restrizione, tranne
-quelle che siano previste dalla legge, siano necessarie per proteggere la sicurezza
-nazionale, l’ordine pubblico, la sanità o la moralità pubbliche, ovvero gli altrui diritti
-e libertà, e siano compatibili con gli altri diritti riconosciuti dal presente Patto.
+2. Ogni individuo è libero di lasciare qualsiasi Paese, incluso il proprio.
+3. I suddetti diritti non possono essere sottoposti ad alcuna restrizione, tranne quelle
+che siano previste dalla legge, siano necessarie per proteggere la sicurezza nazionale, l’ordine pubblico, la sanità o la moralità pubbliche, ovvero gli altrui diritti e
+libertà, e siano compatibili con gli altri diritti riconosciuti dal presente Patto.
 
 5
 
@@ -282,8 +272,8 @@ parti in causa, sia, nella misura ritenuta strettamente necessaria dal tribunale
 per circostanze particolari la pubblicità nuocerebbe agli interessi della giustizia;
 tuttavia, qualsiasi sentenza pronunciata in un giudizio penale o civile dovrà essere
 resa pubblica, salvo che l’interesse di minori esiga il contrario, ovvero che il processo verta su controversie matrimoniali o sulla tutela dei figli.
-2. Ogni individuo accusato di un reato ha il diritto di essere presunto innocente
-sino a che la sua colpevolezza non sia stata provata legalmente.
+2. Ogni individuo accusato di un reato ha il diritto di essere presunto innocente sino
+a che la sua colpevolezza non sia stata provata legalmente.
 3. Ogni individuo accusato di un reato ha diritto, in posizione di piena eguaglianza,
 come minimo alle seguenti garanzie:
 
@@ -306,9 +296,9 @@ ad essere giudicato senza ingiustificato ritardo;
 d)
 
 ad essere presente al processo ed a difendersi personalmente o mediante un
-difensore di sua scelta; nel caso sia sprovvisto di un difensore, ad essere informato del suo diritto ad averne e, ogni qualvolta l’interesse della giustizia
-lo esiga, a vedersi assegnato un difensore d’ufficio, a titolo gratuito se egli
-non dispone di mezzi sufficienti per compensarlo;
+difensore di sua scelta; nel caso sia sprovvisto di un difensore, ad essere
+informato del suo diritto ad averne e, ogni qualvolta l’interesse della giustizia lo esiga, a vedersi assegnato un difensore d’ufficio, a titolo gratuito se
+egli non dispone di mezzi sufficienti per compensarlo;
 
 e)
 
@@ -356,9 +346,10 @@ Ogni individuo ha diritto al riconoscimento in qualsiasi luogo della sua persona
 giuridica.
 Art. 17
 1. Nessuno può essere sottoposto ad interferenze arbitrarie o illegittime nella sua
-vita privata, nella sua famiglia, nella sua casa o nella sua corrispondenza, né a illegittime offese al suo onore e alla sua reputazione.
-2. Ogni individuo ha diritto ad essere tutelato dalla legge contro tali interferenze
-od offese.
+vita privata, nella sua famiglia, nella sua casa o nella sua corrispondenza, né a
+illegittime offese al suo onore e alla sua reputazione.
+2. Ogni individuo ha diritto ad essere tutelato dalla legge contro tali interferenze od
+offese.
 
 7
 
@@ -367,24 +358,21 @@ od offese.
 Diritti dell’uomo e libertà fondamentali
 
 Art. 18
-1. Ogni individuo ha diritto alla libertà di pensiero, di coscienza e di religione.
-Tale diritto include la libertà di avere o di adottare una religione o un credo di sua
-scelta, nonché la libertà di manifestare, individualmente o in comune con altri, e sia
-in pubblico sia in privato, la propria religione o il proprio credo nel culto e
+1. Ogni individuo ha diritto alla libertà di pensiero, di coscienza e di religione. Tale
+diritto include la libertà di avere o di adottare una religione o un credo di sua scelta,
+nonché la libertà di manifestare, individualmente o in comune con altri, e sia in
+pubblico sia in privato, la propria religione o il proprio credo nel culto e
 nell’osservanza dei riti, nelle pratiche e nell’insegnamento.
 2. Nessuno può essere assoggettato a costrizioni che possano menomare la sua
 libertà di avere o adottare una religione o un credo di sua scelta.
 3. La libertà di manifestare la propria religione o il proprio credo può essere sottoposta unicamente alle restrizioni previste dalla legge e che siano necessarie per la
 tutela della sicurezza pubblica, dell’ordine pubblico e della sanità pubblica, della
 morale pubblica o degli altrui diritti e libertà fondamentali.
-4. Gli Stati parti del presente Patto si impegnano a rispettare la libertà dei genitori
-e, ove del caso, dei tutori legali, di curare l’educazione religiosa e morale dei figli in
+4. Gli Stati parti del presente Patto si impegnano a rispettare la libertà dei genitori e,
+ove del caso, dei tutori legali, di curare l’educazione religiosa e morale dei figli in
 conformità alle proprie convinzioni.
 Art. 19
-1.
-
-Ogni individuo ha diritto a non essere molestato per le proprie opinioni.
-
+1. Ogni individuo ha diritto a non essere molestato per le proprie opinioni.
 2. Ogni individuo ha il diritto alla libertà di espressione; tale diritto comprende la
 libertà di cercare, ricevere e diffondere informazioni e idee di ogni genere, senza
 riguardo a frontiere, oralmente, per iscritto, attraverso la stampa, in forma artistica o
@@ -401,15 +389,13 @@ alla salvaguardia della sicurezza nazionale, dell’ordine pubblico, della sanit
 o della morale pubbliche.
 
 Art. 20
-1.
-
-Qualsiasi propaganda a favore della guerra deve essere vietata dalla legge.
-
+1. Qualsiasi propaganda a favore della guerra deve essere vietata dalla legge.
 2. Qualsiasi appello all’odio nazionale, razziale o religioso che costituisce incitamento alla discriminazione, all’ostilità o alla violenza deve essere vietato dalla
 legge.
 Art. 21
-È riconosciuto il diritto di riunione pacifica. L’esercizio di tale diritto non può formare oggetto di restrizioni tranne quelle imposte in conformità alla legge e che siano
-necessarie in una società democratica, nell’interesse della sicurezza nazionale, della
+È riconosciuto il diritto di riunione pacifica. L’esercizio di tale diritto non può
+formare oggetto di restrizioni tranne quelle imposte in conformità alla legge e che
+siano necessarie in una società democratica, nell’interesse della sicurezza nazionale,
 
 8
 
@@ -417,7 +403,8 @@ Diritti civili e politici
 
 0.103.2
 
-sicurezza pubblica, dell’ordine pubblico o per tutelare la sanità o la morale pubbliche, o gli altri diritti e libertà.
+della sicurezza pubblica, dell’ordine pubblico o per tutelare la sanità o la morale
+pubbliche, o gli altri diritti e libertà.
 Art. 22
 1. Ogni individuo ha diritto alla libertà di associazione, che include il diritto di
 costituire dei sindacati e di aderirvi per la tutela dei propri interessi.
@@ -432,12 +419,12 @@ libertà sindacale e la tutela del diritto sindacale, a adottare delle misure le
 che causino pregiudizio – o applicare la legge in modo da causare pregiudizio – alle
 garanzie previste dalla detta Convenzione.
 Art. 23
-1. La famiglia è il nucleo naturale e fondamentale della società e ha diritto ad
-essere protetta dalla società e dallo Stato.
+1. La famiglia è il nucleo naturale e fondamentale della società e ha diritto ad essere
+protetta dalla società e dallo Stato.
 2. Il diritto di sposarsi e di fondare una famiglia è riconosciuto agli uomini e alle
 donne che abbiano l’età per contrarre matrimonio.
-3. Il matrimonio non può essere celebrato senza il libero e pieno consenso dei
-futuri coniugi.
+3. Il matrimonio non può essere celebrato senza il libero e pieno consenso dei futuri
+coniugi.
 4. Gli Stati parti dei presente Patto devono prendere misure idonee a garantire la
 parità di diritti e di responsabilità dei coniugi riguardo al matrimonio, durante il
 matrimonio e al momento del suo scioglimento. In caso di scioglimento, deve essere
@@ -478,9 +465,11 @@ di accedere, in condizioni generali di eguaglianza, ai pubblici impieghi dei
 proprio Paese.
 
 Art. 26
-Tutti gli individui sono eguali dinanzi alla legge e hanno diritto, senza alcuna discriminazione, ad una eguale tutela da parte della legge. A questo riguardo, la legge
-deve proibire qualsiasi discriminazione e garantire a tutti gli individui una tutela
-eguale ed effettiva contro ogni discriminazione, sia essa fondata sulla razza, il colore, il sesso, la lingua, la religione, l’opinione politica o qualsiasi altra opinione,
+Tutti gli individui sono eguali dinanzi alla legge e hanno diritto, senza alcuna
+discriminazione, ad una eguale tutela da parte della legge. A questo riguardo, la
+legge deve proibire qualsiasi discriminazione e garantire a tutti gli individui una
+tutela eguale ed effettiva contro ogni discriminazione, sia essa fondata sulla razza, il
+colore, il sesso, la lingua, la religione, l’opinione politica o qualsiasi altra opinione,
 l’origine nazionale o sociale, la condizione economica, la nascita o qualsiasi altra
 condizione.
 Art. 27
@@ -498,11 +487,9 @@ debbono essere persone di alta levatura morale e di riconosciuta competenza nel
 campo dei diritti dell’uomo.
 Sarà tenuto conto dell’opportunità che facciano parte del Comitato alcune persone
 aventi esperienza giuridica.
-3.
+3. I membri del Comitato sono eletti e ricoprono la loro carica a titolo individuale.
 
 10
-
-I membri del Comitato sono eletti e ricoprono la loro carica a titolo individuale.
 
 Diritti civili e politici
 
@@ -512,32 +499,29 @@ Art. 29
 1. I membri del Comitato sono eletti a scrutinio segreto fra una lista di persone che
 posseggano le qualità stabilite all’articolo 28, e che siano state designate a tal fine
 dagli Stati parti del presente Patto.
-2. Ogni Stato parte del presente Patto può designare non più di due persone. Queste persone devono essere cittadini dello Stato che le designa.
-3.
-
-La stessa persona può essere designata più di una volta.
-
+2. Ogni Stato parte del presente Patto può designare non più di due persone. Queste
+persone devono essere cittadini dello Stato che le designa.
+3. La stessa persona può essere designata più di una volta.
 Art. 30
-1. La prima elezione si svolgerà entro sei mesi a partire dalla data di entrata in vigore del presente Patto.
-2. Almeno quattro mesi prima della data di ciascuna elezione al Comitato, salvo
-che si tratti di elezione per colmare una vacanza dichiarata in conformità all’articolo
-34, il Segretario generale delle Nazioni Unite invita per iscritto gli Stati parti del
-presente Patto a designare, nel termine di tre mesi, i candidati da essi proposti come
-membri del Comitato.
+1. La prima elezione si svolgerà entro sei mesi a partire dalla data di entrata in
+vigore del presente Patto.
+2. Almeno quattro mesi prima della data di ciascuna elezione al Comitato, salvo che
+si tratti di elezione per colmare una vacanza dichiarata in conformità all’articolo 34,
+il Segretario generale delle Nazioni Unite invita per iscritto gli Stati parti del presente Patto a designare, nel termine di tre mesi, i candidati da essi proposti come membri del Comitato.
 3. Il Segretario generale delle Nazioni Unite compila una lista in ordine alfabetico
 di tutte le persone così designate, facendo menzione degli Stati parti che le hanno
 designate, e la comunica agli Stati parti del presente Patto almeno un mese prima
 della data di ogni elezione.
-4. L’elezione dei membri del Comitato ha luogo nel corso di una riunione degli
-Stati parti dei presente Patto convocata dal Segretario generale delle Nazioni Unite
-presso la sede dell’Organizzazione. In tale riunione, per la quale il quorum è costituito dai due terzi degli Stati parti del presente Patto, sono eletti membri del Comitato i candidati che ottengano il maggior numero di voti e la maggioranza assoluta dei
-voti dei rappresentanti degli Stati parti presenti e votanti.
+4. L’elezione dei membri del Comitato ha luogo nel corso di una riunione degli Stati
+parti dei presente Patto convocata dal Segretario generale delle Nazioni Unite presso
+la sede dell’Organizzazione. In tale riunione, per la quale il quorum è costituito dai
+due terzi degli Stati parti del presente Patto, sono eletti membri del Comitato i candidati che ottengano il maggior numero di voti e la maggioranza assoluta dei voti dei
+rappresentanti degli Stati parti presenti e votanti.
 Art. 31
-1.
-
-Il Comitato non può comprendere più di un cittadino dello stesso Stato.
-
-2. Nell’elezione del Comitato, deve tenersi conto di un’equa ripartizione geografica dei seggi, e della rappresentanza sia delle diverse forme di civiltà sia dei principali sistemi giuridici.
+1. Il Comitato non può comprendere più di un cittadino dello stesso Stato.
+2. Nell’elezione del Comitato, deve tenersi conto di un’equa ripartizione geografica
+dei seggi, e della rappresentanza sia delle diverse forme di civiltà sia dei principali
+sistemi giuridici.
 Art. 32
 1. I membri del Comitato sono eletti per un periodo di quattro anni. Se vengono
 nuovamente designati sono rieleggibili. Tuttavia, il mandato di nove membri eletti
@@ -554,19 +538,18 @@ degli articoli precedenti di questa parte del Patto.
 Diritti dell’uomo e libertà fondamentali
 
 Art. 33
-1. Se, a giudizio unanime degli altri membri, un membro del Comitato abbia
-cessato di esercitare le sue funzioni per qualsiasi causa diversa da un’assenza di
-carattere temporaneo, il Presidente del Comitato ne informa il Segretario generale
-delle Nazioni Unite, il quale dichiara vacante il seggio occupato da detto membro.
+1. Se, a giudizio unanime degli altri membri, un membro del Comitato abbia cessato
+di esercitare le sue funzioni per qualsiasi causa diversa da un’assenza di carattere
+temporaneo, il Presidente del Comitato ne informa il Segretario generale delle
+Nazioni Unite, il quale dichiara vacante il seggio occupato da detto membro.
 2. In caso di morte o di dimissione di un membro del Comitato, il Presidente ne
 informa immediatamente il Segretario generale delle Nazioni Unite, il quale dichiara
 vacante il seggio a partire dalla data della morte o dalla data in cui avranno effetto le
 dimissioni.
 Art. 34
-1. Quando una vacanza viene dichiarata in conformità all’articolo 33, e se il mandato del membro da sostituire non deve aver fine entro i sei mesi successivi alla
-dichiarazione di vacanza, il Segretario generale delle Nazioni Unite ne avverte gli
-Stati parti del presente Patto, i quali possono entro due mesi designare dei candidati,
-in conformità all’articolo 29, per ricoprire il seggio vacante.
+1. Quando una vacanza viene dichiarata in conformità all’articolo 33, e se il mandato del membro da sostituire non deve aver fine entro i sei mesi successivi alla dichiarazione di vacanza, il Segretario generale delle Nazioni Unite ne avverte gli Stati
+parti del presente Patto, i quali possono entro due mesi designare dei candidati, in
+conformità all’articolo 29, per ricoprire il seggio vacante.
 2. Il Segretario generale delle Nazioni Unite compila una lista in ordine alfabetico
 delle persone così designate e la comunica agli Stati parti del presente Patto.
 L’elezione per ricoprire il seggio vacante si svolge quindi in conformità alle disposizioni pertinenti della presente parte del Patto.
@@ -616,7 +599,8 @@ che essi avranno adottate per dare attuazione ai diritti riconosciuti nel presen
 nonché sui progressi compiuti nel godimento di tali diritti:
 a)
 
-entro un anno dall’entrata in vigore del presente Patto rispetto a ciascuno degli Stati parti;
+entro un anno dall’entrata in vigore del presente Patto rispetto a ciascuno
+degli Stati parti;
 
 b)
 
@@ -637,7 +621,8 @@ circa qualsiasi osservazione fatta ai sensi del paragrafo 4 del presente articol
 Art. 41
 1. Ogni Stato parte del presente Patto può dichiarare in qualsiasi momento, in base
 al presente articolo, di riconoscere la competenza del Comitato a ricevere ed esaminare comunicazioni, nelle quali uno Stato parte pretenda che un altro Stato parte non
-adempie agli obblighi derivanti dal presente Patto. Le comunicazioni di cui al presente articolo possono essere ricevute ed esaminate soltanto se provenienti da uno
+adempie agli obblighi derivanti dal presente Patto. Le comunicazioni di cui al
+presente articolo possono essere ricevute ed esaminate soltanto se provenienti da uno
 Stato parte che abbia dichiarato di riconoscere, per quanto lo concerne, la competen13
 
 0.103.2
@@ -649,10 +634,13 @@ uno Stato parte che non abbia fatto tale dichiarazione. Alle comunicazioni ricev
 in conformità al presente articolo si applica la procedura seguente:
 a)
 
-se uno Stato parte del presente Patto ritiene che un altro Stato parte non applica le disposizioni del presente Patto, esso può richiamare sulla questione,
-mediante comunicazione scritta, l’attenzione di tale Stato. Entro tre mesi dalla data di ricezione della comunicazione, lo Stato destinatario fa pervenire
-allo Stato che gli ha inviato la comunicazione delle spiegazioni o altre dichiarazioni scritte intese a chiarire la questione, che dovrebbero includere,
-purché ciò sia possibile e pertinente, riferimenti alle procedure e ai ricorsi interni già utilizzati, o tuttora pendenti ovvero ancora esperibili;
+se uno Stato parte del presente Patto ritiene che un altro Stato parte non
+applica le disposizioni del presente Patto, esso può richiamare sulla questione, mediante comunicazione scritta, l’attenzione di tale Stato. Entro tre mesi
+dalla data di ricezione della comunicazione, lo Stato destinatario fa pervenire
+allo Stato che gli ha inviato la comunicazione delle spiegazioni o altre
+dichiarazioni scritte intese a chiarire la questione, che dovrebbero includere,
+purché ciò sia possibile e pertinente, riferimenti alle procedure e ai ricorsi
+interni già utilizzati, o tuttora pendenti ovvero ancora esperibili;
 
 b)
 
@@ -685,7 +673,8 @@ interessati, di cui alla lettera b), di fornire qualsiasi informazione pertinent
 
 g)
 
-gli Stati parti interessati, di cui alla lettera b), hanno diritto di farsi rappresentare quando la questione viene esaminata dal Comitato e di presentare osservazioni oralmente o per iscritto, o in entrambe le forme;
+gli Stati parti interessati, di cui alla lettera b), hanno diritto di farsi rappresentare quando la questione viene esaminata dal Comitato e di presentare
+osservazioni oralmente o per iscritto, o in entrambe le forme;
 
 h)
 
@@ -706,8 +695,8 @@ Diritti civili e politici
 
 0.103.2
 
-2. Le disposizioni del presente articolo entrano in vigore quando dieci Stati parti
-dei presente Patto avranno fatto la dichiarazione prevista al paragrafo 1 del presente
+2. Le disposizioni del presente articolo entrano in vigore quando dieci Stati parti dei
+presente Patto avranno fatto la dichiarazione prevista al paragrafo 1 del presente
 articolo. Detta dichiarazione sarà depositata dagli Stati parti presso il Segretario
 generale delle Nazioni Unite, che ne trasmetterà copia agli altri Stati parte. Una
 dichiarazione potrà essere ritirata in qualsiasi momento mediante notifica diretta al
@@ -720,10 +709,12 @@ Art. 42
 1. a)
 
 Se una questione deferita al Comitato in conformità all’articolo 41 non viene
-risolta in modo soddisfacente per gli Stati parte interessati, il Comitato, previo consenso degli Stati parti interessati, può designare una Commissione di
-conciliazione ad hoc (indicata da qui innanzi come «la Commissione»). La
-Commissione mette i suoi buoni uffici a disposizione degli Stati parti interessati, allo scopo di giungere ad una soluzione amichevole della questione,
-basata sul rispetto del presente Patto;
+risolta in modo soddisfacente per gli Stati parte interessati, il Comitato,
+previo consenso degli Stati parti interessati, può designare una Commissione
+di conciliazione ad hoc (indicata da qui innanzi come «la Commissione»).
+La Commissione mette i suoi buoni uffici a disposizione degli Stati parti
+interessati, allo scopo di giungere ad una soluzione amichevole della
+questione, basata sul rispetto del presente Patto;
 
 b)
 
@@ -738,17 +729,16 @@ due terzi.
 devono essere cittadini né degli Stati parti interessati, né di uno Stato che non sia
 parte del presente Patto, né di uno Stato parte che non abbia fatto la dichiarazione
 prevista all’articolo 41.
-3.
-
-La Commissione elegge il suo Presidente e adotta il suo regolamento interno.
-
-4. Le riunioni della Commissione si tengono normalmente nella Sede delle Nazioni Unite ovvero nell’Ufficio delle Nazioni Unite a Ginevra. Tuttavia, esse possono
+3. La Commissione elegge il suo Presidente e adotta il suo regolamento interno.
+4. Le riunioni della Commissione si tengono normalmente nella Sede delle Nazioni
+Unite ovvero nell’Ufficio delle Nazioni Unite a Ginevra. Tuttavia, esse possono
 svolgersi in qualsiasi altro luogo appropriato che può essere stabilito dalla Commissione previa consultazione con il Segretario generale delle Nazioni Unite e con gli
 Stati parti interessati.
-5. Il segretariato previsto all’articolo 36 presta i suoi servigi anche alle commissioni nominate in base al presente articolo.
-6. Le informazioni ricevute e vagliate dal Comitato, sono messe a disposizione
-della Commissione, e la Commissione può chiedere agli Stati parti interessati di
-fornirle ogni altra informazione pertinente.
+5. Il segretariato previsto all’articolo 36 presta i suoi servigi anche alle commissioni
+nominate in base al presente articolo.
+6. Le informazioni ricevute e vagliate dal Comitato, sono messe a disposizione della
+Commissione, e la Commissione può chiedere agli Stati parti interessati di fornirle
+ogni altra informazione pertinente.
 7. Dopo un completo esame della questione, ma in ogni caso entro un termine
 massimo di dodici mesi dal momento in cui ne è stata investita, la Commissione
 presenta un rapporto al Presidente del Comitato, perché sia trasmesso agli Stati parti
@@ -761,7 +751,8 @@ Diritti dell’uomo e libertà fondamentali
 
 a)
 
-se la Commissione non è in grado di completare l’esame della questione entro i dodici mesi, essa si limita ad esporre brevemente nel suo rapporto a
+se la Commissione non è in grado di completare l’esame della questione
+entro i dodici mesi, essa si limita ad esporre brevemente nel suo rapporto a
 qual punto si trovi l’esame della questione medesima;
 
 b)
@@ -774,8 +765,8 @@ c)
 
 se non si è giunti ad una soluzione ai sensi della lettera b), la Commissione
 espone nel suo rapporto i propri accertamenti su tutti i punti di fatto relativi
-alla questione dibattuta fra gli Stati parti interessati, nonché le proprie considerazioni circa la possibilità di una soluzione amichevole dell’affare. Il rapporto comprende pure le osservazioni scritte e un verbale delle osservazioni
-orali presentate dagli Stati parte interessati;
+alla questione dibattuta fra gli Stati parti interessati, nonché le proprie considerazioni circa la possibilità di una soluzione amichevole dell’affare. Il
+rapporto comprende pure le osservazioni scritte e un verbale delle osservazioni orali presentate dagli Stati parte interessati;
 
 d)
 
@@ -833,8 +824,8 @@ Patto.
 presso il Segretario generale delle Nazioni Unite.
 3. Il presente Patto sarà aperto all’adesione di qualsiasi Stato fra quelli indicati al
 paragrafo 1 del presente articolo.
-4. L’adesione sarà effettuata mediante deposito di uno strumento di adesione
-presso il Segretario generale delle Nazioni Unite.
+4. L’adesione sarà effettuata mediante deposito di uno strumento di adesione presso
+il Segretario generale delle Nazioni Unite.
 5. Il Segretario generale delle Nazioni Unite informerà tutti gli Stati che abbiano
 firmato il presente Patto, o che vi abbiano aderito, dei deposito di ogni strumento di
 ratifica o di adesione.
@@ -859,7 +850,8 @@ Stato, dei suo strumento di ratifica o di adesione.
 Art. 50
 Le disposizioni del presente Patto si applicano, senza limitazione o eccezione alcuna, a tutte le unità costitutive degli Stati federali.
 Art. 51
-1. Ogni Stato parte del presente Patto potrà proporre un emendamento e depositarne il testo presso il Segretariato generale delle Nazioni Unite. Il Segretario generale
+1. Ogni Stato parte del presente Patto potrà proporre un emendamento e depositarne
+il testo presso il Segretariato generale delle Nazioni Unite. Il Segretario generale
 comunicherà quindi le proposte di emendamento agli Stati parte dei presente Patto,
 chiedendo loro di informarlo se sono favorevoli alla convocazione di una conferenza
 degli Stati parte per esaminare dette proposte e metterle ai voti. Se almeno un terzo
@@ -887,7 +879,8 @@ delle firme apposte al presente Patto e degli strumenti di ratifica e di adesion
 b)
 
 della data in cui il presente Patto entrerà in vigore, in conformità all’articolo
-49, e della data in cui entreranno in vigore gli emendamenti ai sensi dell’articolo 51.
+49, e della data in cui entreranno in vigore gli emendamenti ai sensi
+dell’articolo 51.
 
 Diritti civili e politici
 
@@ -906,7 +899,7 @@ presente Patto a tutti gli Stati indicati all’articolo 48.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione del patto internazionale il 5 novembre 2003
+Campo d’applicazione del patto internazionale il 23 gennaio 2004
 Stati partecipanti
 
 Ratifica
@@ -944,18 +937,16 @@ Ciad
 Cile*
 Cina
 Macao*
-Cipro
+Cipro**
 Colombia
 Congo (Brazzaville)*
 Congo (Kinshasa)
 Corea (Sud)*
 Costa Rica
 Croazia*
-Côte d'Ivoire
-Danimarca*
+Côte d’Ivoire
+Danimarca**
 Dominica
-Ecuador*
-Egitto
 
 24 gennaio
 4 ottobre
@@ -1084,8 +1075,6 @@ Egitto
 26 marzo
 6 gennaio
 17 giugno
-6 marzo
-14 gennaio
 
 1999
 1969
@@ -1098,8 +1087,6 @@ Egitto
 1992 A
 1972
 1993 A
-1969
-1982
 
 20 dicembre
 23 marzo
@@ -1112,8 +1099,6 @@ Egitto
 26 giugno
 23 marzo
 17 settembre
-23 marzo
-14 aprile
 
 1999
 1976
@@ -1126,8 +1111,6 @@ Egitto
 1992
 1976
 1993
-1976
-1982
 
 20
 
@@ -1144,13 +1127,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ecuador*
+Egitto
 El Salvador
 Eritrea
 Estonia
 Etiopia
 Filippine*
 Finlandia*
-Francia*
+Francia* *
 Gabon
 Gambia*
 Georgia
@@ -1172,9 +1157,8 @@ India*
 Iran
 Iraq
 Islanda*
-Isole Salomone
 Israele*
-Italia*
+Italia* *
 Kenya
 Kirghizistan
 Kuwait*
@@ -1184,11 +1168,9 @@ Libano
 Libia
 Liechtenstein*
 Lituania
-Lussemburgo*
-Macedonia
-Madagascar
-Malawi
 
+6 marzo
+14 gennaio
 30 novembre
 22 gennaio
 21 ottobre
@@ -1217,7 +1199,6 @@ Malawi
 24 giugno
 25 gennaio
 22 agosto
-17 marzo
 3 ottobre
 15 settembre
 1° maggio
@@ -1229,13 +1210,11 @@ Malawi
 15 maggio
 10 dicembre
 20 novembre
-18 agosto
-18 gennaio
-21 giugno
-22 dicembre
 
 Entrata in vigore
 
+1969
+1982
 1979
 2002 A
 1991 A
@@ -1264,7 +1243,6 @@ Entrata in vigore
 1975
 1971
 1979
-1982 S
 1991
 1978
 1972 A
@@ -1276,11 +1254,9 @@ Entrata in vigore
 1970 A
 1998 A
 1991 A
-1983
-1994 S
-1971
-1993 A
 
+23 marzo
+14 aprile
 29 febbraio
 22 aprile
 21 gennaio
@@ -1309,7 +1285,6 @@ Entrata in vigore
 23 marzo
 23 marzo
 22 novembre
-7 luglio
 3 gennaio
 15 dicembre
 23 marzo
@@ -1321,11 +1296,9 @@ Entrata in vigore
 23 marzo
 10 marzo
 20 febbraio
-18 novembre
-17 settembre
-23 marzo
-22 marzo
 
+1976
+1982
 1980
 2002
 1992
@@ -1354,7 +1327,6 @@ Entrata in vigore
 1976
 1976
 1979
-1978
 1992
 1978
 1976
@@ -1366,10 +1338,7 @@ Entrata in vigore
 1976
 1999
 1992
-1983
-1991
-1976
-1994
+
 21
 
 0.103.2
@@ -1383,6 +1352,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lussemburgo*
+Macedonia
+Madagascar
+Malawi
 Mali
 Malta*
 Marocco
@@ -1405,8 +1378,8 @@ Paesi Bassi*
 Antille olandesi
 Perù*
 Polonia*
-Portogallo*
-Regno Unito*
+Portogallo* *
+Regno Unito**
 Bermuda*
 Gibilterra*
 Guernesey*
@@ -1417,17 +1390,17 @@ Isole Turche e Caicos*
 Isole Vergini britanniche*
 Jersey*
 Montserrat*
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)*
 gruppo Pitcairn (Ducie,
 Oeno, Henderson e
 Pitcairn)*
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
 
+18 agosto
+18 gennaio
+21 giugno
+22 dicembre
 16 luglio
 13 settembre
 3 maggio
@@ -1463,6 +1436,10 @@ Romania
 20 maggio
 20 maggio
 
+1983
+1994 S
+1971
+1993 A
 1974 A
 1990 A
 1979
@@ -1498,6 +1475,10 @@ Romania
 1976
 1976
 
+18 novembre
+17 settembre
+23 marzo
+22 marzo
 23 marzo
 13 dicembre
 3 agosto
@@ -1533,6 +1514,10 @@ Romania
 20 agosto
 20 agosto
 
+1983
+1991
+1976
+1994
 1976
 1990
 1979
@@ -1577,27 +1562,11 @@ Romania
 1976
 
 20 maggio
-8 maggio
-22 febbraio
-4 gennaio
-9 dicembre
 
 1976
-1981 A
-1993 S
-1978 A
-1974
 
 20 agosto
-8 agosto
-1° gennaio
-4 aprile
-23 marzo
 
-1976
-1981
-1993
-1978
 1976
 
 22
@@ -1615,6 +1584,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Rep. Centrafricana
+Repubblica Ceca
+Repubblica Dominicana
+Romania
 Ruanda
 Russia*
 Saint Vincent e Grenadine
@@ -1638,9 +1611,11 @@ Svizzera*
 Tagikistan
 Tanzania
 Thailandia*
+Timor Orientale
 Togo
 Trinidad e Tobago*
 Tunisia*
+Turchia*
 Turkmenistan
 Ucraina*
 Uganda
@@ -1650,9 +1625,11 @@ Uzbekistan
 Venezuela*
 Vietnam*
 Yemen*
-Zambia
-Zimbabwe*
 
+8 maggio
+22 febbraio
+4 gennaio
+9 dicembre
 16 aprile
 16 ottobre
 9 novembre
@@ -1676,9 +1653,11 @@ Zimbabwe*
 4 gennaio
 11 giugno
 29 ottobre
+18 settembre
 24 maggio
 21 dicembre
 18 marzo
+23 marzo
 1° maggio
 12 novembre
 21 giugno
@@ -1688,13 +1667,13 @@ Zimbabwe*
 10 maggio
 24 settembre
 9 febbraio
-10 aprile
-13 maggio
-
-*
 
 Entrata in vigore
 
+1981 A
+1993 S
+1978 A
+1974
 1975 A
 1973
 1981 A
@@ -1718,9 +1697,11 @@ Entrata in vigore
 1999 A
 1976 A
 1996 A
+2003 A
 1984 A
 1978 A
 1969
+2003
 1997 A
 1973
 1995 A
@@ -1730,9 +1711,11 @@ Entrata in vigore
 1978
 1982 A
 1987 A
-1984 A
-1991 A
 
+8 agosto
+1° gennaio
+4 aprile
+23 marzo
 23 marzo
 23 marzo
 9 febbraio
@@ -1756,9 +1739,11 @@ Entrata in vigore
 4 aprile
 11 settembre
 29 gennaio
+18 dicembre
 24 agosto
 21 marzo
 23 marzo
+23 dicembre
 1° agosto
 23 marzo
 21 settembre
@@ -1768,9 +1753,11 @@ Entrata in vigore
 10 agosto
 24 dicembre
 9 maggio
-10 luglio
-13 agosto
 
+1981
+1993
+1978
+1976
 1976
 1976
 1982
@@ -1794,9 +1781,11 @@ Entrata in vigore
 1999
 1976
 1997
+2003
 1984
 1979
 1976
+2003
 1997
 1976
 1995
@@ -1806,20 +1795,46 @@ Entrata in vigore
 1978
 1982
 1987
-1984
-1991
-
-Le riserve, dichiarazioni , ad eccezione di quelle della Svizzera, e obiezioni non sono
-pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet
-dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ o ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
 
 23
 
 0.103.2
 
 Diritti dell’uomo e libertà fondamentali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe*
+
+10 aprile
+13 maggio
+
+*
+**
+
+Entrata in vigore
+
+1984 A
+1991 A
+
+10 luglio
+13 agosto
+
+1984
+1991
+
+Riserve e dichiarazioni vedi qui appresso
+Obiezioni vedi qui appresso
+Le Riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi francesi e inglesi si potevano consultare sul Sito Internet della
+Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere alla Direzione del
+diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
@@ -1845,15 +1860,6 @@ un’accusa in materia penale e che, in conformità delle leggi cantonali, si sv
 dinanzi ad una autorità amministrativa. Il principio della pubblicità della pronuncia
 della sentenza sarà applicato senza pregiudizio delle disposizioni delle leggi cantonali di procedura civile e penale che prevedano che la sentenza non venga resa in
 pubblica udienza, ma comunicata alle parti per scritto.
-La garanzia di un processo equo, per ciò che riguarda le contestazioni relative a
-diritti e obblighi di carattere civile, tende unicamente ad assicurare un controllo
-giudiziario finale degli atti e delle decisioni della pubblica autorità che riguardino
-detti obblighi e diritti. Per «controllo giudiziario finale» è da intendersi un controllo
-giudiziario limitato all’applicazione della legge, alla stregua di un controllo cassatorio.
-Articolo 14 paragrafo 5
-12 riservata la legislazione federale in materia di organizzazione giudiziaria sul
-piano penale, che prevede un’eccezione al diritto di fare esaminare da una giurisdizione superiore la dichiarazione di colpevolezza o di condanna, quando l’interessato sia stato giudicato in prima istanza dalla più alta giurisdizione.
-
 6
 
 24
@@ -1864,6 +1870,14 @@ Diritti civili e politici
 
 0.103.2
 
+La garanzia di un processo equo, per ciò che riguarda le contestazioni relative a
+diritti e obblighi di carattere civile, tende unicamente ad assicurare un controllo
+giudiziario finale degli atti e delle decisioni della pubblica autorità che riguardino
+detti obblighi e diritti. Per «controllo giudiziario finale» è da intendersi un controllo
+giudiziario limitato all’applicazione della legge, alla stregua di un controllo cassatorio.
+Articolo 14 paragrafo 5
+12 riservata la legislazione federale in materia di organizzazione giudiziaria sul
+piano penale, che prevede un’eccezione al diritto di fare esaminare da una giurisdizione superiore la dichiarazione di colpevolezza o di condanna, quando l’interessato sia stato giudicato in prima istanza dalla più alta giurisdizione.
 Articolo 20
 La Svizzera si riserva il diritto di non adottare nuovi provvedimenti intesi a proibire
 la propaganda a favore della guerra, proscritta dall’articolo 20 paragrafo 1.
