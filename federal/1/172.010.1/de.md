@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020101-de-pdf-a.pdf"
+version: "2002-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 11. Dezember 2001)
+vom 25. November 1998 (Stand am 25. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -817,8 +817,8 @@ vom 28. Juni 2000 (SR 172.212.1), Art. 13 der V über die Pflege des schweizeris
 Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11), Art. 12 Abs. 2 der
 Nachrichtendienstverordnung vom 4. Dez. 2000 (SR 510.291), Ziff. II der V vom 4. Dez.
 2000 (AS 2001 265), Art. 33 Ziff. 1 der Organisationsverordnung für das Eidgenössische
-Finanzdepartement vom 11. Dez. 2000 (SR 172.215.1) und Art. 13 Ziff. 1 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001, in Kraft
-seit 1. Jan. 2002 (SR 812.216).
+Finanzdepartement vom 11. Dez. 2000 (SR 172.215.1), Art. 13 Ziff. 1 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (SR 812.216),
+Ziff. II der V vom 10. April 2002 (AS 2002 1155) und 1. Mai 2002 (AS 2002 1453).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -854,6 +854,10 @@ Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
 Direzione dello sviluppo e della cooperazione
 Direcziun per svilup e cooperaziun
+Direktion für Ressourcen und Aussennetz
+Direction des ressources et du réseau extérieur
+Direzione delle risorse et della rete esterna
+Direczium per resursas e rait exteriura
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Präsenz Schweiz
 Présence Suisse
@@ -907,14 +911,15 @@ Bundesamt für Militärversicherung
 Office fédéral de l’assurance militaire
 Ufficio federale dell’assicurazione militare
 Uffizi federal d’assicuranza militara
-Gruppe für Wissenschaft und Forschung
-Groupement de la science et de la recherche
+
 16
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
+Gruppe für Wissenschaft und Forschung
+Groupement de la science et de la recherche
 Aggruppamento per la scienza e la ricerca
 Gruppa per scienza e perscrutaziun
 Bundesamt für Bildung und Wissenschaft
@@ -952,17 +957,24 @@ Institut fédéral pour l’aménagement, l’épuration et la protection des ea
 Istituto federale per l’approvvigionamento, la depurazione e la protezione delle
 acque
 Institut federal per provediment, serenaziun e protecziun da las auas
-Swissmedic, Schweizerisches Heilmittelinstitut
-Swissmedic, Institut suisse des produits thérapeutiques
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-Swissmedic, Institut svizzer per products terapeutics
-Swissmedic, Swiss Agency for Therapeutic Products
 
 17
 
 172.010.1
 
 Organisation der Bundesverwaltung
+
+Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+Swissmedic, Swiss Agency for Therapeutic Products
+
+18
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 
 Eidgenössisches Justiz-und Polizeidepartement
 Département fédéral de justice et police
@@ -1006,9 +1018,8 @@ Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
 Istituto svizzero di diritto comparato
 Institut svizzer da dretg cumparativ
-18
 
-Regierungs- und Verwaltungsorganisationsverordnung
+19
 
 172.010.1
 
@@ -1017,11 +1028,13 @@ Institut fédéral de la Propriété Intellectuelle
 Istituto federale della proprietà intellettuale
 Institut federal da proprietad intellectuala
 
-19
-
-172.010.1
+20
 
 Organisation der Bundesverwaltung
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 
 Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 Département fédéral de la défense, de la protection de la population
@@ -1034,10 +1047,10 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
-Bundesamt für Landestopographie
-Office fédéral de la topographie
-Ufficio federale di topografia
-Uffizi federal da topografia
+Direktion für Sicherheitspolitik
+Direction de la politique de sécurité
+Direzione della politica di sicurezza
+Direcziun da la politica da securezza
 Oberauditorat
 Office de l’auditeur en chef
 Ufficio dell’uditore in capo
@@ -1066,11 +1079,11 @@ Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
 Gruppo operazioni di Stato maggiore generale
 Gruppa d’operaziuns dal stab general
-20
-
-Regierungs- und Verwaltungsorganisationsverordnung
+21
 
 172.010.1
+
+Organisation der Bundesverwaltung
 
 Untergruppe Logistik des Generalstabes
 Groupe de la logistique de l’état-major général
@@ -1114,11 +1127,11 @@ Commandement du Corps des gardes-fortifications
 Comando del Corpo della guardia delle fortificazioni
 Commando dal corp da guardiafortezzas
 
-21
+22
+
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 Untergruppe Lehrpersonal des Heeres
 Groupe du personnel enseignant des Forces terrestres
@@ -1156,6 +1169,13 @@ Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
 Ufficio federale degli esercizi delle Forze aeree
 Uffizi federal per manaschis d’aviatica militara
+
+23
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 Gruppe Rüstung
 Groupement de l’armement
 Aggruppamento dell’armamento
@@ -1163,13 +1183,6 @@ Gruppa d’armament
 Zentralverwaltung der Gruppe Rüstung
 Administration centrale du groupement de l’armement
 Amministrazione centrale dell’aggruppamento dell’armamento
-
-22
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 Administraziun centrala da la gruppa d’armament
 Bundesamt für Luftwaffen- und Führungssysteme
 Office fédéral des systèmes d’armes des Forces aériennes et des systèmes de
@@ -1184,14 +1197,18 @@ Bundesamt für Armeematerial und Bauten
 Office fédéral du matériel d’armée et des constructions
 Ufficio federale del materiale dell’esercito e delle costruzioni
 Uffizi federal per material d’armada ed edifizis
+Bundesamt für Landestopographie
+Office fédéral de la topographie
+Ufficio federale di topografia
+Uffizi federal da topografia
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Keine
 
-23
+24
+
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 Eidgenössisches Finanzdepartement
 Département fédéral des finances
@@ -1235,9 +1252,7 @@ Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
 Regia federale degli alcool
 Administraziun federala d’alcohol
-24
-
-Regierungs- und Verwaltungsorganisationsverordnung
+25
 
 172.010.1
 
@@ -1250,11 +1265,13 @@ Commission fédérale des banques
 Commissione federale delle banche
 Cumissiun federala da bancas
 
-25
-
-172.010.1
+26
 
 Organisation der Bundesverwaltung
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 
 Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
@@ -1299,11 +1316,11 @@ Commission de la concurrence
 Commissione della concorrenza
 Cummissiun da concurrenza
 
-26
-
-Regierungs- und Verwaltungsorganisationsverordnung
+27
 
 172.010.1
+
+Organisation der Bundesverwaltung
 
 Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation
@@ -1349,11 +1366,11 @@ Bundesamt für Raumentwicklung
 Office fédéral du développement territorial
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
-27
+28
+
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Büro für Flugunfalluntersuchungen und Büro für Eisenbahnunfalluntersuchungen
@@ -1377,4 +1394,10 @@ Commission d’arbitrage dans le domaine des chemins de fer
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
 
-28
+29
+
+172.010.1
+
+30
+
+Organisation der Bundesverwaltung
