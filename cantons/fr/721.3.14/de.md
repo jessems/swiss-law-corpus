@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.14"
 title: "Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/30976/de"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/30978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6408"
 format: "pdf"
 ---
@@ -38,24 +38,33 @@ Auf Antrag der Direktion des Innern und der Landwirtschaft,
 beschliesst:
 Art. 1
 1 Das Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und
-Villarbeney, das innerhalb des Perimeters des am 23. Januar 2002 vom
+Villarbeney, das innerhalb des Perimeters des am 23. Januar 2002 vom Amt
+für Wald, Wild und Fischerei erstellten Plans im Massstab 1:7000 liegt,
+wird zum Totalreservat En Biffé erklärt.
 
 1
 
 721.3.14
-Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:7000
-liegt, wird zum Totalreservat En Biffé erklärt.
 2 Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung
+
 und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
-3 Der am 7. März 2002 zwischen den betroffenen Waldeigentümern und
-der Direktion des Innern und der Landwirtschaft 1) abgeschlossene
+3 Der am 7. März 2002 zwischen den betroffenen Waldeigentümern und der
+
+Direktion des Innern und der
 Dienstbarkeitsvertrag wird genehmigt.
+
+Landwirtschaft 1)
+
+abgeschlossene
+
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 2
 1 Innerhalb des Reservats sind sämtliche waldbaulichen Eingriffe und die
+
 Erstellung von jeglichen Bauten und Anlagen verboten.
 2 Folgende Eingriffe und Tätigkeiten sind jedoch weiterhin möglich:
+
 a) Eingriffe zum Schutz der Bevölkerung und der unterhalb des Waldes
 gelegenen Häuser und Einrichtungen gegen Steinschlag, Felssturz und
 Rutschungen;
@@ -69,8 +78,8 @@ ihrer Sicherheit;
 e) Pflegemassnahmen in artenreichen Bestandeslücken, die im
 Einverständnis mit dem Büro für Natur- und Landschaftsschutz
 festgelegt werden;
-f) das Schlagen von Brennholz für den Bedarf der Hütten auf den
-Artikeln 24 und 56a des Grundbuchs von Villarbeney;
+f) das Schlagen von Brennholz für den Bedarf der Hütten auf den Artikeln
+24 und 56a des Grundbuchs von Villarbeney;
 g) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern
 unter Vorbehalt der einschlägigen Gesetzgebung.
 Art. 3

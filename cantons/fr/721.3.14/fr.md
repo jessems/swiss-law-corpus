@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.14"
 title: "Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/30976/fr"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/30978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6408"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Considérant :
 La forêt En Biffé, sur le territoire des communes de Botterens, Châtel-surMontsalvens et Villarbeney, présente par la diversité et la rareté de ses
 espèces végétales une grande valeur écologique.
 Une convention de servitude pour une durée de cinquante ans a été signée
-entre les propriétaires de la forêt en question et la Direction de l’intérieur
-et de l’agriculture.
+entre les propriétaires de la forêt en question et la Direction de l’intérieur et
+de l’agriculture.
 Sur la proposition de la Direction de l’intérieur et de l’agriculture,
 
 Arrête :
@@ -40,12 +40,11 @@ Art. 1
 communes de Botterens, Châtel-sur-Montsalvens et Villarbeney compris
 dans le périmètre figurant sur le plan au 1:7000 établi, le 23 janvier 2002,
 par le Service des forêts et de la faune.
+2 Le plan du périmètre fait partie intégrante de la présente ordonnance et
+peut être consulté auprès du Service des forêts et de la faune.
 1
 
 721.3.14
-2 Le plan du périmètre fait partie intégrante de la présente ordonnance et
-
-peut être consulté auprès du Service des forêts et de la faune.
 3 La convention de servitude du 7 mars 2002, passée entre les propriétaires
 
 de la forêt en question et la Direction de l’intérieur et de l’agriculture 1), est
@@ -61,8 +60,8 @@ habitations et les installations sises en aval, contre les chutes de pierres
 ou de blocs, les éboulements rocheux et les glissements de terrain ;
 b) les interventions dans le secteur du glissement de Villarbeney visant à
 assainir ou à atténuer le glissement de terrain ;
-c) les interventions sylvicoles visant à convertir les peuplements
-artificiels (plantations) en une forêt en station ;
+c) les interventions sylvicoles visant à convertir les peuplements artificiels
+(plantations) en une forêt en station ;
 d) les interventions sylvicoles le long des chemins de randonnée pédestre
 visant à assurer leur sécurité ;
 e) les mesures d’entretien des clairières riches en espèces, définies en
