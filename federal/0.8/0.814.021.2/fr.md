@@ -4,25 +4,24 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "1996-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/19961215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-19961215-fr-pdf-a.pdf"
+version: "2004-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20040614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20040614-fr-pdf-a.pdf"
 format: "pdf"
 ---
+
+0.814.021.2
 
 Texte original
 
 Amendement au Protocole de Montréal
 relatif à des substances qui appauvrissent
 la couche d’ozone
-
-0.814.021.2
-
 Adopté à la quatrième réunion des Parties à Copenhague, le 25 novembre 1992
 Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 10 septembre 2002)
+(Etat le 24 août 2004)
 
 Art. 1
 
@@ -102,16 +101,15 @@ présent article.
 5. Pendant la période de douze mois commençant le 1er janvier 2020 et, ensuite,
 pendant chaque période de douze mois, chacune des Parties veille à ce que son niveau calculé de consommation des substances réglementées du Groupe I de
 l’annexe C n’excède pas annuellement zéro virgule cinq pour cent de la somme visée au par. 1 du présent article.
-6. Pendant la période de douze mois commençant le 1er janvier 2030 et, ensuite,
-pendant chaque période de douze mois, chacune des Parties veille à ce que son ni-
 
 2
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
 
-veau calculé de consommation des substances réglementées du Groupe I de
+6. Pendant la période de douze mois commençant le 1er janvier 2030 et, ensuite,
+pendant chaque période de douze mois, chacune des Parties veille à ce que son niveau calculé de consommation des substances réglementées du Groupe I de
 l’annexe C soit réduit à zéro.
 7. A compter du 1er janvier 1996, chacune des Parties s’efforce de veiller à ce que:
 a)
@@ -129,8 +127,7 @@ ou la santé de l’être humain;
 c)
 
 les substances réglementées du Groupe I de l’annexe C soient choisies pour
-être utilisées de manière à réduire au minimum l’appauvrissement de la couche d’ozone, en dehors des autres considérations auxquelles elles doivent
-satisfaire en matière d’environnement, de sécurité et d’économie.
+être utilisées de manière à réduire au minimum l’appauvrissement de la couche d’ozone, en dehors des autres considérations auxquelles elles doivent satisfaire en matière d’environnement, de sécurité et d’économie.
 
 H. Art. 2G
 
@@ -163,15 +160,15 @@ production de ladite substance n’excède pas, annuellement, son niveau calcul�
 production de 1991. Toutefois, pour répondre aux besoins intérieurs fondamentaux
 des Parties visées au par. 1 de l’art. 5, son niveau calculé de production peut excéder
 cette limite d’un maximum de dix pour cent de son niveau calculé de production de
-1991. Les niveaux de consommation et de production calculés au titre du présent
-article ne tiennent pas compte des quantités utilisées par la Partie considérée à des
-fins sanitaires et avant le transport.
 3
 
 0.814.021.2
 
 Protection de l'équilibre écologique
 
+1991. Les niveaux de consommation et de production calculés au titre du présent
+article ne tiennent pas compte des quantités utilisées par la Partie considérée à des
+fins sanitaires et avant le transport.
 J. Art. 3
 A l’art. 3 du Protocole, remplacer les mots: «2A à 2E» par les mots: «2A à 2H» et
 remplacer les mots: «ou à l’annexe B» par les mots: «, annexe B, annexe C ou annexe E» chaque fois que le cas se présente.
@@ -189,8 +186,7 @@ Insérer le paragraphe ci-après à la suite du par. 3bis de l’art. 4 du Proto
 3ter. Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent
 paragraphe, les Parties établissent, sous forme d’annexé, une liste des produits contenant des substances réglementées du Groupe II de l’annexe C, conformément aux
 procédures spécifiées à l’art. 10 de la Convention3. Les Parties qui ne s’y sont pas
-opposées conformément à ces procédures interdisent, dans un délai d’un an à
-compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en
+opposées conformément à ces procédures interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en
 provenance de tout Etat non Partie au présent Protocole.
 N. Art. 4, par. 4ter
 Insérer le paragraphe ci-après à la suite du par. 4bis de l’art. 4 du Protocole:
@@ -199,20 +195,19 @@ paragraphe, les Parties décident de la possibilité d’interdire ou de limiter
 l’aide de substances réglementées du Groupe II de l’annexe C mais qu’il ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme
 d’annexe, une liste desdits produits conformément aux procédures spécifiées à
 l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées conformément à
-ces procédures interdisent ou limitent, dans un délai d’un an à compter de la date
-d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout
-Etat non Partie au présent Protocole.
-
 3
 
 4
 
 RS 0.814.02
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
 
+ces procédures interdisent ou limitent, dans un délai d’un an à compter de la date
+d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout
+Etat non Partie au présent Protocole.
 O. Art. 4, par. 5, 6 et 7
 Aux par. 5, 6 et 7 de l’art. 4 du Protocole, remplacer les mots: «substances réglementées» par: «substances réglementées figurant aux annexes A et B et dans le
 Groupe II de l’annexe C.»
@@ -239,8 +234,12 @@ a)
 
 en ce qui concerne les par. 1 à 6 de l’art. 2F, de l’année de référence, des niveaux initiaux, des calendriers de réglementation et de la date d’élimination
 correspondant à la consommation des substances réglementées du Groupe I
-de l’annexe C qui sont applicables aux Parties visées au par. 1 du présent
-article;
+de l’annexe C qui sont applicables aux Parties visées au par. 1 du présent article;
+5
+
+0.814.021.2
+
+Protection de l'équilibre écologique
 
 b)
 
@@ -248,13 +247,7 @@ en ce qui concerne l’art. 2G, de la date correspondant à la production et à 
 consommation des substances réglementées du Groupe II de l’annexe C qui
 est applicable aux Parties visées au présent par. 1 du présent article;
 
-5
-
-0.814.021.2
-
 c)
-
-Protection de l'équilibre écologique
 
 en ce qui concerne l’art. 2H, de l’année de référence, des niveaux initiaux et
 des calendriers de réglementation de la consommation et de la production de
@@ -278,7 +271,8 @@ des substances de transition du Groupe I de l’annexe C» et remplacé par: «a
 art. 2A à 2H.»
 X. Art. 7, par. 2 et 3
 Remplacer les par. 2 et 3 de l’art. 7 du Protocole par:
-2. Chaque Partie communique au Secrétariat des données statistiques sur sa production, ses importations et ses exportations de chacune des substances réglementées figurant:
+2. Chaque Partie communique au Secrétariat des données statistiques sur sa production, ses importations et ses exportations de chacune des substances réglementées
+figurant:
 –
 
 aux annexes B et C, pour l’année 1989;
@@ -291,16 +285,17 @@ ou les meilleures estimations possibles lorsque les données proprement dites fo
 défaut dans un délai de trois mois à compter de la date à laquelle les dispositions
 énoncées dans le Protocole pour ces substances sont entrées en vigueur à l’égard de
 cette Partie en ce qui concerne les substances visées aux annexes B, C et E respectivement.
-3. Chacune des Parties communique au Secrétariat des données statistiques sur sa
-production annuelle (telle que définie au par. 5 de l’art. 1) de chacune des substances réglementées énumérées aux annexes A, B, C et E et, séparément, pour chaque
-substance
 
 6
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
 
+3. Chacune des Parties communique au Secrétariat des données statistiques sur sa
+production annuelle (telle que définie au par. 5 de l’art. 1) de chacune des substances
+réglementées énumérées aux annexes A, B, C et E et, séparément, pour chaque
+substance
 –
 
 les quantités utilisées comme matières premières,
@@ -477,7 +472,7 @@ le potentiel de destruction de l’ozone doivent être utilisées aux fins du Pr
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
 
 Groupe
 
@@ -725,7 +720,7 @@ CH3Br
 
 10
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
 
 Art. 2
 
@@ -765,7 +760,7 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-Champ d’application de l’amendement le 13 août 2002
+Champ d’application de l’amendement le 14 juin 2004
 Etats parties
 
 Ratification
@@ -777,6 +772,7 @@ Allemagne
 Antigua et Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -788,6 +784,7 @@ Belgique
 Belize
 Bénin
 Bolivie
+Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
@@ -796,24 +793,22 @@ Burundi
 Cameroun
 Canada
 Cap-Vert
+Communauté européenne
+CE/UE/CEE /
 Chili
 Chine*
 Hong Kong
+Macao
+Chypre
 Colombie
-CE/ CEE / UE
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
-Cuba
-Danemark*
-Djibouti
-Egypte
-El Salvador
-Equateur
-Espagne
 
 13 mars
 31 mai
@@ -821,6 +816,7 @@ Espagne
 19 juillet
 1er mars
 20 avril
+26 novembre
 30 juin
 19 septembre
 12 juin
@@ -832,6 +828,7 @@ Espagne
 9 janvier
 21 juin
 3 octobre
+11 août
 13 mai
 25 juin
 28 avril
@@ -840,7 +837,6 @@ Espagne
 25 juin
 16 mars
 31 juillet
-14 janvier
 
 2001 A
 2000
@@ -848,6 +844,7 @@ Espagne
 1993 A
 1993 A
 1995 A
+2003 A
 1994
 1996
 1996 A
@@ -859,6 +856,7 @@ Espagne
 1998 A
 2000
 1994 A
+2003 A
 1997 A
 1997
 1999
@@ -867,7 +865,6 @@ Espagne
 1996
 1994
 2001 A
-1994
 
 11 juin
 29 août
@@ -875,6 +872,7 @@ Espagne
 14 juin
 14 juin
 19 juillet
+24 février
 28 septembre
 18 décembre
 10 septembre
@@ -886,6 +884,7 @@ Espagne
 9 avril
 19 septembre
 1er janvier
+9 novembre
 11 août
 23 septembre
 27 juillet
@@ -894,7 +893,6 @@ Espagne
 23 septembre
 14 juin
 29 octobre
-14 juin
 
 2001
 2000
@@ -902,6 +900,7 @@ Espagne
 1994
 1994
 1995
+2004
 1994
 1996
 1996
@@ -913,6 +912,7 @@ Espagne
 1998
 2000
 1995
+2003
 1997
 1997
 1999
@@ -921,75 +921,70 @@ Espagne
 1996
 1994
 2001
-1994
 
-6 juin
-5 août
 20 novembre
+14 janvier
+22 avril
+6 juin
+22 avril
+2 juin
+5 août
+2 décembre
 19 octobre
 30 novembre
 17 juin
 2 décembre
 11 novembre
+8 octobre
 11 février
-19 octobre
-21 décembre
-30 juillet
-28 juin
-8 décembre
-24 novembre
-5 juin
 
-1997
-1997
 1995
+1994
+2003 A
+1997
+2003 A
+2003
+1997
+2002 A
 2001 A
 1994 A
 1999 A
 1994
 1998
+2003
 1997
-1998
-1993
-1999 A
-1994
-2000 A
-1993 A
-1995
 
-1er juillet
-3 novembre
 18 février
+14 juin
+21 juillet
+1er juillet
+21 juillet
+31 août
+3 novembre
+2 mars
 17 janvier
 28 février
 15 septembre
 2 mars
 9 février
+6 janvier
 12 mai
-17 janvier
-14 juin
-28 octobre
-26 septembre
-8 mars
-14 juin
-3 septembre
 
-1997
-1997
 1996
+1994
+2003
+1997
+2003
+2003
+1997
+2003
 2002
 1995
 1999
 1995
 1999
+2004
 1997
-1999
-1994
-1999
-1994
-2001
-1994
-1995
 
 12
 
@@ -997,13 +992,20 @@ Entrée en vigueur
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Cuba
+Danemark*
+Djibouti
+Egypte
+El Salvador
+Equateur
+Espagne
 Estonie
 Etats-Unis
 Fidji
@@ -1015,19 +1017,25 @@ Ghana
 Grèce
 Grenade
 Guatemala
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
+Iles Marshall
+Inde
 Indonésie
 Iran
 Irlande
 Islande
 Israël
 Italie
+Jamaïque
 Japon
 Jordanie
 Kenya
+Kirghizistan
 Koweït
 Lettonie
 Liban
@@ -1035,20 +1043,14 @@ Libéria
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Maldives
-Maroc
-Marshall, Iles
-Maurice
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie
 
+19 octobre
+21 décembre
+30 juillet
+28 juin
+8 décembre
+24 novembre
+5 juin
 12 avril
 2 mars
 17 mai
@@ -1060,19 +1062,25 @@ Mongolie
 30 janvier
 20 mai
 21 janvier
+12 novembre
 23 juillet
 29 mars
 24 janvier
 17 mai
+22 décembre
+24 mai
+3 mars
 10 décembre
 4 août
 16 avril
 15 mars
 5 avril
 4 janvier
+6 novembre
 20 décembre
 30 juin
 27 septembre
+13 mai
 22 juillet
 2 novembre
 31 juillet
@@ -1080,22 +1088,16 @@ Mongolie
 22 novembre
 3 février
 9 mai
-9 novembre
-16 janvier
-5 août
-28 février
-27 septembre
-28 décembre
-24 mai
-30 novembre
-16 septembre
-27 novembre
-25 juin
-15 juin
-7 mars
 
 Entrée en vigueur
 
+1998
+1993
+1999 A
+1994
+2000 A
+1993 A
+1995
 1999
 1994
 2000 A
@@ -1107,19 +1109,25 @@ Entrée en vigueur
 1995
 1999 A
 2002 A
+2002 A
 1999 A
 2000 A
 2002
 1994 A
+2003 A
+1993 A
+2003 A
 1998 A
 1997
 1996
 1994
 1995
 1995
+1997
 1994
 1995
 1994
+2003
 1994 A
 1998 A
 2000 A
@@ -1127,20 +1135,14 @@ Entrée en vigueur
 1996 A
 1998
 1994
-1998
-2002 A
-1993 A
-1994
-2001
-1995 A
-1993 A
-1993
-1994
-2001 A
-2001 A
-1999
-1996 A
 
+17 janvier
+14 juin
+28 octobre
+26 septembre
+8 mars
+14 juin
+3 septembre
 11 juillet
 14 juin
 15 août
@@ -1152,19 +1154,25 @@ Entrée en vigueur
 30 avril
 18 août
 21 avril
+10 février
 21 octobre
 27 juin
 24 avril
 15 août
+21 mars
+14 juin
+1er juin
 10 mars
 2 novembre
 15 juillet
 14 juin
 4 juillet
 4 avril
+4 février
 20 mars
 28 septembre
 26 décembre
+11 août
 20 octobre
 31 janvier
 29 octobre
@@ -1172,20 +1180,14 @@ Entrée en vigueur
 20 février
 4 mai
 7 août
-7 février
-16 avril
-14 juin
-14 juin
-26 décembre
-27 mars
-14 juin
-14 juin
-15 décembre
-25 février
-23 septembre
-13 septembre
-5 juin
 
+1999
+1994
+1999
+1994
+2001
+1994
+1995
 1999
 1994
 2000
@@ -1197,19 +1199,25 @@ Entrée en vigueur
 1995
 1999
 2002
+2003
 1999
 2000
 2002
 1994
+2004
+1994
+2003
 1999
 1997
 1996
 1994
 1995
 1995
+1998
 1995
 1995
 1994
+2003
 1994
 1999
 2000
@@ -1217,19 +1225,6 @@ Entrée en vigueur
 1997
 1998
 1994
-1999
-2002
-1994
-1994
-2001
-1996
-1994
-1994
-1994
-2002
-2001
-1999
-1996
 13
 
 0.814.021.2
@@ -1241,10 +1236,26 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
 Mozambique
+Namibie
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande
 Tokelau
@@ -1254,6 +1265,7 @@ Ouzbékistan
 Pakistan
 Palaos
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
 Pérou
@@ -1268,28 +1280,28 @@ Royaume-Uni
 Guernesey
 Iles Vierges britanniques
 Jersey
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
+Rwanda
 
+9 novembre
+16 janvier
+5 août
+28 février
+27 septembre
+7 mars
+22 décembre
+28 décembre
+30 novembre
+16 septembre
+27 novembre
+25 juin
+15 juin
+7 mars
 9 septembre
+28 juillet
 13 décembre
 8 octobre
 27 septembre
+22 décembre
 3 septembre
 4 juin
 4 juin
@@ -1299,6 +1311,7 @@ Suisse
 17 février
 29 mai
 4 octobre
+7 octobre
 27 avril
 25 avril
 7 juin
@@ -1313,13 +1326,32 @@ Suisse
 4 janvier
 30 octobre
 4 janvier
-24 août
-8 juillet
+7 janvier
 
+14
+
+Entrée en vigueur
+
+1998
+2002 A
+1993 A
+1994
+2001
+2003
+2003 A
+1995 A
+1993
+1994
+2001 A
+2001 A
+1999
+1996 A
 1994 A
+2003
 1999
 1999
 2001
+2003 A
 1993
 1993
 1993
@@ -1329,6 +1361,7 @@ Suisse
 1995
 2001 A
 1996 A
+2003 A
 2001
 1994
 1999 A
@@ -1343,13 +1376,28 @@ Suisse
 1995
 1995
 1995
-1999 A
-1998 A
+2004 A
 
+7 février
+16 avril
+14 juin
+14 juin
+26 décembre
+5 juin
+21 mars
+27 mars
+14 juin
+15 décembre
+25 février
+23 septembre
+13 septembre
+5 juin
 8 décembre
+26 octobre
 12 mars
 6 janvier
 26 décembre
+23 mars
 14 juin
 14 juin
 14 juin
@@ -1359,6 +1407,7 @@ Suisse
 18 mai
 27 août
 2 janvier
+5 janvier
 26 juillet
 24 juillet
 5 septembre
@@ -1373,13 +1422,28 @@ Suisse
 4 avril
 30 octobre
 4 avril
-22 novembre
-6 octobre
+6 avril
 
+1999
+2002
 1994
+1994
+2001
+2003
+2004
+1996
+1994
+1994
+2002
+2001
+1999
+1996
+1994
+2003
 2000
 2000
 2001
+2004
 1994
 1994
 1994
@@ -1389,6 +1453,7 @@ Suisse
 1995
 2001
 1997
+2004
 2001
 1994
 1999
@@ -1403,6 +1468,62 @@ Suisse
 1995
 1995
 1995
+2004
+
+0.814.021.2
+
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les
+Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Syrie
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zimbabwe
+
+24 août
+8 juillet
+
+1999 A
+1998 A
+
+22 novembre
+6 octobre
+
 1999
 1998
 
@@ -1421,6 +1542,23 @@ Suisse
 7 juillet
 9 août
 16 septembre
+30 novembre
+6 décembre
+30 mai
+1er décembre
+6 juillet
+26 novembre
+10 juin
+2 février
+10 novembre
+31 août
+4 avril
+3 juillet
+21 novembre
+10 décembre
+26 janvier
+23 avril
+3 juin
 
 1996 A
 1999 A
@@ -1437,6 +1575,23 @@ Suisse
 1997 A
 1993
 1996
+1999 A
+2002
+2001
+1995
+1998
+2003
+1999
+1995 A
+1995
+2000
+2002
+1997 A
+1994
+1997
+1994 A
+2001 A
+1994
 
 2 mars
 15 novembre
@@ -1453,92 +1608,12 @@ Suisse
 5 octobre
 14 juin
 15 décembre
-
-1997
-1999
-2002
-2002
-1999
-1994
-2001
-2000
-1998
-1999
-2001
-2002
-1997
-1994
-1996
-
-14
-
-Entrée en vigueur
-
-0.814.021.2
-
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 25 nov. 1992
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Syrie
-Tchad
-Thaïlande
-Togo
-Trinité-et-Tobago
-Tunisie
-Turquie
-Tuvalu
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zimbabwe
-
-30 novembre
-30 mai
-1er décembre
-6 juillet
-10 juin
-2 février
-10 novembre
-31 août
-4 avril
-3 juillet
-21 novembre
-10 décembre
-26 janvier
-23 avril
-3 juin
-
-*
-
-Entrée en vigueur
-
-1999 A
-2001
-1995
-1998
-1999
-1995 A
-1995
-2000
-2002
-1997 A
-1994
-1997
-1994 A
-2001 A
-1994
-
 28 février
+6 mars
 28 août
 29 février
 4 octobre
+24 février
 8 septembre
 3 mai
 8 février
@@ -1551,10 +1626,27 @@ Entrée en vigueur
 22 juillet
 1er septembre
 
+1997
+1999
+2002
+2002
+1999
+1994
+2001
 2000
+1998
+1999
+2001
+2002
+1997
+1994
+1996
+2000
+2003
 2001
 1996
 1998
+2004
 1999
 1995
 1996
@@ -1567,21 +1659,15 @@ Entrée en vigueur
 2001
 1994
 
-Réserves et déclarations, voir ci-après.
+*
 
-Réserves et déclarations
-Chine
-Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
-juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de
-la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin
-1997 , l’amendement est également applicable à la RAS Hong Kong à partir du 1er
-juillet 1997.
-Danemark
-L’amendement du Protocole de Montréal adopté le 25 novembre 1992 ne s’applique
-pas aux Iles Féroé.
-Pays-Bas
-L’amendement s’applique au Royaume en Europe.
+Entrée en vigueur
+
+Déclarations, voir ci-après.
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 15
 
