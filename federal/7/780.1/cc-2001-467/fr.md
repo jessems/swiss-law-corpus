@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)"
 short: "LSCPT"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20031001-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ télécommunication
 780.1
 
 (LSCPT)
-du 6 octobre 2000 (Etat le 27 avril 2004)
+du 6 octobre 2000 (Etat le 2 septembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 92 et 123 de la Constitution1,
@@ -114,9 +114,9 @@ excessivement difficiles en l’absence de surveillance.
 2 Une surveillance peut être ordonnée aux fins de poursuivre les actes punissables
 
 visés par:
-a.5 les art. 111 à 113, 115, 118, al. 2, 122, 127, 138, 140, 143, 144bis, ch. 1, al. 2,
-146 à 148, 156, 160, 161, 180, 181, 183, 185, 187, ch. 1, 188, ch. 1, 189, al.
-1 et 3, 190, al. 1 et 3, 191, 192, al. 1, 195 à 197, 221, al. 1 et 2, 223, ch. 1,
+a.5 les art. 111 à 113, 115, 119, ch. 2, 122, 127, 138, 140, 143, 144bis, ch. 1, al.
+2, 146 à 148, 156, 160, 161, 180, 181, 183, 185, 187, ch. 1, 188, ch. 1, 189,
+al. 1 et 3, 190, al. 1 et 3, 191, 192, al. 1, 195 à 197, 221, al. 1 et 2, 223, ch. 1,
 224, al. 1, 226, 227, ch. 1, al. 1, 228, ch. 1, al. 1 à 4, 231, ch. 1, 232, ch. 1,
 233, ch. 1, 234, al. 1, 237, ch. 1, 238, al. 1, 240, al. 1, 241, al. 1, 244, 251,
 ch. 1, 258, 259 al. 1, 260bis à 260quinquies, 264 à 266, 277, ch. 1, 285, 301,
@@ -142,7 +142,7 @@ c.
 les art. 34 et 35 de la loi du 13 décembre 1996 sur le matériel de guerre9;
 
 Nouvelle teneur selon le ch. I 2 de la LF du 21 mars 2003 (Financement du terrorisme),
-en vigueur depuis le 1er oct. 2003 (RO 2003 3043 3047, 2004 2149; FF 2002 5014).
+en vigueur depuis le 1er oct. 2003 (RO 2003 3043 3047; FF 2002 5014).
 RS 311.0
 Nouvelle teneur selon le ch. I 2 de la LF du 21 mars 2003 (Financement du terrorisme),
 en vigueur depuis le 1er oct. 2003 (RO 2003 3043 3047; FF 2002 5014).
@@ -229,9 +229,9 @@ interdite. Exceptionnellement, une telle surveillance peut être ordonnée si:
 RS 732.0
 RS 814.01
 RS 946.202
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RO 1974 1051).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC- RO 1974 1051).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC- RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC- RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC- RS 171.11).
 RS 812.121
 
 3
