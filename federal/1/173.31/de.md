@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Verordnung vom 3. Februar 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Rekurs- und Schiedskommissionen
 
 173.31
 
-vom 3. Februar 1993 (Stand am 28. Dezember 1999)
+vom 3. Februar 1993 (Stand am 19. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 71a–71c des Verwaltungsverfahrensgesetzes (VwVG)1,
 und die Ziffern 1 Absatz 3 Buchstabe a und 2 Absatz 3 der Schlussbestimmungen
-zur Änderung vom 4. Oktober 1991 2 des Bundesrechtspflegegesetzes (OG)3,
+zur Änderung vom 4. Oktober 19912 des Bundesrechtspflegegesetzes (OG)3,
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -137,7 +137,6 @@ sidenten der Kommissionen und Kammern auf Antrag des nach dem Anhang 1 zuständi
 schäftsbereich einer Kommission fachkundigen Kreise, die vier Sprachgemeinschaften, die Regionen des Landes sowie beide Geschlechter angemessen berücksichtigt.
 3 Das Departement hört die Kommission vor Ersatz- und Ergänzungswahlen an.
 4 Es lässt Namen, Vornamen, Beruf und Wohnort der erstmals gewählten Richter im
-
 Bundesblatt und die vollständige personelle Zusammensetzung der Kommissionen
 und ihrer Kammern im Eidgenössischen Staatskalender veröffentlichen.
 5 Die Funktion eines Richters als Präsident und Vizepräsident einer
@@ -153,10 +152,7 @@ Rechtsstellung
 vollamtlichen Richter kann gewählt werden, wer in einer oder mehreren
 Kommissionen dauernd beschäftigt wird und durchschnittlich mindestens die Hälfte
 der wöchentlichen Arbeitszeit erbringt.
-
-2 Das Dienstverhältnis der vollamtlichen Richter richtet sich nach dem Beamtenge-
-
-setz4 und den ergänzenden Erlassen. Die periodische Qualifikation der Leistungen
+2 Das Dienstverhältnis der vollamtlichen Richter richtet sich nach dem Beamtengesetz4 und den ergänzenden Erlassen. Die periodische Qualifikation der Leistungen
 (Art. 51 Abs. 3 des Beamtengesetzes) entfällt.
 3 Die Amtsdauer der nebenamtlichen Richter richtet sich, unter Vorbehalt von Arti-
 
@@ -182,8 +178,9 @@ die sie in der Besetzung mit drei oder fünf Richtern erledigen, in Kammern mit 
 6
 
 SR 172.221.10
-[AS 1977 549, 1983 842. SR 172.31 Art. 21 Bst. a]. Siehe heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
-[AS 1973 1559, 1989 50; SR 172.056.11 Art. 72 Ziff. 2. SR 172.31 Art. 21 Bst. b]. Siehe
+[AS 1977 549, 1983 842. AS 1996 1651 Art. 21 Bst. a]. Siehe heute die
+Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
+[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Siehe
 heute die V vom 12. Dez. 1996 über die Taggelder und Vergütungen der Mitglieder
 ausserparlamentarischer Kommissionen (SR 172.311).
 
@@ -372,7 +369,7 @@ die Klage anstelle der Beschwerde, der Kläger anstelle des Beschwerdeführers u
 die beklagte Partei anstelle der Vorinstanz.
 2 Nebenintervention, Klagenhäufung, Streitgenossenschaft und Widerklage sind im
 
-Verfahren vor Schiedskommissionen zulässig; die Kommissionen verfahren in diesem Falle sinngemäss nach den Artikeln 15, 24, 26 und 31 des Bundeszivilprozes ses11.
+Verfahren vor Schiedskommissionen zulässig; die Kommissionen verfahren in diesem Falle sinngemäss nach den Artikeln 15, 24, 26 und 31 des Bundeszivilprozesses11.
 3 Rechtsschriften sind in je einem Exemplar für die Kommission und für jede Ge-
 
 genpartei einzureichen.
@@ -458,7 +455,6 @@ Instruktion
 
 Beweis (Art. 12 ff. und 29 ff. VwVG). Zu diesem Zwecke kann er Zwischenverfügungen erlassen und insbesondere einen weiteren Schriftenwechsel oder eine mündliche Verhandlung unter seinem Vorsitz anordnen.
 2 Er leitet die Instruktion in der Regel selbständig, kann jedoch bestimmte Vor- und
-
 Zwischenfragen den anderen Richtern, die am Entscheid mitwirken, unterbreiten.
 3 Er stellt den anderen Richtern, die am Entscheid mitwirken, schriftlich Antrag über
 
@@ -490,9 +486,7 @@ Abfassung und Eröffnung des Entscheids
 
 die Entwürfe für Kollegialentscheide vor der Eröffnung selbständig; er kann jedoch
 bestimmte Fragen, welche die Abfassung aufwirft, auf dem Zirkulationsweg den anderen Richtern zur Mitprüfung unterbreiten.
-2 Im Entscheid werden die Richter, die mitgewirkt haben, und der zuständige juristi-
-
-sche Sekretär mit Namen genannt; der juristische Sekretär unterzeichnet den Entscheid neben dem Präsidenten der Kommission oder Kammer oder neben dem Einzelrichter.
+2 Im Entscheid werden die Richter, die mitgewirkt haben, und der zuständige juristische Sekretär mit Namen genannt; der juristische Sekretär unterzeichnet den Entscheid neben dem Präsidenten der Kommission oder Kammer oder neben dem Einzelrichter.
 3 Die Rechtsmittelfrist beginnt mit der schriftlichen Eröffnung.
 
 14
@@ -531,14 +525,13 @@ stanzen autonomer eidgenössischer Anstalten oder Betriebe sind zur Verwaltungsg
 4. Abschnitt: Inkrafttreten
 Art. 29
 1 Die organisatorischen Bestimmungen dieser Verordnung treten am 1. März 1993 in
-
 Kraft, soweit deren Vollzug dem Bundesrat und den Departementen obliegt. Der
 Bundesrat und die Departemente vollziehen die Bestimmungen mit Wirkung auf den
-1. Januar 1994, für die ETH-Rekurskommission und für die Eidgenössische Datenschutzkommission auf den 1. Juli 1993. 16
+1. Januar 1994, für die ETH-Rekurskommission und für die Eidgenössische Datenschutzkommission auf den 1. Juli 1993.16
 2 Die
 
 übrigen organisatorischen Bestimmungen und die Verfahrensbestimmungen
-treten am 1. Januar 1994 in Kraft, für die ETH-Rekurskommission und für die Eidgenössische Datenschutzkommission am 1. Juli 1993. 17
+treten am 1. Januar 1994 in Kraft, für die ETH-Rekurskommission und für die Eidgenössische Datenschutzkommission am 1. Juli 1993.17
 
 15
 16
@@ -584,6 +577,7 @@ Steuerrekurskommission
 Zollrekurskommission
 Alkoholrekurskommission
 Rekurskommission für das öffentliche Beschaffungswesen
+Rekurskommission für die Staatshaftung
 Eidgenössisches Volkswirtschaftsdepartement
 Rekurskommission EVD
 Rekurskommission für Wettbewerbsfragen
@@ -594,8 +588,9 @@ Rekurskommission für Wettbewerbsfragen
 
 Bereinigt gemäss Art. 72 Ziff. 1 der V vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11), Ziff. I der V vom 17. Juni 1996 (AS 1996 1799), vom
 6. Okt. 1997 (AS 1997 2823), vom 19. Dez. 1997 (AS 1998 665), Art. 28 Ziff. 2 der
-Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122) und Ziff. I der V
-vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999 3497).
+Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122), Ziff. I der V vom
+31. Mai 1999 (AS 1999 3497) und Ziff. II der V vom 22. Nov. 2000, in Kraft seit 1. Jan.
+2001 (AS 2000 2847).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
@@ -628,6 +623,7 @@ Pflichtlagerkommission
 9. Verordnung vom 12. November 198427 über die Eidgenössische Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 10. Verordnung vom 20. September 198228 über die Eidgenössische Rekurskommission für die Abgrenzung der Zonen
 11. Verordnung vom 17. März 198029 über die Oberrekurskommission Milchkontingentierung
+
 1.
 
 19
@@ -651,7 +647,7 @@ Pflichtlagerkommission
 [AS 1980 1788]
 [AS 1983 970]
 [AS 1955 51]
-[AS 1975 1642, 1976 991, 1978 447 2053 Ziff. II, 1992 2351; SR 172.010.19 Art. 13]
+[AS 1975 1642, 1976 991, 1978 447 2053 Ziff. II, 1983 1055 Art. 13, 1992 2351]
 [AS 1984 1444]
 [AS 1982 1729; AS 1991 1116 Art. 12 Ziff. 2]
 [AS 1980 263]
@@ -670,7 +666,7 @@ Art. 1 Abs. 2 Bst. b
 Verwaltungsverfahren
 Art. 4b
 ...
-3. Bundesbeschluss vom 23. März 1984 32 über die Erhöhung der Zahl der
+3. Bundesbeschluss vom 23. März 198432 über die Erhöhung der Zahl der
 nebenamtlichen Richter und der Urteilsredaktoren des Bundesgerichts
 Titel
 ...
@@ -681,7 +677,7 @@ Art. 82
 ...
 Art. 83, 84 und 86–88
 Aufgehoben
-5. Sortenschutzverordnung vom 11. Mai 1977 34
+5. Sortenschutzverordnung vom 11. Mai 197734
 Art. 47 Abs. 1
 ...
 
@@ -711,7 +707,7 @@ Art. 18 Abs. 2
 ...
 Art. 19 Abs. 2
 ...
-7. Verordnung vom 5. Mai 1987 36 über die externe Prüfung
+7. Verordnung vom 5. Mai 198736 über die externe Prüfung
 für Betriebsökonomen
 Art. 26 Abs. 1
 ...
@@ -748,7 +744,7 @@ Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
-12. Bundesbeschluss vom 30. März 1949 41 über die Verwaltung
+12. Bundesbeschluss vom 30. März 194941 über die Verwaltung
 der Armee (BVA)
 Art. 96 Abs. 1
 ...
@@ -770,22 +766,19 @@ Art. 70
 steuerbegünstigter Arbeitsbeschaffungsreserven (ABRV)
 5. Abschnitt, Art. 14 und 15
 Aufgehoben
-17. Verordnung vom 20. Dezember 198246 über die Unfallversicherung (UVV)
-Art. 133
-Aufgehoben
+
 41
 42
 43
 44
 45
-46
 
 SR 510.30. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 641.101
 SR 642.211
-SR 746.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748, 1993 879 2609.
+AS 2000 746 Art. 37]
 SR 823.331
-SR 832.202
 
 15
 
@@ -793,6 +786,9 @@ SR 832.202
 
 Eidgenössische richterliche Behörden
 
+17. Verordnung vom 20. Dezember 198246 über die Unfallversicherung (UVV)
+Art. 133
+Aufgehoben
 18. Verordnung vom 2. Dezember 199147 über Produktionslenkung
 und extensive Bewirtschaftung im Pflanzenbau
 Art. 34 Abs. 2 zweiter Satz
@@ -810,42 +806,41 @@ Art. 9 Abs. 1 und 2
 22. Bodenverbesserungs-Verordnung vom 14. Juni 197151
 Art. 68 Abs. 2
 ...
-23. Bundesratsbeschluss vom 28. Dezember 195652 über die Produktion
-und die Einfuhr von Saatkartoffeln
-Art. 17
-...
 
+46
 47
 48
 49
 50
 51
 
-52
-
 16
 
+SR 832.202
 [AS 1991 2614, 1993 1591, 1994 682 1688 Anhang 2 Ziff. 5, 1995 920 5518 Art. 2
 Ziff. 2, 1996 770, 1998 690. AS 1999 295 Art. 4 Bst. a]
 [AS 1990 24, 1991 1063, 1992 478, 1993 1598 Anhang 2 Ziff. 1. AS 1994 772 Art. 25]
 [AS 1989 2240. AS 1993 1558 Art. 29]
 [AS 1991 1116. AS 1999 295 Art. 1 Bst. c]
-[AS 1971 996, 1975 1089, 1977 338 Ziff. I 21 2273 Ziff. I 13.1, 1985 685 Ziff. I 1, 1987
-916, 1994 10 Ziff. I 2, 1997 2779 Ziff. II 60; SR 613.12 Art. 5 Ziff. 13. AS 1999 295
+[AS 1971 996, 1974 146 Art. 5 Ziff. 13, 1975 1089, 1977 338 Ziff. I 21 2273 Ziff. I 13.1,
+1985 685 Ziff. I 1, 1987 916, 1994 10 Ziff. I 2, 1997 2779 Ziff. II 60. AS 1999 295
 Art. 7 Bst. b]
-[AS 1956 1660, 1968 1485 Ziff. II Abs. 2 Ziff. 3, 1980 355 Ziff. I 1, 1993 323 Ziff. I 2,
-1995 1978 Art. 17 Abs. 2, 1996 2556, 1997 430 779. AS 1999 295 Art. 4 Bst. d]
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
+23. Bundesratsbeschluss vom 28. Dezember 195652 über die Produktion
+und die Einfuhr von Saatkartoffeln
+Art. 17
+...
+
 Art. 18
 Aufgehoben
-24. Verordnung vom 2. Mai 1973 53 über die Einfuhr von Schnittblumen
+24. Verordnung vom 2. Mai 197353 über die Einfuhr von Schnittblumen
 Art. 8 erster Satz
 ...
-25. Bundesratsbeschluss vom 17. Mai 1957 54 über die Einfuhr von Tafeläpfeln
+25. Bundesratsbeschluss vom 17. Mai 195754 über die Einfuhr von Tafeläpfeln
 und Tafelbirnen
 Art. 1 Abs. 2
 ...
@@ -856,26 +851,18 @@ Aufgehoben
 26. Weinstatut vom 23. Dezember 197155
 Art. 44 Abs. 1
 ...
-27. Viehabsatzverordnung vom 18. Juni 197956
-Art. 33 Abs. 2
-...
-28. Verordnung Tierhalterbeiträge vom 14. März 1988 57
-Art. 15 Abs. 2 zweiter Satz
-...
 
+52
 53
 54
 55
-56
-57
 
+[AS 1956 1660, 1968 1485 Ziff. II Abs. 2 Ziff. 3, 1980 355 Ziff. I 1, 1993 323 Ziff. I 2,
+1995 1978 Art. 17 Abs. 2, 1996 2556, 1997 430 779. AS 1999 295 Art. 4 Bst. d]
 [AS 1973 896, 1987 2489. AS 1995 2017 Art. 20 Bst. b]
 [AS 1957 447, 1972 584, 1983 765, 1987 2490. AS 1995 2017 Art. 20 Bst. c]
 [AS 1972 54, 1976 2042, 1980 355 Ziff. I 2, 1981 362, 1987 2492, 1993 1462,
 1995 2002, 1996 3087; SR 817.421 Art. 15. AS 1999 295 Art. 5 Bst. a]
-[AS 1979 861, 1977 355, 1978 1710, 1983 738, 1984 759, 1987 741 883, 1992 1547,
-1993 2950, 1995 139. AS 1999 295 Art. 3 Bst. a]
-[AS 1988 662, 1989 2240 Art. 16 , 1991 429 Ziff. I, II, 1992 483]
 
 17
 
@@ -883,6 +870,12 @@ Art. 15 Abs. 2 zweiter Satz
 
 Eidgenössische richterliche Behörden
 
+27. Viehabsatzverordnung vom 18. Juni 197956
+Art. 33 Abs. 2
+...
+28. Verordnung Tierhalterbeiträge vom 14. März 198857
+Art. 15 Abs. 2 zweiter Satz
+...
 29. Verordnung vom 20. April 198358 über Kostenbeiträge an Viehhalter
 im Berggebiet und in der voralpinen Hügelzone (Kostenbeitragsverordnung)
 Art. 20 Abs. 2 zweiter Satz
@@ -895,10 +888,35 @@ Art. 48 Abs. 2 und 3
 und Geflügelhaltung
 Art. 31
 ...
-32. Verordnung vom 22. März 1989 61 betreffend die Übernahme
+32. Verordnung vom 22. März 198961 betreffend die Übernahme
 von inländischem Geflügel
 Art. 6 Abs. 1
 ...
+
+56
+57
+58
+59
+60
+61
+
+18
+
+[AS 1979 861, 1977 355, 1978 1710, 1983 738, 1984 759, 1987 741 883, 1992 1547,
+1993 2950, 1995 139. AS 1999 295 Art. 3 Bst. a]
+[AS 1988 662, 1989 2240 Art. 16 , 1991 429 Ziff. I, II, 1992 483]
+[AS 1983 490, 1987 637, 1991 1067, 1993 1598 Anhang 2 Ziff. 2, 1994 379 1688
+Anhang 2 Ziff. 3. AS 1999 295 Art. 6 Bst. e]
+[AS 1980 1981, 1983 1545, 1985 685 Ziff. I 4, 1986 1568 Art. 15, 1991 370 Anhang
+Ziff. 21 1069, 1994 418. AS 1996 3472 Art. 30]
+[AS 1962 1413, 1974 146 Art. 5 Ziff. 12, 1980 1998, 1985 685 Ziff. I 5, 1991.
+AS 1999 295 Art. 3 Bst. i]
+[AS 1989 464, 1995 2047 4926 5639. AS 1995 5246 Art. 16]
+
+Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
+
+173.31
+
 33. Milchkontingentierung – Talverordnung, MKTV, vom 20. Dezember 198962
 Art. 41 Abs. 1 zweiter Satz, Abs. 3, 4 und 5 erster Satz
 ...
@@ -906,34 +924,9 @@ Art. 41 Abs. 1 zweiter Satz, Abs. 3, 4 und 5 erster Satz
 vom 20. Dezember 198963
 Art. 43 Abs. 1 zweiter Satz, Abs. 3, 4 und 5 erster Satz
 ...
-
-58
-59
-60
-61
-62
-63
-
-18
-
-[AS 1983 490, 1987 637, 1991 1067, 1993 1598 Anhang 2 Ziff. 2, 1994 379 1688
-Anhang 2 Ziff. 3. AS 1999 295 Art. 6 Bst. e]
-[AS 1980 1981, 1983 1545, 1985 685 Ziff. I 4, 1986 1568 Art. 15, 1991 1069, 1994 418;
-SR 172.068 Anhang Ziff. 21. AS 1996 3472 Art. 30]
-[AS 1962 1413, 1974 146 Art. 5 Ziff. 12, 1980 1998, 1985 685 Ziff. I 5, 1991.
-AS 1999 295 Art. 3 Bst. i]
-[AS 1989 464, 1995 2047 4926 5639. AS 1995 5246 Art. 16]
-[AS 1990 286 1059, 1991 1125, 1992 946 2049. AS 1993 1631 Art. 47]
-[AS 1990 303 1061, 1991 1128, 1992 949 2051. AS 1993 1649 Art. 44]
-
-Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
-
-173.31
-
 35. Kuhbeitragsverordnung vom 20. Dezember 198964
 Art. 15 Abs. 2
 ...
-
 36. Verordnung vom 25. April 197965 über Beiträge
 für Strukturverbesserungen in der Käsereiwirtschaft
 Art. 17 Abs. 1
@@ -948,23 +941,20 @@ Art. 29 Abs. 3 erster Satz
 Absatzes von Käse und anderen Spezialitäten der Alp- und Berglandwirtschaft
 Art. 7 erster Satz
 ...
-39. Verordnung vom 20. April 198868 über die Ein-, Durch- und Ausfuhr
-von Tieren und Tierprodukten (EDAV)
-Art. 84 Abs. 2
-...
-
+62
+63
 64
 65
 66
 67
-68
 
+[AS 1990 286 1059, 1991 1125, 1992 946 2049. AS 1993 1631 Art. 47]
+[AS 1990 303 1061, 1991 1128, 1992 949 2051. AS 1993 1649 Art. 44]
 [AS 1990 46, 1991 434, 1993 1667, 1994 2064, 1996 777, 1998. AS 1999 295 Art. 6
 Bst. d]
 [AS 1979 590, 1980 850. AS 1995 681]
 [AS 1972 2780. AS 1995 4656 Art. 24 Abs. 2 ]
 [AS 1988 734. AS 1999 295 Art. 2 Bst. o]
-SR 916.443.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 19
 
@@ -972,7 +962,11 @@ SR 916.443.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlas
 
 Eidgenössische richterliche Behörden
 
-40. Verordnung vom 1. Mai 1974 69 über die Herstellung, die Einfuhr,
+39. Verordnung vom 20. April 198868 über die Ein-, Durch- und Ausfuhr
+von Tieren und Tierprodukten (EDAV)
+Art. 84 Abs. 2
+...
+40. Verordnung vom 1. Mai 197469 über die Herstellung, die Einfuhr,
 den Vertrieb und die Prüfung von immunbiologischen Erzeugnissen
 für den tierärztlichen Gebrauch
 Art. 9 Ziff. 9.1.1
@@ -993,32 +987,31 @@ Art. 9 Abs. 2
 des Internationalen Kakao-Übereinkommens von 1986
 Art. 9 Abs. 2
 ...
-45. Verordnung vom 1. Dezember 198074 über Entschädigungsansprüche
-gegenüber dem Ausland
-2. Kapitel (Art. 13–15)
-Aufgehoben
-
+68
 69
 70
 71
 72
 73
-74
 
 20
 
-[AS 1974 914; SR 916.443.11 Art. 89 Ziff. 5. SR 916.445.2 Art. 32]
+SR 916.443.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1974 914, 1988 800 Art. 89 Ziff. 5. AS 1995 3805 Art. 32]
 SR 916.472. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1969 65, 1973 1026, 1981 59, 1985 356, 1989 628, 1991 2645, 1994 1509,
-1996 1743 2446. SR 946.111 Art. 34]
+1996 1743 2446. AS 1998 1624 Art. 34]
 [AS 1983 1278, 1987 2542, 1989 1922, 1992 1312. AS 1993 2763 Art. 5 Abs. 1]
-[AS 1987 270, 1990 1169. SR 946.217 Art. 5 Abs. 1]
-SR 981.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1987 270, 1990 1169. AS 1994 424 Art. 5 Abs. 1]
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
+45. Verordnung vom 1. Dezember 198074 über Entschädigungsansprüche
+gegenüber dem Ausland
+2. Kapitel (Art. 13–15)
+Aufgehoben
 Gliederungstitel vor Art. 16
 ...
 Art. 16
@@ -1033,6 +1026,10 @@ Art. 21
 ...
 Art. 22
 ...
+
+74
+
+SR 981.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 21
 

@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20000101-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,18 @@ des commissions fédérales de recours et d’arbitrage
 
 173.31
 
-du 3 février 1993 (Etat le 28 décembre 1999)
+du 3 février 1993 (Etat le 19 décembre 2000)
 
 Le Conseil fédéral suisse,
-vu les articles 71a à 71c de la loi fédérale sur la procédure administrative1 (PA);
-vu les chiffres 1, 3e alinéa, lettre a, et 2, 3 e alinéa, des dispositions finales relatives à
-la modification du 4 octobre 1991 2 de la loi fédérale d’organisation judiciaire 3 (OJ),
+vu les articles 71a à 71c de la loi fédérale du 20 décembre 1968 sur la procédure
+administrative1 (PA);
+vu les chiffres 1, 3e alinéa, lettre a, et 2, 3e alinéa, des dispositions finales relatives à
+la modification du 4 octobre 19912 de la loi fédérale d’organisation judiciaire3 (OJ),
 arrête:
 
 Section 1: Champ d’application
 Art. 1
-La présente ordonnance règle l’organisation et la procédure des commissions fédérales de recours et d’arbitrage (ci-après: commissions), dont la liste figure à
-l’annexe 1.
+La présente ordonnance règle l’organisation et la procédure des commissions fédérales de recours et d’arbitrage (ci-après: commissions), dont la liste figure à l’annexe 1.
 
 Section 2: Organisation
 Art. 2
@@ -40,7 +40,6 @@ l’ampleur des tâches incombant à une commission l’exige durablement.
 2 Les dispositions qui prescrivent un nombre de juges plus élevé sont réservées.
 3 Les juges exercent leurs fonctions à plein temps ou à temps partiel.
 4 Lorsqu’une commission est temporairement confrontée à un surcroît de travail que
-
 les moyens ordinaires ne permettent pas de maîtriser, le Conseil fédéral peut, pour
 une période administrative limitée équivalant à la durée de cette surcharge, nommer
 un certain nombre de juges extraordinaires.
@@ -143,8 +142,8 @@ plaçants ou de juges supplémentaires.
 juges nommés pour la première fois et, dans l’Annuaire fédéral, la liste complète des
 membres des commissions et des chambres.
 5 Le texte publié doit également indiquer qu’un juge est président ou vice-président
-
 d’une commission ou d’une chambre ou qu’il exerce ses fonctions à plein temps.
+
 Art. 8
 
 Statut
@@ -164,7 +163,6 @@ réglant les fonctions de commissions extra-parlementaires, d’autorités et de
 l’ordonnance du 1er octobre 19736 sur les indemnités versées aux membres des
 commissions, aux experts et aux personnes chargées d’assumer un autre mandat.
 4 Lorsqu’un juge exerçant ses fonctions à plein temps se retire et qu’il est nommé en
-
 qualité de juge exerçant ses fonctions à temps partiel, la durée des fonctions exercées
 à plein temps n’est pas imputée sur sa nouvelle période administrative.
 5 Le Conseil fédéral statue en première instance ou en instance unique sur les rap-
@@ -176,18 +174,18 @@ ports de service des juges.
 6
 
 RS 172.221.10
-[RO 1977 549, 1983 842. RS 172.31 art. 21 let. a]. Voir actuellement l’O du 3 juin 1996
-sur les commissions (RS 172.31).
-[RO 1973 1559, 1989 50; RS 172.056.11 art. 72 ch. 2. RS 172.31 art. 21 let. b]. Voir
-actuellement l'O du 12 déc. 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extra-parlementaires (RS 172.311).
+[RO 1977 549, 1983 842. RO 1996 1651 art. 21 let. a]. Voir actuellement l’O du 3 juin
+1996 sur les commissions (RS 172.31).
+[RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b]. Voir actuellement l’O du 12 déc. 1996 sur les indemnités journalières et sur les autres indemnités
+versées aux membres des commissions extra-parlementaires (RS 172.311).
 
 3
 
 173.31
 
-Autorités judiciaires fédérales
-
 Art. 9
+
+Autorités judiciaires fédérales
 
 Chambres
 
@@ -235,15 +233,12 @@ Secrétariats
 
 présidents de ces dernières. Sont réservés les cas dans lesquels le droit fédéral désigne le Conseil fédéral comme autorité de nomination.
 2 Un secrétariat commun est institué pour les commissions présidées par la même
-
 personne.
 3 Les secrétariats sont composés de secrétaires-juristes et d’autres personnes.
 4 Les rapports de service du personnel des secrétariats sont régis par le Statut des
-
-fonctionnaires7 et par les actes législatifs complémentaires. Si le nombre de recours
-traités dans une langue officielle en l'espace d'une année ne justifie pas l'engagement
-de personnel pour une fraction déterminée de la durée de travail hebdomadaire, le
-département peut, pour la langue concernée, indemniser selon les besoins un secré-
+fonctionnaires du 30 juin 19277 et par les actes législatifs complémentaires. Si le
+nombre de recours traités dans une langue officielle en l’espace d’une année ne justifie pas l’engagement de personnel pour une fraction déterminée de la durée de travail hebdomadaire, le département peut, pour la langue concernée, indemniser selon
+les besoins un secrétaire-juriste ou d’autres personnes du secrétariat, dans la mesure
 
 7
 
@@ -256,7 +251,7 @@ et d’arbitrage
 
 173.31
 
-taire-juriste ou d'autres personnes du secrétariat, dans la mesure où il n'est pas possible d'instaurer avec une autre commission un secrétariat commun8.
+où il n’est pas possible d’instaurer avec une autre commission un secrétariat commun8.
 Art. 12
 
 Secrétaires-juristes
@@ -286,7 +281,6 @@ procès-verbal.
 
 d’une autre entité
 administrative de la Confédération dont l’activité touche le domaine de la commission. L’article 4, 4e alinéa, est applicable par analogie.
-
 Art. 13
 
 Information
@@ -294,10 +288,9 @@ Information
 1 La commission informe le public de sa jurisprudence. Elle publie notamment des
 
 décisions de principe dans la «Jurisprudence des autorités administratives de la Confédération» ou, d’entente avec la Chancellerie fédérale, dans d’autres organes officiels ou non officiels qui diffusent des informations relatives à la juridiction administrative.
-2 Les noms des personnes intervenues en qualité de parties ou ayant représenté ex-
-
-clusivement des intérêts privés, ainsi que les indications permettant d’identifier ces
+2 Les noms des personnes intervenues en qualité de parties ou ayant représenté exclusivement des intérêts privés, ainsi que les indications permettant d’identifier ces
 personnes ne peuvent être divulgués qu’avec le consentement de ces dernières.
+
 Art. 14
 
 Coordination
@@ -314,7 +307,7 @@ commun.
 
 8
 
-Phrase introduite par le ch. I de l'O du 25 août 1993, en vigueur depuis le 1 er janv. 1994
+Phrase introduite par le ch. I de l’O du 25 août 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2736). Elle est toutefois applicable dès le 1er juillet 1993 pour la Commission
 fédérale de la protection des données et pour la Commission de recours des EPF (ch. II de
 ladite modification).
@@ -353,18 +346,17 @@ Secret de fonction
 secret sur les faits qui parviennent à leur connaissance durant l’activité au service des
 commissions et qui, en raison de leur nature, sont confidentiels.
 2 La commission ou la chambre concernée est réputée autorité supérieure habilitée à
-
 délier du secret de fonction les personnes appelées à témoigner ou à produire des
-pièces devant d’autres autorités judiciaires (art. 320, ch. 2, du code pénal suisse 9).
+pièces devant d’autres autorités judiciaires (art. 320, ch. 2, du code pénal suisse9).
+
 Art. 18
 
 Direction et surveillance administratives
 
 1 La direction administrative des commissions incombe à leur président. Celui-ci est
 
-placé sous la surveillance du Conseil fédéral et sous la haute surveillance de l’Assemblée fédérale (art. 71c, 6e al., PA, art. 85, ch. 11, de la constitution fédérale 10).
+placé sous la surveillance du Conseil fédéral et sous la haute surveillance de l’Assemblée fédérale (art. 71c, 6e al., PA, art. 85, ch. 11, de la constitution fédérale10).
 2 L’abrogation ou la modification de décisions judiciaires n’est pas admise dans le
-
 cadre de la surveillance administrative des commissions.
 3 Lorsque des nominations ou des affaires administratives relèvent de la compétence
 
@@ -380,8 +372,8 @@ Prescriptions particulières aux commissions d’arbitrage
 d’arbitrage, le recours est remplacé par l’action, le recourant par le demandeur et
 l’autorité inférieure par le défendeur.
 2 La procédure devant les commissions d’arbitrage admet l’intervention accessoire,
-
 le cumul d’actions, la consorité et la demande reconventionnelle; dans ces cas, les
+
 9
 10
 
@@ -396,7 +388,7 @@ et d’arbitrage
 173.31
 
 commissions appliquent par analogie les articles 15, 24, 26 et 31 de la loi fédérale de
-procédure civile fédérale11.
+procédure civile fédérale du 4 décembre 194711.
 3 Les mémoires sont produits en nombre suffisant pour être remis à la commission et
 
 à chaque partie adverse.
@@ -414,22 +406,17 @@ Ouverture de la procédure
 
 tion du recours et, lorsque la commission se compose de plusieurs chambres, en désignant la chambre compétente.
 2 Si le président de la commission ou de la chambre estime que le recours n’est pas
-
 d’emblée irrecevable, il invite l’autorité inférieure et les parties adverses à présenter
 leurs observations (art. 57, 1er al., PA). Si l’autorité inférieure a effectué une procédure de clarification selon l’art. 62b de la loi fédérale du 21 mars 1997 sur
 l’organisation du gouvernement et de l’administration12, le président consulte les
 autorités compétentes qui y participent.13
 3 S’il estime que la commission est incompétente, il transmet la cause à l’autorité
-
 compétente (art. 8, 1er al., PA).
-4 Lorsque la compétence de la commission est controversée, il incombe à la commis-
-
-sion de trancher (art. 9, PA).
-5 Lorsqu’un recours, au demeurant recevable, ne satisfait pas aux conditions de re-
-
-présentation, de contenu ou de forme, le président prend, avant ou après avoir recueilli les observations responsives, les décisions incidentes nécessaires à sa régularisation (art. 11, 11a et 51 à 53 PA); il prend les décisions en matière de mesures
+4 Lorsque la compétence de la commission est controversée, il incombe à la commission de trancher (art. 9, PA).
+5 Lorsqu’un recours, au demeurant recevable, ne satisfait pas aux conditions de représentation, de contenu ou de forme, le président prend, avant ou après avoir recueilli les observations responsives, les décisions incidentes nécessaires à sa régularisation (art. 11, 11a et 51 à 53 PA); il prend les décisions en matière de mesures
 provisionnelles, d’avances de frais et d’assistance judiciaire (art. 45, 2e al., let. g et h,
-55, 56, 63, 4 e al., 65, 1 er et 2e al., PA).
+55, 56, 63, 4e al., 65, 1er et 2e al., PA).
+
 Art. 21
 
 Composition requise pour la décision
@@ -440,8 +427,8 @@ observations responsives, si lui-même ou un autre juge habilité à cet effet d
 sur le recours en qualité de juge unique ou s’il faut une décision de trois ou de cinq
 juges.
 2 Lorsque la décision relève de trois ou de cinq juges, le président désigne les juges
-
 qui participent à la décision et, parmi eux, le juge chargé de l’instruction.
+
 11
 12
 13
@@ -472,10 +459,8 @@ preuves (art. 12 et s. et 29 et s., PA). A cet effet, il peut prendre des décis
 2 En règle générale, il mène l’instruction de manière indépendante; il peut cependant
 
 soumettre certaines questions préjudicielles ou incidentes aux autres juges participant à la décision.
-3 Il soumet aux autres juges participant à la décision une proposition écrite de liqui-
-
-dation du recours.
-4 Le juge unique instruit ses dossiers conformément au 1 er alinéa.
+3 Il soumet aux autres juges participant à la décision une proposition écrite de liquidation du recours.
+4 Le juge unique instruit ses dossiers conformément au 1er alinéa.
 
 Art. 23
 
@@ -486,7 +471,7 @@ Procédure orale et publicité des débats
 
 bats publics s’il s’agit de prétentions de caractère civil ou d’accusations en matière
 pénale au sens de l’article 6, chiffre 1, de la Convention de sauvegarde des droits de
-l’homme et des libertés fondamentales, du 4 novembre 1950 14 et, dans ce cas, il rend
+l’homme et des libertés fondamentales, du 4 novembre 195014 et, dans ce cas, il rend
 la décision publiquement. Il peut ordonner le huis clos total ou partiel lorsque la sûreté de l’Etat, l’ordre public, les bonnes mœurs, ou l’intérêt d’une partie ou d’une
 personne en cause l’exigent.
 3 Les parties peuvent renoncer à des débats publics.
@@ -552,11 +537,10 @@ commission de recours ou qu’ils ont participé à une procédure devant une co
 Section 4: Entrée en vigueur
 Art. 29
 1 Les dispositions d’organisation de la présente ordonnance entrent en vigueur le
-
 1er mars 1993, dans la mesure où leur exécution incombe au Conseil fédéral et aux
 départements. Le Conseil fédéral et les départements appliquent ces dispositions
 avec effet au 1er janvier 1994, pour la Commission de recours des EPF et pour la
-Commission fédérale de la protection des données avec effet au 1er juillet 1993 16.
+Commission fédérale de la protection des données avec effet au 1er juillet 199316.
 
 15
 16
@@ -573,7 +557,7 @@ Autorités judiciaires fédérales
 2 Les autres dispositions d’organisation et les dispositions de procédure entrent en
 
 vigueur le 1er janvier 1994; elles sont toutefois applicables dès le 1er juillet 1993
-pour la Commission de recours des EPF et pour la Commission fédérale de la protection des données. 17
+pour la Commission de recours des EPF et pour la Commission fédérale de la protection des données.17
 
 17
 
@@ -612,14 +596,14 @@ Commission de recours en matière de protection civile
 Département fédéral des finances
 Commission de recours en matière de personnel fédéral
 Commission de recours en matière de contributions
-Commission de recours en matière de douanes
 18
 
-Mise à jour selon l'art. 72 ch. 1 de l'O du 11 déc. 1995 sur les marchés publics (RS
-172.056.11), le ch. I des O du 17 juin 1996 (RO 1996 1799), du 6 oct. 1997 (RO 1997
-2823), du 19 déc. 1997 (RO 1998 665), l'art. 28 ch. 2 de l'O du 25 nov. 1998 sur l'accès
-au réseau ferroviaire (RS 742.122) et le ch. I de l'O du 31 mai 1999, en vigueur depuis le
-1er janv. 2000 (RO 1999 3497).
+Mise à jour selon l’art. 72 ch. 1 de l’O du 11 déc. 1995 sur les marchés publics
+(RS 172.056.11), le ch. I des O du 17 juin 1996 (RO 1996 1799), du 6 oct. 1997
+(RO 1997 2823), du 19 déc. 1997 (RO 1998 665), l’art. 28 ch. 2 de l’O du 25 nov. 1998
+sur l’accès au réseau ferroviaire (RS 742.122), le ch. I de l’O du 31 mai 1999 (RO 1999
+3497) et le ch. II de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
+2847).
 
 11
 
@@ -627,12 +611,15 @@ au réseau ferroviaire (RS 742.122) et le ch. I de l'O du 31 mai 1999, en vigueu
 
 Autorités judiciaires fédérales
 
+Commission de recours en matière de douanes
 Commission de recours en matière d’alcool
 Commission de recours en matière de marchés publics
+Commission de recours en matière de responsabilité de l'Etat
 Département fédéral de l’économie
 Commission de recours DFE
 Commission de recours pour les questions de concurrence
-Département fédéral de l’environnement, des transports, de l’énergie et de la com munication
+Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication
 Commission de recours DETEC
 Commission d’arbitrage en rapport avec la loi sur les chemins de fer
 Chancellerie fédérale
@@ -740,24 +727,24 @@ et d’arbitrage
 173.31
 
 5. Ordonnance du 11 mai 197734 sur la protection des variétés
-Art. 47, 1 er al.
+Art. 47, 1er al.
 …
 Art. 48
 Abrogé
 6. Ordonnance du 7 septembre 198335 concernant l’Institut suisse de pédagogie
 pour la formation professionnelle
-Art. 18, 2 e al.
+Art. 18, 2e al.
 …
-Art. 19, 2 e al.
+Art. 19, 2e al.
 …
 7. Ordonnance du 5 mai 198736 concernant les examens externes pour économistes d’entreprise
-Art. 26, 1 er al.
+Art. 26, 1er al.
 …
 8. Loi du 4 octobre 199137 sur les EPF
-Art. 37, 4 e al.
+Art. 37, 4e al.
 Abrogé
 9. Loi du 7 octobre 198338 sur la recherche (LR)
-Art. 14, 3 e al.
+Art. 14, 3e al.
 Abrogé
 
 34
@@ -779,14 +766,14 @@ RS 420.1
 Autorités judiciaires fédérales
 
 10. Loi fédérale du 17 décembre 196539 concernant la fondation Pro Helvetia
-Art. 11a, 4 e al.
+Art. 11a, 4e al.
 Abrogé
 11. Ordonnance du 19 août 198140 sur la conservation des espèces (OCE)
-Art. 22, 1 er al.
+Art. 22, 1er al.
 …
 12. Arrêté fédéral du 30 mars 194941 concernant l’administration de l’armée
 (AFAA)
-Art. 96, 1 er al.
+Art. 96, 1er al.
 …
 Art. 106, deuxième phrase
 …
@@ -797,7 +784,7 @@ Art. 6, 3e al.
 Abrogé
 14. Ordonnance d’exécution du 19 décembre 196643 de la loi fédérale sur l’impôt
 anticipé
-Art. 10, 3 e al.
+Art. 10, 3e al.
 Abrogé
 
 39
@@ -830,15 +817,16 @@ Abrogés
 17. Ordonnance du 20 décembre 198246 sur l’assurance-accidents (OLAA)
 Art. 133
 Abrogé
-18. Ordonnance du 2 décembre 199147 sur l’orientation de la production végétale et l’exploitation extensive
-Art. 34, 2 e al., deuxième phrase
+18. Ordonnance du 2 décembre 199147 sur l’orientation de la production
+végétale et l’exploitation extensive
+Art. 34, 2e al., deuxième phrase
 …
 19. Ordonnance du 20 décembre 198948 sur les contributions à l’exploitation
 agricole du sol
-Art. 33, 2 e al., première phrase
+Art. 33, 2e al., première phrase
 …
 20. Ordonnance du 1er novembre 198949 sur la terminologie agricole
-Art. 10, 2 e al.
+Art. 10, 2e al.
 …
 
 44
@@ -848,10 +836,11 @@ Art. 10, 2 e al.
 48
 49
 
-RS 746.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1968 1162 1404, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 ch. 2,
+1993 879 annexe 3 ch. 15 2609, 1996 2418. RO 2000 746 art. 37]
 RS 823.331
 RS 832.202
-[RO 1991 2614, 1993 1591, 1994 682 1688 annexe 2 ch. 5, 1995 920 5518 art. 1 er ch. 2,
+[RO 1991 2614, 1993 1591, 1994 682 1688 annexe 2 ch. 5, 1995 920 5518 art. 1er ch. 2,
 1996 770, 1998 690. RO 1999 295 art. 4 let. a]
 [RO 1990 24, 1991 1063, 1992 478, 1993 1598 annexe 2 ch. 1. RO 1994 772 art. 25]
 [RO 1989 2240. RO 1993 1598 art. 29]
@@ -862,11 +851,12 @@ RS 832.202
 
 Autorités judiciaires fédérales
 
-21. Ordonnance du 17 avril 199150 concernant le cadastre de la production agricole et la démarcation de zones
+21. Ordonnance du 17 avril 199150 concernant le cadastre de la production
+agricole et la démarcation de zones
 Art. 9, 1er et 2e al.
 …
 22. Ordonnance du 14 juin 197151 sur les améliorations foncières
-Art. 68, 2 e al.
+Art. 68, 2e al.
 …
 23. Arrêté du Conseil fédéral du 28 décembre 195652 concernant la production
 et l’importation de plants de pommes de terre
@@ -895,8 +885,8 @@ Art. 13
 
 [RO 1991 1116. RO 1999 295 art. 1 let. c]
 [RO 1971 997, 1974 146 art. 5 ch. 13, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1,
-1985 685 ch. I 1, 1987 916, 1994 10 ch. I 2, 1997 2779 ch. II 60. RO 1999 295 art. 7 let.
-b]
+1985 685 ch. I 1, 1987 916, 1994 10 ch. I 2, 1997 2779 ch. II 60. RO 1999 295 art. 7
+let. b]
 [RO 1956 1769, 1968 1533 ch. II al. 2 ch. 3, 1980 355 ch. I 1, 1993 323 ch. I 2, 1995
 1978 art. 17 al. 2, 1996 2556, 1997 430 779. RO 1999 295 art. 4 let. d]
 [RO 1973 895, 1987 2495. RO 1995 2017 art. 20 let. b]
@@ -910,20 +900,22 @@ et d’arbitrage
 Art. 14
 Abrogé
 26. Statut du vin, du 23 décembre 197155
-Art. 44, 1 er al.
+Art. 44, 1er al.
 …
 27. Ordonnance du 18 juin 197956 sur la vente du bétail
-Art. 33, 2 e al.
+Art. 33, 2e al.
 …
 28. Ordonnance du 14 mars 198857 instituant des contributions aux détenteurs
 d’animaux
-Art. 15, 2 e al., deuxième phrase
+Art. 15, 2e al., deuxième phrase
 …
-29. Ordonnance du 20 avril 198358 instituant une contribution aux frais des détenteurs de bétail de la région de montagne et de la région préalpine des collines
-Art. 20, 2 e al., deuxième phrase
+29. Ordonnance du 20 avril 198358 instituant une contribution aux frais des
+détenteurs de bétail de la région de montagne et de la région préalpine des
+collines
+Art. 20, 2e al., deuxième phrase
 …
 30. Ordonnance du 12 novembre 198059 sur l’élevage chevalin
-Art. 48, 2 e et 3e al.
+Art. 48, 2e et 3e al.
 …
 3 Abrogé
 
@@ -957,19 +949,19 @@ Art. 6, 1er al.
 …
 33. Ordonnance du 20 décembre 198962 sur le contingentement laitier en région
 de plaine (OCLP)
-Art. 41, 1 er al., deuxième phrase, 3 e, 4e et 5e al., première phrase
+Art. 41, 1er al., deuxième phrase, 3e, 4e et 5e al., première phrase
 …
 34. Ordonnance du 20 décembre 198963 sur le contingentement laitier dans les
 zones de montagne (OCLM)
-Art. 43, 1 er al., deuxième phrase, 3 e, 4e et 5e al., première phrase
+Art. 43, 1er al., deuxième phrase, 3e, 4e et 5e al., première phrase
 …
 35. Ordonnance du 20 décembre 198964 sur les contributions aux détenteurs de
 vaches
-Art. 15, 2 e al.
+Art. 15, 2e al.
 …
 36. Ordonnance du 25 avril 197965 concernant l’octroi de contributions aux frais
 d’amélioration des structures de l’économie fromagère
-Art. 17, 1 er al.
+Art. 17, 1er al.
 …
 
 60
@@ -995,17 +987,18 @@ et d’arbitrage
 
 173.31
 
-37. Ordonnance du 22 novembre 197266 sur le service d’inspection et de consultation en matière d’économie laitière
-Art. 29, 2 e al., deuxième phrase
+37. Ordonnance du 22 novembre 197266 sur le service d’inspection et de
+consultation en matière d’économie laitière
+Art. 29, 2e al., deuxième phrase
 Abrogée
-Art. 29, 3 e al., première phrase
+Art. 29, 3e al., première phrase
 …
 38. Ordonnance du 20 avril 198867 sur le fromage d’alpage
 Art. 7, première phrase
 …
 39. Ordonnance du 20 avril 198868 concernant l’importation, le transit et
 l’exportation d’animaux et de produits animaux (OITE)
-Art. 84, 2 e al.
+Art. 84, 2e al.
 …
 40. Ordonnance du 1er mai 197469 concernant la préparation, l’importation, le
 commerce et le contrôle des produits immunobiologiques pour usage vétérinaire
@@ -1013,7 +1006,7 @@ Art. 9, ch. 9.1.1
 …
 41. Ordonnance du 30 octobre 198570 concernant les émoluments perçus par
 l’Office vétérinaire fédéral (OEVET)
-Art. 10, 1 er al., première phrase
+Art. 10, 1er al., première phrase
 …
 
 66
@@ -1037,24 +1030,27 @@ Autorités judiciaires fédérales
 
 42. Ordonnance du 15 janvier 196971 sur la garantie contre les risques
 à l’exportation
-Art. 24, titre médian, 2 e et 3e al.
+Art. 24, titre médian, 2e et 3e al.
 …
 3 Abrogé
 
-43. Ordonnance du 19 septembre 198372 concernant l’exécution de l’Accord international sur le café de 1983
+43. Ordonnance du 19 septembre 198372 concernant l’exécution de l’Accord
+international sur le café de 1983
 Art. 9, 2e al.
 …
-44. Ordonnance du 15 décembre 198673 concernant l’exécution de l’Accord international de 1986 sur le cacao
+44. Ordonnance du 15 décembre 198673 concernant l’exécution de l’Accord
+international de 1986 sur le cacao
 Art. 9, 2e al.
 …
-45. Ordonnance du 1er décembre 198074 sur les demandes d’indemnisation envers l’étranger
+45. Ordonnance du 1er décembre 198074 sur les demandes d’indemnisation
+envers l’étranger
 Chapitre 2 (art. 13 à 15)
 Abrogés
 Titre précédant l’article 16
 …
 Art. 16
 …
-Art. 17, 1 er al.
+Art. 17, 1er al.
 …
 
 71
@@ -1076,9 +1072,9 @@ et d’arbitrage
 
 173.31
 
-Art. 18, 1 er et 3e al.
+Art. 18, 1er et 3e al.
 …
-Art. 20, 1 er al.
+Art. 20, 1er al.
 …
 Art. 21
 …
