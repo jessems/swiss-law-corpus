@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Ordinanza del 18 ottobre 2000 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010101-it-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 18 ottobre 2000 (Stato 28 novembre 2000)
+del 18 ottobre 2000 (Stato 8 maggio 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981 sull’agricoltura;
-visto l’articolo 4 della legge federale del 4 ottobre 19742 a sostegno di
-provvedimenti per migliorare le finanze federali,
+visto l’articolo 4 della legge federale del 4 ottobre 19742
+a sostegno di provvedimenti per migliorare le finanze federali,
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -27,8 +27,7 @@ Art. 1
 Campo d’applicazione
 
 La presente ordinanza disciplina la riscossione delle tasse da parte dell’Ufficio federale dell’agricoltura, comprese le stazioni federali di ricerca, (Ufficio federale) per
-prestazioni e decisioni nell’ambito della legge federale del 29 aprile 19983
-sull’agricoltura e dei relativi atti normativi d’esecuzione.
+prestazioni e decisioni nell’ambito della legge federale del 29 aprile 19983 sull’agricoltura e dei relativi atti normativi d’esecuzione.
 Art. 2
 
 Deroghe al campo di applicazione
@@ -41,10 +40,10 @@ tasse e spese nella procedura amministrativa.
 
 effettuate per mezzo di un permesso generale di importazione (PGI) sono disciplinate nell’allegato 7 dell’ordinanza del 7 dicembre 19985 concernente l’importazione
 di prodotti agricoli.
-3 La presente ordinanza non è applicabile alle prestazioni di servizio per terzi che
+2bis Le tasse per i controlli legati al rilascio di un passaporto delle piante sostitutivo o
 
-intendano utilizzarne i risultati a scopi commerciali. Per siffatte prestazioni è convenuta una retribuzione fondata sul principio della copertura totale dei costi e adeguata
-alle condizioni del mercato.
+di un certificato fitosanitario per l’esportazione nonché le tasse per i controlli fitosanitari alla frontiera sono disciplinate dall’articolo 48 dell’ordinanza del 28 febbraio
+20016 sulla protezione dei vegetali.7
 
 RU 2000 2698
 1
@@ -57,14 +56,23 @@ RS 910.1
 RS 172.041.0
 5
 RS 916.01
+6
+RS 916.20
+7
+Introdotto dall’art. 51 n. 5 dell’O del 28 feb. 2001 sulla protezione dei vegetali, in vigore
+dal 1° lug. 2001 (RS 916.20).
 
 1
 
 910.11
 
-Art. 3
-
 Agricoltura
+
+3 La presente ordinanza non è applicabile alle prestazioni di servizio per terzi che
+intendano utilizzarne i risultati a scopi commerciali. Per siffatte prestazioni è convenuta una retribuzione fondata sul principio della copertura totale dei costi e adeguata
+alle condizioni del mercato.
+
+Art. 3
 
 Obbligo di pagare le tasse
 
@@ -90,9 +98,9 @@ Art. 5
 
 Calcolo delle tasse
 
-1 Le tasse per le prestazioni di servizio e le decisioni sono calcolate secondo il
+1 Le tasse per le prestazioni di servizio e le decisioni sono calcolate secondo il tem-
 
-tempo impiegato applicando una tariffa oraria di 90 a 200 franchi, per quanto la loro
+po impiegato applicando una tariffa oraria di 90 a 200 franchi, per quanto la loro
 aliquota non sia fissata nell’allegato.
 2 Se le prestazioni di servizio e le decisioni per le quali è fissata un’aliquota nell’allegato necessitano lavori amministrativi insoliti, le tasse sono calcolate secondo il
 tempo impiegato.
@@ -109,8 +117,7 @@ Art. 7
 
 Esborsi
 
-Sono considerate esborsi le spese supplementari concernenti una determinata
-prestazione o decisione:
+Sono considerate esborsi le spese supplementari concernenti una determinata prestazione o decisione:
 
 2
 
@@ -123,6 +130,8 @@ b.
 
 le spese di viaggio e di trasporto;
 
+Ordinanza sulle tasse UFAG
+
 c.
 
 le spese per lavori eseguiti da terzi, da esperti o da altri incaricati;
@@ -130,8 +139,6 @@ le spese per lavori eseguiti da terzi, da esperti o da altri incaricati;
 d.
 
 le spese di traduzione.
-
-Ordinanza sulle tasse UFAG
 
 Art. 8
 
@@ -180,6 +187,12 @@ Prescrizione
 
 di tassa.
 
+3
+
+910.11
+
+Agricoltura
+
 Sezione 2: Disposizioni finali
 Art. 14
 
@@ -188,25 +201,16 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-6
-
-l’ordinanza del 17 giugno 19966 concernente gli emolumenti delle stazioni
+l’ordinanza del 17 giugno 19968 concernente gli emolumenti delle stazioni
 federali di ricerche agrarie;
-
-[RU 1996 1808]
-
-3
-
-910.11
 
 2.
 
+l’ordinanza del 7 dicembre 19989 concernente le tasse dell’Ufficio federale
+dell’agricoltura.
+
 Art. 15
 
-Agricoltura
-
-l’ordinanza del 7 dicembre 19987 concernente le tasse dell’Ufficio federale
-dell’agricoltura.
 Disposizione transitoria
 
 Per le prestazioni e le procedure ancora pendenti al momento dell’entrata in vigore
@@ -217,10 +221,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-7
+8
+9
 
 4
 
+[RU 1996 1808]
 [RU 1998 3088]
 
 Ordinanza sulle tasse UFAG
@@ -232,19 +238,18 @@ Allegato
 
 Tasse per particolari prestazioni di servizio e decisioni
 in applicazione delle seguenti ordinanze:
-1
-
-Ordinanza DOP/IGP del 28 maggio 19978:
-
 Fr.
 
+1
+
+Ordinanza DOP/IGP del 28 maggio 199710:
 Consultazione del registro (art. 13)
 
 20
 
 2
 
-Ordinanza del 22 settembre 19979 sull’agricoltura
+Ordinanza del 22 settembre 199711 sull’agricoltura
 biologica:
 
 2.1
@@ -273,13 +278,14 @@ Esame di una domanda di autorizzazione particolare
 
 2.4
 
-Esame delle domande di deroga per la preparazione di alimenti conformemente alla vecchia legislazione (art. 36)
+Esame delle domande di deroga per la preparazione di
+alimenti conformemente alla vecchia legislazione (art. 36)
 
 200
 
 3
 
-Ordinanza del 7 dicembre 199810 sulle zone agricole:
+Ordinanza del 7 dicembre 199812 sulle zone agricole:
 
 3.1
 
@@ -293,14 +299,14 @@ secondo la portata (art. 6)
 
 4
 
-Ordinanza dell’UFAG del 7 dicembre 199811 concernente
+Ordinanza dell’UFAG del 7 dicembre 199813 concernente
 il controllo dei mosti d’uva, dei succhi d’uva e dei vini
 destinati all’esportazione:
 
 4.1
 
-Analisi standard per il controllo della qualità del mosto d’uva
-e del succo d’uva (art. 2)
+Analisi standard per il controllo della qualità del mosto
+d’uva e del succo d’uva (art. 2)
 
 180
 
@@ -311,22 +317,13 @@ e del mosto d’uva parzialmente fermentato (art. 2)
 
 250
 
-4.3
-
-Altre analisi (art. 2)
-a. acido sorbico, HPLC
-b. cenere sola, gravimetria
-
-8
-9
 10
 11
+12
+13
 
 300
 200-1500
-
-50
-80
 
 RS 910.12
 RS 910.18
@@ -339,13 +336,25 @@ RS 916.145.211
 
 Agricoltura
 
+Fr.
+
+4.3
+
+Altre analisi (art. 2)
+a. acido sorbico, HPLC
+b. cenere sola, gravimetria
+
+50
+80
+
 5
 
-Ordinanza del 7 dicembre 199812 sulle sementi:
+Ordinanza del 7 dicembre 199814 sulle sementi:
 
 5.1
 
-Trattamento di una domanda d’iscrizione nel catalogo nazionale delle varietà o nella lista delle varietà (art. 4 e 9)
+Trattamento di una domanda d’iscrizione nel catalogo
+nazionale delle varietà o nella lista delle varietà (art. 4 e 9)
 
 150
 
@@ -359,19 +368,17 @@ Controllo della selezione a scopo di conservazione (art. 6)
 
 Controllo di sementi e di tuberi seme (art. 22 cpv. 4)
 Analisi completa (purezza, facoltà germinativa, numero di
-sementi estranee e tenore in acqua) di campioni depurati per la
-certificazione di sementi di:
+sementi estranee e tenore in acqua) di campioni depurati
+per la certificazione di sementi di:
 a. cereali, mais e leguminose a grossi granelli
 b. specie di trifogli e di graminacee
 
 55
 90
 
-Fr.
-
 6
 
-Ordinanza del DFE del 7 dicembre 199813 sulle sementi
+Ordinanza del DFE del 7 dicembre 199815 sulle sementi
 e i tuberi-seme:
 
 6.1
@@ -407,7 +414,7 @@ Controllo colturale, per campione
 
 7
 
-Ordinanza del 23 giugno 199914 sui prodotti fitosanitari:
+Ordinanza del 23 giugno 199916 sui prodotti fitosanitari:
 
 7.1
 
@@ -425,10 +432,26 @@ del titolare della prima autorizzazione (art. 14)
 
 7.3
 
-Tassa di base per il trattamento di una domanda per la seconda
-autorizzazione senza il consenso del titolare della prima autorizzazione (art. 14)
+Tassa di base per il trattamento di una domanda per la seconda autorizzazione senza il consenso del titolare della
+prima autorizzazione (art. 14)
 
 1400
+
+14
+15
+16
+
+6
+
+RS 916.151
+RS 916.151.1
+RS 916.161
+
+910.11
+
+Ordinanza sulle tasse UFAG
+
+Fr.
 
 7.4
 
@@ -436,83 +459,76 @@ Esame dei prodotti fitosanitari (art. 8)
 a. esami chimici e fisicochimici
 b. esami biologici
 
+30–500
+1900–11 000
+
 7.5
-
-12
-13
-14
-
-6
 
 Rilascio di certificati d’esportazione (art. 9 cpv. 5)
 
-RS 916.151
-RS 916.151.1
-RS 916.161
-
-30-500
-1900-11 000
-60
-
-Ordinanza sulle tasse UFAG
-
-910.11
-
 8
 
-Ordinanza del 26 gennaio 199415 sui concimi:
+Ordinanza del 26 gennaio 199417 sui concimi:
 
 8.1
 
-Tassa di base per il trattamento di una domanda d’autorizzazione di un concime (art. 11)
+Tassa di base per il trattamento di una domanda
+d’autorizzazione di un concime (art. 11)
 
 200
 
 8.2
 
-Tassa di base per il trattamento di una domanda d’iscrizione
-nella lista dei concimi (art. 8)
+Tassa di base per il trattamento di una domanda
+d’iscrizione nella lista dei concimi (art. 8)
 
 100
 
 8.3
 
 Analisi di controllo (art. 23)
-Analisi della composta
-MS, MO, conduttività, N, P, K, Ca, Mg, Cd, Cr, Cu, Hg, Ni,
-Pb, Zn
-Analisi dei fanghi di depurazione
-MS, MO, N, NH4+, P, Ca, Mg, Cd, Co, Cr, Cu, Hg, Mo, Ni,
-Pb, Zn
+Analisi della
+composta
 
-Fr.
+60
+
+MS, MO, conduttività, N, P, K, Ca,
+Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
 
 570
+
+Analisi dei fanghi di MS, MO, N, NH4+, P, Ca, Mg, Cd,
+Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
+depurazione
 
 590
 
 9
 
-Ordinanza del 26 maggio 199916 sugli alimenti per animali:
+Ordinanza del 26 maggio 199918 sugli alimenti per
+animali:
 
 9.1
 
-Tassa di base per il trattamento di una domanda d’iscrizione
-nella lista degli alimenti per animali o nella lista degli additivi
-e degli alimenti dietetici omologati (art. 5 e 7)
+Tassa di base per il trattamento di una domanda
+d’iscrizione nella lista degli alimenti per animali o nella
+lista degli additivi e degli alimenti dietetici omologati
+(art. 5 e 7)
 
 100
 
 9.2
 
-Tassa di base per il trattamento di una domanda d’iscrizione
-nella lista degli alimenti OGM per animali (art. 6)
+Tassa di base per il trattamento di una domanda
+d’iscrizione nella lista degli alimenti OGM per animali
+(art. 6)
 
 1400
 
 9.3
 
-Tassa di base per il trattamento di una domanda d’autorizzazione di un alimento per animali (art. 8)
+Tassa di base per il trattamento di una domanda
+d’autorizzazione di un alimento per animali (art. 8)
 
 1400
 
@@ -525,47 +541,23 @@ del titolare della prima autorizzazione (art. 9)
 
 9.5
 
-Tassa di base per il trattamento di una domanda per la seconda
-autorizzazione senza il consenso del titolare della prima autorizzazione (art. 9)
+Tassa di base per il trattamento di una domanda per la seconda autorizzazione senza il consenso del titolare della
+prima autorizzazione (art. 9)
 
 1400
 
 9.6
 
 Tassa di base per il controllo degli alimenti per animali
-(art. 25) per quanto il prodotto sia in ordine; in caso contrario
-la tassa è calcolata in funzione del lavoro necessario
+(art. 25) per quanto il prodotto sia in ordine; in caso contrario la tassa è calcolata in funzione del lavoro necessario
 
 70
 
-10
-
-Ordinanza del 13 aprile 199917 sull’assicurazione
-della qualità nell’economia lattiera:
-
-10.1
-
-Tassa di base per il trattamento di una domanda di riconoscimento dei:
-a. prodotti chimici di pulizia e di disinfezione combinate
-(art. 22 cpv. 1 e 25 cpv. 3)
-
-15
-16
 17
-
-650
-
-b. prodotti chimici di pulizia (art. 22 cpv. 1 e 25 cpv. 3)
-
-500
-
-c. prodotti chimici di disinfezione (art. 22 cpv. 1 e 25 cpv. 3)
-
-650
+18
 
 RS 916.171
 RS 916.307
-RS 916.351.021.1
 
 7
 
@@ -575,31 +567,40 @@ Agricoltura
 
 Fr.
 
-d. prodotti per l’igiene delle mammelle prima della mungitura
-nonché unguenti per la mungitura (art. 20 cpv. 5 e 7)
+10
 
-750
+Ordinanza del 13 aprile 199919 sull’assicurazione
+della qualità nell’economia lattiera:
 
+10.1
+
+Tassa di base per il trattamento di una domanda di riconoscimento dei:
+a. prodotti chimici di pulizia e di disinfezione combinate
+(art. 22 cpv. 1 e 25 cpv. 3)
+b. prodotti chimici di pulizia (art. 22 cpv. 1 e 25 cpv. 3)
+c. prodotti chimici di disinfezione
+(art. 22 cpv. 1 e 25 cpv. 3)
+d. prodotti per l’igiene delle mammelle prima della
+mungitura nonché unguenti per la mungitura
+(art. 20 cpv. 5 e 7)
 e. mezzi di lotta contro le mosche a base di insetticidi
 (art. 10 cpv. 3)
-
-500
 
 10.2
 
 Concessione di un secondo riconoscimento con il consenso
 del titolare del primo riconoscimento
 
-330
-
 11
 
-Ordinanza del 13 aprile 199918 concernente l’assicurazione
-della qualità nella trasformazione artigianale del latte:
+Ordinanza del 13 aprile 199920 concernente
+l’assicurazione della qualità nella trasformazione
+artigianale del latte:
 
 11.1
 
-Tassa di base per il trattamento di una domanda di riconoscimento dei:
+Tassa di base per il trattamento di una domanda di
+riconoscimento dei:
 a. prodotti chimici di pulizia e di disinfezione combinate
 (art. 29 cpv. 1, 64 cpv. 1 e 92 cpv. 1)
 b. prodotti chimici di pulizia
@@ -609,14 +610,23 @@ c. prodotti chimici di disinfezione
 
 11.2
 
-18
+19
+20
 
 8
 
 Concessione di un secondo riconoscimento con il consenso
 del titolare del primo riconoscimento
 
+RS 916.351.021.1
 RS 916.351.021.3
+
+650
+500
+650
+750
+500
+330
 
 650
 500
