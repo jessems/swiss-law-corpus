@@ -1,0 +1,60 @@
+---
+jurisdiction: "SZ"
+number: "772.511.1"
+title: "Vertrag zwischen den Kantonen Schwyz und St. Gallen über die Schwebenetzfischerei im Zürich-Obersee"
+lang: "de"
+version: "1962-07-11"
+source: "https://www.lexfind.ch/tolv/85151/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17270"
+format: "pdf"
+---
+
+772.511.1
+Vertrag zwischen den Kantonen Schwyz und St. Gallen über die Schwebenetz1
+fischerei im Zürich-Obersee
+(Vom 9./24. Juli 1945)
+
+Die Regierungen der Kantone Schwyz und St. Gallen,
+gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus
+und St. Gallen betreffend die Fischerei im Zürichsee, Linthkanal und Walensee
+2
+vom 27. Dezember 1944,
+
+beschliessen:
+Art. 1
+Die von den beiden Vertragskantonen erteilten Bewilligungen zur Ausübung der
+Schwebnetzfischerei berechtigen auch zum Fischfang im Seegebiet des andern
+Kantons.
+Art. 2
+
+3
+
+Art. 3
+Die Ausübung der Fischerei hat sich nach den durch die Fischereikommission
+für den Zürichsee, Linthkanal und Walensee erlassenen Bestimmungen zu richten.
+Art. 4
+Dieser Vertrag tritt nach Annahme durch die beiden Kantone nach Genehmigung
+4
+durch den Bundesrat auf die Dauer von drei Jahren in Kraft. Der Vertrag kann
+jeweils auf den gleichen Zeitpunkt wie die Übereinkunft der Kantone Zürich,
+Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und
+Walensee gekündigt werden. Er gilt jeweilen für weitere drei Jahre, sofern er
+nicht ein Jahr vor Ablauf der Vertragsdauer durch einen der beiden Kantone
+gekündigt wird.
+1
+
+GS 12-418 mit Abänderungen vom 7./28. Februar 1962 (GS 14-604).
+GS 12-401.
+3
+Aufgehoben durch Vertrag vom 7./28. Februar 1962.
+4
+Vom Bundesrat am 5. Oktober 1945, vom Regierungsrat des Kantons St. Gallen am 9. Juli
+1945 und vom Regierungsrat des Kantons Schwyz am 24. Juli 1945 genehmigt. Die revidierten
+Vorschriften wurden vom Bundesrat am 11. Juli 1962, vom Regierungsrat des Kantons Schwyz
+am 7. Februar 1962 und vom Regierungsrat des Kantons St. Gallen am 28. Februar 1962
+genehmigt.
+2
+
+SRSZ 1.1.2015
+
+1
