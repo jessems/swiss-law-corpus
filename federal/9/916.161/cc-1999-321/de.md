@@ -4,8 +4,8 @@ sr: "916.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/321"
 title: "Verordnung vom 23. Juni 1999 über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung)"
 lang: "de"
-version: "2004-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/321/20040915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-321-20040915-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/321/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-321-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.161
 
 (Pflanzenschutzmittel-Verordnung)
-vom 23. Juni 1999 (Stand am 7. September 2004)
+vom 23. Juni 1999 (Stand am 18. Januar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 148a Absatz 3, 158 Absatz 2, 159a, 160 Absätze 1–7, 161,
@@ -58,8 +58,8 @@ SR 817.0
 6
 SR 946.51
 7
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 
 1
 
@@ -138,10 +138,10 @@ geografisch begrenzt auftritt.
 
 2
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 
 Pflanzenschutzmittel
 
@@ -186,7 +186,8 @@ Gesuchstellers in der Schweiz;
 
 b.
 
-die Bezeichnung, unter welcher das Pflanzenschutzmittel in Verkehr gebracht werden soll;
+die Bezeichnung, unter welcher das Pflanzenschutzmittel in Verkehr
+gebracht werden soll;
 
 c.
 
@@ -210,12 +211,12 @@ g.12 genaue und vollständige Angaben über die Eigenschaften des Pflanzenschutz
 11
 12
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 
 3
 
@@ -281,8 +282,8 @@ andere Erhebungen durchführen oder durchführen lassen.
 
 4
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 SR 814.013
 SR 813.01
 
@@ -302,7 +303,8 @@ wenn die Gesuchstellerin oder der Gesuchsteller:
 a.
 
 bei den Versuchen und Erhebungen nicht mitwirkt, indem er oder sie beispielsweise das Pflanzenschutzmittel nicht in der benötigten Menge oder –
-bei Versuchen, die über den üblichen Rahmen hinausgehen – Personal, Geräte, Versuchseinrichtungen usw. nicht unentgeltlich zur Verfügung stellt;
+bei Versuchen, die über den üblichen Rahmen hinausgehen – Personal,
+Geräte, Versuchseinrichtungen usw. nicht unentgeltlich zur Verfügung stellt;
 oder
 
 b.
@@ -324,7 +326,8 @@ Gesuchstellers;
 
 b.
 
-die Bezeichnung, unter welcher das Pflanzenschutzmittel in Verkehr gebracht werden darf;
+die Bezeichnung, unter welcher das Pflanzenschutzmittel in Verkehr
+gebracht werden darf;
 
 c.
 
@@ -407,14 +410,15 @@ und das Bundesamt für Gesundheit (BAG) an.19
 
 a.
 
-die Anforderungen dieser Verordnung und der Freisetzungsverordnung erfüllt sind;
+die Anforderungen dieser Verordnung und der Freisetzungsverordnung
+erfüllt sind;
 
 b.
 
 das BAG gestützt auf das LMG dem Inverkehrbringen zustimmt.20
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 4 der Freisetzungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.911).
@@ -485,8 +489,8 @@ weder die Umwelt noch mittelbar den Menschen gefährden kann und wenn:
 
 21
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 
 7
 
@@ -522,7 +526,8 @@ melderin oder des Zweitanmelders nicht auf die Angaben der Erstanmelderin oder
 des Erstanmelders zurück:
 a.
 
-sofern die Zweitanmelderin oder der Zweitanmelder keinen Nachweis erbringt, von der Inhaberin oder dem Inhaber der Erstbewilligung ermächtigt
+sofern die Zweitanmelderin oder der Zweitanmelder keinen Nachweis
+erbringt, von der Inhaberin oder dem Inhaber der Erstbewilligung ermächtigt
 worden zu sein, deren oder dessen Angaben zu benützen; oder
 
 b.
@@ -536,9 +541,10 @@ c.
 
 2bis Hat das Bundesamt auf Grund neuer Erkenntnisse Unterlagen nachgefordert oder
 
-sind ihm auf Anregung der Behörden Unterlagen zur Schliessung von Indikationslücken eingereicht worden, so greift das Bundesamt während fünf Jahren nach seinem
-Entscheid, der auf diesen Daten beruht, nicht zu Gunsten einer anderen Gesuchstellerin oder eines anderen Gesuchstellers auf diese Unterlagen zurück. Die Schutzdauer der Unterlagen nach Absatz 2 wird von der Schutzdauer der nachgereichten
-Unterlagen nicht berührt.23
+sind ihm auf Anregung der Behörden Unterlagen zur Schliessung von Indikationslücken eingereicht worden, so greift das Bundesamt während fünf Jahren nach
+seinem Entscheid, der auf diesen Daten beruht, nicht zu Gunsten einer anderen
+Gesuchstellerin oder eines anderen Gesuchstellers auf diese Unterlagen zurück. Die
+Schutzdauer der Unterlagen nach Absatz 2 wird von der Schutzdauer der nachgereichten Unterlagen nicht berührt.23
 3 Wer eine Zweitbewilligung für ein bereits bewilligtes Pflanzenschutzmittel bean-
 
 tragen will, muss sich vor der Durchführung von Experimenten mit Wirbeltieren
@@ -552,8 +558,8 @@ gegenseitig zur Verfügung stellen. Es kann das Verfahren zur Verwertung solcher
 
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5421).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 
 Pflanzenschutzmittel
 
@@ -595,7 +601,10 @@ a.
 
 in der Schweiz ein Pflanzenschutzmittel bewilligt ist, welches gleichartige
 wertbestimmende Eigenschaften, vor allem den gleichen Gehalt an Wirkstoffen, und den gleichen Formulierungstyp aufweist. Bei der Prüfung, ob
-diese Voraussetzungen erfüllt sind, verlässt sich das Bundesamt auf die Angaben im Verzeichnis der Pflanzenschutzmittel im Herkunftsland; weiter gehende Angaben berücksichtigt es, soweit sie ihm vorliegen oder zur Kenntnis gebracht werden;
+diese Voraussetzungen erfüllt sind, verlässt sich das Bundesamt auf die
+Angaben im Verzeichnis der Pflanzenschutzmittel im Herkunftsland; weiter
+gehende Angaben berücksichtigt es, soweit sie ihm vorliegen oder zur
+Kenntnis gebracht werden;
 
 b.
 
@@ -605,21 +614,22 @@ c.
 
 der Schutz der Angaben der erstanmeldenden Person in der Schweiz gewährleistet ist; Artikel 14 findet sinngemäss Anwendung.
 
-4 Die Verfügung wird im Bundesblatt veröffentlicht und nennt:
-
-a.
-
-das Herkunftsland;
-
 9
 
 916.161
 
 Landwirtschaft
 
+4 Die Verfügung wird im Bundesblatt veröffentlicht und nennt:
+
+a.
+
+das Herkunftsland;
+
 b.
 
-die Bezeichnung, unter welcher das Pflanzenschutzmittel in Verkehr gebracht werden darf;
+die Bezeichnung, unter welcher das Pflanzenschutzmittel in Verkehr
+gebracht werden darf;
 
 c.
 
@@ -675,18 +685,13 @@ Verzeichnis
 Das Bundesamt veröffentlicht gemeinsam mit dem BAG periodisch ein nachgeführtes Verzeichnis der Pflanzenschutzmittel, die rechtskräftig in die Listen nach Artikel
 15 sowie nach Artikel 17a der Giftverordnung vom 19. September 198324 aufgenommen worden sind.
 Art. 18
+1 Die
 
 Einfuhr und Generaleinfuhrbewilligung
-
-1 Die
 
 Einfuhr von Pflanzenschutzmitteln bedarf einer Generaleinfuhrbewilligung
 (GEB).
 
-2 Die GEB wird auf schriftliches Gesuch hin Personen erteilt, die in der Schweiz
-
-Wohnsitz oder Sitz haben.
-3 Sie ist unbefristet gültig und nicht übertragbar.
 24
 
 10
@@ -697,6 +702,10 @@ Pflanzenschutzmittel
 
 916.161
 
+2 Die GEB wird auf schriftliches Gesuch hin Personen erteilt, die in der Schweiz
+
+Wohnsitz oder Sitz haben.
+3 Sie ist unbefristet gültig und nicht übertragbar.
 4 Die zollmeldepflichtige Person muss in der Zolldeklaration die Nummer der GEB
 
 des Importeurs angeben.
@@ -746,11 +755,7 @@ können.
 2 Pflanzenschutzmittel, die aus gentechnisch veränderten Organismen bestehen oder
 
 solche enthalten, können nicht nach Absatz 1 zugelassen werden.
-3 Das Bundesamt erlässt in den Fällen nach Absatz 1 Buchstabe b eine Allgemein-
 
-verfügung, die im Bundesblatt veröffentlicht wird. Bei der Prüfung, ob die Voraussetzungen für eine Zulassung erfüllt sind, stützt sich das Bundesamt auf Tatsachen
-und Angaben, die für das Pflanzenschutzmittel allgemein bekannt sind. Solche
-Zulassungen sind befristet.
 25
 
 SR 0.632.20, Anhang 1C
@@ -760,6 +765,12 @@ SR 0.632.20, Anhang 1C
 916.161
 
 Landwirtschaft
+
+3 Das Bundesamt erlässt in den Fällen nach Absatz 1 Buchstabe b eine Allgemein-
+
+verfügung, die im Bundesblatt veröffentlicht wird. Bei der Prüfung, ob die Voraussetzungen für eine Zulassung erfüllt sind, stützt sich das Bundesamt auf Tatsachen
+und Angaben, die für das Pflanzenschutzmittel allgemein bekannt sind. Solche
+Zulassungen sind befristet.
 
 4. Abschnitt:26 Wirkstoffliste
 Art. 22a
@@ -803,14 +814,18 @@ Art. 22c
 Streichung von Wirkstoffen aus Anhang 1a
 
 Das Departement streicht einen Wirkstoff aus Anhang 1a, wenn:
-
+a.
 26
 
 12
 
-a.
-
 er in Anhang 1b aufgenommen worden ist und niemand ein Gesuch für dessen Überprüfung eingereicht hat;
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
+
+Pflanzenschutzmittel
+
+916.161
 
 b.
 
@@ -821,12 +836,6 @@ c.
 
 die Überprüfung des Wirkstoffes zeigt, dass die Voraussetzungen nach Artikel 4 nicht erfüllt sind; die Ergebnisse der Überprüfung des Wirkstoffes in
 der Europäischen Gemeinschaft werden dabei berücksichtigt.
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
-
-Pflanzenschutzmittel
-
-916.161
 
 3. Kapitel: Kennzeichnung und Verpackung
 Art. 23
@@ -867,14 +876,6 @@ veränderten Organismen von weniger als einem Masseprozent enthalten, kann das
 Bundesamt im Einvernehmen mit den andern am Zulassungsverfahren beteiligten
 Ämtern im Einzelfall von der Deklarationspflicht befreien.
 
-Art. 26
-
-Gemäss Liste zugelassene Pflanzenschutzmittel
-
-1 Bei Pflanzenschutzmitteln, die auf Grund der Aufnahme in die Liste nach Arti-
-
-kel 15 zugelassen sind, muss die Gebrauchsanweisung nach Artikel 19 mit der Verpackung mitgeliefert werden.
-
 27
 28
 
@@ -885,9 +886,15 @@ im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 47
 13
 
 916.161
+Art. 26
 
 Landwirtschaft
 
+Gemäss Liste zugelassene Pflanzenschutzmittel
+
+1 Bei Pflanzenschutzmitteln, die auf Grund der Aufnahme in die Liste nach Arti-
+
+kel 15 zugelassen sind, muss die Gebrauchsanweisung nach Artikel 19 mit der Verpackung mitgeliefert werden.
 2 Kennzeichnungen,
 
 Verpackungsaufschriften und die Gefahrenkennzeichnungen
@@ -925,24 +932,24 @@ Internationale Harmonisierung
 Das Departement kann Ausführungsbestimmungen erlassen; es berücksichtigt dabei
 die entsprechenden Vorschriften und Normen internationaler Organisationen nach
 Anhang 1.
+29
+
+14
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
+
+Pflanzenschutzmittel
+
 Art. 30
+
+916.161
 
 Vollzug
 
 1 Dem Bundesamt obliegt der Vollzug dieser Verordnung, insbesondere die Zulas-
 
 sung von Pflanzenschutzmitteln.
-29
-
-14
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421).
-
-Pflanzenschutzmittel
-
-916.161
-
 2 Die Kantone sind für die Marktüberwachung von Pflanzenschutzmitteln und für
 
 die Kontrolle der vorschriftsgemässen Anwendung von Pflanzenschutzmitteln verantwortlich. Das Bundesamt nimmt diese Aufgaben subsidiär wahr.
@@ -994,21 +1001,21 @@ eine Kopie des Verzeichnisses abzugeben.
 
 den Unterhalt der davon betroffenen Gegenstände zu treffen. Er kann zu diesem
 Zweck den an diesen Gegenständen Berechtigten Weisungen erteilen.
-5 Sichergestellte Gegenstände und die betroffenen Pflanzenschutzmittel können ein-
-
-gezogen oder zum Export freigegeben werden.
-
 30
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-5421, 2004 627).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421, 2004 627).
 
 15
 
 916.161
-Art. 34
 
 Landwirtschaft
+
+5 Sichergestellte Gegenstände und die betroffenen Pflanzenschutzmittel können ein-
+
+gezogen oder zum Export freigegeben werden.
+Art. 34
 
 Aufgaben der Zollorgane
 
@@ -1077,10 +1084,11 @@ Economic Co-operation and Development, Paris 1998.
 
 2.
 
-Guidelines and Criteria for the Evaluation of Dossiers and for the Preparation of Reports by Regulatory Authorities in OECD Countries Relating to the Evaluation of Active Substances, the Registration of Plant
-Protection Products and the Establishment of Maximum Residue Limits
-(MRLs) and Import Tolerances. OECD Environmental Health and Safety
-Publications Series on Pesticides No. 8. Environment Directorate Organisation for Economic Co-operation and Development, Paris 1998.
+Guidelines and Criteria for the Evaluation of Dossiers and for the Preparation of Reports by Regulatory Authorities in OECD Countries
+Relating to the Evaluation of Active Substances, the Registration of
+Plant Protection Products and the Establishment of Maximum Residue
+Limits (MRLs) and Import Tolerances. OECD Environmental Health and
+Safety Publications Series on Pesticides No. 8. Environment Directorate Organisation for Economic Co-operation and Development, Paris 1998.
 
 3.
 
@@ -1112,6 +1120,8 @@ S-methyl benzo[1,2,3]thiadiazol-7-carbothioate
 Acibenzolar-S-methyl
 
 18
+
+35
 
 135158-54-2
 
@@ -1170,7 +1180,8 @@ Anhang 1a34
 
 916.161
 
-Eingefügt durch Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5421).
+Eingefügt durch Ziff. III der V vom 26. Nov. 2003 (AS 2003 5421). Bereinigt durch Ziff. I Abs. 1 der V des EVD vom 9. Dez. 2004, in Kraft seit 1. Febr. 2005
+(AS 2005 81).
 In dieser Kolonne wird das Datum für diejenigen Wirkstoffe eingetragen, die in einem Pflanzenschutzmittel enthalten sind, dessen erstmalige Bewilligung oder
 Erneuerung der Bewilligung nach Inkrafttreten dem 1. Jan. 2004 verfügt worden ist.
 
@@ -1179,7 +1190,6 @@ Erneuerung der Bewilligung nach Inkrafttreten dem 1. Jan. 2004 verfügt worden i
 Acetamiprid
 
 34
-35
 
 avermectin B1
 
@@ -2065,45 +2075,11 @@ Besondere Bedingungen
 
 916.161
 
-Ethyl(Z)-2-chlor-3-[2-chlor-5-(1,3-dioxo-4,5,6,7tetrahydroisoindol-2-yl)phenyl]acrylat
-
-(±)-2-[(E)-1-[(E)-3-chloroallyloxyimino]propyl]-5[2-(ethylthio)propyl]-3-hydroxycyclohex-2-enone
-
-prop-2-ynyl (R)-2-[4-(5-chloro-3-fluoropyridin2-yloxy)phenoxy]propionate
-
-3,6-bis(2-chlorophenyl)-1,2,4,5-tetrazine
-
-2-(2-chlorobenzyl)-4,4-dimethyl-1,2-oxazolidin-3-one 81777-89-1
-
-3,6-dichloropyridine-2-carboxylic acid
-
-1-methylhexyl (5-chloroquinolin-8-yloxy)acetate
-
-Coniothyrium minitans conidia
-
-Räuberische Käfer / coléoptères prédateurs
-
 Cyanamid
 
 2-(4-chloro-6-ethylamino-1,3,5-triazin-2-ylamino)2-methyl-proprionitril
 
 4-chloro-2-cyano-N,N-dimethyl-5-p-tolylimidazole1-sulfonamide
-
-Cinidon-ethyl
-
-Clethodim
-
-Clodinafop-propargyl
-
-Clofentezine
-
-Clomazone
-
-Clopyralid
-
-Cloquintocet-mexyl
-
-Coniothyrium minitans
 
 Cryptolaemus montrouzieri
 
@@ -2115,9 +2091,13 @@ Cyazofamid
 
 26
 
-2-hydroxyethyltrimethylammoniumchlorid
+Coniothyrium minitans conidia
 
-Cholinchlorid (CC)
+Räuberische Käfer / coléoptères prédateurs
+
+Coniothyrium minitans
+
+1-methylhexyl (5-chloroquinolin-8-yloxy)acetate
 
 120116-88-3
 
@@ -2129,23 +2109,47 @@ Cholinchlorid (CC)
 
 1702-17-6
 
+3,6-dichloropyridine-2-carboxylic acid
+
+Cloquintocet-mexyl
+
 74115-24-5
 
 105512-06-9
 
+Clopyralid
+
+prop-2-ynyl (R)-2-[4-(5-chloro-3-fluoropyridin2-yloxy)phenoxy]propionate
+
+Clodinafop-propargyl
+
 99129-21-2
+
+3,6-bis(2-chlorophenyl)-1,2,4,5-tetrazine
+
+(±)-2-[(E)-1-[(E)-3-chloroallyloxyimino]propyl]-5[2-(ethylthio)propyl]-3-hydroxycyclohex-2-enone
+
+Clethodim
 
 142891-20-1
 
-67-48-1
+2-(2-chlorobenzyl)-4,4-dimethyl-1,2-oxazolidin-3-one 81777-89-1
+
+Ethyl(Z)-2-chlor-3-[2-chlor-5-(1,3-dioxo-4,5,6,7tetrahydroisoindol-2-yl)phenyl]acrylat
+
+Cinidon-ethyl
 
 84332-86-5
+
+Clomazone
 
 ethyl (±)-3-(3,5-dichlorophenyl)-5-methyl-2,4-dioxooxazolidine-5-carboxylate
 
 Chlozolinate
 
 CAS RN
+
+Clofentezine
 
 IUPAC-Bezeichnung
 
@@ -2182,8 +2186,6 @@ Herbicide
 Herbicide
 
 Herbicide
-
-Growth regulator
 
 Fungicide
 
@@ -4173,11 +4175,11 @@ Paecilomyces fumosoroseus
 
 p-tert-amylphenol
 
-O,O-diethyl O-4-nitrophenyl phosphorothioate
-
 O,O-dimethyl O-4-nitrophenyl phosphorothioate
 
 –
+
+1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
 
 Oryzalin
 
@@ -4197,11 +4199,11 @@ Paraffinöl
 
 Para-tertiär Amylphenol
 
-Parathion
-
 Parathion-methyl
 
 Parfümöl
+
+Penconazole
 
 43
 
@@ -4228,11 +4230,11 @@ Kennnummer
 
 Pflanzenschutzmittel
 
+66246-88-6
+
 –
 
 298-00-0
-
-56-38-2
 
 80-46-6
 
@@ -4240,11 +4242,11 @@ Pflanzenschutzmittel
 
 –
 
+Fungicide
+
 Repellent
 
 Insecticide
-
-Insecticide, acaricide
 
 Disinfectant
 
@@ -4302,25 +4304,29 @@ CAS RN
 
 916.161
 
-40487-42-1
-
-13684-63-4
-
 Phlebia gigantea
 
 S-6-chloro-2,3-dihydro-2-oxobenzoxazol-3-ylmethyl
 O,O-diethylphosphorodithioate
 
-Phosalone
+O,O-dimethyl S-phthalimidomethyl phosphorodithioate 732-11-6
+
+Entomopathogenes Bakterium / bactérie entomopatho- –
+gène
+
+Raubmilben / acariens prédateurs
 
 Methyl (E)-3-methoxy-2-[2-(6-trifluoromethyl-2pyridyloxymethyl)phenyl]acrylate
 
 di-1-p-menthene
 
-2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
+Phlebia gigantea
 
-2-dimethylamino-5,6-dimethylpyrimidin-4-yl dimethyl- 23103-98-2
-carbamate
+Phosalone
+
+Phosmet
+
+Photorhabdus luminescens
 
 Phytoseiulus persimilis
 
@@ -4328,17 +4334,24 @@ Picoxystrobin
 
 Pinolene
 
-Piperonyl butoxid
+44
+
+Pirimiphos-methyl
+
+29232-93-7
+
+O,O-dimethyl O-2-diethylamino-6-methylpyrimidin4-yl phosphorothioate
 
 Pirimicarb
 
-44
-
-Raubmilben / acariens prédateurs
-
-Photorhabdus luminescens
-
 51-03-6
+
+2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
+
+2-dimethylamino-5,6-dimethylpyrimidin-4-yl dimethyl- 23103-98-2
+carbamate
+
+Piperonyl butoxid
 
 31393-98-3
 
@@ -4346,50 +4359,38 @@ Photorhabdus luminescens
 
 –
 
-O,O-dimethyl S-phthalimidomethyl phosphorodithioate 732-11-6
-
-Entomopathogenes Bakterium / bactérie entomopatho- –
-gène
-
-Phosmet
-
 2310-17-0
 
 –
 
-methyl 3-(3-methylcarbaniloyloxy)carbanilate
+13684-63-4
 
 52645-53-1
+–
 
-Phlebia gigantea
+3-phenoxybenzyl (1RS,3RS;1RS,3SR)-3-(2,2dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate
 
 Permethrin
 
-Phenmedipham
-
-Pendimethalin
+40487-42-1
 
 66063-05-6
 
-66246-88-6
-
-–
+methyl 3-(3-methylcarbaniloyloxy)carbanilate
 
 N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidine
 
-3-phenoxybenzyl (1RS,3RS;1RS,3SR)-3-(2,2dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate
+Pendimethalin
+
+Phenmedipham
+
+1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
 
 Pencycuron
 
 CAS RN
 
 Phasmarhabditis hermaphrodita –
-
-1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
-
-1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
-
-Penconazole
 
 IUPAC-Bezeichnung
 
@@ -4400,6 +4401,8 @@ Landwirtschaft
 
 Erteilung der
 Bewilligung35
+
+Insecticide; acaricide
 
 Insecticide
 
@@ -4430,14 +4433,10 @@ Herbicide
 
 Seed dressing
 
-Fungicide
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
-
-–
 
 N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]imidazole-1-carboxamide
 
@@ -4459,8 +4458,9 @@ isopropyl phenylcarbamate
 
 polymeric zinc propylenebis(dithiocarbamate)
 
-Polyurethan-Harz
-(feuchtigkeitshärtend)
+methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H- 181274-15-7
+1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate, sodium
+salt
 
 Prochloraz
 
@@ -4480,11 +4480,14 @@ Propiconazole
 
 Propineb
 
+Propoxycarbazone-sodium
+
 45
 
 –
 
-Polymer-Verbindungen
+Polyurethan-Harz
+(feuchtigkeitshärtend)
 
 12071-83-9
 
@@ -4504,11 +4507,9 @@ Polymer-Verbindungen
 
 –
 
-29232-93-7
+–
 
-O,O-dimethyl O-2-diethylamino-6-methylpyrimidin4-yl phosphorothioate
-
-Pirimiphos-methyl
+Polymer-Verbindungen
 
 CAS RN
 
@@ -4521,6 +4522,8 @@ Pflanzenschutzmittel
 
 Erteilung der
 Bewilligung35
+
+Herbicide
 
 Fungicide
 
@@ -4545,24 +4548,10 @@ Vulnerary
 
 Insecticide
 
-Insecticide; acaricide
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
-
-3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
-
-Propyzamide
-
-–
-
-(E)-4,5-dihydro-6-methyl-4-(3pyridylmethyleneamino)-1,2,4-triazin-3(2H)-one
-
-methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol3-yl]oxymethyl}phenyl) N-methoxy carbamate
-
-ethyl 2-chloro-5-(4-chloro-5-difluoromethoxy1-methylpyrazol-3-yl)-4-fluorophenoxyacetate
 
 ethyl 2-diethoxyphosphinothioyloxy5-methylpyrazolo[1,5-a]pyrimidine-6-carboxylate
 
@@ -4572,16 +4561,6 @@ Pyrethrins
 
 2’,4’-dichloro-2-(3-pyridyl)acetophenone-Omethyloxime
 
-N-(4,6-dimethylpyrimidin-2-yl)aniline
-
-Pseudaphycus maculipennis
-
-Pymetrozine
-
-Pyraclostrobin
-
-Pyraflufen-ethyl
-
 Pyrazophos
 
 Pyrethrine
@@ -4590,64 +4569,56 @@ Pyridate
 
 Pyrifenox
 
-Pyrimethanil
-
 46
+
+–
+
+ethyl 2-chloro-5-(4-chloro-5-difluoromethoxy1-methylpyrazol-3-yl)-4-fluorophenoxyacetate
+
+Pyraflufen-ethyl
+
+Quassiaextrakt
+
+methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol3-yl]oxymethyl}phenyl) N-methoxy carbamate
+
+Pyraclostrobin
+
+N-(4,6-dimethylpyrimidin-2-yl)aniline
+
+(E)-4,5-dihydro-6-methyl-4-(3pyridylmethyleneamino)-1,2,4-triazin-3(2H)-one
+
+Pymetrozine
+
+Quarzsand
+
+–
+
+Pseudaphycus maculipennis
+
+Quarzsand
 
 –
 
 Proteine
 
-52888-80-9
+Pyrimethanil
+
+1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,
+3-trifluoropropyl)-phenylsulfonyl]-urea
 
 Prosulfuron
+
+–
+
+–
 
 53112-28-0
 
 88283-41-4
 
-121-21-1
+Insecticide
 
-13457-18-6
-
-129630-17-7
-
-175013-18-0
-
-123312-89-0
-
-–
-
-–
-
-94125-34-5
-
-S-benzyl dipropylthiocarbamate
-
-1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,
-3-trifluoropropyl)-phenylsulfonyl]-urea
-
-Prosulfocarb
-
-23950-58-5
-
-methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H- 181274-15-7
-1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate, sodium
-salt
-
-Propoxycarbazone-sodium
-
-CAS RN
-
-IUPAC-Bezeichnung
-
-Gebräuchliche Bezeichnung,
-Kennnummer
-
-Landwirtschaft
-
-Erteilung der
-Bewilligung35
+Repellent
 
 Fungicide
 
@@ -4658,8 +4629,6 @@ Herbicide
 Insecticide; Acaricide
 
 Fungicide
-
-Herbicide
 
 Fungicide
 
@@ -4675,12 +4644,53 @@ Herbicide
 
 Herbicide
 
-Herbicide
+13457-18-6
+121-21-1
+
+916.161
 
 Wirkungsart/
 Besondere Bedingungen
 
-916.161
+Herbicide
+
+Erteilung der
+Bewilligung35
+
+129630-17-7
+
+175013-18-0
+
+123312-89-0
+
+–
+
+–
+
+94125-34-5
+
+52888-80-9
+
+23950-58-5
+
+3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
+
+S-benzyl dipropylthiocarbamate
+
+Prosulfocarb
+
+CAS RN
+
+Propyzamide
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Landwirtschaft
+
+Rapsöl
 
 (2R,6aS,12aS)-1,2,6,6a,12, 12a-hexahydro83-79-4
 2-isopropenyl-8,9-dimethoxychromeno[3,4-b]furo[2,3h]chromen-6-one
@@ -4699,11 +4709,19 @@ fatty acid glycerol ester
 
 (±)-(EZ)-2-(1-ethoxyiminobutyl)-5-[2(ethylthio)propyl]-3-hydroxycyclohex-2-enone
 
+1-(2-methylcyclohexyl)-3-phenylurea
+
+Silikate
+
 Schwefelsaure Tonerde
 
 Sesamöl raffiniert
 
 Sethoxydim
+
+Siduron
+
+Siliciumoxyd
 
 47
 
@@ -4712,6 +4730,10 @@ Sethoxydim
 sulfur
 
 Schwefel
+
+7631-86-9
+
+1982-49-6
 
 74051-80-2
 
@@ -4737,6 +4759,8 @@ Rebenveredelungswachs
 
 68187-84-8
 
+100646-51-3
+
 916.161
 
 Insecticide; Adjuvant
@@ -4747,12 +4771,12 @@ Fungicide
 
 Herbicide, Algicide
 
-Insecticide
-
-Repellent
-
 Wirkungsart/
 Besondere Bedingungen
+
+Fungicide
+
+Herbicide
 
 Herbicide
 
@@ -4774,9 +4798,11 @@ Vulnerary
 
 rapeseed oil
 
-Rapsöl
+Quizalofop-P-ethyl
 
-100646-51-3
+124495-18-7
+
+2797-51-5
 
 Erteilung der
 Bewilligung35
@@ -4786,15 +4812,7 @@ Adjuvant
 ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
 propionate
 
-Quizalofop-P-ethyl
-
-124495-18-7
-
-2797-51-5
-
-–
-
-–
+Quinoxyfen
 
 CAS RN
 
@@ -4803,16 +4821,6 @@ Rapsölmethylester
 2-amino-3-chloro-1,4-naphthoquinone
 
 5,7-dichloro-4-quinolyl-4-fluorophenyl ether
-
-–
-
-Quassiaextrakt
-
-Quinoxyfen
-
-Quarzsand
-
-Quarzsand
 
 Quinoclamine
 
@@ -4823,44 +4831,7 @@ Kennnummer
 
 Pflanzenschutzmittel
 
-6-chloro-N2,N4-diethyl-1,3,5-triazine-2,4-diamine
-
-(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N(2methoxy-1-methyl-ethyl)-acetamide
-
-1,2-diacyl-sn-glycero-3-phosphorylcholine
-
-–
-
-mixture of spinosyn A and spinosyn D
-
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en- 148477-71-8
-4-yl 2,2 dimethylbutyrate
-
-8-tert-butyl-1,4-dioxaspiro[4.5]decan-2ylmethyl(ethyl)(propyl)amine
-
 Entomopathogene Nematoden / nématode entomopathogène
-
-Entomopathogene Nematoden / nématode entomopathogène
-
-Entomopathogene Nematoden / nématode entomopathogène
-
-Streptomyces griseoviridis
-
-Styrol-Butylacrylat-Copolymerisat
-
-Simazine
-
-S-Metolachlor
-
-Sojalecithin
-
-Sojaöl epoxidiert
-
-Spinosad
-
-Spirodiclofen
-
-Spiroxamine
 
 Steinernema carpocapsae
 
@@ -4869,19 +4840,54 @@ strain
 
 Steinernema feltiae
 
+48
+
+2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane1,3-dione
+
+Entomopathogene Nematoden / nématode entomopathogène
+
+Spiroxamine
+
+Sulcotrione
+
+Entomopathogene Nematoden / nématode entomopathogène
+
+Spirodiclofen
+
 Streptomyces griseoviridis
+
+8-tert-butyl-1,4-dioxaspiro[4.5]decan-2ylmethyl(ethyl)(propyl)amine
+
+Spinosad
+
+Styrol-Butylacrylat-Copolymerisat
+
+mixture of spinosyn A and spinosyn D
+
+Sojaöl epoxidiert
 
 Styrol-ButylacrylatCopolymerisat
 
-48
+–
 
-Silikate
+Sojalecithin
 
-Siliciumoxyd
+Streptomyces griseoviridis
 
 –
 
+1,2-diacyl-sn-glycero-3-phosphorylcholine
+
+3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en- 148477-71-8
+4-yl 2,2 dimethylbutyrate
+
 –
+
+(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N(2methoxy-1-methyl-ethyl)-acetamide
+
+S-Metolachlor
+
+99105-77-8
 
 –
 
@@ -4899,13 +4905,9 @@ Siliciumoxyd
 
 122-34-9
 
-7631-86-9
+6-chloro-N2,N4-diethyl-1,3,5-triazine-2,4-diamine
 
-1982-49-6
-
-1-(2-methylcyclohexyl)-3-phenylurea
-
-Siduron
+Simazine
 
 CAS RN
 
@@ -4918,6 +4920,8 @@ Landwirtschaft
 
 Erteilung der
 Bewilligung35
+
+Herbicide
 
 Repellent
 
@@ -4943,16 +4947,10 @@ herbicide
 
 Herbicide
 
-Fungicide
-
-Herbicide
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
-
-1-(4,6-dimethoxypyrimidin-2-yl)-3-(2ethylsulfonylimidazo[1,2-a]pyridin-3-yl-sulfonylurea
 
 O,O,O’,O’-tetraethyl dithiopyrophosphate
 
@@ -4973,7 +4971,7 @@ N-benzyl-N-isopropylpivalamide
 
 3-tert-butyl-5-chloro-6-methyluracil
 
-Sulfosulfuron
+S-tert-butylthiomethyl O,O-diethyl phosphorodithioate 13071-79-9
 
 Sulfotep
 
@@ -4993,11 +4991,13 @@ Tepraloxydim
 
 Terbacil
 
+Terbufos
+
 49
 
-N-(Phosphonomethyl)-glycintrimethylsulfoniumsalz=Glyphosat-trimesium
+1-(4,6-dimethoxypyrimidin-2-yl)-3-(2ethylsulfonylimidazo[1,2-a]pyridin-3-yl-sulfonylurea
 
-Sulfosat
+Sulfosulfuron
 
 5902-51-2
 
@@ -5019,11 +5019,9 @@ Sulfosat
 
 81591-81-3
 
-99105-77-8
+N-(Phosphonomethyl)-glycintrimethylsulfoniumsalz=Glyphosat-trimesium
 
-2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane1,3-dione
-
-Sulcotrione
+Sulfosat
 
 CAS RN
 
@@ -5036,6 +5034,8 @@ Pflanzenschutzmittel
 
 Erteilung der
 Bewilligung35
+
+Insecticide, Nematicide
 
 Herbicide
 
@@ -5059,68 +5059,40 @@ Herbicide
 
 Herbicide
 
-Herbicide
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,4diamine
-
-N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine2,4-diamine
-
-(Z)-2-chloro-1-(2,4,5-trichlorophenyl)vinyl dimethyl
-phosphate
-
-4-chlorophenyl 2,4,5-trichlorophenyl sulfone
-
-cyclohex-1-ene-1,2-dicarboximidomethyl
-(1RS,3RS:1RS,3SR)-2,2dimethyl-3-(2-methylprop1-enyl)cyclopropanecarboxylate
-
-2-(thiazol-4-yl)benzimidazole
-
-N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan2-yliden}cyanamide
-
-(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl1,3,5-oxadiazinan-4-ylidene(nitro)amine
-
-3-(4-methoxy-6-methyl-1,3,5-triazin-2ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
-
-Terbuthylazine
-
-Terbutryn
-
-Tetrachlorvinphos
-
-Tetradifon
-
-Tetramethrin
-
-Thiabendazole
-
-Thiacloprid
-
-Thiamethoxam
-
-Thifensulfuron-methyl
-
-Thiram (TMTD)
-
-50
-
-tetramethylthiuram disulfide
-
-Thiophanate-methyl
-
-137-26-8
-
-23564-05-8
+116-29-0
 
 N,N-dimethyl-1,2,3-trithian-5ylamine hydrogen oxalate 31895-22-4
 
 dimethyl 4,4’-(o-phenylene)bis(3-thioallophanate)
 
+tetramethylthiuram disulfide
+
+–
+
 Thiocyclam hydrogen oxalat
+
+Thiophanate-methyl
+
+Thiram (TMTD)
+
+Tierkörpermehl
+
+50
+
+3-(4-methoxy-6-methyl-1,3,5-triazin-2ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
+
+Thifensulfuron-methyl
+
+–
+
+137-26-8
+
+23564-05-8
 
 79277-27-3
 
@@ -5132,19 +5104,47 @@ Thiocyclam hydrogen oxalat
 
 7696-12-0
 
-116-29-0
+(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl1,3,5-oxadiazinan-4-ylidene(nitro)amine
+
+cyclohex-1-ene-1,2-dicarboximidomethyl
+(1RS,3RS:1RS,3SR)-2,2dimethyl-3-(2-methylprop1-enyl)cyclopropanecarboxylate
+
+Tetramethrin
+
+Thiamethoxam
+
+4-chlorophenyl 2,4,5-trichlorophenyl sulfone
+
+Tetradifon
 
 22248-79-9
 
+2-(thiazol-4-yl)benzimidazole
+
+(Z)-2-chloro-1-(2,4,5-trichlorophenyl)vinyl dimethyl
+phosphate
+
+Tetrachlorvinphos
+
 886-50-0
+
+N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan2-yliden}cyanamide
+
+N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine2,4-diamine
+
+Terbutryn
 
 5915-41-3
 
-S-tert-butylthiomethyl O,O-diethyl phosphorodithioate 13071-79-9
+Thiacloprid
 
-Terbufos
+N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,4diamine
+
+Terbuthylazine
 
 CAS RN
+
+Thiabendazole
 
 IUPAC-Bezeichnung
 
@@ -5155,6 +5155,8 @@ Landwirtschaft
 
 Erteilung der
 Bewilligung35
+
+Repellent
 
 Fugicide
 
@@ -5181,14 +5183,10 @@ Herbicide
 
 Herbicide
 
-Insecticide, Nematicide
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
-
-N-(dichlorofluoromethylthio)-N’,N’-dimethyl-N-ptolylsulfamide
 
 2-[1-(ethoxyimino)propyl]-3-hydroxy-5mesitylcyclohex-2-enone
 
@@ -5209,7 +5207,7 @@ dimethyl 2,2,2-trichloro-1-hydroxyethylphosphonate
 
 Parasitische Schlupfwespen / hyménoptères parasites
 
-Tolylfluanid
+Parasitische Schlupfwespen / hyménoptères parasites
 
 Tralkoxydim
 
@@ -5230,11 +5228,16 @@ Trichlorfon
 Trichogramma brassicae
 Bezdenko
 
+Trichogramma brassicae in
+Ephestia-Eiern
+
 51
 
-TiO (Titanmonoxyd)
+N-(dichlorofluoromethylthio)-N’,N’-dimethyl-N-ptolylsulfamide
 
-Titanoxyd
+Tolylfluanid
+
+–
 
 –
 
@@ -5256,11 +5259,9 @@ Titanoxyd
 
 12137-20-1
 
-–
+TiO (Titanmonoxyd)
 
-–
-
-Tierkörpermehl
+Titanoxyd
 
 CAS RN
 
@@ -5273,6 +5274,8 @@ Pflanzenschutzmittel
 
 Erteilung der
 Bewilligung35
+
+Biological agent
 
 Biological agent
 
@@ -5296,69 +5299,76 @@ Fungicide
 
 Fungicide
 
-Repellent
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-(±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H1,2,4-triazol-1-methyl)cyclopentanol
+Entomopathogener Pilz
+
+52
+
+–
+
+Verticillium lecanii
 
 Sodium dioctyl-sulpfosuccinate
 
-Trinexapac-ethyl
-
-Triticonazole
-
 Triton GR 5
 
-52
+Verbissmittel (Grundkörper)
+
+(±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H1,2,4-triazol-1-methyl)cyclopentanol
+
+Triticonazole
 
 Vaseline
 
 ethyl 4-cyclopropyl(hydroxy)methylene-3,5dioxocyclohexanecarboxylate
 
-Triforine
+Trinexapac-ethyl
 
 Vaseline
 
 N,N’-[piperazine-1,4diylbis[(trichloromethyl)methylene]]diformamide
 
-Triflusulfuron-methyl
+Triforine
 
 Octylphenoxypolyethoxyethanol
 
 Methyl 2-[4-dimethylamino-6-(2,2,2-trifluoroethoxy)- 126535-15-7
 1,3,5-triazin-2-ylcarbamoylsulfamoyl]-m-toluic acid
 
-Trifluralin
+Triflusulfuron-methyl
 
 O,O-dimethyl S-2-(1-methylcarbamoylethylthio)ethyl
 phosphorothioate
 
+1582-09-8
+
 α,α,α,-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine
 
-Triflumizole
+Trifluralin
 
 Vamidothion
 
-1582-09-8
+68694-11-1
 
 (E)-4-chloro-α,α,α-trifluoro-N-(1-imidazol-1-yl2-propoxyethylidene)-o-toluidine
 
-Trifloxystrobin
+Triflumizole
 
 Triton X 114
 
 (E,E)-methoxyimino-{2-[1-(3-trifluoromethyl-phenyl)- 141517-21-7
 ethylideneaminooxymethyl]-phenyl}-acetic acid methyl
 ester
-68694-11-1
 
-3,5,6-trichloro-2-pyridyloxyacetic acid
+Trifloxystrobin
 
-Triclopyr
+–
+
+–
 
 8009-03-8
 
@@ -5376,12 +5386,9 @@ Triclopyr
 
 55335-06-3
 
-–
+3,5,6-trichloro-2-pyridyloxyacetic acid
 
-Parasitische Schlupfwespen / hyménoptères parasites
-
-Trichogramma brassicae in
-Ephestia-Eiern
+Triclopyr
 
 CAS RN
 
@@ -5394,6 +5401,10 @@ Landwirtschaft
 
 Erteilung der
 Bewilligung35
+
+Biological agent
+
+Repellent
 
 Vulnerary
 
@@ -5419,16 +5430,10 @@ Fungicide
 
 Herbicide
 
-Biological agent
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
-
-(RS)-3-(3,5-dichlorophenyl)-5-methyl-5-vinyl-1,3oxazolidine-2,4-dione
-
-–
 
 Vinylesterpolymere
 
@@ -5437,40 +5442,34 @@ gène
 
 (Z)-tetradec-11-en-1-yl acetate
 
-Vinclozolin
-
-Vinylcopolymere
-
 Vinylesterpolymere
 
 Xenorhabdus bovienii
 
 Z11-14 Ac
 
-(Z)-tetradec-9-en-1-yl acetate
-
-(S)- α-cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (S);(1RS,3RS)/(S);(1RS,3SR) 45–55 to
-55–45 resp.
-
 zinc ethylenebis (dithiocarbamate) (polymeric)
 
 zinc bis(dimethyldithiocarbamate)
 
-Z9-14Ac
-
-zeta-Cypermethrin
+3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl2-oxopropyl)-p-toluamide
 
 Zineb
 
 Ziram
 
+Zoxamid
+
 53
 
 52315-07-8
 
-(Z)-dodec-9-en-1-yl acetate
+(S)- α-cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (S);(1RS,3RS)/(S);(1RS,3SR) 45–55 to
+55–45 resp.
 
-Z9-12 Ac
+zeta-Cypermethrin
+
+156052-68-5
 
 137-30-4
 
@@ -5478,33 +5477,37 @@ Z9-12 Ac
 
 16725-53-4
 
-(Z)-dodec-8-en-1-yl acetate
+(Z)-dodec-9-en-1-yl acetate
 
-(Z)-dodec-8-en-1-ol
-
-Z8-12 OH
+(Z)-tetradec-9-en-1-yl acetate
 
 28079-04-1
 
+Z9-14Ac
+
+Z8-12 OH
+
 20711-10-8
 
-50471-44-8
+Z9-12 Ac
 
-–
+(Z)-dodec-8-en-1-yl acetate
+
+(Z)-dodec-8-en-1-ol
 
 Z8-12 Ac
 
 Z-3,13 Octadienylacetat
 
-Entomopathogener Pilz
-
-Verticillium lecanii
-
 –
 
-–
+Vinylcopolymere
 
-Verbissmittel (Grundkörper)
+50471-44-8
+
+(RS)-3-(3,5-dichlorophenyl)-5-methyl-5-vinyl-1,3oxazolidine-2,4-dione
+
+Vinclozolin
 
 CAS RN
 
@@ -5517,6 +5520,8 @@ Pflanzenschutzmittel
 
 Erteilung der
 Bewilligung35
+
+Fungizide
 
 Fungicide
 
@@ -5543,132 +5548,125 @@ Repellent
 
 Fungicide
 
-Biological agent
-
-Repellent
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl2-oxopropyl)-p-toluamide
+01.02.2005
+15.09.2004
 
-Zoxamid
+methyl 1-(butylcarbamoyl)benzimidazol-2-ylcarbamate
+
+3-chloro-α-ethoxyimino-2,6-dimethoxybenzyl benzoat
+
+Azaconazole
+
+Azinphos-methyl
+
+Benomyl
+
+Benzoximat
 
 54
 
-IUPAC-Bezeichnung
-
-Gebräuchliche Bezeichnung,
-Kennnummer
-
-Landwirtschaft
-
-156052-68-5
-
-CAS RN
-
-Erteilung der
-Bewilligung35
-
-Fungizide
-
-Wirkungsart/
-Besondere Bedingungen
-
-916.161
-
-55
-
 36
 
-2227-17-0
+29104-30-1
 
-17040-19-6
-10311-84-9
-
-84332-86-5
+17804-35-2
 
 3813-05-6
 22781-23-3
-17606-31-4
-120-32-1
-584-79-2
 
 86-50-0
 
-83130-01-2
+60207-31-0
 
-CAS RN
+1912-24-9
 
-Wirkungsart/
-Besondere Bedingungen
+01.02.2005
+
+01.02.2005
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+
+01.02.2005
+
+01.02.2005
+
+Akarizid
+
+Fungizid
 
 Herbizid
 Insektizid
-Insektizid
+
+Insektizid, Akarizid
+
+Fungizid
+
+Herbizid
+
+Fungizid
+
+Fungizid,
 Desinfektionsmittel
+
+Insektizid
 Insektizid
 
-15.09.2004 Akarizid
+inWirkungsart/
+Besondere Bedingungen
 
-15.09.2004 Insektizid, Akarizid
-15.09.2004 Insektizid, Akarizid
-
-15.09.2004 Wundverschlussmittel
-15.09.2004 Fungizid
-
-15.09.2004
-15.09.2004
-15.09.2004
-15.09.2004
-15.09.2004
-
-15.09.2004 Insektizid, Akarizid
-
-15.09.2004 Insektizid
-
-Aufnahme in
-Anhang 1b
-
-916.161
 Anhang 1b36
 (Art. 22b und 22c)
 
-Eingefügt durch Ziff. III der V vom 26. Nov. 2003 (AS 2003 5421). Fassung gemäss Ziff. I der V des EVD vom 20. Aug. 2004 (AS 2004 4089).
+916.161
 
-Dienochlor
-
-Demeton-S-methylsulfon
-Dialifos
-
-Bitumenemulsion
-Chlozolinate
+Eingefügt durch Ziff. III der V vom 26. Nov. 2003 (AS 2003 5421). Fassung gemäss Ziff. I der V des EVD vom 20. Aug. 2004 (AS 2004 4089). Bereinigt
+durch Ziff. I Abs. 2 der V des EVD vom 9. Dez. 2004, in Kraft seit 1. Febr. 2005 (AS 2005 81).
 
 Benazolin
 Bendiocarb
-Bensultap
-Benzyl-2-chloro-4-phenol
-Bioallethrin
 
-ethyl (±)-3-(3,5-dichlorophenyl)-5-methyl-2,4-dioxooxazolidine-5-carboxylate
-S-2-ethylsulfonylethyldimethylthio phosphorothioate
-S-2-chloro-1-phthalimidoethyl O,O-diethyl
-phosphorodithioate
-perchloro-1,1’-bicyclopenta-2,4-diene
-
-ethyl (Z)-N-benzyl-N-[[methyl(1-methylthioethylideneamino-oxycarbonyl)amino]thio]-β-alaninate
+1-[[2-(2,4-dichlorophenyl)-1,3-dioxolan-2-yl]methyl]-1H1,2,4-triazole
 S-(3,4-dihydro-4-oxobenzo[d]-[1,2,3]-triazin-3ylmethyl) O,O-dimethyl phosphorodithioate
 4-chloro-2-oxobenzothiazolin-3-ylacetic acid
 2,3-isopropylidenedioxyphenyl methylcarbamate
-S,S’-2-dimethylaminotrimethylene di(benzenethiosulfonate)
-Benzyl-2-chloro-4-phenol
-(RS)-3-allyl-2-methyl-4-oxocyclopent-2-enyl (1R,3R)-2,2dimethyl-3-(2-methylprop-1-enyl)cyclopropanecarboxylate
 
+Atrazine
+
+01.02.2005
+
+4,6-dichloro-N-(2-chlorophenyl)-1,3,5-triazin-2-amine
+
+6-chloro-N2-ethyl-N4-isopropyl-1,3,5-triazine-2,4-diamine
+
+Anilazin
+
+101-05-3
+
+30560-19-1
+83130-01-2
+
+Aufnahme
+Anhang 1b
+
+01.02.2005
+
+O,S-dimethyl acetylphosphoramidothioate
+ethyl (Z)-N-benzyl-N-[[methyl(1-methylthioethylideneamino-oxycarbonyl)amino]thio]-β-alaninate
+
+Acephate
 Alanycarb
 
-Azinphos-methyl
+CAS RN
+
+Alkyl-dimethyl-benzylammoniumchlorid
 
 IUPAC-Bezeichnung
 
@@ -5677,53 +5675,225 @@ Kennnummer
 
 Wirkstoffe, die gemäss Artikel 22b überprüft werden sollen
 
+Landwirtschaft
+
+2-(4-chloro-6-ethylamino-1,3,5-triazin-2-ylamino)-2-methyl- 21725-46-9
+proprionitril
+
+3-cyclo-octyl-1,1-dimethylurea
+S-2-ethylsulfonylethyldimethylthio phosphorothioate
+
+N-dichlorofluoromethylthio-N’,N’-dimethyl-Nphenylsulfamide
+S-2-chloro-1-phthalimidoethyl O,O-diethyl
+phosphorodithioate
+perchloro-1,1’-bicyclopenta-2,4-diene
+1,2-dimethyl-3,5-diphenylpyrazolium
+
+Cyanazine
+
+Cycluron
+Demeton-S-methylsulfon
+
+Dichlofluanid
+
+55
+
+Dienochlor
+Difenzoquat
+
+Dialifos
+
+3-(3-chloro-p-tolyl)-1,1-dimethylurea
+ethyl (±)-3-(3,5-dichlorophenyl)-5-methyl-2,4-dioxooxazolidine-5-carboxylate
+
+Chlorotoluron
+Chlozolinate
+
+2227-17-0
+49866-87-7
+
+10311-84-9
+
+1085-98-9
+
+2163-69-1
+17040-19-6
+
+15545-48-9
+84332-86-5
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+
+01.02.2005
+
+01.02.2005
+15.09.2004
+
+01.02.2005
+
+01.02.2005
+15.09.2004
+
+01.02.2005
+
+01.02.2005
+
+1967-16-4
+
+(RS)-1-methylprop-2-ynyl 3-chlorocarbanilate
+
+34681-23-7
+
+3-methylsulfonylbutanone O-methylcarbamoyloxime
+
+01.02.2005
+15.09.2004
+15.09.2004
+
+Chlorbufam
+
+1929-88-0
+120-32-1
+584-79-2
+
+15.09.2004
+
+Butoxycarboxim
+
+1-(benzothiazol-2-yl)-3-methylurea
+Benzyl-2-chloro-4-phenol
+(RS)-3-allyl-2-methyl-4-oxocyclopent-2-enyl (1R,3R)-2,2dimethyl-3-(2-methylprop-1-enyl)cyclopropanecarboxylate
+
+Benzthiazuron
+Benzyl-2-chloro-4-phenol
+Bioallethrin
+
+17606-31-4
+
+Aufnahme
+Anhang 1b
+
+15.09.2004
+
+S,S’-2-dimethylaminotrimethylene di(benzenethiosulfonate)
+
+Bensultap
+
+CAS RN
+
+Bitumenemulsion
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
 Pflanzenschutzmittel
 
-56
+Akarizid
+Herbizid
 
-Sethoxydim
+Insektizid, Akarizid
 
-Pyrazophos
+Fungizid
 
-Neburon
-Ofurace
-Propham (IPC)
+Herbizid
+Insektizid, Akarizid
 
-Furalaxyl
-Metolachlor
+Herbizid
 
-Formaldehyd
-Formothion
+Herbizid
+Fungizid
 
-ethyl 2-diethoxyphosphinothioyloxy-5-methylpyrazolo
-[1,5-a]pyrimidine-6-carboxylate
-(±)-(EZ)-2-(1-ethoxyiminobutyl)-5-[2-(ethylthio)propyl]-3hydroxycyclohex-2-enone
+Herbizid
 
-1,2-dimethyl-3,5-diphenylpyrazolium
+Insektizid, Akarizid
+
+Wundverschlussmittel
+
+Herbizid
+Desinfektionsmittel
+Insektizid
+
+Insektizid
+
+inWirkungsart/
+Besondere Bedingungen
+
+916.161
+
+2,6-dinitro-4-octylphenyl crotonates and 2,4-dinitro-6octylphenyl crotonates in which ’octyl’ is a mixture of 1methylheptyl,1-ethylhexyl and 1 propylpentyl groups
 1:1 mixture of (2R,4S)/(2S,4R) and (2R,4R)/(2S,4S)2-ethyl-4-(phenoxy-phenoxymethyl)-[1,3]dioxolan
 S-ethyl dipropylthiocarbamate
 α-ethylthio-o-tolyl methylcarbamate
 2-methyl-3-furanilide
 4-(2,3-dichlorophenyl)pyrrole-3-carbonitrile
+
+Dinocap
+
+S-2,3-dehydro-5-methoxy-2-oxo-1,3,4-thiadiazol-3-ylmethyl 950-37-8
+O,O-dimethyl phosphorodithioate
+
+isopropyl (E,E)-(RS)-11-methoxy-3,7,11-trimethyldodeca2,4-dienoate
+2-chloro-6’-ethyl-N-(2-methoxy-1-methylethyl)aceto-otoluidide
+
+Methoprene
+
+56
+
+Metolachlor
+
+51218-45-2
+
+40596-69-8
+
+57646-30-7
+
+50-00-0
+2540-82-1
+
+Methidathion
+
+Furalaxyl
+
+Formaldehyd
+Formothion
+
+900-95-8
+76-87-9
+77501-90-7
+
+triphenyltin acetate
 triphenyltin hydroxide
 Ethyl O-[5-(2-chloro-α,α,α-trifluoro-p-tolyloxy)-2nitrobenzoyl]glycolate
 formaldehyde
 S-[formyl(methyl)carbamoylmethyl] O,Odimethyl phosphorodithioate
 methyl N-(2-furoyl)-N-(2,6-xylyl)-DL-alaninate
-2-chloro-6’-ethyl-N-(2-methoxy-1-methylethyl)aceto-otoluidide
-1-butyl-3-(3,4-dichlorophenyl)-1-methylurea
-(±)-α-(2-chloro-N-2,6-xylylacetamido)-γ-butyrolactone
-isopropyl phenylcarbamate
 
-Difenzoquat
-Diofenolan
+759-94-4
+29973-13-5
+24691-80-3
+74738-17-3
+
+63837-33-2
+
+131-72-6
+
+CAS RN
+
+Fentin acetate
+Fentinhydroxide
+Fluoroglycofen-ethyl
 
 Eptam (EPTC)
 Ethiofencarb
 Fenfuram
 Fenpiclonil
-Fentinhydroxide
-Fluoroglycofen-ethyl
+
+Diofenolan
 
 IUPAC-Bezeichnung
 
@@ -5732,82 +5902,149 @@ Kennnummer
 
 Landwirtschaft
 
-74051-80-2
+15.09.2004
 
-13457-18-6
+01.02.2005
 
-555-37-3
-58810-48-3
-122-42-9
+01.02.2005
 
-57646-30-7
-51218-45-2
+15.09.2004
 
-50-00-0
-2540-82-1
+15.09.2004
+15.09.2004
 
-759-94-4
-29973-13-5
-24691-80-3
-74738-17-3
-76-87-9
-77501-90-7
+01.02.2005
+15.09.2004
+15.09.2004
 
-49866-87-7
-63837-33-2
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
 
-CAS RN
+15.09.2004
 
-Wirkungsart/
-Besondere Bedingungen
+01.02.2005
+
+Aufnahme
+Anhang 1b
+
+Herbizid
+
+Insektizid
+
+Insektizid, Akarizid
+
+Fungizid
+
+Fungizid, Bakterizid
+Insektizid, Akarizid
+
+Fungizid
+Fungizid
+Herbizid
 
 Herbizid
 Insektizid
 Fungizid
 Fungizid
-Fungizid
+
 Herbizid
 
-15.09.2004 Herbizid
+Fungizid, Akarizid
 
-15.09.2004 Herbizid
-15.09.2004 Fungizid
-15.09.2004 Herbizid Phytoregulator
-15.09.2004 Fungizid
-
-15.09.2004 Fungizid
-15.09.2004 Herbizid
-
-15.09.2004 Fungizid, Bakterizid
-15.09.2004 Insektizid, Akarizid
-
-15.09.2004
-15.09.2004
-15.09.2004
-15.09.2004
-15.09.2004
-15.09.2004
-
-15.09.2004 Herbizid
-15.09.2004 Herbizid
-
-Aufnahme in
-Anhang 1b
+inWirkungsart/
+Besondere Bedingungen
 
 916.161
 
-1-(2-methylcyclohexyl)-3-phenylurea
-3-Phenoxyphenyl - (1RS, 3RS, 1RS, 3SR)-2,2-dimethyl3-(2-methylprop-1-enyl) cyclopropanecarboxylate
-N-benzyl-N-isopropylpivalamide
-4-chlorophenyl 2,4,5-trichlorophenyl sulfone
+Sodium 2,3:4,6-di-O-isopropyliden-α-L-xylo-2hexulofuranosonat
+1-butyl-3-(3,4-dichlorophenyl)-1-methylurea
 
-Siduron
-Sumithrin
+di-isoporopyl 5-nitroisophthalate
+(±)-α-(2-chloro-N-2,6-xylylacetamido)-γ-butyrolactone
+
+2-methoxy-N-(2-oxo-1,3-oxazolidin-3-yl)aceto-2’,6’-xylidide 77732-09-3
+
+3-phenoxybenzyl (1RS,3RS;1RS,3SR)-3-(2,2-dichlorovinyl)- 52645-53-1
+2,2-dimethylcyclopropanecarboxylate
+
+O-4-bromo-2-chlorophenyl O-ethyl S-propyl
+phosphorothioate
+isopropyl phenylcarbamate
+
+Natriumdikegulac
+
+Nitrothal-isopropyl
+Ofurace
+
+Oxadixyl
+
+Permethrin
+
+Profenofos
+
+2’,4’-dichloro-2-(3-pyridyl)acetophenone-O-methyloxime
+(±)-(EZ)-2-(1-ethoxyiminobutyl)-5-[2-(ethylthio)propyl]-3hydroxycyclohex-2-enone
+1-(2-methylcyclohexyl)-3-phenylurea
+
+6-chloro-N2,N4-diethyl-1,3,5-triazine-2,4-diamine
+
+O,O,O’,O’-tetraethyl dithiopyrophosphate
+
+Pyrifenox
+Sethoxydim
+
+Simazine
+
+Sulfotep
 
 57
 
-Tebutam
-Tetradifon
+Siduron
+
+ethyl 2-diethoxyphosphinothioyloxy-5-methylpyrazolo
+[1,5-a]pyrimidine-6-carboxylate
+
+Pyrazophos
+
+Propham (IPC)
+
+Neburon
+
+3-(4-chlorophenyl)-1-methoxy-1-methylurea
+
+Monolinuron
+
+3689-24-5
+
+122-34-9
+
+1982-49-6
+
+88283-41-4
+74051-80-2
+
+13457-18-6
+
+122-42-9
+
+41198-08-7
+
+10552-74-6
+58810-48-3
+
+555-37-3
+
+1746-81-2
+
+7786-34-7
+
+2-methoxycarbonyl-1-methylvinyl dimethyl phosphate
+
+Mevinphos
+
+CAS RN
 
 IUPAC-Bezeichnung
 
@@ -5816,37 +6053,196 @@ Kennnummer
 
 Pflanzenschutzmittel
 
-35256-85-0
+01.02.2005
+
+01.02.2005
+
+15.09.2004
+
+01.02.2005
+15.09.2004
+
+15.09.2004
+
+15.09.2004
+
+01.02.2005
+
+01.02.2005
+
+01.02.2005
+
+01.02.2005
+15.09.2004
+
+15.09.2004
+
+01.02.2005
+
+01.02.2005
+
+01.02.2005
+
+Aufnahme
+Anhang 1b
+
+Insektizid, Akarizid
+
+Herbizid
+
+Herbizid
+
+Fungizid
+Herbizid
+
+Herbizid
+Phytoregulator
+Fungizid
+
+Insektizid, Akarizid
+
+Insektizid
+
+Fungizid
+
+Fungizid
+Fungizid
+
+Herbizid
+
+Phytoregulator
+
+Herbizid
+
+Insektizid, Akarizid
+
+inWirkungsart/
+Besondere Bedingungen
+
+916.161
+
+3-Phenoxyphenyl - (1RS, 3RS, 1RS, 3SR)-2,2-dimethyl3-(2-methylprop-1-enyl) cyclopropanecarboxylate
+N-benzyl-N-isopropylpivalamide
+
+(Z)-2-chloro-1-(2,4,5-trichlorophenyl)vinyl-dimethyl
+phosphate
+4-chlorophenyl 2,4,5-trichlorophenyl sulfone
+
+cyclohex-1-ene-1,2-dicarboximidomethyl
+(1RS,3RS:1RS,3SR)-2,2dimethyl-3-(2-methylprop-1enyl)cyclopropanecarboxylate
+
+dimethyl 4,4’-(o-phenylene)bis(3-thioallophanate)
+
+N,N’-[piperazine-1,4-diylbis[(trichloromethyl)
+methylene]]diformamide
+
+zinc ethylenebis (dithiocarbamate) (polymeric)
+
+zinc bis(dimethyldithiocarbamate)
+
+Sumithrin
+
+Tetrachlorvinphos
+
+Tetramethrin
+
+Thiophanate-methyl
+
+Triforine
+
+Zineb
+
+Ziram
+
+58
+
+Tetradifon
+
+Tebutam
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Landwirtschaft
+
+137-30-4
+
+12122-67-7
+
+26644-46-2
+
+23564-05-8
+
+7696-12-0
+
 116-29-0
 
-1982-49-6
+22248-79-9
+
+35256-85-0
+
 26002-80-2
 
 CAS RN
 
-Wirkungsart/
-Besondere Bedingungen
+01.02.2005
 
-15.09.2004 Herbizid
-15.09.2004 Akarizid
+01.02.2005
 
-15.09.2004 Herbizid
-15.09.2004 Insektizid
+01.02.2005
 
-Aufnahme in
+01.02.2005
+
+01.02.2005
+
+15.09.2004
+
+01.02.2005
+
+15.09.2004
+
+15.09.2004
+
+Aufnahme
 Anhang 1b
 
-916.161
+Fungizid
+
+Fungizid
+
+Fungizid
+
+Fungizid,
+Wundverschlussmittel
+
+Insektizid
+
+Akarizid
+
+Insektizid, Akarizid
+
+Herbizid
+
+Insektizid
+
+inWirkungsart/
+Besondere Bedingungen
 
 916.161
 
-Landwirtschaft
+916.161
+
+Pflanzenschutzmittel
 
 Anhang 2
 
 Aufhebung und Änderung bisherigen Rechts
-1. Die Pflanzenbehandlungsmittel-Verordnung vom 26. Januar 199437 wird aufgehoben.
-2. Das Pflanzenschutzmittelbuch vom 29. August 197738 wird aufgehoben.
+1. Die Pflanzenbehandlungsmittel-Verordnung vom 26. Januar 199437
+wird aufgehoben.
+2. Das Pflanzenschutzmittelbuch vom 29. August 197738
+wird aufgehoben.
 3. Die Stoffverordnung vom 9. Juni 198639 wird wie folgt geändert:
 Ersatz von Ausdrücken
 In den Artikeln 22 Absatz 1 Buchstabe b, 45 Absatz 1 Buchstabe b, 60 Absätze 1 und
@@ -5864,65 +6260,80 @@ Art. 59 Bst. b
 ...
 Anhang 4.3
 ...
-4. Die Gewässerschutzverordnung vom 28. Oktober 199840 wird wie folgt geändert:
-Ersatz von Ausdrücken
-In Artikel 3 Absatz 3 Buchstabe c wird der Ausdruck «Pflanzenbehandlungsmittel»
-durch «...» ersetzt.
 
 37
 38
 39
-40
-
-58
 
 [AS 1994 692, 1997 697, 1999 303 Ziff. I 13]
 [AS 1977 1638]
 SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 814.201. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Pflanzenschutzmittel
-
-916.161
-
-In Artikel 7 Absatz 2 Buchstabe c wird der Ausdruck «Anhang 4.5 der Stoffverordnung vom 9. Juni 1986 (StoV)» durch «...» ersetzt.
-In Artikel 29 Absatz 1 Buchstabe d, Anhang 2 Ziffer 12 Absatz 5 Nr.12 und Ziffer 22
-Absatz 2 Nr. 11, Anhang 4 Ziffer 212 Ingress, und Buchstabe a, Ziffer 221 Absatz 2
-und Ziffer 222 Absatz 2 wird der Ausdruck «Pflanzenbehandlungsmittel» durch «...»
-ersetzt.
-5. Die Luftreinhalteverordnung vom 16. Dezember 198541 wird wie folgt geändert:
-Ersatz eines Ausdrucks
-In Anhang 2 Inhaltsübersicht Ziffer 26 sowie in Anhang 2 Ziffer 26 wird der Ausdruck «Pflanzenbehandlungsmitteln» durch den Ausdruck «...» ersetzt.
-6. Die Bio-Verordnung vom 22. September 199742 wird wie folgt geändert:
-Ersatz von Ausdrücken
-1 In den Artikeln 10, 11 und 39 sowie im Anhang 1 wird der Ausdruck «Pflanzen-
-
-behandlungsmittel» durch den Ausdruck «...» ersetzt.
-2 In
-
-Artikel 11 wird der Ausdruck «Pflanzenbehandlungsmittel-Verordnung vom
-26. Januar 1994» durch den Ausdruck «...» ersetzt.
-7. Die Saatgut-Verordnung vom 7. Dezember 199843 wird wie folgt geändert:
-Art. 17 Abs. 3
-...
-8. Die Waldverordnung vom 30. November 199244 wird wie folgt geändert:
-Art. 26 Sachüberschrift sowie Abs. 1 Einleitungssatz und 3 Einleitungssatz
-...
-
-41
-42
-43
-44
-
-SR 814.318.142.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 910.18. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 916.151. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 921.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 59
 
 916.161
 
+Landwirtschaft
+
+4. Die Gewässerschutzverordnung vom 28. Oktober 199840
+wird wie folgt geändert:
+Ersatz von Ausdrücken
+In Artikel 3 Absatz 3 Buchstabe c wird der Ausdruck «Pflanzenbehandlungsmittel»
+durch «...» ersetzt.
+In Artikel 7 Absatz 2 Buchstabe c wird der Ausdruck «Anhang 4.5 der Stoffverordnung vom 9. Juni 1986 (StoV)» durch «...» ersetzt.
+In Artikel 29 Absatz 1 Buchstabe d, Anhang 2 Ziffer 12 Absatz 5 Nr.12 und Ziffer 22
+Absatz 2 Nr. 11, Anhang 4 Ziffer 212 Ingress, und Buchstabe a, Ziffer 221 Absatz 2
+und Ziffer 222 Absatz 2 wird der Ausdruck «Pflanzenbehandlungsmittel» durch «...»
+ersetzt.
+
+5. Die Luftreinhalteverordnung vom 16. Dezember 198541
+wird wie folgt geändert:
+Ersatz eines Ausdrucks
+In Anhang 2 Inhaltsübersicht Ziffer 26 sowie in Anhang 2 Ziffer 26 wird der Ausdruck «Pflanzenbehandlungsmitteln» durch den Ausdruck «...» ersetzt.
+
+6. Die Bio-Verordnung vom 22. September 199742
+wird wie folgt geändert:
+Ersatz von Ausdrücken
+1 In den Artikeln 10, 11 und 39 sowie im Anhang 1 wird der Ausdruck «Pflanzenbehandlungsmittel» durch den Ausdruck «...» ersetzt.
+2 In
+
+Artikel 11 wird der Ausdruck «Pflanzenbehandlungsmittel-Verordnung vom
+26. Januar 1994» durch den Ausdruck «...» ersetzt.
+
+7. Die Saatgut-Verordnung vom 7. Dezember 199843
+wird wie folgt geändert:
+Art. 17 Abs. 3
+...
+
+40
+41
+42
+43
+
 60
+
+SR 814.201. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 814.318.142.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 910.18. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 916.151. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+
+Pflanzenschutzmittel
+
+916.161
+
+8. Die Waldverordnung vom 30. November 199244
+wird wie folgt geändert:
+Art. 26 Sachüberschrift sowie Abs. 1 Einleitungssatz und 3 Einleitungssatz
+...
+
+44
+
+SR 921.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+61
+
+916.161
+
+62
 
 Landwirtschaft
