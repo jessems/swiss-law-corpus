@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-19990701-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,14 @@ Ordonnance du DFE sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 24 août 1999)
+du 22 septembre 1997 (Etat le 11 juillet 2000)
 
 Le Département fédéral de l'économie1,
 vu les articles 11, 2e alinéa, 12, 2e alinéa, 18, lettres b, c et d, et 23, de l'ordonnance
 du 22 septembre 19972 sur l'agriculture biologique;
 en accord avec le Département fédéral de l'intérieur,
 arrête:
+
 Art. 1
 
 Produits de traitement des plantes
@@ -35,12 +36,14 @@ Art. 3
 
 Ingrédients et auxiliaires technologiques
 
-1 Les ingrédients (denrées alimentaires et additifs) et les auxiliaires technologiques
+1
 
+Les ingrédients (denrées alimentaires et additifs) et les auxiliaires technologiques
 énumérés dans l'annexe 3 sont autorisés dans la préparation des denrées alimentaires
 visées à l'article 1er de l'ordonnance du 22 septembre 19973 sur l'agriculture biologique. Les dispositions de la législation relative aux denrées alimentaires sont réservées.
-2 Les dispositions générales de la législation relative aux denrées alimentaires sont
+2
 
+Les dispositions générales de la législation relative aux denrées alimentaires sont
 applicables à la préparation du vin.
 Art. 4
 
@@ -90,13 +93,14 @@ Utilisation d'ennemis naturels tels que les guêpes solitaires, les acariens pr�
 –
 
 Utilisation de micro-organismes naturels tels que le Bacillus thuringiensis, le
-Granulosis virus et les champignons pathogènes des insectes (uniquement organismes non génétiquement modifiés) et des produits qui en sont dérivés
+Granulosis virus et les champignons pathogènes des insectes (uniquement
+organismes non génétiquement modifiés) et des produits qui en sont dérivés
 
 –
 
 Utilisation de moyens de lutte mécaniques comme les filets de protection des
-cultures, les barrières à limaces, les pièges en matière plastique enduits de glu
-et les ceintures gluantes
+cultures, les barrières à limaces, les pièges en matière plastique enduits de
+glu et les ceintures gluantes
 
 –
 
@@ -160,6 +164,7 @@ Huiles végétales, p. ex. de menthe, de pin, de carvi et de colza
 –
 
 Huile de paraffine
+
 Mise à jour selon le ch. I de l'O du DFE du 7 déc. 1998 (RO 1999 292).
 
 Agriculture biologique - O du DFE
@@ -168,8 +173,8 @@ Agriculture biologique - O du DFE
 
 –
 
-Huiles minérales (seulement à titre exceptionnel, p. ex. en cas d'infestation par
-le pou de San José)
+Huiles minérales (seulement à titre exceptionnel, p. ex. en cas d'infestation
+par le pou de San José)
 
 –
 
@@ -310,12 +315,12 @@ Tourbe
 Uniquement pour la sélection végétale
 et les terres de bruyère
 Substrat de champignonnières
-La composition initiale du substrat doit
-être limitée à des produits mentionnés
-dans la présente liste, et le substrat doit
-être composté
+La composition initiale du substrat
+doit être limitée à des produits mentionnés dans la présente liste, et le
+substrat doit être composté
 Déjections de vers (lombricompost) et
 d'insectes
+
 5
 
 910.181
@@ -351,7 +356,7 @@ Algues et produits d'algues*
 Sciures et copeaux de bois
 Compost d'écorces
 Cendres de bois
-
+Extraits et préparations végétales tels que
 6
 
 Agriculture
@@ -367,8 +372,8 @@ amoniacales
 Obtenus directement et uniquement
 par:
 a. traitements physiques incluant dés
-hydratation, congélation et broyage;
-ou
+hydratation, congélation et
+broyage; ou
 b. extraction à l'eau, ou avec des solu
 tions aqueuses acides et/ou
 basiques; ou
@@ -386,7 +391,6 @@ Dénomination
 Description; exigences concernant la composition;
 règles d'utilisation
 
-Extraits et préparations végétales tels que
 les infusions et le thé
 Préparations bio-dynamiques
 2.3. Oligo-éléments
@@ -424,8 +428,8 @@ et/ou dilution appropriée
 4.4 Tourbe, bois
 Non traités chimiquement
 4.5 Produits d’origine minérale
-Conformément au chiffre 2.1 de la présente
-annexe
+Conformément au chiffre 2.1 de la
+présente annexe
 4.6 Eau, terre
 *
 A utiliser après mise en évidence du besoin.
@@ -451,14 +455,16 @@ les produits agricoles simples et les produits qui en dérivent, obtenus par lav
 
 b.
 
-les produits dérivés des produits mentionnés sous la lettre a, obtenus par d'autres procédés utilisés dans la transformation des produits alimentaires, à moins
-que ces produits n'entrent dans la catégorie des additifs alimentaires.
+les produits dérivés des produits mentionnés sous la lettre a, obtenus par
+d'autres procédés utilisés dans la transformation des produits alimentaires, à
+moins que ces produits n'entrent dans la catégorie des additifs alimentaires.
 
 2. Ingrédients d'origine non agricole: les ingrédients autres que les ingrédients d'origine agricole, qui appartiennent au moins à une des catégories suivantes:
 2.1 additifs alimentaires, y compris les supports pour additifs alimentaires;
 2.2 eau et sel;
 2.3 micro-organismes, cultures;
-2.4 minéraux (y compris oligo-éléments), vitamines, acides aminés et autres composés azotés.
+2.4 minéraux (y compris oligo-éléments), vitamines, acides aminés et autres
+composés azotés.
 
 Partie A
 Ingrédients d'origine non agricole
@@ -507,8 +513,9 @@ huiles
 
 8
 
-Mise à jour selon le ch. I des O du DFE du 7 déc. 1998 (RO 1999 292) et du 11 juin 1999
-(RO 1999 2132). Voir aussi les disp. fin. 11 juin 1999 à la fin de la présente annexe.
+Mise à jour selon le ch. I des O du DFE du 7 déc. 1998 (RO 1999 292) et du 11 juin
+1999 (RO 1999 2132). Voir aussi les disp. fin. 11 juin 1999 à la fin de la présente
+annexe.
 
 910.181
 
@@ -594,6 +601,7 @@ E 948 Oxygène
 –
 Arômes: Substances et produits conformes à la définition donnée à l'article 15, 2e
 alinéa, lettre a, et 3e alinéa, de l'ordonnance du 26 juin 19959 sur les additifs (OAdd), qui sont désignés comme substances aromatisantes naturelles ou comme préparations aromatisantes selon l'article 6, 2e alinéa, lettre a, Oadd.
+
 A.2. Eau et sel
 Eau potable
 Sel (avec chlorure de sodium ou chlorure de potassium comme composants de base,
@@ -668,8 +676,8 @@ Séchage du raisin
 Production de sucre
 Production d'huile et hydrolyse de
 l'amidon
-Production de sucre, fabrication d'huile
-de colza
+Production de sucre, fabrication
+d'huile de colza
 Production de sucre
 Solvant
 Auxiliaire de filtration
@@ -702,8 +710,7 @@ Antiagglomérant
 Antiagglomérant
 
 Cultures de micro-organismes et enzymes:
-Les cultures de micro-organismes et les enzymes utilisés normalement dans la fabrication des denrées alimentaires, à l'exception des organismes génétiquement modifiés
-et de leurs dérivés.
+Les cultures de micro-organismes et les enzymes utilisés normalement dans la fabrication des denrées alimentaires, à l'exception des organismes génétiquement modifiés et de leurs dérivés.
 
 Partie C
 Ingrédients d'origine agricole n'ayant pas été produits d'une manière
@@ -740,8 +747,8 @@ Gingembre (Zingiber officinale)
 Cresson de fontaine (Nasturtium officinale)
 C.1.3. Divers
 Algues, y compris les algues marines
-C.2. Produits végétaux obtenus par les procédés mentionnés dans
-l’introduction, chiffre 1, lettre b:
+C.2. Produits végétaux obtenus par les procédés mentionnés dans l’introduction,
+chiffre 1, lettre b:
 C.2.1. Graisses et huiles, mêmes raffinées, mais non chimiquement modifiées,
 issues de végétaux autres que les végétaux suivants:
 Cacao (Theobroma cacao)
@@ -813,27 +820,25 @@ Annexe 412
 
 Liste de pays
 Argentine
-1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel
-ces produits, conformément à l'article premier de l'ordonnance du 22
+1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel ces produits, conformément à l'article premier de l'ordonnance du 22
 septembre 199713 sur l'agriculture biologique.
 2. Provenance: les produits végétaux et, s'ils ont été obtenus selon les règles de
 l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir d'Argentine.
-3. Organismes de certification: «Instituto Argentino para la Certificación y Promoción de Productos Agropecuarios Orgánicos SRL (Argencert)» ou
+3. Organismes de certification: «Instituto Argentino para la Certificación y
+Promoción de Productos Agropecuarios Orgánicos SRL (Argencert)» ou
 «Organización Internacional Agropecuaria (OIA)».
-4. Date limite d'inclusion: le 30 juin 2000.
+4. Date limite d’inclusion: le 31 décembre 2000.
 Australie
-1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel
-ces produits, conformément à l'article premier de l'ordonnance du 22
+1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel ces produits, conformément à l'article premier de l'ordonnance du 22
 septembre 1997 sur l'agriculture biologique.
 2. Provenance: les produits végétaux et, s'ils ont été obtenus selon les règles de
 l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir d'Australie.
 3. Organisme de certification: «Australian Quarantine and Inspection Service(AQIS)».
-4. Date limite d'inclusion: le 30 juin 2000.
-Etats membres de l'UE
-1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel
-ces produits, conformément à l'article premier de l'ordonnance du 22
+4. Date limite d’inclusion: le 31 décembre 2000.
+Etats membres de l’UE
+1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel ces produits, conformément à l'article premier de l'ordonnance du 22
 septembre 1997 sur l'agriculture biologique.
 2. Provenance: les produits végétaux et, s'ils ont été obtenus selon les règles de
 l'agriculture biologique, les composants de denrées alimentaires contenant
@@ -848,8 +853,8 @@ b. d'un pays tiers reconnu en vertu de l'article 11, 1er alinéa, du règlement
 
 14
 
-Mise à jour selon le ch. I des O du DFE du 16 juin 1998 (RO 1998 1574) et du 11 juin
-1999 (RO 1999 2132).
+Mise à jour selon le ch. I des O du DFE du 16 juin 1998 (RO 1998 1574), du 11 juin
+1999 (RO 1999 2132) et du 14 juin 2000 (RO 2000 1766).
 RS 910.18
 A commander à l'Office suisse d'expansion commerciale (OSEC), Stampfenbachstr. 85,
 8006 Zurich.
@@ -863,36 +868,32 @@ c.
 3.
 4.
 
-d'un pays tiers, lorsqu'un pays membre de l'UE a reconnu, en vertu de
-l'article 11, 6e alinéa, du règlement (CEE) no 2092/91, que dans ce pays,
+d’un pays tiers, lorsqu’un pays membre de l’UE a reconnu, en vertu de
+l’article 11, 6e alinéa, du règlement (CEE) no 2092/91, que dans ce pays,
 le même produit a été obtenu et contrôlé dans les conditions reconnues
 par le pays membre en question.
 Organismes de certification: services ou autorités de contrôle prévus l'article
 15 du règlement (CEE) no 2092/91.
-Date limite d'inclusion: le 30 juin 2000.
+Date limite d’inclusion: le 31 décembre 2000.
 
 Israël
-1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel
-ces produits, conformément à l'article premier de l'ordonnance du 22
+1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel ces produits, conformément à l'article premier de l'ordonnance du 22
 septembre 1997 sur l'agriculture biologique.
 2. Provenance: les produits végétaux et, s'ils ont été obtenus selon les règles de
 l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir d'Israël.
-3. Organismes de certification: «Département de la protection et de l'inspection
-des végétaux (DPPI) du ministère de l'agriculture» ou «Service d'inspection
-des denrées alimentaires et produits végétaux destinés à l'exportation du
-ministère de l'industrie et du commerce».
-4. Date limite d'inclusion: le 30 juin 2000.
+3. Organismes de certification: «Département de la protection et de l'inspection des végétaux (DPPI) du ministère de l'agriculture» ou «Service d'inspection des denrées alimentaires et produits végétaux destinés à l'exportation
+du ministère de l'industrie et du commerce».
+4. Date limite d’inclusion: le 31 décembre 2000.
 Hongrie
-1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel
-ces produits, conformément à l'article premier de l'ordonnance du 22
+1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel ces produits, conformément à l'article premier de l'ordonnance du 22
 septembre 1997 sur l'agriculture biologique.
 2. Provenance: les produits végétaux et, s'ils ont été obtenus selon les règles de
 l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir de Hongrie.
-3. Organismes de certification: «Biokultura Association» ou «SKAL (Bureau de
-Hongrie)».
-4. Date limite d'inclusion: le 30 juin 2000.
+3. Services de certification: „Biokontroll Hungaria Közhasznu Tarsasag
+(Biokontrol Hungaria Kht.)“ ou „SKAL (Bureau de Hongrie)“.
+4. Date limite d’inclusion: le 31 décembre 2000.
 
 15
 

@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-19990701-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ Verordnung des EVD
 
 910.181
 
-vom 22. September 1997 (Stand am 24. August 1999)
+vom 22. September 1997 (Stand am 11. Juli 2000)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 18 Buchstaben b, c und d und 23
 der Bio-Verordnung vom 22. September 19971,
 im Einvernehmen mit dem Eidgenössischen Departement des Innern,
 verordnet:
+
 Art. 1
 
 Pflanzenbehandlungsmittel
@@ -39,15 +40,16 @@ Zutaten und Verarbeitungshilfsstoffe
 
 Die Zutaten (Lebensmittel und Zusatzstoffe) und Verarbeitungshilfsstoffe nach
 Anhang 3 sind bei der Aufbereitung von Lebensmitteln nach Artikel 1 der Bio-Verordnung vom 22. September 19972 zugelassen. Die Bestimmungen der Lebensmittelgesetzgebung sind vorbehalten.
-2 Für die Aufbereitung von Wein gelten die allgemeinen Bestimmungen der Le-
 
-bensmittelgesetzgebung.
+2
+
+Für die Aufbereitung von Wein gelten die allgemeinen Bestimmungen der Lebensmittelgesetzgebung.
 Art. 4
 
 Länderliste
 
-Biologische Erzeugnisse aus Ländern, die mit den entsprechenden Spezifikationen in
-Anhang 4 aufgeführt sind, dürfen als biologisch gekennzeichnet vermarktet werden.
+Biologische Erzeugnisse aus Ländern, die mit den entsprechenden Spezifikationen
+in Anhang 4 aufgeführt sind, dürfen als biologisch gekennzeichnet vermarktet werden.
 Art. 5
 
 Inkrafttreten
@@ -82,13 +84,13 @@ natürliche Feinde wie z. B. Schlupfwespen, Raubmilben, Raubwanzen, Gallmücken,
 
 –
 
-natürliche Mikroorganismen wie z.B. Bacillus thuringiensis, Granulosis virus
-und insektenpathogene Pilze (keine gentechnisch veränderten Organismen)
-sowie deren Folgeprodukte
+natürliche Mikroorganismen wie z.B. Bacillus thuringiensis, Granulosis
+virus und insektenpathogene Pilze (keine gentechnisch veränderten Organismen) sowie deren Folgeprodukte
 
 –
 
-mechanische Abwehrmittel wie z. B. Kulturschutznetze, Schneckenzäune, beleimte Kunststoff-Fallen, Leimringe
+mechanische Abwehrmittel wie z. B. Kulturschutznetze, Schneckenzäune,
+beleimte Kunststoff-Fallen, Leimringe
 
 –
 
@@ -215,30 +217,26 @@ Calciumcarbonat natürlichen Ursprungs (z. B. Kreide, Mergel, Kalksteinmehl, Alg
 usw.)
 Calcium- und Magnesiumcarbonat
 (z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
+*
+
+Bei nachgewiesenem Bedarf
 
 4
 5
 
-4
-
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292).
-Die Bestimmungen der Stoffverordnung vom 9. Juni 1986 (SR 814.013), der DüngerVerordnung vom 26. Jan. 1994 (SR 916.171) und der Düngerbuch-Verordnung vom 8. Mai
-1995 (SR 916.171.1) bleiben vorbehalten. Als Dünger und diesen gleichgestellte
+Die Bestimmungen der Stoffverordnung vom 9. Juni 1986 (SR 814.013), der DüngerVerordnung vom 26. Jan. 1994 (SR 916.171) und der Düngerbuch-Verordnung vom
+8. Mai 1995 (SR 916.171.1) bleiben vorbehalten. Als Dünger und diesen gleichgestellte
 Erzeugnisse gelten nach der Dünger-Verordnung: Dünger, Zusätze zu Düngern, Kompostierungsmittel, Bodenverbesserungsmittel, Kulturen von Mikroorganismen zur Behandlung von Böden, Saatgut oder Pflanzen sowie Mittel zur Beeinflussung biologischer
 Vorgänge im Boden.
+
+4
 
 910.181
 
 Biologische – V des EVD
 
 Bezeichnung
-
-*
-
-Beschreibung; Anforderungen an die Zusammensetzung;
-Verwendungsvorschriften
-
-Bei nachgewiesenem Bedarf
 
 Industriekalk aus der Zuckerproduktion (Ricokalk)*
 Magnesiumsulfat (z. B. Kieserit)*
@@ -250,6 +248,9 @@ Aufbereitete Tonmineralien
 (z. B. Perlit, Vermiculit usw.)
 Gesteinsmehle (z. B. Quarzmehl,
 Basaltmehl, Tonerdemehl usw.)
+
+Beschreibung; Anforderungen an die Zusammensetzung;
+Verwendungsvorschriften
 
 Ausschliesslich natürlichen Ursprungs.
 Blattbehandlung bei nachgewiesenem
@@ -285,27 +286,16 @@ Exkremente von Würmern (Wurmkompost) und Insekten
 Guano*
 Pflanzenkompost*
 *
+**
 
 Bei nachgewiesenem Bedarf
+Nachweisgrenze
 
 5
 
 910.181
+
 Bezeichnung
-
-**
-
-Algen und Algenerzeugnisse*
-
-Rindenkompost
-Holzasche
-
-6
-
-Beschreibung; Anforderungen an die Zusammensetzung;
-Verwendungsvorschriften
-
-Nachweisgrenze
 
 Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
 – Blutmehl
@@ -329,12 +319,22 @@ Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 – Vinasse, Melasse
 – Trester
 Schlempe und Schlempeextrakt
+Algen und Algenerzeugnisse*
 
+Rindenkompost
+Holzasche
 *
+**
+
+6
+
+Bei nachgewiesenem Bedarf
+Nachweisgrenze
 
 Landwirtschaft
 
-Bei nachgewiesenem Bedarf
+Beschreibung; Anforderungen an die Zusammensetzung;
+Verwendungsvorschriften
 
 Maximale Konzentration in mg/kg Trockensubstanz von Chrom (VI): 0**.
 
@@ -367,12 +367,8 @@ Biologische – V des EVD
 
 Bezeichnung
 
-**
-
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
-
-Nachweisgrenze
 
 Pflanzliche Extrakte und Präparate
 wie Aufgüsse und Tee
@@ -419,17 +415,18 @@ Verwendung nach kontrollierter
 (Gülle, Jauche)
 Fermentation und/oder geeigneter
 Verdünnung.
-7
-
-910.181
 ***
-
-Landwirtschaft
 
 Berechnet ohne Deckkmaterial, vor der Kompostierung und dem Zusatz von Wasser
 
-4.3 Weitere Erzeugnisse landwirtAus Biobetrieben.
-schaftlichen Ursprungs (z.B. Stroh)
+7
+
+910.181
+
+Landwirtschaft
+
+Aus Biobetrieben.
+4.3 Weitere Erzeugnisse landwirtschaftlichen Ursprungs (z.B. Stroh)
 4.4 Torf, Holz
 Nicht chemisch behandelt.
 4.5 Erzeugnisse mineralischen Ursprungs Gemäss Ziffer 2.1 dieses Anhangs.
@@ -456,8 +453,8 @@ und/oder physikalischer Verfahren gewonnen werden, die zu einer Herabsetzung des
 
 b.
 
-ferner Erzeugnisse, die aus den unter Buchstabe a genannten Erzeugnissen unter Einsatz anderer in der Lebensmittelverarbeitung eingesetzter Verfahren
-gewonnen werden, sofern diese Erzeugnisse nicht als Lebensmittelzusatzstoffe anzusehen sind.
+ferner Erzeugnisse, die aus den unter Buchstabe a genannten Erzeugnissen
+unter Einsatz anderer in der Lebensmittelverarbeitung eingesetzter Verfahren gewonnen werden, sofern diese Erzeugnisse nicht als Lebensmittelzusatzstoffe anzusehen sind.
 
 2. Zutaten nichtlandwirtschaftlichen Ursprungs: Zutaten, die nicht zu den Zutaten
 landwirtschaftlichen Ursprungs, mindestens aber zu einer der folgenden Kategorien
@@ -494,13 +491,14 @@ Kohlendioxid
 Apfelsäure
 Ascorbinsäure
 
-Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292) und Ziff. I der V
-des EVD vom 11. Juni 1999 (AS 1999 2132). Siehe dazu die SchlB. am Ende dieses
+Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292) und Ziff. I der
+V des EVD vom 11. Juni 1999 (AS 1999 2132). Siehe dazu die SchlB. am Ende dieses
 Anhangs.
 
 9
 
 910.181
+
 Bezeichnung
 
 E 306
@@ -596,6 +594,7 @@ E 948 Sauerstoff
 Aromen: Stoffe und Erzeugnisse nach der Definition in Artikel 15 Absatz 2 Buchstabe a und Absatz 3 der Zusatzstoffverordnung vom 26. Juni 19958
 (ZuV), die nach Artikel 6 Absatz 2 Buchstabe a der ZuV als natürlicher
 Aromastoff oder als Aromaextrakt gekennzeichnet sind.
+
 A.2. Wasser und Salz
 Trinkwasser
 Salze (hauptsächlich aus Natrium- oder Kaliumchlorid, einschliesslich der
@@ -700,16 +699,15 @@ Trennmittel
 Trennmittel
 
 Kulturen von Mikroorganismen und Enzyme:
-Die normalerweise in der Lebensmittelherstellung verwendeten Enzyme und Kulturen
-von Mikroorganismen, ausgenommen gentechnisch veränderte Organismen und deren
-Folgeprodukte.
+Die normalerweise in der Lebensmittelherstellung verwendeten Enzyme und Kulturen von Mikroorganismen, ausgenommen gentechnisch veränderte Organismen und
+deren Folgeprodukte.
 
 Teil C
 Zutaten landwirtschaftlichen Ursprungs, die nicht biologisch erzeugt
 wurden, einschliesslich wildgesammelte Pflanzen, die nicht den
 Anforderungen der Bio-Verordnung entsprechen
-C.1. Unverarbeitete pflanzliche Erzeugnisse sowie Erzeugnisse, die daraus
-unter Einsatz der Verfahren gemäss Einleitung Ziffer 1 Buchstabe a hergestellt
+C.1. Unverarbeitete pflanzliche Erzeugnisse sowie Erzeugnisse, die daraus unter
+Einsatz der Verfahren gemäss Einleitung Ziffer 1 Buchstabe a hergestellt
 werden:
 C.1.1. Essbare Früchte, Nüsse und Samen
 Kaschunuss
@@ -725,6 +723,7 @@ Getrocknete rote Johannisbeeren (Ribes rubrum L.)
 Pinienkerne
 C.1.2. Essbare Gewürze und Kräuter
 Galgant (Alpinia officinarum)
+
 12
 
 Biologische – V des EVD
@@ -740,8 +739,8 @@ Ingwer (Zingiber officinale)
 Brunnenkresse (Nasturtium officinale)
 C.1.3. Verschiedenes
 Algen, einschliesslich Seegras
-C.2. Pflanzliche Erzeugnisse, die unter Einsatz der Verfahren gemäss
-Einleitung Ziffer 1 Buchstabe b hergestellt werden:
+C.2. Pflanzliche Erzeugnisse, die unter Einsatz der Verfahren gemäss Einleitung
+Ziffer 1 Buchstabe b hergestellt werden:
 C.2.1. Fette und Öle, raffiniert oder nicht, jedoch nicht chemisch verändert, aus
 Pflanzen mit Ausnahme von:
 Kakao (Theobroma cacao)
@@ -804,6 +803,7 @@ AS 1999 2132
 Biologische – V des EVD
 
 910.181
+
 Anhang 411
 (Art. 4)
 
@@ -814,9 +814,9 @@ solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
 22. September 199712.
 2. Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen
 solche Erzeugnisse enthalten, müssen in Argentinien angebaut worden sein.
-3. Zertifizierungsstellen: «Instituto Argentino para la Certificación y Promoción
-de Productos Agropecuarios Orgá nicos SRL (Argencert)» oder «Organización Internacional Agropecuaria (OIA)».
-4. Befristung der Aufnahme: Bis zum 30. Juni 2000.
+3. Zertifizierungsstellen: «Instituto Argentino para la Certificación y Promoción de Productos Agropecuarios Orgá nicos SRL (Argencert)» oder
+«Organización Internacional Agropecuaria (OIA)».
+4. Befristung der Aufnahme: Bis zum 31. Dezember 2000.
 Australien
 1. Produkte: Pflanzliche Erzeugnisse sowie Lebensmittel, die im wesentlichen
 solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
@@ -825,7 +825,7 @@ solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
 solche Erzeugnisse enthalten, müssen in Australien angebaut worden sein.
 3. Zertifizierungsstellen: «Australian Quarantine and Inspection Service
 (AQIS)».
-4. Befristung der Aufnahme: Bis zum 30. Juni 2000.
+4. Befristung der Aufnahme: Bis zum 31. Dezember 2000.
 EU-Mitgliedstaaten
 1. Produkte: Pflanzliche Erzeugnisse sowie Lebensmittel, die im wesentlichen
 solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
@@ -840,11 +840,10 @@ Nr. 2092/9113 anerkannten Drittland; oder
 12
 13
 
-Bereinigt gemäss Ziff. I der V des EVD vom 16. Juni 1998 (AS 1998 1574) und gemäss
-Ziff. I der V des EVD vom 11. Juni 1999 (AS 1999 2132).
+Bereinigt gemäss Ziff. I der V des EVD vom 16. Juni 1998 (AS 1998 1574), vom 11.
+Juni 1999 (AS 1999 2132) und vom 14. Juni 2000 (AS 2000 1766).
 SR 910.18
-Zu beziehen bei der Schweiz. Zentrale für Handelsförderung OSEC, Stampfenbachstr. 85,
-8006 Zürich
+Zu beziehen bei der Schweiz. Zentrale für Handelsförderung OSEC, Stampfenbachstr. 85, 8006 Zürich
 
 15
 
@@ -862,7 +861,7 @@ gleiche Erzeugnis in diesem Land unter den gleichen Bedingungen
 produziert und kontrolliert wurde, die von dem entsprechenden EUMitgliedstaat anerkannt sind.
 Zertifizierungsstellen: Nach Artikel 15 der Verordnung (EWG) Nr. 2092/91
 vorgesehene Kontrollstellen oder -behörden.
-Befristung der Aufnahme: Bis zum 30. Juni 2000.
+Befristung der Aufnahme: Bis zum 31. Dezember 2000.
 
 Israel
 1. Produkte: Pflanzliche Erzeugnisse sowie Lebensmittel, die im wesentlichen
@@ -872,15 +871,14 @@ solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
 solche Erzeugnisse enthalten, müssen in Israel angebaut worden sein.
 3. Zertifizierungsstellen: «Ministry of Agriculture, Department of Plant Protection and Inspection (DPPI)» oder «Ministry of Industry and Trade, Food
 and Vegetable Products, Export Foodstuffs Inspection Service».
-4. Befristung der Aufnahme: Bis zum 30. Juni 2000.
+4. Befristung der Aufnahme: Bis zum 31. Dezember 2000.
 Ungarn
 1. Produkte: Pflanzliche Erzeugnisse sowie Lebensmittel, die im wesentlichen
 solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
 22. September 1997.
 2. Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen
 solche Erzeugnisse enthalten, müssen in Ungarn angebaut worden sein.
-3. Zertifizierungsstellen: «Biokultura Association» oder «SKAL (Zweigbüro
-Ungarn)».
-4. Befristung der Aufnahme: Bis zum 30. Juni 2000.
+3. Zertifizierungsstellen: „ Biokontroll Hungaria Közhasznu Tarsasag (Biokontrol Hungaria Kht.)“ oder „SKAL (Zweigbüro Ungarn)“.
+4. Befristung der Aufnahme: Bis zum 31. Dezember 2000.
 
 16
