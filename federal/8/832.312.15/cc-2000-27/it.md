@@ -4,8 +4,8 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Ordinanza del 27 settembre 1999 concernente la sicurezza nell'uso delle gru (Ordinanza sulle gru)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
