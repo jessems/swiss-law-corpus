@@ -1,0 +1,895 @@
+---
+jurisdiction: "CH"
+sr: "0.822.724.4"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
+title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
+lang: "it"
+version: "2001-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20010628/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20010628-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Traduzione1
+
+0.822.724.4
+
+Convenzione n. 144
+concernente le consultazioni tripartite destinate
+a promuovere l’attuazione di norme internazionali
+del lavoro
+Conclusa a Ginevra il 21 giugno 1976
+Approvata dall’Assemblea federale il 9 marzo 20002
+Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
+Entrata in vigore per la Svizzera il 28 giugno 2001
+
+(Stato 17 giugno 2003)
+
+La Conferenza generale dell’Organizzazione internazionale del lavoro,
+convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
+lavoro ed ivi adunatasi il 2 giugno 1976 nella sua sessantunesima sessione;
+viste le norme delle convenzioni e raccomandazioni internazionali del lavoro
+esistenti – segnatamente la Convenzione concernente la libertà sindacale e la protezione del diritto sindacale3, 1948, la Convenzione sul diritto d’organizzazione e di
+negoziato collettivo4, 1949, e la Raccomandazione sulla consultazione a livello industriale e nazionale, 1960 – che affermano il diritto dei datori di lavoro e dei lavoratori di istituire organizzazioni libere e indipendenti e che chiedono l’adozione di
+misure promozionali di consultazione efficaci a livello nazionale tra le autorità pubbliche e le organizzazioni di datori di lavoro e lavoratori, come anche le disposizioni
+di numerose convenzioni e raccomandazioni internazionali del lavoro che prevedono la consultazione delle organizzazioni di datori di lavoro e di lavoratori sulle misure adottabili per la loro esecuzione;
+dopo aver esaminato il quarto oggetto all’ordine del giorno della sessione, intitolato:
+«Istituzioni di meccanismi tripartiti incaricati di promuovere l’attuazione delle norme internazionali del lavoro», e dopo aver deciso di adottare talune proposte concernenti le consultazioni tripartite destinate a promuovere l’attuazione delle norme
+internazionali del lavoro;
+dopo aver deciso che siffatte proposte dovrebbero assumere la forma di una Convenzione internazionale,
+adotta, questo ventunesimo giorno di giugno millenovecentosettantasei, la Convenzione seguente, denominata Convenzione sulle consultazioni tripartite destinate a
+promuovere l’attuazione di norme internazionali del lavoro, 1976.
+
+RU 2003 1620; FF 2000 277
+1
+Il testo originale francese è pubblicato sotto lo stesso numero nell' ediz. franc. della
+presente Raccolta.
+2
+Art. 1 cpv. 1 lett. a del DF del 9 mar. 2000 (RU 2003 926)
+3
+RS 0.822.719.7
+4
+RS 0.822.719.9
+
+1
+
+0.822.724.4
+
+Tutela dei lavoratori
+
+Art. 1
+Nella presente Convenzione, per «organizzazioni rappresentative» s’intendono le
+organizzazioni più rappresentative dei datori di lavoro e dei lavoratori, che godono
+del diritto della libertà sindacale.
+Art. 2
+1. Ciascun Membro dell’Organizzazione internazionale del lavoro, che ha ratificato
+la presente Convenzione, si obbliga ad attuare procedure assicuranti consultazioni
+efficaci tra i rappresentanti del governo, dei datori di lavoro e dei lavoratori sulle
+questioni inerenti alle attività dell’Organizzazione internazionale del lavoro, di cui
+all’articolo 5 paragrafo 1 seguente.
+2. La natura e la forma delle procedure previste nel paragrafo 1 del presente articolo, purché queste non siano ancora state istituite, sono determinate in ogni Paese
+conformemente alla prassi nazionale e previa consultazione delle eventuali organizzazioni rappresentative.
+Art. 3
+1. Nelle procedure di cui alla presente Convenzione, i rappresentanti dei datori di
+lavoro e dei lavoratori sono scelti liberamente dalle loro eventuali organizzazioni
+rappresentative.
+2. I datori di lavoro e i lavoratori sono rappresentati equamente in seno a qualsiasi
+organismo nel quale avvengono le consultazioni.
+Art. 4
+1. L’autorità competente assume la responsabilità dell’assistenza amministrativa per
+le procedure di cui alla presente Convenzione.
+2. L’autorità competente e le eventuali organizzazioni rappresentative concludono
+accordi adeguati per il finanziamento di qualsiasi formazione necessaria delle persone partecipanti alle procedure.
+Art. 5
+1. Le procedure di cui alla presente Convenzione devono prevedere consultazioni
+su:
+
+5
+
+2
+
+a)
+
+le risposte dei governi ai questionari sui punti iscritti all’ordine del giorno
+della Conferenza internazionale del lavoro e i commenti dei governi riguardo ai progetti di testi che devono essere discussi dalla Conferenza;
+
+b)
+
+le proposte da presentare all’autorità o alle autorità competenti in connessione con la presentazione delle convenzioni e raccomandazioni, conformemente all’articolo 19 della Costituzione dell’Organizzazione internazionale
+del lavoro5;
+
+RS 0.820.1
+
+Consultazioni tripartite destinate a promuovere l’attuazione di norme
+internazionali del lavoro
+
+0.822.724.4
+
+c)
+
+il riesame, a intervalli adeguati, di convenzioni non ratificate e di raccomandazioni non ancora attuate, per prendere i provvedimenti adattabili allo
+scopo di promuoverne, se necessario, l’attuazione e la ratificazione;
+
+d)
+
+i problemi che possono sorgere in relazione ai rapporti da presentare
+all’Ufficio internazionale del lavoro secondo l’articolo 22 della Costituzione
+dell’Organizzazione internazionale del lavoro;
+
+e)
+
+le proposte inerenti alla denuncia di convenzioni ratificate.
+
+2. Allo scopo di garantire una esame adeguato dei problemi di cui al paragrafo 1 del
+presente articolo, avranno luogo consultazioni a intervalli adeguati, stabiliti di
+comune intesa, ma almeno una volta l’anno.
+Art. 6
+L’autorità competente presenta un rapporto annuo sullo svolgimento delle procedure
+di cui alla presente Convenzione, se lo giudica opportuno dopo aver consultato le
+eventuali organizzazioni rappresentative.
+Art. 7
+Le ratifiche formali della presente Convenzione sono comunicate al Direttore generale dell’Ufficio internazionale del lavoro e registrate da quest’ultimo.
+Art. 8
+1. La presente Convenzione vincola unicamente i Membri dell’Organizzazione
+internazionale del lavoro la cui ratifica è stata registrata dal Direttore generale.
+2. Essa entrerà in vigore dodici mesi dopo che le ratifiche di due Membri saranno
+registrate dal Direttore generale.
+3. Successivamente, la presente Convenzione entrerà in vigore per ciascun Membro
+dodici mesi dopo la data di registrazione della sua ratifica.
+Art. 9
+1. Qualsiasi Membro che ha ratificato la presente Convenzione può denunciarla alla
+scadenza di un periodo di dieci anni dopo la data della messa in vigore iniziale della
+Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del lavoro e registrato dal medesimo. La denuncia ha effetto solo un anno
+dopo essere stata registrata.
+2. Qualsiasi Membro che ha ratificato la presente Convenzione, il quale, entro il
+termine di un anno dopo la scadenza del periodo di dieci anni indicato nel presente
+articolo, è vincolato per un nuovo periodo decennale e, successivamente, potrà denunciare la presente Convenzione alla scadenza di ogni periodo di dieci anni, alle
+condizioni previste nel presente articolo.
+
+3
+
+0.822.724.4
+
+Tutela dei lavoratori
+
+Art. 10
+1. Il Direttore generale dell’Ufficio internazionale del lavoro notificherà a tutti i
+Membri dell’Organizzazione internazionale del lavoro la registrazione di ogni ratifica e denuncia comunicatagli dai Membri dell’Organizzazione.
+2. Notificando ai Membri dell’Organizzazione la registrazione della seconda ratifica
+comunicatagli, il Direttore generale li avvertirà riguardo alla data in cui la presente
+Convenzione entrerà in vigore.
+Art. 11
+Il Direttore generale dell’Ufficio internazionale del lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite6, le informazioni complete riguardo a
+tutte le ratifiche e a tutti gli atti di denuncia, che avrà registrato conformemente agli
+articoli precedenti.
+Art. 12
+Ogniqualvolta lo giudicherà necessario, il Consiglio d’amministrazione dell’Ufficio
+internazionale del lavoro presenterà alla Conferenza generale un rapporto sull’applicazione della presente Convenzione ed esaminerà l’opportunità di iscriverne
+all’ordine del giorno della Conferenza la revisione totale o parziale.
+Art. 13
+1. Nel caso in cui la Conferenza adotti una nuova Convenzione comportante la revisione totale o parziale della presente Convenzione e a meno che la nuova Convenzione non disponga altrimenti:
+a)
+
+la ratifica, da parte di un Membro, della nuova Convenzione emendata provocherebbe di pieno diritto, nonostante l’articolo 9 precedente, la denuncia
+immediata della presente Convenzione, sempre che la nuova Convenzione
+emendata sia entrata in vigore;
+
+b)
+
+a contare dalla data d’entrata in vigore della nuova Convenzione emendata,
+la presente Convenzione cesserebbe d’essere aperta alla ratifica dei Membri.
+
+2. La presente Convenzione rimane comunque in vigore nella sua forma e nel suo
+tenore per i Membri che l’hanno ratificata e che non ratificano la Convenzione
+emendata.
+Art. 14
+I testi francese e inglese della presente Convenzione fanno parimenti fede.
+(Seguono le firme)
+
+6
+
+4
+
+RS 0.120
+
+0.822.724.4
+
+Consultazioni tripartite destinate a promuovere l’attuazione di norme
+internazionali del lavoro
+
+Campo di applicazione della convenzione il 6 marzo 2003
+Stati Parti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Albania
+Algeria
+Argentina
+Australia*
+Austria
+Azerbaigian
+Bahamas
+Bangladesh
+Barbados
+Belgio
+Belize
+Benin
+Bielorussia
+Bozwana
+Brasile
+Bulgaria
+Burkina Faso
+Burundi
+Ciad
+Cile
+Cina
+Hong Kong* a
+Macaob
+Cipro
+Colombia
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)
+Costa d’Avorio
+Costa Rica
+Danimarca*
+Dominica
+Ecuador
+Egitto
+El Salvador
+Estonia
+Figi
+Filippine
+Finlandia
+Francia
+Guadalupab
+Guyana (Francese)b
+
+30 giugno
+12 luglio
+13 aprile
+11 giugno
+2 marzo
+12 agosto
+16 agosto
+17 aprile
+6 aprile
+29 ottobre
+6 marzo
+11 giugno
+15 settembre
+5 giugno
+27 settembre
+12 giugno
+25 luglio
+10 ottobre
+7 gennaio
+29 luglio
+2 novembre
+6 giugno
+20 dicembre
+28 giugno
+9 novembre
+26 novembre
+20 giugno
+15 novembre
+5 giugno
+29 luglio
+6 giugno
+29 aprile
+23 novembre
+25 marzo
+15 giugno
+22 marzo
+18 maggio
+10 giugno
+2 ottobre
+8 giugno
+8 giugno
+8 giugno
+
+Entrata in vigore
+
+1999
+1993
+1987
+1979
+1979
+1993
+1979
+1979
+1983
+1982
+2000
+2001
+1993
+1997
+1994
+1998
+2001
+1997
+1998
+1992
+1990
+1997
+1999
+1977
+1999
+1999
+2001
+1999
+1987
+1981
+1978
+2002
+1979
+1982
+1995
+1994
+1998
+1991
+1978
+1982
+1982
+1982
+
+30 giugno
+12 luglio
+13 aprile
+11 giugno
+2 marzo
+12 agosto
+16 agosto
+17 aprile
+6 aprile
+29 ottobre
+6 marzo
+11 giugno
+15 settembre
+5 giugno
+27 settembre
+12 giugno
+25 luglio
+10 ottobre
+7 gennaio
+29 luglio
+2 novembre
+1° luglio
+20 dicembre
+28 giugno
+9 novembre
+26 novembre
+20 giugno
+15 novembre
+5 giugno
+29 luglio
+6 giugno
+29 aprile
+23 novembre
+25 marzo
+15 giugno
+22 marzo
+18 maggio
+10 giugno
+2 ottobre
+8 giugno
+8 giugno
+8 giugno
+
+2000
+1994
+1988
+1980
+1980
+1994
+1980
+1980
+1984
+1983
+2001
+2002
+1994
+1998
+1995
+1999
+2002
+1998
+1999
+1993
+1991
+1997
+1999
+1978
+2000
+2000
+2002
+2000
+1988
+1982
+1979
+2003
+1980
+1983
+1996
+1995
+1999
+1992
+1979
+1983
+1983
+1983
+5
+
+0.822.724.4
+
+Tutela dei lavoratori
+
+Stati Parti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+La Réunionb
+Martinicab
+Nuova Caledoniab
+Polinesia Franceseb
+Saint-Pierre e Miquelonb
+Gabon
+Germania
+Gran Bretagna
+Grecia
+Grenada
+Guatemala
+Guinea
+Guyana
+India
+Indonesia
+Iraq
+Irlanda
+Islanda
+Italia
+Giamaica
+Giappone
+Kazakstan
+Kenya
+Kuwait
+Lesotho
+Lettonia
+Lituania
+Madagascar
+Malaisia
+Malawi
+Mauritius
+Messico
+Moldavia
+Mongolia
+Mozambico
+Namibia
+Nepal
+Nicaragua
+Nigeria
+Norvegia
+Nuova Zelanda*
+Paesi Bassi
+Aruba
+Pakistan
+Polonia
+
+8 giugno
+8 giugno
+9 maggio
+9 maggio
+8 giugno
+6 dicembre
+23 luglio
+15 febbraio
+28 agosto
+25 ottobre
+13 giugno
+16 ottobre
+10 gennaio
+27 febbraio
+17 ottobre
+11 settembre
+22 giugno
+30 giugno
+18 ottobre
+23 ottobre
+14 giugno
+13 dicembre
+6 giugno
+15 agosto
+27 gennaio
+25 luglio
+26 settembre
+22 aprile
+14 giugno
+1° ottobre
+14 giugno
+28 giugno
+12 agosto
+10 agosto
+23 dicembre
+3 gennaio
+21 marzo
+1° ottobre
+3 maggio
+9 agosto
+5 giugno
+27 luglio
+6 agosto
+25 ottobre
+15 marzo
+
+6
+
+Entrata in vigore
+
+1982
+1982
+1986
+1986
+1982
+1988
+1979
+1977
+1981
+1994
+1989
+1995
+1983 S
+1978
+1990
+1978
+1979
+1981
+1979
+1996
+2002
+2000
+1990
+2000
+1998
+1994
+1994
+1997
+2002
+1986
+1994
+1978
+1996
+1998
+1996
+1995
+1995
+1981
+1994
+1977
+1987
+1978
+1986
+1994
+1993
+
+8 giugno
+8 giugno
+9 maggio
+9 maggio
+8 giugno
+6 dicembre
+23 luglio
+16 maggio
+28 agosto
+25 ottobre
+13 giugno
+16 ottobre
+10 gennaio
+27 febbraio
+17 ottobre
+11 settembre
+22 giugno
+30 giugno
+18 ottobre
+23 ottobre
+14 giugno
+13 dicembre
+6 giugno
+15 agosto
+27 gennaio
+25 luglio
+26 settembre
+22 aprile
+14 giugno
+1° ottobre
+14 giugno
+28 giugno
+12 agosto
+10 agosto
+23 dicembre
+3 gennaio
+21 marzo
+1° ottobre
+3 maggio
+9 agosto
+5 giugno
+27 luglio
+6 agosto
+25 ottobre
+15 marzo
+
+1983
+1983
+1986
+1986
+1983
+1989
+1980
+1978
+1982
+1995
+1990
+1996
+1983
+1979
+1991
+1979
+1980
+1982
+1980
+1997
+2003
+2001
+1991
+2001
+1999
+1995
+1995
+1998
+2003
+1987
+1995
+1979
+1997
+1999
+1997
+1996
+1996
+1982
+1995
+1978
+1988
+1979
+1986
+1995
+1994
+
+Consultazioni tripartite destinate a promuovere l’attuazione di norme
+internazionali del lavoro
+
+0.822.724.4
+
+Stati Parti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Portogallo
+Repubblica Ceca
+Repubblica Dominicana
+Romania
+Saint Kitts e Nevis
+San Marino
+São Tomé e Príncipe
+Sierra Leone
+Siria
+Slovacchia
+Spagna
+Sri Lanka
+Stati Uniti
+Guamb
+Isole Vergini americaneb
+Marianne Settentrionalib
+Portoricob
+Samoa americaneb
+Territori sotto tutela delle Isole
+del Pacificob
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tanzania
+Togo
+Trinidad e Tobago
+Turchia
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Venezuela
+Yemen
+Zambia
+Zimbabwe
+
+9 gennaio
+9 ottobre
+15 giugno
+9 dicembre
+12 ottobre
+23 maggio
+17 giugno
+21 gennaio
+28 maggio
+10 febbraio
+13 febbraio
+17 marzo
+15 giugno
+28 febbraio
+28 febbraio
+28 febbraio
+28 febbraio
+28 febbraio
+
+1981
+2000
+1999
+1992
+2000
+1985
+1992
+1985
+1985
+1997
+1984
+1994
+1988
+1989
+1989
+1989
+1989
+1989
+
+9 gennaio
+9 ottobre
+15 giugno
+9 dicembre
+12 ottobre
+23 maggio
+17 giugno
+21 gennaio
+28 maggio
+10 febbraio
+13 febbraio
+17 marzo
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+15 giugno
+
+1982
+2001
+2000
+1993
+2001
+1986
+1993
+1986
+1986
+1998
+1985
+1995
+1989
+1989
+1989
+1989
+1989
+1989
+
+28 febbraio
+16 novembre
+16 maggio
+28 giugno
+5 giugno
+30 maggio
+8 novembre
+7 giugno
+12 luglio
+16 maggio
+13 gennaio
+4 gennaio
+22 maggio
+17 giugno
+15 giugno
+4 dicembre
+14 dicembre
+
+1989
+1979
+1977
+2000
+1981
+1983
+1983
+1995
+1993
+1994
+1994
+1994
+1987
+1983
+2000
+1978
+1989
+
+15 giugno
+16 novembre
+16 maggio
+28 giugno
+5 giugno
+30 maggio
+8 novembre
+7 giugno
+12 luglio
+16 maggio
+13 gennaio
+4 gennaio
+22 maggio
+17 giugno
+15 giugno
+4 dicembre
+14 dicembre
+
+1989
+1980
+1978
+2001
+1982
+1984
+1984
+1996
+1994
+1995
+1995
+1995
+1988
+1984
+2001
+1979
+1990
+
+*
+a
+b
+
+Entrata in vigore
+
+Riserve e dichiarazioni, vedasi qui di seguito.
+Applicabile con modifiche.
+Applicabile senza modifiche.
+
+7
+
+0.822.724.4
+
+Tutela dei lavoratori
+
+Riserve e dichiarazioni
+Australia
+L’Australia dichiara che la convenzione non si applica alle Isole Norfolk.
+Danimarca
+La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
+Groenlandia.
+Hong Kong
+Per quanto concerne l’applicazione dell’articolo 3 della convenzione alla Regione
+amministrativa speciale di Hong Kong: «in seno al Consiglio di consultazione del
+lavoro (Labour Advisory Board), i datori di lavoro e i lavoratori sono rappresentati
+da sei membri per parte. Cinque rappresentanti dei datori di lavoro sono scelti liberamente dalle loro organizzazioni rappresentative e cinque rappresentanti dei lavoratori sono eletti ogni due anni mediante voto segreto dai sindacati dei lavoratori. I
+membri rimanenti sono scelti direttamente dal capo dell’Esecutivo».
+Nuova Zelanda
+La Nuova Zelanda dichiara che la convenzione non si applica alle Tokelau.
+
+8
