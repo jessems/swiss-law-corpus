@@ -1,42 +1,31 @@
 ---
 jurisdiction: "UR"
 number: "50.2101"
-title: "Vollzug des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken"
+title: "VOLLZUG des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken"
 lang: "de"
-version: "1935-10-03"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.2101/versions/882/show_as_json"
+version: "1935-09-21"
+source: "https://www.lexfind.ch/tolv/89735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18102"
-format: "lexwork"
+format: "pdf"
 ---
 
-50.2101
+50. 2101
+(Mai 1994)
 
-Vollzug des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken
+VOLLZUG
+des Bundesgesetzes über die Gewichtsbezeichnung
+an schweren, zur Verschiffung bestimmten Frachtstücken
+(RRB vom 21. September 1935)
 
-Vom 21.09.1935 (Stand 03.10.1935)
+Mit Kreisschreiben vom 8. November 1934 über den Vollzug des Bundesgesetzes vom 28. März 1934 über die Gewichtsbezeichnung an schweren, zur
+Verschiffung bestimmten Frachtstücken1) teilt das eidgenössische Volkswirtschaftsdepartement mit, dass den Kantonen die Aufsicht über die Durchführung und die Bezeichnung der Vollzugsorgane obliege.
+Es wird beschlossen:
+1.
+Die Aufsicht über die Durchführung und Handhabung des Bundesgesetzes... wird in Gemässheit von Artikel 4 ... für den Kanton Uri der Polizeidirektion übertragen.
+2.
+Zur Verfolgung und Beurteilung der Widerhandlungen im Sinne von Artikel 5
+Absatz 3 des Bundesgesetzes sind die Landgerichte zuständig.
 
-Der Regierungsrat des Kantons Uri,
+1) SR 832.311.18
 
-beschliesst:
-
-###### Artikel 1
-
-<sup>1</sup> Die Aufsicht über die Durchführung und Handhabung des Bundesgesetzes vom 28. März 1934 über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken (SR 832.311.18) wird in Gemässheit von Artikel 4 des Bundesgesetzes für den Kanton Uri der Polizeidirektion übertragen.
-
-###### Artikel 2
-
-<sup>1</sup> Zur Verfolgung und Beurteilung der Widerhandlungen im Sinne von Artikel 5 Absatz 3 des Bundesgesetzes sind die Landgerichte zuständig.
-
-AB 03.10.1935
-
-# Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
-|---|---|---|---|---|
-| 21.09.1935 | 03.10.1935 | Erlass | Erstfassung | AB 03.10.1935 |
-
-# Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 21.09.1935 | 03.10.1935 | Erstfassung | AB 03.10.1935 |
+1
