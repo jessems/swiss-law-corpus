@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20030101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ sur les marchés publics
 
 172.056.1
 
-du 16 décembre 1994 (Etat le 24 décembre 2002)
+du 16 décembre 1994 (Etat le 11 janvier 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’article 85, chiffre 1, de la constitution fédérale1;
-en exécution de l’Accord du GATT du 15 avril 19942 sur les marchés publics
+vu l’art. 85, ch. 1, de la constitution1;
+en exécution de l’Accord du GATT du 15 avril 1994 sur les marchés publics2
 (Accord GATT);
 vu le message du Conseil fédéral du 19 septembre 19943,
 arrête:
 
-Section 1:
+Section 1
 
 But
 
@@ -46,7 +46,7 @@ favoriser l’utilisation économique des fonds publics.
 
 2 Elle entend aussi garantir l’égalité de traitement de tous les soumissionnaires.
 
-Section 2:
+Section 2
 
 Champ d’application et définitions
 
@@ -68,20 +68,14 @@ c.
 
 les écoles polytechniques fédérales et leurs établissements de recherche;
 
-d.4 les services postaux et les services des automobiles de la Poste Suisse, pour
-autant que leurs activités ne concurrencent pas celles de tiers non soumis à
-l’Accord GATT. En outre, les services des automobiles de la Poste Suisse ne
 RO 1997 2465
 1
 [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 164 al. 1 let. g de la
-cst du 18 avril 1999 (RS 101).
+Constitution du 18 avril 1999 (RS 101).
 2
 RS 0.632.231.422
 3
 FF 1994 IV 995
-4
-Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 
 1
 
@@ -89,6 +83,9 @@ la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 
 Règlements pour l'administration
 
+d.4 les services postaux et les services des automobiles de la Poste Suisse, pour
+autant que leurs activités ne concurrencent pas celles de tiers non soumis à
+l’Accord GATT. En outre, les services des automobiles de la Poste Suisse ne
 sont soumis à la loi que pour les marchés qu’ils passent dans le cadre de
 l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes.
 2 Le Conseil fédéral désigne les organisations de droit public ou de droit privé opé-
@@ -96,10 +93,9 @@ l’activité qu’ils exercent en Suisse dans le domaine du transport de person
 rant en Suisse dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications qui, ce faisant, tombent également sous le coup de cette loi selon
 l’Accord GATT et d’autres accords internationaux.
 3 Il peut déclarer applicable la présente loi ou certaines de ses dispositions à d’autres
-marchés publics de la Confédération. Cette application ne s’étend à des soumissionnaires étrangers que si leur pays garantit l’égalité de traitement aux soumissionnaires
-suisses. Les principes figurant à l’article 8 s’appliquent dans tous les cas. De tels
-marchés ne peuvent pas faire l’objet d’une procédure de recours (section 5).
 
+marchés publics de la Confédération. Cette application ne s’étend à des soumissionnaires étrangers que si leur pays garantit l’égalité de traitement aux soumissionnaires
+suisses. Les principes figurant à l’art. 8 s’appliquent dans tous les cas. De tels marchés ne peuvent pas faire l’objet d’une procédure de recours (section 5).
 Art. 3
 
 Exceptions
@@ -129,7 +125,13 @@ e.
 
 à l’acquisition d’armes, de munitions ou de matériel de guerre et à la réalisation d’infrastructures de combat et de commandement pour la défense générale et l’armée.
 
-2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions de la présente loi:
+2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions de la pré-
+
+sente loi:
+
+4
+
+2
 
 a.
 
@@ -145,28 +147,29 @@ c.
 
 lorsqu’il porte atteinte aux droits de la propriété intellectuelle.
 
+Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
+la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+
+Marchés publics - LF
+
 Art. 4
+
+172.056.1
 
 Soumissionnaires étrangers
 
 La présente loi s’applique aux offres de soumissionnaires provenant:
 a.
 
-2
-
 des Etats signataires de l’Accord GATT, dans la mesure où ces Etats accordent la réciprocité;
-
-Marchés publics - LF
 
 b.
 
+d’autres Etats, pour autant que la Suisse ait conclu avec eux des accords contractuels ou que le Conseil fédéral ait constaté que ces pays garantissent
+l’égalité de traitement aux soumissionnaires suisses.
+
 Art. 5
 
-172.056.1
-
-d’autres Etats, pour autant que la Suisse ait conclu avec eux des accords
-contractuels ou que le Conseil fédéral ait constaté que ces pays garantissent
-l’égalité de traitement aux soumissionnaires suisses.
 Définitions
 
 1 Au sens de la présente loi, on entend par:
@@ -185,12 +188,12 @@ l’Accord GATT;
 c.
 
 marché de construction: un contrat entre un adjudicateur et un soumissionnaire concernant la réalisation de travaux de construction de bâtiments ou de
-génie civil au sens du chiffre 51 de la Classification centrale des produits
-(liste CPC) selon l’appendice 1, annexe 5, de l’Accord GATT.
+génie civil au sens du ch. 51 de la Classification centrale des produits (liste
+CPC) selon l’appendice 1, annexe 5, de l’Accord GATT.
 
 2 Un ouvrage est le résultat de l’ensemble des travaux de construction de bâtiments
-ou de génie civil selon le 1er alinéa, lettre c.
 
+ou de génie civil selon l’al. 1, let. c.
 Art. 6
 
 Ampleur du marché
@@ -198,6 +201,10 @@ Ampleur du marché
 1 La présente loi n’est applicable que si la valeur estimée du marché public à adjuger
 
 atteint le seuil ci-après sans la taxe sur la valeur ajoutée:
+
+5
+6
+
 a.
 
 263 000 francs pour les fournitures;
@@ -210,32 +217,27 @@ c.
 
 10,07 millions de francs pour les ouvrages;
 
-d.5 806 000 francs pour les fournitures et les services qui se rapportent à un adjudicateur désigné à l’article 2, 2e alinéa, et pour les marchés que les services
-des automobiles de la Poste Suisse passent dans le cadre de l’activité qu’ils
-exercent en Suisse dans le domaine du transport de personnes.6
-2 Après entente avec le Département fédéral des finances (DFF), le Département fé-
+d.5
 
-déral de l’économie7 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
-
-5
-6
-
-7
+806 000 francs pour les fournitures et les services qui se rapportent à un adjudicateur désigné à l’art. 2, al. 2, et pour les marchés que les services des
+automobiles de la Poste Suisse passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes.6
 
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
 la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-Pour l’année 2003, ces valeurs seuils se montent respectivement à 248 950 fr. pour les
-fournitures et les services, 9,575 millions et 766 000 fr. (art. 1 de l’O du 28 oct. 2002 –
-RS 172.056.12).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Pour l’année 2005, ces valeurs seuils se montent respectivement à 248 950 fr. pour les
+fournitures et les services, 9,575 millions et 766 000 fr. (art. 1 de l’O du 2 nov. 2004 – RS
+172.056.12).
 
 3
 
 172.056.1
 
-Art. 7
-
 Règlements pour l'administration
+
+2 Après entente avec le Département fédéral des finances (DFF), le Département fé-
+
+déral de l’économie7 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
+Art. 7
 
 Valeur du marché
 
@@ -261,9 +263,10 @@ de la valeur estimée des marchés successifs qui seront adjugés au cours des
 douze mois suivant l’adjudication du premier marché.
 
 4 Si un marché comporte une option sur des marchés subséquents, la valeur totale est
+
 déterminante.
 
-Section 3:
+Section 3
 
 Principes et conditions de participation
 
@@ -274,6 +277,11 @@ Principes
 1 Les principes ci-après doivent être observés lors de la passation de marchés pu-
 
 blics:
+
+7
+
+4
+
 a.
 
 l’adjudicateur veille à l’égalité de traitement des soumissionnaires suisses et
@@ -281,8 +289,8 @@ l’adjudicateur veille à l’égalité de traitement des soumissionnaires suis
 
 b.
 
-pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travailleurs et les conditions de travail. Les prescriptions en vigueur au lieu où
-la prestation est fournie sont déterminantes;
+pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travailleurs et les conditions de travail. Les prescriptions en vigueur au lieu où la
+prestation est fournie sont déterminantes;
 
 c.
 
@@ -293,22 +301,21 @@ prestations fournies en Suisse;
 d.
 
 il s’engage à observer le caractère confidentiel de toutes les indications fournies par les soumissionnaires. Sont réservées les informations publiées après
-l’adjudication ainsi que les renseignements donnés conformément à l’article
-23, 2e et 3e alinéas.
 
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+Marchés publics - LF
+
+172.056.1
+
+l’adjudication ainsi que les renseignements donnés conformément à l’art. 23,
+al. 2 et 3.
 2 L’adjudicateur est en droit de contrôler ou de faire contrôler l’observation des dis-
 
 positions relatives à la protection des travailleurs, aux conditions de travail et de
 l’égalité de traitement entre femmes et hommes. Sur demande, le soumissionnaire
 doit apporter la preuve qu’il les a respectées.
-
-4
-
-Marchés publics - LF
-
 Art. 9
-
-172.056.1
 
 Critères de qualification
 
@@ -316,8 +323,8 @@ Critères de qualification
 
 tés sur les plans financier, économique et technique. Il établit pour ce faire des critères de qualification.
 2 Il publie les critères de qualification et la liste des preuves nécessaires dans l’appel
-d’offres ou les documents y relatifs.
 
+d’offres ou les documents y relatifs.
 Art. 10
 
 Système de contrôle
@@ -325,8 +332,9 @@ Système de contrôle
 1 L’adjudicateur peut créer un système de contrôle et vérifier si les soumissionnaires
 
 présentent les qualifications requises.
-2 Les soumissionnaires qui satisfont aux critères requis à l’article 9 sont inscrits sur
-une liste.
+2 Les soumissionnaires qui satisfont aux critères requis à l’art. 9 sont inscrits sur une
+
+liste.
 3 Le Conseil fédéral règle la procédure.
 
 Art. 11
@@ -334,10 +342,10 @@ Art. 11
 Exclusion de la procédure et révocation de l’adjudication
 
 L’adjudicateur peut révoquer l’adjudication ou exclure certains soumissionnaires de
-la procédure ainsi que les rayer de la liste prévue à l’article 10, notamment lorsque:
+la procédure ainsi que les rayer de la liste prévue à l’art. 10, notamment lorsque:
 a.
 
-ils ne satisfont plus aux critères de qualification requis à l’article 9;
+ils ne satisfont plus aux critères de qualification requis à l’art. 9;
 
 b.
 
@@ -350,7 +358,7 @@ sociales;
 
 d.
 
-ils ne satisfont pas aux obligations fixées à l’article 8;
+ils ne satisfont pas aux obligations fixées à l’art. 8;
 
 e.
 
@@ -368,11 +376,17 @@ Spécifications techniques
 1 L’adjudicateur établit les spécifications techniques nécessaires dans les documents
 
 concernant l’appel d’offres et l’adjudication ainsi que dans les contrats.
-2 Ce faisant, il tient compte dans la mesure du possible des normes internationales
+2 Ce faisant, il tient compte dans la mesure du possible des normes internationales ou
 
-ou des normes nationales qui concrétisent des normes internationales.
+des normes nationales qui concrétisent des normes internationales.
 
-Section 4:
+5
+
+172.056.1
+
+Règlements pour l'administration
+
+Section 4
 
 Procédures d’adjudication
 
@@ -383,13 +397,6 @@ Types de procédures et choix de la procédure
 1 L’adjudicateur peut passer un marché public selon la procédure ouverte ou sélec-
 
 tive, voire de gré à gré sous certaines conditions.
-
-5
-
-172.056.1
-
-Règlements pour l'administration
-
 2 Le Conseil fédéral règle les conditions auxquelles la procédure de gré à gré peut
 
 être choisie, en conformité avec l’Accord GATT.
@@ -408,12 +415,12 @@ Procédure sélective
 
 1 L’adjudicateur lance un appel d’offres public pour le marché prévu.
 2 Chaque soumissionnaire peut présenter une demande de participation.
-3 L’adjudicateur détermine, en fonction des critères de qualification prévus à l’article
-9 ou à l’article 10, les soumissionnaires qui peuvent présenter une offre.
+3 L’adjudicateur détermine, en fonction des critères de qualification prévus à l’art. 9
+ou à l’art. 10, les soumissionnaires qui peuvent présenter une offre.
 4 Il peut limiter le nombre de soumissionnaires invités à présenter une offre s’il n’est
+
 pas compatible avec un fonctionnement efficace du mécanisme d’adjudication des
 marchés. Une concurrence efficace doit cependant être garantie.
-
 Art. 16
 
 Procédure de gré à gré
@@ -433,25 +440,20 @@ Appel d’offres
 1 Chaque marché prévu, passé selon la procédure ouverte ou sélective, doit faire
 
 l’objet d’un appel d’offres séparé.
-2 Les adjudicateurs désignés à l’article 2, 2e alinéa, et les services des automobiles de
-
-la Poste Suisse, pour les marchés qu’ils passent dans le cadre de l’activité qu’ils
-exercent en Suisse dans le domaine du transport de personnes, peuvent rassembler
-dans une seule publication les marchés prévus durant une certaine période. Ils peuvent également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
-contrôle prévus à l’article 10.8
-
-8
 
 6
 
-Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-
 Marchés publics - LF
 
-Art. 19
-
 172.056.1
+
+2 Les adjudicateurs désignés à l’art. 2, al. 2, et les services des automobiles de la
+
+Poste Suisse, pour les marchés qu’ils passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes, peuvent rassembler dans
+une seule publication les marchés prévus durant une certaine période. Ils peuvent
+également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
+contrôle prévus à l’art. 10.8
+Art. 19
 
 Prescriptions de forme
 
@@ -475,8 +477,8 @@ l’appel d’offres le prévoit ou
 
 b.
 
-aucune offre ne paraît être la plus avantageuse économiquement selon
-l’article 21, 1er alinéa.
+aucune offre ne paraît être la plus avantageuse économiquement selon l’art.
+21, al. 1.
 
 2 Le Conseil fédéral règle la procédure selon les principes de la confidentialité, de la
 
@@ -490,17 +492,30 @@ Critères d’adjudication
 économiquement. Celle-ci est évaluée en fonction de différents critères, notamment
 le délai de livraison, la qualité, le prix, la rentabilité, les coûts d’exploitation, le service après-vente, l’adéquation de la prestation, le caractère esthétique, le caractère
 écologique et la valeur technique.
-2 Les critères d’adjudication doivent figurer par ordre d’importance dans les documents concernant l’appel d’offres.
+2 Les critères d’adjudication doivent figurer par ordre d’importance dans les docu-
+
+ments concernant l’appel d’offres.
 3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
+
 selon le critère du prix le plus bas.
 
+8
+
+Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
+la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+
+7
+
+172.056.1
 Art. 22
+
+Règlements pour l'administration
 
 Conclusion du contrat
 
 1 Le contrat peut être conclu avec le soumissionnaire après l’adjudication, à moins
 
-que la Commission de recours en matière de marchés publics (commission de recours) n’ait accordé à un recours un effet suspensif au sens de l’article 28, 2e alinéa.
+que la Commission de recours en matière de marchés publics (commission de recours) n’ait accordé à un recours un effet suspensif au sens de l’art. 28, al. 2.
 2 Si une procédure de recours est en suspens, l’adjudicateur informe immédiatement
 
 la commission de recours de la conclusion du contrat.
@@ -508,21 +523,13 @@ Art. 23
 
 Notification de décisions
 
-1 L’adjudicateur communique les décisions visées à l’article 29,
+1 L’adjudicateur communique les décisions visées à l’art. 29, en les motivant som-
 
-en les motivant
-sommairement, soit par publication, conformément à l’article 24, 1er alinéa, soit par
-notification individuelle.
+mairement, soit par publication, conformément à l’art. 24, al. 1, soit par notification
+individuelle.
 2 Sur demande, l’adjudicateur doit fournir dans les plus brefs délais les renseigne-
 
 ments suivants aux soumissionnaires dont l’offre n’a pas été retenue:
-
-7
-
-172.056.1
-
-Règlements pour l'administration
-
 a.
 
 le type de procédure d’adjudication utilisé;
@@ -544,9 +551,9 @@ e.
 
 les caractéristiques et les avantages décisifs de l’offre retenue.
 
-3 L’adjudicateur ne doit pas fournir de renseignements selon le 2e alinéa lorsque leur
+3 L’adjudicateur ne doit pas fournir de renseignements selon l’al. 2 lorsque leur di-
 
-divulgation:
+vulgation:
 a.
 
 violerait le droit fédéral ou serait contraire à l’intérêt public;
@@ -561,21 +568,32 @@ Art. 24
 Publications
 
 1 Les publications paraîtront dans un organe désigné par le Conseil fédéral.
-2 Les appels d’offres et les adjudications doivent toujours faire l’objet d’une publication.
+2 Les appels d’offres et les adjudications doivent toujours faire l’objet d’une publica-
+
+tion.
 3 L’appel d’offres et l’adjudication seront publiés au moins dans la langue officielle
+
 du lieu où est prévue la construction lorsqu’il concernent des marchés de construction et des fournitures y afférentes ainsi que des services en relation avec des projets
 de construction, et dans deux langues officielles au moins lorsqu’ils concernent
 d’autres fournitures et services.
-4 Si l’appel d’offres n’est pas rédigé en français, on lui adjoindra un résumé en langue française, anglaise ou espagnole.
+4 Si l’appel d’offres n’est pas rédigé en français, on lui adjoindra un résumé en lan-
+
+gue française, anglaise ou espagnole.
+
+8
+
+Marchés publics - LF
 
 Art. 25
+
+172.056.1
 
 Statistique
 
 L’adjudicateur établit chaque année une statistique sur les marchés qu’il passe en
 vertu de l’Accord GATT et la transmet au service fédéral compétent.
 
-Section 5:
+Section 5
 
 Procédure et voies de droit
 
@@ -586,32 +604,20 @@ Droit applicable
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
 fédérale, à moins que la présente loi n’en dispose autrement.
-2 Les articles 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur
+2 Les art. 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur la
 
-la procédure administrative9 ne sont pas applicables à la procédure de décision selon
-la section 4.
-
-9
-
-8
-
-RS 172.021
-
-Marchés publics - LF
-
+procédure administrative9 ne sont pas applicables à la procédure de décision selon la
+section 4.
 Art. 27
-
-172.056.1
 
 Recours
 
-1 Les décisions de l’adjudicateur peuvent
+1 Les décisions de l’adjudicateur peuvent faire l’objet d’un recours auprès de la
 
-faire l’objet d’un recours auprès de la
 commission de recours. Celle-ci statue de manière définitive.
 2 Si un recours est déposé, la commission de recours en informe immédiatement
-l’adjudicateur.
 
+l’adjudicateur.
 Art. 28
 
 Effet suspensif
@@ -638,12 +644,12 @@ la décision concernant le choix des participants à la procédure sélective;
 
 d.
 
-l’exclusion prévue à l’article 11;
+l’exclusion prévue à l’art. 11;
 
 e.
 
-la décision concernant l’inscription des soumissionnaires sur la liste prévue
-à l’article 10.
+la décision concernant l’inscription des soumissionnaires sur la liste prévue à
+l’art. 10.
 
 Art. 30
 
@@ -651,7 +657,17 @@ Délai de recours
 
 Les recours doivent être déposés dans les vingt jours à compter de la notification de
 la décision.
+
+9
+
+RS 172.021
+
+9
+
+172.056.1
 Art. 31
+
+Règlements pour l'administration
 
 Motifs de recours
 
@@ -663,56 +679,60 @@ Décision sur recours
 1 La commission de recours statue ou renvoie l’affaire à l’adjudicateur avec des ins-
 
 tructions impératives.
-2 Si le recours s’avère fondé et qu’un contrat a déjà été conclu avec le soumissionnaire, la commission de recours se limite à constater dans quelle mesure la décision
-attaquée viole le droit fédéral.
+2 Si le recours s’avère fondé et qu’un contrat a déjà été conclu avec le soumission-
 
+naire, la commission de recours se limite à constater dans quelle mesure la décision
+attaquée viole le droit fédéral.
 Art. 33
 
 Révision
 
-Lorsque la commission de recours doit statuer sur une demande de révision, l’article
-32, 2e alinéa, est applicable par analogie.
-
-9
-
-172.056.1
-
+Lorsque la commission de recours doit statuer sur une demande de révision, l’art. 32,
+al. 2, est applicable par analogie.
 Art. 34
-
-Règlements pour l'administration
 
 Dommages-intérêts
 
 1 La Confédération ou l’adjudicateur extérieur à l’administration fédérale ordinaire
 
-répondent du dommage qu’ils ont causé en prenant une décision dont la non-conformité au droit a été constatée lors de la procédure prévue à l’article 32, 2e alinéa,
-ou 33.
-2 La responsabilité selon le 1er alinéa se limite aux dépenses nécessaires engagées
-par le soumissionnaire en relation avec les procédures d’adjudication et de recours.
+répondent du dommage qu’ils ont causé en prenant une décision dont la non-conformité au droit a été constatée lors de la procédure prévue à l’art. 32, al. 2, ou 33.
+2 La responsabilité selon l’al. 1 se limite aux dépenses nécessaires engagées par le
+
+soumissionnaire en relation avec les procédures d’adjudication et de recours.
 3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité10 est applicable.
 
 Art. 35
 
 Demande de dommages-intérêts et délais
 
-1 Le soumissionnaire dépose sa demande de dommages-intérêts auprès de l’adjudica-
+1 Le soumissionnaire dépose sa demande de dommages-intérêts auprès de l’adju-
 
-teur. Le Conseil fédéral désigne l’organe compétent pour statuer.
+dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
 2 Un recours peut être déposé auprès de la commission de recours contre la décision
 
 de cet organe. La commission de recours statue de manière définitive.
 3 La demande de dommages-intérêts doit être présentée au plus tard dans les douze
 
 mois qui suivent la constatation de la non-conformité au droit lors de la procédure
-prévue à l’article 32, 2e alinéa, ou 33.
+prévue à l’art. 32, al. 2, ou 33.
 
-Section 6:
+10
+
+10
+
+RS 170.32
+
+Marchés publics - LF
+
+Section 6
 
 Dispositions finales
 
 Art. 36
 
 Modification du droit en vigueur
+
+172.056.1
 
 La loi fédérale d’organisation judiciaire du 16 décembre 194311 est modifiée comme
 suit:
@@ -727,20 +747,7 @@ s’effectue après son entrée en vigueur ou, si les marchés sont passés sans
 d’offres, lorsqu’aucun contrat n’a été conclu avant son entrée en vigueur. Les autres
 procédures sont régies par l’ancien droit et ne sont pas déterminantes pour le calcul
 des valeurs seuils.
-
-10
-11
-
-10
-
-RS 170.32
-RS 173.110. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-
-Marchés publics - LF
-
 Art. 38
-
-172.056.1
 
 Référendum et entrée en vigueur
 
@@ -749,8 +756,10 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er janvier 199612
 
+11
 12
 
+RS 173.110. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 ACF du 11 déc. 1995 (RO 1996 517)
 
 11
