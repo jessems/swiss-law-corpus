@@ -4,8 +4,8 @@ sr: "0.961.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/43"
 title: "Accordo del 19 dicembre 1996 tra la Confederazione Svizzera e il Principato del Liechtenstein concernente l'assicurazione diretta e l'intermediazione assicurativa (con all.)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20020101-it-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20040201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 21 marzo 19972
 Ratificato con strumenti scambiati il 9 luglio 1998
 Entrato in vigore il 9 luglio 1998
 
-(Stato 4 maggio 2004)
+(Stato 11 maggio 2004)
 
 Il Consiglio federale svizzero
 e
@@ -334,11 +334,9 @@ intendono le imprese di assicurazione la cui sede sociale si trova nel Liechtens
 le imprese di assicurazione la cui sede sociale si trova in Svizzera.
 Art. 3
 
-Competenza esclusiva dell’autorità di sorveglianza del Paese della
-sede sociale
+Competenza delle autorità di sorveglianza
 
-1 La sorveglianza finanziaria di un’impresa di assicurazione, compresa quella delle
-
+1. La sorveglianza finanziaria di un’impresa di assicurazione, compresa quella delle
 attività esercitate mediante uno stabilimento o nell’ambito della libera prestazione
 dei servizi, compete esclusivamente all’autorità di sorveglianza del Paese della sede
 sociale.
@@ -347,15 +345,17 @@ sociale.
 
 6
 
-Aggiornato dall'art. 2 della Dec. 2/2001 della Commissione mista SvizzeraLiechtenstein del 19 dic. 2001 (RU 2004 2327).
+Aggiornato dall’art. 2 della Dec. 2/2001 della Commissione mista SvizzeraLiechtenstein del 19 dic. 2001 (RU 2004 2327) e dall’art. 1 della Dec. 5/2003 della
+Commissione mista Svizzera- Liechtenstein del 19 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 2447).
 
 Assicurazione diretta - Acc. con il Liechtenstein
 
 0.961.514
 
-2 La sorveglianza finanziaria comprende in particolare, per l’insieme delle attività
-
+2. La sorveglianza finanziaria comprende in particolare, per l’insieme delle attività
 dell’impresa di assicurazione, la verifica del suo stato di solvibilità, della costituzione delle riserve tecniche di assicurazione e degli attivi destinati alla loro copertura.
+3. La sorveglianza in materia di riciclaggio di denaro è regolata al punto IV.
 Art. 4
 
 Ispezioni in loco
@@ -741,3 +741,41 @@ svizzera.
 12
 
 RS 741.81
+
+Assicurazione diretta - Acc. con il Liechtenstein
+
+0.961.514
+
+IV. Sorveglianza in materia di riciclaggio di denaro
+Art. 27
+
+Competenza delle autorità di sorveglianza
+
+1. In materia di lotta contro il riciclaggio di denaro, la sorveglianza delle attività
+esercitate mediante uno stabilimento compete all’autorità di sorveglianza del Paese
+di attività, quella delle attività fornite nell’ambito della libera prestazione dei servizi
+all’autorità di sorveglianza del Paese della sede sociale.
+2. Ai sensi del presente Accordo, per attività esercitate mediante uno stabilimento
+s’intendono i contratti di assicurazione conclusi nel Paese di attività, per attività
+fornite nell’ambito della libera prestazione dei servizi quelli conclusi nel Paese della
+sede sociale.
+Art. 28
+
+Diritto applicabile
+
+1. In materia di lotta contro il riciclaggio di denaro, le attività esercitate mediante
+
+uno stabilimento sono disciplinate dal diritto in vigore nel Paese di attività, quelle
+fornite nell’ambito della libera prestazione dei servizi sono disciplinate dal diritto in
+vigore nel Paese della sede sociale; è fatto salvo il capoverso 2.
+2. I contributi di cui all’articolo 4, capoverso 2, lettere b e c della legge del Principato del Liechtenstein del 22 maggio 1996 sull’obbligo di diligenza professionale nelle
+attività finanziarie si applicano anche alle attività fornite nell’ambito della libera
+prestazione dei servizi da imprese di assicurazione svizzere.
+
+13
+
+0.961.514
+
+14
+
+Assicurazione
