@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/725_724_724"
 title: "Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG)"
 short: "BSG"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20000101-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-über die Binnenschiffahrt
+über die Binnenschifffahrt
 
 747.201
 
 (BSG)1
-vom 3. Oktober 1975 (Stand am 21. Dezember 1999)
+vom 3. Oktober 1975 (Stand am 28. Januar 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 24ter der Bundesverfassung2,
-nach Einsicht in eine Botschaft des Bundesrates vom 1. Mai 1974 3,
+gestützt auf Artikel 24ter der Bundesverfassung2,3
+nach Einsicht in eine Botschaft des Bundesrates vom 1. Mai 19744,
 beschliesst:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -28,7 +28,7 @@ Art. 1
 
 Geltungsbereich
 
-1 Dieses Gesetz ordnet die Schiffahrt auf schweizerischen Gewässern einschliesslich
+1 Dieses Gesetz ordnet die Schifffahrt auf schweizerischen Gewässern einschliesslich
 
 der Grenzgewässer.
 2 Der Bundesrat bezeichnet die Fahrzeuge, Anlagen und Geräte, die als Schiffe im
@@ -41,14 +41,12 @@ bleiben internationale Vereinbarungen und die darauf beruhenden
 Vorschriften.
 Art. 2
 
-Ausübung der Schiffahrt
+Ausübung der Schifffahrt
 
-1 Die Schiffahrt auf öffentlichen Gewässern ist im Rahmen dieses Gesetzes frei.
-2 Sondernutzung
+1 Die Schifffahrt auf öffentlichen Gewässern ist im Rahmen dieses Gesetzes frei.
+2 Sondernutzung und gesteigerter Gemeingebrauch bedürfen der Bewilligung des
 
-und gesteigerter Gemeingebrauch bedürfen der Bewilligung des
 Kantons, in dessen Gebiet das benützte Gewässer liegt.
-
 3 Schiffe im Dienste des Bundes dürfen auf allen Gewässern verkehren.
 
 Art. 3
@@ -56,9 +54,6 @@ Art. 3
 Gewässerhoheit der Kantone
 
 1 Die Gewässerhoheit steht den Kantonen zu. Das Bundesrecht bleibt vorbehalten.
-2 Soweit das öffentliche Interesse oder der Schutz wichtiger Rechtsgüter es erfor-
-
-dern, können die Kantone die Schiffahrt auf ihren Gewässern verbieten oder einschränken oder die Zahl der auf einem Gewässer zugelassenen Schiffe begrenzen.
 
 AS 1976 725
 1
@@ -69,17 +64,24 @@ BBl 1998 2591).
 [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 87 der BV vom 18. April
 1999 (SR 101).
 3
+Fassung gemäss Anh. Ziff. II 7 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
+188; BBl 2001 3845).
+4
 BBl 1974 I 1549
 
 1
 
 747.201
 
-Binnenschiffahrt
+Binnenschifffahrt
 
-3 Über die Zulassung der Schiffe öffentlicher Schiffahrtsunternehmen entscheidet der
+2 Soweit das öffentliche Interesse oder der Schutz wichtiger Rechtsgüter es erfor-
 
-Bundesrat.
+dern, können die Kantone die Schifffahrt auf ihren Gewässern verbieten oder einschränken oder die Zahl der auf einem Gewässer zugelassenen Schiffe begrenzen.
+3 Über die Zulassung der Schiffe öffentlicher Schifffahrtsunternehmen entscheidet
+
+der Bundesrat.
 Art. 4
 
 Interkantonale und internationale Gewässer
@@ -94,29 +96,27 @@ Art. 5
 
 Unterhalt der Gewässer
 
-1 Soweit die Schiffahrt auf einem Gewässer möglich und nicht eingeschränkt oder
+1 Soweit die Schifffahrt auf einem Gewässer möglich und nicht eingeschränkt oder
 
 verboten ist, haben es die Uferkantone schiffbar zu erhalten und die erforderlichen
 Signale anzubringen.
 2 Für mangelhaften Unterhalt eines Gewässers haftet der Kanton, in dessen Gebiet es
 
-liegt. Im übrigen gilt das Obligationenrecht4.
+liegt. Im übrigen gilt das Obligationenrecht5.
 Art. 6
 
 Hindernisse
 
-1 Die
+1 Die Kantone können festgefahrene, gesunkene oder betriebsuntaugliche Schiffe
 
-Kantone können festgefahrene, gesunkene oder betriebsuntaugliche Schiffe
-und andere Gegenstände, welche die Schiffahrt behindern oder gefährden, auf Kosten des Halters und des Eigentümers entfernen, wenn diese es nicht innert der ihnen
+und andere Gegenstände, welche die Schifffahrt behindern oder gefährden, auf Kosten des Halters und des Eigentümers entfernen, wenn diese es nicht innert der ihnen
 gesetzten Frist tun.
-
 2 Droht unmittelbare Gefahr oder sind der Halter und der Eigentümer nicht erreich-
 
 bar, können die Behörden unverzüglich Massnahmen treffen.
 Art. 7
 
-Konzessions- und Bewilligungsplicht
+Konzessions- und Bewilligungspflicht
 
 1 Der Bund hat allein das Recht, auf Schiffen regelmässig und gewerbsmässig Perso-
 
@@ -125,7 +125,7 @@ nen zu befördern. Er kann Konzessionen oder Bewilligungen erteilen.
 
 und Bewilligungen. Er kann Ausnahmen von der Konzessions- und Bewilligungspflicht vorsehen.
 
-4
+5
 
 2
 
@@ -135,20 +135,20 @@ SR 220
 
 Bundesgesetz
 
-2. Kapitel: Hafenanlagen 5
-Art. 86
+2. Kapitel: Hafenanlagen6
+Art. 87
 
 Bau und Betrieb von Hafenanlagen
 
 1
 
-Wer Hafen-, Umschlags- und Landungsanlagen für Schiffe des Bundes und öffentlicher Schiffahrtsunternehmen erstellen, ändern oder betreiben will, benötigt eine
+Wer Hafen-, Umschlags- und Landungsanlagen für Schiffe des Bundes und öffentlicher Schifffahrtsunternehmen erstellen, ändern oder betreiben will, benötigt eine
 Plangenehmigung des Bundesamtes für Verkehr.
 
 2
 
 Das Plangenehmigungsverfahren richtet sich nach dem Eisenbahngesetz vom
-20. Dezember 19577.
+20. Dezember 19578.
 
 3
 
@@ -163,24 +163,24 @@ Art. 9
 
 Einrichtung der Hafenanlagen
 
-1 Der Bundesrat erlässt Vorschriften über Signalisierung und Beleuchtung von Ha-
+1 Der
 
-fen-, Umschlags- und Landungsanlagen.
+Bundesrat erlässt Vorschriften über Signalisierung und Beleuchtung von
+Hafen-, Umschlags- und Landungsanlagen.
 2 Er kann einheitliche Vorschriften über Bau und Einrichtung solcher Anlagen auf-
 
 stellen.
 
-3. Kapitel: 8 Schiffe und Schiffsführer
+3. Kapitel:9 Schiffe und Schiffsführer
 1. Abschnitt: Schiffe
 Art. 10
 
 Betriebssicherheit
 
-1 Schiffe müssen so gebaut, ausgerüstet und unterhalten
+1 Schiffe müssen so gebaut, ausgerüstet und unterhalten sein, dass die Verkehrs-
 
-sein, dass die Verkehrsregeln befolgt werden können und die Personen an Bord, die Schiffahrt und andere
+regeln befolgt werden können und die Personen an Bord, die Schifffahrt und andere
 Benützer der Gewässer nicht gefährdet werden.
-
 2 Schiffe dürfen nur verkehren, wenn sie betriebssicher sind und den Vorschriften
 
 entsprechen.
@@ -194,12 +194,12 @@ Er berücksichtigt die Erfordernisse des Gewässer- und Umweltschutzes.
 2 Er kann die Abmessungen der Schiffe und die Leistung der Motoren beschränken
 
 und gewisse Arten von Motoren ausschliessen.
-5
-
 6
 
 7
+
 8
+9
 
 Titel eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -216,7 +216,7 @@ Ursprünglich: 2. Kapitel.
 
 Art. 12
 
-Binnenschiffahrt
+Binnenschifffahrt
 
 Typenprüfung
 
@@ -235,13 +235,11 @@ Schiffsausweis
 
 1 Schiffe dürfen nur mit einem Schiffsausweis verkehren.
 2 Der Schiffsausweis wird nur erteilt, wenn das Schiff den Vorschriften entspricht
-
 und die vorgeschriebene Haftpflichtversicherung besteht.
 3 Ist auf einem Gewässer die Zahl der Schiffe begrenzt, so dürfen Schiffe nur mit ei-
 
 ner zusätzlichen kantonalen Bewilligung verkehren.
 4 Wird der Standort eines Schiffes in einen andern Kanton verlegt oder wechselt der
-
 Eigentümer so ist ein neuer Schiffsausweis auszustellen.
 5 Der Bundesrat bezeichnet die Schiffe, für die kein oder ein besonderer Schiffsaus-
 
@@ -298,7 +296,7 @@ Schiffsführung
 4 Die
 
 Besatzung und die übrigen Personen an Bord haben die Weisungen des
-Schiffsführers zu befolgen, die er im Interesse der Schiffahrt und der Ordnung an
+Schiffsführers zu befolgen, die er im Interesse der Schifffahrt und der Ordnung an
 Bord erteilt.
 Art. 17
 
@@ -343,7 +341,6 @@ Geltungsbereich
 
 Ausweise für Schiffe, Schiffsführer und Besatzung gelten in der ganzen
 Schweiz.
-
 2 Sie können beschränkt oder mit Auflagen verbunden werden.
 3 Ausweise aufgrund einer internationalen Vereinbarung gelten auch auf schweize-
 
@@ -356,7 +353,7 @@ rischen Gewässern, die der Vereinbarung unterstehen.
 
 Art. 19
 
-Binnenschiffahrt
+Binnenschifffahrt
 
 Entzug im allgemeinen
 
@@ -429,9 +426,7 @@ Ablauf des letzten Entzuges begangenen Widerhandlung entzogen werden
 muss.
 
 2 Unverbesserlichen wird der Ausweis endgültig entzogen.
-3 Nach sechs Monaten kann ein entzogener Ausweis bedingt und mit Auflagen wie-
-
-der erteilt werden, wenn angenommen werden darf, die Massnahme habe ihren
+3 Nach sechs Monaten kann ein entzogener Ausweis bedingt und mit Auflagen wieder erteilt werden, wenn angenommen werden darf, die Massnahme habe ihren
 Zweck erreicht.
 
 6
@@ -440,7 +435,7 @@ Zweck erreicht.
 
 Bundesgesetz
 
-4. Kapitel: 9 Verkehrsregeln
+4. Kapitel: 10 Verkehrsregeln
 1. Abschnitt: Allgemeine Pflichten
 Art. 22
 
@@ -448,7 +443,7 @@ Sorgfaltspflicht
 
 1 Der Schiffsführer hat alle Vorsichtsmassnahmen zu treffen, welche die allgemeine
 
-Sorgfaltspflicht und die Übung in der Schiffsführung gebieten, damit niemand gefährdet, kein fremdes Gut beschädigt, die Schiffahrt nicht behindert und die Umwelt
+Sorgfaltspflicht und die Übung in der Schiffsführung gebieten, damit niemand gefährdet, kein fremdes Gut beschädigt, die Schifffahrt nicht behindert und die Umwelt
 nicht gestört wird.
 2 Droht unmittelbare Gefahr, so hat der Schiffsführer alles vorzukehren, um Schaden
 
@@ -461,8 +456,8 @@ Rettungspflicht
 
 führer und Mannschaft alles aufbieten, um sie zu retten.
 2 Sind auf einem Gewässer Menschen in Gefahr, so hat jeder Schiffsführer zu helfen,
-
 soweit es zumutbar ist und das eigene Schiff nicht gefährdet wird.
+
 Art. 24
 
 Meldung von Unfällen und Schäden
@@ -470,11 +465,11 @@ Meldung von Unfällen und Schäden
 1 Werden bei einem Unfall Menschen verletzt oder getötet, so haben der Schiffsfüh-
 
 rer und jeder andere Beteiligte unverzüglich die Polizei zu rufen. Ist nur Sachschaden entstanden, so hat der Schädiger so rasch wie möglich den Geschädigten zu benachrichtigen.
-2 Wer ein Signal oder ein Zeichen für die Schiffahrt beschädigt, hat dies unverzüg-
+2 Wer ein Signal oder ein Zeichen für die Schifffahrt beschädigt, hat dies unverzüg-
 
 lich der Polizei zu melden.
 
-2. Abschnitt: Schiffahrtspolizeiliche Vorschriften
+2. Abschnitt: Schifffahrtspolizeiliche Vorschriften
 Art. 25
 
 Regeln für Fahrt und Stilliegen
@@ -482,15 +477,15 @@ Regeln für Fahrt und Stilliegen
 1 Der Bundesrat stellt Regeln auf für die Fahrt und das Stilliegen der Schiffe und er-
 
 lässt Vorschriften über die Signalisierung, die Zeichen und Lichter, die Beförderung
-gefährlicher Güter und die Sicherheit der Schiffahrt.
+gefährlicher Güter und die Sicherheit der Schifffahrt.
 2 Er kann Vorschriften erlassen über das Wasserskifahren und ähnliche Betätigungen
 
 sowie zum Schutz der anderen Benützer der Gewässer.
 3 Die Kantone können besondere örtliche Vorschriften erlassen, um die Sicherheit
 
-der Schiffahrt oder den Umweltschutz zu gewährleisten.
+der Schifffahrt oder den Umweltschutz zu gewährleisten.
 
-9
+10
 
 Ursprünglich: 3. Kapitel.
 
@@ -500,7 +495,7 @@ Ursprünglich: 3. Kapitel.
 
 Art. 26
 
-Binnenschiffahrt
+Binnenschifffahrt
 
 Sturmwarn- und Rettungsdienst
 
@@ -515,11 +510,8 @@ Schiffsvermieter, Rettungsdienste zu leisten.
 3 Die Rettungskosten können dem Führer, dem Halter und dem Eigentümer eines ge-
 
 retteten Schiffes auferlegt werden.
-4 Vorbehalten
+4 Vorbehalten bleiben die Vorschriften für die öffentlichen Schifffahrtsunternehmen.
 
-bleiben die Vorschriften für die öffentlichen Schiffahrtsunterneh-
-
-men.
 Art. 27
 
 Veranstaltungen und militärische Übungen
@@ -527,37 +519,35 @@ Veranstaltungen und militärische Übungen
 1 Versuchsfahrten, bei denen von Vorschriften abgewichen wird, und nautische Ver-
 
 anstaltungen bedürfen der Bewilligung der Kantone. Diese können sie mit besonderen Auflagen verbinden.
-2 Die Kantone können die Schiffahrt im Gebiet der Veranstaltung vorübergehend
+2 Die Kantone können die Schifffahrt im Gebiet der Veranstaltung vorübergehend
 
 ganz oder teilweise verbieten.
-3 Der Betrieb öffentlicher Schiffahrtsunternehmen darf nur
-
-mit Genehmigung des
+3 Der Betrieb öffentlicher Schifffahrtsunternehmen darf nur mit Genehmigung des
 
 Bundes eingeschränkt werden.
 4 Der Bundesrat erlässt Vorschriften über die vorübergehende Sperrung oder Be-
 
-schränkung der Schiffahrt bei militärischen Übungen.
+schränkung der Schifffahrt bei militärischen Übungen.
 
-5. Kapitel: 10
-Besondere Bestimmungen für die internationale Rheinschiffahrt
+5. Kapitel: 11
+Besondere Bestimmungen für die internationale Rheinschifffahrt
 Art. 28
 
-Schiffahrtspolizei
+Schifffahrtspolizei
 
 1 Das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement erlässt die für
 
-die Sicherheit und Ordnung der internationalen Rheinschiffahrt erforderlichen, insbesondere auf Entschliessungen der Zentralkommission für die Rheinschiffahrt beruhenden Vorschriften. Es kann diese Vorschriften auch auf der Rheinstrecke zwischen Basel und Rheinfelden anwendbar erklären.
-2 Das
+die Sicherheit und Ordnung der internationalen Rheinschifffahrt erforderlichen, insbesondere auf Entschliessungen der Zentralkommission für die Rheinschifffahrt beruhenden Vorschriften. Es kann diese Vorschriften auch auf der Rheinstrecke zwischen Basel und Rheinfelden anwendbar erklären.
+2 Das Eidgenössische Amt für Wasserwirtschaft erlässt die vorübergehenden schiff-
 
-Eidgenössische Amt für Wasserwirtschaft erlässt die vorübergehenden
-schiffahrtspolizeilichen Vorschriften und veröffentlicht sie in der Gesetzessammlung.
+fahrtspolizeilichen Vorschriften und veröffentlicht sie in der Gesetzessammlung.
 Art. 29
 
 Verkehrswirtschaft
 
-Um eine einheitliche Ordnung der internationalen Rheinschiffahrt zu sichern, kann
-der Bundesrat in Anwendung von verbindlichen Entschliessungen der Zentralkom10
+Um eine einheitliche Ordnung der internationalen Rheinschifffahrt zu sichern, kann
+der Bundesrat in Anwendung von verbindlichen Entschliessungen der Zentralkommission für die Rheinschifffahrt oder von Vereinbarungen der Rheinuferstaaten verkehrswirtschaftliche Vorschriften erlassen.
+11
 
 8
 
@@ -567,12 +557,11 @@ Ursprünglich: 4. Kapitel.
 
 Bundesgesetz
 
-mission für die Rheinschiffahrt oder von Vereinbarungen der Rheinuferstaaten verkehrswirtschaftliche Vorschriften erlassen.
 Art. 30
 
 Zuständigkeit kantonaler Behörden
 
-1 Für die Prüfung und Eichung der in der internationalen Rheinschiffahrt verwende-
+1 Für die Prüfung und Eichung der in der internationalen Rheinschifffahrt verwende-
 
 ten Schiffe und die Erteilung und den Entzug der Ausweise solcher Schiffe, deren
 Führer und Besatzungsmitglieder, ist, ohne Rücksicht auf den Standort des Schiffes
@@ -580,9 +569,9 @@ oder den Wohnsitz oder Aufenthalt des Bewerbers oder Inhabers des Ausweises, ein
 Rheinuferkanton zuständig.
 2 Der Bundesrat kann im Einvernehmen mit den Regierungen der beteiligten Rhein-
 
-uferkantone einem von ihnen den Vollzug der schiffahrtspolizeilichen und verkehrswirtschaftlichen Vorschriften für die Rheinschiffahrt übertragen.
+uferkantone einem von ihnen den Vollzug der schifffahrtspolizeilichen und verkehrswirtschaftlichen Vorschriften für die Rheinschifffahrt übertragen.
 
-6. Kapitel: 11 Versicherung
+6. Kapitel: 12 Versicherung
 Art. 31
 
 Versicherungspflicht
@@ -609,14 +598,14 @@ der geschleppten Wasserskifahrer.
 von der Versicherungspflicht vorsehen.
 4 Der Bundesrat erlässt Vorschriften über die Haftpflichtversicherung der konzessio-
 
-nierten Schiffahrtsunternehmen.
+nierten Schifffahrtsunternehmen.
 Art. 32
 
 Einschränkungen der Versicherung
 
 Von der Versicherung können ausgenommen werden:
 
-11
+12
 
 a.
 
@@ -636,27 +625,27 @@ d.
 Ansprüche aus der Beschädigung oder Zerstörung des Schiffes und der damit
 beförderten, geschleppten oder gestossenen Sachen
 
+e.
+
+Ansprüche aus Unfällen bei Rennen, für die eine besondere Haftpflichtversicherung besteht.
+
 Ursprünglich: 5. Kapitel.
 
 9
 
 747.201
 
-e.
-
-Binnenschiffahrt
-
-Ansprüche aus Unfällen bei Rennen, für die eine besondere Haftpflichtversicherung besteht.
-
 Art. 33
+
+Binnenschifffahrt
 
 Unmittelbarer Anspruch gegen den Versicherer, Einreden
 
 1 Der Geschädigte hat im Rahmen der vertraglichen Versicherungsdeckung der obli-
 
 gatorischen Haftpflichtversicherung ein Forderungsrecht unmittelbar gegen den Versicherer.
-aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz12 können dem Geschädigten nicht entgegengehalten werden.
-2 Einreden
+2 Einreden aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz
+vom 2. April 190813 können dem Geschädigten nicht entgegengehalten werden.
 
 Art. 34
 
@@ -664,9 +653,9 @@ Rückgriffsrecht des Versicherers
 
 1 Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungsnehmer oder den
 
-Versicherten, soweit er nach dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz13 zur Ablehnung oder Kürzung seiner Leistung befugt wäre.
+Versicherten, soweit er nach dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz vom 2. April 190814 zur Ablehnung oder Kürzung seiner Leistung befugt
+wäre.
 2 Wird einem Geschädigten durch Versicherungsleistungen der Schaden nicht voll
-
 gedeckt, so können Versicherer ihre Rückgriffsrechte gegen die Haftpflichtigen oder
 ihre Haftpflichtversicherer nur geltend machen, soweit dadurch der Geschädigte
 nicht benachteiligt wird.
@@ -692,11 +681,10 @@ Versicherungsnachweis auszustellen.
 melden, die den Schiffsausweis erteilt hat. Aussetzen und Aufhören werden gegenüber den Geschädigten erst wirksam, wenn die Versicherung durch eine andere ersetzt oder der Schiffsausweis zurückgegeben ist, jedenfalls aber 60 Tage nach dem
 Eingang der Meldung des Versicherers.
 3 Die Behörde, welche die Meldung des Versicherers erhält, entzieht unverzüglich
-
 den Schiffsausweis. Bevor er wieder erteilt wird, ist eine neue Versicherung nachzuweisen.
 
-12
 13
+14
 
 10
 
@@ -712,11 +700,11 @@ Art. 37
 Besondere Fälle
 
 1 Bund und Kantone unterstehen nicht der Versicherungspflicht.
-2 Dieses Kapitel gilt nicht für die in der internationalen Rheinschiffahrt verwendeten
+2 Dieses Kapitel gilt nicht für die in der internationalen Rheinschifffahrt verwende-
 
-Schiffe.
+ten Schiffe.
 
-7. Kapitel: 14 Beschwerden und Gerichtsstand
+7. Kapitel:15 Beschwerden und Gerichtsstand
 Art. 38
 
 Beschwerden
@@ -735,33 +723,29 @@ Gerichtsstand für Zivilklagen
 
 aus Schiffsunfällen können beim Richter des Unfallortes oder des
 Wohnsitzes des Beklagten angebracht werden.
-
 2 Vorbehalten bleiben abweichende Gerichtsstandsbestimmungen für Klagen gegen
-
-den Bund und Unternehmen der konzessionierten Schiffahrt sowie internationale
+den Bund und Unternehmen der konzessionierten Schifffahrt sowie internationale
 Vereinbarungen.
 
-8. Kapitel: 15 Strafbestimmungen
+8. Kapitel:16 Strafbestimmungen
 1. Abschnitt: Vergehen und Übertretungen
 Art. 40
 
 Verletzung der Verkehrsregeln
 
-1 Wer
+1 Wer Verkehrsregeln des Gesetzes, der internationalen Vereinbarungen oder der
 
-Verkehrsregeln des Gesetzes, der internationalen Vereinbarungen oder der
 Ausführungserlasse des Bundes oder der Kantone verletzt, wird mit Haft oder Busse
 bestraft.
+2 Wer durch grobe Verletzung der Verkehrsregeln eine ernsthafte Gefahr für die
+Sicherheit anderer hervorruft oder in Kauf nimmt, wird mit Gefängnis oder mit Busse bestraft.
+3 Artikel 237 Ziffer 2 des Strafgesetzbuches17 wird in diesen Fällen nicht angewen-
 
-2 Wer durch grobe Verletzung der Verkehrsregeln eine ernsthafte Gefahr für die Si-
+det.
 
-cherheit anderer hervorruft oder in Kauf nimmt, wird mit Gefängnis oder mit Busse
-bestraft.
-3 Artikel 237 Ziffer 2 des Strafgesetzbuches16 wird in diesen Fällen nicht angewendet.
-
-14
 15
 16
+17
 
 Ursprünglich: 6. Kapitel.
 Ursprünglich: 7. Kapitel.
@@ -773,7 +757,7 @@ SR 311.0
 
 Art. 41
 
-Binnenschiffahrt
+Binnenschifffahrt
 
 Fahren in angetrunkenem Zustand
 
@@ -799,11 +783,9 @@ Art. 43
 
 Nicht betriebssichere Schiffe
 
-1 Wer vorsätzlich die Betriebssicherheit eines Schiffes beeinträchtigt,
+1 Wer vorsätzlich die Betriebssicherheit eines Schiffes beeinträchtigt, so dass die
 
-so dass die
 Gefahr eines Unfalles entsteht, wird mit Gefängnis oder mit Busse bestraft.
-
 2 Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse.
 3 Wer ein Schiff führt, von dem er weiss oder bei pflichtgemässer Aufmerksamkeit
 
@@ -823,19 +805,10 @@ wird mit Gefängnis oder mit Busse bestraft.
 gentümers des Schiffes, so erfolgt die Bestrafung nur auf Antrag; die Strafe ist Haft
 oder Busse.
 3 Wer ein ihm anvertrautes Schiff zu Fahrten verwendet, zu denen er offensichtlich
-
 nicht ermächtigt ist, wird auf Antrag mit Haft oder mit Busse bestraft.
-4 Artikel 143 des Strafgesetzbuches17 wird in diesen Fällen nicht angewendet.
+4 Artikel 143 des Strafgesetzbuches18 wird in diesen Fällen nicht angewendet.
 
-Art. 45
-
-Führen eines Schiffes ohne Führerausweis
-
-Wer ein Schiff ohne den erforderlichen Führerausweis führt,
-wer die mit dem Ausweis im Einzelfall verbundenen Beschränkungen oder Auflagen
-missachtet,
-wer ein Schiff einem Führer überlässt, von dem er weiss oder bei pflichtgemässer
-17
+18
 
 12
 
@@ -845,6 +818,14 @@ SR 311.0
 
 Bundesgesetz
 
+Art. 45
+
+Führen eines Schiffes ohne Führerausweis
+
+Wer ein Schiff ohne den erforderlichen Führerausweis führt,
+wer die mit dem Ausweis im Einzelfall verbundenen Beschränkungen oder Auflagen
+missachtet,
+wer ein Schiff einem Führer überlässt, von dem er weiss oder bei pflichtgemässer
 Aufmerksamkeit wissen kann, dass er den erforderlichen Ausweis nicht hat,
 wird mit Haft oder mit Busse bestraft.
 Art. 46
@@ -862,13 +843,13 @@ Art. 47
 
 Signale und Zeichen
 
-Wer vorsätzlich ein Signal oder ein Zeichen für die Schiffahrt versetzt, beschädigt,
+Wer vorsätzlich ein Signal oder ein Zeichen für die Schifffahrt versetzt, beschädigt,
 entfernt oder verändert,
 wer ohne behördliche Ermächtigung ein Signal oder Zeichen anbringt,
 wird mit Haft oder mit Busse bestraft.
-Art. 4818 Weitere Widerhandlungen
+Art. 4819 Weitere Widerhandlungen
 Wer in anderer Weise diesem Gesetz, den Ausführungsbestimmungen des Bundes
-oder der Kantone oder den schiffahrtspolizeilichen oder verkehrswirtschaftlichen
+oder der Kantone oder den schifffahrtspolizeilichen oder verkehrswirtschaftlichen
 Bestimmungen internationaler Vereinbarungen zuwiderhandelt, ohne dass ein Vergehen oder eine Übertretung im Sinne der Artikel 40–47 dieses Gesetzes vorliegt,
 wird mit Busse bestraft.
 Art. 49
@@ -880,15 +861,7 @@ Unerlaubte Personenbeförderung
 rung mit Schiffen verletzt, wird mit Haft oder mit Busse bis 10 000 Franken bestraft.
 2 Erfolgt die Verletzung fahrlässig, so ist die Strafe Busse bis 5000 Franken.
 
-2. Abschnitt: Strafbarkeit
-Art. 50
-
-Fahrlässigkeit
-
-1 Bestimmt es dieses Gesetz nicht ausdrücklich anders, so ist auch die fahrlässige
-
-Handlung strafbar.
-18
+19
 
 Fassung gemäss Ziff. II des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986
 1130 1134; BBl 1984 II 1453).
@@ -897,8 +870,16 @@ Fassung gemäss Ziff. II des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (A
 
 747.201
 
-Binnenschiffahrt
+Binnenschifffahrt
 
+2. Abschnitt: Strafbarkeit
+Art. 50
+
+Fahrlässigkeit
+
+1 Bestimmt es dieses Gesetz nicht ausdrücklich anders, so ist auch die fahrlässige
+
+Handlung strafbar.
 2 In besonders leichten Fällen kann von einer Bestrafung Umgang genommen werden.
 
 Art. 51
@@ -929,18 +910,16 @@ Art. 54
 
 Verhältnis zu andern Strafgesetzen
 
-1 Für Widerhandlungen nach den Artikeln 40–48
+1 Für Widerhandlungen nach den Artikeln 40–48 gelten die allgemeinen Bestim-
 
-gelten die allgemeinen Bestim-
-
-mungen des Strafgesetzbuches19.
+mungen des Strafgesetzbuches20.
 2 Für Widerhandlungen nach Artikel 49 gelten die allgemeinen Bestimmungen des
 
-Verwaltungsstrafrechtsgesetzes20.
-3 Für
+Verwaltungsstrafrechtsgesetzes vom 22. März 197421.
+3 Für Widerhandlungen gegen schifffahrtspolizeiliche Vorschriften auf der Rhein-
 
-Widerhandlungen gegen schiffahrtspolizeiliche Vorschriften auf der Rheinstrecke, die der revidierten Rheinschiffahrtsakte21 untersteht, können nur die darin
-vorgesehenen Strafen ausgesprochen werden.
+strecke, die der revidierten Rheinschifffahrtsakte vom 17. Oktober 186822 untersteht,
+können nur die darin vorgesehenen Strafen ausgesprochen werden.
 Art. 55
 
 Strafverfolgung
@@ -949,14 +928,6 @@ Strafverfolgung
 
 Kantone verfolgen und beurteilen die Widerhandlungen nach den Artikeln 40–48.
 
-2 Das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement verfolgt und be-
-
-urteilt im Verfahren nach dem Bundesgesetz über das Verwaltungsstrafrecht22 die
-Widerhandlungen nach Artikel 49. Es kann für bestimmte Widerhandlungen die
-Verfolgung, die Beurteilung und den Strafvollzug nachgeordneten Dienststellen
-übertragen.
-
-19
 20
 21
 22
@@ -966,24 +937,29 @@ Verfolgung, die Beurteilung und den Strafvollzug nachgeordneten Dienststellen
 SR 311.0
 SR 313.0
 SR 0.747.224.101
-SR 313.0
 
 747.201
 
 Bundesgesetz
 
-9. Kapitel: 23 Zuständigkeiten
+2 Das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement verfolgt und beurteilt im Verfahren nach dem Bundesgesetz über das Verwaltungsstrafrecht vom
+22. März 197423 die Widerhandlungen nach Artikel 49. Es kann für bestimmte Widerhandlungen die Verfolgung, die Beurteilung und den Strafvollzug nachgeordneten Dienststellen übertragen.
+
+9. Kapitel:24 Zuständigkeiten
 1. Abschnitt: Zuständigkeit der Bundesbehörden
 Art. 56
 
 Ausführungsbestimmungen
 
-1 Der Bundesrat erlässt die Ausführungsvorschriften nach Anhören der Kantone und
+1 Der Bundesrat erlässt die Ausführungsbestimmungen nach Anhören der Kantone
 
-der interessierten Verbände; er setzt die Gebühren für Amtshandlungen der Bundesbehörden fest.
+und der interessierten Verbände.25
 2 Er kann die durch das internationale Recht bedingten Vorschriften für die Schiff-
 
 fahrt erlassen.
+3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+
+tion erlässt Bestimmungen über die Gebühren für Amtshandlungen der Bundesbehörden.26
 Art. 57
 
 Vollzug
@@ -991,8 +967,7 @@ Vollzug
 1 Für
 
 das Konzessionswesen ist das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement zuständig.
-
-2 ...24
+2 ...27
 
 2. Abschnitt: Zuständigkeit kantonaler Behörden
 Art. 58
@@ -1005,11 +980,39 @@ Ausführungsvorschriften, soweit dies nicht dem Bund übertragen ist.
 2 Prüfung und Eichung der Schiffe sowie Erteilung und Entzug der Schiffsausweise
 
 obliegen dem Kanton, in dem das Schiff seinen Standort hat. Der Bundesrat umschreibt, wie der Standort zu bestimmen ist.
+23
+24
+25
+
+26
+
+27
+
+SR 313.0
+Ursprünglich: 8. Kapitel.
+Fassung gemäss Anh. Ziff. II 7 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
+188; BBl 2001 3845).
+Eingefügt durch Anh. Ziff. II 7 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
+188; BBl 2001 3845).
+Aufgehoben durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 1999 3071 3124; BBl 1998 2591).
+
+15
+
+747.201
+
+Binnenschifffahrt
+
 3 Die Ausweise für Schiffsführer und Besatzungsmitglieder werden von dem Kanton
+
 erteilt und entzogen, in dem der Bewerber oder der Inhaber des Ausweises seinen
 Wohnsitz oder, wenn dieser fehlt, seinen Aufenthalt hat. Stellt dieser Kanton keine
 Ausweise aus, so ist der Standortkanton des Schiffes zuständig.
-4 Vereinbarungen zwischen Kantonen über die gemeinsame Organisation der Behörden bleiben vorbehalten.
+4 Vereinbarungen zwischen Kantonen über die gemeinsame Organisation der Behör-
+
+den bleiben vorbehalten.
 Art. 59
 
 Besondere Befugnisse der Polizei
@@ -1019,22 +1022,8 @@ Besondere Befugnisse der Polizei
 stand oder Ladung den Verkehr gefährdet oder die Vorschriften des Umweltschutzes
 grob verletzt, so verhindert sie die Weiterfahrt. Sie kann den Schiffsausweis abnehmen und nötigenfalls das Schiff sicherstellen.
 2 Befindet sich ein Schiffsführer in einem Zustand, der die sichere Fahrt ausschliesst,
-
 oder darf er aus einem andern gesetzlichen Grund nicht führen, so verhindert die
 Polizei die Weiterfahrt und nimmt ihm den Führerausweis ab.
-23
-24
-
-Ursprünglich: 8. Kapitel.
-Aufgehoben durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071 3124; BBl 1998 2591).
-
-15
-
-747.201
-
-Binnenschiffahrt
-
 3 Hat sich ein Schiffsführer durch grobe Verletzung wichtiger Verkehrsregeln als be-
 
 sonders gefährlich erwiesen oder verstösst er mutwillig gegen Vorschriften über den
@@ -1044,9 +1033,9 @@ der Stelle abnehmen.
 
 scheidet unverzüglich über den Entzug. Bis zu ihrem Entscheid wirkt die polizeiliche
 Abnahme eines Ausweises wie ein Entzug.
-5 Vorbehalten bleiben internationale Vereinbarungen über die Schiffahrt auf interna-
+5 Vorbehalten bleiben internationale Vereinbarungen über die Schifffahrt auf inter-
 
-tionalen Gewässern.
+nationalen Gewässern.
 
 3. Abschnitt: Zusammenarbeit der Behörden
 Art. 60
@@ -1056,9 +1045,7 @@ Rechtshilfe und Meldungen
 1 Die Vollzugsbehörden des Bundes und der Kantone gewähren einander unentgelt-
 
 liche Rechts- und Amtshilfe und erstatten der zuständigen Behörde alle erforderlichen Meldungen und Auskünfte. Die kantonalen Behörden melden der Zollverwaltung die bei ihnen immatrikulierten Schiffe ausländischer Herkunft.
-2 Die Polizei- und Strafbehörden melden den zuständigen Behörden die Widerhand-
-
-lungen, die eine Massnahme nach sich ziehen können.
+2 Die Polizei- und Strafbehörden melden den zuständigen Behörden die Widerhandlungen, die eine Massnahme nach sich ziehen können.
 
 4. Abschnitt: Steuern und Gebühren
 Art. 61
@@ -1068,8 +1055,13 @@ Steuern
 1 Die Kantone können Schiffe besteuern,
 
 a.
+16
 
 die ihren Standort in ihrem Gebiet haben;
+
+747.201
+
+Bundesgesetz
 
 b.
 
@@ -1086,38 +1078,31 @@ worden ist.
 4 Der Bundesrat bestimmt nach Anhören der Kantone die Voraussetzungen für die
 
 Besteuerung ausländischer Schiffe, die längere Zeit in der Schweiz bleiben. Die Erhebung steht dem Kanton zu, in dem sich ein solches Schiff vorwiegend befindet.
-5 Schiffe des Bundes und der konzessionierten Schiffahrtsunternehmen und die in
+5 Schiffe des Bundes und der konzessionierten Schifffahrtsunternehmen und die in
 
-der internationalen Rheinschiffahrt verwendeten Schiffe können von den Kantonen
+der internationalen Rheinschifffahrt verwendeten Schiffe können von den Kantonen
 nicht besteuert werden.
-
-16
-
-747.201
-
-Bundesgesetz
-
 Art. 62
 
 Gebühren
 
 1 Das Recht der Kantone, Gebühren zu erheben, bleibt gewahrt.
-2 Für die Schiffahrt im Rahmen des Gemeingebrauchs, die konzessionierte Schiff-
+2 Für die Schifffahrt im Rahmen des Gemeingebrauchs, die konzessionierte Schiff-
 
-fahrt, die Schiffahrt des Bundes und die blosse Durchfahrt dürfen keine Gebühren
+fahrt, die Schifffahrt des Bundes und die blosse Durchfahrt dürfen keine Gebühren
 erhoben werden.
 3 Die Gebühren für die Benützung von Hafen-, Umschlags- und Landungsanlagen
 
-durch die gewerbsmässige Schiffahrt müssen am selben Gewässer bei gleichen Verhältnissen gleich sein.
+durch die gewerbsmässige Schifffahrt müssen am selben Gewässer bei gleichen Verhältnissen gleich sein.
 
-10. Kapitel: 25 Schlussbestimmungen
+10. Kapitel:28 Schlussbestimmungen
 Art. 63
 
 Aufhebung bisherigen Rechts
 
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere
-Artikel 66 Absatz 2 des Bundesgesetzes vom 28. September 192326 über das Schiffsregister.
-Art. 63a27
+Artikel 66 Absatz 2 des Bundesgesetzes vom 28. September 192329 über das Schiffsregister.
+Art. 63a30
 
 Übergangsbestimmungen zur Änderung vom 18. Juni 1999
 
@@ -1130,7 +1115,23 @@ hängig sind, werden nach neuem Verfahrensrecht beurteilt.
 
 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
+28
+29
+30
+
+Ursprünglich: 9. Kapitel.
+SR 747.11. Abs. 2 hat heute eine neue Fassung.
+Eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+
+17
+
+747.201
+
 Art. 64
+
+Binnenschifffahrt
 
 Referendum und Inkrafttreten
 
@@ -1138,28 +1139,13 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-4. Kap., Art. 56, 7. Kap., Art. 63: 1. April 1976 28
-alle übrigen Bestimmungen: 1. April 197929
+4. Kap., Art. 56, 7. Kap., Art. 63: 1. April 197631
+alle übrigen Bestimmungen: 1. April 197932
 
-25
-26
-27
-
-28
-29
-
-Ursprünglich: 9. Kapitel.
-SR 747.11. Abs. 2 hat heute eine neue Fassung.
-Eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-BRB vom 12. März 1976 (SR 747.201.01)
-BRB vom 8. Nov. 1978 (SR 747.201.02)
-
-17
-
-747.201
+31
+32
 
 18
 
-Binnenschiffahrt
+BRB vom 12. März 1976 (SR 747.201.01)
+BRB vom 8. Nov. 1978 (SR 747.201.02)
