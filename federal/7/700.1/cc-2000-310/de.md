@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20000901-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 22. August 2000)
+vom 28. Juni 2000 (Stand am 10. Juni 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -269,9 +269,9 @@ Art. 13
 
 Begehren um Bereinigung
 
-1 Der Kanton, die Nachbarkantone und die Bundesstellen können jederzeit beim De-
+1 Der Kanton, die Nachbarkantone und die Bundesstellen können jederzeit beim
 
-partement das Bereinigungsverfahren (Art. 7 Abs. 2 und 12 RPG) verlangen.
+Departement das Bereinigungsverfahren (Art. 7 Abs. 2 und 12 RPG) verlangen.
 2 Das Departement leitet das Begehren an den Bundesrat weiter und beantragt, wer
 an der Einigungsverhandlung teilnehmen soll und wie vorzugehen ist.
 3 Kommt keine Einigung zustande, so stellt das Departement dem Bundesrat Antrag
@@ -297,8 +297,7 @@ Ermessen Gebrauch machen will, namentlich:
 
 a.
 
-welche Sachziele er verfolgt und wie er diese aufeinander und mit den
-Raumordnungszielen abstimmt; und
+welche Sachziele er verfolgt und wie er diese aufeinander und mit den Raumordnungszielen abstimmt; und
 
 b.
 
@@ -412,9 +411,10 @@ und Mitwirkung der Bevölkerung
 
 1 Die zuständige Bundesstelle stellt den Entwurf eines Konzepts oder Sachplans den
 betroffenen Kantonen zu. Sie teilt ihnen mit, wie die Information und die Mitwirkungsmöglichkeiten der Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.
-2 Die kantonale Fachstelle für Raumplanung hört die interessierten kantonalen, re-
+2 Die
 
-gionalen und kommunalen Stellen an und sorgt dafür, dass die Bevölkerung in geeigneter Weise mitwirken kann.
+kantonale Fachstelle für Raumplanung hört die interessierten kantonalen,
+regionalen und kommunalen Stellen an und sorgt dafür, dass die Bevölkerung in geeigneter Weise mitwirken kann.
 
 6
 
@@ -424,9 +424,10 @@ Raumplanungsverordnung
 
 3 Die zuständige Bundesstelle trägt die Kosten für die Anzeigen in den amtlichen
 Publikationsorganen.
-4 Der Entwurf des Konzepts oder Sachplans ist während mindestens 20 Tagen öf-
+4 Der
 
-fentlich aufzulegen. Das Anhörungsverfahren dauert in der Regel 3 Monate. Bei
+Entwurf des Konzepts oder Sachplans ist während mindestens 20 Tagen
+öffentlich aufzulegen. Das Anhörungsverfahren dauert in der Regel 3 Monate. Bei
 Anpassungen von Konzepten und Sachplänen wird diese Frist angemessen verkürzt.
 Art. 20
 
@@ -477,7 +478,8 @@ Verbindlichkeit
 1 Konzepte und Sachpläne sind für die Behörden verbindlich.
 2 Sie binden überdies Organisationen und Personen des öffentlichen und privaten
 
-Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung öffentlicher Aufgaben betraut sind.
+Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung
+öffentlicher Aufgaben betraut sind.
 3 Eine Festsetzung bindet die Behörden insoweit, als sich die damit verbundenen
 
 Auswirkungen auf Raum und Umwelt anhand der Sachplangrundlagen und des
@@ -545,9 +547,10 @@ Art. 27
 
 Richtwerte des Bundes
 
-1 Das Departement legt mit Zustimmung des Eidgenössischen Volkswirtschaftsde-
+1 Das
 
-partementes Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.
+Departement legt mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartementes Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für
+deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.
 2 Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen
 
 und Planungen, die den Richtwerten zu Grunde liegen.
@@ -631,7 +634,7 @@ in der Landwirtschaftszone (Art. 16a Abs. 1–3 RPG)
 
 1 In der Landwirtschaftszone zonenkonform sind Bauten und Anlagen, wenn sie der
 bodenabhängigen Bewirtschaftung oder der inneren Aufstockung dienen oder – in
-den dafür vorgesehenen Gebieten gemäss Artikel 16a Absatz 3 RPG – für eine Be-
+den dafür vorgesehenen Gebieten gemäss Artikel 16a Absatz 3 RPG – für eine
 
 10
 
@@ -639,7 +642,7 @@ Raumplanungsverordnung
 
 700.1
 
-wirtschaftung benötigt werden, die über eine innere Aufstockung hinausgeht, und
+Bewirtschaftung benötigt werden, die über eine innere Aufstockung hinausgeht, und
 wenn sie verwendet werden für:
 a.
 
@@ -917,16 +920,31 @@ die zonenwidrig genutzte Fläche innerhalb oder ausserhalb des bestehenden
 Gebäudevolumens um insgesamt mehr als 100 m2 erweitert wird.
 
 4 Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt
-der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an ihrer Nutzung ein ununterbrochenes Interesse besteht. Sofern dies objektiv geboten erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen der früheren
-Baute oder Anlage geringfügig abweichen.
+der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an
+ihrer Nutzung ein ununterbrochenes Interesse besteht. Sofern dies objektiv geboten
+erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen der früheren Baute oder Anlage geringfügig abweichen.
 
 14
 
 Raumplanungsverordnung
 
-Art. 43
+Art. 42a3
 
 700.1
+
+Änderung landwirtschaftlicher Wohnbauten zwecks
+landwirtschaftsfremder Wohnnutzung (Art. 24d Abs. 1 RPG)
+
+1 Im Rahmen von Artikel 24d Absätze 1 und 3 RPG sind Erweiterungen zulässig,
+welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
+2 Für landwirtschaftliche Wohnbauten, die rechtmässig bestanden, bevor das betref-
+
+fende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts wurde, können innerhalb des bestehenden Gebäudevolumens Erweiterungen bis zu den
+Grenzen von Artikel 42 Absatz 3 Buchstaben a und b zugelassen werden.
+3 In beiden Fällen kann der Wiederaufbau nach Zerstörung durch höhere Gewalt zu-
+
+gelassen werden.
+Art. 43
 
 Zonenwidrig gewordene gewerbliche Bauten und Anlagen
 (Art. 37a RPG)
@@ -973,6 +991,18 @@ Art. 44
 
 Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
 Grundstück anmerken:
+
+3
+
+Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003
+1489).
+
+15
+
+700.1
+
+Landes-, Regional- und Ortsplanung
+
 a.
 
 die Existenz eines nichtlandwirtschaftlichen Nebenbetriebs (Art. 24b RPG);
@@ -992,12 +1022,6 @@ gungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
 
 stück rechtskräftig in eine Bauzone einbezogen wurde. In den anderen Fällen darf
 das Grundbuchamt die Anmerkung nur löschen, wenn die zuständige Behörde verfügt hat, dass die Voraussetzungen für die Anmerkung dahingefallen sind.
-
-15
-
-700.1
-
-Landes-, Regional- und Ortsplanung
 
 6. Abschnitt: Raumbeobachtung und Berichterstattung
 Art. 45
@@ -1029,6 +1053,12 @@ der Bevölkerung (Art. 4 Abs. 2 RPG), die Sachpläne und Konzepte des Bundes
 Anforderungen des übrigen Bundesrechts, insbesondere der Umweltschutzgesetzgebung, Rechnung tragen.
 2 Insbesondere legt sie dar, welche Nutzungsreserven im weitgehend überbauten Gebiet bestehen und wie diese Reserven haushälterisch genutzt werden sollen.
 
+16
+
+Raumplanungsverordnung
+
+700.1
+
 6. Kapitel: Schlussbestimmungen
 Art. 48
 
@@ -1047,27 +1077,20 @@ Art. 49
 Verfahrenskoordination
 
 Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
-
-16
-
-Raumplanungsverordnung
-
-700.1
-
-besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 19933 über das
+besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 19934 über das
 bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 des
-Bundesgesetzes vom 4. Oktober 19914 über das bäuerliche Bodenrecht oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht
+Bundesgesetzes vom 4. Oktober 19915 über das bäuerliche Bodenrecht oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht
 dem Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht untersteht.
 Art. 50
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Oktober 19895 über die Raumplanung wird aufgehoben.
+Die Verordnung vom 2. Oktober 19896 über die Raumplanung wird aufgehoben.
 Art. 51
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 4. Oktober 19936 über das bäuerliche Bodenrecht wird wie
+Die Verordnung vom 4. Oktober 19937 über das bäuerliche Bodenrecht wird wie
 folgt geändert:
 Gliederungstitel vor Art. 4a
 
@@ -1076,21 +1099,6 @@ Art. 4a
 ...
 Gliederungstitel vor Art. 5
 Aufgehoben
-Art. 5 Sachüberschrift
-...
-Art. 52
-
-Übergangsbestimmungen
-
-1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
-
-20. März 19987 hängig sind, werden nach neuem Recht beurteilt.
-2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
-
-sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
-ist.
-
-3
 4
 5
 6
@@ -1100,18 +1108,34 @@ SR 211.412.110
 SR 211.412.11
 [AS 1989 1985, 1996 1534]
 SR 211.412.110. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-AS 2000 2042
 
 17
 
 700.1
 
-Art. 53
-
 Landes-, Regional- und Ortsplanung
+
+Art. 5 Sachüberschrift
+...
+Art. 52
+
+Übergangsbestimmungen
+
+1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
+
+20. März 19988 hängig sind, werden nach neuem Recht beurteilt.
+2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
+
+sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
+ist.
+Art. 53
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
+8
+
 18
+
+AS 2000 2042

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20000901-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 22 août 2000)
+du 28 juin 2000 (Etat le 10 juin 2003)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -60,14 +60,6 @@ d’ouvrages ou d’installations, servant notamment à la protection des eaux,
 aux transports, à l’approvisionnement ou à des fins d’habitation, ainsi que
 pour des améliorations foncières, des corrections de cours d’eau ou des mesures de protection.
 
-Art. 2
-
-Planification et coordination des activités ayant des effets sur
-l’organisation du territoire
-
-1 Lors de la planification d’activités ayant des effets sur l’organisation du territoire,
-les autorités examinent en particulier, compte tenu du développement spatial souhaité:
-
 RO 2000 2047
 1
 RS 700
@@ -77,6 +69,14 @@ RS 700
 700.1
 
 Aménagement national, régional et local du territoire
+
+Art. 2
+
+Planification et coordination des activités ayant des effets sur
+l’organisation du territoire
+
+1 Lors de la planification d’activités ayant des effets sur l’organisation du territoire,
+les autorités examinent en particulier, compte tenu du développement spatial souhaité:
 
 a.
 
@@ -99,9 +99,7 @@ réduire à un minimum les atteintes à l’environnement et de réaliser une oc
 e.
 
 si la solution choisie est compatible avec les plans et prescriptions de la
-Confédération, des cantons, des régions et des communes relatives à
-l’utilisation du sol, en particulier avec les plans directeurs et les plans
-d’affectation.
+Confédération, des cantons, des régions et des communes relatives à l’utilisation du sol, en particulier avec les plans directeurs et les plans d’affectation.
 
 2 Les autorités déterminent l’impact qu’ont leurs activités sur l’organisation du territoire et s’en informent mutuellement en temps utile.
 3 Elles coordonnent celles de ces activités qui sont incompatibles, concurrentes, interdépendantes ou complémentaires.
@@ -141,10 +139,6 @@ Etudes de base
 
 LAT) ainsi que les lignes directrices de la future organisation du territoire cantonal
 (art. 6, al. 1, LAT); ces études s’attachent en particulier à séparer le territoire à urbaniser de celui qui ne doit pas l’être.
-2 Les études et plans sectoriels mettent en évidence, pour les différents domaines
-
-relevant de l’aménagement du territoire, les données de fait et de droit ainsi que les
-conflits d’utilisation prévisibles; elles contiennent une appréciation des développements possibles dans une perspective d’ensemble.
 
 2
 
@@ -152,6 +146,10 @@ conflits d’utilisation prévisibles; elles contiennent une appréciation des d
 
 Ordonnance
 
+2 Les études et plans sectoriels mettent en évidence, pour les différents domaines
+
+relevant de l’aménagement du territoire, les données de fait et de droit ainsi que les
+conflits d’utilisation prévisibles; elles contiennent une appréciation des développements possibles dans une perspective d’ensemble.
 3 Les lignes directrices de la future organisation du territoire cantonal donnent une
 vue d’ensemble du développement spatial souhaité, compte tenu des études et plans
 sectoriels.
@@ -202,6 +200,13 @@ spatiales, l’échelonnement dans le temps et l’organisation à mettre en pla
 4 Pour faciliter la compréhension du plan directeur, la carte et le texte montrent les
 
 relations spatiales et fonctionnelles entre les mesures proposées et l’utilisation actuelle du sol (données de base), en faisant apparaître notamment:
+
+3
+
+700.1
+
+Aménagement national, régional et local du territoire
+
 a.
 
 les constructions et installations existantes;
@@ -210,13 +215,7 @@ b.
 
 les plans et prescriptions en vigueur.
 
-3
-
-700.1
-
 Art. 7
-
-Aménagement national, régional et local du territoire
 
 Rapport explicatif
 
@@ -235,7 +234,7 @@ Art. 8
 
 Directives
 
-L’Office fédéral du développement territorial (office fédéral) édicte, après avoir consulté les cantons et les services fédéraux, des directives techniques pour l'établissement des plans directeurs.
+L’Office fédéral du développement territorial (office fédéral) édicte, après avoir consulté les cantons et les services fédéraux, des directives techniques pour l’établissement des plans directeurs.
 Art. 9
 
 Collaboration
@@ -246,9 +245,9 @@ travaux relatifs au plan directeur et sur les modifications importantes des étu
 base.
 2 Si les cantons veulent adapter ou remanier leur plan directeur (art. 9, al. 2 et 3,
 LAT), ils en informent l’office fédéral.
-3 L’office fédéral conseille et soutient les cantons dans l’établissement et l'adaptation
-de leur plan directeur; il transmet les informations utiles aux services fédéraux et aux
-cantons et les met en rapport les uns avec les autres.
+3 L’office fédéral conseille et soutient les cantons dans l’établissement et
+l’adaptation de leur plan directeur; il transmet les informations utiles aux services
+fédéraux et aux cantons et les met en rapport les uns avec les autres.
 4 Il peut conclure, au nom de la Confédération, des accords administratifs avec les
 
 cantons en vue de régler cette collaboration.
@@ -264,6 +263,13 @@ et les services fédéraux.
 3 Les cantons peuvent soumettre leur plan directeur à l’examen préalable de l’office
 
 fédéral.
+
+4
+
+700.1
+
+Ordonnance
+
 Art. 11
 
 Approbation
@@ -272,25 +278,18 @@ Approbation
 
 l’environnement, des transports, de l’énergie et de la communication ( département)
 propose au Conseil fédéral d’approuver le plan directeur cantonal et ses modifications ou d’ordonner l’ouverture d’une procédure de conciliation (art. 12 LAT).
-
-4
-
-700.1
-
-Ordonnance
-
 2 Lorsque des modifications ne suscitent aucune opposition, le département les ap-
 
 prouve.
 3 Si les cantons modifient des éléments du plan directeur dans les limites des condi-
 
-tions fixées par celui-ci (mise à jour), il suffit qu'ils le communiquent sans retard à
+tions fixées par celui-ci (mise à jour), il suffit qu’ils le communiquent sans retard à
 l’office fédéral.
 Art. 12
 
 Demande d’adaptation
 
-1 Les cantons voisins peuvent demander au canton d'adapter son plan directeur (art.
+1 Les cantons voisins peuvent demander au canton d’adapter son plan directeur (art.
 
 9, al. 2, LAT); les services fédéraux peuvent adresser la même demande par
 l’intermédiaire du département.
@@ -310,7 +309,9 @@ LAT).
 
 tion indiquant qui devrait participer aux négociations ainsi que le mode de procéder
 dans le cas d’espèce.
-3 Si aucun accord n'intervient, le département soumet au Conseil fédéral des propositions pour qu'il statue (art. 12, al. 3, LAT).
+3 Si aucun accord n’intervient, le département soumet au Conseil fédéral des propo-
+
+sitions pour qu’il statue (art. 12, al. 3, LAT).
 
 Chapitre 3
 Section 1
@@ -330,6 +331,13 @@ l’environnement.
 
 ment elle entend faire usage de sa liberté d’appréciation en matière d’aménagement;
 elle définit notamment:
+
+5
+
+700.1
+
+Aménagement national, régional et local du territoire
+
 a.
 
 les objectifs visés dans le domaine en question et comment elle entend les
@@ -339,12 +347,6 @@ b.
 
 les priorités, les modalités et les moyens envisagés pour exercer ses activités
 à incidence spatiale.
-
-5
-
-700.1
-
-Aménagement national, régional et local du territoire
 
 3 Les plans sectoriels contiennent au surplus des indications concrètes portant sur les
 
@@ -408,9 +410,6 @@ adaptations et les études de base nécessaires en étroite collaboration avec l
 fédéral. Ce faisant, il tient compte de la planification directrice des cantons.
 2 L’office fédéral prête ses bons offices en cas de divergences de vues entre les services fédéraux ou entre la Confédération et les cantons. Il établit à l’intention du
 département qui présente la proposition si les conditions sont réunies pour que la
-planification en question puisse être adoptée en tant que conception ou plan sectoriel au sens de l’art. 13 LAT.
-3 Le service fédéral compétent et l’office fédéral mettent conjointement à disposition
-les ressources financières et humaines nécessaires à ces travaux selon une clé de répartition à fixer cas par cas.
 
 6
 
@@ -418,8 +417,11 @@ les ressources financières et humaines nécessaires à ces travaux selon une cl
 
 Ordonnance
 
+planification en question puisse être adoptée en tant que conception ou plan sectoriel au sens de l’art. 13 LAT.
+3 Le service fédéral compétent et l’office fédéral mettent conjointement à disposition
+les ressources financières et humaines nécessaires à ces travaux selon une clé de répartition à fixer cas par cas.
 4 Lorsque les circonstances se sont modifiées, que de nouvelles tâches se présentent
-ou qu’il est possible de trouver une solution dans l'ensemble meilleure, les conceptions et les plans sectoriels sont réexaminés et, au besoin, totalement remaniés ou
+ou qu’il est possible de trouver une solution dans l’ensemble meilleure, les conceptions et les plans sectoriels sont réexaminés et, au besoin, totalement remaniés ou
 adaptés.
 
 Art. 18
@@ -428,7 +430,7 @@ Collaboration
 
 1 Afin d’identifier à temps les conflits qui pourraient naître au cours du processus de
 
-planification et de les régler alors d’un commun accord, , le service fédéral compétent s'attache à obtenir aussi tôt que possible la collaboration:
+planification et de les régler alors d’un commun accord, , le service fédéral compétent s’attache à obtenir aussi tôt que possible la collaboration:
 a.
 
 des autorités concernées de la Confédération, des cantons et des régions limitrophes des pays voisins;
@@ -457,11 +459,18 @@ adéquate de la population soit assurée.
 3 Les frais d’annonces dans les organes officiels sont à la charge du service fédéral
 
 compétent.
-4 Le projet de conception ou de plan sectoriel fait l'objet d'un dépôt public pendant
+4 Le projet de conception ou de plan sectoriel fait l’objet d’un dépôt public pendant
 
 20 jours au moins. La procédure de consultation dure en principe trois mois. En cas
-d'adaptations de conceptions ou de plans sectoriels, ce délai est réduit de façon appropriée.
+d’adaptations de conceptions ou de plans sectoriels, ce délai est réduit de façon appropriée.
+
+7
+
+700.1
+
 Art. 20
+
+Aménagement national, régional et local du territoire
 
 Conciliation
 
@@ -470,13 +479,6 @@ Conciliation
 cantons obtiennent la possibilité de relever les contradictions qui subsisteraient encore avec la planification directrice cantonale.
 2 Si ces contradictions ne peuvent être éliminées, une procédure de conciliation peut
 être demandée avant l’adoption de la conception ou du plan sectoriel.
-
-7
-
-700.1
-
-Aménagement national, régional et local du territoire
-
 3 Les dispositions relatives à la procédure de conciliation prévue pour les plans directeurs cantonaux (art. 7, al. 2, et 12 LAT; art. 13 OAT) s’appliquent par analogie.
 La procédure doit être achevée aussi vite que possible.
 
@@ -516,7 +518,7 @@ Force obligatoire
 public ou de droit privé qui n’appartiennent pas à l’administration, lorsqu’elles assument des tâches publiques.
 3 Les autorités sont liées par un projet particulier classé en catégorie "coordination
 
-réglée" pour autant que les incidences sur le territoire et l'environnement aient pu
+réglée" pour autant que les incidences sur le territoire et l’environnement aient pu
 être appréciées correctement compte tenu des études de base du plan sectoriel et des
 plans de la Confédération et des cantons disponibles au moment du classement dans
 ladite catégorie.
@@ -529,14 +531,14 @@ Relations entre les plans sectoriels et les plans directeurs cantonaux
 concret sont contraignantes pour les cantons si la Confédération les a arrêtées en
 vertu des compétences que la constitution et la loi lui confèrent dans le domaine en
 question.
-2 Si l’adaptation d’un plan directeur cantonal se fonde sur les dispositions d’un plan
-sectoriel, la Confédération en prend acte en tant que mise à jour.
-
 8
 
 700.1
 
 Ordonnance
+
+2 Si l’adaptation d’un plan directeur cantonal se fonde sur les dispositions d’un plan
+sectoriel, la Confédération en prend acte en tant que mise à jour.
 
 Section 2
 
@@ -585,8 +587,7 @@ Fixation de chiffres indicatifs par la Confédération
 1 Le département et le Département fédéral de l’économie publique déterminent,
 
 sous forme de chiffres indicatifs, la surface totale minimale d’assolement et sa répartition entre les cantons; la décision est publiée dans la Feuille fédérale.
-2 L’Office fédéral de l’agriculture informe les cantons des études et des plans sur
-lesquels se fondent ces chiffres.
+2 L’Office fédéral de l’agriculture informe les cantons des études et des plans sur lesquels se fondent ces chiffres.
 
 9
 
@@ -643,7 +644,7 @@ Aperçu de l’état de l’équipement
 
 1 Pour remplir les tâches que le droit, fédéral et cantonal, leur impose en matière
 
-d’équipement, les collectivités publiques établissent un aperçu de l’état de l'équipement.
+d’équipement, les collectivités publiques établissent un aperçu de l’état de l’équipement.
 2 L’aperçu présente les parties de la zone à bâtir propres à la construction, compte
 tenu de l’aménagement et de l’équipement effectués, ou qui pourront vraisemblablement l’être dans les cinq ans si les travaux effectués se poursuivent conformément au programme établi.
 
@@ -708,10 +709,6 @@ l’exploitation de surfaces proches de leur état naturel.
 2 Sont en outre conformes à l’affectation de la zone les constructions et installations
 
 qui servent à la préparation, au stockage ou à la vente de produits agricoles ou horticoles:
-a.
-
-si ces derniers sont produits dans la région et que plus de la moitié d'entre
-eux proviennent de l’exploitation où se trouvent lesdites constructions et
 
 11
 
@@ -719,7 +716,12 @@ eux proviennent de l’exploitation où se trouvent lesdites constructions et
 
 Aménagement national, régional et local du territoire
 
-installations ou d'exploitations appartenant à une communauté de production;
+a.
+
+si ces derniers sont produits dans la région et que plus de la moitié d’entre
+eux proviennent de l’exploitation où se trouvent lesdites constructions et
+installations ou d’exploitations appartenant à une communauté de production;
+
 b.
 
 si la préparation, le stockage ou la vente ne revêt pas un caractère industriel;
@@ -744,7 +746,7 @@ ou de l’installation à l’endroit prévu; et
 
 c.
 
-s'il est prévisible que l’exploitation pourra subsister à long terme.
+s’il est prévisible que l’exploitation pourra subsister à long terme.
 
 5 Les constructions et installations qui servent à l’agriculture pratiquée en tant que
 
@@ -811,7 +813,7 @@ l’horticulture selon un mode de production indépendant du sol est réputée d
 
 a.
 
-s'il est prévisible que l’exploitation ne pourra subsister à long terme que
+s’il est prévisible que l’exploitation ne pourra subsister à long terme que
 grâce au revenu complémentaire ainsi obtenu; et
 
 b.
@@ -869,7 +871,7 @@ protégées en tant qu’éléments caractéristiques du paysage:
 a.
 
 si le paysage et les constructions forment un ensemble digne de protection et
-qu'ils ont été placés sous protection dans le cadre d’un plan d’affectation;
+qu’ils ont été placés sous protection dans le cadre d’un plan d’affectation;
 
 b.
 
@@ -920,10 +922,9 @@ Activités accessoires non agricoles (art. 24b LAT)
 1 La possibilité de créer, dans des constructions ou installations qui ne sont plus né-
 
 cessaires à l’agriculture, une activité accessoire non agricole proche de l’exploitation
-est réservée exclusivement aux entreprises agricoles telles qu'elles sont définies par
+est réservée exclusivement aux entreprises agricoles telles qu’elles sont définies par
 le droit fédéral à l’art. 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural2. La survie de l’entreprise doit dépendre du revenu complémentaire qui sera ainsi
 obtenu. Le requérant doit le prouver par un concept de gestion.
-2 L’activité accessoire non agricole est réputée proche de l’exploitation:
 
 2
 
@@ -935,9 +936,11 @@ RS 211.412.11
 
 Ordonnance
 
+2 L’activité accessoire non agricole est réputée proche de l’exploitation:
+
 a.
 
-si elle est effectuée dans les bâtiments centraux de l'entreprise agricole;
+si elle est effectuée dans les bâtiments centraux de l’entreprise agricole;
 
 b.
 
@@ -969,7 +972,7 @@ Art. 42
 Modifications apportées aux constructions et installations devenues
 contraires à l’affectation de la zone
 
-1 Les constructions et installations pour lesquelles l’art. 24c LAT est applicable peuvent faire l’objet de modifications si l’identité de la construction ou de l'installation
+1 Les constructions et installations pour lesquelles l’art. 24c LAT est applicable peuvent faire l’objet de modifications si l’identité de la construction ou de l’installation
 et de ses abords est respectée pour l’essentiel. Sont admises les améliorations de
 nature esthétique.
 2 Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la
@@ -993,8 +996,7 @@ plus de 100 m2 au total.
 4 Ne peut être reconstruite que la construction ou l’installation qui pouvait être utili-
 
 sée conformément à sa destination au moment de sa destruction ou de sa démolition
-et dont l'utilisation répond toujours à un besoin. Si des raisons objectives l'exigent,
-
+et dont l’utilisation répond toujours à un besoin. Si des raisons objectives l’exigent,
 15
 
 700.1
@@ -1003,6 +1005,20 @@ Aménagement national, régional et local du territoire
 
 l’implantation de la construction ou installation de remplacement peut légèrement
 différer de celle de la construction ou installation antérieure.
+Art. 42a3
+
+Transformation de bâtiments d’habitation agricoles à des fins
+d’habitation sans rapport avec l’agriculture (art. 24d, al. 1, LAT)
+
+1 Un agrandissement peut être admis conformément à l’art. 24d, al. 1 et 3, LAT s’il
+est indispensable pour un usage d’habitation répondant aux normes usuelles.
+2 Pour des bâtiments d’habitation agricoles édifiés légalement avant l’attribution du
+
+bien-fonds à un territoire non constructible au sens du droit fédéral, des agrandissements peuvent être admis à l’intérieur du volume bâti existant dans les limites fixées
+à l’art. 42, al. 3, let. a et b.
+3 Dans les deux cas, la reconstruction peut être admise si la destruction était due à
+
+une force majeure.
 Art. 43
 
 Constructions et installations à usage commercial devenues
@@ -1017,7 +1033,7 @@ si la construction ou l’installation a été érigée ou transformée légalem
 
 b.
 
-s'il n'en résulte aucun nouvel impact important sur le territoire et l'environnement;
+s’il n’en résulte aucun nouvel impact important sur le territoire et l’environnement;
 
 c.
 
@@ -1042,7 +1058,18 @@ pas.
 agrandie de 30 %, les agrandissements effectués à l’intérieur du volume bâti existant
 comptant pour moitié.
 3 Si l’agrandissement de la surface utilisée pour un usage non conforme à l’affectation de la zone en dehors du volume bâti existant excède 100 m2, il ne pourra être
-autorisé que s'il est indispensable au maintien de l’entreprise.
+autorisé que s’il est indispensable au maintien de l’entreprise.
+
+3
+
+16
+
+Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1489).
+
+700.1
+
+Ordonnance
 
 Section 5
 
@@ -1054,7 +1081,7 @@ mentions suivantes concernant le bien-fonds touché:
 
 a.
 
-l'existence d’une activité accessoire non agricole (art. 24b LAT);
+l’existence d’une activité accessoire non agricole (art. 24b LAT);
 
 b.
 
@@ -1062,18 +1089,11 @@ les conditions résolutoires auxquelles est subordonné l’octroi d’une autor
 
 c.
 
-l'obligation de rétablir l’état conforme au droit.
+l’obligation de rétablir l’état conforme au droit.
 
 2 Elle peut faire mentionner les autres restrictions du droit de propriété, notamment
 
 les restrictions d’utilisation et les restrictions du droit d’aliéner, ainsi que les conditions et les charges.
-
-16
-
-700.1
-
-Ordonnance
-
 3 L’Office du registre foncier radie d’office les mentions lorsque le bien-fonds est
 définitivement classé en zone à bâtir. Dans les autres cas, il ne peut radier une mention que lorsque l’autorité compétente a pris une décision constatant que les conditions qui avaient justifié la mention n’existent plus.
 
@@ -1095,7 +1115,7 @@ Art. 46
 Communication par les cantons des modifications de plans
 d’affectation
 
-Les cantons communiquent en temps utile à l'office fédéral les modifications de
+Les cantons communiquent en temps utile à l’office fédéral les modifications de
 plans d’affectation qui réduisent les surfaces d’assolement de plus de trois hectares
 ou qui portent atteinte à des paysages, à des biotopes ou à des sites d’importance
 nationale.
@@ -1105,11 +1125,19 @@ Rapport à l’intention de l’autorité cantonale chargée de
 l’approbation des plans
 
 1 L’autorité qui établit les plans d’affectation fournit à l’autorité cantonale chargée
-d'approuver ces plans (art. 26, al. 1, LAT), un rapport démontrant leur conformité
+d’approuver ces plans (art. 26, al. 1, LAT), un rapport démontrant leur conformité
 aux buts et aux principes de l’aménagement du territoire (art. 1 et 3 LAT), ainsi que
 la prise en considération adéquate des observations émanant de la population (art. 4,
 al. 2, LAT), des conceptions et des plans sectoriels de la Confédération (art. 13
-LAT), du plan directeur (art. 8 LAT) et des exigences découlant des autres dispositions du droit fédéral, notamment de la législation sur la protection de l’environnement.
+LAT), du plan directeur (art. 8 LAT) et des exigences découlant des autres disposi-
+
+17
+
+700.1
+
+Aménagement national, régional et local du territoire
+
+tions du droit fédéral, notamment de la législation sur la protection de l’environnement.
 2 Elle présente en particulier les réserves subsistant dans les territoires déjà largement bâtis et indique comment elles seront judicieusement utilisées.
 
 Chapitre 6
@@ -1127,13 +1155,6 @@ effets sur l’organisation du territoire.
 
 la collaboration avec les cantons ainsi qu’à l’encouragement de l’aménagement du
 territoire dans les cantons.
-
-17
-
-700.1
-
-Aménagement national, régional et local du territoire
-
 3 Il dirige l’organisme de coordination de la Confédération institué par le Conseil
 
 fédéral.
@@ -1144,38 +1165,24 @@ Art. 49
 Coordination des procédures
 
 L’obligation de coordonner les procédures découlant de l’art. 4a de l’ordonnance du
-4 octobre 1993 sur le droit foncier rural3 incombe par analogie à l’autorité cantonale
+4 octobre 1993 sur le droit foncier rural4 incombe par analogie à l’autorité cantonale
 compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT)
 lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre
-1991 sur le droit foncier rural4 ou d’une décision constatant la non-soumission du
+1991 sur le droit foncier rural5 ou d’une décision constatant la non-soumission du
 bien-fonds concerné à cette loi.
 Art. 50
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire5 est abrogée.
+L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire6 est abrogée.
 Art. 51
 
 Modification du droit en vigueur
 
-L’ordonnance du 4 octobre 1993 sur le droit foncier rural6 est modifiée comme suit:
+L’ordonnance du 4 octobre 1993 sur le droit foncier rural7 est modifiée comme suit:
 Titre précédant l’art. 4a
 ...
-Art. 4a
-...
-Titre précédant l’art. 5
-Abrogé
-Art. 5, titre médian
-...
-Art. 52
 
-Dispositions transitoires
-
-1 Les procédures en cours au moment de l’entrée en vigueur de la présente ordon-
-
-nance et de la modification du 20 mars 19987 de la loi fédérale sur l’aménagement
-du territoire sont soumises au nouveau droit.
-3
 4
 5
 6
@@ -1188,12 +1195,25 @@ RS 211.412.11
 [RO 1989 1985, 1996 1534]
 RS 211.412.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-RO 2000 2042
 
 700.1
 
 Ordonnance
 
+Art. 4a
+...
+Titre précédant l’art. 5
+Abrogé
+Art. 5, titre médian
+...
+Art. 52
+
+Dispositions transitoires
+
+1 Les procédures en cours au moment de l’entrée en vigueur de la présente ordon-
+
+nance et de la modification du 20 mars 19988 de la loi fédérale sur l’aménagement
+du territoire sont soumises au nouveau droit.
 2 Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nouveau droit est plus favorable au requérant.
 
 Art. 53
@@ -1201,6 +1221,10 @@ Art. 53
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2000.
+
+8
+
+RO 2000 2042
 
 19
 
