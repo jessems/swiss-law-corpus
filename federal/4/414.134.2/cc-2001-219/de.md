@@ -4,8 +4,8 @@ sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/219"
 title: "Verordnung vom 13. Dezember 1999 über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20000101-de-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20020701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Nachdiplomausbildung
 an der Eidgenössischen Technischen Hochschule Lausanne
-vom 13. Dezember 1999 (Stand am 19. Juni 2001)
+vom 13. Dezember 1999 (Stand am 10. September 2002)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
@@ -139,22 +139,24 @@ Spezialisierte Unterrichtsangebote von kurzer Dauer.
 Nachdiplomausbildung an der Eidgenössischen
 Technischen Hochschule Lausanne
 
-Art. 4
+Art. 45
 
 414.134.2
 
 Zuständigkeit und Organisation
 
-1 Die Vizepräsidentin und Bildungsdirektorin oder der Vizepräsident und Bildungs-
+1 Der Vizepräsident oder die Vizepräsidentin für den Bereich Lehre ist zuständig für
 
-direktor ist zuständig für die Nachdiplomausbildung.
-2 In der Regel werden die von der Vizepräsidentin und Bildungsdirektorin oder dem
+die Nachdiplomausbildung. Auf Vorschlag des Dekans oder der Dekanin für die
+Nachdiplomausbildung genehmigt der Vizepräsident oder die Vizepräsidentin für
+den Bereich Lehre die Studienreglemente der Nachdiplomprogramme. Er oder sie
+gibt die Zulassungsentscheide zu den Nachdiplomstudien und -kursen bekannt;
+2 In der Regel werden die vom Vizepräsidenten oder die Vizepräsidentin für den Be-
 
-Vizepräsident und Bildungsdirektor genehmigten Nachdiplomausbildungen unter
-der Verantwortung einer Professorin oder eines Professors konzipiert und durchgeführt.
-3
+reich Lehre genehmigten Nachdiplomausbildungen unter der Verantwortung einer
+Professorin oder eines Professors konzipiert und durchgeführt.
+3 Der Dekan oder die Dekanin für die Nachdiplomausbildung:
 
-Die Direktion für akademische Angelegenheiten:
 a.
 
 befindet über die Anerkennung und die Gleichwertigkeit der von den Kandidierenden vorgelegten Hochschulabschlüsse;
@@ -165,17 +167,14 @@ entscheidet über die Zulassungsberechtigung der Kandidierenden;
 
 c.
 
-genehmigt zusammen mit der Vizepräsidentin und Bildungsdirektorin oder
-dem Vizepräsidenten und Bildungsdirektor die Studienreglemente der Nachdiplomprogramme;
+entscheidet über die Form der Titel, Zertifikate und Bescheinigungen;
 
 d.
 
-entscheidet zusammen mit der Vizepräsidentin und Bildungsdirektorin oder
-dem Vizepräsidenten und Bildungsdirektor über die Form der Titel, Zertifikate und Bescheinigungen;
+entscheidet über die Verwendung der Kursgelder und anderer Gebühren im
+Zusammenhang mit den Nachdiplomausbildungen.
 
-e.
-
-sorgt für die Erhebung der Kursgelder und anderen Gebühren im Zusammenhang mit den Nachdiplomausbildungen.
+4 Der akademische Dienst sorgt für die Erhebung der Kursgelder und weiterer Gebühren im Zusammenhang mit den Nachdiplomausbildungen.
 
 Art. 5
 
@@ -191,17 +190,25 @@ Abkommen sein.
 3 Auf
 
 Vorschlag der Programmverantwortlichen für die Nachdiplomausbildung
-können die von den Partnerinstitutionen durchgeführten Ausbildungsblöcke von der
-Vizepräsidentin und Bildungsdirektorin oder dem Vizepräsident und Bildungsdirektor als gleichwertige und in die entsprecheden Programme integrierte ETHModule anerkannt werden.
+können die von den Partnerinstitutionen durchgeführten Ausbildungsblöcke vom
+Dekan oder der Dekanin für die Nachdiplomausbildung als gleichwertige und in die
+entsprechenden Programme integrierte ETH-Module anerkannt werden.6
+
 Art. 6
 
 Kursgelder und andere Gebühren
 
 Die Kursgelder und anderen Gebühren, sowie allfällige Befreiungen davon, werden
-durch die Gebührenverordnung ETH-Bereich vom 31. Mai 19955 geregelt.
+durch die Gebührenverordnung ETH-Bereich vom 31. Mai 19957 geregelt.
 
 5
+6
+7
 
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. Juli 2002
+(AS 2002 2764).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. Juli 2002
+(AS 2002 2764).
 SR 414.131.7
 
 3
@@ -243,7 +250,8 @@ Studienpläne, Kontrolle der erworbenen Kenntnisse
 
 1 Die Nachdiplomstudien und -kurse sind nach Studienplänen strukturiert, die den
 
-festgelegten Zielsetzungen entsprechen (Art. 3). Sofern der Stoff dies zulässt, ist eine teilzeitliche oder blockweise Absolvierung der Ausbildung zu ermöglichen.
+festgelegten Zielsetzungen entsprechen (Art. 3). Sofern der Stoff dies zulässt, ist
+eine teilzeitliche oder blockweise Absolvierung der Ausbildung zu ermöglichen.
 2 Die Direktionen der Nachdiplomstudien und -kurse erstellen besondere Studienreglemente. Die Kontrolle der erworbenen Kenntnisse erfolgt nach den in diesen
 Reglementen festgehaltenen Bestimmungen. Die im Rahmen der Nachdiplomkurse
 vorgesehenen Projekte bilden einen Teil der Evaluation der Kenntnisse.
