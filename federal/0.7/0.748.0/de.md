@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "1998-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/19981001/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-19981001-de-pdf-a.pdf"
+version: "1999-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/19990817/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-19990817-de-pdf-a.pdf"
 format: "pdf"
 ---
 
