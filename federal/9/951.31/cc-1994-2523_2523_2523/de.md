@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2523_2523_2523"
 title: "Bundesgesetz vom 18. März 1994 über die Anlagefonds (Anlagefondsgesetz, AFG)"
 short: "AFG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2523_2523_2523/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2523_2523_2523-20010101-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2523_2523_2523/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2523_2523_2523-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.31
 
 (Anlagefondsgesetz, AFG)
-vom 18. März 1994 (Stand am 3. Oktober 2000)
+vom 18. März 1994 (Stand am 13. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31quater, 31sexiesAbsatz 1, 64 und 64bis
@@ -38,9 +38,9 @@ Begriffe
 
 Anlegern zur gemeinschaftlichen Kapitalanlage aufgebracht und von der Fondsleitung in der Regel nach dem Grundsatz der Risikoverteilung für Rechnung der Anleger verwaltet wird.
 2 Als öffentlich gilt ohne Rücksicht auf die Form jede Werbung, die sich nicht bloss
-
 an einen eng umschriebenen Kreis von Personen richtet. Die bestehende Kundschaft
 eines Unternehmens gilt nicht zum vornherein als eng umschriebener Personenkreis.
+
 Art. 3
 
 Geltungsbereich
@@ -54,11 +54,11 @@ werden, unterstehen diesem Gesetz nicht.
 
 AS 1994 2523
 1
-[BS 1 3; AS 1981 1244]. Den genannten Bestimmungen entsprechen heute Art. 95, 97
-98, 122 und 123 der BV vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1981 1244]. Den genannten Bestimmungen entsprechen heute Art. 95, 97 98,
+122 und 123 der BV vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Anhang Ziff. 27 des Gerichtsstandsgesetzes vom 24. März 2000, in
-Kraft seit 1. Jan.2001 (SR 272).
+Fassung gemäss Anhang Ziff. 27 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
 3
 BBl 1993 I 217
 4
@@ -72,6 +72,7 @@ beider Geschlechter.
 Kredit
 
 3 Ausländische Anlagefonds, deren Anteile in der Schweiz vertrieben werden, sind
+
 unabhängig von ihrer rechtlichen Ausgestaltung den einschlägigen Bestimmungen
 dieses Gesetzes unterstellt.
 4 Der Bundesrat kann den Anlagefonds ähnliche Sondervermögen ganz oder teil-
@@ -90,15 +91,12 @@ Sondervermögen schaffen.
 3 Sie beteiligen Kunden ausschliesslich aufgrund eines schriftlichen Vermögensver-
 
 waltungsvertrags an einem bankinternen Sondervermögen. Sie dürfen keine Anteilscheine ausgeben.
-4 Sachen
+4 Sachen und Rechte, die zum Sondervermögen gehören, fallen im Konkurs der
 
-und Rechte, die zum Sondervermögen gehören, fallen im Konkurs der
 Bank nicht in die Konkursmasse, sondern werden zugunsten der Anleger abgesondert.
-
-5 Der Bundesrat kann einzelne Vorschriften dieses Gesetzes auf bankinterne Son-
-
-dervermögen anwendbar erklären, insbesondere hinsichtlich Vertragsänderungen,
+5 Der Bundesrat kann einzelne Vorschriften dieses Gesetzes auf bankinterne Sondervermögen anwendbar erklären, insbesondere hinsichtlich Vertragsänderungen,
 Kündigungsrecht, Revision, Rechnungslegung sowie Informations- und Publikationsvorschriften.
+
 Art. 5
 
 Schutz der Bezeichnung
@@ -121,11 +119,11 @@ nach Massgabe der von ihm erworbenen Fondsanteile an einem Anlagefonds zu beteil
 
 2
 
-951.31
-
 Anlagefondsgesetz
 
 Art. 7
+
+951.31
 
 Fondsreglement
 
@@ -198,14 +196,13 @@ Art. 8
 
 Änderung des Fondsreglementes
 
-1 Auf gemeinsames Gesuch von Fondsleitung und
-
-Depotbank hin prüft die Auf-
+1 Auf gemeinsames Gesuch von Fondsleitung und Depotbank hin prüft die Auf-
 
 sichtsbehörde eine Änderung des Fondsreglementes.
 2 Die Fondsleitung muss eine vorgesehene Reglementsänderung im voraus je zwei-
 
-mal in den Publikationsorganen des Anlagefonds sowie nachträglich einmal im Jahres- oder Halbjahresbericht bekanntgeben. Dabei sind die Anleger auf die Möglichkeit hinzuweisen, bei der Aufsichtsbehörde innert 30 Tagen seit der letzten Publika-
+mal in den Publikationsorganen des Anlagefonds sowie nachträglich einmal im
+Jahres- oder Halbjahresbericht bekanntgeben. Dabei sind die Anleger auf die Möglichkeit hinzuweisen, bei der Aufsichtsbehörde innert 30 Tagen seit der letzten
 
 3
 
@@ -213,7 +210,8 @@ mal in den Publikationsorganen des Anlagefonds sowie nachträglich einmal im Jah
 
 Kredit
 
-tion Einwendungen zu erheben oder die Auszahlung ihrer Anteile in bar zu verlangen.
+Publikation Einwendungen zu erheben oder die Auszahlung ihrer Anteile in bar zu
+verlangen.
 3 Erheben Anleger Einwendungen, so überweist die Aufsichtsbehörde die Akten an
 
 den zuständigen Richter. Andernfalls entscheidet sie endgültig.
@@ -247,10 +245,10 @@ Bewilligungs- und Meldepflicht
 
 1 Die Fondsleitung bedarf zur Aufnahme ihrer Geschäftstätigkeit einer Bewilligung
 
-der Aufsichtsbehörde. Diese wird erteilt, wenn die Voraussetzungen betreffend Organisation, eigene Mittel und berufliche Qualifikation erfüllt sind.
-2 Die
+der Aufsichtsbehörde. Diese wird erteilt, wenn die Voraussetzungen betreffend
+Organisation, eigene Mittel und berufliche Qualifikation erfüllt sind.
+2 Die Fondsleitung meldet der Aufsichtsbehörde die natürlichen und juristischen
 
-Fondsleitung meldet der Aufsichtsbehörde die natürlichen und juristischen
 Personen, die an ihr direkt oder indirekt mit einem Mindestanteil an Kapital und
 Stimmen beteiligt sind oder die ihre Geschäftstätigkeit unmittelbar oder mittelbar
 massgebend beeinflussen können.
@@ -282,10 +280,10 @@ Anleger.
 2 Im Zusammenhang mit dem Erwerb und der Veräusserung von Sachen und Rech-
 
 ten für den Anlagefonds darf die Fondsleitung weder für sich noch für Dritte Retrozessionen oder andere Vermögensvorteile irgendwelcher Art entgegennehmen, ausgenommen die im Fondsreglement vorgesehenen Vergütungen.
-3 Die Fondsleitung und die für sie handelnden sowie die ihr nahestehenden natür-
+3 Die Fondsleitung und die für sie handelnden sowie die ihr nahestehenden natürli-
 
-lichen und juristischen Personen dürfen vom Fonds Anlagen auf eigene Rechnung
-nur zum Marktpreis übernehmen und ihm Anlagen aus eigenen Beständen nur zum
+chen und juristischen Personen dürfen vom Fonds Anlagen auf eigene Rechnung nur
+zum Marktpreis übernehmen und ihm Anlagen aus eigenen Beständen nur zum
 Marktpreis abtreten. Die Übernahme oder Abtretung von Immobilienwerten ist untersagt.
 Art. 13
 
@@ -301,11 +299,11 @@ Art. 14
 
 Rechte
 
-1 Die Fondsleitung hat Anspruch auf die im Fondsreglement vorgesehenen Vergü-
+1 Die Fondsleitung hat Anspruch auf die im Fondsreglement vorgesehenen Ver-
 
-tungen, auf Befreiung von den Verbindlichkeiten, die sie in richtiger Erfüllung des
-Kollektivanlagevertrags eingegangen ist, und auf Ersatz der Aufwendungen, die sie
-zur Erfüllung dieser Verbindlichkeiten gemacht hat.
+gütungen, auf Befreiung von den Verbindlichkeiten, die sie in richtiger Erfüllung
+des Kollektivanlagevertrags eingegangen ist, und auf Ersatz der Aufwendungen, die
+sie zur Erfüllung dieser Verbindlichkeiten gemacht hat.
 2 Diese Ansprüche werden aus Mitteln des Anlagefonds erfüllt; die persönliche Haf-
 
 tung der Anleger ist ausgeschlossen.
@@ -323,18 +321,18 @@ und der Genehmigung durch die Aufsichtsbehörde.
 3 Die Aufsichtsbehörde genehmigt den Wechsel der Fondsleitung, wenn die gesetz-
 
 lichen Vorschriften eingehalten sind und die Fortführung des Anlagefonds im Interesse der Anleger liegt.
-4 Die
-
-bisherige Fondsleitung gibt den geplanten Wechsel vor der Genehmigung
+4 Die bisherige Fondsleitung gibt den geplanten Wechsel vor der Genehmigung
 durch die Aufsichtsbehörde je zweimal in den Publikationsorganen des Anlagefonds
 sowie einmal im Jahres- oder Halbjahresbericht bekannt. Dabei sind die Anleger
-darauf hinzuweisen, dass sie bei der Aufsichtsbehörde innert 30 Tagen seit der letz5
+darauf hinzuweisen, dass sie bei der Aufsichtsbehörde innert 30 Tagen seit der
+
+5
 
 951.31
 
 Kredit
 
-ten Publikation Einwendungen erheben oder die Auszahlung ihrer Anteile in bar
+letzten Publikation Einwendungen erheben oder die Auszahlung ihrer Anteile in bar
 verlangen können.
 5 Erheben Anleger Einwendungen, so überweist die Aufsichtsbehörde die Akten an
 
@@ -358,7 +356,9 @@ Art. 17
 
 Organisation
 
-1 Die Depotbank muss eine Bank im Sinne des Bankengesetzes5 sein.
+1 Die Depotbank muss eine Bank im Sinne des Bankengesetzes vom 8. November
+
+19345 sein.
 2 Sie muss eine für die Erfüllung ihrer Aufgaben geeignete Organisation haben.
 
 Art. 18
@@ -400,7 +400,7 @@ Zahlungsverkehr für den Anlagefonds.
 6
 
 SR 952.0
-Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes [GVG] – SR 171.11).
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 
 Anlagefondsgesetz
 
@@ -436,12 +436,13 @@ und der Genehmigung durch die Aufsichtsbehörde.
 3 Die Aufsichtsbehörde genehmigt den Wechsel der Depotbank, wenn die gesetzli-
 
 chen Vorschriften eingehalten sind und die Fortführung des Anlagefonds im Interesse der Anleger liegt.
-4 Die Fondsleitung gibt den geplanten Wechsel der Depotbank vor der Genehmi-
+4 Die Fondsleitung gibt den geplanten Wechsel der Depotbank vor der Genehmigung
 
-gung durch die Aufsichtsbehörde je zweimal in den Publikationsorganen des Anlagefonds sowie einmal im Jahres- oder Halbjahresbericht bekannt. Dabei sind die
-Anleger darauf hinzuweisen, dass sie bei der Aufsichtsbehörde innert 30 Tagen seit
-der letzten Publikation Einwendungen erheben oder die Auszahlung ihrer Anteile in
-bar verlangen können.
+durch die Aufsichtsbehörde je zweimal in den Publikationsorganen des Anlagefonds
+sowie einmal im Jahres- oder Halbjahresbericht bekannt. Dabei sind die Anleger
+darauf hinzuweisen, dass sie bei der Aufsichtsbehörde innert 30 Tagen seit der
+letzten Publikation Einwendungen erheben oder die Auszahlung ihrer Anteile in bar
+verlangen können.
 5 Erheben Anleger Einwendungen, so überweist die Aufsichtsbehörde die Akten an
 
 den zuständigen Richter. Andernfalls entscheidet sie allein.
@@ -502,7 +503,6 @@ Bundesrat kann bei Fonds mit erschwerter Bewertung oder beschränkter
 Marktgängigkeit Ausnahmen vom Recht auf jederzeitige Kündigung vorsehen.
 
 3 Der Bundesrat bestimmt, in welchen Fällen das Fondsreglement im Interesse der
-
 Gesamtheit der Anleger einen befristeten Aufschub für die Rückzahlung der Anteile
 vorsehen kann.
 4 Die Aufsichtsbehörde kann in ausserordentlichen Verhältnissen im Interesse der
@@ -524,7 +524,7 @@ Werbung, im Fondsreglement und im Prospekt ist darauf hinzuweisen.
 
 8
 
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – SR 171.11).
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 
 Anlagefondsgesetz
 
@@ -586,7 +586,6 @@ a.
 
 wenn er auf unbestimmte Zeit besteht: durch Kündigung der Fondsleitung
 oder der Depotbank. Die Kündigungsfrist beträgt mindestens einen Monat;
-
 9
 
 951.31
@@ -693,7 +692,8 @@ einer bestimmten Höchstgrenze mit Pfandrechten belasten oder zur Sicherung übe
 
 e.
 
-Anlagetechniken und spezielle Anlageinstrumente nur im Rahmen der ordentlichen Verwaltung einsetzen.
+Anlagetechniken und spezielle Anlageinstrumente nur im Rahmen der
+ordentlichen Verwaltung einsetzen.
 
 3. Abschnitt: Übrige Fonds
 Art. 35
@@ -705,10 +705,10 @@ die weder Effektenfonds (2. Abschnitt) noch Immobilienfonds
 2 Die Fondsleitungen übriger Fonds dürfen auch in Anlagen investieren, die nur be-
 
 schränkt marktgängig sind, hohen Kursschwankungen unterliegen, begrenzte Risikoverteilung aufweisen oder deren Bewertung erschwert ist.
-3 Zulässig sind insbesondere Anlagen in Edelmetallen, Massenwaren (Commodities), Optionen, Terminkontrakten, in Anteilen anderer Anlagefonds sowie in anderen Rechten.
-4 Die Fondsleitungen übriger Fonds müssen den beabsichtigten Anlagen
+3 Zulässig sind insbesondere Anlagen in Edelmetallen, Massenwaren (Commodi-
 
-entspre-
+ties), Optionen, Terminkontrakten, in Anteilen anderer Anlagefonds sowie in anderen Rechten.
+4 Die Fondsleitungen übriger Fonds müssen den beabsichtigten Anlagen entspre-
 
 chend qualifiziert sein.
 5 Der Bundesrat bezeichnet die zulässigen Anlagearten und legt die sich aus ihren
@@ -721,9 +721,9 @@ Besonderheiten ergebenden Bedingungen fest.
 
 Kredit
 
-6 Enthalten Anlagen der übrigen Fonds ein besonderes Risiko, das nicht mit dem Ri-
+6 Enthalten Anlagen der übrigen Fonds ein besonderes Risiko, das nicht mit dem
 
-siko von Effektenfonds vergleichbar ist, so ist darauf in Verbindung mit dem
+Risiko von Effektenfonds vergleichbar ist, so ist darauf in Verbindung mit dem
 Fondsnamen sowie im Prospekt und in der Werbung hinzuweisen. Die Anteile solcher Fonds dürfen nur aufgrund eines schriftlichen Vertrags verkauft werden, in
 welchem auf das besondere Risiko hingewiesen wird.
 
@@ -769,7 +769,6 @@ Besondere Pflichten der Fondsleitung
 
 zum Anlagefonds gehören, die Vorschriften dieses Gesetzes und des Fondsreglementes einhalten, soweit nicht zwingende Vorschriften des Gesellschaftsrechts entgegenstehen.
 2 Die Leistungen der Immobiliengesellschaften an die Mitglieder ihrer Verwaltung,
-
 die Geschäftsführung und das Personal sind auf die Vergütungen anzurechnen, auf
 welche die Fondsleitung nach dem Fondsreglement Anspruch hat.
 
@@ -889,6 +888,7 @@ oder der Gesellschaft einer dem Anlegerschutz dienenden öffentlichen Aufsicht u
 Schweiz erteilt (Vertreter). Der Bundesrat kann die Bewilligung von ausreichenden
 finanziellen und beruflichen Garantien abhängig machen.
 4 Die Bewilligung wird nur erteilt, wenn der Anlagefonds einen Namen trägt, der
+
 nicht zu Täuschung oder Verwechslung Anlass gibt, und wenn mit Bezug auf die in
 der Schweiz vertriebenen Anteile Zahlstelle, Erfüllungsort und Gerichtsstand am
 Sitz des Vertreters begründet worden sind.
@@ -899,12 +899,16 @@ Anlagefondsgesetz
 
 951.31
 
-5 Der Bundesrat ist befugt, auf der Grundlage gegenseitiger Anerkennung gleich-
+5 Der Bundesrat ist befugt, auf der Grundlage gegenseitiger Anerkennung gleichwer-
 
-wertiger Regelungen und Massnahmen Staatsverträge abzuschliessen, welche vorsehen, dass Anlagefonds aus den Vertragsstaaten keiner Bewilligung bedürfen, sondern den beabsichtigten Vertrieb in der Schweiz der Aufsichtsbehörde lediglich anzeigen müssen.
-6 Ausländische Anlagefonds, die im Herkunftsland keiner der schweizerischen ähnlichen Aufsicht unterstehen und vor dem 31. Dezember 1991 eine Bewilligung zur
+tiger Regelungen und Massnahmen Staatsverträge abzuschliessen, welche vorsehen,
+dass Anlagefonds aus den Vertragsstaaten keiner Bewilligung bedürfen, sondern den
+beabsichtigten Vertrieb in der Schweiz der Aufsichtsbehörde lediglich anzeigen
+müssen.
+6 Ausländische Anlagefonds, die im Herkunftsland keiner der schweizerischen ähn-
+
+lichen Aufsicht unterstehen und vor dem 31. Dezember 1991 eine Bewilligung zur
 Geschäftstätigkeit erhalten haben, brauchen keine Bewilligung nach diesem Artikel.
-
 Art. 46
 
 Pflichten des Vertreters
@@ -913,12 +917,10 @@ Pflichten des Vertreters
 
 über Anlegern und Aufsichtsbehörde. Die Vertretungsbefugnis darf nicht beschränkt
 werden.
-2 Erfüllungsort
+2 Erfüllungsort und Gerichtsstand bestehen auch nach einem Bewilligungsentzug
 
-und Gerichtsstand bestehen auch nach einem Bewilligungsentzug
 oder nach der Auflösung des ausländischen Anlagefonds am Sitz des Vertreters
 weiter.
-
 3 Für Veröffentlichungen und Werbung in der Schweiz ist der Vertreter verantwort-
 
 lich. Seine Identität ist in jeder Publikation zu nennen.
@@ -984,7 +986,6 @@ h.
 einen Kurzbericht der Revisionsstelle zu den vorstehenden Angaben, bei Immobilienfonds ebenfalls zu den Angaben nach Artikel 49.
 
 2 Innerhalb von zwei Monaten nach Ablauf der ersten Hälfte des Rechnungsjahres
-
 veröffentlicht die Fondsleitung einen Halbjahresbericht. Dieser enthält eine ungeprüfte Vermögens- und Erfolgsrechnung sowie Angaben nach Absatz 1 Buchstaben b, c und d.
 3 Die Fondsleitung reicht die Jahres- und Halbjahresberichte spätestens gleichzeitig
 
@@ -1003,9 +1004,9 @@ stellen.
 3 Im Inventar des Fondsvermögens sind die Gestehungskosten, die Versicherungs-
 
 werte und die geschätzten Verkehrswerte der einzelnen Grundstücke aufzuführen.
-4 Der Jahresbericht eines Immobilienfonds enthält die Identität der Schätzungsex-
+4 Der Jahresbericht eines Immobilienfonds enthält die Identität der Schätzungsexper-
 
-perten, Angaben über die Schätzungsmethoden und die angewandten Kapitalisierungssätze.
+ten, Angaben über die Schätzungsmethoden und die angewandten Kapitalisierungssätze.
 5 In der Aufstellung der Käufe und Verkäufe sind die Immobilienwerte einzeln auf-
 
 zuführen.
@@ -1017,9 +1018,9 @@ Prospekt
 
 Prospekt. Dieser enthält den Inhalt des Fondsreglementes sowie zusätzliche Angaben, die der Bundesrat nach Massgabe des Rechtes der Europäischen Gemeinschaft
 festlegt.
-2 Die Fondsleitung muss den
+2 Die Fondsleitung muss den Prospekt einem künftigen Anleger vor Vertragsab-
 
-Prospekt einem künftigen Anleger vor Vertragsabschluss kostenlos zur Verfügung stellen. Sie verweist in jeder Werbung für einen
+schluss kostenlos zur Verfügung stellen. Sie verweist in jeder Werbung für einen
 Anlagefonds auf den Prospekt und gibt an, wo er erhältlich ist.
 
 8
@@ -1027,12 +1028,12 @@ Anlagefonds auf den Prospekt und gibt an, wo er erhältlich ist.
 
 16
 
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – SR 171.11).
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – SR 171.11).
-
-951.31
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 
 Anlagefondsgesetz
+
+951.31
 
 3 Sie reicht den Prospekt und jede Änderung unaufgefordert der Aufsichtsbehörde
 
@@ -1055,14 +1056,11 @@ Revisionsstelle
 lich alle Anlagefonds, die von der gleichen Fondsleitung verwaltet werden, sowie
 deren eigene Geschäftstätigkeit. Der Bundesrat bestimmt die Voraussetzungen der
 Anerkennung.
-2 Die Fondsleitung meldet der Aufsichtsbehörde die Ernennung und den Wechsel
+2 Die Fondsleitung meldet der Aufsichtsbehörde die Ernennung und den Wechsel ih-
 
-ihrer Revisionsstelle. Wenn die Interessen der Anleger gefährdet erscheinen, kann
-die Aufsichtsbehörde verlangen, dass eine andere Revisionsstelle ernannt oder die
-bisherige beibehalten wird.
-3 Die Entschädigung für die ordentliche Revision
-
-darf dem Anlagefonds belastet
+rer Revisionsstelle. Wenn die Interessen der Anleger gefährdet erscheinen, kann die
+Aufsichtsbehörde verlangen, dass eine andere Revisionsstelle ernannt oder die bisherige beibehalten wird.
+3 Die Entschädigung für die ordentliche Revision darf dem Anlagefonds belastet
 
 werden.
 Art. 53
@@ -1087,11 +1085,9 @@ die Jahresrechnung der Fondsleitung.
 2 Die Revisionsstelle verfasst über ihre Prüfungen einen eingehenden Bericht; sie
 
 stellt ihn der Fondsleitung, der Depotbank und der Aufsichtsbehörde zu.
-3 Stellt
+3 Stellt die Revisionsstelle Verstösse gegen das Gesetz oder das Fondsreglement
 
-die Revisionsstelle Verstösse gegen das Gesetz oder das Fondsreglement
 oder Missstände fest, so benachrichtigt sie sogleich die Aufsichtsbehörde.
-
 4 Die Aufsichtsbehörde regelt die Durchführung der Revision und die Erstellung des
 
 Revisionsberichts.
@@ -1099,7 +1095,6 @@ Revisionsberichts.
 17
 
 951.31
-
 Art. 54
 
 Kredit
@@ -1187,11 +1182,8 @@ wenn die Rechte der Anleger ernstlich gefährdet erscheinen.
 2 Der Beobachter überwacht die Geschäftstätigkeit der Fondsleitung, insbesondere
 
 die Durchführung der von der Aufsichtsbehörde angeordneten Massnahmen. Er erstattet der Aufsichtsbehörde laufend Bericht.
-3 Er
-
-hat gegenüber der überwachten Gesellschaft vollumfängliche Einsichts- und
+3 Er hat gegenüber der überwachten Gesellschaft vollumfängliche Einsichts- und
 Auskunftsrechte. Er übt selber keine Geschäftstätigkeit aus.
-
 4 Die überwachte Gesellschaft trägt die Kosten des Beobachters. Sie darf diese nicht
 auf den Anlagefonds abwälzen.
 
@@ -1205,7 +1197,8 @@ bank einen Sachwalter. Sie veröffentlicht die Ernennung in den Publikationsorga
 des Anlagefonds.
 2 Der Sachwalter stellt innerhalb eines Jahres der Aufsichtsbehörde Antrag auf Be-
 
-zeichnung einer neuen Fondsleitung oder einer neuen Depotbank oder auf Auflösung des Anlagefonds.
+zeichnung einer neuen Fondsleitung oder einer neuen Depotbank oder auf Auflösung
+des Anlagefonds.
 3 Die Aufsichtsbehörde entscheidet über die Vergütung an den Sachwalter und be-
 
 stimmt, ob und in welchem Umfang die geschäftsunfähige Fondsleitung oder Depotbank dem Anlagefonds diese Vergütung zurückerstatten muss.
@@ -1213,10 +1206,9 @@ Art. 61
 
 Auskunftsrecht
 
-1 Die Aufsichtsbehörde kann von den dem Gesetz unterstellten Personen und Ge-
+1 Die Aufsichtsbehörde kann von den dem Gesetz unterstellten Personen und Gesell-
 
-sellschaften alle Auskünfte und Unterlagen verlangen, die sie zur Erfüllung ihrer
-Aufgabe benötigt. Sie kann ausserordentliche Revisionen anordnen.
+schaften alle Auskünfte und Unterlagen verlangen, die sie zur Erfüllung ihrer Aufgabe benötigt. Sie kann ausserordentliche Revisionen anordnen.
 2 Besteht Grund zur Annahme, dass ohne Bewilligung eine diesem Gesetz unterste-
 
 hende Tätigkeit ausgeübt wird, so kann die Aufsichtsbehörde von den betreffenden
@@ -1230,17 +1222,16 @@ Personen handelte.
 Kredit
 
 3 Die Gerichte teilen ihre Urteile in Zivilstreitigkeiten zwischen einer dem Gesetz
-
 unterstellten Person oder Gesellschaft und einem Anleger der Aufsichtsbehörde in
 vollständiger Ausfertigung unentgeltlich mit.
+
 Art. 62
 
 Beschwerdeverfahren
 
-1 Für
+1 Für das Verfahren vor der Aufsichtsbehörde ist das Verwaltungsverfahrensgesetz
 
-das Verfahren vor der Aufsichtsbehörde ist das Verwaltungsverfahrensgesetz10 massgebend.
-
+vom 20. Dezember 196810 massgebend.
 2 Gegen
 
 die Verfügungen der Aufsichtsbehörde ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig.
@@ -1264,40 +1255,35 @@ an ein Amts- oder Berufsgeheimnis gebunden sind; und
 
 c.
 
-diese Informationen nicht ohne vorgängige Zustimmung der schweizerischen
-Aufsichtsbehörde oder aufgrund einer generellen Ermächtigung in einem
-Staatsvertrag gemäss Absatz 4 an zuständige Behörden und an Organe, die
-mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind,
-weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheidet im Einvernehmen mit dem Bundesamt für Polizeiwesen.
+diese Informationen nicht ohne vorgängige Zustimmung der schweizerischen Aufsichtsbehörde oder aufgrund einer generellen Ermächtigung in einem Staatsvertrag gemäss Absatz 4 an zuständige Behörden und an Organe,
+die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind,
+weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheidet im Einvernehmen mit dem Bundesamt für Justiz11.
 
 3 Soweit die von der Aufsichtsbehörde zu übermittelnden Informationen einzelne
 
-Anleger betreffen, ist das Bundesgesetz über das Verwaltungsverfahren11 anwendbar.
-4 Der Bundesrat ist im Rahmen von Absatz 2 befugt, die Zusammenarbeit mit aus-
+Anleger betreffen, ist das Verwaltungsverfahrensgesetz vom 20. Dezember 196812
+anwendbar.
+4 Der Bundesrat ist im Rahmen von Absatz 2 befugt, die Zusammenarbeit mit ausländischen Aufsichtsbehörden in Staatsverträgen zu regeln.
 
-ländischen Aufsichtsbehörden in Staatsverträgen zu regeln.
+7. Kapitel: ...
+Art. 6413
 
 10
 11
+12
+13
 
 20
 
 SR 172.021
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 SR 172.021
+Aufgehoben durch Anhang Ziff. II 4 des Nationalbankgesetzes vom 3. Okt. 2003, mit
+Wirkung seit 1. Mai 2004 (SR 951.11).
 
 Anlagefondsgesetz
 
 951.31
-
-7. Kapitel:
-Verhältnis der Fondsleitungen zur Schweizerischen Nationalbank
-Art. 64
-1 Der Bundesrat kann die Fondsleitungen verpflichten, der Schweizerischen Natio-
-
-nalbank periodische Meldungen über die Entwicklung der von ihnen verwalteten
-Anlagefonds zu erstatten.
-2 Er kann die Vertreter ausländischer Anlagefonds verpflichten, der Schweizerischen
-Nationalbank Angaben über den Vertrieb ihrer Anlagefonds zu erstatten.
 
 8. Kapitel: Verantwortlichkeit
 Art. 65
@@ -1306,7 +1292,8 @@ Grundsatz
 
 1 Wer als Fondsleitung, Depotbank, Vertriebsträger, Vertreter eines ausländischen
 
-Anlagefonds, Revisor, Schätzungsexperte, Vertreter der Anlegergemeinschaft, Liquidator, Beobachter oder Sachwalter eines Anlagefonds seine Pflichten verletzt,
+Anlagefonds, Revisor, Schätzungsexperte, Vertreter der Anlegergemeinschaft,
+Liquidator, Beobachter oder Sachwalter eines Anlagefonds seine Pflichten verletzt,
 haftet den Anlegern für den daraus entstandenen Schaden, sofern er nicht beweist,
 dass ihm keinerlei Verschulden zur Last fällt.
 2 Er haftet auch für seine Hilfspersonen sowie für die von ihm beauftragten Perso-
@@ -1331,14 +1318,8 @@ Verjährung
 Der Anspruch auf Schadenersatz verjährt mit dem Ablauf von zehn Jahren nach
 Eintritt des Schadens, spätestens aber ein Jahr nach der Rückzahlung eines Anteils.
 
-21
-
-951.31
-
-Kredit
-
 9. Kapitel: ...
-Art. 6812
+Art. 6814
 
 10. Kapitel: Strafbestimmungen
 Art. 69
@@ -1348,13 +1329,26 @@ Vergehen
 1 Mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 200 000 Franken wird
 
 bestraft, wer vorsätzlich:
+
+14
+
 a.
 
-ohne Bewilligung als Fondsleitung, Depotbank, Vertriebsträger oder Vertreter eines ausländischen Anlagefonds handelt oder ohne Genehmigung eines Fondsreglementes einen Anlagefonds bildet;
+ohne Bewilligung als Fondsleitung, Depotbank, Vertriebsträger oder Vertreter eines ausländischen Anlagefonds handelt oder ohne Genehmigung eines
+Fondsreglementes einen Anlagefonds bildet;
 
 b.
 
 in der Werbung für einen Anlagefonds unzulässige, falsche oder irreführende Angaben macht;
+
+Aufgehoben durch Anhang Ziff. 27 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+
+21
+
+951.31
+
+Kredit
 
 c.
 
@@ -1370,8 +1364,8 @@ als Fondsleitung andere Geschäfte als das Fondsgeschäft betreibt;
 
 f.
 
-als anerkannte Revisionsstelle die ihr auferlegten Pflichten grob verletzt, namentlich im Revisionsbericht falsche Angaben macht, wesentliche Tatsachen
-verschweigt, eine vorgeschriebene Meldung an die Aufsichtsbehörde unterlässt oder Revisionsgeheimnisse offenbart;
+als anerkannte Revisionsstelle die ihr auferlegten Pflichten grob verletzt, namentlich im Revisionsbericht falsche Angaben macht, wesentliche Tatsachen verschweigt, eine vorgeschriebene Meldung an die Aufsichtsbehörde
+unterlässt oder Revisionsgeheimnisse offenbart;
 
 g.
 
@@ -1384,10 +1378,6 @@ Art. 70
 Übertretungen
 
 1 Mit Haft oder Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
-
-12
-
-22
 
 a.
 
@@ -1404,15 +1394,7 @@ Artikels an ihn ergangenen Verfügung nicht Folge leistet;
 
 d.
 
-die vorgeschriebenen Meldungen an die Schweizerische Nationalbank nicht
-erstattet oder darin falsche Angaben macht.
-
-Aufgehoben durch Anhang Ziff. 27 des Gerichtsstandsgesetzes vom 24. März 2000 (SR
-272).
-
-Anlagefondsgesetz
-
-951.31
+...15
 
 2 Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.
 
@@ -1420,9 +1402,9 @@ Art. 71
 
 Verhältnis zum Verwaltungsstrafrecht
 
-1 Das Verwaltungsstrafrechtsgesetz13 ist anwendbar. Verfolgende und urteilende Be-
+1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197416 ist anwendbar. Verfolgen-
 
-hörde ist das Eidgenössische Finanzdepartement.
+de und urteilende Behörde ist das Eidgenössische Finanzdepartement.
 2 Die Verfolgung der Übertretungen verjährt nach fünf Jahren. Die Verjährungsfrist
 
 kann durch Unterbrechung um höchstens die Hälfte hinausgeschoben werden.
@@ -1433,26 +1415,40 @@ Art. 72
 Vorschriften über Hypothekarfonds
 
 Der Bundesrat kann Vorschriften über die Ausgestaltung der Hypothekarfonds erlassen.
+
+15
+16
+
+22
+
+Aufgehoben durch Anhang Ziff. II 4 des Nationalbankgesetzes vom 3. Okt. 2003, mit
+Wirkung seit 1. Mai 2004 (SR 951.11).
+SR 313.0
+
+Anlagefondsgesetz
+
 Art. 73
+
+951.31
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
 
-das Bundesgesetz vom 1. Juli 196614 über die Anlagefonds;
+das Bundesgesetz vom 1. Juli 196617 über die Anlagefonds;
 
 b.
 
-die Verordnung vom 13. Januar 197115 über die ausländischen Anlagefonds.
+die Verordnung vom 13. Januar 197118 über die ausländischen Anlagefonds.
 
 Art. 74
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz über Schuldbetreibung und Konkurs16 wird wie folgt geändert:
+Das Bundesgesetz über Schuldbetreibung und Konkurs19 wird wie folgt geändert:
 Art. 219 Abs. 4 Dritte Klasse Bst. f
-...17
+...
 Art. 75
 
 Übergangsbestimmungen
@@ -1469,24 +1465,7 @@ Verfahren. Vor Inkrafttreten des Gesetzes beim Zivilrichter anhängig gemachte G
 
 a.
 
-13
-14
-15
-16
-17
-
 die Fondsleitungen allfällige Inhaberaktien ihres Aktienkapitals in Namenaktien umwandeln (Art. 9 Abs. 3);
-SR 313.0
-[AS 1967 115, 1971 808 Ziff. III 3; AS 1974 1857 Anhang Ziff. 21].
-[AS 1971 141]
-SR 281.1
-Text eingefügt im genannten BG.
-
-23
-
-951.31
-
-Kredit
 
 b.
 
@@ -1504,13 +1483,31 @@ die Vertriebsträger bei der Aufsichtsbehörde um die Bewilligung nachsuchen (Ar
 
 e.
 
-die Fondsleitungen von Immobilienfonds die Ernennung ihrer18 Schätzungsexperten der Aufsichtsbehörde zur Genehmigung unterbreiten19 (Art. 39
+die Fondsleitungen von Immobilienfonds die Ernennung ihrer20 Schätzungsexperten der Aufsichtsbehörde zur Genehmigung unterbreiten21 (Art. 39
 Abs. 1).
 
 4 Sechs Monate nach Inkrafttreten dieses Gesetzes erlischt die Bewilligung zur Wer-
 
 bung für einen ausländischen Anlagefonds, wenn dieser nicht ein Bewilligungsgesuch oder eine Anmeldung nach den Vorschriften dieses Gesetzes eingereicht und
 seinen Vertreter bezeichnet hat (Art. 45 f.). Bis zum Entscheid über das Bewilligungsgesuch gilt die Bewilligung zur Werbung nach altem Recht weiter.
+17
+18
+19
+20
+21
+
+[AS 1967 115, 1971 808 Ziff. III 3, 1974 1857 Anhang Ziff. 21]
+[AS 1971 141]
+SR 281.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+
+23
+
+951.31
+
+Kredit
+
 5 Innert eines Jahres ab Inkrafttreten dieses Gesetzes müssen:
 
 a.
@@ -1530,9 +1527,11 @@ d.
 die Fondsleitungen für jeden Anlagefonds einen Prospekt veröffentlichen
 (Art. 50).
 
-6 Innert zweier Jahre ab Inkrafttreten dieses Gesetzes müssen Fondsleitung und De-
+6 Innert
 
-potbank getrennt werden (Art. 9 und 17).
+zweier Jahre ab Inkrafttreten dieses Gesetzes müssen Fondsleitung und
+Depotbank getrennt werden (Art. 9 und 17).
+
 7 Der Jahresbericht ist für das erste Rechnungsjahr nach Inkrafttreten des neuen Ge-
 
 setzes nach den neuen Vorschriften zu erstellen (Art. 48 und 49).
@@ -1546,14 +1545,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199520
+Datum des Inkrafttretens: 1. Januar 199522
 
-18
-19
-20
+22
 
 24
 
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – SR 171.11).
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – SR 171.11).
 BRB vom 19. Okt. 1994 (AS 1994 2545).
