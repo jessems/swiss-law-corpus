@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2000-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20000331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20000331-de-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20010901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 31. Oktober 2000)
+(Stand am 2. April 2002)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -74,14 +74,14 @@ jedoch entschlossen, eine weitere und engere Zusammenarbeit zu verfolgen, die da
 die in diesen Übereinkünften enthaltenen ethischen Werte und praktischen Massnahmen als Grundlage dienen sollen –
 sind wie folgt übereingekommen:
 
-Artikel 1
+Art. 1
 
 Ziel des Übereinkommens
 
 Die Vertragsparteien verpflichten sich, im Hinblick auf die Verringerung und
 schliesslich die endgültige Ausmerzung des Dopings im Sport innerhalb der Grenzen ihrer jeweiligen verfassungsrechtlichen Bestimmungen die für die Anwendung
 dieses Übereinkommens notwendigen Massnahmen zu ergreifen.
-Artikel 2
+Art. 2
 
 Begriffsbestimmung und Geltungsbereich des Übereinkommens
 
@@ -112,7 +112,7 @@ Absatz 1 Buchstabe b bestätigt wird, gilt die Bezugsliste im Anhang zu diesem
 
 Übereinkommen gegen Doping
 
-Artikel 3
+Art. 3
 
 0.812.122.1
 
@@ -124,7 +124,7 @@ befassen, aufeinander ab.
 (2) Sie sorgen dafür, dass dieses Übereinkommen praktische Anwendung findet
 und insbesondere die Vorschriften des Artikels 7 eingehalten werden, indem sie gegebenenfalls eine zu diesem Zweck bezeichnete staatliche oder nichtstaatliche, für
 den Sport zuständige Stelle oder eine Sportorganisation mit der Durchführung einiger Bestimmungen des Übereinkommens betrauen.
-Artikel 4
+Art. 4
 
 Massnahmen zur Einschränkung der Verfügbarkeit und Anwendung
 verbotener Dopingwirkstoffe und Dopingmethoden
@@ -166,7 +166,7 @@ lassen.
 
 0.812.122.1
 
-Artikel 5
+Art. 5
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
@@ -199,7 +199,7 @@ c)
 
 neue Forschungsergebnisse schnell zu veröffentlichen und zu verbreiten.
 
-Artikel 6
+Art. 6
 
 Erziehung
 
@@ -214,7 +214,7 @@ medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung
 regionalen, nationalen und internationalen Sportorganisationen Forschungsarbeiten
 zur Aufstellung physiologischer und psychologischer Lehrprogramme auf wissenschaftlicher Grundlage anzuregen und zu fördern, welche die Unversehrtheit des
 menschlichen Körpers achten.
-Artikel 7
+Art. 7
 
 Zusammenarbeit mit den Sportorganisationen bei den von ihnen
 zu ergreifenden Massnahmen
@@ -307,7 +307,7 @@ f)
 
 wissenschaftliche Trainingsmethoden zu untersuchen und Richtlinien zu erarbeiten, um Sportler und Sportlerinnen jedes Alters entsprechend der einzelnen Sportart zu schützen.
 
-Artikel 8
+Art. 8
 
 Internationale Zusammenarbeit
 
@@ -333,14 +333,14 @@ internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen.
 
 (3) Die Vertragsparteien, die über die nach Artikel 5 eingerichteten oder betriebenen Laboratorien verfügen, verpflichten sich, anderen Vertragsparteien behilflich zu
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
-Artikel 9
+Art. 9
 
 Weitergabe von Informationen
 
 Jede Vertragspartei übermittelt dem Generalsekretär des Europarats in einer der
 Amtssprachen des Europarats alle einschlägigen Informationen über gesetzgeberische und sonstige Massnahmen, die sie ergriffen hat, um den Bestimmungen dieses
 Übereinkommens gerecht zu werden.
-Artikel 10
+Art. 10
 
 Beobachtende Begleitgruppe
 
@@ -366,7 +366,7 @@ nach Inkrafttreten dieses Übereinkommens. Danach tritt sie bei Bedarf auf Veran
 Vertragsparteien auf einer Sitzung vertreten ist.
 (7) Die beobachtende Begleitgruppe tagt unter Ausschluss der Öffentlichkeit.
 (8) Die beobachtende Begleitgruppe gibt sich nach Massgabe dieses Übereinkommens eine Geschäftsordnung.
-Artikel 11
+Art. 11
 (1) Die beobachtende Begleitgruppe verfolgt die Anwendung dieses Übereinkommens. Sie kann insbesondere
 a)
 
@@ -409,12 +409,12 @@ Zusammenkünfte von Sachverständigengruppen veranlassen.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Artikel 12
+Art. 12
 Nach jeder Sitzung erstattet die beobachtende Begleitgruppe dem Ministerkomitee
 des Europarats Bericht über ihre Arbeit und über die Wirkungsweise des Übereinkommens.
-Artikel 13
+Art. 13
 
-Änderungen der Artikel des Übereinkommens
+Änderungen der Art. des Übereinkommens
 
 (1) Änderungen der Artikel dieses Übereinkommens können von einer Vertragspartei, dem Ministerkomitee des Europarats oder der beobachtenden Begleitgruppe
 vorgeschlagen werden.
@@ -430,7 +430,7 @@ Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem al
 Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt haben.
 
 Schlussklauseln
-Artikel 14
+Art. 14
 (1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, für andere
 Vertragsstaaten des Europäischen Kulturabkommens5 sowie für Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
 a)
@@ -455,19 +455,19 @@ SR 0.440.1
 
 0.812.122.1
 
-Artikel 15
+Art. 15
 (1) Das Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem fünf Staaten, darunter mindestens vier Mitgliedstaaten des Europarats, nach Artikel 14 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 (2) Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch das
 Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
 auf einen Zeitabschnitt von einem Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
-Artikel 16
+Art. 16
 (1) Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats nach Konsultierung der Vertragsparteien durch einen mit der in Artikel 20
 Buchstabe d der Satzung des Europarats6 vorgesehenen Mehrheit und mit einhelliger
 Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im
 Komitee haben, gefassten Beschluss jeden Nichtmitgliedstaat einladen, dem Übereinkommen beizutreten.
 (2) Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf einen Zeitabschnitt von einem Monat nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
-Artikel 17
+Art. 17
 (1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 (2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes weitere
@@ -477,7 +477,7 @@ von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
 (3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
-Artikel 18
+Art. 18
 (1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
 Generalsekretär des Europarats gerichtete Notifikation kündigen.
 
@@ -493,7 +493,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 (2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär
 folgt.
-Artikel 19
+Art. 19
 Der Generalsekretär des Europarats notifiziert den Vertragsparteien, den anderen
 Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen
 Kulturabkommens7 den Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens, beteiligt waren, und jedem Staat, der diesem Übereinkommen beigetreten
@@ -564,7 +564,7 @@ von Doping-Wirkstoffen und von Dopingmethoden
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
-2532 Magglingen erhältlich (siehe AS 1999 2857, 2000 2584).
+2532 Magglingen erhältlich (siehe AS 1999 2857, 2000 2584, 2002 473).
 
 11
 
@@ -572,29 +572,28 @@ Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich des Übereinkommens am 1. Juli 2000
+Geltungsbereich des Übereinkommens am 22. November 2001
 Vertragsstaaten
 
 Ratifikation
-Unterzeichnung ohne
-Ratifikationsvorbehalt (U)
 Beitritt (B)
-
-Inkrafttreten
+Unterzeichnet ohne Ratifikationsvorbehalt (U)
 
 Australien
-Bosnien-Herzegowina
+Bosnien und Herzegowina
 Bulgarien
 Dänemark*
 Deutschland
 Estland
 Finnland
-Frankreich*
+Frankreich
+Europäische Departemente,
+Überseeische Departemente
+und Überseeische Gebiete
 Griechenland
-Grossbritannien
-Insel Man
 Island
 Italien
+Jugoslawien
 Kanada
 Kroatien
 Lettland
@@ -618,73 +617,24 @@ Spanien
 Tschechische Republik
 Türkei
 Ungarn
-Zypern
+Vereinigtes Königreich
+Insel Man
 
 5. Oktober
-1994 B
-29. Dezember 1994 B
+29. Dezember
 1. Juni
-1992
-16. November 1989 U
+16. November
 28. April
-1994
-20. November 1997
+20. November
 26. April
-1990
-21. Januar
-1991
-6. März
-1996
-16. November 1989 U
-1. Oktober
-1993
-25. März
-1991 U
-12. Februar
-1996
-6. März
-1996 U
-27. Januar
-1993 B
-23. Januar
-1997
-22. Mai
-2000
-17. Mai
-1996
-21. Juni
-1996
-30. März
+
 1994 B
-11. April
-1995
-16. November 1989 U
-10. Juli
-1991
-7. September 1990
-17. März
-1994
-7. Dezember 1998
-12. Februar
-1991 B
-31. Januar
-1990
-29. Juni
-1990
-5. November 1992
-6. Mai
-1993 U
-2. Juli
-1992 B
-20. Mai
+1994 B
 1992
-28. April
-1995 U
-22. November 1993
-29. Januar
-1990 U
-2. Februar
+1989 U
 1994
+1997
+1990
 
 1. Dezember
 1. Februar
@@ -693,11 +643,81 @@ Zypern
 1. Juni
 1. Januar
 1. Juni
+
+1994
+1995
+1992
+1990
+1994
+1998
+1990
+
+21. Januar
+6. März
+25. März
+12. Februar
+28. Februar
+6. März
+27. Januar
+23. Januar
+22. Mai
+17. Mai
+21. Juni
+30. März
+11. April
+16. November
+10. Juli
+7. September
+17. März
+7. Dezember
+12. Februar
+31. Januar
+29. Juni
+5. November
+6. Mai
+2. Juli
+20. Mai
+28. April
+22. November
+29. Januar
+16. November
+1. Oktober
+
+1991
+1996
+1991 U
+1996
+2001 B
+1996 U
+1993 B
+1997
+2000
+1996
+1996
+1994 B
+1995
+1989 U
+1991
+1990
+1994
+1998
+1991 B
+1990
+1990
+1992
+1993 U
+1992 B
+1992
+1995 U
+1993
+1990 U
+1989 U
+1993
+
 1. März
 1. Mai
-1. März
-1. Dezember
 1. Mai
+1. April
 1. April
 1. Mai
 1. März
@@ -722,25 +742,14 @@ Zypern
 1. Juni
 1. Januar
 1. März
-1. April
+1. März
+1. Dezember
 
-* Erklärungen, siehe hiernach.
-
-12
-
-1994
-1995
-1992
-1990
-1994
-1998
-1990
 1991
 1996
-1990
-1993
 1991
 1996
+2001
 1996
 1993
 1997
@@ -764,18 +773,41 @@ Zypern
 1995
 1994
 1990
-1994
+1990
+1993
+
+12
+
+In-Kraft-Treten
+
+0.812.122.1
 
 Übereinkommen gegen Doping
 
-0.812.122.1
+Vertragsstaaten
+
+Zypern
+*
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne Ratifikationsvorbehalt (U)
+
+2. Februar
+
+In-Kraft-Treten
+
+1994
+
+1. April
+
+1994
+
+Vorbehalte und Erklärungen siehe hiernach.
 
 Erklärungen
 Dänemark
 Das Übereinkommen gilt nicht für Grönland und die Färöer-Inseln.
-Frankreich
-Das Übereinkommen gilt für die europäischen und die Übersee-Départements der
-Französischen Republik.
 Niederlande
 Das Übereinkommen gilt für das Königreich in Europa.
 
