@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/4"
 title: "Ordonnance du DDPS du 9 décembre 2003 concernant l'équipement personnel des militaires (OEPM-DDPS)"
 short: "OEPM-DDPS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20040101-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’équipement personnel des militaires
 514.101
 
 (OEPM-DDPS)
-du 9 décembre 2003 (Etat le 13 janvier 2004)
+du 9 décembre 2003 (Etat le 29 mars 2005)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -266,8 +266,14 @@ Seuls des spécialistes reconnus par la BLA sont habilités à exécuter des con
 l’arme personnelle remise en prêt; de plus, ces contrôles doivent être reportés dans le
 «contrôle des armes personnelles remises en prêt» de la BLA.
 
+4
+
+Equipement personnel des militaires - O du DDPS
+
 Chapitre 4
 Section 1
+
+514.101
 
 Remise en état et rééquipement
 Dispositions générales
@@ -276,13 +282,6 @@ Art. 17
 1 Les effets d’équipement inutilisables sont réparés ou échangés contre des effets de
 
 même ordonnance.
-
-4
-
-Equipement personnel des militaires - O du DDPS
-
-514.101
-
 2 Les militaires qui sont rééquipés reçoivent gratuitement des effets d’équipement
 
 usagés techniquement irréprochables.
@@ -341,6 +340,13 @@ lance du responsable-système en service extérieur.
 près des exploitations reconnues par la gestion du service et de respecter les tarifs.
 Ces pièces de rechange ne peuvent être utilisées que pour réparer des armes à feu
 d’ordonnance. Il est interdit de les revendre à des personnes non autorisées.
+
+5
+
+514.101
+
+Equipement
+
 3 Les réparations d’armes à feu d’ordonnance et les armes qui ont été déposées font
 
 l’objet d’un contrôle. Le détenteur de l’autorisation assure ces armes contre
@@ -349,12 +355,6 @@ l’incendie.
 
 service extérieur qui reprend l’ancien canon; la remise du canon ne donne droit à
 aucune indemnisation.
-
-5
-
-514.101
-
-Equipement
 
 Section 3
 
@@ -410,6 +410,10 @@ ration.
 
 l’instruction supérieure des cadres (ISCA) ou pendant les services de perfectionnement de la troupe, ainsi que pour la réparation des chaussures de sortie.
 
+6
+
+Equipement personnel des militaires - O du DDPS
+
 Chapitre 5
 Section 1
 
@@ -420,15 +424,10 @@ Art. 26
 
 Demande de dépôt
 
-Le militaire qui souhaite déposer tout ou partie de son équipement adresse une demande de dépôt écrite et dûment motivée, ainsi que le livret de service, au commandement d’arrondissement compétent pour son lieu de domicile.
-
-6
-
-Equipement personnel des militaires - O du DDPS
-
-Art. 27
-
 514.101
+
+Le militaire qui souhaite déposer tout ou partie de son équipement adresse une demande de dépôt écrite et dûment motivée, ainsi que le livret de service, au commandement d’arrondissement compétent pour son lieu de domicile.
+Art. 27
 
 Dépôt et contrôle
 
@@ -476,17 +475,17 @@ congé déposent leur équipement à l’arsenal chargé des tâches cantonales 
 
 vaillent dans des établissements fédéraux et restent astreints aux obligations militaires, peuvent déposer gratuitement leur armement personnel au poste de douane ou
 frontière suisse le plus proche.
-Art. 32
-
-Echange et remplacement
-
-En cas de dépôt, les effets d’équipement en mauvais état ou manquants sont échangés ou remplacés.
 
 7
 
 514.101
+Art. 32
 
 Equipement
+
+Echange et remplacement
+
+En cas de dépôt, les effets d’équipement en mauvais état ou manquants sont échangés ou remplacés.
 
 Section 2
 
@@ -629,7 +628,7 @@ d.
 
 la tenue de sortie.
 
-RS 512.31
+RS 512.311
 
 9
 
@@ -762,17 +761,16 @@ la tenue de camouflage et la tenue de protection thermique;
 
 c.
 
-le fusil d’assaut 90;
+... 5
 
 d.
 
 les munitions de poche;
 
-e.
+e.6
 
-le fusil d’assaut 57 et le pistolet, si les conditions des art. 11 et 12 de
-l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des
-militaires ne sont pas remplies.
+le fusil d’assaut et le pistolet, si les conditions des art. 11 et 12 de l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires
+ne sont pas remplies.
 
 2 Celui qui n’a pas accompli tout le service obligatoire au moment déterminant ne
 
@@ -789,24 +787,29 @@ toute propriété faute d’avoir accompli suffisamment de jours de service.
 2 La vente de l’arme à feu personnelle portative ou de poing aux militaires qui ne
 
 remplissent pas les conditions donnant droit de propriété sur une arme, est exclue.
+
+5
+6
+
+Abrogée par le ch. I de l’O du DDPS du 18 mars 2005 (RO 2005 1479).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 18 mars 2005 (RO 2005 1479).
+
+11
+
+514.101
 Art. 49
+
+Equipement
 
 Exceptions
 
 1 Les militaires ne reçoivent aucun effet d’équipement en toute propriété et ne peu-
 
 vent en acheter:
-
-11
-
-514.101
-
-Equipement
-
 a.
 
 s’ils sont exclus du service militaire en vertu des art. 21 à 24 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire, ou de l’art. 37
-du code pénal militaire du 13 juin 19275;
+du code pénal militaire du 13 juin 19277;
 
 b.
 
@@ -815,7 +818,7 @@ s’ils sont exclus de l’armée en vertu des art. 12, 36 ou 81, ch. 2, du code
 2 Les personnes qui ont été déclarées inaptes au service, en vertu des chiffres NM
 
 IV (R), ou NM 2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902,
-2940–2970, 3060–3074, 3910, 3920 et 3930 de la Nosologia Militaris (NM)6, Documentation 59.10, ne peuvent pas devenir propriétaires d’une arme à feu personnelle.
+2940–2970, 3060–3074, 3910, 3920 et 3930 de la Nosologia Militaris (NM)8, Documentation 59.10, ne peuvent pas devenir propriétaires d’une arme à feu personnelle.
 
 Chapitre 9
 
@@ -831,16 +834,16 @@ Art. 51
 Abrogation du droit en vigueur
 
 L’ordonnance du DDPS du 31 octobre 1995 concernant l’équipement personnel
-(OEPers-DDPS)7 est abrogée.
+(OEPers-DDPS)9 est abrogée.
 Art. 52
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-5
-6
 7
+8
+9
 
 12
 

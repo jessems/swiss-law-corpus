@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/4"
 title: "Ordinanza del DDPS del 9 dicembre 2003 sull'equipaggiamento personale dei militari(OEPM-DDPS)"
 short: "OEPer-DDPS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20040101-it-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20050401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’equipaggiamento personale dei militari
 514.101
 
 (OEPM-DDPS)
-del 9 dicembre 2003 (Stato 13 gennaio 2004)
+del 9 dicembre 2003 (Stato 29 marzo 2005)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
@@ -549,7 +549,7 @@ necessari.
 mente all’attestazione di membro attivo.
 3 Per l’ottenimento di armi in prestito sono applicabili le disposizioni dell’ordinanza
 
-del DDPS dell’11 dicembre 20033 sul tiro fuori del servizio.
+del DDPS del 11 dicembre 20033 sul tiro fuori del servizio.
 Art. 38
 
 Fanfara militare ad hoc
@@ -598,7 +598,7 @@ d.
 
 la tenuta d’uscita.
 
-RS 512.31
+RS 512.311
 
 9
 
@@ -728,17 +728,14 @@ la tuta mimetica e la tenuta termica;
 
 c.
 
-il fucile d’assalto 90;
+...5
 
 d.
 
 la munizione da tasca;
 
-e.
-
-il fucile d’assalto 57 e la pistola, se non sono soddisfatte le condizioni di cui
+e.6 il fucile d’assalto e la pistola, se non sono soddisfatte le condizioni di cui
 agli articoli 11 e 12 dell’ordinanza del 5 dicembre 2003 sull’equipaggiamento personale dei militari.
-
 2 Riceve soltanto una parte degli oggetti d’equipaggiamento chi, al momento deter-
 
 minante, non ha adempiuto il totale obbligatorio di giorni di servizio. La BLEs
@@ -754,6 +751,12 @@ giorni di servizio prestati, non ricevono in proprietà.
 2 È esclusa la vendita di armi da fuoco portatili e di armi corte da fuoco a militari
 
 che non soddisfano le condizioni per la cessione in proprietà dell’arma.
+
+5
+6
+
+Abrogata dal n. I dell’O del DDPS del 18 mar. 2005 (RU 2005 1479).
+Nuovo testo giusta il n. I dell’O del DDPS del 18 mar. 2005 (RU 2005 1479).
 
 11
 
@@ -771,7 +774,7 @@ d’equipaggiamento se:
 a.
 
 sono stati esclusi dal servizio militare in virtù degli articoli 21–24 della
-legge militare del 3 febbraio 1995 o dell’articolo 37 del Codice penale militare del 13 giugno 19275;
+legge militare del 3 febbraio 1995 o dell’articolo 37 del Codice penale militare del 13 giugno 19277;
 
 b.
 
@@ -795,7 +798,7 @@ Art. 51
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 31 ottobre 19956 sull’equipaggiamento personale
+L’ordinanza del DDPS del 31 ottobre 19958 sull’equipaggiamento personale
 (OEper-DDPS) è abrogata.
 Art. 52
 
@@ -803,8 +806,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-5
-6
+7
+8
 
 12
 
