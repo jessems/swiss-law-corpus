@@ -3,59 +3,90 @@ jurisdiction: "TG"
 number: "187.511"
 title: "Übereinkunft zwischen dem evangelischen Kirchenrat des Kantons St. Gallen und dem evangelischen Kirchenrat des Kantons Thurgau betreffend Aufhebung der bisherigen kirchlichen Zuteilung der Evangelischen in den politischen Gemeinden Wil und Bronschhofen zu der Gemeinde Sirnach und Einverleibung der evangelischen Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil"
 lang: "de"
-version: "1889-07-03"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.511/versions/2051/show_as_json"
+version: "1889-06-28"
+source: "https://www.lexfind.ch/tolv/91696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18400"
-format: "lexwork"
+format: "pdf"
 ---
 
 187.511
 
-Übereinkunft zwischen dem evangelischen Kirchenrat des Kantons St. Gallen und dem evangelischen Kirchenrat des Kantons Thurgau betreffend Aufhebung der bisherigen kirchlichen Zuteilung der Evangelischen in den politischen Gemeinden Wil und Bronschhofen zu der Gemeinde Sirnach und Einverleibung der evangelischen Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil
+Übereinkunft zwischen dem evangelischen
+Kirchenrat des Kantons St. Gallen und dem
+evangelischen Kirchenrat des Kantons Thurgau
+betreffend Aufhebung der bisherigen kirchlichen
+Zuteilung der Evangelischen in den politischen
+Gemeinden Wil und Bronschhofen zu der Gemeinde
+Sirnach und Einverleibung der evangelischen
+Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil
+vom 11. / 14. Juni 1889 1)
 
-vom 14.06.1889 (Stand 03.07.1889)
+Art. 1
+Die evangelischen Einwohner der st. gallischen Gemeinden Wil und
+Bronschhofen und der thurgauischen Ortschaft Rickenbach vereinigen
+sich zu einer neu zu gründenden evangelischen Kirchgemeinde Wil.
+Art. 2
+Zu diesem Zwecke werden
+1. die laut Übereinkunft vom 16. Februar / 29. April 1870 bestehende
+Zuteilung der evangelischen Einwohner von Wil und Bronschhofen
+zu der thurgauischen Gemeinde Sirnach aufgehoben;
+2. Die evangelischen Einwohner der Ortschaft Rickenbach vom kirchlichen Verbande mit Sirnach abgelöst und in den Verband der neu zu
+gründenden Kirchgemeinde Wil aufgenommen.
+Art. 3
+Der Austritt der bisher an Sirnach Zugeteilten, sowie die Ablösung der
+bisher inkorporierten Ortschaft Rickenbach erfolgte ohne gegenseitige
+Entschädigungsansprachen irgendwelcher Art. Unter Vorbehalt von
+Artikel 6 dürfen die Austretenden zu keinerlei Lasten für die Kirchgemeinden Sirnach herbeigezogen werden und verzichten ihrerseits die
+Austretenden auf jedes Anspruchsrecht aus das Vermögen und Eigentum
+1) Vom RR des Kantons TG am 28. Juni 1889, vom RR des Kantons SG am 3. Juli
 
-###### Art. 1
+1889 genehmigt.
 
-<sup>1</sup> Die evangelischen Einwohner der st. gallischen Gemeinden Wil und Bronschhofen und der thurgauischen Ortschaft Rickenbach vereinigen sich zu einer neu zu gründenden evangelischen Kirchgemeinde Wil.
+1/2000
 
-###### Art. 2
+1
 
-<sup>1</sup> Zu diesem Zwecke werden
+187.511
 
-- 1. die laut Übereinkunft vom 16. Februar / 29. April 1870 bestehende Zuteilung der evangelischen Einwohner von Wil und Bronschhofen zu der thurgauischen Gemeinde Sirnach aufgehoben;
-- 2. Die evangelischen Einwohner der Ortschaft Rickenbach vom kirchlichen Verbande mit Sirnach abgelöst und in den Verband der neu zu gründenden Kirchgemeinde Wil aufgenommen.
+Evangelische Kirchgemeinde Wil SG - Übereinkunft
 
-###### Art. 3
+der Kirchgemeinde Sirnach sowie auf jedes Mitbenützungsrecht ihrer
+kirchlichen Institutionen.
+Art. 4
+Die Konstituierung der evangelischen Kirchgemeinde Wil vollzieht sich
+nach Massgabe der einschlägigen Bestimmungen der evangelischen
+Kirchenordnung des Kantons St. Gallen.
+2
+Mit ihrer Konstituierung tritt die evangelische Kirchgemeinde Wil mit
+allen Rechten und Pflichten, wie sie nach bestehenden Gesetzen und
+Ordnungen den evangelischen Kirchgemeinden und ihren Gliedern zukommen, in den Verband der st. gallischen evangelischen Landeskirche
+ein und sind die kirchlichen Verordnungen des Kantons St. Gallen für alle
+Glieder der Kirchgemeinde Wil, gleichviel ob sie auf st. gallischem oder
+thurgauischem Territorium wohnen, unbedingt massgebend.
+3
+In Steuersachen werden mit Rücksicht auf die Verschiedenheiten der
+Steuergesetzgebung beider Kantone für die thurgauischen Angehörigen
+der Kirchgemeinde Wil besondere Steuerregister nach Massgabe der
+Steuergesetze des Kantons St. Gallen erstellt.
+1
 
-<sup>1</sup> Der Austritt der bisher an Sirnach Zugeteilten, sowie die Ablösung der bisher inkorporierten Ortschaft Rickenbach erfolgte ohne gegenseitige Entschädigungsansprachen irgendwelcher Art. Unter Vorbehalt von Art. 6 dürfen die Austretenden zu keinerlei Lasten für die Kirchgemeinden Sirnach herbeigezogen werden und verzichten ihrerseits die Austretenden auf jedes Anspruchsrecht aus das Vermögen und Eigentum der Kirchgemeinde Sirnach sowie auf jedes Mitbenützungsrecht ihrer kirchlichen Institutionen.
+Art. 5
+Den ausser der politischen Gemeinde Wil wohnenden Angehörigen der
+evangelischen Kirchgemeinde Wil ist das Beerdigungsrecht, wo und wie
+solches für die evangelischen Bewohner der politische Gemeinde Wil zu
+Recht besteht, ebenfalls zugesichert unter Vorbehalt einer angemessenen
+Entschädigung für den Fall, dass die Errichtung eines neuen allgemeinen
+Friedhofes für die politische Gemeinde notwendig würde. Die daherige
+Entschädigung ist durch die gesamte evangelische Kirchgemeinde Wil zu
+leisten.
+Art. 6
+Die definitive Ablösung von der Kirchgemeinde Sirnach tritt in Kraft
+sobald in Wil eine neuer evangelische Kirche erstellt sein wird. Bis dahin
+hat das derzeitige Zuteilungs- und Pastorationsverhältnis fortzudauern.
+Art. 7
+Die gegenwärtige Übereinkunft ist gemäss den in den Kantonen St. Gallen
+und Thurgau gültigen Gesetzen höherer Genehmigung zu unterstellen.
 
-###### Art. 4
+2
 
-<sup>1</sup> Die Konstituierung der evangelischen Kirchgemeinde Wil vollzieht sich nach Massgabe der einschlägigen Bestimmungen der evangelischen Kirchenordnung des Kantons St. Gallen.
-
-<sup>2</sup> Mit ihrer Konstituierung tritt die evangelische Kirchgemeinde Wil mit allen Rechten und Pflichten, wie sie nach bestehenden Gesetzen und Ordnungen den evangelischen Kirchgemeinden und ihren Gliedern zukommen, in den Verband der st. gallischen evangelischen Landeskirche ein und sind die kirchlichen Verordnungen des Kantons St. Gallen für alle Glieder der Kirchgemeinde Wil, gleichviel ob sie auf st. gallischem oder thurgauischem Territorium wohnen, unbedingt massgebend.
-
-<sup>3</sup> In Steuersachen werden mit Rücksicht auf die Verschiedenheiten der Steuergesetzgebung beider Kantone für die thurgauischen Angehörigen der Kirchgemeinde Wil besondere Steuerregister nach Massgabe der Steuergesetze des Kantons St. Gallen erstellt.
-
-###### Art. 5
-
-<sup>1</sup> Den ausser der politischen Gemeinde Wil wohnenden Angehörigen der evangelischen Kirchgemeinde Wil ist das Beerdigungsrecht, wo und wie solches für die evangelischen Bewohner der politische Gemeinde Wil zu Recht besteht, ebenfalls zugesichert unter Vorbehalt einer angemessenen Entschädigung für den Fall, dass die Errichtung eines neuen allgemeinen Friedhofes für die politische Gemeinde notwendig würde. Die daherige Entschädigung ist durch die gesamte evangelische Kirchgemeinde Wil zu leisten.
-
-###### Art. 6
-
-<sup>1</sup> Die definitive Ablösung von der Kirchgemeinde Sirnach tritt in Kraft[^1] sobald in Wil eine neuer evangelische Kirche erstellt sein wird. Bis dahin hat das derzeitige Zuteilungs- und Pastorationsverhältnis fortzudauern.
-
-###### Art. 7
-
-<sup>1</sup> Die gegenwärtige Übereinkunft ist gemäss den in den Kantonen St. Gallen und Thurgau gültigen Gesetzen höherer Genehmigung zu unterstellen.
-
--
-
-# Änderungstabelle - Nach Paragraph
-
-| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
-|---|---|---|---|---|
-| Erlass | 14.06.1889 | 03.07.1889 | Erstfassung | - |
-
-[^1]: Vom RR des Kantons TG am 28. Juni 1889, vom RR des Kantons SG am 3. Juli 1889 genehmigt.
+1/2000
