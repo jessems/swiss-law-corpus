@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040801-fr-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20041101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 10 août 2004)
+du 2 décembre 2003 (Etat le 9 novembre 2004)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -177,7 +177,8 @@ domestique, lapins
 domestiques
 
 Mise à jour selon le ch. I des O de l’OFAG du 1er juin 2004 (RO 2004 2977),
-du 1er juillet 2004 (RO 2004 3533) et du 29 juillet 2004 (RO 2004 3647).
+du 1er juillet 2004 (RO 2004 3533), du 29 juillet 2004 (RO 2004 3647) et du 29 oct. 2004
+(RO 2004 4547).
 
 916.511
 
@@ -360,6 +361,23 @@ domestique
 
 hormones
 
+Islande
+
+Regulations:
+539/2000;
+340/2001;
+509/2004
+
+bovins, chevaux,
+moutons, chèvres,
+porcs, volaille
+domestique, lapins
+domestiques, gibier
+d’élevage à onglons
+
+hormones et
+SPAM
+
 Israël
 
 Control of goods and services
@@ -402,10 +420,6 @@ domestiques, chèvres
 
 hormones
 
-Paraguay
-
-Decree No 19.268/06/66
-
 bovins, chevaux,
 moutons, chèvres,
 porcs, volaille
@@ -414,6 +428,25 @@ domestiques, gibier
 d’élevage à onglons
 
 hormones
+
+Paraguay
+
+4
+
+Decree No 19.268/06/66
+
+916.511
+
+Pays exemptés de la déclaration obligatoire
+
+Pays
+
+Base légale
+
+Catégorie animale
+
+Interdiction
+équivalente pour
 
 Roumanie
 
@@ -436,6 +469,13 @@ Thaïlande
 Notification of the Ministry of
 Agriculture 2539 (A.D. 1996)
 
+SPAM
+
+Uruguay
+
+Decree 915/988
+Decree 328/93
+
 chevaux, moutons,
 chèvres, dindes à
 l’engrais, pintades,
@@ -443,30 +483,9 @@ oies, pigeons, cailles
 d’élevage, lapins
 domestiques, gibier
 d’élevage à onglons
-
-SPAM
-
-4
-
-916.511
-
-Pays exemptés de la déclaration obligatoire
-
-Pays
-
-Base légale
-
-Catégorie animale
-
-Interdiction
-équivalente pour
-
-Uruguay
-
-Decree 915/988
-Decree 328/93
-
 chevaux
+
+Zimbabwe
 
 hormones
 et SPAM
@@ -489,8 +508,6 @@ bovins, moutons,
 chèvres, volaille
 domestique
 
-Zimbabwe
-
 hormones
 
 5
@@ -499,7 +516,7 @@ hormones
 
 Agriculture
 
-Annexe 2
+Annexe 23
 (art. 3)
 Pays
 
@@ -510,18 +527,29 @@ Catégorie animale
 Allemagne
 Autriche
 Belgique
+Chypre
 Danemark
 Espagne
+Estonie
 Finlande
 France
 Grèce
+Hongrie
 Irlande
 Italie
+Lettonie
+Lituanie
 Luxembourg
+Malte
 Pays-Bas
+Pologne
 Portugal
 Royaume-Uni
+Slovaquie
+Slovénie
 Suède
+République
+tchèque
 
 Règlement (CEE) n° 2092/91
 du Conseil, du 24 juin 1991,
@@ -539,7 +567,11 @@ batteries
 issues de la production
 biologique
 
+3
+
 6
 
 Interdiction
 équivalente pour
+
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 29 oct. 2004 (RO 2004 4547).
