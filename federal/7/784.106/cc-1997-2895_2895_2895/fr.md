@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895"
 title: "Ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications (ORDT)"
 short: "ORDT"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20010101-fr-pdf-a.pdf"
+version: "2001-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20011115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20011115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les redevances dans le domaine des télécommunications
 (ORDT)
-du 6 octobre 1997 (Etat le 28 décembre 2000)
+du 6 octobre 1997 (Etat le 27 novembre 2001)
 
 Le Conseil fédéral suisse,
 vu les articles 39, 4e alinéa, 41, 1er alinéa, 56, 4e alinéa, et 62 de la loi du 30 avril
@@ -29,8 +29,9 @@ La présente ordonnance règle la perception des redevances de concession et des
 émoluments relevant du droit des télécommunications, ainsi que le montant des redevances de concession.
 2
 
-Les dispositions particulières de la loi du 30 avril 1997 sur les télécommunications2 et de l’ordonnance du 6 octobre 1997 sur les services de télécommunication3
-relatives aux redevances de concession en cas de mise aux enchères d’une concession de radiocommunication sont réservées.
+Les dispositions particulières de la loi du 30 avril 1997 sur les télécommunications
+et de l’ordonnance du 31 octobre 2001 sur les services de télécommunication2 relatives aux redevances de concession de services de télécommunication et aux redevances de concession en cas de mise aux enchères d’une concession de radiocommunication sont réservées.3
+
 3
 
 Le montant des émoluments est fixé par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (département).
@@ -44,29 +45,31 @@ Perception
 
 L’Office fédéral de la communication (office) perçoit les émoluments et les redevances de concession périodiques à l’avance et sur une base annuelle.
 2
+
 Lorsque les redevances de concession et les émoluments sont calculés sur la base
 des indications fournies par le concessionnaire, ils peuvent être perçus annuellement
 et rétroactivement. Le concessionnaire fournit les indications requises à l’office dans
 les 30 jours qui suivent l’expiration de la période de perception des redevances.
-3
-
-Le délai de paiement est de 30 jours après réception de la facture.
 
 RO 1997 2895
 1
 RS 784.10
 2
-RS 784.10
-3
 RS 784.101.1
+3
+Nouvelle teneur selon l’art. 84 de l’O du 31 oct. 2001 sur les services de
+télécommunication (RS 784.101.1).
 
 1
 
 784.106
-
-Art. 3
+3
 
 Télécommunications
+
+Le délai de paiement est de 30 jours après réception de la facture.
+
+Art. 3
 
 Indications non fournies par le concessionnaire
 
@@ -270,7 +273,8 @@ a.
 
 Coefficient de largeur de bande:
 Lorsque la largeur de bande haute fréquence attribuée est un multiple de
-25 kHz (pour les installations à plusieurs canaux, la somme de tous les canaux correspond à la largeur de bande haute fréquence attribuée), le coeffi-
+25 kHz (pour les installations à plusieurs canaux, la somme de tous les canaux correspond à la largeur de bande haute fréquence attribuée), le coefficient de largeur de bande à introduire dans la formule de l’al. 1 est établi sur
+la base du tableau ci-dessous:
 
 8
 
@@ -282,11 +286,6 @@ Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv.
 784.106
 
 Redevances
-
-cient de largeur de bande à introduire dans la formule de l’al. 1 est établi sur
-la base du tableau ci-dessous:
-
-b.
 
 Multiple de la largeur de bande haute
 fréquence de 25 kHz
@@ -342,6 +341,8 @@ Si la largeur de bande de la liaison entre le terminal d’abonné et le satelli
 ou entre le satellite et le terminal d’abonné n’est pas symétrique, la largeur
 de bande la plus grande constitue la base du calcul du coefficient de largeur
 de bande.
+b.
+
 Coefficient de gamme de fréquences:
 Le coefficient de bande de fréquences à introduire dans la formule de
 l’alinéa 1er est établi d’après le tableau ci-dessous selon la bande de fréquences utilisée par le réseau de satellites:
@@ -539,7 +540,10 @@ b.
 
 sur la bande de 26 GHz: 0,3;
 
-Abrogés par le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
+c.
+
+sur les bandes de plus de 26 GHz: 0,2.
+Abrogés par le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
 (RO 1999 381).
 Introduit par le ch. I de l’O du 5 mai 1999 (RO 1999 1695).
@@ -548,15 +552,9 @@ Introduit par le ch. I de l’O du 5 mai 1999 (RO 1999 1695).
 
 784.106
 
-c.
-
 Télécommunications
 
-sur les bandes de plus de 26 GHz: 0,2.
-
-3 Le coefficient de largeur de bande correspond à la largeur de bande attribuée, divi-
-
-sée par 25 kHz, arrondie au nombre entier supérieur.
+3 Le coefficient de largeur de bande correspond à la largeur de bande attribuée, divisée par 25 kHz, arrondie au nombre entier supérieur.
 4 Le coefficient de territoire pour les concessions nationales est 42 000. Pour les
 concessions régionales, il correspond au produit du coefficient de superficie et du
 coefficient d’attraction:
@@ -817,11 +815,12 @@ Genres de trafic
 
 Lorsque, pour une liaison radioélectrique, l’installation de radiocommunication utilise la même fréquence pour l’émission et la réception, le concessionnaire acquitte
 les redevances prévues à l’article 16 pour l’exploitation en simplex.
+
 14
 15
 
-Nouvelle teneur selon le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
-Nouvelle teneur selon le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 
 9
 
@@ -840,7 +839,6 @@ Trafic local et trafic interurbain
 
 Les redevances prévues à l’article 16 pour les trafics local et interurbain se différencient en fonction de la puissance apparente rayonnée (PAR) de l’émetteur, de la
 manière suivante:
-
 Trafic local
 Trafic interurbain
 
@@ -857,10 +855,10 @@ PAR de plus de 0,25
 PAR de plus de 25 watts
 
 2
-
 Pour une installation de radiocommunication ayant une PAR inférieure ou égale à
 0,25 watt, le concessionnaire acquitte la moitié du montant des redevances dues
 pour le trafic local.
+
 Art. 18a16
 
 Liaisons fixes par satellite (FSS)
@@ -886,6 +884,7 @@ Installations de recherche de personnes
 Pour les concessions de radiocommunication à usage professionnel servant à utiliser
 des fréquences au moyen d’installations de recherche de personnes, la redevance
 mensuelle est la suivante:
+
 16
 17
 18
@@ -894,9 +893,9 @@ mensuelle est la suivante:
 10
 
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
-Introduit par le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 Nouvelle teneur du titre selon le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
-Nouvelle teneur selon le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 
 784.106
 
@@ -967,7 +966,7 @@ ration, des cantons et des communes sont exonérés des redevances de concession
 21
 
 Abrogé par le ch. I de l’O du 5 avril 2000 (RO 2000 1097).
-Nouvelle teneur selon le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).
 
 11
 
@@ -994,7 +993,7 @@ Les entreprises de transports publics sont exonérées des redevances de concess
 relèvent de la loi du 18 juin 1993 sur le transport de voyageurs et les entreprises de
 transport par routes22 et qui, au bénéfice d’une autorisation cantonale ou fédérale,
 transportent des personnes, ainsi que les entreprises de transport aérien qui sont au
-bénéfice d’une autorisation d'exploitation selon l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation23.24
+bénéfice d’une autorisation d’exploitation selon l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation23.24
 Art. 28
 
 Représentations diplomatiques
@@ -1029,4 +1028,4 @@ La présente ordonnance entre en vigueur le 1er janvier 1998.
 
 RS 744.10
 RS 748.0
-Nouvelle teneur selon le ch. I de l'O du 4 déc. 2000 (RO 2000 3030).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3030).

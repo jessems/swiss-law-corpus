@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895"
 title: "Verordnung vom 6. Oktober 1997 über Gebühren im Fernmeldebereich (GFV)"
 short: "GFV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20010101-de-pdf-a.pdf"
+version: "2001-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20011115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20011115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.106
 
 (GFV)
-vom 6. Oktober 1997 (Stand am 28. Dezember 2000)
+vom 6. Oktober 1997 (Stand am 27. November 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 39 Absatz 4, 41 Absatz 1, 56 Absatz 4 und Artikel 62 des
@@ -32,9 +32,8 @@ Diese Verordnung regelt die Erhebung der Konzessions- und der Verwaltungsgebühr
 2
 
 Vorbehalten bleiben die besonderen Bestimmungen des Fernmeldegesetzes vom
-30. April 19972 und der Verordnung vom 6. Oktober 19973 über Fernmeldedienste
-über die Konzessionsgebühren bei Versteigerung einer Funkkonzession.
-
+30. April 1997 und der Verordnung vom 31. Oktober 20012 über Fernmeldedienste
+über die Konzessionsgebühren für Fernmeldedienste und über die Konzessionsgebühren bei Versteigerung einer Funkkonzession.3
 3
 
 Die Höhe der Verwaltungsgebühren wird vom Eidgenössischen Departement für
@@ -62,9 +61,9 @@ AS 1997 2895
 1
 SR 784.10
 2
-SR 784.10
-3
 SR 784.101.1
+3
+Fassung gemäss Art. 84 der V über Fernmeldedienste vom 31. Okt. 2001 (SR 784.101.1).
 
 1
 
@@ -286,15 +285,14 @@ Frequenzklassenfaktor
 2 Für einen mobilen Satellitendienst beträgt der Einheitsansatz jährlich 1500 Fran-
 
 ken.
-
 7
 8
 
 4
 
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1998 (AS 1999
-381).
+Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1998
+(AS 1999 381).
 
 784.106
 
@@ -306,9 +304,6 @@ a.
 
 Bandbreitefaktor:
 Für ein Vielfaches der zugeteilten Hochfrequenzbandbreite (bei Mehrkanalanlagen entspricht die Summe der einzelnen Kanäle der zugeteilten Hochfrequenzbandbreite) von 25 kHz ist der Bandbreitefaktor aus folgender Tabelle in die Formel nach Absatz 1 einzusetzen:
-
-b.
-
 Vielfaches der 25-kHz-Hochfrequenzbandbreite
 
 Faktor
@@ -357,9 +352,10 @@ Mehr als 125 000fach
 18,8
 22,4
 
-Bei nicht symmetrischen Bandbreiten zwischen der Verbindung vom Teilnehmerendgerät zum Satelliten bzw. vom Satelliten zum Teilnehmerendgerät
-wird die grössere Bandbreite zur Berechnung des Bandbreitefaktors zu
-Grunde gelegt.
+Bei nicht symmetrischen Bandbreiten zwischen der Verbindung vom Teilnehmerendgerät zum Satelliten bzw. vom Satelliten zum Teilnehmerendgerät wird
+die grössere Bandbreite zur Berechnung des Bandbreitefaktors zu Grunde gelegt.
+b.
+
 Frequenzbereichsfaktor:
 Je nach Frequenzband, in welchem das Satellitennetz betrieben wird, ist
 nach folgender Tabelle der Frequenzbandfaktor in die Formel in Absatz 1
@@ -421,10 +417,12 @@ Frequenzklasse 3
 5
 
 Solange die Bandbreite einem Satelliten-Netz zugeteilt ist, kommt die Frequenzklasse 1 zur Anwendung.
-Wird die Bandbreite zwei Satelliten-Netzen zugeteilt, kommt die Frequenzklasse 2 zur Anwendung.
+Wird die Bandbreite zwei Satelliten-Netzen zugeteilt, kommt die Frequenzklasse 2
+zur Anwendung.
 Wird die Bandbreite drei und mehr Satelliten-Netzen zugeteilt, mit anderen
 terrestrischen Funknutzungen genutzt oder ist die Frequenzzuweisung im
-Internationalen Radioreglement auf sekundärer Basis, kommt die Frequenzklasse 3 zur Anwendung.
+Internationalen Radioreglement auf sekundärer Basis, kommt die Frequenzklasse 3
+zur Anwendung.
 Art. 11b9
 
 Kurzwellenfunkdienste
@@ -564,8 +562,8 @@ Loop, WLL) auf Exklusivfrequenzen wird jährlich eine Konzessionsgebühr erhoben
 
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
 Aufgehoben durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999
-381).
+Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
+(AS 1999 381).
 Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1695).
 
 7
