@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Bundesgesetz vom 18. Dezember 1998 über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG)"
 short: "FMedG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20010101-de-pdf-a.pdf"
+version: "2003-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20031004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20031004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.90
 
 (Fortpflanzungsmedizingesetz, FMedG)
-vom 18. Dezember 1998 (Stand am 28. Dezember 2000)
+vom 18. Dezember 1998 (Stand am 14. Oktober 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24novies Absätze 1 und 2, 64 und 64bis der
@@ -83,7 +83,8 @@ Nachkommen vererbt werden kann;
 
 g.
 
-Imprägnation: das Bewirken des Eindringens einer Samenzelle in das Plasma der Eizelle, namentlich durch Insemination, Gametentransfer oder Invitro-Fertilisation;
+Imprägnation: das Bewirken des Eindringens einer Samenzelle in das Plasma der Eizelle, namentlich durch Insemination, Gametentransfer oder
+In-vitro-Fertilisation;
 
 h.
 
@@ -91,7 +92,8 @@ imprägnierte Eizelle: die befruchtete Eizelle vor der Kernverschmelzung;
 
 i.
 
-Embryo: die Frucht von der Kernverschmelzung bis zum Abschluss der Organentwicklung;
+Embryo: die Frucht von der Kernverschmelzung bis zum Abschluss der
+Organentwicklung;
 
 j.
 
@@ -110,8 +112,9 @@ Klonen: die künstliche Erzeugung genetisch identischer Wesen;
 m. Chimärenbildung: die Vereinigung totipotenter Zellen aus zwei oder mehreren genetisch unterschiedlichen Embryonen zu einem Zellverband. Totipotent sind embryonale Zellen, welche die Fähigkeit haben, sich zu jeder spezialisierten Zelle zu entwickeln;
 n.
 
-Hybridbildung: das Bewirken des Eindringens einer nichtmenschlichen Samenzelle in eine menschliche Eizelle oder einer menschlichen Samenzelle in
-eine nichtmenschliche Eizelle.
+Hybridbildung: das Bewirken des Eindringens einer nichtmenschlichen
+Samenzelle in eine menschliche Eizelle oder einer menschlichen Samenzelle
+in eine nichtmenschliche Eizelle.
 
 2. Kapitel: Verfahren der medizinisch unterstützten Fortpflanzung
 1. Abschnitt: Grundsätze
@@ -168,7 +171,8 @@ b.
 die Gefahr, dass eine schwere, unheilbare Krankheit auf die Nachkommen
 übertragen wird, anders nicht abgewendet werden kann.
 
-2 Durch die Auswahl von Keimzellen dürfen das Geschlecht oder andere Eigenschaften des zu zeugenden Kindes nur beeinflusst werden, wenn die Gefahr, dass eine schwere, unheilbare Krankheit auf die Nachkommen übertragen wird, anders
+2 Durch die Auswahl von Keimzellen dürfen das Geschlecht oder andere Eigenschaften des zu zeugenden Kindes nur beeinflusst werden, wenn die Gefahr, dass
+eine schwere, unheilbare Krankheit auf die Nachkommen übertragen wird, anders
 nicht abgewendet werden kann. Vorbehalten bleibt Artikel 22 Absatz 4.
 3 Das Ablösen einer oder mehrerer Zellen von einem Embryo in vitro und deren
 Untersuchung sind verboten.
@@ -390,7 +394,6 @@ Konservierung von Keimzellen
 
 Keimzellen dürfen nur mit schriftlicher Einwilligung der Person, von der sie
 stammen, und während höchstens fünf Jahren konserviert werden.
-
 2 Eine längere Konservierungsdauer kann vereinbart werden mit Personen, die im
 Hinblick auf die Erzeugung eigener Nachkommen ihre Keimzellen konservieren lassen, weil eine ärztliche Behandlung, der sie sich unterziehen, oder eine Tätigkeit, die
 sie ausüben, zur Unfruchtbarkeit oder zu einer Schädigung des Erbgutes führen
@@ -429,6 +432,7 @@ Entwicklung von Embryonen
 bryonen entwickelt werden, als innerhalb eines Zyklus für die Herbeiführung einer
 Schwangerschaft erforderlich sind; es dürfen jedoch höchstens drei sein.
 2 Der Embryo darf ausserhalb des Körpers der Frau nur so weit entwickelt werden,
+
 als für die Einnistung in der Gebärmutter unerlässlich ist.
 3 Das Konservieren von Embryonen ist verboten.
 
@@ -518,9 +522,9 @@ Art. 24
 
 Dokumentationspflicht
 
-1 Wer gespendete Samenzellen entgegennimmt oder verwendet, muss die Spende auf
+1 Wer gespendete Samenzellen entgegennimmt oder verwendet, muss die Spende
 
-zuverlässige Weise dokumentieren.
+auf zuverlässige Weise dokumentieren.
 2 Über den Spender sind insbesondere folgende Daten festzuhalten:
 
 a.
@@ -559,8 +563,8 @@ Art. 25
 1 Die behandelnde Ärztin oder der behandelnde Arzt muss die Daten nach Artikel 24
 
 unverzüglich nach der Geburt des Kindes dem Eidgenössischen Amt für das Zivilstandswesen (Amt) übermitteln.
-2 Ist der Ärztin oder dem Arzt eine Geburt nicht bekannt geworden, so sind die Daten unverzüglich nach dem errechneten Geburtstermin zu übermitteln, es sei denn,
-es stehe fest, dass die Behandlung nicht zum Erfolg geführt hat.
+2 Ist der Ärztin oder dem Arzt eine Geburt nicht bekannt geworden, so sind die Daten unverzüglich nach dem errechneten Geburtstermin zu übermitteln, es sei denn, es
+stehe fest, dass die Behandlung nicht zum Erfolg geführt hat.
 3 Der Bundesrat erlässt die erforderlichen Datenschutzbestimmungen.
 
 Art. 26
@@ -595,9 +599,9 @@ Abs. 2) verlangen, wenn es ein schutzwürdiges Interesse daran hat.
 den Spender. Lehnt dieser den persönlichen Kontakt ab, so ist das Kind zu informieren und auf die Persönlichkeitsrechte des Spenders und den Anspruch seiner Familie
 auf Schutz hinzuweisen. Beharrt das Kind nach Absatz 1 auf Auskunft, so wird ihm
 diese erteilt.
-4 Der Bundesrat kann die Behandlung von Auskunftsgesuchen einer eidgenössi-
+4 Der Bundesrat kann die Behandlung von Auskunftsgesuchen einer eidgenössischen
 
-schen Fachkommission übertragen.
+Fachkommission übertragen.
 5 Entscheide des Amtes oder der Fachkommission unterliegen der Beschwerde an
 
 die Eidgenössische Datenschutzkommission und letztinstanzlich der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
@@ -646,8 +650,10 @@ Missbräuchliche Gewinnung von Embryonen
 
 anderen Zweck als der Herbeiführung einer Schwangerschaft zu verwenden oder
 verwenden zu lassen, wird mit Gefängnis bestraft.
-2 Ebenso wird bestraft, wer eine imprägnierte Eizelle in der Absicht konserviert, diese zu einem anderen Zweck als der Herbeiführung einer Schwangerschaft zu verwenden oder verwenden zu lassen.
+2 Ebenso wird bestraft, wer eine imprägnierte Eizelle in der Absicht konserviert,
 
+diese zu einem anderen Zweck als der Herbeiführung einer Schwangerschaft zu
+verwenden oder verwenden zu lassen.
 Art. 30
 
 Entwicklung von Embryonen ausserhalb des Körpers der Frau
@@ -678,8 +684,8 @@ bewirkt, das einem Embryo oder einem Fötus entnommen worden ist, wird mit Gefä
 
 lich veräussert oder erwirbt, wird mit Gefängnis oder mit Busse bestraft.
 3 Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Gefängnis und
-
 Busse bis 100 000 Franken.
+
 Art. 33
 
 Unzulässige Auswahl von Keimzellen
@@ -687,12 +693,13 @@ Unzulässige Auswahl von Keimzellen
 Wer bei einem Fortpflanzungsverfahren die Keimzellen nach dem Geschlecht oder
 auf Grund einer genetischen Untersuchung auswählt, ohne dass damit die Übertragung einer schweren, unheilbaren Krankheit auf die Nachkommen verhindert werden soll, wird mit Gefängnis oder mit Busse bestraft.
 Art. 34
-1
 
 Handeln ohne Einwilligung oder Bewilligung
 
-Wer ein Fortpflanzungsverfahren ohne Einwilligung der Person, von der die
-Keimzellen stammen, oder des zu behandelnden Paares anwendet, wird mit Gefängnis oder mit Busse bestraft.
+1 Wer ein Fortpflanzungsverfahren ohne Einwilligung der Person, von der die Keim-
+
+zellen stammen, oder des zu behandelnden Paares anwendet, wird mit Gefängnis
+oder mit Busse bestraft.
 
 10
 
@@ -824,9 +831,13 @@ Aufbewahrung von Embryonen
 1 Wer beim Inkrafttreten dieses Gesetzes Embryonen aufbewahrt, muss dies inner-
 
 halb von drei Monaten der Bewilligungsbehörde melden. Artikel 11 ist anwendbar.
-2 Die Embryonen dürfen nach Inkrafttreten dieses Gesetzes während höchstens drei
+2 Die
 
-Jahren aufbewahrt werden.
+Embryonen dürfen zum Zweck der Fortpflanzung höchstens bis zum
+31. Dezember 2005 aufbewahrt werden. Werden Embryonen nicht mehr zu diesem
+Zweck verwendet oder läuft diese Frist ab, so dürfen sie nach Aufklärung und mit
+schriftlicher Einwilligung des betroffenen Paares zu Forschungszwecken bis zum
+31. Dezember 2008 aufbewahrt und, wenn die entsprechende Gesetzgebung in Kraft
 
 6
 
@@ -836,9 +847,10 @@ SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Fortpflanzungsmedizingesetz
 
-Art. 43
-
 814.90
+
+tritt, nach deren Bestimmungen verwendet werden. Das betroffene Paar kann verlangen, dass es vor der Verwendung eines Embryos zu Forschungszwecken nochmals um seine Einwilligung angefragt wird.7
+Art. 43
 
 Kindesverhältnis
 
@@ -849,10 +861,13 @@ Art. 44
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20017
+Datum des Inkrafttretens: 1. Januar 20018
 
 7
+8
 
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008
+(AS 2003 3681; BBl 2003 1163).
 BRB vom 4. Dez. 2000 (AS 2000 3067)
 
 13
