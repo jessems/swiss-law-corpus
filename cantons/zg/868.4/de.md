@@ -1,0 +1,55 @@
+---
+jurisdiction: "ZG"
+number: "868.4"
+title: "Kantonsratsbeschluss betreffend Aufhebung des Gesetzes über die Ausrichtung von Kantonsbeiträgen an Altersbauten"
+lang: "de"
+version: "1998-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/868.4/versions/2910/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20017"
+format: "lexwork"
+---
+
+868.4
+
+Kantonsratsbeschluss betreffend Aufhebung des Gesetzes über die Ausrichtung von Kantonsbeiträgen an Altersbauten
+
+Vom 30. Oktober 1997 (Stand 1. Januar 1998)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+
+beschliesst:
+
+###### § 1 Aufhebung
+
+<sup>1</sup> Das Gesetz über die Ausrichtung von Kantonsbeiträgen an Altersbauten vom 31. Mai 1990[^2] wird aufgehoben.
+
+###### § 2 Übergangsbestimmung
+
+<sup>1</sup> Auf Bauvorhaben, für welche das vollständige Gesuch um Projektgenehmigung und Beitragszusicherung vor Inkrafttreten dieses Beschlusses vorliegt, bleiben die bisherigen Bestimmungen anwendbar.
+
+<sup>2</sup> Der Bürgergemeinde Menzingen wird zur Einreichung eines vollständigen Gesuchs um Projektgenehmigung und Beitragszusicherung für einen Um- und Ausbau des Altersheims Neudorf einerseits und den Erwerb und Umbau des Ostflügels des Altersheims Carmel andererseits eine Frist bis zum 31. Dezember 1999 eingeräumt.
+
+<sup>3</sup> Der Anspruch auf Kantonsbeiträge verwirkt, wenn mit den Bauarbeiten nicht innerhalb eines Jahres seit Projektgenehmigung und Beitragszusicherung begonnen wird.
+
+###### § 3 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung am 1. Januar 1998 in Kraft.
+
+GS 25, 741
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.10.1997 | 01.01.1998 | Erlass | Erstfassung | GS 25, 741 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.10.1997 | 01.01.1998 | Erstfassung | GS 25, 741 |
+
+[^1]: BGS 111.1
+[^2]: GS 23, 565
