@@ -4,8 +4,8 @@ sr: "221.411.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090"
 title: "Verordnung vom 3. Dezember 1954 über die Gebühren für das Handelsregister"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20040701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 221.411.1
 
-vom 3. Dezember 1954 (Stand am 1. Juni 2004)
+vom 3. Dezember 1954 (Stand am 14. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 in Ausführung der Artikel 929 und 936 des Obligationenrechts (OR)2,
@@ -463,7 +463,7 @@ für die Abweisung einer Anmeldung, wenn sie schriftlich und
 unter Angabe der Gründe und des Rechtsmittels erfolgt, 50–
 500 Franken;
 
-4. 22 für juristische Auskünfte, Stellungnahmen und Gutachten
+4.22 für juristische Auskünfte, Stellungnahmen und Gutachten
 sowie für die Vorprüfung von Eintragungsbelegen eine Gebühr
 von 100–250 Franken je aufgewendete Stunde;
 
@@ -653,13 +653,18 @@ Handelsregister eingetragen ist oder nicht, 10–20 Franken;
 
 5.36 für juristische Auskünfte, Stellungnahmen und Gutachten
 sowie für die Vorprüfung von Eintragungsbelegen eine Gebühr
-von 100–250 Franken je aufgewendete Stunde.
+von 100–250 Franken je aufgewendete Stunde;
+6.37 für das erstmalige Zurverfügungstellen des gesamten Datenbestandes des Zentralregisters 10 000 Franken;
+7.38 für den Weiterbezug des gesamten Datenbestandes des Zentralregisters 2 000 Franken pro Jahr.
 2 Die Gebühr nach Absatz 1 Ziffer 5 erhöht sich um 50 Prozent, sofern
 
-das Amt die Anfrage dringlich erledigt.37
+das Amt die Anfrage dringlich erledigt.39
+3 Die Gebühren nach Absatz 1 Ziffern 6 und 7 können ermässigt oder
+
+erlassen werden, sofern dafür wichtige Gründe vorliegen.40
 
 V. Befreiung von der Gebührenpflicht
-Art. 1638
+Art. 1641
 Befreiung von
 der Gebührenpflicht
 a. Widerruf der
@@ -671,11 +676,7 @@ der Veröffentlichung widerrufen, so ermässigt sich die Gebühr um ein
 Viertel.
 2 Erfolgt der Widerruf vor der Eintragung, aber nach der Prüfung der
 
-Eintragungsbelege, so findet Artikel 9 Ziffer 4 sinngemäss Anwendung.39
-Art. 1740
-b. Eintragungen
-von Amtes
-wegen
+Eintragungsbelege, so findet Artikel 9 Ziffer 4 sinngemäss Anwendung.42
 
 35
 36
@@ -688,36 +689,43 @@ wegen
 
 10
 
-Eintragungen von Amtes wegen erfolgen gebührenfrei mit Ausnahme
-derjenigen, die nach den Artikeln 57, 58, 60, 86, 88bis 41 und 104
-HRegV42 vorgenommen werden.
-
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1998 2233).
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1998 2233).
+Eingefügt durch Anhang Ziff. II 2 der Publikationsverordnung vom 17. Nov. 2004,
+in Kraft seit 1. Jan. 2005 (SR 170.512.1).
+Eingefügt durch Anhang Ziff. II 2 der Publikationsverordnung vom 17. Nov. 2004,
+in Kraft seit 1. Jan. 2005 (SR 170.512.1).
 Eingefügt durch Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1998 2233).
+Eingefügt durch Anhang Ziff. II 2 der Publikationsverordnung vom 17. Nov. 2004,
+in Kraft seit 1. Jan. 2005 (SR 170.512.1).
 Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
 Eingefügt durch Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
 (AS 1974 191).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-Heute: Art. 88a
-SR 221.411
 
 Gebühren für das Handelsregister
 
 221.411.1
 
-Art. 1843
+Art. 1743
+b. Eintragungen
+von Amtes
+wegen
+
+Eintragungen von Amtes wegen erfolgen gebührenfrei mit Ausnahme
+derjenigen, die nach den Artikeln 57, 58, 60, 86, 88bis 44 und 104
+HRegV45 vorgenommen werden.
+Art. 1846
+
 c. Auskünfte an
 Behörden
 
 Behörden und weitere Stellen mit amtlichem Charakter sind von der
 Bezahlung der in den Artikeln 9 Ziffer 7 und 15 Ziffer 4 erwähnten
 Gebühren befreit.
-Art. 1944
+Art. 1947
 
 d. Herabsetzung
 von Gebühren
@@ -736,7 +744,7 @@ erlassen noch ermässigt werden.
 2 Ist der Schuldner mittellos, ohne bekannte Adresse oder im Ausland,
 
 so kann nach Verständigung mit dem Eidgenössischen Amt für das
-Handelsregister die Gebühr als uneinbringlich abgeschrieben werden.45
+Handelsregister die Gebühr als uneinbringlich abgeschrieben werden.48
 3 Auf
 
 Verlangen des Handelsregisteramtes sind die Behörden des
@@ -749,21 +757,17 @@ Kostentragung
 und Vollwer eine Anmeldung einreicht oder eine Amtshandlung verlangt, hafstreckung
 a. Kostentragung tet persönlich für die Bezahlung der Gebühren und Auslagen. Mehrere
 
-Personen haften solidarisch. Ebenso haftet solidarisch die Firma, für
-die die Eintragung befugterweise nachgesucht oder von Amtes wegen
-angeordnet worden ist.
-2 Die Kosten für die Abweisung einer Anmeldung tragen die Anmel-
-
-denden; mit ihnen haftet solidarisch die Firma, die die Anmeldung
-veranlasst hat.
-3 Die Gebühren sind im voraus zu entrichten. Eintragungen und Amts-
-
-handlungen, die nur auf Antrag vorzunehmen sind, können verweigert
-werden, solange der Vorschuss nicht geleistet ist.
 43
 44
 45
+46
+47
+48
 
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Heute: Art. 88a
+SR 221.411
 Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
 (AS 1974 191).
 Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
@@ -776,30 +780,56 @@ Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+Personen haften solidarisch. Ebenso haftet solidarisch die Firma, für
+die die Eintragung befugterweise nachgesucht oder von Amtes wegen
+angeordnet worden ist.
+2 Die Kosten für die Abweisung einer Anmeldung tragen die Anmel-
+
+denden; mit ihnen haftet solidarisch die Firma, die die Anmeldung
+veranlasst hat.
+3 Die Gebühren sind im voraus zu entrichten. Eintragungen und Amts-
+
+handlungen, die nur auf Antrag vorzunehmen sind, können verweigert
+werden, solange der Vorschuss nicht geleistet ist.
 Art. 22
 b. Vollstreckung
 
 Rechtskräftige Entscheide und Verfügungen der kantonalen Handelsregisterämter und Aufsichtsbehörden sowie des Eidgenössischen
 Amtes für das Handelsregister betreffend Zahlung von Gebühren oder
 Ordnungsbussen sowie Rückerstattung von Auslagen und Kosten sind
-in der ganzen Schweiz vollstreckbaren Gerichtsurteilen nach Artikel 80 des Schuldbetreibungs- und Konkursgesetzes46 gleichgestellt.
+in der ganzen Schweiz vollstreckbaren Gerichtsurteilen nach Artikel 80 des Schuldbetreibungs- und Konkursgesetzes49 gleichgestellt.
 
 VII. Verteilung der Gebühren zwischen Bund
 und Kantonen
-Art. 2347
+Art. 2350
 1 Die Gebühren für die Handelsregistereintragungen, die nach eidge-
 
 nössischer oder kantonaler Vorschrift im Schweizerischen Handelsamtsblatt ganz oder teilweise veröffentlicht werden, fallen zu 20 Prozent der Eidgenossenschaft und zu 80 Prozent dem Kanton zu, der die
-Eintragung vollzogen hat. Die gleiche Regelung gilt auch für Eintragungen nach Artikel 5 Ziffer 14, die nicht der Publikationspflicht unterliegen.
+Eintragung vollzogen hat. Die gleiche Regelung gilt auch für Eintragungen nach Artikel 5 Ziffer 14, die nicht der Publikationspflicht
+unterliegen.
 2 Der Kanton erhält 85 Prozent der Gebühren, wenn alle Tagebuchein-
 
-tragungen dem Eidgenössischen Amt für das Handelsregister elektronisch so übermittelt werden (Art. 114 Abs. 1 HRegV48), dass es sie
+tragungen dem Eidgenössischen Amt für das Handelsregister elektronisch so übermittelt werden (Art. 114 Abs. 1 HRegV51), dass es sie
 elektronisch weiterverarbeiten kann. Das betreffende Register muss
 zudem vollständig auf elektronischen Datenträgern erfasst sein
 (Art. 15a HRegV) und dem Eidgenössischen Amt für das Handelsregister weiterverarbeitbar zur Verfügung stehen.
 3 Die übrigen Gebühren erhält der Bund oder der betreffende Kanton,
 
 je nachdem, wer die Amtshandlung vorgenommen hat. Ordnungsbussen fallen den Kantonen zu.
+49
+50
+51
+
+12
+
+SR 281.1
+Fassung gemäss Ziff. I der V vom 9. Juni 1992, in Kraft seit 1. Jan. 1993 (AS 1992 1223).
+SR 221.411
+
+Gebühren für das Handelsregister
+
+221.411.1
+
 4 Der Anteil des Bundes an den von den kantonalen Handelsregis-
 
 terämtern bezogenen Gebühren ist zu Beginn jedes Jahres abzuliefern.
@@ -807,15 +837,16 @@ terämtern bezogenen Gebühren ist zu Beginn jedes Jahres abzuliefern.
 VIII. Schlussbestimmung
 Art. 24
 Diese Verordnung tritt am 1. Januar 1955 in Kraft. Damit ist der
-Gebührentarif vom 21. Juni 193749 aufgehoben.
-46
-47
-48
-49
+Gebührentarif vom 21. Juni 193752 aufgehoben.
 
-12
+52
 
-SR 281.1
-Fassung gemäss Ziff. I der V vom 9. Juni 1992, in Kraft seit 1. Jan. 1993 (AS 1992 1223).
-SR 221.411
 [BS 2 716]
+
+13
+
+221.411.1
+
+14
+
+Ergänzungs- und Ausführungserlasse zum OR

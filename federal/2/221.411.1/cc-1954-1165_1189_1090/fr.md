@@ -4,15 +4,15 @@ sr: "221.411.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090"
 title: "Ordonnance du 3 décembre 1954 sur les émoluments en matière de registre du commerce"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20040701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 221.411.1
 Ordonnance
 sur les émoluments en matière de registre du commerce
-du 3 décembre 1954 (Etat le 1er juin 2004)
+du 3 décembre 1954 (Etat le 14 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 929 et 936 du code des obligations1 (CO),
@@ -92,11 +92,6 @@ les représentants d’indivisions
 
 80.3
 
-2 Lorsque le capital social ou de dotation des personnes morales visées
-
-sous ch. 3, 4, 5 et 8 dépasse 200 000 francs, l’émolument de base est
-majoré d’un supplément calculé à raison de 0,2 pour mille sur la tran-
-
 RO 1954 1189
 1
 RS 220
@@ -111,7 +106,10 @@ Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1223).
 
 Dispositions complémentaires et d'exécution du CO
 
-che du capital excédant ce montant; il ne pourra toutefois s’élever à
+2 Lorsque le capital social ou de dotation des personnes morales visées
+
+sous ch. 3, 4, 5 et 8 dépasse 200 000 francs, l’émolument de base est
+majoré d’un supplément calculé à raison de 0,2 pour mille sur la tranche du capital excédant ce montant; il ne pourra toutefois s’élever à
 plus de 10 000 francs4.
 3 Pour
 
@@ -192,7 +190,7 @@ réduction du capital;
 b.
 
 40 % de l’émolument de base dans tous les autres cas, sauf
-ceux qui sont visés sous lettre c;
+ceux qui sont visés sous let. c;
 
 c.
 
@@ -244,10 +242,10 @@ et à l’art. 4, al. 1, let. a, pour une augmentation ou une réduction de capi
 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1223).
 Nouvelle teneur selon le ch. I de l’O du 21 déc. 1973, en vigueur depuis le 1er fév. 1974
 (RO 1974 191).
-Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le 1er juillet
-2004 (RO 2004 2669).
-Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le 1er juillet
-2004 (RO 2004 2669).
+Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2669).
+Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2669).
 
 3
 
@@ -284,7 +282,8 @@ l’office du registre du commerce peut majorer les émoluments prévus aux art.
 L’émolument supplémentaire est calculé selon l’art. 9, al. 1, ch. 4.
 Art. 515
 
-d. Autres modifications
+d. Autres
+modifications
 
 13
 14
@@ -308,10 +307,10 @@ commercial, 100 francs, et radiation, 40 francs,
 6. inscription d’un concordat par abandon d’actif, 100
 francs,
 
-Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le 1er juillet
-2004 (RO 2004 2669).
-Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le 1er juillet
-2004 (RO 2004 2669).
+Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2669).
+Introduit par le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2669).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le
 1er juillet 2004 (RO 2004 2669).
 
@@ -326,9 +325,8 @@ la loi du 3 octobre 2003 sur la fusion16 concernant le
 transfert de patrimoine ne sont pas applicables,
 8. réinscription d’un sujet radié, 100 francs,
 9. inscription d’une société se soumettant au droit suisse
-conformément à l’art. 161 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)17, 600
-francs en sus de l’émolument prévu pour une inscription
-nouvelle selon l’art. 1,
+conformément à l’art. 161 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)17,
+600 francs en sus de l’émolument prévu pour une inscription nouvelle selon l’art. 1,
 10. radiation d’une société se soumettant au droit étranger
 conformément à l’art. 163 LDIP, 300 francs;
 
@@ -350,7 +348,8 @@ c.
 auprès des sociétés en nom collectif ou des sociétés en commandite:
 1. transfert du siège dans le même arrondissement de registre, 40 francs, ou dans un autre arrondissement de registre,
 80 francs (y compris l’inscription de la nouvelle adresse),
-2. modification de la raison de commerce et inscription, modification ou radiation des traductions de la raison de
+2. modification de la raison de commerce et inscription,
+modification ou radiation des traductions de la raison de
 commerce, 80 francs,
 3. modification du but de l’entreprise, 80 francs,
 4. inscription d’un nouvel associé ou radiation d’un associé,
@@ -363,8 +362,8 @@ d’une société en commandite et continuation des affaires
 par un associé sous la forme d’une entreprise individuelle
 au sens de l’art. 579 CO, 200 francs,
 8. dissolution pour cause de liquidation, 100 francs,
-9. révocation de la dissolution par décision de la société, 100
-francs;
+9. révocation de la dissolution par décision de la société,
+100 francs;
 
 RS 221.301
 RS 291
@@ -388,8 +387,8 @@ modification ou radiation de l’inscription, 100 francs,
 5. transfert d’une part sociale dans une société à responsabilité limitée, 100 francs,
 6. dissolution pour cause de liquidation, 100 francs,
 7. révocation de la dissolution ordonnée d’office, 100 francs,
-8. révocation de la dissolution par décision de la société, 300
-francs;
+8. révocation de la dissolution par décision de la société,
+300 francs;
 
 e.
 
@@ -441,7 +440,10 @@ l’émolument est de 40 francs pour les raisons individuelles et de
 II. Attributions spéciales des offices cantonaux du
 registre du commerce
 Art. 921
-Offices cantonaux. Emoluments spéciaux
+Offices
+cantonaux.
+Emoluments
+spéciaux
 a. En général
 
 1 Les offices cantonaux du registre du commerce perçoivent pour les
@@ -496,11 +498,6 @@ pour la sommation écrite de procéder à une réquisition ou pour
 la deuxième sommation écrite de s’acquitter d’un émolument
 échu, 50 francs;
 
-9.
-
-pour obtenir l’approbation anticipée d’une inscription par
-l’Office fédéral du registre du commerce, de 100 à 200 franc;
-
 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1223).
 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1223).
 Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
@@ -515,6 +512,11 @@ RS 221.411
 
 Dispositions complémentaires et d'exécution du CO
 
+9.
+
+pour obtenir l’approbation anticipée d’une inscription par
+l’Office fédéral du registre du commerce, de 100 à 200 franc;
+
 10. pour l’examen de l’admissibilité de raisons de commerce et de
 noms qui nécessite des recherches particulières, de 100 à 500
 francs.
@@ -528,8 +530,9 @@ membres
 
 1 Pour dresser et mettre à jour l’état des membres personnellement res-
 
-ponsables ou tenus à des versements supplémentaires de sociétés coopératives ou d’associations, il est perçu, pour chaque membre, 5 francs
-par inscription et par radiation.
+ponsables ou tenus à des versements supplémentaires de sociétés
+coopératives ou d’associations, il est perçu, pour chaque membre,
+5 francs par inscription et par radiation.
 2 Il est perçu un émolument de 20 francs pour aviser l’administration
 
 du fait qu’un ou plusieurs membres ont été radiés à leur propre
@@ -660,19 +663,25 @@ Dispositions complémentaires et d'exécution du CO
 
 4.
 
-pour tout renseignement, non prévu sous chiffre 1, concernant
-un fait inscrit ou non dans le registre du commerce, 10 à
+pour tout renseignement, non prévu sous ch. 1, concernant un
+fait inscrit ou non dans le registre du commerce, 10 à
 20 francs;
 
 5.35 pour les renseignements, avis et expertises juridiques, ainsi que
 l’examen préalable de pièces justificatives, de 100 à 250 francs
-par heure.
+par heure;
+6.36 pour la première mise à disposition de l’ensemble des données
+du registre central, 10 000 francs;
+7.37 pour toute mise à disposition ultérieure de l’ensemble des données du registre central, 2000 francs par an.
 2 Le tarif du al. 1, ch. 5, est majoré de 50 % lorsque l’office traite la
 
-demande de manière urgente.36
+demande de manière urgente.38
+3 Les émoluments fixés à l’al. 1, ch. 6 et 7, peuvent être réduits ou
+
+remis pour de justes motifs.39
 
 V. Franchise d’émoluments
-Art. 1637
+Art. 1640
 Franchise
 d’émoluments
 a. Retrait de la
@@ -684,25 +693,11 @@ d’inscription
 la publication ait été ordonnée, l’émolument est réduit d’un quart.
 2 Si la réquisition est retirée avant l’inscription, mais après l’examen
 
-des pièces justificatives, l’art. 9, ch. 4, est appliqué par analogie.38
-Art. 1739
+des pièces justificatives, l’art. 9, ch. 4, est appliqué par analogie.41
+Art. 1742
 
 b. Inscriptions
 d’office
-
-Les inscriptions d’office, sauf celles qui sont opérées en vertu des
-art. 57, 58, 60, 86, 88bis 40 et 104 ORC41, sont franches d’émolument.
-Art. 1842
-
-c. Renseignements donnés à
-des autorités
-
-Les autorités et autres bureaux à caractère officiel sont exonérés du
-paiement des émoluments fixés aux art. 9, ch. 7, et 15, ch. 4.
-Art. 1943
-
-d. Réduction
-d’émoluments
 
 35
 36
@@ -713,17 +708,23 @@ d’émoluments
 41
 42
 43
+44
 
 10
 
-Sur requête, l’Office fédéral du registre du commerce peut, d’entente
-avec l’office cantonal du registre du commerce, réduire jusqu’à
-500 francs les émoluments excédant ce montant si le fait d’en exiger le
+Les inscriptions d’office, sauf celles qui sont opérées en vertu des
+art. 57, 58, 60, 86, 88bis 43 et 104 ORC44, sont franches d’émolument.
 
 Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2233).
+Introduit par le ch. II 2 de l’annexe à l’O du 17 nov. 2004 sur les publications officielles,
+en vigueur depuis le 1er janv. 2005 (RS 170.512.1).
+Introduit par le ch. II 2 de l’annexe à l’O du 17 nov. 2004 sur les publications officielles,
+en vigueur depuis le 1er janv. 2005 (RS 170.512.1).
 Introduit par le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2233).
+Introduit par le ch. II 2 de l’annexe à l’O du 17 nov. 2004 sur les publications officielles,
+en vigueur depuis le 1er janv. 2005 (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’ACF du 9 déc. 1966 (RO 1966 1575).
 Introduit par le ch. I de l’O du 21 déc. 1973, en vigueur depuis le 1er fév. 1974
 (RO 1974 191).
@@ -731,17 +732,29 @@ Nouvelle teneur selon le ch. I de l’O du 21 déc. 1973, en vigueur depuis le 1
 (RO 1974 191).
 Actuellement «88a».
 RS 221.411
-Nouvelle teneur selon le ch. I de l’O du 21 déc. 1973, en vigueur depuis le 1er fév. 1974
-(RO 1974 191).
-Nouvelle teneur selon le ch. I de l’ACF du 9 déc. 1966 (RO 1966 1575).
 
 Registre du commerce. Emoluments
 
 221.411.1
 
+Art. 1845
+c. Renseignements donnés
+à des autorités
+
+Les autorités et autres bureaux à caractère officiel sont exonérés du
+paiement des émoluments fixés aux art. 9, ch. 7, et 15, ch. 4.
+Art. 1946
+
+d. Réduction
+d’émoluments
+
+Sur requête, l’Office fédéral du registre du commerce peut, d’entente
+avec l’office cantonal du registre du commerce, réduire jusqu’à
+500 francs les émoluments excédant ce montant si le fait d’en exiger le
 paiement intégral devait constituer une mesure manifestement trop
 rigoureuse.
 Art. 20
+
 e. Remise
 
 1 Sous réserve de l’art. 19, les émoluments dus ne peuvent être ni
@@ -750,7 +763,7 @@ remis ni réduits.
 2 Si le débiteur est sans ressources, sans adresse connue ou à l’étran-
 
 ger, l’émolument peut, avec l’accord de l’Office fédéral du registre du
-commerce, être décompté comme irrécouvrable.44
+commerce, être décompté comme irrécouvrable.47
 3 A la demande de l’office du registre du commerce, les autorités du
 
 lieu de domicile du débiteur sont tenues de fournir sans frais et par
@@ -773,27 +786,21 @@ requise ou ordonnée d’office.
 
 charge des requérants; la raison qui a provoqué la réquisition répond
 solidairement.
-3 Les émoluments doivent être payés d’avance. Les inscriptions et au-
+3 Les
 
-tres actes qui ne doivent être opérés que sur réquisition peuvent être
+émoluments doivent être payés d’avance. Les inscriptions et
+autres actes qui ne doivent être opérés que sur réquisition peuvent être
 refusés tant que les frais n’auront pas été avancés.
-Art. 22
-b. Exécution
 
-44
 45
-
-Les décisions passées en force de chose jugée des offices cantonaux du
-registre du commerce, des autorités cantonales de surveillance et de
-l’Office fédéral du registre du commerce se rapportant au paiement
-d’émoluments ou d’amendes d’ordre, ainsi qu’au remboursement de
-débours et frais sont assimilées dans toute la Suisse à des jugements
-exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur
-la poursuite pour dettes et la faillite45.
+46
+47
 
 Nouvelle teneur selon le ch. I de l’O du 21 déc. 1973, en vigueur depuis le 1er fév. 1974
 (RO 1974 191).
-RS 281.1
+Nouvelle teneur selon le ch. I de l’ACF du 9 déc. 1966 (RO 1966 1575).
+Nouvelle teneur selon le ch. I de l’O du 21 déc. 1973, en vigueur depuis le 1er fév. 1974
+(RO 1974 191).
 
 11
 
@@ -801,9 +808,20 @@ RS 281.1
 
 Dispositions complémentaires et d'exécution du CO
 
+Art. 22
+b. Exécution
+
+Les décisions passées en force de chose jugée des offices cantonaux du
+registre du commerce, des autorités cantonales de surveillance et de
+l’Office fédéral du registre du commerce se rapportant au paiement
+d’émoluments ou d’amendes d’ordre, ainsi qu’au remboursement de
+débours et frais sont assimilées dans toute la Suisse à des jugements
+exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur
+la poursuite pour dettes et la faillite48.
+
 VII. Répartition des émoluments entre la Confédération
 et les cantons
-Art. 2346
+Art. 2349
 1 Les émoluments perçus pour les inscriptions au registre du com-
 
 merce publiées, en tout ou partie, dans la Feuille officielle suisse du
@@ -813,7 +831,7 @@ qui a procédé à l’inscription. La même règle s’applique aux inscription
 2 Le canton perçoit 85 % des émoluments, si toutes les inscriptions au
 
 journal sont transmises électroniquement à l’Office fédéral du registre
-du commerce (art. 114, al. 1, ORC47, de telle sorte que ce dernier
+du commerce (art. 114, al. 1, ORC50, de telle sorte que ce dernier
 puisse à son tour les traiter électroniquement. De plus, le registre en
 question doit être tenu entièrement sur des supports électroniques de
 données (art. 15a ORC) et être accessible à l’Office fédéral du registre
@@ -826,17 +844,33 @@ cantons.
 
 cantonaux du registre du commerce doit être versée au début de chaque année.
 
-VIII. Disposition finale
-Art. 24
-La présente ordonnance entre en vigueur le 1er janvier 1955. Est abrogé à cette date le tarif des émoluments du 21 juin 193748.
-
-46
-47
 48
+49
+50
 
 12
 
+RS 281.1
 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 1223).
 RS 221.411
+
+Registre du commerce. Emoluments
+
+221.411.1
+
+VIII. Disposition finale
+Art. 24
+La présente ordonnance entre en vigueur le 1er janvier 1955. Est abrogé à cette date le tarif des émoluments du 21 juin 193751.
+
+51
+
 [RS 2 705]
+
+13
+
+221.411.1
+
+14
+
+Dispositions complémentaires et d'exécution du CO

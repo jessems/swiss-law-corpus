@@ -4,8 +4,8 @@ sr: "221.411.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090"
 title: "Ordinanza del 3 dicembre 1954 sulle tasse in materia di registro di commercio"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20040701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ in materia di registro di commercio1
 
 221.411.1
 
-del 3 dicembre 1954 (Stato 1° giugno 2004)
+del 3 dicembre 1954 (Stato 14 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 929 e 936 del Codice delle obbligazioni (CO)2,
@@ -649,10 +649,8 @@ approvata, 50 franchi, comprese le spese;
 per informazioni non previste sotto il numero 1, concernenti un
 fatto iscritto o no nel registro di commercio, da 10 a 20 franchi;
 
-5.36 per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi, da 100 a 250 franchi all’ora.
-2 La tassa prevista al capoverso 1 numero 5 è aumentata del 50 per
-
-cento se l’ufficio tratta la domanda con urgenza.37
+5.36 per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi, da 100 a 250 franchi all’ora;
+6.37 per la prima messa a disposizione dell’insieme dei dati del registro centrale, 10 000 franchi;
 
 32
 33
@@ -668,7 +666,8 @@ Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 199
 (RU 1997 2233).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2233).
-Introdotto dal n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2233).
+Introdotto dal n. II 2 dell’all. all’O sulle pubblicazioni ufficiali del 17 nov. 2004, in vigore
+dal 1° gen. 2005 (RS 170.512.1).
 
 9
 
@@ -676,8 +675,17 @@ Introdotto dal n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998 (RU 1
 
 Disposizioni di complemento e d'applicazione del CO
 
+7.38 per ogni ulteriore messa a disposizione dell’insieme dei dati del
+registro centrale, 2000 franchi all’anno.
+2 La tassa prevista al capoverso 1 numero 5 è aumentata del 50 per
+
+cento se l’ufficio tratta la domanda con urgenza.39
+3 Per giustificati motivi, le tasse stabilite nel capoverso 1 numeri 6 e 7
+
+possono essere ridotte o condonate.40
+
 V. Esenzione dalle tasse
-Art. 1638
+Art. 1641
 Esenzione dalle
 tasse
 a. Ritiro della
@@ -690,42 +698,22 @@ ordinata la pubblicazione, la tassa è ridotta di un quarto.
 
 2 Se il ritiro avviene prima dell’iscrizione ma dopo l’esame dei docu-
 
-menti d’iscrizione, l’articolo 9 numero 4 è applicabile per analogia.39
-Art. 1740
+menti d’iscrizione, l’articolo 9 numero 4 è applicabile per analogia.42
+Art. 1743
 b. Iscrizioni
 d’ufficio
 
-Le iscrizioni d’ufficio sono esenti da tassa, sempreché non siano eseguite in virtù degli articoli 57, 58, 60, 86, 88bis 41 e 104 dell’ORC42.
-Art. 1843
+Le iscrizioni d’ufficio sono esenti da tassa, sempreché non siano eseguite in virtù degli articoli 57, 58, 60, 86, 88bis 44 e 104 dell’ORC45.
+Art. 1846
 
 c. Informazioni
 date ad autorità
 
 Le autorità e gli uffici con carattere ufficiale sono esentati dal pagamento delle tasse previste agli articoli 9 numero 7, e 15 numero 4.
-Art. 1944
+Art. 1947
 
 d. Riduzione
 di tasse
-
-A domanda, l’Ufficio federale del registro di commercio può, d’intesa
-con l’ufficio cantonale del registro di commercio, ridurre fino a 500
-franchi le tasse eccedenti tale importo se il fatto di esigere il pagamento
-integrale dovesse costituire una misura manifestamente troppo rigorosa.
-Art. 20
-
-e. Condono
-
-1 Con riserva dell’articolo 19, le tasse dovute non possono essere né
-
-condonate né ridotte.
-2 Se il debitore è nullatenente, senza indirizzo noto o all’estero, la tassa
-
-può, d’intesa con l’Ufficio federale del registro di commercio, essere
-diffalcata come irrecuperabile.45
-3 A domanda dell’Ufficio federale del registro di commercio, le autorità
-
-del luogo di domicilio del debitore sono tenute a fornire, senza spese e
-per iscritto, informazioni sulla sua situazione personale.
 
 38
 39
@@ -735,9 +723,21 @@ per iscritto, informazioni sulla sua situazione personale.
 43
 44
 45
+46
+47
 
 10
 
+A domanda, l’Ufficio federale del registro di commercio può, d’intesa
+con l’ufficio cantonale del registro di commercio, ridurre fino a 500
+franchi le tasse eccedenti tale importo se il fatto di esigere il pagamento
+integrale dovesse costituire una misura manifestamente troppo rigorosa.
+
+Introdotto dal n. II 2 dell’all. all’O del 17 nov. 2004 sulle pubblicazioni ufficiali, in vigore
+dal 1° gen. 2005 (RS 170.512.1).
+Introdotto dal n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2233).
+Introdotto dal n. II 2 dell’all. all’O del 17 nov. 2004 sulle pubblicazioni ufficiali, in vigore
+dal 1° gen. 2005 (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
 Introdotto dal n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
 Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
@@ -745,11 +745,25 @@ Ora: 88a
 RS 221.411
 Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
-Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
 
 Registro di commercio. Tasse
 
 221.411.1
+
+Art. 20
+e. Condono
+
+1 Con riserva dell’articolo 19, le tasse dovute non possono essere né
+
+condonate né ridotte.
+2 Se il debitore è nullatenente, senza indirizzo noto o all’estero, la tassa
+
+può, d’intesa con l’Ufficio federale del registro di commercio, essere
+diffalcata come irrecuperabile.48
+3 A domanda dell’Ufficio federale del registro di commercio, le autorità
+
+del luogo di domicilio del debitore sono tenute a fornire, senza spese e
+per iscritto, informazioni sulla sua situazione personale.
 
 VI. Pagamento delle spese ed esecuzione
 Art. 21
@@ -777,16 +791,28 @@ Art. 22
 
 b. Esecuzione
 
+48
+49
+
 Le decisioni definitive degli uffici cantonali del registro di commercio,
 delle autorità cantonali di vigilanza e dell’Ufficio federale del registro
 di commercio concernenti il pagamento di tasse o di ammende come
 pure il rimborso di spese e di sborsi sono parificate in tutta la Svizzera
 alle sentenze esecutive nel senso dell’articolo 80 della legge federale
-dell’11 aprile 188946 sulla esecuzione e sul fallimento.
+dell’11 aprile 188949 sulla esecuzione e sul fallimento.
+
+Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
+RS 281.1
+
+11
+
+221.411.1
+
+Disposizioni di complemento e d'applicazione del CO
 
 VII. Ripartizione delle tasse tra la Confederazione
 e i Cantoni
-Art. 2347
+Art. 2350
 1 Le tasse riscosse per le iscrizioni nel registro di commercio che sono
 
 pubblicate, interamente o parzialmente, nel Foglio ufficiale svizzero di
@@ -797,22 +823,8 @@ parimenti per le iscrizioni previste dall’articolo 5 numero 14 che non
 sono soggette alla pubblicazione.
 2 Il Cantone riceve l’85 per cento delle tasse, se tutte le iscrizioni nel
 
-giornale sono trasmesse elettronicamente all’Ufficio federale del registro di commercio (art. 114 cpv. 1 ORC48 ) in modo tale da poter essere
+giornale sono trasmesse elettronicamente all’Ufficio federale del registro di commercio (art. 114 cpv. 1 ORC51 ) in modo tale da poter essere
 ulteriormente trattate elettronicamente da quest’ultimo. Inoltre, tale
-46
-47
-48
-
-RS 281.1
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992, in vigore dal 1° gen. 1993 (RU 1992 1223).
-RS 221.411
-
-11
-
-221.411.1
-
-Disposizioni di complemento e d'applicazione del CO
-
 registro deve essere tenuto interamente su supporti elettronici di dati
 (art. 15a ORC) ed essere accessibile all’Ufficio federale del registro di
 commercio per ulteriori trattamenti.
@@ -827,10 +839,14 @@ all’inizio di ogni anno.
 VIII. Disposizione finale
 Art. 24
 La presente ordinanza entra in vigore il 1° gennaio 1955. A contare da
-questa data, è abrogata la tariffa delle tasse del 21 giugno 193749.
+questa data, è abrogata la tariffa delle tasse del 21 giugno 193752.
 
-49
+50
+51
+52
 
 12
 
+Nuovo testo giusta il n. I dell’O del 9 giu. 1992, in vigore dal 1° gen. 1993 (RU 1992 1223).
+RS 221.411
 [CS 2 704]
