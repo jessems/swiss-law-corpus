@@ -1,0 +1,2182 @@
+---
+jurisdiction: "OW"
+number: "101.0"
+title: "Verfassung des Kantons Obwalden"
+lang: "de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/65857/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12769"
+format: "pdf"
+---
+
+101
+Verfassung
+des Kantons Unterwalden ob dem Wald
+vom 19. Mai 19681
+
+Im Namen Gottes des Allmächtigen!
+Das Volk von Obwalden hat sich in der Absicht, Freiheit und Recht zu
+schützen, die Wohlfahrt aller zu fördern und Obwalden als Stand der
+Schweizerischen Eidgenossenschaft zu stärken, die nachstehende
+Verfassung gegeben:
+
+ERSTER ABSCHNITT
+Souveränität und Gebietseinteilung
+Art. 1
+
+Souveränität
+
+Der Kanton Obwalden ist ein demokratischer Freistaat und im Rahmen der
+Bundesverfassung souveräner Stand und Bundesglied der Schweizerischen
+Eidgenossenschaft.
+Art. 2
+
+Gebietseinteilung
+
+1
+
+Der Kanton umfasst die sieben Gemeinden Sarnen, Kerns, Sachseln,
+Alpnach, Giswil, Lungern und Engelberg.
+
+2
+
+Sarnen ist Hauptort des Kantons und Sitz der Kantonsbehörden.
+
+ZWEITER ABSCHNITT
+Kirche und Staat
+Art. 3
+
+Kirchen
+
+1
+
+Die römisch-katholische Konfession als Mehrheitsbekenntnis und die
+evangelisch-reformierte Konfession werden als Kirchen mit öffentlichrechtlicher Selbständigkeit und eigener Rechtspersönlichkeit anerkannt und
+geniessen den Schutz des Staates.
+
+2
+
+Alle übrigen Religionsgemeinschaften unterstehen den Grundsätzen des
+Privatrechtes, soweit sie nicht durch Gesetz öffentlich-rechtlich anerkannt
+werden.
+Art. 4
+
+Kirchenorganisation
+
+1
+
+Die Religionsgemeinschaften organisieren sich nach ihrem kirchlichen
+Selbstverständnis.
+
+2
+
+Für die katholische Kirchenorganisation ist das katholische Kirchenrecht
+massgebend. Die Kirchgemeindeorganisation vollzieht sich nach Massgabe
+der Kantonsverfassung.
+
+3
+
+Die evangelisch-reformierte Kirche gibt sich eine Kirchenorganisation, die
+der Genehmigung des Kantonsrates bedarf und zu genehmigen ist, sofern
+keine Verletzung von Bundesrecht und kantonalem Verfassungsrecht
+vorliegt.
+
+Kantonsverfassung
+
+101
+
+4
+
+Die kirchliche Oberleitung der Konfessionen wird anerkannt, die
+Kirchenämter sind öffentliche Ämter, und das Steuerbezugsrecht der
+Kirchgemeinden ist gewährleistet.
+Art. 5
+
+Kirchliche Autonomie
+
+1
+
+Die öffentlich-rechtlich anerkannten Kirchen ordnen ihre Angelegenheiten
+selbständig.
+
+2
+
+In gemischten Belangen, die den ganzen Kanton beschlagen, hat der
+Erziehungsrat unter Beizug eines Vertreters der betreffenden Konfession die
+Angelegenheit vorzuberaten und dem Regierungsrat Antrag zu stellen.
+Art. 6
+
+Kirchliche Körperschaften, Stiftungen und Anstalten
+
+1
+
+Kirchliche Körperschaften, Stiftungen und Anstalten, die nicht durch
+Verfassung oder Gesetzgebung öffentlich-rechtlich anerkannt sind, erlangen
+Rechtspersönlichkeit nach den Vorschriften des Schweizerischen
+Zivilgesetzbuches. Der Kantonsrat kann ihnen öffentlich-rechtlichen
+Charakter zuerkennen.
+
+2
+
+Der Kanton gewährleistet ihnen das Eigentum, das Selbstverwaltungsrecht
+und die satzungsmässige Verfügung über ihr Vermögen.
+
+3
+
+Den Klöstern wird der Fortbestand, den Kirchenbehörden
+Aufsichtsrecht über die kirchlichen Stiftungen garantiert.
+Art. 7
+
+das
+
+Verhältnis zum Bistum
+
+1
+
+Ein Konkordat über die Zugehörigkeit zu einem Bistum bedarf der
+Ratifikation durch den Kantonsrat.
+
+2
+
+Zur Mitwirkung beim Abschluss des Konkordates ist der Regierungsrat
+zuständig.
+Art. 8
+
+1
+
+Religionsunterricht
+
+Der Religionsunterricht ist Schulfach auf allen Schulstufen.
+
+2
+
+Er wird von den Religionslehrern der öffentlich-rechtlich anerkannten
+Kirchen erteilt. Mit kirchlichem Einverständnis können die Schulen den
+Bibelunterricht durch ihre Lehrkräfte erteilen lassen.
+Art. 9
+
+Feiertage
+
+Die staatlich geschützten Feiertage werden nach Anhören der öffentlichrechtlich anerkannten Kirchen durch den Kantonsrat festgesetzt.
+
+DRITTER ABSCHNITT
+Rechte und Pflichten der Bürger
+I. Grundrechte
+Art. 10
+
+Unverletzlichkeit der Persönlichkeit
+
+Persönlichkeit, Würde und Freiheit des Menschen sind unverletzlich.
+
+Kantonsverfassung
+
+Art. 11
+
+Rechtsschutz
+
+1
+
+Jedermann ist vor dem Gesetze gleich.
+
+2
+
+Niemand kann dem verfassungsmässigen Richter entzogen werden.
+
+3
+
+Das rechtliche Gehör ist gewährleistet.
+
+4
+
+Mittellose haben Anspruch auf unentgeltliche Rechtspflege.
+
+Art. 12
+
+101
+
+Schutz im Strafverfahren
+
+Verhaftung, Haussuchung, Beschlagnahme und sonstige Eingriffe in die
+Privatsphäre können nur in den im Strafrechtsverfahren vorgesehenen
+Fällen angeordnet werden. Ungerechtfertigte Haft und Verurteilung geben
+dem Betroffenen Anspruch auf Entschädigung durch den Staat.
+Art. 13
+
+Freiheitsrechte
+
+In den Schranken des Bundesrechtes und der zur Wahrung der öffentlichen
+Ordnung erlassenen kantonalen Gesetzgebung sind insbesondere
+gewährleistet:
+a. die Bekenntnis- und Kultusfreiheit,
+b. die Meinungsfreiheit,
+c. die Pressefreiheit,
+d. die Vereins- und Versammlungsfreiheit,
+e. die Niederlassungsfreiheit,
+f. die körperliche Unversehrtheit,
+g. die Bewegungsfreiheit des Menschen sowie die Unverletzlichkeit der
+Wohnung,
+h. die Handels- und Gewerbefreiheit,
+i. die Unterrichtsfreiheit.
+Art. 14
+
+Eigentumsgarantie
+
+1
+
+Das Eigentum der Person, der Stiftungen und der Körperschaften des
+privaten und öffentlichen Rechtes ist unverletzlich.
+
+2
+
+Der Entzug des Eigentums bedarf der gesetzlichen Grundlage und im
+konkreten Falle des öffentlichen Interesses.
+
+3
+
+Enteignungen sowie Eigentumsbeschränkungen, die wie eine Enteignung
+wirken, verpflichten zur vollen Entschädigung des Eigentümers.
+
+4
+
+Das Enteignungsverfahren wird durch Gesetz geregelt.
+
+II. Politische Rechte
+Art. 152
+
+Träger der politischen Rechte
+
+Träger der politischen Rechte ist jeder im Kanton wohnhafte Kantonsbürger
+und niedergelassene Schweizerbürger, der das achtzehnte Altersjahr
+zurückgelegt hat und dem nicht gestützt auf die Gesetzgebung das
+Aktivbürgerrecht entzogen ist.
+Art. 16
+
+Bürgerrecht
+
+Die Voraussetzungen und das Verfahren für den Erwerb und Verlust des
+Gemeinde- und Kantonsbürgerrechtes werden durch Gesetz geregelt.
+
+Kantonsverfassung
+
+Art. 17
+
+101
+
+Niederlassung und Aufenthalt
+
+1
+
+Niederlassung und Aufenthalt von Schweizerbürgern und Ausländern
+richten sich nach dem Bundesrecht.
+
+2
+
+Weitere Bestimmungen über Niederlassung und Aufenthalt werden auf
+dem Verordnungsweg erlassen.
+Art. 183
+
+Art. 194
+
+Art. 20
+
+Aktivbürgerrecht
+
+Der Aktivbürger kann im Kanton und in seiner Wohngemeinde
+1. an Wahlen und Abstimmungen teilnehmen;
+2. vom Recht der Initiative und des Referendums Gebrauch machen;
+3. nach Massgabe der Gesetzgebung in eine Behörde oder in ein
+öffentliches Amt gewählt werden.
+Art. 21
+1
+
+Petitionsrecht
+
+Jedermann ist berechtigt, an die Behörden Petitionen zu richten.
+
+2
+
+Die Behörden haben im Rahmen ihrer Zuständigkeit Petitionen zu
+beantworten.
+III. Pflichten
+Art. 22
+
+Bürgerpflicht
+
+1
+
+Jedermann hat die Pflichten zu erfüllen, welche ihm durch die
+Gesetzgebung übertragen sind.
+
+2
+
+Die Teilnahme an den Gemeindeversammlungen sowie an den
+Urnenabstimmungen der Gemeinde, des Kantons und des Bundes ist
+Bürgerpflicht.5
+
+3
+
+Jedermann hat bei allen Vorlagen und Wahlen so zu stimmen, wie er es in
+seinem Gewissen verantworten kann.
+Art. 236
+
+VIERTER ABSCHNITT
+Öffentliche Aufgaben
+Art. 24
+
+A. Schutz der öffentlichen Ordnung
+
+Kanton und Gemeinden sorgen für die Aufrechterhaltung der Ruhe,
+Ordnung, Sicherheit und Sittlichkeit.
+Art. 25
+1
+
+B. Familienschutz
+
+Kanton und Gemeinden sind bei der Erfüllung ihrer Aufgaben bestrebt, die
+Familie als Grundlage von Staat und Gesellschaft zu stärken.
+
+Kantonsverfassung
+
+101
+
+2
+
+Sie sorgen insbesondere für einen zeitgemässen Schutz der Jugend, des
+Alters und der Gebrechlichen.
+Art. 26
+
+C. Schule
+1. Zuständigkeit
+
+1
+
+Der Kanton fördert und überwacht das öffentliche Unterrichts- und
+Erziehungswesen.
+
+2
+
+Dem Kanton obliegt nach Massgabe der Gesetzgebung die Führung von:
+a. Sonderschulen,
+b. gewerblichen, kaufmännischen und landwirtschaftlichen Berufsschulen,
+c. Mittelschulen,
+d. höheren Schulen.
+Er kann zu diesem Zwecke Verträge oder Konkordate abschliessen.
+
+3
+
+Den Einwohnergemeinden obliegt nach Massgabe der Gesetzgebung der
+Volksschulunterricht.
+Art. 27
+
+2. Schulführung
+
+Die öffentlichen Schulen sind in vaterländischem und christlichem Geiste zu
+führen; sie sollen von den Angehörigen aller Bekenntnisse ohne
+Beeinträchtigung ihrer Glaubens- und Gewissensfreiheit besucht werden
+können.
+Art. 28
+
+3. Privatunterricht
+
+Die Freiheit des Privatunterrichtes ist unter Vorbehalt der staatlichen
+Aufsicht gewährleistet.
+Art. 29
+
+4. Ausbildungsbeiträge
+
+Kanton und Gemeinden fördern im Rahmen der Gesetzgebung durch
+Beiträge die berufliche und wissenschaftliche Ausbildung und Weiterbildung.
+Art. 30
+
+D. Kulturförderung
+
+1
+
+Kanton und Gemeinden fördern das wissenschaftliche und künstlerische
+Schaffen sowie Bestrebungen zur Volksbildung.
+
+2
+
+Sie können Einrichtungen schaffen oder unterstützen, die wichtige
+kulturelle Aufgaben erfüllen.
+Art. 31
+
+E. Natur- und Heimatschutz
+
+1
+
+Kanton und Gemeinden haben das erhaltenswerte Landschafts- und
+Ortsbild, geschichtliche Stätten sowie Natur- und Kulturdenkmäler zu
+schützen.
+
+2
+
+Sie fördern die Bestrebungen des Natur- und Heimatschutzes, des
+Kulturgüterschutzes und der Denkmalpflege.
+
+3
+
+Sie treffen oder fördern insbesondere Massnahmen zur Reinerhaltung der
+Gewässer und der Luft, zur Erhaltung der Wälder sowie zum Schutze der
+Berg-, Tier- und Pflanzenwelt.
+
+Kantonsverfassung
+
+Art. 32
+
+101
+
+F. Sozialwesen
+1. Sozialhilfe
+
+1
+
+Kanton und Gemeinden fördern die Wohlfahrt und die soziale Sicherheit
+des Volkes.
+
+2
+
+Aufgaben und Zuständigkeit des Kantons und der Gemeinden bezüglich
+des Vormundschaftswesens, des Fürsorgewesens und der sozialen
+Einrichtungen werden durch Gesetz geregelt.
+Art. 33
+
+2. Fürsorgemassnahmen
+
+Kanton und Gemeinden können soziale Einrichtungen und Hilfeleistungen
+des Bundes durch Beiträge ergänzen, selber eigene Fürsorgeeinrichtungen
+schaffen, besondere Versicherungen einführen und Bestrebungen der
+Selbsthilfe unterstützen.
+Art. 34
+
+3. Gesundheitswesen
+
+1
+
+Kanton und Gemeinden
+Krankenfürsorge.
+
+2
+
+fördern
+
+die
+
+Volksgesundheit
+
+und
+
+die
+
+Sie können Spitäler und Heime führen oder unterstützen.
+
+3
+
+Obligatorische Krankenversicherungen können durch Gesetz eingeführt
+werden.
+Art. 35
+
+G. Wirtschaftsordnung
+1. Wirtschaftsförderung
+
+1
+
+Kanton und Gemeinden sind bestrebt, die wirtschaftliche Kraft des Landes
+zu stärken.
+
+2
+
+Sie können Anstalten und Werke schaffen oder unterstützen, die der
+Förderung der wirtschaftlichen Entwicklung des Kantons dienen.
+
+3
+
+Sie fördern Industrie, Gewerbe, Handel und Verkehr.
+
+4
+
+Sie sorgen für eine volkswirtschaftlich sinnvolle Nutzung des Bodens und
+fördern Bestrebungen der Landes-, Regional- und Ortsplanung.
+Art. 36
+
+2. Landwirtschaft
+
+1
+
+Kanton und Gemeinden fördern Massnahmen zur Erhaltung eines
+leistungsfähigen Bauernstandes.
+
+2
+
+Sie sind insbesondere bestrebt, die Erhaltung des bäuerlichen
+Grundbesitzes, Güterzusammenlegungen und Bodenverbesserungen zu
+fördern.
+Art. 37
+
+3. Wälder, Gewässer, Strassen
+
+1
+
+Dem Kanton steht die Aufsicht über die Waldungen sowie innerhalb der
+Schranken der Gesetzgebung die Hoheit über die Gewässer und
+Verkehrswege zu.
+
+2
+
+Er regelt durch Gesetz Gewässernutzung, Gewässerkorrektionen und
+Strassenwesen.
+Art. 38
+
+4. Regalien
+
+Der Kanton ist Inhaber des Salz-, Jagd-, Fischerei- und Bergbauregals.
+Vorbehalten bleiben die bisherigen Rechte der Privaten, Korporationen und
+Alpgenossenschaften.
+
+Kantonsverfassung
+
+Art. 39
+
+101
+
+H. Finanzordnung
+1. Staatshaushalt
+
+1
+
+Der Staatshaushalt ist auf die Ziele der Wirtschaftsordnung auszurichten.
+Die Staatsverwaltung ist wirtschaftlich und sparsam zu führen.
+
+2
+
+Zu diesem Zwecke sind insbesondere Finanzplanungen und eine wirksame
+Finanzkontrolle durchzuführen. Organisation, Aufgaben und Verfahren
+werden durch den Kantonsrat bestimmt.
+Art. 40
+
+2. Voranschlag
+
+1
+
+Der Kantonsrat stellt aufgrund eines Entwurfs des Regierungsrates und der
+Gerichte den Voranschlag auf.7
+
+2
+
+Der Voranschlag enthält die voraussichtlichen Einnahmen und Ausgaben
+der Rechnungsperiode. In den Voranschlag sind die gebundenen Ausgaben
+sowie die im Rahmen der Ausgabenkompetenzen des Kantonsrates und
+Regierungsrates frei bestimmbaren Ausgaben aufzunehmen.
+Art. 41
+
+3. Rechnung
+
+1
+
+Die Rechnung hat die Einnahmen und Ausgaben der Rechnungsperiode
+sowie den Stand des Staatsvermögens auf Ende der Rechnungsperiode zu
+enthalten.
+
+2
+
+Die abgeschlossene Rechnung ist vom Regierungsrat und den Gerichten
+dem Kantonsrat zur Prüfung und Genehmigung vorzulegen.8
+
+Art. 42
+1
+
+4. Steuerhoheit
+
+Kanton und Gemeinden besitzen die Steuerhoheit.
+
+2
+
+Das Gesetz bestimmt, welche Steuern Kanton und Gemeinden erheben
+können, und legt den Umfang der Steuerpflicht fest. Die Gesetzgebung
+ordnet das Veranlagungs- und Einzugsverfahren.
+Art. 43
+
+5. Finanzausgleich
+
+1
+
+Zur Milderung stärkerer Unterschiede in der Steuerbelastung der
+Gemeinden können Massnahmen zugunsten eines Finanzausgleichs
+getroffen werden.
+
+2
+
+Die Beschaffung der notwendigen Grundlagen für die Feststellung der
+Finanzkraft der Gemeinden sowie Art und Verfahren des Finanzausgleichs
+regelt die Gesetzgebung.
+Art. 44
+
+6. Beitragsleistung der Gemeinden
+
+Durch Gesetz können die Gemeinden zu Beitragsleistungen für die Erfüllung
+gemeinsamer Aufgaben des Kantons und der Gemeinden verpflichtet
+werden. Durch kantonsrätliche Verordnung können die Beitragsleistungen
+der Gemeinden für Lasten festgesetzt werden, die dem Kanton durch
+Bundesgesetzgebung oder Konkordatsverpflichtung überbunden werden.
+
+Kantonsverfassung
+
+101
+
+FÜNFTER ABSCHNITT
+Staatliche Gewalten und ihre Funktionen
+I. Allgemeine Bestimmungen
+Art. 45
+
+Gewaltentrennung
+
+1
+
+Die rechtsetzende, vollziehende und rechtsprechende Gewalt sind
+grundsätzlich getrennt.
+
+2
+
+Die Mitglieder des Kantonsrates sowie Staatsanwalt und Verhörrichter
+dürfen weder dem Kantonsgericht noch dem Obergericht angehören.
+
+3
+
+Die Mitglieder des Regierungsrates dürfen weder dem Kantonsrat noch
+einem Gericht oder einem Gemeinderat angehören.
+
+4
+
+Die Mitglieder eines Gerichtes dürfen
+übergeordneten Gerichtsinstanz angehören.
+Art. 46
+
+nicht
+
+gleichzeitig
+
+einer
+
+Wählbarkeit
+
+1
+
+Wählbar in kantonale und kommunale Behörden sind stimmberechtigte
+Kantonseinwohner. Bevormundete sind nicht wählbar. Die Gesetzgebung
+bestimmt, in welchen Fällen das Stimmrecht oder der Wohnsitz nicht
+Wählbarkeitsvoraussetzung ist.9
+
+2
+
+...10
+
+Art. 4711
+
+Ausübung der politischen Rechte
+
+1
+
+Das Verfahren bei Initiative und Referendum sowie das Abstimmungs- und
+Wahlverfahren wird durch die Gesetzgebung geregelt.
+
+2
+
+Die Gesetzgebung bestimmt die Durchführung von Urnenverfahren bei
+Geschäften, die in die Zuständigkeit der Gemeindeversammlung fallen.
+Art. 48
+
+Amtsdauer
+
+1
+
+Wahlen durch das Volk im Kanton und in den Gemeinden sowie Wahlen
+durch den Kantonsrat erfolgen auf eine Amtsdauer von vier Jahren, sofern
+die Gesetzgebung nichts anderes bestimmt.12
+
+2
+
+Der Regierungsrat und der Gemeinderat wählen die durch die
+Gesetzgebung vorgesehenen ständigen nebenamtlichen Behörden und
+ständigen Kommissionen auf eine vierjährige Amtsdauer.13
+3
+Während einer Amtsdauer frei gewordene Stellen sind für den Rest der
+Amtsdauer neu zu besetzen.
+
+Art. 49
+
+Amtszeitbeschränkung
+
+1
+
+Die Amtszeit für die Mitglieder des Kantonsrates, der Gerichte sowie der
+Gemeinderäte ist auf sechzehn Jahre beschränkt.14
+
+2
+
+Davon ausgenommen sind die Gerichtspräsidenten.15
+
+Art. 5016
+1
+
+Einschränkungen der Angestellten
+im passiven Wahlrecht
+
+Wer in einem voll- oder hauptamtlichen Dienst- oder Arbeitsverhältnis mit
+dem Kanton steht, ist nicht in eine übergeordnete kantonale Behörde oder
+
+Kantonsverfassung
+
+101
+
+einen Einwohner- bzw. Bezirksgemeinderat wählbar. Die Gesetzgebung
+kann weitere Einschränkungen vorsehen.
+2
+
+Wer in einem voll- oder hauptamtlichen Dienst- oder Arbeitsverhältnis mit
+einer Gemeinde steht, ist nicht in eine übergeordnete Gemeindebehörde
+wählbar.
+
+3
+
+Wer in einem voll- oder hauptamtlichen Dienst- oder Arbeitsverhältnis einer
+öffentlich-rechtlichen Anstalt steht, kann nicht in die Wahlbehörde gewählt
+werden.
+Art. 51
+
+Verwandtschaft
+
+1
+
+Dem Regierungsrat, dem Kantonsrat, einem Gerichte, einer Kommission
+oder einer Gemeindebehörde dürfen nicht gleichzeitig angehören:
+1. Personen die in gerader Linie oder bis und mit dem dritten Grad der
+Seitenlinie blutsverwandt oder verschwägert sind;
+2. Ehegatten sowie Ehegatten von Geschwistern.
+
+2
+
+Über den durch
+nötigenfalls das Los.
+Art. 5217
+
+Verwandtschaft
+
+bedingten
+
+Rücktritt
+
+entscheidet
+
+Amtsjahr
+
+1
+
+Das Amtsjahr der kantonalen und kommunalen Behörden beginnt, soweit
+die Gesetzgebung bzw. die Gemeindeordnung keine abweichende
+Bestimmungen enthält, am 1. Juli und endet am 30. Juni.
+
+2
+
+Rücktritte sind auf das Ende eines Amtsjahres möglich. Die Gesetzgebung
+kann Ausnahmen für einen vorzeitigen Rücktritt festlegen.
+Art. 5318
+
+Art. 5419
+
+Haftung
+
+1
+
+Kanton, Gemeinden und andere öffentlich-rechtliche Körperschaften und
+Anstalten haften für den Schaden, den ihre Organe bei der Ausübung einer
+hoheitlichen Tätigkeit widerrechtlich verursachen.
+
+2
+
+Sie haften auch für Schäden, die ihre Organe rechtmässig verursacht
+haben, wenn einzelne davon schwer betroffen sind und ihnen nicht
+zugemutet werden kann, den Schaden selber zu tragen.
+
+3
+
+Behördenmitglieder und Angestellte sind nach Massgabe des Gesetzes für
+ihre Amtshandlungen verantwortlich.
+Art. 5520
+
+Amtseid und Amtsgelübde
+
+1
+
+Die Mitglieder des Kantonsrates, des Regierungsrates und der Gerichte
+legen zu Beginn der Amtsdauer auf die Verfassung und die Gesetze sowie
+auf die getreue Erfüllung ihrer amtlichen Pflichten den Amtseid oder das
+Amtsgelübde ab.
+
+2
+
+Die Gesetzgebung bestimmt im übrigen, wer einen Amtseid oder ein
+Amtsgelübde zu leisten hat.
+Art. 56
+
+1
+
+Öffentlichkeit der Sitzungen
+
+Die Verhandlungen des Kantonsrates und der Gemeindeversammlung sind
+öffentlich, ebenso die Verhandlungen der Gerichte mit Ausnahme der
+Urteilsberatung.
+
+Kantonsverfassung
+
+101
+
+2
+
+Die Gesetzgebung bestimmt die im Interesse des Staates oder Privater
+gebotenen Ausnahmen von der Öffentlichkeit und den Umfang des Rechtes
+auf Akteneinsicht.
+II. Kantonale Gewalten
+1. Volk21
+
+Art. 5722
+
+Wahlen
+
+Die Stimmberechtigten wählen an der Urne:
+a. den Kantonsrat und den Verfassungsrat,
+b. den Regierungsrat,
+c. das Mitglied des Ständerates,
+d. die Präsidien des Obergerichts, des Verwaltungsgerichts und des
+Kantonsgerichts,
+e. die Mitglieder des Obergerichts, des Verwaltungsgerichts und des
+Kantonsgerichts.
+Art. 5823
+
+Sachabstimmungen
+1. Obligatorische
+
+Der Abstimmung an der Urne unterliegen:
+a. der Erlass und die Änderung der Kantonsverfassung sowie der
+Beschluss über die Gesamtrevision;
+b. das Standesinitiativrecht des Kantons nach Art. 93 Abs. 2 der
+Bundesverfassung24, wenn es durch ein Volksbegehren verlangt wird und
+ihm der Kantonsrat nicht zustimmt;
+c. die rechtsgültig zu Stande gekommenen Volksbegehren betreffend
+Gesetze und Finanzbeschlüsse, sofern der Kantonsrat den
+Volksbegehren nicht zustimmt oder ihnen einen Gegenvorschlag
+gegenüberstellt.
+Art. 5925
+
+2. Fakultative
+
+1
+
+Auf Verlangen sind der Abstimmung zu unterbreiten:
+a. der Erlass, die Änderung oder die Aufhebung von Gesetzen,
+b. die Beschlussfassung über alle frei bestimmbaren, für den gleichen
+Zweck bestimmten, einmaligen Ausgaben von mehr als einer Million
+Franken und jährlich wiederkehrenden Ausgaben von mehr als 200 000
+Franken.
+
+2
+
+Die Volksabstimmung ist durchzuführen:
+a. wenn ein Drittel der Mitglieder des Kantonsrates dies verlangt;
+b. wenn sie binnen 30 Tagen seit der amtlichen Veröffentlichung des
+Erlasses oder Beschlusses von 100 Stimmberechtigten verlangt wird.
+Art. 6026
+
+Gesetzesvorbehalt
+
+In der Form des Gesetzes sind die generellen Bestimmungen zu erlassen,
+die Rechte und Pflichten der natürlichen und juristischen Personen sowie
+die Organisation von Kanton und Gemeinden allgemein gültig festlegen.
+Art. 6127
+1
+
+Volksbegehren
+1. Zustandekommen
+
+Ein Volksbegehren kommt zu Stande, wenn:
+
+Kantonsverfassung
+
+101
+
+a. 500 Stimmberechtigte die Gesamtrevision oder die Teilrevision der
+Kantonsverfassung verlangen;
+b. 500 Stimmberechtigte den Erlass, die Aufhebung oder die Änderung
+eines Gesetzes oder eines der fakultativen Abstimmung unterstehenden
+Finanzbeschlusses verlangen;
+c. 500 Stimmberechtigte verlangen, das dem Kanton nach Art. 93 Abs. 2
+der Bundesverfassung28zustehende Standesinitiativrecht auszuüben.
+2
+
+Eine Volksmotion kommt zu Stande, wenn ein Stimmberechtigter oder ein
+Gemeinderat den Erlass, die Aufhebung oder die Änderung eines Gesetzes
+oder eines der fakultativen Abstimmung unterstehenden Finanzbeschlusses
+verlangt und das Begehren vom Kantonsrat unterstützt wird.
+Art. 6229
+
+2. Form
+
+Volksbegehren können als allgemeine Anregung oder, wenn sie nicht die
+Gesamtrevision der Verfassung verlangen, als ausgearbeitete Vorlage
+eingereicht werden.
+Art. 6330
+
+3. Inhalt
+
+1
+
+Volksbegehren dürfen nichts enthalten, was dem Bundesrecht oder, sofern
+sie nicht eine Verfassungsrevision verlangen, der Kantonsverfassung
+widerspricht.
+
+2
+
+Sie dürfen sich nur auf ein bestimmtes Sachgebiet beziehen und müssen
+eine Begründung enthalten.
+Art. 6431
+
+4. Behandlung
+
+1
+
+Ein
+als
+allgemeine
+Anregung
+gestelltes
+verfassungsmässiges
+Volksbegehren ist innert Jahresfrist der Volksabstimmung zu unterbreiten,
+sofern ihm der Kantonsrat nicht zustimmt. Stimmt ihm der Kantonsrat zu
+oder wird es vom Volk angenommen, so hat der Kantonsrat eine Vorlage
+auszuarbeiten, die innert zwei Jahren der Urnenabstimmung unterbreitet
+werden kann.
+
+2
+
+Der Kantonsrat hat ein verfassungsmässiges Volksbegehren in der Form
+der ausgearbeiteten Vorlage so zu behandeln, dass es innert zwei Jahren
+zusammen mit einem allfälligen Gegenvorschlag der Volksabstimmung
+unterbreitet werden kann.
+Art. 6532
+
+2. Kantonsrat
+Art. 6633
+1
+
+Zusammensetzung und Wahlverfahren
+
+Der Kantonsrat besteht aus
+Verhältniswahlverfahren gewählt.
+
+55 Mitgliedern.
+
+Er
+
+wird
+
+2
+
+nach
+
+dem
+
+Die Sitze werden auf die Einwohnergemeinden entsprechend der
+Wohnbevölkerung verteilt. Massgebend ist der Stand der Einwohnerkontrolle
+am 31. Dezember des zweiten der Wahl vorausgehenden Jahres. Jede
+Einwohnergemeinde hat Anspruch auf mindestens vier Kantonsratssitze.
+
+3
+
+Alle vier Jahre haben Gesamterneuerungswahlen stattzufinden.
+
+Kantonsverfassung
+
+Art. 67
+
+101
+
+Konstituierung
+
+1
+
+Der Kantonsrat wählt aus seiner Mitte auf ein Jahr den Präsidenten und
+Vizepräsidenten sowie die Stimmenzähler.
+
+2
+
+Der Kantonsrat erlässt für seine Verhandlungen eine Geschäftsordnung.
+
+3
+
+Die Mitglieder des Regierungsrates nehmen an den Verhandlungen des
+Kantonsrates mit beratender Stimme und Antragsrecht teil.
+Art. 68
+
+Einberufung
+
+Der Kantonsrat ist durch den Präsidenten einzuberufen,
+a. wenn es die Geschäftsordnung vorsieht oder wenn es der Rat
+beschliesst;
+b. auf Verlangen des Regierungsrates;
+c. wenn ein Drittel der Ratsmitglieder die Einberufung unter Nennung der zu
+behandelnden Gegenstände schriftlich verlangt.
+Art. 6934
+
+Wahlbefugnisse
+
+1
+
+Der Kantonsrat wählt jedes Jahr aus der Mitte des Regierungsrates den
+Landammann und den Landstatthalter. Der Landammann ist für die nächste
+Amtsdauer in dieses Amt nicht wieder wählbar. Ein Regierungsratsmitglied
+darf insgesamt nicht mehr als viermal das Landammannamt bekleiden.
+
+2
+
+Der Kantonsrat wählt ferner auf die verfassungsmässige Amtsdauer:
+a. die Vizepräsidenten des Obergerichts, des Verwaltungsgerichts und des
+Kantonsgerichts aus den Mitgliedern dieser Gerichte,
+b. auf Vorschlag des Regierungsrates den Landschreiber,
+c. einen oder mehrere Staatsanwälte, einen oder mehrere Verhörrichter,
+den Jugendanwalt und dessen Stellvertreter, das Jugendgericht sowie
+dessen Präsidenten und Vizepräsidenten,
+d. die Mitglieder und den Präsidenten des Bankrates, die Mitglieder und das
+Ersatzmitglied der Rechnungsprüfungskommission sowie den Direktor
+der Kantonalbank,
+e. ...35
+f. die kantonale Geschäfts- und Rechnungsprüfungskommission,
+g. weitere Behörden und Kommissionen, deren Wahl durch die Gesetzgebung dem Kantonsrat übertragen ist.
+Art. 70
+
+Sachbefugnisse
+
+In die Zuständigkeit des Kantonsrates fallen sodann:
+1. die Beratung von Vorlagen und die Antragstellung zuhanden der
+Volksabstimmung;
+2. die Interpretation der Kantonsverfassung, der Gesetze und der
+Verordnungen, jedoch nie in einem vor dem Richter anhängigen Fall;
+3. die Oberaufsicht über die Staatsverwaltung und die Rechtspflege,
+insbesondere die Prüfung und Genehmigung der Rechenschaftsberichte;
+4. die Aufstellung des jährlichen Voranschlages sowie die Prüfung und
+Genehmigung der Staats-, Verwaltungs- und Fondsrechnungen;
+5. die Beschlussfassung über alle Ausgaben, die durch das Bundesrecht
+dem Kanton vorgeschrieben sind oder für die dem Kantonsrat durch
+Gesetz Vollmacht erteilt ist, sowie, unter dem Vorbehalt des
+Finanzreferendums, über alle frei bestimmbaren, für den gleichen Zweck
+bestimmten, einmaligen Ausgaben und jährlich wiederkehrenden
+Ausgaben, die nicht in die Zuständigkeit des Regierungsrates fallen;36
+
+Kantonsverfassung
+
+101
+
+6. der Erwerb von Grundstücken zur Sicherung von Landreserven für
+kantonale Aufgaben;37
+7. die Beschlussfassung über die Aufnahme und Erneuerung langfristiger
+Anleihen;
+8. die Ausübung des Begnadigungsrechtes für Freiheitsstrafen und
+Nebenstrafen;
+9. der Entscheid über Kompetenzkonflikte zwischen kantonalen Behörden
+unter sich sowie zwischen einer kantonalen und einer kommunalen
+Behörde;
+10. der Entscheid über die verfassungsmässige Zulässigkeit und die
+Behandlung der eingereichten Volksbegehren;38
+11. die Aufnahme von Ausländern ins Kantonsbürgerrecht;39
+12. die Ausübung der dem Kanton gemäss Bundesverfassung gegenüber
+dem Bunde zustehenden Rechte;
+13. der Entscheid über den Beitritt zu interkantonalen Vereinbarungen sowie
+über den Abschluss von Rechtsgeschäften mit dem Bistum, unter
+Vorbehalt des Finanzreferendums und soweit diese Befugnisse nicht
+durch die Gesetzgebung dem Regierungsrat übertragen sind; 40
+14. alle übrigen ihm durch die Gesetzgebung übertragenen Aufgaben.
+Art. 7141
+
+Art. 72
+
+Verordnungsbefugnisse
+
+Der Kantonsrat ist zuständig für den Erlass von:
+1. selbständigen Verordnungen in untergeordneten Fragen;
+2. Vollziehungsverordnungen zu bundesrechtlichen Vorschriften und zu
+kantonalen Gesetzen;
+3. Verordnungen, die auf Gesetzesdelegation beruhen.
+Art. 7342
+3. Regierungsrat
+Art. 74
+1
+
+Zusammensetzung und Departemente
+
+Der Regierungsrat besteht aus fünf Mitgliedern.43
+
+2
+
+Die Gesetzgebung regelt die Aufgaben und Befugnisse der einzelnen
+Departemente des Regierungsrates.
+3
+
+Die Zuteilung der Departemente ist Sache des Regierungsrates.
+
+Art. 75
+
+Verordnungsbefugnisse
+
+Der Regierungsrat ist zuständig für den Erlass von:
+1. Ausführungsbestimmungen zu bundesrechtlichen Vorschriften, sofern sie
+sich darauf beschränken, das Verfahren und die Zuständigkeit zu regeln;
+2. Ausführungsbestimmungen zu kantonalen Gesetzen, welche die
+Delegation an den Regierungsrat vorsehen, und zu kantonsrätlichen
+Verordnungen;44
+3. zeitlich befristeten Noterlassen. Diese sind sobald als möglich dem
+Kantonsrat zu unterbreiten, der über ihre weitere Geltung und Befristung
+entscheidet.
+
+Kantonsverfassung
+
+Art. 76
+
+101
+
+Regierungsbefugnisse
+
+1
+
+Der Regierungsrat ist die oberste vollziehende Behörde des Kantons; ihm
+obliegt die Erledigung aller Geschäfte, welche zu den Attributen einer
+Regierung gehören. Er vertritt den Kanton nach aussen.
+
+2
+
+Er ist namentlich befugt:
+1. die Verfassung, Gesetze und Verordnungen durch eigene Verfügungen
+sowie durch Anweisungen an die Verwaltung zu vollziehen;
+2. die Beschlüsse und Entscheidungen anderer kantonaler Behörden zu
+vollstrecken, soweit diese Befugnisse nicht besonderen Organen
+vorbehalten ist;
+3. die Organisation der kantonalen Verwaltung zu bestimmen sowie die
+Wahlen und Anstellungen vorzunehmen, soweit in der Gesetzgebung die
+Organisation nicht anders festgelegt oder die Wahl und die Anstellung
+nicht einer andern Instanz übertragen ist;45
+4. die gesamte Staatsverwaltung zu überwachen und die Gemeinden,
+Korporationen und sich selbst verwaltenden Körperschaften und
+Anstalten nach Massgabe der Gesetzgebung zu beaufsichtigen;
+5. die Beschwerden gegen die Departemente, Gemeinden und Korporationen zu beurteilen, soweit nicht ein Gericht zuständig ist;
+6. die kantonalen Konzessionen zu verleihen;
+7. Bewilligungen und Patente zu erteilen, soweit dies nach der Gesetzgebung keiner andern Behörde übertragen ist;
+8. unter Vorbehalt weitergehender, ihm durch die Gesetzgebung oder durch
+Beschluss des Kantonsrates übertragener Vollmachten frei bestimmbare,
+für den gleichen Zweck bestimmte, einmalige Ausgaben bis 200 000
+Franken und jährlich wiederkehrende Ausgaben bis 50 000 Franken zu
+beschliessen;46
+9. das Kantonsvermögen zu verwalten, insbesondere die kantonalen
+Gebäude und Anlagen zu unterhalten;
+10. Vernehmlassungen zu erstatten;
+11. über die Aufnahme von Schweizerbürgern ins Kantonsbürgerrecht und
+die Entlassung aus dem Kantonsbürgerrecht zu entscheiden;47
+12. das Begnadigungsrecht bei Geldbussen auszuüben;
+13. alle übrigen ihm durch die Gesetzgebung übertragenen Aufgaben zu
+erfüllen.
+4. Richterliche Behörden
+Art. 7748
+
+Unabhängigkeit und Aufsicht
+
+1
+
+In der Rechtsprechung sind die Gerichte unabhängig und nur Gesetz und
+Recht unterworfen.
+
+2
+
+Die Gerichtsbehörden unterstehen der Aufsicht des Obergerichtes und der
+Oberaufsicht des Kantonsrates.
+Art. 77a49
+
+Gerichtsverwaltung
+
+1
+
+Die Gerichtsverwaltung ist nach Massgabe des Gesetzes Sache der
+Gerichte. Das Obergericht vertritt dabei die Gerichte im Verkehr mit andern
+Behörden.
+Es
+erstattet
+dem
+Kantonsrat
+regelmässig
+einen
+Rechenschaftsbericht über die Rechtspflege.
+
+2
+
+Die Gerichtspräsidenten sind befugt, unter Vorbehalt weitergehender,
+ihnen durch die Gesetzgebung oder durch Beschluss des Kantonsrates
+übertragener Vollmachten, Ausgaben im Rahmen des genehmigten
+Voranschlags zu tätigen.
+
+Kantonsverfassung
+
+Art. 78
+
+101
+
+Organisation und Verfahren
+
+Organisation, Zusammensetzung, Aufgaben und Kompetenzen der Gerichte
+und Gerichtsbehörden werden durch Gesetz, das Verfahren durch
+Verordnung geregelt.
+Art. 79
+
+Zivilrechtspflege
+
+1
+
+Gerichtsbehörden für die allgemeine Zivilrechtspflege sind: die
+Friedensrichter, die Schlichtungsbehörde, die Kantonsgerichtspräsidenten,
+das Kantonsgericht, die Obergerichtskommission und das Obergericht.
+Vorbehalten bleiben die Schiedsgerichte.50
+2
+
+...51
+
+Art. 8052
+
+Strafrechtspflege
+
+1
+
+Die Strafrechtspflege üben aus: der Verhörrichter, der Staatsanwalt, der
+Kantonsgerichtspräsident, das Kantonsgericht, die Obergerichtskommission
+und das Obergericht.
+
+2
+
+Die Jugendstrafrechtspflege wird durch die Schulräte, den Jugendanwalt
+und das Jugendgericht ausgeübt.
+Art. 81
+
+Verwaltungsgericht
+
+1
+
+Dem Verwaltungsgericht obliegt die Rechtsprechung in allen
+Verwaltungssachen, soweit die Gesetzgebung eine Angelegenheit nicht in
+die endgültige Zuständigkeit des Kantonsrates, des Regierungsrates oder
+einer unabhängigen, vom Kantonsrat gewählten Rekursbehörde legt.
+
+2
+
+Das Gesetz kann als Verwaltungsgericht ein eigenes Gericht vorsehen
+oder das Obergericht mit dieser Aufgabe betrauen.
+III. Kommunale Gewalten
+1. Allgemeine Bestimmungen
+Art. 82
+
+Bestand und Selbständigkeit
+
+1
+
+Die Gemeinden sind selbständige Körperschaften des öffentlichen
+Rechtes.
+
+2
+
+Bestand und Selbständigkeit der Gemeinden werden durch den Kanton
+gewährleistet.
+Art. 83
+
+Aufgaben
+
+1
+
+Die Gemeinden regeln alle in ihren Bereich fallenden Aufgaben im Rahmen
+der Gesetzgebung selbständig.
+
+2
+
+Das Vermögen der Gemeinden ist zweckentsprechend zu verwenden und
+sorgfältig zu verwalten.
+Art. 84
+
+Zweckverbände
+
+1
+
+Die Gemeinden können gemeinsame Anlagen oder Unternehmen
+betreiben und in den Formen des öffentlichen Rechtes Gemeindeverbände
+bilden.
+
+2
+
+Die Organisation eines Gemeindeverbandes ist in einem besonderen
+Statut niederzulegen.
+
+Kantonsverfassung
+
+101
+
+3
+
+Die Gesetzgebung kann für die Bildung und Verwaltung bestimmter
+Gemeindeverbände allgemeinverbindliche Vorschriften aufstellen.
+Art. 85
+
+Organisation
+
+1
+
+Gemeindeversammlung,
+Gemeinderat,
+Gemeindepräsident
+Rechnungsprüfungskommission sind die Organe der Gemeinde.
+
+und
+
+2
+
+Die Rechnungsprüfungskommission besteht aus drei bis fünf Mitgliedern,
+die nicht dem Gemeinderat angehören dürfen. Es obliegt ihr die Prüfung des
+Finanzhaushaltes, insbesondere der Gemeinderechnungen, und die
+Antragstellung an die Gemeindeversammlung.
+
+3
+
+Weitere Bestimmungen über die Organisation der Gemeinden können
+durch Gesetz erlassen werden.
+
+4
+
+Im übrigen können Organisation und Verwaltung der Gemeinde in einer
+Gemeindeordnung geregelt werden.
+Art. 86
+
+Initiativrecht
+
+1
+
+Jeder Aktivbürger ist berechtigt, dem Gemeinderat in der Form der
+allgemeinen Anregung oder der ausgearbeiteten Vorlage jederzeit Anträge
+über Gegenstände einzureichen, die in die Zuständigkeit der
+Gemeindeversammlung fallen. Der Gemeinderat hat solche Anträge innert
+Jahresfrist zur Abstimmung vorzulegen. Wird eine allgemeine Anregung zum
+Beschluss erhoben, so ist der Gemeindeversammlung innert Jahresfrist die
+ausgearbeitete Vorlage zu unterbreiten.
+
+2
+
+Die Anträge dürfen sich nur auf einen einzigen Gegenstand beziehen und
+müssen eine Begründung enthalten.
+Art. 87
+
+Fakultatives Referendum
+
+Die vom Gemeinderat erlassenen oder abgeänderten Verordnungen und
+allgemeinverbindlichen Reglemente sind der Gemeindeversammlung zu
+unterbreiten, wenn dies binnen dreissig Tagen seit der Veröffentlichung des
+Erlasses von fünfzig Aktivbürgern schriftlich verlangt wird.
+Art. 88
+
+Beschwerderecht
+
+1
+
+Gegen Beschlüsse von Gemeinderat und Gemeindeversammlung kann
+binnen zwanzig Tagen beim Regierungsrat Beschwerde eingereicht werden.
+
+2
+
+Bei Verletzung
+vorbehalten.
+Art. 89
+
+von
+
+Privatrechten
+
+ist
+
+der
+
+ordentliche
+
+Zivilprozess
+
+Aufsicht
+
+1
+
+Die Gemeinden unterstehen der Aufsicht des Regierungsrates. Soweit
+durch die Gesetzgebung nichts anderes bestimmt ist, erstreckt sich die
+Prüfungsbefugnis des Regierungsrates nur auf die Rechtmässigkeit von
+Beschlüssen.
+
+2
+
+Bei schwerer Pflichtverletzung kann der Regierungsrat geeignete
+Massnahmen verfügen und nötigenfalls das Recht der Selbstverwaltung
+einschränken. Gegen diese Massnahme kann die betroffene Gemeindebehörde binnen zwanzig Tagen beim Kantonsrat Beschwerde einreichen.
+
+3
+
+Gemeindeverordnungen bedürfen der formellen Genehmigung durch den
+Regierungsrat.
+
+Kantonsverfassung
+
+Art. 90
+
+101
+
+Gemeindearten
+
+Als Gemeinden gelten:
+1. die Einwohner- und Bezirksgemeinden,
+2. die Bürgergemeinden,
+3. die Kirchgemeinden.
+2. Einwohner- und Bezirksgemeinden
+Art. 91
+
+Bestand und Aufgabe
+
+1
+
+Alle innerhalb der Gemeindegrenzen wohnhaften Personen bilden die
+Einwohnergemeinde.
+
+2
+
+Die Einwohnergemeinde regelt im Rahmen der Gesetzgebung alle
+örtlichen Angelegenheiten; die nicht in die Kompetenz des Bundes, des
+Kantons oder einer andern Gemeindeart fallen.
+Art. 92
+
+Gemeindeversammlung
+
+1
+
+Die Gemeindeversammlung besteht aus den in der Gemeinde wohnhaften
+Aktivbürgern.
+
+2
+
+Sie ist jährlich mindestens einmal einzuberufen, ordentlicherweise im
+Frühjahr.
+
+3
+
+Ausserordentliche Gemeindeversammlungen sind durchzuführen, sooft es
+der Gemeinderat beschliesst oder wenn zehn Prozent der
+Stimmberechtigten unter Nennung der zu behandelnden Geschäfte dies
+schriftlich verlangen. Im letzteren Falle ist die Gemeindeversammlung
+binnen drei Monaten nach Eingang des Begehrens durchzuführen.
+
+4
+
+Ort, Zeit und Traktanden der Gemeindeversammlung sind eine Woche
+vorher öffentlich bekanntzugeben.
+Art. 93
+
+Befugnisse
+
+In die Zuständigkeit der Gemeindeversammlung fallen:
+1. die Festsetzung der Zahl der Gemeinderäte im Rahmen von fünf bis
+dreizehn Mitgliedern;
+2. auf die Amtsdauer von vier Jahren die Wahl
+a. der Gemeinderäte,
+b. der Mitglieder des Kantonsrates,
+c. des Friedensrichters und des Friedensrichterstellvertreters,
+d. des Gemeindeweibels,
+e. der Rechnungsprüfungskommission;
+3. die Wahl des Präsidenten und Vizepräsidenten des Rates, in Engelberg
+mit der Benennung Talammann und Statthalter, auf die Amtsdauer von
+einem Jahr, soweit die Gemeindeordnung keine längere Amtsdauer
+vorsieht;53
+4. der Entscheid über den Erlass, die Aufhebung oder Abänderung von
+Verordnungen und allgemeinverbindlichen Reglementen, sofern ein
+Initiativantrag eingereicht oder das Referendum ergriffen worden ist;
+5. alljährlich die Genehmigung der Gemeinderechnung und des
+Voranschlags;54
+6. die Festsetzung des Steuerfusses;
+7. die Beschlussfassung über Anträge des Gemeinderates und der
+Stimmbürger.
+
+Kantonsverfassung
+
+Art. 94
+
+101
+
+Zuständigkeit des Gemeinderates
+
+Dem Gemeinderat obliegen:
+1. die Genehmigung des Protokolls der Gemeindeversammlung;
+2. der Vollzug der Beschlüsse der Gemeindeversammlung;
+3. die Handhabung der Verfassung, der Gesetze, Verordnungen und
+Reglemente sowie der Vollzug von Beschlüssen und Anordnungen
+kantonaler Behörden;
+4. die Vorbereitung der Anträge an die Gemeindeversammlung;
+5. die Sorge für öffentliche Ruhe, Ordnung, Sittlichkeit und Gesundheit;
+6. die Aufstellung des Voranschlages;
+7. die Beschlussfassung über alle frei bestimmbaren, für den gleichen
+Zweck bestimmten, einmaligen Ausgaben bis 50 000 Franken und
+jährlich wiederkehrenden Ausgaben bis 10 000 Franken, soweit die
+Gemeinde
+in
+der
+Gemeindeordnung
+nicht
+abweichende
+Ausgabengrenzen vorsieht, ferner über Ausgaben, die der Gemeinde
+durch die Gesetzgebung vorgeschrieben oder für welche durch die
+Gesetzgebung oder einen Beschluss der Gemeindeversammlung dem
+Gemeinderat weitergehende Vollmachten übertragen sind, sowie über
+Ausgaben für den Unterhalt der im Besitz der Gemeinde stehenden
+Gebäude, Anlagen und Einrichtungen;55
+8. der Erlass von Verordnungen und Reglementen;
+9. die Wahl des Gemeindepersonals sowie der Abschluss entsprechender
+Dienstverträge;
+10. die Verwaltung des Gemeindevermögens.
+Art. 95
+
+Bezirksgemeinde
+
+1
+
+Innerhalb einer Einwohnergemeinde können sich besonders umgrenzte
+Gebiete zur Erfüllung bestimmter Aufgaben der Einwohnergemeinde als
+Bezirksgemeinde mit eigenen Verwaltungsbehörden organisieren und sich
+zu diesem Zwecke im Rahmen der Gesamtgemeinde eine eigene
+Bezirksgemeindeordnung geben.
+
+2
+
+Für die Bestellung dieser Behörden und der notwendigen Organisation
+gelten sinngemäss die Bestimmungen über die Einwohnergemeinde.
+
+3
+
+Bestehende Bezirksgemeinden können aufgehoben werden und sich
+wieder in die Gesamtgemeinde eingliedern.
+
+4
+
+Gründung und Aufhebung von Bezirksgemeinden bedürfen
+Zustimmung der betreffenden Einwohnergemeindeversammlung,
+Bezirksgemeindeversammlung und des Regierungsrates.
+
+der
+der
+
+3. Bürgergemeinden
+Art. 96
+
+Bestand und Aufgabe
+
+1
+
+Die Bürgergemeinde umfasst alle in der betreffenden
+Heimatberechtigten ohne Rücksicht auf den Wohnsitz.
+
+Gemeinde
+
+2
+
+Sie regelt alle Angelegenheiten, die ihr durch die Gesetzgebung
+zugewiesen werden.
+Art. 97
+
+Bürgergemeindeversammlung
+
+Die Bürgergemeindeversammlung besteht aus den in der Gemeinde
+wohnhaften stimmfähigen Gemeindebürgern. In nicht rein bürgerlichen
+Angelegenheiten sind auch die übrigen Aktivbürger der Gemeinde
+stimmberechtigt.
+
+Kantonsverfassung
+
+Art. 98
+
+101
+
+Befugnisse
+
+1
+
+In die Zuständigkeit der Bürgergemeindeversammlung fallen:
+1. auf die Amtsdauer von vier Jahren die Wahl eines aus fünf bis neun
+Mitgliedern bestehenden Bürgergemeinderates;
+2. die Aufnahme von Ausländern ins Gemeindebürgerrecht.56
+
+2
+
+Die weiteren Befugnisse richten sich sinngemäss nach den Bestimmungen
+über die Einwohnergemeinde.
+Art. 9957
+
+Zuständigkeit des Bürgergemeinderates
+
+1
+
+In die Zuständigkeit des Bürgergemeinderates fällt die Aufnahme von
+Schweizerbürgern in das Gemeindebürgerrecht.
+
+2
+
+Die weiteren Befugnisse richten sich sinngemäss nach den Bestimmungen
+über den Einwohnergemeinderat.
+Art. 100
+
+Inkorporation
+
+Wenn der Bürgergemeinde nur noch wenige Aufgaben zukommen, kann die
+Bürgergemeindeversammlung die Einwohnergemeinde mit der Wahrung
+ihrer Interessen beauftragen und auf ihre eigene Rechtspersönlichkeit
+verzichten.
+4. Kirchgemeinden
+Art. 101
+
+Bestand
+
+1
+
+Die katholischen Konfessionsangehörigen der Einwohnergemeinde bilden
+die katholische Kirchgemeinde. Durch Beschluss einer konfessionellen
+Gemeindeversammlung oder durch Gesetz kann eine selbständige
+katholische Kirchgemeinde mit eigenem Kirchgemeinderat konstituiert
+werden. Vermögensrechtliche Anstände, die sich aus einer solchen
+Verselbständigung zwischen Einwohnergemeinde und Kirchgemeinde
+ergeben, sind vom Verwaltungsgericht zu entscheiden.
+
+2
+
+Die bestehende evangelisch-reformierte Kirchgemeinde wird öffentlichrechtlich anerkannt. Unter Vorbehalt der Genehmigung durch den
+Kantonsrat können weitere evangelisch-reformierte Kirchgemeinden
+geschaffen werden.
+
+3
+
+Zur Gesamtvertretung nach aussen, zur Ordnung gemeinsamer Belange
+und zur Herbeiführung eines angemessenen Finanzausgleichs können sich
+die Kirchgemeinden jeder Konfession zu einem Kirchgemeindeverband
+zusammenschliessen.
+Art. 102
+
+Mitgliedschaft
+
+1
+
+Die im Kirchgemeindesprengel wohnenden Angehörigen einer öffentlichrechtlich anerkannten Kirche gehören der Kirchgemeinde an.
+
+2
+
+Das Stimm- und Wahlrecht der Kirchgemeindeglieder bestimmt sich nach
+den Vorschriften über die Einwohnergemeinde. Es kann durch Gesetz oder
+Kirchgemeindebeschluss auf weitere Kirchgemeindeglieder ausgedehnt
+werden.
+
+3
+
+Im Kirchgemeinderat steht dem Pfarrer von Amtes wegen Sitz und
+Stimmrecht zu, ferner auch den Kuratkaplänen, soweit Geschäfte in bezug
+auf ihre Kaplaneien zu behandeln sind.
+
+Kantonsverfassung
+
+Art. 103
+
+101
+
+Kirchgemeindesprengel
+
+1
+
+Der Sprengel einer katholischen Kirchgemeinde deckt sich grundsätzlich
+mit dem Gebiet der Einwohnergemeinde. Auf Antrag einer Kirchgemeinde
+kann durch Kantonsratsbeschluss eine Vereinigung oder eine Teilung von
+Kirchgemeinden vollzogen werden.
+
+2
+
+Für Veränderungen des Pfarreisprengels und die Errichtung neuer
+Pfarreien ist der Diözesanbischof zuständig, der nach Anhören des
+betreffenden Kirchgemeinderates entscheidet. Drängt sich zufolge Teilung
+oder Vereinigung von Kirchgemeinden auch eine Änderung des
+Pfarreisprengels auf, so ist hiefür eine Verständigung mit dem
+Diözesanbischof herbeizuführen.
+
+3
+
+Die evangelisch-reformierte Kirchgemeinde ist berechtigt, sich über eine
+einzelne oder mehrere Gemeinden zu organisieren.
+Art. 104
+
+Kirchgemeindevermögen und Kirchgemeindesteuer
+
+1
+
+Die Kirchgemeinden verwalten das Kirchgemeindevermögen gemäss
+seiner allgemeinen Zweckbestimmung und den besonderen Auflagen der
+ihnen zugehörigen Fonds. Verwaltet eine Kirchgemeinde Vermögen
+kirchlicher juristischer Personen, so ist dem Bischof Rechnung abzulegen.
+Aufsichtsbehörde ist der Regierungsrat.
+
+2
+
+Die zur Deckung ihrer finanziellen Bedürfnisse
+Kirchgemeindesteuern richten sich nach dem Steuergesetz.
+Art. 105
+
+erforderlichen
+
+Zuständigkeit der katholischen Kirchgemeinden
+
+1
+
+Die katholischen Kirchgemeinden haben, vorbehältlich besserer Rechte
+und besonderer Pflichten Dritter und nach Massgabe der speziellen
+Rechtstitel, vorwiegend die Aufgabe, die Geistlichen zu wählen
+(Präsentation) und für den Finanzbedarf der Pfarreien Vorsorge zu treffen.
+Sie können weitere Aufgaben übernehmen.
+
+2
+
+Aufsicht und Verwaltung der Kapellen obliegen unter Vorbehalt besonderer
+Verhältnisse den Bürgergemeinden. Diese Befugnisse und allfällige
+Verpflichtungen können vertraglich an die Kirchgemeinden übertragen
+werden. Bei der Aufsicht und Verwaltung der Kapellen stehen dem Pfarrer
+und den Kuratkaplänen im Bürgergemeinderat Sitz und Stimme zu.
+Art. 106
+
+Zuständigkeit der evangelisch-reformierten
+Kirchgemeinden
+
+1
+
+Die evangelisch-reformierte Kirchgemeinde verwaltet ihre inneren Belange
+selbständig und abschliessend.
+
+2
+
+Konstituieren sich mehrere Kirchgemeinden im Kanton, so können sie die
+Zuständigkeit in inneren Belangen frei auf Kirchgemeinden und
+Kirchgemeindeverband aufteilen.
+
+SECHSTER ABSCHNITT
+Korporationen oder Teilsamen und Alpgenossenschaften
+Art. 107
+1
+
+Rechtsstellung und Aufgaben
+
+Die bestehenden Korporationen, Teilsamen und Alpgenossenschaften
+werden als althergebrachte Einrichtungen des öffentlichen Rechtes zur
+Verwaltung von Bürgergut anerkannt.
+
+Kantonsverfassung
+
+101
+
+2
+
+Es wird ihnen die Verwaltung ihres Vermögens und die Verfügung über
+dessen Ertrag gewährleistet.
+
+3
+
+Bei der Anlage und Verwaltung des Vermögens, insbesondere bei
+Veräusserung von Grundbesitz, sind die wirtschaftliche Entwicklung und
+Stärkung des Gemeinwesens anzustreben.
+
+4
+
+Die Errichtung neuer und der Zusammenschluss bestehender
+Korporationen, Teilsamen und Alpgenossenschaften bedarf der Zustimmung
+des Kantonsrates.
+Art. 108
+
+Organisation
+
+Die Stimm- und Wahlfähigkeit sowie die Organisation werden durch Statut
+geregelt.
+Art. 109
+
+Aufsicht
+
+Die Bestimmungen betreffend die Aufsicht des Regierungsrates über die
+Gemeinden gelten sinngemäss auch für die Korporationen, Teilsamen und
+Alpgenossenschaften.
+
+SIEBENTER ABSCHNITT
+Revisions- und Übergangsbestimmungen
+I. Revision der Kantonsverfassung
+Art. 110
+
+Abänderlichkeit
+
+Die Kantonsverfassung kann jederzeit ganz oder teilweise abgeändert
+werden.
+Art. 11158
+
+Teilrevision
+
+Eine Teilrevision der Verfassung erfolgt auf dem Weg der Gesetzgebung mit
+obligatorischer Abstimmung.
+Art. 11259
+
+Gesamtrevision
+
+1
+
+Die Gesamtrevision der Verfassung ist auf dem Weg der Gesetzgebung
+mit obligatorischer Abstimmung zu beschliessen.
+
+2
+
+Wird die Gesamtrevision der Kantonsverfassung beschlossen, so obliegt
+die Ausarbeitung einer neuen Verfassung einem Verfassungsrat.
+
+3
+
+Der Verfassungsrat wird nach den für den Kantonsrat geltenden
+Wahlvorschriften bestellt. Alle im Kanton wohnhaften Stimmberechtigten
+sind wählbar.
+
+4
+
+Die vom Verfassungsrat ausgearbeitete Vorlage ist der Urnenabstimmung
+zu unterbreiten. Wird sie in der Abstimmung abgelehnt, so ist innert drei
+Jahren dem Volk eine neue Vorlage zu unterbreiten. Wenn auch diese
+Vorlage verworfen wird, ist das Begehren auf Gesamtrevision erledigt.
+Art. 113
+
+1
+
+Annahme der Verfassungsbestimmungen
+
+Die neuen Verfassungsbestimmungen sind angenommen, wenn die
+Vorlage mit der einfachen Mehrheit der gültig abgegebenen Stimmen in der
+Urnenabstimmung angenommen wird.
+
+Kantonsverfassung
+
+101
+
+2
+
+Durch besondere Vorschriften kann das Inkrafttreten aller oder einzelner
+Verfassungsbestimmungen aufgeschoben werden:
+a. bis nach erfolgter eidgenössischer Gewährleistung;
+b. bis nach erfolgter Anpassung einzelner namentlich genannter Erlasse.
+II. Übergangsbestimmungen
+Art. 114
+
+Inkrafttreten
+
+Die Bestimmungen über die Sachbefugnisse der Landsgemeinde und über
+die Abstimmungsgegenstände der Urnenabstimmung treten mit Annahme
+der neuen Verfassung durch das Volk in Kraft. Im übrigen tritt die neue
+Verfassung auf die Landsgemeinde 1969 in Kraft.
+Art. 115
+
+Bisherige Gesetzgebung
+
+1
+
+Soweit Bestimmungen der bisherigen Verfassung für den Bestand und die
+Tätigkeit der kantonalen und kommunalen Organe notwendig sind, bleiben
+sie bis zum Erlass der neuen Gesetzgebung in Kraft.
+
+2
+
+Gesetze und Verordnungen, die mit dieser Verfassung dem Inhalte nach in
+Widerspruch stehen, sind durch die zuständigen Organe mit der Verfassung
+in Übereinstimmung zu bringen. Verordnungen, deren Inhalt nach dieser
+Verfassung nur einer anderen Form bedarf, behalten ihre Gültigkeit bis zum
+Erlass neuer Bestimmungen durch die zuständige Behörde.
+
+3
+
+Über Finanzbeschlüsse und Verordnungen des Kantonsrates, gegen
+welche noch nach bisherigem Recht das Referendum zu Stande gekommen
+ist, entscheidet das Volk an der Urne. Dies gilt auch für Finanzbeschlüsse
+und Verordnungen, für welche im Zeitpunkt des Inkrafttretens dieses
+Verfassungsnachtrags die Referendumsfrist noch läuft und das Referendum
+nachher zu Stande kommt.60
+4
+
+Änderungen von geltenden Verordnungen des Kantonsrates, die nach
+bisherigem Recht dem fakultativen Referendum unterstanden, unterstehen
+bis zu ihrem Ersatz oder ihrem Aufheben dem fakultativen Gesetzesreferendum nach neuem Recht.61
+Art. 116
+
+Abänderung von Gesetzesbestimmungen
+
+Wo die geltende Gesetzgebung die Frist zur Ergreifung von Rechtsmitteln
+gegen Entscheide des Gemeinderates oder der Gemeindeversammlung
+abweichend von der neuen Verfassung regelt, gilt mit Inkrafttreten der
+Verfassung die Frist von zwanzig Tagen.
+Art. 117
+
+Kirchgemeinden
+
+Binnen fünf Jahren nach Inkrafttreten der neuen Verfassung haben sich die
+Stimmberechtigten katholischer Konfession der sechs alten Gemeinden in
+einer Gemeindeabstimmung darüber auszusprechen, ob sie selbständige
+Kirchgemeinden mit eigenem Kirchgemeinderat schaffen wollen.
+Art. 118
+
+Kompetenz des Kantonsrates
+
+Der Kantonsrat kann auf dem Verordnungswege
+erforderliche Übergangsbestimmungen erlassen.
+
+allfällig
+
+weitere
+
+Kantonsverfassung
+
+Art. 119
+
+101
+
+Wahlen
+
+1
+
+Die Amtsdauer 1994 bis 1998 der Gemeinderäte wird um zwei Jahre
+verlängert. Die nächsten Gesamterneuerungswahlen für die Gemeinderäte
+finden im Jahr 2000 statt.62
+2
+Für Gemeinderäte, welche vor Ablauf der verlängerten Amtsdauer
+zurücktreten, sind Ersatzwahlen als Einzelwahlen durchzuführen.63
+
+3
+
+Nach Annahme des Verfassungsnachtrags sind Gesamterneuerungswahlen bzw. ist eine Erneuerungswahl durchzuführen:
+a. für den Regierungsrat erstmals im Jahre 2002; die Amtsdauer der 1996
+gewählten Mitglieder des Regierungsrates verlängert sich bis zum Jahr
+2002;
+b. für das Mitglied des Ständerates erstmals im Jahre 2003, zusammen mit
+der Wahl des Nationalrates;
+c. für die Gerichte erstmals im Jahre 2000.64
+
+4
+
+Für Regierungsräte und Richter sowie den Ständerat, welche in den Jahren
+vor der Durchführung der Gesamterneuerungswahlen zurücktreten bzw.
+deren bisherige Amtsdauer vorher endet, sind Ersatzwahlen als
+Einzelwahlen durchzuführen.65
+
+5
+
+Der Regierungsrat erlässt nötigenfalls die für die Durchführung einer
+Volkswahl an der Urne erforderlichen Weisungen.66
+
+Art. 120
+
+Anpassung des Gemeindeabstimmungsgesetzes
+
+Das Gesetz über das Abstimmungs- und Wahlverfahren in den Gemeinden
+vom 24. Mai 195967 wird wie folgt geändert:
+Artikel 11 erhält folgenden neuen Absatz 2:
+«In gleicher Weise können die in Abs. 1 genannten Organe oder
+Stimmbürger bestimmen, dass das Urnenverfahren oder ein allfällig nötig
+werdender zweiter Wahlgang ausserhalb der Gemeindeversammlung
+durchzuführen sei.»
+Artikel 16 erhält folgenden neuen Absatz 5:
+«Bei Urnenwahlen oder einzelnen Wahlgängen ausserhalb der
+Gemeindeversammlung ist die Wählbarkeit nicht auf bekanntgemachte
+Wahlvorschläge beschränkt und können Wahlvorschläge mit Zustimmung
+des Vorgeschlagenen wieder zurückgezogen werden.»
+Art. 120a68
+
+Anpassung des Staatsverwaltungsgesetzes
+
+Artikel 34 Absatz 1 und 3 des Staatsverwaltungsgesetzes vom 8. Juni 199769
+werden aufgehoben. Die Sachüberschrift lautet neu: «Vorzeitiger Rücktritt».
+Art. 121
+
+Verwaltungsgericht
+
+Bis zum Erlass des neuen Gerichtsorganisationsgesetzes bleiben für die
+Beurteilung von Verwaltungssachen die in der bisherigen Gesetzgebung
+bezeichneten Instanzen zuständig.
+Art. 122
+
+Gewährleistung
+
+Der Kantonsrat ist bevollmächtigt, Verfassungsbestimmungen mit der
+Bundesverfassung in Übereinstimmung zu bringen, die allenfalls durch die
+Bundesversammlung als mit der Bundesverfassung in Widerspruch stehend
+erklärt werden.
+
+Kantonsverfassung
+
+1
+
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+101
+
+LB XIII, 1; geändert durch Nachtrag vom 23. Oktober 1983, in Kraft seit 23. Oktober
+1983 (LB XVIII, 258), Nachtrag vom 20. Mai 1984, in Kraft seit 20. Mai 1984 (LB XIX,
+25), Nachtrag vom 8. Juni 1986, in Kraft seit 8. Juni 1986 (LB XIX, 316), Nachtrag vom
+4. Juni 1989, in Kraft seit 4. Juni 1989 (LB XX, 321), Nachtrag vom 17. Mai 1992, in
+Kraft seit 17. Mai 1992 (LB XXII, 69), Nachtrag vom 9. Juni 1996, in Kraft seit 9. Juni
+1996 (LB XXIV, 47), Nachtrag vom 22. September 1996, in Kraft seit 15. Februar 1997
+(LB XXIV, 73), Nachtrag vom 8. Juni 1997, in Kraft seit 8. Juni 1997 (LB XXIV, 315),
+Nachtrag vom 29. November 1998, in Kraft seit 29. November 1998 (LB XXV, 150),
+Nachtrag vom 2. Dezember 2001 (Staatsleitungsreform zur Verkleinerung des
+Regierungsrates auf fünf Mitglieder), in Kraft seit 1. Juli 2002 (ABl 2001, Anhang
+[Abstimmungsvorlage vom 2. Dezember 2001, S. 72] und 1469), Nachtrag vom
+2. Dezember 2001 (Aufhebung der Amtszeitbeschränkung für Regierungsmitglieder),
+in Kraft seit 1. Juli 2002 (ABl 2001, Anhang [Abstimmungsvorlage vom 2. Dezember
+2001, S. 79] und 1469), und Nachtrag vom 28. November 2004 (Neuregelung des
+Elektrizitätswerks Obwalden), in Kraft seit 1. Januar 2005 (ABl 2004, Anhang
+[Abstimmungsvorlage vom 28. November 2004, S. 14] und 1505)
+Fassung gemäss Nachtrag vom 23. Oktober 1983
+Aufgehoben durch Nachtrag vom 8. Juni 1997
+Aufgehoben durch Nachtrag vom 29. November 1998
+Geändert durch Nachtrag vom 29. November 1998
+Aufgehoben durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 22. September 1996
+Geändert durch Nachtrag vom 22. September 1996
+Geändert durch Nachtrag vom 8. Juni 1997
+Aufgehoben durch Nachtrag vom 8. Juni 1997
+Fassung gemäss Nachtrag vom 29. November 1998
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 2. Dezember 2001 (Amtszeitbeschränkung)
+Geändert durch Nachtrag vom 22. September 1996
+Fassung gemäss Nachtrag vom 8. Juni 1997
+Fassung gemäss Nachtrag vom 29. November 1998
+Aufgehoben durch Nachtrag vom 8. Juni 1997
+Fassung gemäss Nachtrag vom 8. Juni 1997
+Fassung gemäss Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+SR 101
+Fassung gemäss Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+SR 101
+Fassung gemäss Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+Aufgehoben durch Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 4. Juni 1989
+Fassung gemäss Nachtrag vom 29. November 1998
+Aufgehoben durch Nachtrag vom 28. November 2004
+Geändert durch Nachtrag vom 29. November 1998
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 29. November 1998
+Geändert durch Nachtrag vom 17. Mai 1992
+Geändert durch Nachtrag vom 29. November 1998
+Aufgehoben durch Nachtrag vom 29. November 1998
+Aufgehoben durch Nachtrag vom 29. November 1998
+Geändert durch Nachtrag vom 2. Dezember 2001 (Staatsleitungsreform)
+Geändert durch Nachtrag vom 2. Dezember 2001 (Staatsleitungsreform)
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 17. Mai 1992
+Fassung gemäss Nachtrag vom 22. September 1996
+Eingefügt durch Nachtrag vom 22. September 1996
+Geändert durch Nachtrag vom 22. September 1996
+Aufgehoben durch Nachtrag vom 22. September 1996
+Fassung gemäss Nachtrag vom 22. September 1996
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 8. Juni 1997
+Geändert durch Nachtrag vom 17. Mai 1992
+Fassung gemäss Nachtrag vom 17. Mai 1992
+Fassung gemäss Nachtrag vom 29. November 1998
+Fassung gemäss Nachtrag vom 29. November 1998
+Eingefügt durch Nachtrag vom 29. November 1998
+
+Kantonsverfassung
+
+61
+62
+63
+64
+65
+66
+67
+68
+69
+
+Eingefügt durch Nachtrag vom 29. November 1998
+Geändert durch Nachtrag vom 9. Juni 1996
+Geändert durch Nachtrag vom 9. Juni 1996
+Absatz 3 eingefügt durch Nachtrag vom 29. November 1998
+Eingefügt durch Nachtrag vom 29. November 1998
+Eingefügt durch Nachtrag vom 29. November 1998
+LB X, 38
+Eingefügt durch Nachtrag vom 29. November 1998
+LB XXIV, 320
+
+101
