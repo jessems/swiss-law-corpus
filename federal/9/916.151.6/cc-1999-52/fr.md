@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur le catalogue des variétés de céréales, de pommes de terre, de plantes fourragères, de plantes oléagineuses et à fibres ainsi que de betteraves (Ordonnance sur le catalogue des variétés)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020101-fr-pdf-a.pdf"
+version: "2002-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le catalogue des variétés de céréales, de pommes de terre,
 de plantes fourragères, de plantes oléagineuses et à fibres
 ainsi que de betteraves1
 (Ordonnance sur le catalogue des variétés)
-du 7 décembre 1998 (Etat le 15 janvier 2002)
+du 7 décembre 1998 (Etat le 19 février 2002)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 4, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences2,
@@ -191,9 +191,6 @@ Djebel
 1998
 Estérel
 1997
-1
-Fétiche
-1996
 5
 
 2
@@ -204,16 +201,15 @@ Fétiche
 2 rangs
 6 rangs
 6 rangs
-2 rangs
 
 SECOBRA Recherches, Maule, F
 Bay. Pflanzenzuchtges., München, D
 PBI, Trumpington, Cambridge, UK
 SERASEM, Perenchies, F
 SECOBRA Recherches, Maule, F
-SERASEM, Perenchies, F
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juillet 2001 (RO 2001 1723).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juillet 2001 (RO 2001 1723). Mise
+à jour selon le ch. I de l'O de l'OFAG du 1er fév. 2002 (RO 2002 265).
 
 916.151.6
 
@@ -227,10 +223,13 @@ ment
 
 Responsable de la sélection conservatrice
 
+Fétiche1
 Gunda
 
+1996
 1997
 
+2 rangs
 2 rangs
 
 Hiberna
@@ -266,6 +265,7 @@ Ulla
 2 rangs
 6 rangs
 
+SERASEM, Perenchies, F
 Landw. Lehranstalt Triesdorf,
 Weidenbach, D
 Bay. Pflanzenzuchtges., München, D
@@ -511,6 +511,8 @@ Ostar
 Ostro
 Sertel
 
+4
+
 1995
 1992
 1990
@@ -527,16 +529,6 @@ DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 
-9. Triticale/X Triticosecale Wittm.
-Triticale d’automne:
-Brio
-
-4
-
-1991
-
-DSP, Delley, CH
-
 916.151.6
 
 Catalogue des variétés
@@ -548,6 +540,9 @@ Enregistrement
 
 Responsable de la sélection conservatrice
 
+9. Triticale/X Triticosecale Wittm.
+Triticale d’automne:
+Brio
 Delrac
 Hybridel
 Lasko2
@@ -559,6 +554,7 @@ Trado
 Tridel
 Trimaran
 
+1991
 1998
 1998
 1983
@@ -570,6 +566,7 @@ Trimaran
 1994
 1995
 
+DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 Poznanska Hodowla Roslin PP, Poznan, PL
@@ -587,8 +584,8 @@ Sandro
 Trado
 1998
 
-Dénomination de
-la variété
+Dénomination
+de la variété
 
 Inscription
 
@@ -602,19 +599,58 @@ Région
 Précocité
 d’examen**
 
-Responsable de la sélection
-conservatrice
+Responsable
+de la sélection conservatrice
+
+Novartis Seeds SA,
+Lombez, F
+SICA L.G. Services,
+Riom, F
+Limagrain Genetics,
+Riom, F
+Limagrain Genetics,
+Riom, F
+KWS, Einbeck, D
+CIBA-GEIGY AG,
+Basel, CH
+SICA L.G. Services,
+Riom, F
+Rustica Semences,
+Blagnac, F
+Pioneer Overseas, USA
+Semences Nickerson SA,
+Paris, F
+Semences Nickerson SA,
+Paris, F
+Pioneer Overseas, USA
+Pioneer Hi-Bred,
+Freiburg-Munzingen, D
+RAGT, Rodez, F
+Pioneer Génétique,
+Oucques, F
+Pioneer Overseas, USA
+KWS, Einbeck, D
+Pioneer Overseas, USA
+
+10. Maïs/Zea mays L
+Abondance
 
 2000
-1997
 
 m.e.
-m.e.
 
-N
 N
 
 précoce
+
+Accent2
+
+1997
+
+m.e.
+
+N
+
 mi-précoce
 
 Accu Anjou 246 1999
@@ -633,14 +669,19 @@ N
 
 mi-précoce
 
+Ambros
 Antares
 
+2002
 1996
 
 m.e.
+m.e.
 
 N
+N
 
+mi-précoce
 précoce
 
 Attribut
@@ -657,7 +698,7 @@ Aviso2
 
 1988
 
-Baccara
+Baccara2
 Baltimore
 
 2000
@@ -682,7 +723,7 @@ Banguy
 
 1996
 
-Belonia
+Belonia2
 Benicia
 Birko
 Cecilia
@@ -719,7 +760,7 @@ tardive
 
 Centéna
 Chambord
-Clarisia
+Clarisia2
 
 2001
 2000
@@ -737,58 +778,14 @@ mi-tardive
 tardive
 mi-précoce
 
-Novartis Seeds, Lombez, F
-SICA L.G. Services,
-Riom, F
-Limagrain Genetics,
-Riom, F
-Limagrain Genetics,
-Riom, F
-CIBA-GEIGY AG,
-Basel, CH
-SICA L.G. Services,
-Riom, F
-Rustica Semences,
-Blagnac, F
-Pioneer Overseas, USA
-Semences Nickerson SA,
-Paris, F
-Semences Nickerson SA,
-Paris, F
-Pioneer Overseas, USA
-Pioneer Hi-Bred, FreiburgMunzingen, D
-RAGT, Rodez, F
-Pioneer Génétique,
-Oucques, F
-Pioneer Overseas, USA
-KWS, Einbeck, D
-Pioneer Overseas, USA
-
-10. Maïs/Zea mays L
-Abondance
-Accent
-
-*
-**
-
-m.g. :
-m.e. :
-N:
-S:
-
-admission sur la base des essais d’homologation comme maïs grains
-admission sur la base des essais d’homologation comme maïs d’ensilage
-aptitude à la culture principale testée au nord des Alpes
-aptitude à la culture principale testée au sud des Alpes
-
 5
 
 916.151.6
 
 Agriculture
 
-Dénomination de
-la variété
+Dénomination
+de la variété
 
 Inscription
 
@@ -799,8 +796,8 @@ Région
 Précocité
 d’examen**
 
-Responsable de la sélection
-conservatrice
+Responsable
+de la sélection conservatrice
 
 Darius
 
@@ -812,7 +809,7 @@ N
 
 mi-tardive
 
-Dea
+Dea2
 
 1983
 
@@ -823,16 +820,16 @@ N
 mi-tardive
 
 Delprim
+Diplomat
 DK 183
-
-1996
-1993
-
 DK 2502
 DK 300
 DSP 18255
 Elita
 
+1996
+2002
+1993
 1988
 1993
 2001
@@ -862,13 +859,6 @@ tardive
 mi-précoce
 mi-précoce
 
-D.J. Van der Have BV,
-Kapelle, NL
-Pioneer Génétique,
-Oucques, F
-DSP, Delley, CH
-RAGT, Rodez, F
-
 Etendard
 Euris2
 Eurostar
@@ -893,6 +883,20 @@ mi-précoce
 mi-précoce
 mi-tardive
 
+D.J. Van der Have BV,
+Kapelle, NL
+Pioneer Génétique,
+Oucques, F
+DSP, Delley, CH
+KWS, Einbeck, D
+RAGT, Rodez, F
+RAGT, Rodez, F
+RAGT, Rodez, F
+DSP, Delley, CH
+Pioneer Hi-Bred,
+Freiburg-Munzingen, D
+KWS, Einbeck, D
+
 Facet
 
 1994
@@ -903,7 +907,7 @@ N
 
 précoce
 
-Felicia
+Felicia2
 
 1996
 
@@ -940,14 +944,18 @@ mi-précoce
 
 Galice
 Gamma
+Gavott
+Goldenso
 Goldion
 Goldmeru
-Graf
-Granat
+Graf2
+Granat2
 
 1995
 1995
 1996
+2002
+2002
 1997
 1997
 1995
@@ -955,7 +963,7 @@ Granat
 
 Helix
 Justina
-Kallista
+Kallista2
 
 1997
 2001
@@ -965,6 +973,8 @@ m.e.
 m.g.
 m.e.
 m.e.
+m.g.
+m.e.
 m.e.
 m.e.
 m.g.
@@ -973,6 +983,8 @@ m.g.
 m.e.
 m.g.
 
+N
+N
 N
 N
 N
@@ -987,6 +999,8 @@ N
 
 mi-tardive
 mi-précoce
+précoce
+mi-tardive
 précoce
 précoce
 précoce
@@ -1032,6 +1046,16 @@ N
 
 mi-précoce
 
+LG 2234
+
+2002
+
+m.e.
+
+N
+
+précoce
+
 LG 2236
 
 2001
@@ -1042,7 +1066,7 @@ N
 
 mi-précoce
 
-LG 2240
+LG 22402
 
 1997
 
@@ -1056,39 +1080,17 @@ LG 2243
 
 1996
 
-LG 22532
-
-1991
-
 m.g.
 m.e.
-m.e.
 
-N
 N
 N
 
 mi-tardive
 mi-précoce
-mi-précoce
-
-LG 2265
-
-1998
-
-m.e.
-
-N
-
-mi-précoce
 
 6
 
-RAGT, Rodez, F
-RAGT, Rodez, F
-DSP, Delley, CH
-Pioneer Hi-Bred, FreiburgMunzingen, D
-KWS, Einbeck, D
 Coop de Pau, Pau, F
 Rustica Semences,
 Blagnac, F
@@ -1103,6 +1105,8 @@ CIBA-GEIGY AG,
 Basel, CH
 KWS, Einbeck, D
 KWS, Einbeck, D
+KWS, Einbeck, D
+DSP, Delley, CH
 Zelder, Gennep, NL
 Zelder, Gennep, NL
 RAGT, Rodez, F
@@ -1118,11 +1122,9 @@ SICA L.G. Services,
 Riom, F
 SICA L.G. Services,
 Riom, F
-SICA L.G. Services,
+Limagrain Genetics SA,
 Riom, F
-SICA L.G. Services,
-Riom, F
-SICA L.G. Services,
+Limagrain Genetics SA,
 Riom, F
 SICA L.G. Services,
 Riom, F
@@ -1133,8 +1135,8 @@ Riom, F
 
 Catalogue des variétés
 
-Dénomination de
-la variété
+Dénomination
+de la variété
 
 Inscription
 
@@ -1145,8 +1147,28 @@ Région
 Précocité
 d’examen**
 
-Responsable de la sélection
-conservatrice
+Responsable
+de la sélection conservatrice
+
+LG 22532
+
+1991
+
+m.e.
+
+N
+
+mi-précoce
+
+LG 2265
+
+1998
+
+m.e.
+
+N
+
+mi-précoce
 
 LG 2275
 
@@ -1189,18 +1211,37 @@ N
 mi-tardive
 
 Major
-Mona
 
 1999
-1986
 
 m.e.
-m.g.
 
-N
 N
 
 mi-tardive
+
+SICA L.G. Services,
+Riom, F
+SICA L.G. Services,
+Riom, F
+Limagrain Genetics SA,
+Riom, F
+SICA L.G. Services,
+Riom, F
+Hilleshög-NK,
+St-Sauveur, F
+Hilleshög-NK,
+St-Sauveur, F
+KWS, Einbeck, D
+
+Mona2
+
+1986
+
+m.g.
+
+N
+
 mi-tardive
 
 Monopol
@@ -1208,6 +1249,35 @@ Natalia
 
 1997
 1994
+
+Nescio
+
+2002
+
+m.g.
+m.g.
+m.e.
+m.e.
+
+N
+S
+S
+N
+
+mi-précoce
+mi-tardive
+mi-précoce
+précoce
+
+Oldham
+
+2002
+
+m.e.
+
+N
+
+mi-précoce
 
 Olivin
 Pactol
@@ -1217,19 +1287,10 @@ Pactol
 
 m.g.
 m.g.
-m.e.
-m.g.
-m.g.
 
-N
-S
-S
 N
 N
 
-mi-précoce
-mi-tardive
-mi-précoce
 mi-tardive
 mi-tardive
 
@@ -1243,27 +1304,43 @@ S
 
 mi-précoce
 
+Pernel
+PR35P12
+PR39G12
 Prinz
 Romario
+Sandrina
 Silor
 Silpro
-Speciosa
+Speciosa2
 Symphony
 
+2002
+2002
+2002
 1998
 2001
+2002
 1998
 1998
 2000
 1997
 
+m.e.
+m.g.
+m.g.
 m.g.
 m.g./m.e.
+m.g.
 m.e.
 m.e.
 m.g./m.e.
 m.g.
 
+N
+S
+N
+N
 N
 N
 N
@@ -1271,8 +1348,12 @@ N
 S
 N
 
+précoce
+mi-tardive
+mi-précoce
 mi-tardive
 mi-tardive
+mi-précoce
 mi-tardive
 mi-précoce
 mi-tardive
@@ -1308,27 +1389,44 @@ mi-précoce
 précoce
 mi-précoce
 
-Limagrain Genetics
-Riom, F
-SICA L.G. Services,
-Riom, F
-Hilleshög-NK,
-St-Sauveur, F
-Hilleshög-NK,
-St-Sauveur, F
-KWS, Einbeck, D
+Vermont
+
+2002
+
+m.e.
+
+N
+
+précoce
+
+*
+**
+
+m.g.:
+m.e.:
+N:
+S:
+
 Pioneer Génétique
 Oucques, F
 KWS, Einbeck, D
 Pioneer Génétique,
 Oucques, F
+Semences Nickerson SA,
+Longué, F
+Novartis Seeds SA,
+Saint Sauveur, F
 KWS, Einbeck, D
 CIBA-GEIGY,
 Rueil-Malmaison, F
 Hilleshög-NK,
 St-Sauveur, F
 KWS, Einbeck, D
+Pioneer Overseas, USA
+Pioneer Overseas, USA
 KWS, Einbeck, D
+KWS, Einbeck, D
+Pioneer Overseas, USA
 DSP, Delley, CH
 DSP, Delley, CH
 Pioneer Overseas, USA
@@ -1337,7 +1435,15 @@ Kapelle, NL
 APZ, Bernburg, D,
 KWS, Einbeck, D
 KWS, Einbeck, D
-Pioneer Hi-Bred, FreiburgMunzingen, D
+Pioneer Hi-Bred,
+Freiburg-Munzingen, D
+Novartis Seeds SA,
+Saint Sauveur, F
+
+admission sur la base des essais d’homologation comme maïs grains
+admission sur la base des essais d’homologation comme maïs d’ensilage
+aptitude à la culture principale testée au nord des Alpes
+aptitude à la culture principale testée au sud des Alpes
 
 7
 

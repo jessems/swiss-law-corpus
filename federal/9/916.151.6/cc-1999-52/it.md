@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (Ordinanza sul catalogo delle varietà)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020101-it-pdf-a.pdf"
+version: "2002-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e da fibra nonché di barbabietole1
 916.151.6
 
 (Ordinanza sul catalogo delle varietà)
-del 7 dicembre 1998 (Stato 15 gennaio 2002)
+del 7 dicembre 1998 (Stato 19 febbraio 2002)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 4 capoverso 3 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -80,7 +80,7 @@ Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Allegato 15
 (art. 1)
@@ -197,7 +197,6 @@ Orzo autunnale:
 Antonia
 Astrid
 Baretta
-
 5
 
 1999
@@ -212,7 +211,8 @@ SECOBRA Recherches, Maule, F
 Bay. Pflanzenzuchtges., München, D
 Streng’s Erben, Uffenheim, D
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 2 lug. 2001 (RU 2001 1723).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 2 lug. 2001 (RU 2001 1723). Aggiornato
+giusta il n. I dell’O dell’UFAG del 1° feb. 2002 (RU 2002 265).
 
 3
 
@@ -396,7 +396,7 @@ Betrieb Realta, Rothenbrunnen, CH
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Designazione delle varietà
 
@@ -617,7 +617,8 @@ Tipo di
 utilizzazione*
 
 Regione
-di prova**
+di
+prova**
 
 Precocità
 
@@ -634,10 +635,12 @@ N
 N
 N
 N
+N
 
 precoce
 semiprecoce
 semitardiva
+semiprecoce
 semiprecoce
 precoce
 semiprecoce
@@ -650,6 +653,7 @@ Novartis Seeds, Lombez, F
 SICA L.G. Services, Riom, F
 Limagrain Genetics, Riom, F
 Limagrain Genetics, Riom, F
+KWS, Einbeck, D
 CIBA-GEIGY AG, Basel, CH
 SICA L.G. Services, Riom, F
 Rustica Semences, Blagnac, F
@@ -669,6 +673,10 @@ g.g.
 S
 g.g.
 N
+g.g.
+N
+g.g.
+S
 
 semitardiva
 semiprecoce
@@ -678,14 +686,18 @@ semitardiva
 precoce
 tardiva
 semitardiva
+tardiva
+semiprecoce
 
 10. Granturco/Zea mays L.
 Abondance
 2000
-Accent
+Accent2
 1997
 Accu Anjou 246 1999
 Alibi Anjou 230 1999
+Ambros
+2002
 Antares
 1996
 Attribut
@@ -693,7 +705,7 @@ Attribut
 2
 Aviso
 1988
-Baccara
+Baccara2
 Baltimore
 
 2000
@@ -703,8 +715,7 @@ Banguy
 
 1996
 
-Belonia
-Benicia
+Belonia2
 
 2000
 1999
@@ -712,15 +723,23 @@ Benicia
 2001
 1995
 2001
+2000
+1996
 
+Benicia
 Birko
 Cecilia
 Centéna
+Chambord
+Clarisia2
+
+6
 
 g.i.
 g.i.
 g.g.
 g.g.
+g.i.
 g.i.
 g.i.
 g.g.
@@ -739,21 +758,15 @@ Freiburg-Munzingen, D
 RAGT, Rodez, F
 Pioneer Génétique, Oucques, F
 Pioneer Overseas, USA
-
-* g.g Ammissione, sulla base delle prove d’omologazione, come granturco da granella
-g.i. Ammissione, sulla base delle prove d’omologazione, come granturco d’insilamento
-
-6
+KWS, Einbeck, D
+Pioneer Overseas, USA
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Designazione
 delle varietà
-
-** N
-S
 
 Ammissione
 
@@ -761,49 +774,30 @@ Tipo di
 utilizzazione*
 
 Regione
-di prova**
+di
+prova**
 
 Precocità
 
 Responsabile della selezione
 per la conservazione delle varietà
 
-Varietà la cui attitudine alla coltura principale al Nord delle Alpi è stata provata
-Varietà la cui attitudine alla coltura principale al Sud delle Alpi è stata provata
-
-Chambord
-Clarisia
 Darius
 
 2000
-1996
-2000
 
-g.g.
-g.g.
 g.g.
 
 N
-S
-N
 
-tardiva
-semiprecoce
 semitardiva
 
-Dea
-Delprim
-DK 183
+Dea2
 
 1983
 1996
+2002
 1993
-
-DK 2502
-DK 300
-DSP 18255
-Elita
-
 1988
 1993
 2001
@@ -836,7 +830,6 @@ tardiva
 semiprecoce
 semiprecoce
 
-Etendard
 Euris2
 Eurostar
 Facet
@@ -865,7 +858,20 @@ semiprecoce
 semitardiva
 precoce
 
-Felicia
+D.J. Van der Have BV,
+Kapelle, NL
+Pioneer Génétique, Oucques, F
+DSP, Delley, CH
+KWS, Einbeck, F
+RAGT, Rodez, F
+RAGT, Rodez, F
+RAGT, Rodez, F
+DSP, Delley, CH
+Pioneer Hi-Bred,
+Freiburg-Munzingen, D
+KWS, Einbeck, D
+
+Felicia2
 
 1996
 
@@ -880,10 +886,12 @@ Flash
 Furio G-4207
 Galice
 Gamma
+Gavott
+Goldenso
 Goldion
 Goldmeru
-Graf
-Granat
+Graf2
+Granat2
 
 2000
 1996
@@ -891,6 +899,8 @@ Granat
 1995
 1995
 1996
+2002
+2002
 1997
 1997
 1995
@@ -898,7 +908,7 @@ Granat
 
 Helix
 Justina
-Kallista
+Kallista2
 
 1997
 2001
@@ -917,6 +927,10 @@ g.i.
 N
 g.i.
 N
+g.g.
+N
+g.i.
+N
 g.i.
 N
 g.i.
@@ -938,11 +952,13 @@ semiprecoce
 semitardiva
 semiprecoce
 precoce
+semitardiva
 precoce
 precoce
 precoce
 precoce
-semiprecoce
+precoce
+semi-precoce
 semiprecoce
 precoce
 semiprecoce
@@ -951,14 +967,36 @@ Kuxxar
 LG 2185
 LG 2222
 LG 2227
-LG 2236
-LG 2240
-LG 2243
+LG 2234
 
 2001
 1999
 1999
 1998
+2002
+
+g.g.
+g.i.
+g.g.
+g.g.
+g.i.
+
+N
+N
+N
+N
+N
+
+tardiva
+precoce
+semiprecoce
+semiprecoce
+precoce
+
+LG 2236
+LG 22402
+LG 2243
+
 2001
 1997
 1996
@@ -975,7 +1013,7 @@ LG 2292
 Magellan2
 Magister
 Major
-Mona
+Mona2
 
 1999
 1996
@@ -983,14 +1021,6 @@ Mona
 1999
 1986
 
-g.g.
-N
-g.i.
-N
-g.g.
-N
-g.g.
-N
 g.i.
 N
 g.g.
@@ -1016,10 +1046,6 @@ N
 g.g.
 N
 
-tardiva
-precoce
-semiprecoce
-semiprecoce
 semiprecoce
 semiprecoce
 semitardiva
@@ -1034,19 +1060,15 @@ semitardiva
 semitardiva
 semitardiva
 
-KWS, Einbeck, D
-Pioneer Overseas, USA
-D.J. Van der Have BV,
-Kapelle, NL
-Pioneer Génétique, Oucques, F
-DSP, Delley, CH
-RAGT, Rodez, F
-RAGT, Rodez, F
-RAGT, Rodez, F
-DSP, Delley, CH
-Pioneer Hi-Bred,
-Freiburg-Munzingen, D
-KWS, Einbeck, D
+Delprim
+Diplomat
+DK 183
+DK 2502
+DK 300
+DSP 18255
+Elita
+Etendard
+
 Coop de Pau, Pau, F
 Rustica Semences, Blagnac, F
 D.J. Van der Have BV,
@@ -1058,6 +1080,8 @@ SICA L.G. Services, Riom, F
 CIBA-GEIGY AG, Basel, CH
 KWS, Einbeck, D
 KWS, Einbeck, D
+KWS, Einbeck, D
+DSP, Delley, CH
 Zelder, Gennep, NL
 Zelder, Gennep, NL
 RAGT, Rodez, F
@@ -1070,6 +1094,8 @@ RAGT, Rodez, F
 SICA L.G. Services, Riom, F
 SICA L.G. Services, Riom, F
 SICA L.G. Services, Riom, F
+Limagrain Genetics, SA,
+Riom, F
 SICA L.G. Services, Riom, F
 SICA L.G. Services, Riom, F
 SICA L.G. Services, Riom, F
@@ -1097,7 +1123,8 @@ Tipo di
 utilizzazione*
 
 Regione
-di prova**
+di
+prova**
 
 Precocità
 
@@ -1109,44 +1136,72 @@ Natalia
 
 1997
 1994
-1999
-1995
+2002
 
 N
 S
 S
 N
-N
 
 semiprecoce
 semitardiva
 semiprecoce
-semitardiva
-semitardiva
+precoce
 
 KWS, Einbeck, D
 Pioneer Génétique, Oucques, F
 
-Olivin
-Pactol
+Nescio
 
 g.g.
 g.g.
 g.i.
+g.i.
+
+Oldham
+
+2002
+
+g.i.
+
+N
+
+semiprecoce
+
+Olivin
+Pactol
+
+1999
+1995
+
 g.g.
 g.g.
 
+N
+N
+
+semitardiva
+semitardiva
+
 Pankora
+Pernel
+PR35P12
+PR39G12
 Prinz
 Romario
+Sandrina
 Silor
 Silpro
-Speciosa
+Speciosa2
 Symphony
 
 1995
+2002
+2002
+2002
 1998
 2001
+2002
 1998
 1998
 2000
@@ -1154,9 +1209,17 @@ Symphony
 
 g.g.
 S
+g.i.
+N
+g.g.
+S
+g.g
+N
 g.g.
 N
 g.g./g.i. N
+g.g.
+N
 g.i.
 N
 g.i.
@@ -1166,8 +1229,12 @@ g.g.
 N
 
 semiprecoce
+precoce
+semitardiva
+semiprecoce
 semitardiva
 semitardiva
+semiprecoce
 semitardiva
 semiprecoce
 semitardiva
@@ -1203,13 +1270,42 @@ semiprecoce
 precoce
 semiprecoce
 
+Vermont
+
+2002
+
+g.i.
+
+N
+
+precoce
+
+*
+
+g.g.:
+g.i.:
+
+**
+
+N:
+S:
+
 8
 
+Semences Nickerson SA,
+Longué, F
+Novartis Seeds SA,
+Saint Sauveur, F
 KWS, Einbeck, D
-CIBA-GEIGY, RueilMalmaison, F
+CIBA-GEIGY,
+Rueil-Malmaison, F
 Hilleshög-NK, St-Sauveur, F
 KWS, Einbeck, D
+Pioneer Overseas, USA
+Pioneer Overseas, USA
 KWS, Einbeck, D
+KWS, Einbeck, D
+Pioneer Overseas, USA
 DSP, Delley, CH
 DSP, Delley, CH
 Pioneer Overseas,USA
@@ -1220,10 +1316,18 @@ KWS, Einbeck D
 KWS, Einbeck, D
 Pioneer Hi-Bred,
 Freiburg-Munzingen, D
+Novartis Seeds SA,
+Saint Sauveur, F
+
+Ammissione, sulla base delle prove d’omologazione, come granturco da granella
+Ammissione, sulla base delle prove d’omologazione, come granturco
+d’insilamento
+Varietà la cui attitudine alla coltura principale al Nord delle Alpi è stata provata
+Varietà la cui attitudine alla coltura principale al Sud delle Alpi è stata provata
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Lista B:
 Varietà di cui sono autorizzate in Svizzera la produzione e
@@ -1402,7 +1506,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75).
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Allegato 37
 (art. 3)
@@ -1651,7 +1755,7 @@ KWS, D
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Designazione
 delle varietà
@@ -1987,7 +2091,7 @@ Advanta Seeds, NL
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Designazione
 delle varietà
@@ -2307,7 +2411,7 @@ Steinach, D
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Designazione
 delle varietà
@@ -2497,7 +2601,7 @@ KWS, D
 
 18
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 916.151.6
 
@@ -2588,11 +2692,7 @@ Paradis
 Poya
 Pronto
 Quito
-Sierra
-Silvia
 
-2000
-2000
 2000
 2000
 2000
@@ -2626,8 +2726,6 @@ DSP, CH
 DSP, CH
 Rustica, F
 Asgrow I, USA
-DSP, CH
-DSP, CH
 
 8
 
@@ -2637,11 +2735,23 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75).
 
 916.151.6
 
-O dell'UFAG sul catalogo delle varietà
+O dell’UFAG sul catalogo delle varietà
 
 Designazione delle varietà
 
 Ammissione
+
+Responsabile della selezione per la
+conservazione delle varietà
+
+Sierra
+Silvia
+
+2000
+2000
+
+DSP, CH
+DSP, CH
 
 3. Colza / Brassica napus L. (partim)
 Constant
@@ -2656,9 +2766,6 @@ Orlando
 2001
 WRG 175
 2001
-
-Responsabile della selezione per la
-conservazione delle varietà
 
 Dekalb, F
 NPZ, D
