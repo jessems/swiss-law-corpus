@@ -1,0 +1,77 @@
+---
+jurisdiction: "GE"
+number: "D 1 30.04"
+title: "Règlement concernant la répartition des produits du monopole de l'alcool et des naturalisations ainsi que de la part de l'Etat au droit des pauvres"
+lang: "fr"
+version: "1994-01-01"
+source: "https://www.lexfind.ch/tolv/172910/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31188"
+format: "pdf"
+---
+
+Règlement concernant la répartition des produits
+du monopole de l'alcool et des naturalisations
+ainsi que de la part de l'Etat au droit des
+pauvres(2)
+
+D 1 30.04
+
+Tableau historique
+du 3 février 1928
+(Entrée en vigueur : 8 mars 1928)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête :
+Art. 1 (2)
+1 L'attribution des allocations destinées à combattre l'alcoolisme et à soutenir les oeuvres d'assistance, qui figurent au budget, est faite par le Conseil d'Etat comme suit :
+a) 10% du produit du monopole de l'alcool;
+b) un tiers du produit des naturalisations;
+c) 30% du produit du droit des pauvres.
+2 L'exécution des décisions du Conseil d'Etat quant à la répartition de ces allocations est confiée aux départements compétents.
+Art. 2 (2)
+Les oeuvres de bienfaisance qui désirent obtenir une allocation sur le produit du droit des pauvres, des naturalisations ou de la dîme de l'alcool doivent en présenter la demande, par
+écrit, au Conseil d'Etat.
+Art. 3 (2)
+Le département compétent établit un questionnaire auquel les oeuvres prévues à l'article 2 ont à répondre. Le questionnaire prévoit des demandes de renseignements, notamment sur
+le but de l'oeuvre, les noms des membres du comité, le nombre des membres de l'oeuvre ou de la société, le montant des cotisations, les dons reçus au cours du dernier exercice, les
+cotisations encaissées, le montant des autres ressources et leur désignation, le nombre des personnes assistées et leur nationalité, le montant et la nature des secours accordés, le
+montant des frais généraux et celui des réserves. Celles des oeuvres qui publient un rapport annuel doivent le joindre à la demande.
+Art. 4 (3)
+Pour les allocations au montant de 10 000 F et plus et qui, de ce fait, doivent faire l'objet d'une loi, le Conseil d'Etat fixe dans chaque cas les conditions auxquelles elles peuvent être
+accordées.
+Art. 5 (2)
+Le département de l'économie et de la santé est chargé de l'application du présent règlement.
+
+RSG
+
+Intitulé
+
+D 1 30.04
+
+R concernant la répartition des produits du monopole de l'alcool et des naturalisations ainsi que de
+la part de l'Etat au droit des pauvres
+
+Date d'adoption
+03.02.1928
+
+Entrée en
+vigueur
+08.03.1928
+
+Modifications :
+1. Refonte du règlement
+2. n. : (d. : 1-42-5) 1;
+n.t. : intitulé du règlement, 3, 5
+Création du RSG
+3. n.t. : 4
+4. n.t. : dénomination du département (5)
+
+28.12.192828.12.1928
+30.12.1958
+01.04.1959
+
+03.05.1960
+22.12.1993
+
+06.05.1960
+01.01.1994
