@@ -4,23 +4,21 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordinanza del DFF del 28 novembre 1996 sulle agevolazioni fiscali e l'interesse di mora per l'imposta sugli oli minerali"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20020101-it-pdf-a.pdf"
+version: "2002-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20021026/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20021026-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-su le agevolazioni fiscali e l’interesse di mora
-per l’imposta sugli oli minerali
-
 641.612
-
-del 28 novembre 1996 (Stato 28 dicembre 2001)
+Ordinanza del DFF
+sulle agevolazioni fiscali e l’interesse di mora per l’imposta
+sugli oli minerali1
+del 28 novembre 1996 (Stato 26 novembre 2002)
 
 Il Dipartimento federale delle finanze,
-vista la legge federale del 21 giugno 19961 sull’imposizione degli oli minerali
+vista la legge federale del 21 giugno 19962 sull’imposizione degli oli minerali
 (LIOm);
-vista l’ordinanza del 20 novembre 19962 sull’imposizione degli oli minerali
+vista l’ordinanza del 20 novembre 19963 sull’imposizione degli oli minerali
 (OIOm),
 ordina:
 
@@ -39,7 +37,47 @@ Interesse di mora
 
 buti non sospendono l’inizio dell’assoggettamento all’interesse.
 
-Sezione 2: Restituzione dell’imposta per gli idrocarburi gassosi
+Sezione 1a:4 Esenzione dall’imposta di carburanti per aeromobili
+Art. 2a
+1 Il petrolio per il rifornimento di aeromobili impiegati nel traffico di linea o nel ri-
+
+manente traffico aereo commerciale, utilizzato per voli esonerati o non esonerati
+dall’imposta, può essere acquistato in esenzione da imposta, sempre che:
+a.
+
+la quantità non esente da imposta sia tassata a posteriori; e
+
+b.
+
+la compagnia aerea effettui per anno civile su aerodromi doganali svizzeri
+dei rifornimenti per almeno 300 milioni di litri di petrolio per aeromobili.
+
+RU 1997 48
+1
+Nuovo testo giusta il n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647).
+2
+RS 641.61
+3
+RS 641.611
+4
+Introdotta dal n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647).
+
+1
+
+641.612
+
+Imposte
+
+2 La quantità non esente da imposta è calcolata in base alla bolletta di rifornimento o
+
+al consumo medio dell’aeromobile e alla quantità di minuti di volo.
+3 Per il rifornimento in esenzione da imposta occorre un’autorizzazione della Dire-
+
+zione generale delle dogane.
+
+4 L’esenzione dall’imposta di carburanti per aeromobili può essere accordata anche nella procedura di restituzione.Sezione 2: Restituzione
+dell’imposta per gli idrocarburi gassosi
+
 Art. 3
 L’imposta è restituita su:
 a.
@@ -49,18 +87,6 @@ l’1,2 per mille del volume imponibile all’atto del trasbordo nelle autociste
 b.
 
 lo 0,9 per mille del volume imponibile all’atto del trasbordo nei carri cisterna.
-
-RU 1997 48
-1
-RS 641.61
-2
-RS 641.611
-
-1
-
-641.612
-
-Imposte
 
 Sezione 3: Restituzione dell’imposta all’agricoltura
 Art. 4
@@ -90,6 +116,8 @@ Veicoli e macchine
 
 1 La restituzione integrale è accordata per i seguenti veicoli a motore a due assi:
 
+2
+
 a.
 
 trattori;
@@ -102,10 +130,14 @@ c.
 
 carri con motore;
 
+641.612
+
+Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+
 d.
 
 veicoli agricoli combinati giusta l’articolo 161 capoverso 3 dell’ordinanza
-del 19 giugno 19953 concernente le esigenze tecniche per i veicoli stradali;
+del 19 giugno 19955 concernente le esigenze tecniche per i veicoli stradali;
 
 e.
 
@@ -122,11 +154,6 @@ Superfici determinanti
 1 Per determinare le cifre di superficie si tiene conto delle superfici e colture se-
 
 guenti:
-
-3
-
-2
-
 a.
 
 terreno prativo (naturale o artificiale), ossia le superfici foraggere sulle quali
@@ -135,12 +162,6 @@ terreno prativo (naturale o artificiale), ossia le superfici foraggere sulle qua
 b.
 
 aerodromi, piazze d’esercizio e campi militari sui quali è stata effettuata almeno una falciatura foraggera con un apparecchio a motore durante il periodo di restituzione;
-
-RS 741.41
-
-641.612
-
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
 
 c.
 
@@ -188,6 +209,8 @@ Coefficiente
 
 a.
 
+5
+
 terreno prativo
 
 1
@@ -203,6 +226,16 @@ c.
 terreni coltivi
 
 1,7
+
+RS 741.41
+
+3
+
+641.612
+
+Imposte
+
+Coefficiente
 
 d.
 
@@ -260,12 +293,6 @@ Computo delle superfici di terreni prativi nelle regioni di montagna
 
 di terreni prativi è calcolata secondo l’effettivo del bestiame.
 2 Il numero di animali è moltiplicato per i coefficienti qui appresso:
-
-3
-
-641.612
-
-Imposte
 
 Coefficiente
 
@@ -339,6 +366,11 @@ Diversi generi di carburanti
 1 Il consumo secondo norma giusta l’articolo 4 è ripartito come segue per genere di
 
 carburante:
+
+4
+
+Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+
 a.
 
 solo veicoli azionati con motore a benzina:
@@ -359,6 +391,8 @@ veicoli azionati con motore a benzina e diesel:
 35% benzina,
 65% olio diesel.
 
+641.612
+
 2 Il petrolio, il white spirit e i carburanti ottenuti da materie prime rinnovabili sono
 
 parificati all’olio diesel.
@@ -367,9 +401,6 @@ Art. 9
 Indennità agli uffici comunali della campicoltura
 
 L’indennità della Confederazione ammonta a 7 franchi:
-
-4
-
 a.
 
 per l’esame di ogni singola domanda ed eventuali chiarimenti;
@@ -377,10 +408,6 @@ per l’esame di ogni singola domanda ed eventuali chiarimenti;
 b.
 
 per ogni quarto d’ora iniziato, per la collaborazione a controlli aziendali.
-
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
-
-641.612
 
 Sezione 4: Restituzione dell’imposta alla silvicoltura
 Art. 10
@@ -405,6 +432,23 @@ benzina o di motore diesel.
 
 persone che sfruttano una foresta a proprio rischio e pericolo.
 
+Sezione 4a:6 Altre restituzioni dell’imposta
+Art. 10a
+1 Le merci la cui utilizzazione non è nota al momento in cui sorge il credito fiscale
+vanno assoggettate all’aliquota d’imposta più elevata.
+
+6
+
+Introdotta dal n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647).
+
+5
+
+641.612
+
+Imposte
+
+2 Se è comprovato l’uso conforme all’agevolazione doganale, è rimborsata la differenza tra l’aliquota più elevata e quella inferiore.
+
 Sezione 5: Disposizioni finali
 Art. 11
 
@@ -413,37 +457,19 @@ Abrogazione e modifica del diritto vigente
 1. Sono abrogate:
 a.
 
-l’ordinanza del 28 maggio 19754 concernente la restituzione del dazio sui
+l’ordinanza del 28 maggio 19757 concernente la restituzione del dazio sui
 carburanti;
 
 b.
 
-l’ordinanza del 15 agosto 19725 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
+l’ordinanza del 15 agosto 19728 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
 
-2. L’ordinanza del DFF del 5 novembre 19876 sulle merci reversali è modificata
+2. L’ordinanza del DFF del 5 novembre 19879 sulle merci reversali è modificata
 come segue:
 Allegato, parte II
 Abrogato
 
-4
-5
-6
-
-[RU 1975 989, 1987 2345]
-[RU 1972 2117, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 n. I, II, 1995 4425
-all. 1 n. II 1]
-[RU 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
-808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 650 1409 2415 2553 2757, 1997
-48 art. 11 n. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
-1381 1448 2201. RU 1999 2474 art. 3 lett. a]
-
-5
-
-641.612
-
-Imposte
-
-3. L’ordinanza del DFF del 15 giugno 19907 sulle competenze penali dell’Amministrazione delle dogane è modificata come segue:
+3. L’ordinanza del DFF del 15 giugno 199010 sulle competenze penali dell’Amministrazione delle dogane è modificata come segue:
 Preambolo
 ...
 Art. 2 lett. a
@@ -455,20 +481,31 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
 7
+8
+9
+
+10
 
 6
 
+[RU 1975 989, 1987 2345]
+[RU 1972 2117, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 n. I, II, 1995 4425
+all. 1 n. II 1]
+[RU 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
+808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 650 1409 2415 2553 2757, 1997
+48 art. 11 n. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
+1381 1448 2201. RU 1999 2474 art. 3 lett. a]
 RS 631.31. Le modificazioni qui appresso sono inserite nel testo menzionato.
 
 641.612
 
 Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
 
-Allegato 18
+Allegato 111
 (art. 1)
 
 Agevolazioni fiscali
-Voce di tariffa9 Designazione della merce
+Voce di tariffa12 Designazione della merce
 
 Aliquota di favore
 Imposta
@@ -483,7 +520,8 @@ a 15°C
 fr.
 
 Gruppo 1: Trasporti pubblici
-2707. 1010
+2707.
+1010
 2010
 3010
 4010
@@ -491,19 +529,8 @@ Gruppo 1: Trasporti pubblici
 6010
 9110
 9910
-2709. 0010
-2710. 1111
-1112
-1119
-1911
-1912
-1919
-2711.
-1110
-1210
-1310
-1410
-1910
+2709.
+0010
 
 benzolo
 toluolo
@@ -516,6 +543,31 @@ oli di creosoto
 altri prodotti della voce 2707
 Oli greggi di petrolio
 o di minerali bituminosi
+
+154.—
+154.—
+154.—
+154.—
+
+esente
+esente
+esente
+esente
+
+154.—
+154.—
+154.—
+154.—
+
+esente
+esente
+esente
+esente
+
+154.—
+
+esente
+
 benzina e sue frazioni
 white spirit
 oli di questa voce
@@ -533,34 +585,12 @@ butilene e butadiene
 – – altri
 
 154.—
-154.—
-154.—
-154.—
-
-esente
-esente
-esente
-esente
-
-154.—
-154.—
-154.—
-154.—
-
-esente
-esente
-esente
-esente
-
-154.—
-154.—
 161.50
 172.80
 165.60
 172.80
 172.80
 
-esente
 esente
 esente
 esente
@@ -581,6 +611,20 @@ esente
 
 esente
 esente
+
+2710.
+1111
+1112
+1119
+1911
+1912
+1919
+2711.
+1110
+1210
+1310
+1410
+1910
 
 Le seguenti corse
 di imprese pubbliche
@@ -606,8 +650,8 @@ fr.
 2110
 2910
 
-8
-9
+11
+12
 
 – gassosi:
 – – gas di petrolio
@@ -645,40 +689,52 @@ per 1000 l
 a 15°C
 fr.
 
-2901. 1011
+2901.
+
+Idrocarburi aciclici, gassosi
+1011
 2110
 2210
 2310
 2411
 2911
-2905. 1110
-3824. 9030
 
-Idrocarburi aciclici, gassosi
+91.80
+91.80
+91.80
+91.80
+91.80
+91.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+
+2905.
+1110
 
 metanolo
+
+59.90
+
+esente
+
+9030
+
 estere metilico di colza
 
-91.80
-91.80
-91.80
-91.80
-91.80
-91.80
-59.90
 122.80
 
 esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+
+3824.
 
 Gruppo 2: Agricoltura, silvicoltura, pesca professionale
-2710. 1111
+2710.
+1111
 1912
 
 benzina e sue frazioni
@@ -694,33 +750,29 @@ Per l’agricoltura,
 la silvicoltura e la
 pesca professionale
 
-Gruppo 3: Carburanti per determinate utilizzazioni stazionarie10
-2707. 1010
-2010
-3010
-4010
-5010
-6010
-9110
-9910
-2709. 0010
-2710. 1111
-1112
-1119
-1911
-1912
-1919
-2901. 1091
-2421
-2991
-2902. 1110
-1910
-2010
-10
+Gruppo 3: Carburanti per determinate utilizzazioni stazionarie13
+2707.
+8.80
+8.80
+8.80
+8.80
 
-11
+esente
+esente
+esente
+esente
 
-8
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+
+0010
 
 benzolo
 toluolo
@@ -733,49 +785,29 @@ oli di creosoto
 altri prodotti della voce 2707
 Oli greggi di petrolio
 o di minerali bituminosi
+
+8.80
+
+1111
+1112
+1119
+1911
+1912
+1919
+
 benzina e sue frazioni
 white spirit
 oli di questa voce
 petrolio
 olio diesel
 oli di questa voce
-Idrocarburi aciclici,
-diversi da quelli gassosi
-Idrocarburi ciclici
 
-8.80
-8.80
-8.80
-8.80
-
-esente
-esente
-esente
-esente
-
-8.80
-8.80
-8.80
-8.80
-
-esente
-esente
-esente
-esente
-
-8.80
 8.80
 9.20
 3.—
 9.50
 3.—
 3.—
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
 
 esente
 esente
@@ -784,12 +816,23 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
-esente
-esente
-esente
+
+1010
+2010
+3010
+4010
+5010
+6010
+9110
+9910
+2709.
+2710.
+
+13
+
+14
+
+8
 
 – Propulsione di
 motori per impianti di cogenerazione
@@ -797,7 +840,7 @@ motori per impianti di cogenerazione
 la produzione di
 energia elettrica
 (propulsione di
-generatori)11
+generatori)14
 – Prova al banco
 di motori nuovi di
 costruzione propria
@@ -818,6 +861,106 @@ Designazione della merce
 Aliquota di favore
 Imposta
 
+2901.
+1091
+2421
+2991
+2902.
+
+Idrocarburi aciclici,
+diversi da quelli gassosi
+
+Impiego
+
+Supplemento
+fiscale
+
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+8.80
+
+esente
+
+8.80
+
+esente
+
+8.80
+
+esente
+
+Idrocarburi ciclici
+1110
+1910
+2010
 3010
 4110
 4210
@@ -826,7 +969,9 @@ Imposta
 6010
 7010
 9010
-2905. 1110
+
+2905.
+1110
 1210
 1410
 1510
@@ -834,7 +979,8 @@ Imposta
 1910
 2210
 2910
-2909. 1910
+2909.
+1910
 2010
 3010
 4210
@@ -843,14 +989,13 @@ Imposta
 4910
 5010
 6010
-3811. 9010
+3811.
+9010
 
-3814. 0010
-
-3817. 0010
-3824. 9030
-
-...
+3814.
+0010
+3817.
+0010
 
 Alcoli aciclici
 e loro derivati alogenati,
@@ -876,87 +1021,6 @@ compresi altrove; preparazioni
 per togliere pitture e vernici
 Alchilbenzeni e alchilnaftaleni
 in miscele
-Prodotti chimici e preparazioni delle
-industrie chimiche o delle industrie
-connesse (comprese quelle costituite
-da miscele di prodotti naturali), non
-nominati né compresi altrove
-Carburanti di altri prodotti di base
-
-Impiego
-
-Supplemento
-fiscale
-
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-8.80
-
-esente
-
-8.80
-
-esente
-
-8.80
-
-esente
-
-8.80
-
-esente
 
 9
 
@@ -971,8 +1035,27 @@ Designazione della merce
 Aliquota di favore
 Imposta
 
+3824.
+9030
+
+...
 2710.
 1992
+
+Prodotti chimici e preparazioni delle
+industrie chimiche o delle industrie
+connesse (comprese quelle costituite
+da miscele di prodotti naturali), non
+nominati né compresi altrove
+Carburanti di altri prodotti di base
+
+8.80
+
+esente
+
+8.80
+
+esente
 
 oli per il riscaldamento:
 – extra leggero
@@ -997,11 +1080,11 @@ fiscale
 esente
 
 – Propulsione di motori per impianti di
-cogenerazione12
+cogenerazione15
 – Impianti fissi per la
 produzione di
 energia elettrica
-(propulsione di generatori)12 13
+(propulsione di generatori)15 16
 
 per 1000 l
 a 15°C
@@ -1077,28 +1160,26 @@ per 1000 l
 a 15°C
 fr.
 
-2901. 1011
+2901.
+
+Idrocarburi aciclici, gassosi
+1011
 2110
 2210
 2310
 2411
-2911
 
-12
-13
+15
+16
 
 10
 
-Idrocarburi aciclici, gassosi
-
-1.10
 1.10
 1.10
 1.10
 1.10
 1.10
 
-esente
 esente
 esente
 esente
@@ -1111,10 +1192,6 @@ impianti fissi per
 la produzione di
 energia elettrica e
 di impianti di
-cogenerazione
-– Prova al banco di
-motori e di turbine
-a gas nuovi, di costruzione propria
 
 L’olio da riscaldamento per il riscaldamento può essere utilizzato solo se il consumatore
 ha depositato un impegno di garanzia presso la Direzione generale delle dogane.
@@ -1132,13 +1209,25 @@ Designazione della merce
 Aliquota di favore
 Imposta
 
+2911
+
 Impiego
 
 Supplemento
 fiscale
 
+1.10
+
+esente
+
+cogenerazione
+– Prova al banco di
+motori e di turbine
+a gas nuovi, di costruzione propria
+
 Gruppo 4: Altri
-2710. 1191
+2710.
+1191
 
 benzina e sue frazioni
 
@@ -1146,7 +1235,7 @@ benzina e sue frazioni
 
 esente
 
-2710. 1191
+1191
 
 benzina e sue frazioni
 
@@ -1154,7 +1243,7 @@ benzina e sue frazioni
 
 esente
 
-2710. 1911
+1911
 
 petrolio per aeromobili
 
@@ -1162,7 +1251,7 @@ esente
 
 esente
 
-2710. 1911
+1911
 
 petrolio per aeromobili
 
@@ -1170,7 +1259,7 @@ petrolio per aeromobili
 
 esente
 
-2710. 1999
+1999
 
 gasolio
 
@@ -1178,17 +1267,29 @@ gasolio
 
 esente
 
-2905. 1110
-3824. 9030
+1110
 
 metanolo
-estere metilico di colza
 
 59.90
+
+esente
+
+9030
+
+estere metilico di colza
+
 122.80
 
 esente
-esente
+
+2710.
+2710.
+
+2710.
+2710.
+2905.
+3824.
 
 Per la trasformazione
 petrolchimica
@@ -1207,9 +1308,8 @@ petrolchimici
 Prove per l’impiego
 nell’agricoltura e
 nella silvicoltura,
-sempre
-che non si eseguano
-trasporti
+sempre che non si
+eseguano trasporti
 
 11
 

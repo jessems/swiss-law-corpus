@@ -4,22 +4,22 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Verordnung des EFD vom 28. November 1996 über die Steuerbegünstigungen und den Verzugszins bei der Mineralölsteuer"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20020101-de-pdf-a.pdf"
+version: "2002-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20021026/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20021026-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des EFD
 über die Steuerbegünstigungen und
-den Verzugszins bei der Mineralölsteuer
+den Verzugszins bei der Mineralölsteuer1
 
 641.612
 
-vom 28. November 1996 (Stand am 28. Dezember 2001)
+vom 28. November 1996 (Stand am 26. November 2002)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf das Mineralölsteuergesetz vom 21. Juni 19961
-und auf die Mineralölsteuerverordnung vom 20. November 19962 (MinöStV),
+gestützt auf das Mineralölsteuergesetz vom 21. Juni 19962
+und auf die Mineralölsteuerverordnung vom 20. November 19963 (MinöStV),
 verordnet:
 
 1. Abschnitt: Tarif und Verzugszins
@@ -36,6 +36,43 @@ Verzugszins
 2 Einsprachen und Beschwerden gegen Verfügungen, mit denen eine Abgabe festge-
 
 setzt wird, hemmen den Beginn der Zinspflicht nicht.
+
+1a. Abschnitt:4 Steuerbefreiung von Flugtreibstoffen
+Art. 2a
+1 Flugpetrol zum Betanken von Luftfahrzeugen im Linien- oder übrigen gewerbs-
+
+mässigen Luftverkehr, das für steuerbefreite und nicht steuerbefreite Flüge verwendet wird, kann steuerfrei bezogen werden, sofern:
+a.
+
+die nicht steuerfreie Menge nachträglich versteuert wird; und
+
+b.
+
+die Fluggesellschaft auf schweizerischen Zollflugplätzen mindestens
+300 Millionen Liter Flugpetrol pro Kalenderjahr tankt.
+
+2 Die nicht steuerfreie Menge wird auf Grund des Betankungsscheines ermittelt oder
+
+auf Grund des Durchschnittsverbrauchs des Luftfahrzeugs und der Anzahl Flugminuten berechnet.
+
+AS 1997 48
+1
+Fassung gemäss Ziff. I der V des EFD vom 15. Okt. 2002 (AS 2002 3647).
+2
+SR 641.61
+3
+SR 641.611
+4
+Eingefügt durch Ziff. I der V des EFD vom 15. Okt. 2002 (AS 2002 3647).
+
+1
+
+641.612
+
+Steuern
+
+3 Für den steuerbefreiten Bezug ist eine Bewilligung der Oberzolldirektion erforderlich.
+4 Die Steuerbefreiung für Flugtreibstoffe kann auch im Verfahren der Rückerstattung gewährt werden.
 
 2. Abschnitt: Steuerrückerstattung für gasförmige Kohlenwasserstoffe
 Art. 3
@@ -54,18 +91,6 @@ Art. 4
 Grundsatz
 
 1 Der Normverbrauch eines landwirtschaftlichen Betriebes berechnet sich wie folgt:
-
-AS 1997 48
-1
-SR 641.61
-2
-SR 641.611
-
-1
-
-641.612
-
-Steuern
 
 a.
 
@@ -90,6 +115,10 @@ Fahrzeuge und Maschinen
 
 1 Die volle Rückerstattung wird für folgende zweiachsige Motorfahrzeuge gewährt:
 
+5
+
+2
+
 a.
 
 Traktoren;
@@ -105,16 +134,22 @@ Motorkarren;
 d.
 
 landwirtschaftliche Kombinationsfahrzeuge nach Artikel 161 Absatz 3 der
-Verordnung vom 19. Juni 19953 über die technischen Anforderungen an
+Verordnung vom 19. Juni 19955 über die technischen Anforderungen an
 Strassenfahrzeuge;
+
+SR 741.41
+
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
 e.
 
+641.612
+
 die in der Landwirtschaft üblichen Geländefahrzeuge.
 
-2 Die halbe Rückerstattung wird für Einachstraktoren, Motormäher, Motorbodenfrä-
+2 Die halbe Rückerstattung wird für Einachstraktoren,
 
-sen, Motoreggen und -hacken, selbstfahrende Gras- und Heuerntemaschinen gewährt.
+Motormäher, Motorbodenfräsen, Motoreggen und -hacken, selbstfahrende Gras- und Heuerntemaschinen gewährt.
 Art. 6
 
 Massgebende Flächen
@@ -122,11 +157,6 @@ Massgebende Flächen
 1 Zur Festsetzung der Flächenziffer werden folgende Flächen und Kulturen berück-
 
 sichtigt:
-
-3
-
-2
-
 a.
 
 Wiesland (Natur- und Kunstwiesen), das heisst Futterflächen, die während
@@ -147,12 +177,6 @@ wurden;
 d.
 
 Rebland, das heisst Rebkulturen und Rebschulen;
-
-SR 741.41
-
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
-641.612
 
 e.
 
@@ -224,6 +248,12 @@ f.
 Obst- und Forstbaumschulen
 
 1,5
+
+3
+
+641.612
+
+Steuern
 
 g.
 
@@ -302,14 +332,6 @@ Rinder
 
 0,35
 
-3
-
-641.612
-
-Steuern
-
-Faktor
-
 g.
 
 Kühe
@@ -349,11 +371,12 @@ a.
 
 nur mit Benzin betriebene Fahrzeuge:
 
+100 % Benzin;
+
 b.
 
 nur mit Dieselöl betriebene Fahrzeuge:
 
-100 % Benzin;
 12 % Benzin, 88 % Dieselöl;
 
 c.
@@ -366,7 +389,13 @@ betriebene Fahrzeuge:
 2 Petrol, White Spirit und Treibstoffe aus erneuerbaren Rohstoffen sind dem Die-
 
 selöl gleichgestellt.
+4
+
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
+
 Art. 9
+
+641.612
 
 Entschädigung an die Ackerbaustellen
 
@@ -389,17 +418,11 @@ Arbeiten und Transporte gewährt und nach den dort aufgeführten Normsätzen ber
 die verschiedenen Transporte und Arbeiten nach Anhang 3 wie folgt berechnet:
 a.
 
-4
-
 Transporte nach Ziffer 1: der Normverbrauch wird für Benzin berechnet und
 im Verhältnis der Leistungsstärke der Fahrzeuge auf Benzin und Dieselöl
 aufgeteilt, wobei der Dieselölanteil mit dem Faktor 0,71 multipliziert wird;
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
 b.
-
-641.612
 
 Arbeiten nach den Ziffern 2–4: der Antragsteller muss für die Fahrzeuge und
 Maschinen mit Benzin- bzw. mit Dieselmotor getrennte Angaben über Mengen und Flächen machen.
@@ -407,6 +430,24 @@ Maschinen mit Benzin- bzw. mit Dieselmotor getrennte Angaben über Mengen und Fl
 3 Als Waldbewirtschafter im Sinne von Artikel 61 Absatz 2 MinöStV gelten Perso-
 
 nen, die den Wald auf eigene Rechnung und Gefahr bewirtschaften.
+
+4a. Abschnitt:6 Andere Steuerrückerstattungen
+Art. 10a
+1 Waren, deren Verwendung im Zeitpunkt der Entstehung der Steuerforderung nicht
+
+bekannt ist, sind zum höheren Satz zu versteuern.
+2 Bei Nachweis der steuerbegünstigten Verwendung wird die Differenz zwischen
+dem höheren und dem tieferen Satz rückerstattet.
+
+6
+
+Eingefügt durch Ziff. I der V des EFD vom 15. Okt. 2002 (AS 2002 3647).
+
+5
+
+641.612
+
+Steuern
 
 5. Abschnitt: Schlussbestimmungen
 Art. 11
@@ -416,16 +457,16 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Verordnung vom 28. Mai 19754 über die Rückerstattung von Treibstoffzöllen;
+die Verordnung vom 28. Mai 19757 über die Rückerstattung von Treibstoffzöllen;
 
 b.
 
-die Verordnung vom 15. August 19725 über die Rückerstattung der Treibstoff-Zollabgaben an die Land- und Forstwirtschaft.
+die Verordnung vom 15. August 19728 über die Rückerstattung der Treibstoff-Zollabgaben an die Land- und Forstwirtschaft.
 
-2. Die Revers-Verordnung vom 5. November 19876 wird wie folgt geändert:
+2. Die Revers-Verordnung vom 5. November 19879 wird wie folgt geändert:
 Anhang, Teil II
 Aufgehoben
-3. Die Verordnung des EFD vom 15. Juni 19907 über die Strafkompetenzen der
+3. Die Verordnung des EFD vom 15. Juni 199010 über die Strafkompetenzen der
 Zollverwaltung wird wie folgt geändert:
 Ingress
 ...
@@ -437,11 +478,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-4
-5
-6
-
 7
+8
+9
+
+10
+
+6
 
 [AS 1975 989, 1987 2345]
 [AS 1972 2287, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883, 1995 4425 Anhang
@@ -452,17 +495,15 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 AS 1999 2474 Art. 3 Bst. a]
 SR 631.31. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-5
-
 641.612
 
-Steuern
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Anhang 18
+Anhang 111
 (Art. 1)
 
 Steuerbegünstigungen
-Zolltarifnummer9
+Zolltarifnummer12
 
 Warenbezeichnung
 
@@ -478,7 +519,8 @@ bei 15 °C
 Fr.
 
 Gruppe 1: öffentlicher Verkehr
-2707. 1010
+2707.
+1010
 2010
 3010
 4010
@@ -486,13 +528,17 @@ Gruppe 1: öffentlicher Verkehr
 6010
 9110
 9910
-2709. 0010
-2710. 1111
+2709.
+0010
+2710.
+
+1111
 1112
 1119
 1911
 1912
 1919
+
 2711.
 1110
 1210
@@ -511,6 +557,31 @@ Kreosotöle
 andere Erzeugnisse der Nr. 2707
 Erdöle oder Öle aus bituminösen
 Mineralien, roh
+
+154.—
+154.—
+154.—
+154.—
+
+frei
+frei
+frei
+frei
+
+154.—
+154.—
+154.—
+154.—
+
+frei
+frei
+frei
+frei
+
+154.—
+
+frei
+
 Benzin und seine Fraktionen
 White Spirit
 Öle dieser Nummer
@@ -528,34 +599,12 @@ und Butadien
 – – andere
 
 154.—
-154.—
-154.—
-154.—
-
-frei
-frei
-frei
-frei
-
-154.—
-154.—
-154.—
-154.—
-
-frei
-frei
-frei
-frei
-
-154.—
-154.—
 161.50
 172.80
 165.60
 172.80
 172.80
 
-frei
 frei
 frei
 frei
@@ -599,11 +648,9 @@ Fr.
 2110
 2910
 
-8
+11
 
-9
-
-6
+12
 
 – in gasförmigem Zustand:
 – – Erdgas
@@ -620,11 +667,13 @@ Bereinigt gemäss Ziff. I der V des EFD vom 8. Dez. 1998 (AS 1999 595), 30. Mär
 2002 (AS 2001 3383).
 Siehe SR 632.10 Anhang
 
+7
+
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
 Zolltarifnummer
+
+Steuern
 
 Warenbezeichnung
 
@@ -639,41 +688,53 @@ je 1000 l
 bei 15 °C
 Fr.
 
-2901. 1011
+2901.
+1011
 2110
 2210
 2310
 2411
 2911
-2905. 1110
-3824. 9030
 
 Kohlenwasserstoffe, acyclische,
 gasförmige
 
+91.80
+91.80
+91.80
+91.80
+91.80
+91.80
+
+frei
+frei
+frei
+frei
+frei
+frei
+
+2905.
+1110
+
 Methanol
+
+59.90
+
+frei
+
+9030
+
 Rapsmethylester
 
-91.80
-91.80
-91.80
-91.80
-91.80
-91.80
-59.90
 122.80
 
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
+
+3824.
 
 Gruppe 2: Landwirtschaft, Forstwirtschaft, Berufsfischerei
-2710. 1111
+2710.
+1111
 1912
 
 Benzin und seine Fraktionen
@@ -689,8 +750,9 @@ Für die Land- und
 Forstwirtschaft sowie
 die Berufsfischerei
 
-Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen10
-2707. 1010
+Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen13
+2707.
+1010
 2010
 3010
 4010
@@ -698,19 +760,20 @@ Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen10
 6010
 9110
 9910
-2709. 0010
-2710. 1111
+2709.
+
+2710.
+
+13
+
+0010
+
+1111
 1112
 1119
 1911
 1912
 1919
-2901. 1091
-2421
-2991
-2902. 1110
-1910
-2010
 
 Benzol
 Toluol
@@ -721,59 +784,48 @@ Kohlenwasserstoffmischungen
 Phenole
 Kreosotöle
 andere Erzeugnisse der Nr. 2707
+
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+
 Erdöle oder Öle aus bituminösen
 Mineralien, roh
+
+8.80
+
+frei
+
 Benzin und seine Fraktionen
 White Spirit
 Öle dieser Nummer
 Petroleum
 Dieselöl
 Öle dieser Nummer
-Kohlenwasserstoffe, acyclische,
-andere als gasförmige
-Kohlenwasserstoffe, cyclische
 
-8.80
-8.80
-8.80
-8.80
-
-frei
-frei
-frei
-frei
-
-8.80
-8.80
-8.80
-8.80
-
-frei
-frei
-frei
-frei
-
-8.80
 8.80
 9.20
 3.—
 9.50
 3.—
 3.—
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -785,26 +837,24 @@ frei
 für Wärme-KraftKopplungsanlagen
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)11
+Generatoren)14
 – Ausprobieren von
 neuen Motoren eigener Konstruktion auf
 dem Prüfstand
 
-10
-
 Stationäre Verbrennungsmotoren und Gasturbinen dürfen nur mit Brenn- und Treibstoffen
 nach Anhang 5 der Luftreinhalte-Verordnung (SR 814.318.142.1) betrieben werden.
-11 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
+14 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
 arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
 Maschinen und Fahrzeugen.
 
-7
+8
 
 641.612
 
-Zolltarifnummer
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Steuern
+Zolltarifnummer
 
 Warenbezeichnung
 
@@ -812,6 +862,104 @@ Ermässigter
 Steuersatz
 Steuer
 
+2901.
+1091
+2421
+2991
+2902.
+
+Kohlenwasserstoffe, acyclische,
+andere als gasförmige
+
+Verwendung
+Steuerzuschlag
+
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+8.80
+
+frei
+
+8.80
+
+frei
+
+8.80
+
+frei
+
+Kohlenwasserstoffe, cyclische
+1110
+1910
+2010
 3010
 4110
 4210
@@ -820,7 +968,9 @@ Steuer
 6010
 7010
 9010
-2905. 1110
+
+2905.
+1110
 1210
 1410
 1510
@@ -828,7 +978,8 @@ Steuer
 1910
 2210
 2910
-2909. 1910
+2909.
+1910
 2010
 3010
 4210
@@ -837,16 +988,14 @@ Steuer
 4910
 5010
 6010
-3811. 9010
+3811.
+9010
 
-3814. 0010
+3814.
+0010
 
-3817. 0010
-3824. 9030
-
-...
-
-8
+3817.
+0010
 
 Acyclische Alkohole und ihre
 Halogen-, Sulfo-, Nitro- oder
@@ -871,92 +1020,14 @@ anderweit weder genannt noch
 inbegriffen; Zubereitungen zum
 Entfernen von Farben oder Lacken
 Alkylbenzol- und AlkylnaphthalinGemische
-Chemische Erzeugnisse und
-Zubereitungen der chemischen
-Industrie oder verwandter Industrien
-(einschliesslich Mischungen von
-Naturprodukten), anderweit weder
-genannt noch inbegriffen
-Treibstoffe aus anderen Ausgangsstoffen
 
-Verwendung
-Steuerzuschlag
-
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-8.80
-
-frei
-
-8.80
-
-frei
-
-8.80
-
-frei
-
-8.80
-
-frei
+9
 
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
 Zolltarifnummer
+
+Steuern
 
 Warenbezeichnung
 
@@ -964,16 +1035,35 @@ Ermässigter
 Steuersatz
 Steuer
 
+Verwendung
+Steuerzuschlag
+
+3824.
+9030
+
+...
 2710.
 1992
 
+Chemische Erzeugnisse und
+Zubereitungen der chemischen
+Industrie oder verwandter Industrien
+(einschliesslich Mischungen von
+Naturprodukten), anderweit weder
+genannt noch inbegriffen
+Treibstoffe aus anderen Ausgangsstoffen
 Heizöle zu Feuerungszwecken:
 – extraleicht
 
-3.—
+8.80
 
-Verwendung
-Steuerzuschlag
+frei
+
+8.80
+
+frei
+
+3.—
 
 frei
 
@@ -987,20 +1077,17 @@ Fr.
 frei
 
 – Antrieb von Motoren
-für Wärme-KraftKopplungsanlagen12
+für Wärme-KraftKopplungsanlagen15
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)12 13
+Generatoren)15 16
 
 je 1000 l
 bei 15 °C
 Fr.
 
 2711.
-1110
-1210
-1310
-1410
+
 1910
 
 Erdgas und andere gasförmige
@@ -1012,6 +1099,18 @@ Kohlenwasserstoffe:
 – – Ethylen, Propylen,
 Butylen und Butadien
 – – andere
+
+2110
+2910
+
+– in gasförmigem Zustand:
+– – Erdgas
+– – andere
+
+1110
+1210
+1310
+1410
 
 –.90
 1.10
@@ -1029,13 +1128,6 @@ frei
 
 je 1000 kg
 Fr.
-
-2110
-2910
-
-– in gasförmigem Zustand:
-– – Erdgas
-– – andere
 
 2.10
 2.10
@@ -1061,12 +1153,12 @@ je 1000 l
 bei 15 °C
 Fr.
 
-2901. 1011
+2901.
+1011
 2110
 2210
 2310
-2411
-2911
+15
 
 Kohlenwasserstoffe, acyclische, gasförmige
 
@@ -1074,11 +1166,7 @@ Kohlenwasserstoffe, acyclische, gasförmige
 1.10
 1.10
 1.10
-1.10
-1.10
 
-frei
-frei
 frei
 frei
 frei
@@ -1087,28 +1175,21 @@ frei
 – Antrieb von
 Gasturbinen und
 -motoren stationärer
-Stromerzeugungsanlagen und WärmeKraft-Kopplungsanlagen
-– Ausprobieren von
-neuen Motoren und
-Gasturbinen eigener
-Konstruktion auf
-dem Prüfstand
-
-12
+Stromerzeugungsanlagen und Wärme-
 
 Heizöl zu Feuerungszwecken darf nur verwendet werden, wenn der Verbraucher bei der
 Oberzolldirektion eine Verwendungsverpflichtung hinterlegt hat.
-13 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
+16 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
 arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
 Maschinen und Fahrzeugen.
 
-9
+10
 
 641.612
 
-Zolltarifnummer
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Steuern
+Zolltarifnummer
 
 Warenbezeichnung
 
@@ -1116,11 +1197,28 @@ Ermässigter
 Steuersatz
 Steuer
 
+2411
+2911
+
 Verwendung
 Steuerzuschlag
 
+1.10
+1.10
+
+frei
+frei
+
+Kraft-Kopplungsanlagen
+– Ausprobieren von
+neuen Motoren und
+Gasturbinen eigener
+Konstruktion auf
+dem Prüfstand
+
 Gruppe 4: andere
-2710. 1191
+2710.
+1191
 
 Benzin und seine Fraktionen
 
@@ -1128,19 +1226,23 @@ Benzin und seine Fraktionen
 
 frei
 
-2710. 1191
-2710. 1911
+1191
 
 Benzin und seine Fraktionen
-Flugpetrol
 
 2.60
+
+frei
+
+1911
+
+Flugpetrol
+
 frei
 
 frei
-frei
 
-2710. 1911
+1911
 
 Flugpetrol
 
@@ -1148,7 +1250,7 @@ Flugpetrol
 
 frei
 
-2710. 1999
+1999
 
 Gasöl
 
@@ -1156,19 +1258,29 @@ Gasöl
 
 frei
 
-2905. 1110
-3824. 9030
+1110
 
 Methanol
-Rapsmethylester
 
 59.90
+
+frei
+
+9030
+
+Rapsmethylester
+
 122.80
 
 frei
-frei
 
-10
+2710.
+2710.
+
+2710.
+2710.
+2905.
+3824.
 
 Petrochemische
 Umwandlung
@@ -1190,9 +1302,11 @@ Einsatz in der Landund Forstwirtschaft,
 sofern nicht Transporte
 ausgeführt werden
 
+11
+
 641.612
 
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
+Steuern
 
 Anhang 2
 (Art. 4 Abs. 2)
@@ -1206,6 +1320,8 @@ Flächenziffer
 4
 5
 6
+
+12
 
 Normverbrauch in Liter
 Benzin
@@ -1254,11 +1370,9 @@ Dieselöl
 1196
 1275
 
-11
-
 641.612
 
-Steuern
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
 Anhang 3
 (Art. 10 Abs. 1)
@@ -1296,8 +1410,6 @@ transportiertes Holz
 b. Rücken mit Motorseilwinden, Festseilkranen und Mobilseilkranen
 – bis 800 m, je Kubikmeter geseiltes Holz
 – über 800 m, je Kubikmeter geseiltes Holz
-
-12
 
 Benzin
 
@@ -1354,3 +1466,11 @@ Dieselöl
 
 0,8
 0,9
+
+13
+
+641.612
+
+14
+
+Steuern
