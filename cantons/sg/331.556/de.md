@@ -1,0 +1,46 @@
+---
+jurisdiction: "SG"
+number: "331.556"
+title: "Regierungsbeschluss zum Tarifvertrag über die Vergütungen der Krankenversicherer für stereotaktische Brusteingriffe am Zentrum für Tumordiagnostik und Prävention, St.Gallen"
+lang: "de"
+version: "2002-07-01"
+source: "https://www.lexfind.ch/tolv/72667/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14384"
+format: "pdf"
+---
+
+331.556
+
+Regierungsbeschluss
+zum Tarifvertrag über die Vergütungen der Krankenversicherer für
+stereotaktische Brusteingriffe am Zentrum für Tumordiagnostik und
+Prävention, St.Gallen
+vom 30. September 2003 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19942
+als Beschluss:
+
+Art. 1.
+1 Der zwischen dem Zentrum für Tumordiagnostik und Prävention, St.Gallen,
+und santésuisse – Die Schweizer Krankenversicherer abgeschlossene
+Tarifvertrag über die Vergütungen der Krankenversicherer betreffend minimal
+invasive diagnostische Mammaeingriffe mit dem ABBl-Gerät vom
+15. August 2003 3 wird genehmigt.
+Art. 2.
+1 Dieser Beschluss wird ab 1. Juli 2002 angewendet.
+Art. 3.
+1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
+die Krankenversicherung vom 18. März 19944 Beschwerde an den Bundesrat
+erhoben werden.
+Der Präsident der Regierung:
+lic. iur. Hans Ulrich Stöckling
+Der Vizestaatssekretär:
+Fürsprecher Georg Wanner
+
+1 Im Amtsblatt veröffentlicht am 13. Oktober 2003, ABl 2003, 2226; in
+Vollzug ab 1. Juli 2002.
+2 SR 832.10.
+3 ABl 2003, 2227 ff.
+4 SR 832.10.
