@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordonnance du 7 décembre 1998 sur la fixation de droits de douane et sur l'importation de céréales, de matières fourragères, de paille et de marchandises dont les déchets de transformation servent à l'alimentation des animaux (Ordonnance sur l'importation de céréales et de matières fourragères)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de céréales, de matières fourragères, de paille
 et de marchandises dont les déchets de transformation
 servent à l’alimentation des animaux
 (Ordonnance sur l’importation de céréales et de matières fourragères)1
-du 7 décembre 1998 (Etat le 4 septembre 2001)
+du 7 décembre 1998 (Etat le 17 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)2;
@@ -91,24 +91,25 @@ mettent en oeuvre la marchandise importée dans leur propre entreprise;
 d.
 
 offrent la garantie qu’ils fabriquent, avec un rendement usuel, des produits
-convenant à l’alimentation de l’homme; et
+convenant à l’alimentation de l’homme;
 
-e.
+e.5 s’engagent à payer ultérieurement la différence des droits de douane dans la
+mesure où les valeurs de rendement ne sont pas atteintes; et
+f.6
 
-s’engagent à payer ultérieurement la différence des droits de douane dans la
-mesure où les valeurs de rendement fixées par le Département fédéral de
-l’économie (DFE) ne sont pas atteintes.
+s’engagent à utiliser pour l’alimentation humaine au moins 15 % de l’avoine
+et de l’orge comestibles et au moins 45 % du maïs comestible.
 
 3 L’office se prononce par voie de décision sur les requêtes concernant le droit
 d’importer.
 
-Art. 2a5
+Art. 2a7
 
 Contingent tarifaire de blé dur
 
 1 La répartition du contingent tarifaire no 26 (blé dur) n’est pas réglementée.
 2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes
-morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays6, disposent d’un permis général d’importation délivré par l’Office
+morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays8, disposent d’un permis général d’importation délivré par l’Office
 fiduciaire des détenteurs suisses de stocks obligatoires de céréales (OSSOC).
 3 Le blé dur importé au taux du contingent doit servir à fabriquer en moyenne, au
 
@@ -120,35 +121,39 @@ confection de pâtes alimentaires.
 4 Les importateurs et tous les preneurs ne sont autorisés à livrer du blé dur importé
 
 au taux du contingent qu’à des personnes qui se sont engagées envers l’Administration fédérale des douanes à respecter les exigences de l’al. 3.
-Art. 2b7
+Art. 2b9
 
 Contingent tarifaire de blé panifiable
 
 1 Le contingent tarifaire de blé panifiable (contingent tarifaire no 27) est attribué par
 
 mise aux enchères.
-2 Seules ont le droit d’enchérir et d’importer du blé panifiable les personnes morales
-et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement
-du pays8, sont titulaires d’un permis général d’importation délivré par l’OSSOC.
 
 5
 6
 7
 8
+9
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4060).
+Introduite par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4060).
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
 RS 531
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
-RS 531
 
 Importation de semences de céréales et de matières fourragères
 
 916.112.211
 
+2 Seules ont le droit d’enchérir et d’importer du blé panifiable les personnes morales
+et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement
+du pays10, sont titulaires d’un permis général d’importation délivré par l’OSSOC.
 3 L’office peut mettre aux enchères le contingent tarifaire en plusieurs tranches,
 échelonnées dans le temps.
 4 La part de contingent tarifaire attribuée à un enchérisseur se monte au maximum à
@@ -191,25 +196,20 @@ Paiement ultérieur de droits de douane
 
 1 Les marchandises figurant dans l’annexe 1 de l’ordonnance générale du 7 décem-
 
-bre 1998 sur l’importation de produits agricoles9 qui ne sont pas déclarées comme
+bre 1998 sur l’importation de produits agricoles11 qui ne sont pas déclarées comme
 étant destinées à l’alimentation des animaux lors du dédouanement peuvent être utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à raison
 de 10 kg au maximum pour 100 kg brut de marchandise; sont exclus, les produits
 transformés pour lesquels le DFE a fixé des valeurs de rendement. Si la quantité
 maximale est dépassée, les droits de douane prévus doivent être payés sur la différence.
-1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2a, al. 3, est tenue
-de s’acquitter des droits de douane sur la différence par rapport au rendement minimal – numéro de tarif 1001.1039 – au taux applicable au moment de la naissance de
-l’obligation de payer la somme due à titre de droits de douane. Si ce moment ne peut
-être déterminé, on prélève alors les droits de douane les plus élevés applicables au
-cours du trimestre civil concerné.10
-1ter L’entreprise qui ne respecte pas, pour des raisons qualitatives, les rendements
-prévus à l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur la différence
-par rapport au rendement minimal, numéro de tarif 1101.0031, au taux applicable au
-9
-10
+1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2, al. 2, let. f et à
+l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal au taux hors contingent applicable au moment de la naissance de l’obligation de
+payer la somme due à titre de droits de douane. Si ce moment ne peut être déter-
 
+10
+11
+
+RS 531
 RS 916.01
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 326).
 
 3
 
@@ -217,9 +217,14 @@ Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juill
 
 Agriculture
 
+miné, on prélève alors les droits de douane les plus élevés applicables au cours du
+trimestre civil concerné.12
+1ter L’entreprise qui ne respecte pas, pour des raisons qualitatives, les rendements
+prévus à l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur la différence
+par rapport au rendement minimal, numéro de tarif 1101.0031, au taux applicable au
 moment de la naissance de l’obligation de payer la somme due à titre de droits de
 douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane
-les plus élevés applicables au cours du trimestre civil concerné.11
+les plus élevés applicables au cours du trimestre civil concerné.13
 2 L’Administration fédérale des douanes décide du paiement ultérieur sur la base des
 avis des entreprises de transformation ou des contrôles qu’elle y a effectués.
 
@@ -237,7 +242,7 @@ Exécution
 
 n’en dispose pas autrement.
 2 L’exécution de l’ordonnance du DFE du 7 décembre 1998 sur le régime douanier
-préférentiel accordé aux aliments pour animaux et aux oléagineux12 incombe à
+préférentiel accordé aux aliments pour animaux et aux oléagineux14 incombe à
 l’Administration fédérale des douanes.
 
 Art. 7
@@ -246,7 +251,7 @@ Disposition transitoire
 
 En ce qui concerne les marchandises dédouanées, entreposées comme réserves obligatoires avant le 1er juillet 1995, les suppléments de prix non acquittés doivent l’être
 au moment de la réduction. Le montant est calculé selon les droits de douane applicables à la date de la réduction.
-Art. 7a13
+Art. 7a15
 
 Disposition transitoire de la modification du 10 janvier 2001
 
@@ -258,12 +263,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-11
 12
 13
+14
+15
 
 4
 
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
+le ch. I de l'O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
 RS 916.112.231
@@ -273,7 +281,7 @@ Importation de semences de céréales et de matières fourragères
 
 916.112.211
 
-Annexe14
+Annexe16
 (art. 1, al. 1, 3, al. 1 et 2)
 
 Produits relevant de l’ordonnance
@@ -328,7 +336,7 @@ Wilczek:
 3111 – – – – pour l’alimentation des animaux
 3112 – – – – pour usages techniques
 3113 – – – – pour la fabrication de la bière
-14
+16
 
 Mise à jour selon le ch. I de l’O du 26 mai 1999 (RO 1999 1724) et le ch. 15 de l’annexe
 à l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).

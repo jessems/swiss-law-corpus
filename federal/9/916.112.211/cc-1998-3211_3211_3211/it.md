@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordinanza del 7 dicembre 1998 concernente la determinazione delle aliquote di dazio e l'importazione di cereali, alimenti per animali, paglia, strame e merci la cui trasformazione produce residui che servono al foraggiamento (Ordinanza sull'importazione di cereali e di alimenti per animali)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 
 Ordinanza
 
-Ordinanza concernente la determinazione dei dazi e l’importazione
+concernente la determinazione dei dazi e l’importazione
 di cereali, alimenti per animali, paglia e merci la cui trasformazione
 produce residui che servono al foraggiamento
 (Ordinanza sull’importazione di cereali e di alimenti
 per animali)1
-del 7 dicembre 1998 (Stato 4 settembre 2001)
+del 7 dicembre 1998 (Stato 17 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19982 sull’agricoltura;
@@ -84,29 +84,31 @@ RS 632.10 allegato
 
 916.112.211
 
-Agricoltura
-
 d.
+
+Agricoltura
 
 garantiscono, con una resa abituale, la fabbricazione di prodotti idonei
 all’alimentazione umana;
 
-e.
+e.5 si impegnano a pagare posticipatamente la differenza di dazio nella misura in
+cui i valori di resa stabiliti non siano raggiunti;
+f.6
 
-si impegnano a pagare posticipatamente la differenza di dazio nella misura in
-cui i valori di resa stabiliti dal Dipartimento federale dell’economia (DFE)
-non siano raggiunti.
+si impegnano a utilizzare per l’alimentazione umana almeno il 15 per cento
+dell’avena commestibile e dell’orzo commestibile nonché almeno il 45 per
+cento del granoturco commestibile.
 
 3 L’Ufficio federale risolve mediante decisione in merito alla domanda di autorizzazione.
 
-Art. 2a5
+Art. 2a7
 
 Contingente doganale di grano duro
 
 1 La ripartizione del contingente doganale n. 26 (grano duro) non è disciplinata.
 2 È autorizzato a importare grano duro all’aliquota del contingente doganale chi
 dispone di un permesso generale di importazione dell’Ufficio fiduciario dei detentori svizzeri di scorte obbligatorie di cereali (USSOC) giusta l’articolo 8 della legge
-dell’8 ottobre 19826 sull’approvvigionamento del Paese.
+dell’8 ottobre 19828 sull’approvvigionamento del Paese.
 3 Il grano duro importato all’aliquota del contingente doganale deve servire a fabbri-
 
 care in media, nel corso di un trimestre civile, almeno il 64 per cento di prodotti
@@ -118,7 +120,7 @@ all’aliquota del contingente doganale solo alle persone che si sono impegnate 
 confronti dell’Amministrazione federale delle dogane a rispettare i requisiti di cui al
 capoverso 3.
 
-Art. 2b7
+Art. 2b9
 
 Contingente doganale di cereali panificabili
 
@@ -127,29 +129,36 @@ Contingente doganale di cereali panificabili
 gnato mediante vendita all’asta.
 2 È autorizzato a partecipare alla vendita all’asta e a importare cereali panificabili
 chi dispone di un permesso generale di importazione dell’USSOC giusta l’articolo 8
-della legge dell’8 ottobre 19828 sull’approvvigionamento del Paese.
+della legge dell’8 ottobre 198210 sull’approvvigionamento del Paese.
 3 L’Ufficio federale può mettere all’asta il contingente doganale in più parti scaglionate cronologicamente.
-4 La quota del contingente doganale assegnata a ogni offerente ammonta al massimo
-al 20 per cento della parte del contingente doganale messo all’asta.
-5 L’Ufficio federale determina il periodo durante il quale i cereali panificabili assegnati possono essere importati.
 
 5
 6
 7
 8
+9
+10
 
 2
 
-Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4060).
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
+Introdotta dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
 RS 531
 Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
 RS 531
 
 Importazione di cereali da semina e di alimenti
 
-Art. 3
-
 916.112.211
+
+4 La quota del contingente doganale assegnata a ogni offerente ammonta al massimo
+
+al 20 per cento della parte del contingente doganale messo all’asta.
+5 L’Ufficio federale determina il periodo durante il quale i cereali panificabili assegnati possono essere importati.
+
+Art. 3
 
 Agevolazione doganale
 
@@ -182,41 +191,39 @@ Art. 4
 
 Pagamento posticipato dei dazi doganali
 
-1 Le merci specificate nell’allegato 1 dell’ordinanza del 7 dicembre 19989 concer-
+1 Le merci specificate nell’allegato 1 dell’ordinanza del 7 dicembre 199811 concer-
 
 nente l’importazione di prodotti agricoli, che all’atto dello sdoganamento sono
 dichiarate come non destinate all’alimentazione degli animali, possono essere utilizzate per il foraggiamento di questi ultimi, nella media di un anno civile, in ragione di
 10 kg al massimo per ogni 100 kg di merce lorda importata; sono esclusi i prodotti
 trasformati per i quali il DFE ha fissato valori di resa. Se la quantità massima è superata, il dazio previsto deve essere pagato posticipatamente sulla differenza.
-1bis L’azienda di trasformazione che non rispetta le rese stabilite nell’articolo 2a
-capoverso 3 è tenuta al pagamento posticipato del dazio sulla differenza rispetto alla
-resa minima secondo l’aliquota di dazio della voce di tariffa 1001.1039 applicabile
-nel momento in cui sorge l’obbligazione doganale. Se tale momento non può essere
-determinato, si prelevano le aliquote di dazio più elevate applicabili nel corso del
-relativo trimestre civile.10
+1bis L’azienda di trasformazione che non rispetta le rese stabilite nell’articolo 2 capoverso 2 lettera f nonché nell’articolo 2a capoverso 3 è tenuta al pagamento posticipato del dazio sulla differenza rispetto alla resa minima secondo l’aliquota di dazio
+fuori del contingente doganale applicabile nel momento in cui sorge l’obbligazione
+doganale. Se tale momento non può essere determinato, si prelevano le aliquote di
+dazio più elevate applicabili nel corso del relativo trimestre civile.12
 1ter L’azienda di trasformazione che, per motivi qualitativi, non raggiunge le rese
 stabilite nell’articolo 2a capoverso 3 è tenuta al pagamento posticipato del dazio
 sulla differenza rispetto alla resa minima secondo l’aliquota di dazio della voce di
 tariffa 1101.0031 applicabile nel momento in cui sorge l’obbligazione doganale. Se
-tale momento non può essere determinato, si prelevano le aliquote di dazio più elevate applicabili nel corso del relativo trimestre civile.11
-2 L’Amministrazione federale delle dogane decide in merito al pagamento posticipato sulla base delle notifiche delle aziende di trasformazione o dei controlli che vi
-ha effettuato.
 
-9
-10
 11
+12
 
 RS 916.01
-Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
-Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
+Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I dell’O del
+30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
 
 3
 
 916.112.211
 
-Art. 5
-
 Agricoltura
+
+tale momento non può essere determinato, si prelevano le aliquote di dazio più elevate applicabili nel corso del relativo trimestre civile.13
+2 L’Amministrazione federale delle dogane decide in merito al pagamento posticipato sulla base delle notifiche delle aziende di trasformazione o dei controlli che vi
+ha effettuato.
+
+Art. 5
 
 Riserva per il pagamento posticipato
 
@@ -229,7 +236,8 @@ Esecuzione
 1 L’Ufficio federale esegue la presente ordinanza nella misura in cui altre autorità
 
 non siano incaricate della sua esecuzione.
-2 L’Amministrazione federale delle dogane esegue l’ordinanza del DFE del 7 dicembre 199812 concernente le agevolazioni doganali applicabili agli alimenti per
+2 L’Amministrazione federale delle dogane esegue l’ordinanza del DFE del
+7 dicembre 199814 concernente le agevolazioni doganali applicabili agli alimenti per
 animali e ai semi oleosi.
 
 Art. 7
@@ -239,7 +247,7 @@ Disposizione transitoria
 Per le merci sdoganate, immagazzinate in scorte obbligatorie prima del 1° luglio
 1995, devono essere versati al momento della riduzione i sovrapprezzi non pagati.
 L’importo corrisponde all’aliquota doganale in vigore al momento della riduzione.
-Art. 7a13
+Art. 7a15
 
 Disposizione transitoria della modifica del 10 gennaio 2001
 
@@ -251,11 +259,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-12
 13
+14
+15
 
 4
 
+Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
 RS 916.112.231
 Introdotto dal n. I dell’O del 15 giu. 2001 (RU 2001 1658).
 
@@ -263,7 +273,7 @@ Importazione di cereali da semina e di alimenti
 
 916.112.211
 
-Allegato 14
+Allegato 16
 (art. 1 cpv. 1, art. 3 cpv. 1 e 2)
 
 Merci soggette
@@ -299,7 +309,7 @@ Voce di tariffa
 3191
 3192
 
-14
+16
 
 Designazione della merce
 
