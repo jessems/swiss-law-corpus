@@ -1,0 +1,46 @@
+---
+jurisdiction: "SZ"
+number: "232.230"
+title: "Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen"
+lang: "de"
+version: "1976-04-12"
+source: "https://www.lexfind.ch/tolv/83652/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16938"
+format: "pdf"
+---
+
+232.230
+Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über
+1
+die Gewährung gegenseitiger Rechtshilfe in Zivilsachen
+(Vom 11. September 1975)
+
+Der Kantonsrat des Kantons Schwyz,
+2
+
+gestützt auf § 42 der Kantonsverfassung, auf Antrag des Regierungsrates,
+
+beschliesst:
+1.
+Der Kanton Schwyz tritt dem Konkordat über die Gewährung gegenseitiger
+3
+Rechtshilfe in Zivilsachen, vom 9. November 1974, bei.
+2.
+Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
+Kantonsverfassung unterstellt.
+Der Regierungsrat bestimmt den Zeitpunkt des Beitritts des Kantons Schwyz
+zum Konkordat.
+3.
+Dieser Beschluss wird mit dem Konkordatstext im Amtsblatt veröffentlicht und
+in die Gesetzsammlung aufgenommen.
+1
+
+GS 16-696.
+GS 3-161.
+3
+SRSZ 232.230.1.
+2
+
+SRSZ 31.1.2000
+
+1
