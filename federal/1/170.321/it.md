@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Ordinanza del 30 dicembre 1958 concernente la legge sulla responsabilità"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20020101-it-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20040201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente la legge sulla responsabilità1
 
 170.321
 
-del 30 dicembre 1958 (Stato 18 settembre 2001)
+del 30 dicembre 1958 (Stato 27 gennaio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge federale del 14 marzo 19582 su la responsabilità
@@ -26,9 +26,11 @@ ordina:
 
 I. Responsabilità per danni
 Art. 1
-1 Le domande di risarcimento per danni o di indennità a titolo di riparazione fatte
+1 Le domande di risarcimento per danni o di indennità a titolo di riparazione fatte alla
 
-alla Confederazione in virtù della legge sulla responsabilità, devono essere presentate, in due esemplari almeno, per iscritto e con indicazione dei motivi, al Dipartimento federale delle finanze5.
+Confederazione in virtù della legge sulla responsabilità, devono essere presentate, in
+due esemplari almeno, per iscritto e con indicazione dei motivi, al Dipartimento
+federale delle finanze5.
 2 Detto Dipartimento trattiene le domande che ha facoltà di trattare e smista le altre
 
 agli organi competenti.
@@ -69,27 +71,30 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 200
 Autorità federali
 
 2 L’Amministrazione federale delle dogane è competente per le decisioni della sua
-sfera d’attività sulle pretese inferiori a 10 000 franchi.
-3 Le decisioni ai sensi degli articoli 10 capoverso 1 e 19 capoverso 3 della legge sono impugnabili presso la Commissione di ricorso in materia di responsabilità dello
-Stato.8
 
+sfera d’attività sulle pretese inferiori a 10 000 franchi.
+3 Le decisioni ai sensi degli articoli 10 capoverso 1 e 19 capoverso 3 della legge sono
+
+impugnabili presso la Commissione di ricorso in materia di responsabilità dello
+Stato.8
 Art. 3
 1 Il Consiglio federale si pronuncia per scritto entro il termine di tre mesi a contare
-dal giorno del deposito sulle domande di risarcimento e di indennità a titolo di riparazione risultanti dall’attività ufficiale delle persone ai sensi dell’articolo 1 capoverso 1 lettere a–c della legge (art. 10 cpv. 2 della legge); il Dipartimento federale
-delle finanze prepara la presa di posizione.9
+
+dal giorno del deposito sulle domande di risarcimento e di indennità a titolo di riparazione risultanti dall’attività ufficiale delle persone ai sensi dell’articolo 1 capoverso
+1 lettere a–c della legge (art. 10 cpv. 2 della legge); il Dipartimento federale delle
+finanze prepara la presa di posizione.9
 1bis Il Consiglio federale deve indicare con precisione in quale misura accede a una
-
 domanda, nel caso in cui riconosca soltanto parzialmente una pretesa.10.
-2 Il richiedente la cui domanda è respinta del tutto o in parte è informato che il termine perentorio per promuovere un’azione davanti al Tribunale federale è di sei mesi
-a contare dal ricevimento della decisione (art. 20 cpv. 3 della legge).
+2 Il richiedente la cui domanda è respinta del tutto o in parte è informato che il ter-
 
+mine perentorio per promuovere un’azione davanti al Tribunale federale è di sei mesi
+a contare dal ricevimento della decisione (art. 20 cpv. 3 della legge).
 Art. 411
 L’autorità competente secondo gli articoli 2 o 3 capoverso 1 alla quale è stata rivolta
 una domanda di risarcimento o di indennità a titolo di riparazione, deve avvertire
 immediatamente il funzionario contro il quale può essere esercitato il diritto di regresso.
 Art. 512
 1 L’autorità competente secondo la legge del 24 marzo 200013 sul personale federale
-
 (LPers) e le disposizioni d’esecuzione statuisce sul regresso contro un impiegato (art.
 7 della legge) e sulla responsabilità di un impiegato per il danno cagionato (art. 8
 della legge).14
@@ -130,15 +135,13 @@ O sulla responsabilità
 170.321
 
 2 La decisione può essere impugnata presso la Commissione federale di ricorso in
-
 materia di personale federale.
-3 L’autorità di cui fanno o facevano parte le persone ai sensi dell’articolo 1 capo-
-
-verso 1 lettere a–c della legge, statuisce sulla proposizione dell’azione di diritto amministrativo contro tali persone per le pretese di risarcimento della Confederazione ai
+3 L’autorità di cui fanno o facevano parte le persone ai sensi dell’articolo 1 capoverso 1 lettere a–c della legge, statuisce sulla proposizione dell’azione di diritto amministrativo contro tali persone per le pretese di risarcimento della Confederazione ai
 sensi dell’articolo 8 della legge e per le pretese di regresso contestate della Confederazione ai sensi dell’articolo 7 della legge.
-4 L’impiegato che dev’essere citato in giudizio è informato per iscritto con indicazione dei motivi. Gli è accordato il diritto di visione degli atti. Gli è inoltre stabilito
-un termine per presentare le sue osservazioni scritte.15
+4 L’impiegato che dev’essere citato in giudizio è informato per iscritto con indica-
 
+zione dei motivi. Gli è accordato il diritto di visione degli atti. Gli è inoltre stabilito
+un termine per presentare le sue osservazioni scritte.15
 Art. 6
 1 Il Dipartimento federale delle finanze rappresenta la Confederazione nelle proce-
 
@@ -150,10 +153,13 @@ razione può essere rappresentata da un’altra autorità.17
 
 II. La responsabilità penale
 Art. 719
-1 La competenza di autorizzare il perseguimento penale di impiegati (art. 15 della
+1 Il Ministero pubblico della Confederazione è competente per autorizzare il perse-
 
-legge) che non sono menzionati nell’articolo 2 capoverso 1 dell’ordinanza del 3 luglio 200120 sul personale federale (OPers), è data al Ministero pubblico della Confederazione. Prima di decidere, quest’ultimo richiede il parere della direzione
-dell’ufficio o della relativa autorità superiore. Il Ministero pubblico della Confederazione presenta una proposta al Dipartimento federale di giustizia e polizia se:
+guimento penale di funzionari federali (art. 15 della legge).20 Prima di decidere,
+quest’ultimo richiede il parere della direzione dell’ufficio o della relativa autorità
+superiore. Il Ministero pubblico della Confederazione presenta una proposta al
+Dipartimento federale di giustizia e polizia se:
+a. e b. ...21
 
 15
 
@@ -165,14 +171,7 @@ dell’ufficio o della relativa autorità superiore. Il Ministero pubblico della
 19
 
 20
-
-a.
-
-sono interessati impiegati di cui all’articolo 2 capoverso 1 OPers;
-
-b.
-
-sono interessate persone di cui all’articolo 1 lettere d e f della legge;
+21
 
 Nuovo testo giusta il n. II 2 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
 della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
@@ -187,13 +186,20 @@ Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2847).
 Nuovo testo giusta il n. II 2 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
 della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
 (RS 172.220.111.2).
-RS 172.220.111.3
+Nuovo testo giusta il n. 1 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU
+2004 433).
+Abrogate dal n. 1 dell'all. all'O del 19 dic. 2003, con effetto dal 1° feb. 2004 (RU 2004
+433).
 
 3
 
 170.321
 
 Autorità federali
+
+b.
+
+sono interessate persone di cui all’articolo 1 lettere d e f della legge;
 
 c.
 
@@ -205,55 +211,58 @@ l’autorizzazione dev’essere negata;
 
 e.
 
-l’importanza particolare del caso lo richiede.
+... 22
 
-2 Quando, in virtù dell’articolo 105 della legge federale del 15 giugno 193421 sulla
+2 Quando, in virtù dell’articolo 105 della legge federale del 15 giugno 193423 sulla
 
 procedura penale, il Consiglio federale decide il perseguimento penale dell’impiegato per un delitto politico, l’autorizzazione del Dipartimento federale di giustizia e
 polizia richiesta dalla legge sulla responsabilità è considerata concessa.
-Art. 7a22
+Art. 7a24
 Chi ha provocato temerariamente un procedimento secondo l’articolo 7 può essere
 obbligato a risarcire, in tutto o in parte, le spese cagionate alla Confederazione. Per
 determinarne l’ammontare, è applicabile per analogia l’articolo 13 dell’ordinanza del
-10 settembre 196923 sulle tasse e spese nella procedura amministrativa.
+10 settembre 196925 sulle tasse e spese nella procedura amministrativa.
 
 III. Disposizioni finali
 Art. 8
 1 La presente ordinanza entra in vigore il 1° gennaio 1959.
 2 A questa data sono abrogate tutte le disposizioni contrarie, in particolare:
 
-21
 22
 23
 24
 25
 26
 27
+28
+29
 
 4
 
 a.
 
-gli articoli 21, 23 capoverso 3, e 36 capoverso 5 dell’ordinanza del 26 settembre 195224 sui rapporti di servizio dei funzionari dell’amministrazione
+gli articoli 21, 23 capoverso 3, e 36 capoverso 5 dell’ordinanza del 26 settembre 195226 sui rapporti di servizio dei funzionari dell’amministrazione
 generale della Confederazione (regolamento dei funzionari I);
 
 b.
 
-gli articoli 17, 18 capoverso 3, e 29 capoverso 4 dell’ordinanza del 26 settembre 195225 sui rapporti di servizio dei funzionari delle ferrovie federali
+gli articoli 17, 18 capoverso 3, e 29 capoverso 4 dell’ordinanza del 26 settembre 195227 sui rapporti di servizio dei funzionari delle ferrovie federali
 svizzere (regolamento dei funzionari II);
 
 c.
 
 gli articoli 28, 29, 32 capoverso 2, e 41 dell’ordinanza del 26 settembre
-195226 sui rapporti di servizio degli impiegati dell’amministrazione generale
+195228 sui rapporti di servizio degli impiegati dell’amministrazione generale
 della Confederazione (regolamento degli impiegati);
 
 d.
 
 gli articoli 29, 30, 33 capoverso 2, e 42 dell’ordinanza del 28 dicembre
-195027 sui rapporti di servizio degli operai dell’amministrazione generale
+195029 sui rapporti di servizio degli operai dell’amministrazione generale
 della Confederazione (regolamento degli operai).
 
+Abrogata dal n. 1 dell'all. all'O del 19 dic. 2003, con effetto dal 1° feb. 2004 (RU 2004
+433).
 RS 312.0
 Introdotto dal n. I dell’O del 12 feb. 1986, in vigore dal 1° apr. 1986 (RU 1986 354).
 RS 172.041.0
