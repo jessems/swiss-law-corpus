@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Verordnung des BLW vom 23. September 1999 über die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20000101-de-pdf-a.pdf"
+version: "2002-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20020201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20020201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die Einschätzung von Tieren der Schweinegattung
 sowie die Verwendung von technischen Geräten
 zur Qualitätseinstufung
-vom 23. September 1999 (Stand am 21. Dezember 1999)
+vom 23. September 1999 (Stand am 16. April 2002)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 6 der Schlachtviehverordnung vom 7. Dezember 19981,
@@ -45,20 +45,46 @@ Die Klassifizierungsgeräte nach Anhang 1 sind von Sachverständigen der beauftr
 2
 Die Klassifizierungsgeräte nach Anhang 2 sind von Sachverständigen der beauftragten Organisation periodisch zu überwachen.
 
-2. Abschnitt: Inkrafttreten
-Art. 3
-Diese Verordnung tritt am 1. Januar 2000 in Kraft.
+3 Das Verfahren für die erstmalige Zulassung und die Überwachung eines AUTO-
+
+FOMs oder eines anderen in Anhang 2 aufgenommenen Klassifizierungsgeräts
+richtet sich nach Anhang 3.2
+4 Das Verfahren für die Aufnahme eines neuen Klassifizierungsgeräts in den Anhang
+
+1 oder 2 richtet sich nach Anhang 4.3
 
 AS 1999 3143
 SR 916.341
+Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
+Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
 
 1
+2
+3
 
 1
 
 916.341.21
 
 Landwirtschaft
+
+5 Klassifizierungsgeräte, die von der beauftragten Organisation bei der erstmaligen
+Zulassung sowie bei der Überwachung bemängelt worden sind, dürfen bis zur Behebung des Mangels nicht zur Qualitätseinstufung verwendet werden.4
+
+2. Abschnitt: Inkrafttreten
+Art. 3
+Diese Verordnung tritt am 1. Januar 2000 in Kraft.
+
+4
+
+2
+
+Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
+
+Einschätzung von Tieren der Schweinegattung sowie
+die Verwendung von technischen Geräten zur Qualitätseinstufung
+
+916.341.21
 
 Anhang 1
 (Art. 1 Abs. 3)
@@ -77,22 +103,18 @@ liegt zwischen 5 und 105 mm. Die Messwerte werden über einen Zentralrechner in 
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
 berechnet:
-\ = 54,139 – 0,71062 x 1 + 0,21842 x 2
+ 54,139 – 0,71062 x1 + 0,21842 x2
 dabei sind
-\ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+ der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
 x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden,
 warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe und
-x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
-gemessen.
+x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1 gemessen.
 
 4.
 
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
 CSB-Ultra-Meater
-
-2
-
 1.
 
 Die Einstufung von Schweineschlachtkörpern erfolgt mit dem Gerät «CSBUltra-Meater» im Ultraschall-B-Scan-Verfahren.
@@ -106,57 +128,54 @@ Magerfleischanteil umgesetzt.
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
 berechnet:
-\ = 54,139 – 0,71062 x 1 + 0,21842 x 2
+ 54,139 – 0,71062 x1 + 0,21842 x2
 dabei sind
-\ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+ der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
 x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden,
 warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe und
-x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
-gemessen.
+x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1 gemessen.
 
 4.
 
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
-
-Einschätzung von Tieren der Schweinegattung sowie
-die Verwendung von technischen Geräten zur Qualitätseinstufung
-
-916.341.21
-
-Zwei-Punkte-Messverfahren
-1.
-
-Die Einstufung von Schweineschlachtkörpern erfolgt mit den Geräten
-«Schieblehre» oder «Schablone» nach dem «Zwei-Punkte-Messverfahren»
-(ZP), sofern jährlich weniger als 1000 Schlachteinheiten Schweine
-geschlachtet werden.
-
-2.
-
-Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
-berechnet:
-\ = 49,123 – 0,55983 x 1 + 0,22096 x 2
-dabei sind
-\ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
-x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, gemessen
-an der hängenden, warmen Schlachthälfte auf der Spaltfläche des
-Schlachtkörpers an der dünnsten Stelle über dem Musculus
-glutaeus medius,
-x2 = Stärke des Lendenmuskels in mm, gemessen an der hängenden,
-warmen Schlachthälfte auf der Spaltfläche des Schlachtkörpers
-als kürzeste Verbindung des vorderen (cranialen) Endes des
-Musculus glutaeus medius zur oberen (dorsalen) Kante des
-Wirbelkanals.
-
-3.
-
-Die Formel gilt für Schlachtkörper von 70 bis 130 kg.
 
 3
 
 916.341.21
 
 Landwirtschaft
+
+Zwei-Punkte-Messverfahren
+
+4
+
+1.
+
+Die Einstufung von Schweineschlachtkörpern erfolgt mit den Geräten
+«Schieblehre» oder «Schablone» nach dem «Zwei-Punkte-Messverfahren»
+(ZP), sofern jährlich weniger als 1000 Schlachteinheiten Schweine geschlachtet werden.
+
+2.
+
+Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
+berechnet:
+ 49,123 – 0,55983 x1 + 0,22096 x2
+dabei sind
+ der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, gemessen an der
+hängenden, warmen Schlachthälfte auf der Spaltfläche des Schlachtkörpers an der dünnsten Stelle über dem Musculus glutaeus medius
+x2 = Stärke des Lendenmuskels in mm, gemessen an der hängenden, warmen
+Schlachthälfte auf der Spaltfläche des Schlachtkörpers als kürzeste
+Verbindung des vorderen (cranialen) Endes des Musculus glutaeus medius zur oberen (dorsalen) Kante des Wirbelkanals.
+
+3.
+
+Die Formel gilt für Schlachtkörper von 70 bis 130 kg.
+
+Einschätzung von Tieren der Schweinegattung sowie
+die Verwendung von technischen Geräten zur Qualitätseinstufung
+
+916.341.21
 
 Anhang 2
 (Art. 1 Abs. 3)
@@ -183,14 +202,142 @@ sind mit den oben genannten Parametern verbunden. Die Messwerte werden
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand der folgenden
 Formel berechnet:
-\ = 57,5151291 + 0,8717916 T01 + 0,7625082 T02 + 1,3110994 T03
+ 57,5151291 + 0,8717916 T01 + 0,7625082 T02 + 1,3110994 T03
 dabei sind
-\ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+ der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
 T01, T02 und T03 = Hauptkomponentenvariablen, berechnet auf der
 Grundlage von 127 einzelnen Messstellen.
 
 5.
 
-4
-
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
+
+5
+
+916.341.21
+
+Landwirtschaft
+
+Anhang 35
+(Art. 2 Abs. 3)
+
+Verfahren für die erstmalige Zulassung und die Überwachung
+eines Klassifizierungsgeräts nach Anhang 2
+1.
+
+Die beauftragte Organisation führt vor der erstmaligen Inbetriebnahme sowie bei der periodischen Überwachung eines AUTOFOMs oder eines anderen in Anhang 2 aufgenommenen Klassifizierungsgeräts eine technische Abnahme sowie einen Messwertvergleich mit dem Referenzgerät «Ultraschallscanner Logiq 200 Pro» durch.
+
+2.
+
+Die technische Abnahme umfasst die Installationsüberprüfung (Abstandmessungen, Rohrbahnabstände, Transportgeschwindigkeiten) sowie die Systemprüfung (Hard- und Software). Dabei wird gemäss den dafür vorgesehenen aktuellen Unterlagen (Prüf CD etc.) der Bundesanstalt für Fleischforschung (BAFF) in Kulmbach, Deutschland, vorgegangen. Die Ergebnisse
+sind in einem Protokoll festzuhalten; im Protokoll müssen zudem die beigezogenen Unterlagen der BAFF genau bezeichnet werden.
+
+3.
+
+Im Messwertvergleich müssen mindestens 130 Schlachtkörper in die Untersuchung einbezogen werden. Die Stichprobe setzt sich mindestens wie folgt
+zusammen:
+Rückenspeckdicke in mm < 12.5
+(einschliesslich Schwarte)
+
+12.5<16 16<19
+
+19<22
+
+22<27
+
+Schlachttier < 79.9 kg
+Schlachtgewicht
+
+6 Tiere
+
+12 Tiere 14 Tiere 10 Tiere 0 Tiere
+
+Schlachttier 80-90 kg
+Schlachtgewicht
+
+6 Tiere
+
+10 Tiere 14 Tiere 10 Tiere 6 Tiere
+
+Schlachttier >90.1 kg
+Schlachtgewicht
+
+0 Tiere
+
+10 Tiere 14 Tiere 12 Tiere 6 Tiere
+
+Pro Feld sind möglichst gleich viele Kastraten wie weibliche Tiere einzubeziehen.
+4.
+
+Die Messung mit dem Ultraschallscanner Logiq 200 Pro erfolgt zum Zeitpunkt der üblichen Klassifizierung und Wägung, ca. 1 Stunde nach der Tötung des Tiers. Die entsprechenden Schlachthälften werden laufend nach der
+Waage aus der Schlachtkette ausgeklinkt und gemessen. Gemessen werden:
+x1 = die Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe.
+x2 = die Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1.
+
+5
+
+6
+
+Eingefügt durch Ziff. II der V des BLW vom 23. Jan. 2002 (AS 2002 555).
+
+Einschätzung von Tieren der Schweinegattung sowie
+die Verwendung von technischen Geräten zur Qualitätseinstufung
+
+916.341.21
+
+Jede Schlachthälfte wird zweimal gemessen. Bei Abweichungen von mehr
+als 1 mm muss die Messung wiederholt werden. Diese Werte werden in die
+gültige Formel für das Fat-O-Meater eingesetzt. Der geschätzte Magerfleischanteil (in Prozent) wird mit demjenigen des Klassifizierungsgeräts
+verglichen.
+5.
+
+Für die Zulassung eines standortgebundenen Klassifizierungsgeräts gelten
+folgende Höchstfehlergrenzen bei der Schätzung des Magerfleischanteils:
+Mittlere Abweichung vom Klassifizierungsgerät zum Ultraschallscanner
+Logiq 200 Pro: <0,5 %
+Streuung der Einzelabweichungen vom Klassifizierungsgerät zum Ultraschallscanner Logiq 200 Pro: <2,5 %
+
+6.
+
+Die beauftragte Organisation unterbreitet dem Bundesamt für Landwirtschaft
+(Bundesamt) die Ergebnisse der technischen Abnahme und des Messwertvergleichs. Das Bundesamt entscheidet schriftlich über die standortgebundene, erstmalige Zulassung eines Klassifizierungsgeräts.
+
+7.
+
+Am zugelassenen Klassifizierungsgerät dürfen keine technischen Änderungen und keine Verschiebung des Standorts vorgenommen werden.
+
+7
+
+916.341.21
+
+Landwirtschaft
+
+Anhang 46
+(Art. 2 Abs. 4)
+
+Verfahren für die Aufnahme eines neuen Klassifizierungsgeräts
+in den Anhang 1 oder 2
+
+6
+
+8
+
+1.
+
+Bevor ein Klassifizierungsgerät in den Anhang 1 oder 2 aufgenommen wird,
+führt die beauftragte Organisation eine technische Abnahme und einen
+Messwertvergleich mit dem Referenzgerät «Ultraschallscanner Logiq 200
+Pro» durch.
+
+2.
+
+Das Vorgehen richtet sich nach Anhang 3 Ziffern 2–5. Sofern der Hersteller
+einen eigenen technischen Gerätetest vorsieht, ist dieser anzuwenden.
+
+3.
+
+Die beauftragte Organisation unterbreitet dem Bundesamt sachdienliche
+Unterlagen (Gerätebeschrieb, Arbeitsanleitung, Länderzulassungen, soweit
+vorhanden) sowie die Ergebnisse der technischen Abnahme und des Messwertvergleichs für ein neu zu bezeichnendes Klassifizierungsgerät.
+
+Eingefügt durch Ziff. II der V des BLW vom 23. Jan. 2002 (AS 2002 555).
