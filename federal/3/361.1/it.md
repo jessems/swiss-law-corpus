@@ -4,8 +4,8 @@ sr: "361.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/258"
 title: "Ordinanza del 31 maggio 2000 concernente il sistema d'informazione basato sui profili di DNA (Ordinanza SIDNA)"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/258/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-258-20000701-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/258/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-258-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ basato sui profili di DNA
 361.1
 
 (Ordinanza SIDNA)
-del 31 maggio 2000 (Stato 11 luglio 2000)
+del 31 maggio 2000 (Stato 22 gennaio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 351septies e 351octies del Codice penale svizzero1 (CP),
@@ -92,9 +92,9 @@ c.
 profili di DNA allestiti a partire da tracce biologiche rinvenute sul luogo del
 delitto.
 
-3 Esso contiene soltanto profili di DNA e numeri di controllo nonché dati tecnici
+3 Esso contiene soltanto profili di DNA e numeri di controllo nonché dati tecnici ri-
 
-riguardanti gli istituti che hanno allestito il profilo di DNA.
+guardanti gli istituti che hanno allestito il profilo di DNA.
 Art. 5
 
 Registrazione nel sistema d’informazione
@@ -184,10 +184,9 @@ Art. 6
 
 Richieste internazionali
 
-1 In virtù degli articoli 351ter, 351quater e 351quinquies del CP, l’Ufficio federale di
+1 In virtù degli articoli 351ter, 351quater e 351quinquies del CP, l’Ufficio federale di po-
 
-polizia può trasmettere richieste provenienti dall’estero e presentare a uffici esteri
-domande svizzere di esame di profili di DNA. In tale contesto, esso collabora con
+lizia può trasmettere richieste provenienti dall’estero e presentare a uffici esteri domande svizzere di esame di profili di DNA. In tale contesto, esso collabora con
 l’Ufficio di coordinamento (art. 8).
 2 La cooperazione internazionale presuppone che le condizioni di cui all’articolo 5
 capoversi 1 e 2 siano soddisfatte e che sia garantita l’affidabilità del confronto dei
@@ -203,8 +202,8 @@ Istituti di medicina legale
 dicina legale (istituti) che:
 a.
 
-nel campo della genetica forense sono accreditati giusta l’ordinanza del 17
-giugno 19963 sull’accreditamento e sulla designazione;
+nel campo della genetica forense sono accreditati giusta l’ordinanza del
+17 giugno 19963 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -321,9 +320,9 @@ Conservazione e distruzione dei campioni
 1 L’istituto è tenuto a conservare i campioni che gli sono stati consegnati dall’au-
 
 torità committente fino a quando quest’ultima non ordina la loro distruzione.
-2 L’autorità committente ordina all’istituto di distruggere i campioni quando non
+2 L’autorità committente ordina all’istituto di distruggere i campioni quando non so-
 
-sono più necessari per il procedimento.
+no più necessari per il procedimento.
 
 Sezione 4: Trattamento di altri dati personali
 Art. 13
@@ -473,39 +472,21 @@ Art. 21
 Registrazione di profili di DNA preesistenti
 
 I profili di DNA allestiti prima dell’entrata in vigore della presente ordinanza possono essere inseriti nel sistema d’informazione se soddisfano le esigenze della presente ordinanza.
-Art. 22
-
-Trattamento di altri dati personali nell’IPAS
-
-1 Fino all’entrata in vigore dell’ordinanza IPAS, le disposizioni dell’ordinanza del
-
-1° dicembre 19867 sul Servizio d’identificazione, segnatamente gli articoli 10-18, si
-applicano al trattamento nell’IPAS dei dati concernenti persone oggetto di un trattamento segnaletico da parte del Servizio AFIS.
-2 In caso di prelievo di strisci di mucosa orale, oltre ai dati di cui all’articolo 12
-dell’ordinanza del 1° dicembre 1986 sul Servizio d’identificazione, nell’IPAS è inserita anche una nota concernente l’esistenza di un profilo di DNA.
-
-7
-
-RS 172.213.57
-
-7
-
-361.1
-
-Coordinamento e prestazioni di servizio della polizia
-
-3 In caso di coincidenza tra il materiale esaminato a scopo segnaletico e le impronte
-digitali conservate in AFIS, il Servizio AFIS informa l’autorità committente e le
-eventuali autorità interessate degli altri dati personali conservati in IPAS.
-4 In caso di cancellazione di profili di DNA giusta gli articoli 15 e 16, sono cancellati gli altri dati della persona implicata presenti in IPAS, se non vi è altro materiale
-segnaletico concernente la stessa persona.
-5 Se gli altri dati conservati in IPAS non possono essere cancellati, al momento della
-cancellazione del profilo di DNA va cancellata la nota di cui al capoverso 2 concernente l’esistenza di tale profilo in IPAS.
-
+Art. 227
 Art. 23
 
 Entrata in vigore e validità
 
 La presente ordinanza entra in vigore il 1° luglio 2000 e ha effetto fino al 31 dicembre 2004.
 
+7
+
+Abrogato dall’art. 19 n. 1 dell’Ordinanza IPAS del 21 nov. 2001 (RS 361.2).
+
+7
+
+361.1
+
 8
+
+Coordinamento e prestazioni di servizio della polizia
