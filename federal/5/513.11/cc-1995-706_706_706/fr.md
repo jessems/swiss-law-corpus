@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Ordonnance du 16 novembre 1994 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur l’organisation de l’armée
 513.11
 
 (OOA)
-du 16 novembre 1994 (Etat le 19 décembre 2000)
+du 16 novembre 1994 (Etat le 28 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu les articles 3, 3e alinéa, 6, 60, 3e alinéa, 95, 3e alinéa, 104, 3e alinéa, 150,
-1er alinéa et 151, 1er et 2e alinéas, de la loi fédérale sur l’armée et l’administration1
-(LAAM);
+1er alinéa et 151, 1er et 2e alinéas, de la loi fédérale du 3 février 1995 sur l’armée et
+l’administration militaire1 (LAAM);
 vu l’article 9 de l’organisation de l’armée (AFOA) du 3 février 19952,3
 arrête:
 
@@ -1600,4 +1600,5 @@ Appendice 254
 
 24
 
-Cet appendice et ses modifications ne sont pas publiés au RO (voir RO 2000 85 2860).
+Cet appendice et ses modifications ne sont pas publiés au RO (voir RO 2000 85 2860,
+2001 3333).
