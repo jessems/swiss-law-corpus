@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010901-de-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 18. September 2001)
+vom 20. September 1999 (Stand am 16. Oktober 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -230,7 +230,8 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129), I der
 V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
 vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
-2001 (AS 2001 1974) und vom 28. Aug. 2001 (AS 2001 2268).
+2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268) und vom 28. Sept. 2001
+(AS 2001 2448).
 
 3
 
@@ -465,7 +466,7 @@ frei
 8.00
 —.60
 6.00
-3.00
+1.50
 8.00
 11.00
 10.00
@@ -687,9 +688,9 @@ und geschliffen
 10.—
 10.—
 
-13.20
+14.40
 10.—
-13.80
+12.00
 15.60
 —.60
 
@@ -787,7 +788,7 @@ brutto
 1.—
 110.—
 40.—
-5.50
+4.00
 10.—
 10.—
 10.—
@@ -1544,9 +1545,9 @@ Behältnissen mit einem Fassungsvermögen von mehr als 3 l
 2102.
 Hefesuspensionen «Metiozim»
 10 99
-2103.
-
 Sojasauce
+
+2103.
 
 Verwendung
 
