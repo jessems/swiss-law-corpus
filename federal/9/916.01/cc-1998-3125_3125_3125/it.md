@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040401-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 6 aprile 2004)
+del 7 dicembre 1998 (Stato 4 maggio 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
+visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
 capoverso 3 della legge del 29 aprile 19981 sull’agricoltura (LAgr),
 visto l’articolo 4 della legge federale del 4 ottobre 19742 a sostegno di
 provvedimenti per migliorare le finanze federali,
@@ -727,8 +727,8 @@ il n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1
 dell’8 mar. 2002 (RU 2002 1482), del 26 giu. 2002 (RU 2002 2506), il n. I dell’O
 dell’UFAG del 23 set. 2002 (RU 2002 3122), il n. II dell’O del 16 ott. 2002 (RU 2002
 3486), il n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397) e il n. I dell’O dell’UFAG del 23 mar. 2004 (RU 2004
-1717).
+26 nov. 2003 (RU 2003 5397) e il n. I dell’O dell’UFAG del 23 apr. 2004 (RU 2004
+2197).
 
 Importazione di prodotti agricoli
 
@@ -1981,6 +1981,17 @@ di dazio
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -2056,12 +2067,8 @@ tariffa
 0713.9013
 0714.2010
 
-Aliquota
-di dazio
-[1]
-
 0.00
-16.00 *
+16.00
 1.25
 1.30
 12.00
@@ -2074,9 +2081,6 @@ di dazio
 12.00
 0.35
 20.00
-
-Voce di
-tariffa
 
 0511.9911
 0712.9070
@@ -2093,12 +2097,8 @@ tariffa
 0713.9091
 0714.9010
 
-Aliquota
-di dazio
-[1]
-
 15.00
-16.00 *
+16.00
 13.00
 0.35
 1.20
@@ -2194,26 +2194,26 @@ di dazio
 0.95
 51.00
 0.95
-3.50
+4.00 *
 45.90
 10.00
-11.00
+8.00 *
 16.00
 0.35
 0.95
 28.35
 25.00
-22.00 *
-14.00 *
+24.00 *
+11.00 *
 30.00
-19.00
-23.00 *
-15.00 *
-19.00
-33.00
-19.00
-37.00
 21.00 *
+25.00 *
+12.00 *
+21.00 *
+33.00
+21.00 *
+37.00
+21.00
 8.00
 33.00
 92.60
@@ -2224,7 +2224,7 @@ di dazio
 10.35
 10.35
 10.35
-2.00 *
+2.00
 0.10
 0.10
 0.10
@@ -2305,18 +2305,18 @@ Aliquota
 di dazio
 [1]
 
-1.75 *
-1.25 *
+1.75
+1.25
 8.00
 15.00
-14.00
-14.00
-17.00 *
-8.00
-16.00
-2.50
-49.00
 16.00 *
+16.00 *
+19.00 *
+9.00 *
+18.00 *
+2.90 *
+49.00
+16.00
 0.95
 3.35
 0.50
@@ -2324,8 +2324,8 @@ di dazio
 16.00
 20.00
 0.75
-19.00 *
-14.00 *
+21.00 *
+11.00 *
 4.85
 4.85
 10.35
@@ -2340,8 +2340,8 @@ di dazio
 22.00
 17.00
 22.00
-13.00 *
-15.00 *
+13.00
+15.00
 0.00
 3.00
 5.00
@@ -2430,33 +2430,33 @@ di dazio
 13.00
 15.00
 1.00
-1.40
-1.40
-1.70 *
-0.50
-2.40
+1.60 *
+1.60 *
+1.90 *
+0.55 *
+2.70 *
 45.90
 0.85
-1.60 *
-7.00 *
-11.00 *
+1.60
+7.00
+8.00 *
 0.95
 3.00
 0.50
 2.00
-19.00
-18.00 *
-23.00
-19.00
 21.00 *
-27.00
-33.00
-23.00 *
-30.00
-24.00
-27.00
 18.00
-24.00
+23.00
+21.00 *
+21.00
+29.00 *
+33.00
+25.00 *
+32.00 *
+26.00 *
+32.00 *
+20.00 *
+26.00 *
 74.10
 22.00
 18.00
@@ -2467,7 +2467,7 @@ di dazio
 6.35
 10.35
 24.70
-0.20 *
+0.20
 44.35
 0.10
 0.10
@@ -2547,17 +2547,17 @@ Aliquota
 di dazio
 [1]
 
-1.75 *
-1.25 *
+1.75
+1.25
 15.00
 11.90
 46.00
 61.00
 56.50
-3.70
+4.15 *
 48.00
-14.00
-4.00 *
+16.00 *
+4.00
 0.95
 3.35
 0.95
@@ -2565,8 +2565,8 @@ di dazio
 0.10
 62.00
 0.95
-16.00
 18.00 *
+18.00
 30.00
 38.00
 38.00
@@ -2581,8 +2581,8 @@ di dazio
 34.60
 10.35
 15.00
-12.00 *
-14.00 *
+12.00
+14.00
 0.00
 0.00
 5.00
@@ -2683,7 +2683,7 @@ di dazio
 14.00
 24.00
 17.00
-8.00
+11.00 *
 0.00
 0.00
 0.00
@@ -2703,8 +2703,8 @@ di dazio
 0.00
 0.00
 18.00
-10.00 *
-10.00 *
+12.00 *
+12.00 *
 0.00
 26.00
 6.00
@@ -2786,11 +2786,11 @@ di dazio
 13.00
 0.10
 72.80
-4.00 *
+4.00
 1.40
 0.00
 19.00
-0.00
+6.00 *
 21.00
 0.00
 0.00
@@ -2811,9 +2811,9 @@ di dazio
 0.00
 27.00
 17.00
-10.00 *
-17.00 *
-2.00 *
+12.00 *
+17.00
+2.00
 8.00
 10.00
 0.00
@@ -2893,7 +2893,7 @@ di dazio
 0.10
 0.10
 65.55
-4.00 *
+4.00
 22.00
 8.00
 0.00
@@ -2904,7 +2904,7 @@ di dazio
 13.00
 21.00
 0.00
-7.00 *
+7.00
 2.00
 28.50
 16.00
@@ -2918,7 +2918,7 @@ di dazio
 0.00
 27.00
 17.00
-10.00 *
+12.00 *
 0.00
 10.00
 4.00
@@ -3018,20 +3018,20 @@ di dazio
 0.00
 0.00
 0.00
-15.00 *
+11.00 *
 16.00
 0.00
 0.00
 0.00
 0.00
-10.00 *
-10.00 *
+12.00 *
+12.00 *
 10.00
 1.00
 4.00
 2.00
 11.00
-162.00
+172.00 *
 25.00
 17.00
 26.00
