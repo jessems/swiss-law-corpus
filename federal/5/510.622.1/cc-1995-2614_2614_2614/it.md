@@ -4,8 +4,8 @@ sr: "510.622.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614"
 title: "Ordinanza del 24 maggio 1995 sull'utilizzazione delle carte federali"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20010701-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’utilizzazione delle carte federali
 
 510.622.1
 
-del 24 maggio 1995 (Stato 10 luglio 2001)
+del 24 maggio 1995 (Stato 2 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge federale del 21 giugno 19351
@@ -26,13 +26,13 @@ Art. 1
 
 Oggetto
 
-1 La presente ordinanza regola l’utilizzazione delle carte federali (dette qui di segui-
+1 La presente ordinanza regola l’utilizzazione delle carte federali (dette qui di seguito
 
-to «carte»).
+«carte»).
 2 Le carte nazionali, le serie di dati geotopografici e cartografici dell’Ufficio federale
 
-di topografia, nonché i loro elementi e le loro basi in forma analogica e digitale
-(detti qui di seguito «dati cartografici») sono considerati carte.2
+di topografia, nonché i loro elementi e le loro basi in forma analogica e digitale (detti
+qui di seguito «dati cartografici») sono considerati carte.2
 Art. 23
 
 Definizioni
@@ -59,10 +59,12 @@ e.
 
 le rappresentazioni cartografiche non pubblicate.
 
-2 Per utilizzazione s’intendono la riproduzione, la digitalizzazione, la copia, la tra-
+2 Per
 
-sformazione o la visualizzazione di dati cartografici in forma analogica o digitale,
+utilizzazione s’intendono la riproduzione, la digitalizzazione, la copia, la
+trasformazione o la visualizzazione di dati cartografici in forma analogica o digitale,
 nonché la loro riduzione o il loro ingrandimento su supporti di dati.
+
 3 Le trasformazioni sono prodotti cartografici in forma grafica interamente nuova o
 
 in forma digitale sostanzialmente semplificata, con una presentazione diversa da
@@ -98,18 +100,20 @@ b.
 
 il commercio in Svizzera di prodotti confezionati all’estero con l’utilizzazione di dati cartografici.
 
-2 L’autorizzazione per il commercio di prodotti esteri secondo il capoverso 1 lettera b dev’essere richiesta dall’importatore o dal fornitore di dati.5
+2 L’autorizzazione per il commercio di prodotti esteri secondo il capoverso 1 let-
 
+tera b dev’essere richiesta dall’importatore o dal fornitore di dati.5
 Art. 4
 
 Diritto all’autorizzazione
 
 1 Esiste un diritto all’autorizzazione unicamente per le trasformazioni.
-2 L’autorizzazione è rifiutata se vi si oppongono motivi attinenti alla tutela del segreto o altri interessi pubblici.
+2 L’autorizzazione è rifiutata se vi si oppongono motivi attinenti alla tutela del segre-
+
+to o altri interessi pubblici.
+Art. 5
 
 Libera utilizzazione delle carte e dei dati cartografici6
-
-Art. 5
 
 Non è necessaria alcuna autorizzazione per l’allestimento di:7
 a.8 carte modificate in scala inferiore a 1 300 000 e dati cartografici modificati
@@ -119,10 +123,8 @@ b.
 
 carte modificate che non eccedono 3,2 dm2 (formato A5);
 
-b.bis9
-
-carte modificate che non eccedono 12,5 dm2 (formato A3) e con una tiratura inferiore a 100 esemplari;
-
+b.bis9carte modificate che non eccedono 12,5 dm2 (formato A3) e con una tiratura
+inferiore a 100 esemplari;
 c.
 
 schizzi sommari non in scala numerica;
@@ -143,7 +145,6 @@ Estensione dell’autorizzazione
 1 L’autorizzazione è valevole soltanto per un’edizione o un’unica registrazione. Essa
 
 dev’essere rinnovata per ogni edizione o registrazione suppletiva o successiva.
-
 4
 5
 6
@@ -155,12 +156,12 @@ dev’essere rinnovata per ogni edizione o registrazione suppletiva o successiva
 2
 
 Nuovo termine giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell'O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell'O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell'O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell'O del 5 giu. 2001 (RU 2001 1643).
-Introdotta dal n. I dell'O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell'O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Introdotta dal n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
 
 Utilizzazione delle carte federali
 
@@ -194,7 +195,9 @@ Tasse
 1 L’ufficio federale riscuote le tasse secondo l’appendice per l’utilizzazione di dati
 
 cartografici sottoposti all’autorizzazione e per il commercio di prodotti esteri secondo l’articolo 3 capoverso 1 lettera b.
-2 Il pagamento delle tasse per il commercio di prodotti esteri giusta l’articolo 3 capoverso 1 lettera b incombe all’importatore o al fornitore di dati.12
+2 Il pagamento delle tasse per il commercio di prodotti esteri giusta l’articolo 3 ca-
+
+poverso 1 lettera b incombe all’importatore o al fornitore di dati.12
 3 La tassa è calcolata secondo:
 
 a.
@@ -257,9 +260,7 @@ d.
 
 dati cartografici modificati, la cui esportazione è comprovata.
 
-2 Se la situazione finanziaria del richiedente è gravemente compromessa dalla riscos-
-
-sione della tassa, questa può essere ridotta o soppressa dall’ufficio federale.
+2 Se la situazione finanziaria del richiedente è gravemente compromessa dalla riscossione della tassa, questa può essere ridotta o soppressa dall’ufficio federale.
 
 Sezione 4: Procedura
 Art. 11
@@ -277,7 +278,10 @@ b.
 
 l’estensione geografica;
 
-c.14 la tiratura e il formato finale;
+c.14
+
+la tiratura e il formato finale;
+
 d.
 
 l’utilizzazione prevista;
@@ -287,8 +291,8 @@ digitali saranno utilizzati;
 f.16 il supporto per l’edizione così come il genere o il formato di registrazione
 (formato analogico, formato reticolato, formato vettore).
 2 Per le trasformazioni occorre allegare alla domanda uno schizzo dell’esecuzione
-(maquette).
 
+(maquette).
 Art. 1217
 
 Preventivo
@@ -361,6 +365,7 @@ Prescrizione
 
 1 Il credito per tasse si prescrive in cinque anni dopo l’esigibilità.
 2 La prescrizione è interrotta da qualsiasi atto amministrativo inteso a far valere il
+
 credito.
 
 Sezione 5: Disposizioni penali e misure amministrative
@@ -394,6 +399,11 @@ Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
 
 Organizzazione e amministrazione
 
+Sezione 5a: 21 Scambio internazionale di dati cartografici
+Art. 19a
+L’Ufficio federale è autorizzato a concludere autonomamente convenzioni sullo
+scambio di dati cartografici con altri Paesi.
+
 Sezione 6: Disposizioni finali
 Art. 20
 
@@ -404,12 +414,13 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 novembre 199121 sull’utilizzazione delle carte federali è abrogata.
+L’ordinanza del 6 novembre 199122 sull’utilizzazione delle carte federali è abrogata.
 Art. 22
 
 Disposizione transitoria
 
-Alle domande di autorizzazione presentate prima dell’entrata in vigore della presente ordinanza è applicabile la vecchia tariffa.
+Alle domande di autorizzazione presentate prima dell’entrata in vigore della presente
+ordinanza è applicabile la vecchia tariffa.
 Art. 23
 
 Entrata in vigore
@@ -417,24 +428,26 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
 21
+22
 
 6
 
+Introdotta dal n. I dell'O del 5 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4183).
 [RU 1991 2480]
 
 510.622.1
 
 Utilizzazione delle carte federali
 
-Appendice22
+Appendice23
 (art. 9 cpv. 1)
 
 Tariffa per l’utilizzazione dei dati cartografici
 1
 
 Base di calcolo
-La tassa per l’utilizzazione dei dati cartografici è calcolata secondo la scala
-di pubblicazione, ad eccezione delle registrazioni analogiche o dei dati cartografici digitali. Essa è di 50 franchi al minimo per le riproduzioni.
+In caso di utilizzazione diretta, la tassa per l’utilizzazione dei dati cartografici è calcolata sulla base dei dati originali o della scala originale. Per
+le trasformazioni, la tassa è calcolata sulla base della scala di pubblicazione. La tassa minima è di 50 franchi.
 
 2
 
@@ -442,7 +455,8 @@ Aliquote
 
 21
 
-Riproduzioni dirette di dati cartografici in forma analogica, per dm2 e esemplare stampato:
+Per riproduzioni dirette di dati cartografici in forma analogica, per dm2 e
+esemplare stampato:
 
 22
 
@@ -456,57 +470,58 @@ cent.
 
 1: 25 000
 1: 50 000
-1:100 000
+1: 100 000
 
+11.0
 13.0
-15.0
-15.0
+13.0
 
-1:200 000
-1:500 000
-1:1 milione
+1: 200 000
+1: 500 000
+1: 1 milione
 
-7.5
-7.5
-7.5
-
-Per trasformazioni delle carte nelle scale fino a 1:300 000, le tasse per dm2 e
-esemplare stampato sono stabilite come segue:
-Scala
-
-cent.
-
-Scala
-
-cent.
-
-1:10 000
-1:25 000
-1:50 000
-
-1.6
 6.5
-7.5
+6.5
+0.0
 
-1:100 000
-1:200 000
-1:250 000
-1:300 000
+Per trasformazioni delle carte nelle scale fino a 1:300 000, per dm2 e
+esemplare stampato:
+Scala
 
-7.5
-1.9
-1.2
-0.8
+cent.
+
+Scala
+
+cent.
+
+1: 10 000
+1: 25 000
+1: 50 000
+
+0.9
+5.5
+6.5
+
+1: 100 000
+1: 200 000
+1: 250 000
+1: 300 000
+
+6.5
+1.6
+1.0
+0.7
 
 23
 
-Le aliquote secondo i numeri 21 e 22 sono parimenti applicabili alle registrazioni analogiche di dati cartografici (su disco, microscheda, videofilm e
-altri supporti di dati). Sono determinanti la scala originale del documento
-registrato e il numero delle copie eseguite.
+Le aliquote secondo i numeri 21 e 22 sono parimenti applicabili alle registrazioni analogiche di dati cartografici (su disco, microscheda, videofilm
+e altri supporti di dati).
 
 24
 
-Per l’utilizzazione dei dati cartografici digitali viene riscossa una tassa periodica o globale che dipende dal tipo e dalla quantità dei dati registrati nonché dallo scopo dell’utilizzazione ed è regolata per contratto.
+Per l’utilizzazione dei dati cartografici digitali viene riscossa una tassa
+periodica o globale che dipende dal tipo e dalla quantità dei dati registrati
+nonché dallo scopo dell’utilizzazione ed è regolata per contratto.
 
 3
 
@@ -514,11 +529,13 @@ Tasse globali
 
 31
 
-Settori di carte per manifestazioni non commerciali, riproduzioni in prospetti e libri
+Settori di carte per manifestazioni non commerciali, riproduzioni in
+prospetti e libri
 
-22
+23
 
-Nuovo testo giusta il n. II dell’O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. II dell’O del 5 giu. 2001 (RU 2001 1643). Aggiornata dal n. II
+dell'O del 5 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4183).
 
 7
 
@@ -528,43 +545,45 @@ Organizzazione e amministrazione
 
 a.
 
-Per manifestazioni sportive non commerciali, manifestazioni di società e manifestazioni analoghe, è percepita una tassa globale di 200
-franchi al massimo per settore fino a 12,5 dm2 (formato A3).
+Per manifestazioni sportive non commerciali, manifestazioni di
+società e manifestazioni analoghe, è percepita una tassa globale di
+200 franchi al massimo per settore fino a 12,5 dm2 (formato A3).
 
 b.
 
-Per riproduzioni di settori di carte non collegati in prospetti e stampati analoghi è percepita una tassa globale di 500 franchi al massimo
-per settore fino a 6,3 dm2 (formato A4).
+Per riproduzioni di settori di carte non collegati in prospetti e
+stampati analoghi è percepita una tassa globale di 500 franchi al
+massimo per settore fino a 6,3 dm2 (formato A4).
 
 c.
 
-Per riproduzioni di settori di carte non collegati in libri e fascicoli, è
-percepita una tassa globale di 1000 franchi al massimo per settore
-fino a 12,5 dm2.
+Per riproduzioni di settori di carte non collegati in libri e fascicoli, è percepita una tassa globale di 1000 franchi al massimo per
+settore fino a 12,5 dm2.
 
-Per tirature superiori a 10 000 esemplari, la tassa globale è aumentata fino a
-cinque volte. Per settori di carte più estesi, si applica la tariffa secondo il
-numero 21.
+Per tirature superiori a 10 000 esemplari, la tassa globale è aumentata
+fino a cinque volte. Per settori di carte più estesi, si applica la tariffa
+secondo il numero 21.
 32
 
 Settori di carte in giornali e riviste
-Per la riproduzione in giornali e riviste, la tassa globale per ogni settore di
-3,2 dm2 (formato A5) è al massimo di 100 franchi. Per formati maggiori, la
-tassa aumenta in proporzione al multiplo del formato. Per tirature di oltre
-100 000 esemplari, la tassa globale è aumentata fino a cinque volte al massimo. Per i settori di carte superiori a 12,5 dm2 in riviste si applica la tariffa
-secondo il numero 21.
+Per la riproduzione in giornali e riviste, la tassa globale per ogni settore
+di 3,2 dm2 (formato A5) è al massimo di 100 franchi. Per formati maggiori, la tassa aumenta in proporzione al multiplo del formato. Per tirature
+di oltre 100 000 esemplari, la tassa globale è aumentata fino a cinque
+volte al massimo. Per i settori di carte superiori a 12,5 dm2 in riviste si
+applica la tariffa secondo il numero 21.
 
 33
 
-Per i settori di carte trasformati la tassa globale è ridotta alla metà. La tassa
-minima è di 50 franchi.
+Per i settori di carte trasformati la tassa globale è ridotta alla metà. La
+tassa minima è di 50 franchi.
 
 34
 
 Derivati di dati cartografici
 Per la riproduzione di derivati di dati cartografici, la tassa globale per
-6,3 dm2 (formato A4) è al massimo di 500 franchi per ogni settore di carta o
-immagine. Per tirature superiori a 10 000 esemplari, la tassa globale è aumentata fino a cinque volte al massimo.
+6,3 dm2 (formato A4) è al massimo di 500 franchi per ogni settore di
+carta o immagine. Per tirature superiori a 10 000 esemplari, la tassa
+globale è aumentata fino a cinque volte al massimo.
 
 4
 
@@ -599,16 +618,17 @@ Utilizzazione delle carte federali
 
 42
 
-Se sono utilizzati soltanto singoli elementi dei livelli tematici dei dati cartografici (p. es. toponimi) o se la qualità dei dati è sostanzialmente alterata
-rispetto ai dati originali, la tassa può essere ridotta in funzione della quota di
-dati e della loro qualità.
+Se sono utilizzati soltanto singoli elementi dei livelli tematici dei dati
+cartografici (p. es. toponimi) o se la qualità dei dati è sostanzialmente
+alterata rispetto ai dati originali, la tassa può essere ridotta in funzione
+della quota di dati e della loro qualità.
 
 43
 
-Le aliquote secondo i numeri 21 e 22 vengono interpolate linearmente per le
-scale intermedie. Per ingrandimenti puramente fotomeccanici, esse ammontano al massimo al doppio e per le riduzioni almeno alla metà dell’aliquota
-corrispondente della scala originale. Nel caso di ingrandimenti di carte trasformate in scala inferiore a 1:300 000, si applica l’aliquota corrispondente
-alla scala 1:300 000.
+Le aliquote secondo il numero 22 vengono interpolate linearmente per le
+scale intermedie. Nel caso di ingrandimenti di carte trasformate in scala
+inferiore a 1:300 000, si applica l’aliquota corrispondente alla scala
+1:300 000.
 
 44
 
@@ -626,29 +646,32 @@ Riduzione della tassa per esemplare
 30%
 50%
 
-Per tirature superiori a 100 000 esemplari sono concessi sconti maggiori, in
-modo tale che i costi di allestimento dei dati cartografici utilizzati non siano
-superati.
+Per tirature superiori a 100 000 esemplari sono concessi sconti maggiori,
+in modo tale che i costi di allestimento dei dati cartografici utilizzati non
+siano superati.
 45
 
 Sconto di superficie
 Per la riproduzione di grandi carte collegate in forma analogica o digitale
-nonché in atlanti o in prodotti CD-ROM, sono concessi gli sconti di superficie seguenti:
+nonché in atlanti o in prodotti CD-ROM, sono concessi gli sconti di
+superficie seguenti:
 Superficie
 
 Sconto
 
-da 51 a 80 dm2
-da 81 a 99 dm2
-da 100 a 299 dm2
-da 300 a 499 dm2
-500 dm2 e oltre
+oltre 50 e fino a 80 dm2
+oltre 80 e fino a 100 dm2
+oltre 100 e fino a 150 dm2
+oltre 150 e fino a 300 dm2
+oltre 300 e fino a 500 dm2
+oltre 500 dm2
 
-15%
-25%
-40%
-50%
-60%
+15 %
+25 %
+35 %
+40 %
+50 %
+60 %
 
 5
 
@@ -660,8 +683,9 @@ Per grandi tirature possono essere concesse facilitazioni di pagamento.
 
 52
 
-Per scopi attinenti alle pubbliche relazioni, gli stampati sottoposti ad autorizzazione che vengono diffusi dalle organizzazioni turistiche sono esenti da
-tassa nella misura del 2 al 5 per cento della tiratura.
+Per scopi attinenti alle pubbliche relazioni, gli stampati sottoposti ad
+autorizzazione che vengono diffusi dalle organizzazioni turistiche sono
+esenti da tassa nella misura del 2 al 5 per cento della tiratura.
 
 9
 
@@ -673,21 +697,24 @@ Organizzazione e amministrazione
 
 Fotografie aeree e ortofotografie
 La tassa per un’unica riproduzione analogica di fotografie aeree originali
-dell’Ufficio federale è di 130 franchi per immagine. Per la riproduzione di
-ortofotografie è riscossa una tassa di 100 franchi per ogni superficie di formato A5. Per le illustrazioni in giornali e riviste si applica la tariffa secondo
-il numero 32. In caso di utilizzazione di dati digitali si applicano le disposizioni secondo il numero 24.
+dell’Ufficio federale è di 130 franchi per immagine. Per la riproduzione
+di ortofotografie è riscossa una tassa di 100 franchi per ogni superficie di
+formato A5. Per tirature di oltre 10 000 esemplari, la tassa globale è
+aumentata fino a cinque volte al massimo. Per le illustrazioni in giornali e
+riviste si applica la tariffa secondo il numero 32. In caso di utilizzazione
+di dati digitali si applicano le disposizioni secondo il numero 24.
 
 7
 
 Documenti di riproduzione e dati memorizzati
-I costi per l’allestimento e la fornitura di documenti di riproduzione oppure
-di dati cartografici analogici o digitali vengono fatturati anche in caso di
-esenzione dalle tasse.
+I costi per l’allestimento e la fornitura di documenti di riproduzione
+oppure di dati cartografici analogici o digitali vengono fatturati anche in
+caso di esenzione dalle tasse.
 
 8
 
 Imposta sul valore aggiunto
-Alle tasse e alle spese secondo il numero 7 è aggiunta l’imposta sul valore
-aggiunto.
+Alle tasse e alle spese secondo il numero 7 è aggiunta l’imposta sul
+valore aggiunto.
 
 10
