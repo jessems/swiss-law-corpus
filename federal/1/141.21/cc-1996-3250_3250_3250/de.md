@@ -4,8 +4,8 @@ sr: "141.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250"
 title: "Verordnung vom 2. Dezember 1996 über Gebühren zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3250_3250_3250-20040101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3250_3250_3250-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 141.21
 
-vom 2. Dezember 1996 (Stand am 16. Dezember 2003)
+vom 2. Dezember 1996 (Stand am 22. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 38 des Bürgerrechtsgesetzes vom 29. September 19521,
@@ -58,24 +58,16 @@ c.3 für andere Entscheide
 
 Bewerber oder die Bewerberin das Gesuch vor Vollendung des 25. Altersjahres
 stellt.
-3 Zusätzlich
+3 Zusätzlich zu den in Absatz 1 Buchstabe b vorgesehenen Gebühren kann zu Guns-
 
-zu den in Absatz 1 Buchstabe b vorgesehenen Gebühren können
-zugunsten der Kantone folgende Gebühren erhoben werden:
-Franken
+ten der Kantone für die Erstellung von Erhebungsberichten durch den Wohnkanton
+eine Gebühr von 125 Franken pro Bericht erhoben werden.4
+Art. 4
 
-a.
+Gebührenzuschlag
 
-für die Erstellung von Erhebungsberichten durch den Wohnkanton
-
-125
-
-b.
-
-für die Beschaffung und Ausstellung von Zivilstandspapieren
-
-55 4
-
+Die Gebühr kann bis auf den doppelten Betrag erhöht werden, wenn die Behandlung
+des Gesuches einen überdurchschnittlichen Arbeitsaufwand erfordert.
 AS 1996 3250
 1
 SR 141.0
@@ -86,21 +78,15 @@ Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4329).
 4
-Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4329).
+Fassung gemäss Ziff. III der V vom 28. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2903).
 
 1
 
 141.21
-Art. 4
+Art. 5
 
 Bürgerrecht. Niederlassung. Aufenthalt
-
-Gebührenzuschlag
-
-Die Gebühr kann bis auf den doppelten Betrag erhöht werden, wenn die Behandlung
-des Gesuches einen überdurchschnittlichen Arbeitsaufwand erfordert.
-Art. 5
 
 Gebührenermässigung und -erlass
 
@@ -157,14 +143,7 @@ Verjährung
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
 
 Gebührenforderung bei der pflichtigen Person geltend gemacht wird.
-
-2
-
-Gebühren zum Bürgerrechtsgesetz
-
 Art. 10
-
-141.21
 
 Aufhebung bisherigen Rechts
 
@@ -175,15 +154,8 @@ Art. 11
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
-
 5
 
+2
+
 [AS 1991 2552]
-
-3
-
-141.21
-
-4
-
-Bürgerrecht. Niederlassung. Aufenthalt
