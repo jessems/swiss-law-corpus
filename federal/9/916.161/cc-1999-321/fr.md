@@ -4,8 +4,8 @@ sr: "916.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/321"
 title: "Ordonnance du 23 juin 1999 sur l'homologation de produits phytosanitaires (Ordonnance sur les produits phytosanitaires)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/321/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-321-20040101-fr-pdf-a.pdf"
+version: "2004-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/321/20040915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-321-20040915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur l’homologation de produits phytosanitaires
 916.161
 
 (Ordonnance sur les produits phytosanitaires)
-du 23 juin 1999 (Etat le 27 janvier 2004)
+du 23 juin 1999 (Etat le 7 septembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 148a, al. 3, 158, al. 2, 159a, 160, al. 1 à 7, 161, 164, 168 et 177 de la loi
@@ -982,7 +982,7 @@ Collaboration entre autorités
 
 sur la liste, d’homologuer un produit dans un cas spécial ou d’inscrire des substances
 actives à l’annexe 1b, l’office demande l’avis des offices fédéraux concernés si leur
-domaine de compétence est touché. 30
+domaine de compétence est touché.30
 2 Les offices fédéraux participant à la procédure d’homologation s’informent régu-
 
 lièrement et réciproquement sur les faits, connaissances et considérations en relation
@@ -5562,24 +5562,294 @@ remarques spéciales
 
 36
 
-–
+2227-17-0
 
-Dénomination IUPAC
+17040-19-6
+10311-84-9
 
-CAS RN
+84332-86-5
 
-Introduite par le ch. III de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5421).
+3813-05-6
+22781-23-3
+17606-31-4
+120-32-1
+584-79-2
 
-Dénomination commune, numéro d’identification
+86-50-0
+
+83130-01-2
+
+no CAS
+
+15.09.2004
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+
+15.09.2004
+
+15.09.2004
+
+Mettre en
+annexe 1b
+
+916.161
+
+acaricide
+
+insecticide, acaricide
+insecticide, acaricide
+
+produit cicatrisant
+fongicide
+
+herbicide
+insecticide
+insecticide
+produit désinfectant
+insecticide
+
+insecticide, acaricide
+
+insecticide
+
+Type d’action exercée/
+Dispositions spécifiques
+
+Annexe 1b36
+(art. 22b et 22c)
+
+Introduite par le ch. III de l’O du 26 nov. 2003 (RO 2003 5421). Nouvelle teneur selon le ch. I de l'O du DFE du 20 août 2004 (RO 2004 4089).
+
+Dienochlor
+
+Demeton-S-methylsulfon
+Dialifos
+
+Bitumenemulsion
+Chlozolinate
+
+Benazolin
+Bendiocarb
+Bensultap
+Benzyl-2-chloro-4-phenol
+Bioallethrin
+
+ethyl (±)-3-(3,5-dichlorophenyl)-5-methyl-2,4-dioxooxazolidine-5-carboxylate
+S-2-ethylsulfonylethyldimethylthio phosphorothioate
+S-2-chloro-1-phthalimidoethyl O,O-diethyl phosphorodithioate
+perchloro-1,1’-bicyclopenta-2,4-diene
+
+ethyl (Z)-N-benzyl-N-[[methyl(1-methylthioethylideneamino-oxycarbonyl)amino]thio]-β-alaninate
+S-(3,4-dihydro-4-oxobenzo[d]-[1,2,3]-triazin-3-ylmethyl)
+O,O-dimethyl phosphorodithioate
+4-chloro-2-oxobenzothiazolin-3-ylacetic acid
+2,3-isopropylidenedioxyphenyl methylcarbamate
+S,S’-2-dimethylaminotrimethylene di(benzenethiosulfonate)
+Benzyl-2-chloro-4-phenol
+(RS)-3-allyl-2-methyl-4-oxocyclopent-2-enyl (1R,3R)-2,2dimethyl-3-(2-methylprop-1-enyl)cyclopropanecarboxylate
+
+Alanycarb
+
+Azinphos-methyl
+
+Dénomination UICPA
+
+Nom commun, numéro
+d’identification
 
 Substances actives qui doivent être réévaluées conformément à l’art. 22b
 
 Homologation de produits phytosanitaires
 
-Date de l’inscription à l’annexe 1b
+56
 
-Annexe 1b36
-(art. 22b et 22c)
+Sethoxydim
+
+Pyrazophos
+
+Neburon
+Ofurace
+Propham (IPC)
+
+Furalaxyl
+Metolachlor
+
+Formaldehyd
+Formothion
+
+ethyl 2-diethoxyphosphinothioyloxy-5-methylpyrazolo
+[1,5-a]pyrimidine-6-carboxylate
+(±)-(EZ)-2-(1-ethoxyiminobutyl)-5-[2-(ethylthio)propyl]3-hydroxycyclohex-2-enone
+
+1,2-dimethyl-3,5-diphenylpyrazolium
+1:1 mixture of (2R,4S)/(2S,4R) and (2R,4R)/(2S,4S)2-ethyl-4-(phenoxy-phenoxymethyl)-[1,3]dioxolan
+S-ethyl dipropylthiocarbamate
+α-ethylthio-o-tolyl methylcarbamate
+2-methyl-3-furanilide
+4-(2,3-dichlorophenyl)pyrrole-3-carbonitrile
+triphenyltin hydroxide
+Ethyl O-[5-(2-chloro-α,α,α-trifluoro-p-tolyloxy)-2nitrobenzoyl]glycolate
+formaldehyde
+S-[formyl(methyl)carbamoylmethyl] O,Odimethyl phosphorodithioate
+methyl N-(2-furoyl)-N-(2,6-xylyl)-DL-alaninate
+2-chloro-6’-ethyl-N-(2-methoxy-1-methylethyl)aceto-otoluidide
+1-butyl-3-(3,4-dichlorophenyl)-1-methylurea
+(±)-α-(2-chloro-N-2,6-xylylacetamido)-γ-butyrolactone
+isopropyl phenylcarbamate
+
+Difenzoquat
+Diofenolan
+
+Eptam (EPTC)
+Ethiofencarb
+Fenfuram
+Fenpiclonil
+Fentinhydroxide
+Fluoroglycofen-ethyl
+
+Dénomination UICPA
+
+Nom commun, numéro
+d’identification
+
+Agriculture
+
+74051-80-2
+
+13457-18-6
+
+555-37-3
+58810-48-3
+122-42-9
+
+57646-30-7
+51218-45-2
+
+50-00-0
+2540-82-1
+
+759-94-4
+29973-13-5
+24691-80-3
+74738-17-3
+76-87-9
+77501-90-7
+
+49866-87-7
+63837-33-2
+
+no CAS
+
+15.09.2004
+
+15.09.2004
+
+15.09.2004
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+
+Mettre en
+annexe 1b
+
+herbicide
+
+herbicide
+fongicide
+herbicide phytorégulateur
+fongicide
+
+fongicide
+herbicide
+
+fongicide, bactéricide
+insecticide, acaricide
+
+herbicide
+insecticide
+fongicide
+fongicide
+fongicide
+herbicide
+
+herbicide
+herbicide
+
+Type d’action exercée/
+Dispositions spécifiques
+
+916.161
+
+1-(2-methylcyclohexyl)-3-phenylurea
+3-Phenoxyphenyl - (1RS, 3RS, 1RS, 3SR) -2,2-dimethyl3-(2-methylprop-1-enyl) cyclopropanecarboxylate
+N-benzyl-N-isopropylpivalamide
+4-chlorophenyl 2,4,5-trichlorophenyl sulfone
+
+Siduron
+Sumithrin
+
+57
+
+Tebutam
+Tetradifon
+
+Dénomination UICPA
+
+Nom commun, numéro
+d’identification
+
+Homologation de produits phytosanitaires
+
+35256-85-0
+116-29-0
+
+1982-49-6
+26002-80-2
+
+no CAS
+
+15.09.2004
+15.09.2004
+
+15.09.2004
+15.09.2004
+
+Mettre en
+annexe 1b
+
+herbicide
+acaricide
+
+herbicide
+insecticide
+
+Type d’action exercée/
+Dispositions spécifiques
 
 916.161
 
@@ -5615,7 +5885,7 @@ Annexe 4.3
 39
 40
 
-56
+58
 
 [RO 1994 692, 1997 697, 1999 303 ch. I 13]
 [RO 1977 1638]
@@ -5663,7 +5933,7 @@ ordonnance.
 RS 910.18. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 [RO 1994 692, 1997 697, 1999 303]
 
-57
+59
 
 916.161
 
@@ -5679,7 +5949,7 @@ Art. 26, titre médian, al. 1, phrase introductive, et al. 3, phrase introductiv
 46
 47
 
-58
+60
 
 RS 916.151. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 RS 921.01. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.

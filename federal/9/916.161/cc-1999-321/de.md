@@ -4,8 +4,8 @@ sr: "916.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/321"
 title: "Verordnung vom 23. Juni 1999 über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/321/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-321-20040101-de-pdf-a.pdf"
+version: "2004-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/321/20040915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-321-20040915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.161
 
 (Pflanzenschutzmittel-Verordnung)
-vom 23. Juni 1999 (Stand am 27. Januar 2004)
+vom 23. Juni 1999 (Stand am 7. September 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 148a Absatz 3, 158 Absatz 2, 159a, 160 Absätze 1–7, 161,
@@ -5583,24 +5583,258 @@ Besondere Bedingungen
 
 36
 
-–
+2227-17-0
+
+17040-19-6
+10311-84-9
+
+84332-86-5
+
+3813-05-6
+22781-23-3
+17606-31-4
+120-32-1
+584-79-2
+
+86-50-0
+
+83130-01-2
+
+CAS RN
+
+Wirkungsart/
+Besondere Bedingungen
+
+Herbizid
+Insektizid
+Insektizid
+Desinfektionsmittel
+Insektizid
+
+15.09.2004 Akarizid
+
+15.09.2004 Insektizid, Akarizid
+15.09.2004 Insektizid, Akarizid
+
+15.09.2004 Wundverschlussmittel
+15.09.2004 Fungizid
+
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+
+15.09.2004 Insektizid, Akarizid
+
+15.09.2004 Insektizid
+
+Aufnahme in
+Anhang 1b
+
+916.161
+Anhang 1b36
+(Art. 22b und 22c)
+
+Eingefügt durch Ziff. III der V vom 26. Nov. 2003 (AS 2003 5421). Fassung gemäss Ziff. I der V des EVD vom 20. Aug. 2004 (AS 2004 4089).
+
+Dienochlor
+
+Demeton-S-methylsulfon
+Dialifos
+
+Bitumenemulsion
+Chlozolinate
+
+Benazolin
+Bendiocarb
+Bensultap
+Benzyl-2-chloro-4-phenol
+Bioallethrin
+
+ethyl (±)-3-(3,5-dichlorophenyl)-5-methyl-2,4-dioxooxazolidine-5-carboxylate
+S-2-ethylsulfonylethyldimethylthio phosphorothioate
+S-2-chloro-1-phthalimidoethyl O,O-diethyl
+phosphorodithioate
+perchloro-1,1’-bicyclopenta-2,4-diene
+
+ethyl (Z)-N-benzyl-N-[[methyl(1-methylthioethylideneamino-oxycarbonyl)amino]thio]-β-alaninate
+S-(3,4-dihydro-4-oxobenzo[d]-[1,2,3]-triazin-3ylmethyl) O,O-dimethyl phosphorodithioate
+4-chloro-2-oxobenzothiazolin-3-ylacetic acid
+2,3-isopropylidenedioxyphenyl methylcarbamate
+S,S’-2-dimethylaminotrimethylene di(benzenethiosulfonate)
+Benzyl-2-chloro-4-phenol
+(RS)-3-allyl-2-methyl-4-oxocyclopent-2-enyl (1R,3R)-2,2dimethyl-3-(2-methylprop-1-enyl)cyclopropanecarboxylate
+
+Alanycarb
+
+Azinphos-methyl
 
 IUPAC-Bezeichnung
 
-Eingefügt durch Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5421).
-
-Gebräuchliche Bezeichnung, Kennnummer
+Gebräuchliche Bezeichnung,
+Kennnummer
 
 Wirkstoffe, die gemäss Artikel 22b überprüft werden sollen
 
 Pflanzenschutzmittel
 
+56
+
+Sethoxydim
+
+Pyrazophos
+
+Neburon
+Ofurace
+Propham (IPC)
+
+Furalaxyl
+Metolachlor
+
+Formaldehyd
+Formothion
+
+ethyl 2-diethoxyphosphinothioyloxy-5-methylpyrazolo
+[1,5-a]pyrimidine-6-carboxylate
+(±)-(EZ)-2-(1-ethoxyiminobutyl)-5-[2-(ethylthio)propyl]-3hydroxycyclohex-2-enone
+
+1,2-dimethyl-3,5-diphenylpyrazolium
+1:1 mixture of (2R,4S)/(2S,4R) and (2R,4R)/(2S,4S)2-ethyl-4-(phenoxy-phenoxymethyl)-[1,3]dioxolan
+S-ethyl dipropylthiocarbamate
+α-ethylthio-o-tolyl methylcarbamate
+2-methyl-3-furanilide
+4-(2,3-dichlorophenyl)pyrrole-3-carbonitrile
+triphenyltin hydroxide
+Ethyl O-[5-(2-chloro-α,α,α-trifluoro-p-tolyloxy)-2nitrobenzoyl]glycolate
+formaldehyde
+S-[formyl(methyl)carbamoylmethyl] O,Odimethyl phosphorodithioate
+methyl N-(2-furoyl)-N-(2,6-xylyl)-DL-alaninate
+2-chloro-6’-ethyl-N-(2-methoxy-1-methylethyl)aceto-otoluidide
+1-butyl-3-(3,4-dichlorophenyl)-1-methylurea
+(±)-α-(2-chloro-N-2,6-xylylacetamido)-γ-butyrolactone
+isopropyl phenylcarbamate
+
+Difenzoquat
+Diofenolan
+
+Eptam (EPTC)
+Ethiofencarb
+Fenfuram
+Fenpiclonil
+Fentinhydroxide
+Fluoroglycofen-ethyl
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Landwirtschaft
+
+74051-80-2
+
+13457-18-6
+
+555-37-3
+58810-48-3
+122-42-9
+
+57646-30-7
+51218-45-2
+
+50-00-0
+2540-82-1
+
+759-94-4
+29973-13-5
+24691-80-3
+74738-17-3
+76-87-9
+77501-90-7
+
+49866-87-7
+63837-33-2
+
 CAS RN
 
-Datum Aufnahme in Anhang 1b
+Wirkungsart/
+Besondere Bedingungen
 
-Anhang 1b36
-(Art. 22b und 22c)
+Herbizid
+Insektizid
+Fungizid
+Fungizid
+Fungizid
+Herbizid
+
+15.09.2004 Herbizid
+
+15.09.2004 Herbizid
+15.09.2004 Fungizid
+15.09.2004 Herbizid Phytoregulator
+15.09.2004 Fungizid
+
+15.09.2004 Fungizid
+15.09.2004 Herbizid
+
+15.09.2004 Fungizid, Bakterizid
+15.09.2004 Insektizid, Akarizid
+
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+15.09.2004
+
+15.09.2004 Herbizid
+15.09.2004 Herbizid
+
+Aufnahme in
+Anhang 1b
+
+916.161
+
+1-(2-methylcyclohexyl)-3-phenylurea
+3-Phenoxyphenyl - (1RS, 3RS, 1RS, 3SR)-2,2-dimethyl3-(2-methylprop-1-enyl) cyclopropanecarboxylate
+N-benzyl-N-isopropylpivalamide
+4-chlorophenyl 2,4,5-trichlorophenyl sulfone
+
+Siduron
+Sumithrin
+
+57
+
+Tebutam
+Tetradifon
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Pflanzenschutzmittel
+
+35256-85-0
+116-29-0
+
+1982-49-6
+26002-80-2
+
+CAS RN
+
+Wirkungsart/
+Besondere Bedingungen
+
+15.09.2004 Herbizid
+15.09.2004 Akarizid
+
+15.09.2004 Herbizid
+15.09.2004 Insektizid
+
+Aufnahme in
+Anhang 1b
 
 916.161
 
@@ -5640,7 +5874,7 @@ durch «...» ersetzt.
 39
 40
 
-56
+58
 
 [AS 1994 692, 1997 697, 1999 303 Ziff. I 13]
 [AS 1977 1638]
@@ -5685,10 +5919,10 @@ SR 910.18. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 916.151. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 921.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-57
+59
 
 916.161
 
-58
+60
 
 Landwirtschaft
