@@ -1,0 +1,91 @@
+---
+jurisdiction: "GE"
+number: "I 2 03.08"
+title: "Règlement sur l'assurance-responsabilité civile des exploitants de métiers forains ou analogues et d'appareils mécaniques et électriques"
+lang: "fr"
+version: "1997-11-20"
+source: "https://www.lexfind.ch/tolv/177232/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31583"
+format: "pdf"
+---
+
+Règlement sur l'assurance-responsabilité civile
+des exploitants de métiers forains ou analogues
+et d'appareils mécaniques et électriques
+
+I 2 03.08
+
+Tableau historique
+du 12 juin 1970
+(Entrée en vigueur : 20 juin 1970)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu l'article 40 de la loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923, (2)
+arrête :
+Art. 1 (1) Assurance-responsabilité civile
+1 Pour obtenir l'autorisation d'exploiter un cirque ou des métiers forains tels que stands, attractions, manèges, carrousels, ainsi que des appareils mécaniques et électriques présentant
+un risque d'accident pour le public, l'exploitant doit justifier avoir contracté, auprès d'une compagnie d'assurances reconnue en Suisse, une assurance-responsabilité civile vis-à-vis des
+tiers, à l'exclusion de son personnel, et en avoir acquitté les primes.
+2 L'assurance couvre, par sinistre, les droits des lésés jusqu'à concurrence des montants suivants :
+a)
+
+stand et baraque de tir, baraque d'attraction, panoptique, spectacle de variétés, carrousel pour enfants, balançoire looping, appareil mécanique ou
+électrique
+
+1 000 000 F
+
+b)
+
+grand huit, montagnes russes, train fantôme, tunnel, balançoire à nacelle, carrousel voltigeur, grande roue
+
+2 000 000 F
+
+c)
+
+autodrome, motodrome, carrousel avec système de force centrifuge, manège de chevaux
+
+3 000 000 F
+
+d)
+
+ménagerie et cirque, selon diamètre de celui-ci, au minimum
+
+4 000 000 F
+
+3 Les compagnies d'assurances qui ont leur siège, une agence ou un représentant dans le canton, avisent immédiatement le service des autorisations et patentes de toutes
+modifications ou résiliations des polices d'assurances.(4)
+Art. 2 Clause abrogatoire
+Le règlement sur l'assurance-responsabilité civile obligatoire des propriétaires de métiers forains ou analogues, du 3 décembre 1937, est abrogé.
+
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+I 2 03.08
+
+R sur l'assurance-responsabilité civile des exploitants de métiers forains ou analogues et d'appareils
+mécaniques et électriques
+
+12.06.1970
+
+20.06.1970
+
+15.09.1982
+12.12.1983
+22.12.1993
+12.11.1997
+
+23.09.1982
+01.01.1984
+01.01.1994
+20.11.1997
+
+Modifications :
+1. n.t. : 1
+2. n.t. : 1°cons.
+3. n.t. : dénomination du département (1/3)
+4. n.t. : 1/3
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
