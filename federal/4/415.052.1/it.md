@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Ordinanza del DDPS del 31 ottobre 2001 sui prodotti e sui metodi dopanti (Ordinanza sui prodotti dopanti)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui prodotti e sui metodi dopanti
 415.052.1
 
 (Ordinanza sui prodotti dopanti)
-del 31 ottobre 2001 (Stato 28 dicembre 2001)
+del 31 ottobre 2001 (Stato 17 dicembre 2002)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
@@ -27,8 +27,7 @@ Art. 1
 
 Oggetto
 
-Nella presente ordinanza sono elencati i prodotti e i metodi la cui utilizzazione è
-punibile ai sensi dell’articolo 11f della legge.
+Nella presente ordinanza sono elencati i prodotti e i metodi la cui utilizzazione è punibile ai sensi dell’articolo 11f della legge.
 Art. 2
 
 Doping
@@ -42,10 +41,7 @@ Prodotti proibiti
 1 I prodotti appartenenti a una delle seguenti classi di sostanze sono considerati pro-
 
 dotti dopanti proibiti nello sport di competizione regolamentato:
-a.
-
-stimolanti;
-
+a.2 sostanze stimolanti;
 b.
 
 analgesici narcotici;
@@ -60,13 +56,27 @@ diuretici;
 
 e.
 
-ormoni peptidici, sostanze ad azione analoga (mimetics).
+ormoni peptidici, sostanze ad azione analoga (mimetics);
 
+f.3
+
+sostanze ad azione antiestrogena;
+
+g.4 sostanze mascheranti.
 2 I prodotti proibiti sono elencati in dettaglio nell’allegato.
 
 RU 2001 3319
 1
 RS 415.0
+2
+Nuovo testo giusta il n. I dell’O del DDPS del 13 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4033).
+3
+Introdotta dal n. I dell’O del DDPS del 13 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4033)..
+4
+Introdotta dal n. I dell’O del DDPS del 13 nov. 2002 , in vigore dal 1° gen. 2003
+(RU 2002 4033).
 
 1
 
@@ -81,13 +91,14 @@ Metodi proibiti
 1 Nello sport di competizione regolamentato è proibita l’applicazione dei metodi
 
 seguenti:
-a.
-
-doping ematico;
-
+a5. incremento del trasferimento di ossigeno;
 b.
 
-manipolazioni farmacologiche, chimiche e fisiche.
+manipolazioni farmacologiche, chimiche e fisiche;
+
+c.6
+
+doping genetico.
 
 2 I metodi proibiti sono elencati in dettaglio nell’allegato.
 
@@ -97,334 +108,267 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2002.
 
+5
+6
+
 2
+
+Nuovo testo giusta il n. I dell’O del DDPS del 13 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4033).
+Introdotta dal n. I dell’O del DDPS del 13 nov. 2002 , in vigore dal 1° gen. 2003
+(RU 2002 4033).
 
 415.052.1
 
 Ordinanza sui prodotti dopanti
 
-Allegato
+Allegato7
 (art. 3 e 4)
 
 Prodotti e metodi proibiti
 I. Prodotti proibiti in tutte le discipline sportive
-1. Stimolanti
+1. Sostanze stimolanti
+Le sostanze proibite appartenenti a questa classe comprendono i rispettivi isomeri L
+e D.
+a. Stimolanti
 amfepramone
+amfetamina
+amifenazolo
+bromantan
+caffeina*
+carfedone
+catina**
+clobenzorex
+cocaina
+cropropamide
+crotetamide
+efedrina**
+eptaminolo
+etamivan
+etilamfetamina
 
 etilefrina
-
-metilfenidato
-
-amfetamina
-
 fencamfamina
-
-metossifenamina
-
-amifenazolo
-
 fendimetrazina
-
-nicetamide
-
-amineptina
-
 fenetillina
-
-norfenfluramina
-
-bambuterolo
-
 fenfluramina
-
-paraidrossiamfetamina
-
-bromantan
-
-fenilefrina
-
-pemolina
-
-bupropione
-
 fenilpropanolamina**
-
-pentetrazolo
-
-caffeina*
-
-fenoterolo
-
-pipradolo
-
-carfedone
-
+fenmetrazina
+fenproporex
 fentermina
-
-prolintano
-
-catina**
-
 foledrina
-
-propilesedrina
-
-clenbuterolo
-
-formoterolo***
-
-pseudoefedrina**
-
-cocaina
-
 mefenorex
-
-reproterolo
-
-cropropamide
-
 mefentermina
-
-salbutamolo***
-
-crotetamide
-
 mesocarbo
-
-salmeterolo***
-
-efedrina**
-
 metamfetamina
-
-selegilina
-
-eptaminolo
-
 metilefedrina**
 
+metilendiossamfetamina
+metilendiossimetamfetamina
+metilfenidato
+metossifenamina
+nicetamide
+norfenfluramina
+paraidrossiamfetamina
+pemolina
+pentetrazolo
+pipradolo
+prolintano
+propilesedrina
+pseudoefedrina**
+selegilina
 stricnina
 
-etamivan
-
-metilendiossiamfetamina
-
-terbutalina***
-
-etilamfetamina
 *
 
-Per la caffeina, un campione è considerato positivo se la concentrazione nell’urina è superiore a 12 µg/ml.
-** Per la catina, un campione è considerato positivo se la concentrazione nell’urina è superiore a 5 µg/ml. Per l’efedrina e la metilefedrina, un campione è considerato positivo se la
-concentrazione nell’urina è superiore a 10 µg/ml. Per la fenilpropanolamina e la pseudoefedrina, un campione è considerato positivo se la concentrazione nell’urina è superiore a
-25 µg/ml.
-*** Cfr. la regolamentazione concernente i beta-2 agonisti al numero 3b.
-Nota: Tutti i preparati a base di imidazolo sono ammessi per uso topico. È consentito somministrare vasocostrittori unitamente ad anestetici locali. L’uso topico (per es. per via nasale,
-oftalmologica, rettale) di preparati contenenti adrenalina e/o fenilefrina è autorizzato.
+Per la caffeina, un campione è considerato positivo se la concentrazione nell’urina è
+superiore a 12 µg/ml.
+** Per la catina, un campione è considerato positivo se la concentrazione nell’urina è
+superiore a 5 µg/ml. Per l’efedrina e la metilefedrina, un campione è considerato positivo
+se la concentrazione nell’urina è superiore a 10 µg/ml. Per la fenilpropanolamina e la
+pseudoefedrina, un campione è considerato positivo se la concentrazione nell’urina è
+superiore a 25 µg/ml.
+Nota: Tutti i preparati a base di imidazolo sono ammessi per uso topico. È consentito somministrare vasocostrittori unitamente ad anestetici locali. L’uso topico (per es. per via nasale, oftalmologica, rettale) di preparati contenenti adrenalina è autorizzato. L’uso del bupropione,
+della sinefrina e della fenilefrina è autorizzato.
+
+7
+
+Nuovo testo giusta il n. II dell’O del DDPS del 13 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4033).
 
 3
 
 415.052.1
 
+b. Beta-2-agonisti
+bambuterolo
+formoterolo*
+*
+
 Ginnastica e sport
+
+reproterolo
+salbutamolo*
+
+salmeterolo*
+terbutalina*
+
+In caso di asma e asma indotta da esercizio sono ammessi, se somministrati per
+inalazione, soltanto il formoterolo, il salbutamolo, il salmeterolo e la terbutalina
+(comunicazione al medico di fiducia della commissione tecnica antidoping). In occasione
+di competizioni, lo sportivo deve comunicare preventivamente l’impiego di questi
+medicinali all’istanza medica competente producendo un certificato medico rilasciato da
+un pneumologo o da un medico della federazione o della squadra.
 
 2. Analgesici narcotici
 buprenorfina
-
-idrocodone
-
-pentazocina
-
 destromoramide
-
-metadone
-
-petidina
-
 diamorfina (eroina)
 
+idrocodone
+metadone
 morfina*
 
+pentazocina
+petidina
+
 *
 
-Per la morfina, un campione è considerato positivo se la concentrazione nell’urina è superiore a 1 µg/ml.
+Per la morfina, un campione è considerato positivo se la concentrazione nell’urina è
+superiore a 1 µg/ml.
 Nota: Sono autorizzate le seguenti sostanze somministrate specialmente come rimedi contro la
-tosse o antidolorifici: destrometorfano, destropropossifene, diidrocodeina, etilmorfina, codeina, folcodina, propossifene e tramadolo. È parimenti autorizzato l’antidiarroico difenossilato.
+tosse o antidolorifici: codeina, destrometorfano, destropropossifene, diidrocodeina, etilmorfina, folcodina, propossifene e tramadolo. È parimenti autorizzato l’antidiarroico difenossilato.
 
 3. Agenti anabolizzanti
-a. Steroidi anabolizzanti
+a. Steroidi anabolizzanti androgeni
 androstenediolo
-
-formebolone
-
-19-norandrostenedione
-
-androstenedione
-
-gestrinone
-
-noretandrolone
-
-boldenone
-
-mesterolone
-
-ossandrolone
-
-clostebolo
-
-metandienone
-
-ossimesterone
-
-danazolo
-
-metandriolo
-
-ossimetolone
-
-deidroclormetiltestosterone
-
-metenolone
-
-stanozololo
-
-deidroepiandrosterone (DHEA)
-
-metiltestosterone
-
-testosterone*
-
-diidrotestosterone
-
-mibolerone
-
-trenbolone
-
-drostanolone
-
-nandrolone
-
 fluossimesterone
-
-19-norandrostenediolo
-
-I profili steroidei individuali degli sportivi e/o le misurazioni dei rapporti isotopici possono
-essere utilizzati per pervenire a conclusioni definitive.
+androstenedione
+formebolone
+bolasterone
+gestrinone
+boldenone
+mesterolone
+clostebolo
+metandienone
+danazolo
+metandriolo
+deidroclormetiltestosterone
+metenolone
+deidroepiandrosterone (DHEA)
+metiltestosterone
+diidrotestosterone
+mibolerone
+drostanolone
+nandrolone
 *
 
-4
+19-norandrostenediolo
+19-norandrostenedione
+norboletone
+noretandrolone
+ossandrolone
+ossimesterone
+ossimetolone
+stanozololo
+testosterone*
+trenbolone
 
 Per il testosterone, la presenza di un rapporto tra testosterone (T) ed epitestosterone (E)
 superiore a sei (6) a uno (1) nel campione di urina costituisce un’infrazione, sempre che
 non sia dimostrato che tale rapporto è dovuto a particolarità fisiologiche o patologiche
-dello sportivo, quali la bassa escrezione di epitestosterone, la presenza di tumori producenti androgeni o deficit enzimatici. Qualora il rapporto T/E risulti superiore a 6 a 1,
-prima che sia presa una decisione definitiva in merito alla positività devono in ogni caso
-aver luogo ulteriori accertamenti medici sotto la sorveglianza dell’istanza medica competente. A tale proposito è redatto un rapporto completo comprendente un’analisi dei test
-precedenti, di quelli successivi e i risultati delle indagini endocrine. Nel caso in cui non
-siano disponibili risultati di test precedenti, lo sportivo interessato deve essere sottoposto
-a un esame senza preavviso almeno una volta al mese per un periodo di tre mesi. I risultati di questi esami devono essere inseriti nel rapporto. In assenza di collaborazione da
-parte dello sportivo, il campione è considerato positivo.
+dello sportivo, quali la bassa escrezione di epitestosterone, la presenza di tumori
+producenti androgeni o deficit enzimatici. Qualora il rapporto T/E risulti superiore a 6 a
+1, prima che sia presa una decisione definitiva in merito alla positività devono in ogni
+caso aver luogo ulteriori accertamenti medici sotto la sorveglianza dell’istanza medica
+competente. A tale proposito è redatto un rapporto completo comprendente un’analisi dei
+test precedenti, di quelli successivi e i risultati delle indagini endocrine. Nel caso in cui
+non siano disponibili risultati di test precedenti, lo sportivo interessato deve essere
+sottoposto a un esame senza preavviso almeno una volta al mese per un periodo di tre
+mesi. I risultati di questi esami devono essere inseriti nel rapporto. In assenza di
+collaborazione da parte dello sportivo, il campione è considerato positivo.
+Nota: I profili metabolici individuali dello sportivo e/o le misurazioni dei rapporti isotopici
+possono essere utilizzati per pervenire a conclusioni definitive.
+
+4
 
 415.052.1
 
 Ordinanza sui prodotti dopanti
 
-b. beta-2 agonisti
+b. Altre sostanze ad azione anabolizzante
 bambuterolo
-
 formoterolo*
-
-salmeterolo*
-
 clenbuterolo
-
 reproterolo
-
-terbutalina*
-
 fenoterolo
-
 salbutamolo*°
-
 *
-
-In caso di asma e asma indotta da esercizio sono ammessi, se somministrati per inalazione, soltanto il salbutamolo, il salmeterolo, la terbutalina e il formoterolo (comunicazione al medico di fiducia della commissione tecnica antidoping). In occasione di competizioni, lo sportivo deve comunicare preventivamente l’impiego di questi medicinali
-all’istanza medica competente producendo un certificato medico rilasciato da un pneumologo o da un medico della federazione o della squadra.
-
 °
 
-3HU LO VDOEXWDPROR XQD FRQFHQWUD]LRQH QHOO¶XULQD VXSHULRUH D 
+Cfr. la regolamentazione al numero I.1.b Beta-2-agonisti.
+Nel caso del salbutamolo, una concentrazione di salbutamolo non solfatato nell’urina
+VXSHULRUHD
 
-JPO FRVWLWXLVFH XQ¶LQ
-
-frazione ed equivale a un abuso di anabolizzanti.
-Nota: Poiché possiedono anche caratteristiche stimolanti, i beta-2 agonisti figurano anche
-nell’elenco degli stimolanti.
+JPOFRVWLWXLVFHXQ¶LQIUD]LRQHHGHTXLYDOHDXQDEXVRGLDQDEROL]]DQWL
 
 4. Diuretici
 acetazolamide
+acido etacrinico
+amiloride
+bendroflumetiazide
+bumetanide
+*
+
+salmeterolo*
+terbutalina*
 
 canrenone
-
-mannitolo*
-
-acido etacrinico
-
 clortalidone
-
-mersalile
-
-amiloride
-
 furosemide
-
-spironolattone
-
-bendroflumetiazide
-
 idroclorotiazide
-
-torasemide
-
-bumetanide
-
 indapamide
 
+mannitolo*
+mersalile
+spironolattone
+torasemide
 triamterene
-
-*
 
 Il divieto vale unicamente in caso di somministrazione per via endovenosa.
 
 5. Ormoni peptidici e sostanze ad azione analoga (mimetics)
 corticotropina (ACTH, tetracosactide)
-
 gonadotropine ipofisarie e sintetiche*
-
 eritropoietina (EPO)
-
-inibitore dell’aromatasi*
-
-fattore di crescita insulino-simile (IGF-1)
-
 insulina**
-
+fattore di crescita insulino-simile (IGF-1) ormone della crescita (HGH)
 gonadotropina corionica (HCG)*
-
-somatotropina (HGH)
-
 *
 **
 
-Il divieto concerne unicamente gli uomini. Sono inoltre proibiti unicamente per gli uomini: clomifene, ciclofenile, tamossifene (mimetics).
-L’insulina è consentita per il trattamento di diabete insulino-dipendente. Un simile trattamento deve essere comunicato all’istanza medica competente da un endocrinologo o da
-un medico della squadra.
+Il divieto concerne unicamente gli uomini.
+L’insulina è consentita per il trattamento di diabete insulino-dipendente. Il termine
+«insulino-dipendente» è utilizzato per descrivere un tipo di diabete che richiede un
+trattamento con insulina e che è stato diagnosticato da un medico adeguatamente
+qualificato. Ciò è sempre il caso per il diabete del tipo I e talvolta anche per il diabete del
+tipo II. Un simile trattamento deve essere comunicato all’istanza medica competente da
+un endocrinologo o da un medico della squadra.
 
-Tutti i fattori di rilascio (e i relativi analoghi) degli ormoni peptidici summenzionati sono parimenti proibiti.
-La presenza di una concentrazione anomala di un ormone endogeno o dei pertinenti marcatori
-diagnostici nell’urina di uno sportivo costituisce un’infrazione, sempre che non sia possibile
-provare che il fenomeno è dovuto a particolarità fisiologiche o patologiche.
+Tutti i fattori di rilascio (e i relativi analoghi) degli ormoni peptidici summenzionati
+sono parimenti proibiti.
+La presenza di una concentrazione anomala di un ormone endogeno o dei pertinenti
+marcatori diagnostici nell’urina di uno sportivo costituisce un’infrazione, sempre
+che non sia possibile provare che il fenomeno è dovuto a particolarità fisiologiche o
+patologiche.
+6. Sostanze ad azione antiestrogena
+clomifene*
+ciclofenile*
+*
+
+tamossifene*
+
+Il divieto concerne unicamente gli uomini.
 
 5
 
@@ -432,82 +376,91 @@ provare che il fenomeno è dovuto a particolarità fisiologiche o patologiche.
 
 Ginnastica e sport
 
-II. Metodi proibiti in tutte le discipline sportive
-1. Doping ematico
-Il doping ematico consiste nella somministrazione di sangue, globuli rossi (eritrociti) e/o prodotti analoghi. Tale procedimento può essere preceduto da un prelievo di
-sangue sull’atleta, che continua l’allenamento in uno stato di insufficienza ematica.
-2. Altre manipolazioni del sangue
-Per esempio la somministrazione di trasportatori artificiali di ossigeno o di espansori
-della massa plasmatica.
-3. Manipolazioni farmacologiche, chimiche e fisiche
-Per manipolazioni farmacologiche, chimiche e fisiche si intendono:
+7. Sostanze mascheranti
+Le sostanze mascheranti sono potenzialmente in grado di ostacolare l’escrezione di
+sostanze proibite o di dissimulare la loro presenza nell’urina o in altri campioni
+utilizzati nei controlli antidoping. Per sostanze mascheranti si intendono:
 a.
 
-la sostituzione e/o l’alterazione dei campioni utilizzati nei controlli antidoping;
+*
+
+i diuretici;
 
 b.
 
-la diluizione mediante acqua o altri liquidi;
+l’epitestosterone*;
 
 c.
 
-la cateterizzazione;
+il probenecide;
 
 d.
 
-l’alterazione delle secrezioni renali mediante sostanze quali il probenecide;
+gli espansori della massa plasmatica (plasmaexpander) quali l’amido idrossietilico (HES).
+Un’eventuale concentrazione di epitestosterone nell’urina superiore a 200 ng/ml
+costituisce un’infrazione, sempre che non si possibile dimostrare che tale concentrazione
+è dovuta a uno stato fisiologico naturale. Per effettuare accertamenti di laboratorio è
+possibile utilizzare la spettroscopia di massa a rapporto isotopico (IRMS). Se i risultati
+ottenuti con l’IRMS non sono concludenti, l’istanza medica competente procede a
+ulteriori accertamenti prima che il campione utilizzato nel controllo antidoping sia
+dichiarato positivo.
 
-e.
+II. Metodi proibiti in tutte le discipline sportive
+1. Incremento della capacità di trasporto di ossigeno
+a. Doping ematico
+Il doping ematico consiste nella somministrazione, al di fuori di ogni prescrizione
+medica di carattere strettamente terapeutico, di sangue autologo, omologo o eterologo oppure di prodotti a base di globuli rossi (eritrociti) di qualsiasi provenienza.
+b. Altri prodotti
+La somministrazione di prodotti destinati a incrementare la capacità di assorbimento, di trasporto o di liberazione dell’ossigeno, quali ad esempio i prodotti a base di
+emoglobina modificata (di origine umana, animale o sintetica), i perfluorocomposti
+e l’efaproxiral (RSR 13).
+2. Manipolazioni farmacologiche, chimiche e fisiche
+Per manipolazioni farmacologiche, chimiche e fisiche si intende l’utilizzazione di
+sostanze e di metodi (comprese le sostanze mascheranti di cui al n. I.7.) che modificano o sono presumibilmente in grado di modificare l’integrità o la validità dei
+campioni usati nei controlli antidoping, come ad esempio (elenco non esaustivo) la
+cateterizzazione, la sostituzione e/o l’alterazione dei campioni utilizzati nei controlli
+antidoping, l’alterazione delle escrezioni renali e l’alterazione dei risultati delle misurazioni di testosterone e epitestosterone (cfr. n. I.7.).
+3. Doping genetico
+Per doping genetico si intende qualsiasi utilizzazione, al di fuori di ogni prescrizione
+medica di carattere strettamente terapeutico, di geni, di sequenze di geni e/o di
+cellule potenzialmente in grado di incrementare le prestazioni sportive.
 
-l’alterazione dei risultati delle misurazioni di testosterone e epitestosterone
-ad esempio con la somministrazione di bromantan;
+6
 
-f.
+Ordinanza sui prodotti dopanti
 
-l’alterazione del rapporto testosterone/epitestosterone mediante la somministrazione di epitestosterone.
+415.052.1
 
 III. Prodotti proibiti in determinate discipline sportive
 I betabloccanti sono proibiti nelle discipline sportive seguenti, nelle quali sono determinanti la concentrazione e la quiete interiore: tiro (tutte le discipline), pentathlon
 moderno, golf, bob, curling, scherma, sport del volo, motorismo, sport equestri,
 tuffi, salto con gli sci, sci alpino.
 acebutololo
-
-celiprololo
-
-nebivololo
-
+carvedilolo
+nadololo
 alprenololo
-
-esmololo
-
-ossiprenololo
-
+celiprololo
+nebivololo
 atenololo
-
-labetalolo
-
-pindololo
-
+esmololo
+ossiprenololo
 betassololo
-
-levobunololo
-
-propranololo
-
+labetalolo
+pindololo
 bisoprololo
-
-metipranololo
-
-sotalolo
-
+levobunololo
+propranololo
 bunololo
-
+metipranololo
+sotalolo
+carteololo
 metoprololo
-
 timololo
 
-carteololo
+7
 
-nadololo
+415.052.1
 
-6
+8
+
+Ginnastica e sport
