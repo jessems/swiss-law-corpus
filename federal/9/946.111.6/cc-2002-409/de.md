@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/409"
 title: "Verordnung des EVD vom 19. August 2002 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2003-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20030124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20030124-de-pdf-a.pdf"
+version: "2004-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20040204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20040204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,12 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 19. August 2002 (Stand am 18. Februar 2003)
+vom 19. August 2002 (Stand am 9. März 2004)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981
 über die Exportrisikogarantie,
 verordnet:
-
 Art. 1
 Die Zuteilung der Importländer zu den Länderkategorien erfolgt gemäss Anhang.
 Art. 2
@@ -41,144 +40,133 @@ SR 946.111
 Aussenhandel
 
 Anhang3
+Art. 1
 Importland:
 
 Abkürzung:
 
 Länderkategorie:
 
-Afghanistan
-Ägypten
-Albanien
-Algerien
-Angola
-Antigua & Barbuda
-Antillen Niederländische
-Äquatorialguinea
-Arabische Emirate
-Argentinien
-Armenien
-Aruba
-Aserbaidschan
-Äthiopien
-Australien
-Bahamas
-Bahrain
-Bangladesh
-Barbados
-Belgien
-Belize
-Benin
-Bermuda
-Bhutan
-Bolivien
-Bosnien-Herzegowina
-Botswana
-Brasilien
-Brunei
-Bulgarien
-Burkina Faso
-Burundi
-Chile
-China
-Costa Rica
-Dänemark
-Demokratische Republik Kongo
-Deutschland
-Dominikanische Republik
-Dschibuti
-Ecuador
-
-AF
-EG
 AL
-DZ
-AO
-AG
-AN
-GQ
-AE
-AR
 AM
-AW
 AZ
-ET
-AU
-BS
-BH
-BD
-BB
 BE
-BZ
-BJ
-BM
-BT
-BO
 BA
-BW
-BR
-BN
 BG
-BF
-BI
-CL
-CN
-CR
 DK
-CD
 DE
-DO
-DJ
-EC
+EE
+FI
+FR
+GE
+GR
+GB
+IE
+IS
+IT
+YU
 
+6
+7
+6
+1
 7
 4
+1
+1
+3
+1
+1
 7
-4
+1
+1
+1
+1
+1
 7
-7
+
+KZ
+KG
+HR
+LV
+LI
+LT
+LU
+MT
+MK
+MD
+NL
+NO
+AT
+PL
+PT
+RO
+RU
+
 5
 7
-2
-7
-7
 4
-6
-7
-1
-3
-3
-6
-4
-1
-6
-7
-4
-6
-7
-7
-2
-6
-2
-5
-7
-7
-2
-2
 3
 1
+3
+1
+3
+7
 7
 1
-5
-7
-7
+1
+1
+2
+1
+4
+4
+
+Europa
+Albanien*
+Armenien
+Aserbaidschan
+Belgien
+Bosnien-Herzegowina
+Bulgarien*
+Dänemark
+Deutschland
+Estland
+Finnland
+Frankreich
+Georgien
+Griechenland
+Grossbritannien
+Irland
+Island
+Italien
+Jugoslawien Bundesrepublik
+(Serbien & Montenegro)
+Kasachstan*
+Kirgisistan
+Kroatien
+Lettland
+Liechtenstein
+Litauen
+Luxemburg
+Malta
+Mazedonien
+Moldawien
+Niederlande
+Norwegen
+Österreich
+Polen
+Portugal
+Rumänien*
+Russland*
+
+Zwischen 24. Jan. 2003 und 4. Febr. 2004 geänderte Länderkategorien sind mit einem «*»
+gekennzeichnet
 
 3
 
 2
 
-Bereinigt durch Ziff. I der V des EVD vom 1. Nov. 2002 (AS 2002 4348) und vom
-23. Jan. 2003 (AS 2003 359).
+Fassung gemäss Ziff. I der V des EVD vom 26. Febr. 2004 (AS 2004 1269).
 
 946.111.6
 
@@ -191,295 +179,280 @@ Abkürzung:
 
 Länderkategorie:
 
-El Salvador
-Elfenbeinküste
-Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich
-Französisch-Guyana
-Französisch-Polynesien
-Gabun
-Gambia
-Georgien
-Ghana
-Grenada
-Griechenland
-Grossbritannien
-Guadeloupe
-Guatemala
-Guinea
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-Hong Kong
-Indien
-Indonesien
-Irak
-Iran
-Irland
-Island
-Israel
-Italien
-Jamaika
-Japan
-Jemen
-Jordanien
-Jugoslawien
-Kamerun
-Kampuchea
-Kanada
-Kap Verde
-Kasachstan
-Katar
-Kenia
-Kirgisistan
+Schweden
+Slowakei
+Slowenien
+Spanien
+Tadschikistan
+Tschechische Republik
+Türkei*
+Turkmenistan
+Ukraine*
+Ungarn
+Usbekistan
+Weissrussland
+Zypern
 
-SV
+SE
+SK
+SI
+ES
+TJ
+CZ
+TR
+TM
+UA
+HU
+UZ
+BY
+CY
+
+1
+3
+2
+1
+7
+2
+5
+7
+6
+2
+7
+7
+3
+
+EG
+DZ
+AO
+GQ
+ET
+BJ
+BW
+BF
+BI
+DJ
 CI
 ER
-EE
-FJ
-FI
-FR
-GF
-PF
 GA
 GM
-GE
 GH
-GD
-GR
-GB
-GP
-GT
 GN
 GW
-GY
-HT
-HN
+CM
+CV
+KE
+KM
+CG
+CD
+LS
+LR
+LY
+MG
+
+4
+4
+7
+7
+7
+7
+2
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+6
+7
+7
+7
+
+Afrika
+Ägypten
+Algerien
+Angola
+Äquatorial-Guinea
+Äthiopien
+Benin
+Botswana
+Burkina Faso
+Burundi
+Dschibuti
+Elfenbeinküste
+Eritrea
+Gabun*
+Gambia
+Ghana
+Guinea (Conakry)
+Guinea-Bissau
+Kamerun
+Cap Verde
+Kenia
+Komoren
+Kongo (Brazzaville)
+Kongo (Demokratische Republik)
+Lesotho
+Liberia
+Libyen
+Madagaskar
+
+Zwischen 24. Januar 2003 und 4. Februar 2004 geänderte Länderkategorien sind mit einem
+«*» gekennzeichnet
+
+3
+
+946.111.6
+
+Aussenhandel
+
+Importland:
+
+Abkürzung:
+
+Länderkategorie:
+
+Malawi
+Mali
+Marokko
+Mauretanien
+Mauritius
+Mosambik
+Namibia
+Niger
+Nigeria
+Réunion La
+Rwanda
+Sambia
+Sao Tomé & Prinicipe
+Senegal
+Seychellen
+Sierra Leone
+Somalia
+Südafrika*
+Sudan
+Swasiland
+Tanzania
+Togo
+Tschad
+Tunesien
+Uganda
+Zentralafrikanische Republik
+Zimbabwe
+
+MW
+ML
+MA
+MR
+MU
+MZ
+NA
+NE
+NG
+RE
+RW
+ZM
+ST
+SN
+SC
+SL
+SO
+ZA
+SD
+SZ
+TZ
+TG
+TD
+TN
+UG
+CF
+ZW
+
+7
+7
+4
+7
+3
+7
+6
+7
+7
+1
+7
+7
+7
+6
+7
+7
+7
+3
+7
+6
+7
+7
+7
+3
+7
+7
+7
+
+AF
+BH
+BD
+BT
+BN
+CN
 HK
 IN
 ID
 IQ
 IR
-IE
-IS
 IL
-IT
-JM
 JP
 YE
-JO
-YU
-CM
-KH
-CA
-CV
-KZ
-QA
-KE
-KG
 
-4
-7
 7
 3
 6
-1
-1
-1
-1
 6
-7
-7
-7
-6
-1
-1
-1
-6
-7
-7
-7
-7
-7
+2
+2
 2
 3
 6
 7
 4
-1
-1
 3
-1
-5
 1
 6
-6
-7
-7
-7
-1
-7
-6
-3
-7
-7
-3
 
-946.111.6
+Asien
+Afghanistan
+Bahrain
+Bangladesh
+Bhutan
+Brunei
+China
+Hongkong
+Indien
+Indonesien
+Irak
+Iran
+Israel
+Japan
+Jemen
 
-Aussenhandel
-
-Importland:
-
-Abkürzung:
-
-Länderkategorie:
-
-Kiribati
-Kolumbien
-Komoren
-Kongo
-Korea Nord
-Korea Süd
-Kroatien
-Kuba
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-Liechtenstein
-Litauen
-Luxemburg
-Macao
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Malta
-Marokko
-Martinique
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Moldawien
-Mongolei
-Mosambik
-Myanmar (Birma)
-Namibia
-Nepal
-Neuseeland
-Nicaragua
-Niederlande
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-
-KI
-CO
-KM
-CG
-KP
-KR
-HR
-CU
-KW
-LA
-LS
-LV
-LB
-LR
-LY
-LI
-LT
-LU
-MA
-MG
-MW
-MY
-MV
-ML
-MT
-MA
-MQ
-MR
-MU
-MK
-MX
-MD
-MN
-MZ
-MM
-NA
-NP
-NZ
-NI
-NL
-NE
-NG
-NO
-OM
-AT
-PK
-
-7
-6
-7
-7
-7
-2
-4
-7
-2
-7
-6
-3
-7
-7
-7
-1
-3
-1
-2
-7
-7
-2
-5
-7
-3
-4
-1
-7
-3
-7
-3
-7
-7
-7
-7
-6
-7
-1
-7
-1
-7
-7
-1
-3
-1
-7
+Zwischen 24. Januar 2003 und 4. Februar 2004 geänderte Länderkategorien sind mit einem
+«*» gekennzeichnet
 
 4
 
@@ -492,145 +465,136 @@ Importland:
 
 Abkürzung:
 
+Jordanien
+JO
+Kampuchea
+KH
+Katar
+QA
+Korea (Nord)
+KP
+Korea (Süd)
+KR
+Kuwait
+KW
+Laos
+LA
+Libanon
+LB
+Macao
+MA
+Malaysia
+MY
+Malediven
+MV
+Mongolei
+MN
+Myanmar (Burma)
+MM
+Nepal
+NP
+Oman
+OM
+Pakistan
+PK
+Philippinen*
+PH
+Saudi-Arabien
+SA
+Singapur
+SG
+Sri Lanka
+LK
+Syrien
+SY
+Taiwan
+TW
+Thailand
+TH
+Vereinigte Arabische Emirate (VAE) AE
+Vietnam
+VN
+
 Länderkategorie:
 
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Puerto Rico
-Réunion
-Rumänien
-Russland, Föderation
-Rwanda
-Samoa
-Salomonen
-Sambia
-Sao Tomé und Principe
-Saudi-Arabien
-Schweden
-Senegal
-Seychellen
-Sierra Leone
-Singapur
-Slowakische Republik
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Vincent und Grenadinen
-Südafrika
-Sudan
-Surinam
-Swasiland
-Syrien
-Tadschikistan
-Taiwan
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenien
+6
+7
+3
+7
+2
+2
+7
+7
+2
+2
+5
+7
+7
+7
+3
+7
+5
+3
+1
+5
+7
+1
+3
+2
+5
 
-PA
-PG
-PY
-PE
-PH
-PL
-PT
-PR
-RE
-RO
-RU
-RW
-WS
-SB
-ZM
-ST
-SA
-SE
-SN
-SC
-SL
-SG
-SK
-SI
-SO
-ES
-LK
-KN
-VC
-ZA
-SD
-SR
-SZ
-SY
-TJ
-TW
-TZ
-TH
-TG
-TT
-TD
-CZ
-TN
-TR
-TM
+Amerika
+Antigua & Barbuda
+Antillen Niederländische
+Argentinien
+Aruba
+Bahamas
+Barbados
+Belize
+Bermudas
+Bolivien
+Brasilien
+Chile
+Costa Rica
+Dominikanische Republik*
+Ecuador
+El Salvador
 
+AG
+AN
+AR
+AW
+BS
+BB
+BZ
+BM
+BO
+BR
+CL
+CR
+DO
+EC
+SV
+
+7
+5
+7
 4
-5
-6
-5
+3
 4
-2
-1
-2
-1
-5
-5
-7
 6
-7
-7
-7
-3
-1
-6
-7
-7
-1
-3
-2
-7
-1
-5
-5
-5
 4
 7
-7
 6
-7
-7
-1
-7
-3
-7
-2
-7
 2
 3
 6
 7
+4
+
+Zwischen 24. Januar 2003 und 4. Februar 2004 geänderte Länderkategorien sind mit einem
+«*» gekennzeichnet
+
 5
 
 946.111.6
@@ -643,49 +607,119 @@ Abkürzung:
 
 Länderkategorie:
 
-Tuvalu
-Uganda
-Ukraine
-Ungarn
+Grenada
+Guadeloupe
+Guatemala
+Guyana Französisch
+Guyana
+Haiti
+Honduras
+Jamaika*
+Kanada
+Kolumbien
+Kuba
+Martinique
+Mexiko
+Nicaragua
+Panama
+Paraguay*
+Peru
+Puerto Rico
+Surinam
+St. Kitts & Nevis*
+St. Vincent & Grenadines
+Trinidad & Tobago
 Uruguay
 USA
-Usbekistan
-Vanuatu
-Venezuela
-Vietnam
-Weissrussland
-Zentralafrikanische Republik
-Zimbabwe
-Zypern
+Venezuela*
 
-TV
-UG
-UA
-HU
+GD
+GP
+GT
+GF
+GY
+HT
+HN
+JM
+CA
+CO
+CU
+MQ
+MX
+NI
+PA
+PY
+PE
+PR
+SR
+KN
+VC
+TT
 UY
 US
-UZ
-VU
 VE
-VN
-BY
-CF
-ZW
-CY
 
 6
+1
+6
+1
 7
 7
+7
+6
+1
+6
+7
+1
+3
+7
+4
+7
+5
+2
+7
+6
+5
 2
 6
 1
 7
+
+AU
+FJ
+PF
+KI
+NZ
+PG
+SB
+TV
+VU
+WS
+
+1
+6
+1
+7
+1
+6
+7
 6
 6
-5
-7
-7
-7
-3
+6
+
+Australien/Ozeanien
+Australien
+Fidschi
+Französisch Polynesien
+Kiribati
+Neuseeland
+Papua-Neuguinea*
+Salomonen
+Tuvalu
+Vanuatu
+West Samoa
+
+Zwischen 24. Januar 2003 und 4. Februar 2004 geänderte Länderkategorien sind mit einem
+«*» gekennzeichnet
 
 6

@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/409"
 title: "Ordonnance du DFE du 19 août 2002 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2003-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20030124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20030124-fr-pdf-a.pdf"
+version: "2004-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20040204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20040204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 19 août 2002 (Etat le 18 février 2003)
+du 19 août 2002 (Etat le 9 mars 2004)
 
 Le Département fédéral de l’économie,
-vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
-à l’exportation1,
+vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques à
+l’exportation1,
 arrête:
-
 Art. 1
 Le classement des pays importateurs dans les catégories de pays s’effectue conformément à l’annexe.
 Art. 2
-1 L’ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les
+1 L’ordonnance du DFE du 15 février 2000 concernant le classement de pays im-
+
+portateurs dans les catégories de pays établies en relation avec la garantie contre les
 risques à l’exportation2 est abrogée.
 2 La présente ordonnance entre en vigueur avec effet rétroactif au 5 juillet 2002.
 
@@ -43,448 +44,135 @@ RS 946.111
 Commerce extérieur
 
 Annexe3
+(art. 1)
 Pays importateur:
 
 Abréviation:
 
 Catégorie de pays:
 
-Afghanistan
-Albanie
-Afrique du Sud
-Algérie
+Les catégories de pays qui ont été modifiées entre le 24 janvier 2003 et le 4 février 2004 sont
+signalées par le signe suivant : «*»
+
+Europe
+Albanie*
 Allemagne
-Angola
-Antigua-et-Barbuda
-Antilles néerlandaises
-Arabes saoudite
-Argentine
 Arménie
-Aruba
-Australie
 Autriche
 Azerbaïdjan
-Bahamas
-Bahreïn
-Bangladesh
-Barbade
 Bélarus
 Belgique
-Bélize
-Bénin
-Bermudes
-Bhoutan
-Bolivie
-Bosnie-Herzégovine
-Botswana
-Brésil
-Brunei
-Bulgarie
-Burkina Faso
-Burundi
-Cambodge
-Cameroun
-Canada
-Cap-Vert
-Chili
-Chine
+Bosnie et Herzégovine
+Bulgarie*
 Chypre
-Colombie
-
-AF
-AL
-ZA
-DZ
-DE
-AO
-AG
-AN
-SA
-AR
-AM
-AW
-AU
-AT
-AZ
-BS
-BH
-BD
-BB
-BY
-BE
-BZ
-BJ
-BM
-BT
-BO
-BA
-BW
-BR
-BN
-BG
-BF
-BI
-KH
-CM
-CA
-CV
-CL
-CN
-CY
-CO
-
-7
-7
-4
-4
-1
-7
-7
-5
-3
-7
-7
-4
-1
-1
-6
-3
-3
-6
-4
-7
-1
-6
-7
-4
-6
-7
-7
-2
-6
-2
-5
-7
-7
-7
-7
-1
-7
-2
-2
-3
-6
-
-3
-
-2
-
-Mise à jour selon le ch. I des O du DFE du 1er nov. 2002 (RO 2002 4348) et du
-23 janv. 2003 (RO 2003 359).
-
-Classement des pays importateurs en relation avec la garantie
-contre les risques à l'exportation
-
-Pays importateur:
-
-Abréviation:
-
-Catégorie de pays:
-
-Comores
-Congo
-Corée (Nord)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
 Croatie
-Cuba
 Danemark
-Djibouti
-Egypte
-El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
 Espagne
 Estonie
-Etats-Unis d’Amérique
-Ethiopie
-Fédération de Russie
-Fidji
 Finlande
 France
-Gabon
-Gambie
 Géorgie
-Ghana
 Grande-Bretagne
 Grèce
-Grenade
-Guadeloupe
-Guatemala
-Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Guyane française
-Haïti
-Honduras
-Hong Kong
 Hongrie
-Iles Salomon
-Inde
-Indonésie
-Iran
-
-KM
-CG
-KP
-KR
-CR
-CI
-HR
-CU
-DK
-DJ
-EG
-SV
-AE
-EC
-ER
-ES
-EE
-US
-ET
-RU
-FJ
-FI
-FR
-GA
-GM
-GE
-GH
-GB
-GR
-GD
-GP
-GT
-GN
-GQ
-GW
-GY
-GF
-HT
-HN
-HK
-HU
-SB
-IN
-ID
-IR
-
-7
-7
-7
-2
-3
-7
-4
-7
-1
-7
-4
-4
-2
-7
-7
-1
-3
-1
-7
-5
-6
-1
-1
-6
-7
-7
-7
-1
-1
-6
-1
-6
-7
-7
-7
-7
-1
-7
-7
-2
-2
-7
-3
-6
-4
-
-946.111.6
-
-3
-
-946.111.6
-
-Commerce extérieur
-
-Pays importateur:
-
-Abréviation:
-
-Catégorie de pays:
-
-Irak
 Irlande
 Islande
-Israël
 Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kenya
+Kazakhstan*
 Kirghizistan
-Kiribati
-Koweït
-Laos
-Lesotho
 Lettonie
-Liban
-Libéria
-Libye
 Liechtenstein
 Lituanie
 Luxembourg
-Macao
 Macédoine
-Madagascar
-Malaisie
-Malawi
-Maldives
-Mali
 Malte
-Maroc
-Martinique
-Maurice
-Mauritanie
-Mexique
-Moldavie
-Mongolie
-Mozambique
-Myanmar (Birmanie)
-Namibie
-Népal
-Nicaragua
-Niger
-Nigeria
+Moldova
 Norvège
-Nouvelle-Zélande
+Ouzbékistan
+Pays-Bas
+Pologne
+Portugal
+3
 
-IQ
+2
+
+AL
+DE
+AM
+AT
+AZ
+BY
+BE
+BA
+BG
+CY
+HR
+DK
+ES
+EE
+FI
+FR
+GE
+GB
+GR
+HU
 IE
 IS
-IL
 IT
-JM
-JP
-JO
 KZ
-KE
 KG
-KI
-KW
-LA
-LS
 LV
-LB
-LR
-LY
 LI
 LT
 LU
-MA
 MK
-MG
-MY
-MW
-MV
-ML
 MT
-MA
-MQ
-MU
-MR
-MX
 MD
-MN
-MZ
-MM
-NA
-NP
-NI
-NE
-NG
 NO
-NZ
+UZ
+NL
+PL
+PT
 
+6
+1
 7
-1
-1
-3
-1
-5
 1
 6
-6
-7
-7
-7
-2
-7
-6
-3
-7
-7
 7
 1
-3
-1
-2
 7
-7
-2
-7
-5
-7
+4
 3
 4
 1
+1
 3
-7
-3
-7
-7
-7
-7
-6
-7
-7
-7
+1
+1
 7
 1
+1
+2
+1
+1
+1
+5
+7
+3
+1
+3
+1
+7
+3
+7
+1
+7
+1
+2
 1
 
-4
+Nouvelle teneur selon le ch. I de l'O du DFE du 26 fév. 2004 (RO 2004 1269).
 
 Classement des pays importateurs en relation avec la garantie
 contre les risques à l'exportation
@@ -493,203 +181,544 @@ Pays importateur:
 
 Abréviation:
 
+946.111.6
+
 Catégorie de pays:
 
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Polynésie française
-Porto Rico
-Portugal
-Qatar
-République centrafricaine
-République démocratique du Congo
-République dominicaine
-République slovaque
+Les catégories de pays qui ont été modifiées entre le 24 janvier 2003 et le 4 février 2004 sont
+signalées par le signe suivant : «*»
+
 République tchèque
-Réunion
-Roumanie
+CZ
+Roumanie*
+RO
+Russie*
+RU
+Slovaquie
+SK
+Slovénie
+SI
+Suède
+SE
+Tadjikistan
+TJ
+Turkménistan
+TM
+Turquie*
+TR
+Ukraine*
+UA
+Yougoslavie République fédérale de YU
+(Serbie et Monténégro)
+
+2
+4
+4
+3
+2
+1
+7
+7
+5
+6
+7
+
+Afrique
+Afrique du Sud*
+Algérie
+Angola
+Bénin
+Botswana
+Burkina Faso
+Burundi
+Cameroun
+Cap-Vert
+Comores
+Congo (Brazzaville)
+Congo (République démocratique)
+Côte-d’Ivoire
+Djibouti
+Égypte
+Erythrée
+Ethiopie
+Gabon*
+Gambie
+Ghana
+Guinée (Conakry)
+Guinée équatoriale
+Guinée-Bissau
+Kenya
+Lesotho
+Libéria
+Libye
+Madagascar
+
+ZA
+DZ
+AO
+BJ
+BW
+BF
+BI
+CM
+CV
+KM
+CG
+CD
+CI
+DJ
+EG
+ER
+ET
+GA
+GM
+GH
+GN
+GQ
+GW
+KE
+LS
+LR
+LY
+MG
+
+3
+4
+7
+7
+2
+7
+7
+7
+7
+7
+7
+7
+7
+7
+4
+7
+7
+7
+7
+7
+7
+7
+7
+7
+6
+7
+7
+7
+3
+
+946.111.6
+
+Pays importateur:
+
+Commerce extérieur
+
+Abréviation:
+
+Catégorie de pays:
+
+Les catégories de pays qui ont été modifiées entre le 24 janvier 2003 et le 4 février 2004 sont
+signalées par le signe suivant : «*»
+
+Malawi
+Mali
+Maroc
+Maurice
+Mauritanie
+Mozambique
+Namibie
+Niger
+Nigéria
+Ouganda
+République centrafricaine
+Réunion La
 Rwanda
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les-Grenadines
-Samoa
 Sao Tomé-et-Principe
 Sénégal
 Seychelles
 Sierra Leone
-Singapour
-Slovénie
 Somalie
 Soudan
-Sri Lanka
-Suède
-Suriname
 Swaziland
-Syrie
-Tadjikistan
-Taiwan
 Tanzanie
 Tchad
-Thaïlande
 Togo
+Tunisie
+Zambie
+Zimbabwe
 
-OM
+MW
+ML
+MA
+MU
+MR
+MZ
+NA
+NE
+NG
 UG
-UZ
-PK
-PA
-PG
-PY
-NL
-PE
-PH
-PL
-PF
-PR
-PT
-QA
 CF
-CD
-DO
-SK
-CZ
 RE
-RO
 RW
-KN
-VC
-WS
 ST
 SN
 SC
 SL
-SG
-SI
 SO
 SD
-LK
-SE
-SR
 SZ
-SY
-TJ
-TW
 TZ
 TD
-TH
 TG
+TN
+ZM
+ZW
 
-3
-7
 7
 7
 4
-5
+3
+7
+7
 6
+7
+7
+7
+7
 1
-5
+7
+7
+6
+7
+7
+7
+7
+6
+7
+7
+7
+3
+7
+7
+
+AF
+SA
+BH
+BD
+BT
+BN
+KH
+CN
+KP
+KR
+AE
+HK
+IN
+ID
+IQ
+
+7
+3
+3
+6
+6
+2
+7
+2
+7
+2
+2
+2
+3
+6
+7
+
+Asie
+Afghanistan
+Arabie saoudite
+Bahreïn
+Bangladesh
+Bhoutan
+Brunéi Darussalam
+Cambodge
+Chine
+Corée du Nord
+Corée du Sud
+Emirats arabes unis
+Hong-Kong
+Inde
+Indonésie
+Irak
 4
-2
-1
-2
-1
-3
-7
-7
-5
-3
-2
-1
-5
-7
-5
-5
-6
-7
-6
-7
-7
-1
-2
-7
-7
-5
-1
-7
-6
-7
-7
-1
-7
-7
-3
-7
 
-946.111.6
-
-5
-
-946.111.6
-
-Commerce extérieur
+Classement des pays importateurs en relation avec la garantie
+contre les risques à l'exportation
 
 Pays importateur:
 
 Abréviation:
 
+946.111.6
+
 Catégorie de pays:
 
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Tuvalu
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
+Les catégories de pays qui ont été modifiées entre le 24 janvier 2003 et le 4 février 2004 sont
+signalées par le signe suivant : «*»
+
+Iran
+Israël
+Japon
+Jordanie
+Koweït
+Laos
+Liban
+Macao
+Malaisie
+Maldives
+Mongolie
+Myanmar
+Népal
+Oman
+Pakistan
+Philippines*
+Qatar
+Singapour
+Sri Lanka
+Syrie
+Taiwan
+Thaïlande
 Vietnam
 Yémen
-Yougoslavie
-Zambie
-Zimbabwe
 
-TT
-TN
-TM
-TR
-TV
-UA
-UY
-VU
-VE
+IR
+IL
+JP
+JO
+KW
+LA
+LB
+MA
+MY
+MV
+MN
+MM
+NP
+OM
+PK
+PH
+QA
+SG
+LK
+SY
+TW
+TH
 VN
 YE
-YU
-ZM
-ZW
 
+4
+3
+1
+6
 2
+7
+7
+2
+2
+5
+7
+7
+7
 3
 7
+5
+3
+1
+5
+7
+1
+3
+5
 6
+
+AG
+AN
+AR
+AW
+BS
+BB
+BZ
+BM
+BO
+BR
+CA
+CL
+CO
+CR
+CU
+SV
+
+7
+5
+7
+4
+3
+4
 6
+4
 7
 6
+1
+2
+6
+3
+7
+4
+
+Amérique
+Antigua-et-Barbuda
+Antilles néerlandaises
+Argentine
+Aruba
+Bahamas
+Barbade
+Belize
+Bermudes
+Bolivie
+Brésil
+Canada
+Chili
+Colombie
+Costa Rica
+Cuba
+El Salvador
+
+5
+
+946.111.6
+
+Pays importateur:
+
+Commerce extérieur
+
+Abréviation:
+
+Catégorie de pays:
+
+Les catégories de pays qui ont été modifiées entre le 24 janvier 2003 et le 4 février 2004 sont
+signalées par le signe suivant : «*»
+
+Equateur
+États-Unis d’Amérique
+Grenade
+Guadeloupe
+Guatemala
+Guyana
+Guyane
+Haïti
+Honduras
+Jamaïque*
+Martinique
+Mexique
+Nicaragua
+Panama
+Paraguay*
+Pérou
+Porto Rico
+République dominicaine*
+Saint-Kitts-et-Nevis*
+Saint-Vincent-et-les-Grenadines
+Suriname
+Trinité-et-Tobago
+Uruguay
+Venezuela*
+
+EC
+US
+GD
+GP
+GT
+GY
+GF
+HT
+HN
+JM
+MQ
+MX
+NI
+PA
+PY
+PE
+PR
+DO
+KN
+VC
+SR
+TT
+UY
+VE
+
+7
+1
+6
+1
+6
+7
+1
+7
+7
+6
+1
+3
+7
+4
+7
+5
+2
 6
 6
 5
+7
+2
+6
+7
+
+AU
+FJ
+SB
+KI
+NZ
+PG
+PF
+WS
+TV
+VU
+
+1
 6
 7
 7
-7
+1
+6
+1
+6
+6
+6
+
+Australie/Océanie
+Australie
+Iles Fidji
+Iles Salomon
+Kiribati
+Nouvelle-Zélande
+Papouasie-Nouvelle-Guinée*
+Polynésie française
+Samoa
+Tuvalu
+Vanuatu
 
 6
