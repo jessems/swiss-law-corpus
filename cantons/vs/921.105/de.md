@@ -1,0 +1,115 @@
+---
+jurisdiction: "VS"
+number: "921.105"
+title: "Dienstreglement für Revierförster"
+lang: "de"
+version: "1973-11-01"
+source: "https://www.lexfind.ch/tolv/98727/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19331"
+format: "pdf"
+---
+
+921.105
+-1-
+
+Dienstreglement
+für Revierförster
+vom 3. Oktober 1973
+
+1. Ernennung
+Die Revierförster werden nach Anhören der Gemeinden des Reviers durch
+den Staatsrat auf vier Jahre ernannt.
+Die Kandidaten müssen im Besitze eines vom Staate anerkannten Fähigkeitsausweises sein.
+Beim Amtsantritt werden die Revierförster durch die Regierungsstatthalter
+vereidigt.
+
+2. Berufliche Stellung, Pflichten und Aufgaben
+Die Revierförster sind mit dem gesamten Forstdienst in den öffentlichen und
+privaten Waldungen ihres Reviers gemäss den eidgenössischen und kantonalen Forstgesetzen, dem Verwaltungs- und Waldreglement, den Wirtschaftsplänen sowie den Anordnungen des Kreisforstinspektors, beauftragt.
+Auf Grund ihrer Funktionen sind die Revierförster grundsätzlich dem Kreisforstinspektor, sodann den zuständigen Gemeinden und Burgerverwaltungen
+des Reviers unterstellt.
+Für jeden Revierförster ist in Zusammenarbeit mit den Gemeinde und Burgerverwaltungen, dem Revierförster und dem Kreisforstinspektor ein Pflichtenheft auszuarbeiten.
+
+3. Allgemeine Vorschriften
+Die Revierförster leiten und überwachen als Verantwortliche alle im Walde
+auszuführenden Arbeiten und halten das Kreisforstamt sowie die Gemeindebehörde über die Ausführung der Arbeiten auf dem Laufenden.
+Die Revierförster sind verpflichtet sich mit allen in ihrem Revier gelegenen
+Waldungen in Bezug auf Besitzesverhältnisse, Grenzen, Servitute, Waldbauarbeiten, Bestandespflege und Erschliessung genau bekannt zu machen.
+Alle forstlichen Arbeiten, inbegriffen Bestandespflege, sollen nach den Anordnungen des Kreisforstamtes ausgeführt werden, unberücksichtigt er Besitzesverhältnisse.
+Die Revierförster haben die Aufsicht und die Verantwortung über die ihnen
+unterstellten Hilfsförster und (Wald)arbeiter. In der Regel, soweit dies möglich ist, arbeiten die Revierförster mit diesen zusammen.
+Die Revierförster sind verantwortlich, für sämtliches ihnen übergebene Material, insbesondere Wirtschaftspläne, Register, Waldhammer, Werkzeuge, Geräte und Maschinen.
+Entsprechend den geltenden, örtlichen Vorschriften unterbreiten die Revierförster periodische Berichte und Rapporte über ihre Tätigkeit.
+
+921.105
+4. Spezielle Vorschriften
+Holzschläge
+Die Revierförster leiten alle Holzschläge in den öffentlichen Waldungen und
+beaufsichtigen die Nutzungen in den Privatwaldungen.
+Als Verteidiger der Interessen des Waldes, des Verkäufers und des Käufers
+sorgen sie dafür dass das Holz nach besten wirtschaftlichen und finanziellen
+Grundsätzen aufgerüstet wird, unter Berücksichtigung die Wälder in gutem
+Zustand zu erhalten.
+Sie richten ihr Augenmerk ganz speziell auf den Schutz des verbleibenden
+Bestandes, auf eine genaue Klassierung der anfallenden Sortimente und
+marktgemässes Aufschichten des Holzes.
+Sie sorgen dafür, dass der Schlag termingemäss aufgeräumt wird.
+Sie sind dafür verantwortlich, dass die Holzausbeutungsverträge und die Bedingungen der Schlagbewilligung strikte eingehalten werden.
+Im Sinne der Unfallverhütung machen die Revierförster ihre Mitarbeiter und
+die ihnen unterstellten Unternehmer auf die geltenden SUVA-Vorschriften
+aufmerksam.
+Die Revierförster sind verantwortlich für die Holzeinmessung und Holzsortierung nach den schweizerischen Handelsgebräuchen, den kantonalen Vorschriften und den Anordnungen des Kreisforstinspektors. Sie erstellen die
+Masslisten und übergeben dem Kreisforstinspektor alle für den Verkauf notwendigen Unterlagen.
+Bestandespflege
+Die Revierförster ordnen alle notwendigen bestandespflichtigen Massnahmen
+an, sowohl in den Pflanzungen als auch in den Dickungen. Sie überwachen die
+Ausführung dieser Arbeiten.
+Nebennutzungen
+Die Revierförster üben die Kontrolle über die Nebennutzungen aus und sorgen
+für die Überwachung der Bestimmungen über das Sammeln von Leseholz.
+Forst- und Umweltschutz
+Sobald die Revierförster Feststellungen und Beobachtungen von erheblicher
+Bedeutung machen wie: Waldbrände, Lawinenniedergänge, Überschwemmungen durch Wildbäche, Massenvermehrung von Forstschädlingen (Insekten und Pilze) und andere Gefahren, oder dass solche Schäden eintreten könnten, melden sie diese unverzüglich dem Kreisforstinspektor und treffen die
+notwendigen Vorkehren zum Schutze des Waldes.
+Bei festgestellten Forstvergehen wie: Entwendung von Holz, unberechtigte
+Nutzungen, verbotene Ausbeutung von Nebennutzungen, Übertretungen
+betreffend den Umweltschutz oder andere Vergehen, ergreifen die Revierförster alle gesetzlichen Massnahmen zur Auffindung der Täter. (Kapitel 5 und 6
+des Forstgesetzes vom 11. Mai 1910).
+Vorkommnisse und Beobachtungen von erheblicher Bedeutung, wie unerlaubte Rodungen und Kiesausbeutungen, Nichteinhalten von Bauabständen,
+Waldbrände, unerlaubte Schutt- und Kehrichtablagerungen im Waldareal und
+Umweltverschandelung melden sie unverzüglich dem Kreisforstinspektor.
+Im weiteren wachen sie darüber, dass Streunutzung, Weidgang von Grossund Kleinvieh nur entsprechend den Bestimmungen der zuständigen Verwal-
+
+921.105
+-3tung nach den Vorschriften der Wirtschaftspläne und unter Beachtung besonderer Verfügungen erfolgen.
+Die Revierförster haben die Pflicht, ausserhalb ihres Reviers festgestellten
+Vergehen dem zuständigen Revierförster zu melden.
+Subventionierte Arbeiten
+Den Revierförstern obliegt der Unterhalt der subventionierten Arbeiten.
+Vermarchung
+Die Revierförster führen periodische Begehungen aus und kontrollieren die
+Vermarchung aller öffentlichen Waldungen.
+Fehlende oder beschädigte Grenzsteine in nicht vermessenen Waldungen werden in Anwesenheit der Anstösser durch sie ersetzt.
+Über verlorene oder fehlende Grenzsteine in vermessenen Waldungen orientieren sie den Kreisforstinspektor, in grundbuchvermessenen Waldungen dazu
+noch den zuständigen Grundbuchgeometer.
+Beschädigungen oder Gefährdungen von Vermessungsfixpunkten sind dem
+Kreisforstinspektor zuhanden des kantonalen Vermessungsamtes zu melden.
+
+5. Weiterbildung
+Die Revierförster sind verpflichtet, die in den verschiedenen Forstkreisen organisierten forstlichen Fachkurse, zu deren Teilnahme sie aufgefordert werden.
+
+6. Nebenbeschäftigung
+Das Pflichtenheft bestimmt im Einverständnis mit dem Kreisforstinspektor, ob
+und in welchem Umfang den Revierförstern eine Nebenbeschäftigung gestattet werden kann.
+Die Revierförster dürfen weder mittelbar noch unmittelbar im Holzhandel
+beteiligt sein, mit Ausnahme allerdings, wenn dies im Interesse des Waldbesitzers und in Ausübung ihrer beruflichen Obliegenheiten erfolgt.
+
+7. Entlöhnung
+Die Revierförster erhalten einen Leistungslohn (im Pflichtenheft mit der Gemeinde festgelegt).
+
+8. Schlussbestimmungen
+Das vorliegende Reglement ersetzt das Dienstreglement für die Revierförster
+vom 25. Juni 1928 und tritt ab 1. November 1973 in Kraft.
+So beschlossen vom Staatsrate am 3. Oktober 1973.
+Der Präsident des Staatsrates: Guy Genoud
+Der Staatskanzler: Gaston Moulin
