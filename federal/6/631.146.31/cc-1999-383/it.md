@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000101-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 2 maggio 2000)
+del 20 settembre 1999 (Stato 25 aprile 2000)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421 che delega al
@@ -212,14 +212,12 @@ Voce di tariffa Osservazioni
 Per poter essere ammesse all’aliquota ridotta le frutta devono subire un procedi10 00 mento di lavorazione. Il semplice imballaggio in recipienti più piccoli non costi20 90 tuisce una lavorazione ulteriore ai sensi dell’ordinanza.
 90 10
 90 29
-
 5
 
 Aggiornato dal n. I dell'O del DFF del 29 set. 1999 (RU 1999 2706), dal n. I dell'O del
 DFF del 30 nov. 1999 (RU 1999 3550 ), dal n. II dell'O del DFF del 10 dic. 1999 (RU
-2000 209), dal n. I dell'O del DFF del 19 gen. 2000 (RU 2000 321), dal n. I dell'O del
-DFF del 30 marzo 2000 (RU 2000 1016) e dal n. I dell'O del DFF del 7 apr. 2000, in
-vigore dal 1° gen. 2000 (RU 2000 1133).
+2000 209), dal n. I dell'O del DFF del 19 gen. 2000 (RU 2000 321) e dal n. I dell'O del
+DFF del 30 marzo 2000 (RU 2000 1016).
 
 3
 
@@ -1338,15 +1336,18 @@ Impiego
 
 Grassi e oli animali o vegetali e loro fra- per la fabbricazione di
 zioni, parzialmente o totalmente idrogenati, grassi o di oli
-interesterificati, riesterificati o elaidiniz- commestibili
-zati, raffinati, ma non altrimenti preparati,
+commestibili
+interesterificati, riesterificati o
+elaidinizzati, raffinati, ma non altrimenti
+preparati,
 diversi dagli oli di cocco o di palmisti
 – semiraffinati
 – raffinati
-Grassi e oli animali o vegetali e loro fra- per usi tecnici
-zioni, parzialmente o totalmente idrogenati,
-interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti
-preparati
+per usi tecnici
+Grassi e oli animali o vegetali e loro frazioni, parzialmente o totalmente idrogenati,
+interesterificati, riesterificati o
+elaidinizzati, anche raffinati, ma non
+altrimenti preparati
 Miscele liquide o preparazioni alimentari per usi tecnici
 liquide di grassi o di oli animali o vegetali
 o di frazioni di differenti grassi o oli di
@@ -1680,8 +1681,6 @@ Carta, liscia non stampata, imbianchita,
 12 00 senza fibre approntate meccanicamente,
 ricoperta su una faccia con caolino, in
 rotoli o in fogli
-4810.
-39 00
 5007.
 10 00
 20 10
@@ -1691,7 +1690,6 @@ rotoli o in fogli
 5007.
 20 10
 
-Cartone Kraft, patinato su una faccia
 Tessuti di seta o di cascami di seta,
 greggi, scruditi, imbianchiti o tinti
 
@@ -1703,8 +1701,8 @@ Tessuti di lana cardata o di peli fini
 11 00 cardati
 19 00
 90 00
-Tessuti di lana pettinata o di peli fini
 5112.
+Tessuti di lana pettinata o di peli fini
 11 10 pettinati
 11 90
 19 10
@@ -1720,6 +1718,9 @@ Tessuti batista, calicò, cambrì mussolina,
 19 00
 5212.
 11 00
+5208.
+Tessuti batista, calicò, cambrì mussolina,
+11 00/ nansooc, percalle e velo di cotone, greggi,
 
 per la fabbricazione di
 carte e cartoni, pannolini
@@ -1733,8 +1734,6 @@ polistirolo spongioso
 utilizzate per la fabbricazione di display o come
 materiale da stand delle
 fiere
-per la fabbricazione
-d'imballaggi
 ricami industriali
 
 Dazio di
@@ -1750,7 +1749,6 @@ peso lordo
 
 6.––
 
-esente
 150.––
 
 per la tingitura e la
@@ -1772,6 +1770,10 @@ ricami industriali
 
 50.––
 
+ricami industriali
+
+10.––
+
 17
 
 631.146.31
@@ -1780,8 +1782,6 @@ Fondamenti per la riscossione del dazio
 
 Voce di tariffa Designazione della merce
 
-5208.
-11 00/
 19 00
 5210.
 11 00/
@@ -1821,6 +1821,7 @@ Voce di tariffa Designazione della merce
 5404.
 10 00
 5404.
+10 00
 
 18
 
@@ -1831,16 +1832,10 @@ favore
 Fr. / 100 kg
 peso lordo
 
-Tessuti batista, calicò, cambrì mussolina, ricami industriali
-nansooc, percalle e velo di cotone, greggi,
 di peso da 60 g a 120 g per m2
-
-10.––
 
 Tessuti di cotone, greggi o cremati su
 greggio, di peso eccedente 120 g per m2
-
-20.––
 
 ricami industriali
 
@@ -1881,6 +1876,12 @@ spirale
 appannati in bianco
 Monofili sintetici, della lunghezza di
 per la fabbricazione di
+1,5 m al massimo, anche in fasci, misti
+spazzole e pennelli, scope
+con altre fibre
+e spolverini
+
+20.––
 
 10.––
 
@@ -1901,15 +1902,9 @@ Voce di tariffa Designazione della merce
 
 Impiego
 
-10 00 1,5 m al massimo, anche in fasci, misti
-spazzole e pennelli, scope
-e spolverini
-con altre fibre
 5407.
-Tessuti di filati di filamenti sintetici,
-ricami industriali
-41 00 greggi, imbianchiti, appannati in bianco
-42 00 o tinti
+41 00
+42 00
 51 00
 52 00
 61 10
@@ -1923,21 +1918,38 @@ ricami industriali
 91 00
 92 00
 5407.
-Tessuti di filati di filamenti di alcole
-tessuti di fondo per
-71 00 polivinilico, greggi o tinti, di peso non
-ricami chimici
-2
-72 00 eccedente 50 g per m (garza per ricami
-81 00 chimici)
+71 00
+72 00
+81 00
 82 00
 91 00
 92 00
 5408.
+21 00
+31 00
+
+Tessuti di filati di filamenti sintetici,
+greggi, imbianchiti, appannati in bianco
+o tinti
+
+ricami industriali
+
+100.––
+
+Tessuti di filati di filamenti di alcole
+polivinilico, greggi o tinti, di peso non
+eccedente 50 g per m2 (garza per ricami
+chimici)
+
+tessuti di fondo per
+ricami chimici
+
+30.––
+
 Tessuti di filati di filamenti artificiali,
 ricami industriali
-21 00 compresi i tessuti di prodotti della voce
-31 00 5405, greggi, imbianchiti o appannati in
+compresi i tessuti di prodotti della voce
+5405, greggi, imbianchiti o appannati in
 bianco
 5512.
 Tessuti di fibre sintetiche discontinue,
@@ -1969,15 +1981,13 @@ Altri tessuti di fibre sintetiche discontinue, ricami industriali
 12 20
 13 10
 13 20
+19 10
+19 20
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-100.––
-
-30.––
 
 70.––
 
@@ -1996,8 +2006,6 @@ Fondamenti per la riscossione del dazio
 
 Voce di tariffa Designazione della merce
 
-19 10
-19 20
 21 10
 21 20
 22 10

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000101-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung)
-vom 20. September 1999 (Stand am 2. Mai 2000)
+vom 20. September 1999 (Stand am 25. April 2000)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19421 betreffend Ermächtigung
@@ -237,8 +237,8 @@ Die Zulassung zum ermässigten Ansatz setzt voraus, dass die Früchte einen Fa10
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom 30.
 Nov. 1999 (AS 1999 3550) , Ziff. II der V des EFD vom 10. Dez. 1999 (AS 2000 209),
-Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321), vom 30. März 2000 (AS
-2000 1016) und vom 7. April 2000, in Kraft seit 1. Jan. 2000 (AS 2000 1133).
+Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321) und vom 30. März 2000 (AS
+2000 1016).
 
 3
 
@@ -1027,12 +1027,10 @@ Andere ausschliesslich aus Oliven gewon- zu technischen Zwecken
 Mischungen dieser Öle oder Fraktionen mit
 Ölen oder Fraktionen der Nr. 1509
 1511.
-Palmöl und seine Fraktionen,
-zur Herstellung von
+Palmöl und seine Fraktionen, halbraffizur Herstellung von
 139.70
-90 98 halbraffiniert, aber nicht chemisch
+90 98 niert, aber nicht chemisch modifiziert
 Speiseölen und -fetten
-modifiziert
 
 *
 Tarif-Nr.
@@ -1072,38 +1070,32 @@ zur Herstellung von
 modifiziert, mit einem Schmelzpunkt, der Speiseölen und -fetten
 über demjenigen des Palmöls liegt
 *90 18 – halbraffiniert
+142.70
 *90 19 – raffiniert
+148.—
+zur Herstellung von
 1512.
-Sonnenblumenöl, Safloröl oder
-19 98 Baumwollsamenöl und ihre Fraktionen,
-29 91 halbraffiniert, aber nicht chemisch
-11 90 modifiziert
-19 18 – auch raffiniert
+Sonnenblumenöl, Safloröl oder Baum139.70
+19 98 wollsamenöl und ihre Fraktionen, halbraf- Speiseölen und -fetten
+29 91 finiert, aber nicht chemisch modifiziert
+11 90 – auch raffiniert
+1.—
+zu technischen Zwecken
+19 18
 19 19
 19 98
 19 99
 21 90
 29 91
 29 99
-
-zur Herstellung von
-Speiseölen und -fetten
-zu technischen Zwecken
-
-142.70
-148.—
-139.70
-1.—
-
-zur Herstellung von
-Fraktionen von Sonnenblumenöl oder Saf- Speiseölen und -fetten
-loröl, aber nicht chemisch modifiziert, mit
+Fraktionen von Sonnenblumenöl oder Saf- zur Herstellung von
+loröl, aber nicht chemisch modifiziert, mit Speiseölen und -fetten
 einem Schmelzpunkt, der über demjenigen
-*19 18 des Sonnenblumen- oder Safloröls liegt
+des Sonnenblumen- oder Safloröls liegt
+*19 18 – halbraffiniert
 142.70
-*19 19 – halbraffiniert
+*19 19 – raffiniert
 148.—
-– raffiniert
 1513.
 Kokosöl (Kopraöl), Palmkernöl oder
 zu technischen Zwecken 1.—
@@ -1248,9 +1240,7 @@ Tierische oder pflanzliche Fette und Öle
 anders zubereitet
 1517.
 Flüssige, geniessbare Mischungen oder
-90 61/ Zubereitungen von tierischen oder
-90 99 pflanzlichen Fetten oder Ölen oder von
-Fraktionen verschiedener Fette oder Öle
+90 61/ Zubereitungen von tierischen oder pflanz90 99 lichen Fetten oder Ölen oder von Fraktionen verschiedener Fette oder Öle
 1518.
 Nicht geniessbare Mischungen
 00 19 pflanzlicher Öle
@@ -1608,11 +1598,6 @@ Papier, glatt, unbedruckt, gebleicht, ohne
 12 00 mechanisch aufbereitete Fasern, einseitig
 mit Kaolin bestrichen, in Rollen oder
 Bogen
-4810.
-
-Kraftpappe, einseitig gestrichen
-39 00
-
 5007.
 10 00
 20 10
@@ -1628,8 +1613,8 @@ oder gefärbt
 
 Honan- und andere ähnliche ostasiatische
 Gewebe, ganz aus Wildseide, roh, abgekocht oder gebleicht
-5111.
 Streichgarngewebe aus Wolle oder aus
+5111.
 11 00 feinen Tierhaaren
 19 00
 90 00
@@ -1641,16 +1626,6 @@ Kammgarngewebe aus Wolle oder aus
 19 90
 90 10
 90 90
-5208.
-11 00/
-19 00
-5210.
-11 00/
-19 00
-5212.
-11 00
-
-16
 
 zur Herstellung von
 Papier und Pappe oder
@@ -1663,14 +1638,8 @@ geschäumten Polystyrolplatten zur Verwendung
 für den Displaymarkt
 oder als Standbaumaterial
 für Messen
-zur Herstellung von
-Verpackungen
 gewerbsmässige
 Stickerei
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 —.10
 —.35
@@ -1680,7 +1649,6 @@ brutto
 
 6.—
 
-frei
 150.—
 
 zum Färben oder
@@ -1699,9 +1667,21 @@ Stickerei
 25.—
 
 Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
-Nansooc-, Percal- und Voilegewebe aus
+5208.
 Stickerei
-Baumwolle, roh, mit einem Quadrat-metergewicht von nicht mehr als 60 g
+11 00/ Nansooc-, Percal- und Voilegewebe aus
+19 00 Baumwolle, roh, mit einem Quadrat-metergewicht von nicht mehr als 60 g
+5210.
+11 00/
+19 00
+5212.
+11 00
+
+16
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 50.—
 
@@ -1841,9 +1821,8 @@ Verwendung
 21 00
 31 00
 
-Gewebe aus synthetischen
-Filamentgarnen, roh, gebleicht, weiss
-mattiert oder gefärbt
+Gewebe aus synthetischen Filamentgarnen, roh, gebleicht, weiss mattiert
+oder gefärbt
 
 gewerbsmässige
 Stickerei
@@ -1956,12 +1935,17 @@ zur Herstellung von
 Teppichunterlagen
 Stück
 5911.
-Kardentücher, mit Kautschuk oder ähnli- zur Herstellung von Krat10 00 chen Massen als Zwischenlage oder Auf- zengarnituren
-lage
+Kardentücher, mit Kautschuk oder
+zur Herstellung von
+10 00 ähnlichen Massen als Zwischenlage oder Kratzengarnituren
+Auflage
 6309.
-Altwaren aus Spinnstoffen, mit beträchtli- zum Reissen oder zur
-00 00 chen Gebrauchsspuren, lose oder in Ballen, Herstellung von PutzlapSäcken oder ähnlichen Aufmachungen
-pen
+Altwaren aus Spinnstoffen, mit
+zum Reissen oder zur
+00 00 beträchtlichen Gebrauchsspuren, lose oder Herstellung von
+in Ballen, Säcken oder ähnlichen
+Putzlappen
+Aufmachungen
 6403.
 Schuhe
 zur Herstellung von
@@ -2007,6 +1991,7 @@ brutto
 38.—
 5.—
 –.03
+
 48.—
 27.—
 frei
