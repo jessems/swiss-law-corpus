@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/725_724_724"
 title: "Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI)"
 short: "LNI"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20000101-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sulla navigazione interna
 747.201
 
 (LNI)1
-del 3 ottobre 1975 (Stato 21 dicembre 1999)
+del 3 ottobre 1975 (Stato 28 gennaio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 24 ter della Costituzione federale2;
-visto il messaggio del Consiglio federale del 1° maggio 19743,
+visto l’articolo 24ter della Costituzione federale2,3
+visto il messaggio del Consiglio federale del 1° maggio 19744,
 decreta:
 
 Capo primo: Disposizioni generali
@@ -55,27 +55,30 @@ Sovranità dei Cantoni sulle acque
 
 nere il numero dei battelli ammessi su una via d’acqua, nella misura in cui l’interesse
 pubblico o la protezione di diritti importanti lo esigono.
-3 Sull’ammissione dei battelli delle imprese pubbliche di navigazione decide il Con-
-
-siglio federale.
-
 RU 1976 724
 1
 Introdotta dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
 3124; FF 1998 2029).
 2
-[CS 1 3]. Vedi ora l'art. 87 della Cost. federale del 18 apr. 1999 (RS 101).
+[CS I 3]. Questa disposizione corrisponde all’articolo 87 della Costituzione federale del
+18 aprile 1999 (RS 101).
 3
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
+4
 FF 1974 I 1484
 
 1
 
 747.201
 
-Art. 4
-
 Navigazione interna
+
+3 Sull’ammissione dei battelli delle imprese pubbliche di navigazione decide il Consiglio federale.
+
+Art. 4
 
 Acque intercantonali e internazionali
 
@@ -94,8 +97,8 @@ Manutenzione
 non sia limitata né vietata, devono provvedere al mantenimento della sua navigabilità
 e al collocamento della segnaletica necessaria.
 2 Il Cantone sul cui territorio è situato il tratto d’acqua risponde dei danni causati per
-
 insufficiente manutenzione. Del rimanente è applicabile il diritto delle obbligazioni.
+
 Art. 6
 
 Ostacoli
@@ -104,9 +107,9 @@ Ostacoli
 
 incagliati, affondati o inidonei all’esercizio, nonché altri oggetti che intralciano o
 mettono in pericolo la navigazione, se egli non vi provvede entro il termine impartito.
-2 Nel caso di pericolo imminente o se il detentore e il proprietario non possono es-
+2 Nel caso di pericolo imminente o se il detentore e il proprietario non possono
 
-sere raggiunti, le autorità possono adottare misure immediate.
+essere raggiunti, le autorità possono adottare misure immediate.
 Art. 7
 
 Obbligo di concessione e di autorizzazione
@@ -119,37 +122,27 @@ mente persone con battelli. Essa può rilasciare concessioni o autorizzazioni.
 e le autorizzazioni. Esso può prevedere eccezioni dall’obbligo di concessione e di
 autorizzazione.
 
-Capo secondo: Impianti portuali4
-Art. 85
-
-Costruzione ed esercizio di impianti portuali
-
-1 Per la costruzione, la modifica e l’esercizio di impianti portuali, di trasbordo e
-
-d’approdo per battelli della Confederazione e imprese pubbliche di navigazione occorre l’approvazione dei piani dell’Ufficio federale dei trasporti.
-
-4
-
-5
-
 2
-
-Introdotto dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-Nuovo testo giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU
-1999 3071 3124; FF 1998 2029).
 
 747.201
 
 Legge federale
 
-2 La procedura di approvazione dei piani è retta dalle disposizioni della legge del 20
-dicembre 19576 sulle ferrovie.
-3
+Capo secondo: Impianti portuali5
+Art. 86
 
-Le decisioni dell’Ufficio federale dei trasporti basate sui capoversi 1 e 2 del presente articolo sono impugnabili davanti alla Commissione di ricorso del DATEC.
+Costruzione ed esercizio di impianti portuali
+
+1 Per la costruzione, la modifica e l’esercizio di impianti portuali, di trasbordo e
+
+d’approdo per battelli della Confederazione e imprese pubbliche di navigazione
+occorre l’approvazione dei piani dell’Ufficio federale dei trasporti.
+2 La procedura di approvazione dei piani è retta dalle disposizioni della legge del
+20 dicembre 19577 sulle ferrovie.
+3
+Le decisioni dell’Ufficio federale dei trasporti basate sui capoversi 1 e 2 del
+presente articolo sono impugnabili davanti alla Commissione di ricorso del DATEC.
+
 4 Tutti gli altri impianti sottostanno alla vigilanza dei Cantoni.
 Art. 9
 
@@ -159,10 +152,9 @@ Attrezzature degli impianti portuali
 
 impianti portuali, di trasbordo e d’approdo.
 2 Esso può emanare prescrizioni uniformi su la costruzione e l’attrezzatura di siffatti
-
 impianti.
 
-Capo terzo7: Battelli e conduttori
+Capo terzo8: Battelli e conduttori
 Sezione 1: Battelli
 Art. 10
 
@@ -170,8 +162,8 @@ Sicurezza d’esercizio
 
 1 I battelli devono essere costruiti, equipaggiati e mantenuti in modo che possano
 
-essere osservate le norme di circolazione e che le persone a bordo, la navigazione
-e gli altri utenti della via d’acqua non siano messi in pericolo.
+essere osservate le norme di circolazione e che le persone a bordo, la navigazione e
+gli altri utenti della via d’acqua non siano messi in pericolo.
 2 I battelli possono navigare soltanto in sicurezza d’esercizio e in conformità delle
 
 prescrizioni.
@@ -183,9 +175,32 @@ Costruzione ed equipaggiamento
 
 stazzatura dei battelli. Esso tiene conto delle esigenze della protezione delle acque e
 dell’ambiente.
-2 Esso può limitare le dimensioni dei battelli e la potenza dei motori e escludere de-
 
-terminati generi di motori.
+5
+
+6
+
+7
+8
+
+Introdotto dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
+3124; FF 1998 2029).
+Nuovo testo giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+RS 742.101
+Originario capo secondo.
+
+3
+
+747.201
+
+Navigazione interna
+
+2 Esso può limitare le dimensioni dei battelli e la potenza dei motori e escludere
+
+determinati generi di motori.
 Art. 12
 
 Esame del tipo
@@ -196,42 +211,28 @@ accessori, costruiti in serie.
 2 I battelli e gli oggetti che soggiacciono all’esame del tipo possono essere messi in
 
 commercio soltanto se corrispondono al modello approvato.
-3 Il Consiglio federale, su proposta dei
+3 Il
 
-Cantoni, designa gli uffici incaricati del-
-
-l’esame del tipo e stabilisce la procedura.
-
-6
-7
-
-RS 742.101
-Originario capo secondo.
-
-3
-
-747.201
+Consiglio federale, su proposta dei Cantoni, designa gli uffici incaricati
+dell’esame del tipo e stabilisce la procedura.
 
 Art. 13
-
-Navigazione interna
 
 Licenza di navigazione
 
 1 I battelli possono navigare soltanto con una licenza di navigazione.
-2 La licenza di navigazione è rilasciata unicamente se il battello è conforme alle pre-
+2 La licenza di navigazione è rilasciata unicamente se il battello è conforme alle
+prescrizioni e se è stata conclusa la prescritta assicurazione di responsabilità civile.
+3 Se il numero dei battelli ammessi su una via d’acqua è limitato, questi possono
 
-scrizioni e se è stata conclusa la prescritta assicurazione di responsabilità civile.
-3 Se il numero dei battelli ammessi su una via d’acqua è limitato, questi possono na-
-
-vigare soltanto con un’autorizzazione suppletiva del Cantone.
+navigare soltanto con un’autorizzazione suppletiva del Cantone.
 4 Se lo stazionamento di un battello è trasferito in un altro Cantone o cambia il pro-
 
 prietario, dev’essere rilasciata una nuova licenza di navigazione.
 5 Il Consiglio federale designa i battelli esenti da licenza o per i quali è necessaria
 
-una particolare licenza di navigazione. Esso può riconoscere licenze straniere o accordare agevolazioni per i battelli che hanno lo stazionamento all’estero e navigano
-temporaneamente in Svizzera.
+una particolare licenza di navigazione. Esso può riconoscere licenze straniere o
+accordare agevolazioni per i battelli che hanno lo stazionamento all’estero e navigano temporaneamente in Svizzera.
 Art. 14
 
 Esame ufficiale
@@ -266,6 +267,13 @@ Art. 15
 Intavolazione e contrassegno
 
 1 Ogni battello deve essere intavolato in un registro e contrassegnato.
+
+4
+
+747.201
+
+Legge federale
+
 2 I battelli che non sono intavolato in un registro federale della navigazione devono
 
 essere intavolati nel Cantone dove hanno il loro stazionamento.
@@ -281,19 +289,14 @@ Conduzione dei battelli
 
 1 Ogni battello deve avere un conduttore responsabile.
 2 È considerato conduttore chi detiene sul battello l’effettiva autorità di comando.
+3 Il
 
-4
+Consiglio federale può prescrivere un equipaggio minimo per determinati
+battelli.
 
-747.201
+4 L’equipaggio e le altre persone a bordo devono osservare le istruzioni date dal
+conduttore nell’interesse della navigazione e dell’ordine a bordo.
 
-Legge federale
-
-3 Il Consiglio federale può prescrivere un equipaggio minimo per determinati bat-
-
-telli.
-4 L’equipaggio e le altre persone a bordo devono osservare le istruzioni date dal con-
-
-duttore nell’interesse della navigazione e dell’ordine a bordo.
 Art. 17
 
 Rilascio di patenti
@@ -318,10 +321,10 @@ sicurezza o non può servire nell’equipaggio;
 
 c.
 
-è dedito al bere o ad altre forme di tossicomania, che menomano la sua idoneità a condurre un battello o a servire nell’equipaggio.
+è dedito al bere o ad altre forme di tossicomania, che menomano la sua
+idoneità a condurre un battello o a servire nell’equipaggio.
 
 5 Se sorgono dubbi, l’idoneità del conduttore o di un altro membro dell’equipaggio
-
 dev’essere riesaminata.
 
 Sezione 3: Licenze e patenti
@@ -333,14 +336,19 @@ Validità
 
 paggio sono valevoli in tutta la Svizzera.
 2 Esse possono essere limitate o vincolate a condizioni speciali.
-3 Quelle rilasciate in virtù
 
-d’una convenzione internazionale sono valevoli anche
+5
+
+747.201
+
+Navigazione interna
+
+3 Quelle rilasciate in virtù d’una convenzione internazionale sono valevoli anche
 sulle acque svizzere ad essa sottoposte.
+4 Il
 
-4 Il Consiglio federale disciplina il riconoscimento delle altre licenze e patenti stra-
-
-niere.
+Consiglio federale disciplina il riconoscimento delle altre licenze e patenti
+straniere.
 Art. 19
 
 Revoca in generale
@@ -352,14 +360,7 @@ il rilascio non sono state o non sono più soddisfatte.
 
 zioni speciali alle quali il rilascio era subordinato, oppure non sono stati pagati le
 imposte o gli emolumenti per il battello.
-
-5
-
-747.201
-
 Art. 20
-
-Navigazione interna
 
 Revoca delle patenti di conduttore e di membro dell’equipaggio
 
@@ -422,8 +423,13 @@ un’infrazione commessa entro due anni dall’ultima revoca.
 3 Una patente revocata può essere nuovamente rilasciata condizionatamente dopo sei
 
 mesi, ove si possa ammettere che il provvedimento ha conseguito il suo scopo.
+6
 
-Capo quarto8: Norme di circolazione
+747.201
+
+Legge federale
+
+Capo quarto9: Norme di circolazione
 Sezione 1: Obblighi generali
 Art. 22
 
@@ -434,16 +440,6 @@ Dovere di diligenza
 provvedimento precauzionale, dettato dall’obbligo generale di diligenza e dalla pratica nella condotta nautica, affinché nessuno
 sia messo in pericolo, nessun danno sia causato a beni di terzi, la navigazione non sia
 intralciata e l’ambiente non sia perturbato.
-
-8
-
-6
-
-Originario capo terzo.
-
-747.201
-
-Legge federale
 
 2 Nel caso di pericolo imminente, il conduttore deve prendere ogni provvedimento
 
@@ -463,10 +459,12 @@ Art. 24
 
 Annuncio d’infortuni e di danni
 
-1 Se durante un infortunio sono ferite o uccise persone, il conduttore e ogni altra per-
+1 Se durante un infortunio sono ferite o uccise persone, il conduttore e ogni altra
 
-sona coinvolta devono immediatamente chiamare la polizia. Se il danno è solo materiale, il danneggiante deve avvertire il più presto possibile il danneggiato.
+persona coinvolta devono immediatamente chiamare la polizia. Se il danno è solo
+materiale, il danneggiante deve avvertire il più presto possibile il danneggiato.
 2 Chiunque danneggia un segnale per la navigazione o un’indicazione di rotta deve
+
 annunciarlo immediatamente alla polizia.
 
 Sezione 2: Prescrizioni di polizia della navigazione
@@ -484,7 +482,18 @@ sulla protezione degli altri utenti delle acque.
 3 I Cantoni possono emanare prescrizioni locali particolari, per garantire la sicurezza
 
 della navigazione o la protezione dell’ambiente.
+
+9
+
+Originario capo terzo.
+
+7
+
+747.201
+
 Art. 26
+
+Navigazione interna
 
 Servizio d’avvertimento di tempeste e servizio di salvataggio
 
@@ -495,35 +504,30 @@ zarlo, in caso di tempesta, nebbia o intemperie, a vietare l’uscita dei battel
 
 Cantone, a contribuire alle spese di questo servizio e i noleggiatori professionali di
 battelli a partecipare alle operazioni di salvataggio.
-3 I costi di salvataggio possono essere addossati al conduttore, al detentore e al pro-
+3I
 
-prietario del battello salvato.
+costi di salvataggio possono essere addossati al conduttore, al detentore e al
+proprietario del battello salvato.
+
 4 Sono riservate le prescrizioni per le imprese pubbliche di navigazione.
 
-7
-
-747.201
-
 Art. 27
-
-Navigazione interna
 
 Manifestazioni nautiche ed esercizi militari
 
 1 Per corse sperimentali, durante le quali è derogato alle prescrizioni, e per mani-
 
-festazioni nautiche è necessaria l’autorizzazione dei Cantoni. I Cantoni possono vincolarla a condizioni speciali.
+festazioni nautiche è necessaria l’autorizzazione dei Cantoni. I Cantoni possono
+vincolarla a condizioni speciali.
 2 I Cantoni possono vietare totalmente o parzialmente la navigazione, per una durata
 
 limitata, nella zona della manifestazione.
 3 L’esercizio di imprese pubbliche di navigazione può essere limitato soltanto con il
 
 consenso della Confederazione.
-4 Il Consiglio federale emana prescrizioni su l’interdizione o la limitazione tempo-
+4 Il Consiglio federale emana prescrizioni su l’interdizione o la limitazione temporanee della navigazione in caso di esercizi militari.
 
-ranee della navigazione in caso di esercizi militari.
-
-Capo quinto9:
+Capo quinto10:
 Disposizioni particolari per la navigazione internazionale sul Reno
 Art. 28
 
@@ -535,29 +539,17 @@ prescrizioni necessarie alla sicurezza e all’ordine della navigazione renana i
 la navigazione sul Reno. Esso può dichiarare applicabili queste prescrizioni anche al
 tratto tra Basilea e Rheinfelden.
 2 L’Ufficio federale dell’economia idrica emana le prescrizioni temporanee di polizia
-
 della navigazione e le pubblica nella Raccolta delle leggi federali.
+
 Art. 29
 
 Economia del traffico
 
 Per ottenere un ordinamento uniforme della navigazione internazionale sul Reno, il
 Consiglio federale può emanare prescrizioni d’economia del traffico, in applicazione
-di risoluzioni vincolanti della Commissione centrale per la navigazione sul Reno oppure di convenzioni degli Stati rivieraschi.
-Art. 30
-
-Competenza delle autorità cantonali
-
-1 I Cantoni rivieraschi sono competenti per l’esame e la stazzatura dei battelli utiliz-
-
-zati nella navigazione internazionale sul Reno e per il rilascio e la revoca delle licenze di tali battelli e delle patenti di conduttore e di membro dei loro equipaggi,
-indipendentemente dal luogo di stazionamento del battello o dal domicilio o dal luogo di soggiorno del candidato oppure del titolare della patente.
-2 Il Consiglio federale può, d’intesa con i Governi dei Cantoni rivieraschi interessati,
-
-affidare a uno di loro l’esecuzione delle prescrizioni di polizia della navigazione e
-d’economia del traffico per la navigazione sul Reno.
-
-9
+di risoluzioni vincolanti della Commissione centrale per la navigazione sul Reno
+oppure di convenzioni degli Stati rivieraschi.
+10
 
 8
 
@@ -567,7 +559,22 @@ Originario capo quarto.
 
 Legge federale
 
-Capo sesto10: Assicurazione
+Art. 30
+
+Competenza delle autorità cantonali
+
+1 I Cantoni rivieraschi sono competenti per l’esame e la stazzatura dei battelli utiliz-
+
+zati nella navigazione internazionale sul Reno e per il rilascio e la revoca delle
+licenze di tali battelli e delle patenti di conduttore e di membro dei loro equipaggi,
+indipendentemente dal luogo di stazionamento del battello o dal domicilio o dal
+luogo di soggiorno del candidato oppure del titolare della patente.
+2 Il Consiglio federale può, d’intesa con i Governi dei Cantoni rivieraschi interessati,
+
+affidare a uno di loro l’esecuzione delle prescrizioni di polizia della navigazione e
+d’economia del traffico per la navigazione sul Reno.
+
+Capo sesto11: Assicurazione
 Art. 31
 
 Obbligo d’assicurazione
@@ -602,6 +609,9 @@ Art. 32
 Limitazioni dell’assicurazione
 
 Dall’assicurazione possono essere escluse:
+
+11
+
 a.
 
 le pretese del proprietario, del detentore e del conduttore del battello;
@@ -609,7 +619,8 @@ le pretese del proprietario, del detentore e del conduttore del battello;
 b.
 
 le pretese risultanti da danni materiali del coniuge del responsabile, dei suoi
-parenti in linea retta e dei suoi fratelli e sorelle che vivono in comunione domestica con lui;
+parenti in linea retta e dei suoi fratelli e sorelle che vivono in comunione
+domestica con lui;
 
 c.
 
@@ -618,51 +629,46 @@ traino;
 
 d.
 
-le pretese risultanti dal danneggiamento o dalla distruzione del battello e degli oggetti che esso trasporta, rimorchia o spinge;
+le pretese risultanti dal danneggiamento o dalla distruzione del battello e
+degli oggetti che esso trasporta, rimorchia o spinge;
 
 e.
 
 le pretese risultanti da infortuni durante competizioni per le quali sussiste
 un’assicurazione speciale di responsabilità civile.
 
+Originario capo quinto.
+
+9
+
+747.201
+
 Art. 33
+
+Navigazione interna
 
 Azione diretta contro l’assicuratore, eccezioni
 
 1 Il danneggiato può agire direttamente contro l’assicuratore nei limiti della coper-
 
 tura stipulata nel contratto d’assicurazione obbligatoria di responsabilità civile.
-2 Le eccezioni derivanti dal contratto d’assicurazione o dalla legge federale sul con-
+2 Le
 
-tratta d’assicurazione11 non possono essere opposte al danneggiato.
-
-10
-11
-
-Originario capo quinto.
-RS 221.229.1
-
-9
-
-747.201
-
+eccezioni derivanti dal contratto d’assicurazione o dalla legge federale sul
+contratta d’assicurazione del 2 aprile 190812 non possono essere opposte al danneggiato.
 Art. 34
-
-Navigazione interna
 
 Diritto di regresso dell’assicuratore
 
 1 L’assicuratore ha diritto di regresso contro lo stipulante o l’assicurato, nella misura
 
 in cui avrebbe avuto diritto di negare o ridurre le sue prestazioni secondo il contratto
-d’assicurazione o la legge federale sul contratto d’assicurazione12 .
-2 Se il danno della persona lesa non è integralmente coperto dalle prestazioni assi-
-
-curative, gli assicuratori possono far valere il diritto di regresso verso le persone civilmente responsabili o i loro assicuratori per la responsabilità civile, soltanto se il
+d’assicurazione o la legge federale sul contratto d’assicurazione del 2 aprile 190813.
+2 Se il danno della persona lesa non è integralmente coperto dalle prestazioni assicurative, gli assicuratori possono far valere il diritto di regresso verso le persone civilmente responsabili o i loro assicuratori per la responsabilità civile, soltanto se il
 danneggiato non subisce alcun pregiudizio.
 3 L’azione di regresso si prescrive in un anno dal giorno in cui l’assicuratore fornì
-
 integralmente la prestazione e il responsabile fu noto.
+
 Art. 35
 
 Assicuratore
@@ -675,18 +681,26 @@ Art. 36
 Attestato di assicurazione, sospensione e cessazione
 dell’assicurazione
 
-1 L’assicuratore deve compilare un attestato di assicurazione per l’autorità che rila-
-
-scia la licenza di navigazione.
-2 La sospensione e la cessazione dell’assicurazione devono essere notificate dall’as-
-
-sicuratore all’autorità che ha rilasciato la licenza. La sospensione e la cessazione diventano efficaci rispetto al danneggiato soltanto nel momento in cui l’assicurazione è
-stata sostituita da un’altra o la licenza di navigazione è stata restituita, in ogni caso
-però sessanta giorni dopo il ricevimento della notificazione dell’assicuratore.
+1 L’assicuratore deve compilare un attestato di assicurazione per l’autorità che rilascia la licenza di navigazione.
+2 La sospensione e la cessazione dell’assicurazione devono essere notificate dall’assicuratore all’autorità che ha rilasciato la licenza. La sospensione e la cessazione
+diventano efficaci rispetto al danneggiato soltanto nel momento in cui l’assicurazione è stata sostituita da un’altra o la licenza di navigazione è stata restituita, in
+ogni caso però sessanta giorni dopo il ricevimento della notificazione dell’assicuratore.
 3 L’autorità che riceve la notificazione dell’assicuratore revoca immediatamente la
-
 licenza di navigazione. Prima che essa rilasci nuovamente la licenza, deve essere
 provata la conclusione di una nuova assicurazione.
+
+12
+13
+
+10
+
+RS 221.229.1
+RS 221.229.1
+
+747.201
+
+Legge federale
+
 Art. 37
 
 Casi particolari
@@ -694,17 +708,7 @@ Casi particolari
 1 Confederazione e Cantoni non soggiacciono all’obbligo dell’assicurazione.
 2 Il presente capo non si applica alla navigazione internazionale sul Reno.
 
-12
-
-10
-
-RS 221.229.1
-
-747.201
-
-Legge federale
-
-Capo settimo13: Ricorsi e foro
+Capo settimo14: Ricorsi e foro
 Art. 38
 
 Ricorsi
@@ -727,7 +731,7 @@ luogo dell’infortunio o del domicilio del convenuto.
 
 zione e le imprese concessionarie, e inoltre le convenzioni internazionali.
 
-Capo ottavo 14: Disposizioni penali
+Capo ottavo15: Disposizioni penali
 Sezione 1: Delitti e contravvenzioni
 Art. 40
 
@@ -741,10 +745,24 @@ con la multa.
 
 sicurezza altrui o di quel pericolo non si cura, è punito con la detenzione o con la
 multa.
-3 L’articolo 237 numero 2 del Codice penale svizzero15 non è applicabile in questi
+3 L’articolo 237 numero 2 del Codice penale svizzero16 non è applicabile in questi
 casi.
 
+14
+15
+16
+
+Originario capo sesto.
+Originario capo settimo.
+RS 311.0
+
+11
+
+747.201
+
 Art. 41
+
+Navigazione interna
 
 Condotta in stato di ebrietà
 
@@ -756,43 +774,31 @@ con la detenzione fino a sei mesi o con la multa fino a 2000 franchi.
 
 alla prova del sangue o a un esame sanitario completivo, ordinati dall’autorità, o ne
 elude lo scopo.
-
-13
-14
-15
-
-Originario capo sesto.
-Originario capo settimo.
-RS 311.0
-
-11
-
-747.201
-
 Art. 42
-
-Navigazione interna
 
 Inosservanza dei doveri in caso d’infortunio
 
 1 Chiunque, in caso d’infortunio, non osserva i doveri impostigli dalla legge, è puni-
 
 to con l’arresto o con la multa.
-2 Il conduttore di un battello, che si dà alla fuga dopo aver ucciso o ferito una per-
+2 Il
 
-sona in un infortunio, è punito con la detenzione.
+conduttore di un battello, che si dà alla fuga dopo aver ucciso o ferito una
+persona in un infortunio, è punito con la detenzione.
+
 Art. 43
 
 Stato difettoso del battello
 
-1 Chiunque, intenzionalmente, compromette la sicurezza d’esercizio di un battello
+1 Chiunque, intenzionalmente, compromette la sicurezza d’esercizio di un battello in
 
-in modo che ne risulti pericolo d’infortunio, è punito con la detenzione o con la
-multa.
+modo che ne risulti pericolo d’infortunio, è punito con la detenzione o con la multa.
 2 Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa.
 3 Chiunque conduce un battello, di cui sa, o dovrebbe sapere prestando l’attenzione
+dovuta, che non è conforme alle prescrizioni sulla sicurezza d’esercizio, oppure
+tollera per noncuranza l’uso di un siffatto battello, è punito con l’arresto o con la
+multa.
 
-dovuta, che non è conforme alle prescrizioni sulla sicurezza d’esercizio, oppure tollera per noncuranza l’uso di un siffatto battello, è punito con l’arresto o con la multa.
 Art. 44
 
 Furto d’uso
@@ -808,7 +814,7 @@ querela di parte; la pena è dell’arresto o della multa.
 3 Chiunque usa un battello affidatogli per corse che manifestamente non è autoriz-
 
 zato a eseguire, è punito, a querela di parte, con l’arresto o con la multa.
-4 L’articolo 143 del Codice penale svizzero 16 non è applicabile in questi casi.
+4 L’articolo 143 del Codice penale svizzero17 non è applicabile in questi casi.
 
 Art. 45
 
@@ -817,16 +823,7 @@ Condotta di un battello senza patente di navigazione
 Chiunque conduce un battello senza essere titolare della patente di navigazione,
 chiunque non osserva le limitazioni o le condizioni speciali cui è subordinata la sua
 patente di navigazione,
-chiunque affida un battello a un conduttore, del quale sa, o dovrebbe sapere prestando l’attenzione dovuta, che non è titolare della patente,
-è punito con l’arresto o con multa.
-Art. 46
-
-Condotta di un battello senza licenza di navigazione, senza contrassegni o senza assicurazione di responsabilità civile
-
-Chiunque conduce un battello senza la licenza di navigazione, senza l’autorizzazione
-cantonale completivamente necessaria, senza contrassegni o con contrassegni falsi,
-
-16
+17
 
 12
 
@@ -836,7 +833,17 @@ RS 311.0
 
 Legge federale
 
-chiunque non osserva le limitazioni o le condizioni speciali cui è subordinata la licenza di navigazione, segnatamente per quanto concerne il numero ammesso delle
+chiunque affida un battello a un conduttore, del quale sa, o dovrebbe sapere
+prestando l’attenzione dovuta, che non è titolare della patente,
+è punito con l’arresto o con multa.
+Art. 46
+
+Condotta di un battello senza licenza di navigazione, senza contrassegni o senza assicurazione di responsabilità civile
+
+Chiunque conduce un battello senza la licenza di navigazione, senza l’autorizzazione
+cantonale completivamente necessaria, senza contrassegni o con contrassegni falsi,
+chiunque non osserva le limitazioni o le condizioni speciali cui è subordinata la
+licenza di navigazione, segnatamente per quanto concerne il numero ammesso delle
 persone trasportate oppure il carico massimo autorizzato,
 chiunque conduce un battello, sapendo o dovendo sapere con l’attenzione dovuta,
 che non sussiste la prescritta assicurazione di responsabilità civile,
@@ -848,13 +855,14 @@ Segnali e indicazioni
 Chiunque, intenzionalmente, sposta, danneggia, toglie o modifica un segnale per la
 navigazione o un’indicazione di rotta, chiunque colloca un segnale o un’indicazione
 di rotta senza il consenso dell’autorità è punito con l’arresto o con la multa.
-Art. 4817
+Art. 4818
 
 Altre infrazioni
 
-Chiunque, in altro modo, contravviene alla presente legge, alle disposizioni esecutive della Confederazione o dei Cantoni oppure alle disposizioni di polizia della navigazione o d’economia dei trasporti di convenzioni internazionali, senza che vi sia
-delitto o contravvenzione giusta gli articoli 40 a 47 della presente legge, è punito con
-la multa.
+Chiunque, in altro modo, contravviene alla presente legge, alle disposizioni esecutive della Confederazione o dei Cantoni oppure alle disposizioni di polizia della
+navigazione o d’economia dei trasporti di convenzioni internazionali, senza che vi
+sia delitto o contravvenzione giusta gli articoli 40 a 47 della presente legge, è punito
+con la multa.
 Art. 49
 
 Trasporti illeciti di persone
@@ -874,14 +882,7 @@ Negligenza
 punibile.
 2 Nei casi di esigua gravità si può prescindere da ogni pena.
 
-Art. 51
-
-Infrazioni commesse da datori di lavoro e superiori
-
-Al datore di lavoro o al superiore, che induce un conduttore di battello a commettere
-un reato di cui alla presente legge oppure che non lo impedisce secondo le sue possibilità, è comminata la stessa pena del conduttore.
-
-17
+18
 
 Nuovo testo giusta il n. II della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986
 1130 1134; FF 1984 II 1357).
@@ -890,9 +891,16 @@ Nuovo testo giusta il n. II della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
 
 747.201
 
-Art. 52
+Art. 51
 
 Navigazione interna
+
+Infrazioni commesse da datori di lavoro e superiori
+
+Al datore di lavoro o al superiore, che induce un conduttore di battello a commettere
+un reato di cui alla presente legge oppure che non lo impedisce secondo le sue
+possibilità, è comminata la stessa pena del conduttore.
+Art. 52
 
 Corse d’istruzione
 
@@ -900,9 +908,9 @@ Corse d’istruzione
 
 commesse durante le corse d’istruzione, qualora violi gli obblighi derivanti dalla sua
 funzione.
-2 L’allievo conduttore è responsabile nella misura in cui avrebbe potuto evitare l’in-
+2 L’allievo conduttore è responsabile nella misura in cui avrebbe potuto evitare
+l’infrazione secondo il grado della sua istruzione.
 
-frazione secondo il grado della sua istruzione.
 Art. 53
 
 Corse di servizio urgenti
@@ -915,32 +923,30 @@ Art. 54
 
 Relazioni con altre leggi penali
 
-1 Le disposizioni generali del Codice penale svizzero18 si applicano alle infrazioni
+1 Le disposizioni generali del Codice penale svizzero19 si applicano alle infrazioni
 
 secondo gli articoli 40 a 48.
-2 Le disposizioni generali della legge federale sul diritto penale amministrativo19 si
+2 Le disposizioni generali della legge federale sul diritto penale amministrativo del
 
-applicano alle infrazioni secondo l’articolo 49.
+22 marzo 197420 si applicano alle infrazioni secondo l’articolo 49.
 3 Per le infrazioni alle prescrizioni di polizia della navigazione sul tratto renano sot-
 
-toposto alla convenzione riveduta per la navigazione sul Reno20, possono essere
-pronunciate soltanto le pene ivi previste.
+toposto alla convenzione riveduta per la navigazione sul Reno del 17 ottobre 186821,
+possono essere pronunciate soltanto le pene ivi previste.
 Art. 55
 
 Procedimento penale
 
 1 Le infrazioni secondo gli articoli 40 a 48 sono perseguite e giudicate dai Cantoni.
 2 Le infrazioni secondo l’articolo 49 sono perseguite e giudicate dal Dipartimento
-
 federale dei trasporti, delle comunicazioni e delle energie, nella procedura secondo
-la legge federale sul diritto penale amministrativo21. Il Dipartimento può affidare a
-servizi subalterni il procedimento e il giudizio di determinate infrazioni come anche
-l’esecuzione della pena.
+la legge federale sul diritto penale amministrativo del 22 marzo 197422. Il Dipartimento può affidare a servizi subalterni il procedimento e il giudizio di determinate
+infrazioni come anche l’esecuzione della pena.
 
-18
 19
 20
 21
+22
 
 14
 
@@ -953,7 +959,7 @@ RS 313.0
 
 Legge federale
 
-Capo nono22: Competenze
+Capo nono23: Competenze
 Sezione 1: Competenza delle autorità federali
 Art. 56
 
@@ -961,18 +967,24 @@ Disposizioni esecutive
 
 1 Il Consiglio federale, uditi i Cantoni e le associazioni interessate, emana le prescri-
 
-zioni esecutive; stabilisce gli emolumenti per gli atti ufficiali delle autorità federali.
+zioni esecutive.24
 2 Esso può emanare le prescrizioni sulla navigazione derivanti dal diritto internazio-
 
 nale.
+3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
+
+zioni emana le disposizioni relative agli emolumenti per gli atti ufficiali delle
+autorità federali.25
 Art. 57
 
 Esecuzione
 
-1 La competenza riguardo alle concessioni spetta al Dipartimento federale dei tra-
+1 La
 
-sporti, delle comunicazioni e delle energie.
-2 ...23
+competenza riguardo alle concessioni spetta al Dipartimento federale dei
+trasporti, delle comunicazioni e delle energie.
+
+2 ...26
 
 Sezione 2: Competenza delle autorità cantonali
 Art. 58
@@ -983,18 +995,39 @@ In generale
 
 nazionali e delle prescrizioni esecutive, nella misura in cui essa non è affidata alla
 Confederazione.
-2 L’esame e la stazzatura dei battelli nonché il
+2 L’esame e la stazzatura dei battelli nonché il rilascio e la revoca della licenza di
 
-rilascio e la revoca della licenza
-di navigazione spettano al Cantone, in cui il battello ha il suo stazionamento. Il Consiglio federale definisce i criteri per la determinazione del luogo di stazionamento.
-
+navigazione spettano al Cantone, in cui il battello ha il suo stazionamento. Il Consiglio federale definisce i criteri per la determinazione del luogo di stazionamento.
 3 Le patenti di conduttore e di membro dell’equipaggio sono rilasciate e revocate dal
-
 Cantone, nel quale il candidato o il titolare della patente ha il domicilio oppure, in
-mancanza del domicilio, la dimora. Se questo Cantone non rilascia patenti, è competente il Cantone di stazionamento del battello.
+mancanza del domicilio, la dimora. Se questo Cantone non rilascia patenti, è
+competente il Cantone di stazionamento del battello.
 4 Sono riservati gli accordi fra Cantoni sull’organizzazione in comune delle autorità.
 
+23
+24
+
+25
+
+26
+
+Originario capo ottavo.
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
+Introdotto dal n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento di
+disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
+Abrogato dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
+
+15
+
+747.201
+
 Art. 59
+
+Navigazione interna
 
 Competenze speciali della polizia
 
@@ -1004,20 +1037,6 @@ senza essere stato ammesso alla navigazione oppure che il suo stato o il suo car
 mette in pericolo il traffico ovvero viola gravemente le prescrizioni sulla protezione
 dell’ambiente. Essa può ritirare la licenza di navigazione e, se necessario, sequestrare
 il battello.
-
-22
-23
-
-Originario capo ottavo.
-Abrogato dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
-
-15
-
-747.201
-
-Navigazione interna
-
 2 Se il conduttore si trova in uno stato che esclude la condotta sicura del battello o
 
 non può condurre per un altro motivo legale, la polizia gli impedisce di continuare la
@@ -1064,55 +1083,76 @@ hanno lo stazionamento in un altro Cantone e sono utilizzati durante più di
 un mese sul loro territorio.
 
 2 Dall’inizio del mese in cui lo stazionamento di un battello è trasferito in un altro
-
 Cantone, quest’ultimo ha il diritto di procedere alla riscossione delle imposte. Il
 Cantone dello stazionamento precedente deve restituire le imposte che ha riscosso
 per il periodo successivo.
-3 Il Cantone dello stazionamento deve restituire le imposte che ha riscosso per un
 
-periodo durante il quale il battello era imposto in un altro Cantone, secondo il capoverso 1 lettera b.
-4 Il Consiglio federale, uditi i Cantoni, stabilisce i presupposti per l’imposizione di
-
-battelli stranieri che rimangono in Svizzera per un certo periodo. La riscossione delle
-imposte spetta al Cantone nel quale il battello si trova prevalentemente.
 16
 
 747.201
 
 Legge federale
 
-5 I battelli della Confederazione e delle imprese di navigazione concessionarie non-
+3 Il Cantone dello stazionamento deve restituire le imposte che ha riscosso per un
 
-ché quelli della navigazione internazionale sul Reno non possono essere imposti dai
-Cantoni.
+periodo durante il quale il battello era imposto in un altro Cantone, secondo il
+capoverso 1 lettera b.
+4 Il Consiglio federale, uditi i Cantoni, stabilisce i presupposti per l’imposizione di
+battelli stranieri che rimangono in Svizzera per un certo periodo. La riscossione delle
+imposte spetta al Cantone nel quale il battello si trova prevalentemente.
+5I
+
+battelli della Confederazione e delle imprese di navigazione concessionarie
+nonché quelli della navigazione internazionale sul Reno non possono essere imposti
+dai Cantoni.
 Art. 62
 
 Emolumenti
 
 1 È riservato il diritto dei Cantoni di riscuotere emolumenti.
-2 Non possono essere riscossi emolumenti per la navigazione nei limiti dell’uso co-
-
-mune, quella dei battelli della Confederazione o in concessione, nonché per il semplice transito.
+2 Non possono essere riscossi emolumenti per la navigazione nei limiti dell’uso
+comune, quella dei battelli della Confederazione o in concessione, nonché per il
+semplice transito.
 3 Gli emolumenti per l’uso degli impianti portuali, di trasbordo o di approdo da parte
-
 della navigazione concessionaria devono, nelle stesse acque e a condizioni uguali,
 essere uniformi.
 
-Capo decimo24: Disposizioni finali
+Capo decimo27: Disposizioni finali
 Art. 63
 
 Abrogazione
 
-Sono abrogate tutte le disposizioni contrarie alla presente legge, segnatamente l’articolo 66 capoverso 2 della legge federale del 28 settembre 192325 sul registro del
+Sono abrogate tutte le disposizioni contrarie alla presente legge, segnatamente
+l’articolo 66 capoverso 2 della legge federale del 28 settembre 192328 sul registro del
 naviglio.
-Art. 63a26
+Art. 63a29
 
 Disposizioni transitorie relative alla modifica del 18 giugno 1999
 
 1 Le domande pendenti al momento dell’entrata in vigore della presente modifica
 sono giudicate secondo il nuovo diritto.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
+
+27
+
+28
+29
+
+Nuova numerazione giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+RS 747.11. Il cpv. 2 ha ora un nuovo testo.
+Introdotto dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
+3124; FF 1998 2029).
+
+17
+
+747.201
+
 Art. 64
+
+Navigazione interna
 
 Referendum ed entrata in vigore
 
@@ -1120,30 +1160,13 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore:
-Cap. 4; art. 56; cap. 7; art. 63: 1° aprile 1976 27
-Rimanenti disposizioni: 1° aprile 1979 28
-24
+Cap. 4; art. 56; cap. 7; art. 63: 1° aprile 197630
+Rimanenti disposizioni: 1° aprile 197931
 
-25
-26
-
-27
-28
-
-Nuova numerazione giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU
-1999 3071 3124; FF 1998 2029).
-RS 747.11. Il cpv. 2 ha ora un nuovo testo.
-Introdotto dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-DCF del 12 mar. 1976 (RS 747.201.01).
-DCF dell’8 nov. 1978 (RS 747.201.02).
-
-17
-
-747.201
+30
+31
 
 18
 
-Navigazione interna
+DCF del 12 mar. 1976 (RS 747.201.01).
+DCF dell’8 nov. 1978 (RS 747.201.02).
