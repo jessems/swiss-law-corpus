@@ -4,19 +4,17 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030301-de-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.350.21
 Verordnung des EVD
 über die Höhe der Beihilfen für Milchprodukte
 sowie über Vorschriften für den Buttersektor
 und die Einfuhr von Vollmilchpulver
-
-916.350.21
-
-vom 7. Dezember 1998 (Stand am 18. Februar 2003)
+vom 7. Dezember 1998 (Stand am 20. Mai 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Verordnung vom 7. Dezember 19981
@@ -129,8 +127,8 @@ die Eigenproduktion von Vollmilchpulver und Milchkondensat aus inländischer Mil
 5 Der Zukauf oder die Eigenproduktion von Vollmilchpulver oder Milchkondensat
 werden als Inlandleistung nur anerkannt, wenn sie nicht länger als 18 Monate vor
 der Einfuhr erbracht wurden.
-6 Wer ausdrücklich auf die Einfuhr von Vollmilchpulver verzichtet, kann den
-Zukauf oder die Eigenproduktion von inländischem Vollmilchpulver, die er während der Dauer des Einfuhrverzichts tätigt, nicht als Inlandleistung geltend machen.
+6 Wer ausdrücklich auf die Einfuhr von Vollmilchpulver verzichtet, kann den Zukauf oder die Eigenproduktion von inländischem Vollmilchpulver, die er während
+der Dauer des Einfuhrverzichts tätigt, nicht als Inlandleistung geltend machen.
 
 Art. 5
 
@@ -178,7 +176,7 @@ Produktebezeichnung
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. März 2003
+ab 1. Mai 2003
 
 1
 
@@ -213,6 +211,10 @@ Milchfett im Speiseeis
 
 1.5
 
+5
+
+4
+
 Magermilch
 – frisch verfüttert
 – Milchersatzfuttermittel
@@ -229,21 +231,6 @@ Vollmilchpulver und Milchkondensat
 bei Importverzicht
 (Milchkondensat Art. 16 Abs. 4 Übergangsverordnung Milch)
 
-2
-
-Ausfuhrbeihilfen
-
-2.1
-
-Käseausfuhren in die EG
-– Emmentaler
-– Sbrinz
-– Weichkäse
-
-5
-
-4
-
 0.08
 0.08
 0.88
@@ -255,18 +242,7 @@ Käseausfuhren in die EG
 
 0.80
 
-Tarifnummern
-
-ex 0406.9099
-ex 0406.9099
-0406.4029, 9019
-
-0.45
-1.00
-0.60
-
-Fassung gemäss Ziff. I der V des EVD vom 17. Dez. 2002, in Kraft seit 1. März 2003
-(AS 2003 340).
+Fassung gemäss Ziff. I der V des EVD vom 9. Mai 2003 (AS 2003 1144).
 
 916.350.21
 
@@ -275,7 +251,36 @@ und die Einfuhr von Vollmilchpulver
 
 Produktebezeichnung
 
+2
+
+Ausfuhrbeihilfen
+
+2.1
+
+Käseausfuhren in die EG
+
+Beihilfe
+in Franken je Kilogramm
+ab 1. Mai 2003
+
+Tarifnummern
+
 2.2
+
+– Emmentaler
+– Emmentaler
+– Sbrinz
+– Weichkäse
+
+ex 0406.9099
+ex 0406.9099
+ex 0406.9099
+0406.4029, 9019
+
+0.45
+–.–– ab 1.10.2003
+1.00
+0.60
 
 Käseausfuhren in andere Länder
 – Emmentaler
@@ -289,11 +294,6 @@ Käseausfuhren in andere Länder
 – Halbhartkäse
 – Andere Käse
 
-Beihilfe
-in Franken je Kilogramm
-ab 1. März 2003
-Tarifnummern
-
 ex 0406.9099
 ex 0406.9099
 ex 0406.9099
@@ -305,16 +305,16 @@ ex 0406.9099
 0406.4081, 9091
 0406.4089, 9099
 
-1.80
-1.80
-1.00
-1.80
-0.60
-0.60
-1.80
-0.60
-0.60
-0.60
+2.30
+2.30
+1.50
+2.30
+1.10
+1.10
+2.30
+1.10
+1.10
+1.10
 
 5
 
