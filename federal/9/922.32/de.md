@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20000301-de-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20010801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von internationaler und nationaler Bedeutung
 922.32
 
 (WZVV)
-vom 21. Januar 1991 (Stand am 28. März 2000)
+vom 21. Januar 1991 (Stand am 14. August 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -199,8 +199,7 @@ der kantonalen Fachstelle jederzeit Massnahmen gegen einzelne jagdbare Tiere erg
 6
 
 SR 172.010
-Fassung gemäss Ziff. I I 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 3
 
@@ -414,30 +413,208 @@ Wasser- und Zugvogelreservate
 Anhang 18
 (Art. 2 Abs. 1)
 
-Wasser- und Zugvogelreservate von internationaler Bedeutung
-1. Ermatingerbecken, Kanton TG
-2. Stein am Rhein, Kantone TG, SH
-3. Klingnauerstausee, Kanton AG
-4. Fanel – Chablais de Cudrefin, Pointe de Marin, Kantone NE, BE, VD, FR
-5. Chevroux – Portalban, Kantone VD, FR
-6. Yvonand – Cheyres, Kantone FR, VD
-7. Grandson – Champ Pittet, Kanton VD
-8. Les Grangettes, Kantone VD, VS
-9. Rhône – Verbois, Kanton GE
+Reservate von internationaler Bedeutung
+Nr.
 
-Wasser- und Zugvogelreservate von nationaler Bedeutung
-1. Col de Bretolet, Kanton VS
-2. Grenchner Witi, Kanton SO
+Lokalität
 
+Kanton(e)
+
+Aufnahme
+
+1
+2
+3
+4
+
+Ermatingerbecken
+Stein am Rhein
+Klingnauerstausee
+Fanel–Chablais de Cudrefin, Pointe
+de Marin
+Chevroux bis Portalban
+Yvonand bis Cheyres
+Grandson bis Champ-Pittet
+Les Grangettes
+Rhône bis Verbois
+Versoix bis Genf
+
+TG
+SH, TG
+AG
+BE, FR,
+VD, NE
+FR, VD
+FR, VD
+VD
+VD, VS
+GE
+GE
+
+1991
+1991
+1991
+1991
+
+5
+6
+7
+8
+9
+11
+
+Revision
+
+2001
+2001
+
+1991
+1991
+1991
+1991
+1991
+2001
+
+2001
+2001
+2001
+2001
+2001
+
+Reservate von nationaler Bedeutung
+Nr.
+
+Lokalität
+
+Kanton(e)
+
+Aufnahme
+
+Revision
+
+101
+102
+103
+104
+105
+
+Col de Bretolet
+Witi
+Alter Rhein: Rheineck
+Rorschacher Bucht/Arbon
+Zürich-Obersee: Guntliweid bis
+Bätzimatt
+Reuss: Bremgarten–Zufikon bis
+Brücke Rottenschwil
+Kanderdelta bis Hilterfingen
+Wohlensee
+(Halenbrücke bis Wohleibrücke)
+Stausee Niederried
+Hagneckdelta und St. Petersinsel
+Häftli bei Büren
+Aare bei Solothurn und Naturschutzreservat Aare Flumenthal
+Plaine de l’Orbe: Chavornay bis
+Bochuz
+Salavaux
+
+VS
+BE, SO
+SG
+SG
+SZ
+
+1991
+1992
+2001
+2001
+2001
+
+2001
+2001
+
+AG
+
+2001
+
+BE
+BE
+
+2001
+2001
+
+BE
+BE
+BE
+SO
+
+2001
+2001
+2001
+2001
+
+VD
+
+2001
+
+VD
+
+2001
+
+106
+108
+109
+110
+111
+112
+113
+114
+115
 8
 
-Bereinigt gemäss Ziff. I der V vom 24. Juni 1992 (AS 1992 1311).
+Fassung gemäss Ziff. I 1 der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1908).
 
 7
 
 922.32
 
 Jagd
+
+Nr.
+
+Lokalität
+
+Kanton(e)
+
+Aufnahme
+
+116
+117
+118
+119
+
+Mies/Versoix
+Pointe de Promenthoux
+Port Noir bis Hermance
+Bolle di Magadino
+
+VD, GE
+VD
+GE
+TI
+
+2001
+2001
+2001
+2001
+
+8
+
+Revision
+
+922.32
+
+Wasser- und Zugvogelreservate
 
 Anhang 2
 (Art. 2 Abs. 2 und 3)
@@ -447,6 +624,14 @@ von internationaler und nationaler Bedeutung9
 
 9
 
-8
+Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Dies gilt auch für seine Änderungen (siehe AS 1991 305,1992 1311, 2001 1908).
+Der Text kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Umwelt, Wald und
+Landschaft und bei den Kantonen eingesehen werden.
 
-Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Dies gilt auch für seine Änderungen (siehe AS 1992 1311). Es kann bei der Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern, bezogen werden.
+9
+
+922.32
+
+10
+
+Jagd
