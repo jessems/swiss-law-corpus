@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030501-fr-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20040301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 29 avril 2003)
+du 30 septembre 1991 (Etat le 9 mars 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -63,6 +63,7 @@ d.
 dégâts causés par la faune sauvage sont indemnisés.
 
 3 L’Inventaire, qui fait partie intégrante de la présente ordonnance n’est pas publié
+
 (art. 4 de la loi du 21 mars 19863 sur les publications officielles) dans le Recueil officiel des lois fédérales (RO), mais paraît sous forme de tiré à part (annexe 2).
 
 RO 1991 2304
@@ -76,16 +77,31 @@ RS 170.512
 1
 
 922.31
-
-Art. 3
+Art. 34
 
 Chasse
 
 Modifications minimes
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (département)4 est autorisé, d’entente avec les cantons, à modifier
-légèrement les limites du périmètre des zones protégées ainsi que les autres prescriptions de l’Inventaire énumérées à l’art. 2, al. 2.
+communication est autorisé à modifier légèrement la définition des objets, d’entente
+avec les cantons, dès lors que la diversité des espèces est préservée. Constituent une
+modification légère:
+a.
+
+une modification du périmètre correspondant au maximum à cinq pour cent
+de la surface de l’objet;
+
+b.
+
+une réduction du périmètre correspondant au maximum à dix pour cent de la
+surface de l’objet si le périmètre est élargi à un nouveau secteur d’étendue au
+moins égale;
+
+c.
+
+les mesures de régulation des populations d’animaux pouvant être chassés.
+
 Art. 4
 
 Mesures particulières en cas de suppression ou de modification
@@ -133,6 +149,11 @@ faune;
 e.
 
 il est interdit de camper librement. L’utilisation de places de camping officielles est réservée. Les cantons peuvent accorder des dérogations;
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004 (RO 2004 1265).
+
+Districts francs fédéraux
+
+922.31
 
 f.
 
@@ -144,13 +165,6 @@ g.
 
 le ski pratiqué en dehors de pistes et d’itinéraires balisés est interdit;
 
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1).
-
-Districts francs fédéraux
-
-922.31
-
 h.
 
 il est interdit de circuler sur des routes d’alpage et des routes forestières et
@@ -160,15 +174,15 @@ surveillance de la faune. Les cantons peuvent prévoir des exceptions;
 
 i.
 
-les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières,
-selon des dispositions contractuelles, est réservée. Le service de garde de la
-troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont
-autorisés.
+les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières, selon des dispositions contractuelles, est réservée. Le service de garde de la
+troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont autorisés.
 
 2 L’organisation de réunions sportives et d’autres manifestations collectives n’est
-admise que si celle-ci ne peut compromettre le but visé par la protection. Les organisateurs ont besoin d’une autorisation cantonale.
-3 D’autres mesures, d’une plus grande portée ou d’une autre teneur, visant la protection des espèces selon l’art. 2, al. 2, de la présente ordonnance sont réservées.
 
+admise que si celle-ci ne peut compromettre le but visé par la protection. Les organisateurs ont besoin d’une autorisation cantonale.
+3 D’autres mesures, d’une plus grande portée ou d’une autre teneur, visant la protec-
+
+tion des espèces selon l’art. 2, al. 2, de la présente ordonnance sont réservées.
 Art. 6
 
 Protection des biotopes
@@ -179,7 +193,6 @@ ce que les buts visés par la protection des districts francs ne soient pas comp
 par d’autres exploitations. S’il y a d’autres intérêts en présence, une pondération des
 intérêts permettra de trancher.
 1bis Lorsque des autorités fédérales autres que l’Office fédéral de l’environnement,
-
 des forêts et du paysage (office fédéral) sont compétentes pour l’exécution, la collaboration de ce dernier est régie par les art. 62a et 62b de la loi fédérale du 21 mars
 1997 sur l’organisation du gouvernement et de l’administration5.6
 2 Les districts francs doivent être pris en considération lors de l’élaboration de plans
@@ -189,6 +202,10 @@ directeurs et de plans d’affectation.
 des biotopes au sens de l’art. 18, al. 1bis, LPN, notamment comme milieux vitaux des
 mammifères et des oiseaux sauvages indigènes et migrateurs. Les cantons veillent
 notamment à ce que de tels biotopes:
+
+5
+6
+
 a.
 
 bénéficient d’une exploitation agricole et sylvicole adaptée;
@@ -201,15 +218,6 @@ c.
 
 bénéficient d’une offre suffisante en matière de pâture.
 
-4 D’autres mesures, d’une plus grande portée ou d’une autre teneur, visant la protec-
-
-tion des biotopes selon l’art. 2, al. 2, de la présente ordonnance ou prises conformément aux art. 18 et suivants LPN sont réservées.
-5 L’encouragement des mesures de protection des biotopes est régi par les art. 18 et
-suivants LPN.
-
-5
-6
-
 RS 172.010
 Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
@@ -220,6 +228,12 @@ et la simplification des procédures de décision (RO 2000 703).
 
 Chasse
 
+4 D’autres mesures, d’une plus grande portée ou d’une autre teneur, visant la protec-
+
+tion des biotopes selon l’art. 2, al. 2, de la présente ordonnance ou prises conformément aux art. 18 et suivants LPN sont réservées.
+5 L’encouragement des mesures de protection des biotopes est régi par les art. 18 et
+
+suivants LPN.
 Art. 7
 
 Signalisation et information
@@ -239,8 +253,11 @@ Section 3
 Prévention des dommages causés par la faune sauvage
 
 Art. 8
-1 Les cantons veillent à ce que la faune sauvage n’occasionne pas des dégâts intolérables dans les districts francs. Le rajeunissement naturel des forêts doit être assuré.
+1 Les cantons veillent à ce que la faune sauvage n’occasionne pas des dégâts into-
+
+lérables dans les districts francs. Le rajeunissement naturel des forêts doit être assuré.
 2 Les gardes-chasse des districts francs peuvent, à la requête du service cantonal
+
 compétent, prendre en tout temps des mesures contre certains animaux pouvant être
 chassés, lorsqu’ils causent des dégâts importants.
 3 Dans les districts francs, l’affouragement constant de la faune et les saunières per-
@@ -260,17 +277,23 @@ Régulation des populations
 
 1 Les cantons veillent à ce que, dans les districts francs, les populations d’ongulés
 
-pouvant être chassés soient en tout temps adaptées aux conditions locales et aient
-une pyramide naturelle des classes d’âge et de sexe. Ce faisant, ils tiennent compte
-des intérêts liés à l’agriculture, à la protection de la nature et du paysage et à la conservation des forêts.
+pouvant être chassés soient en tout temps adaptées aux conditions locales et aient une
+pyramide naturelle des classes d’âge et de sexe. Ce faisant, ils tiennent compte des
+intérêts liés à l’agriculture, à la protection de la nature et du paysage et à la conservation des forêts.
 2 A cette fin, on délimite:
 
 a.
 
+4
+
 des zones dans lesquelles des mesures de régulation ne peuvent être prises
 qu’exceptionnellement (zones intégralement protégées);
 
+Districts francs fédéraux
+
 b.
+
+922.31
 
 des zones dans lesquelles les populations de chevreuils, de chamois, de cerfs
 élaphes et de sangliers peuvent être soumises à une régulation ou réduites régulièrement (zones partiellement protégées).
@@ -278,22 +301,16 @@ des zones dans lesquelles les populations de chevreuils, de chamois, de cerfs
 3 Avant de prévoir des mesures de régulation dans des zones à protection intégrale, il
 
 y a lieu de prendre l’avis de l’office fédéral.
-
-4
-
-Districts francs fédéraux
-
-922.31
-
 4 Pour les zones soumises à une protection partielle, les cantons établissent des plans
+
 de tir pour les diverses espèces de gibier et les communiquent à l’office fédéral. Si
 des districts francs de différents cantons ont des frontières communes, ces plans doivent être coordonnés.
 5 L’utilisation de chiens pour la régulation des populations est interdite, excepté celle
 de chiens de rouge exercés, pour la recherche d’animaux blessés. Les cantons peuvent autoriser des dérogations.
 6 Pour l’exécution des plans de tir, les cantons peuvent, en plus du personnel affecté
+
 à la surveillance des districts francs, faire appel à des titulaires d’une autorisation de
 chasser.
-
 Art. 10
 
 Tirs sélectifs
@@ -317,7 +334,6 @@ leur confèrent les droits de la police judiciaire selon l’art. 26 de la loi s
 2 Les gardes-chasse des districts francs sont des fonctionnaires cantonaux.
 3 Ils sont subordonnés au service cantonal compétent.
 4 Ils sont nommés par le canton. Les dossiers de nomination doivent être soumis à
-
 l’office fédéral.
 5 Lorsque les districts francs sont proches de frontières nationales, les gardes fron-
 
@@ -337,6 +353,11 @@ b.
 
 recensement et surveillance des populations d’animaux sauvages dans les
 districts francs;
+5
+
+922.31
+
+Chasse
 
 c.
 
@@ -349,12 +370,6 @@ marquage et signalisation des districts francs sur le terrain;
 e.
 
 information et surveillance des visiteurs des districts francs;
-
-5
-
-922.31
-
-Chasse
 
 f.
 
@@ -398,6 +413,7 @@ Formation
 
 1 Les cantons assurent la formation de base des gardes-chasse.
 2 L’office fédéral organise des cours de perfectionnement sur les problèmes relatifs
+
 aux districts francs.
 
 Section 6
@@ -412,19 +428,20 @@ Surveillance et formation
 
 globales représentant 30 à 50 pour cent des frais de surveillance dans les districts
 francs.
+
+6
+
+Districts francs fédéraux
+
+922.31
+
 2 L’indemnité est calculée en fonction de la superficie des districts francs et d’une
 durée de surveillance de neuf mois par an. Peuvent être indemnisés en général:
 
 a.
 
-6
-
 pour tous les districts francs d’une superficie allant jusqu’à 20 km2: des
 charges salariales annuelles d’un montant de 45 000 francs;
-
-Districts francs fédéraux
-
-922.31
 
 b.
 
@@ -461,12 +478,15 @@ Dégâts causés par la faune sauvage
 
 représentant 30 à 50 pour cent des frais d’indemnisation des dégâts causés par la
 faune sauvage dans un district franc ou à l’intérieur d’un périmètre délimité conformément à l’art. 2, al. 2, let. d.
-2 La Confédération peut prendre à sa charge 30 à 50 pour cent des dépenses occasionnées par les mesures de prévention des dégâts causés par la faune sauvage.
-3 Les dépenses occasionnées par les mesures de prévention doivent être prises en
-compte lors de l’indemnisation.
-4 Il ne sera pas versé d’indemnités si les mesures prévues aux art. 8 ou 9 n’ont pas
-été prises.
+2 La Confédération peut prendre à sa charge 30 à 50 pour cent des dépenses occa-
 
+sionnées par les mesures de prévention des dégâts causés par la faune sauvage.
+3 Les dépenses occasionnées par les mesures de prévention doivent être prises en
+
+compte lors de l’indemnisation.
+4 Il ne sera pas versé d’indemnités si les mesures prévues aux art. 8 ou 9 n’ont pas été
+
+prises.
 Art. 16
 
 Disposition commune
@@ -479,6 +499,12 @@ Compétence
 
 L’office fédéral prend les décisions concernant l’indemnisation.
 
+7
+
+922.31
+
+Chasse
+
 Section 7
 
 Dispositions finales
@@ -488,30 +514,22 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 19 août 19817 concernant les districts francs fédéraux est abrogée.
-
-7
-
-[RO 1981 1452, 1986 1440, 1988 517 art. 20 ch. 3]
-
-7
-
-922.31
-
 Art. 19
-
-Chasse
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1992.
 
+7
+
 8
+
+[RO 1981 1452, 1986 1440, 1988 517 art. 20 ch. 3]
 
 Districts francs fédéraux
 
 922.31
-
-Annexe 1
+Annexe 18
 (art. 2, 1er al.)
 
 Districts francs fédéraux
@@ -601,7 +619,7 @@ Trescolmen, canton des Grisons
 
 22.
 
-Pez Vial, canton des Grisons
+Pez Vial/Greina, canton des Grisons
 
 23.
 
@@ -627,6 +645,16 @@ Creux-du-Van, canton de Neuchâtel
 
 Grand Muveran, canton de Vaud
 
+8
+
+Mise à jour selon le ch. I de l’O du 18 fév. 2004 (RO 2004 1265).
+
+9
+
+922.31
+
+Chasse
+
 29.
 
 Les Bimis-Ciernes Picat, canton de Vaud
@@ -634,11 +662,6 @@ Les Bimis-Ciernes Picat, canton de Vaud
 30.
 
 Le Noirmont, canton de Vaud
-9
-
-922.31
-
-Chasse
 
 31.
 
@@ -689,19 +712,18 @@ Dixence, canton du Valais
 Districts francs fédéraux
 
 922.31
-
 Annexe 2
 (art. 2, 2e et 3e al.)
 
 Districts francs fédéraux
-Inventaire fédéral des districts francs fédéraux8
+Inventaire fédéral des districts francs fédéraux9
 
-8
+9
 
-N’étant pas publiés au RO, cet inventaire et ses modifications ne figurent pas dans le
-présent recueil. Le texte peut être obtenu, sous forme de tiré à part, auprès de l’OFCL,
-Diffusion publications, 3003 Berne (voir RO 1994 1902, 2000 2119, 2002 4340 4341,
-2003 863).
+N’étant pas publiés au RO, à l'exception de la modification parue au RO 2004 1265, cet
+inventaire et ses modifications ne figurent pas dans le présent recueil. Le texte peut être
+obtenu, sous forme de tiré à part, auprès de l’OFCL, Diffusion publications, 3003 Berne
+(voir RO 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
 
 11
 
