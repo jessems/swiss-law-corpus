@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20040401-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 28 febbraio 2001 (Stato 23 marzo 2004)
+del 28 febbraio 2001 (Stato 4 maggio 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 149 capoverso 2, 152, 153, 168, 177 e 180 capoverso 3
@@ -132,15 +132,15 @@ parti vive di piante:
 8.9 colture di tessuti vegetali,
 9.10 polline vivo,
 
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Introdotto dal n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Introdotto dal n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -206,9 +206,9 @@ gratuito.
 11
 12
 
-Introdotto dal n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Introdotto dal n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 3
@@ -292,11 +292,11 @@ c.
 
 sono importati da un’azienda omologata conformemente all’articolo 23.
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003 (RU 2003 1858).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Introdotto dal n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -375,9 +375,9 @@ quarantena.
 18
 19
 
-Introdotto dal n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003 (RU 2003 1858).
 
@@ -511,10 +511,10 @@ l’immagazzinamento sono a carico del vettore.
 23
 24
 
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 RS 631.242.04
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 7
@@ -578,7 +578,7 @@ b.
 non sono state oggetto di una dichiarazione doganale o tale dichiarazione
 contiene indicazioni false.
 
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -809,9 +809,9 @@ sottoporre ai controlli di cui ai capoversi 1 e 2 i vegetali ospiti di determina
 organismi nocivi particolarmente pericolosi situati in prossimità delle
 colture;
 
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 11
@@ -873,9 +873,9 @@ cui al capoverso 1.
 
 12
 
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 Protezione dei vegetali
@@ -1358,9 +1358,9 @@ all’esterno delle foreste nonché delle piante selvatiche minacciate.
 38
 
 RS 921.01
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
-Nuovo testo giusta in n. I dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. I dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 19
@@ -1753,11 +1753,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
+Disposizione finali della modifica del 20 aprile 200452
+I vegetali di cui al punto 21 parte B dell’allegato 4, che erano prodotti e mantenuti in
+campi situati in una zona ufficialmente dichiarata «zona di sicurezza» giusta il
+diritto previgente possono essere introdotti e messi in commercio nelle zone protette
+definite al punto 21 parte B del suddetto allegato fino al 1° aprile 2005.
+
 50
 51
+52
 
 RS 916.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
+RU 2004 2201
 
 25
 
@@ -1765,7 +1773,7 @@ RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
 
 Agricoltura
 
-Allegato 152
+Allegato 153
 (art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 e 46)
 
 Parte A
@@ -1847,7 +1855,7 @@ Diabrotica virgifera Le Conte
 
 Heliothis zea (Boddie)
 
-52
+53
 
 26
 
@@ -2233,7 +2241,7 @@ Zona(e) protetta(e)
 
 Agricoltura
 
-Allegato 253
+Allegato 254
 (art. 1, 3–5, 16, 17, 20, 22, 24, 26–30, 34, 40, 41 e 46)
 
 Parte A
@@ -2322,13 +2330,14 @@ Sementi di Cruciferae, Graminae e Trifolium spp.,
 originarie di Argentina, Australia, Bolivia, Cile,
 Nuova Zelanda e Uruguay
 
-53
+54
 
 32
 
 Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), giusta il n. I
-dell’O del DFE del 13 mar. 2003 (RU 2003 548), e giusta il n. II dell’O del 16 giu. 2003
-(RU 2003 1858).
+cpv. 1 dell’O del DFE del 13 mar. 2003 (RU 2003 548), giusta il n. II dell’O del
+16 giu. 2003 (RU 2003 1858) e giusta il n. I dell'O del DFE del 20 apr. 2004 (RU 2004
+2201).
 
 916.20
 
@@ -2646,6 +2655,8 @@ Sementi di Medicago sativa L.
 
 916.20
 
+Specie
+
 2.
 3.
 
@@ -2659,25 +2670,18 @@ Sementi di Medicago sativa L.
 
 Agricoltura
 
-Specie
-
 Oggetto della contaminazione
 
 Clavibacter michiganensis
-ssp. michiganensis (Smith)
-Davis et al.
-Erwinia amylovora (Burr.)
-Winsl. et al.
-
 Vegetali di Lycopersicon lycopersicum (L.) Karsten
+ssp. michiganensis (Smith)
 ex Farw., destinati alla piantagione
-
-Vegetali di Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
-Mespilus L., Pyracantha Roem., Pyrus L. und
-Sorbus L. escluso Sorbus intermedia (Ehrh.) Pers.,
-destinati alla piantagione, ad eccezione delle
-sementi
+Davis et al.
+Erwinia amylovora (Burr.) Winsl. Vegetali di Amelanchier Med., Chaenomeles Lindl.,
+et al.
+Crataegus L., Cydonia Mill., Eriobotrya Lindl.,
+Malus Mill., Mespilus L., Pyracantha Roem., Pyrus
+L. e Sorbus L., destinati alla piantagione, ad eccezione delle sementi
 Erwinia chrysanthemi pv. dianthi- Vegetali di Dianthus L., destinati alla piantagione,
 cola (Hellmers) Dickey
 ad eccezione delle sementi
@@ -2748,6 +2752,7 @@ Vegetali di Dianthus L., destinati alla piantagione,
 ad eccezione delle sementi
 Vegetali di Fragaria L., destinati alla piantagione,
 ad eccezione delle sementi
+Sementi di Helianthus annuus L.
 
 3.
 
@@ -2762,8 +2767,11 @@ Phialophora cinerescens
 (Wollenweber) van Beyma
 Phytophthora fragariae
 Hickman var. fragariae
+Plasmopara halstedii
+(Farlow) Berl. & de Toni
 
 7.
+8.
 
 36
 
@@ -2775,12 +2783,8 @@ Specie
 
 Oggetto della contaminazione
 
-Sementi di Helianthus annuus L.
-
 9.
 
-Plasmopara halstedii
-(Farlow) Berl. & de Toni
 Puccinia horiana Hennings
 
 10.
@@ -2793,10 +2797,6 @@ Verticillium albo-atrum
 Reinke & Berthold
 Verticillium dahliae Klebahn
 
-8.
-
-12.
-
 Vegetali di Dendranthema (DC.) Des Moul.,
 destinati alla piantagione, ad eccezione delle
 sementi
@@ -2806,6 +2806,8 @@ Vegetali di Humulus lupulus L., destinati alla
 piantagione, ad eccezione delle sementi
 Vegetali di Humulus lupulus L., destinati alla
 piantagione, ad eccezione delle sementi
+
+12.
 
 d. Virus ed organismi patogeni virus-simili
 Specie
@@ -2906,42 +2908,41 @@ Oggetto della contaminazione
 
 Zona(e) protetta(e)
 
+Specie
+
 Oggetto della contaminazione
 
 Zona(e) protetta(e)
 
+Erwinia amylovora
+(Burr.) Winsl. et al
+
+Parti di vegetali, ad eccezione dei
+Cantoni di VD, VS,
+frutti, delle sementi e dei vegetali
+FR, BE
+destinati alla piantagione, ma compre- (ad eccezione dei
+so il polline vivo per impollinazione di Distretti di Signau e
+Trachselwald)
+Amelanchier Med., Chaenomeles
+Lindl., Crataegus L., Cydonia Mill., e GR
+Eriobotrya Lindl., Malus Mill.,
+Mespilus L., Pyracantha Roem.,
+Pyrus L. e Sorbus L.
+
 ...
 
 b. Batteri
-Specie
 
 2.
 
 38
 
-Erwinia amylovora (Burr.) Parti di vegetali, ad eccezione dei
-Winsl. et al
-frutti, delle sementi e dei vegetali
-destinati alla piantagione, ma
-compreso il polline vivo per
-l’impollinazione di Chaenomeles
-Lindl., Crataegus L., Cydonia Mill.,
-Eriobotrya Lindl., Malus Mill.,
-Mespilus L., Pyracantha Roem.,
-Pyrus L. e Sorbus L. tranne Sorbus
-intermedia (Ehrh.) Pers.
-
-Cantoni di VD, VS,
-FR, BE (ad eccezione
-dei distretti di Signau
-e Trachselwald), TI e
-GR
-
 916.20
 
 Protezione dei vegetali
 
-Allegato 354
+Allegato 355
 (art. 4 e 40)
 
 Parte A
@@ -2974,21 +2975,15 @@ Crataegus L., Malus Mill., Prunus L., Pyrus L.
 e Rosa L., destinati alla
 piantagione, ad eccezione dei vegetali in
 riposo vegetativo, privi di foglie, fiori e frutti
-9.1 Vegetali di Photinia Lindl., destinati alla
-piantagione, ad eccezione dei vegetali in
-riposo vegetativo, privi di foglie, fiori e frutti
-9.2 Vegetali di Cotoneaster Ehrh. e Stranvaesia
-Lindl. (= Photinia davidiana Cardot e Photinia
-nussia Cardot)
+9.1 Vegetali di Photinia Lindl. esclusi Photinia
+davidiana (Dcne.) Cardot, destinati alla piantagione, ad eccezione dei vegetali in riposo
+vegetativo, privi di foglie, fiori e frutti
+9.2 Vegetali di Cotoneaster Ehrh.
+e Photinia davidiana (Dcne.) Cardot
 10. Tuberi di Solanum tuberosum L., tuberi seme
 di patate
-11. Vegetali di specie stolonifere a tuberifere di
-Solanum L. o relativi ibridi, destinati alla
-piantagione, ad eccezione dei tuberi di
-Solanum tuberosum L. di cui al punto 10 parte
-A allegato 3
 
-54
+55
 
 Paese d’origine
 
@@ -3004,17 +2999,22 @@ Paesi del continente americano
 Paesi non europei
 
 Stati Uniti d’America, Cina, Giappone, Repubblica di Corea e Repubblica
-democratica
-popolare di Corea
+democratica popolare di Corea
 Tutti i Paesi
-Tutti i Paesi, ad eccezione degli stati
-membri dell’Unione europea
-Tutti i Paesi, ad eccezione degli stati
-membri dell’Unione europea
+Paesi diversi dai Paesi membri della
+Comunità europea, ad eccezione della
+Lituania e delle zone o dei luoghi di
+produzione della Polonia diversi da
+quelli ritenuti indenni da Synchytrium
+endobioticum (Schilbersky) Percival
+che sono stati stabiliti in applicazione
+delle misure fitosanitarie pertinenti
+conformi alle norme internazionali e
+riconosciute come tali dall’UFAG
 
-Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), giusta il n. I
-dell’O del DFE del 13 mar. 2003 (RU 2003 548) e giusta il n. II dell’O del 16 giu. 2003
-(RU 2003 1858).
+Aggiornato giusta i n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
+13 mar. 2003 (RU 2003 548), n. II dell’O del 16 giu. 2003 (RU 2003 1858) e giusta il n. I
+cpv. 1 dell'O del DFE del 20 apr. 2004 (RU 2004 2201).
 
 39
 
@@ -3022,14 +3022,19 @@ dell’O del DFE del 13 mar. 2003 (RU 2003 548) e giusta il n. II dell’O del 1
 
 Descrizione
 
-12. Tuberi della specie Solanum L. e relativi ibridi,
-esclusi quelli di cui ai punti 10 e 11 parte A
+11. Vegetali di specie stolonifere a tuberifere di
+Solanum L. o relativi ibridi, destinati alla
+piantagione, ad eccezione dei tuberi di Solanum
+tuberosum L. di cui al punto 10 parte A
 allegato 3
+12. Tuberi della specie Solanum L.
+e relativi ibridi, esclusi quelli
+di cui ai punti 10 e 11 parte A allegato 3
 
 13. Vegetali di Solanaceae destinati alla piantagione, ad eccezione delle sementi e delle voci di
 cui ai punti 10, 11 o 12 parte A allegato 3
-14. Terra e terreno di coltura costituiti integralmente o parzialmente di terra o di sostanze
-solide organiche, quali parti di vegetali, humus
+14. Terra e terreno di coltura costituiti integralmente o parzialmente di terra o di sostanze solide
+organiche, quali parti di vegetali, humus
 (comprese torba o corteccia), ad eccezione
 di quelli costituiti esclusivamente da torba
 15. Vegetali di Vitis L., ad eccezione dei frutti
@@ -3054,25 +3059,26 @@ Agricoltura
 
 Paese d’origine
 
+Paesi diversi dai Paesi membri della
+Comunità europea, ad eccezione della
+Lituania
 Fermi restando i requisiti particolari
 applicabili ai tuberi di patata di cui
-alla parte A sezione I allegato 4, tutti
-i Paesi, ad eccezione degli Stati
-membri dell’Unione europea, Cipro,
-Israele, Malta, Marocco, Tunisia e
-Turchia, nonché i Paesi non compresi nell’Europa continentale
-riconosciuti indenni da Clavibacter
-michiganensis ssp. Sepedonicus
-(Spieckermann & Kotthoff) Davis et
-al. oppure nei quali risultino rispettate disposizioni riconosciute per la
-lotta contro tale organismo
+alla parte A sezione I allegato 4,
+Paesi diversi da
+– Paesi membri della Comunità
+europea, ad eccezione della
+Lituania,
+– Israele, Marocco, Tunisia e Turchia,
+– Paesi dell’Europa continentale
+riconosciuti indenni da Clavibacter michiganensis ssp. Sepedonicus (Spieckermann & Kotthoff)
+Davis et al. oppure nei quali risultino rispettate disposizioni riconosciute dall’UFAG per la lotta contro tale organismo
 Paesi ad eccezione dei Paesi europei
 e mediterranei
-Turchia, Bielorussia, Estonia,
-Lettonia, Lituania, Moldavia, Russia,
-Ucraina e Paesi che non appartengono all’Europa continentale, ad eccezione di Cipro, dell’Egitto, di Israele,
-della Libia, di Malta, del Marocco e
-della Tunisia
+Turchia, Bielorussia, Georgia, Moldavia, Russia, Ucraina e Paesi che
+non appartengono all’Europa continentale, ad eccezione di Cipro,
+dell’Egitto, di Israele, della Libia, di
+Malta, del Marocco e della Tunisia
 Tutti i Paesi, ad eccezione degli stati
 membri dell’Unione europea
 Fermi restando i divieti applicabili a
@@ -3099,26 +3105,33 @@ Descrizione
 Zone protette
 
 Fermi restando i divieti applicabili, a seconda
-Cantoni di VD, VS, FR, BE (ad eccedei casi, ai vegetali di cui ai punti 9, 9.1, 9.2 e
-zione dei distretti di Signau e Tra18 parte A allegato 3, vegetali e polline vivo per chselwald), TI e GR
-l’impollinazione di: Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Pyracantha Roem., Pyrus L.
-e Sorbus L. ad eccezione di Sorbus intermedia
-(Ehrh.) Pers., ad eccezione dei frutti e delle sementi, originari di Paesi terzi non riconosciuti indenni
-da Erwinia amylovora (Burr.) Winsl. et al. o di
-zone degli stati membri dell’Unione europea
-diversi da quelli dichiarati ufficialmente come
-zona protetta per quanto riguarda Erwinia amylovora (Burr.) Winsl. et al. o che sono stati prodotti
-oppure, in caso di trasferimento,
-mantenuti in un campo diverso da uno situato in
-una zona assoggettata a un sistema di lotta
-ufficialmente approvato e controllato finalizzato a
-minimizzare il rischio di diffusione di Erwinia
-amylovora (Burr.) Winsl. et al. a partire dalla
-quale i vegetali citati possono essere introdotti
-nelle zone protette degli stati membri dell’Unione
-europea per quanto riguarda Erwinia amylovora
-(Burr.) Winsl. et al
+Cantoni di VD, VS, FR, BE (ad eccedei casi, ai vegetali di cui all’allegato 3, parte A, zione dei Distretti di Signau e Trapunti 9, 9.1, 9.2 e 18, vegetali e polline vivo per chselwald) e GR
+l’impollinazione di Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha
+Roem., Pyrus L. e Sorbus L., ad eccezione dei
+frutti e delle sementi, originari di
+– Paesi diversi da quelli riconosciuti indenni da
+Erwinia amylovora (Burr.) Winsl. et al. da parte
+dell’UFAG
+o
+– zone diverse dalle zone indenni da Erwinia
+amylovora (Burr.) Winsl. et al. che sono state
+stabilite in applicazione delle misure fitosanitarie pertinenti conformi alle norme internazionali e riconosciute come tali dall’UFAG
+o
+– zone di Paesi membri della Comunità europea
+diverse da quelle dichiarate ufficialmente:
+– zone protette per quanto concerne Erwinia
+amylovora (Burr.) Winsl. et al.
+o
+– “zone tampone” nelle quali i vegetali ospiti
+sono sottoposti da un periodo di tempo appropriato ad un regime di lotta ufficialmente
+riconosciuto e controllato con lo scopo di
+minimizzare il
+rischio di diffusione di Erwinia amylovora
+(Burr.) Winsl. et al. a partire dai vegetali ivi
+coltivati e dove i suddetti vegetali possono
+essere introdotti nelle zone protette da
+Erwinia amylovora (Burr.) Winsl. et al. dei
+Paesi membri della Comunità europea.
 
 41
 
@@ -3126,7 +3139,7 @@ europea per quanto riguarda Erwinia amylovora
 
 Agricoltura
 
-Allegato 455
+Allegato 456
 (art. 5, 8, 11, 17, 20 e 40)
 
 Parte A
@@ -3141,7 +3154,7 @@ Merci di origine estera
 
 1.3
 
-55
+56
 
 42
 
@@ -3205,8 +3218,9 @@ e presenta un tenore di umidità inferiore al
 raggiunto al momento della lavorazione.
 
 Aggiornato giusta i n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
-13 mar. 2003 (RU 2003 548), giusta i n. II delle O del 16 giu. 2003 (RU 2003 1858) e del
-16 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1435).
+13 mar. 2003 (RU 2003 548), giusta i n. II delle O del 16 giu. 2003 (RU 2003 1858), del
+16 giu. 2003 (RU 2004 1435) e giusta il n. I cpv. 1 dell'O del DFE del 20 apr. 2004 (RU
+2004 2201). Vedi anche le disp. fin. di detta modificazione qui avanti.
 
 916.20
 
@@ -3591,14 +3605,12 @@ Paesi non europei
 
 17.
 
-Vegetali di Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill.,
-Eriobotrya Lindl., Malus Mill.,
-Mespilus L., Pyracantha Roem.,
-Pyrus L., Sorbus L., escluso Sorbus
-intermedia (Ehrh.) Pers., destinati
-alla piantagione, ad eccezione delle
-sementi
+Vegetali di Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L.,
+Cydonia Mill., Eriobotrya Lindl.,
+Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.,
+destinati alla piantagione, ad
+eccezione delle sementi
 
 18.
 
@@ -3617,14 +3629,22 @@ dell’esportazione, i frutti sono stati sottoposti ad adeguati
 controlli e trattamenti, atti a garantire che
 sono esenti da Monilinia spp.
 Ferme restando le disposizioni applicabili, a
-seconda dei casi, ai vegetali di cui ai punti 9 e
-18 parte A e al punto 1 parte B allegato 3 e
-punto 15 parte A sezione I allegato 4, constatazione ufficiale:
-a) che i vegetali sono originari di Paesi riconosciuti indenni da Erwinia amylovora (Burr.)
-Winsl. et al., oppure
-b) che sono stati estirpati i vegetali presenti sul
-campo di produzione e nelle immediate
-vicinanze che presentavano sintomi di Erwinia amy- lovora (Burr.) Winsl. et al.
+seconda dei casi, ai vegetali di cui all’allegato 3
+parte A punti 9, 9.1, 9.2 e 18, all’allegato 3
+parte B punti 1 o all’allegato 4 parte A sezione
+I punto 15, constatazione ufficiale:
+a) che i vegetali sono originari di Paesi riconosciuti dall’UFAG come indenni da Erwinia
+amylovora (Burr.) Winsl. et al.,
+oppure
+b) che i vegetali sono originari di zone indenni
+da Erwinia amylovora (Burr.) Winsl. et al.
+stabilite in applicazione delle misure fitosanitarie pertinenti conformi alle norme internazionali e riconosciute come tali
+dall’UFAG,
+oppure
+c) che sono stati estirpati i vegetali presenti
+sul campo di produzione e nelle immediate
+vicinanze che presentavano sintomi di
+Erwinia amylovora (Burr.) Winsl. et al.
 Constatazione ufficiale:
 a) che i vegetali sono originari di Paesi notoriamente indenni da Radopholus similis
 (Cobb) Thorne, oppure
@@ -4553,46 +4573,47 @@ Agricoltura
 
 Esigenze particolari
 
-Terra e terreno di coltura aderenti o
+Terra e terreno di coltura
 Constatazione ufficiale:
-associati ai vegetali, costituiti integral- a) il terreno di coltura, al momento della
-mente o parzialmente di terra o di
+aderenti o associati ai vegetali, costitui- aConstatazione ufficiale:
+ti integralmente o parzialmente di terra
+a) il terreno di coltura, al momento della
+o di sostanze solide organiche, quali
 piantagione:
-sostanze solide organiche, quali parti di
-– non conteneva terra e materia inorganivegetali, humus, compresa torba e
-che, oppure
-corteccia o costituiti in parte di
-– era esente da insetti e nematodi nocivi ed
+parti di vegetali, humus, compresa
+– non conteneva terra e materia inorganitorba
+che,
+e corteccia o costituiti in parte di
+oppure
 qualsiasi sostanza inorganica solida,
-era stato sottoposto a idoneo esame o
+– era esente da insetti e nematodi nocivi ed
 destinati ad assicurare la sopravvivenza
-trattamento termico o fumigazione atti ad
+era stato sottoposto a idoneo esame o
 dei vegetali e originari di:
-assicurare che fosse esente da altri
-– Cipro, Malta, Turchia
-organismi, nocivi , oppure
-– Bielorussia, Estonia,Georgia,
-– era stato sottoposto a idoneo trattamento
-Lettonia, Lituania, Moldavia,
-atto a eliminare gli organismi nocivi, e
+trattamento termico o fumigazione atti ad
+– Turchia
+assicurare che fosse esente da altri orga– Bielorussia, Georgia, Moldavia,
+nismi, nocivi,
 Russia e Ucraina,
-che
+oppure
 – Paesi extraeuropei ad eccezione
-b) dopo la piantagione:
+– era stato sottoposto a idoneo trattamento
 di Algeria, Egitto, Israele, Libia,
-– sono state prese adeguate misure per far
+atto a eliminare gli organismi nocivi,
 Marocco e Tunisia
-sì che il terreno di coltura rimanesse esente da organismi nocivi, oppure
-– nelle due settimane precedenti la
-spedizione, i vegetali sono stati liberati
-del terreno di coltura fino a lasciarne soltanto il quantitativo minimo necessario
-per la loro sopravvivenza durante il trasporto e, se sono stati ripiantati, il
-terreno di coltura usato a tale scopo
-rispondeva ai requisiti di cui alla
-lettera a).
-35.1 Vegetali di Beta vulgaris L., destiConstatazione ufficiale che nessun sintomo di
+e che
+b) dopo la piantagione:
+– sono state prese adeguate misure per far
+sì che il terreno di coltura rimanesse esente da organismi nocivi,
+oppure
+– nelle due settimane precedenti la spedizione, i vegetali sono stati liberati del terreno di coltura fino a lasciarne soltanto il
+quantitativo minimo necessario per la loro sopravvivenza durante il trasporto e, se
+sono stati ripiantati, il terreno di coltura
+usato a tale scopo rispondeva ai requisiti
+di cui alla lettera a).
+Constatazione ufficiale che nessun sintomo di
+35.1 Vegetali di Beta vulgaris L., destiBeet curly top virus (isolati non europei) è stato
 nati alla piantagione, ad eccezione
-Beet curly top virus (isolati non europei) è stato
 delle sementi
 osservato nel luogo di produzione dall’inizio
 dell’ultimo ciclo vegetativo
@@ -4610,25 +4631,6 @@ b) che nessun sintomo di Beet leaf curl virus è
 stato osservato nel luogo di produzione o
 nelle immediate vicinanze dall’inizio
 dell’ultimo ciclo vegetativo completo.
-36.1 Vegetali destinati alla piantagione ad
-Ferme restando le disposizioni applicabili ai
-eccezione di:
-vegetali di cui ai punti 27.1, 27.2, 28, 29, 31,
-– bulbi,
-32.1 e 32.3 parte A sezione I allegato 4, consta– cormi,
-tazione ufficiale che i vegetali di cui alla prima
-– rizomi,
-colonna sono stati coltivati in vivaio e:
-– sementi,
-a) sono originari di una zona che il servizio
-– tubercoli
-competente per la protezione dei vegetali del
-paese di esportazione ha riconosciuto indenne da Thrips palmi Karny conformemente
-alle pertinenti norme internazionali per le
-misure fitosanitarie, zona che è
-menzionata sui certificati di cui all’articolo
-8 della presente ordinanza alla voce
-«Dichiarazione supplementare», oppure
 
 60
 
@@ -4637,6 +4639,14 @@ menzionata sui certificati di cui all’articolo
 Protezione dei vegetali
 
 Merci
+
+36.1 Vegetali destinati alla piantagione ad
+eccezione di:
+– bulbi,
+– cormi,
+– rizomi,
+– sementi,
+– tubercoli
 
 36.2 Fiori recisi della famiglia Orchidaceae, frutti di Momordica L. e
 Solanum melongena L.
@@ -4650,16 +4660,21 @@ europei
 alla piantagione, ad eccezione delle
 sementi, originari degli Stati Uniti
 d’America o del Brasile
-39.
-
-Alberi e arbusti, destinati alla
-piantagione, ad eccezione delle
-sementi e dei vegetali in coltura
-tessutale, originari di Paesi diversi
-dai Paesi europei e mediterranei
 
 Esigenze particolari
 
+Ferme restando le disposizioni applicabili ai
+vegetali di cui ai punti 27.1, 27.2, 28, 29, 31,
+32.1 e 32.3 parte A sezione I allegato 4, constatazione ufficiale che i vegetali di cui alla prima
+colonna sono stati coltivati in vivaio e:
+a) sono originari di una zona che il servizio
+competente per la protezione dei vegetali del
+paese di esportazione ha riconosciuto indenne da Thrips palmi Karny conformemente
+alle pertinenti norme internazionali per le
+misure fitosanitarie, zona che è
+menzionata sui certificati di cui all’articolo
+8 della presente ordinanza alla voce
+«Dichiarazione supplementare», oppure
 b) sono originari di un luogo di produzione che
 il servizio nazionale competente per la protezione dei vegetali del Paese di esportazione ha riconosciuto indenne da Thrips palmi
 Karny conformemente alle pertinenti norme
@@ -4697,20 +4712,24 @@ luogo di produzione e che immediatamente
 prima dell’esportazione i vegetali sono stati
 ispezionati e sono risultati indenni da Aculops
 fuchsiae Keifer.
-Ferme restando le disposizioni applicabili, a
-seconda dei casi, ai vegetali di cui ai punti 1, 2,
-3, 9, 9.1, 13, 15 e 18 parte A allegato 3,
-al punto 1 parte B allegato 3 o ai punti 8.1, 8.2,
-9, 10, 11.1, 11.2, 12, 13.1, 13.2, 14, 15, 17, 18,
-19.1, 19.2, 20, 22.1, 22.2, 23.1, 23.2, 24, 25.5,
-25.6, 26, 27.1, 27.2, 28, 29, 32.1, 32.2, 33, 34,
-36.1, 36.2, 38.1 e 38.2 parte A sezione I allegato 4, constatazione ufficiale che i vegetali:
 
 61
 
 916.20
 
+Agricoltura
+
 Merci
+
+Esigenze particolari
+
+39.
+
+Alberi e arbusti, destinati alla
+piantagione, ad eccezione delle
+sementi e dei vegetali in coltura
+tessutale, originari di Paesi diversi
+dai Paesi europei e mediterranei
 
 40.
 
@@ -4727,27 +4746,14 @@ Gramineae, destinati alla piantagione, ad eccezione delle sementi,
 originari di Paesi diversi dai Paesi
 europei e mediterranei
 
-42.
-
-Vegetali della famiglia Gramineae
-di erbe perenni ornamentali delle
-sottofamiglie Bambusoideae,
-Panicoideae e dei generi Buchloe,
-Bouteloua Lag., Calamagrostis,
-Cortaderia Stapf., Glyceria R. Bz.,
-Hakonechloa Mak. ex Honda,
-Hystrix, Molinia, Phalaris L.,
-Shibataea, Spartina Schreb., Stipa
-L., Uniola L., destinati alla piantagione, ad eccezione delle sementi,
-originari di Paesi diversi dai Paesi
-europei e mediterranei
-
-62
-
-Agricoltura
-
-Esigenze particolari
-
+Ferme restando le disposizioni applicabili, a
+seconda dei casi, ai vegetali di cui ai punti 1, 2,
+3, 9, 9.1, 13, 15 e 18 parte A allegato 3,
+al punto 1 parte B allegato 3 o ai punti 8.1, 8.2,
+9, 10, 11.1, 11.2, 12, 13.1, 13.2, 14, 15, 17, 18,
+19.1, 19.2, 20, 22.1, 22.2, 23.1, 23.2, 24, 25.5,
+25.6, 26, 27.1, 27.2, 28, 29, 32.1, 32.2, 33, 34,
+36.1, 36.2, 38.1 e 38.2 parte A sezione I allegato 4, constatazione ufficiale che i vegetali:
 – sono puliti (vale a dire senza frammenti di
 vegetali) e privi di fiori e frutti,
 – sono cresciuti in vivaio,
@@ -4785,6 +4791,40 @@ nematodi, insetti, acari e funghi nocivi
 particolarmente pericolosi, oppure hanno
 subito un idoneo trattamento, atto ad
 eliminare tali organismi.
+
+62
+
+916.20
+
+Protezione dei vegetali
+
+Merci
+
+Esigenze particolari
+
+42.
+
+Vegetali della famiglia Gramineae
+di erbe perenni ornamentali delle
+sottofamiglie Bambusoideae,
+Panicoideae e dei generi Buchloe,
+Bouteloua Lag., Calamagrostis,
+Cortaderia Stapf., Glyceria R. Bz.,
+Hakonechloa Mak. ex Honda,
+Hystrix, Molinia, Phalaris L.,
+Shibataea, Spartina Schreb., Stipa
+L., Uniola L., destinati alla piantagione, ad eccezione delle sementi,
+originari di Paesi diversi dai Paesi
+europei e mediterranei
+
+43.
+
+Vegetali nanizzati naturalmente o
+artificialmente, destinati alla
+piantagione, ad eccezione delle
+sementi, originari di Paesi non
+europei
+
 Fermi restando i requisiti applicabili, a seconda
 dei casi, ai vegetali di cui ai punti 33 e 34 parte
 A sezione I allegato 4, constatazione
@@ -4801,23 +4841,6 @@ pericolosi virus simili,
 nematodi, insetti, acari e funghi nocivi
 particolarmente pericolosi, oppure hanno
 subito un idoneo trattamento, atto ad eliminare tali organismi.
-
-916.20
-
-Protezione dei vegetali
-
-43.
-
-Merci
-
-Esigenze particolari
-
-Vegetali nanizzati naturalmente o
-artificialmente, destinati alla
-piantagione, ad eccezione delle
-sementi, originari di Paesi non
-europei
-
 Ferme restando le disposizioni applicabili a
 seconda dei casi, ai vegetali di cui ai punti
 1, 2, 3, 9, 9.1, 13, 15 e 18 parte A allegato
@@ -4844,6 +4867,17 @@ concentrazione e la data di applicazione di tali trattamenti vanno indicati sul
 certificato fitosanitario di cui
 all’articolo 8 della presente ordinanza
 alla voce «disinfestazione e/o trattamento di disinfezione»,
+
+63
+
+916.20
+
+Merci
+
+Agricoltura
+
+Esigenze particolari
+
 – sono stati sottoposti a ispezione ufficiale almeno sei volte all’anno, a
 intervalli opportuni, per l’accertamento della presenza degli organismi
 nocivi in questione, vale a dire quelli
@@ -4860,17 +4894,6 @@ quest’ultimo non comprende più di
 3000 vegetali, oppure del 10 % dei
 vegetali di un genere, se quest’ultimo
 comprende più di 3000 vegetali,
-
-63
-
-916.20
-
-Merci
-
-Agricoltura
-
-Esigenze particolari
-
 – sono risultati esenti, all’atto delle ispezioni, dagli organismi nocivi in questione menzionati nel precedente trattino, i vegetali infestati devono essere
 eliminati, i rimanenti devono essere
 sottoposti, se del caso, a un trattamento adeguato, e inoltre trattenuti per un
@@ -4896,13 +4919,6 @@ oppure
 garantire che il substrato di coltura
 è esente da organismi nocivi; la
 sostanza attiva, la concentrazione e
-la data di applicazione di tali trattamenti vanno indicati sul certificato fitosanitario di cui all’articolo 8 della presente ordinanza alla
-voce «disinfestazione e/o trattamento di disinfezione»;
-bb) sono imballati in contenitori chiusi, ufficialmente sigillati, sui quali deve essere
-apposto il numero di registrazione del
-vivaio, che deve essere riprodotto sul
-certificato fitosanitario di cui all’articolo
-8 della presente ordinanza alla voce «dichiarazione supplementare» per consentire l’identificazione della partita.
 
 64
 
@@ -4910,11 +4926,9 @@ certificato fitosanitario di cui all’articolo
 
 Protezione dei vegetali
 
-44.
-
 Merci
 
-Esigenze particolari
+44.
 
 Vegetali di erbacee perenni destinati alla piantagione, ad eccezione
 delle sementi, delle famiglie
@@ -4924,6 +4938,22 @@ L.), Compositae (tranne Dendranthema [DC.] Des Moul.), Cruciferae, Leguminosae u
 Paesi diversi dai Paesi europei e
 mediterranei
 
+45. ...
+45.1 Vegetali di specie erbacee e vegetali di Ficus L. e d’Hibiscus L.,
+destinati alla piantagione, ad
+eccezione di bulbi, cormi, rizomi,
+sementi e tuberi, originari di Paesi
+non europei
+
+Esigenze particolari
+
+la data di applicazione di tali trattamenti vanno indicati sul certificato fitosanitario di cui all’articolo 8 della presente ordinanza alla
+voce «disinfestazione e/o trattamento di disinfezione»;
+bb) sono imballati in contenitori chiusi, ufficialmente sigillati, sui quali deve essere
+apposto il numero di registrazione del
+vivaio, che deve essere riprodotto sul
+certificato fitosanitario di cui all’articolo
+8 della presente ordinanza alla voce «dichiarazione supplementare» per consentire l’identificazione della partita.
 Fermi restando i requisiti applicabili, a seconda
 dei casi, ai vegetali di cui ai punti 32.1, 32.2,
 32.3, 33 e 34 parte A sezione I allegato 4,
@@ -4939,13 +4969,6 @@ pericolosi virus simili,
 – trovati esenti da indizi o sintomi di
 nematodi, insetti, acari e funghi nocivi,
 oppure hanno subito un idoneo trattamento, atto ad eliminare tali organismi.
-
-45. ...
-45.1 Vegetali di specie erbacee e vegetali di
-Ficus L. e d’Hibiscus L., destinati alla
-piantagione, ad eccezione di bulbi,
-cormi, rizomi, sementi e tuberi, originari di Paesi non europei
-
 Ferme restando le disposizioni applicabili ai
 vegetali di cui ai punti 27.1, 27.2, 28, 29, 32.1,
 32.3 et 36.1 parte A sezione I allegato 4,
@@ -4958,6 +4981,25 @@ norme internazionali per le misure fitosanitarie, zona che è menzionata sui cer
 cui all’articolo 8 della presente ordinanza
 alla voce «Dichiarazione supplementare»,
 oppure
+
+65
+
+916.20
+
+Merci
+
+45.2 Fiori recisi di Aster spp., Eryngium L.,
+Gypsophila L., Hypericum L., Lisianthus L., Rosa L., Solidago L.,
+Trachelium L. e ortaggi a foglia
+di Ocimum L., originari di Paesi non
+europei
+
+66
+
+Agricoltura
+
+Esigenze particolari
+
 b) sono originari di una zona che il servizio
 competente per la protezione dei vegetali del
 Paese di esportazione ha riconosciuto indenne da Bemisia tabaci Genn. (popolazioni
@@ -4968,17 +5010,6 @@ alla voce «Dichiarazione supplementare» e
 dichiarato indenne da Bemisia tabaci Genn.
 (popolazioni non europee) all’atto di ispezioni ufficiali eseguite almeno una volta
 ogni tre settimane nel corso delle nove settimane precedenti l’esportazione, oppure
-
-65
-
-916.20
-
-Merci
-
-Agricoltura
-
-Esigenze particolari
-
 c) qualora nel luogo di produzione sia stata
 riscontrata la presenza di Bemisia tabaci
 Genn. (popolazioni non europee), i vegetali
@@ -4992,61 +5023,33 @@ controlli effettuati nello stesso periodo. Nei
 certificati di cui all’articolo 8 della presente
 ordinanza, alla voce «Dichiarazione supplementare» va specificato il trattamento
 applicato.
-45.2 Fiori recisi di Aster spp., Eryngium L., Constatazione ufficiale che i fiori recisi e gli
-Gypsophila L., Hypericum L., Lisianortaggi a foglia:
-thus L., Rosa L., Solidago L.,
+Constatazione ufficiale che i fiori recisi e gli
+ortaggi a foglia:
 – sono originari di un Paese indenne da
-Trachelium L. e ortaggi a foglia
 Bemisia tabaci Genn. (popolazioni non
-di Ocimum L., originari di Paesi non
 europee), oppure
-europei
 – immediatamente prima dell’esportazione,
 sono stati sottoposti a ispezione ufficiale e
 risultati indenni da Bemisia tabaci Genn.
 (popolazioni non europee).
-45.3 Vegetali di Lycopersicon lycopersicum Fermi restando i requisiti applicabili, a seconda
-(L.) Karsten ex Farw. destinati alla
-dei casi, ai vegetali di cui al punto 13
-piantagione, ad eccezione delle semen- parte A allegato 3 e ai punti 25.5, 25.6 e 25.7
-ti, originari di Paesi nei quali siano note parte A sezione I allegato 4:
-manifestazioni di Tomato Yellow Leaf
-Curl Virus:
-constatazione ufficiale che nessun sintomo di
-a) dove non è nota la presenza
-Tomato yellow leaf curl virus è stato osservato
-di Bemisia tabaci Genn
-sui vegetali;
-b) dove è nota la presenza
-constatazione ufficiale:
-di Bemisa tabaci Genn
-a) che nessun sintomo di Tomato yellow leaf
-curl virus è stato osservato sui vegetali e:
-aa) che i vegetali sono originari di zone notoriamente indenni da Bemisia tabaci
-Genn, oppure
-bb) che il luogo di produzione è risultato
-indenne da Bemisia tabaci Genn all’atto
-di ispezioni ufficiali effettuate almeno
-una volta al mese nei tre mesi precedenti
-l’esportazione, oppure
-b) che nessun sintomo di Tomato yellow leaf
-curl virus è stato osservato sul luogo di produzione e che quest’ultimo è stato sottoposto a idoneo trattamento e a un regime di
-controllo per accertare l’assenza di Bemisia
-tabaci Genn.
-
-66
 
 916.20
 
 Protezione dei vegetali
 
-46.
-
-47.
-
 Merci
 
-Esigenze particolari
+45.3 Vegetali di Lycopersicon lycopersicum
+(L.) Karsten ex Farw. destinati alla
+piantagione, ad eccezione delle sementi, originari di Paesi nei quali siano note
+manifestazioni di Tomato Yellow Leaf
+Curl Virus:
+a) dove non è nota la presenza
+di Bemisia tabaci Genn
+b) dove è nota la presenza
+di Bemisa tabaci Genn
+
+46.
 
 Vegetali destinati alla piantagione, ad
 eccezione delle sementi, dei bulbi, dei
@@ -5068,21 +5071,52 @@ Bemisia tabaci Genn. (popolazioni
 non europee) o di altri vettori degli
 organismi nocivi particolarmente
 pericolosi di cui trattasi
-b) dove è nota la presenza di Bemisia
-tabaci Genn. (popolazioni non europee) o di altri vettori degli organismi
-nocivi particolarmente pericolosi
 
+Esigenze particolari
+
+Fermi restando i requisiti applicabili, a seconda
+dei casi, ai vegetali di cui al punto 13
+parte A allegato 3 e ai punti 25.5, 25.6 e 25.7
+parte A sezione I allegato 4:
+constatazione ufficiale che nessun sintomo di
+Tomato yellow leaf curl virus è stato osservato
+sui vegetali;
+constatazione ufficiale:
+a) che nessun sintomo di Tomato yellow leaf
+curl virus è stato osservato sui vegetali e:
+aa) che i vegetali sono originari di zone notoriamente indenni da Bemisia tabaci
+Genn, oppure
+bb) che il luogo di produzione è risultato
+indenne da Bemisia tabaci Genn all’atto
+di ispezioni ufficiali effettuate almeno
+una volta al mese nei tre mesi precedenti
+l’esportazione, oppure
+b) che nessun sintomo di Tomato yellow leaf
+curl virus è stato osservato sul luogo di produzione e che quest’ultimo è stato sottoposto a idoneo trattamento e a un regime di
+controllo per accertare l’assenza di Bemisia
+tabaci Genn.
 Ferme restando le disposizioni applicabili, a
 seconda dei casi, ai vegetali di cui al punto 13
 parte A allegato 3 e ai punti 25.5, 25.6, 32.1,
 32.2, 32.3, 35.1, 35.2, 44, 45, 45.1, 45.2 e 45.3
 parte A sezione I allegato 4:
 
-Sementi di Helianthus annuus L.
-
 constatazione ufficiale che nessun sintomo
 degli organismi nocivi particolarmente pericolosi di cui trattasi è stato osservato sui vegetali
 durante il completo ciclo vegetativo;
+
+67
+
+916.20
+
+Merci
+
+Esigenze particolari
+
+b) dove è nota la presenza di Bemisia
+tabaci Genn. (popolazioni non europee) o di altri vettori degli organismi
+nocivi particolarmente pericolosi
+
 constatazione ufficiale che nessun sintomo
 degli organismi nocivi particolarmente pericolosi di cui trattasi è stato osservato sui vegetali
 durante un adeguato periodo, e
@@ -5105,19 +5139,6 @@ Toni presenti nella zona di produzione, sono
 state sottoposte ad idoneo trattamento
 contro Plasmopara halstedii (Farlow)
 Berl. & de Toni.
-
-67
-
-916.20
-
-48.
-
-Merci
-
-Esigenze particolari
-
-Sementi di Lycopersicon lycopersicum (L.) Karsten ex Farw.
-
 Constatazione ufficiale che le sementi sono
 state ottenute con un metodo adeguato di
 estrazione acida o con un metodo equivalente
@@ -5138,6 +5159,43 @@ organismi nocivi in parola, effettuata su un
 campione rappresentativo ed in base a
 metodi idonei, e all’atto di tale prova sono
 risultate esenti dai citati organismi nocivi.
+
+47.
+
+Sementi di Helianthus annuus L.
+
+48.
+
+Sementi di Lycopersicon lycopersicum (L.) Karsten ex Farw.
+
+68
+
+Agricoltura
+
+916.20
+
+Protezione dei vegetali
+
+Merci
+
+49.1 Sementi di Medicago sativa L.
+
+49.2 Sementi di Medicago sativa L.,
+originarie di Paesi nei quali siano
+note manifestazioni di Clavibacter
+michiganensis ssp. insidiosus
+Davis et al.
+
+51.
+
+Sementi di Phaseolus L.
+
+52.
+
+Sementi di Zea mays L.
+
+Esigenze particolari
+
 Constatazione ufficiale:
 a) che nessun sintomo di Ditylenchus dipsaci
 (Kühn) Filipjev è stato osservato nel luogo
@@ -5157,34 +5215,52 @@ immediate vicinanze,
 b) – che la coltura appartiene ad una varietà
 riconosciuta, molto resistente a Clavibacter michiganensis ssp. insidiosus
 Davis et al., oppure
+– che al momento del raccolto delle
+sementi la coltura non aveva ancora
+iniziato il quarto ciclo vegetativo completo dalla semina e vi era stato un solo raccolto di sementi precedente, oppure
+– che il contenuto di materie inerti non
+supera, in peso lo 0,1 %,
+c) che nessun sintomo di Clavibacter michiganensis ssp. insidiosus Davis et al. è stato
+osservato nel luogo di produzione o in
+colture adiacenti di Medicago sativa L.
+durante l’ultimo o, se del caso, durante i due
+ultimi cicli vegetativi completi,
+d) che la coltura è avvenuta su un campo non
+utilizzato per la produzione di Medicago
+sativa L. durante i tre anni precedenti la
+semina.
+Constatazione ufficiale:
+a) che le sementi sono originarie di zone
+notoriamente indenni da Xanthomonas
+campestris pv. phaseoli (Smith) Dye,
+b) che
+oppure
+un campione rappresentativo delle
+sementi è stato esaminato e, all’atto di tali
+esami, è risultato esente da Xanthomonas
+campestris pv. phaseoli (Smith) Dye.
+Constatazione ufficiale:
+a) che le sementi sono originarie di zone
+notoriamente indenni da Erwinia stewartii
+(Smith) Dye, oppure
+b) che un campione rappresentativo delle
+sementi è stato esaminato e, all’atto di tale
+esame, è risultato esente da Erwinia
+stewartii (Smith) Dye.
 
-49.1 Sementi di Medicago sativa L.
-
-49.2 Sementi di Medicago sativa L.,
-originarie di Paesi nei quali siano
-note manifestazioni di Clavibacter
-michiganensis ssp. insidiosus
-Davis et al.
-
-68
-
-Agricoltura
+69
 
 916.20
 
-Protezione dei vegetali
+53.
+
+54.
+
+Agricoltura
 
 Merci
 
-51.
-
-Sementi di Phaseolus L.
-
-52.
-
-Sementi di Zea mays L.
-
-53.
+Esigenze particolari
 
 Sementi dei generi Triticum,
 Secalee e X Triticosecale originarie
@@ -5202,39 +5278,6 @@ del Sudafrica e degli USA, dove è
 nota la presenza di Tilletia indica
 Mitra.
 
-54.
-
-Esigenze particolari
-
-– che al momento del raccolto delle
-sementi la coltura non aveva ancora
-iniziato il quarto ciclo vegetativo completo dalla semina e vi era stato un solo raccolto di sementi precedente, oppure
-– che il contenuto di materie inerti non
-supera, in peso lo 0,1 %,
-c) che nessun sintomo di Clavibacter michiganensis ssp. insidiosus Davis et al. è stato
-osservato nel luogo di produzione o in
-colture adiacenti di Medicago sativa L.
-durante l’ultimo o, se del caso, durante i due
-ultimi cicli vegetativi completi,
-d) che la coltura è avvenuta su un campo non
-utilizzato per la produzione di Medicago
-sativa L. durante i tre anni precedenti la
-semina.
-Constatazione ufficiale:
-a) che le sementi sono originarie di zone
-notoriamente indenni da Xanthomonas campestris pv. phaseoli (Smith) Dye, oppure
-b) che un campione rappresentativo delle
-sementi è stato esaminato e, all’atto di tali
-esami, è risultato esente da Xanthomonas
-campestris pv. phaseoli (Smith) Dye.
-Constatazione ufficiale:
-a) che le sementi sono originarie di zone
-notoriamente indenni da Erwinia stewartii
-(Smith) Dye, oppure
-b) che un campione rappresentativo delle
-sementi è stato esaminato e, all’atto di tale
-esame, è risultato esente da Erwinia
-stewartii (Smith) Dye.
 Constatazione ufficiale che le sementi sono
 originarie di una zona notoriamente indenne da
 Tilletia indica Mitra.
@@ -5250,14 +5293,9 @@ della raccolta e prima della spedizione e
 trovati esenti da Tilletia indica Mitra all’atto
 di tali prove.
 
-69
-
-916.20
-
-Agricoltura
-
 Sezione II
-Merci di origine svizzera
+Merci di origine svizzera o provenienti da Paesi membri
+della Comunità europea
 Merci
 
 Esigenze particolari
@@ -5271,6 +5309,36 @@ Legname di Castanea Mill.
 Legname di Platanus L., compreso
 il legname che non ha conservato la
 superficie rotonda naturale
+
+a) Constatazione ufficiale che il legname è
+originario di zone notoriamente indenni da
+Cryphonectria parasitica (Murrill) Barr,
+oppure
+b) che il legname è scortecciato.
+a) Constatazione ufficiale che il legname è
+originario di zone notoriamente indenni da
+Ceratocystis fimbriata f.sp. platani Walter,
+oppure
+b) constatazione comprovata dal marchio
+«Klindried», «K.D.» o da un altro marchio
+internazionalmente riconosciuto, apposto sul
+legno o sul suo imballaggio conformemente
+agli usi commerciali correnti, che il legname
+è stato sottoposto ad essiccazione in forno
+sino alla riduzione del suo tenore di umidità
+a meno del 20%, espresso in percentuale di
+materia secca, al momento in cui
+l’operazione è compiuta, secondo un adeguato schema tempo/temperatura.
+
+70
+
+916.20
+
+Protezione dei vegetali
+
+Merci
+
+Esigenze particolari
 
 3.
 
@@ -5297,25 +5365,25 @@ Vegetali di Populus L., destinati
 alla piantagione, ad eccezione
 delle sementi
 
-a) Constatazione ufficiale che il legname è
-originario di zone notoriamente indenni da
-Cryphonectria parasitica (Murrill) Barr,
-oppure
-b) che il legname è scortecciato.
-a) Constatazione ufficiale che il legname è
-originario di zone notoriamente indenni da
-Ceratocystis fimbriata f.sp. platani Walter,
-oppure
-b) constatazione comprovata dal marchio
-«Klindried», «K.D.» o da un altro marchio
-internazionalmente riconosciuto, apposto sul
-legno o sul suo imballaggio conformemente
-agli usi commerciali correnti, che il legname
-è stato sottoposto ad essiccazione in forno
-sino alla riduzione del suo tenore di umidità
-a meno del 20%, espresso in percentuale di
-materia secca, al momento in cui
-l’operazione è compiuta, secondo un adeguato schema tempo/temperatura.
+7.
+
+Vegetali di Castanea Mill. E
+Quercus L., destinati alla piantagione, ad eccezione delle sementi
+
+8.
+
+Vegetali di Platanus L., destinati
+alla piantagione, ad eccezione delle
+sementi
+
+9.
+
+Vegetali di Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L.,
+Cydonia Mill., Eriobotrya Lindl.,
+Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L.
+e Sorbus L., destinati alla piantagione, ad eccezione delle sementi
+
 Constatazione ufficiale:
 a) che il legname è originario di zone notoriamente indenni da Cryphonectria parasitica
 (Murrill) Barr, oppure
@@ -5335,46 +5403,6 @@ dall’inizio dell’ultimo ciclo vegetativo completo.
 Constatazione ufficiale che nessun sintomo di
 Melampsora medusae Thümen è stato osservato nel luogo di produzione o nelle immediate
 vicinanze dall’inizio dell’ultimo ciclo vegetativo completo.
-
-70
-
-916.20
-
-Protezione dei vegetali
-
-Merci
-
-Esigenze particolari
-
-7.
-
-Vegetali di Castanea Mill. E
-Quercus L., destinati alla piantagione, ad eccezione delle sementi
-
-8.
-
-Vegetali di Platanus L., destinati
-alla piantagione, ad eccezione delle
-sementi
-
-9.
-
-Vegetali di Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill.,
-Eriobotrya Lindl., Malus Mill.,
-Mespilus L., Pyracantha Roem.,
-Pyrus L., Sorbus L. escluso Sorbus
-intermedia (Ehrh.) Pers., destinati
-alla piantagione, ad eccezione delle
-sementi
-
-11.
-
-Vegetali di Araceae, di Marantaceae,
-di Musaceae, di Persea spp. e di
-Strelitziaceae, con radici o con terreno
-di coltura aderente o associato
-
 Constatazione ufficiale:
 a) che i vegetali sono originari di zone notoriamente indenni da Cryphonectria parasitica (Murrill) Barr, oppure
 b) che nessun sintomo di Cryphonectria
@@ -5390,11 +5418,32 @@ fimbriata f.sp. platani Walter è stato osservato nel luogo di produzione o nell
 vegetativo completo.
 Constatazione ufficiale:
 a) che i vegetali sono originari di zone riconosciute indenni da Erwinia amylovora (Burr.)
-Winsl. et al. conformemente alle
-disposizioni di cui al punto 21 parte B allegato 4 oppure
-b) che sono stati estirpati i vegetali presenti sul
-campo di produzione e nelle immediate
-vicinanze che presentavano sintomi di Erwinia amylovora (Burr.) Winsl. et al..
+Winsl. et al. conformemente alle disposizioni di cui al punto 21 parte B allegato 4
+oppure
+b) che sono stati estirpati i vegetali presenti
+sul campo di produzione e nelle immediate
+vicinanze che presentavano sintomi di
+Erwinia amylovora (Burr.) Winsl. et al..
+
+71
+
+916.20
+
+Agricoltura
+
+Merci
+
+Esigenze particolari
+
+11.
+
+Vegetali di Araceae, di Marantaceae,
+di Musaceae, di Persea spp. e di
+Strelitziaceae, con radici o con terreno
+di coltura aderente o associato
+
+12.
+
 Constatazione ufficiale:
 a) che nessuna contaminazione da Radopholus
 similis (Cobb) Thorne è stata osservata nel
@@ -5405,24 +5454,13 @@ state sottoposte, dall’inizio dell’ultimo ciclo
 vegetativo completo, a prove nematologiche
 ufficiali almeno per quanto riguarda Radopholus similis (Cobb) Thorne e sono risultate indenni da tale organismo nocivo all’atto
 di dette prove.
-
-71
-
-916.20
-
-12.
-
-13.
-
-14.
-
-72
-
-Agricoltura
-
-Merci
-
-Esigenze particolari
+Constatazione ufficiale:
+a) che i vegetali sono originari di zone notoriamente indenni da determinati organismi
+nocivi particolarmente pericolosi, oppure
+b) che nessun sintomo di malattie provocate
+dagli organismi nocivi particolarmente pericolosi in questione è stato osservato su
+vegetali sul luogo di produzione dall’inizio
+dell’ultimo ciclo vegetativo completo.
 
 Vegetali di Fragaria L., Prunus L.
 und Rubus L., destinati alla piantagione, ad eccezione delle sementi
@@ -5454,34 +5492,20 @@ Young et al.;
 – Strawberry latent ringspot virus,
 – Tomato black ring virus
 Vegetali di Cydonia Mill. e Pyrus
-L., destinati alla piantagione, ad
-eccezione delle sementi
-
-Constatazione ufficiale:
-a) che i vegetali sono originari di zone notoriamente indenni da determinati organismi
-nocivi particolarmente pericolosi, oppure
-b) che nessun sintomo di malattie provocate
-dagli organismi nocivi particolarmente pericolosi in questione è stato osservato su
-vegetali sul luogo di produzione dall’inizio
-dell’ultimo ciclo vegetativo completo.
-
-Vegetali di Fragaria L., destinati
-alla piantagione, ad eccezione delle
-sementi
-
 Fermi restando i requisiti applicabili ai vegetali
-di cui al punto 9 parte A sezione II allegato 4, constatazione ufficiale:
+L., destinati alla piantagione, ad
+di cui al punto 9 parte A sezione II alleeccezione delle sementi
+gato 4, constatazione ufficiale:
 a) che i vegetali sono originari di zone notoriamente indenni da Pear decline mycoplasm, oppure
 b) che negli ultimi tre cicli vegetativi completi
 si è provveduto ad estirpare i vegetali del
 luogo di produzione e delle immediate vicinanze che hanno mostrato sintomi tali da far
 sospettare un’infezione da Pear decline
 mycoplasm.
-Fermi restando i requisiti applicabili ai vegetali
-di cui al punto 12 parte A sezione II allegato 4,
-constatazione ufficiale:
-a) che i vegetali sono originari di zone notoriamente indenni da Aphelenchoides
-besseyi Christie, oppure
+
+13.
+
+72
 
 916.20
 
@@ -5489,14 +5513,25 @@ Protezione dei vegetali
 
 Merci
 
+Esigenze particolari
+
+14.
+
+Vegetali di Fragaria L., destinati
+alla piantagione, ad eccezione delle
+sementi
+
 15.
 
 Vegetali di Malus Mill., destinati
 alla piantagione, ad eccezione delle
 sementi
 
-Esigenze particolari
-
+Fermi restando i requisiti applicabili ai vegetali
+di cui al punto 12 parte A sezione II allegato 4,
+constatazione ufficiale:
+a) che i vegetali sono originari di zone notoriamente indenni da Aphelenchoides
+besseyi Christie, oppure
 b) che nessun sintomo di Aphelenchoides
 besseyi Christie è stato osservato su vegetali
 nel luogo di produzione dall’inizio
@@ -5686,7 +5721,17 @@ destinati alla piantagione, ad
 eccezione di quelli delle varietà
 ufficialmente ammesse
 
-56
+18.3 Vegetali di specie stolonifere o
+tuberifere di Solanum L. o relativi
+ibridi, destinati alla piantagione, ad
+eccezione dei tuberi di Solanum
+tuberosum L. di cui al punto 18.1 o
+18.2, parte A sezione II allegato 4
+nonché del materiale per la salvaguardia delle varietà colturali
+conservato in banche di geni o in
+collezioni di materiali genetici
+
+57
 
 76
 
@@ -5704,7 +5749,7 @@ della superficie esterna e di tuberi sezionati, in periodi appropriati e comunqu
 all’atto della chiusura delle confezioni o
 dei contenitori prima della commercializzazione, conformemente alle disposizioni
 in materia di chiusura dell’ordinanza del
-DFE del 7 dicembre 199856 sulle sementi
+DFE del 7 dicembre 199857 sulle sementi
 e i tuberi-seme, e che non è stato osservato nessun indizio di Meloidogyne chitwoodi Golden et al. (tutte le popolazioni) e
 di Meloidogyne fallax Karssen.
 Fermi restando i requisiti particolari applicabili
@@ -5720,25 +5765,6 @@ conservati in condizioni adeguate e sottoposti a controlli ufficiali di quarante
 metodi appropriati e sono risultati esenti,
 all’atto di tali controlli, da organismi nocivi
 particolarmente pericolosi.
-
-916.20
-
-Protezione dei vegetali
-
-Merci
-
-18.3 Vegetali di specie stolonifere o
-tuberifere di Solanum L. o relativi
-ibridi, destinati alla piantagione, ad
-eccezione dei tuberi di Solanum
-tuberosum L. di cui al punto 18.1 o
-18.2, parte A sezione II allegato 4
-nonché del materiale per la salvaguardia delle varietà colturali
-conservato in banche di geni o in
-collezioni di materiali genetici
-
-Esigenze particolari
-
 a) I vegetali devono essere stati tenuti in
 condizioni di quarantena ed essere risultati
 esenti, all’atto dei controlli di quarantena, da
@@ -5753,6 +5779,21 @@ conservare gli organismi nocivi particolarmente pericolosi e per mantenere il
 materiale, ivi compresi i vegetaliindicatori, in modo da eliminare qualsiasi
 rischio di propagazione di tali organismi
 nocivi;
+
+916.20
+
+Protezione dei vegetali
+
+Merci
+
+18.4 Vegetali di specie stolonifere o
+tuberifere di Solanum L. o relativi
+ibridi, destinati alla piantagione,
+conservati in banche di geni o in
+collezioni di materiali genetici
+
+Esigenze particolari
+
 cc) vengono effettuati su ogni unità del materiale,
 – mediante esame visivo per la ricerca di
 sintomi causati da organismi nocivi
@@ -5784,6 +5825,16 @@ qualsiasi altro sintomo osservato all’atto
 dell’esame visivo, al fine di identificare
 gli organismi nocivi particolarmente
 pericolosi che hanno causato tali sintomi.
+c) Qualsiasi materiale non trovato esente,
+all’atto dei controlli definiti alla lettera b),
+da organismi nocivi particolarmente pericolosi di cui alla lettera b), è immediatamente
+distrutto o sottoposto a procedimenti atti ad
+eliminare gli organismi nocivi.
+d) Ogni ente od organismo di ricerca che
+detiene il materiale di cui trattasi ne informa
+l’UFAG.
+Ogni ente od organismo di ricerca che detiene
+il materiale di cui trattasi ne informa l’UFAG.
 
 77
 
@@ -5791,11 +5842,6 @@ pericolosi che hanno causato tali sintomi.
 
 Merci
 
-18.4 Vegetali di specie stolonifere o
-tuberifere di Solanum L. o relativi
-ibridi, destinati alla piantagione,
-conservati in banche di geni o in
-collezioni di materiali genetici
 18.5 Tuberi di Solanum tuberosum L.,
 ad eccezione di quelli di cui
 ai punti 18.1, 18.2, 18.3 o
@@ -5811,22 +5857,22 @@ Lycopersicon lycopersicum (L.) Karsten ex Farw., Musa L., Nicotiana L., e
 Solanum melongena L., destinati alla
 piantagione, ad eccezione delle sementi
 
+19.
+
+Vegetali di Humulus lupulus L. destinati alla piantagione, ad eccezione delle
+sementi
+
+20.
+
+Vegetali di Dendranthema (DC.) Des
+Moul., Dianthus L. e Pelargonium
+l’Herit. ex Ait., destinati alla piantagione, ad eccezione delle sementi
+
 78
 
 Agricoltura
 
 Esigenze particolari
-
-c) Qualsiasi materiale non trovato esente,
-all’atto dei controlli definiti alla lettera b),
-da organismi nocivi particolarmente pericolosi di cui alla lettera b), è immediatamente
-distrutto o sottoposto a procedimenti atti ad
-eliminare gli organismi nocivi.
-d) Ogni ente od organismo di ricerca che
-detiene il materiale di cui trattasi ne informa
-l’UFAG.
-Ogni ente od organismo di ricerca che detiene
-il materiale di cui trattasi ne informa l’UFAG.
 
 Dev’essere dimostrato, da un numero di registrazione apposto sull’imballaggio o sul mezzo
 di trasporto nel caso di patate caricate alla
@@ -5852,10 +5898,24 @@ ciclo vegetativo completo.
 Fermi restando i requisiti applicabili ai vegetali
 di cui al punto 18.6 parte A sezione II allegato
 4, se del caso, constatazione ufficiale:
-a) che i vegetali sono originari di zone notoriamente indenni da Pseudomonas solanacearum (Smith) Smith, oppure
+a) che i vegetali sono originari di zone notoriamente indenni da Pseudomonas
+solanacearum (Smith) Smith, oppure
 b) che nessun indizio di Pseudomonas solanacearum (Smith) Smith è stato osservato sui
 vegetali nel luogo di produzione dall’inizio
 dell’ultimo ciclo vegetativo completo.
+Constatazione ufficiale che nessun sintomo di
+Verticillium albo-atrum Reinke e Berthold e
+Verticillum dahloiae Klebahn è stato osservato
+sul luppolo nel luogo di produzione dall’inizio
+dell’ultimo ciclo vegetativo completo.
+Constatazione ufficiale:
+a) che nessun indizio di Heliothis armigera
+Hübner o di Spodoptera littoralis (Boisd.) è
+stato osservato nel luogo di produzione
+dall’inizio dell’ultimo ciclo vegetativo completo, oppure
+b) che i vegetali sono stati sottoposti a idoneo
+trattamento atto a proteggerli contro tali
+organismi.
 
 916.20
 
@@ -5863,33 +5923,19 @@ Protezione dei vegetali
 
 Merci
 
+21.1 Vegetali di Dendranthema (DC) Des
+Moul. destinati alla piantagione, ad
+eccezione delle sementi
+
+21.2 Vegetali di Dianthus L., destinati
+alla piantagione, ad eccezione delle
+sementi
+
 Esigenze particolari
 
-19.
-
-Vegetali di Humulus lupulus L. destiConstatazione ufficiale che nessun sintomo di
-nati alla piantagione, ad eccezione delle Verticillium albo-atrum Reinke e Berthold e
-sementi
-Verticillum dahloiae Klebahn è stato osservato
-sul luppolo nel luogo di produzione dall’inizio
-dell’ultimo ciclo vegetativo completo.
-Constatazione ufficiale:
-20. Vegetali di Dendranthema (DC.) Des
-a) che nessun indizio di Heliothis armigera
-Moul., Dianthus L. e Pelargonium
-Hübner o di Spodoptera littoralis (Boisd.) è
-l’Herit. ex Ait., destinati alla piantagiostato osservato nel luogo di produzione
-ne, ad eccezione delle sementi
-dall’inizio dell’ultimo ciclo vegetativo completo, oppure
-b) che i vegetali sono stati sottoposti a idoneo
-trattamento atto a proteggerli contro tali
-organismi.
 Fermi restando i requisiti applicabili ai vegetali
-21.1 Vegetali di Dendranthema (DC) Des
 di cui al punto 20 parte A sezione II allegato 4,
-Moul. destinati alla piantagione, ad
 constatazione ufficiale:
-eccezione delle sementi
 a) che i vegetali sono al massimo della terza
 generazione e provengono da materiali rivelatisi, all’atto di prove virologiche, indenni
 da Chrysanthemum stunt viroid, oppure
@@ -5918,24 +5964,32 @@ ligulicola (Baker, Dimock et Davis) v.
 Arx
 è stato osservato né sulle talee stesse, né
 nel luogo di radicazione.
+Fermi restando i requisiti applicabili ai vegetali
+di cui al punto 20 parte A sezione II allegato 4,
+constatazione ufficiale:
+– che i vegetali provengono in linea diretta da
+piante madri risultate indenni da Erwinia
+chrysanthemi pv.Dianthicola (Hellmers)
+Dickey, Pseudomonas caryophylli
+(Burkholder) Starr et Burkholder e
+Phialophora cinerescens (Wollenw.)
+van Beyma all’atto delle prove ufficialmente
+riconosciute, eseguite almeno una volta nel
+corso degli ultimi due anni,
+– che sui vegetali non è stato osservato alcun
+sintomo degli organismi nocivi di cui sopra.
 
 79
 
 916.20
 
-Merci
-
-21.2 Vegetali di Dianthus L., destinati
-alla piantagione, ad eccezione delle
-sementi
-
 22.
 
 23.
 
-24.
+Merci
 
-80
+Esigenze particolari
 
 Bulbi di Tulipa L. e Narcissus L.,
 ad eccezione di quelli per i quali
@@ -5953,32 +6007,26 @@ alla piantagione, ad eccezione di:
 – sementi,
 – tuberi
 
-Vegetali con radici, piantati o
-destinati alla piantagione, coltivati
-all’aperto
-
-Agricoltura
-
-Esigenze particolari
-
-Fermi restando i requisiti applicabili ai vegetali
-di cui al punto 20 parte A sezione II allegato 4,
-constatazione ufficiale:
-– che i vegetali provengono in linea diretta da
-piante madri risultate indenni da Erwinia
-chrysanthemi pv.Dianthicola (Hellmers)
-Dickey, Pseudomonas caryophylli
-(Burkholder) Starr et Burkholder e
-Phialophora cinerescens (Wollenw.)
-van Beyma all’atto delle prove ufficialmente
-riconosciute, eseguite almeno una volta nel
-corso degli ultimi due anni,
-– che sui vegetali non è stato osservato alcun
-sintomo degli organismi nocivi di cui sopra.
 Constatazione ufficiale che nessun sintomo di
 Ditylenchus dipsace (Kühn) Filipjev è stato
 osservato sui vegetali dall’inizio dell’ultimo
 ciclo vegetativo completo.
+
+24.
+
+Vegetali con radici, piantati o
+destinati alla piantagione, coltivati
+all’aperto
+
+25.
+
+Vegetali di Beta vulgaris L. destinati
+alla piantagione, ad eccezione delle
+sementi
+
+80
+
+Agricoltura
 
 Ferme restando le disposizioni applicabili ai
 vegetali di cui ai punti 20, 21.1 o 21.2 parte A
@@ -6002,25 +6050,6 @@ Globodera pallida (Stone) Behrens, Globodera
 rostochiensis (Wollenweber) Behrens e
 Synchytrium endobioticum (Schilbersky)
 Percival.
-
-916.20
-
-Protezione dei vegetali
-
-Merci
-
-Esigenze particolari
-
-25.
-
-Vegetali di Beta vulgaris L. destinati
-alla piantagione, ad eccezione delle
-sementi
-
-26.
-
-Sementi di Helianthus annuus L.
-
 Constatazione ufficiale:
 a) che i vegetali sono originari di zone notoriamente indenni da Beet leaf curl virus,
 oppure
@@ -6031,6 +6060,19 @@ curl virus è stato osservato nel luogo di
 produzione o nelle immediate vicinanze
 dall’inizio dell’ultimo ciclo vegetativo
 completo.
+
+916.20
+
+Protezione dei vegetali
+
+26.
+
+Merci
+
+Esigenze particolari
+
+Sementi di Helianthus annuus L.
+
 Constatazione ufficiale:
 a) che le sementi sono originarie di zone
 notoriamente indenni da Plasmopara halstedii (Farlow) Berl. et de Toni, oppure
@@ -6063,23 +6105,6 @@ Curl Virus è stato osservato sul luogo di
 produzione e che quest’ultimo è stato sottoposto a idoneo trattamento e a un regime di
 controllo per accertare l’assenza di Bemisia
 tabaci Genn.
-
-26.1 Vegetali di Lycopersicon lycopersicum (L.) Karsten ex Farw., destinati
-alla piantagione, ad eccezione delle
-sementi
-
-81
-
-916.20
-
-27.
-
-Merci
-
-Esigenze particolari
-
-Sementi di Lycopersicon lycopersicum (L.) Karsten ex Farw.
-
 Constatazione ufficiale che le sementi sono
 state ottenute con un metodo adeguato di
 estrazione acida o con un metodo equivalente
@@ -6096,6 +6121,35 @@ prova ufficiale riguardante almeno gli organismi nocivi summenzionati, effettuat
 un campione rappresentativo ed in base a
 metodi idonei, e all’atto di tale prova sono
 risultate indenni da tali organismi nocivi.
+
+26.1 Vegetali di Lycopersicon lycopersicum (L.) Karsten ex Farw., destinati
+alla piantagione, ad eccezione delle
+sementi
+
+27.
+
+Sementi di Lycopersicon lycopersicum (L.) Karsten ex Farw.
+
+81
+
+916.20
+
+Merci
+
+28.1 Sementi di Medicago sativa L.
+
+28.2 Sementi di Medicago sativa L.
+
+29.
+
+82
+
+Sementi di Phaseolus L.
+
+Agricoltura
+
+Esigenze particolari
+
 Constatazione ufficiale:
 a) che nessun sintomo di Ditylenchus dipsaci
 (Kühn) Filipjev è stato osservato nel luogo
@@ -6125,27 +6179,6 @@ semina e vi era stato un solo raccolto
 di sementi precedente, oppure
 – il contenuto di materie inerti, determinato conformemente alle norme applicabili alle sementi soggette alla certificazione, non supera, in peso,
 lo 0,1 %,
-
-28.1 Sementi di Medicago sativa L.
-
-28.2 Sementi di Medicago sativa L.
-
-82
-
-Agricoltura
-
-916.20
-
-Protezione dei vegetali
-
-Merci
-
-29.
-
-Sementi di Phaseolus L.
-
-Esigenze particolari
-
 bb) che nessun sintomo di Clavibacter
 michiganensis ssp. Insidiosus Davis et al.
 è stato osservato nel luogo di produzione
@@ -6162,11 +6195,9 @@ sementi è stato esaminato e, all’atto di tali
 esami, è risultato indenne da Xanthomonas
 campestris pv. phaseoli (Smith) Dye.
 
-83
-
 916.20
 
-Agricoltura
+Protezione dei vegetali
 
 Parte B
 Esigenze particolari per l’introduzione e la commercializzazione
@@ -6175,59 +6206,106 @@ Merce
 
 21.
 
-84
-
 Esigenze particolari
 
 Zona(e) protetta(e)
 
 Vegetali e polline vivo per
 Cantoni di VD,
-l’impollinazione di:
-VS, FR, BE (ad
-eccezione dei
-Chaenomeles Lindl., Crataegus
-distretti di
-L., Cydonia Mill., Eriobotrya
+l’impollinazione di Amelanchier
+VS, FR, BE
+Med., Chaenomeles Lindl.,
+(ad eccezione
+Crataegus L., Cydonia Mill.,
+dei Distretti di
+Eriobotrya Lindl., Malus Mill.,
 Signau e
-Lindl., Malus Mill.,
-Trachselwald),
-Mespilus L., Pyracantha
-TI e GR
-Roem., Pyrus L. e
-Sorbus L. tranne Sorbus intermedia (Ehrh.) Pers.,
-ad eccezione dei frutti e
-delle semenze
+Trachselwald) e
+Mespilus L., Pyracantha Roem.,
+GR
+Pyrus L. e Sorbus L.,
+ad eccezione dei frutti e delle
+semenze,
+a)
+di origine svizzera
 Fermi restando i divieti applicabili, a
-a) di origine svizzera
 seconda dei casi, ai vegetali di cui al
 punto 1 parte B allegato 3, constatazione ufficiale:
-a) che i vegetali sono originari di una
-zona protetta oppure
-b) che i vegetali sono stati ottenuti, o
-sono stati conservati per almeno un
-anno, nel caso siano stati introdotti
-in una «zona tampone», in un
-campo:
-aa) situato in una «zona tampone»
-delimitata ufficialmente e con un
-estensione di almeno 50 km2 , ossia in una zona dove le piante ospiti sono sottoposte ad un
+a) che i vegetali sono originari di zone
+protette per quanto concerne Erwinia amylovora (Burr.) Winsl. et al.
+elencate nella colonna di destra
+oppure
+b) che i vegetali sono stati ottenuti o,
+nel caso di trasferimento in una «zona di sicurezza», conservati per un
+periodo di almeno 7 mesi comprendenti il periodo dal 1° aprile al
+31 ottobre dell’ultimo ciclo completo di vegetazione, in un campo:
+aa) situato ad almeno un chilometro
+dai suoi limiti interni, in una «zona di sicurezza» ufficialmente
+dichiarata e con un’estensione di
+almeno 50 km2, dove le piante
+ospiti sono state sottoposte ad un
 regime di lotta ufficialmente
-approvato e controllato, inteso a
-minimizzare il rischio di diffusione di Erwinia amylovora
-(Burr.) Winsl. et al. a partire dai
-vegetali ivi coltivati,
-bb) ufficialmente approvato, prima
-dell’inizio dell’ultimo ciclo
-vegetativo completo, per la coltura di vegetali alle condizioni
-indicate nel presente punto,
-cc) che, come le altre parti della
-«zona tampone», dall’inizio
-dell’ultimo ciclo vegetativo completo è risultato esente da Erwinia amylovora (Burr.) Winsl. et
-al. all’atto di:
-– ispezioni ufficiali eseguite almeno due volte (una volta in
-luglio/agosto e una volta in
-settembre/otto bre) nel campo
+approvato e controllato stabilito
+al più tardi prima dell’inizio del
+penultimo ciclo completo di
+vegetazione, inteso a minimizzare il rischio di diffusione di
+Erwinia amylovora (Burr.)
+Winsl. et al. a partire dai vegetali
+ivi coltivati. La descrizione dettagliata della cosiddetta «zona di
+sicurezza» è messa a disposizione
+del Servizio fitosanitario federale. Una volta delimitata la «zona
+di sicurezza», saranno eseguite
+ispezioni ufficiali almeno una
+volta dall’inizio dell’ultimo ciclo
+completo di vegetazione, al momento più opportuno, nella zona
+che non comprende il campo e la
+zona circostante avente un raggio
+
+83
+
+916.20
+
+Merce
+
+b) di origine estera
+
+84
+
+Agricoltura
+
+Esigenze particolari
+
+di 500 metri, e tutte le piante ospiti con sintomi di
+Erwinia amylovora (Burr.)
+Winsl. et al. devono essere
+immediatamente rimosse. I risultati di tali ispezioni saranno trasmessi ogni anno al Servizio fitosanitario federale,
+bb) ufficialmente approvato, come
+la «zona di sicurezza», prima
+dell’inizio del penultimo ciclo
+completo di vegetazione, per la
+coltura di vegetali, conformemente alle condizioni indicate nel
+presente punto, e
+cc) che, come la zona circostante
+per un raggio di almeno 500 metri, dall’inizio dell’ultimo ciclo
+completo di vegetazione è risultato indenne da Erwinia amylovora
+(Burr) Winsl. et al. all’atto di ispezioni ufficiali eseguite almeno:
+– due volte nel campo, al momento più opportuno, ossia
+una volta da giugno ad agosto
+ed una volta da agosto ad ottobre;
+e
+– una volta nella zona circostante descritta, al momento più
+opportuno, ossia fra agosto ed
+ottobre,
+e
+dd) di cui i vegetali sono stati sottoposti a prove ufficiali per
+l’individuazione di infezioni latenti secondo un metodo di laboratorio adeguato su campioni ufficialmente prelevati nel periodo
+più opportuno.
+Fermi restando i divieti applicabili, a
+seconda dei casi, ai vegetali di cui ai
+punti 9, 9.1, 9.2 e 18 parte A allegato 3
+e al punto 1 parte B allegato 3,
+
+Zona(e) protetta(e)
 
 916.20
 
@@ -6239,62 +6317,85 @@ Esigenze particolari
 
 Zona(e) protetta(e)
 
-e nella zona circostante avente
-un raggio di almeno 250 m e
-– sopralluoghi ufficiali effettuati
-almeno una volta nel periodo
-da luglio ad ottobre nella zona
-circostante avente un raggio di
-almeno 1 km, in luoghi adeguati e in particolare dove sono presenti vegetali che possono fungere da indicatori, e
-– prove ufficiali eseguite secondo metodi di laboratorio su
-campioni ufficialmente prelevati, dopo l’inizio dell’ultimo
-ciclo vegetativo completo, da
-vegetali che hanno presentato
-sintomi di Erwinia amylovora
-(Burr.) Winsl. et al. nel campo
-o in altre parti della «zona
-tampone» e
-dd) dal quale, come dalle altri parti
-della «zona tampone», non sono
-state rimosse, senza preventiva
-indagine o approvazione ufficiale, piante ospiti con sintomi di
-Erwinia amylovora (Burr.)
-Winsl. et al
-b) di origine estera
-Fermi restando i divieti applicabili, a
-seconda dei casi, ai vegetali di cui ai
-punti 9 e 18 parte A allegato 3 e
-al punto 1 parte B allegato 3.
-– Stati membri dell’Unione Constatazione ufficiale:
-europea
+– Paesi membri della Comu- constatazione ufficiale:
+nità europea
 – che i vegetali sono originari di una
 zona protetta per quanto concerne
 Erwinia amylovora (Burr.) Winsl. et
-al. oppure
-– che i vegetali sono stati ottenuti, o
-sono stati conservati per almeno un
-anno, in caso di trasferimento, in un
-campo situato in una zona sottoposta
-a un regime di lotta ufficialmente
-approvato e controllato,
-inteso a minimizzare il rischio di
-diffusione di Erwinia amylovora
-(Burr.) Winsl. et al., a partire dalla
-quale tali vegetali possono essere
-introdotti nelle zone protette degli
-Stati membri;
-– altri Paesi
-Paesi ufficialmente riconoscuti esenti
-da Erwinia amylovora (Burr.) Winsl. et
 al.
+oppure
+– che i vegetali sono stati ottenuti o,
+nel caso di trasferimento, conservati
+per un periodo di almeno 7 mesi
+comprendenti il periodo dal 1° aprile
+al 31 ottobre dell’ultimo ciclo completo di vegetazione, in un campo
+situato ad almeno un chilometro dai
+suoi limiti interni, in una “zona tampone” ufficialmente dichiarata e con
+un’estensione di almeno 50 km2,
+dove le piante ospiti sono state sottoposte da una data opportuna ad un
+regime di lotta ufficialmente approvato e controllato con lo scopo di
+minimizzare il rischio di diffusione
+di Erwinia amylovora (Burr.) Winsl.
+et al. dai vegetali ivi coltivati e da
+dove i vegetali sono autorizzati ad
+essere introdotti nelle zone protette
+per ciò che concerne Erwinia amylovora (Burr.) Winsl. et al. da Paesi
+membri della Comunità europea;
+– altri Paesi
+a) che i vegetali sono originari di Paesi
+riconosciuti dall’UFAG come esenti
+da Erwinia amylovora (Burr.)
+Winsl. et al.
+oppure
+b) che i vegetali sono originari di zone
+indenni da Erwinia amylovora
+(Burr.) Winsl. et al. stabilite in applicazione delle misure fitosanitarie
+pertinenti conformi alle norme internazionali e riconosciute come tali
+dall’UFAG
+...
 
 85
 
 916.20
 
+Merce
+
+21.3 Dal 15 marzo al 30 giugno,
+alveari
+
+86
+
 Agricoltura
 
-Allegato 557
+Esigenze particolari
+
+Zona(e) protetta(e)
+
+Deve essere fornita la prova documen- Cantoni di VD,
+tata che gli alveari:
+VS, FR, BE
+a) sono originari di Paesi riconosciuti (ad eccezione
+dall’UFAG come indenni da Erwi- dei Distretti di
+nia amylovora (Burr.) Winsl. et al., Signau e
+Trachselwald)
+oppure
+e GR
+b) sono originari di una zona ufficialmente dichiarata zona protetta per
+ciò che concerne Erwinia amylovora
+(Burr.) Winsl. et al. in un Paese
+membro della Comunità europea,
+oppure
+c) sono originari delle zone protette
+elencate nella colonna di destra,
+oppure
+d) sono stati sottoposti ad un’adeguata
+misura di quarantena prima del trasporto.
+
+916.20
+
+Protezione dei vegetali
+
+Allegato 558
 (art. 5, 9, 17, 23, 24 e 40)
 
 Parte A
@@ -6311,11 +6412,8 @@ Vegetali e prodotti vegetali
 
 1.1
 
-Vegetali destinati alla piantagione, ad eccezione delle sementi, dei generi
-Chaenomeles Lindl.,Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Prunus L., ad eccezione di Prunus laurocerasus L. e
-Prunus lusitanica L., Pyracantha Roem., Pyrus L. e Sorbus L. ad eccezione
-di Sorbus intermedia (Ehrh.) Pers..
+Vegetali destinati alla piantagione, ad eccezione delle sementi, di Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya
+Lindl., Malus Mill., Mespilus L., Prunus L., ad eccezione di Prunus laurocerasus L. e Prunus lusitanica L., Pyracantha Roem., Pyrus L. e Sorbus L.
 
 1.2
 
@@ -6345,9 +6443,7 @@ Codice NC
 4401.22
 ex 4401.30
 
-57
-
-86
+58
 
 Designazione delle merci
 
@@ -6358,12 +6454,14 @@ Avanzi e cascami di legno, non agglomerati in forma di ceppi,
 mattonelle, palline o in forme simili
 
 Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), giusta i n. II
-dell’e O del 16 giu. 2003 (RU 2003 1858) e del 16 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1435).
+delle O del 16 giu. 2003 (RU 2003 1858), del 16 giu. 2003 (RU 2004 1435) e giusta il n. I
+cpv. 1 dell'O del DFE del 20 apr. 2004 (RU 2004 2201).
+
+87
 
 916.20
 
-Protezione dei vegetali
+Agricoltura
 
 4403.99
 
@@ -6432,11 +6530,12 @@ alla piantagione.
 Bulbi e rizomi bulbosi di Camassia Lindl., Chionodoxa Boiss., Crocus
 flavus Weston «Golden Yellow», Galanthus L., Galtonia candicans (Baker)
 Decne, Gladiolus Tourn. ex L., quali Gladiolus callianthus Marais, Gladiolus colvillei Sweet, Gladiolus nanus hort., Gladiolus ramosus hort. et Gladiolus tubergenii hort., Hyacinthus L., Iris L., Ismene Herbert, Muscari
-87
+
+88
+
+Protezione dei vegetali
 
 916.20
-
-Agricoltura
 
 Miller, Narcissus L., Ornithogalum L., Puschkinia Adams, Scilla L., Tigridia Juss et Tulipa L. destinati alla piantagione prodotti da produttori la cui
 produzione e vendita è autorizzata nei confronti di persone che si occupano
@@ -6444,12 +6543,6 @@ professionalmente della produzione di vegetali diversi dai vegetali, prodotti
 vegetali e altre voci preparate e pronte per la vendita al consumatore finale e
 per cui è garantito che la relativa produzione è chiaramente separata da
 quella degli altri prodotti.
-
-88
-
-Protezione dei vegetali
-
-916.20
 
 Sezione II
 Merci potenzialmente portatrici di organismi nocivi particolarmente
@@ -6464,17 +6557,15 @@ Vegetali, prodotti vegetali e altre voci
 
 1.3
 
-Vegetali, ad eccezione dei frutti e delle sementi, di Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L.,
-Pyracantha Roem., Pyrus L. e Sorbus L. esclusa la specie Sorbus intermedia
-(Ehrh.) Pers..
+Vegetali, ad eccezione dei frutti e delle sementi, di Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
+Mill., Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.
 
 1.4
 
-Polline vivo per l’impollinazione di Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L. e Sorbus L. esclusa la specie Sorbus intermedia (Ehrh.)
-Pers..
+Polline vivo per l’impollinazione di Amelanchier Med., Chaenomeles Lindl.,
+Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L.,
+Pyracantha Roem., Pyrus L. e Sorbus L.
 
 89
 
@@ -6684,8 +6775,6 @@ Codice NC
 
 7.
 
-8.
-
 Designazione delle merci
 
 a)
@@ -6700,19 +6789,12 @@ Terra e terreno di coltura aderente o associato ai vegetali, costituito
 interamente o parzialmente dai materiali indicati alla lettera a) oppure
 costituito interamente o parzialmente di sostanze solide inorganiche
 destinate a mantenere la vitalità dei vegetali, originari:
-–
+– della Turchia,
+– della Bielorussia, della Georgia, della Moldavia, della Russia e
+dell’Ucraina,
+– di Paesi extraeuropei ad eccezione dell’Algeria, dell’Egitto, di Israele, della Libia del Marocco e della Tunisia.
 
-di Cipro, di Malta e della Turchia,
-
-–
-
-della Bielorussia, dell’Estonia, della Georgia, della Lettonia,
-della Lituania, della Moldavia, della Russia e dell’Ucraina,
-
-–
-
-di Paesi extraeuropei ad eccezione dell’Algeria, dell’Egitto, di
-Israele, della Libia del Marocco e della Tunisia.
+8.
 
 Semi dei generi Triticum, Secale et X Triticosecale originari dell’Afghanistan, del Sudafrica, dell’India, dell’Irak, del Messico, del Nepal, del Pakistan e degli Stati Uniti d’America.
 
@@ -6722,17 +6804,14 @@ pericolosi per talune zone protette
 Fatte salve le disposizioni applicabili alle merci di cui alla sezione I.
 3.
 
-Polline vivo per l’impollinazione di Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L. e Sorbus L. escluse le specie Sorbus intermedia (Ehrh.)
-Pers..
+Polline vivo per l’impollinazione di Amelanchier Med., Chaenomeles Lindl.,
+Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L.,
+Pyracantha Roem., Pyrus L. e Sorbus L.
 
 4.
 
-Parti di vegetali, esclusi i frutti e le sementi di Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L.,
-Pyracantha Roem., Pyrus L. e Sorbus L. esclusa la specie Sorbus intermedia
-(Ehrh.) Pers..
+Parti di vegetali, esclusi i frutti e le sementi di Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
+Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L.
 
 93
 
@@ -6740,30 +6819,143 @@ Pyracantha Roem., Pyrus L. e Sorbus L. esclusa la specie Sorbus intermedia
 
 Agricoltura
 
-Allegato 658
+Allegato 659
 (art. 8)
 
 Certificato fitosanitario (modello)
-Il certificato esiste soltanto nella versione tedesca (vedi AS 2003 1877).
+(conformemente alla convenzione internazionale per la protezione dei vegetali,
+FAO, 1951)
+1 Nome e indirizzo dell’esportatore
 
-58
+2 Certificato fitosanitario
+N.
 
-94
+3 Nome e indirizzo dichiarati del destinatario
 
-Nuovo testo giusta il n. II dell’O del 16 giu. 2003 (RU 2003 1858).
+4 Servizio per la protezione dei vegetali di
+alla(e) Organizzazione(i) della protezione dei
+vegetali di
+5 Luogo d’origine
 
-Protezione dei vegetali
+6 Mezzo di trasporto dichiarato
+7 Punto d’entrata dichiarato
+8 Marchi di riconoscimento; numero e natura dei colli; denominazione
+del prodotto; designazione botanica dei vegetali
 
-916.20
-Allegato 759
-(art. 8)
+9 Quantità dichiarata
 
-Certificato fitosanitario di riesportazione (modello)
-Il certificato esiste soltanto nella versione tedesca (vedi AS 2003 1878).
+10 Si certifica che i vegetali o prodotti vegetali sopra descritti:
+– sono stati ispezionati secondo procedure appropriate, e
+– sono considerati esenti da organismi nocivi contemplati dalla regolamentazione fitosanitaria e
+praticamente indenni da altri organismi nocivi pericolosi, e
+– sono giudicati conformi alla regolamentazione fitosanitaria vigente nel Paese importatore
+11 Dichiarazione supplementare
+
+TRATTAMENTO DI DISINFESTAZIONE
+E/O DISINFEZIONE
+
+18 Luogo del rilascio
+
+12 Trattamento
+13 Prodotto chimico
+(sostanza attiva)
+
+14 Durata e temperatura
+
+15 Concentrazione
+
+16 Data
+
+Data
+Nome e firma
+dell’agente autorizzato
+
+Timbro
+dell’Organizzazione
+
+17 Informazioni supplementari
 
 59
 
-Nuovo testo giusta il n. II dell’O del 16 giu. 2003 (RU 2003 1858).
+94
+
+Nuovo testo giusta il n. I cpv. 2 dell'O del DFE del 20 apr. 2004 (RU 2004 2201).
+
+916.20
+
+Protezione dei vegetali
+
+Allegato 760
+(art. 8)
+
+Certificato fitosanitario di riesportazione (modello)
+(conformemente alla convenzione internazionale per la protezione dei vegetali,
+FAO, 1951)
+2 Certificato fitosanitario di riesportazione
+
+1 Nome e indirizzo dell’esportatore
+
+N.
+3 Nome e indirizzo dichiarati del destinatario
+
+4 Servizio per la protezione dei vegetali di
+alla(e) Organizzazione(i) della protezione dei
+vegetali di
+5 Luogo d’origine
+
+6 Mezzo di trasporto dichiarato
+7 Punto d’entrata dichiarato
+8 Marchi di riconoscimento; numero e natura dei colli; denominazione
+del prodotto; designazione botanica dei vegetali
+
+9 Quantità dichiarata
+
+10 Si certifica
+– che i vegetali o prodotti vegetali sopra descritti sono stati importati in
+(Paese di riesportazione)
+in provenienza da (Paese d’origine) e hanno formato oggetto del certificato fitosanitario n.
+(*)di cui si allega
+ l’originale
+ la copia certificata conforme
+– (*) che sono
+ imballati
+ reimballati  nell’imballaggio d’origine
+ in nuovi imballaggi,
+– (*) che, in base  al certificato fitosanitario originale e  a un’ispezione supplementare,
+la partita è giudicata conforme alla regolamentazione fitosanitaria
+vigente nel Paese importatore, e
+– che durante il deposito in
+(Paese di riesportazione) essa non è stata
+esposta a rischi di contaminazione o d’infezione
+(*)Segnare ciò che fa al caso
+11 Dichiarazione supplementare
+TRATTAMENTO DI DISINFESTAZIONE
+E/O DI DISINFEZIONE
+12 Trattamento
+
+18 Luogo del rilascio
+
+13 Prodotto chimico
+(sostanza attiva)
+
+14 Durata e temperatura
+
+Data
+Nome e firma
+dell’agente autorizzato
+
+15 Concentrazione
+
+16 Data
+
+Timbro
+dell’Organizzazione
+
+17 Informazioni supplementari
+
+60
+
+Nuovo testo giusta n. I cpv. 2 dell'O del DFE del 20 apr. 2004 (RU 2004 2201).
 
 95
 
@@ -6771,7 +6963,7 @@ Nuovo testo giusta il n. II dell’O del 16 giu. 2003 (RU 2003 1858).
 
 Agricoltura
 
-Allegato 860
+Allegato 861
 (art. 10, 17, 21, 22 e 40)
 
 Passaporto delle piante
@@ -6799,11 +6991,11 @@ caso, il numero del produttore o dell’importatore originariamente registrato
 10. Per le merci provenienti da Paesi non membri della Comunità europea, il
 nome del Paese d’origine o del Paese di provenienza
 
-60
+61
 
 96
 
-Nuovo testo giusta in n. II cpv. 1 dell'O del 16 giu. 2003, in vigore dal 1° apr. 2004
+Nuovo testo giusta in n. II cpv. 1 dell’O del 16 giu. 2003, in vigore dal 1° apr. 2004
 (RU 2004 1435).
 
 916.20
