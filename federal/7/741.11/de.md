@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verkehrsregelnverordnung
 741.11
 
 (VRV)1
-vom 13. November 1962 (Stand am 27. Juli 2004)
+vom 13. November 1962 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 55 Absatz 7 Buchstabe a, 57 und 106 Absatz 1
@@ -2021,7 +2021,8 @@ einen Kinderwagen, mitführen. Sie vermeiden ein häufiges Wechseln der Strassen
 an unübersichtlichen und engen Stellen, an Strassenverzweigungen sowie bei Nacht
 und schlechter Witterung.
 2bis Für Tätigkeiten, namentlich Spiele, die auf einer begrenzten Fläche stattfinden,
-darf die für die Fussgänger bestimmte Verkehrsfläche und auf verkehrsarmen Nebenstrassen (z. B. in Wohnquartieren) der gesamte Bereich der Fahrbahn benützt
+darf die für die Fussgänger bestimmte Verkehrsfläche und auf verkehrsarmen
+Nebenstrassen (z. B. in Wohnquartieren) der gesamte Bereich der Fahrbahn benützt
 werden, sofern die übrigen Verkehrsteilnehmer dadurch weder behindert noch
 gefährdet werden.145
 3 Fussgänger dürfen bei Haltestellen von Strassenbahnen ohne Insel das Trottoir erst
@@ -2178,9 +2179,11 @@ Art. 50a155
 
 Verwendung als Verkehrsmittel
 
-1 Für die Benützer von fahrzeugähnlichen Geräten gelten die für Fussgänger an-
+1 Für
 
-wendbaren Verkehrsregeln.
+die Benützer von fahrzeugähnlichen Geräten gelten die für Fussgänger
+anwendbaren Verkehrsregeln.
+
 2 Die Benützer von fahrzeugähnlichen Geräten müssen die Geschwindigkeit und die
 
 Fahrweise stets den Umständen und den Besonderheiten des Geräts anpassen. Insbesondere müssen sie auf Fussgänger Rücksicht nehmen und diesen den Vortritt
@@ -3927,16 +3930,18 @@ c.
 Fahrzeuge, die einen Sattelanhänger mit einem zum Wohnen dienenden
 Aufbau mitführen;
 
-d.297 Fahrten der Feuerwehr, des Zivilschutzes, der Sanität, der Polizei, des Militärs und der Schweizerischen Post sowie Fahrten zur Hilfeleistung bei
-Katastrophen;
+d.297 Fahrten der Feuerwehr, des Zivilschutzes, der Sanität, der Polizei und des
+Militärs sowie Fahrten zur Hilfeleistung bei Katastrophen;
 e.298 Gewerbliche Traktoren, Motorkarren und Arbeitskarren sowie deren Anhänger, sofern die Fahrzeuge während den Verbotszeiten ausschliesslich für
-landwirtschaftliche Fahrten verwendet werden (Art. 86 ff.).299
+landwirtschaftliche Fahrten verwendet werden (Art. 86 ff.);299
+f.300 Fahrten der Schweizerischen Post im Rahmen der Universaldienstverpflichtung (Art. 2 des Postgesetzes vom 30. April 1997301, PG); bei solchen Fahrten kann ein Viertel des Ladevolumens mit Transportgütern aus dem Bereich
+der Wettbewerbsdienste (Art. 9 PG) aufgefüllt werden.
 5 Zulässig sind ferner Fahrten zur Hilfeleistung bei Unfällen, Fahrzeugpannen und
 
 Betriebsstörungen, namentlich in öffentlichen Transportunternehmungen und im
 Flugverkehr. Überschreiten die Fahrten den Lokalverkehr, so ist die Bestätigung des
 nächsten Polizeipostens mitzuführen.
-6 ...300
+6 ...302
 7 Wer in der Verbotszeit fahren darf, hat jede vermeidbare Ruhestörung zu unterlas-
 
 sen, z.B. unnötige Fahrmanöver.
@@ -3950,10 +3955,7 @@ am Sonntag oder zur Nachtzeit dringend ist und weder durch organisatorische Mass
 2 Der Standortkanton oder der Kanton, wo die bewilligungspflichtige Fahrt beginnt,
 
 erteilt die Ausnahmebewilligung mit Gültigkeit für die ganze Schweiz. Die Zuständigkeit des Standortkantons entfällt, wenn sein Gebiet nicht berührt wird. Für Fahrzeuge des Bundes ist das ASTRA zuständig; es kann auch über Gesuche aus dem
-Ausland entscheiden.301
-3 Unter den Bedingungen von Absatz 1 werden Nachtfahrbewilligungen erteilt:
-
-a.
+Ausland entscheiden.303
 
 297
 298
@@ -3961,28 +3963,35 @@ a.
 300
 301
 302
+303
 
 56
 
-zur Beförderung von Lebensmitteln (Art. 3 des BG vom 9. Okt. 1992302 über
-Lebensmittel und Gebrauchsgegenstände, LMG), die nicht tiefgekühlt, ultrahocherhitzt oder sterilisiert sind (Art. 11 und 13 der Lebensmittelverordnung
-
-Fassung gemäss Ziff. II 44 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5055).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5055).
+SR 783.0
 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
 Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
 technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-SR 817.0
 
 Verkehrsregelnverordnung
 
 741.11
 
-vom 1. März 1995303, LMV) und deren Verbrauchsfrist (Art. 25 und 26
+3 Unter den Bedingungen von Absatz 1 werden Nachtfahrbewilligungen erteilt:
+
+a.
+
+zur Beförderung von Lebensmitteln (Art. 3 des BG vom 9. Okt. 1992304 über
+Lebensmittel und Gebrauchsgegenstände, LMG), die nicht tiefgekühlt, ultrahocherhitzt oder sterilisiert sind (Art. 11 und 13 der Lebensmittelverordnung
+vom 1. März 1995305, LMV) und deren Verbrauchsfrist (Art. 25 und 26
 LMV) höchstens 30 Tage beträgt;
+
 b.
 
 zum Transport von Schlachttieren und Sportpferden;
@@ -3995,11 +4004,9 @@ d.
 
 zur Beförderung von Zirkus-, Schausteller-, Marktfahrer-, Orchester-, Theatermaterial und dergleichen;
 
-e.
-
-zur Beförderung von Tageszeitungen mit redaktionellem Inhalt und von
-Postsendungen im Rahmen der gesetzlichen Leistungspflicht sowie zu Fahrten für aktuelle Fernsehreportagen;
-
+e.306 zur Beförderung von Tageszeitungen mit redaktionellem Inhalt und von
+Postsendungen im Auftrag und im Rahmen der Universaldienstverpflichtung
+der Schweizerischen Post (Art. 2 PG307) sowie zu Fahrten für aktuelle Fernsehreportagen;
 f.
 
 für Fahrten beim Bau und Unterhalt von Strassen und Gleisanlagen sowie
@@ -4007,14 +4014,14 @@ von Werkleitungen (z.B. Strom-, Wasser-, Telekomleitungen);
 
 g.
 
-zur Verschiebung von verkehrsstörenden Ausnahmefahrzeugen und Ausnahmetransporten.304
+zur Verschiebung von verkehrsstörenden Ausnahmefahrzeugen und Ausnahmetransporten.308
 
 4 Bewilligungen für Sonntagsfahrten dürfen bei Vorliegen triftiger Gründe in den
 
 Fällen gemäss Absatz 3 erteilt werden und ferner für dringliche Fahrten bei Veranstaltungen, namentlich zum Transport von Lebensmitteln und Getränken. Sofern
 zwei aufeinanderfolgende Tage unter das Sonntagsfahrverbot fallen (Art. 91 Abs. 1),
 kann für den zweiten Tag eine Bewilligung zur Beförderung von Lebensmitteln
-(Abs. 3 Bst. a) erteilt werden.305
+(Abs. 3 Bst. a) erteilt werden.309
 5 Zu
 
 weiteren Fahrten dürfen Ausnahmebewilligungen nur mit Zustimmung des
@@ -4026,8 +4033,34 @@ Fahrt von sich aus gestatten unter Mitteilung an das ASTRA.
 falls für eine kurze Leerfahrt.
 7 Bei jedem bewilligten Transport kann ein Viertel des Ladevolumens mit andern
 
-Waren aufgefüllt werden.306
+Waren aufgefüllt werden.310
+
+304
+305
+306
+307
+308
+309
+310
+
+SR 817.0
+SR 817.02
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5055).
+SR 783.0
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+
+57
+
+741.11
 Art. 93
+
+Strassenverkehr
 
 Verfahren
 
@@ -4036,31 +4069,13 @@ Verfahren
 dürfen Einzelbewilligungen für eine oder mehrere bestimmte Fahrten und
 Dauerbewilligungen für beliebig häufige Fahrten erteilt werden. Die Dauerbewilligungen sind auf höchstens zwölf Monate zu befristen; bei unveränderten Verhältnissen darf die Gültigkeitsdauer dreimal verlängert werden. Von den Einzelbewilligungen für mehrere Fahrten und von den neu ausgestellten Dauerbewilligungen ist dem
 ASTRA und, bei interkantonalen Fahrten, auch den berührten Kantonen eine Kopie
-zuzustellen.307
-
-303
-304
-
-SR 817.02
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-305 Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-306 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-307 Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
-
-57
-
-741.11
-
-Strassenverkehr
+zuzustellen.311
 
 2 In der Bewilligung sind anzugeben: Art des Ladegutes, Lade- und Bestimmungsort,
 
 Fahrstrecke und Zeit der Fahrt; es ist das Formular «Sonderbewilligung» (Art. 150
-Abs. 2 Bst. f der V vom 27. Okt. 1976308 über die Zulassung von Personen und
-Fahrzeugen zum Strassenverkehr VZV) zu verwenden.309 310
+Abs. 2 Bst. f der V vom 27. Okt. 1976312 über die Zulassung von Personen und
+Fahrzeugen zum Strassenverkehr VZV) zu verwenden.313 314
 3 Wird die Bewilligung verweigert, so kann gegen den letztinstanzlichen kantonalen
 
 Entscheid innert 30 Tagen Beschwerde an das UVEK erhoben werden. Wird die
@@ -4091,7 +4106,24 @@ Zeit.
 Motorrädern, Geschicklichkeits-Wettfahrten im Gelände, Rennen mit besonderen
 Fahrzeugen von höchstens 100 ccm Zylinderinhalt (wie sogenannte Karts) und
 Autoslaloms. Der Bundesrat behält sich vor, weitere Ausnahmen zuzulassen.
+
+311
+312
+313
+
+Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
+SR 741.51
+Fassung des zweiten Halbsatzes gemäss Ziff. I der V vom 15. Nov. 2000,
+in Kraft seit 1. Jan. 2001 (AS 2000 2883).
+314 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+
+58
+
+Verkehrsregelnverordnung
+
 Art. 95
+
+741.11
 
 Bewilligungen
 
@@ -4106,20 +4138,6 @@ die ungefähre Zahl der Teilnehmer.*
 wenn eine Belästigung durch übermässigen oder langandauernden Lärm zu befürchten ist. Für Veranstaltungen auf Pisten ist sie ferner zu versagen, wenn der nicht
 bewilligungspflichtige Betrieb der Piste den Zielen der Verkehrserziehung und
 Lärmbekämpfung zuwiderläuft.
-308
-309
-
-SR 741.51
-Fassung des zweiten Halbsatzes gemäss Ziff. I der V vom 15. Nov. 2000,
-in Kraft seit 1. Jan. 2001 (AS 2000 2883).
-310 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-
-58
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Schnitzelfahrten,
 
 Orientierungsfahrten u. dgl. werden nur bewilligt, wenn die
@@ -4148,42 +4166,39 @@ Weisungen; Ausnahmen
 
 1 Das UVEK kann für die Durchführung dieser Verordnung technische Einzelheiten
 regeln und Weisungen erlassen. In besonderen Fällen kann das ASTRA Ausnahmen
-von einzelnen Bestimmungen, namentlich für die Verwendung der Fahrzeuge, gestatten.311 312
+von einzelnen Bestimmungen, namentlich für die Verwendung der Fahrzeuge, gestatten.315 316
 2 Sondervorschriften für den militärischen Strassenverkehr bleiben vorbehalten.
 
-Art. 98313
-
-Übergangsbestimmung zur Änderung vom 15. Mai 2002
-
-Bereits in Verkehr stehende Fahrzeuge, welche der vor dem 1. August 2002 geltenden Fahrraddefinition nach Artikel 24 Absatz 1 VTS314 entsprechen und alle technischen Anforderungen an Fahrräder erfüllen, dürfen noch bis zum 31. Dezember 2003
-wie Fahrräder verwendet werden, sofern sie eine Fahrradvignette tragen.
-
-311
+315
 
 Fassung des zweiten Satzes gemäss Anhang Ziff. 6 der Organisationsverordnung vom
 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (SR 172.217.1).
-312 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-313 Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss
-Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
-314 SR 741.41
+316 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
 
 59
 
 741.11
-Art. 99
+Art. 98317
 
 Strassenverkehr
+
+Übergangsbestimmung zur Änderung vom 15. Mai 2002
+
+Bereits in Verkehr stehende Fahrzeuge, welche der vor dem 1. August 2002 geltenden Fahrraddefinition nach Artikel 24 Absatz 1 VTS318 entsprechen und alle technischen Anforderungen an Fahrräder erfüllen, dürfen noch bis zum 31. Dezember 2003
+wie Fahrräder verwendet werden, sofern sie eine Fahrradvignette tragen.
+Art. 99
 
 Inkrafttreten, Aufhebung bisherigen Rechts
 (Art. 107 Abs. 1 und 3 SVG)
 
 1 Diese Verordnung tritt am 1. Januar 1963 in Kraft.
 2 Am gleichen Tage treten die noch nicht in Geltung stehenden Bestimmungen des
-SVG und das Bundesgesetz vom 23. Juni 1961315 betreffend Änderung des Bundesgesetzes über den Strassenverkehr in Kraft. Artikel 12 des SVG ist jedoch auf
+
+SVG und das Bundesgesetz vom 23. Juni 1961319 betreffend Änderung des Bundesgesetzes über den Strassenverkehr in Kraft. Artikel 12 des SVG ist jedoch auf
 Motorfahrzeuge und Anhänger erst anwendbar, wenn der Bundesrat die erforderlichen Ausführungsvorschriften erlässt.
-3 Aufgehoben sind das Bundesgesetz vom 15. März 1932316 über den Motorfahrzeug- und Fahrradverkehr sowie alle Verkehrsregeln des bisherigen Rechts, ferner
-der Bundesratsbeschluss vom 14. Februar 1939317 über die zum Transport von
+3 Aufgehoben sind das Bundesgesetz vom 15. März 1932320 über den Motorfahrzeug- und Fahrradverkehr sowie alle Verkehrsregeln des bisherigen Rechts, ferner
+der Bundesratsbeschluss vom 14. Februar 1939321 über die zum Transport von
 lebenden Tieren verwendeten Motorfahrzeuge.
 4 Die Verordnungen und Beschlüsse, die der Bundesrat in Ausführung des Bundes-
 
@@ -4191,13 +4206,35 @@ gesetzes vom 15. März 1932 über den Motorfahrzeug- und Fahrradverkehr erlassen
 hat, bleiben, mit Ausnahme der darin enthaltenen Verkehrsregeln, bis auf weiteres in
 Kraft, soweit sie dem SVG oder dessen Ausführungsvorschriften nicht widersprechen. Das UVEK stellt eine Liste der noch in Kraft bleibenden Bestimmungen auf.
 
-Schlussbestimmungen der Änderung vom 25. Januar 1989318
+Schlussbestimmungen der Änderung vom 25. Januar 1989322
 Zu Art. 3b Abs. 3
 Die Helmtrag-Pflicht für die Führer von Motorfahrrädern gilt ab 1. Januar 1990.
 Zu Art. 41 Abs. 1 und 1bis
 Artikel 41 Absätze 1 und 1bis gilt ab 1. Juli 1989.
 
-Schlussbestimmungen der Änderung vom 22. Dezember 1993319
+317
+318
+319
+320
+321
+322
+
+60
+
+Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss
+Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
+SR 741.41
+AS 1962 1362 (SVG 33 Abs. 1 und 2, 49 Abs. 2)
+[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3,
+1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6]
+[BS 9 360]
+AS 1989 410
+
+Verkehrsregelnverordnung
+
+741.11
+
+Schlussbestimmungen der Änderung vom 22. Dezember 1993323
 1 Für die vor dem 1. Juli 1994 immatrikulierten Motorwagen mit Selbstzündungs-
 
 motor (ausgenommen Arbeitsmotorwagen und landwirtschaftliche Motorwagen) hat
@@ -4208,32 +4245,18 @@ die erste Abgaswartung durchführen zu lassen.
 schaftlichen Motorwagen mit Selbstzündungsmotoren hat der Halter bis zum 1. Juli
 1995 ein Abgas-Wartungsdokument zu beschaffen und die erste Abgaswartung
 durchführen zu lassen.
-315
-316
-
-AS 1962 1362 (SVG 33 Abs. 1 und 2, 49 Abs. 2)
-[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3,
-1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6]
-317 [BS 9 360]
-318 AS 1989 410
-319 AS 1994 167
-
-60
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Für Fahrzeuge, die von der Typenprüfung befreit sind und vor dem 1. März 1995
 
 durch Einzelprüfung zum Verkehr zugelassen werden, kann die Rauchmessung nach
-bisherigem Anhang 3 der Verordnung vom 27. August 1969320 über Bau und Ausrüstung der Strassenfahrzeuge erfolgen.
+bisherigem Anhang 3 der Verordnung vom 27. August 1969324 über Bau und Ausrüstung der Strassenfahrzeuge erfolgen.
 4 An Fahrzeugen, die zwischen dem 1. Juli 1994 und dem 28. Februar 1995 erstmals
 
 in Verkehr gesetzt werden, kann bei der Abgas-Nachkontrolle vor der ersten Inverkehrsetzung auf eine Rauchmessung verzichtet werden.
 
-320
+323
+324
 
+AS 1994 167
 [AS 1969 821, 1972 1577 1748, 1975 541 Ziff. II 2, 1976 2611, 1979 1922,
 1981 572 Art. 72 Ziff. 3, 1982 495 531 Ziff. II, 1983 627 Art. 88 Ziff. 1, 1984 1338,
 1985 608, 1986 1833, 1989 410 Ziff. II 2 1195, 1991 78 Ziff. III, 1992 536,
@@ -4246,9 +4269,9 @@ Siehe heute die V vom 19. Juni 1995 über die technischen Anforderungen an Stras
 
 Strassenverkehr
 
-Anhang I321
+Anhang I325
 
-321
+325
 
 62
 
@@ -4258,9 +4281,9 @@ Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
 
 Verkehrsregelnverordnung
 
-Anhang II322
+Anhang II326
 
-322
+326
 
 Aufgehoben durch Art. 72 Ziff. 2 der Tierschutzverordnung vom 27. Mai 1981
 (SR 455.1).
