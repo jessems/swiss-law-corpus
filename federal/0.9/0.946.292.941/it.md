@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Repubblica di Cuba
 Concluso il 30 marzo 1954
 Data dell’entrata in vigore: 14 aprile 1954
 
-(Stato 7 agosto 2001)
+(Stato 1° ottobre 2002)
 
 Il Governo della Confederazione Svizzera
 e il Governo della Repubblica di Cuba,
@@ -45,7 +45,8 @@ incondizionatamente concesso per le merci originarie dell’altra Alta Parte Con
 
 RU 1954 421
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
+della presente Raccolta.
 
 1
 
@@ -108,11 +109,9 @@ Alte Parti Contraenti e lo scambio degli strumenti di ratificazione sarà fatto
 all’Avana.
 3. Soltanto il fatto che una delle Alte Parti Contraenti non osserva più le disposizioni del presente Accordo permetterebbe all’altra Alta Parte Contraente di disdirlo,
 mediante preavviso di 90 giorni.
-In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi Governi,
-hanno firmato il presente Accordo e vi hanno apposto i loro sigilli.
+In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi Governi, hanno firmato il presente Accordo e vi hanno apposto i loro sigilli.
 Fatto all’Avana, il 30 marzo 1954, in quattro esemplari originali, dei quali due nella
-lingua francese e due nella lingua spagnuola, entrambi i testi facendo parimente
-fede.
+lingua francese e due nella lingua spagnola, entrambi i testi facendo parimente fede.
 
 Per il Governo
 della Confederazione Svizzera:
@@ -126,8 +125,8 @@ Miguel Angel Campa
 
 3
 
-La validità è stata prorogata fino al 31 dic. 2001 dal Prot. del 6 dic. 2000
-(RU 2001 1828).
+La validità è stata prorogata fino al 31 dic. 2002 dallo Scambio di lettere
+del 19/24 dic. 2001 (RU 2002 3088).
 
 3
 
