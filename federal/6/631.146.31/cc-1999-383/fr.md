@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030601-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 17 juin 2003)
+du 20 septembre 1999 (Etat le 22 juillet 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -223,8 +223,8 @@ du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
 1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
 2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
 (RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135), du
-28 fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194) et du 30 mai 2003
-(RO 2003 1559).
+28 fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194), du 30 mai 2003
+(RO 2003 1559), du 5 juin 2003 (RO 2003 1636) et du 30 juin 2003 (RO 2003 2178).
 
 3
 
@@ -618,7 +618,7 @@ kg brut
 
 8.00
 
-14.50
+13.50
 
 12.50
 
@@ -1049,6 +1049,15 @@ ou de viscose
 pour la fabrication de
 graisses alimentaires
 
+Taux du droit
+Fr. par 100
+kg brut
+
+3.—
+3.—
+
+20.—
+
 auxiliaire pour la production de jambon
 00 18 Graisses de porc (y compris le saindoux) pour usages techniques
 00 19 et graisses de volailles
@@ -1080,22 +1089,33 @@ pour usages techniques
 30 99
 1504.
 Huile de foie de morue
-pour usages vétérinaires
-10 98
-10 99
+pour l’alimentation des
+10 91
+animaux
+
+20.—
+
 1506.
-Autres graisses et huiles animales et
+
 pour usages techniques
+
+1.––
+
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+pour usages techniques
+
+139.70
+
+Autres graisses et huiles animales et
 00 91 leurs fractions, même raffinées, mais
 00 99 non chimiquement modifiées
 1507.
 Huile de soja et ses fractions,
-pour la fabrication de
-90 98 semi-raffinées, mais non chimiquement graisses et d’huiles
+90 98 semi-raffinées, mais non chimiquement
 modifiées
-alimentaires
 10 90 – même raffinées
-pour usages techniques
 90 18
 90 19
 90 98
@@ -1105,15 +1125,6 @@ pour usages techniques
 
 10
 
-Taux du droit
-Fr. par 100
-kg brut
-
-3.—
-3.—
-
-20.—
-20.—
 1.––
 
 15.—
@@ -1123,8 +1134,7 @@ kg brut
 1.—
 
 1.—
-1.––
-139.70
+
 1.––
 
 142.70
@@ -2101,8 +2111,9 @@ pour le guipage
 5208.
 
 Batiste, calicot, cambric, mousseline,
-12 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, pesant de 60 jusqu’à 120 g
-par m2
+11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids supérieur à 60 g
+par m2, mais n’excédant pas 120 g par
+m2
 
 5210.
 11 00/
@@ -2146,15 +2157,10 @@ de 1100 à 5500 dtex
 5402.
 Cordura, fils texturés de polyamide,
 31 00 titrant de 180 à 370 dtex
-5402.
-Cordura, fils texturés de polyamide,
-32 00 titrant de 560 dtex
 
 pour la fabrication de
 cordes, cordelettes,
 rubans et sangles
-pour le retordage ou le
-tissage
 pour le retordage ou le
 tissage
 
@@ -2162,7 +2168,6 @@ tissage
 
 8.—
 55.—
-40.—
 
 19
 
@@ -2176,6 +2181,9 @@ Désignation de la marchandise
 
 5402.
 
+Cordura, fils texturés de polyamide,
+32 00 titrant de 560 dtex
+5402.
 Fils de filaments de polyamide, texturés
 32 00 et retors ou câblés
 5402.
@@ -2238,11 +2246,14 @@ Taux du droit
 Fr. par 100
 kg brut
 
+pour le retordage ou le
+tissage
 pour la fabrication de
 tapis
 pour le guipage
 
-70.—
+40.—
+
 10.—
 
 pour le guipage
@@ -2256,6 +2267,8 @@ plumeaux
 broderie industrielle
 
 30.—
+
+70.—
 
 100.—
 

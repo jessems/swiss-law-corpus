@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030601-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 17. Juni 2003)
+vom 20. September 1999 (Stand am 22. Juli 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -219,7 +219,8 @@ Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 200
 1768), vom 28. Juni 2002 (AS 2002 1927), vom 20. Aug. 2002 (AS 2002 2711), vom
 13. Sept. 2002 (AS 2002 3000), vom 30. Sept. 2002 (AS 2002 3173), vom 30. Okt. 2002
 (AS 2002 3479), vom 31. Dez. 2002 (AS 2003 135), vom 28. Febr. 2003 (AS 2003 467),
-vom 9. Mai 2003 (AS 2003 1194) und vom 30. Mai 2003 (AS 2003 1559).
+vom 9. Mai 2003 (AS 2003 1194), vom 30. Mai 2003 (AS 2003 1559), vom 5. Juni 2003
+(AS 2003 1636) und vom 30. Juni 2003 (AS 2003 2178).
 
 3
 
@@ -571,7 +572,7 @@ brutto
 6.—
 1.50
 8.—
-14.50
+13.50
 12.50
 —.60
 40.—
@@ -1059,11 +1060,15 @@ Warenbezeichnung
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 1504.
 
 Lebertran
 
-zu veterinär-medizinischen Zwecken
+zu Futterzwecken
 
 1.—
 
@@ -1072,8 +1077,7 @@ Zwecken
 
 1.—
 
-10 98
-10 99
+10 91
 1506.
 
 Andere tierische Fette und Öle und ihre
@@ -1118,10 +1122,6 @@ zur Herstellung von
 Speiseölen und -fetten
 zu technischen
 Zwecken
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 139.70
 
@@ -1790,6 +1790,24 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
+70.—
+
+zur Herstellung von Verpackungsfolien
+zur Herstellung von
+Faserzement
+
+–.10
+
+zur Herstellung von
+fotografischen Filmen,
+auch lediglich Auftragen einer Haftschicht
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten Folien zum Bedrucken oder
+Beschriften
+zum Gerben
+
+10.—
+
 30 10
 30 10 Weizenmalzkleie, aromatisiert
 2309.
@@ -1837,8 +1855,6 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-70.—
-
 frei
 
 1.50
@@ -1846,22 +1862,6 @@ frei
 1.—
 
 —.03
-
-zur Herstellung von Verpackungsfolien
-zur Herstellung von
-Faserzement
-
-–.10
-
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten Folien zum Bedrucken oder
-Beschriften
-zum Gerben
-
-10.—
 
 3.80
 
@@ -2028,11 +2028,12 @@ brutto
 19 00
 5212.
 11 00
-5208.
+5208
 
 Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
-12 00/ Nansooc-, Percal- und Voilegewebe aus Stickerei
-19 00 Baumwolle, roh, mit einem Quadratmetergewicht als 60 bis 120 g
+11 00/ Nansooc-, Percal- und Voilegewebe aus Stickerei
+19 00 Baumwolle, roh, mit einem Quadratmetergewicht von mehr als 60 g, jedoch
+nicht mehr als 120 g
 
 10.—
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030601-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 17 giugno 2003)
+del 20 settembre 1999 (Stato 22 luglio 2003)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -83,6 +83,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 10 dic. 1999 (RU 2000 209).
 Fondamenti per la riscossione del dazio
 
 4 Hanno diritto a una restituzione gli agricoltori indigeni ingrassatori di volatili che
+
 producono annualmente nella propria azienda almeno 500 kg di volatili (peso vivo)
 nutriti con foraggi importati.
 5 Le domande di restituzione vanno presentate all’Ufficio federale dell’agricoltura.
@@ -229,8 +230,9 @@ del 29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 20
 (RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768), del 28 giu. 2002 (RU 2002
 1927), del 20 ago. 2002 (RU 2002 2711), del 13 set. 2002 (RU 2002 3000), del 30 set.
 2002 (RU 2002 3173), del 30 ott. 2002 (RU 2002 3479), del 31 dic. 2002
-(RU 2003 135), del 28 feb. 2003 (RU 2003 467), del 9 mag. 2003 (RU 2003 1194) e del
-30 mag. 2003 ( RU 2003 1559).
+(RU 2003 135), del 28 feb. 2003 (RU 2003 467), del 9 mag. 2003 (RU 2003 1194), del
+30 mag. 2003 (RU 2003 1559) del 5 giu. 2003 (RU 2003 1636) e del 30 giu. 2003 (RU
+2003 2178).
 
 3
 
@@ -579,9 +581,9 @@ Farine di cereali diversi dal frumento
 
 *
 
-1101.
-
 6
+
+Osservazioni
 
 per usi tecnici
 per usi tecnici
@@ -605,7 +607,7 @@ peso lordo
 
 8.—
 
-14.50
+13.50
 
 12.50
 
@@ -613,11 +615,6 @@ peso lordo
 40.—
 10.—
 40.—
-
-Osservazioni
-
-L’agevolazione doganale è concessa solo se dalla farina importata non viene
-00 29 estratto nessun altro prodotto.
 
 631.146.31
 
@@ -627,125 +624,111 @@ Voce di tariffa
 
 Designazione della merce
 
-20 11 – di granturco, non denaturata
-30 11 – di riso, non denaturata
-
-1102.
-
-1103.
-
-90 10 – di triticale, non denaturata
-– di altri cereali, non denaturati
-90 29
-90 29 – di altri cereali, non denaturati
-Semole, semolini e agglomerati in forma
-di pellets, di cereali
-– semole e semolini
-11 19 – – friscello, di grano duro
-11 19 – – semolino di grano duro
-11 99 – – altri
-13 90 – – di granoturco
-13 90 – – di granoturco
-– di altri cereali
-19 19 – – di segala, di frumento segalato
-o di triticale
-19 19 – – di segala, di frumento segalato
-o di triticale
-19 29 – – di avena
-19 29 – – di avena
-19 39 – – di riso
-19 39 – – di riso
-19 99 – – – di altri cereali
-19 99 – – – di altri cereali
-– agglomerati in forma di pellets
-20 19 – – di frumento
-– – di altri cereali
-20 29 – – – di segala, di frumento segalato
-o di triticale
-20 99 – – – di altri cereali
-20 99 – – – di altri cereali
-
 Impiego
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
+1101.
+
+L’agevolazione doganale è concessa solo se dalla farina importata non viene
+00 29 estratto nessun altro prodotto.
+20 11 – di granturco, non denaturata
+per l’alimentazione
 20.—
+umana, senza residui
+per il foraggiamento
+30 11 – di riso, non denaturata
+per l’alimentazione
 20.—
+umana, senza residui
+per il foraggiamento
+90 10 – di triticale, non denaturata
+per usi tecnici
 40.—
+1102.
+– di altri cereali, non denaturati
+per l’alimentazione
 20.—
+90 29
+umana, senza residui
+per il foraggiamento
+90 29 – di altri cereali, non denaturati
+per usi tecnici
 19.50
-
+1103.
+Semole, semolini e agglomerati in forma
+di pellets, di cereali
+– semole e semolini
+11 19 – – friscello, di grano duro
 per la fabbricazione
-di pasta
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la produzione di alcol o per usi tecnici
-
 48.—
-
+di pasta
+11 19 – – semolino di grano duro
+per usi tecnici
+4.50
+11 99 – – altri
+per usi tecnici
+40.—
+13 90 – – di granoturco
 per l’alimentazione
+4.50
 umana, senza residui
 per il foraggiamento
-
-40.—
-
-4.50
-40.—
-4.50
-4.50
-
-40.—
+13 90 – – di granoturco
+per la produzione di al4.50
+col o per usi tecnici
+– di altri cereali
+19 19 – – di segala, di frumento segalato
 per l’alimentazione
+40.—
+o di triticale
 umana, senza residui
 per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-
-10.—
-10.—
-4.50
-4.50
-10.—
-10.—
-
-per usi tecnici
-
+19 19 – – di segala, di frumento segalato
 40.—
-
-per usi tecnici
-
-40.—
-
+o di triticale
+19 29 – – di avena
 per l’alimentazione
+10.—
 umana, senza residui
 per il foraggiamento
+19 29 – – di avena
 per usi tecnici
-
 10.—
+19 39 – – di riso
+per l’alimentazione
+4.50
+umana, senza residui
+per il foraggiamento
+19 39 – – di riso
+per usi tecnici
+4.50
+19 99 – – – di altri cereali
+per l’alimentazione
+10.—
+umana, senza residui
+per il foraggiamento
+19 99 – – – di altri cereali
+10.—
+– agglomerati in forma di pellets
+20 19 – – di frumento
+per usi tecnici
+40.—
+– – di altri cereali
+20 29 – – – di segala, di frumento segalato
+per usi tecnici
+40.—
+o di triticale
+20 99 – – – di altri cereali
+per l’alimentazione
+10.—
+umana, senza residui
+per il foraggiamento
+20 99 – – – di altri cereali
+per usi tecnici
 10.—
 
 7
@@ -1137,8 +1120,7 @@ Grassi e oli e loro frazioni, di pesci o di
 30 99
 1504.
 Olio di fegato
-10 98
-10 99
+10 91
 1506.
 Altri grassi e oli animali e loro frazioni,
 00 91 anche raffinati, ma non modificati
@@ -1183,19 +1165,18 @@ per usi tecnici
 
 1.—
 
-per usi veterinari
-
-1.—
-
+per l’alimentazione di
+animali
 per usi tecnici
 
-1.––
+1.—
 
 per la fabbricazione
 di grassi o di oli
 commestibili
 per usi tecnici
 
+1.––
 139.70
 1.––
 
