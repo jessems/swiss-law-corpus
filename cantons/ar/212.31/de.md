@@ -3,11 +3,13 @@ jurisdiction: "AR"
 number: "212.31"
 title: "Verordnung zum Bundesgesetz vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches (Adoption)"
 lang: "de"
-version: "1973-04-01"
-source: "https://www.lexfind.ch/tolv/8260/de"
+version: "2003-01-14"
+source: "https://www.lexfind.ch/tolv/186931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2276"
 format: "pdf"
 ---
+
+824
 
 Ausserrhodische Gesetzessammlung
 
@@ -16,33 +18,22 @@ Ausserrhodische Gesetzessammlung
 Verordnung
 zum Bundesgesetz vom 30. Juni 1972
 über die Änderung des Schweizerischen
-Zivilgesetzbuches (Adoption)1)
-vom 26. Februar 19732)
+Zivilgesetzbuches (Adoption)
+Änderung vom 14. Januar 2003
+Der Regierungsrat des Kantons Appenzell A.Rh.
+beschliesst:
 
-Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf das Bundesgesetz vom 30. Juni 1972 über die Änderung des
-Schweizerischen Zivilgesetzbuches (Adoption)1) sowie auf Art. 48 Ziff. 4 der
-Kantonsverfassung,
-verordnet:
-
+I.
+Die Verordnung vom 26. Februar 1973 zum Bundesgesetz vom 30. Juni 1972
+über die Änderung des Schweizerischen Zivilgesetzbuches (Adoption) wird
+wie folgt geändert:
 Art. 1
-1
+(Abs. 1 und 2 unverändert)
+1bis
+In denjenigen Fällen, in denen die Zuständigkeit für Bewilligungen und
+Aufsicht gemäss der Verordnung über die Aufnahme von Pflegekindern dem
+Kanton zukommt, wird die Adoption auf Antrag der Zentralen Behörde vom
+Regierungsrat ausgesprochen.
 
-Die Adoption wird auf Antrag der Vormundschaftsbehörde am Wohnsitz
-der Adoptiveltern vom Regierungsrat ausgesprochen (Art. 268 Abs. 1 ZGB).
-2
-
-Der Regierungsrat entscheidet auch über die Unterstellung von nach bisherigem Recht vorgenommenen Adoptionen unter die neuen Bestimmungen (Art. 12 b Schlusstitel ZGB).
-Art. 2
-Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften3).
-Art. 3
-Diese Verordnung tritt am 1. April 1973 in Kraft.
-————————————
-
-aGS IV/625
-1)
-AS 1972, S. 2819
-2)
-Vom Bundesrat genehmigt am 19. April 1973
-3)
-bGS 212.311
+II.
+Diese Änderung tritt am 14. Januar 2003 in Kraft.
