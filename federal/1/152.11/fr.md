@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20031101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 14 octobre 2003)
+du 8 septembre 1999 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 19981 sur l’archivage (loi, LAr),
@@ -32,13 +32,10 @@ Objet
 
 1 La présente ordonnance règle les droits et les obligations des services entrant dans
 
-le champ d’application de la loi qui sont tenus de proposer leurs documents aux
-Archives fédérales et qui archivent eux-mêmes leurs documents, les droits et les
-obligations des Archives fédérales, l’accès aux archives et l’utilisation des archives à
-des fins commerciales.
-2 Sauf disposition contraire dans la suite du texte, les présentes dispositions s’appli-
+le champ d’application de la loi qui sont tenus de proposer leurs documents aux Archives fédérales et qui archivent eux-mêmes leurs documents, les droits et les obligations des Archives fédérales, l’accès aux archives et l’utilisation des archives à des
+fins commerciales.
+2 Sauf disposition contraire dans la suite du texte, les présentes dispositions s’appliquent par analogie aux services qui archivent eux-mêmes leurs documents.
 
-quent par analogie aux services qui archivent eux-mêmes leurs documents.
 Art. 2
 
 Champ d’application
@@ -50,13 +47,13 @@ rale, le Conseil fédéral, les Services du Parlement et la Banque nationale sui
 que les organes fédéraux mentionnés à l’annexe 1, visés à l’art. 1, al. 1, let. b à d et
 g, de la loi.
 2 Les établissements fédéraux autonomes et les institutions fédérales similaires visés
+
 à l’art. 1, al. 1, let. e, de la loi, auxquels s’applique la présente ordonnance, sont
 mentionnés à l’annexe 2.
 3 Les personnes de droit public ou de droit privé visées à l’art. 1, al. 1, let. h, de la loi
 sont, en particulier, les personnes ou les institutions auxquelles sont déléguées des
-compétences relevant de la souveraineté de l’Etat, notamment des compétences
-décisionnelles, ou qui, dans l’exercice de leurs tâches d’exécution, sont soumises à
-la surveillance directe et complète de la Confédération. Le Département fédéral de
+compétences relevant de la souveraineté de l’Etat, notamment des compétences décisionnelles, ou qui, dans l’exercice de leurs tâches d’exécution, sont soumises à la
+surveillance directe et complète de la Confédération. Le Département fédéral de
 l’intérieur (département) désigne ces personnes et ces institutions dans une ordonnance.
 
 RO 1999 2424
@@ -82,7 +79,6 @@ Vérification de l’activité
 ce que ces documents permettent de vérifier ultérieurement leurs activités et d’en
 rendre compte. Ils prennent les mesures organisationnelles, administratives et techniques nécessaires à la constitution et à la gestion de documents archivables.
 2 En outre, les services fédéraux visés à l’art. 1, al. 1, let. b, c et e, de la loi sont
-
 soumis aux Instructions du Département fédéral de l’intérieur du 13 juillet 19992
 concernant la gestion des documents dans l’administration fédérale.
 
@@ -102,12 +98,14 @@ proposés aux Archives fédérales lorsque le service tenu de les proposer ne le
 plus de manière fréquente et régulière, l’échéance étant toutefois de dix ans après
 l’ajout du dernier document au dossier.
 2 Les Archives fédérales peuvent prolonger le délai fixé à l’al. 1 si le service tenu de
-leur proposer ses documents peut justifier qu’il en a encore besoin.
-3
 
+leur proposer ses documents peut justifier qu’il en a encore besoin.
 Certains types de documents sont proposés voire versés aux Archives fédérales
 immédiatement après qu’ils ont été établis ou signés; les traités internationaux passent par la Direction du droit international public. Les Archives fédérales règlent les
 détails de cette prise en charge dans des instructions.
+
+3
+
 Art. 5
 
 Modalités de l’obligation de proposer les documents et du versement
@@ -118,10 +116,13 @@ des documents
 
 parer de telle manière que l’on puisse, sans surcroît de travail, les évaluer et, si on
 les a désignés comme ayant une valeur archivistique, les archiver.
-2 Le service tenu de proposer ses documents aux Archives fédérales indique les
+2 Le service tenu de proposer ses documents aux Archives fédérales indique les do-
 
-documents qui ont une valeur archivistique du point de vue juridique et administratif.
+cuments qui ont une valeur archivistique du point de vue juridique et administratif.
+3 Les cas où des délais de protection particuliers en application de l’art. 12 de la loi
 
+sont nécessaires doivent être signalés dès le moment où les documents sont proposés
+aux Archives fédérales.
 2
 
 2
@@ -130,11 +131,8 @@ FF 1999 4988
 
 152.11
 
-O sur l’archivage
+O sur l'archivage
 
-3 Les cas où des délais de protection particuliers en application de l’art. 12 de la loi
-sont nécessaires doivent être signalés dès le moment où les documents sont proposés
-aux Archives fédérales.
 4 Les Archives fédérales règlent dans des instructions les détails de l’obligation de
 
 proposer les documents et du versement des documents.
@@ -145,10 +143,10 @@ Détermination de la valeur archivistique
 
 1 Les Archives fédérales décident si les documents proposés doivent être archivés
 
-durablement, en tenant compte des propositions du service tenu de proposer ses
-documents. Elles évaluent les documents proposés en fonction de critères historiques
-et archivistiques.
+durablement, en tenant compte des propositions du service tenu de proposer ses documents. Elles évaluent les documents proposés en fonction de critères historiques et
+archivistiques.
 2 Si la valeur archivistique de certains documents fait l’objet d’un désaccord entre
+
 les Archives fédérales et le service tenu de proposer ses documents, les documents
 en question sont archivés.
 3 Les Archives fédérales déterminent, en collaboration avec les services qui archi-
@@ -179,7 +177,12 @@ archiver eux-mêmes leurs documents.3
 
 conditions requises à l’art. 8, al. 1 sont réunies.
 4 Les services mentionnés à l’al. 2 qui n’archivent pas eux-mêmes leurs documents
+
 sont tenus de les proposer aux Archives fédérales. Ces dernières peuvent leur facturer les coûts d’archivage.
+5 Par analogie avec les services fédéraux, les services qui archivent eux-mêmes leurs
+
+documents veillent, dans leur domaine de compétences, à ce que leurs documents
+permettent de vérifier ultérieurement leurs activités et d’en rendre compte.
 
 3
 
@@ -193,10 +196,6 @@ de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er n
 
 Droits fondamentaux
 
-5 Par analogie avec les services fédéraux, les services qui archivent eux-mêmes leurs
-documents veillent, dans leur domaine de compétences, à ce que leurs documents
-permettent de vérifier ultérieurement leurs activités et d’en rendre compte.
-
 Art. 8
 
 Garantie d’une pratique uniforme d’archivage
@@ -209,12 +208,13 @@ constitution, la prise en charge, la conservation et la communication de leurs d
 financiers.
 2 Les Archives fédérales peuvent visiter les bureaux des archives courantes ou les
 
-services chargés de la gestion des informations des organes qui archivent euxmêmes leurs documents et contrôler l’état des documents qui y sont conservés.
+services chargés de la gestion des informations des organes qui archivent eux-mêmes leurs documents et contrôler l’état des documents qui y sont conservés.
 3 Les Archives fédérales peuvent révoquer l’archivage autonome ou en demander la
-révocation si l’obligation d’archivage n’est pas respectée ou ne l’est pas conformément aux principes de la loi.
-4 En cas de révocation, les coûts occasionnés par la reprise des documents, leur
 
-archivage et la réparation d’éventuels dommages sont à la charge du service producteur.
+révocation si l’obligation d’archivage n’est pas respectée ou ne l’est pas conformément aux principes de la loi.
+4 En cas de révocation, les coûts occasionnés par la reprise des documents, leur ar-
+
+chivage et la réparation d’éventuels dommages sont à la charge du service producteur.
 Art. 9
 
 Obligation d’établir un contrat pour les activités exercées en vertu
@@ -255,15 +255,15 @@ c.
 
 la reproduction photographique, photomécanique ou numérique des documents, sous réserve de restrictions liées à leur conservation;
 
-152.11
-
-O sur l’archivage
-
 d.
 
 la reproduction et l’exploitation des informations recueillies, sous réserve
 des dispositions relatives à la protection de la personnalité, en particulier de
 celles de la protection des données.
+
+152.11
+
+O sur l'archivage
 
 Art. 11
 
@@ -288,8 +288,8 @@ Instruments de recherche
 instruments de recherche sont librement accessibles pour rendre possible
 l’identification des archives. A cette fin, les Archives fédérales peuvent les élaborer
 et les publier.
-2 Les instruments de recherche sont des inventaires, des listes, des index, des fichiers
 
+2 Les instruments de recherche sont des inventaires, des listes, des index, des fichiers
 conventionnels, des fichiers numériques et d’autres moyens qui permettent l’accès
 aux archives en les énumérant ou en les décrivant.
 3 Les instruments de recherche qui, en tant que tels, contiennent des données per-
@@ -299,11 +299,9 @@ l’expiration du délai de protection. Avant l’expiration du délai de protec
 publication n’est possible qu’aux conditions figurant aux art. 11 et 13 de la loi.
 
 Section 2
-
-Délais de protection
-
 Art. 13
 
+Délais de protection
 Calcul du délai de protection
 (Art. 10 LAr)
 
@@ -311,27 +309,28 @@ Calcul du délai de protection
 
 d’une affaire.
 2 Le délai de protection se calcule à partir de l’année du document le plus récent. Les
+
 documents versés ultérieurement au dossier ou à l’affaire qui ne contiennent pas
 d’informations essentielles relatives à son déroulement ne sont pas pris en compte
 dans le calcul du délai de protection.
-3 L’autorité compétente peut autoriser la consultation de dossiers ou d’affaires
-encore soumis au délai de protection:
+3 L’autorité compétente peut autoriser la consultation de dossiers ou d’affaires en-
 
+core soumis au délai de protection:
 a.
 
 si l’essentiel de la recherche porte sur des documents dont la date se situe en
 dehors du délai de protection; ou
 
+b.
+
+si la critique contextuelle des sources requiert la consultation de l’ensemble
+des documents.
+
 5
 
 152.11
 
-b.
-
 Droits fondamentaux
-
-si la critique contextuelle des sources requiert la consultation de l’ensemble
-des documents.
 
 Art. 14
 
@@ -386,6 +385,7 @@ Demandes de consultation; généralités
 
 1 La consultation peut être demandée oralement ou par écrit.
 2 Les demandes de consultation pendant le délai de protection doivent être motivées
+
 par écrit.
 3 Les demandes de consultation des documents encore soumis au délai de protection
 
@@ -396,7 +396,7 @@ pour autant que l’accès public ne soit pas réglé par une loi.
 
 152.11
 
-O sur l’archivage
+O sur l'archivage
 
 Art. 16
 
@@ -415,8 +415,9 @@ b.
 
 que la personne concernée est décédée depuis au moins trois ans.
 
-2 Si la recherche ne porte pas expressément sur des personnes, il suffit que la
-demande soit assortie d’une déclaration écrite appropriée.
+2 Si la recherche ne porte pas expressément sur des personnes, il suffit que la de-
+
+mande soit assortie d’une déclaration écrite appropriée.
 
 Section 4
 
@@ -426,19 +427,19 @@ Art. 17
 
 Droit de décision
 
-L’autorité compétente décide, dans le cadre des dispositions de la loi et de la présente ordonnance, de l’accès à tous les documents qu’elle a produits ou qu’elle a
-reçus.
+L’autorité compétente décide, dans le cadre des dispositions de la loi et de la présente ordonnance, de l’accès à tous les documents qu’elle a produits ou qu’elle a reçus.
 Art. 18
 
 Autorisation de consulter pendant les délais de protection
 (Art. 9, 11, 12 et 13 LAr)
 
 1 L’autorité compétente autorise la consultation pendant le délai de protection si les
-
 documents concernés, qu’ils portent sur des faits ou sur des personnes, avaient été
 accessibles au public avant l’expiration du délai de protection, sous réserve qu’aucun
 nouvel intérêt public ou privé prépondérant, digne de protection, ne s’y oppose.
-2 L’autorité compétente autorise la consultation pendant le délai de protection prolongé prévu à l’art. 11, al. 1 et 2, de la loi si les conditions prévues à l’art. 16, al. 1
+2 L’autorité compétente autorise la consultation pendant le délai de protection pro-
+
+longé prévu à l’art. 11, al. 1 et 2, de la loi si les conditions prévues à l’art. 16, al. 1
 sont remplies.
 3 L’autorité compétente peut, à la demande des Archives fédérales, autoriser la con-
 
@@ -449,8 +450,7 @@ si aucune disposition légale n’en dispose autrement; et
 
 b.
 
-si aucun intérêt public ou privé prépondérant, digne de protection, ne s’y
-oppose; ou
+si aucun intérêt public ou privé prépondérant, digne de protection, ne s’y oppose; ou
 
 c.
 
@@ -463,7 +463,6 @@ publiques des personnes appartenant à l’histoire contemporaine.
 7
 
 152.11
-
 Art. 19
 
 Droits fondamentaux
@@ -478,6 +477,7 @@ de charges et de conditions; elle peut en particulier interdire l’exploitation
 
 déclaration écrite confirmant qu’elle a pris connaissance des charges et des conditions.
 3 Dans des cas particuliers, l’autorité peut exiger que le texte lui soit présenté avant
+
 la publication.
 
 Section 5
@@ -497,10 +497,11 @@ archivent eux-mêmes leurs documents.
 
 du requérant et décide de la légitimité de la demande visée à l’al. 1.
 3 Une demande de renseignements n’est pas recevable si les données ne sont plus
+
 classées selon le nom de la personne concernée ou si la communication des renseignements est incompatible avec une gestion administrative rationnelle.
 4 Pour le reste, le droit d’obtenir des renseignements est régi par la législation sur la
-protection des données.
 
+protection des données.
 Art. 21
 
 Contestation
@@ -511,7 +512,6 @@ Contestation
 inexactes se trouvent dans des documents archivés, elle peut en faire mentionner le
 caractère inexact, mais ne peut en exiger la rectification.
 2 La contestation est déposée par écrit auprès du service où la consultation a eu lieu.
-
 Elle indiquera explicitement qu’il s’agit d’une contestation et elle mentionnera le
 lieu, la date et la signature de la personne concernée.
 3 La contestation sera jointe aux documents à l’endroit correspondant.
@@ -520,7 +520,7 @@ lieu, la date et la signature de la personne concernée.
 
 152.11
 
-O sur l’archivage
+O sur l'archivage
 
 Art. 22
 
@@ -576,8 +576,7 @@ si les droits d’utilisation des autres utilisateurs ne s’en trouvent pas res
 
 3 Les Archives fédérales peuvent renoncer à demander une indemnité lorsque les
 
-droits d’utilisation sont concédés à une institution ou à une personne à but non
-lucratif.
+droits d’utilisation sont concédés à une institution ou à une personne à but non lucratif.
 4 L’autorisation peut être assortie de charges et de conditions.
 5 L’approbation des Archives fédérales est nécessaire pour l’utilisation à des fins
 
@@ -594,7 +593,6 @@ RS 172.021
 9
 
 152.11
-
 Art. 25
 
 Droits fondamentaux
@@ -651,13 +649,13 @@ RS 510.411. La modification mentionnée ci-dessous est insérée dans ladite ord
 
 152.11
 
-O sur l’archivage
+O sur l'archivage
 
 Annexe 111
-(Art. 2, al. 1)
+(art. 2, al. 1)
 
 Liste des organes fédéraux
-(Art. 1, al. 1, let. b à d, LAr)
+(art. 1, al. 1, let. b à d, LAr)
 a. Unités administratives de l’administration fédérale centrale:
 Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration12.
 b. Unités administratives de l’administration fédérale décentralisée:
@@ -691,11 +689,6 @@ Contrôle fédéral des finances
 
 –
 
-Secrétariat des Commissions des finances et de la délégation des finances
-des Chambres fédérales
-
-–
-
 Commission fédérale des banques
 
 Département fédéral de l’économie
@@ -703,13 +696,12 @@ Département fédéral de l’économie
 
 Commission de la concurrence
 
-Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication
+Département fédéral de l’environnement, des transports, de l’énergie et
+de la communication
+–
 
 11
 12
-
-–
 
 Bureau d’enquête sur les accidents d’aviation
 
@@ -719,17 +711,19 @@ Service d’enquête sur les accidents des transports publics
 
 –
 
-Service chargé de la surveillance de la correspondance par poste et télécommunication
+Service chargé de la surveillance de la correspondance par poste et
+télécommunication
 
 –
 
-Commission fédérale sur les accidents d’aviation
+Commission fédérale sur les accidents d’avion
 
 –
 
 Commission fédérale de la communication
-Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2003 2).
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 31 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4525).
 RS 172.010.1
 
 11
@@ -783,8 +777,7 @@ Commission de recours concernant la Fondation Pro Helvetia
 
 –
 
-Commission de recours en matière d’assurance-vieillesse, survivants et
-invalidité pour les personnes résidant à l’étranger
+Commission de recours en matière d’assurance-vieillesse, survivants et invalidité pour les personnes résidant à l’étranger
 
 –
 
@@ -794,7 +787,7 @@ survivants et invalidité
 –
 
 Commission fédérale de recours en matière de prestation collectives de
-l’assurance-viellesse et invalidité
+l’assurance-vieillesse et invalidité
 
 –
 
@@ -807,10 +800,11 @@ Commission de recours en matière d’assurance-accidents
 –
 
 Commission fédérale de recours en matière de produits thérapeutiques
+(CORE PT)
 
 –
 
-Commission fédérale de recours en matière de formation et de perfectionnement médical
+Commission fédérale de recours en matière de formation et de perfectionnement médical (CORE EPM)
 
 Département fédéral de justice et police
 
@@ -829,15 +823,14 @@ Commission de recours en matière de surveillance des assurances privées
 –
 
 Commission suisse de recours en matière d’asile13
-
 L’art. 21 de l’O du 11 août 1999 concernant la Commission suisse de recours en matière
 d’asile est réservé (RS 142.317).
 
-O sur l’archivage
-
-152.11
+O sur l'archivage
 
 –
+
+152.11
 
 Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits
 voisins
@@ -898,8 +891,7 @@ Commission de recours DFE
 
 Commission de recours pour les questions de concurrence
 
-Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication
+Département fédéral de l’environnement, des transports, de l’énergie et de la communication
 –
 
 Commission de recours DETEC
@@ -986,22 +978,22 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depui
 
 152.11
 
-O sur l’archivage
+O sur l'archivage
 
 Annexe 315
 (art. 14, al. 5)
 
 Liste des archives soumises à un délai de protection prolongé
 (art. 12, al. 1, LAr)
-⇒
+–
 
 Archives soumises à un délai de protection de 50 ans selon l’art. 12, al. 1, LAr
 et 14, al. 5, OLAr.
 
-⇒
+–
 
-Le Département fédéral de l’intérieur peut modifier ou compléter cette liste. La
-dernière version de la liste est conservée aux Archives fédérales et peut être
+Le Département fédéral de l’intérieur peut modifier ou compléter cette liste.
+La dernière version de la liste est conservée aux Archives fédérales et peut être
 librement consultée. L’annexe mise à jour est publiée chaque année dans le
 Recueil officiel.
 
@@ -1009,46 +1001,28 @@ Cote du fonds
 
 Désignation officielle du fonds
 
-E 1002
+E 1002 (–)
 
 E 1010 (B)
 1995/534
 
 Bundesrat:
-Notizhefte der Protokollführer
+Notizhefte der Protokollführer ab 1848
 Bundesrat:
-Verhandlungsprotokolle
+Verhandlungsprotokolle ab 1848
 Bundesrat:
-Geheimprotokolle
+Geheimprotokolle ab 1848
 Bundeskanzlei:
-Initiativen
+Zentrale Ablage 1971–1986
 
 E 1010 (C)
 2001/126
 
 Bundeskanzlei:
-Initiativen
-
-E 1050.7
-1987/184
-E 1050.8
-
-Geschäftsprüfungskommissionen der
-Eidg. Räte
-Militärkommissionen der Eidg. Räte18
-
-E 1060.1
-1993/119
-
-Parlamentarische Untersuchungskommission EJPD
+Zentrale Ablage ab 1987
 
 E 1003 (–)
 E 1005 (–)
-
-15
-16
-17
-18
 
 Remarques
 
@@ -1059,23 +1033,51 @@ Délai de protection illimité;
 ne vaut que pour les listes de
 signatures17.
 
-50 ans; vaut pour autant que
-les documents correspondants
+E 1050.7
+1987/184
+
+Geschäftsprüfungskommissionen
+der eidg. Räte
+Zentrale Anlage 1969–1994
+E 1050.7 (A)
+Geschäftsprüfungskommissionen
+1999/272, Bände 60 der eidg. Räte: Zentrale Ablage
+und 61
+1969–1994
+
+50 ans; cohérence assurée par
+rapport aux dispositions relatives à l’accès aux documents de
+la CEP DFJP
+E 1050.7 (B)
+Geschäftsprüfungskommissionen
+50 ans; la haute surveillance
+Hauptgruppe 6
+der eidg. Räte: Zentrale Ablage ab 1995 sur l’activité de protection de
+(Delegation)
+l’Etat et des services
+d’information génère des
+Hauptgruppe 7
+documents ultra-confidentiels
+(Aufsichtseingaben)
+E 1050.8 (–)
+
+15
+16
+17
+
+Militärkommissionen der Eidg. Räte18:
+Zentrale Ablage 1946–1991
+
+50 ans; vaut pour autant que les
+documents correspondants
 contenus dans les fonds du
 DDPS soient soumis au délai
 de protection prolongé.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2003 2).
+Nouvelle teneur selon le ch. I de l’O du DFI du 31 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4525).
 Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
 Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
-Sous réserve de l’art. 27, al. 2, du R du Conseil national du 22 juin 1990 [RO 1990 954]
-et de l’art. 20, al. 2, du R du Conseil des Etats du 24 sept. 1986 [RO 1987 2], qui
-prévoyaient que les procès-verbaux des commissions relatifs à des actes législatifs sont
-disponibles après le vote final, et s’il y a lieu après l’expiration du délai référendaire ou
-une votation populaire, à des fins de recherches scientifiques ou d’application du droit.
-Voir actuellement l’art. 7 de l’O du 3 oct. 2003 sur l’administration du Parlement
-(RS 171.115).
 
 15
 
@@ -1087,40 +1089,19 @@ Cote du fonds
 
 Désignation officielle du fonds
 
-Remarques
+E 1060.1
+1993/119
 
-E 2001 (E)
-
-Abteilung für politische Angelegenheiten
-
-E 2001–02
-
-Abteilung für Fremde Interessen
-
-E 2003-01 (A)
-
-Dienst für Fremde Interessen
-
-E 2023-01 (A)
-
-Dienst für Fremde Interessen
-
-E 2200.1 ss.
-(de A à Z)
-
-Schweizerische diplomatische und
-konsularische Vertretungen im Ausland
-
-E 3240 (A)
-
-Direktion der Eidg. Bauten
-
-E 3240 (B)
-
-Amt für Bundesbauten
-
+Parlamentarische Untersuchungskommission für das EJPD:
+Zentrale Ablage 1989–1990
+Parlamentarische Untersuchungs50 ans; cohérence assurée par
+kommission für das eidg. Militärdeparte- rapport aux dispositions
+ment: Zentrale Ablage 1990–1991
+relatives à l’accès aux documents de la CEP DFJP
 50 ans; ne vaut que pour les
+Abteilung für politische Angelegenheiten und politische Direktion:
 documents produits dans
+Zentrale Ablage 1946–1979
 l’exercice de mandats de
 représentation des intérêts
 étrangers (réf. B. 24), sauf les
@@ -1129,22 +1110,32 @@ avec la Grande-Bretagne,
 les USA et le Japon, soumis à
 un délai de protection prolongé
 supérieur à 50 ans.
-50 ans; sauf les accords internationaux, par ex. avec la
-Grande-Bretagne, les USA et
-le Japon, soumis à un délai de
+Liquidationsstelle, Abteilung und
+50 ans; sauf les accords interSektion für Fremde Interessen:
+nationaux, par ex. avec la
+Zentrale Ablage 1939–1954
+Grande-Bretagne, les USA et le
+Japon, soumis à un délai de
 protection prolongé supérieur
 à 50 ans.
-50 ans; sauf les accords internationaux, par ex. avec la
-Grande-Bretagne, les USA et
-le Japon, soumis à un délai de
+Abteilung und Direktion für
+50 ans; sauf les accords interinternationale Organisationen:
+nationaux, par ex. avec la
+Fremde Interessen 1955–1984
+Grande-Bretagne, les USA et le
+Japon, soumis à un délai de
 protection prolongé supérieur
 à 50 ans.
-50 ans; sauf les accords internationaux, par ex. avec la
-Grande-Bretagne, les USA et
-le Japon, soumis à un délai de
+Dienst für Fremde Interessen:
+50 ans; sauf les accords interZentrale Ablage 1985–1994
+nationaux, par ex. avec la
+Grande-Bretagne, les USA et le
+Japon, soumis à un délai de
 protection prolongé supérieur
 à 50 ans.
+Konsularische und diplomatische
 50 ans; ne vaut que pour les
+Vertretungen der Schweiz ab 1848
 documents produits dans
 l’exercice de mandats de
 représentation des intérêts
@@ -1155,26 +1146,37 @@ avec la Grande-Bretagne, les
 USA et le Japon, soumis à un
 délai de protection prolongé
 supérieur à 50 ans.
-50 ans; ne vaut que pour les
-documents concernant des
-installations classifiées. Selon
-la durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
-50 ans; ne vaut que pour les
-documents concernant des
-installations classifiées. Selon
-la durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
+
+E 1060.2 (–)
+
+E 2001 (E)
+
+E 2001–02 (–)
+
+E 2003–01 (A)
+
+E 2023–01 (A)
+
+E 2200
+[Beständeserie]
+
+18
 
 16
 
+Remarques
+
+Sous réserve de l’art. 27, al. 2, du R du Conseil national du 22 juin 1990 [RO 1990 954]
+et de l’art. 20, al. 2, du R du Conseil des Etats du 24 sept. 1986 [RO 1987 2], qui
+prévoyaient que les procès-verbaux des commissions relatifs à des actes législatifs sont
+disponibles après le vote final, et s’il y a lieu après l’expiration du délai référendaire ou
+une votation populaire, à des fins de recherches scientifiques ou d’application du droit.
+Voir actuellement l’art. 7 de l’O du 3 oct. 2003 sur l’administration du Parlement
+(RS 171.115).
+
 152.11
 
-O sur l’archivage
+O sur l'archivage
 
 Cote du fonds
 
@@ -1182,106 +1184,108 @@ Désignation officielle du fonds
 
 Remarques
 
+E 3240 (A)
+
+Direktion der eidg. Bauten:
+Zentrale Ablage 1848–1995
+
+E 3240 (B)
+
+Amt für Bundesbauten:
+Zentrale Ablage 1996–1998
+
 E 3241 (–)
 1971/158
 
 Direktion der Eidg. Bauten:
-Liegenschaftsverträge
+Liegenschaftsverträge 1848–1998
 
-E 3242
+E 3242 (–)
 
-Direktion der Eidg. Bauten: Ingenieurbau (Tiefbau)
+Direktion der Eidg. Bauten:
+Ingenieurbau (Tiefbau) 1848–1998
 
-50 ans; ne vaut que pour les
-documents concernant des
-constructions classifiées et les
-annexes aux accords. Selon la
-durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
-50 ans; ne vaut que pour les
-documents concernant des
-constructions classifiées et les
-annexes aux accords. Selon la
-durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
+E 4001 (D)
 
-E 4001 de (D) à (E) Departementssekretariat des Eidg.
-Justiz- und Polizeidepartements
+Departementssekretariat des EJPD:
+Zentrale Ablage 1952–1971
+
+E 4001 (E)
+
+Departementssekretariat des EJPD:
+Zentrale Ablage 1972–1982
+
 E 4010 (A)
 
-Generalsekretariat des Eidg. Justiz- und
-Polizeidepartements
+Generalsekretariat des eidg. Justiz- und
+Polizeidepartements:
+Zentrale Ablage 1983–1995
+
+50 ans; ne vaut que pour les
+documents concernant des
+installations classifiées. Selon
+la durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
+50 ans; ne vaut que pour les
+documents concernant des
+installations classifiées. Selon
+la durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
+50 ans; ne vaut que pour les
+documents concernant des
+constructions classifiées et les
+annexes aux accords. Selon la
+durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
+50 ans; ne vaut que pour les
+documents concernant des
+constructions classifiées et les
+annexes aux accords. Selon la
+durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
 
 E 4113 (A)
 1982/54
-E 4320 (B) et (C)
-de E 4320-01 (C) à
-E 4320-07 (C)
 
 Zentralstelle für
-zivile Kriegsvorbereitung
-Bundesanwaltschaft, Polizeidienst
-Bundesanwaltschaft, Polizeidienst
+zivile Kriegsvorbereitung:
+Zentrale Ablage 1963–1983
+Polizeidienst der Bundesanwaltschaft:
+Zentrale Ablage 1931–1959
+Polizeidienst der Bundesanwaltschaft:
+Zentrale Ablage 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Fichen, Karteien und Sammlungen
+1960–1992
 
-E 4321 (A)
-
-Rechtsdienst der Bundesanwaltschaft
-
-E 4322
-
-Zentralpolizeibüro:
-Sammlungen und Dokumentationen
-
-E 4323 (A)
-
-Zentralpolizeibüro:
-Falschgeld
-Zentralpolizeibüro:
-Betäubungsmittel
-Zentralpolizeibüro:
-Interpol-Dienst
-Bundesanwaltschaft:
-Diverse Unterlagen
-
-E 4324 (A)
-E 4326 (A)
-E 4327 (A)
-
-E 4380 (B)
-1990/96
-
-Bundesamt für Geistiges Eigentum
+E 4320 (B)
+E 4320 (B)
+E 4320–01 (C)
 
 50 ans; ne vaut que pour les
 documents de la Confédération
 établis pour assurer la
 protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la protection de l’Etat.
-50 ans; ne vaut que pour les
-requêtes de réintégration.
 
 17
 
@@ -1295,23 +1299,151 @@ Désignation officielle du fonds
 
 Remarques
 
-E 4800.3
+E 4320–02 (C)
 
-Handakten Bundesanwalt
-Rudolf Gerber
+Polizeidienst der Bundesanwaltschaft:
+Jura-Konflikt 1960–1992
 
-E 4800.4
+E 4320–03 (C)
 
-Handakten Bundesanwalt Werner Lüthi
+Polizeidienst der Bundesanwaltschaft:
+Divine Light Zentrum DLZ 1960–1992
 
-E 4800.7
+E 4320–04 (C)
 
-Bundesanwaltschaft
+Polizeidienst der Bundesanwaltschaft:
+Gegenoperationen 1960–1992
 
-E 5460 (A) et (B)
+E 4320–05 (C)
+
+Polizeidienst der Bundesanwaltschaft:
+Internationales 1960–1992
+
+E 4320–06 (C)
+
+Polizeidienst der Bundesanwaltschaft:
+Ungarn 1960–1992
+
+E 4320–07 (C)
+
+Polizeidienst der Bundesanwaltschaft:
+Verbindungsbüro 1960–1992
+
+E 4321 (A)
+
+Rechtsdienst der Bundesanwaltschaft:
+Zentrale Ablage 1931–2001
+
+E 4322 (–)
+
+Schweizerisches Zentralpolizeibüro:
+Datensammlungen und Dokumentationen bis 1992
+
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+
+E 4323 (A)
+
+Schweizerisches Zentralpolizeibüro:
+Falschgeld bis 1992
+Schweizerisches Zentralpolizeibüro:
+Betäubungsmittel bis 1992
+Schweizerisches Zentralpolizeibüro:
+Interpol-Dienst bis 1992
+Polizeidienst der Bundesanwaltschaft:
+Diverse Unterlagen 1935–1992
+
+E 4324 (A)
+E 4326 (A)
+E 4327 (–)
+
+E 4380 (B)
+1990/96
+E 4800.3 (–)
+
+Bundesamt für Geistiges Eigentum:
+Zentrale Ablage 1984–1995
+Bundesanwaltschaft: Handakten
+Bundesanwalt Rudolf Gerber
+
+E 4800.4 (–)
+
+Bundesanwaltschaft: Handakten
+Bundesanwalt Werner Lüthi
+
+18
+
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+requêtes de réintégration.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+
+152.11
+
+O sur l'archivage
+
+Cote du fonds
+
+Désignation officielle du fonds
+
+Remarques
+
+E 4800.7 (–)
+
+Bundesanwaltschaft: Handakten Adrian
+Florian
+
+E 5460 (A)
+
+Abteilung für Flugwesen und
+Fliegerabwehr:
+Zentrale Ablage 1950–1975
+
+E 5460 (B)
 
 Bundesamt für Militärflugwesen und
-Fliegerabwehr
+Fliegerabwehr:
+Zentrale Ablage 1976–1995
 
 E 5460–01
 1998/162
@@ -1319,32 +1451,26 @@ E 5460–01
 Bundesamt für Militärflugwesen und
 Fliegerabwehr:
 Elektronische Kriegsführung
+1976–1995
 
 E 5461 (A)
 1992/292
 
 Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz
+Führung und Einsatz 1968–1976
 
 E 5461 (B)
 1992/293
 
 Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz
+Führung und Einsatz 1977–1995
 
 E 5462 (A)
 1995/94
 
-Flieger- und Fliegerabwehrnachrichtendienst
+Flieger- und Fliegerabwehrnachrichtendienst:
+Zentrale Ablage
 
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
 50 ans; ne vaut que pour les
 documents de la Confédération
 établis pour assurer la
@@ -1380,7 +1506,7 @@ tels, conformément à l’art. 15,
 al. 2, de l’ordonnance du
 1er mai 1990 concernant la
 protection des informations
-militaires.
+militaires
 50 ans; ne vaut que pour les
 documents classifiés et
 spécialement désignés comme
@@ -1389,120 +1515,16 @@ al. 2, de l’ordonnance du
 1er mai 1990 concernant la
 protection des informations
 militaires.
+50 ans; ne vaut que pour les
+documents classifiés et spécialement désignés comme tels,
+conformément à l’art. 15,
+al. 2, de l’ordonnance du 1er mai
+1990 concernant la protection des
+informations militaires.
 
 19
 
-18
-
 RS 510.411
-
-152.11
-
-O sur l’archivage
-
-Cote du fonds
-
-Désignation officielle du fonds
-
-Remarques
-
-E 5465 (B) et (C)
-
-Direktion für Militärflugplätze
-
-E 5465 (D)
-
-Abteilung für Militärflugplätze
-
-E 5480 (A)
-
-Abteilung (Waffenchef) für Genie und
-Festungen
-
-E 5480 (B)
-
-Abteilung für Genie und Festungen
-
-E 5480 (C)
-
-Bundesamt für Genie und Festungen
-
-E 5481 (–)
-
-Büro für Befestigungsbauten
-
-E 5485 (A)
-
-Festungsbüro Sargans
-
-E 5486 (A)
-
-Baubüro Sargans
-
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
-
-E 5562
-E 5563
-
-Militärische Sicherheitsdienste
-Stab der Gruppe für Generalstabsdienste:
-Projekt 26
-Untergruppe Nachrichtendienst und
-Abwehr im Generalstab
-Zentralstelle für Organisationsfragen
-der Bundesverwaltung:
-Betrieblich-organisatorische Baufragen
-
-E 5564
-E 6501 (–)
-1988/160
-
-50 ans; ne vaut que pour les
-documents concernant des
-installations classifiées. Selon
-la durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
 
 19
 
@@ -1516,36 +1538,188 @@ Désignation officielle du fonds
 
 Remarques
 
-E 8170 (D)
+E 5465 (B)
 
-Bundesamt für Wasserwirtschaft
+Direktion für Militärflugplätze:
+Zentrale Ablage 1953–1963
 
-E 8171
-E 9500.222
-1993/116
+E 5465 (C)
 
-Eidg. Amt für Wasserwirtschaft:
-Flussbau und Talsperren
-Aktenkommission Kinder der Landstrasse
+Direktion für Militärflugplätze:
+Zentrale Ablage 1964–1968
 
-E 9500.222
-1993/302
-E 9500.222
-1995/235
+E 5465 (D)
 
-Aktenkommission Kinder der Landstrasse
-Aktenkommission Kinder der Landstrasse
+Abteilung für Militärflugplätze:
+Zentrale Ablage ab 1969
 
-50 ans; ne vaut que pour la
-référence 33 barrages et
-mesures d’économie de guerre
+E 5480 (A)
+
+Abteilung und Waffenchef für Genie:
+Zentrale Ablage 1910–1950
+
+E 5480 (B)
+
+Abteilung für Genie und Festungswesen:
+Zentrale Ablage 1951–1978
+
+E 5480 (C)
+
+Bundesamt für Genie und Festungen:
+Zentrale Ablage ab 1979
+
+E 5481 (–)
+
+Büro und Abteilung für Befestigungsbauten:
+Zentrale Ablage 1886–1950
+
+E 5485 (A)
+
+Festungsbüro Sargans:
+Zentrale Ablage
+
+E 5486 (A)
+
+Baubüro Sargans:
+Zentrale Ablage
+
 50 ans; ne vaut que pour les
-calculs d’ondes de submersion.
-100 ans; ne vaut que pour les
-dossiers de cas particuliers des
-personnes concernées.
-100 ans
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
 
 20
 
-100 ans
+152.11
+
+O sur l'archivage
+
+Cote du fonds
+
+Désignation officielle du fonds
+
+E 5560 (D)
+Stab der Gruppe für Generalstabs719/1: Operative
+dienste: Zentrale Ablage ab 1994
+Übungen;
+719/2: Kurse des
+Armeestabes;
+719/5: Übungen der
+Stäbe (AK, DIV),
+Allgemeines;
+719/5.1: FAK 1;
+719/5.2: FAK 2;
+719/5.3: Geb. AK 3;
+719/5.4: FAK 4;
+719/5.5: Übungen
+der Fl und Flab;
+719/21: Kurse für
+Landesverteidigungsübungen und Op
+Übungen
+E 5562 (–)
+Militärische Sicherheitsdienste:
+Zentrale Ablage
+E 5563 (–)
+Stab der Gruppe für Generalstabsdienste:
+Projekt 26 1969–1995
+E 5564 (–)
+Untergruppe Nachrichtendienst und
+Abwehr:
+Verschiedene Unterlagen
+E 6501 (–)
+Bundesamt für Organisation:
+1988/160
+Betrieblich-organisatorische
+Bauplanung 1954–1990 der
+Bundesverwaltung:
+
+E 8170 (D)
+
+Eidg. Amt für Wasserwirtschaft:
+Zentrale Ablage 1938–1999
+
+E 8171 (–)
+
+Eidg. Amt für Wasserwirtschaft:
+Flussbau und Talsperren 1930–1999
+Aktenkommission «Kinder der Landstrasse»: Zentrale Ablage 100 Jahre;
+ausser für die allgemeinen Akten der
+Akzession 1993/116, Band 1–6
+
+E 9500.222
+1993/116
+
+Remarques
+
+50 ans; menace pour la sécurité
+intérieure et extérieure de la
+Conférédation et les relations
+avec les voisins
+
+50 ans; ne vaut que pour les
+documents concernant des
+installations classifiées. Selon
+la durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
+50 ans; ne vaut que pour la
+référence 33 barrages et
+mesures d’économie de guerre.
+50 ans; ne vaut que pour les
+calculs d’ondes de submersion.
+100 ans; excepté pour
+les documents généraux
+volume 1–6.
+
+21
+
+152.11
+
+22
+
+Droits fondamentaux

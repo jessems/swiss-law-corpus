@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20031101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+152.11
 Verordnung
 zum Bundesgesetz über die Archivierung
-
-152.11
-
 (Archivierungsverordnung, VBGA)
-vom 8. September 1999 (Stand am 14. Oktober 2003)
+vom 8. September 1999 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Archivierungsgesetzes vom 26. Juni 19981 (Gesetz,
@@ -34,9 +32,9 @@ Verordnung regelt die Rechte und Pflichten der anbietepflichtigen und
 selbstständig archivierenden Stellen nach dem Geltungsbereich des Gesetzes sowie
 diejenigen des Schweizerischen Bundesarchivs (Bundesarchiv), den Zugang zum
 Archivgut und die gewerbliche Nutzung des Archivgutes.
-2 Soweit im Folgenden nichts anderes bestimmt ist, gelten die Bestimmungen sinn-
 
-gemäss für die selbstständig archivierenden Stellen.
+2 Soweit im Folgenden nichts anderes bestimmt ist, gelten die Bestimmungen sinngemäss für die selbstständig archivierenden Stellen.
+
 Art. 2
 
 Geltungsbereich
@@ -56,11 +54,7 @@ satz 1 Buchstabe h des Gesetzes gelten insbesondere diejenigen Personen oder
 Institutionen, denen hoheitliche Kompetenzen, namentlich Verfügungskompetenzen,
 übertragen sind oder die für ihre Vollzugsaufgaben der unmittelbaren und umfassenden Aufsicht des Bundes unterstehen. Das Eidgenössische Departement des
 Innern bezeichnet in einer Verordnung die entsprechenden Personen und Institutionen.
-4 Das Eidgenössische Departement des Innern kann die Anhänge 1 und 2
 
-nach
-
-Anhörung der betroffenen Stellen ändern oder ergänzen.
 AS 1999 2424
 1
 SR 152.1
@@ -69,9 +63,12 @@ SR 152.1
 
 152.11
 
-Art. 3
-
 Grundrechte
+
+4 Das Eidgenössische Departement des Innern kann die Anhänge 1 und 2 nach
+
+Anhörung der betroffenen Stellen ändern oder ergänzen.
+Art. 3
 
 Nachvollziehbarkeit
 (Art. 2 Abs. 2 sowie 5 Abs. 2 und 3 BGA)
@@ -95,14 +92,13 @@ desarchiv angeboten werden, wenn die anbietepflichtige Stelle keinen häufigen,
 regelmässigen Gebrauch mehr von ihnen macht, jedoch spätestens zehn Jahre nach
 dem letzten Aktenzuwachs.
 2 Die Frist nach Absatz 1 kann vom Bundesarchiv verlängert werden, wenn die
-
 anbietepflichtige Stelle begründet darlegen kann, dass sie die Unterlagen weiterhin
 benötigt.
 3 Besondere Kategorien von Unterlagen werden unmittelbar nach der Ausfertigung
+
 oder Unterzeichnung angeboten bzw. abgeliefert, staatsvertragliche Vereinbarungen
 über die Direktion für Völkerrecht. Das Bundesarchiv regelt die Einzelheiten in
 Weisungen.
-
 Art. 5
 
 Modalitäten der Anbietepflicht und der Ablieferung
@@ -114,15 +110,12 @@ für anbietepflichtige Stellen
 dass sie ohne zusätzlichen Aufwand im Hinblick auf ihre Archivwürdigkeit bewertet
 und gegebenenfalls archiviert werden können.
 2 Die anbietepflichtige Stelle schlägt vor, welche Unterlagen aus rechtlicher und
+
 administrativer Sicht archivwürdig sind.
 3 Bedürfnisse
 
 nach besonderen Schutzfristen nach Artikel 12 des Gesetzes sind
 bereits beim Anbieten anzugeben.
-
-4 Das Bundesarchiv regelt die Einzelheiten der Anbietepflicht und der Ablieferung
-
-in Weisungen.
 
 2
 
@@ -132,9 +125,12 @@ BBl 1999 5428
 
 Archivierungsverordnung
 
-Art. 6
-
 152.11
+
+4 Das Bundesarchiv regelt die Einzelheiten der Anbietepflicht und der Ablieferung
+in Weisungen.
+
+Art. 6
 
 Ermittlung der Archivwürdigkeit
 (Art. 7 und 8 BGA)
@@ -144,7 +140,6 @@ Ermittlung der Archivwürdigkeit
 pflichtigen Stelle, ob die Unterlagen dauerhaft archiviert werden sollen. Es beurteilt
 die angebotenen Unterlagen nach historischen und archivfachlichen Gesichtspunkten.
 2 Besteht zwischen dem Bundesarchiv und der anbietepflichtigen Stelle Uneinigkeit
-
 über die Archivwürdigkeit von Unterlagen, so werden diese archiviert.
 3 Das Bundesarchiv legt in Zusammenarbeit mit den selbstständig archivierenden
 
@@ -164,15 +159,13 @@ Selbstständige Archivierung
 
 Anstalten und ähnlichen bundeseigenen Institutionen archivieren ihre Unterlagen
 selbstständig.
-2 Die
+2 Die weiteren Personen des öffentlichen oder privaten Rechts nach Artikel 1 Ab-
 
-weiteren Personen des öffentlichen oder privaten Rechts nach Artikel 1
-Absatz 1 Buchstabe h des Gesetzes und nach Artikel 2 Absatz 3 der Verordnung,
-soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, das Bundesstrafgericht sowie die Eidgenössischen Rekurs- und Schiedskommissionen nach
+satz 1 Buchstabe h des Gesetzes und nach Artikel 2 Absatz 3 der Verordnung, soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, das Bundesstrafgericht sowie die Eidgenössischen Rekurs- und Schiedskommissionen nach
 Artikel 1 Absatz 1 Buchstabe d des Gesetzes (Anhang 1) teilen dem Bundesarchiv
 mit, ob sie ihre Unterlagen selbstständig archivieren wollen.3
-
 3 Das Bundesarchiv stimmt der selbstständigen Archivierung im Sinne von Absatz 2
+
 zu, wenn die Voraussetzungen nach Artikel 8 Absatz 1 gegeben sind.
 4 Archivieren die in Absatz 2 genannten Stellen nicht selbstständig, so gilt für sie die
 
@@ -191,7 +184,6 @@ des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
 3
 
 152.11
-
 Art. 8
 
 Grundrechte
@@ -205,6 +197,7 @@ des Gesetzes treffen mit dem Bundesarchiv eine Vereinbarung über die Bildung de
 Unterlagen, deren Sicherung, Aufbewahrung und Vermittlung. Sie sorgen für die
 notwendigen personellen, räumlichen und finanziellen Mittel.
 2 Das Bundesarchiv ist befugt, Registraturen oder Informationsverwaltungsstellen
+
 dieser selbstständig archivierenden Stellen zu besichtigen und Erhebungen über den
 Zustand der dort verwahrten Unterlagen zu machen.
 3 Das Bundesarchiv kann die Zustimmung zur selbstständigen Archivierung wider-
@@ -290,6 +283,7 @@ Bundesarchiv zu diesem Zweck erstellt und publiziert werden.
 sind Verzeichnisse, Listen, Indices, Karteien, Dateien und andere
 Hilfsmittel, die den Zugang zum Archivgut ermöglichen, indem sie es aufzählen
 oder beschreiben.
+
 3 Findmittel, die als solche besonders schützenswerte Personendaten oder Persön-
 
 lichkeitsprofile enthalten, dürfen erst nach Ablauf der Schutzfrist publiziert werden.
@@ -358,9 +352,9 @@ c.
 
 die Handlungsfähigkeit des Bundesrats schwerwiegend zu beeinträchtigen.
 
-4 Ein überwiegendes
+4 Ein
 
-schutzwürdiges privates Interesse gegen die Einsichtnahme
+überwiegendes schutzwürdiges privates Interesse gegen die Einsichtnahme
 kann insbesondere vorliegen, wenn die Akteneinsicht zu einer vorzeitigen Offenbarung von Berufs- oder Fabrikationsgeheimnissen führt.
 
 5 Die Bestände mit besonderen Schutzfristen nach Artikel 12 Absatz 1 des Gesetzes
@@ -430,6 +424,7 @@ Bewilligung der Einsicht während der Schutzfristen
 zuständige Behörde bewilligt die Einsichtnahme während der Schutzfrist,
 wenn die betreffenden Sach- oder Personenunterlagen bereits vor Ablauf der Schutzfrist der Öffentlichkeit zugänglich waren. Vorbehalten bleiben neu aufgetauchte
 überwiegende schutzwürdige öffentliche oder private Interessen gegen die Einsichtnahme.
+
 2 Die zuständige Behörde bewilligt die Einsichtnahme während der verlängerten
 
 Schutzfrist nach Artikel 11 Absätze 1 und 2 des Gesetzes, wenn die Voraussetzungen nach Artikel 16 Absatz 1 erfüllt sind.
@@ -457,7 +452,6 @@ AS 1999 2858
 7
 
 152.11
-
 Art. 19
 
 Grundrechte
@@ -468,7 +462,9 @@ Auflagen und Bedingungen
 1 Die verfügende Behörde kann die Bewilligung zur Einsichtnahme während der
 
 Schutzfristen an Auflagen und Bedingungen knüpfen; sie kann insbesondere verlangen, dass bestimmte Dossierteile nicht ausgewertet oder Daten anonymisiert werden.
-2 Das Bundesarchiv kann von der einsichtnehmenden Person eine schriftliche Erklärung verlangen, dass sie von den Auflagen und Bedingungen Kenntnis genommen
+2 Das Bundesarchiv kann von der einsichtnehmenden Person eine schriftliche Erklä-
+
+rung verlangen, dass sie von den Auflagen und Bedingungen Kenntnis genommen
 hat.
 3 In besonderen Fällen kann die Behörde verlangen, dass ihr der Text vor der Ver-
 
@@ -488,6 +484,7 @@ selbstständig archivierenden Stellen archiviert sind, Auskunft verlangen.
 stellers oder der Gesuchstellerin und entscheidet, ob die Legitimation im Sinne von
 Absatz 1 gegeben ist.
 3 Einem solchen Auskunftsbegehren wird nicht stattgegeben, wenn die Daten nicht
+
 mehr durch den Namen der betroffenen Person erschlossen sind oder wenn die Auskunftserteilung nicht mit einer rationellen Verwaltungsführung vereinbar ist.
 4 Im Übrigen richtet sich das Auskunftsrecht nach der Datenschutzgesetzgebung.
 
@@ -496,12 +493,12 @@ Art. 21
 Bestreitungsvermerk
 (Art. 15 Abs. 3 BGA)
 
-1 Erhält eine betroffene Person Kenntnis
+1 Erhält eine betroffene Person Kenntnis davon, dass in archivierten Unterlagen
 
-davon, dass in archivierten Unterlagen
 Angaben über sie enthalten sind, die sie für unrichtig hält, kann sie dies vermerken
 lassen, nicht aber die Angaben berichtigen.
 2 Der Bestreitungsvermerk ist schriftlich bei der Stelle einzureichen, bei welcher die
+
 Einsichtnahme in die Unterlagen erfolgt ist. Er ist als Bestreitung zu kennzeichnen
 und mit Ort, Datum und Unterschrift der betroffenen Person zu versehen.
 3 Der Bestreitungsvermerk wird den Unterlagen an der entsprechenden Stelle beige-
@@ -512,11 +509,10 @@ Art. 22
 Verfahren bei Verweigerung der Einsichtnahme und Auskunft
 (Art. 9 Abs. 1, 11, 13 Abs. 1 und 15 BGA)
 
-1 Vor
+1 Vor einem abweisenden oder nur teilweise gutheissenden Entscheid ist dem Ge-
 
-einem abweisenden oder nur teilweise gutheissenden Entscheid ist dem
-Gesuchsteller oder der Gesuchstellerin das rechtliche Gehör zu gewähren. Auf
-Wunsch wird eine beschwerdefähige Verfügung erlassen.
+suchsteller oder der Gesuchstellerin das rechtliche Gehör zu gewähren. Auf Wunsch
+wird eine beschwerdefähige Verfügung erlassen.
 8
 
 Archivierungsverordnung
@@ -549,8 +545,7 @@ gut durch eine Bewilligung übertragen. Grundlage der Bewilligung ist ein schrif
 
 a.
 
-eine Vereinbarung über Nutzungsumfang und Höhe der Entschädigung
-zustande gekommen ist;
+eine Vereinbarung über Nutzungsumfang und Höhe der Entschädigung zustande gekommen ist;
 
 b.
 
@@ -561,6 +556,7 @@ c.
 die Nutzungsrechte für die übrigen Benutzerinnen und Benutzer nicht eingeschränkt werden.
 
 3 Wenn die Nutzungsrechte Institutionen oder Personen übertragen werden, die nicht
+
 profitorientiert sind, kann das Bundesarchiv auf eine Entschädigung verzichten.
 4 Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
 5 Für
@@ -598,9 +594,8 @@ Art. 26
 Aufhebung bisherigen Rechts
 
 1 Das Reglement vom 15. Juli 19667 für das Bundesarchiv wird aufgehoben.
-2 Artikel 15 der Verordnung vom 14. Juni 19938 zum Bundesgesetz über den Daten-
+2 Artikel 15 der Verordnung vom 14. Juni 19938 zum Bundesgesetz über den Datenschutz wird aufgehoben.
 
-schutz wird aufgehoben.
 Art. 27
 
 Änderungen bisherigen Rechts
@@ -638,8 +633,7 @@ SR 510.411. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 Archivierungsverordnung
 
 152.11
-
-Anhang 112
+Anhang112
 (Art. 2 Abs. 1)
 
 Liste der Bundesorgane
@@ -678,10 +672,6 @@ Eidgenössische Finanzkontrolle
 
 –
 
-Sekretariat der Finanzkommissionen und der Finanzdelegation der eidgenössischen Räte
-
-–
-
 Eidgenössische Bankenkommission
 
 Eidgenössisches Volkswirtschaftsdepartement
@@ -690,10 +680,6 @@ Eidgenössisches Volkswirtschaftsdepartement
 Wettbewerbskommission
 
 Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
-
-12
-13
-
 –
 
 Büro für Flugunfalluntersuchungen
@@ -714,8 +700,16 @@ Eidgenössische Flugunfallkommission
 
 Eidgenössische Kommunikationskommission
 
-Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2003 2).
+c. Formationen der Armee:
+–
+
+12
+13
+
+Armeestab
+
+Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4525).
 SR 172.010.1
 
 11
@@ -723,11 +717,6 @@ SR 172.010.1
 152.11
 
 Grundrechte
-
-c. Formationen der Armee:
-–
-
-Armeestab
 
 –
 
@@ -793,7 +782,7 @@ Eidgenössische Rekurskommission für Heilmittel
 
 –
 
-Eidgenössische Rekurskommission für medizinische Aus- und Weiterbildung
+Eidgenössische Rekurskommission für die medizinische Aus- und Weiterbildung
 
 Eidgenössisches Justiz- und Polizeidepartement
 
@@ -813,16 +802,14 @@ Eidgenössische Rekurskommission für die Aufsicht über die Privatversicherung
 
 Schweizerische Asylrekurskommission14
 
-Unter Vorbehalt von Art. 21 der V vom 11. Aug. 1999 über die Schweizerische Asylrekurskommission (SR 142.317).
-
-Archivierungsverordnung
-
-152.11
-
 –
 
 Eidgenössische Schiedskommission für die Verwertung von Urheberrechten
 und verwandten Schutzrechten
+
+Unter Vorbehalt von Art. 22 der V vom 18. Dez. 1991 über die Schweizerische Asylrekurskommission (SR 142.317).
+
+Archivierungsverordnung
 
 –
 
@@ -831,6 +818,8 @@ Eidgenössische Rekurskommission für Spielbanken
 –
 
 Rekurskommission für die Adoptionsvermittlung
+
+152.11
 
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 –
@@ -911,8 +900,7 @@ Die Schweizerische Post
 
 –
 
-Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
-Gewässerschutz
+Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz
 
 –
 
@@ -972,9 +960,14 @@ Anhang 316
 
 Liste von Archivgut mit verlängerter Schutzfrist
 (Art. 12 Abs. 1 BGA)
-➾ Archivgut, das einer 50-jährigen Schutzfrist nach Artikel 12 Absatz 1 BGA und
+–
+
+Archivgut, das einer 50-jährigen Schutzfrist nach Artikel 12 Absatz 1 BGA und
 Artikel 14 Absatz 5 VBGA unterliegt.
-➾ Die Liste kann vom Eidgenössischen Departement des Innern geändert oder
+
+–
+
+Die Liste kann vom Eidgenössischen Departement des Innern geändert oder
 ergänzt werden. Die jeweils aktuellste Liste wird beim Bundesarchiv aufbewahrt und ist öffentlich zugänglich. Der nachgeführte Anhang wird jährlich in
 der amtlichen Sammlung veröffentlicht.
 
@@ -982,66 +975,68 @@ Bestandessignatur
 
 Bestandesbezeichnung
 
-E 1002
-
-E 1010 (B)
-1995/534
-E 1010 (C)
-2001/126
-E 1050.7
-1987/184
-E 1050.8
-
-Bundesrat:
-Notizhefte der Protokollführer
-Bundesrat:
-Verhandlungsprotokolle
-Bundesrat:
-Geheimprotokolle
-Bundeskanzlei:
-Initiativen
-Bundeskanzlei:
-Referenden
-Geschäftsprüfungskommissionen
-der Eidg. Räte
-Militärkommissionen der Eidg. Räte19
-
-E 1060.1
-1993/119
-
-Parlamentarische Untersuchungskommission EJPD
-
-E 1003 (–)
-E 1005 (–)
-
-16
-17
-18
-19
-
 Bemerkungen
+
+E 1002 (–)
+
+Bundesrat:
+Notizhefte der Protokollführer ab 1848
+Bundesrat:
+Verhandlungsprotokolle ab 1848
+Bundesrat:
+Geheimprotokolle ab 1848
+Bundeskanzlei:
+Zentrale Ablage 1971–1986
+Bundeskanzlei:
+Zentrale Ablage ab 1987
+Geschäftsprüfungskommissionen
+der eidg. Räte:
+Zentrale Ablage 1969–1994
+Geschäftsprüfungskommissionen
+der eidg. Räte: Zentrale Ablage
+1969–1994
 
 Unbegrenzte Schutzfrist; gilt
 nur für Unterschriftenbögen17.
 Unbegrenzte Schutzfrist; gilt
 nur für Unterschriftenbögen18.
 
-50 Jahre; gilt nur soweit die
-entsprechenden Unterlagen in
-den Beständen des VBS der
-verlängerten Schutzfrist
-unterstehen.
+E 1003 (–)
+E 1005 (–)
+E 1010 (B)
+1995/534
+E 1010 (C)
+2001/126
+E 1050.7
+1987/184
+E 1050.7 (A)
+1999/272,
+Bände 60 und 61
 
-Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2003 2).
-Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1)
-Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1)
-Vorbehältlich Art. 27 Abs. 2 des Geschäftsreglementes des Nationalrates vom
-22. Juni 1990 [AS 1990 954] und Art. 20 Abs. 2 des Geschäftsreglements des Ständerates
-vom 24. Sept. 1986 [AS 1987 2], d.h. dass die Protokolle der Verhandlungen über
-rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der
-Referendumsfrist oder der Volksabstimmung für wissenschaftliche Untersuchungen und
-für die Rechtsanwendung zur Verfügung stehen. Siehe heute Art. 7 der Parlamentsverwaltungsverordnung vom 3. Okt. 2003 (SR 171.115).
+50 Jahre; Kohärenz zu den
+Zugangsbestimmungen zu den
+Unterlagen der PUK EJPD
+wird gewahrt.
+E 1050.7 (B)
+Geschäftsprüfungskommissionen
+50 Jahre; die Oberaufsicht über
+Hauptgruppe 6
+der eidg. Räte: Zentrale Ablage ab 1995 die Tätigkeit des Staatsschutzes
+(Delegation)
+und der Nachrichtendienste
+generiert hochvertrauliche
+Hauptgruppe 7
+Unterlagen.
+(Aufsichtseingaben)
+
+16
+17
+18
+
+Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4525).
+Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
+Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
 
 15
 
@@ -1053,60 +1048,78 @@ Bestandessignatur
 
 Bestandesbezeichnung
 
-E 2001 (E)
+Bemerkungen
 
-Abteilung für politische Angelegenheiten 50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung von fremden Interessen
-(Az. B.24), vorbehältlich
-zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan, die
-eine Verlängerung über
-50 Jahre hinaus bewirken.
-Abteilung für Fremde Interessen
+E 1050.8 (–)
+
+Militärkommissionen der Eidg. Räte19:
+Zentrale Ablage 1946–1991
+
+50 Jahre; gilt nur, soweit die
+entsprechenden Unterlagen in
+den Beständen des VBS der
+verlängerten Schutzfrist unterstehen.
+
+E 1060.1
+1993/119
+
+Parlamentarische Untersuchungskommission für das EJPD:
+Zentrale Ablage 1989–1990
+Parlamentarische Untersuchungskommis- 50 Jahre; Kohärenz zu den
+sion für das eidg. Militärdepartement:
+Zugangsbestimmungen zu den
+Zentrale Ablage 1990–1991
+Unterlagen der PUK EJPD
+wird gewahrt.
+Abteilung für politische Angelegen50 Jahre; gilt nur für Unterheiten und politische Direktion:
+lagen aus Mandaten zur VertreZentrale Ablage 1946–1979
+tung von fremden Interessen
+(Az B.24), vorbehältlich
+zwischenstaatlicher Vereinbarungen, z. B. mit
+Gross_britannien, den USA
+und Japan, die eine Verlängerung über 50 Jahre hinaus
+bewirken.
+Liquidationsstelle, Abteilung und
 50 Jahre; vorbehältlich
-zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan, die
-eine Verlängerung über
-50 Jahre hinaus bewirken.
-Dienst für Fremde Interessen
-50 Jahre; vorbehältlich
-zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan, die
-eine Verlängerung über
-50 Jahre hinaus bewirken.
-Dienst für Fremde Interessen
-50 Jahre; vorbehältlich
-zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan, die
-eine Verlängerung über
-50 Jahre hinaus bewirken.
-Schweizerische diplomatische und
-50 Jahre; gilt nur für Unterkonsularische Vertretungen im Ausland lagen aus Mandaten zur Vertretung von fremden Interessen
-(ab 1966 unter Az. 82), vorbehältlich zwischenstaatlicher
-Vereinbarungen z. B mit
-Grossbritannien, USA und
+Sektion für Fremde Interessen:
+zwischenstaatlicher VereinZentrale Ablage 1939–1954
+barungen, z. B. mit Grossbritannien, den USA und
 Japan, die eine Verlängerung
 über 50 Jahre hinaus bewirken.
-Direktion der Eidg. Bauten
-50 Jahre; gilt nur für Unterlagen betr. klassifizierte
-Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-Amt für Bundesbauten
-50 Jahre; gilt nur für Unterlagen betr. klassifizierte
-Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+Abteilung und Direktion für
+50 Jahre; vorbehältlich
+internationale Organisationen:
+zwischenstaatlicher VereinFremde Interessen 1955–1984
+barungen, z. B. mit Grossbritannien, den USA und
+Japan, die eine Verlängerung
+über 50 Jahre hinaus bewirken.
+Dienst für Fremde Interessen:
+50 Jahre; vorbehältlich
+Zentrale Ablage 1985–1994
+zwischenstaatlicher Vereinbarungen, z. B. mit Grossbritannien, den USA und
+Japan, die eine Verlängerung
+über 50 Jahre hinaus bewirken.
 
-E 2001–02
+E 1060.2 (–)
 
-E 2003-01 (A)
+E 2001 (E)
 
-E 2023-01 (A)
+E 2001–02 (–)
 
-E 2200.1ff
-(bzw. A–Z)
+E 2003–01 (A)
 
-E 3240 (A)
+E 2023–01 (A)
 
-E 3240 (B)
+19
 
 16
 
-Bemerkungen
+Vorbehältlich Art. 27 Abs. 2 des Geschäftsreglementes des Nationalrates vom
+22. Juni 1990 [AS 1990 954] und Art. 20 Abs. 2 des Geschäftsreglements des Ständerates
+vom 24. Sept. 1986 [AS 1987 2], d.h. dass die Protokolle der Verhandlungen über
+rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der
+Referendumsfrist oder der Volksabstimmung, für wissenschaftliche Untersuchungen und
+für die Rechtsanwendung zur Verfügung stehen. Siehe heute: Art. 7 der Parlamentsverwaltungsverordnung vom 3. Okt. 2003 (SR 171.115).
 
 152.11
 
@@ -1118,134 +1131,164 @@ Bestandesbezeichnung
 
 Bemerkungen
 
+E 2200
+[Beständeserie]
+
+Konsularische und diplomatische
+Vertretungen der Schweiz ab 1848
+
+E 3240 (A)
+
+Direktion der Eidg. Bauten:
+Zentrale Ablage 1848–1995
+
+E 3240 (B)
+
+Amt für Bundesbauten:
+Zentrale Ablage 1996–1998
+
 E 3241 (–)
 1971/158
 
-Direktion der Eidg. Bauten: Liegenschaftsverträge
+Direktion der Eidg. Bauten: Liegenschaftsverträge 1848–1998
 
-E 3242
+E 3242 (–)
 
 Direktion der Eidg. Bauten:
-Ingenieurbau (Tiefbau)
+Ingenieurbau (Tiefbau) 1848–1998
 
-50 Jahre; gilt nur für Unterlagen betr. klassifizierte
-Bauten und Anhänge zu den
-Verträgen. Je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; gilt nur für Unterlagen betr. klassifizierte
-Bauten und Anhänge zu den
-Verträgen. Je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; gilt nur für Staatsschutzakten.
-50 Jahre; gilt nur für Staatsschutzakten.
+E 4001 (D)
 
-E 4001 (D) bis (E)
-
-Departementssekretariat des Eidg.
-Justiz- und Polizeidepartements
-E 4010 (A)
+Departementssekretariat des EJPD:
+Zentrale Ablage 1952–1971
+Departementssekretariat des EJPD:
+Zentrale Ablage 1972–1982
 Generalsekretariat des Eidg. Justiz- und
-Polizeidepartements
-E 4113 (A)
+Polizeidepartements:
+Zentrale Ablage 1983–1995
 Zentralstelle für
+zivile Kriegsvorbereitung:
+Zentrale Ablage 1963–1983
+Polizeidienst der Bundesanwaltschaft:
+Zentrale Ablage 1931–1959
+Polizeidienst der Bundesanwaltschaft:
+Zentrale Ablage 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Fichen, Karteien und Sammlungen
+1960–1992
+
+50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung von fremden Interessen
+(ab 1966 unter Az. 82),
+vorbehältlich zwischenstaatlicher Vereinbarungen, z. B.
+mit Grossbritannien, den USA
+und Japan, die eine Verlängerung über 50 Jahre hinaus
+bewirken.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Bauten und Anhänge zu den
+Verträgen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Bauten und Anhänge zu den
+Verträgen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Staatsschutzakten.
+
+E 4001 (E)
+E 4010 (A)
+E 4113 (A)
 1982/54
-zivile Kriegsvorbereitung
-E 4320 (B) und (C) Bundesanwaltschaft:
-Polizeidienst
-E 4320-01 (C) bis Bundesanwaltschaft:
-E 4320-07 (C)
-Polizeidienst
-E 4321 (A)
-Rechtsdienst der Bundesanwaltschaft
-E 4322
-E 4323 (A)
-E 4324 (A)
-E 4326 (A)
-E 4327 (A)
-E 4380 (B)
-1990/96
-E 4800.3
-E 4800.4
-E 4800.7
-
-Zentralpolizeibüro:
-Sammlungen und Dokumentationen
-Zentralpolizeibüro:
-Falschgeld
-Zentralpolizeibüro:
-Betäubungsmittel
-Zentralpolizeibüro:
-Interpol-Dienst
-Bundesanwaltschaft:
-Diverse Unterlagen
-Bundesamt für Geistiges Eigentum
+E 4320 (B)
+E 4320 (B)
+E 4320–01 (C)
 
 50 Jahre; gilt nur für Staatsschutzakten.
-50 Jahre; gilt nur für Staatsschutzakten.
-50 Jahre; gilt nur für Staatsschutzakten.
 
-50 Jahre; gilt nur für Staatsschutzakten.
-50 Jahre; gilt nur für Wiedereinsetzungsgesuche
-Handakten Bundesanwalt Rudolf Gerber 50 Jahre; gilt nur für Staatsschutzakten.
-Handakten Bundesanwalt Werner Lüthi 50 Jahre; gilt nur für Staatsschutzakten.
-Bundesanwaltschaft
 50 Jahre; gilt nur für Staatsschutzakten.
 
 17
 
 152.11
 
-Bestandessignatur
-
 Grundrechte
+
+Bestandessignatur
 
 Bestandesbezeichnung
 
-E 5460 (A) und (B) Bundesamt für Militärflugwesen und
-Fliegerabwehr
+Bemerkungen
 
-E 5460–01
-1998/162
+E 4320–02 (C)
 
-Bundesamt für Militärflugwesen und
+Polizeidienst der Bundesanwaltschaft:
+Jura-Konflikt 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Divine Light Zentrum DLZ 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Gegenoperationen 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Internationales 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Ungarn 1960–1992
+Polizeidienst der Bundesanwaltschaft:
+Verbindungsbüro 1960–1992
+Rechtsdienst der Bundesanwaltschaft:
+Zentrale Ablage 1931–2001
+Schweizerisches Zentralpolizeibüro:
+Datensammlungen und Dokumentationen bis 1992
+Schweizerisches Zentralpolizeibüro:
+Falschgeld bis 1992
+Schweizerisches Zentralpolizeibüro:
+Betäubungsmittel bis 1992
+Schweizerisches Zentralpolizeibüro:
+Interpol-Dienst bis 1992
+Polizeidienst der Bundesanwaltschaft:
+Diverse Unterlagen 1935–1992
+Bundesamt für Geistiges Eigentum:
+Zentrale Ablage 1984–1995
+Bundesanwaltschaft: Handakten
+Bundesanwalt Rudolf Gerber
+Bundesanwaltschaft: Handakten
+Bundesanwalt Werner Lüthi
+Bundesanwaltschaft: Handakten
+Adrian Florian
+Abteilung für Flugwesen und
 Fliegerabwehr:
-Elektronische Kriegsführung
+Zentrale Ablage 1950–1975
 
-E 5461 (A)
-1992/292
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
 
-Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz
+E 4320–03 (C)
+E 4320–04 (C)
+E 4320–05 (C)
+E 4320–06 (C)
+E 4320–07 (C)
+E 4321 (A)
+E 4322 (–)
+E 4323 (A)
+E 4324 (A)
+E 4326 (A)
+E 4327 (–)
+E 4380 (B)
+1990/96
+E 4800.3 (–)
+E 4800.4 (–)
+E 4800.7 (–)
+E 5460 (A)
 
-E 5461 (B)
-1992/293
-
-Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz
-
-E 5462 (A)
-1995/94
-
-Flieger- und Fliegerabwehrnachrichtendienst
-
-E 5465 (B) und (C) Direktion für Militärflugplätze
-
-E 5465 (D)
-
-Abteilung für Militärflugplätze
-
-E 5480 (A)
-
-Abteilung (Waffenchef) für Genie und
-Festungen
-
-E 5480 (B)
-
-Abteilung für Genie und Festungen
-
-E 5480 (C)
-
-Bundesamt für Genie und Festungen
+E 5460 (B)
 
 20
 
@@ -1253,8 +1296,15 @@ Bundesamt für Genie und Festungen
 
 SR 510.411
 
-Bemerkungen
+Bundesamt für Militärflugwesen und
+Fliegerabwehr:
+Zentrale Ablage 1976–1995
 
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Wiedereinsetzungsgesuche
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
 50 Jahre; gilt nur für speziell
 bezeichnete klassifizierte
 Unterlagen gem. Informationsschutzverordnung vom 1. Mai
@@ -1262,33 +1312,7 @@ Unterlagen gem. Informationsschutzverordnung vom 1. Mai
 50 Jahre; gilt nur für speziell
 bezeichnete klassifizierte
 Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+19907 Art. 15 Abs. 2.
 
 152.11
 
@@ -1300,75 +1324,192 @@ Bestandesbezeichnung
 
 Bemerkungen
 
+E 5460–01
+1998/162
+
+Bundesamt für Militärflugwesen und
+Fliegerabwehr:
+Elektronische Kriegsführung
+1976–1995
+
+E 5461 (A)
+1992/292
+
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz 1968–1976
+
+E 5461 (B)
+1992/293
+
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz 1977–1995
+
+E 5462 (A)
+1995/94
+
+Flieger- und Fliegerabwehrnachrichtendienst:
+Zentrale Ablage
+
+E 5465 (B)
+
+Direktion für Militärflugplätze:
+Zentrale Ablage 1953–1963
+
+E 5465 (C)
+
+Direktion für Militärflugplätze:
+Zentrale Ablage 1964–1968
+
+E 5465 (D)
+
+Abteilung für Militärflugplätze:
+Zentrale Ablage ab 1969
+
+E 5480 (A)
+
+Abteilung und Waffenchef für Genie:
+Zentrale Ablage 1910–1950
+
+E 5480 (B)
+
+Abteilung für Genie und Festungswesen:
+Zentrale Ablage 1951–1978
+
+E 5480 (C)
+
+Bundesamt für Genie und Festungen:
+Zentrale Ablage ab 1979
+
 E 5481 (–)
 
-Büro für Befestigungsbauten
+Büro und Abteilung für Befestigungsbauten:
+Zentrale Ablage 1886–1950
 
-E 5485 (A)
-
-Festungsbüro Sargans
-
-E 5486 (A)
-
-Baubüro Sargans
-
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2.
 50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
 über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
 über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
 über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-
-E 5562
-E 5563
-
-Militärische Sicherheitsdienste
-Stab der Gruppe für Generalstabsdienste:
-Projekt 26
-Untergruppe Nachrichtendienst und
-Abwehr im Generalstab
-Zentralstelle für Organisationsfragen
-der Bundesverwaltung:
-Betrieblich-organisatorische Baufragen
-
-E 5564
-E 6501 (–)
-1988/160
-
-E 8170 (D)
-
-Bundesamt für Wasserwirtschaft
-
-E 8171
-E 9500.222
-1993/116
-
-Eidg. Amt für Wasserwirtschaft: Flussbau und Talsperren
-Aktenkommission Kinder der Landstrasse
-
-E 9500.222
-1993/302
-E 9500.222
-1995/235
-
-Aktenkommission Kinder der Landstrasse
-Aktenkommission Kinder der Landstrasse
-
-50 Jahre; gilt nur für Unterlagen betr. klassifizierte
-Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
 über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; gilt nur für Az. 33
-Staumauern, kriegswirtschaftliche Massnahmen.
-50 Jahre; gilt nur für Flutwellenberechnungen.
-100 Jahre; gilt nur für Einzelfalldossier der betroffenen
-Personen.
-100 Jahre
-100 Jahre
 
 19
 
 152.11
 
+Grundrechte
+
+Bestandessignatur
+
+Bestandesbezeichnung
+
+Bemerkungen
+
+E 5485 (A)
+
+Festungsbüro Sargans:
+Zentrale Ablage
+
+E 5486 (A)
+
+Baubüro Sargans:
+Zentrale Ablage
+
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; Gefährdung der
+inneren und äusseren Sicherheit
+der Eidgenossenschaft und der
+Beziehungen zu den Nachbarn.
+
+E 5560 (D)
+Stab der Gruppe für Generalstabs719/1: Operative
+dienste: Zentrale Ablage ab 1994
+Übungen;
+719/2: Kurse des
+Armeestabes;
+719/5: Übungen der
+Stäbe (AK, DIV),
+Allgemeines;
+719/5.1: FAK 1;
+719/5.2: FAK 2;
+719/5.3: Geb. AK 3;
+719/5.4: FAK 4;
+719/5.5: Übungen
+der Fl und Flab;
+719/21: Kurse für
+Landesverteidigungsübungen und
+Op Übungen
+E 5562 (–)
+Militärische Sicherheitsdienste:
+Zentrale Ablage
+E 5563 (–)
+Stab der Gruppe für Generalstabsdienste:
+Projekt 26 1969–1995
+E 5564 (–)
+Untergruppe Nachrichtendienst und
+Abwehr:
+Verschiedene Unterlagen
+E 6501 (–)
+Bundesamt für Organisation:
+1988/160
+Betrieblich-organisatorische
+Bauplanung 1954–1990 der
+Bundesverwaltung
+E 8170 (D)
+
+Eidg. Amt für Wasserwirtschaft:
+Zentrale Ablage 1938–1999
+
+E 8171 (–)
+
+Eidg. Amt für Wasserwirtschaft:
+Flussbau und Talsperren 1930–1999
+Aktenkommission «Kinder der Landstrasse»: Zentrale Ablage 100 Jahre;
+ausser für die allgemeinen Akten der
+Akzession 1993/116, Band 1–6
+
+E 9500.222
+1993/116
+
 20
 
-Grundrechte
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Az 33
+Staumauern, kriegswirtschaftliche Massnahmen.
+50 Jahre; gilt nur für Flutwellenberechnungen.
+100 Jahre; ausser für die
+allgemeinen Akten Band 1–6.
