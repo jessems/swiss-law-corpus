@@ -1,0 +1,39 @@
+---
+jurisdiction: "BL"
+number: "381.5"
+title: "Landratsbeschluss betreffend die Erteilung einer Schürfkonzession zur Erforschung des Kantonsgebietes auf das Vorkommen von Erdgas und Erdöl"
+lang: "de"
+version: "1974-05-06"
+source: "https://bl.clex.ch/api/de/texts_of_law/381.5/versions/498/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2567"
+format: "lexwork"
+---
+
+381.5
+
+Landratsbeschluss betreffend die Erteilung einer Schürfkonzession zur Erforschung des Kantonsgebietes auf das Vorkommen von Erdgas und Erdöl
+
+Vom 06.05.1974 (Stand 06.05.1974)
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf das Gesetz vom 7. Februar 1876[^1] betreffend das Bergbauregal und den Landratsbeschluss vom 6. Januar 1919[^2] betreffend das Bergwerkseigentum sowie auf einen Bericht des Regierungsrates vom 8. Januar 1974, beschliesst:
+
+###### § 1
+
+<sup>1</sup> Die Schürfkonzession zur Erforschung des basellandschaftlichen Kantonsgebietes auf das Vorkommen von Erdgas und Erdöl wird genehmigt und der Regierungsrat ermächtigt, der Swisspetrol Holding AG, Zug, zuhanden einer zu gründenden Baselland Petrol AG mit Sitz in Liestal die Konzession auszuhändigen.
+
+GS –
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 06.05.1974 | 06.05.1974 | Erlass | Erstfassung | GS – |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 06.05.1974 | 06.05.1974 | Erstfassung | GS – |
+
+[^1]: GS 10.675, SGS 381
+[^2]: GS 16.638, SGS 381.1
