@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2002-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20021126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20021126-de-pdf-a.pdf"
+version: "2004-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20040610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20040610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 9. September 2003)
+(Stand am 24. August 2004)
 
 Art. 1
 
@@ -28,15 +28,17 @@ Art. 1
 
 A. Artikel 4 Absatz 1quater
 Nach Artikel 4 Absatz 1ter des Protokolls3 wird folgender Absatz eingefügt:
-1quater. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der nicht
-Vertragspartei des Protokolls ist.
+1quater. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
+Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der
+nicht Vertragspartei des Protokolls ist.
 B. Artikel 4 Absatz 2quater
 Nach Artikel 4 Absatz 2ter des Protokolls wird folgender Absatz eingefügt:
 2quater. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
 Vertragspartei die Ausfuhr des geregelten Stoffes in Anlage E in jeden Staat, der
 nicht Vertragspartei des Protokolls ist.
 C. Artikel 4 Absätze 5 bis 7
-In Artikel 4 Absätze 5 bis 7 des Protokolls werden die Worte und Gruppe II der Anlage C durch folgende Worte ersetzt: , Gruppe II der Anlage C und Anlage E
+In Artikel 4 Absätze 5 bis 7 des Protokolls werden die Worte und Gruppe II der
+Anlage C durch folgende Worte ersetzt: , Gruppe II der Anlage C und Anlage E
 D. Artikel 4 Absatz 8
 In Artikel 4 Absatz 8 des Protokolls werden die Worte Artikel 2G durch folgende
 Worte ersetzt: Artikel 2G und 2H
@@ -74,8 +76,9 @@ F. Artikel 4B
 Lizenzerteilung
 
 Folgender Artikel wird als Artikel 4B in das Protokoll eingefügt:
-1. Jede Vertragspartei richtet bis zum 1. Januar 2000 oder innerhalb von drei Monaten ab dem Zeitpunkt, zu dem dieser Artikel für sie in Kraft tritt, je nachdem welcher Zeitpunkt der spätere ist, ein System zur Lizenzerteilung für die Einfuhr und
-Ausfuhr von neuen, gebrauchten, wiederverwerteten und zurückgewonnenen geregelten Stoffen der Anlagen A–E ein und setzt es um.
+1. Jede Vertragspartei richtet bis zum 1. Januar 2000 oder innerhalb von drei Monaten ab dem Zeitpunkt, zu dem dieser Artikel für sie in Kraft tritt, je nachdem welcher
+Zeitpunkt der spätere ist, ein System zur Lizenzerteilung für die Einfuhr und Ausfuhr von neuen, gebrauchten, wiederverwerteten und zurückgewonnenen geregelten
+Stoffen der Anlagen A–E ein und setzt es um.
 2. Ungeachtet des Absatzes 1 dieses Artikels kann jede der in Artikel 5 Absatz 1
 bezeichneten Vertragsparteien, die sich nicht in der Lage sieht, ein System zur
 Lizenzerteilung für die Einfuhr und Ausfuhr von geregelten Stoffen der Anlagen C
@@ -83,9 +86,9 @@ und E einzurichten und umzusetzen, solche Massnahmen bis 1. Januar 2005 beziehun
 3. Innerhalb von drei Monaten ab dem Zeitpunkt der Einführung ihres Systems zur
 Lizenzerteilung berichtet jede Vertragspartei dem Sekretariat über die Einrichtung
 und die Wirkungsweise des Systems.
-4. Das Sekretariat erstellt in regelmässigen Abständen eine Liste der Vertragsparteien, die ihm über ihre Systeme zur Lizenzerteilung berichtet haben, und übermittelt sie allen Vertragsparteien; das Sekretariat übersendet diese Angaben an den
-Durchführungsausschuss zur Prüfung und zur Abgabe geeigneter Empfehlungen an
-die Vertragsparteien.
+4. Das Sekretariat erstellt in regelmässigen Abständen eine Liste der Vertragsparteien, die ihm über ihre Systeme zur Lizenzerteilung berichtet haben, und übermittelt
+sie allen Vertragsparteien; das Sekretariat übersendet diese Angaben an den Durchführungsausschuss zur Prüfung und zur Abgabe geeigneter Empfehlungen an die
+Vertragsparteien.
 Art. 2
 
 Verhältnis zur Änderung 1992
@@ -107,8 +110,9 @@ Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
 0.814.021.3
 
-Ozonschicht führen, sind. Ist diese Bedingung bis zu dem genannten Tag nicht erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem
-sie erfüllt worden ist.
+Ozonschicht führen, sind. Ist diese Bedingung bis zu dem genannten Tag nicht
+erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu
+dem sie erfüllt worden ist.
 2. Für die Zwecke des Absatzes 1 zählt eine von einer Organisation der regionalen
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
 den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
@@ -122,13 +126,11 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich der Änderung am 28. Juli 2003
+Geltungsbereich der Änderung am 10. Juni 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-In-Kraft-Treten
 
 Ägypten
 Antigua und Barbuda
@@ -139,10 +141,13 @@ Bahrain
 Bangladesch
 Barbados
 Bolivien
+Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
 Burundi
 Chile
+Cook-Inseln
+Dänemark*
 Deutschland
 Dschibuti
 El Salvador
@@ -150,6 +155,7 @@ Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Finnland
+Frankreich
 Gabun
 Georgien
 Grenada
@@ -162,185 +168,219 @@ Iran
 Island
 Israel
 Italien
+Jamaika
 Japan
 Jemen
 Jordanien
 Kanada
 Kap Verde
 Kenia
-Kirgisistan
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Korea (Nord-)
 
 20. Juli
-2000
 10. Februar
-2000
 15. Februar
-2001
-28. September 2000
+28. September
 5. Januar
-1999
 13. März
-2001
 27. Juli
-2001
-10. Dezember 2002 B
+10. Dezember
 12. April
-1999 B
-24. November 1999
-11. November 2002
+11. August
+24. November
+11. November
 18. Oktober
-2001
 17. Juni
-1998
+22. Dezember
+24. September
 5. Januar
-1999
 30. Juli
-1999 B
-8. Dezember 2000 B
+8. Dezember
 11. April
-2003 B
 
-18. Oktober 2000
-10. Mai
 2000
-16. Mai
-2001
-27. Dezember 2000
-10. November 1999
-11. Juni
-2001
-25. Oktober 2001
-10. März
-2003
-10. November 1999
-22. Februar
 2000
-9. Februar
-2003
-16. Januar
-2002
-10. November 1999
-10. November 1999
-10. November 1999
-8. März
 2001
-10. Juli
-2003
-
-17. November 2000
-18. Juni
+2000
+1999
 2001
-4. Dezember 2000 B
-12. Juli
-2000 B
-20. Mai
-1999 B
-21. Januar
+2001
 2002 B
-12. November 2002 B
-23. Juli
-1999
-29. März
-2000 B
-3. März
+1999 B
 2003 B
-17. Oktober
-2001
-8. Februar
-2000
-28. Mai
-2003
-1. Mai
-2001
-30. August
+1999
 2002
-23. April
-2001 B
-3. Februar
-1999
-27. März
+2001
 1998
-31. Juli
-2001 B
-12. Juli
-2000
-13. Mai
-2003
-16. Juni
 2003 B
-2. Dezember 2002 B
-19. Oktober
+2003
+1999
+1999 B
+2000 B
+2003 B
+
+18. Oktober
+10. Mai
+16. Mai
+27. Dezember
+10. November
+11. Juni
+25. Oktober
+10. März
+10. November
+9. November
+22. Februar
+9. Februar
+16. Januar
+10. November
+23. März
+23. Dezember
+10. November
+10. November
+8. März
+10. Juli
+
+2000
+2000
+2001
+2000
+1999
+2001
+2001
+2003
+1999
+2003
+2000
+2003
+2002
+1999
+2004
+2003
+1999
+1999
+2001
+2003
+
+17. November
+18. Juni
+25. Juli
+4. Dezember
+12. Juli
+20. Mai
+21. Januar
+12. November
+23. Juli
+29. März
+3. März
+17. Oktober
+8. Februar
+28. Mai
+1. Mai
+24. September
+30. August
+23. April
+3. Februar
+27. März
+31. Juli
+12. Juli
+
+2000
+2001
+2003
+2000 B
+2000 B
+1999 B
+2002 B
+2002 B
+1999
+2000 B
+2003 B
+2001
+2000
+2003
+2001
+2003 B
+2002
 2001 B
-13. Dezember 2001 B
+1999
+1998
+2001 B
+2000
 
 15. Februar
-2001
-16. September 2001
+16. September
+23. Oktober
 4. März
-2001
-10. Oktober 2000
-10. November 1999
+10. Oktober
+10. November
 21. April
-2002
 10. Februar
-2003
-10. November 1999
+10. November
 27. Juni
-2000
 1. Juni
-2003
 15. Januar
-2002
 8. Mai
-2000
 26. August
-2003
 30. Juli
-2001
-28. November 2002
+23. Dezember
+28. November
 22. Juli
+10. November
+10. November
+29. Oktober
+10. Oktober
+
 2001
-10. November 1999
-10. November 1999
-29. Oktober 2001
-10. Oktober 2000
-11. August
+2001
 2003
-14. September 2003
-2. März
+2001
+2000
+1999
+2002
 2003
-17. Januar
+1999
+2000
+2003
 2002
-13. März
+2000
+2003
+2001
+2003
 2002
+2001
+1999
+1999
+2001
+2000
 
 4
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+In-Kraft-Treten
 
-0.814.021.3
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
+Kirgisistan
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuwait
 Lettland
 Libanon
+Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malaysia
 Malediven
 Mali
+Malta
 Marshallinseln
 Mauritius
 Mazedonien
@@ -352,174 +392,210 @@ Tokelau
 Niederlande
 Niger
 Nigeria
+Niue
 Norwegen
 Österreich
 Palau
 Panama
 Paraguay
 Polen
+Portugal
+Ruanda
 Rumänien
 Salomoninseln
 Samoa
-São Tomé und Príncipe
-Schweden
-Schweiz
-Senegal
-Seychellen
-Sierra Leone
-Singapur
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
 St. Kitts und Nevis
 St. Lucia
-Syrien
+São Tomé und Príncipe
+Schweden
 
+13. Mai
+16. Juni
+2. Dezember
+19. Oktober
+13. Dezember
 19. August
-1998
-8. September 2000
+8. September
 13. Juni
-2003 B
 14. Juni
-2002
 31. Juli
-2000 B
+23. Dezember
+17. März
 8. Februar
-1999
 16. Januar
-2002 B
 26. Oktober
-2001
-27. September 2001
+27. September
 7. März
-2003
+22. Dezember
 27. Januar
-2003 B
 24. März
-2003
 31. August
-1999 B
-27. November 2001 B
+27. November
 26. Juli
-2001
 28. März
-2002
 3. Juni
-1999
 3. Juni
-1999
 21. Februar
-2000
 8. Oktober
-1999
-27. September 2001
-30. Dezember 1998
+27. September
+22. Dezember
+30. Dezember
 7. August
-2000
 29. Mai
-2001 B
 5. März
-1999
 27. April
-2001
-6. Dezember 1999
+6. Dezember
+3. Oktober
+7. Januar
 21. Mai
-2001
 17. August
-1999 B
 4. Oktober
-2001
-19. November 2001 B
-12. Juli
-1999
-28. August
-2002
-12. August
-1999 B
-26. August
-2002 B
-29. August
-2001 B
-22. September 2000 B
-3. November 1999
-15. November 1999
-1. August
-2001 B
-11. Mai
-1999
-20. August
-1999 B
 25. Februar
-1999
 24. August
-1999 B
-30. November 1999 B
+19. November
+12. Juli
 
-10. November 1999
-7. Dezember 2000
-11. September 2003
-12. September 2002
-29. Oktober 2000
-10. November 1999
+0.814.021.3
+
+In-Kraft-Treten
+
+2003
+2003 B
+2002 B
+2001 B
+2001 B
+1998
+2000
+2003 B
+2002
+2000 B
+2003
+2004
+1999
+2002 B
+2001
+2001
+2003
+2003
+2003 B
+2003
+1999 B
+2001 B
+2001
+2002
+1999
+1999
+2000
+1999
+2001
+2003 B
+1998
+2000
+2001 B
+1999
+2001
+1999
+2003
+2004 B
+2001
+1999 B
+2001
+1999
+1999 B
+2001 B
+1999
+
+11. August
+14. September
+2. März
+17. Januar
+13. März
+10. November
+7. Dezember
+11. September
+12. September
+29. Oktober
+22. März
+15. Juni
+10. November
 16. April
-2002
 24. Januar
-2002
-26. Dezember 2001
+26. Dezember
 5. Juni
-2003
+21. März
 27. April
-2003
 22. Juni
-2003
-29. November 1999
+29. November
 25. Februar
-2002
-24. Oktober 2001
+24. Oktober
 26. Juni
-2002
-10. November 1999
-10. November 1999
+10. November
+10. November
 21. Mai
-2000
 6. Januar
-2000
-26. Dezember 2001
-10. November 1999
-5. November 2000
+26. Dezember
+21. März
+10. November
+5. November
 27. August
-2001
-10. November 1999
+10. November
 26. Juli
-2001
 5. März
-2000
+1. Januar
+6. April
 19. August
-2001
-15. November 1999
+15. November
 2. Januar
-2002
+10. November
+22. November
 17. Februar
+10. November
+
+2003
+2003
+2003
 2002
-10. November 1999
-26. November 2002
-10. November 1999
-24. November 2002
-27. November 2001
-21. Dezember 2000
-1. Februar
+2002
+1999
 2000
-13. Februar
+2003
+2002
 2000
-30. Oktober 2001
-10. November 1999
-18. November 1999
-10. November 1999
-22. November 1999
-28. Februar
+2004
+2004
+1999
+2002
+2002
+2001
+2003
+2004
+2003
+2003
+1999
+2002
+2001
+2002
+1999
+1999
 2000
+2000
+2001
+2004
+1999
+2000
+2001
+1999
+2001
+2000
+2004
+2004
+2001
+1999
+2002
+1999
+1999
+2002
+1999
 5
 
 0.814.021.3
@@ -531,71 +607,164 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
+Schweiz
+Senegal
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+Sudan
+Syrien
 Tansania
 Thailand
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
 Tuvalu
+Türkei
 Uganda
 Ungarn
 Uruguay
 Venezuela
+Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
-6. Dezember 2002
-23. Juni
-2003
-26. November 2001
-10. Juni
-1999
-30. Mai
-2001
-5. November 1999
-19. Oktober
-1999
-31. August
-2000
-23. November 1999 B
-26. Juli
-1999
-16. Februar
-2000 B
-13. Mai
-2002
-12. Oktober
-2001
-2. Juni
-2003
-
-6. März
-2003
-22. September 2003
-24. Februar
-2002
-10. November 1999
 28. August
-2001
-3. Februar
-2000
-17. Januar
-2000
-29. November 2000
-21. Februar
-2000
-10. November 1999
-16. Mai
-2000
-11. August
-2002
-10. Januar
-2002
+12. August
+26. August
+29. August
+22. September
+3. November
+15. November
+1. August
+11. Mai
+20. August
+18. Mai
+30. November
+6. Dezember
+23. Juni
+26. November
+26. November
+10. Juni
+30. Mai
+5. November
+19. Oktober
 31. August
-2003
+24. Oktober
+23. November
+26. Juli
+16. Februar
+13. Mai
+1. Oktober
+12. Oktober
+2. Juni
+
+*
 
 6
+
+In-Kraft-Treten
+
+2002
+1999 B
+2002 B
+2001 B
+2000 B
+1999
+1999
+2001 B
+1999
+1999 B
+2004 B
+1999 B
+2002
+2003
+2001
+2003
+1999
+2001
+1999
+1999
+2000
+2003
+1999 B
+1999
+2000 B
+2002
+2003
+2001
+2003
+
+26. November
+10. November
+24. November
+27. November
+21. Dezember
+1. Februar
+13. Februar
+30. Oktober
+10. November
+18. November
+16. August
+28. Februar
+6. März
+22. September
+24. Februar
+24. Februar
+10. November
+28. August
+3. Februar
+17. Januar
+29. November
+24. Januar
+21. Februar
+10. November
+16. Mai
+11. August
+30. Dezember
+10. Januar
+31. August
+
+2002
+1999
+2002
+2001
+2000
+2000
+2000
+2001
+1999
+1999
+2004
+2000
+2003
+2003
+2002
+2004
+1999
+2001
+2000
+2000
+2000
+2004
+2000
+1999
+2000
+2002
+2003
+2002
+2003
+
+Erklärungen siehe hiernach.
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.

@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2002-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20021126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20021126-it-pdf-a.pdf"
+version: "2004-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20040610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20040610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 9 settembre 2003)
+(Stato 24 agosto 2004)
 
 Art. 1
 
@@ -28,17 +28,18 @@ Emendamento
 
 A. Articolo 4 paragrafo 1quater
 Dopo il paragrafo 1ter dell’articolo 4 del Protocollo3 va inserito il seguente paragrafo:
-1quater. Entro un anno dalla data di entrata in vigore del presente paragrafo, ogni
-Parte interdirà l’importazione della sostanza controllata di cui in Allegato E da tutti
-gli Stati che non sono Parte al presente Protocollo.
+1quater. Entro un anno dalla data di entrata in vigore del presente paragrafo, ogni Parte
+interdirà l’importazione della sostanza controllata di cui in Allegato E da tutti gli Stati
+che non sono Parte al presente Protocollo.
 B. Articolo 4 paragrafo 2quater
 Dopo il paragrafo 2ter dell’articolo 4 del Protocollo va inserito il seguente paragrafo:
-2quater. Dopo un anno dalla data di entrata in vigore del presente paragrafo, ogni
-Parte interdirà l’esportazione della sostanza controllata di cui in Allegato E verso
-tutti gli Stati che non sono Parte al presente Protocollo.
+2quater. Dopo un anno dalla data di entrata in vigore del presente paragrafo, ogni Parte
+interdirà l’esportazione della sostanza controllata di cui in Allegato E verso tutti gli
+Stati che non sono Parte al presente Protocollo.
 C. Articolo 4 paragrafi 5–7
 Nei paragrafi 5–7 dell’articolo 4 del Protocollo, le parole: e del gruppo II
-dell’Allegato C saranno sostituite da: e del gruppo II dell’Allegato C e dell’Allegato E
+dell’Allegato C saranno sostituite da: e del gruppo II dell’Allegato C e dell’Allegato
+E
 D. Articolo 4 paragrafo 8
 Nel paragrafo 8 dell’articolo 4 del Protocollo, le parole: l’articolo 2G saranno
 sostituite da: gli articoli 2G e 2H
@@ -47,11 +48,10 @@ E. Articolo 4A
 Controllo del commercio con le Parti
 
 Al Protocollo va aggiunto il seguente articolo 4A:
-
 RU 2003 3288; FF 2002 906
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
 2
 RU 2003 3287
 3
@@ -64,27 +64,31 @@ RS 0.814.021
 Protezione dell’equilibrio ecologico
 
 1. Qualora, dopo la data di dismissione ad essa applicabile per una sostanza
-controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare agli obblighi di cui al Protocollo, non sia in grado di sospendere la produzione di quella sostanza per consumo interno, diverso dagli usi che le Parti hanno
+controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare agli obblighi di cui al Protocollo, non sia in grado di sospendere la produzione
+di quella sostanza per consumo interno, diverso dagli usi che le Parti hanno
 convenuto essere usi di primaria importanza, vieterà l’esportazione di quantità usate,
 riciclate e recuperate di quella sostanza, per scopi diversi dalla distruzione.
 2. Il paragrafo 1 del presente articolo si applica senza pregiudicare il contenuto
-dell’articolo 11 della Convenzione e la procedura di non ottemperanza messa a
-punto ai sensi dell’articolo 8 del Protocollo.
+dell’articolo 11 della Convenzione e la procedura di non ottemperanza messa a punto
+ai sensi dell’articolo 8 del Protocollo.
 F. Articolo 4B
 
 Autorizzazioni
 
 Al Protocollo va aggiunto il seguente articolo 4B:
-1. Ogni Parte, entro il 1° gennaio 2000 o entro tre mesi dalla data di entrata in vigore del presente articolo per essa a seconda della data posteriore, creerà ed attuerà un
-sistema per autorizzare le importazioni e le esportazioni di sostanze controllate nuove, usate, riciclate e recuperate di cui agli Allegati A à E.
+1. Ogni Parte, entro il 1° gennaio 2000 o entro tre mesi dalla data di entrata in vigore
+del presente articolo per essa a seconda della data posteriore, creerà ed attuerà un
+sistema per autorizzare le importazioni e le esportazioni di sostanze controllate nuove,
+usate, riciclate e recuperate di cui agli Allegati A à E.
 2. Fermo restando il paragrafo 1 del presente articolo, ogni Parte che agisce ai sensi
-del paragrafo 1 dell’articolo 5 e che decide di non essere in grado di creare ed attuare un sistema per autorizzare le importazioni e le esportazioni di sostanze controllate
-di cui agli Allegati C ed E, può rinviare l’adozione di tali misure fino al 1° gennaio
-2005, rispettivamente fino al 1° gennaio 2002.
+del paragrafo 1 dell’articolo 5 e che decide di non essere in grado di creare ed attuare
+un sistema per autorizzare le importazioni e le esportazioni di sostanze controllate di
+cui agli Allegati C ed E, può rinviare l’adozione di tali misure fino al 1° gennaio 2005,
+rispettivamente fino al 1° gennaio 2002.
 3. Ogni Parte, entro tre mesi dalla data in cui ha adottato il suo sistema di autorizzazione, riferisce al Segretariato circa la creazione ed il funzionamento di tale sistema.
-4. Il Segretariato preparerà e distribuirà periodicamente a tutte le Parti un elenco
-delle Parti che hanno ad esso inviato la relazione sui loro sistemi di autorizzazione
-ed inoltrerà tali informazioni al Comitato Esecutivo, che li esaminerà ed elaborerà le
+4. Il Segretariato preparerà e distribuirà periodicamente a tutte le Parti un elenco delle
+Parti che hanno ad esso inviato la relazione sui loro sistemi di autorizzazione ed
+inoltrerà tali informazioni al Comitato Esecutivo, che li esaminerà ed elaborerà le
 adeguate raccomandazioni alle Parti.
 Art. 2
 
@@ -98,35 +102,40 @@ Art. 3
 
 Entrata in vigore
 
-1. Il presente emendamento entra in vigore il 1° gennaio 1999, a condizione che
-siano stati depositati almeno venti strumenti di ratifica, accettazione, approvazione o
+1. Il presente emendamento entra in vigore il 1° gennaio 1999, a condizione che siano
+stati depositati almeno venti strumenti di ratifica, accettazione, approvazione o
 adesione da parte di Stati o organizzazioni regionali di integrazione economica che
-sono Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo strato
-di ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra
-in vigore il novantanovesimo giorno successivo a quello in cui la condizione è
+sono Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo strato di
+ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
+vigore il novantanovesimo giorno successivo a quello in cui la condizione è
 soddisfatta.
-
 2
-
-0.814.021.3
 
 Sostanze che impoveriscono lo strato d’ozono –
 Emendamento al Protocollo di Montreal del 17 settembre 1997
+
+0.814.021.3
 
 2. Ai fini del paragrafo 1, gli strumenti depositati dalle organizzazioni regionali di
 integrazione economica non sono aggiunti al computo di quelli depositati dagli Stati
 membri di tale organizzazione.
 3. Una volta entrato in vigore ai sensi del paragrafo 1, per tutte le altre Parti al
-Protocollo il presente strumento entra in vigore il novantanovesimo giorno successivo al deposito da parte di queste ultime del relativo strumento di ratifica, accettazione o approvazione.
+Protocollo il presente strumento entra in vigore il novantanovesimo giorno successivo
+al deposito da parte di queste ultime del relativo strumento di ratifica, accettazione o
+approvazione.
 (Seguono le firme)
 
-Campo d’applicazione dell’emendamento il 28 luglio 2003
+3
+
+0.814.021.3
+
+Protezione dell’equilibrio ecologico
+
+Campo d’applicazione dell’emendamento il 10 giugno 2004
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-
-Entrata in vigore
 
 Antigua e Barbuda
 Argentina
@@ -137,6 +146,7 @@ Bahrein
 Bangladesh
 Barbados
 Bolivia
+Bosnia e Erzegovina
 Bulgaria
 Burkina Faso
 Burundi
@@ -148,18 +158,27 @@ Cipro
 Colombia
 Comore
 Comunità europea
-(CE/UE/CEE)
+(CE/ UE/CEE)
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
 Croazia
+Danimarca*
 Egitto
 El Salvador
 Estonia
 Finlandia
+Francia
 Gabon
-Germania
 Georgia
+Germania
+Giamaica
+Giappone
+Gibuti
+Giordania
+Grenada
+Guatemala
+Guinea-Bissau
 
 10 febbraio
 15 febbraio
@@ -170,6 +189,7 @@ Georgia
 27 luglio
 10 dicembre
 12 aprile
+11 agosto
 24 novembre
 11 novembre
 18 ottobre
@@ -190,6 +210,7 @@ Georgia
 2001
 2002 A
 1999 A
+2003 A
 1999
 2002
 2001
@@ -210,6 +231,7 @@ Georgia
 25 ottobre
 10 marzo
 10 novembre
+9 novembre
 22 febbraio
 9 febbraio
 16 gennaio
@@ -230,6 +252,7 @@ Georgia
 2001
 2003
 1999
+2003
 2000
 2003
 2002
@@ -246,297 +269,92 @@ Georgia
 13 dicembre
 19 agosto
 8 settembre
+24 settembre
 20 luglio
 8 dicembre
 11 aprile
 18 giugno
+25 luglio
 4 dicembre
-5 gennaio
 12 luglio
-
-2000
-2001 A
-2001 A
-1998
-2000
-2000
-2000 A
-2003 A
-2001
-2000 A
-1999
-2000 A
-
-15 febbraio
-17 gennaio
-13 marzo
-10 novembre
-7 dicembre
-18 ottobre
-8 marzo
-10 luglio
-16 settembre
-4 marzo
-10 novembre
-10 ottobre
-
-2001
-2002
-2002
-1999
-2000
-2000
-2001
-2003
-2001
-2001
-1999
-2000
-
-3
-
-0.814.021.3
-
-Protezione dell’equilibrio ecologico
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Giappone
-Gibuti
-Giordania
-Grenada
-Guatemala
-Guinea-Bissau
-Guyana
-Haiti
-India
-Iran
-Islanda
-Isole Marshall
-Isole Salomon
-Israele
-Italia
-Kenya
-Kirghizistan
-Kuwait
-Lettonia
-Libano
-Lussemburgo
-Macedonia
-Madagascar
-Malaysia
-Maldive
-Mali
-Mauritius
-Micronesia
-Monaco
-Mongolia
-Niger
-Nigeria
-Norvegia
-Nuova Zelanda
-Tokelau
-Paesi Bassi
-Palaos
-Panama
-Paraguay
-Polonia
-Regno Unito
-Repubblica Ceca
-Romania
-Saint Kits e Nevis
-Samoa
-
+5 gennaio
+24 settembre
 30 agosto
 30 luglio
 3 febbraio
 20 maggio
 21 gennaio
 12 novembre
-23 luglio
-29 marzo
-3 marzo
-17 ottobre
-8 febbraio
-27 gennaio
-17 agosto
-28 maggio
-1° maggio
-12 luglio
-13 maggio
-13 giugno
-14 giugno
-31 luglio
-8 febbraio
-31 agosto
-16 gennaio
-26 ottobre
-27 settembre
-7 marzo
-24 marzo
-27 novembre
-26 luglio
-28 marzo
-8 ottobre
-27 settembre
-30 dicembre
-3 giugno
-3 giugno
-21 febbraio
-29 maggio
-5 marzo
-27 aprile
-6 dicembre
-12 ottobre
-5 novembre
-21 maggio
-25 febbraio
-4 ottobre
 
-4
-
-Entrata in vigore
-
-2002
-1999 A
-1999
-1999 A
-2002 A
-2002 A
-1999
-2000 A
-2003 A
-2001
 2000
-2003 A
-1999 A
-2003
-2001
-2000
-2003
-2003 A
-2002
-2000 A
-1999
-1999 A
-2002 A
-2001
-2001
-2003
-2003
 2001 A
-2001
-2002
-1999
-2001
+2001 A
 1998
-1999
-1999
 2000
-2001 A
-1999
+2003
+2000
+2000 A
+2003 A
 2001
+2003
+2000 A
+2000 A
 1999
-2001
+2003 A
+2002
+1999 A
 1999
-2001
-1999
-2001
+1999 A
+2002 A
+2002 A
 
+15 febbraio
+17 gennaio
+13 marzo
+10 novembre
+7 dicembre
+23 dicembre
+18 ottobre
+8 marzo
+10 luglio
+16 settembre
+23 ottobre
+4 marzo
+10 ottobre
+10 novembre
+23 dicembre
 28 novembre
 10 novembre
 10 novembre
 10 novembre
 21 aprile
 10 febbraio
-10 novembre
-27 giugno
-1° giugno
-15 gennaio
-8 maggio
-27 aprile
-15 novembre
-26 agosto
-30 luglio
-10 ottobre
-11 agosto
-11 settembre
-12 settembre
-29 ottobre
-10 novembre
-29 novembre
-16 aprile
-24 gennaio
-26 dicembre
-5 giugno
-22 giugno
-25 febbraio
-24 ottobre
-26 giugno
-6 gennaio
-26 dicembre
-10 novembre
-10 novembre
-10 novembre
-21 maggio
-27 agosto
-10 novembre
-26 luglio
-5 marzo
-10 gennaio
-3 febbraio
-19 agosto
-10 novembre
-2 gennaio
 
+2001
 2002
-1999
-1999
-1999
 2002
-2003
 1999
 2000
 2003
-2002
 2000
+2001
 2003
-1999
+2001
 2003
 2001
 2000
-2003
-2003
-2002
-2000
 1999
-1999
-2002
-2002
-2001
-2003
 2003
 2002
-2001
-2002
-2000
-2001
 1999
 1999
-1999
-2000
-2001
-1999
-2001
-2000
-2002
-2000
-2001
 1999
 2002
+2003
+
+4
+
+Entrata in vigore
 
 Sostanze che impoveriscono lo strato d’ozono –
 Emendamento al Protocollo di Montreal del 17 settembre 1997
@@ -546,10 +364,250 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Santa Lucia
-Sao Tomé e Principe
+Guyana
+Haiti
+India
+Iran
+Islanda
+Isole Cook
+Isole Marshall
+Israele
+Italia
+Kenya
+Kirghizistan
+Kuwait
+Lettonia
+Libano
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malaysia
+Maldive
+Mali
+Malta
+Maurizio
+Micronesia
+Monaco
+Mongolia
+Niger
+Nigeria
+Niue
+Norvegia
+Nuova Zelanda
+Tokelau
+Paesi Bassi
+Palau
+Panama
+Paraguay
+Polonia
+Portogallo
+Regno Unito
+Repubblica Ceca
+Romania
+Ruanda
+Saint Kitts e Nevis
+
+23 luglio
+29 marzo
+3 marzo
+17 ottobre
+8 febbraio
+22 dicembre
+27 gennaio
+28 maggio
+1° maggio
+12 luglio
+13 maggio
+13 giugno
+14 giugno
+31 luglio
+23 dicembre
+17 marzo
+8 febbraio
+31 agosto
+16 gennaio
+26 ottobre
+27 settembre
+7 marzo
+22 dicembre
+24 marzo
+27 novembre
+26 luglio
+28 marzo
+8 ottobre
+27 settembre
+22 dicembre
+30 dicembre
+3 giugno
+3 giugno
+21 febbraio
+29 maggio
+5 marzo
+27 aprile
+6 dicembre
+3 ottobre
+12 ottobre
+5 novembre
+21 maggio
+7 gennaio
+25 febbraio
+
+0.814.021.3
+
+Entrata in vigore
+
+1999
+2000 A
+2003 A
+2001
+2000
+2003 A
+2003 A
+2003
+2001
+2000
+2003
+2003 A
+2002
+2000 A
+2003
+2004
+1999
+1999 A
+2002 A
+2001
+2001
+2003
+2003
+2003
+2001 A
+2001
+2002
+1999
+2001
+2003 A
+1998
+1999
+1999
+2000
+2001 A
+1999
+2001
+1999
+2003
+2001
+1999
+2001
+2004 A
+1999
+
+10 novembre
+27 giugno
+1° giugno
+15 gennaio
+8 maggio
+23 marzo
+27 aprile
+26 agosto
+30 luglio
+10 ottobre
+11 agosto
+11 settembre
+12 settembre
+29 ottobre
+22 marzo
+15 giugno
+10 novembre
+29 novembre
+16 aprile
+24 gennaio
+26 dicembre
+5 giugno
+21 marzo
+22 giugno
+25 febbraio
+24 ottobre
+26 giugno
+6 gennaio
+26 dicembre
+21 marzo
+10 novembre
+10 novembre
+10 novembre
+21 maggio
+27 agosto
+10 novembre
+26 luglio
+5 marzo
+1° gennaio
+10 gennaio
+3 febbraio
+19 agosto
+6 aprile
+10 novembre
+
+1999
+2000
+2003
+2002
+2000
+2004
+2003
+2003
+2001
+2000
+2003
+2003
+2002
+2000
+2004
+2004
+1999
+1999
+2002
+2002
+2001
+2003
+2004
+2003
+2002
+2001
+2002
+2000
+2001
+2004
+1999
+1999
+1999
+2000
+2001
+1999
+2001
+2000
+2004
+2002
+2000
+2001
+2004
+1999
+5
+
+0.814.021.3
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Saint Lucia
+Salomone, Isole
+Samoa
+Seicelle
 Senegal
-Seychelles
 Sierra Leone
 Singapore
 Siria
@@ -558,13 +616,18 @@ Slovenia
 Somalia
 Spagna
 Sri Lanka
+Stati Uniti
+Sudan
 Svezia
 Svizzera
+São Tomé e Príncipe
 Tanzania
 Thailandia
 Togo
+Tonga
 Trinidad e Tobago
 Tunisia
+Turchia
 Tuvalu
 Uganda
 Ungheria
@@ -573,9 +636,10 @@ Venezuela
 Yemen
 
 24 agosto
-19 novembre
-12 agosto
+17 agosto
+4 ottobre
 26 agosto
+12 agosto
 29 agosto
 22 settembre
 30 novembre
@@ -584,13 +648,18 @@ Yemen
 1° agosto
 11 maggio
 20 agosto
+1° ottobre
+18 maggio
 12 luglio
 28 agosto
+19 novembre
 6 dicembre
 23 giugno
 26 novembre
+26 novembre
 10 giugno
 19 ottobre
+24 ottobre
 31 agosto
 23 novembre
 26 luglio
@@ -598,14 +667,17 @@ Yemen
 13 maggio
 23 aprile
 
-0.814.021.3
+*
+
+6
 
 Entrata in vigore
 
 1999 A
-2001 A
 1999 A
+2001
 2002 A
+1999 A
 2001 A
 2000 A
 1999 A
@@ -614,13 +686,18 @@ Entrata in vigore
 2001 A
 1999
 1999 A
+2003
+2004 A
 1999
 2002
+2001 A
 2002
 2003
 2001
+2003
 1999
 1999
+2003
 2000
 1999 A
 1999
@@ -629,9 +706,10 @@ Entrata in vigore
 2001 A
 
 22 novembre
-17 febbraio
-10 novembre
+15 novembre
+2 gennaio
 24 novembre
+10 novembre
 27 novembre
 21 dicembre
 28 febbraio
@@ -640,13 +718,18 @@ Entrata in vigore
 30 ottobre
 10 novembre
 18 novembre
+30 dicembre
+16 agosto
 10 novembre
 26 novembre
+17 febbraio
 6 marzo
 22 settembre
 24 febbraio
+24 febbraio
 10 novembre
 17 gennaio
+24 gennaio
 29 novembre
 21 febbraio
 10 novembre
@@ -655,9 +738,10 @@ Entrata in vigore
 22 luglio
 
 1999
-2002
 1999
 2002
+2002
+1999
 2001
 2000
 2000
@@ -666,13 +750,18 @@ Entrata in vigore
 2001
 1999
 1999
+2003
+2004
 1999
+2002
 2002
 2003
 2003
 2002
+2004
 1999
 2000
+2004
 2000
 2000
 1999
@@ -680,10 +769,8 @@ Entrata in vigore
 2002
 2001
 
-5
-
-0.814.021.3
-
-6
-
-Protezione dell’equilibrio ecologico
+Dichiarazioni, vedi qui appresso.
+Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna
