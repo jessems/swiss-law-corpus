@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20020101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 360
 
 (LUC)1
-del 7 ottobre 1994 (Stato 18 dicembre 2001)
+del 7 ottobre 1994 (Stato 22 luglio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64bis e 85 numero 7 della Costituzione federale2;3
@@ -51,7 +51,8 @@ coordinano le indagini intercantonali e internazionali;
 
 c.
 
-stendono rapporti di situazione e allestiscono il bilancio della minaccia a destinazione del Dipartimento federale di giustizia e polizia (Dipartimento) e
+stendono rapporti di situazione e allestiscono il bilancio della minaccia a
+destinazione del Dipartimento federale di giustizia e polizia (Dipartimento) e
 delle autorità preposte al perseguimento penale;
 
 d.
@@ -59,10 +60,6 @@ d.
 garantiscono lo scambio nazionale e internazionale delle informazioni di
 polizia giudiziaria e trattano le domande di assistenza giudiziaria provenienti
 dall’estero;
-
-e.
-
-insediano gli agenti di collegamento all’estero;
 
 RU 1995 875
 1
@@ -81,6 +78,10 @@ FF 1994 I 953
 360
 
 Coordinamento e prestazioni di servizio della polizia
+
+e.
+
+insediano gli agenti di collegamento all’estero;
 
 f.
 
@@ -147,9 +148,10 @@ e.
 
 altre autorità competenti per il rilascio dei permessi nell’ambito della circolazione di determinati beni.
 
-2 In merito alle controversie che sorgono nell’Amministrazione federale decide l’autorità preposta; in merito alle controversie tra organi della Confederazione e organi
-dei Cantoni, la Camera d’accusa del Tribunale federale.
+2 In merito alle controversie che sorgono nell’Amministrazione federale decide l’au-
 
+torità preposta; in merito alle controversie tra organi della Confederazione e organi
+dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.5
 Art. 5
 
 Agenti di collegamento
@@ -159,16 +161,23 @@ Agenti di collegamento
 all’estero o presso organizzazioni internazionali appoggiano le autorità penali nel
 perseguimento dei reati penali che rientrano nelle competenze degli uffici centrali.
 Essi operano, nel quadro delle disposizioni che seguono, come addetti dell’ufficio
-centrale direttamente con le autorità competenti dello Stato ospitante e di determinati Stati terzi.
-2 Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini
 
-per il perseguimento di crimini e delitti per i quali la Svizzera può concedere assistenza giudiziaria.
+5
+
 2
+
+Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
 
 Uffici centrali di polizia giudiziaria della Confederazione
 
 360
 
+centrale direttamente con le autorità competenti dello Stato ospitante e di determinati
+Stati terzi.
+2 Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini
+
+per il perseguimento di crimini e delitti per i quali la Svizzera può concedere assistenza giudiziaria.
 3 Il Consiglio federale definisce con gli Stati ospitanti i dettagli dell’intervento.
 4 Il Consiglio federale è autorizzato a convenire con le competenti autorità straniere
 
@@ -190,39 +199,40 @@ Art. 7
 
 Compiti
 
-1 L’Ufficio centrale per la lotta contro la criminalità organizzata è segnatamente in-
+1 L’Ufficio centrale per la lotta contro la criminalità organizzata è segnatamente
 
-caricato di smascherare le organizzazioni criminali ai sensi dell’articolo 260ter del
-Codice penale5 nonché di lottare contro i reati commessi da dette organizzazioni.
-2 È inoltre incaricato di smascherare e di combattere i reati di ordine economico, riguardo ai quali il procuratore generale della Confederazione può aprire un’inchiesta
-(art. 340bis del Codice penale).6
-3 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria, secondo le disposizioni della legge federale del 15 giugno 19347
-sulla procedura penale. 8
+incaricato di smascherare le organizzazioni criminali ai sensi dell’articolo 260ter del
+Codice penale6 nonché di lottare contro i reati commessi da dette organizzazioni.
+2 È inoltre incaricato di smascherare e di combattere i reati di ordine economico,
+
+riguardo ai quali il procuratore generale della Confederazione può aprire
+un’inchiesta (art. 340bis del Codice penale).7
+3 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria, secondo le disposizioni della legge federale del 15 giugno 19348
+sulla procedura penale. 9
 
 Art. 8
 
 Obblighi d’informazione
 
-1 Le autorità federali e cantonali preposte al perseguimento penale comunicano al-
+1 Le
 
-l’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260ter numero 1 capoverso 1 del Codice penale9 o
-un reato ai sensi dell’articolo 340bis del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di
-un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340bis del Codice
+autorità federali e cantonali preposte al perseguimento penale comunicano
+all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260ter numero 1 capoverso 1 del Codice penale10
 
-5
 6
-
 7
-8
 
+8
 9
+
+10
 
 RS 311.0
 Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
 procedurali della Confederazione nei settori della criminalità organizzata e della
 criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
 RS 312.0
-Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull'istituzione di nuove competenze
+Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
 procedurali della Confederazione nei settori della criminalità organizzata e della
 criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
 RS 311.0
@@ -233,9 +243,13 @@ RS 311.0
 
 Coordinamento e prestazioni di servizio della polizia
 
+o un reato ai sensi dell’articolo 340bis del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. Esse comunicano
+segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di
+un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340bis del Codice
 penale, riguardo al quale il procuratore generale della Confederazione può aprire
-un’inchiesta. 10
+un’inchiesta. 11
 2 L’Ufficio centrale informa le autorità della Confederazione e dei Cantoni preposte
+
 al perseguimento penale in merito a tutti i fatti che concernono le procedure annunciate.
 
 Sezione 3:
@@ -248,14 +262,14 @@ Compiti
 
 autorità della Confederazione e dei Cantoni nonché di altri Stati nella prevenzione e
 nella lotta contro il traffico illegale di stupefacenti.
-2 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria conformemente alle disposizioni della legge federale del 15 giugno 193411 sulla procedura penale.
-3 ... 12
+2 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria conformemente alle disposizioni della legge federale del 15 giugno 193412 sulla procedura penale.
+3 ... 13
 
 Art. 10
 
 Obblighi d’informazione
 
-I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 195113 sugli stupefacenti.
+I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 195114 sugli stupefacenti.
 
 Sezione 4: Trattamento dei dati personali
 Art. 11
@@ -264,15 +278,13 @@ Sistemi di trattamento dei dati
 
 1 Gli Uffici centrali di polizia giudiziaria della Confederazione gestiscono un sistema
 
-informatizzato comune, per svolgere i compiti loro affidati. In tale sistema, i dati sono repertoriati secondo le diverse categorie criminologiche. Nel concedere il diritto
-d’accesso alle diverse categorie di dati si devono considerare i bisogni di collaborazione dei diversi uffici centrali secondo la presente legge.14
-
-10
-
+informatizzato comune, per svolgere i compiti loro affidati. In tale sistema, i dati
+sono repertoriati secondo le diverse categorie criminologiche. Nel concedere il
 11
-12
 
+12
 13
+
 14
 
 4
@@ -281,27 +293,27 @@ Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuo
 procedurali della Confederazione nei settori della criminalità organizzata e della
 criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
 RS 312.0
-Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull'istituzione di nuove competenze
-procedurali della Confederazione nei settori della criminalità organizzata e della
-criminalità economica) (RU 2001 3071; FF 1998 1095).
+Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità
+economica) (RU 2001 3071; FF 1998 1095).
 RS 812.121
-Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000
-1367 1368; FF 1997 IV 1029).
 
 Uffici centrali di polizia giudiziaria della Confederazione
 
 360
 
+diritto d’accesso alle diverse categorie di dati si devono considerare i bisogni di
+collaborazione dei diversi uffici centrali secondo la presente legge.15
 2 In detto sistema possono essere trattati dati degni di particolare protezione e profili
 
-della personalità ai sensi della legge federale del 19 giugno 199215 sulla protezione
+della personalità ai sensi della legge federale del 19 giugno 199216 sulla protezione
 dei dati se e fintanto che ciò è necessario per l’adempimento dei compiti.
 3 I dati raccolti prima dell’avvio di una procedura delle indagini preliminari della
+
 polizia giudiziaria e i dati della polizia giudiziaria della Confederazione e dei Cantoni sono trattati separatamente nel sistema d’informazione. Quest’ultimo dev’essere
 gestito separatamente dagli altri sistemi d’informazione della polizia e dell’amministrazione.
 4 Il trattamento nell’Ufficio centrale dei dati personali derivanti da procedure penali
-in corso è retto dal diritto federale sulla protezione dei dati.
 
+in corso è retto dal diritto federale sulla protezione dei dati.
 Art. 12
 
 Partecipazione dei Cantoni
@@ -318,12 +330,13 @@ Comunicazione di dati personali
 
 1 L’Ufficio centrale comunica dati personali alle autorità nell’ambito dell’obbligo di
 
-collaborazione. Il Consiglio federale disciplina mediante ordinanza a quali altri destinatari l’Ufficio centrale può trasmettere dati personali, nel caso particolare, ai fini
-di un procedimento.
+collaborazione. Il Consiglio federale disciplina mediante ordinanza a quali altri
+destinatari l’Ufficio centrale può trasmettere dati personali, nel caso particolare, ai
+fini di un procedimento.
 2 L’Ufficio centrale può comunicare dati personali ad autorità straniere preposte al
+
 perseguimento penale ove lo preveda una legge o un trattato internazionale oppure
 se:
-
 a.
 
 l’informazione è necessaria per impedire o chiarire un reato che rientra nelle
@@ -344,11 +357,11 @@ Notifica agli interessati e informazioni
 
 1 I dati personali possono essere raccolti all’insaputa dell’interessato qualora questo
 
-sia necessario ai fini della procedura penale. Qualora i dati vengano raccolti all’insaputa dell’interessato, quest’ultimo dev’esserne informato successivamente, a condizione che interessi importanti connessi alla procedura penale non vi si oppongano o
-la comunicazione non comporti un volume eccessivo di lavoro.
+sia necessario ai fini della procedura penale. Qualora i dati vengano raccolti all’insa15
+16
 
-15
-
+Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000
+(RU 2000 1367 1368; FF 1997 IV 1029).
 RS 235.1
 
 5
@@ -357,20 +370,19 @@ RS 235.1
 
 Coordinamento e prestazioni di servizio della polizia
 
-2 Ogni interessato può esigere dall’incaricato federale della protezione dei dati16 che
-
+puta dell’interessato, quest’ultimo dev’esserne informato successivamente, a condizione che interessi importanti connessi alla procedura penale non vi si oppongano o
+la comunicazione non comporti un volume eccessivo di lavoro.
+2 Ogni interessato può esigere dall’incaricato federale della protezione dei dati17 che
 egli verifichi se un ufficio centrale stia trattando, in maniera legale, dati a lui relativi.
-L’incaricato federale della protezione dei dati comunica al richiedente, con una risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure
-che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio centrale
-una raccomandazione affinché detti errori vengano corretti.
-3 Contro
+L’incaricato federale della protezione dei dati comunica al richiedente, con una
+risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio
+centrale una raccomandazione affinché detti errori vengano corretti.
+3 Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico.
 
-detta comunicazione non può essere utilizzato alcun rimedio giuridico.
 Tuttavia, l’interessato può esigere che la Commissione federale della protezione dei
 dati verifichi la comunicazione dell’incaricato federale della protezione dei dati o
 l’esecuzione della raccomandazione da lui inviata. La Commissione federale della
 protezione dei dati comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.
-
 4 Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le
 informazioni richieste non appena gli interessi del procedimento penale non esigono
 più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione
@@ -384,11 +396,13 @@ Disposizioni d’esecuzione
 Il Consiglio federale disciplina mediante ordinanza:
 a.
 
-le modalità del trattamento dei dati da parte degli uffici centrali nonché il coordinamento dei sistemi;
+le modalità del trattamento dei dati da parte degli uffici centrali nonché il
+coordinamento dei sistemi;
 
 b.
 
-il diritto d’accesso nonché i limiti dell’accesso di cui beneficiano i servizi federali e cantonali;
+il diritto d’accesso nonché i limiti dell’accesso di cui beneficiano i servizi
+federali e cantonali;
 
 c.
 
@@ -401,15 +415,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 199517
-
-16
-
+Data dell’entrata in vigore: 15 marzo 199518
 17
+18
 
 6
 
-L’espressione «incaricato federale della protezione dei dati» designa il servizio ufficiale
-ai sensi degli articoli 26 segg. della LF del 19 giu. 1992 sulla protezione dei dati (RS
-235.1).
+L’espressione «incaricato federale della protezione dei dati» designa il servizio ufficiale ai
+sensi degli articoli 26 segg. della LF del 19 giu. 1992 sulla protezione dei dati (RS 235.1).
 DCF del 22 feb. 1995 (RU 1995 880)
