@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordinanza sull'energia del 7 dicembre 1998 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20040101-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sull’energia
 730.01
 
 (OEn)
-del 7 dicembre 1998 (Stato 22 dicembre 2003)
+del 7 dicembre 1998 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 1 della legge del 26 giugno 19981 sull’energia (legge,
@@ -1182,11 +1182,11 @@ il nome e l’indirizzo della persona che firma la dichiarazione di conformità
 per il produttore o per il suo rappresentante domiciliato in Svizzera.
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
-dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
+dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
 GUCE n. L 236 del 18.9.1996, pag. 36.
 Il testo della direttiva può essere domandato all’UFCL, diffusione delle pubblicazioni,
-3003 Berna, alle condizioni previste dall’ordinanza del 21 dicembre 1994 sulle tasse
-UCFSM (RS 172.041.11) o al Centro svizzero d’informazioni sulle regole tecniche
+3003 Berna, alle condizioni previste dall’ordinanza del 21 dic. 1994 sulle tasse UCFSM
+(RS 172.041.11) o al Centro svizzero d’informazioni sulle regole tecniche
 (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
 17
@@ -1366,7 +1366,7 @@ sull’imballaggio e sui documenti di vendita (prospetto, istruzioni per l’uso
 22
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
-dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
+dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
 GUCE n. L 297 del 13.10.1992, pag. 16.
 GUCE n. L 136 del 21.6.1995, pag. 1.
 GUCE n. L 338 del 28.12.1996, pag. 85.
@@ -1427,7 +1427,7 @@ Gli apparecchi non conformi alla presente appendice devono essere ritirati dal m
 24
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
-dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
+dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
 GUCE n. L 297 del 13.10.1992, pag. 16.
 GUCE n. L 136 del 21.6.1995, pag. 28.
 Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubblicazioni,
@@ -1485,32 +1485,29 @@ a.
 32
 33
 
-34
-
 alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199233 concernente
 l’indicazione del consumo di energia e di altre risorse degli apparecchi
 domestici mediante l’etichettatura ed informazioni uniformi relative ai
 prodotti; e
-b. alla direttiva 98/11/CE della Commissione del 27 gennaio 199834 che
-stabilisce le modalità d’applicazione della direttiva 92/75/CEE del
+
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
-dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
+dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
 GUCE n. L 297 del 13.10.1992, pag. 16.
 Il testo della direttiva può essere domandato all’UFCL, diffusione delle pubblicazioni,
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
-GUCE n. L 071 del 10.3.1998, pag. 1.
-Il testo della direttiva può essere domandato all’UFCL, diffusione delle pubblicazioni,
-3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 
 25
 
 730.01
+b.
 
 Energia
 
+alla direttiva 98/11/CE della Commissione del 27 gennaio 199834 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE del
 Consiglio per quanto riguarda l’etichettatura indicante l’efficienza
 energetica delle lampade per uso domestico.
+
 2.2 Chiunque commercializza lampade domestiche deve provvedere affinché
 l’etichetta energetica figuri sui modelli di esposizione di detti apparecchi,
 sull’imballaggio e sui documenti di vendita (prospetto, istruzioni per l’uso, ecc.).
@@ -1521,9 +1518,14 @@ misurati conformemente alla norma europea EN 50285.
 Le lampade domestiche non conformi alla presente appendice devono essere ritirate
 dal mercato il 31 dicembre 2002 al più tardi.
 
-172.041.11) o al Centro svizzero di informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
+34
 
 26
+
+GUCE n. L 071 del 10.3.1998, pag. 1.
+Il testo della direttiva può essere domandato all’UFCL, diffusione delle pubblicazioni,
+3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
+172.041.11) o al Centro svizzero di informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
 730.01
 
@@ -1562,7 +1564,7 @@ mercato il 31 dicembre 2002 al più tardi.
 38
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
-dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
+dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
 GUCE n. L 297 del 13.10.1992, pag. 16.
 GUCE n. L 118 del 7.5.1997, pag. 1.
 GUCE n. L 056 del 4.3.1999, pag. 46.
@@ -1619,7 +1621,7 @@ mercato il 31 dicembre 2002 al più tardi.
 28
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Aggiornata dal n. I cpv. 1
-dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
+dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4747).
 GUCE n. L 297 del 13.10.1992, pag. 16.
 GUCE n. L 266 del 18.10.1996, pag. 1.
 Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubblicazioni,
@@ -1631,63 +1633,64 @@ Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubb
 Ordinanza
 
 Appendice 3.642
-(art. 7 cpv. 1 e 2; 11 cpv. 1 e 2)
+(art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
 Indicazioni relative al consumo di carburante
 e alle emissioni di CO2 delle nuove automobili
 1
 
 Campo d’applicazione
-
 La presente appendice si applica alle automobili fabbricate in serie che:
-a.
-
-hanno un peso complessivo autorizzato fino a 3500 kg e dispongono al
+a. hanno un peso complessivo autorizzato fino a 3500 kg e dispongono al
 massimo di nove posti a sedere compreso il sedile del conducente; e
-
-b.
-
-possono funzionare esclusivamente con carburanti fossili.
+b. possono funzionare esclusivamente con carburanti fossili.
 
 2
-
-Contenuto dei dati
-
 2.1
 
+Contenuto dei dati
+Consumo di carburante e emissioni di CO2
+
+2.1.1
+
 Chi commercializza una nuova automobile deve indicare il consumo di
-carburante in litri per 100 chilometri e le emissioni di CO2 in grammi per
-chilometro conformemente agli allegati I e IV della direttiva 1999/94/CE del
-Parlamento europeo e del Consiglio, del 13 dicembre 199943, relativa alla
-disponibilità di informazioni sul risparmio di carburante e sulle emissioni di
-CO2 da fornire ai consumatori per quanto riguarda la commercializzazione di
-autovetture nuove (direttiva 1999/94/CE).
+carburante e le emissioni di CO2. Il consumo di carburante corrisponde
+all’approvazione del tipo. Per le emissioni di CO2, occorre dichiarare anche
+il valore medio delle emissioni di CO2 di tutti i modelli di nuove automobili.
 
-2.2
+2.1.2
 
-Deve inoltre essere indicata la categoria relativa al consumo di carburante.
-Quest’ultima è data da un coefficiente di valutazione. Il coefficiente di valutazione è calcolato come segue:
+Il consumo di carburante dei veicoli monovalenti a benzina e diesel deve
+essere indicato in litri per 100 chilometri e le emissioni di CO2 in grammi
+per chilometro, conformemente agli allegati I e IV della direttiva
+1999/94/CE del Parlamento europeo e del Consiglio del 13 dicembre 199943
+relativa alla disponibilità di informazioni sul risparmio di carburante e sulle
+emissioni di CO2 da fornire ai consumatori per quanto riguarda la commercializzazione di autovetture nuove (direttiva 1999/94/CE).
 
-coefficiente di valutazione =
+2.1.3
 
-65 400 * C
-4000 + 9 * P
+Per i veicoli a gas monovalenti o bivalenti è sufficiente la dichiarazione
+del consumo di gas. Il consumo di carburante deve essere indicato in m3 di
+CNG per 100 chilometri e le emissioni di CO2 in grammi per chilometro.
+L’equivalente benzina si calcola come segue: consumo di carburante in
+m3 × 0,654/m3 × 1.46. Le emissioni di CO2 devono essere indicate in grammi
+per chilometro.
 
-di cui: C: consumo di carburante del veicolo in kg/100 km
-P: peso a vuoto del veicolo secondo l’articolo 7 capoverso 1 OETV44 in
-kg
+2.1.4
+
+Se miscele di carburanti (benzina, diesel, gas naturale) contenenti biocarburanti sono commercializzate su tutto il territorio, per i nuovi veicoli che possono essere azionati con queste miscele occorre indicare le emissioni di CO2
+differenziate secondo le quote effettive e la quota che ha effetto sul clima. La
 
 42
 43
 
-44
-
-Introdotta dal n. II cpv. 2 dell’O del 4 set. 2002 (RU 2002 3005).
-GU L12 del 18.1.2000, pag. 16.
-Il testo delle direttive può essere richiesto all’Euro Info Center Schweiz, OSEC,
-Stampfenbachstrasse 85, 8035 Zurigo (Internet: www.osec.ch/eics). Il testo può essere
-consultato sul sito della banca dati ufficiale UE www.europa.eu.int/eur-lex.
-RS 741.41
+Introdotta dal n. II cpv. 2 dell’O del 4 set. 2002 (RU 2002 3005). Nuovo testo giusta il n. I
+dell'O del 26 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3011).
+GU L12 del 18.1.2000, p. 16.
+Il testo delle direttive può essere richiesto presso l’Euro Info Centre Suisse, OSEC,
+Stampfenbachstr. 85, 8035 Zurigo (Internet: www.osec.ch/eics). La versione elettronica
+dei documenti può essere consultata sulla banca dati ufficiali dell’UE
+www.europa.eu.int/eur-lex.
 
 29
 
@@ -1695,34 +1698,178 @@ RS 741.41
 
 Energia
 
-La suddivisione in categorie si presenta come segue:
-Categoria
+quota di biocarburante contenuta in quel momento nella miscela di carburante corrispondente deve essere indicata conformemente ai numeri 7.1.2, 7.1.3,
+7.1.4 e ai numeri. 7.2.2, 7.2.3, 7.2.4 con il valore percentuale.
+Il Dipartimento determina la quota di biocarburante e le emissioni medie di
+CO2 di tutti i veicoli non appena il fornitore di carburante fornisce la prova
+della commercializzazione su tutto il territorio:
 
-Coefficiente di valutazione
+A = B ⋅
+
+100 − C * 100
+B
+100
+
+di cui: A: emissioni di CO2 che incidono sul clima
+B: emissioni di CO2 del modello
+C: quota di biocarburante
+
+2.2
+
+Categoria di efficienza energetica
+
+2.2.1
+
+Inoltre, chi commercializza nuove automobili deve indicare la categoria di
+efficienza energetica in base all’efficienza energetica del modello.
+
+2.2.2
+
+La categoria di efficienza energetica di un veicolo è data da un coefficiente
+di valutazione calcolato come segue e arrotondato al secondo decimale:
+coefficien te di valutazio ne =
+
+65400 * V
+4000 + 9 * G
+
+di cui: V: consumo di carburante del veicolo in kg/100 km
+G: peso a vuoto del veicolo secondo l’articolo 1 capoverso 1 dell’ordinanza del 19 giugno 199544 concernente le esigenze tecniche
+per i veicoli stradali (OETV) in kg
+Per i dati relativi al consumo e al peso a vuoto (V e G) sono determinanti
+l’approvazione del tipo che figura sul modello corrispondente. Se per la stessa approvazione del tipo sono menzionate diverse versioni/varianti di modelli con il peso a vuoto, il coefficiente di valutazione è determinato – distinguendo il tipo di cambio (manuale, automatico, sequenziale) – in base al
+consumo e al peso a vuoto più elevati. I coefficienti di valutazione o le categorie di efficienza energetica determinati valgono in seguito per tutte le versioni/varianti di modelli dello stesso tipo di cambio che figurano sull’approvazione del tipo.
+
+44
+
+30
+
+RS 741.41
+
+730.01
+
+Ordinanza
+
+La densità utilizzata per convertire i litri (diesel, benzina) o i m3 (gas naturale CNG) in chilogrammi ammonta a:
+– 745 kg/m3 per la benzina45;
+– 829 kg/m3 per il diesel46;
+– 0,654 kg/m3 per il gas naturale CNG47.
+2.2.3
+
+I veicoli sono suddivisi in base al loro coefficiente di valutazione in una
+delle sette categorie di efficienza A, B, C, D, E, F o G, conformemente alle
+seguenti condizioni:
+A: Coefficienti di valutazione inferiori al coefficiente di valutazione
+BWZA/B, in modo che un settimo di tutti i modelli registri un valore
+uguale o inferiore
+B: Coefficienti di valutazione tra BWZA/B e BWZA/B + BB = BWZB/C
+C: Coefficienti di valutazione tra BWZB/C e BWZB/C + BB = BWZC/D
+D: Coefficienti di valutazione tra BWZC/D e BWZC/D + BB = BWZD/E
+E: Coefficienti di valutazione tra BWZD/E e BWZD/E + BB = BWZE/F
+F: Coefficienti di valutazione tra BWZE/F e BWZE/F + BB = BWZF/G
+G: Coefficienti di valutazione superiori a BWZF/G
+di cui: margine delle categorie:
+
+BB =
+
+BWZ Ø - BWZ A/B
+2 ,5
+
+BWZØ: coefficiente di valutazione per il consumo di carburante e il peso a
+vuoto medi di tutti i modelli commercializzati
+La data di riferimento per il calcolo dei dati relativi al margine delle categorie è il 30 novembre dell’anno interessato. Il rilevamento dei dati si riferisce
+alle approvazioni del tipo dei modelli di nuovi veicoli commercializzati.
+Tutte le cifre sono arrotondate al secondo decimale.
+I modelli con un coefficiente di valutazione identico sono sempre attribuiti
+alla stessa categoria di efficienza energetica.
+Il Dipartimento fissa le categorie di efficienza energetica. Le riesamina ogni
+due anni e se del caso le ridefinisce in base al rilevamento dei dati. Le nuove
+categorie di efficienza energetica sono comunicate dal Dipartimento prima
+del 31 gennaio dell’anno seguente. Entrano in vigore il 1° luglio.
+
+45
+46
+47
+
+Misurazione effettuata nel 1998 dal Laboratorio federale di prova dei materiali e di ricerca
+per l’Ufficio federale dell’energia.
+Misurazione effettuata nel 1998 dal Laboratorio federale di prova dei materiali e di ricerca
+per l’Ufficio federale dell’energia.
+Secondo la direttiva 80/1268/CEE del Consiglio, del 16 dic. 1980, relativa alle emissioni
+di biossido di carbonio e al consumo di carburante dei veicoli a motore; GU L375 del
+31.12.1980, p. 36, modificata dalla direttiva 1999/100/CE (GU L334 del 28.12.99, p. 36).
+
+31
+
+730.01
+
+Energia
+
+Représentation graphique
+desdelle
+catégories
+Rappresentazione
+grafica
+categorie
+consommation
+carburant
+Consumo didecarburante
+(kg/100
+(kg/100km)
+km)
+
+G
+●
+
+F
+
+Ø
+
+E
+
+E/F
+
+●
+
+D/E
+
+●
+
+C/D
+
+●
+
+B/C
+
+
+
+D
+C
+B
+
+F/G
+
+●
+
+
 
 A
-B
-C
-D
-E
-F
-G
 
-≤ 20.3
-> 20.3 e ≤ 22.1
-> 22.1 e ≤ 23.9
-> 23.9 e ≤ 25.7
-> 25.7 e ≤ 27.5
-> 27.5 e ≤ 29.3
-> 29.3
+A/B
 
-La base per la determinazione della categoria D è costituita dal consumo
-medio di carburante in chilogrammi per 100 chilometri per peso a vuoto
-medio di tutte le automobili nuove commercializzate in Svizzera. In seguito,
-le categorie sono determinate in modo che non più di un settimo rientri nella
-categoria A. La concentrazione utilizzata per convertire i litri in chilogrammi
-a 15° C ammonta a 745 kg/m3 per la benzina45, 829 kg/m3 per il diesel46 o
-680 kg/m3 per il gas naturale47.
+
+
+BWZ Ø
+
+
+
+BWZ A/B
+
+peso
+poidsa àvuoto
+vide (kg)
+(kg)
+
+Ø
 
 3
 
@@ -1731,43 +1878,43 @@ Forma e collocazione delle indicazioni
 3.1
 
 Le indicazioni di cui al numero 2 della presente appendice devono essere
-apposte in modo ben visibile sull’autovettura o nelle sue vicinanze. La figura
-1 stabilisce l’impostazione e le dimensioni (297 × 210 mm) (DIN A4). Se le
-indicazioni devono essere integrate nei moduli già esistenti contenenti i dati
-e i prezzi o rappresentate su schermo, l’impostazione è data dalla figura 2. In
-tal caso, il consumo di carburante e le emissioni di CO2 devono presentare le
-stesse dimensioni del carattere utilizzato nella figura 1.
+apposte in modo ben visibile sull’autovettura o nelle sue vicinanze. L’impostazione è data dal numero 7.1.
+Se le indicazioni devono essere integrate nei moduli già esistenti contenenti i
+dati e i prezzi o rappresentate su schermo, l’impostazione è data dal numero 7.2 (impostazione semplificata).
 
 3.2
 
-Nei testi promozionali, il consumo di carburante, le emissioni di CO2 e la
-categoria devono essere indicati conformemente al numero 2.2, qualora
-siano evidenziati il consumo o le prestazioni del veicolo. Tali indicazioni
-devono inoltre essere presentate sui listini dei prezzi specifici per Paese e
-sulle liste con informazioni tecniche.
+Le indicazioni di cui al numero 2 devono inoltre essere presentate sui listini
+dei prezzi specifici per Paese e sulle liste con informazioni tecniche, salvo
+che nei prospetti, nelle riviste di marche e negli opuscoli espositivi che non
+contengono indicazioni sui prezzi.
+Le indicazioni di cui al numero 2 devono essere presentate nei testi promozionali, qualora siano evidenziati il consumo o le prestazioni del veicolo. Si
+intende per:
+a. testo promozionale: i testi pubblicitari che figurano in giornali, riviste,
+riviste di marche e prospetti, su volantini, manifesti e altri supporti pubblicitari nonché su Internet.
+b. prestazioni: i dati quantitativi espressi in CV o in kW, i dati sulla velocità massima, sulla potenza di accelerazione e le descrizioni di queste
+proprietà.
 
-45
-46
-47
+32
 
-30
-
-Misurazione effettuata nel 1998 dal Laboratorio federale di prova dei materiali per
-l’Ufficio dell’energia.
-Misurazione effettuata nel 1998 dal Laboratorio federale di prova dei materiali per
-l’Ufficio dell’energia 1998.
-Secondo la Società svizzera dell’industria del gas e delle acque (SSIGA).
+Ordinanza
 
 730.01
 
-Ordinanza
+c.
+
+evidenziazione: quando le prestazioni e/o il consumo
+– figurano nei titoli del testo promozionale;
+– risaltano graficamente nel testo (per es. colore, grandezza dei
+caratteri, grassetto, riquadro);
+– sono le uniche caratteristiche relative alle prestazioni del veicolo
+che figurano nel testo;
+– figurano isolatamente fuori dal testo.
 
 4
 
 Procedura di omologazione energetica
-
-Il consumo di carburante e le emissioni di CO2 delle automobili sono determinati
-conformemente all’articolo 97 capoverso 5 OETV48.
+Il consumo di carburante e le emissioni di CO2 delle automobili sono determinati conformemente all’articolo 97 capoverso 5 OETV48.
 
 5
 
@@ -1776,30 +1923,30 @@ Informazione fornita dall’Ufficio federale
 5.1
 
 L’Ufficio federale informa i consumatori in merito al consumo di carburante
-e alle emissioni di CO2 di cui al numero 2. L’allegato 2 della direttiva
-1999/94/CE49 si applica per analogia. Esso valuta inoltre annualmente il
-consumo specifico di carburante del parco delle automobili nuove e informa
-sulla relativa evoluzione. Può delegare tali compiti a terzi.
+e alle emissioni di CO2 di cui al numero 2. L’allegato II della direttiva
+1999/94/CE si applica per analogia. L’Ufficio federale valuta inoltre annualmente il consumo specifico di carburante del parco delle automobili
+nuove e informa sulla relativa evoluzione. Può delegare tali compiti a terzi.
 
 5.2
 
 Chi commercializza automobili, è tenuto a fornire all’Ufficio federale o
-all’organo incaricato dall’Ufficio federale, entro il 15 maggio del precedente
-anno civile, i seguenti dati relativi alle automobili neo-immatricolate:
+all’organo incaricato dall’Ufficio federale, entro il 15 aprile di ogni anno
+civile, i seguenti dati relativi alle automobili nuove immatricolate nell’anno
+civile precedente:
 a. numero e categoria, per marca, tipo e modello;
 b. genere di carburante;
 c. peso a vuoto, cilindrata e potenza;
-d. il consumo specifico di carburante, in litri per 100 km, arrotondato al
-primo decimale;
+d. consumo specifico di carburante, in litri per 100 km o, per i veicoli a
+gas, in m3 di CNG per 100 chilometri, arrotondato al primo decimale;
 e. emissioni di CO2 in grammi per chilometro.
+f. categoria di efficienza energetica.
 
 5.3
 
-Il Controllo federale dei veicoli del Dipartimento federale della difesa, della
-protezione della popolazione e dello sport comunica all’Ufficio federale o
-all’organo incaricato dall’Ufficio federale, entro il 15 febbraio di ogni anno,
-il numero delle automobili nuove immatricolate nell’anno civile precedente,
-suddivise per marca, tipo e genere di carburante.
+Il Controllo federale dei veicoli dell’Ufficio federale delle strade comunica
+all’Ufficio federale o all’organo incaricato dall’Ufficio federale, entro il
+15 febbraio di ogni anno, il numero delle automobili nuove immatricolate
+nell’anno civile precedente, suddivise per marca, tipo e genere di carburante.
 
 5.4
 
@@ -1807,171 +1954,677 @@ L’Ufficio federale delle strade mette a disposizione dell’Ufficio federale o
 dell’organo incaricato dall’Ufficio federale, sotto forma adeguata, i dati tecnici dell’approvazione del tipo necessari per calcolare la dichiarazione delle
 merci e per completare la valutazione.
 
-6
-
-Disposizioni transitorie
-
-6.1
-
-Entro tre mesi al più tardi dall’entrata in vigore della presente appendice le
-nuove automobili devono essere munite delle indicazioni di cui al numero 2.
-
-6.2
-
-I testi promozionali menzionati nel numero 3.2 devono essere muniti delle
-indicazioni di cui al numero 2 al più tardi entro cinque mesi dall’entrata in
-vigore della presente appendice.
-
 48
-49
 
 RS 741.41
-GU L12 del 18.1.2000, pag. 16.
-
-31
-
-730.01
-
-Energia
-
-Figura 1
-
-Efficienza energetica del veicolo
-Marca
-Tipo
-
-XXX
-XXX
-
-Carburante
-Cambio
-Peso
-
-XXX
-XXX
-XXXX kg
-
-Consumo di carburante
-
-X,X litri/100 km
-
-Emissioni di CO2
-
-XXX grammi/km
-
-Media: calcolata secondo le prescrizioni
-della direttiva 80/1268/CEE
-Il CO2 è il composto gassoso a effetto
-serra, principale responsabile
-del surriscaldamento della terra
-
-Consumo relativo
-
-Consumo di carburante riferito a tutti
-i tipi di veicoli commercializzati
-A
-
-[verde scuro]
-
-B
-
-[verde chiaro]
-
-C
-
-[verde-giallo]
-
-D
-
-[giallo]
-
-E
-
-[giallo-arancione]
-
-F
-
-[arancione]
-
-G
-
-[rosso]
-
-[giallo-arancione]
-
-E
-
-Le informazioni relative al consumo di carburante e alle emissioni di CO2,
-compreso un elenco di tutte le nuove automobili commercializzate, sono disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
-www.energie-schweiz.ch.
-Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
-dallo stile di guida, come pure da altri fattori non tecnici.
-Validità della dichiarazione: 6. 2004
-
-32
-
-730.01
-
-Ordinanza
-
-Figura 2
-Parte in cui l’impostazione non è vincolante: informazioni generali, dati
-tecnici e prezzi.
-Deve contenere almeno il consumo di carburante, le emissioni di CO2 (secondo l’esempio) e il peso a vuoto.
-Consumo di carburante X,X litri / 100 km
-Media: calcolata secondo le prescrizioni della direttiva 80/1268/CEE
-Emissioni di CO2 XXX grammi/km
-Il CO2 è il composto gassoso a effetto serra, principale responsabile del
-surriscaldamento della terra
-
-Efficienza energetica del veicolo
-Consumo relativo
-Consumo di carburante riferito a tutti i tipi di veicoli commercializzati
-
-A
-
-[verde scuro]
-
-B
-
-[verde chiaro]
-
-C
-
-[verde-giallo]
-
-D
-
-[giallo]
-
-E
-
-[giallo-arancione]
-
-F
-
-[arancione]
-
-G
-
-[rosso]
-
-[giallo-arancione]
-
-E
-
-Le informazioni relative al consumo di carburante e alle emissioni di CO2, compreso un elenco di tutte le nuove automobili commercializzate, sono disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet www.energieschweiz.ch.
-Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche dallo
-stile di guida, come pure da altri fattori non tecnici.
-Validità della dichiarazione: 6. 2004
 
 33
 
 730.01
 
+6
+
 Energia
 
-Appendice 3.750
+Disposizioni transitorie
+Per l’indicazione del consumo di carburante conformemente al numero 2.1,
+le nuove disposizioni entrano in vigore il 1° luglio 2006.
+
+7
+7.1
+
+Indicazione del consumo energetico dei veicoli
+Presentazione dettagliata delle etichetteEnergia
+Formato originale dell’etichettaEnergia:
+DIN A4
+Grandezza minima dei caratteri:
+Titolo principale e indicazione della categoria di efficienza energetica:
+corpo 16
+Consumo di carburante, emissioni di CO2 e efficienza energetica: corpo 14
+Marca, tipo: corpo 11
+Testo e altre indicazioni: corpo 10
+
+34
+
+730.01
+
+Ordinanza
+
+7.1.1 Veicoli monovalenti a benzina e diesel azionati con miscele
+di carburanti contenenti biocarburanti
+
+etichettaEnergia
+Marca
+Tipo
+
+XXXXX
+XXXXX
+
+Carburante
+Cambio
+Peso a vuoto
+
+Benzina o diesel
+XXXXX
+XXXX kg
+
+Consumo di carburante
+
+X,X litri / 100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2
+
+XXX grammi / km
+
+Media di tutti i modelli di veicoli
+commercializzati
+
+XXX grammi / km
+
+Il CO2 è il composto gassoso a effetto serra,
+principale responsabile del surriscaldamento
+della terra
+
+Efficienza energetica
+Consumo di carburante riferito a tutti i tipi di
+veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+G
+
+[rosso ]
+
+[verde-giallo]
+
+C
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2,
+compreso un elenco di tutte le nuove automobili commercializzate, sono
+disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
+dallo stile di guida e da altri fattori non tecnici.
+
+35
+
+730.01
+
+Energia
+
+7.1.2 Veicoli monovalenti a benzina e diesel azionati con miscele
+di carburanti contenenti biocarburanti
+
+etichettaEnergia
+Marca
+Tipo
+
+XXXXXXXXX
+XXXXXXXXX
+
+Carburante
+Cambio
+Peso a vuoto
+
+Benzina o diesel
+XXXX
+XXXX kg
+
+Consumo di carburante
+
+X,X litri / 100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2
+
+XXX grammi / km
+
+con effetto sul clima
+
+XXX grammi / km
+
+senza effetto sul clima
+(biocarburanti: XX%)
+Media di tutti i tipi di veicoli
+commercializzati
+
+XXX grammi / km
+
+Efficienza energetica
+Consumo di carburante riferito a tutti i tipi di
+veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+[verde-giallo]
+
+C
+
+G [rosso ]
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2,
+compreso un elenco di tutte le nuove automobili commercializzate, sono
+disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
+dallo stile di guida e da altri fattori non tecnici.
+
+36
+
+730.01
+
+Ordinanza
+
+7.1.3 Veicoli monovalenti a gas azionati con miscele di carburanti
+contenenti biocarburanti
+
+etichettaEnergia
+Marca
+Tipo
+
+XXXXXXXXX
+XXXXXXXXX
+
+Carburante
+Cambio
+Peso a vuoto
+
+Gas naturale CNG
+XXXX
+XXXX kg
+
+Consumo di carburante
+
+X,X m3 / 100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+(eq. benzina x,x litri)
+
+Emissioni di CO2
+
+XXX grammi / km
+
+con effetto sul clima
+
+XXX grammi / km
+
+senza effetto sul clima
+(biocarburanti: XX%)
+Media di tutti i tipi di veicoli
+commercializzati
+
+XXX grammi / km
+
+Efficienza energetica
+Consumo di carburante riferito a tutti i tipi di
+veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+[verde-giallo]
+
+C
+
+G [rosso ]
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2,
+compreso un elenco di tutte le nuove automobili commercializzate, sono
+disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
+dallo stile di guida e da altri fattori non tecnici.
+
+37
+
+730.01
+
+Energia
+
+7.1.4 Veicoli bivalenti a gas che possono essere azionati con miscele
+di carburanti contenenti biocarburanti
+
+etichettaEnergia
+Marca
+Tipo
+
+XXXXXXXXX
+XXXXXXXXX
+
+Carburante
+Cambio
+Peso a vuoto
+
+Gas naturale CNG / benzina
+XXXXX
+XXXX kg
+
+Consumo di carburante (gas)
+
+X,X m3 / 100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+(eq. benzina x,x litri)
+
+Emissioni di CO2 (gas)
+
+XXX grammi / km
+
+con effetto sul clima
+
+XXX grammi / km
+
+senza effetto sul clima
+(biocarburanti: XX%)
+Media di tutti i tipi di veicoli
+commercializzati
+
+XXX grammi / km
+
+Efficienza energetica
+Consumo di carburante riferito a tutti i tipi di
+veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+[verde-giallo]
+
+C
+
+G [rosso ]
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2,
+compreso un elenco di tutte le nuove automobili commercializzate, sono
+disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
+dallo stile di guida e da altri fattori non tecnici.
+
+38
+
+Ordinanza
+
+7.2
+
+730.01
+
+Impostazione semplificata
+Parte nella quale la forma è libera: informazioni generali, dati tecnici e
+prezzo. Il tipo di carburante e il peso a vuoto devono figurare obbligatoriamente.
+Parte imposta (cfr. illustrazione): questa parte deve comportare un’altezza
+minima di 12 cm e una larghezza minima di 16 cm. Non sono ammessi altri
+campi. Le linee di separazione orizzontali sono obbligatorie, le linee verticali facoltative.
+Grandezza minima dei caratteri:
+Indicazione della categoria di efficienza energetica: corpo 16
+Rendimento energetico del veicolo: corpo 14
+Consumo di carburante, emissioni di CO2: corpo 11
+Testo e altre indicazioni: corpo 10
+
+39
+
+730.01
+
+Energia
+
+7.2.1 Veicoli monovalenti a benzina e diesel azionati con miscele
+di carburanti senza biocarburanti
+Consumo di carburante
+
+X,X litri / 100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2
+
+XXX grammi / km
+
+Il CO2 è il composto gassoso a effetto serra, principale
+responsabile del surriscaldamento della terra
+Media di tutti i tipi di veicoli commercializzati
+
+XXX grammi / km
+
+Efficienza energetica del veicolo
+Consumo di carburante riferito a tutti i tipi di veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+G
+
+[rosso ]
+
+[verde-giallo]
+
+C
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2, compreso un elenco di tutte le nuove automobili
+commercializzate, sono disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche dallo stile di guida e da altri fattori non tecnici.
+
+40
+
+730.01
+
+Ordinanza
+
+7.2.2 Veicoli monovalenti a benzina e diesel azionati con miscele
+di carburanti contenti biocarburanti
+Consumo di carburante
+
+X,X litri / 100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2
+con effetto sul clima
+
+XXX grammi / km
+XXX grammi / km
+
+senza effetto sul clima
+(biocarburanti: XX%)
+Media di tutti i tipi di veicoli commercializzati
+
+XXX grammi / km
+
+Efficienza energetica del veicolo
+Consumo di carburante riferito a tutti i tipi di veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+G
+
+[rosso ]
+
+[verde-giallo]
+
+C
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2, compreso un elenco di tutte le nuove automobili
+commercializzate, sono disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche dallo stile di guida e da altri fattori non tecnici.
+
+41
+
+730.01
+
+Energia
+
+7.2.3 Veicoli monovalenti a gas azionati con miscele di carburanti
+contenenti biocarburanti
+Consumo di carburante
+
+X,X m3 / 100 km
+(eq. benzina x,x litri)
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2
+con effetto sul clima
+
+XXX grammi / km
+XXX grammi / km
+
+senza effetto sul clima
+(biocarburanti: XX%)
+Media di tutti i tipi di veicoli commercializzati
+
+XXX grammi / km
+
+Efficienza energetica del veicolo
+Consumo di carburante riferito a tutti i tipi di veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+G
+
+[rosso ]
+
+[verde-giallo]
+
+C
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2, compreso un elenco di tutte le nuove automobili
+commercializzate, sono disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche dallo stile di guida e da altri fattori non tecnici.
+
+42
+
+730.01
+
+Ordinanza
+
+7.2.4 Veicoli bivalenti a gas che possono essere azionati con miscele
+di carburanti contenenti biocarburanti
+Consumo di carburante (gas)
+
+X,X m3 / 100 km
+(eq. benzina x,x litri)
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2 (gas)
+
+XXX grammi / km
+
+con effetto sul clima
+senza effetto sul clima
+(biocarburanti: XX%)
+
+XXX grammi / km
+
+Media di tutti i tipi di veicoli commercializzati
+
+XXX grammi / km
+
+Efficienza energetica del veicolo
+Consumo di carburante riferito a tutti i tipi di veicoli commercializzati aventi lo stesso peso
+A
+
+[verde scuro ]
+
+B
+
+[verde chiaro ]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo ]
+
+E
+
+[giallo-arancione ]
+
+F
+
+[arancione ]
+
+G
+
+[rosso ]
+
+[verde-giallo]
+
+C
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2, compreso un elenco di tutte le nuove automobili
+commercializzate, sono disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energieetikette.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche dallo stile di guida e da altri fattori non tecnici.
+
+43
+
+730.01
+
+Energia
+
+Appendice 3.749
 (art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
 Indicazioni relative al consumo d’energia dei forni elettrici
@@ -1992,9 +2645,9 @@ b. gli apparecchi portatili non destinati al montaggio fisso e di peso inferiore
 2.1
 
 Il consumo d’energia e la caratterizzazione sono indicati conformemente:
-a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199251 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
+a. alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199250 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi
 relative ai prodotti; e
-b. alla direttiva 2002/40/CE della Commissione dell’8 maggio 200252 che
+b. alla direttiva 2002/40/CE della Commissione dell’8 maggio 200251 che
 stabilisce le modalità di applicazione della direttiva 92/75/CEE del
 Consiglio per quanto riguarda l’etichettatura indicante il consumo di
 energia dei forni elettrici per uso domestico.
@@ -2007,14 +2660,14 @@ energetica figuri sui modelli d’esposizione di detti apparecchi, sull’imball
 3. Procedura di omologazione energetica
 Il consumo di energia e altre proprietà degli apparecchi designati nel numero 1 sono
 misurati conformemente alla norma europea EN 50304.
+49
 50
 51
-52
 
-34
+44
 
-Introdotta dal n. I cpv. 2 dell’O del 19 nov. 2003, , in vigore dal 1° gen. 2004 (RU 2003
-4747).
+Introdotta dal n. I cpv. 2 dell’O del 19 nov. 2003, , in vigore dal 1° gen. 2004
+(RU 2003 4747).
 GU n. L 297 del 13.10.1992, pag. 16.
 GU n. L 128 del 15.05.2002, pag. 45.
 Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubblicazioni,
@@ -2029,10 +2682,10 @@ Ordinanza
 4. Disposizione transitoria
 I forni elettrici non conformi alla presente appendice devono essere ritirati dal mercato il 30 giugno 2004 al più tardi.
 
-35
+45
 
 730.01
 
-36
+46
 
 Energia

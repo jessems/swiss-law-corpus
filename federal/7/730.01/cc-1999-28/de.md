@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Energieverordnung vom 7. Dezember 1998 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20040101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 29. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 1 des Energiegesetzes vom 26. Juni 19981
@@ -154,10 +154,9 @@ Art. 4
 
 Marktorientierte Bezugspreise
 
-1 Die Vergütung nach marktorientierten Bezugspreisen
+1 Die Vergütung nach marktorientierten Bezugspreisen richtet sich nach den ver-
 
-richtet sich nach den vermiedenen Kosten des Unternehmens der öffentlichen Energieversorgung für die Beschaffung gleichwertiger Energie.
-
+miedenen Kosten des Unternehmens der öffentlichen Energieversorgung für die Beschaffung gleichwertiger Energie.
 2 Die beanspruchten Systemdienstleistungen (insbesondere Netzregulierung inklu-
 
 sive Konsumanpassung) müssen vom unabhängigen Produzenten abgegolten werden. Die durch die Einspeisung auf Nieder- oder Mittelspannungsebene vermiedenen
@@ -1097,8 +1096,7 @@ deren Kombinationen
 1. Geltungsbereich
 1.1
 
-Dieser Anhang gilt für netzbetriebene elektrische Haushaltskühl-, Tiefkühl und Gefriergeräte (nachfolgend Kühl- und Gefriergeräte genannt) sowie
-deren Kombinationen.
+Dieser Anhang gilt für netzbetriebene elektrische Haushaltskühl-, Tiefkühlund Gefriergeräte (nachfolgend Kühl- und Gefriergeräte genannt) sowie deren Kombinationen.
 
 1.2
 
@@ -1517,9 +1515,6 @@ Wer Haushaltsgeschirrspüler in Verkehr bringt, muss dafür sorgen, dass die
 Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf
 der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-3. Energietechnisches Prüfverfahren
-Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden entsprechend der europäischen Norm EN 50242 gemessen.
 35
 36
 37
@@ -1539,6 +1534,10 @@ Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 Verordnung
 
 730.01
+
+3. Energietechnisches Prüfverfahren
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 50242 gemessen.
 
 4. Übergangsregelung
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
@@ -1616,22 +1615,18 @@ zum 31. Dezember 2002 vom Markt zu nehmen.
 Energie
 
 Anhang 3.642
-(Art. 7 Abs. 1 und 2; 11 Abs. 1 und 2)
+(Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
-Angaben des Treibstoffverbrauchs und der CO2-Emissionen von
-neuen Personenwagen
+Angaben des Treibstoffverbrauchs und der CO2-Emissionen
+von neuen Personenwagen
 1
 
 Geltungsbereich
-
 Dieser Anhang gilt für serienmässig hergestellte Personenwagen, die:
-a.
-
-ein zulässiges Gesamtgewicht von höchstens 3500 kg haben und über maximal neun Sitzplätze einschliesslich Führer oder Führerin verfügen; und
-
-b.
-
-vollständig mit fossilen Treibstoffen betrieben werden können.
+a. ein zulässiges Gesamtgewicht von höchstens 3500 kg haben und über
+maximal neun Sitzplätze einschliesslich Führer oder Führerin verfügen;
+und
+b. vollständig mit fossilen Treibstoffen betrieben werden können.
 
 2
 
@@ -1639,70 +1634,155 @@ Inhalt der Angaben
 
 2.1
 
+Treibstoffverbrauch und CO2-Emissionen
+
+2.1.1
+
 Wer einen neuen Personenwagen anbietet, muss den Treibstoffverbrauch
-in Liter pro 100 Kilometer und die CO2-Emissionen in Gramm pro Kilometer gemäss den Anhängen I und IV der Richtlinie 1999/94/EG des europäischen Parlaments und des Rates vom 13. Dezember 199943 über die Bereitstellung von Verbraucherinformationen über den Treibstoffverbrauch und
-CO2-Emissionen beim Marketing für neue Personenwagen (Richtlinie
-1999/94/EG) angeben.
+und die CO2-Emissionen angeben. Die Angabe für den Treibstoffverbrauch
+richtet sich nach der Typengenehmigung. Bei den CO2-Emissionen ist
+zusätzlich der Durchschnittswert der CO2-Emissionen aller angebotenen
+Neuwagen-Modelle zu deklarieren.
 
-2.2
+2.1.2
 
-Zusätzlich muss die Treibstoffverbrauchskategorie angegeben werden. Diese
-wird mit Hilfe einer Bewertungszahl hergeleitet. Die Bewertungszahl wird
-folgendermassen berechnet:
-65400 * V
-Bewertungszahl =
-4000 + 9 * G
-wobei: V: Treibstoffverbrauch des Fahrzeugs in kg/100 km
-G: Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung
-vom 19. Juni 199544 über die technischen Anforderungen an Strassenfahrzeuge (VTS)45 in kg
+Für monovalente Benzin- und Dieselfahrzeuge sind der Treibstoffverbrauch
+in Litern pro 100 Kilometer und die CO2-Emissionen in Gramm pro Kilometer gemäss den Anhängen I und IV der Richtlinie 1999/94/EG des europäischen Parlaments und des Rates vom 13. Dezember 199943 über die
+Bereitstellung von Verbraucherinformationen über den Treibstoffverbrauch
+und CO2-Emissionen beim Marketing für neue Personenwagen (Richtlinie
+1999/94/EG) anzugeben.
+
+2.1.3
+
+Bei mono- und bivalenten Gasfahrzeugen ist ausschliesslich der Gasbetrieb
+zu deklarieren. Der Treibstoffverbrauch ist in m3 CNG pro 100 Kilometer
+inklusive Benzinäquivalent anzugeben. Das Benzinäquivalent berechnet sich
+nach Treibstoffverbrauch in m3 × 0,654/m3 × 1,46. Die CO2-Emissionen
+sind in Gramm pro Kilometer anzugeben.
 
 42
 43
 
-44
-45
-
 32
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 4. Sept. 2002 (AS 2002 3005).
+Eingefügt durch Ziff. II Abs. 2 der V vom 4. Sept. 2002 (AS 2002 3005). Fassung gemäss
+Ziff. I der V vom 26. Mai 2004, in Kraft seit 1. Juli 2004 (AS 2004 3011).
 ABl. L12 vom 18.1.2000, S. 16.
 Der Text der Richtlinien kann beim Euro Info Center Schweiz, OSEC,
 Stampfenbachstr. 85, 8035 Zürich (Internet: www.osec.ch/eics) angefordert werden.
-Die elektronische Einsichtnahme ist auf der offiziellen EU-Datenbank unter
+Die elektronische Einsichtnahme ist auf der offiziellen EU- Datenbank unter
 www.europa.eu.int/eur-lex möglich.
-SR 741.41
-SR 741.41
 
 730.01
 
 Verordnung
 
-Die Einteilung in die Kategorien erfolgt folgendermassen:
-Kategorie
+2.1.4
 
-Bewertungszahl
+Sobald Treibstoffgemische (Benzin, Diesel, Erdgas) mit biogenen Treibstoffanteilen flächendeckend angeboten werden, müssen bei Neuwagen, die
+mit diesen Gemischen betrieben werden können, die CO2-Emissionen differenziert nach den effektiven Anteilen und dem klimarelevanten Anteil deklariert werden. Der zu diesem Zeitpunkt geltende biogene Treibstoffanteil des
+entsprechenden Treibstoffgemischs ist gemäss den Ziffern 7.1.2, 7.1.3, 7.1.4
+sowie den Ziffern 7.2.2, 7.2.3, 7.2.4 mit dem Prozentwert anzugeben.
+Das Departement legt den biogenen Treibstoffanteil sowie die durchschnittlichen CO2-Emissionen aller angebotenen Fahrzeuge fest, sobald die Anbieter von Treibstoffen das flächendeckende Angebot nachweisen. Die klimarelevanten CO2-Emissionen werden wie folgt berechnet:
 
-A
+A = B ⋅
+
+100 − C * 100
 B
-C
-D
-E
-F
-G
+100
 
-≤ 20.3
-> 20.3 bis ≤ 22.1
-> 22.1 bis ≤ 23.9
-> 23.9 bis ≤ 25.7
-> 25.7 bis ≤ 27.5
-> 27.5 bis ≤ 29.3
-> 29.3
+Wobei: A: klimarelevante CO2-Emissionen
+B: CO2-Emissionen des Modells
+C: biogener Anteil an den Emissionen
+2.2
 
-Als Basis für die Festlegung der Kategorie D dient der Durchschnittstreibstoffverbrauch in Kilogramm pro 100 Kilometer pro Durchschnittsfahrzeuggewicht aller in der Schweiz zum Verkauf angebotenen Neuwagen.
-Anschliessend werden die Kategorien so festgelegt, dass maximal ein Siebtel
-in die Kategorie A fallen. Die zur Umrechnung von Litern in Kilogramm
-verwendete Dichte bei 15° C beträgt 745 kg/m3 für Benzin46, 829 kg/m3 für
-Diesel47 oder 680 kg/m3n für Erdgas48.
+Energieeffizienz-Kategorie
+
+2.2.1. Wer einen neuen Personenwagen anbietet, muss zudem die EnergieeffizienzKategorie aufgrund der Energieeffizienz des Modells angeben.
+2.2.2
+
+Die Energieeffizienz-Kategorie eines Fahrzeuges wird mit Hilfe einer
+Bewertungszahl angegeben; diese wird nach der folgenden Formel berechnet, und auf die zweite Stelle nach dem Komma gerundet:
+
+Bewertungszahl =
+Wobei: V:
+G:
+
+65400 * V
+4000 + 9 * G
+
+Treibstoffverbrauch des Fahrzeugs in kg/100 km
+Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung vom 19. Juni 199544 über die technischen Anforderungen an Strassenfahrzeuge (VTS) in kg
+
+Für die Verbrauchs- und Leergewichtsdaten (V und G) ist die Typengenehmigung des entsprechenden Modells massgebend. Sind unter der gleichen
+Typengenehmigung mehrere Modellversionen/-varianten mit einem Leergewichtsbereich aufgeführt, so wird die Bewertungszahl – unterschieden nach
+Getriebeart (manuell, automatisch, stufenlos) – auf der Grundlage des jeweils höchsten Verbrauchs und des höchsten Leergewichts ermittelt. Die
+ermittelten Bewertungszahlen respektive Energieeffizienz-Kategorien gelten
+44
+
+SR 741.41
+
+33
+
+730.01
+
+Energie
+
+in diesem Fall für alle auf der Typengenehmigung geführten Modellversionen/-varianten derselben Getriebeart.
+Die zur Umrechnung von Litern (Diesel, Benzin) resp. m3 (Erdgas CNG) in
+Kilogramm verwendete Dichte beträgt:
+– 745 kg/m3 für Benzin45;
+– 829 kg/m3 für Diesel46;
+– 0,654 kg/m3 für Erdgas CNG47.
+2.2.3
+
+Die Fahrzeuge werden entsprechend ihrer Bewertungzahl in eine der sieben
+Energieeffizienz-Kategorien A, B, C, D, E, F, G gemäss den folgenden
+Bedingungen eingeteilt:
+A: Bewertungszahlen unterhalb einer Bewertungszahl BWZA/B, sodass 1/7
+aller Modelle die gleiche oder eine geringere Bewertungszahl aufweisen
+B: Bewertungszahlen zwischen BWZA/B und BWZA/B + BB = BWZB/C
+C: Bewertungszahlen zwischen BWZB/C und BWZB/C + BB = BWZC/D
+D: Bewertungszahlen zwischen BWZC/D und BWZC/D + BB = BWZD/E
+E: Bewertungszahlen zwischen BWZD/E und BWZD/E + BB = BWZE/F
+F: Bewertungszahlen zwischen BWZE/F und BWZE/F + BB = BWZF/G
+G: Bewertungszahl oberhalb BWZF/G
+Wobei: Kategorie-Bandbreite:
+
+BB =
+
+BWZ Ø - BWZ A/B
+2 ,5
+
+BWZØ: Bewertungszahl für den Durchschnitt des Treibstoffverbauchs und
+des Leergewichts aller im Verkauf angebotenen Modelle
+Stichtag der Datenerhebung für die Berechnung von BB ist jeweils der
+30. November. Grundlage für die Datenerhebung sind die Typengenehmigungen der zum Verkauf angebotenen Neuwagen-Modelle.
+Alle Zahlen werden auf die zweite Stelle nach dem Komma gerundet.
+Modelle mit identischer Bewertungszahl werden jeweils der gleichen Energieeffizienz-Kategorie zugeordnet.
+Das Departement legt die Energieeffizienz-Kategorien fest. Es überprüft sie
+alle zwei Jahre und bestimmt sie gegebenenfalls gestützt auf die Datenerhebung neu. Bei Neubestimmung der Energieeffizienz-Kategorien gibt das
+
+45
+46
+47
+
+34
+
+Gemäss einer Messung der Eidg. Matrialprüfungsanstalt für das Bundesamt für
+Energie 1998.
+Gemäss einer Messung der Eidg. Matrialprüfungsanstalt für das Bundesamt für
+Energie 1998.
+Gemäss Richtlinie 80/1268/EWG des Rates vom 16. Dez. 1980 zur Angleichung der
+Rechtsvorschriften der Mitgliedstaaten über den Kraftstoffverbrauch von Kraftfahrzeugen, ABl. L375 vom 31.12.1980, S. 36; geändert durch die Richtlinie 1999/100/EG
+(ABl. L334 vom 28.12.99, S. 36).
+
+Verordnung
+
+730.01
+
+Departement diese bis 31. Januar des Folgejahres bekannt und setzt sie
+jeweils auf den 1. Juli in Kraft.
 
 3
 
@@ -1712,39 +1792,44 @@ Form und Ort der Angabe
 
 Die Angaben nach Ziffer 2 dieses Anhangs müssen am Personenwagen oder
 in seiner Nähe gut sichtbar angebracht werden. Die Gestaltung richtet sich
-nach Figur 1 und ist 297 × 210 mm (DIN A4) gross. Sollen die Angaben in
-die bestehenden Daten- und Preisblätter integriert oder auf einem Bildschirm
-dargestellt werden, so richtet sich die Gestaltung nach Figur 2. In diesem
-Fall müssen der Treibstoffverbrauch und die CO2-Emissionen in gleicher
-Schriftgrösse angegeben werden, wie in Figur 1.
+nach Ziffer 7.1.
+Werden die Angaben in bestehende Daten- und Preisblätter integriert oder
+auf einem Bildschirm dargestellt, so richtet sich die Gestaltung nach Ziffer 7.2 (vereinfachte Darstellung).
 
 3.2
 
-In Werbeschriften müssen der Treibstoffverbrauch, die CO2-Emissionen und
-die Kategorie gemäss Ziffer 2.2 angegeben werden, wenn der Verbrauch
-oder die Leistung des Fahrzeugs hervorgehoben wird. Diese Angaben müssen ferner in länderspezifischen Preislisten und Listen mit technischen Informationen gemacht werden.
+Die Angaben nach Ziffer 2 müssen auch in länderspezifischen Preislisten
+und Listen mit technischen Informationen gemacht werden. Vorbehalten
+bleiben Sammelprospekte, Markenmagazine und Ausstellungsbroschüren
+ohne Preisangaben.
+In Werbeschriften müssen die Angaben nach Ziffer 2 gemacht werden, wenn
+der Verbrauch oder die Leistung des Fahrzeugs hervorgehoben wird. Dabei
+bedeuten:
+a. Werbeschriften: Werbetexte in Zeitungen, Zeitschriften, Markenmagazinen und Broschüren, auf Flugblättern, Plakaten und anderen Werbeflächen sowie im Internet.
 
-46
-47
-48
-
-gemäss einer Messung der Eidgenössischen Matrialprüfungsanstalt für das Bundesamt für
-Energie 1998
-gemäss einer Messung der Eidgenössischen Matrialprüfungsanstalt für das Bundesamt für
-Energie 1998
-Gemäss dem Schweizerischen Verein des Gas- und Wasserfaches (SVGW)
-
-33
+35
 
 730.01
 
-4
-
 Energie
 
-Energietechnisches Prüfverfahren
+b.
+c.
 
-Der Treibstoffverbrauch und die CO2-Emissionen der Personenwagen werden gemessen nach Art. 97 Abs. 5 VTS49.
+4
+
+Leistung: quantitative Angaben in PS oder kW, Angaben zur Höchstgeschwindigkeit, zum Beschleunigungsvermögen sowie Umschreibungen
+dieser Eigenschaften.
+hervorgehoben: wenn die Leistung und/oder der Verbrauch
+– in Werbeschriften in Titeln und in Überschriften aufgeführt ist;
+– gestalterisch (z.B. farblich, hinterlegt durch Schriftgrad, Fettdruck
+oder Einrahmung) im Fliesstext abgehoben ist;
+– als einziges technisches Leistungsmerkmal des Fahrzeuges im
+Fliesstext aufgeführt ist;
+– ausserhalb des Fliesstextes allein stehend aufgeführt ist.
+
+Energietechnisches Prüfverfahren
+Der Treibstoffverbrauch und die CO2-Emissionen der Personenwagen werden nach Artikel 97 Absatz 5 VTS48 gemessen.
 
 5
 
@@ -1753,99 +1838,114 @@ Information durch das Bundesamt
 5.1
 
 Das Bundesamt informiert die Konsumentinnen und Konsumenten über den
-Treibstoffverbrauch und die CO2-Emissionen gemäss Ziffer 2. Anhang 2 der
-Richtlinie 1999/94/EG50 gilt sinngemäss. Es wertet überdies jährlich den
-spezifischen Treibstoffverbrauch der Neuwagenflotte aus und informiert
-über dessen Entwicklung. Es kann Dritte mit diesen Aufgaben beauftragen.
+Treibstoffverbrauch und die CO2-Emissionen gemäss Ziffer 2. Anhang II der
+Richtlinie 1999/94/EG gilt sinngemäss. Es wertet überdies jährlich den spezifischen Treibstoffverbrauch der Neuwagen-Flotte aus und informiert über
+dessen Entwicklung. Es kann Dritte mit diesen Aufgaben beauftragen.
 
 5.2
 
-Wer Personenwagen anbietet, muss dem Bundesamt oder der vom Bundesamt beauftragten Stelle jeweils bis 15. Mai für das vorhergehende Kalenderjahr zu den neu zugelassenen Personenwagen folgende Angaben machen:
-a. Anzahl und Art, unterteilt nach Marke, Typ und Modell;
+Wer Personenwagen anbietet, muss dem Bundesamt oder der vom Bundesamt beauftragten Stelle jeweils bis 15. April für das vorhergehende Kalenderjahr zu den neu zugelassenen Personenwagen folgende Angaben machen:
+a. Anzahl und Art, unterteilt nach Marke, Modell (Typ) und Ausführung;
 b. Treibstoffart;
 c. Leergewicht, Hubraum und Leistung;
-d. spezifischer Treibstoffverbrauch in Litern pro 100 Kilometer, gerundet
-auf eine Stelle nach dem Komma;
-e. CO2-Emissionen in Gramm pro Kilometer.
+d. spezifischer Treibstoffverbrauch in Litern pro 100 Kilometer resp. bei
+Gasfahrzeugen in m3 CNG pro 100 Kilometer, gerundet auf eine Stelle
+nach dem Komma;
+e. CO2-Emissionen in Gramm pro Kilometer;
+f. Energieeffizienz-Kategorie.
 
 5.3
 
-Die Eidgenössische Fahrzeugkontrolle des Eidgenössischen Departements
-für Verteidigung, Bevölkerungsschutz und Sport teilt dem Bundesamt oder
-der vom Bundesamt bezeichneten Stelle jeweils bis Mitte Februar die Anzahl der im vorhergehenden Kalenderjahr neu zugelassenen Personenwagen
-mit, unterteilt nach Marke, Typ und Treibstoffart.
+Die Eidgenössische Fahrzeugkontrolle des Bundesamts für Strassen teilt
+dem Bundesamt oder der vom Bundesamt bezeichneten Stelle jeweils bis
+15. Februar die Anzahl der im vorhergehenden Kalenderjahr neu zugelassenen Personenwagen mit, unterteilt nach Marke, Typ und Treibstoffart.
 
 5.4
 
 Das Bundesamt für Strassen stellt dem Bundesamt oder der vom Bundesamt
 beauftragten Stelle die technischen Daten der Typengenehmigung, die zur
-Berechnung der Warendeklaration und der Vervollständigung der Auswertung notwendig sind, in geeigneter Form zur Verfügung.
 
-6
+48
 
-Übergangsbestimmungen
-
-6.1
-
-Bis spätestens 3 Monate nach Inkrafttreten dieses Anhangs müssen neue
-Personenwagen mit den Angaben nach Ziffer 2 versehen sein.
-
-6.2
-
-Werbeschriften gemäss Ziffer 3.2 müssen bis spätestens 5 Monate nach
-Inkrafttreten dieses Anhangs mit den Angaben nach Ziffer 2 versehen sein.
-
-49
-50
-
-34
+36
 
 SR 741.41
-ABI. L12 vom 18.1.2000, S. 16.
-
-730.01
 
 Verordnung
 
-Figur 1
+730.01
 
-Energieeffizienz des Fahrzeugs
+Berechnung der Warendeklaration und der Vervollständigung der Auswertung notwendig sind, in geeigneter Form zur Verfügung.
+6
+
+Übergangsbestimmungen
+Für die Angabe des Treibstoffverbrauchs gemäss Ziffer 2.1 gelten bis zum
+30. Juni 2006 die bisherigen Bestimmungen.
+
+7
+
+Darstellung des Energieverbrauchs von Fahrzeugen
+
+7.1
+
+Ausführliche Darstellung auf Energieetiketten
+Originalgrösse der Etikette:
+DIN A4
+Minimale Schriftgrössen (SG):
+Haupttitel und Angabe der Energieeffizienz-Kategorie: SG 16
+Treibstoffverbrauch, CO2-Emissionen und Energieeffizienz: SG 14
+Marke, Typ: SG 11
+Text und weitere Angaben: SG 10
+
+37
+
+730.01
+
+7.1.1
+
+Energie
+
+Monovalente Benzin und Dieselfahrzeuge, die mit Treibstoffgemischen
+ohne biogene Treibstoffanteile betrieben werden
+
+Energieetikette
 Marke
 Typ
 
-XXX
-XXX
+XXXXX
+XXXXX
 
 Treibstoff
 Getriebe
-Gewicht
+Leergewicht
 
-XXX
-XXX
+Benzin oder Diesel
+XXXXX
 XXXX kg
 
 Treibstoffverbrauch
 
-X,X Liter/100 km
+X,X Liter / 100 km
 
 Durchschnitt: gemessen nach den Vorschriften
 der EG-Richtlinie 80/1268/EWG
 
 CO2-Emissionen
 
+XXX Gramm / km
+
 CO2 ist das für die Erderwärmung hauptverantwortliche Treibhausgas
+Durchschnitt aller angebotenen Fahrzeugmodelle
 
-XXX Gramm/km
+XXX Gramm / km
 
-Relativer Verbrauch
-
-Treibstoffverbrauch verglichen mit allen
-angebotenen Fahrzeugtypen
+Energieeffizienz
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
 A
 
 [dunkelgrün]
 
-B
+AB
 
 [hellgrün]
 
@@ -1865,87 +1965,574 @@ F
 
 [orange]
 
-G
-
-[rot]
-
-[gelborange]
-
-E
-
-Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive
-einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energie-schweiz.ch abrufbar.
-Der Treibstoffverbrauch und die CO2-Emissionen eines Fahrzeugs sind auch vom
-Fahrstil und anderen nichttechnischen Faktoren abhängig.
-Gültigkeit der Deklaration: 6. 2004
-
-35
-
-730.01
-
-Energie
-
-Figur 2
-Frei gestaltbarer Teil: Allgemeine Informationen, technische Angaben und
-Preise.
-Muss mindestens den Treibstoffverbrauch, die CO2-Emissionen (gemäss
-Beispiel) und das Leergewicht enthalten.
-Treibstoffverbrauch X,X Liter/100 km
-Durchschnitt: gemessen nach den Vorschriften der EG-Richtlinie
-80/1268/EWG
-CO2-Emissionen XXX Gramm/km
-CO2 ist das für die Erderwärmung hauptverantwortliche Treibhausgas
-
-Energieeffizienz des Fahrzeugs
-Relativer Verbrauch
-
-Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugtypen
-
-A
-
-[dunkelgrün]
-
-B
-
-[hellgrün]
+[gelbgrün]
 
 C
 
-[gelbgrün]
-
-D
-
-[gelb]
-
-E
-
-[gelborange]
-
-F
-
-[orange]
-
-G
-
-[rot]
-
-[gelborange]
-
-E
+G [rot]
 
 Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive
-einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energie-schweiz.ch abrufbar.
-Der Treibstoffverbrauch und die CO2-Emissionen eines Fahrzeugs sind auch
-vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
-Gültigkeit der Deklaration: 6. 2004
+einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen
+Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch
+abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
+auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
 
-36
+38
 
 730.01
 
 Verordnung
 
-Anhang 3.751
+7.1.2
+
+Monovalente Benzin und Dieselfahrzeuge, die mit Treibstoffgemischen
+mit biogenem Treibstoffanteil betrieben werden
+
+Energieetikette
+Marke
+Typ
+
+XXXXXXXXX
+XXXXXXXXX
+
+Treibstoff
+Getriebe
+Leergewicht
+
+Benzin oder Diesel
+XXXX
+XXXX kg
+
+Treibstoffverbrauch
+
+X,X Liter / 100 km
+
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+CO2-Emissionen
+
+XXX Gramm / km
+
+davon klimarelevant
+
+XXX Gramm / km
+
+nicht klimarelevant
+(biogener Treibstoffanteil: XX%)
+Durchschnitt aller angebotenen
+Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive
+einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen
+Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch
+abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
+auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
+
+39
+
+730.01
+
+7.1.3
+
+Energie
+
+Monovalente Gasfahrzeuge, die mit Treibstoffgemischen
+mit biogenem Treibstoffanteil betrieben werden
+
+Energieetikette
+Marke
+Typ
+
+XXXXXXXXX
+XXXXXXXXX
+
+Treibstoff
+Getriebe
+Leergewicht
+
+Erdgas CNG
+XXXX
+XXXX kg
+
+Treibstoffverbrauch
+
+X,X m3 / 100 km
+
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+(X,X Liter Benzinäquivalent)
+
+CO2-Emissionen
+
+XXX Gramm / km
+
+davon klimarelevant
+
+XXX Gramm / km
+
+nicht klimarelevant
+(biogener Treibstoffanteil: XX%)
+Durchschnitt aller angebotenen
+Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive
+einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen
+Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch
+abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
+auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
+
+40
+
+730.01
+
+Verordnung
+
+7.1.4 Bivalente Gasfahrzeuge, die mit Treibstoffgemischen
+mit biogenem Treibstoffanteil betrieben werden können
+
+Energieetikette
+Marke
+Typ
+
+XXXXXXXXX
+XXXXXXXXX
+
+Treibstoff
+Getriebe
+Leergewicht
+
+Erdgas CNG / Benzin
+XXXXX
+XXXX kg
+
+Treibstoffverbrauch (Gasbetrieb) X,X m3 / 100 km
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+(X,X Liter Benzinäquivalent)
+
+CO2-Emissionen (Gasbetrieb)
+
+XXX Gramm / km
+
+davon klimarelevant
+
+XXX Gramm / km
+
+nicht klimarelevant
+(biogener Treibstoffanteil: XX%)
+Durchschnitt aller angebotenen
+Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive
+einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen
+Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch
+abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
+auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
+
+41
+
+730.01
+
+7.2
+
+Energie
+
+Vereinfachte Darstellung
+Frei gestaltbarer Teil: Allgemeine Informationen, technische Angaben und
+Preise. Muss die Treibstoffart und das Leergewicht benennen.
+Vorgegebener Teil (siehe Abbildungen): Dieser Teil muss eine Mindesthöhe
+von 120 mm und eine Breite von mindestens 160 mm aufweisen. Neben
+diesen Feldern darf nichts anderes stehen. Die horizontalen Umhüllungslinien sind zwingend, die vertikalen Umhüllungslinien freiwillig.
+Minimale Schriftgrössen (SG):
+Angabe der Energieeffizienz-Kategorie: SG 16
+Treibstoffverbrauch, CO2-Emissionen und Energieeffizienz des Fahrzeugs:
+SG 14
+Text und weitere Angaben: SG 10
+
+42
+
+730.01
+
+Verordnung
+
+7.2.1
+
+Monovalente Benzin und Dieselfahrzeuge, die mit Treibstoffgemischen
+ohne biogene Treibstoffanteile betrieben werden
+Treibstoffverbrauch
+
+X,X Liter / 100 km
+
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+CO2-Emissionen
+
+XXX Gramm / km
+
+CO2 ist das für die Erderwärmung
+hauptverantwortliche Treibhausgas
+Durchschnitt aller angebotenen Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz des Fahrzeugs
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive einer Auflistung aller angebotenen Neuwagen, sind
+kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen
+Faktoren abhängig.
+
+43
+
+730.01
+
+7.2.2
+
+Energie
+
+Monovalente Benzin- und Dieselfahrzeuge, die mit Treibstoffgemischen
+mit biogenem Treibstoffanteil betrieben werden
+Treibstoffverbrauch
+
+X,X Liter / 100 km
+
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+CO2-Emissionen
+
+XXX Gramm / km
+
+davon klimarelevant
+nicht klimarelevant
+(biogener Treibstoffanteil: XX%)
+
+XXX Gramm / km
+
+Durchschnitt aller angebotenen Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz des Fahrzeugs
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive einer Auflistung aller angebotenen Neuwagen, sind
+kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen
+Faktoren abhängig.
+
+44
+
+730.01
+
+Verordnung
+
+7.2.3
+
+Monovalente Gasfahrzeuge, die mit Treibstoffgemischen
+mit biogenem Treibstoffanteil betrieben werden
+Treibstoffverbrauch
+
+X,X m3 / 100 km
+
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+(X,X Liter Benzinäquivalent)
+
+CO2-Emissionen
+
+XXX Gramm / km
+
+davon klimarelevant
+nicht klimarelevant
+(biogener Treibstoffanteil: XX%)
+
+XXX Gramm / km
+
+Durchschnitt aller angebotenen Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz des Fahrzeugs
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive einer Auflistung aller angebotenen Neuwagen, sind
+kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen Faktoren
+abhängig.
+
+45
+
+730.01
+
+7.2.4
+
+Energie
+
+Bivalente Gasfahrzeuge, die mit Treibstoffgemischen
+mit biogenem Treibstoffanteil betrieben werden können
+Treibstoffverbrauch (Gasbetrieb)
+
+X,X m3 / 100 km
+(X,X Liter Benzinäquivalent)
+
+Durchschnitt: gemessen nach den Vorschriften
+der EG-Richtlinie 80/1268/EWG
+
+CO2-Emissionen (Gasbetrieb)
+
+XXX Gramm / km
+
+davon klimarelevant
+nicht klimarelevant
+(biogener Treibstoffanteil: XX%)
+
+XXX Gramm / km
+
+Durchschnitt aller angebotenen Fahrzeugmodelle
+
+XXX Gramm / km
+
+Energieeffizienz des Fahrzeugs
+Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugmodellen gleichen Gewichts
+A
+
+[dunkelgrün]
+
+B
+
+[hellgrün]
+
+C
+
+[gelbgrün]
+
+D
+
+[gelb]
+
+E
+
+[gelborange]
+
+F
+
+[orange]
+
+[gelbgrün]
+
+C
+
+G [rot]
+Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive einer Auflistung aller angebotenen Neuwagen, sind
+kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energieetikette.ch abrufbar.
+Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen
+Faktoren abhängig.
+
+46
+
+730.01
+
+Verordnung
+
+Anhang 3.749
 (Art. 7 Abs. 1 und 2; 11 Abs. 1 und 2)
 
 Angabe des Energieverbrauchs von Elektrobacköfen
@@ -1967,10 +2554,10 @@ deren Gewicht unter 18 kg liegt.
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
 gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199252 über die
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199250 über die
 Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200253 zur
+b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200251 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für Elektrobacköfen.
 
@@ -1983,9 +2570,9 @@ Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
 werden entsprechend der europäischen Norm EN 50304 gemessen.
 
+49
+50
 51
-52
-53
 
 Eingefügt durch Ziff. I Abs. 2 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4747).
@@ -1996,7 +2583,7 @@ der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
 Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
 (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-37
+47
 
 730.01
 
@@ -2006,4 +2593,4 @@ Energie
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
 zum 30. Juni 2004 vom Markt zu nehmen.
 
-38
+48
