@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/281"
 title: "Ordonnance du 5 mai 1999 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/281/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-281-20021001-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/281/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-281-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de la Chancellerie fédérale
 172.210.10
 
 (Org ChF)
-du 5 mai 1999 (Etat le 17 septembre 2002)
+du 5 mai 1999 (Etat le 9 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 31, al. 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -47,11 +47,31 @@ Tâches de la Chancellerie fédérale
 1 En sa qualité d’état-major, la Chancellerie fédérale remplit notamment les tâches
 
 définies aux art. 30 et 32 à 34 LOGA.
-2 Elle accomplit aussi les tâches d’exécution que lui assignent en particulier la
-législation sur les droits politiques, la législation sur les recueils de lois et la Feuille
+2 Elle accomplit aussi les tâches d’exécution que lui assignent en particulier la légi-
+
+slation sur les droits politiques, la législation sur les recueils de lois et la Feuille
 fédérale et la loi du 23 mars 1962 sur les rapports entre les conseils3.
 
+RO 1999 1757
+1
+RS 172.010
+2
+RS 172.010.1
+3
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
+art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1
+2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093,
+2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3].
+Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+
+1
+
+172.210.10
 Art. 3
+
+Chancellerie fédérale et départements fédéraux
 
 Principes guidant l’activité de la Chancellerie fédérale
 
@@ -64,24 +84,9 @@ elle garantit dans ses activités un traitement égal à tous ses interlocuteurs
 b.
 
 elle veille à ce que ses activités répondent aux besoins de leurs destinataires,
-soient exécutées dans le délai requis et présentent un niveau de qualité
-constant;
-
-RO 1999 1757
-1
-RS 172.010
-2
-RS 172.010.1
-3
-RS 171.11
-
-1
-
-172.210.10
+soient exécutées dans le délai requis et présentent un niveau de qualité constant;
 
 c.
-
-Chancellerie fédérale et départements fédéraux
 
 elle s’attache à élaborer des procédures et des solutions administratives simples.
 
@@ -91,11 +96,6 @@ Domaines d’activité centraux
 
 Art. 4
 Les tâches de la Chancellerie fédérale visées à l’art. 2 s’étendent aux domaines centraux suivants:
-
-4
-
-2
-
 a.
 
 Assistance du Conseil fédéral et du président de la Confédération, organisation des séances du Conseil fédéral:
@@ -110,21 +110,32 @@ documents propres à permettre au gouvernement de définir une politique
 cohérente et prospective; elle surveille la mise en oeuvre de cette politique.
 Elle assure la formation à la conduite stratégique.
 
-c.
-
-Communication et planification de l’information, information interne et
+c.4 Communication et planification de l’information, information interne et
 externe:
-La Chancellerie fédérale veille à ce que la politique d’information et de
-communication du gouvernement soit coordonnée et s’inscrive dans une
-stratégie à long terme; elle fait en sorte que les informations sur les décisions
-du Conseil fédéral soient communiquées le plus rapidement possible.
+1. La Chancellerie fédérale veille à ce que la politique d’information et de
+communication du gouvernement soit coordonnée et s’inscrive dans
+une stratégie à long terme; elle fait en sorte que les informations sur les
+décisions du Conseil fédéral soient communiquées le plus rapidement
+possible.
+2. Elle peut veiller à ce que le public ait accès, par voie électronique, à
+l’ensemble des informations et des prestations offertes par les autorités
+fédérales, cantonales et communales de même que par d’autres organisations qui accomplissent des tâches étatiques. La participation financière des cantons et la collaboration entre la Confédération et les cantons sont réglées dans des conventions de droit public.
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4521).
+
+Organisation de la Chancellerie fédérale
+
+172.210.10
 
 d.
 
 Garantie des droits politiques:
 La Chancellerie fédérale veille à ce que les droits populaires puissent
-s’exercer conformément à la constitution fédérale4 et à la loi et à ce que
-toutes les élections et votations fédérales se déroulent dans les règles.
+s’exercer conformément à la constitution fédérale5 et à la loi et à ce que toutes les élections et votations fédérales se déroulent dans les règles.
 
 e.
 
@@ -140,12 +151,6 @@ Publications:
 Dès que les décisions pertinentes ont été adoptées, la Chancellerie fédérale
 publie dans les plus brefs délais les textes juridiques, les autres documents à
 publier en vertu de la législation fédérale sur les publications officielles ainsi
-RS 101
-
-Organisation de la Chancellerie fédérale
-
-172.210.10
-
 que la jurisprudence des autorités administratives de la Confédération; elle
 contribue à ce que ces actes présentent la qualité requise en matière de technique de publication et de technique législative.
 
@@ -174,13 +179,14 @@ Art. 6
 
 Publication de répertoires
 
-1 La Chancellerie fédérale publie l’Annuaire fédéral et d’autres répertoires
-
-pour
+1 La Chancellerie fédérale publie l’Annuaire fédéral et d’autres répertoires pour
 
 faciliter la communication entre les collaborateurs de l’administration fédérale.
 2 Elle peut rendre accessibles par procédure d’appel, notamment pour les besoins de
+
 la publication électronique de répertoires, des données telles que:
+
+5
 
 a.
 
@@ -193,6 +199,13 @@ la fonction;
 c
 
 le titre et l’appel;
+RS 101
+
+3
+
+172.210.10
+
+Chancellerie fédérale et départements fédéraux
 
 d.
 
@@ -221,27 +234,20 @@ qu’aux données personnelles des collaborateurs de l’administration qui sont
 interlocuteurs directs des tiers.
 5 La Chancellerie fédérale peut déléguer ces tâches à d’autres unités administratives.
 
-3
-
-172.210.10
-
 Art. 7
-
-Chancellerie fédérale et départements fédéraux
 
 Légalisations
 
 Les légalisations ci-après sont du ressort de la Chancellerie fédérale:
 a.
 
-légalisation des signatures définitives apposées sur un document par les
-unités de l’administration fédérale, ambassades et consulats suisses y compris, par les consulats et missions diplomatiques étrangers en Suisse, par les
-chancelleries d’Etat des cantons et par les organisations qui assument des
-tâches publiques dans l’intérêt du pays tout entier;
+légalisation des signatures définitives apposées sur un document par les unités de l’administration fédérale, ambassades et consulats suisses y compris,
+par les consulats et missions diplomatiques étrangers en Suisse, par les chancelleries d’Etat des cantons et par les organisations qui assument des tâches
+publiques dans l’intérêt du pays tout entier;
 
 b.
 
-établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers5 et de l’arrêté fédéral du 27 avril 19726
+établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers6 et de l’arrêté fédéral du 27 avril 19727
 approuvant ladite convention.
 
 Art. 8
@@ -251,10 +257,22 @@ Accréditation des journalistes du Palais fédéral
 L’accréditation des journalistes du Palais fédéral est du ressort de la Chancellerie
 fédérale.
 
+6
+7
+
+4
+
+RS 0.172.030.4
+RS 172.030.4
+
+Organisation de la Chancellerie fédérale
+
+172.210.10
+
 Section 4
 Unités de l’administration fédérale centrale subordonnées
 à la Chancellerie fédérale
-Art. 97
+Art. 98
 Art. 10
 
 Bibliothèque centrale du Parlement et de l’administration fédérale
@@ -263,35 +281,16 @@ Bibliothèque centrale du Parlement et de l’administration fédérale
 
 (BCPAF) sont régies par les dispositions pertinentes du droit fédéral, notamment par
 le règlement de la Bibliothèque centrale du Parlement et de l’administration fédérale
-du 23 juin 19698.
+du 23 juin 19699.
 2 Le chef de la BCPAF dirige le Service de coordination des bibliothèques et centres
 
 de documentation de l’administration fédérale. Les tâches de ce service sont régies
 par les instructions du 30 mai 1994 concernant la coordination et la coopération des
-bibliothèques et des centres de documentation de l’administration fédérale9.
+bibliothèques et des centres de documentation de l’administration fédérale10.
 3 Au surplus, la BCPAF s’occupe de l’échange international de documents officiels
 
-en application de la convention du 15 mars 1886 concernant les échanges internationaux pour les documents officiels et pour les publications scientifiques et littéraires10.
-
-5
-6
-7
-8
-9
-10
-
-4
-
-RS 0.172.030.4
-RS 172.030.4
-Abrogé par le ch. III de l’O du 21 août 2002 (RO 2002 2827).
-RS 432.22
-FF 1994 III 760
-RS 0.434.1
-
-Organisation de la Chancellerie fédérale
-
-172.210.10
+en application de la convention du 15 mars 1886 concernant les échanges internationaux pour les documents officiels et pour les publications scientifiques et
+littéraires11.
 
 Section 5
 Unités de l’administration fédérale décentralisée rattachées
@@ -312,12 +311,27 @@ Organisation des unités administratives
 
 Le chancelier de la Confédération définit la structure et les tâches des unités administratives de la Chancellerie fédérale et détermine leurs rapports de subordination
 dans le règlement d’organisation.
+8
+9
+10
+11
+
+Abrogé par le ch. III de l’O du 21 août 2002 (RO 2002 2827).
+RS 432.22
+FF 1994 III 760
+RS 0.434.1
+
+5
+
+172.210.10
 Art. 13
+
+Chancellerie fédérale et départements fédéraux
 
 Collaborateurs personnels
 
 Le chancelier de la Confédération peut s’assurer le concours d’un collaborateur personnel dans les conditions définies par l’ordonnance du 25 février 1981 sur le statut
-des collaborateurs personnels des chefs de départements11.
+des collaborateurs personnels des chefs de départements12.
 
 Section 7
 
@@ -328,43 +342,34 @@ Art. 14
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-11
-12
-13
-
 a.
 
-l’ordonnance du 30 juin 1993 sur l’organisation et les tâches de la Chancellerie fédérale12;
+l’ordonnance du 30 juin 1993 sur l’organisation et les tâches de la Chancellerie fédérale13;
 
 b.
 
-l’ordonnance du 19 juin 1995 concernant le service de contrôle administratif13.
-
-[RO 1981 172 817, 1989 37, 1994 284, 1997 239, 1999 470 1408. RO 2001 2197
-annexe ch. I 7]
-[RO 1993 2076, 1998 664 1492 art. 13 ch. 2]
-[RO 1995 3637]
-
-5
-
-172.210.10
+l’ordonnance du 19 juin 1995 concernant le service de contrôle administratif14.
 
 Art 15
 
-Chancellerie fédérale et départements fédéraux
-
 Disposition transitoire
 
-Les Services du Parlement sont rattachés administrativement à la Chancellerie fédérale jusqu’à l’entrée en vigueur de la nouvelle constitution fédérale14.
+Les Services du Parlement sont rattachés administrativement à la Chancellerie fédérale jusqu’à l’entrée en vigueur de la nouvelle constitution fédérale15.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 1999.
 
+12
+13
 14
+15
 
 6
 
+[RO 1981 172 817, 1989 37, 1994 284, 1997 239, 1999 470 1408. RO 2001 2197 annexe
+ch. I 7]
+[RO 1993 2076, 1998 664 1492 art. 13 ch. 2]
+[RO 1995 3637]
 RS 101
