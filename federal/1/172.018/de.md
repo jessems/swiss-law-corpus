@@ -1,0 +1,114 @@
+---
+jurisdiction: "CH"
+sr: "172.018"
+eli: "https://fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856"
+title: "Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern"
+lang: "de"
+version: "1999-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/19990701/de/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-19990701-de-xml-1.xml"
+format: "akn"
+---
+
+172.018
+
+Verordnung<br>über die Durchführung von Umweltprogrammen<br>und -projekten von globaler Bedeutung<br>in Entwicklungsländern
+
+vom 14. August 1991 (Stand am 1. Juli 1999)
+
+Der Schweizerische Bundesrat,
+
+gestützt auf Artikel 102 Ziffer 5 der Bundesverfassung[^1]<sup><br></sup>und Artikel 61 Absatz 2 des Verwaltungsorganisationsgesetzes[^2],
+
+verordnet:
+
+###### Art. 1 Gegenstand
+
+Diese Verordnung regelt die Durchführung der Massnahmen, die aufgrund der Rahmenkredite zur Finanzierung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern vorgesehen sind. Sie bestimmt insbesondere die Entscheidungs- und Finanzkompetenzen, soweit diese nicht in andern Erlassen geregelt sind.
+
+###### Art. 2 Zuständigkeit der einzelnen Bundesstellen
+
+<sup>1</sup>
+
+Zuständig für die Planung und Durchführung der Massnahmen sind:
+
+- a. die Direktion für Entwicklungszusammenarbeit und humanitäre Hilfe (DEH) für bilaterale und multi-bilaterale Aktionen, eingeschlossen Beiträge an international koordinierte, aber regional begrenzte Programme sowie für Massnahmen zugunsten der Teilnahme von Entwicklungsländern an internationalen Konferenzen und Vertragsverhandlungen;
+- b. das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) für Beiträge an multilaterale Fonds, eingeschlossen die Globale Umweltfazilität der Weltbank.
+
+<sup>2</sup> Für die Vertragsverhandlungen für Beiträge an Fonds der Weltbank und der regionalen Entwicklungsbanken im globalen Umweltbereich ist das Staatssekretariat für Wirtschaft (seco)[^3] zuständig.
+
+###### Art. 3 Zusammenarbeit der verschiedenen Bundesstellen
+
+<sup>1</sup> Für die Beiträge an multilaterale Fonds gemäss Artikel 2 Absatz 1 Buchstabe b handelt das BUWAL im Einvernehmen mit der Direktion für internationale Organisationen (DIO).
+
+<sup>2</sup>
+
+Beim Entscheid über die Finanzierung der Massnahmen ist die Zustimmung folgender Bundesstellen notwendig:
+
+- a. bei Massnahmen gemäss Artikel 2 Absatz 1 Buchstabe a diejenige des BUWAL und der DIO;
+- b. bei Massnahmen gemäss Artikel 2 Absatz 1 Buchstabe b diejenige der DEH;
+- c. bei Massnahmen wirtschafts- und handelspolitischer Natur sowie bei Beteiligungen an Programmen und Fonds der Weltbank und von regionalen Entwicklungsbanken diejenige des seco.
+
+<sup>3</sup> Die Vertragsverhandlungen mit der Weltbank und mit regionalen Entwicklungsbanken gemäss Artikel 2 Absatz 2 führt das seco in Absprache mit dem BUWAL, der DIO und der DEH.
+
+###### Art. 4 Gesamtkonzeption
+
+Die Gesamtkonzeption des schweizerischen Beitrages an die internationale Zusammenarbeit mit Entwicklungsländern im Bereich der globalen Umweltprobleme ist eine gemeinsame Aufgabe von DIO, DEH, BUWAL, seco sowie der Eidgenössischen Finanzverwaltung (EFV). Die Koordination zur Wahrnehmung der Gesamtkonzeptionsaufgabe wird abwechslungsweise in jährlichem Turnus durch die DIO und das BUWAL ausgeübt.
+
+###### Art. 5 Budgetierung, Verwaltung und Kontrolle der Mittel
+
+<sup>1</sup> Die jährlichen Zahlungskredite für die Finanzierung der bilateralen und multi-bilateralen Massnahmen werden in den Voranschlag der DEH und diejenigen für die Finanzierung der Beiträge an multilaterale Fonds in den Voranschlag des BUWAL eingestellt.
+
+<sup>2</sup> Jede zuständige Bundesstelle führt die Kontrolle der ihr zugeteilten Beträge des Rahmenkredites selbst.
+
+<sup>3</sup> Die DEH erarbeitet halbjährlich eine konsolidierte Zusammenstellung der Verpflichtungen und Ausgaben für den gesamten Rahmenkredit. Das BUWAL liefert zu diesem Zweck die notwendigen Angaben über die von ihm verwalteten Mittel.
+
+###### Art. 6 Finanzkompetenzen
+
+<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die mehr als 20 Millionen Franken kosten.[^4]
+
+<sup>2</sup> Über Massnahmen, die mehr als 5 Millionen Franken bis 20 Millionen Franken kosten, entscheidet das Departement der zuständigen Bundesstelle im Einvernehmen mit dem Eidgenössischen Finanzdepartement.[^5]
+
+<sup>3</sup> Massnahmen bis 5 Millionen Franken können von der zuständigen Bundesstelle beschlossen werden.[^6]
+
+<sup>4</sup> Vorbehalten bleiben die Kompetenzen anderer Bundesstellen gemäss Artikel 3.
+
+###### Art. 7 Kostenüberschreitungen
+
+Überschreiten die Kosten von beschlossenen Massnahmen den vorgesehenen Betrag um weniger als einen Viertel, so können die zuständigen Departemente oder Bundesstellen die Mehrkosten im Rahmen ihrer Finanzkompetenz beschliessen.
+
+###### Art. 8 Änderungen
+
+Die zuständigen Bundesstellen können nötigenfalls beschliessen, eine Massnahme zu ändern, wenn dadurch keine Mehrkosten entstehen.
+
+###### Art. 9 Form der Beschlüsse
+
+Massnahmen, Mehrkosten und Änderungen werden schriftlich begründet und beschlossen.
+
+###### Art. 10 Ermächtigung
+
+Die zuständigen Departementsvorsteher oder Direktoren werden im Rahmen ihrer Finanzkompetenzen ermächtigt, die entsprechenden Ausgaben im Namen des Bundesrates zu bewilligen.
+
+###### Art. 11 Vollzug
+
+<sup>1</sup> Die zuständigen Bundesstellen können andere Bundesstellen oder Partner ausserhalb der Verwaltung mit der Durchführung von Massnahmen betrauen.
+
+<sup>2</sup> Unter dem Vorbehalt der Kreditbewilligung können die zuständigen Bundesstellen privat- oder öffentlichrechtliche Vereinbarungen über die Durchführung von Massnahmen treffen.
+
+<sup>3</sup> Das für die Durchführung notwendige Personal kann zu Lasten des Rahmenkredites angestellt und die entsprechende Arbeitsinfrastruktur angeschafft werden.
+
+###### Art. 12 Kontrolle der Verwendung der Mittel
+
+<sup>1</sup> Die zuständigen Bundesstellen kontrollieren die Verwendung der Mittel.
+
+<sup>2</sup> Für den Nachweis über die Verwendung der Mittel erlassen diese Bundesstellen in Zusammenarbeit mit der Eidgenössischen Finanzkontrolle wenn nötig besondere Richtlinien.
+
+###### Art. 13 Inkrafttreten
+
+Diese Verordnung tritt am 15. August 1991 in Kraft.
+
+[^1]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 182 der BV vom 18. April 1999 (SR 101).
+[^2]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 15050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz (SR 172.010).
+[^3]: Ausdruck gemäss Art. 21 Ziff. 1 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^4]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^5]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^6]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
