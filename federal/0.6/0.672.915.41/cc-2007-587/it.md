@@ -4,8 +4,8 @@ sr: "0.672.915.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/587"
 title: "Convenzione del 23 aprile 1997 tra la Confederazione Svizzera e la Repubblica Argentina per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con prot.)"
 lang: "it"
-version: "2000-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/587/20001123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-587-20001123-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/587/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-587-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ per evitare le doppie imposizioni in materia di imposte
 sul reddito e sul patrimonio
 Conclusa il 23 aprile 1997
 Approvata dall'Assemblea federale il 12 marzo 19982
-Applicata a titolo provvisorio dal 1° gennaio 2001
+Applicata a titolo provvisorio dal 1° gennaio 20013
 
 (Stato 1° gennaio 2001)
 
@@ -59,6 +59,8 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 presente Raccolta.
 2
 RU 2007 4343
+3
+RU 2007 4367
 
 1
 
@@ -126,7 +128,8 @@ il termine «cittadini» designa:
 (ii) tutte le persone giuridiche, società di persone e associazioni costituite
 conformemente alla legislazione in vigore in uno Stato contraente;
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 h)
 
@@ -185,7 +188,6 @@ Art. 5
 Stabile organizzazione
 
 1. Ai fini della presente Convenzione, l’espressione «stabile organizzazione» designa una sede fissa di affari in cui l’impresa esercita in tutto o in parte la sua attività.
-
 3
 
 0.672.915.41
@@ -273,7 +275,8 @@ si limitino a quelle menzionate al paragrafo 4 e che, se fossero esercitate tram
 
 4
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
@@ -348,7 +351,7 @@ nell’altro Stato contraente o di persone che al momento della conclusione del 
 altro Stato, indipendentemente dal fatto che l’impresa eserciti o no la sua attività in
 questo altro Stato per mezzo di una stabile organizzazione. Tuttavia, in tale ipotesi,
 l’imposta così stabilita in questo altro Stato non può eccedere il 2,5 per cento
-dell’ammontare lordo del premio d’assicurazione.3
+dell’ammontare lordo del premio d’assicurazione.4
 8. Quando gli utili comprendono elementi di reddito considerati separatamente in
 altri articoli della presente Convenzione, le disposizioni di tali articoli non sono
 pregiudicate da quelle del presente articolo.
@@ -363,14 +366,15 @@ trova il porto d’immatricolazione della nave, oppure, in mancanza di un porto
 d’immatricolazione, nello Stato contraente di cui è residente l’esercente la nave.
 3. Le disposizioni del paragrafo 1 si applicano parimenti agli utili derivanti dalla
 partecipazione a un «pool», a un esercizio in comune o a un organismo internazionale di esercizio.
-3
+4
 
 6
 
 Nuovo testo giusta l'art. 1 del Prot. del 23 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2007 4367).
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
@@ -486,7 +490,8 @@ Stato contraente sono imponibili in detto altro Stato.
 
 8
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
@@ -601,7 +606,8 @@ d)
 
 il 15 per cento dell’ammontare lordo dei canoni in tutti gli altri casi.
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
@@ -645,7 +651,6 @@ contraente, compresi gli utili derivanti dall’alienazione di detta stabile org
 3. Gli utili derivanti dall’alienazione di navi o di aeromobili, impiegati nel traffico
 internazionale, o di beni mobili adibiti al loro esercizio, sono imponibili soltanto
 nello Stato contraente in cui gli utili dell’impresa sono imponibili secondo l’articolo 8 della presente Convenzione.
-
 11
 
 0.672.915.41
@@ -710,7 +715,8 @@ dall’artista o dallo sportivo medesimo, detto reddito è imponibile, nonostant
 
 12
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
@@ -760,15 +766,15 @@ Le pensioni corrisposte da uno Stato contraente, da una sua suddivisione
 politica o da un suo ente locale, direttamente o mediante prelevamento da
 fondi da essi costituiti, ad una persona fisica a titolo di servizi resi a tale Stato, suddivisione o ente locale, sono imponibili soltanto in questo Stato.
 
-b)
-
-Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente
-qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
 13
 
 0.672.915.41
+b)
 
 Doppia imposizione
+
+Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente
+qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
 
 3. Le disposizioni degli articoli 14, 15 e 17 si applicano alle rimunerazioni e alle
 pensioni pagate a titolo di servizi resi nell’ambito di un’attività industriale o commerciale esercitata da uno Stato contraente, da una sua suddivisione politica o da un
@@ -809,15 +815,17 @@ frazione dell’imposta sul reddito o sul patrimonio, calcolata prima del comput
 corrispondente ai redditi o al patrimonio che sono imponibili in Svizzera.
 2. Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo
 seguente:
-Qualora un residente della Svizzera consegua redditi o possieda un patrimonio che,
-giusta le disposizioni della presente Convenzione, sono imponibili in Argentina, la
-Svizzera esenta dall’imposta tali redditi o detto patrimonio, fatte salve le disposizioni del paragrafo 3, ma può, per determinare l’imposta afferente ai rimanenti
+
 14
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
+Qualora un residente della Svizzera consegua redditi o possieda un patrimonio che,
+giusta le disposizioni della presente Convenzione, sono imponibili in Argentina, la
+Svizzera esenta dall’imposta tali redditi o detto patrimonio, fatte salve le disposizioni del paragrafo 3, ma può, per determinare l’imposta afferente ai rimanenti
 redditi o al rimanente patrimonio di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio, senza tener conto dell’esenzione.
 3. Qualora un residente della Svizzera riceva dividendi, interessi o canoni che,
 secondo le disposizioni degli articoli 10, 11 o 12 sono imponibili in Argentina, la
@@ -862,16 +870,16 @@ contraente le deduzioni personali, le esenzioni e le deduzioni d’imposta che e
 accorda ai propri residenti in relazione alla loro situazione o ai loro oneri familiari.
 3. Fatta salva l’applicazione delle disposizioni dell’articolo 9, del paragrafo 7
 dell’articolo 11 o del paragrafo 6 dell’articolo 12, gli interessi, i canoni ed altre
-spese pagati da un’impresa di uno Stato contraente ad un residente dell’altro Stato
-contraente sono deducibili, ai fini della determinazione degli utili imponibili di detta
-impresa, alle stesse condizioni in cui sarebbero deducibili se fossero pagati ad un
-residente del primo Stato. Allo stesso modo, i debiti di un’impresa di uno Stato
 15
 
 0.672.915.41
 
 Doppia imposizione
 
+spese pagati da un’impresa di uno Stato contraente ad un residente dell’altro Stato
+contraente sono deducibili, ai fini della determinazione degli utili imponibili di detta
+impresa, alle stesse condizioni in cui sarebbero deducibili se fossero pagati ad un
+residente del primo Stato. Allo stesso modo, i debiti di un’impresa di uno Stato
 contraente nei confronti di un residente dell’altro Stato contraente sono deducibili, ai
 fini della determinazione del patrimonio imponibile di tale impresa, alle stesse
 condizioni in cui sarebbero deducibili se fossero contratti nei confronti di un residente del primo Stato.
@@ -910,7 +918,8 @@ direttamente fra di loro per facilitare l’applicazione della Convenzione.
 
 16
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 Art. 24
 
@@ -950,7 +959,7 @@ dovute per l’anno fiscale che inizia il, o dopo il, 1° gennaio dell’anno ci
 successivo a quello dell’entrata in vigore della presente Convenzione.
 
 3. L’Accordo fra il Governo della Repubblica Argentina e la Confederazione Svizzera concernente l’imposizione delle imprese di navigazione marittima o aerea,
-concluso con scambio di note del 13 gennaio 19504, è sospeso e non è applicabile
+concluso con scambio di note del 13 gennaio 19505, è sospeso e non è applicabile
 fino a quando la presente Convenzione resta in vigore.
 Art. 26
 
@@ -961,10 +970,9 @@ Stati contraenti. Ciascuno Stato contraente può denunciare la Convenzione per v
 diplomatica e con un preavviso scritto almeno sei mesi prima della fine di ogni anno
 civile dalla data a partire dalla quale la Convenzione è entrata in vigore. In tal caso,
 la Convenzione cesserà di essere applicabile nei due Stati contraenti:
+5
 
-4
-
-[RU 1950 576]
+RU 1950 576
 
 17
 
@@ -1000,7 +1008,8 @@ Guido di Tella
 
 18
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
@@ -1043,14 +1052,16 @@ c)
 Con riferimento al paragrafo 3, resta inteso che uno Stato contraente non è
 obbligato ad accordare la deduzione di spese occorse all’estero che non si
 possono ragionevolmente attribuire all’attività svolta dalla stabile organizzazione, tenuto conto dei principi generali contenuti nella legislazione interna
-concernente le spese di direzione, di amministrazione e di prestazioni
-d’assistenza.
+
 19
 
 0.672.915.41
-d)
 
 Doppia imposizione
+
+concernente le spese di direzione, di amministrazione e di prestazioni
+d’assistenza.
+d)
 
 Con riferimento al paragrafo 5 dell’articolo 7 e nonostante le disposizioni
 della lettera d) del paragrafo 4 dell’articolo 5, resta inteso che l’esportazione
@@ -1096,15 +1107,16 @@ dall’imposta in questo Stato alle condizioni previste dalla sua legislazione.
 6. Ad articolo 13
 Con riferimento al paragrafo 4, resta inteso che se uno Stato contraente introduce
 un’imposta sugli utili realizzati con l’alienazione di azioni o di altri diritti sociali di
-una società residente di uno Stato contraente, le autorità competenti si consulteranno
-al fine di pervenire ad un accordo sulla modifica della Convenzione.
 20
 
-Imposte sul reddito e sul patrimonio – Conv. con l'Argentina
+Doppie imposizioni in materia di imposte sul reddito e sul patrimonio –
+Conv. con l'Argentina
 
 0.672.915.41
 
-7.5 Ad articoli 7, 10, 11 e 12
+una società residente di uno Stato contraente, le autorità competenti si consulteranno
+al fine di pervenire ad un accordo sulla modifica della Convenzione.
+7.6 Ad articoli 7, 10, 11 e 12
 Resta inteso che se, dopo la data della firma della presente Convenzione, la Repubblica Argentina dovesse – con uno Stato terzo, membro dell’Organizzazione per la
 cooperazione e lo sviluppo economici – concordare in una Convenzione aliquote
 d’imposta alla fonte inferiori a quelle previste nella presente Convenzione per i
@@ -1136,7 +1148,7 @@ Flavio Cotti
 
 Guido di Tella
 
-5
+6
 
 Nuovo testo giusta l'art. 2 del Prot. del 23 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2007 4367).
@@ -1145,48 +1157,6 @@ Nuovo testo giusta l'art. 2 del Prot. del 23 nov. 2000, in vigore dal 1° gen. 2
 
 0.672.915.41
 
-Doppia imposizione
-
-Traduzione6
-
-Protocollo aggiuntivo
-
-Concluso il 23 novembre 2000
-Entrato in vigore il 23 novembre 2000
-
-Il capo del Dipartimento federale dell’economia della Confederazione Svizzera, a
-nome del Consiglio federale svizzero, e il Ministro dell’Economia della Repubblica
-argentina, a nome del Governo della Repubblica Argentina, convengono di applicare
-a titolo provvisorio la Convenzione tra la Confederazione Svizzera e la Repubblica
-Argentina per evitare le doppie imposizioni in materia di imposte sul reddito e sul
-patrimonio, firmata il 23 aprile 1997, il Protocollo annesso e il Protocollo di modifica, firmato il 23 novembre 20007, alle condizioni seguenti:
-a)
-
-con riferimento alle imposte trattenute alla fonte, dal 1° gennaio 2001 o a
-una data successiva;
-
-b)
-
-con riferimento alle altre imposte sul reddito e sul patrimonio, alle imposte
-dovute per l’anno fiscale che inizia il, o dopo il, 1°gennaio 2001.
-
-Firmato a Buenos Aires, il 23 novembre 2000, in due esemplari in lingua spagnola e
-inglese, ciascun testo facente egualmente fede.
-
-Per il
-Consiglio federale svizzero:
-
-Per il
-Governo della Repubblica Argentina:
-
-Pascal Couchepin
-
-José Luis Machinea
-
-RU 2007 4369
-6
-Dal testo originale inglese.
-7
-RU 2007 4367
-
 22
+
+Doppia imposizione
