@@ -1,0 +1,46 @@
+---
+jurisdiction: "NE"
+number: "821.127.102"
+title: "Arrêté approuvant l'avenant N° 8 à la convention neuchâteloise d'hospitalisation"
+lang: "fr"
+version: "1997-01-01"
+source: "https://www.lexfind.ch/tolv/60899/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11523"
+format: "pdf"
+---
+
+821.127.102
+7
+mai
+1997
+
+Arrêté
+approuvant l'avenant N° 8 à la convention
+neuchâteloise d'hospitalisation
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
+vu l'arrêté, du 16 février 19942), approuvant la convention neuchâteloise
+d'hospitalisation, du 1er janvier 1994;
+vu l'avenant No 8, du 8 avril 1997, à ladite convention;
+vu le préavis de la commission paritaire instituée à l'article 28 de ladite
+convention;
+vu le préavis du service de la santé publique;
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+santé et de la sécurité,
+arrête:
+
+Article premier L'avenant No 8, du 8 avril 1997, à la convention
+neuchâteloise d'hospitalisation, du 1er janvier 1994, modifiant la lettre c de
+l'article 7 de l'avenant No 7, du 18 décembre 1996, est approuvé.
+Art. 2 Le présent arrêté prend effet rétroactivement au 1er janvier 1997.
+Art. 3 Le Département de la justice, de la santé et de la sécurité est chargé
+de l'application du présent arrêté qui sera publié dans la Feuille officielle.
+
+FO 1997 No 35
+1)
+RS 832.10
+2)
+FO 1994 N° 15; actuellement A du 30 juin 1998 (RSN 821.127)
+
+1
