@@ -3,66 +3,78 @@ jurisdiction: "SH"
 number: "413.107"
 title: "Verordnung der Aufsichtskommission über die Schülerorganisation der Kantonsschule"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/72504/de"
+version: "1993-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.107/versions/817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14347"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verordnung der Aufsichtskommission
-über die Schülerorganisation der Kantonsschule
-vom 17. Mai 1993
+413.107
+
+Verordnung der Aufsichtskommission über die Schülerorganisation der Kantonsschule
+
+Vom 17.05.1993 (Stand 01.08.1993)
 
 Die Aufsichtskommission der Kantonsschule Schaffhausen,
-gestützt auf Art. 49 des Schulgesetzes vom 27. April 1981 1),
-verordnet:
-§1
-Recht auf Zusammenschluss
 
-Die Schüler und Schülerinnen sind berechtigt, sich in einer Schülerorganisation zusammenzuschliessen (Art. 49 Schulgesetz).
-§2
-Ziele
-1 Die Schülerorganisation vertritt die Schülerschaft in Schule und Öffentlichkeit, dient dem Kontakt zwischen Schüler- und
+gestützt auf Art. 49 des Schulgesetzes vom 27. April 1981[^1],
 
-Lehrerschaft, pflegt das Gespräch mit der Schulleitung und fördert die Schulgemeinschaft.
-2 Sie ermöglicht den Kantonsschülern und -schülerinnen, Rechte auszuüben, Verantwortung zu übernehmen und demokratisch an
-der Gestaltung der Schule und des Schullebens mitzuwirken.
-§3
-Mitgliedschaft
-1 Jede Schülerin und jeder Schüler einer Maturitätsabteilung oder der Diplommittelschule ist Mitglied der Schülerorganisation der
+beschliesst:
 
-Mittelschule.
-2 Jede Studentin und jeder Student der Seminarabteilungen ist Mitglied des Studentenforums.
-§4
-Statuten
-1 Die Organe der Schülerorganisation der Mittelschule und des Studentenforums sowie deren Kompetenzen sind in Statuten
+###### § 1 Recht auf Zusammenschluss
 
-festzulegen.
-2 Die Statuten und deren Änderung müssen von der Rektoratskommission genehmigt werden.
-§5
-Schülerversammlung
+<sup>1</sup> Die Schüler und Schülerinnen sind berechtigt, sich in einer Schülerorganisation zusammenzuschliessen (Art. 49 Schulgesetz).
 
-Der Schülerorganisation wird einmal pro Semester für eine wichtige Schülerversammlung eine Lektion zur Verfügung gestellt.
-§6
-Mitspracherecht
+###### § 2 Ziele
 
-Das Mitspracherecht der Schülerorganisation ist in der Verordnung des Erziehungsrates betreffend die Lehrerkonferenzen der
-Kantonsschule 2) geregelt.
-§7
-Kontaktpersonen
+<sup>1</sup> Die Schülerorganisation vertritt die Schülerschaft in Schule und Öffentlichkeit, dient dem Kontakt zwischen Schüler- und Lehrerschaft, pflegt das Gespräch mit der Schulleitung und fördert die Schulgemeinschaft.
 
-Die Kantonsschulkonferenz bestimmt zwei Hauptlehrkräfte, die als Kontakt- und Vertrauensleute die Beziehungen zwischen
-Lehrerschaft und Schülerorganisation besonders pflegen.
-§8
-Inkrafttreten
-1 Diese Verordnung tritt am 1. August 1993 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale
+<sup>2</sup> Sie ermöglicht den Kantonsschülern und ‑schülerinnen, Rechte auszuüben, Verantwortung zu übernehmen und demokratisch an der Gestaltung der Schule und des Schullebens mitzuwirken.
 
-Gesetzessammlung aufzunehmen.
-2 Sie ersetzt die Verordnung betreffend die Stellung, die Rechte und Pflichten der Schülerorganisation der Kantonsschule
-Schaffhausen vom 3. Dezember 1984.
-Fussnoten:
+###### § 3 Mitgliedschaft
 
-Amtsblatt 1993, S. 557; Rechtsbuch 1964, Nr. 102a
-1) SHR 410.100.
-2) SHR 413.105.
-3) Amtsblatt 1993, S. 557.
+<sup>1</sup> Jede Schülerin und jeder Schüler einer Maturitätsabteilung oder der Diplommittelschule ist Mitglied der Schülerorganisation der Mittelschule.
+
+<sup>2</sup> Jede Studentin und jeder Student der Seminarabteilungen ist Mitglied des Studentenforums.
+
+###### § 4 Statuten
+
+<sup>1</sup> Die Organe der Schülerorganisation der Mittelschule und des Studentenforums sowie deren Kompetenzen sind in Statuten festzulegen.
+
+<sup>2</sup> Die Statuten und deren Änderung müssen von der Rektoratskommission genehmigt werden.
+
+###### § 5 Schülerversammlung
+
+<sup>1</sup> Der Schülerorganisation wird einmal pro Semester für eine wichtige Schülerversammlung eine Lektion zur Verfügung gestellt.
+
+###### § 6 Mitspracherecht
+
+<sup>1</sup> Das Mitspracherecht der Schülerorganisation ist in der Verordnung des Erziehungsrates betreffend die Lehrerkonferenzen der Kantonsschule[^2] geregelt.
+
+###### § 7 Kontaktpersonen
+
+<sup>1</sup> Die Kantonsschulkonferenz bestimmt zwei Hauptlehrkräfte, die als Kontakt- und Vertrauensleute die Beziehungen zwischen Lehrerschaft und Schülerorganisation besonders pflegen.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 1993 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>2</sup> Sie ersetzt die Verordnung betreffend die Stellung, die Rechte und Pflichten der Schülerorganisation der Kantonsschule Schaffhausen vom 3. Dezember 1984.
+
+Abl. 1993, S. 557
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.05.1993 | 01.08.1993 | Erlass | Erstfassung | Abl. 1993, S. 557 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.05.1993 | 01.08.1993 | Erstfassung | Abl. 1993, S. 557 |
+
+[^1]: SHR 410.100.
+[^2]: SHR 413.105.
+[^3]: Amtsblatt 1993, S. 557.
