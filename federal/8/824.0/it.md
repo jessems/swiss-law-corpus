@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC)"
 short: "LSC"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio civile sostitutivo
 824.0
 
 (Legge sul servizio civile, LSC)
-del 6 ottobre 1995 (Stato 5 novembre 2002)
+del 6 ottobre 1995 (Stato 20 gennaio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 18 capoverso 1 della Costituzione federale1;2
@@ -28,16 +28,49 @@ Art. 1
 
 Principio
 
-Le persone soggette all’obbligo di prestare servizio militare che rendono credibile di
-non poter conciliare il servizio militare con la propria coscienza prestano un servizio
-civile sostitutivo (servizio civile) secondo la presente legge.
+1 Le persone soggette all’obbligo di prestare servizio militare che rendono credibile
+
+di non poter conciliare il servizio militare con la propria coscienza prestano un
+servizio civile sostitutivo (servizio civile) secondo la presente legge.
+2 Il conflitto di coscienza di cui al capoverso 1 è dato quando la persona in questione
+invoca un’esigenza morale che provoca, dal suo punto di vista, un conflitto insanabile fra la propria coscienza e l’obbligo di prestare servizio militare.4
+3 Tale esigenza morale è in sintonia con il senso morale della persona in questione.5
+
 Art. 2
 
 Scopo
 
-1 Il servizio civile sostituisce il servizio militare per le persone di cui all’articolo 1.
+1 Il servizio civile interviene nei settori in cui le risorse per adempiere importanti
+
+compiti della comunità mancano o sono insufficienti.6
 2 Serve a scopi civili ed è prestato al di fuori dell’esercito.
 3 Chi presta servizio civile fornisce un lavoro di pubblico interesse.
+
+RU 1996 1445
+1
+[CS 1 3; RU 1992 1578]. A questa disposizione corrisponde ora l’art. 59 cpv. 1 della
+Cost. federale del 18 apr. 1999 (RS 101).
+2
+Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+3
+FF 1994 III 1445
+4
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+5
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+6
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+1
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 Art. 3
 
@@ -45,11 +78,38 @@ Lavoro di pubblico interesse
 
 Un lavoro è di pubblico interesse se adempiuto presso un ente pubblico o presso un
 ente privato che svolge un’attività di utilità pubblica.
+Art. 3a7
+
+Obiettivi
+
+1 Il servizio civile contribuisce a:
+
+a.
+
+rafforzare la coesione sociale, in particolare migliorando la situazione delle
+persone bisognose di assistenza, di aiuto e di cure;
+
+b.
+
+costituire strutture volte al consolidamento della pace e arginare i potenziali
+di violenza;
+
+c.
+
+salvaguardare e mantenere le basi naturali della vita e promuovere lo sviluppo sostenibile;
+
+d.
+
+conservare il patrimonio culturale.
+
+2 Esso fornisce pure il proprio contributo nell’ambito della cooperazione nazionale
+
+per la sicurezza.
 Art. 4
 
 Ambiti d’attività
 
-1 Il servizio civile è prestato nei seguenti ambiti d’attività:
+1 servizio civile attua i suoi obiettivi nei seguenti ambiti d’attività:8
 
 a.
 
@@ -59,27 +119,7 @@ b.
 
 servizi sociali;
 
-RU 1996 1445
-1
-[CS 1 3; RU 1992 1578]. Questa disposizione corrisponde ora all’art. 59 cpv. 1 della
-Cost. federale del 18 apr. 1999 (RS 101).
-2
-Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891 1913; FF 1999 7979).
-3
-FF 1994 III 1445
-
-1
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
-c.
-
-conservazione dei beni culturali, ricerca;
-
+c.9 conservazione dei beni culturali;
 d.
 
 protezione dell’ambiente e della natura, salvaguardia del paesaggio;
@@ -96,23 +136,95 @@ g.
 
 cooperazione allo sviluppo e aiuto umanitario;
 
-h.
+h.10 aiuto in caso di catastrofe e di situazioni d’emergenza.
+2 Gli impieghi nell’agricoltura e nella silvicoltura sono permessi anche se i presup-
 
-aiuto in caso di catastrofe.
+posti di cui all’articolo 3 non sono soddisfatti, sempre che siano assolti in aziende
+agricole che svolgono progetti intesi a migliorare le condizioni di produzione o le
 
-2 Sono permessi impieghi nell’agricoltura anche se i presupposti di cui all’articolo 3
-non sono soddisfatti, sempre che siano assolti in aziende agricole che svolgono progetti intesi a migliorare le condizioni di produzione o le condizioni di vita e che
-necessitano a tal fine di prestazioni poco costose da parte di terzi.
-3 Non è autorizzato l’impiego presso un ente in cui la persona che deve prestare ser-
+7
+8
+9
+10
 
-vizio civile lavora già a titolo oneroso a prescindere dal servizio civile.
-4 Non sono autorizzati impieghi a favore esclusivo di propri congiunti.
+2
 
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+Servizio civile sostitutivo – LF
+
+824.0
+
+condizioni di vita e che necessitano a tal fine di prestazioni lavorative poco costose
+da parte di terzi.11
+3 Gli impieghi nel quadro dell’aiuto in caso di catastrofe e di situazioni d’emergenza
+
+sono permessi anche se i presupposti di cui all’articolo 3 non sono soddisfatti.12
+4 Nell’ambito dei propri campi d’attività e tenendo conto delle necessità, il servizio
+
+civile organizza programmi prioritari e ne verifica periodicamente l’efficacia. Il
+Consiglio federale può affidargli mandati a tal fine.13
+Art. 4a14
+
+Impieghi esclusi
+
+Non sono permessi impieghi:
+a.
+
+presso un ente:
+1. in cui la persona che deve prestare servizio civile svolge o, nell’anno
+precedente il servizio civile, ha svolto un’attività dietro compenso o
+nell’ambito di una formazione o un perfezionamento professionale,
+oppure
+2. con il quale mantiene un’altra relazione particolarmente stretta, segnatamente attraverso una collaborazione a titolo volontario prolungata o
+intensa o svolta in posizione dirigenziale;
+
+b.
+
+esclusivamente a favore dei congiunti della persona che deve prestare servizio civile;
+
+c.
+
+che hanno lo scopo di influire sul processo di formazione delle opinioni politiche o di diffondere o approfondire correnti di pensiero religiose o ideologiche;
+
+d.
+che servono in primo luogo scopi privati della persona che deve prestare
+servizio civile, in particolare per la sua formazione o il suo perfezionamento professionale.
 Art. 5
 
 Equivalenza
 
-Per chi vi è soggetto, il servizio civile ordinario deve rappresentare un onere globalmente equivalente a quello che i servizi d’istruzione rappresentano per un soldato.
+Per chi vi è soggetto, il servizio civile ordinario deve rappresentare un onere
+globalmente equivalente a quello che i servizi d’istruzione rappresentano per un
+soldato.
+
+11
+12
+13
+14
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+3
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 Art. 6
 
 Incidenza sul mercato del lavoro
@@ -142,64 +254,102 @@ Art. 7
 
 Impieghi all’estero
 
-1 Se le sue capacità professionali o la sua esperienza in materia vi si prestano, chi
+1 Le persone che devono prestare servizio civile possono essere assegnate a impieghi
 
-deve prestare servizio civile può, se vi consente, essere eccezionalmente assegnato
-ad impieghi all’estero.
-2 Per impieghi nel quadro dell’aiuto in caso di catastrofe nelle regioni frontaliere si
+all’estero se vi acconsentono e se la loro personalità, le loro capacità professionali o
+la loro esperienza specifica vi si prestano.15
+2 Esse possono essere assegnate, anche senza il loro consenso, a impieghi nel quadro
+dell’aiuto in caso di catastrofe e di situazioni d’emergenza nelle regioni frontaliere.16
+3 Il
 
-può rinunciare al suo consenso.
-3 Il Consiglio federale disciplina i presupposti e l’esecuzione degli impieghi
+Consiglio federale disciplina i presupposti e l’esecuzione degli impieghi
 all’estero.
+Art. 7a17
 
-2
+Impieghi per l’aiuto in caso di catastrofe e di situazioni d’emergenza
+e nel quadro di programmi prioritari
+
+1 Trattandosi di impieghi per l’aiuto in caso di catastrofe o di situazioni d’emergenza
+
+o nel quadro di programmi prioritari, l’organo d’esecuzione può assumere esso
+stesso i diritti e gli obblighi di un istituto d’impiego.
+2 L’organo d’esecuzione coordina gli impieghi con gli organi di condotta interessati
+
+e le istanze specializzate competenti.
+3 Esso può assumere interamente o in parte, nell’ambito dei crediti stanziati, i costi
+
+supplementari non coperti dovuti a tali impieghi. Il Consiglio federale disciplina le
+condizioni di assunzione dei costi.
+
+15
+16
+17
+
+4
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
 
 Servizio civile sostitutivo – LF
 
-Art. 8
+Art. 818
 
 824.0
 
 Durata del servizio civile ordinario
 
-1 La durata del servizio civile di chi è stato reclutato, di chi era recluta, soldato o
+1 Il servizio civile dura 1,5 volte la durata complessiva dei servizi d’istruzione previ-
 
-appuntato corrisponde a 1,5 volte la durata complessiva dei servizi d’istruzione previsti dalla legislazione militare che non sono stati prestati.
-2 Per gli ex sottufficiali o ufficiali la durata del servizio civile corrisponde a 1,1 volte
+sti dalla legislazione militare che non sono ancora stati prestati. Tale fattore è di 1,1
+per le persone che devono prestare servizio civile e che in precedenza sono state
+ufficiali o sottoufficiali. Per casi particolari, ad esempio riguardo ad ufficiali specialisti e quadri che non hanno ancora prestato servizio pratico, il Consiglio federale
+disciplina come debba essere calcolata la durata del servizio civile.
+2 Le
 
-la durata complessiva dei servizi d’istruzione previsti dalla legislazione militare che
-non sono stati prestati; la durata del servizio civile non deve tuttavia essere inferiore
-a quella di cui al capoverso 1.
-Art. 9
+persone che devono prestare servizio civile e sono assegnate a impieghi
+all’estero possono impegnarsi oltre la durata del servizio civile ordinario. Tuttavia,
+la durata complessiva di cui al capoverso 1 può essere superata al massimo della
+metà.
+Art. 919
 
 Contenuto dell’obbligo di prestare servizio civile
 
-L’obbligo di prestare servizio civile comprende:
+L’obbligo di prestare servizio civile vincola a:
 a.
 
-l’obbligo di partecipare ad un incontro informativo e a colloqui personali
-con potenziali istituti d’impiego (art. 19);
+partecipare a un corso d’introduzione predisposto dall’organo d’esecuzione
+(art. 19 e 36 cpv. 1);
 
 b.
 
-l’obbligo di partecipare all’istruzione introduttiva necessaria per gli impieghi
-(art. 36 cpv. 1);
+partecipare alla formazione richiesta per gli impieghi previsti (art. 36
+cpv. 2–5);
 
 c.
 
-l’obbligo di prestare servizi ordinari sino al raggiungimento della durata
-totale giusta l’articolo 8;
+presentarsi nei potenziali istituti d’impiego, se questi lo esigono (art. 19);
 
 d.
 
-l’obbligo di prestare servizi straordinari anche oltre la durata totale giusta
-l’articolo 8.
+prestare un servizio civile ordinario sino a raggiungere la durata complessiva
+di cui all’articolo 8;
+
+e.
+
+prestare un servizio civile straordinario anche oltre la durata complessiva di
+cui all’articolo 8 (art. 14).
 
 Art. 10
 
 Inizio dell’obbligo di prestare servizio civile
 
-L’obbligo di prestare servizio civile inizia quando la decisione d’ammissione al servizio civile passa in giudicato; simultaneamente si estingue l’obbligo di prestare servizio militare.
+L’obbligo di prestare servizio civile inizia quando la decisione d’ammissione al
+servizio civile passa in giudicato; simultaneamente si estingue l’obbligo di prestare
+servizio militare.
 Art. 11
 
 Termine dell’obbligo di prestare servizio civile
@@ -208,11 +358,31 @@ Termine dell’obbligo di prestare servizio civile
 
 di prestare servizio civile termina con il licenziamento o con
 l’esclusione dal servizio civile.
-2 L’organo d’esecuzione pronuncia il licenziamento dal servizio civile alla fine dell’anno in cui l’interessato sarebbe stato prosciolto dall’obbligo di prestare servizio
-militare per aver raggiunto il limite d’età.
-3 L’organo d’esecuzione pronuncia il licenziamento anticipato dal servizio civile di
-chi:
 
+18
+19
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+5
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
+2 Il licenziamento dal servizio civile è retto per analogia dalle disposizioni sulla
+
+durata dell’obbligo di prestare servizio militare (art. 13 della legge militare del
+3 febbraio 199520).21
+2bis In caso di bisogno, in particolare in relazione con impieghi all’estero, le persone
+che devono prestare servizio civile possono essere licenziate dal servizio, con il loro
+consenso, al più tardi dodici anni dopo aver raggiunto il limite d’età ordinario.22
+3 L’organo d’esecuzione pronuncia il licenziamento anticipato dal servizio civile di
+
+chi:
 a.
 
 è incapace al lavoro prevedibilmente in modo duraturo;
@@ -222,15 +392,7 @@ b.
 è stato autorizzato, su sua richiesta, a prestare servizio militare. Può presentare una domanda d’ammissione al servizio militare soltanto chi ha terminato
 regolarmente il suo primo impiego di servizio civile.
 
-4 Gli uomini il cui obbligo di prestare servizio civile è terminato, sono a disposi-
-
-zione della protezione civile.
-
-3
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
+4 ...23
 
 Art. 12
 
@@ -243,142 +405,345 @@ Esonero dal servizio per attività indispensabili
 
 1 Per l’esonero dal servizio civile sono applicabili per analogia gli articoli 17 e 18
 
-della legge militare4.
+della legge militare24.
 2 Gli esoneri dal servizio sono pronunciati dall’organo d’esecuzione.
 
-Art. 14
+Art. 1425
 
 Servizio civile straordinario
 
-1 Qualora singoli Cantoni che si trovano in una situazione di emergenza non siano
+1 Il Consiglio federale può ordinare di prestare servizio civile straordinario per far
 
-più in grado di adempiere con i propri mezzi i loro compiti in ambiti vitali, l’organo
-d’esecuzione può mettere a loro disposizione, su domanda, persone che devono prestare servizio civile per impieghi straordinari di servizio civile.
-2 Il Consiglio federale disciplina l’impiego giusta il capoverso 1 compresa la dispensa e il congedo. Può segnatamente derogare alla legge nei seguenti ambiti:
+fronte alle conseguenze di situazioni particolari e straordinarie. I Cantoni bisognosi
+di sostegno possono presentare richieste in tal senso all’organo federale competente.
+2 Al servizio civile straordinario non sono applicabili gli articoli 4a lettere a e b,
+6 capoverso 1, 19 e 28 capoverso 2.
 
-a.
+20
+21
+22
+23
+24
+25
 
-preparazione degli impieghi (art. 19);
-
-b.
-
-competenza e termini in materia di convocazioni (art. 22);
-
-c.
-
-riconoscimento di istituti d’impiego (art. 41 a 43);
-
-d.
-
-ripartizione dei costi degli impieghi (art. 29, 37 cpv. 2, 46 cpv. 1 e 2 e 47);
-
-e.
-
-diritto d’impartire istruzioni (art. 49).
-
-3 A chi presta servizio civile gli impieghi straordinari sono computati come a chi
-
-presta servizio militare.
-4 Circa la responsabilità delle persone che prestano servizio civile e della Confede-
-
-razione per danni che risultano da impieghi di cui al capoverso 1, il Consiglio federale può emanare un disciplinamento corrispondente alle disposizioni in materia di
-responsabilità contemplate nella legge militare5.
-Art. 15
-
-Tassa d’esenzione
-
-1 Gli uomini che non adempiono del tutto o soltanto in parte il loro obbligo di pre-
-
-stare servizio civile prestando personalmente servizio devono pagare una tassa
-sostitutiva.
-2 La tassa sostitutiva è disciplinata dalla legge federale del 12 giugno 19596 su la
-tassa d’esenzione dall’obbligo militare.
-
-4
-5
 6
 
-4
-
 RS 510.10
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
 RS 510.10
-RS 661
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
 
 Servizio civile sostitutivo – LF
 
 824.0
 
-Capitolo 2: Ammissione al servizio civile
-Art. 16
+3 Per il servizio civile straordinario valgono le seguenti disposizioni:
 
-Domanda
+a.
 
-1 Le persone soggette all’obbligo di prestare servizio militare che intendono prestare
+l’organo d’esecuzione può convocare immediatamente le persone appena
+ammesse al servizio civile;
 
-servizio civile possono presentare in qualsiasi momento una domanda scritta presso
-l’organo d’esecuzione.
-2 Nella domanda devono esplicitamente dichiarare di voler prestare servizio civile
+b.
 
-conformemente alla presente legge. Vi espongono inoltre le riflessioni personali che
-le hanno indotte alla decisione di coscienza contro il servizio militare.
-3 Allegano alla domanda un curriculum vitae completo, un estratto aggiornato del
+i ricorsi contro il trasferimento a un servizio civile straordinario non hanno
+effetto sospensivo;
 
-casellario giudiziale nonché il libretto di servizio.
-Art. 17
+c.
 
-Effetto della domanda d’ammissione
+gli istituti d’impiego ottengono un riconoscimento provvisorio dall’organo
+d’esecuzione. Gli articoli 41–43 non sono applicabili;
 
-1 Chi presenta la domanda d’ammissione al più tardi tre mesi prima del prossimo
+d.
 
-servizio militare non deve entrare in servizio fin tanto che sulla sua domanda sia
-stata presa una decisione passata in giudicato. Le domande presentate più tardi o
-durante un servizio militare non prosciolgono dall’obbligo di prestare servizio militare fino al momento dell’ammissione.
-2 Il Consiglio federale disciplina in quali casi si può derogare ai principi di cui al
+le disposizioni della legislazione militare sulla responsabilità civile sono
+applicabili per analogia.
 
-capoverso 1.
-Art. 18
+4 Il Consiglio federale disciplina le conseguenze finanziarie del servizio civile straordinario. Può, in merito, derogare agli articoli 7a capoverso 3, 29, 37 capoverso 2,
+46 capoversi 1 e 2 nonché 47.
+5 L’organo d’esecuzione:
 
-Procedura d’ammissione
+a.
 
-1 In merito all’ammissione al servizio civile decide l’organo d’esecuzione su propo-
+stabilisce la durata del servizio civile straordinario delle persone interessate;
 
-sta di una commissione.
-2 La commissione esamina se le condizioni d’ammissione sono soddisfatte. Sente
-personalmente il richiedente7.
-3 La procedura d’ammissione è gratuita. Peraltro, sono applicabili le disposizioni
+b.
 
-della legge federale sulla procedura amministrativa8.
-4 Il Consiglio federale disciplina la composizione, l’elezione dei membri, l’organizzazione e la procedura della commissione. La stessa è amministrativamente aggregata all’organo d’esecuzione.
+può decidere licenziamenti dal servizio civile oltre il termine previsto
+nell’articolo 11;
+
+c.
+
+può ordinare un servizio di picchetto;
+
+d.
+
+può prescrivere la partecipazione a corsi di formazione;
+
+e.
+
+può assumere esso stesso i diritti e gli obblighi di un istituto d’impiego.
+
+6 Gli
+
+istituti d’impiego possono delegare temporaneamente a terzi bisognosi di
+sostegno il loro diritto d’impartire istruzioni conformemente all’articolo 49.
+
+7 Gli impieghi straordinari di chi presta servizio civile sono computati in modo
+
+analogo a quanto avviene per chi presta servizio militare.
+Art. 15
+
+Tassa d’esenzione
+
+1 Gli uomini che non adempiono del tutto o soltanto in parte il loro obbligo di
+
+prestare servizio civile prestando personalmente servizio devono pagare una tassa
+sostitutiva.
+2 La tassa sostitutiva è disciplinata dalla legge federale del 12 giugno 195926 sulla
+
+tassa d’esenzione dall’obbligo militare.
+Art. 15a27
+
+Informazione
+
+1 L’organo d’esecuzione informa il pubblico e le persone interessate sul servizio
+
+civile.
+
+26
+27
+
+RS 661
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
 
 7
-8
-
-Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RS 171.11).
-RS 172.021
-
-5
 
 824.0
 
 Prestazioni di lavoro di pubblico interesse
 
+2 Le autorità competenti informano i reclutandi sul servizio civile, in particolare
+
+durante le giornate d’orientamento.
+
+Capitolo 2: Ammissione al servizio civile
+Art. 1628
+
+Momento della presentazione della domanda
+
+1 I reclutandi possono presentare la domanda d’ammissione al servizio civile dopo
+
+aver partecipato alla giornata d’orientamento della competente autorità militare.
+2 Le persone soggette all’obbligo di prestare servizio militare possono presentare la
+
+domanda in qualsiasi momento.
+Art. 16a29
+
+Forma e contenuto della domanda
+
+1 Il
+
+richiedente presenta la propria domanda scritta all’organo d’esecuzione. Il
+Consiglio federale disciplina la procedura per la presentazione della domanda per
+via elettronica.
+
+2 La domanda contiene:
+
+a.
+
+un’esposizione del conflitto di coscienza invocato (art. 1 cpv. 2 e 3);
+
+b.
+
+un curriculum vitae che indichi come è sorto il conflitto di coscienza invocato e il modo in cui finora si è manifestato;
+
+c.
+
+il libretto di servizio.
+
+Art. 17
+
+Effetto della domanda d’ammissione
+
+1 Chi ha presentato la domanda al più tardi tre mesi prima del successivo servizio
+
+militare non è tenuto a entrare in servizio fintanto che sulla sua domanda non sia
+stata presa una decisione passata in giudicato. Le domande presentate più tardi o
+durante un servizio militare non prosciolgono dall’obbligo di prestare servizio
+militare fino al momento dell’ammissione.30
+1bis La presentazione della domanda d’ammissione al servizio civile non proscioglie
+il reclutando dall’obbligo di partecipare al reclutamento.31
+2 Il Consiglio federale disciplina in quali casi si può derogare ai principi di cui al
+
+capoverso 1.
+
+28
+29
+30
+31
+
+8
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+Servizio civile sostitutivo – LF
+
+Art. 1832
+
+824.0
+
+Commissione d’ammissione
+
+1 Una commissione d’ammissione decide in merito all’ammissione al servizio civile
+
+e al numero di giorni di servizio civile da prestare.
+2 Il Consiglio federale disciplina la composizione, l’elezione dei membri, l’organiz-
+
+zazione e la procedura della commissione.
+3 Il Dipartimento federale dell’economia (Dipartimento) può impartire istruzioni alla
+
+commissione in merito alla valutazione dei criteri di cui agli articoli 1 e 18b.
+4 L’organo d’esecuzione assiste la commissione nell’adempimento del suo compito.
+
+Il Consiglio federale disciplina la collaborazione.
+5 Fino al momento dell’audizione le decisioni di ordine procedurale, di non entrata
+
+in materia e di stralcio dal ruolo sono prese dall’organo d’esecuzione; in seguito
+dalla commissione d’ammissione.
+Art. 18a33
+
+Audizione personale
+
+1 La commissione d’ammissione sente personalmente il richiedente.
+2 La commissione può rinunciare all’audizione personale se il richiedente motiva la
+
+domanda d’ammissione con l’appartenenza a una comunità religiosa la cui fede non
+è compatibile con il servizio militare e se la domanda scritta permette di constatare
+che le condizioni d’ammissione al servizio civile sono chiaramente soddisfatte. Il
+Consiglio federale può dispensare dall’audizione altre categorie di richiedenti.
+Art. 18b34
+
+Valutazione dell’esposizione del conflitto di coscienza
+
+Per pronunciarsi sulla credibilità del conflitto di coscienza, la commissione d’ammissione esamina:
+
+32
+33
+34
+
+a.
+
+se il richiedente è in grado di spiegare il contenuto e la portata dell’esigenza
+morale che intende far valere e per quali motivi tale esigenza morale assume
+ai suoi occhi un carattere vincolante;
+
+b.
+
+quali eventi e quali influenze hanno fatto sorgere e sviluppare il conflitto di
+coscienza invocato;
+
+c.
+
+se e in caso affermativo come il richiedente concretizza questa esigenza
+morale in altri ambiti della sua vita;
+
+d.
+
+come il conflitto di coscienza invocato influisce sulle condizioni generali e
+sul modo di vivere del richiedente; e
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+9
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
+e.
+
+se l’esposizione del conflitto di coscienza del richiedente è priva di contraddizioni significative, plausibile e complessivamente convincente.
+
+Art. 18c35
+
+Notificazione della decisione d’ammissione
+
+La commissione d’ammissione notifica la propria decisione al richiedente, al Dipartimento, al servizio competente del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) e all’organo d’esecuzione.
+Art. 18d36
+
+Procedura d’ammissione
+
+1 La procedura d’ammissione è gratuita.
+2 L’organo d’esecuzione assume le spese di viaggio comprovate del richiedente per
+
+il tragitto diretto, con mezzi pubblici, in Svizzera, dal luogo di domicilio, di lavoro o
+di studio al luogo dell’audizione, se l’audizione non si svolge nel quadro del reclutamento.
+3 Se
+
+il richiedente, senza fornire una spiegazione convincente, non si presenta
+all’audizione o non giunge entro i termini richiesti, l’organo d’esecuzione può imporgli il pagamento totale o parziale dei costi che ne risultano.
+
+4 Per il resto, si applicano le disposizioni della legge federale del 20 dicembre 196837
+sulla procedura amministrativa.
+
 Capitolo 3: Prestazione del servizio civile
-Art. 19
+Art. 1938
 
 Preparazione degli impieghi
 
 L’organo d’esecuzione informa la persona che deve prestare servizio civile circa
-questo servizio e la convoca a colloqui personali con rappresentanti degli istituti
+questo servizio e può convocarla a colloqui personali con rappresentanti degli istituti
 d’impiego.
-Art. 20
+Art. 2039
 
 Frazionamento del servizio civile
 
-1 Di regola il servizio civile è prestato in più periodi d’impiego parziali.
-2 Il Consiglio federale disciplina la durata minima dei periodi d’impiego e stabilisce
+Il servizio civile è prestato in uno o più periodi d’impiego. Il Consiglio federale
+disciplina la durata minima e la successione dei periodi d’impiego.
 
-in quali casi il servizio civile può essere prestato in un solo periodo d’impiego.
+35
+36
+37
+38
+39
+
+10
+
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+RS 172.021
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+Servizio civile sostitutivo – LF
+
 Art. 21
+
+824.0
 
 Inizio del primo impiego
 
@@ -392,21 +757,26 @@ Art. 22
 
 Convocazione
 
-1 L’organo d’esecuzione convoca al servizio civile la persona che deve prestare ser-
+1 L’organo d’esecuzione convoca al servizio civile la persona che deve prestare
 
-vizio civile.
-2 Notifica la convocazione alla persona che deve prestare servizio civile e all’istituto
+servizio civile.
+2 Esso notifica la convocazione alla persona che deve prestare servizio civile e
 
-d’impiego al più tardi tre mesi prima dell’inizio del periodo di servizio o dell’istruzione introduttiva. Nel caso di un impiego per l’aiuto in caso di catastrofe, il termine
-per la convocazione è almeno di un mese.
+all’istituto d’impiego al più tardi tre mesi prima dell’inizio del periodo d’impiego.40
+3 Il Consiglio federale disciplina i casi in cui sono applicabili termini di convocazio-
+
+ne più brevi.41
+4 Le persone che devono prestare servizio civile possono partecipare, su base volon-
+
+taria, a servizi di picchetto che comportano termini di convocazione più brevi.42
 Art. 23
 
 Interruzione di un impiego
 
 1 L’organo d’esecuzione può, per motivi gravi, interrompere un impiego.
 2 Contro questa decisione la persona che presta servizio civile e l’istituto d’impiego
-possono interporre ricorso.
 
+possono interporre ricorso.
 Art. 24
 
 Differimento del servizio; computo dei giorni di servizio
@@ -414,12 +784,6 @@ Differimento del servizio; computo dei giorni di servizio
 Il Consiglio federale emana prescrizioni concernenti la trattazione di domande di
 differimento del servizio e il computo dei giorni di servizio sulla durata del servizio
 civile.
-
-6
-
-Servizio civile sostitutivo – LF
-
-824.0
 
 Capitolo 4: Statuto della persona che deve prestare servizio civile
 Sezione 1: Diritti e obblighi generali
@@ -430,6 +794,24 @@ Diritti costituzionali e legali
 Chi presta servizio civile gode dei diritti sanciti dalla Costituzione e dalla legge
 come nella vita civile. Sono ammissibili restrizioni soltanto se proporzionali e
 necessarie all’adempimento del servizio civile.
+
+40
+41
+42
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+11
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 Art. 26
 
 Consulenza e assistenza
@@ -438,10 +820,11 @@ Consulenza e assistenza
 
 del servizio civile l’interessato riceve se necessario consulenza e
 sostegno medico, spirituale, psicologico e sociale.
+
 2 La Confederazione prende i necessari provvedimenti.
 3 Per la consulenza e il sostegno sociale è applicabile per analogia la legge federale
 
-del 24 giugno 19779 sulla competenza ad assistere le persone nel bisogno.
+del 24 giugno 197743 sulla competenza ad assistere le persone nel bisogno.
 4 La Confederazione rimborsa al Cantone di dimora o di domicilio le spese assisten-
 
 ziali necessarie occasionate durante un impiego e, al massimo, durante i tre mesi
@@ -458,6 +841,7 @@ Obblighi fondamentali
 
 servizio civile agisce secondo i principi della buona fede.
 2 Rispetta i diritti e gli obblighi dell’istituto d’impiego e prende cura in particolare
+
 dei beni che gli sono stati affidati.
 3 Ottempera:
 
@@ -474,16 +858,6 @@ alle convocazioni e istruzioni dell’organo d’esecuzione o dei suoi delegati.
 
 supplementari connessi a impieghi di gruppo.
 
-9
-
-RS 851.1
-
-7
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 Sezione 2: Diritti nei riguardi dell’istituto d’impiego
 Art. 28
 
@@ -493,8 +867,23 @@ Orario di lavoro e tempo di riposo
 
 sponde a quello dei lavoratori dell’istituto d’impiego.
 2 Qualora non sia possibile applicare tale orario, fa stato l’orario di lavoro in uso
+
 nella regione e nella professione corrispondente.
-3 In materia di ore supplementari, lavori a turni, di notte e nel fine settimana, l’istituto d’impiego tratta la persona in servizio come i suoi collaboratori.
+3 In
+
+materia di ore supplementari, lavori a turni, di notte e nel fine settimana,
+l’istituto d’impiego tratta la persona in servizio come i suoi collaboratori.
+
+43
+
+12
+
+RS 851.1
+
+Servizio civile sostitutivo – LF
+
+824.0
+
 4 Sono escluse:
 
 a.
@@ -502,11 +891,8 @@ a.
 la rimunerazione finanziaria di ore supplementari nonché di lavori a turni, di
 notte e nel fine settimana;
 
-b.
-
-la concessione di compensi in tempo di lavoro per lavori a turni, di notte e
-nel fine settimana.
-
+b.44 la concessione di un periodo di riposo supplementare per il lavoro a turni, di
+notte e nel fine settimana.
 Art. 29
 
 Prestazioni a favore di chi presta servizio civile
@@ -533,8 +919,7 @@ mette a disposizione un alloggio;
 
 e.
 
-rimborsa le spese eccezionalmente necessarie del tragitto quotidiano per
-recarsi al lavoro;
+rimborsa le spese eccezionalmente necessarie del tragitto quotidiano per recarsi al lavoro;
 
 f.
 
@@ -543,14 +928,15 @@ assume i costi speciali che risultano da un impiego all’estero.
 2 Qualora non sia in grado di fornire le prestazioni di cui al capoverso 1 lettere b, c o
 
 d, l’istituto versa alla persona che presta servizio civile una congrua indennità finanziaria.
-3 La Confederazione assume i costi di cui al capoverso 1 connessi a corsi d’introdu-
+3 La Confederazione assume i costi di cui al capoverso 1 connessi a corsi d’intro-
 
-zione centrali e a incontri informativi.
+duzione e di formazione conformemente all’articolo 36 capoversi 1 e 3–5.45
 Art. 30
 
 Congedo
 
-Il congedo è concesso dall’istituto d’impiego. Il Consiglio federale stabilisce le condizioni e la durata del congedo e stabilisce i casi in cui l’istituto d’impiego deve
+Il congedo è concesso dall’istituto d’impiego. Il Consiglio federale stabilisce le
+condizioni e la durata del congedo e stabilisce i casi in cui l’istituto d’impiego deve
 consultare l’organo d’esecuzione.
 Art. 31
 
@@ -558,11 +944,19 @@ Attestato di lavoro
 
 Chi ha prestato servizio civile ottiene dall’istituto d’impiego un attestato di lavoro.
 
-8
+44
+45
 
-Servizio civile sostitutivo – LF
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+13
 
 824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 Sezione 3:
 Obblighi nei riguardi delle autorità e dell’istituto d’impiego
@@ -573,16 +967,16 @@ Obbligo di notificazione e d’informazione
 1 Il Consiglio federale disciplina l’obbligo di notificazione e d’informazione delle
 
 persone che devono prestare servizio civile.
-2 In occasione della giornata informativa e durante gli impieghi ordinari di servizio
+2 In occasione dei corsi d’introduzione e di formazione e durante il servizio civile
 
-civile possono essere effettuate inchieste a scopo scientifico.
+ordinario possono essere effettuate inchieste a scopo scientifico.46
 Art. 33
 
 Visite mediche e misure mediche di prevenzione
 
-1 Chi deve prestare servizio civile si sottopone alle visite mediche necessarie in rap-
+1 Chi deve prestare servizio civile si sottopone alle visite mediche necessarie in
 
-porto al suo impiego per verificare la sua capacità al lavoro.
+rapporto al suo impiego per verificare la sua capacità al lavoro.
 2 Per quanto le condizioni di salute dell’interessato lo giustifichino, l’organo d’ese-
 
 cuzione può, per determinare la capacità al lavoro, ordinare esami medici e misure
@@ -599,23 +993,50 @@ Attività lucrativa nell’istituto d’impiego
 
 Chi sta prestando servizio civile non può esercitare alcuna attività lucrativa nell’istituto d’impiego.
 
-Sezione 4: Introduzione
-Art. 36
+Sezione 4: Introduzione e formazione47
+Art. 3648
 
 Principio
 
-1 L’istituto d’impiego fornisce a chi presta servizio civile la necessaria introduzione
+1 Le persone che devono prestare servizio civile seguono un corso d’introduzione
+
+predisposto dall’organo d’esecuzione.
+2 L’istituto d’impiego provvede affinché chi presta servizio civile venga introdotto
 
 alla sua attività.
-2 L’organo d’esecuzione può organizzare corsi introduttivi centrali.
-3 Per impieghi nel settore della sanità che comportano compiti di cura è obbligatorio
+3 Chi, nell’ambito del servizio civile, è chiamato a dispensare cure deve seguire un
 
-frequentare un corso d’introduzione.
+corso di formazione. Il Dipartimento stabilisce le esigenze minime che il corso deve
+
+46
+47
+48
+
+14
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+Servizio civile sostitutivo – LF
+
+824.0
+
+adempiere. Il Consiglio federale disciplina le deroghe all’obbligo di partecipazione
+al corso.
+4 L’organo d’esecuzione può organizzare corsi di formazione supplementari specifici
+
+in funzione dell’impiego.
+5 Il Consiglio federale può prescrivere la partecipazione ad altri corsi di formazione.
+
 Art. 37
 
 Costi
 
-1 La Confederazione assume i costi dei corsi di cui all’articolo 36 capoversi 2 e 3.
+1 Confederazione assume i costi dei corsi di cui all’articolo 36 capoversi 1 e 3–5.49
 2 Può partecipare:
 
 a.
@@ -626,18 +1047,13 @@ b.
 
 ai costi per l’introduzione fornita dagli istituti d’impiego, se l’introduzione
 dev’essere impartita da terzi e comporta pertanto oneri particolari.
-9
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
 
 Sezione 5: Prestazioni pecuniarie della Confederazione
 Art. 38
 
 Indennità per perdita di guadagno
 
-Chi presta servizio civile ha diritto ad un’indennità per perdita di guadagno conformemente alla legge federale del 25 settembre 195210 sulle indennità di perdita di
+Chi presta servizio civile ha diritto ad un’indennità per perdita di guadagno conformemente alla legge federale del 25 settembre 195250 sulle indennità di perdita di
 guadagno in caso di servizio militare, servizio civile o servizio di protezione civile.
 Art. 39
 
@@ -647,9 +1063,28 @@ Chi presta servizio civile ottiene i necessari buoni per il viaggio e per il tra
 bagagli all’interno delle frontiere nazionali. La Confederazione ne assume i costi.
 
 Sezione 6: Assicurazione
-Art. 40
-Chi presta servizio civile è assicurato secondo la legge federale del 19 giugno
-199211 sull’assicurazione militare.
+Art. 4051
+Chi presta servizio civile è assicurato conformemente alla legge federale del
+19 giugno 199252 sull’assicurazione militare; per danni alle persone la responsabilità
+della Confederazione è disciplinata esclusivamente da tale legge.
+
+49
+50
+51
+52
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+RS 834.1
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+RS 833.1
+
+15
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 Capitolo 5: Riconoscimento quale istituto d’impiego
 Art. 41
@@ -660,46 +1095,80 @@ Domanda
 
 presentano all’organo d’esecuzione una domanda scritta di riconoscimento quale
 istituto d’impiego. Il Consiglio federale emana prescrizioni concernenti il contenuto
-della domanda e i documenti da allegare.
-2 L’organo d’esecuzione non necessita di alcun riconoscimento per impiegare persone che prestano servizio civile.
+della domanda, i documenti da allegare e la procedura di presentazione delle
+domande per via elettronica.53
+2 L’organo
 
-Art. 42
+d’esecuzione non necessita di alcun riconoscimento per impiegare
+persone che prestano servizio civile.
+Art. 4254
 
 Decisione di riconoscimento
 
-1 Sul riconoscimento di un istituto d’impiego decide l’organo d’esecuzione su pro-
+1 L’organo d’esecuzione decide in merito al riconoscimento di un istituto d’impiego.
+2 L’organo d’esecuzione respinge la domanda se:
 
-posta di una commissione.
-2 Il riconoscimento può essere vincolato a condizioni ed oneri ed essere limitato nel
+a.
+
+l’istituto richiedente non soddisfa i requisiti di cui agli articoli 2–6;
+
+b.
+
+l’istituto richiedente o l’attività prevista non corrispondono agli scopi del
+servizio civile.
+
+3 L’organo d’esecuzione può respingere la domanda se:
+
+a.
+
+in un ambito d’attività il numero di impieghi possibili è significativamente
+maggiore della domanda;
+
+b.
+
+l’istituto richiedente non offre impieghi in un ambito d’attività appartenente
+a un programma prioritario.
+
+4 Il riconoscimento può essere vincolato a condizioni e oneri ed essere limitato nel
+
 tempo.
+Art. 4355
 
-Art. 43
+Procedura di riconoscimento56
 
-Procedura di riconoscimento
+1 L’organo d’esecuzione può sottoporre la domanda all’esame di servizi pubblici
 
-1 La commissione esamina se l’istituto richiedente soddisfa i requisiti di cui agli arti-
+svizzeri qualificati e, all’occorrenza, di altre istituzioni specializzate.
+2 La procedura è gratuita. Per il resto, si applicano le disposizioni della legge federa-
 
-coli 2 a 6.
+le del 20 dicembre 196857 sulla procedura amministrativa.
 
-10
-11
+53
+54
+55
+56
+57
 
-10
+16
 
-RS 834.1
-RS 833.1
+Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+RU 2004 431
+RS 172.021
 
 Servizio civile sostitutivo – LF
 
 824.0
 
-2 Propone la reiezione della domanda qualora l’istituto richiedente o l’attività prevista non corrispondano agli scopi del servizio civile.
-3 Le autorità cantonali del mercato del lavoro mettono a disposizione dell’organo
-d’esecuzione le informazioni rilevanti concernenti il mercato del lavoro.
-4 La procedura è gratuita. Peraltro, sono applicabili le disposizioni della legge fede-
+3 Il
 
-rale sulla procedura amministrativa12.
-5 Il Consiglio federale disciplina la composizione, l’elezione dei membri, l’organizzazione e la procedura della commissione. La stessa è amministrativamente aggregata all’organo d’esecuzione.
+Dipartimento nomina una commissione consultiva. L’organo d’esecuzione
+l’interpella in merito a importanti questioni relative al riconoscimento. Il Consiglio
+federale disciplina la composizione e l’organizzazione della commissione.
 
 Capitolo 6: Statuto dell’istituto d’impiego
 Sezione 1: Rapporto con le autorità
@@ -733,38 +1202,39 @@ Art. 46
 
 Tributi dell’istituto d’impiego
 
-1 Per ogni giorno computabile di servizio civile l’organo d’esecuzione riscuote dal-
+1 Per
 
-l’istituto d’impiego un tributo quale conguaglio per la prestazione lavorativa ottenuta. Il Consiglio federale stabilisce l’importo del tributo e disciplina le basi di calcolo.
+ogni giorno computabile di servizio civile l’organo d’esecuzione riscuote
+dall’istituto d’impiego un tributo quale conguaglio per la prestazione lavorativa ottenuta. Il Consiglio federale stabilisce l’importo del tributo e disciplina le basi di
+calcolo.
+
 2 Il Consiglio federale può sospendere l’esecuzione del capoverso 1 se la situazione
 
 economica o se la domanda di far capo a persone che prestano servizio civile non
 consentono la riscossione del tributo.
-3 L’organo d’esecuzione può rinunciare a riscuotere il tributo da singoli istituti d’impiego che non sarebbero altrimenti in grado di impiegare persone che prestano ser-
+3 L’organo d’esecuzione può rinunciare a riscuotere il tributo da singoli istituti d’im-
 
-12
-
-RS 172.021
-
-11
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
-vizio civile, ma la cui partecipazione all’esecuzione del servizio civile riveste particolare importanza.
+piego che non sarebbero altrimenti in grado di impiegare persone che prestano
+servizio civile, ma la cui partecipazione all’esecuzione del servizio civile riveste
+particolare importanza.
 4 È salvo l’articolo 6.
 
 Art. 47
 
 Aiuto finanziario a favore dell’istituto d’impiego
 
-1 La Confederazione può, a titolo eccezionale e entro i limiti dei crediti stanziati, so-
+1 La Confederazione può, a titolo eccezionale e entro i limiti dei crediti stanziati,
 
-stenere finanziariamente progetti che servono alla protezione dell’ambiente e della
+sostenere finanziariamente progetti che servono alla protezione dell’ambiente e della
 natura o alla salvaguardia del paesaggio.
 2 Il Consiglio federale disciplina gli altri presupposti per la concessione del sostegno
+
 finanziario e definisce i costi di progetto computabili.
+17
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 Sezione 2: Rapporto con le persone che prestano servizio civile
 Art. 48
@@ -777,8 +1247,10 @@ Non può impiegare la persona che presta servizio civile in lavori per i quali
 quest’ultima non dispone delle necessarie conoscenze e capacità, o esigere dalla
 stessa un comportamento illecito.
 2 L’istituto d’impiego rispetta la personalità della persona che presta servizio civile.
-In particolare per quanto concerne la sicurezza sul lavoro e la protezione della salute, la tratta alla medesima stregua dei lavoratori che eseguono gli stessi lavori o lavori comparabili.
 
+In particolare per quanto concerne la sicurezza sul lavoro e la protezione della salute,
+la tratta alla medesima stregua dei lavoratori che eseguono gli stessi lavori o lavori
+comparabili.
 Art. 49
 
 Diritto d’impartire istruzioni
@@ -800,8 +1272,8 @@ Cessione di diritti ed obblighi
 
 1 L’istituto d’impiego può, col consenso dell’organo d’esecuzione, cedere i suoi
 
-diritti ed obblighi ad altri istituti che soddisfano i presupposti di cui agli articoli 2 a
-6 e che:
+diritti ed obblighi ad altri istituti che soddisfano i presupposti di cui agli articoli 2 a 6
+e che:
 a.
 
 vengono sostenuti dall’istituto d’impiego o sono ad esso subordinati,
@@ -811,22 +1283,24 @@ b.
 
 svolgono corsi introduttivi (art. 36 cpv. 1).
 
-2 L’istituto d’impiego può addebitare agli istituti beneficiari al massimo i costi effet-
+2 L’istituto
 
-tivi della sua attività di mediazione. È escluso il prestito di una persona che presta
-servizio civile.
-12
-
-Servizio civile sostitutivo – LF
-
+d’impiego può addebitare agli istituti beneficiari al massimo i costi
+effettivi della sua attività di mediazione. È escluso il prestito di una persona che
+presta servizio civile.
 Art. 51
-
-824.0
 
 Iniziazione al lavoro
 
-L’istituto d’impiego introduce al lavoro la persona che presta servizio civile, l’informa circa i suoi compiti ed obblighi e la avvia ad un adempimento efficiente delle
-sue mansioni.
+L’istituto d’impiego introduce al lavoro la persona che presta servizio civile,
+l’informa circa i suoi compiti ed obblighi e la avvia ad un adempimento efficiente
+delle sue mansioni.
+
+18
+
+Servizio civile sostitutivo – LF
+
+824.0
 
 Capitolo 7: Responsabilità per danni
 Art. 52
@@ -834,7 +1308,7 @@ Art. 52
 Danni all’istituto d’impiego
 
 La Confederazione risponde per i danni causati da chi presta servizio civile all’istituto d’impiego nello svolgimento del suo servizio, sempre che l’istituto possa far
-valere il diritto al risarcimento dei danni in applicazione, per analogia, dell’articolo 321e del Codice delle obbligazioni13.
+valere il diritto al risarcimento dei danni in applicazione, per analogia, dell’articolo 321e del Codice delle obbligazioni58.
 Art. 53
 
 Danni a terzi e regresso dell’istituto d’impiego
@@ -849,14 +1323,13 @@ sabilità applicabili ai lavoratori dell’istituto d’impiego:
 a.
 
 se l’istituto d’impiego è una persona giuridica di diritto pubblico e se le sue
-disposizioni in materia di responsabilità non prevedono alcuna pretesa
-diretta contro essa;
+disposizioni in materia di responsabilità non prevedono alcuna pretesa diretta contro essa;
 
-b.14 ...
+b.59 ...
 3 Risarcito il danno, l’istituto d’impiego può esercitare regresso contro la Confede-
 
 razione, sempre che conformemente all’applicazione per analogia dell’articolo 321e
-del Codice delle obbligazioni15 esso potrebbe richiedere risarcimento alla persona
+del Codice delle obbligazioni60 esso potrebbe richiedere risarcimento alla persona
 che presta servizio civile.
 Art. 54
 
@@ -868,28 +1341,29 @@ come se si trattasse di danni recati ai suoi lavoratori.
 2 Se in seguito ad un sinistro la persona che presta servizio civile ha diritto a presta-
 
 zioni dell’assicurazione militare, essa non può far valere alcuna pretesa contro l’istituto d’impiego e i suoi lavoratori.
+3 L’assicurazione militare può esercitare regresso contro l’istituto d’impiego e i suoi
 
-13
-14
-15
+lavoratori giusta la legge federale del 19 giugno 199261 sull’assicurazione militare
+soltanto se la persona interessata ha provocato il danno intenzionalmente o per
+negligenza grave.
+
+58
+59
+60
+61
 
 RS 220
 Abrogata dal n. 6 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 220
+RS 833.1
 
-13
+19
 
 824.0
+Art. 55
 
 Prestazioni di lavoro di pubblico interesse
-
-3 L’assicurazione militare può esercitare regresso contro l’istituto d’impiego e i suoi
-lavoratori giusta la legge federale del 19 giugno 199216 sull’assicurazione militare
-soltanto se la persona interessata ha provocato il danno intenzionalmente o per
-negligenza grave.
-
-Art. 55
 
 Responsabilità civile della persona in servizio
 
@@ -900,21 +1374,22 @@ persona lesa per danni causati nell’adempimento del suo obbligo di servizio.
 
 presta servizio civile qualora questa l’abbia cagionato intenzionalmente o per negligenza grave.
 3 Se il danneggiato è la Confederazione, essa ha diritto d’azione contro la persona
-che presta servizio civile, sempre che quest’ultima abbia causato il danno intenzionalmente o per negligenza grave.
 
+che presta servizio civile, sempre che quest’ultima abbia causato il danno intenzionalmente o per negligenza grave.
 Art. 56
 
 Perdita o danneggiamento di oggetti della persona che presta
 servizio civile
 
 1 Chi presta servizio civile assume personalmente i danni risultanti dalla perdita o
+
 dal deterioramento dei suoi oggetti privati.
 2 La Confederazione gli versa un’equa indennità, tenendo conto in particolare se:
 
 a.
 
-il danno è stato cagionato in rapporto diretto con l’adempimento
-dell’obbligo di servizio;
+il danno è stato cagionato in rapporto diretto con l’adempimento dell’obbligo
+di servizio;
 
 b.
 
@@ -936,45 +1411,44 @@ Principi della responsabilità
 
 1 Sono applicabili per analogia gli articoli 42, 43 capoverso 1, 44 capoverso 1, 45 a
 
-47, 49, 50 capoverso 1, nonché 51 a 53 del Codice delle obbligazioni17.
+47, 49, 50 capoverso 1, nonché 51 a 53 del Codice delle obbligazioni62.
 2 In caso di responsabilità della persona che presta servizio civile, si tiene adegua-
 
 tamente conto delle sue condizioni personali nonché del suo precedente comportamento durante il servizio civile e delle circostanze particolari dell’impiego.
-
-16
-17
-
-14
-
-RS 833.1
-RS 220
-
-Servizio civile sostitutivo – LF
-
 Art. 58
-
-824.0
 
 Procedura
 
-1 Sulle domande di risarcimento o riparazione e sul diritto di regresso risolve in pri-
+1 Sulle domande di risarcimento o riparazione e sul diritto di regresso risolve in
 
-ma istanza l’autorità competente mediante decisione formale.
+prima istanza l’autorità competente mediante decisione formale.
 2 La competenza di pronunciare decisioni ai sensi del capoverso 1 spetta alle dire-
 
-zioni generali e alle direzioni di circondario dell’Azienda delle PTT e delle Ferrovie
-federali svizzere, nonché al Consiglio dei PF, sempre che siano istituti d’impiego;
-negli altri casi, al Dipartimento federale delle finanze.
-3 Contro questa decisione può essere interposto ricorso di diritto amministrativo al
+zioni generali e alle direzioni di circondario dell’Azienda delle PTT63 e delle Ferrovie federali svizzere, nonché al Consiglio dei PF, sempre che siano istituti
+d’impiego; negli altri casi, al Dipartimento federale delle finanze.
 
-Tribunale federale.
+62
+63
+
+20
+
+RS 220
+Ora: La Posta Svizzera
+
+Servizio civile sostitutivo – LF
+
+824.0
+
+3 Contro questa decisione è ammissibile il ricorso alla Commissione di ricorso in
+
+materia di responsabilità dello Stato e, in ultima istanza, il ricorso di diritto amministrativo al Tribunale federale.64
 Art. 59
 
 Prescrizione, disposizioni generali
 
 1 Le azioni di risarcimento e di riparazione contro la Confederazione nonché le
 
-azioni di risarcimento della medesima18 si prescrivono in un anno a decorrere dal
+azioni di risarcimento della medesima65 si prescrivono in un anno a decorrere dal
 giorno in cui il danneggiato ha avuto conoscenza del danno e del responsabile e in
 ogni caso in cinque anni dal giorno dell’atto che ha cagionato il danno.
 2 Qualora le pretese risultino da un comportamento punibile per il quale il diritto
@@ -998,24 +1472,12 @@ Interruzione ed opponibilità della prescrizione
 
 1 Per eccepire o interrompere la prescrizione sono applicabili per analogia gli articoli
 
-135 a 138 e 142 del Codice delle obbligazioni19.
+135 a 138 e 142 del Codice delle obbligazioni66.
 2 È considerata azione anche la richiesta scritta di risarcimento dei danni presentata
 
-alle direzioni generali e alle direzioni di circondario dell’azienda delle PTT e delle
+alle direzioni generali e alle direzioni di circondario dell’azienda delle PTT67 e delle
 FFS nonché al Consiglio dei Politecnici, sempre che siano istituti d’impiego, e al
 Dipartimento federale delle finanze.
-
-18
-19
-
-Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RS 171.11).
-RS 220
-
-15
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
 
 Capitolo 8: Protezione giuridica
 Art. 62
@@ -1026,9 +1488,28 @@ Colloquio con l’istituto d’impiego; denuncia
 
 presta servizio civile può richiedere all’istituto d’impiego un colloquio di servizio in
 presenza di un rappresentante dell’organo d’esecuzione.
-2 Qualora non si raggiunga un’intesa, la persona che presta servizio civile può sporgere denuncia presso l’organo d’esecuzione contro l’istituto d’impiego. L’organo
-d’esecuzione sente gli interessati entro dieci giorni e prende le misure necessarie.
 
+64
+65
+66
+67
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –RU 1974 1051].
+RS 220
+Ora: La Posta Svizzera
+
+21
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
+2 Qualora non si raggiunga un’intesa, la persona che presta servizio civile può spor-
+
+gere denuncia presso l’organo d’esecuzione contro l’istituto d’impiego. L’organo
+d’esecuzione sente senza indugio gli interessati e prende le misure necessarie.68
 Art. 63
 
 Autorità di ricorso
@@ -1039,42 +1520,65 @@ Art. 64
 
 Diritto di interporre ricorso
 
-1 Chiunque è toccato dalla decisione ed ha un interesse degno di protezione all’an-
+1 Chiunque
 
-nullamento o alla modificazione della stessa è legittimato a interporre ricorso.
+è toccato dalla decisione ed ha un interesse degno di protezione
+all’annullamento o alla modificazione della stessa è legittimato a interporre ricorso.
+
+1bis Contro le decisioni d’ammissione di cui all’articolo 18c è legittimato a interporre
+ricorso anche il Dipartimento.69
 2 Sono inoltre legittimate a ricorrere le autorità cantonali localmente competenti
 
-responsabili del mercato del lavoro contro la decisione di riconoscimento giusta l’articolo 42 e un’eventuale sua modificazione, se fanno valere una violazione dell’articolo 6.
-Art. 65
+responsabili del mercato del lavoro contro la decisione di riconoscimento giusta
+l’articolo 42 e un’eventuale sua modificazione, se fanno valere una violazione
+dell’articolo 6.
+Art. 6570
 
 Procedura dinanzi alla Commissione di ricorso
 
-La procedura dinanzi alla Commissione di ricorso è gratuita a meno che non si tratti
-di un ricorso temerario. Non vengono versate ripetibili. Peraltro, sono applicabili le
-disposizioni della legge federale sulla procedura amministrativa20.
-Art. 66
+1 La procedura dinanzi alla Commissione di ricorso è gratuita, purché non si tratti di
 
-Termini di ricorso
+un ricorso temerario. Non vengono versate ripetibili.
+2 I ricorsi contro le decisioni con cui una persona che deve prestare servizio civile è
 
-Il termine per interporre ricorso dinanzi alla Commissione di ricorso è di:
+convocata o trasferita a un impiego per un aiuto in caso di catastrofe o di situazione
+d’emergenza (art. 7a e 23) non hanno effetto sospensivo.
+3 L’organo d’esecuzione può togliere l’effetto sospensivo ai ricorsi contro convoca-
 
-20
+zioni a impieghi nel quadro di programmi prioritari.
+4 Per il resto, si applicano le disposizioni della legge federale del 20 dicembre 196871
 
-16
+sulla procedura amministrativa.
 
-a.
+68
+69
+70
+71
 
-10 giorni per ricorsi contro misure disciplinari e contro convocazioni;
+22
 
-b.
-
-30 giorni per gli altri casi.
-
+Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
 RS 172.021
 
 Servizio civile sostitutivo – LF
 
+Art. 66
+
 824.0
+
+Termini di ricorso
+
+Il termine per interporre ricorso dinanzi alla Commissione di ricorso è di:
+a.72 10 giorni per ricorsi contro misure disciplinari, convocazioni e decisioni
+d’interruzione o di proroga di impieghi;
+b.
+
+30 giorni per gli altri casi.
 
 Capitolo 9: Procedura disciplinare e disposizioni penali
 Sezione 1: Procedura disciplinare
@@ -1087,8 +1591,8 @@ Mancanze disciplinari
 negligenza obblighi imposti dalla legge o dalle relative ordinanze, l’organo d’esecuzione può disporre misure disciplinari nei suoi riguardi; sono salve le disposizioni
 penali di cui agli articoli 72 a 78.
 2 Si può rinunciare all’inflizione delle misure se è sufficiente un avvertimento e un
-ammonimento da parte dell’istituto d’impiego.
 
+ammonimento da parte dell’istituto d’impiego.
 Art. 68
 
 Misure disciplinari
@@ -1107,7 +1611,8 @@ Art. 69
 Commisurazione
 
 L’organo d’esecuzione stabilisce la misura disciplinare a seconda della colpa; tiene
-inoltre conto del movente, della vita anteriore, delle condizioni personali e del precedente comportamento dell’interessato nel servizio civile.
+inoltre conto del movente, della vita anteriore, delle condizioni personali e del
+precedente comportamento dell’interessato nel servizio civile.
 Art. 70
 
 Prescrizione
@@ -1118,7 +1623,17 @@ plinare si prescrivono in dodici mesi.
 2 L’interruzione della prescrizione è esclusa.
 3 La prescrizione del perseguimento è sospesa durante una procedura giudiziaria.
 
+72
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+23
+
+824.0
 Art. 71
+
+Prestazioni di lavoro di pubblico interesse
 
 Procedura
 
@@ -1127,14 +1642,9 @@ Procedura
 l’istituto d’impiego denuncia una violazione degli obblighi. Ne informa per scritto
 l’interessato. Qualora gli interessi dell’istituto d’impiego o dell’inchiesta lo esigano,
 può ordinare l’interruzione immediata del servizio.
-2 L’organo d’esecuzione istruisce la procedura di regola entro dieci giorni e la
-liquida con decisione formale.
+2 L’organo d’esecuzione istruisce la procedura entro 30 giorni e la conclude con
 
-17
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
+decisione formale.73
 
 Sezione 2: Disposizioni penali
 Art. 72
@@ -1150,8 +1660,8 @@ vi ritorna dopo un’assenza giustificata, è punito con la detenzione fino a 18
 sione o la detenzione.
 3 Il giudice può escludere il colpevole dal servizio civile.
 4 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
-lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
 
+lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
 Art. 73
 
 Omissione del servizio
@@ -1165,33 +1675,40 @@ mesi, con l’arresto o con la multa.
 
 zione.
 3 Nei casi poco gravi si applica una pena disciplinare.
-4 Se più tardi il colpevole riprende spontaneamente il lavoro, il giudice può atte-
+4 Se più tardi il colpevole riprende spontaneamente il lavoro, il giudice può attenuare
 
-nuare la pena secondo il suo libero apprezzamento.
+la pena secondo il suo libero apprezzamento.
 5 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
+
 lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
 
-Art. 74
+73
 
-Omissione del servizio per negligenza
+24
 
-1 Chiunque, per negligenza, non si presenta ad un servizio al quale è stato convo-
-
-cato, abbandona senza permesso il suo istituto d’impiego o non vi ritorna per tempo
-o del tutto dopo un’assenza giustificata, è punito con l’arresto o con la multa.
-2 Se il colpevole non si presenta per negligenza ad un servizio civile straordinario, il
-giudice può pronunciare la detenzione fino a tre mesi.
-3 Nei casi poco gravi si applica una pena disciplinare.
-4 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
-lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
-
-18
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
 
 Servizio civile sostitutivo – LF
 
-Art. 75
+Art. 74
 
 824.0
+
+Omissione del servizio per negligenza
+
+1 Chiunque, per negligenza, non si presenta ad un servizio al quale è stato convocato,
+
+abbandona senza permesso il suo istituto d’impiego o non vi ritorna per tempo o del
+tutto dopo un’assenza giustificata, è punito con l’arresto o con la multa.
+2 Se il colpevole non si presenta per negligenza ad un servizio civile straordinario, il
+
+giudice può pronunciare la detenzione fino a tre mesi.
+3 Nei casi poco gravi si applica una pena disciplinare.
+4 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
+
+lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
+Art. 75
 
 Inosservanza di una convocazione al servizio civile
 
@@ -1217,7 +1734,7 @@ Rapporto con il Codice penale
 
 1 Per quanto la presente legge non contempli disposizioni contrarie, è applicabile il
 
-Codice penale21.
+Codice penale74.
 2 È pure punibile chi commette all’estero i reati di cui agli articoli 72 a 76.
 
 Art. 78
@@ -1226,10 +1743,21 @@ Disposizioni penali completive, procedimento penale
 
 1 Il Consiglio federale può dichiarare punibili le infrazioni contro singole disposi-
 
-zioni d’esecuzione della presente legge e comminare l’arresto o la multa per le contravvenzioni a queste disposizioni.
+zioni d’esecuzione della presente legge e comminare l’arresto o la multa per le
+contravvenzioni a queste disposizioni.
 2 Il procedimento penale è aperto su denuncia dell’organo d’esecuzione e spetta ai
 
 Cantoni.
+
+74
+
+RS 311.0
+
+25
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1239,7 +1767,8 @@ In generale
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione. Può delegare all’organo
 
-d’esecuzione la competenza di emanare istruzioni generali per l’esecuzione del servizio, sotto forma di ordinanze o regolamenti.
+d’esecuzione la competenza di emanare istruzioni generali per l’esecuzione del
+servizio, sotto forma di ordinanze o regolamenti.
 2 L’organo d’esecuzione può delegare singole competenze esecutive a terzi. Questi
 
 ultimi possono essere indennizzati per la loro collaborazione.
@@ -1247,17 +1776,6 @@ ultimi possono essere indennizzati per la loro collaborazione.
 
 incaricati di cui al capoverso 2, nonché i criteri per calcolare l’indennità per la loro
 collaborazione.
-
-21
-
-RS 311.0
-
-19
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 Art. 80
 
 Sistema d’informazione
@@ -1265,6 +1783,7 @@ Sistema d’informazione
 1 L’organo
 
 d’esecuzione sviluppa e gestisce un sistema automatizzato d’informazione per l’adempimento dei compiti previsti dalla presente legge.
+
 1bis Può trattare dati personali degni di particolare protezione concernenti:
 
 a.
@@ -1288,19 +1807,35 @@ lo stato di salute delle persone che devono prestare servizio civile;
 
 e.
 
-i procedimenti disciplinari o penali secondo la presente legge.22
+i procedimenti disciplinari o penali secondo la presente legge.75
 
-2 Possono essere collegati direttamente (on-line) al sistema d’informazione:
+2 Possono essere collegati in linea al sistema d’informazione:76
 
-a.
+a.77 i competenti servizi del DDPS, per la trasmissione di dati relativi alla trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio
+militare;
+b.78 ...
 
-l’Ufficio federale dell’aiutantura23, per la trasmissione di dati relativi alla
-trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio militare;
+75
 
-b.
+76
+77
+78
 
-l’Ufficio federale della protezione civile, per la trasmissione di dati al
-momento del passaggio nella protezione civile;
+26
+
+Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+
+Servizio civile sostitutivo – LF
+
+824.0
 
 c.
 
@@ -1321,15 +1856,11 @@ f.
 terzi ai quali sono stati delegati compiti dell’organo d’esecuzione, per
 l’adempimento di questi compiti.
 
-3 L’organo d’esecuzione e i servizi collegati giusta il capoverso 2 possono trasmettere soltanto i dati personali di cui il destinatario ha assolutamente bisogno per
+3 L’organo d’esecuzione e i servizi collegati giusta il capoverso 2 possono trasmet-
+
+tere soltanto i dati personali di cui il destinatario ha assolutamente bisogno per
 adempiere compiti connessi alla presente legge.
 4 Il Consiglio federale disciplina in particolare:
-
-22
-
-23
-
-20
 
 a.
 
@@ -1338,16 +1869,6 @@ l’organizzazione e la gestione del sistema d’informazione;
 b.
 
 la responsabilità per il trattamento dei dati;
-
-Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891 1913; FF 1999 7979).
-Secondo l’art. 1 dell’O del 17 mag. 1995(RU 1995 4362) concernente la riorganizzazione
-1995 del DMF, approvata dall’Ass. fed. il 6 ott. 1995, l’Ufficio federale dell’aiutantura è
-soppresso. I relativi compiti sono assunti dal Gruppo personale dell’esercito dello Stato
-maggiore generale.
-
-Servizio civile sostitutivo – LF
 
 c.
 
@@ -1367,17 +1888,20 @@ la sicurezza dei dati;
 
 g.
 
-la durata di conservazione dei dati.24
+la durata di conservazione dei dati.79
 
-Art. 80a25
-
-824.0
+Art. 80a80
 
 Gestione di atti
 
 1 Per adempiere i compiti in virtù della presente legge, l’organo d’esecuzione tratta
 
 gli atti di:
+
+79
+
+80
+
 a.
 
 persone che hanno depositato una domanda d’ammissione al servizio civile;
@@ -1403,29 +1927,6 @@ f.
 
 persone che sono state designate in qualità di membro di detta commissione.
 
-2 Negli atti, l’organo d’esecuzione può trattare dati personali degni di particolare
-
-protezione secondo l’articolo 80 capoverso 1bis. Gli atti relativi alle persone di cui al
-capoverso 1 lettere e ed f contengono in particolare i documenti relativi alle candidature nonché la valutazione del livello di conoscenze.
-3 Gli atti della procedura d’ammissione sono conservati separatamente fino all’archiviazione degli atti relativi all’esecuzione.
-4 Il Consiglio federale disciplina la comunicazione di dati personali a istituzioni e
-
-persone che collaborano all’esecuzione della legge o che adempiono compiti collegati al servizio civile.
-5 L’organo d’esecuzione trasmette all’Archivio federale gli atti della procedura
-d’ammissione concernenti:
-
-24
-
-25
-
-a.
-
-persone soggette al servizio civile dopo il licenziamento dal servizio civile;
-
-b.
-
-persone la cui domanda è stata respinta, dopo il proscioglimento dall’obbligo di prestare servizio militare.
-
 Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
@@ -1433,82 +1934,137 @@ Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
 
-21
+27
 
 824.0
 
 Prestazioni di lavoro di pubblico interesse
 
-Sezione 2: Disposizioni transitorie
+1bis Per adempiere i propri compiti la commissione d’ammissione elabora gli atti di
+cui al capoverso 1 lettere a, e ed f. Gli atti relativi alla procedura d’ammissione sono
+gestiti dall’organo d’esecuzione.81
+2 Negli atti, l’organo d’esecuzione può trattare dati personali degni di particolare
+
+protezione secondo l’articolo 80 capoverso 1bis. Gli atti relativi alle persone di cui al
+capoverso 1 lettere e ed f contengono in particolare i documenti relativi alle candidature nonché la valutazione del livello di conoscenze.
+2bis Negli atti, la commissione d’ammissione può trattare dati personali degni di
+
+particolare protezione secondo l’articolo 80 capoverso 1bis lettere a e b.82
+3 Gli
+
+atti della procedura d’ammissione sono conservati separatamente fino
+all’archiviazione degli atti relativi all’esecuzione.
+
+4 Il Consiglio federale disciplina la comunicazione di dati personali a istituzioni e
+
+persone che collaborano all’esecuzione della legge o che adempiono compiti collegati al servizio civile.
+5 L’organo
+
+d’esecuzione trasmette all’Archivio federale gli atti della procedura
+d’ammissione concernenti:
+a.83 persone che devono prestare servizio civile, dopo il loro licenziamento
+dall’obbligo di prestare servizio civile o la loro esclusione dal servizio civile;
+b.
+
+persone la cui domanda è stata respinta, dopo il proscioglimento dall’obbligo
+di prestare servizio militare.
+
+Sezione 2:84 Disposizioni transitorie della modifica del 21 marzo 2003
 Art. 81
 
-Ammissione posteriore al servizio civile
+Adeguamento della durata del servizio civile ordinario
 
-1 Chi è stato condannato prima dell’entrata in vigore della presente legge per obie-
+1 L’organo d’esecuzione riduce il numero dei giorni di servizio civile che non sono
 
-zione di coscienza ad una pena privativa della libertà ed escluso dall’esercito, può
-entro sei mesi dall’entrata in vigore della presente legge presentare una domanda
-d’ammissione al servizio civile, sempre che la pena non sia stata ancora del tutto o
-parzialmente scontata. La presentazione della domanda comporta la sospensione
-provvisoria dell’esecuzione della pena.
-2 Se la domanda è accolta, la pena non viene più scontata e l’iscrizione nel casellario
+ancora stati prestati il giorno dell’entrata in vigore della modifica della presente
+legge del 21 marzo 200385 moltiplicando per 1,5 il numero di giorni di servizio
+militare che sarà dedotto secondo la legislazione militare riveduta.
+2 Se i numeri ottenuti non sono interi, si arrotonda al numero intero inferiore.
 
-giudiziale della condanna per obiezione di coscienza viene cancellata. Il Consiglio
-federale disciplina il computo dei giorni d’incarcerazione sulla durata del servizio
-civile.
-3 Qualora nella medesima sentenza la persona ammessa sia stata giudicata colpevole
-di altri reati oltre all’obiezione di coscienza, il tribunale di divisione competente stabilisce una nuova pena per questi reati. È lecita la procedura del decreto penale.
+81
+82
+83
+84
+85
 
-Art. 82
+28
 
-Permutazione di prestazioni di lavoro
-
-1 Le prestazioni di lavoro di pubblico interesse pronunciate prima dell’entrata in
-
-vigore della presente legge per obiezione di coscienza vengono permutate dall’organo d’esecuzione in servizio civile ed eseguite come tali. Il computo avviene
-secondo le prescrizioni della presente legge.
-2 Il Consiglio federale disciplina la procedura da adottare qualora la persona astretta
-al lavoro abbia già superato il limite d’età di cui all’articolo 11 capoverso 2 o non
-sia stata esclusa dall’esercito.
-
-Art. 83
-
-Validità dei contratti quadro
-
-1 Gli istituti che erano parte di un contratto quadro conformemente all’ordinanza del
-
-1° luglio 199226 concernente la prestazione di lavoro degli obiettori di coscienza
-possono impiegare persone che prestano servizio civile durante un periodo transitorio di due anni.
-2 La presente legge prevale su disposizioni contrarie contemplate nei contratti quadro.
-
-26
-
-22
-
-[RU 1992 1516, 1994 3094, 1996 1477]
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843 4854; FF 2001 5451).
+RU 2003 4843
 
 Servizio civile sostitutivo – LF
 
+Art. 82
+
 824.0
+
+Proscioglimento dal servizio civile
+
+1 Chi, al momento dell’entrata in vigore della modifica della presente legge del
+
+21 marzo 200386, ha raggiunto il limite d’età di cui all’articolo 13 della legge militare del 3 febbraio 199587, nel tenore del 4 ottobre 200288, è prosciolto dal servizio
+civile.
+2 Le persone tenute a prestare servizio civile che nel servizio militare avrebbero
+occupato un grado della truppa sono prosciolte senza tener conto se hanno prestato
+per intero il loro servizio civile ordinario.
+
+Art. 83
+
+Persone condannate a una prestazione di lavoro
+
+1 L’articolo 81 non è applicabile alle persone che sono state condannate a una
+
+prestazione di lavoro dopo il 1° ottobre 1996.
+2 Le prestazioni di lavoro di pubblico interesse inflitte prima dell’entrata in vigore
+
+della modifica della presente legge del 21 marzo 200389 per obiezione di coscienza
+vengono eseguite come servizio civile secondo le disposizioni della presente legge.
+3 Il Consiglio federale disciplina la procedura da adottare se la persona interessata ha
+
+già superato il limite d’età di cui all’articolo 11 capoverso 2 o non è stata esclusa
+dall’esercito.
+Art. 83a
+
+Estinzione del riconoscimento quale istituto d’impiego
+
+I riconoscimenti quali istituti d’impiego in ambito di attività di ricerca si estinguono
+all’entrata in vigore della modifica della presente legge90.
 
 Sezione 3: Referendum ed entrata in vigore
 Art. 84
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199627
-Articoli 18, 42, 43, 79 e 80: 1° giugno 199628
-Numero 9 dell’allegato: 1° gennaio 199729
+Data dell’entrata in vigore: 1° ottobre 199691
+Articoli 18, 42, 43, 79 e 80: 1° giugno 199692
+Numero 9 dell’allegato: 1° gennaio 199793
 
-27
-28
+86
+87
+88
+89
+90
+91
+92
+93
+
+RU 2003 4843
+RS 510.10
+RU 2003 3957
+RU 2003 4843
+RU 2003 4843
+DCF dell’8 mag. 1996 (RU 1996 1465).
+DCF dell’8 mag. 1996 (RU 1996 1465).
+DCF dell’8 mag. 1996 (RU 1996 1465).
+
 29
-
-DCF dell’8 mag. 1996 (RU 1996 1465).
-DCF dell’8 mag. 1996 (RU 1996 1465).
-DCF dell’8 mag. 1996 (RU 1996 1465).
-
-23
 
 824.0
 
@@ -1517,45 +2073,46 @@ Prestazioni di lavoro di pubblico interesse
 Allegato
 
 Modificazione del diritto vigente
-1. Ordinamento dei funzionari (OF)30
+1. Ordinamento dei funzionari (OF)94
 Art. 50 cpv. 2 lett. b
 ...
-2. Legge federale sull’organizzazione giudiziaria (OG)31
+
+2. Legge federale sull’organizzazione giudiziaria (OG)95
 Art. 100 cpv. 1 lett. d frase introduttiva e n. 4
 ...
-3. Codice delle obbligazioni (CO)32
+
+3. Codice delle obbligazioni (CO)96
 Art. 336 cpv. 1 lett. e
 ...
 Art. 336c cpv. 1 lett. a
 ...
-4. Legge federale sulla esecuzione e sul fallimento (LEF)33
+
+4. Legge federale sulla esecuzione e sul fallimento (LEF)97
 Negli articoli 57 marginale e cpv. 1, art. 57a cpv. 1, art. 57b cpv. 1, art. 57c cpv. 1 e
 art. 57e marginale e cpv. 1, l’espressione «servizio militare o di protezione civile» è
 sostituita con ...
 Art. 92 cpv. 1 n. 6
 ...
-5. Codice penale militare (CPM)34
-Art. 81
-...
+
+94
+95
+96
+97
 
 30
-31
-32
-33
-34
-
-24
 
 RS 172.221.10. La modificazione qui appresso è inserita nell’Ordinamento menzionato.
 RS 173.110. La modificazione qui appresso è inserita nella L menzionata.
 RS 220. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 RS 281.1. La modificazione qui appresso è inserita nella L menzionata.
-RS 321.0. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 
 Servizio civile sostitutivo – LF
 
 824.0
 
+5. Codice penale militare (CPM)98
+Art. 81
+...
 Art. 81a
 Abrogato
 Art. 82
@@ -1566,35 +2123,41 @@ Art. 84
 ...
 Art. 226
 ...
-6. Legge federale del 3 febbraio 199535 sull’esercito e sull’amministrazione
+
+6. Legge federale del 3 febbraio 199599 sull’esercito e sull’amministrazione
 militare (Legge militare, LM)
 Art. 16 cpv. 1
 ...
-7. Legge federale del 14 dicembre 199036 sull’imposta federale diretta (LIFD)
+
+7. Legge federale del 14 dicembre 1990100 sull’imposta federale diretta (LIFD)
 Art. 24 lett. f
 ...
-Art. 124 cpv. 4
-...
-Art. 133 cpv. 3
-...
 
-35
-36
+98
+99
+100
 
+RS 321.0. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 RS 510.10. La modificazione qui appresso è inserita nella L menzionata.
 RS 642.11. Le modificazioni qui appresso sono inserite nella L menzionata.
 
-25
+31
 
 824.0
 
 Prestazioni di lavoro di pubblico interesse
 
-8. Legge federale del 14 dicembre 199037 sull’armonizzazione delle imposte
+Art. 124 cpv. 4
+...
+Art. 133 cpv. 3
+...
+
+8. Legge federale del 14 dicembre 1990101 sull’armonizzazione delle imposte
 dirette dei Cantoni e dei Comuni (LAID)
 Art, 7 cpv. 4 lett. h
 ...
-9. Legge federale del 12 giugno 195938 su la tassa d’esenzione dal servizio
+
+9. Legge federale del 12 giugno 1959102 sulla tassa d’esenzione dal servizio
 militare (LTM)
 Titolo:
 ...
@@ -1608,17 +2171,11 @@ Art. 4a cpv. 1 lett. b e c e cpv. 3
 ...
 Art. 7 titolo e cpv. 1bis, 2 e 3 frase introduttiva
 ...
-Art. 8 titolo e cpv. 1bis
-...
-Art. 15
-...
-Art. 19 cpv. 2
-...
 
-37
-38
+101
+102
 
-26
+32
 
 RS 642.14. La modificazione qui appresso è inserita nella L menzionata.
 RS 661. Le modificazioni qui appresso sono inserite nella L menzionata.
@@ -1627,6 +2184,12 @@ Servizio civile sostitutivo – LF
 
 824.0
 
+Art. 8 titolo e cpv. 1bis
+...
+Art. 15
+...
+Art. 19 cpv. 2
+...
 Art. 21 cpv. 2
 Concerne soltanto i testi tedesco e francese
 Art. 22 cpv. 2
@@ -1645,6 +2208,13 @@ Art. 38 cpv. 3 lett. a
 ...
 Art. 39 cpv. 1
 ...
+
+33
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 Art. 44 cpv. 2 primo periodo
 ...
 Art. 45 cpv. 1
@@ -1652,16 +2222,11 @@ Art. 45 cpv. 1
 Art. 47 cpv. 2
 ...
 
-27
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
-10. Legge dell’8 ottobre 197139 sulla durata del lavoro (LDL)
+10. Legge dell’8 ottobre 1971103 sulla durata del lavoro (LDL)
 Art. 14 cpv. 4
 ...
-11. Legge federale del 19 giugno 199240 sull’assicurazione militare (LAM)
+
+11. Legge federale del 19 giugno 1992104 sull’assicurazione militare (LAM)
 Art. 1 cpv. 1 frase introduttiva e lett. n, o e p
 ...
 Art. 4 cpv. 2
@@ -1674,48 +2239,51 @@ Art. 63
 ...
 Art. 67 cpv. 2
 ...
-12. Legge federale del 25 settembre 195241 sulle indennità di perdita di
-guadagno in caso di servizio militare o di protezione civile (LIPG)
-Titolo
-...
-Art. 1 cpv. 1bis e 4
-...
 
-39
-40
-41
+103
+104
 
-28
+34
 
 RS 822.21. La modificazione qui appresso è inserita nella L menzionata.
 RS 833.1. Le modificazioni qui appresso sono inserite nella L menzionata.
-RS 834.1. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 Servizio civile sostitutivo – LF
 
 824.0
 
+12. Legge federale del 25 settembre 1952105 sulle indennità di perdita di
+guadagno in caso di servizio militare o di protezione civile (LIPG)
+Titolo
+...
+Art. 1 cpv. 1bis e 4
+...
 Art. 9 cpv. 2bis
 ...
-13. Legge sull’assicurazione contro la disoccupazione (LADI)42
+
+13. Legge sull’assicurazione contro la disoccupazione (LADI)106
 Art. 13 cpv. 2 lett. b
 ...
 Art. 26
 ...
-14. Legge federale del 17 giugno 199443 sulla protezione civile (LPCi)
+
+14. Legge federale del 17 giugno 1994107 sulla protezione civile (LPCi)
 Art. 20 cpv. 2
 ...
 
-42
-43
+105
+106
+107
 
+RS 834.1. Le modificazioni qui appresso sono inserite nella L menzionata.
 RS 837.0. Le modificazioni qui appresso sono inserite nella L menzionata.
-RS 520.1. La modificazione qui appresso è inserita nella L menzionata.
+[RU 1994 2626, 1995 1227 allegato n. 9. RU 2003 4187 art. 76 n. 1 ]. Vedi ora la LF del
+4 ott. 2002 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
 
-29
+35
 
 824.0
 
-30
+36
 
 Prestazioni di lavoro di pubblico interesse
