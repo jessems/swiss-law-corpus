@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE)"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20020601-it-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20030601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente l’importazione e l’esportazione di formaggio
 tra la Svizzera e la Comunità europea
 (Ordinanza sul commercio di formaggio con la CE)
-dell’8 marzo 2002 (Stato 14 maggio 2002)
+dell’8 marzo 2002 (Stato 13 maggio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 della legge del 29 aprile 19981 sull’agricoltura;
@@ -324,7 +324,7 @@ Caciotta Casalpiano
 
 Tariffe doganali
 
-Allegato 2
+Allegato 211
 (art. 2 cpv. 1 e art. 3 cpv. 1)
 
 Elenco dei formaggi esenti da dazio,
@@ -345,7 +345,7 @@ di dazio
 
 ex 0406. 10 90 Mozzarella
 
-500 t
+700 t
 
 esente
 
@@ -356,18 +356,18 @@ ex 0406. 10 90 Formaggi freschi
 (diversi dalla Mozzarella)
 0406. 30 10 Formaggi fusi, diversi da quelli
 grattugiati o in polvere
-ex 0406. 90 19 Formaggi a pasta molle
-(diversi da quelli menzionati
-nell’allegato 1)
+ex 0406. 90 19 Formaggi a pasta molle (diversi da
+quelli menzionati nell’allegato 1)
 
-1000 t
+3300 t
 
 esente
 
 121
 
-0406. 90 51 Asiago, Bitto, Brà, Fontal, Montasio, 5000 t11 esente
-0406. 90 59 Saint-Paulin (Port-Salut), Saintex 0406. 90 91 Nectaire; formaggio da fondere corrispondente alla descrizione
+0406. 90 51 Asiago, Bitto, Brà, Fontal, Montasio, 5000 t12 esente
+0406. 90 59 Saint-Paulin (Port-Salut), Saintex 0406. 90 91 Nectaire; formaggio da fondere
+corrispondente alla descrizione
 nell’allegato 5
 
 122
@@ -393,9 +393,11 @@ e dal Provolone)
 esente
 
 11
+12
 
 6
 
+Aggiornato giusta il n. I dell’O del DFE del 2 mag. 2003 (RU 2003 1020).
 Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di
 prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente
 doganale 07.5 (RS 916.01).
