@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "751.223"
 title: "Wasserrechtskonzession für die Elektrizitätswerk Urnäsch AG"
 lang: "de"
-version: "1993-01-05"
-source: "https://www.lexfind.ch/tolv/187039/de"
+version: "1997-08-12"
+source: "https://www.lexfind.ch/tolv/187040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1982"
 format: "pdf"
 ---
 
-421
+645
 
 Ausserrhodische Gesetzessammlung
 
@@ -17,15 +17,13 @@ Ausserrhodische Gesetzessammlung
 
 Wasserrechtskonzession
 für die Elektrizitätswerk Urnäsch AG
-Änderung vom 5. Januar 1993
-Der Regierungsrat des Kantons Appenzell A.Rh.
-beschliesst:
-I.
-Die Wasserrechtskonzession vom 15. Dezember 1952/20. April 1953 wird
-wie folgt geändert:
-Art. 6
-1
-Der jährlich zu entrichtende Wasserzins wird auf 50 % des höchstzulässigen Ansatzes gemäss Bundesgesetz über die Nutzbarmachung der Gewässer festgelegt. Die massgebende ...
+Änderung vom 12. August 1997
 
-II.
-Die Änderung tritt sofort in Kraft.
+Infolge Änderung vom 13. Dezember 1996 des Bundesgesetzes über die
+Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916 (WRG, SR
+721.80) wird die Konzession wie folgt angepasst:
+Artikel 6 Abs. 1:
+
+entfällt
+
+(Gemäss Art. 49 Abs. 4 WRG sind Kraftwerke bis zu 1 Megawatt Bruttoleistung ab 1. Mai 1997 von der Bezahlung eines Wasserzinses befreit.)
