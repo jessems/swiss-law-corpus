@@ -5,22 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1965/537_541_535"
 title: "Legge federale del 19 marzo 1965 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20010101-it-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20020601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Legge federale
 sulle prestazioni complementari all’assicurazione
-per la vecchiaia, i superstiti e l'invalidità
+per la vecchiaia, i superstiti e l’invalidità
 
 831.30
 
 (LPC)1
-del 19 marzo 1965 (Stato 28 novembre 2000)
+del 19 marzo 1965 (Stato 7 maggio 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 34quater capoverso 7 della Costituzione federale2 e l’articolo 11 capoverso 1 delle disposizioni transitorie della medesima;3
+visto l’articolo 34quater capoverso 7 della Costituzione federale2 e l’articolo 11
+capoverso 1 delle disposizioni transitorie della medesima;3
 visto il messaggio del Consiglio federale del 21 settembre 19644,5
 decreta:
 
@@ -34,38 +35,38 @@ Norma
 conformi alle esigenze della presente legge, accordano prestazioni complementari ai
 beneficiari di rendite dell’assicurazione per la vecchiaia e per i superstiti (AVS) e
 dell’assicurazione per l’invalidità (AI).6
-2 Se, oltre al Cantone, anche Comuni accordano siffatte prestazioni, queste sono pa-
+2 Se, oltre al Cantone, anche Comuni accordano siffatte prestazioni, queste sono
 
-rimente considerate nell'ambito della presente legge.
-3 Al Cantone di domicilio dell'assegnatario spetta la competenza di stabilire e versa-
+parimente considerate nell’ambito della presente legge.
+3 Al Cantone di domicilio dell’assegnatario spetta la competenza di stabilire e versa-
 
 re la prestazione complementare.7
 4 È riservata ai Cantoni la competenza di accordare prestazioni di assicurazione o
 
-d'aiuto oltre i limiti della presente legge e di stabilirne le particolari condizioni d'assegnazione. La riscossione di contributi dei datori di lavoro è vietata.8
+d’aiuto oltre i limiti della presente legge e di stabilirne le particolari condizioni d’assegnazione. La riscossione di contributi dei datori di lavoro è vietata.8
 
 RU 1965 535
 1
-Nuovo titolo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1987 (RU 1986
-699 702; FF 1985 180). Secondo la medesima disp. le sezioni A, B, C e D sono designate
-sezioni 1, 2, 3 e 4 e i titoli marginali sono trasformati in titoli mediani.
+Nuovo titolo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1987
+(RU 1986 699 702; FF 1985 180). Secondo la medesima disp. le sezioni A, B, C e D
+sono designate sezioni 1, 2, 3 e 4 e i titoli marginali sono trasformati in titoli mediani.
 2
-[CS 1 3; RU 1973 429]. A queste disposizioni corrispondono agli art. 112 cpv. 6 e 196 n.
-10 della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1973 429]. A queste disposizioni corrispondono ora gli art. 112 cpv. 6 e 196
+n. 10 della Cost. federale del 18 apr. 1999 (RS 101).
 3
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2687; FF 2000 205).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2687; FF 2000 205).
 4
 FF 1964 II 1786
 5
-Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell'AVS), in vigore
-dal 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
+Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell’AVS),
+in vigore dal 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 6
-Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2952 2959; FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 7
-Introdotto dal n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971 (RU 1971 32 36;
-FF 1970 I 149).
+Introdotto dal n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971
+(RU 1971 32 36; FF 1970 I 149).
 8
 Primitivo cpv. 3.
 
@@ -73,15 +74,15 @@ Primitivo cpv. 3.
 
 831.30
 
-Art. 29
-
 Prestazioni complementari all’AVS e AI
+
+Art. 29
 
 Diritto alle prestazioni complementari
 
 1 I cittadini svizzeri domiciliati e dimoranti abitualmente in Svizzera che adempiono
 
-una delle condizioni previste agli articoli 2a-2d devono beneficiare di prestazioni
+una delle condizioni previste agli articoli 2a–2d devono beneficiare di prestazioni
 complementari se le spese riconosciute dalla presente legge superano i redditi determinanti.
 2 Gli stranieri domiciliati e dimoranti abitualmente in Svizzera hanno diritto a pre-
 
@@ -101,9 +102,10 @@ Svizzera durante cinque anni; o
 
 c.
 
-se, in virtù di una convenzione di sicurezza sociale, hanno diritto a una rendita straordinaria dell’AVS o dell’AI. Finché le condizioni relative alla durata di dimora prevista alle lettere a e b non sono adempite, essi hanno diritto
-al massimo a una prestazione complementare pari all’importo minimo della
-rendita ordinaria completa corrispondente.
+se, in virtù di una convenzione di sicurezza sociale, hanno diritto a una rendita straordinaria dell’AVS o dell’AI. Finché le condizioni relative alla
+durata di dimora prevista alle lettere a e b non sono adempite, essi hanno
+diritto al massimo a una prestazione complementare pari all’importo minimo
+della rendita ordinaria completa corrispondente.
 
 3 Il diritto alla prestazione complementare non può essere subordinato a una deter-
 
@@ -112,8 +114,11 @@ Le persone a carico dell’aiuto sociale non possono essere escluse dal diritto 
 4 Le prestazioni complementari devono essere rifiutate durevolmente o temporaneamente se una rendita è stata negata sulla base dell’articolo 18 capoverso 1 della legge federale sull’assicurazione per la vecchiaia e per i superstiti10 (LAVS) o
 dell’articolo 7 della legge federale sull’assicurazione per l’invalidità11 (LAI).
 
-Art. 2a12 Persone anziane
-Hanno diritto alle prestazioni giusta l'articolo 2 le persone anziane che:
+Art. 2a12
+
+Persone anziane
+
+Hanno diritto alle prestazioni giusta l’articolo 2 le persone anziane che:
 
 9
 10
@@ -125,17 +130,18 @@ Hanno diritto alle prestazioni giusta l'articolo 2 le persone anziane che:
 
 a.
 
-ricevono una rendita di vecchiaia dell'AVS;
+ricevono una rendita di vecchiaia dell’AVS;
 
 b.
 
-non raggiungono la durata di contributo minimo prevista dall'articolo 29 capoverso 1 LAVS13, ma sono in età di pensionamento.
+non raggiungono la durata di contributo minimo prevista dall’articolo 29
+capoverso 1 LAVS13, ma sono in età di pensionamento.
 
-Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2952 2959; FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 RS 831.10
 RS 831.20
-Introdotto dal n. 4 dell'all. alla LF del 7 ott. 1994 (10a revisione dell'AVS), in vigore dal
+Introdotto dal n. 4 dell’all. alla LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
 RS 831.10
 
@@ -155,8 +161,8 @@ hanno diritto a una rendita vedovile o per orfani dell’AVS;
 
 b.
 
-avrebbero diritto ad una rendita vedovile o per orfani dell’AVS, se la persona
-deceduta avesse raggiunto la durata di contributo minimo richiesta dall’articolo 29 capoverso 1 LAVS15 .
+avrebbero diritto ad una rendita vedovile o per orfani dell’AVS, se la persona deceduta avesse raggiunto la durata di contributo minimo richiesta
+dall’articolo 29 capoverso 1 LAVS15.
 
 Art. 2c16
 
@@ -212,16 +218,16 @@ il rimborso delle spese di malattia e d’invalidità.
 Introdotto dal n. 4 dell’all. alla LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
 RS 831.10
-Introdotto dal n. 4 dell'all. alla LF del 7 ott. 1994 (10a revisione dell'AVS), in vigore dal
+Introdotto dal n. 4 dell’all. alla LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
 RS 831.10
 RS 831.20
-Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2952 2959; FF 1997 I 1085)
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085)
-Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2952 2959; FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 
 3
 
@@ -289,8 +295,8 @@ l’importo forfettario per le spese accessorie di un immobile occupato dal
 proprietario o dall’usufruttuario;
 
 Introdotto dal n. II 2 della LF del 24 giu. 1977 (9a revisione dell’AVS (RU 1978 391 419;
-FF 1976 III 1). Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen.
-1998 (RU 1997 2952 2959; FF 1997 I 1085)
+FF 1976 III 1). Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal
+1° gen. 1998 (RU 1997 2952 2959; FF 1997 I 1085)
 RS 831.10
 
 831.30
@@ -322,11 +328,15 @@ dell’AVS o dell’AI, almeno 7745 franchi e al massimo 8545 franchi.
 Per i due primi figli si prende in considerazione la totalità dell’importo
 determinante, per due altri figli due terzi ciascuno e per ogni altro figlio
 un terzo;
-b. la pigione di un appartamento e le relative spese accessorie. In caso di presentazione di un conguaglio per le spese accessorie, non si può tenere conto
+b.
+
+la pigione di un appartamento e le relative spese accessorie. In caso di presentazione di un conguaglio per le spese accessorie, non si può tenere conto
 né di un pagamento di arretrati né di una richiesta di restituzione.
+
 2 Per le persone che vivono durevolmente o per un lungo periodo in un istituto o in
 
-un ospedale (persone che vivono in un istituto), le spese riconosciute sono le seguenti:
+un ospedale (persone che vivono in un istituto), le spese riconosciute sono le
+seguenti:
 a.
 
 tassa giornaliera;
@@ -352,11 +362,13 @@ d. importo forfettario annuo per l’assicurazione obbligatoria delle cure medic
 26
 
 RS 832.10
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085). Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085). Vedi anche le disp. fin. di detta modificazione
+alla fine del presente testo.
 Attualmente questi importi sono stati fissati a 15 280 franchi al minimo e 16 880 franchi
-al massimo, 22 920 franchi al minimo e 25 320 franchi al massimo, 8050 franchi al minimo e 8850 franchi al massimo (art. 1 dell'O 01 del 18 sept. 2000 sull’adeguamento
-delle prestazioni complementari all’AVS/AI – RS 831.307).
+al massimo, 22 920 franchi al minimo e 25 320 franchi al massimo, 8050 franchi
+al minimo e 8850 franchi al massimo (art. 1 dell’O 01 del 18 sept. 2000
+sull’adeguamento delle prestazioni complementari all’AVS/AI – RS 831.307).
 
 5
 
@@ -378,9 +390,11 @@ Redditi determinanti
 
 a.
 
-le entrate in denaro o in natura provenienti dall’esercizio di un’attività lucrativa. Un importo di 1000 franchi per le persone sole e di 1500 franchi per
-i coniugi e le persone con figli che hanno o danno diritto a una rendita è dedotto dal reddito annuo proveniente dall’esercizio di un’attività lucrativa; il
-saldo è computato in ragione di due terzi. Per gli invalidi ai sensi
+le entrate in denaro o in natura provenienti dall’esercizio di un’attività
+lucrativa. Un importo di 1000 franchi per le persone sole e di 1500 franchi
+per i coniugi e le persone con figli che hanno o danno diritto a una rendita è
+dedotto dal reddito annuo proveniente dall’esercizio di un’attività lucrativa;
+il saldo è computato in ragione di due terzi. Per gli invalidi ai sensi
 dell’articolo 2c lettera d, il reddito dell’attività lucrativa è interamente computato;
 
 b.
@@ -391,10 +405,11 @@ c.
 
 un quindicesimo della sostanza netta oppure un decimo per i beneficiari di
 rendite di vecchiaia, nella misura in cui superi per persone sole 25 000 franchi, per coniugi 40 000 franchi e per orfani e figli che danno diritto a rendite
-per figli dell’AVS o dell’AI 15 000 franchi. Se l’immobile appartiene al beneficiario delle prestazioni complementari o a un’altra persona compresa nel
-calcolo della prestazione complementare e serve quale abitazione ad almeno
-una di queste persone, soltanto il valore dell’immobile eccedente 75 000
-franchi è preso in considerazione quale sostanza;
+per figli dell’AVS o dell’AI 15 000 franchi. Se l’immobile appartiene al
+beneficiario delle prestazioni complementari o a un’altra persona compresa
+nel calcolo della prestazione complementare e serve quale abitazione ad
+almeno una di queste persone, soltanto il valore dell’immobile eccedente
+75 000 franchi è preso in considerazione quale sostanza;
 
 d.
 
@@ -445,8 +460,8 @@ e.
 
 le borse di studio e altri aiuti finanziari all’istruzione.
 
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085)
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 RS 210
 
 831.30
@@ -494,22 +509,16 @@ borsati ogni anno in aggiunta alla prestazione complementare annua:
 Fr.
 
 a.
-
-persone sole, persone vedove, coniugi di
-persone che vivono in un istituto
-
-25 000
-
 b.
-
-coniugi
-
-50 000
-
 c.
 
+persone sole, persone vedove, coniugi di persone che vivono
+in un istituto
+coniugi
 orfani di padre e di madre
 
+25 000
+50 000
 10 000
 
 3 Per ogni persona che vive in un istituto si può rimborsare in più della prestazione
@@ -534,11 +543,11 @@ federale può aumentare in modo adeguato gli importi previsti negli articoli 3b 
 31
 32
 
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085)
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 RS 832.10
-Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2952 2959; FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 RS 831.10
 
 7
@@ -557,12 +566,17 @@ a.
 
 l’importo destinato alla copertura del fabbisogno vitale giusta l’articolo 3b
 capoverso 1 lettera a;
-b.34 l’importo delle spese di pigione giusta l’articolo 3b capoverso 1 lettera b fino a concorrenza, in un anno, di:
+
+b.34 l’importo delle spese di pigione giusta l’articolo 3b capoverso 1 lettera b
+fino a concorrenza, in un anno, di:
 1. 12 000 franchi per le persone sole,
 2. 13 800 franchi per i coniugi e le persone con figli che hanno o danno
 diritto a una rendita;
-c. l’importo lasciato a disposizione delle persone che vivono in un istituto per
+c.
+
+l’importo lasciato a disposizione delle persone che vivono in un istituto per
 le spese personali.
+
 2 Se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una
 
 carrozzella, l’importo massimo stabilito dai Cantoni è aumentato di 3600 franchi.
@@ -594,7 +608,7 @@ Organizzazione e procedura35
 1 I Cantoni designano gli organi incaricati di ricevere ed esaminare le domande, di
 
 determinare e pagare le prestazioni complementari. Essi possono affidare questi
-compiti alle casse cantonali di compensazione. Le autorità dell'assistenza sono
+compiti alle casse cantonali di compensazione. Le autorità dell’assistenza sono
 escluse. Le spese amministrative sono assunte dai Cantoni.
 
 33
@@ -604,12 +618,13 @@ escluse. Le spese amministrative sono assunte dai Cantoni.
 
 8
 
-Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2952 2959; FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 Attualmente questi importi sono stati fissati a 13 200 franchi al massimo e 15 000 al
-massimo (art. 2 dell'O 01 del 18 sept. 2000 sull’adeguamento delle prestazioni complementari all’AVS/AI – RS 831.307).
-Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971 (RU 1971 32
-36; FF 1970 I 149).
+massimo (art. 2 dell’O 01 del 18 sept. 2000 sull’adeguamento delle prestazioni
+complementari all’AVS/AI – RS 831.307).
+Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971
+(RU 1971 32 36; FF 1970 I 149).
 
 831.30
 
@@ -618,10 +633,9 @@ Legge federale
 2 I Cantoni disciplinano la procedura concernente la determinazione, il versamento e
 
 la restituzione delle prestazioni complementari. Informano adeguatamente i potenziali beneficiari.36
-3 La prestazione complementare è comunicata all'assegnatario mediante una deci-
+3 La prestazione complementare è comunicata all’assegnatario mediante una decisione scritta con indicazione dei rimedi giuridici e pagata, di regola, mensilmente
+per mezzo della posta. Il pagamento può essere effettuato insieme con la rendita dell’assicurazione per la vecchiaia e per i superstiti o dell’assicurazione per l’invalidità.
 
-sione scritta con indicazione dei rimedi giuridici e pagata, di regola, mensilmente
-per mezzo della posta. Il pagamento può essere effettuato insieme con la rendita dell'assicurazione per la vecchiaia e per i superstiti o dell'assicurazione per l'invalidità.
 Art. 7
 
 Contenzioso cantonale37
@@ -629,14 +643,16 @@ Contenzioso cantonale37
 1 Contro le decisioni concernenti le prestazioni complementari può essere interposto
 
 ricorso.
-2 I Cantoni designano un'autorità di ricorso indipendente dall'amministrazione e re-
+2 I Cantoni designano un’autorità di ricorso indipendente dall’amministrazione e
 
-golano la procedura. L'articolo 85 LAVS38 è applicabile per analogia.39
+regolano la procedura. L’articolo 85 LAVS38 è applicabile per analogia.39
 Art. 840
 
 Autorità federale di ricorso
 
-Contro i giudizi delle autorità di ricorso può essere interposto ricorso di diritto amministrativo al Tribunale federale delle assicurazioni, secondo la legge federale sull'organizzazione giudiziaria.41
+Contro i giudizi delle autorità di ricorso può essere interposto ricorso di diritto
+amministrativo al Tribunale federale delle assicurazioni, secondo la legge federale
+sull’organizzazione giudiziaria.41
 Art. 9
 
 Sussidi
@@ -644,7 +660,7 @@ Sussidi
 1 I sussidi che la Confederazione concede ai Cantoni per le spese derivanti dalle pre-
 
 stazioni complementari sono finanziati mediante le risorse generali, per quanto non
-possano essere prelevati dalla riserva prevista nell'articolo 111 LAVS42 .43
+possano essere prelevati dalla riserva prevista nell’articolo 111 LAVS42 .43
 2 I sussidi sono graduati secondo la capacità finanziaria dei Cantoni e coprono al
 minimo il 10 e al massimo il 35 per cento delle spese derivanti ai singoli Cantoni
 dalle prestazioni complementari.44
@@ -661,24 +677,25 @@ dalle prestazioni complementari.44
 
 44
 
-Abrogato dal n. I della LF del 9 ott. 1970 (RU 1971 32; FF 1970 I 149). Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952 2959; FF
-1997 I 1085)
-Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971 (RU 1971 32
-36; FF 1970 I 149).
+Abrogato dal n. I della LF del 9 ott. 1970 (RU 1971 32; FF 1970 I 149). Nuovo testo
+giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952 2959;
+FF 1997 I 1085)
+Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971
+(RU 1971 32 36; FF 1970 I 149).
 RS 831.10
-Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell'AVS), in vigore
+Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
 dal 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
-Nuovo testo giusta il n. III della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972
-2314; FF 1971 II 729).
+Nuovo testo giusta il n. III della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
+(RU 1972 2314; FF 1971 II 729).
 RS 173.110
-Nuovo testo giusta il n. III della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972
-2314; FF 1971 II 729).
-Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985
-2017 2018; FF 1981 III 677). Vedi anche la disp. fin. di detta modificazione alla fine del
-presente testo.
-Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985
-2017 2018; FF 1981 III 677). Vedi anche la disp. fin. di detta modificazione alla fine del
-presente testo.
+Nuovo testo giusta il n. III della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
+(RU 1972 2314; FF 1971 II 729).
+Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
+(RU 1985 2017 2018; FF 1981 III 677). Vedi anche la disp. fin. di detta modificazione
+alla fine del presente testo.
+Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
+(RU 1985 2017 2018; FF 1981 III 677). Vedi anche la disp. fin. di detta modificazione
+alla fine del presente testo.
 
 9
 
@@ -708,17 +725,18 @@ Sussidi
 
 1 Sono accordati annualmente:
 
-a.50 un sussidio massimo di 12 milioni di franchi alla Fondazione svizzera
-Pro Senectute;
-b.51 un sussidio massimo di 8 milioni di franchi all’Associazione svizzera
-Pro Infirmis;
+a.50 un sussidio massimo di 12 milioni di franchi alla Fondazione svizzera Pro
+Senectute;
+b.51 un sussidio massimo di 8 milioni di franchi all’Associazione svizzera Pro
+Infirmis;
 c.
 
-un sussidio massimo di 2 milioni di franchi alla Fondazione svizzera Pro Juventute.52 53
+un sussidio massimo di 2 milioni di franchi alla Fondazione svizzera Pro
+Juventute.52 53
 
-1bis Nel fissare le nuove rendite in conformità dell'articolo 33ter LAVS54 il Consiglio
+1bis Nel fissare le nuove rendite in conformità dell’articolo 33ter LAVS54 il Consiglio
+federale determina la proporzione dell’aumento di questi sussidi.55
 
-federale determina la proporzione dell'aumento di questi sussidi.55
 45
 46
 47
@@ -737,47 +755,49 @@ federale determina la proporzione dell'aumento di questi sussidi.55
 10
 
 Abrogato dal n. I della LF del 5 ott. 1984 (RU 1985 2017; FF 1981 III 677).
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085)
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 RS 172.021
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085)
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085)
 RS 831.10
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986 (RU 1986
-699 702; FF 1985 I 80). Vedi anche il cpv. 3 delle disp. fin. di detta modificazione alla
-fine del presente testo.
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986 (RU 1986
-699 702; FF 1985 I 80). Vedi anche il cpv. 3 delle disp. fin. di detta modificazione alla
-fine del presente testo.
+Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986
+(RU 1986 699 702; FF 1985 I 80). Vedi anche il cpv. 3 delle disp. fin. di detta
+modificazione alla fine del presente testo.
+Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986
+(RU 1986 699 702; FF 1985 I 80). Vedi anche il cpv. 3 delle disp. fin. di detta
+modificazione alla fine del presente testo.
 Ora: i sussidi previsti sono fissati a 16,5 milioni, 11,5 milioni e 2,7 milioni di franchi
-(art. 3 dell'O 93 del 31 ago. 1992 sull'adeguamento delle prestazioni complementari dell'AVS/AI – RS 831.305).
-Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell'AVS), in vigore
+(art. 3 dell’O 93 del 31 ago. 1992 sull’adeguamento delle prestazioni complementari
+dell’AVS/AI – RS 831.305).
+Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
 dal 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 RS 831.10
-Introdotto dal n. II 2 della LF del 24 giu. 1977 (9a revisione dell'AVS) (RU 1978 391;
-FF 1976 III 1). Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen.
-1987 (RU 1986 699 702; FF 1985 I 80).
+Introdotto dal n. II 2 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391;
+FF 1976 III 1). Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal
+1° gen. 1987 (RU 1986 699 702; FF 1985 I 80).
 
 831.30
 
 Legge federale
 
 2 I sussidi alle Fondazioni svizzere Pro Senectute e Pro Juventute sono prelevati
-
 dalle risorse finanziarie dell’assicurazione per la vecchiaia e i superstiti; il sussidio
-all'Associazione Pro Infirmis è prelevato dalle risorse finanziarie dell'assicurazione
-per l'invalidità.56
-3 Il Consiglio federale stabilisce l'importo dei sussidi annui. Esso emana disposizioni
+all’Associazione Pro Infirmis è prelevato dalle risorse finanziarie dell’assicurazione
+per l’invalidità.56
+3 Il Consiglio federale stabilisce l’importo dei sussidi annui. Esso emana disposi-
 
-sulla ripartizione dei sussidi fra gli organi centrali, cantonali o regionali delle istituzioni di utilità pubblica.
+zioni sulla ripartizione dei sussidi fra gli organi centrali, cantonali o regionali delle
+istituzioni di utilità pubblica.
 Art. 11
 
 Uso
 
-1 I sussidi sono impiegati per l'assegnazione di:
+1 I sussidi sono impiegati per l’assegnazione di:
 
 a.57 prestazioni uniche o periodiche a cittadini svizzeri bisognosi, che hanno
-domicilio e dimora abituale in Svizzera e sono anziani, vedovi, orfani o invalidi;
+domicilio e dimora abituale in Svizzera e sono anziani, vedovi, orfani o
+invalidi;
 b.58 prestazioni uniche o periodiche a stranieri, rifugiati e apolidi bisognosi, che
 hanno domicilio e dimora abituale in Svizzera, sono anziani, vedovi, orfani
 o invalidi e risiedono in Svizzera da cinque anni almeno;
@@ -786,12 +806,12 @@ c.
 per il finanziamento di prestazioni in natura o in servizi in favore di vecchi,
 superstiti e invalidi.
 
-2 Alle persone durevolmente a carico dell'aiuto sociale59 non possono essere assegnate prestazioni conformemente al capoverso 1 lettere a e b.
-3 Le istituzioni di utilità pubblica stabiliscono direttive sull'uso dei sussidi.
-4 Il Consiglio federale può emanare disposizioni completive sull'uso dei sussidi, pre-
+2 Alle persone durevolmente a carico dell’aiuto sociale59 non possono essere assegnate prestazioni conformemente al capoverso 1 lettere a e b.
+3 Le istituzioni di utilità pubblica stabiliscono direttive sull’uso dei sussidi.
+4 Il Consiglio federale può emanare disposizioni completive sull’uso dei sussidi, pre-
 
 vedere un ordinamento particolare, in casi rigorosi, a favore degli invalidi bisognosi
-che hanno beneficiato o probabilmente beneficieranno di una prestazione dell'assicurazione per l'invalidità nonchè delimitare il campo di attività delle singole istituzioni.60
+che hanno beneficiato o probabilmente beneficeranno di una prestazione dell’assicurazione per l’invalidità nonchè delimitare il campo di attività delle singole istituzioni.60
 
 3. Disposizioni comuni
 Art. 12
@@ -805,14 +825,16 @@ Le prestazioni nel senso della presente legge non possono essere cedute, nè cos
 59
 60
 
-Nuovo testo giusta il n. II della LF del 28 giu. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1589; FF 1974 I 21).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 7 ott. 1994 (10a revisione dell'AVS), in vigore dal 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 7 ott. 1994 (10a revisione dell'AVS), in vigore dal 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
+Nuovo testo giusta il n. II della LF del 28 giu. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1589; FF 1974 I 21).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 7 ott. 1994 (10a revisione dell’AVS),
+in vigore dal 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 7 ott. 1994 (10a revisione dell’AVS),
+in vigore dal 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
 Nuova espressione giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2952 2959; FF 1997 I 1085).
-Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971 (RU 1971 32
-36; FF 1970 I 149).
+Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971
+(RU 1971 32 36; FF 1970 I 149).
 
 11
 
@@ -836,10 +858,10 @@ Art. 14
 
 Vigilanza della Confederazione
 
-1 Il Consiglio federale vigila sull'applicazione della presente legge. Esso provvede al
+1 Il Consiglio federale vigila sull’applicazione della presente legge. Esso provvede al
 
-coordinamento dell'attività dei Cantoni e delle istituzioni di utilità pubblica e verifica l'uso dei sussidi accordati loro.
-2 I Cantoni e le istituzioni di utilità pubblica forniscono agli uffici designati dal Consiglio federale tutte le informazioni e sottopongono loro tutti gli atti, di cui i medesimi abbisognano nell'esercizio della loro funzione di vigilanza. Inoltre, essi presentano, ogni anno, al Consiglio federale un rapporto e un rendiconto e forniscono i
+coordinamento dell’attività dei Cantoni e delle istituzioni di utilità pubblica e verifica l’uso dei sussidi accordati loro.
+2 I Cantoni e le istituzioni di utilità pubblica forniscono agli uffici designati dal Consiglio federale tutte le informazioni e sottopongono loro tutti gli atti, di cui i medesimi abbisognano nell’esercizio della loro funzione di vigilanza. Inoltre, essi presentano, ogni anno, al Consiglio federale un rapporto e un rendiconto e forniscono i
 dati statistici richiesti.
 3 Il Consiglio federale può ridurre o sopprimere i sussidi, se essi non sono usati
 
@@ -850,12 +872,35 @@ Approvazione delle prescrizioni
 
 1 I Cantoni, che, in virtù della presente legge, pretendono sussidi alle prestazioni
 
-complementari, sottopongono le loro relative disposizioni all'approvazione della
+complementari, sottopongono le loro relative disposizioni all’approvazione della
 Confederazione64. La Confederazione può subordinare il pagamento di contributi
 alla condizione che singole disposizioni siano modificate o non siano applicate.
-2 Le direttive delle istituzioni di utilità pubblica devono essere approvate dall'Ufficio
+2 Le
 
-federale delle assicurazioni sociali e sono vincolanti per gli organi delle istituzioni.
+direttive delle istituzioni di utilità pubblica devono essere approvate
+dall’Ufficio federale delle assicurazioni sociali e sono vincolanti per gli organi delle
+istituzioni.
+
+61
+62
+63
+64
+
+12
+
+Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2952 2959; FF 1997 I 1085).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2687; FF 2000 2556).
+RS 831.10
+Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362 369: FF 1988 II 1149).
+
+831.30
+
+Legge federale
+
 Art. 16
 
 Disposizioni penali
@@ -865,71 +910,55 @@ Disposizioni penali
 ottiene da un Cantone o da una istituzione di utilità pubblica, per sé o per altri, una
 prestazione, nel senso della presente legge, che non gli spetta, chiunque, mediante
 indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene indebitamente un
-61
-62
-63
-64
-
-12
-
-Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2952
-2959; FF 1997 I 1085).
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2687; FF 2000 2556).
-RS 831.10
-Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l'approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369: FF 1988 II 1149).
-
-831.30
-
-Legge federale
-
 sussidio nel senso della presente legge, chiunque viola l’obbligo del segreto oppure,
 nell’applicazione della presente legge, abusa del suo ufficio, quale organo o funzionario, a danno di terzi o a suo vantaggio,
 è punito con la detenzione fino a sei mesi o con la multa fino a 20 000 franchi, in
 quanto non sia dato un crimine o un delitto del Codice penale svizzero65 cui è comminata una pena più grave. Le due pene possono essere cumulate.66
-2 Chiunque, violando l'obbligo incombentegli, intenzionalmente fornisce informa-
+2 Chiunque, violando l’obbligo incombentegli, intenzionalmente fornisce informazioni inesatte o rifiuta di dare informazioni, chiunque si oppone a un controllo ordinato dall’autorità competente o in qualsiasi modo lo impedisce, è punito con la
+multa fino a 5000 franchi, in quanto non sia data alcuna fattispecie descritta nel
+capoverso 1.67
+3 È applicabile l’articoli 90 LAVS68.
 
-zioni inesatte o rifiuta di dare informazioni, chiunque si oppone a un controllo ordinato dall'autorità competente o in qualsiasi modo lo impedisce, è punito con la multa
-fino a 5000 franchi, in quanto non sia data alcuna fattispecie descritta nel capoverso
-1.67
-3 È applicabile l'articoli 90 LAVS68.
-
-4. Disposizioni finali e transitorie
-Art. 1769
-Art. 18
-
-Modificazione della LAVS
-
-L'articolo 98 LAVS70 è abrogato.
-Art. 19
-
-Entrata in vigore ed esecuzione
-
-1 Il Consiglio federale stabilisce la data dell'entrata in vigore della presente legge.
-2 Il Consiglio federale è incaricato di eseguirla e, a tale scopo, emana le necessarie
-prescrizioni.
-
-Data dell'entrata in vigore: 1° gennaio 196671
+4.69 Relazione con il diritto europeo
+Art.16a70
+Per le persone designate nell’articolo 2 del regolamento n. 1408/7171 e in relazione
+con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
+a.
 
 65
 66
 67
 68
 69
+
 70
+
 71
 
+72
+
+l’Accordo del 21 giugno 199972 tra la Comunità europea ed i suoi Stati
+membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera
+
 RS 311.0
-Nuovo testo dell'ultimo comma giusta il n. III della LF del 30 giu. 1972, in vigore dal
+Nuovo testo dell’ultimo comma giusta il n. III della LF del 30 giu. 1972, in vigore dal
 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
-Nuovo testo dell'ultimo comma giusta il n. III della LF del 30 giu. 1972, in vigore dal
+Nuovo testo dell’ultimo comma giusta il n. III della LF del 30 giu. 1972, in vigore dal
 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
 RS 831.10
-Abrogato dal n. I della LF del 9 ott. 1970 (RU 1971 32: FF 1970 I 149).
-RS 831.10
-DCF del 24 giu. 1965 (RU 1965 544).
+Introdotta dal n. I 6 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
+Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+Nuovo testo giusta il n. I 5 della LF del 14 dic. 2001 relativa alle disposizioni concernenti
+la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva
+dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
+dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si spostano
+all’interno della Comunità (GU L 149 del 5 lug. 1971) (consolidato dal regolamento (CE)
+n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997); modificato l’ultima
+volta dal regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del
+12 feb. 1999).
+RS 0.142.112.681; FF 1999 5978
 
 13
 
@@ -937,28 +966,86 @@ DCF del 24 giu. 1965 (RU 1965 544).
 
 Prestazioni complementari all’AVS e AI
 
-Disposizione finale della modificazione del 5 ottobre 198472
-L'Assemblea federale può, con decreto federale di obbligatorietà generale non sottostante a referendum, stabilire contributi del 10 fino al 70 per cento nel caso in cui la
-soppressione del contributo cantonale al finanziamento dell'AVS, prevista nell'ambito della prima fase della nuova ripartizione dei compiti tra Confederazione e Cantoni, non sia attuata.
+circolazione delle persone, il suo allegato II e i regolamenti n. 1408/71 e
+n. 574/7273 nella loro versione aggiornata74;
+b.
 
-Disposizioni finali della modificazione del 4 ottobre 198573
+l’Accordo del 21 giugno 200175 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il suo allegato O, l’appendice 2 dell’allegato O e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata76.
+
+5.77 Disposizioni finali e transitorie
+Art. 1778
+Art. 18
+
+Modificazione della LAVS
+
+L’articolo 98 LAVS79 è abrogato.
+Art. 19
+
+Entrata in vigore ed esecuzione
+
+1 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
+2 Il Consiglio federale è incaricato di eseguirla e, a tale scopo, emana le necessarie
+prescrizioni.
+
+Data dell’entrata in vigore: 1° gennaio 196680
+
+73
+
+74
+
+75
+76
+77
+78
+79
+80
+
+14
+
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
+di applicazione del regolamento (CEE) n. 1408/71 (GU L 74 del 27 mar. 1972)
+(consolidato dal regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del
+30 gen. 1997); modificato l’ultima volta dal regolamento (CE) n. 307/1999 del Consiglio,
+dell’8 feb. 1999, GU L 38 del 12 feb. 1999. Fa tuttavia fede unicamente il testo
+pubblicato nella Gazzetta ufficiale delle CE.
+RS 0.831.109.268.1/.11
+La versione provvisoria e consolidata del testo dei regolamenti n. 1408/71 e n. 574/72,
+con le modifiche introdotte dal regolamento (CE) n. 307/1999 del Consiglio, è ottenibile
+presso l’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa tuttavia fede
+unicamente il testo pubblicato nella Gazzetta ufficiale delle CE.
+RS 0.632.31; FF 2001 4499
+RS 0.831.106.1/.11
+Originaria parte 4.
+Abrogato dal n. I della LF del 9 ott. 1970 (RU 1971 32: FF 1970 I 149).
+RS 831.10
+DCF del 24 giu. 1965 (RU 1965 544).
+
+Legge federale
+
+831.30
+
+Disposizione finale della modificazione del 5 ottobre 198481
+L’Assemblea federale può, con decreto federale di obbligatorietà generale non sottostante a referendum, stabilire contributi del 10 fino al 70 per cento nel caso in cui la
+soppressione del contributo cantonale al finanziamento dell’AVS, prevista nell’ambito della prima fase della nuova ripartizione dei compiti tra Confederazione e Cantoni, non sia attuata.
+
+Disposizioni finali della modificazione del 4 ottobre 198582
 1 Oltre alle necessarie disposizioni esecutive, i Cantoni possono emanare provviso-
 
 riamente, mediante ordinanza non sottostante a referendum, disposizioni legislative
-purché vi siano autorizzati dalla presente legge; queste ordinanze rimangono in vigore fino all'emanazione delle disposizioni legislative, ma in ogni caso non oltre un
-anno dall'entrata in vigore della presente legge.
-2 Nell'anno seguente l'entrata in vigore della presente legge una prestazione comple-
-
-mentare in corso non può essere ridotta in seguito alla modificazione dell'articolo 3
-capoversi 1, 2 e 4 e dell'articolo 4 capoverso 1 lettere a e b.
-3 I sussidi maggiorati di cui all'articolo 10 capoverso 1 lettere a e b valgono a decor-
+purché vi siano autorizzati dalla presente legge; queste ordinanze rimangono in
+vigore fino all’emanazione delle disposizioni legislative, ma in ogni caso non oltre
+un anno dall’entrata in vigore della presente legge.
+2 Nell’anno seguente l’entrata in vigore della presente legge una prestazione complementare in corso non può essere ridotta in seguito alla modificazione dell’articolo 3
+capoversi 1, 2 e 4 e dell’articolo 4 capoverso 1 lettere a e b.
+3 I sussidi maggiorati di cui all’articolo 10 capoverso 1 lettere a e b valgono a decor-
 
 rere dal 1986.
 
-Disposizioni finali della modificazione del 20 giugno 199774
+Disposizioni finali della modificazione del 20 giugno 199783
 a. Fabbisogno vitale
 Il Consiglio federale può adattare gli importi previsti all’articolo 3b capoverso 1
-lettera a ai valori applicabili in base al diritto vigente al momento dell’entrata in vigore della presente modifica.
+lettera a ai valori applicabili in base al diritto vigente al momento dell’entrata in
+vigore della presente modifica.
 b. Calcolo delle spese di locazione
 1 Per le persone che vivono a casa e che beneficiano già di prestazioni complemen-
 
@@ -968,22 +1055,21 @@ dalla data dell’entrata in vigore.
 2 I Cantoni possono stabilire che, per il calcolo delle spese di locazione riconosciute,
 l’articolo 3b capoverso 1 lettera b sia applicato a partire da una data ulteriore, ma al
 più tardi un anno dopo l’entrata in vigore della presente modifica.
-3 Fino al momento del calcolo delle spese di locazione ai sensi dell’articolo 3b capoverso 1 lettera b da parte del Cantone, le spese da computare a titolo di locazione
-comprendono:
-
-72
-73
-74
-
-14
+3 Fino al momento del calcolo delle spese di locazione ai sensi dell’articolo 3b
+capoverso 1 lettera b da parte del Cantone, le spese da computare a titolo di locazione comprendono:
+81
+82
+83
 
 RU 1985 2017; FF 1981 III 677
 RU 1986 699; FF 1985 I 80
 RU 1997 2952; FF 1997 I 1085
 
-Legge federale
+15
 
 831.30
+
+Prestazioni complementari all’AVS e AI
 
 a.
 
@@ -999,13 +1085,8 @@ del calcolo ai sensi del capoverso 3 gli importi massimi giusta l’articolo 5 c
 1 lettera b.
 c. Disposizioni cantonali
 Oltre alle necessarie disposizioni esecutive, i Cantoni possono emanare provvisoriamente disposizioni legislative mediante ordinanza non sottostante a referendum,
-purché vi siano autorizzati dalla presente legge; queste ordinanze rimangono in vigore fino all’emanazione delle disposizioni legislative, ma in ogni caso non oltre un
-anno dall’entrata in vigore della presente modifica.
-
-15
-
-831.30
+purché vi siano autorizzati dalla presente legge; queste ordinanze rimangono in
+vigore fino all’emanazione delle disposizioni legislative, ma in ogni caso non oltre
+un anno dall’entrata in vigore della presente modifica.
 
 16
-
-Prestazioni complementari all’AVS e AI
