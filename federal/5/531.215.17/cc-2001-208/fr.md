@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordonnance du 25 avril 2001 sur le stockage obligatoire de céréales, de céréales spéciales, ainsi que d'aliments riches en énergie et en protéines à l'affouragement (Ordonnance sur le stockage obligatoire de céréales)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20020101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le stockage obligatoire de céréales,
 de céréales spéciales, ainsi que d’aliments riches
 en énergie et en protéines destinés à l’affouragement
 (Ordonnance sur le stockage obligatoire de céréales)
-du 25 avril 2001 (Etat le 4 septembre 2001)
+du 25 avril 2001 (Etat le 22 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 52, 53, 55 et 57 de la loi du 8 octobre 1982
@@ -40,9 +40,9 @@ Régime du permis d’importation
 1 Quiconque veut importer des marchandises mentionnées à l’annexe 1 doit obtenir
 
 un permis d’importation général.
-2 Ce permis est octroyé par l’Office fiduciaire des détenteurs suisses de stocks obli-
+2 Ce permis est octroyé par la réservesuisse sur mandat de l’Office fédéral pour
 
-gatoires de céréales (OSSOC), sur mandat de l’Office fédéral pour l’approvisionnement économique du pays (OFAE).
+l’approvisionnement économique du pays (OFAE).2
 3 Peuvent être importées sans permis:
 
 a.
@@ -57,6 +57,9 @@ et le trafic frontalier.
 RO 2001 1451
 1
 RS 531
+2
+Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 
 1
 
@@ -74,13 +77,15 @@ contrat aux termes duquel l’importateur s’engage à constituer, à l’inté
 2 Des permis d’importation généraux sont octroyés aux importateurs qui sont libérés
 de l’obligation de conclure un contrat de stockage (art. 7) ou qui importent des marchandises non soumises à ce stockage (art. 9) si ceux-ci s’engagent, par écrit, à assumer les mêmes charges financières que celles qui résulteraient pour eux d’un contrat de stockage.
 
-Art. 4
+Art. 43
 
-Retrait du permis d’importation et refus de l’octroyer
+Retrait et refus de permis d’importation généraux
 
-L’OFAE peut, de son propre chef ou sur proposition de l’OSSOC, retirer ou refuser
-des permis d’importation généraux lorsque l’importateur enfreint ou ne remplit plus
-les obligations de stockage liées à l’octroi du permis d’importation ou les engagements liés à l’exemption de l’obligation de stockage.
+L’OFAE peut, de son propre chef ou sur proposition de la réservesuisse, retirer ou
+refuser des permis d’importation généraux à un importateur lorsque celui-ci enfreint
+ou ne remplit pas les conditions liées à l’octroi du permis d’importation général,
+qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation de
+constituer de telles réserves.
 
 Section 3
 
@@ -100,35 +105,38 @@ douanier suisse et pendant la durée du contrat, une réserve obligatoire pour l
 mais pas les enclaves douanières suisses.
 4 Les céréales visées par l’al. 1 et produites dans les zones douanières limitrophes
 
-(art. 58 de la loi du 1er octobre 1925 sur les douanes2), sont considérées comme des
+(art. 58 de la loi du 1er octobre 1925 sur les douanes4), sont considérées comme des
 marchandises suisses dans la mesure où elles sont mises en circulation en Suisse.
-Art. 6
+
+3
+4
+
+2
+
+Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+RS 631.0
+
+Stockage obligatoire de céréales
+
+Art. 65
+
+531.215.17
 
 Obligations de déclarer
 
 1 Le meunier qui met pour la première fois en circulation des céréales selon l’art. 5,
 
-al. 1, est tenu d’en informer immédiatement et spontanément l’OSSOC.
+al. 1, est tenu d’en informer immédiatement et spontanément la réservesuisse.
 2 Les meuniers soumis au stockage obligatoire doivent, selon les instructions de
 
-l’OFAE, déclarer périodiquement à l’OSSOC le genre et la quantité de marchandises
-mises en circulation.
+l’OFAE, déclarer périodiquement à la réservesuisse le genre et la quantité de marchandises mises en circulation.
+3 Pour sa part, la réservesuisse informe l’OFAE du contenu de ces déclarations,
+lorsqu’il s’agit de conclure un contrat de stockage, de le modifier ou de le résilier.
+4 En cas de litige, l’OFAE, en se fondant sur les déclarations de la réservesuisse,
 
-2
-
-2
-
-RS 631.0
-
-Stockage obligatoire de céréales
-
-531.215.17
-
-3 Pour sa part, l’OSSOC informe l’OFAE du contenu de ces déclarations, lorsqu’il
-s’agit de conclure un contrat de stockage, de le modifier ou de le résilier.
-4 En cas de litige, l’OFAE, en se fondant sur les déclarations de l’OSSOC, constate
-par voie de décision, à l’intention de la personne qui met la marchandise en circulation:
-
+constate par voie de décision, à l’intention de la personne qui met la marchandise en
+circulation:
 a.
 
 l’obligation de conclure un contrat de stockage pour les marchandises visées
@@ -164,6 +172,9 @@ Volume et qualité des réserves obligatoires
 
 Après avoir consulté les milieux économiques intéressés, le Département fédéral de
 l’économie (DFE) détermine:
+
+5
+
 a.
 
 les marchandises visées par l’annexe 1 qui doivent faire l’objet de réserves
@@ -173,7 +184,16 @@ b.
 
 le volume et la qualité des réserves obligatoires ainsi que les éléments permettant de calculer l’ampleur des réserves obligatoires de chaque propriétaire.
 
+Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+
+3
+
+531.215.17
+
 Art. 10
+
+Défense économique
 
 Déclarations périodiques
 
@@ -181,14 +201,7 @@ Le propriétaire de la réserve obligatoire est tenu, conformément aux instruct
 l’OFAE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires
 et stocks constitués sur une base volontaire) relatives aux marchandises visées par
 l’art. 1.
-
-3
-
-531.215.17
-
 Art. 11
-
-Défense économique
 
 Contrôles
 
@@ -196,8 +209,7 @@ Contrôles
 
 droit d’examiner et de contrôler les documents commerciaux, les divers locaux, les
 entrepôts, les silos et les moyens de transport dans chaque entreprise ou exploitation.
-2 L’OFAE peut charger l’OSSOC ou des tiers d’examiner les conditions régissant
-l’obligation de constituer des réserves et leur déléguer les pouvoirs y afférents.
+2 L’OFAE peut charger la réservesuisse ou des tiers d’examiner les conditions régissant l’obligation de constituer des réserves et leur déléguer les pouvoirs y afférents.6
 
 Section 5
 
@@ -217,37 +229,41 @@ Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de denrées fourragères ainsi que d’avoine, d’orge et de maïs pour la mouture3 est abrogée.
-Art. 14
+L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de denrées fourragères ainsi que d’avoine, d’orge et de maïs pour la mouture7 est abrogée.
+Art. 148
 
 Dispositions transitoires
 
-Le meunier doit déclarer spontanément à l’OSSOC les quantités de marchandises
-mises pour la première fois en circulation selon l’art. 5, al. 1, dans les trois années
-qui ont précédé l’entrée en vigueur de la présente ordonnance.
+Le meunier doit déclarer spontanément à la réservesuisse les quantités de marchandises mises pour la première fois en circulation selon l’art. 5, al. 1, dans les trois années qui ont précédé l’entrée en vigueur de la présente ordonnance.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2001.
 
-3
+6
+7
+8
 
 4
 
+Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 [RO 1983 994, 1987 2333, 1995 1805, 1996 3284, 1997 2496, 1999 314 art. 2 1707]
+Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 
 Stockage obligatoire de céréales
 
 531.215.17
 
-Annexe 14
+Annexe 19
 (art. 1, al. 1)
 
 Liste de marchandises
 1. Céréales
 Numéro du tarif
-douanier5
+douanier10
 
 Description de la marchandise
 
@@ -255,9 +271,9 @@ Description de la marchandise
 
 Froment (blé) et méteil:
 – froment (blé) dur, non dénaturé, importé dans les limites du contingent
-tarifaire (c. no 26)6
+tarifaire (c. no 26)11
 – autres, non dénaturé, importé dans les limites du contingent tarifaire
-(c. no 27)7
+(c. no 27)12
 Seigle, non dénaturé, importé dans les limites du contingent tarifaire (c. no 27)6
 Sorgho à grains, pour l’alimentation humaine, importé dans les limites
 du contingent tarifaire (c. no 27)6
@@ -290,7 +306,7 @@ Description de la marchandise
 1003.
 
 Orge, pour l’alimentation humaine:
-– importée dans les limites du contingent tarifaire (c. no 28)8
+– importée dans les limites du contingent tarifaire (c. no 28)13
 – autre
 Avoine, pour l’alimentation humaine:
 – importée dans les limites du contingent tarifaire (c. no 28)7
@@ -308,11 +324,11 @@ Maïs, pour l’alimentation humaine:
 9021
 9029
 
-4
-5
-6
-7
-8
+9
+10
+11
+12
+13
 
 Mise à jour selon le ch. 4 de l’annexe à l’O du 3 juillet 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2091).
@@ -385,7 +401,6 @@ Racines de manioc, d’arrow-root ou de salep, topinambours, patates douces et
 racines et tubercules similaires à haute teneur en fécule ou en inuline, frais,
 réfrigérés, congelés ou séchés, même débités en morceaux ou agglomérés sous
 forme de pellets; moelle de sagoutier:
-– racines de manioc pour l’alimentation des animaux
 
 0508. 0091
 0511.
@@ -418,8 +433,6 @@ forme de pellets; moelle de sagoutier:
 9091
 0714.
 
-1010
-
 6
 
 Stockage obligatoire de céréales
@@ -427,6 +440,7 @@ Stockage obligatoire de céréales
 Numéro du tarif
 douanier
 
+1010
 2010
 9010
 0802.
@@ -460,13 +474,12 @@ douanier
 1006.
 1020
 2020
-3020
-4020
 
 531.215.17
 
 Description de la marchandise
 
+– racines de manioc pour l’alimentation des animaux
 – patates douces pour l’alimentation des animaux
 – autres pour l’alimentation des animaux
 Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués:
@@ -517,27 +530,62 @@ Maïs, pour l’alimentation des animaux
 Riz:
 – riz en paille (riz paddy), pour l’alimentation des animaux
 – riz décortiqué (riz cargo ou riz brun), pour l’alimentation des animaux
-– riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation
-des animaux
-– riz en brisures, pour l’alimentation des animaux
 
 7
 
 531.215.17
 
-Défense économique
-
 Numéro du tarif
 douanier
 
-Description de la marchandise
-
+3020
+4020
 1007. 0030
 1008.
 1030
 2030
 3030
+9031
+9061
+1101.
+0012
+0031
+1102.
+1011
+1031
+2012
+2021
+3012
+3021
+9012
+9021
+9031
+1103.
+1112
+1192
+1320
+1912
+1922
+1932
+1993
+2012
+2022
+2092
+1104.
 
+1220
+1912
+1922
+
+8
+
+Défense économique
+
+Description de la marchandise
+
+– riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation
+des animaux
+– riz en brisures, pour l’alimentation des animaux
 Sorgho à grains, pour l’alimentation des animaux
 Sarrasin, millet et alpiste; autres céréales:
 – sarrasin, pour l’alimentation des animaux
@@ -589,51 +637,14 @@ céréales, entiers, aplatis, en flocons ou moulus:
 – – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation
 des animaux
 – – – d’orge, pour l’alimentation des animaux
-– – – d’autres céréales, pour l’alimentation des animaux
-– autres grains travaillés (mondés, perlés, tranchés ou concassés, p. ex.):
-– – d’avoine, pour l’alimentation des animaux
-
-9031
-9061
-1101.
-0012
-0031
-1102.
-1011
-1031
-2012
-2021
-3012
-3021
-9012
-9021
-9031
-1103.
-1112
-1192
-1320
-1912
-1922
-1932
-1993
-2012
-2022
-2092
-1104.
-
-1220
-1912
-1922
-1993
-2230
-
-8
 
 Stockage obligatoire de céréales
 
 Numéro du tarif
 douanier
 
+1993
+2230
 2320
 2912
 2923
@@ -669,14 +680,14 @@ douanier
 1912
 1992
 2020
-1201.
-0010
-0021
 
 531.215.17
 
 Description de la marchandise
 
+– – – d’autres céréales, pour l’alimentation des animaux
+– autres grains travaillés (mondés, perlés, tranchés ou concassés, p. ex.):
+– – d’avoine, pour l’alimentation des animaux
 – – de maïs, pour l’alimentation des animaux
 – – d’autres céréales:
 – – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation
@@ -726,59 +737,25 @@ Amidons et fécules; inuline:
 – – amidon du riz, pour l’alimentation des animaux
 – – autres, pour l’alimentation des animaux
 – inuline, pour l’alimentation des animaux
-Fèves de soja, même concassées:
-– pour l’alimentation des animaux, à des fins autres que la fabrication d’huile
-– pour la fabrication d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
 
 9
 
 531.215.17
 
+Défense économique
+
 Numéro du tarif
 douanier
 
-0023
-0024
-0026
-0027
-1202.
-1010
-1021
-1023
-1024
-1026
-1027
-2010
-2021
-2023
-2024
-2026
-2027
-1203.
-0010
-0021
-0023
-0024
-0026
-0027
-1204.
-0010
-0021
-0023
-0024
-0026
-0027
-1205.
-1010
-
-10
-
-Défense économique
-
 Description de la marchandise
 
+1201.
+
+Fèves de soja, même concassées:
+– pour l’alimentation des animaux, à des fins autres que la fabrication d’huile
+– pour la fabrication d’huile:
+– – pour l’alimentation des animaux
+– – pour la fabrication d’huile comestible:
 – – – par extraction
 – – – par pressage
 – – autres:
@@ -827,54 +804,60 @@ Graines de lin, même concassées:
 – – autres:
 – – – par extraction
 – – – par pressage
-Graines de navette ou de colza, même concassées:
-– graines de navette ou de colza à faible teneur en acide érucique
-– – graines de navette:
-– – – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – – pour la fabrication d’huile:
 
-Stockage obligatoire de céréales
-
-Numéro du tarif
-douanier
-
-1021
-1023
-1024
-1026
-1027
-1040
-1051
-1053
-1054
-1056
-1057
-9010
-9021
-9023
-9024
-9026
-9027
-9040
-9051
-9053
-9054
-9056
-9057
-1206.
 0010
 0021
 0023
 0024
 0026
 0027
-0040
+1202.
+1010
+1021
+1023
+1024
+1026
+1027
+2010
+2021
+2023
+2024
+2026
+2027
+1203.
+0010
+0021
+0023
+0024
+0026
+0027
+1204.
+0010
+0021
+0023
+0024
+0026
+0027
+
+10
+
+Stockage obligatoire de céréales
 
 531.215.17
 
+Numéro du tarif
+douanier
+
 Description de la marchandise
 
+1205.
+
+Graines de navette ou de colza, même concassées:
+– graines de navette ou de colza à faible teneur en acide érucique
+– – graines de navette:
+– – – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – – pour la fabrication d’huile:
 – – – – pour l’alimentation des animaux
 – – – – pour la fabrication d’huile comestible:
 – – – – – par extraction
@@ -924,13 +907,35 @@ d’huile
 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– décortiquées:
-– – pour l’alimentation des animaux, à des fins autre que la fabrication d’huile
-– – pour la fabrication d’huile:
+
+1010
+1021
+1023
+1024
+1026
+1027
+1040
+1051
+1053
+1054
+1056
+1057
+9010
+9021
+9023
+9024
+9026
+9027
+9040
+9051
+9053
+9054
+9056
+9057
+1206.
+0010
+0021
+0023
 
 11
 
@@ -939,6 +944,10 @@ d’huile
 Numéro du tarif
 douanier
 
+0024
+0026
+0027
+0040
 0041
 0053
 0054
@@ -967,9 +976,6 @@ douanier
 4021
 4023
 4024
-4026
-4027
-5010
 
 12
 
@@ -977,6 +983,13 @@ Défense économique
 
 Description de la marchandise
 
+– – – – par pressage
+– – – autres:
+– – – – par extraction
+– – – – par pressage
+– décortiquées:
+– – pour l’alimentation des animaux, à des fins autre que la fabrication d’huile
+– – pour la fabrication d’huile:
 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
@@ -1026,19 +1039,15 @@ d’huile
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
 – – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– graines de moutarde:
-– – pour l’alimentation des animaux, à des fins autres que la fabrication
-d’huile
-– – pour la fabrication d’huile:
 
 Stockage obligatoire de céréales
 
 Numéro du tarif
 douanier
 
+4026
+4027
+5010
 5021
 5023
 5024
@@ -1065,17 +1074,18 @@ douanier
 9991
 9993
 9994
-9995
-9996
-9997
-1208.
-1010
-9010
 
 531.215.17
 
 Description de la marchandise
 
+– – – autres:
+– – – – par extraction
+– – – – par pressage
+– graines de moutarde:
+– – pour l’alimentation des animaux, à des fins autres que la fabrication
+d’huile
+– – pour la fabrication d’huile:
 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
@@ -1125,6 +1135,53 @@ d’huile
 – – – – – pour l’alimentation des animaux
 – – – – – pour la fabrication d’huile comestible:
 – – – – – – par extraction
+
+13
+
+531.215.17
+
+Numéro du tarif
+douanier
+
+9995
+9996
+9997
+1208.
+1010
+9010
+1209.
+1010
+2911
+9911
+9991
+1212.
+
+1091
+2010
+9110
+9911
+9991
+1213. 0099
+1214.
+1010
+9019
+1404. 9010
+1501.
+0012
+0013
+0022
+0023
+1502.
+0011
+0012
+0019
+
+14
+
+Défense économique
+
+Description de la marchandise
+
 – – – – – – par pressage
 – – – – – autres:
 – – – – – – par extraction
@@ -1132,20 +1189,6 @@ d’huile
 Farines de graines ou de fruits oléagineux, autres que la farine de moutarde:
 – de fèves de soja, pour l’alimentation des animaux
 – autres, pour l’alimentation des animaux
-
-13
-
-531.215.17
-
-Défense économique
-
-Numéro du tarif
-douanier
-
-Description de la marchandise
-
-1209.
-
 Graines, fruits et spores à ensemencer:
 – – graines de betteraves à sucre, pour l’alimentation des animaux
 – – graines fourragères
@@ -1190,6 +1233,18 @@ du no 1503, pour l’alimentation des animaux:
 – autres:
 – – brutes
 – – autres
+
+Stockage obligatoire de céréales
+
+531.215.17
+
+Numéro du tarif
+douanier
+
+Description de la marchandise
+
+1503. 0010
+
 Stéarine solaire, huile de saindoux, oléo-stéarine, oléo-margarine et huile
 de suif, non émulsionnées, ni mélangées ni autrement préparées,
 pour l’alimentation des animaux
@@ -1199,80 +1254,6 @@ même raffinées, mais non chimiquement modifiées:
 des animaux
 – graisses et huiles de poissons et leurs fractions, autres que les huiles
 de foies, pour l’alimentation des animaux
-
-1010
-2911
-9911
-9991
-1212.
-
-1091
-2010
-9110
-9911
-9991
-1213. 0099
-1214.
-1010
-9019
-1404. 9010
-1501.
-0012
-0013
-0022
-0023
-1502.
-0011
-0012
-0019
-1503. 0010
-1504.
-1091
-2010
-
-14
-
-Stockage obligatoire de céréales
-
-Numéro du tarif
-douanier
-
-3010
-1505.
-0011
-0091
-1506.
-0011
-0012
-0019
-1507.
-1010
-9011
-9091
-1508.
-1010
-9011
-9091
-1509.
-1010
-9010
-1510. 0010
-
-1511.
-1010
-9011
-9091
-1512.
-1110
-1911
-1991
-2110
-2910
-
-531.215.17
-
-Description de la marchandise
-
 – graisses et huiles de mammifères marins et leurs fractions,
 pour l’alimentation des animaux
 Graisse de suint et substances grasses dérivées, y compris la lanoline:
@@ -1306,24 +1287,42 @@ Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives,
 même raffinées, mais non chimiquement modifiées et mélanges de ces huiles
 ou fractions avec des huiles ou fractions du no 1509, pour l’alimentation des
 animaux
-Huile de palme et ses fractions, même raffinées, mais non chimiquement modifiées:
+Huile de palme et ses fractions, même raffinées, mais non chimiquement
+modifiées:
 – huile brute, pour l’alimentation des animaux
 – autres:
 – – fractions ayant un point de fusion situé au-dessus de celui de l’huile
 de palme, pour l’alimentation des animaux
 – – autres, pour l’alimentation des animaux
-Huiles de tournesol, de carthame ou de coton et leurs fractions, même raffinées,
-mais non chimiquement modifiées:
-– huiles de tournesol ou de carthame et leurs fractions:
-– – huiles brutes, pour l’alimentation des animaux
-– – autres:
-– – – fractions ayant un point de fusion situé au-dessus de celui des huiles
-de tournesol ou de carthame, pour l’alimentation des animaux
-– – – autres, pour l’alimentation des animaux
-– huile de coton et ses fractions:
-– – huile brute, même dépourvue de gossipol, pour l’alimentation
-des animaux
-– – autres pour l’alimentation des animaux
+
+1504.
+1091
+2010
+3010
+1505.
+0011
+0091
+1506.
+0011
+0012
+0019
+1507.
+1010
+9011
+9091
+1508.
+1010
+9011
+9091
+1509.
+1010
+9010
+1510. 0010
+
+1511.
+1010
+9011
+9091
 
 15
 
@@ -1336,8 +1335,20 @@ douanier
 
 Description de la marchandise
 
-1513.
+1512.
 
+Huiles de tournesol, de carthame ou de coton et leurs fractions, même raffinées,
+mais non chimiquement modifiées:
+– huiles de tournesol ou de carthame et leurs fractions:
+– – huiles brutes, pour l’alimentation des animaux
+– – autres:
+– – – fractions ayant un point de fusion situé au-dessus de celui des huiles
+de tournesol ou de carthame, pour l’alimentation des animaux
+– – – autres, pour l’alimentation des animaux
+– huile de coton et ses fractions:
+– – huile brute, même dépourvue de gossipol, pour l’alimentation
+des animaux
+– – autres pour l’alimentation des animaux
 Huiles de coco (huile de coprah), de palmiste ou de babassu et leurs fractions,
 même raffinées, mais non chimiquement modifiées:
 – huile de coco (huile de coprah) et ses fractions:
@@ -1378,20 +1389,13 @@ fractions, fixes, même raffinées, mais non chimiquement modifiées:
 – – huile de germes de céréales, pour l’alimentation des animaux
 – – huile de jojoba et ses fractions, pour l’alimentation des animaux
 – – autres, pour l’alimentation des animaux
-Graisses et huiles animales ou végétales et leurs fractions, partiellement
-ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées,
-même raffinées, mais non autrement préparées
-– graisses et huiles animales et leurs fractions, pour l’alimentation
-des animaux
-– graisses et huiles végétales et leurs fractions, pour l’alimentation
-des animaux
-Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent
-chap., autres que les graisses et huiles alimentaires et leurs fractions
-du no 1516:
-– margarine, à l’exclusion de la margarine liquide, pour l’alimentation des
-animaux
-– autres, pour l’alimentation des animaux
 
+1110
+1911
+1991
+2110
+2910
+1513.
 1110
 1911
 1991
@@ -1416,13 +1420,6 @@ animaux
 9011
 9021
 9091
-1516.
-1010
-2010
-1517.
-
-1010
-9010
 
 16
 
@@ -1435,8 +1432,22 @@ douanier
 
 Description de la marchandise
 
-1518.
+1516.
 
+Graisses et huiles animales ou végétales et leurs fractions, partiellement
+ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées,
+même raffinées, mais non autrement préparées
+– graisses et huiles animales et leurs fractions, pour l’alimentation
+des animaux
+– graisses et huiles végétales et leurs fractions, pour l’alimentation
+des animaux
+Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
+animales ou végétales ou de fractions de différentes graisses ou huiles du
+présent chap., autres que les graisses et huiles alimentaires et leurs fractions
+du no 1516:
+– margarine, à l’exclusion de la margarine liquide, pour l’alimentation des
+animaux
+– autres, pour l’alimentation des animaux
 Graisses et huiles animales ou végétales et leurs fractions, cuites, oxydées,
 déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées
 chimiquement, à l’exclusion de celles du no 1516; mélanges ou préparations
@@ -1447,7 +1458,8 @@ ailleurs:
 des animaux
 – huile de soja époxydée, pour l’alimentation des animaux
 – autres, pour l’alimentation des animaux
-Autres sucres, y compris le lactose, le maltose, le glucose et le fructose (lévulose) chimiquement purs, à l’état solide; sirops de sucres sans addition
+Autres sucres, y compris le lactose, le maltose, le glucose et le fructose
+(lévulose) chimiquement purs, à l’état solide; sirops de sucres sans addition
 d’aromatisants ou de colorants; succédanés du miel, même mélangés de miel
 naturel; sucres et mélasses caramélisés:
 – glucose et sirop de glucose, ne contenant pas de fructose ou contenant
@@ -1473,6 +1485,42 @@ en feuilles et produits similaires, pains et autres produits de boulangerie
 ordinaire, sans addition de sucre ou d’autres édulcorants, de miel, d’œufs,
 de matières grasses, de fromage ou de fruits; non conditionnés pour la vente
 au détail; chapelure, pour l’alimentation des animaux
+
+1010
+2010
+1517.
+
+1010
+9010
+1518.
+
+0011
+0081
+0098
+1702.
+
+3021
+3033
+4011
+6022
+9011
+1703. 9091
+1802. 0010
+1905. 9021
+
+17
+
+531.215.17
+
+Défense économique
+
+Numéro du tarif
+douanier
+
+Description de la marchandise
+
+2102.
+
 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
 (à l’exclusion des vaccins du no 3002);
 – levures vivantes, autre levure de boulangerie (levure pressée),
@@ -1489,74 +1537,6 @@ de poissons ou de crustacés, de mollusques ou d’autres invertébrés aquatiqu
 impropres à l’alimentation humaine; cretons:
 – farines, poudres et agglomérés sous forme de pellets, de viandes ou d’abats,
 pour l’alimentation des animaux:
-
-0011
-0081
-0098
-1702.
-
-3021
-3033
-4011
-6022
-9011
-1703. 9091
-1802. 0010
-1905. 9021
-
-2102.
-1091
-2011
-2021
-2103. 3011
-2301.
-
-17
-
-531.215.17
-
-Numéro du tarif
-douanier
-
-1011
-1019
-2010
-2302.
-1010
-2011
-2019
-3021
-3022
-4021
-4022
-5010
-2303.
-
-1011
-1012
-1018
-2010
-3010
-2304. 0010
-2305. 0010
-2306.
-1010
-2010
-3010
-4110
-4910
-5010
-6010
-7010
-9010
-2308.
-
-18
-
-Défense économique
-
-Description de la marchandise
-
 – – cretons
 – – autres
 – farines, poudres et agglomérés sous forme de pellets, de poissons ou
@@ -1594,6 +1574,48 @@ Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme
 de pellets, de l’extraction de l’huile de soja, pour l’alimentation des animaux
 Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de
 pellets, de l’extraction de l’huile d’arachide, pour l’alimentation des animaux
+
+1091
+2011
+2021
+2103. 3011
+2301.
+
+1011
+1019
+2010
+2302.
+1010
+2011
+2019
+3021
+3022
+4021
+4022
+5010
+2303.
+
+1011
+1012
+1018
+2010
+3010
+2304. 0010
+2305. 0010
+
+18
+
+Stockage obligatoire de céréales
+
+531.215.17
+
+Numéro du tarif
+douanier
+
+Description de la marchandise
+
+2306.
+
 Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme
 de pellets, de l’extraction de graisses ou huiles végétales, autres que ceux des
 nos 2304 ou 2305:
@@ -1611,45 +1633,6 @@ Matières végétales et déchets végétaux, résidus et sous-produits végéta
 même agglomérés sous forme de pellets, des types utilisés pour l’alimentation
 des animaux, non dénommés ni compris ailleurs:
 – pour l’alimentation des animaux:
-
-Stockage obligatoire de céréales
-
-Numéro du tarif
-douanier
-
-0020
-0030
-0040
-0050
-0060
-2309.
-9011
-9041
-
-9081
-9082
-9089
-3505.
-1010
-2010
-3506. 9910
-3809. 1010
-
-3823.
-1110
-1210
-1910
-3824.
-
-1010
-9091
-3825.
-9010
-
-531.215.17
-
-Description de la marchandise
-
 – – glands de chêne et marrons d’Inde
 – – marcs de raisins, de pommes et de poires
 – – résidus de l’extraction de café ou de camomille
@@ -1682,6 +1665,49 @@ préparations pour le mordançage, p. ex.), des types utilisés dans l’industr
 textile, l’industrie du papier, l’industrie du cuir ou les industries similaires,
 à base de matières amylacées, non dénommés ni compris ailleurs,
 pour l’alimentation des animaux
+
+1010
+2010
+3010
+4110
+4910
+5010
+6010
+7010
+9010
+2308.
+
+0020
+0030
+0040
+0050
+0060
+2309.
+9011
+9041
+
+9081
+9082
+9089
+3505.
+1010
+2010
+3506. 9910
+3809. 1010
+
+19
+
+531.215.17
+
+Défense économique
+
+Numéro du tarif
+douanier
+
+Description de la marchandise
+
+3823.
+
 Acides gras monocarboxyliques industriels; huiles acides de raffinage;
 alcools gras industriels:
 – acides gras monocarboxyliques industriels; huiles acides de raffinage:
@@ -1701,11 +1727,21 @@ dénommés ni compris ailleurs; déchets municipaux; boues d’épuration; autre
 déchets mentionnés dans la note 6 du présent chapitre:
 – autres, pour l’alimentation des animaux
 
-19
+1110
+1210
+1910
+3824.
+
+1010
+9091
+3825.
+9010
+
+20
+
+Stockage obligatoire de céréales
 
 531.215.17
-
-Défense économique
 
 Annexe 2
 (art. 7)
@@ -1742,4 +1778,10 @@ Est libérée de l’obligation de conclure un contrat de stockage obligatoire t
 Est libérée de l’obligation de conclure un contrat de stockage obligatoire toute personne qui, en qualité d’importateur et par année civile, importe moins de 2000 t
 d’aliments riches en énergie et en protéines selon l’annexe 1, ch. 3.
 
-20
+21
+
+531.215.17
+
+22
+
+Défense économique

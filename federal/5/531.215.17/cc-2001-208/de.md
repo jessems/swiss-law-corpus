@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Verordnung vom 25. April 2001 über die Pflichtlagerhaltung von Getreide, Spezialgetreide sowie von Energie- und Proteinträgern zu Futterzwecken (Getreidepflichtlagerverordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20020101-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Proteinträgern zu Futterzwecken
 531.215.17
 
 (Getreidepflichtlagerverordnung)
-vom 25. April 2001 (Stand am 4. September 2001)
+vom 25. April 2001 (Stand am 22. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 52, 53, 55 und 57 des Landesversorgungsgesetzes
@@ -37,10 +37,9 @@ Einfuhrbewilligungspflicht
 1 Wer die im Anhang 1 aufgeführten Waren einführen will, bedarf dazu einer Gene-
 
 raleinfuhrbewilligung (GEB).
-2 Die GEB wird von der Treuhandstelle der Schweizerischen Getreidepflichtlager-
+2 Die GEB wird von der réservesuisse im Auftrag des Bundesamtes für wirtschaftli-
 
-halter (TSG) im Auftrag des Bundesamtes für wirtschaftliche Landesversorgung
-(BWL) erteilt.
+che Landesversorgung (BWL) erteilt.2
 3 Ohne GEB können eingeführt werden:
 
 a.
@@ -51,7 +50,19 @@ b.
 
 im Reisenden- und Grenzverkehr Waren des privaten Bedarfs.
 
+AS 2001 1451
+1
+SR 531
+2
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
+
+1
+
+531.215.17
+
 Art. 3
+
+Wirtschaftliche Verteidigung
 
 Bedingungen für die Bewilligungserteilung
 
@@ -59,28 +70,18 @@ Bedingungen für die Bewilligungserteilung
 
 pflichten, innerhalb des schweizerischen Zollgebietes während der Vertragsdauer
 ein Pflichtlager an diesen Waren zu halten.
-AS 2001 1451
-1
-SR 531
-
-1
-
-531.215.17
-
-Wirtschaftliche Verteidigung
-
 2 Importeuren, die vom Abschluss eines obligatorischen Pflichtlagervertrags befreit
 sind (Art. 7) oder Waren einführen, die nicht an Pflichtlager gelegt werden müssen
 (Art. 9), wird eine GEB erteilt, wenn sie sich schriftlich verpflichten, die gleichen
 finanziellen Leistungen zu erbringen, wie sie sich aus einem entsprechenden Pflichtlagervertrag ergeben würden.
 
-Art. 4
+Art. 43
 
 Entzug und Verweigerung von Einfuhrbewilligungen
 
-Das BWL kann von sich aus oder auf Antrag der TSG einem Importeur die GEB
-entziehen oder verweigern, wenn er die an die GEB geknüpften Bedingungen im
-Zusammenhang mit der Pflichtlagerhaltung oder Verpflichtungen im Zusammenhang mit der Befreiung von der Lagerhaltungspflicht verletzt oder nicht mehr erfüllt.
+Das BWL kann von sich aus oder auf Antrag der réservesuisse einem Importeur die
+GEB entziehen oder verweigern, wenn er die an die GEB geknüpften Bedingungen
+im Zusammenhang mit der Pflichtlagerhaltung oder Verpflichtung im Zusammenhang mit der Befreiung von der Lagerhaltungspflicht verletzt oder nicht mehr erfüllt.
 
 3. Abschnitt: Erstes Inverkehrbringen von Getreide
 Art. 5
@@ -89,40 +90,45 @@ Grundsatz
 
 1 Der Müller, der im Inland produziertes oder importiertes Getreide nach Anhang 1
 
-Ziffer 1 in mechanisch verändertem oder gepufftem Zustand zum ersten Mal im Inland in Verkehr bringt (erstes Inverkehrbringen), ist verpflichtet, mit dem BWL einen obligatorischen Pflichtlagervertrag abzuschliessen (Art. 8 Abs. 5 LVG).
+Ziffer 1 in mechanisch verändertem oder gepufftem Zustand zum ersten Mal im Inland in Verkehr bringt (erstes Inverkehrbringen), ist verpflichtet, mit dem BWL
+einen obligatorischen Pflichtlagervertrag abzuschliessen (Art. 8 Abs. 5 LVG).
 2 Der Lagerpflichtige hat während der Vertragsdauer innerhalb des schweizerischen
 Zollgebietes ein Pflichtlager an Waren nach Absatz 1 zu halten.
 3 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete,
 nicht jedoch die Zollausschlussgebiete.
-4 Getreide nach Absatz 1, das in den zollrechtlichen Wirtschaftszonen (Art. 58 Zollgesetz vom 1. Okt. 19252) produziert wurde, ist den inländischen Waren gleichgestellt, sofern es im Inland in Verkehr gebracht wird.
+4 Getreide nach Absatz 1, das in den zollrechtlichen Wirtschaftszonen (Art. 58 Zollgesetz vom 1. Okt. 19254) produziert wurde, ist den inländischen Waren gleichgestellt, sofern es im Inland in Verkehr gebracht wird.
 
-Art. 6
+Art. 65
 
 Meldepflichten
 
 1 Der Müller, der Waren nach Artikel 5 Absatz 1 zum ersten Mal in Verkehr bringt,
 
-muss der TSG unverzüglich und unaufgefordert davon Kenntnis geben.
-2 Müller, die zur Pflichtlagerhaltung verpflichtet sind, haben der TSG nach den
+muss der réservesuisse unverzüglich und unaufgefordert davon Kenntnis geben.
 
-Weisungen des BWL periodisch über Art und Menge der in Verkehr gebrachten
-Waren Meldung zu erstatten.
-3 Die TSG gibt ihrerseits dem BWL im Hinblick auf den Abschluss, die Änderung
-
-oder die Aufhebung eines Pflichtlagervertrags vom Inhalt dieser Meldungen Kenntnis.
-4 Das BWL stellt in strittigen Fällen gestützt auf die Meldungen der TSG gegenüber
-dem Inverkehrbringer durch Verfügung fest:
+3
+4
+5
 
 2
 
-2
-
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 SR 631.0
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 
 Getreidepflichtlagerverordnung
 
 531.215.17
 
+2 Müller, die zur Pflichtlagerhaltung verpflichtet sind, haben der réservesuisse nach
+
+den Weisungen des BWL periodisch über Art und Menge der in Verkehr gebrachten
+Waren Meldung zu erstatten.
+3 Die réservesuisse gibt ihrerseits dem BWL im Hinblick auf den Abschluss, die
+Änderung oder die Aufhebung eines Pflichtlagervertrags vom Inhalt dieser Meldungen Kenntnis.
+4 Das BWL stellt in strittigen Fällen gestützt auf die Meldungen der réservesuisse
+
+gegenüber dem Inverkehrbringer durch Verfügung fest:
 a.
 
 die Pflicht zum Abschluss eines Pflichtlagervertrags über Waren nach Artikel 1;
@@ -167,7 +173,14 @@ Art. 10
 Periodische Meldungen
 
 Der Pflichtlagerhalter muss periodisch nach den Weisungen des BWL seine gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den im Anhang 1 aufgeführten Waren melden.
+
+3
+
+531.215.17
+
 Art. 11
+
+Wirtschaftliche Verteidigung
 
 Kontrollen
 
@@ -177,13 +190,7 @@ unterlagen von Firmen und Betrieben nehmen und deren Geschäftsräumlichkeiten,
 Plätze, Lagerräume, Silos und Transportmittel überprüfen und kontrollieren.
 2 Es kann die Überprüfung der Voraussetzungen der Lagerpflicht sowie die damit
 
-verbundenen Befugnisse der TSG oder Dritten übertragen.
-
-3
-
-531.215.17
-
-Wirtschaftliche Verteidigung
+verbundenen Befugnisse der réservesuisse oder Dritten übertragen.6
 
 5. Abschnitt: Schlussbestimmungen
 Art. 12
@@ -198,45 +205,49 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Juli 19833 über die Pflichtlagerhaltung von Futtermitteln,
+Die Verordnung vom 6. Juli 19837 über die Pflichtlagerhaltung von Futtermitteln,
 Mahlhafer, Mahlgerste und Essmais wird aufgehoben.
-Art. 14
+Art. 148
 
 Übergangsbestimmungen
 
-Der Müller hat unaufgefordert der TSG die Mengen an Waren nach Artikel 5 Absatz 1 zu melden, die innerhalb von drei Jahren vor Inkrafttreten dieser Verordnung
-zum ersten Mal in Verkehr gebracht wurden.
+Der Müller hat unaufgefordert der réservesuisse die Mengen an Waren nach Artikel 5 Absatz 1 zu melden, die innerhalb von drei Jahren vor Inkrafttreten dieser
+Verordnung zum ersten Mal in Verkehr gebracht wurden.
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2001 in Kraft.
 
-3
+6
+7
+8
 
 4
 
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 [AS 1983 994, 1987 2333, 1995 1805, 1996 3284, 1997 2496, 1999 314 Art. 2 1707]
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 
 Getreidepflichtlagerverordnung
 
 531.215.17
 
-Anhang 14
+Anhang 19
 (Art. 1 Abs. 1)
 
 Warenliste
 1. Getreide
-Zolltarif-Nr.5
+Zolltarif-Nr.10
 
 Warenbezeichnung
 
 1001.
 
 Weizen und Mengkorn:
-– Hartweizen, nicht denaturiert, innerhalb des Zollkontingents (K-Nr.26)6
+– Hartweizen, nicht denaturiert, innerhalb des Zollkontingents (K-Nr.26)11
 eingeführt
-– andere, nicht denaturiert, innerhalb des Zollkontingents (K-Nr.27)7 eingeführt
+– andere, nicht denaturiert, innerhalb des Zollkontingents (K-Nr.27)12 eingeführt
 Roggen, nicht denaturiert, innerhalb des Zollkontingents (K-Nr.27)6 eingeführt
 Körnersorghum, zur menschlichen Ernährung, innerhalb des Zollkontingents
 (K-Nr.27)6 eingeführt
@@ -259,14 +270,14 @@ Buchweizen, Hirse, Triticale und anderes Getreide:
 9051
 
 2. Spezialgetreide
-Zolltarif-Nr.8
+Zolltarif-Nr.13
 
 Warenbezeichnung
 
 1003.
 
 Gerste, zur menschlichen Ernährung:
-– innerhalb des Zollkontingents (K-Nr. 28)9 eingeführt
+– innerhalb des Zollkontingents (K-Nr. 28)14 eingeführt
 – andere
 Hafer, zur menschlichen Ernährung:
 – innerhalb des Zollkontingents (K-Nr. 28)8 eingeführt
@@ -284,12 +295,12 @@ Mais, zur menschlichen Ernährung:
 9021
 9029
 
-4
-5
-6
-7
-8
 9
+10
+11
+12
+13
+14
 
 Bereinigt gemäss Anhang Ziff. 4 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2091).
@@ -306,7 +317,7 @@ K-Nr. 28 Kontingent für Spezialgetreide max. 70’000 t/Jahr
 Wirtschaftliche Verteidigung
 
 3. Energie- und Proteinträger
-Zolltarif-Nr.10
+Zolltarif-Nr.15
 
 Warenbezeichnung
 
@@ -389,7 +400,7 @@ minor):
 9011
 9091
 
-10
+15
 
 6
 
