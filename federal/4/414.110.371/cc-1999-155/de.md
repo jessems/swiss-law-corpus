@@ -4,8 +4,8 @@ sr: "414.110.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/155"
 title: "Verordnung des ETH-Rates vom 14. Mai 1998 über die Organisation der Eidgenössischen Technischen Hochschule Zürich (Organisationsverordnung ETHZ)"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20011001-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -63,10 +63,9 @@ d.
 dem Vizepräsidenten oder der Vizepräsidentin für Planung und Logistik.
 
 AS 1999 1178
+1
 [AS 1993 820, 1997 2495, 1999 704 Ziff. II 10 1167 Anhang Ziff. 3]. Siehe heute die V
 vom 6. Dez. 1999 (SR 414.110.3).
-
-1
 
 1
 
@@ -110,10 +109,9 @@ e.
 wählt die Prorektoren und Prorektorinnen und die Delegierten auf Antrag
 des vorgesetzten Schulleitungsmitgliedes;
 
-f.
+f.2
 
-wählt die Beamten und Beamtinnen und ernennt die Angestellten bis Klasse
-31.
+trifft die Arbeitgeberentscheide für das Personal der ETHZ.
 
 3 Sie arbeitet mit den Mitwirkungsgremien zusammen und führt insbesondere mit
 
@@ -131,15 +129,21 @@ verantwortlich. Er oder sie führt den Vorsitz in der Schulleitung und koordinie
 2 Er oder sie teilt den Schulleitungsmitgliedern die Mittel, die im Rahmen des Voranschlages eingestellt worden sind, den Aufgaben entsprechend zu und legt ihre Finanzkompetenzen im Einzelnen fest.
 3 Er oder sie bereitet die erstmalige Wahl von Professoren und Professorinnen vor
 und stattet diese mit entsprechenden Mitteln aus. Wird eine Wahlvorbereitungskommission eingesetzt, so gehören ihr in der Regel auch Assistierende und Studierende des betroffenen Departementes an.
-4 Er oder sie bereitet die Wiederwahl von Professoren und Professorinnen sowie die
-Wahl von ausserordentlichen zu ordentlichen Professoren und Professorinnen vor.
 
 2
+
+2
+
+Fassung gemäss Art. 65 Ziff. 1 der Personalverordnung ETH-Bereich
+vom 15. März 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.113).
 
 Organisationsverordnung ETHZ
 
 414.110.371
 
+4 Er oder sie bereitet die Wiederwahl von Professoren und Professorinnen sowie die
+
+Wahl von ausserordentlichen zu ordentlichen Professoren und Professorinnen vor.
 5 Dem Präsidenten oder der Präsidentin sind die übrigen Schulleitungsmitglieder
 unterstellt.
 
@@ -212,7 +216,7 @@ Begriff und Aufgaben
 
 stitute oder Laboratorien, Professuren und departementseigene Einrichtungen.
 2 Das Departement bildet die organisatorische Zusammenfassung der in einem bestimmten Wissenschaftsbereich tätigen Hochschulangehörigen nach den Art. 2–6
-sowie 8 der ETH-Verordnung vom 13. Januar 19932 und stellt den Unterricht, die
+sowie 8 der ETH-Verordnung vom 13. Januar 19933 und stellt den Unterricht, die
 Forschung und die Dienstleistung im entsprechenden Bereich sicher.
 3 Es
 
@@ -238,10 +242,10 @@ c.
 
 Departement Maschinenbau und Verfahrenstechnik;
 
-d.3 Departement Informationstechnologie und Elektrotechnik;
+d.4 Departement Informationstechnologie und Elektrotechnik;
 
-2
 3
+4
 
 4
 
@@ -333,7 +337,7 @@ Art. 14
 Organisation
 
 Das Departement wird von einem Organ geleitet, das sich wie folgt aus Angehörigen
-der vier Hochschulgruppen (Art. 13 Abs. 1 des ETH-Gesetzes vom 4. Okt. 19914)
+der vier Hochschulgruppen (Art. 13 Abs. 1 des ETH-Gesetzes vom 4. Okt. 19915)
 zusammensetzt:
 a.
 
@@ -356,7 +360,7 @@ der Departemente
 Zur ETHZ gehören das Collegium Helveticum und das Centro Svizzero di Calcolo
 Scientifico in Manno.
 
-4
+5
 
 SR 414.110
 
@@ -453,7 +457,7 @@ des Diplomstudiengangs Pharmazie
 
 1 Die schweizerischen Studierenden des Diplomstudiengangs Pharmazie absolvieren
 
-die Prüfungen nach der Allgemeinen Medizinalprüfungsverordnung vom 19. November 19805 und der Verordnung vom 16. April 19806 über die Apothekerprüfungen. Sie erwerben das Eidgenössische Apothekerdiplom.
+die Prüfungen nach der Allgemeinen Medizinalprüfungsverordnung vom 19. November 19806 und der Verordnung vom 16. April 19807 über die Apothekerprüfungen. Sie erwerben das Eidgenössische Apothekerdiplom.
 2 Absatz 1 gilt auch für ausländische Studierende, welche die Voraussetzungen von
 
 Artikel 16 der Allgemeinen Medizinalprüfungsverordnung erfüllen.
@@ -482,8 +486,8 @@ Doktor der technischen Wissenschaften oder Doktorin der technischen Wissenschaft
 
 b.
 
-Doktor der Naturwissenschaften oder Doktorin der Naturwissenschaften
-(Dr. sc. nat.);
+Doktor der Naturwissenschaften oder Doktorin der Naturwissenschaften (Dr.
+sc. nat.);
 
 c.
 
@@ -503,8 +507,8 @@ Diplome, Zertifikate und Bescheinigungen im Nachdiplomstudium
 mächtigen den Inhaber oder die Inhaberin zur Führung des damit verliehenen Titels.
 2 An der ETHZ werden Zertifikate der Nachdiplomstudiengänge ausgestellt.
 
-5
 6
+7
 
 SR 811.112.1
 SR 811.112.5
@@ -533,7 +537,7 @@ Arbeit und Gesundheit
 
 Dipl. NDS ETHZ/Universität Lausanne in Arbeit
 und Gesundheit
-Dipl. NDS ETHZ in Architektur7
+Dipl. NDS ETHZ in Architektur8
 Dipl. NDS ETHZ in Betriebswissenschaften
 Dipl. NDS ETHZ in Entwicklungszusammenarbeit
 Dipl. NDS ETHZ für Geistiges Eigentum
@@ -568,19 +572,19 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-1 Die Organisationsverordnung ETHZ vom 14. September 19948 wird unter Vorbe-
+1 Die Organisationsverordnung ETHZ vom 14. September 19949 wird unter Vorbe-
 
 halt von Absatz 2 auf den 1. Oktober 1998 aufgehoben.
 
-7
-
 8
+
+9
 
 8
 
 Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Juli 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2473). Sie gilt für Studierende, die ihr Nachdiplomstudium nach dem 1. Okt.
-1999 aufnehmen (Ziff. II der genannten V).
+(AS 1999 2473). Sie gilt für Studierende, die ihr Nachdiplomstudium nach dem
+1. Okt. 1999 aufnehmen (Ziff. II der genannten V).
 [AS 1994 2069 2623]
 
 Organisationsverordnung ETHZ
@@ -597,9 +601,10 @@ Art. 25
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Oktober 1998 in Kraft.
-2 Am 1. Oktober 1999 treten in Kraft: die Artikel 2 Absatz 1, 4 Absätze 2 Buchstabe
+2 Am 1. Oktober 1999 treten in Kraft: die Artikel 2 Absatz 1, 4 Absätze 2 Buch-
 
-d und 4, 5 Absatz 2, 6 Absatz 2, 7 Absatz 2, 9–14, 16 Absatz 4, 20 Absatz 2, 21 Absätze 3 zweiter Satz und 4 sowie 23 Absatz 1.
+stabe d und 4, 5 Absatz 2, 6 Absatz 2, 7 Absatz 2, 9–14, 16 Absatz 4, 20 Absatz 2,
+21 Absätze 3 zweiter Satz und 4 sowie 23 Absatz 1.
 
 9
 
