@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2004-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040610-it-pdf-a.pdf"
+version: "2004-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 8 giugno 2004)
+del 2 ottobre 2000 (Stato 7 settembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),3
@@ -278,13 +278,11 @@ che figurano nell’elenco sono citate a prescindere dal loro statuto politico o
 6
 
 Nuovo testo giusta il n. II dell’O del DFE del 31 mar. 2004 (RU 2004 1721).
-L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo dell’all.
-2 nella sua ultima versione aggiornata, e le modifiche successive, possono essere ottenuti
-presso il Segretariato di Stato dell’economia (Seco), Settore Politica dei controlli
-all’esportazione, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche possono
+L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU (vedi anche RU 2004
+2761 4095). Il testo completo dell’all. 2 nella sua ultima versione aggiornata, e le modifiche successive, possono essere ottenuti presso il Segretariato di Stato dell’economia (Seco), Settore Politica dei controlli all’esportazione, Effingerstrasse 27, 3003 Berna. L’all. 2
+e le sue modifiche possono
 essere consultati anche all’indirizzo Internet; http://www.seco.admin.ch, accessibile
-tramite: Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera (vedi
-anche RU 2004 2761).
+tramite: Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
