@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/163"
 title: "Verordnung vom 7. Dezember 1998 über die Kontingentierung der Milchproduktion (Milchkontingentierungsverordnung, MKV)"
 short: "MKV"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20030501-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Kontingentierung der Milchproduktion
 (Milchkontingentierungsverordnung, MKV)
-vom 7. Dezember 1998 (Stand am 27. Mai 2003)
+vom 7. Dezember 1998 (Stand am 13. Januar 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 1, 31 Absätze 1 und 4, 32 Absätze 1 und 2,
@@ -66,22 +66,24 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
 Landwirtschaft
 
 2 Die Kontingente werden angepasst, wenn die Kontingentsübernehmerin oder der
-Kontingentsübernehmer:
 
+Kontingentsübernehmer:
 a.
 
 einen Betrieb bewirtschaftet und den ökologischen Leistungsnachweis nach
 Artikel 16 der Direktzahlungsverordnung vom 7. Dezember 19984 erbringt;
 oder
 
-b.
-
-einen Sömmerungsbetrieb bewirtschaftet und die Voraussetzungen nach
-Artikel 6 der Sömmerungsbeitragsverordnung vom 7. Dezember 19985 erfüllt.
-
+b.5 einen Sömmerungsbetrieb bewirtschaftet und die Voraussetzungen nach
+Artikel 10 der Sömmerungsbeitragsverordnung vom 29. März 20006 erfüllt.
 3 Es können nur Kontingente übertragen werden, die in den vorangegangenen drei
 
 Jahren nicht stillgelegt waren.
+3bis Kontingente
+
+von Sömmerungsbetrieben können nicht an Betriebe übertragen
+
+werden.7
 4 Sollen die Kontingente bereits für das laufende Milchjahr angepasst werden, so ist
 
 das Gesuch vor dem 1. März des laufenden Milchjahres einzureichen.
@@ -98,35 +100,38 @@ a.
 
 die Übertragung mit einer Flächenübernahme verbunden ist;
 
-b.6
-
-die Kontingentsübernehmerin oder der Kontingentsübernehmer im Talgebiet
+b.8 die Kontingentsübernehmerin oder der Kontingentsübernehmer im Talgebiet
 der Kontingentsabgeberin oder dem Kontingentsabgeber im Berggebiet vertraglich die Aufzucht seines Rindviehs überlässt;
-
 c.
 
-die Produzentin oder der Produzent sowohl einen Betrieb im Talgebiet als
-auch einen Sömmerungsbetrieb bewirtschaftet und die Betriebe anders nutzen will;
+...9
 
-d.7 die Kontingentsübernehmerin oder der Kontingentsübernehmer und die
+d.10 die Kontingentsübernehmerin oder der Kontingentsübernehmer und die
 Kontingentsabgeberin oder der Kontingentsabgeber bis zum 30. April 1999
 zusammen eine Betriebszweiggemeinschaft geführt haben und die Zusammenarbeit fortführen möchten; oder
-e.8 die Kontingentsübernehmerin oder der Kontingentsübernehmer und die
+e.11 die Kontingentsübernehmerin oder der Kontingentsübernehmer und die
 Kontingentsabgeberin oder der Kontingentsabgeber Mitglied derselben
 Milch- oder Käsereigenossenschaft sind.
-
 4
 5
 6
 7
 8
+9
+10
+11
 
 2
 
 SR 910.13
-[AS 1999 287. AS 2000 1105 Art. 19] Siehe heute die Sömmerungsbeitragsverordnung
-vom 29. März 2000 (SR 910.133).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2004 107).
+SR 910.133
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2004 107).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 404).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2004 107).
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 404).
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 404).
 
@@ -143,14 +148,14 @@ oder des Übernehmers entfernt liegen. Je Hektare dürfen höchstens 8000 kg Kon
 Rindviehs überlassen, so gilt die Übertragung für die Dauer des Vertrages.
 4 Die Übertragung nach Absatz 1 Buchstabe e ist nur in Form einer nicht endgülti-
 
-gen Übertragung möglich.9
+gen Übertragung möglich.12
 Art. 5
 
 Übertragung bei Betriebsauflösung, -teilung oder -übernahme
 
-1 Wird ein Betrieb oder Sömmerungsbetrieb aufgelöst, geteilt oder von einer ande-
+1 Wird ein Betrieb oder Sömmerungsbetrieb aufgelöst, geteilt oder von einer anderen
 
-ren Produzentin oder einem anderen Produzenten übernommen, so überträgt die zuständige Administrationsstelle das Kontingent den Land- oder Betriebsübernehmern,
+Produzentin oder einem anderen Produzenten übernommen, so überträgt die zuständige Administrationsstelle das Kontingent den Land- oder Betriebsübernehmern,
 wenn diese darum ersuchen und kein Gesuch um endgültige Übertragung des Kontingentes vorliegt.
 2 Sollen die Kontingente für das Milchjahr angepasst werden, das auf die Betriebs-
 
@@ -162,9 +167,10 @@ Entzug des Kontingents bei Betriebsauflösung
 1 Das Kontingent wird entzogen, wenn der Betrieb oder Sömmerungsbetrieb auf-
 
 gelöst wird.
-2 Der Entzug gilt ab dem nächsten Milchjahr, sofern die Produzentin oder der Produzent nicht bis Ende des laufenden Milchjahres um eine endgültige Übertragung
-nachgesucht hat.
+2 Der Entzug gilt ab dem nächsten Milchjahr, sofern die Produzentin oder der Pro-
 
+duzent nicht bis Ende des laufenden Milchjahres um eine endgültige Übertragung
+nachgesucht hat.
 Art. 7
 
 Begrenzung der nicht endgültigen Übertragung
@@ -179,23 +185,23 @@ fläche der Kontingentsabgeberin oder des Kontingentsabgebers nachträglich verm
 
 das Kontingent um die übersteigende Menge gekürzt, soweit die Kontingentsabgeberin oder der Kontingentsabgeber das Kontingent der Kontingentsübernehmerin
 oder dem Kontingentsübernehmer nicht endgültig überträgt.
-Art. 8
 
-Güterzusammenlegung
-
-1 Im Rahmen von Güterzusammenlegungen können Produzentinnen und Produzen-
-
-ten Kontingente endgültig Bodenverbesserungsgenossenschaften übertragen.
-9
+12
 
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 404).
 
 3
 
 916.350.1
+Art. 8
 
 Landwirtschaft
 
+Güterzusammenlegung
+
+1 Im Rahmen von Güterzusammenlegungen können Produzentinnen und Produzen-
+
+ten Kontingente endgültig Bodenverbesserungsgenossenschaften übertragen.
 2 Die
 
 Genossenschaften müssen die Kontingente spätestens beim Neulandantritt
@@ -207,9 +213,10 @@ Zusammenlegung bei Betriebsgemeinschaft
 1 Schliessen sich Betriebe zu einer Betriebsgemeinschaft zusammen, so werden die
 
 Kontingente zusammengelegt.
-2 Die Administrationsstelle legt das Kontingent der Betriebsgemeinschaft mit Wirkung ab 1. Mai vor dem Anerkennungsdatum fest. Auf Gesuch kann sie es auf den
-nächstfolgenden 1. Mai hin festlegen.
+2 Die Administrationsstelle legt das Kontingent der Betriebsgemeinschaft mit Wir-
 
+kung ab 1. Mai vor dem Anerkennungsdatum fest. Auf Gesuch kann sie es auf den
+nächstfolgenden 1. Mai hin festlegen.
 Art. 10
 
 Verfügungen
@@ -221,18 +228,19 @@ der zuständigen Administrationsstelle verfügt.
 
 schaft (Bundesamt), dem Milchverwerter und gegebenenfalls dem Kanton mit.
 
-2a. Abschnitt:10 ...
+2a. Abschnitt:13 ...
 Art. 10a
 
 3. Abschnitt: Zusatzkontingent
 Art. 11
-1 Ein Zusatzkontingent wird Produzentinnen und Produzenten ausserhalb des Berggebietes, die für die Milchproduktion bestimmte weibliche Zuchttiere aus dem Berggebiet kaufen, zugeteilt.11 Die Tiere müssen die folgenden Anforderungen erfüllen:
+1 Ein Zusatzkontingent wird Produzentinnen und Produzenten ausserhalb des Berg-
 
-a.12 ...
+gebietes, die für die Milchproduktion bestimmte weibliche Zuchttiere aus dem Berggebiet kaufen, zugeteilt.14 Die Tiere müssen die folgenden Anforderungen erfüllen:
+a.15 ...
 
-10
-11
-12
+13
+14
+15
 
 4
 
@@ -245,37 +253,37 @@ c.
 Sie sind beim Eintreffen auf dem Betrieb der Käuferin oder des Käufers
 höchstens fünf Jahre (60 Monate) alt.
 
-d.
-
-Sie sind beim Eintreffen auf dem Betrieb der Käuferin oder des Käufers
-mindestens vier Monate trächtig oder hatten vor weniger als zwei Monaten
-gekalbt.
-
-Eingefügt durch Ziff. I der V vom 16. Mai 2001 (AS 2001 1410). Aufgehoben durch
-Ziff. I der V vom 9. Mai 2003 (AS 2003 1199).
+Eingefügt durch Ziff. I der V vom 16. Mai 2001 (AS 2001 1410). Aufgehoben durch Ziff.
+I der V vom 9. Mai 2003 (AS 2003 1199).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 404).
 Aufgehoben durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 841).
 
 Milchkontingentierungsverordnung
 
+d.
+
 916.350.1
+
+Sie sind beim Eintreffen auf dem Betrieb der Käuferin oder des Käufers
+mindestens vier Monate trächtig oder hatten vor weniger als zwei Monaten
+gekalbt.
 
 2 Gesuche sind zusammen mit der Zugangsmeldung nach Artikel 14 Absatz 1 Buch-
 
-stabe b der Tierseuchenverordnung vom 27. Juni 199513 innert der dort festgelegten
+stabe b der Tierseuchenverordnung vom 27. Juni 199516 innert der dort festgelegten
 Frist an den Betreiber der zentralen Datenbank (Tierverkehr-Datenbank, TVD) zu
 richten. Nach der Prüfung, ob die Anforderungen erfüllt sind, wird das Gesuch an
-die zuständige Administrationsstelle weitergeleitet.14
+die zuständige Administrationsstelle weitergeleitet.17
 2bis Wird die Frist nach Absatz 2 nicht eingehalten, so kann das Gesuch innert
-60 Tagen nach Ablauf dieser Frist nachgereicht werden. Für den zusätzlichen Aufwand erhebt der Betreiber der TVD eine Bearbeitungsgebühr.15
-3 Das Zusatzkontingent beträgt pro gekauftes Tier 2000 kg.16
+60 Tagen nach Ablauf dieser Frist nachgereicht werden. Für den zusätzlichen Aufwand erhebt der Betreiber der TVD eine Bearbeitungsgebühr.18
+3 Das Zusatzkontingent beträgt pro gekauftes Tier 2000 kg.19
 4 Die Administrationsstelle teilt das Zusatzkontingent für das dem Zukauf folgende
 
 Milchjahr zu.
-5 Die Produzentinnen und die Produzenten, die ein Zusatzkontingent zugeteilt er-
+5 Die Produzentinnen und die Produzenten, die ein Zusatzkontingent zugeteilt erhal-
 
-halten, müssen die Tiere aus dem Berggebiet nach dem Kauf mindestens sechs
-Monate auf ihrem Betrieb halten.17
+ten, müssen die Tiere aus dem Berggebiet nach dem Kauf mindestens sechs
+Monate auf ihrem Betrieb halten.20
 
 4. Abschnitt: Meldung von Daten
 Art. 12
@@ -297,21 +305,13 @@ Meldepflicht für Direktvermarkter
 
 Direktvermarkter zeichnen die Milchmenge, die sie für die Direktvermarktung verwenden, täglich in Kilogramm auf und teilen die aufsummierte Menge monatlich bis
 zum 10. Tag des folgenden Monats der Administrationsstelle mit.
-Art. 14
 
-Meldung von Daten durch das Bundesamt
-
-1 Im Laufe des Milchjahres meldet das Bundesamt der Administrationsstelle fol-
-
-gende Daten:
-a.
-13
-14
-15
 16
 17
+18
+19
+20
 
-die landwirtschaftliche Nutzfläche der Betriebe;
 SR 916.401
 Fassung gemäss Ziff. I der V vom 18. Dez. 2002 (AS 2003 152).
 Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 152).
@@ -322,8 +322,18 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
 5
 
 916.350.1
+Art. 14
 
 Landwirtschaft
+
+Meldung von Daten durch das Bundesamt
+
+1 Im Laufe des Milchjahres meldet das Bundesamt der Administrationsstelle fol-
+
+gende Daten:
+a.
+
+die landwirtschaftliche Nutzfläche der Betriebe;
 
 b.
 
@@ -333,13 +343,13 @@ c.
 
 die Betriebe jener Produzentinnen und Produzenten, die den ökologischen
 Leistungsnachweis nach Artikel 16 der Direktzahlungsverordnung vom
-7. Dezember 199818 erbringen;
+7. Dezember 199821 erbringen;
 
 d.
 
 die Sömmerungsbetriebe jener Produzentinnen und Produzenten, welche die
 Voraussetzungen nach Artikel 6 der Sömmerungsbeitragsverordnung vom
-7. Dezember 199819 erfüllen;
+7. Dezember 199822 erfüllen;
 
 e.
 
@@ -348,7 +358,7 @@ Tal- oder Berggebiet.
 
 2 Massgebend für die landwirtschaftliche Nutzfläche und den Kuhbestand sind die
 
-Daten am Stichtag des betreffenden Milchjahres nach Artikel 5 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199820.
+Daten am Stichtag des betreffenden Milchjahres nach Artikel 5 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199823.
 
 5. Abschnitt: Abrechnung und Festlegung der Abgabe
 Art. 15
@@ -367,7 +377,7 @@ Milchkontingentierung abgestellt.
 
 gesetzt oder wird bei einer Kontrolle eine Kontingentsüberschreitung festgestellt, so
 erstellt die Administrationsstelle eine neue Abrechnung. Die Beschränkung auf 5000
-kg nach Artikel 16 Absätze 1 und 2 gilt für diese Abrechnung nicht.21
+kg nach Artikel 16 Absätze 1 und 2 gilt für diese Abrechnung nicht.24
 Art. 16
 
 Übertragungen auf das folgende Milchjahr
@@ -375,13 +385,11 @@ Art. 16
 1 Wird das Kontingent überschritten, so ist die zuviel gelieferte Menge, höchstens
 
 jedoch 5000 kg, als Einlieferung auf das nächste Milchjahr zu übertragen.
-2 Schöpfen Produzentinnen oder Produzenten das Kontingent nicht aus, so steht
-ihnen die nicht ausgeschöpfte Milchmenge, höchstens jedoch 5000 kg, als zusätzliche Einlieferung im folgenden Milchjahr zur Verfügung.
 
-18
-19
-20
 21
+22
+23
+24
 
 6
 
@@ -395,12 +403,14 @@ Milchkontingentierungsverordnung
 
 916.350.1
 
-2bis Schöpfen
+2 Schöpfen Produzentinnen oder Produzenten das Kontingent nicht aus, so steht
 
-Produzentinnen oder Produzenten das Kontingent im Milchjahr
+ihnen die nicht ausgeschöpfte Milchmenge, höchstens jedoch 5000 kg, als zusätzliche Einlieferung im folgenden Milchjahr zur Verfügung.
+2bis Schöpfen Produzentinnen oder Produzenten das Kontingent im Milchjahr
 2002/03 nicht aus, so steht ihnen die nicht ausgeschöpfte Menge als zusätzliche
-Einlieferung im Milchjahr 2003/04 zur Verfügung.22
+Einlieferung im Milchjahr 2003/04 zur Verfügung.25
 3 Wechselt auf einem Betrieb am 1. Mai die Produzentin oder der Produzent, so darf
+
 die sich nach Absatz 1 ergebende Menge nur mit Einwilligung der neuen Produzentin oder des neuen Produzenten auf das neue Milchjahr übertragen werden.
 4 Hat eine Produzentin oder ein Produzent das Kontingent überschritten, weil das
 
@@ -440,7 +450,7 @@ Anrechenbare Milch von Sömmerungsbetrieben
 
 Dem Kontingent von Sömmerungsbetrieben wird die gesamte während der Sömmerung produzierte Milch angerechnet, abzüglich der Milch, die:
 
-22
+25
 
 a.
 
@@ -460,7 +470,6 @@ Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 7
 
 916.350.1
-
 Art. 19
 
 Landwirtschaft
@@ -478,10 +487,11 @@ Kontingentsausgleich zwischen Betrieb und Sömmerungsbetrieb
 1 Sömmern Produzentinnen oder Produzenten Kühe, so kann ihnen die Administra-
 
 tionsstelle auf Gesuch hin gestatten, einen Teil der auf dem Sömmerungsbetrieb
-produzierten Milch der Produktion des Betriebes im gleichen Milchjahr zuzurechnen oder umgekehrt.
+produzierten Milch der Produktion des Betriebes im gleichen Milchjahr zuzurechnen
+oder umgekehrt.
 2 Gesuche um Kontingentsausgleich sind der Administrationsstelle bis zum 1. März
-des Milchjahres einzureichen, für welches der Ausgleich gelten soll.
 
+des Milchjahres einzureichen, für welches der Ausgleich gelten soll.
 Art. 21
 
 Mitteilung der Produktionsmöglichkeiten für das nächste Milchjahr
@@ -518,6 +528,7 @@ keine oder keine ausreichende Verrechnungsmöglichkeit, so zieht die
 Administrationsstelle die Abgabe ein und leitet sie an das Bundesamt weiter.
 
 4 Verfügungen und Entscheide im Zusammenhang mit dem Einzug der Abgabe sind
+
 den Kantonen mitzuteilen.
 
 8
@@ -562,9 +573,9 @@ Leistungsauftrag
 
 auftrag fest. Es regelt darin Umfang, Bedingungen und Abgeltung der verlangten
 Leistungen sowie die Verfahren.
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199423 über
-
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199426 über
 das öffentliche Beschaffungswesen im Einladungsverfahren vergeben.
+
 Art. 25
 
 Zuständigkeit
@@ -579,7 +590,7 @@ Aufsicht
 
 Die Administrationsstellen unterstehen der Aufsicht des Bundesamtes.
 
-23
+26
 
 SR 172.056.1
 
@@ -611,13 +622,13 @@ für das Milchjahr 1999/2000 zugeteilt.
 
 die auf mehreren Produktionsstätten Milch produzieren und denen bisher je Produktionsstätte ein Kontingent zugeteilt war, fasst die Administrationsstelle die Kontingente mit Wirkung ab 1. Mai 1999 zusammen.
 3 Kontingente von Produzentinnen und Produzenten im Gebiet der Kantone Tessin
-und Wallis, die stillgelegt waren und gestützt auf Artikel 2 Absatz 9 des Milchwirtschaftsbeschlusses vom 16. Dezember 198824 und Artikel 46 Absatz 3 der Milchkontingentierung-Talverordnung vom 26. April 199325 (MKTV) beziehungsweise
+
+und Wallis, die stillgelegt waren und gestützt auf Artikel 2 Absatz 9 des Milchwirtschaftsbeschlusses vom 16. Dezember 198827 und Artikel 46 Absatz 3 der Milchkontingentierung-Talverordnung vom 26. April 199328 (MKTV) beziehungsweise
 Artikel 43 Absatz 3 der Milchkontingentierung-Bergverordnung vom 26. April
-199326 (MKBV) temporär über den dafür eingerichteten Fonds den betreffenden
+199329 (MKBV) temporär über den dafür eingerichteten Fonds den betreffenden
 Milchverbänden vermietet waren, gehen zurück an die Vermieterinnen und Vermieter und gelten ab 1. Mai 1999 wieder als stillgelegt. Kontingente, die stillgelegt
 waren und nach den gleichen Bestimmungen verkauft wurden, gelten per 1. Mai
 1999 als endgültig übertragen.
-
 Art. 29
 
 Zustimmung der Verpächterin oder des Verpächters
@@ -626,18 +637,18 @@ Zustimmung der Verpächterin oder des Verpächters
 
 tingent vor Ablauf des Pachtvertrages nur mit der Zustimmung der Verpächterin
 oder des Verpächters endgültig übertragen. Bei Fortsetzung der Pacht nach Artikel 8
-Absatz 1 des Bundesgesetzes vom 4. Oktober 198527 über die landwirtschaftliche
-Pacht ist die Zustimmung nicht mehr erforderlich.28
-24
-25
-26
+Absatz 1 des Bundesgesetzes vom 4. Oktober 198530 über die landwirtschaftliche
+Pacht ist die Zustimmung nicht mehr erforderlich.31
 27
 28
+29
+30
+31
 
 10
 
-[AS 1989 504, 1991 857 Anhang Ziff. 31, 1992 288 Anhang Ziff. 55,
-1993 325 Ziff. I 14, 1994 1634 Ziff. I 4, 1995 2077. AS 1998 3033 Anhang Bst. m]
+[AS 1989 504, 1991 857 Anhang Ziff. 31, 1992 288 Anhang Ziff. 55, 1993 325 Ziff. I 14,
+1994 1634 Ziff. I 4, 1995 2077. AS 1998 3033 Anhang Bst. m]
 [AS 1993 1631, 1994 2056, 1995 3086, 1996 1177, 1997 2135, 1998 1198.
 AS 1999 295 Art. 2 Bst. a]
 [AS 1993 1649, 1994 2060, 1995 3089, 1996 1179, 1997 2137, 1998 1200.
@@ -658,10 +669,11 @@ Betriebszweiggemeinschaften
 
 1 Die bestehenden Verträge zur Zusammenlegung der Milchproduktion im Rahmen
 
-einer Betriebszweiggemeinschaft (Art. 4 MKTV29 und Art. 4 MKBV30) werden als
+einer Betriebszweiggemeinschaft (Art. 4 MKTV32 und Art. 4 MKBV33) werden als
 Vereinbarungen zur nicht endgültigen Übertragung des Milchkontingentes (Art. 3)
 anerkannt.
 2 Sofern nicht bereits ein Gesuch für eine Übertragung eingereicht wurde, erhebt die
+
 Administrationsstelle die erforderlichen Angaben, um die Übertragung nach Absatz 1 verfügen zu können.
 3 Die Administrationsstelle verfügt die Übertragung des Kontingentes rückwirkend
 
@@ -676,9 +688,9 @@ in seinem Kontingent nicht enthalten ist, in der Zeit vom 1. Mai 1999 bis 30. Ap
 2000 ausgegliedert oder von einer Umstrukturierung des Gesamtbetriebes betroffen,
 so kann die Administrationsstelle das Kontingent neu festsetzen.
 2 Die Erhöhung oder die erstmalige Zuteilung des Kontingentes richtet sich nach der
-Menge, die der Betrieb in den vorangegangenen Jahren an die Anstalt geliefert hat.
 
-Art. 31a31
+Menge, die der Betrieb in den vorangegangenen Jahren an die Anstalt geliefert hat.
+Art. 31a34
 
 Neufestsetzung für Anstaltsbetriebe für das Milchjahr 2002/03
 oder 2003/04
@@ -689,15 +701,17 @@ liefert, in seinem Kontingent nicht enthalten, so kann die Administrationsstelle
 Kontingent neu festsetzen, sofern dieses nicht wegen einer Umstrukturierung des
 Gesamtbetriebes vor dem 1. Mai 2000 bereits angepasst wurde.
 2 Die Erhöhung oder die erstmalige Zuteilung des Kontingentes richtet sich nach der
-Menge, die der Betrieb in einem der drei vorangegangenen Jahre an die Anstalt geliefert hat. Die an die Anstalt gelieferte Milch gilt in der Folge als vermarktete
+
+Menge, die der Betrieb in einem der drei vorangegangenen Jahre an die Anstalt
+geliefert hat. Die an die Anstalt gelieferte Milch gilt in der Folge als vermarktete
 Milch.
 3 Die Neufestsetzung kann für das Milchjahr 2002/03 oder 2003/04 beantragt wer-
 
 den. Gesuche sind bis 30. April 2004 der zuständigen Administrationsstelle einzureichen.
 
-29
-30
-31
+32
+33
+34
 
 [AS 1993 1631, 1994 2056, 1995 3086, 1996 1177, 1997 2135, 1998 1198.
 AS 1999 295 Art. 2 Bst. a]
@@ -708,7 +722,6 @@ Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 152).
 11
 
 916.350.1
-
 Art. 32
 
 Landwirtschaft
@@ -716,7 +729,7 @@ Landwirtschaft
 Stillgelegte Kontingente
 
 Kontingente, die während der Geltungsdauer des Milchwirtschaftsbeschlusses 1988
-vom 16. Dezember 198832 stillgelegt wurden, gelten weiterhin als stillgelegt.
+vom 16. Dezember 198835 stillgelegt wurden, gelten weiterhin als stillgelegt.
 Art. 33
 
 Wiederaufnahme der Milchproduktion und Übertragung stillgelegter
@@ -728,6 +741,7 @@ stillgelegtem Kontingent können die Milchproduktion im Laufe eines Milchjahres
 jederzeit wieder aufnehmen und verlangen, dass ihnen die Administrationsstelle das
 Kontingent zu diesem Zweck wieder zuteilt.
 2 Das Kontingent wird entzogen, wenn die Vermarktung von Milch innerhalb dreier
+
 Jahre nach der Wiederaufnahme der Milchproduktion je Milchjahr um mehr als drei
 Monate unterbrochen wird.
 3 Die Administrationsstelle kürzt die übertragbare Menge um 50 Prozent, wenn:
@@ -766,11 +780,11 @@ Produzentinnen oder Produzenten die Milchproduktion wieder auf
 (Art. 33 Abs. 1), so müssen sie dies der Administrationsstelle vorgängig schriftlich
 mitteilen.
 
-32
+35
 
 12
 
-[AS 1989 504, 1991 857Anhang Ziff. 31, 1992 288 Anhang Ziff. 55, 1993 325 Ziff. I 14,
+[AS 1989 504, 1991 857 Anhang Ziff. 31, 1992 288 Anhang Ziff. 55, 1993 325 Ziff. I 14,
 1994 1634 Ziff. I 4, 1995 2077. AS 1998 3033 Anhang Bst. m]
 
 Milchkontingentierungsverordnung
@@ -785,7 +799,7 @@ Art. 35
 Kontingentsabrechnung für das Milchjahr 1998/99
 
 Die Kontingente werden für das Milchjahr 1998/99 nach den Bestimmungen der
-MKTV33 und der MKBV34 abgerechnet.
+MKTV36 und der MKBV37 abgerechnet.
 Art. 36
 
 Flächenänderung zwischen Milchproduzenten
@@ -793,8 +807,8 @@ Flächenänderung zwischen Milchproduzenten
 Konnten sich die Produzentinnen und Produzenten über die kontingentsrechtlichen
 Folgen einer zwischen dem 1. Mai 1998 und dem 30. April 1999 stattgefundenen
 Flächenänderung nicht einigen, so werden die Kontingente nach den Bestimmungen
-der MKTV35 und der MKBV36 angepasst.
-Art. 36a37
+der MKTV38 und der MKBV39 angepasst.
+Art. 36a40
 
 Reduktion der Milchmenge im Milchjahr 2002/03
 
@@ -802,7 +816,7 @@ Die Reduktion der Milchmenge im Milchjahr 2002/03 nach der Änderung vom
 18. Dezember 2002 gilt nicht für die Bewirtschafterinnen und Bewirtschafter von
 Betrieben, welche die Vermarktung von Milch vor dem 1. Januar 2003 eingestellt
 haben, sowie für Sömmerungsbetriebe.
-Art. 36b38
+Art. 36b41
 
 Zusatzkontingent bei unvollständiger Rückverfolgbarkeit der Tiere
 
@@ -812,16 +826,15 @@ unvollständiger Rückverfolgbarkeit des Tieres abgelehnt, so kann die Produzent
 oder der Produzent innert 60 Tagen der vom Kanton bezeichneten Amtsstelle den
 Nachweis erbringen, dass das Tier vor dem Kauf während mindestens 22 Monaten
 ununterbrochen im Berggebiet gehalten worden ist.
-2 Die kantonale Amtsstelle prüft die Beweismittel und teilt das Ergebnis dieser Prü-
+2 Die kantonale Amtsstelle prüft die Beweismittel und teilt das Ergebnis dieser
+Prüfung dem Bundesamt und der zuständigen Administrationsstelle mit.
 
-fung dem Bundesamt und der zuständigen Administrationsstelle mit.
-
-33
-34
-35
 36
 37
 38
+39
+40
+41
 
 [AS 1993 1631, 1994 2056, 1995 3086, 1996 1177, 1997 2135, 1998 1198.
 AS 1999 295 Art. 2 Bst. a]
