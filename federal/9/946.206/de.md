@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak"
 lang: "de"
-version: "2004-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040513-de-pdf-a.pdf"
+version: "2004-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040520/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Republik Irak1
 
 946.206
 
-vom 7. August 1990 (Stand am 18. Mai 2004)
+vom 7. August 1990 (Stand am 25. Mai 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -46,15 +46,14 @@ Republik Irak ausgeführt wurden.
 dem 2. August 1990 nachweislich in der Republik Irak befunden hat.
 Art. 28
 
-Sperrung von Geldern
+Sperrung von Geldern und wirtschaftlichen Ressourcen9
 
-1 Gesperrt sind Gelder:
+1 Gesperrt sind Gelder und wirtschaftliche Ressourcen:
 
 a.
 
-die sich im Eigentum oder unter Kontrolle der früheren irakischen Regierung
-oder von Unternehmen oder Körperschaften unter ihrer Kontrolle befinden.
-Nicht von dieser Sperrung erfasst werden Gelder der irakischen Vertretungen in der Schweiz;
+die sich im Eigentum oder unter der Kontrolle der früheren irakischen
+Regierung oder von Unternehmen oder Körperschaften unter ihrer Kontrolle
 
 AS 1990 1316
 1
@@ -74,6 +73,8 @@ SR 946.202
 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
 8
 Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+9
+Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
 
 1
 
@@ -81,57 +82,85 @@ Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
 
 Aussenhandel
 
+befinden. Nicht von dieser Sperrung erfasst werden Gelder und wirtschaftliche Ressourcen der irakischen Vertretungen in der Schweiz sowie Gelder
+und wirtschaftliche Ressourcen, die nach dem 22. Mai 2003 von öffentlichen
+irakischen Unternehmen oder Körperschaften in der Schweiz angelegt, zu
+deren Gunsten überwiesen oder diesen übertragen worden sind;
 b.
 
-die sich im Eigentum oder unter Kontrolle von hohen Amtsträgern der früheren irakischen Regierung und deren nächsten Familienmitgliedern befinden;
+die sich im Eigentum oder unter der Kontrolle von hohen Amtsträgern der
+früheren irakischen Regierung und deren nächsten Familienmitgliedern
+befinden;
 
 c.
 
-die sich im Eigentum oder unter der Kontrolle von Unternehmen oder Körperschaften befinden, die unter Kontrolle von Personen nach Buchstabe b
-stehen oder von Personen geführt werden, die in deren Namen oder nach deren Weisungen handeln.
+die sich im Eigentum oder unter der Kontrolle von Unternehmen oder
+Körperschaften befinden, die unter der Kontrolle von Personen nach Buchstabe b stehen oder von Personen geführt werden, die in deren Namen oder
+nach deren Weisungen handeln.10
 
-2 Die von den Massnahmen nach Absatz 1 betroffenen natürlichen Personen, Un-
+2 Die von den Massnahmen nach Absatz 1 betroffenen natürlichen Personen, Unter-
 
-ternehmen und Körperschaften werden im Anhang aufgeführt. Das Eidgenössische
+nehmen und Körperschaften werden im Anhang aufgeführt. Das Eidgenössische
 Volkswirtschaftsdepartement führt den Anhang nach den Vorgaben der Vereinten
-Nationen nach.9
+Nationen nach.11
 3 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
 
-digen Stellen des Eidgenössischen Departementes für auswärtige Angelegenheiten
-und des Eidgenössischen Finanzdepartementes Zahlungen aus gesperrten Konten
-und Übertragungen von gesperrten Vermögenswerten zum Schutze schweizerischer
-Interessen oder zur Vermeidung von Härtefällen ausnahmsweise bewilligen.
-Art. 2a 10
+digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
+und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten,
+Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum Schutze schweizerischer Interessen oder zur Vermeidung von
+Härtefällen ausnahmsweise bewilligen.12
+Art. 2a 13
 
-Meldepflichten11
+Meldepflichten14
 
 1 Personen und Institutionen, die Gelder halten oder verwalten, von denen anzuneh-
 
 men ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen diese
-dem seco unverzüglich melden.12
-2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Höhe
+dem seco unverzüglich melden.15
+1bis Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen
+haben, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz
+1 fallen, müssen diese dem seco unverzüglich melden.16
+2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
-der gesperrten Gelder enthalten.
+der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.17
 3 Personen und Institutionen, die im Besitz von Kulturgütern nach
 
-Artikel 1a sind,
+müssen diese dem Bundesamt für Kultur unverzüglich melden.18
 
-müssen diese dem Bundesamt für Kultur unverzüglich melden.13
-Art. 2b 14
-
-Begriffsbestimmungen
-
-In dieser Verordnung bedeuten:
-a.
-
-9
 10
 11
 12
 13
 14
+15
+16
+17
+18
 
 2
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 12. Mai 2004 (AS 2004 2455).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+
+Artikel 1a sind,
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+Art. 2b 19
+
+946.206
+
+Begriffsbestimmungen
+
+In dieser Verordnung bedeuten:
+a.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
@@ -140,24 +169,26 @@ Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2004 (AS 2004 2455).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
 b.
 
-Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten.
+Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
 
-Art. 315
+c.20 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
+ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
+Buchstabe a;
+d.21 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
+zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
+Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
+Art. 2c 22
+
+Vollzug der Sperrung wirtschaftlicher Ressourcen
+
+Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+wirtschaftlicher Ressourcen notwendigen Massnahmen, z.B. die Anmerkung einer
+Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
+Art. 323
 
 Garantieleistungen
 
@@ -166,6 +197,13 @@ wenn diese Garantieleistungen auf einen Vertrag oder ein Geschäft zurückzufüh
 sind, dessen Durchführung direkt oder indirekt durch Massnahmen beeinträchtigt
 wurde, die vom Sicherheitsrat der Vereinten Nationen im Rahmen der Resolution
 661 (1990) und damit in Verbindung stehender Resolutionen beschlossen wurden:
+
+19
+20
+21
+22
+23
+
 a.
 
 die frühere irakische Regierung;
@@ -174,14 +212,24 @@ b.
 
 natürliche oder juristische Personen in der Republik Irak;
 
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+
+3
+
+946.206
 c.
 
-natürliche oder juristische Personen, die direkt oder indirekt im Auftrag oder
-zu Gunsten einer der unter den Buchstaben a und b erwähnten Personen
-handeln.
+Aussenhandel
 
-Art. 416
-Art. 4a 17
+natürliche oder juristische Personen, die direkt oder indirekt im Auftrag oder
+zu Gunsten einer der unter den Buchstaben a und b erwähnten Personen handeln.
+
+Art. 424
+Art. 4a 25
 
 Immunität
 
@@ -199,21 +247,42 @@ c.
 
 der Erlös aus dem Verkauf von Erdöl und Erdölprodukten nach Buchstabe a.
 
-Art. 4b 18
-Art. 4c 19
+Art. 4b 26
+Art. 4c 27
 
 Kontrolle
 
 1 Das seco führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+3 Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt
 
-15
-16
-17
-18
-19
+für Kultur.28
+Art. 529
 
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Strafbestimmungen
+
+1 Wer
+
+gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach
+Artikel 9 des Embargogesetzes bestraft.30
+
+1bis Wer gegen Artikel 2a dieser Verordnung verstösst, wird nach Artikel 10 des
+
+Embargogesetzes bestraft.31
+2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+24
+25
+26
+27
+28
+29
+30
+31
+
+4
+
 Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003 (AS 2003 1887).
@@ -221,35 +290,20 @@ Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durc
 Ziff. I der V vom 30. Okt. 2002 (AS 2002 3959).
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3959).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3959).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
 
-3
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
 
-Aussenhandel
-
-3 Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt
-
-für Kultur.20
-Art. 521
-
-Strafbestimmungen
-
-1 Wer
-
-gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach
-Artikel 9 des Embargogesetzes bestraft.22
-
-1bis Wer gegen Artikel 2a dieser Verordnung verstösst, wird nach Artikel 10 des
-
-Embargogesetzes bestraft.23
-2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
-
-verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 3 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-Art. 5a 24
-Art. 625
+Art. 5a 32
+Art. 633
 Art. 7
 
 Übergangsbestimmungen, Inkrafttreten
@@ -259,29 +313,20 @@ Art. 7
 ihres Inkrafttretens nicht durch beidseitige Erfüllung beendet wurden.
 2 Diese Verordnung tritt am 7. August 1990, 11.00 Uhr, in Kraft.
 
-20
-21
-22
-23
-24
-25
+32
+33
 
-4
-
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3959).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
 Ziff. I der V vom 30. Okt. 2002 (AS 2002 3959).
 Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
 
+5
+
 946.206
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Aussenhandel
 
-Anhang26
+Anhang34
 (Art. 2 Abs. 2)
 
 Natürliche Personen, Unternehmen und Körperschaften,
@@ -340,7 +385,9 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-26
+34
+
+6
 
 Saddam’s second son; Oversaw Special Republican Guard,
 Special Security Organization, and Republican Guard
@@ -348,11 +395,9 @@ Special Security Organization, and Republican Guard
 Eingefügt durch Ziff. II der V vom 28. Mai 2003 (AS 2003 1887). Fassung gemäss
 Ziff. II der V vom 12. Mai 2004 (AS 2004 2455).
 
-5
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-Aussenhandel
 
 (3)
 NAME:
@@ -431,15 +476,16 @@ DPOB:
 ‫ﻋﺰت اﺑﺮاهﻴﻢ اﻟﺪوري‬
 
 NATIONALITY: Iraq
-1483 BASIS:
 
-6
-
-Deputy Commander-in-Chief of Iraqi Military, Deputy Secretary, Ba’th Party Regional Command, Vice Chairman, Revolutionary Command Council
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+7
 
 946.206
+
+1483 BASIS:
+
+Aussenhandel
+
+Deputy Commander-in-Chief of Iraqi Military, Deputy Secretary, Ba’th Party Regional Command, Vice Chairman, Revolutionary Command Council
 
 (7)
 NAME:
@@ -509,14 +555,14 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+8
+
 Republican Guard Secretary; Led Special Republican Guards
 and commanded both Republican Guard Corps
 
-7
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-Aussenhandel
 
 (11)
 NAME:
@@ -589,13 +635,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-8
-
 Republican Guard Chief Of Staff
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+9
 
 946.206
+
+Aussenhandel
 
 (15)
 NAME:
@@ -664,14 +710,14 @@ c. 1941, ar-Rashidiyah, suburb of Baghdad
 NATIONALITY: Iraq
 1483 BASIS:
 
+10
+
 Ba,th Party Military Bureau Deputy Chairman; Labor and Social
 Affairs Minister (1993–1996)
 
-9
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-Aussenhandel
 
 (19)
 NAME:
@@ -742,13 +788,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-10
-
 Deputy Head of Tribal Affairs in Presidential Office
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+11
 
 946.206
+
+Aussenhandel
 
 (23)
 NAME:
@@ -825,13 +871,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+12
+
 Governor of Basrah
 
-11
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-Aussenhandel
 
 (27)
 NAME:
@@ -910,14 +956,16 @@ c. 1948
 ‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
 
 NATIONALITY: Iraq
-1483 BASIS:
-12
 
-Director, Military Intelligence
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+13
 
 946.206
+
+1483 BASIS:
+
+Aussenhandel
+
+Director, Military Intelligence
 
 (32)
 NAME:
@@ -998,13 +1046,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+14
+
 Head, National Monitoring Directorate
 
-13
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-Aussenhandel
 
 (35)
 NAME:
@@ -1074,14 +1122,14 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-14
-
 Presidential Advisor; Permanent Representative to UN (Geneva), 1989–1998; Head, Iraqi Intelligence Services, early 1980s;
 Half-Brother of Saddam Hussein
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+15
 
 946.206
+
+Aussenhandel
 
 (39)
 NAME:
@@ -1151,13 +1199,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+16
+
 Ba’th Party Regional Command Chairman, East Baghdad;
 
-15
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-Aussenhandel
 
 (43)
 NAME:
@@ -1229,13 +1277,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-16
-
 Ba’th Party Regional Command Chairman, Al-Muthanna
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+17
 
 946.206
+
+Aussenhandel
 
 (47)
 NAME:
@@ -1302,12 +1350,6 @@ NATIONALITY: Iraq
 
 Ba’th Party Regional Command Chairman, Maysan
 
-17
-
-946.206
-
-Aussenhandel
-
 (51)
 NAME:
 
@@ -1321,8 +1363,13 @@ DPOB:
 
 NATIONALITY: Iraq
 1483 BASIS:
+18
 
 Ba’th Party Regional Command Chairman, Wasit
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
 
 (52)
 NAME:
@@ -1368,13 +1415,7 @@ Dr. Fnu Mnu Khamis
 NATIONALITY: Iraq
 1483 BASIS:
 
-18
-
 Ba’th Party Regional Command Chairman, Karbala
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 (55)
 NAME:
@@ -1403,6 +1444,12 @@ DPOB:
 1937, Al-Awja, near Tikrit, Iraq
 
 ‫ﺳﺎﺟﺪة ﺧﻴﺮ اﷲ ﻃﻠﻔﺎح‬
+
+19
+
+946.206
+
+Aussenhandel
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1435,12 +1482,6 @@ Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
 ADDRESS:
 
 Amman, Jordan
-
-19
-
-946.206
-
-Aussenhandel
 
 (58)
 NAME:
@@ -1477,15 +1518,19 @@ DPOB:
 NATIONALITY: Iraqi
 1483 BASIS:
 
+20
+
 Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
 (listed above)
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
 
 (60)
 NAME:
 
 Samira Shahbandar
-
-‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
 
 ALIAS:
 
@@ -1495,10 +1540,10 @@ DPOB:
 
 1946, Baghdad, Iraq
 
+‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
+
 NATIONALITY: Iraqi
 1483 BASIS:
-
-20
 
 Wife of Saddam Hussein (listed above). Samira Shanbandar is
 Saddam Hussein’s second wife and mother to his third son. Her
@@ -1506,14 +1551,12 @@ status as Saddam Hussein’s wife only became widely known
 after Uday Saddam Hussein publicly murdered the man he held
 responsible for Saddam Hussein’s introduction to Samira Shahbandar.
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 (61)
 NAME:
 
 Ali Saddam Hussein Al-Tikriti
+
+‫ﻋﻠﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 ALIAS:
 
@@ -1522,8 +1565,6 @@ Hassan
 DPOB:
 
 1980 or 1983, Iraq
-
-‫ﻋﻠﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1553,6 +1594,12 @@ ADDRESS:
 
 Geneva, Switzerland
 
+21
+
+946.206
+
+Aussenhandel
+
 (63)
 NAME:
 
@@ -1575,12 +1622,6 @@ Nations.]
 ADDRESS:
 
 Geneva, Switzerland
-
-21
-
-946.206
-
-Aussenhandel
 
 (64)
 NAME:
@@ -1628,6 +1669,12 @@ ADDRESS:
 
 Geneva, Switzerland
 
+22
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 (66)
 NAME:
 
@@ -1650,12 +1697,6 @@ Nations.]
 ADDRESS:
 
 Geneva, Switzerland
-
-22
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 (67)
 NAME:
@@ -1704,6 +1745,12 @@ ADDRESS:
 
 Iraq
 
+23
+
+946.206
+
+Aussenhandel
+
 (69)
 NAME:
 
@@ -1727,12 +1774,6 @@ Vice Chairman of the Revolutionary Command Council.]
 ADDRESS:
 
 Iraq
-
-23
-
-946.206
-
-Aussenhandel
 
 (70)
 NAME:
@@ -1782,6 +1823,12 @@ ADDRESS:
 
 Iraq
 
+24
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 (72)
 NAME:
 
@@ -1803,12 +1850,6 @@ Baghdad, Iraq
 
 Government Official [see also entity no. 197 under the list of
 entities]
-
-24
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 (73)
 NAME:
@@ -1883,16 +1924,16 @@ ADDRESS:
 
 Syria
 
-NATIONALITY: Iraqi
-1483 BASIS:
-
-[See entity no. 204 under the list of entities]
-
 25
 
 946.206
 
 Aussenhandel
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+[See entity no. 204 under the list of entities]
 
 Unternehmen und Körperschaften
 1
@@ -1970,6 +2011,10 @@ A.K.A.
 
 Iraq Airways Company
 
+26
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
 A.K.A.
 
 Iraqi Airways
@@ -1986,13 +2031,9 @@ A.K.A.
 
 I.A.C.
 
-Other information: State-owned airline
-26
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
 946.206
 
+Other information: State-owned airline
 6
 NAME:
 
@@ -2049,6 +2090,12 @@ Address:
 
 P.O. Box 22055, Al-Shaikh Omar Street, Baghdad, Iraq
 
+27
+
+946.206
+
+Aussenhandel
+
 12
 NAME:
 
@@ -2067,12 +2114,6 @@ ARAB WOOD MANUFACTURING COMPANY
 Address:
 
 P.O. Box 293, Ninevah, Ninevah, Iraq
-
-27
-
-946.206
-
-Aussenhandel
 
 14
 NAME:
@@ -2130,6 +2171,12 @@ Address:
 
 P.O. Box 5271, Khulafa Street, Khuilani Square, Baghdad, Iraq
 
+28
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 20
 NAME:
 
@@ -2139,12 +2186,6 @@ METALURICAL TRAINING CENTRE
 Address:
 
 P.O. Box 274, Ashar, Basrah, Iraq
-
-28
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 21
 NAME:
@@ -2197,6 +2238,12 @@ Address:
 
 P.O. Box 20107, New Baghdad Aqaba Bin Nafii Square, Baghdad, Iraq
 
+29
+
+946.206
+
+Aussenhandel
+
 26
 NAME:
 
@@ -2210,12 +2257,6 @@ Addresses:
 
 P.O. Box 17041, Baghdad, Iraq
 P.O. Box 17014, Al-Hurriya, Baghdad, Iraq
-
-29
-
-946.206
-
-Aussenhandel
 
 27
 NAME:
@@ -2280,6 +2321,12 @@ Address:
 
 Karh - Otaefia, near Steel Bridge, Baghdad, Iraq
 
+30
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 33
 NAME:
 
@@ -2288,12 +2335,6 @@ FINE TEXTILE STATE COMPANY
 Address:
 
 P.O. Box 2, Hilla, Iraq
-
-30
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 34
 NAME:
@@ -2353,10 +2394,6 @@ Basrah, Iraq
 Kerbala, Iraq
 Diwaniya, Iraq
 Najaf, Iraq
-Mosul, Iraq
-Arbil, Iraq
-Kirkuk, Iraq
-Nasiriya, Iraq
 
 31
 
@@ -2364,6 +2401,10 @@ Nasiriya, Iraq
 
 Aussenhandel
 
+Mosul, Iraq
+Arbil, Iraq
+Kirkuk, Iraq
+Nasiriya, Iraq
 Samawa, Iraq
 Baquba, Iraq
 Amara, Iraq
@@ -2422,6 +2463,12 @@ Address:
 
 P.O. Box 240, Hay Al-Wihda, Al-Wathik Square, Baghdad, Iraq
 
+32
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 43
 NAME:
 
@@ -2431,12 +2478,6 @@ DRAIN
 Address:
 
 P.O. Box 113, Nassiriyah, Iraq
-
-32
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 44
 NAME:
@@ -2498,6 +2539,12 @@ Address:
 
 P.O. Box 1033, Al-Tahreer Square, South Gate, Baghdad, Iraq
 
+33
+
+946.206
+
+Aussenhandel
+
 49
 NAME:
 
@@ -2506,12 +2553,6 @@ IDLEB COMPANY FOR SPINNING
 Address:
 
 P.O. Box 9, Idleb, Iraq
-
-33
-
-946.206
-
-Aussenhandel
 
 50
 NAME:
@@ -2580,6 +2621,12 @@ Address:
 
 P.O. Box 29029, Za’Faraniya, Baghdad, Iraq
 
+34
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 57
 NAME:
 
@@ -2590,17 +2637,13 @@ Address:
 Baghdad International Fair, Al Mansour, P.O. Box 6188,
 Baghdad, Iraq
 
-34
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 58
 NAME:
-Addresses:
 
 IRAQI LIFE INSURANCE COMPANY
+
+Addresses:
+
 Aqaba Bin Nafie Square, P.O. Box 989, Baghdad, Iraq
 P.O. Box 989, Karradah Al Sharkiya, Baghdad, Iraq
 
@@ -2646,6 +2689,12 @@ Address:
 
 P.O. Box 37, Basrah, Iraq
 
+35
+
+946.206
+
+Aussenhandel
+
 62
 NAME:
 
@@ -2655,12 +2704,6 @@ Address:
 
 P.O. Box 2339, Alwiyah, Za’Faraniya, Industrial Area, Baghdad,
 Iraq
-
-35
-
-946.206
-
-Aussenhandel
 
 63
 NAME:
@@ -2727,6 +2770,12 @@ Address:
 
 P.O. Box 17, Al Masbah, Baghdad, Iraq
 
+36
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 68
 NAME:
 
@@ -2744,12 +2793,6 @@ Addresses:
 
 P.O. Box 25, Kut, Iraq; Kut Opp, Al-Zahra Town, Iraq
 P.O. Box 5613, South Gate, Kut, Iraq
-
-36
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 69
 NAME:
@@ -2799,11 +2842,19 @@ P.O. Box 19055, Palestine Street, near Al-Shaab Stadium, Baghdad, Iraq
 
 74
 NAME:
-Addresses:
 
 MAYSAN SUGAR STATE ENTERPRISE
+
+Addresses:
+
 P.O. Box 9, Amara, Maysan, Iraq
 P.O. Box 3028, Maysan, Iraq
+
+37
+
+946.206
+
+Aussenhandel
 
 75
 NAME:
@@ -2813,12 +2864,6 @@ MISHRAQ SULPHUR STATE ENTERPRISE
 Address:
 
 P.O. Box 54, Al Ishraq-Ninawa, Mosul, Iraq
-
-37
-
-946.206
-
-Aussenhandel
 
 76
 NAME:
@@ -2888,6 +2933,12 @@ Address:
 
 Rashid Street, P.O. Box 11387, Baghdad, Iraq
 
+38
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 83
 NAME:
 
@@ -2896,12 +2947,6 @@ NATIONAL CHEMICAL AND PLASTIC COMPANY
 Address:
 
 P.O. Box 2302, Alwiya/Baghdad Za’afaraniya, Baghdad, Iraq
-
-38
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 84
 NAME:
@@ -2958,6 +3003,12 @@ Address:
 
 P.O. Box 5664, Kadhumia, Baghdad, Iraq
 
+39
+
+946.206
+
+Aussenhandel
+
 90
 NAME:
 
@@ -2970,12 +3021,6 @@ NATIONAL TOBACCO STATE ENTERPRISE
 Address:
 
 P.O. Box 6, Arbil, Iraq
-
-39
-
-946.206
-
-Aussenhandel
 
 91
 NAME:
@@ -3037,6 +3082,12 @@ Addresses:
 Saddoun St., Baghdad, Iraq
 P.O. Box 5982, Al-Masbah, Baghdad, Iraq
 
+40
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 97
 NAME:
 
@@ -3047,12 +3098,6 @@ Address:
 
 P.O. Box 14186, Baghdad-Bab-Al-Mu’adham, near Engineering
 College, Baghdad, Iraq
-
-40
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 98
 NAME:
@@ -3118,6 +3163,12 @@ Address:
 P.O. Box 5798, South Gate, Al-Jumhuriyah St., Building no.
 192, Baghdad, Iraq
 
+41
+
+946.206
+
+Aussenhandel
+
 104
 NAME:
 
@@ -3126,12 +3177,6 @@ STATE AGRICULTURAL ESTABLISHMENT IN ISHAQI
 Address:
 
 Dujail - Salah Eldin, Iraq
-
-41
-
-946.206
-
-Aussenhandel
 
 105
 NAME:
@@ -3276,12 +3321,6 @@ Address:
 
 P.O. Box 5784, Baghdad, Iraq
 
-43
-
-946.206
-
-Aussenhandel
-
 115
 NAME:
 
@@ -3293,7 +3332,13 @@ A.K.A.
 STATE CONTRACTING COMPANY FOR PILING AND
 FOUNDATIONS
 
+43
+
+946.206
+
 Address:
+
+Aussenhandel
 
 P.O. Box 22072, Al-Nahtha, near Sharki Baghdad Station,
 Baghdad, Iraq
@@ -3362,12 +3407,6 @@ Address:
 
 Zaafarania, Muasker Al-Rasheed, P.O. Box 2418, Baghdad, Iraq
 
-44
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 120
 NAME:
 
@@ -3381,13 +3420,17 @@ Address:
 
 P.O. Box 138, Iskandariya-Babylon, Iraq
 
+44
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 121
 NAME:
-
-STATE ENTERPRISE FOR BRICKS INDUSTRIES
-
 Addresses:
 
+STATE ENTERPRISE FOR BRICKS INDUSTRIES
 Khalid Bin Walid Street, Baghdad, Iraq
 P.O. Box 3007, St. 52, The Unity Square, Baghdad, Iraq
 
@@ -3437,12 +3480,6 @@ Addresses:
 P.O. Box 5689, Sara Khatoon Camp, Baghdad, Iraq
 P.O. Box 2108, Al-Za’afaraniya, Baghdad, Iraq
 
-45
-
-946.206
-
-Aussenhandel
-
 126
 NAME:
 
@@ -3465,6 +3502,12 @@ Address:
 
 P.O. Box 74, Basrah, Iraq
 
+45
+
+946.206
+
+Aussenhandel
+
 128
 NAME:
 
@@ -3477,9 +3520,11 @@ Ramadi, Al Anbar, Iraq
 
 129
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR GYPSUM INDUSTRIES
+
+Addresses:
+
 Nidhal Street, P.O. Box 3176, Baghdad, Iraq
 P.O. Box 3176, Sa’doon St., Baghdad, Iraq
 
@@ -3498,9 +3543,11 @@ Al Nasir Square, Arbil, Iraq
 
 131
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR IRON AND STEEL INDUSTRIES
+
+Addresses:
+
 Khor Al Zubair, P.O. Box 309, Basrah, Iraq
 P.O. Box 438, Khur Al-Zubair, Basrah, Iraq
 
@@ -3512,12 +3559,6 @@ STATE ENTERPRISE FOR IRRIGATION PROJECTS
 Address:
 
 Karantina, near Sarafiya Bridge, Baghdad, Iraq
-
-46
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 133
 NAME:
@@ -3543,6 +3584,12 @@ Address:
 
 P.O. Box 416, Bashrah, Kerbala, Iraq
 
+46
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
+
 135
 NAME:
 
@@ -3555,9 +3602,11 @@ Daura, P.O. Box 12014, Baghdad, Iraq
 
 136
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR MECHANICAL INDUSTRIES
+
+Addresses:
+
 P.O. Box 5763, Iskandariya, Iraq
 P.O. Box 367, Iskandariyah-Babylon Governate, Iraq
 
@@ -3573,9 +3622,11 @@ Khor Al Zubair, P.O. Box 933, Basrah, Iraq
 
 138
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR PHOSPHATES
+
+Addresses:
+
 P.O. Box 5954, East Gate, Sadoon St., Baghdad, Iraq
 P.O. Box 5954, South Gate, Al-Kaim, Anbar, Baghdad, Iraq
 
@@ -3587,12 +3638,6 @@ STATE ENTERPRISE FOR PULP AND PAPER INDUSTRIES
 Address:
 
 P.O. Box 248, Hartha District, Basrah, Iraq
-
-47
-
-946.206
-
-Aussenhandel
 
 140
 NAME:
@@ -3612,6 +3657,12 @@ STATE ENTERPRISE FOR RUBBER INDUSTRIES
 Address:
 
 P.O. Box 71, Diwaniya, Iraq
+
+47
+
+946.206
+
+Aussenhandel
 
 142
 NAME:
@@ -3659,17 +3710,13 @@ P.O. Box 2379, Muaskar Al Rashid Road, Baghdad, Iraq
 
 146
 NAME:
-Addresses:
 
 STATE ENTERPRISE FOR WOOD INDUSTRIES
+
+Addresses:
+
 Abu Sukhair, P.O. Box 20, Najaf, Iraq
 Manadhira, Al-Najaf, Iraq
-
-48
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 147
 NAME:
@@ -3690,6 +3737,12 @@ TOURIST UTILITIES
 Address:
 
 P.O. Box 1113, Khalid Ibn Al-Waleed St., Baghdad, Iraq
+
+48
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
 
 149
 NAME:
@@ -3739,12 +3792,6 @@ Address:
 
 P.O. Box, 6073, Al-Mansoor, Baghdad, Iraq
 
-49
-
-946.206
-
-Aussenhandel
-
 154
 NAME:
 
@@ -3763,6 +3810,12 @@ STATE ESTABLISHMENT FOR SLAUGHTERING HOUSES
 Address:
 
 Dora, Baghdad, Iraq
+
+49
+
+946.206
+
+Aussenhandel
 
 156
 NAME:
@@ -3821,12 +3874,6 @@ Address:
 
 Ninewa Governorate, Mosul, Iraq
 
-50
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 162
 NAME:
 
@@ -3845,6 +3892,12 @@ STATE OIL MARKETING ORGANIZATION
 Address:
 
 P.O. Box 5118, Khanat Al-Jaysh, Baghdad, Iraq
+
+50
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
 
 164
 NAME:
@@ -3890,12 +3943,6 @@ Address:
 Zafaraniya Area, near Post Office, Baghdad, Iraq; P.O. Box
 3073, Karadde Charkieya/Erkhaita, Baghdad, Iraq
 
-51
-
-946.206
-
-Aussenhandel
-
 166
 NAME:
 
@@ -3929,9 +3976,15 @@ Addresses:
 Museum Square, Karkh, Baghdad, Iraq
 Mosul, left side, near Al Hurya Bridge, P.O. Box 368, Baghdad,
 Iraq
+
+51
+
+946.206
+
+Aussenhandel
+
 Karkh, Karadat Mariam, Baghdad, Iraq
 Maysan, Iraq
-
 167
 NAME:
 
@@ -3974,12 +4027,6 @@ P.O. Box 230, Basrah, Iraq
 P.O. Box 14171 Jumhuriya St., Maidan Building no. 9, Baghdad,
 Iraq
 
-52
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 170
 NAME:
 
@@ -4009,7 +4056,13 @@ A.K.A.
 
 STATE ENTERPRISE FOR INLAND FISHERIES
 
+52
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
 Addresses:
+
+946.206
 
 P.O. Box 3296, near Aqaba Bin Nafa Square, Baghdad, Iraq
 P.O. Box 260, Basrah, Iraq
@@ -4055,12 +4108,6 @@ A.K.A.
 GENERAL ESTABLISHMENT FOR EXECUTION OF LAND
 RECLAMATION CONTRACTS
 
-53
-
-946.206
-
-Aussenhandel
-
 A.K.A.
 
 GENERAL ESTABLISHMENT FOR LAND RECLAMATION
@@ -4077,6 +4124,12 @@ Amiriya, Abu Gharib, P.O. Box 6161, Baghdad, Iraq
 P.O. Box 6061, Aamrlya 7, Nisan, Iraq
 P.O. Box 609, Al-Sadoon St., Baghdad, Iraq
 P.O. Box 27, Wasit Province, Kut, Iraq
+
+53
+
+946.206
+
+Aussenhandel
 
 175
 NAME:
@@ -4142,12 +4195,6 @@ Address:
 
 Khullani St., Baghdad, Iraq
 
-54
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 178
 NAME:
 
@@ -4158,6 +4205,12 @@ Addresses:
 P.O. Box 2387, Alwiyah, Saadoon St., Karrada Al Basra,
 Baghdad, Iraq
 Al-Masbah, near Al Fatih Square, Baghdad, Iraq
+
+54
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
 
 179
 NAME:
@@ -4214,12 +4267,6 @@ Address:
 
 P.O. Box 352, Um Qasr, Basrah, Iraq
 
-55
-
-946.206
-
-Aussenhandel
-
 185
 NAME:
 
@@ -4230,6 +4277,12 @@ Addresses:
 Al Ljtimai Building, Jumhuriya St. (Al Khullani Square), P.O.
 Box 5948, Baghdad, Iraq
 235/306 Husam Aldin St., near Al-Fateh Square, Baghdad, Iraq
+
+55
+
+946.206
+
+Aussenhandel
 
 186
 NAME:
@@ -4288,12 +4341,6 @@ Address:
 
 Saadoun St., P.O. Box 3164, Baghdad, Iraq
 
-56
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 191
 NAME:
 
@@ -4307,6 +4354,12 @@ Address:
 
 Arasat Al Hindya St., Salman Daoud Al Haydar Building, P.O.
 Box 602, Baghdad, Iraq
+
+56
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+
+946.206
 
 192
 NAME:
@@ -4371,12 +4424,6 @@ Address:
 
 P.O. Box 108, Nassiriyah, Iraq
 
-57
-
-946.206
-
-Aussenhandel
-
 197
 NAME:
 
@@ -4389,6 +4436,12 @@ Ibrahim Saeed Lootah Building, Al Ramool Street, P.O. Box
 Lootah Building, Airport Road, near Aviation Club, Rashidya,
 Dubai, United Arab Emirates
 Villa in the Harasiyah area, Baghdad, Iraq
+
+57
+
+946.206
+
+Aussenhandel
 
 198
 NAME:
@@ -4463,20 +4516,22 @@ Address:
 
 Panama
 
+203
+NAME:
+
+Al-ARABI TRADING COMPANY
+
+Addresses:
+
+Hai Babil, Lane 11, District 929, Baghdad, Iraq
+Hai Al-Wahda, Lane 15, Area 902, Office 10, Baghdad, Iraq
+P.O. Box 2337, Alwiyah, Baghdad, Iraq
+
 58
 
 Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
-
-203
-NAME:
-Addresses:
-
-Al-ARABI TRADING COMPANY
-Hai Babil, Lane 11, District 929, Baghdad, Iraq
-Hai Al-Wahda, Lane 15, Area 902, Office 10, Baghdad, Iraq
-P.O. Box 2337, Alwiyah, Baghdad, Iraq
 
 204
 NAME:

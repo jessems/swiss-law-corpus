@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2004-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040513-fr-pdf-a.pdf"
+version: "2004-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040520-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République d’Irak1
 
 946.206
 
-du 7 août 1990 (Etat le 18 mai 2004)
+du 7 août 1990 (Etat le 25 mai 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -50,15 +50,14 @@ L’exportation illégale d’un bien culturel irakien est présumée lorsqu’i
 que celui-ci se trouvait en République d’Irak après le 2 août 1990.
 Art. 28
 
-Gel des avoirs
+Gel des avoirs et des ressources économiques9
 
-1 Sont gelés les avoirs :
+1 Sont gelés les avoirs et les ressources économiques:
 
 a.
 
-appartenant à ou sous contrôle de l’ancien gouvernement irakien ou
-d’entreprises ou de corporations sous le contrôle de celui-ci. Les avoirs des
-représentations irakiennes en Suisse ne tombent pas sous le coup de ce gel;
+appartenant à ou sous contrôle de l’ancien gouvernement irakien ou d’entreprises ou de corporations sous le contrôle de celui-ci. Ne tombent pas sous le
+coup de ce gel les avoirs et les ressources économiques des représentations
 
 RO 1990 1316
 1
@@ -78,6 +77,8 @@ RS 946.202
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 8
 Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+9
+Nouvelle teneur selon le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
 
 1
 
@@ -85,6 +86,9 @@ Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 Commerce extérieur
 
+irakiennes en Suisse ainsi que les avoirs et les ressources économiques qui
+ont été déposés en Suisse par des entreprises ou des corporations publiques
+irakiennes ou qui leur ont été versés ou transférés après le 22 mai 2003;
 b.
 
 appartenant à ou sous contrôle de hauts responsables de l’ancien gouvernement irakien ou des membres de leurs proches familles;
@@ -93,69 +97,88 @@ c.
 
 appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes
 contrôlées par des personnes visées par la let. b ou gérées par des personnes
-agissant au nom ou selon les instructions de personnes visées par la let. b.
+agissant au nom ou selon les instructions de personnes visées par la let. b.10
 
-2 Les personnes physiques, entreprises et corporations visées par l’al. 1 sont menti-
+2 Les personnes physiques, entreprises et corporations visées par l’al. 1 sont men-
 
-onnées à l’annexe. Le Département fédéral de l’économie établit l’annexe d’après
-les données de l’Organisation des Nations Unies.9
+tionnées à l’annexe. Le Département fédéral de l’économie établit l’annexe d’après
+les données de l’Organisation des Nations Unies.11
 3 Le Secrétariat d’Etat à l’économie (seco) peut, après avoir consulté les offices
-compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués et des
-transferts de biens en capital gelés afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.
 
-Art. 2a10
+compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des
+transferts de biens en capital gelés et le déblocage de ressources économiques gelées
+afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.12
+Art. 2a13
 
-Déclarations obligatoires11
+Déclarations obligatoires14
 
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut
 
 admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent
-les déclarer sans délai au seco.12
-2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des
-avoirs gelés.
+les déclarer sans délai au seco.15
+1bis Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au seco.16
+2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
+avoirs et des ressources économiques gelés.17
 3 Les personnes ou les institutions en possession de biens culturels au sens de
 
-l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.13
-Art. 2b14
+l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.18
+Art. 2b19
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 a.
 
-9
 10
 11
 12
 13
 14
+15
+16
+17
+18
+19
 
 2
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de
-contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-
+Nouvelle teneur selon le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2004 (RO 2004 2455).
+Nouvelle teneur selon le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
+Nouvelle teneur selon le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 
 Mesures économiques envers la République d'Irak – O
 
-b.
-
 946.206
 
-gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers.
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
+options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
+ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de
+contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
+fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+b.
 
-Art. 315
+gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
+
+c.20 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+d.21 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+Art. 2c22
+
+Mise en œuvre du gel des ressources économiques
+
+Sur instruction du seco, les autorités compétentes prennent les mesures nécessaires
+pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre
+foncier ou la saisie ou la mise sous scellé des biens de luxe.
+Art. 323
 
 Prétentions en garantie
 
@@ -165,8 +188,25 @@ l’exécution a été rendue directement ou indirectement impossible en raison 
 a. le gouvernement irakien;
 b. les personnes physiques ou morales en Irak;
 c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
-Art. 416
-Art. 4a17
+
+20
+21
+22
+23
+
+Introduite par le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
+Introduite par le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
+Introduit par le ch. I de l'O du 18 mai 2004 (RO 2004 2581).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+
+3
+
+946.206
+
+Commerce extérieur
+
+Art. 424
+Art. 4a25
 
 Immunité
 
@@ -184,25 +224,44 @@ c.
 
 Le produit de la vente de pétrole et de produits pétroliers au sens de la let. a.
 
-Art. 4b18
-Art. 4c19
+Art. 4b26
+Art. 4c27
 
 Contrôles
 
 1 Le seco procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 3
+
 Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de
-la culture.20
+la culture.28
+Art. 529
 
-15
-16
-17
-18
-19
-20
+Dispositions pénales
 
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+1 Quiconque aura violé les dispositions des art. 1, 1a, 2 ou 3 sera puni conformément
+
+à l’art. 9 de la loi sur les embargos.30
+1bis Quiconque aura violé les dispositions de l’art. 2a sera puni conformément à
+l’art. 10 de la loi sur les embargos.31
+2 Le seco est chargé de la poursuite et du jugement des infractions
+
+au sens des art. 9
+et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+
+3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
+
+24
+25
+26
+27
+28
+29
+30
+31
+
+4
+
 Abrogé par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003 (RO 2003 1887).
@@ -211,30 +270,17 @@ du 30 oct. 2002 (RO 2002 3959).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3959).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3959).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 
-3
+Mesures économiques envers la République d'Irak – O
 
 946.206
-Art. 521
 
-Commerce extérieur
-
-Dispositions pénales
-
-1 Quiconque aura violé les dispositions des art. 1, 1a, 2 ou 3 sera puni conformément
-
-à l’art. 9 de la loi sur les embargos.22
-1bis Quiconque aura violé les dispositions de l’art. 2a sera puni conformément à
-l’art. 10 de la loi sur les embargos.23
-2 Le seco est chargé de la poursuite et du jugement des infractions
-
-au sens des art. 9
-et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
-
-3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
-
-Art. 5a24
-Art. 625
+Art. 5a32
+Art. 633
 Art. 7
 
 Dispositions transitoires et entrée en vigueur
@@ -244,26 +290,20 @@ Dispositions transitoires et entrée en vigueur
 trée en vigueur, n’étaient pas encore menées à terme par une exécution bilatérale.
 2 La présente ordonnance entre en vigueur le 7 août 1990, à 11 heures.
 
-21
-22
-23
-24
-25
+32
+33
 
-4
-
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3959).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
-Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
 du 30 oct. 2002 (RO 2002 3959).
 Abrogé par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
-Mesures économiques envers la République d'Irak – O
+5
 
 946.206
-Annexe26
+
+Commerce extérieur
+
+Annexe34
 (art. 2, al. 2)
 
 Personnes physiques, entreprises et corporations visées par les
@@ -322,19 +362,18 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-26
+34
 
-Saddam’s second son; Oversaw Special Republican Guard,
-Special Security Organization, and Republican Guard
+6
+
+Saddam’s second son; Oversaw Special Republican Guard, Special Security Organization, and Republican Guard
 
 Introduite par le ch. II de l’O du 28 mai 2003 (RO 2003 1887). Nouvelle teneur selon le
 ch. II de l’O du 12 mai 2004 (RO 2004 2455).
 
-5
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (3)
 NAME:
@@ -350,8 +389,7 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-Saddam’s Eldest Son; Leader Of Paramilitary Organization
-Fedayeen Saddam
+Saddam’s Eldest Son; Leader Of Paramilitary Organization Fedayeen Saddam
 
 (4)
 NAME:
@@ -415,13 +453,12 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-6
-
 Deputy Commander-in-Chief of Iraqi Military, Deputy Secretary, Ba’th Party Regional Command, Vice Chairman, Revolutionary Command Council
-
-Mesures économiques envers la République d'Irak – O
+7
 
 946.206
+
+Commerce extérieur
 
 (7)
 NAME:
@@ -454,8 +491,7 @@ NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman; Former Governor of
-Karbala and An Najaf; Former Minister of Agriculture and
-Agrarian Reform (1986–1987)
+Karbala and An Najaf; Former Minister of Agriculture and Agrarian Reform (1986–1987)
 
 (9)
 NAME:
@@ -475,6 +511,7 @@ Former Prime Minister
 
 (10)
 Kamal Mustafa Abdallah
+
 NAME:
 
 ‫آﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ‬
@@ -490,14 +527,14 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+8
+
 Republican Guard Secretary; Led Special Republican Guards
 and commanded both Republican Guard Corps
 
-7
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (11)
 NAME:
@@ -570,13 +607,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-8
-
 Republican Guard Chief Of Staff
 
-Mesures économiques envers la République d'Irak – O
+9
 
 946.206
+
+Commerce extérieur
 
 (15)
 NAME:
@@ -645,14 +682,14 @@ c. 1941, ar-Rashidiyah, suburb of Baghdad
 NATIONALITY: Iraq
 1483 BASIS:
 
+10
+
 Ba,th Party Military Bureau Deputy Chairman; Labor and Social
 Affairs Minister (1993–1996)
 
-9
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (19)
 NAME:
@@ -723,13 +760,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-10
-
 Deputy Head of Tribal Affairs in Presidential Office
 
-Mesures économiques envers la République d'Irak – O
+11
 
 946.206
+
+Commerce extérieur
 
 (23)
 NAME:
@@ -806,13 +843,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+12
+
 Governor of Basrah
 
-11
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (27)
 NAME:
@@ -892,13 +929,13 @@ c. 1948
 
 NATIONALITY: Iraq
 1483 BASIS:
-12
 
 Director, Military Intelligence
-
-Mesures économiques envers la République d'Irak – O
+13
 
 946.206
+
+Commerce extérieur
 
 (32)
 NAME:
@@ -979,13 +1016,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+14
+
 Head, National Monitoring Directorate
 
-13
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (35)
 NAME:
@@ -1055,14 +1092,14 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-14
-
 Presidential Advisor; Permanent Representative to UN (Geneva),
 1989–1998; Head, Iraqi Intelligence Services, early 1980s; HalfBrother of Saddam Hussein
 
-Mesures économiques envers la République d'Irak – O
+15
 
 946.206
+
+Commerce extérieur
 
 (39)
 NAME:
@@ -1078,10 +1115,9 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-Member, Ba’th Party Regional Command; Head, Biological
-Laboratories, Military Industrial Organization, mid-1990s;
-Former Head, Student and Youth Bureau, Ba’th Party; Former
-Head, Professional Bureau Of Women’s Affairs;
+Member, Ba’th Party Regional Command; Head, Biological Laboratories, Military Industrial Organization, mid-1990s; Former
+Head, Student and Youth Bureau, Ba’th Party; Former Head,
+Professional Bureau Of Women’s Affairs;
 
 (40)
 NAME:
@@ -1132,13 +1168,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+16
+
 Ba’th Party Regional Command Chairman, East Baghdad;
 
-15
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (43)
 NAME:
@@ -1160,8 +1196,7 @@ NATIONALITY: Iraq
 1483 BASIS:
 
 Minister Of Higher Education and Research, 1992–1997,
-2001–2003; Minister Of Culture, 1997–2001; Director and
-Deputy Director, Iraqi Atomic Energy Organization, 1980s;
+2001–2003; Minister Of Culture, 1997–2001; Director and Deputy Director, Iraqi Atomic Energy Organization, 1980s;
 
 PASSPORT:
 
@@ -1210,13 +1245,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-16
-
 Ba’th Party Regional Command Chairman, Al-Muthanna
 
-Mesures économiques envers la République d'Irak – O
+17
 
 946.206
+
+Commerce extérieur
 
 (47)
 NAME:
@@ -1281,13 +1316,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+18
+
 Ba’th Party Regional Command Chairman, Maysan
 
-17
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (51)
 NAME:
@@ -1332,8 +1367,7 @@ Qaid Hussein Al-Awadi
 NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, Ninawa; Former
-Governor of An-Najaf, c. 1998–2002
+Ba’th Party Regional Command Chairman, Ninawa; Former Governor of An-Najaf, c. 1998–2002
 
 (54)
 NAME:
@@ -1365,14 +1399,12 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-18
-
-Ba’th Party Regional Command Chairman, Salah Ad-Din;
-Former Undersecretary for Security Affairs, Foreign Ministry
-
-Mesures économiques envers la République d'Irak – O
+Ba’th Party Regional Command Chairman, Salah Ad-Din; Former Undersecretary for Security Affairs, Foreign Ministry
+19
 
 946.206
+
+Commerce extérieur
 
 (56)
 NAME:
@@ -1391,10 +1423,8 @@ NATIONALITY: Iraq
 Wife of Saddam Hussein (listed above). Sajida Khayrallah Tilfah
 is Saddam Hussein’s first wife and cousin who bore him five
 children (he currently has at least six children), including Qusay
-Saddam Hussein and Uday Saddam Hussein, both of whom
-occupied senior positions in the former Iraqi regime. She is
-Saddam Hussein’s only officially recognized wife (Saddam
-Hussein currently has at least two wives).
+Saddam Hussein and Uday Saddam Hussein, both of whom occupied senior positions in the former Iraqi regime. She is Saddam Hussein’s only officially recognized wife (Saddam Hussein
+currently has at least two wives).
 
 (57)
 NAME:
@@ -1410,8 +1440,7 @@ DPOB:
 NATIONALITY: Iraqi
 1483 BASIS:
 
-Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
-(listed above)
+Daughter of Sajida Khayrallah Tilfah and Saddam Hussein (listed above)
 
 ADDRESS:
 
@@ -1431,18 +1460,17 @@ DPOB:
 NATIONALITY: Iraqi
 1483 BASIS:
 
-Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
-(listed above)
+Daughter of Sajida Khayrallah Tilfah and Saddam Hussein (listed above)
 
 ADDRESS:
 
 Amman, Jordan
 
-19
+20
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (59)
 NAME:
@@ -1458,8 +1486,7 @@ DPOB:
 NATIONALITY: Iraqi
 1483 BASIS:
 
-Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
-(listed above)
+Daughter of Sajida Khayrallah Tilfah and Saddam Hussein (listed above)
 
 (60)
 NAME:
@@ -1503,13 +1530,13 @@ DPOB:
 NATIONALITY: Iraqi
 1483 BASIS:
 
-20
-
 Son of Samira Shahbandar and Saddam Hussein (listed above)
 
-Mesures économiques envers la République d'Irak – O
+21
 
 946.206
+
+Commerce extérieur
 
 (62)
 NAME:
@@ -1580,11 +1607,11 @@ ADDRESS:
 
 Geneva, Switzerland
 
-21
+22
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (65)
 NAME:
@@ -1655,11 +1682,11 @@ ADDRESS:
 
 Iraq
 
-22
-
-Mesures économiques envers la République d'Irak – O
+23
 
 946.206
+
+Commerce extérieur
 
 (68)
 NAME:
@@ -1733,11 +1760,11 @@ ADDRESS:
 
 Iraq
 
-23
+24
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 (71)
 NAME:
@@ -1827,11 +1854,11 @@ No. H0044232 (Iraqi)
 
 [See entity no. 199 under the list of entities]
 
-24
-
-Mesures économiques envers la République d'Irak – O
+25
 
 946.206
+
+Commerce extérieur
 
 (75)
 NAME:
@@ -1914,11 +1941,11 @@ Address:
 
 Rashid Street, Baghdad, Iraq
 
-25
+26
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 4
 NAME:
@@ -2004,11 +2031,11 @@ Address:
 
 P.O. Box 2147, Alwiya, Al-Za’Faraniya, Baghdad, Iraq
 
-26
-
-Mesures économiques envers la République d'Irak – O
+27
 
 946.206
+
+Commerce extérieur
 
 10
 NAME:
@@ -2085,11 +2112,11 @@ Address:
 
 Khulafa Street, Khulafa Square, Baghdad, Iraq
 
-27
+28
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 18
 NAME:
@@ -2161,11 +2188,11 @@ Address:
 
 P.O. Box 986, Alwiya, Al Sadoon Park Area, Baghdad, Iraq
 
-28
-
-Mesures économiques envers la République d'Irak – O
+29
 
 946.206
+
+Commerce extérieur
 
 25
 NAME:
@@ -2236,11 +2263,11 @@ Addresses:
 P.O. Box 79, Diwaniya, Qadisiya, Iraq
 P.O. Box 15, Diwaniyah, Iraq
 
-29
+30
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 31
 NAME:
@@ -2309,11 +2336,11 @@ Address:
 
 P.O. Box 21015, Battawin, Baghdad, Iraq
 
-30
-
-Mesures économiques envers la République d'Irak – O
+31
 
 946.206
+
+Commerce extérieur
 
 38
 NAME:
@@ -2368,11 +2395,11 @@ Addresses:
 P.O. Box 170, entrance to Hurriyah City, Baghdad, Iraq
 P.O. Box 17011, entrance of Huriah City, Baghdad, Iraq
 
-31
+32
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 41
 NAME:
@@ -2449,12 +2476,11 @@ Address:
 
 P.O. Box 10028, Karrada, no. 19, Hay Al-Wadha, Mahala (904),
 Baghdad, Iraq
-
-32
-
-Mesures économiques envers la République d'Irak – O
+33
 
 946.206
+
+Commerce extérieur
 
 47
 NAME:
@@ -2534,11 +2560,12 @@ ESTABLISHMENT
 Address:
 
 Broadcasting & TV Building, Salihiya, Karkh, Baghdad, Iraq
-33
+
+34
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 55
 NAME:
@@ -2582,9 +2609,8 @@ NAME:
 
 IRAQI NATIONAL OIL COMPANY (INOC)
 
-CENTRAL PETROLEUM ESTABLISHMENT
-Subsidiary or
-Associated Companies
+Subsidiary or As- CENTRAL PETROLEUM ESTABLISHMENT
+sociated Companies
 NORTHERN PETROLEUM ORGANIZATION
 SOUTHERN PETROLEUM ORGANIZATION
 STATE ESTABLISHMENT FOR EXPLORATION OF OIL
@@ -2597,11 +2623,11 @@ Iraq
 P.O. Box 1, Kirkuk, Iraq
 P.O. Box 240, Basrah, Iraq
 
-34
-
-Mesures économiques envers la République d'Irak – O
+35
 
 946.206
+
+Commerce extérieur
 
 60
 NAME:
@@ -2655,8 +2681,7 @@ IRAQI STATE ORGANIZATION OF IMPORTS
 
 Address:
 
-P.O. Box 5642, Al Masbah, Hay Babile Area, 29 Street 16
-Building no. 5, Baghdad, Iraq
+P.O. Box 5642, Al Masbah, Hay Babile Area, 29 Street 16 Building no. 5, Baghdad, Iraq
 
 65
 NAME:
@@ -2686,11 +2711,12 @@ Karrada Al Sharkiya, Nadhimiya, P.O. Box 10026, Baghdad,
 Iraq
 P.O. Box 10026, Jumhuriya Street, Khallani Square, Baghdad,
 Iraq
-35
+
+36
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 67
 NAME:
@@ -2770,11 +2796,11 @@ Address:
 P.O. Box 19055, Palestine Street, near Al-Shaab Stadium,
 Baghdad, Iraq
 
-36
-
-Mesures économiques envers la République d'Irak – O
+37
 
 946.206
+
+Commerce extérieur
 
 74
 NAME:
@@ -2851,11 +2877,11 @@ Address:
 
 P.O. Box 31, Nassiriyah, Iraq
 
-37
+38
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 82
 NAME:
@@ -2932,12 +2958,11 @@ NATIONAL STATE COMPANY FOR TEXTILE
 Address:
 
 P.O. Box 5664, Kadhumia, Baghdad, Iraq
-
-38
-
-Mesures économiques envers la République d'Irak – O
+39
 
 946.206
+
+Commerce extérieur
 
 90
 NAME:
@@ -3012,11 +3037,11 @@ Addresses:
 Saddoun St., Baghdad, Iraq
 P.O. Box 5982, Al-Masbah, Baghdad, Iraq
 
-39
+40
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 97
 NAME:
@@ -3093,11 +3118,11 @@ Address:
 P.O. Box 5798, South Gate, Al-Jumhuriyah St., Building no.
 192, Baghdad, Iraq
 
-40
-
-Mesures économiques envers la République d'Irak – O
+41
 
 946.206
+
+Commerce extérieur
 
 104
 NAME:
@@ -3181,11 +3206,12 @@ Addresses:
 P.O. Box 1118, Waziria, Baghdad, Iraq
 P.O. Box 9145, Al-Kadhmiyah, Al-Taji, Baghdad, Iraq
 4/356 Al Masbah Building, P.O. Box 1098, Baghdad, Iraq
-41
+
+42
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 110
 NAME:
@@ -3265,12 +3291,11 @@ Address:
 
 P.O. Box 22072, Al-Nahtha, near Sharki Baghdad Station,
 Baghdad, Iraq
-
-42
-
-Mesures économiques envers la République d'Irak – O
+43
 
 946.206
+
+Commerce extérieur
 
 116
 NAME:
@@ -3349,11 +3374,11 @@ Address:
 
 P.O. Box 138, Iskandariya-Babylon, Iraq
 
-43
+44
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 121
 NAME:
@@ -3431,11 +3456,11 @@ Address:
 
 P.O. Box 74, Basrah, Iraq
 
-44
-
-Mesures économiques envers la République d'Irak – O
+45
 
 946.206
+
+Commerce extérieur
 
 128
 NAME:
@@ -3513,11 +3538,11 @@ Address:
 
 P.O. Box 416, Bashrah, Kerbala, Iraq
 
-45
+46
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 135
 NAME:
@@ -3587,11 +3612,11 @@ Address:
 
 P.O. Box 71, Diwaniya, Iraq
 
-46
-
-Mesures économiques envers la République d'Irak – O
+47
 
 946.206
+
+Commerce extérieur
 
 142
 NAME:
@@ -3666,11 +3691,12 @@ TOURIST UTILITIES
 Address:
 
 P.O. Box 1113, Khalid Ibn Al-Waleed St., Baghdad, Iraq
-47
+
+48
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 149
 NAME:
@@ -3747,12 +3773,11 @@ STATE ESTABLISHMENT OF HADITHA DAM
 Address:
 
 Haklanya, Haditha, Iraq
-
-48
-
-Mesures économiques envers la République d'Irak – O
+49
 
 946.206
+
+Commerce extérieur
 
 157
 NAME:
@@ -3821,11 +3846,11 @@ Address:
 
 P.O. Box 5118, Khanat Al-Jaysh, Baghdad, Iraq
 
-49
+50
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 164
 NAME:
@@ -3906,12 +3931,11 @@ Mosul, left side, near Al Hurya Bridge, P.O. Box 368, Baghdad,
 Iraq
 Karkh, Karadat Mariam, Baghdad, Iraq
 Maysan, Iraq
-
-50
-
-Mesures économiques envers la République d'Irak – O
+51
 
 946.206
+
+Commerce extérieur
 
 167
 NAME:
@@ -3989,11 +4013,11 @@ Addresses:
 P.O. Box 3296, near Aqaba Bin Nafa Square, Baghdad, Iraq
 P.O. Box 260, Basrah, Iraq
 
-51
+52
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 172
 NAME:
@@ -4068,11 +4092,11 @@ Address:
 
 Khayam Cinema St., Southgate, P.O. Box 302, Baghdad, Iraq
 
-52
-
-Mesures économiques envers la République d'Irak – O
+53
 
 946.206
+
+Commerce extérieur
 
 176
 NAME:
@@ -4152,11 +4176,11 @@ Address:
 
 P.O. Box 2301, Alwiya, Camp Sarah Khatoon, Baghdad, Iraq
 
-53
+54
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 181
 NAME:
@@ -4227,11 +4251,11 @@ Addresses:
 P.O. Box 602-5720, Baghdad, Iraq
 Al-Karradah Al Sharkiya, P.O. Box 5720, Baghdad, Iraq
 
-54
-
-Mesures économiques envers la République d'Irak – O
+55
 
 946.206
+
+Commerce extérieur
 
 188
 NAME:
@@ -4305,11 +4329,11 @@ Address:
 P.O. Box 526, Baghdad/Alwyiyah Kadhmiyah/Taji, Baghdad,
 Iraq
 
-55
+56
+
+Mesures économiques envers la République d'Irak – O
 
 946.206
-
-Commerce extérieur
 
 194
 NAME:
@@ -4397,12 +4421,11 @@ AVIATRANS ESTABLISHMENT
 Address:
 
 Ruggell, Liechtenstein
-
-56
-
-Mesures économiques envers la République d'Irak – O
+57
 
 946.206
+
+Commerce extérieur
 
 200
 NAME:
@@ -4483,10 +4506,4 @@ Address:
 
 Sadoon St, Al-Ani Building, first floor, Baghdad, Iraq
 
-57
-
-946.206
-
 58
-
-Commerce extérieur

@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq"
 lang: "it"
-version: "2004-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040513-it-pdf-a.pdf"
+version: "2004-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040520/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040520-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica dell’Iraq1
 
 946.206
 
-del 7 agosto 1990 (Stato 18 maggio 2004)
+del 7 agosto 1990 (Stato 25 maggio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -47,16 +47,14 @@ illegale di un bene culturale iracheno è presunta allorché sia
 provato che esso si trovava nella Repubblica dell’Iraq dopo il 2 agosto 1990.
 Art. 28
 
-Blocco di averi
+Blocco degli averi e delle risorse economiche9
 
-1 Sono bloccati gli averi:
+1 Sono bloccati gli averi e risorse economiche:
 
 a.
 
-di proprietà o sotto il controllo del precedente Governo iracheno oppure
-sotto il controllo di imprese o enti controllati dal precedente Governo
-iracheno. Il blocco non riguarda gli averi delle rappresentanze irachene in
-Svizzera;
+di proprietà o sotto il controllo del precedente Governo iracheno oppure sotto il controllo di imprese o enti controllati dal precedente Governo iracheno.
+Il blocco non riguarda gli averi e le risorse economiche delle rappresentanze
 
 RU 1990 1316
 1
@@ -76,6 +74,8 @@ RS 946.202
 Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 8
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+9
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2581).
 
 1
 
@@ -83,83 +83,104 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 
 Commercio con l'estero
 
+irachene in Svizzera nonché gli averi e le risorse economiche investiti in
+Svizzera da imprese o enti pubblici iracheni dopo il 22 maggio 2003 o che
+sono stati versati in loro favore o trasferiti loro dopo tale data;
 b.
 
-di proprietà o sotto il controllo di alti pubblici ufficiali del precedente
-Governo iracheno e dei loro famigliari diretti;
+di proprietà o sotto il controllo di alti pubblici ufficiali del precedente Governo iracheno e dei loro famigliari diretti;
 
 c.
 
 di proprietà o sotto il controllo di imprese o enti controllati a loro volta da
-persone di cui alla lettera b o gestiti da persone che agiscono in nome o
-secondo le istruzioni delle suddette persone.
+persone di cui alla lettera b o gestiti da persone che agiscono in nome o secondo le istruzioni delle suddette persone.10
 
 2 Le persone fisiche, imprese o enti interessati dalle misure menzionate nel capo-
 
 verso 1 sono elencati nell’allegato. Il Dipartimento federale dell’economia allestisce
-l’allegato in base alle direttive dell’Organizzazione delle Nazioni Unite.9
-3 Il Segretariato di Stato dell’economia (Seco), d’intesa con
+l’allegato in base alle direttive dell’Organizzazione delle Nazioni Unite.11
+3 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
-gli uffici competenti del
-Dipartimento federale degli affari esteri e del Dipartimento delle finanze, può
-autorizzare eccezionalmente prelievi da conti bloccati e trasferimenti di valori
-patrimoniali bloccati, se servono a tutelare interessi svizzeri o a prevenire casi di
-rigore.
-Art. 2a10
+Dipartimento delle finanze, il Segretariato di Stato dell’economia (Seco) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate se servono a
+tutelare interessi svizzeri o a prevenire casi di rigore.12
+Art. 2a13
 
-Dichiarazioni obbligatorie11
+Dichiarazioni obbligatorie14
 
 1 Le persone e le istituzioni che detengono o amministrano averi presumibilmente
 
 rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1
-devono dichiararli senza indugio al Seco.12
+devono dichiararli senza indugio al Seco.15
+1bis Le persone e le istituzioni che sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2
+capoverso 1 devono dichiararli senza indugio al Seco.16
 2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
-averi bloccati.
+
+averi e delle risorse economiche bloccati.17
 3 Le persone e le istituzioni in possesso di beni culturali secondo l’articolo 1a
 
-devono dichiararli senza indugio all’Ufficio federale della cultura.13
-Art. 2b14
+devono dichiararli senza indugio all’Ufficio federale della cultura.18
+Art. 2b19
 
 Definizioni
 
 Ai sensi della presente ordinanza valgono le seguenti definizioni:
+a.
 
-9
 10
 11
 12
 13
 14
+15
+16
+17
+18
+19
 
 2
 
-a.
+averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricogni-
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni,
-titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi
-o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a
-compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, cessioni fiduciarie, documenti che attestino la detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro
-strumento di finanziamento delle esportazioni;
-
-b.
-
-blocco degli averi: impedimento di ogni atto che permetta la gestione o
-l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
-istituti finanziari.
-
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2581).
 Nuovo testo giusta il n. I dell’O del 12 mag. 2004 (RU 2004 2455).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2581).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 864).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+Introdotto dal n. I dell'O del 18 mag. 2004 (RU 2004 2581).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2581).
 Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 864).
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
-Art. 315
-
 946.206
+
+zioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni,
+titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi
+o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a
+compensazione, garanzie, fideiussioni o altri impegni finanziari;
+accrediti, polizze di carico, cessioni fiduciarie, documenti che attestino la detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro
+strumento di finanziamento delle esportazioni;
+b.
+
+blocco degli averi: impedimento di ogni atto che permetta la gestione o
+l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
+istituti finanziari;
+
+c.20 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
+dal fatto che siano, materiali o immateriali, mobili o immobili, in particolare
+gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+d.21 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
+Art. 2c22
+
+Esecuzione del blocco delle risorse economiche
+
+Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari al
+blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
+divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
+lusso.
+Art. 323
 
 Prestazioni di garanzia
 
@@ -168,6 +189,12 @@ qui di seguito, se riconducibili a un contratto o a un affare la cui esecuzione 
 pregiudicata direttamente o indirettamente da misure decise dal Consiglio di
 sicurezza delle Nazioni Unite nell’ambito della risoluzione 661 (1990) e delle
 risoluzioni ad essa correlate:
+
+20
+21
+22
+23
+
 a.
 
 il precedente Governo iracheno;
@@ -181,8 +208,19 @@ c.
 persone fisiche o giuridiche che agiscono direttamente o indirettamente per
 conto o a favore di una delle persone menzionate nelle lettere a e b.
 
-Art. 416
-Art. 4a17
+Introdotta dal n. I dell'O del 18 mag. 2004 (RU 2004 2581).
+Introdotta dal n. I dell'O del 18 mag. 2004 (RU 2004 2581).
+Introdotto dal n. I dell'O del 18 mag. 2004 (RU 2004 2581).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+
+3
+
+946.206
+
+Commercio con l'estero
+
+Art. 424
+Art. 4a25
 
 Immunità
 
@@ -202,8 +240,8 @@ c.
 il ricavato della vendita di petrolio e di prodotti petroliferi secondo la
 lettera a.
 
-Art. 4b18
-Art. 4c19
+Art. 4b26
+Art. 4c27
 
 Controllo
 
@@ -211,39 +249,17 @@ Controllo
 2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 3 Il controllo delle misure in materia di beni culturali spetta all’Ufficio federale della
 
-cultura.20
-
-15
-16
-17
-18
-19
-20
-
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
-Abrogato dal n. I dell’O del 28 mag. 2003 (RU 2003 1887).
-Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta
-il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
-Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O
-del 30 ott. 2002 (RU 2002 3959).
-Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
-
-3
-
-946.206
-Art. 521
-
-Commercio con l'estero
+cultura.28
+Art. 529
 
 Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 1a, 2 o 3 della presente ordinanza è punito confor-
 
-memente all’articolo 9 della legge sugli embarghi.22
+memente all’articolo 9 della legge sugli embarghi.30
 1bis Chiunque viola l’articolo 2a della presente ordinanza è punito conformemente
 
-all’articolo 10 della legge sugli embarghi.23
+all’articolo 10 della legge sugli embarghi.31
 2 Le
 
 infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli
@@ -252,8 +268,35 @@ confische.
 
 3 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-Art. 5a24
-Art. 625
+24
+25
+26
+27
+28
+29
+30
+31
+
+4
+
+Abrogato dal n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta
+il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O
+del 30 ott. 2002 (RU 2002 3959).
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3959).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
+Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 864).
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
+
+Art. 5a32
+Art. 633
 Art. 7
 
 Disposizioni transitorie e entrata in vigore
@@ -263,26 +306,20 @@ Disposizioni transitorie e entrata in vigore
 adempimento bilaterale al momento dell’entrata in vigore.
 2 Essa entra in vigore il 7 agosto 1990 alle ore 11.
 
-21
-22
-23
-24
-25
+32
+33
 
-4
-
-Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3959).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
-Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 864).
 Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O
 del 30 ott. 2002 (RU 2002 3959).
 Abrogato dal n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+5
 
 946.206
-Allegato26
+
+Commercio con l'estero
+
+Allegato34
 (art. 2 cpv. 2)
 
 Persone fisiche, imprese o enti interessati dalle misure previste
@@ -337,7 +374,9 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-26
+34
+
+6
 
 Saddam’s second son; Oversaw Special Republican Guard,
 Special Security Organization, and Republican Guard
@@ -345,11 +384,9 @@ Special Security Organization, and Republican Guard
 Introdotto dal n. II dell’O del 28 mag. 2003 (RU 2003 1887). Nuovo testo giusta il n. II
 dell’O del 12 mag. 2004 (RU 2004 2455).
 
-5
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (3)
 NAME:
@@ -408,14 +445,14 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-6
-
 Presidential Advisor and Senior Member of Revolutionary
 Command Council
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+7
 
 946.206
+
+Commercio con l'estero
 
 (6)
 NAME:
@@ -486,13 +523,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+8
+
 Former Prime Minister
 
-7
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (10)
 Kamal Mustafa Abdallah
@@ -565,13 +602,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-8
-
 Armed Forces Chief Of Staff
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+9
 
 946.206
+
+Commercio con l'estero
 
 (14)
 NAME:
@@ -644,13 +681,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+10
+
 Air Force Commander
 
-9
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (18)
 NAME:
@@ -722,13 +759,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-10
-
 Head Of Tribal Affairs Office in Presidential Office
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+11
 
 946.206
+
+Commercio con l'estero
 
 (22)
 NAME:
@@ -803,11 +840,11 @@ Passport:
 
 (July 1997): No34409/129
 
-11
+12
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (26)
 NAME:
@@ -875,13 +912,13 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-12
-
 Minister of Interior
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+13
 
 946.206
+
+Commercio con l'estero
 
 (30)
 NAME:
@@ -961,11 +998,11 @@ Expires:
 
 Unknown
 
-13
+14
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (33)
 NAME:
@@ -1030,15 +1067,15 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-14
-
 Presidential Advisor; Director Of General Security, early 1990s;
 Chief, Iraqi Intelligence Services, 1990- 1991; Half-Brother of
 Saddam Hussein
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+15
 
 946.206
+
+Commercio con l'estero
 
 (37)
 NAME:
@@ -1110,15 +1147,15 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
+16
+
 Ba’th Party Regional Command Chairman, Diyala Deputy
 Commander, Southern Region, 1998- 2000; Former National
 Assembly Speaker
 
-15
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (41)
 NAME:
@@ -1190,13 +1227,13 @@ Yahia Abdallah Al-Ubaidi
 NATIONALITY: Iraq
 1483 BASIS:
 
-16
-
 Ba’th Party Regional Command Chairman, al-Basrah
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+17
 
 946.206
+
+Commercio con l'estero
 
 (45)
 NAME:
@@ -1273,13 +1310,13 @@ Rashid Taan Kathim
 
 NATIONALITY: Iraq
 1483 BASIS:
+18
 
 Ba’th Party Regional Command Chairman, al- Anbar
-17
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (50)
 NAME:
@@ -1344,14 +1381,14 @@ Qaid Hussein Al-Awadi
 NATIONALITY: Iraq
 1483 BASIS:
 
-18
-
 Ba’th Party Regional Command Chairman, Ninawa; Former
 Governor of An-Najaf, c. 1998–2002
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+19
 
 946.206
+
+Commercio con l'estero
 
 (54)
 NAME:
@@ -1429,11 +1466,11 @@ ADDRESS:
 
 Amman, Jordan
 
-19
+20
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (58)
 NAME:
@@ -1491,17 +1528,17 @@ DPOB:
 NATIONALITY: Iraqi
 1483 BASIS:
 
-20
-
 Wife of Saddam Hussein (listed above). Samira Shanbandar is
 Saddam Hussein’s second wife and mother to his third son. Her
 status as Saddam Hussein’s wife only became widely known
 after Uday Saddam Hussein publicly murdered the man he held
 responsible for Saddam Hussein’s introduction to Samira Shahbandar.
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+21
 
 946.206
+
+Commercio con l'estero
 
 (61)
 NAME:
@@ -1569,11 +1606,11 @@ ADDRESS:
 
 Geneva, Switzerland
 
-21
+22
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (64)
 NAME:
@@ -1644,11 +1681,11 @@ ADDRESS:
 
 Geneva, Switzerland
 
-22
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+23
 
 946.206
+
+Commercio con l'estero
 
 (67)
 NAME:
@@ -1721,11 +1758,11 @@ ADDRESS:
 
 Iraq
 
-23
+24
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 (70)
 NAME:
@@ -1797,11 +1834,11 @@ Baghdad, Iraq
 Government Official [see also entity no. 197 under the list of
 entities]
 
-24
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+25
 
 946.206
+
+Commercio con l'estero
 
 (73)
 NAME:
@@ -1879,13 +1916,13 @@ Syria
 NATIONALITY: Iraqi
 1483 BASIS:
 
+26
+
 [See entity no. 204 under the list of entities]
 
-25
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 Imprese o enti
 1
@@ -1950,11 +1987,11 @@ ADDRESS:
 
 Al Masarif Street, Baghdad, Iraq
 
-26
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+27
 
 946.206
+
+Commercio con l'estero
 
 5
 NAME:
@@ -2035,11 +2072,11 @@ ADDRESS:
 
 P.O. Box 22055, Al-Shaikh Omar Street, Baghdad, Iraq
 
-27
+28
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 12
 NAME:
@@ -2114,11 +2151,11 @@ ADDRESS:
 
 P.O. Box 5271, Khulafa Street, Khuilani Square, Baghdad, Iraq
 
-28
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+29
 
 946.206
+
+Commercio con l'estero
 
 20
 NAME:
@@ -2179,11 +2216,11 @@ ADDRESS:
 
 P.O. Box 20107, New Baghdad Aqaba Bin Nafii Square, Baghdad, Iraq
 
-29
+30
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 26
 NAME:
@@ -2262,11 +2299,11 @@ ADDRESS:
 
 Karh - Otaefia, near Steel Bridge, Baghdad, Iraq
 
-30
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+31
 
 946.206
+
+Commercio con l'estero
 
 33
 NAME:
@@ -2337,11 +2374,11 @@ Diwaniya, Iraq
 Najaf, Iraq
 Mosul, Iraq
 
-31
+32
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 Arbil, Iraq
 Kirkuk, Iraq
@@ -2404,11 +2441,11 @@ ADDRESS:
 
 P.O. Box 240, Hay Al-Wihda, Al-Wathik Square, Baghdad, Iraq
 
-32
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+33
 
 946.206
+
+Commercio con l'estero
 
 43
 NAME:
@@ -2479,11 +2516,11 @@ ADDRESS:
 
 P.O. Box 1033, Al-Tahreer Square, South Gate, Baghdad, Iraq
 
-33
+34
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 49
 NAME:
@@ -2559,11 +2596,11 @@ ADDRESS:
 
 P.O. Box 29029, Za’Faraniya, Baghdad, Iraq
 
-34
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+35
 
 946.206
+
+Commercio con l'estero
 
 57
 NAME:
@@ -2627,11 +2664,11 @@ ADDRESS:
 
 P.O. Box 37, Basrah, Iraq
 
-35
+36
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 62
 NAME:
@@ -2708,11 +2745,11 @@ ADDRESS:
 
 P.O. Box 17, Al Masbah, Baghdad, Iraq
 
-36
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+37
 
 946.206
+
+Commercio con l'estero
 
 68
 NAME:
@@ -2788,11 +2825,11 @@ ADDRESSES:
 P.O. Box 9, Amara, Maysan, Iraq
 P.O. Box 3028, Maysan, Iraq
 
-37
+38
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 75
 NAME:
@@ -2871,11 +2908,11 @@ ADDRESS:
 
 Rashid Street, P.O. Box 11387, Baghdad, Iraq
 
-38
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+39
 
 946.206
+
+Commercio con l'estero
 
 83
 NAME:
@@ -2956,11 +2993,11 @@ ADDRESS:
 
 P.O. Box 6, Arbil, Iraq
 
-39
+40
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 91
 NAME:
@@ -3033,11 +3070,11 @@ ADDRESS:
 P.O. Box 14186, Baghdad-Bab-Al-Mu’adham, near Engineering
 College, Baghdad, Iraq
 
-40
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+41
 
 946.206
+
+Commercio con l'estero
 
 98
 NAME:
@@ -3112,11 +3149,11 @@ ADDRESS:
 
 Dujail - Salah Eldin, Iraq
 
-41
+42
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 105
 NAME:
@@ -3192,11 +3229,11 @@ P.O. Box 1118, Waziria, Baghdad, Iraq
 P.O. Box 9145, Al-Kadhmiyah, Al-Taji, Baghdad, Iraq
 4/356 Al Masbah Building, P.O. Box 1098, Baghdad, Iraq
 
-42
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+43
 
 946.206
+
+Commercio con l'estero
 
 110
 NAME:
@@ -3277,11 +3314,11 @@ ADDRESS:
 P.O. Box 22072, Al-Nahtha, near Sharki Baghdad Station,
 Baghdad, Iraq
 
-43
+44
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 116
 NAME:
@@ -3360,11 +3397,11 @@ ADDRESS:
 
 P.O. Box 138, Iskandariya-Babylon, Iraq
 
-44
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+45
 
 946.206
+
+Commercio con l'estero
 
 121
 NAME:
@@ -3442,11 +3479,11 @@ ADDRESS:
 
 P.O. Box 74, Basrah, Iraq
 
-45
+46
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 128
 NAME:
@@ -3524,11 +3561,11 @@ ADDRESS:
 
 P.O. Box 416, Bashrah, Kerbala, Iraq
 
-46
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+47
 
 946.206
+
+Commercio con l'estero
 
 135
 NAME:
@@ -3598,11 +3635,11 @@ ADDRESS:
 
 P.O. Box 71, Diwaniya, Iraq
 
-47
+48
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 142
 NAME:
@@ -3678,11 +3715,11 @@ ADDRESS:
 
 P.O. Box 1113, Khalid Ibn Al-Waleed St., Baghdad, Iraq
 
-48
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+49
 
 946.206
+
+Commercio con l'estero
 
 149
 NAME:
@@ -3760,11 +3797,11 @@ ADDRESS:
 
 Haklanya, Haditha, Iraq
 
-49
+50
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 157
 NAME:
@@ -3833,11 +3870,11 @@ ADDRESS:
 
 P.O. Box 5118, Khanat Al-Jaysh, Baghdad, Iraq
 
-50
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+51
 
 946.206
+
+Commercio con l'estero
 
 164
 NAME:
@@ -3917,11 +3954,11 @@ Iraq
 Karkh, Karadat Mariam, Baghdad, Iraq
 Maysan, Iraq
 
-51
+52
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 167
 NAME:
@@ -3999,11 +4036,11 @@ ADDRESSES:
 P.O. Box 3296, near Aqaba Bin Nafa Square, Baghdad, Iraq
 P.O. Box 260, Basrah, Iraq
 
-52
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+53
 
 946.206
+
+Commercio con l'estero
 
 172
 NAME:
@@ -4077,11 +4114,11 @@ ADDRESS:
 
 Khayam Cinema St., Southgate, P.O. Box 302, Baghdad, Iraq
 
-53
+54
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 176
 NAME:
@@ -4161,11 +4198,11 @@ ADDRESS:
 
 P.O. Box 2301, Alwiya, Camp Sarah Khatoon, Baghdad, Iraq
 
-54
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+55
 
 946.206
+
+Commercio con l'estero
 
 181
 NAME:
@@ -4236,11 +4273,11 @@ ADDRESSES:
 P.O. Box 602-5720, Baghdad, Iraq
 Al-Karradah Al Sharkiya, P.O. Box 5720, Baghdad, Iraq
 
-55
+56
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 188
 NAME:
@@ -4314,11 +4351,11 @@ ADDRESS:
 P.O. Box 526, Baghdad/Alwyiyah Kadhmiyah/Taji, Baghdad,
 Iraq
 
-56
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
+57
 
 946.206
+
+Commercio con l'estero
 
 194
 NAME:
@@ -4407,11 +4444,11 @@ ADDRESS:
 
 Ruggell, Liechtenstein
 
-57
+58
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 946.206
-
-Commercio con l'estero
 
 200
 NAME:
@@ -4491,4 +4528,10 @@ Sadoon St, Al-Ani Building, first floor, Baghdad, Iraq
 
 ADDRESS:
 
-58
+59
+
+946.206
+
+60
+
+Commercio con l'estero
