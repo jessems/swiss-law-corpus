@@ -1,0 +1,76 @@
+---
+jurisdiction: "VD"
+number: "274.93"
+title: "CONCORDAT libérant le demandeur de l'obligation de fournir caution pour les frais du procès (caution \"judicatum solvi\")"
+lang: "fr"
+version: "1902-12-30"
+source: "https://www.lexfind.ch/tolv/96008/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/18954"
+format: "pdf"
+---
+
+Adopté le 05.11.1903, entrée en vigueur le 30.12.1902 - Etat au 01.04.2004 (en vigueur)
+
+CONCORDAT
+274.93
+libérant le demandeur de l'obligation de fournir caution pour les frais du procès (caution
+"judicatum solvi")
+(C-JS)
+du 5 novembre 1903
+
+Par décret du 22.11.1902 (R 1902, p. 530 ; BGC, aut. 1902, p. 357), le Grand Conseil du Canton de Vaud a autorisé le
+Conseil d'Etat à adhérer au présent concordat, lequel en a ordonné la promulgation avec entrée en vigueur immédiate
+au 30.12.1902.
+Sont également parties au concordat les Cantons de Zurich, Berne, Lucerne, Schwytz, Glaris, Zoug, Soleure, Bâle-Ville,
+Bâle-Campagne, Schaffhouse, Appenzell Rh.-Ext., St-Gall, Grisons, Argovie, Thurgovie, Tessin, Neuchâtel, Genève et
+Jura.
+décrète
+
+Art. 1
+1
+
+Le citoyen suisse qui se présente comme partie en cause ou intervenant dans un procès civil, devant un tribunal d'un des
+cantons concordataires, ne peut, s'il est domicilié dans un autre canton concordataire, être tenu de fournir caution, pour les
+frais du procès, pour la raison qu'il n'est pas domicilié dans le canton où s'ouvre l'action; de même, on ne pourra, pour cette
+raison, exiger de la partie en cause qu'elle désigne un représentant responsable des frais.
+Art. 2
+1
+
+Les dispositions qui précèdent sont également applicables aux citoyens suisses domiciliés dans un Etat étranger ayant
+adhéré à la convention internationale concernant la procédure civile, du 14 novembre 1896 A, lorsqu'ils se présentent devant
+les tribunaux en l'une des qualités mentionnées à l'article premier du présent concordat.
+Adoption par la Conférence des délégués de dix Etats cantonaux : 10.12.1901.
+Approbation du Conseil fédéral : 05/20.11.1903.
+
+Tableau des modifications ( C-JS )
+
+274.93
+
+en vigueur
+Etat au 01.04.2004
+
+Concordat libérant le demandeur de l'obligation de fournir caution
+pour les frais du procès (caution "judicatum solvi") (C-JS)
+du 05.11.1903
+
+(RA/FAO 1903 530)
+
+ev le 30.12.1902
+
+(RA/FAO RS 273.2)
+
+274.93
+
+Tableau des commentaires (C-JS)
+
+en vigueur
+
+lien vers acte en vigueur
+
+Concordat libérant le demandeur de l'obligation de fournir caution pour les frais
+du procès (caution "judicatum solvi") (C-JS)
+du 05.11.1903
+Art. 2 lien vers article
+Comm. A : Actuellement Convention de la Haye du 17.07.1905 sur la procédure civile (ROLF 1909 479; RS 12
+VIII 249; RS.0.274.11) et Convention du 01.03.1954 relative à la procédure civile (ROLF 1957 467;
+RS.0.274.12)
