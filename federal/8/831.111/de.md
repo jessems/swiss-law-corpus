@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20010101-de-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20010401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,21 +27,23 @@ verordnet:
 
 A. Allgemeine Bestimmungen
 Art. 14
-
-Auslandschweizer5
-
-Auslandschweizer nach dieser Verordnung sind Frauen und Männer mit Schweizer
-Bürgerrecht, welche nicht nach Artikel 1 AHVG versichert sind.
-Art. 26
+Art. 25
 
 Ausgleichskasse und IV-Stelle
 
 Die Durchführung der freiwilligen Versicherung obliegt der Schweizerischen Ausgleichskasse (im folgenden Ausgleichskasse genannt) und der IV-Stelle für Versicherte im Ausland.
 Art. 3
-Aufgaben der Auslandsvertretungen
+Aufgaben der Auslandsvertretungen6
 1 Die Auslandvertretungen erfüllen für die in ihrem Konsularbezirk niedergelassenen
 Personen insbesondere folgende Aufgaben und stehen dafür mit der Ausgleichskasse
 in unmittelbarem Geschäftsverkehr:7
+a.
+
+Entgegennahme der Beitrittserklärungen und Überprüfung der darin enthaltenen Angaben;
+
+b.
+
+Führung einer Kontrolle der freiwillig Versicherten;
 
 AS 1961 419
 1
@@ -52,14 +54,13 @@ SR 831.10
 3
 SR 831.20
 4
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996
-686).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
 5
-Gemäss Ziff. III der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973 wurden die Randtit.
-in Sachüberschriften umgewandelt (AS 1972 2507).
-6
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
 2828).
+6
+Gemäss Ziff. III der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973 wurden die Randtit.
+in Sachüberschriften umgewandelt (AS 1972 2507).
 7
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
 2828).
@@ -69,14 +70,6 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 
 831.111
 
 Alters- und Hinterlassenenversicherung
-
-a.
-
-Entgegennahme der Beitrittserklärungen und Überprüfung der darin enthaltenen Angaben;
-
-b.
-
-Führung einer Kontrolle der freiwillig Versicherten;
 
 c.8 Festsetzung der Beiträge;
 d.
@@ -155,35 +148,31 @@ Ausgleichskasse und der IV-Stelle für Versicherte im Ausland alle zur Durchfüh
 Art. 617
 
 B. Beitritt zur freiwilligen Versicherung
-Art. 7
+Art. 718
 
-Im allgemeinen
+Voraussetzungen
 
-1 Auslandschweizer können den Beitritt zur freiwilligen Versicherung bis spätestens
+Der freiwilligen Versicherung können die Personen beitreten, welche die Versicherungsvoraussetzungen nach Artikel 2 Absatz 1 AHVG erfüllen, einschliesslich jener,
+die für einen Teil ihres Einkommen der obligatorischen Versicherung unterstellt
+sind.
+Art. 819
 
-ein Jahr nach vollendetem 50. Altersjahr erklären.18
-2 Die Versicherung beginnt mit dem ersten Tag des der Beitrittserklärung folgenden
+Fristen und Modalitäten
 
-Monats, spätestens aber mit dem ersten Tag des der Vollendung des 50. Altersjahres
-folgenden Monats.19
-3 Der Beitritt zur freiwilligen Versicherung ist schriftlich zu erklären. Das gleiche
+1 Die Beitrittserklärung muss schriftlich bei der zuständigen Auslandsvertretung in-
 
-gilt für die Beitrittserklärungen gemäss den Artikeln 8–10.20
-Art. 8
+nerhalb eines Jahres ab dem Zeitpunkt des Ausscheidens aus der obligatorischen
+Versicherung eingereicht werden. Nach Ablauf dieser Frist ist ein Beitritt zur freiwilligen Versicherung nicht mehr möglich.
+2 Die Versicherung beginnt mit dem Ausscheiden aus der obligatorischen Versicherung.
 
-Bei Erwerb des Schweizer Bürgerrechtes
+Art. 920
+Art. 1021
+Art. 1122
 
-1 Ausländer
+Fristverlängerung
 
-oder Ausländerinnen, die in Anwendung des Bundesgesetzes vom
-29. September 195221 über Erwerb und Verlust des Schweizer Bürgerrechts das
-Schweizer Bürgerrecht erwerben, können der freiwilligen Versicherung auch nach
-vollendetem 50. Altersjahr beitreten.22
-2 Der Beitritt ist innert Jahresfrist seit dem Entscheid über das Bürgerrecht zu erklä-
-
-ren.23
-3 Die Versicherung beginnt mit dem ersten Tag des der Beitrittserklärung folgenden
-Monats.
+Liegen ausserordentliche Verhältnisse vor, die nicht vom Antragsteller zu vertreten
+sind, kann die Ausgleichskasse auf Gesuch in Einzelfällen die Frist zur Abgabe der
 
 16
 17
@@ -192,22 +181,18 @@ Monats.
 20
 21
 22
-23
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
 2828).
 Aufgehoben durch Ziff. III der V vom 11. Okt. 1972 (AS 1972 2507).
-Fassung gemäss Ziff. III der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973 (AS 1972
-2507).
-Fassung gemäss Ziff. III der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973 (AS 1972
-2507).
-Eingefügt durch Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964 (AS 1964
-340).
-SR 141.0
-Fassung gemäss Ziff. I der V vom 28. Nov. 1983, in Kraft seit 1. Jan. 1984 (AS 1984
-102).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996
-686).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001 (AS 2000
+2828).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001 (AS 2000
+2828).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 686).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2828).
 
 3
 
@@ -215,77 +200,57 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 
 
 Alters- und Hinterlassenenversicherung
 
-Art. 924
-Art. 10
-
-Bei Fortführung der Versicherung
-
-1 Auslandschweizer können ohne Rücksicht auf ihr Alter innert Jahresfrist seit Weg-
-
-fall der Voraussetzungen für die obligatorische Versicherung den Beitritt zur freiwilligen Versicherung erklären.
-2 ...25
-3 Die freiwillige Versicherung erfolgt rückwirkend auf den Zeitpunkt des Ausschei-
-
-dens aus der obligatorischen Versicherung; bei Fortführung der freiwilligen Versicherung wird diese nicht unterbrochen.
-Art. 1126
-
-Fristverlängerung
-
-Liegen ausserordentliche Verhältnisse vor, die nicht vom Antragsteller zu vertreten
-sind, kann die Ausgleichskasse auf Gesuch in Einzelfällen die Frist zur Abgabe der
 Beitrittserklärung um längstens ein Jahr erstrecken. Die Gewährung oder die Ablehnung ist durch eine Kassenverfügung zu treffen.
 
 C. Rücktritt von der freiwilligen Versicherung und Ausschluss
-Art. 1227
+Art. 1223
 
 Rücktritt
 
 Die Versicherten können von der Versicherung auf das Ende eines Quartals zurücktreten.
-Art. 1328
+Art. 1324
 
 Ausschluss
 
 1 Versicherte, die ihren Jahresbeitrag bis zum 31. Dezember des folgenden Kalen-
 
 derjahres nicht vollständig bezahlen, werden aus der Versicherung ausgeschlossen.
-Dasselbe gilt, wenn sie der Auslandsvertretung, dem AHV/IV-Dienst oder der Ausgleichskasse die verlangten Belege nicht bis zum 31. Dezember des Folgejahres einreichen.29
+Dasselbe gilt, wenn sie der Auslandsvertretung, dem AHV/IV-Dienst oder der Ausgleichskasse die verlangten Belege nicht bis zum 31. Dezember des Folgejahres einreichen.25
+2 Vor Ablauf der Frist stellt die Ausgleichskasse den Versicherten eine eingeschriebene Mahnung mit Androhung des Ausschlusses zu. Die Androhung kann mit der
+Mahnung gemäss Artikel 17 Absatz 2 zweiter Satz erfolgen.26
+3 Der Ausschluss gilt rückwirkend ab dem ersten Tag der Zahlungsperiode, für wel-
 
+che die Beiträge nicht vollständig bezahlt oder für welche die Dokumente nicht beigebracht wurden.27
+4 Der Ausschluss aus der Versicherung tritt nicht ein, wenn der Versicherte die Bei-
+
+träge infolge höherer Gewalt nicht rechtzeitig entrichten kann oder die Überweisung
+der Beiträge in die Schweiz unmöglich ist.
+
+23
 24
 25
 26
 27
-28
-29
 
 4
 
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 686).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 686).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2828).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
 2828).
 Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964 (AS 1964
 340).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
 2828).
-
-Freiwillige AHV/IV
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2828).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2828).
 
 831.111
 
-2 Vor Ablauf der Frist stellt die Ausgleichskasse den Versicherten eine eingeschriebene Mahnung mit Androhung des Ausschlusses zu. Die Androhung kann mit der
-Mahnung gemäss Artikel 17 Absatz 2 zweiter Satz erfolgen.30
-3 Der Ausschluss gilt rückwirkend ab dem ersten Tag der Zahlungsperiode, für wel-
+Freiwillige AHV/IV
 
-che die Beiträge nicht vollständig bezahlt oder für welche die Dokumente nicht beigebracht wurden.31
-4 Der Ausschluss aus der Versicherung tritt nicht ein, wenn der Versicherte die Bei-
-
-träge infolge höherer Gewalt nicht rechtzeitig entrichten kann oder die Überweisung
-der Beiträge in die Schweiz unmöglich ist.
-
-D. Beiträge32
-Art. 13a33
+D. Beiträge28
+Art. 13a29
 
 Beitragspflichtige Personen
 
@@ -306,7 +271,7 @@ b.
 Versicherten, die im Betrieb ihres Ehegatten mitarbeiten, soweit sie keinen
 Barlohn beziehen.
 
-Art. 13b34
+Art. 13b30
 
 Beitragssatz für die AHV/IV
 
@@ -316,29 +281,6 @@ massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbeitrag 
 2 Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und
 ihres Renteneinkommens einen Beitrag zwischen 756 und 9800 Franken im Jahr.
 Der Beitrag berechnet sich wie folgt:
-
-30
-31
-32
-33
-34
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2828).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2828).
-Ursprünglich vor Art. 14.
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2828).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2828).
-
-5
-
-831.111
-
-Alters- und Hinterlassenenversicherung
-
 Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
 
@@ -380,25 +322,56 @@ Beitragsfestsetzung
 periode) festgesetzt, welche am 1. Januar jedes geraden Jahres beginnt. Fällt der
 Beitritt zur freiwilligen Versicherung nicht mit dem Anfang einer Beitragsperiode
 zusammen, so werden die Beiträge bis zum Ende der laufenden Beitragsperiode festgesetzt.
+28
+29
+30
+
+Ursprünglich vor Art. 14.
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2828).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2828).
+
+5
+
+831.111
+
+Alters- und Hinterlassenenversicherung
+
 2 Massgebend ist bei erwerbstätigen Versicherten das durchschnittliche Erwerbseinkommen der beiden der Beitragsperiode vorangehenden Jahre und bei nichterwerbstätigen Versicherten der Vermögensstand zu Beginn der Beitragsperiode sowie das
-im vorangehenden Jahr erzielte Renteneinkommen. Für die Bemessung des Einkommens aus selbständiger Erwerbstätigkeit ist das im Betrieb investierte Eigenkapital zu Beginn der Beitragsperiode massgebend.35 Der abzuziehende Zins entspricht
+im vorangehenden Jahr erzielte Renteneinkommen. Für die Bemessung des Einkommens aus selbständiger Erwerbstätigkeit ist das im Betrieb investierte Eigenkapital zu Beginn der Beitragsperiode massgebend.31 Der abzuziehende Zins entspricht
 dem Durchschnitt der nach Artikel 18 Absatz 2 der Verordnung vom 31. Oktober
-194736 über die Alters- und Hinterlassenenversicherung für die Bemessungsperiode
-massgebenden Zinssätze.37 Er wird auf das nächste halbe Prozent auf- oder abgerundet.38
+194732 über die Alters- und Hinterlassenenversicherung für die Bemessungsperiode
+massgebenden Zinssätze.33 Er wird auf das nächste halbe Prozent auf- oder abgerundet.34
 3 Weist der Versicherte eine wesentliche dauernde Änderung seiner Einkommens-
 
 grundlagen bzw. Vermögensverhältnisse nach, so werden die Beiträge auf Grund des
-von der Änderung der Einkommensgrundlagen an erzielten und auf ein Jahr berechneten Einkommens bzw. auf Grund des Vermögensstandes im Zeitpunkt der Änderung der Vermögensverhältnisse neu berechnet und festgesetzt.39
+von der Änderung der Einkommensgrundlagen an erzielten und auf ein Jahr berechneten Einkommens bzw. auf Grund des Vermögensstandes im Zeitpunkt der Änderung der Vermögensverhältnisse neu berechnet und festgesetzt.35
 4 Das Einkommen und das Vermögen werden zu dem Kurs in Schweizer Franken
 
-umgerechnet, der zu Beginn der in den Absätzen 1 und 3 umschriebenen Beitragsperioden gilt.40
+umgerechnet, der zu Beginn der in den Absätzen 1 und 3 umschriebenen Beitragsperioden gilt.36
+Art. 14bis 37
+Art. 14ter 38
+Art. 15
 
+Fälligkeit
+
+Die Beiträge werden auf Ende jedes Kalendervierteljahres fällig.
+Art. 1639
+
+Beitragszahlung
+
+1 Die Beiträge sind in Schweizerfranken geschuldet.
+
+31
+32
+33
+34
 35
 36
 37
 38
 39
-40
 
 6
 
@@ -413,30 +386,27 @@ Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995 (AS
 2168).
 Eingefügt durch Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1 . Jan. 1976 (AS 1975
 1878).
+Eingefügt durch Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964 (AS 1964
+340). Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
+Eingefügt durch Ziff. II 3 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978
+420). Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
+Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975
+1878).
 
 Freiwillige AHV/IV
 
 831.111
 
-Art. 14bis 41
-Art. 14ter 42
-Art. 15
-
-Fälligkeit
-
-Die Beiträge werden auf Ende jedes Kalendervierteljahres fällig.
-Art. 1643 Beitragszahlung
-1 Die Beiträge sind in Schweizerfranken geschuldet.
 2 Sie werden in Schweizer Franken in der Schweiz bezahlt. Mit Zustimmung der
 
 Ausgleichskasse können sie der Auslandsvertretung oder dem AHV/IV-Dienst in der
-Währung des Aufenthaltsstaates oder ausnahmsweise in einer anderen Währung entrichtet werden.44
+Währung des Aufenthaltsstaates oder ausnahmsweise in einer anderen Währung entrichtet werden.40
 3 Die Beiträge werden zu dem Kurs entrichtet, der im Zeitpunkt der Zahlung gilt.
 
 Wenn ihre Überweisung in die Schweiz nicht möglich ist, so gelten sie bis zum Zeitpunkt, an dem sie überwiesen werden können, als gestundet. Vorbehalten bleibt die
 Verrechnung der gestundeten und nicht verjährten Beiträge mit fälligen Renten bei
 Eintritt des Versicherungsfalles.
-4 ...45
+4 ...41
 
 Art. 17
 
@@ -447,39 +417,13 @@ Mahnung
 ist innert zweier Monate schriftlich unter Ansetzung einer Nachfrist von 30 Tagen
 zu mahnen. Wird auch die Nachfrist nicht eingehalten, so sind, falls bereits Beiträge
 in der freiwilligen Versicherung entrichtet wurden, die geschuldeten Beiträge durch
-Veranlagungsverfügung festzusetzen.46
+Veranlagungsverfügung festzusetzen.42
 2 Werden fällige Beiträge nicht bezahlt, so ist innert zweier Monate schriftlich unter
 
 Ansetzung einer Nachfrist von 30 Tagen zu mahnen. Wird auch die Nachfrist nicht
 eingehalten, so hat die Ausgleichskasse eine letzte Zahlungsfrist anzusetzen und auf
 die Folgen der Nichtzahlung aufmerksam zu machen.
-
-41
-42
-43
-44
-45
-46
-
-Eingefügt durch Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964 (AS 1964
-340). Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
-Eingefügt durch Ziff. II 3 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978
-420). Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
-Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975
-1878).
-Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999
-2685).
-Aufgehoben durch Ziff. I der V vom 7. Juli 1982 (AS 1982 1282).
-Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964 (AS 1964
-340).
-
-7
-
-831.111
-
 Art. 18
-
-Alters- und Hinterlassenenversicherung
 
 Umrechnungskurs
 
@@ -489,76 +433,70 @@ Fühlungnahme mit der Schweizerischen Nationalbank auf den 1. Januar jedes Jahre
 2 Bei erheblichen Kursschwankungen während des Jahres ist für Beitragszahlungen
 
 der Umrechnungskurs neu festzusetzen.
-Art. 18a47
+Art. 18a43
 
 Verwaltungskostenbeiträge
 
 1 Die Verwaltungskostenbeiträge
 
 belaufen sich auf den in der Verordnung vom
-11. Oktober 197248 über den Höchstansatz der Verwaltungskostenbeiträge in der
+11. Oktober 197244 über den Höchstansatz der Verwaltungskostenbeiträge in der
 AHV festgesetzten Maximalansatz.
 
 2 Der Verwaltungskostenbeitrag ist gleichzeitig mit den Beiträgen zu erheben.
 
-E. Renten und Taggelder49
+40
+41
+42
+43
+44
+
+Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999
+2685).
+Aufgehoben durch Ziff. I der V vom 7. Juli 1982 (AS 1982 1282).
+Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964 (AS 1964
+340).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2828).
+SR 831.143.41
+
+7
+
+831.111
+
+Alters- und Hinterlassenenversicherung
+
+E. Renten und Taggelder45
 Art. 19
 
 Berechnung und Festsetzung
 
 1 Renten und Taggelder werden durch die Ausgleichskasse in Schweizerfranken be-
 
-rechnet und festgesetzt.50
+rechnet und festgesetzt.46
 2 Beiträge, die bei Eintritt des Versicherungsfalles nach Artikel 16 Absatz 3 gestundet, aber noch nicht verjährt sind, werden von den Rentenleistungen abgezogen. Die
 betreffenden Beitragsjahre werden bei Berechnung der Rente angerechnet. Beitragsjahre nach dem 1. Januar 1983, für welche die Beiträge unbezahlt geblieben und
-verjährt sind, werden nicht angerechnet.51
+verjährt sind, werden nicht angerechnet.47
 
-Art. 2052
+Art. 2048
 
 Auszahlung
 
 1 Renten und Taggelder an Berechtigte im Ausland werden direkt durch die Aus-
 
 gleichskasse, die Auslandsvertretung oder den AHV/IV-Dienst in der Währung des
-Wohnsitzstaates ausgerichtet.53 Auf Verlangen sind sie von der Ausgleichskasse in
+Wohnsitzstaates ausgerichtet.49 Auf Verlangen sind sie von der Ausgleichskasse in
 Schweizerfranken an einen in der Schweiz bestellten Vertreter zu bezahlen. Sofern
-genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Post-
-
-47
-48
-49
-50
-51
-52
-53
-
-8
-
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2828).
-SR 831.143.41
-Fassung gemäss Ziff. IV des BRB vom 15. Jan. 1968 (AS 1968 43).
-Fassung gemäss Ziff. IV des BRB vom 15. Jan. 1968 (AS 1968 43).
-Eingefügt durch Ziff. I des BRB vom 3. April 1964 (AS 1964 340). Fassung gemäss Ziff.
-I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1282).
-Fassung gemäss Ziff. IV des BRB vom 15. Jan. 1968 (AS 1968 43).
-Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999
-2685).
-
-Freiwillige AHV/IV
-
-831.111
-
-oder Bankkonto in der Schweiz oder im Wohnsitzstaat des Berechtigten
-zulassen.54 55
-1bis ...56
+genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Postoder Bankkonto in der Schweiz oder im Wohnsitzstaat des Berechtigten
+zulassen.50 51
+1bis ...52
 2 Der Betrag der Renten und Taggelder in Fremdwährung wird zu einem festen Kurs
 
 umgerechnet, wobei Artikel 18 sinngemäss Anwendung findet. Wenn besondere
 Gründe vorliegen, erfolgt die Umrechnung zum Tageskurs im Zeitpunkt der Überweisung.
-3 ...57
+3 ...53
 
-Art. 2158
+Art. 2154
 
 Sichernde Massnahmen
 
@@ -566,27 +504,26 @@ Sichernde Massnahmen
 
 ob sich ihr Zivilstand geändert hat. Sie holt dafür eine entsprechende Bescheinigung
 von ihnen ein.
-2 Die Bescheinigungen sind in der Regel von den zuständigen Behörden des Wohn-
-
-sitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der
-Ausgleichskasse werden sie von der Auslandsvertretung oder dem AHV/IV-Dienst
-bestätigt.59
-
-F. ...
-Art. 2260
-
-G. ...
-Art. 23–2461
-
+45
+46
+47
+48
+49
+50
+51
+52
+53
 54
-55
-56
-57
-58
-59
-60
-61
 
+8
+
+Fassung gemäss Ziff. IV des BRB vom 15. Jan. 1968 (AS 1968 43).
+Fassung gemäss Ziff. IV des BRB vom 15. Jan. 1968 (AS 1968 43).
+Eingefügt durch Ziff. I des BRB vom 3. April 1964 (AS 1964 340). Fassung gemäss Ziff.
+I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1282).
+Fassung gemäss Ziff. IV des BRB vom 15. Jan. 1968 (AS 1968 43).
+Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999
+2685).
 Fassung des Satzes gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 686).
 Fassung gemäss Ziff. I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1282).
@@ -595,25 +532,31 @@ der V vom 18. Okt. 2000 (AS 2000 2828).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 686).
 Fassung gemäss Ziff. I der V vom 17. Juni 1985, in Kraft seit 1. Jan. 1986 (AS 1985
 922).
-Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999
-2685).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
 
-9
+Freiwillige AHV/IV
 
 831.111
 
-Alters- und Hinterlassenenversicherung
+2 Die Bescheinigungen sind in der Regel von den zuständigen Behörden des Wohn-
+
+sitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der
+Ausgleichskasse werden sie von der Auslandsvertretung oder dem AHV/IV-Dienst
+bestätigt.55
+
+F. ...
+Art. 2256
+
+G. ...
+Art. 23–2457
 
 H. Schlussbestimmungen
-Art. 2562
+Art. 2558
 
 Anwendbare Bestimmungen
 
 Soweit diese Verordnung keine abweichenden Bestimmungen enthält, finden die
-einschlägigen Bestimmungen der Verordnung vom 31. Oktober 194763 über die Alters- und Hinterlassenenversicherung (AHVV) und der Verordnung vom 17. Januar
-196164 über die Invalidenversicherung (IVV) Anwendung.
+einschlägigen Bestimmungen der Verordnung vom 31. Oktober 194759 über die Alters- und Hinterlassenenversicherung (AHVV) und der Verordnung vom 17. Januar
+196160 über die Invalidenversicherung (IVV) Anwendung.
 Art. 26
 
 Inkrafttreten und Vollzug
@@ -621,18 +564,42 @@ Inkrafttreten und Vollzug
 1 Diese Verordnung tritt am 1. Juni 1961 in Kraft. Sie findet auch auf die bei ihrem
 
 Inkrafttreten nicht erledigten Leistungsbegehren Anwendung.
-2 Die Verordnung vom 9. April 195465 über die freiwillige Alters- und Hinterlasse-
+2 Die Verordnung vom 9. April 195461 über die freiwillige Alters- und Hinterlasse-
 
 nenversicherung für Auslandschweizer wird aufgehoben.
 3 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt und
 
 kann ergänzende Vorschriften erlassen.
 
-Schlussbestimmung der Änderung vom 29. November 199566
+55
+56
+57
+58
+59
+60
+61
+
+Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999
+2685).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828).
+Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975
+1878).
+SR 831.101
+SR 831.201
+[AS 1954 524]
+
+9
+
+831.111
+
+Alters- und Hinterlassenenversicherung
+
+Schlussbestimmung der Änderung vom 29. November 199562
 Freiwillig versicherte Frauen, welche sich vor dem Inkrafttreten dieser Änderung mit
 einem freiwillig versicherten Schweizer Bürger verheiratet haben, bleiben versichert.
 
-Schlussbestimmung der Änderung vom 18. Oktober 200067
+Schlussbestimmung der Änderung vom 18. Oktober 200063
 1 Auslandschweizer mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft können der freiwilligen Versicherung bis spätestens am 31. März 2001 beitreten. Danach ist ein Beitritt nicht mehr möglich.
 2 Schweizer Bürger in Mitgliedstaaten der Europäischen Gemeinschaft, die während
 
@@ -644,34 +611,12 @@ gliedstaat der Europäischen Gemeinschaft in einen Nichtmitgliedsstaat verlegen,
 bleiben über dieses Datum hinaus freiwillig versichert.
 4 Freiwillig versicherte Personen, welche die Beitrittsvoraussetzungen nach Artikel 1
 Absatz 4 Buchstabe c AHVG erfüllen, werden auf einfaches Ersuchen bis zum
+31. Dezember 2001 der obligatorischen Versicherung und damit der Ausgleichskasse ihres Ehegatten angeschlossen.
 
 62
 63
-64
-65
-66
-67
 
 10
 
-Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975
-1878).
-SR 831.101
-SR 831.201
-[AS 1954 524]
 AS 1996 686
 AS 2000 2828
-
-Freiwillige AHV/IV
-
-831.111
-
-31. Dezember 2001 der obligatorischen Versicherung und damit der Ausgleichskasse ihres Ehegatten angeschlossen.
-
-11
-
-831.111
-
-12
-
-Alters- und Hinterlassenenversicherung
