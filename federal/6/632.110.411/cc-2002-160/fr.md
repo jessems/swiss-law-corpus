@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordonnance du 8 mars 2002 sur l'importation et l'exportation de fromage entre la suisse et la Communauté européenne (Ordonnance sur le commerce de fromage avec la CE)"
 lang: "fr"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20030601-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ entre la Suisse et la Communauté européenne
 632.110.411
 
 (Ordonnance sur le commerce de fromage avec la CE)
-du 8 mars 2002 (Etat le 13 mai 2003)
+du 8 mars 2002 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 41 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -24,7 +24,6 @@ vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
 extérieures2,
 vu les art. 4 et 10 de la loi du 9 octobre 1986 sur le tarif des douanes3,
 arrête:
-
 Art. 1
 
 Objet
@@ -53,7 +52,6 @@ européenne.
 
 L’Office fédéral de l’agriculture peut mettre en adjudication 50 % du contingent par
 semestre. Les ayants droit reçoivent au plus une part de 25 % de la partie de contingent tarifaire mise en adjudication.
-4 La période contingentaire dure douze mois.
 
 RO 2002 902
 1
@@ -71,8 +69,10 @@ RS 632.10 annexe
 
 Tarif douanier suisse
 
-5 Les dispositions de l’ordonnance du 7 décembre 1998 sur les importations agricoles5 s’appliquent par analogie, à l’exception de l’art. 11, al. 1.
+4 La période contingentaire dure douze mois.
+5 Les dispositions de l’ordonnance du 7 décembre 1998 sur les importations agrico-
 
+les5 s’appliquent par analogie, à l’exception de l’art. 11, al. 1.
 Art. 4
 
 Aides à l’exportation
@@ -103,46 +103,44 @@ Abrogation et modification du droit en vigueur
 
 1 Sont abrogées:
 
+5
+6
+7
+8
+9
+
+2
+
 1.
 
 l’ordonnance du 17 juin 1996 sur les droits de douane applicables aux fromages provenant de la Communauté européenne7;
 
 2.
 
-l’ordonnance du 28 juin 1978 concernant l’attestation exigée pour le
-dédouanement de fromages en Autriche8;
+l’ordonnance du 28 juin 1978 concernant l’attestation exigée pour le dédouanement de fromages en Autriche8;
 
 3.
 
 l’ordonnance du DFE du 8 juin 1995 sur des dispositions spéciales relatives
 à l’importation de certains fromages9.
 
-2 L’ordonnance du 7 décembre 1998 sur l’importation de lait et d’huiles comestibles10 est modifiée comme suit:
-
-Art. 5, al. 3 à 6
-3 Abrogé
-4 ...
-5 et 6 Abrogés
-
-5
-6
-7
-8
-9
-10
-
-2
-
 RS 916.01
 RS 0.632.401.3
 [RO 1996 1666, 1998 1534, 1999 1729, 2000 2588, 2001 3341]
 [RO 1978 1157]
 [RO 1995 3021, 1999 407 ch. I 5]
-RS 916.355.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 Commerce de fromage avec la CE
 
 632.110.411
+
+2 L’ordonnance du 7 décembre 1998 sur l’importation de lait et d’huiles comesti-
+
+bles10 est modifiée comme suit:
+Art. 5, al. 3 à 6
+3 Abrogé
+4 ...
+5 et 6 Abrogés
 
 Art. 7
 Abrogé
@@ -155,7 +153,13 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er juin 2002 et aura effet jusqu’au
 
 31 mai 2007.
-2 La première période contingentaire commence dès l’entrée en vigueur de la présente ordonnance.
+2 La première période contingentaire commence dès l’entrée en vigueur de la pré-
+
+sente ordonnance.
+
+10
+
+RS 916.355.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 3
 
@@ -207,8 +211,8 @@ exempt
 
 exempt
 
-0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
 exempt
+0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
 0406. 90 39 Aostataler Fontina, Parmigiano Reggiano, Grana Padano,
 Pecorino (Pecorino Romano, Fiore Sardo et autres
 Pecorino), Provolone
@@ -219,8 +223,8 @@ ex 0406. 90 99 l’annexe 5
 exempt
 exempt
 
-ex 0406. 90 99 Parmigiano, Reggiano et Grana Padano, en morceaux,
 exempt
+ex 0406. 90 99 Parmigiano, Reggiano et Grana Padano, en morceaux,
 avec ou sans croûte, portant sur l’emballage au moins
 la dénomination du fromage, l’indication
 de la teneur en matière grasse, de l’emballeur responsable
@@ -398,39 +402,17 @@ exempt
 11
 12
 
-Mise à jour selon le ch. I de l’O du DFE du 2 mai 2003 (RO 2003 1020).
-Y compris le contingent de Fontal selon l’annexe 4 ch. 4 de l’O du 7 déc. 1998 sur
-l’importation de produits agricoles (organisation du marché des produits laitiers,
-contingent tarifaire no 07.5 – RS 916.01).
-
 6
 
-Désignation des marchandises
+Mise à jour selon le ch. I de l’O du DFE du 2 mai 2003 (RO 2003 1020).
+Y compris le contingent de Fontal selon l’annexe 4 ch. 4 de l’O du 7 déc. 1998 sur
+l’importation de produits agricoles (organisation du marché des produits laitiers, contingent tarifaire no 07.5 – RS 916.01).
 
-7
-
-180.55
-289.00
 315.00
-
-0406. 90 51 Asiago, Bitto, Brà, Fontal, Montasio,
-Saint-Paulin (Port-Salut), Saint-Nectaire
 
 0406. 90 91 Fromage à pâte mi-dure
 
-185.00
-
-dès l’entrée
-en vigueur
-Fr./100 kg brut
-
-0406. 30 10 Fromages fondus, autres que râpés ou
-en poudre
-
-ex 0406. 10 20 Mozzarella, conservée dans du liquide,
-selon la description à l’annexe 5
-
-No du tarif
+7
 
 252.00
 
@@ -457,6 +439,33 @@ dès l’entrée
 en vigueur
 + 2 ans
 Fr./100 kg brut
+
+Mise à jour selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4745).
+
+289.00
+
+0406. 90 51 Asiago, Bitto, Fontal, Saint-Paulin
+(Port-Salut), Saint-Nectaire
+
+13
+
+180.55
+
+0406. 30 10 Fromages fondus, autres que râpés ou
+en poudre
+
+dès l’entrée
+en vigueur
+Fr./100 kg brut
+
+185.00
+
+Désignation des marchandises
+
+ex 0406. 10 20 Mozzarella, conservée dans du liquide,
+selon la description à l’annexe 5
+
+No du tarif
 
 126.00
 
@@ -501,7 +510,7 @@ en vigueur
 + 5 ans
 Fr./100 kg brut
 
-Annexe 3
+Annexe 313
 (art. 2, al. 1)
 
 632.110.411
@@ -511,37 +520,36 @@ autres que râpés ou en poudre
 
 0406. 30
 
+1.65
 1.47
+
+ex 0406. 90 99 Gruyère
+
+ex 0406. 90 99 Sbrinz
 
 ex 0406. 90 99 Fromage de montagne
 
 8
 
 1.47
-1.65
-
 1.47
 
 ex 0406. 90 99 Emmental
 
-ex 0406. 90 99 Sbrinz
-
+1.04
 1.18
 
-ex 0406. 90 91 Appenzell
-
-ex 0406. 90 99 Gruyère
-
 0.00
-1.04
 
-ex 0406. 90 91 Tête de Moine
+ex 0406. 90 91 Tilsit
+
+ex 0406. 90 91 Appenzell
 
 1.04
 
 ex 0406. 90 91 Fromage des Grisons
 
-ex 0406. 90 91 Tilsit
+ex 0406. 90 91 Tête de Moine
 
 1.04
 
@@ -1064,16 +1072,16 @@ de la matière sèche
 
 45 % au moins
 
-Teneur
-en matière sèche
-
-55 % au moins
-
 12
 
 Commerce de fromage avec la CE
 
+Teneur
+en matière sèche
+
 632.110.411
+
+55 % au moins
 
 7. Mozzarella conservée en liquide (saumure)
 Numéro du tarif

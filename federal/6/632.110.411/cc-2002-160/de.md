@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Verordnung vom 8. März 2002 über die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen Gemeinschaft (Verordnung über den Käsehandel mit der EG)"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20030601-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Ein- und Ausfuhr von Käse
 zwischen der Schweiz und der Europäischen Gemeinschaft
 (Verordnung über den Käsehandel mit der EG)
-vom 8. März 2002 (Stand am 13. Mai 2003)
+vom 8. März 2002 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -22,7 +22,6 @@ und auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über aussenwirtschaftli
 Massnahmen
 und auf die Artikel 4 und 10 des Zolltarifgesetzes vom 9. Oktober 19863,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -59,7 +58,7 @@ SR 946.201
 3
 SR 632.10
 4
-SR 632.10, Anhang
+SR 632.10 Anhang
 
 1
 
@@ -67,8 +66,9 @@ SR 632.10, Anhang
 
 Schweizerischer Zolltarif
 
-5 Die Bestimmungen der Agrareinfuhrverordnung vom 7. Dezember 19985 mit Ausnahme von Artikel 11 Absatz 1 gelten sinngemäss.
+5 Die Bestimmungen der Agrareinfuhrverordnung vom 7. Dezember 19985 mit Aus-
 
+nahme von Artikel 11 Absatz 1 gelten sinngemäss.
 Art. 4
 
 Ausfuhrbeihilfen
@@ -86,8 +86,7 @@ Ursprungsbestimmungen
 
 1 Die in den Anhängen 1–3 dieser Verordnung aufgeführten Zollansätze sind nur für
 
-Käse anwendbar, die den im Protokoll Nr. 3 vom 19. Dezember 19966 zum
-Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Käse anwendbar, die den im Protokoll Nr. 3 vom 19. Dezember 19966 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Wirtschaftsgemeinschaft festgelegten Ursprungsbestimmungen entsprechen.
 2 Als «anerkanntes Zeugnis» für Schmelzkäse der Tarifnummer 0406.3010 gelten
 
@@ -122,7 +121,6 @@ Art. 5 Abs. 3–6
 3 Aufgehoben
 4 ...
 5 und 6 Aufgehoben
-
 5
 6
 7
@@ -199,8 +197,8 @@ frei
 
 frei
 
-0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
 frei
+0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
 0406. 90 39 Aostataler Fontina, Parmigiano Reggiano, Grana Padano,
 Pecorino (Pecorino Romano, Fiore Sardo,
 anderer Pecorino), Provolone
@@ -211,8 +209,8 @@ ex 0406. 90 99 gemäss der Beschreibung in Anhang 5
 frei
 frei
 
-ex 0406. 90 99 Parmigiano Reggiano und Grana Padano, in Stücken,
 frei
+ex 0406. 90 99 Parmigiano Reggiano und Grana Padano, in Stücken,
 mit oder ohne Rinde, auf der Verpackung zumindest
 die Angaben der Bezeichnung, des Fettgehalts, des
 verantwortlichen Verpackers und des Herstellungslandes
@@ -376,8 +374,8 @@ frei
 
 123
 
-ex 0406. 90 91 Hart- und Halbhartkäse
 5000 t
+ex 0406. 90 91 Hart- und Halbhartkäse
 ex 0406. 90 99 (anderer als in Anhang 1 erwähnt, als Käse
 zum Schmelzen gemäss der Beschreibung
 in Anhang 5 und als Provolone)
@@ -401,22 +399,16 @@ brutto
 
 7
 
-180.55
+13
+14
+
 289.00
 315.00
 
-0406. 30 10 Schmelzkäse,
-weder gerieben noch in Pulverform
-
-0406. 90 51 Asiago, Bitto, Brà, Fontal, Montasio,
-Saint-Paulin (Port-Salut), Saint-Nectaire
+0406. 90 51 Asiago, Bitto, Fontal, Saint-Paulin
+(Port-Salut), Saint-Nectaire
 
 0406. 90 91 Halbhartkäse
-
-ex 0406. 10 20 Mozzarella, in Konservierungsflüssigkeit, 185.00
-gemäss der Beschreibung in Anhang 5.
-
-Zolltarif-Nummer
 
 252.00
 
@@ -430,6 +422,19 @@ ab Inkrafttreten
 + 1 Jahr
 Fr./100 kg
 brutto
+
+Bereinigt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4745).
+SR 632.10 Anhang
+
+180.55
+
+0406. 30 10 Schmelzkäse,
+weder gerieben noch in Pulverform
+
+ex 0406. 10 20 Mozzarella, in Konservierungsflüssigkeit, 185.00
+gemäss der Beschreibung in Anhang 5.
+
+Zolltarif-Nummer14
 
 189.00
 
@@ -487,7 +492,7 @@ ab Inkrafttreten
 Fr./100 kg
 brutto
 
-Anhang 3
+Anhang 313
 (Art. 2 Abs 1)
 
 632.110.411
@@ -497,8 +502,24 @@ weder gerieben noch in Pulverform
 
 0406. 30
 
+1.04
+0.00
+1.04
+1.18
+1.47
+1.47
 1.65
 1.47
+
+ex 0406. 90 91 Bündner Käse
+
+ex 0406. 90 91 Tilsiter
+
+ex 0406. 90 91 Tête de Moine
+
+ex 0406. 90 91 Appenzeller
+
+ex 0406. 90 99 Emmentaler
 
 ex 0406. 90 99 Greyerzer
 
@@ -507,26 +528,6 @@ ex 0406. 90 99 Sbrinz
 ex 0406. 90 99 Bergkäse
 
 8
-
-1.47
-1.47
-
-ex 0406. 90 99 Emmentaler
-
-1.04
-1.18
-
-0.00
-
-ex 0406. 90 91 Tilsiter
-
-ex 0406. 90 91 Appenzeller
-
-1.04
-
-ex 0406. 90 91 Bündner Käse
-
-ex 0406. 90 91 Tête de Moine
 
 1.04
 
@@ -868,7 +869,7 @@ Verordnung über den Käsehandel mit der EG
 
 Der für den Käse vereinbarte Zollansatz gilt nur dann, wenn auf der Verpackung
 der einzelnen Käsestücke die vollständige Anschrift des Herstellers angegeben ist
-und darauf hingewiesen wird, dass der Käse aussschliesslich aus Schafmilch oder
+und darauf hingewiesen wird, dass der Käse ausschliesslich aus Schafmilch oder
 gegebenenfalls unter Beimischung von Ziegenmilch hergestellt wurde.
 3. Manchego
 Zolltarifnummer
@@ -1050,7 +1051,7 @@ Zolltarifnummer
 
 ex 0406.10 20
 
-Für diesen Käse gilt der vereinbarte Zollansatz nur dann, wenn die Laibe oder Stükke in einer wässrigen Flüssigkeit haltbar gemacht und vakuumverpackt sind. Der
+Für diesen Käse gilt der vereinbarte Zollansatz nur dann, wenn die Laibe oder Stücke in einer wässrigen Flüssigkeit haltbar gemacht und vakuumverpackt sind. Der
 Anteil der Konservierungsflüssigkeit am Gesamtgewicht, einschliesslich der Käselaibe oder -stücke, der Flüssigkeit und der unmittelbaren Verpackung, muss mindestens 25 % betragen.
 
 13
