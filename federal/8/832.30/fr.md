@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2001-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20010601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20010601-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents [OPA])
-du 19 décembre 1983 (Etat le 22 mai 2001)
+du 19 décembre 1983 (Etat le 7 mai 2002)
 
 Le Conseil fédéral suisse,
 vu les articles 81 à 88 de la loi fédérale du 20 mars 19811 sur l’assurance-accidents
@@ -68,7 +68,7 @@ RS 822.11
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3138).
 4
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 1
@@ -130,9 +130,9 @@ Nouvelle teneur selon le ch. II 29 de l’O du 25 nov. 1998, en vigueur depuis l
 [RO 1976 1573 1961, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 art. 21 ch. 4,
 1988 1561, 1991 1459 art. 22 ch. 2. RO 1994 1947 art. 140 al. 1 ch. 1]
 RS 746.1
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 832.30
@@ -256,8 +256,8 @@ des travailleurs occupés à ces travaux ainsi que le nombre ou la quantité des
 
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
-Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
-2374).
+Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
 
 832.30
 
@@ -278,7 +278,7 @@ Les employeurs sont tenus de s’informer réciproquement et d’informer leurs 
 L’employeur doit expressément attirer l’attention d’un tiers sur les exigences de la
 sécurité au travail au sein de l’entreprise lorsqu’il lui donne mandat, pour son entreprise:
 
-a.16 de concevoir, de construire, de modifier ou d'entretenir des équipements de
+a.16 de concevoir, de construire, de modifier ou d’entretenir des équipements de
 travail ainsi que des bâtiments et autres constructions;
 b.
 
@@ -313,12 +313,12 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Nouvelle expression selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin
+Nouvelle expression selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin
 2001 (RO 2001 1393). Il a été tenu compte de cette modification dans tout le présent
 texte.
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 5
@@ -496,11 +496,11 @@ travail dans son entreprise et fixe par écrit leurs tâches et compétences; il
 
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
@@ -675,7 +675,7 @@ ainsi que les emplacements analogues seront munis de garde-corps ou de balustrad
 
 Nouvelle teneur selon l’art. 55 de l’O du 29 mars 2000 sur les travaux de construction, en
 vigueur depuis le 1er juillet 2000 (RS 832.311.141).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 11
@@ -1450,9 +1450,9 @@ et des représentants d’organisations intéressées.70
 70
 
 Nouvelle teneur selon le ch. I de l’O du 5 mai 1999 (RO 1999 1752).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 23
@@ -1524,7 +1524,7 @@ toute la Suisse.73
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I du l’O du 5 mai 1999 (RO 1999 1752).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 832.30
@@ -1587,8 +1587,8 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
-Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
-2374).
+Introduit par le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2374).
 
 25
 
@@ -1637,7 +1637,7 @@ l’entreprise des exigences formulées par les organes d’exécution.
 
 Art. 65
 
-Confirmation d'exécution de l'employeur79
+Confirmation d’exécution de l’employeur79
 
 1 L’employeur doit aviser l’organe d’exécution qui a pris la décision, au plus tard à
 l’expiration du délai qui lui a été imparti, de l’exécution des mesures ordonnées.
@@ -1651,7 +1651,7 @@ une demande de prolongation dûment motivée et en informer les travailleurs int
 
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 832.30
@@ -1705,9 +1705,11 @@ Art. 69
 titre exceptionnel et dans le cas d’espèce, des dérogations aux prescriptions sur la
 sécurité au travail lorsque:
 
+a.
 80
 81
 
+L’employeur prend une autre mesure aussi efficace, ou
 RS 832.202
 RS 172.021
 
@@ -1715,11 +1717,7 @@ RS 172.021
 
 832.30
 
-a.
-
 Prévention des accidents et des maladies professionnels
-
-L’employeur prend une autre mesure aussi efficace, ou
 
 b.82 l’application de la prescription serait d’une rigueur excessive et que la dérogation demandée est compatible avec la protection des travailleurs.
 2 Avant
@@ -1757,6 +1755,7 @@ Titre quatrième: Prévention dans le domaine de la médecine du travail
 Chapitre premier: Assujettissement
 Art. 70
 1 Afin de prévenir des maladies professionnelles propres à des catégories d’entreprises ou à des genres de travaux déterminés ainsi que pour prévenir certains risques
+d’accidents inhérents à la personne du travailleur, la CNA peut, par une décision, as-
 
 82
 83
@@ -1769,7 +1768,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 6 oct. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2374).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2917).
@@ -1778,7 +1777,7 @@ Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 
 
 Ordonnance
 
-d’accidents inhérents à la personne du travailleur, la CNA peut, par une décision, assujettir une entreprise, une partie d’entreprise ou un travailleur aux prescriptions sur
+sujettir une entreprise, une partie d’entreprise ou un travailleur aux prescriptions sur
 la prévention dans le domaine de la médecine du travail.
 2 Lors de l’assujettissement, la CNA doit tenir compte de la nature des travaux effectués, de l’expérience acquise et des enseignements de la science. Si les conditions
 d’exploitation ne sont pas établies avec une clarté suffisante ou si l’importance du
@@ -1815,11 +1814,15 @@ Examens d’embauche
 vaux, tout nouveau travailleur auquel s’appliquent les prescriptions sur la prévention
 dans le domaine de la médecine du travail. Celle-ci examine si le travailleur a déjà
 fait l’objet d’une décision quant à son aptitude à exécuter les travaux en cause
-
+(art. 78) et indique à l’employeur si un examen d’embauche est nécessaire. La CNA
+peut autoriser des dérogations à l’obligation d’annoncer les nouveaux travailleurs.89
 86
 87
 88
+89
 
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
@@ -1833,8 +1836,6 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 
 Prévention des accidents et des maladies professionnels
 
-(art. 78) et indique à l’employeur si un examen d’embauche est nécessaire. La CNA
-peut autoriser des dérogations à l’obligation d’annoncer les nouveaux travailleurs.89
 2 Les travailleurs auxquels s’appliquent les prescriptions sur les examens préventifs
 et qui n’ont pas fait l’objet d’une décision quant à leur aptitude, doivent subir un
 examen médical au plus tard 30 jours après réception de la communication de la
@@ -1872,8 +1873,14 @@ Indemnisation
 La CNA indemnise le travailleur pour les frais nécessaires de voyage, de logement et
 d’entretien occasionnés par les examens préventifs et compense sa perte de salaire
 dans les limites du gain maximum assuré (art. 15 LAA).
+Art. 76
 
-89
+Livrets de contrôle
+
+1 Pour les travailleurs auxquels s’appliquent les prescriptions sur les examens pré-
+
+ventifs et qui sont exposés à des risques particuliers, la CNA peut introduire des livrets personnels de contrôle.
+
 90
 91
 92
@@ -1886,25 +1893,16 @@ Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
+Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1895).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1393).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 832.30
 
 Ordonnance
 
-Art. 76
-
-Livrets de contrôle
-
-1 Pour les travailleurs auxquels s’appliquent les prescriptions sur les examens pré-
-
-ventifs et qui sont exposés à des risques particuliers, la CNA peut introduire des livrets personnels de contrôle.
 2 L’employeur doit inscrire dans le livret la nature du danger et la durée pendant laquelle le travailleur a été exposé à celui-ci. La CNA y consigne les décisions quant à
 l’aptitude du travailleur (art. 78) et la date du prochain examen de contrôle ou du
 prochain examen ultérieur.
@@ -1941,30 +1939,33 @@ par la poursuite de l’activité exercée jusqu’alors. Elle peut être tempor
 d’être conseillé et indemnisé (art. 82, 83 et 86).96
 3
 
+...97
+
+Art. 7998
+
+Obligation d’annoncer
+
+Les autres organes d’exécution, les assureurs et les employeurs annoncent à la CNA
+les travailleurs auxquels les prescriptions sur l’inaptitude leur paraissent applicables,
 95
 96
 97
-
-...97
+98
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Abrogé par l’art. 140 al. 2 de l’O du 22 juin 1994 sur la radioprotection (RS 814.501).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 
 31
 
 832.30
 
-Art. 7998
-
 Prévention des accidents et des maladies professionnels
 
-Obligation d’annoncer
-
-Les autres organes d’exécution, les assureurs et les employeurs annoncent à la CNA
-les travailleurs auxquels les prescriptions sur l’inaptitude leur paraissent applicables,
 même s’il s’agit de travailleurs d’une entreprise non assujettie aux prescriptions sur
 la prévention dans le domaine de la médecine du travail.
 Art. 80
@@ -2000,13 +2001,10 @@ Art. 82
 Le travailleur qui est définitivement ou temporairement exclu d’un travail peut demander conseil à la CNA. Celle-ci doit le renseigner de manière complète sur la
 portée pratique de l’exclusion et lui indiquer les organismes auxquels il peut s’adresser dans la recherche d’un emploi approprié.
 
-98
 99
 
 32
 
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
@@ -2106,7 +2104,7 @@ Art. 88107
 
 Versement
 
-L’indemnité pour changement d’occupation est payable d'avance chaque mois.
+L’indemnité pour changement d’occupation est payable d’avance chaque mois.
 
 104
 
@@ -2214,6 +2212,8 @@ e.
 Les frais occasionnés aux assureurs par l’exécution de mandats spéciaux de
 la commission de coordination.
 
+f.112 les frais occasionnés aux organes d’exécution par la mise en oeuvre de la loi
+fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques113 dans le domaine de la sécurité au travail.
 Art. 92
 
 Affectation du supplément de prime
@@ -2243,6 +2243,19 @@ Fixation du supplément de prime
 
 Le Conseil fédéral fixe le supplément de prime dans une ordonnance spéciale. En
 règle générale, ce supplément sera adapté aux circonstances tous les cinq ans.
+
+112
+
+Introduite par le ch. II 1 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 853).
+113 RS 819.1
+
+36
+
+832.30
+
+Ordonnance
+
 Art. 95
 
 Virement du supplément de prime
@@ -2254,12 +2267,6 @@ suit leur encaissement.
 
 terne, la perception et le virement du supplément de prime. Le rapport de cet organe
 doit au moins donner des renseignements sur le montant du supplément de prime
-36
-
-832.30
-
-Ordonnance
-
 perçu et sur les primes nettes correspondantes. Il doit être remis à la commission de
 coordination jusqu’à la fin juin de l’année qui suit l’exercice comptable.
 Art. 96
@@ -2291,53 +2298,51 @@ Calcul du supplément de prime
 
 supplément de prime pour la prévention des accidents non professionnels
 (art. 88, al. 2, LAA) doit être calculé de manière à permettre aux assureurs qui participent à la gestion de l’assurance-accidents de payer au moins leur quote-part
-annuelle au bpa (art. 59).112
+annuelle au bpa (art. 59).114
 
 2 La CNA et les autres assureurs présentent leur proposition concernant la fixation
 du supplément de prime au Conseil fédéral. Celui-ci consulte les organisations intéressées.
 
-Art. 99113
+Art. 99115
 
 Fixation du supplément de prime
 
 Le Conseil fédéral fixe le supplément de prime dans une ordonnance spéciale. En
 règle générale, ce supplément sera adapté aux circonstances tous les cinq ans.
-Art. 100
 
-Affectation du supplément de prime
-
-1 Les assureurs ne peuvent utiliser le supplément de prime que pour:
-
-a.114 Payer leur quote-part au bpa;
-
-112
+114
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-113 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1393).
-114 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+115 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 
 37
 
 832.30
 
-b.
-
 Prévention des accidents et des maladies professionnels
+
+Art. 100
+
+Affectation du supplément de prime
+
+1 Les assureurs ne peuvent utiliser le supplément de prime que pour:
+
+a.116 Payer leur quote-part au bpa;
+b.
 
 Financer des mesures de prévention des accidents non professionnels prises
 par eux-mêmes ou par des tiers;
 
-c.115 Réunir des données statistiques spéciales destinées au bpa, aux fins de prévenir des accidents non professionnels.
+c.117 Réunir des données statistiques spéciales destinées au bpa, aux fins de prévenir des accidents non professionnels.
 2 Les assureurs tiennent un compte séparé au sujet de l’affectation du supplément de
 prime.
 
-...116
-Art. 101117
+...118
+Art. 101119
 
-Titre sixième : Voies de droit118
+Titre sixième : Voies de droit120
 Art. 102
 
 Oppositions
@@ -2345,33 +2350,36 @@ Oppositions
 1 Les oppositions (art. 105, 1er al., LAA) contre des décisions des organes d’exécu-
 
 tion doivent être formées par écrit. Elles doivent être motivées.
-2 La procédure d’opposition est gratuite. Il n’est alloué aucun dépens.119
+2 La procédure d’opposition est gratuite. Il n’est alloué aucun dépens.121
 3 La décision sur opposition est notifiée par écrit à l’opposant. Elle doit être motivée
 et doit indiquer les voies de recours.
 
-Art. 103120
+Art. 103122
 
 Recours
 
 La procédure de recours devant la Commission fédérale de recours en matière d’assurance-accidents (art. 109 LAA) est régie par la loi fédérale du 20 décembre 1968
-sur la procédure administrative121.
+sur la procédure administrative123.
 
-115
 116
 117
 118
 119
 120
 121
+122
+123
 
 38
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1393).
 Titres abrogés par le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
 Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000 (RO 2000 2917).
-Nouvelle teneur selon le ch. I de l'O du 25 avril 2001, en vigueur depuis le 1er juin 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon l’annexe 5 à l’O du 25 nov. 1996 sur les qualifications des
 spécialistes de la sécurité au travail, en vigueur depuis le 1er janv. 1997 (RS 822.116).
@@ -2395,23 +2403,23 @@ Abrogation de dispositions en vigueur
 Sont abrogées:
 a.
 
-L’ordonnance du 23 décembre 1960122 relative à la prévention des maladies
+L’ordonnance du 23 décembre 1960124 relative à la prévention des maladies
 professionnelles;
 
 b.
 
-L’ordonnance du 8 mai 1968123 sur la coordination de l’exécution de la loi
+L’ordonnance du 8 mai 1968125 sur la coordination de l’exécution de la loi
 sur l’assurance en cas de maladie et d’accidents et de la loi sur le travail dans
 le domaine de la prévention des accidents et des maladies professionnelles;
 
 c.
 
-L’ordonnance du Département fédéral de l’intérieur du 9 février 1970124 relative à l’exécution des mesures de prévention des accidents dans
+L’ordonnance du Département fédéral de l’intérieur du 9 février 1970126 relative à l’exécution des mesures de prévention des accidents dans
 l’agriculture;
 
 d.
 
-L’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965125
+L’ordonnance du Département fédéral de l’intérieur du 14 janvier 1965127
 concernant la composition de la Commission technique prévue à l’article 22
 de l’ordonnance II sur l’assurance-accidents, du 3 décembre 1917, et les indemnités à verser à ses membres.
 
@@ -2419,23 +2427,23 @@ Art. 106
 
 Modifications de dispositions existantes
 
-1 L’ordonnance du 14 novembre 1979126 réglant la communication des décisions pé-
+1 L’ordonnance du 14 novembre 1979128 réglant la communication des décisions pé-
 
 nales prises par les autorités cantonales est modifiée comme il suit:
 Art. 4, ch. 19bis
 ...
-2 L’ordonnance du 26 janvier 1972127 relative à la loi sur la durée du travail est mo-
+2 L’ordonnance du 26 janvier 1972129 relative à la loi sur la durée du travail est mo-
 
 difiée comme il suit:
 Art. 24, 1er al., let. a et b
 ...
 
-122
-123
 124
 125
 126
 127
+128
+129
 
 [RO 1960 1720, 1962 96]
 [RO 1968 641]
@@ -2457,35 +2465,35 @@ Maintien en vigueur de dispositions existantes
 Demeurent provisoirement en vigueur:
 a.
 
-L’ordonnance III du 26 mars 1969128 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et
+L’ordonnance III du 26 mars 1969130 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce. (Hygiène et
 prévention des accidents dans les entreprises industrielles), en ce qui concerne la procédure d’approbation des plans et d’autorisation d’exploiter ainsi
 que l’hygiène;
 
 b.
 
-Les ordonnances concernant la prévention des accidents et des maladies professionnelles129 qui ont été édictées en application de la loi fédérale du 13
-juin 1911130 sur l’assurance en cas de maladie et d’accidents;
+Les ordonnances concernant la prévention des accidents et des maladies professionnelles131 qui ont été édictées en application de la loi fédérale du 13
+juin 1911132 sur l’assurance en cas de maladie et d’accidents;
 
 c.
 
-L’ordonnance du 12 mai 1971131 sur les mesures de prévention des accidents
+L’ordonnance du 12 mai 1971133 sur les mesures de prévention des accidents
 à prendre en cas de construction ou de transformation de bâtiments ruraux;
 
 d.
 
-L’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960132
+L’ordonnance du Département fédéral de l’intérieur du 26 décembre 1960134
 concernant les mesures techniques pour la prévention des maladies professionnelles provoquées par des substances chimiques;
 
 e.
 
 L’ordonnance I du Département fédéral de l’économie du 8 septembre
-1948133 concernant les mesures techniques de protection et de lutte contre la
+1948135 concernant les mesures techniques de protection et de lutte contre la
 silicose;
 
 f.
 
 L’ordonnance II du Département fédéral de l’économie du 10 octobre
-1951134 concernant les mesures techniques de protection et de lutte contre la
+1951136 concernant les mesures techniques de protection et de lutte contre la
 silicose.
 
 Art. 108
@@ -2495,19 +2503,19 @@ Dispositions transitoires
 1 Les directives d’ordre technique et administratif édictées avant l’entrée en vigueur
 
 de la présente ordonnance ainsi que les décisions passées en force concernant la
-soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960135 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
+soumission d’entreprises aux prescriptions sur les mesures d’ordre médical de l’ordonnance du 23 décembre 1960137 relative à la prévention des maladies professionnelles conservent leur validité. Il en est de même des décisions d’aptitude ou d’inaptitude.
 2 Les bâtiments et autres constructions existants ainsi que les installations et appareils techniques existants qui ne répondent pas aux exigences de la présente ordonnance ne peuvent continuer d’être utilisés que si la sécurité des travailleurs est garantie par d’autres mesures aussi efficaces, ceci jusqu’au 31 décembre 1987 au plus
 tard.
 
-128
-129
 130
-
 131
 132
+
 133
 134
 135
+136
+137
 
 40
 
@@ -2538,12 +2546,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-Disposition finale de la modification du 1er juin 1993136
+Disposition finale de la modification du 1er juin 1993138
 La commission de coordination informe le Département fédéral de l’intérieur, dans
 le délai d’un an à compter de l’entrée en vigueur de la présente modification, de
 l’état d’avancement des travaux d’élaboration des directives prévues à l’article 11b.
 
-136
+138
 
 RO 1993 1895
 
