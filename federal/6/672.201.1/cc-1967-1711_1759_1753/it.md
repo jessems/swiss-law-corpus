@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordinanza 1 del DFF del 6 dicembre 1967 sul computo globale d'imposta"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20030401-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ sul computo globale d’imposta1
 
 672.201.1
 
-del 6 dicembre 1967 (Stato 22 aprile 2003)
+del 6 dicembre 1967 (Stato 6 luglio 2004)
 
 Il Dipartimento federale delle finanze e delle dogane,
 visti gli articoli 9, 10, 11 e 24 dell’ordinanza del 22 agosto 19672 concernente
 il computo globale d’imposta (detta qui di seguito «ordinanza del Consiglio
 federale»),3
 ordina:
-
 Art. 1 a 34
 Art. 45
 1 Fanno pure parte delle spese (art. 11 cpv. 1 dell’O del Consiglio federale) le spese
@@ -38,8 +37,8 @@ spese e di altre deduzioni è essenzialmente superiore o inferiore.
 il calcolo dell’ammontare massimo in relazione a diritti di licenza, la
 deduzione degli interessi passivi e delle spese (art. 11 cpv. 1 dell’O del Consiglio
 federale) è stabilita alla metà dell’ammontare lordo di tali redditi.7 Rimane riservata
-la possibilità di provare che la quota degli interessi passivi, delle spese e di altre deduzioni è essenzialmente superiore o inferiore.
-
+la possibilità di provare che la quota degli interessi passivi, delle spese e di altre
+deduzioni è essenzialmente superiore o inferiore.
 4 Qualora le deduzioni menzionate all’articolo 11 capoverso 3 dell’ordinanza del
 
 Consiglio federale siano considerate ai fini del calcolo dell’ammontare massimo, gli
@@ -60,12 +59,10 @@ Nuovo testo giusta il n. I dell’O del DFF del 14 dic. 1981 (RU 1981 1999). La 
 modificazione si applica ai redditi scaduti dopo il 31 dicembre 1980.
 6
 Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
-(RU 2001 1065). La presente modifica si applica ai redditi maturati dopo il
-31 dicembre 2000.
+(RU 2001 1065). La presente modifica si applica ai redditi maturati dopo il 31 dic. 2000.
 7
 Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
-(RU 2001 1065). La presente modifica si applica ai redditi maturati dopo il
-31 dicembre 2000.
+(RU 2001 1065). La presente modifica si applica ai redditi maturati dopo il 31 dic. 2000.
 
 1
 
@@ -94,8 +91,6 @@ Per le persone fisiche e le società in nome collettivo e in accomandita
 Reddito determinante ai fini
 dell’imposta federale diretta
 Fr.
-
-%
 
 Aliquota d’imposta determinante per l’ammontare massimo
 
@@ -165,14 +160,16 @@ da 332 000 e più
 34
 35
 
+%
+
 *) Solo a carico dei Cantoni.
 
 8
 
 Nuovo testo giusta il n. I delle O del DFF del 10 mar. 1988 (RU 1988 604), la nuova
-tariffa si applica ai proventi esigibili a partire dal 31 dic. 1986 (RU 1988 604 n. II
-cpv. 1). Aggiornato giusta l’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
-(RU 2001 1065).
+tariffa si applica ai proventi esigibili a partire dal 31 dic. 1986 (RU 1988 604 n. II cpv. 1).
+Aggiornato giusta l’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001
+1065).
 
 3
 
@@ -180,8 +177,9 @@ cpv. 1). Aggiornato giusta l’O del DFF del 23 mar. 2001, in vigore dal 1° gen
 
 Doppia imposizione
 
-II. Distinta degli Stati contraenti9
-(Stato il 1° aprile 2003; valevole per i redditi maturati nel 2002)10
+II.9 Distinta degli Stati contraenti
+II. Distinta degli Stati contraenti
+(Stato il 1° aprile 2004; valevole per i redditi maturati nel 2003)10
 Il computo globale d’imposta deve essere operato attualmente in base alle convenzioni intese ad evitare la doppia imposizione menzionate nella presente distinta; esso
 è concesso per i redditi e le imposte indicati per ogni Stato contraente.
 Stati contraenti
@@ -225,14 +223,9 @@ Canoni
 – per brevetti e know-how
 – per leasing
 – altri
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Interessi
 
 Argentina
 23.4.97
-
 Australia
 28.2.80
 Austria
@@ -243,25 +236,18 @@ Belgio
 Bielorussia
 26.4.99
 
-Bulgaria
-28.10.91
-
 9
 10
 11
 
 4
 
-RU 2003 761
-Per i redditi maturati nel 2001, vedi RU 2002 2595
-Le note sono poste in fondo alla distinta.
-
 Imposta non
 recuperabile dagli
 Stati contraenti
 % [2]
 
-0
+5
 15
 5
 5
@@ -286,69 +272,115 @@ Stati contraenti
 3
 5
 10
-5
-15
-10 [3]
 
-672.201.1
+Nuovo testo giusta l'O dell'AFC del 22 giu. 2004, in vigore dal 1° mag. 2004
+(RU 2004 3199).
+Per i redditi maturati nel 2002, vedi RU 2003 761.
+Le note sono poste in fondo alla distinta.
 
 Computo globale dell'imposta – O 1 del DFF
+
+672.201.1
 
 Stati contraenti
 data della convenzione
 
-Redditi [1]
+Redditi [1]11
+
+Bulgaria
+28.10.91
+
+Dividendi
+– di filiali (dal 25 %)
+5
+– altri
+15
+Interessi
+10 [3]
+Dividendi
+– di filiali (dal 10 %)
+5
+– altri
+15
+Interessi
+10 [3]
+Diritti di licenza
+10
+Dividendi
+10
+Interessi
+10 [3] [18]
+Canoni
+10 [18] [27]
+Dividendi
+– di filiali (dal 25 %)
+10
+– altri
+15
+Interessi
+10 [3] [13]
+Diritti di licenza
+10 [13]
+Dividendi
+15 [26]
+Interessi
+15 [3] [11]
+Canoni
+10
+Dividendi
+– di filiali (dal 25 %)
+5
+– altri
+15
+Interessi
+5
+Interessi
+10 [3]
+Canoni
+10
+Interessi
+15 [3] [18]
+Diritti di licenza
+9,75
+Dividendi
+– di filiali (dal 20 %)
+0
+– altri
+5
+Dividendi
+– di filiali (dal 10 %)
+10
+– altri
+15
+Interessi
+10
+Canoni
+15 [23]
+Dividendi
+– di filiali (dal 10 %)
+0 [5]
+– altri
+– con accredito d’imposta [8]
+15 [6]
+– senza accredito d’imposta
+15
+Interessi
+0
+Diritti di licenza
+5
+Dividendi
+– di centrali elettriche di frontiera
+5
+– di filiali (dal 20 %)
+0
+– Redditi provenienti di diritti di godimento, da 21,1 [16]
+obbligazioni portanti partecipazione agli utili,
+partecipazioni occulte e prestiti parziari
+– altri
+15
 
 Canada
 5.5.97
-
-Dividendi
-– di filiali (dal 10 %)
-– altri
-Interessi
-Diritti di licenza
-Dividendi
-Interessi
-Canoni
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Interessi
-Diritti di licenza
-Dividendi
-Interessi
-Canoni
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Interessi
-Interessi
-Canoni
-Interessi
-Diritti di licenza
-Dividendi
-– di filiali (dal 20 %)
-– altri
-Dividendi
-– di filiali (dal 10 %)
-– altri
-Interessi
-Canoni
-Dividendi
-– di filiali (dal 10 %)
-– altri
-– con accredito d’imposta [8]
-– senza accredito d’imposta
-Interessi
-Diritti di licenza
-Dividendi
-– di centrali elettriche di frontiera
-– di filiali (dal 20 %)
-– diritti di godimento
-– altri
-Redditi provenienti da obbligazioni portanti
-partecipazione agli utili, partecipazioni
-occulte e prestiti parziari
 
 Cina
 6.7.90
@@ -359,7 +391,6 @@ Costa d’Avorio
 23.11.87
 Croazia
 12.3.99
-
 Ecuador
 28.11.94
 Egitto
@@ -381,47 +412,6 @@ Stati contraenti
 % [2]
 
 5
-15
-10 [3]
-10
-10
-10 [3] [18]
-10 [18] [27]
-10
-15
-10 [3] [13]
-10 [13]
-15 [26]
-15 [3] [11]
-10
-5
-15
-5
-10 [3]
-10
-15 [3] [18]
-9,75
-0
-5
-10 [4]
-15 [4]
-10 [4]
-15 [4]
-
-[23]
-
-0 [5]
-15 [6]
-15
-0
-5
-5
-0
-20 [16]
-15
-20 [16]
-
-5
 
 672.201.1
 
@@ -430,7 +420,7 @@ Doppia imposizione
 Stati contraenti
 data della convenzione
 
-Redditi [1]
+Redditi [1]11
 
 Giamaica
 6.12.94
@@ -472,7 +462,6 @@ Grecia
 16.6.83
 India
 2.11.94
-
 Indonesia
 29.8.88
 
@@ -480,40 +469,13 @@ Irlanda
 8.11.66/24.10.80
 Islanda
 3.6.88
+Israele [42]
+2.7.03
 
 Italia
 9.3.76/28.4.78
-Kazakistan
-21.10.99
-
-Lussemburgo
-21.1.93
-Macedonia
-14.4.00
 
 6
-
-Dividendi
-– di filiali (dal 25 %)
-– pagati a persone fisiche
-– pagati a persone giuridiche
-Dividendi [12]
-Interessi
-Canoni
-Dividendi
-– di filiali (dal 10 %)
-– altri
-Interessi
-Canoni
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Dividendi
-– pagati a persone fisiche
-– pagati a persone giuridiche
-Interessi
-– pagati a persone fisiche
-– pagati a persone giuridiche
 
 Imposta non
 recuperabile dagli
@@ -525,8 +487,8 @@ Stati contraenti
 10 [18]
 10 [18] [27]
 10 [18]
-10
-15
+10 [48]
+15 [48]
 10 [3]
 10
 15 [9]
@@ -534,7 +496,7 @@ Stati contraenti
 10 [18] [41]
 5
 10 [29]
-10 [30]
+10 [3] [30]
 10
 10
 10
@@ -544,22 +506,35 @@ Stati contraenti
 5
 0
 
+Dividendi
+– di filiali (dal 25 %)
 15 [24]
+– pagati a persone fisiche
 10
+– pagati a persone giuridiche
 15
-15
-12,5
+Dividendi
+– di filiali (dal 10 %)
 5
-5 [43]
-15
-10 [3]
-10 [28]
-0 [22]
-15
-15
-0
+– di filiali (dal 10 %), qualora non vi sia
 10
-0
+un’imposizione ordinaria della società israeliana che distribuisce i dividendi
+– altri
+15
+Interessi
+[3]
+– regola
+10
+– prestiti bancari
+5
+Canoni
+5
+Dividendi [12]
+15
+Interessi
+12,5
+Canoni
+5
 
 672.201.1
 
@@ -568,16 +543,40 @@ Computo globale dell'imposta – O 1 del DFF
 Stati contraenti
 data della convenzione
 
-Redditi [1]
+Redditi [1]11
 
-Imposta non
-recuperabile dagli
-Stati contraenti
-% [2]
+Kazakistan
+21.10.99
 
-Malaysia
-30.12.74
-
+Dividendi
+– di filiali (dal 10 %)
+– altri
+Interessi
+Canoni
+Dividendi
+– di filiali (dal 25 %)
+– altri
+Interessi
+Canoni
+Dividendi
+– di filiali (dal 20 %)
+– altri
+Interessi
+Canoni
+Dividendi
+– di filiali (dal 20 %)
+– altri
+Interessi
+Canoni
+Dividendi
+– di filiali (dal 25 %)
+– altri
+Dividendi
+– pagati a persone fisiche
+– pagati a persone giuridiche
+Interessi
+– pagati a persone fisiche
+– pagati a persone giuridiche
 Dividendi
 Interessi
 Diritti di licenza
@@ -587,8 +586,6 @@ Dividendi
 Interessi
 Canoni
 Dividendi
-– di filiali (dal 25 %)
-– altri
 Interessi
 Canoni
 Dividendi
@@ -599,6 +596,91 @@ Dividendi
 – di filiali (dal 25 %)
 – altri
 Interessi
+
+Kirghizistan
+26.1.01
+
+Lettonia
+31.1.02
+
+Lituania
+27.5.02
+
+Lussemburgo
+21.1.93
+Macedonia
+14.4.00
+
+Malaysia
+30.12.74
+Marocco
+31.3.93
+
+Messico
+3.8.93
+Moldavia
+13.1.99
+Mongolia
+20.9.99
+
+Imposta non
+recuperabile dagli
+Stati contraenti
+% [2]
+
+5 [43]
+15
+10 [3]
+10 [28]
+5
+15
+5
+5
+5
+15
+10 [45]
+10 [46]
+5
+15
+10 [45]
+10 [46]
+0 [22]
+15
+15
+0
+10 [3]
+0
+10 [14]
+10 [15]
+10 [15]
+7
+15
+10 [18]
+10
+[33]
+15 [2] [3] [7]
+10
+5
+15
+10 [3]
+5
+15
+10 [3]
+
+7
+
+672.201.1
+
+Doppia imposizione
+
+Stati contraenti
+data della convenzione
+
+Redditi [1]11
+
+Norvegia
+7.9.87
+
 Dividendi
 – di filiali (dal 25 %)
 – altri
@@ -627,58 +709,57 @@ Dividendi
 – altri
 Interessi
 Canoni
+Dividendi
+Interessi
+Dividendi
+– di filiali (dal 20 % partecipazioni
+per un valore pari o superiore a 200 000 fr.)
+– altri
+Interessi
+Dividendi
+Interessi
+Diritti di licenza
+Dividendi
+– di filiali (dal 25 %)
+– altri
+Dividendi
+– di filiali (dal 25 %)
+– altri
+Interessi
+Diritti di licenza
 
-10 [14]
-10 [15]
-10 [15]
-
-Marocco
-31.3.93
-
-Messico
-3.8.93
-
-Moldavia
-13.1.99
-
-Mongolia
-20.9.99
-
-Norvegia
-7.9.87
 Nuova Zelanda
 6.6.80
 Paesi Bassi
 12.11.51/22.6.66
-
 Polonia
 2.9.91
-
 Portogallo
 26.9.74
 
 Repubblica Ceca
 4.12.95
-
 Repubblica Slovacca
 14.2.97
 
-7
-15
-10 [18]
-10
-5 [33]
-15
-15 [2] [3] [7]
-10
-5
-15
-10 [3]
-5 [4]
-15 [4]
-10 [3]
+Romania
+25.10.93
+Russia
+15.11.95
 
-[4]
+Singapore
+25.11.75
+Slovenia
+12.6.96
+Spagna
+26.4.66
+
+8
+
+Imposta non
+recuperabile dagli
+Stati contraenti
+% [2]
 
 5
 15
@@ -702,103 +783,8 @@ Repubblica Slovacca
 15
 10 [3]
 5
-
-7
-
-672.201.1
-
-Doppia imposizione
-
-Stati contraenti
-data della convenzione
-
-Redditi [1]
-
-Imposta non
-recuperabile dagli
-Stati contraenti
-% [2]
-
-Romania
-25.10.93
-Russia
-15.11.95
-
-Dividendi
-Interessi
-Dividendi
-– di filiali (dal 20 % partecipazioni
-per un valore pari o superiore a 200 000 fr.)
-– altri
-Interessi
-Dividendi
-Interessi
-Diritti di licenza
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Interessi
-Diritti di licenza
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Interessi
-– pagati a banche
-– altri
-Diritti di licenza
-Compensi per servizi
-Dividendi
-– di filiali (dal 10 %)
-– altri
-Dividendi
-– di filiali (dal 25 %)
-– altri
-Dividendi
-– di filiali (dal 10 %)
-– altri
-Interessi
-
 10
 10 [3]
-
-Singapore
-25.11.75
-Slovenia
-12.6.96
-Spagna
-26.4.66
-
-Sri Lanka
-11.1.83
-
-Stati Uniti
-2.10.96
-Svezia
-7.5.65/10.3.92
-Thailandia
-12.2.96
-
-Canoni
-Trinidad e Tobago
-1.2.73
-
-Tunisia
-12.2.94
-
-8
-
-Dividendi
-– di filiali (dal 10 %)
-– altri
-Interessi
-Tasse di licenza
-Rimunerazioni della gestione aziendale
-Interessi
-Canoni
-
 5
 15
 10 [3] [34]
@@ -809,10 +795,94 @@ Canoni
 15
 10
 15
-10 [3]
+10 [3] [18]
 5
 
-[18]
+672.201.1
+
+Computo globale dell'imposta – O 1 del DFF
+
+Stati contraenti
+data della convenzione
+
+Redditi [1]11
+
+Sri Lanka
+11.1.83
+
+Dividendi
+– di filiali (dal 25 %)
+– altri
+Interessi
+– pagati a banche
+– altri
+Diritti di licenza
+Compensi per servizi
+
+Stati Uniti
+2.10.96
+Svezia
+7.5.65/10.3.92
+Thailandia
+12.2.96
+
+Dividendi
+– di filiali (dal 10 %)
+– altri
+Dividendi
+– di filiali (dal 25 %)
+– altri
+Dividendi
+– di filiali (dal 10 %)
+– altri
+Interessi
+Canoni
+
+Trinidad e Tobago
+1.2.73
+
+Tunisia
+12.2.94
+Ucraina
+30.10.00
+
+Ungheria
+9.4.81
+Uzbekistan
+3.4.02
+
+Venezuela
+20.12.96
+
+Dividendi
+– di filiali (dal 10 %)
+– altri
+Interessi
+Tasse di licenza
+Rimunerazioni della gestione aziendale
+Interessi
+Canoni
+Dividendi
+– di filiali (dal 20 %)
+– altri
+Interessi
+Canoni
+Dividendi
+– pagati a persone giuridiche
+– pagati a persone fisiche
+Interessi
+Dividendi
+– di filiali (dal 20 %)
+– altri
+Interessi
+Canoni
+Interessi
+Canoni
+
+Imposta non
+recuperabile dagli
+Stati contraenti
+% [2]
 
 10
 15
@@ -837,23 +907,34 @@ Canoni
 5
 10 [18]
 10 [18]
+5
+15
+10 [3]
+5 [47]
+10/0
+10
+10 [21]
+5 [4]
+15 [4]
+10 [3] [4]
+5 [4]
+5 [3]
+5
 
-Computo globale dell'imposta – O 1 del DFF
+9
+
+672.201.1
+
+Doppia imposizione
 
 Stati contraenti
 data della convenzione
 
-Redditi [1]
+Redditi [1]11
 
-Ungheria
-9.4.81
+Vietnam
+6.5.96
 
-Dividendi
-– pagati a persone giuridiche
-– pagati a persone fisiche
-Interessi
-Interessi
-Canoni
 Dividendi
 – di filiali (dal 50 %)
 – di filiali (dal 25 %)
@@ -861,34 +942,16 @@ Dividendi
 Interessi
 Canoni
 
-Venezuela
-20.12.96
-Vietnam
-6.5.96
-
-672.201.1
-
 Imposta non
 recuperabile dagli
 Stati contraenti
 % [2]
 
-10/0
-10
-10 [21]
-5 [3]
-5
 7 [39]
 10 [39]
 15 [39]
 10 [3] [39]
 10 [39]
-
-9
-
-672.201.1
-
-Doppia imposizione
 
 Note
 [1]
@@ -909,37 +972,27 @@ Note
 [14]
 [15]
 [16]
-[17]
-[18]
-[19]
-[20]
-[21]
-[22]
-[23]
 
 10
 
 Per i dividendi di filiali la partecipazione minima è indicata tra parentesi.
 Le aliquote d’imposta sono valevoli per i casi normali. In alcuni casi le imposte effettivamente prelevate sono inferiori. Alcune legislazioni prevedono per determinati redditi
-riduzioni d’imposta o esenzioni da imposta; in questi casi il computo globale d’imposta
-è concesso soltanto per l’imposta effettivamente prelevata. Fanno eccezione la Cina, la
-Corea, l’Egitto, la Giamaica, la Grecia, l’India, la Malaysia, il Marocco, il Portogallo,
-Singapore, la Spagna, la Thailandia, Trinidad e Tobago, la Tunisia e il Vietnam (vedi
-note [13] [14] [15] [17] [18] [30] [38] [39]).
+riduzioni d’imposta o esenzioni da imposta; in questi casi il computo globale d’imposta è
+concesso soltanto per l’imposta effettivamente prelevata. Fanno eccezione la Cina, la
+Corea, l’Egitto, la Giamaica, la Grecia, l’India, la Malaysia, il Marocco, il Messico, il
+Portogallo, Singapore, la Spagna, la Thailandia, Trinidad e Tobago, la Tunisia e il
+Vietnam (vedi note [13] [14] [15] [17] [18] [30] [33] [38] [39]).
 Nessun computo globale viene concesso per gli interessi che la convenzione esonera
 dall’imposta dello Stato della fonte.
-Per redditi versati o accreditati dopo il 31 dicembre 2001.
-Eventualmente del 15 % in caso di interesse straniero preponderante nella società
-svizzera da parte di persone non residenti nell’UE (art. 11 par. 2 lett. b (ii)).
-Questa aliquota è applicata all’ammontare dei dividendi dichiarati, aumentato
-dell’accredito d’imposta («avoir fiscal»), dell’acconto («précompte») o dei computi
-d’imposta («crédits d’impôt»).
+Per redditi versati o accreditati dopo il 31 dicembre 2003.
+Eventualmente del 15 % in caso di interesse straniero preponderante nella società svizzera da parte di persone non residenti nell’UE (art. 11 par. 2 lett. b (ii)).
+Questa aliquota è applicata all’ammontare dei dividendi dichiarati, aumentato dell’accredito d’imposta («avoir fiscal»), dell’acconto («précompte») o dei computi d’imposta
+(«crédits d’impôt»).
 L’imposta alla fonte messicana su interessi bancari è del 4,9 %.
-Se il beneficiario è una persona fisica o una società con partecipazione inferiore al
-10 %.
-Questa aliquota è applicata all’ammontare dei dividendi dichiarati, aumentato
-dell’intero o del mezzo accredito d’imposta («tax credit»). Computo globale d’imposta
-del 11,11 % (intero accredito d’imposta) risp. del 5,27 % (mezzo accredito d’imposta).
+Se il beneficiario è una persona fisica o una società con partecipazione inferiore al 10 %.
+Questa aliquota è applicata all’ammontare dei dividendi dichiarati, aumentato dell’intero
+o del mezzo accredito d’imposta («tax credit»). Computo globale d’imposta del 11,11 %
+(intero accredito d’imposta) risp. del 5,27 % (mezzo accredito d’imposta).
 Per le società con una partecipazione del 10 % o più.
 Computo globale d’imposta del 10 % sul 95 % dell’ammontare lordo degli interessi.
 Secondo il diritto interno italiano, al beneficiario estero dei dividendi è rimborsata
@@ -953,46 +1006,46 @@ Questa aliquota è applicata al reddito netto incassato; va dichiarato come redd
 110 % del reddito netto.
 Si applica parimente agli interessi e ai diritti di licenza (pagati in base a un contratto
 approvato) esonerati giusta la convenzione.
-Più 1,1 % di contributo di solidarietà.
-Computo globale d’imposta sino a concorrenza del 10 %, quando i diritti di licenza sono
-esonerati dall’imposta di Singapore giusta la convenzione.
-Senza tenere conto dell’imposta effettivamente dedotta; il reddito lordo corrisponde
-sempre ai 10/9 del reddito netto.
-In certi casi (unfranked dividend) è prelevata un’imposta alla fonte da 0 a 15 % per la
-quale viene accordato il computo globale d’imposta.
-Per i dividendi distribuiti a persone fisiche, esentati da imposta a Trinidad e Tobago: 10 %.
-Applicabile soltanto agli interessi pagati a persone giuridiche.
-L’imposta non recuperabile è del 5 % se la partecipazione generatrice dei dividendi non è
-stata detenuta per un periodo ininterrotto di due anni prima del pagamento dei dividendi.
-Viene dichiarato soltanto il 95 % dell’ammontare lordo. Il computo d’imposta è del
-10 % dell’ammontare lordo.
+Vale soltanto se queste somme sono deducibili per la determinazione del reddito imponibile del debitore (inclusa la contribuzione di solidarietà).
 
 Computo globale dell'imposta – O 1 del DFF
 
 672.201.1
 
+[17] Computo globale d’imposta sino a concorrenza del 10 %, quando i diritti di licenza sono
+esonerati dall’imposta di Singapore giusta la convenzione.
+[18] Senza tenere conto dell’imposta effettivamente dedotta; il reddito lordo corrisponde
+sempre ai 10/9 del reddito netto.
+[19] In certi casi (unfranked dividend) è prelevata un’imposta alla fonte da 0 a 15 % per la
+quale viene accordato il computo globale d’imposta.
+[20] Per i dividendi distribuiti a persone fisiche, esentati da imposta a Trinidad e Tobago: 10 %.
+[21] Applicabile soltanto agli interessi pagati a persone giuridiche.
+[22] L’imposta non recuperabile è del 5 % se la partecipazione generatrice dei dividendi non è
+stata detenuta per un periodo ininterrotto di due anni prima del pagamento dei dividendi.
+[23] Viene dichiarato soltanto il 95 % dell’ammontare lordo. Il computo d’imposta è del 10 %
+dell’ammontare lordo.
 [24] L’imposta non recuperabile è soltanto del 5 % se i dividendi non possono essere dedotti
 dall’utile imponibile dell’impresa distributrice.
 [25] Nessun computo globale d’imposta se in luogo dell’imposta alla fonte è prelevata una
 «approved issuers levy» del 2 %.
 [26] La Svizzera non concede il computo globale per l’imposta ivoriana alla fonte del 18 %
 ritenuta su dividendi provenienti da utili non assoggettati all’imposta sulle società.
-[27] Imposta alla fonte ritenuta soltanto sul 60 % dell’ammontare lordo dei redditi provenienti da leasing.
+[27] Imposta alla fonte ritenuta soltanto sul 60 % dell’ammontare lordo dei redditi provenienti
+da leasing.
 [28] Nel caso di pagamenti per leasing, possibilità di optare per un’imposizione del reddito
 netto. In questo caso, nessun computo globale d’imposta.
-[29] Attualmente, l’India non preleva alcuna imposta alla fonte sui dividendi; nessun
-computo globale d’imposta.
+[29] Attualmente, l’India non preleva alcuna imposta alla fonte sui dividendi; nessun computo
+globale d’imposta.
 [30] Per prestiti approvati: computo dell’imposta fittizia del 10 %.
 [31] In caso di leasing finanziario l’imposta alla fonte è dell’1 %.
-[32] Deve essere dichiarato il 97,5 % del reddito lordo dei canoni. Il computo globale
-d’imposta è del 10 % del reddito lordo.
-[33] Dal 1° gennaio 1999 il Messico preleva un’imposta alla fonte del 5 % sull’ammontare
-lordo dei dividendi moltiplicato per il fattore 1,5385. Il computo globale d’imposta è
-limitato al 5 % dei dividendi lordi.
+[32] Deve essere dichiarato il 97,5 % del reddito lordo dei canoni. Il computo globale d’imposta è del 10 % del reddito lordo.
+[33] Dal 1° gennaio 2002 il Messico non preleva più d’imposta alla fonte sui dividendi. La
+Svizzera continua però ad accordare un computo d’imposta di 10% secondo l’articolo
+21, paragrafo 2, lettera c) della convenzione (“tax sparing credit”).
 [34] 5 % per i prestiti bancari.
 [35] Nessun computo globale d’imposta viene concesso per i redditi di fonte americana che
-soggiacciono all’imposta americana alla fonte a un’aliquota del 30 % secondo gli
-articoli 10 paragrafo 2, 11 paragrafo 6 o 22 della convenzione.
+soggiacciono all’imposta americana alla fonte a un’aliquota del 30 % secondo gli articoli
+10 paragrafo 2, 11 paragrafo 6 o 22 della convenzione.
 [36] 10 % per gli interessi su prestiti accordati da istituti finanziari o da società di assicurazioni.
 [37] 5 % per i canoni di opere letterarie, artistiche o scientifiche.
 [38] Il computo globale d’imposta è del 10 % per dividendi, interessi e diritti di licenza che
@@ -1001,26 +1054,39 @@ nella convenzione, in applicazione dell’«Investment Promotion Act» (B.E. 252
 «Revenue Code» (B.E. 2481) o di altre disposizioni specifiche della legislazione sulla
 promozione economica.
 [39] Il computo globale d’imposta viene consentito alle aliquote previste dalla convenzione
-per dividendi, interessi e canoni che non sono tassati in Vietnam, o che sono tassati a
-un’aliquota inferiore a quella prevista nella convenzione, al fine di promozione economica.
-[40] Applicabile provvisoriamente a partire dal 1° gennaio 2001.
-[41] Gli interessi dei prestiti di Stato (a partire dal 1° gennaio 1999) e gli interessi delle
-obbligazioni emesse da società (a partire dal 1° gennaio 2000) non sottostanno a
-nessuna imposta alla fonte greca. In questi casi, nessun computo globale d’imposta.
-[42] Fino al 31 marzo 2001, l’imposta alla fonte residua sui compensi per prestazioni di
-servizi in relazione a contratti di licenza e in relazione a know-how è del 15 % mentre su
-quelli in relazione a leasing è del 10 %. Dal 1° aprile 2001 l’imposta alla fonte residua è
-del 10 %.
-[43] Nessuna imposta alla fonte per dividendi da partecipazioni a partire dal 50 % e per un
-valore minimo di 1 milione di dollari US, se l’investimento è stato approvato dal Governo del Kazakistan ed è interamente garantito o assicurato dalla Svizzera.
-[44] Sgravio d’imposta totale per i dividendi pagati a istituti di previdenza riconosciuti che
-sono esonerati delle imposte.
+per dividendi, interessi e canoni che non sono tassati in Vietnam, o che sono tassati
+a un’aliquota inferiore a quella prevista nella convenzione, al fine di promozione economica.
+[40] Applicabile provvisoriamente a partire dal 1° gennaio 2001. Attualmente l’Argentina
+non preleva alcuna imposta alla fonte sui dividendi.
 
 11
 
 672.201.1
 
 Doppia imposizione
+
+[41] Gli interessi dei prestiti di Stato (a partire dal 1° gennaio 1999) e gli interessi delle
+obbligazioni emesse da società (a partire dal 1° gennaio 2000) non sottostanno a nessuna
+imposta alla fonte greca. In questi casi, nessun computo globale d’imposta.
+[42] La Convenzione di doppia imposizione tra la Svizzera e Israele firmata il 2 luglio 2003 è
+entrata in vigore il 22 dicembre 2003. Le sue disposizioni si applicano a contare dal
+1° gennaio 2002.
+[43] Nessuna imposta alla fonte per dividendi da partecipazioni a partire dal 50 % e per un
+valore minimo di 1 milione di dollari US, se l’investimento è stato approvato dal
+Governo del Kazakistan ed è interamente garantito o assicurato dalla Svizzera.
+[44] Sgravio d’imposta totale per i dividendi pagati a istituti di previdenza riconosciuti che
+sono esonerati delle imposte.
+[45] Sgravio integrale nello stato della fonte per gli interessi in relazione con vendite a credito
+tra imprese non collegate.
+[46] 5 % per remunerazioni di leasing.
+[47] Sgravio integrale nello stato della fonte sui canoni di licenza per diritti d’autore su opere
+scientifiche, brevetti, marchi di fabbrica, modelli, formule segrete o per la comunicazione di esperienze di carattere industriale, commerciale o scientifico.
+[48] – 10 % per i dividendi di società giapponesi quotate in borsa che sono pagati tra il
+1° aprile e il 31 dicembre 2003 a persone giuridiche e a persone fisiche che detengono
+una partecipazione inferiore al 5 %.
+– 7 % per i dividendi di società giapponesi quotate in borsa che sono pagati tra il
+1° gennaio 2004 e il 31 marzo 2008 a persone giuridiche e a persone fisiche che
+detengono una partecipazione inferiore al 5 %.
 
 III.12 Articolo 9 dell’ordinanza del Consiglio federale nel tenore del
 6 dicembre 1967
@@ -1032,6 +1098,11 @@ l’anno della scadenza costituiscono per il beneficiario dei redditi.
 2 L’aliquota d’imposta determinante in virtù del capoverso 1 è accertata nel modo
 
 seguente:
+
+12
+
+12
+
 a.
 
 per le società anonime, in accomandita, a garanzia limitata, le cooperative, le
@@ -1047,13 +1118,23 @@ tenendo conto dell’onere fiscale medio in Svizzera; per i Cantoni e i Comuni, 
 federale delle finanze, d’intesa con i Cantoni interessati, può prevedere
 coefficienti correttivi.
 
+Introdotto dall’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1065).
+
+Computo globale dell'imposta – O 1 del DFF
+
+672.201.1
+
 3 Qualora l’obbligo fiscale sussista soltanto per una parte dell’anno di scadenza,
+
 l’ammontare massimo dev’essere ridotto pro rata temporis.
 4 L’ammontare massimo calcolato in via semplificata non può eccedere la somma
+
 delle imposte svizzere sul reddito, dovute per l’anno della scadenza.
 
-12
+13
 
-12
+672.201.1
 
-Introdotto dall’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1065).
+14
+
+Doppia imposizione
