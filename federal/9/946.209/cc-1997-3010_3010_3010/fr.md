@@ -4,15 +4,15 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20030101-fr-pdf-a.pdf"
+version: "2003-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20031016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20031016-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209
 Ordonnance
 instituant des mesures à l’encontre de la Sierra Leone
-du 8 décembre 1997 (Etat le 24 décembre 2002)
+du 8 décembre 1997 (Etat le 28 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -47,12 +47,14 @@ Art. 2
 Champ d’application de l’article premier
 
 L’article premier ne s’applique que dans la mesure où la loi fédérale du 30 juin
-19724 sur le matériel de guerre, la loi fédérale du 23 décembre 19595 sur l’énergie
-atomique, la loi fédérale du 13 décembre 19966 sur le contrôle des biens ainsi que
-leurs ordonnances d’exécution ne sont pas applicables.
+19724 sur le matériel de guerre, la loi du 23 décembre 19595 sur l’énergie atomique,
+la loi du 13 décembre 19966 sur le contrôle des biens ainsi que leurs ordonnances
+d’exécution ne sont pas applicables.
 
 RO 1997 3010
+1
 RS 946.231
+2
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3968).
 3
@@ -64,34 +66,25 @@ matériel de guerre (RS 514.51).
 RS 732.0
 6
 RS 946.202
-1
-2
 
 1
 
 946.209
 
-Art. 2a7
-
 Commerce extérieur
 
-Diamants bruts
-
-L’ordonnance du 29 novembre 2002 sur le commerce international des diamants
-bruts8 est applicable à l’importation, à l’exportation, au transit, à l’entrée dans un
-entrepôt douanier et à la sortie d’un entrepôt douanier de diamants bruts en provenance de la Sierra Leone.
+Art. 2a7
 Art. 3
 
 Entrée en Suisse et transit
 
-1
+1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes citées à
 
-L’entrée en Suisse et le transit par le territoire suisse des dirigeants de l’ancienne
-junte militaire et du Front révolutionnaire uni (FRU) sont interdits.9
-2
-L’entrée ou le passage en transit de l’une quelconque de ces personnes en Suisse
-peuvent néanmoins être autorisés par l’Office fédéral des étrangers pour des raisons
-humanitaires avérés ou à des fins compatibles avec le rétablissement du gouvernement démocratiquement élu et le retour à l’ordre constitutionnel en Sierra Leone.
+l’annexe 2.8
+2 L’entrée ou le passage en transit de l’une quelconque de ces personnes en Suisse
+peuvent néanmoins être autorisés par l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)9 pour des raisons humanitaires avérés ou à des fins
+compatibles avec le rétablissement du gouvernement démocratiquement élu et le
+retour à l’ordre constitutionnel en Sierra Leone.
 
 Art. 3a10
 
@@ -104,58 +97,55 @@ Art. 411
 
 Dispositions pénales
 
-1 Quiconque aura violé les dispositions des art. 1, 2a et 3 sera puni conformément à
+1 Quiconque aura violé les dispositions des art. 1 et 3 sera puni conformément à
 
-l’art. 9 de la loi sur les embargos.
+l’art. 9 de la loi sur les embargos.12
 2 Le seco est chargé de la poursuite et du jugement des infractions
 
 au sens des art. 9
 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-7
+Art. 5 à 713
 
+7
 8
 9
 10
 11
+12
+13
 
 2
 
-Introduit par le ch. I de l’O du 23 août 2000 (RO 2000 2120). Nouvelle teneur selon
-l'art. 12 ch. 2 de l'O du 29 nov. 2002 sur les diamants, en vigueur depuis le 1er janv. 2003
-(RS 946.231.11).
-RS 946.231.11
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1118).
+Introduit par le ch. I de l’O du 23 août 2000 (RO 2000 2120). Abrogé par le ch. I de l'O
+du 15 oct. 2003 (RO 2003 3767).
+Nouvelle teneur selon le ch. I de l'O du 15 oct. 2003 (RO 2003 3767).
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3968).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3968).
+Nouvelle teneur selon le ch. I de l'O du 15 oct. 2003 (RO 2003 3767).
+Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3968).
 
 Mesures à l’encontre de la Sierra Leone
 
 946.209
 
-Art. 5 à 712
-Art. 7a13
+Art. 7a14
 Art. 8
 
-Entrée en vigueur14
+Entrée en vigueur15
 
-1
+1 La présente ordonnance entre en vigueur le 16 décembre 1997.
+2 ...16
 
-La présente ordonnance entre en vigueur le 16 décembre 1997.
-
-2
-
-...15
-
-12
-13
 14
 15
+16
 
-Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3968).
 Introduit par le ch. I de l’O du 27 fév. 2002 (RO 2002 451). Abrogé par le ch. I de l’O du
 30 oct. 2002 (RO 2002 3968).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
@@ -169,12 +159,13 @@ du 30 oct. 2002 (RO 2002 3968).
 
 Commerce extérieur
 
-Annexe16
+Annexe 117 18
 (art. 1, al. 2)
 
 Points d’entrée sur le territoire sierra-léonais
 
-16
+17
+18
 
 4
 
@@ -191,3 +182,143 @@ Bo-Waterside et Koindu (à partir de la République du Libéria)
 Aéroport international de Lungi, Lungi, et port maritime Quai Reine Elisabeth II, Cline Town, Freetown (Sierra Leone)
 
 Introduite par le ch. I de l’O du 20 mars 2000 (RO 2000 1118).
+Anciennement annexe.
+
+946.209
+
+Mesures à l’encontre de la Sierra Leone
+
+Annexe 219
+(art. 3, al. 1)
+
+Liste des personnes visées par l’interdiction d’entrée
+et de transit
+The Supreme Council of the Armed Forces Revolutionary Council
+Name
+
+Title
+
+ADAMS, George/Sergeant
+BANGURA, Kandeh Sorie-Sebba/Mr.
+BANGURA, K./Sergeant
+BANGURA, Momoh/Corporal
+BOB-LAHAI, Hector/Lance Corporal
+BOKARIE, Sam/Colonel, aka
+Commander Moskita
+BRIMA, Alex Tamba/Staff Sergeant
+
+Arrested
+
+CATER-TARAWALLIE, J.B./Major
+COLLINS, Eldred/Lieutenant
+
+Revolutionary United Front (RUF)
+Principal Liaison Officer II, Works and
+Labour, Sierra Tel, Customs and Excise,
+SALPOST
+Secretary of State, Works, Energy &
+Power (RUF, Liberian)
+
+CONTEH, Franklyn/Warrant Officer II
+KABIA, Moses/Staff Sergeant
+Chief Security Officer
+KALLAY, K./Sergeant
+KALLON, David G./Mr.
+KALLON, Morris/Major
+KAMARA, Brima Bazzy/Staff Sergeant, Principal Liaison Officer III, Agriculture
+aka Ibraham Bazzy
+Forestry and Fisheries, Energy and
+Power, Lotto and Income Tax
+KAMARA, Mohamed Saidu/Mr.
+KARGBO, Samuel/Warrant Officer II
+KHANU, S.B./Sergeant
+KOROMA, Johnny Paul/Major
+Chairman of the Supreme Council of the
+Armed Forces Revolutionary Council
+(AFRC), Head of State & Commander-inChief
+KURRARY-BANGURA, Bai Hinga/Mr.
+LAMIN, Michael S./Colonel
+Member of the People’s Army Leadership
+MASSAQUOI, Gibril/Colonel
+Arrested
+MUNU, Abdulai Michael/Mr.
+SANKOH, Foday Sayabana/Corporal
+Deputy Chairman of the Supreme Council
+of AFRC, Deputy Head of State and
+Deputy Commander-in-Chief
+SANKOH, Haroun S./Mr.
+19
+
+Intoduite par le ch. II de l’O du 15 oct. 2003 (RO 2003 3767).
+
+5
+
+946.209
+
+SESAY, Abdul M./Lance Corporal
+SESAY, Ibrahim D./Lance Corporal
+SESAY, Issa H./Colonel
+TURAY, Sulaiman/Sergeant
+WOMANDIA, Lawrence S./Captain
+
+Commerce extérieur
+
+Secretary of State, Trade, Industry and
+State Enterprises
+
+Secretaries of State
+Name
+
+Title
+
+BANGALI, Joe Amara/Mr.
+BANGURA, Alimamy Pallo/Mr.
+
+Secretary of State, Finance
+Secretary of State, Foreign Affairs &
+International Cooperation
+Secretary of State, Religious Affairs
+Secretary of State, Information,
+Tourism and Cultural Affairs
+Secretary of State,
+Development & Economic Planning
+Secretary of State, Northern Region
+Secretary of State, Education
+
+BANGURA, David/Reverend
+BANGURA, Kandeh S./Mr.
+BRANDON, Victor O.F./Mr.
+GOTTOR, Fatoma Sanoh/Major
+KAIGBANGA, Sahr Kondewa/Mr.,
+Aka J. K. Kaibanga
+KAMARA, Augustine F./Major
+KAMARA, Karefa I.S./Colonel
+LEIGH, Baila/Dr.
+MANLEY-SPAINE, Ajibola E./Mr.
+
+Secretary of State, Southern Region
+Secretary of State, Internal Affairs
+Secretary of State, Health and Sanitation
+Attorney General & Secretary of State,
+Judicial Matters
+MANSARAY, A.Y.K./Captain
+Secretary of State, Eastern Region
+OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State,
+Transport & Communications
+SESAY, UmaruDin/Mr.
+Secretary of State, Recreational Sports
+THOMAS, Paul/Captain
+Secretary of State, Marine Resources
+
+Others
+KAMARA, Allieu Badara/Mr.
+TURAY, Gabriel/Major
+MILTON, John E./Major
+
+6
+
+Under-Secretary of State, Information &
+Spokesman
+Under-Secretary of State, Foreign Affairs
+& International Cooperation
+Acting Director of Information
