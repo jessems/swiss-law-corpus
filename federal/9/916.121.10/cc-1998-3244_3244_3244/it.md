@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20021001-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.121.10
 Ordinanza
 concernente l’importazione e l’esportazione
 di verdura, frutta e prodotti della floricoltura
-
-916.121.10
-
 (OIEVFF)
-del 7 dicembre 1998 (Stato 6 agosto 2002)
+del 7 dicembre 1998 (Stato 21 gennaio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -1091,68 +1089,67 @@ Norme CE concernenti la frutta e la verdura fresche
 Legumi freschi e frutti freschi
 0702.0010/0099
 
+Regolamento (CE) n. 790/2000 della Commissione,
+del 14 aprile 2000, che fissa la norma di commercializzazione per i pomodori (GU L 95 15.04.00 p. 24).
+Modificato l’ultima volta dal regolamento n. 717/2001
+(GU L 100 11.04.01 p. 11)
+
 0703.1020/1079
 
+Regolamento (CE) n. 1508/2001 della Commissione,
+del 24 luglio 2001, che fissa la norma di commercializzazione applicabile alle cipolle e che modifica il regolamento
+(CEE) n. 2213/83 (GU L 200 25.07.01 p. 14)
+
 0703.2000
+
+Regolamento (CE) n. 2288/97 della Commissione,
+del 18 novembre 1997, recante norme di commercializzazione per gli agli (GU L 315 19.11.97 p. 3)
+
 0703.9010/9029
+
+Regolamento (CE) n. 2396/2001 della Commissione,
+del 7 dicembre 2001, che stabilisce le norme di qualità per i
+porri (GU L 325 08.12.01 p. 11)
+
 0704.1010/1099 e
 0709.1010/1019
+
+Regolamento (CE) n. 963/98 della Commissione,
+del 7 maggio 1998, recante norme di commercializzazione
+per i cavolfiori e i carciofi (GU L 135 08.05.98 p. 18).
+Modificato l’ultima volta dal regolamento n. 1135/2001
+(GU L 154 09.06.01 p. 9)
 
 0704.9011/9049 e
 0704.2010/2019 e
 0709.4010/4099 e
 0709.7010/7019
+
+Regolamento (CEE) n. 1591/87 della Commissione,
+del 5 giugno 1987, che stabilisce norme di qualità per i cavoli cappucci e verzotti, i cavoli di Bruxelles, i sedani
+da coste e gli spinaci (GU L 146 06.06.87 p. 36).
+Modificato l’ultima volta dal regolamento n. 1135/2001
+(GU L 154 09.06.01 p. 9)
+
 0705.1111/1999 e
 0705.2910/2929
+
+Regolamento (CE) n. 1543/2001 della Commissione,
+del 27 luglio 2001, che stabilisce la norma di commercializzazione applicabile alle lattughe, alle indivie ricce e alle scarole (GU L 203 28.07.01 p. 9)
+
 0705.2110/2119
 
-0706.1010/1029
+Regolamento (CEE) n. 2213/83 della Commissione,
+del 28 luglio 1983, che stabilisce norme di qualità per la cicoria (GU L 213 04.08.83 p. 13).
+Modificato l’ultima volta dal regolamento n. 1508/2001
+(GU L 200 25.07.01 p. 14)
 
 28
 
 16
 
-Regolamento (CE) n. 790/2000 della Commissione,
-del 14 aprile 2000, che fissa la norma di commercializzazione per
-i pomodori (GU L 95 15.04.00 p. 24)
-Modificato l’ultima volta dal regolamento n. 717/2001
-(GU L 100 11.04.2001 p. 11)
-Regolamento (CE) n. 1508/2001 della Commissione,
-del 24 luglio 2001, che fissa la norma di commercializzazione
-applicabile alle cipolle e che modifica il regolamento (CEE)
-n. 2213/83 (GU L 200 25.07.01 p. 14)
-Regolamento (CE) n. 2288/97 della Commissione,
-del 18 novembre 1997, recante norme di commercializzazione per
-gli agli (GU L 315 19.11.97 p. 3)
-Regolamento (CE) n. 2396/2001 della Commissione,
-del 7 dicembre 2001, che stabilisce le norme di qualità per i porri
-(GU L 325 08.12.01 p. 11)
-Regolamento (CE) n. 963/98 della Commissione,
-del 7 maggio 1998, recante norme di commercializzazione per
-i cavolfiori e i carciofi (GU L 135 08.05.98 p. 18)
-Modificato l’ultima volta dal regolamento n. 1135/2001
-(GU L 154 09.06.01 p. 9)
-Regolamento (CEE) n. 1591/87 della Commissione,
-del 5 giugno 1987, che stabilisce norme di qualità per i cavoli
-cappucci e verzotti, i cavoli di Bruxelles, i sedani da coste, gli spinaci
-e le prugne (GU L 146 06.06.87 p. 36)
-Modificato l’ultima volta dal regolamento n. 1135/2001
-(GU L 154 09.06.01 p. 9)
-Regolamento (CE) n. 1543/2001 della Commissione,
-del 27 luglio 2001, che stabilisce la norma di commercializzazione
-applicabile alle lattughe, alle indivie ricce e alle scarole
-(GU L 203 28.07.01 p. 9)
-Regolamento (CEE) n. 2213/83 della Commissione,
-del 28 luglio 1983, che stabilisce norme di qualità per le cipolle e
-la cicoria (GU L 213 04.08.83 p. 13)
-Modificato l’ultima volta dal regolamento n. 1508/2001
-(GU L 200 25.07.01 p. 14)
-Regolamento (CE) n. 730/1999 della Commissione,
-del 7 aprile 1999, che stabilisce la norma di commercializzazione
-applicabile alle carote (GU L 93 08. 4.99 p. 14)
-
-Nuovo testo giusta il n. II dell’O dell’ 8 marzo 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 147).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -1163,76 +1160,63 @@ Voce di tariffa
 
 Norme CE concernenti la frutta e la verdura fresche
 
+0706.1010/1029
+
+Regolamento (CE) n. 730/1999 della Commissione,
+del 7 aprile 1999, che stabilisce la norma di commercializzazione applicabile alle carote (GU L 93 08. 4.99 p. 14)
+
 0707.0010/0049
 
 Regolamento (CEE) n. 1677/88 della Commissione,
-del 15 giugno 1988, che stabilisce norme di qualità per i cetrioli
-(GU L 150 16.06.88 p. 21)
+del 15 giugno 1988, che stabilisce norme di qualità per i cetrioli (GU L 150 16.06.88 p. 21).
 Modificato l’ultima volta dal regolamento n. 888/97
 (GU L 126 17.05.97 p. 11)
-Regolamento (CE) n. 2561/1999 della Commissione,
-del 3 dicembre 1999, che stabilisce la norma di commercializzazione
-per i piselli (GU L 310 04.12.99 p. 7)
-Modificato l’ultima volta dal regolamento n. 532/2001
-(GU L 79 17.03.01 p. 21)
-Regolamento (CE) n. 912/2001 della Commissione,
-del 10 maggio 2001, che fissa la norma di commercializzazione per
-i fagiolini (GU L 129 11.05.01 p. 4)
-Regolamento (CE) n. 2377/1999 della Commissione,
-del 9 novembre 1999, che fissa la norma di commercializzazione per
-gli asparagi (GU L 287 10.11.99 p. 6)
-Regolamento (CEE) n. 1292/81 della Commissione,
-del 12 maggio 1981, che stabilisce le norme di qualità per i porri,
-le melanzane e le zucchine (GU L 129 15.05.81 p. 38)
-Modificato l’ultima volta dal regolamento n. 1135/2001
-(GU L 154 09.06.01 p. 9)
-Regolamento (CE) n. 1455/1999 della Commissione,
-del 1o luglio 1999, che stabilisce la norma di commercializzazione
-applicabile ai peperoni (dolci) (GU L 167 02.07.99 p. 22)
-Modificato l’ultima volta dal regolamento n. 2706/2000
-(GU L 311 12.12.00 p. 35)
-Regolamento (CE) n. 175.2001 della Commissione,
-del 26 gennaio 2001, che stabilisce la norma di commercializzazione
-applicabile alle noci comuni con guscio
-(GU L 26 27.01.01 p. 24)
-Regolamento (CE) n. 831/97 della Commissione,
-del 7 maggio 1997, che stabilisce le norme di commercializzazione
-per gli avocadi
-(GU L 119 08.05.97 p. 13)
-Modificato l’ultima volta dal regolamento n. 1167/99
-(GU L 141 04.06.99 p. 4)
-Regolamento (CE) n. 2789/1999 della Commissione,
-del 22 dicembre 1999, che stabilisce la norma di commercializzazione applicabile all’uva da tavola (GU L 336 29.12.99 p. 13)
-Modificato l’ultima volta dal regolamento n. 716/2001
-(GU L 100 11.04.01 p. 9)
-Regolamento (CE) n. 1093/97 della Commissione,
-del 16 giugno 1997, recante norme di commercializzazione per
-i meloni e i cocomeri (GU L 158 17.06.97 p. 21)
-Modificato l’ultima volta dal regolamento n. 1615/2000
-(GU L 214 08.08.01 p. 21)
-Regolamento (CE) n. 1615/2001 della Commissione,
-del 7 agosto 2001, che stabilisce la norma di commercializzazione
-applicabile ai meloni e che modifica il regolamento (CE)
-n. 1093/97 (GU L 214 08.08.01 p. 21)
 
 0708.1010/1029
 
+Regolamento (CE) n. 2561/1999 della Commissione,
+del 3 dicembre 1999, che stabilisce la norma di commercializzazione per i piselli (GU L 310 04.12.99 p. 7).
+Modificato l’ultima volta dal regolamento n. 532/2001
+(GU L 79 17.03.01 p. 21)
+
 0708.2021/2099
+
+Regolamento (CE) n. 912/2001 della Commissione,
+del 10 maggio 2001, che fissa la norma di commercializzazione per i fagiolini (GU L 129 11.05.01 p. 4)
+
 0709.2010/2090
+
+Regolamento (CE) n. 2377/1999 della Commissione,
+del 9 novembre 1999, che fissa la norma di commercializzazione per gli asparagi (GU L 287 10.11.99 p. 6)
+
 0709.3010/3019 e
 0709.9050/9059
 
+Regolamento (CEE) n. 1292/81 della Commissione,
+del 12 maggio 1981, che stabilisce le norme di qualità per i
+porri, le melanzane e le zucchine (GU L 129 15.05.81 p. 38).
+Modificato l’ultima volta dal regolamento n. 1135/2001
+(GU L 154 09.06.01 p. 9)
+
+0709.5100
+
+Regolamento (CE) n. 982/2002 della Commissione,
+del 7 giugno 2002, che stabilisce la norma di commercializzazione applicabile ai funghi di coltivazione
+(GU L 150 08.06.02 p. 45)
+
 0709.6011/6012
 
-0802.3190
+Regolamento (CE) n. 1455/1999 della Commissione, del
+1o luglio 1999, che stabilisce la norma di commercializzazione applicabile ai peperoni (dolci) (GU L 167 02.07.99
+p. 22).
+Modificato l’ultima volta dal regolamento n. 2706/2000
+(GU L 311 12.12.00 p. 35)
 
-0804.4000
+0802.2190
 
-0806.1011/1012
-
-0807.1100
-
-0807.1900
+Regolamento (CE) n. 1284/2002 della Commissione,
+del 15 luglio 2002, che stabilisce la norma di commercializzazione applicabile alle nocciole in guscio
+(GU L 187 16.07.02 p. 14)
 
 17
 
@@ -1245,44 +1229,105 @@ Voce di tariffa
 
 Norme CE concernenti la frutta e la verdura fresche
 
+0802.3190
+
+Regolamento (CE) n. 175.2001 della Commissione,
+del 26 gennaio 2001, che stabilisce la norma di commercializzazione applicabile alle noci comuni con guscio
+(GU L 26 27.01.01 p. 24)
+
+0804.4000
+
+Regolamento (CE) n. 831/97 della Commissione,
+del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 p. 13).
+Modificato l’ultima volta dal regolamento n. 1167/99
+(GU L 141 04.06.99 p. 4)
+
+0806.1011/1012
+
+Regolamento (CE) n. 2789/1999 della Commissione,
+del 22 dicembre 1999, che stabilisce la norma di commercializzazione applicabile all’uva da tavola
+(GU L 336 29.12.99 p. 13).
+Modificato l’ultima volta dal regolamento n. 716/2001
+(GU L 100 11.04.01 p. 9)
+
+0807.1100
+
+Regolamento (CE) n. 1093/97 della Commissione,
+del 16 giugno 1997, recante norme di commercializzazione
+per i cocomeri (GU L 158 17.06.97 p. 21).
+Modificato l’ultima volta dal regolamento n. 1615/2001
+(GU L 214 08.08.01 p. 21)
+
+0807.1900
+
+Regolamento (CE) n. 1615/2001 della Commissione,
+del 7 agosto 2001, che stabilisce la norma di commercializzazione applicabile ai meloni e che modifica il
+regolamento (CE) n. 1093/97 (GU L 214 08.08.01 p. 21)
+
 0808.1021/1039 e
 0808.2021/2039
 
 Regolamento (CE) n. 1619/2001 della Commissione,
-del 6 agosto 2001, che stabilisce la norma di commercializzazione
-applicabile alle mele e alle pere e che modifica il regolamento (CEE)
-n. 920/89 (GU L 215 09.08.01 p. 3)
-Regolamento (CE) n. 851/2000 della Commissione,
-del 27 aprile 2000, che stabilisce la norma di commercializzazione
-applicabile alle albicocche (GU L 103 28.04.00 p. 22)
-Regolamento (CEE) n. 899/87 della Commissione,
-del 30 marzo 1987, che stabilisce norme di qualità per ciliege e
-fragole (GU L 88 31.03.87 p. 17)
-Modificato l’ultima volta dal regolamento n. 888/97
-(GU L 126 17.05.97 p. 11)
-Regolamento (CE) n. 2335/1999 della Commissione,
-del 3 novembre 1999, che stabilisce la norma di commercializzazione
-applicabile alle pesche e alle nettarine
-(GU L 281 04.11.99 p. 11)
-Regolamento (CE) n. 1168/1999 della Commissione,
-del 3 giugno 1999, che stabilisce la norma di commercializzazione
-applicabile alle prugne (GU L 141 04.06.99 p. 5)
-Modificato l’ultima volta dal regolamento n. 848/2000
-(GU L 103 28.04.00 p. 9)
-Regolamento (CEE) n. 410/90 della Commissione,
-del 16 febbraio 1990, che stabilisce norme di qualità per i kiwi
-(GU L 43 17.02.90 p. 22)
-Modificato l’ultima volta dal regolamento n. 888/97
-(GU L 126 17.05.97 p. 11)
+del 6 agosto 2001, che stabilisce la norma di commercializzazione applicabile alle mele e alle pere e che modifica il
+regolamento (CEE) n. 920/89 (GU L 215 09.08.01 p. 3)
 
 0809.1011/1099
-0809.2010/2019 e
-0810.1010/1019
+
+Regolamento (CE) n. 851/2000 della Commissione,
+del 27 aprile 2000, che stabilisce la norma di
+commercializzazione applicabile alle albicocche
+(GU L 103 28.04.00 p. 22)
+
+0809.2010/2019
+
+Regolamento (CEE) n. 899/87 della Commissione,
+del 30 marzo 1987, che fissa la norma di qualità per ciliegie
+(GU L 88 31.03.87 p. 17).
+Modificato l’ultima volta dal regolamento n. 843/2002
+(GU L 134 22.05.02 p. 24)
 
 0809.3010/3020
 
+Regolamento (CE) n. 2335/1999 della Commissione,
+del 3 novembre 1999, che stabilisce la norma di commercializzazione applicabile alle pesche e alle nettarine
+(GU L 281 04.11.99 p. 11)
+
+18
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+Organizzazione del mercato
+Voce di tariffa
+
+Norme CE concernenti la frutta e la verdura fresche
+
 0809.4012/4094
+
+Regolamento (CE) n. 1168/1999 della Commissione,
+del 3 giugno 1999, che stabilisce la norma di commercializzazione applicabile alle prugne (GU L 141 04.06.99 p. 5).
+Modificato l’ultima volta dal regolamento n. 848/2000
+(GU L 103 28.04.00 p. 9)
+
+0810.1010/1019
+
+Regolamento (CE) n. 843/2002 della Commissione,
+del 21 maggio 2002, che stabilisce la norma di commercializzazione applicabile alle fragole e che modifica il
+regolamento (CEE) n. 899/87 (GU L 134 22.05.02 p. 24)
 
 0810.5000
 
-18
+Regolamento (CEE) n. 410/90 della Commissione,
+del 16 febbraio 1990, che stabilisce norme di qualità per i
+kiwi (GU L 43 17.02.90 p. 22).
+Modificato l’ultima volta dal regolamento n. 888/97
+(GU L 126 17.05.97 p. 11)
+
+19
+
+916.121.10
+
+20
+
+Agricoltura
