@@ -5,18 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-19990101-fr-pdf-a.pdf"
+version: "1999-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/19990601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-19990601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur l'assurance militaire
-
 833.11
 
+¶
+
+Ordonnance
+sur l'assurance militaire
 (OAM)
-du 10 novembre 1993 (Etat le 1er décembre 1998)
+du 10 novembre 1993 (Etat le 31 août 1999)
 
 Le Conseil fédéral suisse,
 vu l'article 108 de la loi fédérale du 19 juin 19921 sur l'assurance militaire (LAM)
@@ -41,16 +42,15 @@ l’ordonnance du 31 août 19945 sur les services d’instruction et à l'ordonn
 sens de l'article premier, 1er alinéa, lettre a, de la loi, quiconque accomplit ses
 obligations de servir dans la protection civile conformément à la loi fédérale sur la
 protection civile9 et à l'ordonnance du 19 octobre 199410 sur la protection civile.11
-
 RO 1993 3080
 1
 RS 833.1
 2
-[RO 1979 114, 1983 170, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1er 1530
-ch. II 1 1587 art. 1er, 1991 362, 1992 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770,
-1995 978 4362 art. 1er, 1996 1486; RS 151 annexe ch. 1, 172.010.18 art. 1er, 172.010.31
-annexe ch. 1, 251 annexe ch. 1, 510.10 annexe ch. 2, 531 art. 59 ch. 2. RS 172.010 art. 63].
-Voir actuellement la loi sur l’organisation du gouvernement et de l’administration (RS
+[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
+1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
+581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
+ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir
+actuellement la loi sur l’organisation du gouvernement et de l’administration (RS
 172.010).
 3
 Nouvelle teneur selon le ch. I de l'O du 6 juin 1994 (RO 1994 1400).
@@ -61,7 +61,7 @@ RS 512.21
 6
 RS 512.22
 7
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
 8
 Abrogé par le ch. I de l’O du 19 nov. 1997 (RO 1997 2751).
@@ -86,16 +86,17 @@ l'armement, ni les travaux préparatoires en vue du service militaire ou de la p
 civile.
 Art. 2
 
-Membres du corps des instructeurs de l'armée et instructeurs
-de la protection civile
+Membres du corps des instructeurs de l'armée, instructeurs de la
+protection civile et autres membres du personnel enseignant de
+l'armée12
 
 1 Sont réputées membres du corps des instructeurs de l'armée, au sens de l'article
 
 premier, 1er alinéa, lettre b, chiffre 1, de la loi, le personnel enseignant visé par l’article
-47, 1er alinéa, lettre a, de la loi fédérale sur l’armée et l’administration militaire12 et
-par l'ordonnance du 21 novembre 199013 concernant le corps des instructeurs, ainsi
-que les personnes qui, selon l'ordonnance du 2 décembre 199614 sur la situation
-juridique, sont réputées en permanence au service militaire.15
+47, 1er alinéa, lettre a, de la loi fédérale sur l’armée et l’administration militaire13 et
+par l'ordonnance du 21 novembre 199014 concernant le corps des instructeurs, ainsi
+que les personnes qui, selon l'ordonnance du 2 décembre 199615 sur la situation
+juridique, sont réputées en permanence au service militaire.16
 2 Sont
 
 réputés instructeurs de la protection civile, au sens de l'article premier,
@@ -129,6 +130,10 @@ g.
 
 les fonctionnaires nommés simultanément en qualité d'instructeur.
 
+3 Est également réputé être au service de la Confédération selon l’art. 1, al. 1, let. b,
+
+ch. 1, de la loi, quiconque participe en tant que cadre aux écoles et cours de l’armée
+ou accomplit d’autres activités pour l’armée et de ce fait entretient avec la Confédération des rapports de service régis par le droit public (soldat contractuel).17
 Art. 3
 
 Instruction technique prémilitaire
@@ -142,8 +147,22 @@ auxiliaire:
 13
 14
 15
+16
+17
 
 2
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 1999 (RO 1999 2172).
+RS 510.10
+RS 512.41
+RS 510.22
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Introduit par le ch. I de l'O du 23 juin 1999 (RO 1999 2172).
+
+833.11
+
+Ordonnance
 
 a.
 
@@ -165,15 +184,6 @@ aux cours de pontonniers;
 e.
 
 aux cours radio;
-RS 510.10
-RS 512.41
-RS 510.22
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-
-833.11
-
-Ordonnance
 
 f.
 
@@ -195,7 +205,7 @@ Exercices de tir hors du service
 
 premier, 1er alinéa, lettre g, chiffre 2, de la loi, quiconque est autorisé, en qualité,
 notamment, de tireur astreint ou de tireur volontaire selon l'ordonnance du 27 février
-199116 sur le tir hors du service, à participer:
+199118 sur le tir hors du service, à participer:
 a.
 
 aux exercices fédéraux ou aux exercices préparatoires de ceux-ci;
@@ -241,7 +251,17 @@ quiconque est autorisé à participer, en vertu des prescriptions, ou prend part
 de moniteur, d'aide ou de personne auxiliaire:
 a.
 
+18
+
 aux cours, concours et exercices organisés par la troupe hors du service;
+
+RS 512.31
+
+3
+
+833.11
+
+Assurance militaire
 
 b.
 
@@ -260,16 +280,7 @@ d.
 
 réputés participants les membres de la délégation suisse au sens de l'article premier,
 1er alinéa, lettre g, chiffre 3, de la loi.
-16
-
-RS 512.31
-
-3
-
-833.11
 Art. 6
-
-Assurance militaire
 
 Civils engagés au service de l'armée et de la protection civile
 
@@ -281,26 +292,52 @@ a.
 comme volontaire engagé au service de l'armée ou de la protection civile
 (cadet, éclaireur);
 
-b.17 comme figurant dans des exercices du service sanitaire, du service de protection AC, des troupes de sauvetage, du service d'assistance ainsi que dans des
+b.19 comme figurant dans des exercices du service sanitaire, du service de protection AC, des troupes de sauvetage, du service d'assistance ainsi que dans des
 exercices de la protection civile.
 2 Est également réputé civil, au sens de l'article premier, 1 er alinéa, lettre g, chiffre 4,
 
 de la loi, quiconque a été engagé par les autorités cantonales et communales pour
-l'exécution de la mobilisation et des exercices correspondants.18
-Art. 719
+l'exécution de la mobilisation et des exercices correspondants.20
+Art. 721
 
 Jeunesse+Sport
 
 Sont également réputés cas en cours, au sens de l'article 114a de la loi, ceux dans
 lesquels l'affection est survenue avant le 1er juillet 1994 et dont l'annonce à l'assurance
 militaire n'a été faite que plus tard.
-Art. 7a20
+Art. 7a22
 
 Service civil
 
 Est réputée astreinte au service civil la personne qui accomplit du service civil au sens
-de la loi du 6 octobre 199521 sur le service civil et de l’ordonnance du 11 septembre
-199622 sur le service civil.
+de la loi du 6 octobre 199523 sur le service civil et de l’ordonnance du 11 septembre
+199624 sur le service civil.
+
+19
+20
+21
+22
+
+23
+24
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Nouvelle teneur selon le ch. I de l'O du 6 juin 1994 (RO 1994 1400).
+Introduit par l'appendice 3 ch. 8 de l'O du 11 sept. 1996 sur le service civil (RS 824.01).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+RS 824.0
+RS 824.01
+
+833.11
+
+Ordonnance
+
 Art. 8
 
 Assurance facultative
@@ -314,36 +351,7 @@ nière année de service, mais dans un délai de deux mois au plus tard après l
 la retraite. L'admission est fixée sans aucune réserve à la date du départ à la retraite.
 3 Le montant annuel des cotisations des assurés équivaut à 2 pour cent du montant
 
-maximum du gain annuel assuré selon l'article 15.23
-
-17
-18
-19
-20
-
-21
-22
-23
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-Nouvelle teneur selon le ch. I de l'O du 6 juin 1994 (RO 1994 1400).
-Introduit par l'appendice 3 ch. 8 de l'O du 11 sept. 1996 sur le service civil (RS 824.01).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-RS 824.0
-RS 824.01
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-
-833.11
-
-Ordonnance
-
+maximum du gain annuel assuré selon l'article 15.25
 4 L'assurance ne couvre pas les lésions dentaires, à moins qu'il ne s'agisse des suites
 
 d'un accident ou d'une maladie, ou encore si elles résultent du traitement d'une maladie
@@ -355,14 +363,14 @@ Art. 9
 
 Suspension de l'assurance
 
-La suspension de l'assurance selon l'article 3, 2e alinéa, de la loi est limitée aux accidents professionnels assurés à titre obligatoire en vertu de la loi fédérale sur l'assurance-accidents24 (LAA). L'assurance militaire couvre les trajets de l'aller et du retour
+La suspension de l'assurance selon l'article 3, 2e alinéa, de la loi est limitée aux accidents professionnels assurés à titre obligatoire en vertu de la loi fédérale sur l'assurance-accidents26 (LAA). L'assurance militaire couvre les trajets de l'aller et du retour
 effectués lorsque l'assuré se rend à son travail.
 
 Section 2: Prestations d'assurance
 Art. 10
 
 Coordination avec les prestations de la troupe, du Groupe des
-affaires sanitaires, de la protection civile, du service civil et du régime des allocations pour perte de gain25
+affaires sanitaires, de la protection civile, du service civil et du régime des allocations pour perte de gain27
 
 1 Pendant le service militaire, le droit au traitement est assuré par le service médical
 
@@ -372,40 +380,39 @@ de la troupe à la décharge de l'assurance militaire.
 sonnel médical civil ou dans des établissements civils, auxquels le service médical de
 la troupe, le médecin responsable de la protection civile ou l'organe compétent en
 matière de service civil a recouru ou auxquels l'assuré a directement recouru en cas
-d'urgence.26
+d'urgence.28
 3 L'assurance militaire rembourse les frais résultant des examens réalisés à des fins de
 
 dépistage ainsi que des mesures préventives pendant le service, ou des examens
 médicaux effectués à la demande d'organes des commissions de visites sanitaires.
-4 Aussi longtemps qu'un militaire, une personne servant dans la protection civile ou
-
-une personne accomplissant du service civil a droit à une solde, à un argent de poche
-ou à une allocation, en vertu de la loi du 25 septembre 195227 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l'armée, dans le service
-civil ou dans la protection civile, son droit à l'indemnité journalière de l'assurance
-militaire est supprimé.28 L'allocation dont l'assuré se trouve privé selon la loi fédérale
-sur le régime des allocations pour perte de gain, en raison d'un licenciement anticipé
-du service, ne lui est pas remboursée.
-24
 25
 26
 27
 28
 
-RS 832.20
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
-Nouvelle teneur selon l'appendice 3 ch. 8 de l'O du 11 sept. 1996 sur le service civil (RS
-824.01).
-RS 834.1
+RS 832.20
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
 Nouvelle teneur selon l'appendice 3 ch. 8 de l'O du 11 sept. 1996 sur le service civil (RS
 824.01).
 
 5
 
 833.11
-Art. 11
 
 Assurance militaire
+
+4 Aussi longtemps qu'un militaire, une personne servant dans la protection civile ou
+
+une personne accomplissant du service civil a droit à une solde, à un argent de poche
+ou à une allocation, en vertu de la loi du 25 septembre 195229 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l'armée, dans le service
+civil ou dans la protection civile, son droit à l'indemnité journalière de l'assurance
+militaire est supprimé.30 L'allocation dont l'assuré se trouve privé selon la loi fédérale
+sur le régime des allocations pour perte de gain, en raison d'un licenciement anticipé
+du service, ne lui est pas remboursée.
+Art. 11
 
 Etablissements hospitaliers, de cure et de soins et centres
 de dépistage
@@ -426,7 +433,7 @@ logement, les soins et l'assistance aux personnes âgées ou infirmes.
 4 Sont réputées centres de dépistage les institutions de l'assurance-invalidité et de
 
 l'assurance-accidents obligatoire servant à l'examen des mesures médicales et professionnelles requises en vue de l'amélioration ou du maintien de la capacité de gain.
-Art. 1229
+Art. 1231
 
 Chiropraticiens, sages-femmes, personnel paramédical et
 laboratoires
@@ -434,8 +441,27 @@ laboratoires
 Les chiropraticiens, les sages-femmes ainsi que les personnes prodiguant des soins sur
 prescription médicale (personnel paramédical) et les laboratoires autorisés à pratiquer
 à titre indépendant, selon les articles 44, 45, 47 à 50, 53 et 54 de l'ordonnance du
-27 juin 199530 sur l'assurance-maladie, peuvent aussi pratiquer à la charge de
+27 juin 199532 sur l'assurance-maladie, peuvent aussi pratiquer à la charge de
 l'assurance militaire. Le Département fédéral de l'intérieur (département) peut désigner d'autres professions paramédicales qui, dans les limites d'une autorisation cantonale, peuvent être exercées à la charge de l'assurance militaire.
+
+29
+30
+31
+32
+
+6
+
+RS 834.1
+Nouvelle teneur selon l'appendice 3 ch. 8 de l'O du 11 sept. 1996 sur le service civil (RS
+824.01).
+Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 27 juin 1995 sur l'assurance-maladie,
+en vigueur depuis le 1er janv. 1996 (RS 832.102).
+RS 832.102
+
+833.11
+
+Ordonnance
+
 Art. 13
 
 Conventions
@@ -452,20 +478,6 @@ commune.
 3 Le délai de dénonciation des conventions sur la collaboration et les tarifs est d'au
 
 moins une année.
-
-29
-30
-
-6
-
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 27 juin 1995 sur l'assurance-maladie, en
-vigueur depuis le 1er janv. 1996 (RS 832.102).
-RS 832.102
-
-833.11
-
-Ordonnance
-
 Art. 14
 
 Coordination des tarifs
@@ -477,7 +489,7 @@ sociales. Le Département peut édicter des directives.
 2 L'assurance militaire rembourse les médicaments, les spécialités pharmaceutiques et
 
 les analyses de laboratoire, d'après les listes qui ont été établies conformément à
-l'article 52, 1er alinéa, de la loi fédérale sur l'assurance-maladie31.32
+l'article 52, 1er alinéa, de la loi fédérale sur l'assurance-maladie33.34
 3 Le Département peut établir un tarif pour le remboursement des moyens et appareils
 
 servant à la guérison.
@@ -493,12 +505,28 @@ Gain annuel maximum assuré pris en compte pour le calcul de l'indemnité journa
 1 Le montant du gain annuel maximum assuré selon l'article 28, 4e alinéa, de la loi,
 
 pris en compte pour le calcul de l'indemnité journalière et de la rente d'invalidité selon
-l'article 40, 3e alinéa, de la loi, s'élève à 123 267 francs.33
+l'article 40, 3e alinéa, de la loi, s'élève à 123 267 francs.35
 2 Le gain qui dépasse le montant maximum du gain assuré n'est pas pris en compte.
 
 Est réservée la détermination du taux d'incapacité de travail selon l'article 28, 3e alinéa,
 ou du taux d'invalidité selon l'article 40, 4e alinéa, de la loi.
+
+33
+34
+35
+
+RS 832.10
+Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 27 juin 1995 sur l'assurance-maladie,
+en vigueur depuis le 1er janv. 1996 (RS 832.102).
+Nouvelle teneur selon l'art. 7 de l'O AM du 11 nov. 1998 sur l'adaptation, en vigueur
+depuis le 1er janv. 1999 (RS 833.2).
+
+7
+
+833.11
 Art. 16
+
+Assurance militaire
 
 Gain assuré dans le cas de l'indemnité journalière
 
@@ -516,23 +544,6 @@ du revenu brut après déduction des coûts de production et, le cas échéant, 
 amortissements, pertes et provisions. Si le revenu net est disproportionnellement
 faible, notamment en période de création de l'entreprise, c'est la valeur objective du
 travail fourni dans l'exploitation qui est portée en compte comme gain assuré.
-
-31
-32
-33
-
-RS 832.10
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 27 juin 1995 sur l'assurance-maladie, en
-vigueur depuis le 1er janv. 1996 (RS 832.102).
-Nouvelle teneur selon l'art. 7 de l'O AM du 11 nov. 1998 sur l'adaptation, en vigueur depuis
-le 1er janv. 1999 (RS 833.2).
-
-7
-
-833.11
-
-Assurance militaire
-
 4 Les allocations supplémentaires régulières, telles que l'indemnité pour heures sup-
 
 plémentaires, travail dominical, de nuit ou par équipes, l'indemnité supplémentaire de
@@ -569,6 +580,12 @@ Cotisations des salariés aux assurances sociales
 
 doit l'inclure dans le décompte destiné à la caisse de compensation compétente,
 comme s'il s'agissait d'un élément du salaire déterminant au sens de l'AVS. L'assurance militaire bonifie à l'employeur, conjointement avec l'indemnité journalière, les
+8
+
+Ordonnance
+
+833.11
+
 cotisations patronales afférentes à celle-ci dues à l'AVS, à l'assurance-invalidité, au
 régime des APG et à l'assurance-chômage.
 2 L'assurance militaire déduit, de l'indemnité journalière directement versée par elle à
@@ -579,20 +596,11 @@ verse les cotisations à la Caisse fédérale de compensation et procède au dé
 cette dernière.
 3 Les dispositions de l'article 6quater et de l'article 8bis du règlement du 31 octobre
 
-194734 sur l'assurance-vieillesse et survivants (RAVS) concernant les cotisations dues
+194736 sur l'assurance-vieillesse et survivants (RAVS) concernant les cotisations dues
 par les assurés actifs après l'âge de 62 ans ou de 65 ans ainsi que les rémunérations de
 minime importance provenant d'une activité accessoire ne sont pas applicables.
-34
-
-8
-
-RS 831.101
-
-Ordonnance
-
 Art. 20
 
-833.11
 Cotisations aux assurances sociales pour les personnes de condition
 indépendante et pour les personnes n'exerçant aucune activité lucrative
 
@@ -630,6 +638,17 @@ des obligations d'entretien ou d'assistance.
 2 En cas de séjour prolongé dans un établissement hospitalier, une clinique psychia-
 
 trique, un home ou un établissement de soins ou une institution équivalente, la déduction s'élève par jour à:
+
+36
+
+RS 831.101
+
+9
+
+833.11
+
+Assurance militaire
+
 a.
 
 40 pour cent de l'indemnité journalière ou de la rente d'invalidité non réduite,
@@ -652,13 +671,6 @@ Mise à contribution des établissements de réadaptation de l'assurance-invalid
 
 L'assurance militaire peut faire appel aux offices régionaux de l'assurance-invalidité
 ainsi qu'à leurs centres d'observation médicale et professionnelle pour examiner la
-
-9
-
-833.11
-
-Assurance militaire
-
 capacité de réadaptation de l'assuré et en vue d'exécuter et de coordonner les mesures
 de réadaptation professionnelle.
 Art. 23
@@ -696,6 +708,13 @@ laquelle on n'a pas tenu compte du gain maximum assuré.
 6 Le nouveau montant maximum du gain annuel assuré est au plus pris en considé-
 
 ration pour toutes les rentes.
+
+10
+
+833.11
+
+Ordonnance
+
 7 L'adaptation des rentes est communiquée sans formalité selon l'article 96 de la loi.
 
 Sur demande de l'assuré, cette adaptation peut être notifiée selon la procédure définie
@@ -715,13 +734,6 @@ totale d'une fonction vitale comme l'ouïe ou la vue.
 fonction vitale est fixée proportionnellement à la gravité de l'atteinte à l'intégrité
 échelonnée en graduations de 2,5 pour cent entre 2,5 et 50 pour cent du montant annuel
 qui sert de base au calcul des rentes.
-
-10
-
-833.11
-
-Ordonnance
-
 3 En cas d'atteintes multiples à l'intégrité, les pourcentages des différentes atteintes
 
 sont cumulés lors de la fixation de la rente pour atteinte à l'intégrité. La valeur
@@ -733,7 +745,7 @@ Montant annuel des rentes et valeur annuelle de la rente
 
 1 Le montant annuel servant de base au calcul de la rente pour atteinte à l'intégrité
 
-s'élève à 30 618 francs.35 La rente annuelle est calculée sur la base du montant annuel
+s'élève à 30 618 francs.37 La rente annuelle est calculée sur la base du montant annuel
 de la rente, du taux de l'atteinte à l'intégrité et du taux de responsabilité de la
 Confédération.
 2 L'adaptation du montant annuel des rentes selon l'article 49, 4e alinéa, de la loi a lieu
@@ -753,12 +765,24 @@ Examen médical avant le recrutement
 
 lors de l'information au recrutement sur la possibilité de se soumettre, avant le recrutement, à un examen médical au sens de l'article 63 de la loi, aux frais de l'assurance
 militaire.
+
+37
+
+Nouvelle teneur selon l'art. 7 de l'O AM du 11 nov. 1998 sur l'adaptation, en vigueur
+depuis le 1er janv. 1999 (RS 833.2).
+
+11
+
+833.11
+
+Assurance militaire
+
 2 Quiconque souhaite se soumettre à un tel examen doit en faire la demande par écrit
 
-auprès du Groupe des affaires sanitaires.36
+auprès du Groupe des affaires sanitaires.38
 3 Le Groupe des affaires sanitaires examine la demande et détermine le genre et
 
-l'étendue de l'examen médical.37
+l'étendue de l'examen médical.39
 
 Section 3: Relations avec des tiers
 Art. 29
@@ -770,24 +794,6 @@ Frais supplémentaires et perte de gain des proches
 loi est diminuée jusqu'à concurrence du montant constituant la surindemnisation, dans
 la mesure où le cas d'assurance entraîne un surcroît de frais résultant d'un traitement
 et de soins pour l'assuré ou d'une perte de revenu pour ses proches et pour autant que
-
-35
-36
-37
-
-Nouvelle teneur selon l'art. 7 de l'O AM du 11 nov. 1998 sur l'adaptation, en vigueur depuis
-le 1er janv. 1999 (RS 833.2).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-
-11
-
-833.11
-
-Assurance militaire
-
 ces frais et cette perte ne soient pas déjà couverts par d'autres prestations de l'assurance
 militaire.
 2 L'assurance militaire prend en charge le préjudice supplémentaire invoqué en vertu
@@ -823,6 +829,20 @@ par l'assureur qui était tenu de verser les prestations pour l'accident antéri
 
 d'un nouvel accident qui modifie le taux d'invalidité, l'assureur tenu de lui verser les
 prestations pour le premier accident doit poursuivre le versement de la rente allouée
+38
+39
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+
+833.11
+
+Ordonnance
+
 jusqu'alors. Le deuxième assureur doit allouer une rente correspondant à la différence
 entre l'invalidité effective et celle qui existait avant le deuxième accident. Lorsque
 l'assurance militaire verse, en vertu de l'article 4, 3e alinéa, de la loi, une rente entière
@@ -841,13 +861,6 @@ légales qui leur sont applicables.
 6 L'entraide judiciaire, la restitution de prestations versées à tort, ainsi que les com-
 
 munications et l'échange d'informations entre assurance-accidents et assurance militaire, sont réglés par le Département.
-
-12
-
-833.11
-
-Ordonnance
-
 Art. 32
 
 Imputation des prestations de l'AVS, de l'AI ou de l'AA
@@ -891,7 +904,12 @@ b.
 
 les requêtes ne paraissent pas vouées à l'échec et que
 
+13
+
+833.11
 c.
+
+Assurance militaire
 
 le cas d'assurance soit de grande portée pour le requérant et concerne des questions de droit ou de fait difficiles.
 
@@ -904,13 +922,7 @@ usage, l'assurance militaire engage un avocat de son choix.
 4 La restitution par l'assuré de frais relatifs à l'assistance juridique gratuite à laquelle
 
 il aurait eu droit est exclue.
-
-13
-
-833.11
 Art. 34
-
-Assurance militaire
 
 Exceptions à l'obligation de garder le secret
 
@@ -920,16 +932,16 @@ le secret est levée envers:
 a.
 
 les organes de l'assurance-vieillesse, survivants et invalidité pour les renseignements fournis selon l'article 93 de la loi fédérale sur l'assurance-vieillesse
-et survivants38 (LAVS);
+et survivants40 (LAVS);
 
 b.
 
 les tribunaux civils pour les litiges relevant du droit de la famille, ou des successions, pour le montant des prestations d'assurance;
 
-c.39 les autorités fédérales et cantonales des contributions, pour les renseignements
+c.41 les autorités fédérales et cantonales des contributions, pour les renseignements
 fournis selon les articles 112, 1er alinéa, de la loi fédérale du 14 décembre
-199040 sur l’impôt fédéral direct et 36 , 2e alinéa de la loi fédérale du 13 octobre 196541 sur l’impôt anticipé, ainsi que selon l'article 39, 3e alinéa, de la loi
-fédérale du 14 décembre 199042 sur l'harmonisation des impôts directs des
+199042 sur l’impôt fédéral direct et 36 , 2e alinéa de la loi fédérale du 13 octobre 196543 sur l’impôt anticipé, ainsi que selon l'article 39, 3e alinéa, de la loi
+fédérale du 14 décembre 199044 sur l'harmonisation des impôts directs des
 cantons et des communes;
 d.
 
@@ -940,29 +952,13 @@ d'un délit;
 e.
 
 les tribunaux militaires pour les renseignements fournis selon l'article 18 de la
-procédure pénale militaire43;
+procédure pénale militaire45;
 
-f.44 le Groupe des affaires sanitaires pour le compte de la commission de visite
+f.46 le Groupe des affaires sanitaires pour le compte de la commission de visite
 sanitaire, ainsi qu'envers les médecins-conseils de la protection civile et du
 corps suisse d'aide en cas de catastrophe pour l'appréciation de l'aptitude;
 g.
 
-le service médical de l'Administration générale de la Confédération pour ses
-enquêtes concernant les assurés à titre professionnel selon l'article premier, 1er
-alinéa, lettre b, de la loi;
-
-h.
-
-le Bureau central des œuvres sociales de l'armée ainsi que la Fondation
-«Général Henri Guisan», dans la mesure où ils ont besoin de renseignements
-pour se déterminer sur une demande d'aide;
-
-i.45 les organes et instances de recours en matière de taxe d'exemption de
-l’obligation de servir pour des renseignements fournis selon l'article 24 de la
-loi fédérale du 19 juin 195946 sur la taxe d'exemption de l’obligation de servir;
-
-38
-39
 40
 41
 42
@@ -973,24 +969,34 @@ loi fédérale du 19 juin 195946 sur la taxe d'exemption de l’obligation de se
 
 14
 
+le service médical de l'Administration générale de la Confédération pour ses
+enquêtes concernant les assurés à titre professionnel selon l'article premier, 1er
+alinéa, lettre b, de la loi;
+
 RS 831.10
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
 RS 642.11
 RS 642.21
 RS 642.14
 RS 322.1
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-RS 661
 
 833.11
 
 Ordonnance
 
-k.47 les assurances sociales non mentionnées au chiffre a, y compris les institutions
+h.
+
+le Bureau central des œuvres sociales de l'armée ainsi que la Fondation
+«Général Henri Guisan», dans la mesure où ils ont besoin de renseignements
+pour se déterminer sur une demande d'aide;
+
+i.47 les organes et instances de recours en matière de taxe d'exemption de
+l’obligation de servir pour des renseignements fournis selon l'article 24 de la
+loi fédérale du 19 juin 195948 sur la taxe d'exemption de l’obligation de servir;
+k.49 les assurances sociales non mentionnées au chiffre a, y compris les institutions
 de prévoyance professionnelle, ainsi qu’envers les autres services fédéraux,
 cantonaux et communaux, dans la mesure où ils ont besoin de renseignements
 pour statuer sur des demandes de prestations d'assurances ou de prestations
@@ -1000,7 +1006,7 @@ l.
 
 les assureurs-responsabilité privée, dans la mesure où ils ont besoin de renseignements pour se déterminer sur l'exercice d'une prétention récursoire de l'assurance militaire;
 
-m. 48 les autorités de poursuite et de la faillite, dans la mesure où l’accomplissement
+m. 50 les autorités de poursuite et de la faillite, dans la mesure où l’accomplissement
 de leurs tâches l’exige.
 2 L'obligation de garder le secret est également levée envers d'autres personnes ou
 
@@ -1020,7 +1026,26 @@ Opposition
 L'opposition prévue à l'article 99 de la loi peut être formée par écrit ou lors d'un entretien personnel; elle doit être motivée. L'assurance militaire consigne les oppositions
 présentées oralement dans un procès-verbal que l'opposant doit signer.
 
-Section 5:49
+47
+48
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+RS 661
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Introduit par le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
+2751).
+
+15
+
+833.11
+
+Assurance militaire
+
+Section 5:51
 Tâches et organisation de l'Office fédéral de l'assurance militaire
 Art. 35a
 
@@ -1031,29 +1056,11 @@ Tâches
 militaire.
 2 Lorsque des demandes d'indemnité concernant des affections causées à des civils
 
-sont, conformément à la loi fédérale sur l’armée et l’administration militaire50, à la
+sont, conformément à la loi fédérale sur l’armée et l’administration militaire52, à la
 charge de la Confédération, l'office élucide les faits pour le Département fédéral de la
-47
-48
-49
-50
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
-(RO 1997 2751).
-Introduit par le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997
-2751).
-Introduit par le ch. I de l'O du 6 juin 1994 (RO 1994 1400).
-RS 510.10
-
-15
-
-833.11
-
-Assurance militaire
-
 défense, de la protection de la population et des sports et, le cas échéant, procède à
 l'appréciation médicale. Les dispositions de procédure du droit de l'assurance militaire
-sont applicables.51
+sont applicables.53
 3 L'office gère une clinique à Novaggio, qui assure l'examen, le traitement et la ré-
 
 adaptation des assurés de l'assurance militaire et des patients civils.
@@ -1066,31 +1073,20 @@ Organisation
 
 1 L'office est décentralisé et gère des unités administratives sises à Berne, Genève,
 
-Saint-Gall et Bellinzone, ainsi que la Clinique fédérale de réadaptation de Novaggio.52
+Saint-Gall et Bellinzone, ainsi que la Clinique fédérale de réadaptation de Novaggio.54
 2 Il règle l'organisation interne de ses unités administratives et fixe leurs compétences
 
 en matière de procédure administrative et de procédure judiciaire conformément aux
 articles 85 à 107 de la loi.
 
-Section 653: Dispositions finales
+Section 655: Dispositions finales
 Art. 36
 
 Abrogation du droit en vigueur
 
-L'ordonnance du 20 mars 196454 sur l'assurance militaire et l'arrêté du Conseil fédéral
-du 8 mai 196855 mettant les civils au bénéfice de l'assurance militaire sont abrogés.
-Art. 37
+L'ordonnance du 20 mars 196456 sur l'assurance militaire et l'arrêté du Conseil fédéral
+du 8 mai 196857 mettant les civils au bénéfice de l'assurance militaire sont abrogés.
 
-Modification du droit en vigueur
-
-1. L'ordonnance du 28 octobre 199256 sur l'adaptation des prestations de l'assurance
-militaire à l'évolution des salaires et des prix est modifiée comme il suit:
-Art. 5 et 7
-Abrogés
-2. L'ordonnance du 22 février 198957 sur l'engagement de personnel dans des actions
-de maintien de la paix et de bons offices est modifiée comme il suit:
-Art. 8, 1er et 3e al.
-...
 51
 52
 53
@@ -1101,21 +1097,33 @@ Art. 8, 1er et 3e al.
 
 16
 
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
+Introduit par le ch. I de l'O du 6 juin 1994 (RO 1994 1400).
+RS 510.10
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1 er janv. 1998
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
 Anciennement section 5.
 [RO 1964 258, 1971 994, 1983 1826, 1992 2100]
 [RO 1968 630, 1979 14]
-[RO 1992 2101. RO 1994 2485 art. 6]
-[RO 1989 350. RS 172.221.104.4 art. 25 let. a]
 
 833.11
 
 Ordonnance
 
-Art. 3858
+Art. 37
+
+Modification du droit en vigueur
+
+1. L'ordonnance du 28 octobre 199258 sur l'adaptation des prestations de l'assurance
+militaire à l'évolution des salaires et des prix est modifiée comme il suit:
+Art. 5 et 7
+Abrogés
+2. L'ordonnance du 22 février 198959 sur l'engagement de personnel dans des actions
+de maintien de la paix et de bons offices est modifiée comme il suit:
+Art. 8, 1er et 3e al.
+...
+Art. 3860
 Art. 39
 
 Entrée en vigueur
@@ -1123,7 +1131,11 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
 58
+59
+60
 
+[RO 1992 2101. RO 1994 2485 art. 6]
+[RO 1989 350. RS 1996 1343 art. 25 let. a]
 Abrogé par le ch. I de l’O du 19 nov. 1997 (RO 1997 2751).
 
 17
