@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2)"
 short: "OPP 2"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.441.1
 
 (OPP 2)
-del 18 aprile 1984 (Stato 28 dicembre 2000)
+del 18 aprile 1984 (Stato 18 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 97 capoverso 1 della legge federale del 25 giugno 19821
@@ -121,23 +121,22 @@ per cento
 (art. 8 e 34 cpv. 1 lett. b LPP)
 
 Per le persone invalide in misura del cinquanta per cento ai sensi della LAI2 gli importi limite fissati negli articoli 2, 7, 8 e 46 LPP sono ridotti a metà.
-Art. 53
 
-Adattamento all’AVS
-
-Gli importi limite fissati negli articoli 2, 7, 8 e 46 LPP sono aumentati come segue:
 2
-3
 
 2
 
 RS 831.20
-Nuovo testo giusta il n. I dell’O 01 del 1° nov. 2000 sull’adeguamento dei limiti di reddito nella previdenza professionale, in vigore dal 1° gen. 2001 (RU 2000 2833).
 
 831.441.1
 
 OPP 2
 
+Art. 53
+
+Adattamento all’AVS
+
+Gli importi limite fissati negli articoli 2, 7, 8 e 46 LPP sono aumentati come segue:
 Precedenti importi
 Fr.
 
@@ -171,7 +170,8 @@ Effetti dell’affiliazione a uno o più istituti di previdenza
 l’assicurazione di tutti i salariati sottoposti alla legge presso questo istituto.
 2 Se il datore di lavoro vuole affiliarsi a diversi istituti di previdenza registrati, deve
 
-definire ogni gruppo d’assicurati in modo tale che tutti i salariati sottoposti alla legge siano assicurati. In caso di lacune nella definizione dei gruppi d’assicurati, gli
+definire ogni gruppo d’assicurati in modo tale che tutti i salariati sottoposti alla
+legge siano assicurati. In caso di lacune nella definizione dei gruppi d’assicurati, gli
 istituti di previdenza sono solidalmente responsabili delle prestazioni legali. Essi
 possono esercitare il regresso contro il datore di lavoro.
 Art. 8
@@ -193,11 +193,11 @@ Verifica dell’affiliazione
 1 Il datore di lavoro deve fornire alla sua cassa di compensazione dell’AVS tutte le
 
 informazioni necessarie alla verifica della sua affiliazione.
-2 Egli deve consegnarle un’attestazione del suo istituto di previdenza che certifichi
 
-la sua affiliazione in conformità della LPP. Se è il solo datore di lavoro affiliato
-all’istituto di previdenza, una copia della decisione di registrazione rilasciata
-dall’autorità di vigilanza costituisce un’attestazione sufficiente.
+3
+
+Nuovo testo giusta il n. I dell’O 01 del 1° nov. 2000 sull’adeguamento dei limiti di
+reddito nella previdenza professionale, in vigore dal 1° gen. 2001 (RU 2000 2833).
 
 3
 
@@ -205,6 +205,11 @@ dall’autorità di vigilanza costituisce un’attestazione sufficiente.
 
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
+2 Egli deve consegnarle un’attestazione del suo istituto di previdenza che certifichi
+
+la sua affiliazione in conformità della LPP. Se è il solo datore di lavoro affiliato
+all’istituto di previdenza, una copia della decisione di registrazione rilasciata
+dall’autorità di vigilanza costituisce un’attestazione sufficiente.
 3 La cassa di compensazione dell’AVS annuncia alla competente autorità di vigilanza i datori di lavoro che non adempiono il loro obbligo d’affiliazione. Essa le trasmette l’inserto.
 4 L’Ufficio federale delle assicurazioni sociali impartisce direttive alle casse di compensazione dell’AVS, particolarmente sulla procedura e sul momento del controllo.
 
@@ -238,22 +243,18 @@ gli accrediti di vecchiaia senza interessi per l’anno civile trascorso.
 3 Se si realizza un evento assicurato o se l’assicurato lascia l’istituto di previdenza
 
 nel corso dell’anno si devono accreditare sul conto di vecchiaia:
-a.4 l’interesse previsto nel capoverso 2 lettera a calcolato proporzionalmente fino all’insorgenza dell’evento assicurato o del caso di libero passaggio secondo l’articolo 2 della legge federale del 17 dicembre 19935 sul libero passaggio (LFLP);
+a.4 l’interesse previsto nel capoverso 2 lettera a calcolato proporzionalmente
+fino all’insorgenza dell’evento assicurato o del caso di libero passaggio secondo l’articolo 2 della legge federale del 17 dicembre 19935 sul libero passaggio (LFLP);
 b.
 
 gli accrediti di vecchiaia senza interessi fino all’insorgenza dell’evento assicurato o fino all’uscita dell’assicurato.
 
 4 Se l’assicurato entra nell’istituto di previdenza nel corso dell’anno, alla fine dell’anno civile si devono accreditare sul suo conto di vecchiaia:
 
-a.
-
 4
 5
 
 4
-
-l’importo dell’avere di vecchiaia trasferito corrispondente alla previdenza
-minima legale;
 
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
 RS 831.42
@@ -262,14 +263,19 @@ OPP 2
 
 831.441.1
 
+a.
+
+l’importo dell’avere di vecchiaia trasferito corrispondente alla previdenza
+minima legale;
+
 b.
 
-l’interesse sull’importo dell’avere di vecchiaia trasferito, calcolato dal giorno di pagamento della prestazione di libero passaggio;
+l’interesse sull’importo dell’avere di vecchiaia trasferito, calcolato dal
+giorno di pagamento della prestazione di libero passaggio;
 
 c.
 
-gli accrediti di vecchiaia senza interessi per la frazione d’anno in cui
-l’assicurato ha fatto parte dell’istituto di previdenza.
+gli accrediti di vecchiaia senza interessi per la frazione d’anno in cui l’assicurato ha fatto parte dell’istituto di previdenza.
 
 Art. 12
 
@@ -351,7 +357,8 @@ Aliquota di conversione per la rendita di vecchiaia
 (art. 14 LPP)
 
 1 L’aliquota minima di conversione per il calcolo della rendita di vecchiaia ammonta
-al 7,2 per cento dell’avere di vecchiaia. Essa è applicata indipendentemente dal sesso e dallo stato civile dell’assicurato.
+al 7,2 per cento dell’avere di vecchiaia. Essa è applicata indipendentemente dal
+sesso e dallo stato civile dell’assicurato.
 2 e 3 13
 
 Art. 18
@@ -435,7 +442,8 @@ sociali allestirà della tavole che precisino questo limite superiore.
 16
 
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
-Nuovo testo giusta il n. I dell’O 01 del 1° nov. 2000 sull’adeguamento dei limiti di reddito nella previdenza professionale, in vigore dal 1° gen. 2001 (RU 2000 2833).
+Nuovo testo giusta il n. I dell’O 01 del 1° nov. 2000 sull’adeguamento dei limiti di
+reddito nella previdenza professionale, in vigore dal 1° gen. 2001 (RU 2000 2833).
 Nuovo testo del per. giusta il n. I dell’O 01 del 1° nov. 2000 sull’adeguamento dei limiti
 di reddito nella previdenza professionale, in vigore dal 1° gen. 2001 (RU 2000 2833).
 
@@ -576,7 +584,7 @@ Art. 27
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 Indennità giornaliera di malattia il, sostituzione del salario
-(art. 34 cpv. 2 e 26 cpv 2 LPP)
+(art. 34 cpv. 2 e 26 cpv. 2 LPP)
 
 L’istituto di previdenza può differire il diritto a prestazioni d’invalidità fino all’esaurimento del diritto all’indennità giornaliera se:
 a.
@@ -670,10 +678,10 @@ Art. 32
 Incasso dei contributi da parte dell’istituto di previdenza
 (art. 46 cpv. 4 LPP)
 
-1 Se il salariato ha incaricato l’istituto di previdenza dell’incasso dei contributi pres-
+1 Se
 
-so il datore di lavoro e l’istituto non riesce ad ottenerli, il versamento dei contributi
-dovuti incombe allo stesso salariato.
+il salariato ha incaricato l’istituto di previdenza dell’incasso dei contributi
+presso il datore di lavoro e l’istituto non riesce ad ottenerli, il versamento dei contributi dovuti incombe allo stesso salariato.
 2 Le spese d’incasso sono a carico del salariato.
 
 Capitolo 3: Organizzazione
@@ -799,7 +807,7 @@ vigilanza può ammettere in singoli casi esperti qualificati non riconosciuti.
 Art. 39
 
 Persone giuridiche
-(art. 53 cpv 2–4 LPP)
+(art. 53 cpv. 2–4 LPP)
 
 Il mandato può essere affidato anche a una persona giuridica, se questa occupa un
 perito che soddisfi i requisiti figuranti negli articoli 37 o 38. In questo caso il perito
@@ -983,9 +991,14 @@ Art. 49a24
 Compito di gestione
 (art. 51 cpv. 1 e 2 e art. 71 cpv. 1 LPP)
 
-L’istituto di previdenza stabilisce chiaramente gli scopi e i principi per l’esecuzione
-e il controllo dell’investimento del patrimonio, in modo che l’organo paritetico possa adempiere pienamente il suo compito di gestione.
-Art. 5025
+1 L’istituto
+
+di previdenza stabilisce chiaramente gli scopi e i principi per
+l’esecuzione e il controllo dell’investimento del patrimonio, in modo che l’organo
+paritetico possa adempiere pienamente il suo compito di gestione.
+2 L’istituto di previdenza definisce altresì le regole che intende applicare nell’esercizio dei suoi diritti d’azionista.25
+
+Art. 5026
 
 Sicurezza e ripartizione dei rischi
 (art. 71 cpv. 1 LPP)
@@ -1004,11 +1017,13 @@ settori economici.
 23
 24
 25
+26
 
 16
 
 Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
 Introdotto dal n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+Introdotto dal n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3169).
 Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
 
 831.441.1
@@ -1043,28 +1058,28 @@ b.
 crediti espressi in importi fissi, e particolarmente averi su conti correnti postali o in banca, obbligazioni (comprese quelle con diritto di conversione o
 d’opzione) e altri riconoscimenti di debito, compresi o no in titoli;
 
-c.26 case d’abitazione o ad uso commerciale, compresi gli immobili in proprietà
+c.27 case d’abitazione o ad uso commerciale, compresi gli immobili in proprietà
 per piani e le costruzioni in diritto di superficie, nonché in terreni edificabili;
-d.27 partecipazioni a società che si dedicano esclusivamente all’acquisto e alla
+d.28 partecipazioni a società che si dedicano esclusivamente all’acquisto e alla
 vendita d’immobili e alla locazione e affitto dei propri immobili (società immobiliari);
-e.28 azioni, buoni di partecipazione e di godimento e altri titoli e partecipazioni
+e.29 azioni, buoni di partecipazione e di godimento e altri titoli e partecipazioni
 analoghi, come pure quote sociali di cooperative; è pure ammesso l’investimento sotto forma di partecipazioni a società con sede all’estero, purché
-quotate in borsa.29
+quotate in borsa.30
 Art. 54
 
 Percentuale autorizzata
 (art. 71 cpv. 1 LPP)
 
 I limiti seguenti sono applicabili agli investimenti:
-a.30 100 per cento: crediti nei confronti di debitori con sede o domicilio in Svizzera, in ragione del 15 per cento al massimo per ogni debitore, a meno che si
+a.31 100 per cento: crediti nei confronti di debitori con sede o domicilio in Svizzera, in ragione del 15 per cento al massimo per ogni debitore, a meno che si
 tratti di crediti nei confronti della Confederazione, dei Cantoni, di banche o
 istituti d’assicurazione;
 
-26
 27
 28
 29
 30
+31
 
 Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
 Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
@@ -1084,7 +1099,7 @@ Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 valore di pegno non può tuttavia superare 1’80 per cento del valore venale.
 Le lettere di pegno svizzere sono trattate come titoli ipotecari;
 
-c.31 50 per cento: immobili situati in Svizzera giusta l’articolo 53 lettera c e partecipazioni a società immobiliari il cui patrimonio sia costituito almeno in
+c.32 50 per cento: immobili situati in Svizzera giusta l’articolo 53 lettera c e partecipazioni a società immobiliari il cui patrimonio sia costituito almeno in
 ragione del 50 per cento da immobili situati in Svizzera;
 d.
 
@@ -1101,8 +1116,8 @@ f.
 20 per cento: valute estere o crediti convertibili in valuta estera, in ragione
 del 5 per cento al massimo per ogni debitore; sono esclusi da questa limitazione gli investimenti in valute estere destinate a coprire i diritti a prestazioni dell’assicurazione in valuta estera;
 
-g.32 25 per cento: azioni e titoli analoghi di una società con sede all’estero, in ragione del 5 per cento al massimo per ogni società;
-h.33 5 per cento: immobili situati all’estero giusta l’articolo 53 lettera c e partecipazioni a società immobiliari il cui patrimonio sia costituito in ragione di
+g.33 25 per cento: azioni e titoli analoghi di una società con sede all’estero, in ragione del 5 per cento al massimo per ogni società;
+h.34 5 per cento: immobili situati all’estero giusta l’articolo 53 lettera c e partecipazioni a società immobiliari il cui patrimonio sia costituito in ragione di
 oltre il 50 per cento da fondi situati all’estero.
 Art. 55
 
@@ -1115,16 +1130,16 @@ in contanti e in crediti espressi in importi fissi;
 b. fino al 70 per cento:
 in immobili, azioni, titoli analoghi e altre
 partecipazioni;
+c.35 50 per cento:
 in investimenti secondo l’articolo 54
-c.34 50 per cento:
 lettere d e g;
 d. fino al 30 per cento:
 in investimenti secondo l’articolo 54
 lettere e ed f;
+e.36 30 per cento:
 in investimenti secondo l’articolo 54
-e.35 30 per cento:
 lettere f e g.
-Art. 5636
+Art. 5637
 
 Investimenti collettivi
 (art. 71 cpv. 1 LPP)
@@ -1132,13 +1147,12 @@ Investimenti collettivi
 1 Gli investimenti collettivi sono investimenti di parti del patrimonio operati in co-
 
 mune da diversi investitori.
-
-31
 32
 33
 34
 35
 36
+37
 
 18
 
@@ -1183,7 +1197,7 @@ cento del patrimonio totale dell’istituto di previdenza.
 4 Le partecipazioni a investimenti collettivi sono equiparate agli investimenti diretti
 
 quando esse adempiono le condizioni dei capoversi 2 e 3.
-Art. 56a37
+Art. 56a38
 
 Strumenti finanziari derivati
 (art. 71 cpv. 1 LPP)
@@ -1206,7 +1220,7 @@ finanziari derivati.
 ghi che la conversione degli strumenti derivati nell’investimento di base può causare, nel caso estremo, all’istituto di previdenza.
 7 Il conto annuale deve indicare integralmente tutti gli strumenti derivati correnti.
 
-37
+38
 
 Introdotto dal n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
 
@@ -1223,17 +1237,17 @@ Investimenti presso il datore di lavoro
 
 1 Nella misura in cui è vincolato alla copertura delle prestazioni di libero passaggio
 
-ed a quella delle rendite in corso, il patrimonio non può essere investito senza garanzia presso il datore di lavoro.38
+ed a quella delle rendite in corso, il patrimonio non può essere investito senza garanzia presso il datore di lavoro.39
 2 Gli investimenti non garantiti presso il datore di lavoro non possono superare il 20
 
-per cento del patrimonio.39
+per cento del patrimonio.40
 3 Una partecipazione finanziaria presso il datore di lavoro non può superare il 10 per
 
 cento del patrimonio.
 4 I diritti dell’istituto di previdenza nei confronti del datore di lavoro devono essere
 
 rimunerati con un interesse conforme a quello del mercato.
-Art. 5840
+Art. 5841
 
 Garanzia
 (art. 71 cpv. 1 LPP)
@@ -1246,7 +1260,7 @@ sufficiente.
 a.
 
 la garanzia della Confederazione, di un Cantone, di un Comune o di una
-banca assoggettata alla legge federale dell’8 novembre 193441 su le banche e
+banca assoggettata alla legge federale dell’8 novembre 193442 su le banche e
 le casse di risparmio ;
 
 b.
@@ -1256,7 +1270,7 @@ a concorrenza della metà del loro valore venale.
 
 3 In casi particolari, l’autorità di vigilanza può autorizzare altri tipi di garanzia.
 
-Art. 58a42
+Art. 58a43
 
 Obbligo di informare
 (art. 71 cpv. 1 LPP)
@@ -1272,11 +1286,11 @@ unicamente i mezzi da investire in virtù dell’articolo 57 capoversi 1 e 2, l�
 previdenza deve informare la propria autorità di vigilanza dei nuovi investimenti
 giustificandoli in maniera sufficiente.
 
-38
 39
 40
 41
 42
+43
 
 20
 
@@ -1292,7 +1306,7 @@ OPP 2
 
 3 L’istituto di previdenza deve informare il proprio organo di controllo delle comunicazioni ai sensi dei capoversi 1 e 2.
 
-Art. 5943
+Art. 5944
 
 Estensione delle possibilità di investimento
 (art. 71 cpv. 1 LPP)
@@ -1302,14 +1316,14 @@ Estensione delle possibilità di investimento
 ché 57 capoversi 2 e 3 possono essere estese in base a un regolamento di investimento fondato sull’articolo 49a, purché l’applicazione dell’articolo 50 sia comprovata in modo concludente in un rapporto annuo.
 2 I risultati di detto rapporto devono essere registrati nell’allegato ai conti annui.
 
-Art. 6044
+Art. 6045
 
 Mancanza delle condizioni di estensione
 (art. 71, cpv. 1 LPP)
 
 Se le condizioni di cui nell’articolo 59 per un’estensione delle possibilità di investimento non sono adempiute, l’autorità di vigilanza prende misure adeguate. Può anche esigere un adeguamento dell’investimento del patrimonio.
 
-Capitolo 5:45 Limitazione dell’acquisto
+Capitolo 5:46 Limitazione dell’acquisto
 Art. 60a
 
 (art. 79a LPP)
@@ -1336,9 +1350,9 @@ la somma massima di acquisto ammessa è applicabile a tutti gli acquisti ricondu
 
 2 Rientrano nelle limitazioni:
 
-43
 44
 45
+46
 
 a.
 
@@ -1382,32 +1396,32 @@ c.
 
 per gli acquisti ai sensi del capoverso 2 lettera c, dal momento in cui l’assicurato chiede l’acquisto all’istituto di previdenza.
 
-Capitolo 6:46 Disposizioni speciali
+Capitolo 6:47 Disposizioni speciali
 Art. 60b
 1 Nei casi di cui all’articolo 86a capoverso 5 LPP, è riscosso un emolumento se la
 
 comunicazione di dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 196947 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 196948 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 86a capoverso 4 LPP è riscosso un emolu-
 
 mento a copertura delle spese.
 3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
 
-Capitolo 7:48 Disposizioni finali
-Sezione 1: Abrogazione e modifica del diritto vigente49
-Art. 60c50
+Capitolo 7:49 Disposizioni finali
+Sezione 1: Abrogazione e modifica del diritto vigente50
+Art. 60c51
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 198751 sulle deroghe all’obbligo del segreto nella previdenza professionale e sull’obbligo d’informazione degli organi dell’AVS/AI è abrogata.
+L’ordinanza del 7 dicembre 198752 sulle deroghe all’obbligo del segreto nella previdenza professionale e sull’obbligo d’informazione degli organi dell’AVS/AI è abrogata.
 
-46
 47
 48
 49
 50
 51
+52
 
 22
 
@@ -1427,7 +1441,7 @@ Art. 61
 
 Ordinanza sull’assicurazione per la vecchiaia e i superstiti
 
-L’ordinanza del 31 ottobre 194752 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
+L’ordinanza del 31 ottobre 194753 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
 Art. 70
 ...
 Art. 74 cpv. 1
@@ -1443,18 +1457,18 @@ Art. 62
 
 Ordinanza sull’assicurazione per l’invalidità
 
-L’ordinanza del 17 gennaio 196153 sull’assicurazione per l’invalidità è modificata
+L’ordinanza del 17 gennaio 196154 sull’assicurazione per l’invalidità è modificata
 come segue:
-Art. 8954
+Art. 8955
 ...
 
 Sezione 2: Entrata in vigore
 Art. 63
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
-52
 53
 54
+55
 
 RS 831.101. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 831.201
