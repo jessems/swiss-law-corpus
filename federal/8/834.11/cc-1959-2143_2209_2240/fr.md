@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240"
 title: "Règlement du 24 décembre 1959 sur les allocations pour perte de gain (RAPG)"
 short: "RAPG"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)1
-du 24 décembre 1959 (Etat le 30 décembre 2003)
+du 24 décembre 1959 (Etat le 19 octobre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -53,7 +53,9 @@ participent aux cours fédéraux et cantonaux pour moniteurs de Jeunesse + Sport
 
 2 Sont assimilés aux personnes exerçant une activité lucrative, les chômeurs ainsi
 
-que les personnes qui font du service et rendent vraisemblable qu’elles auraient entrepris une activité lucrative de longue durée si elles n’avaient pas dû entrer en service. Lorsqu’elles ont terminé leur formation professionnelle immédiatement avant
+que les personnes qui font du service et rendent vraisemblable qu’elles auraient
+entrepris une activité lucrative de longue durée si elles n’avaient pas dû entrer en
+service. Lorsqu’elles ont terminé leur formation professionnelle immédiatement
 
 RO 1959 2209
 1
@@ -79,8 +81,7 @@ Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 
 Allocations pour perte de gain
 
-d’entrer en service ou si elles l’avaient terminée pendant le service, il est présumé
-qu’elles auraient entrepris une activité lucrative.
+avant d’entrer en service ou si elles l’avaient terminée pendant le service, il est présumé qu’elles auraient entrepris une activité lucrative.
 3 Les personnes qui ne remplissent pas les conditions énoncées à l’al. 1 sont considé-
 
 rées comme personnes sans activité lucrative.
@@ -126,7 +127,7 @@ la base du salaire initial versé selon l’usage local dans la profession conce
 salaire en espèces et qui accomplissent une période de service avant le 1er janvier de
 l’année suivant celle au cours de laquelle ils ont accompli 20 ans, l’allocation est
 calculée d’après le salaire global déterminé selon l’art. 14 du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants11 (RAVS).
+31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)11.
 4 Si une personne a bénéficié d’une indemnité journalière de l’assurance-invalidité
 
 ou de l’assurance-accident obligatoire immédiatement avant d’entrer en service, le
@@ -171,9 +172,9 @@ ont interrompu leur activité en raison d’une maladie, d’un accident, d’un
 période de chômage ou de service ou pour tout autre motif qui n’implique
 pas une faute de leur part.
 
-2 Un rapport de travail est réputé stable lorsqu’il est a été conclu pour une durée in-
+2 Un rapport de travail est réputé stable lorsqu’il est a été conclu pour une durée
 
-déterminée ou pour une année au moins.
+indéterminée ou pour une année au moins.
 3 Le revenu journalier moyen acquis avant l’entrée en service est déterminé de la
 
 façon suivante:
@@ -205,24 +206,16 @@ Art. 413
 
 Allocation pour les salariés ayant un revenu irrégulier
 
-1 Lorsque la personne salariée n’a pas de revenu régulier au sens de l’art. 3, le re-
+1 Lorsque la personne salariée n’a pas de revenu régulier au sens de l’art. 3, le reve-
 
-venu journalier moyen est établi d’après le gain obtenu pendant trois mois.
+nu journalier moyen est établi d’après le gain obtenu pendant trois mois.
 2 Le gain d’une période plus longue est pris en considération si le revenu journalier
 
 moyen ainsi déterminé n’est pas approprié.
-Art. 5
 
-Allocation pour les personnes de condition indépendante14
-
-1 L’allocation pour les personnes de condition indépendante est calculée d’après le
-
-revenu, ramené au gain journalier, qui a servi de base à la dernière décision de coti12
+12
 13
-14
 
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1854).
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
@@ -231,10 +224,15 @@ Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 3
 
 834.11
+Art. 5
 
 Allocations pour perte de gain
 
-sations à l’AVS rendue avant l’entrée en service. Sur demande, l’allocation est ajustée si, par la suite, une nouvelle décision est prise pour l’année pendant laquelle le
+Allocation pour les personnes de condition indépendante14
+
+1 L’allocation pour les personnes de condition indépendante est calculée d’après le
+
+revenu, ramené au gain journalier, qui a servi de base à la dernière décision de cotisations à l’AVS rendue avant l’entrée en service. Sur demande, l’allocation est ajustée si, par la suite, une nouvelle décision est prise pour l’année pendant laquelle le
 service a été accompli.15
 2 L’allocation pour les personnes qui font du service et qui rendent vraisemblable
 
@@ -265,6 +263,7 @@ Allocation pour les personnes sans activité lucrative
 Les personnes sans activité lucrative ont droit à l’allocation de base minimale prévue
 à l’art. 10 ou 11 LAPG. L’art. 2, al. 4, est réservé.
 
+14
 15
 16
 
@@ -278,6 +277,8 @@ Les personnes sans activité lucrative ont droit à l’allocation de base minim
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1854).
 Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
@@ -529,7 +530,8 @@ chargée de convoquer atteste sur les questionnaires le nombre de jours de solde
 de jours entiers donnant droit à l’allocation.43
 1bis L’organe fédéral chargé de l’exécution du service civil et les chargés d’exécution
 
-dans le cadre des tâches qui leur ont été déléguées assument la fonction de comptable pour le service accompli au sens de la loi du 6 octobre 199544 sur le service civil.45
+dans le cadre des tâches qui leur ont été déléguées assument la fonction de comptable pour le service accompli au sens de la loi du 6 octobre 199544 sur le service
+civil.45
 2 Le questionnaire doit être remis à la fin du service. Lorsque le service dure plus de
 
 30 jours, un premier questionnaire est remis après dix jours et ensuite à la fin de
@@ -539,7 +541,7 @@ remis tous les dix jours, et ce pendant toute la période de service. Les jours 
 droit à l’allocation ne doivent être attestés qu’une seule fois.46
 3 Lorsque le comptable a remis un questionnaire erroné ou si le questionnaire a été
 
-égaré, la caisse de compensation compétente établit un duplicata et y atteste le nombre des jours de solde47 en se fondant sur le livret de service. ...48
+égaré, la caisse de compensation compétente établit un duplicata et y atteste le nombre des jours de solde47 en se fondant sur le livret de service.48
 Art. 15a49
 
 Réglementation spéciale concernant les cours pour moniteurs
@@ -733,9 +735,8 @@ Paiement de l’allocation
 1 Pour chaque questionnaire qu’ils reçoivent, l’employeur ou la caisse de compensa-
 
 tion versent sans tarder le montant correspondant ou procèdent à une compensation
-au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS63. A réception de
-chaque demande d’allocation pour frais de garde, la caisse de compensation verse
-sans délai le montant dû.64
+au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS63. A réception de chaque demande d’allocation pour frais de garde, la caisse de compensation verse sans
+délai le montant dû.64
 2 L’art. 19, al. 2, LPGA est également applicable si la période de service se déroule
 
 partiellement ou entièrement en dehors des heures de travail de la personne salariée.65
@@ -752,7 +753,8 @@ Décompte des cotisations pour les personnes salariées69
 1 S’il verse l’allocation à la personne qui fait du service ou compense celle-ci avec le
 
 salaire, l’employeur doit l’inclure dans le décompte destiné à la caisse de compensation compétente, comme s’il s’agit d’un élément du salaire déterminant au sens de
-l’AVS. Cette caisse lui bonifie, conjointement avec l’allocation, les cotisations patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au régime des
+l’AVS. Cette caisse lui bonifie, conjointement avec l’allocation, les cotisations
+patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au régime des
 APG et à l’assurance-chômage ou porte ces cotisations à son crédit.
 2 La caisse de compensation bonifie en outre à l’employeur, conjointement avec l’al-
 
@@ -760,11 +762,6 @@ location, la contribution patronale afférente à celle-ci, due selon l’art. 1
 LFA70, pour les salariés agricoles ou porte cette contribution au crédit de celui-ci.
 Elle inscrit le montant correspondant au débit du compte des contributions perçues
 au titre de la LFA.
-3 A l’exception de l’allocation pour frais de garde, la caisse de compensation déduit,
-
-des allocations directement versées par elle à un salarié ou à un employeur non tenu
-de payer des cotisations, les cotisations dues à l’AVS, à l’assurance-invalidité, au
-régime des APG et à l’assurance-chômage. Elle inscrit au compte individuel de
 
 63
 64
@@ -796,6 +793,11 @@ RS 836.1
 
 Allocations pour perte de gain
 
+3 A l’exception de l’allocation pour frais de garde, la caisse de compensation déduit,
+
+des allocations directement versées par elle à un salarié ou à un employeur non tenu
+de payer des cotisations, les cotisations dues à l’AVS, à l’assurance-invalidité, au
+régime des APG et à l’assurance-chômage. Elle inscrit au compte individuel de
 l’assuré le montant de l’allocation soumis à cotisation comme revenu de l’activité
 lucrative.71
 4 ...72
@@ -815,7 +817,7 @@ personne n’exerçant aucune activité lucrative, les cotisations dues à l’A
 l’assurance-invalidité et au régime des APG au taux qui vaut pour un salarié. Elle
 inscrit au compte individuel de l’assuré le montant de l’allocation soumis à cotisation comme revenu de l’activité lucrative.75
 2 ...76
-3 L’article 19 RAVS77 relatif aux revenus de minime importance provenant d’une
+3 L’art. 19 RAVS77 relatif aux revenus de minime importance provenant d’une
 activité exercée à titre accessoire n’est pas applicable.
 
 Art. 21c
@@ -826,13 +828,6 @@ Versement de l’allocation à l’étranger
 
 Le versement de l’allocation à l’employeur étranger d’une personne domiciliée en
 Suisse est effectué par la caisse de compensation compétente pour fixer ladite allocation.
-Art. 22
-
-Fixation et paiement de l’allocation aux Suisses à l’étranger
-
-1 La Caisse suisse de compensation procède aux enquêtes nécessaires concernant le
-
-droit aux allocations des personnes qui font du service établies à l’étranger.
 
 71
 72
@@ -862,16 +857,23 @@ Introduit par le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv.
 
 RAPG
 
+Art. 22
+
+Fixation et paiement de l’allocation aux Suisses à l’étranger
+
+1 La Caisse suisse de compensation procède aux enquêtes nécessaires concernant le
+
+droit aux allocations des personnes qui font du service établies à l’étranger.
 2 La Caisse suisse de compensation verse les allocations aux personnes établies à
 
 l’étranger79.
 3 L’allocation est calculée et fixée en francs suisses. Lorsque le paiement est fait à
 
 l’étranger, il s’effectue dans la monnaie de l’Etat du domicile.
-4 L’art. 20, al. 2, de l’ordonnance du 26 mai 196180 concernant l’assurance-vieil-
+4 L’art. 20, al. 2, de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse,
 
-lesse, survivants et invalidité facultative des ressortissants suisses résidant à
-l’étranger s’applique par analogie à la conversion de l’allocation en monnaie étrangère.81
+survivants et invalidité facultative des ressortissants suisses résidant à l’étranger80
+s’applique par analogie à la conversion de l’allocation en monnaie étrangère.81
 Art. 2382
 
 Créances en restitution irrécouvrables
@@ -894,28 +896,22 @@ mais inférieur à
 fr.
 
 8 500
-15 000
-19 200
-21 300
-23 400
-25 500
-27 600
-29 700
-31 800
-33 900
-36 000
+15 900
+20 100
+22 200
+24 300
+26 400
+28 500
+30 600
 
-15 000
-19 200
-21 300
-23 400
-25 500
-27 600
-29 700
-31 800
-33 900
-36 000
-38 100
+15 900
+20 100
+22 200
+24 300
+26 400
+28 500
+30 600
+32 700
 
 79
 80
@@ -925,7 +921,7 @@ fr.
 84
 85
 
-Taux de la cotisation en pour-cent
+Taux de la cotisation en %
 du revenu
 
 0,162
@@ -936,9 +932,6 @@ du revenu
 0,181
 0,188
 0,196
-0,204
-0,212
-0,219
 
 Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 1842).
@@ -966,39 +959,48 @@ fr.
 mais inférieur à
 fr.
 
-38 100
-40 200
-42 300
-44 400
-46 500
-48 600
+32 700
+34 800
+36 900
+39 000
+41 100
+43 200
+45 300
+47 400
+49 500
 
-40 200
-42 300
-44 400
-46 500
-48 600
-50 700
+34 800
+36 900
+39 000
+41 100
+43 200
+45 300
+47 400
+49 500
+51 600
 
-Taux de la cotisation en pour-cent
+Taux de la cotisation en %
 du revenu
 
+0,204
+0,212
+0,219
 0,227
 0,238
 0,250
 0,262
 0,273
-0,285
+0,285.86
 
 2 Les personnes sans activité lucrative acquittent une cotisation de 13 à 300 francs
-par an. Les art. 28 à 30 RAVS86 sont applicables par analogie.
+par an. Les art. 28 à 30 RAVS sont applicables par analogie.
 
 Art. 2487
 
 Dispositions applicables
 
 Sous réserve des dispositions contraires de la LAPG et du présent règlement, les
-prescriptions du chapitre IV ainsi que les art. 34 à 43, 200 à 203, 205 à 211, 212bis et
+prescriptions du chap. IV ainsi que les art. 34 à 43, 200 à 203, 205 à 211, 212bis et
 213 du RAVS88 sont applicables par analogie.
 Art. 25
 
@@ -1020,26 +1022,24 @@ Couverture des frais d’administration
 
 1 Le taux de la contribution aux frais d’administration dus par les employeurs, les
 
-personnes de condition indépendante et les personnes n’exerçant pas d’activité lucrative sera le même que celui prévu dans l’assurance-vieillesse et survivants.
+personnes de condition indépendante et les personnes n’exerçant pas d’activité
+lucrative sera le même que celui prévu dans l’assurance-vieillesse et survivants.
 2 Le Département fédéral de l’intérieur détermine les subsides éventuels prélevés sur
 
 le fonds de compensation du régime des allocations pour perte de gain90 pour couvrir les frais d’administration des caisses de compensation.
-
 86
 87
 88
 89
-90
 
 14
 
-RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4377).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1397).
 RS 831.101
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3942).
-Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
-1er janv. 1969 (RO 1969 323).
 
 834.11
 
@@ -1054,9 +1054,9 @@ Entrée en vigueur et exécution
 
 1 Le présent règlement entre en vigueur le 1er janvier 1960.
 2 Le règlement d’exécution de la loi sur les allocations aux militaires pour perte de
-gain, du 26 décembre 195292, ainsi que le règlement du 9 avril 195493 concernant
-l’application du régime des allocations militaires pour les Suisses de l’étranger sont
-abrogés.
+gain, du 26 décembre 195292, ainsi que le règlement du 9 avril 1954 concernant
+l’application du régime des allocations militaires pour les Suisses de l’étranger93
+sont abrogés.
 3 Le Département fédéral de l’intérieur est chargé de l’exécution. Il peut édicter des
 
 prescriptions complémentaires.
@@ -1081,12 +1081,15 @@ selon l’art. 11 LAPG.
 
 l’art. 13a, let. a, est applicable.
 
+90
 91
 92
 93
 94
 95
 
+Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
+1er janv. 1969 (RO 1969 323).
 Abrogé par le ch. I de l’O du 27 oct. 1987 (RO 1987 1397).
 [RO 1952 1058]
 [RO 1954 547]
