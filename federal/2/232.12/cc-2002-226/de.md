@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 short: "DesG"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20020701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.12
 
 (Designgesetz, DesG)
-vom 5. Oktober 2001 (Stand am 25. Juni 2002)
+vom 5. Oktober 2001 (Stand am 21. Dezember 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 122 und 123 der Bundesverfassung1,
@@ -41,16 +41,23 @@ Schutzvoraussetzungen
 
 tätsdatum ein identisches Design zugänglich gemacht worden ist, welches den in der
 Schweiz beteiligten Verkehrskreisen bekannt sein konnte.
-3 Design weist keine Eigenart auf, wenn es sich nach dem Gesamteindruck von De-
+3 Design weist keine Eigenart auf, wenn es sich nach dem Gesamteindruck von
 
-sign, welches den in der Schweiz beteiligten Verkehrskreisen bekannt sein konnte,
-nur in unwesentlichen Merkmalen unterscheidet.
+Design, welches den in der Schweiz beteiligten Verkehrskreisen bekannt sein konnte, nur in unwesentlichen Merkmalen unterscheidet.
 Art. 3
 
 Unschädliche Offenbarungen
 
 Die Offenbarung eines Designs kann bis zu einer Dauer von zwölf Monaten vor dem
 Hinterlegungs- oder Prioritätsdatum der Person, die das Recht innehat (Rechtsinhaberin), nicht entgegengehalten werden, wenn:
+a.
+
+Dritte das Design missbräuchlich zum Nachteil der berechtigten Person
+offenbart haben;
+
+b.
+
+die berechtigte Person das Design selber offenbart hat.
 
 AS 2002 1456
 1
@@ -63,15 +70,6 @@ BBl 2000 2729
 232.12
 
 Gewerblicher Rechtsschutz
-
-a.
-
-Dritte das Design missbräuchlich zum Nachteil der berechtigten Person
-offenbart haben;
-
-b.
-
-die berechtigte Person das Design selber offenbart hat.
 
 Art. 4
 
@@ -117,11 +115,14 @@ Art. 7
 
 Berechtigung zur Hinterlegung
 
-1 Zur Hinterlegung berechtigt ist diejenige Person, die das Design entworfen hat, de-
+1 Zur Hinterlegung berechtigt ist diejenige Person, die das Design entworfen hat,
 
-ren Rechtsnachfolgerin oder eine Drittperson, welcher das Recht aus einem andern
-Rechtsgrund gehört.
-2 Haben mehrere Personen ein Design gemeinsam entworfen, so sind sie ohne gegenteilige Vereinbarung gemeinschaftlich zur Hinterlegung berechtigt.
+deren Rechtsnachfolgerin oder eine Drittperson, welcher das Recht aus einem
+andern Rechtsgrund gehört.
+2 Haben
+
+mehrere Personen ein Design gemeinsam entworfen, so sind sie ohne
+gegenteilige Vereinbarung gemeinschaftlich zur Hinterlegung berechtigt.
 
 3. Abschnitt: Schutzbereich und Wirkung
 Art. 8
@@ -146,9 +147,10 @@ Wirkungen des Designrechts
 Design zu gewerblichen Zwecken zu gebrauchen. Als Gebrauch gelten insbesondere
 das Herstellen, das Lagern, das Anbieten, das Inverkehrbringen, die Ein-, Aus- und
 Durchfuhr sowie der Besitz zu diesen Zwecken.
-2 Die Rechtsinhaberin kann Dritten auch verbieten, bei einer widerrechtlichen Ge-
+2 Die
 
-brauchshandlung mitzuwirken, deren Begehung zu begünstigen oder zu erleichtern.
+Rechtsinhaberin kann Dritten auch verbieten, bei einer widerrechtlichen
+Gebrauchshandlung mitzuwirken, deren Begehung zu begünstigen oder zu erleichtern.
 Art. 10
 
 Auskunftspflicht der Rechtsinhaberin
@@ -165,7 +167,8 @@ Weiterbenützungsrecht
 
 1 Die Rechtsinhaberin kann Dritten nicht verbieten, ein von diesen im Inland wäh-
 
-rend der folgenden Zeitabschnitte gutgläubig gebrauchtes Design im bisherigen Umfang weiter zu gebrauchen:
+rend der folgenden Zeitabschnitte gutgläubig gebrauchtes Design im bisherigen
+Umfang weiter zu gebrauchen:
 a.
 
 vor dem Hinterlegungs- oder Prioritätsdatum;
@@ -183,12 +186,19 @@ Mitbenützungsrecht
 1 Die Rechtsinhaberin kann das eingetragene Design Dritten nicht entgegenhalten,
 
 wenn die Dritten es im Inland zwischen dem letzten Tag der Frist für die Zahlung
-der Gebühr für eine weitere Schutzperiode und dem Tag, an dem ein Weiterbehandlungsantrag (Art. 31) eingereicht worden ist, gutgläubig gewerbsmässig gebraucht oder dazu besondere Anstalten getroffen haben.
+der Gebühr für eine weitere Schutzperiode und dem Tag, an dem ein Weiterbehandlungsantrag (Art. 31) eingereicht worden ist, gutgläubig gewerbsmässig
+gebraucht oder dazu besondere Anstalten getroffen haben.
 2 Das Mitbenützungsrecht ist nur zusammen mit dem Unternehmen übertragbar.
 3 Wer das Mitbenützungsrecht beansprucht, hat der Rechtsinhaberin ab Wiederauf-
 
 leben des Designrechts eine angemessene Entschädigung zu bezahlen.
+
+3
+
+232.12
 Art. 14
+
+Gewerblicher Rechtsschutz
 
 Übertragung
 
@@ -197,13 +207,6 @@ Art. 14
 
 Eintragung im Register. Sie ist gegenüber gutgläubigen Dritten erst wirksam, wenn
 sie im Register eingetragen ist.
-
-3
-
-232.12
-
-Gewerblicher Rechtsschutz
-
 3 Bis zur Eintragung der Übertragung im Register:
 
 a.
@@ -213,7 +216,8 @@ Wirkung an die bisherige Rechtsinhaberin leisten;
 
 b.
 
-können Klagen nach diesem Gesetz gegen die bisherige Rechtsinhaberin gerichtet werden.
+können Klagen nach diesem Gesetz gegen die bisherige Rechtsinhaberin
+gerichtet werden.
 
 Art. 15
 
@@ -222,8 +226,10 @@ Lizenz
 1 Die Rechtsinhaberin kann das Designrecht oder einzelne Befugnisse daraus Dritten
 
 ausschliesslich oder nicht ausschliesslich zum Gebrauch überlassen.
-2 Die Lizenz wird auf Antrag einer der beteiligten Personen in das Register eingetragen. Sie erhält damit Geltung gegenüber einem später erworbenen Recht am Design.
+2 Die Lizenz wird auf Antrag einer der beteiligten Personen in das Register einge-
 
+tragen. Sie erhält damit Geltung gegenüber einem später erworbenen Recht am
+Design.
 Art. 16
 
 Nutzniessung und Pfandrecht
@@ -246,7 +252,9 @@ Das Designrecht unterliegt der Zwangsvollstreckung.
 4. Abschnitt: Vertretung
 Art. 18
 1 Wer an einem Verwaltungs- oder Gerichtsverfahren nach diesem Gesetz beteiligt
-ist und in der Schweiz keinen Wohnsitz oder Sitz hat, muss eine in der Schweiz niedergelassene Vertretung bestellen.
+
+ist und in der Schweiz keinen Wohnsitz oder Sitz hat, muss eine in der Schweiz
+niedergelassene Vertretung bestellen.
 2 Vorbehalten bleiben die Bestimmungen über die berufsmässige Prozessvertretung.
 
 4
@@ -294,9 +302,9 @@ Sammelhinterlegung
 
 Errichtung der internationalen Klassifikation für gewerbliche Muster und Modelle
 derselben Klasse angehören, können in einer Sammelhinterlegung hinterlegt werden.
-2 Der Bundesrat kann die Sammelhinterlegung hinsichtlich Grösse und Gewicht be-
+2 Der Bundesrat kann die Sammelhinterlegung hinsichtlich Grösse und Gewicht
 
-schränken.
+beschränken.
 Art. 21
 
 Wirkung der Hinterlegung
@@ -313,7 +321,7 @@ Voraussetzungen und Wirkungen der Priorität
 
 einkunft vom 20. März 18834 zum Schutz des gewerblichen Eigentums oder mit
 Wirkung für einen solchen Staat vorschriftsgemäss hinterlegt worden, so kann die
-hinterlegende Person oder deren Rechtsnachfolgerin für die Hinterlegung des glei3
+3
 4
 
 SR 0.232.121.3
@@ -325,7 +333,7 @@ SR 0.232.01/.04
 
 Gewerblicher Rechtsschutz
 
-chen Designs in der Schweiz das Datum der Ersthinterlegung beanspruchen, sofern
+hinterlegende Person oder deren Rechtsnachfolgerin für die Hinterlegung des gleichen Designs in der Schweiz das Datum der Ersthinterlegung beanspruchen, sofern
 die Hinterlegung in der Schweiz innerhalb von sechs Monaten nach der Ersthinterlegung erfolgt.
 2 Die Ersthinterlegung in einem Staat, welcher der Schweiz Gegenrecht hält, hat die
 
@@ -337,13 +345,17 @@ Formvorschriften
 1 Wer ein Prioritätsrecht beanspruchen will, hat dem Institut eine Prioritätserklärung
 
 einzureichen. Das Institut kann die Einreichung eines Prioritätsbelegs verlangen.
-2 Der Anspruch verwirkt, wenn die vom Bundesrat festzulegenden Fristen und
+2 Der
+
+Anspruch verwirkt, wenn die vom Bundesrat festzulegenden Fristen und
 Formerfordernisse nicht eingehalten werden.
+
 3 Die Eintragung einer Priorität begründet lediglich eine Vermutung zu Gunsten der
 
 Rechtsinhaberin.
 
-3. Abschnitt: Eintragung und Veröffentlichung
+3. Abschnitt:
+Eintragung und Schutzverlängerung; elektronischer Behördenverkehr5
 Art. 24
 
 Eintragung
@@ -359,15 +371,27 @@ nisse nach Artikel 19 Absätze 1 und 2 nicht erfüllt sind.
 Artikel 4 Buchstaben a, d oder e vorliegt.
 4 Im Register werden ferner alle Änderungen im Bestand des Designrechts oder in
 
-der Berechtigung am Design eingetragen. Der Bundesrat kann die Eintragung weiterer Angaben wie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstrekkungsbehörden vorsehen.
+der Berechtigung am Design eingetragen. Der Bundesrat kann die Eintragung weiterer Angaben wie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden vorsehen.
 Art. 25
 
 Veröffentlichung
 
-1 Das Institut veröffentlicht auf Grund der Eintragungen im Register die in der Ver-
+1 Das Institut veröffentlicht auf Grund der Eintragungen im Register die in der
 
-ordnung vorgesehenen Angaben sowie eine Reproduktion des hinterlegten Designs.
+Verordnung vorgesehenen Angaben sowie eine Reproduktion des hinterlegten
+Designs.
 2 Das Institut bestimmt das Publikationsorgan.
+
+5
+
+6
+
+Fassung gemäss Anhang Ziff. 5 des BG vom 19. Dez. 2003 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+
+232.12
+
+Designgesetz
 
 Art. 26
 
@@ -380,15 +404,28 @@ aufgeschoben wird.
 2 Während des Aufschubs kann die Rechtsinhaberin jederzeit die sofortige Veröf-
 
 fentlichung verlangen.
-6
-
-232.12
-
-Designgesetz
-
 3 Das Institut hält das hinterlegte Design bis zum Ablauf des Aufschubs geheim. Die
-Geheimhaltung ist unbefristet, wenn die Hinterlegung vor Ablauf des Aufschubs zurückgenommen wird.
 
+Geheimhaltung ist unbefristet, wenn die Hinterlegung vor Ablauf des Aufschubs
+zurückgenommen wird.
+Art. 26a6
+
+Elektronischer Behördenverkehr
+
+1 Der Bundesrat kann das Institut ermächtigen, die elektronische Kommunikation im
+
+Rahmen der allgemeinen Bestimmungen der Bundesrechtspflege zu regeln.
+2 Das Aktenheft und die Akten können in elektronischer Form geführt und aufbe-
+
+wahrt werden.
+3 Das Register kann in elektronischer Form geführt werden.
+4 Das Institut kann seine Datenbestände insbesondere im elektronischen Abrufver-
+
+fahren Dritten zugänglich machen; es kann dafür ein Entgelt verlangen.
+5 Die Veröffentlichungen des Instituts können in elektronischer Form erfolgen; die
+
+elektronische Fassung ist jedoch nur massgebend, wenn die Daten ausschliesslich
+elektronisch veröffentlicht werden.
 Art. 27
 
 Öffentlichkeit des Registers und Akteneinsicht
@@ -396,18 +433,21 @@ Art. 27
 1 Jede Person kann in das Register Einsicht nehmen, über dessen Inhalt Auskünfte
 
 einholen und Auszüge verlangen; Artikel 26 bleibt vorbehalten.
-2 Sie hat zudem das Recht, in das Aktenheft eingetragener Designs Einsicht zu neh-
+2 Sie hat zudem das Recht, in das Aktenheft eingetragener Designs Einsicht zu
 
-men. Der Bundesrat darf das Einsichtsrecht nur einschränken, wenn Fabrikationsoder Geschäftsgeheimnisse oder andere überwiegende Interessen entgegenstehen.
+nehmen. Der Bundesrat darf das Einsichtsrecht nur einschränken, wenn Fabrikations- oder Geschäftsgeheimnisse oder andere überwiegende Interessen entgegenstehen.
 3 Ausnahmsweise besteht das Einsichtsrecht in das Aktenheft schon vor der Ein-
 
-tragung, soweit dadurch die Voraussetzungen und der Umfang des Schutzes
-(Art. 2–17) nicht verändert werden. Der Bundesrat regelt die Einzelheiten.
+tragung, soweit dadurch die Voraussetzungen und der Umfang des Schutzes (Art. 2–
+17) nicht verändert werden. Der Bundesrat regelt die Einzelheiten.
 Art. 28
 
 Löschung der Eintragung
 
 Das Institut löscht eine Eintragung ganz oder teilweise, wenn:
+
+6
+
 a.
 
 die Rechtsinhaberin die Löschung beantragt;
@@ -416,13 +456,23 @@ b.
 
 die Eintragung nicht verlängert wird;
 
+Eingefügt durch Anhang Ziff. 5 des BG vom 19. Dez. 2003 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+
+7
+
+232.12
+
+Gewerblicher Rechtsschutz
+
 c.
 
 die vorgesehenen Gebühren nicht bezahlt sind;
 
 d.
 
-die Eintragung durch ein rechtskräftiges richterliches Urteil für nichtig erklärt wird; oder
+die Eintragung durch ein rechtskräftiges richterliches Urteil für nichtig
+erklärt wird; oder
 
 e.
 
@@ -434,34 +484,36 @@ Internationale Hinterlegung
 
 Wer ein gewerbliches Muster oder Modell (Design) international mit Benennung
 Schweiz hinterlegt, erlangt dadurch den Schutz dieses Gesetzes wie bei einer Hinterlegung in der Schweiz. Soweit die Bestimmungen des Haager Abkommens vom
-6. November 19255 über die internationale Hinterlegung gewerblicher Muster und
+6. November 19257 über die internationale Hinterlegung gewerblicher Muster und
 Modelle für die Inhaberin oder den Inhaber der internationalen Hinterlegung günstiger sind als dieses Gesetz, gehen sie diesem vor.
 
 4. Abschnitt: Gebühren
 Art. 30
 Die Höhe der nach diesem Gesetz und seiner Verordnung zu zahlenden Gebühren
-sowie die Zahlungsmodalitäten richten sich nach der Gebührenordnung des Eidgenössischen Instituts für Geistiges Eigentum vom 28. April 19976 (IGE-GebO).
-
-5
-6
-
-SR 0.232.121.1/.2
-SR 232.148
-
-7
-
-232.12
-
-Gewerblicher Rechtsschutz
+sowie die Zahlungsmodalitäten richten sich nach der Gebührenordnung des Eidgenössischen Instituts für Geistiges Eigentum vom 28. April 19978 (IGE-GebO).
 
 3. Kapitel: Rechtsschutz
 1. Abschnitt: Weiterbehandlung bei Fristversäumnis
 Art. 31
-1 Versäumt die hinterlegende Person oder die Rechtsinhaberin eine Frist, die gegenüber dem Institut einzuhalten ist, so kann sie bei diesem schriftlich die Weiterbehandlung beantragen.
-2 Der Antrag muss innerhalb von zwei Monaten ab Kenntnisnahme des Fristversäumnisses eingereicht werden, spätestens jedoch innerhalb von sechs Monaten
-nach Ablauf der versäumten Frist. Innerhalb dieser Fristen muss zudem die unterbliebene Handlung vollständig nachgeholt und die Weiterbehandlungsgebühr bezahlt werden.
-3 Die Gutheissung des Weiterbehandlungsantrags durch das Institut stellt den Zustand her, der bei rechtzeitiger Handlung eingetreten wäre.
+1 Versäumt die hinterlegende Person oder die Rechtsinhaberin eine Frist, die gegen-
+
+über dem Institut einzuhalten ist, so kann sie bei diesem schriftlich die Weiterbehandlung beantragen.
+2 Der Antrag muss innerhalb von zwei Monaten ab Kenntnisnahme des Fristver-
+
+säumnisses eingereicht werden, spätestens jedoch innerhalb von sechs Monaten nach
+Ablauf der versäumten Frist. Innerhalb dieser Fristen muss zudem die unterbliebene
+Handlung vollständig nachgeholt und die Weiterbehandlungsgebühr bezahlt werden.
+3 Die
+
+Gutheissung des Weiterbehandlungsantrags durch das Institut stellt den
+Zustand her, der bei rechtzeitiger Handlung eingetreten wäre.
+
 4 Die Weiterbehandlung ist ausgeschlossen beim Versäumen der Fristen:
+
+7
+8
+
+8
 
 a.
 
@@ -470,6 +522,13 @@ für die Einreichung des Weiterbehandlungsantrags;
 b.
 
 für die Inanspruchnahme einer Priorität.
+
+SR 0.232.121.1/.2
+SR 232.148
+
+232.12
+
+Designgesetz
 
 2. Abschnitt: Beschwerde an die Rekurskommission
 Art. 32
@@ -493,16 +552,10 @@ tung des Designrechts klagen.
 2 Ist die Rechtsinhaberin gutgläubig, so ist ihr gegenüber die Klage innerhalb von
 
 zwei Jahren seit der Veröffentlichung des Designs anzuheben.
+3 Wird die Abtretung verfügt, so fallen die inzwischen Dritten eingeräumten Lizen-
 
-8
-
-232.12
-
-Designgesetz
-
-3 Wird die Abtretung verfügt, so fallen die inzwischen Dritten eingeräumten Lizenzen oder andern Rechte dahin; diese Dritten haben jedoch, wenn sie in gutem
-Glauben das Design im Inland gewerbsmässig benützt oder besondere Anstalten
-dazu getroffen haben, Anspruch auf Erteilung einer nicht ausschliesslichen Lizenz.
+zen oder andern Rechte dahin; diese Dritten haben jedoch, wenn sie in gutem Glauben das Design im Inland gewerbsmässig benützt oder besondere Anstalten dazu
+getroffen haben, Anspruch auf Erteilung einer nicht ausschliesslichen Lizenz.
 4 Vorbehalten bleiben alle Schadenersatzansprüche.
 
 Art. 35
@@ -522,37 +575,17 @@ eine bestehende Verletzung zu beseitigen;
 
 c.
 
-die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben und
-Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen
-und Abnehmer zu nennen.
+die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem
+Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben
+und Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen und Abnehmer zu nennen.
 
-2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht7 auf Schadenersatz,
+2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht9 auf Schadenersatz,
+
 auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
-3 Die Leistungsklage kann erst nach der Eintragung des Designs im Register ange-
 
-hoben werden. Ein Schaden kann rückwirkend auf den Zeitpunkt geltend gemacht
-werden, in dem die beklagte Partei vom Inhalt des Eintragungsgesuchs Kenntnis erhalten hat.
-4 Wer über eine ausschliessliche Lizenz verfügt, ist unabhängig von der Eintragung
-
-der Lizenz im Register selbstständig zur Klage berechtigt, sofern dies im Lizenzvertrag nicht ausdrücklich ausgeschlossen worden ist. Alle Lizenznehmerinnen und Lizenznehmer können einer Verletzungsklage beitreten, um ihren eigenen Schaden
-geltend zu machen.
-Art. 36
-
-Einziehung im Zivilverfahren
-
-Das Gericht kann die Einziehung und Verwertung oder Vernichtung8 der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.
-Art. 37
-
-Einzige kantonale Instanz
-
-Die Kantone bezeichnen das Gericht, das für das ganze Kantonsgebiet als einzige
-Instanz für Zivilklagen zuständig ist.
-
-7
-8
+9
 
 SR 220
-Berichtigt von der Redaktionskommission des BVers (Art. 33 GVG - SR 171.11).
 
 9
 
@@ -560,6 +593,27 @@ Berichtigt von der Redaktionskommission des BVers (Art. 33 GVG - SR 171.11).
 
 Gewerblicher Rechtsschutz
 
+3 Die Leistungsklage kann erst nach der Eintragung des Designs im Register ange-
+
+hoben werden. Ein Schaden kann rückwirkend auf den Zeitpunkt geltend gemacht
+werden, in dem die beklagte Partei vom Inhalt des Eintragungsgesuchs Kenntnis
+erhalten hat.
+4 Wer über eine ausschliessliche Lizenz verfügt, ist unabhängig von der Eintragung
+
+der Lizenz im Register selbstständig zur Klage berechtigt, sofern dies im Lizenzvertrag nicht ausdrücklich ausgeschlossen worden ist. Alle Lizenznehmerinnen und
+Lizenznehmer können einer Verletzungsklage beitreten, um ihren eigenen Schaden
+geltend zu machen.
+Art. 36
+
+Einziehung im Zivilverfahren
+
+Das Gericht kann die Einziehung und Verwertung oder Vernichtung10 der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.
+Art. 37
+
+Einzige kantonale Instanz
+
+Die Kantone bezeichnen das Gericht, das für das ganze Kantonsgebiet als einzige
+Instanz für Zivilklagen zuständig ist.
 Art. 38
 
 Vorsorgliche Massnahmen
@@ -568,9 +622,11 @@ Vorsorgliche Massnahmen
 
 solche Verletzung befürchten muss und dass ihr aus dieser Verletzung ein nicht
 leicht wieder gutzumachender Nachteil droht, so kann sie die Anordnung vorsorglicher Massnahmen beantragen.
-2 Sie kann insbesondere verlangen, dass das Gericht Massnahmen zur Beweissicherung, zur Ermittlung der Herkunft widerrechtlich hergestellter Gegenstände, zur
+2 Sie kann insbesondere verlangen, dass das Gericht Massnahmen zur Beweissiche-
+
+rung, zur Ermittlung der Herkunft widerrechtlich hergestellter Gegenstände, zur
 Wahrung des bestehenden Zustands oder zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen anordnet.
-3 Im Übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches9 sinngemäss.
+3 Im Übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches11 sinngemäss.
 4 Artikel 35 Absatz 4 gilt sinngemäss.
 
 Art. 39
@@ -586,6 +642,17 @@ Mitteilung des Urteils
 
 Das Gericht teilt ein rechtskräftiges Urteil, welches die Änderung einer Eintragung
 im Register bewirkt, dem Institut mit.
+10
+11
+
+10
+
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+SR 210
+
+232.12
+
+Designgesetz
 
 4. Abschnitt: Strafrechtlicher Schutz
 Art. 41
@@ -601,7 +668,8 @@ das Design widerrechtlich gebraucht;
 
 b.
 
-bei einer Gebrauchshandlung mitwirkt, deren Begehung begünstigt oder erleichtert;
+bei einer Gebrauchshandlung mitwirkt, deren Begehung begünstigt oder
+erleichtert;
 
 c.
 
@@ -611,35 +679,24 @@ ihrem Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben u
 2 Gewerbsmässige Handlungen werden von Amtes wegen verfolgt. Die Strafe ist
 
 Gefängnis und Busse bis zu 100 000 Franken.
-
-9
-
-10
-
-SR 210
-
-232.12
-
-Designgesetz
-
 Art. 42
 
 Widerhandlung in Geschäftsbetrieben
 
 Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder
-Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197410 über
+Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197412 über
 das Verwaltungsstrafrecht.
 Art. 43
 
 Aussetzung des Verfahrens
 
-1 Macht die angeschuldigte Person die Nichtigkeit oder die Nichtverletzung des De-
+1 Macht die angeschuldigte Person die Nichtigkeit oder die Nichtverletzung des
 
-signrechts in einem Zivilverfahren geltend, so kann das Gericht das Strafverfahren
-aussetzen.
+Designrechts in einem Zivilverfahren geltend, so kann das Gericht das Strafverfahren aussetzen.
 2 Wird im Strafverfahren die Nichtigkeit oder die Nichtverletzung des Designrechts
 
-behauptet, so kann das Gericht zu ihrer Geltendmachung in einem Zivilverfahren eine angemessene Frist setzen.
+behauptet, so kann das Gericht zu ihrer Geltendmachung in einem Zivilverfahren
+eine angemessene Frist setzen.
 3 Während der Aussetzung ruht die Verjährung.
 
 Art. 44
@@ -653,6 +710,16 @@ Art. 45
 Strafverfolgung
 
 Die Strafverfolgung ist Sache der Kantone.
+
+12
+
+SR 313.0
+
+11
+
+232.12
+
+Gewerblicher Rechtsschutz
 
 5. Abschnitt: Hilfeleistung der Zollverwaltung
 Art. 46
@@ -676,19 +743,9 @@ Antrag auf Hilfeleistung
 mer eines hinterlegten Designs konkrete Anhaltspunkte dafür, dass die Ein-, Ausoder Durchfuhr von widerrechtlich hergestellten Gegenständen bevorsteht, so kann
 sie oder er der Zollverwaltung schriftlich beantragen, die Freigabe der Gegenstände
 zu verweigern.
-10
+2 Die den Antrag stellende Person (Antragstellerin) muss alle ihr zur Verfügung
 
-SR 313.0
-
-11
-
-232.12
-
-Gewerblicher Rechtsschutz
-
-2 Die den Antrag stellende Person (Antragstellerin) muss alle ihr zur Verfügung ste-
-
-henden Angaben machen, die für den Entscheid der Zollverwaltung erforderlich
+stehenden Angaben machen, die für den Entscheid der Zollverwaltung erforderlich
 sind; dazu gehört eine genaue Beschreibung der Gegenstände.
 3 Die Zollverwaltung entscheidet endgültig über den Antrag. Sie kann eine Gebühr
 
@@ -704,8 +761,10 @@ Verdacht, dass ein zur Ein-, Aus- oder Durchfuhr bestimmter Gegenstand widerrech
 
 vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit die Antragstellerin
 vorsorgliche Massnahmen erwirken kann.
-3 In begründeten Fällen kann die Zollverwaltung die betreffenden Gegenstände während höchstens zehn weiteren Arbeitstagen zurückbehalten.
+3 In
 
+begründeten Fällen kann die Zollverwaltung die betreffenden Gegenstände
+während höchstens zehn weiteren Arbeitstagen zurückbehalten.
 Art. 49
 
 Sicherheitsleistung und Schadenersatz
@@ -715,7 +774,14 @@ Sicherheitsleistung und Schadenersatz
 kann die Zollverwaltung das Zurückbehalten von einer angemessenen Sicherheitsleistung der Antragstellerin abhängig machen.
 2 Die Antragstellerin muss den durch das Zurückbehalten von Gegenständen ent-
 
-standenen Schaden ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
+standenen Schaden ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet
+werden oder sich als unbegründet erweisen.
+
+12
+
+232.12
+
+Designgesetz
 
 4. Kapitel: Schlussbestimmungen
 Art. 50
@@ -736,21 +802,16 @@ Art. 52
 
 zes dem neuen Recht. Mit dem Gesuch um Verlängerung für eine vierte Schutzperiode ist dem Institut eine zur Reproduktion geeignete Abbildung des Designs einzureichen.
 2 Beim Inkrafttreten dieses Gesetzes bereits hinterlegte, aber noch nicht eingetragene
+
 Muster und Modelle unterstehen bis zum Zeitpunkt der Eintragung dem bisherigen
 Recht.
-
-12
-
-232.12
-
-Designgesetz
-
 3 Beim Inkrafttreten dieses Gesetzes versiegelt eingetragene Muster und Modelle
 
 bleiben bis zum Ende der ersten Schutzperiode versiegelt.
-4 Artikel 35 Absatz 4 findet nur auf Lizenzverträge Anwendung, welche nach In-
+4 Artikel 35
 
-krafttreten dieses Gesetzes abgeschlossen oder bestätigt worden sind.
+Absatz 4 findet nur auf Lizenzverträge Anwendung, welche nach
+Inkrafttreten dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 Art. 53
 
 Referendum und Inkrafttreten
@@ -758,9 +819,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200211
+Datum des Inkrafttretens: 1. Juli 200213
 
-11
+13
 
 BRB vom 8. März 2002 (AS 2002 1468)
 
@@ -775,29 +836,27 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Bundesgesetz vom 30. März 190012 betreffend die gewerblichen Muster und
+Das Bundesgesetz vom 30. März 190014 betreffend die gewerblichen Muster und
 Modelle wird aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Obligationenrecht13
+
+1. Obligationenrecht15
 Art. 332
 ...
 Art. 332a
 Aufgehoben
-2. Bundesgesetz vom 24. März 199514 über Statut und Aufgaben
+
+2. Bundesgesetz vom 24. März 199516 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum
 Ingress
 ...
 Art. 2 Abs. 1 Bst. a
 ...
-3. Markenschutzgesetz vom 28. August 199215
-Ingress
-...
 
-12
-13
 14
 15
+16
 
 14
 
@@ -805,15 +864,18 @@ Ingress
 Ziff. 9, 1995 1784 5050 Anhang Ziff. 3]
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 172.010.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Designgesetz
 
 232.12
 
+3. Markenschutzgesetz vom 28. August 199217
+Ingress
+...
 Art. 38 Abs. 3
 ...
-4. Patentgesetz vom 25. Juni 195416
+
+4. Patentgesetz vom 25. Juni 195418
 Ingress
 ...
 Art. 29 Abs. 3
@@ -821,8 +883,10 @@ Betrifft nur den französischen und den italienischen Text.
 Art. 61 Abs. 3
 ...
 
-16
+17
+18
 
+SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 15
