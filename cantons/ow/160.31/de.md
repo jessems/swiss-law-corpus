@@ -1,0 +1,38 @@
+---
+jurisdiction: "OW"
+number: "160.31"
+title: "Kantonsratsbeschluss betreffend Genehmigung der Evangelisch-reformierten Kirchgemeinde der Talschaft Engelberg und deren Kirchenorganisation"
+lang: "de"
+version: "1973-01-12"
+source: "https://www.lexfind.ch/tolv/69272/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13549"
+format: "pdf"
+---
+
+160.31
+Kantonsratsbeschluss
+betreffend Genehmigung der Evangelischreformierten Kirchgemeinde der Talschaft
+Engelberg und deren Kirchenorganisation
+vom 12. Januar 19731
+
+Der Kantonsrat des Kantons Obwalden,
+auf Gesuch der Evangelisch-reformierten Kirchgemeinde der Talschaft
+Engelberg um Genehmigung der neugeschaffenen Kirchgemeinde und
+deren Kirchenorganisation vom 19. September 1972,
+nach Einsichtnahme in die neue Kirchenorganisation, die mit dem
+Bundesrecht und der Kantonsverfassung im Einklang steht,
+in Anwendung von Artikel 101 Absatz 2 und Artikel 4 Absatz 3 der Kantonsverfassung vom 19. Mai 19682,
+auf Antrag des Regierungsrates,
+beschliesst:
+1. Die Evangelisch-reformierte Kirchgemeinde der Talschaft Engelberg wird
+öffentlich-rechtlich anerkannt.
+2. Die Kirchenorganisation der Evangelisch-reformierten Kirchgemeinde der
+Talschaft Engelberg vom 14. September 19723 wird genehmigt.
+
+1
+2
+3
+
+LB XIV, 195
+LB XIII, 1
+LB XIV, 184, XX, 198
