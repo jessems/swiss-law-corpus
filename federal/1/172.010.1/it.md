@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/19990101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-19990101-it-pdf-a.pdf"
+version: "1999-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/19990701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-19990701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Ordinanza
 sull’organizzazione del Governo
 e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 30 marzo 1999)
+del 25 novembre 1998 (Stato 7 settembre 1999)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge sull’organizzazione del Governo e dell’Amministrazione1 (LOGA),
@@ -811,7 +811,11 @@ Art. 35
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza sull’organiz-
 
-zazione della Cancelleria federale.
+zazione della Cancelleria federale14.
+
+14
+
+RS 172.210.10, in vigore dal 1° giu. 1999.
 
 13
 
@@ -819,7 +823,7 @@ zazione della Cancelleria federale.
 
 Organizzazione dell’Amministrazione federale
 
-Allegato
+Allegato15
 (art. 6 cpv. 3)
 
 Elenco delle unità amministrative dell’Amministrazione federale
@@ -844,7 +848,11 @@ Parlamentsdienste
 Services du Parlement
 Servetschs da parlament
 
+15
+
 14
+
+Aggiornato giusta l'art. 17 cpv. 4 dell'O del 14 giu. 1999 (RS 172.216.1).
 
 Organizzazione del Governo e dell’Amministrazione – O
 
@@ -1166,7 +1174,7 @@ Aviatica militara
 Gruppo operazioni delle Forze aeree
 Untergruppe Operationen der Luftwaffe
 Groupe des opérations des Forces aériennes
-Gruppa d‘operaziuns d’aviatica militara
+Gruppa d’operaziuns d’aviatica militara
 Ufficio federale dell’istruzione delle Forze aeree
 Bundesamt für Ausbildung der Luftwaffe
 Office fédéral de l’instruction des Forces aériennes
@@ -1231,7 +1239,7 @@ Uffizi federal dal persunal
 Cassa federale d’assicurazione
 Eidgenössische Versicherungskasse
 Caisse fédérale d’assurance
-Cassa federala d‘assicuranza
+Cassa federala d’assicuranza
 Amministrazione federale delle contribuzioni
 Eidgenössische Steuerverwaltung
 Administration fédérale des contributions
