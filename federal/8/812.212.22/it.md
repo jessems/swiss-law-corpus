@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020101-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 dell’Istituto svizzero per gli agenti terapeutici
 concernente i requisiti per l’omologazione di medicamenti
 (Ordinanza per l’omologazione di medicamenti, OOMed)
-del 9 novembre 2001 (Stato 28 dicembre 2001)
+del 9 novembre 2001 (Stato 6 agosto 2002)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visti gli articoli 11 capoverso 3, 17 capoverso 2, 60 e 82 capoverso 2 della legge del
@@ -66,8 +66,7 @@ Documentazione per gli esami analitici, chimici e farmaceutici
 
 1 La documentazione concernente gli esami analitici, chimici e farmaceutici deve
 
-provare che le procedure di esame corrispondono all’attuale stato della scienza e
-sono convalidate. In particolare essa deve contenere dati e documenti su:
+provare che le procedure di esame corrispondono all’attuale stato della scienza e sono convalidate. In particolare essa deve contenere dati e documenti su:
 a.
 
 la composizione qualitativa e quantitativa di tutti i costituenti;
@@ -461,8 +460,7 @@ Informazione sui medicamenti per uso veterinario
 ciata un’informazione sul medicamento in forma di foglietto illustrativo. L’informazione deve soddisfare i requisiti di cui all’allegato 6.
 2 L’Istituto può rinunciare a esigere il foglietto illustrativo se tutti i dati conforme-
 
-mente alla presente ordinanza figurano sul contenitore (p. es. barattolo, bottiglia,
-tubetto) destinato alla dispensazione ai detentori di animali.
+mente alla presente ordinanza figurano sul contenitore (p. es. barattolo, bottiglia, tubetto) destinato alla dispensazione ai detentori di animali.
 Art. 16
 
 Eccezioni
@@ -541,7 +539,7 @@ estera.
 
 nologici per uso umano smerciato in Svizzera.
 
-Sezione 6: Disposizioni finali
+Sezione 6: Disposizioni transitorie e finali4
 Art. 23
 
 Ispezioni
@@ -550,7 +548,75 @@ Ispezioni
 
 ritiene necessario.
 2 L’esecuzione di ispezioni all’estero e le competenze degli ispettori sono rette dagli
-articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del 17 ottobre 20014 sull’autorizzazione dei medicamenti.
+articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del 17 ottobre 20015 sull’autorizzazione dei medicamenti.
+
+Art. 23a6
+
+Disposizione transitoria
+
+1 Durante il periodo di transizione di cui all’articolo 95 capoverso 1 della LATer,
+
+chiunque chieda la prima omologazione per un medicamento registrato dall’Ufficio
+intercantonale di controllo dei medicamenti o dall’Ufficio federale della sanità pubblica, deve presentare, prima della scadenza della registrazione, oltre ai dati e alle
+prove richiesti per una proroga secondo l’articolo 9 capoverso 2 dell’ordinanza del
+17 ottobre 20017 sui medicamenti, anche i dati e le prove richiesti dai nuovi requisiti
+introdotti dalla LATer e dalle relative disposizioni d’esecuzione.
+2 Per i medicamenti per uso umano, l’Istituto riscuote i seguenti emolumenti:
+
+4
+5
+6
+7
+
+8
+
+a.
+
+500 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2 dell’ordinanza del 17 ottobre 2001 sui medicamenti;
+
+b.
+
+200 franchi per l’esame degli elementi d’imballaggio;
+
+c.
+
+300 franchi per l’esame dell’informazione ai pazienti;
+Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
+RS 812.212.1
+Introdotto dal n. I dell'O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
+RS 812.212.21
+
+Ordinanza per l’omologazione di medicamenti
+
+812.212.22
+
+d.
+
+500 franchi per l’esame dell’informazione professionale sui medicamenti
+generici;
+
+e.
+
+800 franchi per l’esame dell’informazione professionale sui preparati originali.
+
+3 Per i medicamenti per uso animale, l’Istituto riscuote i seguenti emolumenti:
+
+a.
+
+250 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2 dell’ordinanza del 17 ottobre 2001 sui medicamenti;
+
+b.
+
+100 franchi per l’esame degli elementi d’imballaggio;
+
+c.
+
+250 franchi per l’esame dell’informazione professionale sui medicamenti
+generici rika;
+
+d.
+
+400 franchi per l’esame dell’informazione professionale sui preparati originali.
 
 Art. 24
 
@@ -558,15 +624,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-4
-
-8
-
-RS 812.212.1
-
-Ordinanza per l’omologazione di medicamenti
+9
 
 812.212.22
+
+Sostanze terapeutiche
 
 Allegato 1
 (art. 12 cpv. 1)
@@ -577,8 +639,8 @@ Dati e testi apposti su contenitori e confezioni
 Requisiti generali
 
 1 Sul contenitore destinato alla dispensazione (barattolo, bottiglia, ampolla, iniettore,
-
 tubetto di pomata, tubetti per pastiglie, blister sfilabili, blister a pressione ecc.) devono figurare:
+
 a.
 
 la designazione, se necessario indicando la posologia; la quantità del contenuto della singola confezione; in caso di medicamenti per uso veterinario gli
@@ -616,7 +678,6 @@ l’indicazione dell’omologazione.
 alle lettere b, c, e, f e g nel caso in cui per motivi tecnici la menzione di tutti i dati
 non sia possibile (p. es. su piccole ampolle).
 3 Se esiste una confezione esterna (p. es. una scatola pieghevole) essa deve recare,
-
 indipendentemente dal tipo di recipiente, tutti i dati di cui al capoverso 1. In questi
 casi si può rinunciare a menzionare l’indicazione di omologazione sul contenitore.
 
@@ -630,14 +691,13 @@ dell’omologazione:», «distribuito da:», «distribuzione:».
 2 Se la ditta fabbricante corrisponde al titolare dell’omologazione, si può rinunciare
 all’indicazione supplementare «fabbricazione» o «distribuzione».
 3 Nel caso in cui per motivi tecnici non sia possibile apporre i dati completi sui
-
 contenitori destinati alla dispensazione agli utilizzatori, occorre prevedere una con-
 
-9
+10
+
+Ordinanza per l’omologazione di medicamenti
 
 812.212.22
-
-Sostanze terapeutiche
 
 fezione esterna (p. es. una scatola pieghevole) recante tutti i dati conformemente al
 numero 1 capoverso 1.
@@ -658,13 +718,15 @@ Caratterizzazione della categoria di dispensazione
 
 1 La categoria di dispensazione decisa dall’Istituto deve figurare sulla confezione
 esterna o, in sua assenza, sul contenitore.
-2 La caratterizzazione della categoria di dispensazione deve figurare su ogni confezione separata.
+2 La caratterizzazione della categoria di dispensazione deve figurare su ogni confe-
 
-10
+zione separata.
+
+11
 
 812.212.22
 
-Ordinanza per l’omologazione di medicamenti
+Sostanze terapeutiche
 
 Allegato 2
 (art. 12 cpv. 2)
@@ -734,6 +796,8 @@ indicazioni relative alla posologia: in ml.
 
 2 Preparati confezionati in boccette a contagocce o in boccette con pipetta graduata:
 
+12
+
 a.
 
 tenore in alcol: limitato di volta in volta al minimo galenicamente necessario;
@@ -746,11 +810,9 @@ c.
 
 forma della bottiglia: boccetta a contagocce o boccetta con pipetta graduata;
 
-11
+Ordinanza per l’omologazione di medicamenti
 
 812.212.22
-
-Sostanze terapeutiche
 
 d.
 
@@ -798,10 +860,9 @@ e il numero 23 (indicazione di preparati analcolici).
 Avvertenza
 
 Sono inoltre da riportare le seguenti avvertenze:
-1 In caso di preparati la cui dose singola massima conformemente alla posologia raccomandata contiene tra 0,5 e 3,0 g di etanolo:
+1 In caso di preparati la cui dose singola massima conformemente alla posologia rac-
 
-12
-
+comandata contiene tra 0,5 e 3,0 g di etanolo:
 a.
 
 sulla confezione esterna e sul contenitore: «Osservare il foglietto illustrativo»;
@@ -817,19 +878,19 @@ c.
 se non c’è un foglietto illustrativo, l’avvertenza conformemente alla lettera b
 deve figurare sul contenitore;
 
-Ordinanza per l’omologazione di medicamenti
+13
+
+812.212.22
 
 d.
 
-812.212.22
+Sostanze terapeutiche
 
 laddove esiste anche un’informazione professionale sul medicamento, nella
 rubrica «Altre indicazioni» va indicata la quantità di alcol in g assunta per
 ogni dose.
 
-2 In caso di preparati la cui dose singola massima in base alla posologia raccoman-
-
-data contiene più di 3,0 g di etanolo:
+2 In caso di preparati la cui dose singola massima in base alla posologia raccomandata contiene più di 3,0 g di etanolo:
 
 23
 
@@ -878,11 +939,11 @@ sul medicamento
 Nel caso dei parenterali, nell’informazione specializzata sul medicamento, nella rubrica «Altre raccomandazioni», va indicata la quantità di alcol in g applicata per
 ogni dose.
 
-13
+14
 
 812.212.22
 
-Sostanze terapeutiche
+Ordinanza per l’omologazione di medicamenti
 
 Allegato 3
 (art. 12 cpv. 3)
@@ -984,8 +1045,6 @@ della sapidità
 
 –
 
-14
-
 qualitativo
 tutti 2)
 qualitativo
@@ -996,11 +1055,11 @@ per tutti
 
 concerne
 
-tutti 1)
-
 tipo
 
 qualitativo
+
+tutti 1)
 
 qualitativo
 n. 21
@@ -1012,13 +1071,15 @@ altri:
 per tutti
 «Aromi»
 
-812.212.22
+15
 
-Ordinanza per l’omologazione di medicamenti
+812.212.22
 
 Gruppi
 di sostanze
 ausiliarie
+
+Sostanze terapeutiche
 
 Designazione
 della
@@ -1054,8 +1115,6 @@ n. 23
 
 qualita- –
 tivo
-
-concerne
 
 tipo
 
@@ -1137,11 +1196,15 @@ E 160b
 
 – bissina, norbissina
 
-15
+16
 
-812.212.22
+concerne
+
+Ordinanza per l’omologazione di medicamenti
 
 22
+
+812.212.22
 
 Aromi, edulcoranti e esaltatori della sapidità
 –
@@ -1177,10 +1240,6 @@ saccarina
 vanillina.
 
 23
-
-16
-
-Sostanze terapeutiche
 
 (per gli acidi e tutti i sali)
 
@@ -1262,9 +1321,11 @@ Macrogolum 900
 
 Propylenglycolum
 
-Ordinanza per l’omologazione di medicamenti
+17
 
 812.212.22
+
+Sostanze terapeutiche
 
 Allegato 4
 (art. 13)
@@ -1281,9 +1342,7 @@ in tedesco o in francese. Lasciare libero il margine destro per le referenze.
 2 Le richieste di cambiamento devono essere pertinentemente caratterizzate e prov-
 
 viste di referenze.
-3 Per medicamenti che presentano diverse forme galeniche possono essere redatti
-
-testi unici, purché sia garantita la chiarezza dell’informazione.
+3 Per medicamenti che presentano diverse forme galeniche possono essere redatti testi unici, purché sia garantita la chiarezza dell’informazione.
 4 Se, in applicazione dell’articolo 14 capoverso 2, al posto dell’informazione a de-
 
 stinazione dei pazienti è allegata un’informazione professionale, essa deve essere
@@ -1329,11 +1388,11 @@ Posologia / impiego
 
 Controindicazioni (controindicazioni assolute)
 
-17
+18
+
+Ordinanza per l’omologazione di medicamenti
 
 812.212.22
-
-Sostanze terapeutiche
 
 Successione
 
@@ -1408,11 +1467,11 @@ Titolare dell’omologazione (facoltativo per il produttore)
 
 Stato dell’informazione
 
-18
-
-Ordinanza per l’omologazione di medicamenti
+19
 
 812.212.22
+
+Sostanze terapeutiche
 
 Allegato 5.1
 (art. 14)
@@ -1427,9 +1486,7 @@ Raccomandazioni generali
 in una delle tre lingue ufficiali.
 2 Gli originali dell’informazione destinata ai pazienti devono essere presentati
 all’Istituto nelle tre lingue ufficiali. I caratteri non devono essere inferiori a 8 punti.
-3 Per medicamenti che presentano diverse forme galeniche possono essere redatti
-
-testi unici, purché sia garantita la chiarezza dell’informazione per il paziente.
+3 Per medicamenti che presentano diverse forme galeniche possono essere redatti testi unici, purché sia garantita la chiarezza dell’informazione per il paziente.
 
 2
 
@@ -1461,13 +1518,13 @@ foglietto illustrativo per poterlo rileggere all’occorrenza.»
 
 2.
 
+20
+
 … (Nome del preparato)
 
-19
+Ordinanza per l’omologazione di medicamenti
 
 812.212.22
-
-Sostanze terapeutiche
 
 Successione
 
@@ -1516,8 +1573,6 @@ cui:
 
 7.
 
-20
-
 «Si può somministrare / impiegare il ... durante la gravidanza o
 l’allattamento?»
 – Se è il caso:
@@ -1525,7 +1580,11 @@ l’allattamento?»
 dovrebbe rinunciare nella misura del possibile ad assumere medicamenti durante la gravidanza e il periodo d’allattamento o chiedere
 consiglio al proprio medico o farmacista.»
 
-Ordinanza per l’omologazione di medicamenti
+21
+
+812.212.22
+
+Sostanze terapeutiche
 
 Successione
 
@@ -1534,9 +1593,6 @@ Titolo/testo fisso
 8.
 
 «Come usare il ...?»
-
-812.212.22
-
 Per quanto concerne i medicamenti soggetti all’obbligo di prescrizione:
 «Non modifichi di propria iniziativa la posologia prescritta. Se ritiene
 che l’azione del medicamento sia troppo debole o troppo forte ne parli al
@@ -1546,6 +1602,7 @@ Per quanto concerne i medicamenti non soggetti all’obbligo di prescrizione:
 dal medico. Se ritiene che l’azione del medicamento sia troppo debole
 o troppo forte ne parli al suo medico, al suo farmacista o al suo droghiere*.»
 * Solo per preparati della categoria di vendita D
+
 9.
 
 «Quali effetti collaterali può avere il ...?»
@@ -1555,8 +1612,7 @@ suo medico o il suo farmacista.»
 – Se non si conoscono effetti collaterali, adottare la seguente formulazione:
 «Per quanto concerne ... non sono stati osservati effetti collaterali.»
 – Per i medicamenti contenenti una sostanza colorante azoica:
-«Può provocare reazioni di ipersensibilità della pelle e del sistema
-respiratorio, in particolare nei pazienti affetti da asma, orticaria (orticaria cronica) ipersensibilità agli acidi acetilsalicici e ad altri antireumatici o analgesici.» Questa raccomandazione può essere tralasciata,
+«Può provocare reazioni di ipersensibilità della pelle e del sistema respiratorio, in particolare nei pazienti affetti da asma, orticaria (orticaria cronica) ipersensibilità agli acidi acetilsalicici e ad altri antireumatici o analgesici.» Questa raccomandazione può essere tralasciata,
 di regola, in caso di rimedi contro malattie cutanee.
 
 10.
@@ -1569,18 +1625,18 @@ fino a ...».
 * Solo per preparati della categoria di vendita D
 1
 
+22
+
 Questa indicazione non è necessaria per preparati recanti solo un’informazione
 destinata ai pazienti.
 
-21
-
-812.212.22
+Ordinanza per l’omologazione di medicamenti
 
 Successione
 
 11.
 
-Sostanze terapeutiche
+812.212.22
 
 Titolo/testo fisso
 
@@ -1614,11 +1670,11 @@ numero E).
 «Questo foglietto illustrativo è stato controllato l’ultima volta nel ...
 (mese / anno) dall’autorità competente in materia di medicamenti.»
 
-22
-
-Ordinanza per l’omologazione di medicamenti
+23
 
 812.212.22
+
+Sostanze terapeutiche
 
 Allegato 5.2
 (art. 14)
@@ -1633,9 +1689,7 @@ Raccomandazioni generali
 in una delle tre lingue ufficiali.
 2 Gli originali dell’informazione destinata ai pazienti devono essere presentati
 all’Istituto nelle tre lingue ufficiali. I caratteri non devono essere inferiori a 8 punti.
-3 Per medicamenti che presentano diverse forme galeniche possono essere redatti
-
-testi unici, purché sia garantita la chiarezza dell’informazione per il paziente.
+3 Per medicamenti che presentano diverse forme galeniche possono essere redatti testi unici, purché sia garantita la chiarezza dell’informazione per il paziente.
 
 2
 
@@ -1670,11 +1724,9 @@ Conservi il foglietto illustrativo per poterlo rileggere all’occorrenza.»
 oppure
 «Medicamento basato sulla conoscenza antroposofica»
 
-23
+24
 
-812.212.22
-
-Sostanze terapeutiche
+Ordinanza per l’omologazione di medicamenti
 
 Successione
 
@@ -1683,6 +1735,9 @@ Titolo/testo fisso
 3.
 
 «Che cos’è ... e quando lo si usa?»
+
+812.212.22
+
 Per medicamenti soggetti all’obbligo di prescrizione:
 – «Secondo la concezione che sta alla base dei medicamenti omeopatici
 ... può essere usato, su prescrizione del suo medico in caso di ... .»
@@ -1694,7 +1749,6 @@ Per medicamenti non soggetti all’obbligo di prescrizione:
 ... può essere usato in caso di ... .»
 – «Secondo la concezione antroposofica dell’uomo e della natura ...
 può essere usato per/in caso/al fine di ... .»
-
 4.
 
 «Di che cosa occorre inoltre tener conto durante il trattamento?»
@@ -1703,8 +1757,7 @@ medico o al suo farmacista se simultaneamente può assumere ... .»
 
 5/6.
 
-«Quando non si può usare il ... e quando la sua somministrazione
-richiede prudenza?»
+«Quando non si può usare il ... e quando la sua somministrazione richiede prudenza?»
 – Se si conoscono controindicazioni o precauzioni:
 «... non può essere usato in caso di ... .»
 – In caso di medicamenti omeopatici o antroposofici contenenti alcol:
@@ -1718,11 +1771,11 @@ raccomandazioni di cui all’allegato 2 numeri 22 e 23.
 (anche acquistati di propria iniziativa).»
 * Solo per preparati della categoria di vendita D
 
-24
-
-Ordinanza per l’omologazione di medicamenti
+25
 
 812.212.22
+
+Sostanze terapeutiche
 
 Successione
 
@@ -1769,15 +1822,15 @@ informi il suo medico, il suo farmacista (o il suo droghiere*).
 «EXP»* sulla confezione.» Questa raccomandazione può essere tralasciata se sul contenitore è stampata l’indicazione «utilizzabile fino
 a ... .»
 
-25
+26
 
-812.212.22
+Ordinanza per l’omologazione di medicamenti
 
 Successione
 
 11.
 
-Sostanze terapeutiche
+812.212.22
 
 Titolo/testo fisso
 
@@ -1814,11 +1867,11 @@ comprensibili, incluso il numero E)
 «Questo foglietto illustrativo è stato controllato l’ultima volta nel ...
 (mese / anno) dall’autorità competente in materia di medicamenti.»
 
-26
-
-Ordinanza per l’omologazione di medicamenti
+27
 
 812.212.22
+
+Sostanze terapeutiche
 
 Allegato 5.3
 (art. 14)
@@ -1832,9 +1885,7 @@ Raccomandazioni generali
 1 I progetti dei testi devono essere redatti con interlinea di 1,5 e presentati all’Istituto
 in una delle tre lingue ufficiali.
 2 Gli originali dell’informazione destinata ai pazienti devono essere presentati all’Istituto nelle tre lingue ufficiali. I caratteri non devono essere inferiori a 8 punti.
-3 Per medicamenti che presentano diverse forme galeniche possono essere redatti
-
-testi unici, purché sia garantita la chiarezza dell’informazione per il paziente.
+3 Per medicamenti che presentano diverse forme galeniche possono essere redatti testi unici, purché sia garantita la chiarezza dell’informazione per il paziente.
 
 2
 
@@ -1868,13 +1919,13 @@ Questo medicamento le è stato prescritto personalmente e quindi non
 deve essere consegnato ad altre persone, anche se i sintomi sono gli
 stessi. Questo medicamento potrebbe nuocere alla loro salute.»
 
-27
+28
 
-812.212.22
+Ordinanza per l’omologazione di medicamenti
 
 Successione
 
-Sostanze terapeutiche
+812.212.22
 
 Titolo/testo fisso
 
@@ -1910,8 +1961,7 @@ piante o del preparato possono essere menzionate come segue:
 
 5./6.
 
-«Quando non si può usare il ... e quando la sua somministrazione
-richiede prudenza?»
+«Quando non si può usare il ... e quando la sua somministrazione richiede prudenza?»
 – Se non esistono controindicazioni o precauzioni:
 «Finora non sono conosciute limitazioni d’uso. Non sono necessarie
 precauzioni particolari, a condizione che il preparato sia usato correttamente.
@@ -1923,11 +1973,11 @@ esterno) altri medicamenti (anche se acquistati di propria iniziativa).»
 * Solo per preparati della categoria di vendita D
 Per quanto concerne medicamenti fitoterapeutici contenenti alcol: raccomandazioni secondo l’allegato 2 numeri 22 e 23.
 
-28
-
-Ordinanza per l’omologazione di medicamenti
+29
 
 812.212.22
+
+Sostanze terapeutiche
 
 Successione
 
@@ -1968,23 +2018,22 @@ corretto di ... .»
 – «Il medicamento non dev’essere utilizzato oltre la data indicata con
 «EXP»* sulla confezione.» Questa raccomandazione può essere tralasciata se sul contenitore è stampata l’indicazione «utilizzabile fino al
 ... .»
-– «Il medico, il farmacista [o il droghiere*], che sono in possesso di
-documentazione professionale dettagliata, possono darle ulteriori informazioni.»1
+– «Il medico, il farmacista [o il droghiere*], che sono in possesso di documentazione professionale dettagliata, possono darle ulteriori informazioni.»1
 * Solo per preparati della categoria di vendita D
 1
+
+30
 
 Questa indicazione non è necessaria per preparati recanti solo un’informazione
 destinata ai pazienti.
 
-29
-
-812.212.22
+Ordinanza per l’omologazione di medicamenti
 
 Successione
 
 11.
 
-Sostanze terapeutiche
+812.212.22
 
 Titolo/testo fisso
 
@@ -2019,11 +2068,11 @@ generalmente comprensibili, incluso il numero E)
 «Questo foglietto illustrativo è stato controllato l’ultima volta nel ...
 (mese / anno) dall’autorità competente in materia di medicamenti.»
 
-30
-
-Ordinanza per l’omologazione di medicamenti
+31
 
 812.212.22
+
+Sostanze terapeutiche
 
 Allegato 6
 (art. 15)
@@ -2092,11 +2141,9 @@ Farmacocinetica
 
 Indicazioni
 
-31
+32
 
-812.212.22
-
-Sostanze terapeutiche
+Ordinanza per l’omologazione di medicamenti
 
 Successione
 
@@ -2109,10 +2156,12 @@ Posologia / uso
 8.
 
 Limitazioni d’uso
+
+812.212.22
+
 Suddivisione in:
 a. controindicazioni
 b. misure precauzionali
-
 9.
 
 Effetti indesiderati
@@ -2145,4 +2194,10 @@ Titolare dell’omologazione (fabbricante: facoltativo)
 
 Stato dell’informazione
 
-32
+33
+
+812.212.22
+
+34
+
+Sostanze terapeutiche
