@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2000-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000509/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000509-it-pdf-a.pdf"
+version: "2000-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 15 febbraio 2000 (Stato 25 luglio 2000)
+del 15 febbraio 2000 (Stato 26 settembre 2000)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia dei
@@ -76,7 +76,7 @@ Bolivia
 Bosnia-Erzegovina
 Botswana
 Brasile
-Brunei1
+Bruneia
 Bulgaria
 Burkina Faso
 Burundi
@@ -135,7 +135,7 @@ KM
 
 7
 7
-6
+5
 7
 7
 6
@@ -152,7 +152,7 @@ KM
 4
 1
 5
-6
+7
 4
 6
 7
@@ -179,8 +179,8 @@ KM
 
 2
 
-Aggiornato giusta il n. I dell’O del DFE del 5 lug. 2000, in vigore dal 9 mag. 2000
-(RU 2000 1887).
+Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887) e del
+30 ago. 2000, in vigore dal 20 lug. 2000 (RU 2000 2313).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi
 stabilite in relazione alla garanzia dei rischi delle esportazioni
@@ -307,7 +307,7 @@ IQ
 7
 7
 1
-5
+6
 5
 1
 7
@@ -357,7 +357,7 @@ Kirghizistan
 Kiribati
 Kuwait
 Laos
-Lesotho1
+Lesothoa
 Lettonia
 Libano
 Liberia
@@ -368,7 +368,7 @@ Macao
 Macedonia
 Madagascar
 Malawi
-Malaysia1
+Malaysiaa
 Mali
 Malta
 Marocco
@@ -534,7 +534,7 @@ Swaziland
 Tagikistan
 Taiwan
 Tanzania
-Thailandia1
+Thailandiaa
 Togo
 Trinidad e Tobago
 Tunisia
@@ -658,7 +658,7 @@ Venezuela
 Vietnam
 Yemen
 Zambia
-Zimbabwe1
+Zimbabwea
 
 TV
 UA
@@ -686,7 +686,7 @@ ZW
 7
 7
 
-1
+a
 
 6
 
