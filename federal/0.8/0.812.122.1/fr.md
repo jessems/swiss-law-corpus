@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2000-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20000331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20000331-fr-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20010901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20010901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 31 octobre 2000)
+(Etat le 2 avril 2002)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -395,7 +395,7 @@ dans le cadre de la présente Convention;
 
 f)
 
-adresser au Comité des Ministres des recommandations relatives à l'invitation d’Etats non membres du Conseil de l’Europe à adhérer à la présente
+adresser au Comité des Ministres des recommandations relatives à l’invitation d’Etats non membres du Conseil de l’Europe à adhérer à la présente
 Convention;
 
 g)
@@ -581,9 +581,9 @@ de dopage et de méthodes de dopages interdites
 
 7
 
-Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
-obtenue auprès de l'Office fédéral du sport, 2532 Macolin (voir RO 1999 2857,
-2000 2584)
+Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
+recueil. Elles peuvent être obtenues auprès de l’Office fédéral du sport, 2532 Macolin
+(voir RO 1999 2857, 2000 2584, 2002 473)
 
 11
 
@@ -591,102 +591,96 @@ obtenue auprès de l'Office fédéral du sport, 2532 Macolin (voir RO 1999 2857,
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application de la convention le 1er juillet 2000
+Champ d’application de la convention le 22 novembre 2001
 Etats parties
 
 Ratification
-Adhésions (A)
-Signature sans
-réserve
+Adhésion (A)
+Signature sans réserve
 de ratification (Si)
 
 Allemagne
-Autriche
-Australie
-Bosnie-Herzégovine
-Bulgarie
-Canada
-Chypre
-Croatie
-Danemark*
-Espagne
-Estonie
-Finlande
-France*
-Grande-Bretagne
-Ile de Man
-Grèce
-Hongrie
-Islande
-Italie
-Lettonie
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Norvège
-Pays-Bas*
-Pologne
-Portugal
-Roumanie
-Russie
-Saint-Marin
-Slovaquie
-Slovénie
-Suède
-Suisse
-République tchèque
-Turquie
-
 28 avril
-10 juillet
+Australie
 5 octobre
+Autriche
+10 juillet
+Bosnie et Herzégovine
 29 décembre
+Bulgarie
 1er juin
+Canada
 6 mars
+Chypre
 2 février
+Croatie
 27 janvier
 16 novembre
+Danemark*
+Espagne
 20 mai
+Estonie
 20 novembre
+Finlande
 26 avril
+France
 21 janvier
-16 novembre
-1er octobre
+Départements européens,
+départements d'outre-mer,
+territoires d'outre-mer
+21 janvier
+Grèce
 6 mars
+Hongrie
 29 janvier
+Islande
 25 mars
+Italie
 12 février
+Lettonie
 23 janvier
+Liechtenstein
 22 mai
+Lituanie
 17 mai
+Luxembourg
 21 juin
+Macédoine
 30 mars
+Norvège
 16 novembre
 11 avril
+Pays-Bas*
+Pologne
 7 septembre
+Portugal
 17 mars
+Roumanie
 7 décembre
+Royaume-Uni
+16 novembre
+Ile de Man
+1er octobre
+Russie
 12 février
+Saint-Marin
 31 janvier
+Slovaquie
 6 mai
+Slovénie
 2 juillet
+Suède
 29 juin
+Suisse
 5 novembre
-28 avril
-22 novembre
-
-*
 
 12
-
-Déclarations, voir ci-après
 
 Entrée en vigueur
 
 1994
-1991
 1994 A
+1991
 1994 A
 1992
 1996 Si
@@ -697,8 +691,36 @@ Entrée en vigueur
 1997
 1990
 1991
-1989 Si
+
+1er juin
+1er décembre
+1er septembre
+1er février
+1er août
+1er mai
+1er avril
+1er mars
+1er mars
+1er juillet
+1er janvier
+1er juin
+1er mars
+
+1994
+1994
+1991
+1995
+1992
+1996
+1994
 1993
+1990
+1992
+1998
+1990
+1991
+
+1991
 1996
 1990 Si
 1991 Si
@@ -713,30 +735,16 @@ Entrée en vigueur
 1990
 1994
 1998
+1989 Si
+1993
 1991 A
 1990
 1993 Si
 1992 A
 1990
 1992
-1995 Si
-1993
 
-1er juin
-1er septembre
-1er décembre
-1er février
-1er août
-1er mai
-1er avril
 1er mars
-1er mars
-1er juillet
-1er janvier
-1er juin
-1er mars
-1er mars
-1er décembre
 1er mai
 1er mars
 1er mai
@@ -751,30 +759,16 @@ Entrée en vigueur
 1er novembre
 1er mai
 1er février
+1er mars
+1er décembre
 1er avril
 1er mars
 1er juillet
 1er septembre
 1er août
 1er janvier
-1er juin
-1er janvier
 
-1994
 1991
-1994
-1995
-1992
-1996
-1994
-1993
-1990
-1992
-1998
-1990
-1991
-1990
-1993
 1996
 1990
 1991
@@ -789,24 +783,55 @@ Entrée en vigueur
 1990
 1994
 1999
+1990
+1993
 1991
 1990
 1993
 1992
 1990
 1993
-1995
-1994
+
+0.812.122.1
 
 Dopage - conv.
 
-0.812.122.1
+Etats parties
+
+Ratification
+Adhésion (A)
+Signature sans réserve
+de ratification (Si)
+
+République tchèque
+Turquie
+Yougoslavie
+
+28 avril
+22 novembre
+28 février
+
+*
+
+Entrée en vigueur
+
+1995 Si
+1993
+2001 A
+
+1er juin
+1er janvier
+1er avril
+
+1995
+1994
+2001
+
+Déclarations, voir ci-après.
 
 Déclarations
 Danemark
 La convention ne s’applique pas au Grœnland, ni aux Iles Féroé.
-France
-La convention s’applique aux départements européens et d’outre-mer de la République française.
 Pays-Bas
 La convention est applicable au Royaume en Europe.
 

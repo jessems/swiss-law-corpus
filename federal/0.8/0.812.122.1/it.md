@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2000-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20000331/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20000331-it-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20010901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,12 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 31 ottobre 2000)
+(Stato 2 aprile 2002)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
 considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
-tra i suoi membri al fine di salvaguardare e promuovere gli ideali e i principi che
-costituiscono il loro patrimonio comune e di favorire il loro progresso economico e
-sociale;
+tra i suoi membri al fine di salvaguardare e promuovere gli ideali e i principi che costituiscono il loro patrimonio comune e di favorire il loro progresso economico e sociale;
 consapevoli dell’importanza del ruolo dello sport nella tutela della salute, nell’educazione morale e fisica e nel promovimento della mutua comprensione internazionale;
 preoccupati dall’impiego viepiù diffuso di prodotti e di metodi di doping tra gli
 sportivi in ogni tipo di sport e dalle sue conseguenze per la salute degli sportivi e per
@@ -43,7 +41,8 @@ particolare, nel garantire un corretto e leale svolgimento delle manifestazioni 
 riconoscendo che detti poteri e organizzazioni devono collaborare a tutti i livelli;
 ricordando le risoluzioni sul doping adottate dalla Conferenza dei ministri europei
 responsabili dello sport ed in particolare la Risoluzione n. 1 adottata alla 6a Conferenza a Reykjavik nel 1989;
-ricordando che il Comitato dei ministri del Consiglio d’Europa ha già adottato la Risoluzione (67) 12 sul doping degli atleti, la raccomandazione n. R (79) 8 concernente il doping nello sport, la raccomandazione n. R (84) 19 relativa alla Carta euRU 1993 1238; FF 1992 II 1137
+ricordando che il Comitato dei ministri del Consiglio d’Europa ha già adottato la Risoluzione (67) 12 sul doping degli atleti, la raccomandazione n. R (79) 8 concernente il doping nello sport, la raccomandazione n. R (84) 19 relativa alla Carta
+RU 1993 1238; FF 1992 II 1137
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 2
@@ -57,7 +56,7 @@ RS 0.440.1
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-ropea contro il doping nello sport e la raccomandazione n. R (88) 12 concernente
+europea contro il doping nello sport e la raccomandazione n. R (88) 12 concernente
 l’istituzione di controlli antidoping senza preavviso al di fuori delle competizioni;
 ricordando la Raccomandazione n. 5 sul doping adottata dalla 2a Conferenza internazionale dei ministri e alti funzionari responsabili dell’educazione fisica e dello
 sport, organizzata dall’UNESCO a Mosca (1988);
@@ -310,8 +309,7 @@ Comunicazione d’informazioni
 
 Ogni Parte trasmette al Segretario Generale del Consiglio d’Europa, in una delle
 lingue ufficiali del Consiglio d’Europa, tutte le informazioni pertinenti relative alle
-misure legislative o di altra natura che avrà preso nell’intento di conformarsi alle
-disposizioni della presente Convenzione.
+misure legislative o di altra natura che avrà preso nell’intento di conformarsi alle disposizioni della presente Convenzione.
 Art. 10
 
 Gruppo permanente di vigilanza
@@ -547,7 +545,8 @@ e di metodi vietati
 8
 
 Non pubblicato nella RU, questo allegato non figura nella presente Raccolta. Può essere
-chiesto all'Ufficio federale dello sport, 2532 Macolin (vedi RU 1999 2857, 2000 2584).
+chiesto all’Ufficio federale dello sport, 2532 Macolin (vedi RU 1999 2857, 2000 2584,
+2002 473).
 
 11
 
@@ -555,16 +554,17 @@ chiesto all'Ufficio federale dello sport, 2532 Macolin (vedi RU 1999 2857, 2000 
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo di applicazione della convenzione il 1° luglio 2000
+Campo di applicazione della convenzione il 22 novembre 2001
 Stati partecipanti
 
 Ratifica
-Firma senza riserva
-di ratifica (F)
+Adesione (A)
+Firmato senza riserva di
+ratificazione (F)
 
 Australia
 Austria
-Bosnia-Erzegovina
+Bosnia e Erzegovina
 Bulgaria
 Canada
 Cipro
@@ -572,23 +572,27 @@ Croazia
 Danimarca*
 Estonia
 Finlandia
-Francia*
+Francia
+Dipartimenti europei e
+d’oltremare e territori
+d’oltremare
 Germania
-Gran Bretagna
-mIsola di Man
 Grecia
 Islanda
 Italia
-Macedonia
+Jugoslavia
 Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Norvegia
-Paesi Bassi *
+Paesi Bassi*
 Polonia
 Portogallo
-Repubblica ceca
+Regno Unito
+Isola di Man
+Repubblica Ceca
 Romania
 Russia
 San Marino
@@ -600,49 +604,17 @@ Svizzera
 Turchia
 Ungheria
 
-n5.ottobre
+5 ottobre
 10 luglio
-29.dicembre
-1 giugno
+29 dicembre
+1° giugno
 6 marzo
-n2.febbraio
+2 febbraio
 27 gennaio
 16 novembre
 20 novembre
 26 aprile
 21 gennaio
-28.aprile
-16 novembre
-1°.ottobre
-6 marzo
-25 marzo
-12 febbraio
-30.marzo
-23 gennaio
-22 maggio
-17 maggio
-21 giugno
-16 novembre
-11.aprile
-7 settembre
-17.marzo
-28.aprile
-7 dicembre
-12 febbraio
-31 gennaio
-6.maggio
-2 luglio
-20 maggio
-29 giugno
-5 novembre
-22.novembre
-29 gennaio
-
-* Con le dichiarazioni qui appresso.
-
-12
-
-Entrata in vigore
 
 1994 A
 1991
@@ -655,21 +627,77 @@ Entrata in vigore
 1997
 1990
 1991
+
+1° dicembre
+1° settembre
+1° febbraio
+1° agosto
+1° maggio
+1° aprile
+1° marzo
+1° marzo
+1° gennaio
+1° giugno
+1° marzo
+
 1994
-1989 F
+1991
+1995
+1992
+1996
+1994
 1993
+1990
+1998
+1990
+1991
+
+21 gennaio
+28 aprile
+6 marzo
+25 marzo
+12 febbraio
+28 febbraio
+23 gennaio
+22 maggio
+17 maggio
+21 giugno
+30 marzo
+16 novembre
+11 aprile
+7 settembre
+17 marzo
+16 novembre
+1° ottobre
+28 aprile
+7 dicembre
+12 febbraio
+31 gennaio
+6 maggio
+2 luglio
+20 maggio
+29 giugno
+5 novembre
+22 novembre
+29 gennaio
+
+1991
+1994
 1996
 1991 F
 1996
-1994 A
+2001 A
 1997
 2000
 1996
 1996
+1994 A
 1989 F
 1995
 1990
 1994
+1989 F
+1993
 1995 F
 1998
 1991 A
@@ -682,70 +710,52 @@ Entrata in vigore
 1993
 1990 F
 
-1°.dicembre
-1° settembre
-1°.febbraio
-1° agosto
-1° maggio
-1°.aprile
 1° marzo
-1° marzo
-1° gennaio
 1° giugno
-1° marzo
-1°.giugno
-1° marzo
-1°.dicembre
 1° maggio
 1° maggio
 1° aprile
-1°.maggio
+1° aprile
 1° marzo
 1° luglio
 1° luglio
 1° agosto
+1° maggio
 1° marzo
-1°.giugno
+1° giugno
 1° novembre
-1°.maggio
-1°.giugno
+1° maggio
+1° marzo
+1° dicembre
+1° giugno
 1° febbraio
 1° aprile
 1° marzo
-1°.luglio
+1° luglio
 1° settembre
 1° luglio
 1° agosto
 1° gennaio
-1°.gennaio
+1° gennaio
 1° marzo
 
-1994
-1991
-1995
-1992
-1996
-1994
-1993
-1990
-1998
-1990
 1991
 1994
-1990
-1993
 1996
 1991
 1996
-1994
+2001
 1997
 2000
 1996
 1996
+1994
 1990
 1995
 1990
 1994
+1990
+1993
 1995
 1999
 1991
@@ -758,16 +768,21 @@ Entrata in vigore
 1994
 1990
 
+12
+
+Entrata in vigore
+
 Convenzione contro il doping
 
+*
+
 0.812.122.1
+
+Riserve e dichiarazioni vedi qui appresso
 
 Dichiarazioni
 Danimarca
 La convenzione non si applica alla Groenlandia e alle Isole Feroe.
-Francia
-La convenzione s’applica ai dipartimenti europei e d’oltremare della Repubblica
-francese.
 Paesi Bassi
 La convenzione è applicabile al Regno in Europa.
 
