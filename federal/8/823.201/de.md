@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20040601-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer
 (EntsV)
-vom 21. Mai 2003 (Stand am 3. Juni 2003)
+vom 21. Mai 2003 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat
 gestützt auf die Artikel 2, 4, 6, 7, 9, 14 und 15 des Bundesgesetzes
@@ -29,9 +29,10 @@ Art. 1
 
 Minimale Entlöhnung
 
-Zu den Bestimmungen über die minimale Entlöhnung im Sinne von Artikel 2 Absatz 1 Buchstabe a des Gesetzes gehören Regelungen in Bundesgesetzen, Verordnungen des Bundesrates, allgemeinverbindlich erklärten Gesamtarbeitsverträgen und
-Normalarbeitsverträgen im Sinne von Artikel 360a des Obligationenrechts (OR)2,
-die sich auf folgende Inhalte beziehen:
+Zu den Bestimmungen über die minimale Entlöhnung im Sinne von Artikel 2
+Absatz 1 Buchstabe a des Gesetzes gehören Regelungen in Bundesgesetzen, Verordnungen des Bundesrates, allgemeinverbindlich erklärten Gesamtarbeitsverträgen
+und Normalarbeitsverträgen im Sinne von Artikel 360a des Obligationenrechts
+(OR)2, die sich auf folgende Inhalte beziehen:
 a.
 
 den Mindestlohn, im Verhältnis zur üblichen Arbeitszeit ausgedrückt und
@@ -78,14 +79,14 @@ SR 220
 1
 
 823.201
-
 Art. 2
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
 Arbeits- und Ruhezeit
 
-Zu den Bestimmungen über die Arbeits- und Ruhezeit im Sinne von Artikel 2 Absatz 1 Buchstabe b des Gesetzes gehören Regelungen über:
+Zu den Bestimmungen über die Arbeits- und Ruhezeit im Sinne von Artikel 2
+Absatz 1 Buchstabe b des Gesetzes gehören Regelungen über:
 a.
 
 die ordentliche Dauer der Arbeit und deren Verteilung;
@@ -109,16 +110,17 @@ Arbeiten von geringem Umfang
 1 Als Arbeiten von geringem Umfang im Sinne von Artikel 4 Absatz 1 Buchstabe a
 
 des Gesetzes gelten Arbeiten, die höchstens 15 Arbeitstage pro Kalenderjahr dauern.
-2 Die massgebende Anzahl Arbeitstage ergibt sich aus der Multiplikation der entsandten Arbeitnehmerinnen und Arbeitnehmer mit der Zahl der Tage, während der
-die Dienstleistungserbringung in der Schweiz dauert.
+2 Die massgebende Anzahl Arbeitstage ergibt sich aus der Multiplikation der ent-
 
+sandten Arbeitnehmerinnen und Arbeitnehmer mit der Zahl der Tage, während der
+die Dienstleistungserbringung in der Schweiz dauert.
 Art. 4
 
 Montage und erstmaliger Einbau
 
-1 Als Montage oder erstmaliger Einbau im Sinne von Artikel 4 Absatz 1 Buchstabe
+1 Als Montage oder erstmaliger Einbau im Sinne von Artikel 4 Absatz 1 Buchstabe b
 
-b des Gesetzes gelten Arbeiten, die:
+des Gesetzes gelten Arbeiten, die:
 a.
 
 weniger als acht Tage dauern;
@@ -137,9 +139,10 @@ d.
 von qualifizierten und/oder spezialisierten Arbeitnehmerinnen und Arbeitnehmern des Lieferbetriebs oder einem Subunternehmer des Lieferbetriebs
 durchgeführt werden.
 
-2 Die Montage oder der erstmalige Einbau umfassen auch Garantiearbeiten, die
-durch den Lieferbetrieb oder einen Subunternehmer geleistet werden und das gelieferte Gut betreffen.
+2 Die
 
+Montage oder der erstmalige Einbau umfassen auch Garantiearbeiten, die
+durch den Lieferbetrieb oder einen Subunternehmer geleistet werden und das gelieferte Gut betreffen.
 Art. 5
 
 Bauhaupt- und Baunebengewerbe
@@ -257,7 +260,6 @@ e.
 
 Namen, Vornamen und Adresse einer Kontaktperson in der Schweiz oder im
 Ausland, die vom Arbeitgeber bestimmt werden muss.
-
 3
 
 823.201
@@ -268,9 +270,9 @@ Arbeitsmarkt und Arbeitsbeschaffung
 
 der Europäischen Union oder der EFTA sind, muss die Meldung zusätzlich den
 Aufenthaltsstatus im Entsenderstaat enthalten.
-7 Auf Verlangen des Arbeitgebers hat die Behörde den Eingang der Meldung zu be-
+7 Auf Verlangen des Arbeitgebers hat die Behörde den Eingang der Meldung zu
 
-stätigen. Diese Meldebestätigung ist gebührenpflichtig.
+bestätigen. Diese Meldebestätigung ist gebührenpflichtig.
 8 Artikel 19 der Verordnung vom 23. November 1994 über das Zentrale Ausländer-
 
 register3 ist anwendbar.
@@ -300,7 +302,8 @@ oder einen Teil seiner Verpflichtungen nicht eingehalten hat;
 
 b.
 
-der Arbeitgeber seiner Meldepflicht nach Artikel 6 des Gesetzes nicht unaufgefordert oder nur ungenügend nachgekommen ist;
+der Arbeitgeber seiner Meldepflicht nach Artikel 6 des Gesetzes nicht
+unaufgefordert oder nur ungenügend nachgekommen ist;
 
 c.
 
@@ -325,6 +328,7 @@ Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 823.201
 
 2 Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund für die
+
 Entschädigung auf; im Falle einer kantonalen Allgemeinverbindlicherklärung
 kommt derjenige Kanton dafür auf, der den entsprechenden Beschluss getroffen hat.
 3 Höhe und Modalitäten des Entschädigungsanspruchs werden von der Direktion für
@@ -360,12 +364,13 @@ Sie beurteilen die vorhandenen Unterlagen, Informationen und Statistiken
 
 b.
 
-Sie wirken bei der Feststellung der orts-, berufs- und branchenüblichen
-Löhne mit; dazu gehört das Einholen der nötigen Informationen und Unterlagen beim Bund und Kanton;
+Sie wirken bei der Feststellung der orts-, berufs- und branchenüblichen Löhne mit; dazu gehört das Einholen der nötigen Informationen und Unterlagen
+beim Bund und Kanton;
 
 c.
 
-Sie beobachten den Arbeitsmarkt und stellen Missbräuche im Sinne von Artikel 360a Absatz 1 und 360b Absatz 3 des OR5 sowie von Artikel 1a des
+Sie beobachten den Arbeitsmarkt und stellen Missbräuche im Sinne von
+Artikel 360a Absatz 1 und 360b Absatz 3 des OR5 sowie von Artikel 1a des
 Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen6 fest;
 
 d.
@@ -430,7 +435,9 @@ Zusammenarbeit, Koordination und Ausbildung
 1 Die tripartiten Kommissionen des Bundes und der Kantone sowie die paritätischen
 
 Kommissionen, die durch einen allgemeinverbindlich erklärten Gesamtarbeitsvertrag eingesetzt worden sind, arbeiten zusammen. Insbesondere tauschen sie kostenlos die Informationen und Dokumente aus, die sie für ihre jeweilige Tätigkeit benötigen.
-2 Der Bund fördert diesen Austausch durch geeignete Mittel, namentlich durch Zurverfügungstellen des erforderlichen Materials und durch Schaffung adäquater Austauschstellen.
+2 Der Bund fördert diesen Austausch durch geeignete Mittel, namentlich durch
+Zurverfügungstellen des erforderlichen Materials und durch Schaffung adäquater
+Austauschstellen.
 3 Der Bund übernimmt die Grundausbildung und die Weiterbildung der Mitglieder
 der betroffenen tripartiten und paritätischen Kommissionen.
 4 Bei Bedarf kann die tripartite Kommission des Bundes eine temporäre oder permanente Koordinationsgruppe Bund-Kantone schaffen.
@@ -445,8 +452,8 @@ Tripartite Kommissionen der Kantone
 sondere die Kosten für das Sekretariat. Ferner regelt er die Entschädigung an die
 Sozialpartner.
 2 Wenn mehrere Kantone eine gemeinsame tripartite Kommission eingesetzt haben,
-teilen sie deren Kosten unter sich auf.
 
+teilen sie deren Kosten unter sich auf.
 Art. 15
 
 Tripartite Kommission des Bundes
@@ -532,12 +539,11 @@ Art. 19
 SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 142.241. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
-823.201
-
 Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
-Anhang
-(Art. 3 Abs. 3)
+823.201
+Anhang10
+(Ziff. II /4 und 13)
 
 Zeichenerklärung
 Zugriffsstufen:
@@ -586,12 +592,13 @@ BAP:
 BD/EJPD:
 
 10
+11
 
 Kantonspolizei Bern, Ausländer- und Bürgerrechtsdienst des
 Kantons Bern
 Asylrekurskommission
 Auslandvertretungen
-Bundesamt für Polizei10
+Bundesamt für Polizei11
 Ausländerdienst
 Bundeskriminalpolizei
 Nationales Zentralbüro Interpol, Auskunftsstelle 24/24, Einsatzleitstelle BKP, Sektion Ausweisschriften und Nachforschung nach
@@ -599,17 +606,18 @@ vermissten Personen, AFIS Services
 Sektion RIPOL
 Beschwerdedienst EJPD
 
+Fassung gemäss Anhang Ziff. 13 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dezember 1997.
 
 9
 
 823.201
-
-BFA:
+BFM:
 – I:
 – II:
 – III:
-BFF:
+– IV:
 BJ
 EDA:
 FREPO:
@@ -623,11 +631,11 @@ ZAS/SAK:
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Bundesamt für Ausländerfragen
+Bundesamt für Migration
 Zentrales Ausländerregister
-Sachbearbeiter
+Sachbearbeiter Ausländerbereich
 Registratur
-Bundesamt für Flüchtlinge
+Sachbearbeiter Asylbereich
 Bundesamt für Justiz, Abteilung Internationale Rechtshilfe
 Eidgenössisches Departement für auswärtige Angelegenheiten,
 Staatssekretariat und politische Direktion
@@ -644,20 +652,6 @@ Zentrale Ausgleichsstelle und Schweizerische Ausgleichskasse
 
 *
 
-B
-
-* B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-
 A
 A
 B
@@ -678,24 +672,38 @@ B
 B
 A
 
-A
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+B
 
 A
 
-B
-B
-B
-B
-B
-B
-B
-B
-
-*
-*
-*
-*
-*
+A
 
 A
 A
@@ -706,6 +714,27 @@ B
 B
 
 III
+
+B2
+
+B2
+B2
+B2
+B2
+B2
+A
+A
+
+A
+A
+A
+A
+B3
+A
+
+IV
+
+B
 
 B
 
@@ -731,6 +760,8 @@ B
 II
 
 I
+
+B
 
 B
 
@@ -757,39 +788,53 @@ FREPO
 
 *
 
-**
+*
 
 *
 
-BFA-Partner
+*
 
-BFA
+BFM-Partner
+
+BFM
 
 EVA-Anschluss und EVA-Daten
 
 1. Personalien
 ZAR-Nummer
-BFF-Personennummer
+AUPER-Personennummer
 Ersterfassungsdatum
 Personenstatus (Code)
 Alias-Name (Code)
 AHV-Nummer
 ausl. Sozialversicherungsnummer
 Name, Vorname
+*
 Geburtsdatum
+*
 Geschlecht
+*
 Zivilstand
+*
 Staatsangehörigkeit
+*
 Herkunftsland
 Herkunftsort
 Aufenthaltsstatus im
 Entsendestaat
 Staatsangehörigkeit
+*
 Ehegatte
+Geburtsort
+*
 
 ZAR-Datenfelder
 
 Zentrales Ausländerregister ZAR
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+
+B1
 
 B1
 
@@ -810,8 +855,6 @@ A
 
 GREPO
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
-
 A4
 A4
 A4
@@ -829,6 +872,8 @@ KAPO
 B3
 
 B3
+
+B3
 B3
 B3
 B3
@@ -840,26 +885,6 @@ B2
 A1
 
 A
-
-B2
-B2
-B2
-B2
-B2
-A
-A
-
-A
-A
-A
-A
-B3
-A
-
-*
-
-ABD BFF
-Bern
 
 A
 A
@@ -876,7 +901,8 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 A
@@ -909,6 +935,8 @@ A
 III
 
 A
+
+A
 A
 A
 A
@@ -920,6 +948,8 @@ A
 A
 
 IV
+
+A
 
 A
 
@@ -944,6 +974,8 @@ EJPD
 A
 
 A
+
+A
 A
 A
 A
@@ -960,16 +992,15 @@ A
 
 ZAS/
 SAK
-
 *
 
-EDA
+B4
+B4
+B4
+B4
+B4
 
-B4
-B4
-B4
-B4
-B4
+B4 B4
 
 B4 B4
 
@@ -983,38 +1014,38 @@ A3 A3
 A3 A3
 A3 A3
 
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+EDA ARK BJ
+
 A3 A3
 
 *
 
 AV
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-ARK BJ
 
 A5
 
@@ -1037,21 +1068,13 @@ KOM
 
 823.201
 
-B
-B
-
-A
-
-B
-B
-
-B
-
 12
 
 *
 
-EVA-Anschluss und EVA-Daten
+A
+
+B
 
 A
 
@@ -1061,6 +1084,18 @@ B
 
 B
 B
+
+B
+B
+
+B
+B
+B
+A
+A
+B
+
+B
 B
 B
 B
@@ -1075,7 +1110,6 @@ B
 B
 B
 B
-B
 
 B
 B
@@ -1086,7 +1120,6 @@ A
 B
 B
 
-B
 B
 A
 B
@@ -1096,6 +1129,27 @@ B
 
 III
 
+B3
+B3
+B2
+B3
+B3
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+B3
+A
+
+IV
+
 B
 B
 B
@@ -1108,7 +1162,6 @@ A
 B
 B
 
-B
 B
 B
 B
@@ -1133,7 +1186,6 @@ A
 A
 
 B
-B
 A
 B
 B
@@ -1143,35 +1195,32 @@ B
 
 KGA
 
+BFM-Partner
+*
+
 FREPO
 
 *
 
-**
+*
+
+BFM
 
 *
 
-BFA-Partner
-
-BFA
+EVA-Anschluss und EVA-Daten
 
 2. Adressen
 Inlandadresse
-B
 Wohngemeinde
-B
-* B
 Auslandadresse
+*
 Zustelladresse
-A
 Adresse gültig ab
-A
-Inländische oder ausländische B
+Inländische oder ausländische
 Kontaktadresse entsandter
 Arbeitnehmer
 
-Geburtsort
-*
 In der Schweiz geboren
 gestorben am
 Ehegatte Schweizer/in
@@ -1198,7 +1247,6 @@ A4
 B1
 A4
 
-B1
 A4
 A
 A4
@@ -1230,35 +1278,9 @@ A
 A1
 B2
 
-B3
 A1
 A
 A1
-
-B3
-B3
-B2
-B3
-B3
-
-A
-
-A
-A
-
-B2
-A
-A
-A
-A
-A
-B3
-A
-
-*
-
-ABD BFF
-Bern
 
 A
 A
@@ -1274,7 +1296,8 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 A
@@ -1314,8 +1337,6 @@ A2
 
 A
 
-A
-
 IV
 
 A
@@ -1327,7 +1348,6 @@ A
 A
 A
 
-A
 A
 A
 A
@@ -1351,13 +1371,10 @@ A
 A
 A
 A
-A
 
 ZAS/
 SAK
 *
-
-EDA
 
 B4 B4
 B4 B4
@@ -1367,32 +1384,31 @@ B4 A
 
 B4 B4
 
-B4 B4
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+
+EDA ARK BJ
+
 A3 A3
 
 *
 
 AV
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-ARK BJ
 
 A5
 
@@ -1400,59 +1416,57 @@ KOM
 
 823.201
 
+*
+*
+*
+*
+*
+
 13
 
 *
-
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-* B
-* B
-* B
-
-* B
-
-*
-
-B
-
-B
-
-B
-B
-B
-B
-B
 
 A
 B
 
 B
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
 B
 B
 B
 B
 
 B
-* B
+B
 
-*
-*
-*
-*
-*
+B
+B
+B
+B
+B
 
 A
 
@@ -1475,6 +1489,21 @@ A
 A
 
 III
+
+B3
+
+A
+
+A
+B2
+
+A1
+A1
+A1
+A1
+A1
+
+IV
 
 B
 
@@ -1522,34 +1551,41 @@ B
 
 KGA
 
+BFM-Partner
+*
+
 FREPO
 
 *
 
-**
-
 *
 
-BFA-Partner
+BFM
 
-BFA
+*
 
 EVA-Anschluss und EVA-Daten
 
 4. Einreise
 Grenzland
-Zuständige Auslandvertretung
+Zuständige Auslandvertre- *
+tung
 Einreiseentscheid gültig
 von/bis
 Voraussichtliche
 Aufenthaltsdauer
 Anzahl mitreisende
+*
 Angehörige
 Beruf
+*
 Einreisebedingungen
+*
 beantragte
+*
 Aufenthaltsdauer
 Art der Deckung der
+*
 Aufenthaltskosten
 
 3. Reisedokumente
@@ -1560,6 +1596,8 @@ Gültigkeitsdauer
 Nummer
 
 ZAR-Datenfelder
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 B1
 
@@ -1585,8 +1623,6 @@ B1
 *
 
 GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 
@@ -1620,24 +1656,6 @@ B3
 B3
 B3
 
-B3
-
-A
-
-A
-B2
-
-A1
-A1
-A1
-A1
-A1
-
-*
-
-ABD BFF
-Bern
-
 A4
 A4
 
@@ -1655,7 +1673,8 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A4
 A4
@@ -1740,8 +1759,6 @@ B4
 
 *
 
-EDA
-
 B4 B4
 
 B4 B4
@@ -1754,6 +1771,23 @@ B4 B4
 
 A3 A3
 
+A4
+A4
+
+A4
+
+A4
+
+A4
+
+A
+A
+A
+A
+A
+
+EDA ARK BJ
+
 B4 B4
 
 B4
@@ -1765,23 +1799,6 @@ B4
 *
 
 AV
-
-A4
-A4
-
-A4
-
-A4
-
-A4
-
-A
-A
-A
-A
-A
-
-ARK BJ
 
 KOM
 
@@ -1812,6 +1829,9 @@ B
 B
 B
 A
+B
+
+B
 
 B
 
@@ -1834,7 +1854,13 @@ B
 B
 B
 A
+B
 
+B
+
+A
+
+A
 A
 A
 A
@@ -1859,17 +1885,28 @@ A
 
 III
 
+B3
+
+B3
+
+IV
+
+B
+
 B
 B
 B
 B
 A
+B
+B1
 
 B1
 B1
 B1
 B1
 A4
+B1
 
 B1
 B1
@@ -1918,17 +1955,18 @@ I
 
 KGA
 
+BFM-Partner
+*
+
 FREPO
 
 *
 
-**
-
 *
 
-BFA-Partner
+BFM
 
-BFA
+*
 
 EVA-Anschluss und EVA-Daten
 
@@ -1939,9 +1977,8 @@ Garantin (Name/Adresse) *
 Ausstelldatum
 *
 Garantieerklärung
-Personalien und Beruf
-*
-von Familienangehörigen
+Personalien und Beruf von *
+Familienangehörigen
 (nur bei Familienvisum)
 Ausländerkategorie Ehegatte
 Stellungnahme
@@ -1953,8 +1990,8 @@ Zielstaat
 Zielstaat-Visum gültig bis *
 Flugscheinnummer
 *
-*
 Temporäre
+*
 Übersteuerungsmitteilung
 Visumart
 *
@@ -1965,11 +2002,20 @@ Visumzweck
 *
 Visumnummer
 *
+Zusatzangaben zum
+*
+Visum
+Anzahl der max.
+*
+Aufenthaltstage
 
 ZAR-Datenfelder
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
+A4
+
+A4
 A4
 A4
 A4
@@ -1981,10 +2027,13 @@ A4
 KAPO
 
 B3
+
+B3
 B3
 B3
 B3
 A3
+B3
 
 A
 B3
@@ -1999,15 +2048,9 @@ B3
 B3
 B3
 
-B3
+A4
 
-B3
-
-*
-
-ABD BFF
-Bern
-
+A4
 A4
 A4
 A4
@@ -2020,8 +2063,12 @@ A4
 
 I
 
-BAP
+ABD BAP
+Bern
 
+A4
+
+A4
 A4
 A4
 A4
@@ -2032,6 +2079,9 @@ A4
 
 II
 
+A4
+
+A4
 A4
 A4
 A4
@@ -2056,19 +2106,20 @@ ZAS/
 SAK
 *
 
-EDA
+B4
+B4
+B4
+B4
+A3
+B4
+B4 B4
 
 B4
 B4
 B4
 B4
 A3
-
 B4
-B4
-B4
-B4
-A3
 
 B4 B4
 A3
@@ -2084,72 +2135,38 @@ A3 A3
 B4 B4
 B4 B4
 
+A4
+
+A4
+A4
+A4
+A4
+A4
+A4
+
+A4
+
+A4
+
+EDA ARK BJ
+
 B4 B4
 
 *
 
 AV
 
-A4
-A4
-A4
-A4
-A4
-
-A4
-
-A4
-
-ARK BJ
-
 KOM
 
 823.201
 
-B
-
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-
-* B
-
-* B
-
-* B
-
-*
-*
-*
-*
-*
-*
-
 15
 
-A
-B
-B
+*
+
+EVA-Anschluss und EVA-Daten
 
 B
-B
-B
-
-A
-B
-B
-
-B
-B
-B
-
 B
 B
 B
@@ -2158,6 +2175,59 @@ B
 B
 
 B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+*
+*
+*
+*
+*
+*
+
+B
+
+A
+B
+B
+
+B
+
+*
+
+B
+
+A
+B
+B
+
+B
+
+A
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -2166,16 +2236,8 @@ A
 A
 A
 A
-
 A
 A
-A
-A
-A
-A
-
-A
-
 A
 
 A
@@ -2184,9 +2246,27 @@ A
 
 III
 
+A1
+A
+
+A
+A
+A
+A1
+
+A
+B3
+A
+
+IV
+
 B
 B
 B
+B
+B
+B
+A
 
 A
 B
@@ -2197,10 +2277,6 @@ B
 B
 B
 B
-B
-
-B
-
 B
 
 B
@@ -2216,6 +2292,10 @@ I
 A
 A
 B
+B
+B
+B
+A
 
 A
 B
@@ -2225,19 +2305,20 @@ A
 
 KGA
 
+BFM-Partner
+*
+
 FREPO
 
 *
 
-**
+*
+
+BFM
 
 *
 
-BFA-Partner
-
-BFA
-
-* B
+*
 
 5. Aufenthalt und Ausreise
 Art des Ausweises
@@ -2247,11 +2328,13 @@ Niederlassung
 Statusänderungsdatum
 Grund anrechenbares Datum
 Anmeldedatum
+Bewilligung gültig von/bis *
+Art der Zulassung (Code) *
+Aufenthaltszweck
+*
+BFM-Zustimmung (Art und
+Datum)
 
-Zusatzangaben zum
-Visum
-Anzahl der max.
-Aufenthaltstage
 Gültigkeitsdauer des
 Visums
 Anzahl bewilligte
@@ -2265,6 +2348,12 @@ Annullierungsgrund
 
 ZAR-Datenfelder
 
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+
+A4
+A3
+A4
+
 A4
 A4
 
@@ -2273,10 +2362,6 @@ B1
 A4
 B1
 B1
-B1
-
-B1
-
 B1
 
 B1
@@ -2287,17 +2372,15 @@ B1
 
 GREPO
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
-
-A4
-A4
-
-A4
-A4
 A4
 
 A4
 
+A4
+A4
+
+A4
+A4
 A4
 
 A4
@@ -2306,6 +2389,10 @@ A4
 
 KAPO
 
+B3
+B3
+B3
+
 A
 A
 
@@ -2320,22 +2407,13 @@ B3
 
 B3
 
-B3
-
-B3
-
-A
-A
 A
 
 A
-B3
+
 A
 
-*
-
-ABD BFF
-Bern
+A
 
 A
 A
@@ -2353,10 +2431,6 @@ A4
 
 A
 A
-
-A4
-
-A4
 
 A4
 
@@ -2372,23 +2446,20 @@ A4
 
 A4
 
-A4
-
-A4
-
 I
 
-BAP
+ABD BAP
+Bern
+
+A
+
+A
 
 A
 A
 
 A4
 A4
-A4
-
-A4
-
 A4
 
 A4
@@ -2402,6 +2473,10 @@ A
 
 IV
 
+A
+A
+A
+A
 A
 A
 A
@@ -2420,6 +2495,10 @@ EJPD
 A
 A
 A
+A
+A
+A
+A
 
 A
 A
@@ -2431,7 +2510,16 @@ ZAS/
 SAK
 *
 
-EDA
+B4
+B4
+B4
+B4
+B4
+B4
+
+A3 A3
+A3 A3
+A3 A3
 
 B4
 B4
@@ -2440,18 +2528,39 @@ B4
 B4
 B4
 
-B4
-B4
-B4
-B4
-B4
-B4
-
 B4 B4
 
-B4 B4
+A
+A
+A
+A
 
-B4 B4
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A4
+A4
+A4
+A4
+A4
+A4
+
+A4
+
+A4
+
+EDA ARK BJ
 
 B4 B4
 
@@ -2459,167 +2568,21 @@ B4 B4
 
 AV
 
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A4
-A4
-A4
-A4
-A4
-A4
-
-A4
-
-A4
-
-A4
-
-A4
-
-ARK BJ
-
 KOM
 
 823.201
 
-*
-
 16
 
-*
+6. Arbeitsmarktliche
+Vorentscheide
+Referenz der
+Arbeitsmarktstelle
+Gültigkeitsdauer der
+Verfügung
+Kontingentsart
+Kontingentsnummer
 
-B
-B
-
-A
-
-B
-B
-A
-A
-A
-B
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-
-B
-B
-
-B
-B
-A
-A
-A
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-
-B
-B
-A
-
-A
-A
-
-B
-
-B
-
-A
-A
-A
-
-B
-
-B
-
-B
-B
-B
-
-B
-B
-B
-
-A
-
-*
-
-A
-
-B
-
-B
-
-III
-
-II
-
-I
-
-B
-B
-A
-A
-A
-B
-
-A
-
-B
-B
-A
-
-B
-
-KGA
-
-FREPO
-
-*
-
-**
-
-*
-
-BFA-Partner
-
-BFA
-
-EVA-Anschluss und EVA-Daten
-
-Bewilligung gültig
-von/bis
-Art der Zulassung (Code) *
-Aufenthaltszweck
-*
-BFA-Zustimmung (Art und
-Datum)
 Wohnortswechsel (Code und
 Datum)
 Aufenthaltsbedingungen
@@ -2641,22 +2604,152 @@ Aufenthaltsbewilligung
 
 ZAR-Datenfelder
 
+B
+
+B
+
+A
+A
+
+B
+
+B
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+B3
+
+A
+A
+
+A
+
+B3
+B3
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+B3
+
+B
+B
+A
+A
+A
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+
+IV
+
+A
+
+B
+
+B
+
+III
+
+A
+A
+
+A
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+B
+A
+A
+A
+B
+
+B
+
+*
+
+II
+
+I
+
+A
+A
+
+B
+
+B
+
+B
+B
+A
+A
+A
+B
+
+A
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
+
+*
+
+*
+
+BFM
+
+*
+
 Arbeitsmarkt und Arbeitsbeschaffung
-
-A4
-
-A3
-A4
 
 A4
 
 *
 
 GREPO
-
-A4
-
-A4
 
 A4
 
@@ -2669,62 +2762,20 @@ A
 
 A
 
-B3
-B3
-
-B3
-
-B3
-
-B3
-B3
-
-B3
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A1
-A
-
-A1
-
-*
-
-ABD BFF
-Bern
-
-A
-
-A
-
 A
 
 A
 
 I
 
-BAP
-
-A
-
-A
+ABD BAP
+Bern
 
 A
 
 A
 
 II
-
-A
-
-A
 
 A
 
@@ -2738,16 +2789,17 @@ A
 IV
 
 A
-
-A
-A
-A
-A
-A
 A
 
 A
 
+A
+
+A
+
+A
+A
+A
 A
 A
 A
@@ -2766,33 +2818,13 @@ A
 
 A
 
-A
-A
-A
-
-A
-
 ZAS/
 SAK
 *
 
-EDA
-
-A3 A3
-A3 A3
-
-A3 A3
-
+AV
 *
 
-AV
-
-A
-
-A
-
-A
-A
 A
 
 A
@@ -2801,17 +2833,179 @@ A
 
 A
 
-A
-
-A
-
-ARK BJ
+EDA ARK BJ
 
 KOM
 
 823.201
 
 17
+
+A
+B
+B
+
+8. Betriebe
+Bur-Nr.
+Firmenname
+Adresse
+
+A
+B
+B
+
+B
+B
+B
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+B
+B
+
+B
+A
+B
+B
+B
+
+B
+A
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+
+B
+B
+B
+
+A
+
+III
+
+A
+B3
+B3
+
+A
+B3
+A
+
+B3
+B3
+B3
+
+IV
+
+A
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+*
+
+II
+
+I
+
+A
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+
+B
+A
+A
+A
+A
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
+
+*
+
+*
+
+BFM
+
+*
 
 7. Erwerbstätigkeit
 Ausgeübte Tätigkeit
@@ -2820,15 +3014,9 @@ Aufnahme und Aufgabe der
 Erwerbstätigkeit
 Arbeitsland
 Nebenerwerb
+Arbeitsstunden pro Woche
+Einsatzort (PLZ)
 
-6. Arbeitsmarktliche
-Vorentscheide
-Referenz der
-Arbeitsmarktstelle
-Gültigkeitsdauer der
-Verfügung
-Kontingentsart
-Kontingentsnummer
 Kontingentsperiode
 Anzahl Kontingentseinheiten
 Eingangsdatum
@@ -2843,152 +3031,10 @@ Referenz der Firma
 
 ZAR-Datenfelder
 
-B
-B
-B
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
-B
-B
-B
-
-B
-B
-
-B
-
-B
-
-B
-B
-
-A
-A
-B
-A
-B
-B
-B
-
-A
-A
-B
-A
-B
-B
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-
-III
-
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-B
-
-*
-
-II
-
-I
-
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-A
-B
-A
-A
-A
-A
-
-B
-
-B
-
-KGA
-
-FREPO
-
-*
-
-**
-
-*
-
-BFA-Partner
-
-BFA
+A4
+A4
 
 B1
 
@@ -2996,35 +3042,37 @@ B1
 
 GREPO
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
+A4
+A4
 
 A4
 
 KAPO
 
+A1
+A1
+
 B2
 
 A
-B3
-
-B3
-B3
-B3
-
-*
-
-ABD BFF
-Bern
+A
 
 A
 
 I
 
-BAP
+ABD BAP
+Bern
+
+A
+A
 
 A
 
 II
+
+A
+A
 
 A
 
@@ -3036,15 +3084,6 @@ IV
 
 A
 A
-
-A
-A
-A
-
-A
-A
-A
-
 A
 
 A
@@ -3055,6 +3094,14 @@ A
 A
 A
 
+A
+A
+A
+
+A
+
+A
+A
 A
 
 A
@@ -3062,6 +3109,11 @@ A
 BD/
 EJPD
 
+A
+A
+A
+
+A
 A
 A
 
@@ -3073,7 +3125,23 @@ ZAS/
 SAK
 *
 
-EDA
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+EDA ARK BJ
 
 B4 B4
 
@@ -3081,15 +3149,11 @@ B4 B4
 
 AV
 
-A
-A
+A5
+A5
+A5
 
-A
-A
-
-A
-
-ARK BJ
+A5
 
 A5
 A5
@@ -3108,11 +3172,14 @@ Gültig ab
 Gültig bis
 Aufgehoben am
 Begründung
+Erwerbsart
+Antragsdatum
+Ausreisefrist
+Ausreisefrist erstreckt bis
+Ausreisedatum
+Erstreckungsdatum
+Suspension von/bis
 
-8. Betriebe
-Bur-Nr.
-Firmenname
-Adresse
 Agglomeration
 Erwerbsgruppe
 Arbeitsgemeinde
@@ -3123,9 +3190,6 @@ Land (Code)
 Unternehmungssammelnummer
 Höchstzahl TänzerInnen
 pro Betrieb
-
-Arbeitsstunden pro Woche
-Einsatzort (PLZ)
 
 ZAR-Datenfelder
 
@@ -3138,22 +3202,33 @@ B
 B
 B
 B
-
 B
 B
-
-B
-B
-
 B
 B
 B
 B
 B
 
-A
 B
 B
+
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
 B
 B
 B
@@ -3161,29 +3236,9 @@ A
 A
 
 B
-A
-
-A
 B
 B
 B
-B
-B
-B
-A
-
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-
-A
 A
 
 A
@@ -3194,11 +3249,55 @@ A
 A
 A
 A
+A
+A
+A
+A
 
+B
+
+A
+A
+
+A
+A
+A
+A
 A
 
 III
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B3
+B3
+
+B3
+B3
+B3
+A
+A
+
+IV
+
+B
+B
+B
+B
+B
+B
+B
 B
 B
 B
@@ -3210,17 +3309,11 @@ A
 B
 B
 
-A
-B
-B
 B
 B
 B
 A
 A
-
-B
-B
 
 *
 
@@ -3229,35 +3322,33 @@ II
 I
 
 A
-
-B
-B
-
 A
-B
-B
-B
-B
-B
-A
+
 A
 
 B
 B
+
+B
+B
+B
+A
+A
 
 KGA
+
+BFM-Partner
+*
 
 FREPO
 
 *
 
-**
-
 *
 
-BFA-Partner
+BFM
 
-BFA
+*
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
@@ -3266,16 +3357,17 @@ B2
 B2
 B2
 B2
-
-A4
-A4
+B2
+B2
+B2
+B2
+B2
+B2
+B2
 
 *
 
 GREPO
-
-A4
-A4
 
 KAPO
 
@@ -3284,58 +3376,47 @@ B2
 B2
 B2
 B2
-
-A1
-A1
-
-A
-A
-A
-A
-A
-
-B3
-B3
+B2
+B2
+B2
+B2
+B2
+B2
+B2
 
 A
-B3
-B3
-B3
-B3
-B3
 A
 A
-
-A
-
-*
-
-ABD BFF
-Bern
-
 A
 
 A
 A
 
-I
-
-BAP
-
-A
-
-A
 A
 
 II
 
 A
+A
 
 A
+
+I
+
+ABD BAP
+Bern
+
+A
+A
+
+A
+A
+
 A
 
 III
 
+A2
 A2
 A2
 A2
@@ -3349,6 +3430,13 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -3357,11 +3445,6 @@ A
 A
 A
 A
-A
-A
-A
-A
-
 A
 
 BD/
@@ -3372,13 +3455,11 @@ A
 
 A
 A
-A
-A
-A
-A
-A
-A
 
+A
+A
+A
+A
 A
 
 ZAS/
@@ -3388,22 +3469,17 @@ SAK
 AV
 *
 
-EDA
-
-A
-
-A
-A
-A
-
-A
-
 A
 
 A
 A
 
-ARK BJ
+A
+A
+
+A
+
+EDA ARK BJ
 
 A5
 A5
@@ -3412,11 +3488,6 @@ A5
 A5
 A5
 A5
-A5
-A5
-A5
-A5
-
 A5
 
 KOM
@@ -3427,45 +3498,40 @@ KOM
 
 *
 
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-* B
+*
 
 *
 
+*
+*
+
+A
+
+A
+
+B
+
+B
+
+A
+A
+A
+A
+
 B
 B
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
 B
 B
 B
@@ -3473,6 +3539,26 @@ B
 B
 B
 
+B
+
+A
+A
+
+B
+
+B
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+A
 A
 A
 
@@ -3486,18 +3572,38 @@ A
 A
 A
 
-A
-A
-A
-A
-A
-A
-A
 A
 
 III
 
 A
+
+A1
+
+A
+
+A1
+
+A
+A
+A
+
+A1
+A1
+
+A
+
+IV
+
+A
+
+A
+
+A
+
+A
+A
+A
 A
 
 A
@@ -3510,13 +3616,6 @@ A
 A
 A
 
-B
-B
-B
-B
-B
-B
-B
 B
 
 *
@@ -3525,22 +3624,20 @@ II
 
 I
 
-A
-A
-
 KGA
+
+BFM-Partner
+*
 
 FREPO
 
 *
 
-**
-
 *
 
-BFA-Partner
+BFM
 
-BFA
+*
 
 EVA-Anschluss und EVA-Daten
 
@@ -3556,356 +3653,6 @@ Grenzübertritt beobachtet
 durch/nicht beobachtet
 Sachverhalt
 interne Vermerke
-
-Erwerbsart
-Antragsdatum
-Ausreisefrist
-Ausreisefrist erstreckt bis
-Ausreisedatum
-Erstreckungsdatum
-Suspension von/bis
-Bemerkung gemäss
-Verfügung
-
-ZAR-Datenfelder
-
-B1
-B1
-
-B1
-B1
-B1
-B1
-B1
-B1
-
-B1
-B1
-
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-
-*
-
-GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
-
-A1
-A1
-A1
-
-A1
-A1
-
-KAPO
-
-A1
-A1
-A1
-
-A
-A
-
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-
-A
-A
-A
-
-A1
-A1
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-*
-
-ABD BFF
-Bern
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-II
-
-A
-A
-
-I
-
-BAP
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-III
-
-A2
-
-IV
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-BD/
-EJPD
-
-A
-A
-
-ZAS/
-SAK
-*
-
-EDA
-
-A3 A3
-A3 A3
-
-*
-
-AV
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-ARK BJ
-
-KOM
-
-823.201
-
-20
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-A
-
-B
-
-B
-B
-B
-
-A
-
-* B
-
-B
-B
-B
-B
-B
-
-A
-
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-B
-B
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-III
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A
-A
-
-*
-
-II
-
-I
-
-B
-A
-A
-
-B
-
-A
-A
-A
-
-A
-A
-A
-B
-A
-
-KGA
-
-FREPO
-
-*
-
-**
-
-*
-
-BFA-Partner
-
-BFA
-
-B
-* B
-
-11. Strukturierte
-Bemerkungen
-Heirat am
-Erster Aufenthalt vom/bis
-Zuzug von/am
-Einverständnis vom/bis
-Niederlassungsbewilligung
-seit
-Kontrollentlassungsdatum
-Auslandaufenthalt vom/bis
-Grund des Auslandaufenthalts
-Verfüg. vom ... ist
-aufgehoben
-Frühere Akten siehe Ref.-Nr.
-Bemerkungscodes
-Bemerkungscodes gültig
-vom/bis
-
 Fälschungsbeschreibung
 Datum/Zeit der
 Rückweisung
@@ -3916,9 +3663,12 @@ Rückweisungsgründe
 Datum/Zeit der Übergabe
 an Polizei
 
+Bemerkung gemäss
+Verfügung
+
 ZAR-Datenfelder
 
-Arbeitsmarkt und Arbeitsbeschaffung
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 B1
 
@@ -3928,6 +3678,20 @@ B1
 
 B1
 B1
+B1
+B1
+
+B1
+B1
+B1
+B1
+B1
+B1
+
+B1
+B1
+
+B2
 
 *
 
@@ -3941,6 +3705,13 @@ A1
 
 A1
 
+A1
+A1
+A1
+
+A1
+A1
+
 KAPO
 
 A1
@@ -3951,33 +3722,33 @@ A1
 
 A
 
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
+A1
+A1
 A1
 
 A
+A
 
-A1
+B2
 
-*
+A
 
-ABD BFF
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+I
+
+ABD BAP
 Bern
 
 A
@@ -3988,16 +3759,11 @@ A
 
 A
 
-I
-
-BAP
-
+A
+A
 A
 
 A
-
-A
-
 A
 
 II
@@ -4010,6 +3776,248 @@ A
 
 A
 
+A
+A
+A
+
+A
+A
+
+III
+
+IV
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
+BD/
+EJPD
+
+ZAS/
+SAK
+*
+
+A3 A3
+
+A3 A3
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+EDA ARK BJ
+
+A3 A3
+A3 A3
+
+*
+
+AV
+
+KOM
+
+823.201
+
+20
+
+12. Adressanfragen
+Gesuchsteller (Name/Adresse B
+nur für Gebührenabrechnung)
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+III
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+IV
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+*
+
+II
+
+I
+
+A
+A
+A
+
+B
+A
+A
+
+A
+A
+A
+B
+
+A
+A
+A
+B
+A
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
+
+*
+
+*
+
+BFM
+
+*
+
+11. Strukturierte
+Bemerkungen
+Heirat am
+B
+Erster Aufenthalt vom/bis
+B
+Zuzug von/am
+B
+Einverständnis vom/bis
+B
+Niederlassungsbewilligung
+B
+seit
+Kontrollentlassungsdatum
+B
+Auslandaufenthalt vom/bis
+B
+Grund des Auslandaufenthalts B
+Verfüg. vom ... ist
+B
+aufgehoben
+Frühere Akten siehe Ref.-Nr. B
+Bemerkungscodes
+B
+Bemerkungscodes gültig
+B
+vom/bis
+Sachbearbeiter
+B
+Benutzer
+B
+Mutationsdatum
+B
+
+ZAR-Datenfelder
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
+*
+
+GREPO
+
+KAPO
+I
+
+ABD BAP
+Bern
+II
+
 III
 
 IV
@@ -4019,32 +4027,29 @@ A
 A
 
 A
-
-A
-A
-A
-
-A
-A
-A
 A
 A
 
 A
-
+A
+A
 A
 
 A
-
+A
+A
+A
 A
 
 BD/
 EJPD
 
 A
+A
 
 A
 
+A
 A
 A
 A
@@ -4059,37 +4064,31 @@ ZAS/
 SAK
 *
 
-EDA
-
-A3 A3
-
-A3 A3
-
+AV
 *
 
-AV
-
-A
-
-A
-
-A
-
-A
-
-ARK BJ
+EDA ARK BJ
 
 KOM
 
 823.201
 
-B
-B
-B
-
 21
 
 *
+**
+
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
 
 A
 A
@@ -4100,6 +4099,23 @@ A
 
 A
 
+B
+
+A
+
+A
+
+B
+A
+B
+B
+B
+
+A
+A
+A
+A
+A
 A
 
 B
@@ -4118,8 +4134,97 @@ A
 B
 
 B
+
+III
+
+A
+B3
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+IV
+
+A
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+B
+
+*
+
+II
+
+I
+
+B
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+B
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
+
+*
+
+*
+
+BFM
+
+*
 
 EVA-Anschluss und EVA-Daten
+EPOS-Anschluss und EPOS-Daten
+
+15. Dossierverwaltung
+EPOS-Dossiernummer
+**
+AUPER-Dossiernummer
+Kantonale Referenznummer
+Gemeinde Referenznummer
+Dossier (Standort/Datum/Zeit
+von-bis)
 
 14. Mutationsprotokoll
 Mutationsarten
@@ -4132,97 +4237,19 @@ antragsstellende Behörde
 Art der Verfügung
 
 13. Gebühren
-*
 Fremdenpolizeiliche
+*
 Gebühren
 Arbeitsmarktliche Gebühren
 Saldo Kasse
 
-B
-B
-B
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-B
-B
-B
-
-III
-
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-
-B
-
-B
-B
-B
-
-*
-
-II
-
-I
-
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-
-B
-
-A
-A
-A
-
-KGA
-
-FREPO
-
-*
-
-**
-
-*
-
-BFA-Partner
-
-BFA
-
-12. Adressanfragen
-Gesuchsteller (Name/Adresse B
-nur für Gebührenabrechnung)
-
-Sachbearbeiter
-Benutzer
-Mutationsdatum
-
 ZAR-Datenfelder
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+
+A
+
+A
 
 A
 
@@ -4239,275 +4266,11 @@ B1
 
 GREPO
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
-
-A4
-
-KAPO
-
-A1
-
-B3
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-*
-
-ABD BFF
-Bern
-
-A
-
-I
-
-BAP
-
-A
-
-II
-
-A
-
-III
-
-IV
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-BD/
-EJPD
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-ZAS/
-SAK
-*
-
-EDA
-
-A3
-A3
-A3
-A3
-A3
-A3
-A3 A3
-
-A3
-A3
-A3
-A3
-A3
-A3
-
-B4 B4
-
-*
-
-AV
-
-A
-
-ARK BJ
-
-KOM
-
-823.201
-
-22
-
-**
-**
-
-B
-B
-B
-
-B
-B
-B
-
-B
-A
-B
-B
-B
-A
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-B
-A
-A
-
-B
-A
-A
-
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-B
-
-B
-
-B
-A
-B
-B
-B
-
-III
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-B
-B
-B
-B
-
-*
-
-II
-
-I
-
-B
-A
-A
-
-A
-
-KGA
-
-FREPO
-
-*
-
-**
-
-*
-
-BFA-Partner
-
-BFA
-
-EPOS-Anschluss und EPOS-Daten
-EPOS-Anschluss und EPOS-Daten
-
-15. Dossierverwaltung
-**
-BFA-Dossiernummer
-BFF-Dossiernummer
-Kantonale Referenznummer
-Gemeinde Referenznummer
-Dossier (Standort/Datum/Zeit
-von-bis)
-Zuständiger Sachbearbeiter
-Dokumentenkategorie
-**
-Dokumentenbezeichnung **
-Dokumentendatum
-**
-Annullierungsdatum
-**
-Dossierinhaber
-**
-Kürzel des Mitarbeiters
-**
-Name des Mitarbeiters
-**
-Vorname des Mit**
-arbeiters
-Kennung
-**
-Eröffnungsdatum
-**
-**
-Belastungsdatum
-(von-bis)
-
-ZAR-Datenfelder
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-A
-
-A
-
-*
-
-GREPO
-
 A4
 
 A1
+
+A4
 
 KAPO
 
@@ -4516,16 +4279,11 @@ B2
 
 A
 
-A
+A1
+
 B3
-A
-A
-A
 
-*
-
-ABD BFF
-Bern
+A
 
 A
 
@@ -4533,13 +4291,18 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
+
+A
 
 A
 
 A
 
 II
+
+A
 
 A
 
@@ -4559,18 +4322,14 @@ A
 A
 
 A
-A
-A
-A
-A
-A
-A
+
 A
 
 A
 A
 A
-
+A
+A
 A
 
 BD/
@@ -4582,56 +4341,79 @@ A
 
 A
 
+A
+
+A
+A
+A
+A
+A
+A
+
 ZAS/
 SAK
 *
 
-EDA
+A3
+A3
+A3
+A3
+A3
+A3
 
 A3 A3
 
 A3 A3
+
+A3 A3
+
+A3
+A3
+A3
+A3
+A3
+A3
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+EDA ARK BJ
+
+B4 B4
 
 *
 
 AV
 
-A
-A
-
-A
-
-A
-
-A
-
-ARK BJ
-
 KOM
 
 823.201
 
-23
-
-Anzahl Belastungen
-Hinweis
-Leseberechtigung bis
-Ordner
-Seiten
-
-ZAR-Datenfelder
+22
 
 **
-**
-**
-**
-**
 
+B
 A
+B
+B
+B
 A
-A
-A
-A
+B
+B
+B
+
+B
+B
+B
 
 A
 B
@@ -4639,14 +4421,63 @@ B
 A
 A
 
+B
+B
+B
+B
+B
+A
+B
+B
+B
+
+B
+A
+A
+
 A
 A
 A
 A
 A
+
+A
+A
+A
+A
+A
+
+B
+A
+A
+
+B
+B
+B
+B
+B
+A
+B
+B
+B
 
 III
 
+IV
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
 A
 A
 A
@@ -4661,38 +4492,86 @@ I
 
 KGA
 
+BFM-Partner
+*
+
 FREPO
 
 *
 
-**
+*
+
+BFM
 
 *
 
-BFA-Partner
+EPOS-Anschluss und EPOS-Daten
 
-BFA
+Zuständiger Sachbearbeiter
+Dokumentenkategorie
+**
+Dokumentenbezeichnung **
+Dokumentendatum
+**
+Annullierungsdatum
+**
+Dossierinhaber
+**
+Kürzel des Mitarbeiters **
+Name des Mitarbeiters
+**
+Vorname des Mit**
+arbeiters
+Kennung
+**
+Eröffnungsdatum
+**
+Belastungsdatum
+**
+(von-bis)
+Anzahl Belastungen
+**
+Hinweis
+**
+Leseberechtigung bis
+**
+Ordner
+**
+Seiten
+**
+
+ZAR-Datenfelder
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 *
 
 GREPO
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
-
 KAPO
-*
-
-ABD BFF
-Bern
 I
 
-BAP
+ABD BAP
+Bern
 II
 
 III
 
 IV
 
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
 A
 A
 A
@@ -4709,16 +4588,8 @@ SAK
 AV
 *
 
-EDA
-
-ARK BJ
+EDA ARK BJ
 
 KOM
 
 823.201
-
-823.201
-
-24
-
-Arbeitsmarkt und Arbeitsbeschaffung
