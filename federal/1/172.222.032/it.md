@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Ordinanza del 29 agosto 2001 sulla Commissione della Cassa pensioni della Confederazione PUBLICA (Ordinanza sulla Commissione della Cassa PUBLICA)"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20011001-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 

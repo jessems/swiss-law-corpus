@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Ordonnance du 29 août 2001 régissant la Commission paritaire de la Caisse fédérale de pensions PUBLICA (Ordonnance sur la Commission de la caisse PUBLICA)"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20011001-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -56,9 +56,9 @@ lienne; de même, chaque sexe doit être au moins représenté par deux personne
 let. c, de la loi sur la CFP) d’une part et les organisations affiliées (art. 3, let. d, de la
 loi sur la CFP) d’autre part, désignent chacune un représentant qu’elles annoncent à
 PUBLICA.
-4 Si les deux représentants au sens de l'al. 3 ne sont pas annoncés avant les élections
-des représentants des personnes assurées actives, le Conseil fédéral les désigne.
+4 Si les deux représentants au sens de l’al. 3 ne sont pas annoncés avant les élections
 
+des représentants des personnes assurées actives, le Conseil fédéral les désigne.
 Art. 3
 
 Représentation des personnes assurées actives
@@ -74,7 +74,7 @@ RS 172.222.0
 
 172.222.032
 
-Agents fédéraux
+Personnel fédéral
 
 2 Forment une circonscription:
 
@@ -125,6 +125,7 @@ jours avant la date des élections.
 
 vent être élues au sein de la Commission de la caisse en qualité de représentants externes des associations du personnel de la Confédération.
 4 Les membres de la Commission de la caisse peuvent exercer leur fonction aussi
+
 longtemps qu’ils répondent aux conditions des al. 2 et 3.
 
 2
@@ -207,7 +208,7 @@ la liste. Les trois premiers signataires de chaque liste sont considérés comme
 
 Art. 9
 
-Agents fédéraux
+Personnel fédéral
 
 Contenu de la liste de candidats
 
@@ -389,7 +390,7 @@ seule fois sur la liste électorale.
 
 172.222.032
 
-Agents fédéraux
+Personnel fédéral
 
 4 Les enveloppes-réponse doivent être déposées à la Poste suisse au plus tard le jour
 
@@ -533,7 +534,7 @@ l’employeur au sens de l’art. 2 désigne un remplaçant.
 
 172.222.032
 
-Agents fédéraux
+Personnel fédéral
 
 Chapitre 3
 Section 1
@@ -553,6 +554,7 @@ bres le président et le vice-président (présidence).
 présidence doit être composée d’un représentant des employeurs et d’un
 représentant des personnes assurées actives. Ils exercent la présidence à tour de rôle,
 pour deux ans.
+
 3 La Commission de la caisse désigne les personnes autorisées à signer et le mode de
 signature.
 
@@ -685,7 +687,7 @@ RS 172.222.034.3
 
 172.222.032
 
-Agents fédéraux
+Personnel fédéral
 
 a.
 
