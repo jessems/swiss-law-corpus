@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "1995-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/19951104/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-19951104-fr-xml.xml"
+version: "2003-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20031129/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20031129-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 4 novembre 1995)
+(État le 29 novembre 2003)
 
 Les parties à la présente Convention,
 
@@ -141,25 +141,26 @@ pour prévenir les abordages en mer
 
 Aux fins des présentes Règles, sauf dispositions contraires résultant du contexte:
 
-- a) Le terme «navire» désigne tout engin ou tout appareil de quelque nature que ce soit, y compris les engins sans tirant d’eau et les hydravions, utilisé ou susceptible d’être utilisé comme moyen de transport sur l’eau.
+- a)[^7] Le terme «navire» désigne tout engin ou tout appareil de quelque nature que ce soit, y compris les engins sans tirant d’eau, les navions et les hydravions, utilisé ou susceptible d’être utilisé comme moyen de transport sur l’eau.
 - b) L’expression «navire à propulsion mécanique» désigne tout navire mû par une machine.
 - c) L’expression «navire à voile» désigne tout navire marchant à la voile, même s’il possède une machine propulsive, à condition toutefois que celle-ci ne soit pas utilisée.
 - d) L’expression «navire en train de pêcher» désigne tout navire qui pêche avec des filets, lignes, chaluts ou autres engins de pêche réduisant sa capacité de manœuvre, mais ne s’applique pas aux navires qui pêchent avec des lignes traînantes ou autres engins de pêche ne réduisant pas leur capacité de manœuvre.
 - e) Le terme «hydravion» désigne tout aéronef conçu pour manœuvrer sur l’eau.
 - f) L’expression «navire qui n’est pas maître de sa manœuvre» désigne un navire qui, en raison de circonstances exceptionnelles, n’est pas en mesure de manœuvrer conformément aux présentes Règles et ne peut donc pas s’écarter de la route d’un autre navire.
 - g)
-  L’expression «navire à capacité de manœuvre restreinte» désigne tout navire dont la capacité à manœuvrer conformément aux présentes Règles est limitée de par la nature de ses travaux, et qui ne peut par conséquent pas s’écarter de la route d’un autre navire. Les «navires à capacité de manœuvre restreinte» comprennent, sans que cette liste soit limitative:[^7]
+  L’expression «navire à capacité de manœuvre restreinte» désigne tout navire dont la capacité à manœuvrer conformément aux présentes Règles est limitée de par la nature de ses travaux, et qui ne peut par conséquent pas s’écarter de la route d’un autre navire. Les «navires à capacité de manœuvre restreinte» comprennent, sans que cette liste soit limitative:[^8]
   - i) les navires en train de poser ou de relever une bouée, un câble ou un pipe‑line sous‑marins ou d’en assurer l’entretien;
   - ii) les navires en train d’effectuer des opérations de dragage, d’hydrographie ou d’océanographie, ou des travaux sous‑marins;
   - iii) les navires en train d’effectuer un ravitaillement ou de transborder des personnes, des provisions ou une cargaison et faisant route;
   - iv) les navires en train d’effectuer des opérations de décollage ou d’appontage ou de récupération d’aéronefs;
-  - v)[^8] les navires en train d’effectuer des opérations de déminage;
+  - v)[^9] les navires en train d’effectuer des opérations de déminage;
   - vi) les navires en train d’effectuer une opération de remorquage qui permet difficilement au navire remorqueur et à sa remorque de modifier leur route.
-- h)[^9] L’expression «Navire handicapé par son tirant d’eau» désigne tout navire à propulsion mécanique qui, en raison de son tirant d’eau et de la profondeur et de la largeur disponibles des eaux navigables, peut difficilement modifier sa route.
+- h)[^10] L’expression «Navire handicapé par son tirant d’eau» désigne tout navire à propulsion mécanique qui, en raison de son tirant d’eau et de la profondeur et de la largeur disponibles des eaux navigables, peut difficilement modifier sa route.
 - i) L’expression «faisant route» s’applique à tout navire qui n’est ni à l’ancre, ni amarré à terre, ni échoué.
 - j) Les termes «longueur» et «largeur» d’un navire désignent sa longueur hors tout et sa plus grande largeur.
 - k) Deux navires ne sont considérés comme étant en vue l’un de l’autre que lorsque l’un deux peut être observé visuellement par l’autre.
 - l) L’expression «visibilité réduite» désigne toute situation où la visibilité est diminuée par suite de brume, bruine, neige, forts grains de pluie ou tempêtes de sable, ou pour toutes autres causes analogues.
+- m)[^11] Le terme «navion» désigne un engin multimodal dont le principal mode d’exploitation est le vol à proximité de la surface sous l’effet de surface.
 
 # Partie B Règles de barre et de route
 
@@ -211,7 +212,7 @@ d) L’évaluation d’un risque d’abordage doit notamment tenir compte des co
 
 ###### Règle 8 Manœuvre pour éviter les abordages
 
-a) Toute manœuvre entreprise pour éviter un abordage doit, si les circonstances le permettent, être exécutée franchement, largement à temps et conformément aux bons usages maritimes.
+a)[^12] Toute manœuvre entreprise pour éviter un abordage doit être conforme aux règles énoncées dans la présente partie et, si les circonstances le permettent, être exécutée franchement, largement à temps et conformément aux bons usages maritimes.
 
 b) Tout changement de cap ou de vitesse, ou des deux à la fois, visant à éviter un abordage doit, si les circonstances le permettent, être assez important pour être immédiatement perçu par tout navire qui l’observe visuellement ou au radar; une succession de changements peu importants de cap ou de vitesse, ou des deux à la fois, est à éviter.
 
@@ -221,7 +222,7 @@ d) Les manœuvres effectuées pour éviter l’abordage avec un autre navire doi
 
 e) Si cela est nécessaire pour éviter un abordage ou pour laisser plus de temps pour apprécier la situation, un navire doit réduire sa vitesse ou casser son erre en arrêtant son appareil propulsif ou en battant en arrière au moyen de cet appareil.
 
-- f)[^10] i) Un navire qui, en vertu de l’une quelconque des présentes Règles, est tenu de ne pas gêner le passage d’un autre navire ou de permettre son libre passage doit, lorsque les circonstances l’exigent, manœuvrer sans tarder afin de laisser suffisamment de place à l’autre navire pour permettre son libre passage.
+- f)[^13] i) Un navire qui, en vertu de l’une quelconque des présentes Règles, est tenu de ne pas gêner le passage d’un autre navire ou de permettre son libre passage doit, lorsque les circonstances l’exigent, manœuvrer sans tarder afin de laisser suffisamment de place à l’autre navire pour permettre son libre passage.
 - ii) Un navire qui est tenu de ne pas gêner le passage d’un autre navire ou de permettre son libre passage n’est pas dispensé de cette obligation s’il s’approche de l’autre navire de telle sorte qu’il existe un risque d’abordage et il doit, lorsqu’il effectue sa manœuvre, tenir dûment compte des manœuvres qui pourraient être requises en vertu des règles de la présente partie.
 - iii) Un navire dont le passage ne doit pas être gêné reste pleinement tenu de se conformer aux règles de la présente partie lorsque les deux navires se rapprochent l’un de l’autre de telle sorte qu’il existe un risque d’abordage.
 
@@ -244,7 +245,7 @@ g) Tout navire doit, si les circonstances le permettent, éviter de mouiller dan
 
 ###### Règle 10 Dispositifs de séparation du trafic
 
-a)[^11] La présente règle s’applique aux dispositifs de séparation du trafic adoptés par l’Organisation et ne saurait dispenser aucun navire de ses obligations en vertu de l’une quelconque des autres règles.
+a)[^14] La présente règle s’applique aux dispositifs de séparation du trafic adoptés par l’Organisation et ne saurait dispenser aucun navire de ses obligations en vertu de l’une quelconque des autres règles.
 
 b) Les navires qui naviguent à l’intérieur d’un dispositif de séparation du trafic doivent:
 
@@ -252,12 +253,12 @@ b) Les navires qui naviguent à l’intérieur d’un dispositif de séparation 
 - ii) s’écarter dans toute la mesure du possible de la ligne ou de la zone de séparation du trafic;
 - iii) en règle générale, s’engager dans une voie de circulation ou en sortir à l’une des extrémités, mais lorsqu’ils s’y engagent ou en sortent latéralement, effectuer cette manœuvre sous un angle aussi réduit que possible par rapport à la direction générale du trafic.
 
-c)[^12] Les navires doivent éviter autant que possible de couper les voies de circulation mais, s’ils y sont obligés, ils doivent le faire en suivant un cap qui soit autant que possible perpendiculaire à la direction générale du trafic.
+c)[^15] Les navires doivent éviter autant que possible de couper les voies de circulation mais, s’ils y sont obligés, ils doivent le faire en suivant un cap qui soit autant que possible perpendiculaire à la direction générale du trafic.
 
-- d)[^13] i) Les navires ne doivent pas utiliser une zone de navigation côtière lorsqu’ils peuvent en toute sécurité utiliser la voie de circulation appropriée du dispositif adjacent de séparation du trafic. Toutefois, les navires de longueur inférieure à 20 mètres, les navires à voile et les navires en train de pêcher peuvent utiliser la zone de navigation côtière;
+- d)[^16] i) Les navires ne doivent pas utiliser une zone de navigation côtière lorsqu’ils peuvent en toute sécurité utiliser la voie de circulation appropriée du dispositif adjacent de séparation du trafic. Toutefois, les navires de longueur inférieure à 20 mètres, les navires à voile et les navires en train de pêcher peuvent utiliser la zone de navigation côtière;
 - ii) nonobstant les dispositions de l’alinéa d) i), les navires peuvent utiliser une zone de navigation côtière lorsqu’ils gagnent ou quittent un port, une installation ou une structure au large, une station de pilotage ou tout autre endroit se trouvant à l’intérieur de la zone de navigation côtière ou pour éviter un danger immédiat.
 
-e)[^14] Un navire autre qu’un navire qui coupe un dispositif ou qu’un navire qui s’engage dans une voie de circulation ou qui en sort ne doit normalement pas pénétrer dans une zone de séparation ou franchir une ligne de séparation sauf:
+e)[^17] Un navire autre qu’un navire qui coupe un dispositif ou qu’un navire qui s’engage dans une voie de circulation ou qui en sort ne doit normalement pas pénétrer dans une zone de séparation ou franchir une ligne de séparation sauf:
 
 - i) en cas d’urgence, pour éviter un danger immédiat;
 - ii) pour pêcher dans une zone de séparation.
@@ -272,9 +273,9 @@ i) Les navires en train de pêcher ne doivent pas gêner le passage des navires 
 
 j) Les navires de longueur inférieure à 20 mètres ou les navires à voile ne doivent pas gêner le passage des navires à propulsion mécanique qui suivent une voie de circulation.
 
-k)[^15] Un navire qui a une capacité de manœuvre restreinte lorsqu’il effectue une opération destinée au maintien de la sécurité de la navigation dans un dispositif de séparation du trafic est dispensé de satisfaire à la présente règle dans la mesure nécessaire pour effectuer l’opération.
+k)[^18] Un navire qui a une capacité de manœuvre restreinte lorsqu’il effectue une opération destinée au maintien de la sécurité de la navigation dans un dispositif de séparation du trafic est dispensé de satisfaire à la présente règle dans la mesure nécessaire pour effectuer l’opération.
 
-l)[^16] Un navire qui a une capacité de manœuvre restreinte lorsqu’il effectue une opération en vue de poser, de réparer ou de relever un câble sous-marin à l’intérieur d’un dispositif de séparation du trafic, est dispensé de satisfaire à la présente règle dans la mesure nécessaire pour effectuer l’opération.
+l)[^19] Un navire qui a une capacité de manœuvre restreinte lorsqu’il effectue une opération en vue de poser, de réparer ou de relever un câble sous-marin à l’intérieur d’un dispositif de séparation du trafic, est dispensé de satisfaire à la présente règle dans la mesure nécessaire pour effectuer l’opération.
 
 ### Section II Conduite des navires en vue les uns des autres
 
@@ -294,7 +295,7 @@ b) Aux fins d’application de la présente règle, le côté d’où vient le v
 
 ###### Règle 13 Navire qui en rattrape un autre
 
-a)[^17] Nonobstant toute disposition des règles des sections I et II de la partie B, tout navire qui en rattrape un autre doit s’écarter de la route de ce dernier.
+a)[^20] Nonobstant toute disposition des règles des sections I et II de la partie B, tout navire qui en rattrape un autre doit s’écarter de la route de ce dernier.
 
 b) Doit se considérer comme en rattrapant un autre un navire qui s’approche d’un autre navire en venant d’une direction de plus de 22,5 degrés sur l’arrière du travers de ce dernier, c’est-à-dire qui se trouve dans une position telle, par rapport au navire rattrapé, que, de nuit, il pourrait voir seulement le feu arrière de ce navire, sans voir aucun de ses feux de côté.
 
@@ -354,6 +355,9 @@ c) Un navire en train de pêcher et faisant route doit, dans la mesure du possib
 - ii) Un navire handicapé par son tirant d’eau doit naviguer avec une prudence particulière, en tenant dûment compte de sa situation spéciale.
 
 e) Un hydravion amerri doit, en règle générale, se tenir largement à l’écart de tous les navires et éviter de gêner leur navigation. Toutefois, lorsqu’il y a risque d’abordage, cet hydravion doit se conformer aux règles de la présente partie.
+
+- f)[^21] i) Un navion doit, lorsqu’il décolle, atterrit ou vole près de la surface, se maintenir à bonne distance de tous les autres navires et éviter de gêner leur navigation.
+- ii) Un navion exploité à la surface de l’eau doit observer les règles de la présente partie en tant que navire à propulsion mécanique.
 
 ### Section III Conduite des navires par visibilité réduite
 
@@ -428,7 +432,7 @@ c) pour les navires de longueur inférieure à 12 mètres:
 - – feu de remorquage: 2 milles
 - – feu blanc, rouge, vert ou jaune visible sur tout l’horizon: 2 milles.
 
-d)[^18] pour les navires ou objets remorqués qui sont partiellement submergés et difficiles à apercevoir:
+d)[^22] pour les navires ou objets remorqués qui sont partiellement submergés et difficiles à apercevoir:
 
 - – feu blanc visible sur tout l’horizon: 3 milles.
 
@@ -443,7 +447,9 @@ a) Un navire à propulsion mécanique faisant route doit montrer:
 
 b) Un aéroglisseur exploité sans tirant d’eau doit, outre les feux prescrits au par. a) de la présente règle, montrer un feu jaune à éclats visible sur tout l’horizon.
 
-- c)[^19] i) Un navire à propulsion mécanique de longueur inférieure à 12 mètres peut, au lieu des feux prescrits au par. a) de la présente règle, montrer un feu blanc visible sur tout l’horizon et des feux de côté;
+c)[^23] Lorsqu’il décolle, atterrit ou vole près de la surface, un navion doit montrer, outre les feux prescrits au par. a) de la présente règle, un feu rouge à éclats de forte intensité, visible sur tout l’horizon.
+
+- d)[^24] i) Un navire à propulsion mécanique de longueur inférieure à 12 mètres peut, au lieu des feux prescrits au par. a) de la présente règle, montrer un feu blanc visible sur tout l’horizon et des feux de côté;
 - ii) un navire à propulsion mécanique de longueur inférieure à 7 mètres et dont la vitesse maximale ne dépasse pas 7 nœuds peut, au lieu des feux prescrits au par. a) de la présente règle, montrer un feu blanc visible sur tout l’horizon; il doit, si possible, montrer en outre des feux de côté;
 - iii) le feu de tête de mât ou le feu blanc visible sur tout l’horizon à bord d’un navire à propulsion mécanique de longueur inférieure à 12 mètres peut ne pas se trouver dans l’axe longitudinal du navire s’il n’est pas possible de l’installer sur cet axe à condition que les feux de côté soient combinés en un seul fanal qui soit disposé dans l’axe longitudinal du navire ou situé aussi près que possible de l’axe longitudinal sur lequel se trouve le feu de tête de mât ou le feu blanc visible sur tout l’horizon.
 
@@ -451,7 +457,7 @@ b) Un aéroglisseur exploité sans tirant d’eau doit, outre les feux prescrits
 
 a) Un navire à propulsion mécanique en train de remorquer doit montrer:
 
-- i) au lieu du feu prescrit par la règle 23 a) i) ou par la règle 23 a) ii)[^20], deux feux de tête de mât superposés. Lorsque la longueur du train de remorque mesurée de l’arrière de navire remorquant à l’extrémité arrière du train de remorque dépasse 200 mètres, il doit montrer trois de ces feux superposés;
+- i) au lieu du feu prescrit par la règle 23 a) i) ou par la règle 23 a) ii)[^25], deux feux de tête de mât superposés. Lorsque la longueur du train de remorque mesurée de l’arrière de navire remorquant à l’extrémité arrière du train de remorque dépasse 200 mètres, il doit montrer trois de ces feux superposés;
 - ii) des feux de côté;
 - iii) un feu de poupe;
 - iv) un feu de remorquage placé à la verticale au-dessus du feu de poupe;
@@ -465,9 +471,9 @@ c) Un navire à propulsion mécanique en train de pousser en avant ou de remorqu
 - ii) des feux de côté;
 - iii) un feu de poupe.
 
-d) Un navire à propulsion mécanique auquel les dispositions des par. a) ou[^21] c) de la présente règle s’appliquent, doit également se conformer aux dispositions de la règle 23 a) ii).
+d) Un navire à propulsion mécanique auquel les dispositions des par. a) ou[^26] c) de la présente règle s’appliquent, doit également se conformer aux dispositions de la règle 23 a) ii).
 
-e) Un navire ou objet remorqué autre que ceux mentionnés au paragraphe g) de la présente règle doit montrer:[^22]
+e) Un navire ou objet remorqué autre que ceux mentionnés au paragraphe g) de la présente règle doit montrer:[^27]
 
 - i) des feux de côté;
 - ii) un feu de poupe;
@@ -478,16 +484,16 @@ f) Étant entendu que les feux d’un nombre quelconque de navires remorqués à
 - i) un navire poussé en avant, ne faisant pas partie d’une unité composite, doit montrer à son extrémité avant des feux de côté;
 - ii) un navire remorqué à couple doit montrer un feu de poupe et, à son extrémité avant, des feux de côté.
 
-g)[^23] Un navire ou objet remorqué qui est partiellement submergé et difficile à apercevoir, ou un ensemble de ces navires ou objets remorqués, doit montrer:
+g)[^28] Un navire ou objet remorqué qui est partiellement submergé et difficile à apercevoir, ou un ensemble de ces navires ou objets remorqués, doit montrer:
 
 - i) lorsque sa largeur est inférieure à 25 mètres, un feu blanc visible sur tout l’horizon à l’extrémité avant ou à proximité de celle-ci et un autre à l’extrémité arrière ou à proximité de celle-ci, exception faite des dracones, qui ne sont pas tenues de montrer un feu à leur extrémité avant ou à proximité de celle-ci;
 - ii) lorsque sa largeur est égale ou supérieure à 25 mètres, deux feux blancs supplémentaires visibles sur tout l’horizon aux extrémités de sa largeur ou à proximité de celles-ci;
 - iii) lorsque sa longueur est supérieure à 100 mètres, des feux blancs visibles sur tout l’horizon supplémentaires entre les feux prescrits aux alinéas i) et ii) de telle sorte que la distance entre les feux ne soit pas supérieure à 100 mètres;
 - iv) une marque biconique à l’extrémité arrière ou près de l’extrémité arrière du dernier navire ou objet remorqué et, lorsque la longueur du train de remorque est supérieure à 200 mètres, une marque biconique supplémentaire à l’endroit le plus visible et le plus à l’avant possible.
 
-h)[^24] Si, pour une raison suffisante, le navire ou l’objet remorqué est dans l’impossibilité de montrer les feux ou les marques prescrits aux par. e) ou g) de la présente règle, toutes les mesures possibles sont prises pour éclairer le navire ou l’objet remorqué ou tout au moins pour indiquer la présence d’un tel navire ou objet.
+h)[^29] Si, pour une raison suffisante, le navire ou l’objet remorqué est dans l’impossibilité de montrer les feux ou les marques prescrits aux par. e) ou g) de la présente règle, toutes les mesures possibles sont prises pour éclairer le navire ou l’objet remorqué ou tout au moins pour indiquer la présence d’un tel navire ou objet.
 
-i)[^25] Si pour une raison suffisante, un navire, qui n’effectue pas ordinairement des opérations de remorquage est dans l’impossibilité de montrer les feux prescrits aux par. a) ou c) de la présente règle, ce navire n’est pas tenu de montrer ces feux lorsqu’il procède au remorquage d’un autre navire en détresse ou ayant besoin d’une assistance pour d’autres raisons. Toutes les mesures possibles doivent être prises pour indiquer de la manière autorisée par la règle 36, notamment en éclairant le câble de remorquage, le rapport entre le navire remorqueur et le navire remorqué.
+i)[^30] Si pour une raison suffisante, un navire, qui n’effectue pas ordinairement des opérations de remorquage est dans l’impossibilité de montrer les feux prescrits aux par. a) ou c) de la présente règle, ce navire n’est pas tenu de montrer ces feux lorsqu’il procède au remorquage d’un autre navire en détresse ou ayant besoin d’une assistance pour d’autres raisons. Toutes les mesures possibles doivent être prises pour indiquer de la manière autorisée par la règle 36, notamment en éclairant le câble de remorquage, le rapport entre le navire remorqueur et le navire remorqué.
 
 ###### Règle 25 Navires à voile faisant route et navires à l’aviron
 
@@ -496,7 +502,7 @@ a) Un navire à voile qui fait route doit montrer:
 - i) des feux de côté;
 - ii) un feu de poupe.
 
-b) À bord d’un navire à voile de longueur inférieure à 20[^26] mètres, les feux prescrits au paragraphe a) de la présente règle peuvent être réunis en un seul fanal placé au sommet ou à la partie supérieure du mât, à l’endroit le plus visible.
+b) À bord d’un navire à voile de longueur inférieure à 20[^31] mètres, les feux prescrits au paragraphe a) de la présente règle peuvent être réunis en un seul fanal placé au sommet ou à la partie supérieure du mât, à l’endroit le plus visible.
 
 c) En plus des feux prescrits au par. a) de la présente règle, un navire à voile faisant route peut montrer au sommet ou à la partie supérieure du mât, à l’endroit où ils sont le plus apparents, deux feux superposés visibles sur tout l’horizon, le feu supérieur étant rouge et le feu inférieur vert. Toutefois, ces feux ne doivent pas être montrés en même temps que le fanal autorisé par le par. b) de la présente règle.
 
@@ -511,17 +517,17 @@ a) Un navire en train de pêcher ne doit, lorsqu’il fait route ou lorsqu’il 
 
 b) Un navire en train de chaluter, c’est-à-dire de tirer dans l’eau un chalut ou autre engin de pêche, doit montrer:
 
-- i) deux feux superposés visibles sur tout l’horizon, le feu supérieur étant vert et le feu inférieur blanc, ou une marque formée de deux cônes superposés réunis par la pointe; …[^27]
+- i) deux feux superposés visibles sur tout l’horizon, le feu supérieur étant vert et le feu inférieur blanc, ou une marque formée de deux cônes superposés réunis par la pointe; …[^32]
 - ii) un feu de tête de mât disposé à une hauteur supérieure à celle du feu vert visible sur tout l’horizon et à l’arrière de celui-ci. Les navires de longueur inférieure à 50 mètres ne sont pas tenus de montrer ce feu, mais peuvent le faire;
 - iii) lorsqu’il a de l’erre, outre les feux prescrits au présent paragraphe, des feux de côté et un feu de poupe.
 
 c) Un navire en train de pêcher, autre qu’un navire en train de chaluter, doit montrer:
 
-- i) deux feux superposés visibles sur tout l’horizon, le feu supérieur étant rouge et le feu inférieur blanc, ou une marque formée de deux cônes superposés réunis par la pointe; …[^28]
+- i) deux feux superposés visibles sur tout l’horizon, le feu supérieur étant rouge et le feu inférieur blanc, ou une marque formée de deux cônes superposés réunis par la pointe; …[^33]
 - ii) si son engin de pêche est déployé sur une distance horizontale supérieure à 150 mètres à partir du navire, un feu blanc visible sur tout l’horizon ou un cône, la pointe en haut, dans l’alignement de l’engin;
 - iii) lorsqu’il a de l’erre, outre les feux prescrits au présent paragraphe, des feux de côté et un feu de poupe.
 
-d)[^29] Les signaux supplémentaires décrits à l’Annexe II du présent Règlement s’appliquent à un navire en train de pêcher à très peu de distance d’autres navires en train de pêcher.
+d)[^34] Les signaux supplémentaires décrits à l’Annexe II du présent Règlement s’appliquent à un navire en train de pêcher à très peu de distance d’autres navires en train de pêcher.
 
 e) Un navire qui n’est pas en train de pêcher ne doit pas montrer les feux ou marques prescrits par la présente règle, mais seulement ceux qui sont prescrits pour un navire de sa longueur.
 
@@ -533,29 +539,29 @@ a) Un navire qui n’est pas maître de sa manœuvre doit montrer:
 - ii) à l’endroit le plus visible, deux boules ou marques analogues superposées;
 - iii) lorsqu’il a de l’erre, outre les feux prescrits au présent paragraphe, des feux de côté et un feu de poupe.
 
-b) Un navire à capacité de manœuvre restreinte, autre qu’un navire effectuant des opérations de déminage, doit montrer[^30]:
+b) Un navire à capacité de manœuvre restreinte, autre qu’un navire effectuant des opérations de déminage, doit montrer[^35]:
 
 - i) à l’endroit le plus visible, trois feux superposés visibles sur tout l’horizon, les feux supérieur et inférieur étant rouges et le feu du milieu blanc;
 - ii) à l’endroit le plus visible, trois marques superposées, les marques supérieure et inférieure étant des boules, celle du milieu un bicône;
-- iii) lorsqu’il a de l’erre, outre les feux prescrits à l’alinéa i), du feu ou[^31] des feux de tête de mât, des feux de côté et un feu de poupe;
+- iii) lorsqu’il a de l’erre, outre les feux prescrits à l’alinéa i), du feu ou[^36] des feux de tête de mât, des feux de côté et un feu de poupe;
 - iv) lorsqu’il est au mouillage, outre les feux ou marques prescrits aux al. i) et ii), les feux ou marques prescrits par la règle 30.
 
-c)[^32] Un navire à propulsion mécanique en train d’effectuer une opération de remorquage qui permet difficilement au navire remorqueur et à sa remorque de modifier leur route doit, outre les feux ou marques prescrits par la règle 24 a), montrer les feux ou marques prescrits aux par. b) i) et b) ii) de la présente règle.
+c)[^37] Un navire à propulsion mécanique en train d’effectuer une opération de remorquage qui permet difficilement au navire remorqueur et à sa remorque de modifier leur route doit, outre les feux ou marques prescrits par la règle 24 a), montrer les feux ou marques prescrits aux par. b) i) et b) ii) de la présente règle.
 
-d) Un navire à capacité de manœuvre restreinte, en train de draguer ou d’effectuer des opérations sous-marines, doit montrer les feux et marques prescrits aux al. i), ii) et iii) du par. b)[^33] de la présente règle et, lorsqu’il existe une obstruction, doit montrer en outre:
+d) Un navire à capacité de manœuvre restreinte, en train de draguer ou d’effectuer des opérations sous-marines, doit montrer les feux et marques prescrits aux al. i), ii) et iii) du par. b)[^38] de la présente règle et, lorsqu’il existe une obstruction, doit montrer en outre:
 
 - i) deux feux rouges visibles sur tout l’horizon ou deux boules superposés pour indiquer le côté où se trouve l’obstruction;
 - ii) deux feux verts visibles sur tout l’horizon ou deux bicônes superposés pour indiquer le côté sur lequel un autre navire peut passer;
-- [tab] iii)[^34] lorsqu’il est au mouillage, au lieu des feux ou de la marque prescrits par la règle 30, les feux ou marques prescrits dans le présent paragraphe.
+- [tab] iii)[^39] lorsqu’il est au mouillage, au lieu des feux ou de la marque prescrits par la règle 30, les feux ou marques prescrits dans le présent paragraphe.
 
-e)[^35] Un navire participant à des opérations de plongée qui ne peut, en raison de ses dimensions, montrer tous les feux et marques prescrits au par. d) de la présente règle, doit montrer:
+e)[^40] Un navire participant à des opérations de plongée qui ne peut, en raison de ses dimensions, montrer tous les feux et marques prescrits au par. d) de la présente règle, doit montrer:
 
 - i) à l’endroit le plus visible, trois feux superposés, visibles sur tout l’horizon, les feux supérieur et inférieur étant rouges et le feu du milieu blanc;
 - ii) une reproduction rigide, d’au moins un mètre de hauteur, du pavillon «A» du Code international de signaux. Il doit prendre des mesures pour que cette reproduction soit visible sur tout l’horizon.
 
-f)[^36] Un navire effectuant des opérations de déminage doit montrer, outre les feux prescrits pour les navires à propulsion mécanique par la règle 23 ou les feux ou la marque prescrits pour les navires au mouillage par la règle 30, selon le cas, trois feux verts visibles sur tout l’horizon ou trois boules. Il doit montrer un de ces feux ou marques à proximité de la tête du mât de misaine et un de ces feux ou marques à chaque extrémité de la vergue de misaine. Ces feux ou marques indiquent qu’il est dangereux pour un autre navire de s’approcher à moins de 1000 mètres du navire qui effectue le déminage.
+f)[^41] Un navire effectuant des opérations de déminage doit montrer, outre les feux prescrits pour les navires à propulsion mécanique par la règle 23 ou les feux ou la marque prescrits pour les navires au mouillage par la règle 30, selon le cas, trois feux verts visibles sur tout l’horizon ou trois boules. Il doit montrer un de ces feux ou marques à proximité de la tête du mât de misaine et un de ces feux ou marques à chaque extrémité de la vergue de misaine. Ces feux ou marques indiquent qu’il est dangereux pour un autre navire de s’approcher à moins de 1000 mètres du navire qui effectue le déminage.
 
-g)[^37] Les navires de longueur inférieure à 12 mètres, à l’exception des navires participant à des opérations de plongée, ne sont pas tenus de montrer les feux et marques prescrits par la présente règle.
+g)[^42] Les navires de longueur inférieure à 12 mètres, à l’exception des navires participant à des opérations de plongée, ne sont pas tenus de montrer les feux et marques prescrits par la présente règle.
 
 h) Les signaux prescrits par la présente règle ne sont pas des signaux de navires en détresse et demandant assistance. Les signaux de cette dernière catégorie font l’objet de l’Annexe IV du présent Règlement.
 
@@ -569,7 +575,7 @@ a) Un bateau-pilote en service de pilotage doit montrer:
 
 - i) à la tête du mât ou à proximité de celle-ci, deux feux superposés visibles sur tout l’horizon, le feu supérieur étant blanc et le feu inférieur rouge;
 - ii) de plus, lorsqu’il fait route, des feux de côté et un feu de poupe;
-- [tab] iii)[^38] au mouillage, outre les feux prescrits à l’alinéa i), le feu, les feux ou la marque prescrits par la règle 30 pour les navires au mouillage.
+- [tab] iii)[^43] au mouillage, outre les feux prescrits à l’alinéa i), le feu, les feux ou la marque prescrits par la règle 30 pour les navires au mouillage.
 
 b) Un bateau-pilote qui n’est pas en service de pilotage doit montrer les feux ou marques prescrits pour un navire de sa longueur.
 
@@ -589,13 +595,13 @@ d) Un navire échoué doit montrer les feux prescrits aux par. a) ou b) de la pr
 - i) deux feux rouges superposés visibles sur tout l’horizon;
 - ii) trois boules superposées.
 
-e)[^39] Les navires de longueur inférieure à 7 mètres, lorsqu’ils sont au mouillage, ne sont pas tenus de montrer les feux ou la marque prescrits aux par. a) et b) de la présente règle, sauf s’ils sont au mouillage ou échoués dans un chenal étroit, une voie d’accès ou un ancrage, à proximité de ces lieux, ou sur les routes habituellement fréquentées par d’autres navires.
+e)[^44] Les navires de longueur inférieure à 7 mètres, lorsqu’ils sont au mouillage, ne sont pas tenus de montrer les feux ou la marque prescrits aux par. a) et b) de la présente règle, sauf s’ils sont au mouillage ou échoués dans un chenal étroit, une voie d’accès ou un ancrage, à proximité de ces lieux, ou sur les routes habituellement fréquentées par d’autres navires.
 
-f)[^40] Les navires de longueur inférieure à 12 mètres, lorsqu’ils sont échoués, ne sont pas tenus de montrer les feux ou marques prescrits aux al. i) et ii) du par. d) de la présente règle.
+f)[^45] Les navires de longueur inférieure à 12 mètres, lorsqu’ils sont échoués, ne sont pas tenus de montrer les feux ou marques prescrits aux al. i) et ii) du par. d) de la présente règle.
 
-###### Règle 31 Hydravions
+###### Règle 31[^46] Hydravions
 
-Un hydravion qui est dans l’impossibilité de montrer les feux et marques présentant les caractéristiques et situés aux emplacements prescrits par les règles de la présente partie, doit montrer des feux et marques se rapprochant le plus possible de ceux prescrits par ces règles.
+Un hydravion ou un navion qui est dans l’impossibilité de montrer les feux et marques présentant les caractéristiques ou situés aux emplacements prescrits par les règles de la présente partie, doit montrer des feux et marques se rapprochant le plus possible de ceux prescrits par ces règles.
 
 ### Partie D Signaux sonores et lumineux
 
@@ -609,7 +615,7 @@ c) L’expression «son prolongé» désigne un son d’une durée de quatre à 
 
 ###### Règle 33 Matériel de signalisation sonore
 
-a) Les navires de longueur égale ou supérieure à 12 mètres doivent être pourvus d’un sifflet et d’une cloche et les navires de longueur égale ou supérieure à 100 mètres doivent être en outre pourvus d’un gong dont le son et le timbre ne doivent pas pouvoir être confondus avec ceux de la cloche. Le sifflet, la cloche et le gong doivent satisfaire aux spécifications de l’Annexe III du présent Règlement. La cloche ou le gong, ou les deux, peuvent être remplacés par un autre matériel ayant respectivement les mêmes caractéristiques sonores, à condition qu’il soit toujours possible d’actionner manuellement les signaux prescrits.
+a)[^47] Les navires de longueur égale ou supérieure à 12 mètres doivent être pourvus d’un sifflet, les navires de longueur égale ou supérieure à 20 mètres doivent être pourvus d’une cloche en sus d’un sifflet et les navires de longueur égale ou supérieure à 100 mètres doivent être en outre pourvus d’un gong dont le son et le timbre ne doivent pas pouvoir être confondus avec ceux de la cloche. Le sifflet, la cloche et le gong doivent satisfaire aux spécifications de l’Annexe III du présent Règlement. La cloche ou le gong, ou les deux, peuvent être remplacés par un autre matériel ayant respectivement les mêmes caractéristiques sonores, à condition qu’il soit toujours possible d’actionner manuellement les signaux prescrits.
 
 b) Les navires de longueur inférieure à 12 mètres ne sont pas tenus d’avoir à leur bord les appareils de signalisation sonore prescrits au par. a) de la présente règle, mais ils doivent, en l’absence de tels appareils, être munis d’un autre moyen d’émettre un signal sonore efficace.
 
@@ -653,37 +659,39 @@ Tant de jour que de nuit, à l’intérieur ou à proximité d’une zone où la
 
 a) Un navire à propulsion mécanique ayant de l’erre doit faire entendre un son prolongé à des intervalles ne dépassant pas deux minutes.
 
-b) Un navire à propulsion mécanique[^41] faisant route, mais stoppé et n’ayant pas d’erre, doit faire entendre, à des intervalles ne dépassant pas deux minutes, deux sons prolongés séparés par un intervalle de deux secondes environ.
+b) Un navire à propulsion mécanique[^48] faisant route, mais stoppé et n’ayant pas d’erre, doit faire entendre, à des intervalles ne dépassant pas deux minutes, deux sons prolongés séparés par un intervalle de deux secondes environ.
 
 c) Un navire qui n’est pas maître de sa manœuvre, un navire à capacité de manœuvre restreinte, un navire handicapé par son tirant d’eau, un navire à voile, un navire en train de pêcher, et un navire qui est en remorque ou en pousse un autre doivent émettre, au lieu des signaux prescrits aux par. a) ou b) de la présente règle, trois sons consécutifs, à savoir un son prolongé suivi de deux sons brefs, à des intervalles ne dépassant pas deux minutes.
 
-d)[^42] Un navire en train de pêcher, lorsqu’il est au mouillage, et un navire à capacité de manœuvre restreinte qui procède à ses travaux au mouillage doivent émettre, au lieu des signaux prescrits au par. g) de la présente règle, le signal prescrit au par. c) de la présente règle.
+d)[^49] Un navire en train de pêcher, lorsqu’il est au mouillage, et un navire à capacité de manœuvre restreinte qui procède à ses travaux au mouillage doivent émettre, au lieu des signaux prescrits au par. g) de la présente règle, le signal prescrit au par. c) de la présente règle.
 
-e)[^43] Un navire remorqué ou, s’il en est remorqué plus d’un, le dernier navire du convoi doit, s’il a un équipage à bord, faire entendre, à des intervalles ne dépassant pas deux minutes, quatre sons consécutifs, à savoir un son prolongé suivi de trois sons brefs. Lorsque cela est possible, ce signal doit être émis immédiatement après le signal du navire remorqueur.
+e)[^50] Un navire remorqué ou, s’il en est remorqué plus d’un, le dernier navire du convoi doit, s’il a un équipage à bord, faire entendre, à des intervalles ne dépassant pas deux minutes, quatre sons consécutifs, à savoir un son prolongé suivi de trois sons brefs. Lorsque cela est possible, ce signal doit être émis immédiatement après le signal du navire remorqueur.
 
-f)[^44] Un navire en train de pousser et un navire poussé en avant reliés par un raccordement rigide de manière à former une unité composite doivent être considérés comme un navire à propulsion mécanique et doivent faire entendre les signaux prescrits aux par. a) ou b) de la présente règle.
+f)[^51] Un navire en train de pousser et un navire poussé en avant reliés par un raccordement rigide de manière à former une unité composite doivent être considérés comme un navire à propulsion mécanique et doivent faire entendre les signaux prescrits aux par. a) ou b) de la présente règle.
 
-g)[^45] Un navire au mouillage doit sonner la cloche rapidement pendant cinq secondes environ, à des intervalles ne dépassant pas une minute. À bord d’un navire de longueur égale ou supérieure à 100 mètres, on doit sonner la cloche sur la partie avant du navire et, immédiatement après, sonner rapidement le gong pendant cinq secondes environ sur la partie arrière. Un navire au mouillage peut en outre faire entendre trois sons consécutifs, à savoir un son bref suivi d’un son prolongé et d’un son bref, pour signaler sa position et la possibilité d’un abordage à un navire qui s’approche.
+g)[^52] Un navire au mouillage doit sonner la cloche rapidement pendant cinq secondes environ, à des intervalles ne dépassant pas une minute. À bord d’un navire de longueur égale ou supérieure à 100 mètres, on doit sonner la cloche sur la partie avant du navire et, immédiatement après, sonner rapidement le gong pendant cinq secondes environ sur la partie arrière. Un navire au mouillage peut en outre faire entendre trois sons consécutifs, à savoir un son bref suivi d’un son prolongé et d’un son bref, pour signaler sa position et la possibilité d’un abordage à un navire qui s’approche.
 
-h)[^46] Un navire échoué doit sonner la cloche et, en cas de besoin, faire entendre le gong, ainsi qu’il est prescrit au par. g)[^47] de la présente règle. De plus, il doit faire entendre trois coups de cloche séparés et distincts immédiatement avant et après avoir fait entendre la sonnerie rapide de la cloche. De plus, un navire échoué peut mettre au sifflet un signal approprié.
+h)[^53] Un navire échoué doit sonner la cloche et, en cas de besoin, faire entendre le gong, ainsi qu’il est prescrit au par. g)[^54] de la présente règle. De plus, il doit faire entendre trois coups de cloche séparés et distincts immédiatement avant et après avoir fait entendre la sonnerie rapide de la cloche. De plus, un navire échoué peut mettre au sifflet un signal approprié.
 
-i)[^48] Un navire de longueur inférieure à 12 mètres n’est pas tenu de faire entendre les signaux mentionnés ci-dessus, mais lorsqu’il ne le fait pas, il doit faire entendre un autre signal sonore efficace à des intervalles ne dépassant pas deux minutes.
+i)[^55] Un navire de longueur égale ou supérieure à 12 mètres mais inférieure à 20 mètres n’est pas tenu de faire entendre les coups de cloche prescrits aux par. g) et h) de la présente règle. Toutefois, lorsqu’il ne le fait pas, il doit faire entendre un autre signal sonore efficace à des intervalles ne dépassant pas deux minutes.
 
-j)[^49] Un bateau-pilote en service de pilotage peut, outre les signaux prescrits aux par. a), b) ou g)[^50] de la présente règle, faire entendre un signal d’identification consistant en quatre sons brefs.
+j)[^56] Un navire de longueur inférieure à 12 mètres n’est pas tenu de faire entendre les signaux mentionnés ci-dessus, mais lorsqu’il ne le fait pas, il doit faire entendre un autre signal sonore efficace à des intervalles ne dépassant pas deux minutes.
+
+k)[^57] Un bateau-pilote en service de pilotage peut, outre les signaux prescrits aux par. a), b) ou g)[^58] de la présente règle, faire entendre un signal d’identification consistant en quatre sons brefs.
 
 ###### Règle 36 Signaux destinés à appeler l’attention
 
-Tout navire peut, s’il juge nécessaire d’appeler l’attention d’un autre navire, émettre des signaux lumineux ou sonores ne pouvant être confondus avec tout autre signal autorisé par l’une quelconque des présentes règles, ou bien orienter le faisceau de son projecteur en direction du danger qui menace un navire de façon telle que ce faisceau ne puisse gêner d’autres navires. Tout feu destiné à attirer l’attention d’un autre navire ne doit pas pouvoir être confondu avec une aide à la navigation. Aux fins de la présente règle, l’emploi de feux intermittents ou tournants à haute intensité, tels que les phares gyroscopiques, doit être évité.[^51]
+Tout navire peut, s’il juge nécessaire d’appeler l’attention d’un autre navire, émettre des signaux lumineux ou sonores ne pouvant être confondus avec tout autre signal autorisé par l’une quelconque des présentes règles, ou bien orienter le faisceau de son projecteur en direction du danger qui menace un navire de façon telle que ce faisceau ne puisse gêner d’autres navires. Tout feu destiné à attirer l’attention d’un autre navire ne doit pas pouvoir être confondu avec une aide à la navigation. Aux fins de la présente règle, l’emploi de feux intermittents ou tournants à haute intensité, tels que les phares gyroscopiques, doit être évité.[^59]
 
 ###### Règle 37 Signaux de détresse
 
-Un navire qui est en détresse et demande assistance doit utiliser ou montrer les signaux décrits[^52] à l’Annexe IV du présent Règlement.
+Un navire qui est en détresse et demande assistance doit utiliser ou montrer les signaux décrits[^60] à l’Annexe IV du présent Règlement.
 
 ### Partie E Exemptions
 
 ###### Règle 38 Exemptions
 
-Tout navire (ou catégorie de navires) qui satisfait aux prescriptions des Règles internationales de 1960[^53] pour prévenir les abordages en mer et dont la quille est posée, ou qui se trouve à un stade de constructions équivalent, avant l’entrée en vigueur du présent Règlement, peut bénéficier des exemptions suivantes qui s’appliquent audit Règlement:
+Tout navire (ou catégorie de navires) qui satisfait aux prescriptions des Règles internationales de 1960[^61] pour prévenir les abordages en mer et dont la quille est posée, ou qui se trouve à un stade de constructions équivalent, avant l’entrée en vigueur du présent Règlement, peut bénéficier des exemptions suivantes qui s’appliquent audit Règlement:
 
 a) Installation des feux dont la portée lumineuse est prescrite par la règle 22: quatre ans à compter de la date d’entrée en vigueur du présent Règlement.
 
@@ -691,16 +699,16 @@ b) Installations des feux dont les couleurs sont prescrites à la section 7 de l
 
 c) Changement de l’emplacement des feux résultant du passage des mesures britanniques au système métrique et de l’arrondissement des chiffres des mesures: exemption permanente.
 
-- d) i) Changement de l’emplacement des feux de tête de mât à bord des navires de longueur inférieure à 150 mètres, résultant des prescriptions de la section 3 a) de l’Annexe I du présent Règlement:[^54] exemption permanente.
+- d) i) Changement de l’emplacement des feux de tête de mât à bord des navires de longueur inférieure à 150 mètres, résultant des prescriptions de la section 3 a) de l’Annexe I du présent Règlement:[^62] exemption permanente.
 - ii) Changement de l’emplacement des feux de tête de mât à bord des navires de longueur égale ou supérieure à 150 mètres, résultant des prescriptions de la section 3 a) de l’Annexe I du présent Règlement: neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
 
-e) Changement de l’emplacement des feux de tête de mât résultant des prescriptions de la section 2 b) de l’Annexe I du présent Règlement:[^55] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
+e) Changement de l’emplacement des feux de tête de mât résultant des prescriptions de la section 2 b) de l’Annexe I du présent Règlement:[^63] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
 
-f) Changement de l’emplacement des feux de côté résultant des prescriptions des sections 2 g) et 3 b) de l’Annexe I du présent Règlement:[^56] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
+f) Changement de l’emplacement des feux de côté résultant des prescriptions des sections 2 g) et 3 b) de l’Annexe I du présent Règlement:[^64] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
 
-g) Spécifications du matériel de signalisation sonore prescrites par l’Annexe III du présent Règlement:[^57] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
+g) Spécifications du matériel de signalisation sonore prescrites par l’Annexe III du présent Règlement:[^65] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
 
-h)[^58] Changement de l’emplacement des feux visibles, sur tout l’horizon résultant des prescriptions de la section 9 b) de l’Annexe I du présent Règlement: exemption permanente.
+h)[^66] Changement de l’emplacement des feux visibles, sur tout l’horizon résultant des prescriptions de la section 9 b) de l’Annexe I du présent Règlement: exemption permanente.
 
 Annexe I
 
@@ -735,7 +743,7 @@ h) Lorsqu’ils sont réunis en un fanal combiné et portés par un navire à pr
 i) Lorsque les règles prescrivent deux ou trois feux superposés, ceux-ci doivent être espacés de la manière suivante:
 
 - i) à bord d’un navire de longueur égale ou supérieure à 20 mètres, ces feux doivent être espacés de 2 mètres au moins; le feu inférieur doit se trouver à une hauteur de 4 mètres au moins au-dessus du plat-bord, sauf si le navire est tenu de porter un feu de remorquage;
-- [tab] ii)[^59]
+- [tab] ii)[^67]
 - iii) lorsque trois feux sont portés, ils doivent être placés à intervalles réguliers.
 
 j) Le feu le plus bas des deux feux visibles sur tout l’horizon prescrits pour les navires en train de pêcher doit se trouver à une hauteur au-dessus des feux de côté au moins égale à deux fois la distance qui sépare les deux feux verticaux.
@@ -851,9 +859,20 @@ Les feux non électriques doivent avoir autant que possible les intensités mini
 
 Nonobstant les dispositions de la section 2 f) de la présente Annexe, le feu de manœuvre décrit à la règle 34 b) doit être situé dans le même plan axial que le feu ou les feux de tête de mât et, lorsque cela est possible, à une distance verticale de 2 mètres au moins au-dessus du feu de tête de mât avant, à condition d’être porté à une distance verticale d’au moins 2 mètres au-dessus ou au-dessous du feu de tête de mât arrière. S’il n’y a qu’un seul feu de tête de mât, le feu de manœuvre, s’il existe, doit être installé à l’endroit le plus visible, à une distance verticale d’au moins deux mètres du feu de tête de mât.
 
-## 13. Engins à grande vitesse
+## 13. Engins à grande vitesse[^68]
 
-Le feu de tête de mât des engins à grande vitesse dont le rapport longueur/largeur est inférieur à 3.0 peut être placé à une hauteur qui, par rapport à la largeur de l’engin, est inférieur à celle prescrite au par. 2 a) i) de la présente annexe, à condition que l’angle à la base du triangle isocèle formé par le feu de tête de mât et les feux de côté, vus de face, ne soit pas inférieur à 27°.
+a) Le feu de tête de mât des engins à grande vitesse peut être placé à une hauteur qui, par rapport à la largeur de l’engin, est inférieure à celle qui est prescrite au par. 2 a) i) de la présente annexe, à condition que l’angle à la base du triangle isocèle formé par le feu de tête de mât et les feux de côté, vus de face, ne soit pas inférieur à 27°.
+
+b) À bord des engins à grande vitesse d’une longueur égale ou supérieure à 50 mètres la distance verticale requise entre le feu du mât avant et celui du mât principal, que le par. 2 a) ii) de la présente annexe fixe à 4,5 mètres, peut être modifiée à condition que sa valeur ne soit pas inférieure à celle qui est déterminée en appliquant la formule suivante:
+
+y=(a+ 17ψ)C1000+2
+
+Dans cette formule:
+
+- y est la hauteur, exprimée en mètres, du feu du mât principal au-dessus du feu du mât avant;
+- a est la hauteur, exprimée en mètres, du feu du mât avant au-dessus de la surface de l’eau, en cours d’exploitation;
+- ψ est l’assiette en cours d’exploitation, exprimée en degrés;
+- C est la distance horizontale qui sépare les feux de tête de mât, exprimée en mètres.
 
 ## 14. Agrément
 
@@ -894,9 +913,7 @@ Annexe III
 
 a) Fréquences et portée sonore
 
-La fréquence fondamentale du signal doit être comprise entre 70 et 700 Hz.
-
-La portée sonore du signal d’un sifflet est déterminée par les fréquences, qui peuvent comprendre la fréquence fondamentale, une ou plusieurs fréquences plus élevées, situées entre 180 et 700 Hz (±1 pour cent) et fournissant les niveaux de pression acoustique spécifiés à la section 1 c) ci-dessous.
+La fréquence fondamentale du signal doit être comprise entre 70 et 700 Hz. La portée sonore du signal d’un sifflet est déterminée par ces fréquences, qui peuvent comprendre la fréquence fondamentale et/ou une ou plusieurs fréquences plus élevées, situées entre 180 et 700 Hz (±1 pour cent) pour un navire de longueur égale ou supérieure à 20 mètres, ou situées entre 180 et 2100 Hz (±1 pour cent) pour un navire de longueur inférieure à 20 mètres, et fournissant les niveaux de pression acoustique spécifiés au par. 1 c) ci-dessous.
 
 b) Limites des fréquences fondamentales
 
@@ -908,18 +925,22 @@ Afin de garantir une grande variété dans les caractéristiques des sifflets, l
 
 c) Intensité du signal et portée sonore
 
-Un sifflet installé à bord d’un navire doit assurer dans la direction de son intensité maximale, à une distance de 1 mètre et dans au moins une bande d’un tiers d’octave située dans la gamme des fréquences 180 à 700 Hz (±1 %), un niveau de pression acoustique au moins égal à la valeur appropriée du tableau ci-après.
+Un sifflet installé à bord d’un navire doit assurer, dans la direction de son intensité maximale, à une distance de 1 mètre et dans au moins une bande d’un tiers d’octave située dans la gamme de fréquences 180 – 700 Hz (±1 pour cent) pour un navire de longueur égale ou supérieure à 20 mètres, ou 180 – 2 100 Hz (±1 pour cent) pour un navire de longueur inférieure à 20 mètres, un niveau de pression acoustique au moins égal à la valeur appropriée du tableau ci-après.
 
 | Longueur du navire en mètres | Niveau de pression acoustique<br>à un mètre en décibels, <br>référence de 2 × 10<sup>–5</sup> N/m<sup>2</sup><br>(bandes d’un tiers d’octave) | Portée sonore<br>en miles marins |
 |---|---|---|
 | 200 et plus | 143 | 2 |
 | 75 et plus mais moins de 200 | 138 | 1,5 |
 | 20 et plus mais moins de 75 | 130 | 1 |
-| moins de 20 | 120 | 0,5 |
+|  | 120<sup>*1</sup> |  |
+| Moins de 20 | 115<sup>*2</sup> | 0,5 |
+|  | 111<sup>*3</sup> |  |
 
-La portée sonore a été indiquée dans ce tableau à titre d’information. Elle correspond approximativement à la distance à laquelle un sifflet peut être entendu sur son axe avant avec une probabilité de 90 pour cent en air calme, à bord d’un navire où le niveau du bruit de fond aux postes d’écoute est moyen (soit 68 dB dans la bande d’octave centrée sur la fréquence 250 Hz et à 63 dB dans la bande d’octave centrée sur 500 Hz).
+*<sup>1</sup> Lorsque les fréquences mesurées sont comprises entre 180 et 450 Hz
 
-Dans la pratique, la distance à laquelle un sifflet peut être entendu est très variable et dépend beaucoup des conditions météorologiques. Les valeurs indiquées peuvent être considérées comme caractéristiques mais, en cas de vent violent ou lorsque le niveau du bruit aux postes d’écoute est élevé, la portée sonore peut être très réduite.
+*<sup>2</sup> Lorsque les fréquences mesurées sont comprises entre 450 et 800 Hz
+
+*<sup>3</sup> Lorsque les fréquences mesurées sont comprises entre 300 et 2 100 Hz
 
 d) Caractéristiques directionnelles
 
@@ -947,7 +968,7 @@ Une cloche, un gong ou tout autre dispositif ayant des caractéristiques acousti
 
 b) Construction
 
-Les cloches et les gongs doivent être construits en un matériau résistant à la corrosion et conçus de manière à émettre un son clair. Le diamètre de l’ouverture de la cloche ne doit pas être inférieur à 300 millimètres sur les navires de longueur égale ou supérieure à 20 mètres et à 200 millimètres sur les navires de longueur égale ou supérieure à 12 mètres mais inférieure à 20 mètres. Lorsque cela est possible, il est recommandé d’installer un battant de cloche à commande mécanique de manière à garantir une force d’impact constante, mais il doit être possible de l’actionner à la main. La masse du battant ne doit pas être inférieure à 3 pour cent de celle de la cloche.
+Les cloches et les gongs doivent être construits en un matériau résistant à la corrosion et conçus de manière à émettre un son clair. Le diamètre de l’ouverture de la cloche ne doit pas être inférieur à 300 millimètres pour les navires de longueur égale ou supérieure à 20 mètres. Lorsque cela est possible, il est recommandé d’installer un battant de cloche à commande mécanique, de manière à garantir une force d’impact constante, mais il doit être possible de l’actionner à la main. La masse du battant ne doit pas être inférieure à 3 pour cent de celle de la cloche.
 
 ## 3. Agrément
 
@@ -1054,7 +1075,6 @@ octobre 1991
 | Îles Falkland et dépendances | 8 août | 1977 A | 15 juillet | 1977 |
 | Îles Gilbert | 8 août | 1977 A | 15 juillet | 1977 |
 | Îles Pitcairn | 8 août | 1977 A | 15 juillet | 1977 |
-| Îles Salomon | 8 août | 1977 A | 15 juillet | 1977 |
 | Îles Turques et Caïques | 8 août | 1977 A | 15 juillet | 1977 |
 | Îles Vierges britanniques | 8 août | 1977 A | 15 juillet | 1977 |
 | Jersey | 15 juillet | 1977 A | 15 juillet | 1977 |
@@ -1086,7 +1106,7 @@ octobre 1991
 | Maurice | 26 mai | 1989 A | 26 mai | 1989 |
 | Mexique | 8 avril | 1976 A | 15 juillet | 1977 |
 | Monaco | 18 janvier | 1977 A | 15 juillet | 1977 |
-| Nigéria | 17 janvier | 1974 A | 15 juillet | 1977 |
+| Myanmar | 11 novembre | 1987 Si | 11 novembre | 1987 |
 | Norvège | 13 août | 1974 | 15 juillet | 1977 |
 | Nouvelle-Zélande | 26 novembre | 1976 | 15 juillet | 1977 |
 | Oman | 25 avril | 1985 A | 25 avril | 1985 |
@@ -1143,56 +1163,65 @@ Le Gouvernement canadien ne considère donc pas qu’il lui est interdit de pré
 [^4]: RS 0.120
 [^5]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^6]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
-[^7]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^7]: Nouvelle teneur selon la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
 [^8]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^9]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
-[^10]: Introduit par les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
-[^11]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
-[^12]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
-[^13]: Nouvelle teneur selon les Am. du 19 oct. 1989, en vigueur depuis le 19 avril 1991 (RO 1991 1346).
-[^14]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^15]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^16]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^9]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^10]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
+[^11]: Introduite par la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^12]: Nouvelle teneur selon la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^13]: Introduit par les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
+[^14]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
+[^15]: Nouvelle teneur selon les Am. du 19 nov. 1987, en vigueur depuis le 19 nov. 1989 (RO 1989 1763).
+[^16]: Nouvelle teneur selon les Am. du 19 oct. 1989, en vigueur depuis le 19 avril 1991 (RO 1991 1346).
 [^17]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^18]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^19]: Nouvelle teneur selon les Am.du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^19]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^20]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^21]: Nouveau terme selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^22]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^23]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^24]: Anciennement paragraphe g). Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^25]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^26]: Nouveau chiffre selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^27]: Mots supprimés par les Am. du 4 nov. 1993, avec effet pour la Suisse au 4 nov. 1995 (RO 2012 6273).
-[^28]: Mots supprimés par les Am. du 4 nov. 1993, avec effet pour la Suisse au 4 nov. 1995 (RO 2012 6273).
-[^29]: Nouvelle teneur selon les Am. du 4 nov. 1993, en vigueur pour la Suisse depuis le 4 nov. 1995 (RO 2012 6273).
-[^30]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^31]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^32]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^33]: Nouvelle référence selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^34]: Anciennement alinéa iv. Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^21]: Introduit par la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^22]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^23]: Introduit par la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^24]: Anciennement par. c). Nouvelle teneur selon les Am.du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^25]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^26]: Nouveau terme selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^27]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^28]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^29]: Anciennement paragraphe g). Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^30]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^31]: Nouveau chiffre selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^32]: Mots supprimés par les Am. du 4 nov. 1993, avec effet pour la Suisse au 4 nov. 1995 (RO 2012 6273).
+[^33]: Mots supprimés par les Am. du 4 nov. 1993, avec effet pour la Suisse au 4 nov. 1995 (RO 2012 6273).
+[^34]: Nouvelle teneur selon les Am. du 4 nov. 1993, en vigueur pour la Suisse depuis le 4 nov. 1995 (RO 2012 6273).
 [^35]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^36]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^36]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^37]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^38]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^39]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^40]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^41]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^42]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^43]: Anciennement lettre d).
-[^44]: Anciennement lettre e).
-[^45]: Anciennement lettre f).
-[^46]: Anciennement lettre g).
-[^47]: Nouvelle référence selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^48]: Anciennement lettre h).
-[^49]: Anciennement lettre i).
-[^50]: Nouvelle référence selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^51]: Deux dernières phrases introduites par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^52]: Nouveau mot selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876)
-[^53]: [RO 1965 698]
-[^54]: Introduit par les Am. du 19 nov. 1981, en vigueur dupuis le 1er juin 1983 (RO 1983 876).
-[^55]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^56]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^57]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^58]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^59]: Sans objet dans le texte français
+[^38]: Nouvelle référence selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^39]: Anciennement alinéa iv. Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^40]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^41]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^42]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^43]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^44]: Nouvelle teneur selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^45]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^46]: Nouvelle teneur selon la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^47]: Nouvelle teneur selon la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^48]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^49]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^50]: Anciennement lettre d).
+[^51]: Anciennement lettre e).
+[^52]: Anciennement lettre f).
+[^53]: Anciennement lettre g).
+[^54]: Nouvelle référence selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^55]: Introduit par la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
+[^56]: Anciennement lettre h) puis i).
+[^57]: Anciennement lettre i) puis j).
+[^58]: Nouvelle référence selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^59]: Deux dernières phrases introduites par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^60]: Nouveau mot selon les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876)
+[^61]: [RO 1965 698]
+[^62]: Introduit par les Am. du 19 nov. 1981, en vigueur dupuis le 1er juin 1983 (RO 1983 876).
+[^63]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^64]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^65]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^66]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
+[^67]: Sans objet dans le texte français
+[^68]: Se reporter au Recueil international de règles de sécurité applicables aux engins à grande vitesse de 1994 et au Recueil international de règles de sécurité applicables aux engins à grande vitesse, 2000.
