@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20041101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 19 ottobre 2004)
+del 7 dicembre 1998 (Stato 23 novembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -273,27 +273,25 @@ Attribuzione di quote del contingente doganale
 
 L’Ufficio federale attribuisce le quote del contingente doganale in base ai seguenti
 criteri:
+a.
 
 14
 
 4
 
-a.
-
 35 per cento conformemente alle importazioni all’ADFC e all’ADC effettuate nei tre anni precedenti;
-
-b.
-
-65 per cento conformemente ai quantitativi di verdure indigene fresche
-destinate alla trasformazione, che sono stati ritirati nei tre anni precedenti
 
 Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 936).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
+b.
+
 916.121.10
 
+65 per cento conformemente ai quantitativi di verdure indigene fresche
+destinate alla trasformazione, che sono stati ritirati nei tre anni precedenti
 conformemente a un giustificativo o in virtù di un mandato di trasformazione.
 
 Sezione 3
@@ -315,10 +313,8 @@ rale liberi parti del contingente doganale per l’importazione.
 3 A seconda del fabbisogno del mercato e dell’offerta indigena, l’Ufficio federale
 
 può aumentare il contingente doganale n. 13.
-4 Per importazioni dalla Comunità europea nel quadro delle quote di contingente
+4 ...17
 
-doganale attribuite secondo l’ordine di accettazione delle dichiarazioni all’atto dello
-sdoganamento elettronico viene applicata l’aliquota di dazio del contingente doganale n. 105 fino al suo esaurimento.17
 Art. 1318
 
 Scaglionamento temporale del contingente doganale
@@ -338,6 +334,7 @@ all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati n
 aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
 queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
 3 ...20
+
 15
 16
 17
@@ -348,7 +345,8 @@ queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ot
 RS 632.421.0
 Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
 dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
-Introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Abrogato n. III 2 dell’O
+del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4599).
 Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu. 2002
 (RU 2002 936).
 Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
@@ -892,7 +890,7 @@ Legumi da granella, anche sgranati, freschi o refrigerati:
 – – altri
 – fagioli (Vigna spp., Phaseolus spp.):
 – – piattoni
-– – fagiolini ”long beans”
+– – fagiolini «long beans»
 – – fagiolini extrafini (500 pezzi min. per kg)
 – – altri
 – altri legumi da granella:
