@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/163"
 title: "Ordonnance du 7 décembre 1998 concernant le contingentement de la production laitière (Ordonnance sur le contingentement laitier, OCL)"
 short: "OCL"
 lang: "fr"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20010501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20010501-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant le contingentement de la production laitière
 (Ordonnance sur le contingentement laitier, OCL)
-du 7 décembre 1998 (Etat le 29 mai 2001)
+du 7 décembre 1998 (Etat le 28 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 1, 32, al. 1 et 2, 36, al. 2 et 177, al. 1, de la loi du 29 avril 1998 sur
@@ -253,30 +253,32 @@ d.
 avoir porté depuis au moins quatre mois ou avoir vêlé moins de deux mois
 auparavant au moment de leur arrivée dans l’exploitation de l’acheteur.
 
-2 Les demandes de contingent supplémentaire, accompagnées des pièces justificatives requises, doivent être adressées, le 31 décembre au plus tard, au service désigné
-à cet effet par le canton. Après examen du dossier, ce service transmet la demande
-pour décision au service administratif compétent, en donnant son avis.
-
+2 Les demandes de contingent supplémentaire, accompagnées des pièces justificatives requises, doivent être adressées, au service désigné à cet effet par le canton, dans
+les 60 jours à compter de l'achat.11 Après examen du dossier, ce service transmet la
+demande pour décision au service administratif compétent, en donnant son avis.
 8
 9
 10
+11
 
 4
 
 Introduite par le ch. I de l’O du 16 mai 2001 (RO 2001 1410).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 404).
 Abrogée par le ch. I de l’O du 10 janv. 2001 (RO 2001 841).
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3553).
 
 Contingentement laitier
 
 916.350.1
 
-3 Le contingent supplémentaire s’élève à 2000 kg par animal acheté.11
+3 Le contingent supplémentaire s’élève à 2000 kg par animal acheté.12
 4 Le service administratif attribue le contingent supplémentaire pour l’année laitière
 suivant l’achat des animaux.
 5 Les producteurs qui se voient attribuer un contingent supplémentaire doivent garder les
 animaux provenant de la région de montagne dans leur exploitation pendant au moins six
-mois à compter de l’achat.12
+mois à compter de l’achat.13
 
 Section 4
 
@@ -308,10 +310,10 @@ Communication des données par l’office
 
 1 Dans le courant de l’année laitière, l’office communique au service administratif:
 
-11
 12
 13
 14
+15
 
 a.
 
@@ -325,12 +327,12 @@ c.
 
 l’exploitation des producteurs qui peuvent prouver qu’ils fournissent les
 prestations écologiques requises en vertu de l’art. 16 de l’ordonnance du
-7 décembre 1998 sur les paiements directs13;
+7 décembre 1998 sur les paiements directs14;
 
 d.
 
 l’exploitation d’estivage des producteurs qui respectent les conditions fixées
-l’art. 6 de l’ordonnance du 7 décembre 1998 sur les contributions d’estivage14;
+l’art. 6 de l’ordonnance du 7 décembre 1998 sur les contributions d’estivage15;
 
 Nouvelle teneur selon le ch. I de l’O du 16 mai 2001 (RO 2001 1410).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
@@ -353,7 +355,7 @@ région de montagne.
 2 S’agissant de la surface agricole utile et du nombre de vaches, les données perti-
 
 nentes relevées le jour de référence visé à l’art. 5 de l’ordonnance du 7 décembre
-1998 sur les données agricoles15 font foi.
+1998 sur les données agricoles16 font foi.
 
 Section 5
 
@@ -399,7 +401,7 @@ producteur doit verser une taxe de 60 centimes par kilo commercialisé au-delà 
 5000 kg.
 2 La quantité de lait imputable à un contingent est déterminée:
 
-15
+16
 
 6
 
@@ -546,9 +548,9 @@ y réglemente la portée, les conditions et la rétribution des prestations exig
 que la procédure.
 2 Le mandat de prestation est adjugé en procédure invitant à soumissionner confor-
 
-mément à la loi fédérale du 16 décembre 1994 sur les marchés publics16.
+mément à la loi fédérale du 16 décembre 1994 sur les marchés publics17.
 
-16
+17
 
 8
 
@@ -598,15 +600,15 @@ ont produit du lait dans plusieurs unités de production et bénéficié jusqu�
 contingent séparé pour chaque unité.
 3 En ce qui concerne les producteurs des cantons du Tessin et du Valais, les contingents gelés et loués temporairement, via le fond établi à cet effet, aux fédérations
 laitières concernées en vertu de l’art. 2, al. 9, de l’arrêté du 16 décembre 1988 sur
-l’économie laitière17 et des dispositions selon l’art 46, al. 3, de l’ordonnance du
+l’économie laitière18 et des dispositions selon l’art 46, al. 3, de l’ordonnance du
 26 avril 1993 sur le contingentement laitier dans la région de plaine et en zone de
-montagne I18 (OCLP), ou selon l’art. 43, al. 3, de l’ordonnance du 26 avril 1993 sur
-le contingentement laitier dans les zones de montagne II à IV19 (OCLM), ces contingents reviennent aux donneurs en location et sont de nouveau considérés comme
+montagne I19 (OCLP), ou selon l’art. 43, al. 3, de l’ordonnance du 26 avril 1993 sur
+le contingentement laitier dans les zones de montagne II à IV20 (OCLM), ces contingents reviennent aux donneurs en location et sont de nouveau considérés comme
 gelés à partir du 1er mai 1999. Les contingents gelés et vendus en vertu de ces mê-
 
-17
 18
 19
+20
 
 [RO 1989 504, 1991 857 appendice ch. 31, 1992 288 annexe ch. 55, 1993 325 ch. I 14,
 1994 1634 ch. I 4, 1995 2077. RO 1998 3033 annexe let. m]
@@ -631,7 +633,7 @@ Assentiment du bailleur
 
 avant l’échéance du bail qu’avec l’assentiment du bailleur. Cet assentiment n’est pas
 requis si le bail est reconduit conformément à l’art. 8, al. 1, de la loi fédérale du 4
-octobre 1985 sur le bail à ferme agricole20.21
+octobre 1985 sur le bail à ferme agricole21.22
 2 L’assentiment du bailleur n’est pas requis en cas de transfert définitif d’un contingent acquis avec des terres affermées.
 
 Art. 30
@@ -640,7 +642,7 @@ Communautés partielles d’exploitation
 
 1 Les contrats portant sur le regroupement de la production laitière conclus dans la
 
-cadre d’une communauté partielle d’exploitation (art. 4 OCLP22 et art. 4 OCLM23)
+cadre d’une communauté partielle d’exploitation (art. 4 OCLP23 et art. 4 OCLM24)
 sont reconnus comme des accords de transfert temporaire du contingent laitier
 (art. 3).
 2 Le service administratif relève les données dont il a besoin pour décider le transfert
@@ -664,13 +666,13 @@ Art. 32
 Contingents gelés
 
 Les contingents gelés pendant la durée de validité de l’arrêté du 16 décembre 1988
-sur l’économie laitière24 continuent d’être considérés comme gelés.
+sur l’économie laitière25 continuent d’être considérés comme gelés.
 
-20
 21
 22
 23
 24
+25
 
 10
 
@@ -739,9 +741,9 @@ Art. 35
 Décompte des contingents pour l’année laitière 1998/99
 
 Pour l’année laitière 1998/99, le décompte des contingents est établi conformément
-aux dispositions de l’OCLP25 et de l’OCLM26.
-25
+aux dispositions de l’OCLP26 et de l’OCLM27.
 26
+27
 
 [RO 1993 1631, 1994 2056, 1995 3086, 1996 1177, 1997 2135, 1998 1198. RO 1999
 295 art. 2 let. a]
@@ -760,7 +762,7 @@ Modification de surfaces entre producteurs laitiers
 
 Si les producteurs ne sont pas parvenus à un accord au sujet des conséquences d’une
 modification de surfaces, intervenue du 1er mai 1998 au 30 avril 1999, sur le contingentement laitier, les contingents sont adaptés conformément aux dispositions de
-l’OCLP27 et de l’OCLM28.
+l’OCLP28 et de l’OCLM29.
 
 Section 9
 
@@ -769,8 +771,8 @@ Entrée en vigueur
 Art. 37
 La présente ordonnance entre en vigueur le 1er mai 1999.
 
-27
 28
+29
 
 12
 
