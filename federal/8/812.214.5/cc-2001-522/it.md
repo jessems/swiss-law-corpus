@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Ordinanza del 9 novembre 2001 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (OEAT)"
 short: "OEAT"
 lang: "it"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20021101-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per gli agenti terapeutici
 812.214.5
 
 (OEAT)
-del 9 novembre 2001 (Stato 22 ottobre 2002)
+del 9 novembre 2001 (Stato 16 marzo 2004)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 72 lettera f della legge del 15 dicembre 20001 sugli agenti terapeutici
@@ -25,7 +25,6 @@ visto l’articolo 72 lettera f della legge del 15 dicembre 20001 sugli agenti t
 visto l’articolo 69 dell’ordinanza del 29 maggio 19962 sugli stupefacenti (OStup);
 visto l’articolo 30 dell’ordinanza del 29 maggio 19963 sui precursori,
 ordina:
-
 Art. 1
 
 Oggetto
@@ -38,7 +37,8 @@ prestazioni di servizio;
 
 b.
 
-nell’ambito dei medicamenti per uso veterinario: per autorizzazioni, controlli e prestazioni di servizio;
+nell’ambito dei medicamenti per uso veterinario: per autorizzazioni, controlli
+e prestazioni di servizio;
 
 c.
 
@@ -91,7 +91,6 @@ RS 812.121.3
 1
 
 812.214.5
-
 Art. 3
 
 Sostanze terapeutiche
@@ -108,8 +107,9 @@ Art. 4
 Determinazione degli emolumenti per autorizzazioni,
 controlli e prestazioni di servizio
 
-1 Gli emolumenti per autorizzazioni, controlli e prestazioni di servizio comprendono:
+1 Gli emolumenti per autorizzazioni, controlli e prestazioni di servizio compren-
 
+dono:
 a.
 
 gli importi previsti nell’allegato;
@@ -176,7 +176,9 @@ b.
 
 il prezzo di fabbrica per la consegna di un medicamento applicato alle confezioni dal titolare dell’omologazione.
 
-2 Il titolare dell’omologazione deve presentare su richiesta una dichiarazione autonoma e la prova della correttezza della propria dichiarazione.
+2 Il titolare dell’omologazione deve presentare su richiesta una dichiarazione auto-
+
+noma e la prova della correttezza della propria dichiarazione.
 3 L’emolumento per la vendita è determinato sulla base della dichiarazione auto-
 
 noma.
@@ -211,8 +213,8 @@ Anticipo
 in caso di mora, l’Istituto può esigere dagli assoggettati un congruo anticipo per
 autorizzazioni, controlli o prestazioni di servizio.
 2 Possono essere chiesti acconti sull’emolumento per la vendita. Questi non possono
-superare i due terzi dell’emolumento stimato per l’anno civile.
 
+superare i due terzi dell’emolumento stimato per l’anno civile.
 Art. 9
 
 Decisione sugli emolumenti
@@ -221,14 +223,15 @@ Decisione sugli emolumenti
 
 vizio.
 2 L’emolumento riscosso per la vendita è deciso all’inizio di ogni anno civile per
+
 l’anno precedente.
 3 All’estero gli emolumenti sono pagati nella moneta locale. Il corso di cambio è
+
 stabilito secondo le istruzioni dell’Amministrazione federale delle finanze.
 
 3
 
 812.214.5
-
 Art. 10
 
 Sostanze terapeutiche
@@ -254,8 +257,8 @@ Prescrizione
 
 1 Il credito dell’emolumento si prescrive in cinque anni a decorrere dall’esigibilità.
 2 La prescrizione è interrotta da qualsiasi atto amministrativo mediante il quale è
-fatto valere il credito nei confronti dell’assoggettato.
 
+fatto valere il credito nei confronti dell’assoggettato.
 Art. 12
 
 Entrata in vigore
@@ -267,15 +270,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 Emolumenti dell’Istituto svizzero per gli agenti terapeutici
 
 812.214.5
-
 Allegato4
 (art. 4–7)
 
 I. Emolumenti concernenti i medicamenti per uso umano
 franchi
 1 Esame di una domanda per il rilascio di un’autorizzazione di
-omologazione per
 
+omologazione per
 a.
 
 un medicamento a base di un principio attivo nuovo
@@ -289,11 +291,15 @@ procedura accelerata
 
 60 000.–
 
-c. un procedimento di fabbricazione
-2 Esame di una domanda per il rilascio di un’autorizzazione di omologazione con procedura semplificata per
+un procedimento di fabbricazione
 
 25 000.–
 
+c.
+
+2 Esame di una domanda per il rilascio di un’autorizzazione di omolo-
+
+gazione con procedura semplificata per
 a.
 
 un medicamento a base di principi attivi noti
@@ -307,13 +313,16 @@ accelerata
 
 35 000.–
 
+c.
+
 un medicamento della medicina complementare a base di un
 principio attivo nuovo
 
 6 000.–
 
-un medicamento della medicina complementare a base di
-principi attivi noti
+d.
+
+un medicamento della medicina complementare a base di principi attivi noti
 
 3 000.–
 
@@ -329,9 +338,6 @@ un medicamento importato secondo l’articolo 14 capoverso 2
 LATer
 
 1 000.–
-
-c.
-d.
 
 g.
 
@@ -373,8 +379,8 @@ autorizzazione
 
 2 000.–
 
-Aggiornato dal n. I dell’O dell’Istituto del 12 set. 2002, in vigore dal 1° nov. 2002
-(RU 2002 3321).
+Aggiornato dal n. I delle O dell’Istituto del 12 set. 2002 (RU 2002 3321) e del
+12 feb. 2004, in vigore dal 1° lug. 2004 (RU 2004 1367).
 
 5
 
@@ -412,14 +418,10 @@ senza perizia scientifica
 1 000.–
 250.–
 
-f.
-
 la modifica di un medicamento della medicina complementare
 soggetta all’obbligo di autorizzazione
 
 1 000.–
-
-g.
 
 la modifica di un medicamento della medicina complementare
 soggetta all’obbligo di autorizzazione nell’ambito di una
@@ -429,6 +431,9 @@ domanda cumulativa
 
 1 000.–
 250.–
+
+f.
+g.
 
 h.
 
@@ -526,29 +531,25 @@ fabbricazione
 
 500.–
 
-di un’autorizzazione per l’importazione o l’esportazione di un
-medicamento, di sangue o di un suo derivato
-10 Notifica di medicamenti tradizionalmente omeopatici o antroposofici senza l’indicazione di un campo di applicazione o della posologia raccomandata
-11 Ricezione di
 c.
 
+di un’autorizzazione per l’importazione o l’esportazione di un
+medicamento, di sangue o di un suo derivato
+10 Notifica di medicamenti tradizionalmente omeopatici o antroposofici senza l’indicazione di un campo di applicazione o della
+posologia raccomandata
+11 Ricezione di
 a.
 
 una modifica di un medicamento soggetta a notifica
 
-b.
-
-un esperimento clinico con un medicamento
+b. un esperimento clinico con un medicamento
+12 Rilascio o conferma di
+a.
 
 100.–
-
 200.–
 500.–
 1 000.–
-
-12 Rilascio o conferma di
-
-a.
 
 un certificato d’esercizio, di liberazione di partite, d’importazione o d’esportazione
 
@@ -576,9 +577,9 @@ o esportazione
 
 75.–
 
-2 Esame di una domanda per un’autorizzazione generale d’importa-
+2 Esame di una domanda per un’autorizzazione generale
 
-zione o d’esportazione
+d’importazione o d’esportazione
 
 200.–
 
@@ -607,15 +608,20 @@ franchi
 3 Ricezione di una notifica di esperimenti clinici con dispositivi
 
 medici
+
+1 000.–
+
 4 Esame di una domanda per la concessione di un’autorizzazione
+
 eccezionale per l’immissione in commercio di un dispositivo medico
 non conforme
+
+1 000.–
+
 5 Rilascio di un certificato d’importazione o d’esportazione per un
+
 dispositivo medico
 
-1 000.–
-
-1 000.–
 100.–
 
 IV. Emolumenti per medicamenti per uso veterinario
@@ -635,10 +641,13 @@ un medicamento a base di un principio attivo noto
 
 1 500.–
 
-c. un medicamento in co-marketing
-2 Esame di una domanda per il riconoscimento di
+c.
+
+un medicamento in co-marketing
 
 500.–
+
+2 Esame di una domanda per il riconoscimento di
 
 a.
 
@@ -660,8 +669,6 @@ modifiche di un Formularium o di una monografia per preparati di un Formularium
 
 3 Esame di una domanda per
 
-8
-
 a.
 
 la modifica di un medicamento soggetta all’obbligo di
@@ -677,28 +684,24 @@ autorizzazione nell’ambito di una domanda cumulativa
 1 000.–
 250.–
 
-c.
-
 la modifica di un medicamento soggetta all’obbligo di
 autorizzazione, senza perizia scientifica
 
 500.–
 
+c.
 d.
+
+e.
+
+8
 
 la modifica di un medicamento soggetta all’obbligo di
 autorizzazione, senza perizia scientifica nell’ambito di una
 domanda cumulativa
 – per il primo medicamento
 – per ogni altro medicamento
-
-e.
-
 la proroga dell’omologazione di un medicamento
-
-f.
-
-la modifica di dati e testi sui contenitori e sul materiale
 
 1 000.–
 
@@ -712,6 +715,9 @@ Emolumenti dell’Istituto svizzero per gli agenti terapeutici
 
 franchi
 
+f.
+
+la modifica di dati e testi sui contenitori e sul materiale
 d’imballaggio di un medicamento (escluso il foglietto
 illustrativo) soggetta all’obbligo di autorizzazione
 4 Controllo degli oneri e delle condizioni in caso di Monitored
@@ -728,9 +734,14 @@ Release
 
 a.
 
-un certificato d’esercizio, di liberazione di partite,
+un certificato d’esercizio, di
 d’importazione o d’esportazione
 
+liberazione
+
+di
+
+partite,
 100.–
 
 b.
@@ -748,9 +759,13 @@ un allegato a un certificato
 V. Emolumenti per la vendita
 Livello
 
-Prezzo di fabbrica per la consegna di un medicamento, in franchi
+Prezzo di fabbrica per la consegna
+di un medicamento
+in franchi
 
-Emolumento per confezione venduta, in franchi
+Emolumento per
+confezione venduta
+in franchi
 
 1
 2
@@ -765,34 +780,46 @@ Emolumento per confezione venduta, in franchi
 11
 12
 13
+14
+15
 
-0–1.99
-2–4.99
-5–10.99
-11–16.99
-17–21.99
-22–27.99
-28–41.99
-42–55.99
-65–90.99
+0– 1.99
+2– 4.99
+5– 10.99
+11– 16.99
+17– 21.99
+22– 27.99
+28– 41.99
+42– 55.99
+56– 90.99
 91–121.99
 122–194.99
 195–364.99
-da 365
+365–499.99
+500–999.99
+da 1000
 
-–.01
-–.03
-–.06
-–.1
+–.014
+–.042
+–.084
 –.14
-–.18
-–.25
+–.196
+–.252
 –.35
-–.4
-–.5
+–.49
+–.56
 –.7
-1.0
-1.5
+–.98
+1.4
+2.1
+3.1
+5.–
+
+9
+
+812.214.5
+
+Sostanze terapeutiche
 
 VI. Emolumenti per autorizzazioni d’esercizio e ispezioni
 franchi
@@ -816,13 +843,6 @@ c.
 l’importazione di medicamenti pronti per l’uso
 
 500.–
-9
-
-812.214.5
-
-Sostanze terapeutiche
-
-franchi
 
 d.
 
@@ -931,18 +951,18 @@ j. il commercio di prodotti chimici precursori
 
 i.
 
+10
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
+
 VII. Emolumenti amministrativi
 franchi
 
 Emolumento in funzione delle spese, all’ora
 
-10
-
 200.–
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
 
 VIII. Emolumenti per provvedimenti amministrativi particolari
 franchi

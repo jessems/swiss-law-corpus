@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Verordnung vom 9. November 2001 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung, HGebV)"
 short: "HGebV"
 lang: "de"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20021101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Heilmittelinstituts
 (Heilmittel-Gebührenverordnung, HGebV)
-vom 9. November 2001 (Stand am 22. Oktober 2002)
+vom 9. November 2001 (Stand am 16. März 2004)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
 gestützt auf Artikel 72 Buchstabe f des Heilmittelgesetzes vom
@@ -22,7 +22,6 @@ gestützt auf Artikel 72 Buchstabe f des Heilmittelgesetzes vom
 und Artikel 69 der Betäubungsmittelverordnung vom 29. Mai 19962 (BetmV)
 sowie Artikel 30 der Vorläuferverordnung vom 29. Mai 19963,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -39,8 +38,7 @@ im Bereich der Tierarzneimittel: für Bewilligungen, Kontrollen und Dienstleistu
 
 c.
 
-im Bereich der Medizinprodukte: für Bewilligungen, Kontrollen und
-Dienstleistungen;
+im Bereich der Medizinprodukte: für Bewilligungen, Kontrollen und Dienstleistungen;
 
 d.
 
@@ -74,10 +72,6 @@ c.
 
 wer eine besondere Verwaltungsmassnahme des Instituts veranlasst.
 
-2 Sind für eine Leistung mehrere Personen gebührenpflichtig, so haften sie solida-
-
-risch.
-
 AS 2001 3525
 1
 SR 812.21
@@ -90,15 +84,18 @@ SR 812.121.3
 
 812.214.5
 
-Art. 3
-
 Heilmittel
+
+2 Sind für eine Leistung mehrere Personen gebührenpflichtig, so haften sie solida-
+
+risch.
+Art. 3
 
 Gebührenerlass
 
-1 Gebühren können erlassen werden, wenn der Vertrieb von besonderen Arzneimit-
+1 Gebühren können erlassen werden, wenn der Vertrieb von besonderen Arznei-
 
-teln für seltene Krankheiten nur so gewährleistet werden kann.
+mitteln für seltene Krankheiten nur so gewährleistet werden kann.
 2 Der Gebührenerlass kann mit Auflagen verbunden werden.
 
 Art. 4
@@ -106,10 +103,9 @@ Art. 4
 Festsetzung der Gebühren für Bewilligungen, Kontrollen
 und Dienstleistungen
 
-1 Die Gebühren für Bewilligungen,
+1 Die
 
-Kontrollen und Dienstleistungen setzen sich
-
+Gebühren für Bewilligungen, Kontrollen und Dienstleistungen setzen sich
 zusammen aus:
 a.
 
@@ -140,6 +136,9 @@ Art. 5
 Festsetzung der Gebühren für Betriebsbewilligungen
 
 Die Gebühren für Betriebsbewilligungen setzen sich zusammen aus:
+
+2
+
 a.
 
 den Ansätzen im Anhang. Die einzelnen Ansätze werden kumulativ erhoben;
@@ -160,25 +159,23 @@ d.
 den Kosten für Arbeiten, welche das Institut durch Dritte erstellt, zuzüglich
 eines Verwaltungskostenzuschlags von höchstens 100 Franken.
 
+Gebühren des Schweizerischen Heilmittelinstituts
+
 Art. 6
+
+812.214.5
 
 Festsetzung der Verkaufsgebühr
 
-1 Die Verkaufsgebühr auf dem Verkauf von Arzneimitteln richtet sich nach dem An-
+1 Die Verkaufsgebühr auf dem Verkauf von Arzneimitteln richtet sich nach dem
 
-hang dieser Verordnung. Bemessungsgrundlagen sind:
+Anhang dieser Verordnung. Bemessungsgrundlagen sind:
 a.
-
-2
 
 die Anzahl der von der Zulassungsinhaberin in der Schweiz verkauften
 Packungen eines Arzneimittels;
 
-Gebühren des Schweizerischen Heilmittelinstituts
-
 b.
-
-812.214.5
 
 der durch die Zulassungsinhaberin für die Packungen angewendete Fabrikabgabepreis eines Arzneimittels.
 
@@ -229,11 +226,17 @@ Gebührenverfügung
 
 1 Die Gebühr wird unmittelbar nach dem Erbringen der Dienstleistung verfügt.
 2 Die Verkaufsgebühr wird zu Beginn jedes Kalenderjahres für das Vorjahr verfügt.
-3 Im Ausland sind die Gebühren in der enstprechenden Landeswährung zu bezahlen.
+3 Im Ausland sind die Gebühren in der entsprechenden Landeswährung zu bezahlen.
 
 Der Umrechnungskurs bestimmt sich nach den Weisungen der eidgenössischen
 Finanzverwaltung.
+
+3
+
+812.214.5
 Art. 10
+
+Heilmittel
 
 Fälligkeit
 
@@ -249,19 +252,14 @@ im Falle der Anfechtung mit der Rechtskraft des Beschwerdeentscheides.
 
 2 Die Zahlungsfrist beträgt 30 Tage nach Eintritt der Fälligkeit.
 
-3
-
-812.214.5
-
 Art. 11
-
-Heilmittel
 
 Verjährung
 
 1 Die Gebührenforderung verjährt fünf Jahre nach Eintritt der Fälligkeit.
-2 Die Verjährung wird durch jede Verwaltungshandlung, mit der die Gebührenforderung beim Pflichtigen geltend gemacht wird, unterbrochen.
+2 Die Verjährung wird durch jede Verwaltungshandlung, mit der die Gebührenforde-
 
+rung beim Pflichtigen geltend gemacht wird, unterbrochen.
 Art. 12
 
 Inkrafttreten
@@ -273,7 +271,6 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 Gebühren des Schweizerischen Heilmittelinstituts
 
 812.214.5
-
 Anhang4
 (Art. 4–7)
 
@@ -294,11 +291,11 @@ Verfahren;
 
 60 000.–
 
-c.
-
 für ein Herstellungsverfahren.
 
 25 000.–
+
+c.
 
 2 Prüfung eines Gesuchs um vereinfachte Erteilung einer Zulassungs-
 
@@ -324,7 +321,7 @@ Wirkstoff
 
 d.
 
-für ein Arzneimittel der Komplementärzmedizin mit bekannten
+für ein Arzneimittel der Komplementärmedizin mit bekannten
 Wirkstoffen
 
 3 000.–
@@ -385,8 +382,8 @@ genehmigungspflichtige Änderung eines Arzneimittels
 
 2 000.–
 
-Bereinigt gemäss Ziff. I der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
-(AS 2002 3321).
+Bereinigt gemäss Ziff. I der V des Instituts vom 12. Sept. 2002 (AS 2002 3321) und vom
+12. Febr. 2004, in Kraft seit 1. Juli 2004 (AS 2004 1367).
 
 5
 
@@ -423,14 +420,10 @@ wissenschaftliche Begutachtung im Rahmen eines Sammelgesuchs
 1 000.–
 250.–
 
-f.
-
 genehmigungspflichtige Änderung eines Arzneimittels
 der Komplementärmedizin
 
 1 000.–
-
-g.
 
 genehmigungspflichtige Änderung eines Arzneimittels
 der Komplementärmedizin im Rahmen eines Sammelgesuchs
@@ -439,6 +432,9 @@ der Komplementärmedizin im Rahmen eines Sammelgesuchs
 
 1 000.–
 250.–
+
+f.
+g.
 
 h.
 
@@ -695,10 +691,12 @@ Rahmen eines Sammelgesuchs
 250.–
 
 c.
-d.
 
 genehmigungspflichtige Änderung eines Arzneimittels ohne
 wissenschaftliche Begutachtung
+
+d.
+
 genehmigungspflichtige Änderung eines Arzneimittels ohne
 wissenschaftliche Begutachtung im Rahmen eines Sammelgesuchs
 – für das erste Arzneimittel
@@ -725,7 +723,6 @@ auf Behälter und Packungsmaterial eines Arzneimittels
 4 Kontrolle der Auflagen und Bedingungen beim Monitored Release
 
 eines Arzneimittels
-
 8
 
 750.–
@@ -775,6 +772,8 @@ Stufe
 11
 12
 13
+14
+15
 
 Fabrikabgabepreis des Arzneimittels
 in Franken
@@ -791,25 +790,29 @@ in Franken
 22– 27.99
 28– 41.99
 42– 55.99
-65– 90.99
+56– 90.99
 91–121.99
 122–194.99
 195–364.99
-ab 365
+365–499.99
+500–999.99
+ab 1000
 
-–.01
-–.03
-–.06
-–.1
+–.014
+–.042
+–.084
 –.14
-–.18
-–.25
+–.196
+–.252
 –.35
-–.4
-–.5
+–.49
+–.56
 –.7
-1.0
-1.5
+–.98
+1.4
+2.1
+3.1
+5.–
 
 VI. Gebühren für Betriebsbewilligungen und Inspektionen
 Franken
@@ -833,18 +836,19 @@ c.
 die Einfuhr von verwendungsfertigen Arzneimitteln
 
 500.–
+9
+
+812.214.5
+
+Heilmittel
+
+Franken
 
 d.
 
 die Ausfuhr von verwendungsfertigen Arzneimitteln
 
 500.–
-
-9
-
-812.214.5
-
-Heilmittel
 
 e.
 
@@ -854,13 +858,16 @@ den Handel mit Arzneimitteln von der Schweiz aus im Ausland
 
 f.
 
-die Entnahme von Blut für Transfusionen oder zur Herstellung von Arzneimitteln nach Artikel 34 HMG
+die Entnahme von Blut für Transfusionen oder zur Herstellung
+von Arzneimitteln nach Artikel 34 HMG
 
 500.–
 
 g.
 
 die Herstellung und Verarbeitung von Betäubungsmitteln
+
+500.–
 
 h.
 
@@ -873,15 +880,13 @@ i.
 
 den Handel mit und die Vermittlung von Betäubungsmitteln
 
-200.–
+500.–
 
 j.
 
 den Verkehr mit Vorläuferchemikalien
 
-500.–
-
-500.–
+200.–
 
 2 Prüfung eines Gesuchs um Änderung einer Betriebsbewilligung für
 
@@ -917,7 +922,8 @@ den Handel mit Arzneimitteln von der Schweiz aus im Ausland
 
 f.
 
-die Entnahme von Blut für Transfusionen oder zur Herstellung von Arzneimitteln nach Artikel 34 HMG
+die Entnahme von Blut für Transfusionen oder zur Herstellung
+von Arzneimitteln nach Artikel 34 HMG
 
 200.–
 
@@ -955,13 +961,6 @@ Franken
 
 Verwaltungsgebühr nach Aufwand pro Stunde
 
-200.–
-
-VIII. Gebühren für besondere Verwaltungsmassnahmen
-Franken
-
-besondere Verwaltungsmassnahmen nach Aufwand pro Stunde
-
 10
 
 200.–
@@ -969,6 +968,13 @@ besondere Verwaltungsmassnahmen nach Aufwand pro Stunde
 Gebühren des Schweizerischen Heilmittelinstituts
 
 812.214.5
+
+VIII. Gebühren für besondere Verwaltungsmassnahmen
+Franken
+
+besondere Verwaltungsmassnahmen nach Aufwand pro Stunde
+
+200.–
 
 IX. Gebühren für schriftliche Auskünfte
 Franken
