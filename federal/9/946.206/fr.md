@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2003-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20030410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20030410-fr-pdf-a.pdf"
+version: "2003-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20030625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20030625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République d’Irak1
 
 946.206
 
-du 7 août 1990 (Etat le 29 avril 2003)
+du 7 août 1990 (Etat le 8 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -24,40 +24,42 @@ arrête:
 
 Art. 14
 
-Interdiction de commerce
+Interdiction de fournir des biens d’équipement militaires
 
-1 Toute activité commerciale avec la République d’Irak est interdite.
-2 Sont notamment interdits:
+1 Sont interdits la fourniture, la vente et le courtage de biens d’armement à tous les
+
+destinataires en Irak à l’exception des Puissances occupantes.
+2
+
+L’al. 1 ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996
+sur le matériel de guerre5 et la loi du 13 décembre 1996 sur le contrôle des biens6
+ainsi que leurs ordonnances d’application ne sont pas applicables.
+Art. 1a7
+
+Biens culturels
+
+1
+
+Sont interdits l’importation, le transit, l’exportation, le commerce, le courtage,
+l’acquisition et toute autre forme de transfert de biens culturels irakiens qui ont été
+volés en République d’Irak, soustraits de la maîtrise de leurs ayants droits en Irak et
+contre la volonté de ces derniers ou exportés illégalement hors de la République
+d’Irak depuis le 2 août 1990.
+2
+L’exportation illégale d’un bien culturel irakien est présumée lorsqu’il est établi
+que celui-ci se trouvait en République d’Irak après le 2 août 1990.
+
+Art. 28
+
+Gel des avoirs
+
+1 Sont gelés les avoirs :
 
 a.
 
-l’importation et le transit de marchandises d’origine irakienne;
-
-b.
-
-l’exportation de marchandises à destination de la République d’Irak;
-
-c.
-
-l’achat et la vente de marchandises d’origine irakienne, ainsi que toute activité d’intermédiaire y relative;
-
-d.
-
-le transport de marchandises d’origine irakienne et la mise à disposition de
-capacités de fret (charter) à cet effet par des entreprises de transport routier,
-maritime ou aérien.
-
-3 L’utilisation de l’espace aérien suisse est interdite aux aéronefs en provenance ou à
-destination de l’Irak.5
-4 L’Office fédéral de l’aviation civile, en accord avec les services compétents du Département fédéral des affaires étrangères, peut autoriser des exceptions pour des motifs humanitaires ou pour tout autre motif d’intérêt général.6
-
-Art. 27
-
-Gel des avoirs et trafic des paiements
-
-1 Les avoirs appartenant au gouvernement irakien ou à des entreprises privées ou de
-
-secteur public ayant leur siège en Irak ou contrôlés par ces derniers sont gelés.
+appartenant à ou sous contrôle de l’ancien gouvernement irakien ou
+d’entreprises ou de corporations sous le contrôle de celui-ci. Les avoirs des
+représentations irakiennes en Suisse ne tombent pas sous le coup de ce gel;
 
 RO 1990 1316
 1
@@ -68,15 +70,15 @@ RS 946.231
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3959).
 4
-Nouvelle teneur selon le ch. I de l’O du 11 mars 1991 (RO 1991 784).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 5
-Introduit par le ch. I de l’O du 27 avril 1998, en vigueur depuis le 1er juin 1998
-(RO 1998 1487).
+RS 514.51
 6
-Introduit par le ch. I de l’O du 27 avril 1998, en vigueur depuis le 1er juin 1998
-(RO 1998 1487).
+RS 946.202
 7
-Nouvelle teneur selon le ch. I de l'O du 9 avril 2003 (RO 2003 864).
+Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+8
+Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 1
 
@@ -84,27 +86,53 @@ Nouvelle teneur selon le ch. I de l'O du 9 avril 2003 (RO 2003 864).
 
 Commerce extérieur
 
-2 Il est interdit de fournir des fonds au gouvernement irakien, à des entreprises de
+b.
 
-droit privé ou de droit public irakiennes ou à des entreprises contrôlées par ces derniers ou d’en mettre, directement ou indirectement, à leur disposition.
-3 Il est interdit de transférer des fonds à destination de l’Irak.
+appartenant à ou sous contrôle de hauts responsables de l’ancien gouvernement irakien ou des membres de leurs proches familles;
 
-Art. 2a8
+c.
 
-Déclaration obligatoire
+appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes
+contrôlées par des personnes visées par la let. b ou gérées par des personnes
+agissant au nom ou selon les instructions de personnes visées par la let. b.
 
-1 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
+2 Les personnes physiques ou morales visées par l’al. 1 sont mentionnées à l’annexe.
 
-coup du gel des avoirs défini à l’art. 2, al. 1, doit les déclarer sans délai au Secrétariat d’Etat à l’économie (seco).
+Le Département fédéral de l’économie établit l’annexe d’après les données de
+l’Organisation des Nations Unies.9
+3 Le Secrétariat d’Etat à l’économie (seco) peut, après avoir consulté les offices
+compétents du Département fédéral des affaires étrangères et du Département fédéral
+des finances, autoriser des versements prélevés sur des comptes bloqués et des
+transferts de biens en capital gelés afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.
+
+Art. 2a10
+
+Déclarations obligatoires11
+
+1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut
+
+admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent
+les déclarer sans délai au seco.12
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des
 avoirs gelés.
+3 Les personnes ou les institutions en possession de biens culturels au sens de
 
-Art. 2b9
+l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.13
+Art. 2b14
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 a.
+
+9
+10
+11
+12
+13
+14
+
+2
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
@@ -114,143 +142,103 @@ ou autres revenus ou plus-values engendrés par des biens en capital; les crédi
 de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
 fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
-b.
-
-gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers.
-
-Art. 310
-
-Garanties
-
-Les paiements de garanties d’offre, d’acompte et d’exécution, tout comme les garanties portant sur d’autres affaires avec des personnes physiques ou morales, de
-droit privé ou de droit public, de l’Etat du Koweït, qui ont été exécutées avant
-l’entrée en vigueur de la présente ordonnance, restent interdits, à moins que la partie
-qui en exige l’exécution apporte la preuve qu’elle détient les documents de garantie
-à bon droit. Les garanties de ce type, dont la validité est arrivée à échéance pendant
-l’embargo et qui n’ont pas été prolongées, sont considérées comme éteintes.
-
-8
-9
-10
-
-2
-
+Cet alinéa entre en vigueur à une date ultérieure.
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
+Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 1998, en vigueur depuis le 1er juin 1998
-(RO 1998 1487).
 
 Mesures économiques envers la République d'Irak – O
 
-Art. 4
+b.
 
 946.206
 
-Exceptions
+gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers.
 
-1 Peuvent être exceptés des interdictions figurant aux art. 1 et 2:11
+Art. 315
 
-a.12 l’exportation et le transit de médicaments ainsi que, dans des situations exceptionnelles, au titre de l’aide humanitaire, de denrées alimentaires;
-b.13 l’exportation et le transit de biens non stratégiques ainsi que la prestation des
-services y relatives, qui ont été préalablement autorisés par les services compétents de l’ONU;
-c.14 l’acheminement de bagages en cas de transports de personnes à destination
-ou en provenance de la République d’Irak;
-d.15 l’exportation et le transit de marchandises ainsi que les transactions financières destinées aux besoins usuels de la représentation suisse en République
-d’Irak, du Comité international de la Croix-Rouge (CICR) et des entreprises
-suisses établies en Irak;
-e.16 l’importation de marchandises et les transactions financières en faveur de
-l’ambassade d’Irak en Suisse, dans les limites des dispositions de droit international public applicables;
-f. 17 le commerce de produits venant d’Irak destiné à financer des marchandises
-selon les let. a et b;
-g.18 des versements prélevés sur des comptes bloqués et des transferts de biens
-en capital gelés s’ils servent à protéger des intérêts suisses ou à prévenir des
-cas de rigueur;
-h. 19 des versements pour des opérations d’assistance humanitaire.
-2 Le seco accorde, d’entente avec les services compétents du Département fédéral
+Prétentions en garantie
 
-des affaires étrangères et du Département fédéral des finances, les autorisations.20
-Art. 4a21
+Il est interdit de satisfaire des prétentions en garantie à l’égard des personnes visées
+par les let. a à c lorsque ces prétentions se fondent sur un contrat ou une affaire dont
+l’exécution a été rendue directement ou indirectement impossible en raison des mesures décrétées par le Conseil de sécurité des Nations Unies dans le cadre de la Résolution 661 (1990) et des résolutions consécutives y relatives :
+a. le gouvernement irakien;
+b. les personnes physiques ou morales en Irak;
+c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
+Art. 416
+Art. 4a17
 
 Immunité
 
-Ne peuvent être séquestrés ni saisis:
+Ne peuvent faire l’objet d’un séquestre ou d’une saisie :
 a.
 
-11
-12
-13
-14
-15
-16
-17
-18
-19
-
-20
-21
-
-le pétrole et les produits pétroliers exportés d’Irak en conformité avec l’art.
-4, al. 1, let. g, aussi longtemps qu’ils sont propriété de l’Irak;
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 1991 (RO 1991 2210).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2138).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2138).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 1991 (RO 1991 784).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 1991 (RO 1991 784).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 1991 (RO 1991 784).
-Abrogée par le ch. I de l’O du 27 avril 1998 (RO 1998 1487). Nouvelle teneur selon le
-ch. I de l'O du 9 avril 2003 (RO 2003 864).
-Introduite par le ch. I de l’O du 16 oct. 1991 (RO 1991 2210). Nouvelle teneur selon le
-ch. I de l'O du 9 avril 2003 (RO 2003 864).
-Introduite par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogée par le ch. I de l’O
-du 3 juillet 2002 (RO 2002 2138). Nouvelle teneur selon le ch. I de l'O du 9 avril 2003
-(RO 2003 864).
-Nouvelle teneur selon le ch. I de l'O du 9 avril 2003 (RO 2003 864).
-Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995).
-
-3
-
-946.206
+le pétrole et les produits pétroliers irakiens exportés hors d’Irak aussi longtemps qu’ils sont en propriété irakienne;
 
 b.
 
-Commerce extérieur
+les connaissements et autres documents ainsi que les paiements en rapport
+avec des exportations au sens de la let. a;
 
-les connaissements et autres documents ainsi que les paiements relatifs à des
-exportations selon la let. a.
+c.
 
-Art. 4b22
-Art. 4c23
+Le produit de la vente de pétrole et de produits pétroliers au sens de la let. a.
+
+Art. 4b18
+Art. 4c19
 
 Contrôles
 
 1 Le seco procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-3 Le contrôle des mesures frappant le trafic aérien incombe à l’Office fédéral de
+3
 
-l’aviation civile.
-Art. 524
+Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de
+la culture.20
+
+15
+16
+17
+18
+19
+20
+
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Abrogé par le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le
+ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
+du 30 oct. 2002 (RO 2002 3959).
+Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3959).
+Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+
+3
+
+946.206
+
+Art. 521
+
+Commerce extérieur
 
 Dispositions pénales
 
-1 Quiconque aura violé les dispositions des art. 1, 2 ou 3 sera puni conformément à
+1 Quiconque aura violé les dispositions des art. 1, 1a, 2 ou 3 sera puni conformément
 
-l’art. 9 de la loi sur les embargos.25
+à l’art. 9 de la loi sur les embargos.22
 1bis Quiconque aura violé les dispositions de l’art. 2a sera puni conformément à
 
-l’art. 10 de la loi sur les embargos.26
+l’art. 10 de la loi sur les embargos.23
 2 Le seco est chargé de la poursuite et du jugement des infractions
 
 au sens des art. 9
 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-Art. 5a27
-Art. 6
-
-Dispositions d’exécution
-
-Le Département fédéral de l’économie28 est habilité à arrêter les dispositions
-d’exécution nécessaires en accord avec le Département fédéral des affaires étrangères et le Département fédéral des finances.
+Art. 5a24
+Art. 625
 Art. 7
 
 Dispositions transitoires et entrée en vigueur
@@ -260,24 +248,41 @@ Dispositions transitoires et entrée en vigueur
 trée en vigueur, n’étaient pas encore menées à terme par une exécution bilatérale.
 2 La présente ordonnance entre en vigueur le 7 août 1990, à 11 heures.
 
+21
 22
 23
 24
 25
-26
-27
-28
 
 4
 
-Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
-du 30 oct. 2002 (RO 2002 3959).
-Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3959).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3959).
-Nouvelle teneur selon le ch. I de l'O du 9 avril 2003 (RO 2003 864).
-Introduit par le ch. I de l'O du 9 avril 2003 (RO 2003 864).
+Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
 du 30 oct. 2002 (RO 2002 3959).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Abrogé par le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+
+946.206
+
+Mesures économiques envers la République d'Irak – O
+
+Annexe26
+(art. 2, al. 2)
+
+Personnes physiques et morales, groupes et organisations
+visés par les mesures de l’art. 2
+
+26
+
+Introduite par le ch. I de l’O du 28 mai 2003 (RO 2003 1887). Cette annexe entre en
+vigueur à une date ultérieure.
+
+5
+
+946.206
+
+6
+
+Commerce extérieur
