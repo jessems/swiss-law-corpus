@@ -4,8 +4,8 @@ sr: "946.208.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/430"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2000-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20001003/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20001003-de-pdf-a.pdf"
+version: "2002-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.208.2
 
-vom 2. Oktober 2000 (Stand am 14. November 2000)
+vom 2. Oktober 2000 (Stand am 8. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -24,16 +24,12 @@ Art. 1
 
 Verbot der Lieferung von Rüstungsmaterial
 
-1
+1 Die Lieferung, der Verkauf und die Vermittlung von Rüstungsgütern und dazuge-
 
-Die Lieferung, der Verkauf und die Vermittlung von Rüstungsgütern und
-dazugehörigem Material, einschliesslich Waffen, Munition und militärische
-Ausrüstungsgüter sowie Zubehör und Ersatzteile dafür, an Myanmar ist verboten.
-2
+hörigem Material, einschliesslich Waffen, Munition und militärische Ausrüstungsgüter sowie Zubehör und Ersatzteile dafür, an Myanmar ist verboten.
+2 Ebenfalls verboten sind die Lieferung, der Verkauf und die Vermittlung von Gü-
 
-Ebenfalls verboten sind die Lieferung, der Verkauf und die Vermittlung von
-Gütern nach Anhang 1, die zur internen Repression oder für terroristische Zwecke
-benützt werden können, an Myanmar.
+tern nach Anhang 1, die zur internen Repression oder für terroristische Zwecke benützt werden können, an Myanmar.
 3 Die Absätze 1 und 2 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
 13. Dezember 19962 sowie das Kriegsmaterialgesetz vom 13. Dezember 19963 und
@@ -84,13 +80,14 @@ Art. 4
 
 Einreise in die Schweiz und Durchreise
 
-1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz sind den in
+1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz sind den in An-
 
-Anhang 2 aufgeführten hochrangigen Angehörigen der Regierung, des Militärs und
-der Sicherheitskräfte Myanmars sowie deren Familien verboten.
-2 Das Bundesamt für Ausländerfragen kann aus erwiesenen humanitären Gründen
-oder zur Wahrung schweizerischer Interessen Ausnahmen gewähren.
+hang 2 aufgeführten hochrangigen Angehörigen der Regierung, des Militärs und der
+Sicherheitskräfte Myanmars sowie deren Familien verboten.
+2 Das Bundesamt für Ausländerfragen kann Ausnahmen gewähren aus erwiesenen
 
+humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien, internationalen Konferenzen oder an einem politischen Dialog betreffend Myanmar
+oder zur Wahrung schweizerischer Interessen.4
 Art. 5
 
 Begriffsbestimmungen
@@ -101,8 +98,7 @@ a.
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel,
 Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-Verbriefung von Anteilen an Fondsvermögen oder anderen
-Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 
 b.
 
@@ -118,29 +114,29 @@ Haft oder Busse bis zu 500 000 Franken bestraft.
 2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
 3 Der Versuch ist strafbar.
 4 Die Strafverfolgung verjährt in fünf Jahren.
-5 Das Verwaltungsstrafrechtsgesetz vom 22. März 19744 findet Anwendung.
-Verstösse werden vom seco verfolgt und beurteilt.
+5 Das Verwaltungsstrafrechtsgesetz vom 22. März 19745 findet Anwendung. Verstö-
+
+sse werden vom seco verfolgt und beurteilt.
 6 Das seco kann Güter nach Artikel 1 sowie Transportmittel, welche diese Güter
 
 befördern, beschlagnahmen oder einziehen.
-7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes vom
 
-1. Oktober 19255, des Kriegsmaterialgesetzes vom 13. Dezember 19966 oder des
 4
 5
-6
 
 2
 
+Fassung gemäss Ziff. I der V vom 30. Sept. 2002 (AS 2002 3126).
 SR 313.0
-SR 631.0
-SR 514.51
 
 Massnahmen gegenüber Myanmar
 
 946.208.2
 
-Güterkontrollgesetzes vom 13. Dezember 19967 vor, so gelten, vorbehältlich der
+7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes vom
+
+1. Oktober 19256, des Kriegsmaterialgesetzes vom 13. Dezember 19967 oder des
+Güterkontrollgesetzes vom 13. Dezember 19968 vor, so gelten, vorbehältlich der
 Widerhandlungen gegen die Meldepflicht nach Artikel 3, ausschliesslich die Strafbestimmungen des betreffenden Gesetzes.
 Art. 7
 
@@ -173,6 +169,11 @@ und der Vereinten Nationen
 
 können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
 Artikel 7 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
+
+6
+7
+8
+
 a.
 
 die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen benötigt;
@@ -194,24 +195,21 @@ e.
 
 Gegenrecht hält.
 
-2 Das Rechtshilfegesetz vom 20. März 19818 (IRSG) bleibt vorbehalten. Embargo-
-
-verletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
-im Sinne von Artikel 3 Absatz 3 IRSG.
-
-7
-8
-
+SR 631.0
+SR 514.51
 SR 946.202
-SR 351.1
 
 3
 
 946.208.2
 
-Art. 9
-
 Aussenhandel
+
+2 Das Rechtshilfegesetz vom 20. März 19819 (IRSG) bleibt vorbehalten. Embargo-
+
+verletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
+im Sinne von Artikel 3 Absatz 3 IRSG.
+Art. 9
 
 Verwendung von Daten
 
@@ -234,10 +232,18 @@ Art. 11
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 3. Oktober 2000 in Kraft und gilt bis zum 3. Oktober
+1 Diese Verordnung tritt am 3. Oktober 2000 in Kraft und gilt bis zum 3. Oktober
+
 2002.
+2 Die Geltungsdauer wird bis zum 3. Oktober 2003 verlängert.10
+
+9
+10
 
 4
+
+SR 351.1
+Eingefügt durch Ziff. I der V vom 30. Sept. 2002 (AS 2002 3126).
 
 Massnahmen gegenüber Myanmar
 
@@ -327,15 +333,12 @@ speziell hierfür ausgelegte Bauteile, ausgenommen:
 25. elektronische Störgeräte, die speziell zur Verhinderung der funkferngesteuerten Detonation von improvisierten Sprengladungen ausgelegt sind, sowie
 speziell hierfür ausgelegte Bauteile
 26. Geräte und Einrichtungen, die speziell zur Auslösung von Explosionen
-durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre,
-sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
+durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre, sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
 – speziell für einen bestimmten gewerblichen Einsatz ausgelegte Geräte
-und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe
-bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
+und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
 27. Geräte und Einrichtungen, die speziell für die Beseitigung von Explosivstoffen ausgelegt sind, ausgenommen:
 – Bombenschutzdecken
-– Behälter für die Aufnahme von Gegenständen, bei denen es sich
-bekanntermassen oder vermutlich um improvisierte Explosivladungen
+– Behälter für die Aufnahme von Gegenständen, bei denen es sich bekanntermassen oder vermutlich um improvisierte Explosivladungen
 handelt.
 28. Nachtsicht- und Wärmebildgeräte und Bildverstärkerröhren oder Festkörpersensoren hierfür
 29. Explosivladungen mit linearer Schneidwirkung

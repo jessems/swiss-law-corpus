@@ -4,8 +4,8 @@ sr: "946.208.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/430"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2000-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20001003/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20001003-it-pdf-a.pdf"
+version: "2002-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021004-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Myanmar
 
 946.208.2
 
-del 2 ottobre 2000 (Stato 14 novembre 2000)
+del 2 ottobre 2000 (Stato 8 ottobre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -82,9 +82,10 @@ Entrata in Svizzera e transito
 
 dell’esercito e delle forze di sicurezza del Myanmar, elencati nell’allegato 2, e alle
 loro famiglie.
-2 L’Ufficio federale degli stranieri può concedere deroghe per ragioni umanitarie
+2 L’Ufficio federale degli stranieri può, per ragioni umanitarie comprovate, concede-
 
-comprovate o per tutelare interessi svizzeri.
+re deroghe per la partecipazione a riunioni di organismi internazionali, di conferenze
+internazionali o a dialoghi politici concernenti il Myanmar oppure per tutelare interessi svizzeri.4
 Art. 5
 
 Definizioni
@@ -113,7 +114,7 @@ nito con l’arresto o con la multa fino a 500 000 franchi.
 2 In caso di infrazione colposa il massimo della multa è di 50 000 franchi.
 3 Il tentativo è punibile.
 4 L’azione penale si prescrive in cinque anni.
-5 La legge federale del 22 marzo 19744 sul diritto penale amministrativo è applica-
+5 La legge federale del 22 marzo 19745 sul diritto penale amministrativo è applica-
 
 bile. Il Seco è incaricato di perseguire e giudicare le infrazioni.
 6 Il Seco può sequestrare o confiscare le merci di cui all’articolo 1 nonché i veicoli o
@@ -121,9 +122,11 @@ bile. Il Seco è incaricato di perseguire e giudicare le infrazioni.
 altri mezzi impiegati per il trasporto delle stesse.
 
 4
+5
 
 2
 
+Nuovo testo giusta il n. I dell’O del 30 set. 2002 (RU 2002 3126).
 RS 313.0
 
 Provvedimenti nei confronti del Myanmar
@@ -132,10 +135,10 @@ Provvedimenti nei confronti del Myanmar
 
 7 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di
 
-quelle della legge federale del 1° ottobre 19255 sulle dogane, della legge federale del
-13 dicembre 19966 sul materiale bellico o della legge del 13 dicembre 19967 sul
-controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni
-penali della legge in questione, fatte salve le infrazioni alla dichiarazione obbligatoria di cui all’articolo 3 della presente ordinanza.
+quelle della legge federale del 1° ottobre 19256 sulle dogane, della legge federale del
+13 dicembre 19967 sul materiale bellico o della legge del 13 dicembre 19968 sul
+controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni penali della legge in questione, fatte salve le infrazioni alla dichiarazione obbligatoria
+di cui all’articolo 3 della presente ordinanza.
 Art. 7
 
 Collaborazione con le autorità estere e con le Nazioni Unite
@@ -167,9 +170,9 @@ e delle Nazioni Unite
 possono parimenti fornire informazioni alle autorità estere competenti o alle Nazioni
 Unite, conformemente all’articolo 7 capoverso 2, se il servizio richiedente:
 
-5
 6
 7
+8
 
 a.
 
@@ -204,7 +207,7 @@ RS 946.202
 
 Commercio con l’estero
 
-2 La legge del 20 marzo 19818 sull’assistenza in materia penale (AIMP) rimane
+2 La legge del 20 marzo 19819 sull’assistenza in materia penale (AIMP) rimane
 
 salva. Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
 Art. 9
@@ -228,14 +231,18 @@ Art. 11
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 3 ottobre 2000 e ha effetto sino al 3 ottobre
-2002.
+1 La presente ordinanza entra in vigore il 3 ottobre 2000 e ha effetto sino al 3 ottobre
 
-8
+2002.
+2 La durata di validità è prorogata sino al 3 ottobre 2003.10
+
+9
+10
 
 4
 
 RS 351.1
+Introdotto dal n. I dell’O del 30 set. 2002 (RU 2002 3126).
 
 946.208.2
 
@@ -285,7 +292,8 @@ immobilizzare gli esseri umani, eccetto:
 – le manette le cui dimensioni totali, compresa la catena, non superano i
 240 mm in posizione chiusa
 22. Apparecchi portatili progettati o modificati come dispositivi antirissa o di
-autodifesa mediante sostanze paralizzanti (quali i gas lacrimogeni o i gas irritanti); loro componenti appositamente progettate
+autodifesa mediante sostanze paralizzanti (quali i gas lacrimogeni o i gas
+irritanti); loro componenti appositamente progettate
 23. Apparecchi portatili progettati o modificati come dispositivi antirissa o di
 autodifesa mediante scariche elettriche (compresi i manganelli a scariche
 elettriche, gli scudi a scariche elettriche, i fucili a proiettili di gomma e i fucili a proiettili elettrici (taser); loro componenti specificamente progettate o
