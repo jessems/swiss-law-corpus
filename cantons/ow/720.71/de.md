@@ -1,0 +1,394 @@
+---
+jurisdiction: "OW"
+number: "720.71"
+title: "Vollziehungsverordnung zum Bundesgesetz über Fuss- und Wanderwege"
+lang: "de"
+version: "2002-01-01"
+source: "https://www.lexfind.ch/tolv/67950/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13245"
+format: "pdf"
+---
+
+720.71
+Vollziehungsverordnung
+zum Bundesgesetz über Fuss- und Wanderwege
+vom 19. Oktober 19891
+
+Der Kantonsrat des Kantons Obwalden
+erlässt,
+gestützt auf Artikel 4 ff. des Bundesgesetzes über Fuss- und Wanderwege
+(FWG) vom 4. Oktober 19852 sowie auf Artikel 44 und 72 Ziffer 2 der
+Kantonsverfassung vom 19. Mai 19683,
+als Verordnung:
+
+I. Planung
+Art. 1
+
+Zweck
+
+1
+
+Diese Vollziehungsverordnung regelt das Verfahren der Planung, Anlage,
+Erhaltung und des Ersatzes zusammenhängender Fuss- und
+Wanderwegnetze im Interesse der Bevölkerung und des Fremdenverkehrs
+sowie die Beitragsleistung des Kantons an die mit diesen Aufgaben
+betrauten Fachorganisationen.
+
+2
+
+Als Fuss- und Wanderwege im Sinne dieser Verordnung gelten Wege, die
+dem Fussgänger und Wanderer dienen.
+Art. 2
+
+Fusswegnetz
+
+Der Einwohner- bzw. Bezirksgemeinderat erlässt einen kommunalen
+Richtplan für das Fusswegnetz im Sinne von Art. 2 FWG.
+Art. 3
+
+Wanderwegnetz
+
+Der Regierungsrat erlässt einen kantonalen Richtplan für das Wanderwegnetz im Sinne von Art. 3 FWG.
+Art. 4
+
+Verfahren
+
+1
+
+Die Betroffenen sowie die interessierten Organisationen und Bundesstellen
+sind bei der Richtplanung anzuhören.
+
+2
+
+Die zuständige Behörde verabschiedet den Entwurf des Richtplanes
+zuhanden der öffentlichen Planauflage. Der Planentwurf ist sodann unter
+Bekanntgabe im Amtsblatt während 90 Tagen öffentlich aufzulegen. Die
+zuständige Behörde sorgt während der ersten 60 Tage der Auflagefrist für
+eine zweckmässige Information der Öffentlichkeit über den Richtplanentwurf.
+Sie lädt die privaten Fachorganisationen, die kantonalen Amtsstellen,
+welche raumwirksame Aufgaben erfüllen, die Nachbargemeinden, die
+Nachbarkantone (für die Wanderwege) und den Bund zur Vernehmlassung
+ein.
+
+3
+
+Während der Auflagefrist kann jedermann zu den FusswegRichtplanentwürfen beim Einwohner- bzw. Bezirksgemeinderat und zu den
+Wanderweg-Richtplanentwürfen beim Regierungsrat schriftlich Einwendungen erheben. Die zuständige Behörde nimmt zu diesen Einwendungen
+Stellung und bestimmt dafür das Verfahren.
+
+VV zum Bundesgesetz über Fuss- und Wanderwege
+
+720.71
+
+4
+
+Nach erfolgter Bereinigung wird der Richtplan für das Fusswegnetz vom
+Einwohner- bzw. Bezirksgemeinderat, der Richtplan für das Wanderwegnetz
+vom Regierungsrat erlassen.
+Art. 5
+
+Koordination
+
+1
+
+Die Einwohner- bzw. Bezirksgemeinden koordinieren ihre Fusswegnetze
+mit den Nachbargemeinden sowie mit den raumwirksamen Tätigkeiten der
+Gemeinden, des Kantons und des Bundes.
+
+2
+
+Die kantonale Fachstelle koordiniert das Wanderwegnetz mit den
+Nachbarkantonen sowie mit den raumwirksamen Tätigkeiten der Kantone
+und des Bundes.
+Art. 6
+
+Genehmigung und Verbindlichkeit
+
+1
+
+Der Richtplan für das Fusswegnetz bedarf der Genehmigung des
+Regierungsrates, der im Genehmigungsentscheid nach vorheriger Anhörung
+der Einwohner- bzw. Bezirksgemeinde Änderungen vornehmen kann.
+
+2
+
+Der Richtplan für das Wanderwegnetz bedarf der abschliessenden
+Genehmigung des Kantonsrates.
+
+3
+
+Mit der Genehmigung werden die Richtpläne für die Behörden verbindlich.
+
+Art. 7
+
+Überprüfung, Anpassung und Änderung
+
+1
+
+Die Richtpläne für Fuss- und Wanderwegnetze sind in der Regel alle zehn
+Jahre von der erlassenden Instanz zu überprüfen und nötigenfalls
+anzupassen.
+
+2
+
+Für die Anpassung und Änderung gilt das gleiche Verfahren wie für den
+Entwurf; mit Ausnahme von Gesamtüberarbeitungen ist jedoch nur eine
+Auflagefrist von 30 Tagen zu beachten. Geringfügige Anpassungen und
+Änderungen sind der Genehmigungsbehörde nur zur Kenntnis zu bringen.
+
+II. Anlage und Erhaltung
+Art. 8
+
+Gemeindeaufgaben
+
+1
+
+Anlage, Unterhalt und Kennzeichnung der in den Plänen bezeichneten
+Fuss- und Wanderwege ist Sache der Einwohner- bzw. Bezirksgemeinden.
+
+2
+
+Die Einwohner- bzw. Bezirksgemeinden sorgen für die freie und gefahrlose
+Begehbarkeit der Wege. Sie sichern den öffentlichen Zugang der Wege
+rechtlich ab.
+
+3
+
+Die Kennzeichnung und das Aufstellen von Signalen hat nach den
+Richtlinien des Bundes und des Kantons zu erfolgen.
+
+4
+
+Die Einwohner- bzw. Bezirksgemeinden nehmen bei der Erfüllung ihrer
+übrigen Aufgaben auf die Fuss- und Wanderwege Rücksicht.
+
+5
+
+Die Einwohner- bzw. Bezirksgemeinden berücksichtigen die Anliegen der
+Land- und Forstwirtschaft, des Natur- und Heimatschutzes, der
+Raumplanung, der Landesverteidigung und weiterer öffentlicher Interessen.
+
+6
+
+Die Einwohner- bzw. Bezirksgemeinden können die Arbeiten
+interessierte Körperschaften oder Organisationen übertragen.
+Art. 9
+
+1
+
+an
+
+Grundeigentümerverbindliche Pläne
+
+Für die in den Richtplänen enthaltenen Fuss- und Wanderwege können
+Pläne mit allgemeiner Verbindlichkeit aufgestellt werden.
+
+VV zum Bundesgesetz über Fuss- und Wanderwege
+
+720.71
+
+2
+
+Die Pläne sind auf den zuständigen Gemeindekanzleien während
+20 Tagen aufzulegen. Innerhalb dieser Zeit müssen die Einsprachen
+schriftlich beim zuständigen Gemeinderat eingereicht werden. Die
+Bekanntmachung der Auflage erfolgt im Amtsblatt.
+
+3
+
+Die Einsprachen werden, soweit sie gegen die Erstellung der geplanten
+Wege gerichtet sind oder sich auf die Art der Ausführung, die Linienführung
+usw. der geplanten Wege beziehen, vom Regierungsrat erledigt. Hinsichtlich
+der Abtretungspflicht und der Festsetzung der Abtretungsentschädigung ist
+das Gesetz über die Zwangsenteignung4 massgebend.
+Art. 10
+
+Zugangssicherung
+
+1
+
+Zur Zugangssicherung können die Einwohner- bzw. Bezirksgemeinden ein
+Wegrecht und ein Recht zum Unterhalt der Wege als beschränkte dingliche
+Rechte erwerben.
+
+2
+
+Die Einwohner- bzw. Bezirksgemeinden können
+dinglichen Rechte im Grundbuch eintragen lassen.
+Art. 11
+
+die
+
+beschränkten
+
+Gemeingebrauch
+
+Die öffentlichen Fuss- und Wanderwege dürfen im Rahmen ihrer
+Zweckbestimmung, ihrer Gestaltung, der örtlichen Verhältnisse und der
+geltenden Vorschriften von jedermann unentgeltlich und ohne besondere
+Bewilligung benützt werden.
+Art. 12
+
+Aufhebung von Wegen
+
+Die Aufhebung von Wegen erfolgt im Rahmen einer Richtplanänderung.
+Art. 13
+
+Ersatz
+
+1
+
+Müssen die in den Plänen enthaltenen Fuss- und Wanderwegnetze oder
+Teile davon aufgehoben werden, so ist unter Berücksichtigung der örtlichen
+Verhältnisse für angemessenen Realersatz durch vorhandene oder
+neuzuschaffende Wege zu sorgen.
+
+2
+
+Der Verursacher der Aufhebung ist zum Ersatz verpflichtet.
+
+III. Organisation
+Art. 14
+
+Kantonale Fachstelle
+
+1
+
+Kantonale Fachstelle für Fuss- und Wanderwege im Sinne von Art. 13
+FWG ist das Baudepartement.
+
+2
+
+Das Baudepartement vollzieht die Vorschriften für die Fuss- und
+Wanderwege, soweit im Bundes- oder kantonalen Recht nicht ausdrücklich
+eine andere Stelle als zuständig bezeichnet ist.
+
+3
+
+Das Baudepartement ist befugt, Aufgaben an anerkannte private
+Fachorganisationen zu übertragen.
+Art. 15
+
+Private Fachorganisationen
+
+Der Regierungsrat kann private Fachorganisationen anerkennen.
+
+VV zum Bundesgesetz über Fuss- und Wanderwege
+
+Art. 16
+
+720.71
+
+Kantonsbeiträge
+
+1
+
+Die Einwohner- bzw. Bezirksgemeinden tragen die Kosten für die Wanderwege.5
+
+2
+
+...6
+
+3
+
+...7
+
+4
+
+...8
+
+5
+
+Die Kosten für die Fusswege tragen die Einwohner- bzw. Bezirksgemeinden.
+
+6
+
+Der Kanton leistet an die ausgewiesenen Planungs-, Beratungs- und
+Koordinationskosten von anerkannten, von ihm mit Aufgaben betrauten
+Fachorganisationen einen Beitrag.9
+
+7
+
+Der Regierungsrat regelt die Entschädigung der Fachorganisationen in
+Ausführungsbestimmungen.10
+
+Art. 17 bis 2011
+
+Art. 21
+
+Anstösser- und Interessentenbeiträge
+
+Bei öffentlichen Fuss- und Wanderwegen kann die Einwohner- bzw.
+Bezirksgemeinde einen angemessenen Beitrag an den Neubau-, Ausbauund Unterhaltskosten den interessierten Liegenschaftseigentümern nach
+einem Perimeterverfahren überbinden, falls die Liegenschaftseigentümer
+einen wirtschaftlichen Sondervorteil erlangen.
+
+IV. Schlussbestimmungen
+Art. 22
+
+Übergangsbestimmungen
+
+1
+
+Bis zum Erlass der endgültigen Richtpläne legt der Regierungsrat anhand
+der Obwaldner Wanderkarte im Massstab 1:50 000, Ausgabe 1987, bzw. der
+Wanderkarte Engelberg im Massstab 1:25 000, Ausgabe 1985, den
+vorläufigen Richtplan der Fuss- und Wanderwege des Kantons Obwalden im
+Sinne von Art. 16 Abs. 1 FWG fest.
+
+2
+
+In diesem vorläufigen Richtplan dürfen Verbindungsstücke zwischen und
+zu Wanderwegen, die mit einem Hartbelag versehen sind, nicht als
+eigentliche Wanderwege ausgeschieden werden.
+
+3
+
+Strassen (Alp-, Forst-, Erschliessungsstrassen), die noch mit keinem
+Hartbelag versehen sind und als Verbindungsstücke zwischen und zu
+Wanderwegen dienen, können in begründeten Fällen ohne Ersatzpflicht mit
+einem Hartbelag versehen werden.
+Art. 23
+
+Inkrafttreten
+
+Diese Verordnung tritt auf den 1. Januar 1990 in Kraft.
+
+1
+
+2
+3
+4
+5
+
+LB XX, 363; geändert durch Nachtrag vom 17. Dezember 1998, in Kraft seit 1. Oktober
+1998 (LB XXV, 169), und das Gesetz über die Aufgabenteilung zwischen Kanton und
+Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
+SR 704
+LB XIII, 1
+LB III, 84
+Geändert durch Art. 36 des Gesetzes über die Aufgabenteilung zwischen Kanton und
+Gemeinden (Finanzpaket) vom 20. September 2001
+
+VV zum Bundesgesetz über Fuss- und Wanderwege
+
+6
+7
+8
+9
+10
+11
+
+720.71
+
+Aufgehoben durch Art. 36 des Gesetzes über die Aufgabenteilung zwischen Kanton
+und Gemeinden (Finanzpaket) vom 20. September 2001
+Aufgehoben durch Art. 36 des Gesetzes über die Aufgabenteilung zwischen Kanton
+und Gemeinden (Finanzpaket) vom 20. September 2001
+Aufgehoben durch Art. 36 des Gesetzes über die Aufgabenteilung zwischen Kanton
+und Gemeinden (Finanzpaket) vom 20. September 2001
+Geändert durch Nachtrag vom 17. Dezember 1998
+Geändert durch Art. 36 des Gesetzes über die Aufgabenteilung zwischen Kanton und
+Gemeinden (Finanzpaket) vom 20. September 2001
+Aufgehoben durch Nachtrag vom 17. Dezember 1998
