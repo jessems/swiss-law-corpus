@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20010701-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 26 juin 2001)
+du 28 mai 1997 (Etat le 28 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1;
@@ -283,7 +283,6 @@ Listes des accords internationaux
 17
 18
 19
-20
 
 a.
 
@@ -331,17 +330,14 @@ k.
 
 Accord du 29 mars 1993 entre les Etats de l’AELE et la République de Bulgarie; Protocole B à l’accord19;
 
-l.
-
-Accord du 12 janvier 1994 entre les Gouvernements de la Suisse, du Danemark et des Iles Féroé, sur le libre-échange entre la Suisse et les Iles Féroé;
-Protocole no 3 à l’accord20;
-Nouvelle teneur selon le ch. I de l’O du 15 juin 2001 (RO 2001 1573).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3376).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
 RS 0.632.317.631
 RS 0.632.317.411. Nouvelle version selon le Protocole de succession du 19 avril 1993 de
-la République slovaque à l’Accord entre les Etats membres de l'AELE et la République
+la République slovaque à l’Accord entre les Etats membres de l’AELE et la République
 fédérative tchèque et slovaque (RS 0.632.317.411.11).
 RS 0.632.317.411. Nouvelle version selon le protocole de succession du 19 avril 1993 de
 la République tchèque à l’Accord entre les Etats membres de l’AELE et la République
@@ -351,16 +347,21 @@ RS 0.632.316.631
 RS 0.632.316.491
 RS 0.632.314.181
 RS 0.632.312.141
-RS 0.632.313.141
 
 5
 
 632.411.3
 
+l.
+
 Régime tarifaire selon les accords avec la CEE et la CECA
+
+Accord du 12 janvier 1994 entre les Gouvernements de la Suisse, du Danemark et des Iles Féroé, sur le libre-échange entre la Suisse et les Iles Féroé;
+Protocole no 3 à l’accord20;
 
 m. Accord du 13 juin 1995 entre les Etats de l’AELE et la République de Slovénie; Protocole B à l’accord21;
 
+20
 21
 22
 23
@@ -372,7 +373,6 @@ m. Accord du 13 juin 1995 entre les Etats de l’AELE et la République de Slov�
 29
 30
 31
-32
 
 6
 
@@ -426,16 +426,11 @@ Confédération suisse et le Royaume du Maroc relatif au commerce des produits a
 
 w.
 
-Accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et l’OLP
-agissant pour le compte de l’Autorité palestinienne; Protocole B à
+Accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
+l’OLP agissant pour le compte de l’Autorité palestinienne; Protocole B à
 l’accord31;
 
-x.
-
-Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre
-la Confédération suisse et l’Autorité palestinienne relatif au commerce des
-produits agricoles; Annexe III à l’arrangement32;
-
+RS 0.632.313.141
 FF 1996 I 788
 FF 1996 I 809
 FF 1997 II 154
@@ -447,14 +442,16 @@ FF 1997 II 223
 FF 1998 814
 FF 1998 831
 FF 1999 1144
-FF 1999 1182
 
 Etablissement des preuves d’origine
 
-33
-34
-
 632.411.3
+
+x.
+
+Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre
+la Confédération suisse et l’Autorité palestinienne relatif au commerce des
+produits agricoles; Annexe III à l’arrangement32;
 
 y.
 
@@ -464,10 +461,32 @@ les Etats-Unis du Mexique; Annexe I à l’accord33;
 z.
 
 Accord agricole du 27 novembre 2000 entre la Confédération suisse et les
-Etats-Unis du Mexique; Annexe III à l’accord34.
+Etats-Unis du Mexique; Annexe III à l’accord34;
 
+aa. Accord du 21 juin 2001 entre les Etats de l’AELE et la République de Croatie; Annexe III à l’accord35;
+bb. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
+Confédération suisse et la République de Croatie relatif au commerce des
+produits agricoles; Annexe III à l’arrangement36;
+cc. Accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de Jordanie; Protocole B à l’accord37;
+dd. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
+Confédération suisse et le Royaume de Jordanie relatif au commerce des
+produits agricoles; Annexe III à l’arrangement38;
+
+32
+33
+34
+35
+36
+37
+38
+
+FF 1999 1182
 FF 2001 1767
 FF 2001 1831
+FF ...
+FF ...
+FF ...
+FF ...
 
 7
 
