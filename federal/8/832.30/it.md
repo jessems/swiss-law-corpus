@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI)"
 short: "OPI"
 lang: "it"
-version: "2001-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20010601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20010601-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e delle malattie professionali
 832.30
 
 (Ordinanza sulla prevenzione degli infortuni [OPI])
-del 19 dicembre 1983 (Stato 22 maggio 2001)
+del 19 dicembre 1983 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visto gli articoli 81 a 88 della legge federale del 20 marzo 19811 sull’assicurazione
@@ -229,9 +229,9 @@ Art. 7
 
 Trasferimento di compiti al lavoratore
 
-1 Il datore di lavoro, se affida a un lavoratore determinati compiti di sicurezza sul
+1 Il datore di lavoro, se affida a un lavoratore determinati compiti di sicurezza sul la-
 
-lavoro, deve formarlo adeguatamente, perfezionare la sua formazione e trasmettergli
+voro, deve formarlo adeguatamente, perfezionare la sua formazione e trasmettergli
 chiare competenze ed istruzioni. Il tempo necessario per la formazione e il perfezionamento è di principio considerato tempo di lavoro.
 2 Il trasferimento di tali compiti al lavoratore non svincola il datore di lavoro dai
 
@@ -380,8 +380,7 @@ la protezione della salute del lavoratore e della sua sicurezza sono garantite.
 
 Introdotta dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
 Vedi anche le disp. fin. della modificazione del 1° giu. 1993 alla fine del presente testo.
-Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della
-sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
 
 832.30
 
@@ -436,14 +435,12 @@ giuridici del datore di lavoro.
 28
 29
 
-Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della
-sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
 RS 822.116
 Introdotto dall’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza
 del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
 Nuova denominazione giusta l’art. 22 cpv. 1 n. 15 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
+1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 7
 
@@ -561,9 +558,9 @@ Costruzione e pulizia
 
 sano fissarsi o depositarsi sostanze nocive, infiammabili o esplodibili, in quantità
 pregiudizievole per la vita e la salute dei lavoratori.
-2 Nella misura in cui tali pericoli non possano essere evitati, gli edifici e le altre
+2 Nella misura in cui tali pericoli non possano essere evitati, gli edifici e le altre ope-
 
-opere devono essere concepiti in modo da poter essere facilmente puliti. La pulizia
+re devono essere concepiti in modo da poter essere facilmente puliti. La pulizia
 dev’essere eseguita ad intervalli regolari.
 
 9
@@ -663,9 +660,9 @@ almeno ancora una porta a battenti opportunamente disposta.
 devono essere adeguate alla grandezza e al genere d’utilizzazione degli edifici o di
 parti di edificio, al numero dei piani, ai pericoli inerenti all’azienda e all’effettivo
 dei lavoratori.
-4 Le gabbie delle scale devono di regola essere costruite in modo da resistere al
+4 Le gabbie delle scale devono di regola essere costruite in modo da resistere al fuo-
 
-fuoco. Le porte che sboccano sulle gabbie delle scale dell’azienda devono, se necessario, essere di costruzione tagliafuoco.
+co. Le porte che sboccano sulle gabbie delle scale dell’azienda devono, se necessario, essere di costruzione tagliafuoco.
 Art. 21
 
 Parapetti e ringhiere
@@ -702,9 +699,9 @@ Prevenzione degli infortuni e delle malattie professionali
 
 Binari
 
-1 I binari, gli scambi e le piattaforme girevoli devono essere sistemati in modo da
+1 I binari, gli scambi e le piattaforme girevoli devono essere sistemati in modo da ga-
 
-garantire un esercizio sicuro.
+rantire un esercizio sicuro.
 2 I binari situati all’interno degli edifici o in luoghi in cui abitualmente è svolto traf-
 
 fico, salvo i binari di cantieri, vanno infossati. Devono essere sistemati in modo che
@@ -782,9 +779,9 @@ Art. 2848
 
 Dispositivi e misure di protezione
 
-1 Le attrezzature di lavoro i cui elementi mobili presentano rischi per i lavoratori
+1 Le attrezzature di lavoro i cui elementi mobili presentano rischi per i lavoratori de-
 
-devono essere munite di dispositivi di protezione che impediscano di accedere o intervenire nelle zone pericolose degli elementi mobili.
+vono essere munite di dispositivi di protezione che impediscano di accedere o intervenire nelle zone pericolose degli elementi mobili.
 2 Se nel tipo di attività lavorativa prevista è necessario entrare con le mani nella zona
 
 di utensili mobili, le attrezzature di lavoro devono essere munite di dispositivi di
@@ -831,12 +828,11 @@ Prevenzione degli infortuni e delle malattie professionali
 
 Dispositivi di comando
 
-1 Le attrezzature di lavoro e, se necessario, anche le loro unità funzionali devono
+1 Le attrezzature di lavoro e, se necessario, anche le loro unità funzionali devono es-
 
-essere munite di dispositivi che consentono di isolarle o disinserirle da ciascuna
-delle loro fonti di alimentazione di energia. L’eventuale energia residua pericolosa
-deve poter essere dissipata. I dispositivi devono poter essere assicurati contro un
-loro reinserimento qualora ne risulti un pericolo per i lavoratori.
+sere munite di dispositivi che consentono di isolarle o disinserirle da ciascuna delle
+loro fonti di alimentazione di energia. L’eventuale energia residua pericolosa deve
+poter essere dissipata. I dispositivi devono poter essere assicurati contro un loro reinserimento qualora ne risulti un pericolo per i lavoratori.
 2 I dispositivi di comando per il funzionamento delle attrezzature di lavoro, quando
 
 esercitano un influsso sulla sicurezza, devono svolgere la loro funzione con affidabilità, essere chiaramente visibili, individuabili e contrassegnati da una marcatura
@@ -1139,8 +1135,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 O
 
-ture di lavoro, nella misura in cui nessun altro organo esecutivo sia competente al
-riguardo.63 La loro competenza in materia d’approvazione dei piani e di permesso
+ture di lavoro, nella misura in cui nessun altro organo esecutivo sia competente al riguardo.63 La loro competenza in materia d’approvazione dei piani e di permesso
 d’esercizio risulta dagli articoli 7 e 8 della legge sul lavoro.
 Art. 48
 
@@ -1444,8 +1439,7 @@ Art. 56
 Fornitura di dati
 
 Gli organi esecutivi e gli assicuratori devono fornire alla commissione di coordinamento tutti i dati di cui essa ha bisogno per procurarsi le basi necessarie all’adempimento dei suoi compiti, in particolare per l’allestimento di statistiche e il calcolo del
-premio supplementare per la prevenzione degli infortuni professionali e delle malattie professionali (art. 87 LAINF). Gli assicuratori devono mettere gratuitamente a
-disposizione della commissione di coordinamento i dati statistici raccolti per le esigenze dell’assicurazione.
+premio supplementare per la prevenzione degli infortuni professionali e delle malattie professionali (art. 87 LAINF). Gli assicuratori devono mettere gratuitamente a disposizione della commissione di coordinamento i dati statistici raccolti per le esigenze dell’assicurazione.
 Art. 57
 
 Consultazione delle organizzazioni interessate
@@ -1502,8 +1496,7 @@ Art. 59
 1 L’INSAI e gli altri assicuratori gestiscono un’istituzione di diritto privato chiamata
 «Ufficio svizzero di prevenzione degli infortuni» (upi) il cui campo d’attività si
 estende a tutto il territorio nazionale.80
-2 L’upi promuove la prevenzione degli infortuni non professionali, in particolare
-degli infortuni nella circolazione stradale, nello sport e nell’economia domestica:81
+2 L’upi promuove la prevenzione degli infortuni non professionali, in particolare degli infortuni nella circolazione stradale, nello sport e nell’economia domestica:81
 
 a.
 
@@ -1568,8 +1561,7 @@ procedere ad accertamenti e di prelevare campioni.
 1bis I lavoratori o i loro rappresentanti nell’azienda devono essere consultati in ma-
 
 niera appropriata, su loro richiesta, in merito alle ispezioni d’aziende e alle indagini
-effettuate dagli organi di esecuzione. Gli organi esecutivi sono autorizzati ad interrogare il datore di lavoro e, anche in esclusione di terzi, i lavoratori occupati nell’azienda riguardo all’applicazione delle prescrizioni concernenti la sicurezza sul
-lavoro.84
+effettuate dagli organi di esecuzione. Gli organi esecutivi sono autorizzati ad interrogare il datore di lavoro e, anche in esclusione di terzi, i lavoratori occupati nell’azienda riguardo all’applicazione delle prescrizioni concernenti la sicurezza sul lavoro.84
 3 I datori di lavoro e i lavoratori devono fornire agli organi esecutivi ogni informa-
 
 zione di cui essi abbisognano per sorvegliare l’applicazione delle prescrizioni concernenti la sicurezza sul lavoro. Se sono necessarie indagini particolari, l’organo
@@ -1728,8 +1720,7 @@ Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
 
 Prevenzione degli infortuni e delle malattie professionali
 
-4 Un organo cantonale d’esecuzione della legge sul lavoro, se è competente per accordare un’autorizzazione, chiede dapprima il rapporto dell’organo d’esecuzione
-federale e, per il tramite di quest’ultimo, il rapporto dell’INSAI.92
+4 Un organo cantonale d’esecuzione della legge sul lavoro, se è competente per accordare un’autorizzazione, chiede dapprima il rapporto dell’organo d’esecuzione federale e, per il tramite di quest’ultimo, il rapporto dell’INSAI.92
 
 Capitolo 3:93 Banca dati della Commissione di coordinamento
 Art. 69a
@@ -1788,16 +1779,14 @@ In generale
 
 1 Il datore di lavoro deve provvedere affinché i lavoratori cui si applicano le prescri-
 
-zioni sulla prevenzione nel settore della medicina del lavoro vengano sottoposti a
-visite mediche profilattiche. La visita profilattica deve inoltre essere proposta all’INSAI nel caso di sospetto di un pericolo accresciuto per il lavoratore.
+zioni sulla prevenzione nel settore della medicina del lavoro vengano sottoposti a visite mediche profilattiche. La visita profilattica deve inoltre essere proposta all’INSAI nel caso di sospetto di un pericolo accresciuto per il lavoratore.
 2 L’INSAI determina il genere delle visite e ne sorveglia lo svolgimento.
 3 Il datore di lavoro deve affidare l’esecuzione di tali visite al medico più vicino che
 
 possa provvedervi. L’INSAI può anche eseguirle direttamente o farle eseguire.
 4 Dopo ogni visita, il medico trasmette all’INSAI il rapporto chiestogli, nel quale
 
-comunica il suo parere riguardo all’idoneità del lavoratore (art. 78). Il medico informa senza indugio l’INSAI se sussistono motivi per ritenere che il lavoratore
-debba cessare immediatamente l’esercizio dell’attività pericolosa.
+comunica il suo parere riguardo all’idoneità del lavoratore (art. 78). Il medico informa senza indugio l’INSAI se sussistono motivi per ritenere che il lavoratore debba cessare immediatamente l’esercizio dell’attività pericolosa.
 Art. 72
 
 Visita d’entrata
@@ -1814,8 +1803,7 @@ stati oggetto di una decisione sulla loro idoneità devono essere visitati il pi
 giorni dopo il ricevimento della comunicazione dell’INSAI.
 3 I lavoratori chiamati a svolgere compiti in aria compressa, ad esempio i lavori ese-
 
-guiti mediante scafandri o cassoni, devono immediatamente essere annunciati. La
-visita d’entrata deve aver luogo prima dell’entrata in servizio. Il lavoratore non deve
+guiti mediante scafandri o cassoni, devono immediatamente essere annunciati. La visita d’entrata deve aver luogo prima dell’entrata in servizio. Il lavoratore non deve
 essere occupato in tali lavori prima che l’INSAI si sia pronunciato sulla sua idoneità.
 4 L’INSAI può anche fare effettuare visite d’entrata prima dell’inizio dei lavori per
 altre attività e esposizioni o effettuarle esso stesso, se lavori di corta durata possono
@@ -1870,9 +1858,8 @@ Libretti di controllo
 esposti a rischi particolari, l’INSAI può introdurre libretti personali di controllo.97
 2 Il datore di lavoro deve iscrivere nel libretto la natura del pericolo e il periodo du-
 
-rante il quale il lavoratore vi è stato esposto. L’INSAI vi registra le decisioni
-riguardanti l’idoneità del lavoratore (art. 78) e la data della prossima visita di
-controllo o del prossimo controllo a esposizione cessata. 98
+rante il quale il lavoratore vi è stato esposto. L’INSAI vi registra le decisioni riguardanti l’idoneità del lavoratore (art. 78) e la data della prossima visita di controllo o
+del prossimo controllo a esposizione cessata. 98
 3 Il datore di lavoro conserva il libretto di controllo. Allo scioglimento dei rapporti
 
 di lavoro, lo consegna al lavoratore, per il nuovo datore di lavoro.
@@ -2170,8 +2157,10 @@ le spese della commissione di coordinamento;
 
 e.
 
-le spese degli assicuratori per l’esecuzione di mandati speciali della commissione di coordinamento.
+le spese degli assicuratori per l’esecuzione di mandati speciali della commissione di coordinamento;
 
+f.116 le spese degli organi d’esecuzione per l’applicazione della legge del
+19 marzo 1976117 sulla sicurezza delle installazioni e degli apparecchi tecnici nell’ambito della sicurezza sul lavoro.
 Art. 92
 
 Destinazione del premio supplementare
@@ -2179,13 +2168,6 @@ Destinazione del premio supplementare
 Per la destinazione del premio supplementare, l’INSAI tiene una contabilità separata
 che trasmette, ogni anno entro la fine luglio dell’anno successivo, corredata di rapporto, per approvazione al Consiglio federale e per informazione alla commissione
 di coordinamento. Una volta approvato, il rapporto è accessibile al pubblico.
-Art. 93
-
-Preventivo
-
-1 Gli organi esecutivi presentano ogni anno alla commissione di coordinamento, en-
-
-tro una data stabilita da quest’ultima, il proprio preventivo per l’anno successivo.
 
 114
 
@@ -2193,13 +2175,22 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 1393).
 115 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
 1393).
+116 Introdotta dal n. II1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 853).
+117 RS 819.1
 
 35
 
 832.30
 
+Art. 93
+
 Prevenzione degli infortuni e delle malattie professionali
 
+Preventivo
+
+1 Gli organi esecutivi presentano ogni anno alla commissione di coordinamento, en-
+
+tro una data stabilita da quest’ultima, il proprio preventivo per l’anno successivo.
 2 Gli assicuratori notificano annualmente alla commissione di coordinamento, entro
 
 una data stabilita da quest’ultima, i premi netti probabili per l’anno successivo.
@@ -2209,7 +2200,7 @@ di coordinamento allestisce il proprio preventivo.
 4 Il preventivo della commissione di coordinamento serve a determinare la somma e
 
 il pagamento delle indennità agli organi esecutivi e a preparare la proposta al Consiglio federale per un’eventuale modificazione del premio supplementare.
-Art. 94116
+Art. 94118
 
 Fissazione del premio supplementare
 
@@ -2225,7 +2216,7 @@ cessivo al loro incasso.
 
 esterno, la riscossione e il versamento del premio supplementare. Il rapporto di quest’organo deve almeno recare informazioni circa l’ammontare del premio supplementare riscosso e dei corrispondenti premi netti. Esso deve essere consegnato alla
 commissione di coordinamento entro la fine di giugno dell’anno successivo a quello
-dell’esercizio contabile.117
+dell’esercizio contabile.119
 Art. 96
 
 Indennizzo degli organi esecutivi
@@ -2246,11 +2237,11 @@ Esenzione dal premio supplementare
 
 Le economie domestiche private sono esentate dall’obbligo di pagare il premio supplementare per la prevenzione degli infortuni e delle malattie professionali.
 
-116
+118
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
 1393).
-117 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+119 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 36
@@ -2269,10 +2260,10 @@ Calcolo del premio supplementare
 premio supplementare per la prevenzione degli infortuni non professionali
 (art. 88 cpv. 2 LAINF) deve essere calcolato in modo da consentire agli assicuratori
 partecipanti alla gestione dell’assicurazione contro gli infortuni il pagamento almeno
-della loro quota parte annua all’upi (art. 59).118
+della loro quota parte annua all’upi (art. 59).120
 2 L’INSAI e gli altri assicuratori presentano al Consiglio federale proposte concernenti l’entità del premio supplementare. Il Consiglio federale consulta le organizzazioni interessate.
 
-Art. 99119
+Art. 99121
 
 Fissazione del premio supplementare
 
@@ -2281,27 +2272,27 @@ generale, il supplemento è adeguato alle circostanze ogni quinquennio.
 Art. 100 Destinazione del premio supplementare
 1 Gli assicuratori possono utilizzare il premio supplementare unicamente per:
 
-a.120 pagare la propria aliquota all’upi;
+a.122 pagare la propria aliquota all’upi;
 b.
 
 finanziare provvedimenti propri o di terzi per la prevenzione degli infortuni
 non professionali;
 
-c.121 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
+c.123 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
 2 Gli
 
 assicuratori tengono un conteggio separato concernente la destinazione del
 premio supplementare.
 
-...122
-Art. 101123
+...124
+Art. 101125
 
-118
-119
 120
 121
 122
 123
+124
+125
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
 1393).
@@ -2320,7 +2311,7 @@ Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
 
 Prevenzione degli infortuni e delle malattie professionali
 
-Titolo sesto: Rimedi giuridici124
+Titolo sesto: Rimedi giuridici126
 Art. 102
 
 Opposizione
@@ -2328,17 +2319,17 @@ Opposizione
 1 Le opposizioni (art. 105 cpv. 1 LAINF) contro decisioni degli organi esecutivi de-
 
 vono essere formulate per scritto. Esse devono essere motivate.
-2 La procedura d’opposizione è gratuita. Non sono versate indennità di parte.125
+2 La procedura d’opposizione è gratuita. Non sono versate indennità di parte.127
 3 La decisione su opposizione è notificata per scritto all’opponente. Essa deve essere
 
 motivata e deve indicare i rimedi giuridici.
-Art. 103126
+Art. 103128
 
 Ricorso
 
 La procedura di ricorso alla commissione federale di ricorso per l’assicurazione
 contro gli infortuni (art. 109 LAINF) è retta dalla legge federale sulla procedura
-amministrativa127.
+amministrativa129.
 
 Titolo settimo: Disposizioni finali
 Art. 104
@@ -2353,37 +2344,36 @@ Diritto previgente: abrogazioni
 
 Sono abrogate:
 
-124
-125
 126
 127
 128
 129
 130
+131
+132
 
 38
 
 a.
 
-l’ordinanza del 23 dicembre 1960128 concernente la prevenzione delle malattie professionali;
+l’ordinanza del 23 dicembre 1960130 concernente la prevenzione delle malattie professionali;
 
 b.
 
-l’ordinanza dell’8 maggio 1968129 sul coordinamento dell’esecuzione della
+l’ordinanza dell’8 maggio 1968131 sul coordinamento dell’esecuzione della
 legge sull’assicurazione in caso di malattia e di infortunio e della legge sul
 lavoro nel campo della prevenzione degli infortuni e delle malattie professionali;
 
 c.
 
-l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970130
+l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970132
 concernente l’esecuzione di misure preventive contro gli infortuni
 nell’agricoltura;
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
 2917).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
 1393).
-Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della
-sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
 RS 172.021
 [RU 1960 1720]
 [RU 1968 641]
@@ -2395,7 +2385,7 @@ O
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965131
+l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965133
 concernente composizione e diarie della Commissione tecnica prevista all’articolo 22 dell’O II sull’assicurazione contro gli infortuni e le indennità da
 versare ai suoi membri.
 
@@ -2403,12 +2393,12 @@ Art. 106
 
 Diritto previgente: modificazioni
 
-1 L’ordinanza del 14 novembre 1979132 che disciplina la trasmissione di decisioni
+1 L’ordinanza del 14 novembre 1979134 che disciplina la trasmissione di decisioni
 
 penali prese dalle autorità cantonali è modificata come segue:
 Art. 4 numero 19bis
 ...
-2 L’ordinanza d’esecuzione della legge sul lavoro (OLDL), del 26 gennaio 1972133,
+2 L’ordinanza d’esecuzione della legge sul lavoro (OLDL), del 26 gennaio 1972135,
 
 è modificata come segue:
 Art. 24 cpv. 1 lett. a e b
@@ -2419,25 +2409,25 @@ Art. 107
 Disposizioni mantenute in vigore
 
 Permangono provvisoriamente in vigore:
-a.134 l’ordinanza III del 26 marzo 1969135 per l’esecuzione della legge sul lavoro
+a.136 l’ordinanza III del 26 marzo 1969137 per l’esecuzione della legge sul lavoro
 (Igiene e prevenzione degli infortuni nelle aziende industriali), per quanto
 concerne la procedura d’approvazione dei piani, la procedura d’autorizzazione d’esercizio e l’igiene;
 b.
 
-le ordinanze concernenti la prevenzione degli infortuni e delle malattie professionali136 che sono state emanate in applicazione della legge federale del
-13 giugno 1911137 sull’assicurazione contro le malattie e gli infortuni;
+le ordinanze concernenti la prevenzione degli infortuni e delle malattie professionali138 che sono state emanate in applicazione della legge federale del
+13 giugno 1911139 sull’assicurazione contro le malattie e gli infortuni;
 
 c.
 
-l’ordinanza del 12 maggio 1971138 concernente le misure di prevenzione degli infortuni relative alla costruzione e trasformazione di edifici rurali;
+l’ordinanza del 12 maggio 1971140 concernente le misure di prevenzione degli infortuni relative alla costruzione e trasformazione di edifici rurali;
 
-131
-132
 133
 134
 135
 136
 137
+138
+139
 
 [RU 1965 85]
 [RU 1979 1953, 1980 1031; RS 455.1 art. 72 n. 1. RU 1984 1350 art. 6 cpv. 1]
@@ -2448,7 +2438,7 @@ RS 832.311.11/.16, 832.311.19/.314.12
 [CS 8 273;1959 876, 1964 981, 1968 65, 1971 n. II art. 6 n. 2, 1977 2249 n. I 611, 1978
 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412,
 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1].
-138 RS 832.311.142
+140 RS 832.311.142
 
 39
 
@@ -2458,16 +2448,16 @@ Prevenzione degli infortuni e delle malattie professionali
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 26 dicembre 1960139
+l’ordinanza del Dipartimento federale dell’interno del 26 dicembre 1960141
 sulle misure tecniche per la prevenzione delle malattie professionali, cagionate da sostanze chimiche;
 
 e.
 
-l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948140 concernente le misure intese a prevenire e a combattere la silicosi;
+l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948142 concernente le misure intese a prevenire e a combattere la silicosi;
 
 f.
 
-l’ordinanza II del Dipartimento federale dell’economia pubblica del 10 ottobre 1951141 intese a prevenire e a combattere la silicosi (misure da prendere
+l’ordinanza II del Dipartimento federale dell’economia pubblica del 10 ottobre 1951143 intese a prevenire e a combattere la silicosi (misure da prendere
 nelle fonderie di ferro, di acciaio e di metalli non ferruginosi).
 
 Art. 108
@@ -2476,9 +2466,8 @@ Disposizioni transitorie
 
 1 Serbano validità le direttive tecniche e amministrative emanate prima dell’entrata
 
-in vigore della presente ordinanza come anche le decisioni cresciute in giudicato
-relative all’assoggettamento di imprese alle prescrizioni su misure d’ordine medico
-dell’ordinanza del 23 dicembre 1960142 concernente la prevenzione delle malattie
+in vigore della presente ordinanza come anche le decisioni cresciute in giudicato relative all’assoggettamento di imprese alle prescrizioni su misure d’ordine medico
+dell’ordinanza del 23 dicembre 1960144 concernente la prevenzione delle malattie
 professionali. Ciò vale anche per le decisioni d’idoneità.
 2 Gli edifici e le altre costruzioni esistenti come anche le istallazioni e gli apparecchi
 
@@ -2494,14 +2483,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-Disposizione finale della modificazione del 1° giugno 1993143
+Disposizione finale della modificazione del 1° giugno 1993145
 La commissione di coordinamento informa il Dipartimento federale dell’Interno, entro un anno a partire dall’entrata in vigore di questa modificazione, dell’elaborazione delle direttive ai sensi dell’articolo 11b.
 
-139
-140
 141
 142
 143
+144
+145
 
 40
 

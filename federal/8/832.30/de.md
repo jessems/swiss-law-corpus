@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2001-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20010601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20010601-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung [VUV])
-vom 19. Dezember 1983 (Stand am 22. Mai 2001)
+vom 19. Dezember 1983 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 81–88 des Bundesgesetz vom 20. März 19811 über die
@@ -750,7 +750,9 @@ namentlich bezüglich Ergonomie, zu erfüllen.
 
 31
 32
+
 33
+
 34
 35
 
@@ -1803,10 +1805,10 @@ Entscheid über die Eignung eines Arbeitnehmers
 
 1 Die SUVA kann durch Verfügung einen Arbeitnehmer, der den Vorschriften über
 
-die arbeitsmedizinische Vorsorge untersteht, von der gefährdenden Arbeit ausschliessen (Nichteignung) oder seine Beschäftigung bei dieser Arbeit unter bestimmten
-Bedingungen zulassen (bedingte Eignung). Der Arbeitgeber erhält eine Kopie der
-Verfügung. Ist der Arbeitnehmer imstande, die Arbeit ohne Bedingungen zu verrichten (Eignung), so teilt es die SUVA dem Arbeitnehmer und dem Arbeitgeber
-mit.
+die arbeitsmedizinische Vorsorge untersteht, von der gefährdenden Arbeit
+ausschliessen (Nichteignung) oder seine Beschäftigung bei dieser Arbeit unter bestimmten Bedingungen zulassen (bedingte Eignung). Der Arbeitgeber erhält eine
+Kopie der Verfügung. Ist der Arbeitnehmer imstande, die Arbeit ohne Bedingungen
+zu verrichten (Eignung), so teilt es die SUVA dem Arbeitnehmer und dem Arbeitgeber mit.
 2 Die Nichteignung kann nur dann verfügt werden, wenn der Arbeitnehmer bei der
 
 weiteren Ausübung seiner bisherigen Tätigkeit einer erheblichen Gefährdung ausgesetzt ist. Sie kann befristet oder dauernd sein. Die Verfügung muss auf die Beratungs- und Entschädigungsmöglichkeiten (Art. 82, 83 und 86) verweisen.
@@ -2031,8 +2033,9 @@ die Kosten der Koordinationskommission;
 
 e.
 
-die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission.
+die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission;
 
+f.66 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 19. März 197667 über die Sicherheit von technischen Einrichtungen und Geräten im Bereich der Arbeitssicherheit.
 Art. 92
 
 Verwendung des Prämienzuschlages
@@ -2060,6 +2063,20 @@ ordinationskommission ihren Voranschlag.
 
 fang und die Ausrichtung der Vergütungen an die Durchführungsorgane sowie für
 den Antrag an den Bundesrat zur Änderung des Prämienzuschlages.
+
+66
+67
+
+34
+
+Eingefügt durch Ziff. II 1 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
+853).
+SR 819.1
+
+832.30
+
+Verordnung
+
 Art. 94
 
 Festsetzung des Prämienzuschlages
@@ -2073,17 +2090,11 @@ Art. 95
 1 Die Versicherer überweisen der SUVA die eingegangenen Prämienzuschläge je-
 
 weils auf das Ende des der Zahlung folgenden Vierteljahres.
-34
-
-832.30
-
-Verordnung
-
 2 Die Versicherer müssen die Erhebung und Überweisung des Prämienzuschlages
+
 alljährlich durch eine externe Revisionsstelle prüfen lassen. Der Bericht dieser Stelle
 hat mindestens über die Höhe des erhobenen Prämienzuschlages und über die entsprechenden Nettoprämien Auskunft zu geben. Er muss bis Ende Juni des dem
 Rechnungsjahr folgenden Jahres der Koordinationskommission übergeben werden.
-
 Art. 96
 
 Vergütung an die Durchführungsorgane
@@ -2123,6 +2134,13 @@ Festsetzung des Prämienzuschlages
 
 Der Bundesrat setzt den Prämienzuschlag in einer besonderen Verordnung fest. Der
 Zuschlag wird in der Regel alle fünf Jahre den Verhältnissen angepasst.
+
+35
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
+
 Art. 100
 
 Verwendung des Prämienzuschlages
@@ -2138,13 +2156,7 @@ b.
 
 Finanzierung von eigenen Massnahmen und Massnahmen Dritter zur Verhütung von Nichtberufsunfällen;
 
-35
-
-832.30
-
 c.
-
-Verhütung von Unfällen und Berufskrankheiten
 
 Erhebung von ausserordentlichen statistischen Daten zur Verhütung von
 Nichtberufsunfällen für die BfU.
@@ -2153,10 +2165,10 @@ Nichtberufsunfällen für die BfU.
 
 ab.
 
-...66
-Art. 10167
+...68
+Art. 10169
 
-Sechster Titel: Rechtspflege68
+Sechster Titel: Rechtspflege70
 Art. 102
 
 Einsprachen
@@ -2170,29 +2182,20 @@ richtet.
 3 Der Einspracheentscheid wird dem Einsprecher schriftlich eröffnet. Er wird be-
 
 gründet und mit einer Rechtsmittelbelehrung versehen.
-Art. 10369
+Art. 10371
 
 Beschwerden
 
 Das Verfahren für Beschwerden an die Eidgenössische Rekurskommission für die
 Unfallversicherung (Art. 109 UVG) richtet sich nach dem Bundesgesetz vom
-20. Dezember 196870 über das Verwaltungsverfahren.
+20. Dezember 196872 über das Verwaltungsverfahren.
 
-Siebenter Titel: Schlussbestimmungen
-Art. 104
-
-Vorbehalt des Polizeirechts
-
-Vorbehalten bleiben Polizeivorschriften des Bundes, der Kantone und der Gemeinden, wie namentlich solche über die Bau-, Feuer-, Gesundheits- und Wasserpolizei,
-die weitergehende oder detailliertere Anforderungen stellen als diejenigen dieser
-Verordnung.
-
-66
-67
 68
 69
-
 70
+71
+
+72
 
 36
 
@@ -2209,6 +2212,14 @@ SR 172.021
 
 Verordnung
 
+Siebenter Titel: Schlussbestimmungen
+Art. 104
+
+Vorbehalt des Polizeirechts
+
+Vorbehalten bleiben Polizeivorschriften des Bundes, der Kantone und der Gemeinden, wie namentlich solche über die Bau-, Feuer-, Gesundheits- und Wasserpolizei,
+die weitergehende oder detailliertere Anforderungen stellen als diejenigen dieser
+Verordnung.
 Art. 105
 
 Aufhebung bisherigen Rechts
@@ -2216,50 +2227,45 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 23. Dezember 196071 über die Verhütung von Berufskrankheiten;
+die Verordnung vom 23. Dezember 196073 über die Verhütung von Berufskrankheiten;
 
 b.
 
-die Verordnung vom 8. Mai 196872 über die Koordination der Durchführung
+die Verordnung vom 8. Mai 196874 über die Koordination der Durchführung
 des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes auf
 dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
 
 c.
 
-die Verfügung vom 9. Februar 197073 des Eidgenössischen Departementes
+die Verfügung vom 9. Februar 197075 des Eidgenössischen Departementes
 des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196574 betreffend Zusammensetzung und Entschädigung der gemäss
+die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196576 betreffend Zusammensetzung und Entschädigung der gemäss
 Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
 
 Art. 106
 
 Änderung bisherigen Rechts
 
-1 Die Verordnung vom 14. November 197975 über die Mitteilung kantonaler Straf-
+1 Die Verordnung vom 14. November 197977 über die Mitteilung kantonaler Straf-
 
 entscheide wird wie folgt geändert:
 Art. 4 Ziff. 19bis
 ...
-2 Die Verordnung vom 26. Januar 197276 über die Arbeit in Unternehmen des öf-
+2 Die Verordnung vom 26. Januar 197278 über die Arbeit in Unternehmen des öf-
 
 fentlichen Verkehrs wird wie folgt geändert:
 Art. 24 Abs. 1 Bst. a und b
 ...
-Art. 107
 
-Weitergeltung von Erlassen
-
-Folgende Erlasse bleiben vorläufig in Kraft:
-
-71
-72
 73
 74
 75
 76
+77
+78
 
 [AS 1960 1660]
 [AS 1968 617]
@@ -2274,34 +2280,39 @@ SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Verhütung von Unfällen und Berufskrankheiten
 
+Art. 107
+
+Weitergeltung von Erlassen
+
+Folgende Erlasse bleiben vorläufig in Kraft:
 a.
 
-die Verordnung III vom 26. März 196977 zum Bundesgesetz über die Arbeit
+die Verordnung III vom 26. März 196979 zum Bundesgesetz über die Arbeit
 in Industrie, Gewerbe und Handel (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben), für das Plangenehmigungs- und Betriebsbewilligungsverfahren sowie für die allgemeine Gesundheitsvorsorge;
 
 b.
 
-die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten78, die gestützt auf das Bundesgesetz vom 13. Juni 191179 über die Kranken- und Unfallversicherung erlassen worden sind;
+die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten80, die gestützt auf das Bundesgesetz vom 13. Juni 191181 über die Kranken- und Unfallversicherung erlassen worden sind;
 
 c.
 
-die Verordnung vom 12. Mai 197180 über Unfallverhütungsmassnahmen bei
+die Verordnung vom 12. Mai 197182 über Unfallverhütungsmassnahmen bei
 landwirtschaftlichen Neu- und Umbauten;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196081 über die technischen Massnahmen zur Verhütung von Berufskrankheiten, die durch chemische Stoffe verursacht werden;
+die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196083 über die technischen Massnahmen zur Verhütung von Berufskrankheiten, die durch chemische Stoffe verursacht werden;
 
 e.
 
 die Verfügung I des Eidgenössischen Volkswirtschaftsdepartementes vom
-8. September 194882 über die technischen Massnahmen zur Verhütung und
+8. September 194884 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge;
 
 f.
 
 die Verfügung II des Eidgenössischen Volkswirtschaftsdepartementes vom
-10. Oktober 195183 über die technischen Massnahmen zur Verhütung und
+10. Oktober 195185 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge.
 
 Art. 108
@@ -2312,25 +2323,22 @@ Art. 108
 
 schen Weisungen sowie die rechtskräftigen Verfügungen über die Unterstellung von
 Betrieben unter die Vorschriften über die medizinischen Vorbeugungsmassnahmen
-der Verordnung vom 23. Dezember 196084 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung oder
+der Verordnung vom 23. Dezember 196086 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung oder
 Nichteignung.
 2 Bestehende Gebäude und andere Konstruktionen sowie bestehende technische Ein-
 
 richtungen und Geräte, die den Anforderungen dieser Verordnung nicht entsprechen, dürfen nur dann weiter benützt werden, wenn die Sicherheit der Arbeitnehmer
 durch andere ebenso wirksame Massnahmen gewährleistet wird, dies jedoch spätestens bis 31. Dezember 1987.
-3 Die in Artikel 86 Absatz 1 Buchstabe b (Anspruch auf Übergangsentschädigung)
 
-festgesetzte Frist von zwei Jahren gilt auch dann, wenn der Arbeitnehmer die zur
-
-77
-78
 79
-
 80
 81
+
 82
 83
 84
+85
+86
 
 38
 
@@ -2350,6 +2358,9 @@ SR 832.323.112
 
 Verordnung
 
+3 Die in Artikel 86 Absatz 1 Buchstabe b (Anspruch auf Übergangsentschädigung)
+
+festgesetzte Frist von zwei Jahren gilt auch dann, wenn der Arbeitnehmer die zur
 Nichteignung oder zur bedingten Eignung führende Arbeit vor Inkrafttreten dieser
 Verordnung ausgeübt hat.
 Art. 109
@@ -2358,12 +2369,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmung der Änderung vom 1. Juni 199385
+Schlussbestimmung der Änderung vom 1. Juni 199387
 Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
 dieser Änderung dem Eidgenössischen Departement des Innern über die Erarbeitung
 der Richtlinien nach Artikel 11b.
 
-85
+87
 
 AS 1993 1895
 
