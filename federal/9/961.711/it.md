@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620"
 title: "Ordinanza dell'8 settembre 1993 sull'assicurazione diretta diversa dall'assicurazione sulla vita (Ordinanza sull'assicurazione contro i danni, OADa)"
 short: "OADa"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20010401-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,21 +17,23 @@ sulla vita
 961.711
 
 (Ordinanza sull’assicurazione contro i danni, OADa)
-dell’8 settembre 1993 (Stato 8 maggio 2001)
+dell’8 settembre 1993 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
-visti l’articolo 31 capoverso 1 della legge del 20 marzo 19921 sull’assicurazione
-contro i danni e l’articolo 9 capoverso 2 della legge del 23 giugno 19782
+visti l’articolo 31 capoverso 1 della legge del 20 marzo 19921 sull’assicurazione contro i danni e l’articolo 9 capoverso 2 della legge del 23 giugno 19782
 sulla sorveglianza degli assicuratori,
 ordina:
 
 Capitolo 1: Condizioni d’esercizio
 Sezione 1: Portata dell’autorizzazione
 Art. 1
-1 Il Dipartimento federale di giustizia e polizia (Dipartimento) rilascia l’autorizzazione per l’esercizio di uno o più rami assicurativi secondo l’allegato 1.
+1 Il Dipartimento federale di giustizia e polizia (Dipartimento) rilascia l’autorizza-
+
+zione per l’esercizio di uno o più rami assicurativi secondo l’allegato 1.
 2 Un istituto assicurativo autorizzato ad esercitare un determinato ramo assicurativo
 
-può garantire, senza una particolare autorizzazione, i rischi compresi in un altro ramo, sempre che questi:
+può garantire, senza una particolare autorizzazione, i rischi compresi in un altro
+ramo, sempre che questi:
 a.
 
 siano connessi con il rischio principale;
@@ -50,9 +52,10 @@ derati rischi accessori di altri rami.
 4 Il rischio compreso nel ramo 17 può comunque essere considerato rischio acces-
 
 sorio del ramo 18, se le condizioni del capoverso 2 sono soddisfatte.
-5 Il ramo 17 può anche essere considerato rischio accessorio alle condizioni del ca-
+5 Il ramo 17 può anche essere considerato rischio accessorio alle condizioni del
 
-poverso 2, se riguarda controversie o pretese che derivano dall’impiego di navi marittime o che sono in rapporto con tale impiego.
+capoverso 2, se riguarda controversie o pretese che derivano dall’impiego di navi
+marittime o che sono in rapporto con tale impiego.
 
 RU 1993 2620
 1
@@ -66,7 +69,7 @@ RS 961.01
 
 Assicurazione privata
 
-Sezione 2: Istituti assicurativi svizzeri
+Sezione 2: Istituti assicurativi svizzeri3
 Art. 2
 
 Capitale minimo
@@ -87,69 +90,139 @@ c.
 0,6–2 milioni di franchi per i rami 17 e 18.
 
 2 Se l’attività di un istituto assicurativo comprende contemporaneamente più rami o
+
 rischi, ai fini della determinazione del capitale minimo da versare è considerato unicamente il ramo o il rischio garantito con l’importo più elevato.
+Art. 34
 
-Art. 3
+Calcolo del margine di solvibilità richiesto
 
-Calcolo del margine di solvibilità
+1 Il margine di solvibilità richiesto è calcolato sulla base dei premi lordi annui (indice
 
-1 Il margine di solvibilità è calcolato sulla base del volume annuo dei premi (indice
+dei premi secondo l’art. 4) o dell’onere medio dei sinistri riferito agli ultimi tre esercizi (indice dei sinistri secondo l’art. 5). È determinante il più elevato tra i due risultati.
+2 Per l’istituto assicurativo che copre essenzialmente rischi legati al credito, alla tempesta, alla grandine o al gelo, l’onere medio dei sinistri è calcolato sulla base degli
+ultimi sette esercizi.
 
-dei premi giusta l’art. 4) o dell’onere medio dei sinistri riferito agli ultimi tre esercizi
-(indice dei sinistri giusta l’art. 5). Fra questi due risultati, è determinante quello più
-elevato.
-2 Per un istituto assicurativo che copre essenzialmente rischi legati al credito, alla
-tempesta, alla grandine o al gelo, l’onere medio dei sinistri è calcolato sulla base degli ultimi sette esercizi.
-
-Art. 4
+Art. 45
 
 Indice dei premi
 
-1 Il calcolo dell’indice dei premi è basato sul volume complessivo, riferito all’ultimo
+1 L’indice dei premi è calcolato in base ai premi lordi contabilizzati e ai premi lordi
 
-esercizio, dei premi e delle entrate accessorie nell’ambito dell’assicurazione diretta e
-della riassicurazione. Da questo volume sono dedotti l’importo complessivo dei
-premi annullati nell’ultimo esercizio come pure l’importo complessivo delle imposte
-e tasse che gravano le entrate globali dei premi.
-2 Sui primi 20 milioni di franchi dell’importo risultante è calcolato il 18 per cento a
-cui si aggiunge il 16 per cento.
-3 L’indice dei premi è ricavato moltiplicando la somma precitata con il quoziente
-ottenuto, sulla base dell’ultimo esercizio dell’istituto assicurativo interessato, dal
-rapporto fra i sinistri a carico dell’istituto, previa deduzione dei sinistri riassicurati, e
-l’onere lordo dei sinistri. Questo quoziente non deve tuttavia essere inferiore a 0,5.
+di competenza, tenendo conto dell’importo più elevato tra i due.
+2 Se non è possibile determinare con esattezza i premi dei rami assicurativi 11, 12
 
-Art. 5
+e 13, la loro classificazione può avvenire, con il consenso dell’autorità di sorveglianza, mediante metodi statistici. I premi per i rami assicurativi 11, 12 e 13 sono in
+ogni caso maggiorati del 50 per cento.
+3 L’indice dei premi è calcolato come segue:
 
-Indice dei sinistri
+3
+4
+5
 
-1 L’indice dei sinistri si calcola sulla base delle prestazioni assicurative versate du-
-
-rante il periodo menzionato nell’articolo 3 per l’assicurazione diretta e la riassicurazione, comprese le riserve per sinistri in sospeso in entrambi questi settori alla fine
-dell’ultimo esercizio. Da dette prestazioni sono dedotte le somme dei regressi incassati durante il periodo di riferimento nonché le riserve per sinistri in sospeso nell’assicurazione diretta e nella riassicurazione all’inizio dell’esercizio che precede di due
-anni la chiusura dell’ultimo esercizio.
 2
+
+a.
+
+dalla somma dei premi lordi incassati nell’ambito delle assicurazioni dirette e
+delle riassicurazioni nel corso dell’ultimo esercizio, entrate accessorie comprese, devono essere dapprima dedotti i premi annullati e le imposte e tasse
+riscosse direttamente con i premi;
+
+b.
+
+all’importo così ottenuto si aggiunge il 18 per cento calcolato sui primi
+80 milioni di franchi e il 16 per cento sulla parte eccedente tale cifra. Il risultato di queste operazioni costituisce il risultato intermedio;
+
+Vedi anche le disp. trans. mod. 26.11.2003, avanti all. 1.
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4999).
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4999).
 
 Assicurazione sulla vita
 
+c.
+
 961.711
 
-2 Sui primi 14 milioni di franchi della media annua dell’importo risultante è calco-
+tale risultato intermedio viene poi moltiplicato per il rapporto esistente,
+durante gli ultimi tre esercizi, tra l’importo dei sinistri a carico dell’istituto
+assicurativo, dedotti i sinistri riassicurati, e l’importo lordo dei sinistri. Tale
+rapporto deve essere almeno pari a 0,5.
 
-lato il 26 per cento a cui si aggiunge il 23 per cento dell’importo rimanente.
-3 L’indice dei sinistri è ricavato moltiplicando la somma precitata con il quoziente
+Art. 56
 
-ottenuto, sulla base dell’ultimo esercizio di un istituto assicurativo interessato, dal
-rapporto tra i sinistri a carico dell’istituto, previa deduzione dei sinistri riassicurati, e
-l’onere lordo degli stessi. Questo quoziente non deve tuttavia essere inferiore a 0,5.
+Indice dei sinistri
+
+1 L’indice dei sinistri si calcola sulla base dei versamenti per sinistri corrisposti
+
+durante il periodo menzionato nell’articolo 3 per l’assicurazione diretta e la riassicurazione, maggiorati delle riserve per sinistri in sospeso costituite alla fine dell’ultimo
+esercizio nei due rami assicurativi.
+2 Se non è possibile determinare con esattezza i sinistri, le riserve o i regressi dei
+
+rami assicurativi 11, 12 e 13, la loro classificazione può avvenire, con il consenso
+dell’autorità di sorveglianza, mediante metodi statistici. I sinistri, le riserve o i
+regressi per i rami assicurativi 11, 12 e 13 sono in ogni caso maggiorati del 50 per
+cento.
+3 L’indice dei sinistri è calcolato come segue:
+
+a.
+
+dall’importo finale di cui al capoverso 1 sono dedotte le somme dei regressi
+incassati durante i periodi menzionati nell’articolo 3, come pure le riserve
+per sinistri maturati nell’assicurazione diretta e nella riassicurazione costituite all’inizio dell’esercizio che precede di due anni la chiusura dell’ultimo
+esercizio. Se il periodo di cui all’articolo 3 è pari a sette anni, l’importo da
+dedurre corrisponde alle riserve costituite all’inizio dell’esercizio che
+precede di sei anni la chiusura dell’ultimo esercizio;
+
+b.
+
+alla media annua dell’importo così ottenuto è aggiunto il 26 per cento sui
+primi 56 milioni di franchi e il 23 per cento sull’importo eccedente. Il risultato di queste operazioni costituisce il risultato intermedio;
+
+c.
+
+tale risultato intermedio viene poi moltiplicato per il quoziente ottenuto, sulla
+base degli ultimi tre esercizi dell’istituto assicurativo interessato, dal
+rapporto tra i sinistri a carico dell’istituto, dedotti i sinistri riassicurati, e
+l’importo lordo degli stessi. Questo quoziente non deve tuttavia essere inferiore a 0,5.
+
+Art. 5a7
+
+Caso in cui il margine di solvibilità richiesto è inferiore a quello
+dell’esercizio precedente
+
+Se il margine di solvibilità richiesto, calcolato secondo gli articoli 3–5, è inferiore al
+margine di solvibilità richiesto per l’anno precedente, il nuovo margine di solvibilità
+richiesto deve corrispondere almeno a quello per l’anno precedente, moltiplicato per
+il quoziente ottenuto dal rapporto tra le riserve per sinistri in sospeso alla fine
+dell’ultimo esercizio e le riserve per sinistri in sospeso all’inizio dell’ultimo eserci-
+
+6
+7
+
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4999).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4999).
+
+3
+
+961.711
+
+Assicurazione privata
+
+zio. Nel calcolo delle riserve non è considerata la riassicurazione; il quoziente non
+deve comunque essere superiore a 1.
 Art. 6
 
 Assicurazione contro le malattie
 
-I tassi percentuali giusta gli articoli 4 capoverso 2 e 5 capoverso 2 sono ridotti di un
-terzo per quanto riguarda l’assicurazione contro le malattie, gestita secondo una tecnica analoga a quella dell’assicurazione sulla vita, se:
+I tassi percentuali giusta gli articoli 4 capoverso 2 e 5 capoverso 28 sono ridotti di un
+terzo per quanto riguarda l’assicurazione contro le malattie, gestita secondo una
+tecnica analoga a quella dell’assicurazione sulla vita, se:
 a.
 
-i premi riscossi sono calcolati sulla base di tabelle di morbilità allestite secondo i metodi matematici applicati in materia di assicurazione;
+i premi riscossi sono calcolati sulla base di tabelle di morbilità allestite
+secondo i metodi matematici applicati in materia di assicurazione;
 
 b.
 
@@ -174,188 +247,123 @@ Prestazioni di assistenza per turisti
 Nel ramo assicurativo 18, la somma delle prestazioni assicurative, di cui si tiene
 conto nel calcolo dell’indice dei sinistri, corrisponde alle spese cagionate all’impresa
 dalle prestazioni d’assistenza versate.
-Art. 8
+Art. 89
 
 Fondo di garanzia e fondo di garanzia minimo
 
-1 Il fondo di garanzia corrisponde ad un terzo del margine di solvibilità.
-2 Il fondo di garanzia non può tuttavia essere inferiore a:
+1 Il fondo di garanzia corrisponde a un terzo del margine di solvibilità richiesto.
+2 Il fondo di garanzia non può essere inferiore a 3,2 milioni di franchi. Se sono
 
-a.
-
-2 800 000 franchi, se l’istituto assicurativo copre, integralmente o in parte,
-rischi compresi nel ramo 14 e se l’ammontare annuo dei premi emessi in
-questo ramo ha superato, in ciascuno degli ultimi tre esercizi, 5 milioni di
-franchi o il 4 per cento di tutti i premi emessi dall’impresa interessata;
-
-b.
-
-800 000 franchi, se l’istituto assicurativo copre, integralmente o in parte, rischi compresi in uno dei seguenti rami: 10–14, sempre che i presupposti
-della lettera a non siano adempiuti, e 15;
-
-c.
-
-600 000 franchi, se l’istituto assicurativo copre, integralmente o in parte, rischi compresi in uno dei seguenti rami: 1–8, 16 e 18;
-
-d.
-
-400 000 franchi, se l’istituto assicurativo copre, integralmente o in parte, rischi compresi nei rami 9 o 17.
-
-3
-
-961.711
-
-Assicurazione privata
-
+coperti rischi dei rami assicurativi 10–15, esso dev’essere almeno pari a 4,8 milioni
+di franchi.
 3 Se l’attività di un istituto assicurativo comprende contemporaneamente diversi rami
 
 o rischi, ai fini della determinazione del fondo di garanzia si tiene conto unicamente
 del ramo o del rischio che esige l’importo più elevato.
-4 Se un istituto assicurativo è tenuto ad aumentare a 2 800 000 franchi il fondo di ga-
+Art. 8a10
 
-ranzia giusta il capoverso 2 lettera a, gli sono accordati i seguenti termini:
-a.
+Adeguamento degli importi
 
-tre anni per aumentare il fondo a 2 000 000 di franchi;
+1 Gli importi di cui agli articoli 4 capoverso 3 lettera b, 5 capoverso 3 lettera b e 8
 
-b.
+capoverso 2 vengono adeguati all’aumento dell’indice svizzero dei prezzi al
+consumo per l’inizio dell’anno successivo, se l’aumento è pari o superiore al 5 per
+cento dell’ultimo adeguamento.
+2 Essi sono aumentati della variazione percentuale dell’indice svizzero dei prezzi al
+consumo e arrotondati al multiplo di 100 000 franchi successivo.
+8
+9
+10
 
-cinque anni per aumentare il fondo a 2 400 000 franchi;
+4
 
-c.
+Ora: art. 4 cpv. 3 b e 5 cpv. 3 b.
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4999).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4999).
 
-sette anni per aumentare il fondo a 2 800 000 franchi.
+Assicurazione sulla vita
 
-5 I termini giusta il capoverso 4 iniziano a decorrere nel momento in cui sono adem-
+961.711
 
-piuti i presupposti menzionati nel capoverso 2 lettera a.
-Art. 93
+3 L’autorità di sorveglianza provvede affinché gli importi vengano adeguati.
 
-Mezzi propri computabili; disposizioni generali
+Art. 911
 
-1 I mezzi propri computabili a copertura del margine di solvibilità sono segnata-
+Margine di solvibilità disponibile; disposizioni generali
 
-mente:
+1 Gli istituti d’assicurazione sono tenuti a disporre in ogni tempo di un margine di
+
+solvibilità che, in ragione del volume dell’intero esercizio, corrisponda almeno agli
+importi di cui agli articoli 3–7.
+2 Il margine di solvibilità disponibile è costituito dal capitale proprio, non vincolato,
+
+dell’istituto di assicurazione, al netto dei valori immateriali, delle azioni proprie in
+possesso dell’istituto e delle perdite riportate. I mezzi propri computabili sono
+segnatamente:
 a.
 
 il capitale versato;
 
 b.
 
-la metà della parte non versata del capitale, sempre che la quota versata costituisca almeno il 25 per cento del capitale sottoscritto;
-
-c.
-
 un eventuale capitale in buoni di partecipazione;
 
-d.
+c.
 
 le riserve legali, statutarie e libere;
 
-e.
+d.
 
 il fondo d’organizzazione;
 
-f.
+e.
 
-gli utili riportati;
+gli utili riportati, al netto dei dividendi da distribuire.
 
-g.
+3 Su richiesta motivata dell’istituto d’assicurazione, l’autorità di sorveglianza può
 
-le riserve per impegni e perdite futuri, le quali non sono attribuite ad un caso
-specifico;
+autorizzare che i seguenti elementi siano computati come fondi propri:
+a.
 
-h.
+la metà della parte non versata del capitale, purché la parte versata raggiunga
+il 25 per cento dell’importo nominale del capitale, fino a concorrenza del
+50 per cento dell’importo più esiguo tra il margine di solvibilità disponibile e
+il margine di solvibilità richiesto;
 
-per i titoli, l’importo corrispondente al valore di borsa, previa deduzione del
-valore di bilancio; la differenza dev’essere comprovata all’UFAP;
-
-i.
+b.
 
 per le società cooperative, la metà dei versamenti suppletivi a cui sono tenuti
-i soci nell’esercizio corrente, al massimo però il 50 per cento del margine di
-solvibilità;
-
-j.
-
-le azioni preferenziali cumulative e i prestiti subordinati, se sono soddisfatte
-le condizioni di cui all’articolo 9a capoversi 1 e 2;
-
-k.
-
-i titoli a durata indeterminata e altri strumenti, se sono soddisfatte le condizioni di cui all’articolo 9a capoverso 3.
-
-2 Trattandosi di mutue, il fondo iniziale effettivo versato, aumentato dei conti dei
-soci, può essere computato in vece del capitale versato di cui al capoverso 1 lettera a
-se lo statuto contiene disposizioni secondo cui:
-
-a.
-
-3
-
-4
-
-i pagamenti attraverso questi conti a favore dei soci possono essere effettuati
-unicamente se ciò non comporta la riduzione del margine di solvibilità al di
-
-Nuovo testo giusta il n. I dell’O del 9 marzo 2001 (RU 2001 1286).
-
-Assicurazione sulla vita
-
-961.711
-
-sotto del livello richiesto o, dopo lo scioglimento dell’istituto, se tutti gli altri
-debiti contratti dall’istituto sono stati pagati;
-b.
-
-l’UFAP è informato con almeno un mese di anticipo di qualsiasi pagamento
-effettuato per ragioni diverse dal recesso individuale da parte dei soci ed entro tale termine può vietarlo;
+i soci nell’esercizio corrente, fino a concorrenza del 50 per cento dell’importo più esiguo tra il margine di solvibilità disponibile e il margine di solvibilità richiesto;
 
 c.
 
-le disposizioni dello statuto di cui alle lettere a e b possono essere modificate
-unicamente con l’approvazione dell’UFAP.
+le riserve per impegni e perdite futuri non manifestamente attribuite a un
+caso specifico;
 
-3 Su richiesta dell’istituto assicurativo, l’UFAP può computare anche le riserve na-
+d.
 
-scoste risultanti dalla sottovalutazione degli attivi, sempre che dette riserve non abbiano carattere eccezionale e le autorità di controllo degli Stati membri della Comunità europea in cui l’istituto assicurativo esercita la sua attività siano d’accordo.
-Art. 9a4
+le riserve latenti nette, risultanti dalla sottovalutazione degli attivi e che non
+presentano un carattere eccezionale. Tuttavia, almeno il 50 per conto del
+margine di solvibilità richiesto deve essere coperto con altri fondi propri;
 
-Mezzi propri computabili; disposizioni particolari
+e.
 
-1 Le azioni preferenziali cumulative e i prestiti subordinati possono essere computati
+i mutui subordinati, purché le condizioni di cui all’articolo 9a capoversi 1–5
+siano adempiute;
 
-sino a concorrenza del 50 per cento del margine di solvibilità; il 25 per cento al massimo di tali azioni e prestiti comprende prestiti subordinati a scadenza fissa o azioni
-preferenziali cumulative a durata determinata. La condizione per tale computazione è
-l’esistenza, in caso di fallimento o liquidazione dell’istituto assicurativo, di accordi
-vincolanti in base a cui i prestiti subordinati o le azioni preferenziali abbiano un grado inferiore rispetto ai crediti di tutti gli altri creditori e siano rimborsati unicamente
-previo pagamento di tutti gli altri debiti in essere a quella data.
-2 I prestiti subordinati soddisfano inoltre le condizioni seguenti:
+f.
 
-4
+i titoli a durata indeterminata e altri strumenti, purché le condizioni di cui
+all’articolo 9a capoverso 6 siano adempiute.
 
-a.
+4 Per gli istituti assicurativi che scontano o riducono le proprie riserve matematiche
+al fine di tener conto dei redditi degli investimenti, il margine di solvibilità disponibile è diminuito della differenza tra le riserve matematiche non scontate o ridotte e le
 
-sono computati unicamente i fondi effettivamente versati;
+11
 
-b.
-
-la scadenza iniziale dei prestiti a scadenza fissa non è inferiore a cinque anni.
-Al più tardi un anno prima della scadenza, l’istituto assicurativo sottopone
-all’UFAP, per approvazione, un piano che precisa le modalità per mantenere
-o portare al livello voluto alla scadenza il margine di solvibilità, a meno che
-l’importo a concorrenza del quale il prestito può essere incluso nelle componenti del margine di solvibilità non sia stato gradualmente ridotto nel corso
-degli ultimi cinque anni almeno prima della scadenza. L’UFAP può autorizzare il rimborso anticipato di tali fondi a condizione che la richiesta sia stata
-fatta dall’istituto assicurativo emittente e che il margine di solvibilità dello
-stesso non scenda al di sotto del livello richiesto;
-
-c.
-
-i prestiti senza scadenza fissa sono rimborsabili unicamente mediante preavviso di cinque anni, salvo che non siano più considerati come una componente del margine di solvibilità o che l’accordo preventivo dell’UFAP sia
-formalmente richiesto per il rimborso anticipato. In tal caso, l’istituto assicurativo informa l’UFAP al più tardi sei mesi prima della data prevista per il
-rimborso, indicando il margine di solvibilità effettivo e richiesto prima e dopo tale rimborso. L’UFAP autorizza il rimborso unicamente se il margine di
-solvibilità dell’istituto assicurativo non rischia di scendere al di sotto del livello richiesto;
-Introdotto dal n. I dell’O del 9 marzo 2001 (RU 2001 1286).
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4999).
 
 5
 
@@ -363,43 +371,162 @@ Introdotto dal n. I dell’O del 9 marzo 2001 (RU 2001 1286).
 
 Assicurazione privata
 
-d.
+riserve matematiche scontate o ridotte. Questo adeguamento è effettuato per tutti i
+rischi, fatta eccezione per i rischi dei rami assicurativi 1 e 2.
+5 I fondi propri computabili per la copertura del fondo di garanzia minimo sono
 
-il contratto di prestito non contiene clausole che prevedono un rimborso anticipato in determinate circostanze diverse dalla liquidazione dell’istituto assicurativo;
+quelli dei capoversi 2 e 4 e, con il consenso dell’autorità di sorveglianza, ai fondi
+propri di cui al capoverso 3 lettere c–f.
+Art. 9a12
 
-e.
+Margine di solvibilità disponibile; disposizioni particolari
 
-il contratto di prestito può essere modificato unicamente con l’approvazione
-dell’UFAP.
+1 I prestiti subordinati possono essere computati fino a concorrenza del 50 per cento
 
-3 I titoli a durata indeterminata e altri strumenti che soddisfano le condizioni seguenti, comprese le azioni preferenziali cumulative diverse da quelle menzionate al
-capoverso 1, possono essere computati fino al 50 per cento del margine di solvibilità
-per il totale di tali titoli e dei prestiti subordinati di cui ai capoversi 1 e 2:
+dell’importo più esiguo tra il margine di solvibilità disponibile e il margine di solvibilità richiesto; possono essere considerati unicamente i fondi effettivamente versati.
+Tale computazione è possibile solo a condizione che, in caso di fallimento o liquidazione dell’istituto assicurativo, esistano accordi vincolanti che attribuiscano ai prestiti subordinati un grado inferiore rispetto ai crediti di tutti gli altri creditori e li dichiarino rimborsabili unicamente previo pagamento di tutti gli altri debiti in essere a
+quella data.
+2 Il contratto di prestito non deve contenere clausole che prevedono un rimborso
 
+anticipato in determinate circostanze diverse dallo scioglimento dell’istituto assicurativo. Il contratto di prestito può essere modificato soltanto con il consenso
+dell’autorità di sorveglianza.
+3 I prestiti subordinati a scadenza fissa possono essere computati fino a concorrenza
+
+del 25 per cento del totale dei prestiti subordinati computabili.
+4 La scadenza iniziale dei prestiti subordinati a scadenza fissa dev’essere di almeno
+
+cinque anni. Salvo che l’importo a concorrenza del quale il prestito può essere
+incluso nelle componenti del margine di solvibilità disponibile non sia stato gradualmente ridotto nel corso degli ultimi cinque anni almeno precedenti la scadenza,
+l’istituto assicurativo sottopone per approvazione all’autorità di sorveglianza, al più
+tardi un anno prima della scadenza, un piano che precisa le modalità per mantenere o
+portare al livello richiesto alla scadenza il margine di solvibilità disponibile.
+L’autorità di sorveglianza può autorizzare il rimborso anticipato di tali prestiti a
+condizione che la richiesta sia stata fatta dall’istituto assicurativo emittente e che il
+margine di solvibilità disponibile dello stesso non scenda al di sotto del livello
+richiesto.
+5 I prestiti subordinati senza scadenza fissa sono rimborsabili unicamente mediante
+preavviso di cinque anni, a meno che non siano più considerati come una componente del margine di solvibilità disponibile o che per il rimborso anticipato sia
+formalmente richiesto il consenso dell’autorità di sorveglianza. In tal caso, l’istituto
+assicurativo informa l’autorità di sorveglianza almeno sei mesi prima della data
+prevista per il rimborso, indicando il margine di solvibilità disponibile e il margine di
+solvibilità richiesto prima e dopo tale rimborso. L’autorità di sorveglianza autorizza
+il rimborso unicamente se il margine di solvibilità disponibile dell’istituto assicurativo non rischia di scendere al di sotto del livello richiesto.
+
+12
+
+6
+
+Introdotto dal n. I dell’O del 9 marzo 2001 (RU 2001 1286). Nuovo testo giusta il n. I
+dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4999).
+
+Assicurazione sulla vita
+
+961.711
+
+6 I titoli a durata indeterminata e altri strumenti possono essere computati fino a
+
+concorrenza del 50 per cento dell’importo più esiguo tra il margine di solvibilità
+disponibile e il margine di solvibilità richiesto per il totale di tali titoli e strumenti e
+dei prestiti subordinati di cui ai capoversi 1–5, se:
 a.
 
-non possono essere rimborsati su iniziativa del portatore o senza l’approvazione dell’UFAP;
+non possono essere rimborsati su iniziativa del portatore o senza il consenso
+dell’autorità di sorveglianza;
 
 b.
 
-trattandosi di un prestito, il contratto di emissione dà all’istituto assicurativo
-la possibilità di differire il pagamento degli interessi del prestito;
+trattandosi di un prestito, il contratto di emissione deve dare all’istituto assicurativo la possibilità di differire il pagamento degli interessi del prestito;
 
 c.
 
-i crediti del prestatore sull’istituto assicurativo sono interamente subordinati
-a quelli di tutti i creditori non subordinati;
+i crediti del prestatore all’istituto assicurativo devono essere interamente
+subordinati a quelli di tutti i creditori non subordinati;
 
 d.
 
-i documenti che disciplinano l’emissione dei titoli prevedono la capacità del
-debito e degli interessi non versati di assorbire le perdite, consentendo nel
-contempo all’istituto assicurativo di proseguire le sue attività;
+i documenti che disciplinano l’emissione dei titoli devono prevedere che le
+perdite possano essere compensate dal debito e dagli interessi non versati,
+consentendo nel contempo all’istituto assicurativo di proseguire le sue attività; e
 
 e.
 
-sono computati unicamente gli importi effettivamente versati.
+sono considerati unicamente gli importi effettivamente versati.
 
+Art. 9b13
+
+Controllo del margine di solvibilità disponibile
+
+1 L’istituto assicurativo incarica un organo interno di svolgere il controllo della
+
+solvibilità. Tale organo allestisce un rapporto alla fine di ogni semestre e lo sottopone alla direzione e all’autorità di sorveglianza entro tre mesi.
+2 Il rapporto deve contenere i fondi propri computabili, come pure i singoli attivi che
+
+sono stati loro attribuiti, con indicazione del valore. Il rapporto del primo semestre è
+riferito al margine di solvibilità richiesto, calcolato per il 31 dicembre dell’esercizio
+precedente. Il rapporto del secondo semestre si basa sul margine di solvibilità richiesto, calcolato per il 31 dicembre dell’esercizio in corso.
+Art. 9c14
+
+Misure cautelari
+
+1 Qualora ritenga che i diritti degli assicurati siano pregiudicati, l’autorità di sorve-
+
+glianza prende le misure cautelari appropriate. Può in particolare:
+a.
+
+13
+14
+
+esigere che l’istituto assicurativo fornisca un piano di risanamento finanziario. Tale piano deve contenere almeno indicazioni dettagliate o giustificativi
+per i tre successivi esercizi in merito a:
+1. una stima delle spese amministrative, in particolare delle spese generali
+correnti e delle commissioni,
+2. una rappresentazione dettagliata delle entrate e delle uscite previste per
+le assicurazioni dirette, come pure per i casi in riassicurazione, assunti o
+ceduti,
+3. una previsione di bilancio,
+
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4999).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4999).
+
+7
+
+961.711
+4.
+5.
+
+Assicurazione privata
+
+una stima delle risorse finanziarie destinate a coprire gli impegni assunti
+e il margine di solvibilità richiesto,
+la politica generale dell’istituto assicurativo in materia di riassicurazione;
+
+b.
+
+aumentare il margine di solvibilità richiesto all’istituto assicurativo, se
+l’autorità di sorveglianza si aspetta che l’importo minimo dei fondi propri
+necessari divenga rapidamente insufficiente, considerata la situazione particolare dell’istituto assicurativo interessato. Il livello del nuovo margine di
+solvibilità richiesto è determinato dagli elementi del piano di risanamento di
+cui alla lettera a;
+
+c.
+
+deprezzare tutti i fondi propri computabili ai fini del calcolo del margine di
+solvibilità disponibile secondo l’articolo 9, specie se il loro valore di mercato
+ha subito sensibili modifiche dalla fine dell’ultimo esercizio;
+
+d.
+
+limitare la riduzione del margine di solvibilità sulla base della riassicurazione
+conformemente agli articoli 4 capoverso 3 lettera c e 5 capoverso 3 lettera c,
+se:
+1. il genere o la qualità dei contratti di rassicurazione ha subito sensibili
+modifiche dall’ultimo esercizio,
+2. i contratti di riassicurazione non prevedono alcun trasferimento di rischi
+o soltanto un trasferimento irrilevante.
+
+2 L’autorità di sorveglianza, se ha considerato pregiudicati i diritti degli assicurati e
+
+ha chiesto all’istituto assicurativo un piano di risanamento finanziario, non è autorizzata a certificare l’esistenza di un margine di solvibilità sufficiente.
 Art. 10
 
 Fondo d’organizzazione
@@ -408,13 +535,28 @@ Fondo d’organizzazione
 
 del capitale minimo. Esso tiene conto a tal fine delle condizioni d’esercizio
 dell’istituto assicurativo.
-2 Il fondo d’organizzazione deve essere costituito da attivi utilizzabili a breve termine.
+2 Il
+
+fondo d’organizzazione deve essere costituito da attivi utilizzabili a breve
+termine.
+
 3 Il fondo d’organizzazione può essere impiegato per scopi diversi da quelli menzio-
 
-nati nella legge al più presto tre anni dopo essere stato costituito o riconosciuto e
-solo d’intesa con l’UFAP.5
+nati nella legge al più presto tre anni dopo essere stato costituito o riconosciuto e solo
+d’intesa con l’UFAP.15
 4 L’UFAP può esigere l’aumento o la ricostituzione del fondo d’organizzazione,
+
 qualora il conto annuale dovesse presentare una perdita.
+
+15
+
+8
+
+RU 1993 3441
+
+Assicurazione sulla vita
+
+961.711
 
 Sezione 3: Istituti assicurativi di Paesi terzi
 Art. 11
@@ -424,17 +566,7 @@ Elementi patrimoniali
 Gli istituti assicurativi di Paesi terzi devono disporre in Svizzera di elementi patrimoniali per un ammontare equivalente al margine di solvibilità calcolato sulla base
 delle operazioni svizzere. Questo importo deve tuttavia corrispondere ad almeno la
 metà del fondo di garanzia minimo secondo l’articolo 8 capoverso 2.
-5
-
-6
-
-RU 1993 3441
-
-Assicurazione sulla vita
-
 Art. 12
-
-961.711
 
 Cauzione
 
@@ -454,17 +586,30 @@ Prova della copertura dell’importo
 
 1 L’istituto assicurativo deve registrare correntemente gli elementi patrimoniali asse-
 
-gnati al patrimonio vincolato distinguendoli dal resto del suo patrimonio. Gli elementi patrimoniali devono essere designati separatamente nella contabilità d’esercizio, in modo che risulti con chiarezza quali appartengono al patrimonio vincolato.
+gnati al patrimonio vincolato distinguendoli dal resto del suo patrimonio. Gli
+elementi patrimoniali devono essere designati separatamente nella contabilità
+d’esercizio, in modo che risulti con chiarezza quali appartengono al patrimonio vincolato.
 2 L’istituto assicurativo deve fornire all’UFAP, entro tre mesi dalla chiusura dei
-conti, la prova della copertura mediante un elenco nel quale sono esposti, singolarmente e con i rispettivi valori, l’importo legale del patrimonio vincolato e gli elementi patrimoniali assegnati allo stesso. L’UFAP può esigere inoltre in ogni momento una simile prova.
-3 L’UFAP verifica di regola una volta all’anno, in modo completo o mediante sondaggi, la copertura dell’importo legale. A tale scopo esso può pure considerare i risultati dei controlli effettuati da organi interni della società o da terzi incaricati.
 
+conti, la prova della copertura mediante un elenco nel quale sono esposti, singolarmente e con i rispettivi valori, l’importo legale del patrimonio vincolato e gli
+elementi patrimoniali assegnati allo stesso. L’UFAP può esigere inoltre in ogni momento una simile prova.
+3 L’UFAP
+
+verifica di regola una volta all’anno, in modo completo o mediante
+sondaggi, la copertura dell’importo legale. A tale scopo esso può pure considerare i
+risultati dei controlli effettuati da organi interni della società o da terzi incaricati.
 Art. 14
 
 Supplemento dell’importo legale
 
-Il supplemento ai sensi dell’articolo 9 capoverso 1 lettera d della legge sull’assicurazione contro i danni ammonta al 2 per cento dell’importo risultante dalle lettere a–
-c dello stesso capoverso, ma almeno a 100 000 franchi.
+Il supplemento ai sensi dell’articolo 9 capoverso 1 lettera d della legge sull’assicurazione contro i danni ammonta al 2 per cento dell’importo risultante dalle lettere a–c
+dello stesso capoverso, ma almeno a 100 000 franchi.
+
+9
+
+961.711
+
+Assicurazione privata
 
 Sezione 2: Costituzione
 Art. 15
@@ -480,20 +625,15 @@ compresi i depositi a termine;
 
 b.
 
-beni fondiari di proprietà dell’istituto assicurativo, compresi i diritti di proprietà su fondi (diritti di costruzione), nonché le partecipazioni a società la
-7
+beni fondiari di proprietà dell’istituto assicurativo, compresi i diritti di
+proprietà su fondi (diritti di costruzione), nonché le partecipazioni a società
+la cui attività consiste unicamente nell’acquisto e nella vendita, nella locazione e nell’affitto di beni fondiari propri (società immobiliari), sempre che
+dette partecipazioni ammontino a più del 50 per cento;
 
-961.711
-
-Assicurazione privata
-
-cui attività consiste unicamente nell’acquisto e nella vendita, nella locazione
-e nell’affitto di beni fondiari propri (società immobiliari), sempre che dette
-partecipazioni ammontino a più del 50 per cento;
 c.
 
-azioni, buoni di godimento e di partecipazione, certificati d’opzione, quote
-di società cooperative e di fondi d’investimento come pure altri titoli e partecipazioni simili;
+azioni, buoni di godimento e di partecipazione, certificati d’opzione, quote di
+società cooperative e di fondi d’investimento come pure altri titoli e partecipazioni simili;
 
 d.
 
@@ -515,7 +655,8 @@ ogni debitore;
 b.
 
 20 per cento dell’importo legale per crediti in valute estere, compresi i crediti
-in valute estere convertibili e quelli nella valuta comunitaria ECU, al massimo però 5 per cento dell’importo legale per ogni debitore;
+in valute estere convertibili e quelli nella valuta comunitaria ECU, al
+massimo però 5 per cento dell’importo legale per ogni debitore;
 
 c.
 
@@ -535,6 +676,8 @@ immobiliari estere.
 
 2 Sono inoltre applicabili i seguenti limiti globali:
 
+10
+
 a.
 
 30 per cento dell’importo legale per investimenti giusta il capoverso 1 lettere
@@ -550,6 +693,10 @@ c.
 30 per cento dell’importo legale per investimenti giusta il capoverso 1 lettere
 b e d.
 
+Assicurazione sulla vita
+
+961.711
+
 3 Per impegni espressi in valuta estera, l’istituto assicurativo deve investire almeno
 
 l’80 per cento del patrimonio vincolato in titoli di quella valuta. Per motivi particolari, l’UFAP può autorizzare deroghe.
@@ -560,17 +707,12 @@ Deroghe
 1 L’UFAP può fissare limiti più bassi di quelli menzionati nell’articolo 16, se ciò è
 
 necessario per garantire le pretese degli assicurati.
-
-8
-
-Assicurazione sulla vita
-
-961.711
-
 2 Può ammettere anche altri elementi per costituire il patrimonio vincolato, diversi da
+
 quelli menzionati nell’articolo 15 se, per quanto concerne rischio, reddito e liquidità,
 equivalgono agli elementi menzionati nell’articolo 15.
 3 Può vincolare le sue decisioni a condizioni. A tale scopo, tiene conto in particolare
+
 delle conoscenze professionali della società e della sua organizzazione.
 
 Sezione 3: Valutazione
@@ -578,15 +720,21 @@ Art. 18
 
 Titoli a interesse fisso
 
-1 L’istituto assicurativo determina il valore massimo computabile per i titoli a inte-
+1 L’istituto
 
-resse fisso, emessi in una valuta determinata, che devono essere rimborsati o ammortizzati a una data stabilita, sulla base del metodo scientifico o lineare dell’ammortamento dei costi (Amortized Cost Methode, art. 24). Sono tuttavia esclusi i titoli
+assicurativo determina il valore massimo computabile per i titoli a
+interesse fisso, emessi in una valuta determinata, che devono essere rimborsati o
+ammortizzati a una data stabilita, sulla base del metodo scientifico o lineare dell’ammortamento dei costi (Amortized Cost Methode, art. 24). Sono tuttavia esclusi i titoli
 garantiti da pegni immobiliari (art. 20).
+
 2 L’istituto assicurativo può computare i titoli a interesse fisso dotati del diritto di
+
 conversione secondo il loro valore venale. Esso tiene adeguatamente conto degli
 eventuali rischi legati ad un credito.
-3 L’istituto assicurativo valuta i crediti iscritti nel libro del debito della Confederazione conformemente alla legge federale del 21 settembre 19396 che istituisce un libro del debito della Confederazione.
+3 L’istituto assicurativo valuta i crediti iscritti nel libro del debito della Confedera-
 
+zione conformemente alla legge federale del 21 settembre 193916 che istituisce un
+libro del debito della Confederazione.
 Art. 19
 
 Titoli di partecipazione
@@ -604,23 +752,21 @@ Altri elementi mobili
 L’istituto assicurativo valuta gli altri elementi mobili, compresi i crediti garantiti da
 pegno immobiliare, i crediti contabili del mercato monetario e i depositi a termine, al
 massimo secondo il loro valore nominale, tenendo conto della loro sicurezza e redditività.
+16
+
+RS 612.1
+
+11
+
+961.711
 Art. 21
+
+Assicurazione privata
 
 Elementi in valuta estera
 
 Al momento della valutazione in franchi svizzeri, l’istituto assicurativo può convertire gli elementi in valuta estera al massimo in base al corso medio delle divise.
-
-6
-
-RS 612.1
-
-9
-
-961.711
-
 Art. 22
-
-Assicurazione privata
 
 Fondi e società immobiliari
 
@@ -639,8 +785,8 @@ Partecipazioni a istituti assicurativi sottoposti a sorveglianza
 
 sottoposto a sorveglianza al massimo secondo il valore intrinseco della sua quota.
 2 Se l’istituto assicurativo controllato ha sede in Svizzera o in uno Stato membro
-della Comunità economica europea, dal suo valore intrinseco sarà dedotto integralmente il suo margine di solvibilità o la parte di questo corrispondente alla quota.
 
+della Comunità economica europea, dal suo valore intrinseco sarà dedotto integralmente il suo margine di solvibilità o la parte di questo corrispondente alla quota.
 Art. 24
 
 Metodo di ammortamento dei costi
@@ -651,22 +797,20 @@ differenza tra il valore di acquisizione e quello di rimborso durante la durata 
 di validità del titolo nel giorno di chiusura del bilancio, in modo che la rendita del
 valore di acquisizione (tasso d’interesse interno iniziale, «yield to maturity») possa
 essere mantenuta.
-2 Con il metodo lineare di ammortamento dei costi, la differenza tra il valore di acquisizione e quello di rimborso nel giorno di chiusura del bilancio dev’essere ripartita in importi uguali sulla durata residua di validità, quale ammortamento o rivalutazione.
+2 Con il metodo lineare di ammortamento dei costi, la differenza tra il valore di
+acquisizione e quello di rimborso nel giorno di chiusura del bilancio dev’essere
+ripartita in importi uguali sulla durata residua di validità, quale ammortamento o
+rivalutazione.
 
-Art. 24a7
+Art. 24a17
 
 Strumenti finanziari derivati
 
-Gli strumenti finanziari derivati che dipendono dai valori attribuiti al patrimonio
-vincolato possono essere utilizzati con la dovuta prudenza per la stima di tali valori.
+Gli strumenti finanziari derivati che dipendono dai valori attribuiti al patrimonio vincolato possono essere utilizzati con la dovuta prudenza per la stima di tali valori.
 
-Sezione 4: Conservazione degli elementi
-Art. 25
-1 Gli elementi patrimoniali assegnati al patrimonio vincolato, sempre che siano idonei a tal fine, devono essere conservati nella sede dell’istituto assicurativo o nel luogo della succursale che si occupa dell’insieme delle operazioni svizzere (conservazione in proprio) o consegnati a terzi.
+17
 
-7
-
-10
+12
 
 Introdotto dal n. 3 dell’all. all’O del 19 nov. 1997 sull’impiego di strumenti finanziari
 derivati da parte degli istituti d’assicurazione, in vigore dal 1° gen. 1998 (RS 961.015).
@@ -675,7 +819,14 @@ Assicurazione sulla vita
 
 961.711
 
+Sezione 4: Conservazione degli elementi
+Art. 25
+1 Gli elementi patrimoniali assegnati al patrimonio vincolato, sempre che siano ido-
+
+nei a tal fine, devono essere conservati nella sede dell’istituto assicurativo o nel
+luogo della succursale che si occupa dell’insieme delle operazioni svizzere (conservazione in proprio) o consegnati a terzi.
 2 I predetti elementi patrimoniali conservati dall’istituto assicurativo stesso devono
+
 rimanere separati dagli altri elementi patrimoniali e designati come tali. In caso di
 conservazione nel tesoro è sufficiente ricorrere a cassette di sicurezza separate.
 3 Gli elementi patrimoniali conservati da terzi devono essere designati, conforme-
@@ -684,14 +835,19 @@ mente alle indicazioni dell’istituto assicurativo, sugli estratti di deposito 
 
 Capitolo 3: Parte del piano d’esercizio soggetta ad approvazione
 Art. 26
-1 Nella parte del piano d’esercizio soggetta ad approvazione figurano tutti gli elementi menzionati nell’articolo 8 capoverso 1 lettere a–e nonché g della legge sulla
-sorveglianza degli assicuratori.
-2 L’obbligo di approvazione si estende anche alle tariffe e condizioni generali assicurative in uso in Svizzera per assicurare:
+1 Nella
 
+parte del piano d’esercizio soggetta ad approvazione figurano tutti gli
+elementi menzionati nell’articolo 8 capoverso 1 lettere a–e nonché g della legge sulla
+sorveglianza degli assicuratori.
+
+2 L’obbligo di approvazione si estende anche alle tariffe e condizioni generali assicu-
+
+rative in uso in Svizzera per assicurare:
 a.
 
 tutti i rischi nell’ambito dell’assicurazione sulla vita secondo l’allegato
-all’ordinanza del 29 novembre 19938 sull’assicurazione vita;
+all’ordinanza del 29 novembre 199318 sull’assicurazione vita;
 
 b.
 
@@ -701,27 +857,15 @@ compresa l’assicurazione in caso d’invalidità ai sensi della lettera A nume
 
 c.
 
-i rischi relativi ai danni causati dagli elementi naturali che devono essere assicurati in virtù dell’ordinanza del 18 novembre 19929 concernente l’assicurazione contro i danni causati dagli elementi naturali.10
+i rischi relativi ai danni causati dagli elementi naturali che devono essere
+assicurati in virtù dell’ordinanza del 18 novembre 199219 concernente l’assicurazione contro i danni causati dagli elementi naturali.20
 
-3 ...11
+3 ...21
 
-Capitolo 4: Disposizioni finali
-Art. 27
-
-Disposizione transitoria
-
-Le autorizzazioni d’esercizio rilasciate prima dell’entrata in vigore della presente
-ordinanza sono valide per l’esercizio dei corrispondenti rami assicurativi giusta l’allegato 1. È determinante la classificazione dell’allegato 2.
-Art. 28
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° ottobre 1993.
-
-8
-9
-10
-11
+18
+19
+20
+21
 
 RS 961.611
 RS 961.27
@@ -729,60 +873,104 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 199
 5690).
 Abrogato dal n. I dell’O del 22 nov. 1995 (RU 1995 5690).
 
-11
+13
 
 961.711
 
 Assicurazione privata
 
-Allegato 112
+Capitolo 4: Disposizioni finali
+Art. 27
+
+Disposizione transitoria
+
+Le autorizzazioni d’esercizio rilasciate prima dell’entrata in vigore della presente
+ordinanza sono valide per l’esercizio dei corrispondenti rami assicurativi giusta
+l’allegato 1. È determinante la classificazione dell’allegato 2.
+Art. 28
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° ottobre 1993.
+
+Disposizioni finali della modificazione del 26 novembre 200322
+L’autorità di sorveglianza può, su domanda giustificata, concedere agli istituti assicurativi un termine di due anni a contare dall’entrata in vigore della modifica del
+26 novembre 2003 relativa al margine di solvibilità e al fondo di garanzia per adeguarsi alle nuove esigenze (art. 4–9).
+
+22
+
+14
+
+RU 2003 4999
+
+961.711
+
+Assicurazione sulla vita
+
+Allegato 123
 (art. 1 cpv. 1 e 27)
 
 Classificazione dei rami assicurativi a cui si applica la legge
 sull’assicurazione contro i danni
 A. Classificazione dei rischi per ramo assicurativo
+
 1
-
-2
-
-3
-
-4
-5
-6
-
-7
-
-8
-
-12
-
-12
 
 Infortuni (compresi gli infortuni sul lavoro e le malattie professionali)
 – prestazioni forfettarie
 – indennità temporanee
 – forme miste
 – persone trasportate
+
+2
+
 Malattia
 – prestazioni forfettarie
 – indennità temporanee
 – forme miste
+
+3
+
 Corpi di veicoli terrestri (esclusi quelli ferroviari)
 Ogni danno subito da:
 – veicoli terrestri automotori
 – veicoli terrestri non automotori
+
+4
+
 Corpi di veicoli ferroviari
 Ogni danno subito da veicoli ferroviari
+
+5
+
 Corpi di veicoli aerei
 Ogni danno subito da veicoli aerei
+
+6
+
 Corpi di veicoli marittimi, lacustri e fluviali
 Ogni danno subito da:
 – veicoli fluviali
 – veicoli lacustri
 – veicoli marittimi
+
+7
+
 Merci trasportate (compresi merci, bagagli e ogni altro bene)
 Ogni danno subito dalle merci trasportate, o dai bagagli, indipendentemente dalla natura del mezzo di trasporto
+
+23
+
+Aggiornato dal n. II dell’O del 9 marzo 2001 (RU 2001 1286).
+
+15
+
+961.711
+
+Assicurazione privata
+
+8
+
 Incendio ed elementi naturali
 Ogni danno subito dai beni (diversi dai beni compresi nei rami 3, 4, 5,
 6 o 7) causato da:
@@ -792,54 +980,58 @@ Ogni danno subito dai beni (diversi dai beni compresi nei rami 3, 4, 5,
 – elementi naturali diversi dalla tempesta
 – energia nucleare
 – cedimento del terreno e frana
-Aggiornato dal n. II dell’O del 9 marzo 2001 (RU 2001 1286).
-
-Assicurazione sulla vita
 
 9
-
-10
-
-11
-
-12
-
-13
-14
-
-15
-
-16
-
-17
-18
-
-961.711
 
 Altri danni ai beni
 Ogni danno subito dai beni (diversi dai beni compresi nei rami 3, 4, 5,
 6 e 7) causato dalla grandine o dal gelo, nonché da qualsiasi altro evento,
 quale il furto, diverso da quelli compresi al n. 8
+
+10
+
 R.C. autoveicoli terrestri
 Ogni responsabilità risultante dall’uso di autoveicoli terrestri
 (compresa la responsabilità del vettore)
+
+11
+
 R.C. aeromobili
 Ogni responsabilità risultante dall’uso di veicoli aerei
 (compresa la responsabilità del vettore)
+
+12
+
 R.C. veicoli marittimi, lacustri e fluviali
 Ogni responsabilità risultante dall’uso di veicoli fluviali, lacustri
 e marittimi (compresa la responsabilità del vettore)
+
+13
+
 R.C. generale
 Ogni responsabilità diversa da quelle menzionate ai numeri 10, 11 e 12
+
+14
+
 Credito
 – insolvibilità generale
 – credito all’esportazione
 – vendita a rate
 – credito ipotecario
 – credito agricolo
+
+15
+
 Cauzione
 – cauzione diretta
 – cauzione indiretta
+
+16
+
+Assicurazione sulla vita
+
+16
+
 Perdite pecuniarie di vario genere
 – rischi relativi all’occupazione
 – insufficienza di entrate (generale)
@@ -853,21 +1045,22 @@ Perdite pecuniarie di vario genere
 precedentemente
 – perdite pecuniarie non commerciali
 – altre perdite pecuniarie
+
+17
+
 Tutela giudiziaria
 Tutela giudiziaria
+
+18
+
 Assistenza
 Assistenza alle persone in difficoltà nel corso di spostamenti
 o di assenza dal domicilio o dal luogo di residenza
 
-13
-
 961.711
 
-Assicurazione privata
-
 B. Denominazioni
-Diversi rami assicurativi e rischi menzionati nella lettera A possono essere riassunti
-dalle seguenti denominazioni:
+Diversi rami assicurativi e rischi menzionati nella lettera A possono essere riassunti dalle seguenti denominazioni:
 – Infortuni e malattia
 Rami 1 e 2
 – Assicurazioni auto
@@ -883,11 +1076,11 @@ Rami 10, 11, 12 e 13
 – Credito e cauzione
 Rami 14 e 15
 
-14
+17
 
 961.711
 
-Assicurazione sulla vita
+Assicurazione privata
 
 Allegato 2
 (art. 27)
@@ -935,10 +1128,4 @@ Assicurazioni speciali
 16, 18
 16, 18
 
-15
-
-961.711
-
-16
-
-Assicurazione privata
+18
