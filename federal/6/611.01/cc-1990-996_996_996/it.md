@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Ordinanza dell'11 giugno 1990 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000101-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.01
 
 (OFC)
-dell’11 giugno 1990 (Stato 1° febbraio 2000)
+dell’11 giugno 1990 (Stato 16 maggio 2000)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 6 ottobre 19891 sulle finanze della Confederazione (LFC),
@@ -48,8 +48,7 @@ Espressione al lordo
 nell’importo integrale.
 2 L’Amministrazione federale delle finanze (Amministrazione delle finanze) può or-
 
-dinare deroghe in singoli casi, d’intesa con il Controllo federale delle finanze
-(Controllo delle finanze).
+dinare deroghe in singoli casi, d’intesa con il Controllo federale delle finanze (Controllo delle finanze).
 Art. 4
 
 Specificazione
@@ -293,8 +292,7 @@ domande in materia di preventivo.
 
 Art. 16
 
-Valutazione e giustificazione dei crediti chiesti e delle entrate
-presunte
+Valutazione e giustificazione dei crediti chiesti e delle entrate presunte
 (art. 16 cpv. 1 LFC)
 
 Per quanto concerne i crediti di pagamento, i crediti d’impegno e le entrate, l’unità
@@ -722,9 +720,10 @@ capi delle unità amministrative designano i funzionari autorizzati a firmare i
 mandati di pagamento e i giustificativi. Di regola, i mandati di pagamento vengono
 firmati da una persona diversa da quella che attesta l’esattezza materiale dei giustificativi.
 2 Se è direttamente subordinato al capo del Dipartimento, il capo di un’unità amministrativa può firmare egli stesso i documenti contabili per pagamenti a suo favore.
+
 3 La firma elettronica è valida. L’Amministrazione delle finanze emana istruzioni
 
-sulle esigenze tecniche, d’intesa con l’Ufficio federale dell’informatica e della telecomunicazione19 e il controllo delle finanze.
+sulle esigenze tecniche, d’intesa con l’Organo strategia informatica della Confederazione e il Controllo delle finanze.19
 4 I nomi e le firme dei funzionari autorizzati sono comunicati all’Amministrazione
 delle finanze.20
 
@@ -747,7 +746,8 @@ male e materiale.
 Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
 Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
 Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. II 13 dell'all. dell'O del 23 feb. 2000 sull'informatica
+nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
 
 611.01
