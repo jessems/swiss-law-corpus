@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Bundesgesetz vom 6. Oktober 1989 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20020901-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 6. Oktober 1989 (Stand am 6. August 2002)
+vom 6. Oktober 1989 (Stand am 25. März 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffern 1, 2 und 10 der Bundesverfassung1,2
@@ -47,17 +47,19 @@ sowie der Wirtschaftlichkeit und Sparsamkeit.
 2 Sie trachten danach, den Fehlbetrag der Bilanz des Bundes abzutragen und die
 
 Ausgaben und Einnahmen auf die Dauer im Gleichgewicht zu halten.
-3 Den Erfordernissen einer konjunkturgerechten Finanzpolitik ist Rechnung zu tra-
+3 Den
 
-gen.
+Erfordernissen einer konjunkturgerechten Finanzpolitik ist Rechnung zu
+
+tragen.
 
 AS 1990 985
 1
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Artikel 164 Absatz 1
-Buchstabe g und 167 der Bundesverfassung vom 18. April 1999 (SR 101).
+[BS 1 3]. Diesen Bestimmungen entspricht Artikel 167 der Bundesverfassung vom
+18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I des BG vom 22. Juni 2001, in Kraft seit 1. Sept. 2002
-(AS 2002 2471 2473; BBl 2000 4653).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. April 2003
+(AS 2003 535 536; BBl 2000 1641).
 3
 BBl 1988 III 829
 4
@@ -244,10 +246,10 @@ Sachgebieten.
 2 Ausgaben und Einnahmen werden in voller Höhe für das Jahr veranschlagt, in wel-
 
 chem sie fällig werden; eine gegenseitige Verrechnung ist unzulässig.
-3 Vergütungen
+3 Im Interesse einer wirtschaftlichen Verwaltungstätigkeit sind Vergütungen zwi-
 
-zwischen Dienststellen sind in der Regel unzulässig. Ausnahmen
-müssen im Voranschlag gesondert ausgewiesen werden.
+schen Verwaltungseinheiten des Bundes zulässig. Die Vorschriften für Ausgaben
+und Einnahmen nach Artikel 5 gelten sinngemäss.8
 Art. 16
 
 Bemessung der Zahlungskredite
@@ -262,11 +264,14 @@ Rechtsgrundlage noch fehlt, werden die entsprechenden Zahlungskredite aufgenomme
 hinzuweisen.
 
 7
+8
 
 4
 
 Eingefügt durch Anhang Ziff. 7 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 273 277; BBl 1999 4809 5979).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. April 2003
+(AS 2003 535 536; BBl 2000 1641).
 
 611.0
 
@@ -299,7 +304,7 @@ möglich ist, holt er vorgängig die Zustimmung der Finanzdelegation der eidgen�
 
 Bundesversammlung mit dem nächsten Nachtrag zum Voranschlag, oder, wenn dies
 nicht mehr möglich ist, mit der Staatsrechnung zur nachträglichen Genehmigung.
-Art. 18a8
+Art. 18a9
 
 Nicht beanspruchte Kredite
 
@@ -310,8 +315,7 @@ Art. 19
 Rückstellungen
 
 Rückstellungen werden zum Ausgleich drohender Verluste oder besonderer Risiken
-gebildet und aufrechterhalten, soweit es die wahrheitsgetreue Rechnungsablage
-erheischt.
+gebildet und aufrechterhalten, soweit es die wahrheitsgetreue Rechnungsablage erheischt.
 Art. 20
 
 Spezialfinanzierungen
@@ -322,9 +326,10 @@ zweckgebunden eingesetzt werden. Die Bildung einer Spezialfinanzierung bedarf de
 gesetzlichen Grundlage.
 2 Ausgaben, die nicht der Anschaffung von Vermögenswerten dienen, dürfen nur
 
-aktiviert werden, wenn sie durch zweckgebundene Einnahmen gedeckt werden müssen.
+aktiviert werden, wenn sie durch zweckgebundene Einnahmen gedeckt werden
+müssen.
 
-8
+9
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2001, in Kraft seit 1. Sept. 2002
 (AS 2002 2471 2473; BBl 2000 4653).
@@ -351,9 +356,10 @@ ihrer Verwertbarkeit und ihrer Gebrauchsdauer abgeschrieben.
 2 Darlehen und Beteiligungen werden in der Regel nach kaufmännischen Grund-
 
 sätzen bewertet.
-3 ...9
-4 Die Abschreibungen beeinflussen Bestand und Höhe der staatlichen Ansprüche
-gegenüber Dritten nicht.
+3 ...10
+4 Die Abschreibungen beeinflussen Bestand und Höhe der staatlichen Ansprüche ge-
+
+genüber Dritten nicht.
 
 4. Kapitel: Finanzplanung
 Art. 23
@@ -381,7 +387,7 @@ derjenigen der Kantone und Gemeinden.
 
 abhängig machen, dass die beteiligten Kantone hiefür ein mehrjähriges Gesamtprogramm vorlegen. Dabei legt er unter Mitberücksichtigung der konjunkturpolitischen
 Erfordernisse Dringlichkeiten fest.
-9
+10
 
 6
 
@@ -392,7 +398,7 @@ Aufgehoben durch Anhang Ziff. 11 des Postorganisationsgesetzes vom 30. April 199
 
 Bundesgesetz
 
-4a. Kapitel10: Begrenzung der Ausgaben
+4a. Kapitel11: Begrenzung der Ausgaben
 Art. 24a
 
 Höchstbetrag der Gesamtausgaben
@@ -438,7 +444,7 @@ Fehlbeträge
 
 zung der nach Artikel 24a oder 24c festzulegenden Höchstbeträge ausgeglichen.
 
-10
+11
 
 Eingefügt durch Ziff. I des BG vom 22. Juni 2001, in Kraft seit 1. Sept. 2002
 (AS 2002 2471 2473; BBl 2000 4653).
@@ -532,10 +538,11 @@ Bemessung von Verpflichtungskrediten
 
 Verpflichtungskredite sind auf Grund sorgfältiger, nach fachmännischen
 Regeln erstellten Kostenberechnungen zu bemessen.
-2 Die mit der Vorbereitung des Kreditbegehrens betraute Dienststelle ist für die
-Ermittlung der Kosten verantwortlich. Ist eine exakte Berechnung nicht möglich,
-muss sie dies im Kreditbegehren zusammen mit den Berechnungsgrundlagen und
-den Unsicherheitsfaktoren darlegen; nötigenfalls sind angemessene Reserven vorzusehen, die offen ausgewiesen werden.
+2 Die mit der Vorbereitung des Kreditbegehrens betraute Dienststelle ist für die Er-
+
+mittlung der Kosten verantwortlich. Ist eine exakte Berechnung nicht möglich, muss
+sie dies im Kreditbegehren zusammen mit den Berechnungsgrundlagen und den Unsicherheitsfaktoren darlegen; nötigenfalls sind angemessene Reserven vorzusehen,
+die offen ausgewiesen werden.
 3 Zur Abklärung der Tragweite und der Kosten komplexer Vorhaben müssen nöti-
 
 genfalls Projektierungskredite verlangt werden.
@@ -626,8 +633,7 @@ für unerlässliche Bedürfnisse verwendet werden.
 3 Verwaltet eine Dienststelle Kredite, die den Bedürfnissen mehrerer Dienststellen
 
 dienen, so prüft sie deren Kreditbegehren auf ihre Notwendigkeit. Im übrigen tragen
-die den Kredit anfordernden Dienststellen die Verantwortung für eine sachliche
-Bedarfsabklärung.
+die den Kredit anfordernden Dienststellen die Verantwortung für eine sachliche Bedarfsabklärung.
 Art. 34
 
 Eidgenössisches Finanzdepartement
@@ -659,10 +665,9 @@ Eidgenössische Finanzverwaltung
 
 gen, für den Kassen-, Zahlungs- und Buchhaltungsdienst und verwaltet die Aktiven
 und Passiven des Bundes und der Spezialfonds.
-2 Die Eidgenössische Finanzverwaltung führt die zentrale Tresorerie des
+2 Die Eidgenössische Finanzverwaltung führt die zentrale Tresorerie des Bundes so-
 
-Bundes
-sowie der Schweizerischen Bundesbahnen und der Schweizerischen Post.11 Sie sorgt
+wie der Schweizerischen Bundesbahnen und der Schweizerischen Post.12 Sie sorgt
 für die ständige Zahlungsbereitschaft des Bundes sowie seiner Betriebe und Anstalten. Die im Rahmen der zentralen Tresorerie des Bundes gewährten Darlehen und
 Vorschüsse an Bundesbetriebe und Anstalten sind unter dem Finanzvermögen zu
 erfassen.
@@ -671,18 +676,17 @@ erfassen.
 be und Anstalten sowie die ihnen vom Bund gewährten Darlehen werden zu Marktbedingungen verzinst.
 4 Grundlage für die Buchungen der Ausgaben bilden die Anweisungen, die von den
 
-Verwaltungseinheiten des Bundes ausgestellt und über die Eidgenössische Finanzverwaltung abgewickelt werden.12
+Verwaltungseinheiten des Bundes ausgestellt und über die Eidgenössische Finanzverwaltung abgewickelt werden.13
 5 Die Eidgenössische Finanzverwaltung ist befugt, die Eidgenossenschaft zur Ein-
 
-treibung bestrittener oder zur Abwehr unbegründeter vermögensrechtlicher Ansprüche vor Gericht zu vertreten. Sie kann auf die Eintreibung verzichten, wenn sie
-aussichtslos erscheint oder wenn Verwaltungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrages stehen.
+treibung bestrittener oder zur Abwehr unbegründeter vermögensrechtlicher Ansprüche vor Gericht zu vertreten. Sie kann auf die Eintreibung verzichten, wenn sie aussichtslos erscheint oder wenn Verwaltungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrages stehen.
 Art. 36
 
 Anlage verfügbarer Gelder
 
-1 Die für den Zahlungsbedarf nicht benötigten Gelder werden zu marktgemässen
+1 Die für den Zahlungsbedarf nicht benötigten Gelder werden zu marktgemässen Be-
 
-Bedingungen sicher und zinstragend angelegt. Für Anlagen im Ausland erlässt der
+dingungen sicher und zinstragend angelegt. Für Anlagen im Ausland erlässt der
 Bundesrat Weisungen.
 2 Grundstücke oder Beteiligungsrechte an Erwerbsunternehmungen dürfen nicht zu
 
@@ -691,8 +695,8 @@ Anlagezwecken erworben werden.
 
 Bundes gebührenfrei. Sie berät die Eidgenössische Finanzverwaltung in Anlagefragen.
 
-11
 12
+13
 
 Fassung gemäss Anhang Ziff. 11 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
@@ -706,9 +710,9 @@ Fassung gemäss Ziff. II des BG vom 7. Okt. 1994, in Kraft seit 1. Juli 1995
 Finanzhaushalt
 
 4 Die Gelder von Spezialfonds, die durch einen Rechtserlass geschaffen worden sind,
-können nach den Bestimmungen über die berufliche Vorsorge angelegt werden.13
+können nach den Bestimmungen über die berufliche Vorsorge angelegt werden.14
 
-Art. 36a14
+Art. 36a15
 
 Geldaufnahme
 
@@ -718,39 +722,37 @@ Betriebe kann der Bundesrat Gelder am Geld- und Kapitalmarkt aufnehmen.
 2 Über
 
 die Tresorerie und die Geldbeschaffung wird jährlich im Rahmen von
-Finanzplan und Voranschlag berichtet sowie in der Staatsrechnung Rechenschaft
-abgelegt.
+Finanzplan und Voranschlag berichtet sowie in der Staatsrechnung Rechenschaft abgelegt.
 
-7. Kapitel: Rechnungslegung in besonderen Fällen15
+7. Kapitel: Rechnungslegung in besonderen Fällen16
 Art. 37
 
-...16
+...17
 
 Das Finanz- und Rechnungswesen der unselbständigen Betriebe und Anstalten richtet sich unter Wahrung der allgemeinen Grundsätze (Art. 2 und 3 dieses Gesetzes)
 nach den betrieblichen Anforderungen. Die Rechnungen sind so zu gestalten, dass
-sich die Vermögenslage, die Schuld- und Forderungsverhältnisse sowie die
-Betriebsergebnisse zuverlässig und vollständig feststellen lassen.
-Art. 3817
-Art. 38a18
+sich die Vermögenslage, die Schuld- und Forderungsverhältnisse sowie die Betriebsergebnisse zuverlässig und vollständig feststellen lassen.
+Art. 3818
+Art. 38a19
 
 Verwaltungsbereiche mit Leistungsaufträgen
 
 1 In Verwaltungsbereichen, für die ein Leistungsauftrag nach Artikel 44 des Regie-
 
-rungs- und Verwaltungsorganisationsgesetzes19 sowie ein ausgebautes betriebliches
+rungs- und Verwaltungsorganisationsgesetzes20 sowie ein ausgebautes betriebliches
 Rechnungswesen besteht, kann der Bundesrat die Rechnungslegung nach diesem
 Gesetz im Interesse einer wirtschaftlichen Verwaltungstätigkeit besonders regeln. In
 diesem Falle können die Sondervorschriften Abweichungen von einzelnen Grundsätzen der Rechnungsführung nach Artikel 3 sowie von der Pflicht zur Stellung von
 Nachtragskreditbegehren nach Artikel 17 vorsehen.
 
-13
-
 14
+
 15
 16
 17
 18
 19
+20
 
 12
 
@@ -790,7 +792,7 @@ Art. 40
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 18. Dezember 196820 über den eidgenössischen Finanzhaushalt wird aufgehoben.
+Das Bundesgesetz vom 18. Dezember 196821 über den eidgenössischen Finanzhaushalt wird aufgehoben.
 Art. 41
 
 Referendum und Inkrafttreten
@@ -798,10 +800,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199021
+Datum des Inkrafttretens: 1. Juli 199022
 
-20
 21
+22
 
 [AS 1969 291, 1979 1318 II]
 BRB vom 11. Juni 1990 (AS 1990 995)
