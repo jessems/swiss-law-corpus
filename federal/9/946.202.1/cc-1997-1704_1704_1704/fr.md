@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20020301-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 12 mars 2002)
+du 25 juin 1997 (Etat le 24 juin 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 19961 sur le contrôle
@@ -28,7 +28,10 @@ vu l’art. 150a, al. 2, let. c, de la loi du 3 février 1995 sur l’armée et 
 militaire3,4
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 Champ d’application
@@ -107,8 +110,12 @@ valeur des biens: le prix ou la valeur selon l’article 9 de l’ordonnance du
 
 2 D’autres définitions figurent dans l’annexe 1.
 
-Chapitre 2: Exportation
-Section 1: Permis individuel
+Chapitre 2
+Section 1
+
+Exportation
+Permis individuel
+
 Art. 3
 
 Régime du permis
@@ -195,20 +202,19 @@ e.
 déclarations de destination finale du destinataire;
 
 f.10 pour l’exportation d’armes à épauler ou de poing, de leurs accessoires et
-composants, de munitions et composants de munitions: un certificat d’importation de l'Etat de destination si le destinataire n’est pas un gouvernement
-7
+composants, de munitions et composants de munitions: un certificat d’importation de l’Etat de destination si le destinataire n’est pas un gouverne7
 
 8
 9
 10
 
-Nouvelle dénomination selon l'art. 21 ch. 11 de l'O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout le
+Nouvelle dénomination selon l’art. 21 ch. 11 de l’O du 17 nov. 1999, en vigueur depuis
+le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout le
 présent texte.
 RS 514.51
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Introduite par le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
 3
@@ -217,9 +223,9 @@ Introduite par le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 20
 
 Commerce extérieur
 
-étranger ni une entreprise travaillant pour le compte de celui-ci; en lieu et
-place d’un certificat d’importation, il est possible de présenter la preuve que
-ledit certificat n’est pas nécessaire.
+ment étranger ni une entreprise travaillant pour le compte de celui-ci; en lieu
+et place d’un certificat d’importation, il est possible de présenter la preuve
+que ledit certificat n’est pas nécessaire.
 Art. 6
 
 Refus du permis individuel
@@ -255,7 +261,10 @@ Interdiction de la transmission et durée de validité
 1 Les permis individuels ne sont pas transmissibles.
 2 Ils sont valables douze mois et peuvent être prolongés de six mois au plus.
 
-Section 2: Licences générales d’exportation
+Section 2
+
+Licences générales d’exportation
+
 Art. 812
 
 Licence générale ordinaire d’exportation
@@ -263,7 +272,7 @@ Licence générale ordinaire d’exportation
 Le seco peut délivrer une licence générale ordinaire d’exportation (LGO) pour
 l’exportation de biens mentionnés dans l’annexe 2, partie 2, et dans les annexes 3 et
 5 vers les Etats qui participent à toutes les mesures internationales de contrôle non
-obligatoires en droit international soutenues par la Suisse (liste d'Etats figurant dans
+obligatoires en droit international soutenues par la Suisse (liste d’Etats figurant dans
 l’annexe 4).
 
 11
@@ -303,7 +312,7 @@ assurent une exécution réglementaire des affaires transfrontalières;
 
 c.14 s’engagent à n’exporter des armes à épauler ou de poing, des composants,
 des accessoires, des munitions et composants de munitions qu’à réception
-d’un certificat d’importation de l'Etat de destination ou de la preuve que ce
+d’un certificat d’importation de l’Etat de destination ou de la preuve que ce
 certificat n’est pas nécessaire.
 1bis Le certificat d’importation ou la preuve que ce certificat n’est pas nécessaire
 
@@ -370,7 +379,10 @@ Interdiction de la transmission et durée de validité
 1 Les licences générales d’exportation ne sont pas transmissibles.
 2 Elles sont valables deux ans.
 
-Section 3: Dispositions spécifiques
+Section 3
+
+Dispositions spécifiques
+
 Art. 1323
 
 Exceptions au régime du permis d’exportation
@@ -402,7 +414,7 @@ les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste rép
 d.
 
 les armes à épauler, les armes de poing et leurs munitions, réexportées par
-des agents de sécurité d'Etats étrangers après des visites officielles annoncées;
+des agents de sécurité d’Etats étrangers après des visites officielles annoncées;
 
 e.
 
@@ -424,10 +436,10 @@ les armes de chasse et de sport ainsi que les munitions afférentes des personne
 
 RS 946.201
 RS 732.0
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 349).
-Introduit par le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 349).
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
 Ordonnance sur le contrôle des biens
@@ -471,7 +483,10 @@ Livraisons aux entrepôts douaniers
 La livraison de biens mentionnés dans les annexes 2, 3 et 5 aux entrepôts douaniers
 nécessite un permis individuel.
 
-Section 4: Procédure
+Section 4
+
+Procédure
+
 Art. 16
 
 Demandes d’importance majeure
@@ -489,7 +504,7 @@ Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2
 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
 7
@@ -516,7 +531,10 @@ ou à des experts pour des expertises techniques.30
 2 Le personnel des organisations spécialisées et les experts sont tenus au secret de
 fonction au sens de l’article 320 du code pénal suisse31.
 
-Section 5: Devoirs de l’exportateur
+Section 5
+
+Devoirs de l’exportateur
+
 Art. 18
 
 Référence aux contrôles internationaux des exportations
@@ -555,7 +573,7 @@ Preuve de l’exportation exempte de permis
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 RS 311.0
 RS 632.10 annexe
@@ -577,8 +595,12 @@ Conservation des documents
 Tous les documents nécessaires à l’exportation doivent être conservés pendant cinq
 ans après la date du dédouanement et être remis sur demande aux autorités compétentes.
 
-Chapitre 3: Importation et transit
-Section 1: Importation
+Chapitre 3
+Section 1
+
+Importation et transit
+Importation
+
 Art. 22
 
 Certificat d’importation
@@ -617,7 +639,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
 9
@@ -641,16 +663,19 @@ portés en Suisse, le certificat d’importation doit être retourné au seco.
 seulement une partie des biens annoncés est importée, l’importateur est tenu de le
 notifier par écrit au seco avant l’échéance du délai pour l’importation des biens.
 
-Section 2: Transit
+Section 2
+
+Transit
+
 Art. 25
 
 ...36
 
 1 Les organes de douane sont habilités à retenir des biens en transit mentionnés dans
 les annexes 2, 3 et 5 aux fins d’éclaircissements.37
-2 Pour autant que l'Etat d’origine limite l’exportation de biens mentionnés dans les
+2 Pour autant que l’Etat d’origine limite l’exportation de biens mentionnés dans les
 annexes 2, 3 et 5, leur transit est interdit si l’ayant droit ne peut pas prouver que les
-biens ont été expédiés dans le nouvel Etat de destination conformément aux prescriptions juridiques de l'Etat d’origine. Cette preuve n’est pas nécessaire si les biens
+biens ont été expédiés dans le nouvel Etat de destination conformément aux prescriptions juridiques de l’Etat d’origine. Cette preuve n’est pas nécessaire si les biens
 sont destinés à un Etat mentionné dans l’annexe 4.38
 3 La preuve de l’expédition juridiquement conforme dans le nouveau pays de destination doit être apportée lors de l’entrée des biens sur le territoire douanier suisse.
 Un délai peut être accordé dans les cas fondés.39
@@ -672,14 +697,14 @@ suivre.40
 
 10
 
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 349).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 349).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 25 août 1999, en vigueur depuis le
 1er oct. 1999 (RO 1999 2471).
-Introduit par le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
 Ordonnance sur le contrôle des biens
@@ -689,7 +714,10 @@ Ordonnance sur le contrôle des biens
 7 Les al. 1 à 3 ne sont pas applicables aux agents de sécurité mandatés par un Etat,
 en transit lors de visites officielles annoncées et en possession d’armes et de munitions.41
 
-Chapitre 4: Contrôle et mesures administratives
+Chapitre 4
+
+Contrôle et mesures administratives
+
 Art. 26
 
 Contrôle
@@ -713,7 +741,10 @@ respecte pas les conditions et charges dont sont assortis les permis et les cert
 d’importation ou les prescriptions ou décisions édictées en vertu de la loi du
 13 décembre 199643 sur le contrôle des biens.
 
-Chapitre 5: Dispositions finales
+Chapitre 5
+
+Dispositions finales
+
 Art. 28
 
 Abrogation du droit en vigueur
@@ -793,7 +824,7 @@ Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été t
 cette modification dans tout le présent texte.
 [RO 1992 213, 1997 17 art. 38 ch. 1]
 [RO 1993 2268]
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 RS 732.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -807,9 +838,9 @@ Annexe 152
 
 52
 
-Cette annexe et ses modifications ne sont pas publiées dans le RO. Des tirés à part de
-l’ordonnance, annexe comprise, peuvent être obtenus auprès de l’OFCL, Diffusion
-publications, 3003 Berne. ( voir RO 1999 3148, 2002 349)
+Cette annexe n'est pas publiée dans le RO. Des tirés à part de l’ordonnance, annexes
+comprises, peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne
+(voir RO 2003 1763).
 L’annexe est également disponible sur Internet à l’adresse suivante: www.seco-admin.ch
 (politique économique extérieure). Le texte imprimé fait foi.
 
@@ -826,9 +857,9 @@ Annexe 253
 
 14
 
-Cette annexe et ses modifications ne sont pas publiées dans le RO. Des tirés à part de
-l’ordonnance, annexe comprise, peuvent être obtenus auprès de l’OFCL, Diffusion
-publications, 3003 Berne. (Voir RO 1999 3148, 2001 316, 2002 349).
+Cette annexe n'est pas publiée dans le RO. Des tirés à part de l’ordonnance, annexes
+comprises, peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne
+(voir RO 2003 1763).
 L’annexe est également disponible sur Internet à l’adresse suivante: www.seco-admin.ch
 (politique économique extérieure). Le texte imprimé fait foi.
 
@@ -841,9 +872,9 @@ Annexe 354
 
 54
 
-Cette annexe et ses modifications ne sont pas publiées dans le RO. Des tirés à part de
-l’ordonnance, annexe comprise, peuvent être obtenus auprès de l’OFCL, Diffusion
-publications, 3003 Berne. (voir RO 1999 3148, 2002 349).
+Cette annexe n'est pas publiée dans le RO. Des tirés à part de l’ordonnance, annexes
+comprises, peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne
+(voir RO 2003 1763).
 L’annexe est également disponible sur Internet à l’adresse suivante: www.seco-admin.ch
 (politique économique extérieure). Le texte imprimé fait foi.
 
