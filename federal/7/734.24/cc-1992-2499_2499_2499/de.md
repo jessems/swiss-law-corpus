@@ -4,8 +4,8 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Verordnung vom 7. Dezember 1992 über das Eidgenössische Starkstrominspektorat (ESTI-Verordnung)"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20000301-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 734.24
 
-vom 7. Dezember 1992 (Stand am 28. März 2000)
+vom 7. Dezember 1992 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 21 Ziffer 2 des Elektrizitätsgesetzes
@@ -109,14 +109,15 @@ i.
 
 Führung von technischen Statistiken über elektrische Anlagen;
 
-k.
+k.8
 
-Vollzug der Verordnung vom 9. April 19978 über die elektromagnetische
-Verträglichkeit.9
+Vollzug der Verordnung vom 9. April 19979 über die elektromagnetische
+Verträglichkeit, unter Vorbehalt der Zuständigkeit des Bundesamtes für
+Kommunikation im Bereich der Fernmeldeanlagen.10
 
 2 Das Inspektorat unterstützt das Departement bei der Erfüllung weiterer Aufgaben
 
-im Zusammenhang mit elektrischen Anlagen.10
+im Zusammenhang mit elektrischen Anlagen.11
 3 Das Inspektorat verfolgt die internationale elektrotechnische Entwicklung. Es kann
 
 sich im Einverständnis mit dem Departement an internationalen Programmen beteiligen und die Schweiz in den internationalen elektrotechnischen Gremien vertreten. Es
@@ -139,15 +140,18 @@ Geheimhaltung
 Die Organe und Angestellten des SEV sind über dienstliche Angelegenheiten, von
 denen sie im Zusammenhang mit der Führung des Inspektorates Kenntnis erhalten,
 zur Verschwiegenheit verpflichtet.
-Art. 511
+Art. 512
 
 8
 9
 10
 11
+12
 
 2
 
+Fassung gemäss Art. 34 Abs. 4 der V vom 6. Okt. 1997 über Fernmeldeanlagen, in der
+Fassung der V vom 4. Dez. 2000 (AS 2000 3012).
 SR 734.5
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
@@ -164,7 +168,7 @@ Gebührenpflichtige Tätigkeiten
 
 1
 
-Das Inspektorat erhebt Gebühren für die Tätigkeiten nach Artikel 2 Absatz 1 Buchstaben a–f und k.12
+Das Inspektorat erhebt Gebühren für die Tätigkeiten nach Artikel 2 Absatz 1 Buchstaben a–f und k.13
 
 2 Auslagen werden gesondert berechnet.
 3 Als Auslagen gelten namentlich:
@@ -198,7 +202,7 @@ Gebührenpflicht
 tes verursacht.
 2 Für Tätigkeiten des Inspektorates im Rahmen der Oberaufsicht über elektrische
 
-Anlagen ist der Inhaber der Anlage oder der Inverkehrbringer von elektrischen Erzeugnissen gebührenpflichtig.13
+Anlagen ist der Inhaber der Anlage oder der Inverkehrbringer von elektrischen Erzeugnissen gebührenpflichtig.14
 3 Die Gebührenpflicht für Tätigkeiten des Inspektorates im Zusammenhang mit Ent-
 
 eignungsverfahren wird im Enteignungsentscheid festgesetzt.
@@ -227,8 +231,8 @@ e. über 3 000 000 Franken
 
 Messung von elektromagnetischen Feldern werden gesonderte Gebühren nach Zeitaufwand erhoben.
 
-12
 13
+14
 
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
@@ -261,10 +265,10 @@ Andere Verfügungen und Entscheide
 
 1 Für die Erteilung, Änderung oder Aufhebung von Zulassungen und Bewilligungen,
 
-den Erlass von Verboten und für andere Verfügungen und Entscheide erhebt das Inspektorat eine Gebühr von höchstens 1500 Franken. Massgebende Bemessungsgrundlage ist der für eine Verfügung benötigte tatsächliche Aufwand des Inspektorates.14
+den Erlass von Verboten und für andere Verfügungen und Entscheide erhebt das Inspektorat eine Gebühr von höchstens 1500 Franken. Massgebende Bemessungsgrundlage ist der für eine Verfügung benötigte tatsächliche Aufwand des Inspektorates.15
 2 Ist das Inspektorat Beschwerdeinstanz, so richten sich die Kosten des Beschwerde-
 
-verfahrens nach der Verordnung vom 10. September 196915 über Kosten und Entschädigungen im Verwaltungsverfahren.
+verfahrens nach der Verordnung vom 10. September 196916 über Kosten und Entschädigungen im Verwaltungsverfahren.
 Art. 10
 
 Übrige Tätigkeiten
@@ -288,11 +292,11 @@ Inkasso
 1 Die rechtskräftigen
 
 Gebühren- und Auslagenverfügungen stehen vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes16
+Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes17
 gleich.
-14
 15
 16
+17
 
 4
 
@@ -321,15 +325,15 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Oktober 196717 über das Eidgenössische Starkstrominspektorat wird aufgehoben.
+Die Verordnung vom 24. Oktober 196718 über das Eidgenössische Starkstrominspektorat wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 6. September 198918 über elektrische Niederspannungsinstallationen wird wie folgt geändert:
+1. Die Verordnung vom 6. September 198919 über elektrische Niederspannungsinstallationen wird wie folgt geändert:
 Art. 38
 ...
-2. Die Verordnung vom 26. Juni 199119 über das Plangenehmigungsverfahren für
+2. Die Verordnung vom 26. Juni 199120 über das Plangenehmigungsverfahren für
 Starkstromanlagen wird wie folgt geändert:
 Art. 32 Bst. b
 ...
@@ -339,14 +343,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1993 in Kraft.
 
-17
 18
 19
+20
 
-[AS 1967 1543, 1977 1945, 1986 1062, 1989 2126; SR 734.25 Art. 34 Ziff. 1, 734.27
-Art. 42 Ziff. 1].
+[AS 1967 1543, 1977 1945, 1986 1062, 1989 1834 Art. 42 Ziff. 1 2126, 1991 2476
+Art. 34 Ziff. 1].
 SR 734.27. Die hiernach aufgeführte And. ist eingefügt im genannten Erlass.
-SR 734.25. Die hiernach aufgeführte And. ist eingefügt im genannten Erlass.
+[AS 1991 1476, 1992 2499, 1997 1016, 1998 54, 1999 704 754].
 
 5
 
