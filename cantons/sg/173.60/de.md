@@ -1,0 +1,222 @@
+---
+jurisdiction: "SG"
+number: "173.60"
+title: "Dekret über das Schweizerische Pastoralsoziologische Institut"
+lang: "de"
+version: "1988-10-01"
+source: "https://www.lexfind.ch/tolv/71888/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14225"
+format: "pdf"
+---
+
+Gesetzessammlung des Kantons St.Gallen
+
+173.60
+
+Dekret
+über das Schweizerische Pastoralsoziologische Institut (SPIStatut)
+vom 14. Juni 1988 (Stand 1. Oktober 1988)
+
+Das Katholische Kollegium des Kantons St.Gallen
+erlässt
+gestützt auf Art. 53 der Verfassung des Katholischen Konfessionsteils des Kantons
+St.Gallen vom 18. September 19791
+als Dekret:2
+Art. 1
+
+Rechtsstellung
+
+Das Schweizerische Pastoralsoziologische Institut ist eine Einrichtung des Konfessionsteils.3
+1
+
+2
+
+Es hat seinen Sitz in St.Gallen.
+
+Art. 2
+1
+
+Zweck
+
+Das Institut dient der Pastoralplanung der katholischen Kirche in der Schweiz.
+
+Es klärt die gesellschaftlichen Verhältnisse in ihren Bezügen zum religiös-kirchlichen Leben ab und wertet wissenschaftliche Erkenntnisse für die seelsorgerliche
+Tätigkeit aus.
+2
+
+Art. 3
+
+Aufgaben des Instituts
+
+Das Institut hat insbesondere folgende Aufgaben:
+a) Bearbeiten von pastoralen Fragen, Ausarbeiten von Konzepten, Modellen und
+Empfehlungen in Planungsfragen des kirchlichen Lebens;
+b) Durchführen praxisbezogener empirischer Studien;
+1
+
+1
+2
+3
+
+sGS 173.5.
+Vom Katholischen Kollegium erlassen am 14. Juni 1988; vom Regierungsrat genehmigt am 9.
+August 1988; in Vollzug ab 1. Oktober 1988.
+Siehe Art. 46 Abs. 1 lit. f VKK, sGS 173.5.
+
+nGS 23–42
+
+173.60
+c)
+
+Anlegen und Fortführen von Statistiken und Dokumentationen, die für die
+Seelsorge von Bedeutung sind;
+d) Übernehmen von Aufgaben, die sich aus Vereinbarungen mit Dritten ergeben;
+e) Zusammenarbeiten mit den Bistümern und mit Institutionen, die sich mit
+Fragen der Pastoralplanung oder der kirchlichen Sozialforschung befassen.
+Art. 4
+
+Organe
+
+Die Organe des Instituts sind:
+a) der Verwaltungsrat mit fünf Mitgliedern;
+b) die Kontrollstelle mit drei Mitgliedern.
+1
+
+Der Verwaltungsrat, dessen Präsident und die Kontrollstelle werden vom
+Administrationsrat gewählt, soweit keine vertraglichen Rechte Dritter bestehen.
+2
+
+Die Amtsdauer beträgt vier Jahre. Sie entspricht derjenigen der Behörden des
+Konfessionsteils.
+3
+
+Art. 5
+
+Aufgaben a) des Verwaltungsrates
+
+Der Verwaltungsrat:
+a) begleitet und beaufsichtigt die Arbeit des Instituts;
+b) wählt den Institutsleiter und nach dessen Anhören das übrige Personal;
+c) stellt den jährlichen Voranschlag auf und beschliesst in dessen Rahmen die
+Besoldungen und die erforderlichen Kredite;
+d) genehmigt die Jahresrechnung des Instituts;
+e) erstattet dem Administrationsrat einen jährlichen Bericht über die Tätigkeit
+des Instituts;
+f) legt die Bedingungen für die Übernahme entgeltlicher Aufträge fest.
+1
+
+Art. 6
+
+b) Kontrollstelle
+
+Die Kontrollstelle prüft:
+a) die Geschäftsführung des Instituts;
+b) die Tätigkeit des Verwaltungsrates;
+c) die Jahresrechnung.
+1
+
+Sie erstattet dem Verwaltungsrat über das Ergebnis der Prüfung Bericht und Antrag.
+2
+
+Sie gibt der kollegienrätlichen Geschäftsprüfungskommission von diesem Bericht
+Kenntnis.
+3
+
+2
+
+173.60
+Art. 7
+
+Institutsleiter
+
+Der Institutsleiter handelt im Rahmen der durch den Verwaltungsrat erteilten Befugnisse selbständig und vertritt das Institut nach aussen.
+1
+
+Art. 8
+
+Finanzierung
+
+Der Aufwand des Instituts wird gedeckt durch:
+a) die jährlich im Rahmen des Voranschlages vom Konfessionsteil bewilligten
+Beiträge;
+b) vertragliche und freie Beiträge Dritter;
+c) Einnahmen aus Aufträgen.
+1
+
+Art. 9
+
+Beteiligung Dritter am Institut
+
+Der Administrationsrat kann mit anderen Institutionen Vereinbarungen über die
+Beteiligung am Institut abschliessen.
+1
+
+Art. 10
+1
+
+Änderungen des Dekrets
+
+Änderungen dieses Dekrets sind durch das Kollegium zu beschliessen.
+
+Art. 11
+
+Aufhebung bisherigen Rechts
+
+Das Statut des Schweizerischen Pastoralsoziologischen Instituts in St.Gallen vom
+18. Juni 1968 wird aufgehoben.
+1
+
+Art. 12
+
+Fakultatives Referendum
+
+Dieses Dekret wird nach Art. 13 Abs. 1 lit. b der Verfassung des Katholischen
+Konfessionsteils des Kantons St.Gallen vom 18. September 19794 dem fakultativen
+Referendum unterstellt.
+1
+
+Art. 13
+
+Rechtskraft und Vollzug
+
+Dieses Dekret tritt mit der Genehmigung durch den Regierungsrat in Rechtskraft
+und wird durch den Administrationsrat in Vollzug gesetzt.
+1
+
+4
+
+sGS 173.5.
+
+3
+
+173.60
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+23–42
+
+Erlassdatum Vollzugsbeginn
+14.06.1988
+01.10.1988
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn
+14.06.1988
+01.10.1988
+
+4
+
+Bestimmung
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+23–42
