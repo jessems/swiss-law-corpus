@@ -1,0 +1,83 @@
+---
+jurisdiction: "VS"
+number: "451.116"
+title: "Entscheid betreffend den Schutz des Landschaftsbildes der Kapelle in Bettmeralp"
+lang: "de"
+version: "1970-06-17"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.116/versions/1798/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19163"
+format: "lexwork"
+---
+
+451.116
+
+Entscheid betreffend den Schutz des Landschaftsbildes der Kapelle in Bettmeralp
+
+vom 17.06.1970 (Stand 17.06.1970)
+
+Der Staatsrat des Kantons Wallis
+
+erwägend, dass die Kapelle von Bettmeralp durch die Errichtung von Gebäuden bedroht wird;
+
+willens zu verhindern, dass dadurch das Orts- und Landschaftsbild nicht in nicht wiedergutzumachender Art und Weise zerstört wird;
+
+eingesehen den Artikel 186 des Einführungsgesetzes zum Zivilgesetzbuch;
+
+eingesehen die Verordnung über die Organisation und die Befugnisse der kantonalen Baukommission vom 13. Januar 1967;
+
+auf Antrag des Baudepartementes,
+
+entscheidet:
+
+###### Art. 1
+
+<sup>1</sup> Der Schutz des Landschaftsbildes in der Umgebung der Kapelle von Bettmeralp wird als gemeinnützig anerkannt.
+
+###### Art. 2
+
+<sup>1</sup> Jeder Neubau in der Nähe der Kapelle von Bettmeralp und innerhalb des Umkreises, der im Situationsplan, welcher integrierender Bestandteil des vorliegenden Beschlusses bildet (Zone A), abgegrenzt ist, ist untersagt.
+
+###### Art. 3
+
+<sup>1</sup> In dieser Zone sind ebenfalls untersagt:
+
+- a) jede Umänderung oder jeder Umbau von bestehenden Gebäuden ohne vorherige Bewilligung der kantonalen Baukommission und des Kantonsarchitekten;
+- b) jede Arbeit, die eine Veränderung des Landschaftsbildes zur Folge haben kann, ohne vorherige Bewilligung der kantonalen Baukommission und des Kantonsarchitekten.
+
+###### Art. 4
+
+<sup>1</sup> In der Zone B, die südwestlich der Kapelle liegt, und die im Situationsplan abgegrenzt ist, wird die Gebäudehöhe auf zwei Geschosse begrenzt. Untergeschosse zählen als Vollgeschosse, wenn deren Mauerfläche mehr als die Hälfte über den gewachsenen Boden hinausragt. Dachgeschosse zählen als Vollgeschosse, wenn deren nutzbare Wohnfläche mehr als die Hälfte eines Normalgeschosses beträgt. Die Dächer sind mit Schieferplatten, Eternitschiefer oder Schindeln einzudecken. Dachlukarnen sind untersagt.
+
+###### Art. 5
+
+<sup>1</sup> Das Bauverbot und die übrigen Eigentumsbeschränkungen, welche die Zonen A und B belasten, werden auf Begehren des Baudepartementes im Grundbuch vorgemerkt werden.
+
+<sup>2</sup> Der Zonenplan, welcher integrierender Bestandteil des Entscheids bildet, kann beim Baudepartement und bei der Gemeindeverwaltung Betten eingesehen werden. Dieser wird in die Katasterpläne übertragen werden.
+
+###### Art. 6
+
+<sup>1</sup> Jede Übertretung dieses Entscheids wird durch die kantonale Baukommission mit einer Busse von 10 bis 10'000 Franken bestraft, die bei Nichtbezahlung in Haft umgewandelt werden kann.
+
+<sup>2</sup> Die kantonale Baukommission verfügt überdies auf Kosten des Zuwiderhandelnden die sofortige Einstellung der Arbeiten und ordnet gegebenenfalls die Wiederinstandstellung des früheren Ortsbildes an.
+
+###### Art. 7
+
+<sup>1</sup> Verfügungen der kantonalen Baukommission und des Kantonsarchitekten können innert zwanzig Tagen seit ihrer Zustellung mittels Beschwerde an den Staatsrat weitergezogen werden.
+
+###### Art. 8
+
+<sup>1</sup> Der vorliegende Entscheid tritt sofort in Kraft. Das Baudepartement wird mit dessen Vollziehung beauftragt.
+
+CSW RO/AGS 1970 f 130 | d 133
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 17.06.1970 | 17.06.1970 | Erlass | Erstfassung | RO/AGS 1970 f 130 \| d 133 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 17.06.1970 | 17.06.1970 | Erstfassung | RO/AGS 1970 f 130 \| d 133 |
