@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588"
 title: "Loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)"
 short: "LHES"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20020601-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,8 @@ sur les hautes écoles spécialisées
 du 6 octobre 1995 (Etat le 21 mai 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 27, al. 1, 27quater, al. 2, 27sexies et 34ter, al. 1, let. g, de la constitution1;2
+vu les art. 27, al. 1, 27quater, al. 2, 27sexies et 34ter, al. 1, let. g,
+de la constitution1; 2
 vu le message du Conseil fédéral du 30 mai 19943,
 arrête:
 
@@ -45,15 +46,6 @@ des hautes écoles spécialisées dans d’autres domaines.
 internationale des titres délivrés, elle peut se charger de la gestion de ses propres
 établissements.
 
-Section 2
-
-Hautes écoles spécialisées
-
-Art. 2
-
-Statut
-
-Les hautes écoles spécialisées sont des établissements de formation de niveau universitaire; elles s’inscrivent en principe dans le prolongement d’une formation professionnelle de base.
 RO 1996 2588
 1
 [RS 1 3; RO 1964 93, 1973 1051]. Aux dispositions mentionnées correspondent
@@ -68,9 +60,18 @@ FF 1994 III 777
 
 414.71
 
-Art. 3
-
 Haute école
+
+Section 2
+
+Hautes écoles spécialisées
+
+Art. 2
+
+Statut
+
+Les hautes écoles spécialisées sont des établissements de formation de niveau universitaire; elles s’inscrivent en principe dans le prolongement d’une formation professionnelle de base.
+Art. 3
 
 Tâches
 
@@ -128,11 +129,6 @@ maturité professionnelle reconnue par la Confédération sont admis sans examen
 d’entrée en première année d’une haute école spécialisée.
 2 Les titulaires d’une maturité reconnue par la Confédération sont admis sans examen d’entrée en première année d’une haute école spécialisée, pour autant qu’ils
 disposent, dans le domaine correspondant aux études choisies, d’une expérience
-professionnelle d’une année au minimum acquise dans des conditions faisant l’objet
-d’une réglementation.
-3 Les diplômés venant d’autres filières de formation peuvent être admis pour autant
-qu’ils justifient de connaissances scolaires et professionnelles équivalentes.
-4 Le département compétent définit les domaines d’études pour lesquels des conditions d’admission supplémentaires peuvent être prévues et fixe les conditions d’admission des diplômés venant d’autres filières.
 
 2
 
@@ -140,6 +136,11 @@ Hautes écoles spécialisées - LF
 
 414.71
 
+professionnelle d’une année au minimum acquise dans des conditions faisant l’objet
+d’une réglementation.
+3 Les diplômés venant d’autres filières de formation peuvent être admis pour autant
+qu’ils justifient de connaissances scolaires et professionnelles équivalentes.
+4 Le département compétent définit les domaines d’études pour lesquels des conditions d’admission supplémentaires peuvent être prévues et fixe les conditions d’admission des diplômés venant d’autres filières.
 5 Les études déjà effectuées sont prises en compte lors du passage d’une haute école
 
 spécialisée à une autre.
@@ -189,6 +190,13 @@ nouvelles connaissances dans d’autres domaines.
 2 Le département compétent reconnaît les certificats à l’issue des études postgrades,
 
 pour autant qu’ils soient conformes aux prescriptions de la Confédération.
+
+3
+
+414.71
+
+Haute école
+
 3 Les participants aux mesures de perfectionnement contribuent équitablement aux
 
 frais.
@@ -201,12 +209,6 @@ Recherche-développement
 che appliquée et du développement, assurant ainsi une coopération avec les milieux
 scientifiques et économiques. Elles intègrent les résultats de ces travaux à leur
 enseignement.
-3
-
-414.71
-
-Haute école
-
 2 Elles prévoient une collaboration adéquate et des infrastructures communes avec
 les établissements de recherche et de développement universitaires.
 3 Les hautes écoles spécialisées
@@ -243,16 +245,6 @@ des qualifications didactiques requises. L’enseignement spécialisé requiert 
 une expérience professionnelle de plusieurs années.
 2 L’autorité de nomination peut, dans les limites des directives du département compétent, renoncer à exiger un diplôme d’une haute école, dans la mesure où la preuve
 de la compétence est apportée autrement.
-3 Les
-
-hautes écoles spécialisées assurent le perfectionnement professionnel des
-enseignants. Elles veillent à ce qu’ils adaptent régulièrement leurs programmes à
-l’évolution technique et didactique.
-Art. 13
-
-Engagement d’autres collaborateurs
-
-Les hautes écoles spécialisées peuvent engager des assistants ou du personnel scientifique, technique ou administratif pour l’exécution des tâches qui leur incombent.
 
 4
 5
@@ -269,9 +261,19 @@ Introduit par le ch. I de LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
 
 Hautes écoles spécialisées - LF
 
-Art. 14
-
 414.71
+
+3 Les
+
+hautes écoles spécialisées assurent le perfectionnement professionnel des
+enseignants. Elles veillent à ce qu’ils adaptent régulièrement leurs programmes à
+l’évolution technique et didactique.
+Art. 13
+
+Engagement d’autres collaborateurs
+
+Les hautes écoles spécialisées peuvent engager des assistants ou du personnel scientifique, technique ou administratif pour l’exécution des tâches qui leur incombent.
+Art. 14
 
 Création et gestion
 
@@ -331,6 +333,12 @@ demande.
 
 écoles et de recherche sont toujours consultés.
 
+5
+
+414.71
+
+Haute école
+
 Section 3
 
 Planification et coordination des hautes écoles spécialisées
@@ -342,14 +350,7 @@ Objectifs fixés par la Confédération et domaine d’enseignement
 1 Après consultation des organes de la Confédération et des cantons compétents en
 
 matière de hautes écoles et de recherche ainsi que des milieux économiques, le Conseil fédéral fixe les objectifs des hautes écoles spécialisées.
-2 Il détermine les domaines d’enseignement dans lesquels peuvent être créées des
-filières d’études et fixe leur dénomination.
-
-5
-
-414.71
-
-Haute école
+2 Il détermine les domaines d’enseignement dans lesquels peuvent être créées des filières d’études et fixe leur dénomination.
 
 Art. 17
 
@@ -408,9 +409,33 @@ Calcul de la subvention
 
 hautes écoles spécialisées. Les dépenses effectives des hautes écoles spécialisées
 sont considérées comme frais imputables.
-2 Le Conseil fédéral fixe la procédure relative à l’octroi de subventions. Celles-ci
-sont calculées au moins en partie en fonction des prestations fournies après la phase
-de création des hautes écoles spécialisées.
+
+6
+
+Hautes écoles spécialisées - LF
+
+414.71
+
+2 Les contributions à la couverture des frais d’exploitation sont versées en fonction
+des prestations fournies dans l’enseignement et la recherche. Le Conseil fédéral fixe
+la procédure relative à l’octroi de subventions, ainsi que les critères et les bases de
+calcul des subventions. Les contributions à la couverture des frais d’exploitation se
+composent comme suit:
+
+a.
+
+pour le domaine de l’enseignement sont notamment versées des contributions par étudiant, calculées selon les filières de formation fréquentées par
+les étudiants;
+
+b.
+
+pour le calcul de la contribution revenant à la recherche, il est notamment
+tenu compte de l’acquisition de fonds de tiers (participations de la Commission pour la technologie et l’innovation ou du Fonds national de la recherche
+scientifique, de projets de l’Union européenne ou de tiers privés);
+
+c.
+
+pour la création de compétences en matière de recherche et de perfectionnement dans les hautes écoles spécialisées, des contributions peuvent être versées pour des mesures de qualification.7
 
 Art. 20
 
@@ -420,13 +445,6 @@ Aides financières à d’autres établissements
 
 cières pour les frais d’exploitation des filières d’études du niveau des hautes écoles
 spécialisées relevant de la compétence des cantons.
-
-6
-
-Hautes écoles spécialisées - LF
-
-414.71
-
 2 L’aide financière n’est accordée que si
 
 a.
@@ -462,7 +480,17 @@ non couverts par le contrat.
 
 a son siège ou l’organe responsable accorde une contribution appropriée.
 5 Le Conseil fédéral fixe la procédure relative à l’octroi de subventions. Celles-ci
-sont calculées au moins en partie en fonction des prestations fournies.
+sont calculées au moins en partie en fonction des prestations fournies .
+7
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2003
+(RO 2002 953 954; FF 1999 271).
+
+7
+
+414.71
+
+Haute école
 
 Art. 21
 
@@ -485,12 +513,6 @@ la présente loi (art. 14).
 3 L’infraction est également punissable si elle a été commise par négligence.
 4 La poursuite pénale incombe aux cantons.
 
-7
-
-414.71
-
-Haute école
-
 Section 6
 
 Exécution
@@ -508,6 +530,8 @@ Commission fédérale des hautes écoles spécialisées
 
 chargée de conseiller les autorités d’exécution.
 2 La Commission fédérale des hautes écoles spécialisées est notamment chargée:
+
+8
 
 a.
 
@@ -538,6 +562,10 @@ f.
 de conseiller le Conseil fédéral dans la définition des objectifs fixés par la
 Confédération;
 
+Hautes écoles spécialisées - LF
+
+414.71
+
 g.
 
 de donner au département compétent son préavis sur les plans de développement des hautes écoles spécialisées;
@@ -563,28 +591,20 @@ nues changent de statut pour obtenir celui de haute école spécialisée et dét
 modification en conséquence des titres décernés jusqu’à ce jour par ces établissements.
 2 Les art. 59, 60 et 64, al. 1, let. d, de la loi fédérale du 19 avril 1978 sur la forma-
 
-tion professionnelle7 sont abrogés après une période transitoire de cinq ans à compter de la date d’entrée en vigueur de la présente loi.
-7
-
-8
-
-RS 412.10
-
-Hautes écoles spécialisées - LF
-
+tion professionnelle8 sont abrogés après une période transitoire de cinq ans à compter de la date d’entrée en vigueur de la présente loi.
 Art. 26
-
-414.71
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 19968
+Date de l’entrée en vigueur: 1er octobre 19969
 
 8
+9
 
+RS 412.10
 ACF du 11 sept. 1996 (RO 1996 2595)
 
 9
@@ -596,7 +616,7 @@ Haute école
 Annexe
 
 Modification du droit en vigueur
-1. Loi fédérale sur la formation professionnelle9
+1. Loi fédérale sur la formation professionnelle10
 Art. 29, al. 1, première phrase
 ...
 Art. 29a
@@ -614,12 +634,12 @@ Art. 61, al. 1
 Art. 64, al. 2, let. g
 ...
 
-2. Loi sur l’agriculture10
+2. Loi sur l’agriculture11
 Art. 10e
 ...
 
-9
 10
+11
 
 10
 
