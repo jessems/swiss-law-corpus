@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446"
 title: "Ordonnance du 17 août 1994 concernant le recrutement des conscrits (OREC)"
 short: "OREC"
 lang: "fr"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446/20000201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2446_2446_2446-20000201-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2446_2446_2446-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant le recrutement des conscrits
 511.11
 
 (OREC)
-du 17 août 1994 (Etat le 7 décembre 1999)
+du 17 août 1994 (Etat le 16 mai 2000)
 
 Le Conseil fédéral suisse,
 vu les articles 120, al. 1, 148 et 150, al. 1, de la loi fédérale sur l'armée
@@ -35,8 +35,8 @@ en Suisse.
 par l'arrêté du Conseil fédéral du 17 novembre 19713 concernant le service militaire
 des Suisses à l'étranger et des doubles nationaux.
 3 Le recrutement des candidates du Service de la Croix-Rouge (SCR) est assuré par
+le médecin-chef de la Croix-Rouge en collaboration avec les cantons selon l'ordonnance du 19 octobre 19944 sur le Service de la Croix-Rouge.
 
-le médecin-chef de la Croix-Rouge en collaboration avec les cantons selon l'ordonnance du 19 octobre 1994 4 sur le Service de la Croix-Rouge.
 Art. 2
 
 Etendue du recrutement
@@ -48,8 +48,7 @@ conscrits, ainsi que les préparatifs de cette journée.
 
 a.
 
-la désignation des conscrits aptes et inaptes au service sur la base d'une
-visite sanitaire militaire et d'un examen des aptitudes;
+la désignation des conscrits aptes et inaptes au service sur la base d'une visite sanitaire militaire et d'un examen des aptitudes;
 
 b.
 
@@ -97,7 +96,6 @@ l'armée. Il édicte les directives applicables dans les zones de recrutement et
 les profils d'exigences requis par les armes et les services auxiliaires en tenant
 compte des besoins de l'armée.7
 4 Les officiers de recrutement sont subordonnés au chef du recrutement. Ils dirigent
-
 le recrutement de leur zone.
 5 Le Département fédéral de la défense, de la protection de la population et des
 
@@ -173,13 +171,12 @@ tous les hommes astreints au service militaire qui ont 19 ans dans l'année;
 
 b.
 
-les hommes plus âgés astreints au service militaire qui ne se sont pas
-présentés plus tôt et ceux dont le délai d'ajournement expire dans l'année;
+les hommes plus âgés astreints au service militaire qui ne se sont pas présentés plus tôt et ceux dont le délai d'ajournement expire dans l'année;
 
 c.
 
 les citoyens suisses qui veulent être recrutés avant l'âge légal, au cours de
-leur 17e ou 18 e année;
+leur 17e ou 18e année;
 
 d.
 
@@ -202,8 +199,9 @@ Examen des aptitudes
 
 1 Le DDPS règle la procédure et les conditions des examens.
 2 Les données de l'examen des aptitudes physiques sont évaluées chaque année à des
+fins statistiques; l'Office fédéral de l'informatique et de la télécommunication assure
+le soutien technique nécessaire.14
 
-fins statistiques; l'Office fédéral de l'informatique assure le soutien technique nécessaire.
 Art. 8
 
 Examens d'aptitude et de qualification
@@ -213,10 +211,13 @@ de qualification.
 
 12
 13
+14
 
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000
 (RO 1999 2893).
 RS 511.12
+Nouvelle teneur selon le ch. II 12 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
+dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
 
 3
 
@@ -234,8 +235,8 @@ besoins de l'armée ainsi que par les aptitudes et l'instruction des personnes. 
 mesure du possible il est tenu compte des désirs personnels.
 2 L'affectation des militaires sans arme pour des raisons de conscience est réglée par
 
-l'ordonnance du 16 septembre 199614 concernant le service militaire sans arme pour
-des raisons de conscience.15
+l'ordonnance du 16 septembre 199615 concernant le service militaire sans arme pour
+des raisons de conscience.16
 3 L'affectation des femmes à des fonctions liées à une mission de combat n'est pas
 
 admise.
@@ -248,7 +249,7 @@ Art. 11
 
 Assurance
 
-L'assurance des conscrits est réglée par la loi fédérale du 19 juin 199216 sur l'assurance militaire.
+L'assurance des conscrits est réglée par la loi fédérale du 19 juin 199217 sur l'assurance militaire.
 Art. 12
 
 Solde et indemnités
@@ -269,7 +270,7 @@ les femmes officiers chargées de l'information.
 
 2 Les indemnités allouées au personnel du recrutement qui n'est pas au service de la
 
-Confédération ou d'un canton sont fixées par l'ordonnance du 1 er octobre 197317
+Confédération ou d'un canton sont fixées par l'ordonnance du 1er octobre 197318
 concernant les indemnités versées aux membres des commissions, aux experts et aux
 personnes chargées d'assumer un autre mandat.
 Art. 13
@@ -278,10 +279,10 @@ Répartition des frais
 
 1 La Confédération prend à sa charge:
 
-14
 15
 16
 17
+18
 
 4
 
@@ -301,11 +302,11 @@ RS 833.1
 [RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b]. Voir
 actuellement l’O du 3 juin 1996 sur les commissions (RS 172.31).
 
-511.11
-
 Recrutement des conscrits - O
 
 c.
+
+511.11
 
 les frais se répartissant sur plusieurs cantons, tels que les déplacements, les
 transports, les rapports d'instruction ou la nouvelle appréciation de recrues
@@ -335,41 +336,41 @@ chauffage.
 
 a.
 
-la Confédération pour les frais prévus au 1 er alinéa;
+la Confédération pour les frais prévus au 1er alinéa;
 
 b.
 
-les cantons pour les frais prévus au 2 e alinéa.
+les cantons pour les frais prévus au 2e alinéa.
 
 Art. 14
 
 Zones de recrutement et arrondissements de recrutement
 
 En vue du recrutement et pour délimiter la compétence des fonctionnaires du recrutement, le territoire de la Confédération est divisé en zones de recrutement et en arrondissements de recrutement conformément à l'annexe.
-Art. 14a18
+Art. 14a19
 
 Système de traitement des données
 
-1 Le système de traitement des données
+1 Le système de traitement des données «zone de recrutement» (AUZO) sert à ef-
 
-«zone de recrutement» (AUZO) sert à
-
-effectuer les opérations de recrutement.
+fectuer les opérations de recrutement.
 2 Le système AUZO sert
 
 à saisir et à traiter les données sur les conscrits recueillies
 en prévision du recrutement et lors de celui-ci.
+
 3 Il est un sous-système du système de gestion du personnel de l’armée (PISA).
 
-Art. 14b19
+Art. 14b20
 
 Provenance des données
 
 Les données enregistrées dans AUZO proviennent:
-a.
 
-18
 19
+20
+
+a.
 
 de PISA;
 
@@ -387,7 +388,7 @@ des commandements d’arrondissement.
 
 Introduit par le ch. I de l’O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
-Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1 er fév. 2000 (RO 1999
+Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
 
 5
@@ -396,7 +397,7 @@ Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1 er fév. 2
 
 Obligations militaires
 
-Art. 14c20
+Art. 14c21
 
 Données traitées
 
@@ -413,8 +414,7 @@ d’origine;
 
 c.
 
-la date de recrutement, l’arrondissement de recrutement et le lieu de
-recrutement.
+la date de recrutement, l’arrondissement de recrutement et le lieu de recrutement.
 
 2 Les données recueillies lors du recrutement comprennent:
 
@@ -434,19 +434,19 @@ d.
 
 les données complémentaires concernant les opérations de recrutement.
 
-Art. 14d21
+Art. 14d22
 
 Autorisation d’accès
 
 N’ont accès à AUZO que les services du Groupe du personnel de l’armée de l’Etatmajor général qui sont compétents en matière de recrutement, et uniquement si
 l’accomplissement de leurs tâches l’exige.
-Art. 14e22
+Art. 14e23
 
 Communication des données
 
-1 Les données de recrutement ci-après sont introduites dans PISA en vue de la
+1 Les données de recrutement ci-après sont introduites dans PISA en vue de la ges-
 
-gestion des militaires:
+tion des militaires:
 a.
 
 le numéro AVS, la date de recrutement, la zone de recrutement, l’arrondissement de recrutement, la fonction et l’appartenance à l’arme, au service
@@ -463,24 +463,22 @@ le canton auquel la personne recrutée a été attribuée pour être convoquée 
 l’école de recrues, l’organe chargé de l’administration et, le cas échéant,
 l’exemption du recrutement en vertu de l’art. 8 LAAM.
 
-2 Les données ci-après sont remises à l’Office fédéral
-
-des armes de combat, à
+2 Les données ci-après sont remises à l’Office fédéral des armes de combat, à
 l’Office fédéral des armes et des services de la logistique et à l’Office fédéral des
 armes et des services d’appui en vue de l’organisation des examens d’aptitude et des
 tests techniques:
 
-20
 21
 22
+23
 
 6
 
 Introduit par le ch. I de l’O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
-Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1 er fév. 2000 (RO 1999
+Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
-Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1 er fév. 2000 (RO 1999
+Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
 
 Recrutement des conscrits - O
@@ -490,14 +488,12 @@ Recrutement des conscrits - O
 a.
 
 le nom de famille, les prénoms, le numéro AVS, la profession exercée, la
-langue maternelle, les catégories de permis de conduire, la date de
-recrutement, l’arrondissement de recrutement, la fonction et l’appartenance à
+langue maternelle, les catégories de permis de conduire, la date de recrutement, l’arrondissement de recrutement, la fonction et l’appartenance à
 l’arme, au service auxiliaire ou au service;
 
 b.
 
-les données relatives aux souhaits organisationnels du conscrit comme
-remarque d’affectation.
+les données relatives aux souhaits organisationnels du conscrit comme remarque d’affectation.
 
 3 Les données ci-après sont remises au Groupe des affaires sanitaires de l’Etat-major
 
@@ -505,9 +501,8 @@ général pour qu’il les introduise dans le système «MEDISA» en vue de l’
 a.
 
 le nom de famille, les prénoms, le numéro AVS, la profession exercée, la
-langue maternelle, les catégories de permis de conduire, la date de
-recrutement, la zone de recrutement, l’arrondissement de recrutement, la
-fonction et l’appartenance à l’arme, au service auxiliaire ou au service;
+langue maternelle, les catégories de permis de conduire, la date de recrutement, la zone de recrutement, l’arrondissement de recrutement, la fonction et
+l’appartenance à l’arme, au service auxiliaire ou au service;
 
 b.
 
@@ -530,17 +525,16 @@ porter des charges et l’aptitude à soulever des charges.
 4 Les résultats des examens de sport des conscrits peuvent être communiqués aux
 
 médias locales.
-5
+5 Des données et des évaluations rendues anonymes peuvent être portées à la con-
 
-Des données et des évaluations rendues anonymes peuvent être portées à la
-connaissance d’autres services en vue de l’accomplissement de leurs tâches.
-Art. 14f23
+naissance d’autres services en vue de l’accomplissement de leurs tâches.
+Art. 14f24
 
 Raccordement avec PISA
 
 Les systèmes AUZO et PISA peuvent être reliés en vue d’un échange de données.
 Durée de conservation
-Art. 14g24
+Art. 14g25
 Les données figurant dans AUZO doivent être rendues anonymes ou détruites au
 plus tard trois ans après leur réception.
 Art. 15
@@ -550,12 +544,12 @@ Dispositions finales
 1 Le DDPS est chargé de l'exécution de la présente ordonnance.
 2 Sont abrogées:
 
-23
 24
+25
 
 Introduit par le ch. I de l’O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
-Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1 er fév. 2000 (RO 1999
+Introduit par le ch. I de l'O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000 (RO 1999
 2893).
 
 7
@@ -566,18 +560,18 @@ Obligations militaires
 
 a.
 
-l'ordonnance du 13 décembre 198225 concernant le recrutement des hommes
+l'ordonnance du 13 décembre 198226 concernant le recrutement des hommes
 astreints au service militaire;
 
 b.
 
-l'ordonnance du 5 mars 196226 concernant les zones et les arrondissements
+l'ordonnance du 5 mars 196227 concernant les zones et les arrondissements
 de recrutement.
 
-3 La présente ordonnance entre en vigueur le 1 er janvier 1995.
+3 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-25
 26
+27
 
 8
 
@@ -588,7 +582,7 @@ Non publiée au RO.
 
 Recrutement des conscrits - O
 
-Annexe27
+Annexe28
 (art. 14)
 
 Zones de recrutement et arrondissements de recrutement
@@ -675,112 +669,104 @@ Grisons
 
 8
 
-27
+28
 
 Nouvelle teneur selon le ch. II de l'O du 27 oct. 1999, en vigueur depuis le 1er fév. 2000
 (RO 1999 2893).
 
 9
 
-511.11
-
-Obligations militaires
-
-2. Arrondissements de recrutement
-Cantons
-
-Recrutement
-
-Comprenant les districts
-
-Infanterie cantonale
-
-De
-
-3
-
-canton
-
-1
-
-6
-
-partie francophone du canton
-
-3
-1
-
-10
 2
 
-bat fus 10, bat aérop 1
-bat car 13, bat fus 121
-bat fus mont 9, 11 et 12
-bat fus mont 202
-Geb Füs Bat 88 et 89
-bat car 1, bat fus 4 et 5
-bat fus 3 et 211
+2
 
-rgt inf 3
-rgt ter 14
-rgt inf mont 6
-Ter Rgt 10 / rgt ter 10
-Ter Rgt 10 / rgt ter 10
-rgt inf 2
-rgt ter 15
+2
 
-bat fus mont 6, 7 et 8
-bat fus 212
+2
 
-rgt inf mont 5
-rgt ter 15
+Fribourg
 
-bat fus mont 14, 15 et 16
-Füs Bat 101
-Geb Füs Bat 17
-bat fus méc 22 (en partie), bat fus 24
-bat fus 233
-bat car 2, bat fus 18, bat fus méc 19
-bat fus 225
+Jura
 
-rgt inf mont 7
-rgt ter 17 / Ter Rgt 17
-br fort 10
-rgt inf 9
-rgt ter 19
-rgt inf 8
-rgt ter 16
+Neuchâtel
 
-bat fus 21, bat fus méc 22 (en partie)
-bat fus 223
-Füs Bat 25, 26 et 27
-Füs Bat 168
+Berne
 
-rgt inf 9
-Ter rgt 18 / rgt ter 18
-Inf Rgt 13
-Ter Rgt 18 / rgt ter 18
+10
 
-Zones
+1
 
-Arrondissements
+9a
 
-Genève
+8
+
+9b
+
+7a
+7b
+
+5
+
+2
+
+10
+
+3
+
+Vaud
+
+6
 
 1
 
 Valais
 
-Vaud
+3
 
-Fribourg
+1
 
-2
+Arrondissements
 
-7a
-7b
+Recrutement
 
-partie germanophone du canton
+Zones
+
+Genève
+
+Cantons
+
+bat fus méc 22 (en partie), bat fus 24
+bat fus 233
+bat car 2, bat fus 18, bat fus méc 19
+bat fus 225
+
+bat fus mont 14, 15 et 16
+Füs Bat 101
+Geb Füs Bat 17
+
+bat fus mont 6, 7 et 8
+bat fus 212
+
+bat car 1, bat fus 4 et 5
+bat fus 3 et 211
+
+Geb Füs Bat 88 et 89
+
+bat fus 10, bat aérop 1
+bat car 13, bat fus 121
+bat fus mont 9, 11 et 12
+bat fus mont 202
+
+Infanterie cantonale
+
+Bienne/Biel (partie francophone), Courtelary, bat fus 21, bat fus méc 22 (en partie)
+La Neuveville, Moutier
+bat fus 223
+
+canton
+
+canton
+
 Aubonne, Avenches, Cossonay, Echallens,
 Grandson, Lausanne-Ville (en partie),
 La Vallée, Morges, Nyon, Orbe,
@@ -791,67 +777,120 @@ Vevey
 partie francophone du canton
 partie germanophone du canton
 
-Jura
+partie germanophone du canton
 
-2
-
-9b
+partie francophone du canton
 
 canton
-
-Neuchâtel
-
-2
-
-8
-
-canton
-
-Berne
-
-2
-
-9a
-
-Bienne/Biel (partie francophone), Courtelary,
-La Neuveville, Moutier
-Aarberg, Bienne/Biel (sans la partie
-francophone), Büren, Erlach, Laupen, Nidau
-
-5
-
-13
-
-10
-
-511.11
-
-Recrutement des conscrits - O
-
-Cantons
-
-Recrutement
 
 Comprenant les districts
 
-Infanterie cantonale
+2. Arrondissements de recrutement
+
+Obligations militaires
+
+rgt inf 9
+Ter rgt 18 / rgt ter 18
+
+rgt inf mont 7
+rgt ter 17 / Ter Rgt
+17
+br fort 10
+rgt inf 9
+rgt ter 19
+rgt inf 8
+rgt ter 16
+
+rgt inf mont 5
+rgt ter 15
+
+rgt inf 3
+rgt ter 14
+rgt inf mont 6
+Ter Rgt 10 / rgt ter
+10
+Ter Rgt 10 / rgt ter
+10
+rgt inf 2
+rgt ter 15
 
 De
 
-14
+511.11
 
-Bern, Fraubrunnen
+4
+
+4
+
+Bâle-Campagne
+
+Bâle-Ville
+
+Aarwangen, Burgdorf, Wangen a.A.,
+Trachselwald
+
+Frutigen, Interlaken, Niedersimmental,
+Obersimmental, Oberhasli, Saanen, Thun
+
+16
+
+17
+
+22
+
+21
+
+11
+
+canton
+
+canton
+
+canton
+
+canton
+
+Konolfingen, Schwarzenburg, Seftigen,
+Signau
 
 15
 
-Füs Ber Bat 28, Füs Bat 29 et 30
-Füs Bat 195
-Füs Bat 31 et 33, Mech Füs Bat 32
-Füs Bat 152 (en partie)
-Füs Bat 37, 38 et 39 *
-Füs Bat 152 (en partie)
-Geb Füs Bat 34, 35 et 36
-Geb S Bat 3
+23
+
+Bern, Fraubrunnen
+
+14
+
+Aarberg, Bienne/Biel (sans la partie francophone), Büren, Erlach, Laupen, Nidau
+
+Comprenant les districts
+
+dès le 1.1.2001: Füs Bat 37 et 38, Mech Füs Bat 39
+
+4
+
+Soleure
+
+*
+
+4
+
+3
+
+13
+
+Arrondissements
+
+Recrutement
+
+Zones
+
+Argovie
+
+Cantons
+
+Recrutement des conscrits - O
+
 Füs Bat 55 et 57, Mech Füs Bat 56
 Füs Bat 59 et 60
 S Bat 4, Füs Bat 46 et 102
@@ -861,20 +900,39 @@ S Bat 5, Füs Bat 52 et 53
 Füs Bat 23
 Füs Bat 97, Mech Füs Bat 54
 Füs Bat 99
-Füs Bat 61
-Füs Bat 264
-Flhf Bat 41 (en partie)
-Füs Bat 98 (en partie)
-Geb S Bat 6
 
+Geb Füs Bat 34, 35 et 36
+Geb S Bat 3
+
+Füs Bat 37, 38 et 39*
+Füs Bat 152 (en partie)
+
+Füs Bat 31 et 33, Mech Füs Bat 32
+Füs Bat 152 (en partie)
+
+Füs Ber Bat 28, Füs Bat 29 et 30
+Füs Bat 195
+
+Füs Bat 25, 26 et 27
+Füs Bat 168
+
+Infanterie cantonale
+
+Inf Rgt 13
+Ter Rgt 18 / rgt ter
+18
 Inf Rgt 14
-Ter Rgt 18 / rgt ter 18
+Ter Rgt 18 / rgt ter
+18
 Inf Rgt 15
-Ter Rgt 18 / rgt ter 18
+Ter Rgt 18 / rgt ter
+18
 Inf Rgt 16
-Ter Rgt 18 / rgt ter 18
+Ter Rgt 18 / rgt ter
+18
 Geb Inf Rgt 17
-Ter Rgt 18 / rgt ter 18
+Ter Rgt 18 / rgt ter
+18
 Inf Rgt 23
 Ter Rgt 23
 Inf Rgt 24
@@ -884,98 +942,84 @@ Inf Rgt 21
 Ter Rgt 21
 Inf Rgt 22
 Stadtkdo 211
-Inf Rgt 34
-Ter Rgt 42
-Flhf Rgt 4
-Ter Rgt 41
-Geb Inf Rgt 37
 
-Zones
-
-Arrondissements
-
-3
-
-Argovie
-
-4
-
-23
-
-Konolfingen, Schwarzenburg, Seftigen,
-Signau
-Aarwangen, Burgdorf, Wangen a.A.,
-Trachselwald
-Frutigen, Interlaken, Niedersimmental,
-Obersimmental, Oberhasli, Saanen, Thun
-canton
-
-Soleure
-
-4
-
-11
-
-canton
-
-Bâle-Campagne
-
-4
-
-21
-
-canton
-
-Bâle-Ville
-
-4
-
-22
-
-canton
-
-Schaffhouse
-
-5
-
-34c
-
-canton
-
-Zurich
-
-5
-
-4
-
-Zürich
-
-16
-17
-
-*
-
-dès le 1.1.2001: Füs Bat 37 et 38, Mech Füs Bat 39
+De
 
 11
 
 511.11
 
-Obligations militaires
+5
 
-Cantons
+6
 
-Recrutement
-Zones
+6
 
-Comprenant les districts
+Zurich
 
-Infanterie cantonale
+Appenzell Rh. Ext.
 
-De
+Appenzell Rh. Int.
+
+12
+
+5
+
+Bülach, Dielsdorf
+
+Affoltern, Horgen, Dietikon
+
+Hinwil, Uster, Pfäffikon
+
+Meilen
+
+26b
+
+27
+
+28a
+
+28b
+
+34b
+
+canton
+
+canton
 
 Winterthur, Andelfingen
 
+26a
+
+34a
+
+Zürich
+
+canton
+
+Comprenant les districts
+
+4
+
+34c
+
+Arrondissements
+
+Recrutement
+
+Zones
+
+Schaffhouse
+
+Cantons
+
+Obligations militaires
+
+Füs Bat 61
+Füs Bat 264
+Flhf Bat 41 (en partie)
+Füs Bat 98 (en partie)
+Geb S Bat 6
 Füs Bat 63 et 107 (chacun en partie),
 Mech Füs Bat 65 (en partie)
 Füs Bat 62
@@ -1000,63 +1044,18 @@ Füs Bat 83
 Füs Bat 84 (en partie)
 Füs Bat 84 (en partie)
 
-Inf Rgt 26
-
-Geb Füs Bat 85
-Geb Füs Bat 192
-
-Geb Inf Rgt 12
-Ter Rgt 94
-
-Arrondissements
-
-26a
-
-26b
-
-Bülach, Dielsdorf
-
-27
-
-Affoltern, Horgen, Dietikon
-
-28a
-
-Hinwil, Uster, Pfäffikon
-
-28b
-
-Meilen
-
-Appenzell Rh. Ext.
-
-6
-
-34a
-
-canton
-
-Appenzell Rh. Int.
-
-6
-
-34b
-
-canton
-
-Glaris
-
-6
-
-12
-
-canton
-
-12
+Infanterie cantonale
 
 Ter Rgt 41
-Geb Inf Rgt 37
-Inf Rgt 26
+Fest Br 13
+Inf Rgt 34
+Ter Rgt 45
+Ter Rgt 45
+
+Ter Rgt 41
+Fest Br 13
+Inf Rgt 28
+
 Flhf Rgt 4
 Ter Rgt 41
 Geb Inf Rgt 37
@@ -1064,69 +1063,112 @@ Inf Rgt 27
 Ter Rgt 41
 Geb Inf Rgt 37
 Inf Rgt 28
+
 Ter Rgt 41
-Fest Br 13
-Inf Rgt 28
-Ter Rgt 41
-Fest Br 13
+Geb Inf Rgt 37
+Inf Rgt 26
+
 Inf Rgt 34
-Ter Rgt 45
-Ter Rgt 45
-
-511.11
-
-Recrutement des conscrits - O
-
-Cantons
-
-Grisons
-
-Saint-Gall
-
-Recrutement
-
-Comprenant les districts
-
-Infanterie cantonale
+Ter Rgt 42
+Flhf Rgt 4
+Ter Rgt 41
+Geb Inf Rgt 37
+Inf Rgt 26
 
 De
 
-36a
+511.11
 
-canton (sans les districts italophones)
+7
 
-8
+Lucerne
 
-36i
+19b
 
-Bernina, Moesa
+19a
 
-6
+31
+
+35
 
 33
 
+dès le 1.1.2002: Mech Füs Bat 78
+dès le 1.1.2001: Mech Füs Bat 42
+
+6
+
+Thurgovie
+
+*
+**
+
+6
+
+36i
+
+8
+
+Saint-Gall
+
+36a
+
+6
+
+Grisons
+
+12
+
+6
+
+Arrondissements
+
+Recrutement
+
+Zones
+
+Glaris
+
+Cantons
+
+Recrutement des conscrits - O
+
+Infanterie cantonale
+
+Geb Füs Bat 85
+Geb Füs Bat 192
+canton (sans les districts italophones)
 Geb Füs Bat 91, 92 et 93 (en partie)
 Geb Füs Bat 111 et 114
 Geb Füs Bat 148 (en partie) et 236
+Bernina, Moesa
 Geb Füs Bat 93 (en partie)
 Geb Füs Bat 148 (en partie)
-Füs Bat 80, 81 et 82
-Füs Bat 79
+Alt-Toggenburg, Gossau, Ober-Rheintal, Ror- Füs Bat 80, 81 et 82
+schach, Saint-Gall, Unter-Toggenburg, Unter- Füs Bat 79
+Rheintal, Wil
 Füs Bat 78*
-Geb S Bat 8, Geb Füs Bat 77 et 112
+Gaster, Neu-Toggenburg, Ober-Toggenburg, Geb S Bat 8, Geb Füs Bat 77 et 112
+Sargans, See, Werdenberg
 Füs Bat 134
+canton
 S Bat 7, Füs Bat 74, Mech Füs Bat 73
 Füs Bat 75
-Füs Bat 41 et Füs Bat 42 ** (chacun en partie)
+Entlebuch
+Füs Bat 41 et Füs Bat 42** (chacun en partie)
 Füs Bat 45 (en partie)
 Geb Füs Bat 193 (en partie)
+Willisau
 Füs Bat 42** (en partie)
 Füs Bat 104 (en partie)
 Geb Füs Bat 193 (en partie)
-Füs Bat 42** et 43 (chacun en partie)
-Füs Bat 104 (en partie)
-Geb Füs Bat 193 (en partie)
 
+canton
+
+Comprenant les districts
+
+Geb Inf Rgt 12
+Ter Rgt 94
 Geb Inf Rgt 36
 Geb Inf Rgt 12
 Ter Rgt 12
@@ -1145,75 +1187,84 @@ Fest Br 23
 Inf Rgt 19
 Ter Rgt 20
 Fest Br 23
-Inf Rgt 19
-Ter Rgt 20
-Fest Br 23
 
-Zones
-
-Arrondissements
-
-6
-
-Thurgovie
-
-6
-
-31
-
-Alt-Toggenburg, Gossau, Ober-Rheintal,
-Rorschach, Saint-Gall, Unter-Toggenburg,
-Unter-Rheintal, Wil
-Gaster, Neu-Toggenburg, Ober-Toggenburg,
-Sargans, See, Werdenberg
-canton
-
-Lucerne
-
-7
-
-19a
-
-Entlebuch
-
-19b
-
-Willisau
-
-19c
-
-Sursee
-
-35
-
-*
-**
-
-dès le 1.1.2002: Mech Füs Bat 78
-dès le 1.1.2001: Mech Füs Bat 42
+De
 
 13
 
 511.11
 
-Obligations militaires
+7
 
-Cantons
+7
 
-Recrutement
-Zones
+7
 
-Comprenant les districts
+8
 
-Infanterie cantonale
+Schwyz
 
-De
+Uri
+
+Zoug
+
+Tessin
+
+14
+
+30
+
+29b
+
+18a
+
+29a
+
+18b
+
+18c
+
+dès le 1.1.2001: Mech Füs Bat 42
+
+7
+
+Obwald
+
+*
+
+7
 
 20
 
+Arrondissements
+
+Recrutement
+
+Zones
+
+Nidwald
+
+Cantons
+
+Obligations militaires
+
+canton
+
+canton
+
+canton
+
+canton
+
+canton
+
+canton
+
 Hochdorf, Lucerne
 
-Füs Bat 41 et Füs Bat 42 * (chacun en partie)
+Comprenant les districts
+
+Füs Bat 41 et Füs Bat 42* (chacun en partie)
 Füs Bat 44
 Füs Bat 45 et 104 (en partie)
 Geb Füs Bat 193 (en partie)
@@ -1225,6 +1276,13 @@ Geb Füs Bat 72 et 86
 Geb Füs Bat 188
 Geb Füs Bat 87
 Geb Füs Bat 191
+Geb Füs Bat 48
+Geb Füs Bat 149
+bat fuc mont 94, 95 e 96
+bat car mont 9
+bat fuc mont 293, 294 e 296
+
+Infanterie cantonale
 
 Inf Rgt 19
 Inf Rgt 22
@@ -1238,71 +1296,12 @@ Geb Inf Rgt 29
 Ter Rgt 93
 Geb Inf Rgt 18
 Ter Rgt 95
-
-Geb Füs Bat 48
-Geb Füs Bat 149
-bat fuc mont 94, 95 e 96
-bat car mont 9
-bat fuc mont 293, 294 e 296
-
 Geb Inf Rgt 29
 Ter Rgt 92
 rgt fant mont 30
 Fest Br 23
 rgt ter 96
 
-Arrondissements
+De
 
-Nidwald
-
-7
-
-18c
-
-canton
-
-Obwald
-
-7
-
-18b
-
-canton
-
-Schwyz
-
-7
-
-29a
-
-canton
-
-Uri
-
-7
-
-18a
-
-canton
-
-Zoug
-
-7
-
-29b
-
-canton
-
-Tessin
-
-8
-
-30
-
-canton
-
-*
-
-14
-
-dès le 1.1.2001: Mech Füs Bat 42
+511.11
