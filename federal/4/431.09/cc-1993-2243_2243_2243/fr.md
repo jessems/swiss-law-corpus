@@ -4,22 +4,21 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2243_2243_2243"
 title: "Ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services statistiques des unités administratives fédérales"
 lang: "fr"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2243_2243_2243/20000201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2243_2243_2243-20000201-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2243_2243_2243/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2243_2243_2243-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-sur les émoluments pour les prestations
-de services statistiques des unités administratives
-fédérales
+sur les émoluments pour les prestations de services
+statistiques des unités administratives fédérales
 
 431.09
 
-du 30 juin 1993 (Etat le 21 mars 2000)
+du 30 juin 1993 (Etat le 27 juin 2000)
 
 Le Conseil fédéral suisse,
-vu l’article 21 de la loi du 9 octobre 19921 sur la statistique fédérale (loi),
+vu l'art. 21 de la loi du 9 octobre 1992 sur la statistique fédérale1 (loi),
 arrête:
 
 Section 1: Dispositions générales
@@ -29,8 +28,7 @@ Champ d’application
 
 1 La présente ordonnance et les annexes 1 et 2 régissent les émoluments de l'Office
 
-fédéral de la statistique et des autres unités administratives fédérales (unités administratives) soumises à la loi en vertu de l'article 2, 1er alinéa, pour des prestations de
-services de nature statistique telles que:
+fédéral de la statistique et des autres unités administratives fédérales (unités administratives) soumises à la loi en vertu de l'art. 2, al, 1, pour des prestations de services de nature statistique telles que:
 a.
 
 la fourniture au public de données statistiques;
@@ -47,41 +45,43 @@ d.
 
 les autorisations.
 
-2 La communication de données personnelles au sens de l'article 19, 2e alinéa, de la
+2 La communication de données personnelles au sens de l’art. 19, al. 2, de la loi ainsi
 
-loi et de données du Registre des entreprises et des établissements de l'Office fédéral
-de la statistique est régie par la présente ordonnance.
+que de données du Registre des entreprises et des établissements ou du Registre fédéral des bâtiments et des logements de l’Office fédéral de la statistique est régie par
+la présente ordonnance.2
 Art. 2
 
 Règlements spéciaux
 
 1 Les travaux de recherche, d'analyse et de consultation, de durée limitée, accomplis
 
-par les unités administratives en vertu de l'article 19, 3e alinéa, de la loi, ainsi que les
-tâches de formation font l'objet de contrats spéciaux.
+par les unités administratives en vertu de l'art. 19, al. 3, de la loi, ainsi que les tâches
+de formation font l'objet de contrats spéciaux.
 2 La rémunération des prestations fournies avec le concours d'organes extérieurs aux
 organismes de la Confédération est réglée à part.
 
-Art. 3
-
-Prestations de services
-
-Sont réputées prestations de services au sens de la présente ordonnance:
 RO 1993 2243
 1
 RS 431.01
+2
+Nouvelle teneur selon l’art. 18 de l’O du 31 mai 2000 sur le Registre fédéral des bâtiments
+et des logements, en vigueur depuis le 1er juillet 2000 (RS 431.841).
 
 1
 
 431.09
 
+Art. 3
+
 Statistique
 
+Prestations de services
+
+Sont réputées prestations de services au sens de la présente ordonnance:
 a.
 
-la fourniture au public de bases et de résultats statistiques, sur papier
-(publications, cartes, etc.) ou sous forme de microfiches, sur support
-informatique, par téléphone ou en ligne;
+la fourniture au public de bases et de résultats statistiques, sur papier (publications, cartes, etc.) ou sous forme de microfiches, sur support informatique,
+par téléphone ou en ligne;
 
 b.
 
@@ -90,8 +90,7 @@ publics, du moins pas sous la forme requise;
 
 c.
 
-la réalisation d'exploitations spéciales,
-d'informations statistiques à la carte;
+la réalisation d'exploitations spéciales, c'est-à-dire l'élaboration d'informations statistiques à la carte;
 
 d.
 
@@ -99,15 +98,11 @@ l'autorisation d'utiliser des données à des fins commerciales.
 
 Art. 4
 
-c'est-à-dire
-
-l'élaboration
-
 Régime des émoluments
 
 1 Est tenu d'acquitter un émolument et des débours quiconque sollicite une presta-
 
-tion au sens de l'article 3.
+tion au sens de l'art. 3.
 2 Si l'émolument dû pour une prestation est à la charge de plusieurs personnes, cel-
 
 les-ci en répondent solidairement.
@@ -136,11 +131,10 @@ Facturation et devis
 1 Les émoluments et les débours sont facturés par les unités administratives qui ont
 
 fourni les prestations.
-2 Pour
+2 Pour les prestations qui coûteront selon toute probabilité plus de 500 francs (dé-
 
-les prestations qui coûteront selon toute probabilité plus de 500 francs
-(débours compris), les unités administratives informent au préalable les assujettis;
-dans ce cas, ceux-ci doivent demander les prestations par écrit.
+bours compris), les unités administratives informent au préalable les assujettis; dans
+ce cas, ceux-ci doivent demander les prestations par écrit.
 Art. 9
 
 Avance
@@ -198,7 +192,7 @@ Fourniture de données statistiques
 
 1 Les unités administratives fixent les prix de vente des publications et des microfi-
 
-ches selon l'ordonnance du 21 décembre 19942 sur les émoluments de l'OCFIM.3
+ches selon l'ordonnance du 21 décembre 19943 sur les émoluments de l'OCFIM.4
 2 Les émoluments des cartes et des graphiques sont fixés conformément à l'annexe 1.
 3 L'émolument
 
@@ -215,8 +209,8 @@ Audiotex, etc.) peuvent être installés sur des numéros spéciaux; le prix de 
 
 a.
 
-2
 3
+4
 
 en ce qui concerne les banques de données et les boîtes aux lettres électroniques proposées par les unités administratives, l'émolument se compose en
 général d'une taxe de base et du prix des prestations fournies (annexe 1);
@@ -233,8 +227,8 @@ b.
 Statistique
 
 les données fournies en ligne au moyen de systèmes qui ne dépendent pas
-des unités administratives font l'objet d'un règlement à part, en vertu de
-l'article 2, 2e alinéa.
+des unités administratives font l'objet d'un règlement à part, en vertu de l'art.
+2, al. 2.
 
 Art. 14
 
@@ -251,7 +245,7 @@ Utilisation soumise ou non à autorisation
 ou élaborés à partir de données de la statistique fédérale sont autorisées et gratuites
 si la source est mentionnée. Peuvent faire exception à cette règle les résultats dont la
 communication est régie par des conditions restrictives, les ouvrages protégés par un
-droit d'auteur et l'utilisation à des fins commerciales au sens du 2e alinéa.
+droit d'auteur et l'utilisation à des fins commerciales au sens de l'al. 2.
 2 L'utilisation à des fins commerciales de résultats statistiques élaborés par les unités
 
 administratives est soumise à une autorisation délivrée par lesdites unités. Des indemnités spéciales sont fixées par contrat; il est possible de prévoir notamment une
@@ -274,8 +268,7 @@ Exemption des émoluments
 Sont gratuites:
 a.
 
-la consultation de la documentation auprès des services compétents des
-unités administratives;
+la consultation de la documentation auprès des services compétents des unités administratives;
 
 b.
 
@@ -301,10 +294,9 @@ des unités administratives fédérales
 2 Des rabais quantitatifs et des remises aux revendeurs sont accordés lors de la four-
 
 niture de données (sous forme de publications, de microfiches ou sur support informatique), conformément à l'annexe 2.
-3 Lors de la communication de résultats au sens de l'article 3, lettre b, le temps de
-travail n'est facturé qu'à partir du minimum indiqué dans l'annexe 1 de la présente
-ordonnance.
+3 Lors de la communication de résultats au sens de l'art. 3, let. b, le temps de travail
 
+n'est facturé qu'à partir du minimum indiqué dans l'annexe 1 de la présente ordonnance.
 Art. 19
 
 Bénéficiaires
@@ -340,14 +332,14 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L'ordonnance du 17 mars 19864 sur les émoluments de l'Office fédéral de la statistique est abrogée.
+L'ordonnance du 17 mars 19865 sur les émoluments de l'Office fédéral de la statistique est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
-4
+5
 
 [RO 1986 565]
 
@@ -357,7 +349,7 @@ La présente ordonnance entre en vigueur le 1er août 1993.
 
 Statistique
 
-Annexe 15
+Annexe 16
 (art. 1, al. 1, 5, 13, al. 2 et 5, let. a, 14, 17, let. b, et 18, al. 3)
 
 Barème des émoluments et des débours
@@ -400,7 +392,7 @@ A3
 20
 21
 
-5
+6
 
 6
 
@@ -496,12 +488,6 @@ protection à fixer avec
 l’OFCL (OCFIM)
 jusqu’à 50 %
 
-7
-
-431.09
-
-Statistique
-
 Débours
 Position
 
@@ -539,20 +525,6 @@ sur support informatique
 82
 90
 
-Taxes de livraisons spéciales (Suisse)
-
-91
-
-Frais de port et de transmission
-(étranger)
-
-92
-93
-
-Frais de rappel lors de prêts
-
-8
-
 A4
 A3
 A4
@@ -563,8 +535,7 @@ A4
 A3
 >A3
 
-premier rappel
-2e rappel et suivants
+Taxes de livraisons spéciales (Suisse)
 
 Fr. –.50
 Fr. 1.—
@@ -587,6 +558,28 @@ par adresse
 Prix de La
 Poste Suisse ou
 du messager
+
+7
+
+431.09
+
+Statistique
+
+91
+
+Frais de port et de transmission
+(étranger)
+
+92
+93
+
+Frais de rappel lors de prêts
+
+8
+
+premier rappel
+2e rappel et suivants
+
 Prix de La
 Poste Suisse,
 du fournisseur
@@ -601,7 +594,7 @@ Fr. 20.—
 Emoluments pour les prestations de services statistiques
 des unités administratives fédérales
 
-Annexe 26
+Annexe 27
 
 Réduction et exemption des émoluments
 1. Prestations à prix réduit
@@ -612,7 +605,7 @@ Position
 102
 *)
 
-6
+7
 
 Réductions sur positions
 (voir annexe 1)
