@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Verfassung des Kantons Solothurn, vom 8. Juni 1986"
 lang: "de"
-version: "2002-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20020923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20020923-de-pdf-a.pdf"
+version: "2003-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20030312/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20030312-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Solothurn
 
 131.221
 
-vom 8. Juni 19861 (Stand am 22. Oktober 2002)
+vom 8. Juni 19861 (Stand am 1. April 2003)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -690,7 +690,7 @@ Dorneck-Thierstein.
 2 Die Amtei-Einteilung bildet die Grundlage für die Dezentralisierung von Verwal-
 
 tung und Rechtsprechung.
-3 Die Bezirke sind die Wahlkreise für kantonale Wahlen.
+3 Die Amteien sind die Wahlkreise für die Kantonsratswahlen.11
 
 Art. 44
 
@@ -732,7 +732,19 @@ gestattet.
 3 Die Bürger- und Kirchgemeinden können Steuern auf dem Einkommen und Ver-
 
 mögen der natürlichen Personen sowie Personalsteuern erheben.
+
+11
+
+Angenommen in der Volksabstimmung vom 3. März 2002. Gewährleistungsbeschluss
+vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002 6686).
+
+11
+
+131.221
+
 Art. 47
+
+Kantonsverfassungen
 
 Bestandes-, Gebiets- und Grenzänderungen
 
@@ -741,11 +753,6 @@ Bestandes-, Gebiets- und Grenzänderungen
 Vereinigung oder Auflösung und die Änderung im Bestand und
 Gebiet der Einwohner-, Bürger- und Kirchgemeinden bedürfen der Zustimmung der
 beteiligten Gemeinden und des Kantonsrates.
-11
-
-131.221
-
-Kantonsverfassungen
 
 2 Grenzänderungen,
 
@@ -810,7 +817,7 @@ die Erteilung des Gemeindebürgerrechts;
 
 b.
 
-...11
+...12
 
 c.
 
@@ -864,7 +871,7 @@ schriftliche Mitteilung an den Kirchgemeinderat erklärt werden.
 
 gewähren.
 
-11
+12
 
 Aufgehoben in der Volksabstimmung vom 29. Jan. 1995. Gewährleistungsbeschluss vom
 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
@@ -944,7 +951,7 @@ Amtsperiode
 beträgt vier Jahre.
 2 Alle Wahlen erfolgen für eine Amtsperiode oder den Rest der Amtsperiode.
 
-Art. 6212
+Art. 6213
 
 Amtsgelöbnis
 
@@ -986,12 +993,16 @@ Art. 66
 Stellung
 
 Der Kantonsrat ist die gesetzgebende und oberste aufsichtführende Behörde des
-Kantons. Er zählt 144 Mitglieder.
+Kantons. Er zählt 100 Mitglieder.14
 
-12
+13
+14
 
 Angenommen in der Volksabstimmung vom 4. März 2001. Gewährleistungsbeschluss
 vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 4 4879).
+Zweiter Satz angenommen in der Volksabstimmung vom 3. März 2002.
+Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002
+6686).
 
 15
 
@@ -1004,11 +1015,9 @@ Kantonsverfassungen
 Wahl und Sitzverteilung
 
 1 Der Kantonsrat wird nach Proporz gewählt.
-2 Den Wahlkreisen wird vorab je ein Sitz zugeteilt. Die Verteilung der übrigen Sitze
+2 Die Zuteilung der Sitze an die Wahlkreise erfolgt durch Beschluss des Kantonsrates aufgrund der letzten per Stichtag nachgeführten kantonalen Bevölkerungsstatistik. Massgebend ist das Verhältnis der Einwohnerzahl der Wahlkreise zu derjenigen
+des Kantons.15
 
-erfolgt durch Beschluss des Kantonsrates aufgrund der letzten abgeschlossenen
-Nachführung der kantonalen Bevölkerungsstatistik. Massgebend ist das Verhältnis
-der Einwohnerzahl der Wahlkreise zu derjenigen des Kantons.
 Art. 68
 
 Unabhängigkeit
@@ -1053,6 +1062,18 @@ des Gesetzes. Er kann an der Vorbereitung der Gesetzgebung mitwirken.
 
 gesetzen und Bundesbeschlüssen in Form der Verordnung. Er kann diese Befugnis
 im Einzelfall dem Regierungsrat übertragen.
+
+15
+
+16
+
+Angenommen in der Volksabstimmung vom 3. März 2002. Gewährleistungsbeschluss
+vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002 6686).
+
+131.221
+
+Solothurn
+
 Art. 72
 
 Staatsverträge und Konkordate
@@ -1064,13 +1085,6 @@ Abschluss ermächtigt ist.
 2 Der Kantonsrat kann an der Vorbereitung wichtiger Staatsverträge und Konkor-
 
 date, die seiner Genehmigung unterliegen, teilnehmen.
-
-16
-
-131.221
-
-Solothurn
-
 Art. 73
 
 Planung
@@ -1143,11 +1157,15 @@ Weitere Befugnisse
 
 1 Der Kantonsrat
 
-13
-
 a.
 
 übt die Oberaufsicht aus über alle Behörden und Organe, die kantonale Aufgaben wahrnehmen;
+
+17
+
+131.221
+
+Kantonsverfassungen
 
 b.
 
@@ -1155,20 +1173,11 @@ kann den Departementen ständige beratende Fachkommissionen beigeben;
 
 c.
 
-...13
+...16
 
 d.
 
 übt das Recht der Amnestie und, soweit es durch Gesetz nicht dem Regierungsrat übertragen ist, der Begnadigung aus;
-
-Aufgehoben in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
-9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
-
-17
-
-131.221
-
-Kantonsverfassungen
 
 e.
 
@@ -1180,7 +1189,7 @@ entscheidet über Kompetenzkonflikte, soweit nicht ein Gericht zuständig ist;
 
 g.
 
-übt die den Kantonen in der Bundesverfassung14 eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 BV);
+übt die den Kantonen in der Bundesverfassung17 eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 BV);
 
 h.
 
@@ -1221,16 +1230,13 @@ Rechtsetzung
 1 Der Regierungsrat leitet das Vorverfahren der Verfassungs- und Gesetzgebung. Der
 
 Kantonsrat kann in einzelnen Fällen Ausnahmen vorsehen.
-2 Der Regierungsrat erlässt Verordnungen auf der Grundlage und im Rahmen der
-Gesetze, Staatsverträge und Konkordate.
-3 25 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat beschlos-
-
-sene Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage
-
-14
+16
+17
 
 18
 
+Aufgehoben in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
+9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
 [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
 heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
 (SR 101).
@@ -1239,6 +1245,11 @@ heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 199
 
 Solothurn
 
+2 Der Regierungsrat erlässt Verordnungen auf der Grundlage und im Rahmen der
+Gesetze, Staatsverträge und Konkordate.
+3 25 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat beschlos-
+
+sene Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage
 an den Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.
 4 Der Regierungsrat kann überdies Verordnungen erlassen, um eingetretenen oder
 
@@ -1294,15 +1305,9 @@ e.
 
 nimmt Wahlen vor, soweit diese nicht anderen Organen übertragen sind;
 
-f.15
+f.18 verleiht das Kantonsbürgerrecht.
 
-verleiht das Kantonsbürgerrecht.
-
-2 Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt wer-
-
-den.
-
-15
+18
 
 Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
@@ -1311,9 +1316,12 @@ Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vo
 
 131.221
 
-Art. 83
-
 Kantonsverfassungen
+
+2 Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt wer-
+
+den.
+Art. 83
 
 Staatskanzlei
 
@@ -1364,10 +1372,10 @@ a.
 
 die Grundlage der Organisation des Regierungsrates und der Departemente;
 
-b.16 die Grundzüge des Dienstrechts;
+b.19 die Grundzüge des Dienstrechts;
 c.
 
-16
+19
 
 20
 
@@ -1885,14 +1893,14 @@ Privatrechte bleiben vorbehalten.
 2 Die Regalien geben dem Kanton das ausschliessliche Recht zur wirtschaftlichen
 
 Betätigung und Nutzung. Er kann diese Rechte selber ausüben oder auf Dritte übertragen.
-Art. 12717
+Art. 12720
 Art. 128
 
 Wirtschaftspolizeiliche Vorschriften
 
 Kanton und Einwohnergemeinden können für eine geordnete Ausübung von wirtschaftlichen Tätigkeiten Vorschriften erlassen.
 
-17
+20
 
 Aufgehoben in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
@@ -2024,11 +2032,11 @@ Grundsätze der Steuererhebung
 1 Alle Steuerpflichtigen sollen im Verhältnis ihrer Mittel an die Ausgaben des Kan-
 
 tons beitragen. Ausserordentliche und nicht periodische Einkünfte können getrennt
-vom übrigen Einkommen besteuert werden.18 Der Leistungswille des einzelnen und
+vom übrigen Einkommen besteuert werden.21 Der Leistungswille des einzelnen und
 die wirtschaftliche Leistungsfähigkeit müssen erhalten bleiben.
 2 Die Steuern der natürlichen Personen sind so zu bemessen, dass durch die Ehe-
 
-schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.19
+schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.22
 3 Bei der Besteuerung von Einkommen und Vermögen sind die Grundsätze einer
 angemessenen Progression anzuwenden. Diese Grundsätze können auch auf andere
 Steuern angewendet werden. Die kalte Progression ist periodisch auszugleichen.
@@ -2066,8 +2074,8 @@ In Zeiten der Not kann zur Erfüllung ausserordentlicher Staatsaufgaben von den
 ordentlichen Grundsätzen der Steuererhebung abgewichen werden, jedoch nur
 befristet und auf dem Weg der Gesetzgebung.
 
-18
-19
+21
+22
 
 Fassung des zweiten Satzes angenommen in der Volksabstimmung vom 12. Juni 1994.
 Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 2 I 969).
@@ -2157,7 +2165,7 @@ Art. 141
 
 Aufhebung bisherigen Rechts
 
-1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188720 ist aufgehoben.
+1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188723 ist aufgehoben.
 
 Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur
 Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
@@ -2192,7 +2200,7 @@ Bestimmungen über die Volksrechte nach einer Verordnung des Kantonsrates.
 
 bis zum 30. Juni 1989 eingereicht werden.
 
-20
+23
 
 Amtliche Sammlung der Gesetze und Verordnungen des Kantons Solothurn [GS 60 47]
 
@@ -2240,7 +2248,7 @@ b.
 
 Ehegatten sowie Ehegatten von Geschwistern.
 
-Art. 14921
+Art. 14924
 
 Privatisierung der Kantonalbank
 
@@ -2251,7 +2259,7 @@ Solothurner Kantonalbank wird in eine privatrechtliche Aktiengesellschaft
 Der Regierungsrat trifft abschliessend alle dazu notwendigen Entscheide.
 2 Der Regierungsrat kann einzelne Entscheide unter Vorbehalt des Genehmigungsrechtes an den ausserordentlichen Bankrat der Solothurner Kantonalbank delegieren.
 
-21
+24
 
 32
 
