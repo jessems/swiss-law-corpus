@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/370"
 title: "Verordnung vom 11. August 1999 über die Schweizerische Asylrekurskommission (VOARK)"
 short: "VOARK"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/370/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-370-20000101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/370/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-370-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,20 +16,17 @@ Verordnung
 142.317
 
 (VOARK)
-vom 11. August 1999 (Stand am 15. Februar 2000)
+vom 11. August 1999 (Stand am 18. September 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 104 Absatz 1 des Asylgesetzes vom 26. Juni 1998 1 (Gesetz),
+gestützt auf Artikel 104 Absatz 1 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
 verordnet:
 
 1. Abschnitt: Zuständigkeit
 Art. 1
-1 Die
-
-Schweizerische Asylrekurskommission (Kommission) entscheidet endgültig
+1 Die Schweizerische Asylrekurskommission (Kommission) entscheidet endgültig
 über Beschwerden gegen Entscheide des Bundesamtes für Flüchtlinge (Bundesamt)
 gestützt auf die Artikel 105 Absätze 1 und 2 und 108 des Gesetzes.
-
 2 Wegweisung im Sinne von Artikel 105 Absatz 1 Buchstabe c des Gesetzes bedeu-
 
 tet Wegweisung oder deren Vollzug während und nach Abschluss eines Asylverfahrens.
@@ -46,7 +43,20 @@ Grundsatz
 
 Die Kommission ist eine richterliche Behörde, die bei ihren Entscheiden unabhängig
 und nur dem Gesetz unterworfen ist. Vorbehalten sind die Richtlinien und Weisungen nach Artikel 106 Absatz 2 des Gesetzes.
+
+AS 1999 2413
+1
+SR 142.31
+2
+SR 172.021
+
+1
+
+142.317
+
 Art. 3
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Zusammensetzung
 
@@ -55,19 +65,6 @@ Zusammensetzung
 a.
 
 der Präsidentin oder dem Präsidenten;
-
-AS 1999 2413
-SR 142.31
-SR 172.021
-
-1
-2
-
-1
-
-142.317
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 b.
 
@@ -91,12 +88,12 @@ Art. 4
 
 Wahl der Richterinnen und Richter
 
-1 Der Bundesrat wählt die Richter und, aus ihrer Mitte, den Präsidenten und den Vi-
+1 Der Bundesrat wählt die Richter und, aus ihrer Mitte, den Präsidenten und den
 
-zepräsidenten der Kommission sowie die Präsidenten und Vizepräsidenten der Kammern. Der Vizepräsident der Kommission ist gleichzeitig Kammerpräsident.3
-2 Der
+Vizepräsidenten der Kommission sowie die Präsidenten und Vizepräsidenten der
+Kammern. Der Vizepräsident der Kommission ist gleichzeitig Kammerpräsident.3
+2 Der Bundesrat sorgt für eine den Bedürfnissen der Kommission entsprechende
 
-Bundesrat sorgt für eine den Bedürfnissen der Kommission entsprechende
 sprachliche Zusammensetzung und eine angemessene Vertretung beider Geschlechter.
 Art. 5
 
@@ -117,24 +114,25 @@ vom Ämterverzeichnis und von der Rechtsform des Dienstverhältnisses.
 2 Die Richterinnen und Richter dürfen keine Nebenbeschäftigung ausüben, welche
 
 die Erfüllung der Amtspflichten, die Unabhängigkeit oder das Ansehen der Kommission beeinträchtigen könnte.
-Art. 7
-
-Verwandtschaft
-
-Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grade
-in der Seitenlinie, Ehegatten sowie Ehegatten von Geschwistern können der Kommission nicht gleichzeitig angehören.
 
 3
 
 2
 
-Aus Gründen der Verständlichkeit wird in diesem Absatz auf die sprachliche Gleichbehandlung verzichtet.
+Aus Gründen der Verständlichkeit wird in diesem Absatz auf die sprachliche
+Gleichbehandlung verzichtet.
 
 Schweizerische Asylrekurskommission
 
-Art. 8
+Art. 7
 
 142.317
+
+Verwandtschaft
+
+Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grade
+in der Seitenlinie, Ehegatten sowie Ehegatten von Geschwistern können der Kommission nicht gleichzeitig angehören.
+Art. 8
 
 Dienstverhältnis der Richterinnen und Richter
 
@@ -193,10 +191,15 @@ glieder anwesend ist. In den Fällen nach Absatz 2 Buchstabe a ist die Stimmenth
 
 Stimmengleichheit gibt die Stimme der Kommissionspräsidentin oder des
 Kommissionspräsidenten den Ausschlag.
-
 5 In geeigneten Fällen können Beschlüsse auf dem Zirkulationsweg gefasst werden.
 
+3
+
+142.317
+
 Art. 11
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Präsidentenkonferenz
 
@@ -205,16 +208,6 @@ Präsidentenkonferenz
 Präsidentenkonferenz besteht aus dem Kommissionspräsidenten und den
 Kammerpräsidenten. Letztere können sich durch den Kammervizepräsidenten oder
 einen anderen Richter vertreten lassen.4
-
-4
-
-Aus Gründen der Verständlichkeit wird in diesem Absatz auf die sprachliche Gleichbehandlung verzichtet.
-
-3
-
-142.317
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 2 Die Präsidentenkonferenz ist im Bereich der Rechtsprechung zuständig:
 
@@ -288,22 +281,24 @@ auf Grund eines begründeten Antrages der mit der Streitsache befassten Kammer.
 5 Die Präsidentenkonferenz ist beschlussfähig, wenn mehr als die Hälfte ihrer Mit-
 
 glieder anwesend ist. Sie beschliesst mit dem einfachen Mehr der Stimmen; in den
-Fällen von Absatz 2 Buchstaben a–d ist Stimmenthaltung ausgeschlossen. Bei
-Stimmengleichheit gibt die Stimme der Kommissionspräsidentin oder des Kommissionspräsidenten den Ausschlag.
-6 Die Präsidentenkonferenz unterbreitet der Gesamtkommission Vorentscheide über
-
-Geschäfte nach Absatz 2 Buchstaben b und d zur Zustimmung. Bei ablehnenden
-
+4
 5
 
 4
 
+Aus Gründen der Verständlichkeit wird in diesem Absatz auf die sprachliche
+Gleichbehandlung verzichtet.
 SR 172.221.10
 
 Schweizerische Asylrekurskommission
 
 142.317
 
+Fällen von Absatz 2 Buchstaben a–d ist Stimmenthaltung ausgeschlossen. Bei
+Stimmengleichheit gibt die Stimme der Kommissionspräsidentin oder des Kommissionspräsidenten den Ausschlag.
+6 Die Präsidentenkonferenz unterbreitet der Gesamtkommission Vorentscheide über
+
+Geschäfte nach Absatz 2 Buchstaben b und d zur Zustimmung. Bei ablehnenden
 Entscheiden nach Absatz 2 Buchstaben a und c ist sie dazu nur verpflichtet, wenn
 ein Drittel der Mitglieder der Kommission dies verlangt.
 Art. 12
@@ -323,11 +318,8 @@ b.
 
 über dessen Dienstverhältnis Verfügungen zu erlassen;
 
-c.
-
-das Sekretariatspersonal zu ermächtigen, Nebenbeschäftigungen oder öffentliche Ämter auszuüben (Art. 14 und 15 des Beamtengesetzes vom 30.
-Juni 1927 6);
-
+c.6 das Sekretariatspersonal nach Artikel 23 des Bundespersonalgesetzes vom
+24. März 20007 (BPG) zu ermächtigen, Nebenbeschäftigungen oder öffentliche Ämter auszuüben;
 d.
 
 erforderliche organisatorische Massnahmen zur Koordinierung der Rechtsprechung zu bestimmen.
@@ -335,9 +327,8 @@ erforderliche organisatorische Massnahmen zur Koordinierung der Rechtsprechung z
 3 Sie oder er führt den Vorsitz in der Gesamtkommission und der Präsidentenkonfe-
 
 renz.
-4 Sie oder er nimmt regelmässig an Verfahren teil, und zwar sowohl bei der Instruk-
+4 Sie oder er nimmt regelmässig an Verfahren teil, und zwar sowohl bei der Instruktion als auch bei der Entscheidfindung.
 
-tion als auch bei der Entscheidfindung.
 Art. 13
 
 Sekretariat
@@ -355,29 +346,22 @@ Sekretärinnen und Sekretäre zur Mitarbeit bei der Instruktion heranziehen.
 4 Das Personal des Sekretariats darf nicht gleichzeitig einer Verwaltungseinheit des
 
 Bundes, die im Geschäftsbereich der Kommission tätig ist, angehören. Artikel 6 Absatz 2 gilt sinngemäss.
-Art. 14
-
-Beschwerdeausschuss
-
-1 Der Beschwerdeausschuss besteht aus drei von der Gesamtkommission auf eine
-
-Amtsperiode gewählten ordentlichen Richterinnen und Richtern sowie drei Ersatzmitgliedern. Sie sind einmal wiederwählbar.
-2 Er
-
-beurteilt Beschwerden gegen Verfügungen über das Dienstverhältnis des
-Sekretariatspersonals, soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig ist.
 
 6
+7
 
-SR 172.221.10
+Fassung gemäss Anhang Ziff. II 1 der Inkraftsetzungsverordnung BPG für die
+Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
+SR 172.220.1
 
 5
 
 142.317
 
-Art. 15
-
 Bürgerrecht. Niederlassung. Aufenthalt
+
+Art. 148
+Art. 15
 
 Sitz
 
@@ -391,9 +375,7 @@ Administrative Aufsicht
 1 Die Kommission steht administrativ unter der Aufsicht des Bundesrates und der
 
 Oberaufsicht der Bundesversammlung.
-2 Sie erstattet dem Bundesrat
-
-zuhanden der Bundesversammlung jährlich Bericht
+2 Sie erstattet dem Bundesrat zuhanden der Bundesversammlung jährlich Bericht
 
 über ihre Geschäftsführung.
 3 Die Aufhebung oder Änderung richterlicher Entscheide im Rahmen der administ-
@@ -404,11 +386,11 @@ rativen Aufsicht ist unzulässig.
 ihm das Eidgenössische Justiz- und Polizeidepartement (Departement) Antrag.
 Art. 17
 
-Rechnungsführung und Ressourcen 7
+Rechnungsführung und Ressourcen9
 
-1 Verordnung vom 11. August 19998 über die Schweizerische Asylrekurskommis-
+1 Die Kommission gilt für ihre Rechnungsführung und Bewirtschaftung der Res-
 
-sion.9
+sourcen (Unterbringung, Ausrüstung, Informatik) als Verwaltungseinheit des Departements.10
 2 Die Rechnungsführung richtet sich nach der Gesetzgebung über den Finanzhaus-
 
 halt.
@@ -426,28 +408,29 @@ Information der Öffentlichkeit
 1 Die Kommission informiert die Öffentlichkeit über ihre Praxis. Insbesondere ver-
 
 öffentlicht sie Entscheide von grundsätzlicher Bedeutung in ihrem Publikationsorgan «Entscheidungen und Mitteilungen der Schweizerischen Asylrekurskommission» (EMARK) oder in anderen Medien, die der Information über die Verwaltungsrechtspflege dienen.
+
+8
+9
+10
+
+6
+
+Aufgehoben durch Anhang Ziff. II 1 der Inkraftsetzungsverordnung BPG für die
+Bundesverwaltung vom 3. Juli 2001 (SR 172.220.111.2).
+Fassung gemäss Anhang Ziff. II 1 der Organisationsverordung des EJPD
+vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000 (SR 172.213.1).
+Fassung gemäss Anhang Ziff. II 1 der Organisationsverordung des EJPD
+vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000 (SR 172.213.1).
+
+Schweizerische Asylrekurskommission
+
+142.317
+
 2 Die Namen von Personen, die als Parteien aufgetreten sind und ausschliesslich pri-
 
 vate Interessen wahrgenommen haben, sowie Daten, die einen Rückschluss auf die
 Identität dieser Personen erlauben, dürfen nicht bekannt gegeben werden.
-
-7
-8
-9
-
-6
-
-Fassung gemäss Anhang Ziff. II 1 der Organisationsverordung des EJPD vom 17. Nov.
-1999, in Kraft seit 1. Jan. 2000 (SR 172.213.1).
-SR 142.317
-Fassung gemäss Anhang Ziff. II 1 der Organisationsverordung des EJPD vom 17. Nov.
-1999, in Kraft seit 1. Jan. 2000 (SR 172.213.1).
-
-Schweizerische Asylrekurskommission
-
 Art. 20
-
-142.317
 
 Dokumentation
 
@@ -466,20 +449,21 @@ Art. 22
 
 Grundsatz
 
-Das Verfahren vor der Kommission richtet sich nach dem VwVG10, soweit das Gesetz und in dessen Nachachtung diese Verordnung nicht davon abweichen.
+Das Verfahren vor der Kommission richtet sich nach dem VwVG11, soweit das Gesetz und in dessen Nachachtung diese Verordnung nicht davon abweichen.
 Art. 23
+
 Einreichung von Rechtsschriften
-1 Per Fernkopie (Telefax) übermittelte Rechtsschriften gelten als rechtsgültig eingereicht, wenn sie innert Frist bei der Kommission eintreffen und mittels Nachreichung des unterschriebenen Originals nach den Regeln von Artikel 52 Absätze 2
-und 3 VwVG11 verbessert werden (vgl. Art. 110 Abs. 1 des Gesetzes).
+
+1 Per Fernkopie (Telefax) übermittelte Rechtsschriften gelten als rechtsgültig einge-
+
+reicht, wenn sie innert Frist bei der Kommission eintreffen und mittels Nachreichung des unterschriebenen Originals nach den Regeln von Artikel 52 Absätze 2
+und 3 VwVG12 verbessert werden (vgl. Art. 110 Abs. 1 des Gesetzes).
 2 Übermittlungen von Rechtsschriften auf elektronischem Weg (E-Mail) gelten als
 
 nicht eingegangen.
 Art. 24
-
 Besetzung für den Entscheid
-
 1 Die Kammern entscheiden in der Besetzung mit drei Richterinnen und Richtern
-
 (Art. 104 Abs. 2 des Gesetzes).
 2 Die Fälle, die nach Artikel 111 Absatz 2 des Gesetzes in die Zuständigkeit der Ein-
 
@@ -491,16 +475,9 @@ Bezeichnung der entscheidenden Richterinnen und Richter
 1 Die Kammerpräsidentin oder der Kammerpräsident bezeichnet für jedes Verfahren
 
 eine Instruktionsrichterin oder einen Instruktionsrichter.
-2 Diese oder dieser darf nicht bereits als Einzelrichterin oder Einzelrichter über eine
 
-Beschwerde derselben Person gegen die vorläufige Verweigerung der Einreise und
-die Aufenthaltszuweisung am Flughafen entschieden haben.
-3 Bei Dringlichkeitsverfahren, die ausserhalb von Arbeitstagen geführt werden, kann
-
-ausnahmsweise von den Absätzen 1 und 2 abgewichen werden.
-
-10
 11
+12
 
 SR 172.021
 SR 172.021
@@ -511,6 +488,12 @@ SR 172.021
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+2 Diese oder dieser darf nicht bereits als Einzelrichterin oder Einzelrichter über eine
+Beschwerde derselben Person gegen die vorläufige Verweigerung der Einreise und
+die Aufenthaltszuweisung am Flughafen entschieden haben.
+3 Bei Dringlichkeitsverfahren, die ausserhalb von Arbeitstagen geführt werden, kann
+
+ausnahmsweise von den Absätzen 1 und 2 abgewichen werden.
 4 Die Kammerpräsidentin oder der Kammerpräsident bezeichnet die zwei anderen
 
 mitwirkenden Richterinnen und Richter nach einem bestimmten Schlüssel.
@@ -523,9 +506,9 @@ Ausstand
 mit drei Richterinnen oder Richtern, unter Ausschluss der betroffenen Richterin oder
 des betroffenen Richters.
 2 Richtet sich das Ausstandsbegehren gegen mehrere Richterinnen und Richter der
-
 zuständigen Kammer, so entscheidet darüber eine von der Kommissionspräsidentin
 oder dem Kommissionspräsidenten bestimmte andere Kammer.
+
 Art. 27
 
 Instruktionsrichterin oder Instruktionsrichter
@@ -533,11 +516,8 @@ Instruktionsrichterin oder Instruktionsrichter
 1 Die Instruktionsrichterin oder der Instruktionsrichter leitet die Instruktion selbst-
 
 ständig.
-2 Sie
-
-oder er entscheidet insbesondere über die aufschiebende Wirkung der Beschwerde und andere vorsorgliche Massnahmen (Art. 55 und 56 VwVG12, Art. 112
+2 Sie oder er entscheidet insbesondere über die aufschiebende Wirkung der Beschwerde und andere vorsorgliche Massnahmen (Art. 55 und 56 VwVG13, Art. 112
 des Gesetzes).
-
 3 Sie oder er erlässt zudem andere Zwischenverfügungen, insbesondere hinsichtlich
 
 unentgeltlicher Rechtspflege oder der Anordnung einer Instruktionsverhandlung.
@@ -545,11 +525,9 @@ unentgeltlicher Rechtspflege oder der Anordnung einer Instruktionsverhandlung.
 
 fragen oder Praxisänderungen ein weiterer Schriftenwechsel angeordnet werden soll
 (Art. 57 Abs. 2 VwVG). Sie oder er kann dabei die Fragestellung nennen.
+5 Ausserhalb von Parteiverhandlungen (Art. 30) stellt sie oder er den anderen Rich-
 
-) stellt sie oder er den anderen Richterinnen und Richtern, die am Entscheid mitwirken, schriftlich Antrag über die Erledigung der Eingabe.
-
-5 Ausserhalb von Parteiverhandlungen (Art. 30
-
+terinnen und Richtern, die am Entscheid mitwirken, schriftlich Antrag über die Erledigung der Eingabe.
 Art. 28
 
 Instruktionsverhandlung
@@ -557,18 +535,11 @@ Instruktionsverhandlung
 1 Die Instruktionsverhandlung dient der Klärung des relevanten Sachverhaltes, ins-
 
 besondere durch Einvernahme der Beschwerde führenden Person und von vorgeladenen Auskunftspersonen, Zeugen und Sachverständigen.
-2 Die Teilnehmerinnen und Teilnehmer sind rechtzeitig, schriftlich und unter An-
-
-drohung von Säumnisfolgen vorzuladen.
+2 Die Teilnehmerinnen und Teilnehmer sind rechtzeitig, schriftlich und unter Androhung von Säumnisfolgen vorzuladen.
 3 Unter Vorbehalt von Absatz 4 können an den Instruktionsverhandlungen nur die
 
 Beschwerde führende Person, ihre Vertreterin oder ihr Vertreter, die Dolmetscherinnen und Dolmetscher sowie die anderen vorgeladenen Personen teilnehmen.
-4 Die Beschwerde führende Person kann sich auf eigene Kosten von einer Dolmet-
-
-scherin oder einem Dolmetscher ihrer Wahl, die oder der selber keine Asylgesuchstellerin oder kein Asylgesuchsteller ist, begleiten lassen.
-5 Ergeben sich konkrete Hinweise auf geschlechtsspezifische Verfolgung, so wird
-
-auf Verlangen der Beschwerde führenden Person nach Möglichkeit die Instruktions12
+13
 
 8
 
@@ -578,11 +549,14 @@ Schweizerische Asylrekurskommission
 
 142.317
 
-verhandlung durch eine Person ihres Geschlechts geleitet. Es wird diesfalls auch
-beim Dolmetschen und bei der Protokollführung nach Möglichkeit auf das Geschlecht Rücksicht genommen.
-6 Das Bundesamt wird über die Durchführung von Instruktionsverhandlungen in-
+4 Die Beschwerde führende Person kann sich auf eigene Kosten von einer Dolmet-
 
-formiert. Die Entsendung einer Vertretung kann ihm bewilligt werden.
+scherin oder einem Dolmetscher ihrer Wahl, die oder der selber keine Asylgesuchstellerin oder kein Asylgesuchsteller ist, begleiten lassen.
+5 Ergeben sich konkrete Hinweise auf geschlechtsspezifische Verfolgung, so wird
+
+auf Verlangen der Beschwerde führenden Person nach Möglichkeit die Instruktionsverhandlung durch eine Person ihres Geschlechts geleitet. Es wird diesfalls auch
+beim Dolmetschen und bei der Protokollführung nach Möglichkeit auf das Geschlecht Rücksicht genommen.
+6 Das Bundesamt wird über die Durchführung von Instruktionsverhandlungen informiert. Die Entsendung einer Vertretung kann ihm bewilligt werden.
 7 Die Instruktionsverhandlung wird von der Instruktionsrichterin oder dem Instruk-
 
 tionsrichter alleine oder mit den mitwirkenden Richterinnen und Richtern durchgeführt.
@@ -593,10 +567,9 @@ Entscheide durch drei Richterinnen oder Richter
 1 Die Kammern entscheiden in der Regel ohne Parteiverhandlung und mündliche
 
 Beratung auf dem Zirkulationsweg.
-2 Die
+2 Die Instruktionsrichterin oder der Instruktionsrichter kann eine Beratung sowie ei-
 
-Instruktionsrichterin oder der Instruktionsrichter kann eine Beratung sowie
-eine Parteiverhandlung anordnen. Er oder sie muss:
+ne Parteiverhandlung anordnen. Er oder sie muss:
 a.
 
 eine Beratung durchführen, wenn dies eine mitwirkende Richterin oder ein
@@ -621,44 +594,40 @@ lung vorausgehende Instruktionsverhandlung anordnen.
 3 Bei Parteiverhandlungen hat das Bundesamt Parteistellung.
 4 Während Parteiverhandlungen kann eine ergänzende Instruktion oder ein weiterer
 
-Schriftenwechsel (Art. 57 Abs. 2 VwVG13) nur von der Mehrheit der Richterinnen
+Schriftenwechsel (Art. 57 Abs. 2 VwVG14) nur von der Mehrheit der Richterinnen
 und Richter angeordnet werden.
 5 Die
 
 Bestimmungen zur Instruktionsverhandlung (Art. 28) und den Beratungen
 (Art. 29 Abs. 3) gelten gleichfalls.
-Art. 31
 
-Eröffnung des Entscheids
-
-1 Der Entscheid wird in der Regel schriftlich eröffnet (Art. 34–36 und 61 VwVG 14).
-2 Im Entscheid werden die Richterinnen und Richter, die mitgewirkt haben, und die
-
-zuständige juristische Sekretärin oder der zuständige juristische Sekretär mit Namen
-genannt; bei einem ausserhalb von Arbeitstagen im Dringlichkeitsverfahren erlasse13
 14
 
-SR 172.021
 SR 172.021
 
 9
 
 142.317
 
+Art. 31
+
 Bürgerrecht. Niederlassung. Aufenthalt
 
-nen Entscheid genügt die Nennung des Namens der Instruktions- beziehungsweise
+Eröffnung des Entscheids
+
+1 Der Entscheid wird in der Regel schriftlich eröffnet (Art. 34–36 und 61 VwVG15).
+2 Im Entscheid werden die Richterinnen und Richter, die mitgewirkt haben, und die
+zuständige juristische Sekretärin oder der zuständige juristische Sekretär mit Namen
+genannt; bei einem ausserhalb von Arbeitstagen im Dringlichkeitsverfahren erlassenen Entscheid genügt die Nennung des Namens der Instruktions- beziehungsweise
 Einzelrichterin oder des Instruktions- beziehungsweise Einzelrichters.
 3 Im Anschluss an eine Parteiverhandlung kann der Entscheid mündlich in der Ent-
 
 scheidungsformel (Dispositiv) eröffnet und mit einer summarischen Begründung
 verbunden werden. Den anwesenden Parteien wird in diesem Fall sofort das Dispositiv ausgehändigt; an abwesende Parteien erfolgt die Zustellung ohne Verzug auf
 dem Postweg.
-4 Auf ausdrückliches,
+4 Auf ausdrückliches, anlässlich der Eröffnung gestelltes Begehren hin wird den
 
-anlässlich der Eröffnung gestelltes Begehren hin wird den
 Parteien die summarische Begründung ohne Verzug zugestellt.
-
 5 Ist eine Partei unentschuldigt der Verhandlung ferngeblieben, so kann sie inner-
 
 halb von 24 Stunden nach Eröffnung des schriftlichen Dispositivs ein Begehren im
@@ -680,7 +649,7 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Dezember 199115 über die Schweizerische Asylrekurskommission wird aufgehoben.
+Die Verordnung vom 18. Dezember 199116 über die Schweizerische Asylrekurskommission wird aufgehoben.
 Art. 35
 
 Übergangsbestimmung
@@ -691,14 +660,28 @@ Verfahren unterstehen dem neuen Recht.
 2 Über Beschwerden gegen Verfügungen nach Artikel 105 Absätze 1 Buchstaben d
 
 in fine und e sowie 2 des Gesetzes entscheidet die Kommission, wenn das Bundesamt seit dem 1. Oktober 1999 verfügt hat.
+15
+16
+
+10
+
+SR 172.021
+[AS 1992 202, 1994 1660, 1996 2234, 1997 2777]
+
+Schweizerische Asylrekurskommission
+
 Art. 36
+
+142.317
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-15
+11
 
-10
+142.317
 
-[AS 1992 202, 1994 1660, 1996 2234, 1997 2777]
+12
+
+Bürgerrecht. Niederlassung. Aufenthalt

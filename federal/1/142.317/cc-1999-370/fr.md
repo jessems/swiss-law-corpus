@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/370"
 title: "Ordonnance du 11 août 1999 concernant la Commission suisse de recours en matière d'asile (OCRA)"
 short: "OCRA"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/370/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-370-20000101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/370/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-370-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,31 +17,52 @@ en matière d’asile
 142.317
 
 (OCRA)
-du 11 août 1999 (Etat le 15 février 2000)
+du 11 août 1999 (Etat le 18 septembre 2001)
 
 Le Conseil fédéral suisse,
-vu l’art. 104, al. 1, de la loi du 26 juin 1998 sur l’asile 1 (loi),
+vu l’art. 104, al. 1, de la loi du 26 juin 1998 sur l’asile1 (loi),
 arrête:
 
-Section 1 Compétence
+Section 1
+
+Compétence
+
 Art. 1
-1 La Commission suisse de recours en matière d’asile (commission) statue de manière définitive sur les recours formés contre les décisions de l’Office fédéral des
+1 La Commission suisse de recours en matière d’asile (commission) statue de ma-
+
+nière définitive sur les recours formés contre les décisions de l’Office fédéral des
 réfugiés (office fédéral), en vertu des art. 105, al. 1 et 2, et 108 de la loi.
 2 Par renvoi au sens de l’art. 105, al. 1, let. c, de la loi, on entend le renvoi ou son
 exécution pendant une procédure d’asile ou à l’issue de celle-ci.
 3 La commission statue également de manière définitive sur les demandes de restitution de délai formées en vertu de l’art. 24 de la loi fédérale du 20 décembre 1968 sur
 la procédure administrative2 (PA), sur les demandes de révision, sur les demandes de
-réouverture de la procédure, ainsi que sur les recours incidents visés à l’art. 107, al.
-2, de la loi, pour autant qu’elle soit compétente pour connaître du recours contre la
-décision finale.
+réouverture de la procédure, ainsi que sur les recours incidents visés à l’art. 107,
+al. 2, de la loi, pour autant qu’elle soit compétente pour connaître du recours contre
+la décision finale.
 
-Section 2 Organisation
+Section 2
+
+Organisation
+
 Art. 2
 
 Principe
 
 La commission est une autorité judiciaire qui rend ses décisions de manière indépendante en n’étant soumise qu’à la loi. Sont réservées les directives et les instructions édictées en vertu de l’art. 106, al. 2, de la loi.
+
+RO 1999 2413
+1
+RS 142.31
+2
+RS 172.021
+
+1
+
+142.317
+
 Art. 3
+
+Droit de cité. Etablissement. Séjour
 
 Composition
 
@@ -50,19 +71,6 @@ Composition
 a.
 
 du président;
-
-RO 1999 2413
-RS 142.31
-RS 172.021
-
-1
-2
-
-1
-
-142.317
-
-Droit de cité. Etablissement. Séjour
 
 b.
 
@@ -73,13 +81,15 @@ c.
 des autres juges.
 
 2 Le Conseil fédéral fixe le nombre de postes de juges et de chambres en fonction du
+
 volume de travail de la commission.
 3 Les juges exercent leur fonction, en moyenne, à raison d’au moins la moitié du
+
 temps de travail hebdomadaire.
 4 Lorsque la commission est temporairement confrontée à un surcroît de travail que
+
 les moyens ordinaires ne permettent pas de maîtriser, le Conseil fédéral peut, pour la
 durée de cette surcharge, nommer un certain nombre de juges extraordinaires.
-
 Art. 4
 
 Nomination des juges
@@ -89,8 +99,8 @@ Nomination des juges
 de la commission, ainsi que les présidents et les vice-présidents des chambres. Le
 vice-président de la commission est simultanément président d’une chambre.
 2 Le Conseil fédéral veille à une répartition linguistique répondant aux besoins de la
-commission et à une représentation équitable des deux sexes.
 
+commission et à une représentation équitable des deux sexes.
 Art. 5
 
 Eligibilité
@@ -107,9 +117,10 @@ Incompatibilité
 
 vice de l’administration fédérale ou de l’Assemblée fédérale, indépendamment de
 l’état des fonctions et de la forme juridique des rapports de service.
-2 Les juges ne peuvent exercer aucune activité accessoire susceptible de compromettre l’accomplissement de leur charge ou encore de porter préjudice à l’indépendance
-ou à la réputation de la commission.
+2 Les juges ne peuvent exercer aucune activité accessoire susceptible de compromet-
 
+tre l’accomplissement de leur charge ou encore de porter préjudice à l’indépendance
+ou à la réputation de la commission.
 Art. 7
 
 Parenté
@@ -117,29 +128,31 @@ Parenté
 Les parents et alliés en ligne directe, ou jusqu’au troisième degré inclusivement en
 ligne collatérale, les conjoints et les époux de frères et soeurs ne peuvent pas faire
 partie simultanément de la commission.
+
+2
+
+Commission suisse de recours en matière d'asile
+
 Art. 8
+
+142.317
 
 Statut des juges
 
 1 Le statut des juges est régi par la législation sur le personnel de la Confédération
 
 pour autant qu’elle ne porte pas atteinte à leur indépendance judiciaire.
-2 Le Conseil fédéral statue en première instance ou en instance unique sur les rapports de service des juges.
+2 Le Conseil fédéral statue en première instance ou en instance unique sur les rap-
 
-2
-
-Commission suisse de recours en matière d'asile
-
+ports de service des juges.
 Art. 9
-
-142.317
 
 Chambres
 
 1 La commission se compose de chambres comprenant chacune trois juges au moins.
 2 Les juges sont attribués aux chambres par la conférence des présidents (art. 11). Le
-président de la commission peut, au cas par cas, obliger un juge à prêter son concours à une autre chambre.
 
+président de la commission peut, au cas par cas, obliger un juge à prêter son concours à une autre chambre.
 Art. 10
 
 Plénum de la commission
@@ -170,6 +183,7 @@ e.
 se prononcer sur d’autres affaires que lui soumet la conférence des présidents.
 
 3 Le plénum de la commission est habilité à statuer lorsque la moitié de ses membres
+
 au moins sont présents. Dans les cas visés à l’al. 2, let. a, l’abstention lors du vote
 est exclue.
 4 En cas d’égalité des voix, celle du président de la commission est prépondérante.
@@ -184,6 +198,13 @@ Conférence des présidents
 
 sidents de chambre. Ces derniers peuvent être remplacés par le vice-président de la
 chambre ou par un autre juge.
+
+3
+
+142.317
+
+Droit de cité. Etablissement. Séjour
+
 2 Dans le domaine de la jurisprudence, la conférence des présidents est compétente
 pour:
 
@@ -211,11 +232,6 @@ décider de mesures de coordination autres qu’organisationnelles;
 f.
 
 décider de la publication de décisions et d’informations de la commission.
-3
-
-142.317
-
-Droit de cité. Etablissement. Séjour
 
 3 Elle est en outre compétente pour:
 
@@ -258,13 +274,26 @@ se prononcer sur d’autres affaires que lui soumet le président de la commissi
 4 En matière de questions de principe et de modification de la jurisprudence, la conférence des présidents prend ses décisions sur la base d’une proposition motivée de
 la part de la chambre saisie du litige.
 5 La conférence des présidents est habilitée à statuer lorsque plus de la moitié de ses
+
 membres sont présents. Elle statue à la majorité simple des voix; dans les cas visés à
 l’al. 2, let. a à d, l’abstention lors du vote est exclue. En cas d’égalité des voix, celle
 du président de la commission est prépondérante.
-6 La conférence des présidents soumet au plénum de la commission, pour approbation, les décisions qu’elle a prises en application de l’al. 2, let. b et d. Si les décisions visées à l’al. 2, let. a et c, sont négatives, elle n’y est tenue que si un tiers des
+6 La conférence des présidents soumet au plénum de la commission, pour approba-
+
+tion, les décisions qu’elle a prises en application de l’al. 2, let. b et d. Si les décisions visées à l’al. 2, let. a et c, sont négatives, elle n’y est tenue que si un tiers des
 membres de la commission le demande.
 
+3
+
+4
+
+RS 172.221.10
+
+Commission suisse de recours en matière d'asile
+
 Art. 12
+
+142.317
 
 Président de la commission
 
@@ -272,11 +301,6 @@ Président de la commission
 
 la conférence des présidents (art. 11) ne soit pas compétente.
 2 Il est notamment compétent pour:
-
-3
-4
-
-4
 
 a.
 
@@ -286,25 +310,14 @@ b.
 
 rendre des décisions relatives aux rapports de service dudit personnel;
 
-c.
-
-autoriser le personnel du secrétariat à exercer des activités accessoires ou des
-charges publiques (art. 14 et 15 du statut des fonctionnaires4 du 30 juin
-1927);
-
-RS 172.221.10
-RS 172.221.10
-
-Commission suisse de recours en matière d'asile
-
+c.4 autoriser le personnel du secrétariat à exercer des activités accessoires ou des
+charges publiques, conformément à l’art. 23 de la loi du 24 mars 2000 sur le
+personnel de la Confédération (LPers)5;
 d.
-
-142.317
 
 fixer les mesures organisationnelles permettant de coordonner la jurisprudence.
 
 3 Il préside le plénum de la commission et la conférence des présidents.
-
 4 Il participe régulièrement à des procédures comme juge chargé de l’instruction et
 comme juge participant aux décisions.
 
@@ -316,31 +329,44 @@ Secrétariat
 
 du personnel de chancellerie et de l’administration.
 2 Les rapports de service du personnel du secrétariat sont régis par la législation sur
+
 le personnel de la Confédération.
-3 Les secrétaires-juristes sont en particulier chargés de la rédaction des décisions incidentes et finales ainsi que des procès-verbaux. Les juges chargés de l’instruction
+3 Les secrétaires-juristes sont en particulier chargés de la rédaction des décisions in-
+
+cidentes et finales ainsi que des procès-verbaux. Les juges chargés de l’instruction
 peuvent demander aux secrétaires-juristes de collaborer à l’instruction des recours.
 4 Le personnel du secrétariat ne peut faire partie simultanément d’une autre entité
+
 administrative de la Confédération dont l’activité touche le domaine de la commission. L’art. 6, al. 2, est applicable par analogie.
-
-Art. 14
-
-Comité de recours
-
-1 Le comité de recours se compose de trois membres et de trois suppléants, nommés
-
-par le plénum de la commission parmi les juges ordinaires, pour une période administrative. Ils peuvent être renommés une fois.
-2 Il statue sur les recours formés contre des décisions portant sur les rapports de service du personnel du secrétariat, dans la mesure où le recours de droit administratif
-au Tribunal fédéral n’est pas ouvert.
-
+Art. 146
 Art. 15
 
 Siège
 
 1 Le siège de la commission est à Zollikofen.
 2 Le Conseil fédéral peut décentraliser, temporairement ou durablement, certaines
+
 chambres.
 
+4
+
+5
+6
+
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
+la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
+(RS 172.220.111.2).
+RS 172.220.1
+Abrogé par le ch. II 1 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de la LPers
+pour l’administration fédérale (RS 172.220.111.2).
+
+5
+
+142.317
+
 Art. 16
+
+Droit de cité. Etablissement. Séjour
 
 Surveillance administrative
 
@@ -351,22 +377,15 @@ Conseil fédéral et sous la haute surveillance de l’Assemblée fédérale.
 l’Assemblée fédérale.
 3 L’abrogation ou la modification de décisions judiciaires n’est pas admise dans le
 cadre de la surveillance administrative.
-
-5
-
-142.317
-
-Droit de cité. Etablissement. Séjour
-
 4 Lorsque des nominations ou d’autres affaires administratives relèvent de la com-
 
 pétence du Conseil fédéral, le Département fédéral de justice et police (département)
 lui soumet des propositions à ce sujet.
 Art. 17
 
-Comptabilité et ressources5
+Comptabilité et ressources7
 
-1 En matière de gestion comptable et d'exploitation de ses ressources (locaux, équipement, informatique), la commission est considérée comme une entité administrative du département.6
+1 En matière de gestion comptable et d’exploitation de ses ressources (locaux, équipement, informatique), la commission est considérée comme une entité administrative du département.8
 2 La gestion comptable est régie par la législation sur les finances fédérales.
 
 Art. 18
@@ -385,46 +404,50 @@ Information du public
 décisions de principe dans sa revue «Jurisprudence et informations de la Commission suisse de recours en matière d’asile» (JICRA) ou dans d’autres médias, qui
 diffusent des informations relatives à la juridiction administrative.
 2 Les noms des personnes étant intervenues en qualité de parties et ayant représenté
+
 exclusivement des intérêts privés, ainsi que les indications permettant d’en découvrir
 l’identité, ne doivent pas être divulgués.
-
 Art. 20
 
 Documentation
 
 1 La commission se procure la documentation nécessaire à son activité.
 2 Elle peut consulter la documentation de l’administration fédérale, en particulier
+
 celle de l’office fédéral.
 
+7
+
+8
+
+6
+
+Nouvelle selon le ch. II 1 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du
+Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000
+(RS 172.213.1).
+Nouvelle selon le ch. II 1 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du
+Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000
+(RS 172.213.1).
+
+Commission suisse de recours en matière d'asile
+
 Art. 21
+
+142.317
 
 Archivage des dossiers
 
 L’office fédéral conserve les dossiers des procédures liquidées.
 
-5
+Section 3
 
-6
+Procédure
 
-6
-
-Nouvelle selon le ch. II 1 de l'annexe à l'O du 17 nov. 1999 sur l'organisation du
-Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000 (RS
-172.213.1).
-Nouvelle selon le ch. II 1 de l'annexe à l'O du 17 nov. 1999 sur l'organisation du
-Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000 (RS
-172.213.1).
-
-Commission suisse de recours en matière d'asile
-
-142.317
-
-Section 3 Procédure
 Art. 22
 
 Principe
 
-La procédure devant la commission est régie par la PA7 dans la mesure où la loi et la
+La procédure devant la commission est régie par la PA9 dans la mesure où la loi et la
 présente ordonnance qui s’y conforme n’en disposent pas autrement.
 Art. 23
 
@@ -433,7 +456,7 @@ Dépôt des recours et autres demandes
 1 Les recours et autres demandes transmis par télécopie (téléfax) sont réputés vala-
 
 blement déposés s’ils parviennent à la commission dans les délais légaux et s’ils sont
-régularisés par l’envoi des originaux signés conformément à l’art. 52, al. 2 et 3, PA8
+régularisés par l’envoi des originaux signés conformément à l’art. 52, al. 2 et 3, PA10
 (cf. art. 110, al. 1, de la loi).
 2 Les recours et autres demandes transmis par messagerie électronique (e-mail) sont
 
@@ -453,8 +476,9 @@ Désignation des juges compétents
 
 l’instruction.
 2 Le juge chargé de l’instruction ne doit pas avoir déjà tranché, en qualité de juge
+
 unique, un recours formé par la même personne contre une décision relative au refus
-provisoire de l’entrée en Suisse et à l'assignation de l'aéroport comme lieu de séjour.
+provisoire de l’entrée en Suisse et à l’assignation de l’aéroport comme lieu de séjour.
 3 Dans les procédures urgentes, menées en dehors des jours ouvrables, il peut être
 exceptionnellement dérogé aux al. 1 et 2.
 4 Le président de la chambre désigne les deux autres juges qui participeront à la dé-
@@ -467,16 +491,8 @@ Récusation
 1 La chambre compétente se prononce, dans la composition de trois juges, sur la ré-
 
 cusation du juge visé, en l’absence de ce dernier.
-2 Si la demande de récusation concerne plusieurs juges de la chambre compétente, la
-décision est prise par une autre chambre, désignée par le président de la commission.
-
-Art. 27
-
-Juge chargé de l’instruction
-
-1 Le juge chargé de l’instruction mène l’instruction de manière indépendante.
-7
-8
+9
+10
 
 RS 172.021
 RS 172.021
@@ -487,8 +503,16 @@ RS 172.021
 
 Droit de cité. Etablissement. Séjour
 
+2 Si la demande de récusation concerne plusieurs juges de la chambre compétente, la
+
+décision est prise par une autre chambre, désignée par le président de la commission.
+Art. 27
+
+Juge chargé de l’instruction
+
+1 Le juge chargé de l’instruction mène l’instruction de manière indépendante.
 2 Il lui appartient notamment de se prononcer sur l’effet suspensif du recours et sur
-d’autres mesures provisionnelles (art. 55 et 56 PA 9, art. 112 de la loi).
+d’autres mesures provisionnelles (art. 55 et 56 PA11, art. 112 de la loi).
 3 Il est également compétent pour rendre d’autres décisions incidentes, en particulier
 
 en matière d’assistance judiciaire, ou pour ordonner une audience d’instruction.
@@ -497,8 +521,8 @@ en matière d’assistance judiciaire, ou pour ordonner une audience d’instruc
 d’une modification de la jurisprudence, il décide de l’ouverture d’un nouvel échange
 d’écritures (art. 57, al. 2, PA). En pareil cas, il peut mentionner les questions à résoudre.
 5 En l’absence de débats (art. 30), il soumet aux autres juges participant à la décision
-une proposition écrite de résolution du cas.
 
+une proposition écrite de résolution du cas.
 Art. 28
 
 Audience d’instruction
@@ -509,17 +533,19 @@ lier par l’audition de la partie recourante, des personnes appelées à fourni
 2 Les participants à l’audience d’instruction sont convoqués, à temps et par écrit, et
 avertis des conséquences d’un défaut.
 3 Sous réserve de l’al. 4, seuls la partie recourante et son représentant, l’interprète
+
 ainsi que les autres personnes convoquées peuvent être présents aux audiences.
 4 La partie recourante peut se faire accompagner à ses frais d’un interprète de son
+
 choix, pour autant que ce dernier ne soit pas lui-même un requérant d’asile.
 5 En présence d’indices objectifs d’une persécution à raison du sexe, et sur requête
+
 de la partie recourante, l’audience d’instruction sera conduite, dans la mesure du
 possible, par un juge du même sexe. Aux mêmes conditions, le choix de l’interprète
 et du procès-verbaliste se fera également, dans la mesure du possible, en fonction de
 considérations liées au sexe.
 6 L’office fédéral est informé de la tenue des audiences. Il peut être autorisé à y déléguer un représentant.
-7 L'audience est menée par le juge chargé de l’instruction, seul ou avec les autres
-juges désignés.
+7 L’audience est menée par le juge chargé de l’instruction, seul ou avec les autres juges désignés.
 
 Art. 29
 
@@ -528,9 +554,19 @@ Décisions à trois juges
 1 En règle générale, les chambres statuent par voie de circulation, sans débats ni dé-
 
 libération orale.
-2 Le juge chargé de l’instruction peut ordonner une délibération de même que des
-débats. Il est tenu d’ordonner:
+11
 
+8
+
+RS 172.021
+
+Commission suisse de recours en matière d'asile
+
+142.317
+
+2 Le juge chargé de l’instruction peut ordonner une délibération de même que des
+
+débats. Il est tenu d’ordonner:
 a.
 
 une délibération à la demande d’un autre juge participant à la décision;
@@ -540,49 +576,43 @@ b.
 des débats à la demande des deux autres juges.
 
 3 Les délibérations sont confidentielles.
-9
-
-8
-
-RS 172.021
-
-Commission suisse de recours en matière d'asile
 
 Art. 30
 
-142.317
-
 Débats
 
-1 Les débats comprennent les plaidoiries de la partie recourante ainsi que l’exposé de
+1 Les débats comprennent les plaidoiries de la partie recourante ainsi que l’exposé
 
-sa position par l’office fédéral; en règle générale, ils sont suivis par les délibérations
-et la communication de la décision.
+de sa position par l’office fédéral; en règle générale, ils sont suivis par les délibérations et la communication de la décision.
 2 Les débats peuvent être précédés d’une audience d’instruction, si le juge chargé de
 l’instruction l’ordonne.
 3 L’office fédéral a qualité de partie lors des débats.
 4 Lors des débats, un complément d’instruction ou un nouvel échange d’écritures
-(art. 57, al. 2, PA 10), ne peut être ordonné qu’à la majorité des juges.
-5 Les dispositions relatives à l’audience d’instruction (art. 28) et aux délibérations
-(art. 29, al. 3) s’appliquent pour le surplus.
 
+(art. 57, al. 2, PA12), ne peut être ordonné qu’à la majorité des juges.
+5 Les dispositions relatives à l’audience d’instruction (art. 28) et aux délibérations
+
+(art. 29, al. 3) s’appliquent pour le surplus.
 Art. 31
 
 Notification des décisions
 
-1 En règle générale, les décisions sont notifiées par écrit (art. 34 à 36 et 61 PA 11).
-2 Les juges ayant participé à la décision ainsi que le secrétaire-juriste compétent doivent y être mentionnés nommément; pour les décisions prononcées dans le cadre de
-procédures urgentes menées en dehors des jours ouvrables, la mention du juge
-chargé de l’instruction ou du juge unique suffit.
+1 En règle générale, les décisions sont notifiées par écrit (art. 34 à 36 et 61 PA13).
+2 Les juges ayant participé à la décision ainsi que le secrétaire-juriste compétent doi-
+
+vent y être mentionnés nommément; pour les décisions prononcées dans le cadre de
+procédures urgentes menées en dehors des jours ouvrables, la mention du juge chargé de l’instruction ou du juge unique suffit.
 3 A l’issue des débats, la décision peut être notifiée oralement dans son dispositif et
+
 complétée par une motivation sommaire. Dans ce cas, le dispositif de la décision est
 immédiatement remis par écrit aux parties présentes; il est expédié aux parties absentes par poste et sans retard.
 4 Sur demande expresse présentée lors de la notification, la motivation sommaire est
+
 expédiée aux parties sans retard.
 5 Si une partie, sans justifier de son défaut, n’a pas assisté aux débats, elle peut, dans
+
 les 24 heures dès la notification du dispositif écrit, déposer une demande au sens de
 l’al. 4.
-
 Art. 32
 
 Motivation sommaire
@@ -590,15 +620,8 @@ Motivation sommaire
 La commission peut, dans une motivation sommaire, se restreindre à un renvoi aux
 motifs de la décision attaquée, ou à un mémoire de la partie recourante ou de l’office
 fédéral.
-Art. 33
-
-Force de chose jugée
-
-Les décisions de la commission passent en force de chose jugée dès qu’elles ont été
-rendues.
-
-10
-11
+12
+13
 
 RS 172.021
 RS 172.021
@@ -607,14 +630,24 @@ RS 172.021
 
 142.317
 
+Art. 33
+
 Droit de cité. Etablissement. Séjour
 
-Section 4 Dispositions finales
+Force de chose jugée
+
+Les décisions de la commission passent en force de chose jugée dès qu’elles ont été
+rendues.
+
+Section 4
+
+Dispositions finales
+
 Art. 34
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 décembre 199112 concernant la Commission suisse de recours
+L’ordonnance du 18 décembre 199114 concernant la Commission suisse de recours
 en matière d’asile est abrogée.
 Art. 35
 
@@ -623,9 +656,8 @@ Disposition transitoire
 1 Les procédures pendantes devant la commission à l’entrée en vigueur de la pré-
 
 sente ordonnance sont régies par le nouveau droit.
-2 La commission statue sur les recours formés contre des décisions de l’office fédéral
-mentionnées à l’art. 105, al. 1, let. d in fine et e, et 2, de la loi, rendues dès le 1er
-octobre 1999.
+2 La commission statue sur les recours formés contre des décisions de l’office fédéral mentionnées à l’art. 105, al. 1, let. d in fine et e, et 2, de la loi, rendues dès le
+1er octobre 1999.
 
 Art. 36
 
@@ -633,7 +665,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-12
+14
 
 10
 
