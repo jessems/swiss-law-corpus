@@ -4,8 +4,8 @@ sr: "916.404.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/185"
 title: "Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ Verordnung
 
 916.404.2
 
-vom 28. März 2001 (Stand am 24. Dezember 2002)
+vom 28. März 2001 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15b des Tierseuchengesetzes vom 1. Juli 19661,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -37,10 +36,9 @@ Art. 23
 
 Gebührenerhebung
 
-1 Die
+1 Die Gebühren werden auf den Ohrmarken und bei Tieren der Rindergattung zu-
 
-Gebühren werden auf den Ohrmarken und bei Tieren der Rindergattung
-zusätzlich aufgrund der Meldungen über die Schlachtung nach den Ansätzen des
+sätzlich aufgrund der Meldungen über die Schlachtung nach den Ansätzen des
 Anhanges erhoben.
 2 Eine Bearbeitungsgebühr wird erhoben für:
 
@@ -52,10 +50,9 @@ b.
 
 Mahnungen für ausstehende Rechnungen.
 
-3 Die
+3 Die Kosten für den Versand der Ohrmarken werden gesondert in Rechnung ge-
 
-Kosten für den Versand der Ohrmarken werden gesondert in Rechnung
-gestellt.
+stellt.
 4 Der Betreiber der zentralen Datenbank (Betreiber) nach Artikel 4 der Verordnung
 
 vom 18. August 19994 über die Tierverkehr-Datenbank stellt den Tierhaltern im
@@ -76,7 +73,6 @@ SR 916.404
 1
 
 916.404.2
-
 Art. 3
 
 Landwirtschaft
@@ -86,10 +82,9 @@ Rechtsmittel
 1 Wer mit der Rechnung nicht einverstanden ist, kann innert 30 Tagen beim Bundes-
 
 amt für Landwirtschaft eine Gebührenverfügung verlangen. 5
-2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde bei
+2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde bei der Rekurs-
 
-der Rekurskommission des Eidgenössischen Volkswirtschaftsdepartements erhoben werden.
-
+kommission des Eidgenössischen Volkswirtschaftsdepartements erhoben werden.
 3 Im Übrigen gelten die Bestimmungen der Bundesverwaltungsrechtspflege.
 
 Art. 4
@@ -167,14 +162,15 @@ Anhang7
 (Art. 2)
 
 Gebühren für Tierverkehr
-1. Gebühr auf den Ohrmarken mit einer Lieferfrist von sechs Wochen:
+1. Gebühr auf Ohrmarken mit einer Lieferfrist von drei Wochen:
 Fr.
 
 a.
 
-für Tiere der Rindergattung einschliesslich Büffel
+für Tiere der Rindergattung (Doppelohrmarke)
+einschliesslich Büffel
 
-5.––*
+5.—
 
 b.
 
@@ -190,41 +186,42 @@ für Tiere der Schweinegattung
 
 d.
 
-für in Gehegen gehaltenes Wild der Ordnung Paarhufer,
+für in Gehege gehaltenes Wild der Ordnung Paarhufer,
 ausgenommen Zootiere
 
 –.35
 
-2. Wird eine Lieferfrist von weniger als sechs Wochen beantragt, so beträgt die Zuschlagtaxe pro Ohrmarke (für Rinder: Doppelohrmarke) bei Lieferungen innert
+2. Wird eine Lieferfrist von weniger als drei Wochen beantragt, so beträgt die
+Zuschlagtaxe pro Ohrmarke (für Rinder: Doppelohrmarke) bei Lieferungen innert:
 Fr.
 
 a.
 
-3 Wochen
+5 Arbeitstagen
 
-2.50
+5.—
 
 b.
-
-3 Tagen
-
-5.––
-
-c.
 
 24 Stunden
 
 7.50
 
-3. Ersatz für verlorene Ohrmarken pro Stück
+3. Gebühr für den Ersatz von verlorenen Ohrmarken pro Stück
+mit einer Lieferfrist von fünf Arbeitstagen
 
 2.50
 
-3bis. Gebühr für ein geschlachtetes Tier der Rindergattung
+3bis. Zuschlagtaxe für die Zustellung von Ersatzohrmarken
+innert 24 Stunden
 
-2.–
+7.50
 
-3ter. Bearbeitungsgebühr nach Artikel 2 Absatz 2
+3ter. Gebühr für ein geschlachtetes Tier der Rindergattung
+
+5.—
+
+3quater. Bearbeitungsgebühr nach Artikel 2 Absatz 2
 
 nach Aufwand,
 zu einem Stundenansatz von
@@ -248,6 +245,6 @@ nach Aufwand
 
 4
 
-Bereinigt durch Ziff. II der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4323).
+Bereinigt durch Ziff. II der V vom 20. Nov. 2002 (AS 2002 4323) und Ziff. I der V vom
+26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4953).
 SR 916.404
