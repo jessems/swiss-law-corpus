@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/442"
 title: "Ordinanza del 25 agosto 1999 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20000701-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione di organismi nell’ambiente
 814.911
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
-del 25 agosto 1999 (Stato 27 giugno 2000)
+del 25 agosto 1999 (Stato 6 marzo 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29b capoverso 3, 29c capoversi 2 e 3, 29e capoversi 2 e 3, 29g, 38
@@ -416,7 +416,8 @@ Sezione 3:
 Messa in commercio di organismi geneticamente modificati o patogeni
 Art. 13
 
-Obbligo dell’autorizzazione e procedura di autorizzazione determinante
+Obbligo dell’autorizzazione e procedura di autorizzazione
+determinante
 
 1 Chi intende mettere in commercio, ai fini dell’utilizzazione nell’ambiente, organi-
 
@@ -492,8 +493,8 @@ Ordinanza del 7 dicembre
 199819 sulle sementi
 Ordinanza del 23 giugno 199920
 sui prodotti fitosanitari
-Ordinanza del 26 gennaio
-199421 sui concimi
+Ordinanza del 10 gennaio
+200121 sui concimi
 Ordinanza del 26 maggio 199922
 sugli alimenti per animali
 Ordinanza del 27 giugno 199523
@@ -531,7 +532,8 @@ RS 817.02
 RS 921.541
 RS 916.151
 RS 916.161
-RS 916.171
+RS 916.171. Nuova espressione giusta il n. 4 dell’all. all’O del 10 gen. 2001 sui concimi,
+in vigore dal 1° mar. 2001 (RS 916.171).
 RS 916.307
 RS 916.445.2
 RS 916.151
@@ -1058,6 +1060,8 @@ la presente ordinanza
 Cantoni.
 2 I Cantoni controllano, sulla base di campioni prelevati a caso o su richiesta dell’UFAFP, segnatamente se:
 
+a.
+
 29
 30
 31
@@ -1069,27 +1073,26 @@ Cantoni.
 
 14
 
-a.
-
 sono rispettate le prescrizioni sull’informazione dell’acquirente (art. 6);
-
-b.
-
-è autorizzata la messa in commercio di organismi geneticamente modificati o
-patogeni;
 
 RS 812.111
 RS 817.0
 RS 921.541
 RS 916.151
 RS 916.161
-RS 916.171
+[RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5. RU 2001 522 art. 33]. Vedi ora l’O del
+10 gen. 2001 sui concimi (RS 916.171).
 RS 916.307
 RS 916.445.2
 
 Emissione deliberata nell’ambiente
 
 814.911
+
+b.
+
+è autorizzata la messa in commercio di organismi geneticamente modificati o
+patogeni;
 
 c.
 
@@ -1150,15 +1153,15 @@ definire la forma e il contenuto delle informazioni destinate all’acquirente,
 segnatamente le indicazioni relative alle proprietà degli organismi nonché le
 raccomandazioni e le istruzioni per la loro utilizzazione;
 
-c.
-
-esigere che vengano tolte iscrizioni e informazioni inappropriate o fuorvianti.
-
 15
 
 814.911
 
+c.
+
 Protezione dell’equilibrio ecologico
+
+esigere che vengano tolte iscrizioni e informazioni inappropriate o fuorvianti.
 
 3 Se il fornitore non rispetta quanto ordinatogli entro il termine impartito, l’UFAFP
 può vietare la messa in commercio degli organismi in questione.
@@ -1208,8 +1211,6 @@ motivare l’interesse alla tutela del segreto.
 
 segreto l’autorità esamina se l’interesse fatto valere è degno di essere protetto. Se la
 sua valutazione è in contrasto con la richiesta presentata da chi ha fornito
-l’informazione, l’autorità, sentito quest’ultimo, gli comunica mediante decisione per
-quali dati non riconosce un interesse degno di essere protetto.
 
 16
 
@@ -1217,6 +1218,8 @@ Emissione deliberata nell’ambiente
 
 814.911
 
+l’informazione, l’autorità, sentito quest’ultimo, gli comunica mediante decisione per
+quali dati non riconosce un interesse degno di essere protetto.
 5 I seguenti dati non sono in alcun caso confidenziali:
 
 a.
@@ -1357,6 +1360,8 @@ Art. 40
 
 dinanza, segnatamente in merito all’esecuzione e alla registrazione dei controlli autonomi nonché al contenuto e all’estensione dell’informazione degli acquirenti.
 Consulta previamente l’UFSP, l’UFV, l’UFAG, la CFSB e i Cantoni.
+2 In collaborazione con l’UFSP, provvede affinché siano organizzate periodicamente
+manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
 37
 
@@ -1367,9 +1372,6 @@ RS 172.311
 Emissione deliberata nell’ambiente
 
 814.911
-
-2 In collaborazione con l’UFSP, provvede affinché siano organizzate periodicamente
-manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
 Capitolo 4: Disposizioni finali
 Art. 41
@@ -2062,7 +2064,7 @@ Art. 12 cpv. 1bis
 30
 
 RS 916.161. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 916.171. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5. RU 2001 522 art. 33].
 RS 916.307. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 916.445.2. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
