@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20020101-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verkehrsregelnverordnung
 741.11
 
 (VRV)1
-vom 13. November 1962 (Stand am 20. November 2001)
+vom 13. November 1962 (Stand am 4. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 57 und 106 Absatz 1 des Strassenverkehrsgesetzes vom
@@ -49,9 +49,7 @@ gung einer Fahrzeugkolonne Raum bieten (Art. 74 SSV).7
 6 Radwege sind die für Radfahrer bestimmten, von der Fahrbahn durch
 bauliche Massnahmen getrennten und entsprechend signalisierten
 Wege (Art. 33 Abs. 1 SSV).8
-7 Radstreifen sind die für Radfahrer bestimmten Fahrstreifen, die nor-
 
-malerweise durch gelbe unterbrochene oder ausnahmsweise durch ununterbrochene Linien gekennzeichnet sind (Art. 74 Abs. 5 SSV).9
 AS 1962 1364
 1
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
@@ -70,8 +68,6 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 8
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
-9
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 
 1
 
@@ -79,6 +75,9 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1
 
 Strassenverkehr
 
+7 Radstreifen sind die für Radfahrer bestimmten Fahrstreifen, die nor-
+
+malerweise durch gelbe unterbrochene oder ausnahmsweise durch ununterbrochene Linien gekennzeichnet sind (Art. 74 Abs. 5 SSV).9
 8 Verzweigungen sind Kreuzungen, Gabelungen oder Einmündungen
 
 von Fahrbahnen. Das Zusammentreffen von Rad- oder Feldwegen, von
@@ -117,22 +116,20 @@ Art. 3
 Bedienung
 des Fahrzeugs
 
-(Art. 31 Abs. 1 SVG)
-
-1 Der Fahrzeugführer muss seine Aufmerksamkeit der Strasse und dem
-
-Verkehr zuwenden. Er darf beim Fahren keine Verrichtung vornehmen, welche die Bedienung des Fahrzeugs erschwert. Er hat ferner dafür zu sorgen, dass seine Aufmerksamkeit weder durch Radio noch andere Tonwiedergabegeräte beeinträchtigt wird.12
-2 Die Führer von Gesellschaftswagen dürfen im dichten Verkehr oder
-
-auf schwierigen Strassen die Fahrgäste nicht über Sehenswürdigkeiten
-u. dgl. orientieren. Sie dürfen kein Handmikrophon verwenden.
-
+9
 10
 11
 12
 
 2
 
+(Art. 31 Abs. 1 SVG)
+
+1 Der Fahrzeugführer muss seine Aufmerksamkeit der Strasse und dem
+
+Verkehr zuwenden. Er darf beim Fahren keine Verrichtung vornehmen, welche die Bedienung des Fahrzeugs erschwert. Er hat ferner dafür zu sorgen, dass seine Aufmerksamkeit weder durch Radio noch andere Tonwiedergabegeräte beeinträchtigt wird.12
+
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980
 (AS 1979 1583).
 Fassung gemäss Anhang Ziff. 1 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
@@ -144,6 +141,10 @@ Dritter Satz eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. 
 
 Verkehrsregelnverordnung
 
+2 Die Führer von Gesellschaftswagen dürfen im dichten Verkehr oder
+
+auf schwierigen Strassen die Fahrgäste nicht über Sehenswürdigkeiten
+u. dgl. orientieren. Sie dürfen kein Handmikrophon verwenden.
 3 Die Führer von Motorfahrzeugen, Motorfahrrädern und Fahrrädern
 
 dürfen die Lenkvorrichtung, die Radfahrer überdies die Pedale nicht
@@ -157,17 +158,16 @@ Einlageblatt darf nur einmal verwendet werden; freiwillige Vermerke
 dürfen die Auswertung nicht erschweren. Es müssen genügend leere
 Einlageblätter mitgeführt werden.14
 Art. 3a15
+Tragen von
+Sicherheitsgurten
 
 (Art. 57 Abs. 5 SVG)16
 
 1 In Personenwagen, Lieferwagen,
-Tragen von
-Sicherheitsgurten
 
 Kleinbussen und leichten Sattelschleppern müssen Führer und mitfahrende Personen die vorhandenen
 Sicherheitsgurten während der Fahrt tragen. Für das Mitführen von
 Kindern bis zu zwölf Jahren gelten die Absätze 3 und 4.17 18
-
 2 Von der Regelung in Absatz 1 sind ausgenommen:19
 
 a.20 Personen, die durch ein ärztliches Zeugnis nachweisen, dass
@@ -182,8 +182,6 @@ ihnen das Tragen der Sicherheitsgurten nicht zugemutet werden kann;
 18
 19
 20
-21
-22
 
 b.
 
@@ -199,14 +197,6 @@ d.
 
 Führer und Mitfahrer bei Fahrten auf Feld- und Waldwegen,
 wenn nicht schneller als 25 km/h gefahren wird;
-
-e.
-
-...21
-
-f.22
-
-Taxiführer, während sie Kunden befördern;
 
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 Eingefügt durch Art. 36 Ziff. I des BRB vom 27. Aug. 1969 über administrative
@@ -224,8 +214,6 @@ Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Okt. 1994
 (AS 1994 816).
 Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. Okt. 1994
 (AS 1994 816).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 
 3
 
@@ -233,6 +221,11 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1
 
 Strassenverkehr
 
+e.
+
+...21
+
+f.22 Taxiführer, während sie Kunden befördern;
 g.
 
 Führer und Mitfahrer von Feuerwehr-, Sanitäts- und Polizeifahrzeugen im Notfalleinsatz;
@@ -264,6 +257,8 @@ wagen sowie von Kleinmotorrädern müssen während der Fahrt nach
 den Bestimmungen des ECE-Reglements Nr. 2228 geprüfte Schutzhelme tragen.29
 2 Von der Regelung in Absatz 1 sind ausgenommen:30
 
+21
+22
 23
 24
 25
@@ -296,11 +291,8 @@ d.
 Führer und Mitfahrer bei Fahrten auf Feld- und Waldwegen,
 wenn nicht schneller als 25 km/h gefahren wird;
 
-e.
-
-Kinder unter sieben Jahren, sofern sie mitfahren dürfen
-(Art. 63);
-
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 SR 741.41 Anhang 2
 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
 der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2002 (AS 2000 2883).
@@ -317,6 +309,11 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1
 741.11
 
 Verkehrsregelnverordnung
+
+e.
+
+Kinder unter sieben Jahren, sofern sie mitfahren dürfen
+(Art. 63);
 
 f.31 Führer und Mitfahrer von Motorschlitten und dreirädrigen
 Kleinmotorrädern sowie von Motorrädern, Kleinmotorrädern
@@ -370,9 +367,6 @@ Für die Warnsignale vgl. Art 29 Abs. 2.38
 4 Bei der Begegnung mit Tierfuhrwerken und Tieren hat er so zu fah-
 
 ren, dass die Tiere nicht erschreckt werden.
-5 Der Fahrzeugführer darf ohne zwingende Gründe nicht so langsam
-
-fahren, dass er einen gleichmässigen Verkehrsfluss hindert.
 31
 32
 33
@@ -399,6 +393,9 @@ Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 
 
 Strassenverkehr
 
+5 Der Fahrzeugführer darf ohne zwingende Gründe nicht so langsam
+
+fahren, dass er einen gleichmässigen Verkehrsfluss hindert.
 Art. 4a39
 Allgemeine
 Höchstgeschwindigkeiten;
@@ -3422,11 +3419,7 @@ Bundes und für Import- und grenzüberschreitende Transitfahrten,
 nötigenfalls nach Anhörung der Kantone.233 Ausgenommen sind die
 Bewilligungen nach Artikel 83.234 Das ASTRA kann die Zollämter
 ermächtigen, Fahrten im grenznahen Gebiet (Art. 80 Abs. 4) zu bewilligen.235
-4 Bewilligungen nach Anhang 6 Ziffer II. 3 des Abkommens vom
-2. Mai 1992236 zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Wirtschaftsgemeinschaft über den Güterverkehr auf
-Strasse und Schiene (Überlaufsystem) werden vom Bundesamt für
-Verkehr erteilt.237
+4 ...236
 
 Art. 80
 Übermasse und
@@ -3434,21 +3427,25 @@ Uebergewichte
 
 1 Ausnahmen von den gesetzlichen Höchstmassen und Höchstgewich-
 
-ten (Art. 64–67) sind nur zulässig:238
+ten (Art. 64–67) sind nur zulässig:237
 a.
 
 für die Überführung und Verwendung von Ausnahmefahrzeugen, namentlich Arbeitsfahrzeugen, die wegen ihrer Zweckbestimmung den Vorschriften nicht entsprechen können;
 
-b.239 für die Beförderung eines unteilbaren Gutes, wenn die Vorschriften trotz Verwendung geeigneter Fahrzeuge nicht eingehalten werden können; von dieser Regel kann zur Vermeidung
+b.238 für die Beförderung eines unteilbaren Gutes, wenn die Vorschriften trotz Verwendung geeigneter Fahrzeuge nicht eingehalten werden können; von dieser Regel kann zur Vermeidung
 eines zweiten Transportes abgewichen werden, wenn ein
 Arbeitsmotorwagen eigene Bestandteile, z. B. Kranarme, mitführt.
 2 Wird der Verkehr erheblich behindert, so ist die Bewilligung zu ver-
 
 weigern, ausser wenn die Wahl eines andern Verkehrsmittels wegen
 der Natur des Gutes, der Dringlichkeit der Fahrt, der Länge des Weges
-oder wegen Umladeschwierigkeiten usw. unzumutbar wäre.240
-3 Innerhalb des Kantonsgebietes kann die kantonale Behörde auf Strassen mit einer signalisierten Höchstbreite Fahrten mit breiteren Fahrzeugen bewilligen, soweit die Strassenverhältnisse es zulassen.241
+oder wegen Umladeschwierigkeiten usw. unzumutbar wäre.239
+3 Innerhalb des Kantonsgebietes kann die kantonale Behörde auf Strassen mit einer signalisierten Höchstbreite Fahrten mit breiteren Fahrzeugen bewilligen, soweit die Strassenverhältnisse es zulassen.240
+4 Im grenzüberschreitenden Verkehr (Art. 79 Abs. 3) können Ausnah-
 
+men bis zu den im Ausland zulässigen Massen und Gewichten bewilligt werden für Fahrten zwischen der Grenze und einer Umlade- oder
+Lagerstelle (z. B. Huckepack-Terminal, Zollfreilager) innerhalb eines
+grenznahen Gebietes, das vom Eidgenössischen Departement für
 231
 232
 233
@@ -3459,15 +3456,14 @@ oder wegen Umladeschwierigkeiten usw. unzumutbar wäre.240
 238
 239
 240
-241
 
 SR 741.272
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
 Eingefügt durch Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-SR 0.740.71
-Eingefügt durch Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Okt. 1992 (AS 1993 1142).
+Eingefügt durch Ziff. I der V vom 1. Juli 1992 (AS 1993 1142). Aufgehoben durch Ziff. I
+der V vom 15. Juni 2001 (AS 2002 1180).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
@@ -3479,14 +3475,9 @@ Fassung gemäss Ziff. I der V vom 3. Dez. 1990, in Kraft seit 1. Febr. 1991 (AS 
 
 Strassenverkehr
 
-4 Im grenzüberschreitenden Verkehr (Art. 79 Abs. 3) können Ausnah-
-
-men bis zu den im Ausland zulässigen Massen und Gewichten bewilligt werden für Fahrten zwischen der Grenze und einer Umlade- oder
-Lagerstelle (z. B. Huckepack-Terminal, Zollfreilager) innerhalb eines
-grenznahen Gebietes, das vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation umschrieben wird. Eine
-genügende polizeiliche Überwachung muss gewährleistet sein.242
-Art. 81243
-Art. 82244
+Umwelt, Verkehr, Energie und Kommunikation umschrieben wird. Eine genügende polizeiliche Überwachung muss gewährleistet sein.241
+Art. 81242
+Art. 82243
 Bedingungen für
 Ausnahmeanhänger
 
@@ -3494,53 +3485,34 @@ Ausnahmeanhänger
 
 der Ausnahmeanhänger
 gilt Artikel 67 Absatz 5 oder das in der Bewilligung nach Artikel 78
-eingetragene Gesamtzugsgewicht.245
+eingetragene Gesamtzugsgewicht.244
 
 2 Beim Mitführen eines Ausnahmeanhängers ist kein weiterer Anhän-
 
 ger zulässig. Die Behörde kann jedoch in begründeten Fällen an
 Traktoren und Lastwagen höchstens zwei Ausnahmeanhänger, an den
 übrigen Motorfahrzeugen – ausser an Motorrädern – höchstens zwei
-kleine fahrbare Behälter bewilligen.246 Zwei Schaustellerwagen können bewilligt werden, auch wenn die gesetzliche Höchstlänge für Anhängerzüge überschritten wird.
+kleine fahrbare Behälter bewilligen.245 Zwei Schaustellerwagen können bewilligt werden, auch wenn die gesetzliche Höchstlänge für Anhängerzüge überschritten wird.
 3 Die Bewilligung für Ausnahmeanhänger, ausgenommen fahrbare Be-
 
 hälter (Art. 77 Abs. 4), wird auf den Anhänger ausgestellt und auf bestimmte Zugfahrzeuge beschränkt.
-Art. 83247
-1 Im unbegleiteten kombinierten Verkehr kann die Beförderung von
+Art. 83246
 Beförderung
-von EisenbahnLadebehältern (Container, Wechselaufbau) oder die Überführung eines
-wagen und
-Ladebehältern im Sattelanhängers von oder zu einer beliebigen schweizerischen Umlaunbegleiteten
-destation der Bahn bis zu einem Gesamtzugsgewicht von 44 t bewilligt
+von Eisenbahnwagen und
+Ladebehältern im
+unbegleiteten
 kombinierten
 Verkehr
+
+1 Im unbegleiteten kombinierten Verkehr kann die Beförderung von
+
+Ladebehältern (Container, Wechselaufbau) oder die Überführung eines
+Sattelanhängers von oder zu einer beliebigen schweizerischen Umladestation der Bahn bis zu einem Gesamtzugsgewicht von 44 t bewilligt
 werden.
 2 Sonderregelungen für Fahrten von und zu schweizerischen Häfen, für
 
 Fahrten im grenznahen Gebiet (Art. 80 Abs. 4) sowie für in Grenznähe
 liegende ausländische Umladestationen bleiben vorbehalten.
-
-242
-243
-244
-245
-246
-
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
-technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-247 Fassung gemäss Art. 59 Ziff. 1 der Schwerverkehrsabgabeverordnung vom 6. März 2000,
-in Kraft seit 1. Jan. 2001 (SR 641.811).
-
-50
-
-Verkehrsregelnverordnung
-
-741.11
-
 3 Die
 
 Beförderung von Eisenbahnwagen mit Rollschemeln auf der
@@ -3549,6 +3521,28 @@ Strasse kann von oder zu einer beliebigen schweizerischen Umladestation der Bahn
 4 Fahrziel (Empfänger) und genaue Fahrstrecke sind in jedem Fall in
 
 der Bewilligung anzugeben.
+
+241
+242
+243
+244
+245
+
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+246 Fassung gemäss Art. 59 Ziff. 1 der Schwerverkehrsabgabeverordnung vom 6. März 2000,
+in Kraft seit 1. Jan. 2001 (SR 641.811).
+
+50
+
+Verkehrsregelnverordnung
+
+741.11
+
 Art. 84
 Schutzanordnungen
 
@@ -3576,7 +3570,7 @@ ausserhalb der Fahrbahn.
 
 schritten oder ist die Geschwindigkeit auf 30 km/h oder weniger begrenzt, so dürfen in Ortschaften mit mehr als 15 000 Einwohnern zu
 den folgenden Zeiten keine Ausnahmefahrzeuge verkehren und keine
-Ausnahmetransporte durchgeführt werden:248
+Ausnahmetransporte durchgeführt werden:247
 a.
 
 von 07.00 Uhr bis 08.30 Uhr;
@@ -3589,14 +3583,26 @@ c.
 
 von 17.00 Uhr bis 19.00 Uhr.
 
-Die örtlichen Behörden können Ausnahmen gestatten.249
+Die örtlichen Behörden können Ausnahmen gestatten.248
 3 Mit Ausnahmefahrzeugen und auf Ausnahmetransporten darf aus
 zwingenden Gründen und bei genügenden Sicherheitsmassnahmen
 von den Verkehrsregeln sowie signalisierten oder markierten Anordnungen abgewichen werden. Dies gilt sinngemäss für Fahrzeuge zum
 Bau, Unterhalt und Reinigung der Strasse.
 
+3. Abschnitt: Landwirtschaftliche Fahrzeuge
+(Art. 57 Abs. 1 SVG)
+
+Art. 86
+Zulässige
+Fahrten
+
+247
 248
-249
+
+1 Mit landwirtschaftlichen Motorfahrzeugen und Anhängern, im fol-
+
+genden landwirtschaftliche Fahrzeuge genannt, dürfen auf öffentlichen
+Strassen nur landwirtschaftliche Fahrten durchgeführt werden, nämlich:
 
 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
@@ -3607,17 +3613,6 @@ Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 816).
 
 Strassenverkehr
 
-3. Abschnitt: Landwirtschaftliche Fahrzeuge
-(Art. 57 Abs. 1 SVG)
-
-Art. 86
-Zulässige
-Fahrten
-
-1 Mit landwirtschaftlichen Motorfahrzeugen und Anhängern, im fol-
-
-genden landwirtschaftliche Fahrzeuge genannt, dürfen auf öffentlichen
-Strassen nur landwirtschaftliche Fahrten durchgeführt werden, nämlich:
 a.
 
 Gütertransporte im Zusammenhang mit der Bewirtschaftung
@@ -3649,7 +3644,7 @@ die Gärtnereien;
 
 d.
 
-die Imkereien.250
+die Imkereien.249
 
 3 Landwirtschaftliche Fahrzeuge dürfen auch zu landwirtschaftlichen
 
@@ -3669,11 +3664,6 @@ des Betriebes, namentlich zwischen Hof und Feld und Wald.
 Bewirtschaftung eines landwirtschaftlichen Betriebes gehören
 auch die folgenden Fahrten, wenn sie nicht für Lieferanten oder Abnehmer erfolgen, die mit dem Transportgut gewerbsmässig Handel
 treiben, es gewerbsmässig herstellen oder verarbeiten:
-
-250
-
-52
-
 a.
 
 Zu- und Abfuhr von Betriebsmitteln wie Futter, Streue, Dünger und Samen, von land- und hauswirtschaftlichen Maschinen
@@ -3688,13 +3678,7 @@ c.
 
 Abfuhr der Produkte des Betriebes zur Verarbeitung oder Verwertung bis zum ersten Abnehmer;
 
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-
-Verkehrsregelnverordnung
-
 d.
-
-741.11
 
 Transporte für eine Kiesgrube, einen Torfstich, eine Schweine-, Geflügel- oder Bienenhaltung, die als Nebengewerbe zu
 einem Landwirtschaftsbetrieb gehören.
@@ -3704,8 +3688,18 @@ einem Landwirtschaftsbetrieb gehören.
 bes sind gleichgestellt:
 a.
 
+249
+
+52
+
 Transporte für Meliorationen oder Neulandgewinnung, Güterzusammenlegungen und Rodungen zur landwirtschaftlichen
 Nutzung des Bodens;
+
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+
+Verkehrsregelnverordnung
+
+741.11
 
 b.
 
@@ -3716,10 +3710,10 @@ c.
 
 Transporte im Zusammenhang mit Gemeindewerk und Fronarbeiten, zu denen der Fahrzeughalter gegenüber dem Gemeinwesen verpflichtet ist;
 
-d.251 Transporte von Brennholz und sogenanntem Bürgerholz vom
+d.250 Transporte von Brennholz und sogenanntem Bürgerholz vom
 Wald zum ersten Abnehmer;
-e.252 Fahrten für die Feuerwehr und den Zivilschutz;
-f.253 unentgeltliche Fahrten, die gemeinnützigen Zwecken oder der
+e.251 Fahrten für die Feuerwehr und den Zivilschutz;
+f.252 unentgeltliche Fahrten, die gemeinnützigen Zwecken oder der
 Erhaltung alter landwirtschaftlicher Fahrzeuge als technisches
 Kulturgut dienen.
 Art. 88
@@ -3746,20 +3740,6 @@ oder in Zusammenhang stehen mit gewerblichen Aufgaben
 öffentlicher Verwaltungen, ausgenommen in den Fällen von
 Artikel 87 Absatz 3.
 
-251
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
-252 Eingefügt durch Ziff. I der V vom 7. April 1982 (AS 1982 531).
-253 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
-der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2883).
-
-53
-
-741.11
-
-Strassenverkehr
-
 Art. 89
 Genossenschaften
 
@@ -3768,13 +3748,27 @@ Fahrzeuge halten und damit landwirtschaftliche Fahrten und Arbeiten
 für Genossenschaftsmitglieder oder andere Landwirte ausführen. Die
 Fahrzeuge dürfen dagegen nicht für einen Handels- oder Gewerbebetrieb der Genossenschaft verwendet werden.
 
+250
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
+251 Eingefügt durch Ziff. I der V vom 7. April 1982 (AS 1982 531).
+252 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 816). Fassung gemäss Ziff. I
+der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2883).
+
+53
+
+741.11
+
+Strassenverkehr
+
+Art. 90
 Ausnahmebewilligungen
 
 1 Die kantonale Behörde kann die gewerbliche Verwendung landwirt-
 
-Art. 90
 schaftlicher Fahrzeuge bewilligen:
-a.254 zu Fahrten für Staat und Gemeinde, namentlich für Bau und
+a.253 zu Fahrten für Staat und Gemeinde, namentlich für Bau und
 Unterhalt von Strassen und Wegen, für Kehrichtabfuhr und
 Schneeräumung;
 b.
@@ -3797,38 +3791,43 @@ zustellen, eine weitere dem ASTRA zuhanden der interessierten Bundesstellen.
 (Art. 2 Abs. 2 SVG)
 *
 
-...255
+...254
 
 Art. 91
 Grundsatz
 
 1 Das Sonntagsfahrverbot gilt an allen Sonntagen und an den folgen-
 
-den Feiertagen: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingst254
-255
+den Feiertagen: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. August, Weihnachten und am 26. Dezember, wenn Weihnachten nicht auf einen Montag oder Freitag fällt. Wird in einem
+Kanton oder Kantonsteil einer dieser Tage nicht gefeiert, so gilt dort
+auch das Sonntagsfahrverbot nicht.255
+2 Das Nachtfahrverbot gilt von 22.00 bis 05.00 Uhr.256
 
-54
+253
+254
+255
 
 Fassung gemäss Ziff. I der V vom 7. April 1982 (AS 1982 531).
 Note aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
+Fassung gemäss Art. 4 der V vom 30. Mai 1994 über den Bundesfeiertag, in Kraft
+seit 1. Juli 1994 (SR 116).
+256 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+
+54
 
 Verkehrsregelnverordnung
 
 741.11
 
-montag, 1. August, Weihnachten und am 26. Dezember, wenn Weihnachten nicht auf einen Montag oder Freitag fällt. Wird in einem
-Kanton oder Kantonsteil einer dieser Tage nicht gefeiert, so gilt dort
-auch das Sonntagsfahrverbot nicht.256
-2 Das Nachtfahrverbot gilt von 22.00 bis 05.00 Uhr.257
 3 Unter das Sonntags- und Nachtfahrverbot fallen:
 
-a.258 Schwere Motorwagen (Art. 10 Abs. 2 VTS);
+a.257 Schwere Motorwagen (Art. 10 Abs. 2 VTS);
 b.
 
 gewerbliche Traktoren und Arbeitsmotorwagen;
 
-c.259 Sattelmotorfahrzeuge mit einem zulässigen Gesamtzugsgewicht (Art. 7 Abs. 6 VTS) von über 5 t;
-d.260 Fahrzeuge, die einen Anhänger mit einem zulässigen Gesamtgewicht (Art. 7 Abs. 4 VTS) von mehr als 3,5 t mitführen.261
+c.258 Sattelmotorfahrzeuge mit einem zulässigen Gesamtzugsgewicht (Art. 7 Abs. 6 VTS) von über 5 t;
+d.259 Fahrzeuge, die einen Anhänger mit einem zulässigen Gesamtgewicht (Art. 7 Abs. 4 VTS) von mehr als 3,5 t mitführen.260
 4 Vom Sonntags- und Nachtfahrverbot sind ausgenommen:
 
 a.
@@ -3844,37 +3843,40 @@ c.
 Fahrzeuge, die einen Sattelanhänger mit einem zum Wohnen
 dienenden Aufbau mitführen;
 
-d.262 Fahrten der Feuerwehr, des Zivilschutzes, der Sanität, der
+d.261 Fahrten der Feuerwehr, des Zivilschutzes, der Sanität, der
 Polizei, des Militärs und der Schweizerischen Post sowie
 Fahrten zur Hilfeleistung bei Katastrophen;
-e.263 Gewerbliche Traktoren, Motorkarren und Arbeitskarren sowie
-deren Anhänger, sofern die Fahrzeuge während den Verbotszeiten ausschliesslich für landwirtschaftliche Fahrten verwendet werden (Art. 86 ff.).264
+e.262 Gewerbliche Traktoren, Motorkarren und Arbeitskarren sowie
+deren Anhänger, sofern die Fahrzeuge während den Verbotszeiten ausschliesslich für landwirtschaftliche Fahrten verwendet werden (Art. 86 ff.).263
 5 Zulässig sind ferner Fahrten zur Hilfeleistung bei Unfällen, Fahrzeugpannen und Betriebsstörungen, namentlich in öffentlichen Transportunternehmungen und im Flugverkehr. Überschreiten die Fahrten
 den Lokalverkehr, so ist die Bestätigung des nächsten Polizeipostens
 mitzuführen.
-6 ...265
+6 ...264
+7 Wer in der Verbotszeit fahren darf, hat jede vermeidbare Ruhestörung zu unterlassen, z. B. unnötige Fahrmanöver.
 
-256
+Art. 92
+Ausnahmen
 
-Fassung gemäss Art. 4 der V vom 30. Mai 1994 über den Bundesfeiertag, in Kraft
-seit 1. Juli 1994 (SR 116).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
+1 Ausnahmen vom Sonntags- und Nachtfahrverbot sind nur zulässig,
+
+wenn die Fahrt am Sonntag oder zur Nachtzeit dringend ist und weder
+
+257
+258
+259
+260
+261
+
 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
 Eingefügt durch Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 Fassung gemäss Ziff. II 44 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
-263 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+262 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
-264 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
-265 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
-257
-258
-259
-260
-261
-262
+263 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2404).
+264 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2883).
 
 55
 
@@ -3882,32 +3884,22 @@ Fassung gemäss Ziff. II 44 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 
 Strassenverkehr
 
-7 Wer
-
-in der Verbotszeit fahren darf, hat jede vermeidbare Ruhestörung zu unterlassen, z. B. unnötige Fahrmanöver.
-Art. 92
-
-Ausnahmen
-
-1 Ausnahmen vom Sonntags- und Nachtfahrverbot sind nur zulässig,
-
-wenn die Fahrt am Sonntag oder zur Nachtzeit dringend ist und weder
 durch organisatorische Massnahmen noch durch die Wahl eines andern Verkehrsmittels vermieden werden kann.
 2 Der Standortkanton oder der Kanton, wo die bewilligungspflichtige
 
 Fahrt beginnt, erteilt die Ausnahmebewilligung mit Gültigkeit für die
 ganze Schweiz. Die Zuständigkeit des Standortkantons entfällt, wenn
 sein Gebiet nicht berührt wird. Für Fahrzeuge des Bundes ist das
-ASTRA zuständig; es kann auch über Gesuche aus dem Ausland entscheiden.266
+ASTRA zuständig; es kann auch über Gesuche aus dem Ausland entscheiden.265
 3 Unter den Bedingungen von Absatz 1 werden Nachtfahrbewilligungen erteilt:
 
 a.
 
 zur Beförderung von Lebensmitteln (Art. 3 des BG vom
-9. Okt. 1992267 über Lebensmittel und Gebrauchsgegenstände,
+9. Okt. 1992266 über Lebensmittel und Gebrauchsgegenstände,
 LMG), die nicht tiefgekühlt, ultrahocherhitzt oder sterilisiert
 sind (Art. 11 und 13 der Lebensmittelverordnung vom 1. März
-1995268, LMV) und deren Verbrauchsfrist (Art. 25 und 26
+1995267, LMV) und deren Verbrauchsfrist (Art. 25 und 26
 LMV) höchstens 30 Tage beträgt;
 
 b.
@@ -3934,41 +3926,50 @@ Telekomleitungen);
 
 g.
 
-zur Verschiebung von verkehrsstörenden Ausnahmefahrzeugen und Ausnahmetransporten.269
+zur Verschiebung von verkehrsstörenden Ausnahmefahrzeugen und Ausnahmetransporten.268
 
 4 Bewilligungen
 
 für Sonntagsfahrten dürfen bei Vorliegen triftiger
 Gründe in den Fällen gemäss Absatz 3 erteilt werden und ferner für
 dringliche Fahrten bei Veranstaltungen, namentlich zum Transport von
+Lebensmitteln und Getränken. Sofern zwei aufeinanderfolgende Tage
+unter das Sonntagsfahrverbot fallen (Art. 91 Abs. 1), kann für den
+zweiten Tag eine Bewilligung zur Beförderung von Lebensmitteln
+(Abs. 3 Bst. a) erteilt werden.269
 
+265
 266
+267
+268
+269
+
+56
 
 Fassung des Satzes gemäss Anhang 1 Ziff. II 4 der V vom 19. Juni 1995 über die
 technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-267 SR 817.0
-268 SR 817.02
-269 Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+SR 817.0
+SR 817.02
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
-
-56
+Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2883).
 
 Verkehrsregelnverordnung
 
 741.11
 
-Lebensmitteln und Getränken. Sofern zwei aufeinanderfolgende Tage
-unter das Sonntagsfahrverbot fallen (Art. 91 Abs. 1), kann für den
-zweiten Tag eine Bewilligung zur Beförderung von Lebensmitteln
-(Abs. 3 Bst. a) erteilt werden.270
-5 Zu weiteren Fahrten dürfen Ausnahmebewilligungen nur mit Zustimmung des ASTRA erteilt werden. In einem dringenden Fall kann
+5 Zu
+
+weiteren Fahrten dürfen Ausnahmebewilligungen nur mit Zustimmung des ASTRA erteilt werden. In einem dringenden Fall kann
 der Kanton eine unerlässliche Fahrt von sich aus gestatten unter Mitteilung an das ASTRA.
+
 6 Die Bewilligung wird erteilt für den Transport auf kürzester Strecke
 
 und nötigenfalls für eine kurze Leerfahrt.
 7 Bei jedem bewilligten Transport kann ein Viertel des Ladevolumens
 
-mit andern Waren aufgefüllt werden.271
+mit andern Waren aufgefüllt werden.270
 Art. 93
 Verfahren
 
@@ -3980,12 +3981,12 @@ werden. Die Dauerbewilligungen sind auf höchstens zwölf Monate zu
 befristen; bei unveränderten Verhältnissen darf die Gültigkeitsdauer
 dreimal verlängert werden. Von den Einzelbewilligungen für mehrere
 Fahrten und von den neu ausgestellten Dauerbewilligungen ist dem
-ASTRA und, bei interkantonalen Fahrten, auch den berührten Kantonen eine Kopie zuzustellen.272
+ASTRA und, bei interkantonalen Fahrten, auch den berührten Kantonen eine Kopie zuzustellen.271
 
 2 In der Bewilligung sind anzugeben: Art des Ladegutes, Lade- und
 Bestimmungsort, Fahrstrecke und Zeit der Fahrt; es ist das Formular
 «Sonderbewilligung» (Art. 150 Abs. 2 Bst. f der V vom 27. Okt.
-1976273 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr VZV) zu verwenden.274 275
+1976272 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr VZV) zu verwenden.273 274
 3 Wird die Bewilligung verweigert, so kann gegen den letztinstanzli-
 
 chen kantonalen Entscheid innert 30 Tagen Beschwerde an das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation erhoben werden. Wird die Bewilligung erteilt, so können die
@@ -3999,10 +4000,7 @@ sie missbraucht wurde oder bewilligte Fahrten nicht mehr nötig sind.
 272
 273
 274
-275
 
-Zweiter Satz eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2883).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2883).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810).
@@ -4087,13 +4085,13 @@ Ausnahmen
 
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 
-Kommunikation kann für die Durchführung dieser Verordnung technische Einzelheiten regeln und Weisungen erlassen. In besonderen Fällen kann das ASTRA Ausnahmen von einzelnen Bestimmungen, namentlich für die Verwendung der Fahrzeuge, gestatten.276 277
+Kommunikation kann für die Durchführung dieser Verordnung technische Einzelheiten regeln und Weisungen erlassen. In besonderen Fällen kann das ASTRA Ausnahmen von einzelnen Bestimmungen, namentlich für die Verwendung der Fahrzeuge, gestatten.275 276
 2 Sondervorschriften
 
 für den militärischen Strassenverkehr bleiben
 
 vorbehalten.
-Art. 98278
+Art. 98277
 Art. 99
 Inkrafttreten,
 Aufhebung bisherigen Rechts
@@ -4103,22 +4101,22 @@ Aufhebung bisherigen Rechts
 1 Diese Verordnung tritt am 1. Januar 1963 in Kraft.
 2 Am gleichen Tage treten die noch nicht in Geltung stehenden Be-
 
-stimmungen des SVG und das Bundesgesetz vom 23. Juni 1961279 betreffend Änderung des Bundesgesetzes über den Strassenverkehr in
+stimmungen des SVG und das Bundesgesetz vom 23. Juni 1961278 betreffend Änderung des Bundesgesetzes über den Strassenverkehr in
 Kraft. Artikel 12 des SVG ist jedoch auf Motorfahrzeuge und Anhänger erst anwendbar, wenn der Bundesrat die erforderlichen Ausführungsvorschriften erlässt.
-3 Aufgehoben sind das Bundesgesetz vom 15. März 1932280 über den
+3 Aufgehoben sind das Bundesgesetz vom 15. März 1932279 über den
 
 Motorfahrzeug- und Fahrradverkehr sowie alle Verkehrsregeln des
 bisherigen Rechts, ferner der Bundesratsbeschluss vom 14. Februar
-1939281 über die zum Transport von lebenden Tieren verwendeten
+1939280 über die zum Transport von lebenden Tieren verwendeten
 Motorfahrzeuge.
 
-276
+275
 
+276
 277
 278
 279
 280
-281
 
 Fassung des zweiten Satzes gemäss Anhang Ziff. 6 der Organisationsverordnung vom
 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und
@@ -4144,14 +4142,14 @@ oder dessen Ausführungsvorschriften nicht widersprechen. Das Eidgenössische De
 auf.
 
 Schlussbestimmungen der Änderung
-vom 25. Januar 1989282
+vom 25. Januar 1989281
 Zu Art. 3b Abs. 3
 Die Helmtrag-Pflicht für die Führer von Motorfahrrädern gilt ab 1. Januar 1990.
 Zu Art. 41 Abs. 1 und 1bis
 Artikel 41 Absätze 1 und 1bis gilt ab 1. Juli 1989.
 
 Schlussbestimmungen der Änderung
-vom 22. Dezember 1993283
+vom 22. Dezember 1993282
 1 Für die vor dem 1. Juli 1994 immatrikulierten Motorwagen mit
 Selbstzündungsmotor (ausgenommen Arbeitsmotorwagen und landwirtschaftliche Motorwagen) hat der Halter bis zum 1. März 1995 ein
 Abgas-Wartungsdokument zu beschaffen und die erste Abgaswartung
@@ -4161,8 +4159,8 @@ durchführen zu lassen.
 und landwirtschaftlichen Motorwagen mit Selbstzündungsmotoren hat
 der Halter bis zum 1. Juli 1995 ein Abgas-Wartungsdokument zu beschaffen und die erste Abgaswartung durchführen zu lassen.
 
+281
 282
-283
 
 60
 
@@ -4176,12 +4174,12 @@ Verkehrsregelnverordnung
 3 Für Fahrzeuge, die von der Typenprüfung befreit sind und vor dem
 
 1. März 1995 durch Einzelprüfung zum Verkehr zugelassen werden,
-kann die Rauchmessung nach bisherigem Anhang 3 BAV284 erfolgen.
+kann die Rauchmessung nach bisherigem Anhang 3 BAV283 erfolgen.
 4 An Fahrzeugen, die zwischen dem 1. Juli 1994 und dem 28. Februar
 
 1995 erstmals in Verkehr gesetzt werden, kann bei der Abgas-Nachkontrolle vor der ersten Inverkehrsetzung auf eine Rauchmessung verzichtet werden.
 
-284
+283
 
 [AS 1969 821, 1972 1577 1748, 1975 541 Ziff. II 2, 1976 2611, 1979 1922, 1981 572
 Art. 72 Ziff. 3, 1982 495 531 Ziff. II, 1983 627 Art. 88 Ziff. 1, 1984 1338, 1985 608,
@@ -4196,9 +4194,9 @@ vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
 
 Strassenverkehr
 
-Anhang I285
+Anhang I284
 
-285
+284
 
 62
 
@@ -4208,9 +4206,9 @@ Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 816).
 
 Verkehrsregelnverordnung
 
-Anhang II286
+Anhang II285
 
-286
+285
 
 Aufgehoben durch Art. 72 Ziff. 2 der Tierschutzverordnung vom 27. Mai 1981
 (SR 455.1).
