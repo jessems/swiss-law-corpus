@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordinanza del 3 febbraio 1993 concernente l'organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20010101-it-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20011201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20011201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle commissioni federali di ricorso e di arbitrato
 
 173.31
 
-del 3 febbraio 1993 (Stato 19 dicembre 2000)
+del 3 febbraio 1993 (Stato 27 novembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 71a–71c della legge federale sulla procedura amministrativa1 (PA);
@@ -67,8 +67,7 @@ Eleggibilità a giudice
 
 ritto di voto in materia federale, che goda di una reputazione irreprensibile e non sia
 stato dichiarato interdetto o incapace ad esercitare una carica pubblica. I professori
-di università svizzere che non sono cittadini svizzeri sono eleggibili a giudice a
-tempo parziale, ma non a presidente di una commissione o di una camera.
+di università svizzere che non sono cittadini svizzeri sono eleggibili a giudice a tempo parziale, ma non a presidente di una commissione o di una camera.
 2 I presidenti delle commissioni o delle camere e i giudici a tempo pieno devono es-
 
 sere giuristi. Gli altri giudici devono essere giuristi o competenti nel campo di attività della commissione alla quale appartengono.
@@ -112,20 +111,19 @@ sidente o vicepresidente.
 
 le commissioni aventi un
 campo d’attività affine, in particolare in materia di assicurazioni sociali e di contribuzioni.
-
-2
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
 Art. 7
-
-173.31
 
 Nomina
 
 1 Il Consiglio federale nomina i giudici e tra questi il presidente e il vicepresidente
 
 delle commissioni e delle loro camere, su proposta del dipartimento competente secondo l’allegato 1.
+2
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
+173.31
+
 2 Il Consiglio federale provvede a una composizione equilibrata delle commissioni,
 
 in modo che siano equamente rappresentate le cerchie competenti nel campo di attività della commissione, le diversità linguistiche e regionali del Paese, come pure i
@@ -160,27 +158,7 @@ la durata della carica a tempo pieno non è computata sul nuovo periodo amminist
 5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni con-
 
 cernenti il rapporto di servizio dei giudici.
-
-3
-4
-
-5
-
-RS 172.221.10
-[RU 1977 549, 1983 842. RU 1996 1651 art. 21 lett. a]. Vedi ora l’O del 3 giu. 1996
-sulle commissioni extraparlamentari, nonchè gli organi di direzione e i rappresentanti
-della Confederazione (RS 172.31).
-[RU 1952 78, 1957 875, 1970 1 932. RU 1973 1559 art. 12 cpv. 1]. Ora: sono stabilite
-secondo l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni,
-extraparlamentari (RS 172.311).
-
-3
-
-173.31
-
 Art. 9
-
-Autorità giudiziarie federali
 
 Camere
 
@@ -189,6 +167,25 @@ Camere
 esse sbrigano nella composizione di tre o cinque giudici, in camere con membri fissi,
 specializzate, secondo la natura e il carico di lavoro, in un campo di attività.
 2 Il Consiglio federale decide la composizione delle commissioni.
+
+3
+4
+
+5
+
+RS 172.221.10
+[RU 1977 549, 1983 842. RU 1996 1651 art. 21 lett. a]. Vedi ora l’O del 3 giu. 1996
+sulle commissioni extraparlamentari, nonché gli organi di direzione e i rappresentanti
+della Confederazione (RS 172.31).
+[RU 1952 78, 1957 875, 1970 1 932. RU 1973 1559 art. 12 cpv. 1]. Ora: sono stabilite
+secondo l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni, extraparlamentari (RS 172.311).
+
+3
+
+173.31
+
+Autorità giudiziarie federali
+
 3 Il presidente della commissione può, di volta in volta, obbligare un giudice a fun-
 
 gere in seno a una camera della quale non fa parte.
@@ -225,37 +222,25 @@ Segreterie
 
 1 I dipartimenti designano le segreterie delle commissioni d’intesa con i presidenti di
 
-dette commissioni. Sono salvi i casi in cui il diritto federale designa il Consiglio federale quale autorità di nomina. Se il numero dei ricorsi trattati in un anno da una
-commissione in una lingua ufficiale non giustifica l’assunzione di personale per una
-frazione determinata del tempo di lavoro settimanale, il Dipartimento può, per la lingua interessata, indennizzare secondo le necessità un segretario giurista nonché altre
-persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
-quella di un’altra commissione.6
+dette commissioni. Sono salvi i casi in cui il diritto federale designa il Consiglio federale quale autorità di nomina.
 2 Per le commissioni con presidenti comuni sono istituite segreterie comuni.
 3 Le segreterie comprendono segretari giuristi e altre categorie di personale.
 4 Il rapporto di servizio del personale delle segreterie è retto dall’ordinamento dei
 
-funzionari7 e dalla legislazione complementare.
-
-6
-
-7
-
-4
-
-Per. 2 introdotto dal n. I dell’O del 25 ago. 1993, in vigore dal 1° gen. 1994, giusta il n. II
-per la Commissione federale della protezione dei dati e per la Commissione di ricorso dei
-PF retroattivamente il 1° lug. 1993 (RU 1993 2736).
-RS 172.221.10
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
+funzionari6 e dalla legislazione complementare. Se il numero dei ricorsi trattati in un
+anno da una commissione in una lingua ufficiale non giustifica l’assunzione di personale per una frazione determinata del tempo di lavoro settimanale, il Dipartimento
+può, per la lingua interessata, indennizzare secondo le necessità un segretario giurista nonché altre persone della segreteria, nella misura in cui non sia possibile riunire
+la segreteria con quella di un’altra commissione.7
 Art. 12
-
-173.31
 
 Segretari giuristi
 
 1 I segretari giuristi adempiono essenzialmente i seguenti compiti:
+
+6
+7
+
+4
 
 a.
 
@@ -268,6 +253,15 @@ tenuta dei processi verbali;
 c.
 
 gestione della documentazione, informazione dei giudici e trascrizione redazionale delle decisioni destinate alla pubblicazione.
+
+RS 172.221.10
+Per. 2 introdotto dal n. I dell’O del 25 ago. 1993, in vigore dal 1° gen. 1994, giusta il n. II
+per la Commissione federale della protezione dei dati e per la Commissione di ricorso dei
+PF retroattivamente il 1° lug. 1993 (RU 1993 2736).
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
+173.31
 
 2 Nella fase istruttoria i giudici istruttori possono far capo ai segretari giuristi.
 3 I segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il pro-
@@ -311,13 +305,7 @@ partimento.
 nale delle segreterie. Di regola, essa è anche luogo di seduta.
 3 La sede è indicata nell’Annuario federale.
 
-5
-
-173.31
-
 Art. 16
-
-Autorità giudiziarie federali
 
 Contabilità
 
@@ -332,6 +320,12 @@ Segreto d’ufficio
 
 d’ufficio sui fatti di cui vengono a conoscenza nel corso della loro attività al servizio
 delle commissioni e che per loro natura sono confidenziali.
+5
+
+173.31
+
+Autorità giudiziarie federali
+
 2 La commissione o la camera interessata è considerata autorità superiore, autorizzata
 
 ad esonerare dal segreto d’ufficio le persone tenute all’obbligo d’edizione e di testimonianza davanti ad altre autorità giudiziarie (art. 320 n. 2 del Codice penale svizzero8).
@@ -352,9 +346,9 @@ Art. 19
 
 Prescrizioni particolari per le commissioni di arbitrato
 
-1 Se le commissioni deliberano in prima istanza come commissioni di arbitrato, il
+1 Se le commissioni deliberano in prima istanza come commissioni di arbitrato, il ri-
 
-ricorso è sostituito dall’azione, il ricorrente dall’attore e l’istanza inferiore dal convenuto.
+corso è sostituito dall’azione, il ricorrente dall’attore e l’istanza inferiore dal convenuto.
 2 Nella procedura davanti alle commissioni di arbitrato sono ammessi l’intervento
 accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale; in
 questo caso le commissioni procedono conformemente agli articoli 15, 24, 26 e 31
@@ -366,6 +360,18 @@ missione e ogni controparte.
 
 per le commissioni di arbitrato (art. 7–43 PA); le disposizioni relative alla procedura
 di ricorso, che possono essere applicate per analogia in un procedimento giudiziario
+in prima istanza, valgono anche per le commissioni di arbitrato, in particolare gli articoli 51 capoversi 2 e 3, 52, 56, 57, 60 e 63–71 PA.
+Art. 20
+
+Apertura della procedura
+
+1 Il presidente della commissione apre la procedura, confermando per scritto il rice-
+
+vimento del ricorso e, qualora la commissione sia suddivisa in camere, designando la
+camera competente.
+2 Se il presidente della commissione o della camera reputa che il ricorso non sia di
+
+primo acchito inammissibile, invita l’istanza inferiore e le controparti a presentare le
 8
 9
 10
@@ -380,19 +386,6 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-in prima istanza, valgono anche per le commissioni di arbitrato, in particolare gli
-articoli 51 capoversi 2 e 3, 52, 56, 57, 60 e 63–71 PA.
-Art. 20
-
-Apertura della procedura
-
-1 Il presidente della commissione apre la procedura, confermando per scritto il rice-
-
-vimento del ricorso e, qualora la commissione sia suddivisa in camere, designando la
-camera competente.
-2 Se il presidente della commissione o della camera reputa che il ricorso non sia di
-
-primo acchito inammissibile, invita l’istanza inferiore e le controparti a presentare le
 loro osservazioni (art. 57 cpv. 1 PA). Se l’istanza inferiore ha eseguito una procedura di appianamento delle divergenze in base all’articolo 62b della legge del 21
 marzo 199711 sull’organizzazione del Governo e dell’Amministrazione, il presidente
 invita le autorità specializzate che hanno partecipato alla procedura a presentare le
@@ -423,6 +416,18 @@ designa i giudici che partecipano alla decisione e tra questi il giudice incaric
 3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
 
 entro il quale presentare un’eventuale domanda di ricusazione. La decisione in merito spetta alla commissione nella composizione di tre giudici, senza il giudice ricusato (art. 10 cpv. 2 PA).
+Art. 22
+
+Istruzione
+
+1 Il giudice incaricato dell’istruzione, se necessario, chiarisce i fatti e raccoglie le
+
+prove (art. 12 segg. e 29 segg. PA). A questo scopo può emanare decisioni incidentali e, in particolare, ordinare un ulteriore scambio di atti scritti o un dibattimento
+sotto la sua direzione.
+2 Di regola, egli dirige l’istruttoria in modo indipendente; può tuttavia sottoporre de-
+
+terminate questioni pregiudiziali o incidentali agli altri giudici che partecipano alla
+decisione.
 
 11
 12
@@ -435,20 +440,8 @@ Per. introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 
 
 173.31
 
-Art. 22
-
 Autorità giudiziarie federali
 
-Istruzione
-
-1 Il giudice incaricato dell’istruzione, se necessario, chiarisce i fatti e raccoglie le
-
-prove (art. 12 segg. e 29 segg. PA). A questo scopo può emanare decisioni incidentali e, in particolare, ordinare un ulteriore scambio di atti scritti o un dibattimento
-sotto la sua direzione.
-2 Di regola, egli dirige l’istruttoria in modo indipendente; può tuttavia sottoporre de-
-
-terminate questioni pregiudiziali o incidentali agli altri giudici che partecipano alla
-decisione.
 3 Egli sottopone agli altri giudici, che partecipano alla decisione, un proposta scritta
 
 di liquidazione del ricorso.
@@ -490,17 +483,7 @@ giurista competente; il segretario giurista firma la decisione con il presidente
 commissione o della camera oppure con il giudice unico.
 3 Il termine di ricorso decorre dalla notificazione scritta.
 
-13
-
-8
-
-RS 0.101
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
 Art. 26
-
-173.31
 
 Spese processuali
 
@@ -511,6 +494,18 @@ Art. 27
 Carattere definitivo
 
 In quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale o al Tribunale federale delle assicurazioni (art. 99–101 e 129 OG), le decisioni
+13
+14
+
+8
+
+RS 0.101
+RS 172.041.0
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
+173.31
+
 delle commissioni sono definitive; esse acquistano forza di cosa giudicata il giorno
 in cui sono state pronunciate.
 Art. 28
@@ -535,11 +530,9 @@ dei PF e per la Commissione federale della protezione dei dati, con effetto dal 
 
 il 1° gennaio 1994; esse sono tuttavia applicabili dal 1° luglio 1993 per la Commissione di ricorso dei PF e per la Commissione federale della protezione dei dati.16
 
-14
 15
 16
 
-RS 172.041.0
 Nuovo testo del per. 2 giusta il n. I dell’O del 30 giu. 1993, in vigore al 1° lug. 1993
 (RU 1993 2079).
 Nuovo testo giusta il n. I dell’O del 30 giu. 1993, in vigore dal 1° lug. 1993
@@ -558,28 +551,26 @@ Commissioni di ricorso e di arbitrato la cui organizzazione e
 procedura sono determinate dalla presente ordinanza e relative
 unità amministrative competenti
 Dipartimento federale degli affari esteri
-Commissione di ricorso concernente le domande d’indennità nei confronti dell’estero
+Commissione di ricorso concernente le domande d’indennità nei confronti
+dell’estero
 Dipartimento federale dell’interno
 Commissione di ricorso SPF
 Commissione di ricorso in materia di promovimento della ricerca
 Commissione di ricorso per la Fondazione Pro Helvetia
 Commissione di ricorso in materia di assicurazione per la vecchiaia, i superstiti e
 l’invalidità per le persone residenti all’estero
-Commissione di ricorso in materia di previdenza professionale per la vecchiaia, i
-superstiti e l’invalidità
-Commissione di ricorso in materia di elenco delle specialità dell’assicurazione malattia
+Commissione di ricorso in materia di previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Commissione di ricorso in materia di elenco delle specialità dell’assicurazione
+malattia
 Commissione di ricorso in materia di assicurazione contro gli infortuni
 Dipartimento federale di giustizia e polizia
 Commissione di ricorso in materia di proprietà intellettuale
 Commissione di ricorso in materia di sorveglianza delle assicurazioni private
+Commissione di ricorso delle case da gioco
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
 Commissione di ricorso DDPS
 Commissione di ricorso in materia di protezione civile
-Dipartimento federale delle finanze
-Commissione di ricorso in materia di personale federale
-Commissione di ricorso in materia di contribuzioni
-Commissione di ricorso in materia doganale
-Commissione di ricorso dell’alcool
+
 17
 
 10
@@ -588,21 +579,27 @@ Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti p
 (RS 172.056.11), giusta il n. I dell’O del 17 giu. 1996 (RU 1996 1799), giusta il n. I
 dell’O del 6 ott. 1997 (RU 1997 2823), giusta il n. I dell’O del 19 dic. 1997
 (RU 1998 665), giusta l’art. 28 n. 2 dell’O del 25 nov. 1998 concernente l’accesso alla
-rete ferroviaria (RS 742.122), giusta il n. I dell’O del 31 mag. 1999 (RU 1999 3497) e
+rete ferroviaria (RS 742.122), giusta il n. I dell’O del 31 mag. 1999 (RU 1999 3497),
 giusta il n. II dell’O del 22 nov. 2000 concernente la legge sulla responsabilità, in vigore
-dal 1° gen. 2001 (RU 2000 2847).
+dal 1° gen. 2001 (RU 2000 2847) e giusta il n. I dell’O del 24 ott. 2001, in vigore dal
+1° dic. 2001 (RU 2001 2747).
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
+Dipartimento federale delle finanze
+Commissione di ricorso in materia di personale federale
+Commissione di ricorso in materia di contribuzioni
+Commissione di ricorso in materia doganale
+Commissione di ricorso dell’alcool
 Commissione di ricorso in materia di acquisti pubblici
 Commissione di ricorso in materia di responsabilità dello Stato
 Dipartimento federale dell’economia
 Commissione di ricorso DFE
 Commissione di ricorso per le questioni di concorrenza
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
+delle comunicazioni
 Commissione di ricorso DATEC
 Commissione di arbitrato relativa alla legge sulle ferrovie
 Cancelleria federale
@@ -718,8 +715,7 @@ Abrogati
 5. Ordinanza dell’11 maggio 197733 sulla protezione delle varietà
 Art. 47 cpv. 1
 ...
-Art. 48
-Abrogato
+
 29
 30
 31
@@ -738,6 +734,8 @@ RS 232.161. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Autorità giudiziarie federali
 
+Art. 48
+Abrogato
 6. Ordinanza del 7 settembre 198334 concernente l’Istituto pedagogico svizzero di
 formazione professionale
 Art. 18 cpv. 2
@@ -760,7 +758,6 @@ Abrogato
 11. Ordinanza del 19 agosto 198139 sulla conservazione delle specie (OCS)
 Art. 22 cpv. 1
 ...
-
 34
 35
 36
@@ -815,8 +812,8 @@ RS 510.30
 RS 641.101
 RS 642.211
 [RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24
-n. 2, 1993 879 all. 3 n. 15, 2609, 1996 2418. RU 2000 746 art. 37]. Vedi ora l’O del 2
-feb. 2000 (RS 746.11).
+n. 2, 1993 879 all. 3 n. 15, 2609, 1996 2418. RU 2000 746 art. 37]. Vedi ora l’O del
+2 feb. 2000 (RS 746.11).
 RS 823.331
 
 15
@@ -897,7 +894,6 @@ Art. 44 cpv. 1
 27. Ordinanza del 18 giugno 197955 sulla vendita di bestiame
 Art. 33 cpv. 2
 ...
-
 51
 52
 53
@@ -1034,8 +1030,7 @@ Art. 9 cpv. 2
 dell’estero
 Capitolo 2 (art. 13-15)
 Abrogati
-Titolo che precede l’art. 16
-...
+
 68
 69
 70
@@ -1057,6 +1052,8 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
+Titolo che precede l’art. 16
+...
 Art. 16
 ...
 Art. 17 cpv. 1

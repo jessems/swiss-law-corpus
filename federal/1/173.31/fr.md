@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20010101-fr-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20011201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20011201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des commissions fédérales de recours et d’arbitrage
 
 173.31
 
-du 3 février 1993 (Etat le 19 décembre 2000)
+du 3 février 1993 (Etat le 27 novembre 2001)
 
 Le Conseil fédéral suisse,
 vu les articles 71a à 71c de la loi fédérale du 20 décembre 1968 sur la procédure
@@ -154,8 +154,7 @@ commissions et qui est occupé en moyenne à raison d’au moins la moitié de l
 de travail hebdomadaire.
 2 Les rapports de service des juges exerçant leurs fonctions à plein temps sont régis
 
-par le statut des fonctionnaires4 et par les actes législatifs complémentaires. Toutefois, la disposition relative à l’appréciation périodique des prestations (art. 51, 3e al.,
-du statut des fonctionnaires [StF] n’est pas applicable.
+par le statut des fonctionnaires du 30 juin 19274 et par les actes législatifs complémentaires. Toutefois, la disposition relative à l’appréciation périodique des prestations (art. 51, 3e al., du statut des fonctionnaires [StF] n’est pas applicable.
 3 Pour les juges qui exercent leurs fonctions à temps partiel, la période administrative
 
 est fixée, sous réserve de l’article 2, 4e alinéa, selon l’ordonnance du 2 mars 19775
@@ -590,20 +589,20 @@ Commission de recours en matière d’assurance-accidents
 Département fédéral de justice et police
 Commission de recours en matière de propriété intellectuelle
 Commission de recours en matière de surveillance des assurances privées
+Commission de recours en matière de maisons de jeu
 Département fédéral de la défense, de la protection de la population et des sports
 Commission de recours DDPS
 Commission de recours en matière de protection civile
 Département fédéral des finances
 Commission de recours en matière de personnel fédéral
-Commission de recours en matière de contributions
 18
 
 Mise à jour selon l’art. 72 ch. 1 de l’O du 11 déc. 1995 sur les marchés publics
 (RS 172.056.11), le ch. I des O du 17 juin 1996 (RO 1996 1799), du 6 oct. 1997
 (RO 1997 2823), du 19 déc. 1997 (RO 1998 665), l’art. 28 ch. 2 de l’O du 25 nov. 1998
 sur l’accès au réseau ferroviaire (RS 742.122), le ch. I de l’O du 31 mai 1999 (RO 1999
-3497) et le ch. II de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
-2847).
+3497), le ch. II de l’O du 22 nov. 2000 (RO 2000 2847) et le ch. I de l'O du 24 oct. 2001,
+en vigueur depuis le 1er déc. 2001 (RO 2001 2747).
 
 11
 
@@ -611,10 +610,11 @@ sur l’accès au réseau ferroviaire (RS 742.122), le ch. I de l’O du 31 mai 
 
 Autorités judiciaires fédérales
 
+Commission de recours en matière de contributions
 Commission de recours en matière de douanes
 Commission de recours en matière d’alcool
 Commission de recours en matière de marchés publics
-Commission de recours en matière de responsabilité de l'Etat
+Commission de recours en matière de responsabilité de l’Etat
 Département fédéral de l’économie
 Commission de recours DFE
 Commission de recours pour les questions de concurrence
@@ -828,7 +828,6 @@ Art. 33, 2e al., première phrase
 20. Ordonnance du 1er novembre 198949 sur la terminologie agricole
 Art. 10, 2e al.
 …
-
 44
 45
 46
@@ -873,7 +872,6 @@ Art. 1er, 2e al.
 …
 Art. 13
 …
-
 50
 51
 
