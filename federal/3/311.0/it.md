@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 lang: "it"
-version: "1997-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/19970201/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-19970201-it-pdf-a.pdf"
+version: "1997-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/19970901/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-19970901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Codice penale svizzero
 
 311.0
 
-del 21 dicembre 1937 (Stato il 14° gennaio 1997)
+del 21 dicembre 1937 (Stato il 29° luglio 1997)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64bis della Costituzione federale©f_RS_1011);
@@ -3224,12 +3224,12 @@ dell’articolo 43 della legge federale dell’11 aprile 1889©f_RS_2811) sulla
 esecuzione e sul fallimento.
 Art. 167
 Il debitore che, conoscendo la propria insolvenza e al fine di favorire
-alcuni dei suoi in danno degli altri, compie atti tendenti a tale scopo, in
-ispecie paga debiti non scaduti, estingue un debito scaduto con mezzi di
-pagamento diversi dagli usuali, garantisce un debito con mezzi propri
-senza essere obbligato, è punito con la detenzione, se viene dichiarato il
-suo fallimento o se contro di lui viene rilasciato un attestato di carenza
-di beni.
+alcuni dei suoi creditori in danno degli altri, compie atti tendenti a tale
+scopo, in ispecie paga debiti non scaduti, estingue un debito scaduto con
+mezzi di pagamento diversi dagli usuali, garantisce un debito con mezzi
+propri senza essere obbligato, è punito con la detenzione, se viene
+dichiarato il suo fallimento o se contro di lui viene rilasciato un attestato
+di carenza di beni.
 
 Corruzione
 nell'esecuzione
@@ -3602,14 +3602,12 @@ multa.
 Art. 182©f_ABROGA1)
 Art. 183©f_NUOVO_2)
 
-©f_INTROD
-2)
 Sequestro
 di
+©f_INTROD
+2)
 Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della
-persona
-e rapisfera
-segreta personale (RU 1979 1170; FF 1976 I 479, II 1545). Nuovo testo giusta il n. 6
+persona e rapisfera segreta personale (RU 1979 1170; FF 1976 I 479, II 1545). Nuovo testo giusta il n. 6
 mento
 
 dell’all. della L del 21 giu. 1991 sulle telecomunicazioni, in vigore dal 1° mag. 1992 (RS
@@ -3657,9 +3655,9 @@ ha trattato la vittima con crudeltà,
 la privazione della libertà è durata più di dieci giorni o
 la salute della vittima è stata seriamente esposta a pericolo.
 Art. 1852)
-1. Chiunque sequestra o rapisce una persona o comunque se ne impadronisce per costringere un terzo a fare, omettere o tollerare un atto,
-chiunque per costringere un terzo, sfrutta una tal situazione creata da
-altri,
+1. Chiunque sequestra o rapisce una persona o comunque se ne impadronisce
+per costringere un terzo a fare, omettere o tollerare un atto,
+chiunque per costringere un terzo, sfrutta una tal situazione creata da altri,
 è punito con la reclusione.
 2. La pena è della reclusione non inferiore a tre anni se il colpevole ha
 minacciato di uccidere la vittima, di cagionarle una lesione personale
@@ -3695,13 +3693,6 @@ Atti sessuali
 con persone
 dipendenti
 
-2. Offese alla
-libertà ed
-all’onore
-sessuali.
-Coazione
-sessuale
-
 Art. 187
 1. Chiunque compie un atto sessuale con una persona minore di sedici
 anni,
@@ -3716,7 +3707,10 @@ matrimonio con lui, l’autorità competente può prescindere dal
 procedimento penale, dal rinvio a giudizio o dalla punizione.
 4. La pena è della detenzione se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la
 dovuta cautela gli fosse possibile evitare l’errore.
-5. L’azione penale si prescrive in cinque anni.
+5. ...©f_ABO_972)
+6. L'azione penale si prescrive in dieci anni anche se il termine di
+prescrizione dell'atto secondo il numero 5 nella versione del 21 giugno
+1991©f_RU_1993) non è ancora scaduto il 1° settembre 1997.©f_INO_974)
 Art. 188
 1. Chiunque, profittando di rapporti di educazione, di fiducia, di lavoro
 o comunque di dipendenza, compie un atto sessuale con un minorenne
@@ -3727,18 +3721,33 @@ dipendenza in cui essa si trova,
 2. Se la vittima ha contratto successivamente matrimonio con il colpevole, l’autorità competente può prescindere dal procedimento penale,
 dal rinvio a giudizio o dalla punizione.
 Art. 189
-1 Chiunque costringe una persona a subire un atto analogo alla congiunzione carnale o un altro atto sessuale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con la reclusione sino a dieci anni o
-con la detenzione.
-2 Se l’autore è il coniuge della vittima e vive in comunione di vita con
-lei, la coazione sessuale è punita solo a querela di parte. Il diritto di
-querela si estingue decorsi sei mesi. L’articolo 28 capoverso 4 non è
-applicabile.
+1 Chiunque costringe una persona a subire un atto analogo alla congiunzione carnale o un altro atto sessuale, segnatamente usando mi-
 
+2. Offese alla
+libertà ed
+all’onore
+sessuali.
 ©f_NUOVO_
-
 1)
 Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1°
+Coazione
 ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
+sessuale
+©f_ABO_97
+2)
+Abrogato dal n. I della LF del 21 mar. 1997 (RU 1997 1626; FF 1996
+
+IV 1135 1139).
+
+©f_RU_199
+©f_INO_97
+
+3)
+4)
+
+RU 1992 1670
+Introdotto dal dal n. I della LF del 21 mar. 1997, in vigore dal 1° set.
+1997 (RU 1997 1626; FF 1996 IV 1135 1139).
 
 63
 
@@ -3746,8 +3755,13 @@ ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
 
 Codice penale svizzero
 
+naccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con la reclusione sino a dieci anni o
+con la detenzione.
+2 Se l’autore è il coniuge della vittima e vive in comunione di vita con
+lei, la coazione sessuale è punita solo a querela di parte. Il diritto di
+querela si estingue decorsi sei mesi. L’articolo 28 capoverso 4 non è
+applicabile.
 3 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
-
 un’arma pericolosa o di un altro oggetto pericoloso, la pena è della
 reclusione non inferiore a tre anni. In ogni caso l’atto è perseguito
 d’ufficio.
@@ -3771,6 +3785,8 @@ Sfruttamento
 dello stato di
 bisogno
 
+64
+
 Art. 190
 1 Chiunque costringe una persona di sesso femminile a subire la congiunzione carnale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è
 punito con la reclusione sino a dieci anni.
@@ -3783,9 +3799,10 @@ un’arma pericolosa o di un altro oggetto pericoloso, la pena e della
 reclusione non inferiore a tre anni. In ogni caso l’atto è perseguito
 d’ufficio.
 Art. 191
-Chiunque, conoscendone e sfruttandone lo stato, si congiunge carnalmente o compie un atto analogo alla congiunzione carnale o un altro atto
-sessuale con una persona incapace di discernimento od inetta a resistere,
-è punito con la reclusione sino a dieci anni o con la detenzione.
+Chiunque, conoscendone e sfruttandone lo stato, si congiunge carnalmente o
+compie un atto analogo alla congiunzione carnale o un altro atto sessuale con
+una persona incapace di discernimento od inetta a resistere, è punito con la
+reclusione sino a dieci anni o con la detenzione.
 Art. 192
 1 Chiunque, profittando di un rapporto di dipendenza, induce una persona ricoverata o collocata in uno stabilimento, detenuta, incarcerata o
 imputata, a commettere o a subire un atto sessuale, è punito con la
@@ -3797,24 +3814,18 @@ Art. 193
 1 Chiunque, sfruttandone lo stato di bisogno o profittando di rapporti di
 lavoro o comunque di dipendenza, determina una persona a compiere o
 a subire un atto sessuale, è punito con la detenzione.
-2 Se la vittima ha contratto matrimonio con il colpevole, l’autorità
-competente può prescindere dal procedimento penale, dal rinvio a
-giudizio o dalla punizione.
-Art. 194
-
-Esibizionismo
-64
 
 Codice penale svizzero
 
 311.0
 
-1 Chiunque compie un atto esibizionistico è punito, a querela di parte,
+2 Se
 
-con la detenzione sino a sei mesi o con la multa.
-2 Se il colpevole si sottopone a trattamento medico, il procedimento
-penale può essere sospeso. Esso sarà ripreso se il colpevole si sarà
-sottratto al trattamento.
+la vittima ha contratto matrimonio con il colpevole, l’autorità
+competente può prescindere dal procedimento penale, dal rinvio a
+giudizio o dalla punizione.
+
+Esibizionismo
 
 3. Sfruttamento
 di atti sessuali.
@@ -3826,6 +3837,12 @@ esseri umani
 
 4. Pornografia
 
+Art. 194
+1 Chiunque compie un atto esibizionistico è punito, a querela di parte,
+con la detenzione sino a sei mesi o con la multa.
+2 Se il colpevole si sottopone a trattamento medico, il procedimento
+penale può essere sospeso. Esso sarà ripreso se il colpevole si sarà
+sottratto al trattamento.
 Art. 195
 Chiunque sospinge alla prostituzione un minorenne,
 chiunque, profittando di un rapporto di dipendenza o per trarne un
@@ -3855,28 +3872,22 @@ attira previamente l’attenzione degli spettatori sul carattere pornografico di
 3. Chiunque fabbrica, importa, tiene in deposito, mette in circolazione,
 propaganda, espone, offre, mostra, lascia o rende accessibili oggetti o
 rappresentazioni a tenore del numero 1, vertenti su atti sessuali con
-fanciulli, animali, escrementi umani o atti violenti, è punito con la detenzione o con la multa.
-Gli oggetti sono confiscati.
-4. Se il colpevole ha agito per fine di lucro, la pena è della detenzione e
-della multa.
 65
 
 311.0
 
 Codice penale svizzero
 
+fanciulli, animali, escrementi umani o atti violenti, è punito con la detenzione o con la multa.
+Gli oggetti sono confiscati.
+4. Se il colpevole ha agito per fine di lucro, la pena è della detenzione e
+della multa.
 5. Gli oggetti o rappresentazioni a tenore dei numeri 1–3 non sono
 considerati pornografici se hanno un valore culturale o scientifico degno
 di protezione.
 
 5. Contravvenzioni contro l’integrità sessuale.
 Molestie sessuali
-
-Esercizio illecito
-della prostituzione
-
-6. Reato
-collettivo
 
 Art. 198
 Chiunque causa scandalo compiendo un atto sessuale in presenza di una
@@ -3887,6 +3898,13 @@ molesta sessualmente una persona,
 Art. 199
 Chiunque infrange le prescrizioni cantonali su il luogo, il tempo o le
 modalità dell’esercizio della prostituzione, nonché contro molesti fenomeni concomitanti, è punito con l’arresto o con la multa.
+
+Esercizio illecito
+della prostituzione
+
+6. Reato
+collettivo
+
 Art. 200
 Se un reato previsto nel presente titolo è stato commesso insieme da più
 persone, il giudice può aumentare la pena sino a una volta e mezzo
@@ -6040,7 +6058,7 @@ i reati previsti negli articoli 137 a 145©f_ART_134), in quanto concernano
 locali, archivi e documenti di missioni diplomatiche e posti consolari;
 la presa d’ostaggio giusta l’articolo 185, se la coazione è diretta contro
 autorità federali o estere;
-i crimini e i difetti previsti negli articoli 224 a 226;
+i crimini e i delitti previsti negli articoli 224 a 226;
 i crimini e i delitti previsti nel titolo decimo e concernenti le monete, la
 cartamoneta o i biglietti di banca, come pure i valori di bollo
 ufficiali, le altre marche ufficiali della Confederazione e i pesi e le
@@ -6254,7 +6272,7 @@ sul foro
 
 1)
 
-Vedi atresì l’art. 264 PP (RS 312.0).
+Vedi altresì l’art. 264 PP (RS 312.0).
 
 Codice penale svizzero
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "1997-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/19970201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-19970201-fr-pdf-a.pdf"
+version: "1997-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/19970901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-19970901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Code pénal suisse
 
 311.0
 
-du 21 décembre 1937 (Etat le 14 janvier 1997)
+du 21 décembre 1937
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’article 64bis de la constitution fédérale©f_RS_1011);
@@ -1078,7 +1078,7 @@ depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 ©f_INTROD
 2)
 Introduit par le ch. I de la LF du 5 oct. 1950 (RO 1951 1; FF 1949 I
-1233). Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1 er juillet
+1233). Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet
 1971 (RO 1971 777 807; FF 1965 I 569).
 ©f_ALINÉA
 3)
@@ -3705,7 +3705,7 @@ Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le
 2)
 Introduit par le ch. VII de la LF du 23 mars 1979 sur la protection de
 la vie privée (RO 1979 1170 1179; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. 6 de
-l’appendice à la loi du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1 er mai
+l’appendice à la loi du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai
 1992 (RS 784.10).
 
 62
@@ -3836,13 +3836,6 @@ sexuel avec
 des personnes
 dépendantes
 
-2. Atteinte à
-la liberté et à
-l’honneur
-sexuels.
-Contrainte
-sexuelle
-
 Art. 187
 1. Celui qui aura commis un acte d’ordre sexuel sur un enfant de moins
 de 16 ans,
@@ -3859,7 +3852,10 @@ renvoyer devant le tribunal ou à lui infliger une peine.
 4. La peine sera l’emprisonnement si l’auteur a agi en admettant par
 erreur que sa victime était âgée de 16 ans au moins alors qu’en usant des
 précautions voulues il aurait pu éviter l’erreur.
-5. L’action pénale se prescrit par cinq ans.
+5....©f_ABROG_2)
+6.©f_INT_973) L'action pénale se prescrit également par dix ans, si le délai
+de prescription prévu au chiffre 5 dans sa version du 21 juin
+1991©f_RO_9214) n'est pas encore échu le 1er septembre 1997.
 Art. 188
 1. Celui qui, profitant de rapports d’éducation, de confiance ou de travail, ou de liens de dépendance d’une autre nature, aura commis un acte
 d’ordre sexuel sur un mineur âgé de plus de 16 ans
@@ -3868,31 +3864,34 @@ sera puni de l’emprisonnement.
 2. Si la victime a contracté mariage avec l’auteur, l’autorité compétente
 pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui
 infliger une peine.
-Art. 189
-1 Celui qui, notamment en usant de menace ou de violence envers une
-personne, en exerçant sur elle des pressions d’ordre psychique ou en la
-mettant hors d’état de résister l’aura contrainte à subir un acte analogue
-à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni de la réclusion
-pour dix ans au plus ou de l’emprisonnement.
 
 ©f_NOUVEL
 
 1)
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur
 depuis le 1er oct. 1992 (RO 1992 1670 1678; FF 1985 II 1021).
+©f_ABROG_
+2)
+Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996
+IV 1315 1320)
+©f_INT_97
+3)
+Introduit par le ch. I de la LF du 21 mars 1997, en vigueur depuis le
+1er sept. 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
+©f_RO_921
+4)
+RO 1992 1670
 
 65
 
 311.0
 
-Code pénal suisse
-
-2 L’acte sera poursuivi sur plainte si l’auteur est marié avec la victime
-
-et s’il fait ménage commun avec elle. Le droit de porter plainte se prescrit par six mois. L’article 28, 4e alinéa, n’est pas applicable.
-3 Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme
-dangereuse ou d’un autre objet dangereux, la peine sera la réclusion
-pour trois ans au moins. L’acte est dans tous les cas poursuivi d’office.
+2. Atteinte à
+la liberté et à
+l’honneur
+sexuels.
+Contrainte
+sexuelle
 
 Viol
 
@@ -3903,6 +3902,19 @@ incapable de
 discernement ou
 de résistance
 
+Code pénal suisse
+
+Art. 189
+1 Celui qui, notamment en usant de menace ou de violence envers une
+personne, en exerçant sur elle des pressions d’ordre psychique ou en la
+mettant hors d’état de résister l’aura contrainte à subir un acte analogue
+à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni de la réclusion
+pour dix ans au plus ou de l’emprisonnement.
+2 L’acte sera poursuivi sur plainte si l’auteur est marié avec la victime
+et s’il fait ménage commun avec elle. Le droit de porter plainte se prescrit par six mois. L’article 28, 4e alinéa, n’est pas applicable.
+3 Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme
+dangereuse ou d’un autre objet dangereux, la peine sera la réclusion
+pour trois ans au moins. L’acte est dans tous les cas poursuivi d’office.
 Art. 190
 1 Celui qui, notamment en usant de menace ou de violence, en exerçant
 sur sa victime des pressions d’ordre psychique ou en la mettant hors
@@ -3929,27 +3941,26 @@ sexuel avec des
 personnes hospitalisées, détenues pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui
 ou prévenues
 infliger une peine.
-
+Art. 193
+1 Celui qui, profitant de la détresse où se trouve la victime ou d’un
+lien de dépendance fondé sur des rapports de travail ou d’un lien de
+dépendance de toute autre nature, aura déterminé celle-ci à
 Abus de la
 détresse
 
 66
 
-Art. 193
-1 Celui qui, profitant de la détresse où se trouve la victime ou d’un
-lien de dépendance fondé sur des rapports de travail ou d’un lien de
-dépendance de toute autre nature, aura déterminé celle-ci à
+Code pénal suisse
+
+311.0
+
 commettre ou à subir un acte d’ordre sexuel sera puni de
 l’emprisonnement.
 2 Si la victime a contracté mariage avec l’auteur, l’autorité compétente
 pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui
 infliger une peine.
 
-Code pénal suisse
-
 Exhibitionnisme
-
-311.0
 
 Art. 194
 1 Celui qui se sera exhibé sera, sur plainte, puni de l’emprisonnement
@@ -3993,18 +4004,18 @@ radio ou à la télévision, sera puni de l’emprisonnement ou de
 l’amende.
 2. Celui qui aura exposé ou montré en public des objets ou des représentations visés au chiffre 1 ou les aura offerts à une personne qui n’en
 voulait pas, sera puni de l’amende.
-Celui qui, lors d’expositions ou de représentations dans des locaux
-fermés, aura d’avance attiré l’attention des spectateurs sur le caractère
-pornographique de celles-ci ne sera pas punissable.
-3. Celui qui aura fabriqué, importé, pris en dépôt, mis en circulation,
-promu, exposé, offert, montré, rendu accessibles ou mis à la disposition
-des objets ou représentations visés au chiffre 1, ayant comme contenu
 67
 
 311.0
 
 Code pénal suisse
 
+Celui qui, lors d’expositions ou de représentations dans des locaux
+fermés, aura d’avance attiré l’attention des spectateurs sur le caractère
+pornographique de celles-ci ne sera pas punissable.
+3. Celui qui aura fabriqué, importé, pris en dépôt, mis en circulation,
+promu, exposé, offert, montré, rendu accessibles ou mis à la disposition
+des objets ou représentations visés au chiffre 1, ayant comme contenu
 des actes d’ordre sexuel avec des enfants, des animaux, des excréments
 humains ou comprenant des actes de violence, sera puni de
 l’emprisonnement ou de l’amende.
@@ -4029,6 +4040,8 @@ prostitution
 6. Commission
 en commun
 
+68
+
 Art. 198
 Celui qui aura causé du scandale en se livrant à un acte d’ordre
 sexuel en présence d’une personne qui y aura été inopinément
@@ -4047,31 +4060,19 @@ commun par plusieurs personnes, le juge pourra augmenter la durée de
 la peine, mais pas au-delà de la moitié en sus du maximum de la peine
 prévue pour cette infraction. Il sera, en outre, lié par le maximum légal
 du genre de peine.
-Art. 201 à 212©f_CES_DI1)
-
-Titre sixième: Crimes ou délits contre la famille
-Art. 213©f_NOUVEL2)
-
-©f_CES_DI
-Inceste
-
-1)
-Ces dispositions abrogées (à l’exception de l’art. 211) sont
-remplacées par les articles 195, 196, 197, 198, 199 (cf. commentaires au ch. 23 du message –
-FF 1985 II 1021). L’article 211 est biffé sans être remplacé.
-©f_NOUVEL
-2)
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur
-depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
-
-68
-
-311.0
 
 Code pénal suisse
 
-1 L’acte sexuel entre ascendants et descendants, ou entre frères et soeurs
+311.0
 
+Art. 201 à 212©f_CES_DI1)
+
+Titre sixième: Crimes ou délits contre la famille
+
+Inceste
+
+Art. 213©f_NOUVEL2)
+1 L’acte sexuel entre ascendants et descendants, ou entre frères et soeurs
 germains, consanguins ou utérins, sera puni de l’emprisonnement.
 2 Les mineurs n’encourront aucune peine s’ils ont été séduits.
 3 L’action pénale se prescrit par deux ans.
@@ -4108,33 +4109,34 @@ mineure dont il aura ainsi mis en danger le développement physique ou
 psychique, ou qui aura manqué à ce devoir, sera puni de l’emprisonnement.
 2 Si le délinquant a agi par négligence, la peine pourra être l’amende au
 lieu de l’emprisonnement.
-Art. 220©f_NOUVEL1)
-Celui qui aura soustrait ou refusé de remettre un mineur à la personne
-qui exerce l’autorité parentale ou la tutelle sera, sur plainte, puni de
-l’emprisonnement ou de l’amende.
 
-Enlèvement
-de mineur
-
-©f_ABROGÉ
-
-II 1021).
-
-3)
-
-Abrogé par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985
-
-©f_NOUVEL
+©f_CES_DI
 
 1)
+Ces dispositions abrogées (à l’exception de l’art. 211) sont
+remplacées par les articles 195, 196, 197, 198, 199 (cf. commentaires au ch. 23 du message –
+FF 1985 II 1021). L’article 211 est biffé sans être remplacé.
+©f_NOUVEL
+2)
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur
 depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
+©f_ABROGÉ
+3)
+Abrogé par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985
+II 1021).
 
 69
 
 311.0
 
 Code pénal suisse
+
+Art. 220©f_NOUVEL1)
+Celui qui aura soustrait ou refusé de remettre un mineur à la personne
+qui exerce l’autorité parentale ou la tutelle sera, sur plainte, puni de
+l’emprisonnement ou de l’amende.
+Enlèvement
+de mineur
 
 Titre septième: Crimes ou délits créant un danger collectif
 
@@ -4145,7 +4147,7 @@ par négligence
 
 Explosion
 
-70
+©f_NOUVEL
 
 Art. 221
 1 Celui qui, intentionnellement, aura causé un incendie et aura ainsi
@@ -4169,6 +4171,12 @@ Le juge pourra prononcer l’emprisonnement si le dommage est de peu
 d’importance.
 2. La peine sera l’emprisonnement ou l’amende si le délinquant a agi
 par négligence.
+
+1)
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur
+depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
+
+70
 
 Code pénal suisse
 
@@ -5548,7 +5556,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur
 depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 ©f_INTROD
 2)
-Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er
+Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1 er
 oct. 1982 (RO 1982 1530 1534; FF 1980 I 1216).
 ©f_INTROD
 3)
@@ -5895,7 +5903,7 @@ Art. 323©f_NT_95_1)
 Seront punis des arrêts ou de l'amende:
 1. Le débiteur qui, avisé conformément à la loi, n'aura pas assisté
 en personne à une saisie ou à une prise d'inventaire et ne s'y sera
-pas fait représenter (art. 91, 1er al., ch. 1, 163, 2 e al., 345, 1 er al.,
+pas fait représenter (art. 91, 1 er al., ch. 1, 163, 2 e al., 345, 1 er al.,
 LP©f_RS_2812));
 2. Le débiteur qui, lors d'une saisie ou de l'exécution d'un séquestre,
 n'aura pas indiqué jusqu'à due concurrence tous les biens qui lui
@@ -5991,7 +5999,7 @@ RS 281.1
 ©f_INTROD
 1)
 Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO
-(bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin.
+(bail à loyer et bail à ferme), en vigueur depuis le 1 er juillet 1990 (RS 220 in fine, disp. fin.
 tit. VIII et VIIIbis).
 ©f_RS_220
 2)
@@ -6663,7 +6671,7 @@ police©f_RECTIF1) peut recevoir des informations provenant de
 ©f_INTRO_
 
 1)
-Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1 er
+Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er
 juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 ©f_RECTIF
 2)
@@ -6732,7 +6740,7 @@ avec les cantons;
 b. Désigne les autorités compétentes pour la consultation, la rectification et la destruction des données.
 
 2)
-Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er
+Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1 er
 juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 ©f_RS_351
 3)
@@ -6987,7 +6995,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur
 depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 ©f_INTRO_
 4)
-Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1 er
+Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er
 juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 
 116
