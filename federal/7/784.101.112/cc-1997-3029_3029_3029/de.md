@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20000101-de-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20001101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Verordnung
 der Eidgenössischen Kommunikationskommission
 betreffend das Fernmeldegesetz
-vom 17. November 1997 (Stand am 28. Dezember 1999)
+vom 17. November 1997 (Stand am 24. Oktober 2000)
 
 Die Eidgenössische Kommunikationskommission,
 gestützt auf die Artikel 5 Absatz 2 und 28 Absatz 4 des Fernmeldegesetzes
-vom 30. April 1997 1,
+vom 30. April 19971,
 verordnet:
 
 1. Abschnitt: An das Bundesamt delegierte Aufgaben
@@ -111,7 +111,7 @@ sicherzustellen, tragen die Kosten für deren Realisierung.
 
 2 Sie können von der neuen Anbieterin finanzielle Beiträge zur Deckung der mit der
 
-Übertragung der Nummern direkt verbundenen Verwaltungskosten verlangen. 4 Die
+Übertragung der Nummern direkt verbundenen Verwaltungskosten verlangen.4 Die
 Regeln der Interkonnektion sind sinngemäss anwendbar.
 3
 
@@ -123,13 +123,33 @@ Geografische Portabilität
 
 1
 
-Die Fernmeldedienstanbieterinnen können ihren Teilnehmerinnen und Teilnehmern die Möglichkeit anbieten, bei einer Änderung des Anschlussstandortes innerhalb des gleichen Fernkennzahlbereichs ihre Rufnummer zu behalten.
+Die Fernmeldedienstanbieterinnen können ihren Teilnehmerinnen und Teilnehmern die Möglichkeit anbieten, bei einer Änderung des Anschlussstandortes innerhalb des gleichen Fernkennzahlbereichs ihre Rufnummer zu behalten. Mit Ausnahme der Rufnummern der Fernkennzahl 01 erweitert sich diese Möglichkeit nach
+der Einführung eines geschlossenen Nummerierungsplanes auf die ganze Schweiz.5
 
 2
 
-...5
+Die Fernmeldedienstanbieterinnen regeln unter sich die Fragen bezüglich Tarifierung und Verbindungssteuerung zu geografisch portierten Nummern.6
+
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+13. Dez. 1999 (AS 1999 3588).
+Satz eingefügt durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+26. Sept. 2000, in Kraft seit 1. Nov. 2000 (AS 2000 2489).
+Aufgehoben durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
+13. Dez. 1999 (AS 1999 3588). Fassung gemäss Ziff. I der V der Eidgenössischen
+Kommunikationskommission vom 26. Sept. 2000, in Kraft seit 1. Nov. 2000
+(AS 2000 2489).
+
+V betreffend das Fernmeldegesetz
 
 Art. 7
+
+784.101.112
 
 Pflichten der Fernmeldedienstanbieterinnen
 
@@ -137,20 +157,6 @@ Pflichten der Fernmeldedienstanbieterinnen
 
 Die Fernmeldedienstanbieterinnen, welche die Nummernportabilität anbieten,
 müssen die Rufnummeranzeige der Anrufenden und die Anschlussnummer der Angerufenen sicherstellen.
-
-4
-5
-
-2
-
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-13. Dez. 1999 (AS 1999 3588).
-Aufgehoben durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-13. Dez. 1999 (AS 1999 3588).
-
-V betreffend das Fernmeldegesetz
-
-784.101.112
 
 2
 
@@ -179,7 +185,7 @@ jeden Anruf.
 Die Anbieterinnen von mobilen öffentlichen Telefondiensten, unter Ausnahme des
 Dienstes Natel C, müssen ihren Teilnehmerinnen und Teilnehmern die Möglichkeit
 bieten, eine Anbieterin für internationale Verbindungen zu wählen, und zwar sowohl
-vorbestimmt als auch für jeden Anruf.6
+vorbestimmt als auch für jeden Anruf.7
 
 Art. 10
 
@@ -202,13 +208,8 @@ Es veröffentlicht die zugeteilten Auswahlcodes im Bundesblatt.
 
 Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen zu garantieren, müssen
 die Auswahlcodes spätestens 90 Tage nach ihrer Veröffentlichung in Betrieb nehmen.
-Art. 11
 
-Eingabe eines ungültigen Auswahlcodes
-
-Die Benutzerinnen und Benutzer müssen unmittelbar darauf aufmerksam gemacht
-werden, wenn sie einen ungültigen Auswahlcode eingeben.
-6
+7
 
 Die Verpflichtung zur Sicherstellung der vorbestimmten freien Wahl der Dienstanbieterin
 für internationale Verbindungen wird vorläufig suspendiert. Sie wird unter
@@ -221,9 +222,15 @@ der V der Eidg. Kommunikationskommission vom 9. Nov. 1998, in Kraft seit 1. Jan.
 
 784.101.112
 
-Art. 12
+Art. 11
 
 Fernmeldeverkehr
+
+Eingabe eines ungültigen Auswahlcodes
+
+Die Benutzerinnen und Benutzer müssen unmittelbar darauf aufmerksam gemacht
+werden, wenn sie einen ungültigen Auswahlcode eingeben.
+Art. 12
 
 Verrechnung
 
@@ -243,7 +250,7 @@ Art. 14
 
 1 Die Anbieterinnen von Fernmeldediensten müssen die Nummernportabilität im
 
-Sinne von Artikel 3 spätestens am 1. März 2000 anbieten. 7
+Sinne von Artikel 3 spätestens am 1. März 2000 anbieten.8
 2
 
 Die Anbieterinnen von Fernmeldediensten müssen die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen nach Artikel 9 anbieten:
@@ -251,7 +258,7 @@ a.
 
 für jeden Anruf, sobald diese Verordnung in Kraft tritt;
 
-b.8 vorbestimmt für die fixen öffentlichen Telefondienste ab dem 1. September
+b.9 vorbestimmt für die fixen öffentlichen Telefondienste ab dem 1. September
 1998 für 50 Prozent ihrer Teilnehmerinnen und Teilnehmer, ab dem 1. Januar 1999 für alle Teilnehmerinnen und Teilnehmer, mit Ausnahme der mit
 einer Alcatel S12-Vermittlungsanlage verbundenen Swisscom-Teilnehmerinnen und -Teilnehmer. Diese müssen spätestens am 1. April 1999 über
 diese Funktion verfügen.
@@ -262,14 +269,9 @@ von nationalen und internationalen Verbindungen sowie das Bundesamt bis zum
 31. März 1998 über ihren Plan, wie die freie Wahl der Dienstanbieterin in Betrieb
 genommen werden soll, informieren. Diese Information beinhaltet, jeweils auf den
 ersten Tag der Monate September bis Dezember 1998 hin, die Bekanntgabe der betroffenen Teilnehmergruppen.
-Art. 15
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-
-7
 8
+9
 
 4
 
@@ -280,32 +282,35 @@ in Kraft seit 1. Jan. 1999 - AS 1998 3017).
 
 V betreffend das Fernmeldegesetz
 
+Art. 15
+
 784.101.112
 
-Anhänge 9
+Inkrafttreten
 
-Anhang 1
-
-Technische und administrative Vorschriften betreffend die
-Nummernportabilität zwischen Fernmeldedienstanbieterinnen
-(Ausgabe 2)
-
-Anhang 2
-
-Technische und administrative Vorschriften betreffend die freie
-Wahl der Dienstanbieterin für nationale und internationale
-Verbindungen (Ausgabe 3)
-
-9
-
-Der Text dieser Anhänge und ihrer Änderungen wird nicht in der AS publiziert. Er kann
-bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach 1003,
-2501 Biel (siehe AS 1998 3017, 1999 2469).
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 5
 
 784.101.112
 
+Fernmeldeverkehr
+
+Anhänge10
+
+Anhang 1
+
+Technische und administrative Vorschriften für die Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 3)
+
+Anhang 2
+
+Technische und administrative Vorschriften betreffend die freie
+Wahl der Dienstanbieterin für nationale und internationale Verbindungen (Ausgabe 3)
+
+10
+
 6
 
-Fernmeldeverkehr
+Der Text dieser Anhänge und ihrer Änderungen wird nicht in der AS publiziert. Er kann
+bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach 1003,
+2501 Biel (siehe AS 1998 3017, 1999 2469, 2000 2489).
