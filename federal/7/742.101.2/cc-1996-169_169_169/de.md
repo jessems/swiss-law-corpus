@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/169_169_169"
 title: "Verordnung vom 18. Dezember 1995 über die Anteile der Kantone an den Abgeltungen und Finanzhilfen im Regionalverkehr (KAV)"
 short: "KAV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20000301-de-pdf-a.pdf"
+version: "2003-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20031214/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20031214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,11 @@ und Finanzhilfen im Regionalverkehr
 742.101.2
 
 (KAV)
-vom 18. Dezember 1995 (Stand am 25. April 2000)
+vom 18. Dezember 1995 (Stand am 4. November 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 53, 61 und 97 des Eisenbahngesetzes vom 20. Dezember 19571,
 verordnet:
-
 Art. 1
 
 Geltungsbereich
@@ -32,7 +31,9 @@ Art. 2
 
 Kantonsanteil
 
-Der Kantonsanteil ist der Anteil des Kantons an den Abgeltungen und Investitionsbeiträgen des Regionalverkehrs. Er ist das Produkt aus Kantonsbeteiligung und Anteil an einer Linie nach interkantonalem Verteiler, ausgedrückt in Prozenten und gerundet auf eine Stelle nach dem Komma.
+Der Kantonsanteil ist der Anteil des Kantons an den Abgeltungen und Investitionsbeiträgen des Regionalverkehrs. Er ist das Produkt aus Kantonsbeteiligung und
+Anteil an einer Linie nach interkantonalem Verteiler, ausgedrückt in Prozenten und
+gerundet auf eine Stelle nach dem Komma.
 Art. 3
 
 Berechnung der Kantonsbeteiligung
@@ -48,21 +49,23 @@ b.
 
 Kantonsbeteiligung (I) = MSI(I)4 × 0.45 + 0.675 – e (– 0.0049 × IFK) × 0.37
 
-2 Ergibt die Berechnung nach Absatz 1 eine Kantonsbeteiligung, die über dem Ma-
+2 Ergibt
 
-ximalwert nach den Artikeln 53 und 61 des Eisenbahngesetzes vom 20. Dezember
-19573 liegt, so gilt für den betreffenden Kanton der Maximalwert.
-3 Ergibt die Berechnung nach Absatz 1 eine Kantonsbeteiligung, die unter dem Mi-
+die Berechnung nach Absatz 1 eine Kantonsbeteiligung, die über dem
+Maximalwert nach den Artikeln 53 und 61 des Eisenbahngesetzes vom
+20. Dezember 19573 liegt, so gilt für den betreffenden Kanton der Maximalwert.
 
-nimalwert liegt, so gilt für den betreffenden Kanton der Minimalwert. Vorbehalten
-bleibt Artikel 61 Absatz 2 des Eisenbahngesetzes vom 20. Dezember 1957.
+3 Ergibt
+
+die Berechnung nach Absatz 1 eine Kantonsbeteiligung, die unter dem
+Minimalwert liegt, so gilt für den betreffenden Kanton der Minimalwert. Vorbehalten bleibt Artikel 61 Absatz 2 des Eisenbahngesetzes vom 20. Dezember 1957.
 
 AS 1996 169
 1
 SR 742.101
 2
-Fassung gemäss Ziff. I 4 der V über das Stabilisierungsprogramm 1998 vom 11. Aug.
-1999, in Kraft seit 1. Jan. 2000 (AS 1999 2387).
+Fassung gemäss Ziff. I 4 der V über das Stabilisierungsprogramm 1998 vom
+11. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2387).
 3
 SR 742.101
 
@@ -73,8 +76,8 @@ SR 742.101
 Eisenbahnen
 
 4 Die Kantonsbeteiligungen werden in der Regel alle vier Jahre neu berechnet. Sie
-
 sind im Anhang zu dieser Verordnung aufgeführt.4
+
 Art. 4
 
 Finanzkraft der Kantone
@@ -85,9 +88,8 @@ Art. 5
 
 Strukturelle Voraussetzungen
 
-Die strukturellen Voraussetzungen bestimmen sich nach der Bevölkerungsdichte
-und der Privatbahnlänge. Sie werden ausgedrückt in einem Strukturindex für die
-Abgeltung SI(A) und einem Strukturindex für die Investitionsbeiträge SI(I).
+Die strukturellen Voraussetzungen bestimmen sich nach der Bevölkerungsdichte und
+der Privatbahnlänge. Sie werden ausgedrückt in einem Strukturindex für die Abgeltung SI(A) und einem Strukturindex für die Investitionsbeiträge SI(I).
 Art. 6
 
 Berechnung der Strukturindices
@@ -100,23 +102,27 @@ SI(A) = 0.7 × IBD + 0.3 × IBL
 
 b.
 
-SI(I) = 0.3 × IBD + 0.7 × IBL
+SI(I) = 0.3 × IBD + 0.7× IBL
 
-IBD = Index der Bevölkerungsdichte, ausgedrückt als Kehrwert für einen Kanton
-im Verhältnis zum schweizerischen Durchschnitt, wobei die Bevölkerungsdichte dem Quotienten der Bevölkerungszahl gemäss Volkszählung und der
-produktiven Fläche entspricht.
-IBL = Index der Privatbahnlänge. Die Privatbahnlänge ist die Summe der Anteile des Kantons (nach interkantonalem Verteiler) an den von Bund und
-Kantonen gemeinsam finanzierten Infrastrukturen (Betriebslänge), ausgedrückt in Prozenten, wobei 0,3 m pro Einwohner als 100 Prozent gelten.
+IBD = Index der Bevölkerungsdichte, ausgedrückt als Kehrwert für einen Kanton im Verhältnis zum schweizerischen Durchschnitt, wobei die Bevölkerungsdichte dem Quotienten der Bevölkerungszahl gemäss Volkszählung und der produktiven Fläche entspricht.
+IBL
+
+= Index der Privatbahnlänge. Die Privatbahnlänge ist die Summe der
+Anteile des Kantons (nach interkantonalem Verteiler) an den von Bund
+und Kantonen gemeinsam finanzierten Infrastrukturen (Betriebslänge),
+ausgedrückt in Prozenten, wobei 0,3 m pro Einwohner als 100 Prozent
+gelten.
+
 2 Die Strukturindices werden zur Berechnung der Kantonsbeteiligung in folgende
 
 Masszahlen umgerechnet:
 a.
 
-MSI(A) = 600 % - SI(A) / 600 Prozent
+MSI(A) = 600 % – SI(A) / 600 Prozent
 
 b.
 
-MSI(I) = 695 % - SI(I) / 695 Prozent
+MSI(I) = 695 % – SI(I) / 695 Prozent
 
 Art. 7
 
@@ -130,8 +136,7 @@ Aufteilung der Kosten einen Verteilschlüssel fest.
 so legt ihn das Bundesamt für Verkehr fest, wobei es die Linienlänge auf Kantonsgebiet und die Verkehrsbedienung der Stationen berücksichtigt.
 3 Die Verkehrsbedienung der Stationen entspricht der Anzahl der fahrplanmässigen
 
-Abfahrten im Rahmen des von Bund und Kantonen gemeinsam finanzierten Angebotes. Als Stationen gelten auch Bahnhöfe und Haltestellen. Sie werden ganz oder
-4
+Abfahrten im Rahmen des von Bund und Kantonen gemeinsam finanzierten Ange4
 5
 
 2
@@ -143,6 +148,7 @@ Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr
 
 742.101.2
 
+botes. Als Stationen gelten auch Bahnhöfe und Haltestellen. Sie werden ganz oder
 teilweise einem anderen Kanton zugerechnet, wenn sie weniger als 1 Kilometer von
 der Kantonsgrenze entfernt sind und den Einwohnerinnen und Einwohnern dieses
 Kantons dienen. Die Verteilung erfolgt in Vierteln.
@@ -150,9 +156,8 @@ Kantons dienen. Die Verteilung erfolgt in Vierteln.
 
 Linienlänge (Betriebslänge) wird ab Kantonsgrenze gemessen. Streckenabschnitte ohne Station, die dem betreffenden Kanton dient, werden nicht mitgerechnet.
 
-5 Sind
+5 Sind die ungedeckten Kosten nur von mehreren Linien zusammen bekannt, so
 
-die ungedeckten Kosten nur von mehreren Linien zusammen bekannt, so
 werden die ungedeckten Kosten im Verhältnis der Kurskilometer aufgeteilt.
 Art. 8
 
@@ -175,7 +180,8 @@ Investitionsvereinbarungen, deren Antrag nach Artikel 19 Absatz 2 des Subvention
 
 2 Für Angebotsvereinbarungen beziehungsweise Abgeltungen für die Zeit zwischen
 
-dem 1. Januar 1996 und dem Fahrplanwechsel 1998 gelten die Kantonsbeteiligungen gemäss Anhang.
+dem 1. Januar 1996 und dem Fahrplanwechsel 1998 gelten die Kantonsbeteiligungen
+gemäss Anhang.
 Art. 10
 
 Inkrafttreten
@@ -195,7 +201,7 @@ SR 616.1
 Eisenbahnen
 
 Anhang8
-(Art. 3 Abs. 4 und 9 Abs. 2)
+(Art. 3 Abs. 4)
 
 Kantonsbeteiligungen
 (in Prozent)
@@ -206,17 +212,12 @@ Kantonsbeteiligung (A)
 Kantonsbeteiligung (I)
 
 Fahrplanjahr
-1999/00
+2004–2007
 
-2000/01
-
-2001 - 2003
+Kalenderjahr
+2004–2007
 
 f=
-
-1.000
-
-1.260
 
 1.292
 
@@ -247,105 +248,48 @@ NE
 GE
 JU
 
-43
-20
-27
-10
-21
-9
-22
-16
-45
-15
-29
-47
-35
-32
-15
-7
-28
-7
-34
-27
-23
-25
-9
-21
-44
-5
-
-55
-25
+56
+24
 35
 13
-27
-11
-27
-20
-56
-19
-37
-59
-45
-40
-19
-8
-35
-9
-42
-33
-29
 32
 11
-27
-56
-7
-
-56
-26
-36
-13
-28
-11
-28
+32
 21
-58
-19
+60
+21
 38
-61
+63
 46
 41
 20
-8
-36
-10
-44
+11
+35
+11
+43
 34
 30
 33
-11
+12
 27
-57
-7
+58
+8
 
 8
 
 4
 
-Kalenderjahr
-2000 – 2003
-
-90
-58
+91
+57
 75
-52
+51
+69
+54
 66
-53
-63
 69
 95
-55
-75
+56
+74
 95
 79
 84
@@ -355,12 +299,12 @@ Kalenderjahr
 18
 80
 68
-71
-65
-45
-62
-91
-41
+72
+66
+46
+61
+92
+42
 
-Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. März 2000 (AS 2000
-1035).
+Fassung gemäss Ziff. I der V vom 3. Sept. 2003, in Kraft für die Abgeltungen am
+14. Dez. 2003 und für die Investitionshilfen am 1. Jan. 2004 (AS 2003 3833).
