@@ -1,0 +1,28 @@
+---
+jurisdiction: "GR"
+number: "720.260"
+title: "Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer"
+lang: "rm"
+version: "1958-05-19"
+source: "https://www.lexfind.ch/tolv/43024/rm"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8070"
+format: "pdf-tagged"
+---
+
+Cunvegna da dretg reciproc tranter la regenza dal chantun Grischun ed il cussegl guvernativ dal chantun Turgovia davart la liberaziun da la taglia sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e caritativs 1)
+
+approvada da la regenza grischuna ils 7 da matg 1958
+
+approvada dal cussegl guvernativ dal chantun Turgovia ils 19 da matg 1958
+
+1. La regenza dal chantun Grischun ed il cussegl guvernativ dal chantun Turgovia decleran da liberar da la taglia sin l'ierta e sin donaziuns contribuziuns reciprocas al stadi ed a ses instituts, als circuls ed a las vischnancas sco er a persunas giuridicas cun intents publics, d'utilitad publica u caritativs.
+
+2. La liberaziun sa referescha da vart dal chantun Grischun a las taglias chantunalas sin l'ierta e sin donaziuns ed ad eventualas taglias communalas sin l'ierta e sin donaziuns da las vischnancas politicas menziunadas en l'agiunta a questa decleraziun 2), da vart dal chantun Turgovia a las taglias turgovianas sin l'ierta, sin in legat e sin donaziuns.
+
+3. Questa cunvegna entra en vigur suenter ch'ella è vegnida concludida da las regenzas dals dus chantuns. La liberaziun vala per las iertas e per ils legats ch'èn resultads e per las donaziuns ch'èn vegnidas exequidas suenter la participaziun a la cunvegna.
+
+Areguard las pajataglias ed ils pajataglias en vischnancas grischunas che n'èn fin uss anc betg sa participadas a questa cunvegna, vegn la liberaziun concedida pir per las iertas resultadas e per las donaziuns exequidas suenter la participaziun da las vischnancas.
+
+4. Las duas regenzas han il dretg da sa retrair da tut temp da questa cunvegna, e quai observond in termin da desditga da 6 mais.
+
+[^1]: vesair latiers l'art. 113 al. 2 LT, DG 720.000 2) tut las vischnancas dal chantun Grischun èn sa participadas a questas cunvegnas
