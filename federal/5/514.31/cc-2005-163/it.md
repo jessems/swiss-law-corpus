@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)"
 short: "OVCC"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050301-it-pdf-a.pdf"
+version: "2005-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i loro conducenti
 514.31
 
 (OVCC)
-del 23 febbraio 2005 (Stato 29 marzo 2005)
+del 23 febbraio 2005 (Stato 5 aprile 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge federale del 21 marzo 19971 sull’organizzazione
@@ -319,7 +319,8 @@ Passeggeri
 
 1 Nei viaggi di servizio effettuati con veicoli della Confederazione è proibito tra-
 
-sportare terze persone, salvo nei casi previsti al capoverso 2 della presente disposizione.
+sportare terze persone, salvo nei casi previsti al capoverso 2 della presente
+disposizione.
 2 È permesso trasportare terze persone se la cosa è direttamente legata allo scopo del
 viaggio di servizio, e così pure in caso d’urgenza, per prestare soccorso o nel quadro
 di impieghi della truppa autorizzati conformemente all’OIMC. Per trasportare terze
@@ -715,14 +716,18 @@ Art. 31
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° marzo 2005.
+La presente ordinanza entra in vigore il 15 marzo 200511.
+
+11
 
 10
+
+RU 2005 1635
 
 Veicoli della Confederazione e loro conducenti
 
 514.31
-Appendice11
+Appendice12
 (art. 30)
 
 Abrogazione e modifica del diritto previgente
@@ -730,41 +735,40 @@ I
 Sono abrogati:
 1.
 
-l’ordinanza del 31 marzo 1971 12 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
+l’ordinanza del 31 marzo 1971 13 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
 
 2.
 
-l’ordinanza del 5 dicembre 197813 concernente gli autoveicoli del Servizio di
+l’ordinanza del 5 dicembre 197814 concernente gli autoveicoli del Servizio di
 sicurezza dell’esercito e i loro conducenti;
 
 3.
 
-l’ordinanza del 21 novembre 1990 14 concernente l’impiego di veicoli di
+l’ordinanza del 21 novembre 1990 15 concernente l’impiego di veicoli di
 noleggio e di rappresentanza da parte di agenti della Confederazione;
 
 4.
 
-l’ordinanza del 20 dicembre 197815 concernente la concessione di sussidi per
+l’ordinanza del 20 dicembre 197816 concernente la concessione di sussidi per
 i veicoli a motore utilizzabili dall’esercito;
 
 5.
 
-il decreto del Consiglio federale del 29 novembre 1949 16 che regola la
+il decreto del Consiglio federale del 29 novembre 1949 17 che regola la
 consegna di autoveicoli di servizio;
 
 6.
 
-l’ordinanza del Dipartimento militare federale del 16 gennaio 196717 concernente la consegna di autoveicoli di servizio.
+l’ordinanza del Dipartimento militare federale del 16 gennaio 196718 concernente la consegna di autoveicoli di servizio.
 
 II
 Le ordinanze in appresso sono modificate come segue:
 
-1. Ordinanza del 30 dicembre 195818 concernente la legge
+1. Ordinanza del 30 dicembre 195819 concernente la legge
 sulla responsabilità
 Art. 5 cpv. 1
 ...
 
-11
 12
 13
 14
@@ -772,6 +776,7 @@ Art. 5 cpv. 1
 16
 17
 18
+19
 
 RU 2005 1587
 [RU 1971 399, 1983 627 art. 88 n. 2, 1985 907, 1989 937, 1990 1838 art. 8, 1994 2211
@@ -789,21 +794,21 @@ RS 170.321. La modificazione qui appresso é stata inserita nell’O menzionata.
 
 Equipaggiamento
 
-2. Ordinanza del 20 novembre 195919 sull’assicurazione
+2. Ordinanza del 20 novembre 195920 sull’assicurazione
 dei veicoli (OAV)
 Art. 5 cpv. 1 lett. b
 ...
 Allegato 3 lettera B
 ...
 
-3. Ordinanza del 19 giugno 199520 concernente le esigenze tecniche per i
+3. Ordinanza del 19 giugno 199521 concernente le esigenze tecniche per i
 veicoli stradali (OETV)
 Art. 29 cpv. 3
 ...
 Art. 33 cpv. 5
 ...
 
-4. Ordinanza del 27 ottobre 197621 sull’ammissione alla circolazione
+4. Ordinanza del 27 ottobre 197622 sull’ammissione alla circolazione
 di persone e veicoli (OAC)
 Art. 63
 Abrogato
@@ -816,9 +821,9 @@ Art. 69
 Art. 71 cpv. 1 lett. a
 ...
 
-19
 20
 21
+22
 
 12
 
@@ -832,10 +837,10 @@ Veicoli della Confederazione e loro conducenti
 
 Art. 84 cpv. 3
 ...
-Art. 151g
+Art. 151g23
 ...
 
-5. Ordinanza del 25 novembre 199822 sulla concessione per il trasporto
+5. Ordinanza del 25 novembre 199824 sulla concessione per il trasporto
 di viaggiatori (OCTV)
 Art. 25a
 ...
@@ -846,18 +851,20 @@ Art. 27
 Art. 31 cpv. 2
 ...
 
-6. Ordinanza del 6 giugno 195123 sulle filovie
+6. Ordinanza del 6 giugno 195125 sulle filovie
 Art. 15 cpv. 5
 ...
 
-7. Ordinanza del 19 giugno 199524 per gli autisti (OLR 1)
+7. Ordinanza del 19 giugno 199526 per gli autisti (OLR 1)
 Art. 4 cpv. 2 lett. c
 ...
 
-22
 23
 24
+25
+26
 
+RU 2005 1587
 RS 744.11. Le modificazioni qui appresso sono state inserite nell’O menzionata.
 RS 744.211. La modificazione qui appresso é stata inserita nell’O menzionata.
 RS 822.221. La modificazione qui appresso é stata inserita nell’O menzionata.
