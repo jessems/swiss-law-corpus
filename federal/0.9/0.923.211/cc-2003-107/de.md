@@ -4,8 +4,8 @@ sr: "0.923.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/107"
 title: "Vollzugsverordnung vom 7. Dezember 2000 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Fischerei im Genfersee (mit Anhang)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/107/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-107-20010101-de-pdf-a.pdf"
+version: "2003-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/107/20031015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-107-20031015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Beratenden Kommission angenommen am 7. Dezember 2000
 Abgeschlossen durch Notenaustausch vom 19./28. Dezember 20002
 In Kraft getreten am 7. Mai 2001 mit Wirkung ab 1. Januar 2001
 
-(Stand am 18. März 2003)
+(Stand am 25. Mai 2004)
 
 Kapitel I
 Fischereirecht
@@ -90,9 +90,9 @@ SR 0.923.212
 
 Fischerei
 
-2 In diesen Kontingenten sind die französischen Lizenzen für die kleinen Patente
+2 In diesen Kontingenten sind die französischen Lizenzen für die kleinen Patente und
 
-und die schweizerischen Sonderpatente eingeschlossen. Drei dieser Bewilligungen
+die schweizerischen Sonderpatente eingeschlossen. Drei dieser Bewilligungen
 entsprechen einer an einen Berufsfischer oder an eine Berufsfischerin abgegebenen
 Bewilligung.
 Art. 4
@@ -106,7 +106,8 @@ rinnen nur das Grosse Schwebnetz setzen.
 2 Sie dürfen das Grosse Schwebnetz nur innerhalb der gemeinsamen Zone setzen,
 
 die sich östlich der Linie, welche die Kirche von Yvoire mit der Spitze von Promenthouse verbindet, beiderseits der mittleren Grenze über 15 Prozent der Seebreite
-und westlich dieser Linie beiderseits der mittleren Grenze über 10 Prozent der Seebreite erstreckt.
+und westlich dieser Linie beiderseits der mittleren Grenze über 10 Prozent der
+Seebreite erstreckt.
 3 Sie sind berechtigt, die Grossen Schwebnetze im ganzen See zu heben.
 
 Kapitel II
@@ -128,8 +129,10 @@ Seezonen
 1 Die Litoralzone ist der Teil des Sees, der sich vom Ufer seewärts erstreckt und eine
 
 sanft abfallende, in geringer Wassertiefe liegende Uferplatte bildet.
-2 Die Hangzone ist stark abfallendeund an die Litoralzone angrenzende Teil.
-3 Der Rand der Hangzone ist der Bruch im abfallenden Teil zwischen der Litoralzone und der Hangzone.
+2 Die Hangzone ist der stark abfallende und an die Litoralzone angrenzende Teil.
+3 Der Rand der Hangzone ist der Bruch im abfallenden Teil zwischen der Litoral-
+
+zone und der Hangzone.
 4 Die Tiefenzone ist das tiefe Seegebiet am Fuss der Hangzone.
 
 Art. 7
@@ -186,9 +189,9 @@ Art. 9
 
 Netze
 
-1 Als Netz wird jedes Fischereigerät bezeichnet, das aus einem weichen Maschge-
+1 Als Netz wird jedes Fischereigerät bezeichnet, das aus einem weichen Masch-
 
-flecht aus Natur- oder Kunstfasern besteht.
+geflecht aus Natur- oder Kunstfasern besteht.
 2 Das einfache Netz besteht aus einer einzelnen Maschenschicht.
 3 Das Spiegelnetz besteht aus einer Schicht mit grosser Maschenweite und einer
 
@@ -199,9 +202,9 @@ und die Innenschicht kleinmaschig ist.
 Teilen – Arme genannt –, die durch einen sackförmigen Teil verbunden sind. Man
 unterscheidet zwei Arten von Zugnetzen: das Grosse Zugnetz und das Kleine Zugnetz.
 5 Das Gründlingsnetz dient dem Fang kleiner Cypriniden.
-6 Das Senknetz ist ein quadratisches Netz, das mittels oben miteinander verbunde-
+6 Das Senknetz ist ein quadratisches Netz, das mittels oben miteinander verbundenen
 
-nen Bügeln gespannt wird.
+Bügeln gespannt wird.
 7 Der Kescher oder Feumer ist ein Netz in Form einer Tasche, das an einem festen
 
 Rahmen angebracht und mit einem Stiel versehen ist.
@@ -229,7 +232,6 @@ Absuchen der Netze: die Netze durch Anheben entlang der Oberähre kontrollieren,
 3
 
 0.923.211
-
 Art. 10
 
 Fischerei
@@ -341,9 +343,8 @@ Art. 17
 
 Bestimmung der Maschenweite für Netze und Reusen
 
-1 Die Maschen
+1 Die Maschen müssen mit einem Messgerät mit Millimetereinteilung gemessen
 
-müssen mit einem Messgerät mit Millimetereinteilung gemessen
 werden. Es sind nur die folgenden Maschen erlaubt:
 a)
 
@@ -362,13 +363,12 @@ Ergebnis durch zwei geteilt.. Diese Messung wird an zwei verschiedenen Stellen d
 Netzes durchgeführt. Das Mittel dieser zehn Messungen ergibt die Maschenweite.
 3 Für die Kontrolle der Maschenweite der Reusen wird der kürzeste Abstand zwi-
 
-schen zwei parallelen Seiten des Gitters gemessen – die Fadendicke nicht eingerechent – und zwar nacheinander an zehn nebeneinander liegenden Maschen. Das
+schen zwei parallelen Seiten des Gitters gemessen – die Fadendicke nicht eingerechnet – und zwar nacheinander an zehn nebeneinander liegenden Maschen. Das
 Mittel dieser zehn Messungen ergibt die Maschenweite der Reuse.
 
 5
 
 0.923.211
-
 Art. 18
 
 Fischerei
@@ -436,7 +436,9 @@ immer in den Zonen des Sees, die tiefer als 45 m sind.
 
 3 Nach vorgängiger Ankündigung kann der Fischer oder die Fischerin, der oder die
 
-mit dem Kleinen Zugnetz fischt, verlangen, dass die anderen im Bereich seines Netzes gesetzten oder gespannten Fanggeräte und stationierten Boote von ihren Besitzern verschoben werden; dies gilt ausschliesslich für diese Art der Fischerei.
+mit dem Kleinen Zugnetz fischt, verlangen, dass die anderen im Bereich seines
+Netzes gesetzten oder gespannten Fanggeräte und stationierten Boote von ihren
+Besitzern verschoben werden; dies gilt ausschliesslich für diese Art der Fischerei.
 Art. 21
 
 Grosses Schwebnetz
@@ -452,8 +454,9 @@ Fischerei im Genfersee – VollzugsV
 
 0.923.211
 
-3 Für die Verwendung des Grossen Schwebnetzes gelten die folgenden Beschränkungen:
+3 Für die Verwendung des Grossen Schwebnetzes gelten die folgenden Beschrän-
 
+kungen:
 a)
 
 während der Schonzeit für Salmoniden ist die Verwendung verboten;
@@ -483,7 +486,8 @@ Forellennetze
 
 1 Das Forellennetz ist ein verankertes Schwebnetz, das dicht unter dem Wasserspie-
 
-gel gesetzt werden kann. Es darf höchstens 100 m lang und 3 m hoch sein; die Mindestmaschenweite beträgt 48 mm.
+gel gesetzt werden kann. Es darf höchstens 100 m lang und 3 m hoch sein; die
+Mindestmaschenweite beträgt 48 mm.
 2 Es dürfen höchstens drei Forellennetze benutzt werden.
 3 Für die Verwendung des Forellennetzes gelten die folgenden Beschränkungen:
 
@@ -539,7 +543,6 @@ nur senkrecht zum Ufer gesetzt werden.
 7
 
 0.923.211
-
 Art. 24
 
 Fischerei
@@ -613,7 +616,9 @@ c) Kleines Netz mit einer Mindest maschenweite von 32 mm
 1 Der Fischer oder die Fischerin kann die in Artikel 23 aufgeführten Bodennetze
 
 durch höchstens 30 Kleine Netze mit einer Mindestmaschenweite von 32 mm ersetzen. Es dürfen nur 15 dieser Netze tiefer als 45 m gesetzt werden.
-2 Die Beschränkungen für die Verwendung von Bodennetzen nach Artikel 23 Absatz 2 gelten auch für diese Netze.
+2 Die Beschränkungen für die Verwendung von Bodennetzen nach Artikel 23 Ab-
+
+satz 2 gelten auch für diese Netze.
 
 8
 
@@ -650,9 +655,9 @@ Spiegelnetz für das Fischen von Trüschen
 1 Das Spiegelnetz darf höchstens 100 m lang und 2 m hoch sein; die Mindestma-
 
 schenweite beträgt 23 mm.
-2 Es dürfen höchstens acht Spiegelnetze benutzt werden. In der Länge dürfen höch-
+2 Es dürfen höchstens acht Spiegelnetze benutzt werden. In der Länge dürfen höchs-
 
-stens vier Netze miteinander verbunden werden.
+tens vier Netze miteinander verbunden werden.
 3 Die Spiegelnetze dürfen verwendet werden:
 
 a)
@@ -673,7 +678,6 @@ Gründlingsnetz
 
 1 Die Maschenweite des Gründlingsnetzes muss zwischen 12 und 16 mm betragen.
 2 Es dürfen höchstens fünf Gründlingsnetze von maximal je 100 m Länge und 2 m
-
 Höhe verwendet werden; jedes Netz von 100 m Länge kann durch zwei Netze von
 50 m Länge ersetzt werden.
 3 Für die Verwendung des Gründlingsnetzes gelten die folgenden Beschränkungen:
@@ -694,7 +698,6 @@ in Zonen mit weniger als 5m Wassertiefe.
 9
 
 0.923.211
-
 Art. 30
 
 Fischerei
@@ -712,6 +715,7 @@ Art. 31
 Fischreuse
 
 1 Die Maschenweite der Reusen muss mindestens 23 mm betragen. Das Volumen
+
 der Reuse darf einschliesslich der Eingangsvorrichtung nicht grösser sein als 4 m3
 sein.
 2 Es dürfen höchstens sechs Fischreusen benutzt werden.
@@ -807,8 +811,7 @@ a)
 die Kleinen Netze müssen an beiden Enden mit einem roten Schwimmer
 landwärts und einem schwarzen Schwimmer seewärts markiert werden; die
 Schwimmer müssen mindestens 30 cm aus dem Wasser herausragen. In
-Genfer Gewässern ausserhalb von Céligny muss der rote Schwimmer
-rechtsufrig und der schwarze Schwimmer linksufrig gesetzt werden. In den
+Genfer Gewässern ausserhalb von Céligny muss der rote Schwimmer rechtsufrig und der schwarze Schwimmer linksufrig gesetzt werden. In den
 Tiefenzonen können die zuständigen Behörden der beiden Staaten eine Sondermarkierung vorsehen, wonach für ein einzelnes ausgelegtes Netz die beiden Schwimmer landwärts durch einen einzigen rot-schwarzen Schwimmer
 ersetzt werden können;
 
@@ -819,8 +822,9 @@ Fähnchen mit 30 cm Seitenlänge markierten Schwimmer gekennzeichnet
 werden; das Fähnchen ist landwärts rot, seewärts schwarz und muss mindestens 30 cm über der Wasseroberfläche liegen. In Genfer Gewässern ausserhalb von Céligny muss das rote Fähnchen rechtsufrig, die schwarze linksufrig angebracht werden. Westlich der Linie, welche die die Kirche von
 Yvoire mit der Spitze von Promenthouse verbindet, können die Schwimmer
 durch eine einzelne rote Fahne von 1 m Seitenlänge ersetzt werden; sie muss
-die 1,40 m über der Wasseroberfläche liegen. In den Tiefenzonen können
-die zuständigen Behörden der beiden Staaten eine Sondermarkierung vorsehen, wonach für ein einzelnes ausgelegtes Netz landwärts ein einziger rotschwarzer Schwimmer als Ersatz für die oben genannten Vorrichtungen angebracht werden kann.
+die 1,40 m über der Wasseroberfläche liegen. In den Tiefenzonen können die
+zuständigen Behörden der beiden Staaten eine Sondermarkierung vorsehen,
+wonach für ein einzelnes ausgelegtes Netz landwärts ein einziger rotschwarzer Schwimmer als Ersatz für die oben genannten Vorrichtungen angebracht werden kann.
 
 6 Die Fischreuse ist mit einem weissen Schwimmer, der mit einem weissen Fähn-
 
@@ -856,8 +860,8 @@ nicht weiter als 50 m von der Bootsachse entfernt sein.
 
 Anbissstelle darf mit höchstens zwei Einerhaken, Doppel- oder Dreierangel versehen sein.
 3 Während der Schonzeit für Salmoniden ist die Verwendung von Schleppangeln
-verboten.
 
+verboten.
 Art. 36
 
 Andere Angelgeräte
@@ -881,7 +885,7 @@ Köderfischflasche
 
 1 Es dürfen höchstens zwei Köderfischflaschen verwendet werden, deren Fassungs-
 
-vermögen 3lnicht übersteigt.
+vermögen 3l nicht übersteigt.
 2 Die Köderfischflasche darf nur zum Fang von Köderfischen für den Eigenbedarf
 
 benutzt werden.
@@ -900,8 +904,8 @@ Kescher
 Fischerei im Genfersee – VollzugsV
 
 2 Der Kescher darf nur verwendet werden, um den mit einem anderen Fischereigerät
-gefangenen Fisch aus dem Wasser zu ziehen oder um Köderfische für den Eigenbedarf zu fischen.
 
+gefangenen Fisch aus dem Wasser zu ziehen oder um Köderfische für den Eigenbedarf zu fischen.
 Art. 39
 
 Senknetz
@@ -930,9 +934,9 @@ Fangmindestmasse
 1 Die Länge eines Fisches wird von der Kopfspitze bis zu den Spitzen der natürlich
 
 ausgebreiteten Schwanzflosse gemessen.
-2 Die nachfolgend genannten Fische dürfen nur gefangen werden, wenn sie die fol-
+2 Die nachfolgend genannten Fische dürfen nur gefangen werden, wenn sie die
 
-gende Mindestfangmasse aufweisen:
+folgende Mindestfangmasse aufweisen:
 a)
 
 See- und Bachforelle (Salmo trutta)
@@ -974,19 +978,19 @@ Barsch (Perca fluviatilis)
 weder den Kopf noch den Schwanz des gefangenen Fisches abschneiden, bevor sie
 zu Hause oder – handelt es sich um Berufsfischer und Berufsfischerinnen – in ihrer
 Fischerhütte angekommen sind.
-4 Alle Barsche, die von Patentinhabern und Patentinhaberinnen für die Sportfische-
+4 Alle Barsche, die von Patentinhabern und Patentinhaberinnen für die Sportfischerei
 
-rei mit der Angel gefangenen werden, müssen behalten werden und dürfen unter
-keinen Umständen ins Wasser zurückversetzt werden, auch wenn sie kleiner sind als
-15 cm.
+mit der Angel gefangenen werden, müssen behalten werden und dürfen unter keinen
+Umständen ins Wasser zurückversetzt werden, auch wenn sie kleiner sind als 15 cm.
+5 Unter Vorbehalt der Bestimmungen in Absatz 4 sind alle Fische, die das Mindest-
 
+fangmass nicht erreichen, unverzüglich und sorgfältig ins Wasser zurückzuversetzen.
 13
 
 0.923.211
 
 Fischerei
 
-5 Unter Vorbehalt der Bestimmungen in Absatz 4 sind alle Fische, die das Mindestfangmass nicht erreichen, unverzüglich und sorgfältig ins Wasser zurückzuversetzen.
 6 Der Fang europäischer Dohlenkrebse (Austropotamobius pallipes) und Edelkrebse
 
 (Astacus astacus) ist verboten.
@@ -1029,7 +1033,8 @@ Barsch (Perca fluviatilis)
 
 2 Die Netze für den Fang von Salmoniden dürfen am ersten Tag der Schonzeit für
 
-Salmoniden noch gehoben werden; die gefangenen Salmoniden dürfen an Land gebracht werden.
+Salmoniden noch gehoben werden; die gefangenen Salmoniden dürfen an Land
+gebracht werden.
 3 Die Netze und Reusen für den Fang von Barschen dürfen bis am 1. Mai um 12 Uhr
 
 gehoben werden; sie dürfen ab 25. Mai um 12 Uhr ausgelegt oder ausgesetzt, nicht
@@ -1062,7 +1067,7 @@ Art. 44
 
 Köder
 
-Die Verwendung der folgenden Köder ist verboten:
+1 Die Verwendung der folgenden Köder ist verboten:
 
 14
 
@@ -1088,6 +1093,12 @@ d)
 
 Fischlaich oder eine Imitation davon.
 
+2 Der Einsatz von lebenden Köderfischen ist vom Ufer oder von einem nicht absicht-
+
+lich fortbewegten Boot aus und ausschliesslich unter Verwendung einer gelegten
+Schnur, einer Schwebangel, einer Setzangel oder einer Senkangel, jedoch nicht mit
+einer Hegene, gestattet. Dabei darf die Anköderung lebender Köderfische nur im
+Maulbereich erfolgen.3
 Art. 45
 
 Schutzgebiete und -bereiche
@@ -1100,8 +1111,8 @@ b) Mündungen
 
 Für die Schweiz
 1 Das Fischen mit Netzen, Fischreusen, Schleppangeln, Schweb- und Legschnüren
-ist während des ganzen Jahres verboten:
 
+ist während des ganzen Jahres verboten:
 a)
 
 im Bereich von 100 m um das Ende der Molen des Stockalper-Kanals, des
@@ -1141,22 +1152,24 @@ Für Frankreich
 Ausnahme der Angelgeräte – untersagt:
 a)
 
+3
+
 im Bereich von 300 m um die Mündung der Dranse;
 
-b)
-
-während der Schonzeit für Forellen im Bereich von 100 m um die Mündung
-der Hermance, der Morge, des Pamphiot, des Foron, des Redon und des
-Vion. Die Grenzen dieser Schongebiete sind mit Grenzsteinen oder Markierungen am Ufer gekennzeichnet.
+Eingefügt durch die Änd. vom 15. Okt. 2003 (AS 2004 2597).
 
 15
 
 0.923.211
+b)
 
 Art. 47
 
 Fischerei
 
+während der Schonzeit für Forellen im Bereich von 100 m um die Mündung
+der Hermance, der Morge, des Pamphiot, des Foron, des Redon und des
+Vion. Die Grenzen dieser Schongebiete sind mit Grenzsteinen oder Markierungen am Ufer gekennzeichnet.
 c) Saiblingslaichplätze
 
 1 Während der Schonzeit für Salmoniden ist das Fischen mit Netzen und Reusen auf
@@ -1185,7 +1198,7 @@ Saiblingslaichplätze von Chillon
 östliche Grenze:
 Seeufer;
 südliche Grenze: Linie Landungssteg von Chillon – Rhonemündung;
-westliche Grenze: Linie Hôtel National in Montreux – viereckigerTurm
+westliche Grenze: Linie Hôtel National in Montreux – viereckiger Turm
 des Verwaltungsgebäudes der Gemeinde von Villeneuve (alte Kirche);
 nördliche Grenze: Linie Mündung der Veraye – Rhonemündung.
 
@@ -1208,24 +1221,21 @@ Bereich Locum (Steinbrüche):
 östliche Grenze:
 senkrecht zur Bahnunterführung zwischen den Hundertmetergrenzsteinen 1 und 2 der Nationalstrasse
 westlich von Locum (markierte Stelle);
-westliche Grenze: senkrecht zur markierten Stelle östlich des Bahnübergangs zwischen Locum und Meillerie.
-Bereich Meillerie (Steinbrüche):
-östliche Grenze:
-senkrecht zum Felsen von Baleyron und zum Felsen,
-der am Seeufer markiert ist;
 
 16
 
 Fischerei im Genfersee – VollzugsV
 
-westliche Grenze:
-
 0.923.211
 
-senkrecht zur Eisenbahnverbauung vor dem Tunnel von
+westliche Grenze: senkrecht zur markierten Stelle östlich des Bahnübergangs zwischen Locum und Meillerie.
+Bereich Meillerie (Steinbrüche):
+östliche Grenze:
+senkrecht zum Felsen von Baleyron und zum Felsen,
+der am Seeufer markiert ist;
+westliche Grenze: senkrecht zur Eisenbahnverbauung vor dem Tunnel von
 Meillerie und senkrecht zu einem ebenfalls am Seeufer
 markierten Felsen.
-
 e)
 
 Saiblingslaichplätze der Dranse
@@ -1257,32 +1267,29 @@ Art. 48
 Fangzeiten
 a) Berufsfischer
 
-1 Die Berufsfischerei ist
-
-ganzjährig (Sommerzeit und Winterzeit) von 3 Uhr bis
+1 Die Berufsfischerei ist ganzjährig (Sommerzeit und Winterzeit) von 3 Uhr bis
 
 22 Uhr erlaubt.
-2 Ausserhalb dieser Zeiten dürfen Netze und Reusen nicht gesetzt, gehoben und abgesucht werden.
+2 Ausserhalb dieser Zeiten dürfen Netze und Reusen nicht gesetzt, gehoben und
 
+abgesucht werden.
 Art. 49
 
 b) Sportfischerei
 
-Sportfischern und Sportfischerinnen ist das Fischen frühestens eine halbe Stunde
-vor Sonnenaufgang und spätestens noch eine halbe Stunde nach Sonnenuntergang
-erlaubt.
+Sportfischern und Sportfischerinnen ist das Fischen frühestens eine halbe Stunde vor
+Sonnenaufgang und spätestens noch eine halbe Stunde nach Sonnenuntergang erlaubt.
+17
+
+0.923.211
 Art. 50
+
+Fischerei
 
 Zusätzliche Beschränkungen
 
 Beide Staaten können die Fischerei an Samstagen, Sonntagen und Feiertagen oder
 an gewissen Orten verbieten und die Maximaldauer für den Einsatz der Fischereigeräte festlegen.
-
-17
-
-0.923.211
-
-Fischerei
 
 Kapitel VIII
 Fangstatistik und Fischbesatz
@@ -1294,7 +1301,9 @@ Berufsfischerei
 
 das Gewicht und die Anzahl Fänge pro Art auf dem offiziellen Statistikformular
 eintragen.
-2 Berufsfischer und Berufsfischerinnen sind verpflichtet, ihr Statistikformular innerhalb von fünf Tagen nach Ende jeden Monats abzugeben.
+2 Berufsfischer und Berufsfischerinnen sind verpflichtet, ihr Statistikformular inner-
+
+halb von fünf Tagen nach Ende jeden Monats abzugeben.
 3 Beide Staaten können zusätzliche Regelungen für die Berufsfischerei vorsehen.
 
 Art. 52
@@ -1304,7 +1313,10 @@ Freizeitfischerei
 1 Fischer und Fischerinnen mit Schleppfanggeräten müssen ihr Kontrollheft unter-
 
 zeichnen.
-2 Sie sind verpflichtet, mit wasserfester Tinte die Anzahl Fische je Art und das Gewicht ihrer Fänge gemäss den im Kontrollheft aufgeführten Bestimmungen einzutragen.
+2 Sie sind verpflichtet, mit wasserfester Tinte die Anzahl Fische je Art und das
+
+Gewicht ihrer Fänge gemäss den im Kontrollheft aufgeführten Bestimmungen
+einzutragen.
 3 Das Kontrollheft ist der zuständigen Fischereiaufsicht zurückzugeben:
 
 a)
@@ -1333,10 +1345,13 @@ für den Besatz dieses Sees oder seiner Zuflüsse verwendet werden.
 3 Die Vorgaben des jährlichen Besatzplanes sind:
 
 a)
+18
 
 Felchen:
 
 50 000 000 Brütlinge;
+
+Fischerei im Genfersee – VollzugsV
 
 b)
 
@@ -1350,14 +1365,9 @@ Seeforelle:
 
 500 000 Sömmerlinge.
 
-Diese Vorgaben sind von den Staaten je zur Hälfte zu erfüllen.
-
-18
-
-Fischerei im Genfersee – VollzugsV
-
 0.923.211
 
+Diese Vorgaben sind von den Staaten je zur Hälfte zu erfüllen.
 4 Das Einsetzen von Saiblingen und Seeforellen kann durch Vorsömmerlinge erfol-
 
 gen, wobei ein Sömmerling jeweils 2 Vorsömmerlingen entspricht. Als Sömmerlinge gelten Fische, die ab dem 1. Juli eingesetzt werden oder eine Länge von 5 cm
@@ -1383,7 +1393,8 @@ bei anderen Massnahmen, die sich vom ökologischen Gesichtspunkt her aufdrängen
 
 2 Die zuständigen Behörden können ausnahmsweise Abweichungen vom vorliegen-
 
-den Reglement zulassen, um den Erfordernissen wissenschaftlicher Studien zu genügen.
+den Reglement zulassen, um den Erfordernissen wissenschaftlicher Studien zu
+genügen.
 3 In Abweichung von den Bestimmungen in Artikel 42 können die beiden Staaten
 
 den Laichfischfang bewilligen, falls dies notwendig ist, um den von der Beratenden
@@ -1393,27 +1404,29 @@ Art. 55
 Grundsatz für eine angepasste Bewirtschaftung des Barschbestands
 
 Die zuständigen Behörden beurteilen die Bedeutung der Barschpopulationen sowie
-das Alter und das Wachstum der Barsche. Auf dieser Grundlage können sie in gegenseitigem Einvernehmen Massnahmen ergreifen, um die Befischung der Barsche
-zu beschränken, insbesondere indem sie das Mindestfangmass für Barsche erhöhen.
+das Alter und das Wachstum der Barsche. Auf dieser Grundlage können sie in
+gegenseitigem Einvernehmen Massnahmen ergreifen, um die Befischung der Barsche zu beschränken, insbesondere indem sie das Mindestfangmass für Barsche
+erhöhen.
 Art. 56
 
 Transport lebender Krebse
 
 1 Der Transport lebender Krebse ausserhalb des Wassers zum Zweck der Vermark-
 
-tung ist nur für die Berufsfischerei erlaubt. Er ist Gegenstand einer besonderen Bewilligung durch die zuständigen Behörden.
+tung ist nur für die Berufsfischerei erlaubt. Er ist Gegenstand einer besonderen
+Bewilligung durch die zuständigen Behörden.
 2 Die lebenden Krebse dürfen nur mit bestimmten Auflagen und über einen Zwi-
 
 schenhandel vermarktet werden, der Gewähr leistet für die Vermeidung einer Ausbreitung der Krebse. Die Auflagen werden in gegenseitigem Einvernehmen von den
-zuständigen Behörden festgelegt, die für jeden Staat verschiedene Regelungen festlegen können.
-
 19
 
 0.923.211
 
-Art. 57
-
 Fischerei
+
+zuständigen Behörden festgelegt, die für jeden Staat verschiedene Regelungen
+festlegen können.
+Art. 57
 
 Regelungen in den beiden Staaten
 
@@ -1423,9 +1436,9 @@ Art. 58
 
 Aufzuhebende Bestimmung
 
-Diese Vollzugsverordnung ersetzt die Vollzugsverordnung vom 17. März 19953.
+Diese Vollzugsverordnung ersetzt die Vollzugsverordnung vom 17. März 19954.
 
-3
+4
 
 20
 

@@ -4,14 +4,14 @@ sr: "0.923.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/107"
 title: "Règlement d'application du 7 décembre 2000 de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le Lac Léman (avec annexe)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/107/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-107-20010101-fr-pdf-a.pdf"
+version: "2003-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/107/20031015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-107-20031015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.923.211
+
+Texte original
 
 Règlement d’application
 de l’Accord entre le Conseil fédéral suisse
@@ -21,7 +21,7 @@ Adopté par la Commission consultative le 7 décembre 2000
 Conclu par échange de notes des 19/28 décembre 20001
 Entré en vigueur le 7 mai 2001, applicable dès le 1er janvier 2001
 
-(Etat le 18 mars 2003)
+(Etat le 25 mai 2004)
 
 Chapitre I
 Droit de pêche
@@ -48,9 +48,9 @@ Art. 2
 
 Conditions
 
-1 Nul ne peut être titulaire simultanément de plus d’une autorisation de pêche dans
+1 Nul ne peut être titulaire simultanément de plus d’une autorisation de pêche dans le
 
-le Léman.
+Léman.
 2 Les autorisations de pêche professionnelle ne peuvent être attribuées qu’aux per-
 
 sonnes qui:
@@ -98,7 +98,9 @@ Droit de pêcher dans les eaux de l’autre Etat
 
 grand pic.
 2 Ils ne peuvent tendre le grand pic qu’à l’intérieur de la zone commune qui s’étend
-à 15 % de la largeur du lac de part et d’autre de sa frontière médiane à l’est d’une ligne reliant le clocher de l’église d’Yvoire à la pointe de Promenthoux et à 10 % de
+
+à 15 % de la largeur du lac de part et d’autre de sa frontière médiane à l’est d’une
+ligne reliant le clocher de l’église d’Yvoire à la pointe de Promenthoux et à 10 % de
 la largeur du lac à l’ouest de cette ligne.
 3 Ils ont le droit de relever les grands pics dans l’ensemble du lac.
 
@@ -137,6 +139,7 @@ proprement dit.
 
 cessus de capture.
 3 Par pêche en battue, il faut entendre le fait de chasser volontairement le poisson en
+
 direction du filet.
 
 2
@@ -181,14 +184,15 @@ Filets
 mailles en fibres naturelles ou synthétiques.
 2 Le filet à simple toile comprend une seule nappe de mailles.
 3 Le filet tramaillé comprend une nappe à grandes mailles et une nappe superposée à
-petites mailles ou trois nappes superposées, les deux nappes extérieures étant à
-grandes mailles et la nappe intérieure étant composée de mailles plus petites.
+
+petites mailles ou trois nappes superposées, les deux nappes extérieures étant à grandes mailles et la nappe intérieure étant composée de mailles plus petites.
 4 La senne est un filet utilisé en pêche active et composé de deux parties de forme
 
 allongée, appelées bras, reliées par une partie en forme de sac. On distingue deux
 types de sennes: le grand filet et la monte.
 5 La goujonnière est un filet destiné à la capture de petits cyprinidés.
 6 Le carrelet est un filet carré qui est maintenu tendu au moyen d’arceaux réunis à
+
 leur sommet.
 7 La filoche ou épuisette est un filet en forme de poche, muni d’un manche et monté
 
@@ -219,16 +223,15 @@ long par la ralingue supérieure, mais sans les relever.
 3
 
 0.923.211
-
 Art. 10
 
 Pêche
 
 Pièges
 
-1 La nasse est un piège à poissons ou à écrevisses constitué d’un réseau de mailles
+1 La nasse est un piège à poissons ou à écrevisses constitué d’un réseau de mailles en
 
-en fibres naturelles ou synthétiques ou de fil métallique, le tout tendu de façon rigide
+fibres naturelles ou synthétiques ou de fil métallique, le tout tendu de façon rigide
 sur une armature.
 2 La bouteille à vairons ou gobe-mouches est un piège à poissons constitué par un
 
@@ -326,8 +329,8 @@ Art. 16
 
 Détermination des dimensions des filets
 
-La longueur d’un filet est donnée par celle de sa ralingue supérieure et sa hauteur
-par celle de sa nappe de mailles, ces dernières étant ouvertes.
+La longueur d’un filet est donnée par celle de sa ralingue supérieure et sa hauteur par
+celle de sa nappe de mailles, ces dernières étant ouvertes.
 Art. 17
 
 Détermination de la dimension des mailles des filets et des nasses
@@ -349,14 +352,11 @@ par séjour dans l’eau. La maille du filet est tendue dans le sens de la longu
 être étirée, et mesurée entre nœuds extrêmes, successivement dans cinq mailles contiguës; chaque résultat est divisé par deux. Cette opération est effectuée à deux endroits différents dans le filet. La moyenne de ces dix mesures représente la dimension de la maille du filet.
 3 Pour déterminer les dimensions des mailles des nasses, il faut mesurer la distance
 
-la plus courte, épaisseur des fils non comprise, entre deux côtés parallèles du
-grillage, et ceci successivement dans dix mailles contiguës. La moyenne de ces dix
-mesures représente la dimension de la maille de la nasse.
+la plus courte, épaisseur des fils non comprise, entre deux côtés parallèles du grillage, et ceci successivement dans dix mailles contiguës. La moyenne de ces dix mesures représente la dimension de la maille de la nasse.
 
 5
 
 0.923.211
-
 Art. 18
 
 Pêche
@@ -365,7 +365,9 @@ Pêche
 Sennes (grand filet et monte):
 a) généralités
 
-1 Le grand filet et la monte doivent être relevés sitôt qu’ils ont été tendus. Il est interdit de les traîner.
+1 Le grand filet et la monte doivent être relevés sitôt qu’ils ont été tendus. Il est in-
+
+terdit de les traîner.
 2 Le fond du sac ne peut être relevé sur l’embarcation qu’après criblage de tout le
 
 poisson pouvant traverser les mailles.
@@ -433,7 +435,6 @@ Grand pic
 
 plus de 20 m de hauteur; la dimension des mailles ne doit pas être inférieure à
 48 mm.
-
 6
 
 Pêche dans le Lac Léman - R d'application
@@ -527,7 +528,6 @@ ne peuvent être tendus que perpendiculairement à la rive.
 7
 
 0.923.211
-
 Art. 24
 
 Pêche
@@ -536,6 +536,7 @@ Petit filet:
 a) généralités
 
 1 Le petit filet est à simple toile. Il ne doit pas avoir plus de 100 m de longueur et
+
 plus de 2 m de hauteur.
 2 L’emploi du petit filet est soumis aux restrictions suivantes:
 
@@ -555,10 +556,10 @@ dans les eaux genevoises autres que celles de Céligny, le petit filet ne peut
 d)
 
 l’intervalle entre la surface de l’eau et la ralingue supérieure doit être de 2 m
-au minimum. Pour les filets dormants, toutefois, cet intervalle peut être inférieur à 2 m du 1er février au 30 septembre, à condition qu’ils soient tendus
-au plus tôt une heure avant le coucher du soleil et relevés au plus tard une
-heure après le lever du soleil. Cette dérogation ne s’applique ni dans les
-ports ni dans un rayon de 50 m à leur entrée.
+au minimum. Pour les filets dormants, toutefois, cet intervalle peut être inférieur à 2 m du 1er février au 30 septembre, à condition qu’ils soient tendus au
+plus tôt une heure avant le coucher du soleil et relevés au plus tard une heure
+après le lever du soleil. Cette dérogation ne s’applique ni dans les ports ni
+dans un rayon de 50 m à leur entrée.
 
 Art. 25
 
@@ -570,11 +571,12 @@ b) petit filet à mailles inférieures à 32 mm
 de 100 m de longueur peut être remplacé par 2 filets d’une longueur maximale de
 50 m.
 2 Il est interdit à un pêcheur d’avoir simultanément sur son embarcation des truites,
+
 ombles, ombres, corégones et brochets et des petits filets de mailles comprises entre
 28 et 31,9 mm.
 3 L’emploi de petits filets à mailles inférieures à 32 mm est soumis aux restrictions
-suivantes:
 
+suivantes:
 a)
 
 du 1er au 25 mai, l’usage de ces filets est interdit;
@@ -598,13 +600,13 @@ Art. 26
 
 c) petit filet de 32 mm de maille au minimum
 
-1 En lieu et place des pics de fond définis à l’art. 23, le pêcheur peut utiliser un
+1 En lieu et place des pics de fond définis à l’art. 23, le pêcheur peut utiliser un nom-
 
-nombre maximum de 30 petits filets de fond ayant des mailles d’au moins 32 mm.
-Seuls 15 de ces filets peuvent être utilisés à plus de 45 m de profondeur.
+bre maximum de 30 petits filets de fond ayant des mailles d’au moins 32 mm. Seuls
+15 de ces filets peuvent être utilisés à plus de 45 m de profondeur.
 2 Les restrictions d’utilisation des pics de fond définies à l’art. 23, al. 2, s’appliquent
-également à ces filets.
 
+également à ces filets.
 8
 
 Pêche dans le Lac Léman - R d'application
@@ -619,8 +621,9 @@ d) petit filet flottant de 32 à 39,9 mm de maille
 
 39,9 mm. Le nombre de ces filets est compris dans le contingent de 30 petits filets
 fixé à l’al. 1 de l’art. 26.
-2 L’emploi des petits filets flottants à mailles de 32 à 39,9 mm est soumis aux restrictions suivantes:
+2 L’emploi des petits filets flottants à mailles de 32 à 39,9 mm est soumis aux res-
 
+trictions suivantes:
 a)
 
 il est interdit pendant la période de protection des salmonidés;
@@ -639,6 +642,7 @@ Filet tramaillé pour la pêche de la lotte
 
 hauteur; ses mailles ne doivent pas être inférieures à 23 mm.
 2 Il est possible d’utiliser 8 tramails au maximum. L’accouplement en longueur est
+
 limité à 4 filets.
 3 Les filets tramaillés peuvent être utilisés:
 
@@ -650,10 +654,8 @@ tendus simultanément avec ces petits filets ou dans les grands fonds de
 
 b)
 
-à l’ouest de la ligne reliant le clocher de l’église d’Yvoire à la pointe de
-Promenthoux, au-delà de 1400 m des rives. En outre, dans cette zone, les
-filets tramaillés auront une hauteur maximale de 1 m et une maille de 23 mm
-seulement.
+à l’ouest de la ligne reliant le clocher de l’église d’Yvoire à la pointe de Promenthoux, au-delà de 1400 m des rives. En outre, dans cette zone, les filets
+tramaillés auront une hauteur maximale de 1 m et une maille de 23 mm seulement.
 
 Art. 29
 
@@ -682,16 +684,17 @@ Art. 30
 Assemblage de filets
 
 1 Il est interdit d’assembler des filets dans le sens de la hauteur.
-2 Il est interdit à deux pêcheurs de réunir leurs coubles. Les coubles des grands pics
-peuvent toutefois être réunies à condition d’être espacées de 10 m au minimum.
 
 9
 
 0.923.211
 
-Art. 31
-
 Pêche
+
+2 Il est interdit à deux pêcheurs de réunir leurs coubles. Les coubles des grands pics
+
+peuvent toutefois être réunies à condition d’être espacées de 10 m au minimum.
+Art. 31
 
 2 – Pièges
 Nasse à poissons
@@ -699,6 +702,7 @@ Nasse à poissons
 1 La nasse à poissons doit avoir des mailles d’au moins 23 mm. Le volume de la
 
 nasse ne doit pas être supérieur à 4 m3, système d’entrée (goléron) compris.
+
 2 Il est permis d’utiliser au maximum 6 nasses à poissons.
 3 L’emploi de la nasse est soumis aux restrictions suivantes:
 
@@ -729,6 +733,7 @@ Art. 33
 Fils flottants et dormants
 
 1 Les fils flottants ou dormants doivent avoir une longueur maximale de 50 m et
+
 comporter 25 hameçons au plus; les hameçons doivent avoir une ouverture d’au
 moins 10 mm.
 2 L’emploi des fils flottants ou dormants est soumis aux restrictions suivantes:
@@ -757,9 +762,8 @@ portant une marque qui permette d’identifier lisiblement le titulaire du permi
 de celles qui concernent le grand pic flottant ancré et le filet à truites.
 3 Les grands pics doivent être signalés à une extrémité de la couble par un fanion
 
-noir d’au moins 0,40 m de largeur sur 0,70 m de hauteur qui émerge d’au moins
-1,40 m et, à l’autre extrémité, par un feu ordinaire fixe blanc.
-
+noir d’au moins 0,40 m de largeur sur 0,70 m de hauteur qui émerge d’au moins 1,40
+m et, à l’autre extrémité, par un feu ordinaire fixe blanc.
 10
 
 Pêche dans le Lac Léman - R d'application
@@ -805,11 +809,15 @@ signalisation particulière consistant à remplacer les dispositifs ci-dessus pa
 un seul flotteur rouge et noir côté terre, pour la tendue d’un seul filet.
 
 6 La nasse à poissons doit être signalée par un flotteur blanc surmonté d’un fanion
+
 blanc émergeant de 0,30 m au moins. Toutefois, dans les ports, les autorités compétentes de chaque Etat pourront mettre en place des dispositifs particuliers pour faciliter la navigation.
 7 La nasse à écrevisse doit être signalée par un flotteur blanc surmonté d’un fanion
-jaune émergeant de 0,30 m au moins. Toutefois, les coubles de 6 casiers peuvent
-être signalées par une seule marque.
-8 Les fils flottants et dormants doivent être signalés à chaque extrémité par un drapeau noir et blanc.
+
+jaune émergeant de 0,30 m au moins. Toutefois, les coubles de 6 casiers peuvent être
+signalées par une seule marque.
+8 Les fils flottants et dormants doivent être signalés à chaque extrémité par un dra-
+
+peau noir et blanc.
 
 11
 
@@ -829,6 +837,7 @@ Ligne traînante
 l’arrière de l’embarcation, ni s’écarter de plus de 50 m de part et d’autre de l’axe de
 ladite embarcation.
 2 Elles doivent totaliser au maximum 20 leurres par embarcation et chaque leurre
+
 doit porter au maximum deux hameçons simples, doubles ou triples.
 3 Il est interdit d’utiliser des lignes traînantes pendant la période de protection des
 
@@ -845,6 +854,7 @@ flottante, ligne au lancer, ligne dormante, ligne plongeante ou gambe.
 L’hameçon doit mesurer au maximum 15 mm entre la pointe et la hampe, quel que
 soit le nombre de pointes.
 3 L’usage des lignes mentionnées à l’al. 1 n’est autorisé que du bord du lac ou d’une
+
 embarcation à l’arrêt. Cette dernière ne doit pas être amarrée à une marque signalant
 un engin de pêche professionnelle.
 4 L’usage de la gambe est interdit du 1er au 25 mai.
@@ -865,8 +875,8 @@ Filoche
 
 1 Il est permis d’utiliser une seule filoche; son diamètre ne doit pas dépasser 1 m.
 2 La filoche ne peut être utilisée que pour retirer de l’eau le poisson pêché au moyen
-d’un autre engin ou pour capturer des amorces à usage personnel.
 
+d’un autre engin ou pour capturer des amorces à usage personnel.
 Art. 39
 
 Carrelet
@@ -877,7 +887,6 @@ maximum.
 2 Le carrelet ne peut être utilisé que pour la capture d’amorces destinées à usage per-
 
 sonnel.
-
 12
 
 0.923.211
@@ -951,7 +960,6 @@ pêcheur professionnel, à sa baraque de pêche.
 doit être conservée et ne peut en aucun cas être remise à l’eau, même si sa taille est
 inférieure à 15 cm.
 5 Sous réserve des dispositions du précédent alinéa, tout poisson n’ayant pas atteint
-
 la taille minimale doit être immédiatement et soigneusement remis à l’eau.
 6 La pêche des écrevisses européennes à pattes blanches (Austropotamobius palli-
 
@@ -960,7 +968,6 @@ pes) et à pattes rouges (Astacus astacus) est interdite.
 13
 
 0.923.211
-
 Art. 42
 
 Pêche
@@ -1040,7 +1047,7 @@ Art. 44
 
 Amorces
 
-Il est interdit d’utiliser comme amorces:
+1 Il est interdit d’utiliser comme amorces:
 
 14
 
@@ -1050,21 +1057,26 @@ des poissons appartenant aux espèces citées à l’art. 42, al. 1;
 
 b)
 
-des écrevisses à pattes blanches (Austropotamobius pallipes) ou à pattes
-rouges (Astacus astacus);
-
-Pêche dans le Lac Léman - R d'application
-
-0.923.211
+des écrevisses à pattes blanches (Austropotamobius pallipes) ou à pattes rouges (Astacus astacus);
 
 c)
 
 des poissons ou des écrevisses n’appartenant pas à l’une des espèces mentionnées dans l’annexe 1, let. A;
 
+Pêche dans le Lac Léman - R d'application
+
 d)
+
+0.923.211
 
 des oeufs de poissons ou leur imitation.
 
+2 L’utilisation de poissons d’appâts vivants est autorisée à partir de la rive ou d’une
+
+embarcation non mue volontairement et seulement pour la pêche au moyen d’un fil
+dormant ou de la ligne flottante, dormante ainsi que la ligne plongeante à l’exception
+de la gambe. Les poissons d’appâts vivants, utilisés avec une ligne, ne doivent être
+attachés que par la bouche.2
 Art. 45
 
 Zones et périmètres de protection
@@ -1077,8 +1089,8 @@ b) embouchures
 
 Pour la Suisse
 1 Durant toute l’année, toute pêche avec filets, nasses à poissons, lignes traînantes,
-fils dormants et fils flottants est interdite:
 
+fils dormants et fils flottants est interdite:
 a)
 
 à moins de 100 m de rayon de l’extrémité des môles du canal Stockalper, du
@@ -1114,6 +1126,8 @@ de la Veveyse et du Forestay l’usage de la nasse est autorisé.
 Pour la France
 3
 
+2
+
 Toute pêche avec des engins autres que les lignes est interdite:
 a)
 
@@ -1126,10 +1140,11 @@ de l’embouchure de l’Hermance, de la Morge, du Pamphiot, du Foron, du
 Redon et du Vion. Les limites de ces zones de protection sont indiquées par
 des bornes ou des marques placées sur la rive.
 
+Introduit par la modification du 15 oct. 2003 (RO 2004 2597).
+
 15
 
 0.923.211
-
 Art. 47
 
 Pêche
@@ -1141,10 +1156,10 @@ c) omblières
 1 Durant la période de fermeture de la pêche des salmonidés
 
 de filet ou de nasse est interdite sur les omblières.
+
 2 Toutefois, sur les omblières de Meillerie et de Ripaille, l’utilisation de la monte
 
-pour la capture des perches est autorisée du jour de la fermeture de la pêche des
-salmonidés au 30 octobre inclus.
+pour la capture des perches est autorisée du jour de la fermeture de la pêche des salmonidés au 30 octobre inclus.
 3 Les limites de ces omblières sont fixées comme suit:
 
 a)
@@ -1196,8 +1211,8 @@ Montreux.
 
 d)
 
-omblière de Meillerie, constituée sur 1000 m de largeur à partir de la rive
-par deux secteurs qualifiés l’un de Locum et l’autre de Meillerie
+omblière de Meillerie, constituée sur 1000 m de largeur à partir de la rive par
+deux secteurs qualifiés l’un de Locum et l’autre de Meillerie
 secteur de Locum (carrières):
 limite est:
 normale à la cote passant à l’aplomb du passage sous la
@@ -1255,6 +1270,7 @@ Horaire de pêche
 a) pêche professionnelle
 
 1 La pêche professionnelle est ouverte de 3 h à 22 h toute l’année (heure d’été, heure
+
 d’hiver).
 2 Il est interdit de tendre, de poser, de relever ou de revercher des filets et des nasses
 
@@ -1288,6 +1304,7 @@ Pêche professionnelle
 
 sur la feuille officielle de statistique, le poids et, pour chaque espèce que cela concerne, le nombre de ses captures.
 2 Les pêcheurs professionnels sont tenus de restituer leur feuille de statistique dans
+
 les 5 jours suivant la fin de chaque mois.
 3 Chaque Etat peut fixer des prescriptions complémentaires en ce qui concerne la
 
@@ -1321,8 +1338,10 @@ Repeuplement
 
 1 Chaque Etat s’engage à réaliser des immersions de poissons destinées à assurer un
 
-peuplement optimal du lac. Celles-ci sont effectuées en vue d’une gestion rationnelle des ressources piscicoles dans le respect des équilibres biologiques.
+peuplement optimal du lac. Celles-ci sont effectuées en vue d’une gestion rationnelle
+des ressources piscicoles dans le respect des équilibres biologiques.
 2 Les poissons utilisés à cet effet seront issus de géniteurs autochtones; 80 % au
+
 moins des oeufs récoltés sur les géniteurs du lac seront utilisés à l’alevinage de celui-ci ou de ses affluents.
 3 Les objectifs du plan de repeuplement annuel sont les suivants:
 
@@ -1346,7 +1365,6 @@ truite lacustre:
 
 Ces objectifs sont à réaliser à raison d’une moitié par Etat.
 4 Le repeuplement en ombles et truites lacustres peut se faire par des préestivaux, les
-
 estivaux équivalant à 2 préestivaux. Sont considérés comme estivaux les poissons
 immergés dès le 1er juillet ou dont la longueur atteint ou dépasse 5 cm.
 
@@ -1371,8 +1389,7 @@ des mesures visant à rétablir un équilibre entre les espèces de poissons;
 
 b)
 
-d’autres mesures qui se justifient du point de vue écologique ou qui sont
-destinées à assurer une gestion rationnelle des ressources piscicoles.
+d’autres mesures qui se justifient du point de vue écologique ou qui sont destinées à assurer une gestion rationnelle des ressources piscicoles.
 
 2 Les autorités compétentes peuvent, à titre exceptionnel, déroger au présent règle-
 
@@ -1396,9 +1413,10 @@ Transport des écrevisses vivantes
 1 Le transport des écrevisses vivantes hors du plan d’eau, en vue de leur commercia-
 
 lisation, n’est autorisé que pour la pêche professionnelle. Il fait l’objet d’une autorisation individuelle délivrée par les autorités compétentes.
-2 Les écrevisses vivantes doivent être commercialisées par l’intermédiaire d’une filière qui présente toutes les garanties nécessaires contre leur propagation et sous
-certaines conditions. Ces conditions seront émises d’un commun accord par les autorités compétentes, qui pourront fixer des règles différentes applicables dans chacun des Etats.
+2 Les écrevisses vivantes doivent être commercialisées par l’intermédiaire d’une fi-
 
+lière qui présente toutes les garanties nécessaires contre leur propagation et sous certaines conditions. Ces conditions seront émises d’un commun accord par les autorités compétentes, qui pourront fixer des règles différentes applicables dans chacun
+des Etats.
 Art. 57
 
 Dispositions réglementaires propres à chaque Etat
@@ -1409,9 +1427,9 @@ Art. 58
 
 Clause abrogatoire
 
-Le présent règlement d’application abroge le règlement du 17 mars 19952.
+Le présent règlement d’application abroge le règlement du 17 mars 19953.
 
-2
+3
 
 [RO 1996 736, 2000 1794]
 
