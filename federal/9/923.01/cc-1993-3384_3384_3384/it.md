@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordinanza del 24 novembre 1993 concernente la legge federale sulla pesca (OLFP)"
 short: "OLFP"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20010101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 concernente la legge federale sulla pesca
 (OLFP)
-del 24 novembre 1993 (Stato 16 gennaio 2001)
+del 24 novembre 1993 (Stato 23 ottobre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 a 6 e 21 della legge federale del 21 giugno 19911 sulla pesca
@@ -32,7 +32,6 @@ Art. 1
 Divieti di pesca
 
 1 Per i pesci e i gamberi di cui appresso il divieto di pesca dura almeno:
-
 Settimane
 
 Trota (Salmo trutta)
@@ -60,20 +59,20 @@ le varie specie il periodo della riproduzione.
 obbligati a farlo, se la tutela dello sfruttamento a lungo termine dei pesci e gamberi
 indigeni lo esige.
 RU 1993 3384
+1
 RS 923.0
+2
 RS 455
+3
 RS 0.455
+4
 RS 0.814.284
+5
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 93).
 6
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 93).
-1
-2
-3
-4
-5
 
 1
 
@@ -117,14 +116,15 @@ Gambero di torrente (Austropotamobius torrentium)
 9
 9
 
-2 I pesci sono misurati dall’estremità della testa a quella della pinna caudale normalmente spiegata, i gamberi dall’estremità del rostro a quella della coda.
+2 I pesci sono misurati dall’estremità della testa a quella della pinna caudale normal-
+
+mente spiegata, i gamberi dall’estremità del rostro a quella della coda.
 3 Per la pesca con le reti, i Cantoni fissano le dimensioni delle maglie in modo tale
 
 che i pesci sotto misura rappresentino una parte possibilmente piccola delle catture.
-4 I Cantoni possono aumentare le lunghezze minime o fissarne per altri pesci e gam-
-
-beri. Sono obbligati a farlo, se la tutela dello sfruttamento a lungo termine dei pesci
+4 I Cantoni possono aumentare le lunghezze minime o fissarne per altri pesci e gamberi. Sono obbligati a farlo, se la tutela dello sfruttamento a lungo termine dei pesci
 e gamberi indigeni lo esige.
+
 Art. 3
 
 Catture speciali
@@ -165,9 +165,7 @@ Art. 5b8
 
 Pesci da esca vivi
 
-1 È vietato utilizzare pesci da esca vivi; per utilizzazione s’intende anche il portare
-
-seco tali pesci sul posto.
+1 È vietato utilizzare pesci da esca vivi.9
 2 I Cantoni possono autorizzare l’impiego di pesci da esca vivi indigeni (allegato 1)
 
 per la cattura di pesci predatori nelle acque o in parti di esse nelle quali è praticamente impossibile catturarli in altro modo. I pesci da esca vivi possono essere attaccati soltanto alla bocca.
@@ -201,6 +199,10 @@ sufficientemente imparentati con la popolazione del luogo di immissione.
 
 3 Sono considerati d’acquario i pesci e i gamberi che:
 
+7
+8
+9
+
 a.
 
 vengono immessi esclusivamente in acquari il cui eventuale scarico sfocia in
@@ -210,20 +212,19 @@ b.
 
 non sono utilizzati né come esca né come pesci o gamberi commestibili.
 
-4 Per immissione si intende qualsiasi introduzione di pesci e di gamberi in corsi
-
-d’acqua naturali o artificiali, pubblici o privati, ivi compresi gli impianti di piscicoltura, i biotopi nei giardini e gli acquari.
-7
-8
-
 Introdotto dal n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2001 (RU 2001 93).
 Introdotto dal n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2003 (RU 2001 93).
+Nuovo testo giusta il n. I dell'O del 21 set. 2001, in vigore dal 1° gen. 2003 (RU 2001
+2482).
 
 3
 
 923.01
 
 Pesca
+
+4 Per immissione si intende qualsiasi introduzione di pesci e di gamberi in corsi
+d’acqua naturali o artificiali, pubblici o privati, ivi compresi gli impianti di piscicoltura, i biotopi nei giardini e gli acquari.
 
 Art. 7
 
@@ -293,17 +294,10 @@ d.
 
 in acquari, i pesci d’acquario che non figurano nell’allegato 3.
 
-3 Nei casi secondo il capoverso 2 lettere a-c, i Cantoni possono emanare prescrizioni
+3 Nei casi secondo il capoverso 2 lettere a–c, i Cantoni possono emanare prescrizio-
 
-sull’immissione, se ciò è necessario per conservare razze locali o per tutelare lo
+ni sull’immissione, se ciò è necessario per conservare razze locali o per tutelare lo
 sfruttamento della pesca a lungo termine.
-Art. 9
-
-Procedura
-
-1 L’autorizzazione di importare e conseguentemente di immettere specie, razze e va-
-
-rietà di pesci e di gamberi d’altri Paesi o d’altre regioni è retta dall’articolo 25
 
 4
 
@@ -311,7 +305,14 @@ rietà di pesci e di gamberi d’altri Paesi o d’altre regioni è retta dall�
 
 Ordinanza
 
-dell’ordinanza del 20 aprile 19889 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali.
+Art. 9
+
+Procedura
+
+1 L’autorizzazione di importare e conseguentemente di immettere specie, razze e va-
+
+rietà di pesci e di gamberi d’altri Paesi o d’altre regioni è retta dall’articolo 25
+dell’ordinanza del 20 aprile 198810 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali.
 2 Un’autorizzazione dell’Ufficio federale dell’ambiente, delle foreste e del paesaggio
 (Ufficio federale) è necessaria per l’immissione di specie, razze e varietà di pesci e
 di gamberi d’altri Paesi o d’altre regioni.
@@ -329,8 +330,8 @@ Studi di base
 
 pesci e gamberi che godono del grado di protezione 1–3.
 2 Comunicano all’Ufficio federale, entro la fine di agosto, il numero di catture e di
-
 immissioni di pesci e di gamberi dell’anno precedente. I dati vanno suddivisi secondo:
+
 a.
 
 laghi e corsi d’acqua;
@@ -343,9 +344,8 @@ c.
 
 pesca professionale e pesca con la lenza.
 
-3 Inoltre comunicano all’Ufficio federale i risultati dei loro rilevamenti sulla com-
+3 Inoltre comunicano all’Ufficio federale i risultati dei loro rilevamenti sulla composizione delle popolazioni di pesci e di gamberi.
 
-posizione delle popolazioni di pesci e di gamberi.
 Art. 11
 
 Rilevamenti sulle popolazioni di pesci e di gamberi
@@ -378,15 +378,10 @@ f.
 le modalità di valutazione dei risultati.
 
 2 L’Ufficio federale emana d’intesa con l’Ufficio federale di veterinaria direttive sui
-
 metodi di marcatura che non sottostanno all’obbligo di annuncio o di autorizzazione
-ai sensi dell’articolo 13a della legge federale del 9 marzo 197810 sulla protezione
-degli animali.
-9
 10
 
 RS 916.443.11
-RS 455
 
 5
 
@@ -394,6 +389,8 @@ RS 455
 
 Pesca
 
+ai sensi dell’articolo 13a della legge federale del 9 marzo 197811 sulla protezione
+degli animali.
 3 Per i rilevamenti possono essere impiegati soltanto apparecchi di cattura elettrici
 
 che funzionano a corrente continua o a impulsi.
@@ -407,7 +404,7 @@ legge vanno presentate, debitamente motivate, alla competente autorità cantonal
 che le trasmette, con il suo preavviso, all’Ufficio federale.
 2 Gli aiuti finanziari sono assegnati dall’Ufficio federale.
 
-Sezione 4:11 Acque internazionali
+Sezione 4:12 Acque internazionali
 Art. 13
 
 Rappresentanza della Svizzera in organi internazionali
@@ -416,73 +413,69 @@ Rappresentanza della Svizzera in organi internazionali
 
 zere di confine secondo l’articolo 25 della legge (accordi sulla pesca), la Svizzera è
 rappresentata come segue:
-a. Lago Lemano12:
+a. Lago Lemano13:
 nella Commissione consultiva, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni Vaud, Vallese e Ginevra, da una persona
 da essi nominata;
-b. Doubs13:
+b. Doubs14:
 nella Commissione mista, da una persona nominata dalla Confederazione e,
 per ciascuno dei Cantoni Neuchâtel e Giura, da una persona da essi nominata;
 c.
 
-d.
-
 11
 12
 13
-
 14
 
 15
 
 6
 
-Lago Superiore di Costanza14:
+Lago Superiore di Costanza15:
 nella Conferenza internazionale dei plenipotenziari, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni San Gallo e Turgovia,
 da una persona da essi nominata;
-Lago Inferiore di Costanza e Reno lacustre15:
-1. da una persona nominata dalla Confederazione,
 
+RS 455
 Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 15 nov. 1997 (RU 1997 2278).
-Accordo del 20 novembre 1980 tra il Consiglio federale svizzero e il Governo della
-Repubblica francese sulla pesca nel Lago Lemano (RS 0.923.21).
-Accordo del 29 luglio 1991 tra il Consiglio federale svizzero e il Governo della
-Repubblica francese sull’esercizio della pesca e la protezione dell’ambiente acquatico
-nella parte del Doubs che forma confine tra i due Stati (RS 0.923.22).
+Accordo del 20 novembre 1980 tra il Consiglio federale svizzero e il Governo
+della Repubblica francese sulla pesca nel Lago Lemano (RS 0.923.21).
+Accordo del 29 luglio 1991 tra il Consiglio federale svizzero e il Governo della Repubblica francese sull’esercizio della pesca e la protezione dell’ambiente acquatico nella
+parte del Doubs che forma confine tra i due Stati (RS 0.923.22).
 Convenzione del 5 luglio 1893 tra il Consiglio federale svizzero e i Governi del Baden,
 della Baviera, del Liechtenstein, dell’Austria-Ungheria e del Württemberg che stabilisce
 disposizioni uniformi per la pesca nel Lago di Costanza (Convenzione di Bregenz,
 RS 0.923.31).
-Accordo del 2 novembre 1977 tra la Confederazione Svizzera e il Paese del BadenWürttemberg sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre
-(RS 0.923.411).
 
 Ordinanza
 
-923.01
-
-2.
+d.
 
 e.
 
 f.
 
-nella Commissione sulla pesca, da una persona competente per la vigilanza cantonale sulla pesca nominata dal Cantone Turgovia e dalle altre
-persone secondo il § 33 dell’Accordo16:
-Alto Reno17:
+923.01
+
+Lago Inferiore di Costanza e Reno lacustre16:
+1. da una persona nominata dalla Confederazione,
+2. nella Commissione sulla pesca, da una persona competente per la vigilanza cantonale sulla pesca nominata dal Cantone Turgovia e dalle altre
+persone secondo il § 33 dell’Accordo17:
+Alto Reno18:
 1. da una persona nominata dalla Confederazione,
 2. nella Commissione sulla pesca nell’Alto Reno, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni Zurigo, Basilea
 Città, Basilea Campagna, Argovia, Sciaffusa e Turgovia, da una persona da essi nominata,
 3. nella Commissione di gestione della pesca nei bacini presso Rheinau,
 da una persona nominata dal Cantone Zurigo e da una nominata dal
 Cantone Sciaffusa;
-Lago Maggiore, Lago di Lugano e Tresa18:
+Lago Maggiore, Lago di Lugano e Tresa19:
 1. nella Commissione italo-svizzera per la pesca, da una persona nominata
 dalla Confederazione e da due persone nominate dal Cantone Ticino,
 2. nella sottocommissione, dalle persone nominate dal rappresentante
 della Confederazione.
 
-2 Il Dipartimento federale dell’interno (Dipartimento) nomina il rappresentante della
-Confederazione e comunica la nomina alle Parti alle Convenzioni. Il rappresentante
-della Confederazione comunica alle Parti alle Convenzioni i nominativi delle persone nominate dai Cantoni.
+2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
+
+cazioni (Dipartimento)20 nomina il rappresentante della Confederazione e comunica
+la nomina alle Parti alle Convenzioni. Il rappresentante della Confederazione comunica alle Parti alle Convenzioni i nominativi delle persone nominate dai Cantoni.
 3 Il rappresentante della Confederazione ha pieni poteri in materia di trattative e di-
 
 rige la delegazione svizzera.
@@ -490,33 +483,43 @@ rige la delegazione svizzera.
 
 legge è di competenza normativa dei Cantoni, nella votazione, il rappresentante
 della Confederazione è tenuto a rispettare il parere unanime dei rappresentanti dei
-Cantoni. Se dette persone non riescono a raggiungere un parere unanime e se esistono motivi importanti, il rappresentante della Confederazione può decidere circa il
-voto.
-
-16
+Cantoni. Se dette persone non riescono a raggiungere un parere unanime e se esi16
 
 17
 
 18
 
-Accordo del 2 novembre 1977 tra la Confederazione Svizzera e il Paese del BadenWürttemberg sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre
+19
+20
+
+Accordo del 2 novembre 1977 tra la Confederazione Svizzera e il Paese
+del Baden-Württemberg sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre
 (RS 0.923.411).
-Convenzione del 18 maggio 1887 tra la Svizzera, il Granducato di Baden e l’AlsaziaLorena per l’applicazione di disposizioni uniformi relativamente alla pesca nel Reno e i
-suoi affluenti, compreso il lago di Costanza (Convenzione di Lucerna, RS 0.923.412);
-Convenzione del 1° novembre 1957 tra la Svizzera e il Paese del Baden-Württemberg
-concernente la pesca nei bacini del Reno presso l’officina idroelettrica di Rheinau
-(RS 0.923.413); Convenzione del 30 giugno 1885 tra la Svizzera, la Germania e i Paesi
-Bassi per regolare la pesca del salmone nel bacino del Reno (RS 0.923.414).
+Accordo del 2 novembre 1977 tra la Confederazione Svizzera e il Paese
+del Baden-Württemberg sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre
+(RS 0.923.411).
+Convenzione del 18 maggio 1887 tra la Svizzera, il Granducato di Baden e
+l’Alsazia-Lorena per l’applicazione di disposizioni uniformi relativamente alla pesca nel
+Reno e i suoi affluenti, compreso il lago di Costanza (Convenzione di Lucerna,
+RS 0.923.412); Convenzione del 1° novembre 1957 tra la Svizzera e il Paese
+del Baden-Württemberg concernente la pesca nei bacini del Reno presso l’officina
+idroelettrica di Rheinau (RS 0.923.413); Convenzione del 30 giugno 1885 tra la Svizzera,
+la Germania e i Paesi Bassi per regolare la pesca del salmone nel bacino del Reno
+(RS 0.923.414).
 Convenzione del 19 marzo 1986 tra la Confederazione Svizzera e la Repubblica Italiana
 per la pesca nelle acque italo-svizzere (RS 0.923.51).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 7
 
 923.01
 
-Art. 14
-
 Pesca
+
+stono motivi importanti, il rappresentante della Confederazione può decidere circa il
+voto.
+Art. 14
 
 Approvazione ed emanazione di disposizioni
 
@@ -526,8 +529,7 @@ delle disposizioni d’esecuzione internazionali di detti accordi nella misura i
 contengano regolamentazioni relative agli aspetti tecnici e biologici della pesca.
 2 La Confederazione pubblica nella Raccolta ufficiale delle leggi federali le disposi-
 
-zioni approvate di cui al capoverso 1. Il Cantone Turgovia pubblica l’approvato
-piano di gestione sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre e il
+zioni approvate di cui al capoverso 1. Il Cantone Turgovia pubblica l’approvato piano di gestione sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre e il
 Cantone Ticino le approvate disposizioni d’esecuzione sulla pesca nel Lago Maggiore, nel Lago di Lugano e nel fiume Tresa.
 3 Per quanto riguarda il Lago Superiore di Costanza, il Dipartimento emana prescrizioni per l’applicazione delle disposizioni approvate secondo il capoverso 1.
 4 Per quanto riguarda l’Alto Reno, i Cantoni interessati emanano prescrizioni per
@@ -541,7 +543,7 @@ Art. 15
 Applicazione del diritto federale
 
 La legge e la presente ordinanza sono applicabili nella misura in cui non contraddicano gli accordi sulla pesca e le loro disposizioni d’esecuzione.
-Art. 1619
+Art. 1621
 Art. 17
 
 Disposizioni penali
@@ -550,31 +552,25 @@ Disposizioni penali
 
 alle prescrizioni degli accordi sulla pesca, alle loro disposizioni
 d’esecuzione nonché alle prescrizioni del Dipartimento e dei Cantoni secondo
-l’articolo 14 capoversi da 3 a 5 sono punite secondo gli articoli da 16 a 19 della
-legge.
+l’articolo 14 capoversi da 3 a 5 sono punite secondo gli articoli da 16 a 19 della legge.
 2 Il perseguimento penale incombe ai Cantoni.
 
-Sezione 4a:20 Esecuzione
-Art. 17a
-1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attri-
-
-buiti alla Confederazione.
-
-19
-20
+21
 
 8
 
 Abrogato dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Introdotto dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
 
 923.01
 
 Ordinanza
 
+Sezione 4a:22 Esecuzione
+Art. 17a
+1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attri-
+
+buiti alla Confederazione.
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
@@ -587,8 +583,8 @@ scrizioni e misure da essi emanate, sempreché queste non impediscano loro di ad
 pesca, le autorità federali consultano l’Ufficio federale.
 5 Il Dipartimento vigila sull’esecuzione degli accordi sulla pesca.
 
-Sezione 521: Disposizioni finali
-Art. 1822
+Sezione 523: Disposizioni finali
+Art. 1824
 
 Abrogazione e modificazione del diritto vigente
 
@@ -596,36 +592,37 @@ Abrogazione e modificazione del diritto vigente
 
 a.
 
-l’ordinanza dell’8 dicembre 197523 concernente la legge federale sulla pesca;
+l’ordinanza dell’8 dicembre 197525 concernente la legge federale sulla pesca;
 
 b.
 
-l’ordinanza del 27 settembre 197624 concernente l’immissione di pesci erbivori nelle acque svizzere;
+l’ordinanza del 27 settembre 197626 concernente l’immissione di pesci erbivori nelle acque svizzere;
 
 c.
 
-l’ordinanza dell’11 novembre 197625 del DFI concernente il perfezionamento dei pescatori professionisti;
+l’ordinanza dell’11 novembre 197627 del DFI concernente il perfezionamento dei pescatori professionisti;
 
 d.
 
-l’ordinanza del 7 novembre 197726 del DFI sulla pesca elettrica.
+l’ordinanza del 7 novembre 197728 del DFI sulla pesca elettrica.
 
 2 Le modificazioni del diritto federale vigente figurano nell’allegato 4.
 
-Art. 1927
+Art. 1929
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
-
-21
 22
 23
 24
 25
 26
 27
+28
+29
 
+Introdotto dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Originaria sezione 4.
 Originario art. 13.
 [RU 1975 2361, 1976 1692, 1980 691, 1985 670 n. I 10]
@@ -640,10 +637,12 @@ Originario art. 14.
 
 Pesca
 
-Allegato 128
+Allegato 130
 (art. 5–8)
 
 Specie indigene di pesci e di gamberi
+Nome italiano/locale
+
 Nome latino
 
 Bacino imbriferoa
@@ -780,8 +779,6 @@ Ticino, Inn
 Reno, Rodano, Doubs,
 Ticino, Inn
 
-Nome italiano/locale
-
 Acipenseridae:
 Storione
 Anguillidae:
@@ -800,7 +797,7 @@ Cobite di stagno
 Cottidae:
 Scazzone
 
-28
+30
 
 10
 
@@ -922,22 +919,9 @@ Ticino, Inn
 0, E
 4
 
-Silurus glanis
-
 Laghi del Giura, di Costanza, Aare, Alto Reno
 
 4, E
-
-Astacus astacus
-
-Reno, Rodano, Doubs,
-Ticino, Inn
-Reno, Rodano, Doubs,
-Ticino, Inn
-Reno, Rodano, Doubs,
-Ticino, Inn
-
-3, E
 
 Rodeo amaro
 Pigo
@@ -982,16 +966,8 @@ Temolo
 Thymallus thymallus
 Siluridae:
 Siluro d’Europa
-Astacidae:
-Gambero dai piedi
-rossi
-Gambero dai piedi
-bianchi
-Gambero di torrente
 
-Austropotamobius pallipes
-Austropotamobius
-torrentium
+Silurus glanis
 
 2, E
 4, E
@@ -1006,14 +982,23 @@ NM
 3
 3, E
 
-2, E
-2, E
-
 11
 
 923.01
 
 Nome italiano/locale
+
+Astacidae:
+Gambero dai piedi
+rossi
+Gambero dai piedi
+bianchi
+Gambero di torrente
+a
+
+b
+
+12
 
 Pesca
 
@@ -1024,21 +1009,37 @@ Bacino imbriferoa
 Grado di
 protezioneb
 
-a Le menzioni «Reno», «Rodano», «Doubs», «Ticino» e «Inn» stanno a indicare il bacino
-imbrifero idrologico di detti fiumi situato in territorio svizzero. I bacini imbriferi dell’Adda e dell’Etsch non sono menzionati a parte: per essi valgono le indicazioni che figurano
-sotto la menzione «Ticino».
-b Gradi di protezione: 0 = estinto, 1 = minacciato di estinzione, 2 = fortemente minacciato,
-3 = minacciato, 4 = potenzialmente minacciato, NM = non minacciato, E = protetto a
-livello europeo secondo la Convenzione di Berna, S = fortemente protetto a livello europeo
-secondo la Convenzione di Berna.
+Astacus astacus
 
-12
+Reno, Rodano, Doubs,
+Ticino, Inn
+Reno, Rodano, Doubs,
+Ticino, Inn
+Reno, Rodano, Doubs,
+Ticino, Inn
+
+3, E
+
+Austropotamobius pallipes
+Austropotamobius
+torrentium
+
+2, E
+2, E
+
+Le menzioni «Reno», «Rodano», «Doubs», «Ticino» e «Inn» stanno a indicare il bacino
+imbrifero idrologico di detti fiumi situato in territorio svizzero. I bacini imbriferi
+dell’Ad-da e dell’Etsch non sono menzionati a parte: per essi valgono le indicazioni che
+figurano sotto la menzione «Ticino».
+Gradi di protezione: 0 = estinto, 1 = minacciato di estinzione, 2 = fortemente minacciato,
+3 = minacciato, 4 = potenzialmente minacciato, NM = non minacciato, E = protetto a livello europeo secondo la Convenzione di Berna, S = fortemente protetto a livello
+europeo secondo la Convenzione di Berna.
 
 923.01
 
 Ordinanza
 
-Allegato 229
+Allegato 231
 (art. 7 e 8)
 
 Pesci per i quali non è necessaria l’autorizzazione,
@@ -1102,7 +1103,7 @@ Ido
 Leuciscus idus
 (varietà d’allevamento)
 
-29
+31
 
 Salvelinus fontinalis
 
@@ -1134,7 +1135,7 @@ Nuovo testo giusta il n. II dell’O dell’8 nov. 2000, in vigore dal 1° gen. 
 
 Pesca
 
-Allegato 330
+Allegato 332
 (art. 7 e 8)
 
 Specie, razze e varietà di pesci e di gamberi la cui presenza
@@ -1165,7 +1166,7 @@ Micropterus dolomieui
 Micropterus salmoides
 Decapoda (senza Astacus astacus, Austropotamobius pallipes e A. torrentium)
 
-30
+32
 
 14
 
@@ -1176,12 +1177,12 @@ Ordinanza
 
 923.01
 
-Allegato 4 31
+Allegato 4 33
 (art. 18)
 
 Modificazione di altre normative
 1 a 5...
-6. Ordinanza del 20 aprile 198832 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali
+6. Ordinanza del 20 aprile 198834 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali
 Art. 1 cifra 1 lett. n
 ...
 Art. 25 cpv. 1 lett. c e 3 lett. e
@@ -1189,8 +1190,8 @@ Art. 25 cpv. 1 lett. c e 3 lett. e
 Art. 50 cpv. 2 lett. c
 ...
 
-31
-32
+33
+34
 
 Aggiornato dal n. II dell’O del 10 set. 1997, in vigore dal 15 nov. 1997 (RU 1997 2278).
 RS 916.443.11. Le modificazioni citate qui appresso, sono inserite nell’O menzionata.
