@@ -4,8 +4,8 @@ sr: "611.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/282"
 title: "Verordnung vom 5. Mai 1999 über den Sozialfonds für Verteidigung und Bevölkerungsschutz"
 lang: "de"
-version: "1999-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/282/19990601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-282-19990601-de-pdf-a.pdf"
+version: "1999-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/282/19991012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-282-19991012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
