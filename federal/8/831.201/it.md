@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20020101-it-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20020601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione per l’invalidità
 831.201
 
 (OAI)1
-del 17 gennaio 1961 (Stato 29 gennaio 2002)
+del 17 gennaio 1961 (Stato 11 giugno 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 86 capoverso 2 della legge federale del 19 giugno 19592 sull’assicurazione per l’invalidità (LAI3),
@@ -375,9 +375,8 @@ Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 198
 
 Assicurazione per l’invalidità
 
-4 Se l’assicurato prende vitto e alloggio fuori di casa e fuori del centro di forma-
+4 Se l’assicurato prende vitto e alloggio fuori di casa e fuori del centro di formazione, l’assicurazione assume, fatte salve le convenzioni tariffali (art. 24 cpv. 2):
 
-zione, l’assicurazione assume, fatte salve le convenzioni tariffali (art. 24 cpv. 2):
 a.
 
 per il vitto, le prestazioni di cui nell’articolo 90 capoverso 4 lettere a e b;
@@ -906,9 +905,7 @@ Art. 21bis58
 
 Calcolo dell’indennità giornaliera nella prima formazione professionale e in casi assimilabili
 
-1 L’indennità giornaliera versata agli assicurati durante la prima formazione profes-
-
-sionale, come pure agli assicurati di meno di 20 anni che non hanno ancora esercitato un’attività lucrativa e frequentano una scuola speciale o si sottopongono a provvedimenti medici d’integrazione, corrisponde di regola a un trentesimo del salario
+1 L’indennità giornaliera versata agli assicurati durante la prima formazione professionale, come pure agli assicurati di meno di 20 anni che non hanno ancora esercitato un’attività lucrativa e frequentano una scuola speciale o si sottopongono a provvedimenti medici d’integrazione, corrisponde di regola a un trentesimo del salario
 mensile medio degli apprendisti. Quest’ultimo è attualizzato ogni anno in base all’indice dei salari nominali dell’Ufficio federale di statistica. I supplementi giusta gli
 articoli 24bis e 25 LAI sono compresi in questi importi.59
 2 Per gli assicurati che, causa l’invalidità, hanno dovuto interrompere una prima for-
@@ -2603,7 +2600,11 @@ OAI
 
 Capo sesto:209 Rapporti con l’assicurazione contro le malattie
 Art. 88ter210
-Art. 88quater211 Notificazione delle decisioni degli uffici AI e diritto di ricorso
+
+Annuncio agli assicuratori-malattie ai sensi dell’articolo 11 LAMal
+
+Se l’assicurato di un assicuratore-malattie ai sensi dell’articolo 11 LAMal (assicuratore-malattie) chiede all’assicurazione provvedimenti sanitari, il competente ufficio AI ne informa l’assicuratore-malattie interessato o un ufficio di collegamento.
+Art. 88quater211 Notificazione delle decisioni degli uffii AI e diritto di ricorso
 degli assicuratori-malattie
 1 All’assicuratore-malattie che ha informato l’ufficio AI o la cassa di compensazione
 competenti di aver prestato garanzia di pagamento o di aver effettuato un pagamento
@@ -2628,12 +2629,6 @@ Disposizioni dell’OAVS applicabili
 
 Salvo disposizioni contrarie della LAI o della presente ordinanza, i capi IV e VI,
 come anche gli articoli 205 a 214 OAVS215 sono applicabili per analogia.
-Art. 89bis216
-
-Ricorso amministrativo contro le decisioni dell’Ufficio federale
-
-Contro le decisioni in materia di sussidi secondo gli articoli 73 e 74 LAI è possibile
-ricorrere presso il Dipartimento federale dell’interno.
 
 209
 210
@@ -2642,10 +2637,10 @@ ricorrere presso il Dipartimento federale dell’interno.
 213
 214
 215
-216
 
 Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2907).
+Nuovo testo giusta il n. 2 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie, in
+vigore dal 1° gen. 1996 (RS 832.102).
 Nuovo testo giusta il n. 2 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie, in
 vigore dal 1° gen. 1996 (RS 832.102).
 Nuovo testo giusta il n. 2 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie, in
@@ -2653,16 +2648,19 @@ vigore dal 1° gen. 1996 (RS 832.102).
 Nuova numerazione giusta il n. II del DCF del 15 gen. 1968 (RU 1968 43).
 Nuovo testo giusta il n. I dell’O del 15 giu. 1992 (RU 1992 1251).
 RS 831.101
-Introdotto dal n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 3038).
 
 41
 
 831.201
 
+Art. 89bis216
+
 Assicurazione per l’invalidità
 
+Ricorso amministrativo contro le decisioni dell’Ufficio federale
+
+Contro le decisioni in materia di sussidi secondo gli articoli 73 e 74 LAI è possibile
+ricorrere presso il Dipartimento federale dell’interno.
 Art. 89ter217
 Art. 90218
 
@@ -2700,6 +2698,7 @@ Art. 90bis222
 Spese di viaggio all’estero
 
 I sussidi per le spese di viaggio dalla Svizzera all’estero e viceversa, come pure all’estero sono fissati dall’Ufficio federale in ogni singolo caso.
+216
 
 217
 218
@@ -2710,6 +2709,9 @@ I sussidi per le spese di viaggio dalla Svizzera all’estero e viceversa, come 
 
 42
 
+Introdotto dal n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
+Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 3038).
 Originario art. 89bis. Introdotto dal n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987
 (RU 1987 456). Abrogato dal n. I de l’O del 22 nov. 2000 (RU 2000 2907).
 Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
@@ -2987,14 +2989,17 @@ c.249 case pubbliche o private d’utilità pubblica destinate soprattutto a osp
 occasionalmente invalidi per il loro tempo libero e che, per l’attrezzatura e la
 possibilità di collegamenti, rispondono alle loro esigenze;
 d.250 centri giornalieri pubblici o riconosciuti di utilità pubblica che accolgono soprattutto invalidi e permettono loro di incontrarsi e di partecipare ai programmi di occupazione e al tempo libero per loro organizzati.
+1bis Se versati a norma dell’articolo 104ter, i sussidi possono essere assegnati pure
+
+agli istituti di cui al capoverso 1 lettere a, b e d che non assistono in prevalenza invalidi.251
 2 I sussidi ammontano al massimo a:
 
-a.251 un terzo delle spese computabili per gli stabilimenti e i centri menzionati nel
+a.252 un terzo delle spese computabili per gli stabilimenti e i centri menzionati nel
 capoverso 1 lettere a-b;
-b.252 un quarto delle spese computabili per le case e i centri giornalieri secondo il
+b.253 un quarto delle spese computabili per le case e i centri giornalieri secondo il
 capoverso 1 lettere c e d.
 3 I sussidi sono assegnati solo se una pianificazione cantonale o intercantonale prova
-l’esistenza di un bisogno specifico per i laboratori, le case e i centri giornalieri menzionati al capoverso 1. L’Ufficio federale emana direttive in proposito.253
+l’esistenza di un bisogno specifico per i laboratori, le case e i centri giornalieri menzionati al capoverso 1. L’Ufficio federale emana direttive in proposito.254
 
 Art. 101
 
@@ -3014,17 +3019,12 @@ di costruzione, di ampliamento o di rinnovo di immobili;
 c.
 
 d’acquisto di apparecchiature indispensabili in vista della creazione, conformemente alla pianificazione del bisogno, di posti nuovi, supplementari o che
-corrispondono ad una nuova concezione.254
+corrispondono ad una nuova concezione.255
 
 1bis Per gli istituti esistenti di cui agli articoli 99 e 100 capoverso 1 lettera a, sono
 prese in considerazione anche le spese per il rinnovo o per il completamento di apparecchiature. Tuttavia, tali spese sono prese in considerazione solo nella misura in
-cui la spesa per unità raggiunga il limite massimo fissato dal Dipartimento.255
-2 Le spese destinate soltanto in parte agli scopi indicati negli articoli 99 e 100 sono
+cui la spesa per unità raggiunga il limite massimo fissato dal Dipartimento.256
 
-considerate proporzionatamente.
-3 Le spese per l’istituzione di posti di lavoro decentralizzati di laboratori di cui
-
-all’articolo 100 capoverso 1 lettera a non sono considerate spese computabili.256
 249
 250
 251
@@ -3038,6 +3038,7 @@ Nuovo testo giusta il n. I dell’O del 30 ott. 1996, in vigore dal 1° gen. 199
 (RU 1996 2927).
 Introdotta dal n. I dell’O del 7 lug. 1982 (RU 1982 1284). Nuovo testo giusta il n. I
 dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 2927).
+Introdotto dal n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
 Nuovo testo giusta l’art. 1 n. 1 dell’O 2 del 29 nov. 1995 conc. le misure di risanamento
 1994, in vigore dal 1° gen. 1996 (RU 1995 5518).
 Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983
@@ -3046,42 +3047,80 @@ Introdotto dal n. I dell’O del 28 feb. 1996, in vigore dal 1° apr. 1996 (RU 1
 Nuovo testo giusta il n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1998
 (RU 1996 3133).
 Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3133).
-Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 89).
 
 47
 
 831.201
 
-Art. 102257
-
 Assicurazione per l’invalidità
+
+2 Le spese destinate soltanto in parte agli scopi indicati negli articoli 99 e 100 sono
+
+considerate proporzionatamente.
+3 Le spese per l’istituzione di posti di lavoro decentralizzati di laboratori di cui
+
+all’articolo 100 capoverso 1 lettera a non sono considerate spese computabili.257
+Art. 102258
 
 Presentazione ed esame della richiesta
 
 1 Le richieste di sussidio per i progetti menzionati all’articolo 101 capoverso 1 devo-
 
 no essere inoltrate all’autorità competente del Cantone d’insediamento. Essa esamina le richieste per quanto riguarda il bisogno e le trasmette all’Ufficio federale accompagnate da una domanda motivata. L’Ufficio federale emana le direttive relative
-ai documenti necessari.258
+ai documenti necessari.259
 2 L’Ufficio federale esamina la richiesta di sussidio, in particolare, circa la necessità,
-la funzionalità e l’urgenza del progetto, considerando anche l’ammontare delle spese. L’esame dei problemi di costruzione è fatto dall’Ufficio federale della costruzione e della logistica259. Inoltre si può chiedere una perizia da parte di specialisti.
+la funzionalità e l’urgenza del progetto, considerando anche l’ammontare delle spese. L’esame dei problemi di costruzione è fatto dall’Ufficio federale della costruzione e della logistica260. Inoltre si può chiedere una perizia da parte di specialisti.
 
-Art. 103260
+Art. 103261
 
-Assegnazione del sussidio261
+Decisione262
 
 1 I sussidi sono di massima versati soltanto se la loro concessione è stata decisa per
 
 scritto dall’Ufficio prima dell’acquisizione del terreno, della costruzione, dell’ingrandimento e del rinnovamento di edifici o dell’acquisizione di attrezzature. Una
 decisione scritta precedente non è necessaria se seri svantaggi dovessero risultare
-dalla sua attesa o in caso di investimenti di minore importanza.262
+dalla sua attesa o in caso di investimenti di minore importanza.263
 2Il sussidio è assegnato soltanto se il progetto soddisfa ai requisiti e le spese sono
-proporzionate.263
+proporzionate.264
 3 La decisione di accordare il sussidio è presa dall’Ufficio federale, con riserva del
 
 conto finale. In casi particolari il montante del sussidio può già essere fissato nella
 decisione mediante un accordo preliminare delle parti interessate. In tal caso l’evoluzione dell’indice del costo della costruzione come pure modificazioni indispensabili
-del progetto durante i lavori, possono essere riservate.264
-4 L’assegnazione del sussidio può essere subordinata a condizioni e oneri.265
+del progetto durante i lavori, possono essere riservate.265
+4 L’assegnazione del sussidio può essere subordinata a condizioni e oneri.266
+
+257
+258
+259
+260
+261
+262
+263
+264
+265
+266
+
+48
+
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 89).
+Nuovo testo giusta il n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1594).
+Nuovo testo giusta il n. I dell’O del 28 feb. 1996, in vigore dal 1° apr. 1996
+(RU 1996 1005).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1594, 1975 900).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1374).
+Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 3038).
+Originario cpv. 1.
+Originario cpv. 2. Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen.
+1983 (RU 1982 1284).
+Originario cpv. 3.
+
+831.201
+
+OAI
 
 Art. 104
 
@@ -3093,48 +3132,58 @@ colareggiato, corredato di tutte le fatture e le quietanze.
 2 Il sussidio è stabilito definitivamente sulla base delle spese provate e ammesse, e
 
 poi è pagato.
-
-257
-258
-259
-260
-261
-262
-263
-264
-265
-
-48
-
-Nuovo testo giusta il n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594).
-Nuovo testo giusta il n. I dell’O del 28 feb. 1996, in vigore dal 1° apr. 1996
-(RU 1996 1005).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuovo testo giusta il n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594, 1975 900).
-RU 1985 640
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 3038).
-Originario cpv. 1.
-Originario cpv. 2. Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen.
-1983 (RU 1982 1284).
-Originario cpv. 3.
-
-831.201
-
-OAI
-
-Art. 104bis266 Restituzione dei sussidi
+Art. 104bis267 Restituzione dei sussidi
 1 I sussidi devono essere restituiti, quando le costruzioni sono alienate dallo scopo a
 
 cui erano destinate, o sono trasferite a un soggetto giuridico che non è di utilità pubblica, prima che siano trascorsi venticinque anni dal pagamento finale. L’ammontare
 da rimborsare è diminuito del 4 per cento per ogni anno di utilizzazione conforme
-alla destinazione prevista.267
+alla destinazione prevista.268
 2 La restituzione deve essere richiesta dall’Ufficio federale entro cinque anni dall’alienazione.
-3 ... 268
+3 ... 269
+
+Art. 104ter270 Contratto di prestazioni
+1 L’Ufficio federale può accordare sussidi agli istituti di cui all’articolo 100 capo-
+
+versi 1 lettere a, b e d e 1bis sulla base di un contratto di prestazioni di al massimo tre
+anni sulle prestazioni computabili.
+2 L’Ufficio federale può versare i sussidi al Cantone se:
+
+a.
+
+tale procedura è approvata dal Cantone, dall’istituto avente diritto ai sussidi
+e da tutti gli altri istituti della medesima categoria, menzionati all’articolo 100 capoverso 1 lettere a, b o d, che hanno sede nel Cantone e assistono il
+medesimo gruppo di invalidi; e
+
+b.
+
+il Cantone si impegna nei confronti dell’Ufficio federale a versare anticipatamente all’istituto avente diritto il sussidio previsto e a chiedere all’Ufficio
+federale il rimborso senza interessi dell’importo versato, fino a concorrenza
+del sussidio effettivamente accordato all’istituto.
+
+3 Trattandosi di istituti che non assistono in prevalenza invalidi, il versamento dei
+
+sussidi è retto imperativamente dal capoverso 2.
+4 Il Dipartimento emana direttive sui particolari della procedura di cui al capover-
+
+so 2.
+
+267
+
+Introdotto dal n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594,
+1975 900).
+268 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 3038).
+269 Abrogato dal n. I dell’O del 26 nov. 1997 (RU 1997 3038).
+270 Introdotto dal n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
+
+49
+
+831.201
+
+Assicurazione per l’invalidità
 
 III. Sussidi per spese d’esercizio
-Art. 105269
+Art. 105271
 
 Centri d’integrazione e stabilimenti
 
@@ -3146,46 +3195,19 @@ negli articoli 12 a 20 LAI e, se trattasi di provvedimenti per l’istruzione sc
 speciale e per l’assistenza per minorenni, dalle partecipazioni, presunte dall’assicurazione, dei Cantoni, dei Comuni e dei genitori.
 2 Per le spese scoperte sono assegnati sussidi fino a 30 franchi per giorno di pen-
 
-sione, di scuola o di formazione per assicurato se frequenta una scuola speciale e fino a 15 franchi se frequenta un centro d’integrazione.270 Se rimane un disavanzo,
+sione, di scuola o di formazione per assicurato se frequenta una scuola speciale e fino a 15 franchi se frequenta un centro d’integrazione.272 Se rimane un disavanzo,
 l’assicurazione assegna un sussidio supplementare fino alla metà di quest’ultimo, ma
-al massimo di 15 franchi al giorno.271
+al massimo di 15 franchi al giorno.273
 3 Per le scuole speciali, il numero effettivo di giorni di pensione o di scuola può es-
 
 sere aumentato, quando una scuola deve diminuire l’effettivo delle sue classi per
 motivi pedagogici oppure per l’indennizzo di provvedimenti di natura pedagogicoterapeutica secondo l’articolo 8ter capoverso 2, così come per provvedimenti di consulenza, di sostegno e di promozione per gli assicurati che frequentano la scuola
 pubblica secondo l’articolo 8 capoverso 4 lettere b, c e d. L’Ufficio federale emana
-direttive in proposito.272
-
-266
-267
-268
-269
-270
-271
-272
-
-Introdotto dal n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594,
-1975 900).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 3038).
-Abrogato dal n. I dell’O del 26 nov. 1997 (RU 1997 3038).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 3038).
-Nuovo testo giusta il n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3133).
-Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3133).
-
-49
-
-831.201
-
-Art. 106273
-
-Assicurazione per l’invalidità
+direttive in proposito.274
+Art. 106275
 
 Laboratori per l’occupazione permanente d’invalidi, case per
-invalidi e centri giornalieri274
+invalidi e centri giornalieri276
 
 1 Ai laboratori che soddisfano i requisiti dell’articolo 100 capoverso 1 lettera a sono
 assegnati sussidi per le loro spese suppletive d’esercizio, cagionate dall’occupazione
@@ -3194,68 +3216,113 @@ d’invalidi.
 
 sono assegnati sussidi per le spese suppletive d’esercizio derivanti dall’alloggio dato
 agli invalidi e che non possono essere coperte con prestazioni individuali dell’assicurazione o con prestazioni dei poteri pubblici date al sol scopo di coprire queste
-spese.275
-3 Ai centri giornalieri che soddisfano le esigenze dette all’articolo 100 capoverso 1
-lettera d sono assegnati sussidi per le spese suppletive d’esercizio derivanti dall’organizzazione del tempo libero per gli invalidi.276
-4 I sussidi corrispondono alle spese suppletive secondo i capoversi 1–3; non devono
+spese.277
 
-tuttavia superare le maggiori uscite computabili. I sussidi per le spese d’esercizio dei
-posti di lavoro decentralizzati dei laboratori di cui all’articolo 100 capoverso 1 lettera a non devono superare i sussidi versati per i posti di lavoro interni.277 Il Dipartimento emana le necessarie direttive di esecuzione.278 279
-5 I sussidi sono assegnati solo se una pianificazione cantonale o intercantonale prova
-l’esistenza di un bisogno specifico. L’Ufficio federale emana direttive in proposito.280
-
-Art. 107
-
-Procedura
-
-1 I sussidi per le spese d’esercizio sono assegnati dopo presentazione dei conti an-
-
-nuali verificati. Le domande di sussidio devono essere presentate all’Ufficio federale
-entro 6 mesi dalla fine dell’anno d’esercizio. Il termine può essere prorogato a domanda scritta. L’inosservanza del termine, senza motivi validi, implica la perdita del
-diritto al sussidio.281
-2 L’Ufficio federale esamina le domande e stabilisce le spese computabili e
-l’importo dei sussidi. L’assegnazione del sussidio può esser vincolata a condizioni e
-oneri.282
-
+271
+272
 273
 274
 275
 276
 277
+
+50
+
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 3038).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997
+(RU 1996 3133).
+Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3133).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983
+(RU 1982 1284).
+Introdotto dal n. II 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+
+831.201
+
+OAI
+
+3 Ai centri giornalieri che soddisfano le esigenze dette all’articolo 100 capoverso 1
+lettera d sono assegnati sussidi per le spese suppletive d’esercizio derivanti dall’organizzazione del tempo libero per gli invalidi.278
+
+3bis Se versati a norma dell’articolo 107bis, i sussidi per le spese d’esercizio possono
+essere assegnati pure agli istituti di cui al capoverso 1 lettere a, b e d che non assistono in prevalenza invalidi.279
+4 I sussidi corrispondono alle spese suppletive secondo i capoversi 1–3; non devono
+
+tuttavia superare le maggiori uscite computabili. I sussidi per le spese d’esercizio dei
+posti di lavoro decentralizzati dei laboratori di cui all’articolo 100 capoverso 1 lettera a non devono superare i sussidi versati per i posti di lavoro interni.280 Il Dipartimento emana le necessarie direttive di esecuzione.281 282
+5 I sussidi sono assegnati solo se una pianificazione cantonale o intercantonale prova
+l’esistenza di un bisogno specifico. L’Ufficio federale emana direttive in proposito.283
+
+Art. 107284
+
+Decisione
+
+1 I sussidi per le spese d’esercizio sono assegnati dopo presentazione dei conti an-
+
+nuali verificati.
+2 Le domande di sussidio devono essere presentate all’Ufficio federale entro 6 mesi
+dalla fine dell’anno d’esercizio. Prima della sua scadenza, il termine può essere prorogato dietro richiesta scritta debitamente motivata. L’inosservanza, senza ragioni
+valide, del termine ordinario o prorogato comporta una riduzione del sussidio di un
+quinto per ritardi fino a un mese e poi di un altro quinto per ogni ulteriore mese di
+ritardo.
+3 L’Ufficio federale esamina le domande e stabilisce le spese computabili e
+l’importo dei sussidi. L’assegnazione del sussidio può essere vincolata a condizioni
+e oneri.
+4I
+
+beneficiari hanno l’obbligo di informare, in ogni tempo, l’Ufficio federale
+sull’uso dei sussidi e di permettere agli organi di controllo di visitare l’esercizio ed
+esaminare la contabilità.
+
 278
 279
 280
 281
 282
 
-50
-
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983
-(RU 1982 1284).
-Introdotto dal n. II 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
 Introdotto dal n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1284).
+Introdotto dal n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
 Per. introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 89).
 Per. introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 89).
 Originario cpv. 2. Nuovo testo giusta il n. I dell’O del 28 feb. 1996, in vigore dal
 1° apr. 1996 (RU 1996 1005).
-Introdotto dal n. I dell’O del 28 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 1005).
+283 Introdotto dal n. I dell’O del 28 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 1005).
 Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+284 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1374).
+
+51
 
 831.201
 
-OAI
+Assicurazione per l’invalidità
 
-3 I beneficiari hanno l’obbligo di informare, in ogni tempo, l’Ufficio federale
-sull’uso dei sussidi e di permettere agli organi di controllo di visitare l’esercizio e
-esaminare la contabilità.
+Art. 107bis285 Contratto di prestazioni
+1 L’Ufficio federale può accordare sussidi per le spese di esercizio agli istituti di cui
+
+all’articolo 100 capoversi 1 lettere a, b e d e 1bis sulla base di un contratto di prestazioni di al massimo tre anni sulle prestazioni computabili.
+2 L’Ufficio federale può versare i sussidi per le spese d’esercizio al Cantone se:
+
+a.
+
+tale procedura è approvata dal Cantone, dall’istituto avente diritto ai sussidi
+e da tutti gli altri istituti della medesima categoria, menzionati all’articolo 100 capoverso 1 lettere a, b o d, che hanno sede in quel Cantone e assistono il medesimo gruppo di invalidi;
+
+b.
+
+il Cantone si impegna nei confronti dell’Ufficio federale a versare anticipatamente all’istituto avente diritto il sussidio previsto e a chiedere all’Ufficio
+federale il rimborso senza interessi dell’importo versato, fino a concorrenza
+del sussidio effettivamente accordato all’istituto.
+
+3 Trattandosi di istituti che non assistono soprattutto invalidi, il versamento dei sussidi per le spese d’esercizio è retto imperativamente dal capoverso 2.
+4 Il Dipartimento emana direttive sui particolari della procedura di cui al capoverso 2.
 
 B. I sussidi alle associazioni centrali delle organizzazioni private di
 aiuto agli invalidi e ai centri di formazione del personale specializzato
 I. Associazioni centrali
-Art. 108283
+Art. 108286
 
 Diritto ai sussidi
 
@@ -3270,7 +3337,20 @@ di prestazioni di al massimo tre anni sulle prestazioni computabili fornite a li
 svizzero o di regione linguistica. Se risulta impossibile concludere un contratto,
 l’Ufficio federale emana una decisione sul diritto ai sussidi suscettibile di essere impugnata mediante ricorso.
 
-Art. 108bis 284 Prestazioni computabili
+285
+286
+
+52
+
+Introdotto dal n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
+Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
+(RU 2000 1199).
+
+831.201
+
+OAI
+
+Art. 108bis 287 Prestazioni computabili
 1 Sussidi sono versati per le prestazioni seguenti fornite in Svizzera in modo finaliz-
 
 zato ed economico:
@@ -3294,33 +3374,19 @@ prestazioni per il sostegno e la promozione dell’integrazione degli invalidi.
 2 L’Ufficio federale definisce le prestazioni dettagliatamente. L’attività del comitato
 
 e delle assemblee sociali e di delegati, nonché le collette per l’acquisizione dei mezzi finanziari non sono considerate prestazioni computabili.
-
-283
-
-Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1199).
-284 Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
-Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
-
-51
-
-831.201
-
-Assicurazione per l’invalidità
-
-Art. 108ter 285 Condizioni
+Art. 108ter 288 Condizioni
 1 Sussidi sono versati soltanto se il bisogno di prestazioni secondo l’articolo 108bis è
 
 provato. L’Ufficio federale emana direttive a questo scopo.
 2 Le organizzazioni provvedono al rilevamento statistico delle prestazioni e dei loro
 
 beneficiari e adempiono le esigenze relative alla contabilità e alla qualità delle prestazioni fornite. L’Ufficio federale emana direttive a questo scopo.
-Art. 108quater 286
+Art. 108quater 289
 
 Calcolo e ammontare dei sussidi
 
 Il Dipartimento determina il modo di calcolo e l’ammontare dei sussidi.
-Art. 109287
+Art. 109290
 
 Sussidi per le spese di trasporto e l’accompagnamento a domicilio
 
@@ -3337,29 +3403,30 @@ quattro ore d’assistenza per invalido e per settimana.
 3 Il Dipartimento determina il modo di calcolo e l’ammontare dei sussidi. Questi
 
 ammontano al massimo a quattro quinti delle spese computabili.
-4 I sussidi sono versati esclusivamente per prestazioni fornite in Svizzera in modo
-
-finalizzato ed economico. L’Ufficio federale definisce le prestazioni dettagliatamente. L’attività del comitato e delle assemblee sociali e di delegati, nonché le collette per l’acquisizione dei mezzi finanziari non sono considerate prestazioni computabili.
-5 Gli articoli 108ter e 110 capoversi 1, 2 e 5 sono applicabili per analogia.
-
-285
+287
 
 Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
 Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
-286 Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
+288 Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
 Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
-287 Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
+289 Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
+Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
+290 Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1199). Vedi anche le disp. fin. di detta modificazione alla fine del presente
 testo.
 
-52
+53
 
 831.201
 
-OAI
+Assicurazione per l’invalidità
 
-Art. 109bis288
-Art. 110289
+4 I sussidi sono versati esclusivamente per prestazioni fornite in Svizzera in modo
+finalizzato ed economico. L’Ufficio federale definisce le prestazioni dettagliatamente. L’attività del comitato e delle assemblee sociali e di delegati, nonché le collette per l’acquisizione dei mezzi finanziari non sono considerate prestazioni computabili.
+5 Gli articoli 108ter e 110 capoversi 1, 2 e 5 sono applicabili per analogia.
+
+Art. 109bis291
+Art. 110292
 
 Procedura
 
@@ -3368,7 +3435,9 @@ Procedura
 che intendono ottenere sussidi devono presentare una richiesta all’Ufficio federale.
 L’Ufficio federale stabilisce quali documenti devono essere presentati in vista della
 conclusione di un contratto di prestazioni.
-2 L’Ufficio federale determina i documenti che gli devono essere presentati, nel periodo di durata del contratto, entro sei mesi a contare dalla fine dell’esercizio annuale. Questo termine può essere prorogato su domanda scritta. In caso di inosservanza del termine senza motivo plausibile il diritto al sussidio decade.
+2 L’Ufficio federale determina i documenti che gli devono essere presentati, nel periodo di durata del contratto, entro sei mesi a contare dalla fine dell’esercizio annuale. Prima della sua scadenza, il termine può essere prorogato dietro richiesta
+scritta debitamente motivata. L’inosservanza, senza ragioni valide, del termine ordinario o prorogato comporta una riduzione del sussidio di un quinto per ritardi fino a
+un mese e poi di un altro quinto per ogni ulteriore mese di ritardo.293
 3 I versamenti di sussidi sono effettuati in due rate all’anno.
 4 Il versamento di un sussidio più elevato in cambio di prestazioni più estese di
 
@@ -3378,48 +3447,41 @@ contrattuale in corso e soltanto previa modifica del contratto.
 sull’utilizzazione dei sussidi e a autorizzare gli organi di controllo a consultare i
 conti.
 
+291
+
+Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 4
+dic. 2000 (RU 2001 89).
+292 Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
+(RU 2000 1199).
+293 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1374).
+
+54
+
+831.201
+
+OAI
+
 II. Centri di formazione specialistica
-Art. 111290
+Art. 111294
 
 Diritto ai sussidi
 
 1 Hanno diritto ai sussidi i centri pubblici o privati di utilità pubblica, come pure al-
 
-tre istituzioni pubbliche o private291 di utilità pubblica, per l’istruzione e il perfezionamento del personale specializzato nell’integrazione professionale, aperti a tutte le
+tre istituzioni pubbliche o private295 di utilità pubblica, per l’istruzione e il perfezionamento del personale specializzato nell’integrazione professionale, aperti a tutte le
 persone che soddisfano ai requisiti di età e di formazione.
 2 È considerato personale specializzato nell’integrazione professionale:
 
-a.292 il personale addetto all’istruzione scolastica speciale e all’educazione degli
+a.296 il personale addetto all’istruzione scolastica speciale e all’educazione degli
 assicurati invalidi che non hanno ancora compiuto il ventesimo anno di età,
 e per l’assistenza dei minorenni grandi invalidi;
 b.
 
-288
-289
-290
-291
-292
-
 il personale che si occupa dell’orientamento, della formazione professionale,
 del collocamento degli invalidi, di tenerli occupati e dell’organizzazione dell’impiego del loro tempo libero;
 
-Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 4
-dic. 2000 (RU 2001 89).
-Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1199).
-Nuovo testo giusta il n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594).
-RU 1975 900
-Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
-(RU 1995 4382).
-
-53
-
-831.201
-
 c.
-
-Assicurazione per l’invalidità
 
 il personale addetto all’ergoterapia e alla terapia occupazionale nell’ambito
 dell’integrazione professionale degli invalidi.
@@ -3428,17 +3490,17 @@ Art. 112
 
 Spese computabili
 
-1 Sono computabili i salari determinanti, secondo la LAVS293 e gli oneri sociali, per
+1 Sono computabili i salari determinanti, secondo la LAVS297 e gli oneri sociali, per
 
 quanto detti oneri siano necessari alla formazione o al perfezionamento adeguato
-degli specialisti dell’integrazione professionale. L’Ufficio federale stabilisce l’importo delle spese computabili.294
+degli specialisti dell’integrazione professionale. L’Ufficio federale stabilisce l’importo delle spese computabili.298
 2 Le spese computabili possono essere calcolate empiricamente per i corsi regolari
 
 destinati soltanto in parte alla formazione e al perfezionamento del personale specializzato nell’integrazione professionale.
 3 Per i corsi non regolari sono assegnati sussidi soltanto se l’Ufficio federale ne ha
 
 approvato il programma e il preventivo prima dell’inizio del corso stesso.
-Art. 113295
+Art. 113299
 
 Importo dei sussidi
 
@@ -3447,78 +3509,50 @@ Importo dei sussidi
 l’articolo 112.
 2 I sussidi per corsi occasionali non devono superare l’eccedente delle spese compu-
 
-tabili.296
+tabili.300
 
-III. ...297
-Art. 114298
-1 I centri di formazione degli specialisti che intendono ottenere un sussidio, devono,
-
-con la prima domanda, chiedere all’Ufficio federale il riconoscimento del loro diritto
-al sussidio. La domanda deve contenere, in particolare, indicazioni concernenti
-l’organizzazione, il programma d’attività e la situazione finanziaria.299
-2 Se il diritto al sussidio è, di massima, riconosciuto, sono assegnati sussidi secondo
-
-l’articolo 113 sulla base dei conteggi del corso o dei conti annuali chiusi e verificati.
-Il Conteggio del corso va presentato all’Ufficio federale entro tre mesi dalla fine del
-corso e i conti annuali entro sei mesi dalla fine dell’anno di esercizio. I termini possono essere prorogati su domanda scritta. L’inosservanza dei termini, senza ragioni
-valide, implica la perdita del diritto al sussidio.300
-
-293
 294
 295
 296
 297
 298
 299
+300
 
+Nuovo testo giusta il n. 2 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1594).
+RU 1975 900
+Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
+(RU 1995 4382).
 RS 831.10
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1980 (RU 1980 1972).
 Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
 Introdotto dal n. II dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979 (RU 1978 1172).
-Soppresso dal n. I dell’O del 2 feb. 2000 (RU 2000 1199).
-Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1199).
-300 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2001 89).
 
-54
+55
 
 831.201
 
-OAI
+Assicurazione per l’invalidità
 
-3 L’Ufficio federale esamina le indicazioni date e stabilisce l’importo dei sussidi. Per
+III. ...301
+Art. 114302
+1 I centri di formazione degli specialisti che intendono ottenere un sussidio, devono,
+
+con la prima domanda, chiedere all’Ufficio federale il riconoscimento del loro diritto
+al sussidio. La domanda deve contenere, in particolare, indicazioni concernenti
+l’organizzazione, il programma d’attività e la situazione finanziaria.303
+2 Se il diritto al sussidio è di massima riconosciuto, sono assegnati sussidi secondo
+
+l’articolo 113 sulla base dei conteggi del corso o dei conti annuali chiusi e verificati.304
+3 Il conteggio del corso va presentato all’Ufficio federale entro tre mesi dalla fine del
+corso e i conti annuali entro sei mesi dalla fine dell’anno di esercizio. Prima della loro scadenza, questi termini possono essere prorogati dietro richiesta scritta debitamente motivata. L’inosservanza, senza ragioni valide, dei termini ordinari o prorogati comporta una riduzione del sussidio di un quinto per ritardi fino a un mese e poi
+di un altro quinto per ogni ulteriore mese di ritardo.305
+4 L’Ufficio federale esamina le indicazioni date e stabilisce l’importo dei sussidi. Per
 spese urgenti possono essere concessi pagamenti anticipati e, eccezionalmente, mutui infruttiferi. L’assegnazione di sussidi e la concessione di mutui possono essere
-vincolate a condizioni e oneri.
-4 I beneficiari sono tenuti d’informare, in ogni tempo, l’Ufficio federale sull’uso dei
-sussidi e di permettere agli organi di controllo di esaminare la contabilità.
-5 ...301
-
-Capo nono302: Disposizioni finali e transitorie
-Art. 115303
-Art. 116304
-Art. 117
-
-Entrata in vigore e esecuzione
-
-1 La presente ordinanza ha effetto a contare dal 1° gennaio 1961. Essa à applicabile
-
-anche alle richieste presentate nel 1960, ma non ancora risolte alla data della sua
-entrata in vigore.
-2 ...305
-3 Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
-
-Disposizione finale della modificazione del 7 luglio 1982306
-Le modificazioni dell’articolo 48 capoversi 3 e 4 OAVS307 si applicano per analogia
-ai casi d’assicurazione che si sono realizzati prima dell’entrata in vigore. Tuttavia
-prestazioni riguardanti tali casi sono versate solo su richiesta e a partire dall’entrata
-in vigore.
-
-Disposizioni finali della modificazione del 21 gennaio 1987308
-1 Se il diritto a un’indennità giornaliera ai sensi dell’articolo 21bis nasce all’entrata in
-
-vigore della presente modificazione, da questa stessa data la rendita corrente si
-estingue. È applicabile l’articolo 20ter capoverso 2.
+vincolate a condizioni e oneri.306
+5 I beneficiari sono tenuti d’informare, in ogni tempo, l’Ufficio federale sull’uso dei
+sussidi e di permettere agli organi di controllo di esaminare la contabilità.307
 
 301
 302
@@ -3527,24 +3561,50 @@ estingue. È applicabile l’articolo 20ter capoverso 2.
 305
 306
 307
-308
 
-Introdotto dal n. II 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Abrogato dal n. I dell’O
-del 4 dic. 2000 (RU 2001 89).
-Nuova numerazione giusta il n. II del DCF del 15 gen. 1968 (RU 1968 43).
-Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Abrogato dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
-Abrogato dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
-RU 1982 1284
-RS 831.101
-RU 1987 456
+56
 
-55
+Soppresso dal n. I dell’O del 2 feb. 2000 (RU 2000 1199).
+Nuovo testo giusta il n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001
+(RU 2000 1199).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1374).
+Introdotto dal n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
+Originario cpv 3.
+Introdotto dal n. II 1 dell'O dell'11 ott. 1972 (RU 1972 2507). Abrogato dal n. I dell'O del
+4 dic. 2000 (RU 2001 89). Nuovo testo giusta il n. I dell'O del 24 apr. 2002, in vigore dal
+1° giu. 2002 (RU 2002 1374).
 
 831.201
 
-Assicurazione per l’invalidità
+OAI
 
+Capo nono308: Disposizioni finali e transitorie
+Art. 115309
+Art. 116310
+Art. 117
+
+Entrata in vigore e esecuzione
+
+1 La presente ordinanza ha effetto a contare dal 1° gennaio 1961. Essa à applicabile
+
+anche alle richieste presentate nel 1960, ma non ancora risolte alla data della sua
+entrata in vigore.
+2 ...311
+3 Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
+
+Disposizione finale della modificazione del 7 luglio 1982312
+Le modificazioni dell’articolo 48 capoversi 3 e 4 OAVS313 si applicano per analogia
+ai casi d’assicurazione che si sono realizzati prima dell’entrata in vigore. Tuttavia
+prestazioni riguardanti tali casi sono versate solo su richiesta e a partire dall’entrata
+in vigore.
+
+Disposizioni finali della modificazione del 21 gennaio 1987314
+1 Se il diritto a un’indennità giornaliera ai sensi dell’articolo 21bis nasce all’entrata in
+
+vigore della presente modificazione, da questa stessa data la rendita corrente si
+estingue. È applicabile l’articolo 20ter capoverso 2.
 2 Le nuove disposizioni degli articoli 73 capoverso 3 e 74 capoverso 2 LAI sono ap-
 
 plicabili ai sussidi fissati secondo un conto di gestione o di costruzione registrato al
@@ -3553,55 +3613,79 @@ plicabili ai sussidi fissati secondo un conto di gestione o di costruzione regis
 
 sanitari stazionari sono versati per l’ultima volta per l’anno d’esercizio 1987.
 
-Disposizioni finali della modificazione del 1° luglio 1987309
-1 Il nuovo tenore dell’articolo 28 LAI vale pure, dalla sua entrata in vigore, per le
-rendite versate a persone residenti all’estero. La Cassa svizzera di compensazione
-esamina d’ufficio se essa può concedere una prestazione assistenziale giusta l’articolo 76 LAI ai cittadini svizzeri il cui grado di invalidità è inferiore al 50 per cento.
-Fino al termine dell’esame queste persone riscuotono la rendita precedente.
-2 I sussidi giusta l’articolo 72 LAI 310 sono pagati l’ultima volta per l’esercizio 1987.
-
-Disposizione finale della modificazione del 15 giugno 1992311
-La presente modificazione si applica a ogni ufficio AI e alla cassa di compensazione
-interessata a partire dall’entrata in vigore della legge cantonale d’applicazione rispettivamente a partire dall’istituzione dell’ufficio AI per gli assicurati residenti all’estero.
-
-Disposizione finale della modificazione del 27 settembre 1993312
-Le nuove disposizioni dell’articolo 21bis capoversi 1 e 4 lettera a sono applicabili per
-la determinazione d’indennità giornaliere il cui diritto nasce dopo l’entrata in vigore
-di questa modificazione.
-
-Disposizione finale della modificazione del 29 novembre 1995313
-Gli annunci di progetto completi e correttamente formulati, presentati all’Ufficio federale delle assicurazioni sociali entro il 31 dicembre 1995, possono, se di interesse
-particolare, essere sussidiati con un importo pari alla metà delle spese computabili,
-secondo la prassi in vigore fino a tale data.
-
+308
 309
 310
 311
 312
 313
+314
 
-56
+Nuova numerazione giusta il n. II del DCF del 15 gen. 1968 (RU 1968 43).
+Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
+Abrogato dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
+Abrogato dal n. I del DCF del 15 gen. 1968 (RU 1968 43).
+RU 1982 1284
+RS 831.101
+RU 1987 456
+
+57
+
+831.201
+
+Assicurazione per l’invalidità
+
+Disposizioni finali della modificazione del 1° luglio 1987315
+1 Il nuovo tenore dell’articolo 28 LAI vale pure, dalla sua entrata in vigore, per le
+rendite versate a persone residenti all’estero. La Cassa svizzera di compensazione
+esamina d’ufficio se essa può concedere una prestazione assistenziale giusta l’articolo 76 LAI ai cittadini svizzeri il cui grado di invalidità è inferiore al 50 per cento.
+Fino al termine dell’esame queste persone riscuotono la rendita precedente.
+2 I sussidi giusta l’articolo 72 LAI 316 sono pagati l’ultima volta per l’esercizio 1987.
+
+Disposizione finale della modificazione del 15 giugno 1992317
+La presente modificazione si applica a ogni ufficio AI e alla cassa di compensazione
+interessata a partire dall’entrata in vigore della legge cantonale d’applicazione rispettivamente a partire dall’istituzione dell’ufficio AI per gli assicurati residenti all’estero.
+
+Disposizione finale della modificazione del 27 settembre 1993318
+Le nuove disposizioni dell’articolo 21bis capoversi 1 e 4 lettera a sono applicabili per
+la determinazione d’indennità giornaliere il cui diritto nasce dopo l’entrata in vigore
+di questa modificazione.
+
+Disposizione finale della modificazione del 29 novembre 1995319
+Gli annunci di progetto completi e correttamente formulati, presentati all’Ufficio federale delle assicurazioni sociali entro il 31 dicembre 1995, possono, se di interesse
+particolare, essere sussidiati con un importo pari alla metà delle spese computabili,
+secondo la prassi in vigore fino a tale data.
+
+Disposizione finale della modificazione del 28 febbraio 1996320
+A partire dal 1° luglio 1996, la prova di bisogno ai sensi dell’articolo 106 capoverso
+5 dovrà essere fornita dalle nuove istituzioni o dalle istituzioni per le quali sono
+state previste modificazioni concettuali o quantitative.
+A partire dal 1° gennaio 1998, la prova di bisogno sarà necessaria per ogni istituzione che presenterà una richiesta.
+
+315
+316
+317
+318
+319
+320
+
+58
 
 RU 1987 1088
 Per il testo dell’art. 72, abrogato, vedi RU 1959 845, 1968 29.
 RU 1992 1251
 RU 1993 2925
 RU 1995 5518
+RU 1996 1005
 
 831.201
 
 OAI
 
-Disposizione finale della modificazione del 28 febbraio 1996314
-A partire dal 1° luglio 1996, la prova di bisogno ai sensi dell’articolo 106 capoverso
-5 dovrà essere fornita dalle nuove istituzioni o dalle istituzioni per le quali sono
-state previste modificazioni concettuali o quantitative.
-A partire dal 1° gennaio 1998, la prova di bisogno sarà necessaria per ogni istituzione che presenterà una richiesta.
-
-Disposizione finale della modificazione del 25 novembre 1996315
+Disposizione finale della modificazione del 25 novembre 1996321
 I costi delle prestazioni accordate ai sensi degli attuali articoli 8-12 sono presi a carico dell’assicurazione al massimo fino alla scadenza della garanzia di pagamento.
 
-Disposizione finale della modificazione del 30 ottobre 1996316
+Disposizione finale della modificazione del 30 ottobre 1996322
 1 A partire dall’entrata in vigore della presente modifica, la prova del bisogno ai sen-
 
 si dell’articolo 108 deve essere fornita per le nuove offerte di servizi.
@@ -3609,10 +3693,8 @@ si dell’articolo 108 deve essere fornita per le nuove offerte di servizi.
 
 nita per tutte le offerte di servizi.
 
-Disposizione finale della modificazione del 2 febbraio 2000317
-1 Il sussidio versato in virtù dell’articolo 108quater a un partner contrattuale corri-
-
-sponde, per gli anni dal 2001 al 2003, al massimo al sussidio versato per l’esercizio
+Disposizione finale della modificazione del 2 febbraio 2000323
+1 Il sussidio versato in virtù dell’articolo 108quater a un partner contrattuale corrisponde, per gli anni dal 2001 al 2003, al massimo al sussidio versato per l’esercizio
 1998, adattato all’indice annuale dei prezzi in base alla stima dell’Amministrazione
 federale. È fatto salvo il versamento di sussidi per prestazioni nuove o più estese la
 cui necessità è provata in virtù dell’articolo 108ter.
@@ -3624,33 +3706,30 @@ nell’esercizio 1998 per le prestazioni di cui all’articolo 108bis.
 più estese, computabili secondo l’articolo 108bis. Per il 2001 è disponibile a tal fine
 una somma pari al massimo al 3 per cento e per il 2002 e il 2003 pari al massimo
 all’1 per cento dell’importo totale dei sussidi versati nell’esercizio 1998 per le prestazioni di cui all’articolo 108bis.
-
-314
-315
-316
-317
-
-RU 1996 1005
-RU 1996 3133
-RU 1996 2927
-RU 2000 1199
-
-57
-
-831.201
-
-Assicurazione per l’invalidità
-
 4 Per prestazioni nuove o più estese secondo l’articolo 109, è disponibile per il 2001
 
 una somma pari al massimo al 3 per cento e per il 2002 e il 2003 pari al massimo
 all’1 per cento dell’importo totale dei sussidi versati nell’esercizio 1998 per prestazioni di tal genere.
 
-Disposizione finale della modificazione del 4 dicembre 2000318
+321
+322
+323
+
+RU 1996 3133
+RU 1996 2927
+RU 2000 1199
+
+59
+
+831.201
+
+Assicurazione per l’invalidità
+
+Disposizione finale della modificazione del 4 dicembre 2000324
 1 Per i provvedimenti d’integrazione in corso al momento dell’entrata in vigore della
 
 presente modifica rimangono valide le disposizioni della presente ordinanza e
-dell’ordinanza del 26 maggio 1961319 concernente l’assicurazione facoltativa per la
+dell’ordinanza del 26 maggio 1961325 concernente l’assicurazione facoltativa per la
 vecchiaia, i superstiti e l’invalidità degli Svizzeri dell’estero, in vigore fino al
 31 dicembre 2000, nella misura in cui siano più favorevoli per le persone interessate.
 2 Le nuove disposizioni concernenti i provvedimenti d’integrazione sono applicabili
@@ -3662,10 +3741,10 @@ modifica.
 
 tre anni.
 
-318
-319
+324
+325
 
-58
+60
 
 RU 2001 89
 RS 831.111
