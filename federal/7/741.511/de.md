@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20030401-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ Strassenfahrzeugen
 741.511
 
 (TGV)
-vom 19. Juni 1995 (Stand am 24. Dezember 2002)
+vom 19. Juni 1995 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 12, 103 und 106 des Strassenverkehrsgesetzes (SVG)1,
+gestützt auf die Artikel 12, 103, 104d Absatz 5 und 106 des
+Strassenverkehrsgesetzes vom 19. Dezember 19581 (SVG),2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -34,34 +35,31 @@ stehende Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsge
 2 Für Geschwindigkeits-, Gewichts-, Licht-, Lärm-, Rauch- und Abgasmessgeräte,
 
 die für technische Prüfungen oder zu amtlichen Fahrzeug- und Verkehrskontrollen
-verwendet werden, gelten die Verordnung vom 17. Dezember 19842 über die Qualifizierung von Messmitteln (Eichverordnung) und die Verordnung vom 20. Oktober
-19933 über Abgasmessgeräte für Verbrennungsmotoren (VAMV). Das Bundesamt
-für Metrologie und Akkreditierung4 ist die Genehmigungs- und Prüfstelle für diese
+verwendet werden, gelten die Verordnung vom 17. Dezember 19843 über die Qualifizierung von Messmitteln (Eichverordnung) und die Verordnung vom 20. Oktober
+19934 über Abgasmessgeräte für Verbrennungsmotoren (VAMV). Das Bundesamt
+für Metrologie und Akkreditierung5 ist die Genehmigungs- und Prüfstelle für diese
 Messgeräte.
 Art. 2
 
 Begriffe
 
 Im Sinne dieser Verordnung gelten als:
-a.5 Typ: das Muster, das der Genehmigung serienmässig hergestellter Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen zugrunde liegt; ein Typ kann in Varianten
+a.6 Typ: das Muster, das der Genehmigung serienmässig hergestellter Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen zugrunde liegt; ein Typ kann in Varianten
 und Versionen unterteilt sein;
-b.
-
-Typengenehmigung: die amtliche Bestätigung der Übereinstimmung eines
-Typs mit den einschlägigen technischen Anforderungen und seiner Eignung
-zum vorgesehenen Gebrauch;
-
 AS 1995 3997
 1
 SR 741.01
 2
-SR 941.210
+Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5069).
 3
-SR 941.242
+SR 941.210
 4
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen
-Text vorgenommen.
+SR 941.242
 5
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
+6
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
 1
@@ -69,6 +67,12 @@ Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 741.511
 
 Strassenverkehr
+
+b.
+
+Typengenehmigung: die amtliche Bestätigung der Übereinstimmung eines
+Typs mit den einschlägigen technischen Anforderungen und seiner Eignung
+zum vorgesehenen Gebrauch;
 
 c.
 
@@ -85,7 +89,7 @@ e.
 EG-Übereinstimmungsbescheinigung: die vom Hersteller ausgestellte Bestätigung, dass ein einzelnes Fahrzeug mit einer EG-Gesamtgenehmigung in
 jeder Hinsicht übereinstimmt;
 
-f.6
+f.7
 
 Konformitätserklärung: die vom Hersteller oder von der Herstellerin schriftlich abgegebene Erklärung, dass ein Fahrzeugteil, Fahrzeugsystem, Ausrüstungsgegenstand oder eine Schutzvorrichtung den für die Zulassung in der
 Schweiz einschlägigen technischen Anforderungen entspricht;
@@ -100,16 +104,30 @@ h.
 Konformitätszeichen: amtliches Zeichen, das bestätigt, dass ein Fahrzeugteil, Fahrzeugsystem, Ausrüstungsgegenstand oder eine Schutzvorrichtung
 mit den einschlägigen technischen Vorschriften übereinstimmt;
 
-i.7
+i.8
 
 Fahrzeugsysteme: alle Systeme für einen Fahrzeugtyp, welche technische
 Vorschriften erfüllen müssen, wie die Bremsanlage oder die Einrichtungen
 zur Abgasreinigung;
 
-k.8 Hersteller oder Herstellerin: die Person oder Stelle, die gegenüber der
+k.9 Hersteller oder Herstellerin: die Person oder Stelle, die gegenüber der
 Typengenehmigungsbehörde für alle Belange des Typengenehmigungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion
 verantwortlich ist. Sie muss nicht direkt an allen Herstellungsphasen des
 Fahrzeugs, Systems oder Fahrzeugteils, das Gegenstand des Typengenehmigungsverfahrens ist, beteiligt sein.
+
+7
+8
+9
+
+2
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+
+Typengenehmigung von Strassenfahrzeugen
+
+741.511
 
 2. Kapitel: Typengenehmigung
 1. Abschnitt: Allgemeines
@@ -120,56 +138,63 @@ Geltungsbereich
 1 Der Typengenehmigung unterliegen die im Anhang 1 aufgeführten Gegenstände.
 2 Auf Antrag können auch für weitere Gegenstände Typengenehmigungen erteilt
 
-werden.9
-
-6
-7
-8
-9
-
-2
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-
-Typengenehmigung von Strassenfahrzeugen
-
+werden.10
 Art. 4
-
-741.511
 
 Befreiung von der Typengenehmigung
 
 1 Zum Eigengebrauch importierte Fahrzeuge und Fahrgestelle mit einer EG-Über-
 
 einstimmungsbescheinigung sind von der Typengenehmigung generell befreit und
-können bei der kantonalen Zulassungsstelle direkt angemeldet werden.10
+können bei der kantonalen Zulassungsstelle direkt angemeldet werden.11
 1bis Sie können vom Bundesamt für Strassen (Bundesamt) auf Gesuch hin von der
-
-Typengenehmigung befreit werden, wenn keine EG-Übereinstimmungsbescheinigung vorliegt.11
+Typengenehmigung befreit werden, wenn keine EG-Übereinstimmungsbescheinigung vorliegt.12
 2 Von der Typengenehmigung befreit sind pro Person jährlich höchstens ein Trans-
 
 portmotorwagen, ein Motorrad, ein Kleinmotorfahrzeug, ein Leichtmotorfahrzeug,
 ein dreirädriges Motorfahrzeug, ein Motorfahrrad, drei Arbeitsmotorwagen, drei
 Anhänger und drei landwirtschaftliche Fahrzeuge des gleichen Typs, der gleichen
-Variante oder der gleichen Version.12
+Variante oder der gleichen Version.13
 3 Das Bundesamt befreit auf Gesuch hin auch schweizerische Hersteller jährlich für
 
 höchstens drei von ihnen hergestellte Fahrzeuge oder Fahrgestelle des gleichen Typs
 von der Typengenehmigung.
 4 Fahrzeuge und Fahrgestelle, die von der Typengenehmigung befreit sind, unterste-
 
-hen der Einzelprüfung13 bei der zuständigen kantonalen Zulassungsstelle.
+hen der Einzelprüfung14 bei der zuständigen kantonalen Zulassungsstelle.
 5 Fahrzeugteile,
 
 Ausrüstungsgegenstände und Schutzvorrichtungen, die über ein
 EG-, ECE- oder OECD-Konformitätszeichen verfügen, sind von der schweizerischen Typengenehmigung befreit.
-6 Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen mit anderen ausländischen oder internationalen Konformitätszeichen sind von der Typengenehmigung befreit, sofern die Konformitätszeichen aufgrund von Vorschriften erteilt wurden, die vom Bundesamt als mit den schweizerischen Vorschriften mindestens
-gleichwertig anerkannt sind.14
 
-Art. 515
+6 Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen mit anderen aus-
+
+ländischen oder internationalen Konformitätszeichen sind von der Typengenehmigung befreit, sofern die Konformitätszeichen aufgrund von Vorschriften erteilt
+wurden, die vom Bundesamt als mit den schweizerischen Vorschriften mindestens
+gleichwertig anerkannt sind.15
+
+10
+11
+12
+13
+14
+15
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3310).
+V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
+(VTS – SR 741.41).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+
+3
+
+741.511
+Art. 516
+
+Strassenverkehr
 
 Zuständigkeit
 
@@ -182,30 +207,8 @@ Fahrgestelle
 1 Inhaber oder Inhaberin der Typengenehmigung ist, wer die Typengenehmigung
 
 erlangt oder wer nachweist (beispielsweise mit einer EG-Übereinstimmungsbescheinigung), dass die Fahrzeuge oder Fahrgestelle, die er oder sie in Verkehr bringen
-
-10
-11
-12
-13
-14
-15
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3310).
-V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
-(VTS – SR 741.41).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-
-3
-
-741.511
-
-Strassenverkehr
-
-will, mit dem genehmigten Typ übereinstimmen, und sich beim Bundesamt registrieren lässt.
+will, mit dem genehmigten Typ übereinstimmen, und sich beim Bundesamt
+registrieren lässt.
 2 Eine Typengenehmigung wird nur an Personen mit Wohn- oder Geschäftssitz in
 
 der Schweiz erteilt.
@@ -219,6 +222,7 @@ Inhaber oder Inhaberin der Typengenehmigung für Fahrzeugteile,
 Fahrzeugsysteme, Ausrüstungsgegenstände und Schutzvorrichtungen
 
 1 Inhaber oder Inhaberin der Typengenehmigung ist, wer die Typengenehmigung
+
 erlangt.
 2 Eine Typengenehmigung wird nur an Personen mit Wohn- oder Geschäftssitz in
 
@@ -226,40 +230,42 @@ der Schweiz erteilt. Ausgenommen sind internationale Typengenehmigungen.
 3 Jede Person ist berechtigt, Fahrzeugteile, Ausrüstungsgegenstände und Schutzvor-
 
 richtungen, die mit dem genehmigten Typ übereinstimmen und mit dem entsprechenden Konformitätszeichen versehen sind, in Verkehr zu bringen.
-Art. 816
+Art. 817
 
 Form und Inhalt der Typengenehmigung
 
 1 Die Typengenehmigung für Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeug-
 
 teile, Ausrüstungsgegenstände und Schutzvorrichtungen enthält die für die Zulassung und Überprüfung notwendigen Angaben.
-2 Form und Inhalt von in der Schweiz erteilten internationalen Typengenehmigungen für Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen richten sich nach den entsprechenden internationalen Regelungen.
+2 Form und Inhalt von in der Schweiz erteilten internationalen Typengenehmigungen
 
+für Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen richten sich nach den entsprechenden internationalen Regelungen.
 Art. 9
 
 Verschiedene Marken gleicher Typen
 
 Werden gleiche Typen unter verschiedenen Marken in Verkehr gebracht, so wird für
 jede einzelne Marke eine Typengenehmigung erteilt.
-Art. 10
-
-Verweigerung der Typengenehmigung
-
-Das Bundesamt verweigert die Typengenehmigung, wenn der Gegenstand nicht den
-schweizerischen Vorschriften entspricht.
-
 16
+17
 
 4
 
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3310).
 
 Typengenehmigung von Strassenfahrzeugen
 
-Art. 1117
+Art. 10
 
 741.511
+
+Verweigerung der Typengenehmigung
+
+Das Bundesamt verweigert die Typengenehmigung, wenn der Gegenstand nicht den
+schweizerischen Vorschriften entspricht.
+Art. 1118
 
 Bekanntgabe von Daten
 
@@ -267,16 +273,16 @@ Bekanntgabe von Daten
 
 Zulassung und Überprüfung der Fahrzeuge sowie die Namen und Adressen des
 Inhabers oder der Inhaberin (Berechtigte) der Typengenehmigung enthält.
-2 Es gibt den für die Fahrzeugzulassung und -prüfung zuständigen Stellen die auf
+2 Es gibt den für die Fahrzeugzulassung und -prüfung zuständigen Stellen die auf der
 
-der Typengenehmigung aufgeführten Daten sowie die Namen und Adressen des
-Inhabers oder der Inhaberin der Typengenehmigung bekannt. Es kann diese Daten
-durch ein Abrufsystem zugänglich machen.
+Typengenehmigung aufgeführten Daten sowie die Namen und Adressen des Inhabers oder der Inhaberin der Typengenehmigung bekannt. Es kann diese Daten durch
+ein Abrufsystem zugänglich machen.
 3 Es kann auf Antrag die Bekanntgabe von Daten, die im Rahmen des Typengeneh-
 
 migungsverfahrens ermittelt wurden und nicht Inhalt der Typengenehmigung sind,
 an Behörden gestatten, sofern ausreichende Gründe vorliegen.
 4 Es gibt die Abgas-, Geräusch- und Treibstoffverbrauchswerte auf Anfrage hin
+
 bekannt.
 5 Es kann auf Gesuch hin die auf der Typengenehmigung aufgeführten Daten auch
 
@@ -288,12 +294,12 @@ Art. 12
 Änderungen an genehmigten Typen sind der Genehmigungsstelle vorgängig zu melden. Diese entscheidet, ob eine Änderung der Typengenehmigung oder die Erteilung
 einer neuen Typengenehmigung beantragt werden muss.
 
-2. Abschnitt: Erteilung der Typengenehmigung18
+2. Abschnitt: Erteilung der Typengenehmigung19
 Art. 13
 
 Grundsatz
 
-1 Die Typengenehmigung wird erteilt, wenn folgende Dokumente vorliegen:19
+1 Die Typengenehmigung wird erteilt, wenn folgende Dokumente vorliegen:20
 
 a.
 
@@ -303,46 +309,43 @@ b.
 
 die EG-Teilgenehmigungen;
 
-c.20 die Hersteller-Konformitätserklärungen mit Prüfbericht nach Artikel 14;
+c.21 die Hersteller-Konformitätserklärungen mit Prüfbericht nach Artikel 14;
 oder
 d.
 
-die ausländischen oder internationalen Genehmigungen nach Artikel 15.
-
-2 Soweit keine Dokumente nach Absatz 1 vorgelegt werden, wird die Typengeneh-
-
-migung auf Grund technischer Prüfungen am Gegenstand nach dem 3. Abschnitt
-erteilt.21
-
-17
 18
 19
 20
 21
+
+die ausländischen oder internationalen Genehmigungen nach Artikel 15.
 
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3310).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 
 5
 
 741.511
 
-Art. 14
-
 Strassenverkehr
+
+2 Soweit keine Dokumente nach Absatz 1 vorgelegt werden, wird die Typengeneh-
+
+migung auf Grund technischer Prüfungen am Gegenstand nach dem 3. Abschnitt
+erteilt.22
+Art. 14
 
 Konformitätserklärung
 
 Die Konformitätserklärung wird anerkannt, wenn:
-a.22 der Hersteller oder die Herstellerin über die für die Durchführung der Prüfung notwendige Infrastruktur verfügt oder die Prüfung von einer Prüfstelle
+a.23 der Hersteller oder die Herstellerin über die für die Durchführung der Prüfung notwendige Infrastruktur verfügt oder die Prüfung von einer Prüfstelle
 durchführen lässt, welche die Anforderungen der harmonisierten Normen
-über den Betrieb von Prüflaboratorien (EN 45001)23 erfüllt oder von der
+über den Betrieb von Prüflaboratorien (EN 45001)24 erfüllt oder von der
 zuständigen Behörde des jeweiligen Landes bevollmächtigt ist;
-b.24 der Hersteller oder die Herstellerin eine systematische innerbetriebliche
+b.25 der Hersteller oder die Herstellerin eine systematische innerbetriebliche
 Qualitätskontrolle durchführt (z.B. belegt mit ISO 9001 bzw. EN 29001 Zertifizierung); und
 c.
 
@@ -353,7 +356,7 @@ Art. 15
 Genehmigungen nach ausländischem oder internationalem Recht
 
 Genehmigungen, die von ausländischen Staaten nach nationalem oder internationalem Recht erteilt wurden, werden anerkannt, wenn die angewandten Vorschriften
-den schweizerischen Vorschriften25 gleichwertig sind. Der Gesuchsteller oder die
+den schweizerischen Vorschriften26 gleichwertig sind. Der Gesuchsteller oder die
 Gesuchstellerin hat den Nachweis mit der Anmeldung zu erbringen.
 Art. 16
 
@@ -361,31 +364,28 @@ Anmeldung
 
 1 Der Gesuchsteller oder die Gesuchstellerin hat die Dokumente nach Artikel 13
 
-zusammen mit dem entsprechenden Anmeldeformular26 und den übrigen Unterlagen
+zusammen mit dem entsprechenden Anmeldeformular27 und den übrigen Unterlagen
 nach Anhang 4 beim Bundesamt einzureichen.
 2 Die Dokumente und Unterlagen müssen in deutscher, französischer, italienischer
 
 oder englischer Sprache vorliegen. Anderssprachige Dokumente und Unterlagen
 können anerkannt werden, wenn zusätzlich eine beglaubigte Übersetzung in einer
 der genannten Sprachen vorliegt.
-3 Ein Gegenstand gilt als zur Typengenehmigung angemeldet, wenn das Anmeldeformular und die Unterlagen vollständig beim Bundesamt vorliegen.
+3 Ein Gegenstand gilt als zur Typengenehmigung angemeldet, wenn das Anmelde-
 
-Art. 16a27
-
-Aufbewahrung der Anmeldeunterlagen
-
-Die Unterlagen und Dokumente werden vom Bundesamt nach Erstellung der Typengenehmigung 15 Jahre aufbewahrt.
+formular und die Unterlagen vollständig beim Bundesamt vorliegen.
 
 22
 23
 24
 25
-
 26
+
 27
 
 6
 
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Schweizer Norm SN oder Euro Norm EN 45001, erhältlich bei SNV-Geschäftsstelle,
 Zürich
@@ -394,16 +394,21 @@ VTS vom 19. Juni 1995 (SR 741.41; AS 1998 1188 1465 2352), TAFV 1 vom
 19. Juni 1995 (SR 741.412; AS 1998 2447), TAFV 2 vom 19. Juni 1995 (SR 741.413;
 AS 1998 2475), TAFV 3 vom 2. September 1998 (SR 741.414; AS 1998 2487)
 (siehe AS 1998 2501).
-Kann beim Bundesamt für Strassen, Bereich Fahrzeutypisierung, 3003 Bern,
+Kann beim Bundesamt für Strassen, Bereich Fahrzeugtypisierung, 3003 Bern,
 bezogen werden (siehe AS 2002 3310).
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 
 Typengenehmigung von Strassenfahrzeugen
 
+Art. 16a28
+
 741.511
 
-3. Abschnitt: Technische Prüfung28
-Art. 1729
+Aufbewahrung der Anmeldeunterlagen
+
+Die Unterlagen und Dokumente werden vom Bundesamt nach Erstellung der Typengenehmigung 15 Jahre aufbewahrt.
+
+3. Abschnitt: Technische Prüfung29
+Art. 1730
 
 Zuständigkeit
 
@@ -413,7 +418,7 @@ Ziffer 2 geregelt.
 2 Das Bundesamt kann weitere Stellen für die Durchführung von technischen Prü-
 
 fungen provisorisch zulassen.
-Art. 1830
+Art. 1831
 
 Prüfung
 
@@ -424,7 +429,7 @@ gelegte Prüfstelle mit der Prüfung des Gegenstandes zu beauftragen.
 
 Zulassung notwendigen und für die Abklärung von Unfällen bedeutsamen Angaben
 enthält.
-Art. 1931
+Art. 1932
 Art. 20
 
 Vorführung
@@ -432,20 +437,14 @@ Vorführung
 1 Der Gesuchsteller oder die Gesuchstellerin führt den angemeldeten Gegenstand in
 
 Originalausführung oder unter Angabe der bereits vorgenommenen Änderungen vor.
-2 Er oder Sie ist für den serienkonformen und betriebssicheren Zustand des Prüfge-
+2 Er oder Sie ist für den serienkonformen und betriebssicheren Zustand des Prüf-
 
-genstandes und, wenn auf dem Anmeldeformular verlangt, auch für das sichere
+gegenstandes und, wenn auf dem Anmeldeformular verlangt, auch für das sichere
 Anbringen der Ladung verantwortlich.
 3 Fahrzeuge, Fahrgestelle und Fahrzeugsysteme sind von einer Person vorzuführen,
 
 die über die technische Beschaffenheit und die Ausrüstung Auskunft erteilen kann.
-...32.
-Art. 2133
-
-Ort der technischen Prüfung
-
-Die Prüfstelle bestimmt den Ort der Prüfung. Sofern geeignete Räume, Einrichtungen und Prüfstrecken vorhanden sind, kann sie beispielsweise auch beim Importeur
-oder beim Hersteller durchgeführt werden.
+...33.
 
 28
 29
@@ -454,20 +453,25 @@ oder beim Hersteller durchgeführt werden.
 32
 33
 
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Satz aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 
 7
 
 741.511
+Art. 2134
 
 Strassenverkehr
 
-Art. 2234
+Ort der technischen Prüfung
+
+Die Prüfstelle bestimmt den Ort der Prüfung. Sofern geeignete Räume, Einrichtungen und Prüfstrecken vorhanden sind, kann sie beispielsweise auch beim Importeur
+oder beim Hersteller durchgeführt werden.
+Art. 2235
 Art. 23
 
 Durchführung der technischen Prüfung von Fahrzeugteilen,
@@ -477,9 +481,9 @@ Ausrüstungsgegenständen und Schutzvorrichtungen
 
 rüstungsgegenständen und Schutzvorrichtungen ein Baumuster als Beleg- oder Vergleichsstück zurückbehalten.
 2 Für Gegenstände, die infolge der technischen Prüfung zerstört oder beschädigt
+
 werden, besteht kein Anspruch auf Entschädigung. Die Gegenstände werden dem
 Gesuchsteller oder der Gesuchstellerin auf Antrag ausgehändigt.
-
 Art. 24
 
 Mitteilung der Mängel
@@ -495,7 +499,7 @@ Konformitätszeichen
 Schutzvorrichtungen gleichzeitig mit der Typengenehmigung ein Konformitätszeichen, das auf allen in den Verkehr kommenden, genehmigten Gegenständen unverwischbar angebracht werden muss.
 2 Die
 
-Importeure von Fahrzeugteilen, Ausrüstungsgegenständen oder Schutzvorrichtungen müssen, auch wenn für den betreffenden Gegenstand ein Konformitätszeichen vorliegt, gewährleisten, dass die Typengenehmigung erteilt ist.35
+Importeure von Fahrzeugteilen, Ausrüstungsgegenständen oder Schutzvorrichtungen müssen, auch wenn für den betreffenden Gegenstand ein Konformitätszeichen vorliegt, gewährleisten, dass die Typengenehmigung erteilt ist.36
 
 3. Kapitel: Konformitätsüberprüfung
 Art. 26
@@ -506,9 +510,6 @@ Grundsätze
 
 den Konformitätsüberprüfungen anordnen.
 2 Die Konformitätsüberprüfung wird von der zuständigen Prüfstelle durchgeführt.
-3 Die Kosten der Konformitätsüberprüfung sowie der sich daraus ergebenden Mass-
-
-nahmen trägt der Inhaber oder die Inhaberin der Typengenehmigung. Liegt eine ausländische Typengenehmigung vor, ist der Importeur kostenpflichtig.36
 
 34
 35
@@ -516,15 +517,18 @@ nahmen trägt der Inhaber oder die Inhaberin der Typengenehmigung. Liegt eine au
 
 8
 
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
 Typengenehmigung von Strassenfahrzeugen
 
-Art. 27
-
 741.511
+
+3 Die Kosten der Konformitätsüberprüfung sowie der sich daraus ergebenden Mass-
+
+nahmen trägt der Inhaber oder die Inhaberin der Typengenehmigung. Liegt eine ausländische Typengenehmigung vor, ist der Importeur kostenpflichtig.37
+Art. 27
 
 Verfahren für die erste Stichprobe
 
@@ -580,20 +584,24 @@ Endgültige Stichprobe
 
 Stichprobe, so legt das Bundesamt nach Absprache mit ihm oder ihr die benötigte
 Anzahl Prüfgegenstände fest.
+
+37
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+
+9
+
+741.511
+
+Strassenverkehr
+
 2 Ist das Ergebnis der endgültigen Stichprobe negativ, so findet Artikel 29 Anwen-
 
 dung.
 3 Von der endgültigen Stichprobe sind Gegenstände ausgeschlossen, deren Mängel
 
 die Betriebs- oder Verkehrssicherheit beeinträchtigen.
-
-9
-
-741.511
-
 Art. 31
-
-Strassenverkehr
 
 Entzug der Typengenehmigung
 
@@ -608,7 +616,9 @@ angemessener Frist zur Verfügung gestellt werden; oder
 b.
 
 der Gegenstand nicht dem genehmigten Typ oder nicht den Vorschriften entspricht und innert der angesetzten Frist weder ein Antrag auf Änderung der
-Genehmigung oder der eingereichten Dokumente und Unterlagen nach Artikel 12 eingereicht wird noch die in Verkehr gebrachten und die zum Verkauf bereit stehenden Gegenstände des gleichen Typs zurückgerufen, kontrolliert und instandgestellt werden.
+Genehmigung oder der eingereichten Dokumente und Unterlagen nach Artikel 12 eingereicht wird noch die in Verkehr gebrachten und die zum Verkauf
+bereit stehenden Gegenstände des gleichen Typs zurückgerufen, kontrolliert
+und instandgestellt werden.
 
 2 In schwerwiegenden Fällen kann das Bundesamt ohne Fristansetzung die Geneh-
 
@@ -622,12 +632,14 @@ Das Bundesamt teilt dies den Zulassungsbehörden mittels Sperrkarte mit.
 aufgrund einer ausländischen Genehmigung (beispielsweise einer EGGesamtgenehmigung) erteilte Typengenehmigung kann allen Inhabern und Inhaberinnen ohne Verfahren nach Artikel 27–30 entzogen werden, wenn die ausländische
 Genehmigung aufgrund einer ausländischen Konformitätsüberprüfung entzogen
 wurde.
+
 5 Das Bundesamt hebt die Entzugsverfügung auf, wenn der Entzugsgrund weggefal-
 
 len ist.
-6 Der Entzug der Typengenehmigung lässt die Rückruf-, Kontroll- und Instandstellungspflichten unberührt.
+6 Der Entzug der Typengenehmigung lässt die Rückruf-, Kontroll- und Instandstel-
 
-Art. 31a37
+lungspflichten unberührt.
+Art. 31a38
 
 Verkaufsverbot von Gegenständen
 
@@ -637,28 +649,28 @@ Schutzvorrichtungen mit ausländischen Konformitätszeichen nicht auf den Markt
 gebracht werden dürfen, wenn:
 a.
 
+38
+
+10
+
 die verlangten Nachweise, Informationen oder Gegenstände nicht innert
 angemessener Frist zur Verfügung gestellt werden; oder
 
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+
+Typengenehmigung von Strassenfahrzeugen
+
 b.
+
+741.511
 
 der Gegenstand nicht dem genehmigten Typ oder nicht den Vorschriften entspricht und die in Verkehr gebrachten und die zum Verkauf bereitstehenden
 Gegenstände des gleichen Typs innert der angesetzten Frist nicht zurückgerufen, kontrolliert und instand gestellt werden.
 
 2 Das Bundesamt kann die Öffentlichkeit über ein Verkaufsverbot informieren.
 
-37
-
-10
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
 4. Kapitel: Gebühren
-Art. 3238
+Art. 3239
 
 Geltungsbereich
 
@@ -696,17 +708,25 @@ Gebührenzuschlag
 
 Das Bundesamt kann Zuschläge bis zu 50 Prozent auf der Gebühr nach Anhang 3
 erheben, namentlich wenn:
-a.39 Amtshandlungen auf begründetes Ersuchen des Antragstellers oder der
+a.40 Amtshandlungen auf begründetes Ersuchen des Antragstellers oder der
 Antragstellerin ausnahmsweise priotitär behandelt werden;
-
-38
+b.
 39
 40
 41
 
-b.
+...41
 
-...40
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3310).
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+
+11
+
+741.511
+
+Strassenverkehr
 
 c.
 
@@ -715,21 +735,9 @@ Zeitaufwand benötigt;
 
 d.
 
-...41
-
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3310).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-
-11
-
-741.511
+...42
 
 Art. 38
-
-Strassenverkehr
 
 Auslagen
 
@@ -768,8 +776,11 @@ a.
 
 die Amtshandlung in seinem Interesse liegt;
 
-b.42 eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers
+b.43
+
+eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers
 oder der Gesuchstellerin vorgenommen werden muss.
+
 Art. 40
 
 Verfügung
@@ -801,9 +812,11 @@ Verjährung
 Gebührenforderung bei der gebührenpflichtigen Person geltend gemacht wird.
 
 42
+43
 
 12
 
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 
 Typengenehmigung von Strassenfahrzeugen
@@ -832,8 +845,8 @@ wer an typengenehmigten Fahrzeugen oder Gegenständen Änderungen vornimmt, ohne
 
 c.
 
-wer mehr als die in Artikel 4 Absätze 1–3 festgelegte Anzahl Fahrzeuge oder
-Fahrgestelle in Verkehr bringt.
+wer mehr als die in Artikel 4 Absätze 1–3 festgelegte Anzahl Fahrzeuge
+oder Fahrgestelle in Verkehr bringt.
 
 6. Kapitel: Schlussbestimmungen
 Art. 45
@@ -842,7 +855,7 @@ Vollzug
 
 1 Das Bundesamt kann für den Vollzug dieser Verordnung Richtlinien und Weisun-
 
-gen erlassen. In besonderen Fällen kann es Ausnahmen von einzelnen Bestimmungen gestatten.43
+gen erlassen. In besonderen Fällen kann es Ausnahmen von einzelnen Bestimmungen gestatten.44
 2 Es kann zusätzlich zur Konformitätsüberprüfung nach Artikel 26 ff. die Feldüber-
 
 wachung von in Verkehr stehenden Fahrzeugen regeln.
@@ -850,8 +863,8 @@ Art. 46
 
 Aufhebung bisherigen Rechts
 
-Die Artikel 98–104 der Verordnung vom 27. Oktober 197644 über die Zulassung
-von Personen und Fahrzeugen zum Strassenverkehr (VZV) werden aufgehoben.
+Die Artikel 98–104 der Verordnung vom 27. Oktober 197645 über die Zulassung von
+Personen und Fahrzeugen zum Strassenverkehr (VZV) werden aufgehoben.
 Art. 47
 
 Übergangsbestimmungen
@@ -860,8 +873,8 @@ Wer vor dem Inkrafttreten dieser Verordnung Fahrzeuge, Fahrgestelle, Fahrzeugsys
 Verfahren der Typengenehmigung mit und ohne technische Prüfung nach dieser
 Verordnung kann jedoch bereits ab dem 1. Juli 1995 angewendet werden.
 
-43
 44
+45
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 SR 741.51
@@ -869,7 +882,6 @@ SR 741.51
 13
 
 741.511
-
 Art. 48
 
 Strassenverkehr
@@ -883,8 +895,7 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 Typengenehmigung von Strassenfahrzeugen
 
 741.511
-
-Anhang 145
+Anhang 146
 (Art. 3)
 
 Der Typengenehmigung unterstehende Gegenstände
@@ -903,8 +914,8 @@ Anhänger und ihre Fahrgestelle; Fahrzeugsysteme dieser Fahrzeugarten.
 
 Ausgenommen sind:
 – Trolleybusse;
-– Militärfahrzeuge nach der Verordnung vom 17. August 199446 über
-den militärischen Strassenverkehr (VMSV);
+– Militärfahrzeuge nach der Verordnung vom 17. August 199447 über den
+militärischen Strassenverkehr (VMSV);
 – Fahrzeuge von Personen, die im Genuss der diplomatischen Vorrechte
 und Befreiungen stehen;
 – landwirtschaftliche Anhänger;
@@ -926,16 +937,17 @@ Lichter
 – Vorrichtungen für Blendschutz und zur Änderung der Lichtwirkung;
 – vorgeschriebene Rückstrahler.
 
-45
-
 46
+
+47
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
 der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. I der V vom 3. Juli 2002 (AS 2002 3309),
 Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310) und Art. 29 Abs. 2 Ziff. 5 der V vom
 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse, in Kraft seit
 1. Jan. 2003 (SR 741.621).
-SR 510.710
+[AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1. AS 2004 945
+Art. 89]. Heute: die V vom 11. Febr. 2004 (SR 510.710).
 
 15
 
@@ -946,7 +958,7 @@ Strassenverkehr
 Ausgenommen sind:
 – Lichter, Lichtmaschinen und Rückstrahler von Fahrrädern;
 – Arbeitslichter;
-– Suchlampen nach Artikel 110 Absatz 3 Buchstabe a VTS47.
+– Suchlampen nach Artikel 110 Absatz 3 Buchstabe a VTS48.
 2.2
 
 Signalvorrichtungen
@@ -977,7 +989,7 @@ für den Fahrzeugbetrieb;
 – Kindersitze und Kinderrückhaltevorrichtungen;
 – Funkfernbedienungen.
 
-47
+48
 
 16
 
@@ -987,7 +999,7 @@ SR 741.41
 
 Typengenehmigung von Strassenfahrzeugen
 
-Anhang 248
+Anhang 249
 (Art. 5, 18 und 21)
 
 1. Genehmigungsstellen
@@ -1034,7 +1046,7 @@ Bundesgasse 20
 
 Vorgeschriebene Feuerlöscher
 
-48
+49
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 6. Sept. 2000 (AS 2000 2291). Bereinigt
 gemäss Ziff. II der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3310).
@@ -1059,7 +1071,7 @@ Schutzvorrichtungen für Fahrzeugbenützer
 nach Anhang 1, sofern sie nicht untenstehend
 von einer anderen Stelle geprüft werden, sowie
 Prüfungen nach Artikel 41 Absätze 4 und 5
-VTS49
+VTS50
 
 Bundesamt für Kommunikation
 (BAKOM)
@@ -1092,8 +1104,8 @@ Papiertechnische Prüfung von Einlageblättern
 für Fahrtschreiber, statische Prüfung von
 Sicherheitsgurten sowie Prüfung von Schutzhelmen für Motorrad- und Motorfahrradfahrer
 
-Eidgenössisches GefahrengutinGasbehälter inkl. Ventilen, Sicherheitseinrichspektorat (EGI) oder
-tungen und Befestigungen für den FahrzeugVerein für technische Inspektionen betrieb
+Gasbehälter inkl. Ventilen, SicherheitseinrichEidgenössisches Gefahrengutintungen und Befestigungen für den Fahrzeugspektorat (EGI) oder
+Verein für technische Inspektionen betrieb
 (SVTI)
 Richtistrasse 15
 8304 Wallisellen
@@ -1105,7 +1117,7 @@ Abgasprüfstelle
 Gwerdtstrasse 5
 2560 Nidau
 
-49
+50
 
 18
 
@@ -1144,8 +1156,8 @@ Bundesgasse 20
 
 Vorgeschriebene Feuerlöscher
 
-Verein zur Förderung der
 Notbestecke für Fahrzeuge, die in Tanks
+Verein zur Förderung der
 Wasser- und Lufthygiene (VFWL) gefährliche Flüssigkeiten transportieren
 Spanweidstrasse 3
 8006 Zürich
@@ -1187,7 +1199,7 @@ Solar- und Hybridfahrzeugen usw.
 
 Strassenverkehr
 
-Anhang 350
+Anhang 351
 (Art. 32)
 
 Gebühren
@@ -1196,11 +1208,14 @@ Gebühren
 Gebühren für die Typengenehmigung von Fahrzeugen und
 Fahrgestellen
 Die Gebühr beträgt für:
+
 Franken
 
 1.1
 
 die administrative Verarbeitung der Unterlagen
+
+200.––
 
 1.2
 
@@ -1230,10 +1245,8 @@ Genehmigung
 
 Zusatzgebühren für die Typengenehmigung von Fahrzeugen
 und Fahrgestellen
-
-200.––
-
 Die Zusatzgebühr beträgt je immatrikuliertes Fahrzeug:
+
 3.1
 
 Motorwagen
@@ -1261,7 +1274,7 @@ nehmen.
 
 1.50
 
-50
+51
 
 20
 
@@ -1279,6 +1292,7 @@ Gebühren für die Genehmigungen von Fahrzeugteilen
 Fahrzeugsystemen, Ausrüstungsgegenständen und
 Schutzvorrichtungen
 Die Gebühr beträgt für:
+
 Franken
 
 4.1
@@ -1332,13 +1346,11 @@ für übrige Fahrzeuge
 
 Übrige Gebühren
 Die Gebühr beträgt für:
-Franken
 
 8.1
 
 8.2
 
-Abgabe von Formularen auf CD-ROM:
 Pro CD mit Adressverwaltung
 
 30.—
@@ -1352,8 +1364,9 @@ Pro Liste oder Träger je nach Datenumfang
 
 8.3
 
-8.4
-8.5
+Franken
+
+Abgabe von Formularen auf CD-ROM:
 
 20.— bis 100.—
 
@@ -1366,10 +1379,14 @@ Pro CD je nach Datenumfang
 
 120.— bis 600.—
 
+8.4
+
 Datensätze des kompletten TARGA auf CD-ROM
 an kantonale Behörde pro Jahr (inkl. 6 Up-Dates)
 
 150.—
+
+8.5
 
 Spezielle Auswertungen auf Listen oder Datenträgern
 
@@ -1381,14 +1398,14 @@ Nach Zeitaufwand
 
 Strassenverkehr
 
-Anhang 451
+Anhang 452
 (Art. 16 und 18)
 
 Beilagen zum Antrag für eine Typengenehmigung
 A. Anmeldung für Fahrzeuge mit EG-Gesamtgenehmigung
 1.
 
-Typengenehmigungsangaben mit Beilageblätter (Formular52)
+Typengenehmigungsangaben mit Beilageblätter (Formular53)
 
 2.
 
@@ -1401,12 +1418,12 @@ Geräuschgenehmigung
 4.
 
 Abgasgenehmigung (bei Dieselmotoren inklusive Rauch) sowie Angaben
-zum Abgaswartungsdokument53 bei Motorwagen nach Artikel 59a54 VRV
+zum Abgaswartungsdokument54 bei Motorwagen nach Artikel 59a55 VRV
 
 5.
 
 Nachweis einer Treibstoffverbrauchsmessung nach Artikel 97 Absatz 4 und
-5 VTS55 bei Personenwagen der Klasse M1
+5 VTS56 bei Personenwagen der Klasse M1
 
 6.
 
@@ -1426,7 +1443,7 @@ Konformitätserklärungen, Genehmigungen nach ausländischem oder
 internationalem Recht
 1
 
-Allgemeine Angaben nach Anhang 556
+Allgemeine Angaben nach Anhang 557
 
 1.1
 
@@ -1448,13 +1465,13 @@ EG-Fahrzeugklasse
 
 Hersteller und Montageland
 
-51
-
 52
+
 53
 54
 55
 56
+57
 
 22
 
@@ -1483,8 +1500,7 @@ Herstellergarantie für das Gesamtgewicht
 
 1.8
 
-Räder und Reifen inkl. allfälliger Varianten (für die nicht in den ETRTONormenblättern oder Reifenhandbüchern aufgeführten Reifen ist eine
-Garantie des Reifenherstellers erforderlich)
+Räder und Reifen inkl. allfälliger Varianten (für die nicht in den ETRTONormenblättern oder Reifenhandbüchern aufgeführten Reifen ist eine Garantie des Reifenherstellers erforderlich)
 
 1.9
 
@@ -1584,7 +1600,8 @@ Strassenverkehr
 
 2.15
 
-Nachweis der Zulassung von Funkfernbedienungen nach Artikel 85 Absatz 3 VTS
+Nachweis der Zulassung von Funkfernbedienungen nach Artikel 85 Absatz 3
+VTS
 
 3
 
@@ -1647,7 +1664,8 @@ landwirtschaftliche Traktoren
 
 4.1
 
-Garantie für das zulässige Gesamtzugsgewicht oder für die zulässige gebremste und ungebremste Anhängelast
+Garantie für das zulässige Gesamtzugsgewicht oder für die zulässige
+gebremste und ungebremste Anhängelast
 
 4.2
 
@@ -1741,7 +1759,8 @@ Zeichnung oder Beschreibung der Federung
 
 5.7
 
-Nachweis einer Abgasprüfung bei aufgebauten Arbeitsmotoren nach Anhang 5 VTS
+Nachweis einer Abgasprüfung bei aufgebauten Arbeitsmotoren nach
+Anhang 5 VTS
 
 6
 
@@ -1791,10 +1810,9 @@ wenn diese zur Klarstellung oder zum Erstellen der schweizerischen Typengenehmig
 Typengenehmigung von Strassenfahrzeugen
 
 741.511
+Anhang 558
 
-Anhang 557
-
-57
+58
 
 Aufgehoben durch Ziff. II al. 3 der V vom 6. Sept. 2000 (AS 2000 2291).
 

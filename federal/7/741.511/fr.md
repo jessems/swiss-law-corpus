@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20030401-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,18 @@ sur la réception par type des véhicules routiers
 741.511
 
 (ORT)
-du 19 juin 1995 (Etat le 24 décembre 2002)
+du 19 juin 1995 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
-vu les art. 12, 103 et 106 de la loi fédérale sur la circulation routière1 (LCR),
+vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958
+sur la circulation routière (LCR)1,2
 arrête:
 
-Chapitre premier
-Art. 1
+Chapitre 1
 
 Dispositions générales
+
+Art. 1
 
 Objet et champ d’application
 
@@ -33,39 +35,36 @@ Objet et champ d’application
 
 châssis, systèmes et composants de véhicules, objets d’équipement et dispositifs de
 protection pour les utilisateurs de véhicules, qui sont soumis à la LCR.
-2 L’ordonnance
+2 L’ordonnance du 17 décembre 19843 sur la qualification des instruments de mesure
 
-du 17 décembre 19842 sur la qualification des instruments de
-mesure (ordonnance sur les vérifications) et l’ordonnance du 20 octobre 19933 sur
-les appareils mesureurs des gaz d’échappement des moteurs à combustion (OAGE)
-sont applicables pour les appareils de mesure de la vitesse, du poids, de la lumière,
-du niveau sonore, de la fumée et des gaz d’échappement utilisés à des fins d’expertises techniques ou de contrôles officiels. L’Office fédéral de métrologie et d’accréditation (metas)4 est l’organe chargé de la réception et de l’expertise de ces appareils
+(ordonnance sur les vérifications) et l’ordonnance du 20 octobre 19934 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion (OAGE) sont
+applicables pour les appareils de mesure de la vitesse, du poids, de la lumière, du
+niveau sonore, de la fumée et des gaz d’échappement utilisés à des fins d’expertises
+techniques ou de contrôles officiels. L’Office fédéral de métrologie et d’accréditation (metas)5 est l’organe chargé de la réception et de l’expertise de ces appareils
 de mesure.
 Art. 2
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.5 Type: l’échantillon sur lequel se fonde la réception de véhicules, de châssis,
+a.6 type: l’échantillon sur lequel se fonde la réception de véhicules, de châssis,
 de systèmes de véhicules, de composants de véhicules, d’objets d’équipement ou de dispositifs de protection fabriqués en série; un type peut être
 divisé en variantes et en versions;
-b.
-
-Réception par type: l’attestation officielle selon laquelle un type est conforme aux exigences techniques requises en la matière et se prête à l’usage
-auquel il est destiné;
-
 RO 1995 3997
 1
 RS 741.01
 2
-RS 941.210
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5069).
 3
-RS 941.242
+RS 941.210
 4
-La désignation de l’unité administrative et de son abréviation a été adaptée selon l’art. 4a
-de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu
-compte de cette modification dans tout le présent texte.
+RS 941.242
 5
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+cette modification dans tout le présent texte.
+6
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
 
 1
@@ -74,48 +73,66 @@ Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
 
 Circulation routière
 
+b.
+
+réception par type: l’attestation officielle selon laquelle un type est conforme
+aux exigences techniques requises en la matière et se prête à l’usage auquel
+il est destiné;
+
 c.
 
-Réception générale-CE: la réception par type d’un véhicule, délivrée par une
+réception générale-CE: la réception par type d’un véhicule, délivrée par une
 autorité d’un Etat membre de la CE, conformément au droit de la CE;
 
 d.
 
-Réception partielle-CE ou ECE: la réception par type d’un système de véhicule, d’un composant de véhicule, d’un objet d’équipement ou d’un dispositif de protection délivrée par une autorité, conformément au droit de la CE
+réception partielle-CE ou ECE: la réception par type d’un système de véhicule, d’un composant de véhicule, d’un objet d’équipement ou d’un dispositif de protection délivrée par une autorité, conformément au droit de la CE
 ou de l’ECE;
 
 e.
 
-Certificat de conformité de la CE: la confirmation établie par le constructeur,
+certificat de conformité de la CE: la confirmation établie par le constructeur,
 selon laquelle un véhicule déterminé est en tous points conforme à la réception générale-CE;
 
-f.6
+f.7
 
-Déclaration de conformité: la déclaration écrite du constructeur, selon
+déclaration de conformité: la déclaration écrite du constructeur, selon
 laquelle un composant de véhicule, un système de véhicule, un objet d’équipement ou un dispositif de protection satisfait aux exigences techniques spécifiques requises pour l’admission en Suisse;
 
 g.
 
-Vérification de conformité: la vérification, par sondages, de la conformité au
+vérification de conformité: la vérification, par sondages, de la conformité au
 type réceptionné d’un véhicule, d’un châssis, d’un système de véhicule, d’un
 composant de véhicule, d’un objet d’équipement ou d’un dispositif de protection;
 
 h.
 
-Marque de conformité: marque officielle attestant qu’un composant de véhicule, un système de véhicule, un objet d’équipement ou un dispositif de protection satisfait aux prescriptions techniques requises en la matière;
+marque de conformité: marque officielle attestant qu’un composant de véhicule, un système de véhicule, un objet d’équipement ou un dispositif de protection satisfait aux prescriptions techniques requises en la matière;
 
-i.7
+i.8
 
-Systèmes de véhicules: tous les systèmes d’un type de véhicule soumis à des
+systèmes de véhicules: tous les systèmes d’un type de véhicule soumis à des
 prescriptions techniques, tels que le dispositif de freinage ou les dispositifs
 antipollution;
 
-k.8 constructeur: la personne ou le service responsable, envers l’autorité compétente en matière de réception par type, de toutes les questions relatives à la
+k.9 constructeur: la personne ou le service responsable, envers l’autorité compétente en matière de réception par type, de toutes les questions relatives à la
 procédure de réception par type, ainsi que la garantie de conformité de la
 production. La personne ou le service responsable n’a pas l’obligation de
 participer directement à toutes les phases de la production du véhicule, du
 système ou du composant de véhicule qui fait l’objet de la procédure de
 réception par type.
+
+7
+8
+9
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Introduite par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+
+Réception par type des véhicules routiers
 
 Chapitre 2
 Section 1
@@ -127,51 +144,36 @@ Art. 3
 
 Champ d’application
 
+741.511
+
 1 Les objets mentionnés à l’annexe 1 sont soumis à la réception par type.
 2 Il est également possible de délivrer, sur demande, des réceptions par type pour
 
-d’autres objets.9
-6
-7
-8
-9
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Introduite par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-
-Réception par type des véhicules routiers
-
+d’autres objets.10
 Art. 4
-
-741.511
 
 Dispense de la réception par type
 
 1 Les véhicules et châssis importés pour un usage personnel et accompagnés d’un
 
 certificat de conformité de la CE sont généralement dispensés de la réception par
-type et peuvent être annoncés directement à l’autorité cantonale d’immatriculation.10
+type et peuvent être annoncés directement à l’autorité cantonale d’immatriculation.11
 1bis Ils peuvent être dispensés de la réception par type, sur demande, par l’Office
-
 fédéral des routes (office fédéral), lorsqu’il n’existe pas de certificat de conformité
-de la CE.11
+de la CE.12
 2 Sont dispensés de la réception par type, par personne et par année, au maximum
 
 une voiture automobile de transport, un motocycle, un quadricycle à moteur, un
 quadricycle léger à moteur, un tricycle à moteur, un cyclomoteur, trois voitures
 automobiles de travail, trois remorques et trois véhicules agricoles du même type, de
-la même variante ou de la même version.12
+la même variante ou de la même version.13
 3 Sur demande, l’office fédéral accorde également par année à des constructeurs
 
 suisses, des dispenses de la réception par type, pour trois véhicules ou châssis du
 même type, au maximum, émanant de leur propre production.
 4 Les véhicules et châssis dispensés de la réception par type sont séparément soumis
 
-au contrôle13 effectué par le service cantonal d’immatriculation.
+au contrôle14 effectué par le service cantonal d’immatriculation.
 5 Les composants de véhicules, les objets d’équipement et les dispositifs de protec-
 
 tion sur lesquels une marque de conformité de la CE, de l’ECE ou de l’OCDE est
@@ -180,8 +182,30 @@ apposée, sont dispensés de la réception par type effectuée en Suisse.
 
 tion, sur lesquels sont apposées d’autres marques de conformité étrangères ou internationales, sont dispensés de la réception par type, dans la mesure où ces marques
 ont été délivrées sur la base de prescriptions que l’office fédéral a reconnues comme
-au moins équivalentes aux prescriptions suisses.14
-Art. 515
+au moins équivalentes aux prescriptions suisses.15
+
+10
+11
+12
+13
+14
+15
+
+Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3310).
+O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules
+routiers (OETV) (RS 741.41)
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+
+3
+
+741.511
+Art. 516
+
+Circulation routière
 
 Compétence
 
@@ -195,35 +219,13 @@ Titulaire de la réception par type pour des véhicules et des châssis
 (p. ex. au moyen d’un certificat de conformité de la CE) que les véhicules ou les
 châssis qu’il entend mettre sur le marché satisfont au type réceptionné, et qui se fait
 enregistrer auprès de l’office fédéral.
-
-10
-11
-12
-13
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3310).
-O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules
-routiers (OETV) (RS 741.41)
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-
-3
-
-741.511
-
-Circulation routière
-
 2 Une réception par type n’est délivrée qu’aux personnes ayant leur domicile ou leur
-siège social en Suisse.
-3 Un code sera attribué à chaque titulaire d’une réception par type pour des véhicu-
 
-les ou des châssis. Ce code devra être inscrit dans le rapport d’expertise (Form.
-13.20 A).
+siège social en Suisse.
+3 Un code sera attribué à chaque titulaire d’une réception par type pour des véhicules
+
+ou des châssis. Ce code devra être inscrit dans le rapport d’expertise (Form. 13.20
+A).
 Art. 7
 
 Titulaire de la réception par type pour des composants
@@ -232,11 +234,12 @@ et des dispositifs de protection
 
 1 Est titulaire de la réception par type celui qui a obtenu la réception.
 2 Une réception par type n’est délivrée qu’aux personnes ayant leur domicile ou leur
+
 siège social en Suisse. Font exception les réceptions internationales par type.
 3 Toute personne est autorisée à mettre sur le marché des composants de véhicules,
 
 des objets d’équipement et des dispositifs de protection conformes au type réceptionné et qui sont munis de la marque de conformité appropriée.
-Art. 816
+Art. 817
 
 Forme et contenu de la réception par type
 
@@ -254,12 +257,26 @@ Diverses marques de mêmes types
 
 Si des types identiques sont mis sur le marché sous diverses marques, une réception
 par type séparée sera délivrée pour chaque marque.
+
+16
+17
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3310).
+
+Réception par type des véhicules routiers
+
 Art. 10
+
+741.511
 
 Refus de la réception par type
 
 L’office fédéral refuse la réception par type lorsque l’objet ne satisfait pas aux prescriptions suisses.
-Art. 1117
+Art. 1118
 
 Communication de données
 
@@ -267,22 +284,8 @@ Communication de données
 
 type les données nécessaires à l’immatriculation et au contrôle des véhicules ainsi
 que les noms et adresses du titulaire (ayant droit) de la réception par type.
-
-16
-17
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3310).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3310).
-
-Réception par type des véhicules routiers
-
-741.511
-
 2 L’office fédéral communique aux organes compétents chargés de l’immatriculation
+
 et du contrôle des véhicules les données figurant sur la réception par type ainsi que
 les noms et adresses du titulaire de la réception par type. Il peut rendre ces données
 accessibles par un système d’appel.
@@ -305,13 +308,13 @@ réception ou d’en délivrer une nouvelle.
 
 Section 2
 
-Délivrance de la réception par type18
+Délivrance de la réception par type19
 
 Art. 13
 
 Principe
 
-1 La réception par type est délivrée, si l’un des documents suivants existe:19
+1 La réception par type est délivrée, si l’un des documents suivants existe:20
 
 a.
 
@@ -321,33 +324,21 @@ b.
 
 des réceptions partielles-CE;
 
-c.20 des déclarations de conformité du constructeur avec rapport d’expertise
+c.21 des déclarations de conformité du constructeur avec rapport d’expertise
 selon l’art. 14, ou
 d.
-
-des réceptions étrangères ou internationales selon l’art. 15.
-
-2 Si aucun des documents visés à l’al. 1 n’est présenté, la réception par type est déli-
-
-vrée sur la base des expertises techniques de l’objet prévues à la section 3.21
-Art. 14
-
-Déclaration de conformité
-
-La déclaration de conformité est reconnue lorsque:
-a.22 le constructeur dispose de l’infrastructure nécessaire à l’exécution de
-l’expertise ou confie cette tâche à un organe d’expertise qui satisfait aux exigences des normes harmonisées portant sur l’activité des laboratoires
 18
 19
 20
 21
-22
 
+des réceptions étrangères ou internationales selon l’art. 15.
+
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3310).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Introduit par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
 
 5
 
@@ -355,9 +346,18 @@ Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
 
 Circulation routière
 
-d’expertise (EN 45001)23, ou qui est habilité à procéder à de telles expertises
+2 Si aucun des documents visés à l’al. 1 n’est présenté, la réception par type est délivrée sur la base des expertises techniques de l’objet prévues à la section 3.22
+
+Art. 14
+
+Déclaration de conformité
+
+La déclaration de conformité est reconnue lorsque:
+a.23 le constructeur dispose de l’infrastructure nécessaire à l’exécution de
+l’expertise ou confie cette tâche à un organe d’expertise qui satisfait aux exigences des normes harmonisées portant sur l’activité des laboratoires
+d’expertise (EN 45001)24, ou qui est habilité à procéder à de telles expertises
 par l’autorité compétente de son Etat;
-b.24 le constructeur effectue un contrôle systématique de qualité dans l’entreprise
+b.25 le constructeur effectue un contrôle systématique de qualité dans l’entreprise
 (attesté p. ex. par un certificat de qualité ISO 9001, resp. EN 29001) et
 c.
 
@@ -367,49 +367,40 @@ Art. 15
 
 Réception selon le droit étranger ou international
 
-Des réceptions délivrées par des Etats étrangers selon le droit national ou international sont reconnues lorsque les prescriptions appliquées sont équivalentes aux prescriptions suisses25. Le requérant doit en apporter la preuve lors de l’inscription.
+Des réceptions délivrées par des Etats étrangers selon le droit national ou international sont reconnues lorsque les prescriptions appliquées sont équivalentes aux prescriptions suisses26. Le requérant doit en apporter la preuve lors de l’inscription.
 Art. 16
 
 Inscription
 
 1 Le requérant remettra à l’office fédéral les documents mentionnés à l’art. 13, avec
 
-la formule d’inscription correspondante26 et les autres documents selon l’annexe 4.
+la formule d’inscription correspondante27 et les autres documents selon l’annexe 4.
 2 Les documents seront présentés en allemand, français, italien ou anglais. Des docu-
 
 ments rédigés dans une autre langue peuvent être agréés si une traduction, certifiée
 conforme, est en outre fournie dans l’une des langues précitées.
 3 Un objet est réputé annoncé pour la réception par type, si la formule d’inscription
-et tous les documents sont en possession de l’office fédéral.
 
-Art. 16a27
+et tous les documents sont en possession de l’office fédéral.
+Art. 16a28
 
 Conservation des documents d’inscription
 
 Les documents sont conservés par l’office fédéral pendant quinze ans après l’établissement de la réception par type.
 
-Section 3
-
-Expertise technique28
-
-Art. 1729
-
-Compétence
-
-1 La compétence d’effectuer l’expertise technique est réglée à l’annexe 2, ch. 2.
-2 Pour l’exécution d’expertises techniques, l’office fédéral peut autoriser provisoirement d’autres organes.
-
+22
 23
 24
 25
 26
-
 27
+
 28
-29
 
 6
 
+Introduit par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
 Norme Suisse SN ou norme européenne EN 45001, à commander auprès de l’Association
 suisse de normalisation «SNV» à Zurich
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
@@ -419,14 +410,24 @@ Peut être obtenue auprès de l’Office fédéral des routes, Domaine homologat
 véhicules, 3003 Berne. (Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur
 depuis le 1er janv. 2003 – RO 2002 3310).
 Introduit par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 
 Réception par type des véhicules routiers
 
-Art. 1830
+Section 3
+
+Expertise technique29
+
+Art. 1730
+
+Compétence
 
 741.511
+
+1 La compétence d’effectuer l’expertise technique est réglée à l’annexe 2, ch. 2.
+2 Pour l’exécution d’expertises techniques, l’office fédéral peut autoriser provisoi-
+
+rement d’autres organes.
+Art. 1831
 
 Expertise
 
@@ -434,11 +435,12 @@ Expertise
 
 requérant doit charger un organe d’expertise indiqué à l’annexe 2, ch. 2,
 d’expertiser l’objet.
+
 2 Pour chaque expertise technique, il est établi un procès-verbal qui contient les don-
 
 nées nécessaires à l’immatriculation des véhicules et les renseignements importants
 pour déterminer les causes d’accidents.
-Art. 1931
+Art. 1932
 Art. 20
 
 Présentation
@@ -452,27 +454,16 @@ fabrication et à la sécurité de fonctionnement et, si la formule d’inscript
 3 Les véhicules, les châssis et les systèmes de véhicules seront présentés par une per-
 
 sonne capable de fournir des renseignements sur leurs caractéristiques techniques et
-sur l’équipement. ...32
-Art. 2133
+sur l’équipement. ...33
+Art. 2134
 
 Lieu de l’expertise technique
 
 L’organe d’expertise détermine le lieu de l’expertise. Dans la mesure où des locaux,
 des installations et des pistes d’essais idoines sont disponibles, il est aussi possible
 d’effectuer l’expertise par exemple chez l’importateur ou le constructeur.
-Art. 2234
-Art. 23
 
-Exécution de l’expertise technique de composants de véhicules,
-d’objets d’équipement et de dispositifs de protection
-
-1 A l’occasion de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection, l’organe d’expertise peut conserver un
-modèle comme pièce justificative ou élément de comparaison.
-2 Aucune indemnité ne peut être requise pour des objets endommagés ou devenus
-
-inutilisables lors de l’expertise technique. Sur demande, les objets seront restitués au
-requérant.
-
+29
 30
 31
 32
@@ -480,18 +471,31 @@ requérant.
 34
 
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 Phrase abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 
 7
 
 741.511
 
-Art. 24
-
 Circulation routière
+
+Art. 2235
+Art. 23
+
+Exécution de l’expertise technique de composants de véhicules,
+d’objets d’équipement et de dispositifs de protection
+
+1 A l’occasion de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection, l’organe d’expertise peut conserver un modèle
+comme pièce justificative ou élément de comparaison.
+2 Aucune indemnité ne peut être requise pour des objets endommagés ou devenus
+
+inutilisables lors de l’expertise technique. Sur demande, les objets seront restitués au
+requérant.
+Art. 24
 
 Communication des défauts
 
@@ -504,10 +508,12 @@ Marques de conformité
 
 1 Conjointement à la réception par type établie par ses soins pour les composants de
 
-véhicules, les objets d’équipement ou les dispositifs de protection, l’organe de
-réception délivre une marque de conformité qui devra être apposée de manière indélébile sur tous les objets réceptionnés qui vont être mis sur le marché.
-2 Les importateurs de composants de véhicules, d’objets d’équipement ou de dispositifs de protection doivent garantir, que la réception par type est délivrée, même si
-une marque de conformité existe pour l’objet en question.35
+véhicules, les objets d’équipement ou les dispositifs de protection, l’organe de réception délivre une marque de conformité qui devra être apposée de manière indélébile
+sur tous les objets réceptionnés qui vont être mis sur le marché.
+2 Les importateurs de composants de véhicules, d’objets d’équipement ou de dispo-
+
+sitifs de protection doivent garantir, que la réception par type est délivrée, même si
+une marque de conformité existe pour l’objet en question.36
 
 Chapitre 3
 
@@ -524,8 +530,23 @@ culation, ordonner en tout temps des vérifications de conformité.
 3 Les frais résultant de la vérification de conformité et des mesures y relatives sont à
 
 la charge du titulaire de la réception par type. Lorsqu’il existe une réception par type
-étrangère, les frais sont à la charge de l’importateur.36
+étrangère, les frais sont à la charge de l’importateur.37
+
+35
+36
+37
+
+8
+
+Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+
+Réception par type des véhicules routiers
+
 Art. 27
+
+741.511
 
 Procédure pour le premier contrôle par sondage
 
@@ -548,20 +569,9 @@ pas conforme à l’objet réceptionné, le titulaire de la réception par type 
 communiquer dans les 30 jours à l’office fédéral s’il:
 a.
 
-35
-36
-
-8
-
 reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 29, ou s’il
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-
-Réception par type des véhicules routiers
 
 b.
-
-741.511
 
 demande qu’un contrôle définitif par sondage, au sens de l’art. 30, soit effectué.
 
@@ -580,8 +590,9 @@ qu’il a déjà mis sur le marché ou qui sont prêts à être vendus.
 
 remise en état au plus tard dans les douze mois qui suivent la notification de l’ordre.
 L’office fédéral sera informé en permanence de l’état d’avancement des travaux.
-3 L’office fédéral peut renoncer à prendre une telle mesure si l’objet, bien que différent du type réceptionné, satisfait aux prescriptions suisses.
+3 L’office fédéral peut renoncer à prendre une telle mesure si l’objet, bien que diffé-
 
+rent du type réceptionné, satisfait aux prescriptions suisses.
 Art. 30
 
 Contrôle définitif par sondage
@@ -602,8 +613,12 @@ Retrait de la réception par type
 a.
 
 les attestations, informations ou objets demandés ne sont pas mis à disposition en temps utile, ou que
+9
 
+741.511
 b.
+
+Circulation routière
 
 l’objet ne correspond pas au type réceptionné ou aux prescriptions et que,
 dans le délai imparti, aucune proposition n’est faite en vue de modifier la
@@ -615,21 +630,14 @@ type qui sont prêts à être vendus.
 
 plus être remis sur le marché. L’office fédéral en informera les autorités d’immatriculation au moyen d’une fiche de barrage.
 4 Une réception par type délivrée à partir d’une réception étrangère (p. ex. une
+
 réception générale-CE) peut être retirée à tous les titulaires sans tenir compte de la
 procédure mentionnée aux art. 27 à 30, lorsque la réception étrangère a été retirée
 sur la base d’une vérification de conformité étrangère.
 5 L’office fédéral annule la décision de retrait lorsque le motif du retrait a disparu.
+6 Le retrait de la réception par type ne touche pas aux obligations de rappel, de contrôle et de remise en état.
 
-9
-
-741.511
-
-Circulation routière
-
-6 Le retrait de la réception par type ne touche pas aux obligations de rappel, de con-
-
-trôle et de remise en état.
-Art. 31a37
+Art. 31a38
 
 Interdiction de vendre des objets
 
@@ -654,7 +662,7 @@ Chapitre 4
 
 Emoluments
 
-Art. 3238
+Art. 3239
 
 Champ d’application
 
@@ -666,6 +674,19 @@ Assujettissement
 1 Toute personne qui sollicite un acte au sens de l’annexe 3 est tenu de payer un
 
 émolument. Les débours seront calculés séparément.
+
+38
+39
+
+10
+
+Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+
+Réception par type des véhicules routiers
+
+741.511
+
 2 Si plusieurs personnes sont assujetties à un émolument, elles en répondent solidai-
 
 rement.
@@ -686,29 +707,16 @@ Avance
 
 Lorsque des circonstances particulières le justifient, l’office fédéral peut exiger une
 avance de frais. Si elle n’est pas versée, il ne sera pas procédé à l’acte.
-
-37
-38
-
-10
-
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-
-Réception par type des véhicules routiers
-
 Art. 37
-
-741.511
 
 Supplément
 
 L’office fédéral peut majorer l’émolument, selon le tarif de l’annexe 3, de 50 % au
 plus, notamment lorsque:
-a.39 à la demande dûment motivée du requérant, les actes sont traités exceptionnellement à titre prioritaire;
+a.40 à la demande dûment motivée du requérant, les actes sont traités exceptionnellement à titre prioritaire;
 b.
 
-...40;
+...41;
 
 c.
 
@@ -716,13 +724,18 @@ le temps consacré au traitement administratif des documents est particulièreme
 
 d.
 
-...41
+...42
 
 Art. 38
 
 Débours
 
 Sont réputés débours les frais supplémentaires afférents à un acte donné, notamment:
+
+40
+41
+42
+
 a.
 
 les frais occasionnés pour la recherche de documents;
@@ -747,7 +760,17 @@ f.
 
 les frais de dédouanement.
 
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3310).
+Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+
+11
+
+741.511
 Art. 39
+
+Circulation routière
 
 Réduction ou remise de l’émolument
 
@@ -756,32 +779,17 @@ a.
 
 l’acte fourni est dans son intérêt;
 
-b.42 une modification de la réception par type doit être effectuée sans que le
+b.43
+
+une modification de la réception par type doit être effectuée sans que le
 requérant en soit responsable.
+
 Art. 40
 
 Décision
 
 A la demande de l’assujetti, l’émolument fera l’objet d’une décision formelle.
-
-39
-40
-41
-42
-
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3310).
-Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-
-11
-
-741.511
-
 Art. 41
-
-Circulation routière
 
 Echéance
 
@@ -802,7 +810,9 @@ Art. 42
 Prescription
 
 1 La créance en paiement de l’émolument se prescrit par cinq ans dès son échéance.
-2 La prescription est interrompue par tout acte de procédure par lequel l’office fédéral fait valoir sa créance à l’égard de l’assujetti.
+2 La prescription est interrompue par tout acte de procédure par lequel l’office fédé-
+
+ral fait valoir sa créance à l’égard de l’assujetti.
 
 Chapitre 5
 
@@ -820,6 +830,11 @@ Dispositions pénales
 
 Sera punie des arrêts ou de l’amende, pour autant qu’aucune autre disposition pénale
 plus sévère ne soit applicable, toute personne qui
+
+43
+
+12
+
 a.
 
 fournit des indications erronées ou incomplètes dans le cadre de la procédure
@@ -834,6 +849,9 @@ c.
 
 met sur le marché plus de véhicules ou de châssis que le nombre fixé à
 l’art. 4, al. 1 à 3.
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+
+Réception par type des véhicules routiers
 
 Chapitre 6
 
@@ -843,27 +861,20 @@ Art. 45
 
 Exécution
 
+741.511
+
 1 L’office fédéral peut édicter des directives et des instructions pour régler les moda-
 
-lités relatives à l’exécution de la présente ordonnance. Il peut autoriser des dérogations dans des cas particuliers.43
+lités relatives à l’exécution de la présente ordonnance. Il peut autoriser des dérogations dans des cas particuliers.44
 2 Il peut régler, en plus de la vérification de conformité selon l’art. 26 et suivants, la
+
 surveillance des véhicules immatriculés.
-
-43
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-
-Réception par type des véhicules routiers
-
 Art. 46
-
-741.511
 
 Abrogation du droit en vigueur
 
-Les art. 98 à 104 de l’ordonnance du 27 octobre 197644 réglant l’admission des personnes et des véhicules à la circulation routière (OAC) sont abrogés.
+Les art. 98 à 104 de l’ordonnance du 27 octobre 197645 réglant l’admission des
+personnes et des véhicules à la circulation routière (OAC) sont abrogés.
 Art. 47
 
 Dispositions transitoires
@@ -881,7 +892,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
 44
+45
 
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 RS 741.51
 
 13
@@ -890,7 +903,7 @@ RS 741.51
 
 Circulation routière
 
-Annexe 145
+Annexe 146
 (art. 3)
 
 Véhicules et objets soumis à la réception par type
@@ -910,7 +923,7 @@ les systèmes desdits véhicules.
 
 Font exception:
 – les trolleybus;
-– les véhicules militaires selon l’ordonnance du 17 août 199446 sur la circulation militaire (OCM);
+– les véhicules militaires selon l’ordonnance du 17 août 199447 sur la circulation militaire (OCM);
 – les véhicules des personnes qui bénéficient de privilèges et d’immunités
 diplomatiques;
 – les remorques agricoles;
@@ -936,18 +949,19 @@ feux;
 de modifier l’effet de la lumière;
 – les catadioptres prescrits.
 
-45
-
 46
+
+47
 
 14
 
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
-l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juillet 2002, en vigueur depuis
-le 1er avril 2003 (RO 2002 3309), le ch. II de l’O du 21 août 2002 (RO 2002 3310) et
+l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juillet 2002, en vigueur depuis le
+1er avril 2003 (RO 2002 3309), le ch. II de l’O du 21 août 2002 (RO 2002 3310) et
 l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002 relative au transport des marchandises
 dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003 (RS 741.621).
-RS 510.710
+[RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1. RO 2004 945
+art. 89]. Voir actuellement l’O du 11 fév. 1004 (RS 510.710).
 
 Réception par type des véhicules routiers
 
@@ -956,7 +970,7 @@ Réception par type des véhicules routiers
 Font exception:
 – les feux, les dynamos et les catadioptres des cycles;
 – les lampes de travail;
-– les feux orientables selon l’art. 110, al. 3, let. a, OETV47.
+– les feux orientables selon l’art. 110, al. 3, let. a, OETV48.
 2.2
 
 Dispositifs de signalisation:
@@ -981,15 +995,15 @@ selon l’art. 101 OETV;
 de remplacement) qui n’ont pas déjà été réceptionnés avec le véhicule;
 – les catalyseurs de rechange (catalyseurs d’échange standard) qui n’ont
 pas déjà été réceptionnés avec le véhicule;
-– les récipients à gaz, soupapes comprises, les dispositifs de sécurité et
-les fixations pour le fonctionnement du véhicule;
+– les récipients à gaz, soupapes comprises, les dispositifs de sécurité et les
+fixations pour le fonctionnement du véhicule;
 – les cabines de sécurité, les cadres de sécurité et les arceaux de sécurité
 (dispositifs anti-renversement des véhicules automobiles agricoles);
 – les dispositifs antidérapants reconnus comme chaînes à neige;
 – les sièges d’enfants et les dispositifs de retenue pour enfants;
 – les télécommandes.
 
-47
+48
 
 RS 741.41
 
@@ -999,7 +1013,7 @@ RS 741.41
 
 Circulation routière
 
-Annexe 248
+Annexe 249
 (art. 5, 18 et 21)
 
 1. Organes de réception
@@ -1014,8 +1028,9 @@ véhicules
 3003 Berne
 
 Véhicules, châssis, systèmes et composants
-de véhicules, objets d’équipement et dispositifs de protection pour les utilisateurs d’un
-véhicule, selon l’annexe 1, exceptés les
+de véhicules, objets d’équipement et
+dispositifs de protection pour les utilisateurs
+d’un véhicule, selon l’annexe 1, exceptés les
 extincteurs
 
 Office fédéral de la
@@ -1042,7 +1057,8 @@ de Tänikon (FAT)
 8356 Tänikon
 
 Cabines de sécurité, arceaux de sécurité,
-cadres de sécurité (dispositifs anti-renversement) pour véhicules automobiles agricoles
+cadres de sécurité (dispositifs antirenversement) pour véhicules automobiles
+agricoles
 
 Association des
 établissements cantonaux
@@ -1052,7 +1068,7 @@ Bundesgasse 20
 
 les extincteurs prescrits
 
-48
+49
 
 16
 
@@ -1073,11 +1089,12 @@ Dynamic Test Center (DTC)
 2537 Vauffelin
 
 Véhicules, châssis, systèmes et composants
-de véhicules, objets d’équipement et dispositifs de protection pour les utilisateurs d’un
-véhicule, selon l’annexe 1, pour autant qu’ils
-ne soient pas expertisés par un autre organe
-mentionné ci-après, de même pour les
-expertises selon l’art. 41, al. 4 et 5, OETV49
+de véhicules, objets d’équipement et
+dispositifs de protection pour les utilisateurs
+d’un véhicule, selon l’annexe 1, pour autant
+qu’ils ne soient pas expertisés par un autre
+organe mentionné ci-après, de même pour les
+expertises selon l’art. 41, al. 4 et 5, OETV50
 
 Office fédéral de la
 communication (OFCOM)
@@ -1129,20 +1146,7 @@ Récipients à gaz, soupapes comprises,
 dispositifs de sécurité et fixations pour le
 fonctionnement du véhicule
 
-Haute Ecole Spécialisée Bernoise
-(HES Bernoise)
-Ecole d’Ingénieurs de Bienne
-(EI Bienne)
-Organe d’expertise des émissions
-de gaz d’échappement
-Gwerdtstrasse 5
-2560 Nidau
-
-Mesurages de la puissance des moteurs,
-expertise des émissions de gaz
-d’échappement et de fumées
-
-49
+50
 
 RS 741.41
 
@@ -1156,14 +1160,27 @@ Organes d’expertise
 
 Compétents pour:
 
+Haute Ecole Spécialisée Bernoise
+(HES Bernoise)
+Ecole d’Ingénieurs de Bienne
+(EI Bienne)
+Organe d’expertise des émissions
+de gaz d’échappement
+Gwerdtstrasse 5
+2560 Nidau
+
+Mesurages de la puissance des moteurs,
+expertise des émissions de gaz
+d’échappement et de fumées
+
 Station fédérale de recherche en
 économie et technologie agricole
 de Tänikon (FAT)
 8356 Tänikon
 
 Cabines de sécurité, arceaux de sécurité,
-cadres de sécurité (dispositifs anti-renversement) et expertises de la puissance des
-moteurs et des émissions de fumées pour
+cadres de sécurité (dispositifs antirenversement) et expertises de la puissance
+des moteurs et des émissions de fumées pour
 véhicules automobiles agricoles
 
 Association des
@@ -1228,8 +1245,7 @@ Expertise électrotechnique des véhicules
 Réception par type des véhicules routiers
 
 741.511
-
-Annexe 350
+Annexe 351
 (art. 32)
 
 Emoluments
@@ -1238,6 +1254,7 @@ Emoluments
 Emoluments pour la réception par type de véhicules
 et de châssis
 L’émolument est fixé comme il suit:
+
 Francs
 
 1.1
@@ -1259,13 +1276,12 @@ corrections
 
 200.––
 
-1.4
-
 Pour l’octroi du droit d’utiliser une réception par type existante
 (art. 6, al. 1), par réception
 
 300.––
 
+1.4
 2
 
 ...
@@ -1281,11 +1297,17 @@ fixé comme il suit:
 
 Pour les voitures automobiles
 
+5.50
+
 3.2
 
 Pour les remorques les motocycles et autres véhicules automobiles
 
+4.––
+
 3.3
+
+51
 
 Pour les cyclomoteurs
 Le justificatif du paiement de l’émolument additionnel, perçu
@@ -1298,10 +1320,6 @@ du titulaire de la réception par type, conformément à des listes ad
 hoc. L’Office fédéral des routes peut consulter la déclaration de
 douane.
 
-50
-
-5.50
-4.––
 1.50
 
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
@@ -1320,6 +1338,7 @@ Emoluments pour la réception par type de composants et de
 systèmes de véhicules, d’objets d’équipement et de dispositifs
 de protection
 L’émolument est fixé comme il suit:
+
 Francs
 
 4.1
@@ -1374,13 +1393,11 @@ Pour les autres véhicules
 
 Autres émoluments
 L’émolument est fixé comme il suit:
-Francs
 
 8.1
 
 8.2
 
-Remise de formules sur CD-ROM:
 Par CD avec gestion d’adresses
 
 30.—
@@ -1398,6 +1415,10 @@ volume de celles-ci
 8.3
 
 20
+
+Francs
+
+Remise de formules sur CD-ROM:
 
 20.— à 100.—
 
@@ -1441,7 +1462,7 @@ du travail
 
 Circulation routière
 
-Annexe 451
+Annexe 452
 (art. 16 et 18)
 
 Annexes à la demande de réception par type
@@ -1449,7 +1470,7 @@ A. Inscription pour des véhicules avec réception générale CE
 1.
 
 Données sur la fiche de réception par type avec feuille d’accompagnement
-(formule52)
+(formule53)
 
 2.
 
@@ -1463,12 +1484,12 @@ Réception quant au niveau sonore
 4.
 
 Réception quant aux gaz d’échappement (pour moteurs diesel, inclus les
-fumées) et données concernant la fiche d’entretien du système antipollution53 des voitures automobiles, selon l’art. 59a, OCR54
+fumées) et données concernant la fiche d’entretien du système antipollution54 des voitures automobiles, selon l’art. 59a, OCR55
 
 5.
 
 Attestation d’une mesure de consommation de carburant pour les voitures de
-tourisme de la classe M1, conformément à l’art. 97, al. 4 et 5, OETV55
+tourisme de la classe M1, conformément à l’art. 97, al. 4 et 5, OETV56
 
 6.
 
@@ -1484,13 +1505,13 @@ ne figure pas dans la réception quant au niveau sonore)
 Diagramme de la courbe de puissance nette du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et indication de la
 norme de mesure
 
-51
-
 52
-53
 
+53
 54
+
 55
+56
 
 22
 
@@ -1499,8 +1520,7 @@ l’O du 6 sept. 2000 (RO 2000 2291) et le ch. II de l’O du 21 août 2002, en 
 depuis le 1er janv. 2003 (RO 2002 3310).
 La formule peut être obtenue auprès de l’Office fédéral des routes, Réception par type,
 3003 Berne
-O du 21 août 2002 relative à l’entretien et au contrôle subséquent des voitures
-automobiles en ce qui concerne les émissions de gaz d’échappement et de fumées
+O du 21 août 2002 relative à l’entretien et au contrôle subséquent des voitures automobiles en ce qui concerne les émissions de gaz d’échappement et de fumées
 (RS 741.437).
 O du 13 nov. 1962 sur les règles de la circulation routière (RS 741.11).
 RS 741.41
@@ -1514,7 +1534,7 @@ déclaration de conformité, réception selon le droit étranger ou
 international
 1
 
-Données générales, selon annexe 556
+Données générales, selon annexe 557
 
 1.1
 
@@ -1600,11 +1620,7 @@ mesure
 
 Données concernant le genre de déparasitage, selon l’annexe 12 de l’OETV
 
-2.5
-
-Représentations graphiques du dispositif d’échappement et schéma du système d’admission, avec les cotes
-
-56
+57
 
 La formule peut être obtenue auprès de l’Office fédéral des routes, Domaine réception par
 type, 3000 Berne.
@@ -1614,6 +1630,10 @@ type, 3000 Berne.
 741.511
 
 Circulation routière
+
+2.5
+
+Représentations graphiques du dispositif d’échappement et schéma du système d’admission, avec les cotes
 
 2.6
 
@@ -1681,7 +1701,8 @@ et l’identification du moteur
 
 3.3
 
-Caractéristiques du moteur, telles que genre de construction, cylindrée, alésage, course, compression, nature du carburant, suralimentation, etc.
+Caractéristiques du moteur, telles que genre de construction, cylindrée,
+alésage, course, compression, nature du carburant, suralimentation, etc.
 
 3.4
 
@@ -1744,11 +1765,13 @@ et l’identification du moteur
 
 4.3
 
-Caractéristiques du moteur, telles que genre de construction, cylindrée, alésage, course, compression, nature du carburant, suralimentation, etc.
+Caractéristiques du moteur, telles que genre de construction, cylindrée,
+alésage, course, compression, nature du carburant, suralimentation, etc.
 
 4.4
 
-Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de mesure
+Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de
+mesure
 
 4.5
 
@@ -1823,7 +1846,8 @@ Vitesse maximale autorisée
 
 5.4
 
-Données permettant de décoder la désignation du type et le numéro du châssis
+Données permettant de décoder la désignation du type et le numéro du
+châssis
 
 5.5
 
@@ -1883,11 +1907,10 @@ s’ils s’avèrent nécessaires pour clarifier l’état des choses ou pour é
 Réception par type des véhicules routiers
 
 741.511
-
-Annexe 557
+Annexe 558
 (art. 8)
 
-57
+58
 
 Abrogée par le ch. II al. 3 de l’O du 6 sept. 2000 (RO 2000 2291).
 
