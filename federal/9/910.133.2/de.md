@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Verordnung des BLW vom 29. März 2000 über die Bewirtschaftung von Sömmerungsbetrieben"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20030501-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ von Sömmerungsbetrieben
 
 910.133.2
 
-vom 29. März 2000 (Stand am 29. April 2003)
+vom 29. März 2000 (Stand am 27. April 2004)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf die Artikel 4 Absatz 3, 6 Absatz 5, 7 Absatz 3 und 9 Absatz 1 der
 Sömmerungsbeitragsverordnung vom 29. März 20001,2
 verordnet:
-
 Art. 1
 
 Bewirtschaftungsplan
@@ -123,7 +122,7 @@ Schutthalden und junge Moränen;
 
 e.
 
-Flächen auf denen durch Beweidung die Erosionsgefahr offensichtlich verstärkt wird;
+Flächen, auf denen durch Beweidung die Erosionsgefahr offensichtlich verstärkt wird;
 
 f.
 
@@ -133,9 +132,9 @@ mit einem Weideverbot belegte Naturschutzflächen.
 
 welche als bevorzugte Aufenthaltsorte der Schafe bekannt sind, dürfen nicht als
 Standweide genutzt werden.
-3 Der Bewirtschafter oder die Bewirtschafterin halten in einem Plan die beweidbaren
-und die nicht oder nur beschränkt beweidbaren Flächen fest.
+3 Der Bewirtschafter oder die Bewirtschafterin hält in einem Plan die beweidbaren
 
+und die nicht oder nur beschränkt beweidbaren Flächen fest.
 Art. 3
 
 Nettoweidefläche
@@ -149,51 +148,53 @@ Höchstbesatz und Definition der Weidesysteme für Schafe
 1 Der Höchstbesatz für Schafweiden ist im Anhang festgehalten.
 2 Eine ständige Behirtung besteht, wenn:
 
-a.
-
-die Herdenführung durch einen Hirten mit Hunden erfolgt;
-
-b.
-
-die Herde täglich auf einen vom Hirten ausgewählten Weideplatz geführt
-wird;
-
+a.4 die Herdenführung durch einen Hirten mit Hunden erfolgt und die Herde
+täglich auf einen ausgewählten Weideplatz geführt wird;
+b.5 die Weidefläche in Sektoren aufgeteilt und auf einem Plan festgehalten ist;
 c.
 
 eine angepasste Nutzung und gleichmässige Beweidung ohne Übernutzung
 erfolgt;
 
-d.
+d.6 die Aufenthaltsdauer im gleichen Sektor bzw. auf der gleichen Weidefläche
+zwei Wochen nicht übersteigt und dieselbe Fläche frühestens nach vier Wochen wieder beweidet wird;
 
-die Aufenthaltsdauer auf der gleichen Weidefläche eine Woche nicht übersteigt;
+3
+4
+5
+6
+7
+
+2
 
 e.
 
 die Herde ununterbrochen behirtet ist;
 
-f.
+f.7
 
-die Übernachtungsplätze behirtet oder eingezäunt sind und höchstens während einer Woche ununterbrochen benützt werden; und
+die Auswahl und Nutzung der Übernachtungsplätze so erfolgt, dass ökologische Schäden vermieden werden; und
 
 g.
 
 ein Weidejournal geführt wird.
 
-3 Eine Umtriebsweide besteht, wenn:
-
-a.
-
-3
-
-2
-
-die Beweidung während der gesamten Sömmerungsdauer in Koppeln, die
-eingezäunt oder natürlich klar abgegrenzt sind, erfolgt;
 Fassung gemäss Ziff. I der V des BLW vom 24. April 2002 (AS 2002 1782).
+Fassung gemäss Ziff. I der V des BLW vom 20. April 2004 (AS 2004 2087).
+Fassung gemäss Ziff. I der V des BLW vom 20. April 2004 (AS 2004 2087).
+Fassung gemäss Ziff. I der V des BLW vom 20. April 2004 (AS 2004 2087).
+Fassung gemäss Ziff. I der V des BLW vom 20. April 2004 (AS 2004 2087).
 
 Bewirtschaftung von Sömmerungsbetrieben
 
 910.133.2
+
+3 Eine Umtriebsweide besteht, wenn:
+
+a.
+
+die Beweidung während der gesamten Sömmerungsdauer in Koppeln, die
+eingezäunt oder natürlich klar abgegrenzt sind, erfolgt;
 
 b.
 
@@ -225,8 +226,7 @@ die Beweidung darf frühestens 20 Tage nach der Schneeschmelze erfolgen;
 
 b.
 
-Kunststoffweidenetze dürfen nur für die Einzäunung der Übernachtungsplätze sowie eine kurzfristige Unterstützung der Weideführung während der
-zugelassenen Aufenthaltsdauer verwendet werden.
+Kunststoffweidenetze dürfen nur für die Einzäunung der Übernachtungsplätze sowie eine kurzfristige Unterstützung der Weideführung während der zugelassenen Aufenthaltsdauer verwendet werden.
 
 5 Unter Einhaltung der übrigen Anforderungen können die Kantone auf die Ein-
 
@@ -245,7 +245,7 @@ Diese Verordnung tritt am 1. Mai 2000 in Kraft.
 
 Landwirtschaft
 
-Anhang4
+Anhang8
 (Art. 4)
 
 Höchstbesatz für Schafweiden
@@ -352,7 +352,7 @@ nachzuweisen.
 Bei ungünstigen Standorten (steile, schattige, nasse oder trockene Lagen) sind grundsätzlich die tieferen Werte massgebend.
 Mittleres Alpschaf zu 0,0861 GVE
 
-4
+8
 
 Fassung gemäss Ziff. I der V des BLW vom 15. April 2003 (AS 2003 861).
 
