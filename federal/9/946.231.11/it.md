@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2003-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030121-it-pdf-a.pdf"
+version: "2003-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 11 febbraio 2003)
+del 29 novembre 2002 (Stato 27 maggio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -37,7 +37,8 @@ Definizioni
 Ai sensi della presente ordinanza si intende per:
 a.
 
-sistema di certificazione PK: il sistema di certificazione del processo Kimberley;
+sistema di certificazione PK: il sistema di certificazione del processo
+Kimberley;
 
 b.
 
@@ -226,53 +227,73 @@ Allegato5
 (art. 2 lett. b)
 
 Elenco dei partecipanti
+Algeria*
 Angola
-Armenia*
+Armenia
 Australia
+Belarus*
 Botswana
 Brasile
 Burkina Faso
+Camerun*
 Canada
 Cina
+Cipro*
 Comunità europea
+Congo*
 Costa d’Avorio
 Emirati arabi uniti
 Filippine
 Gabon
 Ghana
-Giappone*
+Giappone
 Guinea
+Guyana*
 India
 Israele
-Laos*
+Laos
 Lesotho
+Libano*
+Malaysia*
+Mali*
+*
 
+Malta*
 Mauritius
 Messico
 Namibia
 Norvegia
-Repubblica del Centrafrica*
+Polonia*
+Repubblica ceca*
+Repubblica del Centrafrica
 Repubblica democratica del Congo
 Repubblica di Corea
+Repubblica popolare democratica di Corea*
 Russia
 Sierra Leone
-Sri Lanka*
+Slovenia*
+Sri Lanka
 Stati Uniti d’America
 Sudafrica
 Svizzera
 Swaziland
-Thailandia*
+Tailandia
 Tanzania
-Ucraina*
-Vietnam*
+Togo*
+Tunisia*
+Turchia*
+Ucraina
+Ungheria*
+Venezuela*
+Vietnam
 Zimbabwe
 
-*
+Nuovi partecipanti dal 21 maggio 2003
 
-Nuovi partecipanti dal 21 gennaio 2003.
+Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
 5
 
-Nuovo testo giusta il n. I dell’O del DFF del 20 gen. 2003 (RU 2003 287).
-
 4
+
+Nuovo testo giusta il n. I dell’O del DFE del 20 mag. 2003 (RU 2003 1200).
