@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20030101-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et invalidité facultative
 831.111
 
 (OAF)1
-du 26 mai 1961 (Etat le 3 décembre 2002)
+du 26 mai 1961 (Etat le 20 avril 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -99,8 +99,8 @@ directement par la caisse de compensation;
 g.12 régler avec la caisse de compensation les comptes concernant les cotisations
 et les prestations en espèces.
 2 Les attributions mentionnées à l’al. 1 peuvent être confiées à un centre commun à
-plusieurs représentations suisses appelé ci-après «service AVS/AI».13
 
+plusieurs représentations suisses appelé ci-après «service AVS/AI».13
 Art. 4
 
 Remboursement des frais et rapports d’inspection
@@ -111,13 +111,13 @@ matériel) occasionnées par l’application de l’art. 3, al. 1, sont rembours
 au Département fédéral des affaires étrangères et mises à la charge de la caisse de
 compensation.14
 1bis Les frais de personnel et de matériel des services AVS/AI sont remboursés à leur
-
 montant effectif au Département fédéral des affaires étrangères par la caisse de compensation.15
 2 Les rapports d’inspection au Département fédéral des affaires étrangères fourni-
 
 ront, à l’Office fédéral des assurances sociales et à la caisse de compensation, des
 renseignements sur la gestion de l’assurance facultative par les représentations suisses.16
 2bis La caisse de compensation est chargée de procéder aux inspections auprès des
+
 services AVS/AI.17
 10
 11
@@ -136,16 +136,16 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1e
 (RO 2000 2828).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
-Introduit par le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 2685).
+Introduit par le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999 (RO 1999
+2685).
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 2685).
-Introduit par le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 2685).
+Introduit par le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999 (RO 1999
+2685).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
-Introduit par le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 2685).
+Introduit par le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er nov. 1999 (RO 1999
+2685).
 
 Assurance-vieillesse, survivants et invalidité facultative
 
@@ -157,8 +157,7 @@ Obligation de renseigner
 
 Les assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la
 caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous
-les renseignements nécessaires à l’application de l’assurance facultative; sur
-demande, ils établiront par pièces l’exactitude de leurs indications.
+les renseignements nécessaires à l’application de l’assurance facultative; sur demande, ils établiront par pièces l’exactitude de leurs indications.
 Art. 619
 
 B. Adhésion à l’assurance facultative20
@@ -166,10 +165,17 @@ Art. 721
 
 Faculté de s’assurer
 
-Peuvent s’assurer facultativement les personnes qui remplissent les conditions
+1 Peuvent
+
+s’assurer facultativement les personnes qui remplissent les conditions
 d’assurance de l’art. 2, al. 1, LAVS, y compris celles qui sont assujetties à l’AVS
 obligatoire pour une partie de leur revenu.
-Art. 822
+
+2 Les Etats membres de la Communauté européenne au sens de l’art. 2, al. 1, LAVS
+
+sont les Etats membres de la Communauté européenne auxquels s’applique l’Accord
+du 21 juin 1999 entre la Confédération suisse d’une part et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes22.23
+Art. 824
 
 Délai et modalités d’adhésion
 
@@ -180,8 +186,8 @@ sortie de l’assurance obligatoire. Passé le délai, il n’est plus possible 
 l’assurance facultative.
 2 L’adhésion prend effet dès la sortie de l’assurance obligatoire.
 
-Art. 923
-Art. 1024
+Art. 925
+Art. 1026
 
 18
 19
@@ -190,6 +196,8 @@ Art. 1024
 22
 23
 24
+25
+26
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
@@ -198,6 +206,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1e
 (RO 2000 2828).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avril 2001
 (RO 2000 2828).
+RS 0.142.112.681
+Introduit par le ch. I de l'O du 7 avril 2004 (RO 2004 2027).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avril 2001
 (RO 2000 2828).
 Abrogé par le ch. I de l’O du 29 nov. 1995 (RO 1996 686).
@@ -206,8 +216,7 @@ Abrogé par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828).
 3
 
 831.111
-
-Art. 1125
+Art. 1127
 
 Assurance-vieillesse et survivants
 
@@ -216,38 +225,43 @@ Prolongation des délais
 En cas de circonstances extraordinaires dont le requérant ne peut pas être rendu responsable, la caisse de compensation peut, sur demande, prolonger individuellement
 d’une année au plus le délai d’adhésion à l’assurance. L’octroi ou le refus de la prolongation doit être notifié dans une décision sujette à recours.
 
-C. Résiliation et exclusion de l’assurance facultative26
-Art. 1227
+C. Résiliation et exclusion de l’assurance facultative28
+Art. 1229
 
 Résiliation
 
 Les assurés peuvent résilier l’assurance pour la fin d’un trimestre.
-Art. 1328
+Art. 1330
 
 Exclusion
 
 1 Les assurés sont exclus de l’assurance facultative s’ils n’ont pas acquitté entière-
 
-ment les cotisations dues pour une année civile jusqu’au 31 décembre de l’année civile suivante. Il en va de même s’ils ne remettent pas à la représentation suisse, au
+ment les cotisations dues pour une année civile jusqu’au 31 décembre de l’année
+civile suivante. Il en va de même s’ils ne remettent pas à la représentation suisse, au
 service AVS/AI ou à la caisse de compensation jusqu’au 31 décembre de l’année
-suivante les justificatifs qui leur ont été demandés.29
+suivante les justificatifs qui leur ont été demandés.31
 2 Avant l’expiration du délai, la caisse de compensation adressera à l’assuré sous pli
+
 recommandé, une sommation le menaçant d’exclusion de l’assurance. La menace
 d’exclusion peut intervenir lors de l’envoi de la sommation selon l’art. 17, al. 2,
-2e phrase.30
+2e phrase.32
 3 L’exclusion prend effet rétroactivement au premier jour de la période de paiement
 
 pour laquelle les cotisations n’ont pas été entièrement payées ou pour laquelle les
-documents n’ont pas été remis.31
-4 Il n’y a pas exclusion de l’assurance si l’assuré est empêché de verser les cotisations en temps voulu par suite d’une force majeure ou de l’impossibilité de transférer les cotisations en Suisse.
+documents n’ont pas été remis.33
+4 Il n’y a pas exclusion de l’assurance si l’assuré est empêché de verser les cotisa-
 
-25
-26
+tions en temps voulu par suite d’une force majeure ou de l’impossibilité de transférer
+les cotisations en Suisse.
+
 27
 28
 29
 30
 31
+32
+33
 
 4
 
@@ -270,8 +284,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1e
 
 Assurance-vieillesse, survivants et invalidité facultative
 
-D. Cotisations32
-Art. 13a33
+D. Cotisations34
+Art. 13a35
 Personnes tenues de payer des cotisations
 1 Les assurés qui exercent une activité lucrative sont tenus de payer des cotisations à
 compter du 1er janvier de l’année qui suit la date à laquelle ils ont eu 17 ans; cette
@@ -292,7 +306,7 @@ b.
 
 les personnes qui travaillent dans l’entreprise de leur conjoint si elles ne touchent aucun salaire en espèces.
 
-Art. 13b34
+Art. 13b36
 
 Taux de cotisation AVS/AI
 
@@ -301,7 +315,6 @@ Taux de cotisation AVS/AI
 revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de
 824 francs par an.
 2 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
-
 entre 824 et 9800 francs par an, déterminée sur la base de leur fortune et du revenu
 acquis sous forme de rente. La cotisation se calcule comme suit:
 Fortune ou revenu annuel acquis sous forme
@@ -333,26 +346,25 @@ Fr.
 
 Moins de
 
-32
-33
 34
+35
+36
 
 500 000
 500 000
 1 750 000
 4 000 000 et plus
 
-Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2828).
-Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2828).
+Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
+2828).
+Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
+2828).
 Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le
 ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3343).
 
 5
 
 831.111
-
 Art. 14
 
 Assurance-vieillesse et survivants
@@ -369,34 +381,34 @@ revenu moyen des deux années qui précèdent la période; celles des assurés s
 activité lucrative, selon l’état de leur fortune au début de la période de cotisations et
 leur revenu acquis sous forme de rentes durant l’année précédente. Pour
 l’établissement du revenu provenant de l’activité indépendante, le capital propre
-engagé dans l’entreprise au début de la période de cotisation est déterminant.35
+engagé dans l’entreprise au début de la période de cotisation est déterminant.37
 L’intérêt du capital propre à déduire du revenu correspond à la moyenne des taux
 déterminants pour la période de calcul en vertu de l’art. 18, al. 2, du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants36.37 Le taux d’intérêt est
-arrondi au demi pour cent supérieur ou inférieur le plus rapproché. 38
+31 octobre 1947 sur l’assurance-vieillesse et survivants38.39 Le taux d’intérêt est
+arrondi au demi pour cent supérieur ou inférieur le plus rapproché. 40
 3 Si l’assuré apporte la preuve d’une modification profonde et durable des bases de
 son revenu ou des conditions de sa fortune, il y a lieu de procéder à un nouveau calcul des cotisations d’après le revenu, calculé sur une année, acquis depuis le moment
 où le changement s’est produit, ou d’après le nouvel état de fortune au moment du
-changement.39
+changement.41
 4 Le montant du revenu ou de la fortune est converti en francs suisses au cours
-valable au début de la période de cotisations définie aux al. 1 et 3.40
 
-Art. 14bis41
-Art. 14ter42
+valable au début de la période de cotisations définie aux al. 1 et 3.42
+Art. 14bis43
+Art. 14ter44
 Art. 15
 
 Echéance
 
 Les cotisations sont échues à la fin de chaque trimestre.
 
-35
-36
 37
 38
 39
 40
 41
 42
+43
+44
 
 6
 
@@ -409,8 +421,8 @@ Phrase introduite par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1e
 (RO 2000 2828).
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2168).
-Introduit par le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1878).
+Introduit par le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976 (RO 1975
+1878).
 Introduit par le ch. I de l’ACF du 3 avril 1964 (RO 1964 332). Abrogé par le ch. I de
 l’O du 18 oct. 2000 (RO 2000 2828).
 Introduit par le ch. II 3 de l’O du 5 avril 1978 (RO 1978 420). Abrogé par le ch. I de l’O
@@ -418,7 +430,7 @@ du 18 oct. 2000 (RO 2000 2828).
 
 Assurance-vieillesse, survivants et invalidité facultative
 
-Art. 1643
+Art. 1645
 
 831.111
 
@@ -428,13 +440,11 @@ Paiement des cotisations
 2 Elles sont versées en francs suisses en Suisse. Avec l’accord de la caisse de com-
 
 pensation, elles peuvent être versées à la représentation suisse à l’étranger ou au service AVS/AI dans la monnaie du pays de séjour ou, exceptionnellement, dans une
-autre monnaie.44
-3 Les cotisations sont acquittées au cours valable lors du paiement. Si elles ne peu-
-
-vent pas être transférées en Suisse, leur paiement est réputé sursis jusqu’au moment
+autre monnaie.46
+3 Les cotisations sont acquittées au cours valable lors du paiement. Si elles ne peuvent pas être transférées en Suisse, leur paiement est réputé sursis jusqu’au moment
 où le transfert est possible. Si le risque se réalise pendant le sursis, les cotisations
 non prescrites seront compensées par les arrérages de rentes.
-4 ...45
+4 ...47
 
 Art. 17
 
@@ -445,11 +455,11 @@ Sommation
 cul des cotisations recevra dans les deux mois une sommation écrite lui accordant un
 délai supplémentaire de trente jours. En cas d’inobservation de ce nouveau délai, les
 cotisations seront fixées dans une décision de taxation d’office, si l’assuré a déjà
-versé des cotisations à l’assurance facultative.46
+versé des cotisations à l’assurance facultative.48
 2 L’assuré qui ne paie pas les cotisations échues recevra dans les deux mois une
+
 sommation écrite lui accordant un délai supplémentaire de trente jours. En cas d’inobservation de ce nouveau délai, la caisse de compensation impartira un dernier
 délai à l’assuré et le rendra attentif aux conséquences du défaut de paiement.
-
 Art. 18
 
 Cours de conversion
@@ -458,12 +468,13 @@ Cours de conversion
 
 le cours de conversion valable dès le 1er janvier de chaque année.
 2 Si le cours de la monnaie varie sensiblement durant l’année, un nouveau cours de
+
 conversion sera établi pour le paiement des cotisations.
 
-43
-44
 45
 46
+47
+48
 
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1975 1878).
@@ -476,8 +487,7 @@ Nouvelle teneur selon le ch. I de l’ACF du 3 avril 1964, en vigueur depuis le
 7
 
 831.111
-
-Art. 18a47
+Art. 18a49
 
 Assurance-vieillesse et survivants
 
@@ -486,38 +496,37 @@ Contribution aux frais d’administration
 1 La contribution aux frais d’administration est égale au taux maximum fixé dans
 
 l’ordonnance du 11 octobre 1972 sur le taux maximum des contributions aux frais
-d’administration dans l’AVS48.
+d’administration dans l’AVS50.
 2 La contribution est perçue en même temps que les cotisations.
 
-E. Rentes et indemnités journalières49
+E. Rentes et indemnités journalières51
 Art. 19
 
 Calcul et fixation
 
 1 Les rentes indemnités journalières et fixées en francs suisses par la caisse de com-
 
-pensation.50
+pensation.52
 2 Les cotisations qui, au moment de la réalisation du risque assuré, sont considérées
+
 comme cotisations dont le paiement est réputé sursis selon l’art. 16, al. 3, et ne sont
 pas prescrites, seront portées en déduction des rentes dues. Les années de cotisation
-correspondantes sont prises en compte lors du calcul de la rente. Les années de cotisation à partir du 1er janvier 1983, pour lesquelles les cotisations sont restées
-impayées et tombent sous le coup de la prescription, ne sont pas prises en considération.51
-
-Art. 2052
+correspondantes sont prises en compte lors du calcul de la rente. Les années de
+cotisation à partir du 1er janvier 1983, pour lesquelles les cotisations sont restées
+impayées et tombent sous le coup de la prescription, ne sont pas prises en considération.53
+Art. 2054
 
 Paiement
 
 1 Les rentes et les indemnités journalières revenant à des ayants droit qui habitent à
 
-l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.53
+l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.55
 Sur demande, elles seront versées en francs suisses par la caisse de compensation en
 main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr, la caisse
 de compensation peut autoriser le versement sur un compte postal ou un compte en
-banque, en Suisse ou dans le pays de résidence de l’ayant droit.54 55
-1bis ...56
+banque, en Suisse ou dans le pays de résidence de l’ayant droit.56 57
+1bis ...58
 
-47
-48
 49
 50
 51
@@ -526,6 +535,8 @@ banque, en Suisse ou dans le pays de résidence de l’ayant droit.54 55
 54
 55
 56
+57
+58
 
 8
 
@@ -551,12 +562,10 @@ Assurance-vieillesse, survivants et invalidité facultative
 
 831.111
 
-2 Le montant des rentes et des indemnités journalières est converti en monnaie étran-
+2 Le montant des rentes et des indemnités journalières est converti en monnaie étrangère à un cours fixe; l’art. 18 est applicable par analogie. Si des circonstances spéciales l’exigent, la conversion a lieu au cours du jour, valable au moment du transfert.
+3 ...59
 
-gère à un cours fixe; l’art. 18 est applicable par analogie. Si des circonstances spéciales l’exigent, la conversion a lieu au cours du jour, valable au moment du transfert.
-3 ...57
-
-Art. 2158
+Art. 2160
 
 Mesures de précaution
 
@@ -566,30 +575,30 @@ vie et si leur état civil s’est modifié. A cet effet elle leur demande un ce
 2 Les certificats doivent en règle générale être attestés par les autorités compétentes
 
 du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation,
-ils seront attestés par la représentation suisse ou par le service AVS/AI.59
+ils seront attestés par la représentation suisse ou par le service AVS/AI.61
 
 F. ...
-Art. 2260
+Art. 2262
 
 G. ...
-Art. 23 et 2461
+Art. 23 et 2463
 
 H. Dispositions finales
-Art. 2562
+Art. 2564
 
 Dispositions applicables
 
-Les dispositions du règlement du 31 octobre 194763 sur l’assurance-vieillesse et survivants (RAVS) et du règlement du 17 janvier 196164 sur l’assurance-invalidité
+Les dispositions du règlement du 31 octobre 194765 sur l’assurance-vieillesse et survivants (RAVS) et du règlement du 17 janvier 196166 sur l’assurance-invalidité
 (RAI) sont applicables, à moins que la présente ordonnance n’y déroge.
 
-57
-58
 59
 60
 61
 62
 63
 64
+65
+66
 
 Abrogé par le ch. I de l’O du 29 nov. 1995 (RO 1996 686).
 Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986
@@ -606,7 +615,6 @@ RS 831.201
 9
 
 831.111
-
 Art. 26
 
 Assurance-vieillesse et survivants
@@ -615,36 +623,35 @@ Entrée en vigueur et exécution
 
 1 La présente ordonnance entre en vigueur le 1er juin 1961. Elle est également appli-
 
-cable aux demandes de prestations non liquidées au moment de son entrée en
-vigueur.
-2 L’ordonnance du 9 avril 195465 concernant l’assurance-vieillesse et survivants
+cable aux demandes de prestations non liquidées au moment de son entrée en vigueur.
+2 L’ordonnance du 9 avril 195467 concernant l’assurance-vieillesse et survivants
+
 facultative des ressortissants suisses résidant à l’étranger est abrogée.
 3 Le Département fédéral de l’intérieur est chargé de l’exécution; il peut édicter des
+
 prescriptions complémentaires.
 
-Disposition finale de la modification du 29 novembre 199566
+Disposition finale de la modification du 29 novembre 199568
 Les femmes assurées facultativement, qui ont épousé, avant l’entrée en vigueur de la
 présente modification, un ressortissant suisse assuré facultativement, restent assurées.
 
-Dispositions finales de la modification du 18 octobre 200067
+Dispositions finales de la modification du 18 octobre 200069
 1 Les ressortissants suisses qui résident dans un Etat membre de la Communauté
+
 européenne peuvent adhérer à l’assurance facultative au plus tard jusqu’au 31 mars
 2001. Passé le délai, l’adhésion n’est plus possible.
 2 Dans les Etats membres de la Communauté européenne, les ressortissants suisses
-
 ayant adhéré dans le délai fixé à l’al. 1 peuvent rester assurés au plus tard jusqu’au
 31 mars 2007; ceux d’entre eux qui auront eu 50 ans révolus avant le 1er avril 2001
 pourront rester assurés jusqu’à l’âge légal de la retraite.
 3 Les ressortissants suisses qui, avant le 31 mars 2007, déplacent leur résidence d’un
 
 Etat membre de la Communauté européenne dans un Etat non membre restent assurés facultativement au-delà de cette date.
-4 Jusqu’au 31 décembre 2001, les personnes assurées facultativement qui remplissent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple
-demande, transférées à la caisse de compensation de leur conjoint pour être assurées
-obligatoirement.
+4 Jusqu’au 31 décembre 2001, les personnes assurées facultativement qui remplissent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple demande, transférées à la caisse de compensation de leur conjoint pour être assurées obligatoirement.
 
-65
-66
 67
+68
+69
 
 10
 
