@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/26/167_163_163"
 title: "Regolamento del 22 febbraio 1910 per il registro fondiario (RRF)"
 short: "RRF"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/167_163_163/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-167_163_163-20040201-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/167_163_163/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-167_163_163-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,16 @@ per il registro fondiario
 211.432.1
 
 (RRF)1
-del 22 febbraio 1910 (Stato 27 gennaio 2004)
+del 22 febbraio 1910 (Stato 1° giugno 2004)
 
 Il Consiglio federale svizzero,
-in esecuzione degli articoli 943, 945, 949, 949a 953, 954, 956, 967, 977
-e dell’articolo 18 titolo finale del Codice civile svizzero2 (CC),3
+in esecuzione degli articoli 943, 945, 949, 949a, 953, 954, 956, 967, 977 e
+dell’articolo 18 titolo finale del Codice civile2 (CC)
+nonché dell’articolo 102 della legge del 3 ottobre 20033 sulla fusione (LFus),4
 decreta:
 
-I. Intavolazione dei fondi e allestimento del libro mastro4
-Art. 15
+I. Intavolazione dei fondi e allestimento del libro mastro5
+Art. 16
 1 Un fondo è intavolato nel registro fondiario (art. 942 CC) mediante:
 
 a.
@@ -35,11 +36,14 @@ b.
 
 apertura di un foglio nel libro mastro e
 
-c.6 compilazione della descrizione (art. 4–10a).
+c.7
+
+compilazione della descrizione (art. 4–10a).
+
 2 I fondi che non sono di proprietà privata e quelli che servono all’uso pubblico
 
 s’intavolano secondo l’articolo 944 capoverso 1 del Codice civile.
-Art. 1a7
+Art. 1a8
 1 Ogni fondo è designato nel libro mastro con il Comune e con un numero. Se per
 
 quanto concerne il registro fondiario, il Comune è suddiviso in località o in quartieri,
@@ -50,23 +54,23 @@ Svizzera.
 3 Se si tratta di un immobile, il suo numero deve concordare con quello che figura
 
 nel piano per il registro fondiario.
-4 Se un fondo è cancellato dal registro fondiario, il suo numero non può essere
-
-utilizzato per l’intavolazione di un altro fondo.
 RU 26 163 e CS 2 516
 1
 Abbreviazione introdotta dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 2
 RS 210
 3
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+RS 221.301
 4
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. 2 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
 5
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-6
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+6
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 7
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+8
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 
 1
@@ -75,32 +79,34 @@ Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1
 
 Disposizioni di complemento e d'applicazione del CC
 
+4 Se un fondo è cancellato dal registro fondiario, il suo numero non può essere
+
+utilizzato per l’intavolazione di un altro fondo.
 5 I Cantoni possono derogare alle disposizioni dei capoversi 3 e 4, se garantiscono
 
 che i fondi non possono essere confusi.
-Art. 28
+Art. 29
 1 Gli immobili e i diritti per sé stanti e permanenti limitati per superficie che devono
 
 essere intavolati nel registro fondiario sono tracciati nel piano conformemente alle
-norme per la misurazione ufficiale.9
+norme per la misurazione ufficiale.10
 2 I piani originali sono custoditi presso l’ufficio delle misurazioni catastali o presso
 
-l’ingegnere geometra; una copia si trova di regola presso l’ufficio del registro
-fondiario.
+l’ingegnere geometra; una copia si trova di regola presso l’ufficio del registro fondiario.
 3 L’ufficio del registro fondiario può riprendere mediante trasmissione informatica i
 
-dati della misurazione ufficiale relativi al piano per il registro fondiario.10
+dati della misurazione ufficiale relativi al piano per il registro fondiario.11
 4 Le modificazioni di confini degli immobili e dei diritti per sé stanti e permanenti
 
 limitati per superficie che sono intavolati nel registro fondiario devono essere
-annunciate all’ufficio del registro fondiario che le riporta nel mastro.11
-Art. 312
+annunciate all’ufficio del registro fondiario che le riporta nel mastro.12
+Art. 313
 1 Gli immobili sono intavolati d’ufficio nel registro fondiario del circondario dove si
 trovano per intero o per la maggior parte.
 2 Per immobile si intende qualunque superficie di terreno che abbia confini suffi-
 
 cientemente determinati.
-Art. 413
+Art. 414
 1 L’ufficio del registro fondiario allestisce la descrizione del fondo, sulla base dei
 
 dati e con la designazione risultanti dalla misurazione ufficiale nonché giusta i dati
@@ -115,19 +121,15 @@ indicare tale destinazione nella descrizione del fondo.
 4 L’ufficio non deve allestire la descrizione del fondo nella misura in cui mediante
 
 trasmissione informatica:
-a.
 
-8
 9
 10
 11
 12
 13
+14
 
 2
-
-riprende dalla misurazione ufficiale i dati relativi agli immobili (copertura
-del suolo, superfici, edifici e loro numeri, ecc.);
 
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
@@ -138,25 +140,29 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 199
 
 Registro fondiario
 
-b.
-
 211.432.1
+
+a.
+
+riprende dalla misurazione ufficiale i dati relativi agli immobili (copertura
+del suolo, superfici, edifici e loro numeri, ecc.);
+
+b.
 
 riprende dai sistemi d’informazione cantonali o comunali corrispondenti altri
 dati descrittivi, quali il valore fiscale.
 
-5 I dati descrittivi non hanno nessuno degli effetti del registro fondiario (art. 971–974
-CC).
+5 I dati descrittivi non hanno nessuno degli effetti del registro fondiario (art. 971–
 
-Art. 514
+974 CC).
+Art. 515
 Art. 6
-1 L’ufficiale
+1 L’ufficiale del registro che procede d’ufficio all’intavolazione di un immobile
 
-del registro che procede d’ufficio all’intavolazione di un immobile
 situato in più circondari (art. 3 cpv. 1) ne informa, mediante trasmissione di un
-estratto, gli uffici degli altri circondari.15
-
-2 L’immobile16 è allora intavolato anche negli altri circondari, dove il foglio del mastro riceve l’intitolazione: «Copia del n°..... nel circondario di ...»
+estratto, gli uffici degli altri circondari.16
+2 L’immobile17 è allora intavolato anche negli altri circondari, dove il foglio del
+mastro riceve l’intitolazione: «Copia del n°..... nel circondario di ...»
 3 Il foglio dell’intavolazione principale richiama i fogli delle intavolazioni seconda-
 
 rie, ciascuno dei quali richiama, a sua volta, l’intavolazione principale e le altre
@@ -165,7 +171,7 @@ Art. 7
 1 I diritti per sè stanti e permanenti costituiti sui fondi, come i diritti di superficie e i
 
 diritti di sorgente, possono essere, ad istanza scritta del titolare, intavolati quali
-fondi17 nel registro fondiario.
+fondi18 nel registro fondiario.
 2 L’intavolaziane d’un tal diritto può avvenire solo quando:
 
 1.
@@ -179,18 +185,11 @@ una determinata persona;
 
 sia costituito per trent’anni almeno o per un tempo indeterminato.
 
-3 Per
+3 Per ciò che riguarda i diritti per sè stanti e permanenti costituiti quali servitù
 
-ciò che riguarda i diritti per sè stanti e permanenti costituiti quali servitù
 simultaneamente su più fondi situati in diversi circondari, la competente autorità di
 vigilanza decide in quale circondario debbano essere intavolati come fondi.
-Art. 8
 
-1 Le concessioni di diritti sopra acque pubbliche, in quanto corrispondano all’arti-
-
-colo 59 della legge federale del 22 dicembre 191618 sull’utilizzazione delle forze
-
-14
 15
 16
 17
@@ -200,7 +199,6 @@ Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuova denominazione giusta il n. I dell’O del 18 nov. 1987 (RU 1987 1600). Di tale modificazione è tenuto conto in tutto il presente testo.
 Nuova denominazione giusta il n. I dell’O del 18 nov. 1987 (RU 1987 1600). Di tale modificazione è tenuto conto in tutto il presente testo.
-RS 721.80. Ora: LF sull’utilizzazione delle forze idriche.
 
 3
 
@@ -208,25 +206,28 @@ RS 721.80. Ora: LF sull’utilizzazione delle forze idriche.
 
 Disposizioni di complemento e d'applicazione del CC
 
-idrauliche, sono, ad istanza scritta dell’avente diritto, intavolate come fondi nel
-circondario in cui si trova la parte del corso d’acqua che si vuole utilizzare.19
+Art. 8
+1 Le concessioni di diritti sopra acque pubbliche, in quanto corrispondano all’articolo 59 della legge federale del 22 dicembre 191619 sull’utilizzazione delle forze
+idrauliche, sono, ad istanza scritta dell’avente diritto, intavolate come fondi nel circondario in cui si trova la parte del corso d’acqua che si vuole utilizzare.20
 2 Se questa parte del corso d’acqua si trova in diversi circondari, la competente
 
 autorità di vigilanza decide in quale circondario debba farsi l’intavolazione.
 3 Se la detta parte del corso d’acqua è intavolata essa medesima nel registro fondia-
 
 rio, bisognerà far richiamo a questa intavolazione.
-4 Inoltre, ove esistano catasti di diritti d’acqua, si dovrà provvedere a che questi
+4 Inoltre, ove esistano catasti di diritti d’acqua, si dovrà provvedere a che questi con-
 
-concordino col registro fondiario.
+cordino col registro fondiario.
 Art. 9
 1 L’intavolazione del registro fondiario dei diritti per sè stanti e permanenti si ese-
 
 guisce aprendo loro un foglio nel mastro e compilando la descrizione dei medesimi.
-2 Il numero della descrizione e del foglio (foglio singolo o collettivo) riceve un’ag-
+2 Il
 
-giunta indicante la natura del diritto, come: «diritto di superficie sul n° ....., diritto di
-sorgente sul n° ....., concessione idraulica....., ecc.».
+numero della descrizione e del foglio (foglio singolo o collettivo) riceve
+un’aggiunta indicante la natura del diritto, come: «diritto di superficie sul n° ...,
+diritto di sorgente sul n° ..., concessione idraulica ..., ecc.».
+
 3 Se un diritto per sè stante o permanente è iscritto in pari tempo quale servitù gra-
 
 vante un immobile, la descrizione ed il foglio dell’immobile gravato richiameranno
@@ -241,24 +242,23 @@ circondario in cui si trovano, alle stesse condizioni delle concessioni idraulic
 conformità dell’articolo 9.
 2 Ove una miniera giaccia in più circondari, si applica per analogia l’articolo 6.
 
-Art. 10a20
+Art. 10a21
 1 Per le quote di comproprietà d’un fondo sono aperti, qualora sia opportuno per la
 
 chiarezza e precisione dell’iscrizione, dei fogli speciali con l’aggiunta «Quota di
-comproprietà sul n° . . .» e la descrizione della quota.
+comproprietà sul n° ...» e la descrizione della quota.
 2 Per le quote di comproprietà costituite in proprietà per piani sono aperti in ogni
-caso, dei fogli speciali con l’aggiunta «Proprietà per piani sul n° . . .», la descrizione
-del piano e il riferimento all’atto costitutivo o al piano di ripartizione.
-3 Il foglio dell’immobile o del diritto per sè stante e permanente richiamerà il foglio
-della comproprietà o della proprietà per piani, e viceversa.
-4 I Cantoni possono prevedere, nelle disposizioni che daranno in conformità dell’ar-
 
-ticolo 20quater del titolo finale del Codice civile che, nel caso d’iscrizione di proprietà
+caso, dei fogli speciali con l’aggiunta «Proprietà per piani sul n° ...», la descrizione
+del piano e il riferimento all’atto costitutivo o al piano di ripartizione.
+
 19
 20
+21
 
 4
 
+RS 721.80. Ora: LF sull’utilizzazione delle forze idriche.
 Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
 Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
 
@@ -266,22 +266,31 @@ Registro fondiario
 
 211.432.1
 
-per piani del vecchio diritto secondo l’articolo 20bis del titolo finale del detto Codice,
-non siano aperti dei fogli speciali per la proprietà per piani, oppure soltanto a determinate condizioni.
+3 Il foglio dell’immobile o del diritto per sè stante e permanente richiamerà il foglio
 
-II. Richiesta, iscrizione nel libro giornale21
-Art. 1122
+della comproprietà o della proprietà per piani, e viceversa.
+4I
+
+Cantoni possono prevedere, nelle disposizioni che daranno in conformità
+dell’articolo 20quater del titolo finale del Codice civile che, nel caso d’iscrizione di
+proprietà per piani del vecchio diritto secondo l’articolo 20bis del titolo finale del
+detto Codice, non siano aperti dei fogli speciali per la proprietà per piani, oppure
+soltanto a determinate condizioni.
+
+II. Richiesta, iscrizione nel libro giornale22
+Art. 1123
 L’ufficiale del registro fondiario può fare iscrizioni nel registro fondiario soltanto su
 richiesta. Sono salvi i casi in cui il Codice civile e il presente regolamento prevedano
 la procedura d’ufficio (rettificazioni, radiazioni, allestimento di fogli sostitutivi).
 Art. 12
 1 Le richieste non devono essere subordinate a riserva o condizione alcuna.
-2 Ogni singola iscrizione da eseguire deve figurare separatamente nella richiesta.23
+2 Ogni singola iscrizione da eseguire deve figurare separatamente nella richiesta.24
 3 Se sono inoltrate contemporaneamente più richieste in vicendevole dipendenza,
-dev’esserne indicato l’ordine di trattazione.24
+
+dev’esserne indicato l’ordine di trattazione.25
 4 La richiesta può stabilire che una delle iscrizioni non deve essere eseguita senza
 
-un’altra determinata.25
+un’altra determinata.26
 Art. 13
 1 Ogni richiesta d’iscrizione dev’essere fatta per iscritto.
 2 La condizione della forma scritta può essere adempita coll’apposizione della firma
@@ -289,17 +298,14 @@ Art. 13
 del richiedente ad un formulario stampato, presso il competente ufficio del registro.
 3 Le richieste comunicate per telefono o elettronicamente non valgono come richie-
 
-ste scritte.26
+ste scritte.27
 4 In casi urgenti, le autorità e i tribunali possono richiedere per telefono o elettroni-
 
 camente l’annotazione di una restrizione della facoltà di disporre e di un’iscrizione
 provvisoria (art. 960 cpv. 1 n. 1 e 2, art. 961 cpv. 1 n. 1 CC) nonché la menzione di
 un blocco del registro fondiario (art. 80 cpv. 6) e delle misure previste dall’articolo
 80 capoverso 9. La richiesta scritta dev’essere presentata senza indugio. La richiesta
-è iscritta nel giornale con la data e il momento della comunicazione telefonica o
-elettronica.27
 
-21
 22
 23
 24
@@ -313,8 +319,6 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 199
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Introdotto dal n. I dell’O del 23 nov. 1994 (RU 1995 14). Nuovo testo giusta il n. I dell’O
-del 2 dic. 1996 (RU 1996 3106).
 
 5
 
@@ -322,11 +326,13 @@ del 2 dic. 1996 (RU 1996 3106).
 
 Disposizioni di complemento e d'applicazione del CC
 
-Art. 13a28
+è iscritta nel giornale con la data e il momento della comunicazione telefonica o
+elettronica.28
+Art. 13a29
 1 I documenti giustificativi devono contenere i seguenti dati sulla persona del dispo-
 
 nente e su quella dell’acquirente:
-a.29 per le persone fisiche: cognome e almeno un nome in tutte lettere, data di
+a.30 per le persone fisiche: cognome e almeno un nome in tutte lettere, data di
 nascita, domicilio, attinenza o nazionalità nonché l’indicazione se la persona
 è coniugata o meno;
 b.
@@ -347,16 +353,14 @@ per ciascun membro.
 tare se per l’alienazione, l’acquisto o l’aggravio del fondo sia necessaria l’autorizzazione di un’autorità o il consenso di un terzo. I documenti giustificativi possono
 dimostrare che l’atto di cui si chiede l’iscrizione non ha bisogno d’autorizzazione o
 di consenso.
-3 In
-
-caso d’acquisto di una proprietà collettiva, occorre indicare i dati necessari
+3 In caso d’acquisto di una proprietà collettiva, occorre indicare i dati necessari
 all’iscrizione dei rapporti collettivi di proprietà conformemente all’articolo 33.
+
 Art. 14
+1 Non appena giunte, le richieste devono essere iscritte nel giornale, come pure,
 
-1 Non appena giunte, le richieste devono essere iscritte nel giornale, come pure, dopo
-
-l’apertura, i procedimenti avviati d’ufficio. Dell’iscrizione nel giornale dev’essere
-dato atto su domanda. Essa contiene:
+dopo l’apertura, i procedimenti avviati d’ufficio. Dell’iscrizione nel giornale
+dev’essere dato atto su domanda. Essa contiene:
 a.
 
 un numero d’ordine progressivo la cui serie ricomincia ad ogni anno civile;
@@ -371,23 +375,21 @@ nome e domicilio del richiedente;
 
 d.
 
-le iscrizioni da fare con termini chiave e l’identificazione dei fondi interessati; in caso di pluralità d’iscrizioni o di fondi, basta il rinvio alla richiesta.30
+le iscrizioni da fare con termini chiave e l’identificazione dei fondi interessati; in caso di pluralità d’iscrizioni o di fondi, basta il rinvio alla richiesta.31
 
 2 L’iscrizione e la modificazione di dati descrittivi (art. 4) e di indirizzi (art. 108)
-
-può figurare nel giornale.31
-3 Qualora a termini del diritto cantonale, l’ufficiale del registro fondiario conferisca
-
-carattere autentico all’atto, mediante la sua iscrizione nel protocollo degli atti pubblici, quest’iscrizione - quando non disponga esplicitamente il contrario - varrà in
-pari tempo come richiesta d’iscrizione.
+può figurare nel giornale.32
 
 28
 29
 30
 31
+32
 
 6
 
+Introdotto dal n. I dell’O del 23 nov. 1994 (RU 1995 14). Nuovo testo giusta il n. I dell’O
+del 2 dic. 1996 (RU 1996 3106).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
@@ -397,13 +399,17 @@ Registro fondiario
 
 211.432.1
 
+3 Qualora a termini del diritto cantonale, l’ufficiale del registro fondiario conferisca
+
+carattere autentico all’atto, mediante la sua iscrizione nel protocollo degli atti pubblici, quest’iscrizione – quando non disponga esplicitamente il contrario – varrà in
+pari tempo come richiesta d’iscrizione.
 4 Se un procedimento avviato d’ufficio non può essere esplicitamente motivato nel
 
-giornale con un termine chiave, occorre stendere un documento giustificativo.32
+giornale con un termine chiave, occorre stendere un documento giustificativo.33
 5 La richiesta o il documento giustificativo giusta il capoverso 4 dev’essere fornito
 
-del numero d’ordine dell’iscrizione nel giornale (indicazione d’entrata).33
-Art. 14a34
+del numero d’ordine dell’iscrizione nel giornale (indicazione d’entrata).34
+Art. 14a35
 1 L’ufficio del registro fondiario tiene un giornale per tutto il circondario del registro
 
 fondiario.
@@ -413,40 +419,31 @@ fondiario.
 
 fogli sono conservati conformemente all’articolo 110.
 Art. 15
-1 Presentata
+1 Presentata la richiesta, l’ufficiale del registro fondiario deve verificare se essa
 
-la richiesta, l’ufficiale del registro fondiario deve verificare se essa
 emana realmente dalla persona legittimata a presentarla, secondo le disposizioni
 legali sul registro fondiario (art. 963 CC).
+2 Se la richiesta emana dal proprietario iscritto, l’ufficiale deve accertarsi dell’identità del richiedente con quest’ultimo.
+3 Se la richiesta emana dall’acquirente (art. 656 cpv. 2, 665 cpv. 2 e 3, 836, 963
 
-2 Se la richiesta emana dal proprietario iscritto, l’ufficiale deve accertarsi dell’iden-
-
-tità del richiedente con quest’ultimo.
-3 Se la richiesta emana dall’acquirente (art. 656 cpv. 2, 665 cpv. 2 e 3, 836, 963 cpv.
-
-2 CC, art. 34 cpv. 3 della LF del 4 ott. 199135 sul diritto fondiario rurale, LDFR),
-l’ufficiale deve accertarsi dell’identità tra richiedente e acquirente.36
-4 ...37
+cpv. 2 CC, art. 34 cpv. 3 della LF del 4 ott. 199136 sul diritto fondiario rurale,
+LDFR), l’ufficiale deve accertarsi dell’identità tra richiedente e acquirente.37
+4 ...38
 
 Art. 16
 1 Quando la richiesta sia fatta per conto di una società o d’una persona giuridica
 
 oppure da un rappresentante della persona legittimata, il richiedente deve provare
-che ha veste per fare tale atto, o per rappresentare la persona legittimata, ossia
-produrre una procura.
-2 L’acquirente può essere legittimato a richiedere l’iscrizione nel contratto medesimo
-steso in forma autentica.
-3 Nei casi in cui il documento giustificativo richiesto per l’iscrizione debba essere
+che ha veste per fare tale atto, o per rappresentare la persona legittimata, ossia produrre una procura.
+2 L’acquirente può essere legittimato a richiedere l’iscrizione nel contratto medesi-
 
-steso in forma autentica (art. 18 e 23), il diritto cantonale può autorizzare le persone
-a cui è commessa la celebrazione degli atti pubblici ad eseguire le relative richieste.
-
-32
+mo steso in forma autentica.
 33
 34
 35
 36
 37
+38
 
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
@@ -461,56 +458,50 @@ Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
 
 Disposizioni di complemento e d'applicazione del CC
 
+3 Nei casi in cui il documento giustificativo richiesto per l’iscrizione debba essere
+steso in forma autentica (art. 18 e 23), il diritto cantonale può autorizzare le persone
+a cui è commessa la celebrazione degli atti pubblici ad eseguire le relative richieste.
 4 Il legatario può richiedere l’iscrizione, se vi è autorizzato da una dichiarazione
 
 scritta del proprietario gravato.
-Art. 1738
-Ove l’iscrizione sia richiesta da un’autorità (giudiziaria, delle esecuzioni o dei
-fallimenti) o da un funzionario (ufficiale del registro fondiario o persona a cui è
-commessa la celebrazione degli atti pubblici), l’ufficiale deve verificare se il richiedente sia competente per fare una tale richiesta.
-Art. 1839
-1 Se
+Art. 1739
+Ove l’iscrizione sia richiesta da un’autorità (giudiziaria, delle esecuzioni o dei fallimenti) o da un funzionario (ufficiale del registro fondiario o persona a cui è commessa la celebrazione degli atti pubblici), l’ufficiale deve verificare se il richiedente
+sia competente per fare una tale richiesta.
+Art. 1840
+1 Se l’iscrizione nel registro fondiario è costitutiva ai fini dell’acquisto della proprietà (art. 656 cpv. 1 CC), i documenti giustificativi da produrre per il trasferimento
+della proprietà sono:
 
-l’iscrizione nel registro fondiario è costitutiva ai fini dell’acquisto della
-proprietà (art. 656 cpv. 1 CC), i documenti giustificativi da produrre per il trasferimento della proprietà sono:
-a.40 in caso di contratto di diritto privato: un atto pubblico o un contratto nella
+a.41 in caso di contratto di diritto privato: un atto pubblico o un contratto nella
 forma prevista dal diritto federale;
 b.
 
 in caso di divisione d’eredità: una dichiarazione scritta attestante l’unanime
 consenso dei coeredi oppure un atto di divisione steso in forma scritta;
 
-c.41 in caso di legato: una copia autenticata della disposizione a causa di morte,
+c.42 in caso di legato: una copia autenticata della disposizione a causa di morte,
 una dichiarazione attestante l’accettazione del legatario e una dichiarazione
 attestante il consenso degli eredi o l’atto di disposizione dell’esecutore testamentario;
 d.
 
 in caso d’esercizio di un diritto di prelazione: il contratto tra il venditore e il
 compratore, la dichiarazione con cui il titolare del diritto di prelazione esercita il proprio diritto e la dichiarazione attestante il consenso del proprietario; in caso di diritto di prelazione contrattuale, inoltre il patto di prelazione
-(art. 216 cpv. 2 e 3 CO42).
+(art. 216 cpv. 2 e 3 CO43).
 
-e.43 in caso di trattato internazionale o di contratto di diritto amministrativo tra
+e.44 in caso di trattato internazionale o di contratto di diritto amministrativo tra
 enti indipendenti di diritto pubblico sul trasferimento di fondi del patrimonio
 amministrativo: una copia autenticata del trattato o del contratto;
-f.44 in caso di decisione di un’autorità amministrativa: una decisione passata in
+f.45 in caso di decisione di un’autorità amministrativa: una decisione passata in
 giudicato.
-2 In caso di acquisto extra-tabulare della proprietà (art. 656 cpv. 2 CC), i documenti
 
-giustificativi da produrre per il trasferimento di proprietà sono:
-a.
-
-38
 39
 40
 41
 42
 43
 44
+45
 
 8
-
-in caso di successione: il certificato attestante che gli eredi legali e gli eredi
-istituiti sono i soli eredi del defunto;
 
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
@@ -523,6 +514,14 @@ Introdotta dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 Registro fondiario
 
 211.432.1
+
+2 In caso di acquisto extra-tabulare della proprietà (art. 656 cpv. 2 CC), i documenti
+
+giustificativi da produrre per il trasferimento di proprietà sono:
+a.
+
+in caso di successione: il certificato attestante che gli eredi legali e gli eredi
+istituiti sono i soli eredi del defunto;
 
 b.
 
@@ -542,47 +541,53 @@ giudicato e l’autorizzazione a iscrivere la proprietà;
 
 e.
 
-in tutti gli altri casi: i documenti nella forma prescritta dalla legge
-concernente il negozio giuridico oppure la decisione amministrativa o la
-decisione giudiziaria passata in giudicato.
+in tutti gli altri casi: i documenti nella forma prescritta dalla legge concernente il negozio giuridico oppure la decisione amministrativa o la decisione giudiziaria passata in giudicato.
 
 3 I documenti giustificativi da produrre possono limitarsi alle indicazioni necessarie
 
-al trasferimento della proprietà.45
-Art. 19
-1 Le
+al trasferimento della proprietà.46
+Art. 18a47
+1 Se l’acquisto della proprietà è riconducibile a una fattispecie ai sensi della LFus, i
 
-disposizioni dell’articolo 18 si applicano per analogia a quanto riguarda i
-documenti giustificativi da produrre per l’iscrizione di un usufrutto, di un diritto
-d’abitazione, di un diritto di superficie per sè stante e permanente, di un onere fondiario o d’un pegno immobiliare.46
+documenti giustificativi da produrre per il trapasso di proprietà sono:
 
-2 Per i contratti che hanno per oggetto la costituzione di servitù prediali e d’altre, non
-menzionate nel capoverso 1, basterà che siano stesi in forma scritta, salvo che la
-servitù sopprima o modifichi una restrizione legale della proprietà, nel qual caso il
-contratto dovrà essere celebrato per atto pubblico.
-
-Art. 20
-1 Il documento giustificativo da produrre per l’iscrizione di una servitù stabilita sul
-proprio fondo, o di una cartella ipotecaria o di rendita fondiaria al portatore o intestata al proprietario stesso, consiste nella richiesta del proprietario presentata in
-iscritto.
-2 ...47
-
-Art. 21
-1 Il documento giustificativo da produrre per l’iscrizione d’un diritto di pegno, in
-
-casi di miglioramenti del suolo eseguiti col concorso o sotto la vigilanza di autorità
-pubbliche, consiste in un certificato della competente autorità che accerti l’importo
-della quota di spese spettante al fondo.
-2 Ove il miglioramento del suolo sia stato eseguito senza sussidio dello Stato, detto
-
-certificato può essere rilasciato dalla commissione incaricata dell’esecuzione
-45
 46
 47
 
+a.
+
+in caso di fusione, se il soggetto giuridico assuntore è iscritto nel registro di
+commercio: un estratto autenticato del registro di commercio del soggetto
+giuridico assuntore;
+
+b.
+
+in caso di fusione di associazioni o fondazioni, se il soggetto giuridico trasferente o quello assuntore non è iscritto nel registro di commercio: un atto
+pubblico attestante il trapasso di proprietà dei fondi al soggetto giuridico
+assuntore e un estratto autenticato del registro di commercio del soggetto
+giuridico iscritto;
+
+c.
+
+in caso di divisione: un estratto autenticato del registro di commercio del
+soggetto giuridico che assume i fondi e un estratto autenticato dell’inventario
+contenuto nel contratto di scissione o nel progetto di scissione e riguardante
+l’attribuzione dei fondi;
+
+d.
+
+in caso di separazione: un estratto autenticato del registro di commercio del
+soggetto giuridico che assume i fondi e un atto pubblico attestante il trapasso
+di proprietà dei fondi al soggetto giuridico assuntore;
+
+e.
+
+in caso di trasferimento di patrimonio a un soggetto giuridico iscritto nel
+registro di commercio: un estratto autenticato del registro di commercio del
+soggetto giuridico che assume i fondi e un estratto autenticato della parte del
 Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
-Abrogato dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Introdotto dal n. 2 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
 
 9
 
@@ -590,6 +595,65 @@ Abrogato dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 
 Disposizioni di complemento e d'applicazione del CC
 
+contratto di trasferimento stesa in forma autentica e attinente ai fondi trasferiti;
+f.
+
+in caso di trasferimento di patrimonio a un soggetto giuridico non iscritto nel
+registro di commercio: un estratto autenticato del registro di commercio del
+soggetto giuridico che trasferisce i fondi e un estratto autenticato della parte
+del contratto di trasferimento stesa in forma autentica e attinente ai fondi trasferiti.
+
+2 In caso di trasformazioni ai sensi della legge sulla fusione, i documenti giustifi-
+
+cativi da produrre per il cambiamento di forma giuridica consistono in un estratto
+autenticato del registro di commercio del soggetto giuridico trasformato.
+3 In caso di fusione di istituti di diritto pubblico con soggetti giuridici di diritto
+
+privato, di trasformazione di tali istituti in soggetti giuridici di diritto privato o di
+trasferimento di patrimonio con la partecipazione di un istituto di diritto pubblico, i
+documenti giustificativi da produrre consistono in un estratto autenticato del registro
+di commercio del soggetto giuridico assuntore o trasformato e in un estratto autenticato della parte dell’inventario contenente i fondi.
+Art. 19
+1 Le
+
+disposizioni dell’articolo 18 si applicano per analogia a quanto riguarda i
+documenti giustificativi da produrre per l’iscrizione di un usufrutto, di un diritto
+d’abitazione, di un diritto di superficie per sè stante e permanente, di un onere fondiario o d’un pegno immobiliare.48
+
+2 Per i contratti che hanno per oggetto la costituzione di servitù prediali e d’altre,
+
+non menzionate nel capoverso 1, basterà che siano stesi in forma scritta, salvo che la
+servitù sopprima o modifichi una restrizione legale della proprietà, nel qual caso il
+contratto dovrà essere celebrato per atto pubblico.
+Art. 20
+1 Il documento giustificativo da produrre per l’iscrizione di una servitù stabilita sul
+
+proprio fondo, o di una cartella ipotecaria o di rendita fondiaria al portatore o intestata al proprietario stesso, consiste nella richiesta del proprietario presentata in
+iscritto.
+2 ...49
+
+Art. 21
+1 Il documento giustificativo da produrre per l’iscrizione d’un diritto di pegno, in
+
+casi di miglioramenti del suolo eseguiti col concorso o sotto la vigilanza di autorità
+pubbliche, consiste in un certificato della competente autorità che accerti l’importo
+della quota di spese spettante al fondo.
+
+48
+49
+
+10
+
+Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
+Abrogato dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+
+Registro fondiario
+
+211.432.1
+
+2 Ove il miglioramento del suolo sia stato eseguito senza sussidio dello Stato, detto
+
+certificato può essere rilasciato dalla commissione incaricata dell’esecuzione
 dell’impresa, oppure dalla direzione di questa; diversamente, occorrerà il consenso
 unanime di tutti i titolari di diritti reali sul fondo od un ordine del giudice.
 Art. 22
@@ -605,7 +669,7 @@ se il proprietario presta garanzie sufficienti.
 4 Ove il creditore ed il debitore non siano d’accordo circa l’importo del credito da
 
 garantirsi con pegno o circa le garanzie da prestare, si potrà fare un’iscrizione provvisoria, in conformità dell’articolo 961 capoverso 1 numero 1 del Codice civile.
-Art. 22a48
+Art. 22a50
 1 Le disposizioni dell’articolo 22 concernenti l’iscrizione dell’ipoteca a favore degli
 
 operai o imprenditori si applicano all’iscrizione dell’ipoteca legale a garanzia
@@ -626,20 +690,20 @@ Art. 24
 1 Quando una richiesta non soddisfi alle condizioni legali, l’ufficiale del registro, se
 
 non può procedere a un’iscrizione provvisoria secondo l’articolo 966 capoverso 2
-del Codice civile, la respinge.49
-1bis La richiesta è segnatamente respinta se:
-
-48
-49
-
-10
+del Codice civile, la respinge.51
+50
+51
 
 Introdotto dal n. I del DCF del 29 giu. 1965 (RU 1965 465).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 
-Registro fondiario
+11
 
 211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+1bis La richiesta è segnatamente respinta se:
 
 a.
 
@@ -653,28 +717,25 @@ allo stesso fine è necessaria l’autorizzazione di un’autorità e quest’au
 c.
 
 la richiesta scritta prevista dall’articolo 13 capoverso 4 non giunge all’ufficio
-entro il termine usuale di distribuzione della corrispondenza.50
+entro il termine usuale di distribuzione della corrispondenza.52
 
-2 I motivi del rigetto sono comunicati per scritto al richiedente e a tutte le altre
-
-persone toccate dalla decisione, con l’indicazione del termine di ricorso (art. 103).
-La decisione di rigetto è richiamata nel giornale.51
+2 I motivi del rigetto sono comunicati per scritto al richiedente e a tutte le altre persone toccate dalla decisione, con l’indicazione del termine di ricorso (art. 103). La
+decisione di rigetto è richiamata nel giornale.53
 3 Il rigetto della richiesta diventa definitivo dopo che sia scaduto, senza essere stato
 
 utilizzato, il termine per il ricorso.
 4 Se la decisione di rigetto è impugnata, l’ufficiale del registro ne fa menzione nel
 
-mastro. Cancella d’ufficio la menzione appena il ricorso sia stato oggetto di decisione passata in giudicato.52
-Art. 24a53
-1 Ove
+mastro. Cancella d’ufficio la menzione appena il ricorso sia stato oggetto di decisione passata in giudicato.54
+Art. 24a55
+1 Ove una legge federale preveda che l’ufficiale del registro fondiario non può pro-
 
-una legge federale preveda che l’ufficiale del registro fondiario non può
-procedere a un’iscrizione nel mastro fintanto che un’altra autorità non abbia deciso
-se il negozio oggetto della richiesta abbisogni d’autorizzazione, l’ufficiale del
-registro iscrive la richiesta nel giornale e impartisce al richiedente il termine previsto
-dalla legge applicabile per avviare la procedura d’autorizzazione.
-
+cedere a un’iscrizione nel mastro fintanto che un’altra autorità non abbia deciso se il
+negozio oggetto della richiesta abbisogni d’autorizzazione, l’ufficiale del registro
+iscrive la richiesta nel giornale e impartisce al richiedente il termine previsto dalla
+legge applicabile per avviare la procedura d’autorizzazione.
 2 Se la procedura d’autorizzazione è avviata entro il termine prescritto, l’ufficiale ne
+
 fa menzione nel mastro.
 3 Se la procedura d’autorizzazione non è avviata tempestivamente o se l’autorizza-
 
@@ -683,6 +744,22 @@ zione è negata, l’ufficiale respinge la richiesta.
 
 relativa richiesta è stata respinta con decisione passata in giudicato.
 
+52
+53
+54
+55
+
+12
+
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Introdotto dal n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Introdotto dal n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+
+Registro fondiario
+
+211.432.1
+
 III. Iscrizioni
 Art. 25
 1 Le iscrizioni nel mastro devono essere scritte accuratamente, senza raschiature,
@@ -690,37 +767,18 @@ Art. 25
 correzioni o parole sovrascritte ad altre.
 2 Esse vengono fatte nell’ordine in cui le richieste sono state presentate o nell’ordine
 
-in cui si sono firmati gli atti o le dichiarazioni davanti all’ufficiale del registro fondiario.54
-50
-51
-52
-53
-54
-
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Introdotto dal n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Introdotto dal n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-
-11
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
+in cui si sono firmati gli atti o le dichiarazioni davanti all’ufficiale del registro fondiario.56
 3 L’ufficiale del registro fondiario può iscrivere nel libro mastro soltanto quanto
 
-risulta dai documenti giustificativi (verifica).55
+risulta dai documenti giustificativi (verifica).57
 4 L’iscrizione che ha gli effetti del registro fondiario previsti dagli articoli 971–974
 
-del Codice civile è quella che figura sul foglio del mastro del fondo gravato.56
+del Codice civile è quella che figura sul foglio del mastro del fondo gravato.58
 5 L’ufficiale del registro fondiario attesta l’iscrizione sugli atti destinati alle parti, su
 
-loro domanda; egli può anche rilasciare a questo scopo un estratto completo o
-parziale del mastro in merito al nuovo stato.57
-Art. 2658
-1 ...59
+loro domanda; egli può anche rilasciare a questo scopo un estratto completo o parziale del mastro in merito al nuovo stato.59
+Art. 2660
+1 ...61
 2 Ricevuta la richiesta, l’ufficiale del registro deve procedere il più presto possibile
 
 all’iscrizione nel mastro.
@@ -729,55 +787,58 @@ all’iscrizione nel mastro.
 giornale, sul corrispondente foglio del mastro si può indicare a matita il numero
 d’ordine della richiesta.
 4 Le iscrizioni nel libro mastro si fanno con la data delle iscrizioni corrispondenti nel
+giornale.62
 
-giornale.60
 Art. 27
-1 Quando più iscrizioni richieste lo stesso giorno debbano essere fatte sopra un me-
+1 Quando più iscrizioni richieste lo stesso giorno debbano essere fatte sopra un
 
-desimo foglio del mastro e ricevere un grado diverso secondo la volontà delle parti,
-o secondo l’ordine in cui sono iscritte nel giornale, ossia nel protocollo degli atti
-pubblici, questa diversità di grado dev’essere indicata nel mastro in modo appropriato alle circostanze (per es. colla menzione del momento preciso in cui la richiesta
+medesimo foglio del mastro e ricevere un grado diverso secondo la volontà delle
+parti, o secondo l’ordine in cui sono iscritte nel giornale, ossia nel protocollo degli
+atti pubblici, questa diversità di grado dev’essere indicata nel mastro in modo appropriato alle circostanze (per es. colla menzione del momento preciso in cui la richiesta
 fu presentata, oppure coll’accenno ad ogni iscrizione del grado che le spetta).
 2 Salve rimangono le disposizioni speciali sul posto del pegno in tema di pegni
 
 immobiliari.
-3 Se il rango di un’iscrizione non risulta dalla data di tale iscrizione, il foglio del
-
-mastro deve farne esplicitamente stato.61
-Art. 28
-1 Tutti i documenti giustificativi, sulla base dei quali si fanno le iscrizioni nel mastro,
-
-devono essere inoltrati, per quanto possibile, in uno stesso formato, essere muniti del
-numero d’ordine e di quello del foglio del mastro e venir classificati e conservati nel
-fascicolo speciale creato all’uopo per ogni singolo foglio del mastro.
-55
 56
 57
 58
 59
 60
 61
+62
 
-12
-
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 
-Registro fondiario
+13
 
 211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+3 Se il rango di un’iscrizione non risulta dalla data di tale iscrizione, il foglio del
+
+mastro deve farne esplicitamente stato.63
+Art. 28
+1 Tutti
+
+i documenti giustificativi, sulla base dei quali si fanno le iscrizioni nel
+mastro, devono essere inoltrati, per quanto possibile, in uno stesso formato, essere
+muniti del numero d’ordine e di quello del foglio del mastro e venir classificati e
+conservati nel fascicolo speciale creato all’uopo per ogni singolo foglio del mastro.
 
 2 I numeri d’ordine dei documenti giustificativi vengono fissati secondo una pro-
 
 gressiva numerazione speciale per ogni foglio del mastro.
-3 Ove un documento serva di base a più iscrizioni su diversi fogli del mastro, l’uf-
+3 Ove un documento serva di base a più iscrizioni su diversi fogli del mastro,
 
-ficiale deve richiamare il documento stesso nei fascicoli in cui non può essere conservato e considerare questo richiamo come un documento giustificativo.
+l’ufficiale deve richiamare il documento stesso nei fascicoli in cui non può essere
+conservato e considerare questo richiamo come un documento giustificativo.
 Art. 29
 1 I Cantoni possono prescrivere che i documenti giustificativi, anziché nei fascicoli
 
@@ -785,16 +846,22 @@ separati previsti dall’articolo 28 per ogni singolo foglio del mastro, siano c
 e conservati in ordine cronologico.
 2 In questo caso i documenti giustificativi devono essere numerati progressivamente
 
-o conformemente ai numeri d’ordine del giornale.62
+o conformemente ai numeri d’ordine del giornale.64
 Art. 30
 Nei Cantoni in cui l’ufficiale del registro è incaricato della celebrazione degli atti
 pubblici, i documenti giustificativi possono essere sostituiti dal protocollo di questi
 atti.
-Art. 3163
-1 La
+Art. 3165
+1 La proprietà è iscritta nella rubrica corrispondente del mastro. L’iscrizione com-
 
-proprietà è iscritta nella rubrica corrispondente del mastro. L’iscrizione
-comprende:
+prende:
+
+63
+64
+65
+
+14
+
 a.
 
 la designazione del proprietario;
@@ -816,12 +883,16 @@ e.
 la designazione dei comproprietari con una cifra o una lettera, nel caso per le
 parti di comproprietà non sia stato aperto nessun foglio speciale.
 
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+Registro fondiario
+
+211.432.1
+
 2 Per la designazione del proprietario e di una persona titolare di altri diritti sul fondo
-
 (art. 958–961 CC) occorre indicare:
-
-62
-63
 
 a.
 
@@ -830,43 +901,34 @@ data di nascita;
 
 b.
 
-per le persone giuridiche e le società in nome collettivo e in accomandita: ragione sociale o nome, sede, forma giuridica ove questa non risulti dalla ragione sociale o dal nome;
+per le persone giuridiche e le società in nome collettivo e in accomandita:
+ragione sociale o nome, sede, forma giuridica ove questa non risulti dalla
+ragione sociale o dal nome;
 
 c.
 
 per le società semplici e per le comunità i cui membri sono vincolati tra loro
-per legge o contratto e sono proprietari in comune: i dati menzionati alle
-lettere a o b; per ciascun membro di una comunità ereditaria è sufficiente la
+per legge o contratto e sono proprietari in comune: i dati menzionati alle lettere a o b; per ciascun membro di una comunità ereditaria è sufficiente la
 designazione della comunità ereditaria (art. 33 cpv. 3).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-
-13
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
 
 3 Altri dati personali possono figurare nel mastro soltanto se sono necessari all’iden-
 
 tificazione.
-4 La
+4 La rappresentanza di una comunità ereditaria, l’esecutore testamentario e l’ammi-
 
-rappresentanza di una comunità ereditaria, l’esecutore testamentario e
-l’amministrazione di una comunità di proprietari per piani possono figurare come
-osservazione nella rubrica «Proprietà» con il loro nome e funzione; possono figurarvi anche il pignoramento di una quota di beni in comunione e altre restrizioni analoghe.64
-
-Art. 3265
+nistrazione di una comunità di proprietari per piani possono figurare come osservazione nella rubrica «Proprietà» con il loro nome e funzione; possono figurarvi anche
+il pignoramento di una quota di beni in comunione e altre restrizioni analoghe.66
+Art. 3267
 1 Ove
 
 la proprietà di un fondo («fondo dipendente») appartenga al proprietario
 attuale di un altro fondo (fondo principale), invece del nome del proprietario si
-iscrive, nella rubrica «Proprietà», il numero del fondo principale.66
+iscrive, nella rubrica «Proprietà», il numero del fondo principale.68
 
 2 Questo
 
 rapporto di proprietà dev’essere indicato nella rubrica «Menzioni» del
-foglio del fondo principale o nella descrizione del fondo.67
+foglio del fondo principale o nella descrizione del fondo.69
 
 3 Se sono aperti dei fogli speciali per quote di comproprietà o per piani, i numeri del
 
@@ -878,25 +940,34 @@ quota-parte di siffatto diritto (per es. «una metà», «1/3», ecc.) che lo ri
 2 I diritti di comproprietà sopra costruzioni sporgenti o erette su fondi altrui sono
 
 iscritte, in quanto occorra, come servitù.
-3 In
+3 In caso di proprietà comune, bisogna aggiungere ai dati previsti nell’articolo 31
 
-caso di proprietà comune, bisogna aggiungere ai dati previsti nell’articolo
-31 capoverso 2 lettera c l’indicazione del rapporto giuridico da cui deriva la comunità o la società.68
+capoverso 2 lettera c l’indicazione del rapporto giuridico da cui deriva la comunità o
+la società.70
 
-Art. 33a69
-1 La proprietà per piani e iscritta nel foglio dell’immobile o del diritto di superficie,
-
-nella rubrica «Proprietà».
-2 L’iscrizione reca:
-
-64
-65
 66
 67
 68
 69
+70
 
-14
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+15
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+Art. 33a71
+1 La proprietà per piani e iscritta nel foglio dell’immobile o del diritto di superficie,
+
+nella rubrica «Proprietà».
+2 L’iscrizione reca:
 
 a.
 
@@ -914,15 +985,6 @@ d.
 
 la data dell’iscrizione;
 
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
-
-Registro fondiario
-
 e.
 
 l’atto costitutivo (contratto o dichiarazione);
@@ -931,9 +993,7 @@ f.
 
 il riferimento ai documenti giustificativi.
 
-211.432.1
-
-Art. 33b70
+Art. 33b72
 1 L’atto
 
 costitutivo deve indicare con chiarezza e precisione la descrizione, la
@@ -951,7 +1011,7 @@ respinta.
 4 È riservato l’articolo 20bis del titolo finale del Codice civile nel caso d’iscrizione
 della proprietà per piani secondo il vecchio diritto.
 
-Art. 33c71
+Art. 33c73
 1 La richiesta d’iscrizione d’una proprietà per piani prima della costruzione dell’edi-
 
 ficio dev’essere corredata del piano di ripartizione.
@@ -963,13 +1023,25 @@ piani la menzione «costituzione della PPP prima della costruzione dell’edific
 anche, se è il caso, il piano di ripartizione rettificato al termine della costruzione e, a
 richiesta dell’ufficiale, corredato della conferma ufficiale di cui al capoverso 2
 dell’articolo 33b.
-4 Quando questa conferma non sia prodotta oppure venga accertato che i locali og-
+4 Quando questa conferma non sia prodotta oppure venga accertato che i locali
 
-getto del diritto esclusivo non sono appartamenti o unità di locali per il commercio o
-altro scopo costituenti un tutto e aventi un proprio accesso, e sia decorso infruttuosamente il termine assegnato, la proprietà per piani è cancellata in applicazione
-analogica dell’articolo 976 del Codice civile e, per tanto, convertita in comproprietà
-ordinaria.
-5 ...72
+oggetto del diritto esclusivo non sono appartamenti o unità di locali per il commercio o altro scopo costituenti un tutto e aventi un proprio accesso, e sia decorso
+infruttuosamente il termine assegnato, la proprietà per piani è cancellata in appli71
+72
+73
+
+16
+
+Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
+Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
+Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
+
+Registro fondiario
+
+211.432.1
+
+cazione analogica dell’articolo 976 del Codice civile e, per tanto, convertita in comproprietà ordinaria.
+5 ...74
 
 Art. 34
 Le restrizioni della proprietà derivanti da rapporti di vicinato, la cui iscrizione nel
@@ -977,21 +1049,7 @@ registro fondiario sia autorizzata dal Codice civile (diritto di costruire acque
 altre condotte su fondi altrui) o voluta per la loro costituzione (accessi necessari,
 fontane necessarie, ecc.), devono essere iscritte secondo le norme sull’iscrizione
 delle servitù fondiarie.
-70
-71
-72
-
-Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
-Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
-
-15
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
-Art. 3573
+Art. 3575
 1 Le servitù e gli oneri fondiari sono iscritti nell’omonima rubrica del foglio del
 
 mastro del fondo serviente. Le servitù fondiarie e gli oneri fondiari costituiti a favore
@@ -1030,13 +1088,29 @@ il rinvio al documento giustificativo.
 
 3 Il termine chiave è fissato dall’ufficiale del registro fondiario.
 
-Art. 3674
+Art. 3676
 Art. 37
 1 L’iscrizione d’un onere fondiario nel mastro e nella descrizione dei fondi deve
 
 inoltre indicare, giusta l’articolo 783 capoverso 2 del Codice civile, il valore totale
 dell’onere in una somma determinata.
+
+74
+75
+76
+
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
+
+17
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
 2 L’iscrizione d’una servitù nel mastro e nella descrizione può pure indicare una
+
 somma determinata quale valore della servitù, in quanto i crediti pignoratizi anteriori
 non ne abbiano consentito la costituzione (art. 812 cpv. 2 e 3 CC).
 3 Ove dei creditori pignoratizi anteriori abbiano consentito alla costituzione di un
@@ -1049,30 +1123,15 @@ diritti.
 Art. 38
 1 Quando un fondo, a favore o a carico del quale dev’essere costituita una servitù,
 
-figuri sopra un foglio collettivo, bisognerà sempre indicare al momento dell’iscri-
-
-73
-74
-
-16
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
-
-Registro fondiario
-
-211.432.1
-
-zione della servitù su questo foglio, i numeri del fondo serviente e del fondo dominante.
+figuri sopra un foglio collettivo, bisognerà sempre indicare al momento dell’iscrizione della servitù su questo foglio, i numeri del fondo serviente e del fondo dominante.
 2 Se il fondo serviente ed il fondo dominante figurano sullo stesso foglio collettivo,
 
 basterà una sola iscrizione, coll’indicazione dei numeri del fondo serviente e del
 fondo dominante.
-Art. 3975
+Art. 3977
 Art. 40
-1I
+1 I diritti di pegno immobiliari sono iscritti nell’omonima rubrica del foglio del
 
-diritti di pegno immobiliari sono iscritti nell’omonima rubrica del foglio del
 mastro. L’iscrizione comprende:
 a.
 
@@ -1102,16 +1161,28 @@ la data dell’iscrizione;
 
 g.
 
-il rinvio al documento giustificativo.76
+il rinvio al documento giustificativo.78
 
 2 Le convenzioni speciali conchiuse fra le parti in merito al rimborso, alla denuncia
 
 del capitale od all’ammortamento del debito, devono essere richiamate nella rubrica
 «Osservazioni».
-3 Le convenzioni che danno diritto ad un creditore posteriore di subentrare ad un
 
+77
+78
+
+18
+
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+Registro fondiario
+
+211.432.1
+
+3 Le convenzioni che danno diritto ad un creditore posteriore di subentrare ad un
 posto anteriore (art. 814 cpv. 3 CC), saranno iscritte nella rubrica «Annotazioni».
-4 Per i fondi delle ferrovie, la rubrica «diritti di pegno» rimane chiusa.77
+4 Per i fondi delle ferrovie, la rubrica «diritti di pegno» rimane chiusa.79
 
 Art. 41
 1 Non si può procedere all’iscrizione d’un diritto di pegno sopra un foglio collettivo
@@ -1122,31 +1193,16 @@ se non quando tutti i fondi intavolati nel medesimo ne siano gravati.
 fondi portati sul foglio collettivo, l’ufficiale del registro deve procedere d’ufficio alla
 eliminazione di questi fondi o di quelli che non sono costituiti in pegno, giusta le
 disposizioni concernenti il riporto da un foglio all’altro (art. 94).
-
-75
-76
-77
-
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-
-17
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
 Art. 42
 1 Quando più fondi situati in un medesimo circondario, ma non figuranti sopra un
 
-foglio collettivo, debbano essere costituiti in pegno per lo stesso credito, in
-conformità dell’articolo 798 capoverso 1 del Codice civile (pegno collettivo), al
+foglio collettivo, debbano essere costituiti in pegno per lo stesso credito, in conformità dell’articolo 798 capoverso 1 del Codice civile (pegno collettivo), al
 momento dell’iscrizione del diritto di pegno sui diversi fogli del mastro si deve
 indicare sopra ciascun foglio, nella rubrica intitolata «Somma garantita da pegno»
 l’importo totale del credito, e nella rubrica «Osservazioni», il richiamo ai fondi
 gravati dallo stesso pegno (per es. «Ad A: numero ... costituito in pegno per il medesimo credito»).
 2 Se il pegno deve gravare più fondi situati in diversi circondari, l’iscrizione sarà
+
 richiesta dapprima nel circondario in cui si trova la maggior superficie dei fondi da
 costituire in pegno e fatta in detto circondario per i fondi che vi sono situati, com’è
 prescritto al capoverso 1.
@@ -1162,9 +1218,19 @@ sono far obbligo all’ufficiale al quale dev’essere presentata la prima richi
 il capoverso 2 di questo articolo, di provocare d’ufficio l’iscrizione dei pegni negli
 altri circondari.
 Art. 43
-Quando nei casi previsti nell’articolo 42 capoversi 1 e 2, più fondi situati in un
-circondario appartengano a diversi proprietari, la richiesta di iscrizione dev’essere
-fatta simultaneamente per tutti i fondi.
+Quando nei casi previsti nell’articolo 42 capoversi 1 e 2, più fondi situati in un circondario appartengano a diversi proprietari, la richiesta di iscrizione dev’essere fatta
+simultaneamente per tutti i fondi.
+
+79
+
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+19
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
 Art. 44
 Le disposizioni dell’articolo 42 si applicano per analogia allorché, in conformità
 dell’articolo 798 capoverso 1 del Codice civile, altri fondi devono essere ulteriormente gravati da un pegno che pesa già sopra un fondo.
@@ -1176,14 +1242,7 @@ hanno indicata nella richiesta.
 2 Se le parti non hanno fatto questo riparto, l’ufficiale può respingere la richiesta,
 
 oppure, quando il valore di stima dei fondi sia stato indicato nel registro fondiario,
-operare la ripartizione secondo questo valore di stima, avvisandone le parti, e
-procedere all’iscrizione dei pegni corrispondenti.
-18
-
-Registro fondiario
-
-211.432.1
-
+operare la ripartizione secondo questo valore di stima, avvisandone le parti, e procedere all’iscrizione dei pegni corrispondenti.
 3 Nel ripartire la somma garantita da pegno si eviteranno le frazioni inferiori ad un
 
 franco.
@@ -1194,24 +1253,36 @@ in pegno, collettivamente con altri fondi, venga alienato senza che l’acquiren
 obblighi solidalmente per il debito garantito dal fondo; l’ufficiale deve però procedere alla ripartizione, se le parti non hanno stipulato niente in proposito.
 2 Ove l’ufficiale operi tale ripartizione, ne avvertirà senza ritardo le parti.
 
-Art. 4778
+Art. 4780
 1 L’iscrizione della costituzione in pegno di parti in comproprietà deve comprendere,
 
-qualora per le stesse non siano aperti dei fogli speciali, oltre alle indicazioni
-prescritte dall’articolo 40, la designazione, nella rubrica «Osservazioni», della parte
-gravata di pegno, per esempio «sulla parte lettera . . . di N. N.» o «sulla parte numero ... di N.N.».
+qualora per le stesse non siano aperti dei fogli speciali, oltre alle indicazioni prescritte dall’articolo 40, la designazione, nella rubrica «Osservazioni», della parte
+gravata di pegno, per esempio «sulla parte lettera ... di N. N.» o «sulla parte numero ... di N.N.».
 2 I diritti di pegno o gli oneri fondiari che gravino delle quote di comproprietà non
 
 possono più essere iscritte a carico del fondo stesso.
 3 L’iscrizione d’un diritto di pegno o d’un onere fondiario nei fogli speciali di quote
 
 di comproprietà dev’essere menzionata nel foglio del fondo stesso.
-Art. 4879
+
+80
+
+20
+
+Nuovo testo giusta il n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965
+(RU 1964 409 1022).
+
+Registro fondiario
+
+211.432.1
+
+Art. 4881
 L’articolo 40 si applica anche all’iscrizione della riservata precedenza per una somma determinata (art. 813 CC) e dei posti liberi. Invece del nome del creditore si
 indicherà tuttavia «riservata precedenza» o «posto libero»; nella rubrica «Natura del
 pegno immobiliare» non si procede ad alcuna iscrizione.
 Art. 49
 1 L’iscrizione di pegni per miglioramenti del suolo (art. 820 CC) si fa giusta le
+
 disposizioni dell’articolo 40, sostituendo tuttavia l’indicazione del posto con l’abbreviazione «M.S.» (miglioramento del suolo).
 2 Se
 
@@ -1223,21 +1294,7 @@ del ...%».
 
 avvertirà senza indugio i titolari di diritti di pegno o di oneri fondiari iscritti sullo
 stesso foglio del mastro, e menzionerà il nuovo pegno sui titoli garantiti dal fondo.
-
-78
-79
-
-Nuovo testo giusta il n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965
-(RU 1964 409 1022).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-
-19
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
-Art. 5080
+Art. 5082
 1 L’iscrizione dell’ipoteca per i crediti degli operai e imprenditori (art. 837 n. 3 CC)
 
 deve, oltre ai dati previsti nell’articolo 40, contenere nella rubrica «Osservazioni»,
@@ -1255,15 +1312,23 @@ Art. 51
 
 rendita fondiaria (art. 860 CC) si fa nella rubrica «Osservazioni», ad istanza scritta
 del proprietario ed alla condizione che il procuratore sia designato nel titolo costitutivo del pegno.
-2 Per un’indicazione successiva o per la radiazione di un procuratore, occorre il
+2 Per un’indicazione successiva o per la radiazione di un procuratore, occorre il consenso di tutti gl’interessati od un ordine del giudice.
+3 L’Ufficiale deve cancellare d’ufficio l’osservazione concernente il procuratore,
 
-consenso di tutti gl’interessati od un ordine del giudice.
-3 L’Ufficiale
-
-deve cancellare d’ufficio l’osservazione concernente il procuratore,
 quando venga radiata l’iscrizione del pegno a cui l’osservazione medesima si riferisce.
-Art. 52
+81
+82
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
+
+21
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+Art. 52
 1 Nel caso d’emissione di titoli per serie (art. 876 e segg. CC) oltre alle indicazioni
 
 previste nell’articolo 40, si deve iscrivere nella rubrica «Creditori» il numero dei
@@ -1275,18 +1340,7 @@ pure le disposizioni dell’articolo 40, salvochè bisogna iscrivere come credit
 persone a cui le obbligazioni conferiscano dei diritti», indicare nella stessa colonna
 l’importo, il numero e la specie delle obbligazioni (se, cioè, nominative o al portatore) e menzionare nella rubrica «Osservazioni» il nome del rappresentante dei
 creditori e del debitore.
-
-80
-
-20
-
-Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
-
-Registro fondiario
-
-211.432.1
-
-Art. 52a81
+Art. 52a83
 1 Le servitù, gli oneri fondiari e i pegni immobiliari possono essere contrassegnati
 
 con cifre invece che con lettere.
@@ -1300,14 +1354,15 @@ Art. 53
 1 Quando si debba costituire una cartella ipotecaria o una rendita fondiaria, l’uffi-
 
 ciale del registro fondiario rilascia il titolo immediatamente dopo l’iscrizione del
-diritto di pegno nel mastro.82
+diritto di pegno nel mastro.84
 2 Il titolo dev’essere compilato secondo il modello allestito dall’Ufficio del registro
 
 fondiario e del diritto fondiario. Esso deve contenere almeno i dati seguenti:
 
-81
-82
 83
+84
+
+22
 
 a.
 
@@ -1316,8 +1371,7 @@ creditore oppure l’indicazione che il titolo è al portatore;
 
 b.
 
-la data d’iscrizione del diritto di pegno e l’indicazione del documento
-giustificativo;
+la data d’iscrizione del diritto di pegno e l’indicazione del documento giustificativo;
 
 c.
 
@@ -1331,6 +1385,13 @@ la somma garantita da pegno, le clausole sull’interesse, sulla disdetta e sul
 pagamento di acconti e, se del caso, il tasso d’interesse massimo (art. 818
 cpv. 2 CC), nonché le osservazioni sulle modifiche avvenute nel rapporto
 giuridico (art. 874 CC);
+
+Introdotto dal n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+Registro fondiario
+
+211.432.1
 
 e.
 
@@ -1356,44 +1417,56 @@ quote di comproprietà o di proprietà per piani;
 
 i.
 
-la firma della persona abilitata a rilasciare il titolo.83
-Introdotto dal n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-
-21
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
+la firma della persona abilitata a rilasciare il titolo.85
 
 3 Qualora sia costituito un pegno collettivo, esso deve essere designato come tale sul
-
 titolo. Per ogni fondo costituito in pegno, occorre inoltre indicare quanto previsto
-dalle lettere e-h del capoverso 2.84
+dalle lettere e-h del capoverso 2.86
 4 Le indicazioni di cui alle lettere g e h del capoverso 2 possono essere sostituite nel
 
 titolo da un estratto del mastro. Il titolo può anche contenere indicazioni relative al
-pegno costituito a favore di un terzo, alla trasmissione, alla conservazione, all’annullamento del titolo e a altre operazioni analoghe.85
+pegno costituito a favore di un terzo, alla trasmissione, alla conservazione, all’annullamento del titolo e a altre operazioni analoghe.87
 5 Se il titolo, compreso un estratto del mastro, si compone di più pagine e queste non
 
 formano un’entità materiale, il numero del titolo và indicato su ogni pagina scritta; le
-pagine vanno collegate tra loro per mezzo di reciproci rinvii al numero di pagine.86
+pagine vanno collegate tra loro per mezzo di reciproci rinvii al numero di pagine.88
 6 Se risulta troppo dispendioso riportare sul titolo le indicazioni di cui al capoverso 2
+
 lettere g e h o un estratto in conformità del capoverso 4 oppure se il titolo ne risultasse confuso o troppo voluminoso, le indicazioni possono limitarsi ai diritti di
 pegno di rango prevalente e uguale (compresi i posti liberi e le riservate precedenze),
 agli oneri fondiari, ai diritti per sé stanti e permanenti, agli usufrutti e ai diritti di
 abitazione. In tal caso occorre indicare sul titolo che eventuali altri oneri prevalenti
-risultano dal mastro.87
+risultano dal mastro.89
 7 Se è rilasciato per sostituire un titolo radiato o annullato (art. 64), il nuovo titolo di
 
-pegno deve indicare che sostituisce quello precedente.88
+pegno deve indicare che sostituisce quello precedente.90
 Art. 54
 1 Ove più fondi siano costituiti in pegno per una stessa cartella ipotecaria o di rendita
 
 fondiaria, si rilascerà un solo titolo, a patto che i fondi gravati siano riuniti sopra un
 foglio collettivo o che si tratti d’un diritto di pegno collettivo (art. 42 del presente R
 e art. 798 cpv. 1 CC).
+85
+86
+87
+88
+89
+90
+
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+
+23
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
 2 Negli altri casi (art. 45 del presente R e art. 798 cpv. 2 CC) , si può rilasciare un
 
 titolo speciale per la parte di credito gravante ogni singolo fondo o, quando non siavi
@@ -1404,37 +1477,17 @@ Le disposizioni dell’articolo 54 si applicano per analogia quando, posteriorme
 alla costituzione di una cartella ipotecaria a d’una rendita fondiaria, altri fondi situati
 nel medesimo circondario debbano pure essere gravati dello stesso diritto di pegno
 (aumenta del pegno).
-
-84
-85
-86
-87
-88
-
-22
-
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-
-Registro fondiario
-
-211.432.1
-
-Art. 5689
+Art. 5691
 Se una cartella ipotecaria o una rendita fondiaria dev’essere costituita come pegno
 collettivo sopra più fondi situati in diversi circondari (art. 42 cpv. 2), ogni ufficiale
 iscrive sul titolo i fondi situati nel proprio circondario. Il titolo dev’essere firmato
 dall’ufficiale del registro fondiario di ogni circondario interessato.
-Art. 5790
+Art. 5792
 Art. 58
 1 L’ufficiale non può consegnare il titolo al creditore od al suo incaricato, senza
 
-il consenso scritto del debitore e del proprietario del fondo gravato (art. 857 cpv.
-3 CC).
+il consenso scritto del debitore e del proprietario del fondo gravato (art. 857
+cpv. 3 CC).
 2 Questo consenso può essere dato nella richiesta d’iscrizione del diritto di pegno nel
 
 registro fondiario.
@@ -1446,10 +1499,24 @@ serie (art. 876 e segg. CC) vengono rilasciate secondo formulari stabiliti per o
 singolo caso.
 2 L’autorità di vigilanza darà in proposito le necessarie istruzioni all’ufficiale.
 
-Art. 6091
+Art. 6093
 Le disposizioni sulle indicazioni che deve contenere il titolo di pegno (art. 53 e 64)
 si applicano per analogia al rilascio di un estratto del registro fondiario relativo a
 un’ipoteca (art. 825 cpv. 2 CC).
+
+91
+92
+93
+
+24
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+
+Registro fondiario
+
+211.432.1
 
 V. Modificazioni, cancellazioni e annullamento dei titoli di pegno
 Art. 61
@@ -1462,29 +1529,14 @@ dei diritti oppure un’autorizzazione del giudice o di altra autorità competen
 3 Le iscrizioni di cartelle ipotecarie e di rendite fondiarie possono essere modificate
 
 soltanto con corrispondente e simultanea modificazione nel titolo. In caso di perdita
-
-89
-90
-91
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-
-23
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
 del titolo, la modificazione può essere operata soltanto dopo che il titolo è stato
-annullato dal giudice ed è stato rilasciato un titolo sostitutivo (duplicato).92
+annullato dal giudice ed è stato rilasciato un titolo sostitutivo (duplicato).94
 4 Rimangono salve le disposizioni speciali riguardanti le condizioni alle quali si può
+
 operare la modificazione e la cancellazione delle iscrizioni che fossero state fatte
 senza causa legittima, o che avessero perduto ogni valore giuridico (art. 975 e
 976 CC).
-
-Art. 6293
+Art. 6295
 1 La cancellazione di un’iscrizione si fa radiando tutta l’iscrizione e aggiungendo
 
 l’osservazione «cancellata». Si devono indicare la data della cancellazione e il
@@ -1504,43 +1556,43 @@ cancellata nel registro fondiario se non dopo la radiazione del titolo o il suo 
 2 L’annullamento dei titoli si fa tagliando o perforando i titoli stessi o sbarrandoli in
 
 diagonale e indicandovi la cancellazione: questa indicazione deve essere datata e
-firmata dall’ufficiale.94
-3 Ove un titolo sia logoro, illeggibile o poco chiaro o se il rilascio di un nuovo titolo
+firmata dall’ufficiale.96
 
-è preferibile alla modificazione del titolo esistente, l’ufficiale del registro fondiario
-lo annulla e ne rilascia uno nuovo, menzionandovi ch’esso viene rilasciato in sostituzione del precedente. Se il nuovo titolo è un titolo nominativo, occorre indicare
-come creditore la persona cui il titolo è stato trasferito per ultimo.95
-4 In caso di rilascio di un nuovo titolo di pegno, il titolo annullato deve essere rimesso all’avente diritto, se lo chiede, con il nuovo titolo. Il diritto cantonale può prevedere un altro disciplinamento.96
-
-92
-93
 94
 95
 96
 
-24
-
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 
-Registro fondiario
+25
 
 211.432.1
 
+Disposizioni di complemento e d'applicazione del CC
+
+3 Ove un titolo sia logoro, illeggibile o poco chiaro o se il rilascio di un nuovo titolo
+
+è preferibile alla modificazione del titolo esistente, l’ufficiale del registro fondiario
+lo annulla e ne rilascia uno nuovo, menzionandovi ch’esso viene rilasciato in sostituzione del precedente. Se il nuovo titolo è un titolo nominativo, occorre indicare
+come creditore la persona cui il titolo è stato trasferito per ultimo.97
+4 In caso di rilascio di un nuovo titolo di pegno, il titolo annullato deve essere rimes-
+
+so all’avente diritto, se lo chiede, con il nuovo titolo. Il diritto cantonale può prevedere un altro disciplinamento.98
 5 Se il diritto di pegno è cancellato nel registro fondiario, il titolo annullato è resti-
 
-tuito al proprietario che ne faccia richiesta.97
+tuito al proprietario che ne faccia richiesta.99
 Art. 65
 1 La modificazione di un’iscrizione si fa radiando tutta l’iscrizione o la sola parte da
 
 modificare e iscrivendo il nuovo testo. Si devono indicare la data della modificazione e il documento giustificativo.
-2 La modificazione va contrassegnata con la lettera o la cifra dell’iscrizione precedente.
+2 La modificazione va contrassegnata con la lettera o la cifra dell’iscrizione prece-
 
+dente.
 Art. 66
 1 Il trasferimento dei crediti garantiti da pegno immobiliare non viene iscritto nel
+
 registro fondiario.
 2 Per contro, occorre designare in un registro speciale (art. 108 cpv. 1 lett. b) o nel
 
@@ -1548,20 +1600,38 @@ foglio del mastro nella rubrica «Diritti di pegno» la persona (art. 31 cpv. 2)
 legittima come creditore ipotecario o come creditore pignoratizio di un credito
 garantito da un pegno immobiliare, se ne fa domanda, rendendo verosimile il diritto.
 Il registro dei creditori può anche consistere in una raccolta delle richieste numerate
-in ordine progressivo.98
+in ordine progressivo.100
 3 L’indicazione degli aventi diritto in questo registro ha per effetto che l’ufficiale
-
 deve far loro tutte le comunicazioni prescrittegli dalla legge o dal regolamento,
 eccettochè siasi costituito un procuratore in conformità dell’articolo 51.
-Art. 67
-1 Avverandosi delle modificazioni nei diritti del creditore garantito da pegno im-
 
-mobiliare, ad esempio perché il debitore ha pagato un acconto oppure ottenuto una
-riduzione sul saggio dell’interesse, tali modificazioni saranno, ad istanza scritta del
-debitore, iscritte nella rubrica «Osservazioni».
+Art. 67
+1 Avverandosi
+
+delle modificazioni nei diritti del creditore garantito da pegno
+immobiliare, ad esempio perché il debitore ha pagato un acconto oppure ottenuto
+una riduzione sul saggio dell’interesse, tali modificazioni saranno, ad istanza scritta
+del debitore, iscritte nella rubrica «Osservazioni».
+
 2 Altri alleviamenti del debito devono essere, alle stesse condizioni, menzionati nei
 
 documenti giustificativi.
+97
+98
+99
+100
+
+26
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+Registro fondiario
+
+211.432.1
+
 Art. 68
 1 Le modificazioni previste nell’articolo 67 a riguardo del diritto di pegno, saranno
 
@@ -1571,27 +1641,12 @@ menzionate in pari tempo sui titoli e firmate dall’ufficiale.
 iscrizioni e dalle cancellazioni operate nelle altre divisioni del foglio del registro e
 che influiscono sul diritto di pegno (quali l’alienazione del fondo, le estinzioni di
 servitù o di oneri fondiari spettanti al fondo gravato).
-
-97
-98
-
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-
-25
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
 3 Nell’emissione di titoli di prestito si possono stabilire in proposito delle prescri-
 
 zioni speciali alle quali si dovrà far richiamo nella rubrica «Osservazioni» del
 registro.
 Art. 69
-I documenti giustificativi sulla scorta dei quali si operano le modificazioni o le
-cancellazioni delle iscrizioni devono essere conservati giusta le disposizioni degli
-articoli 28 e 29.
+I documenti giustificativi sulla scorta dei quali si operano le modificazioni o le cancellazioni delle iscrizioni devono essere conservati giusta le disposizioni degli articoli 28 e 29.
 
 VI. Annotazioni
 Art. 70
@@ -1605,11 +1660,23 @@ Art. 71
 un atto pubblico quando si tratti di annotare un diritto di vendita, un diritto di ricupera, una convenzione che dia ai creditori ipotecari posteriori la facoltà di subentrare
 nei posti liberi, il ricupero di donazioni, un diritto di prelazione con prezzo fissato
 anticipatamente (diritto di prelazione limitato);
-una scrittura privata quando si tratti di annotare un diritto di prelazione senza indicazione del prezzo di vendita (diritto di prelazione illimitato), un affitto o una pigione.99
+una scrittura privata quando si tratti di annotare un diritto di prelazione senza indicazione del prezzo di vendita (diritto di prelazione illimitato), un affitto o una pigione.101
 2 Le annotazioni di diritti personali devono sempre indicare le condizioni alle quali
 
 questi diritti possono essere esercitati e la durata dei medesimi.
-Art. 71a100
+
+101
+
+Nuovo testo giusta l’art. 7 n.1 dell’O del 4 ott. 1993 sul diritto fondiario rurale, in vigore dal
+1° gen. 1994 (RS 211.412.110).
+
+27
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+Art. 71a102
 1 Il documento giustificativo da produrre per l’annotazione del diritto di prelazione e
 
 del diritto d’opposizione dei comproprietari secondo l’articolo 712c del Codice
@@ -1619,27 +1686,15 @@ civile è l’atto costitutivo o una convenzione speciale scritta.
 comproprietario, del superficiario e del proprietario del fondo gravato dal diritto di
 superficie e per l’annotazione dell’estinzione del diritto di chiedere lo scioglimento
 della comproprietà è necessaria una convenzione fatta per atto pubblico.
-
-99
-
-Nuovo testo giusta l’art. 7 n.1 dell’O del 4 ott. 1993 sul diritto fondiario rurale, in vigore dal
-1° gen. 1994 (RS 211.412.110).
-100 Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
-
-26
-
-Registro fondiario
-
-211.432.1
-
 3 La competenza a chiedere l’annotazione stabilita per convenzione spetta a ciascuno
-
 di coloro cui questa ne conferisce il diritto o l’obbligo.
-Art. 71b101
+
+Art. 71b103
 1 Il documento giustificativo da produrre per l’annotazione di convenzioni concer-
 
 nenti l’indennità per le costruzioni devolute e il ripristino dello stato anteriore dopo
-l’estinzione del diritto di superficie (art. 779e CC) deve essere steso in forma autentica.
+l’estinzione del diritto di superficie (art. 779e CC) deve essere steso in forma
+autentica.
 2 Se il diritto di superficie non è per sè stante e permanente basta la forma scritta.
 3 L’annotazione è fatta nel foglio del fondo gravato e, se occorre, nel foglio del dirit-
 
@@ -1652,10 +1707,17 @@ trascorso il termine fissato nell’annotazione per l’esercizio degli stessi.
 
 cancellati d’ufficio, quando il titolare dei medesimi sia diventato proprietario del
 fondo.
-Art. 73102
+Art. 73104
 1 I documenti giustificativi da produrre per l’annotazione di restrizioni della facoltà
 
 di disporre sono:
+
+102
+103
+104
+
+28
+
 a.
 
 l’autorizzazione dell’autorità competente, quando si tratti di diritti litigiosi o
@@ -1672,6 +1734,14 @@ c.
 la copia autenticata della disposizione a causa di morte, quando si tratti di
 una sostituzione fidecommissaria (eredità o legato).
 
+Introdotto dal n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965 (RU 1964 409 1022).
+Introdotto dal n. I del DCF del 29 giu. 1965 (RU 1965 465).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
+
+Registro fondiario
+
+211.432.1
+
 2 L’annotazione di una restrizione della facoltà di disporre destinata a garantire una
 
 pretesa litigiosa deve indicare il nome dell’attore, come pure la natura del diritto di
@@ -1680,20 +1750,7 @@ cui si tratta.
 
 di sequestro deve indicare la somma per la quale il pignoramento o il sequestro sono
 stati eseguiti.
-
-101
-102
-
-Introdotto dal n. I del DCF del 29 giu. 1965 (RU 1965 465).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-
-27
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
-Art. 74103
+Art. 74105
 Art. 75
 1 Per l’annotazione d’iscrizioni provvisorie, occorre il consenso scritto del proprie-
 
@@ -1702,7 +1759,7 @@ tario e degli altri interessati oppure un ordine del giudice.
 
 iscrizioni provvisorie devono essere corredate dell’abbreviazione «I. P.» e
 indicare in termini succinti il contenuto essenziale del diritto, l’avente diritto, la data
-della richiesta e il richiamo al documento giustificativo.104
+della richiesta e il richiamo al documento giustificativo.106
 
 Art. 76
 1 L’annotazione di un’iscrizione provvisoria dev’essere cancellata d’ufficio, quando
@@ -1713,7 +1770,7 @@ termine fissato dall’ufficiale o dal giudice per richiedere quest’ultima.
 
 definitiva che sostituisce l’iscrizione provvisoria prende la data
 dell’annotazione cancellata.
-Art. 77105
+Art. 77107
 
 1 Le annotazioni devono essere effettuate nell’omonima rubrica del foglio del mastro
 
@@ -1743,28 +1800,25 @@ il rinvio al documento giustificativo.
 tario attuale di un fondo, l’annotazione dev’essere operata nell’omonima rubrica del
 foglio del mastro del fondo dominante
 
-VII. Menzioni
-Art. 78106
-Salvo che gli articoli 79 e 80 dispongano altrimenti, le disposizioni relative alle
-iscrizioni si applicano per analogia alle menzioni.
-
-103
-104
 105
 106
-
-28
+107
 
 Abrogato dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 
-Registro fondiario
+29
 
 211.432.1
 
-Art. 79107
+Disposizioni di complemento e d'applicazione del CC
+
+VII. Menzioni
+Art. 78108
+Salvo che gli articoli 79 e 80 dispongano altrimenti, le disposizioni relative alle
+iscrizioni si applicano per analogia alle menzioni.
+Art. 79109
 1 Le menzioni che si fondano sul diritto privato sono iscritte nel foglio del mastro o
 
 nella descrizione del fondo con un termine di riferimento e il richiamo al documento
@@ -1775,6 +1829,7 @@ per mancanza di spazio, i singoli accessori non possono essere indicati nella ru
 «Menzioni» o nella descrizione del fondo, il relativo elenco dev’essere conservato
 con i documenti giustificativi.
 3 La data del principio dei lavori (art. 841 cpv. 3 CC) è menzionata a richiesta di un
+
 artigiano o imprenditore interessato.
 4 Il regolamento per l’uso e l’amministrazione (art. 647 CC) è menzionato a richiesta
 
@@ -1788,46 +1843,46 @@ l’iscrizione si fa in base al regolamento firmato da tutti i comproprietari o 
 di un estratto autenticato del processo verbale accertante ch’esso è stato approvato
 per risoluzione della comunione dei comproprietari.
 
-6 Il diritto preferenziale di affitto (art. 5 della LF del 4 ott. 1985108 sull’affitto agricolo) è menzionato a richiesta di un discendente del proprietario o usufruttuario
+6 Il diritto preferenziale di affitto (art. 5 della LF del 4 ott. 1985110 sull’affitto agri-
+
+colo) è menzionato a richiesta di un discendente del proprietario o usufruttuario
 (locatore) di un’azienda agricola; la richiesta può essere presentata da ogni discendente che abbia compiuto i 18 anni.
-7 ...109
+7 ...111
 
-Art. 80110
-1 Le
-
-restrizioni della proprietà fondate sul diritto pubblico sono menzionate sul
+Art. 80112
+1 Le restrizioni della proprietà fondate sul diritto pubblico sono menzionate sul
 foglio del mastro o nella descrizione del fondo con un termine di riferimento e il
 richiamo al documento giustificativo e, se è il caso, al piano.
-
 2 I diritti legali di passo di carattere permanente (art. 696 CC) sono menzionati,
 
 senza giustificazione speciale e a richiesta del proprietario, con un termine chiave
+
+108
+109
+110
+111
+112
+
+30
+
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+RS 221.213.2
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+
+Registro fondiario
+
+211.432.1
+
 sul foglio del fondo serviente. Il diritto cantonale può prevedere che la menzione è
-apposta d’ufficio; esso designa i documenti giustificativi necessari a tal fine.111
+apposta d’ufficio; esso designa i documenti giustificativi necessari a tal fine.113
 3 L’adesione a un consorzio per opere di miglioramento del suolo (art. 703 CC) è
 
 menzionato a richiesta dell’organo designato dal diritto cantonale.
 4 Altre restrizioni per le quali è prescritta una menzione secondo il diritto cantonale
 
 (art. 962 CC) sono menzionate in base a una decisione passata in giudicato dell’autorità competente o a richiesta del proprietario.
-107
-108
-109
-110
-111
-
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-RS 221.213.2
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-
-29
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
 5 Le restrizioni fondate su una legge federale e per le quali il diritto federale prevede
 
 una menzione sono menzionate in base a una decisione passata in giudicato
@@ -1844,14 +1899,14 @@ il giudice ha fatto sequestrare il fondo in base alla procedura penale federale;
 
 c.
 
-un’autorità l’ha ordinato a titolo di misura cautelare secondo la legge federale del 16 dicembre 1983112 sull’acquisto di fondi da parte di persone
+un’autorità l’ha ordinato a titolo di misura cautelare secondo la legge federale del 16 dicembre 1983114 sull’acquisto di fondi da parte di persone
 all’estero;
 
 d.
 
 l’autorità ha concesso un termine di pagamento all’acquirente di un fondo
-nell’ambito di una realizzazione forzata (art. 137 LF dell’11 aprile 1889113
-sulla esecuzione e sul fallimento, LEF).114
+nell’ambito di una realizzazione forzata (art. 137 LF dell’11 aprile 1889115
+sulla esecuzione e sul fallimento, LEF).116
 
 7 Le disposizioni cantonali sulla menzione di restrizioni della proprietà fondate sul
 
@@ -1859,26 +1914,17 @@ diritto pubblico, incluse le restrizioni della facoltà di disporre, richiedono 
 validità l’approvazione del Consiglio federale (art. 962 cpv. 2 CC).
 8 L’appartenenza di un fondo a un territorio con spostamenti di terreno permanenti è
 
-menzionata dietro richiesta di un’autorità designata dal Cantone.115
+menzionata dietro richiesta di un’autorità designata dal Cantone.117
 9 Sono menzionati nel registro fondiario in base a una comunicazione del giudice: la
+
 dichiarazione di fallimento (art. 176 LEF), la moratoria concordataria (296 LEF), il
 concordato con abbandono dell’attivo (art. 319 LEF) e la moratoria straordinaria
-(345 LEF).116
-10 La restrizione del diritto di alienazione destinata a garantire lo scopo di previdenza
-in caso di promozione della proprietà di abitazioni (art. 30e cpv. 2 LF del
-25 giu. 1982117 sulla previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità) è menzionata nel registro fondiario con il consenso del proprietario e su
-richiesta dell’istituto di previdenza o del pubblico ufficiale.118
+(345 LEF).118
+10 La restrizione del diritto di alienazione destinata a garantire lo scopo di previdenza in caso di promozione della proprietà di abitazioni (art. 30e cpv. 2 LF del 25 giu.
+1982119 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità) è
+menzionata nel registro fondiario con il consenso del proprietario e su richiesta
+dell’istituto di previdenza o del pubblico ufficiale.120
 
-Art. 80a119
-1 Se la frontiera nazionale dev’essere modificata, il geometra cantonale ne informa
-l’ufficiale del registro fondiario del circondario interessato, designando i fondi toccati dalla modificazione o che potrebbero esserlo. Questa informazione è considerata
-una richiesta di menzione.
-2 L’ufficiale del registro fondiario iscrive la menzione nei fogli dei fondi interessati e
-
-la notifica agli interessati conformemente all’articolo 969 del Codice civile.
-
-112
 113
 114
 115
@@ -1886,9 +1932,9 @@ la notifica agli interessati conformemente all’articolo 969 del Codice civile.
 117
 118
 119
+120
 
-30
-
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 RS 211.412.41
 RS 281.1
 Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3106).
@@ -1896,19 +1942,28 @@ Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1
 Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
 RS 831.40
 Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3106).
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 
-Registro fondiario
+31
 
 211.432.1
 
+Disposizioni di complemento e d'applicazione del CC
+
+Art. 80a121
+1 Se la frontiera nazionale dev’essere modificata, il geometra cantonale ne informa
+
+l’ufficiale del registro fondiario del circondario interessato, designando i fondi toccati dalla modificazione o che potrebbero esserlo. Questa informazione è considerata
+una richiesta di menzione.
+2 L’ufficiale del registro fondiario iscrive la menzione nei fogli dei fondi interessati e
+
+la notifica agli interessati conformemente all’articolo 969 del Codice civile.
 3 Eseguita la modificazione della frontiera nazionale e aggiornato il registro fondia-
 
 rio, l’ufficiale del registro fondiario cancella d’ufficio la menzione.
-Art. 81120
+Art. 81122
 Rimangono salve le altre menzioni previste nel presente regolamento (art. 24, 24a,
-32 33c, 47 80a e 114121).
-Art. 82122
+32 33c, 47 80a e 114123).
+Art. 82124
 
 VIII. Osservazioni relative alle iscrizioni di pegni immobiliari
 Art. 83
@@ -1916,8 +1971,7 @@ Art. 83
 
 osservazioni da iscrivere a norma del presente regolamento nella colonna
 «Osservazioni relative alle iscrizioni di pegni immobiliari» devono essere iscritte in
-modo che tutte quelle concernenti un’iscrizione di pegno immobiliare siano
-contraddistinte con la medesima lettera, possibilmente raggruppate.
+modo che tutte quelle concernenti un’iscrizione di pegno immobiliare siano contraddistinte con la medesima lettera, possibilmente raggruppate.
 
 2 Dal canto suo, l’iscrizione a cui si riferiscono queste osservazioni deve richiamarle
 
@@ -1931,42 +1985,42 @@ cancellata oppure annullata da un’osservazione ulteriore.
 richiamo menzionato nell’iscrizione dev’essere parimente cancellato, ossia
 modificato in conseguenza.
 
-IX. Divisione e riunione dei fondi. Riporto delle iscrizioni
-Art. 85123
-1 Se è chiesta l’iscrizione della divisione di un fondo, l’ufficiale mantiene il foglio
+121
+122
 
-primitivo del mastro per una delle nuove parcelle. Nella descrizione del fondo sul
-foglio mantenuto sono indicate la diminuzione della superficie e la data della
-divisione. Per le altre parcelle, l’ufficiale apre nuovi fogli del mastro.
-2 In casi speciali, l’ufficiale può anche aprire un nuovo foglio per ogni parcella.
-3 Sui nuovi fogli deve richiamare il numero di prima.
-
-120
-
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988
 (RU 1987 1600, 1988 790).
-121 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-122 Abrogato dal n. I dell’O del 18 nov. 1987 (RU 1987 1600).
-123 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gennaio 1988 (RU 1987 1600).
+123 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+124 Abrogato dal n. I dell’O del 18 nov. 1987 (RU 1987 1600).
 
-31
+32
+
+Registro fondiario
 
 211.432.1
 
-Disposizioni di complemento e d'applicazione del CC
+IX. Divisione e riunione dei fondi. Riporto delle iscrizioni
+Art. 85125
+1 Se è chiesta l’iscrizione della divisione di un fondo, l’ufficiale mantiene il foglio
 
+primitivo del mastro per una delle nuove parcelle. Nella descrizione del fondo sul
+foglio mantenuto sono indicate la diminuzione della superficie e la data della divisione. Per le altre parcelle, l’ufficiale apre nuovi fogli del mastro.
+2 In casi speciali, l’ufficiale può anche aprire un nuovo foglio per ogni parcella.
+3 Sui nuovi fogli deve richiamare il numero di prima.
 4 L’ufficiale procede alle modificazioni sul foglio primitivo e alle iscrizioni sui fogli
 
 nuovi a norma degli accordi intervenuti fra le parti. In mancanza di accordi, procede
 in conformità degli articoli 86 a 89.
-Art. 86124
+Art. 86126
 Le iscrizioni di servitù costituite a favore od a carico del fondo diviso restano sul
 foglio mantenuto e sono riportate su tutti i fogli nuovi, sempreché non debbano
 essere cancellate in base alla procedura di cui agli articoli 743 e 744 del Codice civile.
 Art. 87
 1 I diritti di pegno restano iscritti sul foglio mantenuto e sono riportati sui fogli
+
 nuovi. Se le nuove parcelle appartengono a diversi proprietari non obbligati solidalmente, il credito è ripartito proporzionalmente al valore di stima delle varie
-frazioni del pegno.125
+frazioni del pegno.127
 2 L’ufficiale è tenuto a comunicare senza indugio questo riparto ai creditori pigno-
 
 ratizi, richiamando i diritti che loro spettano giusta l’articolo 833 del Codice civile.
@@ -1977,16 +2031,29 @@ Art. 88
 
 fondo gravato d’un onere fondiario in quanto si tratti del valore di riscatto dell’onere
 o di prestazioni divisibili.
-2 Se
+2 Se la prestazione non è divisibile, l’obbligo inerente alla medesima graverà la par-
 
-la prestazione non è divisibile, l’obbligo inerente alla medesima graverà la
-parcella che ha il maggior valore di stima oppure quella che appare la più adatta
+cella che ha il maggior valore di stima oppure quella che appare la più adatta
 all’uopo.
-
 3 L’ufficiale è tenuto a comunicare senza indugio questo riparto agli aventi diritto,
 
 con richiamo ai diritti che loro spettano giusta l’articolo 787 del Codice civile.
-Art. 89126
+
+125
+126
+127
+
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gennaio 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+
+33
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+Art. 89128
 1 Le annotazioni e le menzioni sono riportate sui fogli di tutte le parcelle. Se, per il
 
 loro contenuto, si riferiscono soltanto a determinate parcelle, sono riportate sui fogli
@@ -1994,21 +2061,7 @@ di quest’ultime e cancellate sugli altri fogli.
 2 Il capoverso 1 si applica per analogia alle menzioni figuranti nelle descrizioni dei
 fondi.
 
-124
-125
-126
-
-32
-
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-
-Registro fondiario
-
-211.432.1
-
-Art. 90127
+Art. 90129
 1 Se una parcella viene separata da un fondo senza che occorra riportare dei diritti o
 
 degli oneri, l’ufficiale, quando esistano iscrizioni di diritti di pegno, richiama
@@ -2044,70 +2097,6 @@ Art. 93
 
 d’una parcella, senza che nell’atto dell’iscrizione dell’accrescimento occorra iscrivere nuovi diritti o nuovi oneri, tale accrescimento non può essere considerato come
 una riunione a’ sensi degli articoli 91 e 92.
-2 In questo caso, bisognerà indicare sotto la rubrica «Superficie» la misura e la data
-
-dell’accrescimento e, dove esistano titoli di pegno o iscrizioni di diritto di pegno,
-iscrivere tali menzioni sui titoli come aumento del pegno.
-3 Le ulteriori indicazioni relative alla causa dell’accrescimento devono essere men-
-
-zionate nella descrizione del fondo od in un documento giustificativo, al quale si farà
-richiamo.
-
-127
-
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-
-33
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
-Art. 94
-1 Le disposizioni degli articoli 86 a 89 si applicano per analogia quando un fondo sia
-
-trasportato da un foglio collettivo sopra un foglio speciale.
-2 Così
-
-dicasi delle disposizioni degli articoli 91 e 92, quando più fondi siano
-trasportati da fogli speciali sopra un foglio collettivo.
-Art. 95128
-
-Se le iscrizioni occupano tutto il posto disponibile in una rubrica del foglio del
-mastro o se il foglio risulta poco chiaro, l’ufficiale sostituisce questo foglio con un
-altro recante il medesimo numero. Sul foglio nuovo vengono riportate le iscrizioni
-non cancellate e le indicazioni non radiate di tutte le rubriche del foglio di prima.
-Art. 96
-1 Il foglio del mastro che sia divenuto giuridicamente inefficace in seguito a divi-
-
-sione (art. 85 a 90), riunione (art. 91 a 93) o sostituzione (art. 95) è chiuso con una
-nota corrispondente e radiato diagonalmente. Si devono indicare la causa e la data
-della chiusura e, se è il caso, il documento giustificativo.129
-2 Se un fondo viene eliminato da un foglio collettivo, basterà cancellare il numero
-
-d’ordine di questo fondo ed il numero della descrizione corrispondente, indicando la
-data ed il richiamo, nonché il documento giustificativo che menzionerà la causa
-dell’eliminazione.
-3 Le disposizioni dei capoversi 1 e 2 si applicano anche quando un fondo intavolato
-
-si trasformi in un fondo non soggetto all’intavolazione.
-Art. 97
-Rimangono salve del resto le norme per la misurazione del suolo per ciò che riguarda la divisione e la riunione di fondi nel registro fondiario.
-
-X. Rettificazioni
-Art. 98
-1 Ove
-
-siasi fatta per isvista, in una divisione del mastro, un’iscrizione inesatta
-l’ufficiale deve procedere alla rettificazione della stessa.
-
-2 Se l’ufficiale constata immediatamente l’inesattezza di un’iscrizione, può rettifi-
-
-carla senz’altro.
-3 Se invece l’errore è accertato solo dopo che gl’interessati o dei terzi abbiano avuto
-
-notizia dell’iscrizione inesatta, l’ufficiale deve avvertirne gli interessati, chiedendo
-
 128
 129
 
@@ -2120,6 +2109,66 @@ Registro fondiario
 
 211.432.1
 
+2 In questo caso, bisognerà indicare sotto la rubrica «Superficie» la misura e la data
+
+dell’accrescimento e, dove esistano titoli di pegno o iscrizioni di diritto di pegno,
+iscrivere tali menzioni sui titoli come aumento del pegno.
+3 Le ulteriori indicazioni relative alla causa dell’accrescimento devono essere men-
+
+zionate nella descrizione del fondo od in un documento giustificativo, al quale si farà
+richiamo.
+Art. 94
+1 Le disposizioni degli articoli 86 a 89 si applicano per analogia quando un fondo sia
+
+trasportato da un foglio collettivo sopra un foglio speciale.
+2 Così dicasi delle disposizioni degli articoli 91 e 92, quando più fondi siano tra-
+
+sportati da fogli speciali sopra un foglio collettivo.
+Art. 95130
+Se le iscrizioni occupano tutto il posto disponibile in una rubrica del foglio del
+mastro o se il foglio risulta poco chiaro, l’ufficiale sostituisce questo foglio con un
+altro recante il medesimo numero. Sul foglio nuovo vengono riportate le iscrizioni
+non cancellate e le indicazioni non radiate di tutte le rubriche del foglio di prima.
+Art. 96
+1 Il foglio del mastro che sia divenuto giuridicamente inefficace in seguito a divi-
+
+sione (art. 85 a 90), riunione (art. 91 a 93) o sostituzione (art. 95) è chiuso con una
+nota corrispondente e radiato diagonalmente. Si devono indicare la causa e la data
+della chiusura e, se è il caso, il documento giustificativo.131
+2 Se un fondo viene eliminato da un foglio collettivo, basterà cancellare il numero
+
+d’ordine di questo fondo ed il numero della descrizione corrispondente, indicando la
+data ed il richiamo, nonché il documento giustificativo che menzionerà la causa
+dell’eliminazione.
+3 Le disposizioni dei capoversi 1 e 2 si applicano anche quando un fondo intavolato
+
+si trasformi in un fondo non soggetto all’intavolazione.
+Art. 97
+Rimangono salve del resto le norme per la misurazione del suolo per ciò che riguarda la divisione e la riunione di fondi nel registro fondiario.
+
+130
+131
+
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+
+35
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
+X. Rettificazioni
+Art. 98
+1 Ove
+
+siasi fatta per isvista, in una divisione del mastro, un’iscrizione inesatta
+l’ufficiale deve procedere alla rettificazione della stessa.
+
+2 Se l’ufficiale constata immediatamente l’inesattezza di un’iscrizione, può rettificarla senz’altro.
+3 Se invece l’errore è accertato solo dopo che gl’interessati o dei terzi abbiano avuto
+
+notizia dell’iscrizione inesatta, l’ufficiale deve avvertirne gli interessati, chiedendo
 loro di consentire per iscritto alla rettificazione e procedere a quest’ultima tostochè
 sia in possesso del consenso di tutti gl’interessati.
 4 Rifiutando uno degli interessati il suo consenso, l’ufficiale deve chiedere al giudice
@@ -2131,73 +2180,71 @@ può procedervi in ogni tempo di moto proprio (art. 997 cpv. 3 CC).
 Art. 100
 1 La rettificazione di un’iscrizione si fa radiando l’iscrizione inesatta e procedendo
 
-all’iscrizione esatta.130
+all’iscrizione esatta.132
 2 È vietata qualsiasi rettificazione mediante raschiature, correzioni, note marginali e
 
 interpolazioni.
-3 L’iscrizione rettificata deve rinviare all’iscrizione nel giornale (art. 14).131
+3 L’iscrizione rettificata deve rinviare all’iscrizione nel giornale (art. 14).133
 
-Art. 101132
+Art. 101134
 
-XI. Vigilanza, ricorsi133
-Art. 102134
+XI. Vigilanza, ricorsi135
+Art. 102136
 1 Contro l’operato dell’ufficiale del registro fondiario, si può ricorrere all’autorità
 
 cantonale di vigilanza e in ultima istanza al Tribunale federale.
-2 Le
 
-decisioni delle ultime istanze cantonali devono essere notificate all’Ufficio
-federale di giustizia. Contro tali decisioni quest’ultimo può adire il Tribunale federale con ricorso di diritto amministrativo.135
-Art. 103136
-1 Se l’ufficiale respinge una richiesta in virtù dell’articolo 24, il richiedente e tutte le
-
-altre persone toccate dalla decisione possono ricorrere entro trenta giorni all’autorità
-cantonale di vigilanza.137
-2 Lo stesso termine vale per il ricorso in seconda istanza cantonale.138
-
-130
-131
 132
 133
-134
-135
-136
-137
 
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Introdotto dal n. I dell’O del 18 nov. 1987 (RU 1987 1600). Nuovo testo giusta il n. I dell’O del
 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Abrogato dal n. I dell’O del 18 nov. 1987 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+134 Abrogato dal n. I dell’O del 18 nov. 1987 (RU 1987 1600).
+135 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+136 Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
 
-35
+36
+
+Registro fondiario
 
 211.432.1
 
-Disposizioni di complemento e d'applicazione del CC
+2 Le decisioni delle ultime istanze cantonali devono essere notificate all’Ufficio
 
+federale di giustizia. Contro tali decisioni quest’ultimo può adire il Tribunale federale con ricorso di diritto amministrativo.137
+Art. 103138
+1 Se l’ufficiale respinge una richiesta in virtù dell’articolo 24, il richiedente e tutte le
+
+altre persone toccate dalla decisione possono ricorrere entro trenta giorni all’autorità
+cantonale di vigilanza.139
+2 Lo stesso termine vale per il ricorso in seconda istanza cantonale.140
 3 In caso di ricorso, l’autorità di vigilanza decide, nel più breve termine possibile, se
 
 l’ufficiale debba dar corso alla richiesta di cui si tratta, procedendo all’iscrizione.
 4 Contro la decisione dell’ultima istanza cantonale, può essere presentato un ricorso
 
 di diritto amministrativo al Tribunale federale nel termine di trenta giorni.
-Art. 104139
+Art. 104141
 1 Chiunque è toccato da una decisione dell’ufficiale che non abbia per oggetto il
 
 rigetto di un’iscrizione può ricorrere entro trenta giorni all’autorità cantonale di vigilanza.
 2 Contro il ritardo ingiustificato nel compimento di un atto ufficiale o per diniego di
 
 giustizia può essere interposto ricorso in ogni tempo.
-Art. 104a140
+Art. 104a142
 1 L’Ufficio federale per il diritto del registro fondiario e del diritto fondiario esercita
 
 l’alta vigilanza in materia di registro fondiario. In quest’ambito può in particolare
 autonomamente:
+
+137
+138
+139
+140
+141
+142
+
 a.
 
 emanare istruzioni all’attenzione degli ufficiali cantonali del registro fondiario e delle autorità di vigilanza per l’impianto dei registri fondiari, il differimento della loro introduzione, le istituzioni sostitutive e la tenuta del registro
@@ -2206,12 +2253,24 @@ fondiario; il Dipartimento federale di giustizia e polizia può riservarsi decis
 b.
 
 elaborare modelli per la tenuta del registro fondiario (foglio del libro mastro,
-cartella ipotecaria, ecc.) e un catalogo dei dati per la tenuta del registro
-fondiario mediante elaborazione elettronica dei dati (art. 111 segg.);
+cartella ipotecaria, ecc.) e un catalogo dei dati per la tenuta del registro fondiario mediante elaborazione elettronica dei dati (art. 111 segg.);
 
 c.
 
 emanare istruzioni per l’esecuzione del presente regolamento e per l’epurazione dei diritti reali;
+
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I del DCF del 29 giu. 1965 (RU 1965 465).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+37
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
 
 d.
 
@@ -2219,43 +2278,21 @@ procedere a ispezioni degli uffici del registro fondiario;
 
 e.
 
-assumere i compiti speciali previsti dal capitolo XIII nei confronti dei
-Cantoni che tengono il registro fondiario mediante elaborazione elettronica
-dei dati.141
+assumere i compiti speciali previsti dal capitolo XIII nei confronti dei Cantoni che tengono il registro fondiario mediante elaborazione elettronica dei
+dati.143
 
 2 Esso può emanare raccomandazioni sulla sicurezza dei dati e mettere a disposizio-
 
 ne degli interessati un interfaccia per i dati del libro mastro tenuto mediante elaborazione elettronica dei dati.
-
-138
-139
-140
-141
-
-36
-
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. 3 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 433).
-
-Registro fondiario
-
-211.432.1
-
-Art. 104b142
+Art. 104b144
 Le prescrizioni cantonali su allestimento, sistema e tenuta del registro fondiario
 nonché sul diritto d’accesso ai dati devono essere approvate dalla Confederazione.
 
-XII. Estratti, forma del mastro, registri ausiliari143
-Art. 105144
-1 Gli estratti del mastro, dei documenti giustificativi
-
-o dei registri ausiliari sono
+XII. Estratti, forma del mastro, registri ausiliari145
+Art. 105146
+1 Gli estratti del mastro, dei documenti giustificativi o dei registri ausiliari sono
 rilasciati in forma di trascrizione, di copia (fotocopia o altro procedimento) o, se i
 dati sono memorizzati elettronicamente, di stampa dei passaggi desiderati.
-
 2 Gli estratti concernenti piani, diritti per sé stanti e permanenti e, qualora dispon-
 
 gano di propri fogli, quote di comproprietà devono indicare i diritti e gli oneri di
@@ -2274,27 +2311,15 @@ libro mastro;
 b.
 
 l’indicazione, se del caso, che si tratta di un’istituzione cantonale del registro
-fondiario.145
+fondiario.147
 
 5 Un estratto del libro mastro può limitarsi a rubriche determinate o all’indicazione
 
-che una determinata iscrizione non figura nel mastro.146
+che una determinata iscrizione non figura nel mastro.148
 6 Gli estratti devono recare la data e la firma dell’ufficiale del registro fondiario che
-
 ne attesta la conformità. Quest’ultima non è attestata se il destinatario dell’estratto lo
-desidera esplicitamente o se l’estratto è trasmesso elettronicamente.147
-Art. 106
-1 Le norme di cui all’articolo 105 si applicano anche agli estratti e alle attestazioni
+desidera esplicitamente o se l’estratto è trasmesso elettronicamente.149
 
-rilasciati alle autorità giudiziarie o amministrative.148
-2 L’ufficiale non deve spossessarsi del mastro.
-3I
-
-documenti giustificativi possono essere consegnati alle autorità giudiziarie
-soltanto mediante ricevuta. Una trascrizione o copia legalizzata deve rimanere negli
-atti.149
-
-142
 143
 144
 145
@@ -2302,21 +2327,30 @@ atti.149
 147
 148
 
+38
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 433).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 
-37
+Registro fondiario
 
 211.432.1
 
-Disposizioni di complemento e d'applicazione del CC
+Art. 106
+1 Le norme di cui all’articolo 105 si applicano anche agli estratti e alle attestazioni
 
-Art. 107150
+rilasciati alle autorità giudiziarie o amministrative.150
+2 L’ufficiale non deve spossessarsi del mastro.
+3 I documenti giustificativi possono essere consegnati alle autorità giudiziarie sol-
+
+tanto mediante ricevuta. Una trascrizione o copia legalizzata deve rimanere negli
+atti.151
+Art. 107152
 1 Il foglio del mastro deve contenere le rubriche «Proprietà», «Servitù e oneri fon-
 
 diari», «Diritti di pegno immobiliare» (incluse le «Osservazioni»), «Annotazioni» e
@@ -2326,56 +2360,60 @@ essere omessa la corrispondente rubrica.
 3 Se il mastro è tenuto in forma di libro, il foglio dev’essere allestito secondo un modulo
 uniforme. Se il mastro è tenuto in forma di fogli mobili, il modello di foglio previsto
 dal Cantone dev’essere approvato dall’Ufficio per il diritto del registro fondiario e
-del diritto fondiario.151
+del diritto fondiario.153
 4 I Cantoni devono prendere tutti i provvedimenti necessari affinché si possa accer-
 
 tare immediatamente la perdita di un foglio e impedire che un foglio venga utilizzato
 abusivamente.
-Art. 107a152
+Art. 107a154
 1 In caso di distruzione o smarrimento di un foglio del mastro, l’autorità cantonale di
 
-vigilanza decide se, grazie alle precauzioni prese (segnatamente doppia tenuta, riproduzione microfilmata o memorizzazione su un supporto elettronico di dati) , si
+vigilanza decide se, grazie alle precauzioni prese (segnatamente doppia tenuta,
+riproduzione microfilmata o memorizzazione su un supporto elettronico di dati), si
 possa allestire un foglio sostitutivo.
 2 Se tale è il caso, l’ufficiale allestisce il foglio sostitutivo valendosi dei documenti
+
 esistenti e delle precauzioni prese. li foglio sostitutivo deve contenere tutte le iscrizioni non cancellate.
 3 Il foglio sostitutivo ha efficacia giuridica dal momento in cui l’autorità cantonale di
 
 vigilanza ne abbia attestato l’esattezza e la compiutezza.
-Art. 107b153
-1 Ove i documenti giustificativi e le precauzioni prese non consentano di allestire un
-
-foglio sostitutivo completo, l’ufficiale del registro invita con una pubblicazione ufficiale a notificare per l’iscrizione i diritti esistenti che non fossero stati considerati,
-con la comminatoria che, se non gli saranno stati notificati nel termine di 30 giorni
-dalla pubblicazione, con il riferimento ai documenti giustificativi e alla precedente
-iscrizione, il nuovo foglio sarà sostituito a quello mancante.154
-2 Decorso tale termine, il nuovo foglio, completato se occorra, è sostituito a quello
-
-mancante.
 
 149
 150
 151
+152
+153
 
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Nuovo testo del per. 2 giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1995 14).
-152 Introdotto dal n. I del DCF del 17 dic. 1965 (RU 1965 1256). Nuovo testo giusta il n. I dell’O del
+154 Introdotto dal n. I del DCF del 17 dic. 1965 (RU 1965 1256). Nuovo testo giusta il n. I dell’O del
 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
-153 Introdotto dal n. I del DCF del 17 dic. 1965 (RU 1965 1256)
-154 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 
-38
-
-Registro fondiario
+39
 
 211.432.1
 
-Art. 107c155
+Disposizioni di complemento e d'applicazione del CC
+
+Art. 107b155
+1 Ove i documenti giustificativi e le precauzioni prese non consentano di allestire un
+
+foglio sostitutivo completo, l’ufficiale del registro invita con una pubblicazione
+ufficiale a notificare per l’iscrizione i diritti esistenti che non fossero stati considerati, con la comminatoria che, se non gli saranno stati notificati nel termine di
+30 giorni dalla pubblicazione, con il riferimento ai documenti giustificativi e alla
+precedente iscrizione, il nuovo foglio sarà sostituito a quello mancante.156
+2 Decorso tale termine, il nuovo foglio, completato se occorra, è sostituito a quello
+
+mancante.
+Art. 107c157
 Se un foglio è sostituito, occorre allestire un documento giustificativo indicante i
 documenti e le misure di sicurezza sulla cui base il foglio è stato allestito. Il foglio
 sostitutivo deve rinviare al documento giustificativo.
-Art. 108156
+Art. 108158
 1 Sono tenuti i seguenti registri ausiliari:
 
 a.
@@ -2386,7 +2424,10 @@ b.
 
 un registro dei creditori (art. 66);
 
-c....157
+c.
+
+...159
+
 2 I Cantoni possono prescrivere la tenuta di altri registri (segnatamente un registro
 
 delle servitù, un registro delle divisioni parcellari o un registro dei raggruppamenti
@@ -2394,25 +2435,14 @@ parcellari).
 3 I registri ausiliari possono essere tenuti sotto forma di libri, schede o con ausilii
 
 informatici. Di norma il foglio del libro mastro rinvia all’iscrizione fatta nel registro
-ausiliario corrispondente.158
+ausiliario corrispondente.160
 4 Nei registri ausiliari possono figurare anche gli indirizzi dei titolari di diritti sui
 
 fondi. Gli indirizzi possono essere ripresi elettronicamente dai sistemi d’informazione cantonali o comunali corrispondenti. Tali registri possono contenere altri dati
-soltanto se lo prevede il diritto cantonale.159
+soltanto se lo prevede il diritto cantonale.161
 5 I Cantoni determinano in che modo debba essere garantita la manutenzione e le
 
-sicurezze dei dati dei registri ausiliari memorizzati elettronicamente.160
-Art. 109
-1 L’elenco
-
-dei proprietari sarà ordinato per modo che i nomi dei proprietari vi
-possano essere iscritti in ordine alfabetico.
-
-2 Al nome occorre indicare ogni relativo fondo, con la sua identificazione.161
-3 Per adempiere i compiti della misurazione ufficiale, gli ingegneri geometri possono
-
-riferirsi ai nomi e agli indirizzi dei proprietari. Se il registro dei proprietari è tenuto
-con ausilii informatici, il Cantone determina le modalità dell’accesso a tali dati.162
+sicurezze dei dati dei registri ausiliari memorizzati elettronicamente.162
 
 155
 156
@@ -2423,6 +2453,10 @@ con ausilii informatici, il Cantone determina le modalità dell’accesso a tali
 161
 162
 
+40
+
+Introdotto dal n. I del DCF del 17 dic. 1965 (RU 1965 1256)
+Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
 Introdotto dal n. I del DCF del 17 dic. 1965 (RU 1965 1256). Nuovo testo giusta il n. I dell’O del
 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 18 nov. 1987, in vigore dal 1° gen. 1988 (RU 1987 1600).
@@ -2430,30 +2464,35 @@ Abrogata dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-Abrogato dal n. I dell’O del 18 nov. 1987 (RU 1987 1600). Nuovo testo giusta il n. I dell’O del
-23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
 
-39
+Registro fondiario
 
 211.432.1
 
-Disposizioni di complemento e d'applicazione del CC
+Art. 109
+1 L’elenco dei proprietari sarà ordinato per modo che i nomi dei proprietari vi pos-
+
+sano essere iscritti in ordine alfabetico.
+2 Al nome occorre indicare ogni relativo fondo, con la sua identificazione.163
+3 Per adempiere i compiti della misurazione ufficiale, gli ingegneri geometri possono
+riferirsi ai nomi e agli indirizzi dei proprietari. Se il registro dei proprietari è tenuto
+con ausilii informatici, il Cantone determina le modalità dell’accesso a tali dati.164
 
 Art. 110
 1 I libri e i registri, i fogli separati del mastro e le carte di registro saranno conservati
+
 accuratamente e ordinatamente; gli stessi e gli atti relativi al registro fondiario non
-possono essere distrutti.163
+possono essere distrutti.165
 2 L’ufficiale deve tenere un elenco di tutti i registri esistenti nel proprio ufficio.
 
-XIII.164 Disposizioni speciali sulla tenuta del registro fondiario
+XIII.166 Disposizioni speciali sulla tenuta del registro fondiario
 mediante elaborazione elettronica dei dati (art. 949a CC)
 Art. 111
 
 Definizione
 
-Nella tenuta del registro fondiario mediante elaborazione elettronica dei dati
-(RF informatizzato), i dati concernenti il libro mastro, il giornale, la descrizione del
+Nella tenuta del registro fondiario mediante elaborazione elettronica dei dati (RF
+informatizzato), i dati concernenti il libro mastro, il giornale, la descrizione del
 fondo e i registri ausiliari sono tenuti congiuntamente mediante un sistema automatizzato e collegati tra loro.
 Art. 111a
 
@@ -2472,15 +2511,27 @@ modificati soltanto con una nuova procedura di trattamento (art. 111g).
 2 Dalla rappresentazione di tali dati deve risultare che si tratta di indicazioni relative
 a un determinato fondo in un momento determinato.
 
+163
+164
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+Abrogato dal n. I dell’O del 18 nov. 1987 (RU 1987 1600). Nuovo testo giusta il n. I dell’O del
+23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+165 Nuovo testo giusta il n. I del DCF del 17 dic. 1965 (RU 1965 1256).
+166 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+41
+
+211.432.1
 Art. 111c
+
+Disposizioni di complemento e d'applicazione del CC
 
 Immatricolazione dei fondi
 
-1 Le
+1 Le quote di comproprietà indipendente devono essere intavolate nel registro fon-
 
-quote di comproprietà indipendente devono essere intavolate nel registro
-fondiario come fondi.
-
+diario come fondi.
 2 I Cantoni possono emanare prescrizioni derogatorie per i fondi di comproprietà di
 
 coniugi nonché per posti di parcheggio e simili.
@@ -2490,29 +2541,16 @@ Iscrizioni
 
 1 Le società e le comunioni senza personalità giuridica e i cui membri sono proprie-
 
-tari in comune devono essere chiaramente designate come unità registra-
-
-163
-164
-
-40
-
-Nuovo testo giusta il n. I del DCF del 17 dic. 1965 (RU 1965 1256).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-
-Registro fondiario
-
-211.432.1
-
-te. I membri di tali società e comunioni, sempreché non si tratti di società in nome
-collettivo e in accomandita, sono registrati separatamente nel sistema.
+tari in comune devono essere chiaramente designate come unità registrate. I membri
+di tali società e comunioni, sempreché non si tratti di società in nome collettivo e in
+accomandita, sono registrati separatamente nel sistema.
 2 Le servitù e gli oneri fondiari possono essere rappresentati separatamente.
 3 Le iscrizioni possono essere provviste di segni che non siano una cifra o una lette-
 
 ra. La designazione deve però essere chiara.
 4 In tutte le rubriche è possibile fare osservazioni sulle iscrizioni.
 
-Art. 111e165 Elenco dei proprietari
+Art. 111e167 Elenco dei proprietari
 I nomi dei proprietari devono poter essere rappresentati in ordine alfabetico per tutto
 il circondario del registro fondiario.
 Art. 111f
@@ -2535,6 +2573,10 @@ contenuto e sui fondi interessati, un rinvio alla richiesta.
 modificati una volta fatta l’iscrizione.
 5 I dati del giornale devono poter essere richiamati:
 
+167
+
+42
+
 a.
 
 nell’ordine cronologico;
@@ -2543,7 +2585,13 @@ b.
 
 secondo l’identificazione dei fondi.
 
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
+
+Registro fondiario
+
 Art. 111g
+
+211.432.1
 
 Procedura di trattamento
 
@@ -2561,16 +2609,6 @@ cazione da cui risulti lo stadio della procedura di trattamento equivale a una m
 4 L’ufficiale del registro fondiario conclude la procedura di trattamento indicando
 
 con un ordine speciale che:
-165
-
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1995 14).
-
-41
-
-211.432.1
-
-Disposizioni di complemento e d'applicazione del CC
-
 a.
 
 l’introduzione o la modificazione dei dati del libro mastro è giuridicamente
@@ -2623,6 +2661,12 @@ i dati attuali del libro mastro concernenti i proprietari nonché i dati cancell
 relativi al proprietario precedente e al preprecedente, in ogni caso però i dati
 di tutti i proprietari degli ultimi cinque anni;
 
+43
+
+211.432.1
+
+Disposizioni di complemento e d'applicazione del CC
+
 b.
 
 i dati attuali del libro mastro concernenti le servitù, gli oneri fondiari, i diritti
@@ -2635,7 +2679,7 @@ tutte le iscrizioni fatte durante gli ultimi tre anni solari.
 
 2 Gli altri dati devono poter essere richiamati in tempo utile.
 
-Art. 111
+Art. 111l
 
 Estratti
 
@@ -2645,14 +2689,7 @@ secondo le rubriche.
 2 Su ogni foglio deve risultare che si tratta di un estratto relativo a un fondo deter-
 
 minato in un momento determinato.
-
-42
-
-Registro fondiario
-
 Art. 111m
-
-211.432.1
 
 Accesso nella procedura di richiamo
 
@@ -2669,8 +2706,7 @@ necessari per l’adempimento dei loro compiti;
 
 b.
 
-ad altre autorità, ai dati descrittivi e ai dati che concernono i rapporti di
-proprietà sui fondi, ove tali dati siano necessari per l’adempimento dei loro
+ad altre autorità, ai dati descrittivi e ai dati che concernono i rapporti di proprietà sui fondi, ove tali dati siano necessari per l’adempimento dei loro
 compiti;
 
 c.
@@ -2679,17 +2715,18 @@ a determinate persone, ai dati sui fondi che appartengono loro e a certi dati
 sui fondi sui quali tali persone hanno diritti.
 
 3 Ogni interrogazione da parte di una persona che abbia accesso diretto o indiretto
-
 dev’essere registrata automaticamente e deve potere essere richiamata a breve termine durante un anno. Trascorsi cinque anni, le registrazioni devono essere distrutte.
+
 Art. 111n
 
 Procedura d’esame preliminare
 
 1 Il Cantone che intende tenere il registro fondiario mediante elaborazione elettro-
 
-nica dei dati presenta all’Ufficio per il diritto del registro fondiario e del diritto
-fondiario una domanda d’esame preliminare.
+nica dei dati presenta all’Ufficio per il diritto del registro fondiario e del diritto fondiario una domanda d’esame preliminare.
 2 Con la domanda devono essere presentati:
+
+44
 
 a.
 
@@ -2703,6 +2740,10 @@ c.
 
 il calendario per l’introduzione del registro fondiario informatizzato nei
 diversi uffici o circondari del registro fondiario.
+
+Registro fondiario
+
+211.432.1
 
 3 La descrizione contiene segnatamente:
 
@@ -2745,12 +2786,8 @@ valuta il sistema teoricamente e sulla base dei risultati ottenuti nella pratica
 d.
 
 comunica al Cantone entro tre mesi i risultati dell’esame preliminare.
-43
 
-211.432.1
 Art. 111o
-
-Disposizioni di complemento e d'applicazione del CC
 
 Autorizzazione
 
@@ -2768,7 +2805,7 @@ il sistema soddisfa le condizioni legali.
 2 Contemporaneamente all’autorizzazione, il Dipartimento approva le disposizioni
 
 cantonali d’esecuzione, ove queste debbano ancora essere approvate.
-3 Del rimanente, la procedura è retta dall’ordinanza del 30 gennaio 1991166 sull’ap-
+3 Del rimanente, la procedura è retta dall’ordinanza del 30 gennaio 1991168 sull’ap-
 
 provazione di atti legislativi dei Cantoni da parte della Confederazione.
 4 Se l’autorizzazione non può essere accordata poiché il sistema non soddisfa le
@@ -2785,75 +2822,9 @@ fondiario le modificazioni rilevanti del sistema.
 Art. 112
 ...
 
-XIV. Disposizioni finali e transitorie
-Art. 113
-1 Se
-
-un’azione per la costituzione di un diritto reale è divenuta definitiva sotto
-l’impero della legge precedente, se ne può chiedere l’iscrizione nel registro fondiario
-(art. 18 cpv. 1 del titolo finale CC).
-
-2 L’azione è da considerare come definitiva quando corrisponda nella forma o alle
-
-disposizioni del diritto cantonale precedente, rispettivamente delle leggi cantonali
-d’attuazione, o a quelle della legge nuova (art. 18 cpv. 2 del titolo finale CC).
-3 Circa le giustificazioni da fornirsi per l’iscrizione di tali diritti, valgono del resto le
-disposizioni del presente regolamento.
-
-166
-
-44
+168
 
 RS 172.068
-
-Registro fondiario
-
-211.432.1
-
-Art. 113a167
-1 Il registro fondiario federale è stabilito in base a una misurazione ufficiale, appro-
-
-vata definitivamente o provvisoriamente.
-2 Può essere introdotto per un Comune intero o per una parte di un Comune.
-
-Art. 114
-1I
-
-diritti reali che non possono più essere costituiti secondo le disposizioni sul
-registro fondiario (art. 45 del titolo finale CC) saranno iscritti nel registro fondiario
-sotto la rubrica «Menzioni».
-
-2 Le leggi cantonali d’attuazione possono tuttavia prescrivere, o gli interessati con-
-
-venire, che questi diritti saranno iscritti in uno dei modi conformi alle disposizioni
-sul registro fondiario, ad esempio che i diritti di proprietà sulle piante nel fondo
-altrui saranno iscritti nel registro come diritto di proprietà sul suolo a favore di uno
-degli aventi diritto, o come servitù cedibile a carico dell’altro, giusta l’articolo 781
-del Codice civile.168
-Art. 115
-1 Sulla base degli articoli 956 e 957 del Codice civile, i Cantoni possono emanare
-
-ulteriori disposizioni sulla vigilanza degli uffici di registro fondiario e sulla relativa
-procedura disciplinare.
-2 Tali disposizioni richiedono per la loro validità l’approvazione della Confedera-
-
-zione169.
-Art. 116170
-Art. 117
-Il presente regolamento entra in vigore il 1° gennaio 1912 e, in quanto occorra per
-l’esecuzione di disposizioni del Codice civile messe in vigore già prima di questa
-data, simultaneamente colle medesime.
-
-167
-
-Introdotto dal n. I dell’O del 23 nov. 1994 (RU 1995 14). Nuovo testo giusta il n. I dell’O del
-2 dic. 1996 (RU 1996 3106).
-168 Nuovo testo giusta il n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965
-(RU 1964 409 1022).
-169 Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi
-dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369;
-FF 1988 II 1149).
-170 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
 
 45
 
@@ -2861,32 +2832,99 @@ FF 1988 II 1149).
 
 Disposizioni di complemento e d'applicazione del CC
 
-Disposizioni finali della modificazione del 23 novembre 1994171
+XIV. Disposizioni finali e transitorie
+Art. 113
+1 Se un’azione per la costituzione di un diritto reale è divenuta definitiva sotto
+
+l’impero della legge precedente, se ne può chiedere l’iscrizione nel registro fondiario
+(art. 18 cpv. 1 del titolo finale CC).
+2 L’azione è da considerare come definitiva quando corrisponda nella forma o alle
+
+disposizioni del diritto cantonale precedente, rispettivamente delle leggi cantonali
+d’attuazione, o a quelle della legge nuova (art. 18 cpv. 2 del titolo finale CC).
+3 Circa le giustificazioni da fornirsi per l’iscrizione di tali diritti, valgono del resto le
+
+disposizioni del presente regolamento.
+Art. 113a169
+1 Il registro fondiario federale è stabilito in base a una misurazione ufficiale, appro-
+
+vata definitivamente o provvisoriamente.
+2 Può essere introdotto per un Comune intero o per una parte di un Comune.
+
+Art. 114
+1 I diritti reali che non possono più essere costituiti secondo le disposizioni sul
+
+registro fondiario (art. 45 del titolo finale CC) saranno iscritti nel registro fondiario
+sotto la rubrica «Menzioni».
+2 Le leggi cantonali d’attuazione possono tuttavia prescrivere, o gli interessati con-
+
+venire, che questi diritti saranno iscritti in uno dei modi conformi alle disposizioni
+sul registro fondiario, ad esempio che i diritti di proprietà sulle piante nel fondo
+altrui saranno iscritti nel registro come diritto di proprietà sul suolo a favore di uno
+degli aventi diritto, o come servitù cedibile a carico dell’altro, giusta l’articolo 781
+del Codice civile.170
+Art. 115
+1 Sulla base degli articoli 956 e 957 del Codice civile, i Cantoni possono emanare
+
+ulteriori disposizioni sulla vigilanza degli uffici di registro fondiario e sulla relativa
+procedura disciplinare.
+2 Tali disposizioni richiedono per la loro validità l’approvazione della Confedera-
+
+zione171.
+
+169
+
+Introdotto dal n. I dell’O del 23 nov. 1994 (RU 1995 14). Nuovo testo giusta il n. I dell’O del
+2 dic. 1996 (RU 1996 3106).
+170 Nuovo testo giusta il n. I del DCF del 21 apr. 1964, in vigore dal 1° gen. 1965
+(RU 1964 409 1022).
+171 Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi
+dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369;
+FF 1988 II 1149).
+
+46
+
+Registro fondiario
+
+211.432.1
+
+Art. 116172
+Art. 117
+Il presente regolamento entra in vigore il 1° gennaio 1912 e, in quanto occorra per
+l’esecuzione di disposizioni del Codice civile messe in vigore già prima di questa
+data, simultaneamente colle medesime.
+
+Disposizioni finali della modificazione del 23 novembre 1994173
 1 Se un’iscrizione nel libro mastro non corrisponde al nuovo diritto, la si adatterà
 
 soltanto al momento di una richiesta.
-2 I Cantoni possono continuare fino al 31 dicembre 1995 a tenere il registro fondiario
+2 I Cantoni possono continuare fino al 31 dicembre 1995 a tenere il registro fondia-
 
-su supporti cartacei conformemente alle precedenti disposizioni. Essi pubblicano in
-tempo utile il passaggio al nuovo diritto nei fogli d’avviso ufficiali.
-3 In
+rio su supporti cartacei conformemente alle precedenti disposizioni. Essi pubblicano
+in tempo utile il passaggio al nuovo diritto nei fogli d’avviso ufficiali.
+3 In caso d’introduzione del registro fondiario informatizzato, il sistema deve per-
 
-caso d’introduzione del registro fondiario informatizzato, il sistema deve
-permettere di trasporre materialmente le iscrizioni attuali, quali figurano nel registro
+mettere di trasporre materialmente le iscrizioni attuali, quali figurano nel registro
 fondiario su supporti cartacei.
-
 4 La trasposizione del registro fondiario su supporti cartacei nel registro fondiario
 
-informatizzato può avvenire a scelta per un Comune intero, per una parte di
-Comune, per ogni fondo separatamente o per rubrica.
+informatizzato può avvenire a scelta per un Comune intero, per una parte di Comune, per ogni fondo separatamente o per rubrica.
 5 Tutte le iscrizioni attuali che figurano nelle diverse rubriche devono essere riprese
 
 nel registro fondiario informatizzato. Le iscrizioni cancellate e i riferimenti corrispondenti dei documenti giustificativi non devono essere registrati. Le disposizioni
 relative alla tenuta del registro su supporti cartacei continuano ad applicarsi ai dati
 che non sono registrati elettronicamente.
 
-171
+172
+173
 
-46
-
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1995 14).
 RU 1995 14
+
+47
+
+211.432.1
+
+48
+
+Disposizioni di complemento e d'applicazione del CC
