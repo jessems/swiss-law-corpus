@@ -4,8 +4,8 @@ sr: "818.101.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/150"
 title: "Ordonnance du 1<sup>er</sup> avril 2003 concernant les mesures de l'Office fédéral de la santé publique sur la prévention du Syndrome Respiratoire Aigu Sévère (SRAS) (SRAS-Ordonnance)"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/150/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-150-20030401-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/150/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-150-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant les mesures de l’Office fédéral de la santé
 publique sur la prévention du Syndrome Respiratoire Aigu
 Sévère (SRAS)
 (SRAS-Ordonnance)
-du 1er avril 2003 (Etat le 22 avril 2003)
+du 1er avril 2003 (Etat le 8 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 10 de la loi du 18 décembre 1970 sur les épidémies1,
@@ -40,12 +40,18 @@ Art. 3
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er avril 2003 et a effet jusqu’au 30 juin
-2003.
+1 La présente ordonnance entre en vigueur le 1er avril 2003 et a effet jusqu’au 30
+
+juin 2003.
+2 La durée de validité de cette ordonnance est prolongée jusqu’au 31 décembre
+
+2003.2
 
 RO 2003 785
 1
 RS 818.101
+2
+Introduit par le ch. I de l’O du 25 juin 2003 (RO 2003 1882).
 
 1
 
