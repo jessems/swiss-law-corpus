@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage)"
 lang: "de"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20030827/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20030827-de-pdf-a.pdf"
+version: "2004-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20040622/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20040622-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 7. Oktober 2003)
+(Stand am 22. Juni 2004)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 29. November 19693 in Brüssel beschlossenen Internationalen Übereinkommens über Massnahmen auf Hoher See bei Ölverschmutzungs-Unfällen,
@@ -31,12 +31,10 @@ sowie mit Rücksicht darauf, dass die Zwischenstaatliche beratende Seeschiffahrt
 allen beteiligten internationalen Organisationen ihre Arbeit über alle Aspekte der
 Verschmutzung durch andere Stoffe als Öl verstärkt hat,
 sind wie folgt übereingekommen:
-
 Art. I
 1. Die Vertragsparteien dieses Protokolls können die erforderlichen Massnahmen
 auf hoher See zur Verhütung, Verringerung oder Beseitigung unmittelbarer, ernster
-Gefahren treffen, die für ihre Küsten oder verwandte Interessen aus einer tatsächlichen oder drohenden Verschmutzung durch andere Stoffe als Öl infolge eines
-Seeunfalls oder damit verbundener Handlungen erwachsen, welche aller Wahrscheinlichkeit nach schwerwiegende schädliche Auswirkungen haben werden.
+Gefahren treffen, die für ihre Küsten oder verwandte Interessen aus einer tatsächlichen oder drohenden Verschmutzung durch andere Stoffe als Öl infolge eines Seeunfalls oder damit verbundener Handlungen erwachsen, welche aller Wahrscheinlichkeit nach schwerwiegende schädliche Auswirkungen haben werden.
 2. «Andere Stoffe als Öl» im Sinne des Absatzes 1 sind
 a)
 
@@ -57,7 +55,6 @@ Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschiffahrt
 1
 
 0.814.289.1
-
 b)
 
 Schutz des ökologischen Gleichgewichts
@@ -91,8 +88,7 @@ Vertragsparteien dieses Protokolls beschlossen.
 6. Die Änderung gilt nach Ablauf von sechs Monaten nach ihrer Übermittlung als
 angenommen, wenn innerhalb dieser Zeit nicht mindestens ein Drittel der Vertragsparteien dieses Protokolls der Organisation einen Einspruch gegen die Änderung
 übermittelt hat.
-7. Eine Änderung, die nach Absatz 6 als angenommen gilt, tritt drei Monate nach
-ihrer Annahme für alle Vertragsparteien dieses Protokolls mit Ausnahme derjenigen
+
 5
 
 2
@@ -103,6 +99,8 @@ Verschmutzung durch andere Stoffe als Öl – Prot.
 
 0.814.289.1
 
+7. Eine Änderung, die nach Absatz 6 als angenommen gilt, tritt drei Monate nach
+ihrer Annahme für alle Vertragsparteien dieses Protokolls mit Ausnahme derjenigen
 in Kraft, die vor diesem Tag eine Erklärung abgegeben haben, dass sie die Änderung
 nicht annehmen.
 Art. IV
@@ -118,9 +116,9 @@ ratifizieren, annehmen, genehmigen oder ihm beitreten.
 Art. V
 1. Ratifikation, Annahme, Genehmigung oder Beitritt erfolgt durch Hinterlegung
 einer förmlichen Urkunde beim Generalsekretär der Organisation.
-2. Jede Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, die hinterlegt wird, nachdem eine Änderung dieses Protokolls für alle derzeitigen Vertragsparteien in Kraft getreten ist oder nachdem alle für das Inkrafttreten der Änderung
-für diese Vertragsparteien notwendigen Massnahmen getroffen worden sind, gilt für
-das Protokoll in seiner geänderten Fassung.
+2. Jede Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, die hinterlegt wird, nachdem eine Änderung dieses Protokolls für alle derzeitigen Vertragsparteien in Kraft getreten ist oder nachdem alle für das Inkrafttreten der Änderung für
+diese Vertragsparteien notwendigen Massnahmen getroffen worden sind, gilt für das
+Protokoll in seiner geänderten Fassung.
 Art. VI
 1. Dieses Protokoll tritt am neunzigsten Tag nach dem Zeitpunkt in Kraft, an dem
 fünfzehn Staaten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden
@@ -129,9 +127,7 @@ nicht vor Inkrafttreten des in Artikel II bezeichneten Übereinkommens7 in Kraft
 2. Für jeden Staat, der dieses Protokoll später ratifiziert, annimmt oder genehmigt
 oder ihm beitritt, tritt es am neunzigsten Tag nach Hinterlegung der entsprechenden
 Urkunde durch den betreffenden Staat in Kraft.
-Art. VII
-1. Dieses Protokoll kann von jeder Vertragspartei jederzeit gekündigt werden,
-nachdem es für den betreffenden Staat in Kraft getreten ist.
+
 6
 7
 
@@ -144,6 +140,9 @@ SR 0.814.289
 
 Schutz des ökologischen Gleichgewichts
 
+Art. VII
+1. Dieses Protokoll kann von jeder Vertragspartei jederzeit gekündigt werden,
+nachdem es für den betreffenden Staat in Kraft getreten ist.
 2. Die Kündigung erfolgt durch Hinterlegung einer Urkunde beim Generalsekretär
 der Organisation.
 3. Die Kündigung wird nach Ablauf eines Jahres oder eines längeren in der Kündigungsurkunde genannten Zeitabschnitts nach Hinterlegung der Urkunde beim Generalsekretär der Organisation wirksam.
@@ -157,6 +156,11 @@ seiner Revision oder Änderung einzuberufen, wenn mindestens ein Drittel der Ver
 Art. IX
 1. Dieses Protokoll wird beim Generalsekretär der Organisation hinterlegt.
 2. Der Generalsekretär der Organisation
+
+8
+
+4
+
 a)
 
 unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder ihm
@@ -172,21 +176,16 @@ b)
 übermittelt allen Staaten, die dieses Protokoll unterzeichnet haben oder ihm
 beigetreten sind, beglaubigte Abschriften des Protokolls.
 
-Art. X
-Sobald dieses Protokoll in Kraft tritt, übermittelt der Generalsekretär der Organisation dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Protokolls
-zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
-Nationen.
-
-8
-
-4
-
 SR 0.814.289
 
 Verschmutzung durch andere Stoffe als Öl – Prot.
 
 0.814.289.1
 
+Art. X
+Sobald dieses Protokoll in Kraft tritt, übermittelt der Generalsekretär der Organisation dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Protokolls
+zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
+Nationen.
 Art. XI
 Dieses Protokoll ist in einer Urschrift in englischer, französischer, russischer und
 spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
@@ -200,7 +199,7 @@ Geschehen zu London am 2. November 1973.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Protokolls am 27. August 2003
+Geltungsbereich am 27. August 2003
 Vertragsstaaten
 
 Ratifikation
@@ -219,8 +218,8 @@ Belgien
 9. September
 Chile
 28. Februar
-23. Februar
 China*
+23. Februar
 Hongkong
 5. Juni
 Dänemark
@@ -229,8 +228,8 @@ Deutschland
 21. August
 Finnland
 4. August
-31. Dezember
 Frankreich*
+31. Dezember
 Georgien
 25. August
 Iran
@@ -259,8 +258,8 @@ Mexiko
 11. April
 Nicaragua
 15. November
-10. September
 Niederlande*
+10. September
 Aruba
 24. Dezember
 Niederländische Antillen
@@ -288,7 +287,8 @@ Slowenien
 Spanien
 14. März
 St. Vincent und die Grenadinen 12. Mai
-
+Südafrika
+25. September
 6
 
 In-Kraft-Treten
@@ -334,6 +334,7 @@ In-Kraft-Treten
 1992 N
 1994 B
 1999 B
+1997 B
 
 4. Mai
 5. Februar
@@ -376,6 +377,7 @@ In-Kraft-Treten
 25. Juni
 12. Juni
 10. August
+24. Dezember
 
 1989
 1984
@@ -418,6 +420,7 @@ In-Kraft-Treten
 1991
 1994
 1999
+1997
 
 0.814.289.1
 
@@ -429,8 +432,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Südafrika
-25. September
 Tonga
 1. Februar
 Tunesien
@@ -474,7 +475,6 @@ Turks- und Caicosinseln
 
 In-Kraft-Treten
 
-1997 B
 1996 B
 1976 B
 1992 B
@@ -485,7 +485,6 @@ In-Kraft-Treten
 1981
 1982
 
-24. Dezember
 1. Mai
 30. März
 13. Dezember
@@ -496,7 +495,6 @@ In-Kraft-Treten
 30. März
 30. März
 
-1997
 1996
 1983
 1992
@@ -555,14 +553,13 @@ eines Küstenstaats, zum Schutz von Gebieten unter seiner Hoheitsgewalt auf der
 Hohen See tätig zu werden, nach dem Völkergewohnheitsrecht anerkannt ist.»
 Zu dem Zeitpunkt, zu dem Australien Vertragspartei des Protokolls wird, erklärt es,
 dass es nach seiner Auffassung weiterhin Massnahmen zum Schutz von Gebieten
-
+und Naturschätzen unter seiner Hoheitsgewalt treffen kann, die nach dem Völkergewohnheitsrecht zulässig sind und mit dem Protokoll in Einklang stehen.
 7
 
 0.814.289.1
 
 Schutz des ökologischen Gleichgewichts
 
-und Naturschätzen unter seiner Hoheitsgewalt treffen kann, die nach dem Völkergewohnheitsrecht zulässig sind und mit dem Protokoll in Einklang stehen.
 China
 Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
@@ -583,248 +580,67 @@ Aruba.
 
 8
 
-0.814.289.1
-
 Verschmutzung durch andere Stoffe als Öl – Prot.
 
-Anlage
+0.814.289.1
+Anlage9
 
-Vom Ausschuss für den Schutz der Meeresumwelt
-der Organisation nach Artikel 1 Absatz 2 Buchstabe a
-aufgestellte Liste von Stoffen
-1. Öl
-(wenn als Massengut
-befördert)
-Asphaltlösungen
-Mischstoffe
-Dachflussmittel
-Destillationsrückstände
-Öl
-geklärt
-Rohöl enthaltende
-Gemische
-Strassenöl
-Aromatisches Öl
-(ausschliesslich
-Pflanzenöl)
-Schmieröle und
-Mischstoffe
-Mineralöl
-Durchdringungsöl
-Spindelöl
-Turbinenöl
-Destillate
-einfach destilliert
-im Kurzwegverfahren
-gewonnene
-Sammeldestillate
-Gasöl
-Krackgasöl
-Benzinmischstoffe
-Alkylat-Treibstoff
-Reformate
-Polymer-Treibstoff
-Benzine
-Naturgasolin
-Kraftfahrzeugbenzin
+Stoffliste nach Artikel I Absatz 2 Buchstabe a des MassnahmenProtokolls von 1973
+Die folgenden Produkte fallen unter das Massnahmen-Protokoll von 1973, wenn sie
+entweder an Bord eines Schiffes als Fracht befördert werden oder Rückstände solcher vorher beförderter Produkte sind:
 
-Flugzeugbenzin einfach
-destilliert
-Treibstoffe
-für Düsenflugzeuge
-JP-1 (Kerosin)
-JP-3
-JP-4
-JP-5 (Kerosin, schwer)
-Turbinentreibstoff
-Lackbenzin
-Schwerbenzin
-Lösungsmittel
-Petroleum
-Herzschnitt-Destillatöl
-2. Schädliche Stoffe
-Essigsäureanhydrid
-Aceton
-Acetoncyanhydrin
-Acrolein
-Acrylnitril
-Aldrin
-Allylisothiocyanat
-Aluminiumphosphid
-Ammoniak
-(28% wässerig)
-Ammoniumphosphat
-Amylmercaptan
-(Amylhydrosulfid)
-Anilin
-Anilinhydrochlorid
-Antimonverbindungen
-Arsenverbindungen
-Atrazin
-Azinphos-methyl
-(Guthion)
-Bariumazid
-Bariumcyanid
-Bariumoxid
+9
+10
+11
 
-Benzol
-Hexachlorcyclohexan
-(Lindan)
-Benzidin
-Beryllium-Pulver
-Brom
-Brombenzylcyanid
-n-Butylacrylat
-Buttersäure
-Kakodylsäure
-Cadmiumverbindungen
-Carbaryl (Sevin)
-Schwefelkohlenstoff
-Tetrachlorkohlenstoff
-Chlordan
-Chloraceton
-Chloracetophenon
-Chlordinitrobenzol
-Chloroform
-Chlorhydrine (roh)
-Chlorpikrin
-Chromsäure
-(Chromtrioxid)
-Cocculus (fest)
-Kupferverbindungen
-Kresole
-Kupferäthylendiamin
-Cyanidverbindungen
-Bromcyan
-Chlorcyan
-DDT (Dichlor-diphenyltrichloräthan)
-Dichloraniline
-Dichlorbenzole
-Dieldrin
-Dimethoat (Cygon)
-Dimethylamin
-(40% wässerig)
-Dinitroaniline
-4,6-Dinitro-ortho-Kresol
+1.
+
+Öle nach Anlage I des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, geändert durch das Protokoll von 197810 (MARPOL 73/78), in der jeweils geltenden Fassung, wenn
+diese als Massengut befördert werden, einschliesslich der in Anhang I aufgeführten Öle mit Ausnahme von Rohöl, Heizöl, Dieselkraftstoff und
+Schmieröl, die unter das Massnahmen-Übereinkommen von 196911 fallen;
+
+2.
+
+schädliche flüssige Stoffe nach Anlage II zu MARPOL 73/78, in der jeweils
+geltenden Fassung, wenn sie als Massengut befördert werden und gekennzeichnet sind:
+1. als Verschmutzungsgruppe A oder B:
+1. in Kapitel 17 des Internationalen Codes für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien
+als Massengut (IBC-Code) oder
+2. in den Listen 1 bis 4 der MEPC.2/Rundschreiben, die jedes Jahr im
+Dezember erscheinen, oder
+2. im Gesamtverzeichnis der GESAMP-Gefährdungsprofile, die in regelmässigen Abständen als BLG-Rundschreiben herausgegeben werden,
+mit:
+1. «2» in Spalte B und «XX» in Spalte E oder
+2. «XXX» in Spalte E;
+
+3.
+
+Schadstoffe in verpackter Form nach Anlage III zu MARPOL 73/78, in der
+jeweils geltenden Fassung, die im Internationalen Code für die Beförderung
+gefährlicher Güter mit Seeschiffen, (IMDG-Code) als starke Meeresschadstoffe (PP) bezeichnet werden oder welche die Kriterien für solche Stoffe im
+Sinne des IMDG-Code erfüllen;
+
+4.
+
+radioaktive Stoffe, die in Typ-B- oder Typ-C-Versandstücken oder als spaltbare Stoffe unter bestimmten Vorkehrungen befördert werden, die in den
+Bestimmungen für die Klasse 7 des IMDG-Code genannte sind; und
+
+Fassung gemäss Entschliessung vom 11. Okt. 2002, in Kraft seit 22. Juni 2004
+(AS 2007 3955).
+SR 0.814.288.2
+SR 0.814.289
 
 9
 
 0.814.289.1
-
-Dinitrophenole
-Endosulfan (Thiodan)
-Endrin
-Epichlorhydrin
-Ähylbromacetat
-Äthylenchlorhydrin
-(2-Chloräthanol)
-Äthylendichlorid
-Äthylparathion (E 605)
-Fentin-acetat9
-Fluorkieselsäure
-(Kieselfluorwasserstoffsäure)
-Heptachlor
-Hexachlorbenzol
-Hexa-äthyl-tetraphosphat
-Blausäure, Lösungen mit
-mehr als 20%
-Cyanwasserstoffsäure
-Flusssäure
-(40% wässerig)
-Isopren
-Bleiverbindungen
-Lindan (Gammexan,
-HCH, BHC)
-Malathion
-Quecksilberverbindungen
-Metylalkohol (Methanol)
-Methylenchlorid
-Melasse
-Naphthalin
-(geschmolzen)
-Naphthylthioharnstoff
-(ANTU)
-Salpetersäure
-(90% rauchend)
-Oleum
-Parathion (E 605)
-
-9
+5.
 
 10
 
-Triphenylzinnacetat
-
 Schutz des ökologischen Gleichgewichts
 
-Paraquat
-Phenol
-Phosphorsäure
-Phosphor (elementar)
-Polynalogeniene
-Biphenyle
-Natrium-Pentachlorphenolat (Lösung)
-Styrol monomer
-Toluol
-Toluoldiisocyanat
-Toxaphen
-Tritolylphosphat
-(Trikresylphosphat)
-2, 4, 5-T (Trichlorphenol)
-3. Verflüssigte Gase
-(wenn als Massengut
-befördert)
-Acetaldehyd
-Ammoniak, wasserfrei
-Butadien
-Butan
-Butan/PropanMischungen
-Butylene
-Chlor
-Dimethylamin
-Äthylchlorid
-Äthan
-Äthylen
-Äthylenoxid
-Methan (LNG)
-Methylacetylen/Propadien-Mischung
-(mit 15–20%
-Propadien)
-
-Methylbromid
-Methylchlorid
-Propan
-Propylen
-Vinylchlorid, monomer
-Chlorwasserstoff,
-wasserfrei
-Fluorwasserstoff,
-wasserfrei
-Schwefeldioxid
-4. Radioaktive Stoffe
-Radioaktive Stoffe,
-zu denen unter anderem
-Elemente und
-Verbindungen gehören,
-deren Isotopen den
-Erfordernissen des
-Abschnitts 835 der
-Vorschriften für die
-sichere Beförderung
-radioaktiven Materials
-(revidierte Fassung von
-1973, veröffentlicht von
-der Internationalen
-Atomenergie-Organisation)
-unterliegen und die
-als Stoffe und/oder
-Material in Packungen
-vom Typ A, Packungen
-vom Typ B, als spaltbares
-Material oder als unter
-besonderen
-Vorkehrungen
-befördertes Material
-gelagert oder befördert
-werden können wie 60Co,
-13Cs, 226Ra, 239Pu, 235U.
+verflüssigte Gase, die in Kapitel 19 des Internationalen Code von 1983 für
+den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter
+Gase als Massengut (IGC-Code), in der jeweils geltenden Fassung, bezeichnet sind, wenn sie als Massengut befördert werden, und die Produkte, für die
+geeignete Vorbedingungen für die Beförderung von der Verwaltung und den
+beteiligten Hafenbehörden in Übereinstimmung mit Absatz 1.1.6 des IGCCode vorgeschrieben wurden.
