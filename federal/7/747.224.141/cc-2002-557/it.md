@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/557"
 title: "Regolamento del 29 novembre 2001 per il trasporto di materie pericolose sul Reno (ADNR)"
 short: "ADNR"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-20030101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ per il trasporto di materie pericolose sul Reno1
 747.224.141
 
 (ADNR)
-del 29 novembre 2001 (Stato 26 novembre 2002)
+del 29 novembre 2001 (Stato 28 dicembre 2004)
 
 Entrato in vigore il 1° gennaio 2003
 
 1
 
 Il testo di questo regolamento non è pubblicato, né nella RU, né nella RS. Estratti possono
-essere chiesti presso l’UFCL, Diffusione pubblicazioni, 3003 Berna (vedi RU 2002
-3649).
+essere chiesti presso l'UFCL, Vendita di pubblicazioni federali, 3003 Berna
+(vedi RU 2002 3649, 2004 3433 5393).
 
 1
 
