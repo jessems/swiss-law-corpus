@@ -4,31 +4,31 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2000-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000720-fr-pdf-a.pdf"
+version: "2000-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20001106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20001106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFE
 concernant le classement de pays importateurs
 dans les catégories de pays établies en relation
-avec la garantie contre les risques à l'exportation
+avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 15 février 2000 (Etat le 26 septembre 2000)
+du 15 février 2000 (Etat le 9 janvier 2001)
 
-Le Département fédéral de l'économie,
+Le Département fédéral de l’économie,
 Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
-à l'exportation1,
+à l’exportation1,
 arrête:
 
 Art. 1
-Le classement des pays importateurs dans les catégories de pays s'effectue conformément à l'annexe.
+Le classement des pays importateurs dans les catégories de pays s’effectue conformément à l’annexe.
 Art. 2
-1 L'ordonnance du DFE du 2 août 1999 concernant le classement de pays importa-
+1 L’ordonnance du DFE du 2 août 1999 concernant le classement de pays importa-
 
-teurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation2 est abrogée.
+teurs dans les catégories de pays établies en relation avec la garantie contre les risques à l’exportation2 est abrogée.
 2 La présente ordonnance entre en vigueur avec effet rétroactif au 31 janvier 2000.
 
 RO 2000 941
@@ -176,15 +176,15 @@ CO
 6
 2
 2
-4
+3
 5
 
 3
 
 2
 
-Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887) et du 30 août
-2000, en vigueur depuis le 20 juillet 2000 (RO 2000 2313).
+Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887), du 30 août
+2000 (RO 2000 2313) et du 30 nov. 2000 (RO 2001 22).
 
 946.111.6
 
@@ -295,7 +295,7 @@ IR
 2
 3
 7
-5
+4
 7
 1
 7
@@ -308,7 +308,7 @@ IR
 3
 1
 7
-7
+6
 6
 1
 1
@@ -450,7 +450,7 @@ OM
 5
 1
 6
-7
+6
 6
 7
 7
@@ -612,7 +612,7 @@ TT
 7
 7
 5
-4
+3
 2
 1
 6
