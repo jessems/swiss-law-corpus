@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040101-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Ordinanza
 concernente l’importazione e l’esportazione di formaggio
 tra la Svizzera e la Comunità europea
 (Ordinanza sul commercio di formaggio con la CE)
-dell’8 marzo 2002 (Stato 22 dicembre 2003)
+dell’8 marzo 2002 (Stato 30 marzo 2004)
 
 Il Consiglio federale svizzero,
-visto l’articolo 41 della legge del 29 aprile 19981 sull’agricoltura;
+visto l’articolo 41 della legge del 29 aprile 19981 sull’agricoltura,
 visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure economiche
-esterne;
+esterne,
 visti gli articoli 4 e 10 della legge del 9 ottobre 19863 sulla tariffa delle dogane,
 ordina:
 Art. 1
@@ -40,12 +40,11 @@ Art. 3
 Contingenti doganali
 
 1 I contingenti doganali esenti da dazio sono fissati nell’allegato 2.
-2 La
+2 La somma dei contingenti esenti da dazio è aumentata annualmente di 2500 ton-
 
-somma dei contingenti esenti da dazio è aumentata annualmente di 2500
-tonnellate nel quadro dell’accordo con la Comunità europea. Il Dipartimento federale dell’economia (Dipartimento) determina l’aumento dei singoli contingenti esenti
-da dazio, conformemente alle indicazioni della Comunità europea.
-
+nellate nel quadro dell’accordo con la Comunità europea. Il Dipartimento federale
+dell’economia (Dipartimento) determina l’aumento dei singoli contingenti esenti da
+dazio, conformemente alle indicazioni della Comunità europea.
 3 Le quote dei contingenti esenti da dazio sono aggiudicate all’asta. Ogni semestre
 
 l’Ufficio federale dell’agricoltura può aggiudicare il 50 per cento del contingente.
@@ -92,8 +91,7 @@ esclusivamente ai formaggi conformi alle disposizioni concernenti l’origine, f
 2 Per «certificato riconosciuto» per i formaggi fusi della voce di tariffa 0406.3010
 
 s’intendono i certificati d’origine previsti nel Protocollo n. 3 del 19 dicembre 1996
-relativo all’accordo tra la Confederazione Svizzera e la Comunità economica
-europea.
+relativo all’accordo tra la Confederazione Svizzera e la Comunità economica europea.
 Art. 6
 
 Abrogazione e modifica del diritto vigente
@@ -102,13 +100,11 @@ Abrogazione e modifica del diritto vigente
 
 1.
 
-l’ordinanza del 17 giugno 19967 concernente le aliquote di dazio del
-formaggio proveniente dalla Comunità europea;
+l’ordinanza del 17 giugno 19967 concernente le aliquote di dazio del formaggio proveniente dalla Comunità europea;
 
 2.
 
-l’ordinanza del 28 giugno 19788 concernente l’attestato richiesto per lo
-sdoganamento di formaggio in Austria;
+l’ordinanza del 28 giugno 19788 concernente l’attestato richiesto per lo sdoganamento di formaggio in Austria;
 
 3.
 
@@ -149,11 +145,9 @@ Art. 7
 
 Entrata in vigore e durata di validità
 
-1 La
+1 La presente ordinanza entra in vigore il 1° giugno 2002 con effetto sino al 31 mag-
 
-presente ordinanza entra in vigore il 1° giugno 2002 con effetto sino al
-31 maggio 2007.
-
+gio 2007.
 2 Il primo periodo di contingentamento decorre dall’entrata in vigore della presente
 
 ordinanza.
@@ -206,8 +200,8 @@ esente
 
 esente
 
-0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
 esente
+0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
 0406. 90 39 Aostataler Fontina, Parmigiano Reggiano, Grana Padano,
 Pecorino (Pecorino Romano, Fiore Sardo, altri Pecorino),
 Provolone
@@ -348,7 +342,7 @@ di dazio
 
 ex 0406. 10 90 Mozzarella
 
-700 t
+950 t
 
 esente
 
@@ -359,10 +353,11 @@ ex 0406. 10 90 Formaggi freschi
 (diversi dalla Mozzarella)
 0406. 30 10 Formaggi fusi, diversi da quelli
 grattugiati o in polvere
-ex 0406. 90 19 Formaggi a pasta molle (diversi da
-quelli menzionati nell’allegato 1)
+ex 0406. 90 19 Formaggi a pasta molle
+(diversi da quelli menzionati
+nell’allegato 1)
 
-3300 t
+4850 t
 
 esente
 
@@ -376,31 +371,26 @@ nell’allegato 5
 122
 
 ex 0406. 90 91 Provolone
-ex 0406. 90 99
-
 500 t
-
-esente
-
-123
-
+ex 0406. 90 99
 ex 0406. 90 91 Formaggi a pasta dura o semidura
+5700 t
 ex 0406. 90 99 (diversi da quelli menzionati
 nell’allegato 1, dal formaggio da
-fondere corrispondente
-alla descrizione dell’allegato 5
-e dal Provolone)
+fondere corrispondente alla descrizione dell’allegato 5 e dal Provolone)
 
-5000 t
-
-esente
+123
 
 11
 12
 
 6
 
-Aggiornato giusta il n. I dell’O del DFE del 2 mag. 2003 (RU 2003 1020).
+esente
+esente
+
+Aggiornato giusta i n. I delle O del DFE del 2 mag. 2003 (RU 2003 1020) e del
+12 mar. 2004, in vigore dal 1° giu. 2004 (RU 2004 1587).
 Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente doganale 07.5
 (RS 916.01).
 
@@ -744,6 +734,8 @@ ex 0406. 90 99 Bergkäse
 
 Voce di tariffa
 
+Commercio di formaggio con la CE
+
 0.94
 1.18
 1.47
@@ -825,37 +817,37 @@ Voce di tariffa
 
 ex 0406.90 19
 
-Denominazione:
+Denominazione
 
 Feta
 
-Zone di produzione:
+Zone di produzione
 
 Tracia, Macedonia, Tessaglia, Epiro, Grecia continentale,
 Peloponneso e dipartimento di Lesbo (Grecia)
 
 Forma, dimensioni e
-peso per forma:
+peso per forma
 
 Cubi o parallelepipedi ortogonali di varia grandezza
 
-Caratteristiche:
+Caratteristiche
 
 Formaggio a pasta molle senza crosta. Pasta bianca, molle
 ma soda e leggermente friabile, dal gusto leggermente
 agropiccante e salato-piccante. Formaggio prodotto
 unicamente con latte di pecora o con aggiunta di latte di
-capra fino a un massimo del 30 %, con una stagionatura di
-almeno due mesi.
+capra fino a un massimo del 30 %, con una stagionatura
+di almeno due mesi.
 
 Tenore di materie
 grasse nella sostanza
-secca:
+secca
 
 Almeno il 43 %
 
 Tenore di sostanza
-secca:
+secca
 
 Almeno il 44 %
 
@@ -864,22 +856,22 @@ Voce di tariffa
 
 ex 0406.90 19
 
-Denominazione:
+Denominazione
 
 Formaggio bianco in salamoia esclusivamente a base di latte
 di pecora, Paese d’origine, oppure: formaggio bianco in
 salamoia a base di latte di pecora o di capra, Paese d’origine.
 
-Zone di produzione:
+Zone di produzione
 
 Paesi membri dell’Unione europea
 
 Forma, dimensioni e
-peso per forma:
+peso per forma
 
 Cubi o parallelepipedi ortogonali di varia grandezza
 
-Caratteristiche:
+Caratteristiche
 
 Formaggio a pasta molle senza crosta. Pasta bianca, molle
 ma soda e leggermente friabile, dal gusto leggermente agropiccante e salato-piccante. Formaggio prodotto unicamente
@@ -888,12 +880,12 @@ massimo del 10 %, con stagionatura di almeno due mesi.
 
 Tenore di materie
 grasse nella sostanza
-secca:
+secca
 
 Almeno il 43 %
 
 Tenore di sostanza
-secca:
+secca
 
 Almeno il 44 %
 
@@ -912,23 +904,23 @@ Voce di tariffa
 
 ex 0406.90 91 e ex 0406.90 99
 
-Denominazione:
+Denominazione
 
 Manchego
 
-Zone di produzione:
+Zone di produzione
 
 Comunità autonoma di Castilla-La Mancha
 (province di Albacete, Ciudad Real, Cuenca e Toledo)
 
 Forma, dimensioni e
-peso per forma:
+peso per forma
 
-Forme cilindriche a facce pressoché piane. Altezza: da 7 a 12
-cm. Diametro: da 9 a 22 cm. Peso delle forme:
-da 1 a 3,5 kg.
+Forme cilindriche a facce pressoché piane. Altezza:
+da 7 a 12 cm. Diametro: da 9 a 22 cm.
+Peso delle forme: da 1 a 3,5 kg.
 
-Caratteristiche:
+Caratteristiche
 
 Crosta dura, giallina o nero-verdastra; pasta soda e compatta,
 di colore da bianco a giallo avorio, talvolta caratterizzata da
@@ -936,17 +928,17 @@ piccole aperture distribuite irregolarmente. Aroma e sapore
 caratteristici. Formaggio a pasta dura o semidura ottenuto
 esclusivamente con latte di pecora della razza Manchega
 crudo o pastorizzato, coagulato con caglio naturale o con
-altri enzimi coagulanti autorizzati e scaldato a una temperatura compresa tra 28 e 32oC per un periodo di 45–60 minuti.
+altri enzimi coagulanti autorizzati e scaldato a una temperatura compresa tra 28 e 32 oC per un periodo di 45–60 minuti.
 Stagionatura di almeno 60 giorni.
 
 Tenore di materie
 grasse nella sostanza
-secca:
+secca
 
 Almeno il 50 %
 
 Tenore di sostanza
-secca:
+secca
 
 Almeno il 55 %
 
@@ -955,22 +947,22 @@ Voce di tariffa
 
 ex 0406.90 99
 
-Denominazione:
+Denominazione
 
 Idiazabal
 
-Zone di produzione:
+Zone di produzione
 
 Province di Guipuzcoa, Navarra, Alava e Vizcaya
 
 Forma, dimensioni e
-peso per forma:
+peso per forma
 
 Forme cilindriche a facce pressoché piane. Altezza:
 da 8 a 12 cm. Diametro: da 10 a 30 cm. Peso delle forme:
 da 1 a 3 kg.
 
-Caratteristiche:
+Caratteristiche
 
 Crosta dura, di colore giallino o marrone scuro, nel caso in
 cui il formaggio è affumicato. Pasta soda di colore da bianco
@@ -978,24 +970,23 @@ a giallo avorio, talvolta caratterizzata da piccole aperture
 distribuite irregolarmente. Aroma e sapore caratteristici.
 Formaggio ottenuto esclusivamente con latte crudo delle
 pecore delle razze Lacha e Carranzana, coagulato con caglio
-
+naturale o con altri enzimi coagulanti autorizzati a una
+temperatura compresa tra 28 e 32oC per un periodo di
 11
 
 632.110.411
 
 Tariffe doganali
 
-naturale o con altri enzimi coagulanti autorizzati a una
-temperatura compresa tra 28 e 32oC per un periodo di
 20–45 minuti. Stagionatura di almeno 60 giorni.
 Tenore di materie
 grasse nella sostanza
-secca:
+secca
 
 Almeno il 45 %
 
 Tenore di sostanza
-secca:
+secca
 
 Almeno il 55 %
 
@@ -1004,37 +995,38 @@ Voce di tariffa
 
 ex 0406.90 91, ex 0406.90 99
 
-Denominazione:
+Denominazione
 
 Roncal
 
-Zone di produzione:
+Zone di produzione
 
 Valle di Roncal (Navarra)
 
 Forma, dimensioni e
-peso per forma:
+peso per forma
 
 Forme cilindriche a facce pressoché piane. Altezza:
 da 8 a 12 cm. Diametro e peso variabili.
 
-Caratteristiche:
+Caratteristiche
 
 Crosta dura, granulosa e grassa, color paglia. Pasta soda e
 compatta, di aspetto poroso ma senza occhi, di colore da
 bianco a giallo avorio. Aroma e sapore caratteristici.
 Formaggio a pasta dura o semidura, ottenuto esclusivamente
-con latte di pecora, coagulato con caglio naturale o con altri
-enzimi autorizzati a una temperatura compresa tra 32 e 37oC.
+con latte di pecora, coagulato con caglio naturale o con
+altri enzimi autorizzati a una temperatura compresa tra 32 e
+37 oC.
 
 Tenore di materie
 grasse nella sostanza
-secca:
+secca
 
 Almeno il 50 %
 
 Tenore di sostanza
-secca:
+secca
 
 Almeno il 60 %
 
@@ -1043,23 +1035,23 @@ Voce di tariffa
 
 ex 0406.90 91
 
-Denominazione:
+Denominazione
 
 Paese d’origine, p. es. formaggio da fondere tedesco o
 formaggio da fondere francese
 
-Zone di produzione:
+Zone di produzione
 
 Paesi membri dell’Unione europea
 
 Forma, dimensioni e
-peso per forma:
+peso per forma
 
 Forme o blocchi. Altezza da 5,5 a 8 cm;
 diametro da 28 a 42 cm o larghezza da 28 a 36 cm.
 Peso delle forme: da 4,5 a 7,5 kg.
 
-Caratteristiche:
+Caratteristiche
 
 Formaggio a pasta semidura e crosta compatta, di colore da
 giallo dorato a marrone chiaro, talvolta con macchie
@@ -1068,6 +1060,7 @@ di colore avorio o giallastro, compatta ma talvolta
 caratterizzata da qualche apertura. Sapore e aroma
 caratteristici, da dolci a decisi. Prodotto con latte vaccino
 pastorizzato, trattato termicamente o crudo, coagulato con
+fermenti lattici o altri prodotti coagulanti. La cagliata viene
 
 12
 
@@ -1075,17 +1068,16 @@ Commercio di formaggio con la CE
 
 632.110.411
 
-fermenti lattici o altri prodotti coagulanti. La cagliata viene
 pressata e, in generale, si procede al lavaggio dei grani.
 Durata della stagionatura di almeno 8 settimane.
 Tenore di materie
 grasse nella sostanza
-secca:
+secca
 
 Almeno il 45 %
 
 Tenore di sostanza
-secca:
+secca
 
 Almeno il 55 %
 
