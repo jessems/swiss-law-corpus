@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Verordnung vom 8. März 2002 über die Zollansätze für Waren im Verkehr mit der EFTA und der EG (Freihandelsverordnung)"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20020601-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit der EFTA und der EG
 632.421.0
 
 (Freihandelsverordnung)
-vom 8. März 2002 (Stand am 4. Juni 2002)
+vom 8. März 2002 (Stand am 25. März 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821 über
@@ -340,9 +340,9 @@ in Kraft tritt.
 
 Freihandelsverordnung
 
-Anhang 1
+Anhang 122
 (Art. 1)
-Tarif-Nr.22
+Tarif-Nr.23
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -377,12 +377,10 @@ anwendbar
 1090
 9019/
 0508. 0010
-0508. 0099/
-0510. 0000
-0602. 1000
-22
 
+22
 23
+
 24
 25
 26
@@ -390,6 +388,7 @@ anwendbar
 28
 29
 30
+31
 
 für EFTA-Staaten
 Normaltarif minus
@@ -402,9 +401,9 @@ frei
 10.—
 frei
 
-23
-
 24
+
+25
 
 10.—
 10.—
@@ -415,33 +414,31 @@ frei
 10.—
 9.—
 
-25
 26
 27
+28
 
-bT28
+bT29
 100.—
 
 frei
 bT
 100.—
 
+31
+
+frei
+frei
+frei
+frei
+frei
+
 30
 
 frei
-frei
-frei
-frei
-frei
 
-29
-
-frei
-frei
-
-frei
-frei
-
+Bereinigt durch Anhang Ziff. 4 der V vom 26. Febr. 2003, in Kraft seit 1. April 2003
+(AS 2003 529).
 Texte zu den in der Spalte Tarif-Nr. aufgeführten Nummern siehe SR 632.10 Anhang
 bzw. im Schweizerischen Generaltarif (publiziert im Internet unter: www.zoll.admin.ch)
 oder im Schweizerischen Gebrauchszolltarif D3 (Bezug bei der Oberzolldirektion, 3003
@@ -470,6 +467,9 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+0508. 0099/
+0510. 0000
+0602. 1000
 2011/2049
 2051/2059
 2071/2072
@@ -517,10 +517,7 @@ anwendbar
 5900
 6011
 9050
-0710. 4000
-8090
 
-31
 32
 
 8
@@ -530,7 +527,10 @@ Normaltarif minus
 
 anwendbar
 
-31
+frei
+
+frei
+frei
 
 frei
 
@@ -546,74 +546,69 @@ frei
 
 frei
 
-31
-31
-
-31
-31
-31
-
-frei
-frei
-frei
-
-frei
-frei
-31
-31
+32
 31
 31
 
 31
+31
+31
 
+frei
+frei
+frei
+
+frei
+frei
+31
+31
+31
 31
 
 31
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
+31
+
+31
 
 frei
 frei
 2.50
 
+31
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 
-bT
-
-bT
-
-31
-32
+frei
 
 im Rahmen einer jährlichen Menge gemäss Anhang 2 = frei
-ex 0710.8090: essbare Pilze = frei
 
 Normaltarif minus
 
@@ -627,6 +622,8 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+0710. 4000
+8090
 0711. 2000
 9000
 0712. 9081/9089
@@ -667,9 +664,7 @@ anwendbar
 9090
 1501. 0018/0019
 0028/0029
-1502. 0091/0099
-1504. 1010
-1098/1099
+
 33
 34
 35
@@ -679,74 +674,77 @@ anwendbar
 39
 40
 41
-
-34
 
 für EFTA-Staaten
 Normaltarif minus
 
 anwendbar
 
-Normaltarif minus
+bT
 
-33
-34
+bT
+
 35
 
+34
+34
+36
+
+33
+
+Normaltarif minus
+
 frei
 frei
 frei
+37
+
+frei
+
 36
 
 frei
-
-36
-
-frei
 frei
 
-37
-37
-37
-
-frei
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 38
+37
+37
+
+frei
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 39
-
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 40
-40
+
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 41
+40
 
-frei
-frei
-
+ex 0710.8090: essbare Pilze = frei
 ex 0711.2000: schwarze = frei
 ex 0711.9000: Zuckermais = Fr. 3.—
 ex 0712.9081/9089: Knoblauch, unvermischt = frei
@@ -755,7 +753,6 @@ im Rahmen einer jährlichen Menge gemäss Anhang 2 = frei
 ex 1302.1900: Vanille-Oleoresin = frei
 ex 1302.3100/3900: Waren dieser Nummern, chemisch modifiziert = frei
 ex 1501.0018/0019, 0028/0029: Waren zu technischen Zwecken = frei
-ex 1502.0091/0099: Waren zu technischen Zwecken = frei
 
 9
 
@@ -769,6 +766,9 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+1502. 0091/0099
+1504. 1010
+1098/1099
 2091/2099
 3091/3099
 1505. 0019
@@ -799,7 +799,8 @@ anwendbar
 1604. 1100/
 1605. 9000
 1702. 5000
-9029
+.
+9024
 1704. 1010/1030
 9010/9031
 9032
@@ -808,8 +809,6 @@ anwendbar
 1805. 0000
 1806. 1010/1020
 2011/2019
-2091/9029
-
 42
 43
 44
@@ -828,36 +827,40 @@ anwendbar
 
 Normaltarif minus
 
-frei
-frei
-frei
-frei
-
 42
 
+frei
+frei
+frei
+frei
+frei
+frei
+
+43
+
 54.55
 77.75
 54.55
 77.75
 
-43
+44
 
 12.—
 frei
 frei
+47
 46
 46
-46
-
-44
 
 45
+
+46
 46
 46
 46
 
 5.—
-47
+48
 47
 
 frei
@@ -867,34 +870,27 @@ frei
 frei
 frei
 
-48
-
-frei
-
-frei
-frei
-
 49
 
-49
-
-bT
-bT
-
-bT
-bT
+frei
 frei
 bT
-
 bT
 bT
 bT
 
 frei
+frei
+frei
 bT
+bT
+frei
+bT
+frei
 bT
 bT
 
+ex 1502.0091/0099: Waren zu technischen Zwecken = frei
 ex 1506.0091/0099: zu technischen Zwecken = frei
 ex 1510.0091/0099: Öl, aus Olivenrückständen mit chemischen Mitteln extrahiert, zu
 technischen Zwecken = frei
@@ -904,7 +900,6 @@ ex 1516.2010/2099: hydriertes Rizinusöl (sog. Opalwachs) = frei
 ex 1518.0098/0099: Linoxyn = frei,
 ex 1603.0000: Extrakte aus Fleisch von Walen, Extrakte und Säfte von Krebstieren,
 Weichtieren oder anderen wirbellosen Wassertieren, Säfte von Fischen = frei
-ex 1702.9029: Maltose chemisch rein = frei
 
 632.421.0
 
@@ -916,6 +911,7 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+2091/9029
 1901. 1011/1022
 2081/2082
 2083
@@ -964,6 +960,7 @@ anwendbar
 54
 
 bT
+bT
 
 50
 
@@ -1009,6 +1006,7 @@ Normaltarif minus
 
 anwendbar
 
+bT
 bT
 bT
 bT
