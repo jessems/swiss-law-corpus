@@ -4,8 +4,8 @@ sr: "747.224.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1650_1650_1650"
 title: "Verordnung vom 2. April 1998 über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1650_1650_1650/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1650_1650_1650-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1650_1650_1650/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1650_1650_1650-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Verordnung
 über die Inkraftsetzung
 der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-vom 2. April 1998 (Stand am 8. Juni 1999)
+vom 2. April 1998 (Stand am 28. Dezember 2000)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
 gestützt auf Artikel 28 Absatz 1 des Bundesgesetzes vom 3. Oktober 19751 über die
 Binnenschifffahrt,
-in Ausführung der Artikel 2 und 7 der Übereinkunft vom 10. Mai 1879 2 zwischen
+in Ausführung der Artikel 2 und 7 der Übereinkunft vom 10. Mai 18792 zwischen
 der Schweiz und dem Grossherzogtum Baden betreffend den Wasserverkehr auf dem
 Rheine von Neuhausen bis unterhalb Basel,
 verordnet:
@@ -45,14 +45,14 @@ der erste Teil, § 12.01 des zweiten Teils, der dritte Teil und die Anlagen 1, 3
 
 b.
 
-die Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 4;
+die Rheinschiffsuntersuchungsordnung vom 18. Mai 19944;
 
 c.
 
 die Verordnung vom 15. Februar 19945 über die Beförderung gefährlicher
 Güter auf dem Rhein (ADNR);
 
-d.6 die Verordnung vom 4. März 1999 7 über die Erteilung von Radarpatenten;
+d.6 die Verordnung vom 4. März 19997 über die Erteilung von Radarpatenten;
 e.
 
 die Vorschriften vom 31. Mai 19908 über die Farbe und Lichtstärke der
@@ -95,8 +95,7 @@ und die Prüfbedingungen für Wendeanzeiger in der Rheinschifffahrt;
 
 h.
 
-die auf Grund der in den Buchstaben a–c11 genannten Verordnungen
-erlassenen Anordnungen vorübergehender Art;
+die auf Grund der in den Buchstaben a–c11 genannten Verordnungen erlassenen Anordnungen vorübergehender Art;
 
 i.
 
@@ -104,9 +103,7 @@ die Verordnung vom 28. November 198512 über die Erteilung des Dreisprachenstemp
 
 k.
 
-die Vorschriften vom 19. Mai 198913 für den Einbau und die
-Funktionsprüfung von Navigationsradaranlagen und Wendeanzeigern in der
-Rheinschifffahrt.
+die Vorschriften vom 19. Mai 198913 für den Einbau und die Funktionsprüfung von Navigationsradaranlagen und Wendeanzeigern in der Rheinschifffahrt.
 
 2 Soweit jedoch die zu dieser Verordnung gehörende Anlage abweichende Bestim-
 
@@ -180,8 +177,7 @@ Mittleren Rheinbrücke in Basel sowie
 2.
 
 Schiffsausweise nach Artikel 13 des Bundesgesetzes vom 3. Oktober 197516
-über die Binnenschifffahrt und Zulassungen nach Artikel 14.01 der
-Bodensee-Schifffahrts-Ordnung vom 13. Januar 1976 17
+über die Binnenschifffahrt und Zulassungen nach Artikel 14.01 der Bodensee-Schifffahrts-Ordnung vom 13. Januar 197617
 
 die von den zuständigen Behörden erteilt worden sind, auch im Geltungsbereich dieser Verordnung anerkannt.
 2 Absatz 1 gilt nicht für Genehmigungen, die für einzelne Fahrten erteilt werden.
@@ -190,10 +186,10 @@ Art. 7
 
 Zuständige Behörde
 
-1
+1 Die Kantone Basel-Stadt, Basel-Landschaft und Aargau sind, jeder für sein Ho-
 
-Die Kantone Basel-Stadt, Basel-Landschaft und Aargau sind, jeder für sein
-Hoheitsgebiet, unter Vorbehalt der folgenden Bestimmungen mit dem Vollzug dieser Verordnung beauftragt. Sie bezeichnen die dafür zuständige Behörde.
+heitsgebiet, unter Vorbehalt der folgenden Bestimmungen mit dem Vollzug dieser
+Verordnung beauftragt. Sie bezeichnen die dafür zuständige Behörde.
 2 Für den Vollzug der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199318
 
 gelten insbesondere:
@@ -241,8 +237,7 @@ Rheinschiffahrt
 a.
 
 Zuständige Behörden im Sinne der folgenden Artikel und Randnummern
-(Rn) der Verordnung vom 15. Februar 1994 über die Beförderung
-gefährlicher Güter auf dem Rhein (ADNR) sind:
+(Rn) der Verordnung vom 15. Februar 1994 über die Beförderung gefährlicher Güter auf dem Rhein (ADNR) sind:
 1. Das Bundesamt für Wasserwirtschaft für:
 Artikel 3
 2. Die Rheinschifffahrtsdirektion Basel für:
@@ -319,8 +314,8 @@ Inkraftsetzung der Schiffahrtspolizeiverordnung Basel-Rheinfelden
 747.224.211
 
 5 Für den Vollzug der Verordnung vom 28. November 198521 über die Erteilung des
-Dreisprachenstempels oder Dreisprachenvermerks an Rheinschiffer gilt insbesondere:
 
+Dreisprachenstempels oder Dreisprachenvermerks an Rheinschiffer gilt insbesondere:
 Zuständige Behörde im Sinne von Artikel 5 ist das Polizei- und Militärdepartement
 des Kantons Basel-Stadt, Kontrollbüro, Pass-Abteilung, Fremdenpolizei, 4001 Basel
 Art. 8
@@ -353,7 +348,7 @@ SR 747.224.151
 
 Rheinschiffahrt
 
-Anlage
+Anlage23
 
 Abschnitt 1:
 Besondere Vorschriften für die Strecke zwischen der Mittleren
@@ -375,25 +370,26 @@ Vermeidung von Wellenschlag
 
 1 Auf der Strecke zwischen der Mittleren Rheinbrücke in Basel und der Strassen-
 
-brücke Rheinfelden haben die Fahrzeuge, ausgenommen Kleinfahrzeuge ohne
-eigene Triebkraft, unbeschadet des Paragraphen 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199323 zur Schonung der Ufer möglichst in der Mitte
-des Stromes zu fahren und schädliche Sogwirkungen und Wellenschlag zu vermeiden.
+brücke Rheinfelden haben die Fahrzeuge, ausgenommen Kleinfahrzeuge ohne eigene Triebkraft, unbeschadet des Paragraphen 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199324 zur Schonung der Ufer möglichst in der Mitte des
+Stromes zu fahren und schädliche Sogwirkungen und Wellenschlag zu vermeiden.
 2 Kleinfahrzeuge mit eigener Triebkraft haben ihre Geschwindigkeit insbesondere
-
 beim An- und Ablegen so einzurichten, dass niemand gestört, behindert, gefährdet
 oder geschädigt wird.
+
 Art. 3
 
 Fahrverbot bei Hochwasser
 
-1 Auf der Strecke Mittlere Rheinbrücke in Basel bis unterer Schleusenvorhafen
+1 Auf der
 
-Birsfelden ist die Schifffahrt bei Erreichen oder Überschreiten des Wasserstandes
-am Pegel Rheinfelden von 4.30 m verboten.
+Strecke Mittlere Rheinbrücke in Basel bis unterer Schleusenvorhafen
+Birsfelden ist die Gross- und Kleinschifffahrt bei Erreichen oder Überschreiten des
+Wasserstandes am Pegel Rheinfelden von 4.30 m verboten.
+
 2 Auf der Strecke oberer Schleusenvorhafen Birsfelden bis Strassenbrücke Rheinfel-
 
-den ist die Schifffahrt bei Erreichen oder Überschreiten des Wasserstandes am Pegel
-Rheinfelden von 4.50 m verboten.
+den ist die Kleinschifffahrt bei Erreichen oder Überschreiten des Wasserstandes am
+Pegel Rheinfelden von 4.30 m, die Grossschifffahrt bei Erreichen oder Überschreiten des Wasserstandes am Pegel Rheinfelden von 4.50 m verboten.
 3 Die zuständige Behörde kann für den Bereich von Hafen- und Umschlagsanlagen
 
 Ausnahmen zulassen.
@@ -404,30 +400,31 @@ Besondere Wassersportarten
 1 Das Wasserskifahren, das Wellenbrettfahren, das Fahren mit Wassermotorrädern
 
 (Kleinfahrzeuge, die als Personal Water Craft wie «Wasserbob», «Wasserscooter»,
-«Jetbike» oder «Jetski» bezeichnet werden oder sonstige gleichartige Fahrzeuge),
-das Schleppen von Schleppgeräten (z.B. «Bananaboats»), das Schleppen von Flug23
+23
+24
 
 6
 
+Bereinigt gemäss Ziff. I der V des UVEK vom 21. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3008).
 SR 747.224.111
 
 Inkraftsetzung der Schiffahrtspolizeiverordnung Basel-Rheinfelden
 
 747.224.211
 
-drachen, Drachenfallschirmen und ähnlichen Geräten sowie die Verwendung unbemannter Schleppgeräte ist verboten.
+«Jetbike» oder «Jetski» bezeichnet werden oder sonstige gleichartige Fahrzeuge),
+das Schleppen von Schleppgeräten (z.B. «Bananaboats»), das Schleppen von Flugdrachen, Drachenfallschirmen und ähnlichen Geräten sowie die Verwendung unbemannter Schleppgeräte ist verboten.
 2 Abweichend von Absatz 1 kann die zuständige Behörde das Fahren mit Wasserski
 
 auf entsprechend gekennzeichneten Wasserflächen bis zu einer Höchstgeschwindigkeit von 40 km/h zulassen. Die Kennzeichnung erfolgt mit den Tafelzeichen E 17
-der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199324.
+der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199325.
 3 Das Fahren auf den nach Absatz 2 zugelassenen Wasserflächen ist nur zulässig
 
 1.
 
-in der Zeit von Sonnenaufgang bis Sonnenuntergang, sofern nicht durch
-zusätzliche Schilder zu den Tafelzeichen E 17 der Anlage 7 der
-Rheinschiffffahrtspolizeiverordnung vom 1. Dezember 1993 bestimmte
-Zeiten festgesetzt sind und
+in der Zeit von Sonnenaufgang bis Sonnenuntergang, sofern nicht durch zusätzliche Schilder zu den Tafelzeichen E 17 der Anlage 7 der Rheinschiffffahrtspolizeiverordnung vom 1. Dezember 1993 bestimmte Zeiten festgesetzt
+sind und
 
 2.
 
@@ -463,7 +460,7 @@ Ein Abdruck dieser Verordnung muss sich in ihrer jeweils geltenden Fassung an
 Bord eines jeden Fahrzeuges, mit Ausnahme der Kleinfahrzeuge und Schubleichter,
 befinden.
 
-24
+25
 
 SR 747.224.111
 
@@ -503,15 +500,14 @@ Art. 8
 
 1 Das Überholen ist, mit Ausnahme von Kleinfahrzeugen, verboten.
 2 Kleinfahrzeuge, zu Berg fahrende Fahrgastschiffe und Hafenschleppboote ohne
-
 Anhang sowie Behördenfahrzeuge dürfen überholen, sofern dadurch die Sicherheit
 des Verkehrs nicht beeinträchtigt wird.
+
 Art. 9
 
 Mindestgeschwindigkeit
 
-Fahrzeuge mit Maschinenantrieb sowie Schlepp- und Schubverbände müssen, unbeschadet des Paragraphen 6.20 der Rheinschifffahrtspolizeiverordnung vom 1.
-Dezember 199325, in der Bergfahrt eine Mindestgeschwindigkeit von 4 km/h, gegen
+Fahrzeuge mit Maschinenantrieb sowie Schlepp- und Schubverbände müssen, unbeschadet des Paragraphen 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199326, in der Bergfahrt eine Mindestgeschwindigkeit von 4 km/h, gegen
 das Ufer gemessen, einhalten.
 Art. 10
 
@@ -525,9 +521,9 @@ Antrieb die Strecke von der Mittleren Rheinbrücke bis oberhalb der Wettsteinbr�
 in Basel grundsätzlich nur mit Schlepphilfe befahren.
 2 Von der Schlepphilfe sind befreit: einmotorige Güter- und Tankmotorschiffe sowie
 
-Schubverbände, sofern pro geladene Tonne eine Antriebsleistung von 1.47 kW vorhanden ist. Solche, sowie unbeladene Fahrzeuge dürfen auch zu Schlepphilfezwekken verwendet werden.
+Schubverbände, sofern pro geladene Tonne eine Antriebsleistung von 1.47 kW vorhanden ist. Solche, sowie unbeladene Fahrzeuge dürfen auch zu Schlepphilfezwecken verwendet werden.
 
-25
+26
 
 8
 
@@ -571,9 +567,7 @@ vorhäfen (bei Augst: das Fahrwasser zwischen der Ergolz-Mündung und dem oberen
 Schleusentor und der Unterwasserkanal vom unteren Schleusentor bis zu seiner
 Mündung) ist verboten.
 2 Die aus den Schleusenvorhäfen ausfahrenden Fahrzeuge haben Vorfahrt.
-3
-
-Wird auf der linksrheinisch bei Rhein-km 162.13 gelegenen Ölumschlaginsel
+3 Wird auf der linksrheinisch bei Rhein-km 162.13 gelegenen Ölumschlaginsel
 rheinaufwärts rotes Licht gezeigt, ist die Einfahrt in den oberen Schleusenvorhafen
 Birsfelden für alle Fahrzeuge verboten.
 4 Wird an der am linksrheinischen Uferbereich oberhalb der Ergolz-Mündung bei
@@ -590,8 +584,8 @@ Schleuse Birsfelden
 162.00 die rechtsrheinische Fahrwasserseite zu halten.
 2 Der Beginn der Strecke mit vorgeschriebenem Kurs wird beim Oberhaupt der
 
-Schleuse Birsfelden durch das Schifffahrtszeichen B. 3 a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199326 angezeigt.
-26
+Schleuse Birsfelden durch das Schifffahrtszeichen B. 3 a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199327 angezeigt.
+27
 
 SR 747.224.111
 
@@ -601,9 +595,7 @@ SR 747.224.111
 
 Rheinschiffahrt
 
-3 Das Ende der Strecke mit vorgeschriebenem Kurs wird rechtsrheinisch bei Rhein-
-
-km 162.00 durch das Schifffahrtszeichen E. 11 der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 angezeigt.
+3 Das Ende der Strecke mit vorgeschriebenem Kurs wird rechtsrheinisch bei Rheinkm 162.00 durch das Schifffahrtszeichen E. 11 der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 angezeigt.
 4
 
 Bergfahrer dürfen innerhalb des Stromabschnittes nach der Ausfahrt aus der
@@ -620,23 +612,18 @@ Fahrstrecke mit vorgeschriebenem Kurs im Oberwasserbereich der
 Schleuse Augst
 
 1 Bergfahrer haben nach der Ausfahrt aus der Schleuse Augst bis Rhein-km 154.42
-
 (Fähre Herten–Kaiseraugst) die rechtsrheinische Fahrwasserseite zu halten.
 2 Der Beginn der Strecke mit vorgeschriebenem Kurs wird beim Oberhaupt der
-
-Schleuse Augst durch das Schifffahrtszeichen B. 3 a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199327 angezeigt.
-3 Das Ende der Strecke mit vorgeschriebenem Kurs wird rechtsrheinisch bei Rhein-
-
-km 154.42 (Fähre-Steiger) durch das Schifffahrtszeichen E. 11 der Anlage 7 der
+Schleuse Augst durch das Schifffahrtszeichen B. 3 a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199328 angezeigt.
+3 Das Ende der Strecke mit vorgeschriebenem Kurs wird rechtsrheinisch bei Rheinkm 154.42 (Fähre-Steiger) durch das Schifffahrtszeichen E. 11 der Anlage 7 der
 Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 angezeigt.
+
 Art. 15
 
 Schleusenbetriebszeit
 
 1 Die Schleusen Birsfelden und Augst werden von 05.00 bis 21.00 Uhr betrieben.
-2 Fahrzeuge, die bei Ablauf der Betriebszeit schleusungsbereit in den Schleusenvor-
-
-häfen Birsfelden liegen, werden jeweils noch geschleust.
+2 Fahrzeuge, die bei Ablauf der Betriebszeit schleusungsbereit in den Schleusenvorhäfen Birsfelden liegen, werden jeweils noch geschleust.
 3 In die Schleusenvorhäfen Birsfelden dürfen nur Fahrzeuge einfahren, die beab-
 
 sichtigen, die Schleuse unter Einhaltung ihres Schleusenranges zu durchfahren.
@@ -654,10 +641,9 @@ spätestens bis 19.00 Uhr beim Schleusenmeister anzumelden.
 
 halbe Stunde überschritten wird.
 3 Wird die Fahrt zu einer angemeldeten Schleusung nicht angetreten oder wird sie
-
 abgebrochen, ist die Anmeldung unverzüglich zurückzuziehen.
 
-27
+28
 
 10
 
@@ -675,8 +661,8 @@ Stilliegen in den Schleusenvorhäfen
 
 des Schleusenmeisters anlegen oder stilliegen; die Weiterfahrt ist dem Schleusenmeister unter Angabe der Abfahrtszeit mitzuteilen.
 2 Innerhalb der Schleusenvorhäfen Augst ist das Anlegen und Stilliegen verboten.
-
 Von diesem Verbot ausgenommen sind:
+
 a.
 
 Fahrgastschiffe, die fahrplanmässig die im Nahbereich der oberen Schleusenausfahrt gelegene Schiffsstation anlaufen,
@@ -711,7 +697,7 @@ Art. 20
 
 Allgemeine Liegeplätze auf der Reede Birsfelden/Au
 
-Für Fahrzeuge, die keine Zeichen nach Paragraph 3.14 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199328 bei Tage führen müssen, wird als Liegeplatz
+Für Fahrzeuge, die keine Zeichen nach Paragraph 3.14 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199329 bei Tage führen müssen, wird als Liegeplatz
 bestimmt:
 Liegeplatz «Kantine», am linken Ufer, von Rhein-km 160.71 bis Rhein-km 161.09.
 Art. 21
@@ -719,10 +705,10 @@ Art. 21
 Liegeplätze für Fahrzeuge, die bestimmte feuergefährliche Stoffe
 befördern
 
-Für Fahrzeuge, die einen blauen Kegel nach Paragraph 3.14 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199329 bei Tage führen müssen, wird als Liegeplatz bestimmt:
+Für Fahrzeuge, die einen blauen Kegel nach Paragraph 3.14 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199330 bei Tage führen müssen, wird als Liegeplatz bestimmt:
 Der Liegeplatz «Waldhaus», am linken Ufer,
-28
 29
+30
 
 SR 747.224.111
 SR 747.224.111
@@ -745,14 +731,12 @@ Art. 23
 Belegen der Ölumschlaginseln bei Rhein-km 160.55 und
 Rhein-km 162.13, linkes Ufer
 
-1 Die uferseitigen Tankschiff-Umschlagsanlagen bei Rhein-km 160.55 und Rhein-
-
-km 162.13 dürfen nur mit einer Tankschiffsbreite belegt werden. Das Belegen mit
+1 Die uferseitigen Tankschiff-Umschlagsanlagen bei Rhein-km 160.55 und Rheinkm 162.13 dürfen nur mit einer Tankschiffsbreite belegt werden. Das Belegen mit
 zwei Schiffsbreiten bedarf einer besonderen Bewilligung der Rheinschifffahrtsdirektion Basel.
 2 Die Ölumschlaginseln bei Rhein-km 160.55 und Rhein-km 162.13 dürfen land-
 
-und wasserseits in allen Fällen nur mit einer Tankschiffsbreite belegt werden.
-Solange eine der uferseitigen Tankschiff-Umschlagsanlagen nach Ziffer 1 zweischiffig belegt ist, dürfen landseits dieser Ölumschlaginsel keine Fahrzeuge anlegen.
+und wasserseits in allen Fällen nur mit einer Tankschiffsbreite belegt werden. Solange eine der uferseitigen Tankschiff-Umschlagsanlagen nach Ziffer 1 zweischiffig
+belegt ist, dürfen landseits dieser Ölumschlaginsel keine Fahrzeuge anlegen.
 Art. 24
 
 Umschlagstelle im Bereich der Mündung des oberen
@@ -762,7 +746,6 @@ Schleusenvorhafens Birsfelden, linkes Ufer
 
 Die Umschlagstelle im Bereich der Mündung zum oberen Schleusenvorhafen
 Birsfelden darf nur mit einer Schiffsbreite belegt werden.
-
 2 Innerhalb dieser Umschlagstelle dürfen Fahrzeuge nur Bug zu Berg anlegen.
 
 12
