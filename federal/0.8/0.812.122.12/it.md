@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocollo aggiuntivo del 12 settembre 2002 alla Convenzione contro il doping"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050201-it-pdf-a.pdf"
+version: "2005-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 7 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 4 ottobre 2004
 Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 25 gennaio 2005)
+(Stato 5 aprile 2005)
 
 Le Parti
 del presente Protocollo aggiuntivo alla Convenzione contro il doping (STE n° 135),
@@ -137,8 +137,9 @@ Art. 5
 Entrata in vigore
 
 1. Il presente Protocollo entra in vigore il primo giorno del mese che segue lo scadere
-del periodo di tre mesi successivo alla data in cui cinque Stati contraenti della Convenzione avranno espresso il loro accordo ad essere vincolati dal Protocollo giusta le
-disposizioni dell’articolo 4.
+del periodo di tre mesi successivo alla data in cui cinque Stati contraenti della
+Convenzione avranno espresso il loro accordo ad essere vincolati dal Protocollo
+giusta le disposizioni dell’articolo 4.
 2. Per ogni Stato che esprima successivamente il suo accordo ad essere vincolato dal
 Protocollo, quest’ultimo entrerà in vigore il primo giorno del mese che segue lo
 scadere del periodo di tre mesi successivo alla data della firma o del deposito dello
@@ -149,9 +150,10 @@ Adesione
 
 1. Dal momento in cui il presente Protocollo è aperto alla firma, potrà aderirvi ogni
 Stato che ha aderito alla Convenzione.
-2. L’adesione avviene mediante il deposito, presso il Segretario Generale del Consiglio d’Europa, di uno strumento d’adesione ed avrà effetto il primo giorno del mese
-che segue lo scadere del periodo di tre mesi successivo alla data del deposito dello
-strumento d’adesione.
+2. L’adesione avviene mediante il deposito, presso il Segretario Generale del
+Consiglio d’Europa, di uno strumento d’adesione ed avrà effetto il primo giorno del
+mese che segue lo scadere del periodo di tre mesi successivo alla data del deposito
+dello strumento d’adesione.
 Art. 7
 
 Campo di applicazione
@@ -225,70 +227,100 @@ aderire alla Convenzione.
 
 Conv. contro il doping – Prot. aggiuntivo
 
-Campo d’applicazione del protocollo il 10 novembre 2004
+Campo d'applicazione il 16 febbraio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Firmato senza riserva di
-ratifica (F)
+ratificazione (F)
 
 Austria
 Azerbaigian
+Cipro
 Danimarca
+Estonia
 Islanda
 Lettonia
+Lituania
 Monaco
 Norvegia
+Repubblica Ceca
+Slovacchia
 Svezia
 Svizzera
 Tunisia
+Ucraina
 
 3 febbraio
 11 febbraio
+15 dicembre
 12 settembre
+26 novembre
 30 marzo
 9 dicembre
+9 novembre
 28 novembre
 12 settembre
+12 gennaio
+11 gennaio
 12 settembre
 4 ottobre
 26 febbraio
+4 novembre
 
 Entrata in vigore
 
 2004
 2004
+2004
 2002 F
 2004 F
+2004 F
 2003
+2004
 2003
 2002 F
+2005
+2005
 2002 F
 2004
 2004 A
+2004
 
 1° giugno
 1° giugno
 1° aprile
+1° aprile
+1° marzo
 1° luglio
 1° aprile
+1° marzo
 1° aprile
 1° aprile
+1° maggio
+1° maggio
 1° aprile
 1° febbraio
 1° giugno
+1° marzo
 
-2004
-2004
-2004
-2004
-2004
-2004
 2004
 2004
 2005
 2004
+2005
+2004
+2004
+2005
+2004
+2004
+2005
+2005
+2004
+2005
+2004
+2005
 
 5
 
