@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz)"
 lang: "de"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20010301-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 172.222.0
 
 (PKB-Gesetz)
-vom 23. Juni 2000 (Stand am 13. März 2001)
+vom 23. Juni 2000 (Stand am 22. Juli 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 111, 113 und 173 Absatz 2 der Bundesverfassung1,
@@ -50,23 +50,7 @@ d.
 der dezentralisierten Verwaltungseinheiten nach Artikel 2 Absatz 3 RVOG,
 sofern die spezialgesetzlichen Bestimmungen nichts anderes vorsehen;
 
-e.
-
-der eidgenössischen Schieds- und Rekurskommissionen nach den Artikeln
-71a–71c des Verwaltungsverfahrensgesetzes vom 20. Dezember 19686;
-
-f.
-
-der Eidgenössischen Gerichte nach dem Bundesrechtspflegegesetz vom
-16. Dezember 19437;
-
-g.
-
-der angeschlossenen Organisationen nach Artikel 2.
-
-2 Dieses Gesetz gilt nicht für die von der Bundesversammlung nach Artikel 168
-
-Absatz 1 der Bundesverfassung gewählten Personen.
+e.6 des Bundesstrafgerichts sowie der eidgenössischen Schieds- und Rekurskommissionen nach den Artikeln 71a–71c des Bundesgesetzes vom 20. Dezember 19687 über das Verwaltungsverfahren, einschliesslich der Richterinnen und Richter;
 
 AS 2001 707
 1
@@ -80,17 +64,30 @@ SR 171.11
 5
 SR 783.1
 6
-SR 172.021
+Fassung gemäss Anhang Ziff. 6 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. Aug. 2003 (SR 173.71).
 7
-SR 173.110
+SR 172.021
 
 1
 
 172.222.0
 
-Art. 2
-
 Pensionskasse des Bundes
+
+f.
+
+der Eidgenössischen Gerichte nach dem Bundesrechtspflegegesetz vom
+16. Dezember 19438;
+
+g.
+
+der angeschlossenen Organisationen nach Artikel 2.
+
+2 Dieses Gesetz gilt nicht für die von der Bundesversammlung nach Artikel 168
+
+Absatz 1 der Bundesverfassung gewählten Personen.
+Art. 2
 
 Angeschlossene Organisationen
 
@@ -134,7 +131,7 @@ Grundsätze
 
 1 Versicherte Verdienste bis zum Zweifachen des oberen Grenzbetrages von Arti-
 
-kel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19828 über die berufliche Alters-,
+kel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19829 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge (BVG) sind im Leistungsprimat versichert
 (Kernplan).
 2 Jeder Arbeitgeber bestimmt für sein Personal, welche Lohnteile, die über dem
@@ -142,6 +139,19 @@ Hinterlassenen- und Invalidenvorsorge (BVG) sind im Leistungsprimat versichert
 Betrag von Absatz 1 liegen, versicherbar sind und in welchem vom Kernplan
 gemäss Absatz 1 finanziell getrennten Versicherungsplan diese Lohnbestandteile
 versichert werden; er konsultiert vorgängig die Kassenkommission.
+
+8
+9
+
+2
+
+SR 173.110
+SR 831.40
+
+172.222.0
+
+Bundespersonal
+
 3 Für besondere Kategorien von Personen und für variable Lohnbestandteile kann
 
 der Bundesrat abweichende Versicherungspläne vorsehen.
@@ -151,17 +161,6 @@ Versicherungspläne anbieten.
 5 Der Bundesrat kann eine Unterstützungskasse errichten, namentlich in Form einer
 
 öffentlich-rechtlichen Stiftung. Er regelt deren Zweck und Finanzierung.
-
-8
-
-2
-
-SR 831.40
-
-172.222.0
-
-Bundespersonal
-
 Art. 5
 
 Leistungen
@@ -210,7 +209,14 @@ aus. Die Überbrückungsrente ist ganz oder teilweise rückzahlbar.
 Bezügerinnen und Bezügern längstens bis zur Entstehung des Anspruchs auf eine
 ganze Rente der IV oder auf eine Altersrente der AHV ein fester Zuschlag ausgerichtet. Der Arbeitgeber übernimmt die volle Finanzierung. Der feste Zuschlag muss
 von den Versicherten nicht zurückbezahlt werden.
+
+3
+
+172.222.0
+
 Art. 6
+
+Pensionskasse des Bundes
 
 Beiträge
 
@@ -220,13 +226,6 @@ Leistungen versicherungstechnisch finanziert werden können.
 2 Die wiederkehrenden Beiträge zur Finanzierung der Leistungen gemäss Artikel 4
 
 Absatz 1 werden je zur Hälfte von den Versicherten und den Arbeitgebern finanziert. Sie werden nach Alter gestaffelt.
-
-3
-
-172.222.0
-
-Pensionskasse des Bundes
-
 3 Erhöht sich bei gleich bleibendem Beschäftigungsgrad der versicherte Verdienst,
 
 so leisten die Versicherten einen nach Alter gestaffelten einmaligen Beitrag. Die
@@ -254,8 +253,8 @@ eigener Rechtspersönlichkeit. Sie kann im Handelsregister eingetragen werden.
 2 Der Bundesrat bestimmt die Firma und den Geschäftssitz.
 3 Die Pensionskasse des Bundes führt für ihre Mitglieder die berufliche Vorsorge
 
-nach diesem Gesetz durch. Sie ist an die zwingenden Bestimmungen des BVG9 und
-des Freizügigkeitsgesetzes vom 17. Dezember 199310 gebunden und im Register für
+nach diesem Gesetz durch. Sie ist an die zwingenden Bestimmungen des BVG10 und
+des Freizügigkeitsgesetzes vom 17. Dezember 199311 gebunden und im Register für
 die berufliche Vorsorge eingetragen.
 4 Der Bundesrat kann der Pensionskasse des Bundes weitere Aufgaben übertragen,
 
@@ -265,6 +264,19 @@ Zusammenhang stehen. Der Bund trägt die entsprechenden Kosten.
 
 Gesetz Dritten übertragen. Von der Übertragung ausgeschlossen sind Aufgaben nach
 den Artikeln 11 Absatz 1 und 20 Absatz 3.
+
+10
+11
+
+4
+
+SR 831.40
+SR 831.42
+
+172.222.0
+
+Bundespersonal
+
 Art. 9
 
 Andere Vorsorgeeinrichtungen
@@ -273,12 +285,6 @@ Andere Vorsorgeeinrichtungen
 
 vorsehen, dezentralisierte Verwaltungseinheiten mit eigener Rechtspersönlichkeit
 ermächtigen:
-
-9
-10
-
-4
-
 a.
 
 eine eigene Pensionskasse zu führen; oder
@@ -286,13 +292,6 @@ eine eigene Pensionskasse zu führen; oder
 b.
 
 ihr Personal bei einer Pensionskasse Dritter zu versichern.
-
-SR 831.40
-SR 831.42
-
-172.222.0
-
-Bundespersonal
 
 2 Mit der Ermächtigung entscheidet der Bundesrat, ob für die Versicherung des
 
@@ -350,23 +349,23 @@ Direktion
 
 beratender Stimme an allen Sitzungen der Kassenkommission und deren Ausschüssen teil.
 2 Sie ernennt das Personal der Pensionskasse.
-3 Die Direktion und das Personal der Pensionskasse unterstehen der Gesetzgebung
-
-über das Bundespersonal. Sie sind für die berufliche Vorsorge bei der Pensionskasse
-des Bundes versichert.
 
 5
 
 172.222.0
 
-Art. 13
-
 Pensionskasse des Bundes
+
+3 Die Direktion und das Personal der Pensionskasse unterstehen der Gesetzgebung
+über das Bundespersonal. Sie sind für die berufliche Vorsorge bei der Pensionskasse
+des Bundes versichert.
+
+Art. 13
 
 Verantwortlichkeit
 
 Die Verantwortlichkeit der mit der Geschäftsführung, Verwaltung und Kontrolle der
-Pensionskasse betrauten Personen richtet sich nach dem BVG11.
+Pensionskasse betrauten Personen richtet sich nach dem BVG12.
 Art. 14
 
 Datenbearbeitung
@@ -413,19 +412,9 @@ Art. 15
 
 Bilanzierung
 
-Die Pensionskasse wird nach dem Grundsatz der Bilanzierung in geschlossener
-Kasse geführt. Der Bundesrat legt den technischen Zinssatz fest.
-Art. 16
+Die Pensionskasse wird nach dem Grundsatz der Bilanzierung in geschlossener Kasse geführt. Der Bundesrat legt den technischen Zinssatz fest.
 
-Sanierungsmassnahmen
-
-1 Sinkt der Deckungsgrad der Pensionskasse unter Hinzurechnung des Fehlbetrages
-
-unter 90 Prozent, so ordnet der Bundesrat die notwendigen Massnahmen zur Wiederherstellung des finanziellen Gleichgewichtes an.
-2 Gewährt der Bund keine Garantien mehr, so werden Sanierungsmassnahmen ab
-einer Unterdeckung von 5 Prozent angeordnet.
-
-11
+12
 
 6
 
@@ -435,6 +424,16 @@ SR 831.40
 
 Bundespersonal
 
+Art. 16
+
+Sanierungsmassnahmen
+
+1 Sinkt der Deckungsgrad der Pensionskasse unter Hinzurechnung des Fehlbetrages
+
+unter 90 Prozent, so ordnet der Bundesrat die notwendigen Massnahmen zur Wiederherstellung des finanziellen Gleichgewichtes an.
+2 Gewährt der Bund keine Garantien mehr, so werden Sanierungsmassnahmen ab
+
+einer Unterdeckung von 5 Prozent angeordnet.
 Art. 17
 
 Anlage der Gelder der Pensionskasse und Verwendung
@@ -493,6 +492,12 @@ a.
 die Voraussetzungen, den Umfang, den Beginn und das Ende sowie
 Beschränkungen der Mitgliedschaft bei der Pensionskasse;
 
+7
+
+172.222.0
+
+Pensionskasse des Bundes
+
 b.
 
 die mit der Mitgliedschaft verbundenen Rechte und Pflichten;
@@ -508,12 +513,6 @@ den versicherten Verdienst, insbesondere dessen Anpassung an die Teuerung;
 e.
 
 die Modalitäten für den Einkauf in die Pensionskasse;
-
-7
-
-172.222.0
-
-Pensionskasse des Bundes
 
 f.
 
@@ -594,6 +593,10 @@ d.
 
 das Verfahren bei Austritt eines Arbeitgebers oder Wechsel seines Status;
 
+172.222.0
+
+Bundespersonal
+
 e.
 
 die Pflicht zur Übernahme der Rentnerinnen und Rentner, die einem Arbeitgeber zuzuordnen sind, wenn dieser Arbeitgeber aus der Pensionskasse austritt;
@@ -605,10 +608,6 @@ die Meldepflichten der Arbeitgeber;
 g.
 
 die versicherungsmathematischen Aspekte.
-
-172.222.0
-
-Bundespersonal
 
 4. Kapitel: Übergangsbestimmungen
 1. Abschnitt: Vorsorgeordnung
@@ -650,28 +649,27 @@ Bund der Pensionskasse einen Zinsertrag, der der Durchschnittsrendite der Bundes
 3 Für die Verwaltung des Vermögens der Pensionskasse des Bundes nach Artikel 17
 
 Absatz 2 bleibt die Eidgenössische Finanzverwaltung bis längstens drei Jahre nach
+
+9
+
+172.222.0
+
+Pensionskasse des Bundes
+
 Inkrafttreten dieses Gesetzes zuständig. Der Bundesrat kann der Pensionskasse des
 Bundes die Zuständigkeit für die Vermögensverwaltung früher übertragen.
 4 Die Eidgenössische Finanzverwaltung kann die Verwaltung des Vermögens der
 
 Pensionskasse des Bundes in deren Auftrag auch nach Ablauf der in Absatz 3
 genannten Frist weiterführen.
-
-9
-
-172.222.0
-
 Art. 25
-
-Pensionskasse des Bundes
 
 Schwankungsreserven
 
-Bis die Schwankungsreserven 10 Prozent des Deckungskapitals der Eröffnungsbilanz beziehungsweise der Deckungskapitalien gemäss Artikel 29 Absatz 3 betragen,
-garantiert der Bund die fehlenden Schwankungsreserven der Pensionskasse. Er zieht
-die Arbeitgeber gemäss ihrem Anteil am Deckungskapital der aktiven Versicherten
-sowie der Rentnerinnen und Rentner zur Deckung entstehender Kosten heran.
-Sofern der Kostenbeitrag für den einzelnen Arbeitgeber eine schwerwiegende finanzielle Härte zur Folge hat, kann der Bund ganz oder teilweise darauf verzichten.
+Bis die Schwankungsreserven 10 Prozent des Deckungskapitals der Eröffnungsbilanz beziehungsweise der Deckungskapitalien gemäss Artikel 29 Absatz 3 betragen, garantiert der Bund die fehlenden Schwankungsreserven der Pensionskasse. Er
+zieht die Arbeitgeber gemäss ihrem Anteil am Deckungskapital der aktiven Versicherten sowie der Rentnerinnen und Rentner zur Deckung entstehender Kosten
+heran. Sofern der Kostenbeitrag für den einzelnen Arbeitgeber eine schwerwiegende
+finanzielle Härte zur Folge hat, kann der Bund ganz oder teilweise darauf verzichten.
 Art. 26
 
 Fehlbetragsschuld
@@ -680,12 +678,12 @@ Fehlbetragsschuld
 
 teilung des Fehlbetrages der bisherigen Pensionskasse (PKB) auf die Arbeitgeber
 definitiv fest. Dabei übernimmt der Bund den ausschliesslich durch die Einführung
-des Freizügigkeitsgesetzes vom 17. Dezember 199312 bedingten Fehlbetragsanteil
+des Freizügigkeitsgesetzes vom 17. Dezember 199313 bedingten Fehlbetragsanteil
 der angeschlossenen Organisationen.
 2 Der Bund verzinst seine Fehlbetragsschuld gemäss Absatz 1 mit 4 Prozent. Der
 
-Bundesrat kann den Zinssatz auf höchstens 4,5 Prozent erhöhen. Der Bund trägt
-seine Fehlbetragsschuld innert höchstens 8 Jahren nach Errichtung der Pensionskasse gegenüber der Pensionskasse ab.
+Bundesrat kann den Zinssatz auf höchstens 4,5 Prozent erhöhen. Der Bund trägt seine Fehlbetragsschuld innert höchstens 8 Jahren nach Errichtung der Pensionskasse
+gegenüber der Pensionskasse ab.
 3 Die angeschlossenen Organisationen verzinsen ihre Fehlbetragsschuld mit dem
 gleichen Zinssatz wie der Bund (Abs. 2). Der Bundesrat bestimmt die Frist und die
 Modalitäten für die Bezahlung der Fehlbetragsschuld an die Pensionskasse.
@@ -694,12 +692,12 @@ die Voraussetzungen und die Begrenzung der Übernahme.
 5 Die dem Bund aus der Rückzahlung der Fehlbetragsschuld entstehende Belastung
 
 wird in der Bestandesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnung späterer Jahre abgeschrieben.
-6 Der Bund garantiert die Leistungen der Pensionskasse, solange eine Fehlbetragsschuld des Bundes besteht. Er zieht die Arbeitgeber gemäss ihrem Anteil am Deckungskapital der aktiven Versicherten sowie der Rentnerinnen und Rentner zur
+6 Der Bund garantiert die Leistungen der Pensionskasse, solange eine Fehlbetragsschuld des Bundes besteht. Er zieht die Arbeitgeber gemäss ihrem Anteil am
+Deckungskapital der aktiven Versicherten sowie der Rentnerinnen und Rentner zur
 Deckung entstehender Kosten heran. Sofern der Kostenbeitrag für den einzelnen
 Arbeitgeber eine schwerwiegende finanzielle Härte zur Folge hat, kann der Bund
 ganz oder teilweise darauf verzichten.
-
-12
+13
 
 10
 
@@ -777,30 +775,28 @@ Art. 30
 
 Aufhebung der PKB-Statuten
 
-Die Aufhebung der PKB-Statuten vom 24. August 199413 durch den Bundesrat wird
+Die Aufhebung der PKB-Statuten vom 24. August 199414 durch den Bundesrat wird
 genehmigt.
 Art. 31
 
 Änderung bisherigen Rechts
 
-1. Beamtengesetz vom 30. Juni 192714
+1. Beamtengesetz vom 30. Juni 192715
 Art. 48 Abs. 1–5ter
 Aufgehoben
-
-2. Finanzhaushaltgesetz vom 6. Oktober 1989 15
+2. Finanzhaushaltgesetz vom 6. Oktober 1989 16
 Ingress
 ...
 Art. 36 Abs. 4
 ...
-
-3. Postorganisationsgesetz vom 30. April 199716
+3. Postorganisationsgesetz vom 30. April 199717
 Ingress
 ...
 
-13
 14
 15
 16
+17
 
 12
 
@@ -822,9 +818,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 200117
+Datum des Inkrafttretens: 1. März 200118
 
-17
+18
 
 BRB vom 21. Febr. 2001 (AS 2001 719).
 

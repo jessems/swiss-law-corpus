@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Legge federale del 23 giugno 2000 sulla Cassa pensioni della Confederazione (Legge sulla CPC)"
 lang: "it"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20010301-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla Cassa pensioni della Confederazione
 172.222.0
 
 (Legge sulla CPC)
-del 23 giugno 2000 (Stato 13 marzo 2001)
+del 23 giugno 2000 (Stato 22 luglio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 111, 113 e 173 capoverso 2 della Costituzione federale1;
@@ -52,18 +52,9 @@ d.
 delle unità amministrative decentrate secondo l’articolo 2 capoverso 3 della
 LOGA, sempre che le disposizioni legali speciali non prevedano diversamente;
 
-e.
-
-delle commissioni federali di ricorso e d’arbitrato secondo gli articoli 71a71c della legge federale del 20 dicembre 19686 sulla procedura amministrativa;
-
-f.
-
-dei Tribunali federali secondo la legge federale del 16 dicembre 19437
-sull’organizzazione giudiziaria;
-
-g.
-
-delle organizzazioni affiliate secondo l’articolo 2.
+e.6 del Tribunale penale federale e delle commissioni federali di ricorso e
+d’arbitrato secondo gli articoli 71a-71c della legge federale del 20 dicembre
+19687 sulla procedura amministrativa, inclusi i giudici;
 
 RU 2001 707
 1
@@ -77,15 +68,25 @@ RS 171.11
 5
 RS 783.1
 6
-RS 172.021
+Nuovo testo giusta il n. 6 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° ago. 2003 (RS 173.71).
 7
-RS 173.110
+RS 172.021
 
 1
 
 172.222.0
 
 Personale federale
+
+f.
+
+dei Tribunali federali secondo la legge federale del 16 dicembre 19438
+sull’organizzazione giudiziaria;
+
+g.
+
+delle organizzazioni affiliate secondo l’articolo 2.
 
 2 La presente legge non si applica alle persone nominate dall’Assemblea federale
 
@@ -133,26 +134,30 @@ Principi
 1I
 
 guadagni assicurati sino a concorrenza dell’importo limite superiore di cui
-all’articolo 8 capoverso 1 della legge federale del 25 giugno 19828 sulla previdenza
+all’articolo 8 capoverso 1 della legge federale del 25 giugno 19829 sulla previdenza
 professionale per la vecchiaia, i superstiti e l’invalidità (LPP) moltiplicato per due
 volte sono assicurati nel primato delle prestazioni (piano di base).
 2 Ogni datore di lavoro stabilisce per il suo personale quali componenti del salario,
-che eccedono l’importo di cui al capoverso 1, sono assicurabili e in quale piano assicurativo, separato finanziariamente dal piano di base conformemente al capoverso
-1, saranno assicurate; esso consulta preventivamente la Commissione della Cassa.
-3 Per particolari categorie di persone e per componenti variabili del salario, il Consiglio federale può prevedere piani assicurativi diversi.
-4 La Cassa pensioni della Confederazione può offrire alle organizzazioni affiliate
-ulteriori piani assicurativi.
+che eccedono l’importo di cui al capoverso 1, sono assicurabili e in quale piano
+assicurativo, separato finanziariamente dal piano di base conformemente al capoverso 1, saranno assicurate; esso consulta preventivamente la Commissione della Cassa.
 
 8
+9
 
 2
 
+RS 173.110
 RS 831.40
 
 Cassa pensioni della Confederazione
 
 172.222.0
 
+3 Per particolari categorie di persone e per componenti variabili del salario, il Consi-
+
+glio federale può prevedere piani assicurativi diversi.
+4 La Cassa pensioni della Confederazione può offrire alle organizzazioni affiliate
+ulteriori piani assicurativi.
 5 Il Consiglio federale può istituire una cassa di soccorso segnatamente nella forma
 
 di una fondazione di diritto pubblico. Esso ne disciplina lo scopo e il finanziamento.
@@ -170,11 +175,13 @@ d’invalidità;
 
 b.
 
-a due terzi della pensione di vecchiaia o d’invalidità per la pensione del coniuge;
+a due terzi della pensione di vecchiaia o d’invalidità per la pensione del
+coniuge;
 
 c.
 
-a un sesto della pensione di vecchiaia o d’invalidità per la pensione per i figli e gli orfani.
+a un sesto della pensione di vecchiaia o d’invalidità per la pensione per i
+figli e gli orfani.
 
 2 Il Consiglio federale determina la durata assicurativa completa. Per le pensioni
 
@@ -188,9 +195,12 @@ presso la Cassa pensioni della Confederazione.
 
 possono anche essere accordate rendite di invalidità se un esame medico attesta solo
 un’invalidità professionale. Il Consiglio federale disciplina i dettagli.
-5 L’ammontare della compensazione del rincaro sulle pensioni si determina in funzione del reddito patrimoniale sul capitale di copertura dei beneficiari. I datori di lavoro possono garantire ai loro beneficiari la compensazione integrale o parziale del
-rincaro. Nella misura in cui il reddito patrimoniale a disposizione per la compensazione del rincaro non copre la compensazione garantita, essi versano alla cassa pensioni la differenza corrispondente. I datori di lavoro di cui all’articolo 3 lettere a-c
-garantiscono al loro personale una compensazione del rincaro pari al 50 per cento.
+5 L’ammontare della compensazione del rincaro sulle pensioni si determina in funzione del reddito patrimoniale sul capitale di copertura dei beneficiari. I datori di
+lavoro possono garantire ai loro beneficiari la compensazione integrale o parziale
+del rincaro. Nella misura in cui il reddito patrimoniale a disposizione per la compensazione del rincaro non copre la compensazione garantita, essi versano alla cassa
+pensioni la differenza corrispondente. I datori di lavoro di cui all’articolo 3 lettere
+a–c garantiscono al loro personale una compensazione del rincaro pari al 50 per
+cento.
 6 Fintanto che non è percepita una rendita di vecchiaia AVS, ma al più tardi sino al
 
 raggiungimento dell’età di pensionamento ordinaria, la Cassa pensioni della Confederazione versa, su richiesta, una pensione transitoria ai beneficiari di una pensione
@@ -199,14 +209,6 @@ di vecchiaia. La pensione transitoria è interamente o parzialmente rimborsabile
 
 e il datore di lavoro assuma la totalità del finanziamento, i beneficiari ottengono un
 supplemento fisso al più tardi sino al momento in cui sorge il diritto a una rendita
-intera dell’AI o dell’AVS. Il supplemento fisso non dev’essere rimborsato dagli assicurati.
-Art. 6
-
-Contributi
-
-1 I contributi sono stabiliti in modo tale che le prestazioni di cui agli articoli 4 e 5
-
-possano essere finanziate secondo la tecnica assicurativa.
 
 3
 
@@ -214,18 +216,27 @@ possano essere finanziate secondo la tecnica assicurativa.
 
 Personale federale
 
+intera dell’AI o dell’AVS. Il supplemento fisso non dev’essere rimborsato dagli
+assicurati.
+Art. 6
+
+Contributi
+
+1 I contributi sono stabiliti in modo tale che le prestazioni di cui agli articoli 4 e 5
+
+possano essere finanziate secondo la tecnica assicurativa.
 2 I contributi periodici volti a finanziare le prestazioni secondo l’articolo 4 capo-
 
 verso 1 sono finanziati per metà ciascuno, dall’assicurato e dal datore di lavoro. Essi
 sono scaglionati secondo l’età.
-3 Se, con un grado d’occupazione invariato, il guadagno assicurato aumenta, gli as-
-
-sicurati versano un contributo unico fissato in funzione dell’età. I datori di lavoro
+3 Se, con un grado d’occupazione invariato, il guadagno assicurato aumenta, gli
+assicurati versano un contributo unico fissato in funzione dell’età. I datori di lavoro
 sono obbligati a versare contributi pari almeno ai contributi complessivi di tutti i
 salariati. Qualora l’importo ulteriormente necessario per compensare l’onere residuo
 del capitale di copertura non possa essere finanziato da utili destinati a tale scopo,
 tale importo è pagato dai datori di lavoro al momento dell’aumento del guadagno
 assicurato.
+
 Art. 7
 
 Contributi volontari dei datori di lavoro
@@ -246,25 +257,14 @@ commercio.
 2 Il Consiglio federale ne stabilisce la ragione sociale e la sede sociale.
 3 La Cassa pensioni della Confederazione attua per i suoi membri la previdenza
 professionale conformemente alla presente legge. Essa è vincolata alle disposizioni
-cogenti della LPP9 e della legge del 17 dicembre 199310 sul libero passaggio ed è
+cogenti della LPP10 e della legge del 17 dicembre 199311 sul libero passaggio ed è
 iscritta nel registro della previdenza professionale.
 4 Il Consiglio federale può affidare alla Cassa pensioni della Confederazione altri
 
 compiti, sempre che questi abbiano un nesso materiale con quelli previsti nella presente legge. La Confederazione assume le relative spese.
-5 La Cassa pensioni della Confederazione può affidare a terzi l’adempimento di
 
-compiti conformemente alla presente legge. Ne sono esclusi i compiti di cui agli articoli 11 capoverso 1 e 20 capoverso 3.
-Art. 9
-
-Altri istituti di previdenza
-
-1 Purché disposizioni legali speciali non dispongano diversamente, il Consiglio fe-
-
-derale può autorizzare alcune unità amministrative decentrate dotate di personalità
-giuridica propria a:
-
-9
 10
+11
 
 4
 
@@ -273,6 +273,21 @@ RS 831.42
 
 Cassa pensioni della Confederazione
 
+172.222.0
+
+5 La Cassa pensioni della Confederazione può affidare a terzi l’adempimento di
+
+compiti conformemente alla presente legge. Ne sono esclusi i compiti di cui agli
+articoli 11 capoverso 1 e 20 capoverso 3.
+Art. 9
+
+Altri istituti di previdenza
+
+1 Purché
+
+disposizioni legali speciali non dispongano diversamente, il Consiglio
+federale può autorizzare alcune unità amministrative decentrate dotate di personalità
+giuridica propria a:
 a.
 
 gestire una propria Cassa pensioni; o
@@ -281,11 +296,9 @@ b.
 
 assicurare il proprio personale presso una Cassa pensioni di terzi.
 
-172.222.0
+2 Con tale autorizzazione, il Consiglio federale decide se il regime previdenziale
 
-2 Con tale autorizzazione, il Consiglio federale decide se il regime previdenziale de-
-
-finito nella presente legge si applica all’assicurazione del personale interessato.
+definito nella presente legge si applica all’assicurazione del personale interessato.
 
 Sezione 2: Organizzazione della Cassa pensioni della Confederazione
 Art. 10
@@ -333,7 +346,14 @@ lavoro in seno alla Commissione della Cassa.
 3 Per il resto la Commissione della Cassa si costituisce autonomamente. Può farsi
 
 affiancare da specialisti e istituire comitati, i cui membri non devono necessariamente appartenere alla Commissione della Cassa.
+
+5
+
+172.222.0
+
 Art. 12
+
+Personale federale
 
 Direzione
 
@@ -341,22 +361,14 @@ Direzione
 
 sultivo a tutte le sedute della Commissione della Cassa e dei suoi comitati.
 2 Essa nomina il personale della Cassa pensioni.
-3 La direzione e il personale della Cassa pensioni sottostanno alla legislazione appli-
-
-cabile al personale federale. Nell’ambito della previdenza professionale, sono assicurati presso la Cassa pensioni della Confederazione.
-
-5
-
-172.222.0
+3 La direzione e il personale della Cassa pensioni sottostanno alla legislazione applicabile al personale federale. Nell’ambito della previdenza professionale, sono assicurati presso la Cassa pensioni della Confederazione.
 
 Art. 13
-
-Personale federale
 
 Responsabilità
 
 La responsabilità delle persone incaricate della gestione degli affari, dell’amministrazione e del controllo della Cassa pensioni è disciplinata conformemente alla
-LPP11.
+LPP12.
 Art. 14
 
 Trattamento di dati
@@ -382,6 +394,10 @@ assicurazioni sociali svizzere ed estere, in particolare della Cassa federale di
 contro gli infortuni e dell’ufficio AI per le persone residenti all’estero.
 4 Il Consiglio federale disciplina:
 
+12
+
+6
+
 a.
 
 la competenza in materia di trattamento dei dati;
@@ -397,6 +413,12 @@ l’organizzazione e l’esercizio dei sistemi automatizzati;
 d.
 
 la sicurezza dei dati.
+
+RS 831.40
+
+Cassa pensioni della Confederazione
+
+172.222.0
 
 Sezione 3:
 Disposizioni particolari in materia di finanziamento e rendiconto
@@ -415,24 +437,15 @@ di sotto del 90 per cento, il Consiglio federale ordina le misure necessarie al 
 2 Se la Confederazione non concede più alcuna garanzia, vengono ordinate misure di
 
 risanamento a partire da una sottocopertura del 5 per cento.
-11
-
-6
-
-RS 831.40
-
-Cassa pensioni della Confederazione
-
 Art. 17
-
-172.222.0
 
 Investimento dei fondi della Cassa pensioni e impiego dei proventi
 del patrimonio
 
 1 La Cassa pensioni investe il patrimonio, sotto la sua responsabilità, nell’ambito
 
-delle disposizioni esecutive relative alla presente legge. Per l’investimento del patrimonio essa garantisce:
+delle disposizioni esecutive relative alla presente legge. Per l’investimento del
+patrimonio essa garantisce:
 a.
 
 la necessaria sicurezza;
@@ -467,6 +480,12 @@ Regresso nei confronti di terzi responsabili
 La Cassa pensioni subentra nei diritti dei beneficiari, sino a concorrenza delle sue
 prestazioni, nei confronti di terzi responsabili di aver causato un evento all’origine
 delle prestazioni assicurative.
+
+7
+
+172.222.0
+
+Personale federale
 
 Sezione 4: Disposizioni esecutive, statuti e regolamenti
 Art. 20
@@ -504,13 +523,8 @@ le modalità di riscatto di anni d’assicurazione alla Cassa pensioni;
 f.
 
 i requisiti e le modalità del prelievo anticipato regolamentare della pensione;
-7
-
-172.222.0
 
 g.
-
-Personale federale
 
 l’obbligo di contribuzione del datore di lavoro nonché i requisiti e le modalità per il prelievo anticipato extra-regolamentare della pensione;
 
@@ -543,6 +557,9 @@ Statuti e regolamenti
 1 La Commissione della Cassa emana nell’ambito della presente legge e delle dispo-
 
 sizioni esecutive:
+
+8
+
 a.
 
 gli Statuti della Cassa pensioni;
@@ -563,12 +580,13 @@ e.
 
 il regolamento interno e d’organizzazione.
 
-2 I disciplinamenti di cui al capoverso 1 lettere a-d necessitano dell’approvazione
+Cassa pensioni della Confederazione
 
+172.222.0
+
+2 I disciplinamenti di cui al capoverso 1 lettere a-d necessitano dell’approvazione
 del Consiglio federale.
 3 Gli Statuti disciplinano in particolare:
-
-8
 
 a.
 
@@ -600,23 +618,19 @@ g.
 
 gli aspetti attuariali.
 
-Cassa pensioni della Confederazione
-
-172.222.0
-
 Capitolo 4: Disposizioni transitorie
 Sezione 1: Regime previdenziale
 Art. 22
 
 Pensioni transitorie e compensazione del rincaro
 
-1 Le persone, il cui guadagno assicurato conformemente all’articolo 4 capoversi 1
+1 Le persone, il cui guadagno assicurato conformemente all’articolo 4 capoversi 1 e
 
-e 2 viene ridotto e che, al momento dell’entrata in vigore delle nuove disposizioni
-esecutive, hanno compiuto i 55 anni, possono mantenere il loro attuale guadagno
-assicurato.
+2 viene ridotto e che, al momento dell’entrata in vigore delle nuove disposizioni
+esecutive, hanno compiuto i 55 anni, possono mantenere il loro attuale guadagno assicurato.
 2 Le persone, che al momento dell’entrata in vigore della presente legge ricevono
-dalla Cassa pensioni della Confederazione una pensione d’invalidità o un supplemento fisso, continuano a ricevere detta pensione, anche se i requisiti per la sua riscossione non sono più adempiuti secondo il nuovo diritto. È fatto salvo il cambiamento dello stato di salute della persona interessata.
+dalla Cassa pensioni della Confederazione una pensione d’invalidità o un supplemento fisso, continuano a ricevere detta pensione, anche se i requisiti per la sua
+riscossione non sono più adempiuti secondo il nuovo diritto. È fatto salvo il cambiamento dello stato di salute della persona interessata.
 3 Sino al momento in cui sono operati gli investimenti di cui all’articolo 24, la Con-
 
 federazione garantisce ai beneficiari di cui all’articolo 1 capoverso 1 lettere a, b, e
@@ -628,6 +642,12 @@ Regimi transitori secondo il diritto previgente
 Gli assicurati la cui posizione giuridica è disciplinata dalle disposizioni transitorie
 degli Statuti previgenti, la mantengono anche nel nuovo diritto. Il Consiglio federale
 emana le disposizioni transitorie.
+
+9
+
+172.222.0
+
+Personale federale
 
 Sezione 2: Regime di finanziamento
 Art. 24
@@ -650,13 +670,7 @@ della Confederazione prima di questa scadenza.
 4 Su mandato della Cassa pensioni della Confederazione, l’Amministrazione federale delle finanze può continuare a gestirne il patrimonio anche dopo lo scadere del
 termine di cui al capoverso 3.
 
-9
-
-172.222.0
-
 Art. 25
-
-Personale federale
 
 Riserve di fluttuazione
 
@@ -676,11 +690,24 @@ Pagamento del disavanzo
 
 ripartizione definitiva fra i datori di lavoro del disavanzo risultante dal precedente
 regime della Cassa pensioni (CPC). La Confederazione assume la parte del disavanzo delle organizzazioni affiliate dovuta esclusivamente all’introduzione della
-legge del 17 dicembre 199312 sul libero passaggio (LFLP).
+legge del 17 dicembre 199313 sul libero passaggio (LFLP).
 2 La Confederazione paga un interesse del 4 per cento sul suo debito risultante dal
 disavanzo di cui al capoverso 1. Il Consiglio federale può aumentare il tasso di interesse al massimo al 4,5 per cento. La Confederazione estingue il suo debito nei confronti della Cassa pensioni al più tardi entro 8 anni dopo la costituzione della Cassa
 pensioni.
-3 Il debito delle organizzazioni affiliate risultante dal disavanzo soggiace al medesimo tasso di interesse della Confederazione (cpv. 2). Il Consiglio federale determina il termine e le modalità di pagamento del debito alla Cassa pensioni.
+
+13
+
+10
+
+RS 831.42
+
+Cassa pensioni della Confederazione
+
+172.222.0
+
+3 Il debito delle organizzazioni affiliate risultante dal disavanzo soggiace al mede-
+
+simo tasso di interesse della Confederazione (cpv. 2). Il Consiglio federale determina il termine e le modalità di pagamento del debito alla Cassa pensioni.
 4 La Confederazione può assumere, parzialmente o integralmente, il debito delle
 
 singole organizzazioni affiliate risultante dal disavanzo, se il pagamento ha gravi
@@ -691,19 +718,10 @@ disavanzo è registrato all’attivo nel bilancio della Confederazione e ammorti
 negli anni successivi a carico del conto economico.
 6 La Confederazione garantisce le prestazioni della Cassa pensioni finché vi è un
 
-disavanzo a carico della Confederazione. Per coprire gli eventuali costi, essa li ripartisce fra i datori di lavoro proporzionalmente al capitale di copertura necessario,
+disavanzo a carico della Confederazione. Per coprire gli eventuali costi, essa li
+ripartisce fra i datori di lavoro proporzionalmente al capitale di copertura necessario,
 tenendo conto del numero dei loro assicurati attivi e dei loro beneficiari. Se il contributo ai costi ha gravi conseguenze finanziarie per i singoli datori di lavoro, la
 Confederazione può rinunciarvi parzialmente o integralmente.
-
-12
-
-10
-
-RS 831.42
-
-Cassa pensioni della Confederazione
-
-172.222.0
 
 Sezione 3: Regime di competenze
 Art. 27
@@ -736,9 +754,15 @@ c.
 si adopera affinché i fondi e i diritti reali limitati della Confederazione che
 passano alla Cassa pensioni figurino nel registro fondiario. L’iscrizione nel
 registro fondiario è esente da imposte e da tasse. Il Dipartimento federale di
+
+11
+
+172.222.0
+
+Personale federale
+
 giustizia e polizia può emanare direttive per l’esecuzione delle iscrizioni nel
 registro fondiario;
-
 d.
 
 fa iscrivere la Cassa pensioni della Confederazione nel registro della previdenza professionale.
@@ -758,14 +782,7 @@ del trasferimento nella Cassa pensioni della Confederazione o in un’altra Cass
 2 Esso disciplina il passaggio di tutti gli assicurati il cui datore di lavoro è già uscito
 dalla Cassa pensioni attuale o che non sottostanno più a un datore di lavoro definito.
 3 A tempo debito, ritira il capitale di copertura corrispondente dalla Cassa pensioni
-
-attuale e lo trasferisce alla Cassa pensioni della Confederazione. All’atto del trasfe11
-
-172.222.0
-
-Personale federale
-
-rimento, alle singole persone assicurate è accreditato il valore attuale delle prestazioni acquisite.
+attuale e lo trasferisce alla Cassa pensioni della Confederazione. All’atto del trasferimento, alle singole persone assicurate è accreditato il valore attuale delle prestazioni acquisite.
 4 Il Consiglio federale scioglie la Cassa pensioni attuale dopo che ne sono usciti
 l’ultimo datore di lavoro e l’effettivo dei beneficiari giusta il capoverso 2. Con lo
 scioglimento, ne ordina la radiazione dal registro della previdenza professionale.
@@ -775,54 +792,53 @@ Art. 30
 
 Abrogazione degli Statuti della CPC
 
-L'abrogazione degli Statuti della CPC del 24 agosto 199413 dal Consiglio federale è
+L’abrogazione degli Statuti della CPC del 24 agosto 199414 dal Consiglio federale è
 approvata.
 Art. 31
 
 Modifica del diritto vigente
 
-1. Ordinamento dei funzionari del 30 giugno 192714
-Art. 48 cpv. 1-5ter
+1. Ordinamento dei funzionari del 30 giugno 192715
+Art. 48 cpv. 1–5ter
 Abrogati
-2. Legge del 6 ottobre 198915 sulle finanze della Confederazione
-Ingresso
-...
-Art. 36 cpv. 4
-...
 
-3. Legge del 30 aprile 199716 sull’organizzazione delle poste
-Ingresso
-...
-Art. 15 cpv. 1 terzo periodo
-...
-
-13
 14
 15
-16
 
 12
 
 RS 172.222.1
 RS 172.221.10
-RS 611.0. Le modificazioni qui appresso sono inserite nel testo menzionato.
-RS 783.1. Le modificazioni qui appresso sono inserite nel testo menzionato.
 
 Cassa pensioni della Confederazione
 
-Art. 32
-
 172.222.0
+
+2. Legge del 6 ottobre 198916 sulle finanze della Confederazione
+Ingresso
+...
+Art. 36 cpv. 4
+...
+3. Legge del 30 aprile 199717 sull’organizzazione delle poste
+Ingresso
+...
+Art. 15 cpv. 1 terzo periodo
+...
+Art. 32
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° marzo 200117
+Data dell’entrata in vigore: 1° marzo 200118
 
+16
 17
+18
 
+RS 611.0. Le modificazioni qui appresso sono inserite nel testo menzionato.
+RS 783.1. Le modificazioni qui appresso sono inserite nel testo menzionato.
 DCF del 21 feb. 2001 (RU 2001 719)
 
 13
