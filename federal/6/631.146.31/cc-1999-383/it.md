@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041001-it-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 12 ottobre 2004)
+del 20 settembre 1999 (Stato 14 dicembre 2004)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -175,11 +175,6 @@ delle specie equina,
 bovina, suina, ovina e
 caprina nonché i conigli
 e il pollame domestico)
-per la fabbricazione di
-prodotti alimentari o
-come foraggio di
-complemento per
-animali giovani
 
 —.10
 
@@ -210,17 +205,11 @@ Carni e frattaglie commestibili di
 
 0208.
 
-0404.
-
 6
 
 Carni e frattaglie commestibili di conigli
 10 00 o di lepri o di selvaggina, congelate
 90 10
-
-10 00
-
-Siero di latte in polvere, demineralizzato
 
 Dazio di
 favore
@@ -231,12 +220,11 @@ peso lordo
 
 —.10
 
-50.—
-
 Nuovo testo giusta il n. I dell’O del DFF del 22 dic. 2003 (RU 2004 81). Aggiornato dal
 n. I delle O del DFF del 14 gen. 2004 (RU 2004 453), del 31 mar. 2004 (RU 2004 1841),
 del 30 apr. 2004 (RU 2004 2351), del 28 mag. 2004 (RU 2004 2965), del 30 giu. 2004
-(RU 2004 3381) del 30 ago. 2004 (RU 2004 4127) e del 30 set. 2004 (RU 2004 4349).
+(RU 2004 3381) del 30 ago. 2004 (RU 2004 4127), del 30 set. 2004 (RU 2004 4349) e del
+30 nov. 2004 (RU 2004 4969).
 
 3
 
@@ -250,10 +238,15 @@ Designazione della merce
 
 Impiego
 
-0405.
+0404.
 
-Burro di capra
+Siero di latte in polvere, demineralizzato
 
+per la fabbricazione di
+prodotti alimentari o
+come foraggio di
+complemento per
+animali giovani
 per la fabbricazione di
 prodotti farmaceutici
 come uova di trasformazione destinate
@@ -284,6 +277,7 @@ per la fabbricazione di
 confettura
 per l’ulteriore lavorazione
 
+0405.
 0407.
 0407.
 
@@ -291,6 +285,8 @@ per l’ulteriore lavorazione
 0511.
 
 0804.
+
+10 00
 
 10 19
 00 10
@@ -302,6 +298,7 @@ per l’ulteriore lavorazione
 
 20 20
 
+Burro di capra
 Uova di volatili, in guscio, fresche
 Uova di volatili, in guscio, fresche
 
@@ -341,6 +338,8 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+50.—
 
 20.––
 35.—
@@ -881,7 +880,7 @@ umana
 10.—
 10.—
 
-20.40
+18.60
 
 —.60
 
@@ -1833,6 +1832,9 @@ Zucchero cristallizzato, allo stato
 Zuccheri greggi, allo stato solido,
 11 00 non lavorati, senza aggiunta di aroma12 00 tizzanti o di coloranti
 1702.
+Glucosio, allo stato solido, chimicamente
+30 29 puro o no
+30 38
 
 18
 
@@ -1866,13 +1868,11 @@ per la raffinazione
 
 29.58
 
-Glucosio, allo stato solido, chimicamente per usi tecnici
-30 29 puro o no
-30 38
-
-43.—
+per usi tecnici
 
 7.—
+
+43.—
 
 631.146.31
 

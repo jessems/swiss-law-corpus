@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041001-fr-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 12 octobre 2004)
+du 20 septembre 1999 (Etat le 14 décembre 2004)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -230,8 +230,8 @@ brut
 Nouvelle teneur selon le ch. I de l’O du DFF du 22 déc. 2003 (RO 2004 81). Mise à jour
 selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
 (RO 2004 1841), du 30 avril 2004 (RO 2004 2351), du 28 mai 2004 (RO 2004 2965), du
-30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127) et du 30 sept. 2004
-(RO 2004 4349.
+30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
+(RO 2004 4349) et du 30 nov. 2004 (RO 2004 4969).
 
 3
 
@@ -884,7 +884,7 @@ humaine
 10.—
 10.—
 
-20.40
+18.60
 
 —.60
 
