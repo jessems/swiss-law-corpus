@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3221"
 title: "GESETZ über die Organisation der richterlichen Behörden"
 lang: "de"
-version: "1993-09-15"
-source: "https://www.lexfind.ch/tolv/89910/de"
+version: "1995-06-01"
+source: "https://www.lexfind.ch/tolv/89920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18129"
 format: "pdf"
 ---
@@ -273,6 +273,7 @@ drei Richtern.
 
 der zivilrechtlichen Abteilung ist der Landgerichtspräsident
 Uri, Vorsitzender der strafrechtlichen Abteilung der Landgerichts-Vizepräsident.
+
 Artikel 23
 
 Besetzung
@@ -703,15 +704,15 @@ Artikel 59
 Aufhebung bisherigen Rechts
 
 Folgende Gesetze werden aufgehoben:
-a) Gesetz vom 4. Mai 1851 über die Öffentlichkeit der Landrats- und Gerichtsverhandlungen 21 ;
-b) Organisationsgesetz vom 26. Januar 1958 für die urnerischen Gerichtsbehörden 22 .
+a) Gesetz vom 4. Mai 1851 über die Öffentlichkeit der Landrats- und Gerichtsverhandlungen;
+b) Organisationsgesetz vom 26. Januar 1958 für die urnerischen Gerichtsbehörden 21 .
 Artikel 60
 
 Änderung bisherigen Rechts
 
 1 Die Änderungen und Ergänzungen weiterer Gesetze finden sich im An-
 
-hang, der Bestandteil dieses Gesetzes ist. 23
+hang, der Bestandteil dieses Gesetzes ist. 22
 2 Der Landrat wird ermächtigt, weitere Vorschriften über die Zuständigkeiten
 in Gesetzen zu ändern, soweit das aus organisatorischen Gründen sinnvoll
 erscheint und der Weiterzug an die obere Instanz gewährleistet ist.
@@ -742,9 +743,7 @@ dahin.
 ___________
 21
 22
-23
 
-RB 2.2311
 RB 2.3221
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 
@@ -755,20 +754,20 @@ Artikel 64
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt 24 . Er kann es
-schrittweise in Kraft setzen. 25
+Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt 23 . Er kann es
+schrittweise in Kraft setzen. 24
 
 Im Namen des Volkes
 Der Landammann: Ambros Gisler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-24
+23
 
 Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 1995
 Art. 60 Abs. 2 wurde vom Regierungsrat auf den 15. September 1993 in Kraft gesetzt;
 Art. 20 Abs. 2, 26 Abs. 2, 31 Abs. 2 wurden vom Regierungsrat auf den 1. März 1995 in
 Kraft gesetzt.
-25
+24
 
 14
