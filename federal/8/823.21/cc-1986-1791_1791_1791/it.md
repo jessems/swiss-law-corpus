@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS)"
 short: "OLS"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20020601-it-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20021101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ che limita l’effettivo degli stranieri
 823.21
 
 (OLS)
-del 6 ottobre 1986 (Stato 16 luglio 2002)
+del 6 ottobre 1986 (Stato 19 novembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -678,28 +678,25 @@ capoverso 1 lettera b.53
 contingente federale di permessi annuali. Tiene conto delle necessità dei Cantoni e
 degli interessi dell’economia generale durante l’intero periodo del contingente.55
 4 ... 56
-5 Su richiesta, l’UFDS57 può ripartire tra i Cantoni il contingente della Confedera-
-
-zione dei permessi annuali iniziali. Ciò facendo, esso tiene conto, per tutto il periodo
-di contingente, dei bisogni dei Cantoni e dell’interesse economico generale.58
+5 ... 57
 
 Sezione 3: ...
-Art. 16 a 1959
+Art. 16 a 1958
 
 Sezione 4: Dimoranti temporanei
-Art. 2060
+Art. 2059
 
 Contingente massimo a disposizione dei Cantoni
 
 1 Per soggiorni temporanei fino a un anno i Cantoni possono rilasciare permessi per
 
 dimoranti temporanei computandoli sui contingenti giusta l’allegato 2 capoverso 1
-lettera a.61
-2 ... 62
-3 I Cantoni possono, tenuto conto del numero complessivo fissato conformemente al
-capoverso 4, accordare permessi di dimora, per una durata di otto mesi al massimo
-per anno civile, a ballerine di cabaret che si esibiscono in uno spettacolo, senza
-computarli sui contingenti stabiliti nell’allegato 3 capoverso 1 lettera a. La dimora
+lettera a.60
+2 ... 61
+3 Indipendentemente dai contingenti massimi fissati nell’appendice 2, i Cantoni possono, entro il contingente stabilito al capoverso 4, accordare dei permessi di dimora
+per una durata massima di otto mesi per anno civile a ballerine di cabaret che si esibiscono in uno spettacolo. Il soggiorno senza attività lucrativa in Svizzera è imputato
+su tale termine e può comportare al massimo un mese.62
+
 53
 54
 55
@@ -720,25 +717,25 @@ Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 200
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
 1769).
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
-Nuova espressione giusta il n. I 1 dell’O del 25 feb. 1998 (RU 2002 860). Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 23 mag. 2001 (RU 2001 1472).
+Introdotto dal n. I dell’O del 23 mag. 2001 (RU 2001 1472). Abrogato dal n. I dell’O del
+30 ott. 2002 (RU 2002 3571).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 24 ott. 1990 (RU 1990 1720).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
 1769).
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
+Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869). Nuovo testo giusta il n. I
+dell’O del 30 ott. 2002 (RU 2002 3571).
 
 Limitazione dell'effettivo degli stranieri – O
 
 823.21
 
-senza attività lucrativa in Svizzera è computata su questa durata e non può essere superiore ad un mese.63
 4 I Cantoni fissano, conformemente alle direttive del Dipartimento federale di giusti-
 
 zia e polizia, il contingente di ballerine di cabaret (cpv. 3) che possono essere assunte da ogni locale; il Dipartimento determina i casi che devono essere soggetti
-all’approvazione dell’UFDS (art. 50 lett. a).64
-Art. 2165
+all’approvazione dell’UFDS (art. 50 lett. a).63
+Art. 2164
 
 Contingente massimo a disposizione della Confederazione
 
@@ -766,18 +763,20 @@ Permessi
 
 1 Chi desidera esercitare un’attività lucrativa in qualità di frontaliero deve chiedere
 
-un permesso per frontalieri. Il primo permesso è rilasciato di regola per un anno.66
+un permesso per frontalieri. Il primo permesso è rilasciato di regola per un anno.65
 1bis La proroga del permesso può essere rifiutata al frontaliero che esercita ininterrot-
 
-tamente un’attività lucrativa da cinque anni soltanto se gravi perturbazioni del mercato del lavoro lo esigono.67
+tamente un’attività lucrativa da cinque anni soltanto se gravi perturbazioni del mercato del lavoro lo esigono.66
+2 Il permesso per frontalieri è rilasciato unicamente se il richiedente è domiciliato re-
+
+golarmente da almeno sei mesi nella zona di frontiera contigua e presenta il relativo
+certificato di domicilio.
 
 63
 64
 65
 66
-67
 
-Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869). Nuovo testo giusta il n. I
 dell’O del 25 feb. 1998 (RU 1998 860).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
@@ -791,17 +790,13 @@ Introdotto dal n. I dell’O del 21 apr. 1993 (RU 1993 1460).
 
 Mercato del lavoro e occasioni di lavoro
 
-2 Il permesso per frontalieri è rilasciato unicamente se il richiedente è domiciliato re-
-
-golarmente da almeno sei mesi nella zona di frontiera contigua e presenta il relativo
-certificato di domicilio.
 3 I frontalieri possono esercitare un’attività lucrativa unicamente nella zona di frontiera e devono tornare settimanalmente al proprio domicilio. Un’attività temporanea
 fuori della zona di frontiera può essere autorizzata dal Cantone interessato (art. 43
 cpv. 1 lett. f) se il frontaliero ha un impiego fisso in un’azienda situata nella zona di
-frontiera.68
+frontiera.67
 4 I Cantoni disciplinano la procedura e stabiliscono la competenza per il rilascio del
 permesso. Se l’istanza per il rilascio dei permessi non è l’autorità preposta al mercato del lavoro, quest’ultima partecipa alla procedura con una decisione di massima
-(art. 42) o con un preavviso (art. 43).69
+(art. 42) o con un preavviso (art. 43).68
 
 Art. 24
 
@@ -809,7 +804,7 @@ Limitazione
 
 1 I Cantoni possono far dipendere il rilascio di permessi per frontalieri dalla presenza
 
-di un’adeguata quota di lavoratori indigeni nell’azienda70. Di norma, le nuove aziende e le filiali di imprese esistenti devono adempiere queste condizioni.
+di un’adeguata quota di lavoratori indigeni nell’azienda69. Di norma, le nuove aziende e le filiali di imprese esistenti devono adempiere queste condizioni.
 2I
 
 Cantoni possono prendere ulteriori disposizioni limitative sull’assunzione di
@@ -820,21 +815,21 @@ Art. 25
 
 Proroga
 
-1 ...71
+1 ...70
 1bis I permessi annuali rilasciati per attività di durata limitata giusta l’articolo 14 capoverso 4 possono essere prorogati su decisione dell’autorità cantonale preposta al
-mercato del lavoro, senza essere computati sul contingente.72
-2 e 3 ...73
+mercato del lavoro, senza essere computati sul contingente.71
+2 e 3 ...72
 4 In casi eccezionali, i permessi per dimoranti temporanei giusta l’articolo 20 possono essere prorogati, presso lo stesso datore di lavoro, fino a una durata massima
-complessiva di 24 mesi.74
+complessiva di 24 mesi.73
 5 I permessi per praticanti giusta l’articolo 22 possono eccezionalmente essere prorogati di sei mesi al massimo, su decisione dell’UFDS.
 
+67
 68
 69
 70
 71
 72
 73
-74
 
 12
 
@@ -863,19 +858,19 @@ mente dopo un’interruzione di un anno.
 3 Salvo in casi eccezionali giustificati, uno straniero può ottenere una sola volta un
 
 permesso per dimoranti temporanei (art. 20) o un permesso per praticanti (art. 22)
-per un soggiorno alla pari o a scopo di formazione o perfezionamento.75
-4 Lo straniero deve, tra due permessi di quattro mesi al massimo (art. 13 lett. d), trascorrere all’estero almeno due mesi.76
+per un soggiorno alla pari o a scopo di formazione o perfezionamento.74
+4 Lo straniero deve, tra due permessi di quattro mesi al massimo (art. 13 lett. d), trascorrere all’estero almeno due mesi.75
 5 Qualora un permesso per dimoranti temporanei accordato ad una ballerina di caba-
 
 ret (art. 20 cpv. 3) si estenda su due anni civili, la durata complessiva del soggiorno
-non può superare gli otto mesi; tra due permessi di otto mesi al massimo, l’interessata deve trascorrere all’estero almeno due mesi.77
-Art. 2778
+non può superare gli otto mesi; tra due permessi di otto mesi al massimo, l’interessata deve trascorrere all’estero almeno due mesi.76
+Art. 2777
 
 Permessi successivi di categorie diverse
 
 1 I seguenti permessi non possono essere rilasciati immediatamente uno dopo l’altro:
 
-a.79 il permesso per quattro mesi al massimo (art. 13 lett. d);
+a.78 il permesso per quattro mesi al massimo (art. 13 lett. d);
 b.
 
 il permesso per dimoranti temporanei;
@@ -886,13 +881,14 @@ il permesso per praticanti;
 
 d.
 
-... 80
+... 79
 
-2 Lo straniero deve, tra l’uno e l’altro di questi permessi, trascorrere all’estero almeno due mesi.81
+2 Lo straniero deve, tra l’uno e l’altro di questi permessi, trascorrere all’estero almeno due mesi.80
 
 Sezione 8: ...
-Art. 2882
+Art. 2881
 
+74
 75
 76
 77
@@ -900,7 +896,6 @@ Art. 2882
 79
 80
 81
-82
 
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
 1769).
@@ -922,34 +917,35 @@ Sezione 9: Cambiamento di posto, di professione e di Cantone
 Art. 29
 1 Lo straniero necessita di un permesso per cambiare posto, professione e Cantone. Il
 permesso è rilasciato unicamente su preavviso dell’autorità cantonale preposta al
-mercato del lavoro. Per i praticanti occorre il preavviso dell’UFDS.83
+mercato del lavoro. Per i praticanti occorre il preavviso dell’UFDS.82
 2 Di norma, il permesso non è rilasciato:
 
-...84
+...83
 
 a.
 
-b.85 a un dimorante annuale il cui permesso è stato rilasciato fin dall’inizio per
+b.84 a un dimorante annuale il cui permesso è stato rilasciato fin dall’inizio per
 una determinata attività temporanea;
-c.86 a un dimorante temporaneo;
+c.85 a un dimorante temporaneo;
 d.
 
-... 87
+... 86
 
-3 Sono ammesse deroghe al capoverso 2 unicamente se gravi motivi rendono insostenibile il rifiuto del permesso.88
+3 Sono ammesse deroghe al capoverso 2 unicamente se gravi motivi rendono insostenibile il rifiuto del permesso.87
 4 Il cambiamento di posto, di professione e di Cantone è concesso se il contratto di
 
 lavoro è stato disdetto regolarmente e, giusta le prescrizioni federali, nulla s’oppone
-all’assunzione del nuovo impiego.89
+all’assunzione del nuovo impiego.88
 4bis L’autorizzazione di cambiare posto, professione e Cantone può essere rifiutata al
-frontaliero che esercita un’attività lucrativa da cinque anni, soltanto se gravi perturbazioni del mercato lo esigono.90
+frontaliero che esercita un’attività lucrativa da cinque anni, soltanto se gravi perturbazioni del mercato lo esigono.89
 4ter Il frontaliero è autorizzato a cambiare Cantone in relazione con un cambiamento
-di posto di lavoro presso il medesimo datore di lavoro.91
+di posto di lavoro presso il medesimo datore di lavoro.90
 5 I praticanti possono essere autorizzati a cambiare posto o Cantone se è necessario
 per motivi linguistici o di perfezionamento professionale.
 6 Per il cambiamento di professione presso il medesimo datore di lavoro, lo straniero,
 dopo il primo anno, non necessita di un permesso se il Cantone non lo prescrive.
 
+82
 83
 84
 85
@@ -958,7 +954,6 @@ dopo il primo anno, non necessita di un permesso se il Cantone non lo prescrive.
 88
 89
 90
-91
 
 14
 
@@ -998,7 +993,7 @@ preposta al mercato del lavoro al più tardi due mesi dopo la scadenza dell’as
 3 La domanda di sostituzione di una ballerina di cabaret (art. 20 cpv. 3) con un’altra
 
 proveniente dall’estero può essere accolta soltanto se è provato che la persona prevista ha rinunciato all’impiego prima del suo ingresso in Svizzera e la domanda di
-sostituzione è stata presentata prima della data prevista per l’inizio dell’attività92.
+sostituzione è stata presentata prima della data prevista per l’inizio dell’attività91.
 
 Capitolo 3: Stranieri non esercitanti un’attività lucrativa
 Art. 31
@@ -1022,7 +1017,7 @@ c.
 sono fissati il programma scolastico e il numero minimo di ore di scuola
 nonché la durata degli studi;
 
-d.93 la direzione della scuola attesta per scritto che il richiedente è idoneo a frequentare i corsi e dispone di conoscenze linguistiche sufficienti per seguire
+d.92 la direzione della scuola attesta per scritto che il richiedente è idoneo a frequentare i corsi e dispone di conoscenze linguistiche sufficienti per seguire
 l’insegnamento;
 e.
 
@@ -1043,8 +1038,8 @@ Studenti
 
 Possono essere rilasciati permessi di dimora a studenti che desiderano studiare in
 Svizzera se:
+91
 92
-93
 
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
@@ -1067,7 +1062,7 @@ c.
 
 il programma di studio è definito;
 
-d.94 la direzione della scuola attesta per scritto che il richiedente è idoneo a frequentare i corsi e dispone di conoscenze linguistiche sufficienti per seguire
+d.93 la direzione della scuola attesta per scritto che il richiedente è idoneo a frequentare i corsi e dispone di conoscenze linguistiche sufficienti per seguire
 l’insegnamento;
 e.
 
@@ -1077,7 +1072,7 @@ f.
 
 alla fine del soggiorno di studio la sua uscita dalla Svizzera è ritenuta assicurata.
 
-Art. 3395
+Art. 3394
 
 Soggiorni per cura medica
 
@@ -1100,7 +1095,7 @@ Art. 34
 Redditieri
 
 Possono essere rilasciati permessi di dimora a redditieri se il richiedente:
-a.96 ha compiuto 55 anni;
+a.95 ha compiuto 55 anni;
 b.
 
 ha stretti legami con la Svizzera;
@@ -1135,9 +1130,9 @@ Disposizioni cantonali più severe in materia di ammissione
 
 I Cantoni possono imporre condizioni più severe per l’ammissione di stranieri che
 non esercitano un’attività lucrativa.
+93
 94
 95
-96
 
 16
 
@@ -1160,14 +1155,14 @@ raggiungere in Svizzera dal coniuge e dai figli sotto i 18 anni, non coniugati, 
 deve prendersi cura.
 2 I dimoranti temporanei, i praticanti, gli studenti e gli ospiti di un luogo di cura non
 
-possono di regola farsi raggiungere dalle famiglie.97
+possono di regola farsi raggiungere dalle famiglie.96
 Art. 39
 
 Condizioni
 
 1 Lo straniero può essere autorizzato a farsi raggiungere dalla famiglia senza termine
 
-d’attesa se:98
+d’attesa se:97
 a.
 
 la sua dimora e, se del caso, la sua attività lucrativa appaiono stabili;
@@ -1187,7 +1182,7 @@ d.
 2 Un alloggio è conveniente se risponde ai requisiti che, nella stessa regione, sono
 
 validi anche per i cittadini svizzeri.
-Art. 4099
+Art. 4098
 
 Capitolo 5: Procedura e autorità
 Sezione 1: Procedura delle autorità preposte al mercato del lavoro
@@ -1202,9 +1197,9 @@ de l’autorità cantonale preposta al mercato del lavoro.
 
 per decisione, all’UFDS.
 
+96
 97
 98
-99
 
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
 1769).
@@ -1236,7 +1231,7 @@ una ditta con sede all’estero faccia eseguire, lavori o prestare servizi in Sv
 
 c.
 
-uno straniero eserciti eccezionalmente100 un’attività lucrativa indipendente.
+uno straniero eserciti eccezionalmente99 un’attività lucrativa indipendente.
 
 2 L’autorità preposta al mercato del lavoro dà una decisione di massima anche quando uno straniero ha interrotto la dimora e, per questo motivo, ha bisogno di un nuovo permesso.
 3 Le autorità preposte al mercato del lavoro possono vincolare le proprie decisioni a
@@ -1247,7 +1242,7 @@ condizioni e a obblighi.
 Dette autorità possono però, nonostante la decisione di massima positiva, rifiutare il
 permesso per considerazioni diverse da quelle dell’economia o del mercato del lavoro.
 5 L’autorità cantonale preposta al mercato del lavoro inoltra all’UFDS, per approvazione, le decisioni preliminari relative ai permessi annuali giusta l’articolo 14 e ai
-permessi per dimoranti temporanei giusta l’articolo 20.101
+permessi per dimoranti temporanei giusta l’articolo 20.100
 
 Art. 43
 
@@ -1275,15 +1270,15 @@ permesso di dimora in un altro Cantone (art. 8 cpv. 2 LDDS);
 
 e.
 
-... 102
+... 101
 
-f.103 il consenso ad esercitare un’attività temporanea fuori del Cantone che gli ha
+f.102 il consenso ad esercitare un’attività temporanea fuori del Cantone che gli ha
 rilasciato il permesso per frontalieri.
 
+99
 100
 101
 102
-103
 
 18
 
@@ -1298,7 +1293,7 @@ Limitazione dell'effettivo degli stranieri – O
 
 2 Per dare il loro parere, le autorità cantonali preposte al mercato del lavoro esaminano di regola se sono adempiute le stesse condizioni come per la decisione di massima per il rilascio dei permessi. Per un’attività lucrativa fuori del Cantone che ha
 rilasciato il permesso, le autorità preposte al mercato del lavoro del secondo Cantone
-possono basarsi sulla decisione di massima del Cantone che ha rilasciato il permesso.104
+possono basarsi sulla decisione di massima del Cantone che ha rilasciato il permesso.103
 3 Le autorità cantonali preposte al mercato del lavoro possono, d’intesa con l’UFDS,
 
 dare un’approvazione generale per talune categorie di persone e di domande in luogo
@@ -1317,7 +1312,7 @@ Art. 45
 
 Procedura relativa alle decisioni dell’UFDS
 
-1 e 2 ...105
+1 e 2 ...104
 3 I praticanti devono presentare la domanda alle autorità del mercato del lavoro del
 proprio Paese d’origine. Queste la sottopongono per decisione all’UFDS. Per il rimanente, la procedura è retta dagli accordi bilaterali.
 
@@ -1333,11 +1328,11 @@ validità è di sei mesi al massimo.
 d’assicurazione per un determinato straniero, la decisione decade.
 3 Le competenti autorità preposte al mercato del lavoro possono, su domanda, pro-
 
-rogare eccezionalmente prima della scadenza la validità di una decisione106.
+rogare eccezionalmente prima della scadenza la validità di una decisione105.
 
+103
 104
 105
-106
 
 Nuovo testo giusta il n. I dell’O del 16 ott. 1991 (RU 1991 2236).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
@@ -1351,16 +1346,16 @@ Mercato del lavoro e occasioni di lavoro
 
 Sezione 2:
 Controllo dei permessi da parte dell’Ufficio federale degli stranieri
-Art. 47107
-1 L’UFDS108 effettua, conformemente all’ordinanza del 23 novembre 1994109 sul
+Art. 47106
+1 L’UFDS107 effettua, conformemente all’ordinanza del 23 novembre 1994108 sul
 
 Registro centrale degli stranieri (RCS), un controllo automatizzato delle decisioni
 d’entrata e dei permessi di dimora.
-2 Controlla segnatamente il rispetto dei contingenti massimi.110
+2 Controlla segnatamente il rispetto dei contingenti massimi.109
 3 L’assicurazione di rilascio di un permesso di dimora e l’autorizzazione a rilasciare
-un visto devono essere allestite con l’ausilio del RCS.111
+un visto devono essere allestite con l’ausilio del RCS.110
 4 L’assicurazione di rilascio di un permesso di dimora è valida soltanto se allestita su
-carta di sicurezza approvata dall’UFDS.112
+carta di sicurezza approvata dall’UFDS.111
 
 Sezione 3: Obbligo di informare le autorità
 Art. 48
@@ -1375,9 +1370,10 @@ Autorità preposte al mercato del lavoro
 
 1 Le autorità cantonali preposte al mercato del lavoro sono competenti per:
 
-a.113 le decisioni relative ai permessi computati sui contingenti cantonali per dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
-a.bis ...114
+a.112 le decisioni relative ai permessi computati sui contingenti cantonali per dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
+a.bis ...113
 
+106
 107
 108
 109
@@ -1385,7 +1381,6 @@ a.bis ...114
 111
 112
 113
-114
 
 20
 
@@ -1404,8 +1399,8 @@ Limitazione dell'effettivo degli stranieri – O
 
 823.21
 
-a.ter ...115
-b.116 la fissazione per locale dei contingenti per le ballerine di cabaret, d’intesa
+a.ter ...114
+b.115 la fissazione per locale dei contingenti per le ballerine di cabaret, d’intesa
 con le autorità cantonali di polizia degli stranieri (art. 20 cpv. 4);
 c.
 
@@ -1434,26 +1429,27 @@ Art. 50
 
 UFDS
 
-L’UFDS è competente per:117
-a.118 l’approvazione dei contingenti per locale di ballerine di cabaret (art. 20
+L’UFDS è competente per:116
+a.117 l’approvazione dei contingenti per locale di ballerine di cabaret (art. 20
 cpv. 4);
-b.119 le decisioni relative ai permessi computati sui contingenti massimi per praticanti (art. 22);
+b.118 le decisioni relative ai permessi computati sui contingenti massimi per praticanti (art. 22);
 c.
 
-...120
+...119
 
 d.
 
-...121
+...120
 
-e.122 le decisioni sulla proroga di permessi per praticanti (art. 22 e 25 cpv. 5);
+e.121 le decisioni sulla proroga di permessi per praticanti (art. 22 e 25 cpv. 5);
 f.
 
-... 123
+... 122
 
-g.124 le decisioni sulla nozione di attività lucrativa (art. 41 cpv. 2);
-h. e i. ... 125
+g.123 le decisioni sulla nozione di attività lucrativa (art. 41 cpv. 2);
+h. e i. ... 124
 
+114
 115
 116
 117
@@ -1464,7 +1460,6 @@ h. e i. ... 125
 122
 123
 124
-125
 
 Introdotta dal n. I dell’O del 24 ott. 1990 (RU 1990 1720). Abrogata dal n. I dell’O del
 23 mag. 2001 (RU 2002 1769).
@@ -1495,13 +1490,13 @@ Art. 51
 Autorità cantonali di polizia degli stranieri
 
 Le autorità cantonali di polizia degli stranieri sono competenti per il rilascio e la proroga dei permessi. Possono rilasciare permessi a stranieri che esercitano un’attività
-lucrativa unicamente dopo aver avuto la decisione di massimi o il preavviso dell’autorità preposta al mercato del lavoro. È salva l’approvazione dell’UFDS.126
+lucrativa unicamente dopo aver avuto la decisione di massimi o il preavviso dell’autorità preposta al mercato del lavoro. È salva l’approvazione dell’UFDS.125
 Art. 52
 
 UFDS
 
 L’UFDS è competente per:
-a.127 le deroghe alle misure limitative giusta l’articolo 13 lettere b, f, ed l;
+a.126 le deroghe alle misure limitative giusta l’articolo 13 lettere b, f, ed l;
 b.
 
 l’approvazione per permessi annuali rilasciati la prima volta e le proroghe
@@ -1522,21 +1517,21 @@ Art. 53
 
 corso.
 2 L’autorità di ricorso per le decisioni di prima istanza dell’UFDS è il Dipartimento
-federale di giustizia e polizia.128
+federale di giustizia e polizia.127
 3 La procedura delle autorità cantonali è retta dal diritto cantonale. La procedura
-delle autorità federali è retta dalla legge federale sulla procedura amministrativa129 e
-dalla legge federale sull’organizzazione giudiziaria130.
+delle autorità federali è retta dalla legge federale sulla procedura amministrativa128 e
+dalla legge federale sull’organizzazione giudiziaria129.
 4 Anche il datore di lavoro ha diritto di ricorrere.
 
+125
 126
-127
 
 Nuovo testo del per. giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
 1769).
-128 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
-129 RS 172.021
-130 RS 173.110
+127 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
+128 RS 172.021
+129 RS 173.110
 
 22
 
@@ -1566,7 +1561,7 @@ zioni.
 carico del datore di lavoro. Ove questi non si conformi all’obbligo, l’autorità competente, se anticipa le spese, ha diritto di regresso verso il datore di lavoro.
 
 Capitolo 8: Disposizioni finali
-Art. 56131
+Art. 56130
 
 Vigilanza
 
@@ -1577,30 +1572,30 @@ Abrogazione e modificazioni
 
 1 Sono abrogati:
 
+130
 131
 132
 133
 134
-135
 
 1.
 
-L’ordinanza del 26 ottobre 1983132 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
+L’ordinanza del 26 ottobre 1983131 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
 
 2.
 
-L’ordinanza del Dipartimento federale dell’economia del 26 ottobre 1983133
+L’ordinanza del Dipartimento federale dell’economia del 26 ottobre 1983132
 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
 
 3.
 
 L’ordinanza del Dipartimento federale di giustizia e polizia del 26 ottobre
-1983134 che limita l’effettivo degli stranieri;
+1983133 che limita l’effettivo degli stranieri;
 
 4.
 
 L’ordinanza del Dipartimento federale di giustizia e polizia del 21 marzo
-1949135 concernente il cambiamento di posto dei lavoratori stranieri;
+1949134 concernente il cambiamento di posto dei lavoratori stranieri;
 
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 [RU 1983 1446, 1985 1590, 1986 4 n. I 7]
@@ -1614,8 +1609,8 @@ Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 
 Mercato del lavoro e occasioni di lavoro
 
-5.136 Il decreto del Consiglio federale del 17 maggio 1949137 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
-2 L’ordinanza d’esecuzione del 1° marzo 1949138 della LDDS è modificata come segue:
+5.135 Il decreto del Consiglio federale del 17 maggio 1949136 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
+2 L’ordinanza d’esecuzione del 1° marzo 1949137 della LDDS è modificata come segue:
 
 Soppressione di un termine
 Il termine «tolleranza» rispettivamente «permesso di tolleranza» è soppresso con
@@ -1626,10 +1621,10 @@ Abrogato
 Art. 13 cpv. 4
 ...
 Art. 18 cpv. 7 e art. 24 cpv. 1 e 2
-Abrogati139
-3...140
+Abrogati138
+3...139
 
-Art. 58141
+Art. 58140
 
 Disposizioni transitorie
 
@@ -1643,12 +1638,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1986.
 
+135
 136
 137
 138
 139
 140
-141
 
 24
 
@@ -1664,76 +1659,83 @@ Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 200
 
 Limitazione dell'effettivo degli stranieri – O
 
-Allegato 1142
+Allegato 1141
 (art. 14 e 15)
-1 Il contingente massimo di primi permessi per dimoranti annuali che autorizzano
-l’esercizio di un’attività lucrativa è fissato a un totale di 2000 unità:
+1 I contingenti dei permessi annuali iniziali per l’esercizio di un’attività lucrativa sono stabiliti complessivamente a 4000:
 
 a.
 
+Contingente a disposizione dei Cantoni: 2000
+Zurigo
+Berna
+Lucerna
+Uri
+Svitto
+Obvaldo
+Nidvaldo
+Glarona
+Zugo
+Friburgo
+Soletta
+Basilea Città
+Basilea Campagna
+
 b.
 
-Contingenti a disposizione dei Cantoni: 1000
-Zurigo
-176
-Sciaffusa
-Berna
-118
-Appenzello Esterno
-Lucerna
-50
-Appenzello Interno
-Uri
-6
-San Gallo
-Svitto
+352
+236
+101
+12
+36
+12
+10
 18
-Grigioni
-Obvaldo
-6
-Argovia
-Nidvaldo
-5
-Turgovia
-Glarona
-9
-Ticino
-Zugo
-15
-Vaud
-Friburgo
-32
-Vallese
-Soletta
 30
+63
+60
+77
+64
+
+Sciaffusa
+Appenzello Esterno
+Appenzello Interno
+San Gallo
+Grigioni
+Argovia
+Turgovia
+Ticino
+Vaud
+Vallese
 Neuchâtel
-Basilea-Città
-39
 Ginevra
-Basilea-Campagna 32
 Giura
 
-12
-11
-3
-53
-34
-62
-29
-38
-83
-37
-30
-62
-10
+25
+22
+6
+106
+69
+123
+59
+76
+165
+75
+60
+124
+19
 
-Contingente a disposizione della Confederazione: 1000
+Contingente a disposizione della Confederazione: 2000
 
-2 Il contingente massimo vale per il periodo dal 1° giugno 2002 al 31 ottobre 2002.
+2 I contingenti sono validi dal 1° novembre 2002 al 31 ottobre 2003.
+3 I contingenti liberati in virtù della modifica del 22 maggio 2002142 dell’ordinanza
+del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
+Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
+141
 142
 
-Nuovo testo giusta il n. II dell’O del 22 mag. 2002 (RU 2002 1778).
+Nuovo testo giusta il n. II dell’O del 30 ott. 2002 (RU 2002 3571).
+RU 2002 1778
 
 25
 
@@ -1743,85 +1745,92 @@ Mercato del lavoro e occasioni di lavoro
 
 Allegato 2143
 (art. 20 e 21)
-1 Il contingente massimo di permessi per dimoranti temporanei è fissato a un totale
+1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessivamente a 5000:
 
-di 2500 unità:
 a.
+
+Contingente a disposizione dei Cantoni: 2500
+Zurigo
+Berna
+Lucerna
+Uri
+Svitto
+Obvaldo
+Nidvaldo
+Glarona
+Zugo
+Friburgo
+Soletta
+Basilea Città
+Basilea Campagna
 
 b.
 
-Contingenti a disposizione dei Cantoni: 1250
-Zurigo
-118
-Sciaffusa
-Berna
-147
-Appenzello Esterno
-Lucerna
-60
-Appenzello Interno
-Uri
-13
-San Gallo
-Svitto
-25
-Grigioni
-Obvaldo
+235
+294
+120
+27
+51
+37
+20
 18
-Argovia
-Nidvaldo
-10
-Turgovia
-Glarona
-9
-Ticino
-Zugo
-12
-Vaud
-Friburgo
+24
+69
 35
+37
+38
+
+Sciaffusa
+Appenzello Esterno
+Appenzello Interno
+San Gallo
+Grigioni
+Argovia
+Turgovia
+Ticino
+Vaud
 Vallese
-Soletta
-18
 Neuchâtel
-Basilea-Città
-19
 Ginevra
-Basilea-Campagna 19
 Giura
 
-6
-8
-5
-54
-201
-43
-27
-70
-109
-138
-16
-60
-9
+12
+17
+10
+108
+402
+85
+55
+140
+218
+277
+33
+120
+18
 
-Contingente a disposizione della Confederazione: 1250
+Contingente a disposizione della Confederazione: 2500
 
-2 Il contingente massimo vale per il periodo dal 1° giugno 2002 al 31 ottobre 2002.
+2 I contingenti sono validi dal 1° novembre 2002 al 31 ottobre 2003.
+3 I contingenti liberati in virtù della modifica del 22 maggio 2002144 dell’ordinanza
+del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
+Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
 143
+144
 
 26
 
-Nuovo testo giusta il n. II dell’O del 22 mag. 2002 (RU 2002 1778).
+Nuovo testo giusta il n. II dell’O del 30 ott. 2002 (RU 2002 3571).
+RU 2002 1778
 
 Limitazione dell'effettivo degli stranieri – O
 
 823.21
 
-Allegato 3144
+Allegato 3145
 (art. 20 e 21)
 
-144
+145
 
 Abrogato dal n. II cpv. 2 dell’O del 23 mag. 2001 (RU 2002 1769).
 
