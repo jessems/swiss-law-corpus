@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040401-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -51,12 +51,12 @@ RO 1997 466
 RS 632.91
 2
 Introduit par le ch. I de l’O du 27 juin 2001 (RO 2001 2387). Nouvelle teneur selon le
-ch. I de l'O du 5 mars 2004 (RO 2004 1427).
+ch. I de l’O du 5 mars 2004 (RO 2004 1427).
 3
-Introduit par le ch. I de l’O du 27 juin 2001 (RO 2001 2387). Abrogé par le ch. I de l'O du
-5 mars 2004 (RO 2004 1427).
+Introduit par le ch. I de l’O du 27 juin 2001 (RO 2001 2387). Abrogé par le ch. I de l’O
+du 5 mars 2004 (RO 2004 1427).
 4
-Abrogé par le ch. I de l'O du 5 mars 2004 (RO 2004 1427).
+Abrogé par le ch. I de l’O du 5 mars 2004 (RO 2004 1427).
 
 1
 
@@ -130,8 +130,9 @@ Attribution des parts de contingents
 1 Dans un délai imparti par le Département fédéral de l’économie, les importateurs
 
 doivent déposer à la Direction générale des douanes une demande d’attribution
-d’une part de contingent. L’attribution se fait sous la forme d’un permis d’importation général. Le Département fédéral de l’économie détermine, en accord avec
-le Département fédéral des finances, les quantités maximales attribuées aux importateurs.
+d’une part de contingent. L’attribution se fait sous la forme d’un permis
+d’importation général. Le Département fédéral de l’économie détermine, en accord
+avec le Département fédéral des finances, les quantités maximales attribuées aux importateurs.
 2 Lorsque les quantités requises par les importateurs dépassent le contingent annuel,
 
 les demandes sont prises en compte proportionnellement.
@@ -196,8 +197,7 @@ administrative
 régies par les dispositions de l’ordonnance du 17 avril 199610 relatives aux règles
 d’origine.
 2 Le Département fédéral de l’économie peut suspendre toutes les préférences tarifaires octroyées à un pays bénéficiaire, si celui-ci n’accorde pas l’entraide administrative en matière de contrôle des preuves de l’origine et de lutte contre les pratiques
-frauduleuses que prévoit l’ordonnance du 17 avril 1996 relative aux règles
-d’origine.11
+frauduleuses que prévoit l’ordonnance du 17 avril 1996 relative aux règles d’origine.11
 
 8
 9
@@ -261,8 +261,8 @@ Annexe 117
 Cette annexe et ses modifications ne sont pas reproduites au RS. Des tirés à part peuvent
 être obtenus auprès de la Direction générale des douanes ou de l’Office fédéral des
 constructions et de la logistique, Diffusion des publications, 3003 Berne
-(voir RO 1997 469, 1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1,
-2001 2091 annexe ch. 12, 2003 529 annexe ch. 5).
+(voir RO 1997 469, 1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1, 2001 2091
+annexe ch. 12, 2003 529 annexe ch. 5).
 
 5
 
@@ -346,7 +346,7 @@ Somalie
 Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 1999
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
 (RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380), le ch. III de l’O du
-15 juin 2001 (RO 2002 740) et le ch. II al. 1 de l'O du 5 mars 2004, en vigueur pour le
+15 juin 2001 (RO 2002 740) et le ch. II al. 1 de l’O du 5 mars 2004, en vigueur pour le
 retrait de Malte depuis le 1er mai 2004 (RO 2004 1427).
 
 632.911
@@ -552,8 +552,8 @@ soie ou d’autres textiles), 5101.1100/1900, 5201.0090, 5307.2000, 5310.1000/90
 5705.0000, 5805.0000, 6305.1000 et 6305.9000
 (produits en coco).
 b)
-Les droits de douane préférentiels des chapitres 50 à 63 du tarif des douanes suisses et des
-numéros 6401/6404, 6405/9010 (matières textiles, ouvrages en ces matières et chaussures), ainsi que du numéro 9405.9012 (abat-jour) ne sont pas applicables aux
+Les droits de douane préférentiels des chapitres 50 à 63 du tarif des douanes suisses et
+des numéros 6401/6404, 6405/9010 (matières textiles, ouvrages en ces matières et chaussures), ainsi que du numéro 9405.9012 (abat-jour) ne sont pas applicables aux
 marchandises originaires de ce pays ou territoires.
 c)
 Les droits préférentiels des chapitres 50 à 64 du tarif des douanes suisses (matières
@@ -639,12 +639,8 @@ Céréales
 09
 10
 
-Produits de la minoterie; malt;
-amidons et fécules; inuline; gluten
+Produits de la minoterie; malt; amidons et fécules; inuline; gluten
 de froment
-Graines et fruits oléagineux; graines,
-semences et fruits divers; plantes
-industrielles ou médicinales
 
 11
 
@@ -652,8 +648,6 @@ industrielles ou médicinales
 21
 
 10
-
-12
 
 65 % de réduction par rapport au
 taux normal
@@ -681,11 +675,9 @@ Exempts de droit de douane
 taux normal
 55 % de réduction par rapport au
 taux normal
-55 % de réduction par rapport au
-taux normal
 
-Introduite par le ch. II de l’O du 27 juin 2001 (RO 2001 2387). Nouvelle teneur selon le
-ch. II al. 2 de l'O du 5 mars 2004 (RO 2004 1427).
+Introduite par le ch. II de l’O du 27 juin 2001 (RO 2001 2387). Nouvelle teneur selon
+le ch. II al. 2 de l’O du 5 mars 2004 (RO 2004 1427).
 RS 632.10
 
 632.911
@@ -701,10 +693,18 @@ Concession pour les PMA à partir du
 1er avril 2004 (par rapport au tarif
 normal)**
 
+Graines et fruits oléagineux; graines,
+semences et fruits divers; plantes
+industrielles ou médicinales
 (Gommes, résines et autres sucs et
 extraits végétaux)
 Matières à tresser et autres produits
 d’origine végétale
+
+12
+
+55 % de réduction par rapport au
+taux normal
 
 13
 
