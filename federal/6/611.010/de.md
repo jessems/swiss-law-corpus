@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20020101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ des Bundeshaushaltes
 
 611.010
 
-vom 4. Oktober 1974 (Stand am 28. Dezember 2001)
+vom 4. Oktober 1974 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 42bis der Bundesverfassung1,2
 nach Einsicht in eine Botschaft des Bundesrates vom 3. April 19743,
 beschliesst:
-
 Art. 1
 
 Grundsatz4
@@ -61,89 +60,272 @@ Fassung gemäss Ziff. I des BG vom 24. Juni 1983, in Kraft seit 1. Nov. 1983 (AS
 Aufgehoben durch Ziff. I des BG vom 24. Juni 1983 (AS 1983 1382; BBl 1981 I 685, III
 929).
 6
-Aufgehoben durch Art. 40 Ziff. 4 des Bundespersonalgesetzes vom 24. März 2000 (SR
-172.220.1).
+Aufgehoben durch Art. 40 Ziff. 4 des Bundespersonalgesetzes vom 24. März 2000
+(SR 172.220.1).
 7
 Eingefügt durch Ziff. I des BG vom 20. Juni 1986 (AS 1987 1717 1718; BBl 1986 I 1).
-Aufgehoben durch Art. 40 Ziff. 4 des Bundespersonalgesetzes vom 24. März 2000 (SR
-172.220.1).
+Aufgehoben durch Art. 40 Ziff. 4 des Bundespersonalgesetzes vom 24. März 2000
+(SR 172.220.1).
 
 1
 
 611.010
-
 Art. 4a8
 
 Finanzhaushalt
 
 Sparauftrag
 
-1 Der Bundesrat sieht gegenüber dem Finanzplan 1999–2001 vom 29. September
+1 Der
 
-1997 folgende Einsparungen vor:
-1999
+Bundesrat sieht gegenüber dem Finanzplan vom 30. September 2002 die
+folgenden Einsparungen vor:
+2004
 
-2000
+2005
 
-2001
+2006
 
-Millionen Franken
+in Millionen Franken
 
-a.
+1. bei den Massnahmen zur Verbesserung
+der Effizienz und der Rechtsstaatlichkeit
+bei der Strafverfolgung
+2. beim Straf- und Massnahmenvollzug
+3. bei der amtlichen Vermessung
+4. in der Entwicklungs- und Osthilfe
+5. in den übrigen Bereichen der
+Beziehungen zum Ausland
+6. bei der Armee
+7. in den übrigen Bereichen der Landesverteidigung
+8. im Bereich Bildung, Forschung und
+Technologie
+9. bei der Förderung der Nutzung von
+Informations- und Kommunikationstechnologien in den Schulen
+10. bei der Kultur
+11. beim Sport
+12. im Gesundheitsbereich
+13. bei den kollektiven Leistungen der
+Invalidenversicherung
+14. bei der Wohnbauförderung
+15. bei den Integrationsmassnahmen für
+Ausländerinnen und Ausländer
+16. beim Nationalstrassenbau
+17. beim Unterhalt der Nationalstrassen
+18. bei den Hauptstrassen
+19. bei den übrigen werkgebundenen
+Beiträgen im Bereich Strasse
+20. bei den allgemeinen Strassenbeiträgen
 
-b.
-c.
-d.
-e.
+8
 
-im Eidgenössischen Departement für
-Verteidigung, Bevölkerungsschutz und
-Sport (ohne Bundesamt für Landestopographie, Eidg. Sportschule Magglingen
-und Bundesamt für Zivilschutz)
-190
-im Zivilschutz
-17
-bei den Leistungen an die Infrastruktur
-der Schweizerischen Bundesbahnen
-100
-bei der Abgeltung Regionalverkehr
-beim öffentlichen Verkehr und bei den
-Strassen
-10
+2
 
-370
-19
+13,0
 
-540
-22
+28,0
 
-150
+62,0
+1,4
 
-200
-50
+4,0
+2,7
+135,0
+6,2
 
-55
+4,0
+4,0
+180,0
+12,5
 
-100
+60,0
+5,0
 
-2 Der Bundesrat kann zwischen den in Absatz 1 Buchstabe a vorgesehenen Jahrestranchen Verschiebungen vornehmen, soweit dadurch der Ausgabenplafond von
-12,88 Milliarden Franken für die Jahre 1999–2001 nicht überschritten wird.
-3 Der Bundesrat sieht gegenüber dem Finanzplan 2000–2002 vom 28. September
+90,0
+10,6
 
-1998 folgende Einsparungen vor:
-2000
+240,0
+13,0
 
-2001
+33,0
 
-Millionen Franken
+134,0
 
-Flüchtlingshilfe
+211,0
 
-283
+7,0
 
-406
+15,5
 
-4 Die Zuständigkeit der Bundesversammlung zur Festlegung der Zahlungskredite im
+17,5
+
+4,0
+2,0
+6,8
+
+7,3
+5,2
+10,1
+41,0
+
+11,5
+15,2
+12,5
+81,0
+
+2,5
+
+5,0
+
+80,0
+25,0
+12,0
+
+120,0
+20,0
+18,0
+
+20,0
+
+20,0
+
+0,5
+
+15,0
+
+20,0
+5,0
+7,5
+20,0
+
+Eingefügt durch Ziff. I 4 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998 (AS 1999 2374; BBl 1999 4). Fassung gemäss Ziff. I 7 des BG vom 19. Dez. 2003
+über das Entlastungsprogramm 2003, in Kraft seit 1. April 2004 (AS 2004 1633 1647;
+BBl 2003 5615).
+
+611.010
+
+Massnahmen zur Verbesserung des Bundeshaushaltes
+
+2004
+
+2005
+
+2006
+
+in Millionen Franken
+
+21. bei der Verkehrstrennung, den technischen Verbesserungen und Umstellungen
+des Betriebs
+50,0
+22. bei den Einlagen in den Fonds für
+Eisenbahngrossprojekte
+23. bei der Leistungsvereinbarung Bund –
+15,0
+SBB AG
+24. im Bereich der Schwerverkehrsverlagerung Strasse-Schiene
+25. im Bereich des öffentlichen Verkehrs
+gemäss Behindertengleichstellungsgesetz
+26. bei den Abfall- und Abwasseranlagen
+27. bei verschiedenen Massnahmen im
+6,0
+Umweltbereich
+28. in der Landwirtschaft
+10,0
+29. in der Forstwirtschaft
+10,0
+30. beim Programm EnergieSchweiz
+5,0
+31. bei den Darlehen an die Gesellschaft
+10,0
+für Hotelkredit
+32. im Bereich Standort- und Exportförderung
+33. beim Personal
+132,5
+34. bei den zivilen Bauten
+50,0
+35. im Bereich Publikationen und Öffentlich- 6,0
+keitsarbeit
+36. in weiteren Bereichen der allgemeinen
+32,7
+Verwaltung
+37. bei den Funktionsausgaben des BUWAL 1,0
+38. bei der fliegerischen Ausbildung Dritter
+4,0
+(Integration im VBS)
+
+15,0
+
+25,0
+
+125,0
+
+150,0
+
+91,0
+
+130,0
+20,0
+
+6,5
+
+10,0
+
+26,0
+14,6
+
+39,0
+19,0
+
+60,0
+12,0
+10,0
+14,0
+
+103,0
+17,0
+10,0
+16,0
+
+3,0
+
+5,0
+
+186,5
+80,0
+9,0
+
+382,1
+80,0
+20,0
+
+41,8
+
+50,5
+
+4,0
+3,0
+
+6,0
+3,0
+
+2 Der Bundesrat kann im Rahmen der Budgetierung zwischen den einzelnen Entlas-
+
+tungsmassnahmen Verschiebungen beantragen, sofern dadurch die gesamthaft
+erzielten Einsparungen nicht unterschritten werden.
+3 Der Bundesrat kann zwischen den in Absatz 1 Ziffer 6 vorgesehenen Kürzungen
+
+Verschiebungen vornehmen, sofern dadurch der Ausgabenplafond von 15,938 Milliarden Franken für die Jahre 2004–2007 nicht überschritten wird.
+4 Die Beiträge nach Absatz 1 Ziffer 22 werden im Rahmen der Budgetierung dem
+
+Finöv-Fonds bis 2009 wieder gutgeschrieben.
+3
+
+611.010
+
+Finanzhaushalt
+
+5 Die Zuständigkeit der Bundesversammlung zur Festlegung der Zahlungskredite im
 
 Voranschlag und seinen Nachträgen bleibt vorbehalten.
 Art. 5
@@ -153,9 +335,4 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1975 in Kraft.
 
-8
-
-2
-
-Eingefügt durch Ziff. I 4 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+4
