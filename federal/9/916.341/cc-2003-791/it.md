@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e della carne
 916.341
 
 (Ordinanza sul bestiame da macello, OBM)
-del 26 novembre 2003 (Stato 30 dicembre 2003)
+del 26 novembre 2003 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2, 23 capoverso 1, 48 capoverso 2, 49, 51 capoverso 1
@@ -72,7 +72,8 @@ d.
 Agricoltura
 
 gli animali delle specie bovina, equina, ovina e caprina macellati nei macelli
-con meno di 1200 unità di macellazione annue, per le quali il fornitore rinuncia a una classificazione della qualità.
+con meno di 1200 unità di macellazione annue, per le quali il fornitore
+rinuncia a una classificazione della qualità.
 
 Art. 3
 
@@ -208,9 +209,8 @@ c.
 
 Agricoltura
 
-la prova dell’avvenuta pubblicazione nel Foglio ufficiale cantonale
-conformemente agli articoli 12 e 12a della legge federale del 1° luglio 19663
-sulla protezione della natura e del paesaggio.
+la prova dell’avvenuta pubblicazione nel Foglio ufficiale cantonale conformemente agli articoli 12 e 12a della legge federale del 1° luglio 19663 sulla
+protezione della natura e del paesaggio.
 
 2 Il Cantone esamina la domanda e, unitamente alla sua proposta, la inoltra per deci-
 
@@ -240,7 +240,8 @@ decidere ed eseguire lo sgombero dei mercati pubblici sorvegliati;
 
 b.
 
-decidere e organizzare azioni d’immagazzinamento e di vendita a prezzo ridotto.
+decidere e organizzare azioni d’immagazzinamento e di vendita a prezzo
+ridotto.
 
 2 Sentite le cerchie interessate, l’organizzazione incaricata stabilisce il momento, il
 
@@ -454,8 +455,7 @@ Bestiame da macello
 
 a.
 
-quattro settimane, per la carne di animali della specie bovina, nonché la
-carne di maiale in mezzene; i periodi di importazione non devono sovrapporsi;
+quattro settimane, per la carne di animali della specie bovina, nonché la carne di maiale in mezzene; i periodi di importazione non devono sovrapporsi;
 
 b.
 
@@ -499,20 +499,15 @@ Vendita all’asta
 
 zione delle categorie di carne e di prodotti carnei 5.72, 5.73, 5.75, 5.76, 6.41 e 6.42,
 stabiliti dall’Ufficio federale, sono venduti all’asta nella misura del 100 per cento.
-2 I quantitativi d’importazione delle categorie di carne e di prodotti carnei 5.71
+2 I quantitativi d’importazione delle categorie di carne e di prodotti carnei 5.71 e
 
-e 5.74, stabiliti dall’Ufficio federale secondo l’articolo 16, sono venduti all’asta
-nella misura del 90 per cento.
+5.74, stabiliti dall’Ufficio federale secondo l’articolo 16, sono venduti all’asta nella
+misura del 90 per cento.
 3 Al momento dell’assegnazione, l’Ufficio federale può, in funzione delle offerte
 
-pervenute, aumentare o ridurre al massimo del 25 per cento il quantitativo delle categorie di carne e di prodotti carnei 5.71–5.76, 6.41 e 6.42 messo all’asta. Le ulteriori disposizioni sono pubblicate nel bando.
-
-7
-
-916.341
+pervenute, aumentare o ridurre al massimo del 25 per cento il quantitativo delle
+categorie di carne e di prodotti carnei 5.71–5.76, 6.41 e 6.42 messo all’asta. Le ulteriori disposizioni sono pubblicate nel bando.
 Art. 18
-
-Agricoltura
 
 Condizioni e disposizioni particolari per l’assegnazione delle quote
 del contingente doganale di carne kasher e halal
@@ -520,26 +515,33 @@ del contingente doganale di carne kasher e halal
 1 Le quote del contingente doganale per i continenti doganali parziali 5.3–5.6 sono
 assegnate ai membri della comunità ebraica o musulmana nonché alle rispettive persone giuridiche e comunità di persone che si impegnano:
 
+7
+
+916.341
+
+Agricoltura
+
 a.
 
 a fornire la carne da importare esclusivamente ai punti di vendita riconosciuti; o
 
 b.
 
-a commercializzare la carne da importare esclusivamente in un proprio
-punto di vendita riconosciuto.
+a commercializzare la carne da importare esclusivamente in un proprio punto di vendita riconosciuto.
 
 2 L’Ufficio federale riconosce i punti di vendita se essi:
 
 a.
 
-vendono a titolo commerciale esclusivamente carne di animali abbattuti secondo prescrizioni rituali e i prodotti a base di tale carne e dispongono di
+vendono a titolo commerciale esclusivamente carne di animali abbattuti
+secondo prescrizioni rituali e i prodotti a base di tale carne e dispongono di
 magazzini o banchi accessibili al pubblico;
 
 b.
 
 fanno in modo che l’indicazione «kasher» o «carne kasher», oppure «halal»
-o «carne halal», sia indicata in forma scritta in maniera ben visibile, facilmente leggibile e indelebile; l’indicazione è redatta almeno in una lingua ufficiale compresa dalla popolazione principale della località.
+o «carne halal», sia indicata in forma scritta in maniera ben visibile, facilmente leggibile e indelebile; l’indicazione è redatta almeno in una lingua
+ufficiale compresa dalla popolazione principale della località.
 
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione, corrispondenti ai trimestri.
 
@@ -558,30 +560,25 @@ dell’ordinanza dell’8 marzo 20024 sul libero scambio. In questi casi, l’im
 all’ADC o all’aliquota di dazio zero è consentita solo se:
 a.
 
-il primo terzo del prezzo di aggiudicazione è stato pagato prima
-dell’importazione del primo terzo della quota del contingente doganale assegnato;
+il primo terzo del prezzo di aggiudicazione è stato pagato prima dell’importazione del primo terzo della quota del contingente doganale assegnato;
 
 b.
 
 il secondo terzo del prezzo di aggiudicazione è stato pagato prima
-dell’importazione del secondo terzo della quota del contingente doganale assegnato; e
+dell’importazione del secondo terzo della quota del contingente doganale
+assegnato; e
 
 c.
 
 l’ultimo terzo del prezzo di aggiudicazione è stato pagato prima
-dell’importazione dell’ultimo terzo della quota del contingente doganale assegnato.
+dell’importazione dell’ultimo terzo della quota del contingente doganale
+assegnato.
 
 3 Fatti salvi i capoversi 1 e 2, il termine di pagamento è di:
 
 4
 
 8
-
-RS 632.421.0
-
-Bestiame da macello
-
-916.341
 
 a.
 
@@ -597,7 +594,13 @@ b.
 per le altre quote del contingente doganale: 30 giorni dalla notificazione
 dell’assegnazione.
 
+RS 632.421.0
+
+Bestiame da macello
+
 Art. 20
+
+916.341
 
 Garanzia
 
@@ -633,17 +636,7 @@ del Paese.
 quota percentuale della prestazione all’interno del Paese del singolo avente diritto a
 quote del contingente doganale rispetto alla prestazione complessiva all’interno del
 Paese fatta valere in modo legittimo.
-
-5
-
-RS 611.01
-
-9
-
-916.341
 Art. 22
-
-Agricoltura
 
 Prestazione all’interno del Paese
 
@@ -655,13 +648,22 @@ pubblici sorvegliati.
 
 5.7 s’intende il numero di animali della specie ovina venduti all’asta nei mercati
 pubblici sorvegliati.
-3 Il periodo di calcolo della prestazione all’interno del Paese si situa tra il 18° e
+3 Il periodo di calcolo della prestazione all’interno del Paese si situa tra il 18° e il
 
-il 7° mese precedenti il corrispondente periodo di contingentamento.
+7° mese precedenti il corrispondente periodo di contingentamento.
 4 Un animale può essere fatto valere una sola volta come prestazione all’interno del
 
 Paese.
+5
+
+RS 611.01
+
+9
+
+916.341
 Art. 23
+
+Agricoltura
 
 Domande per l’ottenimento di quote del contingente doganale
 
@@ -675,28 +677,16 @@ del contingente doganale loro assegnate.
 
 Sezione 4: Rinuncia alla ripartizione
 Art. 25
-1 La ripartizione dei pâté e dei granulati di carne per la fabbricazione industriale di
+1 La ripartizione dei pâté, delle terrine e dei granulati di carne per la fabbricazione
 
-minestre e salse istantanee (ex 1602.2071, ex 1602.4191, ex 1602.4210, ex
-1602.4910, ex 1602.5091, ex 1602.9011, ex 0210.1991, ex 0210.2010, ex 0210.9911
-e ex 0210.9912), della carne e delle frattaglie commestibili, della farina e della polvere essiccata e commestibile di carne e frattaglie di pollame (ex 0210.9931, ex
-0210.9941, ex 0210.9951, ex 0210.9961, ex 0210.9971 ed ex 0210.9981) e degli
-alimenti dietetici e per bambini (ex 1602.3110, ex 1602.3210 ed ex 1602.3910) dei
-CP n. 5.7 e 6.4 non è disciplinata.
+industriale di minestre e salse istantanee, della farina, della polvere e simili (ex
+0210.1991, ex 0210.2010, 0210.9911, 0210.9912, ex 0210.9961, ex 0210.9971, ex
+0210.9981, 1602.2071, ex 1602.3110, ex 1602.3210, ex 1602.3910, ex 1602.4910,
+ex 1602.5091, 1602.9011) dei contingenti doganali n. 05 e 06 non è disciplinata.6
 2 La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per
 
 animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e ex
-0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni reversali di cui all’articolo 18 della legge del 1° ottobre 19256 sulle dogane.
-
-6
-
-10
-
-RS 631.0
-
-Bestiame da macello
-
-916.341
+0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni reversali di cui all’articolo 18 della legge del 1° ottobre 19257 sulle dogane.
 
 Capitolo 6: Delega di compiti
 Art. 26
@@ -719,12 +709,24 @@ pubblici sorvegliati; e
 
 c.
 
-l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo
-ridotto.
+l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo ridotto.
 
 2 L’Ufficio federale pubblica i bandi nel Foglio ufficiale svizzero di commercio.
 
+6
+7
+
+10
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4913).
+RS 631.0
+
+Bestiame da macello
+
 Art. 27
+
+916.341
 
 Accordi di prestazioni
 
@@ -733,9 +735,8 @@ Accordi di prestazioni
 contratto sono disciplinati la portata, la procedura, le condizioni e la rimunerazione
 delle prestazioni pretese.
 2 La durata contrattuale massima è di quattro anni.
-3 I fornitori di prestazioni devono essere indipendenti, sotto il profilo giuridico, or-
-
-ganizzativo e finanziario, dalle singole organizzazioni e imprese del settore della
+3 I fornitori di prestazioni devono essere indipendenti, sotto il profilo giuridico,
+organizzativo e finanziario, dalle singole organizzazioni e imprese del settore della
 carne. Essi tengono una contabilità aziendale che prevede una contabilità per centri
 di costo e per unità finali d’imputazione che permetta di attribuire univocamente i
 ricavi e i costi d’esercizio ai singoli accordi di prestazioni.
@@ -752,19 +753,9 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19987 concernente il mercato del bestiame da macello e
+L’ordinanza del 7 dicembre 19988 concernente il mercato del bestiame da macello e
 della carne è abrogata.
-
-7
-
-[RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
-
-11
-
-916.341
 Art. 30
-
-Agricoltura
 
 Disposizioni transitorie applicabili ai contingenti doganali nel 2004
 
@@ -787,17 +778,28 @@ b.
 
 per il 66 per cento nel 2006.
 
-2 I termini di pagamento sono retti dall’articolo 19. Nel valutare se l’articolo 19 ca-
+2 I termini di pagamento sono retti dall’articolo 19. Nel valutare se l’articolo 19
 
-poversi 1 o 2 sia adempiuto, si parte dal presupposto che in un periodo d’importazione la quota messa all’asta sia importata sempre prima della quota utilizzata secondo l’articolo 32 capoverso 5.
+capoversi 1 o 2 sia adempiuto, si parte dal presupposto che in un periodo d’importazione la quota messa all’asta sia importata sempre prima della quota utilizzata
+secondo l’articolo 32 capoverso 5.
+
+8
+
+[RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
+
+11
+
+916.341
 Art. 32
+
+Agricoltura
 
 Disposizioni transitorie applicabili all’assegnazione delle quote
 del contingente doganale nel 2005 e 2006
 
-1 Le quote del contingente doganale di carne e frattaglie di animali della specie bo-
+1 Le quote del contingente doganale di carne e frattaglie di animali della specie
 
-vina senza muscoli di manzo preparati e di animali della specie ovina sono assegnate:
+bovina senza muscoli di manzo preparati e di animali della specie ovina sono assegnate:
 a.
 
 per il 10 per cento nel 2005, secondo il numero di acquisti liberi di animali
@@ -827,13 +829,6 @@ per il 67 per cento nel 2005 e per il 34 cento nel 2006.
 4 La carne di pollame è assegnata per il 67 per cento nel 2005 e per il 34 per cento
 
 nel 2006, in funzione della prestazione all’interno del Paese conformemente all’articolo 33.
-
-12
-
-Bestiame da macello
-
-916.341
-
 5I
 
 titolari di quote del contingente doganale possono utilizzare i quantitativi
@@ -855,9 +850,17 @@ e il 30 settembre precedenti il corrispondente periodo di contingentamento.
 
 presentate all’Ufficio federale entro il 1° novembre precedente l’inizio del periodo
 di contingentamento.
+
+12
+
+Bestiame da macello
+
+916.341
+
 4 Le quote del contingente doganale sono assegnate in funzione della prestazione
 
-all’interno del Paese del singolo avente diritto a quote del contingente doganale rispetto alla prestazione complessiva all’interno del Paese fatta valere in modo legittimo.
+all’interno del Paese del singolo avente diritto a quote del contingente doganale
+rispetto alla prestazione complessiva all’interno del Paese fatta valere in modo legittimo.
 5 Su richiesta dell’Ufficio federale, i macelli devono documentare il prodotto della
 macellazione sulla base del peso degli animali entrati vivi.
 6 Per ogni periodo di contingentamento può essere versata una tassa sostitutiva per
@@ -876,13 +879,7 @@ Disposizioni transitorie applicabili agli accordi di prestazioni
 
 L’accordo di prestazioni concernente la registrazione delle domande per l’ottenimento di quote del contingente doganale e l’esecuzione dei relativi controlli delle
 categorie di carne e di prodotti carnei 5.71–5.76 e 6.41 rimane in vigore, conformemente al diritto anteriore, sino al 31 dicembre 2005.
-
-13
-
-916.341
 Art. 36
-
-Agricoltura
 
 Entrata in vigore
 
@@ -892,15 +889,15 @@ Entrata in vigore
 2 L’articolo 7 capoverso 2 entra in vigore il 1° luglio 2004.
 3 Gli articoli 8, 9 e 17 capoverso 3 entrano in vigore il 1° gennaio 2007.
 
-14
+13
 
 916.341
 
-Bestiame da macello
+Agricoltura
 
-Allegato
+Allegato9
 (art. 1)
-Voce di tariffa8
+Voce di tariffa10
 
 Designazione della merce
 
@@ -964,8 +961,7 @@ degli animali menzionati nelle voci di tariffa 0101–0104
 (eccettuati quelli di cinghiale e gli alimenti dietetici e per
 bambini)
 1602.4111/4990
-Preparati e conserve di animali della specie suina
-(eccettuati quelli di cinghiale)
+Preparati e conserve di animali della specie suina (eccettuati quelli di cinghiale)
 1602.5011/5099
 Preparati e conserve di animali della specie bovina
 1602.9011, 9019
@@ -975,17 +971,19 @@ animali menzionati nelle voci di tariffa 0102 e 0103
 (eccettuati quelli di cinghiale e gli alimenti dietetici e per
 bambini)
 
-8
+9
+10
 
+14
+
+Aggiornato dal n. II dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4927).
 RS 632.10 Allegato
-
-15
 
 916.341
 
-Voce di tariffa
+Bestiame da macello
 
-Agricoltura
+Voce di tariffa
 
 Designazione della merce
 
@@ -994,24 +992,30 @@ cinghiale)
 1601.0011/0029
 Salsicce e prodotti simili, di carne, di frattaglie o di sangue;
 preparati alimentari contenenti tali prodotti
-5. Volatili
+5. Pollame (eccettuati alimenti dietetici e per bambini)
 0207.1110/3399
+Carni e frattaglie commestibili, fresche, refrigerate o
+congelate, di volatili della voce di tariffa 0105
 0207.3511/3599
+Carni e frattaglie commestibili, fresche, refrigerate o
+congelate, di volatili della voce di tariffa 0105
 0207.3691/3699
+Carni e frattaglie commestibili, fresche, refrigerate o
+congelate, di volatili della voce di tariffa 0105
 0210.9931/9989
-1601.0031/0039
-1602.3110/3990
-
-16
-
-Carni e frattaglie commestibili, fresche, refrigerate o
-congelate, di volatili della voce di tariffa 0105
-Carni e frattaglie commestibili, fresche, refrigerate o
-congelate, di volatili della voce di tariffa 0105
-Carni e frattaglie commestibili, fresche, refrigerate o
-congelate, di volatili della voce di tariffa 0105
 Carni e frattaglie commestibili, salate o in salamoia, secche
 o affumicate; farine e polveri, commestibili, di carni o di
 frattaglie di volatili della voce di tariffa 0105
+1601.0031/0039
 Insaccati di volatili
-Preparati a base di volatili e conserve
+1602.3110/3990
+Preparati a base di pollame e conserve
+(eccettuati alimenti dietetici e per bambini)
+
+15
+
+916.341
+
+16
+
+Agricoltura
