@@ -1,0 +1,149 @@
+---
+jurisdiction: "GR"
+number: "350.200"
+title: "Verordnung über die Kosten im Strafverfahren"
+lang: "it"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/48215/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9081"
+format: "pdf"
+---
+
+350.200
+
+Ordinanza sulle spese della procedura penale
+emanata dal Gran Consiglio il 20 novembre 1974 1)
+ai sensi dell'art. 227 della legge sulla giustizia penale (LGP) del 7 aprile
+1974 2)
+
+I.
+
+Generalità
+
+Art. 1
+Quali spese della procedura penale (art. 154 LGP 3)) s'intendono le spese Spese di procedura
+procedurali:
+a) d'istruttoria,
+b) di giudizio,
+c) dei rimedi legali,
+d) dell'assistenza fra le autorità a norma dell'articolo 354 CP. 4)
+Art. 2
+Le spese d'istruttoria comprendono la tassa, le spese in contanti dirette e le Spese d'istruttoria
+spese della difesa d'ufficio in fase d'istruttoria.
+Art. 3
+Le spese di giudizio comprendono la tassa, le spese in contanti dirette e le Spese di giudizio
+spese della difesa d'ufficio in fase di giudizio.
+Art. 4
+Il Governo fissa le tasse da prelevare per il lavoro degli organi della giu- Tasse
+stizia penale. 5) Esso stabilisce anche le aliquote di tasse per singole prestazioni fatte da autorità penali fuori da un procedimento penale o in favore di persone che non partecipano al procedimento penale.
+Art. 5
+1
+Le spese in contanti degli organi della giustizia penale non comprese Spese in contanti
+nelle tasse vengono messe in conto a parte.
+1) M del 7 ott. 1974, 288; PGC 1974/75, 341
+2) CSC 350.000
+3) CSC 350.000
+4) RS 311.0
+5) Cfr. l'ordinanza governativa sulle tasse e indennità delle persone cooperanti al
+
+procedimento penale e la contabilità della procedura penale, CSC 350.230
+1.1.2009
+
+1
+
+350.200
+
+Spese della procedura penale
+Le spese in contanti comprendono specialmente le indennità versate a
+privati e ad uffici cantonali e di fuori Cantone, ai testimoni, agli informatori e ai periti nonché le spese del carcere preventivo.
+3
+Non sono considerate spese in contanti, bensì componenti delle tasse e
+quindi non addebitabili a parte le spese per il materiale di cancelleria, le
+tasse PTT, le indennità per il lavoro e i rimborsi spese dei funzionari inquirenti, dei giudici e degli attuari.
+2
+
+II.
+Contenuto
+
+Rimedi legali
+
+Esecuzione
+
+Decisioni sulle spese
+
+Art. 6
+1
+L'ammontare delle spese di procedura è fissato nel dispositivo dei decreti
+di rifiuto e d'abbandono o delle sentenze giudiziarie. Il dispositivo regola
+anche l'addebitamento.
+2
+Nei decreti di rifiuto e d'abbandono la tassa d'istruttoria, le spese in
+contanti e l'onorario del difensore d'ufficio vengono stabiliti separatamente.
+3
+Trasmettendo una pratica al tribunale la Procura pubblica o il presidente
+di circolo gli comunicano le spese d'istruttoria avute. La tassa e le spese in
+contanti sono da indicare separate.
+4
+Nella sentenza giudiziaria le spese d'istruttoria, la tassa di giustizia, le
+spese in contanti del tribunale e l'onorario del difensore d'ufficio sono da
+fissare separatamente.
+Art. 7
+I decreti sulle spese possono venire impugnati riguardo all'addebitamento,
+all'ammontare delle spese e all'onorario del difensore d'ufficio mediante
+appello (art. 141 sgg. LGP 1)) o ricorso (art. 138-139 LGP).
+Art. 8
+1 2)
+Il Dipartimento delle finanze provvede all'esecuzione dei decreti di
+spese del Tribunale cantonale, del magistrato dei minorenni come giudice
+unico, della Procura pubblica e dell'Amministrazione cantonale.
+2 3)
+L'esecuzione di decreti di spese emanati da autorità di circolo è compito del circolo, l'esecuzione di quelli emanati da autorità di distretto spetta
+al distretto.
+
+1) CSC 350.000
+2) Testo giusta DGC del 5 ott. 1999; M del 23 feb. 1999, 57; PGC 1999/2000, 179
+
+(1a lettura), 417 (2a lettura)
+
+3) Testo giusta DGC del 5 ott. 1999; vedi nota al capoverso 1
+
+2
+
+1.1.2009
+
+Spese della procedura penale
+
+350.200
+
+I decreti di spese emanati da autorità scolastiche nella procedura concernente i fanciulli vanno eseguiti dai comuni. 1)
+3
+
+III.
+
+Disposizioni finali e transitorie
+
+Art. 9
+Il Governo regola in un'ordinanza la contabilità della procedura penale e Tariffa e
+stabilisce le singole tasse e le aliquote d'indennità per i difensori d'uffi- contabilità
+cio 2) (art. 154 cpv. 2 LGP 3)).
+Art. 10
+Le disposizioni transitorie dell'articolo 232 LGP 4) valgano per analogia Disposizioni
+transitorie
+nell'applicazione della presente ordinanza.
+Art. 11
+La presente ordinanza entra in vigore il 1o gennaio 1975 e sostituisce Entrata in vigore
+l'ordinanza del 25 novembre 1958 5) riveduta il 6 dicembre 1971 6).
+
+1) Nell'ambito dell'adeguamento del diritto cantonale alla legge federale sul diritto
+
+penale minorile (RS 311.1) è stata soppressa la competenza delle autorità
+scolastiche (cfr. art. 197 lett. a LGP, CSC 350.000)
+2) Vedi l'ordinanza governativa sulle tasse e indennità delle persone cooperanti al
+procedimento penale e la contabilità della procedura penale, CSC 350.230
+3) CSC 350.000
+4) CSC 350.000
+5) RC 1958, 188
+6) RC 1971, 144 (art. 7-10 e 13)
+1.1.2009
+
+3
