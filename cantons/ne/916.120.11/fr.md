@@ -1,0 +1,240 @@
+---
+jurisdiction: "NE"
+number: "916.120.11"
+title: "Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC)"
+lang: "fr"
+version: "2002-03-01"
+source: "https://www.lexfind.ch/tolv/62476/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11809"
+format: "pdf"
+---
+
+916.120.11
+31
+mars
+1999
+
+Arrêté
+sur l'organisation et le fonctionnement
+d'une commission de dégustation
+des vins d'appellation d'origine contrôlée (AOC)
+
+Tiré à part
+de mars 2002
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu l'ordonnance sur la viticulture et l'importation de vin, du 7 décembre
+19981);
+vu l'arrêté concernant les appellations des vins de Neuchâtel, du 31 mars
+2)
+1993 ;
+vu le préavis du comité interprofessionnel viti-vinicole;
+sur la proposition du conseiller d'Etat, chef du Département de l'économie
+publique,
+arrête:
+
+Composition et
+organisation de la
+commission
+
+1
+
+Article premier Vu les tâches découlant des exigences relatives aux
+AOC, il est créé une commission de dégustation des vins neuchâtelois
+d'appellation d'origine contrôlée (AOC).
+2
+
+La commission est formée de dix-sept membres. Font partie d'office de la
+commission le chef du service de la viticulture et le chimiste cantonal.
+3
+
+Les autres membres sont nommés pour une durée de quatre ans par le
+Conseil d'Etat, sur proposition des organisations professionnelles.
+4
+
+La commission s'organise elle-même; elle établit son budget, nomme un
+président et engage le personnel nécessaire à son fonctionnement.
+5
+
+Les membres de la commission et le personnel sont tenus de garder le
+secret au sujet des faits dont ils ont eu connaissance dans l'exercice de
+leur fonction.
+6
+
+Pour les dégustations, les membres de la commission siègent en nombre
+impair, mais à cinq au minimum. Un président de séance est désigné.
+FO 1999 N° 27
+1)
+RS 916.140
+2)
+RSN 916.120.1
+
+1
+
+916.120.11
+
+7
+
+Le chef du service de la viticulture peut participer aux dégustations mais il
+ne vote pas avec la commission.
+Rôle de la
+commission
+
+Art. 2 1La commission procède
+organoleptiques des vins d'AOC.
+
+par
+
+sondage
+
+à
+
+des
+
+examens
+
+2
+
+Sur la base de règlements particuliers, la commission peut également
+fonctionner comme organe de contrôle pour d'autres dégustations, par
+exemple pour l'octroi de labels de qualité.
+3
+
+Exceptionnellement, la commission peut être sollicitée pour donner une
+appréciation préliminaire sur un vin; la demande doit alors être
+accompagnée de tous les renseignements nécessaires et de deux
+échantillons d'au moins 7 dl chacun. Cette appréciation préliminaire
+n'engage pas la commission.
+Prélèvements
+
+Art. 3 1Les prélèvements sont effectués par le laboratoire cantonal. Il ne
+s'agit pas de prélèvements au sens du droit alimentaire.
+2
+
+Trois échantillons de chaque vin et issus du même lot sont prélevés et un
+procès-verbal est établi.
+3
+
+Chaque spécialité commerciale peut faire l'objet d'un prélèvement; tous
+les vins prélevés doivent être sous verre.
+4
+
+Chaque entreprise ou raison sociale fait l'objet de prélèvements au moins
+une fois tous les deux ans.
+Dégustation et
+analyses
+
+Art. 4 1Les vins sont soumis à la commission de manière anonyme, sous
+numéro.
+2
+
+Chaque dégustateur qualifie sur une fiche ad hoc les vins de la façon
+suivante:
+– admis (franc, loyal, marchand);
+– refusé, avec indication des motifs.
+3
+
+Le président de séance dépouille les fiches et communique de façon
+anonyme le résultat de chaque vin à la commission.
+4
+
+Le service de la viticulture ou le laboratoire cantonal procèdent ou font
+procéder aux analyses demandées par la commission.
+
+2
+
+916.120.11
+Résultats des
+dégustations
+
+Art. 5 1Chaque dégustation fait l'objet d'un rapport interne écrit, signé du
+président de séance et d'un membre de la commission ayant participé à la
+dégustation.
+2
+
+Est considéré de qualité insuffisante tout vin refusé par la majorité des
+dégustateurs.
+3
+
+Pour un vin jugé de qualité insuffisante, le rapport sera dûment motivé.
+
+4
+
+Le secrétariat de la commission informe le fournisseur responsable ou
+l'entreprise dont la raison sociale figure sur l'étiquette des résultats
+obtenus, dans un délai de dix jours après la dégustation.
+5
+
+Un vin refusé peut être présenté une seconde fois, pour autant qu'il ait
+subi un traitement approprié. La procédure de prélèvement et de
+dégustation prévue pour la première dégustation est applicable à la
+seconde présentation.
+6
+
+Les rapports de dégustation sont transmis au laboratoire cantonal et au
+service de la viticulture dans un délai de dix jours après la dégustation.
+7
+
+Les noms des fournisseurs des vins dégustés et les raisons sociales des
+encavages ne sont pas communiqués aux membres de la commission, à
+l'exception du chef du service de la viticulture et du chimiste cantonal.
+Recours
+
+Art. 6 1Le responsable de l'entreprise dont un vin a été refusé,
+éventuellement après avoir fait usage de la possibilité offerte à l'article 5,
+alinéa 5, du présent règlement, peut faire recours dans les vingt jours
+auprès du laboratoire cantonal.
+2
+
+Le laboratoire cantonal fait procéder à une nouvelle dégustation par des
+experts qu'il peut choisir en dehors de la commission AOC.
+3
+
+La décision du laboratoire cantonal peut faire l'objet d'un recours auprès
+du Département de l'économie publique, puis du Tribunal administratif.
+4
+
+La loi sur la procédure et la juridiction administratives3) est applicable.
+
+Financement
+
+Art. 74) 1Lorsque les dégustations sont effectuées dans le cadre du
+contrôle d'AOC, les frais de fonctionnement sont couverts par un subside
+du fonds viticole.
+2
+
+Lorsque la commission fonctionne comme organe de contrôle pour les
+labels de qualité, les frais de fonctionnement sont couverts par un
+émolument prélevé sur les vins dégustés.
+3)
+4)
+
+RSN 152.130
+Teneur selon A du 27 mars 2002 (FO 2002 N° 24)
+
+3
+
+916.120.11
+
+3
+
+Les analyses demandées par la commission sont facturées sur la base
+des tarifs en vigueur au service de la viticulture ou au laboratoire cantonal.
+Application
+
+Art. 8 Le Département de l'économie publique est chargé de l'exécution
+du présent arrêté.
+
+Entrée en vigueur
+et publication
+
+Art. 9
+2
+
+1
+
+Le présent règlement entre immédiatement en vigueur.
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4
