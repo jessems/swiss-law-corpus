@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Militärstrafgesetz vom 13. Juni 1927 (MStG)"
 short: "MStG"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20000301-de-pdf-a.pdf"
+version: "2000-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20000501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafgesetz
 321.0
 
 (MStG)
-Bundesgesetz vom 13. Juni 1927 (Stand am 29. Februar 2000)
+Bundesgesetz vom 13. Juni 1927 (Stand am 2. Mai 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 20 und 64bis der Bundesverfassung1,2
@@ -45,9 +45,7 @@ Dienst der Truppe haben;
 2.
 
 die Beamten, Angestellten und Arbeiter der Militärverwaltung
-des Bundes und der Kantone für Handlungen, die die
-Landesverteidigung betreffen, ebenso wenn sie in Uniform
-auftreten;
+des Bundes und der Kantone für Handlungen, die die Landesverteidigung betreffen, ebenso wenn sie in Uniform auftreten;
 
 AS 43 359 und BS 3 391
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 60 und 123 der BV
@@ -88,23 +86,13 @@ Stellungspflichtige mit Bezug auf ihre Stellungspflicht sowie
 während der Dauer der Aushebung bis zur Entlassung durch
 die Aushebungsbehörde;
 
-Angehörigen
-des
-Festungswachtkorps,
-des
-6.10 die
-Überwachungsgeschwaders,
-des
-Eidgenössischen
-Grenzwachtkorps und das uniformierte Personal der
-Militäranstalten während der Ausübung des Dienstes,
-ausserhalb des Dienstes mit Bezug auf ihre dienstlichen
-Pflichten und ihre dienstliche Stellung, oder wenn sie die
-Uniform tragen;
+6.10 die Angehörigen des Festungswachtkorps, des Überwachungsgeschwaders, des Eidgenössischen Grenzwachtkorps und das
+uniformierte Personal der Militäranstalten während der Ausübung des Dienstes, ausserhalb des Dienstes mit Bezug auf
+ihre dienstlichen Pflichten und ihre dienstliche Stellung, oder
+wenn sie die Uniform tragen;
 7.11 Zivilpersonen, die dauernd oder zu besonderen Verrichtungen
 bei der Truppe angestellt sind;
-8.12 Zivilpersonen, die sich schuldig machen der landesverräterischen Verletzung militärischer Geheimnisse (Art. 86), der
-Sabotage (Art. 86a), der Schwächung der Wehrkraft (Art. 94–
+8.12 Zivilpersonen, die sich schuldig machen der landesverräterischen Verletzung militärischer Geheimnisse (Art. 86), der Sabotage (Art. 86a), der Schwächung der Wehrkraft (Art. 94–
 96), der Verletzung militärischer Geheimnisse (Art. 106) oder
 des Ungehorsams gegen militärische und behördliche
 Massnahmen, die der Vorbereitung oder Durchführung der
@@ -112,9 +100,10 @@ Mobilmachung der Armee oder der Wahrung des militärischen
 Geheimnisses dienen (Art. 107);
 9.13 Zivilpersonen, die sich schuldig machen der Verletzung des
 Völkerrechts im Falle bewaffneter Konflikte (Art. 108–114);
-10.14 Personen, die nach Artikel 66 des Militärgesetzes15
-Friedensförderungsdienst leisten, während der Ausübung des
-Dienstes, ausserhalb des Dienstes mit Bezug auf ihre dienst7
+10.14 Personen, die nach Artikel 66 des Militärgesetzes15 Friedensförderungsdienst leisten, während der Ausübung des Dienstes,
+ausserhalb des Dienstes mit Bezug auf ihre dienstlichen
+
+7
 8
 9
 10
@@ -148,8 +137,8 @@ Erstes Buch: Militärstrafrecht
 
 321.0
 
-lichen Pflichten und ihre dienstliche Stellung, oder wenn sie
-die Uniform tragen.
+Pflichten und ihre dienstliche Stellung, oder wenn sie die
+Uniform tragen.
 Art. 316
 Erweiterte
 Geltung im Fall
@@ -189,8 +178,7 @@ Zivilpersonen, die vorsätzlich die in den Artikeln 166, 169a,
 begehen;
 
 4.19 internierte Militärpersonen aus kriegsführenden Staaten, die
-ihren bewaffneten Streitkräften, ihren Milizen und
-16
+ihren bewaffneten Streitkräften, ihren Milizen und Freiwilli16
 17
 18
 19
@@ -210,19 +198,15 @@ Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS
 
 Militärstrafgesetz
 
-Freiwilligenkorps einschliesslich organisierter Widerstandsbewegungen angehören, internierte Zivilpersonen sowie
-militärisch betreute Flüchtlinge;
+genkorps einschliesslich organisierter Widerstandsbewegungen
+angehören, internierte Zivilpersonen sowie militärisch betreute
+Flüchtlinge;
 5.
 
 die Beamten, Angestellten und Arbeiter:
 der Militärverwaltung des Bundes und der Kantone mit Einschluss der Militäranstalten und Militärwerkstätten,
 ...20
-von lebenswichtigen
-Einrichtungen
-und
-Betrieben,
-insbesondere von Wasserversorgungen, Wasserwerken,
-Elektrizitätswerken, Gaswerken und Spitälern.
+von lebenswichtigen Einrichtungen und Betrieben, insbesondere von Wasserversorgungen, Wasserwerken, Elektrizitätswerken, Gaswerken und Spitälern.
 
 Art. 4
 Erweiterte
@@ -299,12 +283,10 @@ Zivilpersonen
 1 Sind
 
 an einem rein militärischen Verbrechen oder Vergehen
-(Art. 61–85) oder an einem Verbrechen oder Vergehen gegen die
-Landesverteidigung oder gegen die Wehrkraft des Landes Art. 86–
-107) oder gegen das Völkerrecht im Falle bewaffneter Konflikte
-(Art. 108–114) neben Personen, die dem Militärstrafrecht unterstehen,
-andere Personen beteiligt, so sind sie gleichfalls nach diesem Gesetz
-strafbar.27
+(Art. 61–85) oder an einem Verbrechen oder Vergehen gegen die Landesverteidigung oder gegen die Wehrkraft des Landes Art. 86–107)
+oder gegen das Völkerrecht im Falle bewaffneter Konflikte (Art. 108–
+114) neben Personen, die dem Militärstrafrecht unterstehen, andere
+Personen beteiligt, so sind sie gleichfalls nach diesem Gesetz strafbar.27
 2 Sind
 
 an einem gemeinen Verbrechen oder Vergehen (Art. 115–
@@ -328,8 +310,7 @@ Geltung
 ne strafbare Handlung begeht.
 2 Hat jemand eine strafbare Handlung vor Inkrafttreten dieses Gesetzes
 
-begangen, erfolgt die Beurteilung aber erst nachher, so ist dieses
-Gesetz anzuwenden, wenn es für den Täter das mildere ist.
+begangen, erfolgt die Beurteilung aber erst nachher, so ist dieses Gesetz anzuwenden, wenn es für den Täter das mildere ist.
 26
 27
 28
@@ -436,9 +417,8 @@ des Beschuldigten
 1 Der Untersuchungsrichter oder das Gericht ordnet eine Untersuchung
 
 des Beschuldigten an, wenn Zweifel über dessen Zurechnungsfähigkeit
-bestehen oder wenn zum Entscheid über die Anordnung einer
-sichernden Massnahme Erhebungen über dessen körperlichen oder
-geistigen Zustand nötig sind.
+bestehen oder wenn zum Entscheid über die Anordnung einer sichernden Massnahme Erhebungen über dessen körperlichen oder geistigen
+Zustand nötig sind.
 2 Die
 
 Sachverständigen äussern sich über die Zurechnungsfähigkeit
@@ -453,12 +433,10 @@ Massnahme
 1 Wird der Täter wegen Unzurechnungsfähigkeit freigesprochen oder
 unter Annahme verminderter Zurechnungsfähigkeit verurteilt, so kann
 der Richter den Ausschluss aus der Armee anordnen.40
-2 Der
+2 Der Ausschluss kann vom Eidgenössischen Departement für Vertei-
 
-Ausschluss kann vom Eidgenössischen Departement für
-Verteidigung, Bevölkerungsschutz und Sport41 (VBS) aufgehoben
-werden, wenn die Voraussetzungen weggefallen sind.42
-
+digung, Bevölkerungsschutz und Sport41 (VBS) aufgehoben werden,
+wenn die Voraussetzungen weggefallen sind.42
 3–4 ...43
 
 Art. 1344
@@ -652,13 +630,10 @@ Versuch
 
 führen versucht, oder der Gegenstand, woran er es auszuführen versucht, derart, dass die Tat mit einem solchen Mittel oder an einem solchen Gegenstand überhaupt nicht ausgeführt werden könnte, so kann
 der Richter die Strafe nach freiem Ermessen mildern (Art. 47).
-2 Handelt der Täter aus Unverstand, so kann der Richter von einer
-Bestrafung Umgang nehmen.
+2 Handelt der Täter aus Unverstand, so kann der Richter von einer Be-
 
+strafung Umgang nehmen.
 Art. 2156
-
-...
-
 Art. 2257
 6. Teilnahme
 Anstiftung
@@ -784,7 +759,6 @@ die Identität des Autors oder über Inhalt und Quellen ihrer Informationen, so 
 2
 
 Absatz 1 gilt nicht, wenn der Richter feststellt, dass:
-
 a.
 
 60
@@ -805,46 +779,39 @@ Eingefügt durch Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 
 
 Erstes Buch: Militärstrafrecht
 
-b.
-
 321.0
 
-ohne das Zeugnis ein Tötungsdelikt im Sinne der Artikel 115–
+b.63 ohne das Zeugnis ein Tötungsdelikt im Sinne der Artikel 115–
 117 des vorliegenden Gesetzes oder ein anderes Verbrechen,
 das mit einer Mindeststrafe von drei Jahren Zuchthaus bedroht
-ist, oder eine Straftat nach den Artikeln 187, 189, 190, 191, 197
-Ziffer 3, 260ter, 288, 305bis, 305ter, 315 und 316 des Strafgesetzbuches63 sowie nach Artikel 19 Ziffer 2 des Betäubungsmittelgesetzes vom 3. Oktober 195164 nicht aufgeklärt werden oder
-der einer solchen Tat Beschuldigte nicht ergriffen werden kann.
+ist, oder eine Straftat nach den Artikeln 187, 189, 190, 191,
+197 Ziffer 3, 260ter, 305bis, 305ter und 322ter–322septies des
+Strafgesetzbuches64 sowie nach Artikel 19 Ziffer 2 des Betäubungsmittelgesetzes vom 3. Oktober 195165 nicht aufgeklärt
+werden oder der einer solchen Tat Beschuldigte nicht ergriffen
+werden kann.
 
 Dritter Abschnitt: Strafen und Massnahmen
 I. Die einzelnen Strafen und Massnahmen
-Art. 2765
+Art. 2766
 
 1. ...
 
 Art. 28
 2. Freiheitsstrafen und sichernde Massnahmen.
-Zuchthausstrafe66
+Zuchthausstrafe67
 
 1 Die Zuchthausstrafe ist die schwerste Freiheitsstrafe. Ihre kürzeste
 
-Dauer ist ein Jahr, die längste Dauer 20 Jahre. Wo das Gesetz es besonders bestimmt, ist sie lebenslänglich.67
-2 ...68
+Dauer ist ein Jahr, die längste Dauer 20 Jahre. Wo das Gesetz es besonders bestimmt, ist sie lebenslänglich.68
+2 ...69
 
-Art. 2969
+Art. 2970
 Gefängnisstrafe
 
 1 Die kürzeste Dauer der Gefängnisstrafe ist drei Tage. Wo das Gesetz
 
 nicht ausdrücklich anders bestimmt, ist die längste Dauer drei Jahre.
-2 ...70
-
-Art. 29a71
-Haftstrafe
-
-1 Die Haftstrafe ist die leichteste Freiheitsstrafe. Ihre kürzeste Dauer ist
-
-ein Tag, die längste Dauer drei Monate.
+2 ...71
 
 63
 64
@@ -856,6 +823,8 @@ ein Tag, die längste Dauer drei Monate.
 70
 71
 
+Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
 SR 311.0
 SR 812.121
 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
@@ -868,9 +837,6 @@ Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Eingefügt durch Ziff. I des BG vom 21. Dez. 1950 (AS 1951 437; BBl 1949 II 137).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
-212 222; BBl 1967 I 581).
 
 13
 
@@ -878,20 +844,26 @@ Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS
 
 Militärstrafgesetz
 
-2 Ist im Gesetz neben der Gefängnisstrafe wahlweise Busse angedroht,
-so kann der Richter statt auf Gefängnis auf Haft erkennen.
+Art. 29a72
+Haftstrafe
 
-Art. 3072
+1 Die Haftstrafe ist die leichteste Freiheitsstrafe. Ihre kürzeste Dauer ist
+
+ein Tag, die längste Dauer drei Monate.
+2 Ist im Gesetz neben der Gefängnisstrafe wahlweise Busse angedroht,
+
+so kann der Richter statt auf Gefängnis auf Haft erkennen.
+Art. 3073
 Vollzug der
 Freiheitsstrafen
 
 1 Freiheitsstrafen werden nach den Bestimmungen des Strafgesetzbu-
 
-ches73 vollzogen.
+ches74 vollzogen.
 2 Im Fall aktiven Dienstes kann der Bundesrat den militärischen Voll-
 
-zug der Gefängnisstrafe einführen. Er erlässt die näheren Vorschriften.74
-Art. 30a75
+zug der Gefängnisstrafe einführen. Er erlässt die näheren Vorschriften.75
+Art. 30a76
 Unterbrechung
 des Vollzugs
 
@@ -904,28 +876,30 @@ wenn der Anstaltsaufenthalt wegen Krankheiten oder anderen Ursachen erforderlich
 bestanden haben. Die Anrechnung unterbleibt, wenn der Verurteilte
 die Verbringung arglistig veranlasst oder soweit er die Verlängerung
 des Aufenthalts in der Anstalt arglistig herbeigeführt hat.
-Art. 30b76
+Art. 30b77
 Sichernde
 Massnahmen
 
-Bestimmungen des Strafgesetzbuches77 über sichernde Massnahmen (Art. 42–45) sind anwendbar; in den Verweisungen der Artikel 42 Ziffer 4 Absatz 1, 43 Ziffer 2 Absatz 2 und 45 Ziffer 5 treten
-jedoch an die Stelle der Artikel 69, 41 Ziffer 2 und 40 des Strafgesetzbuches die entsprechenden Bestimmungen des vorliegenden Gesetzes
-(Art. 50, 32 Ziff. 2 und 30a).
-
-1 Die
-
-2 Zuständige Behörde ist der Vollzugskanton.
-3 Sichernde Massnahmen werden nach dem Strafgesetzbuch vollzogen.
-
 72
+
 73
 74
 75
 76
 77
+78
 
 14
 
+Bestimmungen des Strafgesetzbuches78 über sichernde Massnahmen (Art. 42–45) sind anwendbar; in den Verweisungen der Artikel 42 Ziffer 4 Absatz 1, 43 Ziffer 2 Absatz 2 und 45 Ziffer 5 treten
+jedoch an die Stelle der Artikel 69, 41 Ziffer 2 und 40 des Strafgesetzbuches die entsprechenden Bestimmungen des vorliegenden Gesetzes
+(Art. 50, 32 Ziff. 2 und 30a).
+
+1 Die
+
+Eingefügt durch Ziff. I des BG vom 21. Dez. 1950 (AS 1951 437; BBl 1949 II 137).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
+212 222; BBl 1967 I 581).
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 SR 311.0
@@ -941,11 +915,14 @@ Erstes Buch: Militärstrafrecht
 
 321.0
 
-Art. 3178
+2 Zuständige Behörde ist der Vollzugskanton.
+3 Sichernde Massnahmen werden nach dem Strafgesetzbuch vollzogen.
+
+Art. 3179
 Bedingte
 Entlassung
 
-1.79 Hat der zu Zuchthaus oder Gefängnis Verurteilte zwei Drittel der
+1.80 Hat der zu Zuchthaus oder Gefängnis Verurteilte zwei Drittel der
 Strafe, bei Gefängnis mindestens drei Monate, verbüsst, so kann ihn
 die zuständige Behörde des Vollzugskantons bedingt entlassen, wenn
 sein Verhalten während des Strafvollzuges nicht dagegen spricht und
@@ -954,23 +931,23 @@ Hat ein zu lebenslänglicher Zuchthausstrafe Verurteilter 15 Jahre verbüsst, so
 Die zuständige Behörde des Vollzugskantons prüft von Amtes wegen,
 ob der Gefangene bedingt entlassen werden kann. Sie holt einen Bericht der Anstaltsleitung ein. Sie hört den Verurteilten an,
 wenn er kein Gesuch gestellt hat oder wenn auf Gesuch hin eine bedingte Entlassung nicht ohne weiteres gegeben ist.
-2.80 Die zuständige Behörde des Vollzugskantons bestimmt dem bedingt Entlassenen eine Probezeit, während der er unter Schutzaufsicht
+2.81 Die zuständige Behörde des Vollzugskantons bestimmt dem bedingt Entlassenen eine Probezeit, während der er unter Schutzaufsicht
 gestellt werden kann. Diese Probezeit beträgt mindestens ein und
 höchstens fünf Jahre. Wird ein zu lebenslänglicher Zuchthausstrafe
 Verurteilter bedingt entlassen, so beträgt die Probezeit fünf Jahre.
-3.81 Die zuständige Behörde des Vollzugskantons kann dem bedingt
+3.82 Die zuständige Behörde des Vollzugskantons kann dem bedingt
 Entlassenen Weisungen über sein Verhalten während der Probezeit
 erteilen, insbesondere über Berufsausübung, Aufenthalt, ärztliche Betreuung, Verzicht auf alkoholische Getränke und Schadensdeckung.
 4. Begeht der Entlassene während der Probezeit eine strafbare Handlung, für die er zu einer drei Monate übersteigenden und unbedingt zu
 vollziehenden Freiheitsstrafe verurteilt wird, so ordnet die zuständige
 Behörde des Vollzugskantons die Rückversetzung an. Wird der Entlassene zu einer milderen oder zu einer bedingt zu vollziehenden Strafe verurteilt, so kann die zuständige Behörde des Vollzugskantons von
-der Rückversetzung absehen.82
+der Rückversetzung absehen.83
 
-78
 79
 80
 81
 82
+83
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS 1975 55
 61; BBl 1974 I 1457).
@@ -991,40 +968,40 @@ Militärstrafgesetz
 
 Handelt der Entlassene trotz förmlicher Mahnung der zuständigen Behörde des Vollzugskantons einer ihm erteilten Weisung zuwider, entzieht er sich beharrlich der Schutzaufsicht oder täuscht er in anderer
 Weise das auf ihn gesetzte Vertrauen, so ordnet die zuständige Behörde des Vollzugskantons die Rückversetzung an. In leichten Fällen
-kann die davon absehen.83
+kann die davon absehen.84
 Die Haft während des Rückversetzungsverfahrens ist auf den noch zu
 verbüssenden Strafrest anzurechnen.
 Wird von der Rückversetzung abgesehen, so kann die zuständige Behörde des Vollzugskantons den Entlassenen verwarnen, ihm weitere
-Weisungen erteilen und die Probezeit um höchstens die Hälfte der ursprünglich festgesetzten Dauer verlängern.84
+Weisungen erteilen und die Probezeit um höchstens die Hälfte der ursprünglich festgesetzten Dauer verlängern.85
 Trifft eine durch den Entscheid über die Rückversetzung vollziehbar
 gewordene Reststrafe mit dem Vollzug einer Massnahme nach den
-Artikeln 43, 44 oder 100bis des Strafgesetzbuches85 zusammen, so ist
+Artikeln 43, 44 oder 100bis des Strafgesetzbuches86 zusammen, so ist
 der Vollzug aufzuschieben. Der Vollzug der Reststrafe kann nicht
 mehr angeordnet werden, wenn seit Ablauf der Probezeit fünf Jahre
 verstrichen sind.
 5. Bewährt sich der Entlassene bis zum Ablauf der Probezeit, so ist er
 endgültig entlassen.
-Art. 3286
+Art. 3287
 Bedingter
 Strafvollzug
 
-1.87 Der Richter kann den Vollzug einer Freiheitsstrafe von nicht mehr
+1.88 Der Richter kann den Vollzug einer Freiheitsstrafe von nicht mehr
 als 18 Monaten oder einer Nebenstrafe mit Ausnahme des Ausschlusses aus der Armee und der Degradation aufschieben, wenn Vorleben
 und Charakter des Verurteilten erwarten lassen, er werde dadurch von
 weitern Verbrechen oder Vergehen abgehalten, und wenn er den gerichtlich oder durch Vergleich festgestellten Schaden, soweit es ihm
-zuzumuten war, ersetzt hat.88
+zuzumuten war, ersetzt hat.89
 Der Aufschub ist nicht zulässig, wenn der Verurteilte innerhalb der
 letzten fünf Jahre vor der Tat wegen eines vorsätzlich begangenen
 Verbrechens oder Vergehens eine Zuchthaus- oder eine Gefängnisstrafe von mehr als drei Monaten verbüsst hat. Ausländische Urteile sind
 den schweizerischen gleichgestellt, wenn sie den Grundsätzen des
 schweizerischen Rechts nicht widersprechen.
 
-83
 84
 85
 86
 87
 88
+89
 
 16
 
@@ -1046,11 +1023,11 @@ Erstes Buch: Militärstrafrecht
 
 Schiebt der Richter den Strafvollzug auf, so bestimmt er dem Verurteilten eine Probezeit von zwei bis zu fünf Jahren.
 Beim Zusammentreffen mehrerer Strafen kann der Richter den bedingten Vollzug auf einzelne derselben beschränken.
-2.89 Der Richter kann den Verurteilten unter Schutzaufsicht stellen. Er
+2.90 Der Richter kann den Verurteilten unter Schutzaufsicht stellen. Er
 kann ihm für sein Verhalten während der Probezeit bestimmte Weisungen erteilen, insbesondere über Berufsausübung, Aufenthalt, ärztliche Betreuung, Verzicht auf alkoholische Getränke und Schadendeckung innerhalb einer bestimmten Frist.
 Die Umstände, die den bedingten Strafvollzug rechtfertigen oder ausschliessen, sowie die Weisungen des Richters sind im Urteil festzuhalten. Der Richter kann die Weisungen nachträglich ändern.
-...90
-3.91 Begeht der Verurteilte während der Probezeit ein Verbrechen
+...91
+3.92 Begeht der Verurteilte während der Probezeit ein Verbrechen
 oder Vergehen, handelt er trotz förmlicher Mahnung des Richters einer
 ihm erteilten Weisung zuwider, entzieht er sich beharrlich der
 Schutzaufsicht oder täuscht er in anderer Weise das auf ihn gesetzte
@@ -1063,18 +1040,18 @@ dafür zuständige Richter auch über den Vollzug der bedingt aufgeschobenen Str
 Fälle. In den übrigen Fällen ist der Richter zuständig, der den bedingten Strafvollzug angeordnet hat.
 Trifft eine durch den Widerruf vollziehbar erklärte Strafe mit dem
 Vollzug einer Massnahme nach Artikel 43, 44 oder 100bis des
-Strafgesetzbuches92 zusammen, so ist der Strafvollzug aufzuschieben.
+Strafgesetzbuches93 zusammen, so ist der Strafvollzug aufzuschieben.
 Der Vollzug der aufgeschobenen Strafe kann nicht mehr angeordnet
 werden, wenn seit Ablauf der Probezeit fünf Jahre verstrichen sind.
-4.93 Bewährt sich der Verurteilte bis zum Ablauf der Probezeit und
+4.94 Bewährt sich der Verurteilte bis zum Ablauf der Probezeit und
 sind die Bussen und die unbedingt ausgesprochenen Nebenstrafen
 vollzogen, so verfügt die zuständige Behörde des Vollzugskantons die
 Löschung des Urteils im Strafregister.
-89
 90
 91
 92
 93
+94
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS 1975 55
 61; BBl 1974 I 1457).
@@ -1091,13 +1068,13 @@ Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 
 
 Militärstrafgesetz
 
-5. ...94
+5. ...95
 Art. 33
 3. Busse.
 Betrag
 
 1. Bestimmt es das Gesetz nicht ausdrücklich anders, so ist der
-Höchstbetrag der Busse 40 000 Franken.95
+Höchstbetrag der Busse 40 000 Franken.96
 Handelt der Täter aus Gewinnsucht, so ist der Richter an diesen
 Höchstbetrag nicht gebunden.
 2. Der Richter bestimmt den Betrag der Busse je nach den Verhältnissen des Täters so, dass er durch die Einbusse die Strafe erleidet, die
@@ -1105,7 +1082,7 @@ seinem Verschulden angemessen ist.
 Für die Verhältnisse des Täters sind namentlich von Bedeutung sein
 Einkommen und sein Vermögen, sein Familienstand und seine Familienpflichten, sein Beruf und Erwerb, sein Alter und seine Gesundheit.
 3. Stirbt der Verurteilte, so fällt die Busse weg.
-Art. 3496
+Art. 3497
 
 Vollzug
 
@@ -1127,9 +1104,9 @@ Der Richter kann im Urteil selbst oder durch nachträglichen Beschluss
 die Umwandlung ausschliessen, wenn ihm der Verurteilte nachweist,
 dass er schuldlos ausserstande ist, die Busse zu bezahlen. Bei nachträglicher Ausschliessung der Umwandlung ist das Verfahren unentgeltlich.
 
-94
 95
 96
+97
 
 18
 
@@ -1166,7 +1143,7 @@ der Freiheitsstrafe zu Busse verurteilen.
 
 im Gesetz wahlweise Freiheitsstrafe oder Busse angedroht, so
 kann der Richter in jedem Falle die beiden Strafen verbinden.
-Art. 3697
+Art. 3698
 
 4. Nebenstrafen.
 Ausschluss
@@ -1174,13 +1151,13 @@ aus der Armee
 
 1 Wer zu Zuchthaus verurteilt oder nach Artikel 42 des Strafgesetzbu-
 
-ches98 verwahrt wird, ist vom Richter aus der Armee auszuschliessen.
+ches99 verwahrt wird, ist vom Richter aus der Armee auszuschliessen.
 2 Wer zu Gefängnis verurteilt wird, kann vom Richter aus der Armee
 
 ausgeschlossen werden.
 3 Der Ausschluss tritt mit Rechtskraft des Urteils ein.
 
-Art. 3799
+Art. 37100
 Degradation
 
 1 Hat sich ein Offizier, Unteroffizier oder Gefreiter durch ein Verbre-
@@ -1191,14 +1168,13 @@ ihn der Richter.
 
 lung der persönlichen Dienstleistung ausgeschlossen.
 
-97
 98
-99
 
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
+99
 SR 311.0
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+100 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 
 19
@@ -1213,7 +1189,7 @@ fehlshabers der Armee wieder zur Dienstleistung zugelassen werden;
 die Degradation bleibt aufrechterhalten.
 4 Die Folgen der Degradation treten mit Rechtskraft des Urteils ein.
 
-Art. 38100
+Art. 38101
 Amtsunfähigkeit
 
 1. Wer als Behördemitglied oder Beamter durch ein Verbrechen oder
@@ -1224,20 +1200,20 @@ oder Beamter zu sein.
 auf zwei bis zehn Jahre von der Wählbarkeit als Behördemitglied oder
 Beamter ausgeschlossen werden, wenn er sich durch seine Tat des
 Vertrauens unwürdig erwiesen hat.
-Wer als Gewohnheitsverbrecher nach Artikel 42 des Strafgesetzbuches101 in eine Verwahrungsanstalt eingewiesen wird, bleibt zehn
-Jahre lang nicht wählbar.102
+Wer als Gewohnheitsverbrecher nach Artikel 42 des Strafgesetzbuches102 in eine Verwahrungsanstalt eingewiesen wird, bleibt zehn
+Jahre lang nicht wählbar.103
 3. Die Folgen der Amtsunfähigkeit treten mit der Rechtskraft des Urteils ein.
 Die Dauer wird vom Tage an gerechnet, an welchem die Freiheitsstrafe
 verbüsst oder erlassen ist. Wurde der Täter bedingt entlassen und hat
 er sich während der Probezeit bewährt, so beginnt sie mit dem Tag der
 bedingten Entlassung. Bei der Verwahrung wird diese Dauer vom Tag
-der endgültigen Entlassung an gerechnet.103
-Art. 39104
-Art. 40105
+der endgültigen Entlassung an gerechnet.104
+Art. 39105
+Art. 40106
 
 Landesverweisung
 
-100
+101
 
 1 Der Richter kann den Ausländer, der zu Zuchthaus oder Gefängnis
 verurteilt wird, für 3–15 Jahre aus dem Gebiete der Schweiz verweisen. Bei Rückfall kann Verweisung auf Lebenszeit ausgesprochen
@@ -1248,13 +1224,13 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS
 SR 311.0
 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-103 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+104 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-104 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1974 (AS 1975 55; BBl 1974 I 1457).
-105 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
+105 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1974 (AS 1975 55; BBl 1974 I 1457).
+106 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-101
 102
+103
 
 20
 
@@ -1264,18 +1240,15 @@ Erstes Buch: Militärstrafrecht
 
 2 Wird der Verurteilte bedingt entlassen, so entscheidet das, ob und
 
-unter welchen Bedingungen der Vollzug der Landesverweisung
-probeweise aufgeschoben werden soll.
+unter welchen Bedingungen der Vollzug der Landesverweisung probeweise aufgeschoben werden soll.
 3 Hat sich ein bedingt Entlassener bis zum Ablauf der Probezeit be-
 
-währt, so wird die aufgeschobene Landesverweisung nicht mehr vollzogen. Wurde der Aufschub nicht gewährt, so wird die Dauer der
-Landesverweisung von dem Tage hinweg berechnet, an welchem der
-bedingt Entlassene die Schweiz verlassen hat.
+währt, so wird die aufgeschobene Landesverweisung nicht mehr vollzogen. Wurde der Aufschub nicht gewährt, so wird die Dauer der Landesverweisung von dem Tage hinweg berechnet, an welchem der bedingt Entlassene die Schweiz verlassen hat.
 4 Wurde eine bedingte Entlassung nicht gewährt oder hat der bedingt
 
 Entlassene die Probezeit nicht bestanden, so wird die Verweisung an
 dem Tage wirksam, an dem die Freiheitsstrafe oder deren Rest verbüsst oder erlassen ist.
-Art. 41106
+Art. 41107
 5. Andere Massnahmen
 Einziehung
 a. Sicherungseinziehung
@@ -1290,25 +1263,25 @@ die öffentliche Ordnung gefährden.
 
 2 Der Richter kann anordnen, dass die eingezogenen Gegenstände unbrauchbar gemacht oder vernichtet werden.
 
-Art. 42107
+Art. 42108
 b. Einziehung
 von Vermögenswerten
 
 1. Der Richter verfügt die Einziehung von Vermögenswerten, die
 durch eine strafbare Handlung erlangt worden sind oder dazu bestimmt
-waren, eine strafbare Handlung zu veranlassen oder zu belohnen,
-sofern sie nicht dem Verletzten zur Wiederherstellung des rechtmässigen Zustandes ausgehändigt werden.
+waren, eine strafbare Handlung zu veranlassen oder zu belohnen, sofern sie nicht dem Verletzten zur Wiederherstellung des rechtmässigen
+Zustandes ausgehändigt werden.
 Die Einziehung ist ausgeschlossen, wenn ein Dritter die Vermögenswerte in Unkenntnis der Einziehungsgründe erworben hat und soweit
 er für sie eine gleichwertige Gegenleistung erbracht hat oder die Einziehung ihm gegenüber sonst eine unverhältnismässige Härte darstellen würde.
 Das Recht zur Einziehung verjährt nach fünf Jahren; ist jedoch die
 Verfolgung der strafbaren Handlung einer längeren Verjährungsfrist
 unterworfen, so findet diese Frist auch auf die Einziehung Anwendung.
 
-106
+107
 
 Fassung gemäss Ziff. II des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994 (AS 1994
 1614 1618; BBl 1993 III 277).
-107 Fassung gemäss Ziff. II des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994 (AS 1994
+108 Fassung gemäss Ziff. II des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994 (AS 1994
 1614 1618; BBl 1993 III 277).
 
 21
@@ -1330,13 +1303,13 @@ belegen. Die Beschlagnahme begründet bei der Zwangsvollstreckung
 der Ersatzforderung kein Vorzugsrecht zugunsten des Staates.
 3. Der Richter verfügt die Einziehung aller Vermögenswerte, welche
 der Verfügungsmacht einer kriminellen Organisation unterliegen. Bei
-Vermögenswerten einer Person, die sich an einer kriminellen Organisation beteiligt oder sie unterstützt hat (Art. 260ter StGB108), wird die
+Vermögenswerten einer Person, die sich an einer kriminellen Organisation beteiligt oder sie unterstützt hat (Art. 260ter StGB109), wird die
 Verfügungsmacht der Organisation bis zum Beweis des Gegenteils
 vermutet.
 4. Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht
 oder nur mit unverhältnismässigem Aufwand ermitteln, so kann der
 Richter ihn schätzen.
-Art. 42a109
+Art. 42a110
 Verwendung
 zugunsten des
 Geschädigten
@@ -1351,7 +1324,7 @@ a.
 
 die vom Verurteilten bezahlte Busse;
 
-b.110 eingezogene
+b.111 eingezogene
 
 Gegenstände und Vermögenswerte oder deren
 Verwertungserlös unter Abzug der Verwertungskosten;
@@ -1363,14 +1336,14 @@ Ersatzforderungen.
 2 Der Richter kann dies jedoch nur anordnen, wenn der Geschädigte
 
 den entsprechenden Teil seiner Forderung an den Staat abtritt. Zuständig ist das Gericht, das die Strafsache beurteilt.
-108
 109
+110
 
 SR 311.0
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1950 (AS 1951 437; BBl 1949 II 137).
 Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991 über die Hilfe an Opfer von
 Straftaten, in Kraft seit 1. Jan. 1993 (SR 312.5).
-110 Fassung gemäss Ziff. II des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994 (AS 1994
+111 Fassung gemäss Ziff. II des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994 (AS 1994
 1614 1618; BBl 1993 III 277).
 
 22
@@ -1393,7 +1366,7 @@ sie der Richter auf Kosten des Bundes an.
 3 Die Veröffentlichung im Interesse des Verletzten oder des Freige-
 
 sprochenen erfolgt nur auf deren Antrag.
-4 Der Richter bestimmt Art und Umfang der Veröffentlichung.111
+4 Der Richter bestimmt Art und Umfang der Veröffentlichung.112
 
 II. Das Strafmass
 Art. 44
@@ -1401,7 +1374,7 @@ Art. 44
 
 Der Richter misst die Strafe nach dem Verschulden des Täters zu; er
 berücksichtigt die Beweggründe, das Vorleben, die persönlichen Verhältnisse und die militärische Führung des Schuldigen.
-Art. 45112
+Art. 45113
 
 2. Strafmilderung. Mildernde
 Umstände
@@ -1421,11 +1394,11 @@ ihm zuzumuten war, ersetzt hat;
 wenn seit der Tat verhältnismässig lange Zeit verstrichen ist und der
 Täter sich während dieser Zeit wohl verhalten hat;
 
-111
+112
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-112 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+113 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
 
 23
@@ -1435,13 +1408,13 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS
 Militärstrafgesetz
 
 wenn er im Alter von 18 bis 20 Jahren noch nicht die volle Einsicht in
-das Unrecht seiner Tat besass.113
-Art. 46114
+das Unrecht seiner Tat besass.114
+Art. 46115
 Strafsätze
 
 Findet der Richter, die Strafe sei zu mildern, so erkennt er:
 statt auf lebenslängliches Zuchthaus auf Zuchthaus von mindestens
-zehn Jahren;115
+zehn Jahren;116
 statt auf Zuchthaus mit besonders bestimmter Mindestdauer auf
 Zuchthaus;
 statt auf Zuchthaus auf Gefängnis von sechs Monaten bis zu fünf Jahren;
@@ -1459,7 +1432,7 @@ ist der Richter an die Strafart und das Strafmass, die für das Verbrechen oder 
 2 Der Richter ist aber an das gesetzliche Mindestmass der Strafart ge-
 
 bunden.
-Art. 47a116
+Art. 47a117
 Verzicht auf
 Weiterverfolgung und Strafbefreiung
 
@@ -1470,10 +1443,10 @@ betroffen worden, dass eine Strafe unangemessen wäre, so ist von der
 2 Unter der gleichen Voraussetzung ist vom Widerruf des bedingten
 
 Strafvollzuges oder der bedingten Entlassung abzusehen.
-Art. 48117
+Art. 48118
 3. Strafschärfung. Rückfall
 
-113
+114
 
 1. Wird der Täter zu Zuchthaus oder Gefängnis verurteilt und sind zur
 Zeit der Tat noch nicht fünf Jahre vergangen, seit er eine Zuchthaus-
@@ -1482,13 +1455,13 @@ Letzter Abs. eingefügt durch Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. 
 (AS 1975 55 61; BBl 1974 I 1457).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-115 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+116 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
-116 Eingefügt durch Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+117 Eingefügt durch Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
 2449 2456; BBl 1985 II 1009).
-117 Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS 1975 55
+118 Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS 1975 55
 61; BBl 1974 I 1457).
-114
+115
 
 24
 
@@ -1500,7 +1473,7 @@ oder Gefängnisstrafe ganz oder teilweise verbüsst hat, so erhöht der
 Richter die Dauer der Strafe, darf aber das Höchstmass der Strafart
 nicht überschreiten.
 Dem Vollzug der Vorstrafe sind gleichgestellt der Vollzug einer sichernden Massnahme in einer Anstalt nach den Artikeln 42, 43, 44
-oder einer Massnahme nach Artikel 100bis des Strafgesetzbuches118
+oder einer Massnahme nach Artikel 100bis des Strafgesetzbuches119
 sowie der Erlass durch Begnadigung.
 2. Der Vollzug entsprechender Vorstrafen oder Massnahmen im Ausland ist dem Vollzug in der Schweiz gleichgestellt, wenn das Urteil
 den Grundsätzen des schweizerischen Rechts nicht widerspricht.
@@ -1508,10 +1481,8 @@ Art. 49
 Zusammentreffen von strafbaren Handlungen
 oder Strafbestimmungen
 
-1. Hat jemand durch eine oder mehrere Handlungen mehrere Freiheitsstrafen verwirkt, so verurteilt ihn der Richter zu der Strafe der
-schwersten Tat und erhöht deren Dauer angemessen. Er kann jedoch
-das höchste Mass der angedrohten Strafe nicht um mehr als die Hälfte
-erhöhen. Dabei ist er an das gesetzliche Höchstmass der Strafart gebunden.
+1. Hat jemand durch eine oder mehrere Handlungen mehrere Freiheitsstrafen verwirkt, so verurteilt ihn der Richter zu der Strafe der schwersten Tat und erhöht deren Dauer angemessen. Er kann jedoch das
+höchste Mass der angedrohten Strafe nicht um mehr als die Hälfte erhöhen. Dabei ist er an das gesetzliche Höchstmass der Strafart gebunden.
 Hat der Täter mehrere Bussen verwirkt, so verurteilt ihn der Richter zu
 der Busse, die seinem Verschulden angemessen ist.
 Nebenstrafen und Massnahmen können verhängt werden, auch wenn
@@ -1541,7 +1512,7 @@ Untersuchungshaft in angemessener Weise berücksichtigen.
 Untersuchungshaft ist jede in einem Strafverfahren verhängte
 Haft, Untersuchungs- und Sicherheitshaft, anzusehen.
 
-118
+119
 
 SR 311.0
 
@@ -1552,15 +1523,15 @@ SR 311.0
 Militärstrafgesetz
 
 III. Die Verjährung
-Art. 51119
+Art. 51120
 1. Verfolgungsverjährung.
 Fristen
 
 Die Strafverfolgung verjährt
 in 20 Jahren, wenn die strafbare Tat mit lebenslänglichem Zuchthaus
-bedroht ist;120
+bedroht ist;121
 in 10 Jahren, wenn die strafbare Tat mit Gefängnis von mehr als drei
-Jahren oder mit Zuchthaus bedroht ist;121
+Jahren oder mit Zuchthaus bedroht ist;122
 in 5 Jahren, wenn die strafbare Tat mit einer andern Strafe bedroht
 ist.
 Art. 52
@@ -1573,7 +1544,7 @@ wenn er die strafbare Tätigkeit zu verschiedenen Zeiten ausführt, mit
 dem Tage, an dem er die letzte Tätigkeit ausführt;
 wenn das strafbare Verhalten dauert, mit dem Tage, an dem dieses
 Verhalten aufhört.
-Art. 53122
+Art. 53123
 
 Ruhen und
 Unterbrechung
@@ -1584,21 +1555,21 @@ strafe verbüsst.
 2 Die Verjährung wird unterbrochen durch jede Untersuchungshand-
 
 lung in einer Voruntersuchung oder in einer vorläufigen Beweisaufnahme oder durch eine Verfügung des Gerichtes gegenüber dem Täter,
-namentlich durch Vorladungen, Einvernahmen, durch Erlass von Haftoder Hausdurchsuchungsbefehlen sowie durch Anordnung von
-Gutachten, ferner durch jede Ergreifung von Rechtsmitteln gegen einen Entscheid.
+namentlich durch Vorladungen, Einvernahmen, durch Erlass von Haftoder Hausdurchsuchungsbefehlen sowie durch Anordnung von Gutachten, ferner durch jede Ergreifung von Rechtsmitteln gegen einen
+Entscheid.
 3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
 
 Jedoch ist die Strafverfolgung in jedem Falle verjährt, wenn die ordentliche Verjährungsfrist um die Hälfte überschritten ist.
 
-119
+120
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-120 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+121 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
-121 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+122 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-122 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
+123 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
 
 26
@@ -1607,12 +1578,12 @@ Erstes Buch: Militärstrafrecht
 
 321.0
 
-Art. 54123
+Art. 54124
 2. Vollstreckungsverjährung.
 Fristen
 
 1. Die Strafen verjähren:
-lebenslängliche Zuchthausstrafe in 30 Jahren;124
+lebenslängliche Zuchthausstrafe in 30 Jahren;125
 Zuchthausstrafe von zehn oder mehr Jahren in 25 Jahren;
 Zuchthausstrafe von fünf bis zu zehn Jahren in 20 Jahren;
 Zuchthausstrafe von weniger als fünf Jahren in 15 Jahren;
@@ -1620,36 +1591,34 @@ Gefängnis von mehr als einem Jahr in zehn Jahren;
 jede andere Strafe in fünf Jahren.
 2. Die Verjährung der Hauptstrafe zieht die Verjährung der Nebenstrafen nach sich, mit Ausnahme der Ausschliessung aus dem Heere und
 der Degradation.
-Art. 55125
+Art. 55126
 
 Beginn
 
-Die Verjährung beginnt mit dem Tag, an dem das Urteil rechtlich
-vollstreckbar wird, beim bedingten Strafvollzug oder beim Vollzug
-einer Massnahme mit dem Tag, an dem der Vollzug einer Strafe angeordnet wird.
+Die Verjährung beginnt mit dem Tag, an dem das Urteil rechtlich vollstreckbar wird, beim bedingten Strafvollzug oder beim Vollzug einer
+Massnahme mit dem Tag, an dem der Vollzug einer Strafe angeordnet
+wird.
 Art. 56
 
-Ruhen und
-Unterbrechung
-126
+Ruhen und Unterbrechung127
 
 1 Die Verjährung einer Freiheitsstrafe ruht während des ununterbro-
 
 chenen Vollzugs dieser oder einer andern Freiheitsstrafe oder sichernden Massnahme, die unmittelbar vorausgehend vollzogen wird, und
-während der Probezeit bei bedingter Entlassung.127
+während der Probezeit bei bedingter Entlassung.128
 1a Die Verjährung wird unterbrochen durch den Vollzug und durch jede auf Vollstreckung der Strafe gerichtete Handlung der Behörde, der
-die Vollstreckung obliegt.128
+die Vollstreckung obliegt.129
 2 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
 
 Jedoch ist die Strafe in jedem Falle verjährt, wenn die ordentliche
 Verjährungsfrist um die Hälfte überschritten ist.
 
-123
 124
 125
 126
 127
 128
+129
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
@@ -1670,7 +1639,7 @@ Numerierung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975
 
 Militärstrafgesetz
 
-Art. 56bis129
+Art. 56bis130
 3. Unverjährbarkeit
 
 1 Keine Verjährung tritt ein für Verbrechen, die
@@ -1683,44 +1652,40 @@ gerichtet waren oder
 
 2.
 
-in den Genfer Übereinkommen vom 12. August 1949130 und
-den andern von der Schweiz ratifizierten internationalen
-Vereinbarungen über den Schutz der Kriegsopfer als schwer
-bezeichnet werden, sofern die Tat nach Art ihrer Begehung
-besonders schwer war oder
+in den Genfer Übereinkommen vom 12. August 1949131 und
+den andern von der Schweiz ratifizierten internationalen Vereinbarungen über den Schutz der Kriegsopfer als schwer bezeichnet werden, sofern die Tat nach Art ihrer Begehung besonders schwer war oder
 
 3.
 
 als Mittel zu Erpressung oder Nötigung Leib und Leben von
-Menschen in Gefahr brachten oder zu bringen drohten,
-namentlich unter Verwendung von Massenvernichtungsmitteln, Auslösen von Katastrophen oder in Verbindung mit
-Geiselnahmen.
+Menschen in Gefahr brachten oder zu bringen drohten, namentlich unter Verwendung von Massenvernichtungsmitteln,
+Auslösen von Katastrophen oder in Verbindung mit Geiselnahmen.
 
 2 Wäre die Strafverfolgung bei Anwendung der Artikel 51-53 verjährt,
 
 so kann der Richter die Strafe nach freiem Ermessen mildern.
 
 IV. Die Rehabilitation
-Art. 57131
+Art. 57132
 Wiederzulassung
 zur persönlichen
 Dienstleistung
 
 Wenn das Verhalten des aus der Armee ausgeschlossenen, aber weder
-degradierten noch nach Artikel 42 des Strafgesetzbuches132 verwahrten Täters es rechtfertigt, und dieser den gerichtlich oder durch
-Vergleich festgestellten Schaden, soweit es ihm zuzumuten war, ersetzt hat, so kann ihn der Richter auf sein Gesuch hin wieder zur persönlichen Dienstleistung zulassen.
-Art. 58133
+degradierten noch nach Artikel 42 des Strafgesetzbuches133 verwahrten Täters es rechtfertigt, und dieser den gerichtlich oder durch Vergleich festgestellten Schaden, soweit es ihm zuzumuten war, ersetzt
+hat, so kann ihn der Richter auf sein Gesuch hin wieder zur persönlichen Dienstleistung zulassen.
+Art. 58134
 
 Wiedereinsetzung in die
 Amtsfähigkeit
 
-129
-
 130
-131
 
+131
 132
+
 133
+134
 
 28
 
@@ -1745,7 +1710,7 @@ Erstes Buch: Militärstrafrecht
 der Richter auf sein Gesuch hin als wieder wählbar erklären, wenn sein
 Verhalten dies rechtfertigt und wenn er den gerichtlich oder durch
 Vergleich festgestellten Schaden ersetzt hat.
-Art. 59134
+Art. 59135
 Löschung
 des Eintrags
 im Strafregister
@@ -1755,8 +1720,7 @@ im Strafregister
 seit dem Urteil über die richterlich zugemessene Dauer der Freiheitsstrafe hinaus folgende Fristen verstrichen sind:
 a.
 
-bei Zuchthaus und Verwahrung nach Artikel 42 des
-Strafgesetzbuches135: 20 Jahre;
+bei Zuchthaus und Verwahrung nach Artikel 42 des Strafgesetzbuches136: 20 Jahre;
 
 b.
 
@@ -1773,18 +1737,15 @@ Gefängnisstrafen von nicht mehr als drei Monaten: 10 Jahre.
 2 Bei Busse als Hauptstrafe wird der Eintrag 10 Jahre nach dem Urteil
 
 gelöscht.
-3 Der
+3 Der Richter kann auf Gesuch des Verurteilten die Löschung verfü-
 
-Richter kann auf Gesuch des Verurteilten die Löschung verfügen, wenn das Verhalten des Verurteilten dies rechtfertigt und der
-Verurteilte den gerichtlich oder durch Vergleich festgestellten
-Schaden, soweit es ihm zuzumuten war, ersetzt hat, die Busse bezahlt,
-abverdient oder erlassen ist und die Nebenstrafen vollzogen sind. Der
+gen, wenn das Verhalten des Verurteilten dies rechtfertigt und der
+Verurteilte den gerichtlich oder durch Vergleich festgestellten Schaden, soweit es ihm zuzumuten war, ersetzt hat, die Busse bezahlt, abverdient oder erlassen ist und die Nebenstrafen vollzogen sind. Der
 Ausschluss aus der Armee und die Degradation gelten mit der Rechtskraft des Urteils als vollzogen. In diesen Fällen betragen die Fristen
 für die Löschung seit Vollzug des Urteils:
 a.
 
-bei Zuchthaus und Verwahrung nach Artikel 42 des
-Strafgesetzbuches136 : 10 Jahre;
+bei Zuchthaus und Verwahrung nach Artikel 42 des Strafgesetzbuches137 : 10 Jahre;
 
 b.
 
@@ -1794,21 +1755,19 @@ Massnahme nach Artikel 100bis des Strafgesetzbuches: 5 Jahre;
 c.
 
 bei Gefängnis mit militärischem Vollzug, bei Haft, den nach
-Artikel 37bis Ziffer 1 des Strafgesetzbuches vollziehbaren
-Gefängnisstrafen von nicht mehr als 3 Monaten und der Busse
-als Hauptstrafe: 2 Jahre.
+Artikel 37bis Ziffer 1 des Strafgesetzbuches vollziehbaren Gefängnisstrafen von nicht mehr als 3 Monaten und der Busse als
+Hauptstrafe: 2 Jahre.
 
 4 Die Löschung kann auch verfügt werden, wenn die Strafe verjährt ist,
 
-jedoch nicht früher, als wenn sie vollzogen worden wäre und der
-Vollzug mit der Rechtskraft des Urteils begonnen hätte.
+jedoch nicht früher, als wenn sie vollzogen worden wäre und der Vollzug mit der Rechtskraft des Urteils begonnen hätte.
 
-134
+135
 
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-135 SR 311.0
 136 SR 311.0
+137 SR 311.0
 
 29
 
@@ -1830,17 +1789,16 @@ Bestimmungen
 1 Der
 
 Verbüssung der Strafe wird der Erlass durch Begnadigung
-gleichgestellt, bei der Busse auch der Ausschluss ihrer
-Umwandlung.137
+gleichgestellt, bei der Busse auch der Ausschluss ihrer Umwandlung.138
 
 2 Wenn sich ein bedingt Entlassener bewährt hat, so laufen die Fristen
 
 zur Stellung des Rehabilitationsgesuches vom Tage der bedingten
-Entlassung an. War der Verurteilte nach Artikel 42 des Strafgesetzbuches138 verwahrt, so ist eine Rehabilitation nicht früher als fünf Jahre
-nach seiner endgültigen Entlassung zulässig.139
+Entlassung an. War der Verurteilte nach Artikel 42 des Strafgesetzbuches139 verwahrt, so ist eine Rehabilitation nicht früher als fünf Jahre
+nach seiner endgültigen Entlassung zulässig.140
 3 Weist der Richter ein Gesuch um Rehabilitation ab so kann er verfü-
 
-gen, dass das Gesuch binnen einer Frist, die zwei Jahre nicht übersteigen soll, nicht erneuert werden darf.140
+gen, dass das Gesuch binnen einer Frist, die zwei Jahre nicht übersteigen soll, nicht erneuert werden darf.141
 
 Zweiter Teil:
 Von den einzelnen Verbrechen oder Vergehen
@@ -1852,14 +1810,14 @@ Ungehorsam
 1. Wer einem an ihn oder an seine Truppe gerichteten Befehl in
 Dienstsachen nicht gehorcht, wird mit Gefängnis bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
-2.141 In Kriegszeiten kann auf Zuchthaus erkannt werden. Auf lebenslängliches Zuchthaus kann erkannt werden, wenn der Ungehorsam vor
+2.142 In Kriegszeiten kann auf Zuchthaus erkannt werden. Auf lebenslängliches Zuchthaus kann erkannt werden, wenn der Ungehorsam vor
 dem Feind erfolgt.
 
-137
 138
 139
 140
 141
+142
 
 30
 
@@ -1881,11 +1839,11 @@ Art. 62
 Tätlichkeiten,
 Drohung
 
-1 Wer einen Vorgesetzten oder einen Höheren bedroht oder tätlich angreift, wird mit Gefängnis bestraft.142
+1 Wer einen Vorgesetzten oder einen Höheren bedroht oder tätlich angreift, wird mit Gefängnis bestraft.143
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 3 In Kriegszeiten kann auf Zuchthaus bis zu fünf Jahren erkannt wer-
 
-den.143
+den.144
 Art. 63
 Meuterei
 
@@ -1894,7 +1852,7 @@ oder in anderer Weise sich an Gehorsamsverweigerung oder an Drohungen oder Tätl
 so wird jeder Teilnehmer mit Zuchthaus oder Gefängnis bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 Die Rädelsführer werden schwerer bestraft, ebenso Offiziere und Unteroffiziere, die an der Meuterei teilgenommen haben.
-2.144 Wird die Meuterei vor dem Feinde begangen, so kann auf lebenslängliches Zuchthaus erkannt werden.
+2.145 Wird die Meuterei vor dem Feinde begangen, so kann auf lebenslängliches Zuchthaus erkannt werden.
 Art. 64
 
 Vorbereitung
@@ -1915,13 +1873,13 @@ einer Meuterei, die sich gegen eine militärische Wache richten, werden
 gleich bestraft, wie wenn die Handlung gegenüber einem Vorgesetzten
 oder einem Höhern begangen worden wäre.
 
-142
+143
 
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-143 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+144 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-144 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+145 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
 
 31
@@ -1942,7 +1900,7 @@ Dienste stehen, wird mit Gefängnis bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 Art. 67
-Ueberschreitung
+Überschreitung
 der Strafgewalt
 
 1 Wer
@@ -2003,7 +1961,7 @@ von Dienstvorschriften
 
 1. Wer ein Reglement oder eine andere Dienstvorschrift, die er kennt
 oder kennen müsste, nicht befolgt, wird mit Gefängnis bis zu sechs
-Monaten bestraft.145
+Monaten bestraft.146
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 2. In Kriegszeiten kann auf Zuchthaus oder auf Gefängnis erkannt
 werden.
@@ -2014,21 +1972,18 @@ Verschleuderung
 von Material
 
 1. Wer Waffen, Munition, Ausrüstungsgegenstände, Pferde, Fahrzeuge
-oder andere ihm dienstlich anvertraute oder überlassene Sachen
-missbräuchlich verwendet, veräussert, verpfändet, beiseiteschafft, im
-Stiche lässt, vorsätzlich oder fahrlässig beschädigt, Schaden nehmen
-oder zugrunde gehen lässt,
+oder andere ihm dienstlich anvertraute oder überlassene Sachen missbräuchlich verwendet, veräussert, verpfändet, beiseiteschafft, im Stiche
+lässt, vorsätzlich oder fahrlässig beschädigt, Schaden nehmen oder zugrunde gehen lässt,
 wer solche ihm zugängliche Sachen missbräuchlich verwendet,
-wird, sofern keine andere Strafbestimmung zutrifft, mit Gefängnis
-bestraft.
+wird, sofern keine andere Strafbestimmung zutrifft, mit Gefängnis bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
 3. In Kriegszeiten kann auf Zuchthaus erkannt werden.
-Art. 74146
+Art. 74147
 
 Feigheit
 
 Wer vor dem Feinde aus Feigheit sich versteckt hält, flieht oder eigenmächtig seinen Posten verlässt, wird mit lebenslänglichem Zuchthaus oder mit Zuchthaus bestraft.
-Art. 75147
+Art. 75148
 
 Kapitulation
 
@@ -2039,13 +1994,13 @@ oder sich mit seiner Truppe ergibt, ohne zuvor alles getan zu haben,
 was die Erfüllung seiner Dienstpflicht von ihm erforderte,
 wird mit lebenslänglichem Zuchthaus oder mit Zuchthaus bestraft.
 
-145
+146
 
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-146 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
-1679 1683; BBl 1991 II 1462, IV 184).
 147 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+1679 1683; BBl 1991 II 1462, IV 184).
+148 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
 
 33
@@ -2061,9 +2016,9 @@ Wachtverbrechen oder -vergehen
 wer eigenmächtig seinen Wachtposten verlässt oder sonst den Vorschriften über den Wachtdienst zuwiderhandelt,
 wird mit Gefängnis bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
-3.148 In Kriegszeiten kann auf Zuchthaus erkannt werden. Auf lebenslängliches Zuchthaus kann erkannt werden, wenn die Tat vorsätzlich
+3.149 In Kriegszeiten kann auf Zuchthaus erkannt werden. Auf lebenslängliches Zuchthaus kann erkannt werden, wenn die Tat vorsätzlich
 vor dem Feind erfolgt.
-Art. 77149
+Art. 77150
 
 Verletzung
 des Dienstgeheimnisses
@@ -2074,7 +2029,7 @@ amtlichen Stellung wahrnimmt, wird mit Gefängnis bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 2. Die Verletzung des Dienst- oder Amtsgeheimnisses ist auch nach
 Beendigung des dienstlichen oder amtlichen Verhältnisses strafbar.
-Art. 78150
+Art. 78151
 
 Fälschung
 dienstlicher
@@ -2093,7 +2048,7 @@ Art. 79
 Nichtanzeige
 von Verbrechen
 oder Vergehen
-148
+149
 
 1 Wer von dem Vorhaben einer Meuterei (Art. 63), eines Ausreissens
 
@@ -2101,9 +2056,9 @@ oder Vergehen
 
 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
-149 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
 150 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+151 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
 
 34
@@ -2126,12 +2081,12 @@ wird mit Gefängnis bis zu drei Monaten bestraft.
 2. Wer infolge selbstverschuldeter Trunkenheit oder Betäubung unzurechnungsfähig ist und in diesem Zustand eine als Verbrechen oder
 Vergehen bedrohte Tat verübt, wird mit Gefängnis bis zu sechs Monaten bestraft.
 Hat der Täter in diesem selbstverschuldeten Zustand eine mit Zuchthaus
-als einziger Strafe bedrohte Tat verübt, so ist die Strafe Gefängnis.151
+als einziger Strafe bedrohte Tat verübt, so ist die Strafe Gefängnis.152
 3. In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 Vierter Abschnitt:
 Verletzung der Pflicht zur Dienstleistung
-Art. 81152
+Art. 81153
 Militärdienstverweigerung
 und Desertion
 
@@ -2146,19 +2101,19 @@ mit Gefängnis bis zu 18 Monaten bestraft.
 als Angehöriger einer religiösen Gemeinschaft aus religiösen
 Gründen den Militärdienst verweigert und kein Gesuch um Zulassung
 zum Zivildienst stellt, wird schuldig erklärt und zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet, deren Dauer sich in der
-Regel nach Artikel 8 des Zivildienstgesetzes vom 6. Oktober 1995153
+Regel nach Artikel 8 des Zivildienstgesetzes vom 6. Oktober 1995154
 richtet. Die Arbeitsleistung wird im Rahmen und nach den Vorschriften des Zivildienstes vollzogen. Der Richter kann den Täter aus der
 Armee ausschliessen.
 4 Wer glaubhaft darlegt, dass er den Ausbildungsdienst für einen höhe-
 
 ren Grad mit seinem Gewissen nicht vereinbaren kann, aber bereit ist,
-151
+152
 
 Fassung des zweiten Abs. gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept.
 1992 (AS 1992 1679 1683; BBl 1991 II 1462 IV 184).
-152 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
+153 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
 Okt. 1996 (SR 824.0).
-153 SR 824.0
+154 SR 824.0
 
 35
 
@@ -2185,10 +2140,9 @@ dem waffenlosen Dienst zugewiesen wird;
 
 c.
 
-dienstuntauglich erklärt wird und die Dienstuntauglichkeit
-bereits im Zeitpunkt der Tat bestanden hat.
+dienstuntauglich erklärt wird und die Dienstuntauglichkeit bereits im Zeitpunkt der Tat bestanden hat.
 
-Art. 82154
+Art. 82155
 Militärdienstversäumnis
 und unerlaubte
 Entfernung
@@ -2211,25 +2165,23 @@ kann der Richter die Strafe nach freiem Ermessen mildern (Art. 47).
 bleibt unter Vorbehalt von Artikel 84 straflos, wenn er
 dienstuntauglich erklärt wird und die Dienstuntauglichkeit bereits im
 Zeitpunkt der Tat bestanden hat.
-Art. 83155
+Art. 83156
 Fahrlässiges
 Militärdienstversäumnis
 
 1 Wer fahrlässig sich nicht zur Aushebung stellt, eine Militärdienstlei-
 
-stung, zu der er aufgeboten ist, nicht antritt, seine Truppe oder
-Dienststelle ohne Erlaubnis verlässt oder nach einer rechtmässigen
-Abwesenheit nicht oder nicht rechtzeitig zu ihr zurückkehrt, wird mit
-Haft oder Busse bestraft.
+stung, zu der er aufgeboten ist, nicht antritt, seine Truppe oder Dienststelle ohne Erlaubnis verlässt oder nach einer rechtmässigen Abwesenheit nicht oder nicht rechtzeitig zu ihr zurückkehrt, wird mit Haft
+oder Busse bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 3 Im Aktivdienst kann der Richter eine Gefängnisstrafe bis zu drei
 Monaten verhängen.
 
-154
+155
 
 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
 Okt. 1996 (SR 824.0).
-155 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
+156 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
 Okt. 1996 (SR 824.0).
 
 36
@@ -2242,7 +2194,7 @@ Erstes Buch: Militärstrafrecht
 dienstuntauglich erklärt wird und die Dienstuntauglichkeit bereits im
 Zeitpunkt der Tat bestanden hat.
 
-Art. 84156
+Art. 84157
 Missachten eines
 Aufgebotes zum
 Militärdienst
@@ -2268,29 +2220,27 @@ und gegen die Wehrkraft des Landes
 Art. 86
 1. Verrat.
 Spionage und
-andesverräterische Verletzung
+landesverräterische Verletzung
 militärischer
-Geheimnisse157
+Geheimnisse158
 
-1. 158 Wer Tatsachen, Vorkehren, Verfahren oder Gegenstände, die mit
-Rücksicht auf die Landesverteidigung geheim zu halten sind, weil
-deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der
+1. 159 Wer Tatsachen, Vorkehren, Verfahren oder Gegenstände, die mit
+Rücksicht auf die Landesverteidigung geheim zu halten sind, weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der
 Armee gefährden würde, ausspäht, um sie einem fremden Staate oder
 dessen Agenten bekannt oder zugänglich zu machen,
 wer vorsätzlich Tatsachen, Vorkehren, Verfahren oder Gegenstände,
 die mit Rücksicht auf die Landesverteidigung geheim zu halten sind,
 weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen
-der Armee gefährden würde, einem fremden Staate oder dessen
-Agenten bekannt oder zugänglich macht,
+der Armee gefährden würde, einem fremden Staate oder dessen Agenten bekannt oder zugänglich macht,
 wird mit Zuchthaus bestraft.
 
-156
+157
 
 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
 Okt. 1996 (SR 824.0).
-157 Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998
-852 856; BBl 1996 IV 525).
 158 Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998
+852 856; BBl 1996 IV 525).
+159 Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998
 852 856; BBl 1996 IV 525).
 
 37
@@ -2299,12 +2249,12 @@ Okt. 1996 (SR 824.0).
 
 Militärstrafgesetz
 
-2.159 Werden diese Handlungen in einer Zeit verübt, da Truppen zum
+2.160 Werden diese Handlungen in einer Zeit verübt, da Truppen zum
 aktiven Dienst aufgeboten sind, so ist die Strafe Zuchthaus nicht unter
 drei Jahren. Stört oder gefährdet der Täter durch diese Handlungen die
 Unternehmungen der schweizerischen Armee, so kann auf lebenslängliches Zuchthaus erkannt werden.
 3. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis.
-Art. 86a160
+Art. 86a161
 Sabotage
 
 Wer der Armee dienende Anlagen oder Sachen vernichtet, beschädigt
@@ -2324,23 +2274,21 @@ Art. 87
 Militärischer
 Landesverrat
 
-1. Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee unmittelbar stört oder gefährdet, wer insbesondere der Armee dienende
-Verkehrs- oder Nachrichtenmittel, Anlagen oder Sachen beschädigt
-oder vernichtet, oder den Betrieb von Anstalten, die der Armee dienen,
-hindert oder stört, wird mit Zuchthaus nicht unter drei Jahren bestraft.
+1. Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee unmittelbar stört oder gefährdet, wer insbesondere der Armee dienende Verkehrs- oder Nachrichtenmittel, Anlagen oder Sachen beschädigt oder
+vernichtet, oder den Betrieb von Anstalten, die der Armee dienen, hindert oder stört, wird mit Zuchthaus nicht unter drei Jahren bestraft.
 2. Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee mittelbar stört oder gefährdet, wer insbesondere die öffentliche Ordnung
 stört oder Betriebe, die für die Allgemeinheit oder die Armeeverwaltung wichtig sind, hindert oder stört, wird mit Zuchthaus oder mit Gefängnis nicht unter sechs Monaten bestraft.
-3.161 In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt
+3.162 In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt
 werden.
 
-159
+160
 
 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
-160 Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung
+161 Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung
 gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951 437 453;
 BBl 1949 II 137).
-161 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+162 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
 
 38
@@ -2350,7 +2298,7 @@ Erstes Buch: Militärstrafrecht
 321.0
 
 4. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis.
-Art. 88162
+Art. 88163
 Franktireur
 
 Wer in Kriegszeiten Feindseligkeiten gegen die schweizerische Armee
@@ -2360,17 +2308,15 @@ oder mit Zuchthaus nicht unter drei Jahren bestraft.
 
 Nachrichtenverbreitung
 
-1 Wer
+1 Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste auf-
 
 Art. 89
-vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste
-aufgeboten sind, die Unternehmungen der schweizerischen Armee
-durch Verbreitung unwahrer Nachrichten stört oder gefährdet, wird
-mit Zuchthaus oder mit Gefängnis nicht unter zwei Monaten bestraft.
-
+geboten sind, die Unternehmungen der schweizerischen Armee durch
+Verbreitung unwahrer Nachrichten stört oder gefährdet, wird mit
+Zuchthaus oder mit Gefängnis nicht unter zwei Monaten bestraft.
 2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis.
 
-Art. 90163
+Art. 90164
 Waffenhilfe
 
 Der Schweizer, der, ohne dazu gezwungen zu sein, in einem Krieg die
@@ -2386,18 +2332,17 @@ des Feindes
 wer durch Dienstleistungen oder Lieferungen den Feind begünstigt,
 wer bei einer Anleihe eines mit der Schweiz im Kriege befindlichen
 Staates mitwirkt oder auf sie zeichnet,
-wird mit Zuchthaus oder mit Gefängnis nicht unter sechs Monaten
-bestraft.
-2.164 In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt
+wird mit Zuchthaus oder mit Gefängnis nicht unter sechs Monaten bestraft.
+2.165 In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt
 werden.
 
-162
+163
 
 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
-163 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
-1679 1683; BBl 1991 II 1462, IV 184).
 164 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+1679 1683; BBl 1991 II 1462, IV 184).
+165 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
 
 39
@@ -2422,14 +2367,14 @@ Art. 93
 Nachrichtendienst gegen
 fremde Staaten
 
-1.165 Wer im Gebiet der Schweiz für einen fremden Staat zum Nachteil
+1.166 Wer im Gebiet der Schweiz für einen fremden Staat zum Nachteil
 eines andern fremden Staates militärischen Nachrichtendienst betreibt
 oder einen solchen Dienst einrichtet,
 wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
 wird mit Gefängnis oder mit Busse bestraft.
 2. In schweren Fällen kann auf Zuchthaus erkannt werden.
 3. Die Korrespondenz und das Material werden eingezogen.
-Art. 94166
+Art. 94167
 
 3. Schwächung
 der Wehrkraft.
@@ -2458,11 +2403,11 @@ oder zeitweise, ganz oder zum Teil, untauglich macht,
 wird mit Gefängnis bestraft.
 2. In Kriegszeiten kann auf Zuchthaus erkannt werden.
 
-165
+166
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-166 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
+167 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
 
 40
@@ -2474,14 +2419,13 @@ Erstes Buch: Militärstrafrecht
 Art. 96
 Dienstpflichtbetrug
 
-1 Wer in der Absicht, sich oder einen andern der Erfüllung der Mili-
+1 Wer in der Absicht, sich oder einen andern der Erfüllung der Militär-
 
-tärdienstpflicht bleibend oder zeitweise zu entziehen, gegenüber den
-zuständigen militärischen oder bürgerlichen Behörden oder Stellen auf
+dienstpflicht bleibend oder zeitweise zu entziehen, gegenüber den zuständigen militärischen oder bürgerlichen Behörden oder Stellen auf
 Täuschung berechnete Mittel anwendet, wird mit Gefängnis bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 97167
+Art. 97168
 Verletzung
 vertraglicher
 Leistungspflichten
@@ -2494,8 +2438,7 @@ Liegt der Nichterfüllung Fahrlässigkeit zugrunde, so ist die Strafe Gefängnis
 Art. 98
 
 4. Störung der
-militärischen
-Sicherheit.
+militärischen Sicherheit.
 Aufforderung
 und Verleitung
 zur Verletzung
@@ -2511,7 +2454,7 @@ oder auf Vorbereitung einer Meuterei, oder wird zum Ausreissen im
 Aktivdienst, zur Meuterei oder zur Vorbereitung einer Meuterei verleitet, so ist die Strafe Zuchthaus oder Gefängnis.
 3. Erfolgt die Aufforderung oder die Verleitung vor dem Feinde, so
 wird der Täter mit Zuchthaus bestraft.
-Art. 99168
+Art. 99169
 
 Untergrabung
 der militärischen
@@ -2521,11 +2464,11 @@ Wer eine Vereinigung gründet, die bezweckt oder deren Tätigkeit darauf gericht
 Dienstverletzung, zur Dienstverweigerung oder zum Ausreissen zu
 bewegen oder zu verleiten,
 
-167
+168
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-168 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+169 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
 
 41
@@ -2538,7 +2481,7 @@ wer einer solchen Vereinigung beitritt oder sich an ihren Bestrebungen
 beteiligt,
 wer zur Bildung solcher Vereinigungen auffordert oder deren Weisungen befolgt,
 wird mit Gefängnis bestraft.
-Art. 100169
+Art. 100170
 Störung des
 Militärdienstes
 
@@ -2567,7 +2510,7 @@ Wer in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind,
 wider besseres Wissen unwahre Nachrichten verbreitet, in der Absicht,
 die Anordnungen von Behörden oder Truppenkommandanten zu stören oder zu durchkreuzen, die Truppe zur Verweigerung des Gehorsams zu verleiten oder bei der Bevölkerung Angst und Schrecken zu
 verbreiten, wird mit Zuchthaus oder mit Gefängnis bestraft.
-Art. 103170
+Art. 103171
 
 Fälschung von
 Aufgeboten
@@ -2578,11 +2521,11 @@ wer ein gefälschtes oder verfälschtes Aufgebot oder eine solche Weisung gebrau
 wird mit Zuchthaus oder mit Gefängnis bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
-169
+170
 
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-170 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+171 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
 
 42
@@ -2614,36 +2557,32 @@ und Kriegsgefangenen
 Kriegsgefangenen befreit oder ihm zur Flucht behilflich ist, wird mit
 Gefängnis bestraft.
 2. Wird die Tat von einem zusammengerotteten Haufen begangen, so
-wird jeder, der an der Zusammenrottung teilnimmt, mit Gefängnis
-bestraft.
+wird jeder, der an der Zusammenrottung teilnimmt, mit Gefängnis bestraft.
 Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
 Zuchthaus bis zu drei Jahren oder mit Gefängnis nicht unter einem
 Monat bestraft.
-Art. 106171
+Art. 106172
 
 Verletzung
-militärischer
-Geheimnisse
+militärischer Geheimnisse
 
 1 Wer vorsätzlich Akten oder Gegenstände, Vorkehren, Verfahren
 oder Tatsachen, die mit Rücksicht auf die Landesverteidigung oder
-aufgrund vertraglicher Abmachungen geheim zu halten sind, weil
-deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der
-Armee gefährden würde, veröffentlicht oder auf andere Weise
-Unbefugten bekannt oder zugänglich macht, solche Akten oder
-Gegenstände widerrechtlich an sich nimmt, abbildet oder vervielfältigt,
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.172
+aufgrund vertraglicher Abmachungen geheim zu halten sind, weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der
+Armee gefährden würde, veröffentlicht oder auf andere Weise Unbefugten bekannt oder zugänglich macht, solche Akten oder Gegenstände
+widerrechtlich an sich nimmt, abbildet oder vervielfältigt, wird mit
+Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.173
 2 Im Fall aktiven Dienstes ist die Strafe Zuchthaus.
 3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
-4 In leichten Fällen erfolgt disziplinarische Bestrafung.173
+4 In leichten Fällen erfolgt disziplinarische Bestrafung.174
 
-171
+172
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
 212 222; BBl 1967 I 581).
-172 Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998
+173 Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998
 852 856; BBl 1998 IV 525).
-173 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+174 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 
 43
@@ -2652,19 +2591,21 @@ Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS
 
 Militärstrafgesetz
 
-Art. 107174
+Art. 107175
 Ungehorsam
 gegen militärische und behördliche Massnahmen
 
 Wer vom Bundesrate, kantonalen Regierungen oder andern bürgerlichen oder militärischen zuständigen Stellen zur Wahrung der militärischen Interessen oder der Neutralität oder in Ausübung der Polizeigewalt erlassenen allgemeinen Befehlen oder bekannt gemachten Verordnungen vorsätzlich oder fahrlässig zuwiderhandelt,
-wer vorsätzlich besondern Anordnungen oder Weisungen zuwiderhandelt, die von einer militärischen Stelle, einer Militärperson oder einer bürgerlichen Stelle zur Wahrung der militärischen Interessen erlassen sind,
+wer vorsätzlich besondern Anordnungen oder Weisungen zuwiderhandelt, die von einer militärischen Stelle, einer Militärperson oder einer
+bürgerlichen Stelle zur Wahrung der militärischen Interessen erlassen
+sind,
 wird, sofern keine andere Strafbestimmung zutrifft, mit Gefängnis oder
 Busse, in leichten Fällen disziplinarisch bestraft.
 
 Sechster Abschnitt:
 Verletzung des Völkerrechts im Falle bewaffneter
-Konflikte175
-Art. 108176
+Konflikte176
+Art. 108177
 Anwendungsbereich
 
 1 Die Bestimmungen dieses Abschnittes finden Anwendung im Falle
@@ -2675,7 +2616,7 @@ oder mehreren Staaten; ihnen gleichgestellt sind Neutralitätsverletzungen und d
 
 Verletzung internationaler Abkommen ist überdies strafbar,
 wenn die Abkommen einen weiteren Anwendungsbereich vorsehen.
-Art. 109177
+Art. 109178
 
 Verletzung
 kriegsrechtlicher
@@ -2688,15 +2629,15 @@ wer andere anerkannte Gesetze und Gebräuche des Krieges verletzt,
 wird, sofern nicht schärfere Strafbestimmungen zur Anwendung gelangen, mit Gefängnis, in schweren Fällen mit Zuchthaus bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-174
+175
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-175 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
-212 222; BBl 1967 I 581).
 176 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
 212 222; BBl 1967 I 581).
 177 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
+212 222; BBl 1967 I 581).
+178 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
 212 222; BBl 1967 I 581).
 
 44
@@ -2705,7 +2646,7 @@ Erstes Buch: Militärstrafrecht
 
 321.0
 
-Art. 110178
+Art. 110179
 Missbrauch internationaler
 Schutzzeichen
 
@@ -2720,7 +2661,7 @@ Sachen
 
 1 Wer gegen Personen, die unter dem Schutz des Roten Kreuzes, des
 
-Art. 111179
+Art. 111180
 Roten Halbmondes, des Roten Löwen mit der roten Sonne oder des
 Kulturgüterschildes stehen, Feindseligkeiten verübt oder sie an der
 Ausübung ihrer Funktionen hindert,
@@ -2752,11 +2693,11 @@ erhalten hat,
 wer sonstwie die ihm amtlich oder dienstlich bekanntgegebenen Bedingungen eines Waffenstillstandes verletzt,
 wird mit Gefängnis, in schweren Fällen mit Zuchthaus bestraft.
 
-178
+179
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
 212 222; BBl 1967 I 581).
-179 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
+180 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
 212 222; BBl 1967 I 581).
 
 45
@@ -2775,7 +2716,7 @@ bestraft.
 
 Siebenter Abschnitt:
 Verbrechen oder Vergehen gegen Leib und Leben
-Art. 115180
+Art. 115181
 1. Tötung.
 Vorsätzliche
 Tötung
@@ -2785,25 +2726,25 @@ Voraussetzungen der nachfolgenden Artikel zutrifft, wird mit Zuchthaus nicht unt
 
 Mord
 
-1 Handelt
+1 Handelt der Täter besonders skrupellos, sind namentlich sein Beweg-
 
 Art. 116
-der Täter besonders skrupellos, sind namentlich sein Beweggrund, der Zweck der Tat oder die Art der Ausführung besonders
-verwerflich, so ist die Strafe lebenslängliches Zuchthaus oder Zuchthaus nicht unter zehn Jahren.181
-2 ...182
+grund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliches Zuchthaus oder Zuchthaus
+nicht unter zehn Jahren.182
+2 ...183
 
-Art. 117183
+Art. 117184
 Totschlag
 
 Handelt der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung, so ist
 die Strafe Zuchthaus bis zu zehn Jahren oder Gefängnis von einem bis
 zu fünf Jahren.
-Art. 118184
+Art. 118185
 
 Tötung auf
 Verlangen
 
-180
+181
 
 Wer aus achtenswerten Beweggründen, namentlich aus Mitleid, einen
 Menschen auf dessen ernsthaftes und eindringliches Verlangen tötet,
@@ -2813,13 +2754,13 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS
 1288; BBl 1940 997).
 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
 2449 2456; BBl 1985 II 1009).
-182 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
+183 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
 IV 184).
-183 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
-2449 2456; BBl 1985 II 1009).
 184 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
 2449 2456; BBl 1985 II 1009).
-181
+185 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+2449 2456; BBl 1985 II 1009).
+182
 
 46
 
@@ -2835,15 +2776,15 @@ Selbstmord
 Wer aus selbstsüchtigen Beweggründen jemanden zum Selbstmord
 verleitet oder ihm dazu Hilfe leistet, wird, wenn der Selbstmord ausgeführt oder versucht wurde, mit Zuchthaus bis zu fünf Jahren oder
 mit Gefängnis bestraft.
-Art. 120185
+Art. 120186
 
 Fahrlässige
 Tötung
 
 Wer fahrlässig den Tod eines Menschen verursacht, wird mit Gefängnis oder mit Busse bestraft.
-Art. 121186
+Art. 121187
 
-2. Körperverletzung.
+2. Körperverletzung
 Schwere Körperverletzung
 
 Wer vorsätzlich einen Menschen lebensgefährlich verletzt,
@@ -2863,8 +2804,8 @@ Tätlichkeiten
 Gesundheit schädigt oder gegen ihn tätlich wird, wird mit Gefängnis
 bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
-2. und 3. ...187
-Art. 123188
+2. und 3. ...188
+Art. 123189
 Art. 124
 
 Fahrlässige Körperverletzung
@@ -2872,14 +2813,14 @@ Fahrlässige Körperverletzung
 1. Wer fahrlässig einen Menschen an Körper oder Gesundheit schädigt, wird mit Gefängnis oder mit Busse bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-185
+186
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-186 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+187 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
 2449 2456; BBl 1985 II 1009).
-187 Aufgehoben durch Ziff. II des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
 188 Aufgehoben durch Ziff. II des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
+189 Aufgehoben durch Ziff. II des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
 
 47
 
@@ -2887,13 +2828,13 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS
 
 Militärstrafgesetz
 
-2. ...189
+2. ...190
 3. Gefährdung
 von Leib
 und Leben.
 
-Art. 125–127190
-Art. 128191
+Art. 125–127191
+Art. 128192
 
 Raufhandel
 
@@ -2906,7 +2847,7 @@ mit Busse bestraft.
 scheidet.
 3 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 128a192
+Art. 128a193
 Angriff
 
 1 Wer sich an einem Angriff auf einen oder mehrere Menschen betei-
@@ -2915,9 +2856,9 @@ ligt, der den Tod oder die Körperverletzung eines Angegriffenen oder
 eines Dritten zur Folge hat, wird mit Gefängnis bis zu fünf Jahren bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Achter Abschnitt:193
+Achter Abschnitt:194
 Verbrechen oder Vergehen gegen das Vermögen
-Art. 129194
+Art. 129195
 Unrechtmässige
 Aneignung
 
@@ -2928,19 +2869,19 @@ handelt er ohne Bereicherungsabsicht,
 so wird er mit der gleichen Strafe belegt.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-189
 190
 191
+192
 
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 212; BBl 1967 I 581).
 Aufgehoben durch Ziff. II des BG vom 23. Juni 1989 (AS 1989 2449; BBl 1985 II 1009).
 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
 2449 2456; BBl 1985 II 1009).
-192 Eingefügt durch Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+193 Eingefügt durch Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989
 2449 2456; BBl 1985 II 1009).
-193 In den Art. 129 - 137b, in der Fassung der Änd. vom 17. Juni 1994 (AS 1994 2290 Ziff.
+194 In den Art. 129 - 137b, in der Fassung der Änd. vom 17. Juni 1994 (AS 1994 2290 Ziff.
 II), ist die ursprüngliche Reihenfolge der Tatbestände nicht mehr eingehalten.
-194 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+195 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
 
 48
@@ -2949,7 +2890,7 @@ Erstes Buch: Militärstrafrecht
 
 321.0
 
-Art. 130195
+Art. 130196
 Veruntreuung
 
 1. Wer sich eine ihm anvertraute fremde bewegliche Sache aneignet,
@@ -2961,12 +2902,12 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 wenn er die Veruntreuung gegenüber einem Vorgesetzten, Untergebenen oder einem Kameraden, gegenüber seinem Quartiergeber oder einer zu dessen Hausstand gehörigen Person begeht,
 wenn er eine ihm dienstlich anvertraute Sache veruntreut.
 3. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 131196
+Art. 131197
 
 Diebstahl
 
-1. Wer jemandem eine fremde bewegliche Sache zur Aneignung
-wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+1. Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern,
+wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 2. Der Dieb wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis
 nicht unter einem Monat bestraft,
 wenn er einen Vorgesetzten, einen Untergebenen oder einen Kameraden bestiehlt,
@@ -2980,19 +2921,19 @@ wenn er den Diebstahl als Mitglied einer Bande ausführt, die sich zur
 fortgesetzten Verübung von Raub oder Diebstahl zusammengefunden
 hat,
 5. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 132197
+Art. 132198
 
 Raub
 
 1. Wer mit Gewalt gegen eine Person oder unter Androhung gegenwärtiger Gefahr für Leib oder Leben oder nachdem er den Betroffenen
 
-195
+196
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-196 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
-2290 2307; BBl 1991 II 969).
 197 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+2290 2307; BBl 1991 II 969).
+198 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
 
 49
@@ -3013,7 +2954,7 @@ wenn er den Raub als Mitglied einer Bande ausführt, die sich zur fortgesetzten 
 wenn er sonstwie durch die Art, wie er den Raub begeht, seine besondere Gefährlichkeit offenbart.
 4. Die Strafe ist Zuchthaus nicht unter fünf Jahren, wenn der Täter das
 Opfer in Lebensgefahr bringt, ihm eine schwere Körperverletzung zufügt oder es grausam behandelt.
-Art. 133198
+Art. 133199
 Sachentziehung
 
 1 Wer dem Berechtigten ohne Aneignungsabsicht eine bewegliche Sa-
@@ -3022,7 +2963,7 @@ che entzieht und ihm dadurch einen erheblichen Nachteil zufügt, wird
 mit Gefängnis oder mit Busse bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 133a199
+Art. 133a200
 Unrechtmässige 1 Wer Vermögenswerte, die ihm ohne seinen Willen zugekommen
 Verwendung von
 Vermögenswer- sind, unrechtmässig in seinem oder eines andern Nutzen verwendet,
@@ -3030,7 +2971,7 @@ ten
 wird mit Gefängnis oder mit Busse bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 134200
+Art. 134201
 Sachbeschädigung
 
 1 Wer eine Sache,
@@ -3041,13 +2982,13 @@ macht, wird mit Gefängnis oder mit Busse bestraft.
 
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-198
+199
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-199 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+200 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-200 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+201 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
 
 50
@@ -3061,7 +3002,7 @@ Erstes Buch: Militärstrafrecht
 der Täter einen grossen Schaden oder verwüstet er in
 Kriegszeiten aus Bosheit oder Mutwillen fremdes Eigentum, so ist die
 Strafe Zuchthaus.
-Art. 135201
+Art. 135202
 
 Betrug
 
@@ -3079,7 +3020,7 @@ seinem Quartiergeber oder einer zu dessen Hausstand gehörigen Person begeht.
 
 zehn Jahren oder mit Gefängnis nicht unter drei Monaten bestraft. Mit
 der Freiheitsstrafe kann Busse verbunden werden.
-Art. 136202
+Art. 136203
 Zechprellerei
 
 1. Wer sich in einem Gastgewerbebetrieb beherbergen, Speisen oder
@@ -3087,7 +3028,7 @@ Getränke vorsetzen lässt oder andere Dienstleistungen beansprucht
 und den Betriebsinhaber um die Bezahlung prellt, wird mit Gefängnis
 oder mit Busse bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 137203
+Art. 137204
 
 Arglistige Vermögensschädigung
 
@@ -3098,14 +3039,14 @@ Irrtum arglistig bestärkt und so den Irrenden zu einem Verhalten bestimmt, wodu
 schädigt, wird mit Gefängnis oder mit Busse bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-201
+202
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-202 Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+203 Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997). Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1.
 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-203 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+204 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
 
 51
@@ -3114,7 +3055,7 @@ Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
 
 Militärstrafgesetz
 
-Art. 137a204
+Art. 137a205
 Erpressung
 
 1. Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, jemanden durch Gewalt oder Androhung ernstlicher Nachteile
@@ -3129,15 +3070,14 @@ mit einer gegenwärtigen Gefahr für Leib und Leben, so richtet sich die
 Strafe nach Artikel 132.
 4. Droht der Täter mit einer Gefahr für Leib und Leben vieler Menschen oder mit schwerer Schädigung von Sachen, an denen ein hohes
 öffentliches Interesse besteht, so wird er mit Zuchthaus bestraft.
-Art. 137b205
+Art. 137b206
 
 Hehlerei
 
 1. Wer eine Sache, von der er weiss oder annehmen muss, dass sie ein
 anderer durch eine strafbare Handlung gegen das Vermögen erlangt
 hat, erwirbt, sich schenken lässt, zum Pfande nimmt, verheimlicht oder
-veräussern hilft, wird mit Zuchthaus bis zu fünf Jahren oder mit
-Gefängnis bestraft.
+veräussern hilft, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 Der Hehler wird nach der Strafandrohung der Vortat bestraft, wenn sie
 milder ist.
 Ist die Vortat ein Antragsdelikt, so wird die Hehlerei nur verfolgt,
@@ -3155,11 +3095,11 @@ Marode
 genügende Rechtfertigung Nahrungsmittel, Kleidungsstücke oder andere Gegenstände wegnimmt, um sie zu gebrauchen, wird mit Gefängnis bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-204
+205
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-205 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+206 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
 
 52
@@ -3181,7 +3121,7 @@ Plünderung erlaubt oder gegen die Plünderung nicht einschreitet.
 gegenwärtigen Gefahr für Leib oder Leben oder macht er sie in anderer Weise zum Widerstand unfähig, so wird er mit Zuchthaus nicht
 unter fünf Jahren bestraft.
 Auf lebenslängliches Zuchthaus kann in Kriegszeiten erkannt werden,
-wenn der Täter gegen eine Person mit besonderer Grausamkeit handelt.206
+wenn der Täter gegen eine Person mit besonderer Grausamkeit handelt.207
 Art. 140
 
 Kriegsraub
@@ -3192,25 +3132,27 @@ Verwundeten oder Kranken vergreift, wird mit Zuchthaus bestraft.
 2 Auf lebenslängliches Zuchthaus kann erkannt werden, wenn der Tä-
 
 ter gegen einen Verwundeten oder Kranken Gewalt verübt oder einen
-Toten verstümmelt.207
+Toten verstümmelt.208
 
 Neunter Abschnitt:
 Bestechung und ungetreue Geschäftsführung
-Art. 141
-Bestechung
+Art. 141209
+Bestechen
 
-1 Wer einem Angehörigen der Armee ein Geschenk oder einen andern
+Wer einem Angehörigen der Armee im Zusammenhang mit dessen
+dienstlicher Tätigkeit für eine pflichtwidrige oder eine im Ermessen
+stehende Handlung oder Unterlassung zu dessen Gunsten oder zu
+Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt,
+wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
-Vorteil anbietet, verspricht, gibt oder zukommen lässt, damit er seine
-Dienstpflicht verletze, wird mit Gefängnis bestraft, womit Busse verbunden werden kann.
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
-
-206
+207
 
 Fassung des zweiten Abs. gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept.
 1992 (AS 1992 1679 1683; BBl 1991 II 1462, IV 184).
-207 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
+208 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992 (AS 1992
 1679 1683; BBl 1991 II 1462, IV 184).
+209 Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
 
 53
 
@@ -3218,30 +3160,48 @@ Fassung des zweiten Abs. gemäss Ziff. I des BG vom 20. März 1992, in Kraft sei
 
 Militärstrafgesetz
 
-Art. 142208
-Sichbestechenlassen
+Art. 141a210
+Vorteilsgewährung
 
-1 Wer für eine künftige Handlung, die eine Verletzung seiner militäri-
+1 Wer einem Angehörigen der Armee im Hinblick auf die Dienstaus-
 
-schen oder amtlichen Pflichten enthält, ein Geschenk oder einen andern, ihm nicht gebührenden Vorteil fordert, annimmt oder sich versprechen lässt, wird mit Zuchthaus bis zu drei Jahren oder mit Gefängnis bestraft.
-2 Hat der Täter infolge der Bestechung eine militärische oder amtliche
+übung einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt,
+wird mit Gefängnis oder Busse bestraft.
+2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Pflicht verletzt, so ist die Strafe Zuchthaus bis zu fünf Jahren oder Gefängnis nicht unter einem Monat.
-Art. 143
-Annahme von
-Geschenken
+Art. 142211
+Sich bestechen
+lassen
 
-1. Wer für eine künftige, nicht pflichtwidrige dienstliche oder amtliche
-Handlung ein Geschenk oder einen andern ihm nicht gebührenden
-Vorteil fordert, annimmt oder sich versprechen lässt,
-wer von Lieferanten für Armeebedürfnisse ein Geschenk oder einen
-andern ihm nicht gebührenden Vorteil fordert, annimmt oder sich versprechen lässt,
-wird mit Gefängnis bestraft.
-2. In leichten Fällen erfolgt disziplinarische Bestrafung.
-3. Die Zuwendung, die der Täter empfangen hat, oder deren Wert verfällt dem Bund.
+Wer im Zusammenhang mit seiner dienstlichen Tätigkeit für eine
+pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil
+fordert, sich versprechen lässt oder annimmt,
+wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+Art. 143212
+
+Vorteilsannahme
+
+1 Wer im Hinblick auf die Dienstausübung einen nicht gebührenden
+
+Vorteil fordert, sich versprechen lässt oder annimmt,
+wird mit Gefängnis oder Busse bestraft.
+2 In leichten Fällen erfolgt disziplinarische Bestrafung.
+
+Art. 143a213
+Gemeinsame
+Bestimmungen
+für die Artikel
+141–143
+
+1. Sind sowohl die Schwere der Tat wie auch die Schuld derart gering,
+dass eine Strafe unangemessen wäre, so ist von der Überweisung an
+das Gericht oder der Bestrafung abzusehen.
+2. Keine nicht gebührenden Vorteile sind dienstrechtlich erlaubte sowie geringfügige, sozial übliche Vorteile.
 Art. 144
 
 Ungetreue Geschäftsführung
+
+210
 
 1 Wer bei Besorgung der militärischen Verwaltung, insbesondere bei
 
@@ -3249,25 +3209,29 @@ der Berechnung, Austeilung oder sonstigen Verwendung von Sold,
 Lebens- oder Futtermitteln, Munition oder andern Gegenständen des
 militärischen Bedarfs, die ihm anvertrauten Interessen schädigt, wird
 mit Gefängnis bestraft.
-2 Handelt der Täter aus Gewinnsucht, so ist die Strafe Zuchthaus bis zu
-fünf Jahren oder Gefängnis. Mit der Freiheitsstrafe ist Busse zu
-verbinden.
-3 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-208
+Eingefügt durch Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
+211 Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
+212 Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
+213 Eingefügt durch Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des
+Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
 
 54
-
-Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
 
 Erstes Buch: Militärstrafrecht
 
 321.0
 
+2 Handelt der Täter aus Gewinnsucht, so ist die Strafe Zuchthaus bis zu
+fünf Jahren oder Gefängnis. Mit der Freiheitsstrafe ist Busse zu verbinden.
+3 In leichten Fällen erfolgt disziplinarische Bestrafung.
+
 Zehnter Abschnitt: Ehrverletzungen
-Art. 145209
-Ueble Nachrede
+Art. 145214
+Üble Nachrede
 
 1. Wer jemanden bei einem andern eines unehrenhaften Verhaltens
 oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen,
@@ -3277,10 +3241,8 @@ wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur
 Anhebung der Voruntersuchung zuständigen Stelle mit Gefängnis bis
 zu sechs Monaten oder mit Busse bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
-3. Beweist der Beschuldigte, dass die von ihm vorgebrachte oder
-weiter verbreitete Äusserung der Wahrheit entspricht oder dass er
-ernsthafte Gründe hatte, sie in guten Treuen für wahr zu halten, so ist
-er nicht strafbar.
+3. Beweist der Beschuldigte, dass die von ihm vorgebrachte oder weiter verbreitete Äusserung der Wahrheit entspricht oder dass er ernsthafte Gründe hatte, sie in guten Treuen für wahr zu halten, so ist er
+nicht strafbar.
 4. Der Beschuldigte wird zum Beweis nicht zugelassen und ist strafbar
 für Äusserungen, die ohne Wahrung öffentlicher Interessen oder
 sonstwie ohne begründete Veranlassung vorwiegend in der Absicht
@@ -3291,24 +3253,13 @@ milder bestraft oder ganz von Strafe befreit werden.
 6. Hat der Beschuldigte den Wahrheitsbeweis nicht erbracht, oder sind
 seine Äusserungen unwahr oder nimmt der Beschuldigte sie zurück, so
 hat der Richter dies im Urteil oder in einer andern Urkunde festzustellen.
-7. ...210
-Art. 146211
+7. ...215
 
-Verleumdung
-
-1.212 Wer jemanden wider besseres Wissen bei einem andern eines unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen, beschuldigt oder verdächtigt,
-wer eine solche Beschuldigung oder Verdächtigung wider besseres
-Wissen verbreitet,
-
-209
+214
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-210 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1979 II 1).
-211 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-212 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
-437 453; BBl 1949 II 137).
+215 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1979 II 1).
 
 55
 
@@ -3316,6 +3267,12 @@ Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS
 
 Militärstrafgesetz
 
+Art. 146216
+Verleumdung
+
+1.217 Wer jemanden wider besseres Wissen bei einem andern eines unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen, beschuldigt oder verdächtigt,
+wer eine solche Beschuldigung oder Verdächtigung wider besseres
+Wissen verbreitet,
 wird auf Antrag des Verletzten oder der für die Erteilung des Befehles
 zur Anhebung der Voruntersuchung zuständigen Stelle mit Gefängnis
 oder mit Busse bestraft.
@@ -3324,8 +3281,9 @@ In leichten Fällen erfolgt disziplinarische Bestrafung.
 Person zu untergraben, so ist die Strafe Gefängnis nicht unter einem
 Monat.
 3. Zieht der Täter seine Äusserungen vor dem Richter als unwahr zurück, so kann er milder bestraft werden. Der Richter stellt dem Verletzten über den Rückzug eine Urkunde aus.
-4. ... 213
-Art. 147 214
+4. ... 218
+Art. 147 219
+
 Gemeinsame
 Bestimmung
 
@@ -3338,34 +3296,40 @@ Beschimpfung
 
 1. Wer jemanden in anderer Weise durch Wort, Schrift, Bild, Gebärde
 oder Tätlichkeiten in seiner Ehre angreift, wird auf Antrag des Verletzten oder der für die Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Gefängnis bis zu drei Monaten
-oder mit Busse bestraft. 215
+oder mit Busse bestraft. 220
 Richtet sich die Beschimpfung gegen einen Vorgesetzten oder Höheren, gegen eine militärische Wache, gegen einen Untergebenen oder
 im Range Nachstehenden, so ist die Strafe Gefängnis.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
-2. Hat der Beschimpfte durch sein ungebührliches Verhalten zu der
-Beschimpfung unmittelbar Anlass gegeben, so kann der Richter den
-Täter von Strafe befreien.
-Ist die Beschimpfung unmittelbar mit einer Beschimpfung oder Tätlichkeit erwidert worden, so kann der Richter einen Täter oder beide
-von Strafe befreien.
-3. ... 216
 
-213
-214
+216
+217
+218
+219
+220
 
+56
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
+437 453; BBl 1949 II 137).
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1979 II 1).
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-215 Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-216 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-
-56
 
 Erstes Buch: Militärstrafrecht
 
 321.0
 
-Art. 148a 217
+2. Hat der Beschimpfte durch sein ungebührliches Verhalten zu der
+Beschimpfung unmittelbar Anlass gegeben, so kann der Richter den
+Täter von Strafe befreien.
+Ist die Beschimpfung unmittelbar mit einer Beschimpfung oder Tätlichkeit erwidert worden, so kann der Richter einen Täter oder beide
+von Strafe befreien.
+3. ... 221
+Art. 148a 222
 Antragsrecht
 
 1 Das Antragsrecht erlischt nach Ablauf von drei Monaten. Die Frist
@@ -3379,7 +3343,7 @@ Strafantrag, so sind alle Beteiligten zu verfolgen.
 
 3 Der Berechtigte kann seinen Strafantrag zurückziehen, solange das
 
-Urteil der ersten Instanz noch nicht verkündet ist. 218
+Urteil der ersten Instanz noch nicht verkündet ist. 223
 4 Wer seinen Strafantrag zurückgezogen hat, kann ihn nicht nochmals
 
 stellen.
@@ -3388,7 +3352,7 @@ stellen.
 digten zurück, so gilt der Rückzug für alle Beschuldigten. Erhebt der
 Beschuldigte gegen den Rückzug des Strafantrages Einspruch, so gilt
 der Rückzug für ihn nicht.
-Art. 148b219
+Art. 148b224
 Verfolgungsverjährung
 
 Die Verfolgung der Ehrverletzungen verjährt in zwei Jahren.
@@ -3403,24 +3367,16 @@ Drohung
 setzt, wird mit Gefängnis bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 150
-Nötigung
+221
+222
 
-1 Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile
-
-oder durch andere Beschränkung seiner Handlungsfreiheit nötigt, etwas zu tun, zu unterlassen oder zu dulden, wird mit Gefängnis bestraft.220
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
-
-217
-
+Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (AS 1951
 437 453; BBl 1949 II 137).
-218 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+223 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-219 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+224 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-220 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
 
 57
 
@@ -3428,17 +3384,24 @@ Eingefügt durch Ziff. I des BG vom 21. Dez. 1950, in Kraft seit 1. Juli 1951 (A
 
 Militärstrafgesetz
 
-Art. 151221
-Art. 151a222
+Nötigung
+
+1 Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile
+
+Art. 150
+oder durch andere Beschränkung seiner Handlungsfreiheit nötigt, etwas zu tun, zu unterlassen oder zu dulden, wird mit Gefängnis bestraft.225
+2 In leichten Fällen erfolgt disziplinarische Bestrafung.
+
+Art. 151226
+Art. 151a227
 Freiheitsberaubung und Entführung
 
 1. Wer jemanden unrechtmässig festnimmt oder gefangen hält oder
 jemandem in anderer Weise unrechtmässig die Freiheit entzieht,
 wer jemanden durch Gewalt, List oder Drohung entführt,
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2. Ebenso wird bestraft, wer jemanden entführt, der urteilsunfähig,
-widerstandsunfähig oder noch nicht 16 Jahre alt ist.
-Art. 151b223
+2. Ebenso wird bestraft, wer jemanden entführt, der urteilsunfähig, widerstandsunfähig oder noch nicht 16 Jahre alt ist.
+Art. 151b228
 
 Erschwerende
 Umstände
@@ -3448,15 +3411,38 @@ wenn der Täter ein Lösegeld zu erlangen sucht,
 wenn er das Opfer grausam behandelt,
 wenn der Entzug der Freiheit mehr als zehn Tage dauert oder
 wenn die Gesundheit des Opfers erheblich gefährdet wird.
-Art. 151c224
+Art. 151c229
 
 Geiselnahme
 
-1. Wer jemanden der Freiheit beraubt, entführt oder sich seiner
-sonstwie bemächtigt, um einen Dritten zu einer Handlung, Unterlassung oder Duldung zu nötigen,
+1. Wer jemanden der Freiheit beraubt, entführt oder sich seiner sonstwie bemächtigt, um einen Dritten zu einer Handlung, Unterlassung
+oder Duldung zu nötigen,
 wer die von einem anderen auf diese Weise geschaffene Lage ausnützt,
 um einen Dritten zu nötigen,
 wird mit Zuchthaus bestraft.
+
+225
+226
+227
+228
+229
+
+58
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1535; BBl 1980 I 1241).
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
+1535 1538; BBl 1980 I 1241).
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
+1535 1538; BBl 1980 I 1241).
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
+1535 1538; BBl 1980 I 1241).
+
+Erstes Buch: Militärstrafrecht
+
+321.0
+
 2. Die Strafe ist Zuchthaus nicht unter drei Jahren, wenn der Täter
 droht, das Opfer zu töten, körperlich schwer zu verletzen oder grausam
 zu behandeln.
@@ -3464,37 +3450,18 @@ zu behandeln.
 werden.
 4. Tritt der Täter von der Nötigung zurück und lässt er das Opfer frei,
 so kann er milder bestraft werden (Art. 46).
-
-221
-222
-
-Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1535; BBl 1980 I 1241).
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
-1535 1538; BBl 1980 I 1241).
-223 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
-1535 1538; BBl 1980 I 1241).
-224 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
-1535 1538; BBl 1980 I 1241).
-
-58
-
-Erstes Buch: Militärstrafrecht
-
-321.0
-
 Art. 152
 Hausfriedensbruch
 
 1 Wer gegen den Willen des Berechtigten in ein Haus, in eine Woh-
 
-nung, in einen abgeschlossenen Raum eines Hauses oder in einen
-unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder
+nung, in einen abgeschlossenen Raum eines Hauses oder in einen unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder
 Garten oder in einen Werkplatz unrechtmässig eindringt oder, trotz der
 Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt,
-wird mit Gefängnis bestraft.225
+wird mit Gefängnis bestraft.230
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Zwölfter Abschnitt:226
+Zwölfter Abschnitt:231
 Strafbare Handlungen gegen die sexuelle Integrität
 Art. 153
 Sexuelle
@@ -3517,6 +3484,20 @@ Vergewaltigung
 nötigt, namentlich indem er sie bedroht, Gewalt anwendet, sie unter
 psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit
 Zuchthaus bis zu zehn Jahren bestraft.
+
+230
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+231 Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992
+1670 1678; BBl 1985 II 1009).
+
+59
+
+321.0
+
+Militärstrafgesetz
+
 2 Handelt der Täter grausam, verwendet er namentlich eine gefährliche
 
 Waffe oder einen anderen gefährlichen Gegenstand, so ist die Strafe
@@ -3526,23 +3507,9 @@ Schändung
 
 Wer eine urteilsunfähige oder eine zum Widerstand unfähige Person in
 Kenntnis ihres Zustandes zum Beischlaf, zu einer beischlafsähnlichen
-oder einer anderen sexuellen Handlung missbraucht, wird mit
-Zuchthaus bis zu zehn Jahren oder mit Gefängnis bestraft.
-
-225
-
-Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-226 Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992
-1670 1678; BBl 1985 II 1009).
-
-59
-
-321.0
-
-Militärstrafgesetz
-
+oder einer anderen sexuellen Handlung missbraucht, wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis bestraft.
 Art. 155a
+
 Strafrecht und
 Strafgerichtsbarkeit
 
@@ -3563,12 +3530,26 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 der Überweisung an das Gericht oder der Bestrafung absehen.
 4. Handelte der Täter in der irrigen Vorstellung, das Kind sei mindestens 16 Jahre alt, hätte er jedoch bei pflichtgemässer Vorsicht den
 Irrtum vermeiden können, so ist die Strafe Gefängnis.
-5. ...227
-6.228 Die Strafverfolgung verjährt auch dann in zehn Jahren, wenn die
+5. ...232
+6.233 Die Strafverfolgung verjährt auch dann in zehn Jahren, wenn die
 Verjährung der Tat nach der Bestimmung von Ziffer 5 in der Fassung
-vom 21. Juni 1991229 am 1. September 1997 noch nicht eingetreten ist.
-Art. 157
+vom 21. Juni 1991234 am 1. September 1997 noch nicht eingetreten ist.
 
+232
+
+Aufgehoben durch Ziff. II des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318
+1322).
+233 Eingefügt durch Ziff. II des BG vom 21. März 1997, in Kraft seit 1. Sept. 1997 (AS 1997
+1626; BBl 1996 IV 1318 1322).
+234 AS 1992 1670
+
+60
+
+Erstes Buch: Militärstrafrecht
+
+321.0
+
+Art. 157
 Ausnützung
 der militärischen
 Stellung
@@ -3584,20 +3565,6 @@ Exhibitionismus
 1 Wer eine exhibitionistische Handlung vornimmt, wird mit Gefängnis
 
 bis zu sechs Monaten oder mit Busse bestraft.
-227
-
-Aufgehoben durch Ziff. II des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318
-1322).
-228 Eingefügt durch Ziff. II des BG vom 21. März 1997, in Kraft seit 1. Sept. 1997 (AS 1997
-1626; BBl 1996 IV 1318 1322).
-229 AS 1992 1670
-
-60
-
-Erstes Buch: Militärstrafrecht
-
-321.0
-
 2 Unterzieht sich der Täter einer ärztlichen Behandlung, so kann das
 
 Strafverfahren eingestellt werden. Es wird wieder aufgenommen, wenn
@@ -3618,29 +3585,22 @@ Art. 159b
 Gemeinsame
 Begehung
 
-Wird eine strafbare Handlung dieses Abschnittes gemeinsam von
-mehreren Personen ausgeführt, so kann der Richter die Strafe erhöhen,
-darf jedoch das höchste Mass der angedrohten Strafe nicht um mehr
-als die Hälfte überschreiten. Dabei ist er an das gesetzliche Höchstmass der Strafart gebunden.
+Wird eine strafbare Handlung dieses Abschnittes gemeinsam von mehreren Personen ausgeführt, so kann der Richter die Strafe erhöhen, darf
+jedoch das höchste Mass der angedrohten Strafe nicht um mehr als die
+Hälfte überschreiten. Dabei ist er an das gesetzliche Höchstmass der
+Strafart gebunden.
 
 Dreizehnter Abschnitt:
 Gemeingefährliche Verbrechen oder Vergehen
-Art. 160230
+Art. 160235
 Brandstiftung
 
 1 Wer vorsätzlich zum Schaden eines andern oder unter Herbeiführung
 
 einer Gemeingefahr eine Feuersbrunst verursacht, wird mit Zuchthaus
 bestraft.
-2 Bringt der Täter wissentlich Leib und Leben von Menschen in Ge-
 
-fahr oder zerstört er in Kriegszeiten durch die Brandstiftung der Armee
-dienende Sachen, so ist die Strafe Zuchthaus nicht unter drei Jahren.
-3 Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis er-
-
-kannt werden.
-
-230
+235
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
@@ -3651,7 +3611,14 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS
 
 Militärstrafgesetz
 
-Art. 160a231
+2 Bringt der Täter wissentlich Leib und Leben von Menschen in Ge-
+
+fahr oder zerstört er in Kriegszeiten durch die Brandstiftung der Armee
+dienende Sachen, so ist die Strafe Zuchthaus nicht unter drei Jahren.
+3 Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis er-
+
+kannt werden.
+Art. 160a236
 Fahrlässige Verursachung einer
 Feuersbrunst
 
@@ -3692,7 +3659,19 @@ kann auf Gefängnis erkannt werden.
 3 Zerstört der Täter in Kriegszeiten der Armee dienende Sachen, so
 
 wird er mit Zuchthaus nicht unter drei Jahren bestraft.
-Art. 163232
+
+236
+
+62
+
+Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+
+Erstes Buch: Militärstrafrecht
+
+321.0
+
+Art. 163237
 Gefährdung ohne 1 Wer vorsätzlich, jedoch ohne verbrecherische Absicht, oder wer
 verbrecherische
 fahrlässig durch Sprengstoffe oder giftige Gase Leib und Leben von
@@ -3704,20 +3683,7 @@ nis bis zu fünf Jahren bestraft.
 
 2 In leichten Fällen kann auf Busse erkannt werden.
 
-231
-
-Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-232 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-
-62
-
-Erstes Buch: Militärstrafrecht
-
-321.0
-
-Art. 164233
+Art. 164238
 Herstellen, Verbergen, Weiterschaffen von
 Sprengstoffen
 und giftigen
@@ -3734,11 +3700,10 @@ geeignet sind, sich verschafft, einem andern übergibt, von einem andern überni
 er weiss oder annehmen muss, dass sie zu verbrecherischem Gebrauch
 bestimmt sind, mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis
 nicht unter einem Monat bestraft.
-3 Wer jemandem, der, wie er weiss oder annehmen muss, einen ver-
+3 Wer jemandem, der, wie er weiss oder annehmen muss, einen verbre-
 
-brecherischen Gebrauch von Sprengstoffen oder giftigen Gasen plant,
-zu deren Herstellung Anleitung gibt, wird mit Zuchthaus bis zu fünf
-Jahren oder mit Gefängnis nicht unter einem Monat bestraft.
+cherischen Gebrauch von Sprengstoffen oder giftigen Gasen plant, zu
+deren Herstellung Anleitung gibt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis nicht unter einem Monat bestraft.
 Art. 165
 Verursachung
 einer Überschwemmung
@@ -3746,14 +3711,29 @@ oder eines Einsturzes
 
 1. Wer vorsätzlich eine Überschwemmung oder den Einsturz eines
 Bauwerks oder den Absturz von Erd- und Felsmassen verursacht und
-dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Zuchthaus bestraft.234
+dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Zuchthaus bestraft.239
 Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis erkannt werden.
 Zerstört der Täter in Kriegszeiten der Armee dienende Sachen, so wird
 er mit Zuchthaus nicht unter drei Jahren bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis. In leichten
 Fällen erfolgt disziplinarische Bestrafung.
-Art. 166
 
+237
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+238 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+239 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+
+63
+
+321.0
+
+Militärstrafgesetz
+
+Art. 166
 Beschädigung
 von elektrischen
 Anlagen, Wasserbauten und
@@ -3766,24 +3746,11 @@ Schutzvorrichtungen gegen Naturereignisse, so gegen Bergsturz oder
 Lawinen,
 zerstört oder beschädigt und dadurch wissentlich Leib und Leben von
 Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Zuchthaus bestraft.
-
-233
-
-Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-234 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-
-63
-
-321.0
-
-Militärstrafgesetz
-
 Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis erkannt werden.
 2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis. In leichten
 Fällen erfolgt disziplinarische Bestrafung.
 Art. 167
+
 Verbreiten
 gemeingefährlicher Krankheiten
 
@@ -3813,32 +3780,26 @@ zu fünf Jahren oder mit Gefängnis nicht unter einem Monat bestraft.
 2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis. In leichten
 
 Fällen erfolgt disziplinarische Bestrafung.
-Art. 169a235
-Störung des
-öffentlichen
-Verkehrs
-
-1. Wer vorsätzlich oder fahrlässig den öffentlichen Verkehr, namentlich den Verkehr auf der Strasse, auf dem Wasser oder in der Luft
-hindert, stört oder gefährdet und dadurch wissentlich Leib und Leben
-von Menschen in Gefahr bringt, wird mit Gefängnis bestraft.
-Handelt der Täter fahrlässig, so wird er in leichten Fällen disziplinarisch bestraft.
-2. Bringt der Täter wissentlich Leib und Leben vieler Menschen in
-Gefahr, so kann auf Zuchthaus bis zu zehn Jahren erkannt werden.
-
-235
 
 64
-
-Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung
-gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212 222;
-BBl 1967 I 581).
 
 Erstes Buch: Militärstrafrecht
 
 321.0
 
+Art. 169a240
+Störung des
+öffentlichen
+Verkehrs
+
+1. Wer vorsätzlich oder fahrlässig den öffentlichen Verkehr, namentlich den Verkehr auf der Strasse, auf dem Wasser oder in der Luft hindert, stört oder gefährdet und dadurch wissentlich Leib und Leben von
+Menschen in Gefahr bringt, wird mit Gefängnis bestraft.
+Handelt der Täter fahrlässig, so wird er in leichten Fällen disziplinarisch bestraft.
+2. Bringt der Täter wissentlich Leib und Leben vieler Menschen in
+Gefahr, so kann auf Zuchthaus bis zu zehn Jahren erkannt werden.
 3. Ziffer 1 findet keine Anwendung auf Verkehrsgefährdungen, begangen durch Verletzung von Strassenverkehrsvorschriften.
-Art. 170236
+Art. 170241
+
 Störung des
 Eisenbahnverkehrs
 
@@ -3857,7 +3818,7 @@ Störung von
 Betrieben, die
 der Allgemeinheit dienen
 
-1.237 Wer vorsätzlich den Betrieb einer öffentlichen Verkehrsanstalt,
+1.242 Wer vorsätzlich den Betrieb einer öffentlichen Verkehrsanstalt,
 namentlich den Eisenbahn-, Post-, Telegrafen- oder Telefonbetrieb
 hindert, stört oder gefährdet,
 wer vorsätzlich den Betrieb einer zur allgemeinen Versorgung mit
@@ -3865,9 +3826,25 @@ Wasser, Licht, Kraft oder Wärme dienenden Anstalt oder Anlage hindert, stört o
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis. In leichten
 Fällen erfolgt disziplinarische Bestrafung.
-Art. 171a238
 
-Oeffentliche
+240
+
+Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung
+gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968 212 222;
+BBl 1967 I 581).
+241 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+242 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+
+65
+
+321.0
+
+Militärstrafgesetz
+
+Art. 171a243
+Öffentliche
 Aufforderung
 zu Verbrechen
 oder zur
@@ -3879,31 +3856,13 @@ bis zu drei Jahren oder mit Gefängnis bestraft.
 2 Wer öffentlich zu einem Vergehen mit Gewalttätigkeit gegen Men-
 
 schen oder Sachen auffordert, wird mit Gefängnis oder mit Busse bestraft.
-Art. 171b239
+Art. 171b244
 Strafbare Vorbereitungshandlungen
 
 1 Mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis wird bestraft,
 
-wer planmässig konkrete technische oder organisatorische Vorkeh-
-
-236
-
-Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-237 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-238 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
-1535 1538; BBl 1980 I 1241).
-239 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
-1535 1538; BBl 1980 I 1241).
-
-65
-
-321.0
-
-Militärstrafgesetz
-
-rungen trifft, deren Art und Umfang zeigen, dass er sich anschickt, eine der folgenden strafbaren Handlungen auszuführen:
+wer planmässig konkrete technische oder organisatorische Vorkehrungen trifft, deren Art und Umfang zeigen, dass er sich anschickt, eine
+der folgenden strafbaren Handlungen auszuführen:
 Art. 115
 
 Vorsätzliche Tötung
@@ -3918,7 +3877,7 @@ Schwere Körperverletzung
 
 Art. 130
 
-Raub240
+Raub245
 
 Art. 151a
 
@@ -3941,7 +3900,7 @@ nicht zu Ende, so bleibt er straflos.
 
 wenn die beabsichtigten strafbaren Handlungen in der Schweiz verübt
 werden sollen. Artikel 9 Absatz 2 ist anwendbar.
-Art. 171c241
+Art. 171c246
 Rassendiskriminierung
 
 1 Wer öffentlich gegen eine Person oder eine Gruppe von Personen
@@ -3952,6 +3911,23 @@ wer öffentlich Ideologien verbreitet, die auf die systematische Herabsetzung od
 Religion gerichtet sind,
 wer mit dem gleichen Ziel Propagandaaktionen organisiert, fördert
 oder daran teilnimmt,
+
+243
+
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
+1535 1538; BBl 1980 I 1241).
+244 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
+1535 1538; BBl 1980 I 1241).
+245 Heute: Art. 132
+246 Eingefügt durch Art. 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994
+2887 2888; BBl 1992 III 269).
+
+66
+
+Erstes Buch: Militärstrafrecht
+
+321.0
+
 wer öffentlich durch Wort, Schrift, Bild, Gebärden, Tätlichkeiten oder
 in anderer Weise eine Person oder eine Gruppe von Personen wegen
 ihrer Rasse, Ethnie oder Religion in einer gegen die Menschenwürde
@@ -3961,21 +3937,8 @@ Rasse, Ethnie oder Religion verweigert,
 wird mit Gefängnis oder mit Busse bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-240
-241
-
-66
-
-Heute: Art. 132
-Eingefügt durch Art. 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994
-2887 2888; BBl 1992 III 269).
-
-Erstes Buch: Militärstrafrecht
-
-321.0
-
 Vierzehnter Abschnitt: Urkundenfälschung
-Art. 172242
+Art. 172247
 Urkundenfälschung
 
 1. Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen
@@ -3985,7 +3948,7 @@ echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt o
 eine Urkunde dieser Art zur Täuschung gebraucht,
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 2. In besonders leichten Fällen kann auf Gefängnis oder auf disziplinarische Bestrafung erkannt werden.
-Art. 173243
+Art. 173248
 
 Erschleichung
 einer falschen
@@ -3997,34 +3960,13 @@ eine unrichtige Abschrift beglaubigt,
 wer eine so erschlichene Urkunde gebraucht, um einen andern über die
 darin beurkundete Tatsache zu täuschen,
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-Art. 174244
 
-Unterdrückung
-von Urkunden
-
-Wer eine Urkunde, über die er nicht allein verfügen darf, beschädigt,
-vernichtet, beiseiteschafft oder entwendet, in der Absicht, jemanden
-am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen, wird mit
-Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-Art. 175245
-
-Gemeinsame
-Bestimmungen
-
-1 Urkunden sind Schriften, die bestimmt und geeignet sind, oder Zei-
-
-chen, die bestimmt sind, eine Tatsache von rechtlicher Bedeutung zu
-
-242
+247
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
 2290 2307; BBl 1991 II 969).
-243 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+248 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-244 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997)
-245 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997)
 
 67
 
@@ -4032,14 +3974,26 @@ Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (A
 
 Militärstrafgesetz
 
+Art. 174249
+Unterdrückung
+von Urkunden
+
+Wer eine Urkunde, über die er nicht allein verfügen darf, beschädigt,
+vernichtet, beiseiteschafft oder entwendet, in der Absicht, jemanden
+am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen, wird mit
+Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+
+Gemeinsame
+Bestimmungen
+
+1 Urkunden sind Schriften, die bestimmt und geeignet sind, oder Zei-
+
+Art. 175250
+chen, die bestimmt sind, eine Tatsache von rechtlicher Bedeutung zu
 beweisen. Die Aufzeichnung auf Bild- und Datenträgern steht der
-Schriftform gleich, sofern sie demselben Zweck dient.246
-2 Öffentliche Urkunden sind die von einer Behörde, die von einem
-Beamten kraft seines Amtes und die von einer Person öffentlichen
-Glaubens in dieser Eigenschaft ausgestellten Urkunden. Nicht als öffentliche Urkunden gelten Schriftstücke, die von der Verwaltung der
-wirtschaftlichen Unternehmungen und Monopolbetriebe des Staates
-oder anderer öffentlich-rechtlicher Körperschaften und Anstalten in
-zivilrechtlichen Geschäften ausgestellt werden.
+Schriftform gleich, sofern sie demselben Zweck dient.251
+2 Öffentliche Urkunden sind die von einer Behörde, die von einem Beamten kraft seines Amtes und die von einer Person öffentlichen Glaubens in dieser Eigenschaft ausgestellten Urkunden. Nicht als öffentliche Urkunden gelten Schriftstücke, die von der Verwaltung der wirtschaftlichen Unternehmungen und Monopolbetriebe des Staates oder
+anderer öffentlich-rechtlicher Körperschaften und Anstalten in zivilrechtlichen Geschäften ausgestellt werden.
 3 Die
 
 Artikel 172–174 finden auch Anwendung auf Urkunden des
@@ -4050,14 +4004,35 @@ Verbrechen oder Vergehen gegen die Rechtspflege
 Art. 176
 Begünstigung
 
-1 Wer
+1 Wer jemanden der Strafverfolgung, dem Strafvollzug oder dem Voll-
 
-jemanden der Strafverfolgung, dem Strafvollzug oder dem
-Vollzug einer der in den Artikeln 42–44 und 100bis des Strafgesetzbuches247 vorgesehenen Massnahmen entzieht, wird mit Gefängnis bestraft.248
-
+zug einer der in den Artikeln 42–44 und 100bis des Strafgesetzbuches252 vorgesehenen Massnahmen entzieht, wird mit Gefängnis bestraft.253
 1bis Ebenso wird bestraft, wer jemanden, der im Ausland wegen eines
 Verbrechens nach Artikel 56bis verfolgt wird oder verurteilt wurde, der
-dortigen Strafverfolgung oder dem dortigen Vollzug einer Freiheitsstrafe oder sichernden Massnahme entzieht.249
+
+249
+250
+251
+252
+253
+
+68
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997)
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997)
+Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+2290 2307; BBl 1991 II 969).
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS 1975 55
+61; BBl 1974 I 1457).
+
+Erstes Buch: Militärstrafrecht
+
+321.0
+
+dortigen Strafverfolgung oder dem dortigen Vollzug einer Freiheitsstrafe oder sichernden Massnahme entzieht.254
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 3 Steht der Täter in so nahen Beziehungen zu dem Begünstigten, dass
 
@@ -4066,39 +4041,16 @@ Art. 177
 Befreiung von
 Gefangenen
 
-246
-247
-248
-249
-250
-
-68
-
-1.250 Wer mit Gewalt, Drohung oder List einen Arrestanten, einen Verhafteten, einen Gefangenen oder einen andern auf amtliche Anordnung
+1.255 Wer mit Gewalt, Drohung oder List einen Arrestanten, einen Verhafteten, einen Gefangenen oder einen andern auf amtliche Anordnung
 in eine Anstalt Eingewiesenen befreit oder ihm zur Flucht behilflich
 ist, wird mit Gefängnis bestraft.
-
-Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994
-2290 2307; BBl 1991 II 969).
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1974, in Kraft seit 1. Febr. 1975 (AS 1975 55
-61; BBl 1974 I 1457).
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
-1535 1538; BBl 1980 I 1241).
-Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-
-Erstes Buch: Militärstrafrecht
-
-321.0
-
 2. Wird die Tat von einem zusammengerotteten Haufen begangen, so
-wird jeder, der an der Zusammenrottung teilnimmt, mit Gefängnis
-bestraft.
+wird jeder, der an der Zusammenrottung teilnimmt, mit Gefängnis bestraft.
 Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
 Zuchthaus bis zu drei Jahren oder mit Gefängnis nicht unter einem
 Monat bestraft.
-Art. 178251
+Art. 178256
+
 Falsche
 Anschuldigung
 
@@ -4107,10 +4059,9 @@ beschuldigt, in der Absicht, eine Strafverfolgung gegen ihn herbeizuführen,
 wer in anderer Weise arglistige Veranstaltungen trifft, in der Absicht,
 eine Strafverfolgung gegen einen Nichtschuldigen herbeizuführen,
 wird mit Zuchthaus oder mit Gefängnis bestraft.
-2. Betrifft die falsche Anschuldigung eine Übertretung oder einen
-Disziplinarfehler, so ist die Strafe Gefängnis. In leichten Fällen erfolgt
+2. Betrifft die falsche Anschuldigung eine Übertretung oder einen Disziplinarfehler, so ist die Strafe Gefängnis. In leichten Fällen erfolgt
 disziplinarische Bestrafung.
-Art. 179252
+Art. 179257
 
 Falsches Zeugnis. Falsches
 Gutachten.
@@ -4118,13 +4069,31 @@ Falsche Übersetzung
 
 1 Wer in einem Militärstrafverfahren als Zeuge, Sachverständiger,
 Übersetzer oder Dolmetscher zur Sache falsch aussagt, einen falschen
+
+254
+
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982
+1535 1538; BBl 1980 I 1241).
+255 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+256 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+257 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+
+69
+
+321.0
+
+Militärstrafgesetz
+
 Befund oder ein falsches Gutachten abgibt oder falsch übersetzt, wird
 mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
-2 Bezieht sich die falsche Äusserung auf Tatsachen, die für die rich-
+2 Bezieht sich die falsche Äusserung auf Tatsachen, die für die richter-
 
-terliche Entscheidung unerheblich sind, so ist die Strafe Gefängnis bis
-zu sechs Monaten.
-Art. 179a253
+liche Entscheidung unerheblich sind, so ist die Strafe Gefängnis bis zu
+sechs Monaten.
+Art. 179a258
 Strafmilderungen 1 Berichtigt der Täter
 
 seine falsche Anschuldigung (Art. 178) oder
@@ -4135,29 +4104,12 @@ einer Bestrafung Umgang nehmen.
 
 2 Hat der Täter eine falsche Äusserung getan (Art. 179), weil er durch
 
-die wahre Aussage sich oder seine Angehörigen der Gefahr strafrecht-
-
-251
-
-Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-252 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-253 Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-
-69
-
-321.0
-
-Militärstrafgesetz
-
-licher Verfolgung aussetzen würde, so kann der Richter die Strafe
+die wahre Aussage sich oder seine Angehörigen der Gefahr strafrechtlicher Verfolgung aussetzen würde, so kann der Richter die Strafe
 nach freiem Ermessen mildern (Art. 47).
 
 Zweites Buch: Disziplinarstrafordnung
 Erster Abschnitt: Allgemeine Bestimmungen
-Art. 180254
+Art. 180259
 Disziplinarfehler
 
 1 Einen
@@ -4169,44 +4121,21 @@ sofern das Verhalten nicht als Verbrechen oder Vergehen strafbar ist.
 2 Der leichte Fall eines Verbrechens oder Vergehens ist dem Diszipli-
 
 narfehler gleichgestellt.
-Art. 181255
+Art. 181260
 Schuld
 
 1 Strafbar ist nur, wer schuldhaft handelt.
 2 Ist eine Tat nur bei Vorsatz strafbar, so darf eine fahrlässige Bege-
 
 hung auch nicht als leichter Fall disziplinarisch bestraft werden.
-Art. 181a256
-Strafzumessung
 
-1 Art und Mass der Strafe sind nach dem Verschulden zu bestimmen.
+258
 
-Beweggründe, Vorleben, persönliche Verhältnisse und militärische
-Führung sind zu berücksichtigen.
-2 Der
-
-Freiheitsentzug durch vorläufige Festnahme wird auf die Arreststrafe angerechnet.
-
-3 Bei
-
-geringem Verschulden kann von einer Bestrafung abgesehen
-werden.
-Art. 182257
-
-Persönlicher
-Geltungsbereich
-
-254
-
-Wer dem Militärstrafrecht untersteht, ist auch der Disziplinarstrafordnung unterstellt.
-
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+259 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-255 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-256 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-257 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+260 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 
 70
@@ -4215,41 +4144,39 @@ Zweites Buch: Disziplinarstrafordnung
 
 321.0
 
+Art. 181a261
+Strafzumessung
+
+1 Art und Mass der Strafe sind nach dem Verschulden zu bestimmen.
+
+Beweggründe, Vorleben, persönliche Verhältnisse und militärische
+Führung sind zu berücksichtigen.
+2 Der Freiheitsentzug durch vorläufige Festnahme wird auf die Arrest-
+
+strafe angerechnet.
+3 Bei
+
+geringem Verschulden kann von einer Bestrafung abgesehen
+werden.
+Art. 182262
+
+Persönlicher
+Geltungsbereich
+
+Wer dem Militärstrafrecht untersteht, ist auch der Disziplinarstrafordnung unterstellt.
 Art. 183
+
 Verjährung
 
-1.258 Die Verfolgung eines Disziplinarfehlers verjährt in zwölf Monaten und die Vollstreckung einer Disziplinarstrafe in sechs Monaten.
+1.263 Die Verfolgung eines Disziplinarfehlers verjährt in zwölf Monaten und die Vollstreckung einer Disziplinarstrafe in sechs Monaten.
 Die Unterbrechung der Verjährung ist ausgeschlossen.
-2.259 Die Verfolgungsverjährung ruht während einer vorläufigen Beweisaufnahme, einer Voruntersuchung oder eines Verfahrens vor Gericht.
-3. ...260
+2.264 Die Verfolgungsverjährung ruht während einer vorläufigen Beweisaufnahme, einer Voruntersuchung oder eines Verfahrens vor Gericht.
+3. ...265
 
-Zweiter Abschnitt: Disziplinarstrafen261
-Art. 184262
+Zweiter Abschnitt: Disziplinarstrafen266
+Art. 184267
 1. Verweis
 
-Durch den Verweis wird der Fehlbare gerügt und ermahnt. Der Verweis ist ausdrücklich als Strafe zu bezeichnen.
-Art. 185
-
-2. Arreststrafen.
-Einfacher
-Arrest263
-
-1 Der
-
-einfache Arrest dauert mindestens einen Tag, längstens zehn
-Tage.264
-
-2 Der einfache Arrest wird wenn möglich in Einzelhaft vollzogen. Der
-
-Arrestant leistet Dienst.265
-3 ...266
-
-Art. 186
-Scharfer Arrest
-
-258
-259
-260
 261
 262
 263
@@ -4258,16 +4185,9 @@ Scharfer Arrest
 266
 267
 
-1 Der scharfe Arrest dauert mindestens 3 Tage, längstens 20 Tage.267
+Durch den Verweis wird der Fehlbare gerügt und ermahnt. Der Verweis ist ausdrücklich als Strafe zu bezeichnen.
 
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
@@ -4276,6 +4196,8 @@ Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 
@@ -4285,27 +4207,84 @@ Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 
 
 Militärstrafgesetz
 
+Art. 185
+2. Arreststrafen.
+Einfacher
+Arrest268
+
+1 Der
+
+einfache Arrest dauert mindestens einen Tag, längstens zehn
+Tage.269
+
+2 Der einfache Arrest wird wenn möglich in Einzelhaft vollzogen. Der
+
+Arrestant leistet Dienst.270
+3 ...271
+
+Art. 186
+Scharfer Arrest
+
+1 Der scharfe Arrest dauert mindestens 3 Tage, längstens 20 Tage.272
 2 Der scharfe Arrest wird in Einzelhaft vollzogen. Der Arrestant leistet
 
-keinen Dienst.268
-3–5 ...269
+keinen Dienst.273
+3–5 ...274
 
 Art. 187
 Arrestvollzug
 während
-des Dienstes270
+des Dienstes275
 
 1 Während des Dienstes sind die Arreststrafen in der Regel sofort und
 
 ohne Unterbrechung zu vollziehen. Es ist unzulässig, zur Erschwerung
-der Strafe den Vollzug auf die Zeit nach dem Dienst zu verschieben.271
-2 Kann die Arreststrafe nicht vollständig bei der eigenen oder einer
-andern Truppe verbüsst werden, so vollzieht die kantonale
-Militärbehörde des Entlassungs- oder Wohnortes den verbleibenden
-Teil.272
-3–6 ...273
+der Strafe den Vollzug auf die Zeit nach dem Dienst zu verschieben.276
 
-Art. 188274
+2 Kann die Arreststrafe nicht vollständig bei der eigenen oder einer an-
+
+dern Truppe verbüsst werden, so vollzieht die kantonale Militärbehörde des Entlassungs- oder Wohnortes den verbleibenden Teil.277
+3–6 ...278
+
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+
+72
+
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+
+321.0
+
+Zweites Buch: Disziplinarstrafordnung
+
+Art. 188279
 Arrestvollzug
 ausserhalb
 des Dienstes
@@ -4321,76 +4300,72 @@ nicht selbst eine geeignete Beschäftigung verschafft, eine Arbeit angeboten wer
 Unfall versichert.
 4 Angehörige eines Arrestanten, die infolge des Vollzugs der Arrest-
 
-strafe in Not geraten, werden vom Eidgenössischen Militärdepartement unterstützt.
+strafe in Not geraten, werden vom VBS unterstützt.
 Art. 189
 Gemeinsame
 Bestimmungen
-275
-
-268
-269
-270
-271
-272
-273
-274
-275
-276
-
-72
+280
 
 1 Der Vollzug des Arrestes in
 
 Strafanstalten oder Untersuchungsge-
 
-fängnissen ist unzulässig.276
+fängnissen ist unzulässig.281
+2 Die Arrestanten dürfen in der Regel keine Besuche empfangen.282
+3 ...283
 
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-
-Zweites Buch: Disziplinarstrafordnung
-
-321.0
-
-2 Die Arrestanten dürfen in der Regel keine Besuche empfangen.277
-3 ...278
-
-Art. 190279
-Art. 191280
+Art. 190284
+Art. 191285
 3. Disziplinarbusse
 
 Sind Disziplinarfehler oder leichte Fälle von Verbrechen oder Vergehen ausserhalb des Dienstes begangen worden, so kann statt Arrest eine Disziplinarbusse bis zu 400 Franken ausgesprochen werden.
-Art. 191a281
+Art. 191a286
 
-4. Disziplinarstrafen gegen
-Zivilpersonen
+4. Disziplinarstrafen gegen Zivilpersonen
+
+279
+280
+281
+282
+283
+284
+285
+286
 
 1 Zivilpersonen können, soweit sie der Disziplinarstrafordnung unter-
 
 stehen, mit Arrest oder mit Disziplinarbusse bis zu 400 Franken, im
 Wiederholungsfall bis zu 1000 Franken bestraft werden.
+
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 212; BBl 1967 I 581).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+
+73
+
+321.0
+
+Militärstrafgesetz
+
 2 Internierte, Kriegsgefangene sowie Personen, die bei der Truppe an-
 
 gestellt sind oder dieser in Kriegszeiten folgen, ohne ihr direkt anzugehören, dürfen nur mit Arrest bestraft werden.
-Art. 191b282
+Art. 191b287
 4a. Disziplinarstrafen im
 Friedensförderungsdienst
 
-Der Bundesrat kann für Personen, die nach Artikel 66 des Militärgesetzes283 Friedensförderungsdienst leisten, zusätzlich folgende Disziplinarstrafen vorsehen:
+Der Bundesrat kann für Personen, die nach Artikel 66 des Militärgesetzes288 Friedensförderungsdienst leisten, zusätzlich folgende Disziplinarstrafen vorsehen:
 a.
 
 Ausgangssperre;
@@ -4399,7 +4374,7 @@ b.
 
 Busse.
 
-Art. 192284
+Art. 192289
 5. Vollzug von
 Disziplinarbussen
 
@@ -4410,35 +4385,6 @@ für Disziplinarbussen.
 
 Frist zur Bezahlung von Disziplinarbussen beträgt höchstens
 zwei Monate.
-
-277
-278
-279
-280
-281
-282
-283
-284
-
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 212; BBl 1967 I 581).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Eingefügt durch Anhang Ziff. 5 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1.
-Jan. 1996 (SR 510.10).
-SR 510.10
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-
-73
-
-321.0
-
-Militärstrafgesetz
 
 3 Bei
 
@@ -4453,7 +4399,7 @@ Artikeln 209 ff.
 5 Disziplinarbussen, die von einer kantonalen Militärbehörde ausge-
 
 sprochen werden, verfallen dem betreffenden Kanton.
-Art. 193285
+Art. 193290
 6. Einziehung
 und Verfall von
 Geschenken
@@ -4464,9 +4410,25 @@ Art. 194
 7. Ausschluss
 anderer Strafen
 
-Andere Disziplinarstrafen, als dieser Abschnitt sie vorsieht, und Strafverschärfungen sind unzulässig.
-Art. 194a286
+287
 
+Andere Disziplinarstrafen, als dieser Abschnitt sie vorsieht, und Strafverschärfungen sind unzulässig.
+
+Eingefügt durch Anhang Ziff. 5 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1.
+Jan. 1996 (SR 510.10).
+288 SR 510.10
+289 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+290 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+
+74
+
+Zweites Buch: Disziplinarstrafordnung
+
+321.0
+
+Art. 194a291
 8. Vollzugsvorschriften
 
 Der Bundesrat erlässt die nähern Vorschriften über den Vollzug der
@@ -4474,7 +4436,7 @@ Disziplinarstrafen.
 
 Dritter Abschnitt:
 Zuständigkeit und Strafbefugnisse
-Art. 195287
+Art. 195292
 1. Zuständigkeit
 
 1 Für die im Dienste begangenen Disziplinarfehler steht die Diszipli-
@@ -4488,35 +4450,11 @@ b.
 
 gegenüber direkt unterstellten Truppenkommandanten;
 
-c.288 gegenüber andern Personen, die unter ihre Befehlsgewalt gestellt
-sind,
-insbesondere
-gegenüber
-Internierten,
-Kriegsgefangenen, Flüchtlingen sowie Personen, die bei der
+c.293 gegenüber andern Personen, die unter ihre Befehlsgewalt gestellt sind, insbesondere gegenüber Internierten, Kriegsgefangenen, Flüchtlingen sowie Personen, die bei der Truppe angestellt sind oder dieser in Kriegszeiten folgen, ohne ihr direkt
+anzugehören.
+2 In allen übrigen Fällen steht die Disziplinarstrafgewalt dem VBS und
 
-285
-
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-286 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-287 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-288 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-
-74
-
-Zweites Buch: Disziplinarstrafordnung
-
-321.0
-
-Truppe angestellt sind oder dieser in Kriegszeiten folgen, ohne
-ihr direkt anzugehören.
-2 In allen übrigen Fällen steht die Disziplinarstrafgewalt dem Eidge-
-
-nössischen Militärdepartement und den zuständigen kantonalen Militärbehörden zu.
+den zuständigen kantonalen Militärbehörden zu.
 3 Der Bundesrat bezeichnet die Fälle, in denen die Disziplinarstrafge-
 
 walt delegiert werden kann.
@@ -4525,10 +4463,8 @@ walt delegiert werden kann.
 Art. 196
 Kompetenzkonflikte
 
-Bei Anständen über die Zuständigkeit bezeichnet das Eidgenössische
-Militärdepartement die zuständige Stelle, wenn der Anstand nicht
-durch einen gemeinsamen Vorgesetzten erledigt werden kann.
-Art. 197289
+Bei Anständen über die Zuständigkeit bezeichnet das VBS die zuständige Stelle, wenn der Anstand nicht durch einen gemeinsamen Vorgesetzten erledigt werden kann.
+Art. 197294
 
 2. Strafbefugnisse. Einheitskommandant
 
@@ -4541,11 +4477,28 @@ b.
 
 einfachen Arrest bis zu fünf Tagen;
 
+291
+
+Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+292 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+293 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+294 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+
+75
+
+321.0
+
+Militärstrafgesetz
+
 c.
 
 scharfen Arrest von drei Tagen.
 
-Art. 198290
+Art. 198295
 Bataillons- und
 Abteilungskommandant
 
@@ -4554,9 +4507,9 @@ a.
 
 Verweis;
 
-b.291 einfachen Arrest;
-c.292 scharfen Arrest bis zu zehn Tagen.
-Art. 199293
+b.296 einfachen Arrest;
+c.297 scharfen Arrest bis zu zehn Tagen.
+Art. 199298
 Regimentskommandant
 
 Der Kommandant eines Regiments kann verhängen:
@@ -4564,34 +4517,23 @@ a.
 
 Verweis;
 
-289
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-291 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-292 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-293 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-290
-
-75
-
-321.0
-
-Militärstrafgesetz
-
-b.294 einfachen Arrest;
+b.299 einfachen Arrest;
 c.
 
 scharfen Arrest bis zu 15 Tagen.
 
-Art. 200295
+Art. 200300
 Oberste Kommandostellen
 und Militärbehörden
+
+295
+296
+297
+298
+299
+300
+
+76
 
 Auf alle Disziplinarstrafen können erkennen:
 a.
@@ -4614,31 +4556,41 @@ Divisionen und Brigaden;
 
 e.
 
-der Chef des Eidgenössischen Militärdepartements;
+der Chef des VBS;
 
 f.
 
-die Chefs der Dienstabteilungen
-Militärdepartements;
+die Chefs der Dienstabteilungen des VBS;
 
 g.
 
 die zuständigen kantonalen Militärbehörden.
 
-des
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
 
-Eidgenössischen
+Zweites Buch: Disziplinarstrafordnung
 
-Art. 201296
+321.0
+
+Art. 201301
 Andere
 Kommandanten
 
 Der Bundesrat regelt sinngemäss die Strafbefugnisse:
 a.
 
-der Kommandanten von Formationen, die andere
-Bezeichnungen tragen als die in den Artikeln 197–200
-erwähnten Formationen;
+der Kommandanten von Formationen, die andere Bezeichnungen tragen als die in den Artikeln 197–200 erwähnten Formationen;
 
 b.
 
@@ -4650,9 +4602,9 @@ in Rekruten- und Kaderschulen;
 
 d.
 
-in weiteren Dienststellen des Eidgenössischen Militärdepartements.
+in weiteren Dienststellen des VBS.
 
-Art. 202297
+Art. 202302
 Sonderfälle
 
 1 Die Disziplinarstrafgewalt kommt nur Kommandanten von Truppen-
@@ -4661,37 +4613,21 @@ formationen zu, die einen Offiziersgrad bekleiden oder in einer entsprechenden F
 2 Für Formationen, deren Kommandant keinen Offiziersgrad bekleidet,
 
 werden die Strafbefugnisse durch den Bundesrat geregelt.
-294
-
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-295 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-296 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-297 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-
-76
-
-Zweites Buch: Disziplinarstrafordnung
-
-321.0
 
 Vierter Abschnitt: Das Disziplinarverfahren
 Art. 203
 1 Art und Umstände des Disziplinarfehlers sind abzuklären. Der BeFeststellung
 des Sachverhalts,
 schuldigte wird zu Protokoll angehört. Es wird ihm Gelegenheit gegeVerteidigungsrecht des
-ben, sich schriftlich zu äussern. Er hat Anspruch auf Akteneinsicht.299
+ben, sich schriftlich zu äussern. Er hat Anspruch auf Akteneinsicht.304
 Beschuldigten
-298
+303
 2–3
-300
+305
 
 ...
 
-Art. 204301
+Art. 204306
 Meldung an die
 zuständige Stelle
 
@@ -4703,46 +4639,22 @@ Stelle unverzüglich Meldung erstattet werden.
 
 militärische Dienststelle die Akten mit einem Strafantrag auf dem
 Dienstweg an die zuständige Stelle weiter. Diese kann alsdann dem
-Strafantrag entsprechen oder, nach Rücksprache mit dem Antragsteller, im Rahmen ihrer Befugnisse eine andere Strafe verfügen, der zuständigen vorgesetzten Stelle eine höhere Strafe beantragen oder von
-einer Bestrafung absehen.
-Art. 205302
-Anhaltung von
-Personen
-
-1 Wer bei einem Disziplinarfehler ertappt wird, kann von jedem Vor-
-
-gesetzten oder Höheren oder jedem militärischen Polizei- oder Kontrollorgan zur Feststellung der Personalien und des Sachverhalts angehalten werden.
-2 Die
-
-vorläufige Festnahme nach Artikel 54 des Militärstrafprozesses303 bleibt vorbehalten.
-Art. 206304
-
-Eröffnung der
-Strafverfügung
-
-298
-299
-300
 301
 302
 303
 304
+305
+306
 
-1 Während
-
-des Dienstes ist die Strafverfügung dem Beschuldigten
-mündlich zu eröffnen und gleichzeitig schriftlich zu bestätigen.
-
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-SR 322.1
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 
@@ -4752,20 +4664,61 @@ Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 
 
 Militärstrafgesetz
 
-2 Ausserhalb des Dienstes erfolgt die Eröffnung schriftlich.
-3 Die Strafverfügung ist kurz zu begründen. Sie nennt die Beschwer-
+Strafantrag entsprechen oder, nach Rücksprache mit dem Antragsteller, im Rahmen ihrer Befugnisse eine andere Strafe verfügen, der zuständigen vorgesetzten Stelle eine höhere Strafe beantragen oder von
+einer Bestrafung absehen.
+Art. 205307
+Anhaltung von
+Personen
 
-destelle und die Beschwerdefrist.
-Art. 207305
+1 Wer bei einem Disziplinarfehler ertappt wird, kann von jedem Vor-
+
+gesetzten oder Höheren oder jedem militärischen Polizei- oder Kontrollorgan zur Feststellung der Personalien und des Sachverhalts angehalten werden.
+2 Die
+
+vorläufige Festnahme nach Artikel 54 des Militärstrafprozesses308 bleibt vorbehalten.
+Art. 206309
+
+Eröffnung der
+Strafverfügung
+
+1 Während
+
+des Dienstes ist die Strafverfügung dem Beschuldigten
+mündlich zu eröffnen und gleichzeitig schriftlich zu bestätigen.
+
+2 Ausserhalb des Dienstes erfolgt die Eröffnung schriftlich.
+3 Die Strafverfügung ist kurz zu begründen. Sie nennt die Beschwerde-
+
+stelle und die Beschwerdefrist.
+Art. 207310
 Befugnis des
 Vorgesetzten
 
 Stellt der Vorgesetzte der für die Bestrafung zuständigen Stelle fest,
 dass ein Fehlbarer nicht bestraft worden ist, so kann er die Durchführung eines Disziplinarstrafverfahrens befehlen.
-Art. 208306
+Art. 208311
 
-Fünfter Abschnitt: Die Rechtsmittel307
-Art. 209308
+307
+
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+SR 322.1
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+310 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+311 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+308
+309
+
+78
+
+Zweites Buch: Disziplinarstrafordnung
+
+321.0
+
+Fünfter Abschnitt: Die Rechtsmittel312
+Art. 209313
 1. Disziplinarbeschwerde. Beschwerdeinstanz
 
 1 Gegen
@@ -4775,56 +4728,30 @@ Disziplinarstrafverfügungen kann der Bestrafte Beschwerde
 erheben.
 2 Diese ist zu richten gegen Verfügungen
 
-305
-
 a.
 
 des Vorgesetzten an den nächsthöheren Vorgesetzten;
 
 b.
 
-eines Korpskommandanten an den Vorsteher des Eidgenössischen Militärdepartements, solange kein General ernannt ist;
+eines Korpskommandanten an den Vorsteher des VBS, solange kein General ernannt ist;
 
 c.
 
-der Stellen, denen die Strafgewalt vom Vorsteher des
-Eidgenössischen Militärdepartements übertragen wurde, an
-den Vorsteher des Eidgenössischen Militärdepartements;
+der Stellen, denen die Strafgewalt vom Vorsteher des VBS
+übertragen wurde, an den Vorsteher des VBS;
 
 d.
 
-des Oberauditors an den Vorsteher des Eidgenössischen
-Militärdepartements;
+des Oberauditors an den Vorsteher des VBS;
 
 e.
 
-einer kantonalen Militärbehörde an den Direktor der
-Eidgenössischen Militärverwaltung309;
+einer kantonalen Militärbehörde an den Direktor der Eidgenössischen Militärverwaltung314;
 
 f.
 
-des Vorstehers des Eidgenössischen Militärdepartements und
-des Generals an das Militärkassationsgericht, das endgültig
-entscheidet.
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-308 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-309 Heute: Generalsekretär des VBS (Art. 1 der V vom 25. Nov. 1991 über die Umbenennung
-der «Direktion der Eidgenössischen Militärverwaltung» in «Generalsekretariat» des VBS
-– AS 1992 2).
-306
-307
-
-78
-
-Zweites Buch: Disziplinarstrafordnung
-
-321.0
+des Vorstehers des VBS und des Generals an das Militärkassationsgericht, das endgültig entscheidet.
 
 3 Lautet der Entscheid über eine Beschwerde auf Verweis oder Busse,
 
@@ -4832,16 +4759,46 @@ so ist er endgültig.
 Art. 210
 Form und Frist.
 Aufschiebende
-Wirkung310
+Wirkung315
 
 1 Die Disziplinarbeschwerde ist schriftlich einzureichen, während des
 
 Dienstes innert 24 Stunden, ausserhalb des Dienstes innert fünf Tagen
-nach Eröffnen der Disziplinarstrafverfügung.311
-2 Die Beschwerde hemmt den Vollzug der Disziplinarstrafe.312
-3 ...313
+nach Eröffnen der Disziplinarstrafverfügung.316
+2 Die Beschwerde hemmt den Vollzug der Disziplinarstrafe.317
+3 ...318
 
-Art. 211314
+312
+313
+314
+
+315
+316
+317
+318
+
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Heute: Generalsekretär des VBS (Art. 1 der V vom 25. Nov. 1991 über die Umbenennung
+der «Direktion der Eidgenössischen Militärverwaltung» in «Generalsekretariat» des VBS
+– AS 1992 2).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+
+79
+
+321.0
+
+Militärstrafgesetz
+
+Art. 211319
 Verfahren und
 Eröffnung des
 Beschwerdeentscheides
@@ -4850,78 +4807,76 @@ Beschwerdeentscheides
 
 insbesondere hat sie den Strafenden und, wenn die Beschwerde nicht
 begründet wurde, den Beschwerdeführer anzuhören oder anhören zu
-lassen.315
+lassen.320
 2 Durch den Beschwerdeentscheid darf die ausgesprochene Strafe nicht
 
 verschärft werden.
 3 Der Entscheid über eine Disziplinarbeschwerde ist den Beteiligten
 
 unter Angabe der Gründe schriftlich zu eröffnen. Frist und zuständige
-Stelle für die Disziplinargerichtsbeschwerde sind anzugeben.316
-Art. 212317
-2. Disziplinargerichtsbeschwerde. Beschwerdeinstanz318
-
-310
-311
-312
-313
-314
-315
-316
-317
-318
-319
+Stelle für die Disziplinargerichtsbeschwerde sind anzugeben.321
+Art. 212322
+2. Disziplinargerichtsbeschwerde. Beschwerdeinstanz323
 
 1 Gegen
 
 Entscheide über Disziplinarbeschwerden, die auf einfachen
-oder scharfen Arrest lauten, kann vom Bestraften schriftlich Disziplinargerichtsbeschwerde an den Ausschuss des zuständigen Militärappellationsgerichts erhoben werden. Dieser wird gebildet aus dem Präsidenten, einem Offizier und einem Unteroffizier oder Soldaten.319
-
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
-222 444; BBl 1967 I 581).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-
-79
-
-321.0
-
-Militärstrafgesetz
+oder scharfen Arrest lauten, kann vom Bestraften schriftlich Disziplinargerichtsbeschwerde an den Ausschuss des zuständigen Militärappellationsgerichts erhoben werden. Dieser wird gebildet aus dem Präsidenten, einem Offizier und einem Unteroffizier oder Soldaten.324
 
 1bis Für Disziplinargerichtsbeschwerden gegen Beschwerdeentscheide
-des Vorstehers des Eidgenössischen Militärdepartements und des Generals ist das Militärkassationsgericht zuständig.320
+des Vorstehers des VBS und des Generals ist das Militärkassationsgericht zuständig.325
 2 Die Weiterziehungsfrist beträgt, von der Eröffnung an gerechnet, drei
 
 Tage während des Dienstes und zehn Tage ausserhalb des Dienstes.
 Der Tag der Eröffnung wird nicht gerechnet.
 3 Die Disziplinargerichtsbeschwerde hemmt den Vollzug der Diszipli-
 
-narstrafe.321
-4 Die Strafe darf nicht verschärft werden.322
+narstrafe.326
+4 Die Strafe darf nicht verschärft werden.327
 
-Art. 213323
+319
+320
+321
+322
+323
+324
+325
+326
+327
+
+80
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Juli 1968 (AS 1968 212
+222 444; BBl 1967 I 581).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
+
+Zweites Buch: Disziplinarstrafordnung
+
+321.0
+
+Art. 213328
 Verfahren
 
 1 Für das Verfahren vor dem Ausschuss des Militärappellationsgerichts und vor dem Militärkassationsgericht gelten sinngemäss die
-Vorschriften des Militärstrafprozesses324 über die Fristen (Art. 46 ff.),
+Vorschriften des Militärstrafprozesses329 über die Fristen (Art. 46 ff.),
 die Öffentlichkeit und die Sitzungspolizei (Art. 48 ff.) sowie über die
 Hauptverhandlung und deren Vorbereitung (Art. 124 ff.). Die Artikel
-127, 131, 146 Absatz 3325, 148 Absatz 3, 149 Absatz 1, 150 und 155–
+127, 131, 146 Absatz 3330, 148 Absatz 3, 149 Absatz 1, 150 und 155–
 158 des Militärstrafprozesses gelten nicht.
 2 Die Disziplinarstrafverfügung und der Beschwerdeentscheid ersetzen
 
@@ -4932,7 +4887,7 @@ die Anklageschrift.
 zesses.
 5 Der Entscheid ist endgültig.
 
-Art. 213a326
+Art. 213a331
 Fristen, Wiederherstellung
 
 1 Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
@@ -4940,42 +4895,36 @@ Fristen, Wiederherstellung
 
 führer unverschuldet abgehalten worden ist, fristgemäss zu handeln.
 Das begründete Gesuch ist während des Dienstes innert 24 Stunden,
-ausserhalb des Dienstes innert fünf Tagen nach Wegfall des Hindernisses schriftlich unter Angabe der Beweismittel bei der Beschwerde320
-321
-322
-323
-324
-325
-326
+ausserhalb des Dienstes innert fünf Tagen nach Wegfall des Hindernisses schriftlich unter Angabe der Beweismittel bei der Beschwerdeinstanz einzureichen. Gleichzeitig ist die versäumte Beschwerde nachzuholen.
+3 Über das Gesuch entscheidet die Beschwerdeinstanz endgültig.
 
-80
+Art. 214332
+Schutz des
+Beschwerderechts
 
-Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
+328
+329
+330
+331
+332
+
+Wegen der Einreichung eines Rechtsmittels darf keine Strafe verhängt
+werden.
+
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 SR 322.1
 Dieser Abs. ist heute aufgehoben.
 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
+Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1037 1058; BBl 1977 II 1).
 
-Drittes Buch: Einführung und Anwendung des Gesetzes
+81
 
 321.0
 
-instanz einzureichen. Gleichzeitig ist die versäumte Beschwerde nachzuholen.
-3 Über das Gesuch entscheidet die Beschwerdeinstanz endgültig.
-
-Art. 214327
-Schutz des
-Beschwerderechts
-
-Wegen der Einreichung eines Rechtsmittels darf keine Strafe verhängt
-werden.
+Militärstrafgesetz
 
 Drittes Buch: Einführung und Anwendung des Gesetzes
 Erster Abschnitt:
@@ -4986,7 +4935,7 @@ Verjährung
 1 Die Bestimmungen dieses Gesetzes über die Verfolgungs- und die
 
 Vollstreckungsverjährung finden auch Anwendung, wenn eine Tat vor
-Inkrafttreten dieses Gesetzes verübt oder beurteilt worden ist und dieses Gesetz für den Täter das mildere ist.328
+Inkrafttreten dieses Gesetzes verübt oder beurteilt worden ist und dieses Gesetz für den Täter das mildere ist.333
 2 Der vor Inkrafttreten dieses Gesetzes abgelaufene Zeitraum wird an-
 
 gerechnet.
@@ -4998,53 +4947,49 @@ Für die Vollziehung von Strafurteilen, die auf Grund des bisherigen
 Strafgesetzes ergangen sind, gilt folgendes:
 1.
 
-...329
+...334
 
 2.
 
-Die Bestimmungen dieses Gesetzes über die bedingte
-Entlassung finden auch auf Verurteilte Anwendung, die vor
-dem Inkrafttreten dieses Gesetzes bestraft worden sind.
+Die Bestimmungen dieses Gesetzes über die bedingte Entlassung finden auch auf Verurteilte Anwendung, die vor dem Inkrafttreten dieses Gesetzes bestraft worden sind.
 
-Art. 217330
+Art. 217335
 Rehabilitation
 
-1 Die Rehabilitation richtet sich nach den Bestimmungen dieses Ge-
+1 Die Rehabilitation richtet sich nach den Bestimmungen dieses Geset-
 
-setzes auch bei Urteilen, die auf Grund der bisherigen Strafbestimmungen ausgefällt worden sind.
-
-327
-
-Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1037 1058; BBl 1977 II 1).
-328 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-329 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
-IV 184).
-330 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
-1288; BBl 1940 997).
-
-81
-
-321.0
-
-Militärstrafgesetz
-
+zes auch bei Urteilen, die auf Grund der bisherigen Strafbestimmungen
+ausgefällt worden sind.
 2 Ebenso richtet sich die Löschung der Eintragung eines vor Inkrafttre-
 
 ten dieses Gesetzes ergangenen Urteils im Strafregister nach den Bestimmungen dieses Gesetzes.
 
+333
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+334 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
+IV 184).
+335 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
+1288; BBl 1940 997).
+
+82
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+321.0
+
 Zweiter Abschnitt:
 Gerichtsbarkeit. Verfahren. Urteilsvollzug. Strafregister.
-Rehabilitationsverfahren und Begnadigung331
+Rehabilitationsverfahren und Begnadigung336
 I. Die Gerichtsbarkeit
-Art. 218332
+Art. 218337
 Militärgerichtsbarkeit
 
 1 Untersteht eine Person dem Militärstrafrecht, so ist sie unter Vorbe-
 
 halt von Artikel 13 Absatz 2 und Artikel 14 der Militärgerichtsbarkeit
-unterworfen.333
+unterworfen.338
 2 Diese Unterstellung gilt auch, wenn die strafbare Handlung im Aus-
 
 land begangen wird.
@@ -5059,27 +5004,27 @@ Rechts sind anwendbar. In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 Militärgerichtsbarkeit ist auch unterworfen, wer während der
 Dienstzeit unbefugt geringfügige Mengen von Betäubungsmitteln im
-Sinne von Artikel 1 des Bundesgesetzes vom 3. Oktober 1951334 über
+Sinne von Artikel 1 des Bundesgesetzes vom 3. Oktober 1951339 über
 die Betäubungsmittel (BetmG) vorsätzlich konsumiert oder besitzt
 oder zum eigenen Konsum eine Widerhandlung gegen Artikel 19
-BetmG begeht. Der Täter wird disziplinarisch bestraft.335
+BetmG begeht. Der Täter wird disziplinarisch bestraft.340
 
-Art. 219336
+Art. 219341
 Bürgerliche
 Gerichtsbarkeit
 
-331
-332
-333
-334
-335
 336
-
-82
+337
+338
+339
+340
+341
+342
 
 1 Unter Vorbehalt von Artikel 218 Absätze 3 und 4 bleiben die dem
 
 Militärstrafrecht unterstehenden Personen für strafbare Handlungen,
+die in diesem Gesetz nicht vorgesehen sind, der zivilen Strafgerichtsbarkeit unterworfen.342
 
 Fassung des Tit. gemäss Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS
 57 1269 1288; BBl 1940 997).
@@ -5092,28 +5037,29 @@ Eingefügt durch Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (
 2512 2513; BBl 1985 II 1009).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
 212 222; BBl 1967 I 581).
+Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991
+2512 2513; BBl 1985 II 1009).
 
-Drittes Buch: Einführung und Anwendung des Gesetzes
+83
 
 321.0
 
-die in diesem Gesetz nicht vorgesehen sind, der zivilen Strafgerichtsbarkeit unterworfen.337
+Militärstrafgesetz
+
 2 Steht die strafbare Handlung mit dem militärischen Dienstverhältnis
 
-des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des Eidgenössischen Militärdepartements erfolgen. Ist ein
-Oberbefehlshaber der Armee ernannt worden, so ist die Ermächtigung
-zur Verfolgung von diesem zu erteilen, wenn der Täter dem Armeekommando untersteht.
+des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des VBS erfolgen. Ist ein Oberbefehlshaber der Armee ernannt worden, so ist die Ermächtigung zur Verfolgung von diesem zu
+erteilen, wenn der Täter dem Armeekommando untersteht.
 Art. 220
 Gerichtsbarkeit
 bei Beteiligung
 von Zivilpersonen
 
-1.338 Sind an einem rein militärischen Verbrechen oder Vergehen
-(Art. 61–85) oder an einem Verbrechen oder Vergehen gegen die
-Landesverteidigung und gegen die Wehrkraft des Landes (Art. 86–
-107) oder gegen das Völkerrecht im Falle bewaffneter Konflikte
-(Art. 109–114) neben Personen, die dem Militärstrafrecht unterstehen,
-andere Personen beteiligt, so sind alle Beteiligten der Militärstrafgerichtsbarkeit unterworfen.
+1.343 Sind an einem rein militärischen Verbrechen oder Vergehen
+(Art. 61–85) oder an einem Verbrechen oder Vergehen gegen die Landesverteidigung und gegen die Wehrkraft des Landes (Art. 86–107)
+oder gegen das Völkerrecht im Falle bewaffneter Konflikte (Art. 109–
+114) neben Personen, die dem Militärstrafrecht unterstehen, andere
+Personen beteiligt, so sind alle Beteiligten der Militärstrafgerichtsbarkeit unterworfen.
 2. Sind an einem gemeinen Verbrechen oder Vergehen (Art. 115–179)
 neben Personen, die dem Militärstrafrecht unterstehen, auch andere
 Personen beteiligt, so bleiben diese der zivilen Strafgerichtsbarkeit
@@ -5138,26 +5084,25 @@ im Dienst
 1 Während der Dauer des Militärdienstes darf ein ziviles Strafverfahren
 
 Art. 222
-gegen einen Dienstpflichtigen nur mit Ermächtigung des Eidgenössischen Militärdepartementes eingeleitet oder fortgeführt werden.
+gegen einen Dienstpflichtigen nur mit Ermächtigung des VBS eingeleitet oder fortgeführt werden.
 2 Ist ein Oberbefehlshaber der Armee ernannt worden, so ist die Er-
 
 mächtigung zur Einleitung oder Fortführung des Verfahrens von diesem zu erteilen, wenn der Täter dem Armeekommando untersteht.
-337
-
-Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991
-2512 2513; BBl 1985 II 1009).
-338 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
-212 222; BBl 1967 I 581).
-
-83
-
-321.0
-
-Militärstrafgesetz
-
 3 Ist das Strafverfahren schon vor dem Eintritt in den Dienst angeho-
 
 ben worden, und wird die Ermächtigung zu seiner Fortsetzung während des Dienstes verweigert, so ruht das Verfahren, bis der Angeschuldigte aus dem Dienst entlassen ist.
+
+343
+
+84
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968 (AS 1968
+212 222; BBl 1967 I 581).
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
+321.0
+
 Art. 223
 Kompetenzkonflikte
 
@@ -5166,51 +5111,50 @@ Kompetenzkonflikte
 Gerichtsbarkeit werden vom Bundesgericht endgültig entschieden.
 2 Das Bundesgericht hebt Verfahren oder Urteile auf, die einen Über-
 
-griff der zivilen in die militärische Gerichtsbarkeit oder der militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls
-vorsorgliche Massnahmen.
+griff der zivilen in die militärische Gerichtsbarkeit oder der militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls vorsorgliche Massnahmen.
 3 Die infolge des aufgehobenen Urteils vollzogene Strafe wird auf eine
 
 infolge des andern Urteils zu erstehende Strafe angerechnet.
 
 II. Bestimmungen über das Verfahren
-Art. 224339
+Art. 224344
 
 III. Bestimmungen über den Urteilsvollzug
-Art. 225340
+Art. 225345
 
 IV. Strafregister
-Art. 226341
+Art. 226346
 Strafregister
 
 Die Verpflichtung zur Arbeitsleistung nach Artikel 81 Absatz 3 oder 4
 sowie Disziplinarstrafen werden nicht in die Strafregister eingetragen.
-Im übrigen gelten die Artikel 359–364 des Strafgesetzbuches342.
-Art. 227343
+Im übrigen gelten die Artikel 359–364 des Strafgesetzbuches347.
+Art. 227348
 
-339
-340
-341
+344
+345
+346
 
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
 Okt. 1996 (SR 824.0).
-342 SR 311.0
-343 Aufgehoben durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997).
+347 SR 311.0
+348 Aufgehoben durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997).
 
-84
-
-Drittes Buch: Einführung und Anwendung des Gesetzes
+85
 
 321.0
 
+Militärstrafgesetz
+
 V. Rehabilitationsverfahren
-Art. 228344
+Art. 228349
 Zuständigkeit
 
 Die Rehabilitation wird durch das Gericht ausgesprochen, welches das
 Urteil gefällt hat.
-Art. 229345
+Art. 229350
 
 Rehabilitationsgesuch
 
@@ -5224,12 +5168,12 @@ Verfahren
 1 Der Präsident des Gerichts übermittelt das Gesuch dem Auditor zur
 
 Antragstellung. Das Gericht entscheidet aufgrund der Akten, der vom
-Gesuchsteller beigebrachten Ausweise und gegebenenfalls eigener Erhebungen.346
+Gesuchsteller beigebrachten Ausweise und gegebenenfalls eigener Erhebungen.351
 2 Weist das Gericht das Gesuch ab, so kann es beschliessen, dass das
 
 Gesuch binnen einer Frist, die zwei Jahre nicht übersteigen soll, nicht
 erneuert werden darf.
-Art. 231347
+Art. 231352
 1 Der Beschluss des Gerichts ist dem Gesuchsteller und dem Auditor
 Mitteilung und
 Veröffentlichung
@@ -5245,33 +5189,33 @@ Art. 232
 
 Kosten
 
+349
+
 Der Gesuchsteller hat die Kosten zu tragen. Sie können ihm, wenn er
 seine Bedürftigkeit dartut, erlassen werden.
 
-344
-
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-345 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+350 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-346 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+351 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-347 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+352 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
 
-85
+86
+
+Drittes Buch: Einführung und Anwendung des Gesetzes
 
 321.0
 
-Militärstrafgesetz
-
-VI.348 Begnadigung
+VI.353 Begnadigung
 Art. 232a
 Zulässigkeit
 
 Die Begnadigung ist zulässig bei allen durch rechtskräftiges Urteil
 ausgesprochenen Strafen mit Ausnahme der Disziplinarstrafen.
-Art. 232b349
+Art. 232b354
 
 Zuständigkeit
 
@@ -5281,7 +5225,7 @@ a.
 wenn ein Militärgericht geurteilt hat vom Bundesrat; nachdem
 ein General ernannt wurde, von diesem;
 
-b.350wenn das Bundesgericht geurteilt hat, von der Bundesversammlung;
+b.355wenn das Bundesgericht geurteilt hat, von der Bundesversammlung;
 c.
 
 wenn eine kantonale Behörde geurteilt hat, von der Begnadigungsbehörde des Kantons.
@@ -5302,7 +5246,7 @@ der Bundesrat oder die Kantonsregierung von sich aus das Begnadigungsverfahren a
 Begnadigungsbehörde kann bestimmen, dass ein abgelehntes
 Begnadigungsgesuch vor Ablauf eines gewissen Zeitraumes nicht erneuert werden darf.
 
-4 ...351
+4 ...356
 
 Art. 232d
 Wirkungen
@@ -5313,22 +5257,22 @@ legten Strafen ganz oder teilweise erlassen oder die Strafen in mildere
 Strafarten umgewandelt werden.
 2 Der Gnadenerlass bestimmt den Umfang der Begnadigung.
 
-348
+353
 
 Eingefügt durch Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269
 1288; BBl 1940 997).
-349 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+354 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1037 1058; BBl 1977 II 1).
-350 Fassung gemäss Ziff. I 4 des BG vom 8. Okt. 1999 über die Abschaffung der
+355 Fassung gemäss Ziff. I 4 des BG vom 8. Okt. 1999 über die Abschaffung der
 Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-351 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
+356 Aufgehoben durch Ziff. I des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
 IV 184).
 
-86
+87
 
 321.0
 
-Drittes Buch: Einführung und Anwendung des Gesetzes
+Militärstrafgesetz
 
 3 Die
 
@@ -5347,21 +5291,13 @@ stehenden Bestimmungen aufgehoben.
 
 1.
 
-das Bundesgesetz vom 27. August 1851352 über die
-Strafrechtspflege für die eidgenössischen Truppen und das
-Bundesgesetz vom 23. Juni 1904353 betreffend dessen
-Ergänzung;
+das Bundesgesetz vom 27. August 1851357 über die Strafrechtspflege für die eidgenössischen Truppen und das Bundesgesetz vom 23. Juni 1904358 betreffend dessen Ergänzung;
 
 2.
 
-die Artikel 1–8, 109 Absatz 2, und
-Militärstrafgerichtsordnung vom 28. Juni 1889354.
+die Artikel 1–8, 109 Absatz 2, und 215 der Militärstrafgerichtsordnung vom 28. Juni 1889359.
 
-215
-
-der
-
-Art. 234355
+Art. 234360
 Art. 235
 Vorbehalt geltenden Rechts
 
@@ -5369,9 +5305,8 @@ Vorbehalten bleiben:
 1.
 
 die Strafbestimmungen der Verordnung vom 7. Dezember
-1925356 über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878357 über den
-Militärpflichtersatz, und andere Bestimmungen des
-militärpolizeilichen Übertretungsrechtes;
+1925361 über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878362 über den
+Militärpflichtersatz, und andere Bestimmungen des militärpolizeilichen Übertretungsrechtes;
 
 2.
 
@@ -5387,11 +5322,14 @@ Dienstverhältnisses der dem Militärstrafrecht unterstellten Beamten,
 Angestellten und Arbeiter nur ein, wenn und soweit der Bundesrat dies
 beschliesst.
 
-352
-353
-354
-355
-356
+2 Auf die dem Militärstrafrecht unterstellten Beamten, Angestellten
+und Arbeiter finden die Bestimmungen des ersten bis vierten Ab-
+
+357
+358
+359
+360
+361
 
 [AS II 606, IV 225, 20 127, 31 351; BS 3 456 Art. 220 Ziff. 1]
 [AS II 606, IV 225, 20 127, 31 351; BS 3 456 Art. 220 Ziff. 1]
@@ -5399,24 +5337,22 @@ beschliesst.
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
 [AS 41 755, 51 171. BS 5 398 Art. 92 Abs. 1]. Heute: die Strafbestimmungen der V vom
 7. Sept. 1998 (SR 511.22).
-357 [BS 5 565. SR 661 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG vom 12.
+362 [BS 5 565. SR 661 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG vom 12.
 Juni 1959 über den Wehrpflichtersatz (SR 661).
 
-87
+88
+
+Schlussbestimmungen der Änderung vom 4. Oktober 1974
 
 321.0
 
-Militärstrafgesetz
-
-2 Auf die dem Militärstrafrecht unterstellten Beamten, Angestellten
-und Arbeiter finden die Bestimmungen des ersten bis vierten Abschnittes des zweiten Teils des ersten Buchs dieses Gesetzes entsprechende Anwendung.
-
-Art. 236a358
+schnittes des zweiten Teils des ersten Buchs dieses Gesetzes entsprechende Anwendung.
+Art. 236a363
 Dienstverweigerung, Ausreissen
 
 Wer in der Zeit zwischen der Verabschiedung und dem Inkrafttreten
-der Änderung vom 5. Oktober 1990 dieses Gesetzes wegen Dienstverweigerung oder Ausreissens nach dem bisherigen Artikel 81 Ziffer
-2 rechtsgültig verurteilt worden ist und die Strafe noch nicht verbüsst
+der Änderung vom 5. Oktober 1990 dieses Gesetzes wegen Dienstverweigerung oder Ausreissens nach dem bisherigen Artikel 81 Ziffer 2
+rechtsgültig verurteilt worden ist und die Strafe noch nicht verbüsst
 hat, kann innert einem Monat seit Inkrafttreten dieser Änderung beim
 Richter, der ihn verurteilt hat, schriftlich die Neubeurteilung verlangen.
 Art. 237
@@ -5426,13 +5362,12 @@ Inkrafttreten
 Dieses Gesetz tritt mit dem 1. Januar 1928 im Kraft.
 
 Schlussbestimmungen der Änderung vom 4. Oktober
-1974359
-1. Das Verhältnis der neuen Bestimmungen zum bisherigen Recht
-bestimmt sich nach den Regeln der Artikel 215, 216 Ziffer 2 und 217.
+1974364
+1. Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Regeln der Artikel 215, 216 Ziffer 2 und 217.
 2. Die Folgen, welche die bisherige Gesetzgebung des Bundes und der
 Kantone an die Einstellung in der bürgerlichen Ehrenfähigkeit knüpfte, gelten nicht für die Amtsunfähigkeit (Art. 38).
 
-Schlussbestimmungen der Änderung vom 23. März 1979360
+Schlussbestimmungen der Änderung vom 23. März 1979365
 1 Das Verhältnis der neuen Bestimmungen zum bisherigen Recht be-
 
 stimmt sich nach den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.
@@ -5442,11 +5377,17 @@ militärgerichtliche Voruntersuchung eröffnet worden ist, bleiben für
 die betreffende strafbare Handlung dem Militärstrafrecht unterstellt,
 auch wenn nach dem neuen Recht das bürgerliche Strafrecht anwendbar wäre.
 
-358
+363
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 15. Juli 1991 (AS 1991
 1352 1355; BBl 1987 II 1311).
-359 AS 1975 55; BBl 1974 I 1457
-360 AS 1979 1037; BBl 1977 II 1
+364 AS 1975 55; BBl 1974 I 1457
+365 AS 1979 1037; BBl 1977 II 1
 
-88
+89
+
+321.0
+
+90
+
+Militärstrafgesetz
