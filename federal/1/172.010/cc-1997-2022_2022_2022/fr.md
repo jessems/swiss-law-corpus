@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Loi du 21 mars 1997 sur l'organisation du gouvernement et de l'administration (LOGA)"
 short: "LOGA"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20030201-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et de l’administration
 172.010
 
 (LOGA)
-du 21 mars 1997 (Etat le 28 janvier 2003)
+du 21 mars 1997 (Etat le 14 octobre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution fédérale1;2
@@ -70,7 +70,6 @@ FF 1996 V 1
 1
 
 172.010
-
 Art. 3
 
 Organisation de l'administration fédérale
@@ -85,8 +84,8 @@ tution et sur la loi.
 compétences des cantons et encouragent la collaboration entre la Confédération et
 les cantons.
 3 Leur activité vise à atteindre les objectifs fixés et répond aux critères d’une bonne
-gestion.
 
+gestion.
 Art. 4
 
 Responsabilité politique
@@ -130,22 +129,53 @@ Législation
 
 Le Conseil fédéral dirige la phase préliminaire de la procédure législative, le droit
 d’initiative parlementaire étant réservé. Il soumet à l’Assemblée fédérale les projets
-de modifications constitutionnelles, de lois et d’arrêtés fédéraux, et édicte des ordonnances dans la mesure où la constitution ou la législation l’y autorise.
+de modifications constitutionnelles, de lois et d’arrêtés fédéraux, et édicte des
+ordonnances dans la mesure où la constitution ou la législation l’y autorise.
 
 2
 
-Organisation du gouvernement et de l’administration
+Organisation du gouvernement et de l'administration
 
-Art. 8
+Art. 7a4
 
 172.010
 
-Organisation et direction de l’administration fédérale4
+Conclusion de traités internationaux par le Conseil fédéral
+
+1 Le Conseil fédéral peut conclure seul des traités internationaux lorsqu’une telle
+
+compétence lui est attribuée par une loi fédérale ou par un traité international approuvé par l’Assemblée fédérale.
+2 Il peut, en outre, conclure seul des traités internationaux de portée mineure. Sont
+
+considérés comme traités de portée mineure notamment les traités qui:
+a.
+
+ne créent pas de nouvelles obligations pour la Suisse ni n’entraînent de
+renonciation à des droits existants;
+
+b.
+
+servent à l’exécution de traités antérieurs, approuvés par l’Assemblée fédérale;
+
+c.
+
+portent sur des objets relevant du pouvoir réglementaire du Conseil fédéral
+dans la mesure où l’exercice de cette compétence nécessite la conclusion
+d’un traité international;
+
+d.
+
+s’adressent en premier lieu aux autorités, règlent des questions administratives ou techniques ou n’entraînent pas de dépenses importantes.
+
+Art. 8
+
+Organisation et direction de l’administration fédérale5
 
 1 Le Conseil fédéral établit une organisation rationnelle de l’administration fédérale
+
 et la modifie lorsque les circonstances l’exigent. Il peut, pour ce faire, déroger à des
 dispositions légales en matière d’organisation, à moins que l’Assemblée fédérale ne
-restreigne expressément sa compétence en matière d’organisation.5
+restreigne expressément sa compétence en matière d’organisation.6
 2 Il développe l’efficacité de l’administration fédérale et ses capacités d’innovation.
 3 Il exerce une surveillance constante et systématique de l’administration fédérale.
 4 Conformément aux dispositions particulières, il contrôle les unités administratives
@@ -162,20 +192,40 @@ Exécution et juridiction
 2 Il exerce la juridiction administrative dans les cas où la législation lui en attribue la
 
 compétence.
+
+4
+5
+
+6
+
+Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur
+depuis le 1er déc. 2003 (RS 171.10).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 sur l’adaptation de dispositions
+du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 sur l’adaptation de dispositions
+du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+
+3
+
+172.010
 Art. 10
+
+Organisation de l'administration fédérale
 
 Information
 
 1 Le Conseil fédéral assure l’information de l’Assemblée fédérale, des cantons et du
 
 public.
-2 Il informe de manière cohérente, rapide et continue sur son appréciation de la si-
+2 Il informe de manière cohérente, rapide et continue sur son appréciation de la
 
-tuation, sa planification, ses décisions et les mesures qu’il prend.
+situation, sa planification, ses décisions et les mesures qu’il prend.
 3 Les dispositions particulières relatives à la sauvegarde d’intérêts prépondérants,
 
 publics ou privés, sont réservées.
-Art. 10a6
+Art. 10a7
 
 Porte-parole du Conseil fédéral
 
@@ -188,26 +238,6 @@ Relations publiques
 
 Le Conseil fédéral cultive ses relations avec le public et s’informe des opinions de la
 population ainsi que de ses préoccupations.
-4
-
-5
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 sur l’adaptation de dispositions
-du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003
-187 188; FF 2001 3657).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 sur l’adaptation de dispositions
-du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003
-187 188; FF 2001 3657).
-Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er sept. 2000
-(RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
-
-3
-
-172.010
-
-Organisation de l'administration fédérale
 
 Section 2
 
@@ -235,7 +265,19 @@ Directives
 
 Au besoin, le Conseil fédéral fixe les objectifs et les grandes lignes nécessaires à la
 préparation des affaires visées à l’art. 13, al. 1.
+
+7
+
+4
+
+Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er sept. 2000
+(RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
+
+Organisation du gouvernement et de l'administration
+
 Art. 15
+
+172.010
 
 Procédure de co-rapport
 
@@ -255,9 +297,9 @@ la Confédération.
 3 Chaque membre du Conseil fédéral peut demander en tout temps que celui-ci se
 
 réunisse.
-4 En cas d’urgence, le président peut déroger à la procédure ordinaire de convoca-
+4 En cas d’urgence, le président peut déroger à la procédure ordinaire de convocation
 
-tion et de délibération.
+et de délibération.
 Art. 17
 
 Réunions et séances spéciales
@@ -272,15 +314,10 @@ Présidence et participants
 
 avec voix consultative. Il peut faire des propositions relatives aux affaires de la
 Chancellerie fédérale.
-
-4
-
-Organisation du gouvernement et de l’administration
-
-172.010
-
-3 Les vice-chanceliers assistent aux séances, à moins que le Conseil fédéral n’en décide autrement.
-4 S’il l’estime utile à son information, le Conseil fédéral invite des cadres et des experts de l’administration fédérale ou de l’extérieur à donner leur avis.
+3 Les vice-chanceliers assistent aux séances, à moins que le Conseil fédéral n’en
+décide autrement.
+4 S’il l’estime utile à son information, le Conseil fédéral invite des cadres et des
+experts de l’administration fédérale ou de l’extérieur à donner leur avis.
 
 Art. 19
 
@@ -302,9 +339,15 @@ Récusation
 1 Les membres du Conseil fédéral et les personnes visées à l’art. 18 se récusent
 
 lorsqu’ils ont un intérêt personnel direct dans une affaire.
-2 Les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure adminis-
+5
 
-trative7 relatives à la récusation sont applicables en matière de décisions et de recours.
+172.010
+
+Organisation de l'administration fédérale
+
+2 Les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative8 relatives à la récusation sont applicables en matière de décisions et de
+recours.
+
 Art. 21
 
 Huis clos
@@ -332,16 +375,6 @@ Ordonnance sur l’organisation
 
 Pour le surplus, le Conseil fédéral règle l’exercice de ses fonctions par voie d’ordonnance.
 
-7
-
-RS 172.021
-
-5
-
-172.010
-
-Organisation de l'administration fédérale
-
 Chapitre 2
 
 Le président de la Confédération
@@ -352,6 +385,10 @@ Fonctions au sein du collège gouvernemental
 
 1 Le président de la Confédération dirige le Conseil fédéral.
 2 Le président de la Confédération:
+
+8
+
+6
 
 a.
 
@@ -371,18 +408,26 @@ d.
 
 peut demander en tout temps des éclaircissements sur des affaires déterminées et propose au Conseil fédéral les mesures qui lui paraissent opportunes.
 
+RS 172.021
+
+Organisation du gouvernement et de l'administration
+
 Art. 26
+
+172.010
 
 Décisions présidentielles
 
 1 En cas d’urgence, le président de la Confédération a la compétence d’ordonner des
 
 mesures provisionnelles.
-2 S’il n’est pas possible de réunir le Conseil fédéral en séance ordinaire ou extraordinaire, le président de la Confédération décide à la place de celui-ci.
-3 Ses décisions doivent être soumises après coup à la ratification du Conseil fédéral.
-4 Le Conseil fédéral peut par ailleurs autoriser le président de la Confédération à ré-
+2 S’il n’est pas possible de réunir le Conseil fédéral en séance ordinaire ou extraordi-
 
-gler seul des affaires de nature essentiellement formelle.
+naire, le président de la Confédération décide à la place de celui-ci.
+3 Ses décisions doivent être soumises après coup à la ratification du Conseil fédéral.
+4 Le Conseil fédéral peut par ailleurs autoriser le président de la Confédération à
+
+régler seul des affaires de nature essentiellement formelle.
 Art. 27
 
 Suppléance
@@ -406,10 +451,6 @@ Relations avec les cantons
 Le président de la Confédération est chargé des relations de la Confédération avec
 les cantons lorsqu’il s’agit de questions générales d’intérêt commun.
 
-6
-
-Organisation du gouvernement et de l’administration
-
 Chapitre 3
 
 Le chancelier de la Confédération
@@ -417,8 +458,6 @@ Le chancelier de la Confédération
 Art. 30
 
 Fonctions
-
-172.010
 
 1 Le chancelier de la Confédération est le chef de l’état-major du Conseil fédéral.
 2 Le chancelier de la Confédération:
@@ -440,11 +479,18 @@ Organisation
 
 qu’un conseiller fédéral dirige son département.
 2 Les vice-chanceliers sont les suppléants du chancelier de la Confédération.
+
+7
+
+172.010
+
+Organisation de l'administration fédérale
+
 3 L’organisation et la direction de la Chancellerie fédérale sont régies, sauf prescrip-
 
-tions contraires du Conseil fédéral, par les dispositions qui s’appliquent à
-l’ensemble de l’administration fédérale, à l’exclusion de celles qui ont trait aux
-secrétariats généraux des départements.
+tions contraires du Conseil fédéral, par les dispositions qui s’appliquent à l’ensemble
+de l’administration fédérale, à l’exclusion de celles qui ont trait aux secrétariats
+généraux des départements.
 Art. 32
 
 Conseils et assistance
@@ -477,13 +523,7 @@ f.
 
 assiste le Conseil fédéral dans ses rapports avec l’Assemblée fédérale.
 
-7
-
-172.010
-
 Art. 33
-
-Organisation de l'administration fédérale
 
 Coordination
 
@@ -495,15 +535,28 @@ mentales.
 le secrétaire général de l’Assemblée fédérale sur les affaires qui touchent directement la procédure ou l’organisation de l’Assemblée fédérale ou des Services du
 Parlement, avant que le Conseil fédéral ou un service qui lui est subordonné ne
 prenne une décision. Il peut participer aux séances de la Délégation administrative
-de l’Assemblée fédérale, avec voix consultative.8
-Art. 349
+de l’Assemblée fédérale, avec voix consultative.9
+Art. 3410
 
 Information
 
 1 Le porte-parole du Conseil fédéral prend, en collaboration avec les départements,
 
 les mesures nécessaires à l’information du public.
-2 Le chancelier de la Confédération assure l’information interne entre le Conseil fédéral et les départements.
+2 Le chancelier de la Confédération assure l’information interne entre le Conseil
+fédéral et les départements.
+
+9
+10
+
+8
+
+Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
+1er sept. 2000 (RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
+
+Organisation du gouvernement et de l'administration
 
 Titre 3
 Chapitre 1
@@ -515,10 +568,11 @@ Art. 35
 
 Direction
 
+172.010
+
 1 Le Conseil fédéral et les chefs de département dirigent l’administration fédérale.
 2 Chacun des membres du Conseil fédéral dirige un département.
 3 Le Conseil fédéral répartit les départements entre ses membres, qui sont tenus
-
 d’accepter le département qui leur a été attribué.
 4 Le Conseil fédéral peut modifier en tout temps la répartition des départements.
 
@@ -533,19 +587,12 @@ nistration fédérale et fixent des priorités.
 
 unités de l’administration fédérale, ils leur donnent les compétences et les moyens
 nécessaires.
-3 Ils procèdent à une appréciation des prestations de l’administration fédérale et réexaminent périodiquement les objectifs qu’ils lui ont fixés.
-4 Ils veillent à ce que les collaborateurs soient choisis avec soin et à ce que la formation continue soit assurée.
-8
-9
+3 Ils procèdent à une appréciation des prestations de l’administration fédérale et
 
-8
+réexaminent périodiquement les objectifs qu’ils lui ont fixés.
+4 Ils veillent à ce que les collaborateurs soient choisis avec soin et à ce que la for-
 
-Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
-1er sept. 2000 (RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
-
-Organisation du gouvernement et de l’administration
+mation continue soit assurée.
 
 Chapitre 2
 Section 1
@@ -556,8 +603,6 @@ Le chef de département
 Art. 37
 
 Direction et responsabilité
-
-172.010
 
 1 Le chef de département dirige son département sous sa responsabilité politique.
 2 Le chef de département:
@@ -582,7 +627,13 @@ Instruments de direction
 Au sein du département, le chef de département a toujours qualité pour donner des
 instructions, procéder à des contrôles et intervenir personnellement dans une affaire.
 Les dispositions particulières concernant certaines unités administratives ou l’attribution de certaines compétences par la législation fédérale sont réservées.
+
+9
+
+172.010
 Art. 39
+
+Organisation de l'administration fédérale
 
 Collaborateurs personnels
 
@@ -604,9 +655,10 @@ Art. 41
 
 Statut
 
-1 Chaque département dispose d’un secrétariat général faisant office d’état-major gé-
+1 Chaque département dispose d’un secrétariat général faisant office d’état-major
 
-néral du département. Le secrétariat général peut également être chargé d’autres tâches.
+général du département. Le secrétariat général peut également être chargé d’autres
+tâches.
 2 Le secrétaire général est le chef de l’état-major du département.
 
 Art. 42
@@ -617,13 +669,6 @@ Fonctions
 
 sation et la coordination des activités du département ainsi que dans les affaires de
 son ressort.
-
-9
-
-172.010
-
-Organisation de l'administration fédérale
-
 2 Il assume les tâches de surveillance que lui confie le chef du département, en se
 
 tenant à ses instructions.
@@ -645,13 +690,23 @@ Statut et fonctions
 1 Les offices sont les unités administratives chargées du traitement des dossiers.
 2 Le Conseil fédéral fixe, par voie d’ordonnance, la subdivision de l’administration
 
-fédérale en offices. Dans la mesure du possible, il attribue à chaque office des domaines connexes et détermine les tâches qui lui incombent.
-3 Le Conseil fédéral répartit les offices entre les départements en fonction des impératifs de gestion, de la connexité des tâches et de l’équilibre matériel et politique. Il
-peut revoir cette répartition en tout temps.
-4 Les chefs de département déterminent la structure des offices rattachés à leur dé-
+fédérale en offices. Dans la mesure du possible, il attribue à chaque office des
+domaines connexes et détermine les tâches qui lui incombent.
+3 Le Conseil fédéral répartit les offices entre les départements en fonction des impé-
 
-partement. Ils peuvent réunir certains offices en groupements, avec l’approbation du
-Conseil fédéral.
+ratifs de gestion, de la connexité des tâches et de l’équilibre matériel et politique. Il
+peut revoir cette répartition en tout temps.
+
+10
+
+Organisation du gouvernement et de l'administration
+
+172.010
+
+4 Les chefs de département déterminent la structure des offices rattachés à leur
+
+département. Ils peuvent réunir certains offices en groupements, avec l’approbation
+du Conseil fédéral.
 5 Pour le surplus, les directeurs définissent la structure détaillée de leur office.
 
 Art. 44
@@ -675,11 +730,8 @@ Art. 46
 Attribution du titre de «secrétaire d’Etat»
 
 Lorsque les relations avec l’étranger l’exigent, le Conseil fédéral désigne les groupements et les offices dont le chef porte le titre de secrétaire d’Etat. Il peut attribuer
-temporairement ce titre à d’autres directeurs ou aux secrétaires généraux des départements lorsqu’il leur donne mandat de représenter la Suisse à des négociations internationales au plus haut niveau.
-
-10
-
-Organisation du gouvernement et de l’administration
+temporairement ce titre à d’autres directeurs ou aux secrétaires généraux des départements lorsqu’il leur donne mandat de représenter la Suisse à des négociations
+internationales au plus haut niveau.
 
 Titre 4
 Chapitre 1
@@ -690,8 +742,6 @@ Compétences
 Art. 47
 
 Décisions
-
-172.010
 
 1 Selon son importance, une affaire relève du Conseil fédéral, d’un chef de départe-
 
@@ -706,22 +756,42 @@ président de la Confédération tranche.
 
 prendre la responsabilité d’un dossier pour décision.
 5 Les dispositions impératives de la législation en matière d’organisation judiciaire
+
 concernant l’attribution de compétences sont réservées. Si le recours est irrecevable
 devant le Conseil fédéral, celui-ci peut donner des directives à l’autorité compétente
 de l’administration fédérale sur la manière d’interpréter la loi.
-6 Lorsqu’il s’agit de décisions susceptibles de faire l’objet d’un recours de droit administratif devant le Tribunal fédéral en vertu de la loi fédérale d’organisation judiciaire du 16 décembre 194310, le dossier est confié d’office au département compétent à raison de la matière. Le recours de droit administratif contre les décisions du
-Conseil fédéral visées à l’art. 98, let. a, de la loi susmentionnée est réservé.
+11
 
+172.010
+
+Organisation de l'administration fédérale
+
+6 Lorsqu’il s’agit de décisions susceptibles de faire l’objet d’un recours de droit
+
+administratif devant le Tribunal fédéral en vertu de la loi fédérale d’organisation
+judiciaire du 16 décembre 194311, le dossier est confié d’office au département
+compétent à raison de la matière. Le recours de droit administratif contre les décisions du Conseil fédéral visées à l’art. 98, let. a, de la loi susmentionnée est réservé.
 Art. 48
 
 Pouvoir réglementaire
 
-1 Le Conseil fédéral peut déléguer aux départements la compétence d’édicter des rè-
+1 Le Conseil fédéral peut déléguer aux départements la compétence d’édicter des
 
-gles de droit. Il prend en compte la portée de la norme envisagée.
+règles de droit. Il prend en compte la portée de la norme envisagée.
 2 La délégation de telles compétences aux groupements et aux offices n’est autorisée
-que si une loi fédérale ou un arrêté fédéral de portée générale le permet.
 
+que si une loi fédérale ou un arrêté fédéral de portée générale le permet.
+Art. 48a12
+
+Conclusion de traités internationaux
+
+1 Le Conseil fédéral peut déléguer à un département la compétence de conclure un
+
+traité international. En ce qui concerne les traités internationaux de portée mineure,
+il peut également déléguer cette compétence à un groupement ou à un office.
+2 Il rend compte chaque année à l’Assemblée fédérale des traités conclus par lui-
+
+même, par les départements, par les groupements ou par les offices.
 Art. 49
 
 Signature
@@ -745,16 +815,6 @@ conférées au département en tant qu’instance de recours.
 2 Il peut également déléguer le droit de signer les décisions qui peuvent faire l’objet
 
 d’un recours de droit administratif.
-10
-
-RS 173.110
-
-11
-
-172.010
-
-Organisation de l'administration fédérale
-
 3 Les directeurs de groupement et d’office règlent la délégation de signature dans
 
 leur domaine de compétence.
@@ -768,7 +828,23 @@ fédérale avec l’étranger.
 2 Les relations avec les gouvernements des cantons sont du ressort du Conseil fédé-
 
 ral et des chefs de département.
-3 Dans le cadre de leurs compétences, les directeurs de groupement et d’office entretiennent des relations directes avec d’autres autorités ou services, fédéraux, cantonaux ou communaux, ainsi qu’avec des particuliers.
+11
+12
+
+12
+
+RS 173.110
+Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur
+depuis le 1er déc. 2003 (RS 171.10).
+
+Organisation du gouvernement et de l'administration
+
+172.010
+
+3 Dans le cadre de leurs compétences, les directeurs de groupement et d’office
+
+entretiennent des relations directes avec d’autres autorités ou services, fédéraux,
+cantonaux ou communaux, ainsi qu’avec des particuliers.
 
 Chapitre 2
 
@@ -778,7 +854,8 @@ Art. 51
 
 Planification
 
-Les départements, les groupements et les offices planifient leurs activités dans le cadre de la planification générale du Conseil fédéral. Les départements informent le
+Les départements, les groupements et les offices planifient leurs activités dans le
+cadre de la planification générale du Conseil fédéral. Les départements informent le
 Conseil fédéral de leur planification.
 Art. 52
 
@@ -802,31 +879,34 @@ Conseil fédéral.
 les préparer pour lui.
 4 Le secrétaire général de l’Assemblée fédérale peut participer à la Conférence des
 
-secrétaires généraux, avec voix consultative.11
-
-11
-
-12
-
-Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
-
-Organisation du gouvernement et de l’administration
-
+secrétaires généraux, avec voix consultative.13
 Art. 54
-
-172.010
 
 Conférence des responsables de l’information
 
 1 La Conférence des responsables de l’information réunit le porte-parole du Conseil
 
 fédéral et les responsables de l’information de chaque département. Un représentant
-des Services du Parlement peut y participer, avec voix consultative.12
+des Services du Parlement peut y participer, avec voix consultative.14
+
+13
+14
+
+Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
+1er sept. 2000 (RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
+
+13
+
+172.010
+
+Organisation de l'administration fédérale
+
 2 La Conférence des responsables de l’information traite les problèmes courants des
 
-départements et du Conseil fédéral en matière d’information; elle coordonne et planifie l’information.13
-3 Elle est présidée par le porte-parole du Conseil fédéral.14
+départements et du Conseil fédéral en matière d’information; elle coordonne et planifie l’information.15
+3 Elle est présidée par le porte-parole du Conseil fédéral.16
 
 Art. 55
 
@@ -852,21 +932,31 @@ personnes extérieures à l’administration fédérale.
 sions extra-parlementaires, à la nomination de leurs membres, à leurs tâches et à
 leurs procédures.
 
-Chapitre 315 Traitement des données
+Chapitre 317 Traitement des données
 Art. 57a
 1 Tout organe fédéral au sens de loi fédérale du 19 juin 1992 sur la protection des
 
-données16 peut gérer un système d’information et de documentation à des fins
+données18 peut gérer un système d’information et de documentation à des fins
 d’enregistrement, de gestion, d’indexation et de contrôle de la correspondance et des
-12
-13
-14
+dossiers. Ce système peut contenir des données sensibles et des profils de la personnalité lorsqu’ils ressortent de la correspondance ou découlent de la nature de
+l’affaire. Un tel organe ne peut enregistrer des données personnelles que dans le but:
+
 15
-
 16
+17
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
-1er sept. 2000 (RO 2000 2095 2096; FF 1997 III 1401, 1999 2324).
+18
+
+14
+
+a.
+
+de traiter les affaires de son ressort;
+
+b.
+
+d’organiser le déroulement du travail;
+
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
 1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
@@ -876,21 +966,9 @@ légales concernant le traitement de données personnelles, en vigueur depuis le
 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 RS 235.1
 
-13
+Organisation du gouvernement et de l'administration
 
 172.010
-
-Organisation de l'administration fédérale
-
-dossiers. Ce système peut contenir des données sensibles et des profils de la personnalité lorsqu’ils ressortent de la correspondance ou découlent de la nature de
-l’affaire. Un tel organe ne peut enregistrer des données personnelles que dans le but:
-a.
-
-de traiter les affaires de son ressort;
-
-b.
-
-d’organiser le déroulement du travail;
 
 c.
 
@@ -904,7 +982,9 @@ de faciliter l’accès à la documentation.
 
 et uniquement dans la mesure où ces données sont nécessaires à l’accomplissement
 de leurs tâches.
-3 Le Conseil fédéral édicte des dispositions d’exécution sur l’organisation et
+3 Le
+
+Conseil fédéral édicte des dispositions d’exécution sur l’organisation et
 l’exploitation de ces systèmes d’information et de documentation ainsi que sur la
 protection des données personnelles qui y sont enregistrées.
 
@@ -921,11 +1001,12 @@ Siège
 La ville de Berne est le siège du Conseil fédéral, des départements et de la Chancellerie fédérale.
 Art. 59
 
-Résidence des membres du Conseil fédéral et du chancelier de la
-Confédération
+Résidence des membres du Conseil fédéral et du chancelier
+de la Confédération
 
 Les membres du Conseil fédéral et le chancelier de la Confédération peuvent fixer
-librement le lieu de leur résidence; ils doivent toutefois pouvoir rejoindre à bref délai le siège de l’autorité.
+librement le lieu de leur résidence; ils doivent toutefois pouvoir rejoindre à bref délai
+le siège de l’autorité.
 Art. 60
 
 Incompatibilité à raison de la fonction
@@ -935,26 +1016,13 @@ Incompatibilité à raison de la fonction
 assumer aucune autre fonction au service de la Confédération ou d’un canton, ni
 exercer d’autre activité professionnelle ou commerciale.
 2 Ils ne peuvent pas non plus exercer les fonctions de directeur, de gérant ou de
-
 membre de l’administration, de l’organe de surveillance ou de l’organe de contrôle
 d’une organisation ayant une activité économique.
 3 Il est interdit aux membres du Conseil fédéral, de même qu’au chancelier de la
 
 Confédération, d’exercer une fonction officielle pour un Etat étranger, ainsi que
-d’accepter des titres ou des décorations octroyés par des autorités étrangères.17
-17
-
-14
-
-Introduit par le ch. I 2 de la LF du 23 juin 2000 sur les titres et les décorations octroyés
-par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114 116;
-FF 1999 7145).
-
-Organisation du gouvernement et de l’administration
-
+d’accepter des titres ou des décorations octroyés par des autorités étrangères.19
 Art. 61
-
-172.010
 
 Incompatibilité à raison de la parenté
 
@@ -962,41 +1030,11 @@ Incompatibilité à raison de la parenté
 
 rale jusqu’au quatrième degré inclus, les conjoints, ainsi que les conjoints des frères
 et sœurs, ne peuvent simultanément être membres du Conseil fédéral.
-2 Le chancelier de la Confédération ne peut avoir avec l’un des membres du Conseil
+19
 
-fédéral un lien de parenté au sens du premier alinéa.
-
-Chapitre 218
-Approbation du droit cantonal et intercantonal, information sur les
-conventions des cantons avec l’étranger
-Art. 61a
-
-Droit cantonal et intercantonal
-
-1 Les lois et les ordonnances des cantons sont soumises à l’approbation de la Confé-
-
-dération si une loi fédérale ou un arrêté fédéral de portée générale le prévoit. L’approbation préalable est une condition de validité.
-2 L’approbation est donnée par les départements. Le Conseil fédéral tranche en cas
-de contestation; il peut aussi accorder une approbation assortie de réserves.
-3 Le refus de l’approbation des lois et des ordonnances cantonales est de la compétence du Conseil fédéral; l’Assemblée fédérale est compétente en matière de concordats intercantonaux.
-
-Art. 62
-
-Conventions des cantons avec l’étranger
-
-1 Avant de conclure une convention avec l’étranger, les cantons informent la Confé-
-
-dération.
-2 Le département compétent examine si les conventions ne sont pas contraires au
-droit et aux intérêts de la Confédération ainsi qu’au droit des autres cantons et propose au Conseil fédéral, en cas de conflit, d’élever une réclamation auprès du canton. Si le conflit ne peut pas être résolu, le Conseil fédéral élève une réclamation
-devant l’Assemblée fédérale.
-3 L’Assemblée fédérale statue sur l’approbation des conventions que les cantons entendent conclure avec l’étranger, lorsque le Conseil fédéral ou un canton élève une
-réclamation.
-
-18
-
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 289; FF 1999 7145).
+Introduit par le ch. I 2 de la LF du 23 juin 2000 sur les titres et les décorations octroyés
+par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114 116;
+FF 1999 7145).
 
 15
 
@@ -1004,7 +1042,84 @@ Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er
 
 Organisation de l'administration fédérale
 
-Chapitre 2bis19
+2 Le chancelier de la Confédération ne peut avoir avec l’un des membres du Conseil
+
+fédéral un lien de parenté au sens du premier alinéa.
+Art. 61a20
+
+Immunité
+
+1 Un membre du Conseil fédéral ou le chancelier de la Confédération peut, pendant
+
+la durée de son mandat, faire l’objet d’une procédure pénale pour un crime ou un
+délit qui n’a pas trait à l’exercice de sa fonction ou de son activité à la condition
+expresse qu’il y ait consenti par écrit ou que le Conseil fédéral ait donné son autorisation.
+2 L’arrestation préventive pour cause de risque de fuite ou, en cas de crime, de fla-
+
+grant délit, est réservée. L’autorité qui ordonne l’arrestation doit, dans les 24 heures,
+requérir directement l’autorisation du Conseil fédéral, à moins que la personne n’y
+ait consenti par écrit.
+3 La personne qui, au moment d’entamer son mandat, fait l’objet d’une procédure
+
+pénale pour un acte visé à l’al. 1 a le droit de demander au Conseil fédéral de se prononcer contre la poursuite de la détention qui a été ordonnée et contre les citations à
+comparaître à des audiences. Sa requête n’a pas d’effet suspensif.
+4 L’immunité ne peut être invoquée contre un jugement qui est entré en force et qui a
+
+infligé une peine privative de liberté dont l’exécution a été ordonnée avant le début
+du mandat.
+5 Si le consentement pour la poursuite pénale d’un membre du Conseil fédéral ou du
+chancelier de la Confédération est refusé, l’autorité de poursuite pénale peut faire
+recours auprès de l’Assemblée fédérale dans les dix jours.
+
+Chapitre 221
+Approbation du droit cantonal et intercantonal, information sur les
+conventions des cantons avec l’étranger
+Art. 61b22
+
+Droit cantonal et intercantonal
+
+1 Les lois et les ordonnances des cantons sont soumises à l’approbation de la Confé-
+
+dération si une loi fédérale ou un arrêté fédéral de portée générale le prévoit. L’approbation préalable est une condition de validité.
+2 L’approbation est donnée par les départements. Le Conseil fédéral tranche en cas
+
+de contestation; il peut aussi accorder une approbation assortie de réserves.
+3 Le refus de l’approbation des lois et des ordonnances cantonales est de la compé-
+
+tence du Conseil fédéral; l’Assemblée fédérale est compétente en matière de concordats intercantonaux.
+20
+21
+22
+
+16
+
+Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement,
+en vigueur depuis le 1er déc. 2003 (RS 171.10).
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 289; FF 1999 7145).
+Anciennement art. 61a.
+
+Organisation du gouvernement et de l'administration
+
+Art. 62
+
+172.010
+
+Conventions des cantons avec l’étranger
+
+1 Avant de conclure une convention avec l’étranger, les cantons informent la Confé-
+
+dération.
+2 Le département compétent examine si les conventions ne sont pas contraires au
+
+droit et aux intérêts de la Confédération ainsi qu’au droit des autres cantons et propose au Conseil fédéral, en cas de conflit, d’élever une réclamation auprès du canton. Si le conflit ne peut pas être résolu, le Conseil fédéral élève une réclamation
+devant l’Assemblée fédérale.
+3 L’Assemblée fédérale statue sur l’approbation des conventions que les cantons
+
+entendent conclure avec l’étranger, lorsque le Conseil fédéral ou un canton élève une
+réclamation.
+
+Chapitre 2bis 23
 Concentration des procédures d’élaboration des décisions
 Art. 62a
 
@@ -1016,8 +1131,10 @@ des installations, la concentration de plusieurs décisions entre les mains d’
 autorité (autorité unique), cette dernière consulte les autorités fédérales concernées
 avant de rentre sa décision.
 2 L’autorité unique consulte simultanément les autorités concernées: si des motifs
+
 particuliers le justifient, elle peut les consulter l’une après l’autre.
 3 L’autorité unique impartit en règle générale un délai de deux mois aux autorités
+
 concernées pour se prononcer.
 4 L’autorité unique et les autorités concernées déterminent d’un commun accord les
 
@@ -1032,15 +1149,30 @@ est elle-même en désaccord avec les avis exprimés, elle organise dans les 30 
 entretien avec les autorités concernées en vue d’éliminer les divergences; elle peut
 faire appel, à cette fin, à d’autres autorités ou experts.
 2 Si l’entretien débouche sur un accord, l’autorité unique est liée par le résultat qui
+
 s’en est dégagé.
 3 Si aucun accord n’est trouvé, l’autorité unique statue; si des divergences majeures
 
-subsistent entre des unités d’un même département, ce dernier donne des instructions à l’autorité unique sur l’arbitrage à rendre. Si plusieurs départements sont concernés, ils règlent leurs différends entre eux. Les motifs de la décision doivent rendre
+subsistent entre des unités d’un même département, ce dernier donne des instructions à l’autorité unique sur l’arbitrage à rendre. Si plusieurs départements sont con-
+
+23
+
+Introduit par le ch. I 1 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+FF 1998 2221).
+
+17
+
+172.010
+
+Organisation de l'administration fédérale
+
+cernés, ils règlent leurs différends entre eux. Les motifs de la décision doivent rendre
 compte des avis divergents.
 4 Les autorités concernées peuvent défendre leur propre point de vue devant une
+
 autorité de recours, même après avoir été partie à une procédure d’élimination des
 divergences.
-
 Art. 62c
 
 Délais
@@ -1052,15 +1184,42 @@ des plans des constructions et des installations.
 
 indique les raisons ainsi que le délai dans lequel la décision interviendra.
 
-19
+Chapitre 2ter 24
+Exonération fiscale et protection des biens de la Confédération
+Art. 62d
 
-16
+Exonération fiscale
 
-Introduit par le ch. I 1 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
+La Confédération ainsi que ses établissements, entreprises et fondations non autonomes sont exempts de tout impôt cantonal ou communal, à l’exception des immeubles qui ne sont pas directement affectés à des fins publiques.
+Art. 62e
 
-Organisation du gouvernement et de l’administration
+Responsabilité
+
+1 Les cantons répondent envers la Confédération des dommages causés à ses biens
+
+en raison de troubles de l’ordre public.
+2 Les dispositions cantonales et communales régissant les obligations en matière
+
+d’assurance ne s’appliquent pas à la Confédération.
+
+Chapitre 2quater25
+
+Droit de domicile
+
+Art. 62f
+La Confédération exerce son droit de domicile dans les bâtiments qui lui appartiennent.
+
+24
+25
+
+18
+
+Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur
+depuis le 1er déc. 2003 (RS 171.10).
+Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur
+depuis le 1er déc. 2003 (RS 171.10).
+
+Organisation du gouvernement et de l'administration
 
 172.010
 
@@ -1073,17 +1232,18 @@ Art. 63
 Abrogation de la loi fédérale sur l’organisation et la gestion du
 Conseil fédéral et de l’administration fédérale
 
-La loi fédérale du 19 septembre 197820 sur l’organisation et la gestion du Conseil fédéral et de l’administration fédérale (loi sur l’organisation de l’administration
+La loi fédérale du 19 septembre 197826 sur l’organisation et la gestion du Conseil
+fédéral et de l’administration fédérale (loi sur l’organisation de l’administration
 [LOA]) est abrogée.
-Art. 6421
+Art. 6427
 Art. 65
 
 Evaluation de la gestion par mandats de prestations
 
 Le Conseil fédéral présente aux Chambres fédérales, au plus tard quatre ans après
 l’entrée en vigueur de la présente loi, un rapport d’évaluation portant sur l’application de l’art. 44 de la présente loi, de l’art. 38a de la loi fédérale du 6 octobre 1989
-sur les finances de la Confédération22, et de l’art. 2a de la loi fédérale du 4 octobre
-197423 instituant des mesures destinées à améliorer les finances fédérales.
+sur les finances de la Confédération28, et de l’art. 2a de la loi fédérale du 4 octobre
+197429 instituant des mesures destinées à améliorer les finances fédérales.
 Art. 66
 
 Référendum et entrée en vigueur
@@ -1091,14 +1251,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199724
+Date de l’entrée en vigueur: 1er octobre 199730
 
-20
+26
 
-21
-22
-23
-24
+27
+28
+29
+30
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2
@@ -1110,7 +1270,7 @@ RS 611.0
 RS 611.010
 ACF du 3 sept. 1997 (RO 1997 2035)
 
-17
+19
 
 172.010
 
@@ -1119,34 +1279,47 @@ Organisation de l'administration fédérale
 Annexe
 
 Modification d’autres lois fédérales
-1. La loi sur la procédure administrative25 est modifiée comme suit:
+1.
+
+La loi sur la procédure administrative31 est modifiée comme suit:
+
 Art. 47a
 ...
-2. La loi sur les finances de la Confédération26 est modifiée comme suit:
-Titre précédant l’article 37
+2.
+
+La loi sur les finances de la Confédération32 est modifiée comme suit:
+
+Titre précédant l’art. 37
 ...
-Art. 37, titre médian27
+Art. 37, titre médian33
 ...
 Art. 38a
 ...
-3. La loi fédérale du 4 octobre 197428 instituant des mesures destinées à améliorer
+3. La loi fédérale du 4 octobre 197434 instituant des mesures destinées à améliorer
 les finances fédérales est modifiée comme suit:
-Art. 2a, titre médian et 2e al.
+Art. 2a, titre médian et al. 2
 ...
-4. La loi sur les rapports entre les conseils29 est modifiée comme suit:
+4.
+
+La loi sur les rapports entre les conseils35 est modifiée comme suit:
+
 Art. 22quater
 ...
+31
+32
+33
+34
+35
 
-25
-26
-27
-28
-29
-
-18
+20
 
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 611.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 Ce titre est actuellement abrogé.
 RS 611.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 171.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
+art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1,
+1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093, 2001 114 ch. I 1,
+2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3]
