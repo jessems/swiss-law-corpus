@@ -4,8 +4,8 @@ sr: "689.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/246"
 title: "Verordnung vom 9. September 1998 über das Finanz- und Rechnungswesen der Eidgenössischen Alkoholverwaltung"
 lang: "de"
-version: "1998-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/246/19980630/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-246-19980630-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/246/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-246-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ der Eidgenössischen Alkoholverwaltung
 
 689.7
 
-vom 9. September 1998 (Stand am 15. Juni 1999)
+vom 9. September 1998 (Stand am 8. Januar 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absatz 1 sowie 71 Absatz 1 und 3 des Alkoholgesetzes1,
 verordnet:
+
 Art. 1
 
 Grundsätze der Haushalt- und Rechnungsführung
@@ -58,125 +59,117 @@ d.
 
 Vorschlag zur Gewinnverteilung.
 
-2 Die Gliederung des Kontenplanes richtet sich nach den Kontenklassen in Anhang 1.
+2 Die Gliederung des Kontenplanes richtet sich nach dem REFICO-Kontenrahmen
 
-Im Übrigen sind die anerkannten Grundsätze der Rechnungslegung und die betrieblichen Bedürfnisse der Alkoholverwaltung massgebend.
+der allgemeinen Bundesverwaltung.2 Im Übrigen sind die anerkannten Grundsätze
+der Rechnungslegung und die betrieblichen Bedürfnisse der Alkoholverwaltung
+massgebend.
 3 Nachträge und Kreditüberschreitungen sind in der jährlichen Rechnung gesondert
 
 auszuweisen.
-4 Die Bilanz erfasst sämtliche Vermögenswerte und Verpflichtungen sowie das Eigen-
+4 Die Bilanz erfasst sämtliche Vermögenswerte und Verpflichtungen sowie das Ei-
 
-kapital oder den Bilanzfehlbetrag.
-5 Die Investitionsrechnung enthält Investitionen und Beteiligungen, welche Anlage-
+genkapital oder den Bilanzfehlbetrag.
 
-vermögen schaffen und deren Wert 100 000 Franken übersteigen. Zahlungskredite für
-Investitionen sind mit dem Voranschlag zu beantragen.
 AS 1999 1631
 1
 SR 680
+2
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 10).
 
 1
 
 689.7
-Art. 3
 
 Alkoholmonopol
 
+5 Die Investitionsrechnung enthält Investitionen und Beteiligungen, welche Anlagevermögen schaffen und deren Wert 100 000 Franken übersteigen. Zahlungskredite
+für Investitionen sind mit dem Voranschlag zu beantragen.
+
+Art. 33
+
 Bewertungsgrundsätze
 
-1 Die Aktiven und Passiven sind nach allgemein anerkannten kaufmännischen Grund-
+1 Die
 
-sätzen zu bewerten.
-2 Das Anlagevermögen wird in der Anlagebuchhaltung zu Anschaffungs- beziehungs-
+Aktiven und Passiven sind nach allgemein anerkannten kaufmännischen
+Grundsätzen zu bewerten.
 
-weise Herstellungskosten erfasst. Nach Abzug der betriebsnotwendigen Abschreibungen ergibt sich der Buchwert der Bilanz.
-3 Rückstellungen werden zum Ausgleich drohender Verluste oder besonderer Risiken
+2 Das Anlagevermögen wird in der Anlagebuchhaltung zu Anschaffungs- beziehungsweise Herstellungskosten erfasst. Nach Abzug der betriebsnotwendigen Abschreibungen ergibt sich der Buchwert der Bilanz.
 
-gebildet. Fällt der Bilanzierungsgrund dahin, so sind sie erfolgswirksam aufzulösen.
+Art. 3a4
+
+Reserven
+
+1 Rückstellungen werden zum Ausgleich drohender Verluste oder besonderer Risi-
+
+ken gebildet. Fällt der Bilanzierungsgrund dahin, so sind sie erfolgswirksam aufzulösen.
+2 Zur Sicherung von Verlusten auf dem Ethanollager kann eine Reserve von maximal 30 Prozent des Warenwertes gebildet werden.
+3 Zur Sicherung von langfristigen Unterhaltsarbeiten oder Investitionen können aus
+
+dem Gewinn von alcosuisse Reserven gebildet werden. Sie dürfen eine den Bedürfnissen von alcosuisse angemessene Höhe nicht übersteigen.
 Art. 4
 
 Objektkredite
 
-Für Objektkreditbegehren von mehr als 10 Millionen für Grundstücke und Bauten ist
-den eidgenössischen Räten ein Verpflichtungskredit zu beantragen.
+Für Objektkreditbegehren von mehr als 10 Millionen für Grundstücke und Bauten
+ist den eidgenössischen Räten ein Verpflichtungskredit zu beantragen.
 Art. 5
 
 Nachträge
 
-1 Für unvermeidliche Ausgaben in den Kontenklassen 5 bis 8 oder der Investitions-
+1 Für unvermeidliche Ausgaben in den Kontenklassen 4 - 6 und 8 oder der Inves-
 
-rechnung, für die im Voranschlag kein ausreichender Betrag zur Verfügung steht, ist
-ein Nachtragskredit oder eine Bewilligung für eine Kreditüberschreitung zu beantragen.
+titionsrechnung, für die im Voranschlag kein ausreichender Betrag zur Verfügung
+steht, ist ein Nachtragskredit oder eine Bewilligung für eine Kreditüberschreitung zu
+beantragen.5
 2 Für die Bewilligung von Nachtragskrediten und Kreditüberschreitungen ist das
-
 Eidgenössische Finanzdepartement zuständig. Die Bundesversammlung genehmigt
 diese mit der Rechnung der Alkoholverwaltung.
+
 Art. 6
 
 Revision
 
-Die Revision der Jahresrechnung wird durch die Eidgenössische Finanzkontrolle oder
-durch eine von ihr bestimmte Revisionsgesellschaft durchgeführt.
+Die Revision der Jahresrechnung wird durch die Eidgenössische Finanzkontrolle
+oder durch eine von ihr bestimmte Revisionsgesellschaft durchgeführt.
+
+3
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 10).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2002 10).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 10).
+
+Finanz- und Rechnungswesen der Eidgenössischen Alkoholverwaltung
+
 Art. 7
+
+689.7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. Mai 19902 über das Finanz- und Rechnungswesen der Eidgenössischen Alkoholverwaltung wird aufgehoben.
-Art. 8
+Die Verordnung vom 23. Mai 19906 über das Finanz- und Rechnungswesen der Eidgenössischen Alkoholverwaltung wird aufgehoben.
+Art. 87
 
-Übergangsbestimmung
+Übergangsbestimmung zur Änderung vom 30. November 2001
 
-Das neue Recht ist erstmals für das Geschäftsjahr 1997/98 anwendbar.
+Ab 2003 beginnt das Geschäftsjahr mit dem 1. Januar.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 30. Juni 1998 in Kraft.
 
-2
-
-2
-
-[AS 1990 898, 1991 2368]
-
-Finanz- und Rechnungswesen der Eidgenössischen Alkoholverwaltung
-
-689.7
-Anhang 1
-(Art. 2 Abs.2)
-
-Der Kontenplan der Eidgenössischen Alkoholverwaltung umfasst folgende Kontenklassen:
-1
-
-Aktiven
-
-2
-
-Passiven
-
-3
-
-Nettoerlös Fiskalabgaben
-
-4
-
-Nettoerlös Ethanolhandel
-
-5
-
-Personal
-
 6
-
-Verwaltungs- und Liegenschaftsaufwand
-
 7
 
-Alkoholprävention und Information
-
-8
-
-Ausserordentlicher Erfolg
+[AS 1990 898, 1991 2368]
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 10).
 
 3
 
@@ -184,18 +177,24 @@ Ausserordentlicher Erfolg
 
 Alkoholmonopol
 
-Anhang 2
-(Art. 3 Abs.2)
+Anhang 18
+
+8
+
+4
+
+Aufgehoben durch Ziff. II Abs. 1 der V vom 30. Nov. 2001 (AS 2002 10).
+
+689.7
+
+Finanz- und Rechnungswesen der Eidgenössischen Alkoholverwaltung
+
+Anhang9
+(Art. 3 Abs. 2)
+
 Die Abschreibungs-Richtwerte der Eidgenössischen Alkoholverwaltung lauten wie
 folgt:
 Anlagen
-
-Bemerkung
-
-Prozent
-von
-
-bis
 
 a.
 
@@ -213,51 +212,68 @@ c.
 
 Bauten
 
-Aushub, Mauerwerk, Umgebungs-arbeiten, Originalpläne
-
-2
-
-10
-
+Aushub, Mauerwerk, Umgebungsarbeiten, Originalpläne
 Bewilligungen, Gebühren, Plankopien
-
-100
-
-100
-
-Gleisanlagen, Leitungsnetze für Wasser
-und Alkohol, Alkoholbehälter, Pumpen,
-Waagen, Heizungs- und Belüftungsanlagen, Löschgeräte, Einrichtungen Werkstatt, Lager und Labor
-
-5
-
-20
-
-Informatikanlagen und chemische
-Apparate
-
-15
-
-30
-
-Kessel, Tragwagen, Lokomotiven
-
-4
-
-10
-
-Motorfahrzeuge, Container, Box-Paletten 10
-
-30
 
 d.
 
 e.
 
-4
+9
+
+Bemerkung
 
 Anlagen und
 Einrichtungen
 
 Fahrzeuge und
 Alkoholtransportbehälter
+
+Gleisanlagen, Leitungsnetze für Wasser
+und Alkohol, Alkoholbehälter, Pumpen,
+Waagen, Heizungs- und Belüftungsanlagen, Löschgeräte, Einrichtungen,
+Werkstatt, Lager und Labor
+Informatikanlagen und chemische
+Apparate
+Kesselwagen, Tragwagen,
+Lokomotiven
+Motorfahrzeuge, Container,
+Box-Paletten
+
+Prozent
+von
+
+bis
+
+2
+100
+
+10
+100
+
+5
+
+20
+
+15
+
+30
+
+4
+
+10
+
+10
+
+30
+
+Ursprünglich Anhang 2. Fassung gemäss Ziff. II Abs. 2 der V vom 30. Nov. 2001, in
+Kraft seit 1. Jan. 2002 (AS 2002 10).
+
+5
+
+689.7
+
+6
+
+Alkoholmonopol
