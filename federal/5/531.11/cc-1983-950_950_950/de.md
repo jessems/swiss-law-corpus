@@ -4,8 +4,8 @@ sr: "531.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/950_950_950"
 title: "Verordnung vom 6. Juli 1983 über die Organisation der wirtschaftlichen Landesversorgung (Organisationsverordnung Landesversorgung)"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/950_950_950/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-950_950_950-20000801-de-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/950_950_950/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-950_950_950-20010701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der wirtschaftlichen Landesversorgung
 531.11
 
 (Organisationsverordnung Landesversorgung)
-vom 6. Juli 1983 (Stand am 22. August 2000)
+vom 6. Juli 1983 (Stand am 5. Juni 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 52–55 des Landesversorgungsgesetzes vom 8. Oktober 1982
@@ -49,41 +49,38 @@ a.
 
 das Bundesamt für wirtschaftliche Landesversorgung (Bundesamt) als vollamtliches Stabsorgan (Art. 9);
 
-b.2 das Ernährungsamt, Industrieamt, Transportamt, Informations- und Kommunikationsinfrastrukturamt und Arbeitsamt sowie allenfalls weitere Milizämter
-(Art. 5, 10-15);
+b.2 die Bereiche Ernährung, Industrie, Transporte, ICT-Infrastruktur, Arbeit sowie allenfalls weitere Bereiche (Art. 5, 10–15);
 
 AS 1983 950
 1
 SR 531
 2
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 2041).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
 
 1
 
 531.11
 
-Wirtschaftliche Verteidigung
-
 c.
+
+Wirtschaftliche Verteidigung
 
 bestehende Bundesstellen, soweit sie Aufgaben der Landesversorgung erfüllen (Art. 16);
 
-d.
+d.3 nebenamtlich für die wirtschaftliche Landesversorgung tätige Funktionäre,
+insbesondere die Vertreter der wirtschaftlichen Landesversorgung in Stäben
+der Armee (Art. 18).
+Art. 54
 
-nebenamtlich für die wirtschaftliche Landesversorgung tätige Funktionäre,
-insbesondere als Berater im Armeestab, in den Territorialzonen oder als
-nachrichtendienstliche Mitarbeiter im Bundesamt (Art. 18).
+Bereiche der wirtschaftlichen Landesversorgung
 
-Art. 5
+1 Die Bereiche der Landesversorgung beruhen auf dem Milizsystem. Sie gliedern
 
-Milizämter
-
-1 Die Milizämter der Landesversorgung gliedern sich in die Amtsleitung mit den di-
-
-rekt unterstellten Stabs-, Dienst- und Geschäftsstellen sowie in Abteilungen und
-Sektionen.
-2 Die Geschäftsstellen der Milizämter unterstehen fachlich den Amtschefs und administrativ dem Bundesamt.
+sich in die Bereichsleitung mit den ihr direkt unterstellten Stabs- und Dienststellen
+sowie in Abteilungen und Sektionen.
+2 Zur Erfüllung ihrer Aufgaben (Art. 10–15) werden ihnen vollamtliche Geschäftsstellen zur Verfügung gestellt. Diese sind im Bundesamt eingegliedert, unterstehen
+jedoch für die entsprechenden fachlichen Belange den betreffenden Bereichschefs.
 
 Art. 6
 
@@ -120,25 +117,32 @@ desversorgung fest; er koordiniert die Tätigkeit der Organe und kann ihnen Weis
 2 Er ist verantwortlich für die Verbindungen zwischen Landesversorgungsorganen
 
 und der Privatwirtschaft.
-3 Er leitet das Bundesamt nach Weisungen des Vorstehers des Departements.
+3
+4
 
 2
 
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+
 Organisationsverordnung
 
-Art. 9
-
 531.11
+
+3 Er leitet die gesamte Organisation der wirtschaftlichen Landesversorgung nach den
+
+Weisungen des Vorstehers des Departements.5
+Art. 9
 
 Bundesamt für wirtschaftliche Landesversorgung
 
 1 Das Bundesamt ist zuständig für:
 
-a.
-
-die Leitung der Rechtsetzungsarbeiten und den Vollzug von Vorschriften
-und Massnahmen für die gesamte wirtschaftliche Landesversorgung;
-
+a.6 die Leitung und Koordination der Rechtsetzungsarbeiten für die gesamte
+wirtschaftliche Landesversorgung und für den Vollzug von Vorschriften und
+Massnahme;
 b.
 
 den Erlass von Verfügungen, soweit dies vom Gesetz und den Ausführungsbestimmungen vorgesehen ist;
@@ -156,47 +160,90 @@ e.
 
 finanzielle und administrative Angelegenheiten der Landesversorgung;
 
-f.
+f.7
 
-Geschäfte, für die nicht ein Milizamt zuständig ist oder die mehrere Milizämter betreffen, insbesondere für Information und Ausbildung, Notvorratswerbung, Übermittlungs- und Nachrichtendienst, Planung und Forschung;
+die Leitung und Koordination von Geschäften, für die nicht ein Bereich zuständig ist oder die mehrere Bereiche betreffen, insbesondere für Kommunikation und Öffentlichkeitsarbeit, Ausbildung, Übermittlung und Nachrichtendienst, Planung und Forschung;
 
-g.
+g.8 die Koordination der Zusammenarbeit mit Stellen der Armee, des Zivilschutzes und anderer Organe der Sicherheitspolitik;
+h.9 die Leitung und Koordination internationaler Angelegenheiten, die mit der
+Landesversorgung in Zusammenhang stehen;
+i.10 die Aufsicht über die Vorbereitungen und den Vollzug von Massnahmen
+durch die Kantone in Zusammenarbeit mit den Bereichen.
+2 Das Bundesamt unterstützt die Tätigkeit der Bereiche insbesondere durch administrative Dienstleistungen und durch die Vermittlung von Informationen aus dem Gebiet der Sicherheitspolitik und der Verwaltung.11
 
-die Zusammenarbeit und Koordination mit Stellen der Armee, des Zivilschutzes oder anderer Gesamtverteidigungsorgane.
+5
+6
+7
+8
+9
+10
+11
 
-2 Das Bundesamt unterstützt die Tätigkeit der Milizämter insbesondere durch admi-
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
 
-nistrative Dienstleistungen und durch die Vermittlung von Nachrichten aus dem Gebiet der Gesamtverteidigung und der Verwaltung.
-Art. 10
+3
 
-Milizämter
+531.11
 
-1 Die Milizämter sind zuständig für:
+Wirtschaftliche Verteidigung
 
+Art. 1012
+
+Bereiche
+
+1 Die Bereiche sind im Rahmen ihrer sachlichen Zuständigkeit (Art. 11–15) verant-
+
+wortlich für:
 a.
 
 das Einbringen und Verwerten von Kenntnissen, Erfahrungen und Beziehungen der Wirtschaft für die Landesversorgung;
 
 b.
 
-die Vorbereitung und Durchführung der Vorschriften und Massnahmen in
-ihrem Aufgabenbereich;
+das Vermitteln von Fachwissen;
 
 c.
 
-das Vermitteln von Fachwissen.
+die periodische Lagebeurteilung;
 
-2 Sie wirken mit an Übungen der Landesversorgung, der Gesamtverteidigung, der
+d.
 
-Armee und des Zivilschutzes sowie an andern Ausbildungsveranstaltungen.
-3 Die
+die Vorbereitung und den Vollzug von Vorschriften und Massnahmen nach
+den Artikeln 23–26, 28 und 29 LVG.
 
-Amtschefs bestimmen den Geschäftsbereich ihrer Stabs-, Dienst- und Geschäftsstellen sowie ihrer Abteilungen und Sektionen. Sie erlassen eine Geschäftsordnung und legen sie dem Delegierten zur Genehmigung vor.
+2 Sie wirken mit:
+
+a.
+
+in internationalen Gremien, die sich mit Fragen der Versorgung befassen;
+
+b.
+
+an Übungen und Ausbildungsveranstaltungen, die mit der Landesversorgung
+in Zusammenhang stehen.
+
+3 Die Chefs der Bereiche bestimmen die Zuständigkeiten ihrer Stabs- und Dienststel-
+
+len, ihrer Abteilungen und Sektionen sowie der Geschäftsstellen. Sie erlassen eine
+Geschäftsordnung. Diese bedarf der Genehmigung des Delegierten.
+Bereich Ernährung13
+
 Art. 11
 
-Ernährungsamt
-
-Das Ernährungsamt ist zuständig für:
+Der Bereich Ernährung ist zuständig für:14
 a.
 
 die Sicherstellung der Versorgung des Landes mit Lebens- und Futtermitteln;
@@ -205,35 +252,63 @@ b.
 
 die Planung und Sicherstellung der landwirtschaftlichen Produktion.
 
-3
+Art. 1215
 
-531.11
+Bereich Industrie
 
-Wirtschaftliche Verteidigung
+Der Bereich Industrie ist zuständig für die Sicherstellung der Versorgung des Landes
+mit:
 
-Art. 12
+12
+13
+14
+15
 
-Industrieamt
+4
 
-Das Industrieamt ist zuständig für die Sicherstellung der Versorgung des Landes mit:
 a.
 
-industriellen Rohstoffen sowie Halb- und Fertigfabrikaten für die Industrie;
+industriellen Rohstoffen sowie Halb- und Fertigfabrikaten;
 
 b.
 
-Energie.
+Energie;
 
-Art. 13
+c.
 
-Transportamt
+Trinkwasser.
 
-Das Transportamt ist zuständig für die Sicherstellung des Land-, Wasser- und Lufttransports im In- und Ausland.
-Art. 143
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
 
-Informations- und Kommunikationsinfrastrukturamt
+Organisationsverordnung
 
-Das Informations- und Kommunikationsinfrastrukturamt ist zuständig für:
+Art. 1316
+
+531.11
+
+Bereich Transporte
+
+Der Bereich Transporte ist zuständig für:
+a.
+
+die Sicherstellung von Land-, Wasser- und Lufttransporten im In- und Ausland;
+
+b.
+
+das Kriegstransportversicherungswesen.
+
+Art. 1417
+
+Bereich ICT-Infrastruktur18
+
+Der Bereich ICT-Infrastruktur ist zuständig für:19
 a.
 
 die Sicherstellung der für die Versorgung des Landes notwendigen Informationsinfrastruktur (Datenproduktion, -übertragung, -sicherheit und -verfügbarkeit);
@@ -242,52 +317,60 @@ b.
 
 die Sicherstellung von Fernmeldeverbindungen insbesondere mit dem Ausland.
 
-Art. 15
+Art. 1520
 
-Arbeitsamt
+Bereich Arbeit
 
-Das Arbeitsamt ist zuständig für die Bereitstellung der für die wirtschaftliche Landesversorgung notwendigen Arbeitskräfte.
-Art. 16
+Der Bereich Arbeit ist zuständig für die Bereitstellung der für die Versorgung des
+Landes notwendigen Arbeitskräfte.
+Art. 1621
 
 Bestehende Bundesstellen
 
 1 Mit Aufgaben der wirtschaftlichen Landesversorgung können insbesondere betraut
 
-werden: das Schweizerische Seeschiffahrtsamt, das Bundesamt für Umwelt- Wald
-und Landschaft4, das Bundesamt für Sozialversicherung, die Eidgenössische
-Alkoholverwaltung, das Bundesamt für Verkehr, das Bundesamt für Zivilluftfahrt,
-das Bundesamt für Energie5, das Staatssekretariat für Wirtschaft (seco)6 und das
-Bundesamt für Landwirtschaft (BLW).
-2 Soweit
+werden: Das Staatssekretariat für Wirtschaft, das Bundesamt für Landwirtschaft, das
+Bundesamt für Sozialversicherung, die eidgenössische Zollverwaltung, das Bundesamt für Umwelt, Wald und Landschaft, das Bundesamt für Verkehr, das Bundesamt
+für Zivilluftfahrt, das Bundesamt für Kommunikation, das Schweizerische Seeschifffahrtsamt, das Bundesamt für Energie, das Bundesamt für Privatversicherungen, das
+Informatikstrategieorgan Bund, die Preisüberwachung.
+2 Soweit sie Aufgaben der wirtschaftlichen Landesversorgung wahrnehmen, sind die-
 
-sie Aufgaben der wirtschaftlichen Landesversorgung wahrnehmen, sind
-diese Bundesstellen den Milizämtern gleichgestellt.
-Art. 17
+se Bundesstellen den Bereichen gleichgestellt.
 
-Kantone
+16
+17
+18
+19
+20
+21
 
-1 Die Kantone sorgen in ihrem Zuständigkeitsbereich dafür, dass die Massnahmen
-
-der wirtschaftlichen Landesversorgung durchgeführt werden.
-
-3
-4
-5
-6
-
-4
-
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 2041).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Ausdruck gemäss Art. 21 Ziff. 5 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
 
-Organisationsverordnung
+5
 
 531.11
 
+Art. 17
+
+Wirtschaftliche Verteidigung
+
+Kantone
+
+1 Die Kantone treffen die für den Vollzug der ihnen vom Bund übertragenen Aufga-
+
+ben nach den Artikeln 23, 24 und 28 LVG notwendigen Vorbereitungen bereits im
+Rahmen der ständigen Bereitschaft. Das Departement erteilt den zuständigen kantonalen Regierungsstellen dafür entsprechende Weisungen.22
 2 Sie erlassen die Vorschriften für den Vollzug der ihnen übertragenen Aufgaben
 
 und bestellen die erforderlichen Organe.
@@ -302,13 +385,11 @@ gung in Zusammenarbeit mit dem Bundesamt aus.
 werden dabei keine Bundesbeiträge ausgerichtet.
 Art. 18
 
-Berater in Armeestab und Territorialzonen
+Vertreter der wirtschaftlichen Landesversorgung in Stäben
+der Armee23
 
-1 Die Berater im Armeestab und in den Stäben der Territorialzonen beraten diese
-
-Stäbe in allen Belangen der wirtschaftlichen Landesversorgung und sorgen für die
-Weitergabe der Nachrichten zwischen ihrer Einsatzstelle und den verantwortlichen
-Landesversorgungsorganen.
+1 Die Vertreter der wirtschaftlichen Landesversorgung in Stäben der Armee stellen
+den Nachrichtenaustausch zwischen ihrer Einsatzstelle und den zuständigen Landesversorgungsorganen sicher.24
 2 Der Delegierte erlässt die nötigen Weisungen.
 
 3. Abschnitt: Funktionäre des Bundes
@@ -316,65 +397,69 @@ Art. 19
 
 Stellung
 
-1 Für vollamtlich oder nebenamtlich für die wirtschaftliche Landesversorgung tätige
+1 Für voll- oder nebenamtlich tätige Funktionäre der wirtschaftlichen Landesversor-
 
-Funktionäre, die Beamte oder Angestellte des Bundes sind, gelten das Bundesgesetz
-vom 30. Juni 19277 über das Dienstverhältnis der Bundesbeamten und die nachgeordneten Erlasse.
-2 Für Funktionäre, die nicht Beamte oder Angestellte des Bundes sind, gelten die
+gung, die Arbeitnehmer des Bundes sind, gelten die Vorschriften des Bundespersonalgesetzes vom 24. März 200025 (BPG) und der entsprechenden Vollzugserlasse.26
+2 Für Funktionäre, die nicht Arbeitnehmer des Bundes sind, gelten die Vorschriften
+von Artikel 19 Absätze 2 und 3, 20, 21 Absatz 1 und 22–24 BPG sowie der entsprechenden Vollzugserlasse sinngemäss. Diese Funktionäre unterstehen auch den Be-
 
-Abschnitte III und IV des ersten Teils des Bundesgesetzes vom 30. Juni 1927 über
-das Dienstverhältnis der Bundesbeamten sinngemäss. Diese Funktionäre unterstehen
-auch den Bestimmungen des Verantwortlichkeitsgesetzes8 und gelten als Beamte im
-Sinne von Artikel 110 des Strafgesetzbuches9.
-3 Das Departement regelt nach Anhören des Eidgenössischen Finanzdepartements
+22
+23
+24
+25
+26
 
-Einzelheiten des besonderen Dienstverhältnisses von Funktionären, die nicht im
-Bundesdienst stehen.
-Art. 20
+6
 
-Ernennung der nebenamtlichen Funktionäre
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+SR 172.220.1
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
 
-1 Der Vorsteher des Departementes ernennt die Chefs der Milizämter.10
-1bis Der Delegierte ernennt:
-
-7
-8
-9
-10
-
-SR 172.221.10
-SR 170.32
-SR 311.0
-Fassung gemäss Ziff. I 51 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-
-5
+Organisationsverordnung
 
 531.11
 
-Wirtschaftliche Verteidigung
+stimmungen des Verantwortlichkeitsgesetzes vom 14. März 195827 und gelten als
+Beamte im Sinne von Artikel 110 des Strafgesetzbuches28.29
+3 Das Departement regelt nach Anhören des Eidgenössischen Finanzdepartements
+Einzelheiten des besonderen Dienstverhältnisses von Funktionären, die nicht im
+Bundesdienst stehen.
+
+Art. 2030
+
+Ernennung der nebenamtlichen Funktionäre
+
+1 Der Vorsteher des Departementes ernennt die Chefs der Bereiche.
+2 Der Delegierte ernennt:
 
 a.
 
-die Stellvertreter der Chefs der Milizämter;
+die Stellvertreter der Chefs der Bereiche;
 
 b.
 
-die Chefs der Abteilungen, Sektionen und deren Stellvertreter sowie die in
-Artikel 4 Buchstabe d bezeichneten Milizfunktionäre.11
+die Chefs der Abteilungen und Sektionen sowie ihre Stellvertreter;
 
-2 Die Chefs der Milizämter ernennen:
+c.
+
+die Vertreter der wirtschaftlichen Landesversorgung in Stäben der Armee.
+
+3 Die Chefs der Bereiche ernennen:
 
 a.
 
-die Angehörigen der Milizämter und die Gruppenchefs der Sektionen und
-deren Stellvertreter;
+die Gruppenchefs und deren Stellvertreter;
 
 b.
 
-die Angehörigen der Abteilungen und Sektionen; sie können diese Befugnis
-auf den Abteilungs- bzw. Sektionschef übertragen.
+die übrigen Angehörigen der Abteilungen, Sektionen und Gruppen. Die
+Chefs der Bereiche können diese Befugnisse auf die Abteilungs- und Sektionschefs übertragen.
 
 Art. 21
 
@@ -383,38 +468,52 @@ Einsatz und Entschädigung
 1 Das Departement regelt den Einsatz der nebenamtlich tätigen Funktionäre für Vor-
 
 bereitungs- und Ausbildungsveranstaltungen sowie für die Durchführung von Massnahmen der Landesversorgung.
-2 Die
+2 Die Entschädigung von Funktionären, die nicht Arbeitnehmer des Bundes sind,
 
-Entschädigung von Funktionären, die weder Beamte noch Angestellte des
-Bundes sind, richtet sich nach der Verordnung vom 1. Oktober 197312 über die Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte.
+richtet sich nach der Kommissionenverordnung vom 3. Juni 199631.32
+3 Werden Funktionäre, die nicht Arbeitnehmer des Bundes sind, für eine längere
 
-3 Werden Funktionäre, die weder Beamte noch Angestellte des Bundes sind, für eine
+Dauer eingesetzt, so kann das Departement die Arbeitgeber für den Ausfall am angestammten Arbeitsplatz angemessen entschädigen oder diese Funktionäre mit ihrem
+Einverständnis vorübergehend in den Bundesdienst aufnehmen.33
 
-längere Dauer eingesetzt, so kann das Departement die Arbeitgeber für den Ausfall
-am angestammten Arbeitsplatz angemessen entschädigen oder diese Funktionäre als
-Angestellte vorübergehend und in ihrem Einverständnis in den Bundesdienst aufnehmen.
+27
+28
+29
+30
+31
+32
+33
+
+SR 170.32
+SR 311.0
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+SR 172.31
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1443).
+
+7
+
+531.11
+
+Wirtschaftliche Verteidigung
 
 4. Abschnitt: Schlussbestimmungen
 Art. 22
 1 Das Eidgenössische Volkswirtschaftsdepartement ist mit dem Vollzug beauftragt.
-
-Verordnung vom 14. April 195013 über Organisation und Aufgaben der
-Kriegswirtschaft wird aufgehoben.
-
 2 Die
+
+Verordnung vom 14. April 195034 über Organisation und Aufgaben der
+Kriegswirtschaft wird aufgehoben.
 
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
-11
+34
 
-12
-13
+8
 
-6
-
-Eingefügt durch Ziff. I 51 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1995 5141 Art. 21 Bst. b]. Siehe
-heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
 In der AS nicht veröffentlicht.
