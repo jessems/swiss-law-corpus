@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 lang: "de"
-version: "2000-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20000315-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Wohnbau- und Eigentumsförderungsgesetz
 843
 
 (WEG)1
-vom 4. Oktober 1974 (Stand am 14. März 2000)
+vom 4. Oktober 1974 (Stand am 2. August 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34sexies der Bundesverfassung2,3
@@ -43,27 +43,25 @@ Begriffe
 1 Wohnungen sind Räume, die für die dauernde Unterkunft von Personen geeignet
 
 und bestimmt sind.
-2 Eigentumswohnungen
+2 Eigentumswohnungen und Eigenheime gelten als Wohnungen im Sinne dieses Ge-
 
-und Eigenheime gelten als Wohnungen im Sinne dieses
-
-Gesetzes.
+setzes.
 3 Zweit- und Ferienwohnungen fallen nicht unter das Gesetz.
-4 Auf Heime findet das Gesetz nur Anwendung, soweit es die Erschliessung und
+4 Auf Heime findet das Gesetz nur Anwendung, soweit es die Erschliessung und Si-
 
-Sicherung von Land für den Wohnungsbau sowie die Wohnungsmarktforschung,
+cherung von Land für den Wohnungsbau sowie die Wohnungsmarktforschung,
 Bauforschung und Baurationalisierung betrifft.
 
 AS 1975 498
 1
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000
-618 619; BBl 1999 3330).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000
+(AS 2000 618 619; BBl 1999 3330).
 2
-[AS 1972 1481]. Dieser Bestimmung entspricht Artikel 108 der BV vom 18. April 1999
-(AS 1999 2556).
+[AS 1972 1481]. Der genannten Bestimmung entspricht heute Art. 108 der BV vom
+18. April 1999 (SR 101).
 3
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000
-618 619; BBl 1999 3330).
+Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000
+(AS 2000 618 619; BBl 1999 3330).
 4
 BBl 1973 II 679
 
@@ -73,8 +71,7 @@ BBl 1973 II 679
 
 Wohnverhältnisse
 
-1. Teil:
-Förderung des Wohnungsbaus im allgemeinen
+1. Teil: Förderung des Wohnungsbaus im allgemeinen
 1. Titel: Erschliessung und Sicherung von Land für den Wohnungsbau
 Art. 3
 
@@ -117,6 +114,7 @@ Erschliessungsbeiträge
 
 heben von den Grundeigentümern angemessene Beiträge an die Kosten der Groberschliessung; die Beiträge werden kurz nach Fertigstellung der Anlagen fällig.
 2 Die Kosten der Feinerschliessung sind ganz oder zum überwiegenden Teil den
+
 Grundeigentümern zu überbinden.
 
 5
@@ -124,8 +122,8 @@ Grundeigentümern zu überbinden.
 2
 
 Fassung des zweiten Satzes gemäss Anhang Ziff. 22 des BG vom 5. Okt. 1990 über
-Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR
-616.1).
+Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991
+(SR 616.1).
 
 Wohnbau- und Eigentumsförderungsgesetz
 
@@ -142,7 +140,8 @@ Art. 7
 Grundsatz
 
 Ist die Erschliessung und die Überbauung eines Gebiets für den Wohnungsbau oder
-die Erneuerung von Wohnquartieren wegen ungünstiger Grundstückgrössen und grenzen erschwert, so ist durch Umgestaltung der Grundstücke nach Form, Grösse
+die Erneuerung von Wohnquartieren wegen ungünstiger Grundstückgrössen und
+-grenzen erschwert, so ist durch Umgestaltung der Grundstücke nach Form, Grösse
 und Gruppierung oder durch Grenzregulierung eine rationelle Überbauung zu ermöglichen.
 Art. 8
 
@@ -178,6 +177,7 @@ können die interessierten Eigentümer die Mitwirkung der Eigentümer der anstos
 2 Im Rahmen einer solchen Grenzregulierung kann der Abtausch von Land im unbedingt nötigen Umfang und die Abtretung von höchstens drei Aren Land verlangt
 werden, sofern dadurch die Überbaubarkeit wesentlich verbessert wird und der Abtausch oder die Abtretung für den betroffenen Eigentümer nicht unzumutbar erscheint.
 3 Die Kantone können die Durchführung von Grenzregulierungen von Amtes wegen
+
 anordnen. Sie können die gleiche Befugnis den Gemeinden übertragen.
 
 3
@@ -196,6 +196,7 @@ Bundesrechtes die materiellen Grundsätze für die Umlegung von Bauland und die
 Grenzregulierung. Es stellt die Durchführung der Bauverpflichtung sicher und regelt
 den Rechtsschutz.
 2 Für Baulandumlegungen und Grenzregulierungen nach den Artikeln 8–10 dürfen
+
 keine Handänderungssteuern oder ähnliche Abgaben erhoben werden.
 
 2. Kapitel: Erschliessungshilfe
@@ -242,7 +243,9 @@ Bedingungen und Auflagen im Einzelfall
 
 stellung des Zwecks der Bundeshilfe festlegen, wie zweckmässige Grundstückgestaltung sowie Gewährleistung der Feinerschliessung und der Überbauung innerhalb
 angemessener Frist.
-2 Erschliessungsanlagen, die mit der rechtskräftigen Orts- und Regionalplanung
+2 Erschliessungsanlagen,
+
+die mit der rechtskräftigen Orts- und Regionalplanung
 übereinstimmen, gelten als zweckmässig im Sinne von Absatz 1.
 
 4. Abschnitt: Darlehen
@@ -264,6 +267,7 @@ Tilgung und Verzinsung
 
 ren seit der Auszahlung zurückbezahlt werden.
 2 Die Darlehen können zu günstigeren als den marktüblichen Zinssätzen gewährt,
+
 und es kann in den ersten Jahren auf die Tilgung verzichtet werden.
 3 Der Bundesrat regelt die Einzelheiten.
 
@@ -306,7 +310,6 @@ sind nicht anwendbar.
 4 Der
 
 Bundesrat setzt die allgemeinen Voraussetzungen der Hilfe fest und umschreibt die Auflagen und Bedingungen, die an die Hilfe geknüpft werden können.
-
 Art. 23
 
 Baurecht
@@ -314,8 +317,7 @@ Baurecht
 Die Hilfe des Bundes für den vorsorglichen Landerwerb kann auch für die Bevorschussung von Baurechtszinsen gewährt werden, sofern
 –
 
-das Baurecht von einer öffentlich-rechtlichen Körperschaft oder einer
-gemeinnützigen Institution erteilt wird,
+das Baurecht von einer öffentlich-rechtlichen Körperschaft oder einer gemeinnützigen Institution erteilt wird,
 
 –
 
@@ -335,7 +337,9 @@ Sicherungsmassnahmen
 
 der Dauer der Darlehenshingabe oder -verbürgung sowie zehn Jahre über diese
 Dauer hinaus ein Vorkaufsrecht zu.
-2 Es steht ihm an solchen Grundstücken überdies ein Kaufsrecht zu, sofern die
+2 Es
+
+steht ihm an solchen Grundstücken überdies ein Kaufsrecht zu, sofern die
 Grundstücke ihrem Zweck entfremdet oder nicht binnen 10 Jahren nach ihrem Erwerb erschlossen oder überbaut werden und weiterhin ein Bedarf an Wohnungen
 vorhanden ist. Erfolgt die Zweckentfremdung im öffentlichen Interesse oder besteht
 kein Bedarf mehr an Wohnungen, so kann der Bund statt das Kaufsrecht auszuüben,
@@ -366,11 +370,13 @@ Mehrwert des Eigenkapitals erhöhten Selbstkosten; der Bundesrat ordnet die Bere
 beschränkungen anzumerken. Sie können den Kantonen, Gemeinden sowie Organisationen und Trägern des gemeinnützigen Wohnungsbaus abgetreten werden. Die
 zuständige Bundesstelle kann unter den in den Ausführungsvorschriften zu umschreibenden Voraussetzungen auf das Kaufsrecht verzichten.
 5 Diese Bestimmungen gelten sinngemäss für das Baurecht.
-6 Die grundpfändliche Belastung der mit Bundeshilfe erworbenen Grundstücke bedarf der Zustimmung des Bundes.
+6 Die grundpfändliche Belastung der mit Bundeshilfe erworbenen Grundstücke be-
+
+darf der Zustimmung des Bundes.
 7 Die weiteren Einzelheiten ordnet der Bundesrat.
 
-2. Titel:
-Wohnungsmarktforschung, Bauforschung und Baurationalisierung
+2. Titel: Wohnungsmarktforschung, Bauforschung und
+Baurationalisierung
 1. Kapitel: Wohnungsmarktforschung
 Art. 25
 
@@ -414,6 +420,7 @@ Art. 28
 Entwicklungsarbeiten auf dem Gebiet des Bauwesens fördern.10 Er stimmt die Forschungs- und Entwicklungsarbeiten aufeinander ab und sorgt für die Verbreitung
 ihm zugänglicher Forschungsergebnisse.
 2 Der Bund kann die Normierung und Standardisierung von Bauteilen und Bauten
+
 fördern.11
 3 Der Bund kann die Anwendung rationeller Bauarten und Arbeitsmethoden fördern.
 
@@ -432,14 +439,14 @@ Art. 30
 
 Ausmass der Beteiligung
 
-Der Bund beteiligt sich in der Regel bis zu 40 Prozent an den Kosten von
-Forschungs- und Entwicklungsarbeiten, soweit er nicht direkte Aufträge erteilt.
+Der Bund beteiligt sich in der Regel bis zu 40 Prozent an den Kosten von Forschungs- und Entwicklungsarbeiten, soweit er nicht direkte Aufträge erteilt.
 Art. 31
 
 Richtlinien über die Baurationalisierung
 
 1 Der Bundesrat erlässt Richtlinien über die Baurationalisierung.
 2 Er trägt dabei dem jeweiligen Stand der Forschung und Technik, den regionalen
+
 Besonderheiten, der Erhaltung des Orts- und Landschaftsbildes sowie der Lebensweise der Bevölkerung Rechnung.
 
 10
@@ -486,12 +493,13 @@ der Marktverhältnisse.
 
 zuleiten sind.
 
-2. Teil:
-Besondere Massnahmen zur Verbilligung der Mietzinse
+2. Teil: Besondere Massnahmen zur Verbilligung der Mietzinse
 (Gemeinnütziger Wohnungsbau)
 1. Titel: Grundsatz
 Art. 35
-1 Der Bund unterstützt durch gezielte Massnahmen nach den folgenden Bestimmungen den Bau von Wohnungen zu besonders günstigen Mietzinsen.
+1 Der Bund unterstützt durch gezielte Massnahmen nach den folgenden Bestimmun-
+
+gen den Bau von Wohnungen zu besonders günstigen Mietzinsen.
 2 Diese Massnahmen erstrecken sich auf
 
 a.
@@ -503,6 +511,7 @@ b.
 
 die Zusatzverbilligung zur Senkung des kostendeckenden Anfangsmietzinses
 um insgesamt 30 Prozent für Wohnungen für Bevölkerungskreise mit beschränkten Einkommen;
+
 9
 
 843
@@ -530,27 +539,29 @@ Art. 37
 
 Vorschüsse
 
-1 Zur Deckung des Unterschieds zwischen den Eigentümerlasten und dem grund-
+1 Zur Deckung des Unterschieds zwischen den Eigentümerlasten und dem grundver-
 
-verbilligten Mietzins leistet der Bund rückzahlbare, verzinsliche und grundpfändlich
-sicherzustellende Vorschüsse.
+billigten Mietzins leistet der Bund rückzahlbare, verzinsliche und grundpfändlich sicherzustellende Vorschüsse.
 2 Als Eigentümerlasten gelten die Zinsen des investierten Fremd- und Eigenkapitals,
+
 die Unterhalts- und Verwaltungskosten und Leistungen, die die Tilgung der Hypothekarschulden auf 60 Prozent der Anlagekosten in 25 Jahren ermöglichen.
 3 Der grundverbilligte Mietzins ist derjenige, der unter Einberechnung einer Jährli-
 
 chen Mietzinserhöhung während 25 Jahren die Eigentümerlasten nach Absatz 2
 deckt. Die in Absatz 2 nicht erwähnten Eigentümerlasten gelten als Nebenkosten.
-4 Die Vorschüsse sind höchstens zum üblichen Satz der zweiten Hypothek zu verzinsen. Bei nicht termingerechter Rückzahlung der Vorschüsse oder Bezahlung der
-Zinsen wird zusätzlich ein marktüblicher Verzugszins berechnet.12
+4 Die Vorschüsse sind höchstens zum üblichen Satz der zweiten Hypothek zu ver-
 
+zinsen. Bei nicht termingerechter Rückzahlung der Vorschüsse oder Bezahlung der
+Zinsen wird zusätzlich ein marktüblicher Verzugszins berechnet.12
 Art. 38
 
 Unterhalts- und Verwaltungskosten: Nebenkosten
 
 1 Die Unterhalts- und Verwaltungskosten sind der Kostenentwicklung anzupassen.
 2 Die Nebenkosten können dem Mieter gesondert nach Aufwand verrechnet werden.
-Es betrifft dies insbesondere Heizung und Warmwasser, Stromverbrauch, Hauswartkosten und Gartenunterhalt sowie öffentliche Abgaben, wie Objektsteuern,
-Strassenbeleuchtungsprämien, Gebäudeversicherungsprämien, Kehrichtabfuhrgebühren. Wasserzins und Abwasserreinigungsgebühren.
+
+Es betrifft dies insbesondere Heizung und Warmwasser, Stromverbrauch, Hauswartkosten und Gartenunterhalt sowie öffentliche Abgaben, wie Objektsteuern, Strassenbeleuchtungsprämien, Gebäudeversicherungsprämien, Kehrichtabfuhrgebühren.
+Wasserzins und Abwasserreinigungsgebühren.
 3 Der Bundesrat ordnet die Einzelheiten.
 
 12
@@ -578,8 +589,7 @@ Mietzinsausfälle, Änderungen des Mietzinsplanes
 
 plan zuungunsten des Eigentümers geändert, so kann ihm der Bund zur Erfüllung
 der Verpflichtungen aus dem Finanzierungs- und Tilgungsplan zusätzliche Vorschüsse oder, wenn es die Umstände rechtfertigen, nicht rückzahlbare Zuschüsse
-gewähren. Nötigenfalls können die Rückzahlungen von Vorschüssen gestundet
-werden.
+gewähren. Nötigenfalls können die Rückzahlungen von Vorschüssen gestundet werden.
 2 Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse kann der Bund
 
 erlassen. Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können oder bei der Zwangsverwertung von Liegenschaften. 13
@@ -591,8 +601,7 @@ Sicherung des Aufschubs der Eigenkapitalverzinsung
 
 Hauseigentümern, die zur weiteren Verbilligung der Mietzinse die Verzinsung des
 Eigenkapitals aufgeschoben haben und aus wichtigen Gründen gezwungen sind, die
-Liegenschaft oder die Wohnung zu verkaufen, gewährleistet der Bund einen Verkaufspreis, der jenem Preis entspricht, zu dem der Bund bei Ausübung des Kaufsund Vorkaufsrechts gemäss Artikel 50 Absatz 2 die Liegenschaft oder Wohnung
-erwerben könnte. Der Betrag des anrechenbaren Eigenkapitals erhöht sich um den
+Liegenschaft oder die Wohnung zu verkaufen, gewährleistet der Bund einen Verkaufspreis, der jenem Preis entspricht, zu dem der Bund bei Ausübung des Kaufsund Vorkaufsrechts gemäss Artikel 50 Absatz 2 die Liegenschaft oder Wohnung erwerben könnte. Der Betrag des anrechenbaren Eigenkapitals erhöht sich um den
 Betrag der aufgeschobenen Eigenkapitalzinsen.
 
 3. Titel: Zusatzverbilligung
@@ -610,8 +619,8 @@ Personen vermietet werden, deren Einkommen die vom Bundesrat festzusetzenden
 Grenzen nicht übersteigen.
 13
 
-Satz eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS
-2000 618 619; BBl 1999 3330).
+Satz eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000
+(AS 2000 618 619; BBl 1999 3330).
 
 11
 
@@ -652,8 +661,12 @@ ten oder erneuerten Wohnungen dürfen bis zur vollständigen Tilgung der Bundesv
 Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) nur für Wohnzwecke verwendet werden.
 2 Zur Sicherung des Zweckentfremdungsverbots steht dem Bund bis zur vollständigen Tilgung der Bundesvorschüsse und Zinsbetreffnisse, mindestens aber während
 25 Jahren bzw. bis zum Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) ein gesetzliches Kaufs- und Vorkaufsrecht in der Höhe der Selbstkosten zu.
-3 Das Zweckentfremdungsverbot sowie das damit verbundene Kaufs- und Vorkaufsrecht sind für die Dauer ihrer Geltung als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
-4 Vorkaufs- und Kaufsrecht können den Kantonen, Gemeinden sowie Organisationen und Trägern des gemeinnützigen Wohnungsbaus abgetreten werden. Die zu-
+3 Das Zweckentfremdungsverbot sowie das damit verbundene Kaufs- und Vorkaufs-
+
+recht sind für die Dauer ihrer Geltung als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+4 Vorkaufs- und Kaufsrecht können den Kantonen, Gemeinden sowie Organisatio-
+
+nen und Trägern des gemeinnützigen Wohnungsbaus abgetreten werden. Die zustän-
 
 12
 
@@ -661,11 +674,10 @@ Wohnbau- und Eigentumsförderungsgesetz
 
 843
 
-ständige Bundesstelle kann unter den in den Ausführungsvorschriften zu umschreibenden Voraussetzungen auf das Kaufsrecht verzichten.
+dige Bundesstelle kann unter den in den Ausführungsvorschriften zu umschreibenden Voraussetzungen auf das Kaufsrecht verzichten.
 5 Die weiteren Einzelheiten ordnet der Bundesrat.
 
-3. Teil:
-Förderung des Erwerbs von Wohnungs- und Hauseigentum
+3. Teil: Förderung des Erwerbs von Wohnungs- und Hauseigentum
 Art. 47
 
 Grundsatz
@@ -673,10 +685,12 @@ Grundsatz
 1 Der Bund kann den Erwerb von Wohnungs- und Hauseigentum für den eigenen
 
 Bedarf natürlicher Personen fördern, die mangels ausreichendem eigenem Vermögen oder ungenügendem Erwerbseinkommen nicht in der Lage sind, das hierfür nötige Eigenkapital zur Verfügung zu stellen.14
-2 Die Förderung gilt auch für sonstige dingliche oder persönliche Rechte, die eigentumsähnliche Ansprüche begründen, sowie für gemeinschaftlich begründetes Eigentum.
-3 Die Förderung hat zur Voraussetzung, dass der Eigentümer die Verzinsung und
-Tilgung von Nachgangshypotheken angemessen sicherstellt.
+2 Die Förderung gilt auch für sonstige dingliche oder persönliche Rechte, die eigen-
 
+tumsähnliche Ansprüche begründen, sowie für gemeinschaftlich begründetes Eigentum.
+3 Die Förderung hat zur Voraussetzung, dass der Eigentümer die Verzinsung und
+
+Tilgung von Nachgangshypotheken angemessen sicherstellt.
 Art. 48
 
 Art der Hilfe
@@ -684,9 +698,9 @@ Art der Hilfe
 1 Der Bund vermittelt, verbürgt oder gewährt im Rahmen von Artikel 47 Darlehen
 
 und Vorschüsse in sinngemässer Anwendung der Artikel 35–39, 43, 44 und 46 dieses Gesetzes.
-2 Ferner kann der Bund in sinngemässer Anwendung des Artikels 42 nicht rück-
+2 Ferner kann der Bund in sinngemässer Anwendung des Artikels 42 nicht rückzahl-
 
-zahlbare Zuschüsse gewähren.
+bare Zuschüsse gewähren.
 Art. 49
 
 Umwandlung von Wohnungen
@@ -696,9 +710,18 @@ Umwandlung von Wohnungen
 ständig zurückbezahlt sind, können in Eigentumswohnungen umgewandelt werden,
 deren Erwerb durch den Bund im Sinne der Artikel 47 und 48 gefördert wird.
 2 Die zuständige Bundesbehörde kann beim Vorliegen wichtiger Gründe bewilligen,
+
 dass Eigentumswohnungen, bei denen Vorschüsse für die Grundverbilligung noch
-nicht vollständig zurückbezahlt sind, in Mietwohnungen umgewandelt werden, deren Mietzinse durch die Grundverbilligung im Sinne von Artikel 35 Absatz 2
-Buchstabe a gesenkt werden.
+nicht vollständig zurückbezahlt sind, in Mietwohnungen umgewandelt werden, deren Mietzinse durch die Grundverbilligung im Sinne von Artikel 35 Absatz 2 Buchstabe a gesenkt werden.
+Art. 50
+
+Sicherstellung
+
+1 Mit
+
+Bundeshilfe erworbenes Wohnungs- und Hauseigentum darf während der
+Dauer der Hilfe, mindestens aber während 25 Jahren, ohne Zustimmung des Bundes
+weder seinem Zweck entfremdet noch mit Gewinn veräussert werden.
 
 14
 
@@ -709,28 +732,22 @@ Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kra
 
 843
 
-Art. 50
-
 Wohnverhältnisse
 
-Sicherstellung
-
-1 Mit
-
-Bundeshilfe erworbenes Wohnungs- und Hauseigentum darf während der
-Dauer der Hilfe, mindestens aber während 25 Jahren, ohne Zustimmung des Bundes
-weder seinem Zweck entfremdet noch mit Gewinn veräussert werden.
 2 Zur Sicherung des Zweckentfremdungs- und des Veräusserungsverbotes steht dem
-Bund während der Dauer ihrer Geltung ein Kaufs- und Vorkaufsrecht zu den Selbstkosten zu, erhöht um den Mehrwert des Eigenkapitals; der Bundesrat ordnet die
-Berechnung des Mehrwertes. Das Kaufs- und das Vorkaufsrecht können den Kantonen, Gemeinden sowie Organisationen und Trägern des gemeinnützigen Wohnungsbaus abgetreten werden.
-3 Das Zweckentfremdungs- und das Veräusserungsverbot sowie das mit ihnen verknüpfte Kaufs- und Vorkaufsrecht sind für die Dauer ihrer Geltung als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+Bund während der Dauer ihrer Geltung ein Kaufs- und Vorkaufsrecht zu den Selbstkosten zu, erhöht um den Mehrwert des Eigenkapitals; der Bundesrat ordnet die Berechnung des Mehrwertes. Das Kaufs- und das Vorkaufsrecht können den Kantonen,
+Gemeinden sowie Organisationen und Trägern des gemeinnützigen Wohnungsbaus
+abgetreten werden.
+3 Das Zweckentfremdungs- und das Veräusserungsverbot sowie das mit ihnen ver-
+
+knüpfte Kaufs- und Vorkaufsrecht sind für die Dauer ihrer Geltung als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
 4 Die weiteren Einzelheiten ordnet der Bundesrat. Er umschreibt insbesondere die
 
 Voraussetzungen, unter denen die Zustimmung zur freihändigen Veräusserung zu
 erteilen ist.
 
-4. Teil:
-Förderung von Trägern und Organisationen des gemeinnützigen Wohnungsbaus
+4. Teil: Förderung von Trägern und Organisationen des
+gemeinnützigen Wohnungsbaus
 Art. 51
 
 Allgemeines
@@ -748,14 +765,7 @@ Voraussetzungen und Sicherstellung
 Die Förderung setzt voraus, dass die Träger und Organisationen die vom Bundesrat
 zu ordnenden Mindestanforderungen hinsichtlich Zweckbestimmung, Zwecksicherung, Geschäftsführung und Statuten erfüllen.
 
-14
-
-Wohnbau- und Eigentumsförderungsgesetz
-
-843
-
-5. Teil:
-Verschiedene Bestimmungen
+5. Teil: Verschiedene Bestimmungen
 Art. 53
 
 Beschaffung der Mittel
@@ -766,10 +776,25 @@ den Mittel mit mehrjährigen Verpflichtungskosten15.16
 2 Soweit zu Lasten der Kapitalrechnung Mittel bereitgestellt werden, setzt der Bun-
 
 desrat verbindliche Grenzen fest.
+
+15
+16
+
+14
+
+Sollte «Verpflichtungskrediten» heissen (siehe die französische und italienische Fassung
+dieses Abs.).
+Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
+1. April 1991 (SR 616.1).
+
+Wohnbau- und Eigentumsförderungsgesetz
+
+843
+
 3 Die Bundesversammlung kann mit einfachem Bundesbeschluss vorsehen, dass Lei-
 
 stungen des Bundes nach Artikel 37 unmittelbar der Bestandesrechnung belastet
-werden. 17
+werden.17
 4 Für die Ausrichtung der Vorschüsse der Grundverbilligung bewilligt die Bundes-
 
 versammlung ab dem Jahr 2001 jährliche Zahlungskredite. 18
@@ -791,31 +816,15 @@ Eidgenössische Wohnbaukommission
 1 Als beratendes Organ des Bundes für Fragen des Wohnungswesens besteht die
 
 Eidgenössische Wohnbaukommission.
-2 Die Kommission überwacht die Auswirkungen dieses Gesetzes, beobachtet die
+2 Die
+
+Kommission überwacht die Auswirkungen dieses Gesetzes, beobachtet die
 Entwicklung des Wohnungsmarktes und unterbreitet dem Bundesrat und den zuständigen Departementen Vorschläge für Gesetzesänderungen und für die Vollzugstätigkeit.
+
 3 Der Kommission gehören 15–21 vom Bundesrat gewählte Mitglieder aus Kreisen
+
 der Kantone, Wirtschaft, Wissenschaft, Mieter und Vermieter an.
 4 Das Sekretariat der Kommission wird durch das Bundesamt geführt.
-
-15
-16
-17
-18
-
-Sollte «Verpflichtungskrediten» heissen (siehe die französische und italienische Fassung
-dieses Abs.).
-Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
-1. April 1991 (SR 616.1).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000
-618 619; BBl 1999 3330).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000
-618 619; BBl 1999 3330).
-
-15
-
-843
-
-Wohnverhältnisse
 
 Art. 56
 
@@ -828,9 +837,10 @@ klärung der Voraussetzungen und der finanziellen Möglichkeiten eine Verfügung
 
 sowie allfälligen Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaft, Pfandbestellung, Garantie- und andere Zahlungsversprechen, werden durch
 öffentlich-rechtlichen Vertrag begründet, der der schriftlichen Form bedarf.
-3 Der Bundesrat ordnet die Voraussetzungen, unter denen Befugnisse an Dritte
-übertragen werden können.
+3 Der
 
+Bundesrat ordnet die Voraussetzungen, unter denen Befugnisse an Dritte
+übertragen werden können.
 Art. 57
 
 Zuständigkeit und Verfahren bei Bundesbeiträgen
@@ -838,13 +848,33 @@ Zuständigkeit und Verfahren bei Bundesbeiträgen
 1 Beitragsgesuche sind dem Bundesamt einzureichen. Dieses trifft nach Abklärung
 
 der Voraussetzungen und der finanziellen Möglichkeiten eine Verfügung.
+17
+18
+
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000
+618 619; BBl 1999 3330).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000
+618 619; BBl 1999 3330).
+
+15
+
+843
+
+Wohnverhältnisse
+
 2 Der Gesuchsteller hat dem Bundesamt binnen 30 Tagen seit Eintritt der Rechts-
 
 kraft der Beitragszusicherung schriftlich mitzuteilen, ob er die an die Zusicherung
 geknüpften Verpflichtungen übernimmt. Die Annahme hat vorbehaltlos zu erfolgen.
-3 Übernimmt der Gesuchsteller die an die Beitragszusicherung geknüpften Verpflichtungen, so wird dadurch ein nach der Verfügung des Bundesamtes umschriebenes öffentlich-rechtliches Vertragsverhältnis begründet.
-4 Übernimmt der Gesuchsteller die an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht, so fällt die vom Bundesamt getroffene Verfügung
+3 Übernimmt
+
+der Gesuchsteller die an die Beitragszusicherung geknüpften Verpflichtungen, so wird dadurch ein nach der Verfügung des Bundesamtes umschriebenes öffentlich-rechtliches Vertragsverhältnis begründet.
+
+4 Übernimmt
+
+der Gesuchsteller die an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht, so fällt die vom Bundesamt getroffene Verfügung
 dahin. Das Bundesamt kann die Frist nach Absatz 2 nötigenfalls erstrecken.
+
 5 Der Bundesrat ordnet die weiteren Einzelheiten.
 
 Art. 58
@@ -864,24 +894,10 @@ Art. 60
 Ergänzendes Recht
 
 Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und
-Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfand-
-
-19
-
-16
-
-Fassung gemäss Anhang Ziff. 41 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS
-1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-
-Wohnbau- und Eigentumsförderungsgesetz
-
-843
-
-bestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des
+Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des
 Zivilrechts (ZGB20 und OR21) Anwendung.
 
-6. Teil:
-Schlussbestimmungen
+6. Teil: Schlussbestimmungen
 Art. 61
 
 Anmerkungen im Grundbuch
@@ -896,14 +912,57 @@ Auskunftspflicht
 trauten Behörden des Bundes und der Kantone jegliche mit dem Gegenstand der
 Bundeshilfen zusammenhängende Auskunft zu erteilen und auf Verlangen Einsicht
 in Geschäftsbücher. Abrechnungen und sonstige Unterlagen zu gewähren.
+19
+20
+21
+
+16
+
+Fassung gemäss Anhang Ziff. 41 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
+(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+SR 210
+SR 220
+
+Wohnbau- und Eigentumsförderungsgesetz
+
+843
+
 2 Die gleiche Auskunftspflicht besteht für die mit der Planung, Finanzierung, Aus-
 
 führung oder Verwaltung von Erschliessungs- und Wohnbauvorhaben befassten
 Personen, Organe oder Vertreter von Unternehmen.
-3 Wird die Auskunftspflicht verletzt, so kann die zuständige Amtsstelle die Zusicherung oder Ausrichtung von Bundeshilfe ablehnen oder bereits erbrachte Leistungen
+3 Wird die Auskunftspflicht verletzt, so kann die zuständige Amtsstelle die Zusiche-
+
+rung oder Ausrichtung von Bundeshilfe ablehnen oder bereits erbrachte Leistungen
 zurückfordern.
 4 Artikel 292 des Strafgesetzbuches22 bleibt vorbehalten.
 
+Art. 62a23
+
+Datenbearbeitung
+
+1
+
+Das Bundesamt betreibt ein Informationssystem. Es kann besonders
+schützenswerte Personendaten über die Gesundheit oder Massnahmen der sozialen
+Hilfe enthalten. Die Daten dienen der Überprüfung des Anspruchs auf Bundeshilfe.
+2 Das Bundesamt darf anderen Behörden des Bundes, der Kantone und Gemeinden
+
+sowie Hochschulen und Finanzinstitutionen nur Daten bekannt geben, wenn es für
+den Vollzug des Gesetzes notwendig ist und die Antragsteller den Nachweis dafür
+erbringen. Besonders schützenswerte Personendaten dürfen in keinem Fall bekannt
+gegeben werden.
+3
+
+Die Personendaten, die nicht besonders schützenswert sind, können auch mit
+einem Abrufverfahren zugänglich gemacht werden.
+
+4
+
+Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die
+Verantwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten
+sowie deren Aufbewahrungsdauer, die Zugriffs- und Bearbeitungsberechtigung und
+die Datensicherheit.
 Art. 63
 
 Irreführung
@@ -925,15 +984,14 @@ Mietzinsfestsetzung bei früher verbilligten Wohnungen
 1 Die zuständigen Subventionsbehörden können Eigentümern der auf Grund früherer
 
 Erlasse verbilligten Wohnungen auf Gesuch hin gestatten, zwischen Wohnungen
-verschiedener Bauetappen einen angemessenen internen Mietzinsausgleich vorzunehmen. Den Eigentümern darf insgesamt kein zusätzlicher Gewinn erwachsen.
 
-20
-21
 22
+23
 
-SR 210
-SR 220
 SR 311.0
+Eingefügt durch Ziff. VII 2 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
 17
 
@@ -941,10 +999,10 @@ SR 311.0
 
 Wohnverhältnisse
 
+verschiedener Bauetappen einen angemessenen internen Mietzinsausgleich vorzunehmen. Den Eigentümern darf insgesamt kein zusätzlicher Gewinn erwachsen.
 2 Eigentümern von Wohnungen, für die auf Grund früherer Erlasse Verbilligungen
 
-gewährt wurden, können von den Behörden, welche die Beiträge gewährt haben,
-beschränkte Mietzinszuschläge zum Zwecke der Kapitalbildung bewilligt werden.
+gewährt wurden, können von den Behörden, welche die Beiträge gewährt haben, beschränkte Mietzinszuschläge zum Zwecke der Kapitalbildung bewilligt werden.
 Diese zusätzlichen Mittel sind ausschliesslich zur Finanzierung neuer verbilligter
 Wohnungen oder der Erneuerung bestehender Wohnungen zu verwenden. Die Einzelheiten der Zweckerhaltung dieser Mittel ordnet der Bundesrat.
 Art. 65
@@ -954,27 +1012,28 @@ Art. 65
 1 Die Bundeshilfe nach diesem Gesetz kann auf Gesuch hin auch für begonnene oder
 
 ausgeführte Wohnbauten gewährt werden, an die seit dem 1. Januar 1972 Beiträge
-und Leistungen nach dem Bundesgesetz vom 19. März 196523 über Massnahmen zur
+und Leistungen nach dem Bundesgesetz vom 19. März 196524 über Massnahmen zur
 Förderung des Wohnungsbaues zugesichert wurden.
 2 Das gleiche gilt für Wohnbauvorhaben, an die auf Grund des genannten Gesetzes
-Bundeshilfe zugesichert wurde.
-3 Bis zum Inkrafttreten des Raumplanungsgesetzes24 gewährt der Bund auf Grund
 
-dieses Gesetzes Beiträge an die Kosten der Landesplanung und der Regional- und
-Ortsplanungen, soweit sie der Förderung einer auf längere Sicht zweckmässigen
-Besiedlung dienen.
+Bundeshilfe zugesichert wurde.
+3 Bis zum Inkrafttreten des Raumplanungsgesetzes vom 22. Juni 197925 gewährt der
+
+Bund auf Grund dieses Gesetzes Beiträge an die Kosten der Landesplanung und der
+Regional- und Ortsplanungen, soweit sie der Förderung einer auf längere Sicht
+zweckmässigen Besiedlung dienen.
 4 Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem
 
 Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember
 1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem
-Zweck werden für Beiträge nach Artikel 7 Absätze 1–325 und Artikel 9 Absatz 3 des
+Zweck werden für Beiträge nach Artikel 7 Absätze 1–326 und Artikel 9 Absatz 3 des
 genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
 Art. 66
 
 Mitwirkung der Kantone
 
 1 Die Kantone sind beim Vollzug dieses Gesetzes zur Mitwirkung heranzuziehen,
-2 ...26
+2 ...27
 
 Art. 67
 
@@ -988,10 +1047,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-23
 24
 25
 26
+27
 
 18
 
@@ -1005,9 +1064,9 @@ Wohnbau- und Eigentumsförderungsgesetz
 
 843
 
-Datum des Inkrafttretens: 1. Januar 197527
+Datum des Inkrafttretens: 1. Januar 197528
 
-27
+28
 
 BRB vom 10. März 1975 (AS 1975 518)
 
