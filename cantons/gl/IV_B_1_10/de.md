@@ -1,0 +1,71 @@
+---
+jurisdiction: "GL"
+number: "IV B/1/10"
+title: "Richtlinien über die Festsetzung von Blockzeiten im Kindergarten, in der Primar- und Hilfsschule"
+lang: "de"
+version: "1997-05-06"
+source: "https://www.lexfind.ch/tolv/33360/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6806"
+format: "pdf"
+---
+
+Kanton Glarus
+1997
+
+IV B/1/10
+
+Richtlinien über die Festsetzung von Blockzeiten
+im Kindergarten, in der Primar- und Hilfsschule
+(Erlassen vom Regierungsrat am 6. Mai 1997)
+
+1. Zweck
+Diese Richtlinien regeln die Minimalanforderungen, welche bei der Festsetzung von Blockzeiten erfüllt werden müssen.
+2. Begriff
+Blockzeiten bezeichnen eine wöchentlich wiederkehrende Zeitspanne, innerhalb derer in der Regel alle Kinder des Kindergartens, alle Schülerinnen/
+Schüler der Primar-/Hilfsschule einer Schulgemeinde/eines Schulkreises
+unterrichtet werden.
+3. Minimalanforderungen
+Die Schulbehörde setzt die Blockzeiten entsprechend den örtlichen Verhältnissen, nach Absprache mit der Lehrerschaft, fest.
+In allen Schulhäusern und Kindergärten einer Schulgemeinde/eines Schulkreises sind in der Regel die gleichen Kern-Blockzeiten (zirka 9.00 –11.00
+Uhr) einzusetzen. Die Anfangszeiten des Kindergartens müssen mit den
+Kern-Blockzeiten der Primarstufe koordiniert werden.
+Die Blockzeit umfasst
+a. im Kindergarten am Vormittag mindestens drei Blöcke à 2 – 3 Stunden, am
+Nachmittag mindestens Blöcke à 2 Stunden;
+b. in der 1. – 3. Klasse (Unterstufe) mindestens zwei Lektionen in der Mitte
+des Vormittages und mindestens zwei Lektionen am Nachmittag;
+c. in der 4. – 6. Klasse (Mittelstufe) mindestens drei Lektionen am Vormittag
+und mindestens zwei Lektionen am Nachmittag.
+d. In den Randstunden kann der alternierende Unterricht stattfinden (Unterricht an Halbklassen).
+Der Samstag und der Mittwochnachmittag sind im Kindergarten und in der
+Primar-/Hilfsschule frei. Sonderschulen treffen eigene Regelungen. Die
+Schülerinnen/Schüler der Mittelstufe werden an neun Halbtagen unterrichtet.
+Für den Kindergarten und die Unterstufe können zusätzliche freie Nachmittage eingeführt werden. Am Freitagnachmittag sind in der Regel jedoch alle
+Primarschüler in der Schule.
+Die Blockzeitenregelung gilt für alle an den betreffenden Klassen unterrichtenden Lehrkräfte.
+4. Freiwillige Betreuungsangebote
+Ein freiwilliges Betreuungsangebot in Ergänzung zum Blockunterricht geht
+zu Lasten der Schulgemeinde/des Schulkreises. Diese/dieser kann ein
+1. 7.1997– 22
+
+1
+
+IV B/1/10
+
+Festsetzung Blockzeiten – Richtlinien
+
+solches zusammen mit geeigneten Institutionen der Gemeinde und/oder mit
+interessierten Eltern betreiben.
+Die Betreuungsorganisation ist berechtigt, die Eltern, deren Kinder das
+Betreuungsangebot in Anspruch nehmen, angemessen an den zusätzlichen
+Kosten zu beteiligen.
+5. Schlussbestimmungen
+Die Minimalanforderungen gelten für die ersten drei Jahre nach der Einführung der Blockzeiten (bis Ende Schuljahr 1999/2000). Im dritten Jahr
+dieser Zeitspanne werden die Richtlinien aufgrund der Erfahrungen überarbeitet und ab Schuljahr 2000/2001 in revidierter Form in Kraft gesetzt.
+Dem Gesuch der Schulbehörden um Bewilligung zur Einführung von Blockzeiten sind die notwendigen Unterlagen (Stundenpläne usw.) beizulegen.
+Das Gesuch muss spätestens bis Ende Mai bei der Erziehungsdirektion eingereicht werden.
+6. Inkrafttreten
+Die Blockzeiten können auf Beginn des Schuljahres 1997/1998 eingeführt
+werden.
+
+2
