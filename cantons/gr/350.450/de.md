@@ -1,0 +1,288 @@
+---
+jurisdiction: "GR"
+number: "350.450"
+title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
+lang: "de"
+version: "1995-05-01"
+source: "https://www.lexfind.ch/tolv/48011/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
+format: "pdf"
+---
+
+350.450 Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen
+Gestützt auf Art. 185 des Gesetzes über die Strafrechtspflege (StPO) 1
+von der Regierung erlassen am 9. Dezember 1974
+I.
+Art.
+
+Standort, Unterstellung und Verwaltung der Untersuchungsgefängnisse
+1 2
+
+1 Der Kanton Graubünden unterhält Untersuchungsgefängnisse in Chur, Davos, Ilanz, Thusis, Samedan und Scuol.
+2 In Chur dient die Anstalt Sennhof als Untersuchungsgefängnis.
+
+Art.
+
+2
+
+Die Untersuchungsgefängnisse sind der Staatsanwaltschaft unterstellt.
+Art.
+
+3
+
+Die Verwaltung der Untersuchungsgefängnisse obliegt in Chur der Leitung der Anstalt Sennhof und an den übrigen
+Orten den Untersuchungsrichterämtern.
+Art.
+
+4
+
+3 Für die Betreuung der Untersuchungshäftlingen ist in Chur das Anstaltspersonal und in den übrigen
+Untersuchungsgefängnissen die Kantonspolizei verantwortlich.
+1
+
+2 Für die Betreuung weiblicher Untersuchungshäftlinge sind geeignete Frauen beizuziehen.
+
+II.
+Art.
+
+Gefängnisordnung
+5 4
+
+Die Untersuchungshäftlinge unterstehen, unter Vorbehalt der nachstehend festgehaltenen Abweichungen, der
+Hausordnung der Anstalt Sennhof. 5 Die Hausordnung bedarf der Genehmigung des Justiz-, Polizei- und
+Sanitätsdepartementes.
+Art.
+
+6
+
+Die Untersuchungshaft wird, unter Vorbehalt von Artikel 11 dieser Verordnung, grundsätzlich als Einzelhaft vollzogen.
+III.
+Art.
+
+Aufnahme und Entlassung der Untersuchungsgefangenen
+7
+
+Die Aufnahme darf nur auf Grund einer Verfügung im Sinne von Artikel 72 und 83 StPO 6 erfolgen.
+Art.
+
+8
+
+1 Die Untersuchungshäftlinge sind beim Eintritt in die Anstalt einer gründlichen Leibesvisitation zu unterziehen. Der
+
+aufnehmende Anstaltsbeamte hat das von der Polizei dreifach erstellte Effektenverzeichnis zu kontrollieren. Er leitet ein
+Exemplar davon mit der Verhaftungs- beziehungsweise Festnahmemeldung unverzüglich an die Staatsanwaltschaft
+weiter.
+2 Den Untersuchungshäftlingen werden ihre Kleider, Leibwäsche und Toilettenartikel sowie auf Wunsch auch getragener
+
+Schmuck und Uhren überlassen. Sie haben die Überlassung dieser Effekten auf dem Effektenverzeichnis schriftlich zu
+bestätigen.
+3 Bei der Haftentlassung sind die abgenommenen Effekten gegen Empfangsbestätigung zu erstatten.
+
+IV.
+Art.
+
+Verkehr mit der Aussenwelt
+9
+
+1 Den Untersuchungshäftlingen ist grundsätzlich jeder Verkehr mit der Aussenwelt untersagt.
+2 Die aus- und eingehende Post ist durch den Untersuchungsrichter zu kontrollieren. Für den Verkehr mit dem
+
+Verteidiger gilt Artikel 85 Absatz 5 litera a StPO 7 .
+Art.
+
+10
+
+Die Untersuchungshäftlinge dürfen nur in begründeten Fällen und mit Bewilligung des Untersuchungsrichters Besuche
+empfangen, die zeitlich auf ein Minimum zu beschränken sind. Die Besuche haben in Anwesenheit einer Kontrollperson
+zu erfolgen (ausgenommen Seelsorger und Ärzte). Für den Verteidiger gilt Artikel 85 Absatz 5 litera a StPO 8 .
+Besuchszeiten sind Montag bis Freitag von 08.30 bis 11.00 Uhr und von 14.30 bis 17.00 Uhr.
+V.
+
+Hafterleichterungen
+11 9
+
+Art.
+
+Der Untersuchungsrichter kann den Untersuchungshäftlingen eine angemessene Beschäftigung in ihrer Zelle, in Chur
+auch im Betrieb der Anstalt Sennhof, bewilligen. Für diese Arbeiten wird ihnen der übliche Verdienstanteil entrichtet.
+Art.
+
+12
+
+Mit Bewilligung des Untersuchungsrichters können sich Untersuchungshäftlinge auf eigene Kosten Bücher, Zeitschriften,
+Zeitungen und Materialien für eine Beschäftigung in der Zelle im Rahmen der Hausordnung besorgen lassen. Die
+Anstaltsbibliothek steht ihnen zur Verfügung.
+VI.
+
+Verpflegung, Hygiene, Arztdienst und Seelsorge
+
+Art.
+
+13
+
+1 Die Untersuchungshäftlinge in Chur erhalten Anstaltskost. In den übrigen Untersuchungsgefängnissen ist durch die
+
+Kantonspolizei eine einfache Verpflegung sicherzustellen.
+2 Es bleibt den Untersuchungshäftlingen jedoch unbenommen, gegen Vorschussleistung die Verpflegung auf eigene
+
+Kosten von auswärts zu beziehen.
+3 ... 10
+
+Art.
+
+14
+
+1 Der Arztdienst wird im Einvernehmen mit dem zuständigen Untersuchungsrichter in Chur vom Anstaltsarzt und bei den
+
+übrigen Untersuchungsgefängnissen von den Ortsärzten besorgt.
+2 Die Ärzte entscheiden über die Abgabe von Diätkost sowie über eine allfällig notwendige Versetzung eines
+
+Untersuchungshäftlings in ein Krankenhaus oder eine psychiatrische Klinik. Aufschiebbare Eingriffe oder
+Zahnbehandlungen sind während der Untersuchungshaft nicht vorzunehmen.
+Art.
+
+15 11
+
+Art.
+
+16 12
+
+Die Untersuchungshäftlinge erhalten täglich die Möglichkeit, sich im Freien aufzuhalten.
+Art.
+
+17 13
+
+Art.
+
+18
+
+1 Die Seelsorge obliegt in der Anstalt Sennhof den Anstaltsgeistlichen und in den übrigen Untersuchungsgefängnissen
+
+den Ortsgeistlichen. Sie hat im Einvernehmen mit dem Untersuchungsrichter zu erfolgen.
+2 Die Untersuchungshäftlinge in Chur können die Anstaltsgottesdienste besuchen, sofern keine Flucht- oder
+
+Kollusionsgefahr besteht.
+VII.
+
+Disziplinarstrafen und Beschwerderecht
+
+Art.
+
+19
+
+1 Der Untersuchungshäftling, der gegen die Hausordnung verstösst oder sich einer Disziplinwidrigkeit schuldig macht, ist
+
+vom zuständigen Untersuchungsrichter unter schriftlicher Bekanntgabe disziplinarisch zu bestrafen.
+2 Disziplinarstrafen sind:
+
+a)
+
+Verweis
+
+b)
+
+teilweiser oder gänzlicher Entzug gewährter Vergünstigungen, Entzug der Lektüre, Rauchverbot, Verbot Briefe zu
+schreiben und Besuche zu empfangen, Sperre der Privatverpflegung, Verbot Privateinkäufe zu tätigen,
+Beschäftigungsentzug
+
+c)
+
+Arrest bis zu zehn Tagen.
+
+Art.
+
+20
+
+1 Beschwerden gegen Massnahmen oder gegen das Verhalten von Beamten und Angestellten, denen die Unterbringung
+
+und Betreuung der Untersuchungshäftlinge obliegt, sind schriftlich einzureichen und vom zuständigen
+Untersuchungsrichter zu behandeln.
+2 Der Staatsanwalt entscheidet Beschwerden gegen Verfügungen der Untersuchungsrichter (Art. 137 StPO 14 ).
+3 ... 15
+
+VIII.
+
+Verschiedene Bestimmungen
+
+Art.
+
+21 16
+
+Die Kosten der Untersuchungshaft werden durch die Staatsanwaltschaft in Rechnung gestellt. Für den Aufenthaltstag gilt
+der vom Justiz-, Polizei- und Sanitätsdepartement festgelegte Betrag, wobei ein angebrochener Tag ganz gezählt wird.
+Das Justiz-, Polizei- und Sanitätsdepartement passt den Haftkostenbetrag nach Rücksprache mit dem Finanz- und
+Militärdepartement durch entsprechende Verfügung dem jeweiligen Lebenskostenindex an.
+Art.
+
+22
+
+Diese Verordnung tritt am 1. Januar 1975 in Kraft. Sie ersetzt die Verordnung vom 21. November 1958 über die
+Unterbringung und Betreuung der Untersuchungsgefangenen. 17
+Endnoten
+1
+
+BR 350.000
+
+2
+
+Fassung gemäss RB vom 7. März 1995; am 1. Mai 1995 in Kraft getreten
+
+3
+
+Fassung gemäss RB vom 27. Februar 2001
+
+4
+
+Fassung gemäss RB vom 7. März 1995; am 1. Mai 1995 in Kraft getreten
+
+5
+
+Im BR nicht enthalten
+
+6
+
+BR 350.000
+
+7
+
+BR 350.000
+
+8
+
+BR 350.000
+
+9
+
+Fassung gemäss RB vom 27. Februar 2001
+
+10
+
+Aufgehoben gemäss RB vom 27. Februar 2001
+
+11
+
+Aufgehoben gemäss RB vom 27. Februar 2001
+
+12
+
+Fassung gemäss RB vom 27. Februar 2001
+
+13
+
+Aufgehoben gemäss RB vom 27. Februar 2001
+
+14
+
+BR 350.000
+
+15
+
+Fassung gemäss RB vom 27. Februar 2001
+
+16
+
+Fassung gemäss RB vom 7. März 1995
+
+17
+
+AGS 1958, 187
