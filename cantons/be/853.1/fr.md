@@ -1,0 +1,152 @@
+---
+jurisdiction: "BE"
+number: "853.1"
+title: "Gesetz über die Erhaltung von Wohnraum"
+lang: "fr"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/103109/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
+format: "pdf"
+---
+
+853.1
+9 septembre 1975
+
+Loi
+sur le maintien de locaux d'habitation
+Le Grand Conseil du canton de Berne,
+sur proposition du Conseil-exécutif,
+arrête:
+Article premier
+Champ d'application à raison du lieu
+1 La présente loi est applicable dans les communes qui s'y soumettent.
+2 La décision d'assujettissement incombe à l'autorité communale habilitée à attribuer des tâches
+
+facultatives à la commune conformément à la réglementation communale. [Teneur du 16. 3. 1998]
+3 ... [Abrogé le 16. 3. 1998]
+
+Art. 2 [Teneur du 16. 3. 1998]
+Champ d'application quant au temps, procédure
+1 Les communes peuvent s'assujettir pour tout ou partie de leur territoire à la loi lorsque l'offre de
+
+logements n'est pas équilibrée par rapport à la demande et au nombre d'emplois.
+2 L'assujettissement est valable pour une durée de cinq ans au plus et peut, à chaque fois, être prolongée
+
+de deux ans.
+3 La commune met fin à l'assujettissement lorsque les conditions ont sensiblement changé et que
+
+l'application des restrictions prévues dans la présente loi ne se révèle plus opportune.
+Art. 3
+... [Abrogé le 16. 3. 1998]
+Art. 4
+Permis
+a Principe
+1 Il n'est pas permis de démolir, de modifier l'affectation et de procéder à des transformations importantes
+
+de logements sans l'autorisation de l'autorité.
+2 Le permis sera délivré lorsque l'intérêt du propriétaire foncier l'emporte manifestement sur celui qu'a la
+
+collectivité de voir subsister ces logements.
+Art. 5
+b Délivrance du permis
+1 Le permis peut être délivré, notamment:
+
+a
+b
+c
+d
+e
+
+lorsque le propriétaire veut, sur le terrain, agrandir son entreprise commerciale, sa fabrique ou
+une autre entreprise dirigée par lui ou en ériger une nouvelle en propre;
+lorsque la construction d'un nouveau bâtiment permet de mettre à disposition un nombre
+sensiblement plus élevé de logements à des prix ou à des loyers avantageux;
+lorsque la construction d'un nouveau bâtiment permet avant tout de mettre à disposition des
+logements pour les personnes âgées ou invalides ou pour les familles;
+lorsque la majeure partie des logements d'une maison à démolir ne répondent plus, en ce qui
+concerne les locaux et les conditions d'hygiène, à des exigences même modestes;
+lorsque les rénovations nécessaires des logements occasionneraient des dépenses excessives
+au propriétaire, à moins que l'entretien du bâtiment ait été manifestement négligé pour en obtenir
+la démolition;
+
+f
+
+lorsque la démolition s'impose pour des raisons d'urbanisme ou des impératifs locaux en matière
+de construction.
+
+Art. 6
+c Exceptions
+Un permis n'est pas nécessaire:
+a
+b
+c
+d
+
+lorsque la démolition a été ordonnée par l'autorité de police locale en matière de constructions;
+lorsque les logements ont été contestés par l'autorité pour des raisons de salubrité;
+lorsque la démolition est indispensable pour l'exécution d'une construction routière selon une
+décision exécutoire, ou la construction d'une installation à des fins d'intérêt public;
+lorsqu'il s'agit de démolir une maison à une famille habitée par celle qui en est propriétaire.
+
+Art. 7
+Procédure
+a Délivrance du permis
+1 Le permis est délivré par l'autorité qui sera désignée dans la décision communale.
+2 La décision sera notifiée au propriétaire, aux locataires et à la Direction de l'économie publique.
+
+Art. 8
+b Plainte
+Le propriétaire, les locataires et la Direction de l'économie publique peuvent porter plainte devant le préfet
+contre la décision rendue par l'autorité communale, conformément aux prescriptions de la loi sur les
+communes [RSB 170.11] .
+Art. 9
+c Recours
+1 La décision du préfet sera notifiée aux intéressés et à la Direction cantonale de l'économie publique. Elle
+
+peut faire l'objet d'un recours devant le Tribunal administratif, conformément aux prescriptions de la loi sur
+la justice administrative [Abrogée par L du 23. 5. 1989 sur la procédure et la juridiction administratives; RSB
+155.21] (art. 70 LJA).
+2 Le droit de recours appartient également à la Direction de l'économie publique.
+
+Art. 10
+Infractions
+1 Les infractions aux prescriptions de la présente loi, aux dispositions d'exécution y relatives et aux
+
+décisions arrêtées sur la base de ces actes législatifs seront punies d'une amende jusqu'à concurrence de
+20 000 francs.
+2 Dans les cas particulièrement graves comme aussi en cas de récidive, l'amende peut être portée jusqu'à
+
+50 000 francs et cumulée avec les arrêts.
+3 Les personnes morales, les sociétés en nom collectif et les sociétés en commandite ainsi que les
+
+entreprises à raison individuelle répondent solidairement des amendes infligées et des frais imposés à
+leurs organes ou auxiliaires; en procédure, elles ont les droits d'une partie.
+Art. 11
+Rétablissement de l'état conforme à la loi; exécution par substitution
+La suspension de travaux exécutés en violation des dispositions et le rétablissement de l'état conforme à
+la loi sont régis par les prescriptions de la loi sur les constructions [Abrogée par L du 9. 6. 1985 sur les
+constructions; RSB 721.0] (art. 61, 62, 1 er et 3 e al., et 63 LC).
+Art. 12
+Délai imparti pour la démolition
+1 Le permis de démolir ou de transformer cesse d'être valable si la démolition ou la transformation n'a pas
+
+débuté dans l'année qui suit la délivrance du permis.
+2 Si le bâtiment à démolir doit être transformé ou remplacé, la démolition ne pourra se faire qu'à partir du
+
+moment où le permis pour la transformation ou la nouvelle construction est passé en force. Le délai pour
+effectuer la démolition débute dans ce cas dès l'entrée en force du permis de construire.
+3 Le permis de démolir ou de transformer peut être prolongé dans une mesure équitable.
+4 Demeure réservé le permis de démolir de la police des constructions.
+
+Art. 13
+1 Le Conseil-exécutif fixe la date de l'entrée en vigueur [1. 1. 1976] de la présente loi.
+2 Il est chargé de son exécution. Il édicte les prescriptions d'exécution nécessaires.
+
+Berne, 9 septembre 1975
+Au nom du Grand Conseil,
+le président: Gerber
+le chancelier p. s.: Rentsch
+Appendice
+9. 9. 1975 L BL 1975160; en vigueur dès le 1. 1. 1976
+Modification
+16. 3. 1998 L ROB 98-57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
