@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Legge federale del 26 giugno 1998 sull'archiviazione (Legge sull'archiviazione, LAr)"
 short: "LAr"
 lang: "it"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/19991001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-19991001-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’archiviazione
 152.1
 
 (Legge sull’archiviazione, LAr)
-del 26 giugno 1998 (Stato 21 settembre 1999)
+del 26 giugno 1998 (Stato 22 luglio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -43,10 +43,8 @@ c.
 
 delle rappresentanze diplomatiche e consolari svizzere all’estero;
 
-d.
-
-delle commissioni federali di ricorso e di arbitrato;
-
+d.4 del Tribunale penale federale e delle commissioni federali di ricorso e di
+arbitrato;
 e.
 
 degli istituti federali autonomi;
@@ -75,7 +73,6 @@ zione da parte di organi della Confederazione stessa e da parte di terzi.
 
 viazione dei loro documenti conformemente ai principi della presente legge e dopo
 aver consultato l’Archivio federale.
-
 RU 1999 2243
 1
 RS 101
@@ -83,10 +80,14 @@ RS 101
 FF 1997 II 753
 3
 RS 172.010
+4
+Nuovo testo giusta il n. 2 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° ago. 2003 (RS 173.71).
 
 1
 
 152.1
+
 Art. 2
 
 Diritti fondamentali
@@ -96,24 +97,21 @@ Principio
 1 Vengono archiviati tutti i documenti della Confederazione che hanno un valore
 
 giuridico, politico, economico, storico, sociale o culturale.
-2 L’archiviazione contribuisce alla certezza del diritto nonché alla gestione continua e
+2 L’archiviazione contribuisce alla certezza del diritto nonché alla gestione continua
 
-razionale dell’amministrazione. Realizza in particolare le condizioni necessarie alla
-ricerca nel campo della storia e delle scienze sociali.
+e razionale dell’amministrazione. Realizza in particolare le condizioni necessarie
+alla ricerca nel campo della storia e delle scienze sociali.
 Art. 3
 
 Definizioni
 
 1 Ai sensi della presente legge sono documenti tutte le informazioni registrate, indi-
 
-pendentemente dal loro supporto, che sono state raccolte o prodotte nell’adempimento
-di compiti pubblici della Confederazione, nonché tutti i mezzi ausiliari e i dati
-complementari necessari alla comprensione e all’utilizzazione di dette informazioni.
-2 Si considerano archivi i documenti che sono stati ripresi dall’Archivio federale a fini
-
-di conservazione o che vengono archiviati autonomamente da altri servizi conformemente ai principi della presente legge.
+pendentemente dal loro supporto, che sono state raccolte o prodotte nell’adempimento di compiti pubblici della Confederazione, nonché tutti i mezzi ausiliari e i
+dati complementari necessari alla comprensione e all’utilizzazione di dette informazioni.
+2 Si considerano archivi i documenti che sono stati ripresi dall’Archivio federale a
+fini di conservazione o che vengono archiviati autonomamente da altri servizi conformemente ai principi della presente legge.
 3 Hanno un valore archivistico i documenti che hanno un’importanza giuridica o
-
 amministrativa o un grande valore informativo.
 
 Sezione 2: Tutela dei documenti
@@ -123,39 +121,44 @@ Competenza in materia di archiviazione
 
 1 L’Archivio federale archivia i documenti della Confederazione.
 2 L’archiviazione di documenti dei Cantoni risultanti dall’esecuzione di compiti per
-
 conto della Confederazione è di competenza dei Cantoni medesimi sempre che una
 legge federale non disponga altrimenti.
 3 La Banca nazionale svizzera nonché gli istituti autonomi designati dal Consiglio
 
-federale si occupano essi stessi dell’archiviazione dei loro documenti conformemente
-ai principi della presente legge.
-4 Le commissioni federali di ricorso e di arbitrato offrono all’Archivio federale di
+federale si occupano essi stessi dell’archiviazione dei loro documenti conformemente ai principi della presente legge.
+4 Il Tribunale penale federale e le commissioni federali di ricorso e di arbitrato
 
-riprendere i loro documenti, sempre che non siano in grado di occuparsi autonomamente dell’archiviazione conformemente ai principi della presente legge.
-5 Le
+offrono all’Archivio federale di archiviare i loro documenti, sempre che non siano in
+grado di occuparsi autonomamente dell’archiviazione conformemente ai principi
+della presente legge.5
+5 Le altre persone di diritto pubblico o privato che adempiono compiti
 
-altre persone di diritto pubblico o privato che adempiono compiti federali
+federali
 d’esecuzione a loro affidati si occupano in maniera autonoma dell’archiviazione dei
 relativi documenti conformemente ai principi della presente legge o offrono all’Archivio federale di riprenderli. Il Consiglio federale emana un’ordinanza in tal senso.
+
+5
+
+2
+
+Nuovo testo giusta il n. 2 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° ago. 2003 (RS 173.71).
+
+Archiviazione - LF
+
 Art. 5
+
+152.1
 
 Gestione dell’informazione e degli atti
 
 1 L’Archivio federale garantisce ai servizi tenuti ad offrire i loro documenti una con-
 
 sulenza per quanto concerne l’organizzazione, la gestione, la conservazione e il versamento dei loro documenti. Può offrire detta consulenza anche ad altri servizi.
+2 Ha il diritto di visitare i servizi di registratura o quelli incaricati della gestione
 
-2
-
-Archiviazione - LF
-
-152.1
-
-2 Ha il diritto di visitare i servizi di registratura o quelli incaricati della gestione delle
-
-informazioni dei servizi tenuti ad offrire i loro documenti e di fare rilevamenti in
-merito allo stato dei documenti da essi conservati.
+delle informazioni dei servizi tenuti ad offrire i loro documenti e di fare rilevamenti
+in merito allo stato dei documenti da essi conservati.
 3 Emana, all’attenzione dei servizi tenuti ad offrire i loro documenti, istruzioni relative:
 
 a.
@@ -180,10 +183,8 @@ Determinazione del valore archivistico e ripresa di documenti
 1 L’Archivio federale determina, in collaborazione con i servizi di cui all’articolo 1
 
 capoverso 1, il valore archivistico dei documenti.
-2 I documenti dei quali è stato determinato il valore archivistico devono essere con-
-
-segnati all’Archivio federale dai servizi tenuti ad offrirli. I servizi che non sono tenuti
-ad offrire i loro documenti si occupano essi stessi dell’archiviazione.
+2 I documenti dei quali è stato determinato il valore archivistico devono essere consegnati all’Archivio federale dai servizi tenuti ad offrirli. I servizi che non sono
+tenuti ad offrire i loro documenti si occupano essi stessi dell’archiviazione.
 3 L’Archivio federale può conservare provvisoriamente documenti considerati senza
 
 valore archivistico qualora la legislazione federale preveda che essi devono essere
@@ -195,18 +196,24 @@ Distruzione di documenti
 1 I documenti che devono essere offerti non possono essere distrutti senza l’auto-
 
 rizzazione dell’Archivio federale.
-2 L’Archivio federale non distrugge alcun documento senza l’autorizzazione del ser-
-
-vizio che versa documenti (servizio mittente).
+2 L’Archivio federale non distrugge alcun documento senza l’autorizzazione del servizio che versa documenti (servizio mittente).
 
 Sezione 3: Accessibilità agli archivi
 Art. 9
 
 Principio della libera consultazione e termine di protezione
 
-1 Gli archivi della Confederazione sono accessibili al pubblico, a titolo gratuito, dopo
+1 Gli archivi della Confederazione sono accessibili al pubblico, a titolo gratuito,
 
-la scadenza di un termine di protezione di 30 anni, fatti salvi gli articoli 11 e 12.
+dopo la scadenza di un termine di protezione di 30 anni, fatti salvi gli articoli 11 e
+12.
+
+3
+
+152.1
+
+Diritti fondamentali
+
 2I
 
 documenti che erano accessibili al pubblico già prima del loro versamento
@@ -217,18 +224,13 @@ Calcolo del termine di protezione
 
 Il termine di protezione decorre di regola dalla data dell’ultimo documento di una
 pratica o di un fascicolo.
-3
-
-152.1
 Art. 11
-
-Diritti fondamentali
 
 Proroga del termine di protezione per i dati personali
 
-1 Gli archivi classificati in base a nomi di persona e contenenti dati personali degni di
+1 Gli archivi classificati in base a nomi di persona e contenenti dati personali degni
 
-particolare protezione o profili della personalità sono soggetti ad un termine di
+di particolare protezione o profili della personalità sono soggetti ad un termine di
 protezione di 50 anni, salvo che la persona interessata ne abbia autorizzato la consultazione.
 2 Il termine di protezione prorogato si estingue tre anni dopo la morte della persona
 
@@ -240,16 +242,16 @@ Art. 12
 
 Altre restrizioni alla consultazione
 
-1 Se un interesse pubblico o privato preponderante degno di protezione si oppone alla
+1 Se un interesse pubblico o privato preponderante degno di protezione si oppone
 
-consultazione di determinate categorie di archivi da parte di terzi, il Consiglio federale
-può, mediante ordinanza, limitarne o vietarne la consultazione per una durata limitata
-dopo la scadenza del termine di protezione.
+alla consultazione di determinate categorie di archivi da parte di terzi, il Consiglio
+federale può, mediante ordinanza, limitarne o vietarne la consultazione per una
+durata limitata dopo la scadenza del termine di protezione.
 2 Se un interesse pubblico o privato preponderante degno di protezione si oppone nel
-
 caso particolare alla consultazione di archivi da parte di terzi, il servizio mittente o
-l’Archivio federale può limitarne o vietarne la consultazione per una durata limitata dopo
-la scadenza del termine di protezione.
+l’Archivio federale può limitarne o vietarne la consultazione per una durata limitata
+dopo la scadenza del termine di protezione.
+
 Art. 13
 
 Consultazione durante il termine di protezione
@@ -268,20 +270,8 @@ alcun interesse pubblico o privato preponderante degno di protezione.
 
 2 Tali autorizzazioni si applicano alle stesse condizioni a tutti i richiedenti.
 3 L’autorizzazione precisa in quale misura gli archivi possono essere consultati. La
-
 consultazione può essere subordinata a oneri e condizioni; segnatamente può essere
 stabilito che i dati personali vengano resi anonimi.
-4 Il Consiglio federale disciplina i dettagli della procedura d’autorizzazione e le
-
-condizioni relative alla consultazione, sempre che non siano applicabili le disposizioni
-generali della procedura amministrativa.
-Art. 14
-
-Consultazione da parte dei servizi mittenti
-
-1 I servizi mittenti possono consultare i documenti da essi versati anche durante il
-
-termine di protezione.
 
 4
 
@@ -289,9 +279,19 @@ Archiviazione - LF
 
 152.1
 
-2 Nel caso di dati personali i servizi mittenti possono, durante il termine di protezione,
+4 Il Consiglio federale disciplina i dettagli della procedura d’autorizzazione e le
 
-consultare i documenti da essi versati qualora ne abbiano bisogno:
+condizioni relative alla consultazione, sempre che non siano applicabili le disposizioni generali della procedura amministrativa.
+Art. 14
+
+Consultazione da parte dei servizi mittenti
+
+1 I servizi mittenti possono consultare i documenti da essi versati anche durante il
+
+termine di protezione.
+2 Nel caso di dati personali i servizi mittenti possono, durante il termine di prote-
+
+zione, consultare i documenti da essi versati qualora ne abbiano bisogno:
 a.
 
 come mezzi di prova;
@@ -316,17 +316,15 @@ Art. 15
 
 Informazioni destinate alle persone interessate; contestazione
 
-1 La comunicazione di informazioni e la concessione della consultazione alle persone
+1 La comunicazione di informazioni e la concessione della consultazione alle per-
 
-interessate sono disciplinate dalle disposizioni della legge federale del 19 giugno
-19924 sulla protezione dei dati. I servizi mittenti decidono in merito al rifiuto di fornire
-informazioni.
-2 L’Archivio federale può inoltre differire o limitare la comunicazione di informazioni
+sone interessate sono disciplinate dalle disposizioni della legge federale del
+19 giugno 19926 sulla protezione dei dati. I servizi mittenti decidono in merito al
+rifiuto di fornire informazioni.
+2 L’Archivio federale può inoltre differire o limitare la comunicazione di informazioni qualora essa sia incompatibile con una gestione amministrativa razionale.
+3 Le persone interessate non possono esigere la distruzione o la rettifica di dati;
 
-qualora essa sia incompatibile con una gestione amministrativa razionale.
-3 Le persone interessate non possono esigere la distruzione o la rettifica di dati; devono
-
-limitarsi a segnalarne il carattere litigioso o l’inesattezza.
+devono limitarsi a segnalarne il carattere litigioso o l’inesattezza.
 Art. 16
 
 Consultazione di lasciti e depositi
@@ -338,23 +336,7 @@ dalle disposizioni dei contratti di cessione.
 
 Confederazione.
 
-Sezione 4: Organizzazione e utilizzazione
-Art. 17
-
-Altri compiti dell’Archivio federale
-
-1 L’Archivio federale conserva gli archivi storici della Repubblica Elvetica, del-
-
-l’epoca dell’Atto di mediazione e del periodo della Dieta.
-2 Si impegna a mettere al sicuro archivi e lasciti di persone di diritto privato o pubblico
-
-che hanno un’importanza nazionale. Ai fini della ripresa di detti archivi può stipulare
-contratti.
-3 Provvede affinché gli archivi siano conservati in maniera sicura e adeguata, messi in
-
-valore e diffusi e partecipa al loro sfruttamento.
-
-4
+6
 
 RS 235.1
 
@@ -364,17 +346,32 @@ RS 235.1
 
 Diritti fondamentali
 
-4 L’Archivio federale lavora in collaborazione con i servizi della Confederazione, con
+Sezione 4: Organizzazione e utilizzazione
+Art. 17
 
-i Cantoni e con i privati. Si adopera ai fini del promovimento dell’archivistica.
+Altri compiti dell’Archivio federale
+
+1 L’Archivio federale conserva gli archivi storici della Repubblica Elvetica, del-
+
+l’epoca dell’Atto di mediazione e del periodo della Dieta.
+2 Si impegna a mettere al sicuro archivi e lasciti di persone di diritto privato o pub-
+
+blico che hanno un’importanza nazionale. Ai fini della ripresa di detti archivi può
+stipulare contratti.
+3 Provvede affinché gli archivi siano conservati in maniera sicura e adeguata, messi
+
+in valore e diffusi e partecipa al loro sfruttamento.
+4 L’Archivio federale lavora in collaborazione con i servizi della Confederazione,
+
+con i Cantoni e con i privati. Si adopera ai fini del promovimento dell’archivistica.
 Collabora con organizzazioni nazionali e internazionali attive in questo ambito.
 Art. 18
 
 Prestazioni di servizio speciali
 
-1 Il Consiglio federale può autorizzare l’Archivio federale, nell’ambito di un mandato
+1 Il Consiglio federale può autorizzare l’Archivio federale, nell’ambito di un man-
 
-di prestazioni, a fornire, nei limiti delle sue competenze, prestazioni di servizio
+dato di prestazioni, a fornire, nei limiti delle sue competenze, prestazioni di servizio
 particolari a terzi, segnatamente lavori di restauro e di conservazione, nonché consulenze in materia di gestione dell’informazione. Queste prestazioni sono convenute
 in contratti di diritto privato.
 2 Le prestazioni possono essere fornite soltanto a titolo di attività accessorie nel-
@@ -386,9 +383,7 @@ Art. 19
 Utilizzazione degli archivi a fini commerciali
 
 1 L’utilizzazione degli archivi a fini commerciali necessita di un’autorizzazione.
-2 L’autorizzazione può essere subordinata alla conclusione di un contratto che disci-
-
-plini l’entità dell’utilizzazione ed un’eventuale partecipazione della Confederazione
+2 L’autorizzazione può essere subordinata alla conclusione di un contratto che disciplini l’entità dell’utilizzazione ed un’eventuale partecipazione della Confederazione
 agli utili.
 3 Il Consiglio federale disciplina le condizioni, la procedura e le competenze per
 
@@ -408,8 +403,15 @@ Art. 21
 Regolamento relativo all’utilizzazione; provvedimenti amministrativi
 
 L’Archivio federale emana un regolamento relativo all’utilizzazione. In esso può
-segnatamente prevedere che alle persone che abbiano violato in modo grave le disposizioni della presente legge o il regolamento relativo all’utilizzazione venga negato
-l’accesso all’Archivio federale.
+segnatamente prevedere che alle persone che abbiano violato in modo grave le
+6
+
+Archiviazione - LF
+
+152.1
+
+disposizioni della presente legge o il regolamento relativo all’utilizzazione venga
+negato l’accesso all’Archivio federale.
 Art. 22
 
 Esemplari giustificativi
@@ -417,17 +419,11 @@ Esemplari giustificativi
 Un esemplare giustificativo di tutti i lavori e di tutte le pubblicazioni che si fondano
 interamente o parzialmente sugli archivi dell’Archivio federale deve essere consegnato gratuitamente a quest’ultimo.
 
-6
-
-Archiviazione - LF
-
-152.1
-
 Sezione 5: Disposizione penale
 Art. 23
 Chiunque rende note informazioni provenienti da archivi soggetti al termine di protezione o in altro modo espressamente sottratti alla pubblicazione è punito con
-l’arresto o con la multa, sempre che non si sia in presenza di una fattispecie penale più
-grave.
+l’arresto o con la multa, sempre che non si sia in presenza di una fattispecie penale
+più grave.
 
 Sezione 6: Disposizioni finali
 Art. 24
@@ -436,14 +432,14 @@ Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
 2 Disciplina le modalità di versamento e di archiviazione di documenti di servizio di
-
 persone che, in virtù di un mandato, esercitano un’attività di diritto privato per conto
 della Confederazione.
+
 Art. 25
 
 Modifica del diritto vigente
 
-La legge federale del 19 giugno 19925 sulla protezione dei dati è modificata come
+La legge federale del 19 giugno 19927 sulla protezione dei dati è modificata come
 segue:
 Art. 36 cpv. 2
 Abrogato
@@ -451,14 +447,27 @@ Art. 26
 
 Disposizione transitoria
 
-1 Le disposizioni della presente legge sostituiscono quelle del decreto federale del 9
+1 Le disposizioni della presente legge sostituiscono quelle del decreto federale del
 
-ottobre 19926 concernente la consultazione dei documenti del Ministero pubblico
+9 ottobre 19928 concernente la consultazione dei documenti del Ministero pubblico
 della Confederazione, una volta scaduta la durata di validità di detto decreto.
+
+7
+8
+
+RS 235.1. La modificazione qui appresso è stata inserita nella LF menzionata.
+RS 172.213.54
+
+7
+
+152.1
+
+Diritti fondamentali
+
 2 I documenti di cui nel citato decreto non possono essere consultati dall’ammini-
 
-strazione per 50 anni a decorrere dalla data dell’ultimo documento di una pratica o di
-un fascicolo.
+strazione per 50 anni a decorrere dalla data dell’ultimo documento di una pratica o
+di un fascicolo.
 Art. 27
 
 Referendum ed entrata in vigore
@@ -466,19 +475,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° ottobre 19997
-5
-6
-7
+Data dell’entrata in vigore: 1° ottobre 19999
 
-RS 235.1. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 172.213.54
-DF dell'8 sett. 1999 (RU 1999 2250).
-
-7
-
-152.1
+9
 
 8
 
-Diritti fondamentali
+DF dell’8 sett. 1999 (RU 1999 2250).
