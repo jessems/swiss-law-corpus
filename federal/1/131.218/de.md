@@ -4,8 +4,8 @@ sr: "131.218"
 eli: "https://fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga"
 title: "Verfassung des Kantons Zug, vom 31. Januar 1894"
 lang: "de"
-version: "2001-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20011211/de/pdf-a/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20011211-de-pdf-a.pdf"
+version: "2003-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20030312/de/pdf-a/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20030312-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Zug
 
 131.218
 
-vom 31. Januar 1894 (Stand am 28. Dezember 2001)
+vom 31. Januar 1894 (Stand am 1. April 2003)
 
 I. Titel: Allgemeine Grundsätze
 §1
@@ -1079,10 +1079,11 @@ die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der Rechnungspr�
 2 Bei diesen Wahlen muss, sobald in einem Wahlkreis mehr als zwei Mitglieder in
 
 die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
-3–5 ...92
+3 Die Mitglieder der Gerichte werden im Majorzverfahren gewählt.92
+4–5 ...93
 
 V. Titel: Bestimmungen betreffend Verfassungsrevision
-§ 7993
+§ 7994
 1 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 2 Die Revision wird auf dem Weg der Gesetzgebung vorgenommen. Wird die Revi-
 
@@ -1091,18 +1092,12 @@ sion durch ein Volksbegehren verlangt (Verfassungsinitiative), gelten die Vorsch
 4 Dem Kantonsrat steht das Recht zu, eine Verfassungs-Revision in ihrer Gesamtheit
 
 oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
-§§ 80–8394
-§ 8495
-1 Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind auf dem
-
-Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für den Fall von
-Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausser-
 
 91
 92
+
 93
 94
-95
 
 20
 
@@ -1110,10 +1105,10 @@ Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
 Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss
-vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 3, 2002 6686).
+Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
+19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss
 vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 
@@ -1121,7 +1116,12 @@ vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 
 Zug
 
-ordentlicher sachlicher und zeitlicher Dringlichkeit im vorgeschriebenen Verfahren
+§§ 80–8395
+§ 8496
+1 Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind auf dem
+
+Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für den Fall von
+Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausserordentlicher sachlicher und zeitlicher Dringlichkeit im vorgeschriebenen Verfahren
 und mit den ordentlichen Mitteln nicht bewältigt werden können.
 2 In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend
 
@@ -1146,23 +1146,21 @@ zu revidieren.
 3 Für die Vorberatung dieser Gesetzesentwürfe hat der Kantonsrat eigene Kommis-
 
 sionen zu bezeichnen.
-§ 396
+§ 397
 Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht,
 fallen auch Personen weiblichen Geschlechtes unter diese Bestimmung, soweit sich
 nicht ausdrücklich oder aus dem Zweck etwas anderes ergibt.
-§ 497
-1 Bis zum Erlass eines Gesetzes findet die Überweisung in Strafsachen durch den
-Kantonsgerichtspräsidenten auf Antrag der Untersuchungsbeamten statt.
-2 Gegen dessen Entscheide ist innert fünf Tagen Rekurs an die in § 66 vorgesehene
 
-Kommission zulässig. Der Entscheid des Gerichtspräsidenten bleibt bis zur Erledigung des Rekurses vollziehbar.
-
+95
 96
 97
 
+Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss
+vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 Angenommen in der Volksabstimmung vom 7. Febr. 1971. Gewährleistungsbeschluss
 vom 10. Juni 1971 (BBl 1971 I 1514 1344).
-Dahingefallen infolge der Strafprozessordnung für den Kanton Zug vom 3. Okt. 1940.
 
 21
 
@@ -1170,6 +1168,12 @@ Dahingefallen infolge der Strafprozessordnung für den Kanton Zug vom 3. Okt. 19
 
 Kantonsverfassungen
 
+§ 498
+1 Bis zum Erlass eines Gesetzes findet die Überweisung in Strafsachen durch den
+Kantonsgerichtspräsidenten auf Antrag der Untersuchungsbeamten statt.
+2 Gegen dessen Entscheide ist innert fünf Tagen Rekurs an die in § 66 vorgesehene
+
+Kommission zulässig. Der Entscheid des Gerichtspräsidenten bleibt bis zur Erledigung des Rekurses vollziehbar.
 §5
 1 Der Kantonsrat wird unmittelbar nach Annahme der Verfassung die Zeitpunkte
 
@@ -1178,15 +1182,17 @@ werden sollen und wird deren erstmalige Amtsdauer bestimmen.
 2 Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur gleichen
 
 Zeit stattfinden.
-§ 698
+§ 699
 Bis zum Inkrafttreten des in § 78 vorgesehenen Gesetzes über das proportionale
 Wahlverfahren ist dieses Verfahren durch eine vom Regierungsrat zu erlassende
 Wahlverordnung zu regeln.
 
 98
+99
 
 22
 
+Dahingefallen infolge der Strafprozessordnung für den Kanton Zug vom 3. Okt. 1940.
 Dahingefallen infolge des Gesetzes vom 17. April 1902 betreffend das Verfahren bei
 Wahlen und Abstimmungen.
 
@@ -1322,6 +1328,7 @@ Gerichte
 – Amtsdauer 77 2
 – Ausnahmegerichte, Verbot 6
 – Friedensrichter 49–51
+– Jugendgerichte 56
 – Kantonsgericht
 – Mitglieder und Ersatzmitglieder, Wahl
 31d
@@ -1338,6 +1345,7 @@ Wahl 41l
 – Zusammensetzung, Aufgaben 54
 – Recht auf verfassungsmässigen Richter 6
 – Rechtsschutz des Justizpersonals 632
+– Schiedsgerichte 6, 57
 – Strafgericht
 – Zusammensetzung 41l, 53 1
 – Verwaltungsgericht
@@ -1346,14 +1354,13 @@ Wahl 41l
 – Präsident, Wahl 41l
 – ausserordentliche Ersatzmitglieder,
 Wahl 41l
-– Zusammensetzung, Funktion 55
-– Schiedsgerichte 6, 57
 
 24
 
 Kantonsverfassungen
 
-– Jugendgerichte 56
+– Zusammensetzung, Funktion 55
+– Wahl der Mitglieder 78 3
 Gesetze
 – Gleichheit vor dem Gesetz 5
 – Gesetzgebung
