@@ -4,8 +4,8 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/253"
 title: "Verordnung vom 16. Dezember 2000 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich)"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20010401-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technischen Hochschule Zürich
 414.133.1
 
 (Doktoratsverordnung ETHZ)
-vom 16. Dezember 2000 (Stand am 17. Juli 2001)
+vom 16. Dezember 2000 (Stand am 28. Januar 2003)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
@@ -47,31 +47,23 @@ Wissenschaften.
 
 2 Die ETHZ gibt ihre Doktorpromotionen öffentlich bekannt.
 
-Art. 3
+Art. 32
 
 Doktortitel
 
-1 Die ETHZ verleiht die folgenden Doktortitel:
+1 Die ETHZ verleiht den Doktortitel: «Doktor oder Doktorin der Wissenschaften
 
-a.
+(Dr. sc. ETH Zürich)».
+2 Ehrendoktoren oder Ehrendoktorinnen erhalten den Doktortitel mit dem Zusatz
 
-Doktor oder Doktorin der technischen Wissenschaften (Dr. sc. techn.);
-
-b.
-
-Doktor oder Doktorin der Naturwissenschaften (Dr. sc. nat.);
-
-c.
-
-Doktor oder Doktorin der Mathematik (Dr. sc. math.)
-
-2 Ehrendoktoren oder Ehrendoktorinnen erhalten einen Doktortitel der ETHZ mit
-
-dem Zusatz ehrenhalber oder honoris causa.
+«ehrenhalber» oder «honoris causa».
 
 AS 2001 1665
 1
 SR 414.110
+2
+Fassung gemäss Ziff. I der V der Schulleitung der ETHZ vom 3. Dez. 2002
+(AS 2003 209).
 
 1
 
@@ -88,7 +80,7 @@ Disziplinenübergreifendes Doktorat
 arbeiten durchgeführt werden.
 2 Der Rektor oder die Rektorin legt für disziplinenübergreifende Doktorarbeiten auf
 
-Antrag des Doktoratsausschusses des federführenden Departements einen der Doktortitel nach Artikel 3 Absatz 1 fest.
+Antrag des Doktoratsausschusses des federführenden Departements einen der Doktortitel nach Artikel 3 Absatz 1 fest.3
 3 Bei sämtlichen Entscheidungsverfahren ist jeweils dasjenige Departement federführend, in welchem der oder die Doktorierende eingeschrieben ist.
 4 Die weiteren beteiligten Departemente sind in sämtliche Entscheidungsverfahren
 
@@ -109,7 +101,7 @@ Um das Doktorat an der ETH Zürich können sich bewerben:
 a.
 
 Inhaber und Inhaberinnen eines ETH-Diploms, des eidgenössischen Apothekerdiploms sowie eines ingenieur- oder naturwissenschaftlichen Abschlussdiploms einer schweizerischen Universität im Sinne von Artikel 11 Absatz 1
-des Universitätsförderungsgesetzes vom 8. Oktober 19992 oder einer Hochschule, mit der ein entsprechendes Abkommen geschlossen wurde;
+des Universitätsförderungsgesetzes vom 8. Oktober 19994 oder einer Hochschule, mit der ein entsprechendes Abkommen geschlossen wurde;
 
 b.
 
@@ -132,10 +124,12 @@ Voraussetzung
 1 Interessenten und Interessentinnen haben sich bei einem gewählten Professor oder
 
 einer gewählten Professorin, einem hauptamtlich an der ETHZ tätigen Titularprofessor oder Privatdozenten oder einer hauptamtlich an der ETHZ tätigen Titularprofessorin oder Privatdozentin zu bewerben. Die schriftliche Zusage, die Doktorarbeit zu
-2
+3
+4
 
 2
 
+Dieser Absatz ist heute gegenstandslos.
 SR 414.20
 
 Doktoratsverordnung ETHZ
@@ -251,7 +245,8 @@ Art. 13
 
 Thema
 
-Thema der Doktorarbeit soll schwerpunktmässig zu den Lehr- und Forschungsgebieten der ETHZ gehören und kann disziplinübergreifend sein.
+Thema der Doktorarbeit soll schwerpunktmässig zu den Lehr- und
+Forschungsgebieten der ETHZ gehören und kann disziplinübergreifend sein.
 
 4
 
@@ -281,7 +276,9 @@ Regel nicht später als ein Jahr vor dem geplanten Abschluss der Doktorarbeit ei
 Korreferenten oder eine Korreferentin und meldet diese dem Rektor bzw. der Rektorin. Weitere Experten können im Verlaufe des Promotionsverfahrens bestimmt werden.
 5 Doktorierende erstatten dem Leiter oder der Leiterin auf eigenes Begehren oder auf
 
-Verlangen des Leiters oder der Leiterin über den Fortgang ihrer Arbeit jährlich einen schriftlichen Bericht. Der Leiter oder die Leiterin nimmt dazu umgehend schriftlich Stellung.
+Verlangen des Leiters oder der Leiterin über den Fortgang ihrer Arbeit jährlich
+einen schriftlichen Bericht. Der Leiter oder die Leiterin nimmt dazu umgehend
+schriftlich Stellung.
 Art. 15
 
 Ausführung der Doktorarbeit
@@ -478,9 +475,9 @@ a.
 
 den Namen des oder der Doktorierten;
 
-b.
+b.5
 
-die Bezeichnung des Doktortitels;
+den Doktortitel;
 
 c.
 
@@ -494,19 +491,24 @@ das Siegel der ETHZ.
 
 rierten anlässlich der ersten Promotionsfeier nach Ablieferung der Pflichtexemplare
 übergeben.
+
+5
+
+8
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHZ vom 3. Dez. 2002
+(AS 2003 209).
+
+414.133.1
+
+Doktoratsverordnung ETHZ
+
 Art. 29
 
 Führen des Doktortitels
 
 Nach Ablieferung der Pflichtexemplare erhält der oder die Doktorierte eine Bestätigung, die auch zum Führen des Doktortitels berechtigt.
-
-8
-
-Doktoratsverordnung ETHZ
-
 Art. 30
-
-414.133.1
 
 Gebühr
 
@@ -536,13 +538,24 @@ Personalrecht, sofern diese bei der Dienstausübung gemacht wurde.
 
 4. Kapitel: Ehrenpromotion
 Art. 33
-1 Die ETHZ verleiht das Ehrendoktorat, wenn es die ordentlichen und ausserordent-
+1 Die
 
-lichen Professoren und Professorinnen sowie die Assistenzprofessoren und -professorinnen eines Departements einstimmig beantragen und wenn die Departementsvorsteherkonferenz dem Antrag mit einfachem Mehr zugestimmt hat. Die Abstimmungen sind geheim; Stimmenthaltung ist zulässig.
-2 Das Promotionsverfahren ist in einer Weisung des Rektors bzw. der Rektorin näher geregelt.
+ETHZ verleiht das Ehrendoktorat, wenn es die ordentlichen und ausserordentlichen Professoren und Professorinnen sowie die Assistenzprofessoren und
+-professorinnen eines Departements einstimmig beantragen und wenn die Departementsvorsteherkonferenz dem Antrag mit einfachem Mehr zugestimmt hat. Die Abstimmungen sind geheim; Stimmenthaltung ist zulässig.
+2 Das Promotionsverfahren ist in einer Weisung des
+
+Rektors bzw. der Rektorin
+
+näher geregelt.
 3 Der Rektor bzw. die Rektorin nimmt die Ehrenpromotionen bei einem akademi-
 
 schen Anlass vor.
+
+9
+
+414.133.1
+
+Hochschule
 
 5. Kapitel: Rechtspflege
 Art. 34
@@ -550,12 +563,6 @@ Art. 34
 
 Verwaltungsbeschwerde angefochten werden.
 2 Beschwerdeinstanz ist der ETH-Rat.
-
-9
-
-414.133.1
-
-Hochschule
 
 6. Kapitel: Schlussbestimmungen
 Art. 35
@@ -599,7 +606,7 @@ Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Doktoratsverordnung ETHZ vom 13. November 19913 wird aufgehoben.
+Die Doktoratsverordnung ETHZ vom 13. November 19916 wird aufgehoben.
 Art. 37
 
 Übergangsbestimmungen
@@ -609,14 +616,38 @@ Art. 37
 herige Recht.
 2 Nach dem bisherigen Recht erlassene Zulassungsverfügungen bleiben gültig.
 
+6
+
+10
+
+[AS 1991 2567]
+
+Doktoratsverordnung ETHZ
+
+Art. 37a7
+
+414.133.1
+
+Übergangsbestimmung zur Änderung vom 3. Dezember 2002
+
+Personen, die vor dem 1. Januar 2003 als Doktorierende an der ETH Zürich aufgenommen worden sind, haben mit der Anmeldung zur Doktorprüfung zu erklären, ob
+sie ein Doktordiplom mit der Bezeichnung nach bisherigem Recht oder ein solches
+nach neuem Recht erhalten wollen.
 Art. 38
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2001 in Kraft.
 
-3
+7
 
-10
+Eingefügt durch Ziff. I der V der Schulleitung der ETHZ vom 3. Dez. 2002
+(AS 2003 209).
 
-[AS 1991 2567]
+11
+
+414.133.1
+
+12
+
+Hochschule
