@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20030101-de-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20031101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 24. Dezember 2002)
+vom 6. Oktober 1986 (Stand am 28. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -86,7 +86,8 @@ Arbeitsmarkt und Arbeitsbeschaffung
 3 Für Ausländer, die vom Abkommen vom 21. Juni 20014 zur Änderung des Über-
 
 einkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) erfasst werden, gilt diese Verordnung nur soweit
-sie eine vorteilhaftere Rechtsstellung vorsieht oder das EFTA-Übereinkommen keine abweichende Bestimmung enthält.5
+sie eine vorteilhaftere Rechtsstellung vorsieht oder das EFTA-Übereinkommen
+keine abweichende Bestimmung enthält.5
 Art. 3
 
 Beschränkte Geltung der Verordnung
@@ -138,8 +139,7 @@ hier umschriebene Funktion ausüben:
 
 a.
 
-Angehörige diplomatischer und ständiger Missionen und konsularischer
-Posten, die einen vom Eidgenössischen Departement für auswärtige Angelegenheiten ausgestellten Ausweis besitzen;
+Angehörige diplomatischer und ständiger Missionen und konsularischer Posten, die einen vom Eidgenössischen Departement für auswärtige Angelegenheiten ausgestellten Ausweis besitzen;
 
 b.
 
@@ -173,7 +173,8 @@ ausgestellten Ausweis besitzt.
 
 e.
 
-Beamte ausländischer Verwaltungen, die ihren Dienstort in der Schweiz haben;
+Beamte ausländischer Verwaltungen, die ihren Dienstort in der Schweiz
+haben;
 
 f.
 
@@ -225,14 +226,12 @@ b.
 Ausländer, die sich weniger als ein Jahr vorübergehend in der Schweiz aufhalten;
 
 c.12 Asylsuchende;
+
 10
 11
-12
 
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
 
 3
 
@@ -283,11 +282,10 @@ den orts- und berufsüblichen Lohn- und Arbeitsbedingungen zu leisten.
 Niederlassungsbewilligung. Gleichgestellt sind die in Artikel 3 aufgezählten Personen sowie ausländische Jugendliche, die mit ihren Eltern in die Schweiz eingereist
 sind, hier die Schulen besucht haben und eine Lehre antreten.16
 3 Geht es um die erstmalige Erwerbstätigkeit, so haben neben den einheimischen
-
 Arbeitskräften diejenigen stellensuchenden Ausländer den Vorrang, die sich bereits
 in der Schweiz aufhalten und zur Erwerbstätigkeit berechtigt sind.
-4 Bei Gesuchen für eine erstmalige Erwerbstätigkeit muss der Arbeitgeber auf Verlangen nachweisen, dass er:
 
+12
 13
 14
 15
@@ -295,6 +293,8 @@ in der Schweiz aufhalten und zur Erwerbstätigkeit berechtigt sind.
 
 4
 
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
@@ -307,6 +307,9 @@ Begrenzung der Zahl der Ausländer
 
 823.21
 
+4 Bei Gesuchen für eine erstmalige Erwerbstätigkeit muss der Arbeitgeber auf Ver-
+
+langen nachweisen, dass er:
 a.
 
 alle zumutbaren Anstrengungen unternommen hat, um eine Arbeitskraft auf
@@ -329,7 +332,8 @@ als Führungskräfte oder qualifizierte Fachleute international tätiger Unterne
 
 b.
 
-als Führungskräfte oder hochqualifizierte Fachleute, die für bedeutende Forschungsprojekte in Unternehmungen und Forschungsinstituten unentbehrlich oder für die Erfüllung ausserordentlicher Aufgaben unerlässlich sind.17
+als Führungskräfte oder hochqualifizierte Fachleute, die für bedeutende Forschungsprojekte in Unternehmungen und Forschungsinstituten unentbehrlich
+oder für die Erfüllung ausserordentlicher Aufgaben unerlässlich sind.17
 
 5bis Bei Gesuchen um eine erstmalige Erwerbstätigkeit gilt Absatz 3 nicht für den
 
@@ -337,7 +341,8 @@ Ehegatten eines Ausländers und seine Kinder, wenn sie eine Aufenthaltsbewilligu
 im Rahmen des Familiennachzugs erhalten haben (Art. 38 und 39).18
 6 Ausnahmen vom Vorrang der inländischen Arbeitnehmer sind möglich bei Bewil-
 
-ligungen zur erstmaligen Erwerbstätigkeit ausländischer Arbeitnehmer, die für begrenzte Zeit zur Aus- oder Weiterbildung einreisen wollen.19
+ligungen zur erstmaligen Erwerbstätigkeit ausländischer Arbeitnehmer, die für
+begrenzte Zeit zur Aus- oder Weiterbildung einreisen wollen.19
 Art. 820
 
 Prioritäten für die Rekrutierung
@@ -353,6 +358,7 @@ Bewilligung für eine zeitlich begrenzte Tätigkeit gemäss den von der Schweiz 
 3 Die Arbeitsmarktbehörden können im Vorentscheid zu Bewilligungen (Art. 42)
 
 Ausnahmen von Absatz 1 verfügen, wenn es sich:
+a.
 
 17
 18
@@ -362,14 +368,8 @@ Ausnahmen von Absatz 1 verfügen, wenn es sich:
 22
 23
 
-a.
-
 um qualifizierte Arbeitskräfte handelt und besondere Gründe eine Ausnahme
 rechtfertigen;
-
-b.
-
-um Personen handelt, die im Rahmen von schweizerischen Hilfs- und Entwicklungsprojekten über die wirtschaftliche oder technische Zusammenarbeit ein Weiterbildungsprogramm absolvieren;
 
 Fassung gemäss Ziff. I der V vom 21. April 1993 (AS 1993 1460).
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
@@ -383,17 +383,22 @@ Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1778).
 
 823.21
 
-c.
-
 Arbeitsmarkt und Arbeitsbeschaffung
+
+b.
+
+um Personen handelt, die im Rahmen von schweizerischen Hilfs- und Entwicklungsprojekten über die wirtschaftliche oder technische Zusammenarbeit ein Weiterbildungsprogramm absolvieren;
+
+c.
 
 um Künstler, Artisten und Cabaret-Tänzerinnen handelt, die sich innerhalb
 eines Kalenderjahres insgesamt längstens acht Monate in der Schweiz aufhalten.
 
-4 ... 24
+4 ...24
 5 Eine Grenzgängerbewilligung kann nur Ausländern erteilt werden, die ein Recht
+
 auf dauerhafte Anwesenheit in einem Nachbarstaat besitzen.25
-6 ... 26
+6 ...26
 
 Art. 9
 
@@ -405,14 +410,11 @@ dieselben orts- und berufsüblichen Lohn- und Arbeitsbedingungen bietet wie den
 Schweizern und der Ausländer angemessen gegen die wirtschaftlichen Folgen von
 Krankheit gesichert ist.
 2 Die orts- und berufsüblichen Lohn- und Arbeitsbedingungen bestimmen sich nach
-
 den gesetzlichen Vorschriften, den Lohn- und Arbeitsbedingungen für die gleiche
 Arbeit im selben Betrieb und in derselben Branche sowie den Gesamt- und Normalarbeitsverträgen. Die Ergebnisse der zweijährlichen Lohnerhebungen des Bundesamtes für Statistik sind mitzuberücksichtigen.27
 3 Der Arbeitgeber muss der Arbeitsmarktbehörde einen schriftlichen Arbeitsvertrag
-
 einreichen.28
 4 Reist ein Ausländer erstmals zur Erwerbstätigkeit in die Schweiz ein, so muss der
-
 Arbeitgeber mit ihm schriftlich vereinbart haben, wer die Reisekosten trägt. In der
 Regel muss der Arbeitgeber die Kosten für die Einreise übernehmen.
 5 Eine Bewilligung an eine Cabaret-Tänzerin (Art. 20 Abs. 3) kann nur erteilt werden, wenn:
@@ -457,12 +459,15 @@ Art. 10
 
 Sorgfaltspflicht
 
-1 Der Arbeitgeber darf keinen Ausländer eine Stelle antreten lassen, ohne sich vor-
+1 Der Arbeitgeber darf keinen Ausländer eine Stelle antreten lassen, ohne sich vorher
 
-her durch Einsicht in den Ausländerausweis oder Nachfrage bei der Fremdenpolizeibehörde zu vergewissern, dass der Arbeitnehmer zum Antritt dieser Stelle berechtigt ist.
-2 Der Ausländer muss dem Arbeitgeber seinen Ausländerausweis unaufgefordert
+durch Einsicht in den Ausländerausweis oder Nachfrage bei der Fremdenpolizeibehörde zu vergewissern, dass der Arbeitnehmer zum Antritt dieser Stelle berechtigt
+ist.
+2 Der Ausländer
+
+muss dem Arbeitgeber seinen Ausländerausweis unaufgefordert
+
 vorlegen.
-
 Art. 11
 
 Unterkunft
@@ -485,7 +490,7 @@ eine Erwerbstätigkeit aufnehmen;
 
 b.
 
-... 30
+...30
 
 c.
 
@@ -547,12 +552,25 @@ Monate in der Schweiz erwerbstätig sind, sofern:
 1. Dauer und Zweck des Aufenthaltes zum vornherein feststehen,
 2.36 sie nicht einen andern solchen Ausländer im gleichen Betrieb ersetzen
 (Rotation),
-3.- 4. ... 37
+3.–4. ...37
 5.38 die Zahl dieser kurzfristig beschäftigten Ausländer nur in begründeten
-Ausnahmefällen einen Viertel des gesamten Personalbestandes im Betrieb überschreitet;
+Ausnahmefällen einen Viertel des gesamten Personalbestandes im
+Betrieb überschreitet;
+
+34
+35
+36
+37
+38
+39
+40
+
+8
+
 e.
 
-liechtensteinische Landesbürger, die keinen Anspruch auf Bewilligung haben;
+liechtensteinische Landesbürger, die keinen Anspruch auf Bewilligung
+haben;
 
 f.
 
@@ -564,23 +582,15 @@ Ausländer, denen während des Asylverfahrens eine vorläufige unselbständige E
 
 h.
 
-... 39
+...39
 
-i.40 Ausländer, die sich vorübergehend im Auftrag des Arbeitgebers oder zu
+i.40
+
+Ausländer, die sich vorübergehend im Auftrag des Arbeitgebers oder zu
 Weiterbildungszwecken für höchstens vier Jahre im Ausland aufgehalten
 haben, wenn die kantonale Fremdenpolizeibehörde im Einvernehmen mit
 der kantonalen Arbeitsmarktbehörde vor der Ausreise eine Zusicherung für
 die Wiedereinreise erteilt hat;
-
-34
-35
-36
-37
-38
-39
-40
-
-8
 
 k.
 
@@ -640,7 +650,6 @@ Höchstzahlen für die Kantone
 
 gungen im Rahmen der Höchstzahlen nach Anhang 1 Absatz 1 Buchstaben a erteilen.46
 2 Neu eingereiste Jahresaufenthalter, die in einem andern als ihrem Wohnsitzkanton
-
 arbeiten, werden der Höchstzahl desjenigen Kantons zugerechnet, der das Einverständnis nach Artikel 8 ANAG gibt.
 
 41
@@ -665,7 +674,7 @@ Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-3 ... 47
+3 ...47
 4 Für zeitlich begrenzte Tätigkeiten können die Kantone befristete Verfügungen für
 
 Jahresbewilligungen erlassen.48
@@ -675,39 +684,36 @@ Höchstzahl für den Bund
 
 1 Die Höchstzahl für den Bund ist in Anhang 1 Absatz 1 Buchstabe b aufgeführt.49
 2 Sie dient dem Ausgleich der wirtschaftlichen und arbeitsmartklichen Bedürfnisse
-
 zwischen den Kantonen.50
-3 Das Bundesamt für Ausländerfragen (BFA) kann die Höchstzahl des Bundes für
-
-Jahresbewilligungen auf Gesuch hin unter den Kantonen aufteilen. Es berücksichtigt
-dabei die Bedürfnisse der Kantone und das gesamtwirtschaftliche Interesse während
-der ganzen Kontingentsperiode.51
-4 ... 52
-5 ...53
+3 Das Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)51 kann
+die Höchstzahl des Bundes für Jahresbewilligungen auf Gesuch hin unter den Kantonen aufteilen. Es berücksichtigt dabei die Bedürfnisse der Kantone und das
+gesamtwirtschaftliche Interesse während der ganzen Kontingentsperiode.52
+4 ...53
+5 ...54
 
 3. Abschnitt: ...
-Art. 16 - 1954
+Art. 16–1955
 
 4. Abschnitt: Kurzaufenthalter
-Art. 2055
+Art. 2056
 
 Höchstzahlen für die Kantone
 
 1 Für befristete Aufenthalte bis zu einem Jahr können die Kantone Bewilligungen für
 
-Kurzaufenthalter im Rahmen der Höchstzahlen nach Anhang 2 Absatz 1 Buchstabe
-a erteilen.56
-
+Kurzaufenthalter im Rahmen der Höchstzahlen nach Anhang 2 Absatz 1 Buchstabe a erteilen.57
 47
 48
 49
 50
 51
+
 52
 53
 54
 55
 56
+57
 
 10
 
@@ -718,6 +724,8 @@ Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Erlass vorgenommen.
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
@@ -732,18 +740,18 @@ Begrenzung der Zahl der Ausländer
 
 823.21
 
-2 ... 57
+2 ...58
 3 Unabhängig von den in Anhang 2 festgelegten Höchstzahlen können die Kantone
+
 im Rahmen der nach Absatz 4 festgelegten Höchstzahl Aufenthaltsbewilligungen für
 höchstens acht Monate pro Kalenderjahr an Cabaret-Tänzerinnen erteilen, die eine
 Darbietung vortragen; der Aufenthalt ohne Erwerbstätigkeit in der Schweiz wird an
-diese Frist angerechnet und darf höchstens einen Monat betragen.58
-4 Die Kantone legen gemäss den Weisungen des Eidgenössischen Justiz- und Poli-
-
-zeidepartementes die Höchstzahl von Cabaret-Tänzerinnen nach Absatz 3 fest, die
+diese Frist angerechnet und darf höchstens einen Monat betragen.59
+4 Die Kantone legen gemäss den Weisungen des Eidgenössischen Justiz- und Polizeidepartementes die Höchstzahl von Cabaret-Tänzerinnen nach Absatz 3 fest, die
 von den Betrieben angestellt werden können; das Departement bestimmt die Fälle,
-die dem BFA zur Genehmigung (Art. 50 Bst. a) vorgelegt werden müssen.59
-Art. 2160
+die dem IMES zur Genehmigung (Art. 50 Bst. a) vorgelegt werden müssen.60
+
+Art. 2161
 
 Höchstzahl für den Bund
 
@@ -751,7 +759,7 @@ Höchstzahl für den Bund
 2 Sie dient dem Ausgleich der wirtschaftlichen und arbeitsmarktlichen Bedürfnisse
 
 zwischen den Kantonen.
-3 Das BFA kann die Höchstzahl des Bundes für Kurzaufenthalterbewilligungen auf
+3 Das IMES kann die Höchstzahl des Bundes für Kurzaufenthalterbewilligungen auf
 
 Gesuch hin unter den Kantonen aufteilen. Es berücksichtigt dabei die Bedürfnisse
 der Kantone und das gesamtwirtschaftliche Interesse während der ganzen Kontingentsperiode.
@@ -761,32 +769,10 @@ Art. 22
 1 Die Höchstzahlen der Bewilligungen richten sich nach den Stagiaires-Abkommen
 
 und zwischenstaatlichen Verwaltungsvereinbarungen.
-2 Das BFA61
+2 Das
 
-kann, zulasten dieser Höchstzahlen, für Aufenthalte von höchstens
+IMES kann, zulasten dieser Höchstzahlen, für Aufenthalte von höchstens
 zwölf Monaten Verfügungen erlassen für Bewilligungen an Stagiaires.
-
-57
-58
-59
-60
-61
-
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869). Fassung gemäss Ziff. I
-der V vom 30. Okt. 2002 (AS 2002 3571).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869). Fassung gemäss Ziff. I
-der V vom 25. Febr. 1998 (AS 1998 860).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-Ausdruck gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860). Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-
-11
-
-823.21
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 6. Abschnitt: Grenzgänger
 Art. 23
@@ -796,9 +782,28 @@ Bewilligung
 1 Wer als Grenzgänger eine Erwerbstätigkeit ausüben will, braucht eine Grenzgän-
 
 gerbewilligung. Die erstmalige Bewilligung wird in der Regel für ein Jahr erteilt.62
-1bis Hat der Grenzgänger seit fünf Jahren ununterbrochen eine Erwerbstätigkeit aus-
+58
+59
+60
+61
+62
 
-geübt, so darf die Verlängerung der Bewilligung nur verweigert werden, wenn
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869). Fassung gemäss Ziff. I
+der V vom 30. Okt. 2002 (AS 2002 3571).
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869). Fassung gemäss Ziff. I
+der V vom 25. Febr. 1998 (AS 1998 860).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 21. April 1993 (AS 1993 1460).
+
+11
+
+823.21
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
+1bis Hat der Grenzgänger seit fünf Jahren ununterbrochen eine Erwerbstätigkeit ausgeübt, so darf die Verlängerung der Bewilligung nur verweigert werden, wenn
 schwere Störungen des Arbeitsmarktes dies erfordern.63
 2 Die Grenzgängerbewilligung wird nur erteilt, wenn der Gesuchsteller seit mindes-
 
@@ -825,39 +830,44 @@ Voraussetzung in der Regel erfüllen.
 
 von Grenzgängern erlassen.
 
-62
-63
-64
-65
-
-12
-
-Fassung gemäss Ziff. I der V vom 21. April 1993 (AS 1993 1460).
-Eingefügt durch Ziff. I der V vom 21. April 1993 (AS 1993 1460).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
-
-Begrenzung der Zahl der Ausländer
-
-823.21
-
 7. Abschnitt:
 Verlängerung, Erneuerung, Aneinanderreihen von Bewilligungen
 Art. 25
 
 Verlängerung
 
-1 ... 66
+1 ...66
 1bis Jahresbewilligungen für zeitlich begrenzte Tätigkeiten nach Artikel 14 Absatz 4
-können aufgrund einer Verfügung der kantonalen Arbeitsmarktbehörde ohne Belastung des Kontingents verlängert werden.67
-2 - 3 ... 68
-4 Bewilligungen für Kurzaufenthalter nach Artikel 20 können ausnahmsweise beim
 
+können aufgrund einer Verfügung der kantonalen Arbeitsmarktbehörde ohne Belastung des Kontingents verlängert werden.67
+2–3 ...68
+4 Bewilligungen für Kurzaufenthalter nach Artikel 20 können ausnahmsweise beim
 gleichen Arbeitgeber auf insgesamt höchstens 24 Monate verlängert werden.69
+
+63
+64
+65
+66
+67
+68
+
+12
+
+Eingefügt durch Ziff. I der V vom 21. April 1993 (AS 1993 1460).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+Eingefügt durch Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+
+Begrenzung der Zahl der Ausländer
+
+823.21
+
 5 Stagiaires-Bewilligungen können ausnahmsweise aufgrund einer Verfügung des
 
-BFA um höchstens sechs Monate verlängert werden.
+IMES um höchstens sechs Monate verlängert werden.
 Art. 26
 
 Erneuerung
@@ -868,39 +878,16 @@ weiteres Mal erteilt werden.
 2 Ausnahmen sind insbesondere möglich, wenn es sich um eine jährlich wiederkeh-
 
 rende Tätigkeit handelt.
-3 Der Ausländer kann, ausser in berechtigten Ausnahmefällen, nur einmal eine Be-
+3 Der
 
-willigung für Kurzaufenthalter (Art. 20) oder eine Stagiairebewilligung (Art 22) zu
-einem Aufenthalt als Au-pair oder zu einer Aus- oder Weiterbildung erhalten.70
+Ausländer kann, ausser in berechtigten Ausnahmefällen, nur einmal eine
+Bewilligung für Kurzaufenthalter (Art. 20) oder eine Stagiairebewilligung (Art 22)
+zu einem Aufenthalt als Au-pair oder zu einer Aus- oder Weiterbildung erhalten.70
 4 Zwischen zwei Bewilligungen von längstens vier Monaten (Art. 13 Bst. d) muss
 sich der Ausländer mindestens zwei Monate im Ausland aufhalten.71
 5 Erstreckt sich die an eine Cabaret-Tänzerin erteilte Bewilligung für Kurzaufenthalter nach Artikel 20 Absatz 3 über zwei Kalenderjahre, darf der Gesamtaufenthalt
 acht Monate nicht überschreiten; die Ausländerin muss sich zwischen zwei Bewilligungen von höchstens acht Monaten mindestens zwei Monate in einem anderen
 Staat aufhalten.72
-
-66
-67
-68
-69
-70
-71
-72
-
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Eingefügt durch Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
-
-13
-
-823.21
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Art. 2773
 
@@ -920,11 +907,37 @@ Bewilligung für Stagiaires;
 
 d.
 
-... 75.
+...75.
 
 2 Der Ausländer muss sich zwischen zwei dieser Bewilligungen mindestens zwei
 
 Monate im Ausland aufhalten.76
+
+69
+70
+71
+72
+73
+74
+75
+76
+
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
+Fassung gemäss Ziff. I der V vom 5. Okt. 1987 (AS 1987 1334).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
+
+13
+
+823.21
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 8. Abschnitt: ...
 Art. 2877
@@ -933,42 +946,54 @@ Art. 2877
 Art. 29
 1 Der Ausländer braucht für den Stellen-, Berufs- und Kantonswechsel eine Bewilli-
 
-gung. Diese wird nur aufgrund einer Stellungnahme der zuständigen Arbeitsmarktbehörde erteilt. Bei Stagiaires ist eine Stellungnahme des BFA erforderlich.78
+gung. Diese wird nur aufgrund einer Stellungnahme der zuständigen Arbeitsmarktbehörde erteilt. Bei Stagiaires ist eine Stellungnahme des IMES erforderlich.78
 2 Die Bewilligung wird in der Regel nicht erteilt an:
-
-...79
 
 a.
 
-b.80 Jahresaufenthalter, denen die Bewilligung für eine bestimmte Tätigkeit erteilt worden ist;
+...79
+
+b.80
+
+Jahresaufenthalter, denen die Bewilligung für eine bestimmte Tätigkeit
+erteilt worden ist;
+
 c.
 
 Kurzaufenthalter;
 
 d.
 
-... 81.
+...81.
 
 3 Ausnahmen von Absatz 2 sind nur möglich, wenn wichtige Gründe eine Verweige-
 
 rung der Bewilligung als unzumutbar erscheinen lassen.82
-73
-74
-75
-76
+4 Der
+
+Stellen-, Berufs- und Kantonswechsel wird bewilligt, wenn der bisherige
+Arbeitsvertrag ordnungsgemäss aufgelöst worden ist und dem Antritt der neuen
+Stelle nach den Vorschriften des Bundes nichts entgegensteht.83
+4bis Hat der Grenzgänger seit fünf Jahren eine Erwerbstätigkeit ausgeübt, so darf der
+
+Stellen-, Berufs- und Kantonswechsel nur verweigert werden, wenn schwere Störungen des Arbeitsmarktes dies erfordern.84
+4ter Dem Grenzgänger wird der Kantonswechsel bewilligt, wenn er am neuen
+Arbeitsplatz für den gleichen Arbeitgeber tätig bleibt.85
+5 Stagiaires kann der Stellen- oder Kantonswechsel bewilligt werden, wenn Gründe
+der sprachlichen und beruflichen Weiterbildung es erfordern.
+
 77
 78
 79
 80
 81
 82
+83
+84
+85
 
 14
 
-Fassung gemäss Ziff. I der V vom 5. Okt. 1987 (AS 1987 1334).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
 Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
@@ -977,22 +1002,15 @@ Fassung gemäss Ziff. I der V vom 5. Okt. 1987 (AS 1987 1334).
 Eingefügt durch Ziff. I der V vom 5. Okt. 1987 (AS 1987 1334). Aufgehoben durch
 Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
 Fassung gemäss Ziff. I der V vom 21. Okt. 1992 (AS 1992 2040).
+Fassung gemäss Ziff. I der V vom 21. Okt. 1992 (AS 1992 2040).
+Eingefügt durch Ziff. I der V vom 21. April 1993 (AS 1993 1460). Fassung gemäss Ziff. I
+der V vom 20. Okt. 1993 (AS 1993 2944).
+Eingefügt durch Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
 
 Begrenzung der Zahl der Ausländer
 
 823.21
 
-4 Der Stellen-, Berufs- und Kantonswechsel wird bewilligt, wenn der bisherige Ar-
-
-beitsvertrag ordnungsgemäss aufgelöst worden ist und dem Antritt der neuen Stelle
-nach den Vorschriften des Bundes nichts entgegensteht.83
-4bis Hat der Grenzgänger seit fünf Jahren eine Erwerbstätigkeit ausgeübt, so darf der
-
-Stellen-, Berufs- und Kantonswechsel nur verweigert werden, wenn schwere Störungen des Arbeitsmarktes dies erfordern.84
-4ter Dem Grenzgänger wird der Kantonswechsel bewilligt, wenn er am neuen Arbeitsplatz für den gleichen Arbeitgeber tätig bleibt.85
-5 Stagiaires kann der Stellen- oder Kantonswechsel bewilligt werden, wenn Gründe
-
-der sprachlichen und beruflichen Weiterbildung es erfordern.
 6 Für den Berufswechsel beim gleichen Arbeitgeber braucht der Ausländer nach dem
 
 ersten Jahr keine Bewilligung, wenn nicht der Kanton eine Bewilligung vorschreibt.
@@ -1014,11 +1032,12 @@ innert 30 Tagen nach Aufnahme der Arbeit wieder ausgereist ist.
 
 der Gültigkeitsdauer der Aufenthaltszusicherung oder Einreisebewilligung bei der
 kantonalen Arbeitsmarktbehörde beantragen.
-3 Ein Gesuch für den Ersatz einer Cabaret-Tänzerin (Art. 20 Abs. 3) durch eine an-
+3 Ein Gesuch für den Ersatz einer Cabaret-Tänzerin (Art. 20 Abs. 3) durch eine
 
-dere, die aus dem Ausland einreist, wird nur zugelassen, wenn der Nachweis erbracht wird, dass die vorgesehene Tänzerin vor ihrer Einreise in die Schweiz auf den
-Stellenantritt verzichtet hat und wenn das Ersatzgesuch vor dem geplanten Datum
-der Aufnahme der Arbeit eingereicht worden ist.86
+andere, die aus dem Ausland einreist, wird nur zugelassen, wenn der Nachweis
+erbracht wird, dass die vorgesehene Tänzerin vor ihrer Einreise in die Schweiz auf
+den Stellenantritt verzichtet hat und wenn das Ersatzgesuch vor dem geplanten
+Datum der Aufnahme der Arbeit eingereicht worden ist.86
 
 3. Kapitel: Nichterwerbstätige Ausländer
 Art. 31
@@ -1027,23 +1046,8 @@ Schüler
 
 Schülern, die in der Schweiz eine Schule besuchen wollen, können Aufenthaltsbewilligungen erteilt werden, wenn:
 a.
-83
-84
-85
-86
 
 der Gesuchsteller allein einreist;
-Fassung gemäss Ziff. I der V vom 21. Okt. 1992 (AS 1992 2040).
-Eingefügt durch Ziff. I der V vom 21. April 1993 (AS 1993 1460). Fassung gemäss
-Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
-Eingefügt durch Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
-
-15
-
-823.21
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 b.
 
@@ -1056,6 +1060,10 @@ das Schulprogramm und die Mindeststundenzahl sowie die Dauer des Schulbesuchs fe
 
 d.87 die Schulleitung schriftlich bestätigt hat, dass der Gesuchsteller die Schule
 besuchen kann und über die für den Unterricht erforderlichen Sprachkenntnisse verfügt;
+
+86
+87
+
 e.
 
 der Gesuchsteller die notwendigen finanziellen Mittel hat;
@@ -1067,6 +1075,15 @@ für seine Betreuung gesorgt ist; und
 g.
 
 die Wiederausreise nach Beendigung des Schulbesuchs gesichert erscheint.
+
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+
+15
+
+823.21
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Art. 32
 
@@ -1095,7 +1112,8 @@ der Gesuchsteller die notwendigen finanziellen Mittel hat; und
 
 f.
 
-die Wiederausreise nach Beendigung des Studienaufenthalts gesichert erscheint.
+die Wiederausreise nach Beendigung des Studienaufenthalts gesichert
+erscheint.
 
 Art. 3389
 
@@ -1103,13 +1121,6 @@ Aufenthalte für medizinische Behandlungen
 
 Aufenthaltsbewilligungen für medizinische Behandlungen können erteilt werden,
 wenn:
-
-87
-88
-89
-
-16
-
 a.
 
 deren Notwendigkeit aufgrund eines ärztlichen Zeugnisses nachgewiesen
@@ -1123,15 +1134,7 @@ c.
 
 die notwendigen finanziellen Mittel vorhanden sind.
 
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-
-Begrenzung der Zahl der Ausländer
-
 Art. 34
-
-823.21
 
 Rentner
 
@@ -1158,7 +1161,25 @@ Art. 3591
 Pflegekinder
 
 Pflegekindern können Aufenthaltsbewilligungen erteilt werden, wenn die zivilrechtlichen Voraussetzungen für die Aufnahme von Pflegekindern erfüllt sind.
+
+88
+89
+90
+91
+
+16
+
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+Fassung gemäss Ziff. II der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4167).
+
+Begrenzung der Zahl der Ausländer
+
 Art. 36
+
+823.21
 
 Andere nichterwerbstätige Ausländer
 
@@ -1180,36 +1201,18 @@ Grundsatz
 
 gatten und der ledigen Kinder unter 18 Jahren, für die er zu sorgen hat, bewilligen.
 2 Kurzaufenthalter, Stagiaires, Studenten und Kurgäste dürfen ihre Familien in der
-
 Regel nicht nachziehen lassen.92
+
 Art. 39
-
-Voraussetzungen
-
 1 Dem
 
+Voraussetzungen
 Ausländer kann der Familiennachzug ohne Wartefrist bewilligt werden,
+
 wenn:93
 a.
 
-90
-91
-92
-93
-
 sein Aufenthalt und gegebenenfalls seine Erwerbstätigkeit gefestigt erscheinen;
-Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-Fassung gemäss Ziff. II der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4167).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
-
-17
-
-823.21
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 b.
 
@@ -1230,6 +1233,21 @@ Schweizerbürger in der gleichen Gegend gelten.
 
 Art. 4094
 
+92
+93
+94
+
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
+Aufgehoben durch Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
+
+17
+
+823.21
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
 5. Kapitel: Verfahren und Behörden
 1. Abschnitt: Verfahren der Arbeitsmarktbehörden
 Art. 41
@@ -1239,7 +1257,7 @@ Entscheid über die Erwerbstätigkeit
 1 Ist nicht offenkundig, dass die Tätigkeit eines Ausländers als Erwerbstätigkeit nach
 
 Artikel 6 gilt, so entscheidet die kantonale Arbeitsmarktbehörde darüber.
-2 In Zweifelsfällen legt die kantonale Arbeitsmarktbehörde den Fall dem BFA zum
+2 In Zweifelsfällen legt die kantonale Arbeitsmarktbehörde den Fall dem IMES zum
 
 Entscheid vor.
 Art. 42
@@ -1250,7 +1268,8 @@ Vorentscheid zu Bewilligungen
 
 erteilt, die ihn zu einer Erwerbstätigkeit berechtigt, verfügt die Arbeitsmarktbehörde,
 ob die Voraussetzungen zur Ausübung einer Erwerbstätigkeit (Art. 6–11) erfüllt
-sind. Ausserdem entscheidet sie je nach dem Gesuch, ob die Wirtschafts- und Arbeitsmarktlage es gestattet, dass:
+sind. Ausserdem entscheidet sie je nach dem Gesuch, ob die Wirtschafts- und
+Arbeitsmarktlage es gestattet, dass:
 a.
 
 ein Ausländer angestellt wird;
@@ -1268,32 +1287,27 @@ ein Ausländer ausnahmsweise eine selbständige Erwerbstätigkeit ausübt.
 
 seinen Aufenthalt unterbrochen hat und deshalb eine neue Bewilligung braucht.
 3 Die Arbeitsmarktbehörden können ihren Entscheid mit Bedingungen und Auflagen
-
 verknüpfen.
 4 Der Vorentscheid ist für die kantonale Fremdenpolizeibehörde verbindlich. Diese
 
 kann jedoch trotz einem positiven Vorentscheid die Bewilligung aus andern als wirtschaftlichen oder arbeitsmarktlichen Gründen verweigern.
-
-94
-
-18
-
-Aufgehoben durch Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
-
-Begrenzung der Zahl der Ausländer
-
-823.21
-
 5 Vorentscheide zu Jahresbewilligungen nach Artikel 14 und zu Bewilligungen für
-Kurzaufenthalter nach Artikel 20 leitet die kantonale Arbeitsmarktbehörde zur Zustimmung an das BFA weiter.95
+Kurzaufenthalter nach Artikel 20 leitet die kantonale Arbeitsmarktbehörde zur
+Zustimmung an das IMES weiter.95
 
 Art. 43
 
 Stellungnahme zu Bewilligungen
 
-1 Die kantonale Fremdenpolizeibehörde holt die Stellungnahme der kantonalen Ar-
+1 Die
 
-beitsmarktbehörde ein, bevor sie einem Ausländer:
+kantonale Fremdenpolizeibehörde holt die Stellungnahme der kantonalen
+Arbeitsmarktbehörde ein, bevor sie einem Ausländer:
+
+95
+
+18
+
 a.
 
 die Bewilligung, die ihn zu einer Erwerbstätigkeit berechtigt, verlängert;
@@ -1305,6 +1319,12 @@ den Stellen-, Berufs- oder Kantonswechsel bewilligt;
 c.
 
 eine regelmässige unselbständige oder eine selbständige Nebenerwerbstätigkeit bewilligt;
+Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+
+Begrenzung der Zahl der Ausländer
+
+823.21
 
 d.
 
@@ -1318,10 +1338,11 @@ f.97 das Einverständnis zur vorübergehenden Tätigkeit ausserhalb desjenigen
 Kantons erteilt, von dem er eine Grenzgängerbewilligung besitzt.
 2 Die kantonale Arbeitsmarktbehörde prüft für ihre Stellungnahme in der Regel die
 
-gleichen Voraussetzungen wie für den Vorentscheid zu Bewilligungen. Für eine Erwerbstätigkeit ausserhalb des Bewilligungskantons kann sich die Arbeitsmarktbehörde des Zweitkantons auf den Vorentscheid des Bewilligungskantons stützen.98
-3 Die kantonalen Arbeitsmarktbehörden können im Einvernehmen mit dem BFA an-
-
-stelle von einzelnen Stellungnahmen nach Absatz 1 die Pauschalzustimmung für bestimmte Personen- und Gesuchskategorien erteilen.
+gleichen Voraussetzungen wie für den Vorentscheid zu Bewilligungen. Für eine
+Erwerbstätigkeit ausserhalb des Bewilligungskantons kann sich die Arbeitsmarktbehörde des Zweitkantons auf den Vorentscheid des Bewilligungskantons stützen.98
+3 Die kantonalen Arbeitsmarktbehörden können im Einvernehmen mit dem IMES
+anstelle von einzelnen Stellungnahmen nach Absatz 1 die Pauschalzustimmung für
+bestimmte Personen- und Gesuchskategorien erteilen.
 4 Die Stellungnahme ist für die kantonale Fremdenpolizeibehörde verbindlich. Diese
 
 kann jedoch trotz einer positiven Stellungnahme die Bewilligung aus anderen als
@@ -1333,18 +1354,33 @@ Kantonale Verfahrensvorschriften
 Die Kantone regeln das Verfahren der kantonalen Arbeitsmarktbehörden. Sie können Fachkommissionen zur wirtschaftlichen Begutachtung von Gesuchen einsetzen.
 Art. 45
 
-Verfahren für Verfügungen des BFA
+Verfahren für Verfügungen des IMES
 
-1 - 2 ...99
+1–2 ...99
+3 Stagiaires müssen ihr Gesuch bei der Arbeitsmarktbehörde ihres Heimatstaates ein-
 
-95
+reichen. Diese leitet es zum Entscheid an das IMES weiter. Im übrigen richtet sich
+das Verfahren nach den zwischenstaatlichen Vereinbarungen.
+Art. 46
+
+Gültigkeit der Verfügungen der Arbeitsmarktbehörden
+
+1 Die Arbeitsmarktbehörden
+
+legen für jede Verfügung die Gültigkeitsdauer fest;
+diese beträgt höchstens sechs Monate.
+
+2 Verlangt der Arbeitgeber nicht innert der Gültigkeitsdauer die Zusicherung für
+einen bestimmten Ausländer, so verfällt die Verfügung.
+3 Die zuständige Arbeitsmarktbehörde kann die Gültigkeitsdauer auf Gesuch hin
+
+ausnahmsweise vor Ablauf der Frist verlängern.
+
 96
 97
 98
 99
 
-Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
 Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
 Eingefügt durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
 Fassung gemäss Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
@@ -1356,37 +1392,19 @@ Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-3 Stagiaires müssen ihr Gesuch bei der Arbeitsmarktbehörde ihres Heimatstaates ein-
-
-reichen. Diese leitet es zum Entscheid an das BFA weiter. Im übrigen richtet sich
-das Verfahren nach den zwischenstaatlichen Vereinbarungen.
-Art. 46
-
-Gültigkeit der Verfügungen der Arbeitsmarktbehörden
-
-1 Die Arbeitsmarktbehörden legen für jede Verfügung die Gültigkeitsdauer fest; die-
-
-se beträgt höchstens sechs Monate.
-2 Verlangt der Arbeitgeber nicht innert der Gültigkeitsdauer die Zusicherung für ei-
-
-nen bestimmten Ausländer, so verfällt die Verfügung.
-3 Die zuständige Arbeitsmarktbehörde kann die Gültigkeitsdauer auf Gesuch hin
-
-ausnahmsweise vor Ablauf der Frist verlängern.
-
 2. Abschnitt:
-Kontrolle der Bewilligungen durch das Bundesamt für
-Ausländerfragen
+Kontrolle der Bewilligungen durch das Bundesamt für Zuwanderung,
+Integration und Auswanderung
 Art. 47100
-1 Das BFA führt nach der Verordnung vom 23. November 1994101 über das Zentrale
+1 Das IMES führt nach der Verordnung vom 23. November 1994101 über das Zen-
 
-Ausländerregister (ZAR) eine automatisierte Kontrolle der Einreiseentscheide und
-Aufenthaltsbewilligungen durch.
+trale Ausländerregister (ZAR) eine automatisierte Kontrolle der Einreiseentscheide
+und Aufenthaltsbewilligungen durch.
 2 Es kontrolliert namentlich die Einhaltung der Höchstzahlen.102
 3 Die Zusicherung der Aufenthaltsbewilligung sowie die Ermächtigung zur Visumerteilung müssen über das ZAR ausgestellt werden.103
 4 Die Zusicherung der Aufenthaltsbewilligung ist nur gültig, wenn sie auf einem
 
-vom BFA bezeichneten Sicherheitspapier ausgedruckt wird.104
+vom IMES bezeichneten Sicherheitspapier ausgedruckt wird.104
 
 3. Abschnitt: Auskunftspflicht
 Art. 48
@@ -1394,24 +1412,8 @@ Art. 48
 
 sischen und kantonalen Behörden auf Verlangen Einblick in ihre Bücher und Korrespondenzen gewähren.
 2 Die Behörden können im Einvernehmen mit dem Gesuchsteller auf dessen Kosten
+
 die nötigen Untersuchungen durch Sachverständige vornehmen lassen.
-
-100
-101
-102
-
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
-SR 142.215
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-103 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-104 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-
-20
-
-Begrenzung der Zahl der Ausländer
-
-823.21
 
 4. Abschnitt: Zuständigkeiten der Arbeitsmarktbehörden
 Art. 49
@@ -1422,8 +1424,32 @@ Kantonale Arbeitsmarktbehörden
 
 a.105 Verfügungen zu Lasten der Höchstzahlen des Kantons für Jahresaufenthalter
 (Art. 14) und Kurzaufenthalter (Art. 20);
-a.bis ... 106
-a.ter ... 107
+a.bis ...106
+a.ter ...107
+100
+101
+102
+103
+104
+105
+106
+
+20
+
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
+SR 142.215
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234). Fassung gemäss Ziff. I
+der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002 (AS 2002 1769).
+Ursprünglich Bst. a. Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+
+Begrenzung der Zahl der Ausländer
+
+823.21
+
 b.108 die Festlegung der Höchstzahl pro Betrieb von Cabaret-Tänzerinnen (Art. 20
 Abs. 4) im Einvernehmen mit den kantonalen Fremdenpolizeibehörden;
 c.
@@ -1451,23 +1477,12 @@ die Anordnung und Androhung einer Sanktion (Art. 55).
 städtische Arbeitsämter für deren Gebiet zuständig erklären.
 Art. 50
 
-BFA
+IMES
 
-Das BFA ist zuständig für:109
+Das IMES ist zuständig für:109
 a.110 die Genehmigung der Höchstzahlen pro Betrieb von Cabaret-Tänzerinnen
 (Art. 20 Abs. 4);
 b.111 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
-
-105
-106
-107
-108
-109
-110
-111
-112
-113
-
 c.
 
 ...112
@@ -1476,13 +1491,31 @@ d.
 
 ...113
 
-Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234). Fassung gemäss Ziff. I
-der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002 (AS 2002 1769).
-Ursprünglich Bst. a. Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+e.114 Verfügungen über die Verlängerung von Stagiaires-Bewilligungen (Art. 22
+und 25 Abs. 5);
+f.
+
+...115
+
+g.116 den Entscheid über die Erwerbstätigkeit (Art. 41 Abs. 2);
+h.–i. ...117
+
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+
 Eingefügt durch Ziff. I der V vom 24. Okt. 1990 (AS 1990 1720). Aufgehoben durch
 Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Aufgehoben durch Ziff. I der V vom 21. Okt. 1992 (AS 1992 2040). Fassung gemäss
-Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
+Aufgehoben durch Ziff. I der V vom 21. Okt. 1992 (AS 1992 2040). Fassung gemäss Ziff.
+I der V vom 25. Okt. 1995 (AS 1995 4869).
 Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
 Aufgehoben durch Ziff. I der V vom 21. April 1993 (AS 1993 1460). Fassung gemäss
 Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
@@ -1490,6 +1523,11 @@ Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
 Aufgehoben durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
+Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
 
 21
 
@@ -1497,27 +1535,19 @@ Aufgehoben durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-e.114 Verfügungen über die Verlängerung von Stagiaires-Bewilligungen (Art. 22
-und 25 Abs. 5);
-...115
-
-f.
-
-g.116 den Entscheid über die Erwerbstätigkeit (Art. 41 Abs. 2);
-h. - i. ...117
-
 5. Abschnitt: Zuständigkeiten der Ausländerbehörden
 Art. 51
 
 Kantonale Fremdenpolizeibehörden
 
 Die kantonalen Fremdenpolizeibehörden sind zuständig für die Erteilung und Verlängerung von Bewilligungen. Erwerbstätigen Ausländern erteilen sie Bewilligungen
-erst nach dem Vorentscheid oder der Stellungnahme der Arbeitsmarktbehörde. Vorbehalten bleibt die Zustimmung des BFA.118
+erst nach dem Vorentscheid oder der Stellungnahme der Arbeitsmarktbehörde. Vorbehalten bleibt die Zustimmung des IMES.118
+
 Art. 52
 
-BFA
+IMES
 
-Das BFA ist zuständig für:
+Das IMES ist zuständig für:
 a.119 Ausnahmen von der zahlenmässigen Begrenzung nach Artikel 13 Buchstaben b, f und l;
 b.
 
@@ -1534,36 +1564,29 @@ die Kontrolle der Bewilligungen (Art. 47).
 6. Kapitel: Rechtsschutz
 Art. 53
 1 Gegen Verfügungen nach dieser Verordnung kann Beschwerde geführt werden.
-
-114
-115
-116
-117
-118
-119
-
-22
-
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Fassung des Satzes gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
-(AS 2002 1769).
-
-Begrenzung der Zahl der Ausländer
-
-823.21
-
-2 Erstinstanzliche Verfügungen des BFA können an das Eidgenössische Justiz- und
+2 Erstinstanzliche Verfügungen des IMES können an das Eidgenössische Justiz- und
 
 Polizeidepartement weitergezogen werden.120
 3 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht. Das
 
 Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfahrensgesetz121 und dem Bundesrechtspflegegesetz122.
 4 Auch der Arbeitgeber ist zur Beschwerde berechtigt.
+
+118
+119
+
+Fassung des Satzes gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+(AS 2002 1769).
+120 Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
+121 SR 172.021
+122 SR 173.110
+
+22
+
+Begrenzung der Zahl der Ausländer
+
+823.21
 
 7. Kapitel: Strafbestimmungen; Sanktionen
 Art. 54
@@ -1580,9 +1603,9 @@ Sanktionen
 rechts verstossen, so weist die kantonale Arbeitsmarktbehörde seine Gesuche ganz
 oder teilweise ab, unabhängig davon, ob ein Strafverfahren eingeleitet ist.
 2 Die kantonale Arbeitsmarktbehörde kann die Sanktion auch androhen.
-3 Die Kosten für die Unterstützung und Rückreise von Ausländern, die ohne Bewil-
+3 Die Kosten für die Unterstützung und Rückreise von Ausländern, die ohne Bewilli-
 
-ligung beschäftigt wurden, fallen zulasten des Arbeitgebers. Kommt dieser seiner
+gung beschäftigt wurden, fallen zulasten des Arbeitgebers. Kommt dieser seiner
 Verpflichtung nicht nach und muss die verfügende Behörde die Kosten vorschiessen, bleibt der Rückgriff auf ihn vorbehalten.
 
 8. Kapitel: Schlussbestimmungen
@@ -1590,19 +1613,12 @@ Art. 56123
 
 Aufsicht
 
-Das BFA beaufsichtigt den Vollzug dieser Verordnung.
+Das IMES beaufsichtigt den Vollzug dieser Verordnung.
 Art. 57
 
 Aufhebung und Änderung bisherigen Rechts
 
 1 Es werden aufgehoben:
-
-120
-121
-122
-123
-124
-125
 
 1.
 
@@ -1614,19 +1630,6 @@ der Zahl der erwerbstätigen Ausländer;
 Verordnung des EVD vom 26. Oktober 1983125 über die Begrenzung der
 Zahl der erwerbstätigen Ausländer;
 
-Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
-SR 172.021
-SR 173.110
-Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
-[AS 1983 1446, 1985 1590, 1986 4 Ziff. I 7]
-[AS 1983 1463]
-
-23
-
-823.21
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 3.
 
 Verordnung des EJPD vom 26. Oktober 1983126 über die Begrenzung der
@@ -1637,8 +1640,32 @@ Zahl der Ausländer;
 Verfügung des EJPD vom 21. März 1949127 über den Stellenwechsel ausländischer Arbeitskräfte;
 
 5.128 Bundesratsbeschluss vom 17. Mai 1949129 über den Widerruf von Aufenthaltsbewilligungen von ausländischen Arbeitskräften.
-2 Die Vollziehungsverordnung vom 1. März 1949130 zum ANAG wird wie folgt geändert:
 
+123
+124
+125
+126
+127
+128
+129
+
+Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
+[AS 1983 1446, 1985 1590, 1986 4 Ziff. I 7]
+[AS 1983 1463]
+[AS 1983 1438, 1984 1192]
+[AS 1972 200, 1986 4 Ziff. I 4]
+Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234)
+[AS 1949 455]
+
+23
+
+823.21
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
+2 Die Vollziehungsverordnung vom 1. März 1949130 zum ANAG wird wie folgt
+
+geändert:
 Streichung eines Begriffs
 Der bisherige Begriff «Toleranz» bzw. «Toleranzbewilligung» wird unter entsprechender grammatikalischer Anpassung der betreffenden Textstellen gestrichen
 (Art. 1 Abs. 1, 2 Abs. 2, 3 Abs. 9, 8 Abs. 2, 9 Abs. 1 und 2, 13 Abs. 1, 14 Abs. 1, 2
@@ -1664,20 +1691,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1986 in Kraft.
 
-126
-127
-128
-129
 130
 131
 132
 
 24
 
-[AS 1983 1438, 1984 1192]
-[AS 1972 200, 1986 4 Ziff. I 4]
-Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234)
-[AS 1949 455]
 SR 142.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
@@ -1689,9 +1708,8 @@ Begrenzung der Zahl der Ausländer
 
 Anhang 1133
 (Art. 14 und 15)
-1 Die Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätigkeit
+1 Die Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätigkeit berechtigen, werden insgesamt auf 4000 festgesetzt:
 
-berechtigen, werden insgesamt auf 4000 festgesetzt:
 a.
 
 Höchstzahlen für die Kantone: 2000
@@ -1755,16 +1773,16 @@ Jura
 
 Höchstzahl für den Bund: 2000
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2002 bis 31. Oktober 2003
-3 Die durch die Änderung vom 22. Mai 2002134 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2003 bis 31. Oktober 2004.
+3 Die durch die Änderung vom 30. Oktober 2002134 der Verordnung des Bundesrates
 
-freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden den Höchstzahlen des Bundes (Abs. 1 Bst. b) angerechnet.
+freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 
 133
 134
 
-Fassung gemäss Ziff. II der V vom 30. Okt. 2002 (AS 2002 3571).
-AS 2002 1778
+Fassung gemäss Ziff. I der V vom 22. Okt. 2003 (AS 2003 3743).
+AS 2002 3571
 
 25
 
@@ -1840,18 +1858,18 @@ Jura
 
 Höchstzahl für den Bund: 2500
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2002 bis 31. Oktober 2003.
-3 Die durch die Änderung vom 22. Mai 2002136 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2003 bis 31. Oktober 2004.
+3 Die durch die Änderung vom 30. Oktober 2002136 der Verordnung des Bundesrates
 
-freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden den Höchstzahlen des Bundes (Abs. 1 Bst. b) angerechnet.
+freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 
 135
 136
 
 26
 
-Fassung gemäss Ziff. II der V vom 30. Okt. 2002 (AS 2002 3571).
-AS 2002 1778
+Fassung gemäss Ziff. I der V vom 22. Okt. 2003 (AS 2003 3743).
+AS 2002 3571
 
 Begrenzung der Zahl der Ausländer
 
