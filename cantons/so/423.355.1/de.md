@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "423.355.1"
 title: "Verteilung der Unkosten innerhalb des Bistums Basel"
 lang: "de"
-version: "1983-01-01"
-source: "https://www.lexfind.ch/tolv/78550/de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/78554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15769"
 format: "pdf"
 ---
@@ -12,12 +12,11 @@ format: "pdf"
 423.355.1
 Verteilung der Unkosten innerhalb des
 Bistums Basel
-Beschluss der Diözesan-Konferenz des Bistums Basel vom 31. Oktober 1982
+Beschluss der Diözesan-Konferenz des Bistums Basel vom 11. August 2003
 
-1. Für die Verteilung der Diözesanunkosten ist für alle Diözesanstände des
-Bistums Basel die Anzahl der römisch-katholischen Kantonseinwohner
-gemäss eidgenössischer Volkszählung 1980 massgebend, wie nachstehend
-aufgeführt:
+1. Die Diözesan-Unkosten werden ab 1. Januar 2004 an alle Diözesanstände des Bistums Basel nach der Anzahl der römisch-katholischen
+Kantonseinwohner aufgrund der eidgenössischen Volkszahlung 2000
+gemäss nachfolgender Aufstellung verteilt:
 Kantone
 Solothurn
 Luzern
@@ -31,34 +30,39 @@ Thurgau
 Jura
 
 Anzahl Röm.-kath. gemäss
-eidg. Volkszählung 1980
-119 787
-244 066
-159 321
-57 189
-72 301
-79 817
-19 253
-210 976
-75 296
-54 313
-1 092 319
+eidg. Volkszählung 2000
 
 Anteil in %
-10,97
-22,34
-14,59
-5,24
-6,62
-7,31
-1,76
-19,31
-6,89
-4,97
+
+106'263
+248'545
+153'357
+61'873
+46'802
+83'034
+17'790
+219'800
+81'541
+51'092
+
+9,93
+23,23
+14,33
+5,78
+4,37
+7,76
+1,66
+20,54
+7,62
+4,78
+
+1'070'097
+
 100,00
 
-2. Diese Unkostenverteilung gilt ab 1. Januar 1983.
-3. Die Diözesanunkosten werden spätestens nach Vorliegen der eidgenössischen Volkszählung 1990 neu geregelt.
-Vom Regierungsrat am 4. Januar 1983 genehmigt
+2. Der Verteiler der Diözesan-Unkosten tritt auf den 1. Januar 2004 in
+Kraft.
+3. Die Diözesan-Unkosten werden spätestens nach Vorliegen der eidgenössischen Volkszählung 2010 neu geregelt.
+Vom Regierungsrat am 19. August 2003 genehmigt.
 
 1
