@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2003-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031021-fr-pdf-a.pdf"
+version: "2003-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,12 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 28 octobre 2003)
+du 29 novembre 2002 (Etat le 25 novembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
 vu la décision du 5 novembre 2002 de la Conférence du Processus de Kimberley2,
 arrête:
-
 Art. 1
 
 Objet
@@ -38,8 +37,7 @@ Kimberley;
 
 b.
 
-«participant»: les Etats et les organisations internationales participant au
-système de certification PK et mentionnés à l’annexe de la présente ordonnance;
+«participant»: les Etats et les organisations internationales participant au système de certification PK et mentionnés à l’annexe de la présente ordonnance;
 
 c.
 
@@ -82,7 +80,6 @@ RS 632.10 annexe
 1
 
 946.231.11
-
 Art. 4
 
 Commerce extérieur
@@ -180,6 +177,7 @@ Dispositions pénales
 
 l’art. 9 de la loi sur les embargos.
 2 Quiconque aura violé les dispositions de l’art. 9 sera puni conformément à l’art. 10
+
 de la loi sur les embargos.
 3 Le seco poursuit et juge les infractions visées aux art. 9 et 10 de la loi sur les em-
 
@@ -232,6 +230,7 @@ Arménie
 Australie
 Bélarus
 Botswana
+Brésil
 Bulgarie
 Canada
 Chine
@@ -242,6 +241,7 @@ Côte d’Ivoire
 Croatie
 Emirats arabes unis
 Etats-Unis d’Amérique
+Ghana
 Guinée
 Guyana
 Hongrie
@@ -258,6 +258,7 @@ Namibie
 Pologne
 République centrafricaine
 République démocratique du Congo
+Roumanie
 Russie
 Sierra Leone
 Slovénie
@@ -265,6 +266,7 @@ Sri Lanka
 Suisse
 Tanzanie
 Thaïlande
+Togo
 Ukraine
 Venezuela
 Vietnam
@@ -278,4 +280,4 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
 jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
-(RO 2003 3493) et du 20 oct. 2003 (RO 2003 3771).
+(RO 2003 3493), du 20 oct. 2003 (RO 2003 3771) et du 13 nov. 2003 (RO 2003 4075).
