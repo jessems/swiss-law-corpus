@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/773_811_831"
 title: "Loi fédérale du 23 mars 1962 sur la procédure de l'Assemblée fédérale, ainsi que sur la forme, la publication et l'entrée en vigueur des actes législatifs (Loi sur les rapports entre les conseils)"
 short: "LREC"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/773_811_831/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-773_811_831-20030101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/773_811_831/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-773_811_831-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et l’entrée en vigueur des actes législatifs
 171.11
 
 (Loi sur les rapports entre les conseils)
-du 23 mars 1962 (Etat le 5 novembre 2002)
+du 23 mars 1962 (Etat le 22 juillet 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64bis, 85, ch. 1, 10 et 11, 93, al. 1, et 122 de la constitution fédérale1;2
@@ -45,13 +45,13 @@ RO 1962 811
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 123, 160,
 167, 169 al. 1, 173, al. 2 et 192, al. 2 de la Constitution du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 6 oct. 2000 sur la partie générale du
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
 droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 3
 FF 1960 I 1507
 4
-Nouvelle teneur selon le ch. I de la LF du 14 mars 1974, en vigueur depuis le 20 juin
-1974 (RO 1974 1051; FF 1973 II 811 865).
+Nouvelle teneur selon le ch. I de la LF du 14 mars 1974, en vigueur depuis le
+20 juin 1974 (RO 1974 1051; FF 1973 II 811 865).
 5
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er fév. 1992
 (RO 1992 2344; FF 1991 III 641 846).
@@ -152,8 +152,9 @@ Art. 3ter16
 registre est public.
 Art. 3quater17
 1 Le bureau de chaque conseil veille au respect de ces dispositions.
-2 Il peut sommer les membres du conseil de se faire inscrire dans le registre. Sa sommation n’est pas sujette à un recours.
+2 Il peut sommer les membres du conseil de se faire inscrire dans le registre. Sa som-
 
+mation n’est pas sujette à un recours.
 Art. 3quinquies18
 Les membres qui ont des intérêts personnels et directs dans une affaire sont tenus de
 les signaler quand ils s’expriment à son sujet lors d’une séance d’une commission ou
@@ -195,8 +196,8 @@ Art. 420
 
 d’une loi fédérale ou d’une ordonnance de l’Assemblée fédérale.
 2 Les autres actes sont édictés sous la forme d’un arrêté fédéral, qui, s’il n’est pas
-
 sujet au référendum, est qualifié d’arrêté fédéral simple.
+
 Art. 5 et 621
 Art. 722
 L’Assemblée fédérale édicte des règles de droit sous la forme d’une ordonnance de
@@ -247,6 +248,7 @@ des activités de l’Assemblée fédérale. Elle coordonne les activités des d
 deux conseils ainsi qu’entre l’Assemblée fédérale et le Conseil fédéral. Elle est également chargée des relations de l’Assemblée fédérale avec les parlements étrangers et
 les organisations internationales.
 4 La conférence de coordination choisit en son sein, pour la durée d’une législature,
+
 trois membres du Conseil national et trois membres du Conseil des Etats appelés à
 siéger dans la délégation administrative. Celle-ci se constitue elle-même.29 Elle
 assume la direction suprême des affaires administratives de l’Assemblée fédérale.30
@@ -307,13 +309,9 @@ force numérique des groupes au sein du conseil; il est tenu compte, autant que 
 
 sur l’exécution des mandats qui leur ont été confiés, et lui font des propositions.
 4 Les propositions rejetées par la majorité peuvent être présentées simultanément en
-
 tant que propositions de minorité.
-5 Les commissions peuvent déposer des initiatives et des interventions parlementai-
-
-res et présenter des rapports sur des objets qui relèvent de leur domaine d’activité.36
-6 Les commissions des deux conseils coordonnent leurs activités. Elles peuvent
-décider de tenir des séances communes dans le but de réunir des informations et
+5 Les commissions peuvent déposer des initiatives et des interventions parlementaires et présenter des rapports sur des objets qui relèvent de leur domaine d’activité.36
+6 Les commissions des deux conseils coordonnent leurs activités. Elles peuvent décider de tenir des séances communes dans le but de réunir des informations et
 d’entendre le discours d’entrée en matière.37
 
 Art. 8sexies38 39
@@ -363,6 +361,7 @@ liste de leurs membres, la composition de leur comité et le nom de leur secrét
 responsable.
 3 Les petits groupes de tendance politique analogue peuvent s’unir en vue de la désignation des commissions.
 4 Les groupes examinent notamment les objets soumis aux conseils et préparent les
+
 élections. Ils contribuent à un traitement rationnel des affaires.
 5 Ils peuvent créer des secrétariats. Ceux-ci reçoivent les documents au même titre
 
@@ -430,9 +429,10 @@ ci, ils suivent les instructions de ces organes.
 fédérale. Il préside la direction qui, en outre, comprend deux secrétaires généraux
 adjoints.
 5 et 6...51
-7 Les dispositions d’exécution fixant des règles de droit en vigueur pour
-l’administration générale de la Confédération sont applicables dans le domaine des
-affaires administratives de l’Assemblée fédérale, pour autant qu’une ordonnance de
+7 Les dispositions d’exécution fixant des règles de droit en vigueur pour l’adminis-
+
+tration générale de la Confédération sont applicables dans le domaine des affaires
+administratives de l’Assemblée fédérale, pour autant qu’une ordonnance de
 l’Assemblée fédérale n’en dispose pas autrement. Les compétences attribuées par de
 telles dispositions d’exécution au Conseil fédéral ou aux services qui lui sont subor-
 
@@ -484,17 +484,18 @@ les deux conseils est attribuée à l’un ou à l’autre des conseils.
 2 Les présidents des deux conseils se concertent pour cette attribution, sous réserve
 
 de l’approbation de la conférence de coordination. S’il n’y a pas entente dans la conférence de coordination, la question est tranchée par tirage au sort.55
-3 Lorsque le Conseil fédéral annonce un objet particulièrement urgent avant la réu-
+3 Lorsque
 
-nion des deux conseils, les présidents des deux conseils tranchent définitivement la
-question de la priorité de discussion. Dans ce cas, les bureaux nomment, au besoin,
-les commissions avant le début de la session.
+le Conseil fédéral annonce un objet particulièrement urgent avant la
+réunion des deux conseils, les présidents des deux conseils tranchent définitivement
+la question de la priorité de discussion. Dans ce cas, les bureaux nomment, au
+besoin, les commissions avant le début de la session.
 Art. 1056
 Art. 11
 1 La première délibération d’articles constitutionnels et de lois, à l’exclusion des lois
+
 déclarées urgentes, ne peut avoir lieu qu’exceptionnellement dans les deux conseils
 pendant la même session.57
-
 52
 53
 54
@@ -571,8 +572,8 @@ Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er fév. 1992
-(RO 1992 2344; FF 1991 III 641 846). Voir aussi les disp. fin. de cette modification, à la
-fin du présent texte.
+(RO 1992 2344; FF 1991 III 641 846). Voir aussi les disp. fin. de cette modification,
+à la fin du présent texte.
 
 Loi sur les rapports entre les conseils
 
@@ -674,9 +675,6 @@ l’ensemble du projet est réputé n’avoir pas abouti et il est radié de la 
 ou que sa proposition est rejetée par l’un des conseils ou par les deux, la dépense la
 moins onéreuse ou l’effectif le plus faible décidé en troisième délibération sera
 retenu.74
-Art. 21
-1 La procédure selon les art. 16 à 20 n’est toutefois pas appliquée lorsque les
-décisions divergentes des deux conseils ont trait au passage à la discussion d’un
 
 71
 72
@@ -685,8 +683,8 @@ décisions divergentes des deux conseils ont trait au passage à la discussion d
 
 12
 
-Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le 1er janv.
-1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
+Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
+1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
 1er déc. 1998 (RO 1999 468; FF 1998 1397 1403).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
@@ -698,8 +696,12 @@ Loi sur les rapports entre les conseils
 
 171.11
 
-projet ou à son adoption au vote sur l’ensemble. Si le conseil qui a refusé de passer à
-la discussion ou d’adopter le projet confirme sa décision, celle-ci est définitive et
+Art. 21
+1 La procédure selon les art. 16 à 20 n’est toutefois pas appliquée lorsque les déci-
+
+sions divergentes des deux conseils ont trait au passage à la discussion d’un projet
+ou à son adoption au vote sur l’ensemble. Si le conseil qui a refusé de passer à la
+discussion ou d’adopter le projet confirme sa décision, celle-ci est définitive et
 l’objet biffé de la liste des objets à traiter.
 2 Le 1er alinéa est également applicable si les décisions divergentes des deux conseils
 
@@ -725,13 +727,13 @@ Art. 21ter78
 rapport accompagné d’un préavis concernant la suite à donner à l’initiative.
 2 La commission fait rapport en particulier sur:
 
-a.
-
 75
 76
 
 77
 78
+
+a.
 
 L’état des travaux sur le même objet dans l’Assemblée fédérale et dans
 l’administration;
@@ -739,11 +741,6 @@ l’administration;
 b.
 
 L’ampleur et le calendrier du travail parlementaire qu’imposerait l’initiative;
-
-c.
-
-La possibilité de transformer l’initiative en motion ou postulat pour atteindre
-le but visé;
 
 Tit. introduit par le ch. I let. B de la LF du 24 juin 1970, en vigueur depuis le 15 oct. 1970
 (RO 1970 1249 1252; FF 1968 II 757).
@@ -759,9 +756,14 @@ Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 
 171.11
 
-d.
-
 Assemblée fédérale
+
+c.
+
+La possibilité de transformer l’initiative en motion ou postulat pour atteindre
+le but visé;
+
+d.
 
 L’opportunité de traiter l’initiative lorsqu’une initiative populaire a abouti
 sur le même objet.
@@ -822,6 +824,7 @@ Art. 21sexies83
 
 et 16 à 21 sont applicables.
 2 Si, en revanche, il ne passe pas à la discussion du projet ou le rejette lors du vote
+
 sur l’ensemble, l’affaire est rayée de la liste des objets à traiter.
 
 2bisa.84 Procédure en matière d’initiatives des cantons
@@ -937,8 +940,8 @@ Loi sur les rapports entre les conseils
 Art. 22quater90
 1 Le mandat charge le Conseil fédéral d’édicter ou de modifier un mandat de presta-
 
-tions qu’il aura confié en vertu de l’art. 44 de la loi sur l’organisation du gouvernement et de l’administration91. Le mandat a valeur de directives. Il ne peut être
-dérogé de ces directives que dans des cas justifiés.
+tions qu’il aura confié en vertu de l’art. 44 de la loi sur l’organisation du gouvernement et de l’administration91. Le mandat a valeur de directives. Il ne peut être dérogé
+de ces directives que dans des cas justifiés.
 2 Le projet d’un mandat peut être modifié.
 3 Le mandat doit être approuvé par l’autre Conseil. Si le premier Conseil saisi maintient une divergence au cours de la deuxième délibération, la Conférence de conciliation se réunit (art. 17 et s.).
 4 Les décisions d’un Conseil relatives au classement d’un mandat doivent être
@@ -1025,10 +1028,10 @@ ou sans recommandation d’acceptation.
 97
 
 [RS 1 3; RO 1977 2230]. Actuellement «l’art. 136 de la cst. du 18 avril 1999» (RS 101).
-Nouvelle teneur selon le ch. II de la LF du 21 juin 1996, en vigueur depuis le 1er avril
-1997 (RO 1997 753 759; FF 1993 III 405). Cette modification est applicable uniquement
-aux initiatives populaires pour lesquelles la récolte des signatures commencera après le
-31 mars 1997 (art. 2 al. 2 de l’O du 26 fév. 1997 – RO 1997 760).
+Nouvelle teneur selon le ch. II de la LF du 21 juin 1996, en vigueur depuis le
+1er avril 1997 (RO 1997 753 759; FF 1993 III 405). Cette modification est applicable
+uniquement aux initiatives populaires pour lesquelles la récolte des signatures
+commencera après le 31 mars 1997 (art. 2 al. 2 de l’O du 26 fév. 1997 – RO 1997 760).
 98
 Nouvelle teneur selon le ch. II de la LF du 21 juin 1996, en vigueur depuis le
 1er avril 1997 (RO 1997 753 759; FF 1993 III 405). Cette modification est applicable
@@ -1049,6 +1052,7 @@ Loi sur les rapports entre les conseils
 171.11
 
 3 Si elle n’approuve pas l’initiative, elle la soumet également au vote du peuple et
+
 des cantons, avec ou sans recommandation de rejet. Elle peut, en même temps, soumettre au vote du peuple et des cantons un projet élaboré par elle et portant sur la
 même matière constitutionnelle.
 3bis Lorsque le Conseil fédéral, la commission chargée de l’examen préalable ou un
@@ -1063,7 +1067,7 @@ peuple et aux cantons d’accepter le texte définitif du contre-projet et de lu
 préférence sur l’initiative en réponse à la question subsidiaire.102
 4 Si les deux conseils ne parviennent pas à prendre une décision concordante, les
 
-art.16 à 20 sont applicables.
+art. 16 à 20 sont applicables.
 5 Si les deux conseils n’ont pas pu s’entendre au sujet du texte d’un contre-projet, la
 
 conférence de conciliation pourra aussi proposer, contrairement à l’art. 17, al. 1, de
@@ -1134,8 +1138,7 @@ variantes supplémentaires sont éliminées juste avant que le projet soit trans
 l’autre conseil. A cette fin, chaque député inscrit sur son bulletin de vote au plus
 trois des variantes approuvées par le conseil. Les trois variantes qui ont recueilli le
 plus de voix sont adoptées.
-3 Chaque disposition ou ensemble de dispositions ne peut comporter qu’une
-variante. Celle-ci est soumise au vote simultanément sous la forme d’une question
+3 Chaque disposition ou ensemble de dispositions ne peut comporter qu’une variante. Celle-ci est soumise au vote simultanément sous la forme d’une question
 séparée.
 4 Si une variante est acceptée par le peuple et les cantons, elle remplace la ou les dis-
 
@@ -1181,6 +1184,7 @@ et peuvent être réélus. Les élections ont lieu au début de la législature 
 de la commission (un membre de chaque groupe linguistique) et deux ans plus tard
 pour l’autre moitié.
 4 Les présidents des sous-commissions éliminent, sous la direction du président de la
+
 commission, les divergences contenues dans les propositions des sous-commissions.111
 5 La commission de rédaction s’assure la collaboration des rapporteurs des commissions qui ont examiné les divers projets. Les experts de l’administration collaborent
 en qualité de conseillers.112
@@ -1189,24 +1193,22 @@ Art. 32113
 1 La Commission de rédaction arrête définitivement les textes, élimine les contradic-
 
 tions de pure forme et assure la concordance des textes dans les trois langues officielles, sans apporter toutefois des modifications sur le fond.
-2 La commission charge l’un de ses membres de commenter les modifications importantes devant chacun des conseils avant la votation finale.
+2 La commission charge l’un de ses membres de commenter les modifications impor-
 
+tantes devant chacun des conseils avant la votation finale.
 109
-110
-111
-112
-113
 
 Nouvelle teneur selon le ch. I de la LF du 14 mars 1974, en vigueur depuis le
 20 juin 1974 (RO 1974 1051; FF 1973 II 811 865).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
-Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
+111 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
-Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
+112 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
-Nouvelle teneur selon le ch. I de la LF du 14 mars 1974, en vigueur depuis le
+113 Nouvelle teneur selon le ch. I de la LF du 14 mars 1974, en vigueur depuis le
 20 juin 1974 (RO 1974 1051; FF 1973 II 811 865).
+110
 
 21
 
@@ -1454,9 +1456,8 @@ Art. 44bis139
 1 Le Conseil fédéral soumet à l’Assemblée fédérale les rapports qui lui sont destinés
 
 pour qu’elle en prenne acte.
-2 Lorsque les conseils prennent acte d’un rapport, ils peuvent exprimer leur appro-
+2 Lorsque les conseils prennent acte d’un rapport, ils peuvent exprimer leur approbation ou leur désapprobation.
 
-bation ou leur désapprobation.
 Art. 45
 1 A la session d’été, le Conseil fédéral présente à l’Assemblée fédérale les rapports
 
@@ -1480,8 +1481,8 @@ le commencement de la session.
 Introduite par le ch. 1 de l’annexe à la LF du 6 oct. 1995 sur les entraves techniques au
 commerce, en vigueur depuis le 1er juillet 1996 (RS 946.51).
 RS 946.51
-Introduite par le ch. 1 de l'annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduite par le ch. 1 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 14 mars 1974, en vigueur depuis le
 20 juin 1974 (RO 1974 1051; FF 1973 II 811 865).
@@ -1495,8 +1496,10 @@ Loi sur les rapports entre les conseils
 171.11
 
 3 Toutefois, si des dépenses décidées dans la session d’hiver pour l’année suivante
+
 ne figurent pas dans le budget, celui-ci doit être complété.
 4 Le rapport de gestion doit indiquer brièvement le point où en est l’examen des
+
 motions transmises au Conseil fédéral et donne un bref aperçu des projets d’actes
 législatifs ou de conventions internationales dont s’occupe l’administration.141
 5 Le rapport de gestion donne un bref aperçu de l’état des travaux prévus par les
@@ -1574,7 +1577,6 @@ Art. 47a148
 grande partie à des organes extérieurs à l’Administration fédérale, la commission
 compétente peut demander à être consultée.
 2 Lorsque le Conseil fédéral prévoit d’édicter ou de modifier une telle ordonnance, il
-
 en informe l’Assemblée fédérale, sauf s’il s’agit d’une ordonnance édictée ou modifiée en application directe d’un acte législatif que cette dernière a voté.
 3 Les commissions ont le droit de consulter les dossiers essentiels, à l’exception de
 
@@ -1675,9 +1677,9 @@ informe les commissions sur la poursuite des négociations.
 analogie aux négociations menées avec des Etats étrangers ou des organisations
 internationales et portant sur des traités internationaux.
 6 Les commissions informent les autres commissions permanentes sur les objets qui
-
 concernent leurs domaines de compétences. Les autres commissions permanentes
 sont consultées. Les présidents des commissions coordonnent les travaux.
+
 Art. 47bisb156
 1 Les traités internationaux sont soumis à l’approbation de l’Assemblée fédérale.
 2 Le Conseil fédéral peut conclure seul des traités internationaux lorsqu’une telle
@@ -1725,8 +1727,8 @@ Loi sur les rapports entre les conseils
 
 171.11
 
-VII. Exercice de la haute surveillance sur l’administration
-et la justice fédérale157
+VII. Exercice de la haute surveillance sur l’administration et la justice
+fédérale, préparation de l’élection des juges des tribunaux fédéraux157
 1. Droits et obligations des commissions de gestion158
 Art. 47ter159
 1 Chaque conseil nomme une commission de gestion permanente qui est chargée
@@ -1749,12 +1751,9 @@ gestion de l’administration fédérale, elle a le droit de demander les rensei
 utiles à toutes les autorités et à tous les services de la Confédération et d’exiger,
 après avoir entendu le Conseil fédéral, la production de tous les documents officiels
 de l’administration importants pour cette appréciation.
-2 Dans la mesure où il importe de sauvegarder un secret de fonction, des intérêts per-
 
-sonnels dignes d’être protégés ou lorsqu’une procédure n’est pas encore close, le
-Conseil fédéral peut présenter un rapport spécial au lieu de produire des documents
-officiels.
 157
+
 158
 159
 160
@@ -1762,8 +1761,9 @@ officiels.
 162
 163
 
-Introduit par le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967
-(RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+Introduit par le ch. I let. D de la LF du 1er juillet 1966 (RO 1966 1375; FF 1965 I 1215
+II 1048, 1966 I 221). Nouvelle teneur selon le ch I de la LF du 13 déc. 2002, en vigueur
+depuis le 1er août 2003 (RO 2003 2119 2121; FF 2001 4000, 2002 1128).
 Introduit par le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967
 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
 Introduit par le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967
@@ -1783,12 +1783,19 @@ Introduit par le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
 
 Assemblée fédérale
 
+2 Dans la mesure où il importe de sauvegarder un secret de fonction, des intérêts per-
+
+sonnels dignes d’être protégés ou lorsqu’une procédure n’est pas encore close, le
+Conseil fédéral peut présenter un rapport spécial au lieu de produire des documents
+officiels.
 3 L’art. 47bis, al. 4 à 6, est applicable.
 3bis Si elle le juge nécessaire à l’examen de la gestion du Conseil fédéral, une Com-
 
 mission de gestion a le droit de demander des renseignements soit par écrit soit oralement, ou d’exiger la remise de documents, à des personnes ou des services extérieurs à l’administration fédérale. Le droit de refuser de témoigner, selon l’art. 42 de
 la loi de procédure civile fédérale164 est applicable par analogie.165
-4 Les prescriptions et décisions des autorités et des services ne peuvent être ni cassées ni modifiées par les commissions de gestion ou par l’Assemblée fédérale.
+4 Les prescriptions et décisions des autorités et des services ne peuvent être ni cas-
+
+sées ni modifiées par les commissions de gestion ou par l’Assemblée fédérale.
 5 Les
 
 commissions de gestion communiquent à la délégation des finances leurs
@@ -1815,14 +1822,8 @@ remettent des documents et elle a le droit d’interroger des fonctionnaires fé
 des particuliers à titre de personnes tenues à renseigner ou de témoins sans prendre
 en considération le secret de fonction ou le secret militaire. De plus, elle peut interroger des fonctionnaires cantonaux à titre de personnes appelées à fournir des renseignements167. Le Conseil fédéral peut protéger la source de données émanant
 d’autorités étrangères. Les art. 58 à 64 sont applicables par analogie.
-5 Les droits de la Délégation des commissions de gestion ne s’appliquent pas aux
 
-documents relatifs aux affaires pendantes qui sont destinés à forger l’avis du Conseil
-fédéral.
-6 Les membres, secrétaires et rédacteurs des procès-verbaux de la délégation sont
-
-tenus, pour leur part, au secret de fonction en ce qui concerne les documents secrets
-qui ont été produits et les dépositions soumises au secret en vertu du statut des fonc164
+164
 165
 
 RS 273
@@ -1840,7 +1841,14 @@ Loi sur les rapports entre les conseils
 
 171.11
 
-tionnaires168 ou au secret militaire. Après avoir entendu le Conseil fédéral dans le
+5 Les droits de la Délégation des commissions de gestion ne s’appliquent pas aux
+
+documents relatifs aux affaires pendantes qui sont destinés à forger l’avis du Conseil
+fédéral.
+6 Les membres, secrétaires et rédacteurs des procès-verbaux de la délégation sont
+
+tenus, pour leur part, au secret de fonction en ce qui concerne les documents secrets
+qui ont été produits et les dépositions soumises au secret en vertu du statut des fonctionnaires168 ou au secret militaire. Après avoir entendu le Conseil fédéral dans le
 cas d’espèce, la délégation détermine à quelles déclarations ou à quels documents
 cette disposition s’applique.
 7 Après avoir entendu le Conseil fédéral, la Délégation des commissions de gestion
@@ -1868,29 +1876,24 @@ recourir à l’aide d’experts, auxquels il peut conférer les mêmes droits.
 l’administration avec l’activité des autres commissions de haute surveillance et avec
 celle des organes de contrôle du Conseil fédéral.
 
-Art. 47septies170
-1 Les commissions de gestion disposent d’un secrétariat commun permanent. Le
-
-secrétaire est subordonné fonctionnellement aux présidents des deux commissions.171
-2 ...172
-
 168
 169
 
 RS 172.221.10
 Introduit par le ch. I de la LF du 22 juin 1990, en vigueur depuis le 1er oct. 1990
 (RO 1990 1530; FF 1990 I 1029 1056).
-170 Anciennement art. 47quinquies. Introduit par le ch. I let. D de la LF du 1er juillet 1966,
-en vigueur depuis le 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-171 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
-1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
-172 Abrogé par le ch. II 1 de la LF du 14 mars 1974 (RO 1974 1051; FF 1973 II 811 865).
 
 33
 
 171.11
 
 Assemblée fédérale
+
+Art. 47septies170
+1 Les commissions de gestion disposent d’un secrétariat commun permanent. Le
+
+secrétaire est subordonné fonctionnellement aux présidents des deux commissions.171
+2 ...172
 
 2. Droits et obligations des commissions des finances173
 Art. 48174
@@ -1909,23 +1912,10 @@ Art. 50178
 1 La Délégation des finances est chargée d’examiner et de contrôler l’ensemble de la
 
 gestion financière.
-2 La Délégation des finances se divise en sections qui, dans les limites de leur man-
 
-dat, ont, à l’égard des autorités et des services à contrôler, les mêmes droits que la
-délégation des finances.
-3 Les sections reçoivent leurs mandats de la délégation qui seule a qualité pour pren-
-
-dre des décisions.
-4 En règle générale, les membres doivent faire partie de la même section pendant
-
-deux ans au moins.
-5 Elle se réunit au moins une fois tous les deux mois et en outre chaque fois que cela
-
-est nécessaire.
-6 Dans la mesure où la Délégation des finances le juge nécessaire pour accomplir sa
-
-tâche, elle a le droit absolu de prendre connaissance en tout temps des pièces en rap-
-
+170
+171
+172
 173
 174
 175
@@ -1935,6 +1925,11 @@ tâche, elle a le droit absolu de prendre connaissance en tout temps des pièces
 
 34
 
+Anciennement art. 47quinquies. Introduit par le ch. I let. D de la LF du 1er juillet 1966,
+en vigueur depuis le 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
+1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
+Abrogé par le ch. II 1 de la LF du 14 mars 1974 (RO 1974 1051; FF 1973 II 811 865).
 Introduit par le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967
 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er fév. 1992
@@ -1951,7 +1946,21 @@ Loi sur les rapports entre les conseils
 
 171.11
 
-port avec la gestion financière et d’exiger les renseignements utiles de tous les services.
+2 La Délégation des finances se divise en sections qui, dans les limites de leur man-
+
+dat, ont, à l’égard des autorités et des services à contrôler, les mêmes droits que la
+délégation des finances.
+3 Les sections reçoivent leurs mandats de la délégation qui seule a qualité pour pren-
+
+dre des décisions.
+4 En règle générale, les membres doivent faire partie de la même section pendant
+
+deux ans au moins.
+5 Elle se réunit au moins une fois tous les deux mois et en outre chaque fois que cela
+
+est nécessaire.
+6 Dans la mesure où la Délégation des finances le juge nécessaire pour accomplir sa
+tâche, elle a le droit absolu de prendre connaissance en tout temps des pièces en rapport avec la gestion financière et d’exiger les renseignements utiles de tous les services.
 7 Le Contrôle des finances, en particulier, est tenu de lui donner régulièrement tous
 
 les renseignements voulus et de mettre à cette fin à sa disposition tous les rapports de
@@ -1962,16 +1971,14 @@ surveillance des crédits budgétaires et, en général, à la gestion financiè
 
 tions et recherches spéciales; elle peut en outre demander l’avis d’experts pour
 éclaircir des points qui exigent des connaissances techniques particulières.
-10 La Délégation des finances communique aux commissions de gestion ses constatations qui concernent une gestion prêtant à la critique.
+10 La Délégation des finances communique aux commissions de gestion ses consta-
+
+tations qui concernent une gestion prêtant à la critique.
 
 3. ...
 Art. 51 à 53180
 
 4. ...
-5. Etudes particulières181
-Art. 54182
-Dans des cas déterminés, l’un des conseils peut confier l’examen d’un problème particulier à une commission déjà saisie de la question plutôt qu’à la commission de
-gestion ou à la commission des finances.
 
 179
 
@@ -1979,11 +1986,6 @@ Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
 offices (non publié).
 180 Abrogés par le ch. I de la LF du 22 juin 1990 (RO 1990 1642; FF 1986 II 1410 III 188).
-181 Introduit par le ch. I let. D de la LF du 1er juillet 1966 (RO 1966 1375; FF 1965 I 1215
-II 1048, 1966 I 221). Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur
-depuis le 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
-182 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
-1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
 
 35
 
@@ -1991,15 +1993,61 @@ depuis le 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
 
 Assemblée fédérale
 
-6. Commissions d’enquête parlementaires183
-Art. 55184
+5. Etudes particulières181
+Art. 54182
+Dans des cas déterminés, l’un des conseils peut confier l’examen d’un problème particulier à une commission déjà saisie de la question plutôt qu’à la commission de
+gestion ou à la commission des finances.
+
+5bis.183 Commission judiciaire
+Art. 54bis
+1 En tant que commission de l’Assemblée fédérale (Chambres réunies), la commis-
+
+sion judiciaire est compétente pour préparer l’élection et la révocation des juges des
+tribunaux fédéraux.
+2 La commission judiciaire met au concours public les postes de juge vacants. Dans
+la mesure où la loi permet l’exercice à temps partiel de la fonction de juge, la mise
+au concours indique le taux d’activité.
+3 La commission judiciaire soumet à l’Assemblée fédérale (Chambres réunies) ses
+
+propositions pour l’élection et la révocation de juges.
+4 Elle fixe le détail des rapports de travail des juges.
+5 Elle se compose de douze membres du Conseil national et de cinq membres du
+Conseil des Etats. Chaque groupe a droit à un siège au moins.
+6 Le président et le vice-président de la commission judiciaire ne peuvent pas être
+
+membre du même conseil.
+7 Si les commissions de gestion ou la Délégation des finances font des constatations
+
+qui mettent sérieusement en cause l’aptitude professionnelle ou personnelle d’un
+juge, elles les communiquent à la commission judiciaire.
+Art. 54ter
+La commission judiciaire dispose d’un secrétariat permanent.
+
+181
+
+Introduit par le ch. I let. D de la LF du 1er juillet 1966 (RO 1966 1375; FF 1965 I 1215
+II 1048, 1966 I 221). Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur
+depuis le 1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
+182 Nouvelle teneur selon le ch. I de la LF du 23 mars 1984, en vigueur depuis le
+1er janv. 1985 (RO 1984 768 777; FF 1982 I 1117 II 357).
+183 Introduit par le ch I de la LF du 13 déc. 2002, en vigueur depuis le 1er août 2003
+(RO 2003 2119 2121; FF 2001 4000, 2002 1128).
+
+36
+
+Loi sur les rapports entre les conseils
+
+171.11
+
+6. Commissions d’enquête parlementaires184
+Art. 55185
 1 Si des faits d’une grande portée survenus dans l’administration fédérale commandent que l’Assemblée fédérale clarifie de façon particulière la situation, des commissions parlementaires d’enquête des deux conseils peuvent être instituées pour déterminer l’état de fait et pour réunir d’autres moyens d’appréciation.
 2 Elles peuvent, après que le Conseil fédéral aura été entendu, être instituées par un
 
 arrêté fédéral simple qui détermine leur mandat.
 3 Les commissions d’enquête présentent un rapport et des propositions à leur conseil.
 
-Art. 56185
+Art. 56186
 1 Si l’Assemblée fédérale a décidé d’instituer des commissions d’enquête, chaque
 conseil nomme sa commission conformément à son règlement.
 2 Une commission d’enquête peut confier à des sous-commissions le soin de faire
@@ -2012,7 +2060,7 @@ même.
 autorités fédérales et cantonales sont tenues de prêter aux commissions
 d’enquête l’aide juridique et administrative dont elles ont besoin.
 
-Art. 57186
+Art. 57187
 1 Les deux commissions d’enquête peuvent s’unir pour les recherches et pour la
 rédaction d’un rapport commun si la majorité des membres de chaque commission
 l’accepte. Les commissions procéderont séparément à l’enquête, conformément au
@@ -2021,79 +2069,16 @@ mandat, si la majorité des membres d’une commission le décide.
 de la présente loi s’appliquent par analogie. Pour le reste, elles sont considérées
 comme une commission d’enquête au sens de la présente loi.
 
-Art. 58187
-1 Chaque commission d’enquête détermine, conformément à son mandat et à la présente loi, les mesures de procédure nécessitées par ses recherches.
-183
 184
-185
-186
-187
-
-36
 
 Introduit par le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967
 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+185 Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+186 Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+187 Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
-1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-
-Loi sur les rapports entre les conseils
-
-171.11
-
-2 Conformément aux dispositions ci-dessous, elle peut notamment interroger des personnes tenues appelées à fournir des renseignements, entendre des témoins et exiger
-la production de documents. Elle est autorisée en outre à faire appel à des experts et
-à procéder à des visites de lieux. S’il n’existe aucune disposition particulière sur
-l’administration des preuves, les art. 42 à 48 et les art. 51 à 54 de la loi fédérale de
-procédure civile fédérale du 4 décembre 1947188 s’appliquent par analogie.
-3 Les actes de procédure importants feront l’objet d’un procès-verbal. L’art. 7 de la
-loi fédérale de procédure civile fédérale du 4 décembre 1947189 est applicable par
-analogie à l’audition de témoins.
-
-Art. 59190
-1 A la demande d’une commission d’enquête, tous les documents officiels concernant le cas et détenus par l’administration fédérale doivent être produits.
-2 S’il s’agit de documents officiels secrets, l’art. 61, al. 4, s’applique par analogie.
-3 Les personnes qui n’appartiennent pas à l’administration fédérale sont tenues de
-
-remettre à une commission d’enquête les documents qu’elles détiennent dans la
-mesure où elles sont soumises à l’obligation de témoigner au sens de l’art. 60.
-Art. 60191
-1 Une commission d’enquête peut recueillir des renseignements écrits ou oraux au-
-
-près des autorités et des services ainsi que de membres d’autorités, de fonctionnaires
-et de particuliers.
-1bis Les personnes appelées à fournir des renseignements doivent être informées de
-
-leur droit de refuser de déposer.192
-2 Si les faits ne peuvent pas être suffisamment élucidés d’une autre façon, une commission peut ordonner l’audition formelle de témoins.
-3 Chacun est tenu de témoigner.
-4 Le droit de refuser de témoigner est régi par l’art. 42 de la loi fédérale de procédure
-
-civile fédérale du 4 décembre 1947193 .
-5 S’il ressort clairement du mandat ou de l’état des recherches qu’une enquête con-
-
-cerne uniquement ou principalement une personne déterminée, cette dernière peut
-être entendue non pas comme témoin mais comme personne appelée à fournir des
-renseignements.
-
-188
-189
-190
-
-RS 273
-RS 273
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
-1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-191 Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
-1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-192 Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er mars 1998
-(RO 1998 646 648; FF 1995 I 1098, III 355).
-193 RS 273
 
 37
 
@@ -2101,7 +2086,70 @@ Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur d
 
 Assemblée fédérale
 
-Art. 61194
+Art. 58188
+1 Chaque commission d’enquête détermine, conformément à son mandat et à la présente loi, les mesures de procédure nécessitées par ses recherches.
+2 Conformément aux dispositions ci-dessous, elle peut notamment interroger des per-
+
+sonnes tenues appelées à fournir des renseignements, entendre des témoins et exiger
+la production de documents. Elle est autorisée en outre à faire appel à des experts et
+à procéder à des visites de lieux. S’il n’existe aucune disposition particulière sur
+l’administration des preuves, les art. 42 à 48 et les art. 51 à 54 de la loi fédérale de
+procédure civile fédérale du 4 décembre 1947189 s’appliquent par analogie.
+3 Les actes de procédure importants feront l’objet d’un procès-verbal. L’art. 7 de la
+loi fédérale de procédure civile fédérale du 4 décembre 1947190 est applicable par
+analogie à l’audition de témoins.
+
+Art. 59191
+1 A la demande d’une commission d’enquête, tous les documents officiels concernant le cas et détenus par l’administration fédérale doivent être produits.
+2 S’il s’agit de documents officiels secrets, l’art. 61, al. 4, s’applique par analogie.
+3 Les personnes qui n’appartiennent pas à l’administration fédérale sont tenues de
+
+remettre à une commission d’enquête les documents qu’elles détiennent dans la
+mesure où elles sont soumises à l’obligation de témoigner au sens de l’art. 60.
+Art. 60192
+1 Une
+
+commission d’enquête peut recueillir des renseignements écrits ou oraux
+auprès des autorités et des services ainsi que de membres d’autorités, de fonctionnaires et de particuliers.
+1bis Les personnes appelées à fournir des renseignements doivent être informées de
+
+leur droit de refuser de déposer.193
+2 Si les faits ne peuvent pas être suffisamment élucidés d’une autre façon, une commission peut ordonner l’audition formelle de témoins.
+3 Chacun est tenu de témoigner.
+4 Le droit de refuser de témoigner est régi par l’art. 42 de la loi fédérale de procédure
+
+civile fédérale du 4 décembre 1947194 .
+188
+189
+190
+191
+192
+193
+194
+
+38
+
+Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+RS 273
+RS 273
+Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er mars 1998
+(RO 1998 646 648; FF 1995 I 1098, III 355).
+RS 273
+
+Loi sur les rapports entre les conseils
+
+171.11
+
+5 S’il ressort clairement du mandat ou de l’état des recherches qu’une enquête concerne uniquement ou principalement une personne déterminée, cette dernière peut
+être entendue non pas comme témoin mais comme personne appelée à fournir des
+renseignements.
+
+Art. 61195
 1 Avant qu’un fonctionnaire ne soit entendu, il y a lieu d’établir s’il doit l’être
 comme personne appelée à fournir des renseignements, témoin ou expert.
 2 L’art. 47bis, al. 4 et 5, est applicable.
@@ -2117,10 +2165,10 @@ prévaut du secret, la commission d’enquête statue.
 5 Les membres, secrétaires et rédacteurs des procès-verbaux des commissions
 
 sont tenus, pour leur part, au secret de fonction en ce qui concerne les documents secrets qui ont été produits et les dépositions soumises au secret en vertu
-de la loi fédérale du 30 juin 1927 195 sur le statut des fonctionnaires ou au secret
+de la loi fédérale du 30 juin 1927 196 sur le statut des fonctionnaires ou au secret
 militaire. Après avoir entendu le Conseil fédéral dans le cas d’espèce, la commission détermine à quelles déclarations ou à quels documents cette disposition
 s’applique.
-Art. 62196
+Art. 62197
 1 Le Conseil fédéral a le droit d’assister à l’audition de personnes appelées à fournir
 
 des renseignements et de témoins et de poser des questions complémentaires. Il peut
@@ -2132,33 +2180,27 @@ dans un rapport aux conseils.
 
 commissions d’enquête. Le représentant du Conseil fédéral peut lui-même charger
 un homme de liaison d’assister aux auditions ou de consulter les documents de
-l’enquête.197
-Art. 63198
-1 La commission d’enquête détermine les personnes qui sont directement touchées
+l’enquête.198
 
-dans leurs intérêts par l’enquête. Dès qu’il est établi qu’elles sont directement con194
 195
-196
-197
-198
-
-38
 
 Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-RS 172.221.10
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+196 RS 172.221.10
+197 Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
 1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er mars 1998
+198 Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er mars 1998
 (RO 1998 646 648; FF 1995 I 1098, III 355).
-Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le
-1er mars 1998 (RO 1998 646 648; FF 1995 I 1098, III 355).
 
-Loi sur les rapports entre les conseils
+39
 
 171.11
 
-cernées, elles sont informées de leur statut. Elles disposent également du droit mentionné à l’art. 62, al. 1, dans la mesure où elles sont concernées.
+Assemblée fédérale
+
+Art. 63199
+1 La commission d’enquête détermine les personnes qui sont directement touchées
+dans leurs intérêts par l’enquête. Dès qu’il est établi qu’elles sont directement concernées, elles sont informées de leur statut. Elles disposent également du droit mentionné à l’art. 62, al. 1, dans la mesure où elles sont concernées.
 2 La commission d’enquête peut restreindre ou refuser le droit des personnes concer-
 
 nées d’assister aux auditions et de consulter les documents de l’enquête si l’intérêt
@@ -2174,21 +2216,20 @@ ne dispose pas d’autres droits.
 raisonnable, de s’exprimer oralement ou par écrit devant la commission d’enquête.
 5 Les prises de position écrites ou orales doivent figurer en substance dans le rapport.
 
-Art. 64199
+Art. 64200
 1 Celui qui, étant témoin, aura fait une déposition fausse ou, étant expert, aura fait un
 
-constat ou un rapport faux devant une commission d’enquête, sera puni conformément à l’art. 307 du code pénal suisse200.
+constat ou un rapport faux devant une commission d’enquête, sera puni conformément à l’art. 307 du code pénal suisse201.
 2 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des
 
-documents sera puni conformément à l’art. 292 du code pénal suisse201 .
+documents sera puni conformément à l’art. 292 du code pénal suisse202 .
 3 Les actes punissables sont soumis à la juridiction pénale fédérale.
 
-Art. 65202
+Art. 65203
 1 Si l’Assemblée fédérale a décidé d’instituer des commissions d’enquête, d’autres
 
 commissions parlementaires, permanentes ou non, cessent de s’occuper des faits et
 responsabilités que les commissions d’enquête sont chargées d’établir.
-2 L’institution de commissions parlementaires d’enquête n’empêche pas l’engagement ou la poursuite d’une procédure judiciaire civile ou administrative, d’une enquête préliminaire ou d’une procédure pénale.203
 
 199
 200
@@ -2196,36 +2237,33 @@ responsabilités que les commissions d’enquête sont chargées d’établir.
 202
 203
 
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
-1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-RS 311.0
-RS 311.0
-Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
-1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 2868 2869; FF 1994 II 1406, 1995 II 1308).
+40
 
-39
+Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le
+1er mars 1998 (RO 1998 646 648; FF 1995 I 1098, III 355).
+Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+RS 311.0
+RS 311.0
+Nouvelle teneur selon le ch. I let. D de la LF du 1er juillet 1966, en vigueur depuis le
+1er janv. 1967 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
+
+Loi sur les rapports entre les conseils
 
 171.11
 
-Assemblée fédérale
-
-3 Les recherches de la police judiciaire
-
-ainsi que les enquêtes disciplinaires ou
-administratives fédérales sur des faits qui sont, ou qui ont été, l’objet d’une enquête
-parlementaire, ne peuvent être engagées qu’avec l’autorisation des commissions
-d’enquête. Les procédures en cours devront être suspendues jusqu’à ce que les commissions d’enquête aient donné l’autorisation de les poursuivre. Les recherches
-pénales peuvent reprendre une fois terminé le travail des commissions d’enquête,
-sans leur autorisation.204
+2 L’institution de commissions parlementaires d’enquête n’empêche pas l’engagement ou la poursuite d’une procédure judiciaire civile ou administrative, d’une
+enquête préliminaire ou d’une procédure pénale.204
+3 Les recherches de la police judiciaire ainsi que les enquêtes disciplinaires ou administratives fédérales sur des faits qui sont, ou qui ont été, l’objet d’une enquête parlementaire, ne peuvent être engagées qu’avec l’autorisation des commissions d’enquête. Les procédures en cours devront être suspendues jusqu’à ce que les commissions d’enquête aient donné l’autorisation de les poursuivre. Les recherches pénales
+peuvent reprendre une fois terminé le travail des commissions d’enquête, sans leur
+autorisation.205
 4 Lorsque la nécessité d’une autorisation est contestée, la décision appartient aux
-commissions d’enquête.205
-5 Si les commissions d’enquête ont été dissoutes, la décision appartient à une commission composée des présidents et vice-présidents des deux conseils.206
+commissions d’enquête.206
+5 Si les commissions d’enquête ont été dissoutes, la décision appartient à une commission composée des présidents et vice-présidents des deux conseils.207
 
 VIIbis. Représentation du Conseil fédéral et de la Chancellerie fédérale
-à l’Assemblée fédérale207
-Art. 65bis208
+à l’Assemblée fédérale208
+Art. 65bis209
 1 Les membres du Conseil fédéral peuvent se faire représenter dans les commissions
 
 parlementaires par leurs secrétaires généraux ou des chefs de groupement ou
@@ -2233,15 +2271,11 @@ d’office, après entente avec les présidents des commissions.
 2 Ces représentants sont autorisés, à l’instar des chefs de département, à se faire
 accompagner par des collaborateurs connaissant les questions traitées.
 
-Art. 65ter209
+Art. 65ter210
 1 Les délibérations des conseils sont suivies par le chef du département compétent
 
 pour la question traitée. Dans certains cas exceptionnels, le Conseil fédéral désigne
 le chef de département qui le représentera.
-2 Un chef de département peut se faire accompagner aux séances par un collabora-
-
-teur. A la demande du chef de département, la parole sera donnée à son collaborateur
-pour exposer les questions requérant des connaissances techniques spéciales.
 
 204
 205
@@ -2249,9 +2283,10 @@ pour exposer les questions requérant des connaissances techniques spéciales.
 207
 208
 209
+210
 
-40
-
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er mars 1996
+(RO 1996 2868 2869; FF 1994 II 1406, 1995 II 1308).
 Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er mars 1996
 (RO 1996 2868 2869; FF 1994 II 1406, 1995 II 1308).
 Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er mars 1996
@@ -2265,41 +2300,44 @@ en vigueur depuis le 1er juin 1979 [RO 1979 114].
 Introduit par l’art. 66 de la loi du 19 sept. 1978 sur l’organisation de l’administration,
 en vigueur depuis le 1er juin 1979 [RO 1979 114].
 
-Loi sur les rapports entre les conseils
+41
 
 171.11
 
-Art. 65quater210
+Assemblée fédérale
+
+2 Un chef de département peut se faire accompagner aux séances par un collabora-
+
+teur. A la demande du chef de département, la parole sera donnée à son collaborateur
+pour exposer les questions requérant des connaissances techniques spéciales.
+Art. 65quater211
 Le chancelier de la Confédération présente les affaires de la Chancellerie fédérale
 dans les commissions parlementaires et dans les séances des conseils.
 
-VIII. Publication et entrée en vigueur des actes législatifs211
-Art. 66212 213
+VIII. Publication et entrée en vigueur des actes législatifs212
+Art. 66213 214
 1 Après qu’un acte législatif a été adopté par les deux conseils, le secrétariat de
 l’Assemblée fédérale en établit des exemplaires originaux en allemand, en français et
 en italien.
-2 Les présidents et les secrétaires signent les exemplaires originaux de l’acte législatif en indiquant la date de l’adoption.
+2 Les présidents et les secrétaires signent les exemplaires originaux de l’acte législa-
+
+tif en indiquant la date de l’adoption.
 3 Le conseil qui avait la priorité de discussion communique l’acte législatif au Con-
 
 seil fédéral pour qu’il en assure la publication et l’exécution.
-Art. 67 à 69214 215
+Art. 67 à 69215 216
 
-IX. Dispositions finales et transitoires216
-Art. 70217
-La présente loi entre en vigueur le 1er décembre 1962.
-
-210
 211
-
 212
 
 213
-214
 
+214
 215
+
 216
 
-217
+42
 
 Introduit par l’art. 66 de la loi du 19 sept. 1978 sur l’organisation de l’administration,
 en vigueur depuis le 1er juin 1979 [RO 1979 114].
@@ -2316,64 +2354,54 @@ let. E de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967 (RO 196
 FF 1965 I 1215 II 1048, 1966 I 221).
 Abrogés par l’art. 16 ch. 3 de la loi du 21 mars 1986 sur les publications officielles
 (RS 170.512).
-Nouvelle numérotation de l’ancien chap. VIII et des anciens art. 59 à 61, selon le ch. I
-let. E de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1375:
-FF 1965 I 1215 II 1048, 1966 I 221).
-Nouvelle numérotation de l’ancien chap. VIII et des anciens art. 59 à 61, selon le ch. I
-let. E de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1375:
-FF 1965 I 1215 II 1048, 1966 I 221).
 
-41
+Loi sur les rapports entre les conseils
 
 171.11
 
-Assemblée fédérale
-
-Art. 71218
+IX. Dispositions finales et transitoires217
+Art. 70218
+La présente loi entre en vigueur le 1er décembre 1962.
+Art. 71219
 1 Sont abrogés à cette date:
 
 1.
 
-La loi fédérale du 9 octobre 1902219 sur les rapports entre le Conseil national, le Conseil des Etats et le Conseil fédéral, ainsi que sur la forme de la
+La loi fédérale du 9 octobre 1902220 sur les rapports entre le Conseil national, le Conseil des Etats et le Conseil fédéral, ainsi que sur la forme de la
 promulgation et de la publication des lois et arrêtés;
 
 2.
 
-Les art. 6 à 10 et 15 de la loi fédérale du 27 janvier 1892220 concernant le
+Les art. 6 à 10 et 15 de la loi fédérale du 27 janvier 1892221 concernant le
 mode de procéder pour les demandes d’initiative populaire et les votations
 relatives à la révision de la constitution fédérale.
 
-2 A la même date, la loi fédérale du 26 mars 1934221 sur les garanties politiques et de
+2 A la même date, la loi fédérale du 26 mars 1934222 sur les garanties politiques et de
 
 police en faveur de la Confédération sera complétée comme suit:
-...222
-Art. 72223
+...223
+Art. 72224
 L’art. 29, al. 1 et 2, de la présente loi, dans la version du 20 juin 1986, ne s’applique
 qu’aux initiatives populaires déposées après le 1er janvier 1987.
 
-Dispositions finales de la modification du 1er juillet 1966224
-II
-La loi fédérale du 30 juin 1927225 sur le statut des fonctionnaires est complétée
-comme suit:
-...
+217
 
-Dispositions finales de la modification du 4 octobre 1991226
-1 Pour les objets dont la première délibération dans les deux conseils s’est achevée
-avant l’entrée en vigueur de la présente loi, l’ancien droit de la procédure d’élimination des divergences (art. 14 à 17) est applicable. Pour tous les autres objets, le nouveau droit est applicable dès l’entrée en vigueur de la présente loi.
 218
 
 219
+
 220
 221
 222
 223
-
 224
-225
-226
 
-42
-
+Nouvelle numérotation de l’ancien chap. VIII et des anciens art. 59 à 61, selon le ch. I
+let. E de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1375:
+FF 1965 I 1215 II 1048, 1966 I 221).
+Nouvelle numérotation de l’ancien chap. VIII et des anciens art. 59 à 61, selon le ch. I
+let. E de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1375:
+FF 1965 I 1215 II 1048, 1966 I 221).
 Nouvelle numérotation de l’ancien chap. VIII et des anciens art. 59 à 61, selon le ch. I
 let. E de la LF du 1er juillet 1966, en vigueur depuis le 1er janv. 1967 (RO 1966 1375:
 FF 1965 I 1215 II 1048, 1966 I 221).
@@ -2385,38 +2413,47 @@ Nouvelle numérotation de l’ancien chap. VIII et des anciens art. 59 à 61, se
 let. E de la LF du 1er juillet 1966 (RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221).
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1986, en vigueur depuis le
 1er janv. 1987 (RO 1986 1712; FF 1983 IV 506, 1984 II 1010).
-RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221
-RS 172.221.10. La modification mentionnée ci-dessous (art. 27 al. 3) est insérée dans
-ladite loi.
-RO 1992 2344; FF 1991 III 641 846
-
-Loi sur les rapports entre les conseils
-
-171.11
-
-2 Dans l’année qui suit l’entrée en vigueur de la présente révision, les Chambres fédérales prennent toutes les décisions propres à assurer le respect du principe constitutionnel de l’égalité des langues officielles au sein du Parlement.
-
-Dispositions finales de la modification du 17 juin 1994227
-Les initiatives des cantons sont traitées selon le droit actuel jusqu’à la fin de la procédure, si leur examen par le conseil prioritaire est achevé au moment de l’entrée en
-vigueur de la présente modification de loi. Toutes les autres initiatives des cantons
-tombent sous le coup du nouveau droit dès le moment où la présente modification de
-loi entrera en vigueur.
-
-Disposition finale de la modification du 8 octobre 1999228
-Si un litige relatif à des prétentions découlant des rapports de travail a donné lieu à
-une décision rendue avant l’entrée en vigueur de la présente révision, la procédure
-de recours est régie par l’ancien droit.
-
-227
-228
-
-RO 1994 2147; FF 1993 III 325 345
-RO 2000 273; FF 1999 4471 5299
 
 43
 
 171.11
 
+Assemblée fédérale
+
+Dispositions finales de la modification du 1er juillet 1966225
+II
+La loi fédérale du 30 juin 1927226 sur le statut des fonctionnaires est complétée
+comme suit:
+Art. 27, al. 3
+...
+
+Dispositions finales de la modification du 4 octobre 1991227
+1 Pour les objets dont la première délibération dans les deux conseils s’est achevée
+avant l’entrée en vigueur de la présente loi, l’ancien droit de la procédure d’élimination des divergences (art. 14 à 17) est applicable. Pour tous les autres objets, le nouveau droit est applicable dès l’entrée en vigueur de la présente loi.
+2 Dans l’année qui suit l’entrée en vigueur de la présente révision, les Chambres
+fédérales prennent toutes les décisions propres à assurer le respect du principe constitutionnel de l’égalité des langues officielles au sein du Parlement.
+
+Dispositions finales de la modification du 17 juin 1994228
+Les initiatives des cantons sont traitées selon le droit actuel jusqu’à la fin de la procédure, si leur examen par le conseil prioritaire est achevé au moment de l’entrée en
+vigueur de la présente modification de loi. Toutes les autres initiatives des cantons
+tombent sous le coup du nouveau droit dès le moment où la présente modification de
+loi entrera en vigueur.
+
+Disposition finale de la modification du 8 octobre 1999229
+Si un litige relatif à des prétentions découlant des rapports de travail a donné lieu à
+une décision rendue avant l’entrée en vigueur de la présente révision, la procédure
+de recours est régie par l’ancien droit.
+
+225
+226
+227
+228
+229
+
 44
 
-Assemblée fédérale
+RO 1966 1375; FF 1965 I 1215 II 1048, 1966 I 221
+RS 172.221.10. L’art. 27 al. 3 est abrogé.
+RO 1992 2344; FF 1991 III 641 846
+RO 1994 2147; FF 1993 III 325 345
+RO 2000 273; FF 1999 4471 5299
