@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/920_920_920"
 title: "Ordinanza del 3 febbraio 1993 concernente l'eliminazione dei rifiuti di origine animale (OERA)"
 short: "OERA"
 lang: "it"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/920_920_920/20010415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-920_920_920-20010415-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/920_920_920/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-920_920_920-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di origine animale
 916.441.22
 
 (OERA)
-del 3 febbraio 1993 (Stato 15 maggio 2001)
+del 3 febbraio 1993 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 1, 10a, 22 e 53 della legge del 1° luglio 19661
@@ -147,15 +147,16 @@ Raccolta, trasporto, immagazzinamento intermedio
 1 I rifiuti di origine animale devono essere raccolti, trasportati e immagazzinati in
 
 modo da evitare la disseminazione di agenti patogeni.
-2 I centri di raccolta dei rifiuti di origine animale non devono avere alcun legame di-
 
-retto con un’azienda per la tenuta di bestiame da reddito e devono essere situati in
 2
 
 Eliminazione dei rifiuti di origine animale
 
 916.441.22
 
+2 I centri di raccolta dei rifiuti di origine animale non devono avere alcun legame di-
+
+retto con un’azienda per la tenuta di bestiame da reddito e devono essere situati in
 un edificio separato dai macelli e dagli stabilimenti per la preparazione di derrate
 alimentari, nonché essere attrezzati conformemente all’allegato 1. Da essi non devono emanare odori sgradevoli.
 3 I macelli e gli stabilimenti per la preparazione di derrate alimentari devono imma-
@@ -179,8 +180,7 @@ grassi di estrazione, non possono essere importati o esportati. L’Ufficio fede
 autorizzare eccezioni.
 Art. 5
 
-Trattamento e valorizzazione dei rifiuti di origine animale ad alto
-rischio
+Trattamento e valorizzazione dei rifiuti di origine animale ad alto rischio
 
 1 Prima della valorizzazione, i rifiuti di origine animale ad alto rischio devono venir
 
@@ -203,25 +203,19 @@ da pelliccia e pesci d’ingrasso.7
 
 3 In ogni caso devono essere inceneriti:
 
+a.
+
 4
 5
 6
 7
-8
-
-a.
 
 le carcasse di vacche;
-
-b.
-
-le parti di carcasse di bovini, ovini e caprini macellati, menzionate nell’articolo 181 dell’ordinanza del 27 giugno 19958 sulle epizoozie;
 
 Introdotto dal n. II dell’O del 20 dic. 2000 (RU 2001 259).
 RS 916.401
 Nuovo testo del per. giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 Nuovo testo giusta il n. II dell’O del 17 apr. 1996 (RU 1996 1215).
-RS 916.401
 
 3
 
@@ -229,9 +223,15 @@ RS 916.401
 
 Agricoltura
 
+b.
+
+le parti di carcasse di bovini, ovini e caprini macellati, menzionate nell’articolo 181 dell’ordinanza del 27 giugno 19958 sulle epizoozie;
+
 c.
 
-i rifiuti di origine animale, per quanto siano mescolati con carcasse secondo la lettera a o con parti delle carcasse secondo la lettera b e non possano essere separati senza che un dubbio sussista.9
+i rifiuti di origine animale, per quanto siano mescolati con carcasse
+secondo la lettera a o con parti delle carcasse secondo la lettera b e non
+possano essere separati senza che un dubbio sussista.9
 
 Art. 6
 
@@ -245,17 +245,13 @@ a.
 il grasso di mammiferi dev’essere riscaldato alla temperatura di 133°C per
 una durata di 20 minuti;
 
-b.
-
-il grasso di altri animali dev’essere sottoposto a un trattamento termico in
-grado di garantire che i prodotti soddisfino le esigenze elencate all’allegato
-3, cifra 2.1;
-
+b.10 il grasso di altri animali dev’essere sottoposto a un trattamento termico in
+grado di garantire che i prodotti soddisfino le esigenze elencate nell’articolo 13;
 c.
 
 il sangue e i prodotti del metabolismo provenienti da impianti di macellazione devono essere sottoposti a un trattamento termico che corrisponda al
 procedimento della pastorizzazione giusta l’articolo 13 capoverso 2 lettera b
-dell’ordinanza del 1° marzo 199510 sulle derrate alimentari.11
+dell’ordinanza del 1° marzo 199511 sulle derrate alimentari.12
 
 2 I rifiuti di origine animale a basso rischio possono inoltre essere trattati e valorizzati come segue:
 
@@ -270,34 +266,39 @@ gli scarti di carne possono essere valorizzati allo stato crudo, quali alimenti
 per animali carnivori come cani, gatti, animali di giardini zoologici, animali
 da pelliccia e pesci d’ingrasso;
 
-c.12 i sottoprodotti di macellazione possono fungere da materia prima per la fabbricazione di prodotti chimici, tecnici e di prodotti analoghi; nell’ambito del
+c.13 i sottoprodotti di macellazione possono fungere da materia prima per la fabbricazione di prodotti chimici, tecnici e di prodotti analoghi; nell’ambito del
 processo di trasformazione essi devono essere trattati in modo da eliminare
 eventuali agenti patogeni;
-cbis.13 gli scarti di carne possono fungere da materia prima per la fabbricazione di
-prodotti chimici, tecnici e di prodotti analoghi unicamente con l’autorizzazione dell’Ufficio federale di veterinaria; l’autorizzazione è concessa se vi
-è la garanzia che nessuna componente di tali scarti possa confluire in alimenti per animali e che gli scarti siano trattati in maniera da eliminare
-eventuali agenti patogeni;
 
+8
 9
 10
+
 11
 12
 13
 
 4
 
+RS 916.401
 Introdotto dal n. II dell’O del 17 apr. 1996 (RU 1996 1215). Nuovo testo giusta il n. 4
 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
+Nuovo testo giusta l’art. 5 dell’O del 20 nov. 2002 concernente l’assegnazione di
+contributi ai costi per l’eliminazione dei rifiuti di origine animale nel 2003, in vigore dal
+1° gen. 2003 (RS 916.406).
 RS 817.02
 Nuovo testo giusta il n. 2 dell’all. all’O dell’8 giu. 1998 (RU 1998 1575). La lett. a entra
 in vigore il 1° set. 1998 (n. II cpv. 2 di detta modificazione).
 Nuovo testo giusta il n. II dell’O del 20 dic. 2000 (RU 2001 259).
-Introdotta dal n. II dell’O del 20 dic. 2000 (RU 2001 259).
 
 Eliminazione dei rifiuti di origine animale
 
 916.441.22
 
+cbis.14 gli scarti di carne possono fungere da materia prima per la fabbricazione di
+prodotti chimici, tecnici e di prodotti analoghi unicamente con l’autorizzazione dell’Ufficio federale di veterinaria; l’autorizzazione è concessa se vi
+è la garanzia che nessuna componente di tali scarti possa confluire in alimenti per animali e che gli scarti siano trattati in maniera da eliminare
+eventuali agenti patogeni;
 d.
 
 i sottoprodotti di macellazione possono essere valorizzati nell’ambito della
@@ -309,9 +310,9 @@ e.
 i prodotti del metabolismo possono essere eliminati senza aver subìto alcun
 trattamento termico, se non vengono trasformati in foraggio;
 
-f.14 i pesci morti che non presentano segni di malattie trasmissibili all’uomo o
+f.15 i pesci morti che non presentano segni di malattie trasmissibili all’uomo o
 agli animali e gli scarti di pesce possono essere trasformati in alimenti per
-animali ai sensi dell’articolo 46 dell’ordinanza del 27 giugno 199515 sulle
+animali ai sensi dell’articolo 46 dell’ordinanza del 27 giugno 199516 sulle
 epizoozie.
 Art. 7
 
@@ -324,7 +325,7 @@ a.
 
 trattati in base ad un processo di sterilizzazione riconosciuto ed eliminati
 conformemente alle prescrizioni dell’ordinanza tecnica del 10 dicembre
-199016 sui rifiuti; oppure
+199017 sui rifiuti; oppure
 
 b.
 
@@ -335,13 +336,18 @@ inceneriti o sotterrati.
 distrutti mediante alcun procedimento usuale, devono essere inceneriti o sotterrati.
 3 I rifiuti di origine animale che devono essere inceneriti possono dapprima essere
 
-trattati in uno stabilimento di eliminazione (art. 14 cpv. 1), se lo stesso non tratta
-rifiuti di origine animale utilizzati come foraggio.17
+trattati in uno stabilimento di eliminazione (art. 14 cpv. 1), se lo stesso non tratta rifiuti di origine animale utilizzati come foraggio.18
 Art. 8
 
 Sotterramento
 
 1 Possono essere sotterrati:
+
+14
+15
+16
+17
+18
 
 a.
 
@@ -350,6 +356,19 @@ le carcasse di animali periti in luoghi difficilmente accessibili, che non posso
 b.
 
 le carcasse mescolate a corpi estranei, che per tale motivo non possono essere sottoposte ad un trattamento presso uno stabilimento di eliminazione;
+
+Introdotta dal n. II dell’O del 20 dic. 2000 (RU 2001 259).
+Nuovo testo giusta il n. 2 dell’all. dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
+(RU 1999 1523).
+RS 916.401
+RS 814.600
+Introdotto dal n. II dell’O del 17 apr. 1996 (RU 1996 1215).
+
+5
+
+916.441.22
+
+Agricoltura
 
 c.
 
@@ -365,34 +384,16 @@ e.
 su terreno privato, singoli animali di piccola taglia fino ad un peso di dieci
 chilogrammi;
 
-f.18 gli animali da compagnia in cimiteri per animali.
-14
-15
-16
-17
-18
+f.19 gli animali da compagnia in cimiteri per animali.
+2 Le esigenze poste ai luoghi previsti per il sotterramento di carcasse giusta il capo-
 
-Nuovo testo giusta il n. 2 dell’all. dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
-(RU 1999 1523).
-RS 916.401
-RS 814.600
-Introdotto dal n. II dell’O del 17 apr. 1996 (RU 1996 1215).
-Introdotta dal n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
-
-5
-
-916.441.22
-
-Agricoltura
-
-2 Le esigenze poste ai luoghi previsti per il sotterramento di carcasse giusta il capoverso 1 lettere b e c sono definite nell’allegato 2.19
-
+verso 1 lettere b e c sono definite nell’allegato 2.20
 Art. 9
 
 Rifiuti di origine animale contaminati da sostanze radioattive
 o chimiche
 
-Per i rifiuti di origine animale contaminati da sostanze chimiche è riservata l’ordinanza del 12 novembre 198620 sul traffico dei rifiuti speciali. Per quanto concerne i
+Per i rifiuti di origine animale contaminati da sostanze chimiche è riservata l’ordinanza del 12 novembre 198621 sul traffico dei rifiuti speciali. Per quanto concerne i
 rifiuti di origine animale contaminati da sostanze radioattive viene applicata la legislazione vigente in materia di protezione contro le radiazioni.
 Art. 10
 
@@ -402,7 +403,7 @@ Istruzioni particolari da parte delle autorità
 
 latte e le uova da incubare che contengono agenti patogeni di una malattia trasmissibile all’uomo o agli animali, vengano trattati come i rifiuti di origine animale.
 2 Il controllore delle carni decide se gli scarti di carne oggetto di contestazioni in occasione dell’ispezione delle carni possono essere trasformati in conserve di alimenti
-per animali o in alimenti per animali carnivori.21 Se decide di autorizzare tale trasformazione, rilascia un certificato giusta l’allegato 4 ed informa il controllo delle
+per animali o in alimenti per animali carnivori.22 Se decide di autorizzare tale trasformazione, rilascia un certificato giusta l’allegato 4 ed informa il controllo delle
 derrate alimentari, nonché il veterinario cantonale del luogo di destinazione trasmettendo loro una copia.
 
 Art. 11
@@ -416,7 +417,9 @@ zione.
 
 19
 20
+
 21
+22
 
 6
 
@@ -434,22 +437,21 @@ c.
 
 il trasporto, effettuato a titolo non professionale, di rifiuti di origine animale
 al centro di raccolta;
-
-d.
-
-il sotterramento delle interiora di selvaggina, nonché degli animali di piccola
-taglia giusta l’articolo 8 capoverso 1 lettere d ed e.
-
+Introdotta dal n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 Nuovo testo giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 RS 814.610
 Nuovo testo giusta il n. 2 dell’all. all’O dell’8 giu. 1998 (RU 1998 1575).
 
 Eliminazione dei rifiuti di origine animale
 
+d.
+
 Art. 12
 
 916.441.22
 
+il sotterramento delle interiora di selvaggina, nonché degli animali di piccola
+taglia giusta l’articolo 8 capoverso 1 lettere d ed e.
 Rilevamento dei quantitativi
 
 1 Colui che raccoglie, tratta o incenerisce carcasse e scarti di carne, deve tenere un
@@ -472,11 +474,11 @@ trattamento termico;
 b.
 
 il prelievo e l’esame trimestrale di campioni conformemente alle prescrizioni
-tecniche emanate dall’Ufficio federale.22
+tecniche emanate dall’Ufficio federale.23
 
 2 Se risulta che il trattamento termico non è irreprensibile, i responsabili dello stabi-
 
-limento devono colmare immediatamente tale lacuna, trattare ancora una volta i rifiuti in questione e informare le autorità esecutive.23
+limento devono colmare immediatamente tale lacuna, trattare ancora una volta i rifiuti in questione e informare le autorità esecutive.24
 3 Le registrazioni e i risultati degli esami devono essere conservati per almeno due
 anni e presentati, su richiesta, all’autorità esecutiva.
 
@@ -498,23 +500,14 @@ b.
 essere suddivisi, dal profilo degli edifici, delle installazioni tecniche e della
 gestione, in una parte «incontaminata» ed in una parte «contaminata»;
 
-c.24 raccogliere le acque reflue e sterilizzarle;
+c.25 raccogliere le acque reflue e sterilizzarle;
 d.
 
-essere provvisti dell’attrezzatura giusta l’allegato 1.
-
-2 Per gli stabilimenti d’eliminazione che preparano alimenti per animali e non tratta-
-
-no né carcasse né rifiuti di origine animale in relazione ad un’epizoozia altamente
-contagiosa fanno stato le esigenze giusta il capoverso 1 con le seguenti eccezioni:
-a.
-
-22
 23
 24
+25
 
-è sufficiente che gli impianti per il trattamento termico siano situati in una
-parte separata dall’edificio in cui è custodito il bestiame da reddito;
+essere provvisti dell’attrezzatura giusta l’allegato 1.
 
 Nuovo testo giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 Nuovo testo giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
@@ -524,9 +517,17 @@ Nuovo testo giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 
 916.441.22
 
-b.
-
 Agricoltura
+
+2 Per gli stabilimenti d’eliminazione che preparano alimenti per animali e non trattano né carcasse né rifiuti di origine animale in relazione ad un’epizoozia altamente
+contagiosa fanno stato le esigenze giusta il capoverso 1 con le seguenti eccezioni:
+
+a.
+
+è sufficiente che gli impianti per il trattamento termico siano situati in una
+parte separata dall’edificio in cui è custodito il bestiame da reddito;
+
+b.
 
 non sono richieste installazioni per la raccolta e la sterilizzazione delle acque
 reflue.
@@ -538,7 +539,7 @@ Inceneritori
 Gli impianti destinati all’incenerimento dei rifiuti di origine animale devono:
 a.
 
-incenerire i rifiuti di origine animale in modo che i resti possano venir eliminati conformemente all’ordinanza tecnica del 10 dicembre 199025 sui rifiuti;
+incenerire i rifiuti di origine animale in modo che i resti possano venir eliminati conformemente all’ordinanza tecnica del 10 dicembre 199026 sui rifiuti;
 
 b.
 
@@ -573,13 +574,7 @@ vengono eliminati dal proprietario.
 rifiuti di origine animale di stabilimenti che macellano animali o trasformano carne a
 titolo professionale, se il proprietario non è in grado di adempiere il suo dovere in
 materia d’eliminazione.
-3 Può, se necessario, chiudere un macello o uno stabilimento per la preparazione di
-derrate alimentari fintanto che sarà nuovamente possibile garantire l’eliminazione
-dei rifiuti di origine animale ivi prodotti.
-4 I Cantoni che non gestiscono impianti propri, garantiscono l’eliminazione dei ri-
-
-fiuti di origine animale di cui sono responsabili stipulando un accordo con uno stabilimento d’eliminazione dei rifiuti.
-25
+26
 
 8
 
@@ -587,9 +582,15 @@ RS 814.600
 
 Eliminazione dei rifiuti di origine animale
 
-Art. 18
-
 916.441.22
+
+3 Può, se necessario, chiudere un macello o uno stabilimento per la preparazione di
+derrate alimentari fintanto che sarà nuovamente possibile garantire l’eliminazione
+dei rifiuti di origine animale ivi prodotti.
+4 I Cantoni che non gestiscono impianti propri, garantiscono l’eliminazione dei ri-
+
+fiuti di origine animale di cui sono responsabili stipulando un accordo con uno stabilimento d’eliminazione dei rifiuti.
+Art. 18
 
 Infrastruttura cantonale
 
@@ -616,14 +617,14 @@ di uno stabilimento per l’eliminazione di rifiuti d’origine animale ad alto 
 b.
 
 di un’installazione, che corrisponda alle loro necessità, per l’incenerimento
-dei rifiuti di origine animale o per il trattamento degli stessi secondo un processo di sterilizzazione riconosciuto e successiva eliminazione giusta l’ordinanza tecnica del 10 dicembre 199026 sui rifiuti;
+dei rifiuti di origine animale o per il trattamento degli stessi secondo un processo di sterilizzazione riconosciuto e successiva eliminazione giusta l’ordinanza tecnica del 10 dicembre 199027 sui rifiuti;
 
 c.
 
 dei grandi contenitori standard (container) necessari per il trasporto di carcasse contaminate e di automezzi; la capacità richiesta corrisponde ad una
 tonnellata per 8000 unità di bestiame grosso (UBG).
 
-Art. 2027
+Art. 2028
 Art. 21
 
 Esportazione di rifiuti di origine animale
@@ -633,21 +634,12 @@ Esportazione di rifiuti di origine animale
 eliminarli in Svizzera nel caso in cui il Paese di destinazione ne limitasse o vietasse
 l’importazione. Sono riservate le convenzioni transfrontaliere concernenti l’eliminazione dei rifiuti.
 2 Del rimanente, l’importazione, il transito e l’esportazione di rifiuti di origine animale sono disciplinati dagli articoli 51, 55, 61 e 77 dell’ordinanza del 20 aprile
-198828 concernente l’importazione, il transito e l’esportazione di animali e prodotti
+198829 concernente l’importazione, il transito e l’esportazione di animali e prodotti
 animali.
 
-Art. 22
-
-Assunzione dei costi
-
-1 Il proprietario di rifiuti di origine animale assume i costi della loro eliminazione.
-2 Il Cantone ripartisce i costi d’eliminazione tra i proprietari di rifiuti di origine ani-
-
-male proporzionatamente al quantitativo per il quale si è assunto il compito dell’eliminazione.
-
-26
 27
 28
+29
 
 RS 814.600
 Abrogato dal n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
@@ -657,24 +649,23 @@ RS 916.443.11
 
 916.441.22
 
+Art. 22
+
 Agricoltura
 
+Assunzione dei costi
+
+1 Il proprietario di rifiuti di origine animale assume i costi della loro eliminazione.
+2 Il Cantone ripartisce i costi d’eliminazione tra i proprietari di rifiuti di origine ani-
+
+male proporzionatamente al quantitativo per il quale si è assunto il compito dell’eliminazione.
 3 Esso può rinunciare ad addossare integralmente i costi d’eliminazione ai proprie-
 
 tari, nel caso in cui l’eliminazione rientrasse nell’interesse pubblico o se i costi amministrativi ivi connessi fossero sproporzionati.
 4 I Cantoni disciplinano la partecipazione finanziaria dei comuni all’eliminazione.
 5 Sono riservate le deroghe fondate su una base legale cantonale.
 
-Art. 22a29
-
-Indennità per i costi derivanti dall’eliminazione di scarti di carne
-
-1 Entro i limiti dei crediti approvati, la Confederazione versa un’indennità pari al
-
-massimo al 75 per cento dei costi documentati derivanti dall’obbligo di incenerimento di cui all’articolo 4a capoverso 1.
-2 Questi costi consistono nelle perdite di introiti dovute al fatto che i prodotti fabbricati nelle imprese di eliminazione a partire da scarti di carne non possono più essere
-venduti e nei costi di incenerimento.30
-
+Art. 22a30
 Art. 23
 
 Indennità versate agli stabilimenti d’eliminazione da parte dei
@@ -692,6 +683,10 @@ prezzo inferiore rispetto a quello praticato dagli stabilimenti che non ricevono
 finanziamento statale.
 3 Lo stabilimento d’eliminazione deve comunicare al Cantone:
 
+30
+
+10
+
 a.
 
 i quantitativi e la provenienza dei rifiuti di origine animale;
@@ -706,24 +701,21 @@ c.
 in quale misura i Cantoni da un canto e i fornitori privati di rifiuti di origine
 animale dall’altro partecipano alle spese d’eliminazione.
 
-Sezione 5: Prescrizioni in caso di epizoozie
-Art. 24
-
-Provvedimenti
-
-Se viene constatata un’epizoozia, l’autorità esecutiva del Cantone decide come devono essere eliminati i rifiuti, segnatamente:
-29
-30
-
-10
-
-Introdotto dal n. II dell’O del 20 dic. 2000 (RU 2001 259).
-Introdotto dal n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
+Introdotto dal n. II dell’O del 20 dic. 2000 (RU 2001 259). Abrogato dall’art. 5 dell’O del
+20 nov. 2002 concernente l’assegnazione di contributi ai costi per l’eliminazione dei
+rifiuti di origine animale nel 2003 (RS 916.406).
 
 Eliminazione dei rifiuti di origine animale
 
 916.441.22
 
+Sezione 5: Prescrizioni in caso di epizoozie
+Art. 24
+
+Provvedimenti
+
+Se viene constatata un’epizoozia, l’autorità esecutiva del Cantone decide come
+devono essere eliminati i rifiuti, segnatamente:
 a.
 
 in quale stabilimento di eliminazione dei rifiuti devono essere trattate le carcasse, qualora diversi stabilimenti entrassero in considerazione;
@@ -765,6 +757,8 @@ Autorizzazione e sorveglianza
 
 1 L’Ufficio federale:
 
+31
+
 a.
 
 approva i procedimenti per il trattamento dei rifiuti di origine animale ad
@@ -786,10 +780,6 @@ l’attrezzatura tecnica;
 
 quali rifiuti di origine animale possono essere trattati.
 
-2 Il Cantone rilascia l’autorizzazione di gestione delle aziende di eliminazione die rifiuti, nonché le altre autorizzazioni prescritte dalla presente ordinanza.
-
-31
-
 Nuovo testo giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 
 11
@@ -798,6 +788,7 @@ Nuovo testo giusta il n. 4 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 
 Agricoltura
 
+2 Il Cantone rilascia l’autorizzazione di gestione delle aziende di eliminazione die rifiuti, nonché le altre autorizzazioni prescritte dalla presente ordinanza.
 3 Il Cantone sorveglia l’eliminazione dei rifiuti di origine animale. Controlla segna-
 
 tamente, in base alle prescrizioni tecniche emesse dall’Ufficio federale, le imprese
@@ -829,11 +820,9 @@ Abrogati
 3. L’ordinanza del 13 aprile 198835 concernente gli effettivi massimi per la produzione di carne e di uova è modificata come segue:
 Art. 9
 ...
-
 32
 33
 34
-
 35
 
 12
@@ -1116,6 +1105,7 @@ Controllo delle derrate alimentari (località di destinazione)
 
 La presente autorizzazione deve essere conservata dal destinatario per la durata di un
 anno.
+
 42
 
 Nuovo testo giusta il n. 2 dell’all. all’O dell’8 giu. 1998 (RU 1998 1575).
