@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)"
 short: "OAMal"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20040901-fr-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20041001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -46,8 +46,8 @@ Obligation de s’assurer
 2 Sont en outre tenus de s’assurer:
 
 a.6 les ressortissants étrangers qui disposent d’une autorisation de séjour au sens
-de l’art. 5 de la loi fédérale du 26 mars 19317 sur le séjour et l’établissement
-des étrangers (LSEE) valable au moins trois mois;
+de l’art. 5 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement
+des étrangers (LSEE)7 valable au moins trois mois;
 b.
 
 les ressortissants étrangers exerçant une activité dépendante et dont l’autorisation de séjour est valable moins de trois mois, lorsqu’ils ne bénéficient
@@ -103,6 +103,10 @@ l’assurance militaire en vertu de l’art. 1a, al. 1, let. b, ch. 1 à 7, et d
 de la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)16;
 b.
 
+les personnes qui séjournent en Suisse dans le seul but de suivre un traitement médical ou une cure;
+
+c.17 les personnes qui, en vertu de l’Accord sur la libre circulation des personnes18 et de son annexe II, de l’Accord AELE19, de son annexe K et de
+l’appendice 2 de l’annexe K ou d’une convention sur la sécurité sociale, sont
 8
 9
 10
@@ -112,31 +116,33 @@ b.
 14
 15
 16
+17
+18
+19
 
 2
-
-les personnes qui séjournent en Suisse dans le seul but de suivre un traitement médical ou une cure;
 
 Nouvelle teneur selon le ch. I de l’O du 11 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2403).
 RS 142.31
-Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le ch.
-I de l’O du 22 mai 2002 (RO 2002 1633).
+Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
+ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 RS 0.142.112.681
-Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le ch.
-I de l’O du 22 mai 2002 (RO 2002 1633).
+Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
+ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 RS 0.632.31
 Introduite par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
 RS 833.1
+Introduite par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+RS 0.142.112.681
+RS 0.632.31
 
 Ordonnance
 
 832.102
 
-c.17 les personnes qui, en vertu de l’Accord sur la libre circulation des personnes18 et de son annexe II, de l’Accord AELE19, de son annexe K et de
-l’appendice 2 de l’annexe K ou d’une convention sur la sécurité sociale, sont
 soumises aux dispositions légales d’un autre Etat parce qu’elles exercent une
 activité lucrative dans cet Etat;
 d.20 les personnes qui, parce qu’elles perçoivent une prestation d’une assurancechômage étrangère en vertu de l’Accord sur la libre circulation des personnes et de son annexe II ou de l’Accord AELE, de son annexe K et de
@@ -159,20 +165,21 @@ d’une couverture d’assurance équivalente pour les traitements en Suisse. La
 doit être accompagnée d’une attestation écrite de l’organisme étranger compétent
 donnant tous les renseignements nécessaires.24
 3 ...25
+4 Sont exceptées sur requête les personnes qui séjournent en Suisse dans le cadre
 
-17
-18
-19
-20
+d’une formation ou d’un perfectionnement, telles que les étudiants, les écoliers et les
+stagiaires, ainsi que les membres de leur famille au sens de l’art. 3, al. 2, qui les
+accompagnent, pour autant que, pendant toute la durée de validité de l’exception, ils
+bénéficient d’une couverture d’assurance équivalente pour les traitements en
+Suisse.26 La requête doit être accompagnée d’une attestation écrite de l’organisme
+étranger compétent donnant tous les renseignements nécessaires. L’autorité canto20
 21
 22
 23
 24
 25
+26
 
-Introduite par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-RS 0.142.112.681
-RS 0.632.31
 Introduite par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 Introduite par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 Introduite par le ch. I de l’O du 22 mai 2002 (RO 2002 1633). Nouvelle teneur selon le
@@ -181,6 +188,8 @@ Introduite par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 
 (RO 2003 3249).
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 Abrogé par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
 
 3
 
@@ -188,14 +197,7 @@ Abrogé par le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 
 Assurance-maladie
 
-4 Sont exceptées sur requête les personnes qui séjournent en Suisse dans le cadre
-
-d’une formation ou d’un perfectionnement, telles que les étudiants, les écoliers et
-les stagiaires, ainsi que les membres de leur famille au sens de l’art. 3, al. 2, qui
-les accompagnent, pour autant que, pendant toute la durée de validité de l’exception,
-ils bénéficient d’une couverture d’assurance équivalente pour les traitements en
-Suisse.26 La requête doit être accompagnée d’une attestation écrite de l’organisme
-étranger compétent donnant tous les renseignements nécessaires. L’autorité cantonale compétente peut excepter ces personnes de l’obligation de s’assurer pour trois
+nale compétente peut excepter ces personnes de l’obligation de s’assurer pour trois
 années au plus. Sur requête, l’exception peut être prolongée pour trois autres années
 au plus. L’intéressé ne peut revenir sur l’exception ou la renonciation à une exception sans raisons particulières.27
 4bis Sont exceptés sur requête les enseignants et les chercheurs qui séjournent en
@@ -215,30 +217,6 @@ prestations prévues par la LAMal soient assurées pour les traitements en Suiss
 Cette disposition est applicable par analogie aux autres personnes exemptées de
 l’obligation de payer des cotisations de l’AVS/AI par une autorisation exceptionnelle prévue dans une convention internationale en cas de séjour temporaire en
 Suisse. L’intéressé ou son employeur ne peut revenir sur l’exception ou la renonciation à une exception.30
-
-26
-27
-28
-29
-30
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3139). Nouvelle teneur selon le ch.
-I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002 (RO 2002 915).
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-
-832.102
-
-Ordonnance
-
 6 Sont exceptées sur requête les personnes qui résident dans un Etat membre de la
 
 Communauté européenne, pour autant qu’elles puissent être exceptées de l’obligation de s’assurer en vertu de l’accord sur la libre circulation des personnes et de son
@@ -250,15 +228,40 @@ d’une couverture en cas de maladie.31
 pour personnes sans activité lucrative conformément à l’Accord sur la libre circulation des personnes et à l’Accord AELE, pour autant que, pendant toute la durée de
 validité de l’exception, elles bénéficient d’une couverture d’assurance équivalente
 pour les traitements en Suisse. La requête doit être accompagnée d’une attestation
+27
+28
+29
+30
+31
+
+4
+
+Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3139). Nouvelle teneur selon le
+ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002 (RO 2002 915).
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+
+832.102
+
+Ordonnance
+
 écrite de l’organisme étranger compétent donnant tous les renseignements nécessaires. L’intéressé ne peut revenir sur l’exception ou la renonciation à une exception
 sans raisons particulières.32
-8 Sont exceptées sur requête les personnes dont l’adhésion à l’assurance suisse en-
+8 Sont
 
-gendrerait une nette dégradation de la protection d’assurance ou de la couverture des
-frais et qui, en raison de leur âge et/ou de leur état de santé, ne pourraient pas conclure une assurance complémentaire ayant la même étendue ou ne pourraient le faire
-qu’à des conditions difficilement acceptables. La requête doit être accompagnée
-d’une attestation écrite de l’organisme étranger compétent donnant tous les renseignements nécessaires. L’intéressé ne peut revenir sur l’exception ou la renonciation
-à une exception sans raisons particulières.33
+exceptées sur requête les personnes dont l’adhésion à l’assurance suisse
+engendrerait une nette dégradation de la protection d’assurance ou de la couverture
+des frais et qui, en raison de leur âge et/ou de leur état de santé, ne pourraient pas
+conclure une assurance complémentaire ayant la même étendue ou ne pourraient le
+faire qu’à des conditions difficilement acceptables. La requête doit être accompagnée d’une attestation écrite de l’organisme étranger compétent donnant tous les
+renseignements nécessaires. L’intéressé ne peut revenir sur l’exception ou la renonciation à une exception sans raisons particulières.33
+
 Art. 3
 
 Frontaliers
@@ -273,32 +276,15 @@ suisse sur requête de leur part.34
 moins de 18 ans révolus et ceux de moins de 25 ans révolus qui fréquentent une
 école ou poursuivent des études ou un apprentissage.
 
-31
-32
-33
-34
-
-Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-
-5
-
-832.102
 Art. 4
-
-Assurance-maladie
 
 Travailleurs détachés
 
 1 Demeurent
 
 soumis à l’assurance obligatoire suisse les travailleurs détachés à
-l’étranger, ainsi que les membres de leur famille au sens de l’art. 3, al. 2, qui les accompagnent, lorsque:
+l’étranger, ainsi que les membres de leur famille au sens de l’art. 3, al. 2, qui les
+accompagnent, lorsque:
 a.
 
 le travailleur était assuré obligatoirement en Suisse immédiatement avant le
@@ -315,6 +301,23 @@ exercent à l’étranger une activité lucrative impliquant l’assujettissemen
 3 L’assurance obligatoire est prolongée de deux ans. Sur requête, l’assureur la pro-
 
 longe jusqu’à six ans en tout.
+
+32
+33
+34
+
+Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
+ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+
+5
+
+832.102
+
+Assurance-maladie
+
 4 Pour les personnes considérées comme détachées au sens d’une convention inter-
 
 nationale de sécurité sociale, la prolongation de l’assurance correspond à la durée de
@@ -357,13 +360,7 @@ laires en Suisse et les membres de leur famille qui les accompagnent, de même q
 les fonctionnaires internationaux et les membres de leur famille qui les accompagnent ne sont pas tenus de s’assurer. Ils peuvent demander à être soumis à l’assurance suisse.
 2 Les domestiques privés des membres des missions diplomatiques, missions per-
 
-manentes et postes consulaires en Suisse, ainsi que ceux des fonctionnaires interna6
-
-832.102
-
-Ordonnance
-
-tionaux sont soumis à l’assurance obligatoire lorsqu’ils ne sont pas assurés dans
+manentes et postes consulaires en Suisse, ainsi que ceux des fonctionnaires internationaux sont soumis à l’assurance obligatoire lorsqu’ils ne sont pas assurés dans
 l’Etat de leur employeur ou dans un Etat tiers. Le DFAE règle les modalités d’application de cette disposition.
 3 Les anciens fonctionnaires internationaux et les membres de leur famille au sens de
 
@@ -371,6 +368,12 @@ l’art. 3, al. 2, sont, à leur demande, exemptés de l’assurance obligatoire
 couverture d’assurance analogue pour les traitements en Suisse. La requête doit être
 accompagnée d’une attestation écrite de l’organisme compétent de l’organisation
 internationale donnant tous les renseignements nécessaires.
+
+6
+
+832.102
+
+Ordonnance
 
 Section 2
 
@@ -400,27 +403,13 @@ l’assurance suisse (art. 3, al. 1) sont tenus de s’assurer dans les trois mo
 début de la validité de l’autorisation pour frontaliers. S’ils s’assurent à temps,
 l’assurance déploie ses effets dès la date de la validité de l’autorisation. S’ils
 s’assurent plus tard, l’assurance déploie ses effets dès l’affiliation.36 L’assurance
-prend fin avec l’abandon de l’activité lucrative en Suisse, avec l’expiration ou la révocation de l’autorisation pour frontaliers, à la mort de l’assuré ou avec la renonciation à l’assujettissement à l’assurance suisse. Dans ce dernier cas, une nouvelle requête ne peut être déposée, sauf raison particulière.
+prend fin avec l’abandon de l’activité lucrative en Suisse, avec l’expiration ou la
+révocation de l’autorisation pour frontaliers, à la mort de l’assuré ou avec la renonciation à l’assujettissement à l’assurance suisse. Dans ce dernier cas, une nouvelle
+requête ne peut être déposée, sauf raison particulière.
 5 Les demandeurs d’asile et les personnes à protéger sont tenus de s’assurer immé-
 
 diatement après l’affectation aux cantons prévue à l’art. 27 de la loi sur l’asile37. Les
 personnes admises à titre provisoire sont tenues de s’assurer immédiatement après la
-
-35
-36
-37
-
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Nouvelle teneur des 3 premières phrases selon le ch. I de l’O du 3 juillet 2001, en vigueur
-depuis le 1er juin 2002 (RO 2002 915).
-RS 142.31
-
-7
-
-832.102
-
-Assurance-maladie
-
 décision d’admission provisoire. L’assurance déploie ses effets dès le dépôt de la
 demande d’asile, de la décision d’admission provisoire ou de l’octroi de la protection provisoire. Elle prend fin le jour pour lequel il est prouvé que l’assuré a quitté
 définitivement la Suisse ou 30 jours après la date de départ fixée par une décision
@@ -428,9 +417,28 @@ entrée en force ou à la mort de l’assuré.38
 6 Les personnes jouissant de privilèges en vertu du droit international et les membres
 
 de leur famille qui entendent être soumises à l’assurance suisse (art. 6, al. 1) doivent
-s’assurer dans les six mois qui suivent la date à laquelle ils ont reçu une carte de légitimation du DFAE. L’assurance déploie ses effets dès la date où ils sont titulaires
+s’assurer dans les six mois qui suivent la date à laquelle ils ont reçu une carte de
+légitimation du DFAE. L’assurance déploie ses effets dès la date où ils sont titulaires
 de cette carte. L’assurance prend fin avec l’expiration des fonctions en Suisse, à la
 mort de l’assuré ou avec la renonciation à l’assujettissement à l’assurance obligatoire suisse. Dans ce dernier cas, une nouvelle requête ne peut être déposée, sauf raison particulière.
+35
+36
+37
+38
+
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur des 3 premières phrases selon le ch. I de l’O du 3 juillet 2001, en vigueur
+depuis le 1er juin 2002 (RO 2002 915).
+RS 142.31
+Nouvelle teneur selon le ch. I de l’O du 11 août 1999, en vigueur depuis le 1er oct. 1999
+(RO 1999 2403).
+
+7
+
+832.102
+
+Assurance-maladie
+
 7 Les agents de la Confédération en exercice ou retraités visés à l’art. 2, al. 1, let. a,
 
 qui sortent de l’assurance militaire doivent s’assurer pour les soins dans les trois
@@ -451,29 +459,8 @@ Art. 7a42
 Maintien de l’assurance pour personnes non assujetties
 
 Les assureurs peuvent offrir aux personnes qui étaient soumises à l’assurance obligatoire des soins en vertu des art. 1, al. 1 et 2, let. a et c, et des art. 3 à 6, le maintien
-des rapports d’assurance sur une base contractuelle. Le contrat peut être conclu auprès du même assureur ou d’un autre. Le financement des prestations qui correspondent à celles de l’assurance obligatoire des soins est régi par les principes de
-
-38
-39
-40
-41
-42
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 11 août 1999, en vigueur depuis le 1er oct. 1999
-(RO 1999 2403).
-RS 0.142.112.681
-RS 0.632.31
-Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon
-le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1996
-(RO 1996 3139).
-
-832.102
-
-Ordonnance
-
+des rapports d’assurance sur une base contractuelle. Le contrat peut être conclu
+auprès du même assureur ou d’un autre. Le financement des prestations qui correspondent à celles de l’assurance obligatoire des soins est régi par les principes de
 l’assurance-maladie sociale. Les rapports d’assurance sont soumis à la loi fédérale
 du 2 avril 1908 sur le contrat d’assurance43.
 Art. 7b44
@@ -491,10 +478,34 @@ Supplément de prime en cas d’affiliation tardive
 de la durée du retard d’affiliation. Il se situe entre 30 et 50 % de la prime. L’assureur
 fixe le supplément en fonction de la situation financière de l’assuré. Si le paiement
 du supplément met celui-ci dans la gêne, l’assureur fixe un taux inférieur à 30 %, en
-tenant compte équitablement de la situation de l’assuré et des circonstances du retard.
-2 Il n’est pas perçu de supplément lorsque les primes sont prises en charge par l’au-
+tenant compte équitablement de la situation de l’assuré et des circonstances du
+retard.
+2 Il n’est pas perçu de supplément lorsque les primes sont prises en charge par
 
-torité compétente d’aide sociale.
+l’autorité compétente d’aide sociale.
+39
+40
+41
+42
+43
+44
+
+8
+
+RS 0.142.112.681
+RS 0.632.31
+Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon
+le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1996
+(RO 1996 3139).
+RS 221.229.1
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+
+832.102
+
+Ordonnance
+
 Art. 945
 
 Fin des rapports d’assurance
@@ -515,34 +526,35 @@ les parents de nouveau-nés soient informés en temps utile.
 1bis Les informations sur l’obligation d’assurance des détenteurs d’une autorisation
 
 de séjour de courte durée, d’une autorisation de séjour et d’une autorisation
+d’établissement valent d’office également pour les membres de la famille résidant
+dans un Etat membre de la Communauté européenne, en Islande ou en Norvège.46
+2 L’autorité cantonale compétente statue sur les requêtes prévues aux art. 2, al. 2 à 5,
 
-43
-44
+et 6, al. 3.47
+3 Les assureurs sociaux préposés au paiement des rentes et les organes de l’assu-
+
+rance-chômage assistent les cantons dans leur tâche d’information sur l’obligation de
+s’assurer envers les personnes mentionnées à l’art. 6a, al. 1, let. b et c, de la loi.48
+
 45
+46
+47
+48
 
-RS 221.229.1
-Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
+Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon
+le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
 
 9
 
 832.102
 
 Assurance-maladie
-
-d’établissement valent d’office également pour les membres de la famille résidant
-dans un Etat membre de la Communauté européenne, en Islande ou en Norvège.46
-2 L’autorité cantonale compétente statue sur les requêtes prévues aux art. 2, al. 2 à 5,
-
-et 6, al. 3.47
-3 Les
-
-assureurs sociaux préposés au paiement des rentes et les organes de
-l’assurance-chômage assistent les cantons dans leur tâche d’information sur
-l’obligation de s’assurer envers les personnes mentionnées à l’art. 6a, al. 1, let. b et
-c, de la loi.48
 
 Chapitre 2
 Suspension de l’obligation d’assurance et de la couverture des
@@ -554,11 +566,9 @@ Suspension de l’obligation d’assurance
 1 La suspension de l’obligation d’assurance selon l’art. 3, al. 4, de la loi déploie ses
 
 effets le jour où l’assuré est soumis à la LAM51.
-2 Au
+2 Au terme de la soumission à l’assurance militaire, l’assuré doit apporter à l’assu-
 
-terme de la soumission à l’assurance militaire, l’assuré doit apporter à
-l’assureur la preuve de la durée effective de cette soumission.
-
+reur la preuve de la durée effective de cette soumission.
 3 Si l’assuré a été soumis à l’assurance militaire plus de 60 jours consécutifs, l’assu-
 
 reur lui restitue le montant des primes payées durant la période de la suspension.
@@ -576,33 +586,6 @@ qui suit cette demande.
 2 Avant la fin des rapports de travail, du droit à l’indemnité de chômage ou de la
 
 couverture des accidents non professionnels, l’employeur ou l’assurance-chômage
-
-46
-47
-48
-49
-50
-51
-52
-
-10
-
-Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon
-le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-Anciennement avant l’art. 11. Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000
-(RO 2001 138).
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
-RS 833.1
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
-
-832.102
-
-Ordonnance
-
 informent l’assuré par écrit qu’il doit indiquer à l’assureur-maladie le moment où
 cesse la couverture des accidents. L’assuré doit faire cette communication à l’assureur-maladie dans le mois qui suit l’information donnée par l’employeur ou l’assurance-chômage.
 
@@ -621,11 +604,32 @@ Reconnaissance des caisses-maladie
 juridiques suivantes:
 a.
 
+49
+50
+51
+52
+53
+54
+
+10
+
 association (art. 60 CC53), fondation (art. 80 CC), société coopérative
 (art. 828 du code des obligations54, CO) ou société anonyme poursuivant un
 but qui n’est pas de nature économique (art. 620, al. 3, CO);
 
+Anciennement avant l’art. 11. Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000
+(RO 2001 138).
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
+RS 833.1
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
+RS 210
+RS 220
+
+Ordonnance
+
 b.
+
+832.102
 
 personne morale de droit public cantonal.
 
@@ -634,11 +638,6 @@ personne morale de droit public cantonal.
 vue à l’art. 13 de la loi. Elle prend effet au début d’une année civile. La demande
 doit en être faite à l’Office fédéral de la santé publique (OFSP)55 jusqu’au 30 juin de
 l’année précédente. Doivent être joints à la demande:
-
-53
-54
-55
-
 a.
 
 les statuts, l’acte constitutif ou la réglementation cantonale ou communale
@@ -651,11 +650,13 @@ prévues à l’art. 62 de la loi et sur l’assurance facultative d’indemnit�
 
 c.
 
-les tarifs de primes de l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières prévue aux art. 67 à 77 de la loi;
+les tarifs de primes de l’assurance obligatoire des soins et de l’assurance
+facultative d’indemnités journalières prévue aux art. 67 à 77 de la loi;
 
 d.
 
-un budget ventilé selon l’assurance obligatoire des soins et l’assurance facultative d’indemnités journalières au sens des art. 67 à 77 de la loi;
+un budget ventilé selon l’assurance obligatoire des soins et l’assurance
+facultative d’indemnités journalières au sens des art. 67 à 77 de la loi;
 
 e.
 
@@ -664,35 +665,40 @@ un aperçu des réserves et des provisions réparties selon les catégories d’
 f.
 
 si la caisse-maladie prévoit de pratiquer des assurances complémentaires et
-d’autres branches d’assurance au sens de l’art. 12, al. 2, de la loi, la commu-
-
-RS 210
-RS 220
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
-
-11
-
-832.102
-
-Assurance-maladie
-
-nication selon laquelle une requête a été déposée auprès de l’Office fédéral
+d’autres branches d’assurance au sens de l’art. 12, al. 2, de la loi, la communication selon laquelle une requête a été déposée auprès de l’Office fédéral
 des assurances privées (OFAP).
+
 3 La réserve minimale d’une caisse-maladie (art. 78) qui demande la reconnaissance
 
 doit correspondre à celle d’une caisse-maladie comptant 10 000 assurés.56 Servent
-de base de calcul les frais de soins moyens selon la dernière statistique de
-l’assurance-maladie sociale établie par l’OFSP, majorés de 50 %. Pour les caissesmaladie dont le rayon d’activité territorial est fortement restreint, l’OFSP peut admettre une réserve minimale inférieure.
+de base de calcul les frais de soins moyens selon la dernière statistique de l’assurance-maladie sociale établie par l’OFSP, majorés de 50 %. Pour les caisses-maladie
+dont le rayon d’activité territorial est fortement restreint, l’OFSP peut admettre une
+réserve minimale inférieure.
 4 Le Département fédéral de l’intérieur (département) accorde la reconnaissance
 
-lorsque les conditions légales sont remplies et que les tarifs de primes ont été approuvés par l’OFSP.
+lorsque les conditions légales sont remplies et que les tarifs de primes ont été
+approuvés par l’OFSP.
 5 Le département retire la reconnaissance si une caisse-maladie en fait la demande
 
 ou si elle ne remplit plus les conditions légales. Ce faisant, il veille à ce que le retrait
 de la reconnaissance ne porte effet qu’au moment où tous les assurés ont été repris
 par d’autres assureurs.
+
+55
+
+56
+
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+11
+
+832.102
 Art. 13
+
+Assurance-maladie
 
 Assurances complémentaires
 
@@ -731,18 +737,7 @@ Autorisation de pratiquer
 année civile. La demande doit en être faite à l’OFSP jusqu’au 30 juin de l’année précédente. Doivent être joints à la demande:
 a.
 
-56
-
-12
-
 pour les caisses-maladie, les pièces désignées à l’art. 12, al. 2, let. a à e;
-
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-832.102
-
-Ordonnance
 
 b.
 
@@ -759,6 +754,13 @@ Exemption de l’obligation d’offrir des prestations d’assurance
 1 L’exemption de l’obligation prévue à l’art. 13, al. 2, let. f, de la loi n’est accordée
 
 qu’à l’assureur comptant moins de 100 000 assurés qui:
+
+57
+58
+59
+
+12
+
 a.
 
 ne veut pratiquer ni dans un Etat membre de la Communauté européenne, ni
@@ -769,6 +771,16 @@ b.
 ne veut pratiquer que dans un seul, dans plusieurs ou dans tous les Etats
 mentionnés à la let. a dans lesquels il pratiquait déjà au moment du dépôt de
 la demande d’exemption.59
+
+RS 961.01
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633). Voir aussi les disp.
+fin. de cette modification, à la fin du présent texte.
+
+832.102
+
+Ordonnance
 
 2 La demande d’exemption doit être présentée à l’OFSP au plus tard d’ici au 30 juin.
 
@@ -804,30 +816,15 @@ lorsque les conditions légales sont remplies.
 3 Les dispositions visant les assureurs sont applicables par analogie aux réassureurs,
 
 dans la mesure où elles les concernent.
-
-57
-58
-59
-
-RS 961.01
-Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633). Voir aussi les disp.
-fin. de cette modification, à la fin du présent texte.
-
-13
-
-832.102
 Art. 17
-
-Assurance-maladie
 
 Réserves
 
 1 L’OFSP établit des directives sur la constitution des réserves pour la réassurance.
 2 Si le nombre de personnes couvertes par un réassureur au sens de l’art. 16, al. 1,
 
-let. a et b, tombe provisoirement au-dessous de 50 000, l’OFSP peut exiger des garanties supplémentaires.
+let. a et b, tombe provisoirement au-dessous de 50 000, l’OFSP peut exiger des
+garanties supplémentaires.
 Art. 18
 
 Réassurance
@@ -838,8 +835,15 @@ Réassurance
 2 Les réassureurs doivent communiquer les contrats de réassurance, leurs modifica-
 
 tions et leurs compléments à l’OFSP. Les contrats doivent régler les modalités de
-résiliation. Ils doivent pouvoir être résiliés au moins pour la fin de chaque année civile qui suit celle au cours de laquelle ils sont entrés en vigueur. Le délai de résiliation doit être d’au moins six mois. Le réassureur doit informer immédiatement
+résiliation. Ils doivent pouvoir être résiliés au moins pour la fin de chaque année
+civile qui suit celle au cours de laquelle ils sont entrés en vigueur. Le délai de résiliation doit être d’au moins six mois. Le réassureur doit informer immédiatement
 l’OFSP de la résiliation.
+
+13
+
+832.102
+
+Assurance-maladie
 
 Chapitre 3
 
@@ -854,18 +858,36 @@ Exécution des engagements internationaux
 qu’organisme de liaison. Elle assume aussi les tâches en tant qu’institution
 d’entraide au lieu de résidence, ou de séjour, des assurés pour lesquels il existe un
 droit, fondé sur l’art. 95a de la loi, à une entraide internationale en matière de prestations. Elle est en outre compétente pour l’exécution de l’entraide en matière de
-prestations et pour les tâches en tant qu’organisme de liaison en vertu d’autres accords internationaux.61
-2 L’institution
+prestations et pour les tâches en tant qu’organisme de liaison en vertu d’autres
+accords internationaux.61
+2 L’institution commune assume également les tâches de coordination pour l’exécu-
 
-commune assume également les tâches de coordination pour
-l’exécution des engagements découlant de l’art. 95a de la loi. Elle assume en particulier les tâches suivantes:
+tion des engagements découlant de l’art. 95a de la loi. Elle assume en particulier les
+tâches suivantes:
 a.62 elle établit les montants par personne que les assureurs doivent prendre en
 considération pour le calcul des primes des assurés résidant dans un Etat
 membre de la Communauté européenne ou en Islande ou en Norvège au sens
+des art. 94 et 95 du règlement (CEE) 574/7263 dans sa version adaptée64
+(règlement CEE 574/72) mentionné à l’art. 95a de la loi, sur la base des statistiques de coûts reconnues de l’organe compétent de la Communauté européenne (Commission administrative pour la sécurité sociale des travailleurs
+migrants);
+b.65 elle établit à l’attention de l’OFSP, sur la base des statistiques des coûts de
+l’assurance-maladie suisse, les coûts moyens annuels courants pour les prestations de soins qui doivent être portés au compte des institutions compétentes des Etats membres de la Communauté européenne et des institutions compétentes en Islande et en Norvège pour les assurés résidant en
+Suisse au sens des art. 94 et 95 du règlement CEE 574/72;
+c.66 elle élabore jusqu’au 30 avril un rapport à l’attention de l’OFSP sur l’exécution de l’entraide en matière de prestations indiquant le nombre de cas, les
+coûts totaux, et les remboursements arriérés ; les données sont présentées
+séparément pour chaque Etat membre de la Communauté européenne, pour
+l’Islande, pour la Norvège, et pour les assureurs suisses.
+3 Les coûts résultant de l’exécution des tâches que l’institution commune remplit en
 
+tant qu’institution d’entraide ainsi que ceux qui découlent du rapport prévu à l’al. 2,
 60
 61
 62
+63
+
+64
+65
+66
 
 14
 
@@ -874,27 +896,23 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3249).
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
+Règlement 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le règlement
+[CE] no 118/97 du Conseil, du 2 déc. 1996); modifié en dernier lieu par le règlement (CE)
+no 307/1999 du Conseil, du 8 fév. 1999 (JO no L 38 du 12 fév. 1999).
+RS 0.831.106.11
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 
 832.102
 
 Ordonnance
 
-des art. 94 et 95 du règlement (CEE) 574/7263 dans sa version adaptée64 (règlement CEE 574/72) mentionné à l’art. 95a de la loi, sur la base des statistiques de coûts reconnues de l’organe compétent de la Communauté européenne (Commission administrative pour la sécurité sociale des travailleurs
-migrants);
-b.65 elle établit à l’attention de l’OFSP, sur la base des statistiques des coûts de
-l’assurance-maladie suisse, les coûts moyens annuels courants pour les prestations de soins qui doivent être portés au compte des institutions compétentes des Etats membres de la Communauté européenne et des institutions compétentes en Islande et en Norvège pour les assurés résidant en
-Suisse au sens des art. 94 et 95 du règlement CEE 574/72;
-c.66 elle élabore jusqu’au 30 avril un rapport à l’attention de l’OFSP sur
-l’exécution de l’entraide en matière de prestations indiquant le nombre de
-cas, les coûts totaux, et les remboursements arriérés ; les données sont présentées séparément pour chaque Etat membre de la Communauté européenne, pour l’Islande, pour la Norvège, et pour les assureurs suisses.
-3 Les coûts résultant de l’exécution des tâches que l’institution commune remplit en
-
-tant qu’institution d’entraide ainsi que ceux qui découlent du rapport prévu à l’al. 2,
 let. c, sont assumés par les assureurs, proportionnellement au nombre de personnes
 assurées obligatoirement auprès d’eux pour l’assurance des soins. La Confédération
 prend en charge les intérêts sur les avances de prestations accordées au titre de
-l’entraide. En outre, elle assume les coûts des tâches que l’institution commune exécute en tant qu’organisme de liaison ainsi que les coûts des calculs mentionnés à l’al.
-2, let. a et b.
+l’entraide. En outre, elle assume les coûts des tâches que l’institution commune exécute en tant qu’organisme de liaison ainsi que les coûts des calculs mentionnés à
+l’al. 2, let. a et b.
 4 Lorsque les assureurs et les fournisseurs de prestations ont convenu conformément
 
 à l’art. 42, al. 2, de la loi que l’assureur est le débiteur de la rémunération,
@@ -903,33 +921,14 @@ Art. 19a67
 
 Attribution de tâches par le département
 
-Si une redistribution des réserves entre les assureurs-maladie est nécessaire, le département peut confier la redistribution à l’institution commune.
-
-63
-
-64
-65
-66
-67
-
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du Règlement 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le règlement [CE] no
-118/97 du Conseil, du 2 déc. 1996); modifié en dernier lieu par le règlement (CE) no
-307/1999 du Conseil, du 8 fév. 1999 (JO no L 38 du 12 fév. 1999).
-RS 0.831.106.11
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2634).
-
-15
-
-832.102
+Si une redistribution des réserves entre les assureurs-maladie est nécessaire, le
+département peut confier la redistribution à l’institution commune.
 Art. 20
-
-Assurance-maladie
 
 Organe de révision
 
-L’institution commune doit désigner un organe de révision. Les art. 86 à 88 sont applicables par analogie.
+L’institution commune doit désigner un organe de révision. Les art. 86 à 88 sont
+applicables par analogie.
 Art. 21
 
 Rapports
@@ -959,7 +958,22 @@ applicable. L’art. 15 de l’ordonnance du 12 avril 1995 sur la compensation d
 cas de litige entre l’institution commune et un fournisseur de prestations,
 l’art. 89 de la loi est applicable.
 
+67
+68
+69
+
+Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2634).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3908).
+RS 832.112.1
+
+15
+
+832.102
+
 Chapitre 4
+
+Assurance-maladie
 
 Promotion de la santé
 
@@ -970,19 +984,6 @@ vue à l’art. 19, al. 2, de la loi. Le rapport d’activité est publié.
 2 L’institution adresse à l’OFSP, avec les documents requis pour la surveillance, sa
 
 proposition de contribution pour l’année suivante (art. 20, al. 1, LAMal). Cette proposition doit être accompagnée d’un programme d’activité et d’un budget.
-
-68
-69
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3908).
-RS 832.112.1
-
-832.102
-
-Ordonnance
 
 Chapitre 5
 Section 1
@@ -1003,8 +1004,8 @@ Art. 25
 
 Surveillance institutionnelle des caisses-maladie
 
-L’OFSP veille à ce que les caisses-maladie et les institutions désignées à l’art. 16, al.
-1, let. a, soient constamment en mesure de remplir les conditions de la reconnaissance et de l’autorisation de pratiquer.
+L’OFSP veille à ce que les caisses-maladie et les institutions désignées à l’art. 16,
+al. 1, let. a, soient constamment en mesure de remplir les conditions de la reconnaissance et de l’autorisation de pratiquer.
 Art. 2670
 
 Surveillance de l’institution commune
@@ -1013,6 +1014,17 @@ L’institution commune prévue à l’art. 18 de la loi est soumise à la surve
 département. L’OFSP seconde le département pour l’accomplissement de cette tâche
 dans les domaines qui lui sont attribués. Il examine notamment la situation financière de l’institution commune et en rend régulièrement compte au département.
 
+70
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er août 1998
+(RO 1998 1818).
+
+832.102
+
+Ordonnance
+
 Section 2
 
 Recours de l’OFSP
@@ -1020,33 +1032,10 @@ Recours de l’OFSP
 Art. 2771
 1 Les jugements rendus par les tribunaux cantonaux des assurances (art. 57 LPGA et
 
-87 LAMal) et par les tribunaux arbitraux (art. 89 LAMal) relatifs à l’assurance-maladie sociale doivent être communiqués à l’OFSP.72
+87 LAMal) et par les tribunaux arbitraux (art. 89 LAMal) relatifs à l’assurancemaladie sociale doivent être communiqués à l’OFSP.72
 2 L’OFSP peut recourir contre des jugements visés à l’al. 1 et contre des jugements
 de la Commission fédérale de recours en matière de liste des spécialités (art. 90,
-al. 1, LAMal) devant le Tribunal fédéral des assurances (art. 103 et 132 de
-l’organisation judiciaire du 16 décembre 194373).74
-
-70
-71
-72
-73
-74
-
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er août 1998
-(RO 1998 1818).
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3908).
-RS 173.110
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-17
-
-832.102
-
-Assurance-maladie
+al. 1, LAMal) devant le Tribunal fédéral des assurances (art. 103 et 132 de l’organisation judiciaire du 16 déc. 194373).74
 
 Section 3
 
@@ -1062,6 +1051,12 @@ chaque année à l’OFSP, conjointement aux rapports et comptes mentionnés à
 l’art. 21, al. 3, de la loi, les données résultant de la facturation des prestations et de
 l’activité d’assurance.75
 1bis Les données servent à:
+
+71
+72
+73
+74
+75
 
 a.
 
@@ -1083,16 +1078,33 @@ garantir l’égalité de traitement des assurés;
 e.
 
 garantir que les différences de primes correspondent aux différences de coûts
-cantonales et régionales et que les ressources de l’assurance sociale sont exclusivement affectées aux buts de celle-ci;
+cantonales et régionales et que les ressources de l’assurance sociale sont
+exclusivement affectées aux buts de celle-ci;
 
 f.
 
 préparer les bases de décision permettant de prendre les mesures ordinaires
 et extraordinaires prévues par la loi en vue de la maîtrise des coûts;
 
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3908).
+RS 173.110
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2911).
+
+17
+
+832.102
 g.
 
-observer les effets de la loi et préparer les bases de décision pour les modifications de la loi et des dispositions d’application de la loi éventuellement nécessaires.76
+Assurance-maladie
+
+observer les effets de la loi et préparer les bases de décision pour les modifications de la loi et des dispositions d’application de la loi éventuellement
+nécessaires.76
 
 1ter L’OFSP veille à ce que la fourniture des données requises occasionne aux assu-
 
@@ -1102,12 +1114,6 @@ reurs aussi peu de travail que possible. Il met les résultats de la collecte de
 forme garantissant l’anonymat, les données administratives suivantes résultant de
 l’application de la loi:
 
-75
-76
-77
-
-18
-
 a.
 
 l’âge, le sexe et le lieu de résidence des assurés;
@@ -1116,24 +1122,15 @@ b.
 
 les admissions et les démissions, ainsi que les décès;
 
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2911).
-Introduit par le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-Introduit par le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-
-832.102
-
-Ordonnance
-
 c.
 
-les formes d’assurance souscrites dans le cadre de l’assurance-maladie sociale, avec indication du montant de la prime et de la franchise;
+les formes d’assurance souscrites dans le cadre de l’assurance-maladie
+sociale, avec indication du montant de la prime et de la franchise;
 
 d.
 
-l’étendue, le genre et les coûts des prestations obtenues par les assurés durant une année entière;
+l’étendue, le genre et les coûts des prestations obtenues par les assurés
+durant une année entière;
 
 e.
 
@@ -1146,7 +1143,8 @@ le montant de la participation aux coûts perçue.78
 2 Les assureurs doivent fournir ces informations au moyen de supports de données
 
 électroniques. Ils peuvent en être dispensés par l’OFSP, à leur demande et pour une
-période limitée, dans la mesure où ils ne disposent pas des moyens techniques nécessaires.
+période limitée, dans la mesure où ils ne disposent pas des moyens techniques
+nécessaires.
 3 Les assureurs doivent fournir ces informations à leurs propres frais, de manière
 
 exacte et complète, en observant les délais impartis et sous une forme garantissant
@@ -1161,20 +1159,38 @@ Art. 29
 
 Effectif de risques
 
-Dans les cas où l’assurance a duré moins d’une année, le nombre total des mois d’assurance divisé par douze est déterminant pour le calcul des effectifs moyens d’assurés que doivent communiquer les assureurs.
+Dans les cas où l’assurance a duré moins d’une année, le nombre total des mois
+d’assurance divisé par douze est déterminant pour le calcul des effectifs moyens
+d’assurés que doivent communiquer les assureurs.
+76
+77
+78
+79
+
+18
+
+Introduit par le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+Introduit par le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+Introduit par le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+
+832.102
+
+Ordonnance
+
 Art. 30
 
 Données des hôpitaux et autres institutions
 
-1 En vue de l’examen du degré de couverture des coûts, de l’évolution des coûts ain-
+1 En vue de l’examen du degré de couverture des coûts, de l’évolution des coûts
 
-si que du caractère économique et de la qualité des prestations, les hôpitaux et les
+ainsi que du caractère économique et de la qualité des prestations, les hôpitaux et les
 autres institutions visées à l’art. 39 de la loi communiquent à l’OFSP les indications
 suivantes:
-
-78
-79
-
 a.
 
 la forme juridique, le genre d’activité, l’infrastructure et l’équipement des
@@ -1193,17 +1209,6 @@ d.
 
 le genre et l’ampleur des prestations fournies;
 
-Introduit par le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-
-19
-
-832.102
-
-Assurance-maladie
-
 e.
 
 les charges, les produits et le résultat d’exploitation;
@@ -1215,10 +1220,10 @@ les prix et les tarifs.
 2 Toute institution qui facture des prestations au sens des art. 24 à 31 de la loi est
 
 tenue de fournir ces informations.
-3 Les données sont collectées par l’Office fédéral de la statistique (OFS), dans le ca-
+3 Les données sont collectées par l’Office fédéral de la statistique (OFS), dans le
 
-dre des statistiques du domaine hospitalier désignées dans l’annexe à l’ordonnance
-du 30 juin 199380 concernant l’exécution des relevés statistiques fédéraux.
+cadre des statistiques du domaine hospitalier désignées dans l’annexe à l’ordonnance
+du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux80.
 4 Le département peut charger des tiers par contrat de collecter les données nécessai-
 
 res à la surveillance qui ne peuvent être rassemblées dans le cadre des relevés au
@@ -1232,9 +1237,13 @@ Publication
 
 lance soient publiés de telle manière qu’il soit notamment possible d’en tirer des informations sur les formes d’assurance, les prestations et les coûts selon l’âge, le sexe
 et la région ainsi que selon les catégories de fournisseurs de prestations, d’établissements et de soins.
-2 L’OFSP peut publier par assureur les chiffres suivants concernant l’assurance- ma-
+2 L’OFSP peut publier par assureur les chiffres suivants concernant l’assurance-
 
-ladie sociale:81
+maladie sociale:81
+
+80
+81
+
 a.
 
 recettes et dépenses;
@@ -1255,6 +1264,16 @@ e.
 
 coûts des soins;
 
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+19
+
+832.102
+
+Assurance-maladie
+
 f.
 
 compensation des risques;
@@ -1271,23 +1290,9 @@ i.
 
 primes;
 
-j.82 bilan et compte d’exploitation.
+j.82
 
-80
-81
-82
-
-20
-
-RS 431.012.1
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-Introduite par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-832.102
-
-Ordonnance
+bilan et compte d’exploitation.
 
 Art. 32
 
@@ -1298,7 +1303,8 @@ Analyse des effets
 cantons et des représentants des milieux scientifiques, procède à des études scientifiques sur l’application et les effets de la loi.
 2 Ces études ont pour objet l’influence de la loi sur la situation et le comportement
 
-des assurés, des fournisseurs de prestations et des assureurs. Elles servent notamment à examiner si la qualité et le caractère économique des soins de base sont garantis et si les objectifs de politique sociale et de concurrence sont atteints.
+des assurés, des fournisseurs de prestations et des assureurs. Elles servent notamment à examiner si la qualité et le caractère économique des soins de base sont
+garantis et si les objectifs de politique sociale et de concurrence sont atteints.
 3 En vue de l’exécution de ces études, l’OFSP peut faire appel à des instituts scienti-
 
 fiques et nommer des groupes d’experts.
@@ -1314,6 +1320,11 @@ Art. 33
 Prestations générales
 
 Le département désigne, après avoir consulté la commission compétente:
+
+82
+
+20
+
 a.
 
 les prestations fournies par les médecins ou les chiropraticiens dont les coûts
@@ -1334,13 +1345,20 @@ des soins;
 d.
 
 les mesures de prévention visées à l’art. 26 de la loi, les prestations en cas de
-maternité visées à l’art. 29, al. 2, let. a et c, de la loi et les soins dentaires visés à l’art. 31, al. 1, de la loi;
+maternité visées à l’art. 29, al. 2, let. a et c, de la loi et les soins dentaires
+visés à l’art. 31, al. 1, de la loi;
 
 e.
 
 les moyens et appareils au sens de l’art. 52, al. 1, let. a, ch. 3, de la loi qui
 doivent être pris en charge par l’assurance obligatoire des soins; il fixe des
 montants maximaux pour leur remboursement;
+Introduite par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+832.102
+
+Ordonnance
 
 f.
 
@@ -1355,12 +1373,7 @@ la contribution aux frais de transport et de sauvetage prévue à l’art. 25, a
 let. g, de la loi; les transports médicalement nécessaires d’un hôpital à l’autre
 font partie du traitement hospitalier.
 
-21
-
-832.102
 Art. 34
-
-Assurance-maladie
 
 Analyses et médicaments
 
@@ -1398,20 +1411,25 @@ loi, les coûts d’un accouchement ayant eu lieu à l’étranger lorsqu’il c
 moyen de procurer à l’enfant la nationalité de la mère ou du père, ou lorsque l’enfant
 serait apatride s’il était né en Suisse.
 4 Les prestations visées aux al. 1 et 2, et les traitements effectués à l’étranger pour
-les frontaliers, les travailleurs détachés et les personnes occupées par un service public, ainsi que pour les membres de leur famille (art. 3 à 5), sont pris en charge jusqu’à concurrence du double du montant qui aurait été payé si le traitement avait eu
-lieu en Suisse; dans les cas prévus à l’al. 3, le montant maximum correspond à celui
-qui aurait été payé en Suisse. Pour les assurés visés aux art. 4 et 5, la prise en charge
-des coûts s’effectue sur la base des tarifs et des prix applicables à leur dernier lieu de
-résidence en Suisse. Si le traitement effectué pour les assurés visés à l’art. 1, al. 2,
-let. d et e, ne suit pas les règles sur l’entraide internationale en matière de prestations, la prise en charge des coûts s’effectue sur la base des tarifs et des prix applicables à leur dernier lieu de résidence ou de travail en Suisse; si aucun de ces lieux ne
+les frontaliers, les travailleurs détachés et les personnes occupées par un service
+public, ainsi que pour les membres de leur famille (art. 3 à 5), sont pris en charge
+jusqu’à concurrence du double du montant qui aurait été payé si le traitement avait
+eu lieu en Suisse; dans les cas prévus à l’al. 3, le montant maximum correspond à
+celui qui aurait été payé en Suisse. Pour les assurés visés aux art. 4 et 5, la prise en
+charge des coûts s’effectue sur la base des tarifs et des prix applicables à leur dernier
+lieu de résidence en Suisse. Si le traitement effectué pour les assurés visés à l’art. 1,
 
-22
+21
 
 832.102
 
-Ordonnance
+Assurance-maladie
 
-peut être déterminé, la prise en charge s’effectue sur la base des tarifs et des prix applicables dans le canton du siège de l’assureur.83 84
+al. 2, let. d et e, ne suit pas les règles sur l’entraide internationale en matière de
+prestations, la prise en charge des coûts s’effectue sur la base des tarifs et des prix
+applicables à leur dernier lieu de résidence ou de travail en Suisse; si aucun de ces
+lieux ne peut être déterminé, la prise en charge s’effectue sur la base des tarifs et des
+prix applicables dans le canton du siège de l’assureur.83 84
 5 Les dispositions sur l’entraide internationale en matière de prestations demeurent
 
 réservées.85
@@ -1425,7 +1443,8 @@ membres de leur famille soumis à l’assurance suisse sont assimilés aux assur
 selon les tarifs valables pour les assurés résidant dans un autre canton.
 2 L’al. 1 s’applique par analogie aux assurés:
 
-a.87 qui résident dans un Etat membre de la Communauté européenne, en Islande, au Liechtenstein et en Norvège et qui, lors d’un séjour en Suisse, ont
+a.87 qui résident dans un Etat membre de la Communauté européenne, en
+Islande, au Liechtenstein et en Norvège et qui, lors d’un séjour en Suisse, ont
 droit à l’entraide internationale en matière de prestations sur la base de
 l’art. 95a de la loi;
 b.
@@ -1449,6 +1468,8 @@ Les commissions consultatives au sens de l’art. 33, al. 4, de la loi sont:
 88
 89
 
+22
+
 a.
 
 la Commission fédérale des principes de l’assurance-maladie (Commission
@@ -1458,7 +1479,8 @@ b.
 
 la Commission fédérale des prestations générales (Commission des prestations);
 
-Phrase introduite par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Phrase introduite par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur
+selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er août 1998
 (RO 1998 1818).
 Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
@@ -1471,11 +1493,9 @@ Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin
 Introduit par le ch. I de l’O du 25 juin 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 1639).
 
-23
-
 832.102
 
-Assurance-maladie
+Ordonnance
 
 c.
 
@@ -1496,9 +1516,9 @@ Dispositions générales
 1 Le Conseil fédéral nomme les membres des commissions. Celles-ci sont présidées
 
 par un représentant de l’OFSP.
-2 Chaque commission se dote d’un règlement qui est soumis à l’approbation du dé-
+2 Chaque commission se dote d’un règlement qui est soumis à l’approbation du
 
-partement. Ce règlement régit en particulier:
+département. Ce règlement régit en particulier:
 a.
 
 l’organisation et le mode de travail de la commission, notamment la constitution, les tâches et la composition des sous-commissions;
@@ -1537,9 +1557,6 @@ Commission fédérale des principes de l’assurance-maladie
 
 et une qualité uniformes ainsi qu’à la prise en compte des aspects éthiques lors de la
 désignation des prestations. Elle est chargée en particulier des tâches suivantes:
-
-24
-
 a.
 
 établissement de principes pour la collaboration entre les commissions;
@@ -1564,11 +1581,12 @@ e.
 élaboration de critères pour l’évaluation des prestations visées à l’art. 33,
 al. 3, de la loi et à l’art. 70;
 
+23
+
 832.102
-
-Ordonnance
-
 f.
+
+Assurance-maladie
 
 examen et élaboration de propositions de dispositions d’ordonnance sur les
 principes généraux à observer dans le domaine des prestations.
@@ -1631,9 +1649,6 @@ Commission fédérale des prestations générales
 désignation des prestations visées à l’art. 33 ainsi que pour l’élaboration des dispositions à édicter en application des art. 36, al. 1, 77, al. 4, et 105, al. 4.
 2 Elle se compose de 20 membres, dont:
 
-90
-91
-
 a.
 
 sept médecins, dont deux représentants de la médecine complémentaire et un
@@ -1657,19 +1672,25 @@ e.
 
 deux représentants des assurés;
 
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
-RS 832.20
-
-25
-
-832.102
 f.
-
-Assurance-maladie
 
 un représentant des cantons;
 
 g.92 une personne de l’office fédéral des assurances sociales.
+90
+91
+92
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+RS 832.20
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+
+832.102
+
+Ordonnance
+
 Art. 37e
 
 Commission fédérale des médicaments
@@ -1711,18 +1732,12 @@ g.
 
 deux représentants de l’industrie pharmaceutique;
 
-h.94
-
-une personne de l’office fédéral des assurances sociales;
-
+h.94 une personne de l’office fédéral des assurances sociales;
 i.
 
 un représentant des cantons;
 
-k.95
-
-un représentant de l’Institut suisse des produits thérapeutiques (Swissmedic);
-
+k.95 un représentant de l’Institut suisse des produits thérapeutiques (Swissmedic);
 l.
 
 un représentant de la Pharmacie de l’armée.
@@ -1733,27 +1748,16 @@ Commission fédérale des analyses
 
 1 La Commission fédérale des analyses conseille le département pour l’établissement
 
-de la liste des analyses prévue par l’art. 34 et dans l’élaboration des dispositions relevant de son domaine à édicter en application des art. 36, al. 1, 75, 77, al. 4, et 105,
-al. 4.
+de la liste des analyses prévue par l’art. 34 et dans l’élaboration des dispositions
+relevant de son domaine à édicter en application des art. 36, al. 1, 75, 77, al. 4, et
+105, al. 4.
+2 Elle se compose de 19 membres, dont: 96
 
-92
 93
 94
 95
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
-RS 832.20
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
-Nouvelle teneur selon le ch. II 13 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-
-832.102
-
-Ordonnance
-
-2 Elle se compose de 19 membres, dont: 96
+96
+97
 
 a.
 
@@ -1779,8 +1783,19 @@ f.
 
 cinq représentants des assureurs-maladie et des assureurs-accidents selon la
 LAA97;
+RS 832.20
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+Nouvelle teneur selon le ch. II 13 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+RS 832.20
 
+25
+
+832.102
 g.
+
+Assurance-maladie
 
 deux représentants des assurés;
 
@@ -1820,32 +1835,37 @@ d.
 quatre représentants des assureurs-maladie et des assureurs-accidents selon
 la LAA102;
 
-96
-97
-98
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
-RS 832.20
-Nouvelle teneur selon le ch. II 13 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-99
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-100 Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
-101 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
-102 RS 832.20
-
-27
-
-832.102
 e.
-
-Assurance-maladie
 
 deux représentants des assurés;
 
 f.103 un représentant de Swissmedic;
 g.104 une personne de l’office fédéral des assurances sociales.
+
+98
+99
+100
+101
+102
+103
+104
+
+26
+
+Nouvelle teneur selon le ch. II 13 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+RS 832.20
+Nouvelle teneur selon le ch. II 13 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
+
+832.102
+
+Ordonnance
 
 Titre 4
 Chapitre 1
@@ -1883,20 +1903,22 @@ Formation postgraduée
 Les pharmaciens doivent avoir reçu une formation pratique structurée de deux ans
 dans une pharmacie sous la direction d’un pharmacien admis comme fournisseur de
 prestations.
+Art. 41110
 
-103
-104
+Autres certificats scientifiques
+
+Sont assimilés aux pharmaciens titulaires d’un diplôme fédéral les pharmaciens
+titulaires d’un certificat scientifique reconnu comme équivalent par l’autorité fédérale compétente conformément à la loi fédérale du 19 décembre 1877 concernant
+l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse111 (art. 2b et 10).
+
 105
 106
 107
 108
 109
+110
+111
 
-28
-
-Nouvelle teneur selon le ch. II 13 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5279).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 915).
 RS 811.11
@@ -1905,18 +1927,15 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 
 RS 811.11
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3249).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+RS 811.11
+
+27
 
 832.102
 
-Ordonnance
-
-Art. 41110
-
-Autres certificats scientifiques
-
-Sont assimilés aux pharmaciens titulaires d’un diplôme fédéral les pharmaciens titulaires d’un certificat scientifique reconnu comme équivalent par l’autorité fédérale
-compétente conformément à la loi fédérale du 19 décembre 1877 concernant
-l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse111 (art. 2b et 10).
+Assurance-maladie
 
 Section 3
 
@@ -1959,27 +1978,25 @@ c.
 
 être admis en vertu du droit cantonal.
 
-110
-
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-111 RS 811.11
-112 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-113 RS 811.11
-
-29
-
-832.102
-
-Assurance-maladie
-
 2 Le département publie, après consultation des cantons et des associations profes-
 
 sionnelles, une liste des écoles reconnues.
 3 Sont réservées les dispositions relatives à l’utilisation des radiations ionisantes en
 
-chiropratique, notamment l’art. 11 de l’ordonnance du 22 juin 1994114 sur la radioprotection.
+chiropratique, notamment l’art. 11 de l’ordonnance du 22 juin 1994 sur la radioprotection114.
+
+112
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+113 RS 811.11
+114 RS 814.501
+
+28
+
+832.102
+
+Ordonnance
 
 Section 5
 
@@ -1997,7 +2014,8 @@ organisme;
 b.
 
 avoir exercé pendant deux ans leur activité auprès d’une sage-femme admise
-en vertu de la présente ordonnance ou dans la division d’obstétrique d’un hôpital ou dans un cabinet médical spécialisé sous la direction d’une sagefemme;
+en vertu de la présente ordonnance ou dans la division d’obstétrique d’un
+hôpital ou dans un cabinet médical spécialisé sous la direction d’une sagefemme;
 
 c.
 
@@ -2017,11 +2035,6 @@ En général
 1 Sont admises en tant que personnes prodiguant des soins sur prescription médicale
 
 les personnes suivantes qui exercent à titre indépendant et à leur compte:
-
-114
-
-30
-
 a.
 
 physiothérapeutes;
@@ -2033,12 +2046,6 @@ ergothérapeutes;
 c.
 
 infirmières et infirmiers;
-
-RS 814.501
-
-832.102
-
-Ordonnance
 
 d.
 
@@ -2056,14 +2063,25 @@ Physiothérapeutes
 
 a.
 
-être titulaires du diplôme d’une école de physiothérapie reconnue par un organisme désigné en commun par les cantons qui veille à une pratique et à
-une qualité uniformes, ou d’un diplôme reconnu équivalent par cet organisme;
+115
 
+être titulaires du diplôme d’une école de physiothérapie reconnue par un
+organisme désigné en commun par les cantons qui veille à une pratique et à
+une qualité uniformes, ou d’un diplôme reconnu équivalent par cet organisme;
+Introduite par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+
+29
+
+832.102
 b.
 
-avoir exercé pendant deux ans leur activité auprès d’un physiothérapeute admis en vertu de la présente ordonnance, dans un service hospitalier spécialisé
-en physiothérapie ou dans un cabinet médical spécialisé sous la direction
-d’un physiothérapeute qui remplit les conditions de la présente ordonnance.
+Assurance-maladie
+
+avoir exercé pendant deux ans leur activité auprès d’un physiothérapeute
+admis en vertu de la présente ordonnance, dans un service hospitalier spécialisé en physiothérapie ou dans un cabinet médical spécialisé sous la
+direction d’un physiothérapeute qui remplit les conditions de la présente
+ordonnance.
 
 2 Le département désigne l’organisme compétent pour la reconnaissance des diplô-
 
@@ -2097,21 +2115,10 @@ Infirmières et infirmiers
 
 a.
 
-115
-
 être titulaires d’un diplôme d’une école de soins infirmiers reconnue par un
 organisme désigné en commun par les cantons qui veille à une pratique et à
-
-Introduite par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-
-31
-
-832.102
-
-Assurance-maladie
-
 une qualité uniformes, ou d’un diplôme reconnu équivalent par cet organisme;
+
 b.
 
 avoir exercé pendant deux ans leur activité auprès d’une infirmière ou d’un
@@ -2130,34 +2137,37 @@ Logopédistes/orthophonistes
 Les logopédistes/orthophonistes doivent:
 a.
 
+30
+
 avoir reçu une formation professionnelle théorique et pratique de trois ans,
 reconnue par le canton, et avoir subi avec succès l’examen portant sur les
 branches suivantes:
 1. linguistique (linguistique, phonétique, psycholinguistique),
-2. logopédie/orthophonie (méthode de thérapie logopédique/orthophonique [conseil, examen logopédique/orthophonique, traitement], pédagogie et psychologie pour les personnes ayant des difficultés de langage et
-psychologie pour les personnes ayant des difficultés de langage, pathologie du langage),
-3. médecine (neurologie, oto-rhino-laryngologie, phoniatrie, psychiatrie,
-stomatologie),
-4. pédagogie (pédagogie, pédagogie spécialisée, pédagogie curative),
-5. psychologie (psychologie du développement, psychologie clinique, psychologie pédagogique, y compris la psychologie de l’apprentissage,
-psychologie sociale),
-6. droit (législation sociale);
-
-b.116 avoir exercé pendant deux ans une activité pratique en logopédie/orthophonie clinique comportant essentiellement une expérience dans le
-traitement des adultes, dont au moins une année dans un hôpital, sous la direction d’un médecin spécialisé (oto-rhino-laryngologue, psychiatre, pédopsychiatre, phoniatre ou neurologue) et en compagnie d’un logopédiste/orthophoniste qui remplit les conditions d’admission de la présente ordonnance; une année peut avoir été accomplie dans le cabinet d’un médecin
-spécialisé, sous la direction de ce dernier et en compagnie d’un logopédiste/orthophoniste qui remplit les conditions d’admission de la présente ordonnance.
-
-116
-
-32
-
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-
-832.102
 
 Ordonnance
 
+832.102
+
+2.
+
+logopédie/orthophonie (méthode de thérapie logopédique/orthophonique [conseil, examen logopédique/orthophonique, traitement], pédagogie et psychologie pour les personnes ayant des difficultés de langage et
+psychologie pour les personnes ayant des difficultés de langage, pathologie du langage),
+médecine (neurologie, oto-rhino-laryngologie, phoniatrie, psychiatrie,
+stomatologie),
+pédagogie (pédagogie, pédagogie spécialisée, pédagogie curative),
+psychologie (psychologie du développement, psychologie clinique, psychologie pédagogique, y compris la psychologie de l’apprentissage,
+psychologie sociale),
+droit (législation sociale);
+
+3.
+4.
+5.
+6.
+
+b.116 avoir exercé pendant deux ans une activité pratique en logopédie/orthophonie clinique comportant essentiellement une expérience dans le traitement des adultes, dont au moins une année dans un hôpital, sous la direction
+d’un médecin spécialisé (oto-rhino-laryngologue, psychiatre, pédopsychiatre, phoniatre ou neurologue) et en compagnie d’un logopédiste/orthophoniste qui remplit les conditions d’admission de la présente ordonnance;
+une année peut avoir été accomplie dans le cabinet d’un médecin spécialisé,
+sous la direction de ce dernier et en compagnie d’un logopédiste/orthophoniste qui remplit les conditions d’admission de la présente ordonnance.
 Art. 50a117
 
 Diététiciens
@@ -2180,7 +2190,20 @@ remplit les conditions d’admission de la présente ordonnance.
 2 Le département désigne l’organisme compétent pour la reconnaissance des diplô-
 
 mes si les cantons ne le font eux-mêmes.
+
+116
+
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+117 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+
+31
+
+832.102
 Art. 51
+
+Assurance-maladie
 
 Organisations de soins et d’aide à domicile
 
@@ -2196,30 +2219,7 @@ d.120 disposent des équipements nécessaires en raison de leur champ d’activi
 e.121 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
 que leur champ d’activité soit rempli et que des soins adéquats et de bonne
 qualité soient dispensés.
-
-117
-118
-119
-120
-121
-
-Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-
-33
-
-832.102
 Art. 52
-
-Assurance-maladie
 
 Organisations d’ergothérapie
 
@@ -2236,6 +2236,38 @@ e.125 participent aux mesures de contrôle de la qualité (art. 77) qui garantis
 que leur champ d’activité soit rempli et que des soins adéquats et de bonne
 qualité soient dispensés.
 
+118
+119
+120
+121
+122
+123
+124
+125
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+
+832.102
+
+Ordonnance
+
 Section 7
 
 Laboratoires
@@ -2245,9 +2277,6 @@ Art. 53
 Principes
 
 Sont admis comme laboratoires les établissements qui:
-
-122
-
 a.
 
 effectuent des analyses médicales;
@@ -2263,7 +2292,8 @@ l’art. 77;
 
 d.
 
-répondent aux autres exigences posées aux laboratoires par la législation fédérale ou cantonale;
+répondent aux autres exigences posées aux laboratoires par la législation
+fédérale ou cantonale;
 
 e.
 
@@ -2276,21 +2306,6 @@ disposent d’installations adéquates et du personnel spécialisé nécessaire;
 g.
 
 remplissent les conditions d’admission fixées à l’art. 54.
-
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-123 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-124 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-125 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-
-34
-
-832.102
-
-Ordonnance
 
 Art. 54
 
@@ -2309,7 +2324,8 @@ médecin traitant, au plan juridique et au plan des locaux;
 
 b.
 
-les laboratoires d’hôpitaux pour les analyses qui sont effectuées dans le cadre des soins de base (art. 62, al. 1, let. a) pour les besoins de l’hôpital;
+les laboratoires d’hôpitaux pour les analyses qui sont effectuées dans le
+cadre des soins de base (art. 62, al. 1, let. a) pour les besoins de l’hôpital;
 
 c.
 
@@ -2317,14 +2333,27 @@ les officines de pharmaciens et les laboratoires d’hôpitaux pour les analyses
 qui sont effectuées dans le cadre des soins de base (art. 62, al. 1, let. a) sur
 prescription d’un autre fournisseur de prestations.126
 
-2 Les laboratoires d’hôpitaux qui effectuent des analyses uniquement pour les be-
+2 Les
 
-soins de l’hôpital sont admis s’ils sont placés sous la direction d’un médecin, d’un
+laboratoires d’hôpitaux qui effectuent des analyses uniquement pour les
+besoins de l’hôpital sont admis s’ils sont placés sous la direction d’un médecin, d’un
 pharmacien ou d’un responsable ayant une formation universitaire en sciences naturelles reconnue par le département ou une formation supérieure convenant à la pratique des analyses reconnue par le département.
+
 3 Les laboratoires mandatés par un autre fournisseur de prestations admis et qui font
 
 d’autres analyses que celles qui sont effectuées dans le cadre des soins de base sont
 admis lorsque:
+126
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+33
+
+832.102
+
+Assurance-maladie
+
 a.
 
 ils sont placés sous la direction d’un médecin, d’un pharmacien ou d’un responsable ayant une formation universitaire en sciences naturelles reconnue
@@ -2341,20 +2370,7 @@ supplémentaires quant aux installations, à la qualification et la formation po
 registres d’évaluation.
 5 Le département peut édicter des dispositions d’exécution pour l’al. 1, let. a.127
 
-126
-
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-127 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-35
-
-832.102
-
 Section 8
-
-Assurance-maladie
 
 Centres de remise de moyens et d’appareils
 
@@ -2387,6 +2403,17 @@ et thérapeutiques adéquates et qu’ils sont admis en vertu du droit cantonal.
 2 Le département peut autoriser des exceptions à l’exigence de l’utilisation des sour-
 
 ces thermales du lieu. Ce faisant, il tient compte de la pratique antérieure des assureurs.
+127
+
+34
+
+Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+832.102
+
+Ordonnance
+
 Art. 58
 
 Sources thermales
@@ -2399,12 +2426,6 @@ naturelle, exerce ou permet d’attendre un effet curatif scientifiquement recon
 
 au moyen d’une expertise et réexaminées tous les trois ans au moyen d’analyses de
 contrôle effectuées par l’autorité cantonale compétente.
-
-36
-
-832.102
-
-Ordonnance
 
 Chapitre 2
 
@@ -2419,7 +2440,8 @@ les dates de traitement;
 
 b.
 
-les prestations fournies, détaillées comme le prévoit le tarif qui leur est applicable;
+les prestations fournies, détaillées comme le prévoit le tarif qui leur est
+applicable;
 
 c.
 
@@ -2435,9 +2457,9 @@ Suisse.
 3 Les prestations prises en charge par l’assurance obligatoire des soins doivent être
 
 clairement distinguées des autres prestations dans les factures.
-4 Pour les analyses, la facture remise au débiteur de la rémunération est établie ex-
+4 Pour les analyses, la facture remise au débiteur de la rémunération est établie
 
-clusivement par le laboratoire qui a effectué les analyses. Les tarifs forfaitaires
+exclusivement par le laboratoire qui a effectué les analyses. Les tarifs forfaitaires
 d’après l’art. 49 LAMal sont réservés.128
 
 128
@@ -2445,7 +2467,7 @@ d’après l’art. 49 LAMal sont réservés.128
 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3249).
 
-37
+35
 
 832.102
 
@@ -2459,7 +2481,7 @@ Tarifs-cadre131
 
 1 Lorsque les bases de calcul des coûts des prestations définies à l’art. 7 de l’ordon-
 
-nance du 29 septembre 1995132 sur les prestations de l’assurance des soins, dispensées par des infirmiers ou des infirmières (art. 49), des organisations de soins et
+nance du 29 septembre 1995 sur les prestations de l’assurance des soins132, dispensées par des infirmiers ou des infirmières (art. 49), des organisations de soins et
 d’aide à domicile (art. 51) ou des établissements médico-sociaux (art. 39, al. 3, LAMal), sont insuffisantes, le Département peut édicter des tarifs-cadre applicables à
 ces prestations.
 2 Les tarifs-cadre garantissent le caractère économique et l’adéquation du rembour-
@@ -2469,7 +2491,7 @@ Art. 59b133
 
 Comparaisons de prix
 
-1 L’OFSP peut publier des comparaisons de prix à propos des médicaments inscrits
+1 L’ OFSP peut publier des comparaisons de prix à propos des médicaments inscrits
 
 sur la liste des spécialités.
 2 Sur demande, il peut autoriser des privés à communiquer de telles comparaisons de
@@ -2490,6 +2512,10 @@ Admission, radiation
 1 Les propositions visant à faire admettre une analyse dans la liste peuvent être sou-
 
 mises à l’OFSP.
+2 L’OFSP examine la proposition et la soumet à la commission compétente. Lors de
+
+l’examen des propositions, il peut faire appel à des experts externes. Il peut, de son
+propre chef ou sur proposition de la commission compétente, subordonner l’admission d’une analyse à des examens complémentaires.
 
 129
 130
@@ -2499,7 +2525,7 @@ mises à l’OFSP.
 134
 135
 
-38
+36
 
 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2272).
@@ -2514,10 +2540,6 @@ Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
 
 Ordonnance
 
-2 L’OFSP examine la proposition et la soumet à la commission compétente. Lors de
-
-l’examen des propositions, il peut faire appel à des experts externes. Il peut, de son
-propre chef ou sur proposition de la commission compétente, subordonner l’admission d’une analyse à des examens complémentaires.
 3 Les analyses qui ne remplissent plus les conditions d’admission sont radiées de la
 
 liste.
@@ -2529,7 +2551,8 @@ Désignation séparée d’analyses
 
 a.
 
-peuvent être effectuées par les laboratoires visés à l’art. 54, al. 1, dans le cadre des soins de base;
+peuvent être effectuées par les laboratoires visés à l’art. 54, al. 1, dans le
+cadre des soins de base;
 
 b.
 
@@ -2551,21 +2574,9 @@ Art. 63
 
 principe chaque année. Le titre et la référence en sont publiés dans le Recueil officiel
 du droit fédéral.
-2 Les dispositions relatives à la liste des spécialités s’appliquent par analogie à l’ad-
+2 Les dispositions relatives à la liste des spécialités s’appliquent par analogie à
 
-mission dans la liste des médicaments avec tarif.
-
-136
-
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-137 Anciennement section 2.
-
-39
-
-832.102
-
-Assurance-maladie
+l’admission dans la liste des médicaments avec tarif.
 
 Section 4138 Liste des spécialités
 Art. 64139
@@ -2580,22 +2591,46 @@ Conditions d’admission
 1 Un médicament prêt à l’emploi peut être admis dans la liste des spécialités s’il dis-
 
 pose d’une autorisation valable de Swissmedic.140
+
+136
+137
+138
+139
+140
+
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+Anciennement section 2.
+Anciennement section 3.
+Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+
+37
+
+832.102
+
+Assurance-maladie
+
 2 Les médicaments prêts à l’emploi doivent être efficaces, appropriés et économi-
 
-ques. 141
+ques.141
 3 Le département peut édicter des dispositions détaillées sur les critères applicables
 
-lors de l’évaluation de l’efficacité. L’évaluation de l’efficacité des médicaments allopathiques prêts à l’emploi doit dans chaque cas s’appuyer sur des études cliniques
-contrôlées.142
+lors de l’évaluation de l’efficacité. L’évaluation de l’efficacité des médicaments
+allopathiques prêts à l’emploi doit dans chaque cas s’appuyer sur des études cliniques contrôlées.142
 3bis Le caractère économique est évalué sur la base d’une comparaison avec d’autres
 médicaments prêts à l’emploi et avec les prix pratiqués à l’étranger. La comparaison
 avec les prix pratiqués à l’étranger se fait de façon sommaire quand, au moment de
 la demande d’admission, elle ne peut pas être effectuée ou ne peut l’être que partiellement en raison de l’absence d’autorisation dans les pays de référence.143
-4 Les coûts de recherche et de développement doivent être pris en compte de ma-
+4 Les
 
-nière appropriée lors de l’évaluation du caractère économique d’une préparation originale (art. 66, al. 1). Il est tenu compte de ces coûts par une prime à l’innovation
+coûts de recherche et de développement doivent être pris en compte de
+manière appropriée lors de l’évaluation du caractère économique d’une préparation
+originale (art. 66, al. 1). Il est tenu compte de ces coûts par une prime à l’innovation
 comprise dans le prix si le médicament prêt à l’emploi représente un progrès pour le
 traitement médical.144
+
 5 Lors de l’évaluation du caractère économique de génériques (art. 66, al. 2), il est
 
 tenu compte du fait que les coûts de développement sont moins élevés que pour les
@@ -2603,33 +2638,6 @@ préparations originales.
 6 Les médicaments prêts à l’emploi qui font l’objet d’une réclame publique ne sont
 
 pas admis dans la liste des spécialités.145
-
-138
-139
-140
-141
-142
-143
-144
-145
-
-40
-
-Anciennement section 3.
-Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Introduit par le ch. I de l’O du 2 oct. 2000 (RO 2000 2835). Nouvelle teneur selon le ch. I
-de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-
-832.102
-
-Ordonnance
-
 6bis Les médicaments prêts à l’emploi sont admis dans la liste des spécialités sous
 réserve que leur caractère économique soit réexaminé par l’OFSP dans les 24 mois
 qui suivent leur admission. Celle-ci peut être assortie de conditions et de charges.146
@@ -2649,6 +2657,32 @@ Définitions
 
 des recherches du fabricant et dont la substance active ou la forme galénique sont les
 premières à avoir été autorisées par Swissmedic.
+
+141
+142
+143
+144
+145
+146
+147
+148
+
+38
+
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Introduit par le ch. I de l’O du 2 oct. 2000 (RO 2000 2835). Nouvelle teneur selon le ch. I
+de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+
+832.102
+
+Ordonnance
+
 2 Sont réputés génériques les médicaments prêts à l’emploi qui imitent, en ce qui
 
 concerne leur substance active, leur forme galénique et leur dosage, une préparation
@@ -2665,34 +2699,10 @@ médico-sociaux.150
 1ter Le prix de fabrique rémunère les prestations, redevances comprises, du fabricant
 
 et du distributeur jusqu’à la sortie de l’entrepôt, en Suisse.152
-1quater La part relative à la distribution rémunère les prestations logistiques, en particulier les coûts d’exploitation et d’investissement liés au transport, au stockage, à la
+1quater La part relative à la distribution rémunère les prestations logistiques, en parti-
+
+culier les coûts d’exploitation et d’investissement liés au transport, au stockage, à la
 remise et à l’encaissement.153
-
-146
-147
-148
-149
-150
-
-Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Voir la disp. fin. mod. 2 oct. 2000, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-151 Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-152 Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-153 Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-
-41
-
-832.102
-
-Assurance-maladie
-
 2 Les prix fixés dans la liste des spécialités ne peuvent être augmentés que sur autorisation de l’OFSP. Celle-ci ne peut être accordée que si:
 
 a.
@@ -2708,12 +2718,39 @@ dans la liste des spécialités ou depuis la dernière augmentation du prix.
 
 maximum décidé lors de l’admission était trop élevé, l’OFSP décide d’une baisse de
 prix appropriée.154
-2ter Si le prix de fabrique à la base du prix maximum fixé lors de l’admission est su-
+2ter Si le prix de fabrique à la base du prix maximum fixé lors de l’admission est
 
-périeur de plus de 3 % au prix de fabrique calculé lors du réexamen du caractère
+supérieur de plus de 3 % au prix de fabrique calculé lors du réexamen du caractère
 économique et que l’excédent de recettes ainsi réalisé atteint au moins 20 000 francs,
 l’OFSP peut obliger l’entreprise requérante à rembourser à l’institution commune
 prévue à l’art. 18 de la loi l’excédent de recettes perçu depuis l’admission.155
+
+149
+150
+151
+152
+153
+154
+155
+
+Voir la disp. fin. mod. 2 oct. 2000, à la fin du présent texte.
+Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+
+39
+
+832.102
+
+Assurance-maladie
+
 3 Lorsqu’un médicament est inscrit dans la liste des spécialités depuis quinze ans,
 
 l’OFSP peut réduire son prix de manière appropriée. Dans ce cas, la prime à l’innovation accordée pour les préparations originales est supprimée. L’OFSP peut convenir de la réduction du prix d’entente avec les fabricants ou les importateurs.156
@@ -2723,9 +2760,9 @@ Art. 68
 
 Radiation
 
-1 Un médicament prêt à l’emploi admis dans la liste des spécialités doit en être ra-
+1 Un médicament prêt à l’emploi admis dans la liste des spécialités doit en être
 
-dié:158
+radié:158
 a.
 
 s’il ne remplit plus toutes les conditions d’admission;
@@ -2740,27 +2777,6 @@ conditions et les charges dont celle-ci a été assortie conformément à l’ar
 al. 6bis;
 d.160 si l’entreprise qui a obtenu l’admission du médicament fait, directement ou
 indirectement, de la réclame publique en faveur de ce dernier;
-
-154
-155
-156
-157
-
-Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Phrase introduite par le ch. I de l’O du 28 sept. 1998 (RO 1998 2634).
-Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3139). Abrogé par le ch. I de l’O
-du 2 oct. 2000 (RO 2000 2835).
-158 Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-159 Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-160 Introduite par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-
-42
-
-832.102
-
-Ordonnance
-
 e.161 si les émoluments ou les frais selon l’art. 71 ne sont pas payés à temps.
 2 La radiation prend effet trois mois après avoir été publiée dans le bulletin de
 
@@ -2779,6 +2795,30 @@ prêt à l’emploi inscrit dans la liste des spécialités ou de son prix. Lors
 Swissmedic, doit être joint à la demande.
 3 La documentation jointe à la demande doit faire apparaître que les conditions
 d’admission sont remplies.
+
+156
+157
+158
+159
+160
+161
+162
+
+40
+
+Phrase introduite par le ch. I de l’O du 28 sept. 1998 (RO 1998 2634).
+Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3139). Abrogé par le ch. I de l’O
+du 2 oct. 2000 (RO 2000 2835).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Introduite par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Introduite par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+
+832.102
+
+Ordonnance
+
 4 La demande d’admission dans la liste des spécialités peut être déposée lorsque les
 
 données en matière d’indications et de dosages confirmées par Swissmedic, dans le
@@ -2799,25 +2839,7 @@ l’emploi qui a été autorisé par Swissmedic, et qui est d’une grande impor
 le traitement médical, même lorsque le fabricant ou l’importateur n’a pas demandé
 son inscription ou qu’il a demandé sa radiation. Dans ce cas, l’OFSP fixe le montant
 à rembourser par l’assureur
-
-161
-162
-163
-164
-165
-
-Introduite par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-RS 812.212.21
-Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
-
-43
-
-832.102
 Art. 71
-
-Assurance-maladie
 
 Emoluments et taxes
 
@@ -2829,6 +2851,20 @@ mentaires, peuvent être facturés en plus.
 
 liste des spécialités, ainsi que pour chaque emballage qui y est mentionné. Cet émolument couvre les frais de publication de la liste des spécialités.
 4 Le département fixe le montant des émoluments.
+
+163
+164
+165
+
+RS 812.212.21
+Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 2129).
+
+41
+
+832.102
+
+Assurance-maladie
 
 Section 5
 Dispositions communes pour la Liste des analyses,
@@ -2848,7 +2884,8 @@ c.
 les modifications de la liste des médicaments avec tarif qui ne nécessitent
 pas une nouvelle parution de celle-ci;
 
-d.168 les modifications de la liste des analyses qui prennent effet en dehors des parutions annuelles.
+d.168 les modifications de la liste des analyses qui prennent effet en dehors des
+parutions annuelles.
 Art. 73
 
 Limitations
@@ -2861,22 +2898,6 @@ Demandes et propositions
 L’OFSP peut, après avoir consulté la commission compétente, émettre des directives
 sur la forme, le contenu et le délai de remise des demandes relatives à la liste des
 spécialités et des propositions concernant la liste des analyses ou la liste des médicaments avec tarif.
-
-166
-
-Anciennement section 4. Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997,
-en vigueur depuis le 1er janv. 1998 (RO 1997 2272).
-167 Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-168 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-44
-
-832.102
-
-Ordonnance
-
 Art. 75
 
 Prescriptions de détail
@@ -2892,6 +2913,21 @@ Données concernant les prestations fournies
 
 Les assureurs peuvent traiter en commun des données relatives au genre et à l’étendue des prestations fournies par les différents fournisseurs de prestations ainsi
 qu’aux rémunérations facturées pour ces prestations, cela exclusivement dans le but:
+166
+
+Anciennement section 4. Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997,
+en vigueur depuis le 1er janv. 1998 (RO 1997 2272).
+167 Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+168 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+42
+
+832.102
+
+Ordonnance
+
 a.
 
 d’analyser les coûts et leur évolution;
@@ -2917,9 +2953,9 @@ l’inobservation, financement) sont réglées dans les conventions tarifaires o
 des conventions particulières relatives à la garantie de la qualité conclues avec les
 assureurs ou leurs organisations. Ces réglementations doivent être conformes aux
 normes généralement reconnues, compte tenu du caractère économique des prestations.
-2 Les parties à la convention sont tenues d’informer l’OFSP sur les clauses en vi-
+2 Les parties à la convention sont tenues d’informer l’OFSP sur les clauses en
 
-gueur. L’OFSP peut exiger un rapport sur l’application des règles de garantie de la
+vigueur. L’OFSP peut exiger un rapport sur l’application des règles de garantie de la
 qualité.
 3 Dans les domaines où aucune convention n’a pu être conclue ou si la convention
 
@@ -2928,12 +2964,6 @@ consulte au préalable les organisations intéressées.
 4 Le département détermine les mesures prévues à l’art. 58, al. 3, de la loi, après
 
 consultation de la commission compétente.
-
-45
-
-832.102
-
-Assurance-maladie
 
 Titre 5
 Chapitre 1
@@ -2947,15 +2977,26 @@ Art. 78
 
 Réserve
 
-1 Les assureurs doivent assurer l’équilibre des charges et des produits pour une pé-
+1 Les assureurs doivent assurer l’équilibre des charges et des produits pour une
 
-riode de financement de deux ans. Ils doivent en outre disposer en tout temps d’une
-réserve de sécurité.169
+période de financement de deux ans. Ils doivent en outre disposer en tout temps
+d’une réserve de sécurité.169
 2 et 3 ...170
-4 La
+4 La réserve de sécurité de l’assureur doit, selon le nombre d’assurés dans l’assu-
 
-réserve de sécurité de l’assureur doit, selon le nombre d’assurés dans
-l’assurance obligatoire des soins, atteindre, pour l’exercice annuel, au moins le pourcentage suivant des primes à recevoir:
+rance obligatoire des soins, atteindre, pour l’exercice annuel, au moins le pourcentage suivant des primes à recevoir:
+
+169
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+170 Abrogés par le ch. I de l’O du 6 juin 2003 (RO 2003 3249).
+
+43
+
+832.102
+
+Assurance-maladie
 
 Nombre d’assurés
 
@@ -2967,9 +3008,7 @@ Jusqu’à 250 000
 
 Plus de 250 000
 
-15
-
-171
+15.171
 
 5 Les assureurs comptant moins de 50 000 assurés doivent se réassurer. Ils ne sont
 
@@ -2980,36 +3019,20 @@ Garantie de déficit
 
 1 Si l’assureur obtient une garantie de déficit de la part des pouvoirs publics ou d’une
 
-institution qui bénéficie elle-même d’une garantie des pouvoirs publics, l’art. 78, al.
-5, s’applique par analogie, dans la mesure où le garant s’est engagé à verser immédiatement la garantie en cas de déficit.
+institution qui bénéficie elle-même d’une garantie des pouvoirs publics, l’art. 78,
+al. 5, s’applique par analogie, dans la mesure où le garant s’est engagé à verser
+immédiatement la garantie en cas de déficit.
 2 En remettant son budget à l’OFSP, l’assureur doit lui confirmer que la garantie est
 
 maintenue. Si la garantie est dénoncée, l’assureur doit immédiatement l’en aviser.
-
-169
-
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-170 Abrogés par le ch. I de l’O du 6 juin 2003 (RO 2003 3249).
-171 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-172 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249). Voir aussi les disp. fin. de cette modification, à la fin de la présent texte.
-
-46
-
-832.102
-
-Ordonnance
 
 Section 2
 
 Placement des capitaux
 
 Art. 80
-1 Les caisses-maladie veillent, pour ce qui est de leurs placements, à la sécurité fi-
-
-nancière, au maintien des liquidités nécessaires et à une répartition équilibrée des
+1 Les caisses-maladie veillent, pour ce qui est de leurs placements, à la sécurité
+financière, au maintien des liquidités nécessaires et à une répartition équilibrée des
 risques, compte tenu d’un rendement approprié.173
 2 Les caisses-maladie élaborent un règlement sur les placements. Le règlement et ses
 
@@ -3025,17 +3048,35 @@ caisses d’épargne au sens de la loi fédérale du 8 novembre 1934 sur les ban
 b.176 papiers-valeurs et autres placements cotés en Bourse, dont au plus un quart
 en placements à l’étranger et jusqu’à concurrence de 5 % des placements de
 la caisse par société;
-c.177 placements en Suisse sous la forme d’immeubles et de prêts garantis par
-gage immobilier, y compris les immeubles et les locaux administratifs nécessaires à l’activité de la caisse, jusqu’à concurrence de 40 % des placements
-de la caisse, ainsi que participations dans des sociétés immobilières jusqu’à
-concurrence de 5 % des placements de la caisse;
-
+171
+172
 173
 174
 175
 176
-177
 
+44
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249). Voir aussi les disp. fin. de cette modification, à la fin de la présent texte.
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+RS 952.0
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+
+832.102
+
+Ordonnance
+
+c.177 placements en Suisse sous la forme d’immeubles et de prêts garantis par
+gage immobilier, y compris les immeubles et les locaux administratifs nécessaires à l’activité de la caisse, jusqu’à concurrence de 40 % des placements
+de la caisse, ainsi que participations dans des sociétés immobilières jusqu’à
+concurrence de 5 % des placements de la caisse;
 d.
 
 placements et avoirs de caisses-maladie d’entreprises dans la propre entreprise, jusqu’à concurrence de 10 % des placements de la caisse; l’entreprise
@@ -3046,22 +3087,6 @@ e.
 placements auprès d’institutions qui servent à la pratique de l’assurancemaladie sociale, jusqu’à concurrence de 20 % des placements de la caisse;
 les placements doivent être effectués aux conditions du marché; la caisse
 doit veiller à ce que les moyens de l’assurance-maladie sociale ne soient utilisés qu’aux fins de celle-ci et que les comptes annuels (compte d’exploitation et bilan) de l’institution considérée soient soumis à l’OFSP.
-
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-RS 952.0
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
-(RO 2000 889).
-
-47
-
-832.102
-
-Assurance-maladie
 
 4 L’OFSP peut exiger des caisses-maladie des renseignements sur les placements
 
@@ -3094,21 +3119,36 @@ c.
 
 l’assurance d’indemnités journalières.
 
-2 Lorsque l’assureur tient une comptabilité distincte pour l’assurance collective d’in-
+2 Lorsque
 
-demnités journalières (art. 75, al. 2, LAMal), il doit l’aménager de façon à ce que les
-résultats annuels de chaque contrat collectif puissent être produits.
+l’assureur tient une comptabilité distincte pour l’assurance collective
+d’indemnités journalières (art. 75, al. 2, LAMal), il doit l’aménager de façon à ce
+que les résultats annuels de chaque contrat collectif puissent être produits.
+
 3 L’OFSP peut donner des instructions sur la tenue des comptes. En l’absence d’ins-
 
 tructions, les art. 662a et 957 à 963 CO178 sont applicables.
+
+177
+
+Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 889).
+178 RS 220
+
+45
+
+832.102
 Art. 82
+
+Assurance-maladie
 
 Normes et plan comptables
 
 Les assureurs élaborent en commun des normes et un plan comptables uniformes
 pour la pratique de l’assurance-maladie sociale et les soumettent à l’approbation de
 l’OFSP. Une fois approuvés, ce plan et ces normes sont obligatoires pour tous les
-assureurs. Si aucun accord n’est trouvé, le département édicte des directives, d’entente avec le Département fédéral de justice et police.
+assureurs. Si aucun accord n’est trouvé, le département édicte des directives,
+d’entente avec le Département fédéral de justice et police.
 Art. 83
 
 Provisions pour cas d’assurance non liquidés
@@ -3126,25 +3166,16 @@ l’assurance d’indemnités journalières.
 
 2 Les assureurs rectifient, dans le compte d’exercice en cours, la provision portée au
 
-bilan lorsque celle-ci ne correspond pas aux besoins réels résultant du calcul des dépenses de l’année précédente.
-
-178
-
-48
-
-RS 220
-
-832.102
-
-Ordonnance
-
+bilan lorsque celle-ci ne correspond pas aux besoins réels résultant du calcul des
+dépenses de l’année précédente.
 Art. 84
+1 Les
 
 Frais d’administration
 
-1 Les frais d’administration afférents à l’assurance-maladie doivent être répartis en-
+frais d’administration afférents à l’assurance-maladie doivent être répartis
 
-tre:
+entre:
 a.
 
 l’assurance obligatoire des soins;
@@ -3165,14 +3196,27 @@ Communication à l’OFSP
 
 1 Les assureurs remettent à l’OFSP, jusqu’au 30 avril de l’année suivante, le bilan, le
 
-compte d’exploitation et un rapport de gestion portant sur l’exercice écoulé. La décision par laquelle l’organe compétent de l’assureur a approuvé les comptes peut être
-transmise ultérieurement, mais au plus tard le 30 juin.179
+compte d’exploitation et un rapport de gestion portant sur l’exercice écoulé. La
+décision par laquelle l’organe compétent de l’assureur a approuvé les comptes peut
+être transmise ultérieurement, mais au plus tard le 30 juin.179
 2 Les assureurs remettent à l’OFSP, jusqu’au 31 juillet de l’exercice en cours, un
 
 budget portant sur l’exercice suivant.
 3 Le bilan, les comptes d’exploitation et le budget seront présentés sur des formules
 
 établies par l’OFSP.
+
+179
+
+46
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+
+832.102
+
+Ordonnance
+
 Art. 85a180
 
 Publication
@@ -3194,20 +3238,6 @@ Organe de révision
 1 Chaque assureur désigne un organe de révision externe et indépendant, disposant
 
 de connaissances suffisantes en matière d’assurance-maladie.
-
-179
-
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-180 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-49
-
-832.102
-
-Assurance-maladie
-
 2 Peuvent assumer la fonction d’organe de révision:
 
 a.
@@ -3221,7 +3251,8 @@ pour les assureurs couvrant moins de 10 000 assurés: également les personnes s
 1. comptables titulaires d’un brevet fédéral,
 2. agents fiduciaires titulaires d’un brevet fédéral,
 3. titulaires d’un certificat de capacité étranger équivalent à ceux qui sont
-mentionnés aux ch. 1 et 2, pour autant que ces personnes aient une expérience pratique correspondante et qu’elles possèdent les connaissances de droit suisse nécessaires pour la révision d’entreprises suisses;
+mentionnés aux ch. 1 et 2, pour autant que ces personnes aient une
+expérience pratique correspondante et qu’elles possèdent les connaissances de droit suisse nécessaires pour la révision d’entreprises suisses;
 
 c.
 
@@ -3241,32 +3272,34 @@ désigné par l’OFSP.
 
 ou s’il n’accomplit sa tâche qu’en partie ou pas du tout, l’assureur doit en désigner
 un autre.
-7 L’OFSP peut adresser aux assureurs des instructions sur le mandat donné à l’or-
+7 L’OFSP
 
-gane de révision.
+peut adresser aux assureurs des instructions sur le mandat donné à
+l’organe de révision.
+
+180
+
+Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+181 RS 220
+
+47
+
+832.102
 Art. 87
+
+Assurance-maladie
 
 Tâches de l’organe de révision
 
 1 L’organe de révision vérifie chaque année si la comptabilité, les comptes annuels
 
-et les statistiques sont formellement et matériellement conformes aux exigences posées par la loi (révision annuelle). Il vérifie en outre si l’administration offre toutes
-les garanties d’une gestion correcte et régulière, notamment si son organisation est
-adéquate et si elle observe les dispositions légales et internes.
+et les statistiques sont formellement et matériellement conformes aux exigences
+posées par la loi (révision annuelle). Il vérifie en outre si l’administration offre toutes les garanties d’une gestion correcte et régulière, notamment si son organisation
+est adéquate et si elle observe les dispositions légales et internes.
 2 L’organe de révision peut procéder sur place et sans préavis à des révisions inter-
 
 médiaires, notamment en cas de doute sur la tenue des comptes et sur la gestion.
-
-181
-
-50
-
-RS 220
-
-832.102
-
-Ordonnance
-
 Art. 88
 
 Rapports de l’organe de révision
@@ -3277,11 +3310,14 @@ révision intermédiaire. Ces rapports indiquent la date et l’étendue des ré
 constatations faites et les conséquences qui en découlent.
 2 Deux exemplaires originaux, complets et identiques de chaque rapport doivent être
 
-remis l’un à l’organe compétent de l’assureur, l’autre à l’OFSP. Le rapport concernant la révision annuelle doit être présenté à l’OFSP jusqu’au 30 juin de l’année suivante, les rapports relatifs aux révisions intermédiaires dans les trois mois qui suivent celles-ci.182
+remis l’un à l’organe compétent de l’assureur, l’autre à l’OFSP. Le rapport concernant la révision annuelle doit être présenté à l’OFSP jusqu’au 30 juin de l’année
+suivante, les rapports relatifs aux révisions intermédiaires dans les trois mois qui
+suivent celles-ci.182
 3 S’il constate des manquements, des irrégularités, des anomalies ou d’autres faits
 
 qui mettent en doute la sécurité financière de l’assureur ou l’aptitude de celui-ci à
-accomplir sa tâche, l’organe de révision adresse immédiatement son rapport à l’organe compétent de l’assureur et à l’OFSP.
+accomplir sa tâche, l’organe de révision adresse immédiatement son rapport à
+l’organe compétent de l’assureur et à l’OFSP.
 4 L’OFSP peut donner des instructions relatives à la forme et au contenu des rap-
 
 ports et renvoyer à l’organe de révision les rapports qui ne répondent pas aux exigences imposées.
@@ -3297,6 +3333,11 @@ Art. 89
 Indication des primes
 
 L’assureur doit distinguer clairement, pour chaque assuré, entre les primes:
+
+182
+
+48
+
 a.
 
 de l’assurance obligatoire des soins, la prime pour le risque d’accident inclus
@@ -3314,6 +3355,13 @@ d.
 
 des autres branches d’assurance.
 
+Nouvelle teneur de la phrase selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 3249).
+
+832.102
+
+Ordonnance
+
 Art. 90183
 
 Prélèvement des primes
@@ -3322,20 +3370,6 @@ Prélèvement des primes
 2 Le taux des intérêts moratoires pour les primes échues selon l’art. 26, al. 1, LPGA
 
 s’élève à 5 % par année.
-
-182
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 3249).
-183 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3908).
-
-51
-
-832.102
-
-Assurance-maladie
-
 3 Si, en dépit d’une sommation, l’assuré ne paie pas les primes ou participations aux
 
 coûts échues, l’assureur doit engager une procédure de poursuite. Si cette procédure
@@ -3348,13 +3382,15 @@ l’assureur peut suspendre la prise en charge des prestations jusqu’à ce que
 et les participations aux coûts arriérées ainsi que les intérêts moratoires et les frais de
 poursuite soient entièrement payés. L’assureur devra prendre en charge les prestations pour la période de suspension dès qu’il aura reçu l’intégralité des sommes
 dues.
-5 Si un assuré résidant dans un Etat membre de la Communauté européenne, en Is-
+5 Si un assuré résidant dans un Etat membre de la Communauté européenne, en
 
-lande ou en Norvège ne paie pas les primes ou les participations aux coûts échues,
+Islande ou en Norvège ne paie pas les primes ou les participations aux coûts échues,
 l’assureur devra procéder à une sommation écrite et le rendre attentif aux conséquences de la mise en demeure. L’assureur pourra ensuite suspendre la prise en
 charge des prestations jusqu’à ce que les primes et les participations aux coûts arriérées ainsi que les intérêts moratoires soient entièrement payés. L’assureur informera
 simultanément l’institution d’entraide compétente au lieu de résidence de l’assuré
-ainsi que l’institution commune prévue à l’art. 18 de la loi de la suspension des prestations. L’assureur devra prendre en charge les prestations pour la période de suspension dès qu’il aura reçu le paiement des primes et des participations aux coûts
+ainsi que l’institution commune prévue à l’art. 18 de la loi de la suspension des
+prestations. L’assureur devra prendre en charge les prestations pour la période de
+suspension dès qu’il aura reçu le paiement des primes et des participations aux coûts
 arriérées ainsi que des intérêts moratoires.
 Art. 90a184
 
@@ -3364,24 +3400,27 @@ Intérêts rémunératoires
 
 l’assureur restitue ou compense des primes versées en trop ou qu’il doit réparer le
 dommage à concurrence des différences de primes en vertu de l’art. 7, al. 5 et 6,
-LAMal, pour autant que la créance dépasse 3000 francs et qu’elle ne soit pas acquittée dans les six mois.
+LAMal, pour autant que la créance dépasse 3000 francs et qu’elle ne soit pas
+acquittée dans les six mois.
 2 Le taux des intérêts rémunératoires s’élève à 5 % par année. Les prescriptions de
 
-l’art. 7 de l’ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales185 sont applicables par analogie.
+l’art. 7 de l’ordonnance du 11 septembre 2002 sur la partie générale du droit des
+assurances sociales185 sont applicables par analogie.
 
-184
+183
 
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3908).
+184 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
 185 RS 830.11
 
-52
+49
 
 832.102
-
-Ordonnance
-
 Art. 91
+
+Assurance-maladie
 
 Echelonnement des primes
 
@@ -3425,14 +3464,18 @@ b.
 
 le budget (bilan et compte d’exploitation) de l’exercice suivant.
 
-3 Si l’assureur échelonne les primes par canton ou par région, l’OFSP peut lui de-
+3 Si l’assureur échelonne les primes par canton ou par région, l’OFSP peut lui
 
-mander périodiquement un aperçu des coûts moyens des derniers exercices dans les
-cantons ou les régions considérés.
+demander périodiquement un aperçu des coûts moyens des derniers exercices dans
+les cantons ou les régions considérés.
 4 Pour les formes particulières d’assurance prévues à l’art. 62 de la loi, l’assureur
 
 doit également indiquer le montant des primes et joindre les conditions d’assurance
 correspondantes.
+5 Lors de l’approbation des tarifs de primes ou à la suite de celle-ci, l’OFSP peut
+
+donner des instructions à l’assureur concernant la fixation des primes pour les
+années suivantes.
 
 186
 
@@ -3443,15 +3486,11 @@ Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er
 188 Abrogé par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
 189 RS 832.20
 
-53
+50
 
 832.102
 
-Assurance-maladie
-
-5 Lors de l’approbation des tarifs de primes ou à la suite de celle-ci, l’OFSP peut
-
-donner des instructions à l’assureur concernant la fixation des primes pour les années suivantes.
+Ordonnance
 
 Section 1a190
 Primes des assurés résidant dans un Etat membre de la Communauté
@@ -3476,35 +3515,24 @@ nés à l’al. 1 s’il est prouvé que les coûts diffèrent selon les région
 plus de trois échelonnements. L’art. 61, al. 3, de la loi est applicable.193
 3 Pour la fixation des primes, l’assureur prend en considération:
 
-a.
-
 190
 191
 192
 193
 194
 
-54
+195
+
+a.
 
 en ce qui concerne les assurés pour lesquels il est prévu un remboursement
 des prestations sur la base de montants forfaitaires d’après les art. 94 et 95
 du règlement CEE 574/72194:
 1. les coûts du remboursement des montants forfaitaires,
 2. un supplément pour la constitution des réserves visées à l’art. 78, al. 4,
-pour la couverture des frais d’administration visés à l’art. 84 et pour tenir compte de l’évolution des coûts entre l’année pour laquelle la statistique d’après l’art. 19, al. 2, let. a, est établie et l’année pour laquelle les
-primes sont prélevées;
-
-Introduite par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du Règlement (CEE) no 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le règlement (CE) no 118/97 du Conseil, du 2 déc. 1996); modifié en dernier lieu par le règlement
-(CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO no L 38 du 12 fév. 1999)
-
-832.102
-
-Ordonnance
+pour la couverture des frais d’administration visés à l’art. 84 et pour
+tenir compte de l’évolution des coûts entre l’année pour laquelle la statistique d’après l’art. 19, al. 2, let. a, est établie et l’année pour laquelle
+les primes sont prélevées;
 
 b.
 
@@ -3517,7 +3545,21 @@ d’administration visés à l’art. 84 et une redevance de risques prévue à
 l’art. 4, al. 2, et 5, de l’ordonnance du 12 avril 1995 sur la compensation
 des risques dans l’assurance-maladie195.
 
+Introduite par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du Règlement (CEE) no 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le règlement (CE) no 118/97 du Conseil, du 2 déc. 1996); modifié en dernier lieu par le règlement
+(CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO no L 38 du 12 fév. 1999)
+RS 832.112.1
+
+51
+
+832.102
 Art. 92c196
+
+Assurance-maladie
 
 Comptabilité
 
@@ -3553,22 +3595,6 @@ b. Adhésion et sortie, changement de franchise
 1 Tous les assurés peuvent adhérer à l’assurance avec franchises à option. L’assuré
 
 ne peut choisir une franchise plus élevée que pour le début d’une année civile.
-
-195
-196
-197
-
-RS 832.112.1
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-
-55
-
-832.102
-
-Assurance-maladie
-
 2 Le passage à une franchise moins élevée ou à une autre forme d’assurance ainsi
 
 que le changement d’assureur sont possibles pour la fin d’une année civile et
@@ -3578,13 +3604,32 @@ moyennant préavis donné dans les délais fixés à l’art. 7, al. 1 et 2, de 
 al. 2, 3 ou 4 de la loi, il garde la franchise choisie auprès de l’ancien assureur pour
 autant que le nouvel assureur pratique cette forme d’assurance. L’art. 103, al. 4,
 s’applique par analogie.199
+
+196
+197
+
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+198 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+(RO 2003 3249).
+199 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+(RO 2003 3249).
+
+52
+
+832.102
+
+Ordonnance
+
 Art. 95
 
 c. Primes
 
 1 Les primes de l’assurance avec franchises à option se fondent sur celles de l’assu-
 
-rance ordinaire. Les assureurs veillent à ce que les assurés de ces deux formes d’assurance contribuent, dans la mesure nécessaire selon les principes actuariels, aux
+rance ordinaire. Les assureurs veillent à ce que les assurés de ces deux formes
+d’assurance contribuent, dans la mesure nécessaire selon les principes actuariels, aux
 réserves et à la compensation des risques.
 1bis Les assureurs fixent le montant dont ils réduisent la prime selon les exigences
 d’assurance. Ils respectent les réductions de primes maximales fixées aux al. 2 et 2bis
@@ -3593,9 +3638,6 @@ régions d’un canton.200
 2 Par rapport aux primes de l’assurance ordinaire, les assureurs peuvent réduire les
 
 primes des assurances avec franchises à option au maximum:
-
-198
-
 a.
 
 de 21 % lorsque la franchise s’élève à 150 francs pour les enfants;
@@ -3624,22 +3666,8 @@ g.
 
 de 30 % lorsque la franchise s’élève à 1500 francs pour les adultes.201
 
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
-(RO 2003 3249).
-199 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
-(RO 2003 3249).
-200 Introduit par le ch. I de l’O du 23 fév. 2000 (RO 2000 889). Nouvelle teneur selon le
-ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3249).
-201 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-56
-
-832.102
-
-Ordonnance
-
 2bis La réduction de primes par année civile ne doit pas être plus importante que
+
 80 % du risque de participer aux coûts assumé par les assurés ayant choisi une franchise plus élevée.202
 3 ...203
 
@@ -3650,22 +3678,42 @@ a. Principe
 
 1 Les assureurs peuvent pratiquer, en plus de l’assurance des soins ordinaire, une
 
-assurance dans laquelle une réduction de prime est accordée lorsque l’assuré n’a bénéficié d’aucune prestation pendant une année (assurance avec bonus). Sont exceptées les prestations de maternité et les mesures de prévention.
+assurance dans laquelle une réduction de prime est accordée lorsque l’assuré n’a
+bénéficié d’aucune prestation pendant une année (assurance avec bonus). Sont
+exceptées les prestations de maternité et les mesures de prévention.
 2 L’année civile est réputée période de référence permettant d’établir si l’assuré a
 
 bénéficié de prestations. Les assureurs peuvent toutefois prévoir une période de référence avancée de trois mois au plus. Dans ce cas, durant la première année d’affiliation à l’assurance avec bonus, la période de référence est réduite d’autant.
+
+200
+
+Introduit par le ch. I de l’O du 23 fév. 2000 (RO 2000 889). Nouvelle teneur selon le
+ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3249).
+201 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+202 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+203 Abrogé par le ch. I de l’O du 23 fév. 2000 (RO 2000 889).
+
+53
+
+832.102
+
+Assurance-maladie
+
 3 La date du traitement est réputée celle où l’assuré a bénéficié d’une prestation. Les
 assureurs fixent le délai dans lequel les assurés doivent leur remettre les factures.
-4 L’assurance avec bonus ne peut être pratiquée en relation avec une franchise à op-
+4 L’assurance avec bonus ne peut être pratiquée en relation avec une franchise à
 
-tion au sens de l’art. 93.
+option au sens de l’art. 93.
 Art. 97
 
 b. Adhésion et sortie
 
 1 Tous les assurés peuvent adhérer à l’assurance avec bonus. Le passage de l’assu-
 
-rance ordinaire à l’assurance avec bonus n’est possible que pour le début d’une année civile.
+rance ordinaire à l’assurance avec bonus n’est possible que pour le début d’une
+année civile.
 2 L’assuré peut passer dans une autre forme d’assurance ou changer d’assureur pour
 
 la fin d’une année civile et moyennant préavis donné dans les délais fixés à l’art. 7,
@@ -3674,24 +3722,7 @@ al. 1 et 2, de la loi.204
 
 al. 2, 3 ou 4, de la loi, le nouvel assureur doit, s’il pratique l’assurance avec bonus et
 si l’assuré y adhère, prendre en compte la période durant laquelle celui-ci n’a bénéficié d’aucune prestation dans l’assurance avec bonus de l’ancien assureur.205
-
-202
-
-Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-203 Abrogé par le ch. I de l’O du 23 fév. 2000 (RO 2000 889).
-204 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
-(RO 2003 3249).
-205 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
-(RO 2003 3249).
-
-57
-
-832.102
-
-Assurance-maladie
-
-3 Lorsque l’assuré doit changer d’assureur en vertu de l’art. 7, al. 3 ou 4, de la loi, le
+4 Lorsque l’assuré doit changer d’assureur en vertu de l’art. 7, al. 3 ou 4, de la loi, le
 
 nouvel assureur doit, s’il pratique l’assurance avec bonus et si l’assuré y adhère,
 prendre en compte la période durant laquelle celui-ci n’a bénéficié d’aucune prestation dans l’assurance avec bonus de l’ancien assureur.
@@ -3710,20 +3741,33 @@ des risques.
 3 Le barème de primes suivant est applicable:
 Barème de primes
 
+Bonus en %
+de la prime initiale
+
 4
 3
 2
 1
 0
 
-Bonus en %
-de la prime initiale
-
 0
 15
 25
 35
 45
+
+204
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+(RO 2003 3249).
+205 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+(RO 2003 3249).
+
+54
+
+832.102
+
+Ordonnance
 
 4 Si, au cours de l’année civile, l’assuré ne bénéficie d’aucune prestation, la prime de
 
@@ -3738,25 +3782,13 @@ Assurances impliquant un choix limité des fournisseurs
 de prestations
 a. Principe
 
-1 Les assureurs peuvent pratiquer, en plus de l’assurance des soins ordinaire, des as-
+1 Les assureurs peuvent pratiquer, en plus de l’assurance des soins ordinaire, des
 
-surances impliquant un choix limité des fournisseurs de prestations.
+assurances impliquant un choix limité des fournisseurs de prestations.
 2 Dans les assurances impliquant un choix limité des fournisseurs de prestations,
 
 l’assureur peut renoncer en tout ou en partie au prélèvement de la quote-part et de la
 franchise.206
-
-206
-
-58
-
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2272).
-
-832.102
-
-Ordonnance
-
 Art. 100
 
 b. Adhésion et sortie
@@ -3782,13 +3814,30 @@ c. Primes
 
 tituent pas des communautés de risques particulières pour un même assureur. Lors
 de la fixation des primes, l’assureur doit tenir compte des frais administratifs et des
-éventuelles primes de réassurance et veiller à ce que les assurés qui ont un choix limité des fournisseurs de prestations contribuent, dans la mesure nécessaire selon les
-principes actuariels, aux réserves et à la compensation des risques.
-2 Des réductions de primes ne sont admises que pour les différences de coûts qui ré-
+éventuelles primes de réassurance et veiller à ce que les assurés qui ont un choix
+limité des fournisseurs de prestations contribuent, dans la mesure nécessaire selon
+les principes actuariels, aux réserves et à la compensation des risques.
 
-sultent du choix limité des fournisseurs de prestations ainsi que du mode et du niveau particuliers de la rémunération des fournisseurs de prestations. Les différences
-de coûts dues à des structures de risques favorables ne donnent pas droit à une réduction de primes. Les différences de coûts doivent être démontrées par des chiffres
-empiriques établis durant au moins cinq exercices comptables.
+206
+
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2272).
+207 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+(RO 2003 3249).
+208 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+(RO 2003 3249).
+
+55
+
+832.102
+
+Assurance-maladie
+
+2 Des réductions de primes ne sont admises que pour les différences de coûts qui
+
+résultent du choix limité des fournisseurs de prestations ainsi que du mode et du
+niveau particuliers de la rémunération des fournisseurs de prestations. Les différences de coûts dues à des structures de risques favorables ne donnent pas droit à une
+réduction de primes. Les différences de coûts doivent être démontrées par des chiffres empiriques établis durant au moins cinq exercices comptables.
 3 Lorsqu’il n’existe pas encore de chiffres empiriques établis durant au moins cinq
 
 exercices comptables, les primes peuvent se situer au plus à 20 % au-dessous des
@@ -3798,29 +3847,16 @@ primes de l’assurance ordinaire de l’assureur considéré.
 limité des fournisseurs de prestations fournit ses prestations à des personnes assurées
 auprès de plusieurs assureurs, ceux-ci peuvent fixer une prime uniforme pour lesdits
 assurés.
-
-207
-
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
-(RO 2003 3249).
-208 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
-(RO 2003 3249).
-
-59
-
-832.102
 Art. 101a209
-
-Assurance-maladie
 
 Formes particulières d’assurance pour les assurés résidant dans
 un Etat membre de la Communauté européenne, en Islande ou en
 Norvège
 
-1 Les assurés résidant dans un Etat membre de la Communauté européenne, en Is-
+1 Les assurés résidant dans un Etat membre de la Communauté européenne, en
 
-lande ou en Norvège ne peuvent pas adhérer aux formes particulières d’assurance au
-sens des art. 93 à 101.
+Islande ou en Norvège ne peuvent pas adhérer aux formes particulières d’assurance
+au sens des art. 93 à 101.
 2 Les assureurs peuvent offrir une assurance impliquant un choix limité des fournis-
 
 seurs de prestations selon les art. 99 à 101 aux personnes résidant dans un Etat
@@ -3839,6 +3875,17 @@ que les tâches confiées au tiers auraient occasionnés à l’assureur.
 2 Cette indemnisation fait partie des frais d’administration de l’assureur. Elle ne doit
 
 pas être répercutée sur les assurés sous la forme d’une réduction de prime.
+
+209
+
+56
+
+Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
+ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+
+832.102
+
+Ordonnance
 
 Chapitre 3
 
@@ -3860,22 +3907,6 @@ quote-part.
 4 En cas de changement d’assureur au cours d’une année civile, la nouvel assureur
 
 impute la franchise et la quote-part déjà facturées dans cette même année. Lorsque ni
-
-209
-
-Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-210 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-211 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-
-60
-
-832.102
-
-Ordonnance
-
 franchise ni quote-part n’ont été facturées, la déduction est opérée si l’assuré apporte
 la preuve correspondante.
 5 L’OFSP peut autoriser les assureurs qui le demandent à prévoir un forfait annuel
@@ -3883,11 +3914,12 @@ la preuve correspondante.
 uniforme pour la franchise et la quote-part des assurés dont la couverture d’assurance est prévue pour moins d’une année civile. Ce forfait doit correspondre à la
 moyenne des participations aux coûts ordinaires. Les assureurs doivent fournir à
 l’OFSP des données à ce sujet, conformément à l’art. 28.
-6 Une franchise et une quote-part forfaitaires sont prélevées pour les assurés qui ré-
+6 Une franchise et une quote-part forfaitaires sont prélevées pour les assurés qui
 
-sident dans un Etat membre de la Communauté européenne, en Islande, au Liechtenstein ou en Norvège et qui, lors d’un séjour en Suisse, ont droit à l’entraide internationale en matière de prestations en vertu de l’art. 95a de la loi. Le forfait s’élève à
-92 francs pour les adultes et à 33 francs pour les enfants dans une période de 30
-jours.212
+résident dans un Etat membre de la Communauté européenne, en Islande, au Liechtenstein ou en Norvège et qui, lors d’un séjour en Suisse, ont droit à l’entraide
+internationale en matière de prestations en vertu de l’art. 95a de la loi. Le forfait
+s’élève à 92 francs pour les adultes et à 33 francs pour les enfants dans une période
+de 30 jours.212
 7 Les al. 1 à 4 sont applicables par analogie aux assurés résidant dans un Etat mem-
 
 bre de la Communauté européenne, en Islande ou en Norvège et qui travaillent en
@@ -3902,6 +3934,23 @@ Contribution aux frais de séjour hospitalier
 
 de la loi se monte à 10 francs.
 2 Sont exemptés de cette contribution:
+
+210
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+211 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+212 Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
+ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3249).
+213 Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
+ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+
+57
+
+832.102
+
+Assurance-maladie
 
 a.
 
@@ -3924,21 +3973,7 @@ a.
 
 a été fournie pendant une durée déterminée;
 
-212
-
-Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3249).
-213 Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2002 915). Nouvelle teneur selon le
-ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-214 Introduite par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-
-61
-
-832.102
 b.
-
-Assurance-maladie
 
 a atteint un volume déterminé.
 
@@ -3966,6 +4001,27 @@ bénéfice d’une autorisation de séjour valable au moins trois mois
 Les personnes tenues de s’assurer d’après l’art. 1, al. 2, let. a et f, ont également
 droit à la réduction des primes, pour autant qu’elles remplissent les conditions fixées
 par le canton.
+
+214
+215
+216
+217
+218
+
+58
+
+Introduite par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+
+832.102
+
+Ordonnance
+
 Art. 106a
 
 Réduction des primes par les cantons en faveur des assurés
@@ -3973,10 +4029,6 @@ qui résident dans un Etat membre de la Communauté européenne,
 en Islande ou en Norvège219
 
 1 La réduction des primes est régie par l’art. 65a de la loi:
-
-215
-216
-217
 
 a.
 
@@ -3992,22 +4044,9 @@ c.
 
 pour les membres assurés de la famille d’un assuré qui exerce une activité
 lucrative en Suisse ou qui perçoit une prestation de l’assurance-chômage
-
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
-Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000 (RO 2001 138).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-218 Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-219 Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
-
-62
-
-832.102
-
-Ordonnance
-
 suisse, même si un autre membre assuré de la famille ne perçoit qu’une rente
 suisse.
+
 2 Lors de l’examen de la situation économique modeste des assurés résidant dans un
 
 Etat membre de la Communauté européenne, en Islande ou en Norvège, les cantons
@@ -4042,14 +4081,16 @@ l’assurance d’indemnités journalières aux mêmes conditions que celles qui
 pour les autres assurés, notamment quant à la durée et au montant de l’indemnité
 journalière, dans la mesure où, selon toute probabilité, il n’en résulte pas de surindemnisation.
 
+219
 220
 221
 
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1633).
 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
 
-63
+59
 
 832.102
 
@@ -4073,8 +4114,8 @@ Dans la mesure où, dans un cas d’assurance, des prestations de l’assurance-
 sont en concours avec des prestations de même nature de l’assurance-accidents au
 sens de la LAA223, de l’assurance militaire, de l’assurance-vieillesse et survivants ou
 de l’assurance-invalidité, les prestations de ces autres assurances sociales doivent
-être allouées en priorité. L’art. 128 de l’ordonnance du 20 décembre 1982224 sur
-l’assurance-accidents est réservé.
+être allouées en priorité. L’art. 128 de l’ordonnance du 20 décembre 1982 sur
+l’assurance-accidents224 est réservé.
 Art. 111
 
 Déclaration d’accident
@@ -4106,6 +4147,9 @@ En relation avec l’assurance-accidents et l’assurance militaire
 d’allouer les prestations incombe à l’assurance-accidents selon la LAA226 ou à
 l’assurance militaire, l’assureur-maladie peut avancer spontanément ses prestations,
 sous réserve de son plein droit à restitution.227
+2 Si une personne est assurée pour des indemnités journalières auprès de plusieurs
+
+assureurs-maladie, chaque assureur est tenu d’avancer des prestations.
 
 222
 223
@@ -4114,7 +4158,7 @@ sous réserve de son plein droit à restitution.227
 226
 227
 
-64
+60
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er août 1998
 (RO 1998 1818).
@@ -4130,21 +4174,17 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 
 Ordonnance
 
-2 Si une personne est assurée pour des indemnités journalières auprès de plusieurs
-
-assureurs-maladie, chaque assureur est tenu d’avancer des prestations.
 Art. 113
 
 En relation avec l’assurance-invalidité
 
-Si l’assuré a demandé des prestations tant à l’assureur-maladie qu’à l’assurance-invalidité, l’assureur-maladie doit, à titre provisoire, fournir une garantie de paiement
-ou effectuer les paiements pour les frais de soins jusqu’à ce que soit déterminée
-l’assurance qui prendra le cas en charge.
+Si l’assuré a demandé des prestations tant à l’assureur-maladie qu’à l’assuranceinvalidité, l’assureur-maladie doit, à titre provisoire, fournir une garantie de paiement ou effectuer les paiements pour les frais de soins jusqu’à ce que soit déterminée l’assurance qui prendra le cas en charge.
 Art. 114228
 
 Obligation d’informer
 
-L’assureur-maladie qui avance les prestations attire l’attention de l’assuré sur le régime du remboursement visé à l’art. 71 LPGA.
+L’assureur-maladie qui avance les prestations attire l’attention de l’assuré sur le
+régime du remboursement visé à l’art. 71 LPGA.
 Art. 115229
 Art. 116
 
@@ -4166,16 +4206,23 @@ Art. 117
 
 Principe
 
-1 Si l’assureur-maladie a alloué à tort des prestations dues par un autre assureur so-
+1 Si l’assureur-maladie a alloué à tort des prestations dues par un autre assureur
 
-cial ou dans le cas inverse, l’assureur déchargé doit rembourser à l’autre assureur le
-montant qu’il doit, mais au plus dans les limites de son obligation légale.
+social ou dans le cas inverse, l’assureur déchargé doit rembourser à l’autre assureur
+le montant qu’il doit, mais au plus dans les limites de son obligation légale.
 2 Lorsque plusieurs assureurs-maladie ont droit ou sont tenus au remboursement,
 
 leurs parts se calculent en fonction des prestations qu’ils ont ou auraient dû allouer.
-3 Le droit au remboursement se prescrit par cinq ans à compter de l’octroi de la pres-
+3 Le droit au remboursement se prescrit par cinq ans à compter de l’octroi de la
 
-tation.
+prestation.
+Art. 118
+
+Conséquences pour les assurés
+
+1 Dans les cas en cours, l’assureur définitivement tenu de verser les prestations veille
+
+à ce que celles-ci soient allouées conformément aux prescriptions qui lui sont applicables. Il en informe l’assuré.
 
 228
 
@@ -4183,18 +4230,12 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 (RO 2002 3908).
 229 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3908).
 
-65
+61
 
 832.102
-Art. 118
 
 Assurance-maladie
 
-Conséquences pour les assurés
-
-1 Dans les cas en cours, l’assureur définitivement tenu de verser les prestations veille
-
-à ce que celles-ci soient allouées conformément aux prescriptions qui lui sont applicables. Il en informe l’assuré.
 2 Dans les cas où l’assuré aurait normalement dû recevoir des prestations en espèces
 
 plus élevées que celles qu’il a effectivement reçues, l’assureur tenu au remboursement lui verse la différence. Cette règle s’applique également aux cas où le rapport
@@ -4207,9 +4248,9 @@ Tarifs différents
 
 tuelle différence entre le tarif appliqué par l’assureur qui a droit au remboursement
 et le tarif qu’il applique lui-même.
-2 Lorsque l’assureur qui a droit au remboursement a payé davantage que ce qu’il au-
+2 Lorsque l’assureur qui a droit au remboursement a payé davantage que ce qu’il
 
-rait dû en appliquant les tarifs valables pour l’assureur tenu au remboursement, les
+aurait dû en appliquant les tarifs valables pour l’assureur tenu au remboursement, les
 fournisseurs de prestations doivent lui restituer la différence.
 
 Section 4230 Devoir d’information des assureurs
@@ -4232,17 +4273,6 @@ sociales excèdent, pour une même atteinte à la santé, notamment les limites 
 
 230
 
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3908).
-231 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3908).
-
-66
-
-832.102
-
-Ordonnance
-
 a.
 
 les frais de diagnostic et de traitement supportés par l’assuré;
@@ -4251,6 +4281,17 @@ b.
 
 les frais de soins supportés par l’assuré et d’autres frais non couverts dus à la
 maladie.
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3908).
+231 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3908).
+
+62
+
+832.102
+
+Ordonnance
 
 2 Lorsqu’une personne est assurée auprès de plus d’un assureur-maladie pour des
 
@@ -4276,6 +4317,8 @@ Frais de communication et de publication de données237
 
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
+art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
+procédure administrative238.
 
 232
 233
@@ -4283,6 +4326,7 @@ ou des recherches particulières. Le montant de cet émolument équivaut à ceux
 235
 236
 237
+238
 
 Abrogés par le ch. I de l’O du 11 sept. 2002 (RO 2002 3908).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
@@ -4293,15 +4337,14 @@ Abrogés par le ch. I de l’O du 11 sept. 2002 (RO 2002 3908).
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3908).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
+RS 172.041.0
 
-67
+63
 
 832.102
 
 Assurance-maladie
 
-art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative238.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -4323,8 +4366,9 @@ Travailleurs détachés
 
 L’art. 4 s’applique aux travailleurs détachés et aux membres de leur famille qui sont
 déjà à l’étranger et sont assurés par une caisse-maladie lors de l’entrée en vigueur de
-la loi. Pour ces personnes, les durées fixées à l’art. 4, al. 3, partent de l’entrée en vigueur de la loi. La durée du détachement accompli avant l’entrée en vigueur de la loi
-peut, à la demande de la personne détachée, être imputée sur la durée de deux ans
+la loi. Pour ces personnes, les durées fixées à l’art. 4, al. 3, partent de l’entrée en
+vigueur de la loi. La durée du détachement accompli avant l’entrée en vigueur de la
+loi peut, à la demande de la personne détachée, être imputée sur la durée de deux ans
 fixée pour l’assurance obligatoire.
 Art. 132
 
@@ -4346,25 +4390,25 @@ sens de l’art. 11 de la loi. Le financement des prestations qui correspondent 
 de l’assurance obligatoire des soins est régi par les principes de l’assurance-maladie
 sociale. Les rapports d’assurance sont soumis à la loi fédérale du 2 avril 1908 sur le
 contrat d’assurance239.240
+4 Lorsqu’un traitement commencé avant le 1er janvier 1997 se poursuit après cette
 
-238
+date, la caisse-maladie doit maintenir le rapport d’assurance selon l’ancien droit jusqu’à la fin du traitement.241
+
 239
 240
 
-68
-
-RS 172.041.0
 RS 221.229.1
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
+241 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+
+64
 
 832.102
 
 Ordonnance
 
-4 Lorsqu’un traitement commencé avant le 1er janvier 1997 se poursuit après cette
-
-date, la caisse-maladie doit maintenir le rapport d’assurance selon l’ancien droit jusqu’à la fin du traitement.241
 Art. 133242
 Art. 134
 
@@ -4392,7 +4436,8 @@ Art. 136
 Tarifs de primes
 
 Les assureurs qui ont soumis pour approbation à l’OFSP leurs tarifs de primes de
-l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières pour 1996 peuvent les appliquer même lorsque la décision d’approbation est encore en suspens.
+l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières pour 1996 peuvent les appliquer même lorsque la décision d’approbation est
+encore en suspens.
 
 Titre 2
 
@@ -4401,15 +4446,14 @@ Entrée en vigueur
 Art. 137
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-241
+242
+243
 
-Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-242 Abrogé par le ch. I de l’O du 25 juin 1997 (RO 1997 1639).
-243 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+Abrogé par le ch. I de l’O du 25 juin 1997 (RO 1997 1639).
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
 
-69
+65
 
 832.102
 
@@ -4448,20 +4492,22 @@ qu’en l’an 2000, cette augmentation équivaut alors à une augmentation de p
 sens de l’art. 7, al. 2, de la loi, même lorsque l’assureur n’augmente pas les primes
 de l’assurance ordinaire au lieu de résidence des personnes concernées.
 
+Disposition finale de la modification du 2 octobre 2000246
+L’OFSP peut, durant cinq ans au plus, renoncer à adapter les prix de certains groupes de médicaments à la structure des prix prévue à l’art. 67 ou prévoir une adaptation échelonnée.
+
 244
 245
+246
 
-70
+66
 
 RO 1997 2272
 RO 2000 889
+RO 2000 2835
 
 Ordonnance
 
 832.102
-
-Disposition finale de la modification du 2 octobre 2000246
-L’OFSP peut, durant cinq ans au plus, renoncer à adapter les prix de certains groupes de médicaments à la structure des prix prévue à l’art. 67 ou prévoir une adaptation échelonnée.
 
 Dispositions finales de la modification du 22 mai 2002247
 1 Les assureurs qui, lors de l’entrée en vigueur de l’Accord sur la libre circulation
@@ -4478,36 +4524,21 @@ l’Accord sur la libre circulation des personnes ou de l’Accord AELE. L’exe
 prend effet dès l’entrée en vigueur desdits accords.
 3 En collaboration avec l’OFSP, avec les offices préposés au paiement des rentes et
 
-avec les représentations suisses à l’étranger compétentes, l’institution commune informe de l’obligation de s’assurer, dans les trois mois qui suivent l’entrée en vigueur
-de l’Accord sur la libre circulation des personnes, les rentiers qui résident dans un
-Etat membre de la Communauté européenne. De la même façon, elle informe jusqu’au plus tard trois mois après l’entrée en vigueur de l’Accord AELE les rentiers
-qui résident en Islande ou en Norvège. Ces informations valent d’office pour les
-membres de la famille résidant dans un Etat membre de la Communauté européenne,
-en Islande ou en Norvège. Les frais de l’institution commune et des offices préposés
-au paiement des rentes sont pris en charge par la Confédération.
+avec les représentations suisses à l’étranger compétentes, l’institution commune
+informe de l’obligation de s’assurer, dans les trois mois qui suivent l’entrée en
+vigueur de l’Accord sur la libre circulation des personnes, les rentiers qui résident
+dans un Etat membre de la Communauté européenne. De la même façon, elle
+informe jusqu’au plus tard trois mois après l’entrée en vigueur de l’Accord AELE
+les rentiers qui résident en Islande ou en Norvège. Ces informations valent d’office
+pour les membres de la famille résidant dans un Etat membre de la Communauté
+européenne, en Islande ou en Norvège. Les frais de l’institution commune et des
+offices préposés au paiement des rentes sont pris en charge par la Confédération.
 4 En collaboration avec l’OFSP et les employeurs compétents, les cantons informent
 
 sur l’obligation de s’assurer, d’ici trois mois au plus tard après l’entrée en vigueur de
 l’accord sur la libre circulation des personnes, les frontaliers qui résident dans un
 Etat membre de la Communauté européenne. Ces informations valent d’office pour
 les membres de la famille résidant dans un Etat membre de la Communauté européenne.
-
-246
-247
-248
-249
-
-RO 2000 2835
-RO 2002 1633
-RS 0.142.112.681
-RS 0.632.31
-
-71
-
-832.102
-
-Assurance-maladie
-
 5 Les assureurs qui ont soumis à l’approbation de l’OFSP leurs tarifs de primes de
 
 l’assurance obligatoire des soins et de l’assurance d’indemnités journalières valables
@@ -4516,6 +4547,20 @@ en Islande ou en Norvège, peuvent les appliquer jusqu’à la fin de la premiè
 civile qui suit l’entrée en vigueur de l’Accord sur la libre circulation des personnes
 ou de l’Accord AELE, même lorsque la décision de l’OFSP est encore en suspens.
 L’OFSP informe les assureurs des modalités à suivre.
+
+247
+248
+249
+
+RO 2002 1633
+RS 0.142.112.681
+RS 0.632.31
+
+67
+
+832.102
+
+Assurance-maladie
 
 Dispositions finales de la modification du 6 juin 2003250
 1 Les assureurs comptant moins de 50 000 assurés qui n’ont pas encore conclu de
@@ -4530,11 +4575,26 @@ tion des nouvelles primes pour l’année 2004 selon l’art. 7, al. 2, de la lo
 nouveaux taux maximaux applicables aux réductions des primes des assurances avec
 franchises à option ainsi que sur les modalités d’un changement de franchise.
 
-250
+Dispositions finales de la modification du 26 mai 2004251
+1 Les assureurs doivent informer par écrit chaque assuré, le 31 octobre 2004 au plus
 
-72
+tard, des nouvelles franchises à option qu’ils offrent et des réductions de primes
+accordées pour chacune d’elles.
+2 Pour les assurés qui ont choisi une franchise à option, la franchise à option offerte
+
+par l’assureur qui lui correspond ou celle dont le montant est le plus proche
+s’applique à partir du 1er janvier 2005. Si l’ancienne franchise se situe à égale distance des franchises supérieure et inférieure les plus proches, la franchise supérieure
+s’applique. Les assurés ayant une franchise à option peuvent cependant choisir une
+autre franchise ou s’affilier à l’assurance ordinaire, moyennant un préavis écrit
+donné à l’assureur le 30 novembre 2004 au plus tard.
+
+250
+251
+
+68
 
 RO 2003 3249
+RO 2004 3437
 
 Ordonnance
 
@@ -4544,80 +4604,86 @@ Annexe
 Abrogation et modification d’ordonnances fédérales
 1. Sont abrogées:
 
-251
 252
 253
 254
 255
 256
 257
+258
+259
+260
 
 a.
 
-l’ordonnance I du 22 décembre 1964251 sur l’assurance-maladie concernant
-la comptabilité et le contrôle des caisses-maladie et des fédérations de réassurance reconnues par la Confédération, ainsi que le calcul des subsides fédéraux;
+l’ordonnance I du 22 décembre 1964252 sur l’assurance-maladie concernant
+la comptabilité et le contrôle des caisses-maladie et des fédérations de réassurance reconnues par la Confédération, ainsi que le calcul des subsides
+fédéraux;
 
 b.
 
-l’ordonnance II du 22 décembre 1964252 sur l’assurance-maladie concernant
+l’ordonnance II du 22 décembre 1964253 sur l’assurance-maladie concernant
 l’assurance collective pratiquée par les caisses-maladie reconnues par la
 Confédération;
 
 c.
 
-l’ordonnance III du 15 janvier 1965253 sur l’assurance-maladie concernant
+l’ordonnance III du 15 janvier 1965254 sur l’assurance-maladie concernant
 les prestations des caisses-maladie et fédérations de réassurance reconnues
 par la Confédération;
 
 d.
 
-l’ordonnance IV du 15 janvier 1965254 sur l’assurance-maladie concernant la
+l’ordonnance IV du 15 janvier 1965255 sur l’assurance-maladie concernant la
 reconnaissance pour l’assurance-maladie des certificats cantonaux de capacité délivrés aux chiropraticiens;
 
 e.
 
-l’ordonnance V du 2 février 1965255 sur l’assurance-maladie concernant la
+l’ordonnance V du 2 février 1965256 sur l’assurance-maladie concernant la
 reconnaissance des caisses-maladie et des fédérations de réassurance, ainsi
 que leur sécurité financière;
 
 f.
 
-l’ordonnance VI du 11 mars 1966256 sur l’assurance-maladie concernant
+l’ordonnance VI du 11 mars 1966257 sur l’assurance-maladie concernant
 l’autorisation donnée au personnel paramédical de pratiquer à la charge de
 l’assurance-maladie;
 
 g.
 
-l’ordonnance VII du 29 mars 1966257 sur l’assurance-maladie concernant
+l’ordonnance VII du 29 mars 1966258 sur l’assurance-maladie concernant
 l’autorisation donnée aux laboratoires d’exercer leur activité à la charge de
 l’assurance-maladie;
+
+h.
+
+l’ordonnance VIII du 30 octobre 1968259 sur l’assurance-maladie concernant
+le choix des médicaments et des analyses;
+
+i.
+
+l’ordonnance du 22 novembre 1989260 sur la pratique d’autres branches
+d’assurance par les caisses-maladie reconnues.
 
 [RO 1964 1296, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
 [RO 1965 32, 1984 1481, 1990 1674, 1991 606 2546]
 [RO 1965 45, 1968 43 ch. V 1107, 1969 1147 ch. II, 1974 978 ch. II, 1983 38 art. 142,
 1984 1485, 1986 85]
 [RO 1965 59]
-[RO 1965 94, 1969 81 ch. II let. b ch. 3 1237, 1970 1648, 1984 1479, 1986 80 1706, 1990
-21 2039, 1991 370 annexe ch. 18]
+[RO 1965 94, 1969 81 ch. II let. b ch. 3 1237, 1970 1648, 1984 1479, 1986 80 1706,
+1990 21 2039, 1991 370 annexe ch. 18]
 [RO 1966 519, 1971 1186]
 [RO 1966 590]
+[RO 1968 1366, 1982 2178, 1984 1486, 1986 89, 1988 1563]
+[RO 1989 2430]
 
-73
+69
 
 832.102
 
 Assurance-maladie
 
-h.
-
-l’ordonnance VIII du 30 octobre 1968258 sur l’assurance-maladie concernant
-le choix des médicaments et des analyses;
-
-i.
-
-l’ordonnance du 22 novembre 1989259 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
-
-2. Le règlement du 17 janvier 1961260 sur l’assurance-invalidité
+2. Le règlement du 17 janvier 1961 sur l’assurance-invalidité261
 est modifié comme il suit:
 Art. 76, al. 1, let. h
 ...
@@ -4628,35 +4694,34 @@ Art. 88quater
 Art. 88quinquies
 ...
 
-3. L’ordonnance du 15 janvier 1971261 sur les prestations
-complémentaires à l’assurance-vieillesse, survivants et invalidité
+3. L’ordonnance du 15 janvier 1971 sur les prestations
+complémentaires à l’assurance-vieillesse, survivants et invalidité262
 est modifiée comme il suit:
 Art. 19
 ...
 
-258
-259
-260
-
-[RO 1968 1366, 1982 2178, 1984 1486, 1986 89, 1988 1563]
-[RO 1989 2430]
-RS 831.201. Les modifications mentionnées ci-dessous sont insérées dans ledit
-règlement.
-261 RS 831.301. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-74
-
-Ordonnance
-
-832.102
-
-4. L’ordonnance du 20 décembre 1982262 sur l’assurance-accidents
+4. L’ordonnance du 20 décembre 1982 sur l’assurance-accidents263
 est modifiée comme il suit:
 Art. 18, al. 1
 ...
 Art. 69
 ...
+
+261
+
+RS 831.201. Les modifications mentionnées ci-dessous sont insérées dans ledit
+règlement.
+262 RS 831.301. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
+263 RS 832.202. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+70
+
+Ordonnance
+
+832.102
+
 Art. 71, al. 2
 ...
 Art. 90, al. 2, let. c
@@ -4668,90 +4733,87 @@ Art. 129
 Art. 142
 Abrogé
 
-5. L’ordonnance du 10 novembre 1993263 sur l’assurance militaire
+5. L’ordonnance du 10 novembre 1993 sur l’assurance militaire264
 est modifiée comme il suit:
 Art. 12
 ...
+Art. 14, al. 2
+...
 
-262
+6. L’ordonnance du 8 septembre 1993 sur l’assurance dommages265
+est modifiée comme il suit:
+Art. 26, al. 2, let. a
+...
 
-RS 832.202. Les modifications mentionnées ci-dessous sont insérées dans ladite
+264
+
+RS 833.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-263 RS 833.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+265 RS 961.711. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-75
+71
 
 832.102
 
 Assurance-maladie
 
-Art. 14, 2e al.
-...
-
-6. L’ordonnance du 8 septembre 1993264 sur l’assurance dommages
-est modifiée comme il suit:
-Art. 26, al. 2, let. a
-...
-
-7. L’ordonnance du 11 septembre 1931265 sur la surveillance
+7. L’ordonnance du 11 septembre 1931 sur la surveillance266
 est modifiée comme il suit:
 Art. 53, al 3
 ...
 Art. 54, al. 2
 ...
 
-8. Le règlement des fonctionnaires (1) du 10 novembre 1959266
+8. Le règlement des fonctionnaires (1) du 10 novembre 1959267
 est modifié comme il suit:
 Art. 63
 Abrogé
 
-264
+9. Le règlement des fonctionnaires 2 du 15 mars 1993268
+est modifié comme il suit:
+Art. 78
+Abrogé
 
-RS 961.711. Les modifications mentionnées ci-dessous sont insérées dans ladite
+266
+
+RS 961.05. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-265 RS 961.05. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-266 [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320, 1974
-1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285, 1986 193
-2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
-1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364,
+267 [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320,
+1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285,
+1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
+1380 1642, 1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364,
 1995 3 3867 annexe ch. 8 5067, 1997 230 299, 1998 726, 2000 419 annexe ch. 1 2953.
 RO 2001 2197 annexe ch. I 2]
+268 [RO 1993 1098, 1994 273, 1995 5 3867 annexe ch. 9 5079, 1997 232 301, 1998 728,
+1999 2, 2000 947 2954, 2001 917 art. 3 al. 2. RO 2001 3292 art. 3]
 
-76
+72
 
 Ordonnance
 
 832.102
 
-9. Le règlement des fonctionnaires 2 du 15 mars 1993267
-est modifié comme il suit:
-Art. 78
-Abrogé
-
-10. Le règlement des employés du 10 novembre 1959268
+10. Le règlement des employés du 10 novembre 1959269
 est modifié comme il suit:
 Titre précédant l’art. 72
 ...
 Art. 72, al. 6
 Abrogé
 
-267
+269
 
-[RO 1993 1098, 1994 273, 1995 5 3867 annexe ch. 9 5079, 1997 232 301, 1998 728,
-1999 2, 2000 947 2954, 2001 917 art. 3 al. 2. RO 2001 3292 art. 3]
-268 [RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
-1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743,
-1986 197 2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148
-1397 1642, 1992 6, 1993 820 annexe ch. 2 1565 art. 13 al. 3 2819 2936,
-1994 6 279 366, 1995 9 3867 annexe ch. 10 5099, 1997 237 305 804, 1998 732,
-2000 457 annexe 2958. RO 2001 2197 annexe ch. I 4]
+[RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157, 1974 7,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
+1992 6, 1993 820 annexe ch. 2 1565 art. 13 al. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 annexe ch. 10 5099, 1997 237 305 804, 1998 732, 2000 457 annexe 2958.
+RO 2001 2197 annexe ch. I 4]
 
-77
+73
 
 832.102
 
-78
+74
 
 Assurance-maladie
