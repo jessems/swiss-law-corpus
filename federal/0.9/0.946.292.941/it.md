@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Repubblica di Cuba
 Concluso il 30 marzo 1954
 Data dell’entrata in vigore: 14 aprile 1954
 
-(Stato 1° ottobre 2002)
+(Stato 12 agosto 2003)
 
 Il Governo della Confederazione Svizzera
 e il Governo della Repubblica di Cuba,
@@ -76,10 +76,14 @@ alle preferenze doganali, ai favori, ai privilegi particolari, ecc. che la Repub
 campi disciplinati dal presente Accordo.
 
 Art. IV
-Le disposizioni del presente Accordo saranno applicabili al Principato del Liechtenstein fino a tanto che questo sarà legato alla Svizzera da un trattato d’unione doganale2.
+Le disposizioni del presente Accordo saranno applicabili al Principato del Liechtenstein fino a tanto che questo sarà legato alla Svizzera da un trattato d’unione
+doganale2.
 Art. V
-Per quanto concerne le tasse o i diritti, i regolamenti e le modalità applicabili al transito, ciascuna delle Alte Parti Contraenti concederà nel traffico delle merci in transito provenienti dell’altra Alta Parte Contraente o destinate a essa un trattamento
-non meno favorevole di quello che è concesso nel traffico di merci in transito provenienti da un terzo Stato o destinate a esso.
+Per quanto concerne le tasse o i diritti, i regolamenti e le modalità applicabili al
+transito, ciascuna delle Alte Parti Contraenti concederà nel traffico delle merci in
+transito provenienti dell’altra Alta Parte Contraente o destinate a essa un trattamento
+non meno favorevole di quello che è concesso nel traffico di merci in transito
+provenienti da un terzo Stato o destinate a esso.
 Art. VI
 Per quanto la legislazione fiscale in vigore alla data della firma del presente Accordo
 non vi se opponga, ciascuna Alta Parte Contraente si impegna a non riscuotere per i
@@ -125,8 +129,8 @@ Miguel Angel Campa
 
 3
 
-La validità è stata prorogata fino al 31 dic. 2002 dallo Scambio di lettere
-del 19/24 dic. 2001 (RU 2002 3088).
+La validità è stata prorogata fino al 31 dic. 2003 dallo scambio di lettere
+del 30 dic. 2002 (RU 2003 2569).
 
 3
 
