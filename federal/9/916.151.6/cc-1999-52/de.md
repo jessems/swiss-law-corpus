@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20021001-de-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20030601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 12. November 2002)
+vom 7. Dezember 1998 (Stand am 3. Juni 2003)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -77,10 +77,6 @@ Sortenkatalog für Getreide
 A-Liste:
 Sorten, wovon das Saatgut in der Schweiz produziert,
 anerkannt und in Verkehr gebracht werden kann
-a
-
-gestrichen; handelbar bis 30. Juni 2003
-
 Sortenbezeichnung
 
 Registrierung
@@ -91,28 +87,19 @@ Verantwortliche für die Erhaltungszüchtung
 
 1. Hafer/Avena sativa L.
 Winterhafer:
-Belwi a
-Kynon
-Lustre a
+Kynon1
 Mirabel
 
-1990
 1993
-1990
 1993
 
-Weisshafer
 Nackthafer
-Gelbhafer
 Weisshafer
 
-Lochow-Petkus GmbH, Bergen, D
-PBI, Trumpington, Cambridge, UK
-PBI, Trumpington, Cambridge, UK
-SERASEM, Perenchies, F
+PBI, Trumpington, Cambridge, GB
+SERASEM, Perenchies, FR
 
 Sommerhafer:
-Adamo a
 Adler
 Belinda
 Chantilly
@@ -120,9 +107,8 @@ Ebène
 Expander
 Flämingsstern
 Flämingstell
-Iltis
+Iltis1
 
-1988
 2001
 2001
 2001
@@ -135,7 +121,6 @@ Iltis
 Weisshafer
 Weisshafer
 Weisshafer
-Weisshafer
 Schwarzhafer
 Gelbhafer
 Gelbhafer
@@ -143,58 +128,96 @@ Gelbhafer
 Gelbhafer
 
 Kanton
+President
 Sallust
-Tomba
 
 2001
+2003
 1997
-1992
 
 Gelbhafer
+Weisshafer
 Nackthafer
+
+Tomba
+
+1992
+
 Weisshafer
 
-Semundo B.V., Ulrum, NL
-Saatzucht Firlbeck, Atting, D
-Svalöf Weibull, Svalöf, S
-SERASEM, Perenchies, F
-SERASEM, Perenchies, F
-Landw. Fachschule Edelhof, Zwettl, A
-Lochow-Petkus GmbH, Bergen, D
-Lochow-Petkus GmbH, Bergen, D
-Saatzucht Engelen-Büchling OHG, Oberschneiding-Büchling, D
-Nordsaat, Rügen, D
-Deutsche Saatzucht AG, Quedlinburg, D
-Saatzucht Engelen-Büchling OHG, Oberschneiding-Büchling, D
+Saatzucht Firlbeck, Atting, DE
+Svalöf Weibull, Svalöv, SE
+SERASEM, La Chapelle d’Armentières, FR
+SERASEM, Perenchies, FR
+Landw. Fachschule Edelhof, Zwettl, AT
+Lochow-Petkus GmbH, Bergen, DE
+Lochow-Petkus GmbH, Bergen, DE
+Saatzucht Engelen-Büchling OHG, Oberschneiding-Büchling, DE
+Nordsaat, Rügen, DE
+Saatbau Linz, Linz, AT
+Groetzner Pflanzenzucht GmbH, Hamburg,
+DE
+Saatzucht Engelen-Büchling OHG, Oberschneiding-Büchling, DE
 
 2. Gerste/Hordeum vulgare L.
 Wintergerste:
 Antonia
-Astrid
+Astrid1
 Baretta
-Blanche
-5
-
-2
+Blanche1
+Djebel
+Estérel
+Gunda1
 
 1999
 1995
 1995
 1995
+1998
+1997
+1997
 
 zweizeilig
 zweizeilig
 zweizeilig
 zweizeilig
+mehrzeilig
+mehrzeilig
+zweizeilig
 
-SECOBRA Recherches, Maule, F
-Bay. Pflanzenzuchtges., München, D
-Streng´s Erben, Uffenheim, D
-PBI, Trumpington, Cambridge, UK
+Hiberna
+Jasmin
+Landi
+Lomerit
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juli 2001 (AS 2001 1723). Bereinigt
-durch Ziff. I der V des BLW vom 1. Feb. 2002 (AS 2002 265) und vom 27. Sept. 2002
-(AS 2002 3489).
+1995
+1996
+1997
+2002
+
+Nacktgerste
+zweizeilig
+mehrzeilig
+mehrzeilig
+
+5
+
+2
+
+SECOBRA Recherches, Maule, FR
+Bay. Pflanzenzuchtges., München, DE
+Streng´s Erben, Uffenheim, DE
+PBI, Trumpington, Cambridge, GB
+SERASEM, Perenchies, FR
+SECOBRA Recherches, Maule, FR
+Landw. Lehranstalt Triesdorf, Weidenbach,
+DE
+Bay. Pflanzenzuchtges., München, DE
+Saatzucht Hans Hege, Waldenburg, DE
+Karl Schmidt, Landau, DE
+Lochow-Petkus GmbH, Bergen, DE
+
+Fassung gemäss Ziff. I der V des BLW vom 15. Mai 2003 (AS 2003 1404).
 
 916.151.6
 
@@ -208,25 +231,13 @@ Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-Djebel
-Estérel
-Gunda
-Hiberna
-Jasmin
-Landi
-Lomerit
+Ludmilla
 Lyric
 Majestic
-Manitou
+Manitou1
 Plaisant
 
-1998
-1997
-1997
-1995
-1996
-1997
-2002
+2003
 1997
 1997
 1993
@@ -234,18 +245,12 @@ Plaisant
 
 mehrzeilig
 mehrzeilig
-zweizeilig
-Nacktgerste
-zweizeilig
-mehrzeilig
-mehrzeilig
-mehrzeilig
 mehrzeilig
 mehrzeilig
 mehrzeilig
 
-Trasco
-Ulla
+Trasco1
+Ulla1
 
 1995
 1996
@@ -253,25 +258,19 @@ Ulla
 zweizeilig
 mehrzeilig
 
-SERASEM, Perenchies, F
-SECOBRA Recherches, Maule, F
-Landw. Lehranstalt Triesdorf, Weidenbach, D
-Bay. Pflanzenzuchtges., München, D
-Hege, Waldenburg, D
-K. Schmidt, Landau, D
-Lochow-Petkus GmbH, Bergen, D
-Desprez Florimond, Templeuve, F
-Unisigma, Froissy, F
-SECOBRA Recherches, Maule, F
+Saatzucht Firlbeck, Atting, DE
+Desprez Florimond, Templeuve, FR
+Unisigma, Froissy, FR
+SECOBRA Recherches, Maule, FR
 Groupement Agricole Essonnois,
-Maisse, F
+Maisse, FR
 Zelder, Gennep, NL
-Matton N.V., Avelgem, B
+Matton Clovis N.V., Avelgem, BE
 
 Sommergerste:
 Bacon
 Célinka
-Elisa
+Elisa1
 Estana
 Eunova
 Justina
@@ -279,8 +278,8 @@ Meltan
 Michka
 Ohara
 Peggy
-Secura
-Silvretta
+Secura1
+Silvretta1
 Taiga
 
 1996
@@ -311,19 +310,19 @@ zweizeilig
 zweizeilig
 Nacktgerste
 
-Svalöf Weibull, Svalöf, S
-Desprez Florimond, Templeuve, F
-Landw. Fachschule Edelhof, Zwettl, A
-Saatzucht Edelhof, Zwettel, A
-Probstdorfer Saatzucht, Enzersdorf, A
-Nordsaat, Böhnshausen, D
-Svalöf Weibull, Svalöf, S
-Desprez Florimond, Templeuve, F
-Probstdorfer Saatzucht, Enzersdorf, A
-Streng’s Erben, Uffenheim, D
-Probstdorfer Saatzucht, Enzersdorf, A
-Saatzucht H. Schweiger, Moosburg, D
-Bay. Pflanzenzuchtges., München, D
+Svalöf Weibull, Svalöv, SE
+Desprez Florimond, Templeuve, FR
+Landw. Fachschule Edelhof, Zwettl, AT
+Landw. Fachschule Edelhof, Zwettel, AT
+Probstdorfer Saatzucht, Probstdorf, AT
+Nordsaat, Böhnshausen, DE
+Svalöf Weibull, Svalöv, SE
+Desprez Florimond, Templeuve, FR
+Probstdorfer Saatzucht, Probstdorf, AT
+Streng’s Erben, Uffenheim, DE
+Probstdorfer Saatzucht, Probstdorf, AT
+Saatzucht H. Schweiger, Moosburg, DE
+Bay. Pflanzenzuchtges., München, DE
 
 Sortenbezeichnung
 
@@ -337,20 +336,18 @@ Verantwortliche für die Erhaltungszüchtung
 4. Roggen/Secale cereale L.
 Winterroggen:
 Born
-Danko
-Eho a
-Elect
-Esprit
+Danko1
+Elect1
+Esprit1
 Matador
 Oktavian
 Picasso
 Plato
-Rothenbrunner
+Rothenbrunner1
 Walet
 
 2000
 1983
-1988
 1996
 1996
 2002
@@ -360,17 +357,22 @@ Walet
 1948
 2002
 
-IG, Saatzucht, München, D
-Instytut Uprawy, Pulawy, PL
-Landw. Fachschule Edelhof, Zwettl, A
-Landw. Fachschule Edelhof, Zwettl, A
-Lochow-Petkus GmbH, Bergen, D
-Petersen, Saatzucht, Lundsgaard, D
-Petersen, Saatzucht, Lundsgaard, D
-Lochow-Petkus GmbH, Bergen, D
-Hydro Saatzucht, Kleptow, D
+IG, Saatzucht, München, DE
+Danko, Racot, PL
+Landw. Fachschule Edelhof, Zwettl, AT
+Lochow-Petkus GmbH, Bergen, DE
+Petersen, Saatzucht, Lundsgaard, DE
+Petersen, Saatzucht, Lundsgaard, DE
+Lochow-Petkus GmbH, Bergen, DE
+Hybro Saatzucht, Bad-Schönborn, DE
 Betrieb Realta, Rothenbrunnen, CH
 Danko, Racot, PL
+
+5. Sorghum/Sorghum bicolor (L.) Moench
+–
+
+6. Sudangras/Sorghum sudanense (Piper) Stapf
+–
 
 3
 
@@ -384,17 +386,11 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
-5. Sorghum/Sorghum bicolor (L.) Moench
-–
-
-6. Sudangras/Sorghum sudanense (Piper) Stapf
-–
-
 7. Weichweizen (Weizen)/Triticum aestivum L.
 Winterweizen:
 Arbola
 Arina
-Asiago a
+Arolla
 Asketis
 Boval
 Camino
@@ -402,25 +398,26 @@ Drifter
 Eiger
 Galaxie
 Génial
-Greif a
 Habicht
 Levis
 Lona
 Orsino
 Pegassos
 Runal
+Säntis
+Segor
 Semper
 Tamaro
 Taneda
 Terza
 Tirone
 Titlis
-Zénith
-Zlatna Dolina a
+Zénith1
+Zinal
 
 1994
 1981
-1985
+2003
 2001
 1990
 1993
@@ -428,13 +425,14 @@ Zlatna Dolina a
 1980
 1991
 1995
-1994
 1998
 1997
 1994
 1997
 1998
 1995
+2003
+2003
 2001
 1992
 1997
@@ -442,26 +440,28 @@ Zlatna Dolina a
 2002
 1996
 1969
-1978
+2003
 
 DSP, Delley, CH
 DSP, Delley, CH
-Società Italiana Sementi spa, Bologna, I
-Saatzucht Strube AG, Schöningen, D
+DSP, Delley, CH
+Saatzucht Strube AG, Schöningen, DE
 DSP, Delley, CH
 DSP, Delley, CH
-Nickerson GmbH, Edemissen, D
+Nickerson GmbH, Lehrte-Arpke, DE
 DSP, Delley, CH
-Coop de Pau, Pau, F
-Benoist, Orgerus, F
-Lochow-Petkus GmbH, Bergen, D
-Lochow-Petkus GmbH, Nordheim, D
-DSP, Delley, CH
+Coop de Pau, Lescar, FR
+ETS Benoist Claude, Orgerus, FR
+Lochow-Petkus GmbH, Northeim, DE
 DSP, Delley, CH
 DSP, Delley, CH
-Saatzucht Strube AG, Schöningen, D
+DSP, Delley, CH
+Saatzucht Strube AG, Schöningen, DE
+DSP, Delley, CH
+DSP, Delley, CH
 DSP, Delley, CH
 Cebeco Zaden BV, Lelystad, NL
+DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
@@ -472,25 +472,25 @@ DSP, Delley, CH
 Sommerweizen:
 Albis
 Balmi
-Nadro
 Fiorina
 Frisal
 Golin
 Greina
 Lona
 Molera
+Nadro
 Pizol
 Toronit
 
 1983
 1994
-2002
 2001
 1987
 1994
 1994
 1991
 1997
+2002
 1997
 1996
 
@@ -512,6 +512,9 @@ Balmegg
 Hubel
 Lueg
 Oberkulmer Rotkorn
+Ostar
+Ostro
+Sertel
 
 4
 
@@ -520,8 +523,14 @@ Oberkulmer Rotkorn
 1992
 1990
 1948
+1995
+1978
+1995
 
 P. Kunz. Hombrechtikon, CH
+DSP, Delley, CH
+DSP, Delley, CH
+DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
@@ -537,25 +546,14 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
-Ostar
-Ostro
-Sertel
-
-1995
-1978
-1995
-
-DSP, Delley, CH
-DSP, Delley, CH
-DSP, Delley, CH
-
 9. Triticale/X Triticosecale Wittm.
 Wintertriticale:
+Bedretto
+Blenio
 Brio
 Delrac
 Hybridel
 Lamberto
-Lasko a
 Méridal
 Prader
 Sirius
@@ -564,11 +562,12 @@ Trado
 Tridel
 Trimaran
 
+2003
+2003
 1991
 1998
 1998
 2002
-1983
 1992
 1997
 1995
@@ -580,25 +579,26 @@ Trimaran
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
+DSP, Delley, CH
+DSP, Delley, CH
 Danko, Racot, PL
-Poznanska Hodowla Roslin PP, Poznan, PL
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
-Desprez Florimond, Templeuve, F
+Desprez Florimond, Templeuve, FR
+
+Sommertriticale:
+Sandro
+Trado
 
 1992
 1998
 
 DSP, Delley, CH
 DSP, Delley, CH
-
-Sommertriticale:
-Sandro
-Trado
 
 Sortenbezeichnung
 
@@ -612,84 +612,8 @@ region**
 Verantwortliche
 für die Erhaltungszüchtung
 
-S.M.
-S.M.
-K.M.
-K.M.
-S.M.
-S.M.
-S.M.
-K.M.
-S.M.
-K.M.
-S.M.
-
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-
-früh
-mittelfrüh
-mittelspät
-mittelfrüh
-mittelfrüh
-früh
-mittelfrüh
-mittelfrüh
-früh
-mittelspät
-mittelfrüh
-mittelspät
-mittelfrüh
-spät
-mittelfrüh
-mittelspät
-früh
-spät
-mittelspät
-spät
-mittelfrüh
-mittelspät
-
-Novartis Seeds,Lombez, F
-SICA L.G. Services, Riom, F
-Limagrain Genetics, Riom, F
-Limagrain Genetics, Riom, F
-KWS, Einbeck, D
-CIBA-GEIGY AG, Basel, CH
-SICA L.G. Services, Riom, F
-Rustica Semences,
-Blagnac, F
-Pioneer Overseas, USA
-Semences Nickerson SA,
-Paris, F
-Semences Nickerson SA,
-Paris, F
-Pioneer Overseas, USA
-Pioneer Hi-Bred,
-Freiburg-Munzingen, D
-RAGT, Rodez, F
-Pioneer Génétique,
-Oucques, F
-Pioneer Overseas, USA
-KWS, Einbeck, D
-Pioneer Overseas, USA
-D.J. Van der Have BV,
-Kapelle, NL
-
-10. Mais/Zea mays L.
 Abondance
 2000
-Accent1
-1997
 Accu Anjou 246 1999
 Alibi Anjou 230 1999
 Ambros
@@ -698,24 +622,41 @@ Antares
 1996
 Attribut
 1998
-Aviso1
-1988
-Baccara a
 Baltimore
-
-2000
 1999
+
+S.M.
+K.M.
+K.M.
+S.M.
+S.M.
+S.M.
+S.M.
+
+N
+N
+N
+N
+N
+N
+N
+
+früh
+mittelspät
+mittelfrüh
+mittelfrüh
+früh
+mittelfrüh
+mittelfrüh
 
 Banguy
 
 1996
 
-Belonia
 Benicia
 Birko
 Cecilia
 
-2000
 1999
 2001
 2001
@@ -725,35 +666,104 @@ K.M.
 N
 S.M.
 N
-K.M.
-N
 K.M./S.M. S
 K.M.
 N
-KM
+K.M.
 N
 K.M.
 S
+
+mittelspät
+mittelfrüh
+mittelfrüh
+mittelspät
+früh
+spät
 
 Centéna
-Chambord
-Clarisia a
-Darius
 
 2001
+
+K.M.
+
+N
+
+mittelspät
+
+Chambord
+Darius
+
 2000
+2000
+
+K.M.
+K.M.
+
+N
+N
+
+spät
+mittelspät
+
+Delprim
+Diplomat
+DK 183
+
 1996
-2000
+2002
+1993
+
+Elita
+
+1999
 
 K.M.
-K.M.
-K.M.
+S.M.
+S.M.
+S.M.
 K.M.
 
 N
 N
-S
 N
+N
+N
+
+mittelfrüh
+früh
+früh
+früh
+mittelfrüh
+
+Novartis Seeds, Lombez, F
+Limagrain Genetics, Riom, FR
+Limagrain Genetics, Riom, FR
+KWS, Einbeck, DE
+CIBA-GEIGY AG, Basel, CH
+SICA L.G. Services, Riom, FR
+Semences Nickerson SA,
+Longué, FR
+Semences Nickerson SA,
+Longué, FR
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
+RAGT, Rodez, FR
+Pioneer Génétique,
+Oucques, FR
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
+KWS, Einbeck, DE
+D.J. Van der Have BV,
+Kapelle, NL
+DSP, Delley, CH
+KWS, Einbeck, DE
+RAGT, Rodez, FR
+
+10. Mais/Zea mays L.
+
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
 
 5
 
@@ -773,91 +783,27 @@ region**
 Verantwortliche
 für die Erhaltungszüchtung
 
-Dea1
-
-1983
-
-K.M.
-
-N
-
-mittelspät
-
-Delprim
-Diplomat
-DK 183
-DK 250 a
-DK 300
-DSP 18255
-Elita
-
-1996
-2002
-1993
-1988
-1993
-2001
-1999
-
-K.M.
-S.M.
-S.M.
-K.M.
-K.M.
-K.M.
-K.M.
-
-N
-N
-N
-N
-N
-N
-N
-
-mittelfrüh
-früh
-früh
-mittelspät
-spät
-mittelfrüh
-mittelfrüh
-
 Etendard
-Euris a
+
+K.M.
+S.M.
+K.M.
+
+N
+N
+N
+
+mittelspät
+mittelfrüh
+mittelspät
+
+KWS, Einbeck, DE
+
 Eurostar
 
 1999
 2000
-1995
 2001
-
-K.M.
-S.M.
-S.M.
-K.M.
-
-N
-N
-N
-N
-
-mittelspät
-mittelfrüh
-mittelfrüh
-mittelspät
-
-Pioneer Génétique,
-Oucques, F
-DSP, Delley, CH
-KWS, Einbeck, D
-RAGT, Rodez, F
-RAGT, Rodez, F
-RAGT, Rodez, F
-DSP, Delley, CH
-Pioneer Hi-Bred,
-Freiburg-Munzingen, D
-KWS, Einbeck, D
 
 Facet
 
@@ -869,46 +815,32 @@ N
 
 früh
 
-Felicia a
 Fjord
-Flash
 Furio G-4207
-Galice
-Gamma
+Galice1
+Gamma1
 Gavott
 Goldenso
 Goldion
 Goldmeru
-Graf a
-Granat a
-
-1996
-2000
-1996
-1993
-1995
-1995
-1996
-2002
-2002
-1997
-1997
-1995
-1993
-
+Goldville
 Helix
 Justina
-Kallista a
 
+2000
+1993
+1995
+1995
+1996
+2002
+2002
+1997
+1997
+2003
 1997
 2001
-1997
 
 K.M.
-N
-K.M.
-N
-S.M.
 N
 K.M./S.M. S
 S.M.
@@ -931,15 +863,7 @@ K.M.
 N
 S.M.
 N
-K.M.
-N
-S.M.
-N
-K.M.
-N
 
-mittelspät
-mittelfrüh
 mittelfrüh
 mittelfrüh
 mittelspät
@@ -950,177 +874,40 @@ früh
 früh
 früh
 früh
-früh
-mittelfrüh
 mittelfrüh
 früh
-mittelfrüh
 
 Kuxxar
 LG 2185
 LG 2222
 LG 2227
 LG 2234
+LG 2236
+LG 2243
 
 2001
 1999
 1999
 1998
 2002
-
-K.M.
-S.M.
-K.M.
-K.M.
-S.M.
-
-N
-N
-N
-N
-N
-
-spät
-früh
-mittelfrüh
-mittelfrüh
-früh
-
-LG 2236
-
 2001
-
-S.M.
-
-N
-
-mittelfrüh
-
-LG 2240 a
-LG 2243
-
-1997
 1996
 
-LG 2253 a
 LG 2265
 LG 2275
 
-1991
 1998
 2000
 
-LG 2292
-Magellan a
 Magister
 Major
-Mona a
-
-1999
-1996
-1993
-1999
-1986
-
-K.M.
-N
-K.M.
-N
-S.M.
-N
-S.M.
-N
-S.M.
-N
-K.M.
-N
-S.M.
-N
-K.M.
-N
-K.M.
-N
-K.M./S.M. N
-S.M.
-N
-K.M.
-N
-
-mittelfrüh
-mittelspät
-mittelfrüh
-mittelfrüh
-mittelfrüh
-mittelspät
-mittelfrüh
-mittelspät
-mittelspät
-mittelspät
-mittelspät
-mittelspät
-
-6
-
-Coop de Pau, Pau, F
-Rustica Semences,
-Blagnac, F
-D.J. Van der Have BV,
-Kapelle, NL
-Pioneer Génétique,Oucques, F
-KWS, Einbeck, D
-SICA L.G. Services, Riom, F
-CIBA-GEIGY AG, Basel, CH
-KWS, Einbeck, D
-KWS, Einbeck, D
-KWS, Einbeck, D
-DSP, Delley, CH
-Zelder, Gennep, NL
-Zelder, Gennep, NL
-RAGT, Rodez, F
-KWS, Einbeck, D
-KWS, Einbeck, D
-Pioneer Overseas,USA
-Verneuil Recherche,
-Verneuil-l’Etang, F
-RAGT, Rodez, F
-SICA L.G. Services, Riom, F
-SICA L.G. Services, Riom, F
-SICA L.G. Services, Riom, F
-Limagrain Genetics, SA,
-Riom, F
-Limagrain Genetics, SA,
-Riom, F
-SICA L.G. Services, Riom, F
-SICA L.G. Services, Riom, F
-SICA L.G. Services, Riom, F
-SICA L.G. Services, Riom, F
-Limagrain Genetics, Riom, F
-SICA L.G. Services, Riom, F
-Hilleshög-NK, St-Sauveur, F
-Hilleshög-NK, St-Sauveur, F
-KWS, Einbeck, D
-Pioneer Génétique,
-Oucques, F
-
-916.151.6
-
-Sortenkatalog-Verordnung
-
-Sortenbezeichnung
-
-Aufnahme
-
-Anwendungstyp*
-
-Prüfungs- Frühreife
-region**
-
-Verantwortliche
-für die Erhaltungszüchtung
-
+Meribel
 Monopol
 Natalia
 
+1993
+1999
+2003
 1997
 1994
 
@@ -1129,15 +916,55 @@ Nescio
 2002
 
 K.M.
+N
+S.M.
+N
 K.M.
-S.M.
-S.M.
-
 N
+K.M.
+N
+S.M.
+N
+S.M.
+N
+K.M.
+N
+S.M.
+N
+S.M.
+N
+K.M.
+N
+S.M.
+N
+K.M./S.M. N
+S.M.
+N
+K.M.
+N
+K.M.
+N
+K.M.
 S
+S.M.
 S
+S.M.
 N
 
+spät
+früh
+mittelfrüh
+mittelfrüh
+früh
+mittelfrüh
+mittelspät
+mittelfrüh
+mittelfrüh
+mittelspät
+mittelfrüh
+mittelspät
+mittelspät
+früh
 mittelfrüh
 mittelspät
 mittelfrüh
@@ -1171,58 +998,150 @@ mittelspät
 Pankora
 Pernel
 PR35P12
-PR39G12
-Prinz
-Romario
-Sandrina
-Silor
-Silpro
-Speciosa a
-Symphony
 
 1995
 2002
 2002
+
+K.M.
+S.M.
+K.M.
+
+S
+N
+S
+
+mittelfrüh
+früh
+mittelspät
+
+PR39G12
+
 2002
+
+K.M.
+
+N
+
+mittelfrüh
+
+Prinz
+Romario
+Sandrina
+
 1998
 2001
 2002
-1998
-1998
-2000
-1997
 
-K.M.
-S
-S.M.
-N
-K.M.
-S
-K.M.
-N
 K.M.
 N
 K.M./S.M. N
 K.M.
 N
+
+mittelspät
+mittelspät
+mittelfrüh
+
+Silor
+Silpro
+Swissgold
+
+1998
+1998
+2001
+
 S.M.
-N
 S.M.
-N
-K.M./S.M. S
 K.M.
+
+mittelspät
+mittelfrüh
+mittelfrüh
+
+6
+
+N
+N
 N
 
-mittelfrüh
-früh
-mittelspät
-mittelfrüh
-mittespät
-mittelspät
-mittelfrüh
-mittespät
-mittelfrüh
-mittelspät
+Rustica Semences,
+Blagnac, FR
+D.J. Van der Have BV,
+Kapelle, NL
+KWS, Einbeck, DE
+CIBA-GEIGY AG, Basel, CH
+KWS, Einbeck, DE
+KWS, Einbeck, DE
+KWS, Einbeck, DE
+KWS, Einbeck, DE
+DSP, Delley, CH
+Zelder, Gennep, NL
+Zelder, Gennep, NL
+Zelder, Gennep, NL
+KWS, Einbeck, DE
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
+RAGT, Rodez, FR
+SICA L.G. Services, Riom, FR
+SICA L.G. Services, Riom, FR
+SICA L.G. Services, Riom, FR
+Limagrain Genetics, SA, Riom, FR
+Limagrain Genetics, SA, Riom, FR
+SICA L.G. Services, Riom, FR
+SICA L.G. Services, Riom, FR
+Limagrain Genetics, Riom, FR
+Hilleshög-NK, St-Sauveur, FR
+KWS, Einbeck, DE
+KWS, Einbeck, DE
+KWS, Einbeck, DE
+Pioneer Génétique,
+Oucques, FR
+Semences Nickerson SA, Longué,
+FR
+Novartis Seeds,
+Saint Sauveur, FR
+KWS, Einbeck, DE
+CIBA-GEIGY, Rueil-Malmaison,
+FR
+Hilleshög-NK, St-Sauveur, FR
+KWS, Einbeck, DE
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
+KWS, Einbeck, DE
+KWS, Einbeck, DE
+Pioneer Hi-Bred,
+Freiburg-Munzingen, DE
+DSP, Delley, CH
+DSP, Delley, CH
+DSP, Delley, CH
+
+916.151.6
+
+Sortenkatalog-Verordnung
+
+Sortenbezeichnung
+
+Aufnahme
+
+Anwendungstyp*
+
+Prüfungs- Frühreife
+region**
+
+Verantwortliche
+für die Erhaltungszüchtung
+
+Symphony
+
+1997
+
+K.M.
+
+N
+
 mittelfrüh
 
 Tassilo
@@ -1235,79 +1154,45 @@ N
 
 früh
 
+D.J. Van der Have BV,
+Kapelle, NL
+APZ, Einbeck, DE
+
 Turini
 
 2000
-
-Ulla a
-
-1999
-
-K.M.
-S.M.
-K.M.
-
-N
-N
-N
-
-mittelfrüh
-früh
-mittelfrüh
-
-KWS, Einbeck, D
-Pioneer Génétique,
-Oucques, F
-Semences Nickerson SA,
-Longué, F
-Novartis Seeds SA,
-Saint Sauveur, F
-KWS, Einbeck, D
-CIBA-GEIGY,
-Rueil-Malmaison, F
-Hilleshög-NK, St-Sauveur, F
-KWS, Einbeck, D
-Pioneer Overseas, USA
-Pioneer Overseas, USA
-KWS, Einbeck, D
-KWS, Einbeck, D
-Pioneer Overseas, USA
-DSP, Delley, CH
-DSP, Delley, CH
-Pioneer Overseas,USA
-D.J. Van der Have BV,
-Kapelle, NL
-APZ, Bernburg, D
-KWS, Einbeck D
-KWS, Einbeck, D
 
 Vermont
 
 2002
 
+K.M.
+S.M.
 S.M.
 
 N
+N
+N
 
+mittelfrüh
+früh
 früh
 
 *
 **
+1
 
-K.M.:
-S.M.:
-N:
-S:
-
-Pioneer Hi-Bred,
-Freiburg-Munzingen, D
+KWS, Einbeck, DE
 Novartis Seeds,
-Saint Sauveur, F
+Saint Sauveur, FR
 
-Aufnahme aufgrund der Körnermais-Sortenprüfung
-Aufnahme aufgrund der Silomais-Sortenprüfung
+K.M.: Aufnahme aufgrund der Körnermais-Sortenprüfung
+S.M.: Aufnahme aufgrund der Silomais-Sortenprüfung
+N:
 Nördlich der Alpen als Hauptkultur geprüfte Sorten
+S:
 Südlich der Alpen als Hauptkultur geprüfte Sorten
+gestrichen; handelbar bis 1. Juni 2005
 
 7
 
@@ -1316,9 +1201,8 @@ Südlich der Alpen als Hauptkultur geprüfte Sorten
 Vermehrungsmaterial und Pflanzgut
 
 B-Liste:
-Sorten, wovon das Saatgut in der Schweiz produziert und anerkannt, aber nicht in
-Verkehr gebracht werden kann
-
+Sorten, wovon das Saatgut in der Schweiz produziert und anerkannt,
+aber nicht in Verkehr gebracht werden kann
 Sortenbezeichnung
 
 Registrierung
@@ -1360,8 +1244,9 @@ Anhang 26
 Sortenkatalog für Kartoffeln
 Sortenbezeichnung
 
-Registrie- Bemerkungen
-rung
+Registrierung
+
+Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
@@ -1385,22 +1270,21 @@ Sirtema
 
 Gartensorte
 
-Agrico, NL
-Germicopa, F
-Unicopa et Sté L. Clause, F
-Ragis, D
-Féd. des syndicats bretons, F
-H. Offereins, NL
-J.C. Dorst, NL
-
 Mittelfrühe Sorten:
 Agria
+1988
 Appell
+2000
 Artis
+2000
 Astérix
+1998
 Bintje
+1935
 Désirée
+1961
 Ditta
+1998
 Fontane
 Granola
 Matilda
@@ -1413,13 +1297,6 @@ Stella
 Urgenta
 Victoria
 
-1988
-2000
-2000
-1998
-1935
-1961
-1998
 2001
 1982
 1991
@@ -1435,86 +1312,82 @@ Victoria
 Gartensorte
 Gartensorte
 
-Böhm KG, D
-Svalöf AB, S
-Uniplanta, D
-ZPV B.V., NL
-K.L. de Vries, NL
-ZPC, NL
-Niederösterreichische Saatbaugeno., A
-Svlöf Weibull, NL
-Saka GbR, D
-Svalöf AB, S
-Nordkartoffel, D
-Bretagne Plants, F
-Saatzucht Soltau Bergen eG, D
-DSP, Delley, CH
-Uniplanta, D
-H. Demesmay, F
-J.C. Dorst, NL
-ZPC, NL
-
 Mittelspäte bis späte Sorten:
 Eba
+1966
 Erntestolz
+1981
 Fianna
+1998
 Hermes
+1984
 Lady Rosetta
+Marena
+Markies
+
+1999
+1998
+1998
+
+Panda
+Rosella
+Santana
+Saturna
+
+1990
+1998
+1998
+1971
+
 6
 
-1966
-1981
-1998
-1984
-1999
+Agrico, Emmeloord, NL
+Germicopa, Quimper, FR
+Germicopa, Quimper, FR
+Ragis, Lüneburg, DE
+Féd. des syndicats bretons, Quimper-Penhars, FR
+H. Offereins, Norg, NL
+J.C. Dorst, NL
+Böhm Nordkartoffel, Böhlendorf, DE
+Svalöf Weibull, Svalöv, SE
+Uniplanta, Brunnen, DE
+De ZPC, Leeuwarden, NL
+De Vries, Sint-Annaparochie, NL
+De ZPC, Leeuwarden, NL
+Niederösterreichische Saatbaugenossenschaft,
+Windigsteig, AT
+Svalöf Weibull, Svalöv, SE
+Pflanzenzucht Saka GbR, Hamburg, DE
+Svalöf Weibull, Svalöv, SE
+Nordkartoffel, Lüneburg, DE
+Bretagne Plants, Hanvec, FR
+Saatzucht Soltau-Bergen eG, Soltau DE
+DSP, Delley, CH
+Uniplanta, Brunnen, DE
+H. Demesmay, Sevres, FR
+J.C. Dorst, NL
+De ZPC, Leeuwarden, NL
+Agrico, Emmeloord, NL
+Ragis, Lüneburg, DE
+Agrico, Emmeloord, NL
+Niederösterreichische Saatbaugenossenschaft,
+Windigsteig, AT
+C. Meijer B.V., Kruiningen, NL
+Böhm Nordkartoffel, Böhlendorf, DE
+Dr. R.J. Mansholt’s Veredelingsbedrijf B.V.,
+Ulrum, NL
+Uniplanta, Brunnen, DE
+Böhm Nordkartoffel, Böhlendorf, DE
+Handelmij. van Rijn B.V., Gravenzande, NL
+Agrico, Emmeloord, NL
 
-Agrico, NL
-Ragis, D
-Agrico, NL
-Niederösterreichische Saatbaugeno., A
-Meyer, NL
-
-Fassung gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75).
+Fassung gemäss Ziff. I der V des BLW vom 15. Mai 2003 (AS 2003 1404).
 
 9
 
 916.151.6
 
 Vermehrungsmaterial und Pflanzgut
-
-Sortenbezeichnung
-
-Registrie- Bemerkungen
-rung
-
-Verantwortliche für die Erhaltungszüchtung
-
-Marena
-Markies
-Panda
-Rosella
-Santana
-Saturna
-
-1998
-1998
-1990
-1998
-1998
-1971
-
-Böhm KG, D
-Mansholt, NL
-Uniplanta, D
-Böhm KG, D
-Van Rijn, NL
-Agricol, NL
-
-10
-
-916.151.6
-
-Sortenkatalog-Verordnung
 
 Anhang 37
 (Art. 3)
@@ -1523,10 +1396,6 @@ Sortenkatalog für Futterpflanzen
 A-Liste:
 Sorten, wovon das Saatgut in der Schweiz produziert,
 anerkannt und in Verkehr gebracht werden kann
-1
-
-gestrichen; handelbar bis 30. Juni 2002
-
 Sortenbezeichnung
 
 Registrierung
@@ -1545,7 +1414,7 @@ Streaker
 1992
 
 ZNRO, PL
-DSV, D
+DSV, DE
 Cebeco, NL
 
 Flecht-Straussgras/Agrostis stolonifera L.
@@ -1562,8 +1431,8 @@ Lipex
 Vulpera
 1988
 
-Steinach, D
-DSV, D
+Steinach, DE
+DSV, DE
 FAL, CH
 
 Fromental/Arrhenatherum elatius L.
@@ -1577,8 +1446,8 @@ Median
 Tualitin
 1992
 
-Steinach, D
-SSG, D
+Steinach, DE
+SSG, DE
 OSEVA, CZ
 van Engelen, NL
 
@@ -1586,7 +1455,7 @@ Horntrespe/Bromus catharicus
 Meribel
 1996
 
-RAGT, F
+RAGT, FR
 
 Sitkatrespe/Bromus sitchensis Trin.
 Bosir
@@ -1598,7 +1467,7 @@ Lubro
 
 Limagrain Force, NL
 Challange Seeds, NZ
-INRA, F
+INRA, FR
 
 Weidetrespe/Bromus stamineus
 Gala
@@ -1606,51 +1475,53 @@ Gala
 
 Pyne Gould, NZ
 
+Knaulgras/Dactylis glomerata L.
+Frühe bis mittelfrühe Sorten:
+Amba
+1983
 7
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juli 2001 (AS 2001 1723).
+10
 
-11
+DLF-Trifolium, DK
+
+Fassung gemäss Ziff. I der V des BLW vom 15. Mai 2003 (AS 2003 1404).
 
 916.151.6
 
+Sortenkatalog-Verordnung
+
 Sortenbezeichnung
 
-Vermehrungsmaterial und Pflanzgut
-
 Registrierung
+
+Floreal
+Loke
+Oberweihst
+Padania
+Rapido
+Reda
+Trebina
+
+1970
+1986
+1976
+1997
+1991
+1976
+1991
 
 Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-Knaulgras/Dactylis glomerata L.
-Frühe bis mittelfrühe Sorten:
-Amba
-1983
-Floreal
-1970
-Loke
-1986
-Oberweihst
-1976
-Padania
-1997
-Rapido
-1991
-Reda
-1976
-Trebina
-1991
-
-DLF-Trifolium, DK
-INRA, F
-Svalöf-Weibull, S
-ZG, D
-ISCF-Lodi, I
-Pickseed, CDN
+INRA, FR
+Svalöf-Weibull, SE
+ZG, DE
+ISCF-Lodi, IT
+Pickseed, CA
 FAL, CH
-Trebatsch, D
+Trebatsch, DE
 
 Mittelspäte bis späte Sorten:
 Aber Top
@@ -1672,12 +1543,12 @@ Pizza
 Prato
 1986
 
-Welsh Pl. Breed, GB
-RAGT, F
+Welsh Pl. Breed., GB
+RAGT, FR
 Barenbrug, NL
 Advanta Seeds, NL
-Brasov, R
-DSV, D
+Brasov, RO
+DSV, DE
 RAC, CH
 Advanta Seeds, NL
 RAC, CH
@@ -1704,8 +1575,8 @@ Cebeco, NL
 Barenbrug, NL
 RAC, CH
 OSEVA, CZ
-INRA, F
-RAGT, F
+INRA, FR
+RAGT, FR
 Palmerston, NZ
 ZNRO, PL
 
@@ -1713,7 +1584,7 @@ Schafschwingel/Festuca ovina L.
 Spartan
 1992
 
-Pickseed, USA
+Pickseed, US
 
 Wiesenschwingel/Festuca pratensis Hudson
 Cosmolit
@@ -1737,10 +1608,10 @@ Preval
 Stella
 1984
 
-Steinach, D
-Steinach, D
+Steinach, DE
+Steinach, DE
 Advanta Seeds, NL
-D.v.P., B
+D.v.P., BE
 RAC, CH
 RAC, CH
 RAC, CH
@@ -1749,53 +1620,50 @@ RAC, CH
 Cebeco/Engelen, NL
 
 Rotschwingel/Festuca rubra L.
+Bargaret
+1998
 Barpusta
 1988
 Echo
 1981
-Bargaret
-1998
 Reverent
 1994
 Roland
 1981
+Runo
+1988
+Tamara
+1998
+Terhi
+1998
 
+Barenbrug, NL
 Barenbrug, NL
 DLF-Trifolium, DK
-Barenbrug, NL
-KWS, D
-Steinach, D
+KWS, DE
+Steinach, DE
+ZNRO, PL
+OSEVA, CZ
+Jokioinen, FI
 
-12
+11
 
 916.151.6
 
-Sortenkatalog-Verordnung
-
 Sortenbezeichnung
 
+Vermehrungsmaterial und Pflanzgut
+
 Registrierung
-
-Runo
-Tamara
-Terhi
-
-1988
-1998
-1998
 
 Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-ZNRO, PL
-OSEVA, CZ
-Jokioinen, SF
-
 Lolium multiflorum Lam.
 Italienisches Raigras:
-Alces
 Abercomo
+Alces
 Axis
 Barlizzy
 Caballo
@@ -1806,11 +1674,11 @@ Lipurus
 Meribel
 Oryx
 Rangifer
-Zebu
 Vicugna
+Zebu
 
-2000
 1995
+2000
 1990
 2000
 1995
@@ -1821,8 +1689,23 @@ Vicugna
 1995
 2000
 2000
-2000
 1995
+2000
+
+Welsh Pl. Breed., GB
+FAL, CH
+FAL, CH
+Barenbrug, NL
+Limagrain Force, NL
+FAL, CH
+FAL, CH
+D.v.P., BE
+FAL, CH
+D.v.P., BE
+FAL, CH
+FAL, CH
+FAL, CH
+FAL, CH
 
 Westerwoldisches Raigras:
 Barcomet
@@ -1860,35 +1743,21 @@ Torero
 Vitesse
 1988
 
-FAL, CH
-Welsh Pl. Breed., GB
-FAL, CH
-Barenbrug, NL
-Limagrain Force, NL
-FAL, CH
-FAL, CH
-D.v.P., B
-FAL, CH
-D.v.P., B
-FAL, CH
-FAL, CH
-FAL, CH
-FAL, CH
 Barenbrug, NL
 Barenbrug, NL
 Advanta Seeds, NL
-Force Limagrain, F
+Force Limagrain, FR
 Advanta Seeds, NL
 Zelder, NL
-Oseva, CZ
-Force Limagrain, F
-DSV Lippstadt, D
-DSV Lippstadt, D
-D.v.P., B
+OSEVA, CZ
+Force Limagrain, FR
+DSV Lippstadt, DE
+DSV Lippstadt, DE
+D.v.P., BE
 Advanta Seeds, NL
 Advanta Seeds, NL
 Barenbrug, NL
-RAGT, F
+RAGT, FR
 Advanta Seeds, NL
 Advanta Seeds, NL
 
@@ -1902,11 +1771,14 @@ Arvella
 Arvicola
 Aubisque
 Baristra
-Bastion
+Bastion1
 Cavia
 Labrador
 Lacerta
 Lipresso
+Marmota
+
+12
 
 2001
 1996
@@ -1921,6 +1793,7 @@ Lipresso
 1996
 1996
 2001
+2001
 
 IGER, GB
 Advanta Seeds, NL
@@ -1934,13 +1807,12 @@ Advanta Seeds, NL
 FAL, CH
 Limagrain Force, NL
 FAL, CH
-DSV Lippstadt, D
-
-13
+DSV Lippstadt, DE
+FAL, CH
 
 916.151.6
 
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
@@ -1950,27 +1822,24 @@ Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-Marmota
 Merlinda
 Respect
 Salamandra
 
-2001
 1991
 1996
 2001
 
-FAL, CH
-D.v.P., B
+D.v.P., BE
 Cebeco, NL
 FAL, CH
 
 Späte Sorten:
-Alligator
 Acento
+Alligator
 Barmetra
 Calibra
-Condessa
+Condessa1
 Elgon
 Fetione
 Meltra
@@ -2000,22 +1869,22 @@ Vercade
 1996
 2001
 
-FAL, CH
 Zelder, NL
+FAL, CH
 Barenbrug, NL
 DLF-Trifolium, DK
 Advanta Seeds, NL
 Advanta Seeds, NL
 Advanta Seeds, NL
-D.v.P., B
+D.v.P., BE
 DLF-Trifolium, DK
 Cebeco, NL
-D.v.P., B
-RAGT, F
+D.v.P., BE
+RAGT, FR
 Cebeco, NL
 Advanta Seeds, NL
 Advanta Seeds, NL
-Carneau, F
+Carneau, FR
 
 Bastard-Raigras/Lolium x boucheanum Kunth.
 Antilope
@@ -2046,10 +1915,10 @@ Tirna
 FAL, CH
 Barenbrug, NL
 DLF-Trifolium, DK
-RAGT, F
+RAGT, FR
 FAL, CH
 FAL, CH
-SZ-Steinach, D
+SZ-Steinach, DE
 FAL, CH
 FAL, CH
 PBI, GB
@@ -2074,14 +1943,14 @@ TM 8901
 Toro
 1987
 
-D.v.P., B
-ZG, D
-ZG, D
-ZG, D
-Pickseed, CDN
+D.v.P., BE
+ZG, DE
+ZG, DE
+ZG, DE
+Pickseed, CA
 van der Have, NL
-Pickseed, CDN
-I.S.C.F., I
+Pickseed, CA
+I.S.C.F., IT
 
 Wiesenrispengras/Poa pratensis L.
 Compact
@@ -2100,20 +1969,20 @@ Tommy
 1990
 
 DLF-Trifolium, NL
-Steinach, D
-Steinach, D
-Hellerud, N
+Steinach, DE
+Steinach, DE
+Hellerud, NO
 Advanta Seeds, NL
-DSV Lippstadt, D
+DSV Lippstadt, DE
 Advanta Seeds, NL
 
-14
+13
 
 916.151.6
 
-Sortenkatalog-Verordnung
-
 Sortenbezeichnung
+
+Vermehrungsmaterial und Pflanzgut
 
 Registrierung
 
@@ -2125,7 +1994,7 @@ Trisett
 
 Verantwortliche für die Erhaltungszüchtung
 
-Steinach, D
+Steinach, DE
 
 2. Leguminosen/Leguminosae
 Hornschotenklee/Lotus corniculatus
@@ -2140,10 +2009,10 @@ Odenwälder
 Polom
 1998
 
-AMFO, F
-SIS, I
+AMFO, FR
+SIS, IT
 OSEVA, CZ
-ZG, D
+ZG, DE
 Piestany, SK
 
 Weisse Lupine/Lupinus albus L.
@@ -2154,9 +2023,9 @@ Lublanc
 Lutop
 1990
 
-Caussade-Semences, F
-INRA, F
-INRA, F
+Caussade-Semences, FR
+INRA, FR
+INRA, FR
 
 Luzerne/Medicago sativa L.
 Alize
@@ -2198,19 +2067,19 @@ Vela
 
 Barenbrug-Tourneur, NL
 Barenbrug, NL
-RAGT, F
-Desprez, F
-Verneuil, F
-Desprez, F
-Schmidt, D
-Schmidt, D
-Schmidt, D
+RAGT, FR
+Desprez, FR
+Verneuil, FR
+Desprez, FR
+Schmidt, DE
+Schmidt, DE
+Schmidt, DE
 Limagrain Force, NL
 Osijek, HR
-AMFO, F
-Svalöv-Weibull, S
+AMFO, FR
+Svalöv-Weibull, SE
 Prodana, DK
-I.S.C.F. Lodi, I
+I.S.C.F. Lodi, IT
 Barenbrug-Tourneur, NL
 Piestany, SK
 Hojbakkegaard, DK
@@ -2225,14 +2094,12 @@ Sépial
 Visnovsky
 1998
 
-Agric.Dep., CDN
+Agric.Dep., CA
 RAC, CH
-DSV, D
+DSV, DE
 OSEVA, CZ
 
 Futtererbse/Pisum sativum L.
-Adagio1
-2000
 Algarve
 2000
 Athos
@@ -2249,49 +2116,29 @@ Croquet
 2000
 Decor
 2000
+DSP 22
+1997
 
-Blondeau, F
 Axel Toft, DK
-Nickerson, F
-Florimond Desprez, F
-Florimond Desprez, F
+Nickerson, FR
+Florimond Desprez, FR
+Florimond Desprez, FR
 Danisco Seed, DK
 Cebeco Zaden, NL
-Florimond Desprez, F
-Matton N.V., Avelgem, B
+Florimond Desprez, FR
+Matton N.V., Avelgem, BE
+DSP, CH
 
-15
+14
 
 916.151.6
 
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
 Registrierung
 
-Delta1
-
-1995
-1996
-1997
-1996
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-1995
-1992
-1996
-1987
-
-DSP 271
-DSP 22
 Eiffel
 Faust
 Florette
@@ -2303,9 +2150,18 @@ Major
 Marbella
 Nitouche
 Profi
-Renata1
-Rustic1
-Solara1
+
+1996
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+1995
 
 Bemerkungen
 
@@ -2339,35 +2195,29 @@ Winner
 
 Verantwortliche für die Erhaltungszüchtung
 
-Cebeco Zaden, NL
-DSP, CH
-DSP, CH
 Danisco Seed, DK
 Danisco Seed, DK
-Matton N.V., Avelgem, B
-Serasem, F
-Florimond Desprez, F
+Matton N.V., Avelgem, BE
+SERASEM, Perenchies, F
+Florimond Desprez, FR
 Axel Toft, DK
 Cebeco Zaden, NL
-Serasem, F
+SERASEM, Perenchies, F
 Cebeco Zaden, NL
 DLF-Trifolium, DK
 Danisco Seed, DK
-Cebeco Zaden, NL
-Serasem, F
-Cebeco Zaden, NL
-Sementi, I
-Oeiras, P
-Seed Growers, AUS
-Inst.Larissa, GR
+Sementi, IT
+Oeiras, PT
+Seed Growers, AU
 Inst. Larissa, GR
-Miatello, I
-I.S.C.F. Lodi, I
 Inst. Larissa, GR
-I.S.C.F. Lodi, I
+Miatello, IT
+I.S.C.F. Lodi, IT
+Inst. Larissa, GR
+I.S.C.F. Lodi, IT
 Hazera, IL
-CMGPA, I
-Freudenberger, D
+CMGPA, IT
+Freudenberger, DE
 
 Rotklee/Trifolium pratense L.
 Diploider Mattenklee:
@@ -2381,6 +2231,8 @@ Leisi
 1970
 Milvus
 1993
+Pavo
+2003
 Pica
 1999
 Rüttinova
@@ -2390,6 +2242,7 @@ RAC, CH
 FAL, CH
 FAL, CH
 fenaco, CH
+FAL, CH
 FAL, CH
 FAL, CH
 FAL, CH
@@ -2416,26 +2269,14 @@ Marino
 Merviot
 
 RAC, CH
-Steinach, D
-Lemke, D
-D.v.P., B
-
-16
+Steinach, DE
+Lemke, DE
+D.v.P., BE
 
 1970
 1974
 1974
 1988
-
-916.151.6
-
-Sortenkatalog-Verordnung
-
-Sortenbezeichnung
-
-Registrierung
-
-Bemerkungen
 
 Tetraploider Ackerklee:
 Jubilatka
@@ -2448,23 +2289,38 @@ Piroschka
 1994
 Rotra
 1980
+
+LPHN, PL
+OSEVA, CZ
+Nordd. Pfl. zucht. DE
+Dufar GT, HU
+D.v.P., BE
+
+15
+
+916.151.6
+
+Vermehrungsmaterial und Pflanzgut
+
+Sortenbezeichnung
+
+Registrierung
+
 Sigord
-1998
 Tedi
-1998
 Titus
+
+1998
+1998
 1993
+
+Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-LPHN, PL
-Oseva, CZ
-Nordd. Pfl. zucht. D
-Dufar GT, H
-D.v.P., B
 Piestany, SK
 Barenbrug, NL
-Steinach, D
+Steinach, DE
 
 Weissklee/Trifolium repens L.
 Mittel- bis kleinblättrige Sorten:
@@ -2486,12 +2342,12 @@ Vysocan
 2000
 
 DLF-Trifolium, DK
-Svalöf Weibull, S
+Svalöf Weibull, SE
 Barenbrug, NL
 DLF-Trifolium, DK
 DLF-Trifolium, DK
-Svalöf-Weibull, S
-Svalöf-Weibull, S
+Svalöf-Weibull, SE
+Svalöf-Weibull, SE
 Agrogen, CZ
 
 Grossblättrige Sorten:
@@ -2515,11 +2371,11 @@ Seminole
 Szarvasi 4
 1995
 
-Iowa Exp. St., USA
-DSV, D
-Alabama Exp. St., USA
-Sacramento Valley, USA
-Szarvas, H
+Iowa Exp. St., US
+DSV, DE
+Alabama Exp. St., US
+Sacramento Valley, US
+Szarvas, HU
 
 Perserklee/Trifolium resupinatum L.
 Archibald
@@ -2540,14 +2396,14 @@ Lupers
 Maral
 1989
 
-Petersen, D
-CMGPA, I
-Petersen, D
-Sementi, I
-Miatello, I
-Seeds Growers, AUS
-INRA, F
-Oeiras, P
+Petersen, DE
+CMGPA, IT
+Petersen, DE
+Sementi, IT
+Miatello, IT
+Seed Growers, AU
+INRA, FR
+Oeiras, PT
 
 Ackerbohne/Vicia faba L.
 Alfred
@@ -2568,23 +2424,35 @@ Victor
 Cebeco Zaden, NL
 Cebeco Zaden, NL
 Cebeco Zaden, NL
-Pflanzenzucht Oberlimburg, D
-Saatzucht M. Herz, D
-Lochow-Petkus, D
-Cebeco Zalden, NL
+Pflanzenzucht Oberlimpurg, DE
+Saatzucht M. Herz, DE
+Lochow-Petkus, DE
+Cebeco Zaden, NL
 
 FAL, CH
 FAL, CH
 Barenbrug, NL
-I.S.C.F. Lodi, I
+I.S.C.F. Lodi, IT
 
-17
+3. Andere Arten von Futterpflanzen
+Kohlrübe, Futterraps/Brassica napus L. var. napobrassica (L.) Rchb.
+Colano
+1999
+Nordd. Pfl.zucht, DE
+Delton
+1999
+Zelder, NL
+Herz-Freya
+1953
+Saatzucht M. Herz, DE
+
+16
 
 916.151.6
 
-Sortenbezeichnung
+Sortenkatalog-Verordnung
 
-Vermehrungsmaterial und Pflanzgut
+Sortenbezeichnung
 
 Registrierung
 
@@ -2592,34 +2460,16 @@ Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-3. Andere Arten von Futterpflanzen
-Kohlrübe, Futterraps/Brassica napus L. var. napobrassica (L.) Rchb.
-Delton
-1999
-Zelder, NL
-Herz-Freya
-1953
-Saatzucht M. Herz, D
-Colano
-1999
-Nordd. Pfl.Zucht, D
 Futterkohl/
 Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell + var. viridis L.
 Nokonova
 2000
-KWS, D
+KWS, DE
+1
 
-18
+gestrichen; handelbar bis 1. Juni 2005
 
-Sortenkatalog-Verordnung
-
-916.151.6
-
-B-Liste:
-Sorten, wovon das Saatgut in der Schweiz produziert und anerkannt,
-aber nicht in Verkehr gebracht werden kann
-
-19
+17
 
 916.151.6
 
@@ -2633,10 +2483,11 @@ Sortenbezeichnung
 
 Registrierung
 
+1. Hanf/Cannabis sativa
+
 THC-Gehalt
 (∆ 9-Tetrahydrocannabinol)
 
-1. Hanf / Cannabis sativa
 Beniko
 Fasamo
 Fédora 17
@@ -2671,7 +2522,7 @@ USO 31
 < 0,3 %
 < 0,3 %
 < 0,3 %
-< 0,3 %
+< 0,3.%
 < 0,3 %
 < 0,3 %
 < 0,3 %
@@ -2688,7 +2539,45 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
-2. Soja / Glycine max.
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+
+Rustica, FR
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+Rustica, FR
+DSP, CH
+CFIAHPD, CA
+DSP, CH
+DSP, CH
+DSP, CH
+Rustica, FR
+Asgrow I, US
+DSP, CH
+DSP, CH
+
+2. Soja/Glycine max.
 Amphor
 Batida
 Ceresia
@@ -2708,50 +2597,26 @@ Quito
 Sierra
 Silvia
 
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-
-Rustica, F
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-Rustica, F
-DSP, CH
-CFIAHPD, CAN
-DSP, CH
-DSP, CH
-DSP, CH
-Rustica, F
-Asgrow I, USA
-DSP, CH
-DSP, CH
-
+3. Raps/Brassica napus L. (partim)
+Colosse
+Constant
+Elan
+Elektra
 8
 
-20
+18
 
-Fassung gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75). Bereinigt durch
-Ziff. I der V des BLW vom 27. Sept. 2002 (AS 2002 3489).
+2003
+2001
+2001
+2001
+
+Dekalb, F
+Dekalb, FR
+NPZ, DE
+Raps Gbr, DE
+
+Fassung gemäss Ziff. I der V des BLW vom 15. Mai 2003 (AS 2003 1404).
 
 916.151.6
 
@@ -2763,36 +2628,26 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
-3. Raps / Brassica napus L. (partim)
-Constant
-Elan
-Elektra
 Jockey
 Orlando
 WRG 175
 
-2001
-2001
-2001
 2000
 2001
 2001
 
-Dekalb, F
-NPZ, D
-Raps Gbr, D
 CPB Twyford, GB
-Raps Gbr, D
-DSV, D
+Raps Gbr, DE
+DSV, DE
 
-4. Rübsen / Brassica rapa L. var. silvestris (Lam.) Briggs
+4. Rübsen/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
 
 2000
 
-Freudenberger, D
+Freudenberger, DE
 
-21
+19
 
 916.151.6
 
@@ -2815,7 +2670,7 @@ Risana
 
 9
 
-22
+20
 
 2001
 2000
