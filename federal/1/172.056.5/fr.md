@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2004-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040803-fr-pdf-a.pdf"
+version: "2004-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040831-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 3 août 2004)
+des 25 novembre 1994/15 mars 2001 (Etat le 31 août 2004)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -731,6 +731,7 @@ Appenzell Rh.-Ext.
 Saint-Gall
 Grisons
 Thurgovie
+Vaud
 Valais
 Neuchâtel
 
@@ -746,6 +747,7 @@ Neuchâtel
 1er janvier
 10 février
 17 mars
+7 juillet
 10 juillet
 4 novembre
 
@@ -763,8 +765,9 @@ Entrée en vigueur
 2003
 2004
 2004
+2004
 2003
-200330
+200331
 
 24 février
 28 janvier
@@ -778,6 +781,7 @@ Entrée en vigueur
 28 janvier
 6 juillet
 1er juin
+31 août
 5 août
 1er juin
 
@@ -793,10 +797,11 @@ Entrée en vigueur
 2003
 200427
 200428
-200329
-200431
+200429
+200330
+200432
 
-Annexes32
+Annexes33
 
 21
 22
@@ -810,6 +815,7 @@ Annexes32
 30
 31
 32
+33
 
 10
 
@@ -830,6 +836,7 @@ RO 2003 939
 RO 2003 4119
 RO 2004 3191
 RO 2004 2613
+RO 2004 3935
 RO 2003 2373
 RO 2004 3417
 RO 2004 2613
@@ -844,7 +851,7 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics33 (OMC)
+Accord relatif aux marchés publics34 (OMC)
 
 Adjudicateurs
 
@@ -886,7 +893,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération34,
+En vertu de l’accord entre la Communauté européenne et la Confédération35,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -953,8 +960,8 @@ dans le secteur des télécommunications
 960 000
 (600 000)
 
-33
 34
+35
 
 RS 0.632.231.422
 RS 0.172.052.68
