@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-19990701-fr-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 7 septembre 1999)
+du 25 novembre 1998 (Etat le 22 février 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi sur l’organisation du gouvernement et de
@@ -22,24 +22,19 @@ l’administration1 (LOGA),
 arrête:
 
 Chapitre 1
-
-Le Conseil fédéral
-
 Art. 1
 
+Le Conseil fédéral
 Délibérations
 (Art. 13, 16, al. 1 et 4, 17 LOGA)
 
 1 Les séances du Conseil fédéral ont lieu en règle générale une fois par semaine.
 2 Les décisions portant sur des affaires de grande importance ou ayant une portée
-
 politique sont prises à la suite de délibérations séparées. Les affaires d’importance
 primordiale peuvent être traitées lors de séances spéciales.
-3 Si elles ne sont pas contestées, les autres affaires peuvent être réglées ensemble, sans
-
-délibération séparée, ou faire l’objet d’une procédure écrite. Les décisions présidentielles selon l’art. 26, al. 4, LOGA sont réservées.
+3 Si elles ne sont pas contestées, les autres affaires peuvent être réglées ensemble,
+sans délibération séparée, ou faire l’objet d’une procédure écrite. Les décisions présidentielles selon l’art. 26, al. 4, LOGA sont réservées.
 4 Si les circonstances l’exigent et que le temps lui manque pour se réunir, le Conseil
-
 fédéral peut délibérer des affaires visées à l’al. 2, par écrit ou par d’autres moyens.
 Les décisions qui en résultent sont équivalentes à celles qui sont prises au cours des
 séances. Les décisions présidentielles selon l’art. 26, al. 1 à 3, LOGA, sont réservées.
@@ -51,20 +46,10 @@ Planification des affaires
 (Art. 25, al. 2, let. a, 32, let. b, et 33 LOGA)
 
 1 La planification des affaires vise à assurer que les affaires sont traitées au Conseil
-
 fédéral en tenant compte de leur importance et de leur urgence.
-2 Le président de la Confédération détermine avec la Chancellerie fédérale et les dé-
-
-partements les affaires les plus importantes et les priorités pour un trimestre ou un
+2 Le président de la Confédération détermine avec la Chancellerie fédérale et les départements les affaires les plus importantes et les priorités pour un trimestre ou un
 semestre.
-Art. 3
 
-Propositions, discussions et notes d’information
-(Art. 14, 15 et 17 LOGA)
-
-1 En règle générale, le Conseil fédéral prend ses décisions en se fondant sur des pro-
-
-positions écrites et après la conclusion de la procédure de co-rapport (art. 5).
 RO 1999 1258
 1
 RS 172.010
@@ -73,26 +58,26 @@ RS 172.010
 
 172.010.1
 
+Art. 3
+
 Organisation de l'administration fédérale
 
-2 Les membres du Conseil fédéral ont le droit de proposition; le chancelier de la
+Propositions, discussions et notes d’information
+(Art. 14, 15 et 17 LOGA)
 
+1 En règle générale, le Conseil fédéral prend ses décisions en se fondant sur des propositions écrites et après la conclusion de la procédure de co-rapport (art. 5).
+2 Les membres du Conseil fédéral ont le droit de proposition; le chancelier de la
 Confédération dispose du même droit pour les affaires relatives à la Chancellerie
 fédérale.
-3 Les autres autorités ou organes qui sont habilités par la législation fédérale à sou-
-
-mettre des affaires ou des propositions au Conseil fédéral doivent le faire par
+3 Les autres autorités ou organes qui sont habilités par la législation fédérale à soumettre des affaires ou des propositions au Conseil fédéral doivent le faire par
 l’entremise de la Chancellerie fédérale ou du département ayant le lien le plus étroit
 avec l’affaire traitée.
-4 Le Conseil fédéral conduit des discussions approfondies, notamment sur les affaires
-
-d’importance primordiale. S’il y a lieu, il prend des décisions préliminaires, détermine
-les éléments principaux de la solution et donne des instructions en vue du traitement
-de l’affaire au département responsable ou à la Chancellerie fédérale.
+4 Le Conseil fédéral conduit des discussions approfondies, notamment sur les affaires d’importance primordiale. S’il y a lieu, il prend des décisions préliminaires, détermine les éléments principaux de la solution et donne des instructions en vue du
+traitement de l’affaire au département responsable ou à la Chancellerie fédérale.
 5 Les départements et la Chancellerie fédérale peuvent en tout temps et sans faire de
-
 proposition formelle transmettre au Conseil fédéral des notes d’information relatives
 à d’importants événements et activités relevant de leur domaine.
+
 Art. 4
 
 Consultation des offices
@@ -102,13 +87,12 @@ Consultation des offices
 nistratives concernées à donner leur avis dans un délai approprié. Dans des cas exceptionnels, dûment motivés, il est possible de renoncer à consulter les offices ou de
 n’en consulter qu’un nombre restreint.
 2 Les divergences doivent être éliminées dans la mesure du possible au cours de la
-
 consultation des offices; le département responsable fait rapport au Conseil fédéral à
 ce sujet.
 3 Sont concernées les unités administratives dont les tâches ont un lien matériel avec
-
 l’affaire traitée ou qui doivent se prononcer sur ses aspects financiers, juridiques ou
 formels.
+
 Art. 5
 
 Procédure de co-rapport
@@ -117,31 +101,28 @@ Procédure de co-rapport
 1 La procédure de co-rapport sert à préparer la décision du Conseil fédéral. Elle doit
 
 lui permettre de concentrer ses délibérations sur les aspects essentiels de l’affaire.
-2 Le département responsable remet en temps utile à la Chancellerie fédérale la pro-
+2 Le département responsable remet en temps utile à la Chancellerie fédérale la proposition définitive en vue de l’ouverture d’une procédure de co-rapport.
 
-position définitive en vue de l’ouverture d’une procédure de co-rapport.
+2
+
+Organisation du gouvernement et de l’administration. Ordonnance
 
 Chapitre 2
 Section 1
+Art. 6
+
+172.010.1
 
 L’administration
 L’administration fédérale
-
-Art. 6
-
 Composition
 (Art. 2, al. 1 à 3, LOGA)
 
 1 L’administration fédérale se compose des unités administratives suivantes:
 
 a.
-2
 
 les départements et la Chancellerie fédérale;
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
 
 b.
 
@@ -158,7 +139,7 @@ les offices et leurs subdivisions;
 e.
 
 les commissions à pouvoir décisionnel (à l’exclusion des commissions de recours visées aux art. 71a à 71d de la loi fédérale sur la procédure administrative 2 et par l’ordonnance du 3 février 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage3), ainsi que
+procédure des commissions fédérales de recours et d’arbitrage 3), ainsi que
 d’autres unités rattachées administrativement;
 
 f.
@@ -169,41 +150,22 @@ les établissements et les entreprises autonomes.
 
 ont les mêmes fonctions.
 3 Les unités administratives mentionnées à l’al. 1 (sans les subdivisions des offices)
-
 sont énumérées en annexe.
-4 Les unités administratives mentionnées à l’al. 1, let. a à d, constituent l’adminis-
+4 Les unités administratives mentionnées à l’al. 1, let. a à d, constituent l’administration fédérale centrale, celles mentionnées à l’al. 1, let. e et f, l’administration fédérale décentralisée.
 
-tration fédérale centrale, celles mentionnées à l’al. 1, let. e et f, l’administration fédérale décentralisée.
 Art. 7
 
 Administration fédérale centrale
 (Art. 2, 43 et 44 LOGA)
 
 1 Les unités de l’administration fédérale centrale exécutent les tâches requises par les
-
 fonctions gouvernementales. Elles assurent la cohérence et la continuité de l’activité
 administrative. Elles sont liées par les instructions données par le département et lui
 sont subordonnées.
 2 Les offices sont directement subordonnés aux départements. Ils peuvent être réunis
-
 en groupements, si la gestion d’un département en est améliorée.
-3 Pour les unités qui sont gérées par mandats de prestations et enveloppes budgétaires
-
-(unités GMEB), le Conseil fédéral accorde le mandat de prestations pluriannuel après
-consultation des commissions compétentes du Parlement (art. 33).
-Art. 8
-
-Administration fédérale décentralisée
-
-1 Les unités de l’administration fédérale décentralisée sont rattachées à la Chancellerie
-
-fédérale ou au département ayant le lien le plus étroit avec leurs tâches.
-2 Les unités rattachées administrativement sont en règle générale, en ce qui concerne
-
-la gestion des ressources, assimilées à l’administration fédérale centrale; elles exécutent leurs tâches sans être liées par des instructions.
-3 En règle générale, les établissements et entreprises autonomes ont la personnalité
-
-juridique ainsi que leurs propres organes et constituent une entité comptable distincte.
+3 Pour les unités qui sont gérées par mandats de prestations et enveloppes budgétaires (unités GMEB), le Conseil fédéral accorde le mandat de prestations pluriannuel
+après consultation des commissions compétentes du Parlement (art. 33).
 
 2
 3
@@ -215,7 +177,19 @@ RS 173.31
 
 172.010.1
 
+Art. 8
+
 Organisation de l'administration fédérale
+
+Administration fédérale décentralisée
+
+1 Les unités de l’administration fédérale décentralisée sont rattachées à la Chancel-
+
+lerie fédérale ou au département ayant le lien le plus étroit avec leurs tâches.
+2 Les unités rattachées administrativement sont en règle générale, en ce qui concerne
+la gestion des ressources, assimilées à l’administration fédérale centrale; elles exécutent leurs tâches sans être liées par des instructions.
+3 En règle générale, les établissements et entreprises autonomes ont la personnalité
+juridique ainsi que leurs propres organes et constituent une entité comptable distincte.
 
 Section 2
 Participation de tiers à l’exécution de tâches administratives
@@ -236,7 +210,6 @@ Autres tâches
 tiers de fabriquer ou de livrer des produits ou de fournir des prestations, pour autant
 que cela leur soit nécessaire pour assumer les tâches qui leur sont confiées par la loi.
 2 La participation de tiers à l’exécution d’autres tâches administratives requiert une
-
 base juridique spéciale.
 
 Chapitre 3
@@ -250,29 +223,33 @@ Principes régissant l’activité administrative
 
 L’administration fédérale agit en se fondant sur le droit fédéral ainsi que sur les objectifs et les priorités fixés par le Conseil fédéral. Elle observe en particulier les
 principes suivants:
+
+4
+
 a.
 
-elle identifie à temps les domaines où il y aura lieu d’agir, fixe en conséquence
-les objectifs à atteindre, la stratégie à suivre et les mesures à prendre;
+elle identifie à temps les domaines où il y aura lieu d’agir, fixe en conséquence les objectifs à atteindre, la stratégie à suivre et les mesures à prendre;
 
 b.
 
-elle ordonne ses activités en tenant compte de l’importance et de l’urgence des
-affaires;
+elle ordonne ses activités en tenant compte de l’importance et de l’urgence
+des affaires;
 
 c.
 
 elle fournit ses prestations de manière à répondre aux attentes des citoyens,
 dans une perspective durable, d’une façon efficace et rentable.
 
+Organisation du gouvernement et de l’administration. Ordonnance
+
 Art. 12
+
+172.010.1
 
 Principes régissant la direction de l’administration
 (Art. 8, 35 et 36 LOGA)
 
 1 A tous les échelons, la direction se fonde sur les principes suivants:
-
-4
 
 a.
 
@@ -287,10 +264,6 @@ c.
 
 elle adapte à temps les procédures et l’organisation aux nouveaux besoins;
 
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 d.
 
 elle utilise la marge d’appréciation dont elle dispose, exerce ses compétences
@@ -302,12 +275,11 @@ elle encourage l’ouverture d’esprit et la disponibilité au changement;
 
 f.
 
-elle veille à ce que l’activité soit orientée sur les résultats et tienne compte de
-la dimension interdisciplinaire des affaires.
+elle veille à ce que l’activité soit orientée sur les résultats et tienne compte
+de la dimension interdisciplinaire des affaires.
 
-2 Au surplus, la législation relative au personnel et les principes directeurs en matière
+2 Au surplus, la législation relative au personnel et les principes directeurs en matière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
 
-de politique du personnel, édictés par le Conseil fédéral, sont applicables.
 Art. 13
 
 Attribution des compétences décisionnelles dans l’administration
@@ -317,12 +289,9 @@ fédérale centrale
 1 La compétence décisionnelle selon l’art. 47, al. 1, LOGA est attribuée en fonction
 
 de l’importance d’une affaire.
-2 En règle générale, la compétence décisionnelle est attribuée à l’unité qui a la maîtrise
-
-politique et matérielle du domaine. Elle n’est attribuée à des unités inférieures à
+2 En règle générale, la compétence décisionnelle est attribuée à l’unité qui a la maîtrise politique et matérielle du domaine. Elle n’est attribuée à des unités inférieures à
 l’office que dans des cas exceptionnels, dûment motivés.
 3 Exceptionnellement, une affaire est soumise à l’unité supérieure pour décision ou
-
 pour l’obtention d’instructions si son importance ou sa complexité particulières
 l’exigent.
 
@@ -334,37 +303,32 @@ Art. 14
 
 Collaboration entre les unités administratives
 
-1 Les unités administratives sont tenues de collaborer. Elles s’entraident et s’informent
+1 Les unités administratives sont tenues de collaborer. Elles s’entraident et s’in-
 
-mutuellement.
-2 Elles coordonnent leurs activités et s’assurent que celles-ci concordent avec la po-
-
-litique générale du Conseil fédéral.
+forment mutuellement.
+2 Elles coordonnent leurs activités et s’assurent que celles-ci concordent avec la politique générale du Conseil fédéral.
 3 Elles donnent aux autres unités administratives les renseignements nécessaires à
-
 l’exécution de leurs tâches légales.
-Art. 15
-
-Participation des unités administratives concernées
-
-1 Lorsque la consultation des offices n’est pas prescrite, les unités administratives
-
-s’assurent que toutes les autres unités concernées participent à la préparation de leurs
-décisions.
-2 Les unités sont invitées à donner leur avis, à moins que la loi n’exige leur appro-
-
-bation. En règle générale, elles donnent leur avis par écrit.
-3 Si une approbation est nécessaire, les divergences doivent être éliminées par les
-
-unités administratives concernées. Exceptionnellement, celles-ci peuvent demander
 
 5
 
 172.010.1
 
+Art. 15
+
 Organisation de l'administration fédérale
 
+Participation des unités administratives concernées
+
+1 Lorsque la consultation des offices n’est pas prescrite, les unités administratives
+
+s’assurent que toutes les autres unités concernées participent à la préparation de
+leurs décisions.
+2 Les unités sont invitées à donner leur avis, à moins que la loi n’exige leur approbation. En règle générale, elles donnent leur avis par écrit.
+3 Si une approbation est nécessaire, les divergences doivent être éliminées par les
+unités administratives concernées. Exceptionnellement, celles-ci peuvent demander
 que les divergences soient tranchées par les unités administratives qui leur sont directement supérieures.
+
 Art. 16
 
 Conférence des secrétaires généraux
@@ -375,7 +339,6 @@ Conférence des secrétaires généraux
 veille à ce que l’activité de l’administration soit prospective, efficace et cohérente.
 Elle s’assure de la participation de tiers ou d’autres organes.
 2 Elle participe à la planification, à la préparation et à l’exécution des affaires du
-
 Conseil fédéral, ainsi qu’à l’élimination des divergences.
 
 Section 3
@@ -395,31 +358,23 @@ moyens à utiliser.
 a.
 
 des planifications générales portant sur l’ensemble des domaines de la politique fédérale, telles que les grandes lignes de la politique gouvernementale
-selon l’art. 18 et les objectifs annuels du Conseil fédéral selon l’art. 19 (plans
-matériels généraux) ainsi que les plans financiers prévus par la loi fédérale sur
-les finances de la Confédération4 et par l’ordonnance du 11 juin 1990 sur les
-finances de la Confédération5;
+selon l’art. 18 et les objectifs annuels du Conseil fédéral selon l’art. 19
+(plans matériels généraux) ainsi que les plans financiers prévus par la loi fédérale sur les finances de la Confédération4 et par l’ordonnance du 11 juin
+1990 sur les finances de la Confédération 5;
 
 b.
 
-des planifications spécifiques portant sur certains domaines de la politique de
-la Confédération ou des secteurs de ces domaines;
+des planifications spécifiques portant sur certains domaines de la politique
+de la Confédération ou des secteurs de ces domaines;
 
 c.
 
 d’autres planifications, s’il y a lieu.
 
-3 Les plans matériels généraux et les plans financiers doivent, autant que possible, être
+3 Les plans matériels généraux et les plans financiers doivent, autant que possible,
 
-harmonisés quant au calendrier et au fond. Les différents secteurs d’activité sont
+être harmonisés quant au calendrier et au fond. Les différents secteurs d’activité sont
 regroupés en domaines politiques.
-4 La Chancellerie fédérale prépare les plans matériels généraux prévus à l’al. 2, let. a.
-
-L’Administration fédérale des finances prépare le budget et le plan financier. A ces
-fins, elles collaborent avec les départements.
-5 Les plans établis par le Conseil fédéral ou les départements lient les unités admi-
-
-nistratives inférieures.
 
 4
 5
@@ -429,23 +384,25 @@ nistratives inférieures.
 RS 611.0
 RS 611.01
 
-Organisation du gouvernement et de l'administration. Ordonnance
-
-Art. 18
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
+
+4 La Chancellerie fédérale prépare les plans matériels généraux prévus à l’al. 2, let. a.
+L’Administration fédérale des finances prépare le budget et le plan financier. A ces
+fins, elles collaborent avec les départements.
+5 Les plans établis par le Conseil fédéral ou les départements lient les unités administratives inférieures.
+
+Art. 18
 
 Grandes lignes de la politique gouvernementale
 (Art. 45bis LREC6)
 
-1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politique
-
-générale de l’activité gouvernementale pendant une législature.
+1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politique générale de l’activité gouvernementale pendant une législature.
 2 Elles dressent un bilan de la législature précédente.
-3 Elles fixent les objectifs et les résultats à atteindre, indiquent les mesures prioritaires,
+3 Elles fixent les objectifs et les résultats à atteindre, indiquent les mesures prioritaires, ainsi que les domaines dans lesquels l’offre de prestations de l’Etat doit faire
+l’objet d’un réexamen ou être réduite.
 
-ainsi que les domaines dans lesquels l’offre de prestations de l’Etat doit faire l’objet
-d’un réexamen ou être réduite.
 Art. 19
 
 Objectifs annuels du Conseil fédéral
@@ -454,14 +411,12 @@ Objectifs annuels du Conseil fédéral
 1 Les
 
 objectifs annuels du Conseil fédéral précisent les grandes orientations de
-l’activité gouvernementale pour l’année suivante, déterminent les objectifs à atteindre
-ainsi que les mesures à prendre et indiquent les objets à soumettre aux Chambres
+l’activité gouvernementale pour l’année suivante, déterminent les objectifs à atteindre ainsi que les mesures à prendre et indiquent les objets à soumettre aux Chambres
 fédérales.
 2 Les objectifs annuels constituent la base de la planification des affaires du Conseil
+fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance selon la section 5 et de la présentation du rapport de gestion annuel selon l’art. 45 de la loi sur
+les rapports entre les conseils7 (LREC).
 
-fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance selon la section 5
-et de la présentation du rapport de gestion annuel selon l’art. 45 de la loi sur les
-rapports entre les conseils7 (LREC).
 Art. 20
 
 Objectifs annuels des départements et de la Chancellerie fédérale
@@ -471,9 +426,8 @@ Objectifs annuels des départements et de la Chancellerie fédérale
 
 avec les planifications gouvernementales et les soumettent au Conseil fédéral pour
 qu’il en prenne acte.
-2 Ils font rapport sur leur activité dans le cadre de la présentation du rapport de gestion
+2 Ils font rapport sur leur activité dans le cadre de la présentation du rapport de gestion annuel du Conseil fédéral, conformément à l’art. 45 LREC 8.
 
-annuel du Conseil fédéral, conformément à l’art. 45 LREC8.
 Art. 21
 
 Controlling
@@ -481,13 +435,6 @@ Controlling
 1 Le controlling est un instrument de direction qui, à tous les échelons, permet de
 
 suivre le déroulement des travaux de façon à atteindre les objectifs.
-2 Pour son controlling, le Conseil fédéral est assisté par la Chancellerie fédérale et le
-
-Département fédéral des finances (DFF). A ces fins, la Chancellerie fédérale et le DFF
-collaborent avec les autres départements.
-3 Les départements sont responsables du controlling dans leur domaine. Ils s'assurent
-
-que leur controlling concorde avec celui du Conseil fédéral.
 
 6
 7
@@ -500,9 +447,16 @@ RS 171.11
 7
 
 172.010.1
-Art. 22
 
 Organisation de l'administration fédérale
+
+2 Pour son controlling, le Conseil fédéral est assisté par la Chancellerie fédérale et le
+Département fédéral des finances (DFF). A ces fins, la Chancellerie fédérale et le
+DFF collaborent avec les autres départements.
+3 Les départements sont responsables du controlling dans leur domaine. Ils s'assurent
+que leur controlling concorde avec celui du Conseil fédéral.
+
+Art. 22
 
 Enregistrement de l’activité de l’administration
 
@@ -510,10 +464,8 @@ Enregistrement de l’activité de l’administration
 
 matique des dossiers. A cet effet, elles prennent les mesures organisationnelles, administratives et techniques nécessaires à la constitution et à la gestion des documents.
 2 Les Archives fédérales coordonnent et contrôlent la gestion des dossiers et assistent
-
 les unités administratives à cet effet.
 3 L’Office fédéral de l’informatique coordonne l’utilisation de moyens informatiques
-
 pour la gestion des dossiers, notamment en matière de bureautique, et apporte son
 assistance à cet effet.
 4 La législation fédérale relative à l’archivage est applicable.
@@ -525,25 +477,22 @@ Information et communication
 (Art. 10, 11, 34, 40 et 54 LOGA)
 
 Art. 23
-1 La Chancellerie fédérale est responsable, en collaboration avec les départements, de
-
-l’information de l’Assemblée fédérale, des cantons et du public portant sur les
+1 La Chancellerie fédérale est responsable, en collaboration avec les départements,
+de l’information de l’Assemblée fédérale, des cantons et du public portant sur les
 décisions et les intentions du Conseil fédéral, ainsi que sur les mesures qu’il prend.
-Elle assure la planification indispensable et élabore les principes régissant la politique
-de communication du Conseil fédéral.
+Elle assure la planification indispensable et élabore les principes régissant la politique de communication du Conseil fédéral.
 2 Les départements et la Chancellerie fédérale répondent de l’information et de la
-
 communication dans leur domaine. Ils respectent la ligne générale de la politique de
-communication du Conseil fédéral. Ils règlent les tâches d’information qui incombent
-aux unités qui leur sont subordonnées.
+communication du Conseil fédéral. Ils règlent les tâches d’information qui incombent aux unités qui leur sont subordonnées.
 3 La Chancellerie fédérale est responsable, en collaboration avec la Conférence des
-
 services d’information de la Confédération, de la coordination de l’information et de
 la communication; elle peut arrêter des instructions à cet effet.
 4 S’il y a lieu, le Conseil fédéral peut centraliser l’information et la communication
+auprès du président de la Confédération, de la Chancellerie fédérale, d’un département ou d’une unité administrative. L’organe désigné a le droit de donner des instructions.
 
-auprès du président de la Confédération, de la Chancellerie fédérale, d’un département
-ou d’une unité administrative. L’organe désigné a le droit de donner des instructions.
+8
+
+Organisation du gouvernement et de l’administration. Ordonnance
 
 Section 5
 
@@ -552,26 +501,20 @@ Surveillance
 Art. 24
 
 Surveillance exercée sur l’administration
-(Art. 8, al. 3 et 4, 36, al. 3, LOGA)
 
+172.010.1
+
+(Art. 8, al. 3 et 4, 36, al. 3, LOGA)
 1 Au moyen de la surveillance, le Conseil fédéral, les départements et la Chancellerie
 
 fédérale s’assurent que les tâches fixées par la constitution et les lois sont exécutées.
 2 La surveillance exercée sur l’administration fédérale centrale est complète. Elle est
-
 exercée conformément aux principes fixés aux art. 11 et 12.
-
-8
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 3 La surveillance exercée sur l’administration fédérale décentralisée, ainsi que sur les
-
 organisations et sur les personnes selon l’art. 2, al. 4, LOGA, est régie en ce qui
 concerne l’objet, l’étendue et les principes, par la législation spéciale et dépend du
 degré d’autonomie de l’organe considéré.
+
 Art. 25
 
 Contrôle
@@ -581,8 +524,8 @@ Contrôle
 
 a.
 
-à examiner de manière approfondie des questions particulières que l’actualité
-ou des carences ont mises en évidence;
+à examiner de manière approfondie des questions particulières que
+l’actualité ou des carences ont mises en évidence;
 
 b.
 
@@ -596,45 +539,47 @@ Art. 26
 Contrôle exercé par le Conseil fédéral
 (Art. 8, al. 3 et 4, 25, al. 2, let. c et d, 32, let. e, LOGA)
 
-1 Dans l’exercice des tâches de contrôle prévues par la loi et portant principalement
+1
 
+Dans l’exercice des tâches de contrôle prévues par la loi et portant principalement
 sur les questions interdépartementales, le Conseil fédéral, le président de la Confédération et le chancelier de la Confédération sont assistés par le Service de contrôle
 administratif du Conseil fédéral (CCF)
-2 Le Conseil fédéral confie des enquêtes au CCF sur proposition de la Chancellerie
+2
 
+Le Conseil fédéral confie des enquêtes au CCF sur proposition de la Chancellerie
 fédérale.
-3 Le président de la Confédération peut, de son propre chef ou sur proposition des
+3
 
+Le président de la Confédération peut, de son propre chef ou sur proposition des
 départements ou de la Chancellerie fédérale, charger le CCF de procéder à des investigations urgentes.
 Art. 27
 
 Contrôle des tâches de la Confédération
 (Art. 5 LOGA)
 
-1 Les
+1
 
-unités administratives examinent périodiquement et systématiquement leurs
-tâches, leurs prestations, leurs procédures et leur organisation en appliquant le critère
-de la nécessité et les principes fixés aux art. 11 et 12; elles pourvoient le cas échéant
-aux adaptions et aux suppressions qui s’imposent.
-2 En
+Les unités administratives examinent périodiquement et systématiquement leurs
+tâches, leurs prestations, leurs procédures et leur organisation en appliquant le critère de la nécessité et les principes fixés aux art. 11 et 12; elles pourvoient le cas
+échéant aux adaptions et aux suppressions qui s’imposent.
+2
+En ce qui concerne le contrôle des tâches importantes de la Confédération, la
+Chancellerie fédérale soumet pour approbation au Conseil fédéral un programme
 
-ce qui concerne le contrôle des tâches importantes de la Confédération, la
-Chancellerie fédérale soumet pour approbation au Conseil fédéral un programme basé
-sur les propositions des départements. Elle adresse au Conseil fédéral un rapport qui
-récapitule les résultats de ce contrôle.
-3 Le CCF élabore la procédure pour le contrôle des tâches de la Confédération et, se
-
-fondant sur les informations des départements, de la Chancellerie fédérale et des offices, tient un inventaire des contrôles.
-4 Les contrôles portant sur des tâches interdépartementales sont exécutés par le CCF
-
-en collaboration avec les unités administratives, dans la mesure où la loi ne les attribue
-pas à un autre organe.
 9
 
 172.010.1
 
 Organisation de l'administration fédérale
+
+basé sur les propositions des départements. Elle adresse au Conseil fédéral un rapport qui récapitule les résultats de ce contrôle.
+3
+Le CCF élabore la procédure pour le contrôle des tâches de la Confédération et, se
+fondant sur les informations des départements, de la Chancellerie fédérale et des offices, tient un inventaire des contrôles.
+4
+
+Les contrôles portant sur des tâches interdépartementales sont exécutés par le CCF
+en collaboration avec les unités administratives, dans la mesure où la loi ne les attribue pas à un autre organe.
 
 Chapitre 4
 Section 1
@@ -648,8 +593,8 @@ Ordonnances du Conseil fédéral sur l’organisation des départements
 et de la Chancellerie fédérale
 (Art. 31, al. 3, 43 et 47 LOGA)
 
-Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque département et
-de la Chancellerie fédérale. Cette ordonnance règle notamment:
+Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque département
+et de la Chancellerie fédérale. Cette ordonnance règle notamment:
 a.
 
 les objectifs, les principes et les compétences décisionnelles du département
@@ -662,9 +607,9 @@ des offices;
 
 c.
 
-l’attribution des unités administratives décentralisées et, pour autant qu’ils ne
-soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches et
-leurs compétences décisionnelles.
+l’attribution des unités administratives décentralisées et, pour autant qu’ils
+ne soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches
+et leurs compétences décisionnelles.
 
 Art. 29
 
@@ -693,9 +638,15 @@ la délégation de signature.
 
 glement d’organisation commun pour les tâches interdépartementales.
 3 Les règlements d’organisation sont publics, mais ils ne sont pas publiés dans le
-
 Recueil officiel du droit fédéral.
+
+10
+
+Organisation du gouvernement et de l’administration. Ordonnance
+
 Art. 30
+
+172.010.1
 
 Instructions et documents auxiliaires
 
@@ -704,8 +655,6 @@ Instructions et documents auxiliaires
 Chancellerie fédérale assurent le bon fonctionnement de l’administration au moyen
 d’instructions et de documents auxiliaires.
 2 Les instructions et les documents auxiliaires portent notamment sur:
-
-10
 
 a.
 
@@ -717,12 +666,7 @@ l’organisation de la Conférence des secrétaires généraux;
 
 c.
 
-l’établissement des messages et des rapports du Conseil fédéral aux Chambres
-fédérales;
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
+l’établissement des messages et des rapports du Conseil fédéral aux Chambres fédérales;
 
 d.
 
@@ -745,8 +689,8 @@ finances, de l’informatique et de la logistique;
 h.
 
 la composition, la nomination, les mandats et les procédures des organes
-d’état-major, de planification et de coordination, ainsi que leurs rapports avec
-le reste de l’administration;
+d’état-major, de planification et de coordination, ainsi que leurs rapports
+avec le reste de l’administration;
 
 i.
 
@@ -768,18 +712,12 @@ m. la coordination de l’information et de la communication.
 
 Section 2
 
-Autorisations prévues à l’art. 271, ch. 1, du code pénal10
+Autorisations prévues à l’art. 271, ch. 1, du code pénal 10
 
 Art. 31
-1 Dans leur domaine, les départements et la Chancellerie fédérale décident des auto-
-
-risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs publics, prévues à l’art. 271, ch. 1, du code pénal11 (CP).
-2 Les cas d’importance majeure, sur le plan politique ou autre, doivent être soumis au
-
-Conseil fédéral.
-3 Toutes les décisions doivent être communiquées à la Chancellerie fédérale, au Mi-
-
-nistère public de la Confédération et aux départements concernés.
+1 Dans leur domaine, les départements et la Chancellerie fédérale décident des autorisations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs publics, prévues à l’art. 271, ch. 1, du code pénal 11 (CP).
+2 Les cas d’importance majeure, sur le plan politique ou autre, doivent être soumis
+au Conseil fédéral.
 
 9
 10
@@ -793,9 +731,11 @@ RS 311.0
 
 172.010.1
 
-Section 3
-
 Organisation de l'administration fédérale
+
+3 Toutes les décisions doivent être communiquées à la Chancellerie fédérale, au Ministère public de la Confédération et aux départements concernés.
+
+Section 3
 
 Ordonnances des départements sur les émoluments
 
@@ -809,17 +749,16 @@ Gestion par mandats de prestations et enveloppes budgétaires (GMEB)
 (Art. 44 LOGA)
 
 Art. 33
-1 Les conditions-cadres minimales suivantes sont applicables aux unités GMEB visées
+1 Les conditions-cadres minimales suivantes sont applicables aux unités GMEB visées à l’art. 7, al. 3:
 
-à l’art. 7, al. 3:
 a.
 
 se fondant sur le mandat de prestations du Conseil fédéral, le département
 responsable conclut avec les unités GMEB une convention annuelle sur les
 prestations. Si une partie seulement d’un office est régie conformément aux
-principes GMEB, la conclusion de la convention peut être déléguée à l’office;
-l’approbation par le département de la convention sur les prestations est alors
-réservée;
+principes GMEB, la conclusion de la convention peut être déléguée à
+l’office; l’approbation par le département de la convention sur les prestations
+est alors réservée;
 
 b.
 
@@ -830,16 +769,13 @@ c.
 les unités GMEB tiennent un compte des charges et des prestations, définissent les produits et les groupes de produits, ainsi que les indicateurs de performance.
 
 2 Le Conseil fédéral précise dans le mandat de prestations s’il y a lieu de mettre en
-
 compte pour la forme ou effectivement les prestations effectuées pour d’autres unités
 administratives.
 3 Les unités GMEB peuvent conclure des accords entre elles et avec d’autres unités
-
 administratives. Les litiges résultant de ces accords sont tranchés par le département
 responsable après consultation des autres départements concernés. La décision du
 Conseil fédéral est réservée.
 4 Ces dispositions seront réexaminées au plus tard lors de la présentation du rapport
-
 d’évaluation prévu à l’art. 65 LOGA.
 
 12
@@ -848,7 +784,7 @@ d’évaluation prévu à l’art. 65 LOGA.
 
 FF 1984 I 1403
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 Section 5
 
@@ -857,8 +793,8 @@ Section 5
 Abrogation du droit en vigueur
 
 Art. 34
-L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à la
-chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
+L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à
+la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
 pénal13 est abrogé.
 
 Section 6
@@ -866,10 +802,10 @@ Section 6
 Entrée en vigueur
 
 Art. 35
-1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er janvier 1999.
-2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai 1999
-
-sur l’organisation de la chancellerie fédérale14.
+1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er janvier
+1999.
+2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
+1999 sur l’organisation de la chancellerie fédérale 14.
 
 13
 14
@@ -913,9 +849,14 @@ Servetschs da parlament
 14
 
 Mise à jour selon l'art. 17 al. 4 de l'O du 14 juin 1999 sur l'organisation du Département
-fédéral de l'économie (RS 172.216.1).
+fédéral de l'économie (RS 172.216.1), le ch. 2 de l'annexe à l'O du 6 déc. 1999 sur
+l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et
+de la communication (RS 172.217.1), le ch. II 5 de l'annexe à l'O du 17 nov. 1999 sur
+l'organisation du Département fédéral de justice et police (RS 172.213.1) et l'art. 18 al. 3
+de l'O du 13 déc. 1999 sur l'organisation du Département fédéral de la défense, de la
+protection de la population et des sports (RS 172.214.1).
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1002,7 +943,7 @@ Uffizi federal d’assicuranza militara
 
 16
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1061,7 +1002,7 @@ Bundesamt für Justiz
 Office fédéral de la justice
 Ufficio federale di giustizia
 Uffizi federal da guistia
-Bundesamt für Polizeiwesen
+Bundesamt für Polizei
 Office fédéral de la police
 Ufficio federale di polizia
 Uffizi federal da polizia
@@ -1069,11 +1010,7 @@ Bundesamt für Ausländerfragen
 Office fédéral des étrangers
 Ufficio federale degli stranieri
 Uffizi federal per esters
-Bundesanwaltschaft
-Ministère public de la Confédération
-Ministero pubblico della Confederazione
-Procura publica federala
-Bundesamt für Privatversicherungswesen
+Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
@@ -1092,7 +1029,7 @@ Uffizi federal per fugitivs
 
 18
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1105,6 +1042,10 @@ Eidgenössisches Institut für Geistiges Eigentum
 Institut fédéral de la Propriété Intellectuelle
 Istituto federale della proprietà intellettuale
 Institut federal da proprietad intellectuala
+Bundesanwaltschaft
+Ministère public de la Confédération
+Ministero pubblico della Confederazione
+Procura publica federala
 
 19
 
@@ -1158,7 +1099,7 @@ Gruppa d'operaziuns dal stab general
 
 20
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1178,10 +1119,10 @@ Untergruppe Sanität des Generalstabes
 Groupe des affaires sanitaires de l’état-major général
 Gruppo della sanità di Stato maggiore generale
 Gruppa da sanitad dal stab general
-Stab Operative Schulung
-Etat-major de l’instruction opérative
-Stato maggiore dell’istruzione operativa
-Stab d’instrucziun operativa
+Untergruppe Doktrin und Operative Schulung
+Groupe de la doctrine et de l’instruction opérative
+Gruppo della dottrina e dell’istruzione operativa
+Gruppa da doctrina e d'instrucziun operativa
 Untergruppe Friedensförderung und Sicherheitskooperation des Generalstabes
 Groupe de la promotion de la paix et de la coopération en matière de sécurité
 Gruppo promovimento della pace e cooperazione per la sicurezza
@@ -1212,11 +1153,11 @@ Organisation de l'administration fédérale
 Untergruppe Lehrpersonal des Heeres
 Groupe du personnel enseignant des Forces terrestres
 Gruppo del personale insegnante delle Forze terrestri
-Gruppa dal persunal d'instrucziun da truppas terrestras
-Kommando der Stabs-und Kommandantenschulen
-Commandement des écoles d’état-major et de commandants
-Comando delle scuole di stato maggiore e per comandanti
-Commando da las scolas da stab e per cumandants
+Gruppa dal persunal d’instrucziun da truppas terrestras
+Kommando Armee-Ausbildungszentrum Luzern
+Commandement du Centre d’instruction de l’armée à Lucerne
+Comando del Centro d’istruzione dell’esercito di Lucerna
+Commando dal center d'instrucziun da l'armada a Lucerna
 Bundesamt für Kampftruppen
 Office fédéral des armes de combat
 Ufficio federale delle truppe da combattimento
@@ -1253,9 +1194,10 @@ Zentralverwaltung der Gruppe Rüstung
 Administration centrale du groupement de l’armement
 Amministrazione centrale dell’aggruppamento dell’armamento
 Administraziun centrala da la gruppa d'armament
+
 22
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1326,7 +1268,7 @@ Administraziun federala d’alcohol
 
 24
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1398,7 +1340,7 @@ Cummissiun da concurrenza
 
 26
 
-Organisation du gouvernement et de l'administration. Ordonnance
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
@@ -1422,10 +1364,10 @@ Bundesamt für Zivilluftfahrt
 Office fédéral de l’aviation civile
 Ufficio federale dell’aviazione civile
 Uffizi federal d’aviatica civila
-Bundesamt für Wasserwirtschaft
-Office fédéral de l’économie des eaux
-Ufficio federale dell’economia delle acque
-Uffizi federal d’economia d’aua
+Bundesamt für Wasser und Geologie
+Office fédéral des eaux et de la géologie
+Ufficio federale delle acque e della geologia
+Uffizi federal per aua e geologia
 Bundesamt für Energie
 Office fédéral de l’énergie
 Ufficio federale dell’energia
@@ -1450,9 +1392,25 @@ Uffizi federal d’ambient, guaud e cuntrada
 Organisation de l'administration fédérale
 
 2. Unités de l’administration fédérale décentralisée:
+Büro für Flugunfalluntersuchungen und Büro für Eisenbahnunfalluntersuchungen
+Bureau d'enquête sur les accidents d'aviation et Bureau d'enquête sur les accidents ferroviaires
+Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli infortuni ferroviari
+Biro per examinar accidents d'aviun e biro per examinar accidents da viafier
+Unabhängige Beschwerdeinstanz für Radio und Fernsehen
+Autorité indépendante d'examen des plaintes en matière de radio-télévision
+Autorità indipendente di ricorso in materia radiotelevisiva
+Autoritad independenta da recurs en dumondas da radio e televisiun
+Eidgenössische Flugunfallkommission
+Commission fédérale sur les accidents d'aviation
+Commissione federale sugli infortuni aeronautici
+Cumissiun federala davart accidents d'aviun
 Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
 Commissione federale delle comunicazioni
 Cumissiun federala da communicaziun
+Schiedskommission im Eisenbahnverkehr
+Commission d'arbitrage dans le domaine des chemins de fer
+Commissione d’arbitrato in materia ferroviaria
+Cumissiun da cumpromiss per il traffic da viafier
 
 28
