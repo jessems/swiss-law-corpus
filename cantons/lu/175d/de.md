@@ -1,0 +1,32 @@
+---
+jurisdiction: "LU"
+number: "175d"
+title: "Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Willisau-Land mit ihrer Einwohnergemeinde"
+lang: "de"
+version: "1994-01-31"
+source: "https://www.lexfind.ch/tolv/56507/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10649"
+format: "pdf"
+---
+
+Grossratsbeschluss
+über die Genehmigung der Vereinigung der Bürgergemeinde Willisau-Land mit ihrer Einwohnergemeinde
+vom 31. Januar 1994 *
+Der Grosse Rat des Kantons Luzern,
+gestützt auf § 24 a Absatz 2 des Gemeindegesetzes vom 9. Oktober 1962 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 16. November 1993 2,
+
+beschliesst:
+
+1. Der Beschluss der Bürgergemeinde Willisau-Land über die Vereinigung mit der Einwohnergemeinde wird genehmigt.
+2. Der Grossratsbeschluss ist zu veröffentlichen.
+
+Luzern, 31. Januar 1994
+
+Im Namen des Grossen Rates
+Der Präsident: Anton F. Steffen
+Der Staatsschreiber: Viktor Baumeler
+
+* K 1994 271 und G 1994 41
+1 SRL Nr. 150
+2 Erscheint in den Verhandlungen des Grossen Rates 1994.
