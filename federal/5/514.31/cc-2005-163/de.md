@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050301-de-pdf-a.pdf"
+version: "2005-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Führerinnen
 514.31
 
 (VFBF)
-vom 23. Februar 2005 (Stand am 29. März 2005)
+vom 23. Februar 2005 (Stand am 5. April 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -148,7 +148,7 @@ den Transport von Standespersonen eingesetzt werden;
 
 e.
 
-als Angestellte des Bundes Personen, die auf grund eines befristeten oder
+als Angestellte des Bundes Personen, die auf Grund eines befristeten oder
 unbefristeten Vertrages in einem Arbeitsverhältnis mit dem Bund stehen.
 
 SR 510.211.1
@@ -285,9 +285,9 @@ es einer Zustimmung der EFV.
 2 Die LBA erlässt im Einvernehmen mit der EFV Weisungen für die Abgabe von
 
 Militärfahrzeugen.
-3 Die Abgabe von Kampffahrzeugen und Systemen mit sensiblem oder klassifzier-
+3 Die Abgabe von Kampffahrzeugen und Systemen mit sensiblem oder klassifizier-
 
-tem Inhhalt bedarf einer Bewilligung durch den Chef der Armee.
+tem Inhalt bedarf einer Bewilligung durch den Chef der Armee.
 Art. 9
 
 Führerausweis
@@ -338,7 +338,7 @@ und die Fahrleistung täglich einzutragen.
 gestellten Mängel der verantwortlichen Person gemäss Artikel 6 zu melden.
 3 Die Fahrtenkontrolle muss jährlich abgeschlossen werden. Dabei ist der durch-
 
-schnittliche Treibsstoffverbrauch je 100 km zu errechnen.
+schnittliche Treibstoffverbrauch je 100 km zu errechnen.
 Art. 13
 
 Treibstoff
@@ -562,7 +562,7 @@ Art. 22
 Instandsetzung
 
 Unfallfahrzeuge dürfen nur mit dem Einverständnis des Generalsekretariats VBS
-(Schadenzentrum) instandgesetzt werden. Vorbehalten bleiben anderslautende
+(Schadenzentrum) instand gesetzt werden. Vorbehalten bleiben anders lautende
 Weisungen der Untersuchungsorgane oder des SVSAA.
 
 6. Abschnitt:
@@ -603,7 +603,7 @@ Fahrzeuge des Bundes und ihre Führer und Führerinnen
 4 Die Fahrzeuge sind nach ökonomischen und ökologischen Grundsätzen auszuwäh-
 
 len, insbesondere nach dem Grundsatz der Energieeffizienz. Marke und Typ der
-Fahrzeuge bedürfen der Zustimmung duch die EFV.
+Fahrzeuge bedürfen der Zustimmung durch die EFV.
 5 Die Stellen bestellen die zu beschaffenden Fahrzeuge bei der armasuisse, die für
 
 die Beschaffung von Verwaltungsfahrzeugen zuständig ist. Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach dem Bundespersonalrecht.
@@ -682,13 +682,17 @@ Art. 30
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
-Art. 31
+Art. 3111
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. März 2005 in Kraft.
+Diese Verordnung tritt am 15. März 2005 in Kraft.
+
+11
 
 10
+
+AS 2005 1635
 
 Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
@@ -701,47 +705,47 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 31. März 197111 über die Motorfahrzeuge des Bundes und
+Verordnung vom 31. März 197112 über die Motorfahrzeuge des Bundes und
 ihre Führer (VMBF);
 
 2.
 
-Verordnung vom 5. Dezember 197812 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
+Verordnung vom 5. Dezember 197813 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
 
 3.
 
-Verordnung vom 21. November 199013 über die Benützung von Leih- und
+Verordnung vom 21. November 199014 über die Benützung von Leih- und
 Repräsentationsfahrzeugen durch Bedienstete des Bundes;
 
 4.
 
-Verordnung vom 20. Dezember 197814 über Beiträge an armeetaugliche
+Verordnung vom 20. Dezember 197815 über Beiträge an armeetaugliche
 Motorfahrzeuge;
 
 5.
 
-Bundesratsbeschluss vom 29. November 194915 über die Abgabe von
+Bundesratsbeschluss vom 29. November 194916 über die Abgabe von
 Dienstmotorfahrzeugen;
 
 6.
 
-Verfügung des EMD vom 16. Januar 196716 über die Abgabe von Dienstmotorfahrzeugen.
+Verfügung des EMD vom 16. Januar 196717 über die Abgabe von Dienstmotorfahrzeugen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Verordnung vom 30. Dezember 195817 zum
+1. Verordnung vom 30. Dezember 195818 zum
 Verantwortlichkeitsgesetz
 Art. 5 Abs. 1
 ...
 
-11
 12
 13
 14
 15
 16
 17
+18
 
 [AS 1971 399, 1983 627 Art. 88 Ziff. 2, 1985 907, 1989 937, 1990 1838 Art. 8, 1994
 2211 Art. 63 Ziff. 2, 1998 1796 Art. 1 Ziff. 16, 1999 891]
@@ -758,20 +762,20 @@ SR 170.321. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Ausrüstung
 
-2. Verkehrsversicherungsverordnung vom 20. November 195918 (VVV)
+2. Verkehrsversicherungsverordnung vom 20. November 195919 (VVV)
 Art. 5 Abs. 1 Bst. b
 ...
 Anhang 3 Buchstabe B
 ...
 
-3. Verordnung vom 19. Juni 199519 über
+3. Verordnung vom 19. Juni 199520 über
 die technischen Anforderungen an Strassenfahrzeuge (VTS)
 Art. 29 Abs. 3
 ...
 Art. 33 Abs. 5
 ...
 
-4. Verkehrszulassungsverordnung vom 27. Oktober 197620 (VZV)
+4. Verkehrszulassungsverordnung vom 27. Oktober 197621 (VZV)
 Art. 63
 Aufgehoben
 Art. 64 Abs. 2 und 3
@@ -784,9 +788,9 @@ Art. 71 Abs. 1 Bst. a
 ...
 Art. 84 Abs. 3
 ...
-18
 19
 20
+21
 
 12
 
@@ -798,10 +802,10 @@ Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
 514.31
 
-Art. 151g
+Art. 151g22
 ...
 
-5. Verordnung vom 25. November 199821 über die
+5. Verordnung vom 25. November 199823 über die
 Personenbeförderungskonzession (VPK)
 Art. 25a
 ...
@@ -812,18 +816,20 @@ Art. 27
 Art. 31 Abs. 2
 ...
 
-6. Trolleybus-Verordnung vom 6. Juli 195122
+6. Trolleybus-Verordnung vom 6. Juli 195124
 Art. 15 Abs. 5
 ...
 
-7. Chauffeurverordnung vom 19. Juni 199523
+7. Chauffeurverordnung vom 19. Juni 199525
 Art. 4 Abs. 2 Bst. c
 ...
 
-21
 22
 23
+24
+25
 
+AS 2005 1587
 SR 744.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 744.211. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 822.221. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.

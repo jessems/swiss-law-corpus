@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)"
 short: "OVCC"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050301-fr-pdf-a.pdf"
+version: "2005-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les véhicules automobiles de la Confédération
 et leurs conducteurs
 (OVCC)
-du 23 février 2005 (Etat le 29 mars 2005)
+du 23 février 2005 (Etat le 5 avril 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
