@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/16"
 title: "Verordnung vom 7. Dezember 1998 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/16/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-16-20030701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/16/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-16-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 7. Dezember 1998 (Stand am 24. Juni 2003)
+vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2, 60 Absatz 4, 63, 64 Absatz 2, 65 Absatz 2
-und 177 des Landwirtschaftsgesetzes1,
+und 177 des Landwirtschaftsgesetzes vom 29. April 19981,
 verordnet:
 
 1. Abschnitt: Rebpflanzungen
@@ -32,9 +32,7 @@ Rebfläche
 bewirtschaftete Fläche.
 2 Als zusammenhängend bepflanzt gilt die Fläche, wenn der Standraum des einzel-
 
-nen Rebstockes höchstens 3 m2 beträgt; in besonderen Fällen, wie bei starken
-Hanglagen oder speziellen Erziehungsformen, kann der Kanton einen grösseren
-Standraum vorsehen.
+nen Rebstockes höchstens 3 m2 beträgt; in besonderen Fällen, wie bei starken Hanglagen oder speziellen Erziehungsformen, kann der Kanton einen grösseren Standraum vorsehen.
 Art. 2
 
 Neuanpflanzung
@@ -84,11 +82,13 @@ SR 910.1
 Landwirtschaft
 
 4 Für einmalige Neuanpflanzungen auf einer Fläche von höchstens 400 m2, deren
-Produkte ausschliesslich dem privaten Eigengebrauch der Bewirtschafterin oder des
-Bewirtschafters dienen, ist keine Bewilligung erforderlich. Der Kanton kann jedoch
-die Meldepflicht vorsehen.
-5 Der Kanton regelt das Bewilligungs- und das Meldeverfahren. Er sieht für das Bewilligungsverfahren vor, dass die kantonalen Fachstellen für Natur- und Landschaftsschutz angehört werden.
 
+Produkte ausschliesslich dem Eigengebrauch der Bewirtschafterin oder des Bewirtschafters dienen, ist keine Bewilligung erforderlich, sofern die Bewirtschafterin oder
+der Bewirtschafter keine anderen Reben besitzt oder bewirtschaftet. Der Kanton
+kann jedoch eine kleinere Fläche festlegen und die Meldepflicht vorschreiben.2
+5 Der Kanton regelt das Bewilligungs- und das Meldeverfahren. Er sieht für das
+
+Bewilligungsverfahren vor, dass die kantonalen Fachstellen für Natur- und Landschaftsschutz angehört werden.
 Art. 3
 
 Erneuerung von Rebflächen
@@ -153,16 +153,22 @@ g.
 gegebenenfalls den Ausschluss der Rebfläche von der gewerblichen Weinerzeugung.
 
 2 Die Kantone können weitere Daten erheben.
-3 Sie können auf das Erfassen von Rebflächen, die nach Artikel 2 Absatz 4 gepflanzt
-
-wurden, verzichten.
-4 Der Rebbaukataster ist jährlich zu aktualisieren.
 
 2
+
+2
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4915).
 
 916.140
 
 Weinverordnung
+
+3 Sie können auf das Erfassen von Rebflächen, die nach Artikel 2 Absatz 4 gepflanzt
+
+wurden, verzichten.
+4 Der Rebbaukataster ist jährlich zu aktualisieren.
 
 Art. 5
 
@@ -182,7 +188,9 @@ c.
 
 für die das Bundesamt für Landwirtschaft (Bundesamt) vor 1999 die Neuanpflanzung bewilligt hat und die innerhalb von zehn Jahren seit der Bewilligung bepflanzt wurden.
 
-2 Wird die Bewirtschaftung einer Rebfläche während mehr als zehn Jahren unterbrochen, so fällt die Zulassung dahin.
+2 Wird die Bewirtschaftung einer Rebfläche während mehr als zehn Jahren unter-
+
+brochen, so fällt die Zulassung dahin.
 3 Der Verkauf von Wein sowie von Trauben oder Traubenmost zum Zweck der
 
 Weinerzeugung ist verboten, wenn diese Produkte von Rebflächen stammen, die zur
@@ -233,15 +241,14 @@ Eigenschaften der daraus hergestellten Weine geprüft.
 
 Landwirtschaft
 
-Abschnitt 1a:2 Umstellung der Rebflächen für das Jahr 2004
+Abschnitt 1a:3 Umstellung von Rebflächen für die Jahre 2004–20114
 Art. 7a
 
 Umstellungsbeiträge
 
-1 Unter Vorbehalt des Inkrafttretens der neuen Bestimmungen (Art. 66 LwG, AP
+1 Im Rahmen des verfügbaren Kredits können Beiträge für die Umstellung von
 
-2007)3, die den Bund zur Unterstützung der Umstellungen im Rebbau ermächtigen,
-können im Rahmen des verfügbaren Kredits Beiträge für die Umstellung von Rebflächen gewährt werden in Kantonen, die:
+Rebflächen gewährt werden in Kantonen, die:5
 a.
 
 für gerodete Rebsorten einen Höchstertrag festlegen, der mindestens
@@ -259,10 +266,10 @@ Rebsorten von der Gewährung der Umstellungsbeiträge ausschliessen, die
 für die Boden- oder Klimaverhältnisse der Produktionszone nicht geeignet
 sind oder bei denen die Gefahr besteht, dass der resultierende Wein der erwarteten Qualität nicht entspricht.
 
-2 Als Umstellung gilt die Rodung der Rebsorten Chasselas und Müller-Thurgau
+2 Als Umstellung gilt die Rodung der Rebsorten Chasselas und Müller-Thurgau nach
 
-nach der Ernte und ihr Ersatz durch andere Rebsorten im Verlauf des Folgejahres;
-das Aufpfropfen gilt ebenfalls als Umstellung.
+der Ernte und ihr Ersatz durch andere Rebsorten im Verlauf des Folgejahres; das
+Aufpfropfen gilt ebenfalls als Umstellung.
 3 Die betreffenden Rebflächen müssen für die gewerbliche Weinerzeugung bestimmt
 
 sein.
@@ -272,7 +279,8 @@ Art. 7b
 
 Beitragsberechtigte
 
-Anspruch auf Beiträge haben Bewirtschafterinnen bzw. Bewirtschafter oder Eigentümerinnen bzw. Eigentümer von Grundstücken, die ihre Rebflächen nach Artikel 7a umstellen.
+Anspruch auf Beiträge haben Bewirtschafterinnen bzw. Bewirtschafter oder Eigentümerinnen bzw. Eigentümer von Grundstücken, die ihre Rebflächen nach Artikel 7a
+umstellen.
 Art. 7c
 
 Beiträge
@@ -284,8 +292,9 @@ Hangneigung < 30 %
 Hangneigung 30–50 %
 Hangneigung > 50 % und Terrassenlagen
 
-2
 3
+4
+5
 
 4
 
@@ -295,14 +304,17 @@ Hangneigung > 50 % und Terrassenlagen
 
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003
 1757).
-BBl 2002 4870
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
 
 916.140
 
 Weinverordnung
 
 2 Als Terrassenlagen gelten alle Rebflächen im Sinne von Artikel 37 Absatz 2 der
-Direktzahlungsverordnung vom 7. Dezember 19984.
+Direktzahlungsverordnung vom 7. Dezember 19986.
 
 Art. 7d
 
@@ -312,19 +324,18 @@ Verteilung der verfügbaren Finanzmittel unter den Kantonen
 
 gen Gebiet im Jahr 2000 vorhandenen Rebflächen der Rebsorten Chasselas und
 Müller-Thurgau verteilt.
-2 Hat ein Kanton am 15. Oktober 2003 nicht sämtliche ihm zugeteilten Mittel für das
-Folgejahr verwendet, verteilt das Bundesamt den Restbetrag unter den Kantonen, die
-nicht alle Gesuche berücksichtigen konnten.
+2 Hat ein Kanton am 15. Mai nicht die gesamten ihm zugeteilten Mittel für das
 
+Folgejahr verwendet, verteilt das Bundesamt den Restbetrag unter den Kantonen, die
+nicht alle Gesuche berücksichtigen konnten.7
 Art. 7e
 
 Gesuche
 
-1 Im Hinblick auf die Umsetzung der neuen Bestimmungen, die den Bund zur Unter-
+1 Das Gesuch ist dem Kanton spätestens am 15. April des der Erneuerung vorange-
 
-stützung der Umstellungen im Rebbau (Entwurf Art. 66 LwG)5 ermächtigen, sind
-die Gesuche bis spätestens am 15. September 2003 beim kantonalen Amt für Rebbau
-einzureichen.
+henden Jahres einzureichen; es kann frühestens am vom Kanton festgelegten Datum
+eingereicht werden.8
 2 Das Beitragsgesuch muss die folgenden Angaben enthalten:
 
 a.
@@ -363,19 +374,22 @@ Art. 7f
 
 Berücksichtigung und Behandlung der Gesuche
 
-1 Die Gesuche werden in der Reihenfolge ihres Eingangs beim kantonalen Amt für
+1 Die Gesuche werden in der Reihenfolge ihres Eingangs beim Kanton berücksich-
 
-Rebbau berücksichtigt, bis der jährlich verfügbare Kredit erschöpft ist. Massgebend
-ist der Poststempel oder der Eingangsvermerk des kantonalen Amts für Rebbau.
-2 Am Tag, an dem der Kredit erschöpft sein wird, erfolgt die Verteilung des Rest-
+tigt, bis der jährlich verfügbare Kredit ausgeschöpft ist. Massgebend ist der Poststempel oder der Eingangsvermerk des Kantons.9
 
-betrages nach den in den Gesuchen angegebenen Flächen in aufsteigender Reihenfolge. Betreffen die letzten Gesuche, die berücksichtigt werden können, Flächen von
-derselben Grösse, wird der Restbetrag zu gleichen Teilen auf diese Flächen verteilt.
-4
-5
+6
+7
+8
+9
 
 SR 910.13
-BBl 2002 4870
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
 
 5
 
@@ -383,26 +397,31 @@ BBl 2002 4870
 
 Landwirtschaft
 
+2 Am Tag, an dem der Kredit erschöpft sein wird, erfolgt die Verteilung des Rest-
+
+betrages nach den in den Gesuchen angegebenen Flächen in aufsteigender Reihenfolge. Betreffen die letzten Gesuche, die berücksichtigt werden können, Flächen von
+derselben Grösse, wird der Restbetrag zu gleichen Teilen auf diese Flächen verteilt.
 3 Der Kanton prüft die Gesuche und legt den Gesamtbetrag der Beiträge pro Gesuch
 
 fest.
-4 Die Kantone können die überzähligen Gesuche als Eingaben für das Folgejahr be-
+4 Die Kantone können die überzähligen Gesuche als Eingaben für das Folgejahr
 
-trachten.
-Art. 7g
+betrachten.
+Art. 7g10
 
 Meldung an das Bundesamt
 
-Bis spätestens am 15. Oktober 2003 melden die Kantone dem Bundesamt den Gesamtbetrag der Beiträge, die sie gewähren werden, sowie die fehlenden Beträge für
-Gesuche, die nicht berücksichtigt werden konnten.
+Bis spätestens am 15. Mai des der Umstellung vorangehenden Jahres melden die
+Kantone dem Bundesamt den Gesamtbetrag der Beiträge, die sie gewähren werden,
+sowie die fehlenden Beträge für Gesuche, die nicht berücksichtigt werden konnten.
 Art. 7h
 
 Nachweise
 
-1 Die Nachweise für die Umstellung sind dem kantonalen Amt für Rebbau bis spä-
+1 Der Bewirtschafter oder die Bewirtschafterin bzw. der Eigentümer oder die Eigen-
 
-testens Ende Juli 2004 zu erbringen. Die folgenden Unterlagen müssen eingereicht
-werden:
+tümerin übermittelt dem Kanton bis spätestens Ende Juli des Umstellungsjahres
+Unterlagen, die beweisen, dass die Umstellung erfolgt ist. Diesen sind beizulegen:
 a.
 
 eine Abrechnung, in der für jede Rebfläche die Ersatzsorte und die erneuerte
@@ -410,27 +429,49 @@ Fläche angegeben werden;
 
 b.
 
-eine Kopie der Rechnung der Rebschule.
+eine Kopie der Rechnung der Rebschule.11
 
 2 Die Kantone prüfen die eingereichten Unterlagen und passen gegebenenfalls die
 
 Höhe der Beiträge an.
-Art. 7i
+Art. 7i12
 
 Überweisung der Beiträge
 
 1 Das Bundesamt richtet den Beitragsberechtigten die Beiträge bis spätestens Ende
 
-Dezember 2004 aus.
-2 Die Kantone übermitteln dem Bundesamt bis spätestens Ende September 2004 die
+des Umstellungsjahres aus.
+2 Die
 
-definitiven Entscheide und eine Sammelliste, die mindestens den Namen der Gesuchstellerin bzw. des Gesuchstellers, das Datum des Gesuchs, die betreffende Fläche sowie die Hangkategorie, die gerodete Rebsorte und die Ersatzrebsorte enthält.
-Art. 7j
+Kantone übermitteln dem Bundesamt bis spätestens Ende September des
+Umstellungsjahres die definitiven Entscheide und eine Sammelliste, die mindestens
+den Namen der Gesuchstellerin bzw. des Gesuchstellers, das Datum des Gesuchs,
+die betreffende Fläche sowie die Hangkategorie, die gerodete Rebsorte und die
+Ersatzsorte angibt.
+
+10
+11
+12
+
+6
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
+
+916.140
+
+Weinverordnung
+
+Art. 7j13
 
 Aufsicht
 
 Das Bundesamt kann jederzeit bei den Beitragsberechtigten Kontrollen durchführen.
-Es benachrichtigt vorgängig das kantonale Amt für Rebbau.
+Es benachrichtigt vorgängig den Kanton.
 
 2. Abschnitt: Weinlesekontrolle
 Art. 8
@@ -444,13 +485,7 @@ dukten, die von Pflanzungen nach Artikel 2 Absatz 4 stammen.
 
 a.
 
-6
-
 den Rebbewirtschafter oder die Rebbewirtschafterin;
-
-916.140
-
-Weinverordnung
 
 b.
 
@@ -484,48 +519,16 @@ Meldung und Bericht
 
 1 Die Kantone melden dem Bundesamt bis Ende November die statistischen Anga-
 
-ben nach der Verordnung vom 30. Juni 19936 über die Durchführung von statistischen Erhebungen des Bundes.
+ben nach der Verordnung vom 30. Juni 199314 über die Durchführung von statistischen Erhebungen des Bundes.
 2 Das Bundesamt veröffentlicht jährlich einen Bericht über die Mengen und Quali-
 
 täten der Traubenernte nach Kantonen und nach den hauptsächlichen Rebsorten.
 
-3. Abschnitt: Kennzeichnung und Klassierung
-Art. 10
+13
+14
 
-Ursprungsbezeichnung
-
-1 Die Ursprungsbezeichnung kennzeichnet Trauben, Traubenmost oder Wein von
-
-anerkannter Qualität, welche aus einem festgelegten geografischen Gebiet wie Kanton, Kantonsteil, Gemeinde, Lage, Schloss oder Weingut stammen.
-2 Weine mit Ursprungsbezeichnung dürfen nur aus Trauben hergestellt werden, die
-
-im entsprechenden Produktionsgebiet gewachsen sind und die Anforderungen der
-Kategorie 1 erfüllen (Art. 14).
-3 Die Kantone regeln die Anwendung der Ursprungsbezeichnungen. Sie legen die
-
-Produktionsgebiete und die zulässigen Mischverhältnisse fest.
-Art. 11
-
-Kontrollierte Ursprungsbezeichnung
-
-1 Die kontrollierte Ursprungsbezeichnung kennzeichnet Trauben, Traubenmost oder
-
-Wein von anerkannter Qualität, welche die Voraussetzungen für die Ursprungsbezeichnung sowie zusätzliche, vom Kanton festgelegte Anforderungen erfüllen.
-Diese umfassen mindestens:
-
-6
-
-a.
-
-die Abgrenzung der Produktionszonen;
-
-b.
-
-die Rebsorten;
-
-c.
-
-die Anbaumethoden;
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 bis zum
+31. Dez. 2011 (AS 2003 4915).
 SR 431.012.1
 
 7
@@ -534,41 +537,75 @@ SR 431.012.1
 
 Landwirtschaft
 
-d.
+3. Abschnitt: Kennzeichnung und Klassierung
+Art. 1015
+Art. 1116
 
-den natürlichen Mindestzuckergehalt;
+Kontrollierte Ursprungsbezeichnung
 
-e.
+1 Die
 
-den Höchstertrag pro Flächeneinheit;
+kontrollierte Ursprungsbezeichnung (KUB/AOC) kennzeichnet Trauben,
+Traubenmost und Qualitätsweine, welche:
+a.
 
-f.
+aus einem festgelegten geografischen Gebiet wie einem Kanton, Kantonsteil,
+einer Gemeinde, Lage, einem Schloss oder einem Weingut stammen;
 
-die Methoden der Weinbereitung;
+b.
 
-g.
+die Auflagen an die Kategorie 1 erfüllen;
 
-die Analyse und die sensorische Prüfung.
+c.
 
-2 Eine
+den zusätzlich vom Kanton festgelegten Anforderungen entsprechen, die
+mindestens die folgenden Kriterien umfassen:
+1. Abgrenzung der Produktionsgebiete;
+2. Rebsorten,
+3. Anbaumethoden,
+4. natürlicher Zuckergehalt,
+5. Höchstertrag pro Flächeneinheit,
+6. Methoden der Weinbereitung,
+7. Analyse und organoleptische Prüfung.
 
-kontrollierte Ursprungsbezeichnung darf nicht als Ursprungsbezeichnung
-nach Artikel 10 verwendet werden.
+2 Weine mit kontrollierter Ursprungsbezeichnung dürfen nur aus Trauben hergestellt
+
+werden, die im entsprechenden Produktionsgebiet gewachsen sind und die Anforderungen der Kategorie 1 erfüllen.
+3 Die betreffenden Kantone können eine kontrollierte Ursprungsbezeichnung über
+
+die kantonalen Grenzen hinaus ausdehnen, wenn die Rebfläche eine gut abgegrenzte
+geografische Einheit bildet.
 Art. 12
 
 Herkunftsbezeichnung
 
-1 Die Herkunftsbezeichnung kennzeichnet
+1 Die
 
-Trauben, Traubenmost oder Wein aus
+Herkunftsbezeichnung kennzeichnet Trauben, Traubenmost oder Wein aus
 einem bestimmten geografischen Gebiet. Als Herkunftsbezeichnung dient der Name
 des Landes oder eines Landesteils, dessen Ausdehnung grösser ist als die eines
 Kantons, oder eine traditionelle Bezeichnung, die sich auf ein geografisches Gebiet
 bezieht.
-2 Produkte mit Herkunftsbezeichnung dürfen nur aus Trauben hergestellt werden,
 
-die im entsprechenden Produktionsgebiet gewachsen sind und die Anforderungen
-der Kategorie 2 erfüllen (Art. 14).
+2 Produkte mit Herkunftsbezeichnung dürfen nur aus Trauben hergestellt werden, die
+
+im entsprechenden Produktionsgebiet gewachsen sind und die Anforderungen der
+Kategorie 2 erfüllen (Art. 14).
+
+15
+16
+
+8
+
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4915).
+
+916.140
+
+Weinverordnung
+
 3 Bezieht sich die traditionelle Bezeichnung auf Rebflächen, die innerhalb eines ein-
 
 zigen Kantons liegen, so kann dieser, im Rahmen der Anforderungen der Kategorie 2, die Produktionsbedingungen festlegen.
@@ -576,21 +613,35 @@ Art. 13
 
 Registrierung
 
-1 Die Kantone führen ein Verzeichnis der von ihnen geregelten Ursprungs- und Her-
+1 Die Kantone führen ein Verzeichnis der Produktionsgebiete für die von ihnen
 
-kunftsbezeichnungen. Sie übermitteln es dem Bundesamt.
-2 Das Bundesamt führt ein Verzeichnis der
-
-geschützten Weinbezeichnungen der
+geregelten kontrollierten Ursprungs- und Herkunftsbezeichnungen. Sie übermitteln
+dieses dem Bundesamt.17
+2 Das Bundesamt führt ein Verzeichnis der geschützten Weinbezeichnungen der
 
 Schweiz und veröffentlicht es regelmässig.
-Art. 14
+Art. 1418
 
 Klassierung
 
-1 Für die Einteilung in die Kategorien dürfen die Traubenposten folgende natür-
+1 Die Traubenposten werden in drei Kategorien eingeteilt:
 
-lichen Mindestzuckergehalte (% Brix) nicht unterschreiten:
+a.
+
+1. Kategorie: Trauben, die zur Herstellung von Weinen mit kontrollierter Ursprungsbezeichnung verarbeitet werden können;
+
+b.
+
+2. Kategorie: Trauben, die zur Herstellung von Weinen mit Herkunftsbezeichnung verarbeitet werden können;
+
+c.
+
+3. Kategorie: Trauben, die zu Weinen ohne kontrollierte Ursprungs- oder
+Herkunftsbezeichnung verarbeitet werden können.
+
+2 Für die Einteilung in eine dieser drei Kategorien dürfen die Traubenposten folgen-
+
+de natürlichen Mindestzuckergehalte (% Brix) nicht unterschreiten:
 
 Kategorie 1
 Kategorie 2
@@ -600,15 +651,15 @@ weisse Gewächse
 
 rote Gewächse
 
-14,8% (60°Oe)
-14,4% (58°Oe)
-13,6% (55°Oe)
+14,8 % (60°Oe)
+14,4 % (58°Oe)
+13,6 % (55°Oe)
 
-15,8% (65°Oe)
-15,2% (62°Oe)
-14,4% (58°Oe)
+15,8 % (65°Oe)
+15,2 % (62°Oe)
+14,4 % (58°Oe)
 
-2 Der Traubenertrag für die Kategorie 1 ist wie folgt begrenzt:
+3 Der Flächenertrag für die Kategorie 1 ist wie folgt begrenzt:
 weisse Gewächse
 
 rote Gewächse
@@ -629,20 +680,29 @@ l/m2 (Wein)
 
 0,96
 
-8
+4 Die Kantone können für die Kategorie 1 tiefere Ertragswerte festlegen und auch
+
+die Flächenerträge für die Kategorien 2 und 3 begrenzen.
+
+17
+18
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4915).
+
+9
 
 916.140
 
-Weinverordnung
+Landwirtschaft
 
-3 Die Kantone können für die Kategorie 1 tiefere Ertragswerte festlegen und auch
+5 Bei der Ertragsbeschränkung nach Traubengewicht in kg können die Kantone eine
 
-die Flächenerträge für die Kategorien 2 und 3 begrenzen.
-4 Bei der Ertragsbegrenzung nach Traubengewicht können die Kantone eine Tole-
-
-ranz von höchstens fünf Prozent vorsehen. Die in den Toleranzbereich fallende
+Toleranz von höchstens 5 Prozent vorsehen. Die in den Toleranzbereich fallende
 Menge muss nach Artikel 16 deklassiert werden.
-5 Die Kantone veröffentlichen ihre Regelungen über die Klassierung vor der Ernte.
+6 Die Kantone veröffentlichen ihre Regelungen über die Klassierung vor der Ernte.
 
 Art. 15
 
@@ -652,8 +712,8 @@ Getrennte Behandlung nach Qualitäten
 
 gen und Kategorien getrennt geerntet, verarbeitet und gelagert werden.
 2 Vorbehalten bleiben die Bestimmungen der Lebensmittelverordnung vom 1. März
-19957.
 
+199519.
 Art. 16
 
 Deklassierung
@@ -664,6 +724,7 @@ Bezeichnung oder Kategorie nicht, so wird er von der Verwendung der entsprechend
 4. Abschnitt: Qualitätsbestätigungen für die Ausfuhr
 Art. 17
 1 Für die Bestätigung der Qualität von Traubenmosten, Traubensäften und Weinen,
+
 die zur Ausfuhr bestimmt sind, ist das Bundesamt zuständig.
 2 Es regelt das Verfahren und die Methoden zur Untersuchung und Bestätigung der
 
@@ -675,33 +736,35 @@ Art. 18
 Ausnahmen von der Einfuhrbewilligungspflicht
 
 Keiner Generaleinfuhrbewilligung bedürfen:
-a.8 Einfuhren von Naturwein der Zolltarifnummern9 2204.1000 und 2950 und
-Traubenmosten der Zolltarifnummer 2204.3000;
-b.
 
-7
-8
-9
+19
+20
+
+10
+
+a.
+
+...20
+
+b.
 
 Einfuhren von Naturweinen der Zolltarifnummern 2204.2921, 2922, 2931
 und 2932 im Rahmen des «contingent particulier»;
 
-SR 817.02
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1097).
-SR 632.10; Anhang
-
-9
-
-916.140
-
 c.
-
-Landwirtschaft
 
 Einfuhren aus dem eigenen Rebberg nach Artikel 22;
 
-d.10 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150, ausgenommen Portwein.
+SR 817.02
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4915).
+
+916.140
+
+Weinverordnung
+
+d.21 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150, ausgenommen Portwein im Rahmen des präferenziellen
+Kontingents Nr. 115.
 Art. 19
 
 Einfuhrtoleranzen für Sendungen
@@ -724,7 +787,8 @@ die Einfuhr gewerbsmässig betreiben; und
 
 b.
 
-die Pflichten nach Artikel 68 des Landwirtschaftsgesetzes11 und der Verordnung vom 28. Mai 199712 über die Kontrolle des Handels mit Wein erfüllen.
+die Pflichten nach Artikel 68 des Landwirtschaftsgesetzes vom 29. April
+1998 und der Verordnung vom 28. Mai 199722 über die Kontrolle des Handels mit Wein erfüllen.
 
 2 Zollkontingentsanteile für das «contingent particulier» werden nur Personen zuge-
 
@@ -736,9 +800,8 @@ die Weine in Behältnissen mit einem Fassungsvermögen von mehr als
 
 b.
 
-den Wein einzig ihrer Privatkundschaft (einschliesslich Hoteliers und Restaurateure) liefern, welche die Weine für ihren persönlichen Bedarf oder
-zum Ausschank in ihrem Restaurant oder Hotel unter Ausschluss jeglichen
-Handels kaufen.
+den Wein einzig ihrer Privatkundschaft (einschliesslich Hoteliers und Restaurateure) liefern, welche die Weine für ihren persönlichen Bedarf oder zum
+Ausschank in ihrem Restaurant oder Hotel unter Ausschluss jeglichen Handels kaufen.
 
 Art. 21
 
@@ -750,26 +813,27 @@ für das gemeinsame Zollkontingent für Weisswein und
 Rotwein (ohne das «contingent particulier» nach Absatz 3) werden in der Reihenfolge der Annahme der Einfuhrdeklarationen zugeteilt.
 
 2 Auf eine Regelung zur Verteilung des Traubensaftkontingentes wird verzichtet.
-
-10
-11
-12
-
-10
-
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1097).
-SR 910.1
-SR 916.146
-
-916.140
-
-Weinverordnung
-
 3 Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich
 
 10 000 hl werden gemäss dem französisch-schweizerischen Protokoll vom 11. Juni
-196513 betreffend die Verwaltung des für die Belieferung der schweizerischen Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die
+196523 betreffend die Verwaltung des für die Belieferung der schweizerischen
+
+21
+22
+23
+
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 1097). Fassung gemäss Ziff. I
+der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4915).
+SR 916.146
+SR 0.946.293.492.1
+
+11
+
+916.140
+
+Landwirtschaft
+
+Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die
 Einfuhren werden dem Zollkontingent nicht angerechnet.
 Art. 22
 
@@ -790,43 +854,10 @@ dem Bundesamt mit dem Gesuch um Einfuhren zum KZA ein amtlich beglaubigter Eigen
 
 2 Die Einfuhren werden dem Zollkontingent nicht angerechnet.
 
-Art. 2314
+Art. 2324
 
-6. Abschnitt: Rebbaufonds
+6. Abschnitt:25 ...
 Art. 24
-1 Das Bundesamt verwaltet den Rebbaufonds.
-2 Der
-
-Rebbaufonds dient, im Rahmen der bewilligten Kredite, zur ergänzenden
-Finanzierung:
-
-13
-14
-15
-
-a.
-
-der Massnahmen zur Erhaltung der Rebflächen, insbesondere der Direktzahlungen zu Gunsten von Steil- und Terrassenlagen;
-
-b.
-
-der Förderung des Absatzes von Produkten des Weinbaus nach der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 199815, die
-Absatzförderung von Wein beschränkt sich auf die Ausfuhr;
-
-c.
-
-des ungedeckten Aufwandes des Bundesamtes für Qualitätsbestätigungen
-nach Artikel 17.
-
-SR 0.946.293.492.1
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1097).
-SR 916.010
-
-11
-
-916.140
-
-Landwirtschaft
 
 7. Abschnitt: Schlussbestimmungen
 Art. 25
@@ -835,44 +866,52 @@ Vollzug
 
 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 betraut sind.
-Art. 26
+Art. 2626
 
-Übergangsbestimmungen für die Einfuhr
+Übergangsbestimmung zur Änderung vom 26. November 2003
 
-1 Das Zollkontingent für Weisswein wird bis zum 31. Dezember 2000 nach dem
+1 Die Kantone müssen die Bestimmungen betreffend die Ursprungsbezeichnungen
 
-Weinstatut vom 23. Dezember 197116 verteilt. Das Bundesamt schreibt die Versteigerung im Schweizerischen Handelsamtsblatt aus. Es setzt die Gebotsfrist sowie die
-Höchstmenge fest.
-2 Die Resultate der Versteigerung werden von der Bewilligungsstelle im Schweizerischen Handelsamtsblatt veröffentlicht. Veröffentlicht werden:
+bis spätestens am 1. Januar 2008 aufheben.
+2 Die besonderen Bestimmungen, die in den Artikeln 7a bis 7j der Änderung vom
 
-a.
+28. Mai 200327 der Weinverordnung vom 7. Dezember 1998 festlegt sind, gelten für
+die Umstellungen des Jahres 2004.
 
-der Name sowie der Sitz oder Wohnsitz des Importeurs;
+24
+25
+26
+27
 
-b.
+12
 
-die zugeteilte Menge.
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1097).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4915).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4915).
+AS 2003 1757
 
-3 Das Zollkontingent für Rotwein wird bis zum 31. Dezember 2000 nach dem Wein-
+916.140
 
-statut verteilt. Auf Grund der von der Zollverwaltung übermittelten Daten kann das
-Bundesamt die Zollverwaltung unmittelbar vor der Ausschöpfung des Zollkontingents mit der Erhebung des AKZA beauftragen. Über die Zulassung zum Kontingentszollansatz entscheidet das Bundesamt. Es beauftragt die Zollverwaltung mit der
-Rückerstattung oder dem Nachbezug.
-Art. 27
+Weinverordnung
 
-Bisheriger Rebbaufonds
-
-Die Mittel des bisherigen Rebbaufonds werden auf den 1. Januar 1999 in den neuen
-Rebbaufonds übergeführt.
+Art. 2728
 Art. 28
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-16
+28
 
-12
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4915).
 
-[AS 1972 54, 1976 2042, 1980 355 Ziff. I 2, 1981 362, 1987 2492, 1993 1462,
-1995 2002, 1996 3087, 1997 1182 Art. 15]
+13
+
+916.140
+
+14
+
+Landwirtschaft
