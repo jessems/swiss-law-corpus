@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Verordnung des VBS vom 31. Oktober 2001 über Dopingmittel und -methoden (Dopingmittelverordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS
 415.052.1
 
 (Dopingmittelverordnung)
-vom 31. Oktober 2001 (Stand am 28. Dezember 2001)
+vom 31. Oktober 2001 (Stand am 17. Dezember 2002)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 11c des Bundesgesetzes vom 17. März 19721 über die
@@ -42,10 +42,7 @@ Verbotene Mittel
 1 Mittel, die einer der folgenden Substanzklassen angehören, gelten im reglemen-
 
 tierten Wettkampfsport als unerlaubte Dopingmittel:
-a.
-
-Stimulanzien;
-
+a.2 stimulierende Substanzen;
 b.
 
 Narkoanalgetika;
@@ -60,13 +57,30 @@ Diuretika;
 
 e.
 
-Peptidhormone und analog wirkende Substanzen (Mimetics).
+Peptidhormone und analog wirkende Substanzen (Mimetics);
+
+f.3
+
+antiöstrogen wirkende Substanzen;
+
+g.4
+
+maskierende Substanzen.
 
 2 Die einzelnen verbotenen Mittel sind im Anhang aufgeführt.
 
 AS 2001 3319
 1
 SR 415.0
+2
+Fassung gemäss Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4033).
+3
+Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4033).
+4
+Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4033).
 
 1
 
@@ -81,14 +95,12 @@ Verbotene Methoden
 1 Im reglementierten Wettkampfsport ist die Anwendung folgender Methoden ver-
 
 boten:
-a.
-
-Blutdoping;
-
+a.5 Erhöhung der Sauerstoffübertragung;
 b.
 
-pharmakologische, chemische und physikalische Manipulation.
+pharmakologische, chemische und physikalische Manipulation;
 
+c.6 Gendoping.
 2 Die einzelnen verbotenen Methoden sind im Anhang aufgeführt.
 
 Art. 5
@@ -97,28 +109,35 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+5
+6
+
 2
+
+Fassung gemäss Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4033).
+Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4033).
 
 415.052.1
 
 Dopingmittelverordnung
 
-Anhang
+Anhang7
 (Art. 3 und 4)
 
-Verbotene Mittel und Methoden
 I. Liste der verbotenen Mittel in allen Sportarten
-1. Stimulanzien
+1. Stimulierende Substanzen
+Die verbotenen Substanzen in dieser Klasse beinhalten jeweils ihre Isomeren L und
+D.
+a. Stimulanzien
 Amfepramon
 Amfetamin
-Amineptin
 Amiphenazol
-Bambuterol
 Bromantan
-Bupropion
 Carphedon
 Cathin**
-Clenbuterol
+Clobenzorex
 Cropropamid
 Crotetamid
 Ephedrin**
@@ -129,8 +148,7 @@ Fencamfamin
 Fenetyllin
 
 Fenfluramin
-Fenoterol
-Formoterol***
+Fenproporex
 Heptaminol
 Koffein*
 Kokain
@@ -140,41 +158,41 @@ Mesocarb
 Metamfetamin
 Methoxyphenamin
 Methylendioxyamfetamin
+Methylendioxymetamfetamin
 Methylephedrin**
 Methylphenidat
 Nikethamid
+
 Norphenfluramin
 Parahydroxyamfetamin
-
 Pemolin
 Pentetrazol
 Phendimetrazin
+Phenmetrazin
 Phentermin
-Phenylephrin
 Phenylpropanolamin**
 Pholedrin
 Pipradrol
 Prolintan
 Propylhexedrin
 Pseudoephedrin**
-Reproterol
-Salbutamol***
-Salmeterol***
 Selegilin
 Strychnin
-Terbutalin***
 
-Bei Koffein wird eine Probe als positiv erachtet, wenn im Urin mehr als 12 µg/ml enthalten sind.
+Bei Koffein wird eine Probe als positiv erachtet, wenn im Urin mehr als 12 µg/ml
+enthalten sind.
 ** Für Cathin gilt eine Urinkonzentration von mehr als 5 µg/ml als positiv. Für Ephedrin
-und Methylephedrin gelten Urinkonzentrationen von mehr als 10 µg/ml als positiv. Für
-Phenylpropanolamin und Pseudoephedrin werden Urinkonzentrationen von mehr als 25
-µg/ml als positiv beurteilt.
-*** Siehe Regelung für Beta-2-Agonisten unter Ziffer 3b.
+und Methylephedrin gelten Urinkonzentrationen von mehr als 10 µg/ml als positiv.
+Für Phenylpropanolamin und Pseudoephedrin werden Urinkonzentrationen von mehr als
+25 µg/ml als positiv beurteilt.
+Bemerkungen: Alle Imidazolinderivate sind zur lokalen Anwendung zugelassen. Vasokonstriktoren dürfen zusammen mit Lokalanästhetika angewendet werden. Die lokale Anwendung
+(z. B. Auge, Nase, rektal) von Präparaten, welche Adrenalin enthalten, ist erlaubt. Die Anwendung von Bupropion, Synephrin und Phenylephrin ist erlaubt.
 *
 
-Bemerkungen: Alle Imidazolinderivate sind zur lokalen Anwendung zugelassen. Vasokonstriktoren dürfen zusammen mit Lokalanästhetika angewendet werden. Die lokale Anwendung
-(z.B. Auge, Nase, rektal) von Präparaten, welche Adrenalin und/oder Phenylephrin enthalten,
-ist erlaubt.
+7
+
+Fassung gemäss Ziff. II der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4033).
 
 3
 
@@ -182,11 +200,28 @@ ist erlaubt.
 
 Turnen und Sport
 
+b. Beta-2-Agonisten
+Bambuterol
+Formoterol*
+*
+
+Reproterol
+Salbutamol*
+
+Salmeterol*
+Terbutalin*
+
+Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind bei Asthma und
+Anstrengungsasthma zur Inhalation zugelassen (Meldung an den Vertrauensarzt der
+Fachkommission für Dopingbekämpfung). Bei Wettkämpfen muss der Sportler dafür
+besorgt sein, dass der Gebrauch dieser Medikamente mittels ärztlichem Attest durch
+einen Pneumologen oder einen Verbands- oder Mannschaftsarzt der zuständigen
+medizinischen Instanz vorgängig gemeldet wird.
+
 2. Narkoanalgetika
 Buprenorphin
 Dextromoramid
 Diamorphin (Heroin)
-*
 
 Hydrocodon
 Methadon
@@ -195,16 +230,17 @@ Morphin*
 Pentazocin
 Pethidin
 
+*
 Für Morphin gilt eine Urinkonzentration von mehr als 1 µg/ml als positiv.
-
 Bemerkungen: Folgende vornehmlich als Hustenmittel oder Schmerzmittel eingesetzte Substanzen sind erlaubt: Dextromethorphan, Dextropropoxyphen, Dihydrokodein, Ethylmorphin,
 Kodein, Pholcodin, Propoxyphen und Tramadol. Ebenfalls erlaubt ist das Antidiarrhoikum
 Diphenoxylat.
 
 3. Anabolika
-a. Anabole Steroide
+a. Anabol androgene Steroide
 Androstendiol
 Androstendion
+Bolasteron
 Boldenon
 Clostebol
 Danazol
@@ -212,8 +248,11 @@ Dehydrochlormethyltestosteron
 Dehydroepiandrosteron (DHEA)
 Dihydrotestosteron
 Drostanolon
-Fluoxymesteron
+*
 
+4
+
+Fluoxymesteron
 Formebolon
 Gestrinon
 Mesterolon
@@ -223,9 +262,10 @@ Methandriol
 Methyltestosteron
 Miboleron
 Nandrolon
-19-Norandrostendiol
 
+19-Norandrostendiol
 19-Norandrostendion
+Norboleton
 Norethandrolon
 Oxandrolon
 Oxymesteron
@@ -234,34 +274,30 @@ Stanozolol
 Testosteron*
 Trenbolon
 
-Bemerkungen: Um zu einer definitiven Beurteilung zu gelangen, können die individuellen
-Steroidprofile des Sportlers und/oder Bestimmungen der Isotopenverhältnisse berücksichtigt
-werden.
-*
-
-4
-
-Für Testosteron gilt: Ein im Urin vorliegendes Verhältnis von Testosteron (T) zu Epitestosteron (E) von mehr als 6 bedeutet einen Dopingverstoss, sofern nicht nachgewiesen ist,
-dass dieses erhöhte Verhältnis auf Grund einer physiologischen oder pathologischen Besonderheit des Sportlers (z.B. verminderte Epitestosteron-Ausscheidung, Androgenproduktion infolge eines Tumors oder enzymatischer Mängel) zustande kam. Im Falle eines
-T/E-Quotienten von mehr als 6 müssen in jedem Fall unter der Aufsicht der zuständigen
-medizinischen Instanz weitere medizinische Abklärungen erfolgen, bevor ein Entscheid
-gefällt wird. Dazu wird ein Gesamtbericht erstellt. Dieser berücksichtigt sowohl frühere
-als auch spätere Testergebnisse und die Resultate der endokrinologischen Untersuchung.
-Sind keine früheren Testergebnisse verfügbar, so muss der Sportler mindestens einmal pro
-Monat während 3 Monaten unangemeldet überprüft werden. Die Resultate dieser Tests
-sind im Gesamtbericht aufzuführen. Entzieht sich der Sportler einer Zusammenarbeit, so
-wird die Urinprobe als positiv erklärt.
+Für Testosteron gilt: Ein im Urin vorliegendes Verhältnis von Testosteron (T) zu
+Epitestosteron (E) von mehr als 6 bedeutet einen Dopingverstoss, sofern nicht nachgewiesen ist, dass dieses erhöhte Verhältnis auf Grund einer physiologischen oder
+pathologischen Besonderheit des Sportlers (z.B. verminderte EpitestosteronAusscheidung, Androgenproduktion infolge eines Tumors oder enzymatischer Mängel)
+zustande kam. Im Falle eines T/E-Quotienten von mehr als 6 müssen in jedem Fall unter
+der Aufsicht der zuständigen medizinischen Instanz weitere medizinische Abklärungen
+erfolgen, bevor ein Entscheid gefällt wird. Dazu wird ein Gesamtbericht erstellt. Dieser
+berücksichtigt sowohl frühere als auch spätere Testergebnisse und die Resultate der
+endokrinologischen Untersuchung. Sind keine früheren Testergebnisse verfügbar,
+so muss der Sportler mindestens einmal pro Monat während 3 Monaten unangemeldet
+überprüft werden. Die Resultate dieser Tests sind im Gesamtbericht aufzuführen.
+Entzieht sich der Sportler einer Zusammenarbeit, so wird die Urinprobe als positiv
+erklärt.
 
 415.052.1
 
 Dopingmittelverordnung
 
-b. Beta-2-Agonisten
+Bemerkungen: Um zu einer definitiven Beurteilung zu gelangen, können die individuellen Steroidprofile des Sportlers und/oder Bestimmungen der Isotopenverhältnisse berücksichtigt werden.
+
+b. Andere anabol wirkende Substanzen
 Bambuterol
 Clenbuterol
 Fenoterol
 *
-
 °
 
 Formoterol*
@@ -271,14 +307,11 @@ Salbutamol*°
 Salmeterol*
 Terbutalin*
 
-Einzig Salbutamol, Salmeterol, Terbutalin und Formoterol sind bei Asthma und Anstrengungsasthma zur Inhalation zugelassen (Meldung an den Vertrauensarzt der Fachkommission für Dopingbekämpfung). Bei Wettkämpfen muss der Sportler dafür besorgt sein, dass
-der Gebrauch dieser Medikamente mittels ärztlichem Attest durch einen Pneumologen
-oder einen Verbands- oder Mannschaftsarzt der zuständigen medizinischen Instanz vorgängig gemeldet wird.
-Für Salbutamol gilt eine UrinkonzentratioQ YRQ PHKU DOV  JPO DOV YHUERWHQ XQG ZLUG
-als Anabolika-Missbrauch beurteilt.
+siehe Regelung bei I.1.b. Beta-2-Agonisten.
+Für Salbutamol gilt eine Urinkonzentration von nicht sulfatiertem Salbutamol von mehr
+DOV
 
-Bemerkung: Da Beta-2-Agonisten auch stimulierende Eigenschaften besitzen, werden sie auch
-unter den Stimulanzien aufgeführt.
+JPODOVYHUERWHQXQGZLUGDOV$QDEROLND0LVVEUDXFKEHXUWHLOW
 
 4. Diuretika
 Acetazolamid
@@ -307,20 +340,22 @@ Choriongonadotropin (HCG)*
 hypophysäre und synthetische
 Gonadotropine*
 Corticotropin (ACTH, Tetracosactid)
-Somatotropin (HGH)
+Wachstumshormon (HGH)
+*
+**
 
-insulinähnliches Wachstumshormon
+insulinähnliche Wachstumsfaktoren
 (IGF-1)
 Erythropoietin (EPO)
 Insulin**
-Aromatasehemmer*
 
-*
-
-Nur für Männer verboten. Nur für Männer verboten sind auch: Clomiphen, Cyclofenil,
-Tamoxifen (Mimetics).
-** Insulin ist zur Behandlung eines insulinpflichtigen Diabetes erlaubt. Eine derartige Behandlung muss durch einen Endokrinologen oder einen Mannschaftsarzt der zuständigen
-medizinischen Instanz gemeldet werden.
+Nur für Männer verboten.
+Insulin ist zur Behandlung eines insulinpflichtigen Diabetes erlaubt. Der Begriff
+«insulinpflichtig» wird gebraucht, um eine Art Diabetes zu beschreiben, die eine
+Behandlung mit Insulin verlangt und die von einer dazu qualifizierten Fachperson
+diagnostiziert wurde. Dies wird stets für Diabetes des Typs I und manchmal auch des
+Typs II der Fall sein.
+Eine derartige Behandlung muss durch einen Endokrinologen oder einen Mannschaftsarzt der zuständigen medizinischen Instanz gemeldet werden.
 
 Alle Releasingfaktoren für die oben genannten Peptidhormone sowie deren Analoge
 sind ebenfalls verboten.
@@ -333,40 +368,69 @@ im Urin eines Sportlers bedeutet einen Dopingverstoss, sofern nicht bewiesen wer
 
 Turnen und Sport
 
-II. Liste der verbotenen Methoden in allen Sportarten
-1. Blutdoping
-Blutdoping ist die Verabreichung von Blut, roten Blutkörperchen (Erythrozyten)
-und/oder von analogen Produkten. Diesem Verfahren kann eine Blutentnahme bei
-den Sporttreibenden vorausgehen, welche anschliessend in blutarmem Zustand weitertrainieren.
-2. Andere Manipulationen des Blutes
-Zum Beispiel die Verabreichung von künstlichen Sauerstoffträgern oder Plasmaexpandern.
-3. Pharmakologische, chemische und physikalische Manipulation
-Pharmakologische, chemische und physikalische Manipulation bedeutet:
+6. Antiöstrogen wirkende Substanzen
+Clomifen*
+*
+
+Cyclofenil*
+
+Tamoxifen*
+
+Nur für Männer verboten.
+
+7. Maskierende Substanzen
+Maskierende Substanzen können potentiell die Ausscheidung verbotener Substanzen
+beeinträchtigen oder ihr Vorliegen im Urin oder anderen Dopingkontroll-Proben
+verdecken. Maskierende Substanzen sind:
 a.
 
-Austausch und/oder Veränderung der Dopingkontroll-Proben;
+Diuretika;
 
 b.
 
-Verdünnen mit Wasser oder anderen Flüssigkeiten;
+Epitestosteron*;
 
 c.
 
-Katheterisierung;
+Probenecid;
 
 d.
+*
 
-Beeinflussung der renalen Stoffausscheidung mit Substanzen wie z.B. Probenecid;
+Plasmaexpander wie z. B. Hydroxyethylstärke (HES).
+Eine allfällig höhere Konzentration an Epitestosteron als 200 ng/ml im Urin gilt als
+Dopingverstoss, sofern nicht nachgewiesen werden kann, dass der erhöhte Wert
+natürlichen Ursprungs ist. Zur Abklärung kann die Isotopen-Massenspektrometrie
+(IRMS) verwendet werden. Sind die Ergebnisse der IRMS nicht schlüssig, hat die
+zuständige medizinische Instanz weitere Abklärungen zu treffen, bevor die Probe als
+positiv erklärt wird.
 
-e.
+II. Liste der verbotenen Methoden in allen Sportarten
+1. Erhöhung der Transportkapazität für Sauerstoff
+a. Blutdoping
+Blutdoping ist die Verabreichung von Blut in jeglicher Form (autolog, homolog
+oder heterolog) und von Produkten auf der Basis von roten Blutkörperchen
+(Erythrozyten) unabhängig deren Herkunft. Ausgenommen sind medizinisch indizierte, therapeutische Zwecke.
+b. Andere Produkte
+Die Anwendung von Produkten, die die Sauerstoffaufnahme, den Sauerstofftransport oder die Sauerstoffabgabe erhöhen wie z.B. modifizierte Hämoglobinpräparate
+(menschlichen, tierischen oder synthetischen Ursprungs), Perfluorane und Efaproxiral (RSR 13).
+2. Pharmakologische, chemische und physikalische Manipulation
+Pharmakologische, chemische und physikalische Manipulation ist der Gebrauch von
+Substanzen und Methoden (einschliesslich maskierende Substanzen unter I.7.), welche die Integrität oder Gültigkeit einer Dopingkontroll-Probe verändern oder bei
+welchen eine Veränderung der Probe erwartet werden kann. Dies kann sein (nicht
+abschliessende Aufzählung): Katheterisierung; Austausch und/oder Veränderung der
+Dopingkontroll-Probe, Beeinflussung der renalen Stoffausscheidung und die Beeinflussung der Messergebnisse für Testosteron und Epitestosteron (s. I.7.).
 
-Beeinflussung der Messergebnisse für Testosteron und Epitestosteron, z.B.
-durch Bromantan;
+6
 
-f.
+415.052.1
 
-Beeinflussung des Verhältnisses Testosteron/Epitestosteron durch Zufuhr
-von Epitestosteron.
+Dopingmittelverordnung
+
+3. Gendoping
+Unter Gendoping wird jede nicht medizinisch indizierte Verwendung von Genen,
+Bestandteilen von Genen und/oder Zellen verstanden, die potentiell die sportliche
+Leistung erhöhen können.
 
 III. Liste der verbotenen Mittel für bestimmte Sportarten
 In den folgenden Sportarten, bei denen Konzentration und innere Ruhe eine Rolle
@@ -379,19 +443,26 @@ Bisoprolol
 Bunolol
 Carteolol
 
-6
-
+Carvedilol
 Celiprolol
 Esmolol
 Labetalol
 Levobunolol
 Metipranolol
 Metoprolol
-Nadolol
 
+Nadolol
 Nebivolol
 Oxprenolol
 Pindolol
 Propranolol
 Sotalol
 Timolol
+
+7
+
+415.052.1
+
+8
+
+Turnen und Sport
