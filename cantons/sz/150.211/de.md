@@ -1,0 +1,92 @@
+---
+jurisdiction: "SZ"
+number: "150.211"
+title: "Regierungsratsbeschluss über den Amtseinweis und die Vereidigung von Bezirks- und Gemeindebehörden"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/81609/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16556"
+format: "pdf"
+---
+
+150.211
+Regierungsratsbeschluss über den Amtseinweis und die Vereidigung von Bezirks1
+und Gemeindebehörden
+(Vom 6. Mai 1974)
+
+Der Regierungsrat des Kantons Schwyz,
+gestützt auf die §§ 61, 66 und 98 des Gesetzes vom 29. Oktober 1969 über die
+2
+Organisation der Gemeinden und Bezirke,
+
+beschliesst:
+§1
+
+3
+
+Die Bezirksammänner werden vom Vorsteher des Justizdepartements, die Gemeindepräsidenten und Notare vom Bezirksammann in das Amt eingewiesen
+und vereidigt.
+§2
+1
+
+Der Amtseinweis wird durch eine Einweisungsurkunde festgestellt.
+Darin werden die vom Amtsvorgänger dem Nachfolger direkt übergebenen
+Akten, Wertsachen, Stempel usw. aufgeführt. Überdies wird die vollzogene
+Vereidigung vorgemerkt.
+2
+
+§3
+Die Eides- oder Gelöbnisformel lautet:
+«Ich schwöre (gelobe), die mir nach Verfassung, Gesetz, Verordnung und Weisungen der vorgesetzten Behörden obliegenden Pflichten gewissenhaft, verschwiegen und ohne Ansehen der Person zu erfüllen, Geschenke weder mittelbar
+noch unmittelbar anzunehmen und alles zu tun, was zum Gemeinwohl gereichen
+mag.»
+§4
+
+4
+
+Die vereidigten Bezirksammänner und Gemeindepräsidenten verwenden bei der
+Vereidigung der Mitglieder und der Schreiber ihrer Behörden die gleiche Eidesoder Gelöbnisformel und halten die erfolgte Vereidigung in einem Protokoll fest.
+§5
+
+5
+
+1
+
+Die Einweisungsurkunde wird vierfach ausgefertigt und vom bisherigen und
+vom neuen Präsidenten sowie von der Person, die den Amtseinweis vornimmt,
+unterzeichnet.
+2
+Je ein Exemplar der Einweisungsurkunde erhalten:
+- der Regierungsrat
+- die Bezirks- oder Gemeindekanzlei
+SRSZ 31.1.2000
+
+1
+
+150.211
+-
+
+der abtretende Präsident
+der neugewählte Präsident
+
+§6
+1
+2
+
+1
+
+Dieser Beschluss tritt sofort in Kraft.
+Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+GS 16-414 mit Änderungen vom 20. August 1979 (GS 17-157) und vom 15. Dezember 1998
+(AbI 1998 1775).
+2
+GS 15-683.
+3
+Fassung vom 15. Dezember 1998; in Kraft getreten am 1. Januar 1999.
+4
+Fassung vom 15. Dezember 1998; in Kraft getreten am 1. Januar 1999.
+5
+Abs. 2 in der Fassung vom 15. Dezember 1998.
+
+2
