@@ -4,24 +4,23 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20010901-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Übereinkommen
-gegen Doping
-
 0.812.122.1
 
+Übereinkommen
+gegen Doping
 Abgeschlossen in Strassburg am 16. November 1989
 Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 2. April 2002)
+(Stand am 29. Juli 2003)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -42,8 +41,6 @@ in Anbetracht dessen, dass staatliche Behörden und freiwillige Sportorganisatio
 einander ergänzende Verantwortung im Kampf gegen Doping im Sport tragen, insbesondere für die Gewähr, dass Sportveranstaltungen ordnungsgemäss und gestützt
 auf den Grundsatz des fairen Spiels durchgeführt werden, sowie für den Schutz der
 Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
-in der Erkenntnis, dass diese Behörden und Organisationen zu diesem Zweck auf
-allen geeigneten Ebenen zusammenarbeiten müssen;
 
 AS 1993 1238; BBl 1992 II 1345
 1
@@ -61,6 +58,8 @@ Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+in der Erkenntnis, dass diese Behörden und Organisationen zu diesem Zweck auf
+allen geeigneten Ebenen zusammenarbeiten müssen;
 unter Hinweis auf die Entschliessungen über Doping, die von der Konferenz der für
 den Sport zuständigen europäischen Minister angenommenen wurden, insbesondere
 unter Hinweis auf die Entschliessung Nr. 1, die auf der 6. Konferenz in Reykjavik
@@ -105,16 +104,15 @@ bedeutet «Sportler und Sportlerinnen» die Personen, die regelmässig an
 Sportveranstaltungen teilnehmen.
 
 (2) Bis eine Liste der verbotenen pharmakologischen Gruppen von Dopingwirkstoffen und Dopingmethoden von der beobachtenden Begleitgruppe nach Artikel 11
-Absatz 1 Buchstabe b bestätigt wird, gilt die Bezugsliste im Anhang zu diesem
-Übereinkommen.
-
 2
 
 Übereinkommen gegen Doping
 
-Art. 3
-
 0.812.122.1
+
+Absatz 1 Buchstabe b bestätigt wird, gilt die Bezugsliste im Anhang zu diesem
+Übereinkommen.
+Art. 3
 
 Innerstaatliche Koordinierung
 
@@ -160,15 +158,14 @@ den Abschluss von Vereinbarungen durch die Sportorganisationen fördern
 und erleichtern, wonach es erlaubt ist, ihre Mitglieder einem Test durch ordnungsgemäss befugte Dopingkontrollgruppen anderer Länder unterziehen zu
 lassen.
 
-(4) Die Vertragsparteien behalten sich das Recht vor, von sich aus in einer Verantwortung Vorschriften gegen Doping zu erlassen und Dopingkontrollen durchzuführen, sofern diese mit den einschlägigen Grundsätzen dieses Übereinkommens vereinbar sind.
-
 3
 
 0.812.122.1
 
-Art. 5
-
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+(4) Die Vertragsparteien behalten sich das Recht vor, von sich aus in einer Verantwortung Vorschriften gegen Doping zu erlassen und Dopingkontrollen durchzuführen, sofern diese mit den einschlägigen Grundsätzen dieses Übereinkommens vereinbar sind.
+Art. 5
 
 Laboratorien
 
@@ -214,7 +211,14 @@ medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung
 regionalen, nationalen und internationalen Sportorganisationen Forschungsarbeiten
 zur Aufstellung physiologischer und psychologischer Lehrprogramme auf wissenschaftlicher Grundlage anzuregen und zu fördern, welche die Unversehrtheit des
 menschlichen Körpers achten.
+
+4
+
+Übereinkommen gegen Doping
+
 Art. 7
+
+0.812.122.1
 
 Zusammenarbeit mit den Sportorganisationen bei den von ihnen
 zu ergreifenden Massnahmen
@@ -222,13 +226,6 @@ zu ergreifenden Massnahmen
 (1) Die Vertragsparteien verpflichten sich, ihre Sportorganisationen und über diese
 die internationalen Sportorganisationen zu ermutigen, alle in ihren Zuständigkeitsbereich fallenden geeigneten Massnahmen gegen Doping im Sport auszuarbeiten
 und anzuwenden.
-
-4
-
-Übereinkommen gegen Doping
-
-0.812.122.1
-
 (2) Zu diesem Zweck regen sie an, dass ihre nationalen Sportorganisationen ihre
 entsprechenden Rechte, Pflichten und Aufgaben klar herausstellen und aufeinander
 abstimmen, insbesondere durch Abstimmung ihrer
@@ -281,6 +278,11 @@ b)
 
 Vereinbarungen mit Sportorganisationen anderer Länder zu treffen, wonach
 es erlaubt ist, die in einem andern Land trainierenden Sportler und Sportlerinnen einem Test durch eine ordnungsgemäss befugte Dopingkontrollgruppe jenes Landes unterziehen zu lassen;
+5
+
+0.812.122.1
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 c)
 
@@ -290,12 +292,6 @@ d)
 
 die aktive Teilnahme der Sportler und Sportlerinnen selber am Kampf der
 internationalen Sportorganisationen gegen Doping zu fördern;
-
-5
-
-0.812.122.1
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 e)
 
@@ -345,17 +341,16 @@ Art. 10
 Beobachtende Begleitgruppe
 
 (1) Für die Zwecke dieses Übereinkommens wird hiermit eine beobachtende Begleitgruppe eingesetzt.
-(2) Jede Vertragspartei kann in dieser beobachtenden Begleitgruppe durch einen
-oder mehrere Delegierte vertreten sein. Jede Vertragspartei hat eine Stimme.
-(3) Jeder in Artikel 14 Absatz 1 bezeichnete Staat, der nicht Vertragspartei dieses
-Übereinkommens ist, kann in der Gruppe durch einen Beobachter vertreten sein.
-
 6
 
 Übereinkommen gegen Doping
 
 0.812.122.1
 
+(2) Jede Vertragspartei kann in dieser beobachtenden Begleitgruppe durch einen
+oder mehrere Delegierte vertreten sein. Jede Vertragspartei hat eine Stimme.
+(3) Jeder in Artikel 14 Absatz 1 bezeichnete Staat, der nicht Vertragspartei dieses
+Übereinkommens ist, kann in der Gruppe durch einen Beobachter vertreten sein.
 (4) Die beobachtende Begleitgruppe kann auf einstimmigen Beschluss jeden
 Nichtmitgliedstaat des Europarats, der nicht Vertragspartei dieses Übereinkommens
 ist, sowie jede einschlägige Sportorganisation oder andere Fachorganisation einladen, sich auf einer oder mehreren Sitzungen durch einen Beobachter vertreten zu
@@ -400,15 +395,14 @@ g)
 Vorschläge zur Verbesserung der Wirksamkeit dieses Übereinkommens
 machen.
 
-(2) In Erfüllung ihrer Aufgaben kann die beobachtende Begleitgruppe von sich aus
-Zusammenkünfte von Sachverständigengruppen veranlassen.
-
 7
 
 0.812.122.1
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+(2) In Erfüllung ihrer Aufgaben kann die beobachtende Begleitgruppe von sich aus
+Zusammenkünfte von Sachverständigengruppen veranlassen.
 Art. 12
 Nach jeder Sitzung erstattet die beobachtende Begleitgruppe dem Ministerkomitee
 des Europarats Bericht über ihre Arbeit und über die Wirkungsweise des Übereinkommens.
@@ -433,6 +427,11 @@ Schlussklauseln
 Art. 14
 (1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, für andere
 Vertragsstaaten des Europäischen Kulturabkommens5 sowie für Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
+
+5
+
+8
+
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -443,18 +442,13 @@ b)
 indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen.
 
-(2) Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
-
-5
-
-8
-
 SR 0.440.1
 
 Übereinkommen gegen Doping
 
 0.812.122.1
 
+(2) Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 Art. 15
 (1) Das Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem fünf Staaten, darunter mindestens vier Mitgliedstaaten des Europarats, nach Artikel 14 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 (2) Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch das
@@ -477,9 +471,6 @@ von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
 (3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
-Art. 18
-(1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
-Generalsekretär des Europarats gerichtete Notifikation kündigen.
 
 6
 
@@ -491,6 +482,9 @@ SR 0.192.030
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+Art. 18
+(1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
+Generalsekretär des Europarats gerichtete Notifikation kündigen.
 (2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär
 folgt.
 Art. 19
@@ -541,8 +535,6 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Über
 Geschehen zu Strassburg am 16. November 1989 in englischer und französischer
 Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
 im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens8, den Nichtmitgliedstaaten, die an der Ausarbeitung dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
-(Es folgen die Unterschriften)
-
 7
 8
 
@@ -555,16 +547,7 @@ SR 0.440.1
 
 0.812.122.1
 
-Anhang9
-
-Referenzliste von pharmakologischen Klassen
-von Doping-Wirkstoffen und von Dopingmethoden
-
-9
-
-Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
-Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
-2532 Magglingen erhältlich (siehe AS 1999 2857, 2000 2584, 2002 473).
+(Es folgen die Unterschriften)
 
 11
 
@@ -572,14 +555,34 @@ Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich des Übereinkommens am 22. November 2001
+Anhang9
+
+Referenzliste von pharmakologischen Klassen
+von Doping-Wirkstoffen und von Dopingmethoden
+
+9
+
+12
+
+Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
+Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
+2532 Magglingen erhältlich (siehe AS 1999 2857, 2000 2584, 2002 473, 2003 2371).
+
+0.812.122.1
+
+Übereinkommen gegen Doping
+
+Geltungsbereich des Übereinkommens am 16. Juli 2003
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne Ratifikationsvorbehalt (U)
 
+In-Kraft-Treten
+
 Australien
+Belgien
 Bosnien und Herzegowina
 Bulgarien
 Dänemark*
@@ -588,9 +591,11 @@ Estland
 Finnland
 Frankreich
 Europäische Departemente,
-Überseeische Departemente
-und Überseeische Gebiete
+Überseeische Departemente und Überseeische
+Gebiete
+Georgien
 Griechenland
+Irland
 Island
 Italien
 Jugoslawien
@@ -616,44 +621,51 @@ Slowenien
 Spanien
 Tschechische Republik
 Türkei
-Ungarn
-Vereinigtes Königreich
-Insel Man
 
 5. Oktober
+30. November
 29. Dezember
 1. Juni
 16. November
 28. April
 20. November
 26. April
+21. Januar
 
 1994 B
+2001
 1994 B
 1992
 1989 U
 1994
 1997
 1990
+1991
 
 1. Dezember
+1. Januar
 1. Februar
 1. August
 1. März
 1. Juni
 1. Januar
 1. Juni
+1. März
 
 1994
+2002
 1995
 1992
 1990
 1994
 1998
 1990
+1991
 
 21. Januar
+22. Mai
 6. März
+29. Januar
 25. März
 12. Februar
 28. Februar
@@ -679,12 +691,11 @@ Insel Man
 20. Mai
 28. April
 22. November
-29. Januar
-16. November
-1. Oktober
 
 1991
+2003
 1996
+2003
 1991 U
 1996
 2001 B
@@ -710,19 +721,18 @@ Insel Man
 1992
 1995 U
 1993
-1990 U
-1989 U
-1993
 
 1. März
-1. Mai
-1. Mai
-1. April
-1. April
-1. Mai
-1. März
-1. März
 1. Juli
+1. Mai
+1. März
+1. Mai
+1. April
+1. April
+1. Mai
+1. März
+1. März
+01. Juli
 1. Juli
 1. August
 1. Mai
@@ -741,12 +751,11 @@ Insel Man
 1. Juli
 1. Juni
 1. Januar
-1. März
-1. März
-1. Dezember
 
 1991
+2000
 1996
+2003
 1991
 1996
 2001
@@ -772,38 +781,48 @@ Insel Man
 1992
 1995
 1994
-1990
-1990
-1993
 
-12
-
-In-Kraft-Treten
+13
 
 0.812.122.1
 
-Übereinkommen gegen Doping
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Vertragsstaaten
-
-Zypern
-*
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne Ratifikationsvorbehalt (U)
 
+Ukraine
+Ungarn
+Vereinigtes Königreich
+Insel Man
+Zypern
+
+29. November
+29. Januar
+16. November
+1. Oktober
 2. Februar
+
+*
 
 In-Kraft-Treten
 
+2001
+1990 U
+1989 U
+1993
 1994
 
+1. Januar
+1. März
+1. März
+1. Dezember
 1. April
 
-1994
-
-Vorbehalte und Erklärungen siehe hiernach.
+Erklärungen siehe hiernach.
 
 Erklärungen
 Dänemark
@@ -811,10 +830,10 @@ Das Übereinkommen gilt nicht für Grönland und die Färöer-Inseln.
 Niederlande
 Das Übereinkommen gilt für das Königreich in Europa.
 
-13
-
-0.812.122.1
-
 14
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+2002
+1990
+1990
+1993
+1994

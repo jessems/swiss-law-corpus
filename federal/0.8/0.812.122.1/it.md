@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20010901-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 2 aprile 2002)
+(Stato 29 luglio 2003)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
@@ -546,7 +546,7 @@ e di metodi vietati
 
 Non pubblicato nella RU, questo allegato non figura nella presente Raccolta. Può essere
 chiesto all’Ufficio federale dello sport, 2532 Macolin (vedi RU 1999 2857, 2000 2584,
-2002 473).
+2002 473, 2003 2371).
 
 11
 
@@ -554,7 +554,7 @@ chiesto all’Ufficio federale dello sport, 2532 Macolin (vedi RU 1999 2857, 200
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo di applicazione della convenzione il 22 novembre 2001
+Campo di applicazione della convenzione il 16 luglio 2003
 Stati partecipanti
 
 Ratifica
@@ -563,61 +563,91 @@ Firmato senza riserva di
 ratificazione (F)
 
 Australia
-Austria
-Bosnia e Erzegovina
-Bulgaria
-Canada
-Cipro
-Croazia
-Danimarca*
-Estonia
-Finlandia
-Francia
-Dipartimenti europei e
-d’oltremare e territori
-d’oltremare
-Germania
-Grecia
-Islanda
-Italia
-Jugoslavia
-Lettonia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Norvegia
-Paesi Bassi*
-Polonia
-Portogallo
-Regno Unito
-Isola di Man
-Repubblica Ceca
-Romania
-Russia
-San Marino
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Turchia
-Ungheria
-
 5 ottobre
+Austria
 10 luglio
+Belgio
+30 novembre
+Bosnia e Erzegovina
 29 dicembre
+Bulgaria
 1° giugno
+Canada
 6 marzo
+Cipro
 2 febbraio
+Croazia
 27 gennaio
 16 novembre
+Danimarca*
+Estonia
 20 novembre
+Finlandia
 26 aprile
+Francia
 21 gennaio
+Dipartimenti europei e d'oltremare e territori d'oltremare
+21 gennaio
+Georgia
+22 maggio
+Germania
+28 aprile
+Grecia
+6 marzo
+Irlanda
+29 gennaio
+Islanda
+25 marzo
+Italia
+12 febbraio
+Jugoslavia
+28 febbraio
+Lettonia
+23 gennaio
+Liechtenstein
+22 maggio
+Lituania
+17 maggio
+Lussemburgo
+21 giugno
+Macedonia
+30 marzo
+Norvegia
+16 novembre
+11 aprile
+Paesi Bassi*
+Polonia
+7 settembre
+Portogallo
+17 marzo
+Regno Unito
+16 novembre
+Isola di Man
+1° ottobre
+Repubblica Ceca
+28 aprile
+Romania
+7 dicembre
+Russia
+12 febbraio
+San Marino
+31 gennaio
+Slovacchia
+6 maggio
+Slovenia
+2 luglio
+Spagna
+20 maggio
+Svezia
+29 giugno
+
+12
+
+Entrata in vigore
 
 1994 A
 1991
+2001
 1994 A
 1992
 1996 F
@@ -630,6 +660,7 @@ Ungheria
 
 1° dicembre
 1° settembre
+1° gennaio
 1° febbraio
 1° agosto
 1° maggio
@@ -642,6 +673,7 @@ Ungheria
 
 1994
 1991
+2002
 1995
 1992
 1996
@@ -652,38 +684,11 @@ Ungheria
 1990
 1991
 
-21 gennaio
-28 aprile
-6 marzo
-25 marzo
-12 febbraio
-28 febbraio
-23 gennaio
-22 maggio
-17 maggio
-21 giugno
-30 marzo
-16 novembre
-11 aprile
-7 settembre
-17 marzo
-16 novembre
-1° ottobre
-28 aprile
-7 dicembre
-12 febbraio
-31 gennaio
-6 maggio
-2 luglio
-20 maggio
-29 giugno
-5 novembre
-22 novembre
-29 gennaio
-
 1991
+2003
 1994
 1996
+2003
 1991 F
 1996
 2001 A
@@ -706,13 +711,12 @@ Ungheria
 1992 A
 1992
 1990
-1992
-1993
-1990 F
 
 1° marzo
+1° luglio
 1° giugno
 1° maggio
+1° marzo
 1° maggio
 1° aprile
 1° aprile
@@ -735,13 +739,12 @@ Ungheria
 1° settembre
 1° luglio
 1° agosto
-1° gennaio
-1° gennaio
-1° marzo
 
 1991
+200
 1994
 1996
+2003
 1991
 1996
 2001
@@ -764,21 +767,48 @@ Ungheria
 1992
 1992
 1990
-1993
-1994
-1990
-
-12
-
-Entrata in vigore
-
-Convenzione contro il doping
-
-*
 
 0.812.122.1
 
-Riserve e dichiarazioni vedi qui appresso
+Convenzione contro il doping
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firmato senza riserva di
+ratificazione (F)
+
+Svizzera
+Turchia
+Ucraina
+Ungheria
+
+5 novembre
+22 novembre
+29 novembre
+29 gennaio
+
+*
+
+Entrata in vigore
+
+1992
+1993
+2001
+1990 F
+
+1° gennaio
+1° gennaio
+1° gennaio
+1° marzo
+
+1993
+1994
+2002
+1990
+
+Dichiarazioni vedi qui appresso
 
 Dichiarazioni
 Danimarca
