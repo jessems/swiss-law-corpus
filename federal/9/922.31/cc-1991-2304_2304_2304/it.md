@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000301-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 28 marzo 2000)
+del 30 settembre 1991 (Stato 29 agosto 2000)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -542,7 +542,7 @@ Bandite federali
 Caccia
 
 Appendice 2
-(art. 2 cvp. 2 e 3)
+(art. 2 cpv. 2 e 3)
 
 Bandite federali
 Inventario federale delle bandite9
@@ -553,4 +553,4 @@ Inventario federale delle bandite9
 
 Questo inventario e le sue modificazioni, editi in forma di tiratura speciale, non sono
 pubblicati nella RU, né nella RS. Possono essere ottenuti presso l'EDMZ, 3003 Berna
-(v. RU 1994 1902).
+(v. RU 1994 1902, 2000 2119).
