@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accord commercial du 30 mars 1954 entre la Confédération Suisse et la République de Cuba"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ et la République de Cuba
 Conclu le 30 mars 1954
 Entrée en vigueur le 14 avril 1954
 
-(Etat le 7 août 2001)
+(Etat le 1er octobre 2002)
 
 Le Gouvernement de la Confédération Suisse
 et le Gouvernement de la République de Cuba,
@@ -126,8 +126,8 @@ de la République de Cuba:
 
 2
 
-Prorogé en dernier lieu jusqu’au 31 déc. 2001 par le prot. du 6 déc. 2000
-(RO 2001 1828).
+Prorogé en dernier lieu jusqu’au 31 déc. 2002 par l'échange de lettres des
+19/24 déc. 2001 (RO 2002 3088).
 
 3
 
