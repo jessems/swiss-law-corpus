@@ -1,0 +1,82 @@
+---
+jurisdiction: "NE"
+number: "916.421.31"
+title: "Arrêté fixant le tarif des indemnités versées aux inspecteurs du bétail de districts"
+lang: "fr"
+version: "1999-07-01"
+source: "https://www.lexfind.ch/tolv/60080/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11370"
+format: "pdf"
+---
+
+916.421.31
+30
+juin
+1999
+
+Arrêté
+fixant le tarif des indemnités versées
+aux inspecteurs du bétail de districts
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu l'article 15, alinéa 2, du règlement concernant la police sanitaire des
+animaux, du 31 mars 19991);
+vu la loi concernant les émoluments, du 10 novembre 19202);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie
+publique,
+arrête:
+
+Article premier Les inspecteurs du bétail sont indemnisés selon le tarif
+suivant:
+1. Indemnité annuelle de fonction
+Par inspecteur ........................................................................
+
+Fr.
+
+500.–
+
+Cette indemnité est versée par le service vétérinaire.
+2. Estivage
+Contrôle des animaux, des documents d'accompagnement, des
+registres et des alpages:
+Par alpage jusqu'à 30 bêtes ...................................................
+Par alpage jusqu'à 100 bêtes .................................................
+Par alpage de plus de 100 bêtes ............................................
+Frais de déplacement forfaitaire .............................................
+
+25.–
+40.–
+45.–
+15.–
+
+Ces montants sont à la charge des amodiataires.
+
+FO 1999 No 52
+1)
+RSN 916.421
+2)
+RSN 152.150
+
+1
+
+916.421.31
+3. Vacations
+Pour les travaux indemnisés en fonction du temps:
+Par journée .............................................................................
+Par demi-journée ....................................................................
+Par heure ................................................................................
+
+120.—
+60.—
+25.—
+
+4. Indemnité de déplacement
+Les indemnités de repas et de déplacement sont celles qui sont
+allouées au personnel de l'Etat.
+Art. 2 Le présent arrêté entre en vigueur le 1er juillet 1999.
+
+Art. 3 Le Département de l'économie publique est chargé de l'exécution
+du présent arrêté qui sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
+
+2
