@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040401-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ obligatoire des soins en cas de maladie
 
 (Ordonnance sur les prestations de l’assurance
 des soins, OPAS)1
-du 29 septembre 1995 (Etat le 6 avril 2004)
+du 29 septembre 1995 (Etat le 20 avril 2004)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 38, al. 2, 44, al. 1, let. a, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75 et
@@ -4101,7 +4101,8 @@ d’un service de neuro-psychologie, du
 savoir-faire chirurgical et thérapeutique
 et de possibilités de suivi du traitement.
 Tenue d’un registre d’évaluation
-uniforme fondé sur des données quantitatives et une statistique des coûts.
+uniforme fondé sur des données
+quantitatives et une statistique des coûts.
 
 Opération au laser
 Non
@@ -4809,10 +4810,11 @@ Oui
 
 Réduction des prestations possible en cas
 de faute grave de l’assuré
-1. Respect des dispositions, directives et
+1. Respect des dispositions, directives et 1.1.2001
 recommandations suivantes:
-a. concernant le traitement avec prescription de méthadone: rapport sur
-la méthadone «Utilisation d’un
+a. concernant le traitement avec
+prescription de méthadone: rapport
+sur la méthadone «Utilisation d’un
 succédané opiacé dans le traitement des héroïnomanes en Suisse»
 (troisième édition), 1995;
 b. concernant le traitement avec prescription de buprénorphine:
@@ -4838,8 +4840,6 @@ groupe thérapeutique (IT) approuvé
 par Swissmedic.
 3. Le traitement de substitution comprend les prestations suivantes:
 a. prestations médicales:
-
-1.1.2001
 
 59
 
@@ -5541,8 +5541,8 @@ Liste des analyses
 
 128
 
-Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janv. 2004
-(voir RO 2003 5283 ch. III al. 3).
+Non publiée au RO, cette annexe est applicable dans sa teneur du 1er mai 2004
+(voir RO 2004 2029).
 
 69
 
