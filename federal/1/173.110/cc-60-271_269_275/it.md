@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/60/271_269_275"
 title: "Legge federale del 16 dicembre 1943 sull'organizzazione giudiziaria (Organizzazione giudiziaria, OG)"
 short: "OG"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20020601-it-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20020801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione giudiziaria
 173.110
 
 (Organizzazione giudiziaria [OG])1
-del 16 dicembre 1943 (Stato 7 maggio 2002)
+del 16 dicembre 1943 (Stato 23 luglio 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 103 e 106-114bis della Costituzione federale2,
@@ -54,8 +54,8 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 2
 Queste disposizioni corrispondono agli articoli 143-145, 168 capoverso 1,
 177 capoverso 3, 187 capoverso 1 lettera d e 188-191 (dopo l’entrata in vigore del decreto
-federale dell’8 ottobre 1999 sulla riforma giudiziaria; RU ...; FF 1999 7454;
-art. 188-191c) della Costituzione federale del 18 aprile 1999 (RU 1999 2556).
+federale dell’8 ottobre 1999 sulla riforma giudiziaria [FF 1999 7454]; art. 188-191c)
+della Costituzione federale del 18 aprile 1999 (RS 101).
 3
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
@@ -597,8 +597,7 @@ concorso dei giudici ricusati.28
 
 impossibile una deliberazione valida, il presidente del Tribunale federale tirerà a sorte, tra i presidenti dei tribunali supremi dei Cantoni non
 interessati nella causa, il numero necessario di supplenti straordinari
-per pronunciare sulla domanda di ricusazione e, occorrendo, sul
-merito.
+per pronunciare sulla domanda di ricusazione e, occorrendo, sul merito.
 Art. 27
 Ricusazione del
 Procuratore
@@ -628,10 +627,8 @@ ricusazione
 
 1 Gli atti ai quali ha partecipato un magistrato o un funzionario giudi-
 
-ziario che si sarebbe dovuto astenere possono essere impugnati da
-ciascuna delle parti, se si tratta di una sentenza, in conformità
-dell’articolo 136, altrimenti nel termine di trenta giorni dalla scoperta
-della causa della ricusazione.
+ziario che si sarebbe dovuto astenere possono essere impugnati da ciascuna delle parti, se si tratta di una sentenza, in conformità dell’articolo 136, altrimenti nel termine di trenta giorni dalla scoperta della
+causa della ricusazione.
 2 In caso di ricusazione facoltativa, sono nulle soltanto le operazioni
 
 di procedura posteriori alla domanda di ricusazione.
@@ -1056,8 +1053,7 @@ bbis59. pronuncia o diniego del divorzio su richiesta comune
 (art. 111, 112 e 149 CC);
 c.
 
-astrazione del consenso di un genitore per l’adozione e
-diniego dell’adozione (art. 265c n. 2 e 268 cpv. 1 CC);
+astrazione del consenso di un genitore per l’adozione e diniego dell’adozione (art. 265c n. 2 e 268 cpv. 1 CC);
 
 d.60 regolamentazione delle relazioni personali (art. 273 cpv. 3,
 274 cpv. 2, 274a e 275 cpv. 1 e 2 CC), istituzione o revoca di
@@ -1355,8 +1351,9 @@ intervenienti
 Art. 53
 pure proporre ricorso per riforma o farvi adesione, purché la legislazione cantonale riconosca loro gli stessi diritti che alle parti ed essi
 abbiano partecipato al processo davanti all’ultima giurisdizione cantonale. La legislazione cantonale determina la loro posizione nel processo.
-2 La denuncia della lite e l’intervento accessorio non sono più
-ammessi davanti al Tribunale federale.
+2 La denuncia della lite e l’intervento accessorio non sono più ammes-
+
+si davanti al Tribunale federale.
 
 79
 
@@ -1542,8 +1539,7 @@ a. In generale
 Esso non è vincolato dai motivi che queste invocano.
 2 Esso pone a fondamento della sua sentenza i fatti così come sono
 
-stati accertati dall’ultima autorità cantonale, salvo che siano state
-violate disposizioni federali in materia di prove. E inoltre riservata la
+stati accertati dall’ultima autorità cantonale, salvo che siano state violate disposizioni federali in materia di prove. E inoltre riservata la ret-
 
 84
 85
@@ -1563,8 +1559,8 @@ Abrogati(o) dal n. I della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 
 Autorità giudiziarie federali
 
-rettificazione d’ufficio degli accertamenti dovuti manifestamente ad
-una svista.
+tificazione d’ufficio degli accertamenti dovuti manifestamente ad una
+svista.
 3 Nei limiti indicati nell’articolo 43, il Tribunale apprezza liberamente
 il valore giuridico dei fatti.
 
@@ -1613,7 +1609,8 @@ di brevetti
 
 24
 
-Nelle cause in materia di brevetti d’invenzione, sono applicabili le seguenti disposizioni:
+Nelle cause in materia di brevetti d’invenzione, sono applicabili le
+seguenti disposizioni:
 1.
 
 l Tribunale federale può, a domanda o d’ufficio, riesaminare i
@@ -1734,8 +1731,6 @@ dicata.
 
 soprassieda all’esecuzione della decisione impugnata e far dipendere
 questa sospensione dalla prestazione di garanzie.
-Art. 71
-Atto di ricorso
 
 91
 92
@@ -1745,9 +1740,6 @@ Atto di ricorso
 96
 
 26
-
-Oltre l’indicazione della decisione impugnata, l’atto di ricorso deve
-contenere:
 
 [CS 1 3]. A queste disposizioni corrispondono ora gli art. 7 e 30 della Cost. federale del
 18 apr. 1999 (RS 101).
@@ -1765,6 +1757,11 @@ Organizzazione giudiziaria
 
 173.110
 
+Art. 71
+Atto di ricorso
+
+Oltre l’indicazione della decisione impugnata, l’atto di ricorso deve
+contenere:
 a.
 
 le conclusioni del ricorrente;
@@ -1774,8 +1771,7 @@ b.
 il tenore della decisione impugnata, a meno che quest’ultima
 sia allegata con i suoi motivi. Se la decisione motivata per
 iscritto è stata notificata, essa dev’essere prodotta; se essa non
-è prodotta entro il termine suppletorio a ciò assegnato, il
-ricorso è inammissibile;
+è prodotta entro il termine suppletorio a ciò assegnato, il ricorso è inammissibile;
 
 c.
 
@@ -1940,8 +1936,7 @@ a.
 i conflitti di competenza tra autorità federali da una parte e
 autorità cantonali dall’altra;
 
-b.104 le contestazioni di diritto pubblico tra Cantoni quando un
-Governo cantonale invoca il suo giudizio;
+b.104 le contestazioni di diritto pubblico tra Cantoni quando un Governo cantonale invoca il suo giudizio;
 c.
 
 i reclami del Consiglio federale relativi all’incorporazione dei
@@ -2078,8 +2073,7 @@ ricorso
 1 L’atto di ricorso dev’essere depositato presso il Tribunale federale
 
 Art. 89
-entro trenta giorni dalla pubblicazione o dalla comunicazione,
-secondo il diritto cantonale, del decreto o della decisione impugnati.
+entro trenta giorni dalla pubblicazione o dalla comunicazione, secondo il diritto cantonale, del decreto o della decisione impugnati.
 2 Se successivamente sono stati notificati d’ufficio considerandi del
 decreto o della decisione impugnati, il ricorso può ancora essere interposto entro trenta giorni da questa notificazione.
 3 Se si tratta di ricorsi per conflitti di competenza tra Cantoni, il ter-
@@ -2460,8 +2454,8 @@ decisioni in virtù della legge sul personale federale del
 risoluzione del rapporto di lavoro;
 f.138 le decisioni in materia di procedimento penale, salvo quelle
 concernenti il rifiuto dell’autorizzazione a procedere contro
-agenti della Confederazione e, nella misura in cui il diritto
-federale non disponga altrimenti, quelle concernenti l’assistenza giudiziaria internazionale in materia penale;
+agenti della Confederazione e, nella misura in cui il diritto federale non disponga altrimenti, quelle concernenti l’assistenza
+giudiziaria internazionale in materia penale;
 g.
 130
 131
@@ -2564,8 +2558,9 @@ Organizzazione giudiziaria
 173.110
 
 q.145 in materia di promovimento culturale:
-le decisioni sulle domande di sussidio alla Fondazione «Pro
-Helvetia»;
+1. le decisioni sulle domande di sussidio alla Fondazione
+Pro Helvetia;
+2. le decisioni nel settore della promozione della cinematografia.
 r.
 
 ...
@@ -2585,6 +2580,7 @@ x.151 decisioni in materia di acquisti pubblici;
 y.152 decisioni in materia di promozione delle esportazioni.
 
 145
+
 146
 147
 
@@ -2595,7 +2591,8 @@ y.152 decisioni in materia di promozione delle esportazioni.
 152
 
 Introdotta dal n. II della LF del 10 ott. 1980 che modifica la LF conc. la Fondazione
-«Pro Helvetia», in vigore dal 1° lug. 1981 (RU 1981 821 822; FF 1980 II 109).
+«Pro Helvetia» (RU 1981 821 822; FF 1980 II 109). Nuovo testo giusta l'art. 36 n. 1 della
+LF del 14 dic. 2001 sul cinema, in vigore dal 1° ago. 2002 (RS 443.1).
 Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992 (RU 1992 288;
 RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
 Introdotta dal n. I della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
@@ -2749,9 +2746,11 @@ Art. 105
 3. Accertamenti
 di fatto
 
-1 Il Tribunale federale può verificare d’ufficio gli accertamenti di
-fatto.
+1 Il Tribunale federale può verificare d’ufficio gli accertamenti di fat-
+
+to.
 2 L’accertamento dei fatti vincola il Tribunale federale, se l’istanza
+
 inferiore è un’autorità giudiziaria e i fatti non risultino manifestamente
 
 157
@@ -3779,6 +3778,14 @@ alcool
 
 La Regìa federale degli alcool è considerata come un servizio dell’amministrazione federale nel senso della presente legge.
 Art. 164212
+Art. 165
+
+Modificazione
+a. Della
+procedura civile
+federale
+
+La legge di procedura civile federale del 22 novembre 1850213 è modificata come segue:
 
 210
 
@@ -3786,6 +3793,7 @@ Nuova numerazione giusta il n. I della LF del 20 dic. 1968, in vigore dal 1° ot
 (RU 1969 784 805; FF 1965 II 1029).
 211 Abrogato dal n. 3 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
 212 Abrogato dall’art. 80 lett. b PA (RS 172.021).
+213 [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5. RU 1948 421 art. 87 cpv. 2]
 
 57
 
@@ -3793,13 +3801,6 @@ Nuova numerazione giusta il n. I della LF del 20 dic. 1968, in vigore dal 1° ot
 
 Autorità giudiziarie federali
 
-Art. 165
-Modificazione
-a. Della
-procedura civile
-federale
-
-La legge di procedura civile federale del 22 novembre 1850213 è modificata come segue:
 I.
 
 Gli articoli 28, 64, 192 numero 2, e 193 assumono il tenore
@@ -3831,7 +3832,6 @@ d. Della legge
 sulla procedura
 penale
 
-213
 214
 215
 216
@@ -3846,10 +3846,10 @@ capoversi 2 e 4, e 264 assumono il tenore seguente:
 
 II.
 
-Il capo V della terza parte (art. 268 a 278) assume il tenore seguente:
+Il capo V della terza parte (art. 268 a 278) assume il tenore
+seguente:
 ...219
 
-[RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5. RU 1948 421 art. 87 cpv. 2]
 [RU 60 275]
 [CS 1 247; RU 1969 755 art. 80 lett. a. RU 1979 114 art. 72 lett. a]
 [CS 7 698; RU 1949 851, 1967 1527, 1969 1139, 1972 2500, 1974 1857 all. n. 17,
@@ -4008,35 +4008,39 @@ L’articolo 20237 è modificato come segue:
 
 Legge federale del 28 settembre 1962238 sulla cinematografia:
 L’articolo 16 capoverso 2 è abrogato.
-Gli articoli 17 e 20 capoverso 2239 sono modificati come segue:
-...240
+Gli articoli 17 e 20 capoverso 2 sono modificati come segue:
+...
 
 7.
 
-Decreto federale del 23 marzo 1961241 concernente l’autorizzazione per l’acquisto di fondi da parte di persone all’estero:
+Decreto federale del 23 marzo 1961239 concernente l’autorizzazione per l’acquisto di fondi da parte di persone all’estero:
 L’articolo 8 capoverso 1 è modificato come segue:
 ...
 L’articolo 8 capoversi 2, 3 e 4 è abrogato.
 
 8.
 
-Legge federale del 21 giugno 1932242 sulle bevande distillate
+Legge federale del 21 giugno 1932240 sulle bevande distillate
 (Legge sull’alcool);
 L’articolo 47 capoverso 1 e gli articoli 49 e 50 sono modificati
-come segue243:
+come segue241:
 ...
-L’articolo 6 capo verso 4, l’articolo 40 capoverso 7244, l’articolo 64 capoverso 3 ultimo periodo e l’articolo 67 capoverso
+L’articolo 6 capo verso 4, l’articolo 40 capoverso 7242, l’articolo 64 capoverso 3 ultimo periodo e l’articolo 67 capoverso
 3 ultimo periodo sono abrogati.
 
 9.
 
-Legge federale del 23 giugno 1944245 su la concessione delle
+Legge federale del 23 giugno 1944243 su la concessione delle
 distillerie domestiche.
 L’articolo 11 è abrogato.
+
+10. Legge federale del 20 giugno 1930244 sulla espropriazione:
+L’articolo 77 capoversi 1 a 3 e l’articolo 110 sono abrogati245.
 
 236
 237
 238
+
 239
 240
 241
@@ -4047,15 +4051,17 @@ L’articolo 11 è abrogato.
 
 RS 142.20
 L’art. 20 cpv. 1 ha ora un nuovo testo.
-RS 443.1
-Gli art. 17 cpv. 2 e 20 cpv. 2 hanno ora un nuovo testo.
-Testo inserito nella L menzionata.
+[RU 1962 1789, 1969 784 n. II cpv. 1 n. 6, 1970 509, 1974 1857 allegato n. 4, 1975
+1801, 1987 1579, 1991 857 allegato n. 7, 1992 288 allegato n. 18. RU 2002 1904
+art. 35]
 [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914.
 RU 1984 1148 art. 37 cpv. 1]
 RS 680
 Gli art. 47 e 49 hanno ora un nuovo testo e l’art. 50 è stato abrogato.
 L’art. 40 ha ora un nuovo testo.
 RS 680.1
+RS 711
+Ora questi articoli hanno un nuovo testo.
 
 61
 
@@ -4063,8 +4069,6 @@ RS 680.1
 
 Autorità giudiziarie federali
 
-10. Legge federale del 20 giugno 1930246 sulla espropriazione:
-L’articolo 77 capoversi 1 a 3 e l’articolo 110 sono abrogati247.
 2 Sono inoltre abrogate le altre disposizioni contrarie alla presente
 
 legge.
@@ -4072,7 +4076,7 @@ legge.
 
 III
 Consiglio federale stabilisce il giorno in cui la presente legge entra in
-vigore248.
+vigore246.
 2 Essa non è applicabile alle cause di diritto amministrativo pendenti
 
 davanti al Tribunale federale o al Tribunale federale delle assicurazioni alla data della sua entrata in vigore nè ai ricorsi o altri rimedi
@@ -4081,12 +4085,12 @@ giuridici presentati contro decisioni anteriori alla sua entrata in vigore.
 
 denti disposizioni di competenza e di procedura.
 
-Disposizione finale della modificazione del 3 giugno 1978249
+Disposizione finale della modificazione del 3 giugno 1978247
 La presente modificazione non si applica ai membri dell’Assemblea
 federale già nominati giudici supplenti al momento dell’entrata in
 vigore.
 
-Disposizioni finali della modificazione del 4 ottobre 1991250
+Disposizioni finali della modificazione del 4 ottobre 1991248
 1. Disposizioni esecutive
 1 I Cantoni emanano, entro cinque anni dall’entrata in vigore della
 
@@ -4105,30 +4109,29 @@ della presente legge, le disposizioni esecutive concernenti:
 247
 248
 249
-250
 
 62
-
-RS 711
-Ora questi articoli hanno un nuovo testo.
-Questa legge è entrata in vigore il 1° ott. 1969 (RU 1969 805).
-RU 1978 1450; FF 1977 II 1113 III 598
-RU 1992 288; FF 1991 II 413
-
-Organizzazione giudiziaria
-
-173.110
 
 a.
 
 l’organizzazione e la procedura delle commissioni federali di
 ricorso e di arbitrato giusta gli articoli 71a–71c della legge
-federale sulla procedura amministrativa251;
+federale sulla procedura amministrativa249;
 
 b.
 
 la competenza decisionale nei casi in cui l’azione di diritto
 amministrativo davanti al Tribunale federale o al Tribunale
+
+Questa legge è entrata in vigore il 1° ott. 1969 (RU 1969 805).
+RU 1978 1450; FF 1977 II 1113 III 598
+RU 1992 288; FF 1991 II 413
+RS 172.021
+
+Organizzazione giudiziaria
+
+173.110
+
 federale delle assicurazioni quale istanza unica era ammissibile secondo il diritto previgente, ma non lo è più giusta gli
 articoli 116 e 130. La competenza decisionale va trasferita a
 un’autorità federale competente secondo la materia, che sia
@@ -4164,10 +4167,11 @@ in vigore.
 2 Gli articoli 15, 36a, 36b, 150, 153 e 153a della presente legge sono
 
 inoltre applicabili a tutti i procedimenti pendenti innanzi al Tribunale
+federale o al Tribunale federale delle assicurazioni al momento della
+sua entrata in vigore.
+3 I Cantoni ed il Consiglio federale emanano disposizioni transitorie
 
-251
-
-RS 172.021
+corrispondenti per le rispettive disposizioni esecutive.
 
 63
 
@@ -4175,23 +4179,17 @@ RS 172.021
 
 Autorità giudiziarie federali
 
-federale o al Tribunale federale delle assicurazioni al momento della
-sua entrata in vigore.
-3 I Cantoni ed il Consiglio federale emanano disposizioni transitorie
-
-corrispondenti per le rispettive disposizioni esecutive.
-
 4. Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.252
+2 Il Consiglio federale ne determina l’entrata in vigore.250
 3 Esso rinvia l’entrata in vigore delle disposizioni concernenti l’orga-
 
 nizzazione e la procedura delle commissioni federali di ricorso e di
 arbitrato, come anche l’ammissibilità dell’azione di diritto amministrativo, sino al momento in cui emanerà corrispondenti disposizioni
-esecutive.253
+esecutive.251
 
-252
-253
+250
+251
 
 64
 
