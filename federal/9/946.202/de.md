@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20020301-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202
 
 (Güterkontrollgesetz, GKG)
-vom 13. Dezember 1996 (Stand am 19. Februar 2002)
+vom 13. Dezember 1996 (Stand am 26. November 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -42,25 +42,23 @@ Güter, die Gegenstand internationaler Abkommen sind.
 2 Der Bundesrat bestimmt, welche doppelt verwendbaren Güter und welche beson-
 
 deren militärischen Güter, die Gegenstand völkerrechtlich nicht verbindlicher internationaler Kontrollmassnahmen sind, diesem Gesetz unterstellt werden.
-3 Dieses
+3 Dieses Gesetz gilt nur so weit, als nicht das Bundesgesetz vom 13. Dezember
 
-Gesetz gilt nur so weit, als nicht das Bundesgesetz vom 13. Dezember
 19965 über das Kriegsmaterial oder das Atomgesetz vom 23. Dezember 19596 anwendbar ist.
 
 AS 1997 1697
 1
-Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der Bundesverfassung
-vom 18. April 1999 (SR 101)
+Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der BV vom 18. April 1999
+(SR 101)
 2
-[BS 1 3]. Dieser Bestimmung entspricht heute Artikel 123 der Bundesverfassung vom
-18. April 1999 (SR 101).
+[BS 1 3]. Dieser Bestimmung entspricht heute Art. 123 der BV vom 18. April 1999 (SR
+101).
 3
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 4
 BBl 1995 II 1301
 5
-SR 514.51; BBl 1996 V 978
+SR 514.51
 6
 SR 732.0
 
@@ -133,8 +131,7 @@ b.
 
 Überwachungsmassnahmen anordnen.
 
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 
 Güterkontrollgesetz
 
@@ -144,23 +141,29 @@ Art. 6
 
 Verweigerung von Bewilligungen
 
-1 Bewilligungen werden verweigert, wenn die beantragte Tätigkeit:
+1 Die Erteilung von Bewilligungen ist ausgeschlossen, wenn:
 
 a.
 
-internationalen Abkommen widerspricht;
+die beantragte Tätigkeit internationalen Abkommen widerspricht;
 
 b.
 
-völkerrechtlich nicht verbindlichen internationalen Kontrollmassnahmen widerspricht, die von der Schweiz unterstützt werden.
+die beantragte Tätigkeit völkerrechtlich nicht verbindlichen internationalen
+Kontrollmassnahmen widerspricht, die von der Schweiz unterstützt werden;
+
+c.
+
+entsprechende Zwangsmassnahmen nach dem Embargogesetz vom 22. März
+20028 erlassen worden sind.9
 
 1bis Bewilligungen werden zudem verweigert, wenn Grund zur Annahme besteht,
 
-dass mit der beantragten Tätigkeit terroristische Kreise oder das organisierte Verbrechen unterstützt würden.8
+dass mit der beantragten Tätigkeit terroristische Kreise oder das organisierte Verbrechen unterstützt würden.10
 2 Bewilligungen für besondere militärische Güter werden zudem verweigert, wenn
-
 die Vereinten Nationen oder Staaten, die sich zusammen mit der Schweiz an internationalen Exportkontrollmassnahmen beteiligen, die Ausfuhr solcher Güter verbieten und wenn sich an diesen Verboten die wichtigsten Handelspartner der Schweiz
 beteiligen.
+
 Art. 7
 
 Widerruf von Bewilligungen
@@ -182,6 +185,11 @@ dass für einzelne Bestimmungsländer keine Bewilligungen erteilt werden.
 2 Der Bundesrat kann für einzelne Bestimmungsländer Erleichterungen oder Aus-
 
 nahmen von den Kontrollmassnahmen vorsehen, insbesondere für:
+
+8
+9
+10
+
 a.
 
 Vertragsparteien internationaler Abkommen; oder
@@ -190,19 +198,10 @@ b.
 
 Länder, die sich an den völkerrechtlich nicht verbindlichen Kontrollmassnahmen beteiligen, die von der Schweiz unterstützt werden.
 
-3. Abschnitt: Überwachung
-Art. 9
-
-Auskunftspflicht
-
-1 Wer
-
-ein Bewilligungsgesuch stellt oder eine Bewilligung erhalten hat, ist verpflichtet, den Kontrollorganen sämtliche Auskünfte zu geben und Unterlagen einzureichen, die für eine umfassende Beurteilung oder Kontrolle erforderlich sind.
-
-8
-
-Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+SR 946.231
+Fassung gemäss Art. 17 Ziff. 2 des Embargogesetzes vom 22. März 2002, in Kraft seit
+1. Jan. 2003 (SR 946.231).
+Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 
 3
 
@@ -210,9 +209,16 @@ verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369)
 
 Aussenhandel
 
-2 Derselben Pflicht untersteht, wer auf andere Weise den Kontrollmassnahmen die-
+3. Abschnitt: Überwachung
+Art. 9
 
-ses Gesetzes unterstellt ist.
+Auskunftspflicht
+
+1 Wer ein Bewilligungsgesuch stellt oder eine Bewilligung erhalten hat, ist ver-
+
+pflichtet, den Kontrollorganen sämtliche Auskünfte zu geben und Unterlagen einzureichen, die für eine umfassende Beurteilung oder Kontrolle erforderlich sind.
+2 Derselben Pflicht untersteht, wer auf andere Weise den Kontrollmassnahmen dieses Gesetzes unterstellt ist.
+
 Art. 10
 
 Befugnisse der Kontrollorgane
@@ -220,21 +226,15 @@ Befugnisse der Kontrollorgane
 1 Die Kontrollorgane sind befugt, die Geschäftsräume der auskunftspflichtigen Per-
 
 sonen während der üblichen Arbeitszeit ohne Voranmeldung zu betreten und zu besichtigen sowie die einschlägigen Unterlagen einzusehen. Sie beschlagnahmen belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehende Bestimmungen des Verfahrens- und Prozessrechtes vorbehalten.
-2 Die Kontrollorgane können die Polizei der Kantone und
+2 Die Kontrollorgane können die Polizei der Kantone und Gemeinden sowie die
 
-Gemeinden sowie die
 Untersuchungsorgane der Zollverwaltung beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie die zuständigen Polizeiorgane des
 Bundes beiziehen.
+3 Die Kontrollorgane können im Rahmen der Zweckbestimmung dieses Gesetzes
 
-3 Die Kontrollorgane können
-
-im Rahmen der Zweckbestimmung dieses Gesetzes
 Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen
 bearbeitet werden. Weitere besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn dies zur Behandlung des Einzelfalles unentbehrlich ist.
-
-4 Die Kontrollorgane sind zur Wahrung des Amtsgeheimnisses verpflichtet und tref-
-
-fen in ihrem Bereich alle zur Verhinderung von Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
+4 Die Kontrollorgane sind zur Wahrung des Amtsgeheimnisses verpflichtet und treffen in ihrem Bereich alle zur Verhinderung von Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
 
 4. Abschnitt: Verfahren und Berichterstattung
 Art. 11
@@ -253,7 +253,6 @@ Art. 13
 Berichterstattung
 
 Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
-
 4
 
 Güterkontrollgesetz
@@ -300,11 +299,10 @@ dass er sie direkt oder indirekt an einen Endverbraucher weiterleitet, an den
 sie nicht geliefert werden dürfen.
 
 2 In schweren Fällen ist die Strafe Zuchthaus bis zu zehn Jahren. Damit kann eine
-
 Busse bis zu 5 Millionen Franken verbunden werden.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Gefängnis bis zu sechs Monaten
-
 oder Busse bis zu 100 000 Franken.
+
 Art. 15
 
 Übertretungen
@@ -322,16 +320,17 @@ Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandel
 
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 40 000 Franken.
-4 Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbre-
 
-chung nicht um mehr als die Hälfte hinausgeschoben werden.
 5
 
 946.202
 
-Art. 15a9
-
 Aussenhandel
+
+4 Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbre-
+
+chung nicht um mehr als die Hälfte hinausgeschoben werden.
+Art. 15a11
 
 Ordnungswidrigkeiten
 
@@ -355,7 +354,7 @@ Art. 16
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes10.
+Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes12.
 Art. 17
 
 Einziehung von Material
@@ -370,34 +369,30 @@ Gerichtsbarkeit und Anzeigepflicht
 
 1 Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15
 
-unterstehen der Bundesstrafgerichtsbarkeit.11
+unterstehen der Bundesstrafgerichtsbarkeit.13
 1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsge-
 
-setz vom 22. März 197412 verfolgt und beurteilt.13
+setz vom 22. März 197414 verfolgt und beurteilt.15
 2 Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kantone und der
 
 Gemeinden sowie die Zollorgane sind verpflichtet, Widerhandlungen gegen dieses
 Gesetz, die sie bei ihrer dienstlichen Tätigkeit wahrnehmen oder von denen sie dabei
 Kenntnis erhalten, der Bundesanwaltschaft anzuzeigen.
-
-9
-
-10
 11
 
 12
 13
 
+14
+15
+
 6
 
-Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 SR 313.0
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 SR 313.0
-Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 
 Güterkontrollgesetz
 
@@ -468,7 +463,7 @@ behalten.
 
 946.202
 
-Art. 2114
+Art. 2116
 
 Aussenhandel
 
@@ -493,14 +488,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199715
+Datum des Inkrafttretens: 1. Oktober 199717
 
-14
+16
 
-15
+17
 
 8
 
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch
-verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
 BRB vom 25. Juni 1997 (AS 1997 1703)
