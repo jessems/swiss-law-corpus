@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240"
 title: "Règlement du 24 décembre 1959 sur les allocations pour perte de gain (RAPG)"
 short: "RAPG"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)1
-du 24 décembre 1959 (Etat le 10 décembre 2002)
+du 24 décembre 1959 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -52,9 +52,8 @@ d.
 participent aux cours fédéraux et cantonaux pour moniteurs de Jeunesse + Sport ou aux cours pour moniteurs de jeunes tireurs.
 
 2 Sont assimilés aux personnes exerçant une activité lucrative, les chômeurs ainsi
-que les personnes qui font du service et rendent vraisemblable qu’elles auraient
-entrepris une activité lucrative de longue durée si elles n’avaient pas dû entrer en
-service. Lorsqu’elles ont terminé leur formation professionnelle immédiatement
+
+que les personnes qui font du service et rendent vraisemblable qu’elles auraient entrepris une activité lucrative de longue durée si elles n’avaient pas dû entrer en service. Lorsqu’elles ont terminé leur formation professionnelle immédiatement avant
 
 RO 1959 2209
 1
@@ -65,7 +64,7 @@ RS 830.1
 3
 RS 834.1
 4
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3942).
 5
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
@@ -80,10 +79,11 @@ Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 
 Allocations pour perte de gain
 
-avant d’entrer en service ou si elles l’avaient terminée pendant le service, il est présumé qu’elles auraient entrepris une activité lucrative.
-3 Les personnes qui ne remplissent pas les conditions énoncées à l’al. 1 sont consi-
+d’entrer en service ou si elles l’avaient terminée pendant le service, il est présumé
+qu’elles auraient entrepris une activité lucrative.
+3 Les personnes qui ne remplissent pas les conditions énoncées à l’al. 1 sont considé-
 
-dérées comme personnes sans activité lucrative.
+rées comme personnes sans activité lucrative.
 Art. 27
 
 Allocation pour les salariés en général
@@ -106,7 +106,10 @@ c.
 
 d’une période de chômage;
 
-d.10 d’une période de service au sens de l’art. 1a LAPG;
+d.10
+
+d’une période de service au sens de l’art. 1a LAPG;
+
 e.
 
 d’autres motifs n’impliquant pas une faute de sa part.
@@ -119,6 +122,7 @@ elles ont terminé leur formation professionnelle immédiatement avant d’entre
 service ou si elles l’avaient terminée pendant le service, l’allocation est calculée sur
 la base du salaire initial versé selon l’usage local dans la profession concernée.
 3 Pour les membres de la famille qui travaillent avec l’exploitant sans recevoir de
+
 salaire en espèces et qui accomplissent une période de service avant le 1er janvier de
 l’année suivant celle au cours de laquelle ils ont accompli 20 ans, l’allocation est
 calculée d’après le salaire global déterminé selon l’art. 14 du règlement du
@@ -140,9 +144,9 @@ préalablement versée.
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1854).
 RS 831.10
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3942).
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3942).
 RS 831.101
 
@@ -167,17 +171,17 @@ ont interrompu leur activité en raison d’une maladie, d’un accident, d’un
 période de chômage ou de service ou pour tout autre motif qui n’implique
 pas une faute de leur part.
 
-2 Un rapport de travail est réputé stable lorsqu’il est a été conclu pour une durée
-indéterminée ou pour une année au moins.
-3 Le revenu journalier moyen acquis avant l’entrée en service est déterminé de la fa-
+2 Un rapport de travail est réputé stable lorsqu’il est a été conclu pour une durée in-
 
-çon suivante:
+déterminée ou pour une année au moins.
+3 Le revenu journalier moyen acquis avant l’entrée en service est déterminé de la
+
+façon suivante:
 a.
 
 pour les salariés payés à l’heure, le dernier salaire horaire touché avant le
 service est multiplié par le nombre d’heures de travail effectuées durant la
-dernière semaine de travail normal précédant le service et ce produit est
-divisé par sept;
+dernière semaine de travail normal précédant le service et ce produit est divisé par sept;
 
 b.
 
@@ -189,7 +193,9 @@ c.
 pour les salariés rémunérés d’une autre façon, le salaire touché durant les
 quatre dernières semaines précédant le service est divisé par 28.
 
-4 Si le revenu journalier moyen ne peut être déterminé selon l’al. 3 parce que le dernier emploi a débuté peu avant l’entrée en service, est déterminante la rémunération
+4 Si le revenu journalier moyen ne peut être déterminé selon l’al. 3 parce que le der-
+
+nier emploi a débuté peu avant l’entrée en service, est déterminante la rémunération
 convenue entre les parties.
 5 Les éléments de salaire versés régulièrement une fois par année ou à des intervalles
 
@@ -199,9 +205,9 @@ Art. 413
 
 Allocation pour les salariés ayant un revenu irrégulier
 
-1 Lorsque la personne salariée n’a pas de revenu régulier au sens de l’art. 3, le
+1 Lorsque la personne salariée n’a pas de revenu régulier au sens de l’art. 3, le re-
 
-revenu journalier moyen est établi d’après le gain obtenu pendant trois mois.
+venu journalier moyen est établi d’après le gain obtenu pendant trois mois.
 2 Le gain d’une période plus longue est pris en considération si le revenu journalier
 
 moyen ainsi déterminé n’est pas approprié.
@@ -211,8 +217,7 @@ Allocation pour les personnes de condition indépendante14
 
 1 L’allocation pour les personnes de condition indépendante est calculée d’après le
 
-revenu, ramené au gain journalier, qui a servi de base à la dernière décision de cotisations à l’AVS rendue avant l’entrée en service. Sur demande, l’allocation est
-12
+revenu, ramené au gain journalier, qui a servi de base à la dernière décision de coti12
 13
 14
 
@@ -229,19 +234,22 @@ Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 
 Allocations pour perte de gain
 
-ajustée si, par la suite, une nouvelle décision est prise pour l’année pendant laquelle
-le service a été accompli.15
+sations à l’AVS rendue avant l’entrée en service. Sur demande, l’allocation est ajustée si, par la suite, une nouvelle décision est prise pour l’année pendant laquelle le
+service a été accompli.15
 2 L’allocation pour les personnes qui font du service et qui rendent vraisemblable
+
 que, durant la période du service16, elles auraient entrepris une activité lucrative
 indépendante de longue durée sera calculée d’après le revenu qu’elles auraient pu
 obtenir.17
-3 Si une personne de condition indépendante n’était pas astreinte à payer des cotisations selon la LAVS18, son allocation est calculée d’après le revenu acquis au cours
+3 Si une personne de condition indépendante n’était pas astreinte à payer des cotisa-
+
+tions selon la LAVS18, son allocation est calculée d’après le revenu acquis au cours
 de l’année précédant celle de l’entrée en service.19
 4 Si une personne a bénéficié d’une indemnité journalière de l’assurance-invalidité
+
 ou de l’assurance-accident obligatoire immédiatement avant d’entrer en service, le
 montant total de l’allocation correspond au moins à celui de l’indemnité journalière
 préalablement versée.20
-
 Art. 621
 
 Allocation pour les personnes exerçant à la fois une activité salariée
@@ -256,12 +264,7 @@ Allocation pour les personnes sans activité lucrative
 
 Les personnes sans activité lucrative ont droit à l’allocation de base minimale prévue
 à l’art. 10 ou 11 LAPG. L’art. 2, al. 4, est réservé.
-Art. 723
 
-Barèmes d’allocations
-
-L’Office fédéral des assurances sociales établit des barèmes d’allocations24 dont
-l’usage est obligatoire; les allocations seront arrondies en faveur des ayants droit.
 15
 16
 
@@ -272,8 +275,6 @@ l’usage est obligatoire; les allocations seront arrondies en faveur des ayants
 
 21
 22
-23
-24
 
 4
 
@@ -294,13 +295,17 @@ Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 (RO 1999 1854).
 Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1854).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1397).
-Peuvent être obtenus auprès de l’OFCL, diffusion des publications, 3003 Berne.
 
 834.11
 
 RAPG
+
+Art. 723
+
+Barèmes d’allocations
+
+L’Office fédéral des assurances sociales établit des barèmes d’allocations24 dont
+l’usage est obligatoire; les allocations seront arrondies en faveur des ayants droit.
 
 II. Allocations pour frais de garde25
 Art. 826
@@ -347,21 +352,16 @@ le nombre de jours de service effectués.
 
 Art. 10 à 1228
 
-IIa. Les allocations d’exploitation accordées aux membres
-de la famille travaillant dans l’exploitation agricole29
-Art. 12a30
-1 Ont droit à l’allocation d’exploitation les personnes qui font du service et qui exer-
-
-cent leur activité principale dans une exploitation agricole comme membres de la
-famille de l’exploitant et qui peuvent être qualifiées de paysans de condition indé-
-
+23
+24
 25
 26
 27
 28
-29
-30
 
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1397).
+Peuvent être obtenus auprès de l’OFCL, diffusion des publications, 3003 Berne.
 Nouvelle teneur du tit. selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le
 1er janv. 2000 (RO 1999 1854).
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
@@ -369,8 +369,6 @@ Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 1854).
 Abrogés par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
-Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
-Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
 
 5
 
@@ -378,12 +376,19 @@ Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
 
 Allocations pour perte de gain
 
-pendante au sens de l’art. 1a, al. 2, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)31.32
+IIa. Les allocations d’exploitation accordées aux membres
+de la famille travaillant dans l’exploitation agricole29
+Art. 12a30
+1 Ont droit à l’allocation d’exploitation les personnes qui font du service et qui exer-
+
+cent leur activité principale dans une exploitation agricole comme membres de la
+famille de l’exploitant et qui peuvent être qualifiées de paysans de condition indépendante au sens de l’art. 1a, al. 2, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)31.32
 2 Le droit à l’allocation d’exploitation n’est reconnu qu’aux personnes qui font du
-service et qui accomplissent, sans interruption, une période de service de douze
-jours au minimum et qui sont remplacées par un auxiliaire rémunéré pendant dix
-jours au moins; en moyenne, le salaire journalier en espèces du remplaçant doit
-atteindre au moins le montant de l’allocation d’exploitation.33
+
+service et qui accomplissent, sans interruption, une période de service de douze jours
+au minimum et qui sont remplacées par un auxiliaire rémunéré pendant dix jours au
+moins; en moyenne, le salaire journalier en espèces du remplaçant doit atteindre au
+moins le montant de l’allocation d’exploitation.33
 
 III. Les indemnités versées pendant les journées de recrutement et
 pendant les services d’avancement34
@@ -400,6 +405,19 @@ Services d’avancement
 1 Sont considérés comme services d’avancement d’une certaine durée au sens de
 
 l’art. 10 LAPG:
+
+29
+30
+31
+32
+33
+34
+35
+36
+37
+
+6
+
 a.
 
 tous les services accomplis dans les écoles et les cours;
@@ -410,21 +428,8 @@ les cours spéciaux exclusivement destinés au perfectionnement de l’instructi
 durée, prise individuellement ou ajoutée à celle des périodes d’instruction
 avec lesquelles ils forment un tout, est d’au moins 18 jours.37
 
-2 Lorsqu’un service d’avancement d’une certaine durée n’est pas accompli jusqu’au
-bout, l’allocation spéciale est accordée pour chaque jour de service attesté.
-3 ...38
-
-31
-32
-33
-34
-35
-36
-37
-38
-
-6
-
+Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
+Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
 RS 836.1
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3942).
@@ -437,14 +442,28 @@ Introduit par le ch. 8 de l’appendice 2 à l’O du 10 avril 2002 sur le recru
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1854).
-Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
 
 834.11
 
 RAPG
 
+2 Lorsqu’un service d’avancement d’une certaine durée n’est pas accompli jusqu’au
+
+bout, l’allocation spéciale est accordée pour chaque jour de service attesté.
+3 ...38
+
+IIIa.39 Nombre de jours de service civil qui correspondent
+à la durée d’une école de recrues
+Art. 13a
+La durée de l’école de recrues correspond:
+a.40 aux 124 premiers jours de la durée de la prestation de service civil, si la personne en service n’a pas été incorporée dans une troupe.
+b.
+
+à la durée de l’école de recrues de la troupe dans laquelle la personne a été
+incorporée avant son admission au service civil.
+
 IV. L’exercice du droit à l’allocation
-Art. 1439
+Art. 1441
 
 Formules
 
@@ -459,10 +478,18 @@ b.
 
 à l’allocation pour frais de garde remet directement à la caisse de compensation compétente la formule prévue à cet effet, dûment remplie et accompagnée des justificatifs requis.
 
-2 S’il n’est pas possible de porter sur le questionnaire toutes les indications nécessaires pour déterminer le droit à l’allocation ou son montant, une feuille complémentaire doit être remplie. La personne qui fait du service la remet, dans la mesure du
+2 S’il n’est pas possible de porter sur le questionnaire toutes les indications nécessai-
+
+res pour déterminer le droit à l’allocation ou son montant, une feuille complémentaire doit être remplie. La personne qui fait du service la remet, dans la mesure du
 possible avant le début du service, à l’employeur ou à la caisse de compensation.
 3 L’Office fédéral des assurances sociales remet le questionnaire, la formule spéciale
+
 pour exercer le droit à l’allocation pour frais de garde et la feuille complémentaire:
+
+38
+39
+40
+41
 
 a.
 
@@ -476,38 +503,11 @@ c.
 
 à l’organe fédéral chargé de l’exécution du service civil et à leurs chargés
 d’exécution.
-
-4 La formule de demande pour l’allocation pour frais de garde et la feuille complémentaire peuvent être obtenues également auprès de l’employeur ou de la caisse de
-compensation.
-
-Art. 15
-
-Attestation du nombre de jours de service40
-
-1 Le comptable de l’état-major, de l’unité ou de l’autorité de la protection civile
-
-chargée de convoquer atteste sur les questionnaires le nombre de jours de solde ou
-de jours entiers donnant droit à l’allocation.41
-1bis L’organe fédéral chargé de l’exécution du service civil et les chargés d’exécution
-dans le cadre des tâches qui leur ont été déléguées assument la fonction de comptable pour le service accompli au sens de la loi du 6 octobre 199542 sur le service
-civil.43
-2 Le questionnaire doit être remis à la fin du service. Lorsque le service dure plus de
-30 jours, un premier questionnaire est remis après dix jours et ensuite à la fin de
-
-39
-40
-41
-42
-43
-
+Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
+Introduit par le ch. II de l’O du 5 déc. 2003 (RO 2003 5215).
+Voir les disp. fin. 5.12.2003, à la fin de la présente ordonnance.
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 1854).
-Nouvelle teneur selon le ch. I de l’ACF du 1er avril 1969, en vigueur depuis le
-1er janv. 1969 (RO 1969 323).
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-RS 824.0
-Introduit par l’appendice 3 ch. 9 de l’O du 11 sept. 1996 sur le service civil (RS 824.01).
 
 7
 
@@ -515,21 +515,79 @@ Introduit par l’appendice 3 ch. 9 de l’O du 11 sept. 1996 sur le service civ
 
 Allocations pour perte de gain
 
+4 La formule de demande pour l’allocation pour frais de garde et la feuille complé-
+
+mentaire peuvent être obtenues également auprès de l’employeur ou de la caisse de
+compensation.
+Art. 15
+
+Attestation du nombre de jours de service42
+
+1 Le comptable de l’état-major, de l’unité ou de l’autorité de la protection civile
+
+chargée de convoquer atteste sur les questionnaires le nombre de jours de solde ou
+de jours entiers donnant droit à l’allocation.43
+1bis L’organe fédéral chargé de l’exécution du service civil et les chargés d’exécution
+
+dans le cadre des tâches qui leur ont été déléguées assument la fonction de comptable pour le service accompli au sens de la loi du 6 octobre 199544 sur le service civil.45
+2 Le questionnaire doit être remis à la fin du service. Lorsque le service dure plus de
+
+30 jours, un premier questionnaire est remis après dix jours et ensuite à la fin de
 chaque mois civil. Si la personne qui fait du service a, pour elle ou pour sa famille,
 besoin de recevoir l’allocation à intervalles plus courts, les questionnaires lui sont
 remis tous les dix jours, et ce pendant toute la période de service. Les jours donnant
-droit à l’allocation ne doivent être attestés qu’une seule fois.44
+droit à l’allocation ne doivent être attestés qu’une seule fois.46
 3 Lorsque le comptable a remis un questionnaire erroné ou si le questionnaire a été
 
-égaré, la caisse de compensation compétente établit un duplicata et y atteste le nombre des jours de solde45 en se fondant sur le livret de service. ...46
-Art. 15a47
+égaré, la caisse de compensation compétente établit un duplicata et y atteste le nombre des jours de solde47 en se fondant sur le livret de service. ...48
+Art. 15a49
 
 Réglementation spéciale concernant les cours pour moniteurs
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 règle le droit à l’allocation des personnes participant aux cours prévus par l’art. 1a,
-al. 3, LAPG.
-Art. 15b48
+al. 3,50 LAPG.
+
+42
+43
+44
+45
+46
+
+47
+
+48
+49
+
+50
+
+8
+
+Nouvelle teneur selon le ch. I de l’ACF du 1er avril 1969, en vigueur depuis le
+1er janv. 1969 (RO 1969 323).
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
+RS 824.0
+Introduit par l’appendice 3 ch. 9 de l’O du 11 sept. 1996 sur le service civil (RS 824.01).
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854). Voir les disp. fin. de cette modification, à la fin de la présente
+ordonnance.
+Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
+1er janv. 1969 (RO 1969 323). Il a été tenu compte de cette modification dans tout
+le présent texte.
+Dernière phrase abrogée par l’art. 5 de l’O 84 du 6 juillet 1983 concernant l’adaptation
+des allocations pour perte de gain à l’évolution des salaires [RO 1983 919 1160].
+Introduit par l’art. 50 ch. 1 de l’O du 26 juin 1972 concernant la loi fédérale sur
+l’encouragement de la gymnastique et des sports [RO 1972 1017, 1973 2056]. Nouvelle
+teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3942).
+Il s’agit de l’al. 4.
+
+834.11
+
+RAPG
+
+Art. 15b51
 
 Etablissement et transmission des formules
 
@@ -540,44 +598,8 @@ Art. 16
 
 Attestation du salaire par l’employeur
 
-Lorsque la personne qui fait du service est indemnisée en tant que salarié49, l’employeur doit attester sur le questionnaire le montant du salaire déterminant l’allocation, ainsi que la durée de l’occupation.
-Art. 1750
-
-44
-45
-
-46
-47
-
-48
-49
-
-50
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
-1er janv. 1969 (RO 1969 323). Il a été tenu compte de cette modification dans tout
-le présent texte.
-Dernière phrase abrogée par l’art. 5 de l’O 84 du 6 juillet 1983 concernant l’adaptation
-des allocations pour perte de gain à l’évolution des salaires [RO 1983 919 1160].
-Introduit par l’art. 50 ch. 1 de l’O du 26 juin 1972 concernant la loi fédérale sur
-l’encouragement de la gymnastique et des sports [RO 1972 1017, 1973 2056]. Nouvelle
-teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3942).
-Introduit par le ch. I de l’O du 27 oct. 1987 (RO 1987 1397). Nouvelle teneur selon le
-ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 1854).
-Nouvelle dénomination selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le
-1er janv. 1988 (RO 1987 1397). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
-
-834.11
-
-RAPG
-
+Lorsque la personne qui fait du service est indemnisée en tant que salarié52, l’employeur doit attester sur le questionnaire le montant du salaire déterminant l’allocation, ainsi que la durée de l’occupation.
+Art. 1753
 Art. 18
 
 Exercice du droit à l’allocation par les proches et l’employeur
@@ -587,23 +609,54 @@ Exercice du droit à l’allocation par les proches et l’employeur
 agir selon l’art. 17, al. 1, LAPG, font valoir le droit à l’allocation auprès de la caisse
 de compensation compétente. Au besoin, ils se procurent eux-mêmes l’attestation du
 nombre des jours de solde et l’attestation du salaire. Les art. 14 à 17 sont applicables
-par analogie.51
-2 Lorsqu’un membre de la famille d’un exploitant agricole travaillant dans l’entreprise familiale a droit à une allocation d’exploitation, l’art. 17, al. 1, let. a, et
-l’art. 19, al. 2, let. b, LAPG52 s’appliquent par analogie à l’exploitant également, si
-celui-ci engage un remplaçant et le rémunère.53
+par analogie.54
+2 Lorsqu’un membre de la famille d’un exploitant agricole travaillant dans l’entre-
 
-Art. 1954
+prise familiale a droit à une allocation d’exploitation, l’art. 17, al. 1, let. a, et
+l’art. 19, al. 2, let. b, LAPG55 s’appliquent par analogie à l’exploitant également, si
+celui-ci engage un remplaçant et le rémunère.56
+Art. 1957
 
 Caisse de compensation compétente
 
 1 Les personnes de condition indépendante exercent leur droit à l’allocation directe-
 
 ment, les salariés par l’intermédiaire de leur employeur, auprès de la caisse de compensation qui a perçu les cotisations à l’AVS sur le revenu déterminant pour le calcul de l’allocation. Si plusieurs caisses de compensation étaient compétentes, la personne qui fait du service choisit celle qui devra fixer et verser les allocations.
-2 Si la personne qui fait du service n’est pas soumise à l’obligation de payer des cotisations, elle exerce son droit auprès de la caisse cantonale de compensation du lieu
-de son domicile.
-3 Si la personne qui fait du service réside à l’étranger et n’est pas obligatoirement as-
+2 Si la personne qui fait du service n’est pas soumise à l’obligation de payer des coti-
 
-surée selon la LAVS55, elle exerce son droit auprès de la Caisse suisse de compensation.
+sations, elle exerce son droit auprès de la caisse cantonale de compensation du lieu
+de son domicile.
+51
+52
+
+53
+54
+55
+56
+57
+
+Introduit par le ch. I de l’O du 27 oct. 1987 (RO 1987 1397). Nouvelle teneur selon le
+ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 1854).
+Nouvelle dénomination selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le
+1er janv. 1988 (RO 1987 1397). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 1854).
+Nouvelle dénomination selon le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
+Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
+
+9
+
+834.11
+
+Allocations pour perte de gain
+
+3 Si la personne qui fait du service réside à l’étranger et n’est pas obligatoirement
+
+assurée selon la LAVS58, elle exerce son droit auprès de la Caisse suisse de compensation.
 4 Si
 
 la personne qui fait du service a bénéficié d’une indemnité journalière de
@@ -621,27 +674,6 @@ caisse de compensation fixe elle-même l’allocation pour frais de garde et
 l’allocation d’exploitation revenant à un membre collaborant dans l’exploitation
 agricole familiale. Les autres allocations sont également fixées par la caisse lorsque,
 avant d’entrer en service, la personne:
-
-51
-52
-53
-54
-55
-
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 1854).
-Nouvelle dénomination selon le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
-Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63).
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-RS 831.10
-
-9
-
-834.11
-
-Allocations pour perte de gain
-
 a.
 
 travaillait auprès de plusieurs employeurs;
@@ -652,24 +684,48 @@ travaillait pour le compte d’une personne interposée;
 
 c.
 
-était simultanément salariée et de condition indépendante.56
+était simultanément salariée et de condition indépendante.59
 
 1bis L’allocation est également fixée par la caisse de compensation lorsque des motifs
-particuliers le justifient.57
+
+particuliers le justifient.60
 1ter L’allocation d’exploitation accordée à une personne travaillant dans une exploi-
 
-tation agricole comme membre de la famille doit faire l’objet d’une décision écrite.58
+tation agricole comme membre de la famille doit faire l’objet d’une décision écrite.61
 2 L’employeur chargé de fixer l’allocation vérifie autant que possible l’exactitude
 
 des indications de la personne qui fait du service.
 3 La caisse de compensation est tenue, à la demande de la personne qui fait du ser-
 
 vice, de lui fournir des renseignements sur le calcul de l’allocation. Il en va de même
-de l’employeur quand il a fixé lui-même l’allocation.59
+de l’employeur quand il a fixé lui-même l’allocation.62
 4 La caisse de compensation, ou l’employeur quand il a fixé lui-même l’allocation,
 
 doit indiquer sur le questionnaire comment l’allocation a été calculée. La caisse de
 compensation vérifie le calcul de l’employeur.
+
+58
+59
+60
+61
+62
+
+10
+
+RS 831.10
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 1854).
+Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
+Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
+
+834.11
+
+RAPG
+
 Art. 21
 
 Paiement de l’allocation
@@ -677,84 +733,40 @@ Paiement de l’allocation
 1 Pour chaque questionnaire qu’ils reçoivent, l’employeur ou la caisse de compensa-
 
 tion versent sans tarder le montant correspondant ou procèdent à une compensation
-au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS. A réception de chaque
-demande d’allocation pour frais de garde, la caisse de compensation verse sans délai
-le montant dû.60
+au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS63. A réception de
+chaque demande d’allocation pour frais de garde, la caisse de compensation verse
+sans délai le montant dû.64
 2 L’art. 19, al. 2, LPGA est également applicable si la période de service se déroule
-partiellement ou entièrement en dehors des heures de travail de la personne salariée.61
+
+partiellement ou entièrement en dehors des heures de travail de la personne salariée.65
 3 L’allocation est versée sur un compte bancaire ou postal. Sur demande, elle peut
-être payée comptant.62
+
+être payée comptant.66
 4 Sont des preuves du paiement les justificatifs internes des caisses, l’attestation
 
-d’exécution de la poste ou l’avis de débit de la banque.63
-56
-57
-58
-59
-60
-61
-62
-63
+d’exécution de la poste ou l’avis de débit de la banque.67
+Art. 21a68
 
-10
-
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 1854).
-Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3942).
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3942).
-Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
-(RO 1999 1854).
-
-834.11
-
-RAPG
-
-Art. 21a64
-
-Décompte des cotisations pour les personnes salariées65
+Décompte des cotisations pour les personnes salariées69
 
 1 S’il verse l’allocation à la personne qui fait du service ou compense celle-ci avec le
+
 salaire, l’employeur doit l’inclure dans le décompte destiné à la caisse de compensation compétente, comme s’il s’agit d’un élément du salaire déterminant au sens de
-l’AVS. Cette caisse lui bonifie, conjointement avec l’allocation, les cotisations
-patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au régime des
+l’AVS. Cette caisse lui bonifie, conjointement avec l’allocation, les cotisations patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au régime des
 APG et à l’assurance-chômage ou porte ces cotisations à son crédit.
-2 La caisse de compensation bonifie en outre à l’employeur, conjointement avec l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1,
-LFA66, pour les salariés agricoles ou porte cette contribution au crédit de celui-ci.
+2 La caisse de compensation bonifie en outre à l’employeur, conjointement avec l’al-
+
+location, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1,
+LFA70, pour les salariés agricoles ou porte cette contribution au crédit de celui-ci.
 Elle inscrit le montant correspondant au débit du compte des contributions perçues
 au titre de la LFA.
 3 A l’exception de l’allocation pour frais de garde, la caisse de compensation déduit,
+
 des allocations directement versées par elle à un salarié ou à un employeur non tenu
 de payer des cotisations, les cotisations dues à l’AVS, à l’assurance-invalidité, au
 régime des APG et à l’assurance-chômage. Elle inscrit au compte individuel de
-l’assuré le montant de l’allocation soumis à cotisation comme revenu de l’activité
-lucrative.67
-4 ...68
-5 L’art. 8bis RAVS69 relatif aux rémunérations de minime importance provenant
 
-d’une activité accessoire n’est pas applicable.
-Art. 21b70
-
-Décompte des cotisations pour les personnes de condition
-indépendante et pour les personnes n’exerçant aucune activité
-lucrative
-
-1 A l’exception de l’allocation pour frais de garde, la caisse de compensation déduit,
-des allocations versées par elle à une personne de condition indépendante ou à une
-personne n’exerçant aucune activité lucrative, les cotisations dues à l’AVS, à
-l’assurance-invalidité et au régime des APG au taux qui vaut pour un salarié. Elle
-inscrit au compte individuel de l’assuré le montant de l’allocation soumis à cotisation comme revenu de l’activité lucrative.71
-2 ...72
-
+63
 64
 65
 66
@@ -762,23 +774,21 @@ inscrit au compte individuel de l’assuré le montant de l’allocation soumis 
 68
 69
 70
-71
-72
 
+RS 831.10
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3942).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3942).
+Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
+Introduit par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1854).
 Introduit par le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1397).
 Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1854).
 RS 836.1
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 1854).
-Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
-RS 831.101
-Introduit par le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1397).
-Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 1854).
-Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
 
 11
 
@@ -786,12 +796,31 @@ Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
 
 Allocations pour perte de gain
 
-3 L’article 19 RAVS73 relatif aux revenus de minime importance provenant d’une
+l’assuré le montant de l’allocation soumis à cotisation comme revenu de l’activité
+lucrative.71
+4 ...72
+5 L’art. 8bis RAVS73 relatif aux rémunérations de minime importance provenant
+
+d’une activité accessoire n’est pas applicable.
+Art. 21b74
+
+Décompte des cotisations pour les personnes de condition
+indépendante et pour les personnes n’exerçant aucune activité
+lucrative
+
+1 A l’exception de l’allocation pour frais de garde, la caisse de compensation déduit,
+
+des allocations versées par elle à une personne de condition indépendante ou à une
+personne n’exerçant aucune activité lucrative, les cotisations dues à l’AVS, à
+l’assurance-invalidité et au régime des APG au taux qui vaut pour un salarié. Elle
+inscrit au compte individuel de l’assuré le montant de l’allocation soumis à cotisation comme revenu de l’activité lucrative.75
+2 ...76
+3 L’article 19 RAVS77 relatif aux revenus de minime importance provenant d’une
 activité exercée à titre accessoire n’est pas applicable.
 
 Art. 21c
 Abrogé
-Art. 21d74
+Art. 21d78
 
 Versement de l’allocation à l’étranger
 
@@ -804,56 +833,59 @@ Fixation et paiement de l’allocation aux Suisses à l’étranger
 1 La Caisse suisse de compensation procède aux enquêtes nécessaires concernant le
 
 droit aux allocations des personnes qui font du service établies à l’étranger.
-2 La Caisse suisse de compensation verse les allocations aux personnes établies à
 
-l’étranger75.
-3 L’allocation est calculée et fixée en francs suisses. Lorsque le paiement est fait à
-l’étranger, il s’effectue dans la monnaie de l’Etat du domicile.
-4 L’art.
-
-20, al. 2, de l’ordonnance du 26 mai 196176 concernant l’assurancevieillesse, survivants et invalidité facultative des ressortissants suisses résidant à
-l’étranger s’applique par analogie à la conversion de l’allocation en monnaie étrangère.77
-Art. 2378
-
-Créances en restitution irrécouvrables
-
-L’art. 79bis RAVS79 s’applique aux créances en restitution irrécouvrables.
-
+71
+72
 73
 74
 75
 76
 77
 78
-79
 
 12
 
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 1854).
+Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
+RS 831.101
+Introduit par le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1397).
+Nouvelle teneur selon le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 1854).
+Abrogé par le ch. I de l’O du 31 mai 1999 (RO 1999 1854).
 RS 831.101
 Introduit par le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 1842).
-Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 1842).
-RS 831.111. Actuellement «O concernant l’assurance-vieillesse, survivants et invalidité
-facultative (OAF)»
-Nouvelle teneur selon l’art. 5 de l’O 82 du 24 juin 1981 concernant l’adaptation des
-allocations pour perte de gain à l’évolution des salaires [RO 1981 1020].
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3942).
-RS 831.101
 
 834.11
 
 RAPG
 
+2 La Caisse suisse de compensation verse les allocations aux personnes établies à
+
+l’étranger79.
+3 L’allocation est calculée et fixée en francs suisses. Lorsque le paiement est fait à
+
+l’étranger, il s’effectue dans la monnaie de l’Etat du domicile.
+4 L’art. 20, al. 2, de l’ordonnance du 26 mai 196180 concernant l’assurance-vieil-
+
+lesse, survivants et invalidité facultative des ressortissants suisses résidant à
+l’étranger s’applique par analogie à la conversion de l’allocation en monnaie étrangère.81
+Art. 2382
+
+Créances en restitution irrécouvrables
+
+L’art. 79bis RAVS83 s’applique aux créances en restitution irrécouvrables.
+
 VI. Dispositions diverses
-Art. 23a80
+Art. 23a84
 
 Cotisations
 
 1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,3 %. Dans les limites
 
-du barème dégressif mentionné aux art. 16 et 21 RAVS, les cotisations sont calculées comme suit:
+du barème dégressif mentionné aux art. 16 et 21 RAVS85, les cotisations sont calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
 d’au moins
 fr.
@@ -872,12 +904,6 @@ fr.
 31 800
 33 900
 36 000
-38 100
-40 200
-42 300
-44 400
-46 500
-48 600
 
 15 000
 19 200
@@ -890,12 +916,14 @@ fr.
 33 900
 36 000
 38 100
-40 200
-42 300
-44 400
-46 500
-48 600
-50 700
+
+79
+80
+81
+82
+83
+84
+85
 
 Taux de la cotisation en pour-cent
 du revenu
@@ -911,6 +939,50 @@ du revenu
 0,204
 0,212
 0,219
+
+Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 1842).
+RS 831.111. Actuellement «O concernant l’assurance-vieillesse, survivants et invalidité
+facultative (OAF)»
+Nouvelle teneur selon l’art. 5 de l’O 82 du 24 juin 1981 concernant l’adaptation des
+allocations pour perte de gain à l’évolution des salaires [RO 1981 1020].
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3942).
+RS 831.101
+Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63). Nouvelle teneur selon le ch. I
+de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3350).
+RS 831.101
+
+13
+
+834.11
+
+Allocations pour perte de gain
+
+Revenu annuel provenant d’une activité lucrative
+d’au moins
+fr.
+
+mais inférieur à
+fr.
+
+38 100
+40 200
+42 300
+44 400
+46 500
+48 600
+
+40 200
+42 300
+44 400
+46 500
+48 600
+50 700
+
+Taux de la cotisation en pour-cent
+du revenu
+
 0,227
 0,238
 0,250
@@ -919,35 +991,16 @@ du revenu
 0,285
 
 2 Les personnes sans activité lucrative acquittent une cotisation de 13 à 300 francs
+par an. Les art. 28 à 30 RAVS86 sont applicables par analogie.
 
-par an. Les art. 28 à 30 RAVS81 sont applicables par analogie.
-Art. 2482
+Art. 2487
 
 Dispositions applicables
 
 Sous réserve des dispositions contraires de la LAPG et du présent règlement, les
 prescriptions du chapitre IV ainsi que les art. 34 à 43, 200 à 203, 205 à 211, 212bis et
-213 du RAVS83 sont applicables par analogie.
-
-80
-81
-82
-83
-
-Introduit par le ch. I de l’O du 12 janv. 1976 (RO 1976 63). Nouvelle teneur selon le ch. I
-de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3350).
-RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1397).
-RS 831.101
-
-13
-
-834.11
-
+213 du RAVS88 sont applicables par analogie.
 Art. 25
-
-Allocations pour perte de gain
 
 Règlement des paiements
 
@@ -957,22 +1010,42 @@ Art. 26
 
 Obligation de renseigner
 
-1 ...84
+1 ...89
 2 Si un employeur apprend qu’une allocation a été payée au vu de renseignements
-inexacts, il est tenu d’en aviser immédiatement la caisse de compensation.
 
+inexacts, il est tenu d’en aviser immédiatement la caisse de compensation.
 Art. 27
 
 Couverture des frais d’administration
 
 1 Le taux de la contribution aux frais d’administration dus par les employeurs, les
 
-personnes de condition indépendante et les personnes n’exerçant pas d’activité
-lucrative sera le même que celui prévu dans l’assurance-vieillesse et survivants.
+personnes de condition indépendante et les personnes n’exerçant pas d’activité lucrative sera le même que celui prévu dans l’assurance-vieillesse et survivants.
 2 Le Département fédéral de l’intérieur détermine les subsides éventuels prélevés sur
-le fonds de compensation du régime des allocations pour perte de gain85 pour couvrir les frais d’administration des caisses de compensation.
 
-Art. 2886
+le fonds de compensation du régime des allocations pour perte de gain90 pour couvrir les frais d’administration des caisses de compensation.
+
+86
+87
+88
+89
+90
+
+14
+
+RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1397).
+RS 831.101
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3942).
+Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
+1er janv. 1969 (RO 1969 323).
+
+834.11
+
+RAPG
+
+Art. 2891
 
 VII. Dispositions finales
 Art. 29
@@ -981,42 +1054,44 @@ Entrée en vigueur et exécution
 
 1 Le présent règlement entre en vigueur le 1er janvier 1960.
 2 Le règlement d’exécution de la loi sur les allocations aux militaires pour perte de
-gain, du 26 décembre 195287, ainsi que le règlement du 9 avril 195488 concernant
+gain, du 26 décembre 195292, ainsi que le règlement du 9 avril 195493 concernant
 l’application du régime des allocations militaires pour les Suisses de l’étranger sont
 abrogés.
 3 Le Département fédéral de l’intérieur est chargé de l’exécution. Il peut édicter des
 
 prescriptions complémentaires.
 
-84
-85
-86
-87
-88
-
-14
-
-Abrogé par le ch. I de l'O du 11 sept. 2002 (RO 2002 3942).
-Nouvelle dénomination selon le ch. II de l’ACF du 1er avril 1969, en vigueur depuis le
-1er janv. 1969 (RO 1969 323).
-Abrogé par le ch. I de l’O du 27 oct. 1987 (RO 1987 1397).
-[RO 1952 1058]
-[RO 1954 547]
-
-RAPG
-
-834.11
-
-Disposition finale de la modification du 31 mai 199989
+Disposition finale de la modification du 31 mai 199994
 Les dispositions de la 6e révision des APG qui entrent en vigueur le 1er juillet 1999,
 sont applicables à toutes les périodes de service effectuées après l’entrée en vigueur.
 Les périodes de service qui ont débuté avant le 1er juillet 1999 sont régies par le
 nouveau droit aussi pour toute période de décompte au sens de l’art. 15, al. 2, qui
 commence avant le 1er juillet 1999 et se termine après cette date.
 
-89
+Dispositions finales de la modification du 5 décembre 200395
+1 L’indemnité journalière de base des personnes en service qui ont au 31 décembre
 
+2003 au moins 103 jours de service au sens de l’art. 1a, al. 1 et 2, LAPG se calcule
+pendant le reste des jours de service selon l’art. 11 LAPG.
+2 L’indemnité journalière de base des personnes en service qui ont commencé leur
+
+affectation en 2003 et qui la terminent en 2004 se calcule dès le 104e jour de service
+selon l’art. 11 LAPG.
+3 Pour les personnes en service qui ne remplissent pas les conditions des al. 1 et 2,
+
+l’art. 13a, let. a, est applicable.
+
+91
+92
+93
+94
+95
+
+Abrogé par le ch. I de l’O du 27 oct. 1987 (RO 1987 1397).
+[RO 1952 1058]
+[RO 1954 547]
 RO 1999 1854
+RO 2003 5215
 
 15
 
