@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "818.150"
 title: "Ausführungsreglement zum Gesetz über die Schaffung eines kantonalen Fonds für die Tuberkulosebekämpfung"
 lang: "fr"
-version: "1990-02-14"
-source: "https://www.lexfind.ch/tolv/93556/fr"
+version: "1990-12-14"
+source: "https://www.lexfind.ch/tolv/93557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18600"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 -1-
 
 Règlement d'exécution
-de la loi créant un fonds
-cantonal pour la lutte contre la tuberculose
+de la loi créant un fonds cantonal pour la lutte
+contre la tuberculose
 du 15 mars 1951
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 5, 6 et 11 de la loi du 18 novembre 1950 créant un fonds cantonal pour la lutte contre la tuberculose;
 sur la proposition du Département de justice et police, arrête:
@@ -39,7 +39,7 @@ de Fr. 801.— à Fr. 1200.––...............................................
 de Fr. 1201.— et plus
 .................................................................... 50.—
 naturalisations:
-pour une taxe cantonale de Fr. 1100.—................................................ 30.—
+pour une taxe cantonale de Fr. 1100.— ............................................... 30.—
 de Fr. 1200.—
 .................................................................... 35.—
 de Fr. 1300.—
@@ -49,7 +49,7 @@ de Fr. 1400.—
 de Fr. 1500.—
 .................................................................... 50.—
 déclarations et certificats de la chancellerie d'Etat:
-légalisation d'actes d'état civil............................................................... 0,50
+légalisation d'actes d'état civil .............................................................. 0,50
 légalisation de signature .................................................................... 1.—
 attestation de conformité par page (max. Fr. 5.—) .............................. 0,50
 certificats d'origine
@@ -68,7 +68,7 @@ de Fr. 61.— à Fr. 90.— ....................................................
 de Fr. 91.— et plus
 .................................................................... 5.—
 prononcés d'amendes:
-pour une amende jusqu'à Fr. 50.—....................................................... 1.—
+pour une amende jusqu'à Fr. 50.— ...................................................... 1.—
 de Fr. 51.— à Fr. 100.— .................................................................... 2.—
 de Fr. 101.— à Fr. 300.—.................................................................... 3.—
 de Fr. 301.— à Fr. 500.—.................................................................... 4.—
@@ -77,12 +77,12 @@ de Fr. 501.— et plus
 patentes pour la vente de boissons alcooliques ..................................... 2.—
 patentes de colportage
 .................................................................... 2.—
-patente de voyageurs de commerce...................................................... 2.—
+patente de voyageurs de commerce ..................................................... 2.—
 patente pour le commerce de bétail...................................................... 2.—
 permis de chasse et de pêche ................................................................. 2.—
 permis de conduire pour véhicules à moteur........................................ 1.—
 permis de circulation des véhicules à moteur:
-cycles avec moteur auxiliaire ................................................................ 1.—
+cycles avec moteur auxiliaire ............................................................... 1.—
 jusqu'à 6 HP
 .................................................................... 2.—
 de 6 à l2 HP
@@ -91,8 +91,8 @@ de 12 à 20 HP
 .................................................................... 4.—
 au-dessus de 20 HP
 .................................................................... 5.—
-permis de circulation de cycles............................................................ 0,50
-passeports, permis de séjour et d'établissement .................................. 1.—
+permis de circulation de cycles ............................................................ 0,50
+passeports, permis de séjour et d'établissement ................................... 1.—
 autorisations de tombolas et de loteries ............................................... 5.—
 actes soumis à l'enregistrement:
 pour une valeur jusqu'à Fr. 3000.—..................................................... 0,50
@@ -105,39 +105,37 @@ de Fr. 50 001.— à Fr. 100 000.— ...........................................
 de Fr. 100 001.— à Fr. 200 000.— .............................................. 10.—
 de Fr. 200 001.— à Fr. 300 000.— .............................................. 15.—
 de Fr. 300 001.— et plus .............................................................. 20.—
-actes soumis à l'enregistrement sans valeur déterminée................... 1.—
+actes soumis à l'enregistrement sans valeur déterminée ................... 1.—
 enregistrements provisoires.................................................................. 0,50
 toutes opérations du registre foncier soumises à émoluments, qui ne
-0,50
-sont pas soumises à l'enregistrement
-séances du juge de commune.................................................................. 0,50
-séances des autres autorités judiciaires .................................................. 1.—
+sont pas soumises à l'enregistrement.................................................... 0,50
 décisions et jugements des autorités judiciaires soumis à émolument:
-pour une valeur litigieuse jusqu'à Fr. 5000.—...................................... 2.—
-de Fr. 5 001.— à Fr. 20 000.–– .............................................. 3.—
-de Fr. 20 001.— à Fr. 50 000.— .............................................. 4.—
-de Fr. 50 001.— à Fr. 100 000.— .............................................. 5.—
-de Fr. 100 001.— à Fr. 200 000.— .............................................. 10.—
-
-818.150
--3de Fr. 200 001.— à Fr. 300 000.— .............................................. 15.—
-de Fr. 300 001.— et plus
-.............................................. 20.—
-décisions et jugements des autorités judiciaires soumis à émolument
-sans valeur déterminée .................................................................... 2.—
+(abrogé par l’art. 43 al. 3 de la loi fixant le tarif des frais et dépens devant les
+autorités judiciaires ou administratives du 14 mai 1998)
 Art. 2
 Les communes peuvent percevoir un droit spécial, pour la lutte contre la tuberculose, sur leur territoire, sur les concessions communales de toute nature
 (débits de boissons, carrières, etc.) non soumises à l'homologation du Conseil
-d'Etat selon le barème suivant:
-pour un prix de concession jusqu'à Fr. 50.—....................................... 2.—
-de Fr. 51.— à Fr. 100.— .................................................................... 3.—
-de Fr. 101.— à Fr. 200.—.................................................................... 4.—
+
+818.150
+-3d'Etat selon le barème suivant:
+pour un prix de concession jusqu'à Fr. 50.—.......................................
+de Fr. 51.— à Fr. 100.— ....................................................................
+de Fr. 101.— à Fr. 200.—....................................................................
 de Fr. 201.— et plus
-.................................................................... 5.—
+....................................................................
 Dans le même but, les communes peuvent percevoir un droit spécial:
-pour autorisation de loto .................................................................... 5.—
-pour permis de cours de danse publique.............................................. 5.—
-pour permis de danses publiques ......................................................... 5.—
+pour autorisation de loto ....................................................................
+pour permis de cours de danse publique ..............................................
+pour permis de danses publiques .........................................................
+
+2.—
+3.—
+4.—
+5.—
+5.—
+5.—
+5.—
+
 Art. 31
 La perception du droit spécial prévu par l'article 5 de la loi du 18 novembre
 1950 créant un fonds cantonal pour la lutte contre la tuberculose et par l'article
