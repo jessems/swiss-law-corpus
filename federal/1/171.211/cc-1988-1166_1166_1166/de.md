@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Verordnung der Bundesversammlung vom 18. März 1988 zum Parlamentsressourcengesetz (VPRG)"
 short: "VPRG"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20031201-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,26 +16,27 @@ zum Parlamentsressourcengesetz
 171.211
 
 (VPRG)1
-vom 18. März 1988 (Stand am 14. Oktober 2003)
+vom 18. März 1988 (Stand am 8. Februar 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 19882,
+gestützt auf Artikel 14 des Parlamentsressourcengesetzes vom 18. März 19882
+(PRG),3
 beschliesst:
-Art. 1–23
-Art. 34
+Art. 1–24
+Art. 35
 
 Mahlzeiten- und Übernachtungsentschädigung
 
-1 Die Mahlzeitenentschädigung beträgt 85 Franken pro Tag, die Übernachtungsent-
+1 Die Mahlzeitenentschädigung beträgt 110 Franken pro Tag, die Übernachtungsent-
 
-schädigung 160 Franken.
+schädigung 170 Franken.6
 2 Die Übernachtungsentschädigung wird ausgerichtet für die Übernachtung zwischen
 
 zwei aufeinander folgenden Sitzungstagen. Sie entfällt für Ratsmitglieder, die in
 einem Umkreis von 25 km Fahrstrecke mit einem öffentlichen Verkehrsmittel wohnen.
 3 Für die Tätigkeit im Ausland beträgt die Mahlzeiten- und Übernachtungsentschädi-
 
-gung insgesamt 350 Franken pro Tag. Die Verwaltungsdelegation der Bundesversammlung kann höhere Entschädigungen festsetzen:
+gung insgesamt 370 Franken pro Tag.7 Die Verwaltungsdelegation der Bundesversammlung kann höhere Entschädigungen festsetzen:
 a.
 
 für einzelne Länder und Städte, wenn es die Verhältnisse erfordern;
@@ -44,7 +45,34 @@ b.
 
 in begründeten Einzelfällen gegen Vorlage von Belegen.
 
-Art. 45
+AS 1988 1166
+1
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3632 3634; BBl 2002 4001 4006).
+2
+SR 171.21
+3
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
+4
+Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3632;
+BBl 2002 4001 4006).
+5
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3632 3634; BBl 2002 4001 4006).
+6
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
+7
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
+
+1
+
+171.211
+Art. 48
+
+Bundesversammlung
 
 Reiseentschädigung
 
@@ -58,28 +86,6 @@ b.
 
 einen Betrag in Höhe der dem Bund entstehenden Kosten eines solchen
 Abonnements.
-
-AS 1988 1166
-1
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3632 3634; BBl 2002 4001 4006).
-2
-SR 171.21. Heute: Parlamentsressourcengesetz.
-3
-Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3632;
-BBl 2002 4001 4006).
-4
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3632 3634; BBl 2002 4001 4006).
-5
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3632 3634; BBl 2002 4001 4006).
-
-1
-
-171.211
-
-Bundesversammlung
 
 2 Ratsmitgliedern, die ihr Motorfahrzeug benützen, werden die Parkgebühren zu-
 
@@ -103,7 +109,7 @@ b.
 für übrige Reisen: die Kosten für ein Bahnbillett der 1. Klasse ab der
 Schweizergrenze.
 
-Art. 56
+Art. 59
 
 Gemeinsame Bestimmungen für das Taggeld, die Mahlzeiten-,
 Übernachtungs-, Reise- und Distanzentschädigung
@@ -116,7 +122,7 @@ teilnehmen, haben Anspruch auf die Mahlzeiten-, Übernachtungs-, Reise- und Dist
 
 Verkehrsmittel, Verpflegung und Unterkunft zur Verfügung stellt. Vereinzelte vom
 Bund angebotene Mahlzeiten werden jedoch nicht angerechnet.
-Art. 67
+Art. 610
 
 Distanzentschädigung
 
@@ -124,18 +130,10 @@ Distanzentschädigung
 
 Entschädigung für Einkommensausfall. Sie wird in Form einer Pauschale pro Reise
 festgelegt.
-2 Sie wird auf Grund der Reisezeit mit öffentlichen Verkehrsmitteln in der Regel
 
-einmal pro Legislaturperiode berechnet.
-3 Sie beträgt 20 Franken für jede Viertelstunde, die eine Reisezeit von 1½ Stunden
-
-vom Wohnort nach Bern übersteigt.
-4 Die Verwaltungsdelegation der Bundesversammlung genehmigt die von den Parla-
-
-mentsdiensten berechneten Distanzentschädigungen und entscheidet in Sonderfällen.
-
-6
-7
+8
+9
+10
 
 2
 
@@ -143,81 +141,93 @@ Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez.
 (AS 2002 3632 3634; BBl 2002 4001 4006).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3632 3634; BBl 2002 4001 4006).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3632 3634; BBl 2002 4001 4006).
 
 V der BVers zum Parlamentsressourcengesetz
 
-Art. 78
-
 171.211
 
-Vorsorge für das Alter
+2 Sie wird auf Grund der Reisezeit mit öffentlichen Verkehrsmitteln in der Regel
 
-1 Die Vorsorgeentschädigung entspricht dem Doppelten des zulässigen Höchstbei-
+einmal pro Legislaturperiode berechnet.
+3 Sie beträgt 21 Franken für jede Viertelstunde, die eine Reisezeit von 11/2 Stunden
 
-trages an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a) für Vorsorgenehmer, die einer Einrichtung der beruflichen Vorsorge angehören. Das Ratsmitglied trägt einen Viertel der Vorsorgeentschädigung aus eigenen Mitteln bei.
-2 Der Bund entrichtet die Vorsorgeentschädigung:
+vom Wohnort nach Bern übersteigt.11
 
+4 Die Verwaltungsdelegation der Bundesversammlung genehmigt die von den Parla-
+
+mentsdiensten berechneten Distanzentschädigungen und entscheidet in Sonderfällen.
+Art. 712
+
+Vorsorgeentschädigung
+
+1 Die Vorsorgeentschädigung beträgt pro Jahr 16 Prozent des oberen Grenzbetrages
+
+nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198213 über die berufliche
+Alters-, Hinterlassenen und Invalidenvorsorge (BVG). Das Ratsmitglied trägt einen
+Viertel der Vorsorgeentschädigung aus eigenen Mitteln bei.
+2 Die Vorsorgeleistung aus dem Vorsorgewerk nach Artikel 7 Absatz 3 PRG wird
+
+wie folgt ausgerichtet:
 a.
 
-an eine vom Ratsmitglied bezeichnete, registrierte Vorsorgeeinrichtung im
-Sinne des Bundesgesetzes vom 25. Juni 19829 über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge (BVG); oder
+Scheidet ein Ratsmitglied vor Vollendung seines 60. Altersjahres aus dem
+Rat aus, so wird das Guthaben auf eine vom Ratsmitglied bezeichnete Freizügigkeitseinrichtung überwiesen.
 
 b.
 
-an eine Einrichtung der gebundenen Selbstvorsorge (Säule 3a).
+Scheidet ein Ratsmitglied zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr aus dem Rat aus, so wird das Guthaben fällig und als
+Alterskapital ausbezahlt. Sofern das Ratsmitglied weiterhin erwerbstätig ist,
+kann das Guthaben als Austrittsleistung an die Vorsorgeeinrichtung überwiesen werden, bei welcher es versichert ist.
 
-3 Sofern die Vorsorgeentschädigung eines Ratsmitgliedes nicht oder nicht vollstän-
+c.
 
-dig in eine Einrichtung nach Absatz 2 eingebracht werden kann, wird der entsprechende Teil der Vorsorgeentschädigung auf ein vom Ratsmitglied bezeichnetes
-Sperrkonto bei einer Bank oder Versicherung überwiesen.
-4 Das Guthaben auf dem Sperrkonto nach Absatz 3 wird dem Ratsmitglied nach
+Nach Vollendung des 65. Altersjahres wird das Guthaben dem Ratsmitglied
+als Alterskapital ausbezahlt.
 
-Vollendung seines 65. Altersjahres als Alterskapital ausbezahlt. Scheidet das Ratsmitglied aus dem Rat aus, so kann es vom vollendeten 60. Altersjahr an die Auszahlung verlangen. Im Todesfall wird das Guthaben als Todesfallkapital an die
-Begünstigten gemäss Artikel 7b Absatz 4 ausbezahlt.
-5 Das Sperrkonto nach Absatz 3 gilt als anerkannte Vorsorgeform nach Artikel 1 der
+d.
 
-Verordnung vom 13. November 198510 über die steuerliche Abzugsberechtigung für
-Beiträge an anerkannte Vorsorgeformen.
-6 Mit dieser Vorsorgeentschädigung sind für das mit dem Parlamentsmandat verbun-
+Im Todesfall wird das Guthaben als Todesfallkapital an die Begünstigten
+gemäss Artikel 7b Absatz 4 dieser Verordnung ausbezahlt.
+
+3 Die Beiträge der Ratsmitglieder für das Vorsorgewerk nach Artikel 7 Absatz 3
+
+PRG sind bei den direkten Steuern von Bund, Kantonen und Gemeinden vom Einkommen abziehbar. Die Leistungen aus dem Vorsorgewerk stellen steuerbare Einkünfte aus Vorsorge dar.
+4 Mit dieser Vorsorgeentschädigung sind für das mit dem Parlamentsmandat verbun-
 
 dene Einkommen sowohl die Beitragspflicht des Bundes als auch diejenige des
-Ratsmitgliedes im Sinne des BVG erfüllt.
-Art. 7a11
+Ratsmitgliedes an die berufliche Vorsorge erfüllt.
+
+11
+12
+13
+
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
+SR 831.40
+
+3
+
+171.211
+Art. 7a14
+
+Bundesversammlung
 
 Vorsorge für den Invaliditätsfall
 
 1 Die Ratsmitglieder erhalten im Invaliditätsfall eine Rente.
 2 Für die Bestimmung des Grades der Invalidität und den Beginn des Anspruches auf
 
-Invalidenrente sind die Artikel 28 und 29 des Bundesgesetzes vom 19. Juni 195912
+Invalidenrente sind die Artikel 28 und 29 des Bundesgesetzes vom 19. Juni 195915
 über die Invalidenversicherung sowie die entsprechenden Ausführungsbestimmungen massgebend.
-
-8
-9
-10
-11
-12
-
-Fassung gemäss Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
-(AS 2003 3665 3668; BBl 2002 7082 7102).
-SR 831.40
-SR 831.461.3
-Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
-(AS 2003 3665 3668; BBl 2002 7082 7102).
-SR 831.20
-
-3
-
-171.211
-
-Bundesversammlung
-
 3 Die volle Invalidenrente beträgt jährlich 250 Prozent des Höchstbetrages der jähr-
 
-lichen Altersrente nach Artikel 34 des Bundesgesetzes vom 20. Dezember 194613
+lichen Altersrente nach Artikel 34 des Bundesgesetzes vom 20. Dezember 194616
 über die Alters- und Hinterlassenenversicherung (AHVG). Allfällige Invaliditätsleistungen von Vorsorgeeinrichtungen der beruflichen Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) im Falle von Selbstständigerwerbenden werden angerechnet.
-Art. 7b14
+Art. 7b17
 
 Vorsorge für den Todesfall
 
@@ -226,7 +236,7 @@ Vorsorge für den Todesfall
 leistung.
 2 Das Todesfallkapital entspricht dem Höchstbetrag der jährlichen Altersrente nach
 
-Artikel 34 AHVG15 multipliziert mit der Anzahl Jahre, die sich aus der Differenz
+Artikel 34 AHVG18 multipliziert mit der Anzahl Jahre, die sich aus der Differenz
 zwischen dem 65. Altersjahr und dem Alter am Todestag ergibt. Das Alter am
 Todestag ergibt sich aus der Differenz zwischen dem laufenden Kalenderjahr und
 dem Geburtsjahr.
@@ -236,60 +246,58 @@ beruflichen Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge
 (Säule 3a) angerechnet. Rentenleistungen werden zum kapitalisierten Wert berücksichtigt.
 4 Die Rangfolge der begünstigten Personen richtet sich nach Artikel 15 Absatz 1
 
-Buchstabe b und Absatz 2 der Freizügigkeitsverordnung vom 3. Oktober 199416.
-Art. 817
+Buchstabe b und Absatz 2 der Freizügigkeitsverordnung vom 3. Oktober 199419.
+Art. 820
 
-Krankheit und Unfall
+Krankheit und Unfall im Ausland
 
-1 Der Bund erbringt bei Krankheit oder Unfall eines Ratsmitgliedes im Ausland
+1 Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines
 
-folgende maximale Leistungen:
+Ratsmitgliedes im Ausland anlässlich einer parlamentarischen Tätigkeit die folgenden Mindestleistungen erbringt:
 a.
 
-30 000 Franken für die Kosten der Rückführung in die Schweiz;
-
-b.
-
-100 000 Franken an die Kosten bei Arztbehandlung und Spitalaufenthalt;
-
-c.
-
-30 000 Franken für die Kosten des Spitalaufenthalts in Form eines Kostenvorschusses, der an die effektiv entstandenen und vom Bund entschädigten
-Kosten angerechnet wird.
-
-2 Die Leistungen des Bundes nach Absatz 1 vermindern sich im Umfang der Leis-
-
-tungen der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes.
-3 Die
-
-Verwaltungsdelegation kann in Ausnahmefällen weitere Auslagen bis zur
-Höhe von 10 000 Franken zurück erstatten.
-
-13
 14
 15
 16
 17
+18
+19
+20
 
 4
 
+mindestens 30 000 Franken für die Kosten der Rückführung in die Schweiz;
+
+Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3665 3668; BBl 2002 7082 7102).
+SR 831.20
 SR 831.10
 Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3665 3668; BBl 2002 7082 7102).
 SR 831.10
 SR 831.425
-Fassung gemäss Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
-(AS 2003 3665 3668; BBl 2002 7082 7102).
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
 
 V der BVers zum Parlamentsressourcengesetz
 
 171.211
 
-4 Die
+b.
 
-Rechnungen sind bei der Verwaltungsdelegation der Bundesversammlung
-einzureichen.
-Art. 8a18
+mindestens 100 000 Franken an die Kosten bei Arztbehandlung und Spitalaufenthalt;
+
+c.
+
+mindestens 30 000 Franken Kostenvorschuss an die Kosten eines Spitalaufenthalts.
+
+2 Die Leistungen der Versicherung nach Absatz 1 vermindern sich im Umfang der
+
+Leistungen der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes.
+3 Der Leistungsanspruch des Ratsmitgliedes besteht direkt gegenüber der Versiche-
+
+rung.
+Art. 8a21
 
 Taggeldersatz
 
@@ -310,14 +318,14 @@ des Mutterschaftsurlaubes hat die Parlamentarierin Anspruch auf
 4 Wird ein Anspruch auf mehr als fünf Taggeldersatzzahlungen geltend gemacht, so
 
 ist ein Arztzeugnis vorzulegen.
-Art. 8b19
+Art. 8b22
 
 Überbrückungshilfe
 
 1 Die
 
 Überbrückungshilfe beträgt höchstens 100 Prozent des Höchstbetrages der
-jährlichen Altersrente nach Artikel 34 AHVG20.
+jährlichen Altersrente nach Artikel 34 AHVG23.
 
 2 Das Einkommen eines Ratsmitgliedes gemäss Artikel 8a Absatz 1 Buchstabe a des
 
@@ -329,21 +337,12 @@ Zulage für Ratspräsidenten und Vizepräsidenten
 
 1 Die Zulage beträgt für die Ratspräsidenten 40 000 Franken, für die Vizepräsidenten
 
-10 000 Franken.21
-2 Sie ist Ersatz für die Auslagen und Spesen, die ihnen aus dem Amt erwachsen. Für
+10 000 Franken.24
 
-die Teilnahme an Veranstaltungen im Ausland sowie für die Begleitung von ausländischen Parlamentsdelegationen in der Schweiz werden sie jedoch gesondert entschädigt.
-Art. 1022
-
-Fraktionsbeiträge
-
-Der Grundbeitrag beträgt 90 000 Franken, der Beitrag pro Mitglied 16 500 Franken.
-
-18
-19
-20
 21
 22
+23
+24
 
 Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3665 3668; BBl 2002 7082 7102).
@@ -352,15 +351,22 @@ Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez
 SR 831.10
 Fassung gemäss Ziff. I der V der BVers vom 6. Okt. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2481; BBl 2000 5584 5589).
-Fassung gemäss Ziff. I der V der BVers vom 6. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2481; BBl 2000 5584 5589).
 
 5
 
 171.211
-Art. 11
 
 Bundesversammlung
+
+2 Sie ist Ersatz für die Auslagen und Spesen, die ihnen aus dem Amt erwachsen. Für
+
+die Teilnahme an Veranstaltungen im Ausland sowie für die Begleitung von ausländischen Parlamentsdelegationen in der Schweiz werden sie jedoch gesondert entschädigt.
+Art. 1025
+
+Fraktionsbeiträge
+
+Der Grundbeitrag beträgt 92 000 Franken, der Beitrag pro Mitglied 17 000 Franken.
+Art. 11
 
 Repräsentationsauslagen und Experten
 
@@ -372,7 +378,7 @@ im eigenen Interesse Auskunft erteilen. Für Gutachten und ständige Expertenbeg
 Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung
 trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen berücksichtigt.
 Das Büro kann abweichende Entschädigungen festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.
-Art. 1223
+Art. 1226
 
 Einschränkungen
 
@@ -385,24 +391,27 @@ entsprechend angepasst.
 
 ein Ratsmitglied während eines Quartals oder länger aus andern als aus Krankheitsoder Unfallgründen nicht an den Arbeiten seines Rates und der Kommissionen
 teilnimmt.
-Art. 1324
+Art. 1327
 
 Referendum und Inkrafttreten
 
-1 Dieser Beschluss ist allgemeinverbindlich25; er untersteht jedoch auf Grund von
+1 Dieser Beschluss ist allgemeinverbindlich28; er untersteht jedoch auf Grund von
 
-Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 198826 nicht dem
+Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 198829 nicht dem
 Referendum.
-2 Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 198827 in Kraft.
+2 Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 198830 in Kraft.
 
-23
-24
 25
 26
 27
+28
+29
+30
 
 6
 
+Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 713 715; BBl 2004 1485 1497).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3632 3634; BBl 2002 4001 4006).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
