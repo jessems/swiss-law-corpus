@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020301-de-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 12. März 2002)
+vom 20. September 1999 (Stand am 23. April 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -232,8 +232,8 @@ V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
 vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
 2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001 (AS
 2001 2448), vom 29. Okt. 2001 (AS 2001 2556), vom 29. Nov. 2001 (AS 2001 2980),
-vom 23. Nov. 2001 (AS 2001 3077), vom 20. Dez. 2001 (AS 2002 206) und vom 28.
-Feb. 2002 (AS 2002 327).
+vom 23. Nov. 2001 (AS 2001 3077), vom 20. Dez. 2001 (AS 2002 206), vom 28. Febr.
+2002 (AS 2002 327) und vom 27. März 2002 (AS 2002 568).
 
 3
 
@@ -299,6 +299,7 @@ Früchte, nicht gekocht oder in Wasser
 1001.
 Hartweizen, nicht denaturiert
 10 39
+
 a
 
 zu technischen
@@ -687,7 +688,7 @@ Ernährung
 10.—
 10.—
 
-7.80
+9.00
 15.60
 —.60
 
