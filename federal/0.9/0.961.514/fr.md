@@ -4,8 +4,8 @@ sr: "0.961.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/43"
 title: "Accord du 19 décembre 1996 sur l'assurance directe et l'intermédiation en assurance entre la Confédération suisse et la Principauté de Liechtenstein (avec annexe)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20020101-fr-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20040201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 19972
 Instruments de ratification échangés le 9 juillet 1998
 Entré en vigueur le 9 juillet 1998
 
-(Etat le 4 mai 2004)
+(Etat le 11 mai 2004)
 
 Le Conseil fédéral suisse
 et
@@ -195,8 +195,7 @@ voie diplomatique.
 2 Si le différend n’a pu être réglé par cette voie, il sera soumis, à la requête de l’une
 
 ou de l’autre des parties, à un tribunal arbitral de trois membres. Ce tribunal pourra
-être saisi, au plus tôt, après un délai de six mois la première saisine de la commission mixte visée à l’art. 8, à moins que les parties ne conviennent d’un commun accord de soumettre, avant l’expiration de ce délai, leur différend audit tribunal. Chaque partie désignera un arbitre. Les deux arbitres ainsi désignés nommeront un
-surarbitre qui ne devra être ressortissant ni de la Suisse ni du Liechtenstein.
+être saisi, au plus tôt, après un délai de six mois la première saisine de la commission mixte visée à l’art. 8, à moins que les parties ne conviennent d’un commun accord de soumettre, avant l’expiration de ce délai, leur différend audit tribunal. Chaque partie désignera un arbitre. Les deux arbitres ainsi désignés nommeront un surarbitre qui ne devra être ressortissant ni de la Suisse ni du Liechtenstein.
 3 Si l’une des Parties contractantes n’a pas désigné son arbitre et qu’elle n’a pas
 
 donné suite à l’invitation adressée par l’autre partie de procéder dans les deux mois à
@@ -331,30 +330,28 @@ toute entreprise d’assurance qui a son siège social au Liechtenstein.
 treprise d’assurance qui a son siège social en Suisse.
 Art. 3
 
-Compétence exclusive de l’autorité de surveillance du pays du siège
+Compétence des autorités de surveillance
 
-1 La surveillance financière d’une entreprise d’assurance, y compris de ses activités
-
+1. La surveillance financière d’une entreprise d’assurance, y compris de ses activités
 exercées par l’intermédiaire d’un établissement ou en régime de libre prestation de
 service, relève de la compétence exclusive de l’autorité de surveillance du pays du
 siège.
-2 La surveillance financière comprend notamment l’examen, pour l’ensemble des
-
+2. La surveillance financière comprend notamment l’examen, pour l’ensemble des
 affaires de l’entreprise d’assurance, de son état de solvabilité, de la constitution de
 provisions techniques et des actifs représentatifs.
-
 3
 
 6
 
 Mise à jour selon l'art. 2 de la D 2/2001 de la Commission mixte Suisse-Liechtenstein du
-19 déc. 2001 (RO 2004 2327).
+19 déc. 2001 (RO 2004 2327) et l'art. 1 de la D 5/2003 de la Commission mixte Liechtenstein-Suisse du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 2447).
 
 Assurance directe - Ac. avec le Liechtenstein
 
-Art. 4
-
 0.961.514
+
+3. La surveillance en matière de blanchiment d’argent est réglée dans le chap. IV.
+Art. 4
 
 Inspections sur place
 
@@ -403,19 +400,19 @@ par tous les moyens appropriés.
 
 après en avoir informé l’autorité de surveillance du pays du siège, interdire à l’entreprise de poursuivre ses activités dans le pays d’activité ainsi qu’ordonner toutes les
 mesures nécessaires.
+
+7
+
+0.961.514
 Art. 9
+
+Assurance
 
 Rapport
 
 Chaque entreprise d’assurance doit rendre compte à l’autorité de surveillance du
 pays du siège des affaires conclues dans le pays d’activité, ventilées par branche
 d’assurance. Les affaires conclues en régime de libre prestation de services doivent
-7
-
-0.961.514
-
-Assurance
-
 être séparées de celles conclues par l’intermédiaire d’un établissement. L’autorité de
 surveillance du pays du siège transmet annuellement ces informations à l’autorité de
 surveillance du pays d’activité, au plus tard jusqu’à fin septembre.
@@ -475,18 +472,17 @@ g)
 
 le nom et l’adresse de l’établissement;
 
-h)
-
-une déclaration attestant que l’entreprise a adhéré au bureau national et au
-fonds national de garantie pour autant que l’assurance responsabilité civile
-pour véhicules à moteur soit envisagée.
-
 Assurance directe - Ac. avec le Liechtenstein
+
+h)
 
 Art. 12
 
 0.961.514
 
+une déclaration attestant que l’entreprise a adhéré au bureau national et au
+fonds national de garantie pour autant que l’assurance responsabilité civile
+pour véhicules à moteur soit envisagée.
 Procédure
 
 1 Dans les trois mois suivant la réception des indications susmentionnées, l’autorité
@@ -732,3 +728,38 @@ Liechtenstein les modifications affectant les indications mentionnées aux art. 
 12
 
 RS 741.81
+
+Assurance directe - Ac. avec le Liechtenstein
+
+0.961.514
+
+IV. Surveillance en matière de blanchiment d’argent
+Art. 27
+
+Compétence des autorités de surveillance
+
+1. La surveillance en matière de blanchiment d’argent incombe à l’autorité compétente du pays de l’activité pour les affaires d’établissement et à celle du pays du
+siège pour les affaires de libre prestation de service.
+2. On entend par affaires d’établissement, les contrats d’assurance conclus par un
+établissement dans le pays d’activité et par affaires de libre prestation de services,
+les contrats d’assurance conclus dans le pays d’activité depuis le pays du siège de
+l’entreprise d’assurance.
+Art. 28
+
+Droit applicable
+
+1. En matière de blanchiment d’argent, les affaires d’établissement sont soumises au
+droit du pays d’activité et les affaires de libre prestation de services, sous réserve de
+l’al. 2, au droit du pays du siège.
+2. Les montants énoncés à l’art. 4, al. 2, let. b et c, de la loi de la Principauté de
+Liechtenstein du 22 mai 1996 sur le devoir de diligence professionnelle en matière
+d’affaires financières (Sorgfaltspflichtgesetz) s’appliquent également pour les affaires de libre prestation de service conclues dans la Principauté de Liechtenstein par
+les entreprises d’assurance suisses.
+
+13
+
+0.961.514
+
+14
+
+Assurance
