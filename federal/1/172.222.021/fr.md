@@ -4,8 +4,8 @@ sr: "172.222.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/669"
 title: "Ordonnance du 19 septembre 2002 relative à l'assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA (OAEP domaine des EPF)"
 lang: "fr"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20030601-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 relative à l’assurance des employés du domaine des EPF
 dans la Caisse fédérale de pensions PUBLICA
 (OAEP domaine des EPF)
-du 19 septembre 2002 (Etat le 24 décembre 2002)
+du 19 septembre 2002 (Etat le 11 janvier 2005)
 
 Le Conseil des EPF,
 vu l’art. 4, al. 2, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale de
@@ -24,7 +24,6 @@ dans le plan de base de la Caisse fédérale de pensions (OCFP 1)2,
 vu l’art. 6, al. 1, let. b, et 2 de l’ordonnance du 25 avril 2001 relative à l’assurance
 dans le plan complémentaire de la Caisse fédérale de pensions (OCFP 2)3,
 arrête:
-
 Art. 1
 
 Objet
@@ -42,7 +41,28 @@ personnel du domaine des EPF)4 et prévues aux art. 9 à 12 de l’ordonnance du
 16 novembre 1983 sur le corps des maîtres des écoles polytechniques fédérales
 (ordonnance sur le corps des maîtres des EPF)5 qui ne sont pas mentionnées dans la
 présente ordonnance ne sont pas assurées dans le cadre des plans de prévoyance.
+
+RO 2002 4153
+1
+RS 172.222.0
+2
+RS 172.222.034.1
+3
+RS 172.222.034.2
+4
+RS 172.220.113
+5
+[RO 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119. RO 2003
+4587 art. 4]. Voir actuellement l'O du 19 nov. 2003 concernant le transfert à la Caisse
+fédérale de pensions Publica du régime des retraites des professeurs des EPF nommés
+avant 1995 (RS 414.146).
+
+1
+
+172.222.021
 Art. 3
+
+Agents fédéraux
 
 Assurance dans le plan de base et dans le plan complémentaire
 
@@ -55,25 +75,7 @@ le plan de base et le plan complémentaire.
 3 L’annexe 3 désigne les catégories d’employés assurées exclusivement dans le plan
 
 complémentaire.
-RO 2002 4153
-1
-RS 172.222.0
-2
-RS 172.222.034.1
-3
-RS 172.222.034.2
-4
-RS 172.220.113
-5
-RS 414.142
-
-1
-
-172.222.021
-
 Art. 4
-
-Agents fédéraux
 
 Accord concernant le congé
 
@@ -100,7 +102,6 @@ RS 172.220.113
 Assurance des employés du domaine des EPF dans la caisse PUBLICA
 
 172.222.021
-
 Annexe 1
 (art. 3, al. 2)
 
@@ -109,6 +110,7 @@ plan de base
 
 7
 8
+
 9
 
 a.
@@ -138,8 +140,11 @@ moment de l’entrée en vigueur de la présente ordonnance (art. 71, al. 1,
 OCFP 1).
 
 RS 172.220.113
-RS 414.142
-RS 172.222.1
+[RO 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119. RO 2003
+4587 art. 4]. Voir actuellement l'O du 19 nov. 2003 concernant le transfert à la Caisse
+fédérale de pensions Publica du régime des retraites des professeurs des EPF nommés
+avant 1995 (RS 414.146).
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
 
 3
 
@@ -147,7 +152,7 @@ RS 172.222.1
 
 Agents fédéraux
 
-Annexe 2
+Annexe 210
 (art. 3, al. 2)
 
 Salaires et suppléments sur le salaire assurés dans le
@@ -157,15 +162,9 @@ Montant de coordination
 10
 11
 12
+13
 
 4
-
-30 % du salaire annuel déterminant, mais au maximum le
-montant limite inférieur au sens
-de l’art. 8, al. 1, de la loi fédérale
-du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité
-(LPP)11
 
 a.
 
@@ -175,14 +174,17 @@ l’art. 24, les augmentations de salaire
 selon les art. 27 et 28, l’indemnité de
 résidence selon l’art. 31 et la compensation du renchérissement selon
 l’art. 32 de l’ordonnance sur le
-personnel du domaine des EPF10.
+personnel du domaine des EPF11.
 
 b.
 
-La partie du salaire annuel déterminant
-Pas de montant de coordination
-qui dépasse de sept fois le montant limite
-inférieur selon l’art. 8, al. 1, LPP.
+Le salaire déterminant qui dépasse deux Pas de montant de coordination
+fois la somme maximale fixée à l’art. 8,
+al. 1, de la loi fédérale du 25 juin 1982
+sur la prévoyance professionnelle
+vieillesse, survivants et invalidité (LPP)12,
+augmenté du montant de coordination
+au sens de l’art. 12, al. 1, OCFP 2
 
 c.
 
@@ -203,28 +205,33 @@ Pas de montant de coordination
 
 e.
 
-Pas de montant de coordination
 La part conservée du gain assuré selon
+Pas de montant de coordination
 l’art. 25, al. 2 et 3, des statuts de la
-CFP du 24 août 199412, avant l’entrée en
+CFP du 24 août 199413, avant l’entrée en
 vigueur de la présente ordonnance.
 
+30 % du salaire annuel déterminant, mais au maximum le
+montant de coordination au sens
+de l’art. 12, al. 1, OCFP 2.
+
+Mise à jour selon le ch. I de l'O du Conseil des EPF du 16 déc. 2004 (RO 2005 11).
 RS 172.220.113
 RS 831.40
-RS 172.222.1
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
 
 Assurance des employés du domaine des EPF dans la caisse PUBLICA
 
 172.222.021
-
 Annexe 3
 (art. 3, al. 3)
 
 Employés assurés dans le plan complémentaire
-a.
 
-13
 14
+15
+
+a.
 
 Les assistants
 
@@ -239,19 +246,17 @@ Les assistants-auxiliaires
 d.
 
 Les employés avec lesquels a été passé un contrat portant sur un emploi à
-durée limitée selon l’art. 19, al. 2, let. d et e, de l’ordonnance sur le personnel du domaine des EPF13, ou sur un emploi assorti d’interruptions et qui
+durée limitée selon l’art. 19, al. 2, let. d et e, de l’ordonnance sur le personnel du domaine des EPF14, ou sur un emploi assorti d’interruptions et qui
 n’avaient pas d’emploi permanent en vue au moment de la conclusion du
 contrat.
 
 e.
 
-Les employés travaillant de façon irrégulière et/ou rémunérés au forfait selon
-l’art. 35 de l’ordonnance sur le personnel du domaine des EPF.
+Les employés travaillant de façon irrégulière et/ou rémunérés au forfait selon l’art. 35 de l’ordonnance sur le personnel du domaine des EPF.
 
 f.
 
-Les apprentis au sens de la loi fédérale du 19 avril 1978 sur la formation
-professionnelle14 qui ont 17 ans révolus.
+Les apprentis au sens de la loi fédérale du 19 avril 1978 sur la formation professionnelle15 qui ont 17 ans révolus.
 
 g.
 
@@ -259,7 +264,10 @@ Les stagiaires ainsi que les diplômés d’une université ou d’une haute éc
 spécialisée engagés comme stagiaires.
 
 RS 172.220.113
-RS 412.10
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992
+288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822
+art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1].
+Actuellement "LF du 13 déc. 2002" (RS 412.10).
 
 5
 
