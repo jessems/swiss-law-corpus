@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2001-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011201-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 11. Dezember 2001)
+vom 20. September 1999 (Stand am 5. Februar 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -231,8 +231,8 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
 vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
 2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001 (AS
-2001 2448), vom 29. Okt. 2001 (AS 2001 2556) und vom 29. Nov. 2001 (AS 2001
-2980).
+2001 2448), vom 29. Okt. 2001 (AS 2001 2556), vom 29. Nov. 2001 (AS 2001 2980),
+vom 23. Nov. 2001 (AS 2001 3077) und vom 20. Dez. 2001 (AS 2002 206).
 
 3
 
@@ -467,7 +467,7 @@ frei
 6.00
 1.50
 8.00
-11.00
+10.00
 10.00
 —.60
 40.—
@@ -530,12 +530,6 @@ Zwecken
 11 99 – – andere
 zu technischen
 Zwecken
-12 90 – – von Hafer
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-12 90 – – von Hafer
-zu technischen
-Zwecken
 13 90 – – von Mais
 zur menschlichen
 Ernährung ohne Futtermittelanfall
@@ -543,21 +537,27 @@ Ernährung ohne Futtermittelanfall
 zur Alkoholgewinnung
 oder zu technischen
 Zwecken
-14 90 – – von Reis
+19 19 – – von Roggen, Mengkorn oder
+zur menschlichen
+Triticale
+Ernährung ohne Futtermittelanfall
+19 19 – – von Roggen, Mengkorn oder
+zu technischen
+Triticale
+Zwecken
+19 29 – – von Hafer
 zur menschlichen
 Ernährung ohne Futtermittelanfall
-14 90 – – von Reis
+19 29 – – von Hafer
+zu technischen
+Zwecken
+19 39 – – von Reis
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+19 39 – – von Reis
 zu technischen
 Zwecken
 – von anderem Getreide
-19 19 – – von Roggen, Mengkorn oder
-zur menschlichen
-Triticale
-Ernährung ohne Futtermittelanfall
-19 19 – – von Roggen, Mengkorn oder
-zu technischen
-Triticale
-Zwecken
 19 99 – – – von anderem Getreide
 zur menschlichen
 Ernährung ohne Futtermittelanfall
@@ -582,14 +582,14 @@ brutto
 48.—
 4.50
 40.—
-10.—
-10.—
-4.50
-4.50
 4.50
 4.50
 40.—
 40.—
+10.—
+10.—
+4.50
+4.50
 10.—
 10.—
 
@@ -602,12 +602,12 @@ Tarifnummer
 Warenbezeichnung
 
 – Agglomerate in Form von Pellets
-21 90 – – von Weizen
+20 19 – – von Weizen
 – – von anderem Getreide
-29 19 – – – von Roggen, Mengkorn oder
+20 29 – – – von Roggen, Mengkorn oder
 Triticale
-29 99 – – – von anderem Getreide
-29 99 – – – von anderem Getreide
+20 99 – – – von anderem Getreide
+20 99 – – – von anderem Getreide
 1104.
 
 Verwendung
@@ -635,7 +635,7 @@ geschält, gequetscht, in Flocken, gerollt,
 geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken oder
 gemahlen
 – Körner, gequetscht oder in Flocken
-11 90 – – von Gerste
+19 29 – – von Gerste
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 12 90 – – von Hafer
@@ -651,13 +651,6 @@ Zwecken
 – anders bearbeitete Körner (z.B.
 geschält, gerollt, geschnitten oder
 geschrotet)
-21 20 – – von Gerste
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-21 20 – – von Gerste
-zur menschlichen
-Ernährung ohne Futtermittelanfall
 22 20 – – von Hafer
 zur menschlichen
 Ernährung ohne Futtermittelanfall
@@ -677,6 +670,13 @@ Ernährung ohne Futtermittelanfall
 zur Herstellung von
 (geschrotete) Maiskörner, entkeimt Corn-Flakes
 und geschliffen
+23 90 – – Maiskörner geschrotet
+zu technischen
+Zwecken
+– – von anderem Getreide
+29 19 – – – Dinkel entspelzt (gerollt)
+zur menschlichen
+Ernährung
 
 10.—
 10.—
@@ -687,14 +687,14 @@ und geschliffen
 10.—
 10.—
 
-14.40
-10.—
-9.—
+7.80
 15.60
 —.60
 
 10.—
 4.50
+1.—
+110.—
 
 7
 
@@ -706,18 +706,8 @@ Grundlagen der Zollerhebung
 
 Warenbezeichnung
 
-23 90 – – Maiskörner geschrotet
-
 Verwendung
 
-zu technischen
-Zwecken
-
-– – von anderem Getreide
-29 19 – – – Dinkel entspelzt (gerollt)
-
-zur menschlichen
-Ernährung
 29 19 – – – Weizen, Roggen, Mengkorn oder zu technischen
 Triticale, geschält oder gerollt
 Zwecken
@@ -726,6 +716,13 @@ zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
 29 22 – – – von Hirse
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+29 32 – – von Gerste
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+29 32 – – von Gerste
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 29 99 – – – von anderem Getreide
@@ -784,10 +781,10 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-1.—
-110.—
 40.—
 4.00
+10.—
+14.40
 10.—
 10.—
 10.—
@@ -813,7 +810,6 @@ Nahrungsmittel
 zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
-Zwecken
 
 1.—
 1.70
@@ -873,10 +869,10 @@ mit Lösungsmitteln ausgezogen
 1503.
 Schmalzstearin, Schmalzöl, Oleostearin,
 00 91 Oleomargarin und Talgöl, weder
-00 99 emulgiert, vermischt noch in anderer
 
 Verwendung
 
+Zwecken
 zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
@@ -959,7 +955,9 @@ Grundlagen der Zollerhebung
 
 Warenbezeichnung
 
+00 99 emulgiert, vermischt noch in anderer
 Weise zubereitet
+1504.
 Fette und Öle und ihre Fraktionen, von
 10 98 Fischen oder Meeressäugetieren, auch
 10 99 raffiniert, aber nicht chemisch
@@ -991,26 +989,19 @@ Fraktionen von Sojaöl, nicht chemisch
 1507/
 Pflanzliche Fette und Öle, roh
 1515
-1504.
 
 1507/
 1515
 
-1508.
+Pflanzliche Fette und Öle, raffiniert
 
 *
+
+Bemerkungen
 
 1507.
 
 10
-
-Pflanzliche Fette und Öle, raffiniert
-
-Erdnussöl und seine Fraktionen, auch
-10 90 raffiniert, aber nicht chemisch modifi90 18 ziert
-90 19
-90 98
-90 99
 
 Verwendung
 
@@ -1051,18 +1042,12 @@ zur Herstellung von
 Mayonnaise, Salatsaucen oder ähnlichen Produkten im Sinne von
 Art. 114–117 der
 Lebensmittelverordnung
-zu technischen
-Zwecken
 
 142.70
 148.—
 1.—
 
 1.—
-
-1.—
-
-Bemerkungen
 
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen
 90 18 mit andern Rohstoffen und Materialien einen Fabrikationsprozess durchmachen.
@@ -1075,9 +1060,17 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
+1508.
+
 Warenbezeichnung
 
+Erdnussöl und seine Fraktionen, auch
+10 90 raffiniert, aber nicht chemisch modifi90 18 ziert
+90 19
+90 98
+90 99
 90 98 – halbraffiniert
+
 1508.
 
 Fraktionen von Erdnussöl, nicht
@@ -1116,10 +1109,12 @@ der über demjenigen des Palmöls liegt
 1512.
 Sonnenblumenöl, Safloröl oder Baum19 98 wollsamenöl und ihre Fraktionen, halb29 91 raffiniert, aber nicht chemisch
 modifiziert
-
 *
 
 Verwendung
+
+zu technischen
+Zwecken
 
 zur Herstellung von
 Speiseölen und -fetten
@@ -1140,6 +1135,8 @@ Zwecken
 Zollansatz
 Fr. je 100 kg
 brutto
+
+1.—
 
 139.70
 
@@ -1220,11 +1217,14 @@ Babassuöls liegt
 – raffiniert
 1514.
 Rapsöl, Rüböl oder Senföl und ihre
-10 90 Fraktionen, auch raffiniert, aber nicht
-90 91 chemisch modifiziert
-90 99
-90 91 – halbraffiniert
-
+11 90 Fraktionen, auch raffiniert, aber nicht
+19 91 chemisch modifiziert
+19 99
+91 90
+99 91
+99 99
+19 91 – halbraffiniert
+99 91
 *
 
 1512.
@@ -1253,6 +1253,7 @@ Speiseölen und -fetten
 
 zu technischen
 Zwecken
+
 zur Herstellung von
 Speiseölen und -fetten
 
@@ -1321,8 +1322,8 @@ Speiseölen und -fetten
 50 19
 50 91
 50 99
-60 91
-60 99
+90 28
+90 29
 90 13
 90 18
 90 19
@@ -1334,7 +1335,7 @@ Speiseölen und -fetten
 30 91
 40 91
 50 91
-60 91
+90 28
 90 18
 90 98
 1516.
@@ -1412,11 +1413,11 @@ Glukose, fest, chemisch rein oder nicht
 30 38
 1904.
 Getreidekörner, gebrochen und
-*90 99 zubereitet
+*90 90 zubereitet
 2001.
-1010
+10 10
 2001.
-2010
+90 91
 2002.
 90 10
 
@@ -1430,7 +1431,7 @@ Getreidekörner, gebrochen und
 
 Pulpen
 
-9099
+9090
 
 14
 
@@ -1535,7 +1536,7 @@ Warenbezeichnung
 2009.
 
 Traubensaft, nicht eingedickt, nicht
-60 18 gegoren, ohne Zusatz von Alkohol, in
+61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
 2102.
 Hefesuspensionen «Metiozim»
@@ -1672,8 +1673,6 @@ Ziegen-, Schweineund Pferdegattung
 sowie für Kaninchen
 und Hausgeflügel
 zur Verwendung als
-Verpackungsmittel
-zur Verwendung als
 Lösungsmittel, zur
 Raffination und
 Synthese
@@ -1697,11 +1696,6 @@ zum Gerben
 *90 82
 *90 89
 
-2309.
-
-Industrie-Pop-Corn
-90 90
-
 2903.
 
 Chloroform (Trichlormethan),
@@ -1713,7 +1707,7 @@ Stearinsäure
 11 90
 
 Zubereitungen auf der Basis von Kaolin
-90 99 (Slurry)
+90 98 (Slurry)
 3920.
 Andere Platten, Blätter und Folien aus
 10 00/ kompakten Kunststoffen, andere als aus
@@ -1722,8 +1716,8 @@ Andere Platten, Blätter und Folien aus
 99 00 anderen Stoffen vereinigt, ohne Unterlage
 
 Nasse an- oder vorgegerbte Leder, mit
-10 00/ mehr als 50 Gewichtsprozent Wasser
-29 00
+11 00/ mehr als 50 Gewichtsprozent Wasser
+19 00
 
 Zollansatz
 Fr. je 100 kg
@@ -1731,7 +1725,6 @@ brutto
 
 frei
 
-1.—
 1.50
 
 1.—
@@ -1742,14 +1735,13 @@ frei
 —.30
 
 4105.
-11 00/
-12 00
+10 00
 4106.
-11 00/
-12 00
-4107.
-10 00/
-90 00
+21 00/
+31 00/
+40 00/
+91 00
+
 *
 
 2309.
@@ -1790,20 +1782,20 @@ Halbzellstoff aus Holz, chemisch,
 00 00 thermisch und mechanisch aufgeschlossen (CTMP = Chemical
 Thermo-Mecanical Pulp)
 4810.
-Karton aus Zellulose, in Rollen
-12 00
-
+Karton aus Zellulose, in Rollen,
+13 10 mit einem Quadratmetergewicht
+von mehr als 150 g
 4810.
 
 Papier, glatt, unbedruckt, gebleicht,
-12 00 ohne mechanisch aufbereitete Fasern,
-einseitig mit Kaolin bestrichen,
-in Rollen oder Bogen
+13 10 ohne mechanisch aufbereitete Fasern,
+14 10 einseitig mit Kaolin bestrichen, in
+19 00 Rollen oder Bogen, mit einem Quadratmetergewicht von mehr als 150 g
 
 4810.
 
 Kraftpappe, einseitig gestrichen
-39 00
+39 10
 
 5007.
 
