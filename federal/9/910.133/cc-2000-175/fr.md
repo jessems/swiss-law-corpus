@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/175"
 title: "Ordonnance du 29 mars 2000 sur les contributions d'estivage (OCest)"
 short: "OCest"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20000501-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contributions d’estivage
 910.133
 
 (OCest)
-du 29 mars 2000 (Etat le 25 avril 2000)
+du 29 mars 2000 (Etat le 28 mai 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 77, al. 2 et 3, 168 et 177 de la loi sur l’agriculture du 29 avril 19981,
@@ -87,20 +87,18 @@ a.
 
 120 francs par pâquier normal pour les moutons, brebis laitières exceptées;
 
-b.
-
-300 francs par unité de gros bétail consommant des fourrages grossiers
-(UGBFG) pour les vaches traites et les brebis et chèvres laitières traites estivées pendant une durée de 56 à 115 jours;
-
-c.
-
-260 francs par pâquier normal pour les autres animaux consommant des
+b.2 300 francs par unité de gros bétail consommant des fourrages grossiers
+(UGBFG) pour les vaches traites et les brebis et chèvres laitières traites
+estivées pendant une durée ininterrompue de 56 à 100 jours;
+c.3 300 francs par pâquier normal pour les autres animaux consommant des
 fourrages grossiers.
+2 Pour les vaches traites et les brebis et chèvres laitières traites estivées sans inter-
 
-2 Pour les vaches traites et les brebis et chèvres laitières traites estivées pendant
+ruption pendant moins de 56 jours ou plus de 100 jours, la contribution est calculée
+d’après l’al. 1, let. c.4
+3 L’Office fédéral de l’agriculture (office) fixe les exigences liées aux systèmes de
 
-moins de 56 jours ou plus de 115 jours, la contribution est calculée d’après l’al. 1,
-let. c.
+pacage.5
 Art. 5
 
 Réduction des contributions en cas d’écart majeur par rapport
@@ -137,19 +135,29 @@ autres animaux.
 
 les années de référence, la charge a changé en raison de circonstances extraordinaires ou que les données manquent, il incombe au canton de décider. Ce faisant, il
 peut notamment tenir compte des données du cadastre alpestre.
-5 L’Office fédéral de l’agriculture (office) fixe pour les moutons, à l’exception des
-brebis laitières, une charge maximale par hectare de surface pâturable nette, selon
-l’endroit, l’organisation du pacage et le système de pacage.
-6 S’il existe un plan d’exploitation, le canton se réfère aux chiffres qu’il contient
-pour fixer la charge usuelle.
+
+2
+3
+4
+5
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+Introduit par le ch. I de l’O du 24 avril 2002 (RO 2002 1140).
+
 Contributions d’estivage
 
-Art. 7
-
 910.133
+
+5 L’office fixe pour les moutons, à l’exception des brebis laitières, une charge maximale par hectare de surface pâturable nette, selon l’endroit, l’organisation du pacage
+et le système de pacage.
+6 S’il existe un plan d’exploitation, le canton se réfère aux chiffres qu’il contient
+pour fixer la charge usuelle.
+
+Art. 7
 
 Restrictions
 
@@ -214,7 +222,13 @@ d’un reboisement ou d’un embuissonnement.
 visée à l’al. 3, et exiger un réexamen de la décision en présentant un plan
 d’exploitation dans les douze mois.
 
+3
+
+910.133
+
 Art. 9
+
+Agriculture
 
 Plan d’exploitation
 
@@ -222,13 +236,6 @@ Plan d’exploitation
 
 conforme à une exploitation durable. L’office fixe les exigences auxquelles un plan
 d’exploitation doit satisfaire.
-
-3
-
-910.133
-
-Agriculture
-
 2 Le plan d’exploitation doit être établi par des spécialistes indépendants des exploitations.
 
 Section 3
@@ -240,6 +247,9 @@ Art. 10
 
 être gérées convenablement et d’une manière respectueuse de l’environnement. Les
 exigences suivantes doivent en particulier être remplies:
+
+4
+
 a.
 
 les animaux estivés doivent être détenus sur des pâturages clôturés ou être
@@ -288,15 +298,13 @@ i.
 
 les points fixés dans un éventuel plan d’exploitation doivent être respectés.
 
-2 Lorsque des dommages écologiques ont été constatés, le canton peut imposer des
-
-charges concernant la conduite des pâturages et la fumure et demander des enregistrements y relatifs.
-
-4
-
 910.133
 
 Contributions d’estivage
+
+2 Lorsque des dommages écologiques ont été constatés, le canton peut imposer des
+
+charges concernant la conduite des pâturages et la fumure et demander des enregistrements y relatifs.
 
 Section 4
 
@@ -366,7 +374,14 @@ bourgeoisie), au moins 80 % du montant sont reversés aux détenteurs de bétail
 4 Les contributions qui n’ont pu être versées sont prescrites après cinq ans. Le can-
 
 ton doit les rembourser à l’office.
+
+5
+
+910.133
+
 Art. 14
+
+Agriculture
 
 Données requises pour le versement des contributions
 
@@ -375,13 +390,6 @@ Données requises pour le versement des contributions
 données relatives à la charge en bétail et celles qui sont requises pour le versement
 des contributions et lui transmettent les listes récapitulatives imprimées sur papier.
 L’office fixe, en collaboration avec les cantons, les modalités techniques et organisationnelles de la remise des données.
-
-5
-
-910.133
-
-Agriculture
-
 2 L’office crédite le canton du montant total en se fondant sur la liste récapitulative.
 3 Le canton dresse un registre par communes indiquant l’emplacement des exploitations, l’exploitant, le nombre de pâquiers normaux, ventilé selon les animaux traits,
 les autres animaux et les moutons, ainsi que la durée d’estivage respective.
@@ -426,10 +434,6 @@ Réduction ou refus des contributions
 
 1 Le canton réduit ou refuse les contributions lorsque le requérant:
 
-2
-3
-4
-
 6
 
 a.
@@ -449,20 +453,17 @@ d.
 ne respecte pas ou pas entièrement les conditions de la présente ordonnance
 ni d’autres charges liées à l’estivage qui lui sont imposées;
 
-e.
-
-ne respecte pas les dispositions pertinentes pour l’agriculture de la loi fédérale du 4 octobre 1991 sur les forêts2, de la loi fédérale du 24 janvier 1991
-sur la protection des eaux3, de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement4, de la loi fédérale du 1er juillet 1966 sur la proRS 921.0
-RS 814.20
-RS 814.01
-
 Contributions d’estivage
 
 910.133
 
-tection de la nature et du paysage5 ou de la loi fédérale du 9 mars 1978 sur la
-protection des animaux6, ces violations devant être constatées par la voie
+e.
+
+ne respecte pas les dispositions pertinentes pour l’agriculture de la loi fédérale du 4 octobre 1991 sur les forêts6, de la loi fédérale du 24 janvier 1991
+sur la protection des eaux7, de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement8, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage9 ou de la loi fédérale du 9 mars 1978 sur la
+protection des animaux10, ces violations devant être constatées par la voie
 d’une décision ayant force exécutoire;
+
 f.
 
 enfreint les prescriptions cantonales ou communales sur l’exploitation durable.
@@ -494,29 +495,31 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur les contributions d’estivage dans l’agriculture7 est abrogée.
+L’ordonnance du 7 décembre 1998 sur les contributions d’estivage dans l’agriculture11 est abrogée.
 Art. 20
 
 Modification du droit en vigueur
 
 1. L’ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et
-oiseaux sauvages8 est modifiée comme suit:
+oiseaux sauvages12 est modifiée comme suit:
 Art. 10, al. 1 et 3bis
 ...
-2. L’ordonnance du 7 décembre 1998 sur les paiements directs versés dans
-l’agriculture9 est modifiée comme suit:
-
-5
 6
 7
 8
 9
+10
+11
+12
 
+RS 921.0
+RS 814.20
+RS 814.01
 RS 451
 RS 455
 [RO 1999 287]
-RS 922.01. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance
-RS 910.13. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance
+RS 922.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance
 
 7
 
@@ -524,6 +527,8 @@ RS 910.13. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Agriculture
 
+2. L’ordonnance du 7 décembre 1998 sur les paiements directs versés dans
+l’agriculture13 est modifiée comme suit:
 Art. 30, al. 1, let. g
 ...
 Art. 49, al. 3
@@ -552,4 +557,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2000.
 
+13
+
 8
+
+RS 910.13. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance
