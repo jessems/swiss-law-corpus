@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1248_1248_1248"
 title: "Artenschutzverordnung vom 19. August 1981 (ASchV)"
 short: "ASchV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1248_1248_1248/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1248_1248_1248-20000401-de-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1248_1248_1248/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1248_1248_1248-20010701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,15 @@ Artenschutzverordnung
 453
 
 (ASchV)
-vom 19. August 1981 (Stand am 15. Februar 2000)
+vom 19. August 1981 (Stand am 8. Mai 2001)
 
 Der Schweizerische Bundesrat,
 in Ausführung des Übereinkommens vom 3. März 19731 über den internationalen
 Handel mit gefährdeten Arten freilebender Tiere und Pflanzen (Übereinkommen),
 gestützt auf Artikel 9 Absatz 2 des Tierschutzgesetzes vom 9. März 19782 (TSchG),
 auf Artikel 9 des Jagdgesetzes vom 20. Juni 19863,
-sowie auf Artikel 20 Absatz 3 und 24d Absatz 2 des Bundesgesetzes vom 1. Juli
-19664 über den Natur- und Heimatschutz (NHG),5
+sowie auf Artikel 20 Absatz 3 und 24d Absatz 2 des Bundesgesetzes
+vom 1. Juli 19664 über den Natur- und Heimatschutz (NHG),5
 verordnet:
 
 1. Abschnitt: Allgemeines
@@ -31,9 +31,8 @@ Art. 1
 
 Geltungsbereich
 
-1 Diese Verordnung
+1 Diese Verordnung gilt für die Ein-, Durch-, Aus- und Wiederausfuhr über die
 
-gilt für die Ein-, Durch-, Aus- und Wiederausfuhr über die
 schweizerische Zoll- und Landesgrenze sowie für die Ein- und Auslagerung in und
 aus Zolllagern von:6
 a.7 lebenden und toten Tieren nicht domestizierter Arten und Pflanzen;
@@ -46,8 +45,7 @@ Vögeln handelt, die nach dem Jagdgesetz geschützt sind.
 2 Das
 
 Eidgenössische Volkswirtschaftsdepartement erstellt eine Liste der Tiere,
-Pflanzen und Erzeugnisse nach Absatz 1 Buchstaben a und b. 9
-
+Pflanzen und Erzeugnisse nach Absatz 1 Buchstaben a und b.9
 AS 1981 1248
 1
 SR 0.453
@@ -58,19 +56,19 @@ SR 922.0
 4
 SR 451
 5
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 6
-Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
+Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
 7
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 8
 Eingefügt durch Art. 20 Ziff. I der V vom 29. Febr. 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung), in Kraft seit 1. April 1988 (SR 922.01).
 9
-Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
+Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
 
 1
 
@@ -97,11 +95,12 @@ Begriffe
 
 1 In dieser Verordnung werden folgende abgekürzte Bezeichnungen verwendet:
 
-Übereinkommen: Übereinkommen über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen, abgeschlossen in Washington am 3. März 197312, ratifiziert vom Schweizerischen Bundesrat am
-9. Juli 1974; 13
-Pflanzenschutzdienst: Eidgenössischer Pflanzenschutzdienst (Art. 28 der V
-vom 30. Nov. 199214 über den forstlichen Pflanzenschutz im Zusammenhang
-mit dem grenzüberschreitenden Warenverkehr – Forstliche Pflanzenschutzverordnung);15
+Übereinkommen: Übereinkommen über den internationalen Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen, abgeschlossen in
+Washington am 3. März 197312, ratifiziert vom Schweizerischen Bundesrat
+am 9. Juli 1974;13
+Pflanzenschutzdienst: Eidgenössischer Pflanzenschutzdienst (Art. 43 der
+Pflanzenschutzverordnung vom 28. Febr. 200114);15
 Fachkommission: die wissenschaftliche Behörde nach Artikel IX Absatz 1
 Buchstabe b des Übereinkommens;
 Schutzzentrum: eine vom Bundesamt16 bestimmte Einrichtung, in der eingezogene lebende Tiere oder Pflanzen dauernd untergebracht sind.
@@ -112,7 +111,7 @@ Art. 3
 
 Vollzugsbehörden
 
-1 Vollzugsbehörde (Art. IX Abs. 1 Bst. a des Übereinkommens) ist das Bundesamt. 17
+1 Vollzugsbehörde (Art. IX Abs. 1 Bst. a des Übereinkommens) ist das Bundesamt.17
 
 10
 11
@@ -125,27 +124,25 @@ Vollzugsbehörden
 
 2
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 Bereinigt gemäss Ziff. I der V vom 23. Mai 1990 (AS 1990 867).
 SR 0.453
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-SR 921.541
-Fassung gemäss Art. 43 Ziff. 2 der Forstlichen Pflanzenschutzverordnung vom 30. Nov.
-1992, in Kraft seit 1. Jan. 1993 (SR 921.541).
-Begriff gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fasung gemäss Art. 27 der V vom 22. Juni 1998, in Kraft seit 1. Aug. 1998 (AS 1998
-1822).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+SR 916.20
+Begriff gemäss Art. 51 Ziff. 1 der Pflanzenschutzverordung vom 28. Febr. 2001, in Kraft
+seit 1. Juli 2001 (SR 916.20).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Art. 27 der V vom 22. Juni 1998, in Kraft seit 1. Aug. 1998
+(AS 1998 1822).
 
 Artenschutzverordnung
 
 453
 
-2 Das Bundesamt verkehrt mit andern Vertragsstaaten und dem Sekretariat des Über-
-
-einkommens (Art. IX Abs. 2 des Übereinkommens).
+2 Das Bundesamt verkehrt mit andern Vertragsstaaten und dem Sekretariat des Übereinkommens (Art. IX Abs. 2 des Übereinkommens).
 3 Kontrollorgane an der Grenze sind für Tiere und tierische Erzeugnisse der grenz-
 
 tierärztliche Dienst, für Pflanzen und pflanzliche Erzeugnisse der Pflanzenschutzdienst. Kontrollorgane bei der Ein- und Auslagerung in und aus Zolllagern sind die
@@ -165,9 +162,7 @@ Fachkommission
 
 gewählt werden. Sie setzt sich zusammen aus Experten der Zoologie, Botanik, Wildtierhaltung sowie des zoologischen und botanischen Naturschutzes. Sie konstituiert
 sich selbst.
-2 Sie berät das Bundesamt in allen Fragen, die mit dem Übereinkommen zusammen-
-
-hängen und kann ihm jederzeit Anregungen zum Vollzug des Übereinkommens unterbreiten.
+2 Sie berät das Bundesamt in allen Fragen, die mit dem Übereinkommen zusammenhängen und kann ihm jederzeit Anregungen zum Vollzug des Übereinkommens unterbreiten.
 
 3. Abschnitt: Bewilligungen
 Art. 5
@@ -195,10 +190,10 @@ und von lebenden Säugetieren, die nach Jagdgesetz vom 20. Juni 1986 geschützt 
 18
 19
 
-Begriff gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
+Begriff gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
 
 3
 
@@ -258,18 +253,18 @@ b.
 
 tote Exemplare, die zum persönlichen Gebrauch bestimmt oder Übersiedlungsgut sind, unter Vorbehalt der im Übereinkommen genannten Einschränkungen.
 
-Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
-Eingefügt durch Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
-Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
+Eingefügt durch Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
+Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+Fassung gemäss Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 
 Artenschutzverordnung
 
@@ -351,10 +346,10 @@ k.
 
 Seidenschwanz, Blaumerle, Mauerläufer, Raubwürger, Rotkopfwürger.
 
-Eingefügt durch Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit 1.
-April 1988 (SR 922.01).
-Fassung gemäss Ziff. II der V vom 15. Dez. 1997, in Kraft seit 1. April 1998 (AS 1998
-708).
+Eingefügt durch Art. 20 Ziff. I der Jagdverordnung vom 29. Febr. 1988, in Kraft seit
+1. April 1988 (SR 922.01).
+Fassung gemäss Ziff. II der V vom 15. Dez. 1997, in Kraft seit 1. April 1998
+(AS 1998 708).
 
 5
 
@@ -366,8 +361,8 @@ Natur- und Heimatschutz
 
 Steinbock gelten sinngemäss die Kriterien für Arten nach Anhang II des Übereinkommens.
 6 Das Bundesamt bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt
-
 sind, sofern:
+
 a.
 
 die Zustimmung der im Bestimmungskanton für die Jagd und den Natur- und
@@ -397,7 +392,7 @@ kel 6 TSchG oder nach Artikel 10 des Jagdgesetzes zulässig ist, wird nur bewill
 wenn die Voraussetzungen für die Haltung erfüllt sind.
 8 Bei der Durchfuhr unter zollamtlicher Kontrolle müssen Exemplare nach den An-
 
-hängen I und II des Übereinkommens von einer Ausfuhrbewilligung oder einer entsprechenden Bescheinigung des Ausfuhrstaates begleitet sein; eine Durchfuhrbewilligung nach dieser Verordnung ist nicht erforderlich. 28
+hängen I und II des Übereinkommens von einer Ausfuhrbewilligung oder einer entsprechenden Bescheinigung des Ausfuhrstaates begleitet sein; eine Durchfuhrbewilligung nach dieser Verordnung ist nicht erforderlich.28
 Art. 829
 
 Ausländische Bewilligungen und Bescheinigungen
@@ -407,7 +402,6 @@ Ausländische Bewilligungen und Bescheinigungen
 sie den Vorschriften des Übereinkommens entsprechen und inhaltlich lückenlos den
 Ursprung der sie begleitenden Ware nachweisen. Das Original oder eine amtlich beglaubigte Übersetzung muss in einer schweizerischen Amtssprache oder in englischer Sprache abgefasst sein.
 2 Für Exemplare nach Artikel 5 Buchstabe d sind bei der Einfuhr Bescheinigungen
-
 der zuständigen Jagd- oder Naturschutzbehörden vorzulegen, die den legalen Erwerb
 nachweisen.
 
@@ -417,8 +411,8 @@ nachweisen.
 6
 
 Eingefügt durch Ziff. I der V vom 23. Mai 1990 (AS 1990 867).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 
 Artenschutzverordnung
 
@@ -459,6 +453,7 @@ Exemplare stichprobenweise.
 
 nehmen.34
 2ter Die Kontrollorgane können unter Zollkontrolle gestellte Sendungen, für welche
+
 Ausfuhr- oder Wiederausfuhrdokumente vorliegen, untersuchen.35
 3 Die Kontrollorgane haben zur Ausübung ihrer Tätigkeit Zutritt zu allen Räumen,
 
@@ -479,15 +474,15 @@ legen für die Kontrolle, das Beibringen der erforderlichen Begleitdokumente sow
 34
 35
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 Fassung gemäss Ziff. I der V vom 23. Mai 1990 (AS 1990 867).
 Fassung gemäss Ziff. I der V vom 23. Mai 1990 (AS 1990 867).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 Eingefügt durch Ziff. I der V vom 23. Mai 1990 (AS 1990 867).
-Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 
 7
 
@@ -495,11 +490,9 @@ Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (A
 
 Natur- und Heimatschutz
 
-das Wiederverpacken und Verladen der kontrollierten Sendung sind Sache des
-Zollmeldepflichtigen.
-2 Dieser hat den Kontrollorganen auf Verlangen die zur Kontrolle notwendigen tech-
+das Wiederverpacken und Verladen der kontrollierten Sendung sind Sache des Zollmeldepflichtigen.
+2 Dieser hat den Kontrollorganen auf Verlangen die zur Kontrolle notwendigen technischen Hilfsmittel oder Hilfskräfte unentgeltlich zur Verfügung zu stellen.
 
-nischen Hilfsmittel oder Hilfskräfte unentgeltlich zur Verfügung zu stellen.
 Art. 1336
 
 Formelle Kontrollen
@@ -507,9 +500,8 @@ Formelle Kontrollen
 1 Die Kontrollorgane prüfen, ob für die zu kontrollierende Sendung die vorgeschrie-
 
 benen Ein-, Aus- und Wiederausfuhrdokumente und ob diese mit der Sendung übereinstimmen.
-2
+2 Auf Antrag des Zollmeldepflichtigen bescheinigen die Zollorgane die Ausfuhr/Wiederausfuhr mit dem Amtsstempel auf den Ausfuhr/Wiederausfuhrdokumenten.
 
-Auf Antrag des Zollmeldepflichtigen bescheinigen die Zollorgane die Ausfuhr/Wiederausfuhr mit dem Amtsstempel auf den Ausfuhr/Wiederausfuhrdokumenten.
 Art. 1437
 
 Experten
@@ -527,7 +519,7 @@ Beanstandungen
 
 1 Sendungen, die den Vorschriften nicht entsprechen, oder bei denen begründeter
 
-Verdacht besteht, dass sie illegal im Handel befindliche Exemplare enthalten, werden von den Kontrollorganen beanstandet. 38
+Verdacht besteht, dass sie illegal im Handel befindliche Exemplare enthalten, werden von den Kontrollorganen beanstandet.38
 2 Die Kontrollorgane bescheinigen dem Zollmeldepflichtigen die Beanstandung.
 
 Art. 1739
@@ -537,10 +529,8 @@ Rückweisung, Beschlagnahme
 1 Die Kontrollorgane weisen bei der Ein-, Aus-, Durch- oder Wiederausfuhr Sen-
 
 dungen, die zu Beanstandungen Anlass geben, zurück.
-2 Die Sendungen werden beschlagnahmt, wenn bei der Ein-, Aus-, Durch- oder Wie-
+2 Die Sendungen werden beschlagnahmt, wenn bei der Ein-, Aus-, Durch- oder Wiederausfuhr:
 
-derausfuhr:
-a.
 36
 37
 38
@@ -548,17 +538,20 @@ a.
 
 8
 
-eine Rücksendung an den Absender nicht möglich ist;
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 
 Artenschutzverordnung
+
+a.
+
+eine Rücksendung an den Absender nicht möglich ist;
 
 b.
 
@@ -584,7 +577,9 @@ Einziehung
 1 Beschlagnahmte Exemplare werden unter Aufsicht des Bundesamtes vorerst an
 
 einem von ihm bestimmten Ort auf Kosten und Gefahr des Importeurs untergebracht.
-2 Werden die fehlenden Dokumente nicht innerhalb eines Monats, im Falle der
+2 Werden
+
+die fehlenden Dokumente nicht innerhalb eines Monats, im Falle der
 Durchfuhr lebender Exemplare nicht innerhalb von zehn Tagen, beigebracht, zieht
 das Bundesamt die Exemplare ein. In begründeten Fällen können diese Fristen erstreckt werden.
 3 Eingezogene Exemplare werden nach Anhören des Ausfuhrstaates auf dessen Kosten an ihn zurückgesandt oder in ein Schutzzentrum oder an einen anderen Ort verbracht, der dem Bundesamt geeignet und mit den Zwecken des Übereinkommens
@@ -596,7 +591,7 @@ Verendete Tiere
 
 Über verendete Tiere, die Teil einer widerrechtlich eingeführten Sendung oder herrenloses Gut sind, verfügt das Bundesamt.
 
-5. Abschnitt: 41 Vollzug im Inland
+5. Abschnitt:41 Vollzug im Inland
 Art. 20
 
 Bestandeskontrollen
@@ -605,16 +600,17 @@ Bestandeskontrollen
 
 hängen I–III genannten Arten treibt, muss eine lückenlose Bestandeskontrolle führen. Diese hat sämtliche Angaben zu enthalten, die erforderlich sind, um nachzuweisen, dass die gehandelten Exemplare in Übereinstimmung mit dem Übereinkommen
 eingeführt bzw. erworben worden sind.
-2 Beim Handel mit Pflanzen und pflanzlichen Erzeugnissen ist für künstlich vermehrte Exemplare von Arten, die in Anhang II aufgeführt sind, nur dann eine Bestandeskontrolle zu führen, wenn es sich um in der Schweiz heimische Arten handelt, oder wenn der Ursprung der Exemplare in einem aussereuropäischen Land oder
-in einem Land der ehemaligen UdSSR liegt.
+2 Beim Handel mit Pflanzen und pflanzlichen Erzeugnissen ist für künstlich ver-
 
+mehrte Exemplare von Arten, die in Anhang II aufgeführt sind, nur dann eine Bestandeskontrolle zu führen, wenn es sich um in der Schweiz heimische Arten handelt, oder wenn der Ursprung der Exemplare in einem aussereuropäischen Land oder
+in einem Land der ehemaligen UdSSR liegt.
 40
 41
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 
 9
 
@@ -623,10 +619,10 @@ Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS
 Natur- und Heimatschutz
 
 3 Das Bundesamt oder die von ihm beauftragten Dienststellen des Bundes oder der
-
 Kantone können die Bestandeskontrolle jederzeit einsehen. Sie haben zur Ausübung
 ihrer Tätigkeit Zutritt zu allen Räumen und Einrichtungen, welche zu kontrollierende
 Tiere, Pflanzen oder Erzeugnisse enthalten.
+
 Art. 20a
 
 Massnahmen
@@ -637,7 +633,6 @@ der Nachweis des legalen Erwerbs fehlt, können von den Vollzugs- oder Kontrollo
 wird eine Frist von einem Monat gewährt, die fehlenden Dokumente beizubringen
 oder den Nachweis zu erbringen.
 2 Werden innerhalb dieser Frist die erforderlichen Dokumente nicht vorgelegt bzw.
-
 der Nachweis des legalen Erwerbs nicht erbracht, so zieht das Bundesamt die Exemplare ein. In begründeten Fällen kann diese Frist erstreckt werden.
 
 6. Abschnitt: Rechtsschutz
@@ -649,8 +644,8 @@ Einsprache
 
 den Entscheid der Kontrollorgane spätestens an dem der Bekanntgabe des Beanstandungsgrundes folgenden Werktag schriftlich beim Bundesamt Einsprache erheben.
 2 Die Einsprache hat keine aufschiebende Wirkung, sofern diese nicht auf Gesuch
-
 des Einsprechers vom Bundesamt zuerkannt wird. Im übrigen gilt für das Einspracheverfahren das Verwaltungsverfahrensgesetz43 sinngemäss.
+
 Art. 22
 
 Beschwerde
@@ -659,7 +654,6 @@ Beschwerde
 
 sowie erstinstanzliche Verfügungen der Vollzugsbehörde
 unterliegen der Beschwerde an die Rekurskommission EVD.44
-
 2 Im übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 42
@@ -668,25 +662,26 @@ unterliegen der Beschwerde an die Rekurskommission EVD.44
 
 10
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 SR 172.021
 Fassung gemäss Anhang 3 Ziff. 11 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit 1. Jan. 1994
 (SR 173.31).
 
-453
-
 Artenschutzverordnung
+
+453
 
 7. Abschnitt: Strafbestimmungen
 Art. 2345
-1
+1 Widerhandlungen
 
-Widerhandlungen gegen diese Verordnung werden nach dem Zollgesetz vom
+gegen diese Verordnung werden nach dem Zollgesetz vom
 1. Oktober 192546 bestraft, soweit nicht Artikel 28 TSchG oder Artikel 24 Absatz 1
 Buchstabe d NHG anwendbar ist.
 2 Die Zollverwaltung vollstreckt Strafentscheide wegen Widerhandlungen, die von
+
 den Zollorganen untersucht und vom Bundesamt beurteilt werden.
 
 8. Abschnitt: Schlussbestimmungen
@@ -695,23 +690,7 @@ Art. 2447
 Änderung bisherigen Rechts
 
 In Anhang II der Verordnung vom 5. März 196248 über Pflanzenschutz werden folgende Waren aus der Warenliste gestrichen:
-Zolltarif-Nummer
-
-Warenbezeichnung
-
-Herkunft
-
-Massnahmen
-
-ex 9705.0000
-
-Botanische Sammlungen
-oder Sammlungsstücke
-
-EPPO + übrige
-
-Teilw. V/K
-
+...
 Art. 25
 
 Übergangsbestimmungen
@@ -732,12 +711,15 @@ Diese Verordnung tritt am 1. September 1981 in Kraft.
 47
 48
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
 SR 631.0
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000 (AS 2000
-312).
-SR 916.20
+Fassung gemäss Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. April 2000
+(AS 2000 312).
+[AS 1962 205 760, 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931,
+1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770,
+1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219, 1999 303
+Ziff. I 15, 2000 312 Ziff. I Art. 24. AS 2001 1191 Art. 50 Ziff. 1]
 
 11
 
@@ -745,7 +727,7 @@ SR 916.20
 
 Natur- und Heimatschutz
 
-Anhang 49
+Anhang49
 
 Liste
 der nach Anhang I des Artenschutzübereinkommens geschützten Tierarten,
@@ -806,10 +788,11 @@ Spix-Ara
 
 Reptilia
 Crocodylus siamensis
+
+Siamkrokodil
+
 49
 
 12
 
 AS 1981 2072, 1987 1480, 1991 1635
-
-Siamkrokodil
