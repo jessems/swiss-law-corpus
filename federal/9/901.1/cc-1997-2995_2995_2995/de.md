@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)"
 short: "IHG"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20020301-de-pdf-a.pdf"
+version: "2002-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20020901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 901.1
 
 (IHG)
-vom 21. März 1997 (Stand am 5. März 2002)
+vom 21. März 1997 (Stand am 6. August 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 31bis Absatz 3 Buchstabe c der
@@ -56,21 +56,12 @@ Art. 2
 
 Örtlicher Geltungsbereich
 
-1
+1 Als Berggebiet im Sinne dieses Gesetzes gilt der Raum, welcher die im Anhang
 
-Als Berggebiet im Sinne dieses Gesetzes gilt der Raum, welcher die im Anhang
 aufgeführten Regionen umfasst.
+2 Der Bundesrat kann auf Antrag des Kantons geringfügige Änderungen des ört-
 
-2
-
-Der Bundesrat kann auf Antrag des Kantons geringfügige Änderungen des örtlichen Geltungsbereichs bewilligen.
-Art. 3
-
-1
-
-Regionen
-
-Als Regionen im Sinne dieses Gesetzes gelten Gruppen von Gemeinden, die:
+lichen Geltungsbereichs bewilligen.
 
 AS 1997 2995
 1
@@ -85,6 +76,12 @@ BBl 1996 II 1104
 
 Wirtschaftliche Entwicklung
 
+Art. 3
+
+Regionen
+
+1 Als Regionen im Sinne dieses Gesetzes gelten Gruppen von Gemeinden, die:
+
 a.
 
 geografisch und wirtschaftlich eng miteinander verbunden sind; und
@@ -93,22 +90,20 @@ b.
 
 das Ziel verfolgen, einen Teil ihrer Aufgaben gemeinsam zu lösen.
 
-2
+2 Kantone und
 
-Kantone und Gemeinden können die Zusammensetzung der Regionen, die im Anhang aufgeführt sind, ändern.
+Gemeinden können die Zusammensetzung der Regionen, die im
+Anhang aufgeführt sind, ändern.
 
 2. Abschnitt: Investitionshilfe
 Art. 4
 
 Grundsatz
 
-1
+1 Der Bund kann Regionen, Gemeinden, öffentlich- und privatrechtlichen Körper-
 
-Der Bund kann Regionen, Gemeinden, öffentlich- und privatrechtlichen Körperschaften sowie Privaten Investitionshilfe in Form von Darlehen gewähren.
-
-2
-
-Die Investitionshilfedarlehen werden in Form von Pauschalbeträgen gewährt.
+schaften sowie Privaten Investitionshilfe in Form von Darlehen gewähren.
+2 Die Investitionshilfedarlehen werden in Form von Pauschalbeträgen gewährt.
 
 Art. 5
 
@@ -176,20 +171,17 @@ Art. 8
 
 Festlegung und Zusicherung der Investitionshilfedarlehen
 
-1
+1 Die Kantone legen die Investitionshilfedarlehen auf Antrag der regionalen Ent-
 
-Die Kantone legen die Investitionshilfedarlehen auf Antrag der regionalen Entwicklungsträger fest und sichern sie den Gesuchstellern zu. Dabei berücksichtigen
+wicklungsträger fest und sichern sie den Gesuchstellern zu. Dabei berücksichtigen
 sie die Leistungen aufgrund anderer Erlasse.
+2 Das Eidgenössische Volkswirtschaftsdepartement legt alle vier Jahre fest, inner-
 
-2
-
-Das Eidgenössische Volkswirtschaftsdepartement legt alle vier Jahre fest, innerhalb welcher Limiten die Kantone Investitionshilfedarlehen zusichern können. Es
+halb welcher Limiten die Kantone Investitionshilfedarlehen zusichern können. Es
 kann die Zusicherungslimite eines Kantons kürzen oder die Zusicherung aussetzen,
 wenn dieser den gesetzlichen Bestimmungen zuwiderhandelt.
+3 Der Bundesrat legt das Verfahren und die Kriterien fest, nach denen die kantonalen
 
-3
-
-Der Bundesrat legt das Verfahren und die Kriterien fest, nach denen die kantonalen
 Zusicherungslimiten ermittelt werden.
 Art. 9
 
@@ -201,43 +193,38 @@ Art. 10
 
 Rückzahlungsfrist
 
-1
+1 Die gewährten Investitionshilfedarlehen müssen spätestens nach 30 Jahren zurück-
 
-Die gewährten Investitionshilfedarlehen müssen spätestens nach 30 Jahren zurückbezahlt sein. Der Kanton kann den Beginn der Rückzahlung um höchstens fünf
+bezahlt sein. Der Kanton kann den Beginn der Rückzahlung um höchstens fünf
 Jahre hinausschieben.
-
-2
-
-Bei der Festlegung der Rückzahlungsfrist ist in der Regel der Lebensdauer der
+2 Bei der Festlegung der Rückzahlungsfrist ist in der Regel der Lebensdauer der
 unterstützten Anlagen oder den Abschreibungsbestimmungen des für öffentliche
 Körperschaften geltenden Rechnungsmodells Rechnung zu tragen.
+
 Art. 11
 
 Verhältnis zu anderen Gesetzen
 
-Leistungen aufgrund anderer Gesetze dürfen wegen der Investitionshilfe weder gekürzt noch verweigert werden.
+Leistungen aufgrund anderer Gesetze dürfen wegen der Investitionshilfe weder
+gekürzt noch verweigert werden.
 Art. 12
 
 Sicherheiten und Haftung der Kantone
 
-1
+1 Die Kantone sorgen dafür, dass die Investitionshilfedarlehen ausreichend durch
 
-Die Kantone sorgen dafür, dass die Investitionshilfedarlehen ausreichend durch
 Sicherheiten abgedeckt sind.
+2 Verluste aus Investitionshilfedarlehen sind zur Hälfte vom Kanton zu tragen, der
 
-2
-
-Verluste aus Investitionshilfedarlehen sind zur Hälfte vom Kanton zu tragen, der
 dem Darlehensnehmer oder der Darlehensnehmerin das Investitionshilfedarlehen
 zugesprochen hat.
+3 In ausgesprochenen Härtefällen kann der Bundesrat die Haftung eines Kantons
 
-3
-In ausgesprochenen Härtefällen kann der Bundesrat die Haftung eines Kantons
 reduzieren oder darauf verzichten, diese geltend zu machen.
-
 3
 
 901.1
+
 Art. 13
 
 Wirtschaftliche Entwicklung
@@ -250,20 +237,15 @@ Art. 14
 
 Investitionshilfefonds
 
-1
+1 Der Bund äufnet zur Finanzierung der Investitionshilfedarlehen einen Investitions-
 
-Der Bund äufnet zur Finanzierung der Investitionshilfedarlehen einen Investitionshilfefonds.
+hilfefonds.
+2 Der Investitionshilfefonds wird nach dem Bundesbeschluss vom 3. Oktober 19914
 
-2
-
-Der Investitionshilfefonds wird nach dem Bundesbeschluss vom 3. Oktober 19914
 zu weiteren Einlagen in den Fonds für Investitionshilfe an die Berggebiete gespeist.
 Nach dessen Ablauf können entsprechend den Bedürfnissen und in Berücksichtigung der Finanzlage des Bundes weitere Einlagen in den Fonds für Investitionshilfe
 auf dem ordentlichen Budgetweg erfolgen.
-3
-
-Rückzahlungen von Investitionshilfedarlehen, Zinseinnahmen und Haftungsleistungen der Kantone nach Artikel 12 Absatz 2 sowie Garantieleistungen Dritter
-werden dem Fonds gutgeschrieben.
+3 Rückzahlungen von Investitionshilfedarlehen, Zinseinnahmen und Haftungsleistungen der Kantone nach Artikel 12 Absatz 2 sowie Garantieleistungen Dritter werden dem Fonds gutgeschrieben.
 
 3. Abschnitt:
 Organisation und Tätigkeiten der Regionen und deren Finanzierung
@@ -277,20 +259,17 @@ Art. 16
 
 Entwicklungskonzept
 
-1
+1 Die regionalen Entwicklungsträger erarbeiten ein Entwicklungskonzept und för-
 
-Die regionalen Entwicklungsträger erarbeiten ein Entwicklungskonzept und fördern dessen Realisierung.
-2
+dern dessen Realisierung.
+2 Das Eidgenössische Volkswirtschaftsdepartement erlässt Richtlinien für die Aus-
 
-Das Eidgenössische Volkswirtschaftsdepartement erlässt Richtlinien für die Ausarbeitung des Entwicklungskonzepts.
+arbeitung des Entwicklungskonzepts.
+3 Das Entwicklungskonzept und die Richtplanung sind aufeinander abzustimmen.
+Entwicklungskonzept und Richtplanung können als Teile einer Gesamtplanung
+gemeinsam erarbeitet werden. Die Kantone regeln die Einzelheiten.
+4 Die regionalen Entwicklungsträger ergreifen Massnahmen, die es erlauben, die
 
-3
-
-Das Entwicklungskonzept und die Richtplanung sind aufeinander abzustimmen.
-Entwicklungskonzept und Richtplanung können als Teile einer Gesamtplanung gemeinsam erarbeitet werden. Die Kantone regeln die Einzelheiten.
-
-4
-Die regionalen Entwicklungsträger ergreifen Massnahmen, die es erlauben, die
 Realisierung des Entwicklungskonzepts zu überwachen.
 
 3
@@ -300,8 +279,8 @@ Realisierung des Entwicklungskonzepts zu überwachen.
 4
 
 Heute:«Staatssekretariat für Wirtschaft (seco)» (Art. 5 der Organisationsverordnung für
-das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 - SR 172.216.1; AS
-2000 187 Art. 9).
+das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1;
+AS 2000 187 Art. 9).
 BBl 1991 IV 209
 
 Investitionshilfe für Berggebiete - BG
@@ -312,14 +291,12 @@ Art. 17
 
 Mehrjahresprogramm
 
-1
+1 Die regionalen Entwicklungsträger erstellen gestützt auf das regionale Entwick-
 
-Die regionalen Entwicklungsträger erstellen gestützt auf das regionale Entwicklungskonzept ein Mehrjahresprogramm für die Realisierung und aktualisieren es
+lungskonzept ein Mehrjahresprogramm für die Realisierung und aktualisieren es
 jährlich.
+2 Dieses enthält:
 
-2
-
-Dieses enthält:
 a.
 
 die Bereiche und Teilregionen, die prioritär gefördert werden sollen;
@@ -333,21 +310,16 @@ c.
 die Gemeinden und Teilregionen, für die der Nachweis erbracht wird, dass
 die Erhaltung, die Erneuerung und der Ausbau der infrastrukturellen Grundversorgung ihre finanziellen Möglichkeiten übersteigt.
 
-3
+3 Bei der Erstellung des Nachweises nach Absatz 2 Buchstabe c ist den Leistungen
 
-Bei der Erstellung des Nachweises nach Absatz 2 Buchstabe c ist den Leistungen
 des Finanzausgleichs des Bundes, der Kantone und der Regionen Rechnung zu tragen.
 Art. 18
 
 Finanzhilfen
 
-1
+1 Der Bund kann Beiträge bis höchstens 50 Prozent gewähren an die Finanzierung
 
-Der Bund kann Beiträge bis höchstens 50 Prozent gewähren an die Finanzierung
 von:
-
-2
-
 a.
 
 Leistungen, die der regionale Entwicklungsträger und seine Geschäftsstelle
@@ -361,7 +333,8 @@ im Zusammenhang mit der Erarbeitung oder Überarbeitung des Entwicklungskonzepts
 
 c.
 
-Aufwendungen, die dem regionalen Entwicklungsträger und seiner Geschäftsstelle im Zusammenhang mit der Realisierung des Entwicklungskonzepts und des Mehrjahresprogrammes nach Artikel 17 entstehen;
+Aufwendungen, die dem regionalen Entwicklungsträger und seiner
+Geschäftsstelle im Zusammenhang mit der Realisierung des Entwicklungskonzepts und des Mehrjahresprogrammes nach Artikel 17 entstehen;
 
 d.
 
@@ -371,20 +344,17 @@ e.
 
 besonderen Formen der interregionalen Zusammenarbeit.
 
-Die Beiträge werden in Form von Pauschalbeträgen gewährt.
+2 Die Beiträge werden in Form von Pauschalbeträgen gewährt.
 
 Art. 19
 
 Festlegung und Auszahlung
 
-1
+1 Die Beiträge nach Artikel 18 Absatz 1 Buchstaben a–c werden von den Kantonen
 
-Die Beiträge nach Artikel 18 Absatz 1 Buchstaben a–c werden von den Kantonen
 festgesetzt und ausbezahlt.
+2 Die Beiträge nach Artikel 18 Absatz 1 Buchstaben d und e werden vom Bundesamt
 
-2
-
-Die Beiträge nach Artikel 18 Absatz 1 Buchstaben d und e werden vom Bundesamt
 festgesetzt und ausbezahlt.
 Art. 20
 
@@ -395,64 +365,49 @@ Die Beiträge des Bundes werden nur gewährt, soweit die Kantone sich an der Fin
 5
 
 901.1
+
 Art. 21
 
 Wirtschaftliche Entwicklung
 
 Finanzierung
 
-1
+1 Die Beiträge nach Artikel 18 Absatz 1 werden über den ordentlichen Budgetweg
 
-Die Beiträge nach Artikel 18 Absatz 1 werden über den ordentlichen Budgetweg
 finanziert.
+2 Das Bundesamt legt jährlich gestützt auf den bewilligten Budgetkredit fest, inner-
 
-2
+halb welcher Limiten die Kantone Beiträge nach Artikel 18 Absatz 1 Buchstaben a–
+c zusichern und auszahlen können.
+3 Der Bundesrat legt das Verfahren und die Kriterien fest, nach denen diese kantonalen Kreditlimiten zu ermitteln sind.
+4 Alle vier Jahre haben die Kantone über die Verwendung dieser Kredite Rechen-
 
-Das Bundesamt legt jährlich gestützt auf den bewilligten Budgetkredit fest, innerhalb welcher Limiten die Kantone Beiträge nach Artikel 18 Absatz 1 Buchstaben
-a–c zusichern und auszahlen können.
-
-3
-
-Der Bundesrat legt das Verfahren und die Kriterien fest, nach denen diese kantonalen Kreditlimiten zu ermitteln sind.
-
-4
-
-Alle vier Jahre haben die Kantone über die Verwendung dieser Kredite Rechenschaft abzulegen.
+schaft abzulegen.
 
 4. Abschnitt: Vollzug
 Art. 22
 
 Kantone
 
-1
+1 Der Vollzug dieses Gesetzes ist Sache der Kantone, soweit er nicht ausdrücklich
 
-Der Vollzug dieses Gesetzes ist Sache der Kantone, soweit er nicht ausdrücklich
 dem Bund vorbehalten ist.
+2 Im Rahmen
 
-2
-
-Im Rahmen einer Evaluation erstatten die Kantone dem Bund alle vier Jahre
+einer Evaluation erstatten die Kantone dem Bund alle vier Jahre
 Bericht über den Vollzug.
 Art. 23
 
 Bundesaufsicht
 
-1
+1 Der Bund überwacht den Vollzug dieses Gesetzes.
+2 Er koordiniert die regionalpolitischen Massnahmen.
+3 Er sorgt für die Abstimmung der Ziele der verschiedenen Sektoralpolitiken mit
 
-Der Bund überwacht den Vollzug dieses Gesetzes.
+jenen der Regionalpolitik.
+4 Er sorgt für die Evaluation der Massnahmen nach diesem Gesetz und informiert
 
-2
-
-Er koordiniert die regionalpolitischen Massnahmen.
-
-3
-
-Er sorgt für die Abstimmung der Ziele der verschiedenen Sektoralpolitiken mit jenen der Regionalpolitik.
-
-4
-
-Er sorgt für die Evaluation der Massnahmen nach diesem Gesetz und informiert die
-eidgenössischen Räte darüber.
+die eidgenössischen Räte darüber.
 
 5. Abschnitt: Rechtsschutz
 Art. 24
@@ -475,20 +430,16 @@ Art. 26
 
 Referendum und Inkrafttreten
 
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Der Bundesrat bestimmt das Inkrafttreten.
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens: 1. Januar 19986
 
 5
 6
 
-[AS 1975 392, 1980 1798, 1985 387, 1992 288 Anhang Ziff. 43; SR 616.1 Anhang Ziff. 24]
+[AS 1975 392, 1980 1798, 1985 387, 1992 288 Anhang Ziff. 43;
+SR 616.1 Anhang Ziff. 24]
 BRB vom 26. Nov. 1997; AS 1997 3001
 
 7
@@ -511,7 +462,8 @@ Jura-Bienne
 Gemeinden: Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE),
 Corgémont, Cortébert, Court, Crémines, Diesse, Eschert, Evilard/Leubringen, Grandval, La
 Heutte, La Neuveville, Lamboing, Loveresse, Malleray, Monible, Moutier, Nods, Orvin, Perrefitte, Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE),
-Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz, Tavannes, Vauffelin.
+Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
+Tavannes, Vauffelin.
 Oberland-Ost
 Gemeinden: Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Gadmen, Grindelwald,
 Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz, Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lüetschental, Matten bei Interlaken,
@@ -530,19 +482,21 @@ Gemeinden: Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 Kiesental
 Gemeinden: Aeschlen, Arni (BE), Biglen, Bleiken bei Oberdiessbach, Bowil, Brenzikofen,
 Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen, Oberthal, Schlosswil, Walkringen, Zäziwil.
-Schwarzwasser
-Gemeinden: Albligen, Englisberg, Guggisberg, Niedermuhlern, Oberbalm, Riggisberg, Rüeggisberg, Rüschegg, Rüti bei Riggisberg, Wahlern, Zimmerwald.
+
 7
 
 8
 
-Bereinigt gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 179) und Ziff. I der V vom
-9. Januar 2002, in Kraft seit 1. März 2002 (AS 2002 290).
+Bereinigt gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 179), der V vom
+9. Januar 2002 (AS 2002 290) und der V vom 29. Mai 2002, in Kraft seit 1. Sept. 2002
+(AS 2002 2504).
 
 Investitionshilfe für Berggebiete - BG
 
 901.1
 
+Schwarzwasser
+Gemeinden: Albligen, Englisberg, Guggisberg, Niedermuhlern, Oberbalm, Riggisberg, Rüeggisberg, Rüschegg, Rüti bei Riggisberg, Wahlern, Zimmerwald.
 Trachselwald
 Gemeinden: Affoltern im Emmental, Auswil, Dürrenroth, Eriswil, Gondiswil, Hasle bei Burgdorf, Heimiswil, Huttwil, Lützelflüh, Oeschenbach, Rohrbachgraben, Rüegsau, Sumiswald,
 Trachselwald, Walterswil (BE), Wynigen, Wyssachen.
@@ -568,14 +522,12 @@ Sool.
 Sense
 Gemeinden: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Gruyère
-Gemeinden: Albeuve, Avry-devant-Pont, Botterens, Broc, Bulle, Cerniat (FR), Charmey,
-Châtel-sur-Montsalvens, Corbières, Crésuz, Echarlens, Enney, Estavannens, Grandvillard,
-Gruyères, Gumefens, Hauteville, Jaun, La Roche, La Tour-de-Trême, Le Bry, Le Pâquier (FR),
-Lessoc, Marsens, Maules, Montbovon, Morlon, Neirivue, Pont-la-Ville, Riaz, Romanens,
-Rueyres-Treyfayes, Sâles (Gruyère), Sorens, Vaulruz, Villarbeney, Villars-sous-Mont, Villarvolard, Vuadens, Vuippens.
+Gemeinden: Avry-devant-Pont, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Enney, Estavannens, Grandvillard, Gruyères,
+Gumefens, Haut-Intyamon, Hauteville, Jaun, La Roche, La Tour-de-Trême, Le Bry, Le Pâquier
+(FR), Marsens, Morlon, Pont-la-Ville, Riaz, Sâles, Sorens, Vaulruz, Villarbeney, Villars-sousMont, Villarvolard, Vuadens.
 Glâne-Veveyse
-Gemeinden: Attalens, Auboranges, Berlens, Besencens, Billens, Bionnens, Bossonnens, Bouloz, Chapelle (Glâne), Châtel-St-Denis, Chavannes-les-Forts, Ecublens (FR), Esmonts, Estévenens, Fiaugères, Gillarens, Granges (Veveyse), Grangettes, Grattavache, Hennens, La Joux
-(FR), La Magne, La Neirigue, Le Châtelard, Le Crêt, Les Ecasseys, Lieffrens, Lussy (FR),
+Gemeinden: Attalens, Auboranges, Berlens, Besencens, Billens-Hennens, Bossonnens, Bouloz,
+Chapelle (Glâne), Châtel-St-Denis, Chavannes-les-Forts, Ecublens (FR), Esmonts, Estévenens,
 
 9
 
@@ -583,7 +535,10 @@ Gemeinden: Attalens, Auboranges, Berlens, Besencens, Billens, Bionnens, Bossonne
 
 Wirtschaftliche Entwicklung
 
-Massonnens, Mézières (FR), Montet (Glâne), Mossel, Pont (Veveyse), Porsel, Prez-versSiviriez, Progens, Promasens, Remaufens, Romont, Rue, Semsales, Siviriez, Sommentier, StMartin (FR), Ursy, Vauderens, Villaraboud, Villariaz, Villorsonnens, Vuarmarens, Vuisternens-devant-Romont.
+Fiaugères, Granges (Veveyse), Grangettes, Grattavache, La Joux (FR), La Magne, La Neirigue,
+Le Châtelard, Le Crêt, Les Ecasseys, Lieffrens, Lussy (FR), Massonnens, Mézières (FR),
+Montet (Glâne), Pont (Veveyse), Porsel, Prez-vers-Siviriez, Progens, Remaufens, Romont,
+Rue, Semsales, Siviriez, Sommentier, St-Martin (FR), Ursy, Villaraboud, Villariaz, Villorsonnens, Vuarmarens, Vuisternens-devant-Romont.
 Haute-Sarine
 Gemeinden: Arconciel, Bonnefontaine, Ependes (FR), Essert (FR), Estavayer-le-Gibloux, Farvagny, Ferpicloz, Montévraz, Oberried (FR), Praroman, Rossens (FR), Rueyres-St-Laurent,
 Senèdes, Treyvaux, Villarlod, Villarsel-le-Gibloux, Vuisternens-en-Ogoz, Zénauva.
@@ -602,12 +557,14 @@ Krinau, Krummenau, Lichtensteig, Mogelsberg, Mosnang, Nesslau, Oberhelfenschwil,
 Sarganserland-Walensee
 Gemeinden: Amden, Bad Ragaz, Filzbach, Flums, Mels, Mollis, Mühlehorn, Obstalden, Pfäfers, Quarten, Sargans, Vilters-Wangs, Walenstadt, Weesen.
 Surselva
-Gemeinden: Andiast, Breil/Brigels, Camuns, Castrisch, Cumbel, Degen, Disentis/Mustér, Duvin, Falera, Flims, Flond, Ilanz, Laax, Ladir, Lumbrein, Luven, Medel (Lucmagn), Morissen,
-Obersaxen, Pigniu, Pitasch, Riein, Rueun, Ruschein, Safien, Sagogn, Schlans, Schluein,
-Schnaus, Sevgein, Siat, St. Martin, Sumvitg, Surcasti, Surcuolm, Tenna, Tersnaus, Trin, Trun,
-Tujetsch, Uors-Peiden, Valendas, Vals, Vella, Versam, Vignogn, Vrin, Waltensburg/Vuorz.
+Gemeinden: Andiast, Breil/Brigels, Castrisch, Cumbel, Degen, Disentis/Mustér, Duvin, Falera,
+Flims, Flond, Ilanz, Laax, Ladir, Lumbrein, Luven, Medel (Lucmagn), Morissen, Obersaxen,
+Pigniu, Pitasch, Riein, Rueun, Ruschein, Safien, Sagogn, Schlans, Schluein, Schnaus,
+Sevgein, Siat, St. Martin, Sumvitg, Suraua, Surcuolm, Tenna, Trin, Trun, Tujetsch, Valendas,
+Vals, Vella, Versam, Vignogn, Vrin, Waltensburg/Vuorz.
 Moesano
-Gemeinden: Arvigo, Braggio, Buseno, Cama, Castaneda, Cauco, Grono, Leggia, Lostallo, Mesocco, Rossa, Roveredo (GR), Selma, Soazza, Sta. Maria in Calanca, S. Vittore, Verdabbio.
+Gemeinden: Arvigo, Braggio, Buseno, Cama, Castaneda, Cauco, Grono, Leggia, Lostallo,
+Mesocco, Rossa, Roveredo (GR), Selma, Soazza, Sta. Maria in Calanca, S. Vittore, Verdabbio.
 Heinzenberg-Domleschg/Hinterrhein
 Gemeinden: Almens, Andeer, Ausserferrera, Avers, Casti-Wergenstein, Cazis, Clugin, Donath,
 Feldis/Veulden, Flerden, Fürstenau, Hinterrhein, Innerferrera, Lohn (GR), Masein, Mathon,
@@ -627,7 +584,8 @@ Schanfigg
 Gemeinden: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, Praden, St. Peter, Tschiertschen.
 Mittelbünden
 Gemeinden: Alvaneu, Alvaschein, Bergün/Bravuogn, Bivio, Brienz/Brinzauls, Churwalden,
-Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz, Rona, Salouf, Savognin, Schmitten (GR), Stierva, Sur, Surava, Tiefencastel, Tinizong,
+Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz,
+Salouf, Savognin, Schmitten (GR), Stierva, Sur, Surava, Tiefencastel, Tinizong-Rona,
 Vaz/Obervaz, Wiesen (GR).
 Bregaglia
 Gemeinden: Bondo, Castasegna, Soglio, Stampa, Vicosoprano.
@@ -635,28 +593,33 @@ Poschiavo
 Gemeinden: Brusio, Poschiavo.
 Unterengadin-Münstertal
 Gemeinden: Ardez, Ftan, Fuldera, Guarda, Lavin, Lü, Müstair, Ramosch, Samnaun, Scuol,
-Sent, Sta. Maria Val Münstair, Susch, Tarasp, Tschierv, Tschlin, Valchava, Zernez.
+Sent, Santa Maria Val Müstair, Susch, Tarasp, Tschierv, Tschlin, Valchava, Zernez.
 Locarnese e Vallemaggia
-Gemeinden: Ascona, Auressio, Aurigeno, Avegno, Berzona, Bignasco, Borgnone, Bosco/ Gurin, Brione sopra Minusio, Brione (Verzasca), Brissago, Broglio, Brontallo, Campo (Vallemaggia), Cavergno, Caviano, Cavigliano, Cerentino, Cevio, Coglio, Corippo, Cugnasco, Frasco, Fusio, Gerra (Gambarogno), Gerra (Verzasca), Giumaglio, Gordevio, Gordola, Gresso, Indemini, Intragna, Lavertezzo, Linescio, Locarno, Loco, Lodano, Losone, Magadino, Maggia,
-Menzonio, Mergoscia, Minusio, Moghegno, Mosogno, Muralto, Onsernone, Orselina, Palagnedra, Peccia, Piazzogna, Prato-Sornico, Ronco sopra Ascona, S. Abbondio, S. Nazzaro,
-Someo, Sonogno, Tegna, Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
+Gemeinden: Ascona, Aurigeno, Avegno, Bignasco, Borgnone, Bosco/ Gurin, Brione sopra
+Minusio, Brione (Verzasca), Brissago, Broglio, Brontallo, Campo (Vallemaggia), Cavergno,
+Caviano, Cavigliano, Cerentino, Cevio, Coglio, Corippo, Cugnasco, Frasco, Fusio, Gerra
+(Gambarogno), Gerra (Verzasca), Giumaglio, Gordevio, Gordola, Gresso, Indemini, Intragna,
+Isorno, Lavertezzo, Linescio, Locarno, Lodano, Losone, Magadino, Maggia, Menzonio, Mergoscia, Minusio, Moghegno, Mosogno, Muralto, Onsernone, Orselina, Palagnedra, Peccia,
+Piazzogna, Prato-Sornico, Ronco sopra Ascona, S. Abbondio, S. Nazzaro, Someo, Sonogno,
+Tegna, Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
 Tre Valli
 Gemeinden: Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Castro, Cavagnago, Chiggiogna, Chironico, Claro, Corzoneso, Cresciano, Dalpe, Dongio, Faido, Ghirone, Giornico, Gnosca, Iragna, Largario, Leontica, Lodrino,
 Lottigna, Ludiano, Mairengo, Malvaglia, Marolta, Moleno, Olivone, Osco, Osogna, Personico,
 Pollegio, Ponto Valentino, Prato (Leventina), Preonzo, Prugiasco, Quinto, Rossura, Semione,
 Sobrio, Torre.
 Malcantone
-Gemeinden: Agno, Aranno, Arosio, Astano, Bedigliora, Bioggio, Bosco Luganese, Breno, Cademario, Caslano, Cimo, Croglio, Curio, Fescoggia, Iseo, Magliaso, Miglieglia, Monteggio,
+Gemeinden: Agno, Aranno, Arosio, Astano, Bedigliora, Bioggio, Bosco Luganese, Breno,
+Cademario, Caslano, Cimo, Croglio, Curio, Fescoggia, Iseo, Magliaso, Miglieglia, Monteggio,
 Mugena, Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate, Vezio.
 Valli di Lugano
-Gemeinden: Bedano, Bidogno, Bironico, Bogno, Cagiallo, Camignolo, Certara, Cimadera,
-Corticiasca, Gravesano, Isone, Lopagno, Lugaggia, Medeglia, Mezzovico-Vira, Origlio, Ponte
-Capriasca, Rivera, Roveredo (TI), Sala Capriasca, Sigirino, Sonvico, Tesserete, TorricellaTaverne, Vaglio, Valcolla, Villa Luganese.
+Gemeinden: Bedano, Bidogno, Bironico, Bogno, Camignolo, Capriasca, Certara, Cimadera,
+Corticiasca, Gravesano, Isone, Lugaggia, Medeglia, Mezzovico-Vira, Origlio, Ponte Capriasca,
+Rivera, Sigirino, Sonvico, Torricella-Taverne, Valcolla, Villa Luganese.
 Pays-d’Enhaut
 Gemeinden: Château-d’Oex, Rossinière, Rougemont.
 Nord Vaudois
 Gemeinden: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bretonnières,
-Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcel-
+Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
 
 11
 
@@ -664,7 +627,6 @@ Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Co
 
 Wirtschaftliche Entwicklung
 
-les-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
 Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
 Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
 Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
@@ -672,9 +634,9 @@ Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, 
 Vallée de Joux
 Gemeinden: L’Abbaye, Le Chenit, Le Lieu.
 Goms
-Gemeinden: Ausserbinn, Bellwald, Biel (VS), Binn, Blitzingen, Ernen, Fiesch, Fieschertal,
-Geschinen, Gluringen, Grengiols, Lax, Martisberg, Mühlebach, Münster (VS), Niederwald,
-Obergesteln, Oberwald, Reckingen (VS), Ritzingen, Selkingen, Steinhaus, Ulrichen.
+Gemeinden: Ausserbinn, Bellwald, Binn, Blitzingen, Ernen, Fiesch, Fieschertal, Geschinen,
+Gluringen, Grafschaft, Grengiols, Lax, Martisberg, Mühlebach, Münster (VS), Niederwald,
+Obergesteln, Oberwald, Reckingen (VS), Steinhaus, Ulrichen.
 Brig/östlich Raron
 Gemeinden: Betten, Birgisch, Bister, Bitsch, Brig-Glis, Filet, Goppisberg, Greich, Mörel,
 Mund, Naters, Ried-Brig, Ried-Mörel, Simplon, Termen, Zwischbergen.
@@ -684,7 +646,7 @@ Ferden, Grächen, Hohtenn, Kippel, Lalden, Niedergesteln, Randa, Raron, Saas Alm
 Balen, Saas Fee, Saas Grund, Stalden (VS), Staldenried, Steg, St. Niklaus, Täsch, Törbel,
 Unterbäch, Visp, Visperterminen, Wiler (Lötschen), Zeneggen, Zermatt.
 Leuk
-Gemeinden: Agarn, Albinen, Bratsch, Ergisch, Erschmatt, Feschel, Gampel, Guttet, Inden,
+Gemeinden: Agarn, Albinen, Bratsch, Ergisch, Erschmatt, Gampel, Guttet-Feschel, Inden,
 Leuk, Leukerbad, Oberems, Salgesch, Turtmann, Unterems, Varen.
 Sierre
 Gemeinden: Ayer, Chalais, Chandolin, Chermignon, Chippis, Grimentz, Grône, Icogne, Lens,
@@ -695,7 +657,8 @@ Agettes, Mase, Nax, Nendaz, Salins, Savièse, Sion, St-Léonard, St-Martin (VS),
 Vétroz, Vex, Veysonnaz.
 Martigny
 Gemeinden: Bagnes, Bourg-St-Pierre, Bovernier, Charrat, Collonges, Dorénaz, Finhaut, Fully,
-Isérables, Leytron, Liddes, Martigny, Martigny-Combe, Orsières, Riddes, Saillon, Salvan, Saxon, Sembrancher, Trient, Vernayaz, Vollèges.
+Isérables, Leytron, Liddes, Martigny, Martigny-Combe, Orsières, Riddes, Saillon, Salvan,
+Saxon, Sembrancher, Trient, Vernayaz, Vollèges.
 Chablais (valaisan et vaudois)
 Gemeinden: Aigle, Bex, Champéry, Chessel, Collombey-Muraz, Corbeyrier, Evionnaz, Gryon,
 Lavey-Morcles, Leysin, Massongex, Mex (VS), Monthey, Noville, Ollon, Ormont-Dessous,
@@ -725,7 +688,8 @@ Courchapoix, Courchavon, Courfaivre, Courgenay, Courrendlin, Courroux, Courtedou
 Courtemaîche, Courtételle, Damphreux, Damvant, Delémont, Develier, Ederswiler, Epauvillers, Epiquerez, Fahy, Fontenais, Fregiécourt, Glovelier, Goumois, Grandfontaine, La
 Chaux-des-Breuleux, Lajoux (JU), Le Bémont (JU), Le Noirmont, Le Peuchapatte, Les Bois,
 Les Breuleux, Les Enfers, Les Genevez (JU), Les Pommerats, Lugnez, Mervelier, Mettembert,
-Miécourt, Montenol, Montfaucon, Montfavergier, Montignez, Montmelon, Montsevelier, Movelier, Muriaux, Ocourt, Pleigne, Pleujouse, Porrentruy, Rebeuvelier, Réclère, Roche-d’Or,
+Miécourt, Montenol, Montfaucon, Montfavergier, Montignez, Montmelon, Montsevelier,
+Movelier, Muriaux, Ocourt, Pleigne, Pleujouse, Porrentruy, Rebeuvelier, Réclère, Roche-d’Or,
 Rocourt, Rossemaison, Saignelégier, Saulcy, Seleute, Soubey, Soulce, Soyhières, St-Brais,
 St-Ursanne, Undervelier, Vellerat, Vendlincourt, Vermes, Vicques.
 
