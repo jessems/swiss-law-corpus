@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/129"
 title: "Ordonnance du 23 février 2000 sur les jeux de hasard et les maisons de jeu (Ordonnance sur les maisons de jeu, OLMJ)"
 short: "OLMJ"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/129/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-129-20000401-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/129/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-129-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les jeux de hasard et les maisons de jeu
 935.521
 
 (Ordonnance sur les maisons de jeu, OLMJ)
-du 23 février 2000 (Etat le 28 mars 2000)
+du 23 février 2000 (Etat le 10 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 58 et 59 de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)1;
@@ -41,7 +41,7 @@ Attestation des moyens propres
 
 1 Lorsque le requérant forme une entité économique avec une ou plusieurs entrepri-
 
-ses ou qu’il y a lieu d'admettre, sur la base d’autres circonstances, qu’il est, en droit
+ses ou qu’il y a lieu d’admettre, sur la base d’autres circonstances, qu’il est, en droit
 ou en fait, tenu de soutenir financièrement ladite ou lesdites entreprises, il doit fournir un document faisant état du montant consolidé des moyens propres.
 2 Le document faisant état du montant consolidé visé à l’al. 1 est également exigé
 lorsque le requérant détient une participation directe ou indirecte supérieure à la
@@ -64,7 +64,7 @@ RS 946.51
 
 Art. 3
 
-Industrie
+Services
 
 Principaux partenaires commerciaux
 (art. 12, al. 1, LMJ)
@@ -182,12 +182,10 @@ Avis du canton et de la commune d’implantation
 (art. 13, al. 1, let. a, LMJ)
 
 1 La commission soumet la demande de concession d’implantation au canton d’implantation. Elle peut fixer un délai pour le traitement de la demande.
-2 Le canton d’implantation coordonne la procédure avec la commune d'implantation.
-
-La procédure d’approbation de la concession d’implantation est régie par le droit
-cantonal.
-3 La concession d’implantation n’est délivrée qu'avec l’accord préalable du canton et
-de la commune d’implantation.
+2 Le canton d’implantation coordonne la procédure avec la commune
+d’implantation. La procédure d’approbation de la concession d’implantation est régie par le droit cantonal.
+3 La concession d’implantation n’est délivrée qu’avec l’accord préalable du canton
+et de la commune d’implantation.
 
 Art. 8
 
@@ -224,7 +222,7 @@ RS 220
 Section 3
 Art. 9
 
-Industrie
+Services
 
 Concession d’exploitation
 Principe
@@ -242,7 +240,7 @@ et le titulaire de la concession d’exploitation
 les titulaires de la concession d’implantation et de la concession
 d’exploitation sont distincts, ils doivent conclure un contrat écrit qui règle de façon
 exhaustive les droits et les devoirs essentiels des deux parties. Ce contrat est soumis
-à l'approbation de la commission.
+à l’approbation de la commission.
 
 2 Le contrat est approuvé lorsque les conditions d’octroi de la concession sont remplies et que le contrat permet à la commission de se faire une image précise de la
 collaboration, de la répartition des tâches et des responsabilités ainsi que des éventuelles compensations financières convenues entre les titulaires de la concession
@@ -369,7 +367,7 @@ expiré, la demande devient sans objet.
 
 935.521
 
-Industrie
+Services
 
 4 Dans la mesure où elle le juge nécessaire, la commission peut en tout temps exiger
 
@@ -424,12 +422,12 @@ projets d’utilité publique, si le requérant d’une concession B entend bén
 
 Art. 17
 
-Début de l'exploitation
+Début de l’exploitation
 
 1 Si, au moment où la commission soumet sa proposition au Conseil fédéral, le res-
 
 pect de certaines conditions d’octroi de la concession ne peut pas encore être attesté,
-pour des raisons objectives ou ne peut l’être que sur la base de plans ou de documents, la maison de jeu doit différer le début de l'exploitation jusqu’à ce qu’elle
+pour des raisons objectives ou ne peut l’être que sur la base de plans ou de documents, la maison de jeu doit différer le début de l’exploitation jusqu’à ce qu’elle
 remplisse toutes les conditions d’octroi de la concession et que la commission l’ait
 autorisée à commencer son exploitation.
 2 La maison de jeu fait parvenir les pièces manquantes à la commission aussi rapi-
@@ -437,7 +435,7 @@ autorisée à commencer son exploitation.
 dement que possible. Elle annonce à la commission la date à partir de laquelle elle
 aura rempli toutes les conditions d’octroi de la concession.
 3 La commission vérifie que les conditions d’octroi de la concession sont réunies et,
-si c'est le cas, elle délivre l’autorisation de commencer l'exploitation.
+si c’est le cas, elle délivre l’autorisation de commencer l’exploitation.
 
 6
 
@@ -457,7 +455,7 @@ transformer. Si les modifications concernent la concession d’implantation, la 
 2 Toute modification de faits relatifs aux conditions d’octroi de la concession doit
 
 être approuvée par la commission. Les modifications qui concernent la concession
-d’implantation requièrent également l’accord du canton et de la commune d'implantation.
+d’implantation requièrent également l’accord du canton et de la commune d’implantation.
 3 Si les modifications sont approuvées, la commission adapte éventuellement la con-
 
 cession en conséquence.
@@ -484,7 +482,7 @@ b.
 
 inobservation des obligations de diligence imposées par la LBA et par l’ordonnance de la Commission fédérale des maisons de jeu du 28 février 2000
 concernant les obligations de diligence des maisons de jeu en matière de
-lutte contre le blanchiment d'argent5;
+lutte contre le blanchiment d’argent5;
 
 c.
 
@@ -519,7 +517,7 @@ RS 955.021
 
 Art. 20
 
-Industrie
+Services
 
 Adaptation de la concession
 
@@ -645,7 +643,7 @@ f.
 
 le respect des obligations de diligence énoncées dans le chapitre 2 de la
 LBA7 ainsi que dans l’ordonnance du de la Commission fédérale des maisons de jeu du 28 février 2000 concernant les obligations de diligence des
-maisons de jeu en matière de lutte contre le blanchiment d'argent8;
+maisons de jeu en matière de lutte contre le blanchiment d’argent8;
 
 g.
 
@@ -660,7 +658,7 @@ RS 955.021
 
 Art. 27
 
-Industrie
+Services
 
 Contrôle d’identité et saisie de données à l’entrée de la maison
 de jeu
@@ -698,8 +696,7 @@ Droit d’accès et utilisation
 
 visées à l’art. 27.
 2 Les données visées à l’art. 27 ne peuvent être communiquées qu’à la commission
-et à d’autres autorités, lorsque celles-ci en ont besoin pour accomplir leurs tâches
-légales.
+et à d’autres autorités, lorsque celles-ci en ont besoin pour accomplir leurs tâches légales.
 
 Art. 29
 
@@ -717,14 +714,13 @@ une forme appropriée et conservés en lieu sûr pendant quatre semaines au moin
 4 Lorsque des infractions ou des irrégularités de jeu sont observées et filmées ou
 
 qu’un dérèglement important du système de vidéosurveillance est constaté, la commission doit en être informée immédiatement. Elle décide de la marche à suivre et
-de l’utilisation ultérieure des enregistrements. Aucun enregistrement ne doit être
-effacé ou détruit avant cette décision.
+de l’utilisation ultérieure des enregistrements. Aucun enregistrement ne doit être effacé ou détruit avant cette décision.
 5 Le département édicte des dispositions supplémentaires relatives aux exigences que
 
 doit respecter le système de vidéosurveillance et à son exploitation.
 Art. 30
 
-Obligation d'établir une documentation
+Obligation d’établir une documentation
 
 1 La maison de jeu est tenue d’établir des procès-verbaux permettant de reconstituer
 
@@ -842,7 +838,7 @@ l’heure de chaque opération.
 
 935.521
 
-Industrie
+Services
 
 3 Lorsqu’elle enregistre les gains, la maison de jeu consigne les données suivantes:
 
@@ -870,8 +866,7 @@ Droits d’accès et utilisation
 
 visées à l’art. 31.
 2 Les données visées à l’art. 31 ne peuvent être communiquées qu’à la commission
-et à d’autres autorités, lorsque celles-ci en ont besoin pour accomplir leurs tâches
-légales.
+et à d’autres autorités, lorsque celles-ci en ont besoin pour accomplir leurs tâches légales.
 
 Art. 33
 
@@ -988,7 +983,7 @@ un suivi sur le lieu de travail.
 
 Art. 38
 
-Industrie
+Services
 
 Interdictions de jouer et exclusions
 
@@ -997,8 +992,8 @@ Interdictions de jouer et exclusions
 à f, LMJ, la maison de jeu enregistre le nom, le prénom et l’adresse des personnes
 concernées ainsi que la fonction en raison de laquelle elles ont l’interdiction de
 jouer.
-2 S'il y a exclusion volontaire en vertu de l’art. 22, al. 4, LMJ, la maison de jeu enregistre le nom, le prénom et l’adresse de la personne exclue en mentionnant «exclusion volontaire» et en indiquant la durée de l'exclusion.
-3 S'il y a exclusion en vertu de l’art. 22, al. 1, LMJ, la maison de jeu enregistre:
+2 S’il y a exclusion volontaire en vertu de l’art. 22, al. 4, LMJ, la maison de jeu enregistre le nom, le prénom et l’adresse de la personne exclue en mentionnant «exclusion volontaire» et en indiquant la durée de l’exclusion.
+3 S’il y a exclusion en vertu de l’art. 22, al. 1, LMJ, la maison de jeu enregistre:
 
 a.
 
@@ -1118,7 +1113,7 @@ tème de jackpot.
 
 Art. 46
 
-Industrie
+Services
 
 Connexion
 (art. 8, al. 1, LMJ)
@@ -1229,7 +1224,7 @@ Compétence
 1 La maison de jeu édicte, sous réserve de l’art. 55, les règles applicables aux jeux de
 
 table et aux appareils à sous servant aux jeux de hasard qu’elle propose. Les règles
-de jeu doivent être soumises à l'approbation de la commission.
+de jeu doivent être soumises à l’approbation de la commission.
 2 La maison de jeu est tenue d’élaborer, dans un langage compréhensible et pour
 chaque jeu proposé, un condensé des règles applicables à ce dernier et de:
 
@@ -1253,7 +1248,7 @@ le distribuer sur demande.
 
 Art. 55
 
-Industrie
+Services
 
 Possibilités de mises et de gains
 
@@ -1275,7 +1270,7 @@ Art. 57
 
 (art. 3, al. 4, LMJ)
 
-1 Lorsqu'il y a doute sur la question de savoir si un jeu non automatique doit être
+1 Lorsqu’il y a doute sur la question de savoir si un jeu non automatique doit être
 
 qualifié de jeu d’adresse ou de jeu de hasard, la commission peut statuer sur demande ou de sa propre initiative.
 2 Pour se déterminer, la commission examine également si le jeu se prête au jeu de
@@ -1365,7 +1360,7 @@ La maison de jeu qui met en exploitation des jeux de table, des appareils à sou
 déclaration de conformité par laquelle elle confirme que ces jeux de table, ces appareils à sous servant aux jeux de hasard ou ces systèmes de jackpot satisfont aux exigences techniques relatives aux jeux (art. 62).
 Art. 64
 
-Obligation d'établir une documentation
+Obligation d’établir une documentation
 
 1 Avant de mettre en exploitation un jeu de table, un appareil à sous servant aux jeux
 
@@ -1375,7 +1370,7 @@ de hasard ou un système de jackpot, la maison de jeu est tenue de fournir à la
 
 935.521
 
-Industrie
+Services
 
 suisses ou en anglais, qui permettent à la commission de vérifier si les exigences
 techniques relatives aux jeux sont respectées.
@@ -1426,7 +1421,7 @@ Garantie du jackpot
 
 Toute maison de jeu qui exploite un système de jackpot est tenue de garantir, avant
 la mise en exploitation de ce dernier, que le montant du jackpot pourra être payé ou
-versé au gagnant le jour suivant au plus tard pour autant qu'il s'agisse d'un jour ouvrable pour les banques. La présente disposition est aussi applicable lorsque les
+versé au gagnant le jour suivant au plus tard pour autant qu’il s’agisse d’un jour ouvrable pour les banques. La présente disposition est aussi applicable lorsque les
 systèmes de jackpot de diverses maisons de jeu sont interconnectés. Le montant du
 gain doit être payé par la maison de jeu dans laquelle le jackpot a été décroché.
 
@@ -1496,7 +1491,7 @@ présentation des comptes annuels des établissements annexes d’une maison de 
 
 935.521
 
-Industrie
+Services
 
 Chapitre 8
 
@@ -1619,13 +1614,13 @@ l’approbation de la commission.
 2 Pour permettre la vérification du produit brut des jeux, les maisons de jeu sont te-
 
 nues d’établir quotidiennement le procès-verbal des données dont l’enregistrement
-est prescrit par les dispositions de l'OJH10. Elles conservent ces données pendant
+est prescrit par les dispositions de l’OJH10. Elles conservent ces données pendant
 cinq ans, dans la mesure où d’autres lois fédérales ne prévoient pas de délais plus
 longs.
 3 La mémoire de crédit des appareils à sous, dont la situation doit être relevée quotidiennement, doit indiquer la somme zéro. Les différences éventuelles doivent faire
 l’objet d’un procès-verbal.
 4 Le relevé des compteurs électroniques doit faire l’objet d’un procès-verbal au
-moins une fois par mois. Tout écart par rapport aux données prescrites par les dispositions de l'OJH doit être enregistré et annoncé à la commission. L’origine de l’écart
+moins une fois par mois. Tout écart par rapport aux données prescrites par les dispositions de l’OJH doit être enregistré et annoncé à la commission. L’origine de l’écart
 et les données correctes doivent être déterminées.
 5 Un décompte global doit être établi chaque mois et communiqué à la commission.
 
@@ -1639,7 +1634,7 @@ RS 935.521.21
 
 Art. 78
 
-Industrie
+Services
 
 Jetons gratuits
 
@@ -1649,13 +1644,13 @@ nière, elle offre la possibilité de participer gratuitement à des jeux de has
 permettant de dissocier ces mises du produit brut des jeux.
 2 La distribution de jetons gratuits ou la possibilité de participer gratuitement à des
 
-jeux de hasard ne doit pas être liée au prélèvement d’un droit d'entrée.
+jeux de hasard ne doit pas être liée au prélèvement d’un droit d’entrée.
 Art. 79
 
 Taux de l’impôt des maisons de jeu au bénéfice d’une concession A
 (art. 41, al. 2 et 3, LMJ)
 
-1 Pour les maisons de jeu au bénéfice d'une concession A, le taux de base de l’impôt
+1 Pour les maisons de jeu au bénéfice d’une concession A, le taux de base de l’impôt
 
 est de 40 %. Il est perçu sur le produit brut des jeux jusqu’à concurrence de 20 millions de francs.
 2 Le taux marginal progresse de 0,5 % par million de francs supplémentaire de pro-
@@ -1666,7 +1661,7 @@ Art. 80
 Taux de l’impôt des maisons de jeu au bénéfice d’une concession B
 (art. 41, al. 2 et 3, LMJ)
 
-1 Pour les maisons de jeu au bénéfice d'une concession B, le taux de base de l’impôt
+1 Pour les maisons de jeu au bénéfice d’une concession B, le taux de base de l’impôt
 
 est de 40 %. Il est perçu sur le produit brut des jeux jusqu’à concurrence de 10 millions de francs.
 2 Le taux marginal progresse de 1 % par million de francs supplémentaire de produit
@@ -1772,7 +1767,7 @@ le délai dans lequel ces documents doivent être remis.
 
 935.521
 
-Industrie
+Services
 
 5 Si, après sommation, un décompte trimestriel ou une déclaration fiscale n’est pas
 
@@ -1855,9 +1850,7 @@ remboursement n’ait été opéré dans les 30 jours.
 pôt, sur le trop-perçu d’acomptes et d’impôts.
 4 Les taux applicables à l’intérêt rémunératoire, à l’intérêt moratoire et à l’intérêt sur
 
-montants à rembourser correspondent aux pourcentages fixés par le Département
-fédéral des finances dans l’ordonnance du 10 décembre 1992 sur l’échéance et les
-intérêts en matière d’impôt fédéral direct12.
+montants à rembourser correspondent aux pourcentages fixés par le Département fédéral des finances dans l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en matière d’impôt fédéral direct12.
 Art. 89
 
 Taxation et perception de l’impôt cantonal
@@ -1876,17 +1869,20 @@ Art. 90
 lisés dans le compte financier de la Confédération, en tant que recettes affectées au
 fonds de compensation de l’AVS.
 2 La Confédération verse le montant global visé à l’al. 1 au fonds de compensation
-de l’AVS au début de l’année suivante.
+de l’AVS au début de la deuxième année qui suit.13
 
 12
+13
 
 RS 642.124
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3954).
 
 27
 
 935.521
 
-Industrie
+Services
 
 Chapitre 10 Commission et secrétariat
 Section 1
@@ -1909,7 +1905,7 @@ Tâches de la commission
 moindre importance.
 2 Elle a qualité d’autorité de surveillance instituée par une loi spéciale au sens de
 
-l’art. 16 LBA13.
+l’art. 16 LBA14.
 Art. 93
 
 Organisation de la commission
@@ -1942,7 +1938,7 @@ Tâches du secrétariat
 
 exécute ses décisions.
 
-13
+14
 
 28
 
@@ -1965,7 +1961,7 @@ Comptabilité
 tions applicables aux finances de la Confédération.
 2 Le secrétariat général du département peut inclure dans son budget un crédit global
 au sens de l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de la
-Confédération 14. Il peut imputer sur ce crédit les dépenses de personnel et de biens
+Confédération 15. Il peut imputer sur ce crédit les dépenses de personnel et de biens
 et services de la commission et de son secrétariat.
 
 Section 2
@@ -2000,7 +1996,7 @@ dans le cadre d’une procédure administrative liée à l’exécution de la l�
 
 c.
 
-qu'il ne sera communiqué que des informations nécessaires à l’exécution de
+qu’il ne sera communiqué que des informations nécessaires à l’exécution de
 la législation sur les jeux de hasard;
 
 d.
@@ -2009,7 +2005,7 @@ qu’aucun secret de fabrication ou d’affaires ne sera divulgué.
 
 3 Les dispositions sur l’entraide judiciaire en matière pénale demeurent réservées.
 
-14
+15
 
 RS 611.01
 
@@ -2017,7 +2013,7 @@ RS 611.01
 
 935.521
 
-Industrie
+Services
 
 Section 3
 
@@ -2122,7 +2118,7 @@ matière de lutte contre le blanchiment d’argent ainsi qu’au bureau de commu
 4 Elle peut communiquer des données aux autorités étrangères de surveillance des
 
 maisons de jeu en veillant à respecter l’art. 6 de la loi fédérale du 19 juin 1992 sur la
-protection des données (LPD)15.
+protection des données (LPD)16.
 Art. 102
 
 Durée de conservation
@@ -2152,7 +2148,7 @@ Art. 103
 les maisons de jeu au bénéfice d’une concession, ainsi que par des émoluments.
 2 Les frais de surveillance se composent:
 
-15
+16
 
 a.
 
@@ -2172,7 +2168,7 @@ RS 235.1
 
 c.
 
-Industrie
+Services
 
 d’un supplément à fixer par le département qui couvre les dépenses faites
 par d’autres services pour la commission. Le supplément peut consister en
@@ -2327,7 +2323,7 @@ des émoluments.
 
 935.521
 
-Industrie
+Services
 
 2 Elle informe d’office la personne assujettie à l’émolument de l’étendue probable
 des coûts lorsque la bonne foi l’exige, en particulier lorsque la requête porte sur une
@@ -2352,9 +2348,7 @@ cision.
 d’émoluments.
 6 Les taux applicables à l’intérêt rémunératoire, à l’intérêt moratoire et à l’intérêt sur
 
-montants à rembourser correspondent aux pourcentages fixés par le Département
-fédéral des finances dans l’ordonnance du 10 décembre 1992 sur l’échéance et les
-intérêts en matière d’impôt fédéral direct16.
+montants à rembourser correspondent aux pourcentages fixés par le Département fédéral des finances dans l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en matière d’impôt fédéral direct17.
 Art. 115
 
 Prescription
@@ -2375,7 +2369,7 @@ Pouvoirs
 
 La commission peut ordonner toutes les mesures nécessaires à la vérification du respect des dispositions légales. Elle peut en particulier:
 
-16
+17
 
 34
 
@@ -2437,7 +2431,7 @@ marchés publics.
 
 le mandat est de nature technique, la commission s’assure le concours
 d’organismes accrédités en Suisse conformément à l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation (OAccD)17, ou titulaires d’une qualification
+sur l’accréditation et la désignation (OAccD)18, ou titulaires d’une qualification
 équivalente.
 4 Elle prend les mesures propres à garantir une exécution uniforme des mandats. Elle
 peut notamment assurer la formation et le perfectionnement des experts.
@@ -2447,7 +2441,7 @@ Art. 118
 Collaboration avec les cantons
 
 La commission peut conclure des conventions avec les cantons afin de s’assurer le
-concours d’experts cantonaux, en particulier d’organes administratifs ou d'organes
+concours d’experts cantonaux, en particulier d’organes administratifs ou d’organes
 d’enquête cantonaux.
 Art. 119
 
@@ -2455,7 +2449,7 @@ Vérification
 
 La commission peut s’assurer le concours d’experts pour vérifier notamment:
 
-17
+18
 
 a.
 
@@ -2488,7 +2482,7 @@ RS 946.512
 
 935.521
 
-Industrie
+Services
 
 g.
 
@@ -2505,7 +2499,7 @@ que les obligations d’établir une documentation et d’informer sont respect�
 
 j.
 
-que les dispositions de la LBA18 sont respectées;
+que les dispositions de la LBA19 sont respectées;
 
 k.
 
@@ -2518,7 +2512,7 @@ que le produit brut des jeux est enregistré et comptabilisé.
 
 Art. 120
 
-Obligation d'informer des experts
+Obligation d’informer des experts
 
 Lorsqu’ils constatent des violations de prescriptions légales ou d’autres irrégularités,
 les experts mandatés sont tenus d’en informer immédiatement la commission.
@@ -2546,15 +2540,14 @@ Procédure applicable en général
 
 1 La commission traite dans une première étape les demandes de concession qui lui
 parviennent le 30 septembre 2000 au plus tard.
-2 Une fois achevée la première étape, la commission traite dans leur ordre d'arrivée
-
+2 Une fois achevée la première étape, la commission traite dans leur ordre d’arrivée
 les demandes de concession qui lui parviennent après le 30 septembre 2000.
 3 Si une demande est incomplète ou si la commission juge nécessaire de disposer
 
 d’autres documents ou informations, elle peut exiger que la demande soit rectifiée
 ou complétée et fixer un délai à cet effet.
 
-18
+19
 
 36
 
@@ -2591,18 +2584,18 @@ Modification du droit en vigueur
 
 Art. 125
 1. L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle
-près l’Office fédéral de la police (OOC)19 est modifiée comme suit:
+près l’Office fédéral de la police (OOC)20 est modifiée comme suit:
 Art. 8, al. 1, let. gbis
 ...
 Art. 8, al. 2, let. ebis
 ...
 2. L’ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de
-justice et police 20 est modifiée comme suit:
+justice et police 21 est modifiée comme suit:
 Art. 4, al. 2
 ...
 
-19
 20
+21
 
 RS 360.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -2613,7 +2606,7 @@ ordonnance.
 
 935.521
 
-Industrie
+Services
 
 Section 3
 
@@ -2634,9 +2627,9 @@ Exploitation correcte des jeux
 
 la boule dûment approuvée par le Conseil fédéral, doivent remplir pendant toute la
 durée de validité de la concession provisoire les conditions qui, à l’époque, avaient
-justifié l’approbation par le Conseil fédéral de l’autorisation cantonale d'exploitation
-du jeu de la boule. Elles doivent notamment garantir une exploitation correcte des
-jeux.
+justifié l’approbation par le Conseil fédéral de l’autorisation cantonale
+d’exploitation du jeu de la boule. Elles doivent notamment garantir une exploitation
+correcte des jeux.
 2 En cas de violation de la LMJ ou de ses prescriptions d’exécution, dans la mesure
 où celles-ci sont applicables, la concession provisoire de type B visée à l’art. 61
 LMJ peut être retirée, suspendue, restreinte ou assortie de conditions et de charges.
@@ -2649,14 +2642,14 @@ sociales
 1 Les maisons de jeu au bénéfice d’une concession provisoire de type B prennent les
 
 mesures propres à empêcher que des personnes non autorisées puissent accéder à
-l’exploitation des jeux ou jouer (art. 21 et 22, al. 1, LMJ). Elles respectent les obligations de diligence énoncées dans le chapitre 2 de la LBA21 ainsi que dans l’ordonnance de la Commission fédérale des maisons de jeu du 28 février 2000 concernant
-les obligations de diligence des maisons de jeu en matière de lutte contre le blanchiment d'argent22.
+l’exploitation des jeux ou jouer (art. 21 et 22, al. 1, LMJ). Elles respectent les obligations de diligence énoncées dans le chapitre 2 de la LBA22 ainsi que dans l’ordonnance de la Commission fédérale des maisons de jeu du 28 février 2000 concernant
+les obligations de diligence des maisons de jeu en matière de lutte contre le blanchiment d’argent23.
 2 Elle doivent indiquer, dans un délai de six mois à compter de l’entrée en vigueur
 
 de la LMJ, les mesures:
 
-21
 22
+23
 
 38
 
@@ -2694,7 +2687,7 @@ compter de l’entrée en vigueur de la LMJ, les mesures qu’elles entendent me
 œuvre pour satisfaire aux obligations découlant des art. 22 ss et 77.
 2 L’art. 29 est applicable aux maisons de jeu qui disposent déjà d’un système de vidéosurveillance. Les maisons de jeu qui ne disposent pas d’un tel système présentent
 à la commission, dans le délai d’un mois à compter de l’entrée en vigueur de la
-LMJ, les mesures qu’elles entendent mettre en œuvre pour surveiller l'exploitation
+LMJ, les mesures qu’elles entendent mettre en œuvre pour surveiller l’exploitation
 de jeux.
 
 Art. 130
@@ -2738,7 +2731,7 @@ LMJ.
 
 Art. 133
 
-Industrie
+Services
 
 Poursuite de l’exploitation du jeu de la boule
 (art. 61 LMJ)
@@ -2856,7 +2849,7 @@ Concession ordinaire
 
 l’art. 61 LMJ, qui obtiennent une concession ordinaire A ou B, sont tenues de satisfaire aux conditions d’octroi de la concession dans un délai de six mois à compter de
 l’octroi de la concession. Elles ne sont habilitées à commencer l’exploitation des
-jeux en tant que maisons de jeu au bénéfice d’une concession A ou B que lorsqu'elles remplissent toutes les conditions d’octroi de la concession et que la commission
+jeux en tant que maisons de jeu au bénéfice d’une concession A ou B que lorsqu’elles remplissent toutes les conditions d’octroi de la concession et que la commission
 leur a délivré l’autorisation prévue à l’art. 17. Ces règles s’appliquent notamment à
 l’offre de jeux.
 2 Elles perdent le bénéfice de la concession lorsqu’elles ne satisfont pas aux condi-
@@ -2878,4 +2871,4 @@ La présente ordonnance entre en vigueur le 1er avril 2000.
 
 42
 
-Industrie
+Services

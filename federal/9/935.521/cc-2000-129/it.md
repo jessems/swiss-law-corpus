@@ -4,8 +4,8 @@ sr: "935.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/129"
 title: "Ordinanza del 23 febbraio 2000 sul gioco d'azzardo e le case da gioco (Ordinanza sulle case da gioco, OCG)"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/129/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-129-20000401-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/129/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-129-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul gioco d’azzardo e le case da gioco
 935.521
 
 (Ordinanza sulle case da gioco, OCG)
-del 23 febbraio 2000 (Stato 28 marzo 2000)
+del 23 febbraio 2000 (Stato 10 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 58 e 59 della legge del 18 dicembre 19981 sulle case da gioco
@@ -1419,7 +1419,6 @@ particolarmente qualificati.
 2 Se la casa da gioco dispone di una competente divisione interna di controlling o di
 
 revisione, l’ufficio di revisione tiene conto del suo rapporto e coordina la propria attività con quella di detta divisione. L’ufficio di revisione esterno all’azienda resta responsabile.
-
 3 La casa da gioco mette a disposizione dell’ufficio di revisione tutti i documenti necessari.
 4 La Commissione può ordinare revisioni straordinarie.
 
@@ -1430,7 +1429,8 @@ Rapporto
 1 L’ufficio di revisione stende un rapporto esplicativo.
 2 Il rapporto di revisione deve documentare chiaramente la situazione patrimoniale
 
-generale della casa da gioco. Deve accertare che i debiti dichiarati nel bilancio alle-
+generale della casa da gioco. Deve accertare che i debiti dichiarati nel bilancio allestito regolarmente siano coperti dagli attivi esistenti e che i mezzi propri dichiarati
+siano disponibili.
 
 9
 
@@ -1442,8 +1442,6 @@ RS 221.302
 
 Industria
 
-stito regolarmente siano coperti dagli attivi esistenti e che i mezzi propri dichiarati
-siano disponibili.
 3 L’ufficio di revisione deve valutare da sé gli attivi e i passivi.
 4 Nel rapporto di revisione, l’ufficio di revisione, oltre che sulle esigenze del CO,
 deve pronunciarsi sui seguenti punti:
@@ -1511,6 +1509,7 @@ le mance.
 3 I conteggi devono essere conservati per cinque anni, salvo che altre leggi federali
 
 prevedano una durata maggiore.
+
 22
 
 Case da gioco - O
@@ -1519,8 +1518,7 @@ Art. 77
 
 935.521
 
-Obbligo di documentare e conteggi trattandosi di apparecchi
-automatici per i giochi d’azzardo
+Obbligo di documentare e conteggi trattandosi di apparecchi automatici per i giochi d’azzardo
 
 1 Le case da gioco definiscono in un regolamento la procedura di conteggio applica-
 
@@ -1639,8 +1637,7 @@ del turismo.
 
 Art. 83
 
-Case da gioco con una concessione B dipendenti da un turismo
-stagionale
+Case da gioco con una concessione B dipendenti da un turismo stagionale
 (art. 42 cpv. 2 LCG)
 
 1 Possono beneficiare delle agevolazioni fiscali giusta l’articolo
@@ -1786,8 +1783,9 @@ Art. 90
 
 nel conto finanziario della Confederazione come entrate vincolate in favore del
 fondo di compensazione dell’AVS.
-2 All’inizio dell’anno seguente, la Confederazione trasmette il provento totale giusta
-il capoverso 1 sul fondo di compensazione dell’AVS.
+2 All’inizio del secondo anno successivo, la Confederazione trasferisce il provento
+
+totale giusta il capoverso 1 al fondo di compensazione dell’AVS.13
 
 Capitolo 10: Commissione e segretariato
 Sezione 1: Nomina, organizzazione
@@ -1809,7 +1807,7 @@ Compiti della Commissione
 nare decisioni al suo posto.
 2 La Commissione è considerata autorità di vigilanza designata da leggi specifiche ai
 
-sensi dell’articolo 16 LRD13.
+sensi dell’articolo 16 LRD14.
 Art. 93
 
 Organizzazione della Commissione
@@ -1817,11 +1815,12 @@ Organizzazione della Commissione
 
 1 La Commissione è indipendente dalle autorità amministrative.
 2 Sotto il profilo amministrativo, è aggregata alla Segreteria generale del Dipartimento che fornisce, dietro versamento di indennità e tenendo conto delle pertinenti
-norme dell’amministrazione generale della Confederazione, i servizi logistici in
-materia di personale, finanze, locali per ufficio, equipaggiamento e informatica.
 
 13
+14
 
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3954).
 RS 955.0
 
 27
@@ -1830,6 +1829,8 @@ RS 955.0
 
 Industria
 
+norme dell’amministrazione generale della Confederazione, i servizi logistici in
+materia di personale, finanze, locali per ufficio, equipaggiamento e informatica.
 3 Per quanto attiene all’esecuzione della legislazione sulle case da gioco non è vincolata alle istruzioni del Dipartimento.
 
 Art. 94
@@ -1861,7 +1862,7 @@ Contabilità
 
 tivi sulle finanze della Confederazione.
 2 La Segreteria generale del Dipartimento può, nel suo preventivo, aprire un credito
-globale giusta l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199014 sulle
+globale giusta l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199015 sulle
 finanze della Confederazione. Le spese per il materiale e il personale della Commissione e del suo segretariato possono essere messe a carico di tale credito.
 
 Sezione 2: Assistenza amministrativa
@@ -1878,8 +1879,7 @@ Assistenza amministrativa internazionale
 1 La Commissione e il segretariato possono chiedere informazioni e documenti ad
 
 autorità estere competenti per l’esecuzione della legislazione sui giochi d’azzardo.
-
-14
+15
 
 28
 
@@ -2019,7 +2019,7 @@ materia di riciclaggio di denaro.
 trasmette i dati qualora l’autorità richiedente può esigere l’informazione direttamente dall’interessato.
 4 Può trasmettere dati alle autorità estere di vigilanza sulle case da gioco, a condi-
 
-zione di rispettare l’articolo 6 della legge federale del 19 giugno 199215 sulla protezione dei dati.
+zione di rispettare l’articolo 6 della legge federale del 19 giugno 199216 sulla protezione dei dati.
 Art. 102
 
 Durata della conservazione
@@ -2034,7 +2034,7 @@ cancellati.
 casa da gioco che non ha più la concessione sono conservati per dieci anni a decorrere dal cambiamento o dalla fine o revoca della concessione.
 3 Qualora sia avviato un procedimento prima della scadenza dei termini di cui ai capoversi 1 e 2, i dati vanno cancellati soltanto dopo la conclusione del procedimento.
 
-15
+16
 
 30
 
@@ -2228,7 +2228,7 @@ denze di tasse o emolumenti da restituire.
 6 Le aliquote degli interessi rimunerativi, di mora e sulle eccedenze di tasse o emo-
 
 lumenti da restituire corrispondono alle aliquote stabilite dal Dipartimento federale
-delle finanze nell’ordinanza del 10 dicembre 199216 sulla scadenza e gli interessi
+delle finanze nell’ordinanza del 10 dicembre 199217 sulla scadenza e gli interessi
 nell’imposta federale diretta.
 Art. 115
 
@@ -2240,7 +2240,7 @@ anni dall’inizio dell’esigibilità.
 2 La prescrizione è interrotta da qualsiasi atto amministrativo inteso all’esazione
 delle tasse di vigilanza o degli emolumenti presso l’assoggettato. Dopo ogni interruzione, il termine di prescrizione decorre da capo.
 
-16
+17
 
 RS 642.124
 
@@ -2303,7 +2303,7 @@ Mandati a periti
 
 1 La Commissione può conferire mandati a periti.
 2 I mandati ai periti sono conferiti in base alle prescrizioni sui mercati pubblici.
-3 Per mandati di natura tecnica la Commissione fa capo a organismi che sono accreditati in Svizzera conformemente all’ordinanza del 17 giugno 199617 sull’accreditamento e sulla designazione o che dispongono di una qualifica equivalente.
+3 Per mandati di natura tecnica la Commissione fa capo a organismi che sono accreditati in Svizzera conformemente all’ordinanza del 17 giugno 199618 sull’accreditamento e sulla designazione o che dispongono di una qualifica equivalente.
 4 Prende misure per garantire un’esecuzione uniforme dei mandati. In particolare
 
 può istituire corsi d’istruzione o di aggiornamento per i periti.
@@ -2320,7 +2320,7 @@ Verifica
 La Commissione può segnatamente far capo a periti per verificare:
 a.
 
-17
+18
 
 34
 
@@ -2367,7 +2367,7 @@ il rispetto degli obblighi di documentazione e di informazione;
 
 j.
 
-il rispetto delle disposizioni della LRD18;
+il rispetto delle disposizioni della LRD19;
 
 k.
 
@@ -2411,7 +2411,7 @@ Procedura in generale
 
 2000 saranno trattate dalla Commissione in una prima fase.
 
-18
+19
 
 RS 955.0
 
@@ -2448,18 +2448,18 @@ interessati la procedura per il rilascio delle prime concessioni.
 
 Sezione 2: Modifica del diritto vigente
 Art. 125
-1. L’ordinanza del 19 novembre 199719 sugli Uffici centrali di polizia giudiziaria in
+1. L’ordinanza del 19 novembre 199720 sugli Uffici centrali di polizia giudiziaria in
 seno all’Ufficio federale di polizia è modificata come segue:
 Art. 8 cpv. 1 lett. gbis
 ...
 Art. 8 cpv. 2 lett. ebis
 ...
-2. L’ordinanza del 17 novembre 199920 sull’organizzazione del Dipartimento federale di giustizia e polizia è modificata come segue:
+2. L’ordinanza del 17 novembre 199921 sull’organizzazione del Dipartimento federale di giustizia e polizia è modificata come segue:
 Art. 4 cpv. 2
 ...
 
-19
 20
+21
 
 36
 
@@ -2498,7 +2498,7 @@ Concezione sociale e di sicurezza
 1 Le case da gioco con una concessione provvisoria B impediscono alle persone non
 
 autorizzate sia di accedere all’esercizio dei giochi sia di giocare (art. 21 e 22 cpv. 1
-LCG). Rispettano gli obblighi di diligenza del capitolo 2 della LRD21 e dell’ordinanza del 28 febbraio 200022 sugli obblighi di diligenza delle case da gioco relativi
+LCG). Rispettano gli obblighi di diligenza del capitolo 2 della LRD22 e dell’ordinanza del 28 febbraio 200023 sugli obblighi di diligenza delle case da gioco relativi
 alla lotta contro il riciclaggio di denaro.
 2 Entro sei mesi dall’entrata in vigore della LCG devono indicare con quali provvedimenti intendono:
 
@@ -2527,8 +2527,8 @@ di videosorveglianza
 1 Gli articoli 22 segg. e 77 sono applicabili alle case da gioco che dispongono già di
 un sistema elettronico di conteggio e di controllo. Le case da gioco che non dispongono di un tale sistema devono comunicare alla Commissione, entro un mese
 
-21
 22
+23
 
 RS 955.0
 RS 955.021
