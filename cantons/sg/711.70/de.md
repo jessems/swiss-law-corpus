@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.70"
 title: "Gesetz über die Strassenverkehrsabgaben"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/70013/de"
+version: "2005-03-01"
+source: "https://www.lexfind.ch/tolv/70014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13810"
 format: "pdf"
 ---
@@ -138,42 +138,48 @@ vor Ablauf des Strassenbauprogramms bedarf der Zustimmung der Mehrheit
 der Mitglieder des Grossen Rates.
 
 Steuerbezug
-Art. 17.
-1 Die Steuer wird fällig mit der Eröffnung der Steuerveranlagung. Sie kann
+a) im Allgemeinen
+Art. 17.27
+1
+Die Steuer wird fällig mit der Eröffnung der Steuerveranlagung. Sie kann
 gegen eine Gebühr in zwei Raten entrichtet werden.
 2
 Für die Bezahlung wird eine angemessene Frist eingeräumt.
 3
 Bei Versäumnis ist ab dem Tag, an dem die Betreibung angehoben wird, der
 übliche Verzugszins zu entrichten.
+b) besondere Fälle
+Art. 17bis.28
+1 In besonderen Fällen, namentlich bei Anzeichen von Zahlungsunfähigkeit
+oder Zahlungsunwillen, kann das Einlösen des Fahrzeugs vom Nachweis
+abhängig gemacht werden, dass die Steuer bezahlt ist.
 Steuernachforderung und Steuerrückerstattung
 Art. 18.
 1
 Entgangene Steuern werden nachgefordert.
-2 Nichtgeschuldete Steuern werden gutgeschrieben und verrechnet oder auf
+2
+Nichtgeschuldete Steuern werden gutgeschrieben und verrechnet oder auf
 Verlangen, spätestens aber nach zwei Jahren, zurückbezahlt.
 Verjährung
 Art. 19.
-1
-Forderungen aus dem Steuerverhältnis verjähren nach fünf Jahren.
+1 Forderungen aus dem Steuerverhältnis verjähren nach fünf Jahren.
 
 2. Motorfahrradsteuer
 Steuerobjekt
-Art. 20.27
-1
-Der Kanton erhebt eine Steuer für Motorfahrräder, die im Kanton St.Gallen
+Art. 20.29
+1 Der Kanton erhebt eine Steuer für Motorfahrräder, die im Kanton St.Gallen
 ihren Standort haben.
 2
-Die Motorfahrräder des Bundes sind steuerfrei. 28
+Die Motorfahrräder des Bundes sind steuerfrei. 30
 Steuersubjekt
 Art. 21.
-1 Steuerpflichtig ist, wer im Zeitpunkt, in dem das Kontrollschild ausgegeben
-wird, als Halter des Motorfahrrades gilt.
-Jahressteuer29
-Art. 22. 30
 1
-Bei der Ausgabe des Kontrollschildes wird eine Jahressteuer von Fr. 20.erhoben.
-Art. 23. 31
+Steuerpflichtig ist, wer im Zeitpunkt, in dem das Kontrollschild ausgegeben
+wird, als Halter des Motorfahrrades gilt.
+Jahressteuer31
+Art. 22. 32
+1 Bei der Ausgabe des Kontrollschildes wird eine Jahressteuer von Fr. 20.erhoben.
+Art. 23. 33
 1
 
 Steuerbezug
@@ -181,9 +187,8 @@ Art. 24.
 1
 Der Steuerbezug ist Sache der politischen Gemeinde.
 Steuerzweck
-Art. 25.32
-1
-Die Steuer fällt zu drei Vierteln dem Kanton und zu einem Viertel der
+Art. 25.34
+1 Die Steuer fällt zu drei Vierteln dem Kanton und zu einem Viertel der
 politischen Gemeinde zu.
 2
 Der Kanton verwendet seinen Anteil gemäss Art. 7 dieses Gesetzes.
@@ -194,63 +199,62 @@ Art. 26.
 1
 Gebühren werden erhoben für:
 a) Prüfungen und Bewilligungen im Strassenverkehr;
-b)33 Kontrollschilder, insbesondere für Wechselschilder;
+b)35 Kontrollschilder, insbesondere für Wechselschilder;
 c) Administrativmassnahmen im Strassenverkehr.
 Gebührenansätze
 Art. 27.
 1
 Der Ertrag der Gebühren darf insgesamt die Kosten der öffentlichen
 Leistungen nicht übersteigen.
-2
-Die einzelne Gebühr muss in einem angemessenen Verhältnis zu den Kosten
+2 Die einzelne Gebühr muss in einem angemessenen Verhältnis zu den Kosten
 einer öffentlichen Leistung stehen.
+
 3
-Die Regierung 34 regelt die Gebührenansätze im Rahmen dieser Vorschrift.
 
-IIIbis. Einsprache35
+Die Regierung 36 regelt die Gebührenansätze im Rahmen dieser Vorschrift.
+
+IIIbis. Einsprache37
 Einsprachefälle
-Art. 27bis.36
-
+Art. 27bis.38
 1
-
 Beim Strassenverkehrs- und Schifffahrtsamt kann innert vierzehn Tagen
 Einsprache erhoben werden gegen:
 a) Veranlagungsverfügungen über Strassenverkehrssteuern;
-b) Verfügungen über Strassenverkehrsgebühren 37, wenn die Hauptsache
+b) Verfügungen über Strassenverkehrsgebühren 39, wenn die Hauptsache
 nicht angefochten wird.
 2
 Das Einspracheverfahren ist unentgeltlich. Vorbehalten bleibt die
 Kostenauflage bei missbräuchlicher Einspracheerhebung.
 
-IIIter. Reinertrag der leistungsabhängigen Schwerverkehrsabgabe 38
+IIIter. Reinertrag der leistungsabhängigen Schwerverkehrsabgabe 40
 Aufteilung
-Art. 27ter.39
+Art. 27ter.41
 1
 Der Anteil des Kantons St.Gallen am Reinertrag der leistungsabhängigen
-Schwerverkehrsabgabe40 wird auf Kanton und politische Gemeinden
+Schwerverkehrsabgabe42 wird auf Kanton und politische Gemeinden
 aufgeteilt.
-2 Er geht:
+2
+Er geht:
 a) zu 30 Prozent, aber nicht mehr als 5 Mio. Franken jährlich an die
 politischen Gemeinden;
 b) im Übrigen an den Kanton.
 Anteil der politischen Gemeinden
-Art. 27quater.41
+Art. 27quater.43
 1
 Der Anteil der politischen Gemeinden wird nach Bevölkerungszahl und
-Strassenlasten42 auf die politischen Gemeinden aufgeteilt.
-2
-Je politische Gemeinde werden gewichtet:
+Strassenlasten44 auf die politischen Gemeinden aufgeteilt.
+2 Je politische Gemeinde werden gewichtet:
 a) die Bevölkerungszahl zu zwei Dritteln;
 b) die Strassenlasten zu einem Drittel.
 Anteil des Kantons
-Art. 27quinquies. 43
+Art. 27quinquies. 45
 1
 Der Kanton verwendet seinen Anteil zur Finanzierung von Strassenbau und
 Strassenunterhalt.
 
 IV. Schlussbestimmungen
 Änderungen bisherigen Rechts
-Art. 28. 44
+Art. 28. 46
 1
 
 Vollzugsbeginn
@@ -258,69 +262,71 @@ Art. 29.
 1
 Dieses Gesetz wird ab 1. Januar 1979 angewendet.
 
-Schlussbestimmung des V. Nachtrags 8. Januar 200445
+Schlussbestimmung des V. Nachtrags vom 8. Januar 200447
 II.
-Im Gesetz über die Strassenverkehrsabgaben vom 5. Januar 1978 46wird
+Im Gesetz über die Strassenverkehrsabgaben vom 5. Januar 1978 48wird
 «Staat» unter Anpassung an den Text durch «Kanton» ersetzt.
 
-Tarif zu Art. 11 des Gesetzes über die Strassenverkehrsabgaben47
+Tarif zu Art. 11 des Gesetzes über die Strassenverkehrsabgaben49
 (Fr. 270.- für die ersten tausend Kilogramm Gesamtgewicht; für die
 folgenden tausend Kilogramm jeweils 88 Prozent der vorangehenden)
 Einfache Steuer zu 100 Prozent
 
-Gesamtgewicht in 1000 Normalsteuer 1/
-2
+Gesamtgewicht in 1000 Normalsteuer
 kg
-in Fr.
-Steuer
 in Fr.
 
 1
 2
+
+270.508.-
+
+1
+/2
+Steuer
+in Fr.
+
+1
+/4
+Steuer
+in Fr.
+
+1
+/8
+Steuer
+in Fr.
+
+135.254.-
+
+68.127.-
+
+34.63.-
+
+1
+/16
+Steuer
+in Fr.
+
+17.32.-
+
 3
+
+717.-
+
+358.-
+
+179.-
+
+90.-
+
+45.-
+
 4
 5
 6
 7
 8
-
-270.508.717.901.1063.1205.1331.1441.-
-
-135.254.358.450.531.603.665.720.-
-
-1/
-4
-Steuer
-in Fr.
-
-1/
-8
-Steuer
-in Fr.
-
-68.127.179.225.266.301.333.360.-
-
-34.63.90.113.133.151.166.180.-
-
-1/
-16
-Steuer
-in Fr.
-
-17.32.45.56.66.75.83.90.-
-
 9
-
-1538.-
-
-769.-
-
-385.-
-
-192.-
-
-96.-
-
 10
 11
 12
@@ -341,15 +347,15 @@ in Fr.
 27
 28
 
-1624.1699.1765.1823.1875.1920.1959.1994.2025.2052.2076.2097.2115.2131.2146.2158.2169.2179.2188.-
+901.1063.1205.1331.1441.1538.1624.1699.1765.1823.1875.1920.1959.1994.2025.2052.2076.2097.2115.2131.2146.2158.2169.2179.2188.-
 
-812.849.883.912.937.960.980.997.1013.1026.1038.1048.1058.1066.1073.1079.1085.1090.1094.-
+450.531.603.665.720.769.812.849.883.912.937.960.980.997.1013.1026.1038.1048.1058.1066.1073.1079.1085.1090.1094.-
 
-406.425.441.456.469.480.490.499.506.513.519.524.529.533.536.540.542.545.547.-
+225.266.301.333.360.385.406.425.441.456.469.480.490.499.506.513.519.524.529.533.536.540.542.545.547.-
 
-203.212.221.228.234.240.245.249.253.257.259.262.264.266.268.270.271.272.273.-
+113.133.151.166.180.192.203.212.221.228.234.240.245.249.253.257.259.262.264.266.268.270.271.272.273.-
 
-101.106.110.114.117.120.122.125.127.128.130.131.132.133.134.135.136.136.137.-
+56.66.75.83.90.96.101.106.110.114.117.120.122.125.127.128.130.131.132.133.134.135.136.136.137.-
 
 1 nGS 13-89. Vom Grossen Rat erlassen am 23. November 1977; nach
 unbenützter Referendumsfrist rechtsgültig geworden am 5. Januar 1978; in
@@ -358,7 +364,8 @@ des Nachtrags zum GRB zum SVAG vom 12. Januar 1989, nGS 24-15 (sGS
 711.71); II. NG vom 8. November 1990, nGS 25-89; Abschnitt II des IV. NG
 zum VRP vom 1. April 1999, nGS 34-54 (sGS 951.1); III. NG vom 1. April
 1999, nGS 34-113; IV. NG vom 8. November 2001, nGS 36-87; V. Nachtrag
-vom 8. Januar 2004, nGS 39-44.
+vom 8. Januar 2004, nGS 39-44; II. Abschnitt Ziff. 17 des V. Nachtrags zur
+VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1977, 537.
 3 Fassung gemäss IV. Nachtrag
 4 Art. 19 des BG über eine leistungsabhängige Schwerverkehrsabgabe
@@ -390,33 +397,35 @@ an Strassenfahrzeuge vom 19. Juni 1995, SR 741.41.
 21 Fassung gemäss NG.
 22 Fassung gemäss III. NG.
 23 Art. 13 der eidg Verkehrsversicherungsverordnung vom 20. November
+
 1959, SR 741.31.
 24 Art. 67 des BG über den Strassenverkehr vom 16. März 1967, SR 741.01
 und Art. 9 eidg Verkehrsversicherungsverordnung vom 20. November 1959,
 SR 741.31.
 25 Fassung gemäss III. NG.
 26 Fassung gemäss V. Nachtrag.
-27 Fassung gemäss V. Nachtrag.
-
-28 Art. 105 Abs. 4 des BG über den Strassenverkehr vom 16. März 1967, SR
+27 Geändert durch V. Nachtrag zur VRP.
+28 Eingefügt durch V. Nachtrag zur VRP.
+29 Fassung gemäss V. Nachtrag.
+30 Art. 105 Abs. 4 des BG über den Strassenverkehr vom 16. März 1967, SR
 741.01.
-29 Fassung gemäss II. NG.
-30 Fassung gemäss II. NG.
-31 Aufgehoben durch II. NG.
-32 Fassung gemäss V. Nachtrag.
-33 Geändert durch Abschnitt II des Nachtrags zum GRB zum SVAG.
-34 Fassung gemäss III. NG.
-35 Eingefügt durch IV. NG zum VRP.
-36 Eingefügt durch IV. NG zum VRP.
-37 VGT, sGS 718.1.
-38 Eingefügt durch IV. Nachtrag.
-39 Fassung gemäss V. Nachtrag.
-40 Art. 19 des eidgenössischen Schwerverkehrsabgabegesetzes vom
+31 Fassung gemäss II. NG.
+32 Fassung gemäss II. NG.
+33 Aufgehoben durch II. NG.
+34 Fassung gemäss V. Nachtrag.
+35 Geändert durch Abschnitt II des Nachtrags zum GRB zum SVAG.
+36 Fassung gemäss III. NG.
+37 Eingefügt durch IV. NG zum VRP.
+38 Eingefügt durch IV. NG zum VRP.
+39 VGT, sGS 718.1.
+40 Eingefügt durch IV. Nachtrag.
+41 Fassung gemäss V. Nachtrag.
+42 Art. 19 des eidgenössischen Schwerverkehrsabgabegesetzes vom
 19. Dezember 1997, SR 641.81.
-41 Eingefügt durch IV. Nachtrag.
-42 Siehe Art. 88 StrG, sGS 732.1.
-43 Fassung gemäss V. Nachtrag.
-44 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
-45 nGS 39-44.
-46 sGS 711.70
-47 Vgl. auch Art. 12 dieses G.
+43 Eingefügt durch IV. Nachtrag.
+44 Siehe Art. 88 StrG, sGS 732.1.
+45 Fassung gemäss V. Nachtrag.
+46 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
+47 nGS 39-44.
+48 sGS 711.70
+49 Vgl. auch Art. 12 dieses G.
