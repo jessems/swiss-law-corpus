@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20040101-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il mercato delle uova
 916.371
 
 (Ordinanza sulle uova, OU)
-del 26 novembre 2003 (Stato 22 dicembre 2003)
+del 26 novembre 2003 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981
@@ -77,26 +77,28 @@ mercati o per il commercio ambulante, senza permesso generale di importazione
 
 Paese di Gex, che conformemente al lodo di Territet sono esenti da dazi, possono
 essere importate senza PGI e senza computo sul quantitativo del contingente doganale parziale da assegnare.
+
 3 L’Amministrazione federale delle dogane esegue le presenti disposizioni.
 
 Art. 5
 
 Disposizioni reversali per uova di trasformazione
 
-Le uova di trasformazione importate all’aliquota di dazio del contingente (ADC)
-devono essere trasformate in prodotti di uova; la trasformazione deve essere documentata. Alle importazioni si applicano per analogia le disposizioni reversali
-dell’articolo 18 della legge federale del 1° ottobre 19253 sulle dogane.
+Le uova di trasformazione importate ADC devono essere trasformate in prodotti di
+uova; la trasformazione deve essere documentata. Alle importazioni si applicano per
+analogia le disposizioni reversali dell’articolo 18 della legge federale del 1° ottobre
+19253 sulle dogane.
 
 Sezione 3: Stampigliatura delle uova di galline «Gallus domesticus»
 Art. 6
 1 Le uova indigene devono essere stampigliate singolarmente prima della messa in
-commercio, quelle estere prima della loro importazione. Fanno eccezione le uova
-vendute dai produttori direttamente ai consumatori e le uova completamente colorate.
+commercio, quelle estere prima della loro importazione. Fanno eccezione le uova da
+cova e le uova vendute dai produttori direttamente ai consumatori e le uova completamente colorate.4
 2 La stampigliatura deve indicare, in caratteri latini alti almeno 2 mm, il nome del
 
 Paese di provenienza, in tutte lettere oppure in forma abbreviata e comprensibile.
 Come abbreviazione è ammesso esclusivamente il codice ISO-2 ai sensi dell’elenco
-dei Paesi stilato per la statistica del commercio estero inserito nella tariffa d’uso4
+dei Paesi stilato per la statistica del commercio estero inserito nella tariffa d’uso5
 nella versione del 1° gennaio 2004.
 3 L’esecuzione delle presenti disposizioni è disciplinata dalla legislazione in materia
 
@@ -106,10 +108,12 @@ delle derrate alimentari negli altri casi.
 
 3
 4
+5
 
 2
 
 RS 631.0
+Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3061).
 La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle
 dogane, Monbijoustrasse 40, 3003 Berna.
 
@@ -126,41 +130,46 @@ Contributi a provvedimenti di valorizzazione
 
 crediti stanziati, per azioni di spezzatura e di riduzione dei prezzi di uova svizzere
 destinate al consumo.
+
 2 Tutte le persone fisiche e giuridiche nonché le comunità di persone con domicilio o
 sede in Svizzera possono partecipare alle azioni.
 3 Sentite le cerchie interessate, l’Ufficio federale dell’agricoltura (Ufficio federale)
 
 decide sull’importo del contributo, la durata dell’azione, il quantitativo minimo di
 uova destinate al consumo spezzate o ridotte di prezzo e sulla procedura di assegnazione. Pubblica l’azione sul Foglio ufficiale svizzero di commercio.
-4 I contributi non devono superare un terzo del valore di mercato del prodotto agri-
+4 I contributi non devono superare un terzo del valore di mercato del prodotto agricolo all’inizio dell’azione.
 
-colo all’inizio dell’azione.
 Art. 8
 
 Contributo d’investimento
 
 1 Su domanda, i produttori che hanno diritto ai pagamenti diretti in virtù dell’arti-
 
-colo 2 dell’ordinanza del 7 dicembre 19985 sui pagamenti diretti (OPD) e soddisfano
-le condizioni previste dal capitolo 4 titolo 3 OPD ricevono un contributo d’investimento per la ristrutturazione o la costruzione di una stalla. Esso viene versato esclusivamente per stalle con ovaiole, pollastrelle, pollastrelli, pulcini (esclusi i polli da
-ingrasso), galline e galli da allevamento (razze ovaiole e da ingrasso).
+colo 2 dell’ordinanza del 7 dicembre 19986 sui pagamenti diretti (OPD) e soddisfano
+le condizioni previste dal titolo 3a OPD, ricevono un contributo d’investimento per
+la ristrutturazione o la costruzione di una stalla. Esso viene versato esclusivamente
+per stalle con ovaiole, pollastrelle, pollastrelli, pulcini (esclusi i polli da ingrasso),
+galline e galli da allevamento (razze ovaiole e da ingrasso).7
 2 Non viene versato alcun contributo d’investimento per stalle con meno di una unità
-
-di bestiame grosso (UBG) e se per la ristrutturazione o la costruzione sono stati accordati crediti d’investimento giusta l’ordinanza del 7 dicembre 19986 sui miglioramenti strutturali.
+di bestiame grosso (UBG) e se per la ristrutturazione o la costruzione sono stati accordati crediti d’investimento giusta l’ordinanza del 7 dicembre 19988 sui miglioramenti strutturali.
 3 Il contributo d’investimento ammonta a 600 franchi per UBG, al massimo tuttavia
+
 alla metà dei costi di costruzione.
+
 4 La domanda dev’essere presentata all’Ufficio federale prima dell’inizio dei lavori
 
 utilizzando il modulo previsto a tal fine e fornendo le informazioni utili. Dal
 1° ottobre 2006 non potranno più essere presentate domande.
 5 L’Ufficio federale versa il 50 per cento del contributo d’investimento dopo l’inizio
+dei lavori e il rimanente 50 per cento a progetto di costruzione ultimato. Il richiedente deve provare all’Ufficio federale l’inizio e la conclusione del progetto di
+costruzione mediante un’attestazione scritta della competente autorità comunale.
 
-dei lavori e il rimanente 50 per cento a progetto di costruzione ultimato. Il richiedente deve provare all’Ufficio federale l’inizio e la conclusione del progetto di costruzione mediante un’attestazione scritta della competente autorità comunale.
-
-5
 6
+7
+8
 
 RS 910.13
+Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3061).
 RS 913.1
 
 3
@@ -184,6 +193,7 @@ Disposizioni transitorie
 sultati nell’ambito della formazione, della consulenza e dell’informazione possono
 essere cofinanziati fino al 31 dicembre 2004, sempreché i relativi contratti siano stati
 conclusi con l’Ufficio federale prima del 1° gennaio 2004.
+
 2 Le
 
 uova di galline «Gallus domesticus» possono essere stampigliate fino al
@@ -192,14 +202,14 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19987 concernente il mercato delle uova è abrogata.
+L’ordinanza del 7 dicembre 19989 concernente il mercato delle uova è abrogata.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-7
+9
 
 4
 
@@ -211,7 +221,7 @@ Uova
 
 Allegato
 (art. 1)
-Voce di tariffa8
+Voce di tariffa10
 
 Designazione della merce
 
@@ -230,7 +240,7 @@ aggiunta di zuccheri o di altri dolcificanti
 3502.1110, 1190, Ovoalbumina, per scopi non scientifici
 1910, 1990
 
-8
+10
 
 RS 632.10 Allegato
 
