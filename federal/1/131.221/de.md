@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Verfassung des Kantons Solothurn, vom 8. Juni 1986"
 lang: "de"
-version: "2003-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20030312/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20030312-de-pdf-a.pdf"
+version: "2004-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20040310/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20040310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Solothurn
 
 131.221
 
-vom 8. Juni 19861 (Stand am 1. April 2003)
+vom 8. Juni 19861 (Stand am 30. März 2004)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -64,7 +64,6 @@ Gewährleistungsbeschluss vom 21. Sept. 1987 (BBl 1987 III 270 Art. 1, II 642).
 1
 
 131.221
-
 Art. 4
 
 Kantonsverfassungen
@@ -101,6 +100,7 @@ Persönliche Freiheit und Wahrung der Privatsphäre
 
 Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit.
 2 Die Privat- und Geheimsphäre, namentlich der Schutz vor Datenmissbrauch, die
+
 Unverletzlichkeit des Hausrechts sowie das Post- und Fernmeldegeheimnis sind
 gewährleistet.
 3 Bei gesetzwidriger oder unbegründeter schwerer Einschränkung der persönlichen
@@ -146,13 +146,12 @@ Art. 13
 
 Versammlungs- und Vereinigungsfreiheit
 
-1 Jeder
+1 Jeder hat das Recht, sich mit anderen zu versammeln und zu Vereinigungen zu-
 
-hat das Recht, sich mit anderen zu versammeln und zu Vereinigungen
-zusammenzuschliessen oder Versammlungen und Vereinigungen fernzubleiben.
-2 Versammlungen und Kundgebungen auf öffentlichem Grund dürfen
+sammenzuschliessen oder Versammlungen und Vereinigungen fernzubleiben.
+2 Versammlungen und Kundgebungen auf öffentlichem Grund dürfen nur einge-
 
-nur eingeschränkt oder verboten werden, wenn eine ernste und unmittelbare Gefahr für die
+schränkt oder verboten werden, wenn eine ernste und unmittelbare Gefahr für die
 öffentliche Ordnung und Sicherheit besteht.
 Art. 14
 
@@ -180,8 +179,8 @@ Wirtschaftsfreiheit
 1 Die freie wirtschaftliche Betätigung ist gewährleistet.
 2 Jeder kann seinen Beruf und seinen Arbeitsplatz frei wählen.
 3 Der Kanton nimmt bei rechtmässigen Kampfmassnahmen zwischen Sozialpartnern
-nicht Partei.
 
+nicht Partei.
 Art. 18
 
 Rechtsschutz
@@ -190,11 +189,10 @@ Rechtsschutz
 2 Die Parteien haben Anspruch auf rechtliches Gehör vor Gericht, Behörden und
 
 Verwaltung und auf einen begründeten Entscheid innert angemessener Frist.
-
 2
 
-Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 4 3519).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss vom
+23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 4 3519).
 
 3
 
@@ -210,9 +208,9 @@ Art. 19
 
 Garantien bei Freiheitsentzug
 
-1 Freiheitsentzug ist
+1 Freiheitsentzug
 
-nur in den vom Gesetz bezeichneten Fällen und Verfahren
+ist nur in den vom Gesetz bezeichneten Fällen und Verfahren
 
 zulässig.
 2 Jeder, dem die Bewegungsfreiheit entzogen wird, muss unverzüglich und in einer
@@ -229,8 +227,9 @@ Verwirklichung der Grundrechte
 
 1 Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
 2 Wer Grundrechte ausübt, muss die Grundrechte anderer beachten.
-3 Soweit sie ihrem Wesen nach dazu geeignet sind, verpflichten Grundrechte Privatpersonen untereinander.
+3 Soweit sie ihrem Wesen nach dazu geeignet sind, verpflichten Grundrechte Privat-
 
+personen untereinander.
 Art. 21
 
 Schranken der Grundrechte
@@ -238,15 +237,12 @@ Schranken der Grundrechte
 1 Die Grundrechte dürfen nur eingeschränkt werden, wenn und so weit ein überwie-
 
 gendes öffentliches Interesse es rechtfertigt. Ihr Kern ist unantastbar.
-2 Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage.
-
-Vor-
+2 Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage. Vor-
 
 behalten bleiben Fälle ernster, unmittelbarer und offensichtlicher Gefahr.
 3 Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum
 
-Kanton stehen, dürfen nur so weit zusätzlich eingeschränkt werden, als es das
-besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
+Kanton stehen, dürfen nur so weit zusätzlich eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
 
 III. Sozialziele
 Art. 22
@@ -264,14 +260,14 @@ b.
 
 die Familie in der Erfüllung ihrer Aufgaben unterstützt und gefördert wird;
 
+Solothurn
+
+131.221
+
 c.
 
 jeder sich nach seinen Fähigkeiten und Neigungen bilden und weiterbilden
 sowie am Kulturleben teilnehmen kann;
-
-Solothurn
-
-131.221
 
 d.
 
@@ -359,7 +355,9 @@ Abberufungsrecht
 
 rates findet statt, wenn für ein solches Begehren innert sechs Monaten 6000 Unterschriften gesammelt werden. Die Volksabstimmung ist spätestens zwei Monate nach
 Einreichung der Unterschriften durchzuführen.
-3 Stimmt das Volk dem Abberufungsbegehren zu, so finden innerhalb von vier Monaten Neuwahlen statt.
+3 Stimmt das Volk dem Abberufungsbegehren zu, so finden innerhalb von vier Mo-
+
+naten Neuwahlen statt.
 
 4
 5
@@ -436,18 +434,14 @@ Behandlung
 Abstimmung vorgelegt. Der Kantonsrat stellt dem Volk Antrag auf Annahme oder
 Ablehnung des Begehrens. Er kann der Initiative einen Gegenvorschlag gegenüberstellen. Die Volksabstimmung findet spätestens zwei Jahre nach der Einreichung
 statt.
-2 Eine Initiative in
+2 Eine Initiative in Form der Anregung wird dem Volk innert eines Jahres zur Ab-
 
-Form der Anregung wird dem Volk innert eines Jahres zur
-Abstimmung vorgelegt, wenn ihr der Kantonsrat nicht zustimmt. Stimmt ihr der
-Kantonsrat oder das Volk zu, so verabschiedet der Kantonsrat innert zweier Jahre
-nach der Annahme einen dem Begehren entsprechenden Erlass. Dieser ist dem Volk
-zusammen mit einem allfälligen Gegenvorschlag zum Entscheid vorzulegen.
+stimmung vorgelegt, wenn ihr der Kantonsrat nicht zustimmt. Stimmt ihr der Kantonsrat oder das Volk zu, so verabschiedet der Kantonsrat innert zweier Jahre nach
+der Annahme einen dem Begehren entsprechenden Erlass. Dieser ist dem Volk zusammen mit einem allfälligen Gegenvorschlag zum Entscheid vorzulegen.
 
 7
 
 131.221
-
 Art. 33
 
 Kantonsverfassungen
@@ -484,8 +478,7 @@ Kantonsratsbeschlüsse und Initiativen auf Totalrevision der Verfassung;
 
 c.7 Staatsverträge und Konkordate mit verfassungsänderndem Inhalt sowie solche, die Ausgaben nach Buchstabe e zur Folge haben;
 d.8 Gesetze, Staatsverträge und Konkordate mit gesetzeswesentlichem Inhalt, die
-der Kantonsrat mit weniger als zwei Dritteln der anwesenden Mitglieder
-beschliesst.
+der Kantonsrat mit weniger als zwei Dritteln der anwesenden Mitglieder beschliesst.
 e.9 Beschlüsse des Kantonsrates über neue einmalige Ausgaben von mehr als
 5 Millionen Franken oder jährlich wiederkehrende Ausgaben von mehr als
 500 000 Franken;
@@ -509,8 +502,7 @@ will;
 h.
 
 Standesinitiativen nach Artikel 29 Absatz 1 Buchstabe d und Initiativen auf
-Erlass eines Kantonsratsbeschlusses, wenn ihnen der Kantonsrat nicht
-zustimmt;
+Erlass eines Kantonsratsbeschlusses, wenn ihnen der Kantonsrat nicht zustimmt;
 
 i.
 
@@ -555,8 +547,8 @@ einer Million Franken oder jährlich wiederkehrende Ausgaben von mehr als
 b.10 alle übrigen Gesetze, Staatsverträge, Konkordate sowie Kantonsratsbeschlüsse, die nicht der obligatorischen Volksabstimmung unterstehen; vorbehalten
 bleibt Artikel 37.
 2 Der Volksentscheid findet statt, wenn das Begehren innert 90 Tagen nach amtlicher
-
 Publikation des Kantonsratsbeschlusses eingereicht wird.
+
 Art. 37
 
 Ausnahmen von der fakultativen Volksabstimmung
@@ -604,7 +596,6 @@ vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 3, 1999 5397).
 9
 
 131.221
-
 Art. 39
 
 Kantonsverfassungen
@@ -622,6 +613,7 @@ steht jedem zu.
 VIII. Sicherung der Volksrechte
 Art. 40
 1 Die Befugnis, grundlegende und wichtige Bestimmungen zu erlassen, darf vom
+
 Gesetzgeber nicht auf andere Organe übertragen werden.
 2 Durch
 
@@ -635,10 +627,9 @@ Art. 41
 
 Kantonsgebiet
 
-1 Der
+1 Der Kanton umfasst das Gebiet, das durch die historisch gegebenen Grenzen um-
 
-Kanton umfasst das Gebiet, das durch die historisch gegebenen Grenzen
-umschrieben und durch die Schweizerische Eidgenossenschaft gewährleistet ist.
+schrieben und durch die Schweizerische Eidgenossenschaft gewährleistet ist.
 2 Für Änderungen im Bestand des Kantonsgebietes ist eine Volksabstimmung erfor-
 
 derlich.
@@ -650,6 +641,7 @@ Hauptort
 
 1 Hauptort des Kantons ist Solothurn.
 2 Der Kantonsrat, der Regierungsrat und die obersten kantonalen Gerichte haben
+
 ihren Sitz in Solothurn.
 
 II. Amteien, Bezirke, Wahlkreise
@@ -700,6 +692,7 @@ Amtei- und Bezirksorgane
 
 und Bezirksorgane sind die Oberämter, die Amtschreibereien und die
 Gerichte der Amtei.
+
 2 Das Gesetz regelt ihre Zuständigkeit und Organisation.
 
 III. Gemeinden und Zweckverbände
@@ -710,9 +703,8 @@ Stellung und Selbständigkeit der Gemeinden
 1 Die Einwohner-, Bürger- und Kirchgemeinden sind selbständige Körperschaften
 
 des öffentlichen Rechts.
-2 Das
+2 Das Recht der Gemeinden, ihre Angelegenheiten selbständig zu regeln, ist im
 
-Recht der Gemeinden, ihre Angelegenheiten selbständig zu regeln, ist im
 Rahmen von Verfassung und Gesetz gewährleistet. Sie bestimmen ihre Organisation,
 wählen ihre Behörden, Beamten und Angestellten und erfüllen ihre Aufgaben selbständig.
 3 Jede Übertragung von neuen Aufgaben an die Gemeinden bedarf einer gesetzlichen
@@ -741,16 +733,15 @@ vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002 6686).
 11
 
 131.221
-
 Art. 47
 
 Kantonsverfassungen
 
 Bestandes-, Gebiets- und Grenzänderungen
 
-1 Die Bildung,
+1 Die
 
-Vereinigung oder Auflösung und die Änderung im Bestand und
+Bildung, Vereinigung oder Auflösung und die Änderung im Bestand und
 Gebiet der Einwohner-, Bürger- und Kirchgemeinden bedürfen der Zustimmung der
 beteiligten Gemeinden und des Kantonsrates.
 
@@ -770,7 +761,9 @@ Zusammenarbeit, Zweckverbände
 gemeinsame Anstalten errichten, Verträge mit Gemeinden innerhalb und ausserhalb
 des Kantons abschliessen und sich an öffentlichen, gemischtwirtschaftlichen und
 privaten Unternehmungen beteiligen.
-2 Die Stimmberechtigten der beteiligten Gemeinden haben Anspruch auf Mitwirkung; das Gesetz regelt die Einzelheiten.
+2 Die Stimmberechtigten der beteiligten Gemeinden haben Anspruch auf Mitwir-
+
+kung; das Gesetz regelt die Einzelheiten.
 3 Wenn regionale Aufgaben nur gemeinsam sinnvoll lösbar sind, kann das Gesetz die
 
 Gemeinden verpflichten, Zweckverbände zu bilden oder solchen beizutreten.
@@ -784,8 +777,8 @@ Zugehörigkeit, Gebietshoheit
 
 Personen.
 2 Der Gebietshoheit der Einwohnergemeinde unterstehen alle Personen, die sich im
-Gemeindegebiet aufhalten.
 
+Gemeindegebiet aufhalten.
 Art. 50
 
 Aufgaben
@@ -842,6 +835,7 @@ Grundsatz
 
 römisch-katholische, die evangelisch-reformierte und die christkatholische
 Kirche sind als Körperschaften des öffentlichen Rechts anerkannt.
+
 2 Der Kantonsrat kann andere Religionsgemeinschaften, die Gewähr der Dauer bie-
 
 ten, öffentlich-rechtlich anerkennen.
@@ -863,9 +857,8 @@ Kirchgemeinden
 anerkannten Religionsgemeinschaft. Die Kirchgemeinden erfüllen die weltlichen
 Bedürfnisse ihrer Konfession und weitere Aufgaben im Rahmen der innerkirchlichen
 Ordnung.
-2 Der Austritt aus einer anerkannten Religionsgemeinschaft
+2 Der Austritt aus einer anerkannten Religionsgemeinschaft kann jederzeit durch
 
-kann jederzeit durch
 schriftliche Mitteilung an den Kirchgemeinderat erklärt werden.
 3 Die Kirchgemeinde kann niedergelassenen Ausländern das Stimm- und Wahlrecht
 
@@ -879,7 +872,6 @@ Aufgehoben in der Volksabstimmung vom 29. Jan. 1995. Gewährleistungsbeschluss v
 13
 
 131.221
-
 Art. 56
 
 Kantonsverfassungen
@@ -912,6 +904,7 @@ Gewaltenteilung
 
 getrennt. Keine dieser Behörden darf in den durch Verfassung oder Gesetz festgelegten Wirkungskreis der anderen eingreifen.
 2 Niemand darf gleichzeitig Mitglied des Kantonsrates und des Regierungsrates oder
+
 Mitglied einer dieser Behörden und des Obergerichtes sein.
 3 Dem Kantonsrat dürfen Beamte und Angestellte der kantonalen Verwaltung, der
 
@@ -955,8 +948,7 @@ Art. 6213
 
 Amtsgelöbnis
 
-Die vom Volk oder vom Kantonsrat gewählten Mitglieder von Behörden und
-Beamten geloben bei Amtsantritt, Verfassung und Gesetz zu beachten.
+Die vom Volk oder vom Kantonsrat gewählten Mitglieder von Behörden und Beamten geloben bei Amtsantritt, Verfassung und Gesetz zu beachten.
 Art. 63
 
 Öffentlichkeit
@@ -1000,14 +992,11 @@ Kantons. Er zählt 100 Mitglieder.14
 
 Angenommen in der Volksabstimmung vom 4. März 2001. Gewährleistungsbeschluss
 vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 4 4879).
-Zweiter Satz angenommen in der Volksabstimmung vom 3. März 2002.
-Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002
-6686).
+Zweiter Satz angenommen in der Volksabstimmung vom 3. März 2002. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002 6686).
 
 15
 
 131.221
-
 Art. 67
 
 Kantonsverfassungen
@@ -1015,9 +1004,10 @@ Kantonsverfassungen
 Wahl und Sitzverteilung
 
 1 Der Kantonsrat wird nach Proporz gewählt.
-2 Die Zuteilung der Sitze an die Wahlkreise erfolgt durch Beschluss des Kantonsrates aufgrund der letzten per Stichtag nachgeführten kantonalen Bevölkerungsstatistik. Massgebend ist das Verhältnis der Einwohnerzahl der Wahlkreise zu derjenigen
-des Kantons.15
+2 Die Zuteilung der Sitze an die Wahlkreise erfolgt durch Beschluss des Kantonsra-
 
+tes aufgrund der letzten per Stichtag nachgeführten kantonalen Bevölkerungsstatistik. Massgebend ist das Verhältnis der Einwohnerzahl der Wahlkreise zu derjenigen
+des Kantons.15
 Art. 68
 
 Unabhängigkeit
@@ -1025,13 +1015,12 @@ Unabhängigkeit
 1 Die Mitglieder des Kantonsrates üben ihr Mandat frei aus.
 2 Sie müssen ihre Verbindungen zu Unternehmungen und Interessenorganisationen
 
-offenlegen.
+offen legen.
 Art. 69
 
 Organisation und Verfahren
 
-Das Gesetz regelt die Grundzüge der Organisation des Kantonsrates und des
-Geschäftsverkehrs mit dem Regierungsrat und den obersten kantonalen Gerichten.
+Das Gesetz regelt die Grundzüge der Organisation des Kantonsrates und des Geschäftsverkehrs mit dem Regierungsrat und den obersten kantonalen Gerichten.
 Art. 70
 
 Mitwirkung des Regierungsrates
@@ -1048,9 +1037,9 @@ b.
 einen Gegenstand oder eine Massnahme aus dem Geschäftsbereich von Kantonsrat, Regierungsrat oder Verwaltung zu prüfen.
 
 2 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Kantonsrates
+
 teil; sie haben beratende Stimme und können zu einer in Beratung stehenden Sache
 Anträge stellen.
-
 Art. 71
 
 Rechtsetzung
@@ -1062,6 +1051,14 @@ des Gesetzes. Er kann an der Vorbereitung der Gesetzgebung mitwirken.
 
 gesetzen und Bundesbeschlüssen in Form der Verordnung. Er kann diese Befugnis
 im Einzelfall dem Regierungsrat übertragen.
+Art. 72
+
+Staatsverträge und Konkordate
+
+1 Der Kantonsrat genehmigt unter Vorbehalt der Volksrechte die Staatsverträge und
+
+Konkordate, soweit nicht der Regierungsrat durch das Gesetz zum endgültigen
+Abschluss ermächtigt ist.
 
 15
 
@@ -1074,24 +1071,15 @@ vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 4, 2002 6686).
 
 Solothurn
 
-Art. 72
+2 Der Kantonsrat kann an der Vorbereitung wichtiger Staatsverträge und Konkordate,
 
-Staatsverträge und Konkordate
-
-1 Der Kantonsrat genehmigt unter Vorbehalt der Volksrechte die Staatsverträge und
-
-Konkordate, soweit nicht der Regierungsrat durch das Gesetz zum endgültigen
-Abschluss ermächtigt ist.
-2 Der Kantonsrat kann an der Vorbereitung wichtiger Staatsverträge und Konkor-
-
-date, die seiner Genehmigung unterliegen, teilnehmen.
+die seiner Genehmigung unterliegen, teilnehmen.
 Art. 73
 
 Planung
 
-1 Der Kantonsrat behandelt das Regierungsprogramm und
+1 Der Kantonsrat behandelt das Regierungsprogramm und den Finanzplan sowie
 
-den Finanzplan sowie
 weitere grundlegende Pläne in einzelnen Aufgabenbereichen und nimmt davon
 Kenntnis.
 2 Er kann über die Weiterführung der Planung Grundsatzbeschlüsse fassen und dem
@@ -1161,15 +1149,15 @@ a.
 
 übt die Oberaufsicht aus über alle Behörden und Organe, die kantonale Aufgaben wahrnehmen;
 
+b.
+
+kann den Departementen ständige beratende Fachkommissionen beigeben;
+
 17
 
 131.221
 
 Kantonsverfassungen
-
-b.
-
-kann den Departementen ständige beratende Fachkommissionen beigeben;
 
 c.
 
@@ -1198,6 +1186,7 @@ richtet, Stellung nehmen.
 
 2 Weitere Zuständigkeiten können dem Kantonsrat durch Gesetz eingeräumt werden.
 3 Durch die Gesetzgebung ist die Erteilung wichtiger Konzessionen dem Kantonsrat
+
 zu übertragen.
 
 III. Regierungsrat und Verwaltung
@@ -1220,9 +1209,9 @@ Regierungsaufgaben
 
 Kantonsrates, die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und
 koordiniert die staatlichen Tätigkeiten.
-2 Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen
-Finanzplan. Am Ende der Amtsperiode berichtet er dem Kantonsrat über die Ausführung.
+2 Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen Fi-
 
+nanzplan. Am Ende der Amtsperiode berichtet er dem Kantonsrat über die Ausführung.
 Art. 79
 
 Rechtsetzung
@@ -1230,6 +1219,7 @@ Rechtsetzung
 1 Der Regierungsrat leitet das Vorverfahren der Verfassungs- und Gesetzgebung. Der
 
 Kantonsrat kann in einzelnen Fällen Ausnahmen vorsehen.
+
 16
 17
 
@@ -1246,11 +1236,13 @@ heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 199
 Solothurn
 
 2 Der Regierungsrat erlässt Verordnungen auf der Grundlage und im Rahmen der
-Gesetze, Staatsverträge und Konkordate.
-3 25 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat beschlos-
 
-sene Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage
-an den Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.
+Gesetze, Staatsverträge und Konkordate.
+3 17 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat beschlosse-
+
+ne Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch
+durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage an den
+Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.18
 4 Der Regierungsrat kann überdies Verordnungen erlassen, um eingetretenen oder
 
 unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie
@@ -1264,9 +1256,9 @@ Finanzbefugnisse
 Franken und jährlich wiederkehrende Ausgaben bis zum Betrag von 10 000 Franken
 beschliessen.
 2 Er kann Anleihen aufnehmen und erneuern.
-3 Er verfügt über das Finanzvermögen.
+3 Er verfügt über das Finanzvermögen. Finanzielle Beteiligungen an privatrecht-
 
-Finanzielle Beteiligungen an privatrechtlichen Unternehmungen unterstehen den Bestimmungen über die Ausgabenbefugnis,
+lichen Unternehmungen unterstehen den Bestimmungen über die Ausgabenbefugnis,
 wenn sie nicht ausschliesslich der Kapitalanlage dienen.
 Art. 81
 
@@ -1305,10 +1297,12 @@ e.
 
 nimmt Wahlen vor, soweit diese nicht anderen Organen übertragen sind;
 
-f.18 verleiht das Kantonsbürgerrecht.
-
+f.19 verleiht das Kantonsbürgerrecht.
 18
+19
 
+Angenommen in der Volksabstimmung vom 29. Juni 2003. Gewährleistungsbeschluss
+vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 3, 2003 8087).
 Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
 
@@ -1336,8 +1330,7 @@ Zuständigkeit in Verwaltungsfragen selbständig entscheiden.
 2 Jedes Mitglied des Regierungsrates steht einem oder mehreren Departementen vor.
 3 Jede Verfügung eines Departementes kann durch Beschwerde an das Verwaltungs-
 
-gericht weitergezogen werden, wenn nicht das Gesetz eine andere Behörde als
-zuständig erklärt oder das Departement zur endgültigen Erledigung der Beschwerde
+gericht weitergezogen werden, wenn nicht das Gesetz eine andere Behörde als zuständig erklärt oder das Departement zur endgültigen Erledigung der Beschwerde
 ermächtigt.
 Art. 85
 
@@ -1368,16 +1361,20 @@ Art. 86
 Organisation und Verfahren
 
 Das Gesetz regelt
+
+20
+
+20
+
 a.
 
 die Grundlage der Organisation des Regierungsrates und der Departemente;
 
-b.19 die Grundzüge des Dienstrechts;
+b.20
+
+die Grundzüge des Dienstrechts;
+
 c.
-
-19
-
-20
 
 das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
@@ -1489,9 +1486,10 @@ Polizei.
 
 Kantonsverfassungen
 
-3 Das Gesetz regelt die richterliche Funktion der Untersuchungsrichter und die
-Befugnis von Verwaltungsbehörden, Bussen zu verfügen.
+3 Das
 
+Gesetz regelt die richterliche Funktion der Untersuchungsrichter und die
+Befugnis von Verwaltungsbehörden, Bussen zu verfügen.
 Art. 91
 
 Verwaltungsgerichtsbarkeit
@@ -1527,8 +1525,7 @@ Art. 92
 
 Ordnung und Sicherheit
 
-Kanton und Einwohnergemeinden gewährleisten die öffentliche Ordnung und
-Sicherheit.
+Kanton und Einwohnergemeinden gewährleisten die öffentliche Ordnung und Sicherheit.
 Art. 93
 
 Katastrophen- und Kriegsvorsorge
@@ -1558,7 +1555,6 @@ Organisationen für hilfebedürftige Menschen.
 2 Sie können Vorsorge- und Fürsorgeeinrichtungen schaffen oder unterstützen. Sie
 
 fördern Vorkehren zur Selbsthilfe.
-
 22
 
 131.221
@@ -1612,9 +1608,10 @@ c.
 Sozialversicherungen selber führen.
 
 2 Die Kranken- und Unfallversicherung ist obligatorisch.
-3 Die Versicherung der Gebäude gegen Feuer und Elementarschäden ist obligato-
+3 Die Versicherung der Gebäude gegen Feuer und Elementarschäden ist obligatorisch
 
-risch und Sache der Solothurnischen Gebäudeversicherung. Der Kanton kann weitere Sachversicherungen durch Gesetz obligatorisch erklären.
+und Sache der Solothurnischen Gebäudeversicherung. Der Kanton kann weitere
+Sachversicherungen durch Gesetz obligatorisch erklären.
 
 III. Gesundheit
 Art. 100
@@ -1675,8 +1672,7 @@ Grundsätze des Schulwesens
 le. Das Gesetz regelt Rechte und Pflichten.
 2 Jeder Schüler hat Anspruch auf eine seinen geistigen, seelischen und körperlichen
 
-Fähigkeiten angemessene Bildung. Das Unterrichtsangebot ist für beide Geschlechter
-gleich.
+Fähigkeiten angemessene Bildung. Das Unterrichtsangebot ist für beide Geschlechter gleich.
 3 Der Schulbesuch ist innerhalb der gesetzlich festgelegten Dauer obligatorisch.
 
 Art. 105
@@ -1687,6 +1683,7 @@ Art. 105
 
 Einwohnergemeinden errichten und führen die Volksschulen. Der Kanton
 beteiligt sich an den Kosten.
+
 2 Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
 3 Alle öffentlichen Schulen stehen unter der Aufsicht des Kantons.
 
@@ -1717,8 +1714,8 @@ ein.
 Solothurn
 
 2 Er kann mit anderen Kantonen und Körperschaften Ausbildungsstätten errichten
-und führen.
 
+und führen.
 Art. 108
 
 Privatschulen
@@ -1800,8 +1797,8 @@ Art. 117
 
 Energieversorgung
 
-Kanton und Gemeinden können Massnahmen treffen zur Sicherstellung einer
-umweltgerechten und wirtschaftlichen Versorgung mit Energie und zu ihrer sparsamen Verwendung.
+Kanton und Gemeinden können Massnahmen treffen zur Sicherstellung einer umweltgerechten und wirtschaftlichen Versorgung mit Energie und zu ihrer sparsamen
+Verwendung.
 
 VI. Raumordnung und Verkehr
 Art. 118
@@ -1821,9 +1818,7 @@ Verkehrswesen
 
 1 Kanton und Einwohnergemeinden ordnen das Verkehrs- und Strassenwesen.
 2 Sie fördern gemeinsam den öffentlichen Verkehr.
-3 Sie sorgen für eine umweltgerechte und volkswirtschaftlich
-
-möglichst günstige
+3 Sie sorgen für eine umweltgerechte und volkswirtschaftlich möglichst günstige
 
 Verkehrsordnung.
 
@@ -1836,6 +1831,7 @@ Ziele der kantonalen Wirtschaftspolitik
 
 Kanton strebt eine leistungsfähige Wirtschaft und einen höchstmöglichen
 Beschäftigungsgrad an, indem er günstige Rahmenbedingungen gewährleistet.
+
 2 Er fördert eine strukturell und regional ausgewogene Entwicklung der Wirtschaft.
 
 26
@@ -1893,14 +1889,13 @@ Privatrechte bleiben vorbehalten.
 2 Die Regalien geben dem Kanton das ausschliessliche Recht zur wirtschaftlichen
 
 Betätigung und Nutzung. Er kann diese Rechte selber ausüben oder auf Dritte übertragen.
-Art. 12720
+Art. 12721
 Art. 128
 
 Wirtschaftspolizeiliche Vorschriften
 
 Kanton und Einwohnergemeinden können für eine geordnete Ausübung von wirtschaftlichen Tätigkeiten Vorschriften erlassen.
-
-20
+21
 
 Aufgehoben in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
@@ -1931,8 +1926,8 @@ Finanzpolitische Grundsätze
 Die laufende Rechnung soll in der Regel ausgeglichen sein.
 2 Der Kanton stimmt seine Finanzplanung auf die öffentlichen Aufgaben ab.
 3 Alle Aufgaben, Einnahmen und Ausgaben sind zum voraus und periodisch auf ihre
-Notwendigkeit, Zweckmässigkeit und finanziellen Auswirkungen hin zu überprüfen.
 
+Notwendigkeit, Zweckmässigkeit und finanziellen Auswirkungen hin zu überprüfen.
 Art. 131
 
 Beschaffung der Mittel
@@ -2032,15 +2027,15 @@ Grundsätze der Steuererhebung
 1 Alle Steuerpflichtigen sollen im Verhältnis ihrer Mittel an die Ausgaben des Kan-
 
 tons beitragen. Ausserordentliche und nicht periodische Einkünfte können getrennt
-vom übrigen Einkommen besteuert werden.21 Der Leistungswille des einzelnen und
+vom übrigen Einkommen besteuert werden.22 Der Leistungswille des einzelnen und
 die wirtschaftliche Leistungsfähigkeit müssen erhalten bleiben.
 2 Die Steuern der natürlichen Personen sind so zu bemessen, dass durch die Ehe-
 
-schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.22
+schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.23
 3 Bei der Besteuerung von Einkommen und Vermögen sind die Grundsätze einer
+
 angemessenen Progression anzuwenden. Diese Grundsätze können auch auf andere
 Steuern angewendet werden. Die kalte Progression ist periodisch auszugleichen.
-
 Art. 134
 
 Steuererleichterungen
@@ -2071,11 +2066,10 @@ Art. 135
 Notzeiten
 
 In Zeiten der Not kann zur Erfüllung ausserordentlicher Staatsaufgaben von den
-ordentlichen Grundsätzen der Steuererhebung abgewichen werden, jedoch nur
-befristet und auf dem Weg der Gesetzgebung.
+ordentlichen Grundsätzen der Steuererhebung abgewichen werden, jedoch nur befristet und auf dem Weg der Gesetzgebung.
 
-21
 22
+23
 
 Fassung des zweiten Satzes angenommen in der Volksabstimmung vom 12. Juni 1994.
 Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 2 I 969).
@@ -2085,7 +2079,6 @@ vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 4 I 565).
 29
 
 131.221
-
 Art. 136
 
 Kantonsverfassungen
@@ -2112,10 +2105,10 @@ Teilrevision
 
 Bestimmungen über die Volksbegehren.
 2 Der Kantonsrat beschliesst die Teilrevision der Verfassung nach zweimaliger, im
-Abstand von mindestens einem Monat durchgeführter Beratung.
-3 Der Kantonsrat kann Volksabstimmungen über Grundsatzfragen mit
 
-oder ohne
+Abstand von mindestens einem Monat durchgeführter Beratung.
+3 Der Kantonsrat kann Volksabstimmungen über Grundsatzfragen mit oder ohne
+
 Varianten veranlassen. Er kann die Vorlage als Ganzes oder in Teilen, mit oder ohne
 Varianten, dem Volk gleichzeitig zur Abstimmung unterbreiten.
 Art. 139
@@ -2134,7 +2127,9 @@ b.
 der Kantonsrat oder ein Verfassungsrat die Revision vorbereiten soll.
 
 Die Volksabstimmung findet innert sechs Monaten nach Einreichung der Volksinitiative oder nach dem Beschluss des Kantonsrates statt.
-2 Beschliesst das Volk die Totalrevision der Kantonsverfassung durch einen Verfassungsrat, so ist dieser nach den Vorschriften über die Kantonsratswahlen, jedoch
+2 Beschliesst das Volk die Totalrevision der Kantonsverfassung durch einen Verfas-
+
+sungsrat, so ist dieser nach den Vorschriften über die Kantonsratswahlen, jedoch
 unter Ausschluss der Unvereinbarkeitsvorschriften, ohne Verzug zu wählen.
 3 Die Revisionsbehörde kann Volksabstimmungen über Grundsatzfragen mit oder
 
@@ -2165,10 +2160,9 @@ Art. 141
 
 Aufhebung bisherigen Rechts
 
-1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188723 ist aufgehoben.
+1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188724 ist aufgehoben.
 
-Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur
-Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
+Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
 2 Bestimmungen im bisherigen Recht, die der vorliegenden Verfassung widerspre-
 
 chen, sind aufgehoben.
@@ -2180,15 +2174,15 @@ Beschränkte Weitergeltung bisherigen Rechts
 
 Verfassung nicht mehr zulässigen Verfahren geschaffen worden sind, gelten weiter;
 Änderungen richten sich nach dieser Verfassung.
-2 Ermächtigungen an den Kantonsrat und den Regierungsrat zur Ausgabenbewilligung, welche dieser Verfassung widersprechen, entfallen spätestens nach Ablauf von
-fünf Jahren.
+2 Ermächtigungen an den Kantonsrat und den Regierungsrat zur Ausgabenbewilli-
 
+gung, welche dieser Verfassung widersprechen, entfallen spätestens nach Ablauf von
+fünf Jahren.
 Art. 143
 
 Erlass neuen Rechts
 
-Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu
-ändern, so muss dies ohne Verzug geschehen. Bestehendes Recht ist auf seine Übereinstimmung mit den Grundrechten, insbesondere der Rechtsgleichheit, zu überprüfen.
+Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu ändern, so muss dies ohne Verzug geschehen. Bestehendes Recht ist auf seine Übereinstimmung mit den Grundrechten, insbesondere der Rechtsgleichheit, zu überprüfen.
 Art. 144
 
 Ausübung der Volksrechte
@@ -2199,24 +2193,22 @@ Bestimmungen über die Volksrechte nach einer Verordnung des Kantonsrates.
 2 Nach der Verfassung vom 23. Oktober 1887 zulässige Volksbegehren können noch
 
 bis zum 30. Juni 1989 eingereicht werden.
+Art. 145
 
-23
+Amtsperioden
+
+Die Amtsperioden der Behörden und der Beamten des Kantons und der Gemeinden
+richten sich längstens bis zum Jahre 1997 nach bisherigem Recht.
+24
 
 Amtliche Sammlung der Gesetze und Verordnungen des Kantons Solothurn [GS 60 47]
 
 31
 
 131.221
-
-Art. 145
+Art. 146
 
 Kantonsverfassungen
-
-Amtsperioden
-
-Die Amtsperioden der Behörden und der Beamten des Kantons und der Gemeinden
-richten sich längstens bis zum Jahre 1997 nach bisherigem Recht.
-Art. 146
 
 Einbürgerungsgesuche
 
@@ -2229,8 +2221,11 @@ Kriminalgericht
 
 zwei Oberrichtern und drei ständigen Laienrichtern. Die erste Amtsperiode endet
 1993.
-2 Bis zur Anpassung der gesetzlichen Bestimmungen regelt das Obergericht die
+2 Bis
+
+zur Anpassung der gesetzlichen Bestimmungen regelt das Obergericht die
 Organisation und das Verfahren.
+
 3 Strafverfahren, die am 1. Januar 1988 beim Schwurgericht hängig sind, richten sich
 
 nach altem Recht.
@@ -2248,7 +2243,7 @@ b.
 
 Ehegatten sowie Ehegatten von Geschwistern.
 
-Art. 14924
+Art. 14925
 
 Privatisierung der Kantonalbank
 
@@ -2257,14 +2252,17 @@ Privatisierung der Kantonalbank
 Solothurner Kantonalbank wird in eine privatrechtliche Aktiengesellschaft
 überführt, an der sich der Kanton höchstens als Minderheitsaktionär beteiligen darf.
 Der Regierungsrat trifft abschliessend alle dazu notwendigen Entscheide.
-2 Der Regierungsrat kann einzelne Entscheide unter Vorbehalt des Genehmigungsrechtes an den ausserordentlichen Bankrat der Solothurner Kantonalbank delegieren.
 
-24
+2 Der Regierungsrat kann einzelne Entscheide unter Vorbehalt des Genehmigungs-
+
+rechtes an den ausserordentlichen Bankrat der Solothurner Kantonalbank delegieren.
+
+25
 
 32
 
-Angenommen in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss
-vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
+Angenommen in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
+14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
 
 131.221
 
@@ -2296,7 +2294,8 @@ Arbeitsgerichte 891d
 Arbeitsplatzwahl, freie 172
 Aufgaben, öffentliche
 – Bindung an Verfassung und Gesetz 51
-– Rechtsgleichheit und Verhältnismässigkeit 51
+– Rechtsgleichheit und Verhältnismässigkeit
+51
 – Treu und Glauben 52
 Ausbildungsbeiträge 110
 Ausgaben
@@ -2474,10 +2473,10 @@ Kantonsrat
 – Beschwerdeinstanz 761e
 – Kompetenzkonflikte 761f
 – Mitwirkungsrecht nach BV 761g
+– Vernehmlassungsrecht 761h
 
 Solothurn
 
-– Vernehmlassungsrecht 761h
 – Konzessionen 763
 – Ungültigerklärung einer Volksinitiative
 31
@@ -2522,10 +2521,9 @@ Medienfreiheit 121
 Meinungsfreiheit 111
 Meinungsbildung, Mitwirkung bei der 38 ff.
 Menschenwürde, Schutz 6
+Mittel, Beschaffung 131
 
 131.221
-
-Mittel, Beschaffung 131
 Naturschutz 115
 Niederlassungsfreiheit 15
 Notzeiten
@@ -2577,7 +2575,6 @@ Regierungsrat
 35
 
 131.221
-
 – weitere Kompetenzen
 – öffentliche Ordnung und Sicherheit
 821a
@@ -2678,8 +2675,8 @@ Vernehmlassungen 39
 – Recht zur Stellungnahme 392
 – Zugänglichkeit 393
 Verordnungen
-– Zuständigkeit des RR 792
-– Vetorecht des KR 793
+– Zuständigkeit des Regierungsrates 792
+– Vetorecht des Kantonsrates 793
 – Notrechtliche 794
 
 Solothurn
@@ -2709,7 +2706,6 @@ Volksrechte 24 ff.
 – Ausübung 144
 
 131.221
-
 Volkswahlen 27
 Wahlen
 – durch den Kantonsrat 75
