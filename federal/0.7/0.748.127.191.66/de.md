@@ -4,15 +4,14 @@ sr: "0.748.127.191.66"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/892_892_892"
 title: "Abkommen vom 4. Februar 1986 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Bahrain über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "2000-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/892_892_892/20000927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-892_892_892-20000927-de-pdf-a.pdf"
+version: "2001-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/892_892_892/20011208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-892_892_892-20011208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.748.127.191.66
-
 Übersetzung1
 
+0.748.127.191.66
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft
 und dem Staat Bahrain über den Luftlinienverkehr
@@ -20,11 +19,11 @@ Abgeschlossen am 4. Februar 1986
 Von der Bundesversammlung genehmigt am 9. Juni 19872
 In Kraft getreten durch Notenaustausch am 25. Dezember 1993
 
-(Stand am 21. Februar 2006)
+(Stand am 16. September 2003)
 
 Da die Schweiz und Bahrain
 Vertragsparteien des am 7. Dezember 19443 in Chikago zur Unterzeichnung aufgelegten Übereinkommens über die internationale Zivilluftfahrt sind,
-um die internationale Zusammenarbeit auf dem Gebiete des Luftverkehrs zu entwickeln, und um für die Errichtung regelmässiger Luftverkehrslinien die notwendige
+um die internationale Zusammenarbeit auf dem Gebiete des Luftverkehrs zu entwikkeln, und um für die Errichtung regelmässiger Luftverkehrslinien die notwendige
 Grundlage zu schaffen,
 haben der Schweizerische Bundesrat und die Regierung von Bahrain ihre zu diesem
 Zweck gehörig ausgewiesenen Bevollmächtigten bezeichnet, die folgendes vereinbart haben:
@@ -36,48 +35,43 @@ Begriffe
 a.
 
 der Ausdruck «Übereinkommen von Chikago» das am 7. Dezember 1944 in
-Chikago zur Unterzeichnung aufgelegte Übereinkommen über die internationale Zivilluftfahrt, einschliesslich jedes nach Artikel 90 dieses Übereinkommens angenommenen Anhangs und aller nach Artikel 90 und 94 angenommener Änderungen der Anhänge oder des Übereinkommens, soweit
-diese Anhänge und Änderungen für beide Vertragsparteien anwendbar sind;
+Chikago zur Unterzeichnung aufgelegte Übereinkommen über die intemationale Zivilluftfahrt, einschliesslich jedes nach Artikel 90 dieses Übereinkommens angenommenen Anhangs und aller nach Artikel 90 und 94 angenommener Änderungen der Anhänge oder des Übereinkommens, soweit diese Anhänge und Änderungen für beide Vertragsparteien anwendbar sind;
 
-b.4 der Ausdruck «Luftfahrtbehörden» im Fall der Schweiz, das Bundesamt für
-Zivilluftfahrt und im Falle von Bahrain, das Verkehrsministerium, vertreten
-durch das Amt für Zivilluftfahrtangelegenheiten, oder in beiden Fällen jede
-Person oder Organisation, die ermächtigt ist, die gegenwärtig diesen Behörden obliegenden Aufgaben auszuüben;
+b.
+
+der Ausdruck «Luftfahrtbehörden» im Fall der Schweiz das Bundesamt für
+Zivilluftfahrt und im Fall von Bahrain, die Direktion für Zivilluftfahrt oder
+in beiden Fällen jede Person oder Organisation, die ermächtigt ist, die gegenwärtig diesen Behörden obliegenden Aufgaben auszuüben;
+
 c.
 
 der Ausdruck «bezeichnetes Unternehmen» ein Luftverkehrsunternehmen,
 das eine der Vertragsparteien nach Artikel 5 dieses Abkommens bezeichnet
 hat, um die vereinbarten Luftverkehrslinien zu betreiben;
 
+d.
+
+der Ausdruck «Tarif» die Preise, die für die Beförderung von Fluggästen,
+Gepäck und Fracht bezahlt werden müssen, sowie die Bedingungen, unter
+welchen sie anzuwenden sind, einschliesslich Kommissionen und andere zusätzliche Entschädigungen für die Vermittlung oder den Verkauf von Beför-
+
 AS 1994 892; BBl 1986 III 473
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung. Die Änd. sind Übersetzungen des englischen
-Originaltextes.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. d des BB vom 9. Juni 1987 (AS 1987 1626)
 3
 SR 0.748.0
-4
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
 
 1
 
 0.748.127.191.66
-d.
 
 Luftfahrt
 
-der Ausdruck «Tarif» die Preise, die für die Beförderung von Fluggästen,
-Gepäck und Fracht bezahlt werden müssen, sowie die Bedingungen, unter
-welchen sie anzuwenden sind, einschliesslich Kommissionen und andere
-zusätzliche Entschädigungen für die Vermittlung oder den Verkauf von
-Beförderungsscheinen, ausgenommen Entschädigungen und Bedingungen
-für die Beförderung von Postsendungen.
-
-2. Der Anhang ist Bestandteil dieses Abkommens. Jede Bezugnahme auf das
-Abkommen schliesst den Anhang mit ein, sofern nicht ausdrücklich etwas anderes
-bestimmt ist.
+derungsscheinen, ausgenommen Entschädigungen und Bedingungen für die
+Beförderung von Postsendungen.
+2. Der Anhang ist Bestandteil dieses Abkommens. Jede Bezugnahme auf das Abkommen schliesst den Anhang mit ein, sofern nicht ausdrücklich etwas anderes bestimmt ist.
 Art. 2
 
 Erteilung von Rechten
@@ -103,21 +97,15 @@ aufzunehmen und abzusetzen, die für Punkte im Gebiet der anderen Vertragspartei
 d.
 
 das Recht, auf dem Gebiet von dritten Staaten an den im Anhang zu diesem
-Abkommen festgelegten Punkten Fluggäste, Gepäck, Fracht und Postsendungen aufzunehmen und abzusetzen, die für die im Anhang zu diesem
-Abkommen festgelegten Punkte im Gebiet der anderen Vertragspartei
-bestimmt sind oder von solchen Punkten kommen.
+Abkommen festgelegten Punkten Fluggäste, Gepäck, Fracht und Postsendungen aufzunehmen und abzusetzen, die für die im Anhang zu diesem Abkommen festgelegten Punkte im Gebiet der anderen Vertragspartei bestimmt
+sind oder von solchen Punkten kommen.
 
 3. Keine Bestimmung dieses Artikels berechtigt das bezeichnete Unternehmen einer
 Vertragspartei, auf dem Gebiet der anderen Vertragspartei gegen Entgelt Fluggäste,
 Gepäck, Fracht und Postsendungen aufzunehmen, die nach einem anderen Punkt im
 Gebiet dieser anderen Vertragspartei bestimmt sind.
-4. Wenn das bezeichnete Unternehmen einer Vertragspartei aufgrund eines bewaffneten Konfliktes, politischer Unruhen oder Entwicklungen oder besonderer und
-ungewöhnlicher Umstände nicht in der Lage ist, eine Linie auf der üblicherweise
-beflogenen Strecke zu betreiben, so bemüht sich die andere Vertragspartei, die
-Weiterführung einer solchen Linie durch entsprechende Anpassungen der Strecke zu
-erleichtern sowie während dieser Zeit die notwendigen Rechte zur Erleichterung
-eines lebensfähigen Betriebes zu gewähren, unter Vorbehalt der vorgängigen
-Zustimmung der Luftfahrtbehörden der besagten anderen Vertragspartei.
+4. Wenn das bezeichnete Unternehmen einer Vertragspartei aufgrund eines bewaffneten Konfliktes, politischer Unruhen oder Entwicklungen oder besonderer und ungewöhnlicher Umstände nicht in der Lage ist, eine Linie auf der üblicherweise beflogenen Strecke zu betreiben, so bemüht sich die andere Vertragspartei, die Weiterführung einer solchen Linie durch entsprechende Anpassungen der Strecke zu erleichtern sowie während dieser Zeit die notwendigen Rechte zur Erleichterung
+eines lebensfähigen Betriebes zu gewähren, unter Vorbehalt der vorgängigen Zustimmung der Luftfahrtbehörden der besagten anderen Vertragspartei.
 
 2
 
@@ -131,10 +119,7 @@ Ausübung der Rechte
 
 1. Die bezeichneten Unternehmen haben für den Betrieb der vereinbarten Linien
 zwischen den Gebieten der Vertragsparteien gleiche und angemessene Möglichkeiten.
-2. Das bezeichnete Unternehmen jeder Vertragspartei nimmt Rücksicht auf die
-Interessen des bezeichneten Unternehmens der anderen Vertragspartei, um die
-vereinbarten Linien dieses letztgenannten Unternehmens nicht ungerechtfertigt zu
-beeinträchtigen.
+2. Das bezeichnete Unternehmen jeder Vertragspartei nimmt Rücksicht auf die Interessen des bezeichneten Unternehmens der anderen Vertragspartei, um die vereinbarten Linien dieses letztgenannten Unternehmens nicht ungerechtfertigt zu beeinträchtigen.
 3. Die vereinbarten Linien haben als wesentliches Ziel, ein Beförderungsangebot zu
 gewährleisten, das der Verkehrsnachfrage zwischen dem Gebiet der Vertragspartei,
 die das Unternehmen bezeichnet hat, und den auf den festgelegten Strecken angeflogenen Punkten entspricht.
@@ -164,112 +149,93 @@ Anwendung von Gesetzen und Verordnungen
 1. Die Gesetze und Verordnungen einer Vertragspartei, die in ihrem Gebiet den
 Einflug und den Wegflug der in der internationalen Luftfahrt verwendeten Luftfahrzeuge oder die Flüge dieser Luftfahrzeuge über dem genannten Gebiet regeln, sind
 auf das bezeichnete Unternehmen der anderen Vertragspartei anwendbar.
-2. Die Gesetze und Verordnungen einer Vertragspartei, die die Einreise in ihr
-Gebiet, den Aufenthalt und die Ausreise von Fluggästen, Besatzungen, Gepäck,
-Fracht oder Postsendungen regeln – wie namentlich diejenigen über die Formalitäten
-für die Einreise, die Ausreise, die Auswanderung und die Einwanderung, über den
-Zoll und die gesundheitspolizeilichen Massnahmen – sind auf die Fluggäste, Besatzungen, Gepäck, Fracht oder Postsendungen, die durch die Luftfahrzeuge des
-bezeichneten Unternehmens der anderen Vertragspartei befördert werden, anwendbar, während diese Personen und Sachen sich in dem genannten Gebiet befinden.
-
+2. Die Gesetze und Verordnungen einer Vertragspartei, die die Einreise in ihr Gebiet, den Aufenthalt und die Ausreise von Fluggästen, Besatzungen, Gepäck, Fracht
+oder Postsendungen regeln – wie namentlich diejenigen über die Formalitäten für
+die Einreise, die Ausreise, die Auswanderung und die Einwanderung, über den Zoll
+und die gesundheitspolizeilichen Massnahmen – sind auf die Fluggäste, Besatzungen, Gepäck, Fracht oder Postsendungen, die durch die Luftfahrzeuge des bezeichneten Unternehmens der anderen Vertragspartei befördert werden, anwendbar, während diese Personen und Sachen sich in dem genannten Gebiet befinden.
+3. Keine Vertragspartei darf ihrem eigenen Unternehmen im Vergleich mit dem bezeichneten Unternehmen der anderen Vertragspartei bei der Anwendung der in diesem Artikel erwähnten Gesetze und Verordnungen eine Vorzugsstellung einräumen.
 3
 
 0.748.127.191.66
 
-Luftfahrt
+Art. 4bis 4
 
-3. Keine Vertragspartei darf ihrem eigenen Unternehmen im Vergleich mit dem
-bezeichneten Unternehmen der anderen Vertragspartei bei der Anwendung der in
-diesem Artikel erwähnten Gesetze und Verordnungen eine Vorzugsstellung einräumen.
-Art. 4bis 5
+Luftfahrt
 
 Sicherheit der Luftfahrt
 
 1. Die Vertragsparteien bekräftigen, in Übereinstimmung mit ihren Rechten und
 Pflichten nach internationalem Recht, dass ihre gegenseitige Verpflichtung, die
-Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, ein integrierender Bestandteil dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte
-und Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens
-über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 19636 in Tokio, den Bestimmungen des
-Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 19707 in Den Haag sowie den Bestimmungen des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen
-die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 19718 in Montreal,
-den Bestimmungen des dazugehörigen Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen die der internationalen Zivilluftfahrt dienen,
-unterzeichnet am 24. Februar 19889 in Montreal sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.10
-2. Die Vertragsparteien gewähren sich gegenseitig auf Ersuchen hin jede erforderliche Unterstützung, um Handlungen zur widerrechtlichen Inbesitznahme von zivilen Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit
-solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, gegen Flughäfen
-und Einrichtungen der Flugsicherung sowie jede andere Bedrohung der Sicherheit
-der Zivilluftfahrt zu verhindern.
+Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, Bestandteil
+dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte und Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien insbesondere in
+Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet
+am 14. September 19635 in Tokio, den Bestimmungen des Übereinkommens zur
+Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet
+am 16. Dezember 19706 in Den Haag.
+2. Die Vertragsparteien gewähren sich gegenseitig auf Ersuchen hin jede erforderliche Unterstützung, um Handlungen zur widerrechtlichen Inbesitznahme von zivilen
+Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, gegen Flughäfen und
+Einrichtungen der Flugsicherung sowie jede andere Bedrohung der Sicherheit der
+Zivilluftfahrt zu verhindern.
 3. Die Vertragsparteien handeln in ihren gegenseitigen Beziehungen in Übereinstimmung mit den von der Internationalen Zivilluftfahrt-Organisation aufgestellten
-und als Anhänge zum Übereinkommen bezeichneten Sicherheitsbestimmungen,
-soweit solche Sicherheitsbestimmungen für die Vertragsparteien anwendbar sind.
-Sie verlangen, dass bei ihnen eingetragene Luftfahrzeughalter oder Luftfahrzeughalter, die den Hauptsitz ihrer geschäftlichen Beziehungen oder ihren dauernden Aufenthalt in ihrem Gebiet haben und Flughafenhalter in ihrem Gebiet in Übereinstimmung mit solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
+und als Anhänge zum Übereinkommen bezeichneten Sicherheitsbestimmungen, soweit solche Sicherheitsbestimmungen für die Vertragsparteien anwendbar sind. Sie
+verlangen, dass bei ihnen eingetragene Luftfahrzeughalter oder Luftfahrzeughalter,
+die den Hauptsitz ihrer geschäftlichen Beziehungen oder ihren dauernden Aufenthalt
+in ihrem Gebiet haben und Flughafenhalter in ihrem Gebiet in Übereinstimmung mit
+solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
 4. Jede Vertragspartei erklärt sich damit einverstanden, dass solche Luftfahrzeughalter zur Einhaltung der in Absatz 3 hiervor enthaltenen Bestimmungen über die
-5
-6
-7
-8
-9
-10
-
-4
-
-Eingefügt durch Notenaustausch vom 17. Febr./5. März 1997 (AS 2002 510).
-SR 0.748.710.1
-SR 0.748.710.2
-SR 0.748.710.3
-SR 0.748.710.31
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-
-Luftlinienverkehr – Abk. mit Bahrain
-
-0.748.127.191.66
-
 Sicherheit der Luftfahrt aufgefordert werden, die von der anderen Vertragspartei für
-die Einreise in ihr Gebiet, die Ausreise oder den Aufenthalt im Gebiet dieser anderen
-Vertragspartei verlangt werden. Jede Vertragspartei stellt sicher, dass in ihrem
+die Einreise in ihr Gebiet, die Ausreise oder den Aufenthalt im Gebiet dieser anderen Vertragspartei verlangt werden. Jede Vertragspartei stellt sicher, dass in ihrem
 Gebiet zweckmässige Massnahmen wirkungsvoll angewandt werden, um Luftfahrzeuge zu schützen und Fluggäste, Besatzungsmitglieder, Handgepäck, Gepäck,
 Fracht und Bordvorräte vor und während des Besteigens der Luftfahrzeuge oder der
 Beladung zu kontrollieren. Jede Vertragspartei überprüft des Weitern wohlwollend
 jedes Begehren der anderen Vertragspartei um vernünftige Sondersicherheitsmassnahmen, um eine bestimmte Gefahr abzuwenden.
 5. Bei einem Zwischenfall oder der Gefahr eines Zwischenfalls für eine widerrechtliche Inbesitznahme eines zivilen Luftfahrzeuges oder bei anderen widerrechtlichen
 Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, der Flughäfen oder Flugsicherungsanlagen unterstützen sich die
-beiden Vertragsparteien, indem sie den gegenseitigen Verkehr und andere zweckmässige Massnahmen erleichtern, die geeignet sind, einen solchen Zwischenfall oder
+beiden Vertragsparteien, indem sie den gegenseitigen Verkehr und andere zweck-
+
+4
+5
+6
+
+4
+
+Eingefügt durch Notenaustausch vom 17. Febr./5. März 1997 (AS 2002 510).
+SR 0.748.710.1
+SR 0.748.710.2
+
+Luftlinienverkehr – Abk. mit Bahrain
+
+0.748.127.191.66
+
+mässige Massnahmen erleichtern, die geeignet sind, einen solchen Zwischenfall oder
 eine solche Bedrohung schnell und sicher zu beenden.
 Art. 5
 
 Bezeichnung und Betriebsbewilligung
 
-1. Jede Vertragspartei hat das Recht, ein oder mehrere Luftverkehrsunternehmen für
-den Betrieb der vereinbarten Linien zu bezeichnen. Diese Bezeichnung ist Gegenstand einer schriftlichen Anzeige zwischen den Luftfahrtbehörden der beiden Vertragsparteien.11
+1. Jede Vertragspartei hat das Recht, ein Luftverkehrsunternehmen für den Betrieb
+der vereinbarten Linien zu bezeichnen. Diese Bezeichnung ist Gegenstand einer
+schriftlichen Anzeige zwischen den Luftfahrtbehörden der beiden Vertragsparteien.
 2. Die Luftfahrtbehörden, die die Anzeige der Bezeichnung erhalten haben, erteilen
 unter Vorbehalt der Bestimmungen der Absätze 3 und 4 dieses Artikels dem von der
 anderen Vertragspartei bezeichneten Unternehmen ohne Verzug die notwendige
 Betriebsbewilligung.
 3. Die Luftfahrtbehörden der einen Vertragspartei können von dem Unternehmen,
 das die andere Vertragspartei bezeichnet hat, den Nachweis verlangen, dass es in der
-Lage ist, die Bedingungen zu erfüllen, die nach den von diesen Behörden üblicherweise angewandten Gesetzen und Verordnungen in Übereinstimmung mit den
-Bestimmungen des Übereinkommens von Chikago für den Betrieb der internationalen Luftverkehrslinien vorgeschrieben werden.
+Lage ist, die Bedingungen zu erfüllen, die nach den von diesen Behörden üblicherweise angewandten Gesetzen und Verordnungen in Übereinstimmung mit den Bestimmungen des Übereinkommens von Chikago für den Betrieb der internationalen
+Luftverkehrslinien vorgeschrieben werden.
 4. Jede Vertragspartei ist berechtigt, die in Absatz 2 dieses Artikels vorgesehene
 Betriebsbewilligung zu verweigern oder Bedingungen aufzustellen, die ihr für die
-Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte als nötig erscheinen, wenn die genannte Vertragspartei nicht den Beweis besitzt, dass der wesentliche Teil des Eigentums und die tatsächliche Verfügungsgewalt über dieses Unternehmen in den Händen der das Unternehmen bezeichnenden Vertragspartei oder
-deren Staatsangehörigen liegen.
+Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte als nötig erscheinen, wenn die genannte Vertragspartei nicht den Beweis besitzt, dass der wesentliche Teil des Eigentums und die tatsächliche Verfügungsgewalt über dieses Unternehmen in den Händen der das Unternehmen bezeichnenden Vertragspartei oder deren Staatsangehörigen liegen.
 5. Nach Empfang der in Absatz 2 dieses Artikels vorgesehenen Betriebsbewilligung
 kann das bezeichnete Unternehmen jederzeit die vereinbarten Linien betreiben, vorausgesetzt, dass Tarife in Übereinstimmung mit den Bestimmungen des Artikels 13
 dieses Abkommens aufgestellt und in Kraft sind.
-11
-
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-
-5
-
-0.748.127.191.66
 Art. 6
-
-Luftfahrt
 
 Widerruf und Aufhebung der Betriebsbewilligung
 
 1. Jede Vertragspartei hat das Recht, eine Betriebsbewilligung zu widerrufen oder
-die Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte durch das
-bezeichnete Unternehmen der anderen Vertragspartei vorläufig zu verbieten oder die
+die Ausübung der in Artikel 2 dieses Abkommens festgelegten Rechte durch das bezeichnete Unternehmen der anderen Vertragspartei vorläufig zu verbieten oder die
 Ausübung dieser Rechte Bedingungen zu unterstellen, die sie als nötig erachtet,
 a.
 
@@ -287,49 +253,33 @@ c.
 wenn dieses Unternehmen die vereinbarten Linien nicht nach den in diesem
 Abkommen aufgestellten Bedingungen betreibt.
 
-2. Ein solches Recht kann erst nach Beratung mit der anderen Vertragspartei ausgeübt werden, ausser wenn der Widerruf, das vorläufige Verbot oder die Auflage von
-Bedingungen, wie sie in Absatz 1 dieses Artikels vorgesehen sind, unmittelbar nötig
-sind, um neue Verstösse gegen Gesetze und Verordnungen zu verhüten.
-Art. 712
-
-Technische Sicherheit
-
-1. Jede Vertragspartei anerkennt als gültig die Lufttüchtigkeitszeugnisse, Fähigkeitszeugnisse und Ausweise, die von der anderen Vertragspartei ausgestellt oder
-anerkannt wurden und noch gültig sind, für den Betrieb des in diesem Abkommen
-vorgesehenen Luftverkehrs, vorausgesetzt, dass die Anforderungen für diese Zeugnisse oder Ausweise wenigstens den Mindestanforderungen entsprechen, die auf
-Grund des Übereinkommens festgelegt sind. Jede Vertragspartei kann jedoch für
-Flüge über ihr eigenes Gebiet die Anerkennung der Gültigkeit von Fähigkeitszeugnissen und Ausweisen verweigern, die ihren eigenen Staatsangehörigen von der
-anderen Vertragspartei oder einem anderen Staat ausgestellt oder als gültig anerkannt worden sind.
-2. Jede Vertragspartei kann Beratungen über die von der anderen Vertragspartei
-aufrechterhaltenen Sicherheitsnormen betreffend Luftfahrteinrichtungen, Besatzungsmitglieder, Luftfahrzeuge und den Betrieb des bezeichneten Unternehmens
-verlangen. Stellt eine Vertragspartei nach solchen Beratungen fest, dass in diesen
-Bereichen die anderen Vertragspartei Sicherheitsnormen und Erfordernisse, die
-wenigstens den Mindestnormen entsprechen, die auf Grund des Übereinkommens
-festgelegt werden können, nicht wirksam aufrechterhält und vollzieht, werden der
-anderen Vertragspartei diese Feststellung und die notwendigen Schritte zur Erfüllung dieser Mindestnormen bekanntgeben und die andere Vertragspartei hat geeignete Massnahmen zur Abhilfe zu ergreifen. Für den Fall, dass die andere Vertragspartei solche geeignete Massnahmen nicht innerhalb angemessener Zeit ergreift,
-
-12
-
-6
-
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-
-Luftlinienverkehr – Abk. mit Bahrain
+5
 
 0.748.127.191.66
 
-kommen die Bestimmungen des Artikels 6 dieses Abkommens über den Widerruf
-und die Aufhebung der Betriebsbewilligung zur Anwendung.
+Luftfahrt
+
+2. Ein solches Recht kann erst nach Beratung mit der anderen Vertragspartei ausgeübt werden, ausser wenn der Widerruf, das vorläufige Verbot oder die Auflage von
+Bedingungen, wie sie in Absatz 1 dieses Artikels vorgesehen sind, unmittelbar nötig
+sind, um neue Verstösse gegen Gesetze und Verordnungen zu verhüten.
+Art. 7
+
+Anerkennung von Zeugnissen und Ausweisen
+
+Lufttüchtigkeitszeugnisse, Fähigkeitszeugnisse und Ausweise, die von der einen
+Vertragspartei ausgestellt oder anerkannt worden sind, werden, solange sie in Kraft
+sind, von der anderen Vertragspartei als gültig anerkannt, sofern die Anforderungen
+für die Ausstellung solcher Zeugnisse oder Ausweise oder für deren Anerkennung
+wenigstens den Mindestanforderungen, die von Zeit zu Zeit gemäss dem Übereinkommen von Chikago aufgestellt werden, entsprechen oder diese übertreffen.
 Art. 8
 
 Befreiung von Abgaben und Gebühren
 
 1. Die vom bezeichneten Unternehmen einer Vertragspartei auf internationalen
-Linien eingesetzten Luftfahrzeuge sowie ihre ordentliche Bordausrüstung, ihre
-Vorräte an Treib- und Schmierstoffen und ihre Bordvorräte, einschliesslich Lebensmittel, Getränke und Tabak, sind beim Eintritt in das Gebiet der anderen Vertragspartei von allen Abgaben oder Gebühren befreit, vorausgesetzt, dass diese Ausrüstung und diese Vorräte an Bord der Luftfahrzeuge bleiben, bis sie wieder ausgeführt
-werden.
-2. Von den gleichen Abgaben und Gebühren, ausser dem Entgelt für erbrachte
-Dienstleistungen, sind ebenfalls befreit:13
+Linien eingesetzten Luftfahrzeuge sowie ihre ordentliche Bordausrüstung, ihre Vorräte an Treib- und Schmierstoffen und ihre Bordvorräte, einschliesslich Lebensmittel, Getränke und Tabak, sind beim Eintritt in das Gebiet der anderen Vertragspartei
+von allen Abgaben oder Gebühren befreit, vorausgesetzt, dass diese Ausrüstung und
+diese Vorräte an Bord der Luftfahrzeuge bleiben, bis sie wieder ausgeführt werden.
+2. Von den gleichen Abgaben und Gebühren, ausgenommen das Entgelt für erbrachte Dienstleistungen, sind ebenfalls befreit:
 a.
 
 die Bordvorräte, die im Gebiet einer Vertragspartei innerhalb der von den
@@ -339,39 +289,26 @@ vom bezeichneten Unternehmen der anderen Vertragspartei auf internationalen Lini
 
 b.
 
-die Flugzeug-Ersatzteile und die ordentliche Bordausrüstung, die in das
-Gebiet einer der Vertragsparteien für den Unterhalt oder die Instandsetzung
-der auf internationalen Linien eingesetzten Luftfahrzeuge eingeführt werden;
+die Flugzeug-Ersatzteile und die ordentliche Bordausrüstung, die in das Gebiet einer der Vertragsparteien für den Unterhalt oder die Instandsetzung der
+auf internationalen Linien eingesetzten Luftfahrzeuge eingeführt werden;
 
 c.
 
-die Treib- und Schmierstoffe, die für die Versorgung der Luftfahrzeuge
-bestimmt sind, die durch das Unternehmen der anderen Vertragspartei auf
-internationalen Linien eingesetzt werden, selbst wenn diese Vorräte auf
-demjenigen Teil der Reise verbraucht werden müssen, der über dem Gebiet
-der Vertragspartei ausgeführt wird, in dem sie an Bord genommen worden
-sind;
+die Treib- und Schmierstoffe, die für die Versorgung der Luftfahrzeuge bestimmt sind, die durch das Unternehmen der anderen Vertragspartei auf internationalen Linien eingesetzt werden, selbst wenn diese Vorräte auf demjenigen Teil der Reise verbraucht werden müssen, der über dem Gebiet der
+Vertragspartei ausgeführt wird, in dem sie an Bord genommen worden sind.
 
-d.14 die vom bezeichneten Unternehmen einer Vertragspartei benötigten erforderlichen Dokumente, unter Einschluss von Beförderungsscheinen, Luftfrachtbriefen und Werbematerial. Ferner Fahrzeuge, Material und Ausrüstungsgegenstände, welche vom bezeichneten Unternehmen für gewerbsmässige und operationelle Zwecke innerhalb des Flughafenareals verwendet
-werden. Voraussetzung ist, dass dieses Material und die Gegenstände der
-Beförderung von Fluggästen und Fracht dienen.
 3. Die ordentliche Bordausrüstung sowie die Sachen und Vorräte, die sich an Bord
 der vom bezeichneten Unternehmen einer Vertragspartei eingesetzten Luftfahrzeuge
 befinden, können im Gebiet der anderen Vertragspartei nur mit Zustimmung der
 Zollbehörden dieses Gebietes ausgeladen werden. In diesem Fall können sie unter
 die Aufsicht der genannten Behörden gestellt werden, bis sie wieder ausgeführt werden oder bis darüber in Übereinstimmung mit den Zollvorschriften in anderer Weise
 verfügt worden ist.
-13
-14
 
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-Eingefügt durch die Änd. vom 27. Sept. 2000 (AS 2006 653).
+6
 
-7
+Luftlinienverkehr – Abk. mit Bahrain
 
 0.748.127.191.66
-
-Luftfahrt
 
 4. Die in diesem Artikel vorgesehene Befreiung kommt auch in denjenigen Fällen
 zur Anwendung, in denen das bezeichnete Unternehmen einer Vertragspartei mit
@@ -380,16 +317,14 @@ die Leihe der in den Absätzen 1 und 2 dieses Artikels aufgeführten Gegenständ
 oder deren Überführung ins Gebiet der anderen Vertragspartei. Voraussetzung dazu
 ist, dass diesem oder diesen anderen Unternehmen von dieser anderen Vertragspartei
 ebenfalls eine solche Befreiung gewährt wird.
-Art. 915
+Art. 9
 
 Direkter Durchgangsverkehr
 
-Fluggäste, Gepäck und Fracht, die sich im direktem Durchgang durch das Gebiet
-einer der Vertragsparteien befinden und die ihnen vorbehaltene Zone des Flughafens
-nicht verlassen, werden nur einer sehr vereinfachten Kontrolle unterzogen, vorausgesetzt, dass nicht Sicherheitsmassnahmen gegen Gewalttätigkeiten, Luftpiraterie
-und Schmuggel narkotischer Drogen etwas anderes verlangen. Das Gepäck und die
-Fracht im direkten Durchgangsverkehr sind von Zollabgaben und anderen ähnlichen
-Gebühren befreit.
+Die Fluggäste, das Gepäck und die Fracht, die sich im direkten Durchgangsverkehr
+durch das Gebiet einer Vertragspartei befinden und die ihnen vorbehaltene Zone des
+Flughafens nicht verlassen, werden höchstens einem sehr vereinfachten Zollverfahren unterworfen. Das Gepäck und die Fracht im direkten Durchgangsverkehr sind
+von Gebühren und Abgaben, Zölle inbegriffen, befreit.
 Art. 10
 
 Benützungsgebühren
@@ -408,93 +343,61 @@ Art. 11
 Geschäftstätigkeit
 
 1. Das bezeichnete Unternehmen einer Vertragspartei hat das Recht, im Gebiet der
-anderen Vertragspartei angemessene Vertretungen aufrechtzuerhalten. Diese Vertretungen können Verwaltungs-, Betriebs- und technisches Personal umfassen; dieses setzt sich aus versetzten oder aus örtlich angestellten Beschäftigten zusammen.
+anderen Vertragspartei angemessene Vertretungen aufrechtzuerhalten. Diese Vertretungen können Verwaltungs- , Betriebs- und technisches Personal umfassen; dieses setzt sich aus versetzten oder aus örtlich angestellten Beschäftigten zusammen.
 2. Für die Geschäftstätigkeit gilt der Grundsatz des Gegenrechts. Die zuständigen
 Behörden jeder Vertragspartei lassen den Vertretungen des bezeichneten Unternehmens der anderen Vertragspartei die für einen ordnungsgemässen Betrieb erforderliche Unterstützung zukommen.
-3. Jede Vertragspartei räumt dem bezeichneten Unternehmen der anderen Vertragspartei das Recht ein, sich am Verkauf von Beförderungsscheinen in ihrem Gebiet
-unmittelbar und, nach Belieben des Unternehmens, mittels Agenten zu beteiligen.
-Jedes Unternehmen ist berechtigt, solche Beförderungsscheine zu verkaufen, und
+3. Im Speziellen räumt jede Vertragspartei, in Übereinstimmung mit ihren nationalen Gesetzen und Verordnungen, dem bezeichneten Unternehmen der anderen Vertragspartei das Recht ein, sich am Verkauf von Beförderungsscheinen in ihrem Gebiet unmittelbar und mittels Agenten zu beteiligen.
 
-15
-
-8
-
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-
-Luftlinienverkehr – Abk. mit Bahrain
+7
 
 0.748.127.191.66
 
-jedermann kann solche Beförderungsscheine in der Währung jenes Gebietes oder in
-frei konvertierbaren Währungen anderer Staaten erwerben.16
 Art. 12
+
+Luftfahrt
 
 Umrechnung und Überweisung von Erträgen
 
 Jedes bezeichnete Unternehmen hat das Recht, Einnahmenüberschüsse, die in einem
 vernünftigen Verhältnis zur Beförderung von Fluggästen, Gepäck, Fracht und Postsendungen stehen, zum amtlichen Kurs umzurechnen und in sein Land zu überweisen. Ist der Zahlungsverkehr zwischen den Vertragsparteien durch ein besonderes
 Abkommen geregelt, so ist dieses anwendbar.
-Art. 1317
+Art. 13
 
 Tarife
 
-1. Die Tarife, die vom bezeichneten Unternehmen einer Vertragspartei für die von
-diesem Abkommen erfassten Dienste angewandt werden, sind in vernünftiger Höhe
-festzusetzen, wobei alle bestimmenden Einflüsse, einschliesslich der Interessen der
-Benützer, der Betriebskosten, der besonderen Merkmale der Dienste, der Kommissionssätze, eines vernünftigen Gewinnes, der Tarife anderer Unternehmen und
-andere wirtschaftliche Überlegungen zum Marktgeschehen in Betracht zu ziehen
-sind.
-2. Die Luftfahrtbehörden achten besonders auf Tarife, gegen die Einwände bestehen
-können aufgrund der Tatsache, dass sie als unvernünftigerweise diskriminierend,
-übermässig hoch oder einschränkend zufolge Missbrauchs einer beherrschenden
-Stellung, künstlich tief als Folge direkter oder indirekter Hilfe oder Unterstützung
-oder als überrissen erscheinen.
-3. Die Tarife sind mindestens 24 Stunden vor dem für ihre Einführung vorgeschlagenen Zeitpunkt zu unterbreiten. Die Luftfahrtbehörden genehmigen die unterbreiteten Tarife oder lehnen diese ab für Einweg- oder Rundwegbeförderung zwischen
-den Gebieten der beiden Vertragsparteien, die in ihrem eigenen Gebiet beginnen. Im
-Fall einer Ablehnung geben sie die Nichtgenehmigung den Luftfahrtbehörden der
-anderen Vertragspartei so früh als möglich oder mindestens innerhalb von 14 Tagen
-nach Empfang der Eingabe bekannt.
-4. Keine der Luftfahrtbehörden trifft einseitige Vorkehren, um die Einführung von
-vorgeschlagenen Tarifen oder die Aufrechterhaltung bestehender Tarife für die
-Beförderung zwischen den Gebieten der beiden Vertragsparteien, die im Gebiet der
-anderen Partei beginnt, zu verhindern.
-5. Ungeachtet Absatz 4 hiervor müssen die Luftfahrtbehörden jeder Vertragspartei,
-falls sie glauben, dass ein Tarif für die Beförderung nach ihrem Gebiet unter die in
-Absatz 2 hiervor erwähnten Kategorien fällt, den Luftfahrtbehörden der anderen
-Vertragspartei so schnell als möglich oder mindestens innerhalb von 14 Tagen vom
-Zeitpunkt des Empfangs der Eingabe bei ihnen ihre Nichtgenehmigung bekannt
-geben.
+1. Die Tarife, die jedes bezeichnete Unternehmen in Zusammenhang mit Beförderungen von oder nach dem Gebiet der anderen Vertragspartei anzuwenden hat, sind
+in vernünftiger Höhe festzusetzen, wobei alle bestimmenden Einflüsse, einschliesslich der Betriebskosten, eines vernünftigen Gewinnes, der besonderen Merkmale jeder Linie und der Tarife, die von anderen Luftverkehrsunternehmen angewandt werden, in Betracht zu ziehen sind.
+2. Die in Absatz 1 dieses Artikels erwähnten Tarife werden wenn möglich in gegenseitigem Einvernehmen von den bezeichneten Unternehmen der beiden Vertragsparteien und nach Beratung mit den anderen Luftverkehrsunternehmen, die ganz
+oder teilweise dieselbe Strecke befliegen, festgesetzt. Die bezeichneten Unternehmen haben dafür soweit als möglich das Tariffestsetzungsverfahren der internationalen Organisation anzuwenden, die in diesem Sachgebiet Vorschläge ausarbeitet.
+3. Die so festgesetzten Tarife sind den Luftfahrtbehörden der anderen Vertragspartei
+mindestens sechzig Tage vor dem für ihr Inkrafttreten vorgesehenen Zeitpunkt zur
+Genehmigung zu unterbreiten. In besonderen Fällen kann diese Frist unter Vorbehalt der Zustimmung der genannten Behörden verkürzt werden. Wenn weder die
+eine noch die andere der Luftfahrtbehörden innerhalb von dreissig Tagen nach Unterbreitung ihre Nichtgenehmigung bekanntgibt, sind diese Tarife als genehmigt zu
+betrachten.
+4. Können die bezeichneten Unternehmen zu keiner Einigung gelangen oder werden
+die Tarife von den Luftfahrtbehörden einer Vertragspartei nicht genehmigt, so werden sich die Luftfahrtbehörden der beiden Vertragsparteien bemühen, die Tarife in
+gegenseitigem Einvernehmen zu bestimmen. Solche Verhandlungen müssen innerhalb von dreissig Tagen beginnen, nachdem feststeht, dass sich die bezeichneten
+Unternehmen über die Tarife nicht einigen können, oder nachdem die Luftfahrtbehörden einer Vertragspartei den Luftfahrtbehörden der anderen Vertragspartei die
+Nichtgenehmigung der Tarife bekanntgegeben haben.
+5. Kommt dieses Einvernehmen nicht zustande, so wird die Meinungsverschiedenheit dem in Artikel 17 vorgesehenen Verfahren unterworfen.
+6. Die bereits festgesetzten Tarife bleiben in Kraft, bis neue Tarife in Übereinstimmung mit den Bestimmungen dieses Artikels oder des Artikels 17 dieses Abkommens festgesetzt worden sind, jedoch höchstens während zwölf Monaten von dem
+Tag an, an dem die Luftfahrtbehörden einer Vertragspartei die Genehmigung verweigert haben.
 
-16
-17
+8
 
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-
-9
+Luftlinienverkehr – Abk. mit Bahrain
 
 0.748.127.191.66
 
-Luftfahrt
-
-6. Die Luftfahrtbehörden jeder Vertragspartei können Verhandlungen über jeden
-Tarif verlangen, der Gegenstand der Nichtgenehmigung war. Solche Verhandlungen
-müssen spätestens 30 Tage nach Erhalt des entsprechenden Begehrens stattfinden.
-Wenn die Vertragsparteien eine Einigung erzielen, bemüht sich jede Partei nach
-besten Kräften, dieses Einvernehmen wirksam zu verwirklichen. Kommt keine
-Einigung zustande geht die Entscheidung jener Vertragspartei vor, von deren Gebiet
-aus die Beförderung ihren Anfang nimmt.
-7. Für die Beförderung zwischen den Gebieten der Vertragsparteien gestatten die
-Luftfahrtbehörden dem bezeichneten Unternehmen der anderen Vertragspartei, mit
-jedem Tarif für das gleiche Städtepaar gleichzuziehen, der gegenwärtig zur Anwendung durch ein Unternehmen einer jeden Vertragspartei oder eines Drittstaates
-zugelassen ist.
+7. Die Luftfahrtbehörden jeder Vertragspartei bemühen sich sicherzustellen, dass die
+bezeichneten Unternehmen die den Luftfahrtbehörden der Vertragsparteien unterbreiteten und von diesen genehmigten Tarife einhalten und dass kein Unternehmen
+auf einem Teil dieser Tarife in irgendeiner Weise, direkt oder indirekt, unerlaubte
+Ermässigungen gewährt.
 Art. 14
 
 Unterbreitung der Flugpläne
 
-1. Das bezeichnete Unternehmen einer Vertragspartei unterbreitet den Luftfahrtbehörden der anderen Vertragspartei spätestens dreissig Tage vor Aufnahme des
-Betriebes der vereinbarten Linien die Flugpläne zur Genehmigung. Die gleiche
-Regelung findet auch auf spätere Änderungen der Flugpläne Anwendung.
+1. Das bezeichnete Unternehmen einer Vertragspartei unterbreitet den Luftfahrtbehörden der anderen Vertragspartei spätestens dreissig Tage vor Aufnahme des Betriebes der vereinbarten Linien die Flugpläne zur Genehmigung. Die gleiche Regelung findet auch auf spätere Änderungen der Flugpläne Anwendung.
 2. Für Verdichtungsflüge, die das bezeichnete Unternehmen einer Vertragspartei
 ausserhalb des genehmigten Flugplanes auf den vereinbarten Linien durchführen
 will, ist die Genehmigung der Luftfahrtbehörden der anderen Vertragspartei einzuholen. Ein solches Begehren ist in der Regel mindestens zwei Arbeitstage vor dem
@@ -503,9 +406,8 @@ Art. 15
 
 Statistische Angaben
 
-Die Luftfahrtbehörden der Vertragsparteien übermitteln einander auf Verlangen
-periodische Statistiken oder andere entsprechende Auskünfte über den Verkehr auf
-den vereinbarten Linien.
+Die Luftfahrtbehörden der Vertragsparteien übermitteln einander auf Verlangen periodische Statistiken oder andere entsprechende Auskünfte über den Verkehr auf den
+vereinbarten Linien.
 Art. 16
 
 Beratungen
@@ -523,16 +425,18 @@ Verlangen einer Vertragspartei einem Schiedsgericht unterbreitet.
 2. Zu diesem Zweck bezeichnet jede der Vertragsparteien einen Schiedsrichter, und
 die beiden Schiedsrichter bezeichnen einen Vorsitzenden, der Angehöriger eines
 dritten Staates sein muss. Wenn nach Ablauf von zwei Monaten, nachdem die eine
-10
+der Vertragsparteien ihren Schiedsrichter bezeichnet hat, die andere Vertragspartei
+den ihrigen nicht bezeichnet, oder wenn sich im Laufe des Monats, der der Bezeichnung des zweiten Schiedsrichters folgt, die beiden Schiedsrichter über die Wahl des
+Vorsitzenden nicht einig werden, kann jede Vertragspartei den Präsidenten des
+Rates der Internationalen Zivilluftfahrt-Organisation ersuchen, die erforderlichen
+Bezeichnungen vorzunehmen.
 
-Luftlinienverkehr – Abk. mit Bahrain
+9
 
 0.748.127.191.66
 
-der Vertragsparteien ihren Schiedsrichter bezeichnet hat, die andere Vertragspartei
-den ihrigen nicht bezeichnet, oder wenn sich im Laufe des Monats, der der Bezeichnung des zweiten Schiedsrichters folgt, die beiden Schiedsrichter über die Wahl des
-Vorsitzenden nicht einig werden, kann jede Vertragspartei den Präsidenten des Rates
-der Internationalen Zivilluftfahrt-Organisation ersuchen, die erforderlichen Bezeichnungen vorzunehmen.
+Luftfahrt
+
 3. Das Schiedsgericht bestimmt seine Verfahrensvorschriften selbst und entscheidet
 über die Verteilung der aus dem Verfahren entstehenden Kosten.
 4. Die Vertragsparteien werden sich jedem in Anwendung dieses Artikels gefällten
@@ -543,9 +447,9 @@ Art. 18
 
 1. Erachten es die Vertragsparteien als wünschenswert, irgendeine Bestimmung dieses Abkommens zu ändern, so wird eine solche Änderung, auf die sich die Vertragsparteien geeinigt haben, vom Tage ihrer Unterzeichnung an vorläufig angewandt.
 Sie tritt in Kraft, sobald die Vertragsparteien einander die Erfüllung ihrer verfassungsrechtlichen Vorschriften angezeigt haben.
-2. Änderungen des Anhanges dieses Abkommens können unmittelbar zwischen den
-Luftfahrtbehörden der Vertragsparteien vereinbart werden und treten vom Tage ihrer
-Unterzeichnung an in Kraft.18
+2. Änderungen des Anhanges können unmittelbar zwischen den Luftfahrtbehörden
+der Vertragsparteien vereinbart werden. Sie werden vom Tage ihrer Unterzeichnung
+an vorläufig angewandt und treten in Kraft, nachdem sie durch einen Austausch diplomatischer Noten bestätigt worden sind.
 3. Falls irgendein allgemeines, mehrseitiges Übereinkommen über den Luftverkehr
 abgeschlossen wird, das beide Vertragsparteien bindet, wird dieses Abkommen derart geändert, dass es mit den Bestimmungen eines solchen Übereinkommens übereinstimmt.
 Art. 19
@@ -565,22 +469,19 @@ Art. 20
 Hinterlegung bei der Internationalen Zivilluftfahrt-Organisation
 
 Dieses Abkommen und spätere Änderungen werden bei der Internationalen Zivilluftfahrt-Organisation hinterlegt.
-
-18
-
-Fassung gemäss der Änd. vom 27. Sept. 2000 (AS 2006 653).
-
-11
-
-0.748.127.191.66
 Art. 21
-
-Luftfahrt
 
 Inkrafttreten
 
 Dieses Abkommen wird vom Tage seiner Unterzeichnung an vorläufig angewandt;
 es tritt in Kraft, sobald sich die Vertragsparteien die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
+
+10
+
+0.748.127.191.66
+
+Luftlinienverkehr – Abk. mit Bahrain
+
 Um das zu beurkunden, haben die Bevollmächtigten der beiden Vertragsparteien
 dieses Abkommen unterzeichnet.
 Geschehen in Manama am 4. Februar 1986 in doppelter Urschrift in französischer
@@ -598,16 +499,15 @@ Harald Borner
 Sheikh Hamad
 Abdulla Al Khalifa
 
-12
+11
 
 0.748.127.191.66
 
-Luftlinienverkehr – Abk. mit Bahrain
+Luftfahrt
 
-Anhang
-Übersetzung19
+Anhang7
 
-Linienpläne20
+Linienpläne8
 Linienplan I
 Strecken, auf denen das oder die von der Schweiz bezeichneten Unternehmen Luftverkehrslinien betreiben können:
 Abflugpunkte
@@ -654,16 +554,10 @@ in der Schweiz getrennt oder in Verbindung miteinander auf dem gleichen Flug zu
 bedienen, vorausgesetzt, dass mit Ausnahme der Beförderung von stopover Verkehr
 keine Verkehrsrechte ausgeübt werden.
 
-19
-20
+7
+8
+
+12
 
 Übersetzung des englischen Originaltextes.
-Fassung gemäss der am 8. Dez. 2001 in Kraft getreten Änd. (AS 2003 3317).
-
-13
-
-0.748.127.191.66
-
-14
-
-Luftfahrt
+Fassung gemäss der Änderung in Kraft getreten am 8. Dez. 2001 (AS 2003 3317).
