@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1943_1943_1943"
 title: "Verordnung vom 21. November 1990 über das Instruktionskorps (IKV)"
 short: "IKV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1943_1943_1943/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1943_1943_1943-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1943_1943_1943/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1943_1943_1943-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ Verordnung
 512.41
 
 (IKV)
-vom 21. November 1990 (Stand am 7. Dezember 1999)
+vom 21. November 1990 (Stand am 6. Februar 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 103 Absatz 1 und 150 Absatz 1 des Militärgesetzes1
-und auf das Beamtengesetz2 (BtG),3
+gestützt auf die Artikel 103 Absatz 1 und 150 Absatz 1 des Militärgesetzes
+vom 3. Febr. 19951
+und auf das Beamtengesetz vom 30. Juni 19272 (BtG),3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -50,13 +51,11 @@ Instruktorinnen;
 
 b.
 
-den Instruktoren und Instruktorinnen, die nichtständige Angestellte sind. 4
+den Instruktoren und Instruktorinnen, die nichtständige Angestellte sind.4
 
-2 Für
+2 Für «Instruktoren und Instruktorinnen» wird in dieser Verordnung der Begriff «In-
 
-«Instruktoren und Instruktorinnen» wird in dieser Verordnung der Begriff
-«Instruktoren» verwendet.
-
+struktoren» verwendet.
 3 ...5
 4 Ausserordentliche Instruktoren sind diejenigen Angehörigen der Armee, die aus-
 
@@ -68,8 +67,8 @@ SR 510.10
 2
 SR 172.221.10
 3
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
-161).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 161).
 4
 Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
 5
@@ -108,15 +107,14 @@ Aufgaben
 und Kaderschulen.
 2 Den Berufsoffizieren obliegen die Führungsschulung sowie die operative, taktische
 
-und gefechtstechnische Ausbildung; sie bilden in der Regel Offiziere aus. Den Berufsunteroffizieren obliegen die Führungsschulung, die gefechtstechnische Ausbildung sowie die Ausbildung an Waffen, Geräten, Systemen und Fahrzeugen; sie bilden in der Regel Unteroffiziere und Mannschaften aus. 7
-3 Die Instruktoren können zu Dienstleistungen in
+und gefechtstechnische Ausbildung; sie bilden in der Regel Offiziere aus. Den Berufsunteroffizieren obliegen die Führungsschulung, die gefechtstechnische Ausbildung sowie die Ausbildung an Waffen, Geräten, Systemen und Fahrzeugen; sie bilden in der Regel Unteroffiziere und Mannschaften aus.7
+3 Die Instruktoren können zu Dienstleistungen in Stäben, Untergruppen, Bundesäm-
 
-Stäben, Untergruppen, Bundesämtern, Kommandos oder Diensten des Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport (VBS)8, Berufsoffiziere zudem als Verteidigungsattaché bei einer schweizerischen Botschaft und Berufsunteroffiziere als deren
+tern, Kommandos oder Diensten des Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport (VBS)8, Berufsoffiziere zudem als Verteidigungsattaché bei einer schweizerischen Botschaft und Berufsunteroffiziere als deren
 Assistenten eingesetzt werden.9
-
 Art. 6
 
-Anstellung, Wahl und Ausbildung 10
+Anstellung, Wahl und Ausbildung10
 
 1 Das VBS umschreibt die Anforderungen für:
 
@@ -130,7 +128,7 @@ die Ernennung von Instruktoren zu ständigen Angestellten;
 
 c.
 
-die Wahl von Instruktoren. 11
+die Wahl von Instruktoren.11
 
 2 Es regelt die Aus- und Weiterbildung der Instruktoren.
 
@@ -178,8 +176,7 @@ Gruppen und den Bundesämtern des VBS.
 
 vertreter des Kommandanten der Stabs- und Kommandantenschulen, als Leiter von
 Abteilungen oder Sektionen sowie für weitere vergleichbare Funktionen bedürfen
-der Zustimmung des VBS. Der Unterstabschef Lehrpersonal berücksichtigt die
-Meinung des Generalstabschefs beziehungsweise des Kommandanten der Luftwaffe,
+der Zustimmung des VBS. Der Unterstabschef Lehrpersonal berücksichtigt die Meinung des Generalstabschefs beziehungsweise des Kommandanten der Luftwaffe,
 wenn diese davon betroffen sind.
 3 Die Abkommandierungsverfügung ist dem Instruktor in der Regel sechs Monate
 
@@ -208,7 +205,9 @@ Eignung zur Führungs-, Erziehungs- und Ausbildungstätigkeit zu beurteilen.
 2 Der Direktor des Bundesamtes führt mit jedem Instruktor mindestens alle drei Jahre
 
 ein Laufbahngespräch, welches die kurz- und mittelfristige Laufbahnplanung bezüglich Einsatz, Aus- und Weiterbildung beinhaltet.
+2bis Der Unterstabschef Lehrpersonal führt mit Berufsoffizieren, welche für höhere
 
+Funktionen vorgesehen sind, und mit Stabsadjutanten der Funktionsstufe 3, welche
 12
 13
 
@@ -221,10 +220,8 @@ Fassung des Satzes gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
 
 Ausbildung. Beförderung
 
-2bis Der Unterstabschef Lehrpersonal führt mit Berufsoffizieren, welche für höhere
-Funktionen vorgesehen sind, und mit Stabsadjutanten der Funktionsstufe 3, welche
 für eine Tätigkeit der Funktionsstufe 4 im zentralen Bereich vorgesehen sind, alle
-drei Jahre ein Laufbahngespräch, welches die Laufbahnplanung bezüglich der Übernahme von Kaderfunktionen beinhaltet. 14
+drei Jahre ein Laufbahngespräch, welches die Laufbahnplanung bezüglich der Übernahme von Kaderfunktionen beinhaltet.14
 3 Anlässlich der Qualifikations- und Laufbahngespräche ist auf das persönliche Um-
 
 feld des Instruktors einzugehen.
@@ -256,19 +253,21 @@ Haftung für Schäden
 
 antwortlichkeitsgesetzes16.
 2 Die Verantwortlichkeit des Instruktors in bezug auf seine militärische Stellung und
-
 seine dienstlichen Pflichten bestimmt sich nach den Artikeln 137–143 des Militärgesetzes17.18
+
 Art. 13
 
 Strafrechtliche Verantwortlichkeit
 
 1 Der Instruktor ist grundsätzlich dem bürgerlichen Strafgesetz unterstellt.
+2 Für die Sachverhalte nach Artikel 2 des Militärstrafgesetzes19 ist er dem Militärstrafgesetz und der Militärstrafgerichtsbarkeit unterstellt.
 
 14
 15
 16
 17
 18
+19
 
 4
 
@@ -276,14 +275,13 @@ Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
 SR 170.32
 SR 510.10
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
-161).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 161).
+SR 321.0
 
 512.41
 
 Instruktionskorps
-
-2 Für die Sachverhalte nach Artikel 2 des Militärstrafgesetzes19 ist er dem Militärstrafgesetz und der Militärstrafgerichtsbarkeit unterstellt.
 
 Art. 14
 
@@ -310,14 +308,13 @@ Bundes über den Strassenverkehr verstösst.
 tersteht er der zivilen Gerichtsbarkeit, auch wenn er ein Dienstfahrzeug mit Militärkontrollschildern führt.
 3 Verletzt er auf Fahrten nach Absatz 2 Verkehrsvorschriften im Zusammenhang mit
 
-einer weiteren, nach Militärstrafgesetz strafbaren Handlung, so untersteht er der
-Militärgerichtsbarkeit.
+einer weiteren, nach Militärstrafgesetz strafbaren Handlung, so untersteht er der Militärgerichtsbarkeit.
 Art. 1621
 
 Rechtsschutz
 
 Dem Instruktor stehen die Rechtsmittel gemäss Beamtenrecht und Dienstreglement
-der Schweizerischen Armee vom 22. Juni 1994 22 (DR 95) zu.
+der Schweizerischen Armee vom 22. Juni 199422 (DR 95) zu.
 
 4. Abschnitt: Besoldung und Funktionszulagen
 Art. 1723
@@ -326,26 +323,7 @@ Besoldung
 
 Die Besoldung der Instruktoren wird im Rahmen der Besoldungsklasse, die ihrer
 Funktion entspricht, von der Wahlbehörde festgelegt.
-
-19
-20
-21
-22
-23
-
-SR 321.0
-SR 321.0
-Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
-SR 510.107.0
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-
-5
-
-512.41
-
 Art. 18
-
-Ausbildung. Beförderung
 
 Funktionszulagen
 
@@ -354,8 +332,27 @@ Funktionszulagen
 VBS kann Instruktoren in besonderen Fällen Funktionszulagen ausrichten;
 massgebend ist die Zuständigkeitsregelung nach Artikel 52 der Beamtenordnung (1)
 vom 10. November 195924.
-
 2–3 ...25
+
+20
+21
+22
+23
+24
+25
+
+SR 321.0
+Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
+SR 510.107.0
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+SR 172.221.101
+Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+
+5
+
+512.41
+
+Ausbildung. Beförderung
 
 5. Abschnitt: Dienstort und Wohnsitz
 Art. 19
@@ -392,27 +389,7 @@ Umzug an den neuen Wohnort oder bis zum Bezug einer Wohnung oder eines Zimmers i
 
 auf, so erhält er die Vergütungen für Dienstreisen bis zum Versetzungsdatum, sofern
 der Umzug an den neuen Wohnort oder der Bezug einer Wohnung beziehungsweise
-eines Zimmers in unmittelbarer Nähe des Dienstortes noch nicht stattgefunden hat. 28
-
-24
-25
-26
-27
-28
-
-6
-
-SR 172.221.101
-Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Ausdruck gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13). Diese Änderung wird im
-ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-
-512.41
-
-Instruktionskorps
-
+eines Zimmers in unmittelbarer Nähe des Dienstortes noch nicht stattgefunden hat.28
 3 Die Vergütungen für Dienstreisen nach den Absätzen 1 und 2 werden ausgerichtet
 
 für höchstens:
@@ -428,6 +405,22 @@ sechs Monate in allen übrigen Fällen.
 4 Der Instruktor, der in der Überklasse eingereiht ist, hat keinen Anspruch auf die
 
 Vergütungen für Dienstreisen bei Versetzung.
+
+26
+27
+28
+
+6
+
+Ausdruck gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13). Diese Änderung wird im
+ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+
+512.41
+
+Instruktionskorps
+
 Art. 23
 
 Vergütung bei Wohnsitz ausserhalb des Dienstortes
@@ -451,11 +444,10 @@ hat.29
 kunft bzw. eingenommene Mahlzeiten ausgerichtet.
 3 Liegt der Wohnort innerhalb von 10 km Luftlinie vom Dienstort, so besteht auf ei-
 
-ne Mahlzeitenvergütung nur Anspruch, wenn die Mahlzeit aus dienstlichen, vom
-Instruktor nicht beeinflussbaren Gründen ausserhalb des eigenen Haushalts eingenommen werden muss.
-4 Wird eine Vergütung für Dienstreisen ausgerichtet, so fällt die Vergütung nach
+ne Mahlzeitenvergütung nur Anspruch, wenn die Mahlzeit aus dienstlichen, vom Instruktor nicht beeinflussbaren Gründen ausserhalb des eigenen Haushalts eingenommen werden muss.
+4 Wird eine Vergütung für Dienstreisen ausgerichtet, so fällt die Vergütung nach Ab-
 
-Absatz 1 für die gleiche Mahlzeit dahin.
+satz 1 für die gleiche Mahlzeit dahin.
 5 Hat der Instruktor am Dienstort oder in dessen unmittelbarer Nähe vertraglich ein
 
 Zimmer oder eine Wohnung gemietet, so erhält er bei Abwesenheit infolge auswärtigem Einsatz, Ferien, Militärdienst, Krankheit oder Unfall an die Kosten der unbenützten Unterkunft eine Vergütung während höchstens drei Monaten. Bedingung ist,
@@ -470,23 +462,34 @@ Fahrten zwischen Wohnort und Dienstort.
 1 Die Fahrten zwischen dem Wohnort und dem Dienst- oder Arbeitsort gelten als
 
 Dienstfahrten.32
+2 Für Instruktoren, die in der Regel nur über das Wochenende an den Wohnort zu-
+
+rückkehren, können anstelle dieser Dienstreise die Reisekosten für eine Besuchsreise
+des Ehepartners und seiner Kinder bis zum 18. Altersjahr an den Dienstort vergütet
+werden.
+3 Ist der Instruktor Inhaber eines auf Kosten der Verwaltung beschafften Abonne-
+
+mentes öffentlicher Verkehrsmittel für die entsprechende Fahrstrecke, so darf er die
+Fahrt mit dem Instruktorenwagen nur in dienstlich begründeten Fällen als Dienstfahrt verrechnen.
+
+29
+30
+31
+32
+
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Ausdruck gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13). Diese Änderung wird im
+ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
 
 7
 
 512.41
 
-Ausbildung. Beförderung
-
-2 Für
-
-Instruktoren, die in der Regel nur über das Wochenende an den Wohnort
-zurückkehren, können anstelle dieser Dienstreise die Reisekosten für eine Besuchsreise des Ehepartners und seiner Kinder bis zum 18. Altersjahr an den Dienstort vergütet werden.
-
-3 Ist der Instruktor Inhaber eines auf Kosten der Verwaltung beschafften Abonne-
-
-mentes öffentlicher Verkehrsmittel für die entsprechende Fahrstrecke, so darf er die
-Fahrt mit dem Instruktorenwagen nur in dienstlich begründeten Fällen als Dienstfahrt verrechnen.
 Art. 25
+
+Ausbildung. Beförderung
 
 Vergütung der Umzugskosten
 
@@ -506,33 +509,13 @@ Art. 26
 
 Unterkunft in Kasernen
 
-Der Instruktor hat, sofern es die Platzverhältnisse erlauben, die Berechtigung zur
-unentgeltlichen Unterkunft in Kasernen oder anderen Unterkünften des Bundes.
+Der Instruktor hat, sofern es die Platzverhältnisse erlauben, die Berechtigung zur unentgeltlichen Unterkunft in Kasernen oder anderen Unterkünften des Bundes.
 Art. 27
 
 Mahlzeitenvergütung bei Nachtarbeit
 
 Der Instruktor, der in Schulen und Kursen zwischen 20.00 Uhr und 06.00 Uhr während mindestens drei Stunden dienstlich beansprucht ist, erhält die Mahlzeitenvergütung nach Ziffer 4 des Anhangs 1 zur Instruktorenverordnung des VBS vom 22.
 November 199033 (IKV-EMD).
-
-29
-30
-31
-32
-33
-
-8
-
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Ausdruck gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13). Diese Änderung wird im
-ganzen Erlass berücksichtigt.
-Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-SR 512.411
-
-512.41
-
-Instruktionskorps
 
 6. Abschnitt: Vergütungen für Dienstreisen
 Art. 28
@@ -553,7 +536,23 @@ werden, wenn tatsächlich Unterkunft bezogen wird. Vorbehalten bleiben die Ausna
 5 Der Direktor des Bundesamtes kann dem Instruktor, dem auf Dienstreisen bis zu
 
 einer Woche zusätzliche Auslagen erwachsen, auf Gesuch hin einen Zuschlag bis zu
-den Ansätzen nach Ziffer 3 des Anhanges 1 der IKV-EMD36 gewähren. In begründeten Einzelfällen kann er, gegen Vorlage der entsprechenden Rechnungen, die Rückerstattung der tatsächlichen Auslagen bewilligen. Fallen die Mehrkosten bei Dienstreisen an, die ununterbrochen länger als eine Woche dauern, entscheidet das VBS.
+den Ansätzen nach Ziffer 3 des Anhanges 1 der IKV-EMD36 gewähren. In begründe33
+34
+35
+36
+
+8
+
+SR 512.411
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+SR 512.411
+
+512.41
+
+Instruktionskorps
+
+ten Einzelfällen kann er, gegen Vorlage der entsprechenden Rechnungen, die Rückerstattung der tatsächlichen Auslagen bewilligen. Fallen die Mehrkosten bei Dienstreisen an, die ununterbrochen länger als eine Woche dauern, entscheidet das VBS.
 6 Der Instruktor, der aus dienstlichen, von ihm nicht beeinflussbaren Gründen am
 
 Dienstort ausserhalb des eigenen Haushaltes eine Hauptmahlzeit einnehmen muss,
@@ -566,32 +565,14 @@ Nichtbenützung reservierter Hotel- oder Privatunterkunft
 
 gütungen für das Übernachten auch für das freie Wochenende, für persönliche und
 allgemeine Urlaube sowie dienstfreie Tage ausgerichtet, wenn diese ohne Unterbrechung drei Nächte nicht übersteigen und die Dienstleistung ausserhalb des Dienstortes in der gleichen Schule, dem gleichen Kurs bzw. in Stäben, Untergruppen, Bundesämtern, Kommandos oder Diensten des VBS fortdauert.
-2 Bei
+2 Bei Abwesenheit infolge von Dienstreisen, Arbeiten am Dienstort, besoldetem Mi-
 
-Abwesenheit infolge von Dienstreisen, Arbeiten am Dienstort, besoldetem
-Militärdienst oder Urlaub während der Oster-, Weihnachts- und Neujahrstage wird
+litärdienst oder Urlaub während der Oster-, Weihnachts- und Neujahrstage wird
 Vergütung für das Übernachten unter den Voraussetzungen nach Absatz 1 für höchstens acht Nächte bezahlt. Bei längerer Abwesenheit entscheidet das VBS auf Gesuch hin.
-
 3 Den als Schüler an die Militärschulen an der Eidgenössischen Technischen Hoch-
 
-schule Zürich und an die Berufsunteroffiziersschule der Armee abkommandierten
-34
-35
-36
-
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-SR 512.411
-
-9
-
-512.41
-
-Ausbildung. Beförderung
-
-Instruktoren wird für die Dauer der dienstlichen Abwesenheiten die Vergütung nach
-Ziffer 2.4. des Anhanges 1 der IKV-EMD37 ausgerichtet, sofern die Unterkunft
-reserviert bleibt und bezahlt werden muss.
+schule Zürich und an die Berufsunteroffiziersschule der Armee abkommandierten Instruktoren wird für die Dauer der dienstlichen Abwesenheiten die Vergütung nach
+Ziffer 2.4. des Anhanges 1 der IKV-EMD37 ausgerichtet, sofern die Unterkunft reserviert bleibt und bezahlt werden muss.
 Art. 30
 
 Bezahlte Besuchsreisen
@@ -618,6 +599,8 @@ für den ledigen Instruktor eine Besuchsreise an den Wohnort seiner Eltern.
 
 3 Der Instruktor hat Anspruch auf eine weitere Besuchsreise als Dienstfahrt:
 
+37
+
 a.
 
 bei wichtigen Familienereignissen wie Niederkunft der Gattin, Tod oder
@@ -628,7 +611,15 @@ b.
 
 in den übrigen Fällen, sofern es der Dienst gestattet.
 
+SR 512.411
+
+9
+
+512.41
+
 Art. 31
+
+Ausbildung. Beförderung
 
 Transportauslagen
 
@@ -644,18 +635,6 @@ Gepäcktransport ein.
 
 Regel eine von der zuständigen Dienststelle zur Verfügung gestellte Mehrfahrtenkarte (Abonnement). In begründeten Einzelfällen hat er Anspruch auf Vergütungen
 der tatsächlichen Auslagen.38
-
-37
-38
-
-10
-
-SR 512.411
-Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-
-512.41
-
-Instruktionskorps
 
 7. Abschnitt: Arbeitszeit und Ferien
 Art. 32
@@ -681,18 +660,30 @@ Ferien und dienstfreie Zeit
 1 Die Kürzung der Ferien nach Artikel 60 Absatz 6 der Beamtenordnung (1) vom 10.
 
 November 195939 wegen besoldeten Militärdienstes unterbleibt.
-2 Soweit es der Dienst gestattet, sind die Ferien möglichst zusammenhängend
+2 Soweit es der Dienst gestattet, sind die Ferien möglichst zusammenhängend zu ge-
 
-zu
-gewähren. Bei der zeitlichen Festlegung ist den persönlichen Wünschen des Instruktors nach Möglichkeit Rechnung zu tragen. Instruktoren mit schulpflichtigen Kindern haben Anspruch auf jährlich mindestens zwei Wochen Ferien während einer der
+währen. Bei der zeitlichen Festlegung ist den persönlichen Wünschen des Instruktors
+nach Möglichkeit Rechnung zu tragen. Instruktoren mit schulpflichtigen Kindern
+haben Anspruch auf jährlich mindestens zwei Wochen Ferien während einer der
 Schulferienperioden.
-
 3 Unterbrüche in der Dienstverwendung gelten als dienstfreie Zeit und haben in er-
 
 ster Linie dem Ausgleich für besondere Beanspruchung während der Dienstleistung
 in Schulen und Kursen zu dienen. Dauern sie länger als zwölf zusammenhängende
 Tage (Sonn- und Feiertage nicht eingerechnet), so können sie an die Ferien angerechnet werden, mit Ausnahme der Unterbrüche in der Zeit vom 1. Dezember bis
 zum 5. Januar.
+
+38
+39
+
+10
+
+Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+SR 172.221.101
+
+512.41
+
+Instruktionskorps
 
 8. Abschnitt:
 Bestimmungen, die sich aus der militärischen Stellung ergeben
@@ -704,30 +695,15 @@ Bewaffnung und Ausrüstung
 
 chende Bewaffnung und Ausrüstung. Zur Ausübung seiner beruflichen Tätigkeit erhält er leihweise zusätzliche Ausrüstungsgegenstände. Der Generalstabschef beziehungsweise der Unterstabschef Lehrpersonal regelt die Einzelheiten.41 Der Bundesrat erlässt besondere Vorschriften über Instruktorenwagen.
 2 Der Instruktor leistet in Schulen und Kursen grundsätzlich Dienst in Uniform.
-
-39
-40
-41
-
-SR 172.221.101
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Fassung des Satzes gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
-
-11
-
-512.41
-
-Ausbildung. Beförderung
-
 3 Instruktoren, die zu den Stäben, Untergruppen, Bundesämtern, Kommandos oder
 
 Diensten des VBS abkommandiert sind, tragen in der Regel Zivilkleider.
 Art. 35a42
 
-Dienstleistungspflicht
+Militärdienstpflicht
 
-Für die Berechnung der Dienstleistungspflicht von Instruktoren nach Artikel 2 Absatz 1 ist deren Funktion als Milizkader massgebend. Sie richtet sich nach Artikel 4
-der Verordnung vom 31. August 199443 über die Ausbildungsdienste.
+Die Instruktoren erfüllen die sich aus der Militärdienstpflicht ergebenden Pflichten
+nach der Ausbildungsdienstverordnung vom 20. September 199943, soweit die vorliegende Verordnung keine Abweichung vorsieht.
 Art. 36
 
 Beförderung im militärischen Grad
@@ -739,10 +715,39 @@ Mutationen in der Armee.45
 2 Die Direktoren der Bundesämter müssen dem zur Weiterausbildung vorgeschlage-
 
 nen Instruktor die für seine rechtzeitige Beförderung notwendigen Dienste ermöglichen, damit er gleichzeitig mit den anderen Angehörigen der Armee gleichen Grades
-und Dienstalters befördert werden kann. Der Instruktor ist verpflichtet, einem Aufgebot für die militärische Weiterausbildung Folge zu leisten. 46
+und Dienstalters befördert werden kann. Der Instruktor ist verpflichtet, einem Aufgebot für die militärische Weiterausbildung Folge zu leisten.46
 3 ...47
 
+40
+41
+42
+
+43
+44
+45
+46
+47
+
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Fassung des Satzes gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
+Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13). Fassung gemäss Art. 121
+Ziff. 2 der Ausbildungsdienstverordnung vom 20. Sept. 1999, in der Fassung der V vom
+27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 190).
+SR 512.21
+[AS 1995 290, 1996 399, 1997 347, 1998 1866. AS 1999 2903 Art. 120 Bst. d]. Siehe
+heute die Ausbildungsdienstverordnung vom 20. Sept. 1999 (SR 512.21).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
+161).
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+
+11
+
+512.41
+
 Art. 36a48
+
+Ausbildung. Beförderung
 
 Beförderung zum Adjutantunteroffizier
 
@@ -759,31 +764,6 @@ Funktionsjahren (Grundmodell) beziehungsweise vier Funktionsjahren (Ausnahmemode
 
 len sie als Ausbilder der Truppe entsprechend ihrer Fachausbildung als Instruktor.
 Ihre militärische Einteilung richtet sich nach dem Einsatz.
-
-42
-43
-44
-45
-46
-47
-48
-
-12
-
-Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
-SR 512.21
-SR 512.51
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
-161).
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-Eingefügt duch Ziff. I der V vom 29. Nov. 1995 (AS 1996 161). Fassung gemäss Ziff. I
-der V vom 2. Dez. 1996 (AS 1997 13).
-
-512.41
-
-Instruktionskorps
-
 Art. 36b49
 
 Beförderung zum Stabsadjutanten
@@ -795,7 +775,13 @@ der Zusatzausbildung nach den Bestimmungen der Verordnung des VBS vom
 der Truppe ist nicht erforderlich.
 2 Die Beförderung erfolgt jeweils auf den 1. Januar oder auf den 1. Juli.
 
-Art. 36c51
+3 Die nach dieser Bestimmung zum Stabsadjutanten beförderten Berufsunteroffiziere
+
+werden in der Regel in die Personalreserve eingeteilt. Der Chef Heer regelt im Einvernehmen mit dem Kommandanten der Luftwaffe die Einzelheiten.51
+4 Ausbildungstage in Stabs-, Führungs- und Technischen Lehrgängen sowie in der
+Zusatzausbildung nach Absatz 1 werden bis zu 45 Tagen an die Gesamtdienstleistungspflicht angerechnet. 52
+
+Art. 36c53
 
 Assistenten der Verteidigungsattachés
 
@@ -805,6 +791,29 @@ hen sind und die den Grad eines Stabsadjutanten nicht bereits innehaben, können
 diesen Grad für die Dauer der Ausübung ihres Amtes bekleiden.
 2 Der Generalstabschef regelt die Ausbildung.
 
+48
+49
+50
+51
+52
+53
+
+12
+
+Eingefügt duch Ziff. I der V vom 29. Nov. 1995 (AS 1996 161). Fassung gemäss Ziff. I
+der V vom 2. Dez. 1996 (AS 1997 13).
+Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
+Wird in der AS später veröffentlicht.
+Eingefügt durch Art. 121 Ziff. 2 der Ausbildungsdienstverordnung vom 20. Sept. 1999, in
+der Fassung der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 190).
+Eingefügt durch Art. 121 Ziff. 2 der Ausbildungsdienstverordnung vom 20. Sept. 1999, in
+der Fassung der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 190).
+Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
+
+512.41
+
+Instruktionskorps
+
 Art. 37
 
 Einteilung nach Erfüllung der Wehrpflicht
@@ -813,7 +822,7 @@ Einteilung nach Erfüllung der Wehrpflicht
 
 fern er nicht ausdrücklich die Entlassung aus der Wehrpflicht verlangt.
 Er wird mit dem Übertritt in den Ruhestand auf den nächstordentlichen Termin aus
-der Wehrpflicht entlassen.52
+der Wehrpflicht entlassen.54
 
 2
 
@@ -824,46 +833,32 @@ Auflösung des Dienstverhältnisses
 
 1 Instruktoren werden nur bis Ende des Kalenderjahres wiedergewählt, in dem sie
 
-das 58. Altersjahr vollenden; für die in der ersten Jahreshälfte geborenen Instruktoren wird das Dienstverhältnis auf Jahresmitte aufgelöst.53
+das 58. Altersjahr vollenden; für die in der ersten Jahreshälfte geborenen Instruktoren wird das Dienstverhältnis auf Jahresmitte aufgelöst.55
 2 Die Wahlbehörde kann mit Zustimmung des Instruktors in dienstlich begründeten
 
-Fällen das Dienstverhältnis jeweils für ein weiteres Kalenderjahr über die in Absatz 1
-erwähnte Altersgrenze hinaus verlängern, längstens jedoch bis zum Ende des Kalenderjahres, in dem der Instruktor das 62. Altersjahr erfüllt.
-
-49
-50
-51
-52
-
-53
-
-Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
-Wird in der AS später veröffentlicht.
-Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1997 13).
-Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113). Fassung gemäss Art.
-121 Ziff. 2 der Ausbildungsdienstverordnung vom 20. Sept. 1999, in Kraft seit. 1. Jan.
-2000 (SR 512.21).
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-
-13
-
-512.41
-
-Ausbildung. Beförderung
-
+Fällen das Dienstverhältnis jeweils für ein weiteres Kalenderjahr über die in Absatz 1 erwähnte Altersgrenze hinaus verlängern, längstens jedoch bis zum Ende des Kalenderjahres, in dem der Instruktor das 62. Altersjahr erfüllt.
 3 Das Dienstverhältnis der Instruktoren, die gemäss Feststellung der Wahlbehörde
 
 aus andern Gründen als Invalidität und ohne eigenes Verschulden nicht mehr in ihrer
 beamtenrechtlichen Stellung verwendet werden, kann von der Wahlbehörde bereits
-nach dem vollendeten 50. Altersjahr aufgelöst werden. Ist der Bundesrat Wahlbehörde, so entscheidet das VBS.
-4 ...54
+nach dem vollendeten 55. Altersjahr aufgelöst werden. Ist der Bundesrat Wahlbehörde, so entscheidet das VBS.56
+4 ...57
 
-Art. 3955
+Art. 3958
 Art. 40
 
 Mithilfe bei Berufswechsel
 
 Dem Instruktor kann eine finanzielle Mithilfe gewährt werden, wenn:
+
+54
+
+55
+56
+57
+
+58
+
 a.
 
 ihm anlässlich eines Laufbahngesprächs ein Berufswechsel empfohlen wird;
@@ -872,12 +867,31 @@ b.
 
 er nach Artikel 38 Absatz 3 aus dem Bundesdienst ausscheidet.
 
+Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 113). Fassung gemäss Art.
+121 Ziff. 2 der Ausbildungsdienstverordnung vom 20. Sept. 1999, in Kraft seit. 1. Jan.
+2000 (SR 512.21).
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+Fassung gemäss Ziff. II 2 der V vom 28. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2429).
+Aufgehoben durch Art. 14 Abs. 2 Bst. b der V vom 2. Dez. 1991 über die Leistungen bei
+vorzeitigem Altersrücktritt von Bediensteten in besonderen Dienstverhältnissen
+(SR 510.24).
+Aufgehoben durch Art. 14 Abs. 2 Bst. b der V vom 2. Dez. 1991 über die Leistungen bei
+vorzeitigem Altersrücktritt von Bediensteten in besonderen Dienstverhältnissen
+(SR 510.24).
+
+13
+
+512.41
+
+Ausbildung. Beförderung
+
 Art. 41
 
 Freiwillige Auflösung des Dienstverhältnisses
 
 Löst der Instruktor sein Dienstverhältnis freiwillig auf, so unterbleibt die Rückforderung eines Besoldungsteils nach Artikel 56 Absatz 2 der Beamtenordnung (1) vom
-10. November 195956.
+10. November 195959.
 
 10. Abschnitt: Instruktoren im Angestelltenverhältnis
 Art. 42
@@ -886,33 +900,11 @@ Art. 42
 
 Das Dienstverhältnis von Bewerbern, die als Beamte oder ständige Angestellte im
 Bundesdienst stehen, ist entsprechend umzugestalten, sofern die bisherige Dienststelle nicht eine Beurlaubung bewilligt.
-Art. 4357
+Art. 4360
 
 Dienstfahrzeuge
 
 Das VBS regelt Übernahme und Verwendung von Dienstfahrzeugen durch Instruktoren, die nichtständige Angestellte sind.
-
-54
-
-55
-
-56
-57
-
-14
-
-Aufgehoben durch Art. 14 Abs. 2 Bst. b der V vom 2. Dez. 1991 über die Leistungen bei
-vorzeitigem Altersrücktritt von Bediensteten in besonderen Dienstverhältnissen (SR
-510.24).
-Aufgehoben durch Art. 14 Abs. 2 Bst. b der V vom 2. Dez. 1991 über die Leistungen bei
-vorzeitigem Altersrücktritt von Bediensteten in besonderen Dienstverhältnissen (SR
-510.24).
-SR 172.221.101
-Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
-
-512.41
-
-Instruktionskorps
 
 11. Abschnitt: Ausserordentliche Instruktoren
 Art. 44
@@ -951,6 +943,18 @@ nicht Ausrüstungsgegenstände der Kampfbekleidung 90 getragen werden.
 ausserordentlichen Instruktor, der nicht in anderer Eigenschaft in einem
 Dienstverhältnis zum Bund steht, gilt zur Bestimmung des Anspruchs auf Vergütungen der Wohnort als Dienstort.
 
+59
+60
+
+14
+
+SR 172.221.101
+Fassung gemäss Ziff. I der V vom 12. Dez. 1994 (AS 1995 113).
+
+512.41
+
+Instruktionskorps
+
 3 Die Vergütungen für Gefreite und Soldaten, die als ausserordentliche Instruktoren
 
 eingesetzt werden, richten sich nach den Ansätzen für Unteroffiziere.
@@ -966,25 +970,14 @@ Art. 47
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Dezember 197358 über das Instruktionskorps wird aufgehoben.
-
-58
-
-[AS 1973 2106, 1978 1969, 1988 174]
-
-15
-
-512.41
-
-Ausbildung. Beförderung
-
+Die Verordnung vom 17. Dezember 197361 über das Instruktionskorps wird aufgehoben.
 Art. 48
 
 Übergangsbestimmung
 
 Für Majore und Oberstleutnants, die bis zum Ablauf der Amtsdauer 1993–1996 das
-50. bzw. 54. Altersjahr vollenden werden, gilt Artikel 25 Absatz 159 der Verordnung
-vom 17. Dezember 197360 über das Instruktionskorps weiter.
+50. bzw. 54. Altersjahr vollenden werden, gilt Artikel 25 Absatz 162 der Verordnung
+vom 17. Dezember 197363 über das Instruktionskorps weiter.
 Art. 49
 
 Inkrafttreten
@@ -1002,6 +995,11 @@ die als Kommandant der Generalstabskurse, Kommandant der
 Schiessschule, Kommandant der Zentralen Gebirgskampfschule, Kreisinstruktor,
 Chef der Aushebung oder die als Instruktor gewählt sind, werden nur bis Ende des
 Kalenderjahres wiedergewählt, in dem sie das folgende Altersjahr vollenden:
+
+61
+62
+63
+
 a.
 
 Majore
@@ -1020,7 +1018,17 @@ Oberstbrigadiers, Oberste und Adjutantunteroffiziere
 
 58. Altersjahr
 
-Schlussbestimmungen der Änderung vom 29. November 199561
+[AS 1973 2106, 1978 1969, 1988 174]
+Siehe hiernach.
+[AS 1973 2106, 1978 1969, 1988 174]
+
+15
+
+512.41
+
+Ausbildung. Beförderung
+
+Schlussbestimmungen der Änderung vom 29. November 199564
 1 Die Beförderung nach Artikel 36a erfolgt erstmals auf den 1. Juli 1996.
 2 Dem Instruktor im Grad eines Adjutantunteroffiziers, der am 31. Dezember 1995
 
@@ -1028,12 +1036,8 @@ die Bedingungen in den Weisungen des Personalchefs für Instruktoren vom
 5. September 1994 betreffend die Ausbildung und Beförderung in die Funktionsstufen 2–4 (Stabsadjutant) erfüllt hat, kann der Grad eines Stabsadjutanten bereits auf
 den 1. Januar 1996 verliehen werden.
 
-59
-60
-61
+64
 
 16
 
-Siehe hiernach.
-[AS 1973 2106, 1978 1969, 1988 174]
 AS 1996 161
