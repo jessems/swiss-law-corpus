@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254"
 title: "Verordnung vom 9. Juni 1986 über umweltgefährdende Stoffe (Stoffverordnung, StoV)"
 short: "StoV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1254_1254_1254-20000301-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1254_1254_1254-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.013
 
 (Stoffverordnung, StoV)
-vom 9. Juni 1986 (Stand am 28. März 2000)
+vom 9. Juni 1986 (Stand am 8. August 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 26 Absatz 3, 29, 30a–30d, 32abis, 38 Absatz 3, 39 Absatz 1,
@@ -5535,10 +5535,11 @@ auftreten, gilt ein Höchstwert von 0,05 Gewichtsprozent Quecksilber.
 3 Die Höchstwerte nach den Absätzen 1 und 2 gelten nicht für Alkali-Mangan-
 
 Knopfbatterien.
-
 161
 
-Fassung gemäss Ziff. I der V vom 1. Juli 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2009).
+Fassung gemäss Ziff. I der V vom 1. Juli 1998 (AS 1998 2009). Bereinigt gemäss Art. 22
+Abs. 2 der V vom 5 Juli 2000 über Getränkeverpackungen, in Kraft seit 1. Jan. 2001
+(SR 814.621).
 
 81
 
@@ -5588,8 +5589,8 @@ Gemeinschaften vom 18. März 1991167 über gefährliche Stoffe enthaltende Batte
 und Akkumulatoren an den technischen Fortschritt.
 3 Auf Knopfbatterien und -akkumulatoren, die unverpackt abgegeben werden, müs-
 
-sen die nach den Absätzen 1 und 2 verlangten Angaben nicht angebracht sein. Wer-
-
+sen die nach den Absätzen 1 und 2 verlangten Angaben nicht angebracht sein. Werden Knopfbatterien und -akkumulatoren verpackt abgegeben, müssen diese Angaben
+auf der Verpackung angebracht sein.
 162
 163
 164
@@ -5613,8 +5614,6 @@ Umwelt, Wald und Landschaft, 3003 Bern
 
 Stoffverordnung
 
-den Knopfbatterien und -akkumulatoren verpackt abgegeben, müssen diese Angaben
-auf der Verpackung angebracht sein.
 4 Werden Batterien oder Akkumulatoren verpackt abgegeben, so müssen die Anga-
 
 ben nach den Absätzen 1 und 2 zusätzlich auf der Verpackung angebracht sein; ausgenommen sind durchsichtige Umhüllungen, unter denen die Angaben auf der Batterie oder dem Akkumulator vollständig erkennbar und lesbar bleiben.
@@ -5670,6 +5669,9 @@ Rücknahmepflicht
 
 ben, müssen alle derartigen Batterien und Akkumulatoren von Verbrauchern unentgeltlich zurücknehmen. Die Rücknahme von Bleiakkumulatoren richtet sich nach
 Absatz 2.
+2 Händler, die Bleiakkumulatoren abgeben oder Batterien und Akkumulatoren mit
+
+einem Gewicht über 5 kg abgeben, müssen diejenigen Typen von Batterien und
 
 83
 
@@ -5677,8 +5679,6 @@ Absatz 2.
 
 Schutz des ökologischen Gleichgewichts
 
-2 Händler, die Bleiakkumulatoren abgeben oder Batterien und Akkumulatoren mit
-einem Gewicht über 5 kg abgeben, müssen diejenigen Typen von Batterien und
 Akkumulatoren, die sie in ihrem Sortiment führen, von Verbrauchern zurücknehmen.
 3 Für Hersteller gelten die Pflichten nach den Absätzen 1 und 2 gegenüber Händlern
 
@@ -5731,6 +5731,8 @@ a.
 Die Höhe des Pfandes richtet sich nach dem Gewicht der Nickel-CadmiumKleinakkumulatoren:
 1. 3 Fr. bis zu einem Gewicht von 50 g;
 2. 5 Fr. bis zu einem Gewicht von 100 g;
+3. 10 Fr. bis zu einem Gewicht von 250 g;
+4. 20 Fr. bis zu einem Gewicht von 1 kg.
 
 814.013
 
@@ -5742,8 +5744,6 @@ c.
 d.
 e.
 
-3. 10 Fr. bis zu einem Gewicht von 250 g;
-4. 20 Fr. bis zu einem Gewicht von 1 kg.
 Nickel-Cadmium-Kleinakkumulatoren, die ausschliesslich für die Verwendung in der Armee abgegeben werden, sind nicht pfandbelastet.
 Das Bundesamt kann diejenigen Hersteller und Händler für eine bestimmte
 Frist von der Pflicht zur Pfanderhebung befreien, welche mit anderen Massnahmen einen Rücklauf von mindestens 80 Gewichtsprozent sicherstellen;
@@ -5800,16 +5800,16 @@ b.
 
 Bleiakkumulatoren;
 
+c.
+
+Batterien und Akkumulatoren, die ausschliesslich für die Verwendung in der
+Armee bestimmt sind.
+
 85
 
 814.013
 
-c.
-
 Schutz des ökologischen Gleichgewichts
-
-Batterien und Akkumulatoren, die ausschliesslich für die Verwendung in der
-Armee bestimmt sind.
 
 3 Gebührenpflichtige müssen sich bei der Organisation melden.
 
@@ -5865,7 +5865,14 @@ Regel insgesamt höchstens 25 Prozent der jährlichen Gebühreneinnahmen verwend
 
 dieser ein begründetes Gesuch einreichen. Die Organisation kann die Angaben
 bestimmen, welche die Gesuche enthalten müssen.
-4 Über Leistungen an Dritte entscheidet die Organisation durch Verfügung.
+4 ...
+
+65
+
+Organisation
+
+1 Das Bundesamt beauftragt eine geeignete private Organisation mit der Erhebung,
+der Verwaltung und der Verwendung der Gebühr. Die Organisation darf keine wirt-
 
 86
 
@@ -5873,13 +5880,7 @@ bestimmen, welche die Gesuche enthalten müssen.
 
 Stoffverordnung
 
-65
-
-Organisation
-
-1 Das Bundesamt beauftragt eine geeignete private Organisation mit der Erhebung,
-
-der Verwaltung und der Verwendung der Gebühr. Die Organisation darf keine wirtschaftlichen Interessen im Zusammenhang mit der Herstellung, der Einfuhr oder der
+schaftlichen Interessen im Zusammenhang mit der Herstellung, der Einfuhr oder der
 Entsorgung von gebührenpflichtigen Batterien und Akkumulatoren wahrnehmen.
 2 Das Bundesamt schliesst mit der Organisation jeweils für längstens fünf Jahre
 
@@ -5936,13 +5937,24 @@ Akkumulatoren.
 
 Artikel 62 Absatz 3 erfüllt.
 
+66a
+
+Verfahren und Rechtspflege
+
+1 Über Gesuche um Leistungen nach Ziffer 64 an Dritte entscheidet die Organisation
+
+durch Verfügung.
 87
 
 814.013
 
-7
-
 Schutz des ökologischen Gleichgewichts
+
+2 Gegen Verfügungen der Organisation kann beim Departement Beschwerde geführt
+
+werden.
+
+7
 
 Meldepflichten
 
@@ -5994,18 +6006,25 @@ Ziffer 62 in Kraft.
 4 Betreiber von Verwertungsanlagen müssen der Organisation bei Inkrafttreten der
 
 Bestimmungen über die vorgezogene Entsorgungsgebühr (Ziff. 6) umgehend die
-Menge der zu diesem Zeitpunkt zwischengelagerten Batterien und Akkumulatoren
-sowie den Anteil, dessen Verwertung bereits vergütet worden ist, melden. Diese
-Meldung muss jeweils per 30. Juni und 31. Dezember aktualisiert werden, bis sämtliche dieser Batterien und Akkumulatoren verwertet worden sind.
 168
 
 88
 
 SR 814.610
 
+Stoffverordnung
+
 814.013
 
-Stoffverordnung
+Menge der zu diesem Zeitpunkt zwischengelagerten Batterien und Akkumulatoren
+sowie den Anteil, dessen Verwertung bereits vergütet worden ist, melden. Diese
+Meldung muss jeweils per 30. Juni und 31. Dezember aktualisiert werden, bis sämtliche dieser Batterien und Akkumulatoren verwertet worden sind.
+
+89
+
+814.013
+
+Schutz des ökologischen Gleichgewichts
 
 Anhang 4.11169
 (Art. 9, 11, 35 und 61)
@@ -6060,17 +6079,17 @@ c.
 
 169
 
+90
+
 für die Einfuhr sowohl von Motorfahrzeugen mit Schaumstoffen, die mit
 Hilfe vollständig halogenierter Fluorchlorkohlenwasserstoffe (Anhang 3.4)
 Fassung gemäss Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Bereinigt gemäss Ziff.
 I der V vom 29. Nov. 1995 (AS 1995 5505) und Ziff. I der V vom 4. Nov. 1998 (AS 1999
 39 1362).
 
-89
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 hergestellt worden sind, als auch von dazu gehörenden Ersatz- und Zubehörteilen mit solchen Schaumstoffen, wenn sie vor dem 1. Oktober 1994
 hergestellt worden sind;
@@ -6137,11 +6156,11 @@ müssen die Abnehmer auf der Etikette oder in anderer gleichwertiger Form inform
 dürfen noch bis zum 31. Dezember 1991 als Handelsware eingeführt oder von einem
 Hersteller abgegeben werden, wenn:
 
-90
-
-Stoffverordnung
+91
 
 814.013
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -6180,11 +6199,11 @@ Absatz 1
 entspricht, darf auf kunststoffhaltigen Erzeugnissen und Gegenständen noch bis zum
 30. November 1999 angebracht sein.
 
-91
+92
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 Anhang 4.12
 (Art. 9, 11, 35 und 61)
@@ -6236,7 +6255,7 @@ Ersatzteile für cadmierte Gegenstände.
 
 zulassen, wenn:
 
-92
+2
 
 a.
 
@@ -6250,17 +6269,17 @@ c.
 
 die aufgebrachte Menge Cadmium nicht höher ist, als es für die bestimmungsgemässe Verwendung des Gegenstandes nötig ist.
 
-814.013
-
-Stoffverordnung
-
-2
-
 Verzinkte Gegenstände
 
 1 Hersteller, die Gegenstände verzinken, müssen dafür sorgen, dass der Cadmiumge-
 
 halt des aufgebrachten Zinks folgende Höchstwerte nicht überschreitet:
+
+93
+
+814.013
+
+Schutz des ökologischen Gleichgewichts
 
 Höchstwert für Cadmium in
 Milligramm je Kilogramm Zink
@@ -6302,11 +6321,11 @@ stimmungen dieses Anhangs eingeführt oder abgegeben werden.
 auf Antrag eine längere Frist einräumen, wenn er nachweist, dass die Umstellung der
 Produktion innert dieser Frist wirtschaftlich nicht tragbar ist.
 
-93
+94
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 Anhang 4.13170
 (Art. 9, 11, 35 und 61)
@@ -6346,13 +6365,13 @@ bewilligung noch bis zum 30. Juni 1989 zulässig.
 
 170
 
-94
-
 Eingefügt durch Ziff. I der V vom 11. Mai 1988, in Kraft seit 1. Juli 1988 (AS 1988 911).
 
-Stoffverordnung
+95
 
 814.013
+
+Schutz des ökologischen Gleichgewichts
 
 Anhang 4.14171
 (Art. 9, 11, 35 und 61)
@@ -6421,14 +6440,14 @@ Die Etikette von Behältern, die mehr als 2,5 Liter halogenierte Lösungsmittel 
 
 171
 
+96
+
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Bereinigt gemäss Ziff.
 I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5505).
 
-95
+Stoffverordnung
 
 814.013
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -6482,9 +6501,6 @@ hinzugekommenen Verunreinigungen oder Zusätze, zurücknehmen oder die Rücknahm
 Verwertung
 
 Der Kanton kann von Inhabern halogenierter Lösungsmittelabfälle und von Betrieben, die solche Abfälle zur Entsorgung entgegennehmen, verlangen, dass sie:
-
-96
-
 a.
 
 abklären, ob Möglichkeiten zur Verwertung bestehen oder geschaffen werden können, und
@@ -6499,11 +6515,13 @@ für die Verwertung dieser Abfälle sorgen, wenn dies technisch möglich und
 wirtschaftlich tragbar ist und keinen unverhältnismässigen Energieverbrauch
 verursacht.
 
-Stoffverordnung
+97
+
+814.013
 
 4
 
-814.013
+Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen
 
@@ -6556,11 +6574,11 @@ Vorkehrungen zur Verminderung von Emissionen getroffen worden sind.
 füllen, dürfen noch bis zum 30. Juni 1996 als Handelsware eingeführt oder von einem Hersteller abgegeben werden.
 6 Die Bestimmungen nach Ziffer 3 b treten am 1. Juli 1996 in Kraft.
 
-97
+98
+
+Stoffverordnung
 
 814.013
-
-Schutz des ökologischen Gleichgewichts
 
 Anhang 4.15172
 (Art. 9, 11, 35 und 61)
@@ -6624,16 +6642,16 @@ nötig ist.
 
 172
 
-98
-
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Bereinigt gemäss Ziff.
 I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5505).
 
-Stoffverordnung
+99
+
+814.013
 
 23
 
-814.013
+Schutz des ökologischen Gleichgewichts
 
 Information der Abnehmer
 
@@ -6674,15 +6692,15 @@ Ziffer 21 am 1. Januar 1996 in Kraft.
 174
 175
 
+100
+
 SR 814.610
 SR 814.600
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft.
 
-99
+Stoffverordnung
 
 814.013
-
-Schutz des ökologischen Gleichgewichts
 
 Anhang 4.16176
 (Art. 9, 11, 35 und 61)
@@ -6716,6 +6734,9 @@ enthalten, ist verboten.
 Ausnahmen
 
 Das Verbot nach Ziffer 21 gilt nicht:
+
+176
+
 a.
 
 für das Abgeben oder Einführen zum Zwecke der Unschädlichmachung;
@@ -6739,18 +6760,16 @@ Armee oder in Atomanlagen nach dem Stand der Technik der Brandverhütung ohne de
 Löschmittel nicht ausreichend gewährleistet ist; in weiteren, vergleichbaren
 Fällen kann das Bundesamt den Inhabern von Einzelobjekten befristete Ausnahmen gewähren.
 
-176
-
-100
-
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Fassung gemäss Ziff. I
 der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5505).
 
-Stoffverordnung
+101
+
+814.013
 
 23
 
-814.013
+Schutz des ökologischen Gleichgewichts
 
 Ausfuhr
 
@@ -6794,11 +6813,6 @@ Information des Bundesamtes
 
 von Geräten, die mehr als 8 kg ozonschichtabbauende Löschmittel
 enthalten, oder von stationären Anlagen mit solchen Löschmitteln müssen dem Bundesamt bis zum 31. Dezember 1991 mitteilen:
-
-177
-178
-179
-
 a.
 
 die Art und den Standort der Geräte und Anlagen;
@@ -6815,15 +6829,19 @@ d.
 
 das Datum der Beschaffung oder der Installation.
 
+177
+178
+179
+
+102
+
 SR 814.610
 SR 814.600
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern
 
-101
+Stoffverordnung
 
 814.013
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die Inhaber von Geräten, die mehr als 8 kg in der Luft stabile Löschmittel enthal-
 
@@ -6904,11 +6922,13 @@ Löschmittel (Ziff. 22 Bst. d).
 2 Die Angaben müssen sich auf das Vorjahr beziehen und aufgeschlüsselt sein nach:
 
 a.
-102
 
 bestehenden und neuen Geräten und Anlagen;
+103
 
-Stoffverordnung
+814.013
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -6917,8 +6937,6 @@ der Art des Löschmittels;
 c.
 
 der Art der Behandlung.
-
-814.013
 
 3 Wer ozonschichtabbauende Löschmittel ausführt, muss dem Bundesamt spätestens
 
@@ -6943,11 +6961,11 @@ folgen, soweit entsprechende Unterlagen vorhanden sind.
 te oder Anlagen mit solchen Löschmitteln müssen für das Jahr 1995 erfolgen, soweit
 entsprechende Unterlagen vorhanden sind.
 
-103
+104
+
+Stoffverordnung
 
 814.013
-
-Schutz des ökologischen Gleichgewichts
 
 Anhang 4.17180
 (Art. 9, 11, 35 und 61)
@@ -6979,14 +6997,14 @@ sich um Kleinmengen aus aussereuropäischen Ländern handelt, in denen die Verwe
 
 180
 
-104
-
 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5505).
 
+105
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 5181
 (Art. 67)
@@ -7050,13 +7068,13 @@ Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und Ziff. I der
 heute die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der
 Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
 
-105
+106
 
-814.013
+Stoffverordnung
 
 4
 
-Schutz des ökologischen Gleichgewichts
+814.013
 
 Gebührenverfügung; Rechtsmittel
 
@@ -7134,4 +7152,10 @@ für Schreibarbeiten die Höhe der Gebühr je Seite.
 die Prüfung von Wiedererwägungsgesuchen können Gebühren von bis zu
 50 Prozent der vom Departement festgelegten Ansätze erhoben werden.
 
-106
+107
+
+814.013
+
+108
+
+Schutz des ökologischen Gleichgewichts
