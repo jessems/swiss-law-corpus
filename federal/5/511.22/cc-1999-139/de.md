@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/139"
 title: "Verordnung vom 7. Dezember 1998 über das militärische Kontrollwesen (VmK)"
 short: "VmK"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/139/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-139-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/139/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-139-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 511.22
 
 (VmK)
-vom 7. Dezember 1998 (Stand am 7. Dezember 1999)
+vom 7. Dezember 1998 (Stand am 6. Februar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 5, 27 Absatz 2, 146 Absatz 4, 147 Absatz 4, 148
@@ -175,9 +175,9 @@ von amtlichen Ausweisen über Personalien wie Geburtsschein, Familienbüchlein, 
 
 Militärisches Kontrollwesen
 
-511.22
-
 d.
+
+511.22
 
 vom Versichertenausweis und von der Zentralen Ausgleichsstelle der
 Alters-, Hinterlassenen- und Invalidenversicherung (AHV-Ausweis);
@@ -345,7 +345,6 @@ c.
 die PISA-Datenträger, deren Verwendung er verlangt und die er zur Verfügung stellt.
 
 3 Die Kantone tragen die restlichen Kosten, die ihnen durch die Anwendung des
-
 PISA entstehen, namentlich auch die Kosten für den Anschluss und die Einrichtung
 der technischen Grundausrüstung.
 4 Sie tragen ferner die Kosten, die sich für sie aus dem Weiterausbau des PISA erge-
@@ -431,7 +430,6 @@ Führung der Sektionskontrolle
 
 Kantonen, die ihre Kreise nicht in Militärsektionen unterteilen, führt der
 Stammkontrollführer die Daten der Sektionskontrolle im PISA.
-
 2 Die kantonalen Militärbehörden sind für die sachlich richtige und zeitgerechte
 
 Führung der Sektionskontrolle bzw. für die Führung der Daten der Sektionskontrolle im PISA verantwortlich; sie lassen die Sektionskontrolle von den Kreiskommandanten mindestens alle drei Jahre kontrollieren.
@@ -496,11 +494,8 @@ keinen Auslandurlaub erhalten, wird das Dienstbüchlein vor der Aushebung abgege
 Angehörigen des Rotkreuzdienstes erst wenn feststeht, dass sie militärdienstpflichtig
 sind.
 2 Auslandschweizer, die nicht unter Absatz 1 fallen, erhalten nur ein Dienstbüchlein,
-
 wenn sie sich freiwillig zum Militärdienst melden.
-3 Für die Ausstellung und Abgabe des Dienstbüchleins sind die kantonalen Militär-
-
-behörden verantwortlich, für die Ausstellung und Abgabe an Auslandschweizer nach
+3 Für die Ausstellung und Abgabe des Dienstbüchleins sind die kantonalen Militärbehörden verantwortlich, für die Ausstellung und Abgabe an Auslandschweizer nach
 Absatz 2 die Untergruppe Personelles.
 4 Das Dienstbüchlein wird, entsprechend der Muttersprache der betroffenen Person,
 
@@ -646,7 +641,6 @@ Verlust
 
 dessen Feststellung dem Sektionskontrollführer gemeldet werden; Zivildienstpflichtige melden den Verlust der Regionalen Vollzugsstelle.
 2 Der Sektionskontrollführer leitet die Meldung an das Kreiskommando weiter, das
-
 nach Anhang 6 2. Abschnitt die Ausstellung des Duplikates einzuleiten hat. Die Regionale Vollzugsstelle leitet die Meldung an die Untergruppe Personelles weiter, die
 beim zuständigen Kreiskommando die Ausstellung des Duplikates veranlasst.
 3 Für das Ausstellen des Duplikates wird eine Gebühr erhoben. Sie wird nach dem
@@ -741,9 +735,7 @@ Militärisches Kontrollwesen
 2 Als Wohngemeinde gilt die Gemeinde, in der die zivilen Ausweisschriften nach
 
 Gesetz zu hinterlegen sind; vorbehalten bleibt Artikel 44 Absatz 4 Buchstaben b–d.
-3 Die Gemeinden
-
-sind verpflichtet, die Hinterlegung oder die Herauslösung der
+3 Die Gemeinden sind verpflichtet, die Hinterlegung oder die Herauslösung der
 Ausweisschriften eines Wehrpflichtigen dem für die Gemeinde zuständigen Sektionskontrollführer zu melden.
 4 Sie melden dem Sektionskontrollführer zudem die Änderung der Wohnadresse ei-
 
@@ -807,7 +799,6 @@ Art. 40
 
 Meldepflichtigen melden dem Sektionskontrollführer unter Vorlage des
 Dienstbüchleins jede Änderung des ausgeübten Berufs.
-
 2 Der
 
 Truppenkommandant überprüft nach Anordnung des Korpskontrollführers
@@ -817,7 +808,7 @@ Beilage des Dienstbüchleins dem Korpskontrollführer.
 
 3 Jede Änderung des ausgeübten Berufs, die nicht aufgrund einer Meldung des Sek-
 
-tionskontrollführers ins PISA eingegeben worden ist, meldet das PISA dem Sektionskontrollführer zur Nachführung der Sektionskontrolle und des Dienstb üchleins.
+tionskontrollführers ins PISA eingegeben worden ist, meldet das PISA dem Sektionskontrollführer zur Nachführung der Sektionskontrolle und des Dienstbüchleins.
 Art. 41
 
 An- und Abmeldung über die Einwohnerkontrolle
@@ -852,14 +843,13 @@ Nachforschungen
 dung bei einer Militärsektion in einer andern Militärsektion an, so veranlasst der
 Stammkontrollführer Nachforschungen.
 2 Ist die Wohnadresse von Meldepflichtigen im Inland aus irgendeinem Grund nicht
-
 bekannt, so forscht der Sektionskontrollführer nach dem Aufenthalt der Meldepflichtigen.
 
 12
 
-511.22
-
 Militärisches Kontrollwesen
+
+511.22
 
 3 Die Nachforschungen werden von den Verwaltungseinheiten bei Stellen und Per-
 
@@ -888,10 +878,7 @@ b.
 
 mit Wohnsitz in der Schweiz Besatzungsmitglied von Schiffen schweizerischer Rheintransportunternehmen sind.
 
-2 Keinen Auslandurlaub benötigen Instruktoren,
-
-die ins Ausland abkommandiert
-
+2 Keinen Auslandurlaub benötigen Instruktoren, die ins Ausland abkommandiert
 werden.
 3 Meldepflichtige, die keinen Auslandurlaub benötigen, sorgen während des Aus-
 
@@ -942,10 +929,10 @@ Auslandurlaub in der Regel erst erteilt, wenn sie den Dienst geleistet haben.
 3 Bei Ersatzpflichtigen richtet sich die Erteilung des Auslandurlaubes nach Artikel
 
 35 des Bundesgesetzes vom 12. Juni 19592 über den Wehrpflichtersatz und nach
-Artikel 50 der Verordnung vom 30. August 1995 3 über den Wehrpflichtersatz.
+Artikel 50 der Verordnung vom 30. August 19953 über den Wehrpflichtersatz.
 4 Besatzungsmitgliedern von Schiffen schweizerischer Rheintransportunternehmen
-
 wird der Auslandurlaub erst erteilt, wenn sie die Aushebung und allenfalls die Rekrutenschule bestanden haben.
+
 Art. 46
 
 Einreichung des Gesuches
@@ -973,11 +960,9 @@ beim Sektionskontrollführer, sofern eine solche erforderlich ist.
 
 zuständige schweizerische Vertretung nach Artikel 46 eingereicht; ausgerüstete Angehörige der Armee geben im Gesuch an, wo sich ihre Ausrüstung befindet.
 3 Kommen Meldepflichtige ihrer Pflicht nicht nach, so mahnt sie die schweizerische
-
 Vertretung. Bleibt die Mahnung erfolglos, so meldet die Vertretung der Untergruppe
 Personelles die Personalien der Säumigen, wenn möglich mit Angabe von AHVNummer, letztem Wohnort in der Schweiz, Einteilung und Grad.
 4 Die Untergruppe Personelles leitet die Meldung zur Kenntnis an die verwaltende
-
 Stelle, an den Korpskontrollführer, den Stammkontrollführer und an den Sektionskontrollführer weiter.
 
 2
@@ -1038,8 +1023,8 @@ d.
 bei Offizieren zudem der vorgesetzten Kommandostelle, die über den Offizier einen Dienstetat führt, auf dem Dienstweg.
 
 2 Wird das Gesuch gutgeheissen, so gibt der Kreiskommandant Weisungen ab über
-
 die Auswirkungen des Auslandurlaubes, die Meldepflicht und das Verhalten bei einer Mobilmachung.
+
 Art. 50
 
 Dienstbüchlein und Rücknahme der Ausrüstung
@@ -1074,13 +1059,10 @@ SR 514.10
 Wehrpflicht
 
 Gemeinde zivilrechtlich nicht abmelden, melden dies schriftlich dem Kreiskommandanten, der den Auslandurlaub erteilt hat.
-2 Der Kreiskommandant hebt den Auslandurlaub auf, es sei denn, die Meldepflichti-
-
-gen weisen nach, dass sie den Urlaub kurz nach Ablauf der Frist von Absatz 1 antreten bzw. sich bei der Gemeinde zivilrechtlich abmelden.
-3 Das PISA meldet die Aufhebung den Empfängern des Entscheides über die Ertei-
-
-lung des Auslandurlaubes; bei Offizieren leitet der Korpskontrollführer bzw. die
+2 Der Kreiskommandant hebt den Auslandurlaub auf, es sei denn, die Meldepflichtigen weisen nach, dass sie den Urlaub kurz nach Ablauf der Frist von Absatz 1 antreten bzw. sich bei der Gemeinde zivilrechtlich abmelden.
+3 Das PISA meldet die Aufhebung den Empfängern des Entscheides über die Erteilung des Auslandurlaubes; bei Offizieren leitet der Korpskontrollführer bzw. die
 verwaltende Stelle die Meldung auf dem Dienstweg an die vorgesetzte Kommandostelle weiter, die über den Offizier einen Dienstetat führt.
+
 Art. 52
 
 Auslandurlaub ohne Abmeldung beim Sektionskontrollführer
@@ -1095,7 +1077,6 @@ eine Verbindungsadresse im Sinn von Artikel 37 haben, bleiben beim bisher zustä
 
 rischen Vertretung an, wenn sich später herausstellt, dass der Auslandaufenthalt länger als zwei Jahre dauern wird.
 3 Nicht eingeteilte Meldepflichtige, die ihre ersatzrechtlichen Verhältnisse für die
-
 Dauer des Aufenthaltes im Ausland geregelt haben, bleiben beim bisher zuständigen
 Sektionskontrollführer angemeldet; unter Vorbehalt von Artikel 58 Absatz 3 sind sie
 während des Aufenthaltes im Ausland von der Meldepflicht befreit.
@@ -1114,7 +1095,6 @@ Auslandurlaub mit Abmeldung beim Sektionskontrollführer
 und 3 fallen, melden sich unmittelbar vor der Ausreise mit Vorlage von Dienstbüchlein und Entscheid über den bewilligten Auslandurlaub (Auslandurlaubsformular)
 beim Sektionskontrollführer ab.
 2 Der Sektionskontrollführer trägt auf dem Auslandurlaubsformular die Abmeldung
-
 ein und gibt es dem Meldepflichtigen zurück. Das Dienstbüchlein leitet er, nach
 Eintragung der Abmeldung, zur Hinterlegung nach Artikel 50 Absatz 1 an den vorgesetzten Kreiskommandanten weiter.
 3 Der Stammkontrollführer überwacht die Abmeldung beim Sektionskontrollführer.
@@ -1137,7 +1117,6 @@ Verfahren bei Grenzgängern und besonderen Meldepflichtigen
 gänger mit Angabe ihrer Personalien und der Adresse des Arbeitgebers oder der
 Ausbildungsstätte zuhanden des zuständigen Kreiskommandanten.
 2 Grenzgänger melden dem Sektionskontrollführer den Wechsel oder die Aufgabe
-
 des Arbeits- oder Ausbildungsortes. Der Sektionskontrollführer sorgt im gegebenen
 Fall für die Anmeldung bei der für den neuen Ort zuständigen Stelle.
 3 Bei Aufgabe des Arbeits- oder Ausbildungsortes in der Schweiz sucht der Grenz-
@@ -1193,11 +1172,8 @@ ununterbrochen drei Jahre im Ausland aufgehalten haben.
 
 Wehrpflicht
 
-2 Meldepflichtig
-
-sind zudem Auslandschweizer, die Wehrpflichtersatz bezahlen
+2 Meldepflichtig sind zudem Auslandschweizer, die Wehrpflichtersatz bezahlen
 müssen oder keinen Auslandurlaub erhalten.
-
 3 Der Auslandschweizer, der nach Artikel 18 MG dienstfrei oder vorübergehend
 
 vom Wehrpflichtersatz befreit ist, bleibt während dieser Zeit meldepflichtig.
@@ -1226,7 +1202,6 @@ Entgegennahme der Anmeldung
 
 Sektionskontrollführer, so vermerkt die schweizerische Vertretung dies auf der Meldung über die Anmeldung.
 3 Haben Meldepflichtige den Konsularbezirk ohne Abmeldung gewechselt, so trägt
-
 die neu zuständige Vertretung die fehlende Abmeldung auf dem Auslandurlaubsformular ein und vermerkt es auf der Meldung über die Anmeldung.
 4 Die schweizerische Vertretung trägt die Befreiung von der militärischen Melde-
 
@@ -1240,20 +1215,17 @@ Meldung der Anmeldung im Ausland
 
 der Untergruppe Personelles.
 2 Den Zuzug von Meldepflichtigen aus einem andern Konsularbezirk meldet die neu
-
 zuständige Vertretung ausserdem in gleicher Weise der bisherigen.
-3 Die Untergruppe Personelles leitet die Meldungen nach der Eingabe der Anmel-
-
-dung ins PISA an den für den letzten Wohnort zuständigen Kreiskommandanten
+3 Die Untergruppe Personelles leitet die Meldungen nach der Eingabe der Anmeldung ins PISA an den für den letzten Wohnort zuständigen Kreiskommandanten
 weiter.
+
 Art. 62
 
 Besatzungsmitglieder von Hochseeschiffen und von Schiffen
 der Rheinschifffahrt
 
-1 Meldepflichtige Besatzungsmitglieder von Hochseeschiffen schweizerischer See-
+1 Meldepflichtige Besatzungsmitglieder von Hochseeschiffen schweizerischer Seetransportunternehmen und von Schiffen schweizerischer Rheintransportunternehmen
 
-transportunternehmen und von Schiffen schweizerischer Rheintransportunternehmen
 18
 
 Militärisches Kontrollwesen
@@ -1262,10 +1234,9 @@ Militärisches Kontrollwesen
 
 melden sich innerhalb eines Monats von der Erteilung des Auslandurlaubes an gerechnet beim Kreiskommando Basel-Stadt an; im Übrigen gilt Artikel 59 Absätze 2
 und 3 für sie sinngemäss.
-2 Das Kreiskommando Basel-Stadt nimmt in diesen Fällen sinngemäss alle Aufga-
-
-ben der Militärkontrolle wahr, die den schweizerischen Vertretungen übertragen
+2 Das Kreiskommando Basel-Stadt nimmt in diesen Fällen sinngemäss alle Aufgaben der Militärkontrolle wahr, die den schweizerischen Vertretungen übertragen
 sind.
+
 Art. 63
 
 Meldepflichtige im Fürstentum Liechtenstein
@@ -1276,10 +1247,9 @@ sich gestützt auf Artikel 53 beim Sektionskontrollführer abmelden müssen, mel
 sich spätestens einen Monat nach der Ausreise aus der Schweiz bei dem für Buchs
 (SG) zuständigen Sektionskontrollführer an; im übrigen gilt Artikel 59 Absätze 2
 und 3 für sie sinngemäss.
-2 Der für Buchs (SG)
-
-zuständige Sektionskontrollführer nimmt in diesen Fällen
+2 Der für Buchs (SG) zuständige Sektionskontrollführer nimmt in diesen Fällen
 sinngemäss alle Aufgaben der Militärkontrolle wahr, die den schweizerischen Vertretungen übertragen sind.
+
 Art. 64
 
 Nachforschungen
@@ -1334,10 +1304,11 @@ Meldung des Todes im Ausland
 
 von nicht meldepflichtigen Angehörigen der Armee der Untergruppe Personelles
 schriftlich.
-2 Die Untergruppe Personelles leitet die Meldungen nach der Eingabe des Todesfal-
+2 Die Untergruppe Personelles der Armee leitet die Meldungen an das
+Kreiskommando und, wenn die verstorbene Person wehrpflichtig war, zusätzlich an
+die Wehrpflichtersatzverwaltung des letzten Wohnortkantons weiter; das
+Kreiskommando gibt den Todesfall im PISA ein.6
 
-les ins PISA an das Kreiskommando und, war die verstorbene Person wehrpflichtig,
-zusätzlich an die Wehrpflichtersatzverwaltung des letzten Wohnortkantons weiter.
 Art. 67
 
 Vorübergehender Aufenthalt in der Schweiz
@@ -1347,7 +1318,6 @@ Vorübergehender Aufenthalt in der Schweiz
 gangenem ununterbrochenem Aufenthalt im Ausland von mindestens zwölf Monaten nicht länger als drei Monate in der Schweiz aufhalten, sind von der militärischen
 Anmeldepflicht befreit; der Auslandurlaub wird nicht aufgehoben und bleibt rechtswirksam.
 2 Dauert der Aufenthalt länger als drei Monate, so sind die Auslandurlauber und die
-
 wehrpflichtigen Auslandschweizer meldepflichtig; der Auslandurlaub wird aufgehoben.
 3 In begründeten Fällen kann der für den Aufenthaltsort zuständige Kreiskomman-
 
@@ -1360,6 +1330,10 @@ vorgängig die verwaltende Stelle, den Korpskontrollführer und bei Rekruten den
 Kanton an. Er meldet ihnen die Bewilligung.
 5 Die Bewilligung wird ausserdem gemeldet:
 
+6
+
+20
+
 a.
 
 bei Meldepflichtigen nach Artikel 54:
@@ -1370,17 +1344,17 @@ b.
 bei Meldepflichtigen nach Artikel 59:
 der schweizerischen Vertretung, bei der sie zuletzt angemeldet sind oder waren.
 
-6 Die Absätze 1 und 3 sind während eines Auslandurlaubes wiederholt anwendbar,
-
-sofern sich die Betroffenen in der Zeit dazwischen wieder mindestens zwölf Monate
-ununterbrochen im Ausland aufgehalten haben.
-
-20
+Fassung gemäss Art. 121 Ziff. 1der Ausbildungsdienstverordnung vom 20. Sept. 1999, in
+der Fassung der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 190).
 
 Militärisches Kontrollwesen
 
 511.22
 
+6 Die Absätze 1 und 3 sind während eines Auslandurlaubes wiederholt anwendbar,
+
+sofern sich die Betroffenen in der Zeit dazwischen wieder mindestens zwölf Monate
+ununterbrochen im Ausland aufgehalten haben.
 7 Angehörige der Armee oder des Rotkreuzdienstes, die ausschliesslich zur Leistung
 
 von Militärdienst in die Schweiz kommen, melden sich bei der schweizerischen
@@ -1393,8 +1367,8 @@ Wohnsitznahme in der Schweiz
 
 weibliche Angehörige der Armee und Angehörige des Rotkreuzdienstes, die in der Schweiz Wohnsitz nehmen, melden sich spätestens 14 Tage
 nach der Ankunft mit Vorlage des Auslandurlaubsformulars bzw. des Wehrpflichtblattes bei dem für die Wohngemeinde zuständigen Sektionskontrollführer an.
-2 Der Sektionskontrollführer stellt die Unterlagen dem Kreiskommandanten zu, der
 
+2 Der Sektionskontrollführer stellt die Unterlagen dem Kreiskommandanten zu, der
 sich das Dienstbüchlein beim Kreiskommandanten nach Artikel 50 Absatz 1 beschafft.
 3 Bei Wehrpflichtigen, weiblichen Angehörigen der Armee und Angehörigen des
 
@@ -1428,22 +1402,22 @@ Grundlagen
 1 Die Familienregisterführer melden nach den Weisungen des VBS die männlichen
 
 Schweizer Bürger spätestens auf Ende des Jahres, in dem diese das 18. Altersjahr
-vollenden, dem für die Heimatgemeinde zuständigen Sektionskontrollführer oder
-Kreiskommandanten.
-2 Die zivilen Behörden melden die Aufnahme in das Schweizer Bürgerrecht von
 
-Männern im wehrpflichtigen Alter dem für den Wohnort der Eingebürgerten zustän21
+21
 
 511.22
 
 Wehrpflicht
 
-digen Sektionskontrollführer oder Kreiskommandanten; bei im Ausland Wohnenden
+vollenden, dem für die Heimatgemeinde zuständigen Sektionskontrollführer oder
+Kreiskommandanten.
+2 Die zivilen Behörden melden die Aufnahme in das Schweizer Bürgerrecht von
+
+Männern im wehrpflichtigen Alter dem für den Wohnort der Eingebürgerten zuständigen Sektionskontrollführer oder Kreiskommandanten; bei im Ausland Wohnenden
 dem für die Heimatgemeinde zuständigen Sektionskontrollführer oder Kreiskommandanten.
 3 Die Daten der Meldung sind im Anhang 9 festgelegt.
-4 Der Sektionskontrollführer leitet die Meldungen an den vorgesetzten Kreiskom-
+4 Der Sektionskontrollführer leitet die Meldungen an den vorgesetzten Kreiskommandanten weiter.
 
-mandanten weiter.
 Art. 70
 
 Verantwortlichkeit
@@ -1452,9 +1426,8 @@ Verantwortlichkeit
 
 des Aushebungsergebnisses, die Befreiung von der Aushebung oder die Meldung
 über die Erfassung von wehrpflichtigen Schweizern im Ausland.
-2 Er trägt die Aushebungsdaten, die Befreiung von der Aushebung oder den Kon-
+2 Er trägt die Aushebungsdaten, die Befreiung von der Aushebung oder den Konsularbezirk eines Stellungspflichtigen im Ausland in das Verzeichnis der Stellungspflichtigen ein.
 
-sularbezirk eines Stellungspflichtigen im Ausland in das Verzeichnis der Stellungspflichtigen ein.
 Art. 71
 
 Nachforschungen über Stellungspflichtige
@@ -1464,7 +1437,6 @@ Nachforschungen über Stellungspflichtige
 ung von der Aushebung noch die Anwesenheit im Ausland gemeldet werden, leitet
 der für die Heimatgemeinde zuständige Kreiskommandant nach Abschluss der Aushebung bei Stellen und Personen Nachforschungen ein, die möglicherweise Auskunft über den Aufenthalt des Stellungspflichtigen geben können.
 2 Führen die Nachforschungen nicht zum Erfolg, so werden die Stellungspflichtigen
-
 auf Veranlassung des Kreiskommandanten nach den Weisungen des VBS im RIPOL
 zur Aufenthaltsnachforschung ausgeschrieben; die Ausschreibung wird im Verzeichnis der Stellungspflichtigen vermerkt.
 
@@ -1482,18 +1454,18 @@ an das PISA.
 3 Die Daten der Aushebung werden über den Chef der Aushebung ins PISA einge-
 
 geben.
-4 Bei angehenden weiblichen Angehörigen der Armee und angehenden Angehörigen
-
-des Rotkreuzdienstes werden die Unterlagen für die Durchführung der Aushebung
-von der verwaltenden Stelle bereitgestellt.
 
 22
 
 Militärisches Kontrollwesen
 
-Art. 73
-
 511.22
+
+4 Bei angehenden weiblichen Angehörigen der Armee und angehenden Angehörigen
+
+des Rotkreuzdienstes werden die Unterlagen für die Durchführung der Aushebung
+von der verwaltenden Stelle bereitgestellt.
+Art. 73
 
 Führung im PISA
 
@@ -1525,8 +1497,8 @@ Nichteingerückte und beim Einrücken entlassene Rekruten
 
 1 Der Schulkommandant meldet die nicht eingerückten oder beim Einrücken entlas-
 
-senen kantonalen Rekruten dem Kanton, die nicht eingerückten oder beim Einrükken entlassenen eidgenössischen Rekruten der verwaltenden Stelle.
-2 Über alle Nichteingerückten forscht der Kanton nach dem Grund des Nichteinrük-
+senen kantonalen Rekruten dem Kanton, die nicht eingerückten oder beim Einrücken entlassenen eidgenössischen Rekruten der verwaltenden Stelle.
+2 Über alle Nichteingerückten forscht der Kanton nach dem Grund des Nichteinrüc-
 
 kens, bei eidgenössischen Rekruten im Auftrag der verwaltenden Stelle. Die Nachforschungen werden bei Personen und Stellen durchgeführt, die möglicherweise
 Auskunft über das Nichteinrücken geben können, gegebenenfalls in Zusammenarbeit mit dem Kreiskommandanten und dem Sektionskontrollführer.
@@ -1536,20 +1508,19 @@ Auskunft über das Nichteinrücken geben können, gegebenenfalls in Zusammenarbe
 Art. 77
 Die Korpskontrolldaten sind im Anhang 12 festgelegt.
 
+23
+
+511.22
+
+Wehrpflicht
+
 2. Abschnitt: Kommandokorpskontrolldaten
 Art. 78
 
 Umfang
 
 Die Kommandokorpskontrolldaten sind im Anhang 13 festgelegt.
-
-23
-
-511.22
-
 Art. 79
-
-Wehrpflicht
 
 Kontrolle
 
@@ -1607,7 +1578,13 @@ Einteilung der Rekruten in eine Formation
 
 Kantonale Rekruten werden vom Korpskontrollführer, eidgenössische Rekruten von
 der verwaltenden Stelle in Formationen eingeteilt.
+24
+
+Militärisches Kontrollwesen
+
 Art. 84
+
+511.22
 
 Neueinteilung von Soldaten, Gefreiten und Unteroffizieren
 
@@ -1615,13 +1592,6 @@ Neueinteilung von Soldaten, Gefreiten und Unteroffizieren
 
 gleichen Truppengattung, des gleichen Dienstzweiges oder der Personalreserve sind
 zuständig:
-
-24
-
-Militärisches Kontrollwesen
-
-511.22
-
 a.
 
 bei kantonalen Angehörigen der Armee innerhalb des Kantons und unter den
@@ -1666,16 +1636,14 @@ Einteilung und Versetzung von Offizieren
 
 1 Die Einteilung und die Versetzung von Offizieren richten sich nach der Verord-
 
-nung vom 24. August 19946 über die Beförderungen und Mutationen in der Armee
+nung vom 24. August 19947 über die Beförderungen und Mutationen in der Armee
 (VBMA); die Beschlüsse des Bundesrates sowie die Verfügungen des VBS, der
 verwaltenden Stellen und der Kantone gelten als Mutationsanzeigen.
-2 Das Dienstbüchlein wird von der Verwaltungseinheit eingezogen und behandelt,
 
-die neu für den Offizier zuständig ist.
+7
 
-6
-
-SR 512.51
+[AS 1995 290, 1996 399, 1997 347, 1998 1866. AS 1999 2903 Art. 120 Bst. d]. Siehe
+heute die Ausbildungsdienstverordnung vom 20. Sept. 1999 (SR 512.21).
 
 25
 
@@ -1683,6 +1651,9 @@ SR 512.51
 
 Wehrpflicht
 
+2 Das Dienstbüchlein wird von der Verwaltungseinheit eingezogen und behandelt,
+
+die neu für den Offizier zuständig ist.
 Art. 89
 
 Meldung von Einteilung und Versetzung sowie von Funktion,
@@ -1716,7 +1687,7 @@ Erfassen der Daten über Nichteingerückte
 der Militärverwaltung oder den Organisationseinheiten der Personalreserve in vergleichbarer Stellung melden nicht eingerückte kantonale Angehörige der Armee dem
 Korpskontrollführer, nicht eingerückte eidgenössische Angehörige der Armee der
 verwaltenden Stelle.
-2 Über alle Nichteingerückten forscht der Kanton nach dem Grund des Nichteinrük-
+2 Über alle Nichteingerückten forscht der Kanton nach dem Grund des Nichteinrüc-
 
 kens, bei eidgenössischen Angehörigen der Armee im Auftrag der verwaltenden
 Stelle. Die Nachforschungen werden bei Personen und Stellen durchgeführt, die
@@ -1746,13 +1717,13 @@ b.
 
 spätestens am Tag der Entlassung aus den übrigen Ausbildungsdiensten:
 direkt an das Kommando des Armeekorps bzw. der Luftwaffe, das die Qualifikation auf dem Dienstweg, bei kantonalen Offizieren und Fachoffizieren
-über den Korpskontrollführer, an den direkt vorgesetzten Kommandanten
-der Betroffenen weiterleitet.
 
 Militärisches Kontrollwesen
 
 511.22
 
+über den Korpskontrollführer, an den direkt vorgesetzten Kommandanten
+der Betroffenen weiterleitet.
 2 Die Qualifikation der Offiziere und der Fachoffiziere wird im Dienstetat eingetra-
 
 gen; die Qualifikationsmeldung wird von den Kommandos der Grossen Verbände
@@ -1800,6 +1771,9 @@ Funktion und Einteilung der Angehörigen der Armee im Hinblick auf deren Ausrüs
 2 Die Untergruppe Personelles gibt den Auftrag zur Rücknahme der Waffe bzw. der
 
 Ausrüstung an das für den Wohnort der Angehörigen der Armee zuständige Zeughaus mit kantonalen Aufgaben bei:
+
+8
+
 a.
 
 Befreiung von der Militärdienstpflicht nach Artikel 18 MG, ausgenommen
@@ -1815,7 +1789,7 @@ Zuweisung zu den nicht eingeteilten Doppelbürgern;
 
 d.
 
-Ausschluss aus der Armee nach Militärstrafgesetz7 (MStG);
+Ausschluss aus der Armee nach Militärstrafgesetz8 (MStG);
 
 e.
 
@@ -1824,11 +1798,6 @@ Zulassung zum waffenlosen Militärdienst;
 f.
 
 Zulassung zum Zivildienst.
-
-3 Dem Auftrag wird das Dienstbüchlein beigelegt oder nachgesandt.
-
-7
-
 SR 321.0
 
 27
@@ -1837,10 +1806,11 @@ SR 321.0
 
 Wehrpflicht
 
+3 Dem Auftrag wird das Dienstbüchlein beigelegt oder nachgesandt.
+
 7. Kapitel: Entlassung aus der Militärdienstpflicht
 Art. 94
 1 Die Entlassung aus der Militärdienstpflicht wird nach Anhang 2 bearbeitet und von
-
 dem für die Militärsektion zuständigen Kreiskommandanten vorgenommen.
 2 Der Sektionskontrollführer nimmt die Entlassung aus der Militärdienstpflicht in
 
@@ -1930,7 +1900,6 @@ Feldpostdirektion
 Erteilung von Auskunft durch das «Büro Schweiz» über die telefonische Erreichbarkeit im Militärdienst Daten von Angehörigen der Armee oder des Rotkreuzdienstes
 im PISA einsehen.
 2 Sie kann als Hilfe für die Nachsendung von Postgut aus dem PISA Adressetiketten
-
 verlangen.
 3 Die Daten sind im Anhang 16 festgelegt.
 4 Das «Büro Schweiz» darf den Anrufern nur die Feldpostadresse der Angehörigen
@@ -1983,13 +1952,10 @@ für die Offiziere der Dienstzweige und für die Fachoffiziere:
 von der Untergruppe Personelles, der Feldpostdirektion und der Dienststelle
 Rotkreuzchefarzt entsprechend ihrer Zuständigkeit für die Dienstzweige.
 
-2 Der Dienstetat wird von den Bundesämtern nach Absatz 1 Buchstabe a an die Un-
-
-tergruppe Personelles weitergeleitet und von dieser den Kommandanten der Grossen
+2 Der Dienstetat wird von den Bundesämtern nach Absatz 1 Buchstabe a an die Untergruppe Personelles weitergeleitet und von dieser den Kommandanten der Grossen
 Verbände abgegeben für Offiziere und Fachoffiziere, die ihnen für die Behandlung
 der personellen Angelegenheiten unterstellt sind.
 3 Die Feldpostdirektion und die Dienststelle Rotkreuzchefarzt geben den Dienstetat
-
 den Stellen nach Absatz 2 direkt ab.
 4 Bei Bedarf fordern die kantonalen Militärbehörden für ihre kantonalen Offiziere
 
@@ -2162,9 +2128,8 @@ b.
 den Widerruf eines bedingten Strafvollzuges.
 
 2 Die Daten der Meldung sind im Anhang 18 festgelegt.
-3 Die Untergruppe Personelles kann die Akten der Strafverfahren, die gegen Ange-
+3 Die Untergruppe Personelles kann die Akten der Strafverfahren, die gegen Angehörige der Armee geführt wurden, beim urteilenden Strafgericht zur Einsicht anfordern:
 
-hörige der Armee geführt wurden, beim urteilenden Strafgericht zur Einsicht anfordern:
 a.
 
 zur Erwägung eines Ausschlusses von der Militärdienstleistung;
@@ -2192,7 +2157,7 @@ Militärisches Kontrollwesen
 511.22
 
 rigen der Armee oder einer Angehörigen des Rotkreuzdienstes unverzüglich der
-Untergruppe Personelles. 8
+Untergruppe Personelles.9
 2 Der Meldung über den Eintritt wird das Dienstbüchlein beigelegt.
 3 Die Untergruppe Personelles gibt die Daten ins PISA ein und leitet die Meldung,
 
@@ -2225,9 +2190,7 @@ Tod
 wohnenden Wehrpflichtigen, weiblichen Angehörigen der Armee und Angehörigen
 des Rotkreuzdienstes dem für den letzten Wohnort der Verstorbenen zuständigen
 Sektionskontrollführer; bei zuletzt im Ausland Wohnenden dem für die Heimatgemeinde zuständigen Sektionskontrollführer.
-2 Der Sektionskontrollführer nimmt den Todesfall von zuletzt in der Schweiz Woh-
-
-nenden in die Sektionskontrolle auf und leitet die Meldung mit Beilage des Dienstbüchleins unverzüglich an den vorgesetzten Stammkontrollführer weiter.
+2 Der Sektionskontrollführer nimmt den Todesfall von zuletzt in der Schweiz Wohnenden in die Sektionskontrolle auf und leitet die Meldung mit Beilage des Dienstbüchleins unverzüglich an den vorgesetzten Stammkontrollführer weiter.
 3 Die Meldung über den Tod von zuletzt im Ausland Wohnenden leitet er ohne
 
 Dienstbüchlein an den vorgesetzten Stammkontrollführer weiter.
@@ -2239,7 +2202,7 @@ Art. 110
 tärdienstpflichtigen erhoben und ins PISA aufgenommen.
 2 Von militärischer Bedeutung sind die folgenden zivilen Daten:
 
-8
+9
 
 a.
 
@@ -2284,7 +2247,7 @@ Art. 112
 
 Abgabe der militärischen Identitätskarten und der Erkennungsmarke
 
-Das VBS verordnet die Abgabe der militärischen Identitätskarten und der Erkennungsmarke im Rahmen der Genfer Abkommen zum Schutze der Kriegsopfer9.
+Das VBS verordnet die Abgabe der militärischen Identitätskarten und der Erkennungsmarke im Rahmen der Genfer Abkommen zum Schutze der Kriegsopfer10.
 
 12. Kapitel:
 Datenschutz, Datensicherheit und Bearbeitung der Daten
@@ -2298,13 +2261,10 @@ Bearbeitung der Daten
 
 lung seiner Aufgabe nach Militärrecht, Wehrpflichtersatzrecht, Militärversicherungsrecht, Militärstrafrecht, Erwerbsersatzrecht oder Zivildienstrecht benötigt.
 2 Die Berechtigung zur Bearbeitung im Einzelnen wird im Anhang 2 festgelegt.
-3 Wird im Anhang 2 eine Verwaltungs- oder Organisationseinheit genannt, so ist in-
-
-nerhalb dieser nur zur Bearbeitung berechtigt, wer diese Daten zur Erfüllung der
+3 Wird im Anhang 2 eine Verwaltungs- oder Organisationseinheit genannt, so ist innerhalb dieser nur zur Bearbeitung berechtigt, wer diese Daten zur Erfüllung der
 Aufgaben nach Absatz 1 benötigt.
-4 Die Berechtigung zur Datenbearbeitung ist vom Inhaber der Datensammlung peri-
+4 Die Berechtigung zur Datenbearbeitung ist vom Inhaber der Datensammlung periodisch zu überprüfen und bei Bedarf anzupassen.
 
-odisch zu überprüfen und bei Bedarf anzupassen.
 Art. 114
 
 Sicherheit der Daten
@@ -2313,7 +2273,7 @@ Sicherheit der Daten
 
 satorische und technische Massnahmen, um namentlich die Vertraulichkeit, Verfügbarkeit und Integrität der Daten und Systeme zu gewährleisten.
 
-9
+10
 
 34
 
@@ -2384,9 +2344,7 @@ wird.
 
 Wehrpflicht
 
-2 Die Auskunft wird in der Regel schriftlich in Form von Ausdrucken oder von Fo-
-
-tokopien erteilt; mündliche Auskunft oder Einsicht in die Daten wird nur gewährt,
+2 Die Auskunft wird in der Regel schriftlich in Form von Ausdrucken oder von Fotokopien erteilt; mündliche Auskunft oder Einsicht in die Daten wird nur gewährt,
 wenn die schriftliche Auskunft unverhältnismässigen Aufwand verursacht.
 3 Die Auskunft ist kostenlos. Eine Gebühr bis zu 100 Franken wird jedoch vor der
 
@@ -2412,8 +2370,8 @@ Bestimmungen über das militärische Kontrollwesen unzulässig, so sind sie von 
 Stelle, die für die Bearbeitung zuständig ist, umgehend zu berichtigen, zu ergänzen,
 zu löschen bzw. zu vernichten.
 2 Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen
-
 werden, so bringt die zuständige Stelle bei den Daten einen entsprechenden Vermerk an.
+
 Art. 119
 
 Rechtsschutz
@@ -2439,9 +2397,7 @@ eine Liste der Empfänger.
 3 Den Medien können die in Anhang 20 festgelegten Daten neu beförderter Offiziere
 
 und Unteroffiziere bekannt gegeben werden; das VBS bezeichnet die zur Bekanntgabe befugten Stellen.
-4 Wer mit der Bekanntgabe seiner Daten nicht einverstanden ist,
-
-kann jederzeit
+4 Wer mit der Bekanntgabe seiner Daten nicht einverstanden ist, kann jederzeit
 schriftlich bei der Untergruppe Personelles eine entsprechende Sperrung verlangen.
 Kommandanten von Truppenkörpern und höhere Stabsoffiziere können die Be-
 
@@ -2453,6 +2409,40 @@ Militärisches Kontrollwesen
 
 kanntgabe der Daten an die Medien nur sperren lassen, wenn sie ein schutzwürdiges
 Interesse glaubhaft machen.
+Art. 120a11
+
+Bekanntgabe von Daten an die Betreiber von Simulatoren
+und Ausbildungssystemen
+
+1 Zur einheitlichen und leichteren Erfassung können für die Ausbildung mit
+Simulatoren
+und
+technischen
+Ausbildungssystemen
+dem
+Kommando
+Armeeausbildungszentrum Luzern, dem Bundesamt für Kampftruppen, dem
+Bundesamt für Unterstützungstruppen, dem Bundesamt für Logistiktruppen und
+dem Bundesamt für Betriebe der Luftwaffe als Betreiber dieser Anlagen folgende
+Daten bekannt gegeben werden:
+
+a.
+
+Name und Vorname;
+
+b.
+
+Grad und Einteilung;
+
+c.
+
+AHV-Nummer.
+
+2 Die
+
+Daten müssen durch angemessene technische und organisatorische
+Massnahmen geschützt werden. Sie sind zu anonymisieren oder zu vernichten, wenn
+sie nicht mehr gebraucht werden.
 Art. 121
 
 Dauer der Datenführung
@@ -2487,12 +2477,20 @@ zurück geführt.
 
 den bis zu dem Jahr geführt, in dem die Betroffenen ohne das betreffende Ereignis
 nach Jahrgang aus der Wehrpflicht, aus der Militärdienstpflicht oder aus dem Rotkreuzdienst entlassen worden wären.
-6 Zivile Daten von militärischer Bedeutung nach Artikel 110 werden so lange ge-
 
-führt, als sie gültig sind oder als die Meldepflichtigen nicht deren Entfernen verlangen.
-7 Die Daten der Hilfskontrollen und Aktenablagen nach Artikel 6 Buchstabe m wer-
+11
 
-den während fünf Jahren von ihrer Entstehung oder Ungültigkeit an gerechnet vom
+Eingefügt durch Art. 121 Ziff. 1der Ausbildungsdienstverordnung vom 20. Sept. 1999, in
+der Fassung der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 190).
+
+37
+
+511.22
+
+Wehrpflicht
+
+6 Zivile Daten von militärischer Bedeutung nach Artikel 110 werden so lange geführt, als sie gültig sind oder als die Meldepflichtigen nicht deren Entfernen verlangen.
+7 Die Daten der Hilfskontrollen und Aktenablagen nach Artikel 6 Buchstabe m werden während fünf Jahren von ihrer Entstehung oder Ungültigkeit an gerechnet vom
 Ersteller der Hilfskontrolle oder der Aktenablage geführt.
 8 Nach Ablauf der spezifischen Frist sind die entsprechenden Daten zu löschen bzw.
 
@@ -2506,33 +2504,19 @@ Dauer der Führung von Daten über Strafen und Massnahmen
 a.
 b.
 
-10
+c.
+
+d.
+e.
 
 bei bedingt vollziehbaren Strafen und Massnahmen bis zum Ablauf der Probezeit, bei Widerruf des bedingten Strafvollzugs nach Buchstabe b;
 bei unbedingt vollziehbaren Strafen und Massnahmen, bis folgende Fristen
 nach dem richterlichen Urteil über die Dauer der Strafe oder der Massnahme
 verstrichen sind:
 1. bei Zuchthaus und Verwahrung nach Artikel 42 des
-Strafgesetzbuches10 (StGB): 20 Jahre,
-
-SR 311.0
-
-37
-
-511.22
-
-Wehrpflicht
-
-2.
-3.
-
-c.
-
-d.
-e.
-
-bei Gefängnis und bei den übrigen Massnahmen: 15 Jahre,
-bei Gefängnisstrafen, die in Anwendung von Artikel 37bis Ziffer 1 StGB
+Strafgesetzbuches12 (StGB): 20 Jahre,
+2. bei Gefängnis und bei den übrigen Massnahmen: 15 Jahre,
+3. bei Gefängnisstrafen, die in Anwendung von Artikel 37bis Ziffer 1 StGB
 nach den Bestimmungen über die Haft vollzogen werden: zehn Jahre;
 bei Massnahmen gegenüber Jugendlichen, bis folgende Fristen nach dem
 Urteil verstrichen sind:
@@ -2555,7 +2539,17 @@ zu vernichten.
 
 a.
 
+12
+
+38
+
 im PISA einmal im Jahr mit der Jahresbereinigung;
+
+SR 311.0
+
+Militärisches Kontrollwesen
+
+511.22
 
 b.
 
@@ -2584,14 +2578,7 @@ Rotkreuzdienst an gerechnet, die im Anhang 21 festgelegten Daten aufbewahrt.
 
 tärdienstpflicht der Untergruppe Personelles zugestellt (Art. 101 Abs. 2), die ihn
 während fünf Jahren, denjenigen über höhere Stabsoffiziere während 20 Jahren aufbewahrt.
-
-38
-
-Militärisches Kontrollwesen
-
 Art. 124
-
-511.22
 
 Bekanntgabe der aufbewahrten Daten
 
@@ -2611,7 +2598,6 @@ Dauernde Aufbewahrung
 
 wahrt.
 2 Sie werden dem Bundesarchiv jährlich nach der Entlassung der Betroffenen nach
-
 Jahrgang aus der Wehrpflicht, aus der Militärdienstpflicht oder aus dem Rotkreuzdienst geliefert.
 3 Der Dienstetat wird dem Bundesarchiv jährlich nach Ablauf der Fristen gemäss
 
@@ -2620,17 +2606,25 @@ Artikel 123 Absatz 2 zur Aufbewahrung abgeliefert.
 
 und Modalitäten der Ablieferung der Daten.
 
+39
+
+511.22
+
+Wehrpflicht
+
 13. Kapitel: Strafbestimmungen
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 126
 
-Verhältnis zum MStG 11 und zum StGB 12
+Verhältnis zum MStG 13 und zum StGB 14
 
-1 Ist eine Widerhandlung gegen diese Verordnung oder ihre Ausführungsbestimmungen gleichzeitig eine Widerhandlung nach MStG oder StGB, so wird der Fehlbare ausschliesslich nach diesen Gesetzen bestraft; vorbehalten bleiben die leichten
+1 Ist eine Widerhandlung gegen diese Verordnung oder ihre Ausführungsbestim-
+
+mungen gleichzeitig eine Widerhandlung nach MStG oder StGB, so wird der Fehlbare ausschliesslich nach diesen Gesetzen bestraft; vorbehalten bleiben die leichten
 Fälle im Sinn von Artikel 180 Absatz 2 MStG.
 2 Fälle, die nicht disziplinarisch erledigt werden können, sind mit Beilage der Akten
-
 dem Oberauditorat zu melden.
+
 Art. 127
 
 Rückfall
@@ -2638,19 +2632,6 @@ Rückfall
 Als Rückfall gilt die Widerhandlung gegen die Bestimmungen über das militärische
 Kontrollwesen, die weniger als zwei Jahre, nachdem die letzte Strafverfügung
 rechtskräftig wurde, begangen worden ist.
-
-11
-12
-
-SR 321.0
-SR 311.0
-
-39
-
-511.22
-
-Wehrpflicht
-
 Art. 128
 
 Verfolgungsverjährung
@@ -2688,7 +2669,17 @@ Dienstbüchlein
 Mit einer Busse von 60–240 Franken, im Rückfall mit einer Busse bis 400 Franken
 oder mit Arrest bis zu 13 Tagen wird bestraft:
 
+13
+14
+
 40
+
+SR 321.0
+SR 311.0
+
+Militärisches Kontrollwesen
+
+511.22
 
 a.
 
@@ -2718,18 +2709,14 @@ e.
 wer in einem Dienstbüchlein unberechtigterweise Eintragungen vornimmt,
 bestehende Einträge ändert oder unleserlich macht (Art. 21 und Anhang 6).
 
-Militärisches Kontrollwesen
-
 Art. 131
-
-511.22
 
 Widerhandlungen gegen die Meldepflicht
 
 Mit Verweis oder mit einer Busse von 60–180 Franken, im Rückfall mit einer Busse
 bis zu 300 Franken oder mit Arrest bis zu zehn Tagen werden Meldepflichtige bestraft, die:
 
-13
+15
 
 a.
 
@@ -2760,9 +2747,17 @@ haben (Art. 44 Abs. 1);
 f.
 
 unter Artikel 44 Absatz 4 Buchstaben b, c oder d fallen und die Ausrüstung
-nicht nach der Verordnung vom 25. Oktober 1995 13 über die persönliche
+nicht nach der Verordnung vom 25. Oktober 199515 über die persönliche
 Ausrüstung abgeben oder das Dienstbüchlein beim Sektionskontrollführer
 nicht hinterlegen (Art. 54 Abs. 4);
+
+SR 514.10
+
+41
+
+511.22
+
+Wehrpflicht
 
 g.
 
@@ -2792,14 +2787,6 @@ l.
 
 als Besatzungsmitglied eines Hochseeschiffes schweizerischer Seetransportunternehmen oder eines Schiffes schweizerischer Rheintransportunternehmen ins Ausland beurlaubt sind und sich nicht innerhalb der vorgeschriebenen Frist beim Kreiskommando Basel-Stadt anmelden (Art. 62 Abs. 1);
 
-SR 514.10
-
-41
-
-511.22
-
-Wehrpflicht
-
 m. ins Fürstentum Liechtenstein beurlaubt sind und sich nicht innerhalb der
 vorgeschriebenen Frist nach ihrer Ausreise aus der Schweiz bei dem für
 Buchs SG zuständigen Sektionskontrollführer anmelden (Art. 63 Abs. 1);
@@ -2828,6 +2815,12 @@ Hinweis auf die Strafdrohung dieses Artikels unentschuldigt nicht Folge leistet 
 sich gegenüber diesen Stellen ungebührlich benimmt, wird mit einer Busse von 60–
 300 Franken, im Rückfall mit einer Busse bis 400 Franken oder mit Arrest bis zu
 13 Tagen bestraft.
+
+42
+
+Militärisches Kontrollwesen
+
+511.22
 
 3. Abschnitt: Zuständigkeit und Verfahren
 Art. 133
@@ -2868,14 +2861,7 @@ der zuständigen Stelle unverzüglich Meldung.
 
 Fehlbaren im Ausland übernehmen die schweizerischen Vertretungen die
 Handlungen nach Artikel 135 und stellen die Akten der Untergruppe Personelles zu.
-
-42
-
-Militärisches Kontrollwesen
-
 Art. 135
-
-511.22
 
 Feststellung des Sachverhalts, Verteidigungsrecht des Beschuldigten
 
@@ -2906,8 +2892,13 @@ a.
 
 von Verwaltungseinheiten der kantonalen Militärverwaltung:
 an die übergeordnete kantonale Behörde;
+43
+
+511.22
 
 b.
+
+Wehrpflicht
 
 der Untergruppen und der Bundesämter des VBS sowie der zivilen Behörden mit militärischen Aufgaben:
 an das VBS.
@@ -2937,39 +2928,44 @@ Beschwerdeführer schriftlich oder mündlich anzuhören oder anhören zu lassen.
 
 schriftlich zu eröffnen; Frist und zuständige Stelle für die Gerichtsbeschwerde sind
 anzugeben.
-
-43
-
-511.22
-
 Art. 140
-
-Wehrpflicht
 
 Gerichtsbeschwerde
 
 1 Die Bestraften können gegen Beschwerdeentscheide, die auf Arrest lauten, bei dem
 
-nach Artikel 212 MStG14 zuständigen Ausschuss des Militärappellationsgerichtes
+nach Artikel 212 MStG16 zuständigen Ausschuss des Militärappellationsgerichtes
 schriftlich Gerichtsbeschwerde erheben.
 2 Für Gerichtsbeschwerden gegen Beschwerdeentscheide des Vorstehers des VBS
-
 oder des Oberbefehlshabers der Armee ist das Militärkassationsgericht zuständig.
 3 Die Gerichtsbeschwerde ist innerhalb von zehn Tagen von der Eröffnung des Be-
 
 schwerdeentscheides an gerechnet einzureichen.
 4 Die Gerichtsbeschwerde hemmt den Vollzug der Strafe.
 5 Durch den Entscheid über die Gerichtsbeschwerde darf die Strafe nicht verschärft
-
 werden.
+
 Art. 141
 
 Verfahren bei Gerichtsbeschwerde
 
 1 Für das Verfahren vor dem Ausschuss des Militärappellationsgerichtes und vor
 
-dem Militärkassationsgericht gelten sinngemäss die Bestimmungen des Militärstrafprozesses15 (MStP) über die Fristen (Art. 46 ff. MStP), die Öffentlichkeit und die
+dem Militärkassationsgericht gelten sinngemäss die Bestimmungen des Militärstrafprozesses17 (MStP) über die Fristen (Art. 46 ff. MStP), die Öffentlichkeit und die
 Sitzungspolizei (Art. 48 ff. MStP) sowie über die Hauptverhandlung und deren
+
+16
+17
+
+44
+
+SR 321.0
+SR 322.1
+
+Militärisches Kontrollwesen
+
+511.22
+
 Vorbereitung (Art. 124 ff. MStP). Die Artikel 127, 131, 148 Absatz 3, 149 Absatz 1,
 150 und 155–158 MStP gelten nicht.
 2 Die Strafverfügung und der Beschwerdeentscheid ersetzen die Anklageschrift.
@@ -2999,18 +2995,6 @@ Art. 143
 Wiederherstellung der Fristen
 
 1 Die Beschwerdefristen können nicht verlängert werden.
-14
-15
-
-44
-
-SR 321.0
-SR 322.1
-
-Militärisches Kontrollwesen
-
-511.22
-
 2 Die Beschwerdeinstanz kann den Bestraften auf ihr Gesuch hin die Frist nochmals
 
 einräumen, wenn sie ohne ihr Verschulden verhindert waren, fristgerecht zu handeln.
@@ -3025,7 +3009,17 @@ Art. 144
 Gebühren und Kosten
 
 Strafverfügungen, Verfügungen über die Umwandlung von Bussen in Arrest und
-Beschwerdeentscheide sind gebühren- und kostenfrei. Vorbehalten bleiben die Bestimmungen des MStP16 bei der Gerichtsbeschwerde.
+Beschwerdeentscheide sind gebühren- und kostenfrei. Vorbehalten bleiben die Bestimmungen des MStP18 bei der Gerichtsbeschwerde.
+
+18
+
+SR 322.1
+
+45
+
+511.22
+
+Wehrpflicht
 
 5. Abschnitt: Vollzug der Strafen
 Art. 145
@@ -3047,7 +3041,6 @@ Vorfahren zuletzt erworben wurde.
 
 2 Der Arrest wird wenn möglich in Einzelhaft vollzogen.
 3 Den Arrestanten kann Arbeit zugewiesen werden; es ist ihnen gestattet, sich selbst
-
 angemessene Arbeit zu beschaffen.
 4 Der Vollzug von Arreststrafen in Strafanstalten oder Untersuchungsgefängnissen
 
@@ -3065,28 +3058,13 @@ nem bis zu zwei Monaten.
 
 zu entrichten, deren Betrag und Fälligkeit sie nach ihren Verhältnissen bestimmt. In
 diesen Fällen kann die gewährte Frist verlängert werden.
-3 Wird die Busse innerhalb der gesetzten Frist nicht bezahlt, so ordnet die zustän-
-
-dige Behörde die Betreibung an, wenn davon ein Ergebnis zu erwarten ist.
-16
-
-SR 322.1
-
-45
-
-511.22
-
-Wehrpflicht
-
+3 Wird die Busse innerhalb der gesetzten Frist nicht bezahlt, so ordnet die zuständige Behörde die Betreibung an, wenn davon ein Ergebnis zu erwarten ist.
 4 Wird
 
 die Busse nicht bezahlt und weisen die Gebüssten nicht nach, dass sie
 schuldlos ausserstande sind, die Busse zu bezahlen, so wird sie in Arrest umgewandelt. 30 Franken werden einem Tag Arrest gleichgesetzt; die Umwandlungsstrafe
 darf jedoch 13 Tage nicht überschreiten.
-
-5 Wird die Busse, nachdem sie umgewandelt worden ist, vor Antritt der Umwand-
-
-lungsstrafe bezahlt, so fällt der Arrest dahin.
+5 Wird die Busse, nachdem sie umgewandelt worden ist, vor Antritt der Umwandlungsstrafe bezahlt, so fällt der Arrest dahin.
 6 Wird die Busse nach Antritt der Umwandlungsstrafe bezahlt, so fällt der Arrest da-
 
 hin, soweit er noch nicht vollzogen ist; die Busse vermindert sich um 30 Franken für
@@ -3097,8 +3075,14 @@ erstinstanzlich verfügt hat. Die Kantone können für Absatz 4 eine abweichende
 8 Von kantonalen Militärbehörden ausgefällte Bussen sind von den Kantonen einzu-
 
 ziehen und fallen diesen zu.
-9 Von eidgenössischen Militärbehörden und von zivilen Behörden mit militärischen
 
+46
+
+Militärisches Kontrollwesen
+
+511.22
+
+9 Von eidgenössischen Militärbehörden und von zivilen Behörden mit militärischen
 Aufgaben ausgefällte Bussen sind durch den Bund einzuziehen und fallen diesem zu.
 
 14. Kapitel: Schlussbestimmungen
@@ -3130,29 +3114,36 @@ b.
 
 die neuen Zuständigkeiten, die sich aus den Erprobungen ergeben.
 
-46
-
-Militärisches Kontrollwesen
-
-511.22
-
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 149
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. Oktober 198617 über das militärische Kontrollwesen wird
+Die Verordnung vom 29. Oktober 198619 über das militärische Kontrollwesen wird
 aufgehoben.
 Art. 150
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 24. August 199418 über das Bestehen der Ausbildungsdienste
+Die Verordnung vom 24. August 199420 über das Bestehen der Ausbildungsdienste
 (VBA) wird wie folgt geändert:
 Art. 27 Abs. 2 Bst. d
 ...
 Art. 31 Abs. 5 Bst. g
 ...
+
+19
+20
+
+[AS 1986 2353, 1991 112, 1992 2394 Ziff. II 2489, 1997 2779 Ziff. II 30]
+[AS 1994 2951, 1995 702 5338, 1997 244 2826, 1999 1295 Ziff. II. AS 1999 2903
+Art. 120 Bst. c]
+
+47
+
+511.22
+
+Wehrpflicht
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 151
@@ -3164,10 +3155,9 @@ Meldepflicht im Ausland
 erhalten und sich beim Sektionskontrollführer mit dem Dienstbüchlein abgemeldet
 haben, weisen das Dienstbüchlein bei der An- und Abmeldung im Ausland weiterhin vor. In diesen Fällen trägt die zuständige Vertretung die An- und Abmeldung
 weiterhin im Dienstbüchlein ein.
-2 Bei Meldepflichtigen, die vor dem Inkrafttreten dieser Verordnung einen Ausland-
-
-urlaub als Besatzungsmitglied von Hochseeschiffen schweizerischer Seetransportunternehmen oder von Schiffen schweizerischer Rheintransportunternehmen erhalten und ihr Dienstbüchlein beim Kreiskommando Basel-Stadt hinterlegt haben,
+2 Bei Meldepflichtigen, die vor dem Inkrafttreten dieser Verordnung einen Auslandurlaub als Besatzungsmitglied von Hochseeschiffen schweizerischer Seetransportunternehmen oder von Schiffen schweizerischer Rheintransportunternehmen erhalten und ihr Dienstbüchlein beim Kreiskommando Basel-Stadt hinterlegt haben,
 bleibt das Dienstbüchlein beim Kreiskommando Basel-Stadt.
+
 Art. 152
 
 Dienstetats
@@ -3180,23 +3170,12 @@ Truppeneinheiten und Truppenkörpern oder bei nicht mehr zuständigen Verwaltung
 
 den befinden, bleiben in deren Besitz. Sie sind nach den Bestimmungen der Artikel
 101 Absatz 2 und 124 Absatz 2 zu behandeln.
-17
-18
-
-[AS 1986 2353, 1991 112, 1992 2394 Ziff. II 2489, 1997 2779 Ziff. II 30]
-SR 512.22. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-47
-
-511.22
 
 4. Abschnitt: Inkrafttreten
 Art. 153
 Diese Verordnung tritt am 1. Februar 1999 in Kraft.
 
 48
-
-Wehrpflicht
 
 Militärisches Kontrollwesen
 
@@ -3275,8 +3254,7 @@ A
 Daten aus PISA ausdrucken lassen oder vorübergehend auf Arbeitsplatz-Systeme übernehmen sowie
 Daten im PISA einsehen (nur für Systembenützer)
 AHV-Nummer, AHV-Nr.
-Versichertennummer der Alters-, Hinterlassenen- und
-Invalidenversicherung
+Versichertennummer der Alters-, Hinterlassenenund Invalidenversicherung
 Angehörige der Armee, AdA Alle Diensttauglichen von der Aushebung an bis zur
 Entlassung aus der Militärdienstpflicht, ohne die
 Angehörigen des Rotkreuzdienstes
@@ -3354,9 +3332,9 @@ Das Zugänglichmachen von Personendaten wie das
 Einsichtgewähren, Weitergeben oder Veröffentlichen
 Bundesamt für Wirtschaft und Arbeit, Abteilung
 Zivildienst
-Alle, die gestützt auf Artikel 147 MG Auskünfte über
-Wehrpflichtige und weibliche Angehörige der Armee
-verlangen können
+Alle, die gestützt auf Artikel 147 MG Auskünfte
+über Wehrpflichtige und weibliche Angehörige der
+Armee verlangen können
 Soldaten, Gefreite und Unteroffiziere, denen gestützt
 auf Artikel 104 MG eine Offiziersfunktion übertragen wird
 Stäbe und Truppeneinheiten
@@ -3405,7 +3383,7 @@ Offiziere, eidgenössische
 
 Offiziere, kantonale
 
-19
+21
 
 52
 
@@ -3432,18 +3410,18 @@ Schweizerinnen, die diensttauglich und bereit sind,
 die für sie vorgesehene Funktion zu übernehmen, bis
 zur Entlassung aus der Militärdienstpflicht
 Bundesgesetz über die Armee und die Militärverwaltung
-Bundesgesetz über die Militärorganisation19 (aufgehoben auf den 31. Dez. 1995)
+Bundesgesetz über die Militärorganisation21 (aufgehoben auf den 31. Dez. 1995)
 Offiziere, die nicht kantonale Offiziere sind, sowie
 Offiziere, die gestützt auf Artikel 60 MG zugewiesen
 sind
 Offiziere kantonaler Formationen, ausgenommen
 jene, die gestützt auf Artikel 119 MG vom Bund zugeteilt werden
 
-[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1961 231,
-1968 73 Ziff. I, III, 1970 43, 1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882,
-1991 1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2, 1994 1622 Art. 22 Abs. 2; SR
-173.51 Anhang Ziff. 5, 415.0 Art. 15 Ziff. 3, 616.1 Anhang Ziff. 10, 661 Art. 48 Abs. 2
-Bst. d, 833.1 Anhang Ziff. 2, 921.0 Art. 55 Ziff. 3. SR 510.10 Anhang Ziff. 7].
+[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
+Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
+1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10
+1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 901 Anhang
+Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7]
 
 Militärisches Kontrollwesen
 
@@ -3534,7 +3512,7 @@ Weibliche Angehörige
 der Armee
 ZDG
 
-20
+22
 
 54
 
@@ -3555,15 +3533,8 @@ zu einem höheren Grad oder für eine neue Funktion
 sowie Fachausbildung der Militärdienstpflichtigen in
 einer Truppengattung, einem Dienstzweig oder im
 Korps der Generalstabsoffiziere
-UG Pers A oder eine zivile Behörde mit militärischen
-Aufgaben, denen nach MG, Armeeorganisa-tion und
-Verwaltungsorganisation eine Truppengattung, ein
-Dienstzweig, der Generalstab, der Rotkreuzdienst,
-die Personalreserve oder eine Funktion nach der
-Organisation der Truppenkörper und Formationen
-zugeordnet sind zur Stellung der eidgenössischen
-Formationen. Vorbehalten bleibt die Zuständigkeit
-der kantonalen Militärbehörden für kantonale
+UG Pers A oder eine zivile Behörde mit militärischen Aufgaben, denen nach MG, Armeeorganisation und Verwaltungsorganisation eine Truppengattung, ein Dienstzweig, der Generalstab, der Rotkreuzdienst, die Personalreserve oder eine Funktion
+nach der Organisation der Truppenkörper und Formationen zugeordnet sind zur Stellung der eidgenössischen Formationen. Vorbehalten bleibt die Zuständigkeit der kantonalen Militärbehörden für kantonale
 Formationen und für kantonale Angehörige der Armee nach MG und Armeeorganisation
 Organisationseinheit einer eidgenössischen oder
 kantonalen Militär- oder Wehrpflichtersatzverwaltung nach Verwaltungsorganisation sowie schweizerische Vertretungen
@@ -3574,7 +3545,7 @@ Erfassung an bis zum Ende des Kalenderjahres, in
 dem sie das 42. Altersjahr vollenden
 Schweizerinnen, die in der Armee eingeteilt sind und
 der Militärdienstpflicht unterstehen, ohne die Angehörigen des Rotkreuzdienstes
-Bundesgesetz vom 6. Oktober 199520 über den
+Bundesgesetz vom 6. Oktober 199522 über den
 zivilen Ersatzdienst (Zivildienstgesetz)
 
 Militärisches Kontrollwesen
@@ -3592,7 +3563,7 @@ Feldpostdirektion, Militäreisenbahndienst und Rotkreuz-Chefarzt
 
 Wehrpflicht
 
-Anhang 2
+Anhang 2 23
 (Art. 7 und 113)
 
 Daten im PISA; Benützer, Berechtigung zur Bearbeitung
@@ -3624,34 +3595,212 @@ und noch zu leisten haben
 Bearbeitung der Daten:
 2.1. als verwaltende Stelle nach Spalte 1 des 3. Abschnitts dieses Anhanges gegenüber allen eidgenössischen Offizieren;
 2.2. den Zugriff A auf alle kantonalen Offiziere, soweit in Spalte 2 des 3. Abschnitts dieses Anhanges ein Zugriff A oder B aufgeführt ist.
-3. Der Sektion Schulen/Kurse der Kampftruppen sowie der Logistiktruppen der
-UG Pers A wird der Zugriff A gewährt auf die Daten für die Ausstellung des
-Marschbefehls (Ziffer 35), den Vorschlag für die Ausbildung zu einem höheren Grad oder für eine neue Funktion (Ziffer 48) sowie Verschiebung und
-Dispensation von Ausbildungsdienst (Ziffer 56) nach dem 3. Abschnitt die56
+
+23
+
+56
+
+Bereinigt gemäss Art. 121 Ziff. 1der Ausbildungsdienstverordnung vom 20. Sept. 1999,
+in der Fassung der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 190).
 
 Militärisches Kontrollwesen
 
+3.
+
 511.22
 
-ses Anhanges der kantonalen Unteroffiziersanwärter, der kantonalen Unteroffiziere und der kantonalen Offiziersanwärter aller kantonalen Truppen für
+Der Sektion Schulen/Kurse der Kampftruppen sowie der Logistiktruppen der
+UG Pers A wird der Zugriff A gewährt auf die Daten für die Ausstellung des
+Marschbefehls (Ziffer 35), den Vorschlag für die Ausbildung zu einem höheren Grad oder für eine neue Funktion (Ziffer 48) sowie Verschiebung und
+Dispensation von Ausbildungsdienst (Ziffer 56) nach dem 3. Abschnitt dieses Anhanges der kantonalen Unteroffiziersanwärter, der kantonalen Unteroffiziere und der kantonalen Offiziersanwärter aller kantonalen Truppen für
 die Zeit bis zum Abschluss der Weiterausbildung, einschliesslich des praktischen Dienstes in oder zu einem neuen Grad.
 
 57
 
-511.22
+Familienname
 
-Wehrpflicht
+Vorname
 
-2. Abschnitt
-Benützer und Berechtigung zur Bearbeitung der Daten im Bereich der Sektions- und Stammkontrolle,
-des Wehrpflichtersatzes und in besonderen Bereichen
-Beteiligte Organe 1 =
+Ausgeübter Beruf
+
+Wohnadresse
+
+Wohngemeinde
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+58
+
+AHV-Nr.
+
+1.
+
+Daten
+
+Beteiligte Organe
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+1
+
+1=
 2=
 3=
 4=
 5=
 6=
-Daten
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+2
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+4
+
+Beteiligte Organe
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
 
 Sektionskontrollführer
 Stammkontrollführer/Kreiskommmandant Militärsektion
@@ -3660,170 +3809,19 @@ Militärversicherung
 ESTV und WPEV
 UG Sanität militärärztlicher Dienst
 
-7=
-8=
-9=
-10 =
-11 =
-12 =
+A
 
-UG Logistik, ATT
-BABHE, DBA
-FP Dir, Nachsendedienst und «Büro Schweiz»
-UG Operationen: Abt Mob, Mil Sich, ACSD; MED
-BAKT, BAUT, BALOG, BAALW
-Kommandos der Gs Vb
+A
 
-Beteiligte Organe
+A
 
-Bemerkungen
+A
 
-1
+A
 
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
+A
 
 11
-
-12
-
-1.
-
-AHV-Nr.
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-1
-
-Sofern direkt am PISA angeschlossen
-
-2.
-
-Familienname
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-1
-
-Sofern direkt am PISA angeschlossen
-
-3.
-
-Vorname
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-1
-
-Bei mehr als einem Vornamen nur der
-Rufname
-Sofern direkt am PISA angeschlossen
-
-4.
-
-Ausgeübter Beruf
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -3832,308 +3830,106 @@ A
 A
 B18
 
-1 Sofern direkt am PISA angeschlossen
-18 Bei Meldung der Änderung durch Trp
-
-Kdt oder Schul Kdt
-5.
-6.
-
-58
-
-Wohnadresse
-Wohngemeinde
-
-A
-B1
-
-B
-
-A
-B1
-
-B
-
-A
 A
 
 A
+
+A
+
+12
+
+7=
+8=
+9=
+10 =
+11 =
+12 =
+13 =
+
+511.22
+
 A
 
 A
+
 A
 
 A
+
 A
 
 A
-A
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-1
-
-Datum und Änderung der Adresse
-Sofern direkt am PISA angeschlossen
+13
 
 1
+
+1
+
+1
+18
 
 Datum der Änderung
 Sofern direkt am PISA angeschlossen
 
-A
+Datum und Änderung der Adresse
+Sofern direkt am PISA angeschlossen
 
-511.22
+Sofern direkt am PISA angeschlossen
+Bei Meldung der Änderung durch Trp
+Kdt oder Schul Kdt
 
-Militärisches Kontrollwesen
+Bei mehr als einem Vornamen nur der
+Rufname
+Sofern direkt am PISA angeschlossen
 
-Daten
+Sofern direkt am PISA angeschlossen
 
-Beteiligte Organe
 1
 
-2
+1
 
-3
+Sofern direkt am PISA angeschlossen
+
+1
 
 Bemerkungen
-4
 
-5
+UG Logistik, ATT
+BABHE, DBA
+FP Dir, Nachsendedienst und «Büro Schweiz»
+UG Operationen: Abt Mob, Mil Sich, ACSD; MED
+BAKT, BAUT, BALOG, BAALW
+Kommandos der Gs Vb
+BABHE, Trp Rechnungswesen
 
-6
+2. Abschnitt
+Benützer und Berechtigung zur Bearbeitung der Daten im Bereich der Sektions- und Stammkontrolle,
+des Wehrpflichtersatzes und in besonderen Bereichen
 
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-7.
-
-Postzustelladresse der Kommandanten,
-Hauptleute, Stabsoffiziere und Fachoffiziere
-
-A
-
-A
-
-A
-
-8.
+Wehrpflicht
 
 Heimatgemeinde(n)
 
-A
-B1
+Heimatkanton(e)
 
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+8.
 
 9.
 
-Heimatkanton(e)
-
 A
-B1
+
+17. Tauglichkeit bei der Aushebung, A
+
+59
 
 B
 
+16. Daten zur Ausstellung des
+Marschbefehls für die Aushebung
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-B1
-
-B
-
-10. Muttersprache
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-11. Besondere Sprachkenntnisse
-
-A
-
-B
-
-A
-
-A
-
-1
-
-Sofern direkt am PISA angeschlossen
-
-1
-
-Nur mit Heimatgemeinde mutierbar
-Sofern direkt am PISA angeschlossen
-
-1
-
-Sofern direkt am PISA angeschlossen
-
-12. Datum der Anmeldung beim
-Sektionskontrollführer
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-1
-
-Sofern direkt am PISA angeschlossen
-
-13. Datum der Abmeldung beim
-Sektionskontrollführer
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-1
-
-Sofern direkt am PISA angeschlossen
-
-14. Nachforschung Aufenthalt im Inland
-
-A
-
-B
-
-A
-
-A
-
-A
-
-15. Frühere Wohngemeinde(n)
-
-A
-
-B
+B A
 A2
 
 A
@@ -4144,9 +3940,11 @@ A
 
 A
 
-2
+A
 
-Auf alle Wehrpflichtigen zur Ausstellung von Duplikat-Dienstbüchlein
+A
+
+A
 
 A
 
@@ -4154,42 +3952,123 @@ A
 
 A
 
-16. Daten zur Ausstellung des Marschbefehls für die Aushebung
-17. Tauglichkeit bei der Aushebung, mit
-Datum und Angabe der Marsch-, Tragund Hebefähigkeit
+A
 
-59
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+15. Frühere Wohngemeinde(n)
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+14. Nachforschung Aufenthalt im
+Inland
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+B1
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+13. Datum der Abmeldung beim
+Sektionskontrollführer
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
 
 A
 
 B
-A
-
-A
-
-A
-
-A
-
-511.22
-
-Wehrpflicht
-
-Daten
-
-18. Bestandener Sehtest bei der Aushebung
-
-Beteiligte Organe
-
-Bemerkungen
-
-1
-
-2
-
-3
-
-4
 
 A
 
@@ -4201,25 +4080,84 @@ A
 
 5
 
-6
+A
+B1
 
-7
+A
 
-8
+A
 
-9
+A
 
-10
+A
 
-11
+4
+
+12. Datum der Anmeldung beim
+Sektionskontrollführer
+
+B
+
+B
+
+B
+
+A
+
+3
+
+Beteiligte Organe
+2
+
+A
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+A
+
+1
+
+11. Besondere Sprachkenntnisse
+
+10. Muttersprache
+
+Postzustelladresse der
+Kommandanten, Hauptleute,
+Stabsoffiziere und Fachoffiziere
+
+7.
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
 
 12
-33 Bei spezialärztlichen Entscheiden
 
 A
-B33
 
-A
 A
 
 A
@@ -4228,7 +4166,39 @@ A
 
 A
 
-19. Aufgebot vor eine Sanitarische Untersuchungskommission
+A
+
+13
+
+Auf alle Wehrpflichtigen zur Ausstellung
+von Duplikat-Dienstbüchlein
+
+Sofern direkt am PISA angeschlossen
+
+1
+
+2
+
+Sofern direkt am PISA angeschlossen
+
+Sofern direkt am PISA angeschlossen
+
+1
+
+1
+
+Nur mit Heimatgemeinde mutierbar
+Sofern direkt am PISA angeschlossen
+
+Sofern direkt am PISA angeschlossen
+
+1
+
+1
+
+Bemerkungen
+
+511.22
 
 A
 
@@ -4236,26 +4206,21 @@ A
 
 A
 
-B
-
-20. Verfügungen Sanitarischer UntersuA
-chungskommissionen betr. Tauglichkeit
-nach der Aushebung
-
-A
-B3
-
 A
 
-A
+23. Aushebungskreis
 
-B
+24. Truppengattung, Dienstzweig oder A
+Dienst bei der Aushebung
 
-21. Aushebungsdatum
+25. Änderung der Truppengattung/des A
+Dienstes, der Zuweisung oder
+Änderung Dienstzweig nach der
+Aushebung
 
-A
+26. Funktion bei der Aushebung
 
-A
+60
 
 A
 
@@ -4269,30 +4234,16 @@ A
 
 A
 
-23. Aushebungskreis
-
+21. Aushebungsdatum
 A
 
 A
+B3
 
-24. Truppengattung, Dienstzweig oder
-Dienst bei der Aushebung
-
+20. Verfügungen Sanitarischer
 A
-
-A
-
-25. Änderung der Truppengattung/des
-A
-Dienstes, der Zuweisung oder Änderung
-Dienstzweig nach der Aushebung
-26. Funktion bei der Aushebung
-
-A4
-
-A
-
-4
+Untersuchungskommissionen betr.
+Tauglichkeit nach der Aushebung
 
 A
 
@@ -4309,72 +4260,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-27. Änderung der Funktion nach der
-Aushebung
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-28. Verwaltende Stelle (wird vom PISA
-eingesetzt)
-
-A
-
-A
-
-A
-
-A
-
-60
 
 3
 
@@ -4384,8 +4269,6 @@ A
 
 A
 
-A5
-
 A
 
 A
@@ -4398,21 +4281,30 @@ A
 
 A
 
-A
+4
+
+Beteiligte Organe
+2
 
 A
 
 A
 
-A
+1
 
-A
+19. Aufgebot vor eine Sanitarische
+Untersuchungskommission
 
-A
+18. Bestandener Sehtest bei der
+Aushebung
 
-A
+mit
+Datum und Angabe der Marsch-,
+Trag- und Hebefähigkeit
 
-A
+Daten
+
+Wehrpflicht
 
 A
 
@@ -4421,83 +4313,278 @@ A
 A
 
 5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B33
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A5
+
+A4
+
+8
+
+9
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+13
+
+5
+
+4
+
+3
+
+33
+
+Nur bei Offizieren und bei
+Fachoffizieren
 
 Zur Freigabe für Einteilung, wenn
 vorher dienstuntauglich
 Nur bei Dienstuntauglichkeit von
 Offizieren und von Fachoffizieren
 
-Nur bei Offizieren und bei
-Fachoffizieren
-
-Mit Datum der Änderung
-
-511.22
-
-Militärisches Kontrollwesen
-
-Daten
-
-Beteiligte Organe
+Bei spezialärztlichen Entscheiden
 
 Bemerkungen
 
-1
-
-2
-
-3
-
-4
-
-29. Kanton, dem der Ausgehobene zur Einberufung in die RS zugewiesen worden
-ist, bei der Aushebung
-
-A
-
-A
-
-A
-
-A
-
-30. Änderung des Kantons, dem der
-Ausgehobene zur Einberufung in die
-RS zugewiesen worden ist, nach der
-Aushebung
-
-A
-
-A
-
-A
-
-A
-
-31. Befreiung von der Aushebung nach
-Artikel 8 MG
-
-A
+511.22
 
 B
 
+31. Befreiung von der Aushebung
+nach
+Artikel 8 MG
+
+61
+
+35. Daten für die Ausstellung des
+Marschbefehls für die
+Rekrutenschule
+
+34. Änderung der Zuteilung nach
+Beginn
+der Rekrutenschule
+
+33. Zuteilung in eine Rekrutenschule
+
 A
+
+A
+
+30. Änderung des Kantons, dem der A
+Ausgehobene zur Einberufung in
+die
+RS zugewiesen worden ist, nach
+der
+Aushebung
 
 32. Zeitpunkt der Rekrutenschule
 
+A
+
+29. Kanton, dem der Ausgehobene zur A
+Einberufung in die RS zugewiesen
+worden ist, bei der Aushebung
+
+A
+
+A
+
+A
+
+28. Verwaltende Stelle (wird vom
+PISA eingesetzt)
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+
+A
+
+4
+
+Beteiligte Organe
+2
+
+A
+
+1
+
+27. Änderung der Funktion nach der
+Aushebung
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
+
+A
+
+A
+
+A
+
+A
+
 5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 6
 
 A
 
+7
+
+A
+
+8
+
+A
+
+9
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 11
+
+A
+
+A
+
+A
 
 12
 
 A
 
-A
+13
+
+Mit Datum der Änderung
+
+Bemerkungen
+
+511.22
 
 A
 
@@ -4507,7 +4594,29 @@ A
 
 A
 
+38. Grund der Entlassung beim
+Einrücken
+in die Rekrutenschule
+
+39. Befreiung von der
+Militärdienstpflicht nach Artikel
+49 MG
+
+40. Kanton (wird vom PISA
+eingesetzt)
+
+7
+
+8
+
+9
+
+10
+
+62
+
 A
+B36
 
 A
 
@@ -4517,20 +4626,41 @@ A
 
 A
 
-A
+6
+
+42. Besondere militärische
+Ausbildung
 
 A
 
 A
 
-34. Änderung der Zuteilung nach Beginn
-der Rekrutenschule
-35. Daten für die Ausstellung des Marschbefehls für die Rekrutenschule
-
-A
 A
 
 A
+
+5
+
+A
+B36
+A
+B36
+
+A
+
+A
+
+A
+
+A
+
+4
+
+41. Daten für die Ausstellung des
+Marschbefehls
+– nach V VBS «Schultableau»
+(ohne RS als Rekrut)
+– nach V VBS «Kurstableau»
 
 A
 
@@ -4539,69 +4669,94 @@ A
 37. Grund des Nichteinrückens in die
 Rekrutenschule
 
-A
+3
+
+Beteiligte Organe
+2
 
 A
 
-A
-
-A
-
-38. Grund der Entlassung beim Einrücken
-in die Rekrutenschule
-
-A
-
-A
-
-A
-
-A
-
-61
-
-A
-
-9
-
-10
-
-A
+1
 
 36. Verschiebung der Rekrutenschule
 
-A
+Daten
 
-8
-
-A
-
-33. Zuteilung in eine Rekrutenschule
-
-39. Befreiung von der Militärdienstpflicht
-nach Artikel 49 MG
-
-7
+Wehrpflicht
 
 A
 
 A
+
+A
+
+A
+
+11
+
+A
+B29
+
+A
+B29
+A
+B29
+
+12
+
+A
+
+A
+
+13
+
+36
+
+29
+
+Für die Teilnehmer, ohne Dienstpersonal,
+von Schulen, Kursen und Lehrgängen,
+für die die Gs Vb zuständig sind für das
+Aufgebot und die Durchführung: zur
+direkten Eingabe der Dienstvormerke
+und der in diesen Dienstleistungen
+erworbenen Spezialausbildung und
+Auszeichnungen
+Für die Teilnehmer, ohne Dienstpersonal,
+von Schulen, Kursen und Lehrgängen
+ihrer Dienstzweige, für die diese
+Verwaltungseinheiten zuständig sind für
+das Aufgebot und die Durchführung: zur
+direkten Eingabe der Dienstvormerke
+und der in diesen Dienstleistungen
 
 Mit Angabe des Grundes und des Jahres
 der Verschiebung
 
+Bemerkungen
+
 511.22
 
-Wehrpflicht
+63
 
-Daten
+49. Eignungsüberprüfung und
+Personensicherheitsüberprüfung
 
-40. Kanton (wird vom PISA eingesetzt)
+48. Vorschlag für die Ausbildung zu
+einem höheren Grad oder für eine
+neue
+Funktion
 
-Beteiligte Organe
-1
+A
+A
 
-2
+47. Zuweisung in die Personalreserve
+– geltende
+A
+– frühere
+
+A
+A
 
 A
 
@@ -4609,208 +4764,113 @@ A
 
 3
 
-Bemerkungen
+A
+
+A
+
+A
+
 4
+
+Beteiligte Organe
+2
+
+A
+
+A
+
+1
+
+A
+
+46. Zugehörigkeit zum Generalstab
+mit
+Datum der Aufnahme
+
+45. Einteilungsformation mit Datum
+der Einteilung
+– geltende
+– frühere
+
+44. Militärische Fach- oder
+Fähigkeitsausweise
+
+43. Daten zur Ausstellung des
+militärischen Führerausweises
+sowie der Ausschluss vom Erwerb
+oder Besitz eines militärischen
+Führerausweises
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
+A
+
+A
+A
 
 5
 
+A
+
+A
+
+A
+
+A
+
 6
 
-7
-
-8
-
-9
-
 A
-
-12
-
-29 Für die Teilnehmer, ohne Dienstperso-
-
-42. Besondere militärische Ausbildung
-
-A
-
-43. Daten zur Ausstellung des militärischen
-Führerausweises sowie der Ausschluss
-vom Erwerb oder Besitz eines militärischen Führerausweises
-
 A
 
 B
 
-44. Militärische Fach- oder Fähigkeitsausweise
+7
 
-62
-
-11
-
-A
-
-41. Daten für die Ausstellung des Marschbefehls
-– nach V VBS «Schultableau»
-(ohne RS als Rekrut)
-– nach V VBS «Kurstableau»
-
-45. Einteilungsformation mit Datum der
-Einteilung
-– geltende
-– frühere
-
-10
-
-A
-B36
-A
-B36
-
-A
-
-A
-B29
-A
-B29
-
-A
-B36
-
-A
-
-A
-B29
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-nal, von Schulen, Kursen und Lehrgängen, für die die Gs Vb zuständig sind
-für das Aufgebot und die Durchführung:
-zur direkten Eingabe der Dienstvormerke und der in diesen Dienstleistungen
-erworbenen Spezialausbildung und
-Auszeichnungen
-36 Für die Teilnehmer, ohne Dienstpersonal, von Schulen, Kursen und Lehrgängen ihrer Dienstzweige, für die diese
-Verwaltungseinheiten zuständig sind für
-das Aufgebot und die Durchführung:
-zur direkten Eingabe der Dienstvormerke und der in diesen Dienstleistungen
-erworbenen Spezialausbildung und
-Auszeichnungen
-
-Mit Jahr des Erwerbs oder der
-Erneuerung
-5
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
 A
 
 A5
 A
 
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-Nur bei Offizieren und bei Fachoffizieren
-
-511.22
-
-Militärisches Kontrollwesen
-
-Daten
-
-46. Zugehörigkeit zum Generalstab mit
-Datum der Aufnahme
-47. Zuweisung in die Personalreserve
-– geltende
-– frühere
-
-Beteiligte Organe
-1
-
-2
-
-A
-
-A
-
-A
-
-A
-A
-
-3
-
-Bemerkungen
-4
-
-5
-
-A
-
-A
-
-A
-
-6
-
-7
-
-A
-
 8
+
+A
 
 9
 
 A
 
+A
+
+A
+A
+
+A
+
+A
+
 10
 
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
 11
-
-12
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
 
 A
 B37
@@ -4818,135 +4878,51 @@ B37
 A
 A
 
-48. Vorschlag für die Ausbildung zu einem
-höheren Grad oder für eine neue
-Funktion
+A
 
+A
 A
 
 A
 
-49. Eignungsüberprüfung und Personensicherheitsüberprüfung mit Datum
-der Überprüfung
-50. Grad oder Offiziersfunktion
-– geltende
-– frühere
-51. Erstmalige Verleihung einer Auszeichnung
+A
+
+12
+
+A
+A
+
+A
+
+A
+A
+
+13
+
+37
+
+5
 
 Mit Angabe über Art, Herkunft und
 Datum des Vorschlags; Zeitpunkt der
 Weiterausbildung; Schule/Lehrgang;
 Funktion und Einteilung im höheren
 Grad
-37 Bei Offizieren ihres Gs Vb
+Bei Offizieren ihres Gs Vb
 
-A
-
-A
-
-A
-A
-B6
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A5
-A
-
-A
-
-A
-A
-
-A
-
-A
-B36
-
-A
-
-Mit Datum der Beförderung oder
-Ernennung
 Nur bei Offizieren und bei Fachoffizieren
 
-A
-A
+Mit Jahr des Erwerbs oder der
+Erneuerung
 
-5
+erworbenen Spezialausbildung und
+Auszeichnungen
 
-A
-B29
-
-6 Eingabe bei der Aushebung
-29 Für die Teilnehmer, ohne Dienstperso-
-
-nal, von Schulen, Kursen und Lehrgängen, für die die Gs Vb zuständig sind
-für das Aufgebot und die Durchführung:
-zur direkten Eingabe der Dienstvormerke und der in diesen Dienstleistungen
-erworbenen Spezialausbildung und Auszeichnungen
-
-63
+Bemerkungen
 
 511.22
 
-Wehrpflicht
-
-Daten
-
-Beteiligte Organe
-1
-
-2
-
-3
-
-Bemerkungen
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-36 Für die Teilnehmer, ohne Dienstperso-
-
-nal, von Schulen, Kursen und Lehrgängen ihrer Dienstzweige, für die diese
-Verwaltungseinheiten zuständig sind für
-das Aufgebot und die Durchführung:
-zur direkten Eingabe der Dienstvormerke und der in diesen Dienstleistungen
-erworbenen Spezialausbildung und Auszeichnungen
-52. Besondere Ausrüstung
-
-A7
-
 A
-
-A
-
-A
-
-A
-7
 
 53. Dienstleistungen im Einzelnen
 
@@ -4954,205 +4930,159 @@ A
 
 A
 
+52. Besondere Ausrüstung
+
 A
+A
+
+A
+
+3
+
+A
+
+A
+A
+
+4
+
+Beteiligte Organe
+2
+
+B6
+
+A
+
+1
+
+51. Erstmalige Verleihung einer
+Auszeichnung
+
+50. Grad oder Offiziersfunktion
+– geltende
+– frühere
+
+mit Datum
+der Überprüfung
+
+Daten
+
+Wehrpflicht
+
+A
+
+A
+A
+
+5
 
 A
 
 A
 
-A
-
-A8
+6
 
 A
+
+A
+
+7
+
+A7
+
+A5
+A
+
+8
+
+A
+
+A8 A
+
+A
+
+A
+
+11
+
+A
+
 B36
 
 A
 
 A
+A
+
+10
+
+A
+
+A
+
+9
+
+A
+
+A
+
 B29
+
+A
+
+A
+A
+
+12
+
+A
+
+A
+A
+
+13
+
+7
+
+Für die Teilnehmer, ohne Dienstpersonal,
+von Schulen, Kursen und Lehrgängen
+ihrer Dienstzweige, für die diese
+Verwaltungseinheiten zuständig sind für
+das Aufgebot und die Durchführung: zur
+direkten Eingabe der Dienstvormerke
+und der in diesen Dienstleistungen
+erworbenen Spezialausbildung und Auszeichnungen
+
+36
+
+Mit Angabe über Jahr, Schule/Lehrgang,
 
 Mit Angabe allfälliger Nr der Gegenstände
 Nur bei mit Fahrrad Ausgerüsteten
 
-Mit Angabe über Jahr, Schule/Lehrgang, Kurs, Übung, Art des Dienstes,
-Anzahl Tage, anrechenbare Tage mit
-Grund für die nicht bestandenen Tage,
-Nachholung, Vorausleistung, freiwilliger Dienst
-8 Nur Dienstleistungen des laufenden
-Jahres
-29 Für die Teilnehmer, ohne Dienstpersonal, von Schulen, Kursen und Lehrgängen, für die die Gs Vb zuständig sind
-für das Aufgebot und die Durchführung:
-zur direkten Eingabe der Dienstvormerke und der in diesen Dienstleistungen
-erworbenen Spezialausbildung und Auszeichnung
-36 Für die Teilnehmer, ohne Dienstpersonal, von Schulen, Kursen und Lehrgängen ihrer Dienstzweige, für die diese
-Verwaltungseinheiten zuständig sind für
+Für die Teilnehmer, ohne Dienstpersonal,
+von Schulen, Kursen und Lehrgängen,
+für die die Gs Vb zuständig sind für das
+Aufgebot und die Durchführung: zur
+direkten Eingabe der Dienstvormerke
+und der in diesen Dienstleistungen
+erworbenen Spezialausbildung und Auszeichnungen
 
-511.22
+Eingabe bei der Aushebung
 
-Militärisches Kontrollwesen
-
-Daten
-
-Beteiligte Organe
-1
-
-2
-
-3
-
-Bemerkungen
-4
-
-5
+29
 
 6
 
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-das Aufgebot und die Durchführung:
-zur direkten Eingabe der Dienstvormerke und der in diesen Dienstleistungen
-erworbenen Spezialausbildung und Auszeichnungen
-54. Anzahl der Diensttage, die der Militärdienstpflichtige bereits geleistet hat (anrechenbare Tage) und noch zu leisten hat
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-55. Qualifikationen in Noten von Soldaten,
-Gefreiten und Unteroffizieren
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A32
-
-Nur Total
-
-32 Nur bei höheren Unteroffizieren ihres
-
-Gs Vb
-
-56. Verschiebung und Dispensation von
-Ausbildungsdienst, ohne RS als Rekrut
-(inkl. Dienstvormerkung)
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Mit Angabe des Grundes und des Jahres
-der Verschiebung oder Dispensation.
-Schule, Kurs, Dienst bei fremder Formation
-
-57. Nicht bestandener Ausbildungsdienst
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Mit Angabe der Art des Dienstes und
-des Grundes des Nichtbestehens
-
-A
-
-A
-
-A
-
 5
 
+Mit Datum der Beförderung oder
+Ernennung
 Nur bei Offizieren und bei Fachoffizieren
 
-A
+Bemerkungen
 
-A
-
-A
-
-9
-
-Bei Erteilung des Auslandurlaubes
-
-58. Auslandurlaub an Meldepflichtige
-
-B
-
-A
-
-A
-
-A
-
-A
-
-59. Konsularbezirk
-
-A
-B9
-
-A
-
-A
-
-A
-
-A
-
-60. Nachforschung Aufenthalt im Ausland
-
-A
-
-A
-
-61. Spezialbefehl zum Mobilmachungszettel
-
-A
+511.22
 
 65
 
@@ -5160,200 +5090,411 @@ A
 
 A
 
-A5
-
 A
-A
-
-Mit Angabe des Modells, des Datums
-der Ausstellung, der auszuübenden Tätigkeit und der verantwortlichen Stelle
-
-511.22
-
-Wehrpflicht
-
-Daten
-
-Beteiligte Organe
-1
-
-2
-
-3
-
-Bemerkungen
-4
 
 5
 
+A
+
+A
+
 6
+
+A
 
 7
 
 8
 
+A
+
 9
+
+A
+
+B36
 
 10
 
-11
-
-62. Zugseinteilung in der Einteilungsformation
+A
 
 A
+
+A
+
+4
+
+56. Verschiebung und Dispensation
+
+A
+
+3
+
+Beteiligte Organe
+2
+
+A
+
+1
+
+55. Qualifikationen in Noten von
+Soldaten, Gefreiten und
+Unteroffizieren
+
+54. Anzahl der Diensttage, die der
+Militärdienstpflichtige bereits
+geleistet hat (anrechenbare Tage)
+und noch zu leisten hat
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A32
+
+A
+
+B29
+
+12
+
+A
+
+A
+
+13
+
+32
+
+36
+
+29
+
+8
+
+Mit Angabe des Grundes und des Jahres
+
+Nur bei höheren Unteroffizieren ihres Gs
+Vb
+
+Nur Total
+
+Kurs, Übung, Art des Dienstes, Anzahl
+Tage, anrechenbare Tage mit Grund für
+die nicht bestandenen Tage, Nachholung,
+Vorausleistung, freiwilliger Dienst
+Nur Dienstleistungen des laufenden
+Jahres
+Für die Teilnehmer, ohne Dienstpersonal,
+von Schulen, Kursen und Lehrgängen,
+für die die Gs Vb zuständig sind für das
+Aufgebot und die Durchführung: zur
+direkten Eingabe der Dienstvormerke
+und der in diesen Dienstleistungen
+erworbenen Spezialausbildung und Auszeichnung
+Für die Teilnehmer, ohne Dienstpersonal,
+von Schulen, Kursen und Lehrgängen
+ihrer Dienstzweige, für die diese
+Verwaltungseinheiten zuständig sind für
+das Aufgebot und die Durchführung: zur
+direkten Eingabe der Dienstvormerke
+und der in diesen Dienstleistungen
+erworbenen Spezialausbildung und Auszeichnungen
+
+Bemerkungen
+
+511.22
+
+A A
+B9
+B
+A
+
+59. Konsularbezirk
+
+60. Nachforschung Aufenthalt im
+Ausland
+
+61. Spezialbefehl zum
+Mobilmachungszettel
+
+7
+
+A5
+
+8
+
+9
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+B
+A
+
+65. Ausserdienstliche Schiesspflicht
+
+66. Dispensation vom Assistenz- und A
+Aktivdienst sowie Zuweisung der
+Dispensierten in die
+
+66
+
+B10
+
+64. Inspektion ausserhalb des Dienstes
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
 
 63. Bezeichnung der Mobilmachungsdetachemente
 
 A
 
-64. Inspektion ausserhalb des Dienstes
-
-B10
+A
 
 A
 
-65. Ausserdienstliche Schiesspflicht
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+4
+
+62. Zugseinteilung in der Einteilungsformation
+
+A
 
 B
 
-A
+58. Auslandurlaub an Meldepflichtige A
 
 A
-
-A
-
-66. Dispensation vom Assistenz- und
-Aktivdienst sowie Zuweisung der
-Dispensierten in die Personalreserve
-67. Befreiung von der Militärdienstpflicht
-nach den Artikeln 4, 18 und 19 MG
-– geltende
-– frühere
-
-A
-
-A
-
-68. Ausschluss von der Militärdienstleistung
-nach den Artikeln 21–24 MG
-– geltende
-A
-– frühere
-69. Enthebung vom Kommando oder von
-der Funktion nach Artikel 24 MG
-– geltende
-– frühere
-
-A
-
-70. Degradation gestützt auf das Militärstrafgesetz
-– geltende
-A
-– frühere
-
-66
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A5
-
-A5
-
-12
-
-Werk-Nr
-A
-10 Nur Eingabe «Inspektion erfüllt»
-
-A
-
-Mit Angabe des Datums der Anordnung, der Nr des Antragstellers und der
-unentbehrlichen Tätigkeit
-Mit Angabe des Datums der Verfügung,
-der angewendeten Bestimmung des MG
-und Nr des Gesuchstellers
-
-A
-A
-5
-
-Ausschluss pendent
-Nur bei Offizieren und bei
-Fachoffizieren
-
-5
-
-Ausschluss pendent
-Nur bei Offizieren und bei
-Fachoffizieren
-
-A
-A
-
-A
-A
-5
-
-A
-A
-
-A
-
-A5
-
-A
-A
-
-Nur bei Offizieren und bei Fachoffizieren
-
-511.22
-
-Militärisches Kontrollwesen
-
-Daten
-
-Beteiligte Organe
-1
-
-71. Ausschluss aus der Armee gestützt auf
-das Militärstrafgesetz
-– geltende
-– frühere
-72. Zuweisung zu den nicht eingeteilten
-Doppelbürgern
-– geltende
-– frühere
-
-2
 
 3
 
+Beteiligte Organe
+2
+
+A
+
+1
+
+57. Nicht bestandener
+Ausbildungsdienst
+
+von Ausbildungsdienst, ohne RS
+als Rekrut (inkl.
+Dienstvormerkung)
+
+Daten
+
+Wehrpflicht
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+13
+
+10
+
+Bei Erteilung des Auslandurlaubes
+
+9
+
+Mit Angabe des Datums der Anordnung,
+der Nr des Antragstellers und der
+unentbehrlichen Tätigkeit
+
+Nur Eingabe «Inspektion erfüllt»
+
+Werk-Nr
+
+Mit Angabe des Modells, des Datums der
+Ausstellung, der auszuübenden Tätigkeit
+und der verantwortlichen Stelle
+
+Nur bei Offizieren und bei Fachoffizieren
+
+5
+
+Mit Angabe der Art des Dienstes und des
+Grundes des Nichtbestehens
+
+der Verschiebung oder Dispensation.
+Schule, Kurs, Dienst bei fremder Formation
+
 Bemerkungen
+
+511.22
+
+A
+A
+
+67
+
+A
+A
+
+72. Zuweisung zu den nicht
+eingeteilten Doppelbürgern
+– geltende
+– frühere
+
+A
+
+A
+A
+
+71. Ausschluss aus der Armee gestützt
+auf das Militärstrafgesetz
+– geltende
+A
+– frühere
+
+A
+
+70. Degradation gestützt auf das
+Militärstrafgesetz
+– geltende
+– frühere
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
 4
+
+Beteiligte Organe
+2
+
+A
+A
+
+A
+
+A
+
+1
+
+69. Enthebung vom Kommando oder
+von
+der Funktion nach Artikel 24 MG
+– geltende
+A
+– frühere
+
+68. Ausschluss von der
+Militärdienstleistung nach den
+Artikeln 21–24 MG
+– geltende
+– frühere
+
+67. Befreiung von der
+Militärdienstpflicht nach den
+Artikeln 4, 18 und 19 MG
+– geltende
+– frühere
+
+Personalreserve
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
 
 5
 
@@ -5361,331 +5502,346 @@ Bemerkungen
 
 7
 
+A5
+
+A5
+
+A5
+
+A5
+
+A5
+
+A
+
 8
 
-A
-
-A
-A
-
-12
-
-A
-
-A
-A
-
-A
-A
-
-A5
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A5
-
-A
-
-A
-
-A
-A
-
-77. Zulassung zum waffenlosen Militärdienst
-
-A
-
-78. Einreichung eines Gesuches um Zulassung zum Zivildienst
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Nur bei Offizieren und bei Fachoffizieren
-
-A
-A
-5
-
-76. Einreichung eines Gesuches um Zulassung zum waffenlosen Militärdienst
-
-67
-
-11
-
-A5
-
-74. Militärgerichtliche Handlungen und
-rechtskräftige militärgerichtliche Gefängnis- und Zuchthausstrafen
-
-79. Zulassung zum Zivildienst nach
-Artikel 10 ZDG
+9
 
 10
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+11
+
+12
+
+13
+
 5
 
-73. Aufhebung einer Dienstbefreiung nach
-Artikel 18 MG, einer Zuweisung zu den
-nichteingeteilten Doppelbürgern oder
-Wiederzulassung zur Militärdienstleistung
+5
 
-75. Freistellung vom Militärdienst nach
-Artikel 61 MG
+5
 
-9
+5
 
 5
 
 Zuweisung pendent
 Nur bei Offizieren und bei Fachoffizieren
+
 Nur bei Offizieren und bei Fachoffizieren
 
+Nur bei Offizieren und bei Fachoffizieren
+
+Fachoffizieren
+
+Ausschluss pendent
+Nur bei Offizieren und bei
+
+Fachoffizieren
+
+Ausschluss pendent
+Nur bei Offizieren und bei
+
+und Nr des Gesuchstellers
+
+Mit Angabe des Datums der Verfügung,
+der angewendeten Bestimmung des MG
+
+Bemerkungen
+
+511.22
+
 A
+
+A
+A
+
+A
+
+A
+
+78. Einreichung eines Gesuches um
+Zulassung zum Zivildienst
+
+79. Zulassung zum Zivildienst nach
+Artikel 10 ZDG
+
+80. Vorbereitung der Entlassung aus
+der
+Militärdienstpflicht,
+einschliesslich der weiteren
+
+68
+
+A
+
+77. Zulassung zum waffenlosen
+Militärdienst
+
+A
+
+A
+
+76. Einreichung eines Gesuches um
+Zulassung zum waffenlosen
+Militärdienst
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+6
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A5
+
+8
+
+9
+
+10
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+4
+
+75. Freistellung vom Militärdienst
+nach
+Artikel 61 MG
+
+A
+
+3
+
+Beteiligte Organe
+2
+
+A
+
+A
+
+1
+
+74. Militärgerichtliche Handlungen
+und rechtskräftige
+militärgerichtliche Gefängnis- und
+Zuchthausstrafen
+
+73. Aufhebung einer Dienstbefreiung
+nach Artikel 18 MG, einer
+Zuweisung zu den
+nichteingeteilten Doppelbürgern
+oder Wiederzulassung zur
+Militärdienstleistung
+
+Daten
+
+Wehrpflicht
+
+12
+
+13
+5
+
+Mit Datum der Verfügung des BWA
+
+Mit Datum des Eingangs beim BWA
+
+Mit Datum der Verfügung
+
+Mit Datum des Eingangs bei der Entscheidstelle
+
+Mit Angabe des Datums der Verfügung
+und Nr des Gesuchstellers
 
 Beweisaufnahmen, Voruntersuchungen;
 Datum des Urteils; verletztes Gesetz;
 Strafmass; Vollzugskanton
 
-A
+Nur bei Offizieren und bei Fachoffizieren
 
-Mit Angabe des Datums der Verfügung
-und Nr des Gesuchstellers
-
-A
-
-Mit Datum des Eingangs bei der Entscheidstelle
-
-A
-
-Mit Datum der Verfügung
-
-A
-
-Mit Datum des Eingangs beim BWA
-
-A
-
-Mit Datum der Verfügung des BWA
+Bemerkungen
 
 511.22
 
-Wehrpflicht
-
-Daten
-
-Beteiligte Organe
-1
-
-2
-
-80. Vorbereitung der Entlassung aus der
-A
-Militärdienstpflicht, einschliesslich der
-weiteren Verwendung nach Erfüllung der
-Militärdienstpflicht
-81. Entlassung aus der Militärdienstpflicht
-
-A
-
-3
-
-Bemerkungen
-4
-
-5
-
-6
-
 A
 
 A
 
 A
 
-B11
-
-A
-
-A
-
-7
-
-8
-
-9
-
-10
-
-11
-
-A
-
-A
-
-A
-
-82. Zivile Verurteilungen zu Gefängnis und
-Zuchthaus sowie zu freiheitsentziehenden
-Massnahmen
-
-11 Für Vorarbeiten der Entlassung
-
-Datum des Urteils; verletztes Gesetz;
-Strafmass; Vollzugskanton
-B12
-
-83. Disziplinarstrafen der Militärbehörden
-oder zivilen Behörden mit militärischen
-Aufgaben
-
-12 Strafverfügungen des Sektionskontroll-
-
-führers: der Stamm KF
-
-84. Ausschreibung im RIPOL bei unbekanntem Aufenthalt
-– ohne Auslandurlaub
-A
-– mit Auslandurlaub
-85. Antritt des Strafvollzuges und Entlassung
-aus dem Strafvollzug
-
-13 Der Kr Kdt des letzten Wohnortes in der
-
-Schweiz
-B
-B13
-
-B14
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-86. Änderung von zivilen Personalien
-
-A
-B1
-
-B
-
-B15
-
-A
-
-A
-
-87. Entlassung aus dem Schweizer Bürgerrecht
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
+87. Entlassung aus dem Schweizer
+Bürgerrecht
 
 88. Tod
 
-A
+B
 
 B
+
+86. Änderung von zivilen Personalien A
+B1
+
+69
+
+B14
 
 A
 B15
 
-A
+B
 
-A
+B15
 
-A
+B
+B13 A
 
-A
+B12
 
-68
-
-12
-
-A
-
-A
-
-14 Bei Stellungspflichtigen
-
-1 Sofern direkt am PISA angeschlossen
-15 Bei Auslandschweizern
-
-15 Bei Auslandschweizern
-
-511.22
-
-Militärisches Kontrollwesen
-
-Daten
-
-Beteiligte Organe
-1
-
-2
+B11
 
 3
 
-Bemerkungen
 4
+
+Beteiligte Organe
+2
+
+A
+
+A
+
+A
+
+1
+
+85. Antritt des Strafvollzuges und
+Entlassung aus dem Strafvollzug
+
+84. Ausschreibung im RIPOL bei
+unbekanntem Aufenthalt
+– ohne Auslandurlaub
+– mit Auslandurlaub
+
+83. Disziplinarstrafen der
+Militärbehörden oder zivilen
+Behörden mit militärischen
+Aufgaben
+
+82. Zivile Verurteilungen zu
+Gefängnis und Zuchthaus sowie
+zu freiheitsentziehenden
+Massnahmen
+
+81. Entlassung aus der
+Militärdienstpflicht
+
+Verwendung nach Erfüllung der
+Militärdienstpflicht
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
 
 5
 
-89. Zivile Spezialausbildung
+A
+
+A
+
+A
+
+A
 
 6
 
+A
+
 7
+
+A
+
+A
+
+A
 
 8
 
@@ -5695,95 +5851,373 @@ Bemerkungen
 
 A
 
+A
+
+A
+
+A
+
+A
+A
+
+A
+
 11
+
+12
+
+13
+
+15
+
+1
+15
+
+Bei Auslandschweizern
+
+Sofern direkt am PISA angeschlossen
+Bei Auslandschweizern
+
+Der Kr Kdt des letzten Wohnortes in der
+Schweiz
+Bei Stellungspflichtigen
+
+13
+14
+
+Strafverfügungen des Sektionskontrollführers: der Stamm KF
+
+Datum des Urteils; verletztes Gesetz;
+Strafmass; Vollzugskanton
+
+Für Vorarbeiten der Entlassung
+
+12
+
+11
+
+Bemerkungen
+
+511.22
+
+70
+
+A
+
+B16 B16
+
+A
+
+B1
+B16
+
+A
+
+92. Geschäftskontrolle (mit Datum)
+
+A
+
+A
+
+A
+
+A
+
+A
+
+91. Adresse der Erreichbarkeit mit
+elektronischer Post
+
+A
+
+6
+
+A
+
+A
+
+5
+
+A
+
+4
+
+90. Telefon- und Telefaxnummern
+
+3
+
+Beteiligte Organe
+2
+
+A
+
+1
+
+89. Zivile Spezialausbildung
+
+Daten
+
+Wehrpflicht
+
+A
+
+A
+
+7
+
+A
+
+A
+
+8
+
+A
+
+A
+
+9
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+11
+
+B
+
+B
 
 12
 
 A
 
-90. Telefon- und Telefaxnummern
-
 A
 
-A
+13
 
-A
+1
+16
 
-A
+Sofern direkt am PISA angeschlossen
+Für ihren Zuständigkeitsbereich
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-91. Adresse der Erreichbarkeit mit elektronischer Post
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-92. Geschäftskontrolle (mit Datum)
-
-B1
-B16
-
-B16
-
-B16
-
-69
-
-A
-
-1 Sofern direkt am PISA angeschlossen
-16 Für ihren Zuständigkeitsbereich
+Bemerkungen
 
 511.22
 
-Wehrpflicht
+Familienname
 
-3. Abschnitt:
-Benützer und Berechtigung zur Bearbeitung der Daten im Bereich der Aushebung, der Kontrollführung,
-der Dienstleistungen sowie in besonderen Bereichen der Wehrpflicht
-Beteiligte Organe 1 =
-2=
-3=
-4=
-5=
-6=
-7=
+Vorname
+
+Ausgeübter Beruf
+
+Wohnadresse
+
+Wohngemeinde
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+71
+
+AHV-Nr.
+
+1.
+
 Daten
+
+Beteiligte Organe
+
+A
+
+A
+
+A
+B18
+
+A
+
+A
+
+A
+
+1
+
+A
+
+A
+
+A
+B18
+
+A
+
+A
+
+A
+
+2
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+B17
+
+A
+B17
+
+A
+B17
+
+A
+B17
+
+4
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
 
 Verwaltende Stelle
 Korpskontrollführer
@@ -5793,6 +6227,51 @@ Kdo KKF, Trp Kdt, Kdt Kurs/Rap
 Schulkommandant
 UG Pers A, Chef Aush
 
+Beteiligte Organe
+
+1=
+2=
+3=
+4=
+5=
+6=
+7=
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
+511.22
+
+Datum der Änderung
+
+Datum und Änderung der Adresse
+
+Kdt und Schul Kdt
+
+17 Bei Auslandschweizer Rekruten
+18 Bei Meldung der Änderung durch Trp
+
+Bei mehr als einem Vornamen nur der
+Rufname
+17 Bei Auslandschweizer Rekruten
+
+17 Bei Auslandschweizer Rekruten
+
+17 Bei Auslandschweizer Rekruten
+
+Bemerkungen
+
 8 = UG Pers A, DF
 9 = UG Pers A, Sektion R
 10 = UG Pers A, Sektion BA
@@ -5800,281 +6279,19 @@ UG Pers A, Chef Aush
 12 = UG Pers A, Sektion PW
 13 = UG Pers A, Sektion TB
 
-Beteiligte Organe
-
-Bemerkungen
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-1.
-
-AHV-Nr.
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-2.
-
-Familienname
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-3.
-
-Vorname
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Bei mehr als einem Vornamen nur der
-Rufname
-17 Bei Auslandschweizer Rekruten
-
-4.
-
-Ausgeübter Beruf
-
-A
-B18
-
-A
-B18
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-18 Bei Meldung der Änderung durch Trp
-
-Kdt und Schul Kdt
-5.
-
-Wohnadresse
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Datum und Änderung der Adresse
-
-6.
-
-Wohngemeinde
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Datum der Änderung
-
-70
-
-511.22
+3. Abschnitt:
+Benützer und Berechtigung zur Bearbeitung der Daten im Bereich der Aushebung, der Kontrollführung,
+der Dienstleistungen sowie in besonderen Bereichen der Wehrpflicht
 
 Militärisches Kontrollwesen
 
-Daten
+Heimatgemeinde(n)
 
-Beteiligte Organe
+Heimatkanton(e)
 
-Bemerkungen
+8.
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-7.
-
-Postzustelladresse der Komman- B
-danten, Hauptleute, Stabsoffiziere
-und Fachoffiziere
+9.
 
 B
 
@@ -6084,86 +6301,26 @@ A
 
 A
 
-A
+11. Besondere Sprachkenntnisse
 
-A
+12. Datum der Anmeldung beim
+Sektionskontrollführer
 
-A
+13. Datum der Abmeldung beim
+Sektionskontrollführer
 
-A
+14. Nachforschung Aufenthalt im
+Inland
 
-A
+72
 
-A
+17. Tauglichkeit bei der Aushebung, A
+mit Datum und Angabe der
+Marsch-, Trag- und Hebefähigkeit
 
-A
+16. Daten zur Ausstellung des Marschbefehls für die Aushebung
 
-A
-
-8.
-
-Heimatgemeinde(n)
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9.
-
-Heimatkanton(e)
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-B17
+15. Frühere Wohngemeinde(n)
 
 A
 
@@ -6172,47 +6329,33 @@ A
 A
 
 A
+
+Postzustelladresse der Komman- B
+danten, Hauptleute, Stabsoffiziere
+und Fachoffiziere
+
+1
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
 B18
 
 A
 
-17 Bei Auslandschweizer Rekruten
-
-Nur mit Heimatgemeinde mutierbar
-17 Bei Auslandschweizer Rekruten
-
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-18 Bei Meldung der Änderung durch Trp
-
-Kdt und Schul Kdt
-11. Besondere Sprachkenntnisse
 
 B
 
-B
-
-A
-
-A
-
-12. Datum der Anmeldung beim
-Sektionskontrollführer
+2
 
 A
 
@@ -6230,89 +6373,20 @@ A
 
 A
 
-A
+3
+
+Beteiligte Organe
+
+7.
+
+Daten
+
+Wehrpflicht
 
 A
+B17
 
 A
-
-A
-
-A
-
-13. Datum der Abmeldung beim
-Sektionskontrollführer
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-14. Nachforschung Aufenthalt im
-Inland
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-15. Frühere Wohngemeinde(n)
-16. Daten zur Ausstellung des Marschbefehls für die Aushebung
-17. Tauglichkeit bei der Aushebung, A
-mit Datum und Angabe der
-Marsch-, Trag- und Hebefähigkeit
-
-71
 
 A
 
@@ -6321,9 +6395,49 @@ A
 A
 B17
 
-A19
+A
+B17
+
+A
+B17
+
+A
+
+4
 
 A19
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A19
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
 
 B
 
@@ -6334,37 +6448,156 @@ A
 A
 
 A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
 
 17 Bei Auslandschweizer Rekruten
 19 Wenn Tauglichkeit eingeschränkt
 
-511.22
+Kdt und Schul Kdt
 
-Wehrpflicht
+17 Bei Auslandschweizer Rekruten
+18 Bei Meldung der Änderung durch Trp
 
-Daten
+17 Bei Auslandschweizer Rekruten
 
-Beteiligte Organe
+Nur mit Heimatgemeinde mutierbar
+
+17 Bei Auslandschweizer Rekruten
 
 Bemerkungen
 
-1
+511.22
 
-2
+A
 
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-18. Bestandener Sehtest bei der Aushebung
+A
+A
+A20
 
 A
 
@@ -6372,26 +6605,38 @@ A
 
 A
 
-A
-
-A
-
-A
+25. Änderung der Truppengattung/des B
+Dienstes, der Zuweisung oder
+Änderung Dienstzweig nach der
+Aushebung
 
 B
 
-A
+23. Aushebungskreis
 
-19. Aufgebot vor eine Sanitarische
-Untersuchungskommission
-
-A
+24. Truppengattung, Dienstzweig oder A
+Dienst bei der Aushebung
 
 A
 
+22. Aushebungszone
+
+26. Funktion bei der Aushebung
+
+27. Änderung der Funktion nach der
+Aushebung
+
+73
+
 A
 
 A
+
+A
+
+21. Aushebungsdatum
+
+B
 
 A
 
@@ -6408,59 +6653,6 @@ A
 
 A
 
-21. Aushebungsdatum
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-22. Aushebungszone
-
-A
-
-A
-
-A
-
-A
-B17
-
-23. Aushebungskreis
-
-A
-
-A
-
-A
-
-24. Truppengattung, Dienstzweig oder A
-Dienst bei der Aushebung
-
-A
-
-25. Änderung der Truppengattung/des B
-Dienstes, der Zuweisung oder
-Änderung Dienstzweig nach der
-Aushebung
-26. Funktion bei der Aushebung
-27. Änderung der Funktion nach der
-Aushebung
-
-72
-
-11
-
-12
-
-13
-
 A
 
 A
@@ -6469,149 +6661,129 @@ A
 
 A
 
-A
+3
+
+19. Aufgebot vor eine Sanitarische
+Untersuchungskommission
 
 A
 
-A
+2
 
 A
 
-A
+1
 
-A
+Beteiligte Organe
 
-A
+18. Bestandener Sehtest bei der Aushebung
 
-A
+Daten
 
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-A
-B17
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
+Militärisches Kontrollwesen
 
 A
 
 A
 B17
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-A20
-
-A
 
 B21
 
 A
+B17
 
 A
+B17
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-20 Zur Freigabe bei Versetzung = B
-21 Bei kantonalen Rekruten
-
-A
-
-A
-
-A
+B17
 
 A
 B17
 
 A
 
+A
+
+A
+
+4
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+B
+
+A
+
+B
+
+B
+
+B
+
 B
 
 A
 
 A
 
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
 B
 
-B
+7
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
 
 A
 
@@ -6635,38 +6807,178 @@ A
 
 10
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
 Mit Datum der Änderung
 
-511.22
+17 Bei Auslandschweizer Rekruten
 
-Militärisches Kontrollwesen
+20 Zur Freigabe bei Versetzung = B
+21 Bei kantonalen Rekruten
 
-Daten
+17 Bei Auslandschweizer Rekruten
 
-Beteiligte Organe
+17 Bei Auslandschweizer Rekruten
+
+17 Bei Auslandschweizer Rekruten
+
+17 Bei Auslandschweizer Rekruten
 
 Bemerkungen
 
-1
+511.22
 
-2
+74
 
-3
+37. Grund des Nichteinrückens in die B22
+Rekrutenschule
 
-4
+A
 
-5
+36. Verschiebung der Rekrutenschule A
 
-6
+A
+B21
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B21
+
+A
+
+35. Daten für die Ausstellung des
+Marschbefehls für die Rekrutenschule
+
+A
+
+B
+
+A
+
+B22
+
+A
+
+A
+
+A
+
+34. Änderung der Zuteilung nach
+Beginn der Rekrutenschule
+
+B
+
+A
+
+33. Zuteilung in eine Rekrutenschule
+
+A
+
+A
+
+B
+
+A
 
 7
 
-8
+A
 
-9
+A
 
-28. Verwaltende Stelle
-(wird vom PISA eingesetzt)
+A
+
+B21
+
+A
+
+A
+
+6
 
 A
 
@@ -6676,11 +6988,29 @@ A
 
 A
 
+5
+
 A
+B17
+
+A
+
+4
+
+32. Zeitpunkt der Rekrutenschule
+
+B
+
+30. Änderung des Kantons, dem der
+Ausgehobene zur Einberufung
+in die RS zugewiesen worden ist,
+nach der Aushebung
 
 A
 
 A
+
+3
 
 A
 
@@ -6691,90 +7021,23 @@ zur Einberufung in die RS zugewiesen worden ist, bei der Aushebung
 
 A
 
-A
-
-A
-B17
-
-A
-
-A
-
-B
-
-30. Änderung des Kantons, dem der
-Ausgehobene zur Einberufung
-in die RS zugewiesen worden ist,
-nach der Aushebung
-
-B
-
-A
-
-B21
-
-A
-
-A
-
-A
+2
 
 31. Befreiung von der Aushebung
 nach Artikel 8 MG
-32. Zeitpunkt der Rekrutenschule
 
 A
 
-A
+1
 
-A
+Beteiligte Organe
 
-B
+28. Verwaltende Stelle
+(wird vom PISA eingesetzt)
 
-33. Zuteilung in eine Rekrutenschule
+Daten
 
-A
-
-A
-
-A
-
-B
-
-34. Änderung der Zuteilung nach
-Beginn der Rekrutenschule
-
-B22
-
-A
-
-A
-
-B21
-
-35. Daten für die Ausstellung des
-Marschbefehls für die Rekrutenschule
-
-B
-
-A
-
-A
-
-36. Verschiebung der Rekrutenschule A
-
-A
-
-37. Grund des Nichteinrückens in die
-Rekrutenschule
-
-73
-
-11
-
-12
-
-13
+Wehrpflicht
 
 A
 
@@ -6790,7 +7053,11 @@ A
 
 A
 
-17 Bei Auslandschweizer Rekruten
+A
+
+A
+
+8
 
 A
 
@@ -6800,19 +7067,11 @@ A
 
 A
 
-21 Bei kantonalen Rekruten
-
 A
 
 A
 
-A
-
-A
-
-B22
-
-A
+9
 
 10
 
@@ -6836,7 +7095,7 @@ A
 
 A
 
-A
+11
 
 A
 
@@ -6858,17 +7117,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-B
+12
 
 A
 
@@ -6880,103 +7129,87 @@ A
 
 A
 
-B21
-
 A
 
 A
 
 A
 
-A
-
-A
+13
 
 21 Bei kantonalen Rekruten
 22 Bei eidgenössischen Rekruten
 
 Mit Angabe des Grundes und des Jahres
 der Verschiebung
+
 21 Bei kantonalen Rekruten
 22 Bei eidgenössischen Rekruten
+
+21 Bei kantonalen Rekruten
+
+17 Bei Auslandschweizer Rekruten
+
+Bemerkungen
 
 511.22
 
-Wehrpflicht
+B
+A23
 
-Daten
+42. Besondere militärische
+Ausbildung
 
-Beteiligte Organe
-1
+B
+B
 
-2
+45. Einteilungsformation mit Datum
+der Einteilung
+– geltende
+– frühere
 
-3
+75
 
-Bemerkungen
-4
+B
+A23
 
-5
+B
+A23
 
-6
+44. Militärische Fach- oder Fähigkeitsausweise
 
-7
+B
+B
 
-8
+A
 
-9
+43. Daten zur Ausstellung des militä- A
+rischen Führerausweises sowie
+der Ausschluss vom Erwerb oder
+Besitz eines militärischen Führerausweises
 
-10
+B
+A23
 
-11
-
-12
-
-13
-
-38. Grund der Entlassung beim Einrücken in die Rekrutenschule
-
-B22
-
-B21
+B
 
 A
 
 A
 
-A
+B
 
 A
 
-A
+B
 
-21 Bei kantonalen Rekruten
-22 Bei eidgenössischen Rekruten
-
-39. Befreiung von der Militärdienstpflicht nach Artikel 49 MG
-
-B22
-
-B21
+B
 
 A
 
-A
+B
 
 A
-
-A
-
-A
-
-21 Bei kantonalen Rekruten
-22 Bei eidgenössischen Rekruten
-
-40. Kanton
-(wird vom PISA eingesetzt)
-
-A
-
 A
 
 A
@@ -6997,8 +7230,42 @@ Marschbefehls
 (ohne RS als Rekrut)
 – nach V VBS «Kurstableau»
 
-B
+A
 
+A
+
+40. Kanton
+(wird vom PISA eingesetzt)
+
+A
+
+B21
+
+B22
+
+4
+
+39. Befreiung von der Militärdienstpflicht nach Artikel 49 MG
+
+3
+
+B21
+
+2
+
+B22
+
+1
+
+Beteiligte Organe
+
+38. Grund der Entlassung beim Einrücken in die Rekrutenschule
+
+Daten
+
+Militärisches Kontrollwesen
+
+A
 A
 
 A
@@ -7011,11 +7278,7 @@ A
 
 A
 
-A
-
-B
-
-B
+5
 
 A
 
@@ -7025,43 +7288,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-42. Besondere militärische
-Ausbildung
-
-B
-A23
-
-B
-A23
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-43. Daten zur Ausstellung des militä- A
-rischen Führerausweises sowie
-der Ausschluss vom Erwerb oder
-Besitz eines militärischen Führerausweises
+6
 
 A
 
@@ -7081,14 +7308,10 @@ A
 
 A
 
+7
+
 A
-
-44. Militärische Fach- oder Fähigkeitsausweise
-
-B
-A23
-
-B
+A
 
 A
 
@@ -7106,9 +7329,9 @@ A
 
 A
 
-B
-A23
+8
 
+A
 A
 
 A
@@ -7118,143 +7341,147 @@ A
 A
 
 A
+
+9
+
+A
+
+10
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
 
 23 Bei Neueinteilung und Versetzung
 
 Mit Jahr des Erwerbs oder der
 Erneuerung
+
 23 Bei Neueinteilung und Versetzung
 
-45. Einteilungsformation mit Datum
-der Einteilung
-– geltende
-– frühere
+21 Bei kantonalen Rekruten
+22 Bei eidgenössischen Rekruten
 
-74
-
-B
-B
-
-B
-B
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-511.22
-
-Militärisches Kontrollwesen
-
-Daten
-
-Beteiligte Organe
+21 Bei kantonalen Rekruten
+22 Bei eidgenössischen Rekruten
 
 Bemerkungen
 
-1
+511.22
 
-2
-
-3
-
-4
-
-5
+76
 
 B
 
-A
+53. Dienstleistungen im Einzelnen
 
-A
+B
 
-A
+B
+A23
 
-A
+B
+A23
 
-47. Zuweisung in die Personalreserve
+B
+B
+
+52. Besondere Ausrüstung
+
+B
+B
+
+50. Grad oder Offiziersfunktion
 – geltende
-B
 – frühere
+
+A
+B39
+
+B
+A23
+
+A
+
+49. Personensicherheitsüberprüfung
+mit Datum der Überprüfung
+
 B
 
 A20
 A
 
 A
-A
 
-A
-A
+2
 
-46. Zugehörigkeit zum Generalstab
-mit Datum der Aufnahme
+51. Erstmalige Verleihung einer Aus- B
+zeichnung
+A23
 
-6
+B
 
-7
+B
+B
 
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-20 Zur Freigabe bei Versetzung = B
+47. Zuweisung in die Personalreserve
+– geltende
+– frühere
 
 48. Vorschlag für die Ausbildung
 zu einem höheren Grad oder für
@@ -7262,103 +7489,70 @@ eine neue Funktion
 
 B
 
+1
+
 B
 
-A
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-49. Eignungsüberprüfung und
-Personensicherheitsüberprüfung
-mit Datum der Überprüfung
-
-A
-
-A
-
-A
-
-A
+B
 
 B
 
 A
 
-A
+3
+
+Beteiligte Organe
+
+46. Zugehörigkeit zum Generalstab
+mit Datum der Aufnahme
+
+Daten
+
+Wehrpflicht
 
 A
-
-B
-B
-
-B
-B
-
-B
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-51. Erstmalige Verleihung einer Aus- B
-zeichnung
-A23
-
-B
-A23
 
 B
 
 A
 
 A
-
-A
-B34
-
 A
 
-A
+B40
 
+A
 A
 
 A
 
-52. Besondere Ausrüstung
+4
 
-B
-A23
+A
 
-B
+A
 
-B
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+5
+
+A
+
+6
 
 A
 
@@ -7366,6 +7560,11 @@ A
 B35
 
 A
+B34
+
+A
+
+7
 
 A
 
@@ -7373,16 +7572,117 @@ A
 
 A
 
-50. Grad oder Offiziersfunktion
-– geltende
-– frühere
+A
+A
+
+A
+
+A
+
+A
+A
+
+8
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+9
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+B38
+
+A
+
+A
+A
 
 B
-A23
 
 A
 
 A
+A
+
+A
+
+13
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+12
+
+Mit Angabe über Jahr, Schule/Lehrgang, Kurs, Übung, Art des Dienstes,
+Anzahl Tage, anrechenbare Tage mit
+
+Mit Angabe allfälliger Nr der Gegenstände
+23 Bei Neuteinteilung und Versetzung
+35 Bei Zulassung zum waffenlosen Dienst
+
+geleistete Auslandeinsätze
+
+23 Bei Neueinteilung und Versetzung
+34 Bei der Aushebung
+38 Bei Abgabe von Einsatzab-zeichen für
+
+Mit Datum der Beförderung oder
+Ernennung
+
+39 Bei kantonalen AdA
+
+40 Bei Rekruten
 
 Mit Angabe über Art, Herkunft und
 Datum des Vorschlags; Zeitpunkt der
@@ -7390,38 +7690,11 @@ Weiterausbildung; Schule/Lehrgang;
 Funktion und Einteilung im höheren
 Grad
 
-Mit Datum der Beförderung oder
-Ernennung
-23 Bei Neueinteilung und Versetzung
-34 Bei der Aushebung
-
-Mit Angabe allfälliger Nr der Gegenstände
-23 Bei Neuteinteilung und Versetzung
-35 Bei Zulassung zum waffenlosen Dienst
-
-75
-
-511.22
-
-Wehrpflicht
-
-Daten
-
-Beteiligte Organe
+20 Zur Freigabe bei Versetzung = B
 
 Bemerkungen
 
-1
-
-2
-
-3
-
-4
-
-5
-
-53. Dienstleistungen im Einzelnen
+511.22
 
 B
 
@@ -7430,54 +7703,76 @@ B
 B
 
 A
+
+A
+
+A
+
+B
+
+55. Qualifikationen in Noten von
+Soldaten, Gefreiten und Unteroffizieren
+
+56. Verschiebung und Dispensation
+von Ausbildungsdienst, ohne RS
+als Rekrut (inkl. Dienstvormerkung)
+
+57. Nicht bestandener Ausbildungsdienst
+
+58. Auslandurlaub an Meldepflichtige
+
+59. Konsularbezirk
+
+60. Nachforschung Aufenthalt im
+Ausland
+
+61. Spezialbefehl zum
+Mobilmachungszettel
+
+77
+
+A
+
+1
+
+B
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+2
+
+B
+
+A
+
+B
+
+A
+
+3
+
+Beteiligte Organe
 
 54. Anzahl der Diensttage, die der
 Militärdienstpflichtige bereits
 geleistet hat (anrechenbare Tage)
 und noch zu leisten hat
 
-A
+Daten
 
-A
-
-A
-
-A
-
-55. Qualifikationen in Noten von
-Soldaten, Gefreiten und Unteroffizieren
-
-B
-
-B
-
-B
-
-56. Verschiebung und Dispensation
-von Ausbildungsdienst, ohne RS
-als Rekrut (inkl. Dienstvormerkung)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-57. Nicht bestandener Ausbildungsdienst
-
-B
-
-B
-
-B
-
-A
-
-58. Auslandurlaub an Meldepflichtige
+Militärisches Kontrollwesen
 
 A
 
@@ -7486,48 +7781,98 @@ A
 A
 B17
 
-59. Konsularbezirk
+A
+B17
 
 A
 
 A
 
-60. Nachforschung Aufenthalt im
-Ausland
+A
+
+4
 
 A
 
 A
 
-76
+A
+
+A
+
+A
+
+A
+
+5
 
 6
 
+A
+
+A
+
+A
+
+A
+
 7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 8
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 10
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 11
 
-12
-
-13
+A
 
 A
 
@@ -7544,18 +7889,7 @@ A
 A
 B24
 
-A
-
-Mit Angabe über Jahr, Schule/Lehrgang, Kurs, Übung, Art des Dienstes,
-Anzahl Tage, anrechenbare Tage mit
-Grund für die nicht bestandenen Tage,
-Nachholung, Vorausleistung, freiwilliger Dienst
-Nur Total
-Wird von PISA eingesetzt
-24 Für die ausserordentlichen Dienstleis-
-
-tungen
-A
+12
 
 A
 
@@ -7573,117 +7907,69 @@ A
 
 A
 
-A
+13
 
-A
+Mit Angabe des Modells, des Datums
+der Ausstellung, der auszuübenden Tätigkeit und der verantwortlichen Stelle
 
-A
+17 Bei Auslandschweizer Rekruten
+
+17 Bei Auslandschweizer Rekruten
+
+Mit Angabe der Art des Dienstes und
+des Grundes des Nichtbestehens
 
 Mit Angabe des Grundes und des Jahres
 der Verschiebung oder Dispensation.
 Schule, Kurs, Dienst bei fremder Formation
 
-A
+Nur Total
+Wird von PISA eingesetzt
+24 Für die ausserordentlichen Dienstleistungen
 
-A
+Grund für die nicht bestandenen Tage,
+Nachholung, Vorausleistung, freiwilliger Dienst
 
-A
-
-A
-
-A
-
-A
-
-A
-
-Mit Angabe der Art des Dienstes und
-des Grundes des Nichtbestehens
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Bei Auslandschweizer Rekruten
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
+Bemerkungen
 
 511.22
 
-Militärisches Kontrollwesen
+A
 
-Daten
+69. Enthebung vom Kommando oder
+von der Funktion nach Artikel 24
+MG
+– geltende
 
-Beteiligte Organe
-1
+78
 
-2
+A
+A
 
-61. Spezialbefehl zum
-Mobilmachungszettel
+68. Ausschluss von der Militärdienstleistung nach den Artikeln
+21–24 MG
+– geltende
+– frühere
 
-B
+A
 
-62. Zugseinteilung in der
-Einteilungsformation
-63. Bezeichnung der
-Mobilmachungsdetachemente
+66. Dispensation vom Assistenz- und
+Aktivdienst sowie Zuweisung der
+Dispensierten in die Personalreserve
 
-Bemerkungen
-4
-
-5
-
-B
-
+A
 A
 
 A
 
 A
 
-B
+65. Ausserdienstliche Schiesspflicht
 
-A
-
-A
-
-B
+67. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18
+und 19 MG
+– geltende
+– frühere
 
 A
 
@@ -7691,164 +7977,99 @@ A
 
 A
 
-B
+A
+A
 
-65. Ausserdienstliche Schiesspflicht
-
+A
 A
 
 A
 
 B
 
-66. Dispensation vom Assistenz- und A
-Aktivdienst sowie Zuweisung der
-Dispensierten in die Personalreserve
+A
+
+63. Bezeichnung der
+Mobilmachungsdetachemente
+
+B
+
+2
 
 A
 
-A
-
-67. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18
-und 19 MG
-– geltende
-– frühere
-68. Ausschluss von der Militärdienstleistung nach den Artikeln
-21–24 MG
-– geltende
-– frühere
-
-77
+1
 
 3
 
+Beteiligte Organe
+
+62. Zugseinteilung in der
+Einteilungsformation
+
+Daten
+
+Wehrpflicht
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+4
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+5
+
 6
+
+A
 
 7
 
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 8
 
-11
-
-12
-
-13
-
-A
-
-A
-
-A
-
-A
-
-Mit Angabe des Modells, des Datums
-der Ausstellung, der auszuübenden Tätigkeit und der verantwortlichen Stelle
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Werk-Nr
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-
-A
-
-9
-
-10
-
-Mit Angabe des Datums der Anordnung, der Nr des Antragstellers und der
-unentbehrlichen Tätigkeit
-Mit Angabe des Datums der Verfügung,
-der angewendeten Bestimmung des MG
-und Nr des Gesuchstellers
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-30 Eingabe der Dienstbemerkung «Aus-
-
-schluss pendent»
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
+B30
 
 B30
 B
@@ -7857,103 +8078,130 @@ A
 A
 
 A
-A
 
 A
+
 A
-
-511.22
-
-Wehrpflicht
-
-Daten
-
-Beteiligte Organe
-1
-
-2
-
-3
-
-Bemerkungen
-4
-
-5
-
-6
-
-7
-
-8
 
 9
 
 10
 
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 11
+
+A
+
+A
+A
+
+B
+B
+
+B
+
+A
+
+A
+
+A
+
+A
 
 12
 
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 13
+
+schluss pendent»
+
 30 Eingabe der Dienstbemerkung «Aus-
 
-69. Enthebung vom Kommando oder
-von der Funktion nach Artikel 24
-MG
+schluss pendent»
+
+30 Eingabe der Dienstbemerkung «Aus-
+
+Mit Angabe des Datums der Verfügung,
+der angewendeten Bestimmung des MG
+und Nr des Gesuchstellers
+
+Mit Angabe des Datums der Anordnung, der Nr des Antragstellers und der
+unentbehrlichen Tätigkeit
+
+Werk-Nr
+
+Bemerkungen
+
+511.22
+
+A
+A
+
+72. Zuweisung zu den nicht eingeteilten Doppelbürgern
 – geltende
 – frühere
 
 A
+
+A
+
+75. Freistellung vom Militärdienst
+nach Artikel 61 MG
+
+76. Einreichung eines Gesuches um
+
+79
+
 A
 
 A
+
+74. Militärgerichtliche Handlungen
+und rechtskräftige militärgerichtliche Gefängnis- und Zuchthausstrafen
+
 A
 
 A
-A
 
-A
-A
+B25
 
-A
-A
-
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-70. Degradation gestützt auf das
-Militärstrafgesetz
-– geltende
-– frühere
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
+73. Aufhebung einer Dienstbefreiung B25
+nach Artikel 18 MG, einer Zuweisung zu den nichteingeteilten Doppelbürgern oder Wiederzulassung
+zur Militärdienstleistung
 
 A
 A
@@ -7969,58 +8217,37 @@ A
 A
 
 A
-A
+
+2
 
 A
 A
 
 A
-A
+
+1
+
+3
+
+Beteiligte Organe
 
 A
 A
 
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-72. Zuweisung zu den nicht eingeteilten Doppelbürgern
+70. Degradation gestützt auf das
+Militärstrafgesetz
 – geltende
 – frühere
 
-schluss pendent»
+– frühere
 
-31 Eingabe der Dienstbemerkung «Zuwei-
+Daten
 
-sung pendent»
-A
-A
-
-A
-A
-
-73. Aufhebung einer Dienstbefreiung B25
-nach Artikel 18 MG, einer Zuweisung zu den nichteingeteilten Doppelbürgern oder Wiederzulassung
-zur Militärdienstleistung
-
-B25
-
-74. Militärgerichtliche Handlungen
-und rechtskräftige militärgerichtliche Gefängnis- und Zuchthausstrafen
+Militärisches Kontrollwesen
 
 A
 
-78
-
-B30
+A
 
 A
 
@@ -8034,10 +8261,104 @@ A
 A
 
 A
+
+4
+
+A
+
 A
 
 A
 A
+
+A
+A
+
+A
+A
+
+A
+
+5
+
+6
+
+B
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+8
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+
+9
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+11
+
+A
+
+B
+
+A
+
+B
 
 B31
 B
@@ -8046,16 +8367,11 @@ A
 A
 
 A
+A
 
 A
 
-B
-
-A
-
-25 Zuständig für die Eingaben nach
-
-Ziffern 45 und 50 dieses Anhanges
+12
 
 A
 
@@ -8063,82 +8379,75 @@ A
 
 A
 
-B
+A
 
+A
+A
+
+A
+A
+
+A
 A
 
 A
 
-A
+13
+
+Mit Datum des Eingangs bei der Ent-
+
+Mit Angabe des Datums der Verfügung
+und Nr des Gesuchstellers
 
 Beweisaufnahmen, Voruntersuchungen;
 Datum des Urteils; verletztes Gesetz;
 Strafmass; Vollzugskanton
 
-511.22
+Ziffern 45 und 50 dieses Anhanges
 
-Militärisches Kontrollwesen
+25 Zuständig für die Eingaben nach
 
-Daten
+sung pendent»
 
-Beteiligte Organe
-1
-
-2
-
-75. Freistellung vom Militärdienst
-nach Artikel 61 MG
-
-A
-
-76. Einreichung eines Gesuches um
-Zulassung zum waffenlosen
-Militärdienst
+31 Eingabe der Dienstbemerkung «Zuwei-
 
 Bemerkungen
-4
 
-5
+511.22
 
-8
+80
 
-9
+A
+A
 
+B28
+
+B28
+
+83. Disziplinarstrafen der Militärbehörden oder zivilen Behörden
+mit militärischen Aufgaben
+
+A
 A
 
 A
 
 A
 
-A
+82. Zivile Verurteilungen zu Gefängnis und Zuchthaus sowie zu freiheitsentziehenden Massnahmen
+
+84. Ausschreibung im RIPOL bei
+unbekanntem Aufenthalt
+– ohne Auslandurlaub
+– mit Auslandurlaub
+
+B27
+
+B27
 
 A
 
-A
-
-A
-
-A
-
-B
-
-77. Zulassung zum waffenlosen
-Militärdienst
-
-A
-
-A
-
-A
-
-A
-
-78. Einreichung eines Gesuches um
-Zulassung zum Zivildienst
-
-A
-
-A
+81. Entlassung aus der Militärdienstpflicht
 
 A
 
@@ -8147,140 +8456,40 @@ Artikel 10 ZDG
 
 A
 
+B26
+
 A
+
+78. Einreichung eines Gesuches um
+Zulassung zum Zivildienst
+
+A
+
+2
 
 80. Vorbereitung der Entlassung
 B26
 aus der Militärdienstpflicht, einschliesslich der weiteren Verwendung nach Erfüllung der Militärdienstpflicht
 
-B26
-
-81. Entlassung aus der Militärdienstpflicht
-
-B27
-
-B27
-
-82. Zivile Verurteilungen zu Gefängnis und Zuchthaus sowie zu freiheitsentziehenden Massnahmen
-
 A
 
-A
-
-83. Disziplinarstrafen der Militärbehörden oder zivilen Behörden
-mit militärischen Aufgaben
-
-B28
-
-B28
-
-79
+1
 
 3
 
-6
+Beteiligte Organe
 
-7
+77. Zulassung zum waffenlosen
+Militärdienst
 
-11
+Zulassung zum waffenlosen
+Militärdienst
 
-12
+Daten
 
-13
-
-A
-
-A
-
-B
+Wehrpflicht
 
 A
-
-Mit Angabe des Datums der Verfügung
-und Nr des Gesuchstellers
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Mit Datum des Eingangs bei der Entscheidstelle
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Mit Datum der Verfügung
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-Mit Datum des Eingangs beim BWA
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-Mit Datum der Verfügung des BWA
-
-A
-
-A
-
-A
-
-A
-
-A
-
-26 AdA, die nach Erfüllung der Militär-
-
-A
-
-10
-
-dienstpflicht weiter verwendet werden
-
-A
-
-A
-
 A
 
 B28
@@ -8295,8 +8504,57 @@ A
 
 A
 
-Die Entlassung wird vom PISA eingesetzt
-27 Für Änderungen
+4
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+6
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+7
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+A
+
+B28
 
 B
 
@@ -8305,67 +8563,122 @@ A
 A
 
 A
+
+A
+
+9
+
+10
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+12
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
+fällt
+
+28 Verwaltungseinheit, die die Strafe aus-
 
 Datum des Urteils; verletztes Gesetz;
 Strafmass; Vollzugskanton
 
-B28
+27 Für Änderungen
 
-A
+Die Entlassung wird vom PISA eingesetzt
 
-A
+dienstpflicht weiter verwendet werden
 
-A
+26 AdA, die nach Erfüllung der Militär-
 
-28 Verwaltungseinheit, die die Strafe aus-
+Mit Datum der Verfügung des BWA
 
-fällt
+Mit Datum des Eingangs beim BWA
+
+Mit Datum der Verfügung
+
+scheidstelle
+
+Bemerkungen
 
 511.22
 
-Wehrpflicht
-
-Daten
-
-Beteiligte Organe
-5
-
-7
-
-8
-
-9
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
+B
+B16
 
 A
 
-A
+B
 
-A
+B
 
-A
+B
 
-A
+B16
 
-86. Änderung von zivilen Personalien A
+88. Tod
 
-A
+89. Zivile Spezialausbildung
 
-A
+90. Telefon- und Telefaxnummern
+
+91. Adresse der Erreichbarkeit mit
+elektronischer Post
+
+92. Geschäftskontrolle (mit Datum)
+
+81
 
 A
 
@@ -8374,30 +8687,6 @@ A
 87. Entlassung aus dem Schweizer
 Bürgerrecht
 
-A
-
-A
-
-A
-
-88. Tod
-
-A
-
-A
-
-A
-
-89. Zivile Spezialausbildung
-
-B
-
-B
-
-A
-
-90. Telefon- und Telefaxnummern
-
 B
 
 B
@@ -8406,174 +8695,184 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-91. Adresse der Erreichbarkeit mit
-elektronischer Post
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-92. Geschäftskontrolle (mit Datum)
-
-B16
-
-B16
-
-A
-
-B16
-
-85. Antritt des Strafvollzuges und
-Entlassung aus dem Strafvollzug
-
-80
+86. Änderung von zivilen Personalien A
 
 2
 
 A
+
+1
+
+A
+
+A
+
 A
 
 3
 
-Bemerkungen
+Beteiligte Organe
+
+A
+
+85. Antritt des Strafvollzuges und
+Entlassung aus dem Strafvollzug
+
+Daten
+
+Militärisches Kontrollwesen
+
+B16
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 4
 
-84. Ausschreibung im RIPOL bei
-unbekanntem Aufenthalt
-– ohne Auslandurlaub
-– mit Auslandurlaub
+A
 
-1
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
 
 6
 
-11
-
-12
-
-13
-
-A
 A
 
 A
+
 A
 
 A
+
+7
+
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+B16
+
+A
+
+A
+
+A
+
 A
 
 A
 
 B
 
-A
+9
 
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B16
-
-B16
-
-A
-
-A
-
-B16
 
 10
 
+B16
+
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+B16
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
 
 16 Für ihren Zuständigkeitsbereich
 
-Militärisches Kontrollwesen
+Bemerkungen
 
 511.22
+
+511.22
+
+Wehrpflicht
 
 Anhang 3
 (Art. 10)
@@ -8625,20 +8924,17 @@ Heimatkanton(e)
 17. Entlassung aus der Wehr- oder Militärdienstpflicht
 18. Tod eines Meldepflichtigen
 
-81
+82
+
+Militärisches Kontrollwesen
 
 511.22
-
-Wehrpflicht
 
 Anhang 4
 (Art. 11)
 
 Daten der Meldung der Einwohnerkontrollführer
 über Stellungspflichtige
-
-82
-
 1.
 
 Familienname
@@ -8667,9 +8963,11 @@ Heimatkanton(e)
 
 Wohnadresse
 
-Militärisches Kontrollwesen
+83
 
 511.22
+
+Wehrpflicht
 
 Anhang 5
 (Art. 13)
@@ -8725,17 +9023,19 @@ Muttersprache
 20. Ausschluss von der Militärdienstleistung gestützt auf das Militärgesetz mit
 Angabe des Artikels
 21. Degradation
-22. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz21 mit Angabe
+22. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz24 mit Angabe
 des Artikels
 23. Zuweisung zu den nicht eingeteilten Doppelbürgern
 24. Freistellung vom Militärdienst nach Artikel 61 MG
 25. Zulassung zum Zivildienst nach Artikel 10 ZDG
 
-21
+24
+
+84
 
 SR 321.0
 
-83
+Militärisches Kontrollwesen
 
 511.22
 
@@ -8744,60 +9044,7 @@ SR 321.0
 28. Disziplinarstrafen gestützt auf die Kontrollverordnung
 29. Tod eines Meldepflichtigen
 
-84
-
-Wehrpflicht
-
-511.22
-
-Militärisches Kontrollwesen
-
-Anhang 6
-(Art. 21)
-
-1. Abschnitt:
-Daten, die im Dienstbüchlein eingetragen oder über Zettel und Merkblätter eingefügt werden, sowie
-Zuständigkeit zum Eintragen oder Einfügen, zum Ändern oder Entfernen
-Spalte Nr. 1
-
-Spalte Nr. 2
-
-Daten
-
-Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
-(vgl. Art. 21–25 VmK)
-
-1.
-1.1.
-
-Personalien
-AHV-Nummer
-
-1.2.
-
-Geburtsdatum
-
-1.3.
-1.4.
-1.5.
-1.6.
-1.7.
-1.8.
-
-Familienname
-Vornamen
-Erlernter und ausgeübter Beruf
-Heimatgemeinde(n)
-Heimatkanton(e)
-Wohngemeinde; bei Meldepflichtigen im Ausland: Konsularbezirk
-
-1.9.
-1.10.
-1.11.
-
-Änderung der AHV-Nr.
-Änderung der Namen
-Änderung der Heimatgemeinde
+85
 
 Für Ziffern 1.1.–1.8.
 1. Bei Meldepflichtigen im Inland und bei solchen, die unter Artikel 44 Absatz 4
@@ -8806,35 +9053,66 @@ der kantonalen Militärbehörden der Sektionskontrollführer
 2. bei Meldepflichtigen im Ausland: von der UG Pers A. Besitzen Meldepflichtige im Ausland keinen Versichertenausweis der Alters-, Hinterlassenen- und
 Invalidenversicherung, wird die AHV-Nr. von der UG Pers A eingetragen
 
+Personalien
+AHV-Nummer
+
+Geburtsdatum
+
+Familienname
+Vornamen
+Erlernter und ausgeübter Beruf
+Heimatgemeinde(n)
+Heimatkanton(e)
+Wohngemeinde; bei Meldepflichtigen im Ausland: Konsularbezirk
+
+Änderung der AHV-Nr.
+Änderung der Namen
+Änderung der Heimatgemeinde
+
+1.
+1.1.
+
+1.2.
+
+1.3.
+1.4.
+1.5.
+1.6.
+1.7.
+1.8.
+
+1.9.
+1.10.
+1.11.
+
+86
+
+Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
+(vgl. Art. 21–25 VmK)
+
+2. bei Meldepflichtigen im Ausland: das Kreiskommando, das für die Heimatgemeinde der Meldepflichtigen zuständig ist
+
 Für Ziffern 1.9.–1.11.
 1. Bei Meldepflichtigen im Inland und bei solchen, die unter Artikel 44 Absatz 4
 Buchstaben b–d VmK fallen: das Kreiskommando, das für die Militärsektion
 der Meldepflichtigen zuständig ist
-2. bei Meldepflichtigen im Ausland: das Kreiskommando, das für die Heimatgemeinde der Meldepflichtigen zuständig ist
-
-85
-
-511.22
-
-Wehrpflicht
-
-Spalte Nr. 1
 
 Spalte Nr. 2
 
 Daten
 
-Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
-(vgl. Art. 21–25 VmK)
+Anhang 6
+(Art. 21)
 
-1.12.
+511.22
 
-Änderung des ausgeübten Berufs (nur bei Meldepflichtigen im
-Inland und bei Meldepflichtigen, die unter Artikel 44 Absatz 4
-Buchstaben b–d VmK fallen)
+Spalte Nr. 1
 
-2.
-2.1.
+1. Abschnitt:
+Daten, die im Dienstbüchlein eingetragen oder über Zettel und Merkblätter eingefügt werden, sowie
+Zuständigkeit zum Eintragen oder Einfügen, zum Ändern oder Entfernen
+
+Wehrpflicht
 
 Aushebung
 Aushebungsjahr, Aushebungszone, Aushebungskreis, militärische
@@ -8847,21 +9125,29 @@ Die Einteilung als Waffenloser auf den Seiten 7 und 19 bzw. 5, 28
 und 33
 Befreiung von der Militärdienstpflicht nach Artikel 49 MG
 
-2.2.
-2.3.
-2.4.
-2.5.
+2.
+2.1.
 
-3.
-3.1.
-3.2.
-3.3.
-3.4.
+87
+
 3.5.
 
-86
+3.3.
+3.4.
 
-Militärische Einteilung und Kanton nach Organisation der Truppe nkörper und Formationen sowie Wegfall der Einteilung
+3.2.
+
+3.1.
+
+3.
+
+2.5.
+
+2.4.
+
+2.3.
+
+Militärische Einteilung und Kanton nach Organisation der Truppenkörper und Formationen sowie Wegfall der Einteilung
 Einteilung von Rekruten, Soldaten, Gefreiten und Unteroffizieren
 eidgenössischer Formationen
 Einteilung von Rekruten, Soldaten, Gefreiten und Unteroffizieren, die
@@ -8873,62 +9159,47 @@ Einteilung von Angehörigen der Armee, die nicht unter die Ziffern 3.1.–3.4. f
 
 Der Sektionskontrollführer oder der Kreiskommandant
 
-Der Aushebungsoffizier bzw. der Chef der Aushebung
-Das Kreiskommando, das für die Militärsektion des Stellungspflichtigen zuständig
-ist
-Die verwaltende Stelle, die nach der Versetzung zuständig ist; bei kantonalen Angehörigen der Armee: die kantonale Militärbehörde
-Der Vorsitzende der Bewilligungsinstanz; bei Beschwerdeentscheiden: das Sekretariat der Beschwerdekommission
-Die verwaltende Stelle bei eidgenössischen und die kantonale Militärbehörde bei
-kantonalen Rekruten
-Für Ziffern 3.1.–3.4.
-Die verwaltende Stelle
+Änderung des ausgeübten Berufs (nur bei Meldepflichtigen im
+Inland und bei Meldepflichtigen, die unter Artikel 44 Absatz 4
+Buchstaben b–d VmK fallen)
 
-Der Kanton
+1.12.
 
-511.22
-
-Militärisches Kontrollwesen
-
-Spalte Nr. 1
-
-Spalte Nr. 2
-
-Daten
+2.2.
 
 Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
 (vgl. Art. 21–25 VmK)
 
-3.6.
-3.7.
-3.7.1.
-3.7.2.
-3.7.3.
+Daten
 
-Einteilung von Angehörigen der Armee mit Auslandurlaub im
-Ausland
-Wegfall der Pflicht zur persönlichen Dienstleistung und somit der
-Einteilung wegen:
-Dienstbefreiung nach den Artikeln 4, 18 und 19 MG
-Ausschlusses aus der Armee gestützt auf das Militärstrafgesetz
+511.22
 
-3.7.4.
+Der Kanton
 
-Ausschlusses von der Militärdienstleistung gestützt auf die
-Artikel 21–24 MG
-Degradation gestützt auf das Militärstrafgesetz
+Die verwaltende Stelle
 
-3.7.5.
-3.7.6.
-3.7.7.
-3.7.8.
+Für Ziffern 3.1.–3.4.
+
+Der Vorsitzende der Bewilligungsinstanz; bei Beschwerdeentscheiden: das Sekretariat der Beschwerdekommission
+Die verwaltende Stelle bei eidgenössischen und die kantonale Militärbehörde bei
+kantonalen Rekruten
+
+Das Kreiskommando, das für die Militärsektion des Stellungspflichtigen
+zuständig ist
+Die verwaltende Stelle, die nach der Versetzung zuständig ist; bei kantonalen Angehörigen der Armee: die kantonale Militärbehörde
+
+Der Aushebungsoffizier bzw. der Chef der Aushebung
+
+Spalte Nr. 2
+
+Spalte Nr. 1
+
+Militärisches Kontrollwesen
 
 Freistellung vom Militärdienst nach Artikel 61 MG
 Erfüllung der Wehrpflicht als Doppelbürger im anderen Heimatstaat
 Zulassung zum Zivildienst nach Artikel 10 ZDG
 anderer Gründe
-
-3.8.
-3.8.1.
 
 Wiedereintritt der Pflicht zur Militärdienstleistung durch:
 Verfügung des VBS oder der UG Pers A, die einen ausdrücklichen
@@ -8937,17 +9208,38 @@ Aufhebung des Urteils mit Ausschluss aus der Armee oder von der
 Militärdienstleistung
 Entlassung aus der Militärdienstpflicht:
 
-3.8.2.
+3.7.5.
+3.7.6.
+3.7.7.
+3.7.8.
+
+3.8.
+3.8.1.
+
+88
+
 3.9.
 
-87
+3.8.2.
 
-Die Stellen nach den Ziffern 3.1. und 3.5. nach Rückkehr in die Schweiz
+3.7.4.
+
+Ausschlusses von der Militärdienstleistung gestützt auf die
+Artikel 21–24 MG
+Degradation gestützt auf das Militärstrafgesetz
+
+3.7.3.
+
+3.7.1.
+3.7.2.
+
+511.22
+
+Das Militärgericht, das das Urteil aufhebt; wird das Urteil von einem zivilen
+Gericht aufgehoben: der Oberauditor der Armee
 
 Die UG Pers A
-Das Militärgericht, das den Ausschluss ausspricht; wird er von einem zivilen
-Gericht ausgesprochen: der Oberauditor der Armee
-Die UG Pers A
+
 Das Militärgericht, das die Degradation ausspricht; wird sie von einem zivilen
 Gericht ausgesprochen: der Oberauditor der Armee
 Die UG Pers A
@@ -8960,56 +9252,35 @@ die verwaltende Stelle
 3. bei Stellungspflichtigen, die noch nicht ausgehoben sind:
 Das Kreiskommando, das aufgrund des Wohnortes des Stellungspflichtigen
 zuständig ist.
+
 Die UG Pers A
-Das Militärgericht, das das Urteil aufhebt; wird das Urteil von einem zivilen
-Gericht aufgehoben: der Oberauditor der Armee
+Das Militärgericht, das den Ausschluss ausspricht; wird er von einem zivilen
+Gericht ausgesprochen: der Oberauditor der Armee
+Die UG Pers A
 
-511.22
+Die Stellen nach den Ziffern 3.1. und 3.5. nach Rückkehr in die Schweiz
 
-Wehrpflicht
+3.6.
 
-Spalte Nr. 1
-
-Spalte Nr. 2
-
-Daten
+3.7.
 
 Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
 (vgl. Art. 21–25 VmK)
 
-3.9.1.
+Daten
 
-3.10
+Einteilung von Angehörigen der Armee mit Auslandurlaub im
+Ausland
+Wegfall der Pflicht zur persönlichen Dienstleistung und somit der
+Einteilung wegen:
+Dienstbefreiung nach den Artikeln 4, 18 und 19 MG
+Ausschlusses aus der Armee gestützt auf das Militärstrafgesetz
 
-Militärdienstpflichtige, die nicht unter die Ziffern 3.9.2–3.9.4. fallen
-und bei einem Sektionskontrollführer militärisch angemeldet sind
-Kantonale Offiziere und kantonale Fachoffiziere
-Eidgenössische Offiziere, ohne höhere Stabsoffiziere, und eidgenössische Fachoffiziere
-Höhere Stabsoffiziere
-Auslandschweizer, die bei einer schweizerischen Vertretung militärisch angemeldet sind und nicht unter die Ziffern 3.9.1.–3.9.4. fallen
-Entlassung aus dem Rotkreuzdienst
+Spalte Nr. 2
 
-4.
-4.1.
-4.1.1.
-4.1.2.
-4.1.3.
-4.1.4.
-4.2.
+Spalte Nr. 1
 
-Änderung im Grad
-Beförderungen:
-Gefreite, Unteroffiziere
-Kantonale Offiziere
-Eidgenössische Offiziere, ohne höhere Stabsoffiziere
-Höhere Stabsoffiziere
-Degradation gestützt auf das Militärstrafgesetz
-
-5.
-5.1.
-5.2.
-5.3.
-5.4.
+Wehrpflicht
 
 Militärische Funktion
 Übertragung einer besonderen Funktion
@@ -9019,21 +9290,42 @@ Enthebung vom Kommando oder von der Funktion nach Artikel 24
 MG:
 Unteroffiziere
 
-3.9.2.
-3.9.3.
-3.9.4.
-3.9.5.
+5.
+5.1.
+5.2.
+5.3.
+5.4.
+
+89
 
 5.4.1.
 
-88
+Änderung im Grad
+Beförderungen:
+Gefreite, Unteroffiziere
+Kantonale Offiziere
+Eidgenössische Offiziere, ohne höhere Stabsoffiziere
+Höhere Stabsoffiziere
+Degradation gestützt auf das Militärstrafgesetz
 
-Das Kreiskommando, das aufgrund der Militärsektion des zu Entlassenden zuständig ist
-Die kantonale Militärbehörde
-Die verwaltende Stelle
+4.
+4.1.
+4.1.1.
+4.1.2.
+4.1.3.
+4.1.4.
+4.2.
+
+3.10
+
+3.9.4.
+3.9.5.
+
+Der Kommandant der Formation, in der der Enthobene eingeteilt ist
+
 Die UG Pers A
-Die Entlassung aus der Militärdienstpflicht wird nicht eingetragen
-Die Dienststelle Rotkreuz-Chefarzt
+
+Die verwaltende Stelle
 
 Der Kommandant oder Direktor, der für die Beförderung zuständig ist
 Die kantonale Militärbehörde
@@ -9041,52 +9333,53 @@ Die UG Pers A
 Das VBS
 Der Präsident des Gerichtes, das die Degradation ausspricht
 
-Die verwaltende Stelle
+Die Dienststelle Rotkreuz-Chefarzt
+
 Die UG Pers A
+Die Entlassung aus der Militärdienstpflicht wird nicht eingetragen
 
-Der Kommandant der Formation, in der der Enthobene eingeteilt ist
+Das Kreiskommando, das aufgrund der Militärsektion des zu Entlassenden zuständig ist
+Die kantonale Militärbehörde
+Die verwaltende Stelle
 
-511.22
+3.9.1.
 
-Militärisches Kontrollwesen
+3.9.2.
+3.9.3.
 
-Spalte Nr. 1
+Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
+(vgl. Art. 21–25 VmK)
+
+Militärdienstpflichtige, die nicht unter die Ziffern 3.9.2–3.9.4. fallen
+und bei einem Sektionskontrollführer militärisch angemeldet sind
+Kantonale Offiziere und kantonale Fachoffiziere
+Eidgenössische Offiziere, ohne höhere Stabsoffiziere, und eidgenössische Fachoffiziere
+Höhere Stabsoffiziere
+Auslandschweizer, die bei einer schweizerischen Vertretung militärisch angemeldet sind und nicht unter die Ziffern 3.9.1.–3.9.4. fallen
+Entlassung aus dem Rotkreuzdienst
 
 Spalte Nr. 2
 
 Daten
 
-Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
-(vgl. Art. 21–25 VmK)
+511.22
 
-5.4.2.
-5.4.3.
+Spalte Nr. 1
 
-Kantonale Offiziere
-Eidgenössische Offiziere
+Militärisches Kontrollwesen
 
 Die kantonale Militärbehörde
 Die verwaltende Stelle
 
-6.
+Kantonale Offiziere
+Eidgenössische Offiziere
 
 Besondere militärische Ausbildung
-
-Der zuständige Kommandant oder ein Offizier, der damit beauftragt wird, oder die
-verwaltende Stelle
-
-7.
-7.1.
 
 Auszeichnungen
 Erstmalige Verleihung einer Auszeichnung
 
-7.2.
-
 Entzug der Berechtigung zum Tragen einer Auszeichnung
-
-8.
-8.1.
 
 Besoldete Dienstleistungen oder Bezahlung des Wehrpflichtersatzes
 Besoldete Dienstleistungen mit Angabe von Art des Dienstes, des
@@ -9097,65 +9390,62 @@ Dienstverschiebung auf ein späteres Jahr und Versäumnis ausserdienstlicher Pfl
 Unbesoldete Leistungen:
 Dienst im Festungswachtkorps oder im Überwachungsgeschwader
 
-8.2.
-8.3.
+5.4.2.
+5.4.3.
+
+6.
+
+7.
+7.1.
+
+7.2.
+
+8.
+8.1.
+
+90
+
 8.4.
 
-89
+8.3.
 
-Der Aushebungsoffizier, der zur Abgabe zuständige Kommandant oder Korpskontrollführer oder die zur Abgabe zuständige Verwaltungseinheit
-Der Kommandant oder die Verwaltungseinheit, der oder die den Entzug rechtmässig verfügt
-
-1. Der Kommandant, der Vorgesetzte oder die vorgesetzte Verwaltungseinheit
-der Schule, des Kurses, der Formation, der Übung, des Rapportes oder des
-Spezialdienstes oder der mit der Eintragung beauftragte Offizier oder Beamte
-2. Der Kanton bei Verschiebung der RS wegen fehlenden Ausbildungsplätzen in
-den Sommer-RS des 20. Altersjahres der Rekruten
-Der Korpskontrollführer
-
-Das BAUT bzw. der Chef UG Op LW
-
-511.22
-
-Wehrpflicht
-
-Spalte Nr. 1
-
-Spalte Nr. 2
-
-Daten
+8.2.
 
 Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
 (vgl. Art. 21–25 VmK)
 
-8.5.
+Daten
 
-Zahlung von und Verfügungen über Wehrpflichtersatz
+511.22
 
-Nach der Verordnung vom 30.August 1995 22 über den Wehrpflichtersatz
+Das BAUT bzw. der Chef UG Op LW
 
-9.
+Der Korpskontrollführer
+
+2. Der Kanton bei Verschiebung der RS wegen fehlenden Ausbildungsplätzen in
+den Sommer-RS des 20. Altersjahres der Rekruten
+
+1. Der Kommandant, der Vorgesetzte oder die vorgesetzte Verwaltungseinheit
+der Schule, des Kurses, der Formation, der Übung, des Rapportes oder des
+Spezialdienstes oder der mit der Eintragung beauftragte Offizier oder Beamte
+
+Der Aushebungsoffizier, der zur Abgabe zuständige Kommandant oder Korpskontrollführer oder die zur Abgabe zuständige Verwaltungseinheit
+Der Kommandant oder die Verwaltungseinheit, der oder die den Entzug rechtmässig verfügt
+
+Der zuständige Kommandant oder ein Offizier, der damit beauftragt wird, oder die
+verwaltende Stelle
+
+Spalte Nr. 2
+
+Spalte Nr. 1
+
+Wehrpflicht
 
 Ausrüstung
-
-Das Zeughaus mit kantonalen Aufgaben, das aufgrund der Militärsektion des
-Angehörigen der Armee zuständig ist
-
-10.
-10.1.
-10.2.
 
 Waffenkontrolle und Inspektion ausserhalb des Dienstes
 Waffenkontrolle
 Inspektion ausserhalb des Dienstes bei Unbewaffneten oder Waffenlosen
-
-Der Waffenkontrolleur, sein Stellvertreter oder das Zeughaus mit kantonalen Aufgaben
-Der Kreiskommandant
-
-11.
-11.1.
-
-11.6.
 
 Ärztliche Daten
 Befund bei der Aushebung und Verfügung der Sanitarischen Untersuchungskommission
@@ -9166,24 +9456,54 @@ Andere medizinische Daten
 bei Dienstaustritt
 Militärversicherung: Spitalpflegetage als Militärversicherter
 
+Auslandurlaub
+Erteilung
+Aufhebung
+
+9.
+
+10.
+10.1.
+10.2.
+
+11.
+11.1.
+
 12.
 12.1.
 12.2.
 
-Auslandurlaub
-Erteilung
-Aufhebung
+91
+
+25
+
+11.6.
+
+SR 661.1
+
+Nach der Verordnung vom 30.August 199525 über den Wehrpflichtersatz
+
+Zahlung von und Verfügungen über Wehrpflichtersatz
+
+8.5.
 
 11.2.
 11.3.
 11.4.
 11.5.
 
-22
+Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
+(vgl. Art. 21–25 VmK)
 
-90
+Daten
 
-SR 661.1
+511.22
+
+Das Kreiskommando, das für die Militärsektion des Meldepflichtigen zuständig ist
+Das Kreiskommando, das für die Wohngemeinde oder den Aufenthaltsort des
+Meldepflichtigen zuständig ist
+
+Das Bundesamt für Militärversicherung
 
 1. Bei der Aushebung im Inland: die Sanitarische Untersuchungskommission;
 2. bei Aushebung im Ausland in Abwesenheit: die UG Sanität im Generalstab
@@ -9191,59 +9511,24 @@ Der Experte
 Die Sanitarische Untersuchungskommission
 Der verantwortliche Arzt
 Der verantwortliche Arzt
-Das Bundesamt für Militärversicherung
 
-Das Kreiskommando, das für die Militärsektion des Meldepflichtigen zuständig ist
-Das Kreiskommando, das für die Wohngemeinde oder den Aufenthaltsort des
-Meldepflichtigen zuständig ist
+Der Waffenkontrolleur, sein Stellvertreter oder das Zeughaus mit kantonalen Aufgaben
+Der Kreiskommandant
 
-511.22
-
-Militärisches Kontrollwesen
-
-Spalte Nr. 1
+Das Zeughaus mit kantonalen Aufgaben, das aufgrund der Militärsektion des
+Angehörigen der Armee zuständig ist
 
 Spalte Nr. 2
 
-Daten
+Spalte Nr. 1
 
-Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
-(vgl. Art. 21–25 VmK)
+Militärisches Kontrollwesen
 
-13.
-13.1.
-13.2.
-
-Wohnort/Änderung
-Die An- und Abmeldung, die Wohngemeinde, die Wohnadresse und
-deren Änderung in der Schweiz
-Befreiung von der militärischen Meldepflicht im Ausland
-
-Der Sektionskontrollführer
-Das Kreiskommando, bei dem das Dienstbüchlein hinterlegt ist
-
-14.
-
-Wohnadresse (nur bei Meldepflichigen im Inland) und bei Meld epflichtigen, die unter Artikel 44 Absatz 4 Buchstaben b–d VmK
+Wohnadresse (nur bei Meldepflichigen im Inland) und bei Meldepflichtigen, die unter Artikel 44 Absatz 4 Buchstaben b–d VmK
 fallen, die Postadresse
 
-Das Kreiskommando oder je nach Anordnung der kantonalen Militärbehörden der
-Sektionskontrollführer
-
-15.
-
-Einträge, die gestützt auf anderes Militärrecht, auf Wehrpflichte rsatzrecht, Militärversicherungsrecht, Militärstrafrecht, Zivilschut zrecht oder Zivildienstrecht oder auf den Vordruck im Dienstbüchlein
+Einträge, die gestützt auf anderes Militärrecht, auf Wehrpflichtersatzrecht, Militärversicherungsrecht, Militärstrafrecht, Zivilschutzrecht oder Zivildienstrecht oder auf den Vordruck im Dienstbüchlein
 vorzunehmen sind
-
-Nach den entsprechenden Bestimmungen oder nach Vordruck im Dienstbüchlein
-
-16.
-16.1.
-16.2.
-
-16.4.
-16.5.
-16.6.
 
 Weisungen, Zettel und Merkblätter
 Weisungen an den Inhaber
@@ -9254,18 +9539,36 @@ Zettel über die Dispensation vom Assistenz- und Aktivdienst
 Zettel des Verwaltungs- und Rechnungswesens
 Zettel über Bewaffnung und Ausrüstung
 
-16.7.
-16.8.
-
 Requisition
 Andere Zettel und Merkblätter
 
+14.
+
+15.
+
+16.
+16.1.
+16.2.
+
+16.7.
+16.8.
+
+92
+
+16.4.
+16.5.
+16.6.
+
 16.3.
 
-91
+13.2.
 
-Das VBS
-Nach der Kontrollverordnung und den Erlassen des VBS
+Wohnort/Änderung
+Die An- und Abmeldung, die Wohngemeinde, die Wohnadresse und
+deren Änderung in der Schweiz
+Befreiung von der militärischen Meldepflicht im Ausland
+
+511.22
 
 Nach den Bestimmungen über die Dispensation vom Assistenz- und Aktivdienst
 Nach Verwaltungsreglement der Schweizerischen Armee und den Erlassen des VBS
@@ -9274,9 +9577,35 @@ Angehörigen der Armee zuständig ist
 Nach den Bestimmungen über die Requisition und den Erlassen des VBS
 Nach den Weisungen der UG Pers A über Zettel und Merkblätter im Dienstbüchlein
 
-511.22
+Das VBS
+Nach der Kontrollverordnung und den Erlassen des VBS
+
+Nach den entsprechenden Bestimmungen oder nach Vordruck im Dienstbüchlein
+
+Das Kreiskommando oder je nach Anordnung der kantonalen Militärbehörden der
+Sektionskontrollführer
+
+Das Kreiskommando, bei dem das Dienstbüchlein hinterlegt ist
+
+Der Sektionskontrollführer
+
+Zuständig zum Eintragen, Einfügen, Ändern oder Entfernen
+(vgl. Art. 21–25 VmK)
+
+Daten
+
+13.
+13.1.
+
+Spalte Nr. 2
+
+Spalte Nr. 1
 
 Wehrpflicht
+
+Militärisches Kontrollwesen
+
+511.22
 
 2. Abschnitt:
 Zuständigkeiten für die Ausstellung und Ergänzung
@@ -9304,8 +9633,6 @@ die Ausrüstung, gegebenenfalls in Zusammenarbeit mit den für die Ausrüstung z
 
 4.
 
-92
-
 mit den Daten über den Wehrpflichtersatz.
 Das Duplikatdienstbüchlein für Zivildienstpflichtige wird ausgestellt vom
 Kreiskommando, das im Zeitpunkt der Zulassung zum Zivildienst für den
@@ -9313,15 +9640,19 @@ Wohnort des Zivildienstpflichtigen zuständig war. In solche Duplikatdienstbüch
 Die Abschrift des Dienstbüchleins für Wehrpflichtige, die schutzdienstpflichtig werden, wird vom Kreiskommando erstellt, das für den Wohnort
 des Wehrpflichtigen zuständig ist. Es wird anschliessend der Zivilschutzstelle der Wohngemeinde des Wehrpflichtigen zugestellt.
 
-Militärisches Kontrollwesen
+93
 
 511.22
+
+Wehrpflicht
 
 Anhang 7
 (Art. 26)
 
 Daten des Wehrpflichtblattes
 1.
+
+94
 
 Familienname
 
@@ -9345,20 +9676,15 @@ Heimatkanton(e)
 
 Feststellung, dass der Wehrpflichtige vom Wehrpflichtersatz befreit ist
 
-93
-
 511.22
 
-Wehrpflicht
+Militärisches Kontrollwesen
 
 Anhang 8
 (Art. 55)
 
 Daten der Militärkontrolle über die meldepflichtigen
 Auslandurlauber bei der schweizerischen Vertretung
-
-94
-
 1.
 
 Alle Daten nach dem Auslandurlaubsformular (in Form einer Kopie)
@@ -9371,9 +9697,11 @@ Adresse im Ausland
 
 Anmeldung und Abmeldung bei der Vertretung
 
-Militärisches Kontrollwesen
+95
 
 511.22
+
+Wehrpflicht
 
 Anhang 9
 (Art. 69)
@@ -9381,6 +9709,8 @@ Anhang 9
 Daten der Meldung der Familienregisterführer
 über Stellungspflichtige
 1.
+
+96
 
 Familienname
 
@@ -9400,11 +9730,9 @@ Heimatgemeinde(n)
 
 Heimatkanton(e)
 
-95
+Militärisches Kontrollwesen
 
 511.22
-
-Wehrpflicht
 
 Anhang 10
 (Art. 72)
@@ -9448,16 +9776,19 @@ Kanton, dem der Ausgehobene zur Einberufung in die Rekrutenschule zugewiesen ist
 
 10. Befreiung von der Aushebung nach Artikel 8 MG
 
-96
-
-Militärisches Kontrollwesen
+97
 
 511.22
+
+Wehrpflicht
 
 Anhang 11
 (Art. 75)
 
 Rekrutendaten
+
+98
+
 1.
 
 Zeitpunkt der Rekrutenschule
@@ -9487,11 +9818,9 @@ Grund der Entlassung beim Einrücken in die Rekrutenschule
 
 Befreiung von der Militärdienstpflicht nach Artikel 49 MG
 
-97
+Militärisches Kontrollwesen
 
 511.22
-
-Wehrpflicht
 
 Anhang 12
 (Art. 77)
@@ -9558,15 +9887,15 @@ Grundes
 Anordnung, des Eintritts der Wirksamkeit und des Antragstellers
 24. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18 und 19 MG
 
-98
-
-Militärisches Kontrollwesen
+99
 
 511.22
 
+Wehrpflicht
+
 25. Enthebung vom Kommando nach Artikel 24 MG
 26. Ausschluss von der Militärdienstleistung nach den Artikeln 21–24 MG
-27. Degradation gestützt auf das Militärstrafgesetz23
+27. Degradation gestützt auf das Militärstrafgesetz26
 28. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz
 29. Zuweisung zu den nicht eingeteilten Doppelbürgern
 30. Militärische Voruntersuchungen sowie rechtskräftige militärgerichtliche
@@ -9580,15 +9909,15 @@ Behörden mit militärischen Aufgaben
 35. Entscheide Sanitarischer Untersuchungskommissionen
 36. Datum der Eignungs- oder Personensicherheitsüberprüfung
 
-23
+26
+
+100
 
 SR 321.0
 
-99
-
 511.22
 
-Wehrpflicht
+Militärisches Kontrollwesen
 
 Anhang 13
 (Art. 78)
@@ -9652,11 +9981,11 @@ geleistet hat
 24. Militärische Fach- und Fähigkeitsausweise
 25. Besondere militärische Ausbildung
 26. Erstmalige Verleihung einer Auszeichnung
-100
-
-Militärisches Kontrollwesen
+101
 
 511.22
+
+Wehrpflicht
 
 27. Militärische Führerausweise
 28. Besondere Ausrüstung
@@ -9669,86 +9998,15 @@ Bestehens der Rekrutenschule
 34. Entscheide Sanitarischer Untersuchungskommissionen
 35. Datum der Eignungs- oder Personensicherheitsüberprüfung
 
-101
-
-511.22
-
-Wehrpflicht
+102
 
 Anhang 14
 (Art. 95)
 
-Meldungen nach Wehrpflichtersatzrecht an die Behörden des Wehrpflichtersatzes über Wehrpflichtige
-Erklärung der Umschreibung «zuständige Wehrpflichtersatzverwaltung»:
-1. Bei Wehrpflichtigen mit militärischer Anmeldung in der Schweiz – einschliesslich solche von Artikel 44 Absatz 4 Buchstaben b–d VmK –:
-Wehrpflichtersatzverwaltung des Kantons ihrer Anmeldung
-2. Bei Wehrpflichtigen mit Wohnsitz im Ausland – ohne jene von Artikel 44 Absatz 4 Buchstaben b–d VmK – oder mit militärischer Anmeldung bei einer schweizerischen Vertretung:
-Wehrpflichtersatzverwaltung ihres letzten Wohnortkantons in der Schweiz
-Spalte Nr. 1
-
-Spalte Nr. 2
-
-Spalte Nr. 3
-
-Spalte Nr. 4
-
-Meldung
-
-Verantwortlichkeit
-
-Ausführung des Auftrages
-
-Zuständige WPEV nach Ziffer ...
-
-1.
-2.
+511.22
 
 Stammkontrollführer
 Kreiskommandant
-
-Stammkontrollführer
-Kreiskommandant
-
-1 bzw. 2
-2
-
-An der Aushebung:
-Kreiskommandant
-Nach der Aushebung:
-Kantona
-Kreiskommandant
-UG Sanität des VBS
-
-An der Aushebung:
-Kreiskommandant
-Nach der Aushebung:
-Kantona
-Kreiskommandant
-PISA
-
-1
-
-1
-1
-
-Kreiskommandant
-Kanton
-
-Kreiskommandant
-PISA
-
-1
-1
-
-3.
-
-4.
-5.
-6.
-7.
-a
-
-102
 
 Stammkontrolldaten und deren Änderung von Ersatzpflichtigen
 Anmeldung eines Auslandschweizers in der Schweiz (Art. 68
@@ -9761,74 +10019,98 @@ deswegen ein Dienst nicht bestanden wird
 Befreiung von der Aushebung nach Artikel 8 MG
 Verschiebung der Rekrutenschule auf das 21. Altersjahr oder später
 
-Ist eine Formation nicht einem Kanton zugewiesen, wird die Meldung von der verwaltenden Stelle bzw. vom Korpskontrollführer erstattet
+1.
+2.
 
-511.22
+4.
+5.
 
-Militärisches Kontrollwesen
+103
 
-Spalte Nr. 1
+a
 
-Spalte Nr. 2
+6.
+7.
 
-Spalte Nr. 3
+Kreiskommandant
+PISA
 
-Spalte Nr. 4
+An der Aushebung:
+Kreiskommandant
+Nach der Aushebung:
+Kantona
+Kreiskommandant
+PISA
 
-Meldung
-
-Verantwortlichkeit
+Stammkontrollführer
+Kreiskommandant
 
 Ausführung des Auftrages
 
-Zuständige WPEV nach Ziffer ...
+Spalte Nr. 3
 
-8.
+1
+1
 
-Verwaltende Stelle
-bzw. Kanton
-Verwaltende Stelle
-bzw. Kanton
-PISA
-
-PISA
+1
+1
 
 1
 
-PISA
-
-1
-
-PISA
-
-1
-
-PISA
-
-1
-
-PISA
-
+1 bzw. 2
 2
 
-PISA
+Zuständige WPEV nach Ziffer ...
 
-1
+Spalte Nr. 4
+
+Ist eine Formation nicht einem Kanton zugewiesen, wird die Meldung von der verwaltenden Stelle bzw. vom Korpskontrollführer erstattet
+
+Kreiskommandant
+Kanton
+
+An der Aushebung:
+Kreiskommandant
+Nach der Aushebung:
+Kantona
+Kreiskommandant
+UG Sanität des VBS
+
+Verantwortlichkeit
+
+Meldung
+
+3.
+
+Spalte Nr. 2
+
+Spalte Nr. 1
+
+Wehrpflichtersatzverwaltung ihres letzten Wohnortkantons in der Schweiz
+
+Erklärung der Umschreibung «zuständige Wehrpflichtersatzverwaltung»:
+1. Bei Wehrpflichtigen mit militärischer Anmeldung in der Schweiz – einschliesslich solche von Artikel 44 Absatz 4 Buchstaben b–d VmK –:
+Wehrpflichtersatzverwaltung des Kantons ihrer Anmeldung
+2. Bei Wehrpflichtigen mit Wohnsitz im Ausland – ohne jene von Artikel 44 Absatz 4 Buchstaben b–d VmK – oder mit militärischer Anmeldung bei einer schweizerischen Vertretung:
+
+Meldungen nach Wehrpflichtersatzrecht an die Behörden des Wehrpflichtersatzes über Wehrpflichtige
+
+Militärisches Kontrollwesen
+
+104
+
+c
+
+b
+
+Kreiskommandant
+
+Verwaltungseinheit, die
+den Auslandurlaub erteilt
 
 Verwaltende Stelle
 bzw. Korpskontrollführer
 Kantonc
-
-PISA
-
-1
-
-Kantonc
-
-1
-
-Verwaltungseinheit, die
-den Auslandurlaub erteilt
 
 PISA – in Fällen von
 Artikel 46 Absatz 3 VmK
@@ -9837,10 +10119,61 @@ Kreiskommandant
 
 2
 
-9.
+2
 
-Nichteinrücken oder Entlassung beim Einrücken in die Rekrutenschule mit Angabe des Grundes
-Befreiung von der Militärdienstpflicht nach Artikel 49 MG
+1
+
+Kantonc
+
+1
+
+PISA
+
+1
+
+2
+
+PISA
+
+PISA
+
+1
+
+1
+
+1
+
+1
+
+Zuständige WPEV nach Ziffer ...
+
+Spalte Nr. 4
+
+PISA
+
+PISA
+
+PISA
+
+PISA
+
+Ausführung des Auftrages
+
+Spalte Nr. 3
+
+511.22
+
+Als nicht bestanden bzw. als nicht geleistet gelten ersatzrechtlich alle Dienste, von denen der Pflichtige nicht mehr als die Hälfte geleistet hat. Bei teilweiser
+Dienstleistung sind die insgesamt zu leistenden und die tatsächlich geleisteten anrechenbaren Tage anzugeben (Art. 8 des BG vom 12. Juni 1959 über den
+Wehrpflichtersatz – SR 661).
+Ist eine Formation nicht einem Kanton zugewiesen, wird die Meldung von der verwaltenden Stelle bzw. vom Korpskontrollführer erstattet
+
+17. Aufhebung eines Auslandurlaubes (Art. 51 Abs. 3 und Art. 68
+Abs. 6 VmK)
+
+15. Jede Verfügung, durch die ein Militärdienstpflichtiger ärztlich von
+der Militärdienstleisung dispensiert wird
+16. Auslandurlaub nach Artikel 49 VmK
 
 10. Angehörige der Armee, die nach Artikel 60 MG der Personalreserve
 Art. 21b VOA zugewiesen werden
@@ -9851,73 +10184,36 @@ Auslandurlaubes leistet
 13. Jeder Militärdienst, den ein Militärdienstpflichtiger wegen Dienstverschiebung oder aus anderen Gründen nicht bestanden oder nicht
 geleistet hat, mit Angabe des Grundesb
 14. Nachholung von nicht bestandenen oder nicht geleisteten Diensttagen
-15. Jede Verfügung, durch die ein Militärdienstpflichtiger ärztlich von
-der Militärdienstleisung dispensiert wird
-16. Auslandurlaub nach Artikel 49 VmK
-17. Aufhebung eines Auslandurlaubes (Art. 51 Abs. 3 und Art. 68
-Abs. 6 VmK)
-
-b
-
-c
-
-103
-
 Verwaltende Stelle
 bzw. Korpskontrollführer
 Verwaltende Stelle
 bzw. Korpskontrollführer
 Kantonc
 
-Kreiskommandant
+Verwaltende Stelle
+bzw. Kanton
+Verwaltende Stelle
+bzw. Kanton
+PISA
 
-2
+8.
 
-Als nicht bestanden bzw. als nicht geleistet gelten ersatzrechtlich alle Dienste, von denen der Pflichtige nicht mehr als die Hälfte geleistet hat. Bei teilweiser
-Dienstleistung sind die insgesamt zu leistenden und die tatsächlich geleisteten anrechenbaren Tage anzugeben (Art. 8 des BG vom 12. Juni 1959 über den
-Wehrpflichtersatz – SR 661).
-Ist eine Formation nicht einem Kanton zugewiesen, wird die Meldung von der verwaltenden Stelle bzw. vom Korpskontrollführer erstattet
-
-511.22
-
-Wehrpflicht
-
-Spalte Nr. 1
-
-Spalte Nr. 2
-
-Spalte Nr. 3
-
-Spalte Nr. 4
-
-Meldung
+9.
 
 Verantwortlichkeit
 
-Ausführung des Auftrages
+Meldung
 
-Zuständige WPEV nach Ziffer ...
+Nichteinrücken oder Entlassung beim Einrücken in die Rekrutenschule mit Angabe des Grundes
+Befreiung von der Militärdienstpflicht nach Artikel 49 MG
 
-18. Befreiung eines Wehrpflichtigen von der Militärdienstpflicht nach
-den Artikeln 4, 18 und 19 MG
-19. Ausschluss von der Militärdienstleistung gestützt auf das MG
-20. Zuweisung eines Wehrpflichtigen zu den nicht eingeteilten Doppelbürgern
-21. Aufhebung der Dienstbefreiung nach Artikel 18 MG
+Spalte Nr. 2
 
-UG Pers A
+Spalte Nr. 1
 
-PISA
-
-1 bzw. 2
-
-UG Pers A
-UG Pers A
+Wehrpflicht
 
 PISA
-PISA
-
-1 bzw. 2
-1 bzw. 2
 
 Verwaltende Stelle
 bzw. Korpskontrollführer
@@ -9926,36 +10222,33 @@ bzw. Korpskontrollführer
 UG Pers A
 UG Pers A
 
-PISA
+105
 
-1 bzw. 2
+31. Zustellung des Dienstbüchleins
 
-PISA
+30. Tod eines Auslandschweizers (Art. 66 Abs. 2 VmK)
 
-1
+29. Tod eines Ersatzpflichtigen, der in der Schweiz wohnt
 
-PISA
-PISA
+Den Meldungen wird –
+wenn möglich – das
+Dienstbüchlein beigelegt.
 
-1 bzw. 2
-1
-
-PISA
 UG Pers A
-PISA
-
-1 bzw. 2
-1
-2
-
+UG Pers A
+Militärbehörde
+Heimatkanton
 Militärbehörde
 Heimatkanton
 Militärbehörde
 Wohnortkanton
 Schweizerische Vertretung
-und die UG Pers A
 
-1 bzw. 2
+PISA
+PISA
+
+UG Pers A
+UG Pers A
 
 22. Wiederzulassung zur Militärdienstleistung eines gestützt auf das MG
 oder auf das Militärstrafgesetz Ausgeschlossenen
@@ -9967,31 +10260,77 @@ freigestellt werden
 27. Änderung im Bürgerrecht von Ersatzpflichtigen, die bei einer
 schweizerischen Vertretung angemeldet sind
 28. Entlassung aus dem Schweizer Bürgerrecht
-29. Tod eines Ersatzpflichtigen, der in der Schweiz wohnt
-30. Tod eines Auslandschweizers (Art. 66 Abs. 2 VmK)
-31. Zustellung des Dienstbüchleins
 
-104
+PISA
 
 UG Pers A
-UG Pers A
-Militärbehörde
-Heimatkanton
+
+18. Befreiung eines Wehrpflichtigen von der Militärdienstpflicht nach
+den Artikeln 4, 18 und 19 MG
+19. Ausschluss von der Militärdienstleistung gestützt auf das MG
+20. Zuweisung eines Wehrpflichtigen zu den nicht eingeteilten Doppelbürgern
+21. Aufhebung der Dienstbefreiung nach Artikel 18 MG
+
+511.22
+
+1 bzw. 2
+
 Militärbehörde
 Heimatkanton
 Militärbehörde
 Wohnortkanton
 Schweizerische Vertretung
-Den Meldungen wird –
-wenn möglich – das
-Dienstbüchlein beigelegt.
+und die UG Pers A
+
+1 bzw. 2
 
 1
+
 1 bzw. 2
+1
+2
+
+1 bzw. 2
+1
+
+PISA
+PISA
+PISA
+UG Pers A
+PISA
+
+1
+
+1 bzw. 2
+
+1 bzw. 2
+1 bzw. 2
+
+1 bzw. 2
+
+Zuständige WPEV nach Ziffer ...
+
+Spalte Nr. 4
+
+PISA
+
+Ausführung des Auftrages
+
+Verantwortlichkeit
+
+Meldung
+
+Spalte Nr. 3
+
+Spalte Nr. 2
+
+Spalte Nr. 1
 
 Militärisches Kontrollwesen
 
 511.22
+
+Wehrpflicht
 
 Anhang 15
 (Art. 96)
@@ -10015,6 +10354,8 @@ Daten der Meldungen an die Behörden des Zivilschutzes
 2.3.
 2.4.
 
+106
+
 Daten, die der Zivilschutzstelle der Wohngemeinde gemeldet werden
 AHV-Nr.
 Familienname
@@ -10036,8 +10377,7 @@ Besondere Militärische Ausbildung:
 – als Zugsanitäter
 – in der Regelung des Strassenverkehrs
 – im Kulturgüterschutz
-Daten, die den für den Zivilschutz zuständigen Befreiungsstellen der Kantone
-und der eidgenössischen Departemente gemeldet werden
+Daten, die den für den Zivilschutz zuständigen Befreiungsstellen der Kantone und der eidgenössischen Departemente gemeldet werden
 Alle Daten nach Ziffer 1
 Dispensation vom Assistenz- und Aktivdienst mit Angabe des Datums der
 Verfügung, der Dispensationsnummer und der wichtigen Aufgabe, die zur
@@ -10046,11 +10386,9 @@ Dienstbefreiung mit Angabe des Datums der Verfügung und der Werkpostennummer
 bei Rekruten zusätzlich:
 die Aushebungsdaten nach Anhang 10
 
-105
+Militärisches Kontrollwesen
 
 511.22
-
-Wehrpflicht
 
 Anhang 16
 (Art. 97)
@@ -10096,11 +10434,11 @@ Grad
 
 10. Dienstleistungen des laufenden Jahres
 
-106
-
-Militärisches Kontrollwesen
+107
 
 511.22
+
+Wehrpflicht
 
 Anhang 17
 (Art. 98)
@@ -10155,11 +10493,11 @@ Jahres, des Ortes, der Art des Dienstes, der Anzahl Tage und des qualifizierende
 17. Dispensation vom Assistenz- und Aktivdienst mit Angabe des Datums der
 Anordnung
 
-107
+108
+
+Militärisches Kontrollwesen
 
 511.22
-
-Wehrpflicht
 
 Anhang 18
 (Art. 106)
@@ -10205,11 +10543,11 @@ Verletztes Gesetz
 11. Datum des Urteils
 12. Kanton, der für den Vollzug der Strafe zuständig ist
 
-108
-
-Militärisches Kontrollwesen
+109
 
 511.22
+
+Wehrpflicht
 
 Anhang 19
 (Art. 120)
@@ -10241,17 +10579,20 @@ Militärische Funktion
 Zugehörigkeit zu einer Truppengattung, einem Dienstzweig, einem Dienst
 oder zum Generalstab
 
-109
+110
 
 511.22
 
-Wehrpflicht
+Militärisches Kontrollwesen
 
 Anhang 20
 (Art. 120)
 
 Daten, die den Medien bekannt gegeben werden können
 1.
+
+a
+b
 
 Familienname
 
@@ -10284,17 +10625,14 @@ Funktiona
 
 Angaben über den zivilen und militärischen Werdegangb
 
-a
-b
-
-110
-
 Nur bei Kommandanten von Truppenkörpern und bei höheren Stabsoffizieren
 Nur bei höheren Stabsoffizieren
 
+111
+
 511.22
 
-Militärisches Kontrollwesen
+Wehrpflicht
 
 Anhang 21
 (Art. 123)
@@ -10324,7 +10662,7 @@ Ausgeübter Beruf
 
 6.
 
-Befreiung von der Aushebung nach den Artikeln 1 bis MO und 8 MG
+Befreiung von der Aushebung nach den Artikeln 1bis MO und 8 MG
 
 7.
 
@@ -10348,7 +10686,7 @@ und von der Militärdienstpflicht nach den Artikeln 4, 18 und 19 MG
 15. Enthebung vom Kommando nach den Artikeln 19 MO und 24 MG
 16. Ausschluss von der persönlichen Dienstleistung nach den Artikeln 16–19
 MO und 21–24 MG
-17. Degradation gestützt auf das Militärstrafgesetz24
+17. Degradation gestützt auf das Militärstrafgesetz27
 18. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz
 19. Zuweisung zu den nicht eingeteilten Doppelbürgern
 20. Freistellung vom Militärdienst nach den Artikeln 52 MO und 61 MG
@@ -10357,15 +10695,15 @@ MO und 21–24 MG
 23. Entlassung aus dem Schweizer Bürgerrecht
 24. Tod von Meldepflichtigen
 25. Daten des Dienstetats (durch Aufbewahrung des Dienstetats)
-24
+27
+
+112
 
 SR 321.0
 
-111
-
 511.22
 
-Wehrpflicht
+Militärisches Kontrollwesen
 
 Anhang 22
 (Art. 125)
@@ -10417,7 +10755,7 @@ Auslandurlaub
 16. Funktion bei der Aushebung
 17. Verwaltende Stelle
 18. Kanton, dem der Ausgehobene zur Einberufung in die Rekrutenschule zugewiesen worden ist
-19. Befreiung von der Aushebung nach den Artikeln 1 bis MO und 8 MG
+19. Befreiung von der Aushebung nach den Artikeln 1bis MO und 8 MG
 20. Zeitpunkt der Rekrutenschule
 21. Zuteilung in eine Rekrutenschule
 22. Befreiung von der Militärdienstpflicht nach den Artikeln 1bis MO und
@@ -10429,11 +10767,11 @@ Auslandurlaub
 27. Funktion mit Datum der Ernennung
 28. Besondere militärische Ausbildung
 29. Militärischer Führerausweis
-112
-
-Militärisches Kontrollwesen
+113
 
 511.22
+
+Wehrpflicht
 
 30. Militärische Fach- oder Fähigkeitsausweise
 31. Einteilungsformation mit dem Datum der Einteilung und Kanton
@@ -10447,7 +10785,7 @@ und von der Militärdienstpflicht nach den Artikeln 4, 18 und 19 MG
 37. Enthebung vom Kommando nach den Artikeln 19 MO und 24 MG
 38. Ausschluss von der persönlichen Dienstleistung nach den Artikeln 16–19
 MO und 21–24 MG
-39. Degradation gestützt auf das Militärstrafgesetz25
+39. Degradation gestützt auf das Militärstrafgesetz28
 40. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz
 41. Zuweisung zu den nicht eingeteilten Doppelbürgern
 42. Freistellung vom Militärdienst nach den Artikeln 52 MO und 61 MG
@@ -10468,14 +10806,8 @@ MO und 21–24 MG
 57. Schwere Erkrankung
 58. Vermisstmeldung
 
-25
-
-SR 321.0
-
-113
-
-511.22
+28
 
 114
 
-Wehrpflicht
+SR 321.0
