@@ -1,0 +1,42 @@
+---
+jurisdiction: "GL"
+number: "I D/24/5"
+title: "Beschluss über das Inkrafttreten der Gesetzessammlung und der Artikel 5-10 der Publikationsverordnung"
+lang: "de"
+version: "1976-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/24/5/versions/843/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6979"
+format: "lexwork"
+---
+
+I D/24/5
+
+Beschluss über das Inkrafttreten der Gesetzessammlung und der Artikel 5–10 der Publikationsverordnung
+
+Vom 20.12.1977 (Stand 01.07.1976)
+
+Der Regierungsrat,
+
+gestützt auf die Artikel 25 und 26 Absatz 2 der Verordnung vom 5. November 1975 über die amtlichen Bekanntmachungen und den Inhalt der Gesetzessammlung (Publikationsverordnung)[^1] sowie seinen Beschluss vom 10. November 1975 über das Inkrafttreten der Publikationsverordnung,
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Die Gesetzessammlung und die Artikel 5–10 der Publikationsverordnung werden rückwirkend auf den 1. Juli 1976 in Kraft gesetzt.
+
+SBE I/4 94
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 20.12.1977 | 01.07.1976 | Erlass | Erstfassung | SBE I/4 94 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.12.1977 | 01.07.1976 | Erstfassung | SBE I/4 94 |
+
+[^1]: GS I D/24/3
