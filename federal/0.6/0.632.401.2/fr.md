@@ -4,14 +4,14 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20050201-fr-pdf-a.pdf"
+version: "2005-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20050330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20050330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.632.401.2
+
+Texte original
 
 Protocole no 2
 concernant certains produits agricoles
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 12 avril 2005)
+(Etat le 11 juillet 2006)
 
 Art. 1
 
@@ -47,10 +47,9 @@ ou totales de droits de douane ou de charges d’un effet équivalent.
 2. Si une Partie contractante applique des mesures intérieures, qui réduisent le prix
 des matières premières pour les industries de transformation, ces mesures sont prises
 en compte dans le calcul des montants des compensations de prix.
-
 RO 1972 3217; FF 1972 II 645
 1
-Nouvelle teneur selon l’art. 1 ch. 2 de l'ac. du 26 oct. 2004 entre la Confédération suisse
+Nouvelle teneur selon l’art. 1 ch. 2 de l’ac. du 26 oct. 2004 entre la Confédération suisse
 et la Communauté européenne modifiant l’accord entre la Confédération suisse et la
 Communauté économique européenne du 22 juillet 1972 pour ce qui concerne les
 dispositions applicables aux produits agricoles transformés, approuvé par l’Ass. féd. le
@@ -150,7 +149,7 @@ et l’appendice du présent Protocole.
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Tableau I
+Tableau I6
 Produits soumis à des mesures de compensation des prix
 Code du
 système
@@ -231,8 +230,12 @@ ex .90
 2004
 .10
 ex .10
+6
 
 4
+
+Mis à jour selon l’art. 1 de la D n° 2/2006 du Comité mixte du 31 janv. 2006
+(RO 2006 1163).
 
 Protocole n° 2
 
@@ -283,15 +286,11 @@ Préparations alimentaires non dénommées ni comprises ailleurs:
 – – Contenant plus de 1 % de matières grasses provenant du lait, 1 % d’autres
 matières grasses ou plus de 5 % de sucre
 – Autres
-Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
-80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
-– Autres qu’alcool éthylique non dénaturé d’un titre alcoométrique volumique
-de moins de 80 % vol et autres que jus de raisin concentré avec addition
-d’alcool
-Caséines, caséinates et autres dérivés des caséines; colles de caséine:
-– Caséines
+Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
+ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
+à l’exclusion des jus de fruits ou de légumes du n° 2009
 – Autres:
-– – Autres que colles de caséine
+– – Contenant des composants laitiers des n° 0401 et 0402
 
 .20
 ex .20
@@ -317,13 +316,26 @@ ex .90
 ex .10
 .90
 
+2202
+.90
+ex.90
 2208
-ex .90
+.90
+ex.90
 3501
 
 .10
 .90
 ex .90
+
+Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
+80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
+– Autres:
+– – Autres que jus de raisin concentré avec addition d’alcool
+Caséines, caséinates et autres dérivés des caséines; colles de caséine:
+– Caséines
+– Autres:
+– – Autres que colles de caséine
 
 5
 
@@ -331,7 +343,7 @@ ex .90
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Tableau II
+Tableau II7
 Produits en libre-échange
 Code du
 système
@@ -383,8 +395,6 @@ les racines de chicorée non torréfiées de la variété Cichorium intybus sati
 servant principalement à l’alimentation humaine, non dénommés ni compris
 ailleurs:
 – Algues marines et autres algues (autres que destinées à l’alimentation)
-Sucs et extraits végétaux; matières pectiques, pectinates et pectates; agar-agar et
-autres mucilages et épaississants dérivés des végétaux, même modifiés
 
 0503
 0505
@@ -412,9 +422,12 @@ ex .90
 1212
 
 ex .20
-1302
+7
 
 6
+
+Mis à jour selon l’art. 1 de la D n° 2/2006 du Comité mixte du 31 janv. 2006
+(RO 2006 1163 2797).
 
 Protocole n° 2
 
@@ -426,8 +439,10 @@ harmonisé
 
 Désignation des marchandises
 
-1401
+1302
 
+Sucs et extraits végétaux; matières pectiques, pectinates et pectates; agar-agar et
+autres mucilages et épaississants dérivés des végétaux, même modifiés
 Matières végétales des espèces principalement utilisées en vannerie ou en
 sparterie (bambous, rotins, roseaux, joncs, osiers, raphia, pailles de céréales
 nettoyées, blanchies ou teintes, écorces de tilleul, par exemple)
@@ -460,6 +475,7 @@ déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées
 chimiquement, à l’exclusion de celles du n°1516; mélanges ou préparations non
 alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de
 différentes graisses ou huiles du présent chapitre, non dénommés ni compris
+ailleurs:
 – Linoxyne
 Glycérine, même pure; eaux et lessives glycérineuses
 Cires végétales (autres que les triglycérides), cires d’abeilles ou d’autres insectes
@@ -475,9 +491,8 @@ mélasses caramélisés:
 de sucres contenant en poids à l’état sec 50 % de fructose:
 – – Maltose chimiquement pur (autre que destiné à l’alimentation)
 Pâte de cacao, même dégraissée
-Beurre, graisse et huile de cacao
-Poudre de cacao, sans addition de sucres ou d’autres édulcorants
 
+1401
 1402
 1403
 1404
@@ -507,8 +522,6 @@ ex .00
 .90
 ex .90
 1803
-1804
-1805
 
 7
 
@@ -522,8 +535,12 @@ harmonisé
 
 Désignation des marchandises
 
+1804
+1805
 1903
 
+Beurre, graisse et huile de cacao
+Poudre de cacao, sans addition de sucres ou d’autres édulcorants
 Tapioca et ses succédanés préparés à partir de fécules, sous forme de flocons,
 grumeaux, grains perlés, criblures ou formes similaires
 Légumes, fruits et autres parties comestibles de plantes, préparés ou conservés au
@@ -620,9 +637,9 @@ Désignation des marchandises
 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
 (à l’exception des vaccins du no 3002); poudres à lever préparées:
 – Levures vivantes (autres que la levure de panification et autres que destinées
-à l’alimentation)
+à l’alimentation des animaux)
 – Levures mortes; autres micro-organismes monocellulaires morts (autres que
-destinés à l’alimentation)
+destinés à l’alimentation des animaux)
 – Poudres à lever préparées
 Préparations pour sauces et sauces préparées; condiments et assaisonnements,
 composés; farine de moutarde et moutarde préparée:
@@ -639,10 +656,12 @@ Eaux, y compris les eaux minérales naturelles ou artificielles et les eaux gaz�
 neige
 Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
 ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
-à l’exclusion des jus de fruits ou de légumes du no 2009
+à l’exclusion des jus de fruits ou de légumes du n° 2009
 – Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de
 sucre ou d’autres édulcorants ou aromatisées
-– Autres que jus de fruits ou jus de légumes dilués avec de l’eau ou gazéifiés
+– Autres:
+– – Autres que jus de fruits ou jus de légumes dilués avec de l’eau ou
+gazéifiés et autres que contenant des composants laitiers des n° 0401 et 0402
 Bières de malt
 Vermouths et autres vins de raisins frais préparés à l’aide de plantes ou de substances aromatiques
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou
@@ -674,7 +693,8 @@ ex .10
 2201
 2202
 .10
-ex .90
+.90
+ex.90
 2203
 2205
 2207
@@ -693,7 +713,7 @@ ex .90
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Tableau III6
+Tableau III8
 Prix de référence intérieurs communautaires et suisses
 Matières premières agricoles
 
@@ -713,7 +733,7 @@ Graisse végétale2
 1
 2
 
-6
+8
 
 10
 
@@ -724,76 +744,75 @@ Prix de référence intérieur Différence prix de référence
 communautaire
 suisse/communautaire
 
-CHF par
-100 kg net
-
 CHF pour
 100 kg net
 
 CHF pour
 100 kg net
 
-58.34
-37.85
-48.01
-27.14
-31.79
-103.38
-590.00
-468.60
-917.00
-–
-255.00
-42.00
-390.00
+CHF pour
+100 kg net
 
-16.10
-25.40
-16.10
-16.10
-16.10
-37.20
-395.00
-333.00
-468.00
-–
-205.50
-21.00
-160.00
+55,36
+35,39
+48,45
+26,48
+29,42
+99,96
+583,10
+456,50
+897,00
+0,00
+255,00
+42,00
+390,00
 
-42.24
-12.45
-31.91
-11.04
-15.69
-66.18
-195.00
-135.60
-449.00
-0.00
-49.50
-21.00
-230.00
+17,88
+26,51
+17,82
+20,33
+20,67
+37,36
+370,70
+315,29
+433,29
+0,00
+205,50
+21,00
+160,00
+
+37,48
+8,88
+30,63
+6,15
+8,75
+62,60
+212,40
+141,21
+463,71
+0,00
+49,50
+21,00
+230,00
 
 Prix dérivés de ceux des œufs des oiseaux liquides, hors coquilles, multipliés par le
 facteur 0,85.
 Prix pour les graisses végétales (destinées à la boulangerie et à l’industrie alimentaire)
 avec une teneur en graisse de 100 %.
 
-Nouvelle teneur selon l'art. 1 de la D no 1/2005 du Comité mixte du 1er fév. 2005
-(RO 2005 1641).
+Nouvelle teneur selon l’art. 1 de la D no 1/2006 du Comité mixte du 31 janv. 2006
+(RO 2006 1159).
 
 0.632.401.2
 
 Protocole n° 2
 
-Tableau IV 7
+Tableau IV 9
 Régime suisse des importations
 a)
 
 Le droit de douane pour les produits énumérés dans l’appendice au présent
-tableau est un élément agricole calculé sur la base de la masse nette. Les
-recettes standard sont spécifiées dans l’appendice.
+tableau est un élément agricole calculé sur la base de la masse nette. Les recettes standard sont spécifiées dans l’appendice.
 
 b)
 
@@ -816,7 +835,7 @@ Pommes de terre fraîches
 Graisse végétale
 1
 
-7
+9
 
 Montant de base
 à compter de l’entrée
@@ -833,41 +852,41 @@ CHF pour
 CHF pour
 100 kg net
 
-38.00
-11.00
-29.00
-10.00
-14.00
-57.00
-176.00
-122.00
-449.001
-Zéro
-36.00
-19.00
-207.00
+34,00
+8,00
+28,00
+6,00
+8,00
+54,00
+191,00
+127,00
+464,001
+0,00
+36,00
+19,00
+207,00
 
-36.00
-10.00
-27.00
-9.00
-13.00
-54.00
-166.00
-115.00
-449.001
-Zéro
-36.00
-18.00
-196.00
+32,00
+8,00
+26,00
+5,00
+7,00
+51,00
+181,00
+120,00
+464,001
+0,00
+36,00
+18,00
+196,00
 
 Compte tenu des avantages découlant de l’aide au beurre octroyée au titre du
-règlement (CE) no 2571/97 de la Commission du 15 décembre 1997, le montant
-de base du beurre n’est pas réduit par rapport à la différence de prix du
+règlement (CE) n° 2571/97 de la Commission du 15 déc. 1997, le montant de
+base du beurre n’est pas réduit par rapport à la différence de prix du
 tableau III.
 
-Mis à jour selon l'art. 1 de la D no 1/2005 du Comité mixte du 1er fév. 2005
-(RO 2005 1641).
+Mis à jour selon l’art. 1 des D no 1/2006 du Comité mixte du 31 janv. 2006
+(RO 2006 1159) et n° 2/2006 du 31 janv. 2006 (RO 2006 1163).
 
 11
 
@@ -878,7 +897,7 @@ Régime tarifaire selon les accords avec la CEE et la CECA
 
 Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
 égal à zéro.
-N° du tarif douanier suisse8
+N° du tarif douanier suisse10
 
 1901.9099
 1904.9020
@@ -892,6 +911,8 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
+ex 2202.9090
+2208.9010
 2208.9099
 
 d)
@@ -899,11 +920,13 @@ d)
 2208.9021
 2208.9022
 
-8
+10
 
 12
 
 Autres que chutney de mangue liquide
+
+Contenant des composants laitiers des n° 0401 et 0402
 
 A compter de l’application du présent Protocole, les droits de douane pour
 les produits énumérés dans le tableau ci-dessous sont réduits à zéro en trois
@@ -2300,7 +2323,7 @@ ex
 
 1901.9021
 
-75
+90
 
 55
 
@@ -2348,8 +2371,6 @@ Protocole n° 2
 Lait
 entier en
 poudre
-
-5
 
 5
 
@@ -3552,6 +3573,7 @@ provenant du lait, ne
 contenant aucune autre
 matière grasse ou contenant pas plus 3 % en
 poids d’autres matières
+grasses
 
 Contenant en poids
 1,5 % ou plus de matières grasses provenant du
@@ -3645,6 +3667,7 @@ en poids pas plus de 3 %
 de matières grasses
 provenant du lait, contenant plus de 10 % en
 poids d’autres matières
+grasses
 
 Contenant plus de 3 %
 mais pas plus de 7 % en
