@@ -4,8 +4,8 @@ sr: "837.063.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1822_1822_1822"
 title: "Verordnung vom 28. November 1983 über die Informations- und Auszahlungssysteme der Arbeitslosenversicherung"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1822_1822_1822/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1822_1822_1822-20010101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1822_1822_1822/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1822_1822_1822-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ der Arbeitslosenversicherung
 
 837.063.1
 
-vom 28. November 1983 (Stand am 19. Dezember 2000)
+vom 28. November 1983 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 83 Absatz 1 Buchstaben h und i, 97 und 109 des
-Arbeitslosenversicherungsgesetzes vom 25. Juni 19821 (AVIG),
+gestützt auf die Artikel 83 Absatz 1 Buchstaben h und i, 96b, 96c und 109 des
+Arbeitslosenversicherungsgesetzes vom 25. Juni 19821 (AVIG),2
 verordnet:
 
 Art. 1
@@ -59,7 +59,7 @@ Art. 2
 1 Das
 
 Aufgaben des Bundesamtes
-Staatssekretariat für Wirtschaft (seco)2 unterhält als Ausgleichsstelle das
+Staatssekretariat für Wirtschaft (seco)3 unterhält als Ausgleichsstelle das
 
 ALIS.
 2 Es regelt die Meldung der Daten durch die kantonalen Arbeitsämter und die Ar-
@@ -73,12 +73,13 @@ Aufgaben des Arbeitsamtes und der Arbeitslosenkasse
 1 Das Arbeitsamt und die Arbeitslosenkasse erfassen die Daten nach Artikel 5 und
 
 geben sie dem ALIS und den ASAL auf den vom seco vorgeschriebenen Datenträgern weiter.
-2 Soweit die vom Arbeitsamt nach Artikel 5 Absatz 1 erfassten Daten für den Ver-
-
-suchsbetrieb dem Informationssystem für die Arbeitsvermittlung und ArbeitsmarktAS 1983 1822
+AS 1983 1822
 1
 SR 837.0
 2
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3949).
+3
 Ausdruck gemäss Art. 22 Abs. 1 Ziff. 17 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
 1999 (AS 2000 187). Diese Änd. ist im gesamten Erlass berücksichtigt.
 
@@ -88,7 +89,9 @@ Ausdruck gemäss Art. 22 Abs. 1 Ziff. 17 der V vom 17. Nov. 1999, in Kraft seit 
 
 Arbeitslosenversicherung
 
-statistik (AVAM) eingegeben werden, können sie von diesem auch dem ALIS bekanntgegeben werden.
+2 Soweit die vom Arbeitsamt nach Artikel 5 Absatz 1 erfassten Daten für den Ver-
+
+suchsbetrieb dem Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (AVAM) eingegeben werden, können sie von diesem auch dem ALIS bekanntgegeben werden.
 3 Bleibt der Versicherte mehr als einen Kalendermonat der Kontrolle fern, so meldet
 
 ihn das Arbeitsamt beim ALIS ab.
@@ -100,13 +103,13 @@ Hinterlassenenversicherung (ZAS)
 1 Die ZAS überprüft die vom ALIS gemeldeten AHV-Nummern und die Kassen-
 
 nummern der für die Führung der individuellen Konten zuständigen AHV-Ausgleichskassen.
-2 Für die AHV/IV/EO-Beitragsabrechnung gilt Artikel 35 Absatz 2 der Arbeitslo-
+2 Für die AHV/IV/EO-Beitragsabrechnung gilt Artikel 35 Absatz 2 der Arbeits-
 
-senversicherungsverordnung vom 31. August 19833.
+losenversicherungsverordnung vom 31. August 19834.
 3 Die ZAS liefert dem ALIS die Daten, die für die statistische Erfassung der Ausge-
 
 steuerten erforderlich sind. Das seco und das Bundesamt für Sozialversicherung
-(BSV) bestimmen gemeinsam die Art und die Darstellung der zu liefernden Daten.4
+(BSV) bestimmen gemeinsam die Art und die Darstellung der zu liefernden Daten.5
 Art. 5
 
 Bearbeitete Daten
@@ -163,10 +166,16 @@ m. Arbeitslosenkasse.
 
 Versicherten:
 
-3
 4
+5
 
 2
+
+SR 837.02
+Eingefügt durch Ziff. I der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
+1799).
+
+Informations- und Auszahlungssysteme
 
 a.
 
@@ -176,12 +185,6 @@ b.
 
 Beginn der Rahmenfrist für den Leistungsbezug;
 
-SR 837.02
-Eingefügt durch Ziff. I der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1799).
-
-Informations- und Auszahlungssysteme
-
 c.
 
 Höchstzahl der Taggelder;
@@ -190,8 +193,6 @@ d.
 
 versicherter Verdienst;
 
-837.063.1
-
 e.
 
 Prozentsatz des versicherten Verdienstes;
@@ -199,6 +200,8 @@ Prozentsatz des versicherten Verdienstes;
 f.
 
 Kontrollperiode;
+
+837.063.1
 
 g.
 
@@ -243,48 +246,46 @@ Art. 6
 
 Statistische Daten
 
-1 Das
+1 Das seco wertet die im ALIS gespeicherten Daten nach den Bedürfnissen der
 
-seco wertet die im ALIS gespeicherten Daten nach den Bedürfnissen der
 Arbeitslosen- und Sozialversicherungsstatistik aus.
+2 In der separaten Statistikdatei dürfen keine Daten, die die Identifikation der Person
 
-2 In der separaten Statistikdatei dürfen keine Daten, die die Identifikation der er-
-
-möglichen, bearbeitet werden.
+ermöglichen, bearbeitet werden.
 3 Statistische
 
 Auswertungen dürfen nur so bekanntgegeben werden, dass keine
 Rückschlüsse auf die Versicherten möglich sind.
-Art. 75
+Art. 76
 
 Bekanntgabe von Daten; Rechte der betroffenen Person
 
-Für die Bekanntgabe von Daten an Dritte und für die Rechte der betroffenen
-Personen gelten die Artikel 96b–97a AVIG.
+Für die Bekanntgabe von Daten an Dritte und für die Rechte der betroffenen Personen gelten die Artikel 33 und 47 des Bundesgesetzes vom 6. Oktober 20007 über den
+Allgemeinen Teil des Sozialversicherungsrechts sowie Artikel 97a AVIG.
+
+6
+7
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3949).
+SR 830.1
+
+3
+
+837.063.1
 Art. 8
+
+Arbeitslosenversicherung
 
 Löschung und Archivierung
 
 1 Die Daten der Versicherten werden spätestens drei Jahre nach Ablauf der Rahmen-
 
 frist für den Leistungsbezug im ALIS und in den ASAL gelöscht.
-2 Diese Daten werden für die Durchführungsorgane der
+2 Diese Daten werden für die Durchführungsorgane der Arbeitslosenversicherung
 
-Arbeitslosenversicherung
 und die Träger der andern Sozialversicherungszweige während fünf Jahren nach der
 Löschung beim elektronischen Rechenzentrum der Bundesverwaltung oder beim
-
-5
-
-Fassung gemäss Ziff. II der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2921).
-
-3
-
-837.063.1
-
-Arbeitslosenversicherung
-
 seco zur Kontrolle von Leistungen in Einzelfällen oder zu statistischen Zwecken
 archiviert. Auf diese Daten ist kein direkter Zugriff möglich.
 3 Das seco regelt im Einvernehmen mit dem Bundesamt für Sozialversicherung die
