@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040501-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ obligatoire des soins en cas de maladie
 
 (Ordonnance sur les prestations de l’assurance
 des soins, OPAS)1
-du 29 septembre 1995 (Etat le 20 avril 2004)
+du 29 septembre 1995 (Etat le 22 juin 2004)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 38, al. 2, 44, al. 1, let. a, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75 et
@@ -668,7 +668,7 @@ spéciale reconnue par l’Association suisse des infirmières et infirmiers.
 les aspects des soins nécessaires au traitement de la maladie (Diabetes mellitus).
 3 L’assurance prend en charge par prescription médicale au plus les coûts de dix
 
-séances de conseils. Pour que, après dix séances, celle-ci continuent à être prises en
+séances de conseils. Pour que, après dix séances, celles-ci continuent à être prises en
 charge, le médecin traitant doit adresser un rapport au médecin-conseil de l’assureur
 et lui remettre une proposition dûment motivée. Le médecin-conseil propose de
 poursuivre ou non les conseils aux frais de l’assurance, en indiquant dans quelle mesure.31
@@ -1508,7 +1508,7 @@ dentition après éruption sont très fortement atteintes et lorsqu’il est pr�
 18. anodontie congénitale totale ou anodontie congénitale partielle par absence
 d’au moins deux dents permanentes juxtaposées ou de quatre dents permanentes par mâchoire à l’exclusion des dents de sagesse;
 19. hyperodontie congénitale, lorsque la ou les dents surnuméraires provoquent
-une déviation intramaxillaire ou intramandibulaire qui nécessitent un traitement au moyen d’appareils;
+une déviation intramaxillaire ou intramandibulaire qui nécessite un traitement au moyen d’appareils;
 20. micromandibulie congénitale inférieure, lorsqu’elle entraîne, au cours de la
 première année de la vie, des troubles de la déglutition et de la respiration
 nécessitant un traitement ou lorsque:
@@ -2111,13 +2111,7 @@ art. 32 à 35 sont toujours remplies.
 
 tement ou en partie la prime à l’innovation si les conditions qui en avaient déterminé
 l’octroi ne sont plus remplies.
-Art. 37
 
-Réexamen après quinze ans
-
-1 A l’expiration de la protection du brevet, mais quinze ans au plus après l’admission
-
-des médicaments dans la liste des spécialités, l’OFSP réexamine s’ils remplissent les
 100
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
@@ -2127,9 +2121,15 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depui
 31
 
 832.112.31
+Art. 37
 
 Assurance-maladie
 
+Réexamen après quinze ans
+
+1 A l’expiration de la protection du brevet, mais quinze ans au plus après l’admission
+
+des médicaments dans la liste des spécialités, l’OFSP réexamine s’ils remplissent les
 conditions d’admission fixées aux art. 32 à 35a. Les brevets de procédé ne sont pas
 pris en considération lors de ce réexamen.102
 2 Si ce réexamen révèle que le prix est trop élevé, l’OFSP en décide la diminution.
@@ -2165,17 +2165,11 @@ mentaires, peuvent être facturés en plus.
 
 pour tout emballage figurant sur la liste des spécialités.
 
-Titre 2
-Conditions du droit de fournir des prestations
-Chapitre 1107 ...
-Art. 39
-
 102
 103
 104
 105
 106
-107
 
 32
 
@@ -2188,13 +2182,17 @@ Introduit par le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
 Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 3088).
-Abrogé par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
 
 Prestations de l'assurance des soins
 
-Chapitre 2
-
 832.112.31
+
+Titre 2
+Conditions du droit de fournir des prestations
+Chapitre 1107 ...
+Art. 39
+
+Chapitre 2
 
 Ecoles de chiropratique
 
@@ -2204,71 +2202,71 @@ l’art. 44, al. 1, let. a, OAMal:
 a.
 
 Canadian Memorial Chiropractic College
+1900 Bayview Avenue, Toronto, Ontario, M4G 3E6, Canada;
 
 b.
 
 Cleveland Chiropractic College
-
-1900 Bayview Avenue, Toronto, Ontario, M4G 3E6, Canada;
 6401 Rockhill Road, Kansas City, Missouri 64131, USA;
+
 c.
 
 Logan College of Chiropractic
+1851 Schoettler Road, Box 100, Chesterfield, Missouri 63017, USA;
 
 d.
 
 Los Angeles College of Chiropractic
-
-1851 Schoettler Road, Box 100, Chesterfield, Missouri 63017, USA;
 16200 East Amber Valley Drive, P.O. Box 1166, Whittier, California 90609,
 USA;
+
 e.
 
 National College of Chiropractic
-200 East Roosevelt Road, Lombard, Illinois 60148, USA;
 
 f.
 
 New York Chiropractic College
-POB 167, Glen Head, New York 11545, USA;
 
 g.
 
 Northwestern College of Chiropractic
-2501 West 84th Street, Bloomington, Minnesota 55431, USA;
 
 h.
 
 Palmer College of Chiropractic
-1000 Brady Street, Davenport, Iowa 52803, USA;
 
+200 East Roosevelt Road, Lombard, Illinois 60148, USA;
+POB 167, Glen Head, New York 11545, USA;
+2501 West 84th Street, Bloomington, Minnesota 55431, USA;
+1000 Brady Street, Davenport, Iowa 52803, USA;
 i.
 
 Palmer College of Chiropractic West
-1095 Dunford Way, Sunnyvale, California 94087, USA;
 
 k.
 
 Texas Chiropractic College
-5912 Spencer Highway, Pasadena, Texas 77505, USA;
 
+1095 Dunford Way, Sunnyvale, California 94087, USA;
+5912 Spencer Highway, Pasadena, Texas 77505, USA;
 l.
 
 Western States Chiropractic College
 2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.
 
-Chapitre 3108 ...
-Art. 41
+107
 
-108
-
-Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
+Abrogé par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
 
 33
 
 832.112.31
 
 Assurance-maladie
+
+Chapitre 3108 ...
+Art. 41
 
 Chapitre 4
 
@@ -2311,10 +2309,12 @@ vent aussi être effectuées dans des laboratoires dont le chef peut justifier d
 Département fédéral de l’intérieur, et comprenant la génétique médicale. Les exigences relatives à la formation postgraduée sont définies dans la liste des analyses pour
 chaque analyse (suffixe).
 
+108
 109
 
 34
 
+Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5283). Voir aussi les disp. fin. de cette modification, à la fin
 du présent texte.
@@ -2478,8 +2478,8 @@ les prestations particulièrement coûteuses ou difficiles qui ne sont prises en
 charge par l’assurance obligatoire des soins que lorsqu’elles sont pratiquées
 par des fournisseurs de prestations qualifiés.
 
-Nouvelle teneur selon le ch. III de l’O du DFI du 17 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 5283).
+Nouvelle teneur selon le ch. III de l’O du DFI du 17 nov. 2003 (RO 2003 5283).
+Mise à jour selon le ch. I de l'O du DFI du 16 juin 2004 (RO 2004 2973).
 
 37
 
@@ -4450,6 +4450,14 @@ respiration et de la
 centre régional de diagnostic de la mort
 fréquence cardiaque
 subite du nourrisson (SIDS).
+Echographie selon
+Oui
+Entre 0 et 6 semaines, examen effectué
+la méthode de Graf
+par un médecin spécialement formé à
+de la hanche
+cette méthode.
+des nouveaux-nés
 5
 Dermatologie
 Traitement des affections
@@ -4467,8 +4475,6 @@ Traitement au laser de:
 – chéloïde
 Thérapie climatique au
 bord de la Mer Morte
-Balnéo-photothérapie
-ambulatoire
 
 56
 
@@ -4477,14 +4483,13 @@ Oui
 Oui
 Oui
 
-Non
-
 7.3.1974
 1.1.1993
 16.2.1978
 18.1.1979
 25.8.1988/
 1.1.1996
+1.7.2004
 
 15.11.1979
 
@@ -4509,14 +4514,11 @@ partir du
 1.1.1993
 En cours d’évaluation
 
-En cours d’évaluation
-
 1.1.1993
 1.7.2002
 1.1.2004
 1.1.1997/
 1.1.2001
-1.7.2002
 
 832.112.31
 
@@ -4527,6 +4529,26 @@ Mesure
 Obligatoirement à la
 charge de
 l’assurance
+
+Conditions
+
+Décision
+valable à
+partir du
+
+Balnéo-photothérapie
+ambulatoire
+
+Non
+
+En cours d’évaluation
+
+1.7.2002
+
+Par le médecin lui-même ou sous sa
+surveillance directe.
+
+27.3.1969
 
 6
 Ophtalmologie
@@ -4561,17 +4583,6 @@ Thérapie photodynamique de la
 dégénérescence
 maculaire par perfusion
 de Verteporfine
-
-Conditions
-
-Décision
-valable à
-partir du
-
-Par le médecin lui-même ou sous sa
-surveillance directe.
-
-27.3.1969
 
 Oui
 
@@ -4620,9 +4631,6 @@ Oui
 Dilatation par Lacri-Cath Non
 en cas de sténose du
 canal lacrymal
-Ophtalmoscopie laser
-Oui
-à balayage
 
 En cours d’évaluation
 Prise en charge seulement si l’assureur a
@@ -4643,6 +4651,25 @@ jusqu’au
 
 1.1.2003
 
+57
+
+832.112.31
+
+Assurance-maladie
+
+Mesure
+
+Obligatoirement à la
+charge de
+l’assurance
+
+Conditions
+
+Ophtalmoscopie laser
+à balayage
+
+Oui
+
 – Contrôle du traitement d’un glaucome 1.1.2004
 difficile à traiter, pour l’évaluation
 avant une intervention chirurgicale
@@ -4650,18 +4677,6 @@ avant une intervention chirurgicale
 la rétine
 Examen dans le centre où doit être
 réalisée l’intervention.
-
-57
-
-832.112.31
-
-Mesure
-
-Assurance-maladie
-
-Obligatoirement à la
-charge de
-l’assurance
 
 7
 Oto-rhino-laryngologie
@@ -4687,14 +4702,17 @@ surdité bilatérale sans
 utilisation possible des
 restes d’audition
 
-Décision
-valable à
-partir du
+Implantation d’un
+appareil auditif par ancrage osseux percutané
+
+58
 
 Pratiqué par le médecin lui-même ou
 sous sa direction et sa surveillance
 directes (voir aussi les art. 10 et 11
 OPAS).
+
+Oui
 
 23.3.1972
 
@@ -4710,19 +4728,9 @@ Oui
 Oui
 Oui
 
-Implantation d’un
-appareil auditif par ancrage osseux percutané
-
-Oui
-
-Palatoplastie au laser
-vaporisant
-
-Non
-
-58
-
-Conditions
+Décision
+valable à
+partir du
 
 1.3.1995
 
@@ -4748,11 +4756,6 @@ chirurgie
 chirurgicale à risque sur l’unique
 oreille fonctionnelle
 – Intolérance aux appareils à transmission aérienne
-– Remplacement d’un appareil classique
-à transmission osseuse, suite à
-l’apparition de troubles, à une
-tenue insuffisante ou à un mauvais
-fonctionnement.
 
 1.1.1993
 1.4.1994/
@@ -4760,8 +4763,6 @@ fonctionnement.
 1.1.2004
 
 1.1.1996
-
-1.1.1997
 
 832.112.31
 
@@ -4779,20 +4780,15 @@ Décision
 valable à
 partir du
 
+– Remplacement d’un appareil classique
+à transmission osseuse, suite à
+l’apparition de troubles, à une
+tenue insuffisante ou à un mauvais
+fonctionnement.
+Palatoplastie au laser
+vaporisant
 Lithotripsie de
 ptyalolithes
-
-Oui
-
-Exécution dans un centre qui dispose de
-l’expérience correspondante (fréquence
-minimale: en moyenne 30 premiers
-traitements par année).
-
-1.1.1997/
-1.1.2000/
-1.1.2001/
-1.1.2004
 
 8
 Psychiatrie
@@ -4803,18 +4799,31 @@ Traitement de
 substitution en cas de
 dépendance aux opiacés
 
+Non
+Oui
+
+1.1.1997
+Exécution dans un centre qui dispose de
+l’expérience correspondante (fréquence
+minimale: en moyenne 30 premiers
+traitements par année).
+
+1.1.1997/
+1.1.2000/
+1.1.2001/
+1.1.2004
 25.3.1971
+
 Oui
 Oui
 Oui
 
 Réduction des prestations possible en cas
 de faute grave de l’assuré
-1. Respect des dispositions, directives et 1.1.2001
+1. Respect des dispositions, directives et
 recommandations suivantes:
-a. concernant le traitement avec
-prescription de méthadone: rapport
-sur la méthadone «Utilisation d’un
+a. concernant le traitement avec prescription de méthadone: rapport sur
+la méthadone «Utilisation d’un
 succédané opiacé dans le traitement des héroïnomanes en Suisse»
 (troisième édition), 1995;
 b. concernant le traitement avec prescription de buprénorphine:
@@ -4839,7 +4848,8 @@ la liste des spécialités (LS) dans le
 groupe thérapeutique (IT) approuvé
 par Swissmedic.
 3. Le traitement de substitution comprend les prestations suivantes:
-a. prestations médicales:
+
+1.1.2001
 
 59
 
@@ -4855,6 +4865,7 @@ l’assurance
 
 Conditions
 
+a. prestations médicales:
 – examen d’entrée, y compris
 anamnèse de la dépendance,
 examen psychique et somatique
@@ -4896,8 +4907,6 @@ ou de la préparation;
 établissement de rapports destinés aux autorités;
 – établissement de rapports à l’intention du médecin responsable;
 – conseils.
-4. La prestation doit être fournie par
-l’institution compétente selon le ch. 1.
 
 60
 
@@ -4921,6 +4930,8 @@ Décision
 valable à
 partir du
 
+4. La prestation doit être fournie par
+l’institution compétente selon le ch. 1.
 5. Une rémunération forfaitaire est
 convenue pour le traitement de substitution.
 Sevrage des opiacés
@@ -5025,11 +5036,6 @@ Crohn, rectocolite hémorragique).
 l’indication chirurgicale n’est pas
 nette).
 – Ostéogenèse imparfaite.
-Les coûts engendrés par la DEXA ne
-1.3.1995
-sont pris en charge que pour l’application
-de cette mesure à une seule région du
-corps.
 
 61
 
@@ -5056,16 +5062,20 @@ Obligatoirement à la
 charge de
 l’assurance
 
-Non
-
 Conditions
 
+Non
+
+Les coûts engendrés par la DEXA ne
+1.3.1995
+sont pris en charge que pour l’application
+de cette mesure à une seule région du
+corps.
 Des examens ultérieurs par la DEXA
 sont uniquement pris en charge en cas de
 traitement médicamenteux de
 l’ostéoporose et, au maximum tous les
 deux ans.
-
 1.3.1995
 
 Non
@@ -5111,8 +5121,6 @@ complexe des coronaires;
 avant une transplantation
 cardiaque;
 b. en oncologie:
-– lymphome malin: staging; diagnostic de tumeurs résiduelles et
-de récidives;
 
 62
 
@@ -5150,6 +5158,8 @@ Décision
 valable à
 partir du
 
+– lymphome malin: staging; diagnostic de tumeurs résiduelles et
+de récidives;
 – carcinome pulmonaire non à
 petites cellules et mélanome
 malin: staging;
