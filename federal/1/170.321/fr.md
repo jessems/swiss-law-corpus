@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ relative à la loi sur la responsabilité1
 
 170.321
 
-du 30 décembre 1958 (Etat le 19 décembre 2000)
+du 30 décembre 1958 (Etat le 18 septembre 2001)
 
 Le Conseil fédéral suisse,
-vu l’article 24 de la loi fédérale du 14 mars 19582 sur la responsabilité
+vu l’art. 24 de la loi fédérale du 14 mars 19582 sur la responsabilité
 (dénommée ci-après «loi»);
-vu l’article 4 de la loi fédérale du 4 octobre 19743 instituant des mesures destinées
-à améliorer les finances fédérales,4
+vu l’art. 4 de la loi fédérale du 4 octobre 19743
+instituant des mesures destinées à améliorer les finances fédérales,4
 arrête:
 
 I. La responsabilité découlant d’un dommage
@@ -59,7 +59,7 @@ Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les au
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
 7
-Nouvelle teneur selon le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2847).
 
 1
@@ -73,30 +73,29 @@ O sur la responsabilité
 inférieures à 10 000 francs.
 3 Les décisions selon les art. 10, al. 1, et 19, al. 3, de la loi sont sujettes à recours
 
-auprès de la Commission de recours en matière de responsabilité de l'Etat.8
+auprès de la Commission de recours en matière de responsabilité de l’Etat.8
 Art. 3
 1 Le Conseil fédéral doit se prononcer par écrit, dans le délai de trois mois à compter
 
 du jour de leur dépôt, sur les demandes de dommages-intérêts et d’indemnité à titre
 de réparation morale qui résultent de l’activité officielle des personnes visées à
-l’article premier, 1er alinéa, lettres a à c, de la loi (art. 10, 2e al., de la loi); le Département fédéral des finances prépare la prise de position.9
+l’art. 1, al. 1, let. a à c, de la loi (art. 10, al. 2, de la loi); le Département fédéral des
+finances prépare la prise de position.9
 1bis Lorsque le Conseil fédéral ne reconnaît que partiellement une prétention, il doit
 préciser exactement dans quelle mesure.10
 2 Le requérant dont la demande est repoussée en tout ou en partie sera informé que
 
 le délai pour intenter action devant le Tribunal fédéral est, sous peine de péremption,
-de six mois dès la réception de l’avis concernant l’attitude prise à l’égard de la demande (art. 20, 3e al., de la loi).
+de six mois dès la réception de l’avis concernant l’attitude prise à l’égard de la demande (art. 20, al. 3, de la loi).
 Art. 411
 Saisie d’une demande de dommages-intérêts ou d’indemnité à titre de réparation
-morale dirigée contre la Confédération, l’autorité compétente, au sens des articles 2
-ou 3, 1er alinéa, doit aussitôt en donner connaissance au fonctionnaire contre lequel
-un droit de recours peut être exercé.
+morale dirigée contre la Confédération, l’autorité compétente, au sens des art. 2 ou
+3, al. 1, doit aussitôt en donner connaissance au fonctionnaire contre lequel un droit
+de recours peut être exercé.
 Art. 512
-1 L’autorité compétente, au sens du statut des fonctionnaires du 30 juin 192713 et de
+1 L’autorité compétente au sens de la loi du 24 mars 2000 sur le personnel de la
 
-la législation complémentaire, statue sur l’action récursoire contre un fonctionnaire
-(art. 7 de la loi) et sur la responsabilité d’un fonctionnaire à raison d’un dommage
-(art. 8 de la loi).
+Confédération (LPers)13 et de ses dispositions d’exécution statue sur l’action récur-
 
 8
 9
@@ -111,64 +110,98 @@ la législation complémentaire, statue sur l’action récursoire contre un fon
 
 2
 
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2847).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2847).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
 Introduit par le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en
-vigueur depuis le 1er janv. 1994 (RS 173.51).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
-RS 172.221.10
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RS 173.51).
+RS 172.220.1
 
 O sur la responsabilité
 
 170.321
 
+soire contre un employé (art. 7 de la loi) et sur la responsabilité d’un employé à raison d’un dommage (art. 8 de la loi).14
 2 La décision est sujette à recours auprès de la commission de recours en matière de
+
 personnel fédéral.
-3 L’autorité à laquelle appartient ou appartenait l’une des personnes visées à l’article
+3 L’autorité à laquelle appartient ou appartenait l’une des personnes visées à l’art. 1,
+al. 1, let. a à c, de la loi intente contre cette personne l’action de droit administratif
+portant sur une demande contestée de dommages-intérêts de la Confédération au
+sens de l’art. 8 de la loi ou sur une action récursoire contestée de la Confédération
+au sens de l’art. 7 de la loi.
+4 L’employé qui doit être recherché en sera informé par écrit et avec indication des
+motifs. Le droit de consulter le dossier doit lui être accordé. En outre, un délai convenable lui sera imparti pour présenter ses observations écrites.15
 
-1er, 1er alinéa, lettres a à c, de la loi intente contre cette personne l’action de droit
-administratif portant sur une demande contestée de dommages-intérêts de la Confédération au sens de l’article 8 de la loi ou sur une action récursoire contestée de la
-Confédération au sens de l’article 7 de la loi.
-4 Le fonctionnaire qui doit être recherché en sera informé par écrit et avec indication
-
-des motifs. Le droit de consulter le dossier doit lui être accordé. En outre, un délai
-convenable lui sera imparti pour présenter ses observations écrites.
 Art. 6
 1 Le Département fédéral des finances représente la Confédération dans la procédure
+devant le Tribunal fédéral prévue par l’art. 10, al. 2, de la loi.16
+2 Dans des cas particuliers, la Confédération peut être représentée par une autre au-
 
-devant le Tribunal fédéral prévue par l’article 10, 2e alinéa, de la loi.14
-2 Dans des cas particuliers, la Confédération peut être représentée par une autre autorité, d’entente avec le Département fédéral des finances.15
-3 ...16
+torité, d’entente avec le Département fédéral des finances.17
+3 ...18
 
 II. La responsabilité pénale
-Art. 7
-1 La compétence d’autoriser la poursuite pénale de fonctionnaires (art. 15 de la loi)
-qui ne sont pas hors classe, d’après le statut des fonctionnaires du 30 juin 192717, est
-déléguée au Ministère public de la Confédération. Avant de rendre sa décision, celui-ci recueille l’avis de la direction de l’office ou de l’autorité dont dépend le fonctionnaire. Le Ministère public de la Confédération transmet une proposition au Département fédéral de justice et police, lorsque:
+Art. 719
+1 La compétence d’autoriser la poursuite pénale d’employés (art. 15 de la loi) qui ne
+
+sont pas mentionnés à l’art. 2, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)20 est déléguée au Ministère public de la Confédération. Avant de rendre sa décision, celui-ci recueille l’avis de la direction de l’office
 
 14
 
 15
 
 16
+
 17
 
+18
+19
+
+20
+
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
+la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
+(RS 172.220.111.2)
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
+la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
+(RS 172.220.111.2)
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RS 173.51).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RS 173.51).
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2847).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
+la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
+(RS 172.220.111.2)
+RS 172.220.111.3
+
+3
+
+170.321
+
+O sur la responsabilité
+
+ou de l’autorité dont dépend l’employé. Le Ministère public de la Confédération
+transmet une proposition au Département fédéral de justice et police, lorsque:
 a.
 
-des fonctionnaires supérieurs hors classe sont concernés;
+des employés visés à l’art. 2, al. 1, OPers sont concernés;
 
 b.
 
-des personnes énoncées à l’art. 1, al. 1, let. d et f, de la loi sont concernées;
+des personnes visées à l’art. 1, let. d et f, de la loi sont concernées;
 
 c.
 
@@ -178,82 +211,75 @@ d.
 
 l’autorisation doit être refusée;
 
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
-Abrogé par le ch. I de l'O du 22 nov. 2000 (RO 2000 2847).
-RS 172.221.10
-
-3
-
-170.321
-
-O sur la responsabilité
-
-l’importance particulière de l’affaire le justifie.18
-
 e.
 
-2 Lorsqu’en application de l’article 105 de la loi fédérale du 15 juin 193419 sur la
+l’importance particulière de l’affaire le justifie.
 
-procédure pénale, le Conseil fédéral décide la poursuite judiciaire du délit politique
-commis par un fonctionnaire, l’autorisation du Département fédéral de justice et police requise par la loi sur la responsabilité est considérée comme accordée.
-Art. 7a20
-Celui qui, de façon téméraire, aura provoqué une procédure selon l’article 7 pourra
-être astreint à rembourser tout ou partie des frais occasionnés à la Confédération.
-L’article 13 de l’ordonnance du 10 septembre 196921 sur les frais et indemnités en
-procédure administrative s’applique par analogie au calcul des frais.
+2 Lorsqu’en application de l’art. 105 de la loi fédérale du 15 juin 1934 sur la procédure pénale21, le Conseil fédéral décide la poursuite judiciaire du délit politique
+commis par un employé, l’autorisation du Département fédéral de justice et police
+requise par la loi sur la responsabilité est considérée comme accordée.
+
+Art. 7a22
+Celui qui, de façon téméraire, aura provoqué une procédure selon l’art. 7 pourra être
+astreint à rembourser tout ou partie des frais occasionnés à la Confédération.
+L’art. 13 de l’ordonnance du 10 septembre 196923 sur les frais et indemnités en procédure administrative s’applique par analogie au calcul des frais.
 
 III. Dispositions finales
 Art. 8
 1 La présente ordonnance entre en vigueur le 1er janvier 1959.
 2 A cette date, toutes les dispositions contraires sont abrogées, en particulier:
 
-18
-
-19
-20
 21
 22
 23
 24
 25
+26
 
 4
 
 a.
 
-Les articles 21, 23, 3e alinéa, et 36, 5e alinéa, de l’ordonnance du 26 septembre 195222 sur les rapports de service des fonctionnaires de l’administration
-générale de la Confédération (Règlement des fonctionnaires I);
+Les art. 21, 23, al. 3, et 36, al. 5, de l’ordonnance du 26 septembre 195224
+sur les rapports de service des fonctionnaires de l’administration générale de
+la Confédération (Règlement des fonctionnaires I);
 
 b.
 
-Les articles 17, 18, 3e alinéa, et 29, 4e alinéa, de l’ordonnance du 26 septembre 195223 sur les rapports de service des fonctionnaires des Chemins de fer
-fédéraux (Règlement des fonctionnaires II);
+Les art. 17, 18, al. 3, et 29, al. 4, de l’ordonnance du 26 septembre 195225
+sur les rapports de service des fonctionnaires des Chemins de fer fédéraux
+(Règlement des fonctionnaires II);
 
 c.
 
-Les articles 28, 29, 32, 2e alinéa, et 41 de l’ordonnance du 26 septembre
-195224 sur les rapports de service des employés de l’administration générale
-de la Confédération (Règlement des employés);
+Les art. 28, 29, 32, al. 2, et 41 de l’ordonnance du 26 septembre 195226 sur
+les rapports de service des employés de l’administration générale de la Confédération (Règlement des employés);
 
-d.
-
-Les articles 29, 30, 33, 2e alinéa, et 42 de l’ordonnance du 28 décembre
-195025 sur les rapports de service des ouvriers de l’administration générale
-de la Confédération (Règlement des ouvriers).
-
-Nouvelle selon le ch. II 4 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du
-Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000
-(RS 172.213.1).
 RS 312.0
-Introduit par le ch. I de l’O du 12 fév. 1986, en vigueur depuis le 1er avril 1986 (RO 1986
-354).
+Introduit par le ch. I de l’O du 12 fév. 1986, en vigueur depuis le 1er avril 1986
+(RO 1986 354).
 RS 172.041.0
 [RO 1952 675, 842, 1956 831, 1958 245. RO 1959 1141 art. 83 al. 1]
 [RO 1952 715, 842, 1956 834, 1958 246. RO 1959 1187 art. 71 al. 1]
 [RO 1952 744, 842, 1955 1021, 1956 837, 1958 247. RO 1959 1221 art. 84 al. 1]
+
+O sur la responsabilité
+
+d.
+
+27
+
+170.321
+
+Les art. 29, 30, 33, al. 2, et 42 de l’ordonnance du 28 décembre 195027 sur
+les rapports de service des ouvriers de l’administration générale de la Confédération (Règlement des ouvriers).
+
 [RO 1950 II 1593, 1952 785, 842, 1954 442, 1956 840. RO 1959 1269 art. 89 al. 1]
+
+5
+
+170.321
+
+6
+
+O sur la responsabilité
