@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266"
 title: "Ordinanza del 7 dicembre 1998 sull'importazione di latte e latticini, di oli e grassi commestibili, nonché di caseina e caseinati (Ordinanza sull'importazione di latte e oli commestibili, OILOC)"
 short: "OILOC"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20020601-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ commestibili, nonché di caseina e caseinati
 916.355.1
 
 (Ordinanza sull’importazione di latte e oli commestibili, OILOC)
-del 7 dicembre 1998 (Stato 14 maggio 2002)
+del 7 dicembre 1998 (Stato 22 luglio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge sull’agricoltura1,
@@ -46,10 +46,10 @@ Art. 2
 
 Permesso generale d’importazione
 
-1 L’Ufficio fiduciario degli importatori svizzeri di derrate alimentari (UFIDA) rila-
+1 Réservesuisse rilascia un permesso generale d’importazione (PGI) per l’impor-
 
-scia un permesso generale d’importazione (PGI) per l’importazione di oli e grassi
-commestibili nonché materie prime e prodotti semilavorati destinati alla loro fabbricazione.
+tazione di oli e grassi commestibili nonché materie prime e prodotti semilavorati
+destinati alla loro fabbricazione.3
 2 Sono esenti dall’obbligo del PGI:
 
 a.
@@ -75,6 +75,9 @@ RU 1998 3266
 RS 910.1
 2
 RS 632.10 allegato
+3
+Nuovo testo giusta il n. 10 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 
 1
 
@@ -89,25 +92,27 @@ doganale per il latte e i latticini
 
 La suddivisione del contingente doganale aggregato per il latte e i latticini (C - n. 7)
 in sei contingenti doganali parziali (CP n. 7.1-7.6) è fissata nell’allegato 4
-dell’ordinanza del 7 dicembre 19983 sull’importazione di prodotti agricoli.
+dell’ordinanza del 7 dicembre 19984 sull’importazione di prodotti agricoli.
 Art. 4
 
 Assegnazione delle quote dei contingenti doganali parziali
 
 1 Le quote del CP n. 7.1 vengono assegnate agli aventi diritto a quote del contin-
 
-gente doganale secondo il regolamento del 1° gennaio 19344 concernente le importazioni in Svizzera dei prodotti delle zone franche.
+gente doganale secondo il regolamento del 1° gennaio 19345 concernente le importazioni in Svizzera dei prodotti delle zone franche.
 2 Le quote del CP n. 7.2 vengono assegnate in una determinata proporzione rispetto
 al ritiro di merce indigena. Il ritiro può essere ordinato in una proporzione di quattro
 parti al massimo di merce indigena contro una di merce importata. Il Dipartimento
 federale dell’economia (DFE) determina la proporzione del ritiro ed emana le disposizioni esecutive.
-3 Le quote del CP n. 7.3 vengono assegnate secondo l’ordine di arrivo delle domande presso il servizio che rilascia i permessi. Il singolo avente diritto a quote del
-contingente doganale riceve una quota del 25 per cento al massimo di tutto il contingente doganale parziale. Il giorno dell’esaurimento il quantitativo del contingente
-doganale parziale ancora da ripartire viene ripartito proporzionalmente alle domande
-arrivate il giorno stesso presso il servizio che rilascia i permessi.
+3 Le quote del CP n. 7.3 vengono assegnate secondo l’ordine di arrivo delle
+domande presso il servizio che rilascia i permessi. Il singolo avente diritto a quote
+del contingente doganale riceve una quota del 25 per cento al massimo di tutto il
+contingente doganale parziale. Il giorno dell’esaurimento il quantitativo del contingente doganale parziale ancora da ripartire viene ripartito proporzionalmente alle
+domande arrivate il giorno stesso presso il servizio che rilascia i permessi.
 4 Le quote del CP n. 7.5 vengono assegnate tramite vendita all’asta. Il singolo avente
 
-diritto a quote del contingente doganale riceve una quota del 25 per cento al massimo di tutto il contingente doganale parziale.
+diritto a quote del contingente doganale riceve una quota del 25 per cento al
+massimo di tutto il contingente doganale parziale.
 5 La ripartizione del CP n. 7.6 non è disciplinata.
 
 Art. 5
@@ -118,25 +123,26 @@ Importazioni di formaggio
 
 9091, per il quale esistono speciali accordi di prezzo, beneficiano di un’aliquota di
 dazio ridotta dietro presentazione di un attestato d’esportazione. Quest’ultimo deve
-confermare che gli accordi di prezzo sono rispettati e che il formaggio è stato spedito direttamente dal Paese d’origine verso la Svizzera.
+confermare che gli accordi di prezzo sono rispettati e che il formaggio è stato
+spedito direttamente dal Paese d’origine verso la Svizzera.
 2 Per
 
 quanto riguarda l’importazione di formaggio fuso della voce di tariffa
 0406.3010, dev’essere presentato un certificato in cui si conferma che tutti i latticini
 usati per la fabbricazione sono stati prodotti nel Paese d’origine e che il formaggio è
 stato spedito direttamente dal Paese d’origine verso la Svizzera.
-3 ...5
+3 ...6
 
-3
 4
 5
+6
 
 2
 
 RS 916.01
 RS 0.631.256.934.953
-Abrogato dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la CE
-(RS 632.110.411).
+Abrogato dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la
+CE (RS 632.110.411).
 
 Importazione di latte e oli commestibili
 
@@ -144,32 +150,33 @@ Importazione di latte e oli commestibili
 
 4 Il DFE determina il contenuto degli attestati e dei certificati di cui nei capoversi 1 e
 
-2 e riconosce i servizi competenti per l’emissione di questi documenti.6
-5 e 6 ...7
+2 e riconosce i servizi competenti per l’emissione di questi documenti.7
+5 e 6 ...8
 
 Art. 6
 
 Importazione di caseine, caseinati e altri derivati della caseina
 nonché di colle a base di caseina
 
-La ripartizione del contingente doganale per la caseina di cui all’allegato 2 della tariffa generale (CP n. 8) non è disciplinato.
-Art. 78
+La ripartizione del contingente doganale per la caseina di cui all’allegato 2 della
+tariffa generale (CP n. 8) non è disciplinato.
+Art. 79
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-6
 7
 8
+9
 
-Nuovo testo giusta l’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con
-la CE, in vigore dal 1° giu. 2002 sino al 31 mag. 2007 (RS 632.110.411).
-Abrogati dall'art. 6 cpv. 2 dell'O dell' 8 mar. 2002 sul commercio di formaggio con la CE
-(RS 632.110.411).
-Abrogato dall'art. 6 cpv. 2 dell'O dell' 8 mar. 2002 sul commercio di formaggio con la CE
-(RS 632.110.411).
+Nuovo testo giusta l’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio
+con la CE, in vigore dal 1° giu. 2002 sino al 31 mag. 2007 (RS 632.110.411).
+Abrogati dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la
+CE (RS 632.110.411).
+Abrogato dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la
+CE (RS 632.110.411).
 
 3
 
@@ -177,12 +184,12 @@ Abrogato dall'art. 6 cpv. 2 dell'O dell' 8 mar. 2002 sul commercio di formaggio 
 
 Agricoltura
 
-Allegato9
+Allegato10
 (art. 5 cpv. 6)
 
-9
+10
 
 4
 
-Abrogato dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la CE
-(RS 632.110.411).
+Abrogato dall’art. 6 cpv. 2 dell’O dell’ 8 mar. 2002 sul commercio di formaggio con la
+CE (RS 632.110.411).
