@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20030601-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -478,18 +478,15 @@ Le seguenti ordinanze sono modificate come segue:
 1. Ordinanza del 23 novembre 19948 sul Registro centrale degli stranieri
 (Ordinanza RCS)
 Art 2 cpv. 1 lett. e
-1 Il RCS permette di:
-
-e.
+...
+Art. 4 cpv. 1 lett. m
+...
 
 7
 8
-9
 
-effettuare il controllo della procedura di notifica giusta l’articolo 6 dell’ordinanza del 21 maggio 20039 sui lavoratori distaccati.
 RS 220
-RS 142.215
-RS 823.201
+RS 142.215. Le modificazioni qui appresso sono state inserite nell’O menzionata.
 
 7
 
@@ -497,49 +494,24 @@ RS 823.201
 
 Mercato del lavoro e occasioni di lavoro
 
-Art. 4 cpv. 1 lett. m
-1 I Cantoni e i Comuni notificano senza indugio al RCS:
-
-m. i lavoratori distaccati ai sensi dell’articolo 1 della legge federale dell’8 ottobre 199910 sui lavoratori distaccati in Svizzera.
 Art. 7 cpv. 2 lett. h
-2
-Per altri compiti, l’Ufficio federale comunica dati personali mediante procedura di
-richiamo:
-
-h.
-
-alle commissioni tripartite previste quali organi di controllo delle notifiche
-di lavoratori distaccati ai sensi dell’articolo 7 capoverso 1 lettera b della
-legge federale dell’8 ottobre 199911 sui lavoratori distaccati in Svizzera.
-
-2. Ordinanza del 20 maggio 198712 sulle tasse da riscuotere in applicazione
+...
+2. Ordinanza del 20 maggio 19879 sulle tasse da riscuotere in applicazione
 della legge federale concernente la dimora e il domicilio degli stranieri
 (Ordinanza sulle tasse LDDS)
 Art. 12 cpv. 1 lett. n
-1 Le tasse cantonali massime per gli stranieri ammontano a:
-
-n.
-
-per la conferma della notifica per i lavoratori distaccati
-
-Fr.
-
-25
+...
 
 Sezione 2: Entrata in vigore
 Art. 19
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2003.
 2 Gli articoli 1–9 e 17–18 entrano in vigore il 1° giugno 2004.
 
-10
-11
-12
+9
 
 8
 
-RS 823.20
-RS 823.20
-RS 142.241
+RS 142.241. La modificazione qui appresso è stata inserita nell'O menzionata.
 
 Lavoratori distaccati - O
 

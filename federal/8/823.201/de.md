@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20030601-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -509,70 +509,32 @@ Die nachstehenden Verordnungen werden wir folgt geändert:
 1. Verordnung vom 23. November 19948 über das Zentrale Ausländerregister
 (ZAR-Verordnung)
 Art. 2 Abs. 1 Bst. e
-1 Das ZAR dient:
-
-e.
-
-der Kontrolle des Meldeverfahrens nach Artikel 6 der Verordnung vom
-21. Mai 20039 über die in die Schweiz entsandten Arbeitnehmerinnen und
-Arbeitnehmer.
-
+...
 Art. 4 Abs. 1 Bst. m
-1 Die Kantone und Gemeinden melden dem ZAR unverzüglich:
-
-m. die entsandten Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 1
-des Bundesgesetzes vom 8. Oktober 199910 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer.
+...
 Art. 7 Abs. 2 Bst. h
-2 Das Bundesamt gibt für andere Aufgaben Personendaten durch ein Abrufverfahren
-
-bekannt:
-h.
-
-den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober
-199911 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripatriten Kommissionen betreffend die Meldungen der entsandten Arbeitnehmerinnen und Arbeitnehmer.
-
-2. Verordnung vom 20. Mai 198712 über die Gebühren zum Bundesgesetz über
+...
+2. Verordnung vom 20. Mai 19879 über die Gebühren zum Bundesgesetz über
 Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG)
 Art. 12 Abs. 1 Bst. n
-1 Die kantonalen Höchstgebühren für Ausländer betragen:
-
-n.
-
-8
-9
-10
-11
-12
-
-8
-
-für die Meldebestätigung für entsandte Arbeitnehmerinnen
-und Arbeitnehmer
-
-SR 142.215
-SR 823.201
-SR 823.20
-SR 823.20
-SR 142.241
-
-Fr.
-
-25
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
-
-823.201
+...
 
 2. Abschnitt: Inkrafttreten
 Art. 19
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2003 in Kraft.
 2 Die Artikel 1–9 sowie 17 und 18 treten am 1. Juni 2004 in Kraft.
 
+8
 9
+
+8
+
+SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 142.241. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 823.201
 
-Arbeitsmarkt und Arbeitsbeschaffung
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 Anhang
 (Art. 3 Abs. 3)
@@ -623,15 +585,13 @@ BAP:
 – IV
 BD/EJPD:
 
-13
-
 10
 
 Kantonspolizei Bern, Ausländer- und Bürgerrechtsdienst des
 Kantons Bern
 Asylrekurskommission
 Auslandvertretungen
-Bundesamt für Polizei13
+Bundesamt für Polizei10
 Ausländerdienst
 Bundeskriminalpolizei
 Nationales Zentralbüro Interpol, Auskunftsstelle 24/24, Einsatzleitstelle BKP, Sektion Ausweisschriften und Nachforschung nach
@@ -641,7 +601,9 @@ Beschwerdedienst EJPD
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dezember 1997.
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
+9
+
+823.201
 
 BFA:
 – I:
@@ -657,7 +619,9 @@ KAPO:
 KGA:
 ZAS/SAK:
 
-823.201
+10
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Bundesamt für Ausländerfragen
 Zentrales Ausländerregister
@@ -677,8 +641,6 @@ Zentrale Ausgleichsstelle und Schweizerische Ausgleichskasse
 (AHV/IV)
 
 11
-
-12
 
 *
 
@@ -829,8 +791,6 @@ ZAR-Datenfelder
 
 Zentrales Ausländerregister ZAR
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 B1
 
 B1
@@ -849,6 +809,8 @@ A
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 A4
@@ -998,6 +960,7 @@ A
 
 ZAS/
 SAK
+
 *
 
 EDA
@@ -1084,7 +1047,7 @@ B
 
 B
 
-13
+12
 
 *
 
@@ -1223,6 +1186,8 @@ Prozesskontrollnummer
 
 ZAR-Datenfelder
 
+Arbeitsmarkt und Arbeitsbeschaffung
+
 B1
 B1
 B1
@@ -1241,8 +1206,6 @@ A4
 *
 
 GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 A4
@@ -1437,7 +1400,7 @@ KOM
 
 823.201
 
-14
+13
 
 *
 
@@ -1598,8 +1561,6 @@ Nummer
 
 ZAR-Datenfelder
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 B1
 
 B1
@@ -1624,6 +1585,8 @@ B1
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 
@@ -1824,7 +1787,7 @@ KOM
 
 823.201
 
-15
+14
 
 *
 
@@ -2005,7 +1968,7 @@ Visumnummer
 
 ZAR-Datenfelder
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
+Arbeitsmarkt und Arbeitsbeschaffung
 
 A4
 A4
@@ -2169,7 +2132,7 @@ B
 *
 *
 
-16
+15
 
 A
 B
@@ -2302,8 +2265,6 @@ Annullierungsgrund
 
 ZAR-Datenfelder
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 A4
 A4
 
@@ -2325,6 +2286,8 @@ B1
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 A4
@@ -2529,7 +2492,7 @@ KOM
 
 *
 
-17
+16
 
 *
 
@@ -2678,6 +2641,8 @@ Aufenthaltsbewilligung
 
 ZAR-Datenfelder
 
+Arbeitsmarkt und Arbeitsbeschaffung
+
 A4
 
 A3
@@ -2688,8 +2653,6 @@ A4
 *
 
 GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 
@@ -2848,7 +2811,7 @@ KOM
 
 823.201
 
-18
+17
 
 7. Erwerbstätigkeit
 Ausgeübte Tätigkeit
@@ -3027,13 +2990,13 @@ BFA-Partner
 
 BFA
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 B1
 
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 
@@ -3136,7 +3099,7 @@ KOM
 
 823.201
 
-19
+18
 
 9. Entfernungs- und
 Fernhaltemassnahmen
@@ -3296,6 +3259,8 @@ BFA-Partner
 
 BFA
 
+Arbeitsmarkt und Arbeitsbeschaffung
+
 B2
 B2
 B2
@@ -3308,8 +3273,6 @@ A4
 *
 
 GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 A4
@@ -3460,7 +3423,7 @@ KOM
 
 823.201
 
-20
+19
 
 *
 
@@ -3606,8 +3569,6 @@ Verfügung
 
 ZAR-Datenfelder
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 B1
 B1
 
@@ -3633,6 +3594,8 @@ B2
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A1
 A1
@@ -3785,7 +3748,7 @@ KOM
 
 823.201
 
-21
+20
 
 B
 B
@@ -3955,6 +3918,8 @@ an Polizei
 
 ZAR-Datenfelder
 
+Arbeitsmarkt und Arbeitsbeschaffung
+
 B1
 
 B1
@@ -3967,8 +3932,6 @@ B1
 *
 
 GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A1
 
@@ -4124,7 +4087,7 @@ B
 B
 B
 
-22
+21
 
 *
 
@@ -4261,8 +4224,6 @@ Mutationsdatum
 
 ZAR-Datenfelder
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 A
 
 A
@@ -4277,6 +4238,8 @@ B1
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 
@@ -4383,7 +4346,7 @@ KOM
 
 823.201
 
-23
+22
 
 **
 **
@@ -4410,9 +4373,6 @@ B
 B
 B
 
-A
-B
-
 B
 B
 B
@@ -4424,12 +4384,6 @@ B
 B
 
 B
-A
-A
-
-A
-A
-
 A
 A
 
@@ -4458,9 +4412,6 @@ B
 B
 
 III
-
-A
-A
 
 A
 A
@@ -4541,12 +4492,10 @@ Eröffnungsdatum
 **
 Belastungsdatum
 (von-bis)
-Anzahl Belastungen
-**
-Hinweis
-**
 
 ZAR-Datenfelder
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 A
 
@@ -4555,8 +4504,6 @@ A
 *
 
 GREPO
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 A4
 
@@ -4609,9 +4556,6 @@ IV
 
 A
 A
-
-A
-A
 A
 
 A
@@ -4667,18 +4611,30 @@ KOM
 
 823.201
 
-24
+23
 
+Anzahl Belastungen
+Hinweis
 Leseberechtigung bis
 Ordner
 Seiten
 
 ZAR-Datenfelder
 
-** A
-** A
-** A
+**
+**
+**
+**
+**
 
+A
+A
+A
+A
+A
+
+A
+B
 B
 A
 A
@@ -4686,9 +4642,13 @@ A
 A
 A
 A
+A
+A
 
 III
 
+A
+A
 A
 A
 A
@@ -4713,11 +4673,11 @@ BFA-Partner
 
 BFA
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
 *
 
 GREPO
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer - V
 
 KAPO
 *
@@ -4733,6 +4693,8 @@ III
 
 IV
 
+A
+A
 A
 A
 A
@@ -4754,3 +4716,9 @@ ARK BJ
 KOM
 
 823.201
+
+823.201
+
+24
+
+Arbeitsmarkt und Arbeitsbeschaffung
