@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588"
 title: "Legge federale del 6 ottobre 1995 sulle scuole universitarie professionali (LSUP)"
 short: "LSUP"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20020601-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -28,8 +28,8 @@ Sezione 1: Principio
 Art. 1
 1 La Confederazione promuove l’istituzione e lo sviluppo di scuole universitarie
 
-professionali nei settori dell’industria, dei servizi, delle arti e mestieri nonché
-dell’agricoltura e della selvicoltura (scuole universitarie professionali) disciplinandone in particolare i compiti, riconoscendone i diplomi e sostenendole finanziariamente.
+professionali nei settori dell’industria, dei servizi, delle arti e mestieri nonché dell’agricoltura e della selvicoltura (scuole universitarie professionali) disciplinandone in
+particolare i compiti, riconoscendone i diplomi e sostenendole finanziariamente.
 2 D’intesa con i Cantoni, la Confederazione favorisce la ripartizione dei compiti a
 
 livello nazionale e regionale nonché la collaborazione nell’intero settore delle scuole
@@ -49,10 +49,10 @@ Statuto
 Le scuole universitarie professionali sono centri di formazione appartenenti al settore delle scuole universitarie, che per principio si fondano su una formazione professionale di base.
 RU 1996 2588
 1
-[CS 1 3]. A queste disposizioni corrispondono ora gli art. 63, 64 e 66 della Cost. federale
-del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1964 93, 1973 1051]. A queste disposizioni corrispondono ora gli art. 63,
+64 e 66 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° giu. 2002
+Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
 (RU 2002 953 954; FF 1999 243).
 3
 FF 1994 III 713
@@ -245,11 +245,11 @@ scientifico, tecnico e amministrativo per l’esecuzione dei compiti di loro com
 
 4
 
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953 954;
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953 954;
 FF 1999 243).
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953 954;
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953 954;
 FF 1999 243).
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953 954;
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953 954;
 FF 1999 243).
 
 Scuole universitarie professionali – LF
@@ -382,9 +382,14 @@ Art. 19
 
 Entità del sussidio
 
-La Confederazione sostiene un terzo dei costi d’investimento e d’esercizio delle
+1 La Confederazione sostiene un terzo dei costi d’investimento e d’esercizio delle
+
 scuole universitarie professionali. Quali costi computabili sono considerate le spese
 effettivamente necessarie delle scuole universitarie professionali.
+2 Il Consiglio federale disciplina la procedura d’assegnazione dei sussidi. Dopo la
+fase di costituzione delle scuole universitarie professionali, i sussidi devono essere
+assegnati almeno in parte in funzione delle prestazioni.7
+
 Art. 20
 
 Aiuti finanziari ad altri istituti
@@ -392,9 +397,19 @@ Aiuti finanziari ad altri istituti
 1 Nell’ambito dei crediti autorizzati, la Confederazione può accordare aiuti finanziari
 
 per le spese di esercizio dei cicli di studio corrispondenti al livello delle scuole universitarie professionali che rientrano nella competenza cantonale.
-2 La Confederazione accorda aiuti finanziari solo se:
+
+7
 
 6
+
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2003 (RU 2002 953 954;
+FF 1999 243).
+
+Scuole universitarie professionali – LF
+
+414.71
+
+2 La Confederazione accorda aiuti finanziari solo se:
 
 a.
 
@@ -412,10 +427,6 @@ il ciclo di studio risponde a un bisogno;
 d.
 
 il ciclo di studio è organizzato in maniera adeguata;
-
-Scuole universitarie professionali – LF
-
-414.71
 
 e.
 
@@ -453,6 +464,12 @@ punito con l’arresto o la multa.
 3 Le infrazioni sono punibili anche se sono commesse per negligenza.
 4 Il perseguimento penale spetta ai Cantoni.
 
+7
+
+414.71
+
+Scuola universitaria
+
 Sezione 6: Esecuzione
 Art. 23
 
@@ -466,17 +483,9 @@ Commissione federale delle scuole universitarie professionali
 1 Il Consiglio federale istituisce una Commissione delle scuole universitarie profes-
 
 sionali incaricata di fornire consulenza nell’esecuzione della presente legge.
-2 Alla Commissione delle scuole universitarie professionali incombono in particola-
-
-re i seguenti compiti:
-
-7
-
-414.71
+2 Alla Commissione delle scuole universitarie professionali incombono in particolare i seguenti compiti:
 
 a.
-
-Scuola universitaria
 
 esaminare le domande per l’istituzione e l’esercizio di una scuola universitaria professionale;
 
@@ -527,10 +536,17 @@ Disposizioni transitorie
 
 lizzate superiori riconosciute in scuole universitarie professionali e definisce i titoli
 portati finora dai diplomati.
-2 Gli articoli 59, 60 e 64 capoverso 1 lettera d della legge federale sulla formazione
-professionale7 sono abrogati dopo cinque anni a decorrere dall’entrata in vigore
-della presente legge.
 
+8
+
+Scuole universitarie professionali – LF
+
+414.71
+
+2 Gli articoli 59, 60 e 64 capoverso 1 lettera d della legge federale sulla formazione
+
+professionale8 sono abrogati dopo cinque anni a decorrere dall’entrata in vigore
+della presente legge.
 Art. 26
 
 Referendum ed entrata in vigore
@@ -538,24 +554,24 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 19968
-
-7
-8
+Data dell’entrata in vigore: 1° ottobre 19969
 
 8
+9
 
 RS 412.10
 DCF dell’11 set. 1996 (RU 1996 2595).
 
-Scuole universitarie professionali – LF
+9
 
 414.71
+
+Scuola universitaria
 
 Allegato
 
 Modifica del diritto vigente
-1. Legge federale sulla formazione professionale9
+1. Legge federale sulla formazione professionale10
 Art. 29 cpv. 1 primo periodo
 ...
 Art. 29a
@@ -573,20 +589,14 @@ Art. 61 cpv. 1
 Art. 64 cpv. 2 lett. g
 ...
 
-2. Legge sull’agricoltura10
+2. Legge sull’agricoltura11
 Art. 10e
 ...
 
-9
 10
-
-RS 412.10; Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 910.1; Le modificazioni qui appresso sono state inserite nel testo menzionato.
-
-9
-
-414.71
+11
 
 10
 
-Scuola universitaria
+RS 412.10; Le modificazioni qui appresso sono state inserite nel menzionato.
+RS 910.1; Le modificazioni qui appresso sono state inserite nel menzionato.

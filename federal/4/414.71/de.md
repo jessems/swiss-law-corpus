@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588"
 title: "Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG)"
 short: "FHSG"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20020601-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -317,8 +317,9 @@ Verfahren für die Errichtung
 1 Gesuche um Errichtung und Führung von Fachhochschulen sind dem zuständigen
 
 Departement einzureichen. Der Standortkanton hat zum Gesuch Stellung zu nehmen, falls er nicht selbst Träger der Schule ist.
-2 In jedem Fall ist die Stellungnahme der hochschul- und forschungspolitischen
+2 In
 
+jedem Fall ist die Stellungnahme der hochschul- und forschungspolitischen
 Organe des Bundes und der Kantone einzuholen.
 
 3. Abschnitt: Planung und Koordination von Fachhochschulen
@@ -391,10 +392,38 @@ Höhe und Umfang
 1 Der Bund trägt einen Drittel der Investitions- und der Betriebskosten der Fach-
 
 hochschulen. Als anrechenbare Kosten gelten die effektiv notwendigen Aufwendungen der Fachhochschulen.
-2 Der Bundesrat regelt das Verfahren der Beitragsgewährung. Die Beiträge sind nach
+2 Die Betriebsbeiträge werden auf Grund der erbrachten Leistungen in Lehre und
+Forschung ausgerichtet. Der Bundesrat regelt das Verfahren der Beitragsgewährung
+und legt die Einzelheiten der Bemessungskriterien sowie der Berechnungsgrundlagen fest. Die Betriebsbeiträge setzen sich wie folgt zusammen:
 
-Abschluss der Aufbauphase mindestens teilweise leistungsbezogen auszurichten.
+7
+
+6
+
+a.
+
+Für den Anteil Lehre werden namentlich Beiträge pro Studentin oder Student ausgerichtet, welche aufgrund der Zugehörigkeit zu bestimmten Studiengängen bemessen werden.
+
+b.
+
+Für die Bemessung des Anteils Forschung wird namentlich die Akquisition
+von Drittmitteln (Gelder aus Projekten der Kommission für Technologie und
+Innovation oder des Nationalfonds, aus EU-Projekten und privaten Drittmitteln) berücksichtigt.
+
+c.
+
+Für den Aufbau von Forschungs- und Weiterbildungskompetenz an den
+Fachhochschulen können Beiträge an Qualifizierungsmassnahmen entrichtet
+werden.7
+
+Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2003
+(AS 2002 953 954; BBl 1999 297).
+
+Fachhochschulgesetz
+
 Art. 20
+
+414.71
 
 Finanzhilfen an weitere Einrichtungen
 
@@ -402,8 +431,6 @@ Finanzhilfen an weitere Einrichtungen
 
 kosten von Fachhochschulstudiengängen im Zuständigkeitsbereich der Kantone leisten.
 2 Finanzhilfen werden nur gewährt, wenn:
-
-6
 
 a.
 
@@ -428,10 +455,6 @@ die Erfordernisse der Arbeitsteilung und Zusammenarbeit unter den Fachhochschule
 f.
 
 die Einrichtung bei allen Dienstleistungen, die gleichwertig durch die Privatwirtschaft erbracht werden, den Wettbewerb nicht verfälscht.
-
-Fachhochschulgesetz
-
-414.71
 
 3 Einrichtungen, die einen Erwerbszweck verfolgen, können Finanzhilfen gewährt
 
@@ -459,6 +482,12 @@ schule im Sinne dieses Gesetzes führt oder bezeichnet, wird mit Haft oder Busse
 bestraft.
 3 Widerhandlungen sind auch strafbar, wenn sie fahrlässig begangen werden.
 4 Die Strafverfolgung ist Sache der Kantone.
+
+7
+
+414.71
+
+Hochschule
 
 6. Abschnitt: Vollzug
 Art. 23
@@ -490,11 +519,6 @@ Sie beurteilt periodisch, ob die Voraussetzungen für die Führung der einzelnen
 d.
 
 Sie beurteilt Anträge auf Anerkennung der Diplome der einzelnen Fachhochschulen.
-7
-
-414.71
-
-Hochschule
 
 e.
 
@@ -527,34 +551,42 @@ Art. 25
 schulen in Fachhochschulen und die Titelführung der bisherigen Absolventen.
 2 Die Artikel 59, 60 und 64 Absatz 1 Buchstabe d des Bundesgesetzes vom 19. April
 
-19787 über die Berufsbildung treten fünf Jahre nach Inkrafttreten dieses Gesetzes
+19788 über die Berufsbildung treten fünf Jahre nach Inkrafttreten dieses Gesetzes
 ausser Kraft.
 
+8
+
+8
+
+SR 412.10
+
+Fachhochschulgesetz
+
 Art. 26
+
+414.71
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 19968
+Datum des Inkrafttretens: 1. Oktober 19969
 
-7
-8
+9
 
-8
-
-SR 412.10
 BRB vom 11. Sept. 1996 (AS 1996 2595)
 
-Fachhochschulgesetz
+9
 
 414.71
+
+Hochschule
 
 Anhang
 
 Änderung bisherigen Rechts
-1. Bundesgesetz vom 19. April 19789 über die Berufsbildung
+1. Bundesgesetz vom 19. April 197810 über die Berufsbildung
 Art. 29 Abs. 1 erster Satz
 ...
 Art. 29a
@@ -572,20 +604,14 @@ Art. 61 Abs. 1
 Art. 64 Abs. 2 Bst. g
 ...
 
-2. Landwirtschaftsgesetz10
+2. Landwirtschaftsgesetz11
 Art. 10e
 ...
 
-9
+10
+11
+
 10
 
 SR 412.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 910.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-
-9
-
-414.71
-
-10
-
-Hochschule
