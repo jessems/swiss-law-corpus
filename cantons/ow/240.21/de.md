@@ -1,0 +1,34 @@
+---
+jurisdiction: "OW"
+number: "240.21"
+title: "Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen"
+lang: "de"
+version: "1976-03-25"
+source: "https://www.lexfind.ch/tolv/65620/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12707"
+format: "pdf"
+---
+
+240.21
+Kantonsratsbeschluss
+über den Beitritt zum Konkordat über die
+Gewährung gegenseitiger Rechtshilfe in Zivilsachen
+vom 25. März 19761
+
+Der Kantonsrat des Kantons Obwalden,
+gestützt auf Artikel 70 Ziffer 13 der Kantonsverfassung vom 19. Mai 19682,
+auf Antrag des Regierungsrates,
+beschliesst:
+1. Der Kanton Obwalden tritt dem Konkordat über die Gewährung
+gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974,
+8./9. November 19743 bei.
+2. Der Regierungsrat wird ermächtigt, dem Eidgenössischen Justiz- und
+Polizeidepartement zuhanden des Bundesrates den Beitritt zu erklären.
+
+1
+2
+3
+
+LB XV, 357
+LB XIII, 1
+AS 1976, 1
