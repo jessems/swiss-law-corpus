@@ -1,0 +1,49 @@
+---
+jurisdiction: "GR"
+number: "320.300"
+title: "Vollziehungsverordnung zum Bundesgesetz über die Anlagefonds"
+lang: "it"
+version: "1968-05-30"
+source: "https://www.lexfind.ch/tolv/48375/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9122"
+format: "pdf"
+---
+
+320.300 Ordinanza d'esecuzione della legge federale sui fondi d'investimento
+emanata dal Gran Consiglio il 30 maggio 1968 1
+ai sensi dell'art. 15 cpv. 3 della Costituzione cantonale 2
+Art.
+
+1
+
+Il Tribunale cantonale viene designato autorità giudiziaria competente a emanare le decisioni ai sensi degli articoli 9, 27,
+28 e 54 della legge federale sui fondi d'investimento del 1o luglio 1966. 3
+Art.
+
+2
+
+Per la comunicazione di sentenze nelle controversie civili fra la direzione del fondo o la banca depositaria e un
+partecipante fa stato l'articolo 42 capoverso 3 della legge federale sui fondi d'investimento, per la comunicazione dei
+giudizi e delle dichiarazioni di non doversi procedere in sede penale fa stato l'articolo 52 capoverso 2 della stessa
+legge. 4
+Art.
+
+3
+
+La presente ordinanza entra immediatamente in vigore.
+Note finali
+1
+
+M del 1° apr. 1968, 61; PGC 1968, 120
+
+2
+
+CSC 110.100
+
+3
+
+RS 951.31
+
+4
+
+RS 951.31
