@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Bundesgesetz vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)"
 short: "BGBB"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20000901-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 211.412.11
 
 (BGBB)
-vom 4. Oktober 1991 (Stand am 22. August 2000)
+vom 4. Oktober 1991 (Stand am 3. Oktober 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 22ter, 31octies und 64 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 19. Oktober 19882,3
+gestützt auf die Artikel 22ter, 31octies und 64 der Bundesverfassung1,2
+nach Einsicht in die Botschaft des Bundesrates vom 19. Oktober 19883,
 beschliesst:
 
 1. Titel: Allgemeine Bestimmungen
@@ -63,10 +63,10 @@ AS 1993 1410
 [BS 1 3; AS 1969 1249, 1996 2502]. Den genannten Bestimmungen entsprechen heute
 die Art. 26, 36, 104 und 122 der BV vom 18. April 1999 (SR 101).
 2
-BBl 1988 III 953
+Fassung gemäss Anhang Ziff. 3 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
 3
-Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999 (AS 1998
-3009 3011; BBl 1996 IV 1).
+BBl 1988 III 953
 
 1
 
@@ -1909,18 +1909,7 @@ Bewilligungspflicht und allenfalls über das Gesuch entschieden ist.
 
 suchs um einen Entscheid über die Bewilligungspflicht oder um Bewilligungserteilung. Läuft die Frist unbenutzt ab oder wird die Bewilligung verweigert, so weist er
 die Anmeldung ab.
-Art. 82
-
-Zivilrechtliche Klagen, Gerichtsstand
-
-1 Klagen
-
-auf Übertragung von Eigentum an landwirtschaftlichen Gewerben oder
-Grundstücken und auf Eintragung oder Löschung von Grundpfandrechten an landwirtschaftlichen Grundstücken können auch am Ort der gelegenen Sache erhoben
-werden.
-
-2 Für Klagen aus Erbrecht gilt Artikel 538 des Zivilgesetzbuches35.
-
+Art. 8235
 Art. 83
 
 Bewilligungsverfahren
@@ -1935,30 +1924,29 @@ kantonalen Aufsichtsbehörde (Art. 90 Bst. b), dem Pächter sowie Kaufs-, Vorkau
 
 3 Gegen die Verweigerung der Bewilligung können die Vertragsparteien, gegen die
 
-Erteilung der Bewilligung die kantonale Aufsichtsbehörde, der Pächter sowie Kaufs, Vorkaufs- oder Zuweisungsberechtigte bei der kantonalen Beschwerdeinstanz
-(Art. 88) Beschwerde führen.
-
-35
-
-28
-
-SR 210
-
-Bäuerliches Bodenrecht
-
+Erteilung der Bewilligung die kantonale Aufsichtsbehörde, der Pächter sowie
+Kaufs-, Vorkaufs- oder Zuweisungsberechtigte bei der kantonalen Beschwerdeinstanz (Art. 88) Beschwerde führen.
 Art. 84
-
-211.412.11
 
 Feststellungsverfügung
 
 Wer ein schutzwürdiges Interesse hat, kann von der Bewilligungsbehörde insbesondere feststellen lassen, ob:
 a.
 
+35
+
+28
+
 ein landwirtschaftliches Gewerbe oder Grundstück dem Realteilungsverbot,
 dem Zerstückelungsverbot, dem Bewilligungsverfahren oder der Belastungsgrenze unterliegt;
+Aufgehoben durch Anhang Ziff. 3 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+
+Bäuerliches Bodenrecht
 
 b.
+
+211.412.11
 
 der Erwerb eines landwirtschaftlichen Gewerbes oder Grundstücks bewilligt
 werden kann.
@@ -2016,21 +2004,21 @@ b.
 
 jeder am betreffenden Grundstück oder Gewerbe nach diesem Gesetz Kaufsoder Vorkaufsberechtigte, wenn er sein Recht ausüben könnte;
 
-SR 700
-
-29
-
-211.412.11
-
 c.
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 die Pfandgläubiger, Bürgen und Personen oder Institutionen nach Artikel 76,
 wenn sie ein pfandgesichertes Darlehen gewähren, verbürgen oder verzinsen
 oder wenn sich der Wert des Grundstücks oder Gewerbes infolge von Naturereignissen, Bodenverbesserungen, Vergrösserung oder Verminderung der
 Fläche, Neu- oder Umbauten, Abbruch oder Stilllegung eines Gebäudes,
 Zweckentfremdung oder ähnlicher Umstände geändert hat.
+
+SR 700
+
+29
+
+211.412.11
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 4 Die Behörde teilt dem Eigentümer, dem Antragsteller und dem Grundbuchverwal-
 
@@ -2062,11 +2050,6 @@ Art. 90
 Zuständigkeit der Kantone
 
 Die Kantone bezeichnen die Behörden, die zuständig sind:
-
-37
-
-30
-
 a.
 
 eine Bewilligung nach den Artikeln 60, 63, 64 und 65 zu erteilen;
@@ -2087,13 +2070,8 @@ e.
 
 die Schätzung des Ertragswerts durchzuführen oder zu genehmigen
 (Art. 87);
-SR 173.110
-
-Bäuerliches Bodenrecht
 
 f.
-
-211.412.11
 
 über eine Beschwerde zu entscheiden (Beschwerdeinstanz).
 
@@ -2104,6 +2082,16 @@ Zuständigkeit des Bundes
 1 Der Bundesrat erlässt die Vollzugsbestimmungen zu den Artikeln 10 Absatz 2 und
 
 86 Absatz 2.
+37
+
+30
+
+SR 173.110
+
+Bäuerliches Bodenrecht
+
+211.412.11
+
 2 Kantonale Erlasse, die sich auf dieses Gesetz stützen, bedürfen der Genehmigung
 
 des Bundes.
@@ -2131,7 +2119,10 @@ Art. 654 a
 ...
 Art. 682 a
 ...
-
+Art. 798 a
+...
+Art. 848
+...
 38
 
 SR 210. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -2141,11 +2132,6 @@ SR 210. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 211.412.11
 
 Ergänzungs- und Ausführungserlasse zum ZGB
-
-Art. 798 a
-...
-Art. 848
-...
 
 2. Das Obligationenrecht39 wird wie folgt geändert:
 Art. 218
@@ -2167,18 +2153,24 @@ Art. 93
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
 
 39
 40
 41
 
 42
+43
 
 32
 
+a.
+
 das Bundesgesetz vom 12. Juni 195142 über die Erhaltung des bäuerlichen
 Grundbesitzes;
+
+b.
+
+das Bundesgesetz vom 12. Dezember 194043 über die Entschuldung landwirtschaftlicher Heimwesen.
 
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 221.213.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
@@ -2189,14 +2181,11 @@ Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff
 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997
 1187 1190, 1998 1822 Art. 15. AS 1998 3033 Anhang Bst. c]
 [AS 1952 403, 1973 93 Ziff. I 3, 1977 237 Ziff. II 4, 1986 926 Art. 59 Ziff. 2]
+[BS 9 80; AS 1955 685, 1962 1273 Art. 54 Abs. 1 Ziff. 4 Abs. 2, 1979 802]
 
 Bäuerliches Bodenrecht
 
-b.
-
 211.412.11
-
-das Bundesgesetz vom 12. Dezember 194043 über die Entschuldung landwirtschaftlicher Heimwesen.
 
 3. Kapitel: Übergangsrecht
 Art. 94
@@ -2237,19 +2226,16 @@ Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-43
-
-[BS 9 80; AS 1955 685, 1962 1273 Art. 54 Abs. 1 Ziff. 4 Abs. 2, 1979 802]
-
-33
-
-211.412.11
 Datum des Inkrafttretens: 1. Januar 199444
 
 44
 
-34
-
 BRB vom 3. Febr. 1993 (AS 1993 1442).
+
+33
+
+211.412.11
+
+34
 
 Ergänzungs- und Ausführungserlasse zum ZGB
