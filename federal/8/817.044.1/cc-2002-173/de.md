@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20020501-de-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20031101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.044.1
 
 (Spielzeugverordnung, VSS)
-vom 27. März 2002 (Stand am 21. Mai 2002)
+vom 27. März 2002 (Stand am 21. Oktober 2003)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 27 Absatz 3 der Verordnung vom 1. März 19951
@@ -152,7 +152,6 @@ Baumusterprüfung und Baumusterprüfungsbescheinigung
 
 Grund einer Baumusterprüfung bescheinigt eine Konformitätsbewertungsstelle, dass ein Spielzeugmuster den wesentlichen Sicherheitsanforderungen nach
 Anhang 2 entspricht.
-
 2 Die Herstellerin oder der Hersteller stellt bei einer Konformitätsbewertungsstelle
 
 den Antrag auf eine Baumusterprüfung. Der Antrag umfasst:
@@ -177,13 +176,12 @@ tragsteller vorgelegten Unterlagen auf ihre Vollständigkeit.
 Spielzeug die Sicherheit oder die Gesundheit nach Artikel 2 gefährdet. Dabei prüft
 sie mit geeigneten Untersuchungen und Tests insbesondere, ob das Musterexemplar
 den in Anhang 2 genannten wesentlichen Sicherheitsanforderungen entspricht. Sie
-stützt sich hierbei so weit wie möglich auf die harmonisierten Normen nach
-Artikel 4.
+stützt sich hierbei so weit wie möglich auf die harmonisierten Normen nach Artikel 4.
 5 Sie kann weitere Musterexemplare anfordern.
 6 Entspricht das Muster den in Anhang 2 genannten wesentlichen Sicherheitsan-
 
-forderungen, so stellt die Konformitätsbewertungsstelle eine Baumusterbescheinigung aus und übermittelt sie der Antragstellerin oder dem Antragsteller. Die Bescheinigung enthält die Ergebnisse der Prüfung, die gegebenenfalls an eine sicherheitskonforme Verwendung geknüpften Bedingungen sowie die Beschreibungen
-und Skizzen des geprüften Spielzeugs.
+forderungen, so stellt die Konformitätsbewertungsstelle eine Baumusterbescheinigung aus und übermittelt sie der Antragstellerin oder dem Antragsteller. Die Bescheinigung enthält die Ergebnisse der Prüfung, die gegebenenfalls an eine sicherheitskonforme Verwendung geknüpften Bedingungen sowie die Beschreibungen und
+Skizzen des geprüften Spielzeugs.
 7 Verweigert eine Konformitätsbewertungsstelle die Ausstellung einer Baumusterbescheinigung, so teilt sie dies der Antragstellerin oder dem Antragsteller unter Angabe der Gründe der Verweigerung mit. Sie informiert zugleich das Bundesamt
 sowie die zuständige Vollzugsbehörde über die Verweigerung und deren Gründe.
 
@@ -315,8 +313,8 @@ Mit Ausnahme von Zündplättchen, die speziell für Spielzeug bestimmt sind.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 2
-(Art. 3 und 7 Abs.1, 4 und 6)
+Anhang 26
+(Art. 3 und 7 Abs. 1, 4 und 6)
 
 Wesentliche Sicherheitsanforderungen für Spielzeuge
 I.
@@ -352,11 +350,12 @@ Besondere Anforderungen
 
 6
 
+6
+
 a.
 
-Spielzeug, dessen Teile und Befestigungen müssen die erforderliche Stärke
-und Festigkeit besitzen, damit sie beim Gebrauch keine Verletzungen durch
-Brechen oder Verbiegen verursachen können.
+Spielzeug, dessen Teile und Befestigungen müssen die erforderliche mechanische Stärke und gegebenenfalls die erforderliche Festigkeit besitzen, damit
+sie beim Gebrauch keine Verletzungen durch Brechen oder Verbiegen verursachen können.
 
 b.
 
@@ -368,15 +367,16 @@ c.
 Spielzeug sowie Bestandteile und ablösbare Teile von Spielzeug für Kinder
 unter 36 Monaten müssen so beschaffen sein, dass sie nicht verschluckt oder
 eingeatmet werden können.
+Fassung gemäss Ziff. I der V des EDI vom 2. Okt. 2003 (AS 2003 3733).
+
+Spielzeugverordnung
+
+817.044.1
 
 d.
 
 Spielzeug, Spielzeugbestandteile sowie Spielzeugumhüllungen dürfen keine
 Einschnürungs- oder Erstickungsgefahr entstehen lassen.
-
-Spielzeugverordnung
-
-817.044.1
 
 e.
 
@@ -393,14 +393,12 @@ g.
 
 Spielzeug, das für die Fortbewegung bestimmt ist, muss nach Möglichkeit
 sichere und einfach zu betätigende Bremsvorrichtungen aufweisen, die der
-Bewegungsenergie des Spielzeugs angemessen sind. Sie müssen so beschaffen sein, dass sie leicht und ohne Schleudergefahr betätigt werden
-können.
+Bewegungsenergie des Spielzeugs angemessen sind. Sie müssen so beschaffen sein, dass sie leicht und ohne Schleudergefahr betätigt werden können.
 
 h.
 
-Spielzeug mit Abschussvorrichtungen muss so beschaffen sein, dass die
-Gefahr der Verletzung durch Projektile für die Benutzerinnen und Benutzer
-des Spielzeugs und für Dritte nicht unvertretbar gross ist.
+Spielzeug mit Abschussvorrichtungen muss so beschaffen sein, dass die Gefahr der Verletzung durch Projektile oder durch die beim Abschuss entstandene Bewegungsenergie für die Benutzerinnen und Benutzer des Spielzeugs
+und für Dritte nicht unvertretbar gross ist.
 
 i.
 
@@ -414,7 +412,7 @@ a.
 
 Spielzeug darf nur aus Stoffen zusammengesetzt sein, die:
 – bei direkter Einwirkung einer Flamme, eines Funkens oder einer anderen Feuerquelle nicht Feuer fangen;
-– schwer entflammbar sind (d. h. das Feuer muss erlöschen, sobald die
+– schwer entflammbar sind (d.h. das Feuer muss erlöschen, sobald die
 externe Feuerquelle entfernt wird);
 – nach dem Entflammen langsam brennen und nur eine langsame Ausbreitung des Feuers ermöglichen; oder
 – den Verbrennungsprozess verlangsamen.
@@ -430,28 +428,24 @@ c.
 Spielzeug darf weder explosionsgefährlich sein noch explosionsgefährliche
 Elemente oder Stoffe enthalten. Speziell für Spielzeug bestimmte Zündplättchen sind ausgenommen.
 
-d.
-
-Spielzeug, insbesondere chemisches Spielzeug (Experimentierkästen und
-dergleichen), darf keine Stoffe oder Zubereitungen enthalten, die:
-
 7
 
 817.044.1
 
+d.
+
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-–
-
-in vermischtem Zustand durch chemische Reaktionen oder durch Vermischung mit oxydierenden Stoffen explodieren können; oder
-flüchtige und an der Luft entflammbare Verbindungen enthalten und
+Spielzeug, insbesondere chemisches Spielzeug (Experimentierkästen und
+dergleichen), darf keine Stoffe oder Zubereitungen enthalten, die:
+– in vermischtem Zustand durch chemische Reaktionen, durch Erhitzung
+oder durch Vermischung mit oxydierenden Stoffen explodieren können;
+oder
+– flüchtige und an der Luft entflammbare Verbindungen enthalten und
 ein entflammbares oder explosives Dampf-Luft-Gemisch bilden können.
-
-–
 
 3. Chemische Anforderungen
 
-6
 7
 
 8
@@ -466,22 +460,35 @@ b.
 
 Im Umgang mit Spielzeug dürfen täglich höchstens folgende Mengen der
 nachstehend aufgeführten Stoffe biologisch verfügbar sein:
-– 0,2 µg Antimon;
-– 0,1 µg Arsen;
-– 25,0 µg Barium;
-– 0,6 µg Cadmium;
-– 0,3 µg Chrom;
-– 0,7 µg Blei;
-– 0,5 µg Quecksilber;
-– 5,0 µg Selen.
+–
+0,2
+µg Antimon;
+–
+0,1
+µg Arsen;
+– 25,0
+µg Barium;
+–
+0,6
+µg Cadmium;
+–
+0,3
+µg Chrom;
+–
+0,7
+µg Blei;
+–
+0,5
+µg Quecksilber;
+–
+5,0
+µg Selen.
 
 c.
 
 Das Bundesamt kann den kantonalen Vollzugsbehörden bis zur Änderung
 dieser Verordnung durch das Eidgenössische Departement des Innern befristete Weisungen über die Beschränkung der biologischen Verfügbarkeit von
-weiteren Stoffen erteilen, sofern sofortige Massnahmen zum Schutz der
-Gesundheit erforderlich sind. Die Weisungen werden im Schweizerischen
-Handelsamtsblatt publiziert.
+weiteren Stoffen erteilen, sofern sofortige Massnahmen zum Schutz der Gesundheit erforderlich sind. Die Weisungen werden im Schweizerischen Handelsamtsblatt publiziert.
 
 d.
 
@@ -490,35 +497,31 @@ Spielzeug oder Teile von Spielzeug dürfen nicht mehr als 5 mg/kg frei verfügba
 e.
 
 Spielzeug darf nachfolgend genannte Asbestfasern nicht enthalten:
-– Krokydolith, CAS6 Nr. 12001-28-4;
+– Krokydolith, CAS7 Nr. 12001-28-4;
 – Amosit, CAS Nr. 12172-73-5;
 – Anthophyllit, CAS Nr. 77536-67-5;
 – Aktinolith, CAS Nr. 77536-66-4;
 – Tremolit, CAS Nr. 77536-68-6;
 – Chrysotil, CAS Nr. 12001-29-5.
 
-f.
-
-Spielzeug darf keine gefährlichen Stoffe oder Zubereitungen im Sinne von
-Artikel 2 Absatz 2 der Richtlinie 67/548/EWG vom 27. Juni 19677 und von
 CAS = Chemical Abstract System Number
-ABl. Nr. L 196 vom 16. August 1967, S. 1, zuletzt geändert durch die Richtlinie
-2001/59/EG vom 6. August 2001 (ABl. Nr. L 225 vom 21. August 2001). Der Text dieser
-Vorschrift kann beim Bundesamt für Gesundheit, 3003 Bern, eingesehen oder beim BBL,
-Vertrieb Publikationen, 3003 Bern, bzw. beim Schweizerischen Informationszentrum für
-technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, bezogen werden.
 
 Spielzeugverordnung
 
 817.044.1
 
-Artikel 3 der Richtlinie 99/45/EG vom 31. Mai 19998 in Mengen enthalten,
+f.
+
+Spielzeug darf keine gefährlichen Stoffe oder Zubereitungen im Sinne von
+Artikel 2 Absatz 2 der Richtlinie 67/548/EWG vom 27. Juni 19678 und von
+Artikel 3 der Richtlinie 99/45/EG vom 31. Mai 19999 in Mengen enthalten,
 die für Kinder bei Gebrauch des Spielzeugs gesundheitlich nicht unbedenklich sind. Das Bundesamt kann die Verwendung von grösseren Mengen solcher Stoffe oder Zubereitungen gestatten, wenn dies für das Funktionieren
 eines Spielzeugs unentbehrlich ist. Die Bewilligung ist zeitlich zu befristen
 und im Schweizerischen Handelsamtsblatt zu publizieren.
+
 g.
 
-Die Vorschriften der Stoffverordnung vom 9. Juni 19869 bleiben vorbehalten.
+Die Vorschriften der Stoffverordnung vom 9. Juni 198610 bleiben vorbehalten.
 
 4. Elektrische und thermische Anforderungen
 a.
@@ -538,25 +541,33 @@ Elektrisches Spielzeug ist so herzustellen, dass beim Berühren der unmittelbar 
 
 d.
 
-Im Übrigen gelten die Bestimmungen der Verordnung vom 9. April 199710
+Im Übrigen gelten die Bestimmungen der Verordnung vom 9. April 199711
 über elektrische Niederspannungserzeugnisse.
 
 5. Hygiene
-Spielzeug ist so zu gestalten und herzustellen, dass Infektions-, Krankheits- und Ansteckungsgefahren vermieden werden können.
+Spielzeug ist so zu gestalten und herzustellen, dass Infektions-, Krankheits- und
+Ansteckungsgefahren vermieden werden können.
 6. Radioaktivität
 Spielzeug darf keine radioaktiven Nuklide oder Stoffe in einer Form oder in Anteilen enthalten, welche die Gesundheit eines Kindes beeinträchtigen können. Im
 Übrigen gelten die Bestimmungen der Strahlenschutzverordnung vom 22. Juni
-199411.
+199412.
 
 8
 
 9
+
 10
 11
+12
 
-ABl. Nr. L 200 vom 30. Juli 1999, zuletzt geändert durch die Richtlinie 2001/60/EG vom
-7. August 2001 (ABl. L 226 vom 22. August 2001). Der Text dieser Vorschrift kann
-beim Bundesamt für Gesundheit, 3003 Bern, eingesehen oder beim BBL, Vertrieb
+ABl. L 196 vom 16. Aug. 1967, S. 1, zuletzt geändert durch die Richtlinie 2001/59/EG
+vom 6. Aug. 2001 (ABl. L 225 vom 21. August 2001, S. 1). Der Text dieser Vorschrift
+kann beim Bundesamt für Gesundheit, 3003 Bern, eingesehen oder beim BBL, Vertrieb
+Publikationen, 3003 Bern, bzw. beim Schweizerischen Informationszentrum für
+technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, bezogen werden.
+ABl. L 200 vom 30. Juli 1999, S. 1, zuletzt geändert durch die Richtlinie 2001/60/EG
+vom 7. August 2001 (ABl. L 226 vom 22. August 2001, S. 5). Der Text dieser Vorschrift
+kann beim Bundesamt für Gesundheit, 3003 Bern, eingesehen oder beim BBL, Vertrieb
 Publikationen, 3003 Bern, bzw. beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, bezogen werden.
 SR 814.013
@@ -661,9 +672,6 @@ d.
 
 eine Bezeichnung derjenigen Teile, die bei falscher Montage zu einer Gefährdung der Gesundheit führen können.
 
-4.
-
-Funktionelles Spielzeug
 a.
 
 Als funktionell gilt Spielzeug, das, häufig als verkleinertes Modell, die gleichen Funktionen erfüllt wie Geräte, die für Erwachsene bestimmt sind.
@@ -680,9 +688,6 @@ Die Gebrauchsanweisung für funktionelles Spielzeug hat zu enthalten:
 – den Hinweis, dass das Spielzeug nicht in Reichweite von Kleinkindern
 aufbewahrt werden darf.
 
-5.
-
-Spielzeug, das gefährliche Stoffe oder Zubereitungen enthält
 a.
 
 Die Gebrauchsanweisung für Spielzeug, das gefährliche Stoffe oder Zubereitungen enthält und für chemisches Spielzeug (Kästen für chemische Versuche und für Kunststoff-Vergussarbeiten, Miniaturwerkstätten für
@@ -695,6 +700,14 @@ Gefahren;
 – Erste-Hilfe-Massnahmen für schwere Unfälle;
 – einen Hinweis, wonach solches Spielzeug ausser Reichweite von
 Kleinkindern aufzubewahren ist.
+
+4.
+
+Funktionelles Spielzeug
+
+5.
+
+Spielzeug, das gefährliche Stoffe oder Zubereitungen enthält
 
 11
 
