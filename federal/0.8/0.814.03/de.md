@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2004-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040517-de-pdf-a.pdf"
+version: "2004-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040803-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 8. Juni 2004)
+(Stand am 12. Oktober 2004)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -2384,27 +2384,31 @@ etwaige nationale oder regionale Kontrollmassnahmen, darunter Informationen zu A
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 17. Mai 2004
+Geltungsbereich des Übereinkommens am 3. August 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-In-Kraft-Treten
 
 Ägypten
 Antigua und Barbuda
 Armenien
 Aserbaidschan
 Äthiopien
+Australien*
+Barbados
 Belarus
 Benin
 Bolivien
 Botsuana*
-Côte d’Ivoire
+Brasilien
+Cook-Inseln
+Côte d'Ivoire
 Dänemarka
 Deutschland
 Dominica
+Dschibuti
+Ecuador
 Fidschi
 Finnland
 Frankreich
@@ -2419,149 +2423,152 @@ Libanon
 Liberia
 Luxemburg
 Mali
+Marokko
 Marshallinseln
+Mauritius*
+Mazedonien
 Mexiko
+Moldau*
+Mongolei
+Myanmar
 Nauru
 Niederlande
-Norwegen
-Österreich*
-Panama
-Papua-Neuguinea
-Ruanda
-Samoa
-St. Lucia
-Schweden
-Schweiz
-Senegal
-Sierra Leone
-Slowakei*
 
 2. Mai
-2003
-10. September 2003
-26. November 2003
+10. September
+26. November
 13. Januar
-2004 B
 9. Januar
-2003
+20. Mai
+7. Juni
 3. Februar
-2004 B
 5. Januar
-2004
 3. Juni
-2003
 28. Oktober
-2002 B
+16. Juni
+29. Juni
 20. Januar
-2004
-17. Dezember 2003
+17. Dezember
 25. April
-2002
 8. August
-2003 B
+11. März
+7. Juni
 20. Juni
-2001
-3. September 2002
+3. September
 17. Februar
-2004
 30. Mai
-2003
 29. Mai
-2002
 30. August
-2002 B
 9. Januar
-2004
 23. Mai
-2001
 26. August
-2002 B
 23. Januar
-2002
 3. Januar
-2003
 23. Mai
-2002 B
 7. Februar
-2003
-5. September 2003
+5. September
+15. Juni
 27. Januar
-2003 B
+13. Juli
+27. Mai
 10. Februar
-2003
+7. April
+30. April
+19. April
 9. Mai
-2002
 28. Januar
-2002
-11. Juli
-2002
-27. August
-2002
-5. März
-2003
-7. Oktober
-2003
-5. Juni
-2002 B
-4. Februar
-2002
-4. Oktober
-2002 B
-8. Mai
-2002
-30. Juli
-2003
-8. Oktober
-2003
-26. September 2003 B
-5. August
-2002
-
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
 
 46
+
+In-Kraft-Treten
+
+2003
+2003
+2003
+2004 B
+2003
+2004
+2004 B
+2004 B
+2004
+2003
+2002 B
+2004
+2004 B
+2004
+2003
+2002
+2003 B
+2004
+2004
+2001
+2002
+2004
+2003
+2002
+2002 B
+2004
+2001
+2002 B
+2002
+2003
+2002 B
+2003
+2003
+2004
+2003 B
+2004
+2004
+2003
+2004
+2004
+2004 B
+2002
+2002
+
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+18. August
+5. September
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+14. September
+27. September
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+9. Juni
+5. September
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+13. September
+17. Mai
+11. Oktober
+25. August
+17. Mai
+6. Juli
+29. Juli
+18. Juli
+17. Mai
+17. Mai
 
 2004
 2004
@@ -2616,41 +2623,169 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
+Nigeria
+Norwegen
+Österreich*
+Panama
+Papua-Neuguinea
+Paraguay
+Philippinen
+Portugal
+Ruanda
+Salomoninseln
+Samoa
+St. Kitts und Nevis
+St. Lucia
+Schweden
+Schweiz
+Senegal
+Sierra Leone
+Slowakei*
+Slowenien*
+Spanien
 Südafrika
+Tansania
+Togo
 Trinidad und Tobago
+Tschad
 Tschechische Republik
+Tunesien
 Tuvalu
+Uganda
 Uruguay
 Vereinigte Arabische Emirate
 Vietnam
 
-4. September 2002
-13. Dezember 2002 B
-6. August
-2002
-19. Januar
-2004 B
-9. Februar
-2004
+24. Mai
 11. Juli
-2002
+27. August
+5. März
+7. Oktober
+1. April
+27. Februar
+15. Juli
+5. Juni
+28. Juli
+4. Februar
+21. Mai
+4. Oktober
+8. Mai
+30. Juli
+8. Oktober
+26. September
+5. August
+4. Mai
+28. Mai
+4. September
+30. April
 22. Juli
-2002
-
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
+13. Dezember
+10. März
+6. August
+17. Juni
+19. Januar
+20. Juli
+9. Februar
+11. Juli
+22. Juli
 
 *
 
 a
 
+In-Kraft-Treten
+
+2004
+2002
+2002
+2003
+2003
+2004
+2004
+2004
+2002 B
+2004 B
+2002
+2004 B
+2002 B
+2002
+2003
+2003
+2003 B
+2002
+2004
+2004
+2002
+2004
+2004
+2002 B
+2004
+2002
+2004
+2004 B
+2004 B
+2004
+2002
+2002
+
+22. August
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+30. Juni
+27. Mai
+13. Oktober
+17. Mai
+26. Oktober
+17. Mai
+19. August
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+2. August
+26. August
+17. Mai
+29. Juli
+20. Oktober
+17. Mai
+8. Juni
+17. Mai
+15. September
+17. Mai
+18. Oktober
+17. Mai
+17. Mai
+17. Mai
+
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
 2004
 2004
 2004
@@ -2664,7 +2799,7 @@ Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und 
 Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
 bezogen werden.
-Das Übereinkommen ist nicht auf die Färöerinsel und Grönland anwendbar.
+Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
 
 47
 

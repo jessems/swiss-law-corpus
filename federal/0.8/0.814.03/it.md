@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2004-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040517-it-pdf-a.pdf"
+version: "2004-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040803-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 8 giugno 2004)
+(Stato 12 ottobre 2004)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -312,9 +312,7 @@ iii) strategie per adempiere agli obblighi del presente paragrafo, tenendo
 conto delle valutazioni di cui in i) e ii),
 iv) misure volte a promuovere l’educazione, la formazione e la consapevolezza in relazione a dette strategie,
 v) un esame, ogni cinque anni, di dette strategie e della loro efficacia in
-relazione all’adempimento degli obblighi del presente paragrafo; i
-risultati di detti esami figureranno nei rapporti presentati in virtù
-dell’articolo 15,
+relazione all’adempimento degli obblighi del presente paragrafo; i risultati di detti esami figureranno nei rapporti presentati in virtù dell’articolo 15,
 vi) un calendario d’attuazione del piano d’azione, comprese le strategie e le
 misure in esso definite;
 
@@ -2251,7 +2249,7 @@ gestione dei rischi.
 
 Inquinanti organici persistenti
 
-Campo d'applicazione della convenzione il 17 maggio 2004
+Campo d’applicazione della convenzione il 3 agosto 2004
 Stati partecipanti
 
 Ratifica
@@ -2259,181 +2257,181 @@ Adesione (A)
 
 Antigua e Barbuda
 Armenia
+Australia*
 Austria*
 Azerbaigian
+Barbados
 Benin
 Bielorussia
 Bolivia
 Botswana*
+Brasile
 Canada*
+Ciad
 Corea (Nord)
 Costa d’Avorio
 Danimarcaa
 Dominica
+Ecuador
 Egitto
 Emirati Arabi Uniti
 Etiopia
 Figi
+Filippine
 Finlandia
 Francia
 Germania
 Ghana
 Giappone
+Gibuti
 Islanda
+Isole Cook
+Isole Salomone
 Lesotho
 Libano
 Liberia
 Lussemburgo
+Macedonia
 Mali
+Marocco
 Marshall, Isole
+Maurizio*
 Messico
-Nauru
-Norvegia
-Paesi Bassi
-Panama
-Papua Nuova Guinea
-Repubblica Ceca
-Ruanda
-Saint Lucia
-Samoa
-Senegal
-Sierra Leone
-Slovacchia*
-Sudafrica
+Moldova*
 
 10 settembre
 26 novembre
+20 maggio
 27 agosto
 13 gennaio
+7 giugno
 5 gennaio
 3 febbraio
 3 giugno
 28 ottobre
+16 giugno
 23 maggio
+10 marzo
 26 agosto
 20 gennaio
 17 dicembre
 8 agosto
+7 giugno
 2 maggio
 11 luglio
 9 gennaio
 20 giugno
+27 febbraio
 3 settembre
 17 febbraio
 25 aprile
 30 maggio
 30 agosto
+11 marzo
 29 maggio
+29 giugno
+28 luglio
 23 gennaio
 3 gennaio
 23 maggio
 7 febbraio
+27 maggio
 5 settembre
+15 giugno
 27 gennaio
+13 luglio
 10 febbraio
-9 maggio
-11 luglio
-28 gennaio
-5 marzo
-7 ottobre
-6 agosto
-5 giugno
-4 ottobre
-4 febbraio
-8 ottobre
-26 settembre
-5 agosto
-4 settembre
+7 aprile
 
 Entrata in vigore
 
 2003
 2003
+2004
 2002
+2004 A
 2004 A
 2004
 2004 A
 2003
 2002 A
+2004
 2001
+2004
 2002 A
 2004
 2003
 2003 A
+2004
 2003
 2002
 2003
 2001
+2004
 2002
 2004
 2002
 2003
 2002 A
+2004
 2002
+2004 A
+2004 A
 2002
 2003
 2002 A
 2003
+2004
 2003
+2004
 2003 A
+2004
 2003
-2002
-2002
-2002
-2003
-2003
-2002
-2002 A
-2002 A
-2002
-2003
-2003 A
-2002
-2002
+2004
 
 17 maggio
 17 maggio
+18 agosto
+17 maggio
+17 maggio
+5 settembre
+17 maggio
+17 maggio
+17 maggio
+17 maggio
+14 settembre
+17 maggio
+8 giugno
+17 maggio
+17 maggio
+17 maggio
+17 maggio
+5 settembre
+17 maggio
+17 maggio
+17 maggio
+17 maggio
+27 maggio
 17 maggio
 17 maggio
 17 maggio
 17 maggio
 17 maggio
+9 giugno
+17 maggio
+27 settembre
+26 ottobre
 17 maggio
 17 maggio
 17 maggio
 17 maggio
+25 agosto
 17 maggio
+13 settembre
 17 maggio
+11 ottobre
 17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
+6 luglio
 
 2004
 2004
@@ -2489,18 +2487,68 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mongolia
+Myanmar
+Nauru
+Nigeria
+Norvegia
+Paesi Bassi
+Panama
+Papua Nuova Guinea
+Paraguay
+Portogallo
+Repubblica Ceca
+Ruanda
+Saint Kitts e Nevis
+Saint Lucia
+Samoa
+Senegal
+Sierra Leone
+Slovacchia*
+Slovenia*
+Spagna
+Sudafrica
 Svezia
 Svizzera
+Tanzania
+Togo
 Trinidad e Tobago
+Tunisia
 Tuvalu
+Uganda
 Uruguay
 Vietnam
 Yemen
 
+30 aprile
+19 aprile
+9 maggio
+24 maggio
+11 luglio
+28 gennaio
+5 marzo
+7 ottobre
+1° aprile
+15 luglio
+6 agosto
+5 giugno
+21 maggio
+4 ottobre
+4 febbraio
+8 ottobre
+26 settembre
+5 agosto
+4 maggio
+28 maggio
+4 settembre
 8 maggio
 30 luglio
+30 aprile
+22 luglio
 13 dicembre
+17 giugno
 19 gennaio
+20 luglio
 9 febbraio
 22 luglio
 9 gennaio
@@ -2513,18 +2561,68 @@ a
 
 Entrata in vigore
 
+2004
+2004 A
+2002
+2004
+2002
 2002
 2003
+2003
+2004
+2004
+2002
 2002 A
+2004 A
+2002 A
+2002
+2003
+2003 A
+2002
+2004
+2004
+2002
+2002
+2003
+2004
+2004
+2002 A
+2004
+2004 A
 2004 A
 2004
 2002
 2004
 
+29 luglio
+18 luglio
+17 maggio
+22 agosto
 17 maggio
 17 maggio
 17 maggio
 17 maggio
+30 giugno
+13 ottobre
+17 maggio
+17 maggio
+19 agosto
+17 maggio
+17 maggio
+17 maggio
+17 maggio
+17 maggio
+2 agosto
+26 agosto
+17 maggio
+17 maggio
+17 maggio
+29 luglio
+20 ottobre
+17 maggio
+15 settembre
+17 maggio
+18 ottobre
 17 maggio
 17 maggio
 17 maggio
@@ -2536,10 +2634,35 @@ Entrata in vigore
 2004
 2004
 2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
 
-Dichiarazioni vedi qui appresso.
+Dichiarazioni, vedi qui appresso.
 Le dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese possono essere
 consultati nel sito Internet dell’Organizzazione delle Nazioni Unite http://untreaty.un.org/
 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
-La convenzione non si applica alle Isole Färöer e alla Groenlandia.
+La Conv. non si applica alle Isole Färöer e alla Groenlandia.
