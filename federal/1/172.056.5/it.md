@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Concordato intercantonale del 25 novembre 1994/15 marzo 2001 sugli appalti pubblici (CIAP)"
 short: "CIAP"
 lang: "it"
-version: "2004-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040224-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli appalti pubblici
 172.056.5
 
 (CIAP)
-dei 25 novembre 1994/15 marzo 2001 (Stato 24 febbraio 2004)
+dei 25 novembre 1994/15 marzo 2001 (Stato 1° giugno 2004)
 Conformemente alla decisione dell’Organo intercantonale per gli appalti pubblici (OiAp)
 e con l’approvazione dei membri della Conferenza svizzera dei direttori delle pubbliche
 costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA) del
@@ -255,7 +255,8 @@ b.
 
 c.
 
-autorità, nonché imprese pubbliche e private, dotate di diritti esclusivi o speciali, nei settori dell’erogazione dell’acqua, dell’energia, nonché dei
+autorità, nonché imprese pubbliche e private, dotate di diritti esclusivi o
+speciali, nei settori dell’erogazione dell’acqua, dell’energia, nonché dei
 trasporti, come pure delle telecomunicazioni. Sottostanno al presente
 concordato unicamente le commesse da esse aggiudicate in Svizzera,
 nell’esercizio di queste attività;
@@ -707,21 +708,27 @@ Zurigo
 Berna
 Obwaldo
 Friburgo
+Soletta
 Basilea Città
 Sciaffusa
 Appenzello Esterno
 San Gallo
+Turgovia
 Vallese
+Neuchâtel
 
 11 dicembre
 1 gennaio
 20 gennaio
 1 gennaio
+27 aprile
 1 gennaio
 15 aprile
 13 novembre
 1 gennaio
+17 marzo
 10 luglio
+4 novembre
 
 Entrata in vigore
 
@@ -729,9 +736,12 @@ Entrata in vigore
 2003
 2004
 2002
+2004
 2003
 2003
 2003
+2003
+2004
 2003
 2003
 
@@ -739,23 +749,29 @@ Entrata in vigore
 28 gennaio
 24 febbraio
 28 gennaio
+1 giugno
 28 gennaio
 6 maggio
 2 dicembre
 28 gennaio
+1 giugno
 5 agosto
+1 giugno
 
 200421
 2003
 200422
 2003
+200423
 2003
-200323
 200324
-2003
 200325
+2003
+200426
+200327
+200428
 
-Allegati26
+Allegati29
 
 21
 22
@@ -763,6 +779,9 @@ Allegati26
 24
 25
 26
+27
+28
+29
 
 10
 
@@ -776,9 +795,12 @@ Valori soglia e procedura per il settore non contemplato dai trattati internazio
 
 RU 2004 919
 RU 2004 919
+RU 2004 2613
 RU 2003 939
 RU 2003 4119
+RU 2004 2613
 RU 2003 2373
+RU 2004 2613
 Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 172.056.5
@@ -791,7 +813,7 @@ Valori soglia per il settore dei trattati internazionali
 a.
 
 Secondo il "Government Procurement Agreement" GPA (Accordo OMC
-relativo agli appalti pubblici)27
+relativo agli appalti pubblici)30
 
 Committente
 
@@ -831,7 +853,7 @@ di servizio
 (400 000)
 
 Secondo l’Accordo bilaterale tra la Comunità europea e la Confederazione
-svizzera28, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
+svizzera31, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
 
 Committente
 
@@ -896,8 +918,8 @@ esclusivo nel settore delle telecomunicazioni
 
 Comuni/Distretti
 
-27
-28
+30
+31
 
 RS 0.632.231.422
 RS 0.172.052.68
