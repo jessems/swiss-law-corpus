@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/20"
 title: "Ordonnance du 21 novembre 2001 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/20/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-20-20030101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/20/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-20-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le système informatisé de gestion et d’indexation de
 dossiers et de personnes de l’Office fédéral de la police
 (Ordonnance IPAS)
-du 21 novembre 2001 (Etat le 24 décembre 2002)
+du 21 novembre 2001 (Etat le 28 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 351octies, al. 8, du code pénal (CP)1,
@@ -43,10 +43,8 @@ déterminée;
 
 b.
 
-de traiter des données se rapportant à des personnes, des affaires et des
-dossiers de l’office par le canal INTERPOL et de traiter des données et
-des documents relatifs à l’identification de personnes, à la recherche de
-personnes disparues et aux documents d’identité;
+de traiter des données se rapportant à des personnes, des affaires et des dossiers de l’office par le canal INTERPOL et de traiter des données et des
+documents relatifs à l’identification de personnes, à la recherche de personnes disparues et aux documents d’identité;
 
 c.
 
@@ -98,24 +96,22 @@ droits d’accès aux dossiers et les indications relatives au prêt;
 c.
 
 «Affaires», où sont enregistrés la catégorie selon l’art. 5, al. 1, à laquelle
-appartiennent les dossiers, leur état d’avancement, ainsi que la personne
-en charge du dossier;
+appartiennent les dossiers, leur état d’avancement, ainsi que la personne en
+charge du dossier;
 
 d.
 
 «Contenu», où sont enregistrées les données détaillées relatives aux antécédents concernant les personnes physiques, les personnes morales et les
 objets.
 
-2 Les données spécifiques saisies dans les sous-catégories visées à l’al. 1 sont
-énumérées à l’annexe 1 (catalogue des données).
+2 Les données spécifiques saisies dans les sous-catégories visées à l’al. 1 sont énu-
 
+mérées à l’annexe 1 (catalogue des données).
 Art. 5
 
 Données traitées dans le système principal
 
-1 Sont traités dans les
-
-catégories suivantes du système principal les données et
+1 Sont traités dans les catégories suivantes du système principal les données et
 
 documents:
 a.2 relatifs aux personnes dont tous les éléments signalétiques, en particulier le
@@ -180,12 +176,10 @@ est répertoriée;
 
 c.
 
-la désignation des systèmes d’information de l’office dans lesquels une
-personne déterminée est répertoriée, à l’exception des systèmes visés à l’art.
-11 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police
-criminelle de la Confédération (LOC)3 et à l’art. 15 de la loi fédérale du
-21 mars 1997 instituant des mesures visant au maintien de la sûreté
-intérieure (LMSI)4.
+la désignation des systèmes d’information de l’office dans lesquels une personne déterminée est répertoriée, à l’exception des systèmes visés à l’art. 11
+de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération (LOC)3 et à l’art. 15 de la loi fédérale du 21 mars
+1997 instituant des mesures visant au maintien de la sûreté intérieure
+(LMSI)4.
 
 Art. 7
 
@@ -280,14 +274,8 @@ Communication de données
 Sous réserve des dispositions légales régissant les données signalétiques,
 INTERPOL, la recherche de personnes disparues et les documents d’identité,
 l’office peut, dans des cas particuliers et dans le cadre de l’entraide administrative,
-communiquer des informations enregistrées dans IPAS aux autorités suivantes, lorsqu’elles en ont besoin pour s’acquitter de leurs obligations légales:
-
-5
-6
-7
-
-4
-
+communiquer des informations enregistrées dans IPAS aux autorités suivantes,
+lorsqu’elles en ont besoin pour s’acquitter de leurs obligations légales:
 a.
 
 les autorités de police ou de poursuite pénale fédérales, cantonales et étrangères;
@@ -297,28 +285,35 @@ b.
 les bureaux centraux nationaux INTERPOL et le Secrétariat général
 d’INTERPOL;
 
-c.
-
-le service de l’Office fédéral des réfugiés compétent pour l’identification des
-requérants d’asile et des personnes à protéger;
-
+c.6 les services de l’Office fédéral des migrations compétents pour l’identification des requérants d’asile et des personnes à protéger, et pour l’accomplissement des tâches prévues par la loi fédérale du 26 mars 1931 sur le séjour et
+l’établissement des étrangers7 et la loi fédérale du 29 septembre 1952 sur
+l’acquisition et la perte de la nationalité8;
 d.
+5
+6
+7
+8
+9
 
-les services de l’Office fédéral des étrangers compétents pour l’accomplissement des tâches prévues par la loi fédérale du 26 mars 1931 sur le séjour et
-l’établissement des étrangers6 et la loi fédérale du 29 septembre 1952 sur
-l’acquisition et la perte de la nationalité7;
+4
 
-e.
-
-le service de l’OFJ compétent pour l’entraide judiciaire internationale;
+...9
 
 RS 120
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
 RS 142.20
 RS 141.0
+Abrogée par le ch. 10 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4813).
 
 Système informatisé de gestion et d’indexation de dossiers et de personnes de l’OFP
 
 361.2
+
+e.
+
+le service de l’OFJ compétent pour l’entraide judiciaire internationale;
 
 f.
 
@@ -341,6 +336,7 @@ autorités étrangères visées à l’art. 11 des données concernant des deman
 d’asile, des réfugiés ou des personnes provisoirement admises qu’après consultation
 de l’office fédéral compétent.
 2 L’office refuse la communication de données enregistrées dans IPAS si des intérêts
+
 prépondérants publics ou privés s’y opposent. Les données qui ne sont pas destinées
 à être communiquées doivent être signalées comme telles dans IPAS.
 3 Lors de toute communication de données enregistrées dans IPAS, le destinataire
@@ -350,8 +346,10 @@ les utiliser que dans le but en vue duquel elles lui ont été communiquées. Il
 prévenu des restrictions d’utilisation et du fait que l’office se réserve le droit
 d’exiger des informations sur l’utilisation qui aura été faite de ces données.
 4 La communication de données, ainsi que le destinataire, l’objet et le motif de cette
+
 communication doivent être enregistrés dans IPAS.
 5 L’office définit les modalités détaillées de la communication dans le règlement sur
+
 le traitement des données visé à l’art. 14.
 
 Section 3
@@ -371,56 +369,53 @@ droit.
 2 Le droit à la consultation, à la rectification et à la suppression des données s’exerce
 
 conformément aux dispositions de la loi fédérale du 19 juin 1992 sur la protection
-des données (LPD)8. L’art. 13 de l’ordonnance du 1er décembre 1986 concernant le
-Bureau central national INTERPOL Suisse9 est réservé s’agissant des données
-transmises par le canal INTERPOL. L’art. 14 LOC10 est réservé pour les inscriptions
-dans l’index de données relevant des compétences de la PJF.
+des données (LPD)10. L’art. 13 de l’ordonnance du 1er décembre 1986 concernant le
+Bureau central national INTERPOL Suisse11 est réservé s’agissant des données
 
-8
-9
 10
+11
 
 RS 235.1
 RS 351.21
-RS 360
 
 5
 
 361.2
 
-Art. 14
-
 Coordination et prestation de service de la police
+
+transmises par le canal INTERPOL. L’art. 14 LOC12 est réservé pour les inscriptions
+dans l’index de données relevant des compétences de la PJF.
+Art. 14
 
 Surveillance et responsabilité
 
-1 L’office
+1 L’office est responsable d’IPAS. Il édicte un règlement sur le traitement des don-
 
-est responsable d’IPAS. Il édicte un règlement sur le traitement des
-données enregistrées dans IPAS.
+nées enregistrées dans IPAS.
 2 Il nomme un service de contrôle. Celui-ci est chargé de gérer les droits d’accès à
 
-IPAS, de coordonner les données de l’index et de faire modifier ou effacer les
-données d’entente avec les personnes ayant effectué la saisie de ces données.
-3 Le Centre de service informatique du Département fédéral de justice et police (département) fournit les moyens informatiques nécessaires à l’exploitation d’IPAS.
+IPAS, de coordonner les données de l’index et de faire modifier ou effacer les données d’entente avec les personnes ayant effectué la saisie de ces données.
+3 Le Centre de service informatique du Département fédéral de justice et police
 
+(département) fournit les moyens informatiques nécessaires à l’exploitation d’IPAS.
 Art. 15
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 23 février 2000 sur
-l’informatique dans l’administration fédérale11.
+l’informatique dans l’administration fédérale13.
 Art. 16
 
 Durée de conservation des données
 
 1 Les données du système principal en relation avec des données dactyloscopiques
 
-mémorisées dans le système automatique d’identification des empreintes digitales (O
-du 21 nov. 2001 sur le traitement des données signalétiques, AFIS12) ou en relation
-avec des profils d’ADN mémorisés dans le système d’information fondé sur les profils d’ADN (O du 31 mai 2000 sur le système d’information fondé sur les profils
-d’ADN13) sont effacées en même temps que les données correspondantes qui sont
-stockées dans ces systèmes d’information.
+mémorisées dans le système automatique d’identification des empreintes digitales
+(O du 21 nov. 2001 sur le traitement des données signalétiques14) ou avec des profils
+d’ADN mémorisés dans le système d’information fondé sur les profils d’ADN (loi
+du 20 juin 2003 sur les profils d’ADN15) sont effacées en même temps que les
+données correspondantes qui sont stockées dans ces systèmes d’information.16
 2 Lors de l’effacement de profils d’ADN, les autres données relatives à la personne
 
 concernée, conservées dans IPAS, sont effacées si aucun autre matériel signalétique
@@ -435,36 +430,40 @@ serve plus aucune donnée signalétique de la personne concernée.
 d’identité» du système principal sont effacées après quinze ans.
 5 Les autres données du système principal sont effacées après dix ans.
 
+12
+13
+14
+15
+16
+
+6
+
+RS 360
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
+(RS 172.010.58).
+RS 361.3
+RS 363
+Nouvelle teneur selon l'art. 21 de l'O du 3 déc. 2004 sur les profils d'ADN (RS 363.1).
+
+Système informatisé de gestion et d’indexation de dossiers et de personnes de l’OFP
+
 Art. 17
+
+361.2
 
 Journalisation
 
 Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal.
-
-11
-12
-13
-
-6
-
-RS 172.010.58
-RS 361.3
-RS 361.1
-
-Système informatisé de gestion et d’indexation de dossiers et de personnes de l’OFP
-
 Art. 18
-
-361.2
 
 Archivage
 
 1 L’office propose aux Archives fédérales les données dont il n’a plus besoin ou qui
 
 sont destinées à l’effacement, accompagnées de tous les documents qui s’y rapportent.
-2 Les données et documents que les Archives fédérales jugent sans valeur archi-
+2 Les données et documents que les Archives fédérales jugent sans valeur archivisti-
 
-vistique sont détruits.
+que sont détruits.
 
 Section 4
 
@@ -475,12 +474,12 @@ Art. 19
 Modification du droit en vigueur
 
 Les ordonnances ci-après sont modifiées comme suit:
-1. Ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils
-d’ADN14
+1. Ordonnance du 31 mai 2000 sur le système d’information fondé
+sur les profils d’ADN17
 Art. 22
 Abrogé
-2. Ordonnance du 16 mars 1998 sur le Bureau de communication en matière de
-blanchiment d’argent15
+2. Ordonnance du 16 mars 1998 sur le Bureau de communication en matière
+de blanchiment d’argent18
 Art. 3, al. 1, let. c
 ...
 Art. 20
@@ -489,11 +488,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-14
-15
+17
+18
 
 RS 361.1
-RS 955.23. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362,
+2003 3687 annexe ch. II 6. RO 2004 4181 art. 30]. Voir actuellement l’O du 25 août 2004
+(RS 955.23).
 
 7
 
@@ -501,22 +502,49 @@ RS 955.23. La modification mentionnée ci-dessous est insérée dans ladite ordo
 
 Coordination et prestation de service de la police
 
-Annexe 116
+Annexe 119
 (art. 4, al. 2)
 
 Catalogue des données
 Système principal
-A. Catégorie «AFIS»
+A. Catégorie «AFIS» et «ADN»
 Sous-catégorie «Données de base» relative aux personnes physiques
-1. Numéro
-2. Nom
-3. Prénom
-4. Date de naissance
-5. Sexe
-6. Nationalité
-7. Adresse
-8. Lieu de naissance
-9. Lieu d’origine
+1.
+
+Numéro
+
+2.
+
+Nom
+
+3.
+
+Prénom
+
+4.
+
+Date de naissance
+
+5.
+
+Sexe
+
+6.
+
+Nationalité
+
+7.
+
+Adresse
+
+8.
+
+Lieu de naissance
+
+9.
+
+Lieu d’origine
+
 10. Noms des parents
 11. Etat civil
 12. Langue maternelle
@@ -527,288 +555,496 @@ Sous-catégorie «Données de base» relative aux personnes physiques
 (signes particuliers, taille, couleur des yeux, de la peau et des cheveux)
 17. Nom(s) d’emprunt et caractéristiques
 Sous-catégorie «Données de base» relative aux personnes morales
-1. Numéro
-2. Nom
-3. Siège
-4. Nationalité
-5. Forme juridique
-6. Informations du registre du commerce
-7. Nom des membres des organes dirigeants
-8. Adresse
-9. Autre(s) nom(s) et caractéristiques
-Sous-catégorie «Données de base» relative aux objets
-1. Numéro
-2. Nom de l’objet
-3. Description
-4. Dates relatives à l’événement
-16
+
+19
 
 8
 
-Mise à jour selon le ch. II 1 de l'O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4174).
+1.
+
+Numéro
+
+2.
+
+Nom
+
+3.
+
+Siège
+
+4.
+
+Nationalité
+
+5.
+
+Forme juridique
+
+Mise à jour selon le ch. II 1 de l’O du 29 nov. 2002 (RO 2002 4174) et l'art. 21 de l'O du
+3 déc. 2004 sur les profils d'ADN (RS 363.1).
 
 Système informatisé de gestion et d’indexation de dossiers et de personnes de l’OFP
 
+6.
+
+Informations du registre du commerce
+
+7.
+
+Nom des membres des organes dirigeants
+
+8.
+
+Adresse
+
+9.
+
+Autre(s) nom(s) et caractéristiques
+
 361.2
 
-5. Pays de provenance de l’information
-6. Caractéristiques
-7. Adresse
-Sous-catégorie «Dossiers» relative aux personnes physiques ou morales et aux objets
-1. Numéro
-2. Collaborateur ayant saisi le dossier
-3. Emplacement habituel (centre de documentation)
-4. Emplacement actuel (nom de l’emprunteur)
-5. Numéro de volume
-6. Informations sur les données de base liées au dossier
-7. Dates des documents du dossier
-8. Remarques
-Sous-catégorie «Affaires» relative aux personnes physiques ou morales et aux objets
-1. Numéro
-2. Type (entrée/sortie, autorité émettrice ou destinataire)
-3. Date de l’affaire
-4. Date de saisie et collaborateur responsable
-5. Autorité de l’identification
-6. Motif pour lequel la personne a été signalisée
-7. Date de l’identification
-8. Lieu de l’identification
-9. Priorité
-10. Délai
-11. Référence
-12. Catégorie
-13. Etat d’avancement de l’affaire (étape)
-14. Date de l’étape
-15. Collaborateur en charge de l’étape
-Sous-catégorie «Contenu» relative aux personnes physiques ou morales et aux objets
-1. Numéro de contrôle de processus (empreintes digitales et/ou ADN)
-2. Existence d’un profil d’ADN dans CODIS
-3. Type (informations sur les photographies, les empreintes digitales et les profils
-d’ADN disponibles)
-4. Remarques (questions et réponses liées à l’affaire)
-5. «Hit» (comparaisons effectuées, résultat)
-6. Mesures
-7. Remarques alternatives
+Sous-catégorie «Données de base» relative aux objets
+1.
 
+Numéro
+
+2.
+
+Nom de l’objet
+
+3.
+
+Description
+
+4.
+
+Dates relatives à l’événement
+
+5.
+
+Pays de provenance de l’information
+
+6.
+
+Caractéristiques
+
+7.
+
+Adresse
+
+Sous-catégorie «Dossiers» relative aux personnes physiques ou morales et
+aux objets
+1.
+
+Numéro
+
+2.
+
+Collaborateur ayant saisi le dossier
+
+3.
+
+Emplacement habituel (centre de documentation)
+
+4.
+
+Emplacement actuel (nom de l’emprunteur)
+
+5.
+
+Numéro de volume
+
+6.
+
+Informations sur les données de base liées au dossier
+
+7.
+
+Dates des documents du dossier
+
+8.
+
+Remarques
+
+Sous-catégorie «Affaires» relative aux personnes physiques ou morales et
+aux objets
+1.
+
+Numéro
+
+2.
+
+Type (entrée/sortie, autorité émettrice ou destinataire)
+
+3.
+
+Date de l’affaire
+
+4.
+
+Date de saisie et collaborateur responsable
+
+5.
+
+Autorité de l’identification
+
+6.
+
+Motif pour lequel la personne a été signalisée
+
+7.
+
+Date de l’identification
+
+8.
+
+Lieu de l’identification
+
+9.
+
+Priorité
+
+10. Délai
 9
 
 361.2
 
 Coordination et prestation de service de la police
 
+11. Référence
+12. Catégorie
+13. Etat d’avancement de l’affaire (étape)
+14. Date de l’étape
+15. Collaborateur en charge de l’étape
+Sous-catégorie «Contenu» relative aux personnes physiques ou morales et
+aux objets
+1.
+
+Numéro de contrôle de processus (empreintes digitales et/ou ADN)
+
+2.
+
+Existence d’un profil d’ADN dans le système d'information
+
+3.
+
+Type (informations sur les photographies, les empreintes digitales et les profils d’ADN disponibles)
+
+4.
+
+Remarques (questions et réponses liées à l’affaire)
+
+5.
+
+«Hit» (comparaisons effectuées, résultat)
+
+6.
+
+Mesures
+
+7.
+
+Remarques alternatives
+
+8.
+
+Informations relatives aux effacements
+
+9.
+
+Informations relatives au cas
+
+10. Données administratives
 B. Catégorie «Interpol»
 Sous-catégorie «Données de base» relative aux personnes physiques
-1. Numéro
-2. Nom
-3. Prénom
-4. Date de naissance
-5. Sexe
-6. Nationalité
-7. Adresse
-8. Lieu de naissance
-9. Lieu d’origine
+1.
+
+Numéro
+
+2.
+
+Nom
+
+3.
+
+Prénom
+
+4.
+
+Date de naissance
+
+5.
+
+Sexe
+
+6.
+
+Nationalité
+
+7.
+
+Adresse
+
+8.
+
+Lieu de naissance
+
+9.
+
+Lieu d’origine
+
 10. Nom des parents
 11. Etat civil
 12. Langue maternelle
 13. Documents d’identité
 14. Noms contrôlés/Identité établie
-15. Date de décès
-16. Signalement (signes particuliers, taille, couleur des yeux, de la peau et des cheveux)
-17. Nom(s) d’emprunt et caractéristiques
-18. Personne(s) faisant ménage commun avec la personne physique
-Sous-catégorie «Données de base» relative aux personnes morales
-1. Numéro
-2. Nom
-3. Siège
-4. Nationalité
-5. Forme juridique
-6. Informations du registre du commerce
-7. Nom des membres des organes dirigeants
-8. Adresse
-9. Autre(s) nom(s) et caractéristiques
-Sous-catégorie «Données de base» relative aux objets
-1. Numéro
-2. Nom de l’objet
-3. Description
-4. Dates relatives à l’événement
-5. Pays de provenance
-6. Caractéristiques
-7. Adresse
-Sous-catégorie «Dossiers» relative aux personnes physiques ou morales et aux objets
-1. Numéro
-2. Collaborateur ayant saisi le dossier
-3. Emplacement habituel (centre de documentation)
 10
 
 Système informatisé de gestion et d’indexation de dossiers et de personnes de l’OFP
 
 361.2
 
-4. Emplacement actuel (nom de l’emprunteur)
-5. Numéro de volume
-6. Informations sur les données de base liées au dossier
-7. Dates des documents du dossier
-8. Remarques
-Sous-catégorie «Affaires» relative aux personnes physiques ou morales et aux objets
-1. Numéro
-2. Type (entrée/sortie, autorité émettrice ou destinataire)
-3. Date de l’affaire
-4. Date de saisie et collaborateur responsable
-5. Autorité ayant effectué l’annonce
-6. Motif de l’annonce
-7. Date de l’annonce
-8. Lieu de l’annonce
-9. Priorité
+15. Date de décès
+16. Signalement (signes particuliers, taille, couleur des yeux, de la peau et des
+cheveux)
+17. Nom(s) d’emprunt et caractéristiques
+18. Personne(s) faisant ménage commun avec la personne physique
+Sous-catégorie «Données de base» relative aux personnes morales
+1.
+
+Numéro
+
+2.
+
+Nom
+
+3.
+
+Siège
+
+4.
+
+Nationalité
+
+5.
+
+Forme juridique
+
+6.
+
+Informations du registre du commerce
+
+7.
+
+Nom des membres des organes dirigeants
+
+8.
+
+Adresse
+
+9.
+
+Autre(s) nom(s) et caractéristiques
+
+Sous-catégorie «Données de base» relative aux objets
+1.
+
+Numéro
+
+2.
+
+Nom de l’objet
+
+3.
+
+Description
+
+4.
+
+Dates relatives à l’événement
+
+5.
+
+Pays de provenance
+
+6.
+
+Caractéristiques
+
+7.
+
+Adresse
+
+Sous-catégorie «Dossiers» relative aux personnes physiques ou morales et
+aux objets
+1.
+
+Numéro
+
+2.
+
+Collaborateur ayant saisi le dossier
+
+3.
+
+Emplacement habituel (centre de documentation)
+
+4.
+
+Emplacement actuel (nom de l’emprunteur)
+
+5.
+
+Numéro de volume
+
+6.
+
+Informations sur les données de base liées au dossier
+
+7.
+
+Dates des documents du dossier
+
+8.
+
+Remarques
+
+11
+
+361.2
+
+Coordination et prestation de service de la police
+
+Sous-catégorie «Affaires» relative aux personnes physiques ou morales et
+aux objets
+1.
+
+Numéro
+
+2.
+
+Type (entrée/sortie, autorité émettrice ou destinataire)
+
+3.
+
+Date de l’affaire
+
+4.
+
+Date de saisie et collaborateur responsable
+
+5.
+
+Autorité ayant effectué l’annonce
+
+6.
+
+Motif de l’annonce
+
+7.
+
+Date de l’annonce
+
+8.
+
+Lieu de l’annonce
+
+9.
+
+Priorité
+
 10. Délai
 11. Référence
 12. Catégorie
 13. Etat d’avancement de l’affaire (étape)
 14. Date de l’étape
 15. Collaborateur en charge de l’étape
-Sous-catégorie «Contenu» relative aux personnes physiques ou morales et aux objets
-1. Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs
-à la personne ou à l’objet)
+Sous-catégorie «Contenu» relative aux personnes physiques ou morales et
+aux objets
+1. Remarques (texte libre de 600 caractères avec antécédents et état de fait
+relatifs à la personne ou à l’objet)
 2. Remarques alternatives
-
-11
-
-A
-G
-
-Centrale d’engagement
-
-Division coordination
 
 12
 
-G
+13
 
+A
+A
 A
 
 A
-
+A
+––
+––
+––
+A
+A
 A
 
+A
+A
+––
+––
 ––
 
-G
+Mise à jour selon le ch. II 2 de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4174).
 
 A
-
 A
-
 A
-
-––
-
-––
-
-––
-
-A
-
-A
-
-Mise à jour selon le ch. II 2 de l'O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4174).
-
-A
-
-Commissariat criminalité générale
-
-17
-
-A
-
-Chef Division engagement et planification
 
 Police judiciaire fédérale
+Chef Division engagement et planification
+Commissariat criminalité générale
+Centrale d’engagement
 
+20
+
+A
+A
+G
+G
 G
 
-Bureau de communication en matière de blanchiment d’argent
+G
+G
+G
 
+A
+G
+––
+––
 ––
 
+A
+A
+A
+
+A
+A
+G
+G
+G
+
+A
+A
+A
+
+A
+A
+G
+G
 ––
-
-G
-G
-
-Section recherches/RIPOL
-
-Section documents d’identité
-
-A
-
-A
-
-A
-
-A
-
-Permanence 24 h
-
-G
-
-G
-
-G
-
-G
-
-––
-
-––
-
-––
-
-G
-
-A
-
-Contenu
-
-G
-
-A
-
-A
-
-A
-
-G
-
-G
-
-G
-
-A
-
-A
-
-G
-
-A
-
-A
-
-A
-
-––
-
-G
-
-G
-
-A
-
-A
 
 Dossiers
 
 Données
 de base
 
+Contenu
+
+Catégorie Interpol
 Affaires
 
 Données
@@ -816,13 +1052,14 @@ de base
 
 Dossiers
 
-Catégorie Interpol
-
 Catégorie AFIS
 
-Section AFIS
-
 Services
+Section AFIS
+Permanence 24 h
+Section recherches/RIPOL
+Section documents d’identité
+Bureau de communication en matière de blanchiment d’argent
 
 OFP
 
@@ -833,496 +1070,175 @@ A = Add (visualiser, introduire des données, modifier et effacer les données s
 
 Droits d’accès à IPAS
 
-Coordination et prestation de service de la police
+Ordonnance IPAS
 
+A
+A
+A
+
+A
+A
 G
-
-A
-
-A
-
-A
-
+G
 ––
-
-G
-
-G
-
-A
-
-A
 
 Affaires
 
-G
-
 A
-
 A
-
-A
-
-––
-
-––
-
-––
-
 A
 
 G
+A
+––
+––
+––
 
 Contenu
 
-Annexe 217
+Annexe 220
 (art. 9, al. 2)
 
 361.2
 
 G
 G
-
-Divisions enquêtes
-
-Division enquêtes préliminaires
-
-G
-
-Division Opérations
-
-13
-
 G
 G
-
-G
-
-Service des étrangers
-
-Management des informations et offices centraux
-
-G
-
-Analyse COrg/CEco/CGen
-
-Centre des appréciations de situation et des rapports
-
-G
-
-Commissariat EST
-G
-
-G
-
-Non-prolifération
-
-Commissariat OUEST
-
-G
-
-Service de renseignements
-
-Commissariat CENTRE
-
 G
 G
-
-Extrémisme
-
 G
-
-Lutte contre le terrorisme
+G
+G
+G
+G
+G
+G
+G
 
 Service d’analyse et de prévention
-
-G
-G
-
-Commissariat SysPol
-
-Officier d’enquêtes
-
-G
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-G
-
-G
-
-G
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-G
-
-G
-
-G
-
-G
-
-G
-
-Dossiers
-
-Catégorie Interpol
-Contenu
-
-Données
-de base
-
-Affaires
-
-Données
-de base
-
-Dossiers
-
-Catégorie AFIS
-
-Service de contrôle JANUS
-
-Service
-
-Ordonnance IPAS
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-G
-
-G
-
-G
-
-G
-
-G
-
-Affaires
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-––
-
-G
-
-Contenu
-
-361.2
-
-G
-G
-
+Lutte contre le terrorisme
+Extrémisme
+Service de renseignements
+Non-prolifération
+Commissariat EST
+Commissariat CENTRE
+Commissariat OUEST
+Analyse COrg/CEco/CGen
+Service des étrangers
+Centre des appréciations de situation et des rapports
+Management des informations et offices centraux
+Division Opérations
+Section Open Source Intelligence (OSINT)
 Section offices centraux
-
-Section préanalyse
-
-G
-A
-
-Documentation
-
-Service de contrôle d’IPAS
-
-Commissariat Sécurité des visiteurs étrangers et sûreté de l’aviation
 
 14
 
-––
-––
-
-Commissariat Sécurité des magistrats et des représentations étrangères G
 G
-
-––
-
 G
-
-A
-
-––
-
-––
-
-A
-
-Service des informations, des évaluations, de la protection et de la sé- G
-curité (DIAS)
-
-Service fédéral de sécurité
-
-Conseiller à la protection des données
-
 G
-
 G
-
-Service postal
-
-Etat-major
-
-A
-
-Gestion des dossiers
-
-Support
-
 G
-
+G
 ––
-
 ––
-
+––
+––
+––
+––
+––
+––
+––
 ––
 
 G
-
-A
-
 ––
-
 ––
-
-A
-
 ––
-
 ––
-
 ––
-
-G
-
-G
-
 ––
-
+––
+––
+––
+––
+––
+––
+––
+––
 ––
 
 G
-
+––
+––
 G
-
 G
-
 G
-
-G
-
-A
-
-G
-
-G
-
-A
-
-G
-
-G
-
-G
-
+––
+––
+––
+––
+––
+––
+––
+––
+––
 ––
 
 ––
-
+––
 ––
 
 G
-
-A
-
 ––
 
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+––
+––
+––
+––
+––
+––
+––
+––
+––
 ––
 
-A
+G
+G
+G
+G
+G
+G
 
 Dossiers
-
-Catégorie Interpol
-Contenu
 
 Données
 de base
 
+Contenu
+
+Catégorie Interpol
 Affaires
 
 Données
@@ -1332,45 +1248,54 @@ Dossiers
 
 Catégorie AFIS
 
-Section Open Source Intelligence (OSINT)
+Division coordination
+Service de contrôle JANUS
+Commissariat SysPol
+Officier d’enquêtes
+Divisions enquêtes
+Division enquêtes préliminaires
 
 Service
 
 Coordination et prestation de service de la police
 
 ––
-
 ––
-
+––
+––
+––
+––
+––
+––
+––
 ––
 
 G
-
-A
-
-––
-
-––
-
-A
+G
+G
+G
+G
+G
 
 Affaires
 
 ––
-
 ––
-
+––
+––
+––
+––
+––
+––
+––
 ––
 
 G
-
-A
-
+G
 ––
-
 ––
-
-A
+––
+––
 
 Contenu
 
@@ -1378,18 +1303,69 @@ Contenu
 
 15
 
-Division de la protection des informations et des objets
+G
 
 DDPS
+Division de la protection des informations et des objets
 
-Section extraditions
+––
+
+––
+
+G
 
 OFJ
+Section extraditions
 
-Service
+––
 
-Ordonnance IPAS
+––
 
+––
+––
+
+G
+
+––
+––
+
+G
+
+A
+––
+––
+A
+
+––
+
+G
+
+Etat-major
+Conseiller à la protection des données
+
+A
+––
+––
+A
+
+––
+
+A
+G
+G
+A
+
+Support
+Gestion des dossiers
+Service postal
+Documentation
+Service de contrôle d’IPAS
+
+Service fédéral de sécurité
+Service des informations, des évaluations, de la protection et de la sé- G
+curité (DIAS)
+Commissariat Sécurité des magistrats et des représentations étrangères G
+Commissariat Sécurité des visiteurs étrangers et sûreté de l’aviation
 G
 
 G
@@ -1399,9 +1375,6 @@ G
 ––
 
 ––
-
-––
-
 ––
 
 ––
@@ -1409,19 +1382,52 @@ G
 G
 
 G
+––
+––
+G
+
+G
+
+G
+
+G
+G
+
+G
+
+G
+
+A
+G
+G
+A
+
+G
 
 ––
 
 ––
+
+––
+––
+
+––
+
+G
+
+A
+––
+––
+A
 
 Dossiers
-
-Catégorie Interpol
-Contenu
 
 Données
 de base
 
+Contenu
+
+Catégorie Interpol
 Affaires
 
 Données
@@ -1431,15 +1437,45 @@ Dossiers
 
 Catégorie AFIS
 
+Section préanalyse
+
+Service
+
+Ordonnance IPAS
+
 ––
 
 ––
+
+––
+––
+
+––
+
+G
+
+A
+––
+––
+A
 
 Affaires
 
 ––
 
 ––
+
+––
+––
+
+––
+
+G
+
+A
+––
+––
+A
 
 Contenu
 
