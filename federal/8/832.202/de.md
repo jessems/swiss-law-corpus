@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV)"
 short: "UVV"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20010801-de-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20011201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20011201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.202
 
 (UVV)
-vom 20. Dezember 1982 (Stand am 24. Juli 2001)
+vom 20. Dezember 1982 (Stand am 4. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Unfallversicherungsgesetz (Gesetz/UVG)1
@@ -197,9 +197,7 @@ a.
 der nach der Bundesgesetzgebung über die AHV massgebende Lohn;
 
 b.16 Taggelder der obligatorischen Unfallversicherung, der Militärversicherung,
-der Invalidenversicherung (IV) und der Erwerbsersatzordnung sowie jene
-der Krankenkassen und privaten Kranken- und Unfallversicherer, die die
-Lohnfortzahlung ersetzen;
+der Invalidenversicherung (IV), der Erwerbsersatzordnung, jene der Krankenkassen und privaten Kranken- und Unfallversicherer, die die Lohnfortzahlung ersetzen sowie Entschädigungen einer kantonalen Mutterschaftsversicherung;
 c.
 
 Familienzulagen, die als Kinder-, Ausbildungs- oder Haushaltszulagen im
@@ -257,9 +255,7 @@ Verrenkungen von Gelenken;
 c.
 
 Meniskusrisse;
-
-Fassung gemäss Art. 11 der V vom 24. Jan. 1996 über die Unfallversicherung von
-arbeitslosen Personen (SR 837.171).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2001 (AS 2001 2887).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
@@ -2357,7 +2353,8 @@ Festsetzung der Prämien
 
 1 Der Versicherer muss dem Arbeitgeber die Netto-Prämiensätze für die Versiche-
 
-rung der Berufs- und Nichtberufsunfälle sowie die Zuschläge für Verwaltungskosten, für Unfallverhütung und gegebenenfalls für Teuerungszulagen und ratenweise Zahlung bekanntgeben.
+rung der Berufs- und Nichtberufsunfälle sowie die Zuschläge für Verwaltungskosten, für Unfallverhütung und gegebenenfalls für Teuerungszulagen und ratenweise
+Zahlung bekanntgeben.
 2 Nach Ablauf des Rechnungsjahres muss der Arbeitgeber dem Versicherer innert
 einer von diesem bestimmten Frist die zur Berechnung der endgültigen Prämienbeträge massgebenden Löhne melden.
 3 Hat der Arbeitgeber die für die Festsetzung der Prämien erforderlichen Angaben
@@ -2444,9 +2441,9 @@ wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
 Artikeln 14 und 16 der Verordnung vom 10. September 196989 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
-2 Für Publikationen nach Artikel 102a Absatz 5 des Gesetzes wird eine kosten-
+2 Für Publikationen nach Artikel 102a Absatz 5 des Gesetzes wird eine kostendec-
 
-deckende Gebühr erhoben.
+kende Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
@@ -2504,7 +2501,8 @@ Leistungen bei Unfall und Krankheit
 
 1 Erkrankt ein verunfallter Versicherter in einer Heilanstalt, so erbringt der Unfall-
 
-versicherer für die Dauer der stationären Behandlung der Unfallfolgen die Pflegeleistungen, Kostenvergütungen und Taggelder für die gesamte Gesundheitsschädigung. Der Krankenversicherer erbringt subsidiär die Taggelder, soweit keine Überversicherung besteht.
+versicherer für die Dauer der stationären Behandlung der Unfallfolgen die Pflegeleistungen, Kostenvergütungen und Taggelder für die gesamte Gesundheitsschädigung.
+Der Krankenversicherer erbringt subsidiär die Taggelder, soweit keine Überversicherung besteht.
 2 Verunfallt ein erkrankter Versicherter in einer Heilanstalt, so erbringt der Kran-
 
 kenversicherer für die Dauer der stationären Behandlung der Krankheit die versicherten Leistungen für die gesamte Gesundheitsschädigung. Der Unfallversicherer
@@ -3096,10 +3094,7 @@ Anhang 2113
 Taggeld-Berechnung
 Das Taggeld wird mit folgender verbindlichen Formel berechnet:
 versicherter Jahresverdienst
-__________________________
-
 × 80%
-
 365
 Beispiele
 a.
@@ -3108,6 +3103,8 @@ Monatslohn
 Grundlohn pro Monat
 13. Monatslohn
 Familienzulagen pro Monat
+
+b.
 
 Fr.
 Fr.
@@ -3131,7 +3128,9 @@ Fr.
 
 51 830.—
 
-Taggeld: _____________ × 80 % =
+51 830
+× 80 % =
+Taggeld:
 365
 
 Fr.
@@ -3163,28 +3162,15 @@ Fr.
 
 50 642.30
 
-Taggeld: _____________ × 80 % =
-365
-
 Fr.
 
 111.—
-
-Anzahl Tage: 22
-Total: 22 × 111.–
 
 Fr.
 
 2 442.—
 
-43 800.—
-3 650.—
-4 380.—
 __________
-
-51 830.–
-
-b.
 
 Stundenlohn
 Grundlohn pro Stunde
@@ -3192,21 +3178,32 @@ Familienzulagen pro Monat
 13. Monatslohn 8,33 %
 Arbeitszeit: 45 Stunden pro Woche
 
+Taggeld:
+
 Fr.
 Fr.
 
 18.25
 365.—
 
-__________
-
 50 642.30
+× 80 % =
+365
+
+Anzahl Tage: 22
+Total: 22 × 111.–
 
 113
 
 50
 
+43 800.—
+3 650.—
+4 380.—
+
 Fassung gemäss Ziff. II der V vom 15. Dez. 1997 (AS 1998 151).
+
+__________
 
 832.202
 
