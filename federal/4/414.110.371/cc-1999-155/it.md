@@ -4,8 +4,8 @@ sr: "414.110.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/155"
 title: "Ordinanza del Consiglio dei PF del 14 maggio 1998 sull'organizzazione del Politecnico federale di Zurigo (Ordinanza sull'organizzazione del PFZ)"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20011001-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,10 +13,11 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Politecnico federale di Zurigo
 (Ordinanza sull’organizzazione del PFZ)
-del 14 maggio 1998 (Stato 16 ottobre 2001)
+del 14 maggio 1998 (Stato 7 agosto 2001)
 
 Il Consiglio dei Politecnici federali,
-visto l’articolo 6 capoverso 2 lettera a dell’ordinanza del 13 gennaio 19931 sul settore dei PF,
+visto l’articolo 6 capoverso 2 lettera a dell’ordinanza del 13 gennaio 19931
+sul settore dei PF,
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -63,10 +64,9 @@ il vicepresidente della pianificazione e della logistica.
 professori ordinari.
 
 RU 1999 1178
+1
 [RU 1993 821, 1997 2495, 1999 704 n. I 10 1167 all. n. 3]. Vedi ora l’O del 6 dic. 1999
 (RS 414.110.3)
-
-1
 
 1
 
@@ -108,13 +108,12 @@ e.
 
 nomina i vicerettori e i delegati su proposta del membro della direzione previsto come loro superiore;
 
-f.
+f.2
 
-nomina i funzionari e assume gli impiegati fino alla classe 31.
+prende le decisioni che competono al datore di lavoro per il personale del
+PFZ.
 
-3 Essa collabora con gli organi dotati di diritti di partecipazione e procede in parti-
-
-colare, a intervalli regolari, a colloqui con l’assemblea della scuola.
+3 Essa collabora con gli organi dotati di diritti di partecipazione e procede in particolare, a intervalli regolari, a colloqui con l’assemblea della scuola.
 4 I dipartimenti sono subordinati alla direzione della scuola.
 
 Art. 5
@@ -132,7 +131,18 @@ Qualora istituisca una commissione di valutazione, questa comprende, di regola, 
 straordinari a professori ordinari.
 5 Gli altri membri della direzione della scuola gli sono subordinati.
 
+2
+
+2
+
+Nuovo testo giusta l’art. 65 n. 1 dell’O del 15 mar. 2001 sul personale del settore dei
+politecnici federali, in vigore dal 1° gen. 2002 (RS 172.220.113).
+
+Organizzazione del PFZ
+
 Art. 6
+
+414.110.371
 
 Rettore
 
@@ -140,13 +150,6 @@ Rettore
 
 affari accademici e promuove la collaborazione con altre università.
 2 Ha il potere di impartire istruzioni in materia ai dipartimenti.
-
-2
-
-Organizzazione del PFZ
-
-414.110.371
-
 3 Decide sull’impiego dei fondi che sono a disposizione per il suo settore.
 
 Art. 7
@@ -201,16 +204,15 @@ Nozione e compiti
 1 Il dipartimento è l’unità d’insegnamento e di ricerca. È suddiviso in istituti o labo-
 
 ratori, cattedre e unità logistiche interne.
-2 Il dipartimento costituisce l’unità organizzativa che riunisce i membri della scuola
-che operano in un determinato settore scientifico ai sensi degli articoli 2-6 nonché 8
-
 3
 
 414.110.371
 
 Scuola universitaria
 
-dell’ordinanza del 13 gennaio 19932 sul settore dei PF e assicura l’insegnamento, la
+2 Il dipartimento costituisce l’unità organizzativa che riunisce i membri della scuola
+che operano in un determinato settore scientifico ai sensi degli articoli 2–6 nonché 8
+dell’ordinanza del 13 gennaio 19933 sul settore dei PF e assicura l’insegnamento, la
 ricerca e i servizi nel settore interessato.
 3 Esso è responsabile in particolare degli studi di diploma e dei cicli di studi post
 lauream e gestisce l’insegnamento nel suo settore di specializzazione nell’ambito
@@ -234,7 +236,7 @@ c.
 
 Dipartimento di ingegneria meccanica e dei processi;
 
-d.3 Dipartimento di tecnologia dell’informazione e di elettrotecnica;
+d.4 Dipartimento di tecnologia dell'informazione e di elettrotecnica;
 e.
 
 Dipartimento di informatica;
@@ -290,18 +292,13 @@ Membri
 
 1 Un dipartimento comprende:
 
-2
+a.
 3
+4
 
 4
 
-a.
-
 i professori che gli sono attribuiti;
-
-b.
-
-gli altri docenti del dipartimento;
 
 RS 414.131
 Nuovo testo giusta il n. I dell'O del 12 lug. 2001, in vigore dal 1° ott. 2001 (RU 2001
@@ -310,6 +307,10 @@ Nuovo testo giusta il n. I dell'O del 12 lug. 2001, in vigore dal 1° ott. 2001 
 Organizzazione del PFZ
 
 414.110.371
+
+b.
+
+gli altri docenti del dipartimento;
 
 c.
 
@@ -329,8 +330,8 @@ Art. 14
 Organizzazione
 
 Il dipartimento è diretto da un organo composto di rappresentanti dei quattro gruppi
-che fanno parte dei PF conformemente all’articolo 13 capoverso 1 della legge del 4
-ottobre 19914 sui PF:
+che fanno parte dei PF conformemente all’articolo 13 capoverso 1 della legge del
+4 ottobre 19915 sui PF:
 a.
 
 in linea di massima, tutti i professori appartenenti al dipartimento come pure
@@ -369,7 +370,7 @@ diploma. La direzione disciplina i particolari.
 
 mano i relativi documenti.
 
-4
+5
 
 RS 414.110
 
@@ -438,8 +439,8 @@ Disciplina speciale per gli studenti di farmacia
 
 1 Gli studenti svizzeri devono superare gli esami conformemente all’ordinanza gene-
 
-rale del 19 novembre 19805 sugli esami federali per le professioni mediche e
-all’ordinanza del 16 aprile 19806 concernente gli esami dei farmacisti. Essi ottengono il diploma federale di farmacista.
+rale del 19 novembre 19806 sugli esami federali per le professioni mediche e
+all’ordinanza del 16 aprile 19807 concernente gli esami dei farmacisti. Essi ottengono il diploma federale di farmacista.
 2 Il capoverso 1 si applica anche agli studenti stranieri che adempiono le condizioni
 di cui all’articolo 16 dell’ordinanza generale sugli esami federali per le professioni
 mediche.
@@ -447,8 +448,8 @@ mediche.
 PF di farmacia, che non conferisce al titolare il diritto di dirigere una farmacia sul
 territorio svizzero.
 
-5
 6
+7
 
 6
 
@@ -553,7 +554,7 @@ delle agglomerazioni e protezione delle acque
 
 Art. 23
 
-dipl. DPL PFZ Architettura7
+dipl. DPL PFZ Architettura8
 
 Certificati didattici
 
@@ -567,27 +568,27 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-1 L’ordinanza del 14 settembre 19948 sull’organizzazione del PFZ è abrogata con ri-
+1 L’ordinanza del 14 settembre 19949 sull’organizzazione del PFZ è abrogata con ri-
 
 serva del capoverso 2 per il 1° ottobre 1998.
 2 Per il 1° ottobre 1999 sono abrogati: gli articoli 2 capoverso 1, 4 capoverso 2 let-
 
-tera c, 5 capoversi 2 lettera d e 3, 6 capoverso 5, 7 capoversi 2 lettera b e 4, 10 capoverso 1, la sezione 3 (art. 11-14), gli articoli 15 capoverso 4, 19 capoverso 2, 20 capoversi 2 secondo periodo e 4, 21 capoverso 2 come pure 22-25.
+tera c, 5 capoversi 2 lettera d e 3, 6 capoverso 5, 7 capoversi 2 lettera b e 4, 10 capoverso 1, la sezione 3 (art. 11–14), gli articoli 15 capoverso 4, 19 capoverso 2, 20 capoversi 2 secondo periodo e 4, 21 capoverso 2 come pure 22-25.
 Art. 25
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 1998.
 2 Gli articoli 2 capoverso 1, 4 capoversi 2 lettera d e 4, 5 capoverso 2, 6 capoverso 2,
-7 capoverso 2, 9-14, 16 capoverso 4, 20 capoverso 2, 21 capoversi 3 secondo periodo e 4 come pure 23 capoverso 1 entrano in vigore il 1° ottobre 1999.
-
-7
+7 capoverso 2, 9–14, 16 capoverso 4, 20 capoverso 2, 21 capoversi 3 secondo periodo e 4 come pure 23 capoverso 1 entrano in vigore il 1° ottobre 1999.
 
 8
+
+9
 
 8
 
 Introdotta dal n° I dell’O del Consiglio dei PF dell’8 lug. 1999, in vigore dal 1° ott. 1999
-(RU 1999 2473). Vale per gli studenti che iniziano gli studi post lauream dopo il 1° ott.
-1999 (n° II di detta modifica).
+(RU 1999 2473). Vale per gli studenti che iniziano gli studi post lauream dopo il
+1° ott. 1999 (n° II di detta modifica).
 [RU 1994 2069 2623]
