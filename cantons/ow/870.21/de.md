@@ -1,0 +1,38 @@
+---
+jurisdiction: "OW"
+number: "870.21"
+title: "Kantonsratsbeschluss über die Genehmigung der Vereinbarung über einen Baubeitrag an das Therapie- und Bildungszentrum Lehn"
+lang: "de"
+version: "1994-06-10"
+source: "https://www.lexfind.ch/tolv/65731/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12732"
+format: "pdf"
+---
+
+870.21
+Kantonsratsbeschluss
+über die Genehmigung der Vereinbarung über einen
+Baubeitrag an das Therapie- und Bildungszentrum
+Lehn
+vom 10. Juni 19941
+
+Der Kantonsrat des Kantons Obwalden,
+gestützt auf Artikel 18 und 21 des Sozialhilfegesetzes vom 23. Oktober
+19832,
+beschliesst:
+1. Der Vereinbarung mit dem Drogenforum Innerschweiz über die
+Ausrichtung eines Baubeitrages an das Therapie- und Bildungszentrum
+Lehn von Fr. 61 674.–3 wird zugestimmt.
+2. Die Hälfte dieses Betrages wird den Einwohnergemeinden nach Massgabe der Wohnbevölkerung gemäss eidgenössischer Volkszählung 1990
+als gebundene Ausgabe in Rechnung gestellt.
+3. Es wird ein entsprechender Nachtragskredit zum Staatsvoranschlag
+1994 bewilligt.
+4. Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+1
+2
+3
+
+LB XXIII, 60
+LB XVIII, 259
+LB XXIII, 58
