@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20010701-de-pdf-a.pdf"
+version: "2002-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20021127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20021127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
