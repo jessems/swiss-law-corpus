@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20020901-de-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20030301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 27. August 2002)
+vom 9. Dezember 1997 (Stand am 25. Februar 2003)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -39,8 +39,8 @@ SR 784.101.1
 3
 SR 784.104
 4
-Fassung der beiden letzten Sätze gemäss Ziff. I der V des BAKOM vom 20. November
-2001, in Kraft seit 1. Jan. 2002 (AS 2001 3130).
+Fassung der beiden letzten Sätze gemäss Ziff. I der V des BAKOM vom 20. Nov. 2001,
+in Kraft seit 1. Jan. 2002 (AS 2001 3130).
 
 1
 
@@ -56,9 +56,6 @@ Fernmeldediensten5
 
 5
 
-6
-7
-
 2
 
 1.
@@ -67,7 +64,7 @@ Technische und administrative Vorschriften für die Verzeichnisse der Teilnehmer
 
 2.
 
-Technische und administrative Vorschriften zur Dienstqualität der Grundversorgung (Ausgabe 2)6
+Technische und administrative Vorschriften zur Dienstqualität der Grundversorgung (Ausgabe 3)
 
 3.
 
@@ -77,7 +74,7 @@ Standortidentifikation der Notrufe (Ausgabe 6)
 4.
 
 Technische und administrative Vorschriften betreffend die Notifikation von
-Schnittstellen von Fernmeldenetzen (Ausgabe 2)
+Schnittstellen von Fernmeldenetzen (Ausgabe 3)
 
 5.
 
@@ -86,7 +83,7 @@ Technische und administrative Vorschriften betreffend den Gebührennachweis (Aus
 6.
 
 Technische und administrative Vorschriften betreffend die Eigenschaften
-von Schnittstellen der Grundversorgung (Ausgabe 1) 7
+von Schnittstellen der Grundversorgung (Ausgabe 2)
 
 7.
 
@@ -95,9 +92,7 @@ anrufenden Anschlusses (Ausgabe 1)
 
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR
 nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation,
-Zukunftstrasse 44, Postfach, 2501 Biel (AS 2001 3130, 2002 2673).
-Tritt am 1. Jan. 2003 in Kraft.
-Tritt am 1. Jan. 2003 in Kraft.
+Zukunftstrasse 44, Postfach, 2501 Biel (AS 2001 3130, 2002 2673 4226).
 
 Fernmeldedienste und Adressierungselemente
 
@@ -107,22 +102,22 @@ Anhang 2
 (Art. 2)
 
 Nationale Nummerierungspläne und technische und
-administrative Vorschriften zu den Adressierungselementen8
+administrative Vorschriften zu den Adressierungselementen6
 1.
 
-Nummerierungsplan E.164/1998 (Ausgabe 3)9
+Nummerierungsplan E.164/1998 (Ausgabe 3)7
 
 2.
 
-Nummerierungsplan E.164/2002 (Ausgabe 4)10
+Nummerierungsplan E.164/2002 (Ausgabe 4)8
 
 3.
 
-Nummerierungsplan F.6911
+Nummerierungsplan F.699
 
 4.
 
-Nummerierungsplan X.12112
+Nummerierungsplan X.12110
 
 5.
 
@@ -140,8 +135,8 @@ Technische und administrative Vorschriften über die Verwaltung der Kommunikatio
 
 8.
 
-Technische und administrative Vorschriften für die Aufteilung der E.164
-Nummern (Ausgabe 6)
+Technische und administrative Vorschriften betreffend die Aufteilung der
+E.164 Nummern (Ausgabe 7)
 
 9.
 
@@ -154,18 +149,21 @@ Rufnummern ohne formelle Zuteilung
 Nummerierungsplans E.164./2002 (Ausgabe 3)
 12. Technische und administrative Vorschriften betreffend die Kurznummern für
 die Auskunftsdienste über die Verzeichnisse (Ausgabe 2)
+13. Technische und administrative Vorschriften über die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain
+«.ch» untergeordnet sind
 
+6
+
+7
 8
-
 9
 10
-11
-12
 
 Der Text der nationalen Nummerierungspläne und der technischen und administrativen
 Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen werden beim
-Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (AS 1999 600
-2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673).
+Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (siehe AS
+1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673,
+2003 276 368).
 Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
 Von der Eidgenössischen Kommunikationskommission genehmigt am 20. Juni 2000
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
