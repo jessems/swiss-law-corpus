@@ -4,18 +4,16 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordinanza del 3 febbraio 1993 concernente l'organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+173.31
 Ordinanza
 concernente l’organizzazione e la procedura
 delle commissioni federali di ricorso e di arbitrato
-
-173.31
-
-del 3 febbraio 1993 (Stato 28 dicembre 2001)
+del 3 febbraio 1993 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 71a–71c della legge federale sulla procedura amministrativa1 (PA);
@@ -110,7 +108,14 @@ sidente o vicepresidente.
 3 Ove possibile, è nominato un presidente comune per le commissioni aventi un
 
 campo d’attività affine, in particolare in materia di assicurazioni sociali e di contribuzioni.
+
+2
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
 Art. 7
+
+173.31
 
 Nomina
 
@@ -118,12 +123,6 @@ Nomina
 
 delle commissioni e delle loro camere, su proposta del dipartimento competente
 secondo l’allegato 1.
-2
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
-173.31
-
 2 Il Consiglio federale provvede a una composizione equilibrata delle commissioni,
 
 in modo che siano equamente rappresentate le cerchie competenti nel campo di attività della commissione, le diversità linguistiche e regionali del Paese, come pure i
@@ -155,12 +154,6 @@ collaboratore e la retribuzione corrispondente alla prestazione non è applicabi
 fatto salvo l’articolo 2 capoverso 4, in base all’ordinanza del 2 marzo 19775 regolante le funzioni delle commissioni extraparlamentari, d’autorità e di delegazioni
 della Confederazione; le loro indennità sono calcolate secondo l’ordinanza del
 1° ottobre 19736 sulle indennità ai membri delle commissioni, ai periti e agli incaricati.
-4 Se un giudice a tempo pieno si dimette e viene nominato giudice a tempo parziale,
-
-la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
-5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni con-
-
-cernenti il rapporto di servizio dei giudici.
 
 3
 4
@@ -184,9 +177,13 @@ extraparlamentari (RS 172.311).
 
 173.31
 
-Art. 9
-
 Autorità giudiziarie federali
+
+4 Se un giudice a tempo pieno si dimette e viene nominato giudice a tempo parziale,
+la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
+5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni concernenti il rapporto di servizio dei giudici.
+
+Art. 9
 
 Camere
 
@@ -237,13 +234,8 @@ federale quale autorità di nomina.
 3 Le segreterie comprendono segretari giuristi e altre categorie di personale.
 4 Il rapporto di lavoro del personale delle segreterie è retto dalla LPers7 e dalle
 disposizioni di esecuzione.8 Se il numero dei ricorsi trattati in un anno da una commissione in una lingua ufficiale non giustifica l’assunzione di personale per una frazione determinata del tempo di lavoro settimanale, il Dipartimento può, per la lingua
-interessata, indennizzare secondo le necessità un segretario giurista nonché altre persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
-quella di un’altra commissione.9
-
 7
 8
-
-9
 
 4
 
@@ -251,15 +243,14 @@ RS 172.220.1
 Nuovo testo giusta il n. II 4 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
 della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
 (RS 172.220.111.2; RU 2001 3597).
-Per. introdotto dal n. I dell’O del 25 ago. 1993, in vigore dal 1° gen. 1994 (RU 1993
-2736). Retroattivamente applicabile dal 1° lug. 1993 per la Commissione federale della
-protezione dei dati e per la Commissione di ricorso dei PF (n. II di detta modificazione).
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
-Art. 12
-
 173.31
+
+interessata, indennizzare secondo le necessità un segretario giurista nonché altre persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
+quella di un’altra commissione.9
+Art. 12
 
 Segretari giuristi
 
@@ -289,7 +280,9 @@ Informazione
 
 1 La commissione informa il pubblico sulla sua giurisprudenza. Essa pubblica in
 
-particolare le decisioni di importanza fondamentale nella «Giurisprudenza delle autorità amministrative della Confederazione» oppure, d’intesa con la Cancelleria federale, su altri organi ufficiali e non ufficiali, che divulgano informazioni sulla giurisdizione amministrativa.
+particolare le decisioni di importanza fondamentale nella «Giurisprudenza delle
+autorità amministrative della Confederazione» oppure, d’intesa con la Cancelleria
+federale, su altri organi ufficiali e non ufficiali, che divulgano informazioni sulla giurisdizione amministrativa.
 2 I nomi delle persone che sono comparse come parti e hanno patrocinato esclusiva-
 
 mente interessi privati, nonché le indicazioni che consentono di identificare queste
@@ -306,7 +299,21 @@ federale (art. 16 OG).
 2 I presidenti delle commissioni procedono periodicamente, sotto la direzione del
 
 presidente più anziano, a scambi di opinioni sulle questioni d’interesse comune.
+
+9
+
+Per. introdotto dal n. I dell’O del 25 ago. 1993, in vigore dal 1° gen. 1994
+(RU 1993 2736). Retroattivamente applicabile dal 1° lug. 1993 per la Commissione
+federale della protezione dei dati e per la Commissione di ricorso dei PF (n. II di detta
+modificazione).
+
+5
+
+173.31
+
 Art. 15
+
+Autorità giudiziarie federali
 
 Sede
 
@@ -316,13 +323,7 @@ dipartimento.
 2 La sede è considerata come luogo di servizio per i giudici a tempo pieno e il personale delle segreterie. Di regola, essa è anche luogo di seduta.
 3 La sede è indicata nell’Annuario federale.
 
-5
-
-173.31
-
 Art. 16
-
-Autorità giudiziarie federali
 
 Contabilità
 
@@ -361,26 +362,27 @@ Prescrizioni particolari per le commissioni di arbitrato
 ricorso è sostituito dall’azione, il ricorrente dall’attore e l’istanza inferiore dal convenuto.
 2 Nella procedura davanti alle commissioni di arbitrato sono ammessi l’intervento
 accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale; in
-questo caso le commissioni procedono conformemente agli articoli 15, 24, 26 e 31
-della legge di procedura civile federale12.
-3 Gli atti scritti devono essere presentati in numero di copie sufficienti per la commissione e ogni controparte.
-4 Per il resto, le disposizioni legislative sulla procedura amministrativa sono valide
-per le commissioni di arbitrato (art. 7–43 PA); le disposizioni relative alla procedura
-di ricorso, che possono essere applicate per analogia in un procedimento giudiziario
 10
 11
-12
 
 6
 
 RS 311.0
 [CS 1 3]. Vedi ora l’art. 169 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101).
-RS 273
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
+questo caso le commissioni procedono conformemente agli articoli 15, 24, 26 e 31
+della legge di procedura civile federale12.
+3 Gli atti scritti devono essere presentati in numero di copie sufficienti per la com-
+
+missione e ogni controparte.
+4 Per il resto, le disposizioni legislative sulla procedura amministrativa sono valide
+
+per le commissioni di arbitrato (art. 7–43 PA); le disposizioni relative alla procedura
+di ricorso, che possono essere applicate per analogia in un procedimento giudiziario
 in prima istanza, valgono anche per le commissioni di arbitrato, in particolare gli
 articoli 51 capoversi 2 e 3, 52, 56, 57, 60 e 63–71 PA.
 Art. 20
@@ -417,17 +419,12 @@ Composizione richiesta per la decisione
 decide se il ricorso sarà giudicato, in qualità di giudice unico, da egli stesso o da un
 altro giudice autorizzato a questo scopo, oppure se la commissione giudicherà nella
 composizione di tre o cinque giudici.
-2 Se la commissione giudica nella composizione di tre o cinque giudici, il presidente
 
-designa i giudici che partecipano alla decisione e tra questi il giudice incaricato dell’istruzione.
-3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
-
-entro il quale presentare un’eventuale domanda di ricusazione. La decisione in
-merito spetta alla commissione nella composizione di tre giudici, senza il giudice ricusato (art. 10 cpv. 2 PA).
-
+12
 13
 14
 
+RS 273
 RS 172.010
 Per. introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3497).
@@ -436,9 +433,15 @@ Per. introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000
 
 173.31
 
-Art. 22
-
 Autorità giudiziarie federali
+
+2 Se la commissione giudica nella composizione di tre o cinque giudici, il presidente
+designa i giudici che partecipano alla decisione e tra questi il giudice incaricato dell’istruzione.
+3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
+entro il quale presentare un’eventuale domanda di ricusazione. La decisione in
+merito spetta alla commissione nella composizione di tre giudici, senza il giudice ricusato (art. 10 cpv. 2 PA).
+
+Art. 22
 
 Istruzione
 
@@ -479,13 +482,6 @@ Stesura e notificazione delle decisioni
 1 Prima della notificazione, il presidente della commissione esamina e approva, di
 
 regola autonomamente, i progetti di decisioni collegiali; può tuttavia sottoporre agli
-altri giudici, per via di circolazione degli atti, determinate questioni sollevate dalla
-stesura.
-2 La decisione menziona i nomi dei giudici che vi hanno partecipato e del segretario
-giurista competente; il segretario giurista firma la decisione con il presidente della
-commissione o della camera oppure con il giudice unico.
-3 Il termine di ricorso decorre dalla notificazione scritta.
-
 15
 
 8
@@ -494,9 +490,17 @@ RS 0.101
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
-Art. 26
-
 173.31
+
+altri giudici, per via di circolazione degli atti, determinate questioni sollevate dalla
+stesura.
+2 La decisione menziona i nomi dei giudici che vi hanno partecipato e del segretario
+
+giurista competente; il segretario giurista firma la decisione con il presidente della
+commissione o della camera oppure con il giudice unico.
+3 Il termine di ricorso decorre dalla notificazione scritta.
+
+Art. 26
 
 Spese processuali
 
@@ -528,18 +532,12 @@ Art. 29
 entrano in vigore il 1° marzo 1993, in quanto la loro esecuzione incomba al Consiglio federale e ai dipartimenti. Il Consiglio federale e i dipartimenti eseguono queste
 disposizioni con effetto dal 1° gennaio 1994; per la Commissione federale di ricorso
 dei PF e per la Commissione federale della protezione dei dati, con effetto dal 1° luglio 1993.17
-2 Le altre disposizioni concernenti l’organizzazione e la procedura entrano in vigore
-
-il 1° gennaio 1994; esse sono tuttavia applicabili dal 1° luglio 1993 per la Commissione di ricorso dei PF e per la Commissione federale della protezione dei dati.18
 
 16
 17
-18
 
 RS 172.041.0
 Nuovo testo del per. 2 giusta il n. I dell’O del 30 giu. 1993, in vigore al 1° lug. 1993
-(RU 1993 2079).
-Nuovo testo giusta il n. I dell’O del 30 giu. 1993, in vigore dal 1° lug. 1993
 (RU 1993 2079).
 
 9
@@ -547,6 +545,21 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 1993, in vigore dal 1° lug. 199
 173.31
 
 Autorità giudiziarie federali
+
+2 Le altre disposizioni concernenti l’organizzazione e la procedura entrano in vigore
+
+il 1° gennaio 1994; esse sono tuttavia applicabili dal 1° luglio 1993 per la Commissione di ricorso dei PF e per la Commissione federale della protezione dei dati.18
+
+18
+
+10
+
+Nuovo testo giusta il n. I dell’O del 30 giu. 1993, in vigore dal 1° lug. 1993
+(RU 1993 2079).
+
+173.31
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 Allegato 119
 (art. 1)
@@ -558,42 +571,43 @@ Dipartimento federale degli affari esteri
 Commissione di ricorso concernente le domande d’indennità nei confronti
 dell’estero
 Dipartimento federale dell’interno
-Commissione di ricorso SPF
+Commissione di ricorso PF
 Commissione di ricorso in materia di promovimento della ricerca
 Commissione di ricorso per la Fondazione Pro Helvetia
 Commissione di ricorso in materia di assicurazione per la vecchiaia, i superstiti e
 l’invalidità per le persone residenti all’estero
-Commissione di ricorso in materia di previdenza professionale per la vecchiaia,
-i superstiti e l’invalidità
-Commissione di ricorso in materia di elenco delle specialità dell’assicurazione
-malattia
+Commissione di ricorso in materia di prestazioni collettive dell’assicurazione per la
+vecchiaia e l’invalidità
+Commissione di ricorso in materia di previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Commissione di ricorso in materia di elenco delle specialità dell’assicurazione malattia
 Commissione di ricorso in materia di assicurazione contro gli infortuni
 Commissione di ricorso in materia di agenti terapeutici
 Dipartimento federale di giustizia e polizia
 Commissione di ricorso in materia di proprietà intellettuale
 Commissione di ricorso in materia di sorveglianza delle assicurazioni private
 Commissione di ricorso delle case da gioco
+Commissione di ricorso in materia di collocamento in vista d’adozione
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
 Commissione di ricorso DDPS
 Commissione di ricorso in materia di protezione civile
 
 19
 
-10
-
 Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti pubblici
-(RS 172.056.11), giusta il n. I dell’O del 17 giu. 1996 (RU 1996 1799), giusta il n. I
-dell’O del 6 ott. 1997 (RU 1997 2823), giusta il n. I dell’O del 19 dic. 1997
-(RU 1998 665), giusta l’art. 28 n. 2 dell’O del 25 nov. 1998 concernente l’accesso alla
-rete ferroviaria (RS 742.122), giusta il n. I dell’O del 31 mag. 1999 (RU 1999 3497),
-giusta il n. II dell’O del 22 nov. 2000 concernente la legge sulla responsabilità
-(RU 2000 2847), giusta il n. I dell’O del 24 ott. 2001, in vigore dal 1° dic. 2001
-(RU 2001 2747) e giusta il n. II 1 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3294).
+(RS 172.056.11), il n. I dell’O del 17 giu. 1996 (RU 1996 1799), il n. I dell’O del 6 ott.
+1997 (RU 1997 2823), il n. I dell’O del 19 dic. 1997 (RU 1998 665), l’art. 28 n. 2 dell’O
+del 25 nov. 1998 concernente l’accesso alla rete ferroviaria (RS 742.122), il n. I dell’O del
+31 mag. 1999 (RU 1999 3497), il n. II dell’O del 22 nov. 2000 concernente la legge sulla
+responsabilità (RU 2000 2847), il n. I dell’O del 24 ott. 2001(RU 2001 2747), il n. II 1
+dell’O del 17 ott. 2001 (RU 2001 3294), il n. I dell’O dell’11 set. 2002 (RU 2002 3635) e
+l’art. 25 dell’O del 29 nov. 2002 sul collocamento in vista d'adozione, in vigore dal 1°
+gen. 2003 (RS 211.221.36).
 
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+11
 
 173.31
+
+Autorità giudiziarie federali
 
 Dipartimento federale delle finanze
 Commissione di ricorso in materia di personale federale
@@ -612,66 +626,40 @@ Commissione di arbitrato relativa alla legge sulle ferrovie
 Cancelleria federale
 Commissione federale della protezione dei dati
 
-11
+12
 
 173.31
 
-Autorità giudiziarie federali
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 Allegato 2
 
 Abrogazione di altri atti legislativi
-1.
-
-Ordinanza del 1° aprile 198720 sulla Commissione federale di ricorso in
+1. Ordinanza del 1° aprile 198720 sulla Commissione federale di ricorso in
 materia di affitto
-
-2.
-
-Ordinanza del 1° ottobre 198421 concernente la Commissione federale di
-ricorso in materia di promovimento della ricerca
-
-3.
-
-Ordinanza del 15 giugno 198122 concernente la Commissione federale di
-ricorso per la Fondazione Pro Helvetia
-
-4.
-
-Ordinanza del 26 gennaio 197223 concernente la Commissione di ricorso
+2. Ordinanza del 1° ottobre 198421 concernente la Commissione federale
+di ricorso in materia di promovimento della ricerca
+3. Ordinanza del 15 giugno 198122 concernente la Commissione federale
+di ricorso per la Fondazione Pro Helvetia
+4. Ordinanza del 26 gennaio 197223 concernente la Commissione di ricorso
 dell’amministrazione militare federale
-
-5.
-
-Ordinanza del 12 novembre 198024 concernente la Commissione di ricorso
-in materia di protezione civile
-
-6.
-
-Ordinanza del 6 luglio 198325 su l’organizzazione e la procedura della Commissione delle scorte obbligatorie
-
-7.
-
-Regolamento dell’11 gennaio 195526 della Commissione di ricorso in materia di riserve di crisi
-
-8.
-
-Ordinanza del 3 settembre 197527 concernente diverse commissioni di
-ricorso (ODCR; Commissione federale di ricorso in materia d’assicurazione
-per la vecchiaia, i superstiti e l’invalidità per le persone residenti all’estero,
-Commissione federale di ricorso dell’alcool, Commissione federale di
-ricorso dei cereali e Commissione federale di ricorso in materia doganale)
-
-9.
-
-Ordinanza del 12 novembre 198428 concernente la Commissione federale di
+5. Ordinanza del 12 novembre 198024 concernente la Commissione di ricorso in
+materia di protezione civile
+6. Ordinanza del 6 luglio 198325 su l’organizzazione e la procedura della
+Commissione delle scorte obbligatorie
+7. Regolamento dell’11 gennaio 195526 della Commissione di ricorso in materia
+di riserve di crisi
+8. Ordinanza del 3 settembre 197527 concernente diverse commissioni di ricorso
+(ODCR; Commissione federale di ricorso in materia d’assicurazione per
+la vecchiaia, i superstiti e l’invalidità per le persone residenti all’estero,
+Commissione federale di ricorso dell’alcool, Commissione federale di ricorso dei
+cereali e Commissione federale di ricorso in materia doganale)
+9. Ordinanza del 12 novembre 198428 concernente la Commissione federale di
 ricorso in materia di previdenza professionale per la vecchiaia i superstiti e
 l’invalidità
-
 10. Ordinanza del 20 settembre 198229 concernente la Commissione federale di
-ricorso per la determinazione della regione di montagna e della zona prealpina collinare.
-11. Ordinanza del 17 marzo 198030 sulla Commissione superiore di ricorso in
-materia di contingentamento lattiero
+ricorso per la determinazione della regione di montagna e della zona prealpina
+collinare.
 
 20
 21
@@ -683,9 +671,6 @@ materia di contingentamento lattiero
 27
 28
 29
-30
-
-12
 
 [RU 1987 614]
 [RU 1984 1097]
@@ -697,6 +682,20 @@ materia di contingentamento lattiero
 [RU 1975 1642, 1976 991, 1978 447 2053 n. II, 1992 2351, 1993 208 1055 art. 13]
 [RU 1984 1444, 1990 604]
 [RU 1982 1729, 1991 1116 art. 12 n. 2]
+
+13
+
+173.31
+
+Autorità giudiziarie federali
+
+11. Ordinanza del 17 marzo 198030 sulla Commissione superiore di ricorso in
+materia di contingentamento lattiero
+
+30
+
+14
+
 [RU 1980 263]
 
 173.31
@@ -735,7 +734,7 @@ RS 172.041.0. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 173.110.1. Le modificazioni qui appresso sono inserite nel DF menzionato.
 RS 232.141. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
-13
+15
 
 173.31
 
@@ -769,7 +768,7 @@ Abrogato
 38
 39
 
-14
+16
 
 RS 232.161. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 412.104.7. Le modificazioni qui appresso sono inserite nell’O menzionata.
@@ -816,7 +815,7 @@ RS 510.30. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 641.101
 RS 642.211
 
-15
+17
 
 173.31
 
@@ -847,7 +846,7 @@ Art. 33 cpv. 2 primo periodo
 48
 49
 
-16
+18
 
 [RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24
 n. 2, 1993 879 all. 3 n. 15, 2609, 1996 2418. RU 2000 746 art. 37]
@@ -899,7 +898,7 @@ RU 1999 295 art. 7 lett. b]
 all. 3 n. 23, 1995 1978, 1996 2556, 1997 430 779. RU 1999 295 art. 4 lett. d]
 [RU 1973 895, 1987 2495. RU 1995 2017 art. 20 lett. b]
 
-17
+19
 
 173.31
 
@@ -928,7 +927,7 @@ Art. 15 cpv. 2 secondo periodo
 57
 58
 
-18
+20
 
 [RU 1957 465, 1972 517, 1983 765, 1987 2495. RU 1995 2017 art. 20 lett. c]
 [RU 1972 56 220, 1976 2042, 1980 355 n. i 2, 1981 362, 1987 2497, 1993 1462,
@@ -977,7 +976,7 @@ Art. 41 cpv. 1 secondo periodo, cpv. 3, 4 e 5 primo periodo
 [RU 1989 461, 1990 799, 1995 2047 4926 5639. RU 1995 5246 art. 16]
 [RU 1990 286 1059, 1991 1125, 1992 946 2049. RU 1993 1631 art. 47]
 
-19
+21
 
 173.31
 
@@ -1010,7 +1009,7 @@ Art. 7 primo periodo
 67
 68
 
-20
+22
 
 [RU 1990 303 1061, 1991 1128, 1992 949 2051. RU 1993 1649 art. 44]
 [RU 1990 46, 1991 434, 1993 879 all. 3 n. 35 1667, 1994 2064, 1996 777, 1998 6.
@@ -1059,7 +1058,7 @@ RS 916.472. Le modificazioni qui appresso sono inserite nell’O menzionata.
 all. 3 n. 42, 1994 1509, 1996 1743 2446. RU 1998 1624 art. 34]
 [RU 1983 2763, 1987 2542, 1989 1922, 1992 1312. RU 1993 2763 art. 5 cpv. 1]
 
-21
+23
 
 173.31
 
@@ -1097,7 +1096,7 @@ Rapporto
 74
 75
 
-22
+24
 
 [RU 1987 270 2551, 1990 1169. RU 1994 424 art. 5 cpv. 1]
 RS 981.1. Le modificazioni qui appresso sono inserite nell’O menzionata.

@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Verordnung vom 3. Februar 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rekurs- und Schiedskommissionen
 
 173.31
 
-vom 3. Februar 1993 (Stand am 28. Dezember 2001)
+vom 3. Februar 1993 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 71a–71c des Verwaltungsverfahrensgesetzes (VwVG)1,
@@ -132,7 +132,8 @@ Wahl
 
 1 Der Bundesrat wählt die Richter und, aus ihrer Mitte, die Präsidenten und Vizeprä-
 
-sidenten der Kommissionen und Kammern auf Antrag des nach dem Anhang 1 zuständigen Departements.
+sidenten der Kommissionen und Kammern auf Antrag des nach dem Anhang 1
+zuständigen Departements.
 2 Er
 
 sorgt für eine ausgewogene personelle Zusammensetzung, welche die im
@@ -251,8 +252,8 @@ das übrige Sekretariatspersonal nach Aufwand entschädigen, sofern keine Mögli
 4
 
 SR 172.220.1
-Fassung gemäss Anhang Ziff. II 4 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2; AS 2001
-3597).
+Fassung gemäss Anhang Ziff. II 4 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2;
+AS 2001 3597).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
@@ -467,7 +468,9 @@ Art. 23
 Mündlichkeit und Öffentlichkeit
 
 1 Kollegialentscheide werden in der Regel auf dem Zirkulationsweg getroffen.
-2 Der Präsident der Kommission oder Kammer oder der Einzelrichter ordnet mündliche und öffentliche Verhandlung an, soweit zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von Artikel 6 Ziffer 1 der Konvention vom 4. November 195016 zum Schutze der Menschenrechte und Grundfreiheiten zu beurteilen sind,
+2 Der Präsident der Kommission oder Kammer oder der Einzelrichter ordnet münd-
+
+liche und öffentliche Verhandlung an, soweit zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von Artikel 6 Ziffer 1 der Konvention vom 4. November 195016 zum Schutze der Menschenrechte und Grundfreiheiten zu beurteilen sind,
 und verkündet in diesem Fall den Entscheid öffentlich. Wenn eine Gefährdung der
 Staatssicherheit, der öffentlichen Ordnung oder der Sittlichkeit zu befürchten ist oder
 das Interesse eines Beteiligten es erfordert, kann der Präsident die Öffentlichkeit
@@ -478,7 +481,8 @@ Art. 24
 
 Ankündigung von mündlichen Verhandlungen
 
-Parteien, Auskunftspersonen, Zeugen und Sachverständige sind zu den Verhandlungen rechtzeitig, schriftlich und unter Androhung der Säumnisfolgen für den Fall unentschuldigten Ausbleibens vorzuladen.
+Parteien, Auskunftspersonen, Zeugen und Sachverständige sind zu den Verhandlungen rechtzeitig, schriftlich und unter Androhung der Säumnisfolgen für den Fall
+unentschuldigten Ausbleibens vorzuladen.
 Art. 25
 
 Abfassung und Eröffnung des Entscheids
@@ -488,9 +492,8 @@ Abfassung und Eröffnung des Entscheids
 die Entwürfe für Kollegialentscheide vor der Eröffnung selbständig; er kann jedoch
 bestimmte Fragen, welche die Abfassung aufwirft, auf dem Zirkulationsweg den
 anderen Richtern zur Mitprüfung unterbreiten.
-2 Im Entscheid werden die Richter, die mitgewirkt haben, und der zuständige juristi-
 
-sche Sekretär mit Namen genannt; der juristische Sekretär unterzeichnet den Ent16
+16
 
 8
 
@@ -500,7 +503,9 @@ Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
-scheid neben dem Präsidenten der Kommission oder Kammer oder neben dem Einzelrichter.
+2 Im Entscheid werden die Richter, die mitgewirkt haben, und der zuständige juristi-
+
+sche Sekretär mit Namen genannt; der juristische Sekretär unterzeichnet den Entscheid neben dem Präsidenten der Kommission oder Kammer oder neben dem Einzelrichter.
 3 Die Rechtsmittelfrist beginnt mit der schriftlichen Eröffnung.
 
 Art. 26
@@ -567,8 +572,8 @@ Rekurskommission für Forschungsförderung
 Rekurskommission für die Stiftung Pro Helvetia
 Rekurskommission der Alters-, Hinterlassenen- und Invalidenversicherung für die im
 Ausland wohnenden Personen
-Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge
+Rekurskommission für kollektive Leistungen der Alters- und Invalidenversicherung
+Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 Rekurskommission für die Spezialitätenliste in der Krankenversicherung
 Rekurskommission für die Unfallversicherung
 Rekurskommission für Heilmittel
@@ -576,16 +581,10 @@ Eidgenössisches Justiz- und Polizeidepartement
 Rekurskommission für geistiges Eigentum
 Rekurskommission für die Aufsicht über die Privatversicherung
 Rekurskommission für Spielbanken
+Rekurskommission für Adoptionsvermittlung
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 Rekurskommission VBS
 Rekurskommission für Zivilschutzangelegenheiten
-Eidgenössisches Finanzdepartement
-Personalrekurskommission
-Steuerrekurskommission
-Zollrekurskommission
-Alkoholrekurskommission
-Rekurskommission für das öffentliche Beschaffungswesen
-Rekurskommission für die Staatshaftung
 
 20
 
@@ -595,14 +594,22 @@ Bereinigt gemäss Art. 72 Ziff. 1 der V vom 11. Dez. 1995 über das öffentliche
 Beschaffungswesen (SR 172.056.11), Ziff. I der V vom 17. Juni 1996 (AS 1996 1799),
 vom 6. Okt. 1997 (AS 1997 2823), vom 19. Dez. 1997 (AS 1998 665), Art. 28 Ziff. 2 der
 Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122), Ziff. I der V vom
-31. Mai 1999 (AS 1999 3497, Ziff. II der V vom 22. Nov. 2000 (AS 2000 2847), Ziff. I
-der V vom 24. Okt. 2001 (AS 2001 2747) und Ziff. II 1 der V vom 17. Okt. 2001,
-in Kraft seit 1. Jan. 2002 (AS 2001 3294).
+31. Mai 1999 (AS 1999 3497), Ziff. II der V vom 22. Nov. 2000 (AS 2000 2847),
+Ziff. I der V vom 24. Okt. 2001 (AS 2001 2747), Ziff. II 1 der V vom 17. Okt. 2001
+(AS 2001 3294), Ziff. I der V vom 11. Sept. 2002 (AS 2002 3635) und Art. 25 der V vom
+29. Nov. 2002 über die Adoptionsvermittlung, in Kraft seit 1. Jan. 2003 (SR 211.221.36).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
+Eidgenössisches Finanzdepartement
+Personalrekurskommission
+Steuerrekurskommission
+Zollrekurskommission
+Alkoholrekurskommission
+Rekurskommission für das öffentliche Beschaffungswesen
+Rekurskommission für die Staatshaftung
 Eidgenössisches Volkswirtschaftsdepartement
 Rekurskommission EVD
 Rekurskommission für Wettbewerbsfragen
