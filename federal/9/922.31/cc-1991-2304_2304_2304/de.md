@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000301-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 922.31
 
 (VEJ)
-vom 30. September 1991 (Stand am 28. März 2000)
+vom 30. September 1991 (Stand am 29. August 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -561,4 +561,4 @@ Bundesinventar der eidgenössischen Jagdbanngebiete7
 10
 
 Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Es kann bei der EDMZ, 3003 Bern, bezogen werden. Dies gilt auch für seine
-Änderungen (siehe AS 1994 1902).
+Änderungen (siehe AS 1994 1902, 2000 2119).

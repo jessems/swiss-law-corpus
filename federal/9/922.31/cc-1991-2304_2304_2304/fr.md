@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000301-fr-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 28 mars 2000)
+du 30 septembre 1991 (Etat le 29 août 2000)
 
 Le Conseil fédéral suisse,
 vu l’article 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -692,7 +692,8 @@ Inventaire fédéral des districts francs fédéraux7
 7
 
 N’étant pas publiés au RO, cet inventaire et ses modifications ne figurent pas dans le
-présent recueil. Ils peuvent être commandés à l’EDMZ, 3003 Berne (voir RO 1994 1902).
+présent recueil. Ils peuvent être commandés à l’EDMZ, 3003 Berne (voir RO 1994 1902,
+2000 2119).
 
 11
 
