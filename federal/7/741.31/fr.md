@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV)"
 short: "OAV"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20010101-fr-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20010601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20010601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance des véhicules
 741.31
 
 (OAV)1
-du 20 novembre 1959 (Etat le 12 décembre 2000)
+du 20 novembre 1959 (Etat le 22 mai 2001)
 
 Le Conseil fédéral suisse,
 vu les articles 25, 64, 70, 3e alinéa, 72, 1er alinéa, 74, 5e alinéa, 76, 4e alinéa, 76a,
@@ -375,10 +375,6 @@ f.
 
 Pour une voiture de tourisme lourde, une autre voiture de tourisme;
 
-g.
-
-Pour un camion, un autre camion;
-
 Nouvelle teneur selon le ch. I de l’ACF du 5 sept. 1967, en vigueur depuis le 1er janv.
 1968 (RO 1967 1336 1532).
 RS 741.41
@@ -389,6 +385,9 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1e
 
 Assurance des véhicules
 
+g.24 Pour une voiture automobile lourde affectée au transport de
+choses une autre voiture automobile affectée au transport de
+choses;
 h.
 
 Pour un autocar, un autre autocar dont le nombre de places
@@ -409,43 +408,108 @@ Pour une machine de travail lourde ou légère, une autre machine de travail, et
 de travail;
 
 m. Pour une remorque, une autre remorque du même genre ou
-d’un genre semblable; pour les remorques affectées au transport de personnes, la lettre h s’applique par analogie.24
+d’un genre semblable; pour les remorques affectées au transport de personnes, la lettre h s’applique par analogie.25
 5 Pour de justes motifs, l’autorité peut déroger au 4e alinéa lorsqu’une
 attestation d’assurance est présentée pour le véhicule de remplacement; une attestation d’assurance n’est toutefois pas nécessaire pour
 les remorques ne servant pas au transport de personnes.
 
+6 Dans les cas de rigueur justifiés,
+
+l’autorité peut autoriser qu’une
+voiture de tourisme ou un minibus sans tachygraphe serve de véhicule
+de remplacement, lorsqu’un véhicule automobile léger ou une voiture
+de tourisme lourde affecté au transport professionnel de personnes
+n’est pas utilisable pour cause d’avarie ou de réparation. Dans ce cas,
+la tenue du livret de travail se fonde sur l’art. 18, al. 4, de
+l’ordonnance du 6 mai 1981 sur la durée du travail et du repos des
+conducteurs professionnels de véhicules légers affectés au transport de
+personnes et de voitures de tourisme lourdes26 ainsi que sur l’art. 15,
+al. 1, de l’ordonnance du 19 juin 1995 sur les chauffeurs27.28
 Art. 10
 Procédure, délai
+
+24
+25
+
+26
+27
+28
 
 1 L’autorisation d’utiliser un véhicule de remplacement n’est délivrée
 que si le permis de circulation du véhicule à remplacer est remis a
 l’autorité.
-2 L’autorisation sera limitée à trente jours au plus. Elle peut être délivrée toutefois pour une durée supérieure ou être prolongée s’il est présenté une attestation d’assurance pour le véhicule de remplacement.
-3 A l’expiration du délai, l’autorisation sera restituée immédiatement à
-l’autorité. Si le détenteur ne se conforme pas à cette obligation, l’autorité prendra les mesures qui s’imposent.
-4 L’autorité peut délivrer une autorisation générale d’utiliser des véhicules de remplacement, aux entreprises qui disposent d’un certain
-nombre de véhicules ainsi que de leurs propres véhicules de remplacement, aux conditions que fixera le Département fédéral de l’environnement, des transports, de l’énergie et de la communication25.26
 
-24
-
-25
-
-26
-
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
 Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
 1995 (RS 741.41).
-Nouvelle expression selon l’art. 1er ch. 6 de l’O du 22 juin 1998, en vigueur depuis le
-1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Introduit par l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et
-des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977 (RS 741.51).
+RS 822.222
+RS 822.221
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001 (RO 2001
+1383).
 
 7
 
 741.31
 
 Circulation routière
+
+2 L’autorisation sera limitée à trente jours au plus. Elle peut être délivrée toutefois pour une durée supérieure ou être prolongée s’il est présenté une attestation d’assurance pour le véhicule de remplacement.
+3 A l’expiration du délai, l’autorisation sera restituée immédiatement à
+l’autorité. Si le détenteur ne se conforme pas à cette obligation, l’autorité prendra les mesures qui s’imposent.
+4 ...29
+
+Art. 10a30
+
+Autorisation générale d’utiliser des véhicules
+de remplacement
+
+1 L’autorité peut délivrer des autorisations générales d’utiliser des vé-
+
+hicules de remplacement à des entreprises qui disposent de leurs propres véhicules de remplacement. Une autorisation générale d’utiliser
+un véhicule de remplacement doit être délivrée lorsque plusieurs détenteurs individuels disposent d’un véhicule de remplacement commun
+et appartiennent à une organisation qu’ils utilisent conjointement, par
+exemple à un centre d’appel de taxis. L’autorisation doit être limitée à
+une année et peut être chaque fois prolongée d’un an.
+2 L’autorisation est délivrée:
+
+a.
+
+si le véhicule de remplacement présente toutes les garanties de
+sécurité, et
+
+b.
+
+si le dernier contrôle officiel du véhicule de remplacement effectué en cas de délivrance ou de prolongation de
+l’autorisation n’est pas antérieur au dernier contrôle officiel
+effectué pour l’immatriculation ordinaire.
+
+3 Les numéros des plaques de contrôle et la marque du ou des véhicu-
+
+les à remplacer doivent être inscrits dans le permis de circulation pour
+véhicules de remplacement ou dans une annexe au permis de circulation. Lorsqu’un véhicule de remplacement est attribué à plusieurs détenteurs individuels, il y a lieu d’inscrire l’appellation de l’organisation qu’ils utilisent conjointement, par exemple celle d’un centre
+d’appel de taxis.
+4 Le permis de circulation pour véhicules de remplacement n’est vala-
+
+ble qu’à la condition que le conducteur en soit porteur, en plus du
+permis de circulation du véhicule remplacé.
+
+29
+
+30
+
+8
+
+Introduit par l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et
+des véhicules à la circulation routière (RS 741.51). Abrogé par le ch. I de l’O du 11 avril
+2001 (RO 2001 1383).
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001 (RO 2001
+1383).
+
+Assurance des véhicules
+
+741.31
 
 Chapitre deuxième: Conditions particulières
 I. Risques spéciaux
@@ -456,12 +520,12 @@ de risques
 1
 Une autorisation officielle, qui sera annotée dans le permis de circulation, est nécessaire pour effectuer, au moyen d’un véhicule automobile ou d’une remorque, des transports de marchandises dangereuses,
 qui nécessitent une garantie d’assurance plus élevée, selon l’article 12
-de la présente ordonnance. L’autorisation n’est délivrée que si le risque spécial est annoté dans l’attestation d’assurance.27
+de la présente ordonnance. L’autorisation n’est délivrée que si le risque spécial est annoté dans l’attestation d’assurance.31
 2 Les voitures automobiles comprenant plus de neuf places, siège du
 
 conducteur inclus, ne seront admises à circuler que si l’attestation
 d’assurance mentionne pour le moins autant de places qu’en comprend
-le véhicule.28
+le véhicule.32
 3 L’assureur ne peut opposer au lésé l’absence d’une garantie contractuelle pour les risques spéciaux mentionnés dans le présent article.
 
 Art. 12
@@ -471,21 +535,19 @@ dangereuses
 
 1 Pour les véhicules automobiles et les trains routiers transportant des
 marchandises dangereuses, la garantie d’assurance sera d’au moins 6
-millions de francs par événement, pour l’ensemble des dommages corporels et matériels.29 Les dommages corporels seront couverts par
-priorité.30
+millions de francs par événement, pour l’ensemble des dommages corporels et matériels.33 Les dommages corporels seront couverts par
+priorité.34
 2 Sauf disposition contraire du contrat d’assurance, la garantie spéciale
 prévue au 1er alinéa n’est accordée que si le dommage a été effectivement causé par les propriétés dangereuses des marchandises transportées.
 3 La liste des marchandises dangereuses est établie par le Conseil fédé-
 
 ral.
 
-27
-28
-29
+31
+32
+33
 
-30
-
-8
+34
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 25 mars 1998, en vigueur depuis le
 1er mai 1998 (RO 1998 1188).
@@ -496,9 +558,11 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1975 1857).
 
-Assurance des véhicules
+9
 
 741.31
+
+Circulation routière
 
 II. Plaques interchangeables
 Art. 13
@@ -513,12 +577,12 @@ mément aux dispositions suivantes.
 sera attribué qu’aux véhicules ayant le même détenteur et dont le lieu
 de stationnement se trouve dans le même canton. Des plaques interchangeables seront délivrées pour deux véhicules au plus et il est interdit d’utiliser, pour un véhicule, plus d’une plaque interchangeable
 ou plus d’un jeu de telles plaques; ces restrictions ne s’appliquent pas
-aux voitures automobiles de travail et aux remorques.31
+aux voitures automobiles de travail et aux remorques.35
 3 Une plaque interchangeable ou un jeu de plaques interchangeables ne
 
 peut être attribué qu’à des véhicules automobiles d’une part, ou à des
 remorques d’autre part, si ces véhicules peuvent en outre circuler avec
-des plaques du même genre.32
+des plaques du même genre.36
 4 Un permis de circulation distinct doit être délivré pour chaque véhi-
 
 cule auquel sont attribuées des plaques interchangeables.
@@ -546,20 +610,20 @@ d’assurance sera présentée.
 3 L’assureur ne peut opposer aux lésés l’emploi simultané de plusieurs
 véhicules automobiles auxquels est attribué un jeu de plaques inter-
 
-31
+35
 
-32
+36
+
+10
 
 Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
 (RS 741.51).
 Nouvelle teneur selon le ch. I de l’ACF du 5 sept. 1967, en vigueur depuis le 1er janv.
 1968 (RO 1967 1336 1532).
 
-9
+Assurance des véhicules
 
 741.31
-
-Circulation routière
 
 changeables; il a toutefois la possibilité, dans les cas de ce genre, de
 recourir contre le détenteur.
@@ -570,7 +634,7 @@ Cas
 d’application
 
 1 Seront immatriculés provisoirement les véhicules automobiles dont
-le lieu de stationnement ne se trouve en Suisse que pour une durée limitée ou qui n’y séjournent plus que pour peu de temps.33
+le lieu de stationnement ne se trouve en Suisse que pour une durée limitée ou qui n’y séjournent plus que pour peu de temps.37
 2 Les véhicules non dédouanés, dont le détenteur n’est pas au bénéfice
 
 des privilèges et immunités diplomatiques, ne peuvent être immatriculés qu’à titre provisoire et seulement avec l’accord des autorités
@@ -597,26 +661,26 @@ durée de validité d’une immatriculation provisoire expire pendant un
 séjour à l’étranger, les autorités douanières peuvent, en cas de retour
 au pays, autoriser l’utilisation du véhicule pendant 48 heures au
 maximum, à la condition que soit conclue une assurance-frontière au
-sens de l’article 45 de la présente ordonnance.34
+sens de l’article 45 de la présente ordonnance.38
 4 Pendant la durée de l’immatriculation provisoire, le véhicule est ré-
 
 puté avoir son lieu de stationnement sur le territoire du canton qui était
-compétent pour délivrer le permis. Toutefois, la compétence de pro33
+compétent pour délivrer le permis. Toutefois, la compétence de pro37
 
-34
-
-10
+38
 
 Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
 (RS 741.51).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1975 1857).
 
-Assurance des véhicules
+11
 
 741.31
 
-longer l’immatriculation provisoire appartient au canton sur le territoire duquel le véhicule serait nouvellement stationné.35
+Circulation routière
+
+longer l’immatriculation provisoire appartient au canton sur le territoire duquel le véhicule serait nouvellement stationné.39
 5 Avant de délivrer le permis, l’autorité peut exiger le paiement des
 
 émoluments et de l’impôt dû pour toute la durée du permis ou des sûretés équivalentes. Des cautions supplémentaires ne sauraient être demandées.
@@ -628,13 +692,13 @@ de contrôle
 1 Pour les véhicules automobiles immatriculés provisoirement, l’auto-
 
 rité délivrera des plaques spéciales, conformes à l’annexe 2, lettre A,
-de la présente ordonnance.36 La validité des plaques de contrôle échoit
+de la présente ordonnance.40 La validité des plaques de contrôle échoit
 en même temps que celle du permis de circulation. Il n’est pas nécessaire de les restituer à l’autorité qui les a délivrées, lorsque la durée de
 l’immatriculation provisoire, indiquée dans le permis de circulation,
 est échue; toutefois, elles seront saisies d’office en cas d’usage abusif.
 2 Chaque plaque est munie d’une vignette de contrôle conforme à
 l’annexe 2, lettre B, de la présente ordonnance; la vignette de contrôle
-indique l’année et le mois à la fin desquels expire la validité de l’immatriculation provisoire.37
+indique l’année et le mois à la fin desquels expire la validité de l’immatriculation provisoire.41
 
 Art. 19
 1 Pour obtenir l’immatriculation provisoire, le détenteur doit remettre à
@@ -651,79 +715,99 @@ l’immatriculation provisoire, indiquée dans le permis de circulation.
 permis de circulation, l’assureur annonce la suspension ou la cessation
 de l’assurance, l’autorité prend les mesures appropriées pour saisir le
 permis et les plaques.
-5 ...38
+5 ...42
 
-35
-36
-37
-38
+39
+40
+41
+42
+
+12
 
 Nouvelle teneur selon le ch. II de l’O du 15 avril 1987 (RO 1987 628).
 Nouvelle teneur selon le ch. II de l’O du 15 avril 1987 (RO 1987 628).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
 Abrogé par le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
 
-11
+741.31
+
+Assurance des véhicules
+
+IV. Permis à court terme
+Art. 2043
+Délivrance
+
+1 Sur la demande de personnes domiciliées en Suisse, il est délivré des
+
+permis à court terme pour des véhicules automobiles ou des remorques
+présentant toutes les garanties de sécurité.
+2 Le requérant doit confirmer que le véhicule présente toutes les ga-
+
+ranties de sécurité. L’autorité peut contrôler elle-même la sécurité de
+fonctionnement ou exiger une attestation établie par un atelier de réparation qu’elle a agréé.
+3 L’autorité peut exiger du requérant qu’il présente d’autres documents, tels que le permis de circulation ou le rapport d’expertise. Elle
+peut exiger le dépôt d’une caution appropriée permettant de garantir
+les frais occasionnés lorsque les plaques de contrôle ne sont pas restituées dans les délais.
+4 Les permis à court terme sont établis pour une durée de 24, 48, 72 ou
+
+96 heures.
+5 Les plaques de contrôle délivrées avec le permis à court terme doi-
+
+vent être restituées ou envoyées par la poste à l’autorité compétente au
+plus tard à l’expiration de la validité du permis.
+6 Les détenteurs qui n’observent pas les conditions liées à l’usage du
+permis à court terme peuvent se voir refuser ultérieurement la délivrance de tels permis.
+
+Art. 20a44
+
+Usage
+
+1 Les véhicules au bénéfice d’un permis à court terme ne peuvent ser-
+
+vir qu’à des transports non rémunérés et ne doivent pas être donnés en
+location; huit personnes au plus outre le conducteur peuvent y prendre
+place.
+2 Les permis à court terme ne peuvent être utilisés pour:
+
+43
+44
+
+a.
+
+le transport de marchandises dangereuses, pour lequel il est
+exigé une garantie d’assurance plus élevée en vertu de l’art.
+12;
+
+b.
+
+les transports de choses au moyen de véhicules automobiles
+lourds ou de remorques dont le poids total excède 3500 kg,
+sauf pour les transports visés à l’art. 24, al. 4, let. a et b, et 5.
+
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001 (RO 2001
+1383).
+
+13
 
 741.31
 
 Circulation routière
 
-IV. Permis à court terme
-Art. 20
-Délivrance
-et usage
-des permis
-à court terme
-
-1 Sur demande, il sera délivré des permis à court terme pour des véhi-
-
-cules automobiles ou des remorques dont l’état de sécurité offre une
-garantie suffisante.
-2 Le véhicule au bénéfice d’un tel permis ne peut servir qu’à des transports non rémunérés et ne doit pas être donné en location. Huit personnes au plus peuvent y prendre place; en outre, des marchandises
-dangereuses, pour le transport desquelles il est exigé une garantie
-d’assurance plus élevée selon l’article 12 de la présente ordonnance,
-ne peuvent être chargées sur un tel véhicule.
-3 Les permis à court terme seront établis pour une durée de 24, 48 ou
-
-72 heures. Pour de justes motifs, l’autorité pourra prolonger de 24
-heures la durée du permis.
-4 L’usage de permis à court terme les dimanches et les jours fériés ne
-sera autorisé que si le requérant prouve qu’il en a vraiment besoin.
-4bis L’usage des permis à court terme n’est pas autorisé pour des trans-
-
-ports de choses au moyen de véhicules automobiles lourds ou de remorques dont le poids total dépasse 3500 kg. Font exception les transports visés à l’art. 24, al. 4, let. a et b, et 5.39
-5 Les permis à court terme et les plaques correspondantes seront resti-
-
-tués ou envoyés par la poste à l’autorité compétente au plus tard à
-l’expiration de leur validité.
-6 Les détenteurs qui n’auront pas observé les conditions imposées lors
-de la délivrance d’un permis à court terme pourront se voir refuser dorénavant la délivrance de tels permis.
-Art. 21
 Assurance
 
 1 Le détenteur qui désire obtenir un permis à court terme doit adhérer
 
+Art. 21
 au contrat collectif d’assurance-responsabilité civile à conclure par les
 cantons. Le 5e alinéa est réservé.
 2 Le détenteur paiera sa quote-part de la prime avant de recevoir le
-permis. S’il ne restitue pas à temps à l’autorité le permis et les plaques
-après l’échéance de leur validité, il est tenu de verser une prime additionnelle pour chaque jour supplémentaire.
-3 Lorsque après l’échéance de leur validité le permis et les plaques
-n’ont pas été remis à temps à l’autorité, cette dernière les fait saisir par
-la police.
-
-39
-
-12
-
-Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2799).
-
-741.31
-
-Assurance des véhicules
-
+permis. S’il ne restitue pas à temps à l’autorité les plaques de contrôle
+après l’échéance de leur validité, il est tenu de verser une prime additionnelle pour chaque jour supplémentaire.45
+3 Lorsque, après l’échéance de leur validité, les plaques de contrôle
+n’ont pas été remises à temps à l’autorité, cette dernière les fait saisir
+par la police.46
 4 La garantie d’assurance ainsi que l’obligation de payer des primes
 prennent fin en tout cas soixante jours après l’échéance de la validité
 du permis.
@@ -731,19 +815,29 @@ du permis.
 un véhicule automobile au contrôle officiel en vue de son immatriculation, ce permis sera établi en fonction de l’attestation d’assurance décernée pour le véhicule.
 
 V. Permis de circulation collectifs
-Art. 2240
+Art. 2247
 Catégories
 et nature
 des permis
 
 1 Conjointement avec des plaques professionnelles, il peut être délivré
 
-des permis de circulation collectifs pour:41
+des permis de circulation collectifs pour:48
 a.
 
 Des voitures automobiles;
 
-b.42 Des motocycles;
+b.49 Des motocycles;
+
+45
+46
+47
+48
+
+49
+
+14
+
 c.
 
 Des motocycles légers;
@@ -760,61 +854,60 @@ f.
 
 Des remorques.
 
-2 Il est permis en outre de fixer:
-
-a.43 Des plaques professionnelles pour voitures automobiles à tous
-les véhicules automobiles à voies multiples qui ne sont pas des
-motocycles;
-b.44 Une plaque professionnelle pour motocycles à tous les véhicules automobiles qui ne sont pas des voitures automobiles;
-c.45 Une plaque professionnelle pour motocycles légers aux quadricycles légers à moteur et aux cyclomoteurs;
-
-40
-41
-
-42
-43
-
-44
-
-45
-
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
 Nouvelle teneur selon le ch. I de l’ACF du 5 sept. 1967, en vigueur depuis le 1er janv.
 1968 (RO 1967 1336 1532).
 Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
 (RS 741.51).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
-1995 (RS 741.41).
-Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
-1995 (RS 741.41).
-Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
-1995 (RS 741.41).
-
-13
 
 741.31
 
-Circulation routière
+Assurance des véhicules
 
+2 Outre aux véhicules visés à l’al. 1, il est permis de fixer:50
+
+a.51 Des plaques professionnelles pour voitures automobiles à tous
+les véhicules automobiles à voies multiples qui ne sont pas des
+motocycles;
+b.52 Une plaque professionnelle pour motocycles à tous les véhicules automobiles qui ne sont pas des voitures automobiles;
+c.53 Une plaque professionnelle pour motocycles légers aux quadricycles légers à moteur et aux cyclomoteurs;
 d.
 
 Toutes les plaques professionnelles à des véhicules spéciaux
-de la catégorie correspondante.46
+de la catégorie correspondante;
 
+e.54 la plaque professionnelle pour véhicules automobiles agricoles
+à des remorques et trains routiers agricoles. 55
 2bis Lorsqu’une remorque est attelée à une voiture automobile, il est
 possible d’utiliser la plaque de contrôle arrière du véhicule tracteur
-comme plaque de la remorque.47
+comme plaque de la remorque.56
 3 L’utilisation de plaques professionnelles ne lève ni l’obligation de
-respecter les restrictions relatives à l’usage et à la circulation des véhicules de travail et des véhicules agricoles, ni celle d’obtenir l’autorisation exigée pour les véhicules spéciaux.48
+respecter les restrictions relatives à l’usage et à la circulation des véhicules de travail et des véhicules agricoles, ni celle d’obtenir l’autorisation exigée pour les véhicules spéciaux.57
 
-Art. 2349
+Art. 2358
 Conditions
 de la délivrance
 
-Le permis de circulation collectif ne sera délivré qu’aux entreprises
+50
+51
+
+52
+
+53
+
+54
+55
+56
+
+57
+58
+
+1 Le permis de circulation collectif ne sera délivré qu’aux entreprises
+
 qui satisfont aux conditions énoncées à l’annexe 4 et:
 a.
 
@@ -825,58 +918,65 @@ b.
 Qui offrent la garantie de l’utilisation irréprochable du permis
 de circulation collectif, et
 
-c.
-
-Qui ont conclu l’assurance prescrite à l’article 71, 2e alinéa, de
-la loi, pour autant qu’il s’agisse d’entreprises de la branche
-automobile.
-
-Art. 23a50
-Retrait
-
-1 Le permis de circulation collectif sera retiré lorsque les conditions de
-
-la délivrance ne sont plus remplies.
-2 La garantie de l’utilisation
-
-irréprochable du permis de circulation
-collectif n’est plus assurée notamment lorsque le titulaire du permis l’a
-utilisé de manière abusive ou a toléré à plusieurs reprises qu’il le soit,
-en négligeant par exemple d’exercer la surveillance nécessaire; dans
-les cas de peu de gravité, il pourra être menacé d’un retrait.
-Art. 2451
-Usage
-des plaques
-
-46
-47
-
-48
-49
-50
-51
-
-14
-
-1 Le permis de circulation collectif donne le droit de fixer les plaques
-
-professionnelles qu’il mentionne à des véhicules du genre indiqué
-dans le permis, contrôlés ou non, en parfait état de fonctionnement et
-répondant aux prescriptions. Le véhicule ne doit pas répondre en tous
-
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
+Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
+1995 (RS 741.41).
+Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
+1995 (RS 741.41).
+Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
+1995 (RS 741.41).
+Introduite par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001 (RO
+2001 1383).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
 Introduit par le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
 techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
 (RS 741.41).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Introduit par le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
+
+15
 
 741.31
 
-Assurance des véhicules
+Circulation routière
 
+c.
+
+Qui ont conclu l’assurance prescrite à l’article 71, 2e alinéa, de
+la loi, pour autant qu’il s’agisse d’entreprises de la branche
+automobile.
+
+2 L’autorité cantonale peut exceptionnellement déroger aux conditions
+énoncées à l’annexe 4 en faveur du requérant ou du titulaire si
+l’évaluation générale de l’entreprise révèle qu’il est possible de délivrer les plaques professionnelles sans risques pour la sécurité routière
+et pour l’environnement.59
+
+Art. 23a60
+Retrait
+
+1 Le permis de circulation collectif sera retiré lorsque les conditions de
+
+la délivrance ne sont plus remplies.
+2 La garantie de l’usage irréprochable du permis de circulation collec-
+
+tif n’est plus assurée notamment lorsque le titulaire du permis en a fait
+ou a toléré un usage abusif, par exemple en négligeant d’exercer la
+surveillance nécessaire ou en mettant en circulation un véhicule qui ne
+présente pas toutes les garanties de sécurité. Dans les cas de peu de
+gravité, le titulaire du permis peut être menacé d’un retrait.61
+Art. 2462
+Usage
+des plaques
+
+1 Le permis de circulation collectif donne le droit de fixer les plaques
+
+professionnelles qu’il mentionne à des véhicules du genre indiqué
+dans le permis, contrôlés ou non, en parfait état de fonctionnement et
+répondant aux prescriptions. Le véhicule ne doit pas répondre en tous
 points aux prescriptions lors des courses devant permettre de constater
 un défaut ou de contrôler une réparation.
 2 Le
@@ -884,6 +984,13 @@ un défaut ou de contrôler une réparation.
 titulaire du permis de circulation collectif est responsable, au
 même titre qu’un détenteur, du parfait état de fonctionnement du véhicule et de sa conformité aux prescriptions (art. 93, ch. 2, de la loi).
 3 Il est permis d’utiliser des plaques professionnelles:
+
+59
+60
+61
+62
+
+16
 
 a.
 
@@ -899,6 +1006,17 @@ c.
 
 Pour les courses d’essais de véhicules neufs à effectuer par des
 constructeurs ou des importateurs;
+
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001 (RO 2001
+1383).
+Introduit par le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
+
+Assurance des véhicules
+
+741.31
 
 d.
 
@@ -938,23 +1056,10 @@ collectif.
 
 tres a et c, les plaques professionnelles ne peuvent être fixées qu’à des
 véhicules dédouanés et dont l’impôt prélevé conformément à la loi du
-21 juin 199652 sur l’imposition des véhicules automobiles a été acquitté. Dans le cas du 4e alinéa, lettre a, les plaques professionnelles
+21 juin 199663 sur l’imposition des véhicules automobiles a été acquitté. Dans le cas du 4e alinéa, lettre a, les plaques professionnelles
 peuvent être fixées à des véhicules non dédouanés ou non imposés
 dans la mesure où les pièces transportées sont destinées à des travaux
-sur le véhicule.53
-52
-53
-
-RS 641.51
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
-véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
-
-15
-
-741.31
-
-Circulation routière
-
+sur le véhicule.64
 6 Lorsque des plaques professionnelles sont fixées à des véhicules au-
 
 tomobiles ou des remorques affectés au transport de choses et que lesdits véhicules sont chargés, le conducteur doit être porteur, en plus du
@@ -962,10 +1067,28 @@ permis de circulation collectif, d’un document indiquant le poids total
 autorisé (p. ex. la réception, la garantie du fabricant ou le permis de
 circulation établi lors d’une immatriculation antérieure) et, en outre,
 lorsque des plaques professionnelles sont fixées à des trains routiers,
-d’un certificat relatif à la charge remorquable autorisée.54 Le transport
+d’un certificat relatif à la charge remorquable autorisée.65 Le transport
 de marchandises dangereuses requiert une autorisation officielle et
 l’assurance complémentaire exigée par l’article 12.
-Art. 2555
+
+63
+64
+65
+
+RS 641.51
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
+véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
+Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
+1995 (RS 741.41).
+
+17
+
+741.31
+
+Circulation routière
+
+Art. 2566
 Personnes autorisées
 à faire usage
 de telles plaques
@@ -973,53 +1096,24 @@ de telles plaques
 1 Un véhicule automobile muni de plaques professionnelles ou tirant
 
 une remorque munie d’une telle plaque ne peut circuler, sous réserve
-des 2e à 4e alinéas, qu’à condition qu’une des personnes désignées ciaprès conduise le véhicule ou accompagne le conducteur:
+des al. 2 et 3, qu’à condition qu’une des personnes désignées ci-après
+conduise le véhicule ou accompagne le conducteur:67
 a.
 
 L’exploitant ou un des employés de l’entreprise;
 
 b.
 
-Le parent proche de l’exploitant ou du chef de l’entreprise (directeur, gérant, chef d’exploitation ou de vente) s’il vit en ménage commun avec celui-ci.56
+Le parent proche de l’exploitant ou du chef de l’entreprise (directeur, gérant, chef d’exploitation ou de vente) s’il vit en ménage commun avec celui-ci.68
 
 2 Lorsque le transfert d’un véhicule est effectué dans l’intérêt de l’entreprise, l’exploitant ou le chef de l’entreprise peut autoriser une autre
 personne à se servir de plaques professionnelles, à condition toutefois
-que cette personne conduise le véhicule.57
-3 Avec l’assentiment de l’autorité cantonale, des acheteurs éventuels
+que cette personne conduise le véhicule.69
 
-peuvent essayer des remorques, des véhicules automobiles agricoles
-ou des voitures automobiles de travail portant une plaque professionnelle. Dans chaque cas, la durée de cette autorisation est de trente
-jours et ne peut être prolongée.
-4 Des acheteurs éventuels peuvent essayer un motocycle ou un moto-
-
-cycle léger muni d’une plaque professionnelle pour une course d’essai
-gratuite pendant un jour au plus. L’exploitant tiendra un registre à ce
-sujet et le conservera pendant deux ans. Il autorisera les organes de
-contrôle à le consulter.58
-
-54
-
-55
-
-56
-57
-58
-
-16
-
-Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
-1995 (RS 741.41).
-Nouvelle teneur selon l’art. 152 ch. 1 de l’O du 27 oct. 1976 réglant l’admission des
-personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
-(RS 741.51).
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-
-741.31
-
-Assurance des véhicules
+3 Des acheteurs éventuels peuvent conduire, sans être accompagnés,
+des véhicules munis de plaques professionnelles, si ces derniers présentent toutes les garanties de sécurité et sont conformes aux prescriptions. Le titulaire du permis de circulation collectif doit tenir un registre de ces courses et le conserver pendant deux ans. Sur demande, il
+doit autoriser les organes de contrôle à le consulter.70
+4 ...71
 
 Art. 26
 Procédure
@@ -1029,10 +1123,39 @@ Procédure
 hicules automobiles doit remettre à l’autorité une attestation d’assurance portant une mention spéciale.
 2 L’assurance couvrira, conformément à la loi, les dommages causés
 par le véhicule qui est muni de la plaque professionnelle délivrée sur le
-vu de l’attestation d’assurance.59
+vu de l’attestation d’assurance.72
 3 L’usage abusif des plaques, notamment l’usage fait par une personne
 qui n’avait pas le droit de s’en servir, ne peut être opposé au lésé. Sont
 toutefois réservées les dispositions relatives à la réparation des dommages causés par des véhicules utilisés sans droit (art. 75 de la loi).
+
+66
+
+67
+68
+69
+70
+71
+72
+
+18
+
+Nouvelle teneur selon l’art. 152 ch. 1 de l’O du 27 oct. 1976 réglant l’admission des
+personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
+(RS 741.51).
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
+Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1383).
+Abrogé par le ch. I de l’O du 11 avril 2001 (RO 2001 1383).
+Nouvelle teneur selon l’art. 152 ch. 1 de l’O du 27 oct. 1976 réglant l’admission des
+personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
+(RS 741.51).
+
+741.31
+
+Assurance des véhicules
 
 Chapitre troisième:
 Assurance-responsabilité civile pour les entreprises
@@ -1045,7 +1168,7 @@ d’assurance
 
 1 L’assurance prévue à l’article 71, 2e alinéa, de la loi couvre la responsabilité civile des exploitants d’entreprises de la branche automobile pour leurs propres véhicules automobiles non couverts par
 l’assurance du détenteur et pour les véhicules qui leur sont remis. Sont
-tenus de conclure une telle assurance:60
+tenus de conclure une telle assurance:73
 
 a.
 
@@ -1069,30 +1192,13 @@ Les entrepreneurs de démolition d’automobiles.
 2 Seront soumises à l’obligation de s’assurer, en vertu d’une décision
 
 de l’autorité cantonale, d’autres entreprises de la branche automobile
-
-59
-
-60
-
-Nouvelle teneur selon l’art. 152 ch. 1 de l’O du 27 oct. 1976 réglant l’admission des
-personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
-(RS 741.51).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1857).
-
-17
-
-741.31
-
-Circulation routière
-
 où se trouvent régulièrement des véhicules qui sont en état de circuler
 sans être toutefois au bénéfice d’un permis de circulation.
 3 Seront libérés de cette obligation, sur leur demande et après décision
 
 de l’autorité cantonale, les exploitants qui fournissent la preuve qu’il
 n’y a dans leur entreprise que leurs propres véhicules automobiles
-immatriculés à titre individuel ou des véhicules complètement inutilisables.61
+immatriculés à titre individuel ou des véhicules complètement inutilisables.74
 Art. 28
 Procédure
 
@@ -1101,6 +1207,20 @@ Procédure
 rance prévue à l’article 27, 1er alinéa, doit en informer, avant l’ouverture, l’autorité cantonale compétente.
 2 L’autorité cantonale compétente prendra une décision chaque fois
 qu’un entrepreneur
+
+73
+74
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1975 1857).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1975 1857).
+
+19
+
+741.31
+
+Circulation routière
 
 a.
 
@@ -1120,7 +1240,7 @@ Demande à être libéré de l’obligation de s’assurer.
 donner son avis. La décision lui sera communiquée par écrit, avec les
 motifs, et lui indiquera la possibilité de recourir prévue à l’article 89,
 3e alinéa, de la loi.
-Art. 2962
+Art. 2975
 Attestation
 d’assurance
 
@@ -1133,23 +1253,7 @@ en vertu des articles 3, 11, 15, 19 et 26 de la présente ordonnance.
 ne produira effet à l’égard des lésés qu’à l’expiration de soixante jours
 à compter du moment où l’autorité aura reçu cet avis.
 3 Lorsque l’obligation de s’assurer a fait l’objet d’une décision officielle et que celle-ci n’a pas été attaquée par voie de recours, l’entrepreneur qui ne produit pas l’attestation d’assurance requise selon l’article 71, 2e alinéa, de la loi se verra fixer par l’autorité un délai de
-trente jours sous menace de la peine prévue à l’article 292 du code pé-
-
-61
-62
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1857).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1857).
-
-741.31
-
-Assurance des véhicules
-
-nal suisse63. La même règle est applicable lorsque l’assureur annonce
+trente jours sous menace de la peine prévue à l’article 292 du code pénal suisse76. La même règle est applicable lorsque l’assureur annonce
 la suspension ou la cessation de l’assurance selon le 2e alinéa.
 
 II. Courses de vitesse
@@ -1161,9 +1265,22 @@ d’application
 
 a.
 
+75
+76
+
+20
+
 Aux courses de vitesse, aux compétitions ainsi qu’aux tentatives de records effectuées sur la voie publique, lorsque la vitesse doit être la plus élevée possible ou atteindre une
 moyenne supérieure à 50 km/h ou lorsque la durée quotidienne
 du parcours comporte plus de douze heures pour un conducteur ou plus de quinze pour deux conducteurs qui se relayent;
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1975 1857).
+RS 311.0
+
+741.31
+
+Assurance des véhicules
 
 b.
 
@@ -1194,20 +1311,7 @@ d’assurance
 attestation de durée limitée, l’assureur n’a pas le droit de la révoquer.
 2 Celui qui organise régulièrement des manifestations sur des emplacements aménagés à cet effet doit remettre à l’autorité cantonale compétente une attestation d’assurance de durée illimitée. L’assureur annoncera à l’autorité la suspension ou la cessation de l’assurance.
 L’article 29, 3e alinéa, de la présente ordonnance, est applicable par
-analogie.64
-
-63
-64
-
-RS 311.0
-Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5465).
-
-19
-
-741.31
-
-Circulation routière
+analogie.77
 
 III. Cas spéciaux
 Art. 32
@@ -1223,11 +1327,24 @@ contre les conséquences de sa responsabilité civile conformément à la
 loi.
 2 L’article 29 de la présente ordonnance est applicable par analogie.
 
+77
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5465).
+
+21
+
+741.31
+
+Circulation routière
+
 Art. 33
 Véhicules affectés au trafic interne
 d’une entreprise
 
-1 Lorsque les véhicules d’une entreprise doivent emprunter la voie publique pour rejoindre certaines parties de la fabrique ou de l’usine, situées à proximité, l’autorité cantonale compétente peut permettre à
+1 Lorsque les véhicules d’une entreprise doivent emprunter la voie pu-
+
+blique pour rejoindre certaines parties de la fabrique ou de l’usine, situées à proximité, l’autorité cantonale compétente peut permettre à
 l’exploitant d’utiliser sur de courts tronçons des véhicules automobiles
 dépourvus de permis de circulation et de plaques, à la condition qu’il
 fournisse la preuve qu’en sa qualité de détenteur de tous ces véhicules
@@ -1238,7 +1355,7 @@ Troisième partie:
 Assurance-responsabilité civile des cycles et des véhicules
 qui leur sont assimilés
 Chapitre premier: Cycles
-Art. 3465
+Art. 3478
 Signes distinctifs
 pour cycles
 
@@ -1248,11 +1365,6 @@ pour cycles
 
 vrées (annexe 3, let. A). Elles contiennent – exprimées en chiffres – les
 indications suivantes:
-
-65
-
-20
-
 a.
 
 La mention de l’assurance-responsabilité civile compétente
@@ -1261,13 +1373,6 @@ La mention de l’assurance-responsabilité civile compétente
 b.
 
 L’identification du canton;
-
-Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 1189).
-
-741.31
-
-Assurance des véhicules
 
 c.
 
@@ -1282,8 +1387,24 @@ L’année de validité.
 qui y est imprimée jusqu’au 31 mai de l’année suivante. Les vignettes
 dont le millésime ou le numéro d’assurance est illisible ne sont pas
 valables.
-4 La vignette peut être transférée sur un autre cycle.66
+4 La vignette peut être transférée sur un autre cycle.79
 5 Les cycles des cantons (art. 73, 2e al., de la loi) sont également pourvus de vignettes.
+
+78
+79
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 1189).
+Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
+1995 (RS 741.41).
+
+Assurance des véhicules
+
+741.31
+
 6 Les cycles de la Confédération sont pourvus de signes distinctifs spé-
 
 ciaux, dont la validité est illimitée (annexe 3, let. B).
@@ -1293,48 +1414,21 @@ Assurance
 1 L’assurance couvrira les droits des lésés au moins jusqu’à concur-
 
 rence du montant de 500 000 francs par événement, pour l’ensemble
-des dommages corporels et matériels.67
-1bis Les cantons concluent une assurance collective couvrant la responsabilité civile des cyclistes. Les associations de cyclistes peuvent conclure pour leurs membres une telle assurance. Il est permis aux cyclistes de s’assurer individuellement.68
+des dommages corporels et matériels.80
+1bis Les cantons concluent une assurance collective couvrant la responsabilité civile des cyclistes. Les associations de cyclistes peuvent conclure pour leurs membres une telle assurance. Il est permis aux cyclistes de s’assurer individuellement.81
 2 L’assurance-responsabilité civile pour cyclistes doit être conclue auprès d’entreprises d’assurance autorisées à pratiquer en Suisse l’assurance-responsabilité civile, conformément à la législation fédérale
 concernant la surveillance des entreprises privées en matière d’assurance. L’Office fédéral des assurances privées communique aux autorités cantonales la liste de ces entreprises et porte à leur connaissance
-toutes modifications éventuelles.69
-3 ...70
+toutes modifications éventuelles.82
+3 ...83
 
-Art. 3671
+Art. 3684
 Acquisition
 et remise
 des vignettes
 pour cycles
 
-66
-
-67
-68
-69
-70
-71
-
 1 L’acquisition des vignettes incombe aux cantons. Les compagnies
 d’assurances qui concluent des contrats individuels d’assurance ou des
-
-Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
-1995 (RS 741.41).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1857).
-Anciennement al. 1.
-Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5465).
-Abrogé par le ch. I de l’O du 22 nov. 1995 (RO 1995 5465).
-Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv.
-1990(RO 1989 1189).
-
-21
-
-741.31
-
-Circulation routière
-
 contrats d’assurance avec des associations, obtiennent les vignettes
 adéquates auprès des cantons, au prix de revient.
 2 Les cantons veillent à ce que les vignettes concernant les contrats
@@ -1347,11 +1441,33 @@ sorte que les détenteurs de cycles obtiennent les vignettes adéquates.
 nière, un talon sur lequel figure le nom et l’adresse de la compagnie
 d’assurances compétente. D’autres indications peuvent figurer sur ce
 talon.
+
+80
+81
+82
+83
+84
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1975 1857).
+Anciennement al. 1.
+Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5465).
+Abrogé par le ch. I de l’O du 22 nov. 1995 (RO 1995 5465).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv.
+1990(RO 1989 1189).
+
+23
+
+741.31
+
+Circulation routière
+
 4 Les cantons font le nécessaire pour qu’une liste des codes permettant
 d’identifier les compagnies d’assurance-responsabilité civile soit accessible à tous auprès de la police.
 
 Chapitre deuxième: Véhicules assimilés aux cycles
-Art. 3772
+Art. 3785
 Voitures à bras
 et monoaxes
 
@@ -1371,21 +1487,32 @@ Les monoaxes, qui sont conduits uniquement par une personne
 3, let. A), les véhicules de la Confédération du signe distinctif (annexe
 3, let. B).
 3 La vignette peut être transférée librement entre ces véhicules et les
-cycles.73
+cycles.86
 
-Art. 3874
+Art. 3887
 Cyclomoteurs
 
 1 Sous réserve des dispositions qui suivent, les cyclomoteurs sont assi-
 
 milés à des cycles en ce qui concerne la responsabilité civile et l’assurance.
+2 Les cyclomoteurs doivent porter une plaque de contrôle (art. 175, 5e
 
-72
-73
+al., OETV88).89 Celle-ci est délivrée lorsque le détenteur présente
+l’attestation d’assurance (art. 94 de l’O du 27 oct. 197690 réglant
+l’admission des personnes et des véhicules à la circulation routière –
+OAC). En outre, il doit remettre à l’autorité cantonale l’un des documents mentionnés ci-après, rempli en bonne et due forme, dont la présentation est fixée par l’Office fédéral des routes:91
 
-74
+85
+86
 
-22
+87
+88
+89
+
+90
+91
+
+24
 
 Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv.
 1990(RO 1989 1189).
@@ -1394,17 +1521,18 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1995 (RS 741.41).
 Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 1189). Voir aussi la disp. fin. de cette modification, à la fin du présent texte.
+RS 741.41
+Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
+1995 (RS 741.41).
+RS 741.51
+Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5465).
 
 741.31
 
 Assurance des véhicules
 
-2 Les cyclomoteurs doivent porter une plaque de contrôle (art. 175, 5e
-
-al., OETV75).76 Celle-ci est délivrée lorsque le détenteur présente
-l’attestation d’assurance (art. 94 de l’O du 27 oct. 197677 réglant
-l’admission des personnes et des véhicules à la circulation routière –
-OAC). En outre, il doit remettre à l’autorité cantonale l’un des documents mentionnés ci-après, rempli en bonne et due forme, dont la présentation est fixée par l’Office fédéral des routes:78
 a.
 
 La demande d’adhésion au contrat collectif d’assurance-responsabilité civile conclu par le canton;
@@ -1425,7 +1553,7 @@ numéro de la plaque qu’elle a délivrée au détenteur et la date de sa remis
 
 çoit, avec la plaque, le texte des dispositions importantes du contrat.
 
-Quatrième partie:79
+Quatrième partie:92
 Réparation des dommages causés par des véhicules
 étrangers, non assurés ou inconnus
 Chapitre premier:
@@ -1438,33 +1566,20 @@ dommages causés sur territoire suisse par des véhicules automobiles
 étrangers.
 2 Elles s’appliquent par analogie lorsque le détenteur d’un véhicule
 automobile étranger ou d’une remorque étrangère répond, selon l’article 69 de la loi et l’article 2 de la présente ordonnance, des dommages
+causés sur le territoire suisse par une remorque ou par un véhicule remorqué.
+3 Les véhicules sont considérés comme étrangers lorsqu’ils circulent
+ou circulaient en dernier lieu sous le couvert d’un permis de circulation étranger et de plaques étrangères.
 
-75
-76
+92
 
-77
-78
-79
-
-RS 741.41
-Nouvelle teneur selon le ch. II 6 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct.
-1995 (RS 741.41).
-RS 741.51
-Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5465).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5465).
 
-23
+25
 
 741.31
 
 Circulation routière
-
-causés sur le territoire suisse par une remorque ou par un véhicule remorqué.
-3 Les véhicules sont considérés comme étrangers lorsqu’ils circulent
-ou circulaient en dernier lieu sous le couvert d’un permis de circulation étranger et de plaques étrangères.
 
 II. Réparation du dommage
 Art. 40
@@ -1507,8 +1622,6 @@ dommages.
 2 L’assureur apériteur désigne comme représentant (assureur repreneur) du Bureau national d’assurance, dans les 30 jours, un autre assureur autorisé à pratiquer en Suisse l’assurance-responsabilité civile
 pour les véhicules automobiles, lorsque:
 
-24
-
 a.
 
 Lui-même est financièrement intéressé (collision d’intérêts), à
@@ -1517,13 +1630,8 @@ gère le sinistre;
 
 b.
 
-Un contrat de correspondance, approuvé par le Bureau national d’assurance, a été conclu avec l’assureur du véhicule étran-
+Un contrat de correspondance, approuvé par le Bureau national d’assurance, a été conclu avec l’assureur du véhicule étranger responsable des dommages, dans le but de gérer les sinistres couverts par l’assurance-responsabilité civile pour véhicules automobiles;
 
-741.31
-
-Assurance des véhicules
-
-ger responsable des dommages, dans le but de gérer les sinistres couverts par l’assurance-responsabilité civile pour véhicules automobiles;
 c.
 
 Cela s’avère nécessaire pour un règlement correct du dommage.
@@ -1531,6 +1639,12 @@ Cela s’avère nécessaire pour un règlement correct du dommage.
 3 Les contrats de correspondance, selon le 2e alinéa, lettre b, seront ap-
 
 prouvés par le Bureau national d’assurance lorsque:
+26
+
+741.31
+
+Assurance des véhicules
+
 a.
 
 Les deux parties au contrat sont membres du Bureau national
@@ -1588,11 +1702,6 @@ b.
 
 Contrôler que la gestion du sinistre et le décompte soient correctement effectués, conformément aux accords conclus entre
 les Bureaux nationaux d’assurance;
-25
-
-741.31
-
-Circulation routière
 
 c.
 
@@ -1612,6 +1721,12 @@ Un autre assureur étranger est compétent;
 c.
 
 Cela s’avère nécessaire pour régler correctement le dommage.
+
+27
+
+741.31
+
+Circulation routière
 
 3 Dans la mesure où toutes les conditions sont remplies pour régler le
 
@@ -1649,15 +1764,11 @@ Attestations
 d’assurance
 équivalentes
 
-26
+28
 
 1 Le conducteur d’un véhicule automobile étranger n’a pas besoin
 d’une assurance-frontière lorsque la réparation du dommage est garantie en Suisse par un accord conclu entre le Bureau national d’assurance
 suisse et le Bureau national d’assurance étranger pour tous les véhicules automobiles:
-
-741.31
-
-Assurance des véhicules
 
 a.
 
@@ -1668,6 +1779,10 @@ b.
 Pour lesquels une carte d’assurance internationale valable en
 Suisse (carte verte) ou une autre attestation d’assurance-frontière, suffisante pour la Suisse, est présentée au bureau de
 douane d’entrée.
+
+Assurance des véhicules
+
+741.31
 
 2 Le Bureau national d’assurance communique à l’Office fédéral des
 routes la liste des Etats selon le 1er alinéa.
@@ -1711,16 +1826,16 @@ possible d’établir une copie des deux derniers documents mentionnés,
 leur contenu sera indiqué dans le rapport de police.
 3 Si le conducteur du véhicule automobile étranger n’est pas en mesure
 de présenter le document exigé (art. 44 et 45), cette circonstance ainsi
+que les raisons fournies par ledit conducteur doivent figurer au rapport, qui précisera également si une assurance-responsabilité civile
+existe pour le véhicule et, le cas échéant, auprès de quel assureur.
 
-27
+29
 
 741.31
 
 Circulation routière
 
-que les raisons fournies par ledit conducteur doivent figurer au rapport, qui précisera également si une assurance-responsabilité civile
-existe pour le véhicule et, le cas échéant, auprès de quel assureur.
-Art. 4980
+Art. 4993
 Exclusion du
 séquestre
 
@@ -1757,12 +1872,21 @@ Chapitre troisième: Véhicules inconnus ou non assurés
 Art. 51
 Champ d’application
 
-80
-
-28
-
 Les dispositions du présent chapitre s’appliquent à la réparation des
 dommages causés sur le territoire suisse par des véhicules automobiles, des remorques et des cycles non assurés ou inconnus.
+
+Obligations du
+lésé; franchise
+
+1 Lorsqu’un lésé veut obtenir, en vertu de l’article 76 de la loi, la répa-
+
+Art. 52
+
+93
+
+30
+
+ration du dommage, il doit:
 
 RO 1996 1022
 
@@ -1770,13 +1894,6 @@ RO 1996 1022
 
 Assurance des véhicules
 
-Art. 52
-Obligations du
-lésé; franchise
-
-1 Lorsqu’un lésé veut obtenir, en vertu de l’article 76 de la loi, la répa-
-
-ration du dommage, il doit:
 a.
 
 Annoncer sans délai le sinistre à l’assureur apériteur et lui donner toutes les indications permettant d’identifier l’auteur du
@@ -1812,8 +1929,9 @@ b.
 
 Cela s’avère nécessaire pour gérer convenablement le sinistre.
 
-3 L’assureur repreneur doit communiquer au Fonds national de garantie les indications lui permettant de:
+3 L’assureur repreneur doit communiquer au Fonds national de garan-
 
+tie les indications lui permettant de:
 a.
 
 Communiquer au lésé le nom de l’assureur qui traite le sinistre;
@@ -1835,12 +1953,6 @@ réparation du dommage prévue à l’article 76 de la loi ainsi qu’à
 l’article 51 de la présente ordonnance.
 2 Sont réservés:
 
-29
-
-741.31
-
-Circulation routière
-
 a.
 
 Les accords internationaux dérogeant à ces règles;
@@ -1848,7 +1960,15 @@ Les accords internationaux dérogeant à ces règles;
 b.
 
 Les accords conclus entre le Fonds national de garantie et les
-Fonds nationaux de garantie reconnus par le Département fédéral de l’environnement, des transports, de l’énergie et de la
+Fonds nationaux de garantie reconnus par le Département fé-
+
+31
+
+741.31
+
+Circulation routière
+
+déral de l’environnement, des transports, de l’énergie et de la
 communication.
 
 Quatrième chapitre: Autres dispositions
@@ -1884,22 +2004,22 @@ d’assurance étranger est tenu d’assumer la réparation des dommages,
 le Fonds national de garantie engagera une action récursoire contre le
 Bureau national d’assurance. Le Bureau national d’assurance remboursera au lésé la franchise retenue, dès que le paiement de la créance sera
 parvenu de l’étranger.
+4 Le Bureau national d’assurance et le Fonds national de garantie ont
+l’obligation de se communiquer tous les faits justifiant une action récursoire au sens des 2e et 3e alinéas.
 
-30
+32
 
 741.31
 
 Assurance des véhicules
 
-4 Le Bureau national d’assurance et le Fonds national de garantie ont
-l’obligation de se communiquer tous les faits justifiant une action récursoire au sens des 2e et 3e alinéas.
-
 Art. 57
 Protection des
 visiteurs
 
-1 En fonction des contrats qu’il aura conclu, le Bureau national d’assurance peut agir sur demande en faveur de:
+1 En fonction des contrats qu’il aura conclu, le Bureau national d’assu-
 
+rance peut agir sur demande en faveur de:
 a.
 
 Personnes domiciliées à l’étranger, qui ont subi des dommages
@@ -1944,13 +2064,6 @@ véhicules automobiles
 1 Les détenteurs de véhicules automobiles, à l’exception de la Confé-
 
 dération et des cantons, fournissent annuellement pour chaque
-
-31
-
-741.31
-
-Circulation routière
-
 a.
 
 Motocycle, excepté les cyclomoteurs, et pour chaque permis
@@ -1961,6 +2074,11 @@ b.
 Véhicule automobile léger, excepté les motocycles, et pour
 chaque permis de circulation collectif, excepté ceux pour les
 motocycles et les remorques, la contribution de base;
+33
+
+741.31
+
+Circulation routière
 
 c.
 
@@ -1973,14 +2091,13 @@ une durée plus brève, au prorata de cette durée. La contribution de
 base de l’année où commence la période d’assurance est déterminante.
 3 Les intérêts des contributions restent acquis au Bureau national d’assurance, au Fonds national de garantie et aux assureurs, comme marge
 de sécurité.
-4 L’article 46 de la loi sur la surveillance des assurances81 s’applique
-par analogie à la décision d’approbation.
+4 L’article 46 de la loi du 23 juin 1978 sur la surveillance des assurances94 s’applique par analogie à la décision d’approbation.
 
 Art. 59a
 Obligations du
 Contrôle fédéral
 des véhicules
-DDPS82
+DDPS95
 
 1 Le Contrôle fédéral des véhicules DDPS annonce chaque année, jus-
 
@@ -2000,24 +2117,11 @@ garantie:
 
 a.
 
-81
-82
-
-32
-
 Le nombre des véhicules assurés qui sont immatriculés avec
 des plaques journalières ou provisoires, par catégorie de véhicule (motocycles sans les cyclomoteurs, véhicules automobiles
 légers sans les motocycles, véhicules automobiles lourds) et le
 nombre de jours pendant lesquels les véhicules individuels
 étaient assurés au cours de l’année précédente.
-
-RS 961.01
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-741.31
-
-Assurance des véhicules
 
 b.
 
@@ -2032,63 +2136,77 @@ prime.
 
 Fonds national de garantie, dans les 30 jours dès l’établissement de la
 facture par l’assureur apériteur.
+94
+95
 
-Cinquième partie:83 Dispositions pénales
+34
+
+RS 961.01
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+Assurance des véhicules
+
+741.31
+
+Cinquième partie:96 Dispositions pénales
 Art. 60
 1. Celui qui ne se sera pas procuré une autorisation exigée par la présente ordonnance,
-celui qui n’aura pas restitué à temps à l’autorité un permis à court
-terme et les plaques correspondantes ou une autorisation d’employer
+celui qui n’aura pas restitué à temps à l’autorité les plaques de contrôle
+correspondant à un permis à court terme ou une autorisation d’utiliser
 un véhicule de remplacement,
-sera puni des arrêts ou de l’amende.
+sera puni des arrêts ou de l’amende. 97
 2. Celui qui n’aura pas observé des restrictions, des conditions ou des
 délais liés, en vertu de la présente ordonnance, a une autorisation ou à
 un permis spécial de circulation, en particulier
 celui qui aura violé la disposition de l’article 14, 1er alinéa, de la présente ordonnance, qui règle l’usage des véhicules auxquels sont attribuées des plaques interchangeables,
 celui qui, sans droit, aura fait usage de plaques professionnelles,
-n’aura pas été porteur des documents exigés par l’article 24, 6e alinéa84, ou aura effectué, avec un véhicule muni de plaques professionnelles, des courses qui ne sont pas autorisées par la présente ordonnance,85
+n’aura pas été porteur des documents exigés par l’article 24, 6e alinéa98, ou aura effectué, avec un véhicule muni de plaques professionnelles, des courses qui ne sont pas autorisées par la présente ordonnance,99
 sera puni des arrêts ou de l’amende.
 3. Celui qui aura conduit, sans l’avoir muni d’un signe distinctif valable, un véhicule assimilé aux cycles ordinaires selon l’article 37,
-1er alinéa, lettres a et b,86
+1er alinéa, lettres a et b,100
 celui qui aura effectué régulièrement des courses en Suisse avec un cycle étranger non pourvu d’un signe distinctif valable,
 sera puni des arrêts ou de l’amende.
+4. Celui qui aura importé en Suisse des plaques étrangères pour véhicules automobiles, dans le dessein d’en faire usage contrairement aux
+prescriptions en vigueur, sera puni des arrêts ou de l’amende. Lorsque
+les autorités douanières supposent que des plaques pourraient servir à
+un usage abusif, elles peuvent les saisir et les transmettre à l’autorité
+cantonale compétente, afin qu’elle élucide le cas; celle-ci confisque les
 
-83
-84
-85
-
-86
+96
+97
 
 Anciennement 7e partie.
+Nouvelle teneur du par. selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin
+2001 (RO 2001 1383).
+98
 Nouvelle référence selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
+99
 Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
 (RS 741.51).
-Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
+100 Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
 (RS 741.51).
 
-33
+35
 
 741.31
 
 Circulation routière
 
-4. Celui qui aura importé en Suisse des plaques étrangères pour véhicules automobiles, dans le dessein d’en faire usage contrairement aux
-prescriptions en vigueur, sera puni des arrêts ou de l’amende.
-Lorsque les autorités douanières supposent que des plaques pourraient
-servir à un usage abusif, elles peuvent les saisir et les transmettre à
-l’Office fédéral des routes, afin qu’elle élucide le cas; celle-ci confisque les plaques définitivement lorsque l’intention dolosive ne fait plus
-de doute.87
+plaques définitivement lorsque l’intention de commettre un abus ne
+fait plus de doute.101 102
 5. Le détenteur du véhicule ou le titulaire d’un permis collectif de circulation, ainsi que les personnes qui disposent, à leur place, du véhicule ou du permis, encourront les mêmes peines que l’auteur de
 l’infraction lorsqu’elles en ont eu connaissance ou auraient pu la connaître en prêtant toute l’attention commandée par les circonstances.
 6. Les dispositions pénales qui précèdent ne sont pas applicables lorsque la contravention est punissable en vertu de la loi.
 
-Sixième partie:88
-Dispositions introductives et transitoires89
+Sixième partie:103
+Dispositions introductives et transitoires104
 Chapitre premier: Généralités
 Art. 61
 Entrée
 en vigueur
 
-1 Les articles 58 à 8990 (responsabilité civile et assurance) de la loi,
+1 Les articles 58 à 89105 (responsabilité civile et assurance) de la loi,
 
 ainsi que la présente ordonnance, entrent en vigueur le 1er janvier
 1960; de même les articles 96, 97 et 99, chiffre 4 (dispositions pénales) de la loi précitée. Sont réservées toutefois les exceptions prévues
@@ -2104,16 +2222,20 @@ d’assurance;
 avis au preneur
 d’assurance
 
-87
-88
-89
-90
-
-34
-
 1 Les dispositions suivantes s’appliquent aux contrats d’assurance-responsabilité civile pour véhicules automobiles qui ont été conclus sous
 l’empire de l’ancien droit pour satisfaire à l’obligation légale d’assurance et qui n’arrivent pas à expiration avant le 1er janvier 1960.
+2 L’assureur indiquera par écrit au preneur d’assurance:
 
+101
+102
+103
+104
+105
+
+36
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le
+1er juin 2001 (RO 2001 1383).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1975 1857).
 Anciennement 8e partie.
@@ -2125,12 +2247,10 @@ Les art. 78 et 85 sont abrogés.
 
 Assurance des véhicules
 
-2 L’assureur indiquera par écrit au preneur d’assurance:
-
 a.
 
 Les nouvelles conditions générales d’assurance approuvées par
-l’Office fédéral des assurances privées91;
+l’Office fédéral des assurances privées106;
 
 b.
 
@@ -2174,19 +2294,19 @@ et les plaques de contrôle seront saisis par la police.
 
 cembre 1959, l’assureur est tenu d’accorder, pour les accidents survenus entre cette date et l’expiration du contrat, la même garantie que si
 le contrat avait été adapté conformément à l’article 64. Pour la durée
-91
+du contrat qui s’étend au-delà du 31 décembre 1959, le preneur
+106
 
 Nouvelle dénomination selon l’art 1er de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
 offices (non publié). Il a été tenu compte de cette modification dans tout 1e présent texte.
 
-35
+37
 
 741.31
 
 Circulation routière
 
-du contrat qui s’étend au-delà du 31 décembre 1959, le preneur
 d’assurance paiera, proportionnellement à cette durée mais sans tenir
 compte de la période ultérieure au 31 mars 1960 (art. 65, 1er al.), la
 prime prévue par le contrat. L’assureur restituera au preneur tout
@@ -2239,18 +2359,19 @@ e
 
 que doit donner l’assureur selon l’article 62, 2 alinéa, il n’est plus lié
 par le contrat pour la période ultérieure au 31 mars 1960.
+
 2 Tant que l’attestation d’assurance établie au vu du contrat est encore
 valable, l’assureur est cependant tenu d’accorder sa garantie de la
 même manière que si le contrat avait été adapté, conformément à
+l’article 64, aux exigences de la nouvelle législation sur la circulation
+routière.
 
-36
+38
 
 741.31
 
 Assurance des véhicules
 
-l’article 64, aux exigences de la nouvelle législation sur la circulation
-routière.
 3 L’assureur peut se libérer de l’obligation prévue au 2e alinéa en annonçant à l’autorité cantonale, au plus tôt quatorze jours après avoir
 avisé le preneur d’assurance, qu’il révoque l’attestation d’assurance.
 L’extinction de son obligation se détermine d’après l’article 66, 3e alinéa.
@@ -2308,14 +2429,15 @@ Contrats complémentaire d’assurance-responsabilité civile
 
 Lorsque, dans le dessein d’augmenter les montants de garantie, un
 contrat complémentaire d’assurance pour véhicule automobile a été
-37
+conclu auprès d’un deuxième assureur en plus du contrat prescrit par
+la loi (contrat de base), le deuxième assureur ne peut exiger, pour la
+
+39
 
 741.31
 
 Circulation routière
 
-conclu auprès d’un deuxième assureur en plus du contrat prescrit par
-la loi (contrat de base), le deuxième assureur ne peut exiger, pour la
 période consécutive au 31 décembre 1959, qu’une prime correspondant au risque diminué qu’il doit encore supporter, prime calculée selon le tarif approuvé par l’Office fédéral des assurances privées; tout
 montant supérieur déjà payé par le preneur d’assurance lui sera restitué. Pour déterminer le montant de la prime revenant au deuxième assureur, on ne tiendra compte de la diminution du risque qu’il doit supporter que dans la mesure où la limite des exigences légales n’a pas été
 dépassée lors de l’adaptation ou du remplacement du contrat de base.
@@ -2362,15 +2484,15 @@ de l’assureur communiquée aux autorités.
 
 voitures automobiles qui comprennent plus de 8 places (y compris le
 siège du conducteur) et pour lesquelles un permis de circulation a été
+délivré sur la base de l’ancien droit, lorsqu’une nouvelle attestation
+d’assurance est présentée aux autorités après le 1er janvier 1960.
 
-38
+40
 
 Assurance des véhicules
 
 741.31
 
-délivré sur la base de l’ancien droit, lorsqu’une nouvelle attestation
-d’assurance est présentée aux autorités après le 1er janvier 1960.
 4 Les dispositions de la présente ordonnance relatives au transport de
 
 marchandises dangereuses (art. 11, 1er al., let. c, et art. 12) entreront en
@@ -2416,19 +2538,23 @@ présente O) entreront en vigueur le 1er juillet 1960.
 l’énergie et de la communication fera parvenir aux autorités cantonales
 les directives nécessaires à l’application de ces dispositions.
 
-39
-
-741.31
-
-Circulation routière
-
-Art. 7292
+Art. 72107
 Art. 73
 Cycles
 
 1 Les dispositions sur l’assurance-responsabilité civile pour les cycles
 
 suisses (art. 70 de la loi et art. 34 à 36 de la présente O) sont applicables dès le 1er janvier 1960 aux cycles munis du signe distinctif de
+107
+
+Abrogé par le ch. I de l’O du 19 oct. 1983 (RO 1983 1655).
+
+41
+
+741.31
+
+Circulation routière
+
 l’année 1960 et, d’une manière générale, dès le 16 mai 1960. Les
 cantons fixeront l’aspect des signes distinctifs pour l’année 1960.
 2 Les anciens contrats collectifs d’assurance-responsabilité civile pour
@@ -2463,25 +2589,12 @@ responsables
 inconnus ou
 non assurés
 
-92
-93
-
-40
-
 Les dispositions obligeant la Confédération à réparer les dommages
 causés par des véhicules utilisés sans droit et par des auteurs inconnus
-ou non assurés (art. 75, 3e et 4e al.,93 art. 76 de la loi et art. 52 à 54 de
+ou non assurés (art. 75, 3e et 4e al.,108 art. 76 de la loi et art. 52 à 54 de
 la présente O) ne s’appliqueront pas aux dommages qui ont été causés
 avant que les dispositions relatives à l’assurance soient entrées en vigueur pour les véhicules de la catégorie à laquelle appartient celui qui
 a causé les dommages.
-
-Abrogé par le ch. I de l’O du 19 oct. 1983 (RO 1983 1655).
-L’art. 75 a une nouvelle teneur. Actuellement, la Confédération ne répare plus les
-dommages causés par des véhicules utilisés sans droit.
-
-Assurance des véhicules
-
-741.31
 
 Chapitre troisième: Dispositions finales
 Art. 76
@@ -2489,25 +2602,35 @@ Abrogation
 de dispositions
 antérieures
 
+108
+
+42
+
 Dès leur entrée en vigueur, les dispositions de la présente ordonnance
 abrogent les anciennes prescriptions correspondantes, notamment l’article 28 du règlement d’exécution de la loi fédérale du 15 mars 1932
-sur la circulation des véhicules automobiles et des cycles, du 25 novembre 193294, de même que l’arrêté du Conseil fédéral du 29 janvier
-195795 concernant la réparation des dommages causés par des véhicules automobiles étrangers et l’arrêté du Conseil fédéral du 6 juin
-195896 concernant les permis de circulation collectifs pour véhicules
-automobiles et remorques.
-Art. 76a97
 
+L’art. 75 a une nouvelle teneur. Actuellement, la Confédération ne répare plus les
+dommages causés par des véhicules utilisés sans droit.
+
+Assurance des véhicules
+
+741.31
+
+sur la circulation des véhicules automobiles et des cycles, du 25 novembre 1932109, de même que l’arrêté du Conseil fédéral du 29 janvier
+1957110 concernant la réparation des dommages causés par des véhicules automobiles étrangers et l’arrêté du Conseil fédéral du 6 juin
+1958111 concernant les permis de circulation collectifs pour véhicules
+automobiles et remorques.
+Art. 76a112
 Exceptions, instructions
 
-des routes98 peut établir des instructions en exécution de la présente ordonnance. Dans des cas particuliers, il peut
+1 L’Office fédéral des routes113 peut établir des instructions en exé-
+
+cution de la présente ordonnance. Dans des cas particuliers, il peut
 autoriser des dérogations à des dispositions de la présente ordonnance
 si la réparation des dommages n’en est pas affectée.
-
-1 L’Office fédéral
-
 2 Il prend des décisions d’ordre général, en principe après avoir consulté les cantons et les milieux intéressés.
 
-Art. 76b99
+Art. 76b114
 Disposition
 transitoire
 de la revision
@@ -2519,43 +2642,43 @@ le 1er janvier 1981, les assureurs perçoivent une contribution supplémentaire 
 
 la contribution de 1981 selon les articles 54a et 76b, 1er alinéa au plus
 tard à la fin du mois d’octobre 1980.
+Art. 77115
+Dispositions
+transitoires concernant la révision de 1995
 
-94
-95
-96
-97
-98
+1 Si la période d’assurance pour l’assurance-responsabilité civile des
 
-99
+véhicules automobiles commence avant le 1er janvier 1997 et s’étend
+au plus tard jusqu’au 31 décembre 1997, la contribution aux dépenses
+des assureurs pour des sinistres causés avec des véhicules inconnus ou
+non assurés sera perçue selon le droit en vigueur jusqu’à présent
+(art. 54a).
+
+109
+110
+111
+112
 
 [RS 7 612. RO 1969 813 art. 36 ch. 4 ch. 1]
 [RO 1957 78]
 [RO 1958 292]
 Introduit par le ch. I de l’ACF du 5 sept. 1967 (RO 1967 1336 1532). Nouvelle teneur
 selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Nouvelle dénomination selon le ch. 10 de l’annexe à l’O du 6 déc. 1999 sur l’organisation
+113 Nouvelle dénomination selon le ch. 10 de l’annexe à l’O du 6 déc. 1999 sur l’organisation
 du Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (RS 172.217.1). Il a été tenu compte de cette modification dans tout le
 présent texte.
-Introduit par le ch. I de l’O du 6 oct. 1980, en vigueur depuis le 1er janv. 1981
+114 Introduit par le ch. I de l’O du 6 oct. 1980, en vigueur depuis le 1er janv. 1981
 (RO 1980 1511).
+115 Introduit par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5465).
 
-41
+43
 
 741.31
 
 Circulation routière
 
-Art. 77100
-Dispositions
-transitoires concernant la révision de 1995
-
-1 Si la période d’assurance pour l’assurance-responsabilité civile des
-véhicules automobiles commence avant le 1er janvier 1997 et s’étend
-au plus tard jusqu’au 31 décembre 1997, la contribution aux dépenses
-des assureurs pour des sinistres causés avec des véhicules inconnus ou
-non assurés sera perçue selon le droit en vigueur jusqu’à présent
-(art. 54a).
 2 Les contributions en faveur du Bureau national d’assurance seront
 perçues pour la première fois avec la prime des contrats dont la période d’assurance commence le 1er janvier 1997 ou plus tard.
 3 Les assureurs autorisés à pratiquer en Suisse l’assurance-responsabilité civile pour les véhicules automobiles communiquent au Contrôle
@@ -2567,18 +2690,13 @@ cules DDPS ne doit annoncer que pour la fin avril, en 1996, le nombre
 des véhicules assurés par assureur et catégorie de véhicules et le nombre de jours pendant lesquels chaque véhicule était assuré au cours de
 l’année précédente.
 
-100
-
-42
-
-Introduit par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5465).
+44
 
 Assurance des véhicules
 
 741.31
 
-Dispositions finales de la modification du 15 octobre 1975101
+Dispositions finales de la modification du 15 octobre 1975116
 1 Les contrats d’assurance devront être adaptés, sous réserve du 3e alinéa, aux nouvelles dispositions jusqu’au 1er janvier 1976. En ce qui concerne les contrats en vigueur, l’assureur indiquera par écrit au preneur d’assurance, au plus tard 25 jours
 avant le 1er janvier 1976:
 
@@ -2626,11 +2744,11 @@ l’année 1976 soient délivrés.
 6 Les signes distinctifs de 1975 resteront valables aussi longtemps qu’ils n’auront pas
 été remplacés par un signe distinctif de 1976, mais non au-delà du 31 mai 1976. Tant
 
-101
+116
 
 RO 1975 1857
 
-43
+45
 
 741.31
 
@@ -2641,12 +2759,12 @@ que le signe distinctif de 1975 est valable, les dispositions de l’ancien cont
 en tant qu’elles ne sont pas contraires à la loi sur la circulation routière, à la présente
 ordonnance ou aux nouvelles conditions générales d’assurance.
 
-Disposition finale de la modification du 24 mai 1989102
+Disposition finale de la modification du 24 mai 1989117
 Les autorités cantonales conservent les documents pour cycles qui ont été remplis
 jusqu’à présent (ancien art. 38) encore deux ans après l’échéance de la validité du
 signe distinctif.
 
-Dispositions finales de la modification du 1er juillet 1992103
+Dispositions finales de la modification du 1er juillet 1992118
 1 Les titulaires de permis de circulation collectifs délivrés selon l’ancien droit doi-
 
 vent satisfaire aux nouvelles conditions dans un délai de deux ans à partir de l’entrée
@@ -2658,14 +2776,14 @@ nouveau droit.
 3 Les assureurs pourront encore utiliser les jeux d’attestations établis selon l’ancien
 droit pendant les trois ans qui suivent l’introduction des nouvelles attestations. Le
 canton peut communiquer à l’assureur les mises en circulation et les retraits de la
-circulation, conformément au nouveau droit ou au moyen des talons 2 et 5104 prévus
+circulation, conformément au nouveau droit ou au moyen des talons 2 et 5119 prévus
 par l’ancien droit.
 
-102
-103
-104
+117
+118
+119
 
-44
+46
 
 RO 1989 1189
 RO 1992 1338
@@ -2675,7 +2793,7 @@ RO 1967 1336 1532
 
 Assurance des véhicules
 
-Annexe 1105
+Annexe 1120
 
 Attestations d’assurance
 A. Attestations d’assurance pour véhicules automobiles
@@ -2730,11 +2848,11 @@ Retrait de la circulation (RC)
 Date
 Motif de la mutation
 
-105
+120
 
 Nouvelle teneur selon le ch. II de l’O du 1er juillet 1992 (RO 1992 1338).
 
-45
+47
 
 741.31
 
@@ -2764,13 +2882,133 @@ renoncer)
 B. Attestation d’assurance pour entreprises et manifestations
 1. Les attestations d’assurance auront 21 cm de largeur et 14,8 cm de hauteur (format
 A5). Le papier sera de couleur grise.
-2. Les attestations d’assurance seront conformes au spécimen suivant:
 
-46
+48
+
+741.31
 
 Assurance des véhicules
 
+2. Les attestations d’assurance seront conformes au spécimen suivant:
+Interne Kontrollnummer des Versicherers
+No de contrôle interne de l'assureur
+No di controllo interno dell'assicuratore
+
+VVV
+Art. 27
+
+Versicherungs-Nachweis für Unternehmnungen
+und Veranstaltungen
+Attestation d'assurance pour entreprises et manifestations
+Attestato d'assicurazione per aziende e manifestazioni
+
+VVV
+Art. 32
+
+VVV
+Art. 33
+
+OAV
+
+OAV
+
+OAV
+
+Unternehmen des
+Motorfahrzeuggewerbes
+Entreprise de la branche
+automobile
+Aziende dell'industria dei
+veicoli a motore
+Gültig ab:/Valable des:/
+Valido dal:
+
+Strassenbaumaschinen
+
+Werkinterner Verkehr
+auf öffentlichen Strassen
+Véhicules d'usine empruntant la voie publique
+Veicoli di fabbrica circolanti su strade pubbliche
+Gültig ab:/Valable des:/
+Valido dal:
+
+Machines pour la
+construction des routes
+Macchine per la
+costruzione di strade
+Gültig ab:/Valable des:/
+Valido dal:
+
+VVV
+Rennen – Course de vitesse – Gara di velocità
+
+Art. 30
+OAV
+
+Deckungssummen:
+Montants d'assurance:
+Somme assicurate:
+
+Ereignis
+Evénement
+Sinistro
+
+No
+Polizza
+
+Versicherungsnehmer –
+Preneur d'assurance – Stipulante
+
+Nähere Bezeichnung des Unternehmens
+(Werkes) oder der Veranstaltung
+Désignation plus précise de l'entreprise
+(usine) ou de la manifestation
+Designazione più precisa dell'azienda
+(officina) o della manifestazione
+
+Fr.
+
+Personenschaden
+Mort ou lésions
+corporelles
+Morte o lesioni corporali
+Sachschaden
+Dommages matériels
+Danni materiali
+Gültig ab:
+Valable des:
+Valido dal:
+
+Police
+
+Fr.
+
+Fr.
+
+bis
+jusqu'au
+al
+
+Die auf Grund obiger Police abgeschlossene Versicherung entspricht den
+Ort und Datum
+Bestimmungen des Bundesgesetzes vom 19. Dezember 1958
+Lieu et date
+über den Strassenverkehr.
+Luogo e date
+L'assurance conlure sur la base de la police indiquée ci-dessus est conformes
+aux exigences des dispositions de la loi fédérale du 19 décembre 1958
+sur la circulation routière.
+L'assicurazione stipulata in base alla polizza sopra citate è conforme alle
+disposizioni della legge federale del 19 dicembre 1958 sulla circolazione stradale.
+
+Stempel und Unterschrift
+des Versicherers
+
+49
+
 741.31
+
+Circulation routière
 
 C. Avis à l’assureur (art. 3a, 4e al., let. a et b)
 1. Les autorités d’admission transmettent les avis de contrôle (art. 3a, 4e al., let. a) et
@@ -2802,6 +3040,9 @@ Le motif de la mutation (différenciation minimale: nouvel achat/RV après
 dépôt des plaques de contrôle/RV après départ annoncé par l’assureur).
 
 Doivent en outre figurer sur l’avis de retrait de la circulation:
+
+50
+
 –
 
 La date du retrait de la circulation;
@@ -2810,13 +3051,11 @@ La date du retrait de la circulation;
 
 Le motif de la mutation (différenciation minimale: dépôt des plaques de contrôle/autres motifs de retrait de la circulation).
 
-47
-
 741.31
 
-Circulation routière
+Assurance des véhicules
 
-Annexe 2106
+Annexe 2121
 
 Immatriculation provisoire
 A. Plaques de contrôle
@@ -2825,10 +3064,10 @@ son début lorsqu’il est exclu que deux voitures automobiles ou motocycles imm
 2. Les plaques pour l’immatriculation provisoire des véhicules automobiles seront
 faites de tôle mince et seront conformes, en ce qui concerne la couleur, l’exécution et
 les caractères, aux prescriptions en vigueur pour les autres plaques de contrôle (art.
-83 et 85 OAC107). L’Office fédéral des routes peut autoriser l’utilisation d’autres
+83 et 85 OAC122). L’Office fédéral des routes peut autoriser l’utilisation d’autres
 matériaux.
 3. Les plaques pour l’immatriculation provisoire des véhicules automobiles sont munies, après le numéro de contrôle, d’une bande verticale rouge en relief. Les plaques
-des véhicules non dédouanés sont en outre munis de la lettre «Z».108 Sur la plaque
+des véhicules non dédouanés sont en outre munis de la lettre «Z».123 Sur la plaque
 avant pour voitures automobiles et sur la plaque pour motocycles et motocycles légers, la bande rouge a une largeur de 33 mm et une hauteur de 67 mm, sur la
 plaque arrière des voitures automobiles, une largeur de 36 mm et une hauteur
 de 75 mm.
@@ -2845,28 +3084,28 @@ de la vignette, en caractères noirs d’une hauteur de 3,3 cm, la largeur des t
 de 0,45 cm.
 3. Il incombe aux cantons de se procurer les vignettes.
 
-106
+121
 
 Nouvelle teneur selon le ch. II de l’O du 15 avril 1987 (RO 1987 628). Mise à jour selon
 le ch. I des O du 1er juillet 1992 (RO 1992 1338) et du 22 nov. 1995 (RO 1995 5465).
-107 RS 741.51
-108 RO 1987 1350
+122 RS 741.51
+123 RO 1987 1350
 
-48
+51
+
+741.31
+
+52
+
+Circulation routière
 
 Assurance des véhicules
 
 741.31
 
-49
+Annexe 3124
 
-741.31
-
-Circulation routière
-
-Annexe 3109
-
-A. Vignettes pour cycles110
+A. Vignettes pour cycles125
 1. Les vignettes délivrées en tant que signes distinctifs pour cycles ont 2 cm de hauteur et 4 cm de largeur. L’arrondi des angles mesure 0,2 cm de rayon.
 2. Les vignettes ont un fond blanc. Sur leur partie gauche, trois groupes de chiffres
 noirs sont imprimés les uns sous les autres et à droite, les deux derniers chiffres du
@@ -2903,74 +3142,78 @@ b.
 Le troisième chiffre désigne le genre d’assurance.
 Ainsi, le chiffre «1» signifie qu’il s’agit du contrat collectif d’assurance-responsabilité civile conclu par le canton, «2», «3», «4» ou «5» du contrat
 
-109
+124
 
 Mise à jour selon le ch. I de l’O du 24 mai 1989 (RO 1989 1189), le ch. II 6 de l’annexe 1
 à l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules
 routiers (RS 741.41), le ch. II 46 de l’O du 1er déc. 1997 (RO 1997 2779) et le ch. 2 de
 l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-110 RO 1997 112
+125 RO 1997 112
 
-50
-
-Assurance des véhicules
+53
 
 741.31
+
+Circulation routière
 
 d’assurance conclu par une association, «6», du contrat individuel d’assurance et «0» de cycles des cantons (art. 73, 2e al., de la loi).
 4. Les cantons sont désignés sur la vignette par deux chiffres de la manière suivante:
 Zurich
-01
-Schaffhouse
-14
 Berne
-02
-Appenzell Rh.-Ext.
-15
 Lucerne
-03
-Appenzell Rh.-Int.
-16
 Uri
-04
-Saint-Gall
-17
 Schwyz
-05
-Grisons
-18
 Unterwald-le-Haut
-06
-Argovie
-19
 Unterwald-le-Bas
-07
-Thurgovie
-20
 Glaris
-08
-Tessin
-21
 Zoug
-09
-Vaud
-22
 Fribourg
-10
-Valais
-23
 Soleure
-11
-Neuchâtel
-24
 Bâle-Ville
-12
-Genève
-25
 Bâle-Campagne
+
+01
+02
+03
+04
+05
+06
+07
+08
+09
+10
+11
+12
 13
+
+Schaffhouse
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
+Saint-Gall
+Grisons
+Argovie
+Thurgovie
+Tessin
+Vaud
+Valais
+Neuchâtel
+Genève
 Jura
+
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
 26
+
 Les vignettes pour le contrat d’assurance conclu par une association ou à titre individuel contiennent l’indication du canton dans lequel se trouve le siège principal de
 l’assureur concerné.
 5. En ce qui concerne chacun des numéros d’identification cantonaux, il y a lieu de
@@ -2979,12 +3222,11 @@ prévoir un numéro de série distinct pour chaque numéro d’assurance.
 
 7. L’Office fédéral des routes peut fixer d’autres exigences dans des instructions,
 notamment quant au matériau utilisé pour la fabrication de la vignette.
-
-51
+54
 
 741.31
 
-Circulation routière
+Assurance des véhicules
 
 B. Signes distinctifs pour les cycles de la Confédération
 Ces signes distinctifs ont 8 cm de hauteur sur 5 cm de largeur. Ils sont en métal. La
@@ -3011,71 +3253,73 @@ c.
 Direction générale des douanes:
 pour les cycles de l’administration des douanes (lettres ZD).
 
-111
+126
 
-111
-
-52
+126
 
 Actuellement «P».
 
+55
+
 741.31
 
-Assurance des véhicules
+Circulation routière
 
-Annexe 4112
+Annexe 4127
 
 Exigences minimales de l’attribution de permis
 de circulation collectifs
 1.
 1.1
 
-1.2
-
 Constructeur de véhicules
 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– diplôme d’ingénieur EPF ou ETS dans le domaine de la construction de machines ou de la construction d’automobiles, ou
-– certificat de capacité de mécanicien en automobiles et 5 ans d’activité dans la branche ou dans un atelier de réparation.
+– diplôme d’ingénieur EPF ou ETS dans le domaine de la construction de
+machines ou de la construction d’automobiles, ou
+– certificat de capacité de mécanicien en automobiles et 5 ans d’activité
+dans la branche ou dans un atelier de réparation.
+
+1.2
+
 Importance de l’entreprise pour
 
 1.21 un permis de circulation collectif:
 construction d’au moins 20 véhicules par année;
 1.22 des permis de circulation collectifs supplémentaires:
-nombre des permis de circulation collectifs
-
 1 + 8y − 1
-, y étant égal
 2
+, y étant égal au nomnombre des permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, 20 véhicules supplémentaires
+devront être construits annuellement pour chaque permis de circulation collectif.
 
-au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, 20
-véhicules supplémentaires devront être construits annuellement pour
-chaque permis de circulation collectif.
 1.3
 
 Locaux de l’entreprise:
-– locaux de fabrication et ateliers de construction et de montage réguliers de véhicules,
+locaux de fabrication et ateliers de construction et de montage réguliers
+de véhicules,
 – place de stationnement pour 5 véhicules au minimum et
 – bureau avec téléphone.
+–
 
 1.4
 
 Installations de l’entreprise:
-– parc de machines, installations et outillage pour la construction et
-le montage de véhicules,
+parc de machines, installations et outillage pour la construction et le
+montage de véhicules,
 – chargeur de batteries, cric, appareil optique de réglage des phares.
+–
 
 2
-2.1
-
-112
 
 Importateur de véhicules
-Qualifications et expérience professionnelles du requérant ou d’une autre
+2.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien en automobiles et au total 5
-ans d’activité dans la branche ou dans un atelier de réparation, ou
+– certificat de capacité de mécanicien en automobiles et au total 5 ans
+d’activité dans la branche ou dans un atelier de réparation, ou
+
+127
 
 Abrogée par le ch. I de l’O du 24 mai 1989 (RO 1989 1189). Nouvelle teneur selon le
 ch. II de l’O du 1er juillet 1992 (RO 1992 1338). Mise à jour selon le ch. II 6 de l’annexe
@@ -3083,93 +3327,95 @@ ch. II de l’O du 1er juillet 1992 (RO 1992 1338). Mise à jour selon le ch. II
 routiers (RS 741.41) et l’art. 1er ch. 6 de l’O du 22 juin 1998, en vigueur depuis le
 1er janv. 1998 (RO 1998 1796).
 
-53
-
-741.31
-
-Circulation routière
-
-–
-2.2
-
-6 ans d’activité professionnelle dans la branche ou dans un atelier
-de réparation.
-
-Importance de l’entreprise pour
-
-2.21 un permis de circulation collectif:
-importation d’au minimum 20 véhicules neufs par année;
-2.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
-1 + 8y − 1
-, y étant
-2
-
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, 20
-véhicules neufs devront être importés annuellement pour chaque permis
-de circulation collectif.
-2.3
-
-Locaux de l’entreprise:
-– local de 50 m2 au minimum pour la préparation et la présentation
-des véhicules,
-– place de stationnement pour 10 véhicules supplémentaires au minimum et
-– bureau avec téléphone.
-
-2.4
-
-Installations de l’entreprise:
-– installations et outillage pour la préparation de véhicules,
-– élévateur ou fosse, chargeur de batteries, cric, appareil optique de
-réglage des phares, instrument homologué de mesure des gaz
-d’échappement.
-
-3
-3.1
-
-3.2
-
-Commerce de véhicules
-Qualifications et expérience professionnelles du requérant ou d’une autre
-personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien en automobiles, et au total 5
-ans d’activité dans la branche ou dans un atelier de réparation, ou
-– 6 ans d’expérience professionnelle dans la branche ou dans un atelier de réparation.
-Importance de l’entreprise pour
-
-3.21 un permis de circulation collectif:
-vente par année d’au moins
-– 40 voitures automobiles légères ou
-– 10 voitures automobiles lourdes ou
-– 30 motocycles ou
-– 20 véhicules agricoles ou
-– 20 véhicules de travail ou
-– 20 remorques ou
-– 20 tricycles à moteur ou
-– 20 quadricycles à moteur ou
-54
+56
 
 741.31
 
 Assurance des véhicules
 
 –
+2.2
 
+6 ans d’activité professionnelle dans la branche ou dans un atelier de réparation.
+Importance de l’entreprise pour
+
+2.21 un permis de circulation collectif:
+importation d’au minimum 20 véhicules neufs par année;
+2.22 permis de circulation collectifs supplémentaires:
+1 + 8y − 1
+2
+, y étant égal au nomnombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, 20 véhicules neufs devront
+être importés annuellement pour chaque permis de circulation collectif.
+
+2.3
+
+Locaux de l’entreprise:
+local de 50 m2 au minimum pour la préparation et la présentation des
+véhicules,
+– place de stationnement pour 10 véhicules supplémentaires au minimum
+et
+– bureau avec téléphone.
+
+–
+
+2.4
+–
+–
+
+3
+
+Installations de l’entreprise:
+installations et outillage pour la préparation de véhicules,
+élévateur ou fosse, chargeur de batteries, cric, appareil optique de réglage des phares, instrument homologué de mesure des gaz d’échappement.
+
+Commerce de véhicules
+3.1 Qualifications et expérience professionnelles du requérant ou d’une autre
+personne responsable dans l’entreprise:
+– certificat de capacité de mécanicien en automobiles, et au total 5 ans
+d’activité dans la branche ou dans un atelier de réparation, ou
+– 6 ans d’expérience professionnelle dans la branche ou dans un atelier de
+réparation.
+3.2
+
+Importance de l’entreprise pour
+
+3.21 un permis de circulation collectif:
+–
+–
+–
+–
+–
+–
+–
+
+vente par année d’au moins
+40 voitures automobiles légères ou
+10 voitures automobiles lourdes ou
+30 motocycles ou
+20 véhicules agricoles ou
+20 véhicules de travail ou
+20 remorques ou
+20 tricycles à moteur ou
+57
+
+741.31
+
+Circulation routière
+
+–
+–
+
+20 quadricycles à moteur ou
 20 quadricycles légers à moteur.
 
 3.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-,
 2
-
-y étant égal au nombre des personnes qui occupent, à titre principal, une
-activité directement liée au secteur des véhicules automobiles. En outre, les
-véhicules supplémentaires suivants devront être vendus annuellement pour
-chaque permis de circulation collectif:
+, y étant égal au nomnombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, les véhicules supplémentaires suivants devront être vendus annuellement pour chaque permis de circulation collectif:
 – 40 voitures automobiles légères ou
 – 10 voitures automobiles lourdes ou
 – 30 motocycles ou
@@ -3179,289 +3425,99 @@ chaque permis de circulation collectif:
 – 20 tricycles à moteur ou
 – 20 quadricycles à moteur ou
 – 20 quadricycles légers à moteur.
+
 3.3
 
 Locaux de l’entreprise:
-– local de 50 m2 au minimum pour la préparation et la présentation
-des véhicules,
+local de 50 m2 au minimum pour la préparation et la présentation des
+véhicules,
 – place de stationnement pour 10 véhicules supplémentaires et
 – bureau avec téléphone.
+–
 
 3.4
+–
+–
+4
 
 Installations de l’entreprise:
-– installations et outillage pour la préparation de véhicules,
-– élévateur ou fosse, chargeur de batteries, cric, appareil optique de
-réglage des phares, instrument homologué de mesure des gaz
-d’échappement.
-
-4
-4.1
-
-4.2
+installations et outillage pour la préparation de véhicules,
+élévateur ou fosse, chargeur de batteries, cric, appareil optique de réglage des phares, instrument homologué de mesure des gaz d’échappement.
 
 Atelier de réparation de voitures automobiles légères et de véhicules
 assimilés
-Qualifications et expérience professionnelles du requérant ou d’une autre
+4.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche, ou
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche, ou
 – 6 ans d’activité professionnelle dans la branche.
+4.2
+
 Importance de l’entreprise pour
 
 4.21 un permis de circulation collectif:
 travaux de réparation payants qui nécessitent des courses de transfert ou
 d’essai, sur 50 véhicules au minimum par année;
-
-55
+4.22 permis de circulation collectifs supplémentaires:
+58
 
 741.31
 
-Circulation routière
-
-4.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
+Assurance des véhicules
 
 1 + 8y − 1
-, y étant
 2
+nombre de permis de circulation collectifs
+, y étant égal au nombre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux de réparation
+payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, devront être réalisés annuellement pour chaque permis de
-circulation collectif, sur 50 véhicules supplémentaires.
 4.3
 
 Locaux de l’entreprise:
-– local de réparation pour 2 véhicules au moins,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+local de réparation pour 2 véhicules au moins,
+place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
+–
+–
 
 4.4
 
 Installations de l’entreprise:
-– installations et outillages pour la réparation des voitures automobiles légères,
-– élévateur ou fosse, chargeur de batteries, poste de soudure, cric,
-appareil de montage et de démontage des pneus, équilibreuse, appareil de contrôle de la géométrie (plaque de mesure), instrument
-homologué de mesure des gaz d’échappement, appareil optique de
-réglage des phares.
+installations et outillages pour la réparation des voitures automobiles légères,
+– élévateur ou fosse, chargeur de batteries, poste de soudure, cric, appareil
+de montage et de démontage des pneus, équilibreuse, appareil de contrôle de la géométrie (plaque de mesure), instrument homologué de mesure des gaz d’échappement, appareil optique de réglage des phares.
+–
 
 5
-5.1
-
-5.2
 
 Atelier de réparation de voitures automobiles lourdes
-Qualifications et expérience professionnelles du requérant ou d’une autre
+5.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche, ou
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche, ou
 – 6 ans d’activité professionnelle dans la branche.
+5.2
+
 Importance de l’entreprise pour
 
 5.21 un permis de circulation collectif:
 travaux de réparation payants, qui nécessitent des courses de transfert ou
 d’essai, sur 20 véhicules au minimum par année;
 5.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
-
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, devront être réalisés annuellement, pour chaque permis de
-circulation collectif. sur 20 véhicules supplémentaires.
-
-56
-
-741.31
-
-Assurance des véhicules
+, y étant égal au nomnombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux de réparation
+payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif. sur 20 véhicules supplémentaires.
 
 5.3
+–
 
 Locaux de l’entreprise:
-– local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
-– bureau avec téléphone.
-
-5.4
-
-Installations de l’entreprise:
-– installations et outillage pour la réparation des voitures automobiles lourdes,
-– élévateur ou fosse, chargeur de batteries, poste de soudure, cric,
-appareil de montage et de démontage des pneus, équilibreuse, instrument de mesure des gaz d’échappement approuvé par le
-DETEC, appareil optique de réglage des phares.
-
-6
-6.1
-
-6.2
-
-Atelier de réparation de motocycles et de véhicules assimilés
-Qualifications et expérience professionnelles du requérant ou d’une autre
-personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien en motocycles, et au total 5 ans
-d’activité dans la branche, ou
-– 6 ans d’activité professionnelle dans la branche.
-Importance de l’entreprise pour
-
-6.21 un permis de circulation collectif:
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, sur 30 véhicules au minimum par année;
-6.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
-1 + 8y − 1
-, y étant
-2
-
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, devront être réalisés annuellement, pour chaque permis de
-circulation collectif, sur 30 véhicules supplémentaires.
-6.3
-
-Locaux de l’entreprise:
-– local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour plusieurs véhicules et
-– bureau avec téléphone.
-
-6.4
-
-Installations de l’entreprise:
-– installations et outillage pour la réparation des motocycles,
-– chargeur de batteries, poste de soudure, plate-forme de levage pour
-motocycles, appareil de montage et de démontage des pneus, appareil d’équilibrage, appareil de réglage des phares.
-
-57
-
-741.31
-
-7
-7.1
-
-7.2
-
-Circulation routière
-
-Atelier de réparation de véhicules automobiles agricoles
-Qualifications et expérience professionnelles du requérant ou d’une autre
-personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien en machines agricoles, mécanicien ou réparateur en automobiles, et au total 5 ans d’activité dans
-la branche, ou
-– 6 ans d’activité professionnelle dans la branche.
-Importance de l’entreprise pour
-
-7.21 un permis de circulation collectif:
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, sur 30 véhicules au minimum par année;
-7.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
-1 + 8y − 1
-, y étant
-2
-
-égal au
-nombre des personnes qui occupent, à titre principal, une activité directe
-ment liée au secteur des véhicules automobiles. En outre, des travaux de
-réparation payants, qui nécessitent des courses de transfert ou d’essai, de
-vront être réalisés annuellement, pour chaque permis de circulation col
-lectif, sur 30 véhicules supplémentaires.
-7.3
-
-Locaux de l’entreprise:
-– local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
-– bureau avec téléphone.
-
-7.4
-
-Installations de l’entreprise:
-– installations et outillage pour les réparations de véhicules agricoles,
-– chargeur de batteries, poste de soudure, instrument de mesure des
-gaz d’échappement approuvé par le DETEC, appareil de réglage
-des phares.
-
-8
-8.1
-
-58
-
-Atelier de réparation de remorques
-Qualifications et expérience professionnelles du requérant ou d’une autre
-personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles ou d’une profession technique similaire, et au total 5 ans
-d’activité dans la branche, ou
-– 6 ans d’activité professionnelle dans la branche.
-
-741.31
-
-Assurance des véhicules
-
-8.2
-
-Importance de l’entreprise pour
-
-8.21 un permis de circulation collectif:
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, sur 30 véhicules au minimum par année;
-8.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
-1 + 8y − 1
-, y étant
-2
-
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, devront être réalisés annuellement, pour chaque permis de
-circulation collectif, sur 30 véhicules supplémentaires.
-8.3
-
-Locaux de l’entreprise:
-– local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
-– bureau avec téléphone.
-
-8.4
-
-Installations de l’entreprise:
-– installations et outillage pour les réparations de remorques,
-– poste de soudure, cric.
-
-9
-9.1
-
-9.2
-
-Atelier de carrosserie
-Qualifications et expérience professionnelles du requérant ou d’une autre
-personne responsable dans l’entreprise:
-– certificat de capacité de serrurier sur véhicules, de tôlier en carrosserie, de mécanicien ou de réparateur en automobiles, et au total 5
-ans d’activité dans la branche, ou
-– 6 ans d’activité professionnelle dans la branche.
-Importance de l’entreprise pour
-
-9.21 un permis de circulation collectif:
-travaux payants, qui nécessitent des courses de transfert ou d’essai, sur 30
-véhicules au minimum par année;
-9.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
-1 + 8y − 1
-, y étant
-2
-
-égal au
-nombre des personnes qui occupent, à titre principal, une activité directe
-ment liée au secteur des véhicules automobiles. En outre, des travaux
-payants, qui nécessitent des courses de transfert ou d’essai, devront être
+local de réparation pour 2 véhicules au minimum,
 
 59
 
@@ -3469,19 +3525,211 @@ payants, qui nécessitent des courses de transfert ou d’essai, devront être
 
 Circulation routière
 
-réalisés annuellement, pour chaque permis de circulation collectif, sur 30
-véhicules supplémentaires.
+–
+–
+5.4
+
+place de stationnement pour 5 véhicules supplémentaires au minimum
+et
+bureau avec téléphone.
+
+Installations de l’entreprise:
+installations et outillage pour la réparation des voitures automobiles
+lourdes,
+– élévateur ou fosse, chargeur de batteries, poste de soudure, cric, appareil
+de montage et de démontage des pneus, équilibreuse, instrument de mesure des gaz d’échappement approuvé par le DETEC, appareil optique
+de réglage des phares.
+
+–
+
+6
+6.1
+
+Atelier de réparation de motocycles et de véhicules assimilés
+Qualifications et expérience professionnelles du requérant ou d’une autre
+personne responsable dans l’entreprise:
+– certificat de capacité de mécanicien en motocycles, et au total 5 ans
+d’activité dans la branche, ou
+– 6 ans d’activité professionnelle dans la branche.
+
+6.2
+
+Importance de l’entreprise pour
+
+6.21 un permis de circulation collectif:
+travaux de réparation payants, qui nécessitent des courses de transfert ou
+d’essai, sur 30 véhicules au minimum par année;
+6.22 permis de circulation collectifs supplémentaires:
+1 + 8y − 1
+2
+, y étant égal au nom-
+
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux de réparation
+payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 30 véhicules supplémentaires.
+6.3
+–
+–
+–
+6.4
+–
+–
+
+60
+
+Locaux de l’entreprise:
+local de réparation pour 2 véhicules au minimum,
+place de stationnement pour plusieurs véhicules et
+bureau avec téléphone.
+Installations de l’entreprise:
+installations et outillage pour la réparation des motocycles,
+chargeur de batteries, poste de soudure, plate-forme de levage pour
+motocycles, appareil de montage et de démontage des pneus, appareil
+d’équilibrage, appareil de réglage des phares.
+
+741.31
+
+Assurance des véhicules
+
+7
+7.1
+
+Atelier de réparation de véhicules automobiles agricoles
+Qualifications et expérience professionnelles du requérant ou d’une autre
+personne responsable dans l’entreprise:
+– certificat de capacité de mécanicien en machines agricoles, mécanicien
+ou réparateur en automobiles, et au total 5 ans d’activité dans la branche, ou
+– 6 ans d’activité professionnelle dans la branche.
+
+7.2
+
+Importance de l’entreprise pour
+
+7.21 un permis de circulation collectif:
+travaux de réparation payants, qui nécessitent des courses de transfert ou
+d’essai, sur 30 véhicules au minimum par année;
+7.22 permis de circulation collectifs supplémentaires:
+1 + 8y − 1
+2
+, y étant égal au nom-
+
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux de réparation
+payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 30 véhicules supplémentaires.
+7.3
+
+Locaux de l’entreprise:
+local de réparation pour 2 véhicules au minimum,
+place de stationnement pour 5 véhicules supplémentaires au minimum
+et
+– bureau avec téléphone.
+–
+–
+
+7.4
+–
+–
+8
+
+Installations de l’entreprise:
+installations et outillage pour les réparations de véhicules agricoles,
+chargeur de batteries, poste de soudure, instrument de mesure des gaz
+d’échappement approuvé par le DETEC, appareil de réglage des phares.
+
+Atelier de réparation de remorques
+8.1 Qualifications et expérience professionnelles du requérant ou d’une autre
+personne responsable dans l’entreprise:
+– certificat de capacité de mécanicien ou de réparateur en automobiles ou
+d’une profession technique similaire, et au total 5 ans d’activité dans la
+branche, ou
+– 6 ans d’activité professionnelle dans la branche.
+8.2
+
+Importance de l’entreprise pour
+
+8.21 un permis de circulation collectif:
+travaux de réparation payants, qui nécessitent des courses de transfert ou
+d’essai, sur 30 véhicules au minimum par année;
+
+61
+
+741.31
+
+Circulation routière
+
+8.22 permis de circulation collectifs supplémentaires:
+1 + 8y − 1
+2
+, y étant égal au nom-
+
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux de réparation
+payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 30 véhicules supplémentaires.
+8.3
+
+Locaux de l’entreprise:
+local de réparation pour 2 véhicules au minimum,
+place de stationnement pour 5 véhicules supplémentaires au minimum
+et
+– bureau avec téléphone.
+–
+–
+
+8.4
+–
+–
+9
+9.1
+
+Installations de l’entreprise:
+installations et outillage pour les réparations de remorques,
+poste de soudure, cric.
+
+Atelier de carrosserie
+Qualifications et expérience professionnelles du requérant ou d’une autre
+personne responsable dans l’entreprise:
+– certificat de capacité de serrurier sur véhicules, de tôlier en carrosserie,
+de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche, ou
+– 6 ans d’activité professionnelle dans la branche.
+
+9.2
+
+Importance de l’entreprise pour
+
+9.21 un permis de circulation collectif:
+travaux payants, qui nécessitent des courses de transfert ou d’essai, sur 30
+véhicules au minimum par année;
+9.22 permis de circulation collectifs supplémentaires:
+1 + 8y − 1
+2
+nombre de permis de circulation collectifs
+, y étant égal au nombre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 30 véhicules supplémentaires.
+
+9.3
+–
+–
+
+62
+
+Locaux de l’entreprise:
+local de réparation pour 2 véhicules au minimum,
+place de stationnement pour 5 véhicules supplémentaires au minimum
+et
+
+741.31
+
+Assurance des véhicules
+
+–
+9.4
 
 10
 
-9.3
-
-Locaux de l’entreprise:
-– local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
-– bureau avec téléphone.
-
-9.4
+bureau avec téléphone.
 
 Installations de l’entreprise:
 – installations et outillage pour atelier de carrosserie,
@@ -3490,68 +3738,66 @@ Installations de l’entreprise:
 Tôlerie en automobiles
 10.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de serrurier sur véhicules, de tôlier en carrosserie, de mécanicien ou de réparateur en automobiles, et au total 5
-ans d’activité dans la branche, ou
+– certificat de capacité de serrurier sur véhicules, de tôlier en carrosserie,
+de mécanicien ou de réparateur en automobiles, et au total 5 ans
+d’activité dans la branche, ou
 – 6 ans d’activité professionnelle dans la branche.
 10.2 Importance de l’entreprise pour
 10.21 un permis de circulation collectif:
 travaux de réparation payants, qui nécessitent des courses de transfert ou
 d’essai, sur 50 véhicules au minimum par année;
 10.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nom-
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux de réparation payants, qui nécessitent des courses de transfert ou
-d’essai, devront être réalisés annuellement, pour chaque permis de
-circulation collectif, sur 50 véhicules supplémentaires.
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux de réparation
+payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 10.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+– place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
 10.4 Installations de l’entreprise:
 – installations et outillage pour tôlerie en automobiles,
-– appareil redresseur (p. ex. dozzer), presses mobiles, poste de soudure, plaque à dresser, appareil optique de réglage des phares, appareil de contrôle de la géométrie (plaque de mesure), cric.
-
-60
-
-741.31
-
-Assurance des véhicules
-
+– appareil redresseur (p. ex. dozzer), presses mobiles, poste de soudure,
+plaque à dresser, appareil optique de réglage des phares, appareil de
+contrôle de la géométrie (plaque de mesure), cric.
 11
 
 Atelier de peinture en automobiles
 11.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de peintre en automobiles, de mécanicien ou
-de réparateur en automobiles et au total 5 ans d’activité dans la
-branche,
+– certificat de capacité de peintre en automobiles, de mécanicien ou de
+réparateur en automobiles et au total 5 ans d’activité dans la branche,
 ou
-– 6 ans d’activité professionnelle dans la branche.
+63
+
+741.31
+
+Circulation routière
+
+–
+
+6 ans d’activité professionnelle dans la branche.
+
 11.2 Importance de l’entreprise pour
 11.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai, sur 50
 véhicules au minimum par année;
 11.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nomnombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
-être réalisés annuellement, pour chaque permis de circulation collectif, sur
-50 véhicules supplémentaires.
 11.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+– place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
 11.4 Installations de l’entreprise:
 – installations et outillage pour atelier de peinture en automobile,
@@ -3561,36 +3807,33 @@ travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
 Sellerie pour automobiles
 12.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de garnisseur en carrosserie, de mécanicien
-ou de réparateur en automobiles, et au total 5 ans d’activité dans la
-branche, ou
+– certificat de capacité de garnisseur en carrosserie, de mécanicien ou de
+réparateur en automobiles, et au total 5 ans d’activité dans la branche,
+ou
 – 6 ans d’activité professionnelle dans la branche.
 12.2 Importance de l’entreprise pour
 12.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai, sur 20
 véhicules au minimum par année;
+12.22 permis de circulation collectifs supplémentaires:
+1 + 8y − 1
+2
+nombre de permis de circulation collectifs
+, y étant égal au nombre des personnes qui occupent, à titre principal, une activité directe ment
+liée au secteur des véhicules automobiles. En outre, des travaux payants, qui
+nécessitent des courses de transfert ou d’essai, devront être réalisés annuel-
 
-61
+64
 
 741.31
 
-Circulation routière
+Assurance des véhicules
 
-12.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
-1 + 8y − 1
-, y étant
-2
-
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directe ment liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai,
-devront être réalisés annuellement, pour chaque permis de
-circulation collectif, sur 20 véhicules supplémentaires.
+lement, pour chaque permis de circulation collectif, sur 20 véhicules supplémentaires.
 12.3 Locaux de l’entreprise:
 – local de réparation pour 1 véhicule au minimum,
-– place de stationnement pour 2 véhicules supplémentaires au minimum et
+– place de stationnement pour 2 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
 12.4 Installations de l’entreprise:
 – installations de sellerie pour voitures et outillage complet de sellier.
@@ -3599,108 +3842,100 @@ circulation collectif, sur 20 véhicules supplémentaires.
 Atelier d’électro-mécanique
 13.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité d’électricien en automobiles, de mécanicien
-ou de réparateur en automobiles, et au total 5 ans d’activité dans la
-branche ou dans un atelier de réparation, ou
+– certificat de capacité d’électricien en automobiles, de mécanicien ou de
+réparateur en automobiles, et au total 5 ans d’activité dans la branche ou
+dans un atelier de réparation, ou
 – 6 ans d’activité professionnelle dans la branche.
 13.2 Importance de l’entreprise pour
 13.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai, sur 50
 véhicules au minimum par année;
 13.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nom-
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai,
-devront être réalisés annuellement, pour chaque permis de
-circulation collectif, sur 50 véhicules supplémentaires.
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 13.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+– place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
-62
+13.4 Installations de l’entreprise:
+– installations et outillage d’électricien en automobiles,
+– instrument homologué de mesure des gaz d’échappement, banc d’essai
+électrique, appareil optique de réglage des phares.
+
+65
 
 741.31
 
-Assurance des véhicules
-
-13.4 Installations de l’entreprise:
-– installations et outillage d’électricien en automobiles,
-– instrument homologué de mesure des gaz d’échappement, banc
-d’essai électrique, appareil optique de réglage des phares.
 14
+
+Circulation routière
 
 Atelier de réglage de la géométrie
 14.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche ou dans un atelier de
-réparation, ou
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche ou dans un atelier de réparation,
+ou
 – 6 ans d’activité professionnelle dans la branche.
 14.2 Importance de l’entreprise pour
 14.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai,
 sur 50 véhicules au minimum par année;
 14.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nom-
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
-être réalisés annuellement, pour chaque permis de circulation collectif, sur
-50 véhicules supplémentaires.
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 14.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+– place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
 14.4 Installations de l’entreprise:
 – installations et outillage pour atelier de réglage de la géométrie,
-– appareil optique de triangulation, élévateur ou fosse, appareil de
-contrôle de la géométrie (plaque de mesure).
+– appareil optique de triangulation, élévateur ou fosse, appareil de contrôle de la géométrie (plaque de mesure).
 15
 
 Atelier de montage des tachygraphes
 15.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité d’électricien en automobiles, de mécanicien
-ou de réparateur en automobiles, et au total 5 ans d’activité dans la
-branche ou dans un atelier de réparation ou d’électro-mécanique,
-ou
+– certificat de capacité d’électricien en automobiles, de mécanicien ou de
+réparateur en automobiles, et au total 5 ans d’activité dans la branche ou
+dans un atelier de réparation ou d’électro-mécanique, ou
 – 6 ans d’activité professionnelle dans la branche
 – et autorisation du DETEC comme atelier de montage.
-63
+15.2 Importance de l’entreprise pour
+15.21 un permis de circulation collectif:
+
+66
 
 741.31
 
-Circulation routière
+Assurance des véhicules
 
-15.2 Importance de l’entreprise pour
-15.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai, sur
 50 véhicules au minimum par année;
 15.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nom-
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
-être réalisés annuellement, pour chaque permis de circulation collectif, sur
-50 véhicules supplémentaires.
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 15.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+– place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
 15.4 Installations de l’entreprise:
 – installations et outillage de montage des tachygraphes.
@@ -3709,38 +3944,35 @@ travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
 Atelier spécialisé en véhicules diesel
 16.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche ou dans un atelier de
-réparation, ou
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche ou dans un atelier de réparation,
+ou
 – 6 ans d’activité professionnelle dans la branche.
 16.2 Importance de l’entreprise pour
 16.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai, sur
 50 véhicules au minimum par année,
 16.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+nombre de permis de circulation collectifs
+, y étant égal au nombre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
-être réalisés annuellement, pour chaque permis de circulation collectif, sur
-50 véhicules supplémentaires.
 16.3 Locaux de l’entreprise:
-64
+– local de réparation pour 2 véhicules au minimum,
+
+67
 
 741.31
 
-Assurance des véhicules
+Circulation routière
 
 –
 –
-–
 
-local de réparation pour 2 véhicules au minimum,
-place de stationnement pour 5 véhicules supplémentaires au minimum et
+place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 bureau avec téléphone.
 
 16.4 Installations de l’entreprise:
@@ -3752,110 +3984,109 @@ d’échappement approuvé par le DETEC.
 Atelier spécialisé en dispositifs de freinage
 17.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche ou dans un atelier de
-réparation, ou
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche ou dans un atelier de réparation,
+ou
 – 6 ans d’activité professionnelle dans la branche.
 17.2 Importance de l’entreprise pour
 17.21 un permis de circulation collectif:
 travaux payants, qui nécessitent des courses de transfert ou d’essai, sur
 50 véhicules au minimum par année;
 17.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nom-
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, des
-travaux payants, qui nécessitent des courses de transfert ou d’essai, devront
-être réalisés annuellement, pour chaque permis de circulation collectif, sur
-50 véhicules supplémentaires.
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, des travaux payants, qui nécessitent des courses de transfert ou d’essai, devront être réalisés annuellement, pour chaque permis de circulation collectif, sur 50 véhicules supplémentaires.
 17.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum,
-– place de stationnement pour 5 véhicules supplémentaires au minimum et
+– place de stationnement pour 5 véhicules supplémentaires au minimum
+et
 – bureau avec téléphone.
 17.4 Installations de l’entreprise:
-– installations et outillage pour les réparations de freins, banc d’essai
-de freinage.
+– installations et outillage pour les réparations de freins, banc d’essai de
+freinage.
 18
+
+68
 
 Entreprise disposant d’un grand parc de véhicules automobiles
 18.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche, ou
-– 6 ans d’activité professionnelle dans la branche.
-65
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche, ou
 
 741.31
 
-Circulation routière
+Assurance des véhicules
+
+–
+
+6 ans d’activité professionnelle dans la branche.
 
 18.2 Importance de l’entreprise pour
 18.21 un permis de circulation collectif:
 parc de véhicules de l’entreprise, comprenant au minimum 30 véhicules;
 18.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nom-
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, le parc de
-véhicules de l’entreprise doit comprendre, pour chaque permis de
-circulation collectif, 30 véhicules supplémentaires.
+nombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, le parc de véhicules
+de
+l’entreprise doit comprendre, pour chaque permis de circulation collectif, 30
+véhicules supplémentaires.
 18.3 Locaux de l’entreprise:
 – local de réparation pour 2 véhicules au minimum.
 18.4 Installations de l’entreprise:
 – installations et outillage pour les réparations de véhicules,
-– élévateur ou fosse, chargeur de batteries, poste de soudure, cric,
-appareil de montage et de démontage des pneus, équilibreuse, appareil de contrôle de la géométrie (plaque de mesure), instrument
-homologué de mesure des gaz d’échappement, appareil optique de
-réglage des phares.
+– élévateur ou fosse, chargeur de batteries, poste de soudure, cric, appareil
+de montage et de démontage des pneus, équilibreuse, appareil de contrôle de la géométrie (plaque de mesure), instrument homologué de mesure des gaz d’échappement, appareil optique de réglage des phares.
 19
 
 Entreprise d’essai de véhicules
 19.1 Qualifications et expérience professionnelles du requérant ou d’une autre
 personne responsable dans l’entreprise:
-– certificat de capacité de mécanicien ou de réparateur en automobiles, et au total 5 ans d’activité dans la branche ou dans un atelier de
-réparation, ou
-– 6 ans d’activité professionnelle dans la branche ou dans un atelier
-de réparation.
+– certificat de capacité de mécanicien ou de réparateur en automobiles, et
+au total 5 ans d’activité dans la branche ou dans un atelier de réparation,
+ou
+– 6 ans d’activité professionnelle dans la branche ou dans un atelier de réparation.
 19.2 Importance de l’entreprise pour
 19.21 un permis de circulation collectif:
 essai d’au moins 20 véhicules par année;
 19.22 permis de circulation collectifs supplémentaires:
-nombre de permis de circulation collectifs
-
 1 + 8y − 1
-, y étant
 2
+, y étant égal au nomnombre de permis de circulation collectifs
+bre des personnes qui occupent, à titre principal, une activité directement liée
+au secteur des véhicules automobiles. En outre, 20 véhicules supplémentaires
+devront annuellement faire l’objet d’un essai pour chaque permis de circulation collectif.
 
-égal au nombre des personnes qui occupent, à titre principal, une activité
-directement liée au secteur des véhicules automobiles. En outre, 20
-véhicules supplémentaires devront annuellement faire l’objet d’un essai
-pour chaque permis de circulation collectif.
 19.3 Locaux de l’entreprise:
 – local d’au moins 50 m2 pour la préparation des véhicules,
-66
-
-Assurance des véhicules
-
-–
-–
+69
 
 741.31
 
-place de stationnement pour 2 véhicules supplémentaires au minimum et
+Circulation routière
+
+–
+–
+
+place de stationnement pour 2 véhicules supplémentaires au minimum
+et
 bureau avec téléphone.
 
 19.4 Installations de l’entreprise:
 – installations et outillage pour la préparation des véhicules,
-– élévateur ou fosse, chargeur de batteries, cric, appareil optique de
-réglage des phares, instrument homologué de mesure des gaz
-d’échappement.
+– élévateur ou fosse, chargeur de batteries, cric, appareil optique de réglage des phares, instrument homologué de mesure des gaz d’échappement.
 20
+
+70
 
 Entreprise qui exerce plusieurs genres d’activités
 Un permis de circulation collectif pourra être délivré à l’entreprise qui
@@ -3864,16 +4095,20 @@ taille globale de l’entreprise équivaut à la taille minimale prescrite pour
 un seul genre d’activité et que les locaux et les installations satisfont
 dans l’ensemble aux exigences fixées pour chaque genre d’activité.
 
-67
+Assurance des véhicules
 
 741.31
 
-Circulation routière
+Annexe 5128
 
-Annexe 5113
-
-113
-
-68
+128
 
 Abrogée par le ch. II de l’ACF du 5 sept. 1967 (RO 1967 1336).
+
+71
+
+741.31
+
+72
+
+Circulation routière
