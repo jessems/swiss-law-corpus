@@ -4,8 +4,8 @@ sr: "0.748.127.197.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1649_1649_1649"
 title: "Accord du 22 novembre 1984 entre le Conseil fédéral suisse et le Gouvernement du Royaume de Thaïlande relatif aux services aériens entre leurs territoires respectifs et au-delà (avec annexe)"
 lang: "fr"
-version: "1998-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1649_1649_1649/19980310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1649_1649_1649-19980310-fr-pdf-a.pdf"
+version: "2000-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1649_1649_1649/20001122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1649_1649_1649-20001122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu le 22 novembre 1984
 Approuvé par l’Assemblée fédérale le 9 juin 19871
 Entré en vigueur par échange de notes le 12 novembre 1987
 
-(Etat le 8 janvier 2002)
+(Etat le 19 août 2003)
 
 Le Conseil fédéral suisse
 et
@@ -65,6 +65,7 @@ RS 0.748.0
 1
 
 0.748.127.197.45
+
 d.
 
 Aviation
@@ -175,6 +176,7 @@ par rapport à l’entreprise désignée de l’autre Partie Contractante.
 3
 
 0.748.127.197.45
+
 Art. 53
 
 Aviation
@@ -472,6 +474,7 @@ au trafic sur les services convenus.
 9
 
 0.748.127.197.45
+
 Art. 17
 
 Aviation
@@ -575,24 +578,21 @@ Aviation
 Annexe9
 
 Tableaux de routes
-Tableau 1
-Routes sur lesquelles l’entreprise désignée par la Thaïlande peut exploiter des services aériens:
+Tableau I
+Routes sur lesquelles l’entreprise désignée par la Thaïlande peut exploiter des
+services aériens:
 Points de départ
 
 Points intermédiaires
 
-Points en Suisse
-
-Points au-delà de la Suisse
-
-Points
-en Thaïlande
-
-Points
+Points en Thaïlande Points
 intermédiaires
 
-Deux points
-en Suisse
+Points en Suisse
+
+Points au-delà
+
+Points en Suisse
 
 Points au-delà
 
@@ -606,30 +606,25 @@ Points intermédiaires
 Points en Thaïlande
 
 Points au-delà
-de la Thaïlande
+
+Points en Suisse
 
 Points
-en Suisse
+intemédiaires
 
-Points
-intermédiaires
-
-Deux points
-en Thaïlande
+Points en
+Thaïlande
 
 Points au-delà
 
 Notes
-1. Des points sur les routes spécifiées peuvent, à la convenance des entreprises désignées, ne pas être desservis lors de tous les vols ou de certains d’entre eux, à condition que les services convenus sur la route débutent à un point situé sur le territoire
-de la Partie Contractante qui a désigné l’entreprise de transport aérien.
-2. Chaque entreprise désignée peut terminer n’importe lequel des services convenus
-sur le territoire de l’autre Partie Contractante.
-3. Sous réserve du consentement des autorités aéronautiques de l’autre Partie Contractante, l’entreprise désignée peut desservir des points non mentionnés, à condition
-qu’il ne soit pas exercé de droits de trafic entre ces points et le territoire de cette
-Partie Contractante.
+1. Des points sur les routes spécifiées peuvent, à la convenance des entreprises désignées, ne pas être desservis lors de tous les vols ou de certains d’entre eux, à condition que les services convenus sur la route débutent à un point situé sur le territoire de la Partie contractante qui a désigné l’entreprise de transport aérien.
+2. Chaque entreprise désignée peut terminer n’importe lequel des services convenu
+sur le territoire de l’autre Partie contractante.
 
 9
 
 12
 
-Nouvelle teneur selon l’échange de notes du 1er nov. 1989 (RO 1990 271).
+Nouvelle teneur selon l’échange de notes entré en vigueur le 22 nov. 2000
+(RO 2003 2659).
