@@ -1,0 +1,684 @@
+---
+jurisdiction: "CH"
+sr: "0.814.021.3"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
+title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
+lang: "fr"
+version: "2002-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20021126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20021126-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+0.814.021.3
+
+Texte original
+
+Amendement au Protocole de Montréal
+relatif à des substances qui appauvrissent
+la couche d’ozone
+Conclu à Montréal le 17 septembre 1997
+Approuvé par l’Assemblée fédérale le 6 juin 20021
+Instrument de ratification déposé par la Suisse le 28 août 2002
+Entré en vigueur pour la Suisse le 26 novembre 2002
+
+(Etat le 9 septembre 2003)
+
+Art. 1
+
+Amendement
+
+A. Art. 4, par. 1quater
+Après le par. 1ter de l’art. 4 du Protocole2, insérer le paragraphe suivant:
+1quater. Dans un délai de un an à compter de la date d’entrée en vigueur du présent
+paragraphe, chacune des Parties interdit l’importation de la substance réglementée
+de l’annexe E en provenance de tout Etat non Partie au présent Protocole.
+B. Art. 4, par. 2quater
+Après le par. 2ter de l’art. 4 du Protocole insérer le paragraphe suivant:
+2quater. Un an après la date d’entrée en vigueur du présent paragraphe, chacune des
+Parties interdit l’exportation de la substance réglementée de l’annexe E vers un Etat
+non Partie au présent Protocole.
+C. Art. 4, par. 5 à 7
+Aux par. 5 à 7 de l’art. 4 du Protocole, remplacer: du Groupe II de l’annexe C par:
+du Groupe II de l’annexe C et à l’annexe E
+D. Art. 4, par. 8
+Au par. 8 de l’art. 4 du Protocole, remplacer: de l’art. 2G par: des art. 2G et 2H
+E. Art. 4A
+
+Réglementation des échanges commerciaux avec les Parties
+
+L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
+1. Lorsque, après la date d’élimination qui lui est applicable pour une substance
+réglementée donnée, une Partie n’est pas en mesure, bien qu’ayant pris toutes les
+mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de met-
+
+RO 2003 3288; FF 2002 906
+1
+RO 2003 3287
+2
+RS 0.814.021
+
+1
+
+0.814.021.3
+
+Protection de l'équilibre écologique
+
+tre un terme à la production de ladite substance destinée à la consommation intérieure, aux fins d’utilisations autres que celles que les Parties ont décidé de considérer comme essentielles, ladite Partie interdit l’exportation de quantités utilisées, recyclées et régénérées de ladite substance lorsque ces quantités sont destinées à
+d’autres fins que la destruction.
+2. Le par. 1 du présent article s’applique sous réserve de l’application de l’art. 11 de
+la Convention et de la procédure de non respect élaborée au titre de l’art. 8 du Protocole.
+F. Art. 4B
+
+Autorisation
+
+L’article ci-après est ajouté au Protocole en tant qu’art. 4B:
+1. Chaque Partie met en place et en oeuvre, le 1er janvier 2000 au plus tard ou dans
+un délai de trois mois à compter de la date d’entrée en vigueur du présent article en
+ce qui la concerne, la date la plus éloignée étant retenue, un système d’autorisation
+des importations et des exportations de substances réglementées nouvelles, utilisées,
+recyclées et régénérées des annexes A à E.
+2. Nonobstant les dispositions du par. 1 du présent article, chaque Partie visée au
+par. 1 de l’art. 5 qui décide qu’elle n’est pas en mesure de mettre en place et en oeuvre un système d’autorisation des importations et des exportations des substances
+réglementées des annexes C et E peut reporter au 1er janvier 2005 et au 1er janvier
+2002, respectivement, l’adoption de ces mesures.
+3. Chaque Partie, dans un délai de trois mois à compter de la date d’entrée en vigueur du système d’autorisation, fait rapport au Secrétariat sur la mise en place et le
+fonctionnement dudit système.
+4. Le Secrétariat établit et diffuse périodiquement à toutes les Parties la liste des
+Parties ayant fait rapport sur leur système d’autorisation et communique cette information au Comité d’application aux fins d’examen de recommandations appropriées
+aux Parties.
+Art. 2
+
+Rapport avec l’amendement de 1992
+
+Aucun Etat ni aucune organisation régionale d’intégration économique ne peut déposer un instrument de ratification, d’acceptation et d’approbation du présent amendement ou d’adhésion audit amendement s’il n’a, au préalable ou simultanément,
+déposé un instrument de ratification, d’acceptation et d’approbation de
+l’Amendement adopté par la quatrième Réunion des Parties à Copenhague, le
+25 novembre 1992, ou d’adhésion audit Amendement.
+Art. 3
+
+Entrée en vigueur
+
+1. Le présent Amendement entre en vigueur le 1er janvier 1999, sous réserve du dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou
+d’approbation de l’Amendement ou d’adhésion à l’Amendement par des Etats ou
+des organisations régionales d’intégration économique Parties au Protocole de
+Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette
+2
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+
+0.814.021.3
+
+date ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur
+le quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
+2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
+3. Postérieurement à l’entrée en vigueur du présent Amendement, comme cela est
+prévu au par. 1, l’Amendement entre en vigueur pour toute autre Partie au Protocole
+le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
+(Suivent les signatures)
+
+3
+
+0.814.021.3
+
+Protection de l'équilibre écologique
+
+Champ d’application de l’amendement le 28 juillet 2003
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Allemagne
+Antigua-et-Barbuda
+Argentine
+Australie
+Autriche
+Azerbaïdjan
+Bahreïn
+Bangladesh
+Barbade
+Bolivie
+Bulgarie
+Burkina Faso
+Burundi
+Canada
+Cap-Vert
+Chili
+Chypre
+Colombie
+Communauté européenne
+(CE/UE/CEE)
+Comores
+Congo (Brazzaville)
+Corée (Nord)
+Corée (Sud)
+Croatie
+Djibouti
+Egypte
+El Salvador
+Espagne
+Estonie
+Finlande
+Gabon
+Géorgie
+Grenade
+Guatemala
+Guinée-Bissau
+Guyana
+Haïti
+Hongrie
+Inde
+Iran
+Islande
+Israël
+
+5 janvier
+10 février
+15 février
+5 janvier
+7 août
+28 septembre
+13 mars
+27 juillet
+10 décembre
+12 avril
+24 novembre
+11 novembre
+18 octobre
+27 mars
+31 juillet
+17 juin
+2 juin
+16 juin
+
+1999
+2000
+2001
+1999
+2000
+2000
+2001
+2001
+2002 A
+1999 A
+1999
+2002
+2001
+1998
+2001 A
+1998
+2003
+2003 A
+
+10 novembre
+10 mai
+16 mai
+10 novembre
+5 novembre
+27 décembre
+11 juin
+25 octobre
+10 mars
+10 novembre
+22 février
+9 février
+16 janvier
+10 novembre
+29 octobre
+10 novembre
+31 août
+14 septembre
+
+1999
+2000
+2001
+1999
+2000
+2000
+2001
+2001
+2003
+1999
+2000
+2003
+2002
+1999
+2001
+1999
+2003
+2003
+
+17 novembre
+2 décembre
+19 octobre
+13 décembre
+19 août
+8 septembre
+30 juillet
+20 juillet
+8 décembre
+11 mai
+11 avril
+18 juin
+4 décembre
+12 juillet
+20 mai
+21 janvier
+12 novembre
+23 juillet
+29 mars
+26 juillet
+3 mars
+17 octobre
+8 février
+28 mai
+
+2000
+2002 A
+2001 A
+2001 A
+1998
+2000
+1999 A
+2000
+2000 A
+1999
+2003 A
+2001
+2000 A
+2000 A
+1999 A
+2002 A
+2002 A
+1999
+2000 A
+1999
+2003 A
+2001
+2000
+2003
+
+15 février
+2 mars
+17 janvier
+13 mars
+10 novembre
+7 décembre
+10 novembre
+18 octobre
+8 mars
+10 novembre
+10 juillet
+16 septembre
+4 mars
+10 octobre
+10 novembre
+21 avril
+10 février
+10 novembre
+27 juin
+10 novembre
+1er juin
+15 janvier
+8 mai
+26 août
+
+2001
+2003
+2002
+2002
+1999
+2000
+1999
+2000
+2001
+1999
+2003
+2001
+2001
+2000
+1999
+2002
+2003
+1999
+2000
+1999
+2003
+2002
+2000
+2003
+
+4
+
+Entrée en vigueur
+
+0.814.021.3
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Italie
+Japon
+Jordanie
+Kenya
+Kirghizistan
+Koweït
+Lettonie
+Liban
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Maldives
+Mali
+Marshall, Iles
+Maurice
+Micronésie
+Monaco
+Mongolie
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Tokelau
+Ouganda
+Palaos
+Panama
+Paraguay
+Pays-Bas
+Pologne
+République tchèque
+Roumanie
+Royaume-Uni
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+
+1er mai
+30 août
+3 février
+12 juillet
+13 mai
+13 juin
+14 juin
+31 juillet
+8 février
+31 août
+16 janvier
+26 octobre
+27 septembre
+7 mars
+27 janvier
+24 mars
+27 novembre
+26 juillet
+28 mars
+8 octobre
+27 septembre
+30 décembre
+3 juin
+3 juin
+23 novembre
+29 mai
+5 mars
+27 avril
+21 février
+6 décembre
+5 novembre
+21 mai
+12 octobre
+24 août
+25 février
+17 août
+4 octobre
+19 novembre
+12 août
+26 août
+29 août
+22 septembre
+3 novembre
+15 novembre
+
+Entrée en vigueur
+
+2001
+2002
+1999
+2000
+2003
+2003 A
+2002
+2000 A
+1999
+1999 A
+2002 A
+2001
+2001
+2003
+2003 A
+2003
+2001 A
+2001
+2002
+1999
+2001
+1998
+1999
+1999
+1999 A
+2001 A
+1999
+2001
+2000
+1999
+1999
+2001
+2001
+1999 A
+1999
+1999 A
+2001
+2001 A
+1999 A
+2002 A
+2001 A
+2000 A
+1999
+1999
+
+30 juillet
+28 novembre
+10 novembre
+10 octobre
+11 août
+11 septembre
+12 septembre
+29 octobre
+10 novembre
+29 novembre
+16 avril
+24 janvier
+26 décembre
+5 juin
+27 avril
+22 juin
+25 février
+24 octobre
+26 juin
+6 janvier
+26 décembre
+10 novembre
+10 novembre
+10 novembre
+21 février
+27 août
+10 novembre
+26 juillet
+21 mai
+5 mars
+3 février
+19 août
+10 janvier
+22 novembre
+10 novembre
+15 novembre
+2 janvier
+17 février
+10 novembre
+24 novembre
+27 novembre
+21 décembre
+1er février
+13 février
+
+2001
+2002
+1999
+2000
+2003
+2003
+2002
+2000
+1999
+1999
+2002
+2002
+2001
+2003
+2003
+2003
+2002
+2001
+2002
+2000
+2001
+1999
+1999
+1999
+2000
+2001
+1999
+2001
+2000
+2000
+2000
+2001
+2002
+1999
+1999
+1999
+2002
+2002
+1999
+2002
+2001
+2000
+2000
+2000
+
+5
+
+0.814.021.3
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Somalie
+Sri Lanka
+Suède
+Suisse
+Syrie
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Trinité-et-Tobago
+Tunisie
+Tuvalu
+Uruguay
+Venezuela
+Yémen
+
+1er août
+20 août
+12 juillet
+28 août
+30 novembre
+6 décembre
+30 mai
+23 juin
+26 novembre
+10 juin
+19 octobre
+31 août
+16 février
+13 mai
+23 avril
+
+6
+
+Entrée en vigueur
+
+2001 A
+1999 A
+1999
+2002
+1999 A
+2002
+2001
+2003
+2001
+1999
+1999
+2000
+2000 A
+2002
+2001 A
+
+30 octobre
+18 novembre
+10 novembre
+26 novembre
+28 février
+6 mars
+28 août
+22 septembre
+24 février
+10 novembre
+17 janvier
+29 novembre
+16 mai
+11 août
+22 juillet
+
+2001
+1999
+1999
+2002
+2000
+2003
+2001
+2003
+2002
+1999
+2000
+2000
+2000
+2002
+2001
