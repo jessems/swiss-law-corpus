@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS)"
 short: "OEnS"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20000801-it-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20011001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’entrata e la notificazione degli stranieri
 (OEnS)
-del 14 gennaio 1998 (Stato 25 luglio 2000)
+del 14 gennaio 1998 (Stato 2 ottobre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 3 capoverso 1 e 25 capoverso 1 della legge federale
@@ -78,6 +78,7 @@ RS 142.20
 1
 
 142.211
+
 c.
 
 Cittadinanza. Domicilio. Dimora
@@ -124,61 +125,63 @@ b.
 
 le persone con doppia cittadinanza, svizzera e straniera;
 
-c.
+c.2
 
-gli stranieri con un permesso valido di dimora o di domicilio;
+gli stranieri con un permesso valido di dimora, di domicilio o per frontalieri;
 
 d.
 
 nell’esercizio delle loro funzioni, i membri degli equipaggi delle imprese di
 aerotrasporti, in possesso di un certificato di capacità o di un certificato di
-membro dell’equipaggio, giusta l’appendice 9 della Convenzione, del 7 dicembre 19442 relativa all’aviazione civile internazionale;
+membro dell’equipaggio, giusta l’appendice 9 della Convenzione, del 7 dicembre 19443 relativa all’aviazione civile internazionale;
 
 e.
 
 i passeggeri del traffico di linea aereo concessionato che si trovano in transito giusta l’articolo 5 capoversi 1 e 3.
 
-2 Se sono adempite le condizioni d’entrata giusta l’articolo 1 e segnatamente se è
-garantita la partenza dal Paese entro i termini previsti, per l’entrata in vista di un
-soggiorno che non superi tre mesi e il cui scopo è conforme all’articolo 11 capoverso 1 lettere a – f, non necessitano inoltre di un visto:3
+2 Se sono adempite le condizioni d’entrata giusta l’articolo 1 e segnatamente se è ga-
 
-a.4 i cittadini di Stati con i quali esistono relativi accordi bilaterali o multilaterali nonché i cittadini di Argentina, Australia, Brasile, Canada, El Salvador,
+rantita la partenza dal Paese entro i termini previsti, per l’entrata in vista di un soggiorno che non superi tre mesi e il cui scopo è conforme all’articolo 11 capoverso 1,
+non necessitano inoltre di un visto:4
+a.5 i cittadini di Stati con i quali esistono relativi accordi bilaterali o multilaterali nonché i cittadini di Argentina, Australia, Brasile, Canada, El Salvador,
 Guatemala, Guyana, Messico, Nicaragua, Stati Uniti d’America, Sudafrica,
 Uruguay e Venezuela;
-
 2
 3
 4
+5
 
 2
 
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
 RS 0.748.0
-Nuovo testo giusta il n. I dell’O del 5 lug. 2000 (RU 2000 1835).
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
 Nuovo testo giusta il n. I dell’O del 21 ott. 1998, in vigore dal 1° gen. 1999
-(RU 1998 2613) e giusta il n. I dell'O del 14 dic. 1998 (RU 1999 467).
+(RU 1998 2613) e giusta il n. I dell’O del 14 dic. 1998 (RU 1999 467).
 
 Entrata e notificazione degli stranieri
 
 142.211
 
-b.5 i titolari di un passaporto diplomatico, di servizio o speciale valido di Bolivia, Colombia, Cuba, Repubblica Dominicana, Ecuador e Perù nonché di
+b.6 i titolari di un passaporto diplomatico, di servizio o speciale valido di Bolivia, Colombia, Cuba, Repubblica Dominicana, Ecuador e Perù nonché di
 altri Stati con i quali esistono pertinenti accordi bilaterali o multilaterali ;
-c.6 i titolari di un passaporto valido rilasciato dal loro Paese e di un permesso di
+c.7 i titolari di un passaporto valido rilasciato dal loro Paese e di un permesso di
 residenza durevole rilasciato da uno Stato membro dell’Unione europea
 (UE) o dell’Associazione europea di libero scambio (AELS), da Andorra,
 Canada, Monaco, San Marino o dagli Stati Uniti d’America; il permesso di
 residenza deve essere comprovato mediante un documento (titolo di soggiorno) valido e debitamente protetto contro le falsificazioni;
-d.7 i titolari di un visto di Schengen valido e di un passaporto diplomatico, di
+d.8 i titolari di un visto di Schengen valido e di un passaporto diplomatico, di
 servizio, speciale o ordinario valido rilasciato da Arabia Saudita, Bahrein,
-Emirati arabi uniti, Kuwait, Oman, Qatar o Tailandia.
+Emirati arabi uniti, Kuwait, Oman, Qatar o Tailandia;
+e.9 i titolari di un visto Schengen valido e di un passaporto ordinario valido rilasciato da Taiwan10.
 3 In una pertinente istruzione e in collaborazione con il Dipartimento federale degli
 
 affari esteri (DFAE), l’Ufficio indica i titoli di residenza (cpv. 2 lett. c) e i visti di
-Schengen (cpv. 2 lett. d) riconosciuti.8
+Schengen (cpv. 2 lett. d) riconosciuti.11
 4 L’Ufficio può, nel caso particolare, esimere dall’obbligo del visto cittadini di altri
 Stati. D’intesa con le autorità federali e cantonali competenti, può semplificare le
 formalità in materia di visto e concludere con le agenzie di viaggio memorandum
-d’intesa relativi alle modalità e agli obblighi definiti nella presente ordinanza.9
+d’intesa relativi alle modalità e agli obblighi definiti nella presente ordinanza.12
 
 Art. 5
 
@@ -210,13 +213,31 @@ prima dell’arrivo hanno prenotato un posto per la prosecuzione del viaggio.
 2 In deroga al capoverso 1, soggiacciono all’obbligo del visto i cittadini di Afgani-
 
 stan, Angola, Bangladesh, Repubblica democratica del Congo, Etiopia, Ghana, India, Iran, Libano, Nigeria, Pakistan, Sri Lanka e Turchia.
-3 Fanno eccezione all’obbligo del visto giusta il capoverso 2:
-
-5
 6
 7
 8
 9
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 21 ott. 1998, in vigore dal 1° gen. 1999
+(RU 1998 2613).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2000 (RU 2000 1835).
+Introdotta dal n. I dell’O del 5 lug. 2000 (RU 2000 1835).
+Introdotta dal n. I dell’O del 5 set. 2001 (RU 2001 2325).
+La presente disposizione non influisce sul riconoscimento internazionale di Taiwan da
+parte della Svizzera.
+Introdotto dal n. I dell’O del 5 lug. 2000 (RU 2000 1835).
+Originario capoverso 3.
+
+3
+
+142.211
+
+Cittadinanza. Domicilio. Dimora
+
+3 Fanno eccezione all’obbligo del visto giusta il capoverso 2:
 
 a.
 
@@ -227,24 +248,12 @@ b.
 i titolari di un passaporto valido e di un permesso di dimora o di domicilio
 valido;
 
-Nuovo testo giusta il n. I dell’O del 21 ott. 1998, in vigore dal 1° gen. 1999
-(RU 1998 2613).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2000 (RU 2000 1835).
-Introdotta dal n. I dell’O del 5 lug. 2000 (RU 2000 1835).
-Introdotto dal n. I dell’O del 5 lug. 2000 (RU 2000 1835).
-Originario capoverso 3.
-
-3
-
-142.211
 c.
-
-Cittadinanza. Domicilio. Dimora
 
 i titolari di un passaporto valido e di un visto valido o di un permesso di residenza valido rilasciato dal Principato di Andorra, dal Canada, dal Principato di Monaco, dalla Repubblica di San Marino, dagli Stati Uniti
 d’America, da uno Stato membro dell’AELS o dell’Unione europea.
 
-4 I cittadini di Iraq e Somalia necessitano in ogni caso di un visto.10
+4 I cittadini di Iraq e Somalia necessitano in ogni caso di un visto.13
 
 Sezione 2: Dichiarazione di garanzia
 Art. 6
@@ -285,7 +294,17 @@ quattro mesi.
 3 L’importo della garanzia ammonta a 20 000 franchi per persone singole e per
 gruppi e famiglie composti di 10 persone al massimo.
 
+13
+
+4
+
+Nuovo testo giusta il n. I dell’O del 17 mag. 2000 (RU 2000 1293).
+
+Entrata e notificazione degli stranieri
+
 Art. 8
+
+142.211
 
 Procedura
 
@@ -297,15 +316,6 @@ competente.
 2 I dati concernenti la dichiarazione di garanzia possono essere comunicati, in casi
 
 particolari e motivati, alle autorità interessate, segnatamente alle autorità d’assistenza.
-10
-
-4
-
-Nuovo testo giusta il n. I dell’O del 17 mag. 2000 (RU 2000 1293).
-
-Entrata e notificazione degli stranieri
-
-142.211
 
 Capitolo 2: Visto
 Sezione 1: Richiesta e rilascio del visto
@@ -316,15 +326,15 @@ Visto
 1 Un visto può essere rilasciato agli stranieri che adempiono le condizioni d’entrata
 
 di cui all’articolo 1.
-2 Il visto è apposto sul documento di viaggio dello straniero, con contrassegno di
+2 Il visto è apposto sul documento di viaggio dello straniero, con contrassegno di si-
 
-sicurezza, quale attestazione di controllo. Esso contiene informazioni sullo scopo del
+curezza, quale attestazione di controllo. Esso contiene informazioni sullo scopo del
 viaggio e del soggiorno, il termine di utilizzo, il numero di passaggi del confine e la
 durata del soggiorno, nonché, se del caso, ulteriori condizioni.
 3 Per gruppi compatti può essere rilasciato un visto collettivo a condizione che i
 
 membri entrino ed escano in gruppo.
-Art. 9a11
+Art. 9a14
 
 Impronte digitali
 
@@ -332,9 +342,9 @@ Impronte digitali
 
 dere le impronte digitali di stranieri che depositano una domanda di visto e la cui
 identità è incerta.
-2 Le impronte digitali non possono essere registrate in una banca dati elettronica.
+2 Le impronte digitali non possono essere registrate in una banca dati elettronica. Es-
 
-Esse sono confrontate con le impronte digitali nel sistema AFIS (Sistema automatico
+se sono confrontate con le impronte digitali nel sistema AFIS (Sistema automatico
 d’identificazione delle impronte digitali) e possono essere conservate al massimo per
 sei mesi. L’Ufficio designa il servizio incaricato di distruggerle.
 3 L’Ufficio disciplina i dettagli in una direttiva.
@@ -350,10 +360,19 @@ presso la rappresentanza svizzera competente nel luogo di domicilio. L’Ufficio
 
 manda, altri documenti atti a comprovare lo scopo e le circostanze del soggiorno
 previsto o del transito previsto.
+
+14
+
+Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661).
+
+5
+
+142.211
+
+Cittadinanza. Domicilio. Dimora
+
 3 Per l’ottenimento di un visto di transito, lo straniero deve adempiere le condizioni
 d’entrata di cui all’articolo 1 nonché:
-
-11
 
 a.
 
@@ -365,14 +384,7 @@ b.
 per il transito in aeroporto, addurre la prova del possesso di un biglietto
 d’aereo valido sino al luogo di destinazione.
 
-Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661).
-
-5
-
-142.211
 Art. 11
-
-Cittadinanza. Domicilio. Dimora
 
 Durata e scopo del soggiorno
 
@@ -387,28 +399,16 @@ b.
 
 visita;
 
-c.
-
-colloqui d’affari;
-
-d.
-
-cure mediche o soggiorno di cura;
-
-e.
-
-partecipazione a manifestazioni di carattere scientifico, economico, culturale, religioso o sportivo;
-
-f.
-
-attività temporanea di corrispondente per media esteri (art. 2 cpv. 5 dell’ordinanza d’esecuzione del 1° marzo 194912 della legge federale concernente
-la dimora e il domicilio degli stranieri (ODDS));
-
-g.
-
-attività lucrativa senza assunzione d’impiego, nella misura in cui essa non
+c.15 formazione teorica;
+d.16 colloqui d’affari;
+e.17 cure mediche o soggiorno di cura;
+f.18 partecipazione a manifestazioni di carattere scientifico, economico, culturale, religioso o sportivo;
+g.19 attività di autista al servizio di un’impresa con sede all’estero, in occasione
+di trasporti di persone o merci in Svizzera o attraverso la Svizzera (transito);
+h.20 attività temporanea di corrispondente per media esteri (art. 2 cpv. 5 dell’ordinanza d’esecuzione del 1° marzo 194921 della legge federale concernente
+la dimora e il domicilio degli stranieri, ODDS);
+i.22 attività lucrativa senza assunzione d’impiego, nella misura in cui essa non
 superi gli otto giorni in un periodo di 90 giorni (art. 2 cpv. 4 e 6 ODDS).
-
 2 Per un soggiorno più lungo o con altri scopi, la rappresentanza all’estero può rila-
 
 sciare il visto solo se autorizzata dall’autorità competente (art. 16-18).
@@ -420,7 +420,32 @@ Termine di utilizzo
 
 Per il visto è stabilito un termine di utilizzo, secondo i bisogni del richiedente e previo esame della validità del documento di viaggio. Esso è di tre anni al massimo, ma
 non supera sei mesi se viene rilasciato per la prima volta.
+
+15
+16
+17
+18
+19
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
+Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
+Introdotta dal n. I dell’O del 5 set. 2001 (RU 2001 2325).
+RS 142.201
+Introdotta dal n. I dell’O del 5 set. 2001 (RU 2001 2325).
+
+Entrata e notificazione degli stranieri
+
 Art. 13
+
+142.211
 
 Visto di ritorno
 
@@ -438,10 +463,6 @@ Rifiuto del visto
 ticolo 1.
 2 Esso è inoltre rifiutato se:
 
-12
-
-6
-
 a.
 
 non sono prodotti i documenti di cui all’articolo 10 capoversi 2 e 3;
@@ -450,13 +471,7 @@ b.
 
 si forniscono false indicazioni o si producono documenti contraffatti o alterati allo scopo di ottenere fraudolentemente il visto; o
 
-RS 142.201
-
-Entrata e notificazione degli stranieri
-
 c.
-
-142.211
 
 sussistono fondati dubbi sull’identità del richiedente o sullo scopo del soggiorno.
 
@@ -487,6 +502,12 @@ b.
 
 non adempie una condizione menzionata nel visto.
 
+7
+
+142.211
+
+Cittadinanza. Domicilio. Dimora
+
 Capitolo 3: Autorità e procedura
 Art. 16
 
@@ -506,8 +527,8 @@ transitano in Svizzera in veste ufficiale;
 c.
 
 le persone che godono di privilegi e immunità, in virtù delle Convenzioni di
-Vienna del 18 aprile 196113 sulle relazioni diplomatiche e del 24 aprile
-196314 sulle relazioni consolari o in virtù di accordi di sede con la Svizzera.
+Vienna del 18 aprile 196123 sulle relazioni diplomatiche e del 24 aprile
+196324 sulle relazioni consolari o in virtù di accordi di sede con la Svizzera.
 
 2 Il DFAE può, in casi particolari e d’intesa con l’Ufficio, autorizzare altri servizi,
 
@@ -519,30 +540,20 @@ Competenze del DFGP
 Il Dipartimento federale di giustizia e polizia (DFGP) determina:
 a.
 
-13
-14
-
 quali richieste di visto debbano essere in generale sottoposte all’Ufficio;
 
-RS 0.191.01
-RS 0.191.02
-
-7
-
-142.211
 b.
+
+le modalità delle iscrizioni sui documenti di viaggio esteri e quelle di conservazione degli atti relativi al visto.
 
 Art. 18
 
-Cittadinanza. Domicilio. Dimora
-
-le modalità delle iscrizioni sui documenti di viaggio esteri e quelle di conservazione degli atti relativi al visto.
 Competenze dell’Ufficio
 
 1 Il rilascio del visto compete all’Ufficio. Sono salve le competenze del DFAE di cui
 
 all’articolo 16, dell’Ufficio federale dei rifugiati di cui agli articoli 13b, 13c e 13d
-della legge sull’asilo del 5 ottobre 197915 e delle autorità cantonali di polizia degli
+della legge sull’asilo del 5 ottobre 197925 e delle autorità cantonali di polizia degli
 stranieri se il soggiorno previsto necessita di un permesso di dimora.
 2 L’Ufficio è competente per tutti i compiti non assegnati a un’altra autorità federale,
 e in particolare per il disciplinamento dell’obbligo di consultazione nel caso singolo,
@@ -556,6 +567,22 @@ di controllo alla frontiera
 
 1 Fatti salvi gli articoli 16 e 18, le rappresentanze all’estero rilasciano autonomamente il visto su incarico dell’Ufficio:
 
+23
+24
+25
+
+8
+
+RS 0.191.01
+RS 0.191.02
+[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1
+2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262
+art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31).
+
+Entrata e notificazione degli stranieri
+
+142.211
+
 a.
 
 per uno o più transiti (visto di transito), quando il transito ha luogo entro 48
@@ -567,9 +594,9 @@ b.
 per una o più entrate relative a un soggiorno che non superi i tre mesi giusta
 l’articolo 11 capoverso 1 (visto d’entrata).
 
-2 Eccezionalmente gli organi di controllo alla frontiera possono rilasciare il visto
+2 Eccezionalmente gli organi di controllo alla frontiera possono rilasciare il visto se-
 
-secondo le istruzioni dell’Ufficio.
+condo le istruzioni dell’Ufficio.
 Art. 20
 
 Sorveglianza
@@ -588,19 +615,7 @@ d’atterraggio e aerodromi che il DFGP dichiara aperti al grande traffico di co
 
 del confine da parte di stranieri in alta montagna nonché i disciplinamenti derogativi
 in accordi bilaterali e multilaterali.
-15
-
-8
-
-[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1
-2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262
-art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31).
-
-Entrata e notificazione degli stranieri
-
 Art. 22
-
-142.211
 
 Controllo alla frontiera
 
@@ -626,8 +641,18 @@ mazione non verrà prolungato o rinnovato, oppure non sarà più valido, deve fa
 immediata e spontanea comunicazione all’autorità cantonale competente.
 3 Rimangono salve le più severe disposizioni in materia di notificazione della LDDS
 
-e della relativa ordinanza d’esecuzione del 1° marzo 194916.
+e della relativa ordinanza d’esecuzione del 1° marzo 194926.
+26
+
+RS 142.201
+
+9
+
+142.211
+
 Art. 24
+
+Cittadinanza. Domicilio. Dimora
 
 Obbligo di notificazione dell’alloggiatore
 
@@ -647,23 +672,12 @@ Collaborazione delle autorità
 1 Le autorità cantonali e federali competenti per l’esecuzione delle disposizioni con-
 
 cernenti l’entrata evadono senza indugio le richieste. Ciò facendo collaborano strettamente tra loro.
-
-16
-
-RS 142.201
-
-9
-
-142.211
-
-Cittadinanza. Domicilio. Dimora
-
 2 Il DFAE o l’Ufficio sottopone per parere la richiesta di persone che possono pregiudicare la sicurezza e l’ordine pubblici, nonché le relazioni internazionali della
 Svizzera, segnatamente alle autorità seguenti:
 
 a.
 
-Polizia federale;
+...27;
 
 b.
 
@@ -671,7 +685,7 @@ Ufficio federale di polizia;
 
 c.
 
-Segretariato di Stato dell'economia (Seco)17;
+Segretariato di Stato dell’economia (Seco)28;
 
 d.
 
@@ -692,6 +706,12 @@ Collaborazione con imprese di trasporto di persone
 1 L’Ufficio collabora con le imprese di trasporto di persone del traffico di linea con-
 
 cessionato transfrontaliero, segnatamente:
+
+27
+28
+
+10
+
 a.
 
 cooperando alla formazione e al perfezionamento nell’ambito delle pertinenti prescrizioni di diritto e dei metodi atti a impedire l’entrata di persone
@@ -701,8 +721,16 @@ b.
 
 prestando consulenza in vista della prevenzione e dell’individuazione di documenti e visti contraffatti.
 
-2 Le modalità della collaborazione possono essere stabilite nella concessione stessa o
+La designazione dell’unità amministrativa è stata stralciata giusta l’art. 4a dell’O del 15
+giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuova denominazione giusta l’art. 22 cpv. 3 dell’O del 17 nov. 1999, in vigore dal 1°
+lug. 1999 (RU 2000 187).
 
+Entrata e notificazione degli stranieri
+
+142.211
+
+2 Le modalità della collaborazione possono essere stabilite nella concessione stessa o
 in un memorandum.
 
 Capitolo 7: Protezione giuridica e disposizione penale
@@ -722,28 +750,17 @@ Disposizione penale
 
 Le infrazioni alla presente ordinanza sono punite giusta gli articoli 23 e 24 LDDS.
 
-17
-
-10
-
-Nuova denominazione giusta l'art. 22 cpv. 3 dell'O del 17 nov. 1999, in vigore dal 1°
-lug. 1999 (RU 2000 187).
-
-Entrata e notificazione degli stranieri
-
-142.211
-
 Capitolo 8: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 10 aprile 194618 concernente l’entrata e la notificazione degli stranieri è abrogata.
+L’ordinanza del 10 aprile 194629 concernente l’entrata e la notificazione degli stranieri è abrogata.
 Art. 30
 
 Modifica del diritto vigente
 
-L’ordinanza sulle tasse LDDS del 20 maggio 198719 è modificata come segue:
+L’ordinanza sulle tasse LDDS del 20 maggio 198730 è modificata come segue:
 Art. 15 cpv. 1 lett. a e 5
 ...
 Art. 31
@@ -752,8 +769,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 1998.
 
-18
-19
+29
+30
 
 [CS 1 135 ; RU 1988 126, 1992 1266, 1993 2024, 1994 1453 art. 12 cpv. 2, 1996 894,
 1997 2442]
