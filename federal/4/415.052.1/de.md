@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Verordnung des VBS vom 31. Oktober 2001 über Dopingmittel und -methoden (Dopingmittelverordnung)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Verordnung des VBS
 415.052.1
 
 (Dopingmittelverordnung)
-vom 31. Oktober 2001 (Stand am 17. Dezember 2002)
+vom 31. Oktober 2001 (Stand am 9. Dezember 2003)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 11c des Bundesgesetzes vom 17. März 19721 über die
 Förderung von Turnen und Sport (Gesetz),
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -42,43 +41,34 @@ Verbotene Mittel
 1 Mittel, die einer der folgenden Substanzklassen angehören, gelten im reglemen-
 
 tierten Wettkampfsport als unerlaubte Dopingmittel:
-a.2 stimulierende Substanzen;
-b.
-
-Narkoanalgetika;
-
+a.2 Stimulanzien;
+b.3 Narkotika;
 c.
 
 Anabolika;
 
-d.
-
-Diuretika;
-
-e.
-
-Peptidhormone und analog wirkende Substanzen (Mimetics);
-
-f.3
+d.4 Peptidhormone;
+e.5 Beta-2-Agonisten;
+f.6
 
 antiöstrogen wirkende Substanzen;
-
-g.4
-
-maskierende Substanzen.
-
-2 Die einzelnen verbotenen Mittel sind im Anhang aufgeführt.
 
 AS 2001 3319
 1
 SR 415.0
 2
-Fassung gemäss Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4033).
+Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4279).
 3
-Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4033).
+Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4279).
 4
+Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4279).
+5
+Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4279).
+6
 Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4033).
 
@@ -86,21 +76,27 @@ Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 
 
 415.052.1
 
-Art. 4
-
 Turnen und Sport
+
+g.7 maskierende Substanzen.
+2 Die einzelnen verbotenen Mittel sind im Anhang aufgeführt.
+
+Art. 4
 
 Verbotene Methoden
 
 1 Im reglementierten Wettkampfsport ist die Anwendung folgender Methoden ver-
 
 boten:
-a.5 Erhöhung der Sauerstoffübertragung;
+a.8 Erhöhung der Transportkapazität für Sauerstoff;
 b.
 
 pharmakologische, chemische und physikalische Manipulation;
 
-c.6 Gendoping.
+c.9
+
+Gendoping.
+
 2 Die einzelnen verbotenen Methoden sind im Anhang aufgeführt.
 
 Art. 5
@@ -109,13 +105,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-5
-6
+7
+8
+9
 
 2
 
-Fassung gemäss Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
+Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4033).
+Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4279).
 Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4033).
 
@@ -123,76 +122,81 @@ Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 
 
 Dopingmittelverordnung
 
-Anhang7
+Anhang10
 (Art. 3 und 4)
 
-I. Liste der verbotenen Mittel in allen Sportarten
-1. Stimulierende Substanzen
-Die verbotenen Substanzen in dieser Klasse beinhalten jeweils ihre Isomeren L und
-D.
-a. Stimulanzien
+Verbotene Mittel und Methoden
+I. Liste der in allen Sportarten verbotenen Mittel
+1. Stimulanzien
+Die verbotenen Substanzen in dieser Klasse beinhalten jeweils ihre optischen L- und
+D-Isomere.
+Adrafinil
 Amfepramon
-Amfetamin
 Amiphenazol
+Amphetamin
+Amphetaminil
+Benzfetamin
 Bromantan
 Carphedon
-Cathin**
+Cathin*
 Clobenzorex
-Cropropamid
-Crotetamid
+Dimethylamphetamin
 Ephedrin**
-Etamivan
-Etilamfetamin
+Etilamphetamin
 Etilefrin
+*
+**
+
 Fencamfamin
 Fenetyllin
-
 Fenfluramin
 Fenproporex
-Heptaminol
-Koffein*
+Furfenorex
 Kokain
 Mefenorex
 Mephentermin
 Mesocarb
-Metamfetamin
-Methoxyphenamin
-Methylendioxyamfetamin
-Methylendioxymetamfetamin
+Methamphetamin
+Methylamphetamin
+Methylendioxyamphetamin
+Methylendioxymethamphetamin
+
 Methylephedrin**
 Methylphenidat
+Modafinil
 Nikethamid
-
-Norphenfluramin
-Parahydroxyamfetamin
+Norfenfluramin
+Parahydroxyamphetamin
 Pemolin
-Pentetrazol
 Phendimetrazin
 Phenmetrazin
 Phentermin
-Phenylpropanolamin**
-Pholedrin
-Pipradrol
 Prolintan
-Propylhexedrin
-Pseudoephedrin**
 Selegilin
 Strychnin
 
-Bei Koffein wird eine Probe als positiv erachtet, wenn im Urin mehr als 12 µg/ml
-enthalten sind.
-** Für Cathin gilt eine Urinkonzentration von mehr als 5 µg/ml als positiv. Für Ephedrin
-und Methylephedrin gelten Urinkonzentrationen von mehr als 10 µg/ml als positiv.
-Für Phenylpropanolamin und Pseudoephedrin werden Urinkonzentrationen von mehr als
-25 µg/ml als positiv beurteilt.
-Bemerkungen: Alle Imidazolinderivate sind zur lokalen Anwendung zugelassen. Vasokonstriktoren dürfen zusammen mit Lokalanästhetika angewendet werden. Die lokale Anwendung
-(z. B. Auge, Nase, rektal) von Präparaten, welche Adrenalin enthalten, ist erlaubt. Die Anwendung von Bupropion, Synephrin und Phenylephrin ist erlaubt.
-*
+Cathin ist verboten, wenn im Urin mehr als 5 µg/ml enthalten sind.
+Ephedrin oder Methylephedrin sind verboten, wenn im Urin mehr als 10 µg/ml enthalten
+sind.
 
-7
+2. Narkotika
+Buprenorphin
+Dextromoramid
+Diamorphin (Heroin)
+Hydromorphon
 
-Fassung gemäss Ziff. II der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4033).
+10
+
+Methadon
+Morphin
+Oxycodon
+
+Oxymorphon
+Pentazocin
+Pethidin
+
+Fassung gemäss Ziff. II der V des VBS vom 18. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4279).
 
 3
 
@@ -200,175 +204,138 @@ Fassung gemäss Ziff. II der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 
 
 Turnen und Sport
 
-b. Beta-2-Agonisten
-Bambuterol
-Formoterol*
-*
-
-Reproterol
-Salbutamol*
-
-Salmeterol*
-Terbutalin*
-
-Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind bei Asthma und
-Anstrengungsasthma zur Inhalation zugelassen (Meldung an den Vertrauensarzt der
-Fachkommission für Dopingbekämpfung). Bei Wettkämpfen muss der Sportler dafür
-besorgt sein, dass der Gebrauch dieser Medikamente mittels ärztlichem Attest durch
-einen Pneumologen oder einen Verbands- oder Mannschaftsarzt der zuständigen
-medizinischen Instanz vorgängig gemeldet wird.
-
-2. Narkoanalgetika
-Buprenorphin
-Dextromoramid
-Diamorphin (Heroin)
-
-Hydrocodon
-Methadon
-Morphin*
-
-Pentazocin
-Pethidin
-
-*
-Für Morphin gilt eine Urinkonzentration von mehr als 1 µg/ml als positiv.
-Bemerkungen: Folgende vornehmlich als Hustenmittel oder Schmerzmittel eingesetzte Substanzen sind erlaubt: Dextromethorphan, Dextropropoxyphen, Dihydrokodein, Ethylmorphin,
-Kodein, Pholcodin, Propoxyphen und Tramadol. Ebenfalls erlaubt ist das Antidiarrhoikum
-Diphenoxylat.
-
 3. Anabolika
 a. Anabol androgene Steroide
-Androstendiol
-Androstendion
+aa. Exogene anabol androgene Steroide
+Androstadienon
 Bolasteron
 Boldenon
+Boldion
 Clostebol
 Danazol
 Dehydrochlormethyltestosteron
-Dehydroepiandrosteron (DHEA)
-Dihydrotestosteron
+Delta1-androsten-3,17-dion
 Drostanolon
-*
-
-4
-
+Drostandiol
 Fluoxymesteron
-Formebolon
+
 Gestrinon
+4-Hydroxytestosteron
+4-Hydroxy-19nortestosteron
+Mestenolon
 Mesterolon
-Metandienon
+Methandienon
 Metenolon
 Methandriol
 Methyltestosteron
 Miboleron
 Nandrolon
 
+Formebolon
+
 19-Norandrostendiol
+
 19-Norandrostendion
 Norboleton
 Norethandrolon
+Oxabolon
 Oxandrolon
 Oxymesteron
 Oxymetholon
+Quinbolon
 Stanozolol
-Testosteron*
+Stenbolon
+1-Testosteron (delta1dihydro-testosteron)
 Trenbolon
 
-Für Testosteron gilt: Ein im Urin vorliegendes Verhältnis von Testosteron (T) zu
-Epitestosteron (E) von mehr als 6 bedeutet einen Dopingverstoss, sofern nicht nachgewiesen ist, dass dieses erhöhte Verhältnis auf Grund einer physiologischen oder
-pathologischen Besonderheit des Sportlers (z.B. verminderte EpitestosteronAusscheidung, Androgenproduktion infolge eines Tumors oder enzymatischer Mängel)
-zustande kam. Im Falle eines T/E-Quotienten von mehr als 6 müssen in jedem Fall unter
-der Aufsicht der zuständigen medizinischen Instanz weitere medizinische Abklärungen
-erfolgen, bevor ein Entscheid gefällt wird. Dazu wird ein Gesamtbericht erstellt. Dieser
-berücksichtigt sowohl frühere als auch spätere Testergebnisse und die Resultate der
-endokrinologischen Untersuchung. Sind keine früheren Testergebnisse verfügbar,
-so muss der Sportler mindestens einmal pro Monat während 3 Monaten unangemeldet
-überprüft werden. Die Resultate dieser Tests sind im Gesamtbericht aufzuführen.
-Entzieht sich der Sportler einer Zusammenarbeit, so wird die Urinprobe als positiv
-erklärt.
+ab. Endogene anabol androgene Steroide
+Androstendiol
+Androstendion
+
+Dehydroepiandrosteron (DHEA) Testosteron
+Dihydrotestosteron
+
+Exogene Substanz: Substanz, die nicht natürlich im Körper produziert werden kann.
+Endogene Substanz: Substanz, die natürlich im Körper produziert werden kann.
+Wenn eine verbotene Substanz (wie oben aufgeführt) auch natürlich im Körper
+produziert werden kann, so wird eine Probe betrachtet, als enthalte sie diese verbotene Substanz, falls die Konzentration dieser Substanz oder ihrer Metaboliten oder
+diagnostischen Marker und/oder anderer relevanter Verhältnisse in der Probe derart
+von den Normalwerten abweicht, dass dies nicht mehr mit der normalen körpereigenen Produktion erklärt werden kann.
+Eine Probe wird hingegen nicht betrachtet, als enthalte sie eine verbotene Substanz,
+wenn bewiesen werden kann, dass die Konzentration dieser Substanz oder ihrer
+Metaboliten oder diagnostischen Marker und/oder anderer relevanter Verhältnisse in
+der Probe durch einen pathologischen oder physiologischen Zustand hervorgerufen
+wurde.
+Wenn das Labor mit verlässlichen analytischen Methoden zeigen kann, dass die
+verbotene Substanz exogenen Ursprungs ist, gilt in allen Fällen und bei allen Konzentrationen der Befund als abweichend.
+Wenn die Resultate nicht schlüssig sind und keine wie im oben stehenden Absatz
+beschriebenen Konzentrationen gefunden wurden, jedoch stichhaltige Hinweise für
+die Verwendung einer verbotenen Substanz vorliegen, führt die zuständige Anti4
 
 415.052.1
 
 Dopingmittelverordnung
 
-Bemerkungen: Um zu einer definitiven Beurteilung zu gelangen, können die individuellen Steroidprofile des Sportlers und/oder Bestimmungen der Isotopenverhältnisse berücksichtigt werden.
-
+Doping-Organisation weitere Abklärungen durch (wie z. B. den Vergleich von
+Steroidprofilen).
+Falls der Laborbefund im Urin ein Verhältnis von Testosteron (T) zu Epitestosteron
+(E) von mehr als 6:1 nachweist, müssen weitere Abklärungen erfolgen, um zu entscheiden, ob das erhöhte Verhältnis durch einen pathologischen oder physiologischen Zustand hervorgerufen wurde.
+In beiden Fällen beinhalten die Abklärungen die Überprüfung allfälliger vorgängiger
+Kontrollen, nachträglicher Kontrollen und/oder endokrinologischer Untersuchungen.
+Falls keine vorgängigen Kontrollen vorliegen, werden eine endokrinologische
+Untersuchung oder zusätzliche unangekündigte Kontrollen (mindestens drei Mal
+innerhalb einer Zeitspanne von drei Monaten) durchgeführt.
+Weigert sich der Sportler oder die Sportlerin, bei diesen Untersuchungen mitzuwirken, so wird die Probe betrachtet, als enthalte sie eine verbotene Substanz.
 b. Andere anabol wirkende Substanzen
-Bambuterol
 Clenbuterol
-Fenoterol
-*
-°
-
-Formoterol*
-Reproterol
-Salbutamol*°
-
-Salmeterol*
-Terbutalin*
-
-siehe Regelung bei I.1.b. Beta-2-Agonisten.
-Für Salbutamol gilt eine Urinkonzentration von nicht sulfatiertem Salbutamol von mehr
-DOV
-
-JPODOVYHUERWHQXQGZLUGDOV$QDEROLND0LVVEUDXFKEHXUWHLOW
-
-4. Diuretika
-Acetazolamid
-Amilorid
-Bendroflumethiazid
-Bumetanid
-Canrenon
-*
-
-Chlortalidon
-Etacrynsäure
-Furosemid
-Hydrochlorthiazid
-Indapamid
-
-Mannitol*
-Mersalyl
-Spironolacton
-Torasemid
-Triamteren
-
-Verbot gilt nur bei intravenöser Anwendung
-
-5. Peptidhormone und analog wirkende Substanzen (Mimetics)
-Choriongonadotropin (HCG)*
-hypophysäre und synthetische
-Gonadotropine*
-Corticotropin (ACTH, Tetracosactid)
-Wachstumshormon (HGH)
-*
-**
-
-insulinähnliche Wachstumsfaktoren
-(IGF-1)
+Zeranol
+4. Peptidhormone
+Die folgenden Substanzen, ihre Mimetika, ihre Analoge sowie ihre Releasingfaktoren sind verboten:
 Erythropoietin (EPO)
-Insulin**
+Wachstumshormon (HGH) und insulinähnliche Wachstumsfaktoren (IGF-1)
+Choriongonadotropin (HCG)*
+*
+
+Hypophysäre und synthetische
+Gonadotropine*
+Insulin
+Corticotropin
 
 Nur für Männer verboten.
-Insulin ist zur Behandlung eines insulinpflichtigen Diabetes erlaubt. Der Begriff
-«insulinpflichtig» wird gebraucht, um eine Art Diabetes zu beschreiben, die eine
-Behandlung mit Insulin verlangt und die von einer dazu qualifizierten Fachperson
-diagnostiziert wurde. Dies wird stets für Diabetes des Typs I und manchmal auch des
-Typs II der Fall sein.
-Eine derartige Behandlung muss durch einen Endokrinologen oder einen Mannschaftsarzt der zuständigen medizinischen Instanz gemeldet werden.
 
-Alle Releasingfaktoren für die oben genannten Peptidhormone sowie deren Analoge
-sind ebenfalls verboten.
-Das abnorme Vorliegen eines endogenen Hormons oder der entsprechenden Marker
-im Urin eines Sportlers bedeutet einen Dopingverstoss, sofern nicht bewiesen werden kann, dass eine physiologische oder pathologische Besonderheit vorliegt.
-
+Mimetika: Substanzen mit einem ähnlichen pharmakologischen Effekt wie der einer
+anderen Substanz, unabhängig von ihrer abweichenden chemischen Struktur.
+Analoge: Substanzen, die durch Modifikation oder Veränderungen der chemischen
+Struktur einer anderen Substanz erhalten werden, wobei sie einen ähnlichen pharmakologischen Effekt beibehalten.
+Falls der Sportler oder die Sportlerin nicht belegen kann, dass die in einer Probe
+gefundene Konzentration einer verbotenen Substanz (wie oben aufgeführt) durch
+einen pathologischen oder physiologischen Zustand hervorgerufen wurde, so wird
+eine Probe betrachtet, als enthalte sie diese verbotene Substanz, falls die Konzentration dieser Substanz oder ihrer Metaboliten oder diagnostischen Marker und/oder
+anderer relevanter Verhältnisse in der Probe derart von den Normalwerten abweicht,
+dass dies nicht mehr mit der normalen körpereigenen Produktion erklärt werden
+kann.
+Das Vorhandensein von Analogen, Mimetika, diagnostischen Markern oder Releasingfaktoren eines oben aufgeführten Hormons oder ein anderer Befund, der darauf
+hinweist, dass die gefundene Substanz nicht einem natürlichen Hormon entspricht,
+wird als ein analytisch abweichendes Resultat gemeldet.
 5
 
 415.052.1
 
 Turnen und Sport
 
+5. Beta-2-Agonisten
+Alle Beta-2-Agonisten, einschliesslich ihrer optischen D- und L-Isomere, sind
+verboten. Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind für die
+Vorbeugung und/oder Behandlung von Asthma und Anstrengungsasthma oder
+Bronchokonstriktion zur Inhalation erlaubt. Für die Verwendung dieser Medikamente ist eine medizinische Bewilligung gemäss den Regeln über die Verwendung von
+verbotenen Medikamenten zu therapeutischen Zwecken erforderlich.
+Wenn das Labor eine Konzentration von mehr als 1000 ng/ml Salbutamol (freie und
+glukuronidierte Form) in der Probe findet, so wird das Resultat trotz eventueller
+vorgängiger Erlaubnis zur Verwendung von Salbutamol als abweichendes Resultat
+betrachtet, ausser es kann bewiesen werden, dass der abweichende Wert auf eine
+therapeutische Anwendung von inhaliertem Salbutamol zurückzuführen ist.
 6. Antiöstrogen wirkende Substanzen
+Aromatasehemmer*
 Clomifen*
 *
 
@@ -379,62 +346,82 @@ Tamoxifen*
 Nur für Männer verboten.
 
 7. Maskierende Substanzen
-Maskierende Substanzen können potentiell die Ausscheidung verbotener Substanzen
-beeinträchtigen oder ihr Vorliegen im Urin oder anderen Dopingkontroll-Proben
-verdecken. Maskierende Substanzen sind:
+Maskierende Substanzen sind verboten. Sie können potenziell die Ausscheidung
+verbotener Substanzen beeinträchtigen, deren Vorliegen im Urin oder anderen
+Dopingkontroll-Proben verdecken oder die hämatologischen Parameter verändern.
+Maskierende Substanzen sind:
 a.
 
-Diuretika;
+Diuretika*
 
 b.
 
-Epitestosteron*;
+Epitestosteron
 
 c.
 
-Probenecid;
+Probenecid
 
 d.
 *
 
-Plasmaexpander wie z. B. Hydroxyethylstärke (HES).
-Eine allfällig höhere Konzentration an Epitestosteron als 200 ng/ml im Urin gilt als
-Dopingverstoss, sofern nicht nachgewiesen werden kann, dass der erhöhte Wert
-natürlichen Ursprungs ist. Zur Abklärung kann die Isotopen-Massenspektrometrie
-(IRMS) verwendet werden. Sind die Ergebnisse der IRMS nicht schlüssig, hat die
-zuständige medizinische Instanz weitere Abklärungen zu treffen, bevor die Probe als
-positiv erklärt wird.
+Plasmaexpander wie z. B. Dextran, Hydroxyethylstärke (HES)
 
-II. Liste der verbotenen Methoden in allen Sportarten
-1. Erhöhung der Transportkapazität für Sauerstoff
-a. Blutdoping
-Blutdoping ist die Verabreichung von Blut in jeglicher Form (autolog, homolog
-oder heterolog) und von Produkten auf der Basis von roten Blutkörperchen
-(Erythrozyten) unabhängig deren Herkunft. Ausgenommen sind medizinisch indizierte, therapeutische Zwecke.
-b. Andere Produkte
-Die Anwendung von Produkten, die die Sauerstoffaufnahme, den Sauerstofftransport oder die Sauerstoffabgabe erhöhen wie z.B. modifizierte Hämoglobinpräparate
-(menschlichen, tierischen oder synthetischen Ursprungs), Perfluorane und Efaproxiral (RSR 13).
-2. Pharmakologische, chemische und physikalische Manipulation
-Pharmakologische, chemische und physikalische Manipulation ist der Gebrauch von
-Substanzen und Methoden (einschliesslich maskierende Substanzen unter I.7.), welche die Integrität oder Gültigkeit einer Dopingkontroll-Probe verändern oder bei
-welchen eine Veränderung der Probe erwartet werden kann. Dies kann sein (nicht
-abschliessende Aufzählung): Katheterisierung; Austausch und/oder Veränderung der
-Dopingkontroll-Probe, Beeinflussung der renalen Stoffausscheidung und die Beeinflussung der Messergebnisse für Testosteron und Epitestosteron (s. I.7.).
+Eine medizinische Bewilligung gemäss den Regeln über die Verwendung von verbotenen
+Medikamenten zu therapeutischen Zwecken kann nicht geltend gemacht werden, wenn in
+der Urinprobe Diuretika zusammen mit anderen verbotenen Substanzen beim oder unterhalb des entsprechenden Grenzwertes gefunden werden.
+
+Diuretika sind:
+Acetazolamid
+Amilorid
+Bendroflumethiazid
+Bumetanid
+Canrenon
 
 6
+
+Chlorothiazid
+Chlortalidon
+Etacrynsäure
+Furosemid
+Hydrochlorthiazid
+
+Indapamid
+Mersalyl
+Spironolacton
+Triamteren
 
 415.052.1
 
 Dopingmittelverordnung
 
+II. Liste der in allen Sportarten verbotenen Methoden
+1. Erhöhung der Transportkapazität für Sauerstoff
+a. Blutdoping
+Die Verwendung von autologem, homologem oder heterologem Blut oder Produkten
+auf der Basis von roten Blutzellen, unabhängig von deren Herkunft, ausserhalb einer
+medizinisch angezeigten Behandlung.
+b. Andere Produkte
+Anwendung von Produkten, welche die Sauerstoffaufnahme, den Sauerstofftransport
+oder die Sauerstoffabgabe erhöhen, wie z.B. Erythropoietine, modifizierte Hämoglobinpräparate (namentlich auf Hämoglobin basierende Blut-Ersatzstoffe und
+mikro-kapsulierte Hämoglobinprodukte), Perfluorane und Efaproxiral (RSR 13).
+2. Pharmakologische, chemische und physikalische Manipulation
+Verwendung von Substanzen und Methoden (einschliesslich maskierende Substanzen), welche die Integrität oder Gültigkeit einer Doping-Probe verändern, auf eine
+Veränderung abzielen oder bei denen eine Veränderung der Probe erwartet werden
+kann. Darunter fallen namentlich die Katheterisierung, der Austausch und/oder die
+Veränderung der Dopingkontroll-Probe, die Beeinflussung der renalen Stoffausscheidung und der Messergebnisse für Testosteron und Epitestosteron.
 3. Gendoping
-Unter Gendoping wird jede nicht medizinisch indizierte Verwendung von Genen,
-Bestandteilen von Genen und/oder Zellen verstanden, die potentiell die sportliche
-Leistung erhöhen können.
+Jede nicht medizinisch indizierte Verwendung von Genen, Bestandteilen von Genen
+und/oder Zellen, die potenziell die sportliche Leistung erhöhen können.
 
-III. Liste der verbotenen Mittel für bestimmte Sportarten
+III. Liste der in bestimmten Sportarten verbotenen Mittel
 In den folgenden Sportarten, bei denen Konzentration und innere Ruhe eine Rolle
-spielen, sind Betablocker verboten: Schiessen (alle Ausprägungen), Moderner Fünfkampf, Golf, Bob, Curling, Fechten, Flugsport, Motorsport, Pferdesport, Wasserspringen, Skispringen, Ski alpin. Betablocker sind:
+spielen, sind Betablocker verboten: Aerosport, Automobilsport, Bogenschiessen
+(auch ausserhalb des Wettkampfes verboten), Billard, Bob, Boules, Bridge, Curling,
+Fussball, Gymnastik und Turnen, Kegeln, Moderner Fünfkampf, Motorradsport,
+Ringen, Schach, Segeln (nur Steuerleute), Schiessen (auch ausserhalb des Wettkampfes verboten), Ski (Skisprung, Free Style Snowboard), Schwimmen (Tauchen,
+Synchronschwimmen).
+Betablocker sind:
 Acebutolol
 Alprenolol
 Atenolol
@@ -452,7 +439,6 @@ Metipranolol
 Metoprolol
 
 Nadolol
-Nebivolol
 Oxprenolol
 Pindolol
 Propranolol
