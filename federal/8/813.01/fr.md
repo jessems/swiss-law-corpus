@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387"
 title: "Ordonnance du 19 septembre 1983 sur les toxiques (Otox)"
 short: "OTox"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1387_1387_1387-20010301-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1387_1387_1387-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,20 @@ sur les toxiques (Otox)1
 
 813.01
 
-du 19 septembre 1983 (Etat le 6 mars 2001)
+du 19 septembre 1983 (Etat le 28 décembre 2001)
 
 Le Conseil fédéral suisse,
-vu les articles 3a, al. 4, 6, al. 3, 15a, 21, al. 2, 23, al. 3, et 39, al. 2,
-de la loi du 21 mars 19692 sur les toxiques (LTox);3
-vu l’article 40 de la loi sur le travail4;
-vu l’article 83 de la loi fédérale du 20 mars 19815 sur l’assurance-accidents6;
-vu l’article 23 de la loi du 8 octobre 19717 sur la protection des eaux,
+vu les art. 3a, al. 4, 6, al. 3, 15a, 21, al. 2, 23, al. 3, et 39, al. 2,
+de la loi du 21 mars 1969 sur les toxiques (LTox)2;3
+vu l’art. 40 de la loi du 13 mars 1964 sur le travail4;
+vu l’art. 83 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents5 6;
+vu l’art. 23 de la loi du 8 octobre 1971 sur la protection des eaux7,
 arrête:
 
-Chapitre premier: But, champ d’application et définitions8
+Chapitre 1
+
+But, champ d’application et définitions8
+
 Art. 1
 
 But
@@ -60,8 +63,8 @@ RO 1983 1516
 7
 [RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 ch. I 51, 1991 362
 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32. RO 1992 1860 art. 74]. A la
-disposition mentionnée correspond actuellement l'art. 9 de la LF du 24 janv. 1991 (RS
-814.20).
+disposition mentionnée correspond actuellement l’art. 9 de la LF du 24 janv. 1991
+(RS 814.20).
 8
 Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
 (RO 1999 2036).
@@ -95,46 +98,41 @@ Définitions
 
 Au sens de la loi et de la présente ordonnance, on entend par:
 Acquisition
-(art. 3, 1er al., LTox)
+(art. 3, al. 1, LTox)
 
-Réception d’un toxique contre paiement ou gratuitement, même en tant que personne appartenant à une
-entreprise, hormis en vue de l’utilisation du toxique
-dans l’entreprise elle-même ou dans une exploitation
-de celle-ci.)
+Réception d’un toxique contre paiement ou gratuitement, même en tant que personne appartenant
+à une entreprise, hormis en vue de l’utilisation du
+toxique dans l’entreprise elle-même ou dans une
+exploitation de celle-ci.)
 
 Articles de marque
-(art. 13, 1er al., let. c, LTox)
+(art. 13, al. 1, let. c, LTox)
 
 Toxiques mis dans le commerce sous le nom d’une
 marque.
 
 Commerce ambulant
-(art. 13, 1er al., let. a, LTox)
+(art. 13, al. 1, let. a, LTox)
 
 Mise en vente de marchandises par colportage.
 
 Débits en plein air
-(art. 13 1er al., let. a, LTox)
+(art. 13, al. 1, let. a, LTox)
 
-Points de vente où l’acheteur ne pénètre pas dans un
-local, notamment les kiosques en plein air, les étals
-de marché, les stands dans des exploitations itinérantes et sur les foires (aussi en halle), les éventaires à
-l’extérieur des locaux de vente, les véhicules dont
-l’intérieur n’est pas aménagé pour la vente; les kiosques installés à l’intérieur de locaux de vente ne sont
-pas considérés comme débits en plein air.
+Points de vente où l’acheteur ne pénètre pas dans
+un local, notamment les kiosques en plein air, les
+étals de marché, les stands dans des exploitations
+itinérantes et sur les foires (aussi en halle), les
+éventaires à l’extérieur des locaux de vente, les
+véhicules dont l’intérieur n’est pas aménagé pour
+la vente; les kiosques installés à l’intérieur de locaux de vente ne sont pas considérés comme débits
+en plein air.
 
 Distributeur automatique
-(art. 13, 1er al., let. a, LTox)
+(art. 13, al. 1, let. a, LTox)
 
 Machine actionnée par l’acheteur, distribuant un
-produit immédiatement après paiement de la contrevaleur, sans surveillance.
-
-Emballages d’origine
-(art. 13, 1er al., let. c, LTox)
-
-Emballages et récipients particuliers utilisés par le
-fabricant; les emballages contenant des unités pour
-la vente au détail ne sont pas considérés comme emballages d’origine.
+produit immédiatement après paiement de la contre-valeur, sans surveillance.
 
 9
 10
@@ -143,69 +141,73 @@ la vente au détail ne sont pas considérés comme emballages d’origine.
 
 Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999 (RO 1999
 2036).
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
-
-813.01
 
 O sur les toxiques
 
+813.01
+
+Emballages d’origine
+(art. 13, al. 1, let. c, LTox)
+
+Emballages et récipients particuliers utilisés par le
+fabricant; les emballages contenant des unités pour
+la vente au détail ne sont pas considérés comme
+emballages d’origine.
+
 Entreprises de l’industrie
 chimique
-(art. 15, 4e al., LTox)
+(art. 15, al. 4, LTox)
 
-Entreprises de production chimique dans les quelles
-au moins un chimiste diplômé d’une université ou un
-chimiste diplômé ETS est responsable du commerce
-des toxiques.
+Entreprises de production chimique dans les quelles au moins un chimiste diplômé d’une université
+ou un chimiste diplômé ETS est responsable du
+commerce des toxiques.
 
-Entreprises de gros utilisateurs Entreprises qui acquièrent directement chez le fabricant ou auprès d’une entreprise de commerce en gros
-des toxiques pour leur propre usage ou pour les préparer, en emballages de gros ou en emballages unitaires. (art. 15, 4e al., LTox)
+Entreprises de gros utilisateurs
+
+Entreprises qui acquièrent directement chez le fabricant ou auprès d’une entreprise de commerce en
+gros des toxiques pour leur propre usage ou pour
+les préparer, en emballages de gros ou en emballages unitaires. (art. 15, 4e al., LTox)
+
 Entreprises du commerce
-Entreprises qui fournissent des toxiques à des entrede gros des produits chimiques prises de l’industrie chimique, à de gros utilisateurs
-(art. 15, 4e al., LTox)
-ou à des revendeurs.
+Entreprises qui fournissent des toxiques à des ende gros des produits chimiques treprises de l’industrie chimique, à de gros utilisa(art. 15, al. 4, LTox)
+teurs ou à des revendeurs.
 Fourniture
 
-Remise de toxiques, contre paiement ou gratuitement, même à des personnes appartenant à une entreprise, hormis la remise de toxiques en vue de leur
-utilisation dans l’entreprise elle-même ou dans une
-exploitation de celle-ci. (art. 3, 1er al., LTox)
+Remise de toxiques, contre paiement ou gratuitement, même à des personnes appartenant à une entreprise, hormis la remise de toxiques en vue de
+leur utilisation dans l’entreprise elle-même ou dans
+une exploitation de celle-ci. (art. 3, 1er al., LTox)
 
 Libre service
-(art. 13, 1er al., let. a, LTox)
+(art. 13, al. 1, let. a, LTox)
 
-Acquisition au cours de laquelle le client choisit luimême la marchandise dans le local de vente, sans
-pouvoir y consulter facilement une personne compétente.
+Acquisition au cours de laquelle le client choisit
+lui-même la marchandise dans le local de vente,
+sans pouvoir y consulter facilement une personne
+compétente.
 
 Matières auxiliaires de
 l’agriculture
 
-Produits qui servent à la production agricole ou produits désignés conformément à l’art. 158, al. 2, de la
-loi du 29 avril 1998 sur l’agriculture11 qui sont
-utilisés à des fins analogues, mais non agricoles. Par
-matières auxiliaires de l’agriculture on entend
-notamment les engrais et les produits
-phytosanitaires.12
+Produits qui servent à la production agricole ou
+produits désignés conformément à l’art. 158, al. 2,
+de la loi du 29 avril 1998 sur l’agriculture11 qui
+sont utilisés à des fins analogues, mais non agricoles. Par matières auxiliaires de l’agriculture on entend notamment les engrais et les produits phytosanitaires.12
 
 Mesures propres à rendre
 les toxiques inoffensifs
 (art. 16 LTox)
 
-Opérations que l’on fait subir à un toxique pour qu’il
-n’ait plus d’effets nuisibles sur la santé, par ex.
-transformation en substance non toxique ou
-acheminement à un endroit où il ne peut plus causer
-de dommages.
+Opérations que l’on fait subir à un toxique pour
+qu’il n’ait plus d’effets nuisibles sur la santé, par
+ex. transformation en substance non toxique ou
+acheminement à un endroit où il ne peut plus causer de dommages.
 
 Offre
-(art. 3, 1er al., LTox)
+(art. 3, al. 1, LTox)
 
 Toute offre écrite ou verbale, ou l’exposition.
-
-Personne compétente
-
-Personne ayant des connaissances sur les dangers
-que présentent les toxiques de la classe 5.
 
 11
 12
@@ -220,15 +222,23 @@ Par. introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er a
 
 Commerce des toxiques
 
+Personne compétente
+
+Personne ayant des connaissances sur les dangers
+que présentent les toxiques de la classe 5.
+
 Procédés de production
-chimique (art. 4, 1er al., et 8,
-1er al. LTox)
+chimique (art. 4, al. 1, et 8,
+al. 1 LTox)
+
+Procédés au cours desquels soit des substances subissent des transformations chimiques, soit des
+produits sont fabriqués par mélange de plusieurs
+composants, soit des produits chimiques sont utilisés en vue de la fabrication ou de l’amélioration de
+matériaux façonnés.
 
 Produits
 (art. 2 LTox)
 
-Procédés au cours desquels soit des substances subissent des transformations chimiques, soit des produits sont fabriqués par mélange de plusieurs composants, soit des produits chimiques sont utilisés en
-vue de la fabrication ou de l’amélioration de matériaux façonnés.
 a.
 
 Substances modifiées ou mélanges
@@ -241,15 +251,18 @@ un nom de fantaisie, c’est-à-dire pas sous
 leur nom chimique ou désignation
 commerciale usuelle.
 
-Produits destinés à l’artisanat Toxiques destinés à l’usage dans l’artisanat et
+Produits destinés à l’artisanat
+
+Toxiques destinés à l’usage dans l’artisanat et
 l’industrie
+
 Produits destinés au public
-(art. 25, 3e et 4e al., LTox)
+(art. 25, al. 3 et 4, LTox)
 
 Toxiques destinés à un usage privé ou artisanal.
 
 Réclame
-(art. 3, 1er al., LTox)
+(art. 3, al. 1, LTox)
 
 Toute publicité.
 
@@ -263,8 +276,12 @@ Utilisateur professionnel
 Toute personne physique ou morale qui conserve,
 traite, remet ou utilise une marchandise, à titre professionnel ou commercial13
 
-Chapitre 2: Liste des toxiques
-Section 1: Contenu, classes de toxicité
+Chapitre 2
+Section 1
+
+Liste des toxiques
+Contenu, classes de toxicité
+
 Art. 3
 
 Contenu de la liste des toxiques
@@ -275,13 +292,17 @@ tinés au public et des produits destinés à l’artisanat. L’Office fédéra
 moins une fois par an.
 2 La liste des substances toxiques (liste 1 des toxiques) comprend:
 
+a.
+
 13
 
 4
 
-a.
-
 Le nom chimique de la substance;
+
+Par. introduit par le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
+
+O sur les toxiques
 
 b.
 
@@ -290,10 +311,6 @@ La classe de toxicité;
 c.
 
 Les remarques particulières.
-
-Par. introduit par le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
-
-O sur les toxiques
 
 813.01
 
@@ -510,7 +527,10 @@ O sur les toxiques
 dans l’ensemble des dangers qu’ils présentent et si le déclarant prouve qu’un petit
 enfant ne peut pas en ouvrir l’emballage.
 
-Section 2: Procédure de déclaration
+Section 2
+
+Procédure de déclaration
+
 Art. 6
 
 Déclarant
@@ -542,7 +562,7 @@ a.
 
 Les produits destinés à l’artisanat, inscrits dans la liste des toxiques avec
 d’autres toxiques constituant un groupe; on observera l’obligation de fournir
-des indications prévue à l’article 14, 4e alinéa;
+des indications prévue à l’art. 14, al. 4;
 
 b.
 
@@ -669,7 +689,7 @@ a lieu de lui soumettre des échantillons du toxique.
 
 prié du toxique, l’Office décide des modifications et compléments que le déclarant
 doit apporter ainsi que des examens supplémentaires que ce dernier doit effectuer
-(art. 4, 3e al.).
+(art. 4, al. 3).
 3 L’Office peut, lorsque les circonstances le justifient, notamment si les résultats
 d’un examen sont d’une importance particulière ou si le respect des principes des
 bonnes pratiques de laboratoire ne semble pas garanti, demander aux autorités compétentes en Suisse ou à l’étranger de procéder à une vérification de l’examen (vérification de l’étude) dans l’installation d’essais concernée.16
@@ -704,14 +724,15 @@ a.
 16
 17
 18
+
 19
 
 S’il s’agit de substances à inscrire dans la liste 1 des toxiques;
 Introduit par le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
 Nouvelle teneur selon le ch. II 2 de l’O du 29 janv. 1997, en vigueur depuis le 1er mars
 1997 (RO 1997 697).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon l’art. 70 ch. 1 de l’O du 9 juin 1986 sur les substances, en vigueur
 depuis le 1er sept. 1986 (RS 814.013).
 
@@ -721,11 +742,12 @@ depuis le 1er sept. 1986 (RS 814.013).
 
 b.
 
-Art. 13
-
 Commerce des toxiques
 
 Lorsqu’il n’y a pas lieu de modifier l’emballage ou le récipient, la caractérisation, les inscriptions ni le mode d’emploi.
+
+Art. 13
+
 Effet de l’avis préliminaire
 
 1 L’avis préliminaire ne donne pas encore au déclarant le droit de mettre le toxique
@@ -739,7 +761,10 @@ substance ou du produit dans la liste des toxiques.
 3 Passé le délai d’une année, il doit présenter une nouvelle déclaration.
 4 S’il n’accepte pas l’avis préliminaire, le déclarant peut faire part de son appréciation à l’Office. Si un accord n’est pas trouvé, il peut demander qu’une décision, sujette à recours, soit prise sur les points litigieux.
 
-Section 3: Inscription et mise à jour
+Section 3
+
+Inscription et mise à jour
+
 Art. 14
 
 Décision de l’Office
@@ -809,7 +834,7 @@ ner ces toxiques.
 Chapitre 2a20
 Liste des matières auxiliaires visées à l’art. 3a Ltox
 Section 1
-Liste des produits phytosanitaires visés à l'art. 3a Ltox21
+Liste des produits phytosanitaires visés à l’art. 3a Ltox21
 Art. 17a
 
 Admission des produits phytosanitaires dans la liste22
@@ -832,14 +857,14 @@ s’il contient des substances actives identiques et en concentration égale, et
 que sa formulation soit du même type qu’un produit phytosanitaire25 figurant dans la liste des toxiques;
 Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
 (RO 1999 2036).
-Introduit par le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en vigueur depuis
+Introduit par le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en vigueur depuis
 le 1er mars 2001 (RS 916.171).
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
 RS 910.1
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
-Nouvelle expression selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle expression selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171). Il a été tenu compte de cette modification
 dans tout le présent texte.
 
@@ -875,7 +900,7 @@ des risques inacceptables pour la santé;
 
 f.
 
-si les droits du premier déclarant (art. 6) selon l’Annexe 1C de l’Accord du
+si les droits du premier déclarant (art. 6) selon l’annexe 1C de l’Accord du
 15 avril 1994 instituant l’Organisation mondiale du commerce26, notamment
 son art. 39, ne sont pas lésés par l’admission du produit dans la liste.
 
@@ -988,7 +1013,7 @@ confiscation et la destruction du produit sans indemnisation.
 29
 
 RS 916.161
-Introduite par le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en vigueur
+Introduite par le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en vigueur
 depuis le 1er mars 2001 (RS 916.171).
 RS 910.1
 
@@ -998,8 +1023,12 @@ RS 910.1
 
 Commerce des toxiques
 
-Chapitre 3: Commerce des toxiques des classes 1 à 5
-Section 1: Généralités
+Chapitre 3
+Section 1
+
+Commerce des toxiques des classes 1 à 5
+Généralités
+
 Art. 18
 
 Principe
@@ -1191,7 +1220,10 @@ concerne les entreprises dont les travailleurs sont assurés obligatoirement à 
 l’autorité compétente communique à cette dernière toutes les modifications touchant
 l’exploitation.
 
-Section 2: Autorisations d’acquisition
+Section 2
+
+Autorisations d’acquisition
+
 Art. 26
 
 Quittance
@@ -1320,7 +1352,7 @@ Avoir son domicile ou son siège social en Suisse;
 d.
 
 Avoir une formation professionnelle complète appropriée ou avoir subi avec
-succès un examen selon l’article 21, et
+succès un examen selon l’art. 21, et
 
 e.
 
@@ -1328,7 +1360,7 @@ Donner la garantie que le toxique sera utilisé exclusivement dans l’artisanat
 l’industrie, l’agriculture ou la sylviculture, dans l’enseignement ou à des fins
 scientifiques.
 
-3 Pour le surplus, l’article 27, 3e à 5e alinéas, est applicable.
+3 Pour le surplus, l’art. 27, al. 3 à 5, est applicable.
 
 Art. 29
 
@@ -1349,7 +1381,7 @@ Avoir l’exercice des droits civils;
 b.
 
 Avoir une formation professionnelle complète appropriée ou avoir subi avec
-succès un examen selon l’article 21, et
+succès un examen selon l’art. 21, et
 
 c.
 
@@ -1365,8 +1397,8 @@ Avoir l’exercice des droits civils;
 b.
 
 Soit avoir une formation professionnelle complète appropriée ou avoir subi
-avec succès un examen selon l’article 21, soit produire une attestation délivrée par un office cantonal compétent ou une station fédérale de recherches
-agronomiques certifiant qu’elle a les connaissances nécessaires sur la manipulation de ces toxiques et les dangers qu’ils présentent.
+avec succès un examen selon l’art. 21, soit produire une attestation délivrée
+par un office cantonal compétent ou une station fédérale de recherches agronomiques certifiant qu’elle a les connaissances nécessaires sur la manipulation de ces toxiques et les dangers qu’ils présentent.
 
 c.
 
@@ -1404,7 +1436,7 @@ Avoir l’exercice des droits civils;
 b.
 
 Avoir une formation professionnelle complète appropriée ou avoir subi avec
-succès un examen selon l’article 21;
+succès un examen selon l’art. 21;
 
 c.
 
@@ -1412,7 +1444,10 @@ Indiquer de quelle manière il entend utiliser les toxiques.
 
 3 Le numéro du livret de toxiques II devra être indiqué lors de chaque acquisition.
 
-Section 3: Autorisations générales
+Section 3
+
+Autorisations générales
+
 Art. 31
 
 Autorisation générale A
@@ -1501,7 +1536,7 @@ Instituts et laboratoires de chimie;
 d.
 
 Autres entreprises qui disposent d’un responsable remplissant les conditions
-fixées au 5e alinéa.
+fixées à l'al. 5.
 
 4 L’autorisation B est délivrée d’office au titulaire d’une autorisation d’exploiter une
 droguerie, à moins qu’il n’y renonce expressément.
@@ -1509,7 +1544,7 @@ droguerie, à moins qu’il n’y renonce expressément.
 
 a.
 
-Justifier d’une formation complète selon l’article 31, 4e alinéa;
+Justifier d’une formation complète selon l’art. 31, al. 4;
 
 b.
 
@@ -1518,7 +1553,7 @@ titre est reconnu par le canton, ou
 
 c.
 
-Avoir réussi l’examen selon l’article 21.
+Avoir réussi l’examen selon l’art. 21.
 
 6 Le responsable doit indiquer le numéro de l’autorisation lors de chaque acquisi-
 
@@ -1540,7 +1575,7 @@ B;
 b.
 
 Entreprises dont le responsable a l’exercice des droits civils, jouit d’une
-bonne réputation et a réussi l’examen selon l’article 21;
+bonne réputation et a réussi l’examen selon l’art. 21;
 
 c.
 
@@ -1567,7 +1602,7 @@ Les toxiques de la classe 1, dont la manipulation nécessite des connaissances p
 2 L’autorisation D est délivrée aux maisons qui sont inscrites au Registre suisse du
 commerce et emploient un responsable.
 3 Le responsable doit avoir l’exercice des droits civils, jouir d’une bonne réputation,
-être habilité à signer et avoir réussi l’examen selon l’article 21.
+être habilité à signer et avoir réussi l’examen selon l’art. 21.
 4 Il doit indiquer le numéro de l’autorisation lors de chaque commande.
 
 Art. 35
@@ -1580,14 +1615,16 @@ moyen de gaz, brouillards ou poussières très toxiques. Elle n’est valable qu
 toxiques qui y sont mentionnés.
 2 L’autorisation E est délivrée aux maisons et entreprises qui ont un responsable.
 3 Le responsable doit avoir l’exercice des droits civils, jouir d’une bonne réputation
-et avoir réussi l’examen selon l’article 21. L’examen porte en sus sur l’application
-pratique et la manipulation des toxiques.
+et avoir réussi l’examen selon l’art. 21. L’examen porte en sus sur l’application pratique et la manipulation des toxiques.
 4 Le responsable doit indiquer le numéro de l’autorisation lors de chaque acquisi-
 
 tion.
 5 L’Office désigne les toxiques qui sont soumis à cette autorisation.
 
-Section 4: Fourniture de toxiques
+Section 4
+
+Fourniture de toxiques
+
 Art. 36
 
 Obligations du fournisseur
@@ -1649,7 +1686,7 @@ personne compétente que l’acquéreur peut consulter facilement est présente 
 local de vente.
 2 Les toxiques de la classe 5, admis sans restriction à la vente en libre service en
 
-vertu de l’article 5, peuvent être vendus hors de la présence d’une personne compétente.
+vertu de l’art. 5, peuvent être vendus hors de la présence d’une personne compétente.
 Art. 38
 
 Fourniture d’essence pour moteur
@@ -1737,20 +1774,19 @@ Art. 38c37
 
 Clause de protection
 
-S’il existe des soupçons selon lesquels un produit qui figure dans la liste des matières auxiliaires de l’agriculture présente un danger direct et considérable pour la
-santé, l’Office prend les mesures appropriées. Il peut notamment interdire provisoirement le commerce dudit produit jusqu’à ce que la situation ait été éclaircie.
+S’il existe des soupçons selon lesquels un produit qui figure dans la liste des matières auxiliaires de l’agriculture présente un danger direct et considérable pour la santé, l’Office prend les mesures appropriées. Il peut notamment interdire provisoirement le commerce dudit produit jusqu’à ce que la situation ait été éclaircie.
 34
 35
 36
 37
 
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
 
 23
@@ -1759,8 +1795,12 @@ vigueur depuis le 1er mars 2001 (RS 916.171).
 
 Commerce des toxiques
 
-Chapitre 4: Mesures de protection
-Section 1: Protection de l’homme et de la faune
+Chapitre 4
+Section 1
+
+Mesures de protection
+Protection de l’homme et de la faune
+
 Art. 39
 
 Principe
@@ -1785,7 +1825,10 @@ livrés à l’utilisation.
 
 colorés d’une façon particulière, par exemple gris verdâtre.
 
-Section 2: Emballages et récipients
+Section 2
+
+Emballages et récipients
+
 Art. 42
 
 Principe
@@ -1984,10 +2027,11 @@ pas nécessaire qu’elle excède 30 cm2.
 noire ou en noir dans un espace blanc à l’intérieur de la bande.
 4 La bande de couleur ne doit porter aucune inscription autre que celles mentionnées
 
-aux alinéas 1 à 3 ou celles exigées par d’autres prescriptions légales, notamment
-pour les produits phytosanitaires, les désinfectants ainsi que les produits qui, par
-leur emploi, parviennent dans les eaux, ou présentent un danger pour l’environnement. L’Office peut autoriser d’autres inscriptions dans la bande, en particulier des
-mises en garde telles que «inflammable» ou «explosible».40
+aux al. 1 à 3 ou celles exigées par d’autres prescriptions légales, notamment pour les
+produits phytosanitaires, les désinfectants ainsi que les produits qui, par leur emploi,
+parviennent dans les eaux, ou présentent un danger pour l’environnement. L’Office
+peut autoriser d’autres inscriptions dans la bande, en particulier des mises en garde
+telles que «inflammable» ou «explosible».40
 Art. 47
 
 Inscriptions supplémentaires
@@ -2048,7 +2092,7 @@ Caractérisation interdite
 Les emballages ou les récipients de toxiques des classes 1 et 2 ne doivent pas présenter de bandes jaunes ou rouges, ceux de toxiques de la classe 3 de bandes rouges,
 pouvant créer la confusion avec d’autres classes de toxicité.
 
-Section 2a:42 Fiche de données de sécurité
+Section 2a42 Fiche de données de sécurité
 Art. 48a
 
 Etablissement de la fiche de données de sécurité
@@ -2094,7 +2138,10 @@ sur l’emballage la mention «Importateur suisse: ... » suivie de son nom et d
 adresse. Ces indications doivent être bien visibles et apposées solidement à
 l’emballage, et rester lisibles lors d’un usage normal du produit.
 
-Section 3: Entreposage
+Section 3
+
+Entreposage
+
 Art. 49
 
 Dépôts de marchandises et locaux de vente
@@ -2131,7 +2178,7 @@ lui-même doit respecter les règles suivantes:
 
 Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
 (RO 1999 2036).
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
 RO 1987 1026
 
@@ -2144,8 +2191,8 @@ Commerce des toxiques
 a.
 
 L’entreposer dans l’emballage ou le récipient dans lequel il l’a acquis, ou un
-emballage ou un récipient conforme aux dispositions des articles 42 à 44, 59
-et 60;
+emballage ou un récipient conforme aux dispositions des art. 42 à 44, 59 et
+60;
 
 b.
 
@@ -2176,7 +2223,10 @@ médicaments.
 
 utilisés.
 
-Section 4: Réclame
+Section 4
+
+Réclame
+
 Art. 52
 
 Principe
@@ -2218,14 +2268,14 @@ Catalogues et prospectus
 1 Dans les catalogues ou autres formes de réclame directe où sont mentionnés quel-
 
 ques produits toxiques, on donnera pour chaque produit, les indications prescrites
-par l’article 53.
+par l’art. 53.
 2 Dans les catalogues où sont surtout mentionnés des produits toxiques, il suffit d’in-
 
 diquer la classe de toxicité pour chaque produit. Les autres indications exigées par
-l’article 53 seront groupées en un seul endroit, bien en évidence.
+l’art. 53 seront groupées en un seul endroit, bien en évidence.
 3 Dans les publications spécialisées et dans la réclame directe destinée aux milieux
 
-scientifiques, à l’industrie chimique ou au commerce de gros des produits chimiques, il n’est pas nécessaire de mentionner les indications exigées par l’article 53.
+scientifiques, à l’industrie chimique ou au commerce de gros des produits chimiques, il n’est pas nécessaire de mentionner les indications exigées par l’art. 53.
 Art. 55
 
 Echantillons
@@ -2234,7 +2284,8 @@ A des fins de réclame, seuls les toxiques admis sans restriction à la vente en
 service peuvent être distribués à des utilisateurs non professionnels sous forme
 d’échantillons, d’emballages d’origine ou de bons.
 
-Section 5: Mesures en cas de vol, de perte ou de fourniture par erreur
+Section 5
+Mesures en cas de vol, de perte ou de fourniture par erreur
 Art. 56
 1 En cas de vol, de perte ou de fourniture par erreur de toxiques de la classe 1, la
 
@@ -2252,7 +2303,10 @@ Ne peut pas d’emblée identifier le toxique comme tel.
 
 3 L’autorité cantonale compétente décide s’il y a lieu d’avertir le public du danger.
 
-Section 6: Mesures de protection dans les entreprises
+Section 6
+
+Mesures de protection dans les entreprises
+
 Art. 57
 
 Mesures spéciales de protection
@@ -2264,14 +2318,16 @@ toxiques est tenu de lui apporter l’assistance technique indispensable.
 2 Dans les locaux où sont entreposés des toxiques ou dans lesquels on manipule des
 
 toxiques, doivent être affichés à un endroit bien visible:
-a.
 
-Les mesures de premiers secours;
 31
 
 813.01
 
 Commerce des toxiques
+
+a.
+
+Les mesures de premiers secours;
 
 b.
 
@@ -2294,7 +2350,7 @@ ou à l’assurance obligatoire en cas d’accidents
 
 Pour les entreprises non soumises à la loi du 13 mars 1964 sur le travail47 ou à
 l’assurance obligatoire en cas d’accidents, le Département peut préciser les mesures
-de protection prescrites à l’article 17, de la loi, après avoir consulté les milieux intéressés. Il veille à ce que les prescriptions relatives à la protection des travailleurs et
+de protection prescrites à l’art. 17, de la loi, après avoir consulté les milieux intéressés. Il veille à ce que les prescriptions relatives à la protection des travailleurs et
 celles relatives au commerce des toxiques soient coordonnées.
 Art. 59
 
@@ -2321,7 +2377,7 @@ suffisante contre le danger que présentent les toxiques, qui sont adaptées aux
 emballages et les récipients de toxiques utilisés exclusivement comme matières premières, matières auxiliaires ou produits intermédiaires dans des procédés de production chimique.
 3 Si ces entreprises fournissent au détail des toxiques à des acquéreurs, les prescriptions relatives à la dénaturation, aux emballages et aux récipients (art. 41 à 47) sont
 applicables à ce commerce de détail.
-4 Les assouplissements peuvent être étendus à l’entreposage de toxiques dans les locaux qui n’appartiennent pas à l’entreprise mais qui sont soumis à l’assurance obligatoire en cas d’accidents. Après avoir consulté le Secrétariat d'Etat à l'économie
+4 Les assouplissements peuvent être étendus à l’entreposage de toxiques dans les locaux qui n’appartiennent pas à l’entreprise mais qui sont soumis à l’assurance obligatoire en cas d’accidents. Après avoir consulté le Secrétariat d’Etat à l’économie
 
 47
 48
@@ -2353,15 +2409,16 @@ consommateur.
 2 Après avoir consulté le seco et la CNA, le Département arrêtera les prescriptions
 nécessaires.
 
-Chapitre 5:
+Chapitre 5
 Mesures propres à développer les connaissances sur les toxiques
 et les intoxications
-Section 1: Centre de documentation
+Section 1
+Centre de documentation
 Art. 61
 
 Subordination
 
-Le centre de documentation toxicologique prévu par l’article 18 de la loi sera créé à
+Le centre de documentation toxicologique prévu par l’art. 18 de la loi sera créé à
 l’Office.
 Art. 62
 
@@ -2404,13 +2461,16 @@ sation abusive.
 mettra à sa disposition les informations nécessaires à l’application de l’ordonnance
 du 9 juin 198652 sur les substances dangereuses pour l’environnement.53
 
-Section 2: Centres d’information toxicologique
+Section 2
+
+Centres d’information toxicologique
+
 Art. 63
 
 Homologation
 
-L’Office homologue comme centres d’information toxicologique selon l’article 19
-de la loi, les institutions qui remplissent les conditions suivantes:
+L’Office homologue comme centres d’information toxicologique selon l’art. 19 de la
+loi, les institutions qui remplissent les conditions suivantes:
 a.
 
 Ne pas servir à des fins commerciales;
@@ -2442,8 +2502,12 @@ médecins, les hôpitaux et les médecins vétérinaires en cas d’intoxication
 toxiques que dans la mesure où cela se révèle nécessaire pour le traitement d’intoxications qui se sont déclarées ou sont à craindre; ils ne fourniront de détails à ce sujet
 que s’il est indispensable de les donner à cette fin.
 
-Chapitre 6: Autorités et procédure
-Section 1: Cantons
+Chapitre 6
+Section 1
+
+Autorités et procédure
+Cantons
+
 Art. 65
 
 Autorisations de faire le commerce des toxiques
@@ -2488,7 +2552,10 @@ Centres de ramassage des toxiques
 Les cantons désigneront un ou plusieurs centres de ramassage pour les toxiques
 qu’ils sont chargés de rendre inoffensifs.
 
-Section 2: Office fédéral de la santé publique
+Section 2
+
+Office fédéral de la santé publique
+
 Art. 69
 
 Publication de la liste des toxiques
@@ -2500,7 +2567,7 @@ Autorisations
 
 1 Les autorisations destinées à l’Administration fédérale seront délivrées aux unités
 
-administratives selon l’article 58 de la loi sur l’organisation de l’administration54
+administratives selon l’art. 58 de la loi sur l’organisation de l’administration54
 (LOA) ou aux unités qui leur sont subordonnées.
 2 Pour le Service de santé de l’armée, l’autorisation générale A est délivrée à la
 Pharmacie de l’armée.
@@ -2521,8 +2588,8 @@ par les autorités cantonales.
 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
 ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir
-actuellement «la LF sur l’organisation du gouvernement et de l’administration» (RS
-172.010).
+actuellement «la LF sur l’organisation du gouvernement et de l’administration»
+(RS 172.010).
 
 35
 
@@ -2552,17 +2619,20 @@ inoffensifs
 
 L’Office fait connaître sur demande les méthodes propres à rendre les toxiques inoffensifs et les établissements chargés de ce soin.
 
-Section 3: Organes douaniers
+Section 3
+
+Organes douaniers
+
 Art. 74
 1 Les organes douaniers peuvent saisir ou refouler au-delà de la frontière les toxi-
 
 ques désignés par l’Office qui ne sont pas admis dans le commerce en Suisse, ainsi
 que les toxiques importés par des personnes ne possédant pas l’autorisation requise.
-2 Les décisions prises selon le 1er alinéa peuvent faire l’objet d’un recours à l’Office.
-Les voies de droit de la législation sur l’agriculture sont applicables aux décisions
-qui concernent l’importation d’engrais visés à l’art. 3a LTox.56
+2 Les décisions prises selon l'al. 1 peuvent faire l’objet d’un recours à l’Office. Les
+voies de droit de la législation sur l’agriculture sont applicables aux décisions qui
+concernent l’importation d’engrais visés à l’art. 3a LTox.56
 
-Section 4:
+Section 4
 Autres autorités d’exécution en matière de protection des travailleurs
 Art. 75
 Dans les entreprises soumises à la loi du 13 mars 1964 sur le travail57 ou à
@@ -2576,15 +2646,18 @@ par la présente ordonnance.
 36
 
 Introduit par le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
-Phrase introduite par le ch. 1 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Phrase introduite par le ch. 1 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
 RS 822.11
 
 O sur les toxiques
 
+Section 558
+
 813.01
 
-Section 5:58 Attestation des «Bonnes pratiques de laboratoire»
+Attestation des «Bonnes pratiques de laboratoire»
+
 Art. 75a59
 1 Une entreprise établie en Suisse qui dispose d’installations pouvant servir à réaliser
 des examens conformes aux principes des bonnes pratiques de laboratoire et qui désire être enregistrée avec ses installations d’essais dans la liste nationale ou obtenir
@@ -2621,15 +2694,17 @@ confidentielle, ainsi que la délivrance de l’attestation.
 
 4 Si l’Office a des raisons de douter du respect des principes des bonnes pratiques de
 laboratoire ou si l’autorité compétente en Suisse ou à l’étranger le demande, il procède à une vérification de l’examen dans l’installation d’essais concernée.
-5 L’Office coordonne ses activités dans le domaine des bonnes pratiques de laboratoire avec celles de l’Office fédéral de l’environnement, des forêts et du paysage. Il
-informe l’Office intercantonal de contrôle des médicaments.
+5 L’Office coordonne ses activités dans le domaine des bonnes pratiques de laboratoire avec celles de l’Office fédéral de l’environnement, des forêts et du paysage ainsi qu'avec celles de l'Institut suisse des produits thérapeutiques.60
 
 58
 59
+60
 
 Introduite par l’art. 70 ch. 1 de l’O du 9 juin 1986 sur les substances, en vigueur depuis le
 1er sept. 1986 (RS 814.013).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
+Nouvelle teneur selon le ch. II 5 de l'O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
 
 37
 
@@ -2637,9 +2712,13 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
 
 Commerce des toxiques
 
-Chapitre 7: Emoluments
-Section 1: Emoluments de l’Office
-Art. 7660
+Chapitre 7
+Section 1
+
+Emoluments
+Emoluments de l’Office
+
+Art. 7661
 1 Les émoluments de l’Office s’élèvent à:
 
 a.
@@ -2673,9 +2752,9 @@ ceux qui figuraient dans la décision en sus des
 frais d’analyse jusqu’à concurrence d’un
 montant de 10 000 francs.
 
-d.61
+d.62
 
-e.62
+e.63
 
 Fr.
 
@@ -2718,9 +2797,9 @@ ballages, dans la réclame et dans des brochures, soumis séparément, est de
 
 mandes en reconsidération, un émolument de 10 000 francs au plus peut être perçu.
 
-60
 61
 62
+63
 
 38
 
@@ -2732,8 +2811,11 @@ Introduite par le ch. I de l’O du 4 nov. 1998 (RO 1999 56 1362).
 
 O sur les toxiques
 
-Section 2. Emoluments des cantons
-Art. 7763
+Section 2
+
+Emoluments des cantons
+
+Art. 7764
 
 Autorisations
 
@@ -2789,14 +2871,17 @@ Mutation
 
 18 à 100
 
-Art. 7864
+Art. 7865
 
 Contrôles spéciaux
 
 Pour les contrôles qui doivent être effectués en raison d’une infraction aux dispositions de la législation sur les toxiques ou les contrôles provoqués d’une autre manière par le titulaire de l’autorisation, des émoluments d’un montant de 105 à 600
 francs peuvent être perçus.
 
-Chapitre 8: Dispositions finales
+Chapitre 8
+
+Dispositions finales
+
 Art. 79
 
 Abrogation du droit en vigueur
@@ -2804,16 +2889,16 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-L’ordonnance d’exécution du 23 décembre 197165 de la loi sur les toxiques;
+L’ordonnance d’exécution du 23 décembre 197166 de la loi sur les toxiques;
 
 2.
 
-L’ordonnance du 19 mai 197266 concernant l’admission à la vente en libre
+L’ordonnance du 19 mai 197267 concernant l’admission à la vente en libre
 service de produits de la classe de toxicité 5;
 
 3.
 
-Le tarif du 30 juin 197667 des émoluments prévus par la loi sur les toxiques.
+Le tarif du 30 juin 197668 des émoluments prévus par la loi sur les toxiques.
 
 Art. 80
 
@@ -2825,11 +2910,11 @@ de toxicité en vertu de l’article 4 ou ne sont plus considérés comme toxiqu
 de la loi, et prend les décisions y relatives. Il n’est pas perçu d’émolument pour ces
 décisions.
 
-63
 64
 65
 66
 67
+68
 
 Nouvelle teneur selon le ch. I de l’O du 20 mai 1992 (RO 1992 1175).
 Nouvelle teneur selon le ch. I de l’O du 20 mai 1992 (RO 1992 1175).
@@ -2845,19 +2930,19 @@ Commerce des toxiques
 
 2 Les toxiques peuvent encore être remis aux utilisateurs professionnels sans la fiche
 
-de données de sécurité prescrite aux art. 48a et 48b jusqu’au 30 novembre 1999.68
+de données de sécurité prescrite aux art. 48a et 48b jusqu’au 30 novembre 1999.69
 3 L’art. 9a, al. 2, ne s’applique pas aux résultats des examens qui auront débuté
 
 avant l’entrée en vigueur de l’ordonnance sur les bonnes pratiques de laboratoire
-(art. 75a, al. 3) que le Département doit encore édicter.69
+(art. 75a, al. 3) que le Département doit encore édicter.70
 Art. 81
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 1983.
 
-68
 69
+70
 
 40
 
