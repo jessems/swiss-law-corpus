@@ -4,19 +4,19 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Ordonnance du 19 juin 1995 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20030101-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 régissant les émoluments de l’Office fédéral
-des routes1 dans le domaine de la législation
-sur la circulation routière
+des routes
 
 741.091
 
-du 19 juin 1995 (Etat le 24 décembre 2002)
+(Ordonnance sur les émoluments de l’OFROU)1
+du 19 juin 1995 (Etat le 23 septembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 4 de la loi fédérale du 4 octobre 19742
@@ -29,18 +29,14 @@ Champ d’application
 
 1 La présente ordonnance régit les émoluments requis pour les prestations de service
 
-et les décisions de l’Office fédéral des routes (office fédéral) ressortissant à la
-législation sur la circulation routière.
+et les décisions de l’Office fédéral des routes (office fédéral).3
 2 Des émoluments sont perçus pour:
 
-a.
-
-l’octroi ou le refus d’autorisations spéciales qui se fondent sur les ordonnances et les arrêtés du Conseil fédéral relevant de la loi sur la circulation routière3;
-
+a.4 les décisions rendues par l’office fédéral;
 b.
 
 l’établissement d’attestations de conformité selon l’Accord du 1er septembre
-19704 relatif aux transports internationaux de denrées périssables et aux
+19705 relatif aux transports internationaux de denrées périssables et aux
 engins spéciaux à utiliser pour ces transports (ATP);
 
 c.
@@ -49,34 +45,38 @@ les prestations du service de documentation;
 
 d.
 
-des expertises.
+des expertises;
 
+e.6 les renseignements fournis par le Contrôle fédéral des véhicules.
 Art. 2
 
 Exceptions
 
 1 Les émoluments pour la procédure de réception par type des véhicules sont régis
 
-par l’art. 32 et l’annexe 3 de l’ordonnance du 19 juin 19955 sur la réception par type
+par l’art. 32 et l’annexe 3 de l’ordonnance du 19 juin 19957 sur la réception par type
 des véhicules routiers.
-2 Les prix de vente des imprimés sont régis par l’ordonnance du 21 décembre 19946
+2 Les prix de vente des imprimés sont régis par l’ordonnance du 21 décembre 19948
 
 sur les émoluments de l’OCFIM.
+
 RO 1995 3991
 1
-Nouvelle expression selon l’art. 1er ch. 3 de l’O du 22 juin 1998, en vigueur depuis
-le 1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
-présent texte.
+Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
 2
 RS 611.010
 3
-RS 741.01
+Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
 4
+Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
+5
 Non publié dans le RO. L’accord E/ECE 810, E/ECE/TRANS/563 Rév. 1 peut être
 consulté à l’Office fédéral des routes.
-5
-RS 741.511
 6
+Introduite par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
+7
+RS 741.511
+8
 RS 172.041.11
 
 1
@@ -107,10 +107,10 @@ Art. 5
 Calcul des émoluments
 
 1 Les émoluments sont calculés en fonction du temps consacré.
-2 Pour les autorisations spéciales et les attestations de conformité prévues à l’art. 1,
+2 Les émoluments perçus pour les prestations de service et les décisions visées à
+l’art. 1, al. 2, let. a, b et e, ainsi que pour l’interrogation de la banque de données
+«DIRR» du service de documentation, sont fixés conformément à l’annexe.9
 
-al. 2, let. a et b, ainsi que pour l’interrogation de la banque de données «DIRR» du
-service de documentation, les émoluments sont fixés conformément à l’annexe.
 Art. 6
 
 Emoluments en fonction du temps consacré
@@ -119,8 +119,8 @@ Emoluments en fonction du temps consacré
 
 la prestation à fournir.
 2 Seules les demi-heures et les heures de travail pleines sont prises en compte pour le
-calcul de l’émolument.
 
+calcul de l’émolument.
 Art. 7
 
 Supplément d’émolument
@@ -132,8 +132,11 @@ Art. 8
 
 Réduction ou remise d’émolument
 
-L’office fédéral peut, pour des raisons importantes, réduire ou remettre un émolument calculé en fonction du temps consacré ou selon le ch. 5 de l’annexe,
+L’office fédéral10 peut, pour des raisons importantes, réduire ou remettre un émolument calculé en fonction du temps consacré ou selon le ch. 5 de l’annexe,
 notamment lorsque:
+
+9
+10
 
 2
 
@@ -149,17 +152,20 @@ utile pour l’exécution de ses travaux;
 c.
 
 la prestation est fournie essentiellement dans l’intérêt public;
+Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
+Nouvelle expression selon l’art. 1 ch. 3 de l’O du 22 juin 1998, en vigueur depuis le
+1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+Emoluments de l’OFROU
 
 d.
-
-des personnes ou des institutions privées fournissent leurs prestations gratuitement à l’office fédéral.
-
-Emoluments de l'Office fédéral des routes
 
 Art. 9
 
 741.091
 
+des personnes ou des institutions privées fournissent leurs prestations gratuitement à l’office fédéral.
 Débours
 
 1 Sont réputés débours les frais supplémentaires afférents à des prestations ou déci-
@@ -204,7 +210,7 @@ Décision d’émolument et voies de droit
 1 L’office fédéral prend en principe la décision d’émolument sitôt la prestation four-
 
 nie.
-2 La décision d’émolument peut être déférée dans les 30 jours au Département fédéral de l’environnement, des transports, de l’énergie et de la communication7. Les
+2 La décision d’émolument peut être déférée dans les 30 jours au Département fédéral de l’environnement, des transports, de l’énergie et de la communication11. Les
 dispositions de la procédure administrative fédérale sont applicables.
 
 Art. 13
@@ -224,7 +230,7 @@ si la décision est attaquée, dès l’entrée en force de la décision sur rec
 2 Le délai de paiement est de 30 jours à compter de l’échéance. L’art. 14, al. 3, est
 réservé.
 
-7
+11
 
 Nouvelle expression selon l’art. 1er ch. 3 de l’O du 22 juin 1998, en vigueur depuis
 le 1er janv. 1998 (RO 1998 1796).
@@ -245,8 +251,9 @@ peut être perçu d’avance. Dans ce cas, l’autorisation spéciale ne sera pa
 aussi longtemps que l’émolument n’aura pas été payé. Aucun remboursement ne
 sera effectué si l’autorisation spéciale n’a pas été utilisée.
 3 Les émoluments selon le ch. 1 et le ch. 2 de l’annexe doivent être payés au bureau
-
 de douane, lors de l’entrée en Suisse, sous réserve du al. 2.
+4 L’émolument prévu au ch. 7 de l’annexe peut être exigé à l’avance ou contre remboursement.12
+
 Art. 15
 
 Prescription
@@ -266,20 +273,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
+12
+
 4
+
+Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
 
 741.091
 
-Emoluments de l'Office fédéral des routes
+Emoluments de l’OFROU
 
-Annexe8
-(art. 5, al. 2, 8 et 14, al. 2 et 3)
+Annexe13
+(art. 5, al. 2, 6, 8 et 14, al. 2 et 3)
 
 Emoluments pour des prestations et des autorisations spéciales
 1
 
 Octroi ou refus d’autorisations pour des véhicules en circulation internationale, dont les dimensions et le poids ne répondent pas aux prescriptions (art. 78, al. 2, 79, al. 3 et 80, al. 4, de l’ordonnance du
-13 nov. 19629 sur les règles de la circulation routière, OCR)
+13 nov. 196214 sur les règles de la circulation routière, OCR)
 
 1.1
 
@@ -289,8 +300,8 @@ Francs
 
 1.1.1
 
-jusqu’à un poids effectif de 40 t ou une largeur de 3 m ou
-une longueur de 30 m
+jusqu’à un poids effectif de 40 t ou une largeur de 3 m ou une
+longueur de 30 m
 
 80.––
 
@@ -339,18 +350,19 @@ Autorisation pour deux parcours au plus (aller et retour)
 
 3
 
-Octroi ou refus d’autorisations selon l’ordonnance du 29 novembre 2002 relative au transport des marchandises
-dangereuses par route (SDR)10
+Octroi ou refus d’autorisations selon l’ordonnance du
+29 novembre 2002 relative au transport des marchandises
+dangereuses par route (SDR)15
 
 3.1
 
 Pour des dérogations dans un cas particulier (art. 5, al. 2,
 SDR)
 
-8
+13
 
-9
-10
+14
+15
 
 400.––
 
@@ -358,9 +370,9 @@ SDR)
 
 100.––
 
-Mise à jour selon l'art. 29 al. 2 ch. 3 de l'O du 29 nov. 2002 relative au transport des
-marchandises dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003
-(RS 741.621).
+Mise à jour selon l’art. 29 al. 2 ch. 3 de l’O du 29 nov. 2002 relative au transport des
+marchandises dangereuses par route (SDR) (RS 741.621) et le ch. II de l’O du
+3 sept. 2003 (RO 2003 3369).
 RS 741.11
 RS 741.621
 
@@ -380,16 +392,16 @@ Octroi ou refus d’attestations de conformité ATP
 
 Par attestation de conformité
 
+100.––
+
 5
 
 Autres autorisations et décisions
 
 5.1
 
-Autres autorisations spéciales délivrées ou refusées qui se
-fondent sur les ordonnances et les arrêtés du Conseil fédéral
-relevant de la loi sur la circulation routière, en fonction de
-l’importance de l’affaire et du travail jusqu’à
+Autres autorisations en fonction de l’importance de l’affaire
+et du travail jusqu’à
 
 6
 
@@ -400,9 +412,142 @@ Documentation
 Interrogation de la banque de données de la Documentation
 Internationale de Recherche Routière (DIRR)
 
-6
+7
 
-100.––
+Contrôle fédéral des véhicules
+
+Francs
+
+7.1
+
+Indications concernant le détenteur dans la procédure de
+l’amende d’ordre, par adresse
+Examen du contrôle d’immatriculation
+
+–.50
+
+7.2
+
 5000.––
 
 150.––
+
+en fonction
+du temps
+consacré
+(art. 6)
+
+7.3
+
+Extrait de données pour la réimmatriculation de véhicules
+à partir du système MOFIS
+
+18.—
+
+7.4
+
+Extrait de données pour la réimmatriculation de véhicules
+à partir de microfilms
+
+28.—
+
+7.5
+
+Historique des véhicules
+
+23.—
+
+7.6
+
+Renseignements concernant les détenteurs, destinés à des
+banques de données
+
+18.—
+
+7.7
+
+Renseignements à l’intention des experts en assurance
+(formulaire FAX)
+
+10.—
+
+7.8
+
+Historique du véhicule à l’intention des experts en
+assurance (formulaire FAX)
+
+20.—
+
+7.9
+
+Blocage/radiation de véhicules en leasing
+
+2.—
+
+7.10
+
+Communication de mutations concernant des véhicules à
+code bloqué/en leasing
+
+8.—
+
+7.11
+
+Extrait M0 16/17 concernant des véhicules en leasing à code
+bloqué
+
+8.—
+
+7.12
+
+Renseignements concernant le détenteur de véhicule en
+leasing à code bloqué
+
+18.—
+
+7.13
+
+Historique de véhicules en leasing à code bloqué
+
+7.14
+
+Rappel de véhicules pour raisons de sécurité
+
+2500.—
+
+7.15
+
+Évaluation au moyen des formes de carrosserie (FDC) ou du
+genre de véhicule (GDV), sur papier ou disquette
+
+100.—
+
+6
+
+18.—
+
+Emoluments de l’OFROU
+
+741.091
+
+7.16
+
+Évaluation au moyen de plusieurs FDC/GDV (sur papier ou
+disquette)
+
+425.—
+
+7.17
+
+Évaluation MOFI N60 sur support de données (cédérom,
+disquette, cassette, bande)
+
+2100.—
+
+7
+
+741.091
+
+8
+
+Circulation routière
