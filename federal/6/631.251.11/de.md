@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Verordnung des EFD vom 1. Februar 2002 über den Zolltarif für den Reisendenverkehr"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20020301-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Verordnung des EFD
 
 631.251.11
 
-vom 1. Februar 2002 (Stand am 12. März 2002)
+vom 1. Februar 2002 (Stand am 22. Dezember 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 5 Absatz 2 und 7 Absatz 3 der Reisendenverkehrsverordnung
 vom 30. Januar 20021,
 verordnet:
-
 Art. 1
 
 Geltungsbereich
@@ -37,6 +36,7 @@ Pauschalansätze
 1 In den Pauschalansätzen des Reisendentarifs sind die Zölle, die Bier-, Tabak- und
 
 Mineralölsteuer sowie die Monopolgebühr inbegriffen.
+
 2 In den Pauschalansätzen nicht inbegriffen sind die Mehrwertsteuer und alle übri-
 
 gen Steuern oder Gebühren.
@@ -67,7 +67,7 @@ SR 641.201.31. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V
 
 Zollordnung im allgemeinen
 
-Anhang
+Anhang3
 (Art. 1 Abs. 1)
 
 Zolltarif für den Reisendenverkehr
@@ -101,19 +101,6 @@ gesalzen, getrocknet oder geräuchert;
 Würste und ähnliche Erzeugnisse aus Fleisch,
 geniessbaren Schlachtnebenprodukten oder Blut von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel;
-
-3
-
-4
-
-5
-
-6
-
-7
-
-2
-
 Fleischzubereitungen und Fleischkonserven von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel:
 – bis 3,5 kg pro Person
@@ -122,12 +109,16 @@ Tieren der Zolltarifgruppe 1 und Hausgeflügel:
 zollfrei
 13.–– je kg
 
+3
+
 Butter und Rahm:
 – bis 1 kg/l pro Person
 – 1 kg/l übersteigende Menge
 
 zollfrei
 16.–– je kg/l
+
+4
 
 Milch, Käse, Quark und andere Milchprodukte:
 – bis 5 kg/l pro Person
@@ -136,12 +127,16 @@ Milch, Käse, Quark und andere Milchprodukte:
 zollfrei
 3.–– je kg/l
 
+5
+
 Vogeleier in der Schale:
 – bis 2,5 kg pro Person
 – 2,5 kg übersteigende Menge
 
 zollfrei
 3.70 je kg
+
+6
 
 Schnittblumen:
 – bis 20 kg pro Person
@@ -150,12 +145,20 @@ Schnittblumen:
 zollfrei
 35.–– je kg
 
+7
+
 Gemüse, frisch oder gefroren:
 – je Sorte bis 20 kg pro Person
 – 20 kg übersteigende Menge
 
 zollfrei
 3.70 je kg
+
+3
+
+2
+
+Bereinigt durch Ziff. I der V des EFD vom 22. Juli 2003 (AS 2003 4743).
 
 Zolltarif für den Reisendenverkehr
 
@@ -168,8 +171,9 @@ Warenbezeichnung
 8
 
 Äpfel, Birnen, Quitten, Pflaumen, Zwetschgen,
-Reineclauden, Mirabellen, Aprikosen, Kirschen, Erdbeeren, Himbeeren, Johannisbeeren, Brombeeren und
-Cassis, frisch:
+Reineclauden, Mirabellen, Aprikosen, Kirschen,
+Erdbeeren, Himbeeren, Johannisbeeren, Brombeeren
+und Cassis, frisch:
 – je Sorte bis 20 kg pro Person
 – 20 kg übersteigende Menge
 
@@ -184,12 +188,16 @@ Pommes-Chips, Pommes frites:
 zollfrei
 7.50 je kg
 
+10
+
 Getreide, ausgenommen Reis; Müllereierzeugnisse:
 – je Sorte bis 20 kg pro Person
 – 20 kg übersteigende Menge
 
 zollfrei
 1.50 je kg
+
+11
 
 Öle, Fette und Margarine zu Speisezwecken:
 – bis 4 kg/l pro Person
@@ -208,17 +216,13 @@ zollfrei
 
 9
 
-10
-
-11
-
 12
 
 13
 
 Wein aus frischen Weintrauben:
 – Schaumwein
-– Naturwein roter und weisser
+– Naturwein, roter und weisser
 – bis 20 l pro Person
 – 20 l übersteigende Menge
 
@@ -267,9 +271,8 @@ Tabakwaren:
 – Schnitttabak
 
 15.55 je kg
-93.65 je kg
+106.20 je kg
 9.90 je kg
-
 3
 
 631.251.11
