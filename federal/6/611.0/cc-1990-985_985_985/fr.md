@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Loi fédérale du 6 octobre 1989 sur les finances de la Confédération (LFC)"
 short: "LFC"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20000101-fr-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20010301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les finances de la Confédération
 611.0
 
 (LFC)
-du 6 octobre 1989 (Etat le 15 février 2000)
+du 6 octobre 1989 (Etat le 13 mars 2001)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’article 85, chiffres 1, 2 et 10, de la constitution fédérale 1,2
-vu le message du Conseil fédéral du 24 août 1988 3,
+vu l’article 85, chiffres 1, 2 et 10, de la constitution fédérale1,2
+vu le message du Conseil fédéral du 24 août 19883,
 arrête:
 
 Chapitre premier: Champ d’application et principes
@@ -44,7 +44,6 @@ Principes régissant la gestion financière
 nancière de la Confédération en s’inspirant des principes de la légalité, de l’urgence
 et de l’emploi efficace et ménager des fonds.
 2 Ils s’emploient à amortir le découvert du bilan et à assurer à long terme l’équilibre
-
 budgétaire.
 3 Ce faisant, ils se conforment aux impératifs d’une politique financière de conjonc-
 
@@ -52,11 +51,11 @@ ture.
 
 RO 1990 985
 1
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 167 et 178 de
-la cst. du 18 avril 1999 (RS 101).
+[RS 1 3]. Aux dispositions mentionnées correspond actuellement l'art. 167 de la cst. du
+18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. 7 de l'annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon l'art. 31 ch. 2 de la loi du 23 juin 2000 sur la CFP, en vigueur
+depuis le 1er mars 2001 (RS 172.222.0 ).
 3
 FF 1988 III 793
 4
@@ -111,8 +110,7 @@ Grèvent la fortune;
 
 b.
 
-Servent à créer des actifs affectés directement à des buts administratifs
-(immobilisations).
+Servent à créer des actifs affectés directement à des buts administratifs (immobilisations).
 
 3 Les recettes sont des paiements de tiers, qui:
 
@@ -155,8 +153,8 @@ Abrogé par le ch. I de la LF du 22 mars 1996 (RO 1996 3042; FF 1995 IV 350).
 Loi fédérale
 
 2 La clôture annuelle du compte capital (bilan) renseigne sur l’état de l’actif et du
-
 passif à la fin de l’exercice.
+
 Art. 8
 
 Comptes des entreprises et établissements de la Confédération
@@ -230,7 +228,7 @@ Compétence
 met le Conseil fédéral.
 2 Le Conseil fédéral intègre tels quels dans son projet le projet émanant de la Délé-
 
-gation administrative de l'Assemblée fédérale pour le budget de l'Assemblée fédérale, ainsi que le projet des tribunaux fédéraux pour leur propre budget. 7
+gation administrative de l’Assemblée fédérale pour le budget de l’Assemblée fédérale, ainsi que le projet des tribunaux fédéraux pour leur propre budget.7
 Art. 15
 
 Dépenses et recettes
@@ -238,11 +236,8 @@ Dépenses et recettes
 1 Le budget financier comprend les dépenses autorisées (crédits de paiement) et les
 
 recettes estimées pour l’exercice budgétaire; les dépenses et les recettes sont présentées par office et suivant leur classification spécifique.
-2 Les dépenses et les recettes sont inscrites au budget à leur
-
-montant total pour
+2 Les dépenses et les recettes sont inscrites au budget à leur montant total pour
 l’exercice au cours duquel elles échoient; leur compensation mutuelle est interdite.
-
 3 Le paiement de prestations entre offices est en règle générale interdit. Les excep-
 
 tions seront mentionnées séparément dans le budget.
@@ -258,14 +253,13 @@ financiers probables.
 pas encore sur une disposition légale, le crédit de paiement est ouvert sous réserve
 de l’entrée en vigueur de celle-ci et il reste bloqué dans l’intervalle.
 3 Lorsqu’une mesure s’étend sur plusieurs années, le total de la dépense est indiqué
-
 dans l’exposé des motifs relatif au crédit demandé.
 
 7
 
 4
 
-Introduit par le ch. 7 de l'annexe à la LF du 8 oct. 1999, en vigueur depuis le 1 er janv.
+Introduit par le ch. 7 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv.
 2000 (RO 2000 273 277; FF 1999 4471 5299).
 
 611.0
@@ -280,9 +274,7 @@ Suppléments ordinaires
 
 paiement fait défaut ou ne suffit pas. Le Conseil fédéral soumet périodiquement les
 demandes de crédits supplémentaires à l’Assemblée fédérale.
-2 Lorsqu’il s’agit de poursuivre ou d’achever des ouvrages, des travaux ou des mesu-
-
-res pour lesquelles le crédit de paiement a été ouvert l’année précédente, mais n’est
+2 Lorsqu’il s’agit de poursuivre ou d’achever des ouvrages, des travaux ou des mesures pour lesquelles le crédit de paiement a été ouvert l’année précédente, mais n’est
 pas entièrement utilisé, les Chambres peuvent reporter le solde de crédit sur l’exercice en cours.
 3 Les parts de tiers à des recettes n’exigent pas de crédits supplémentaires.
 
@@ -313,8 +305,8 @@ Financements spéciaux
 
 che précise. Un tel financement requiert une base légale.
 2 Les dépenses qui ne servent pas à acquérir des actifs ne peuvent être capitalisées
-
 que si elles doivent être couvertes au moyen de recettes affectées.
+
 Art. 21
 
 Augmentation et diminution des immobilisations
@@ -347,9 +339,7 @@ Art. 23
 Définition et contenu
 
 1 Le Conseil fédéral établit une planification financière pluriannuelle.
-2 Après le début de chaque législature, il soumet simultanément à l’Assemblée fédé-
-
-rale, pour qu’elle en prenne acte, le plan financier de la législature et le rapport sur
+2 Après le début de chaque législature, il soumet simultanément à l’Assemblée fédérale, pour qu’elle en prenne acte, le plan financier de la législature et le rapport sur
 les Grandes lignes de la politique gouvernementale.
 3 Le plan financier de la législature porte estimation des besoins financiers à satis-
 
@@ -380,9 +370,8 @@ Crédit d’engagement
 1 Un crédit d’engagement est requis lorsqu’il est prévu de contracter des engage-
 
 ments financiers allant au-delà de l’exercice budgétaire.
-2 Le crédit d’engagement fixe le montant jusqu’à concurrence duquel le Conseil fé-
+2 Le crédit d’engagement fixe le montant jusqu’à concurrence duquel le Conseil fédéral peut contracter des engagements financiers.
 
-déral peut contracter des engagements financiers.
 8
 
 6
@@ -434,9 +423,8 @@ les règles.
 qu’il a faite. Lorsque la dépense ne peut être calculée avec exactitude, la demande de
 crédit doit le mentionner et indiquer les bases de calcul et les causes d’incertitude;
 au besoin, des réserves appropriées seront prévues et indiquées expressément.
-3 Au besoin, des crédits d’étude doivent être demandés préalablement pour détermi-
+3 Au besoin, des crédits d’étude doivent être demandés préalablement pour déterminer l’ampleur et le coût de projets complexes.
 
-ner l’ampleur et le coût de projets complexes.
 Art. 27
 
 Autorisation de crédits d’engagement
@@ -445,12 +433,9 @@ Autorisation de crédits d’engagement
 
 détermine les cas dans lesquels les demandes de crédits d’engagement doivent lui
 être soumises par message spécial.
-2 En règle générale, les crédits d’engagement sont ouverts par les arrêtés sur le bud-
+2 En règle générale, les crédits d’engagement sont ouverts par les arrêtés sur le budget et ses suppléments.
+3 Les demandes de crédit d’un grand intérêt politique peuvent faire l’objet d’un message spécial du Conseil fédéral à l’Assemblée fédérale.
 
-get et ses suppléments.
-3 Les demandes de crédit d’un grand intérêt politique peuvent faire l’objet d’un mes-
-
-sage spécial du Conseil fédéral à l’Assemblée fédérale.
 Art. 28
 
 Répartition de crédits d’engagement
@@ -479,9 +464,8 @@ Décompte des crédits d’engagement
 
 du compte d’Etat.
 2 Les crédits d’engagement inutilisés sont périmés dès que le projet est réalisé.
-3 L’Assemblée fédérale annule les crédits d’engagement inutilisés lorsque la réalisa-
+3 L’Assemblée fédérale annule les crédits d’engagement inutilisés lorsque la réalisation du projet n’est plus judicieuse ou plus possible.
 
-tion du projet n’est plus judicieuse ou plus possible.
 Art. 31
 
 Crédits additionnels
@@ -521,9 +505,9 @@ verts et de l’utilisation judicieuse des actifs qui leur sont confiés.
 
 les limites des crédits qui leur sont ouverts. Les crédits doivent être utilisés conformément à leur destination et dans la limite de ce qui est strictement nécessaire.
 3 Lorsqu’un office gère un crédit qui doit satisfaire les besoins de plusieurs offices, il
-
 s’assure du bien-fondé des demandes qui lui sont présentées. Au demeurant, l’office
 requérant répond d’une évaluation objective des besoins.
+
 Art. 34
 
 Département fédéral des finances
@@ -538,15 +522,11 @@ Département fédéral des finances
 Loi fédérale
 
 2 Il prépare à l’intention du Conseil fédéral le budget et ses suppléments, ainsi que le
-
 compte d’Etat et le plan financier; il contrôle les demandes de crédits et les estimations de recettes.
-3 Il examine à l’intention du Conseil fédéral tous les projets qui ont des répercus-
-
-sions financières, afin de déterminer s’ils sont conformes à une saine économie, si
+3 Il examine à l’intention du Conseil fédéral tous les projets qui ont des répercussions financières, afin de déterminer s’ils sont conformes à une saine économie, si
 leur coût est supportable et s’ils s’accordent avec la politique de conjoncture.
-4 Il examine à intervalles réguliers la nécessité et l’opportunité des dépenses périodi-
+4 Il examine à intervalles réguliers la nécessité et l’opportunité des dépenses périodiques.
 
-ques.
 Art. 35
 
 Administration fédérale des finances
@@ -557,16 +537,12 @@ lières, les services de caisse, de paiement et de comptabilité et gère les ac
 passifs de la Confédération et des fonds spéciaux.
 2 L’Administration fédérale des finances gère les trésoreries centrales de la Confédé-
 
-ration, des Chemins de fer fédéraux et de La Poste Suisse. 9 Elle veille à assurer en
+ration, des Chemins de fer fédéraux et de La Poste Suisse.9 Elle veille à assurer en
 tout temps la solvabilité de la Confédération et de ses entreprises et établissements.
 Les prêts et les avances accordés aux entreprises et établissements de la Confédération par la trésorerie centrale de la Confédération doivent être englobés dans la fortune financière.
-3 Les fonds remis par les entreprises et établissements de la Confédération à l’Ad-
-
-ministration fédérale des finances ainsi que les prêts que celle-ci leur accorde portent
+3 Les fonds remis par les entreprises et établissements de la Confédération à l’Administration fédérale des finances ainsi que les prêts que celle-ci leur accorde portent
 intérêt aux conditions usuelles du marché.
-4 Les ordonnances établies par les unités administratives de la Confédération et ré-
-
-glées par l’Administration fédérale des finances constituent la base des écritures
+4 Les ordonnances établies par les unités administratives de la Confédération et réglées par l’Administration fédérale des finances constituent la base des écritures
 comptables relatives aux dépenses.10
 5 L’Administration fédérale des finances est habilitée à représenter la Confédération
 
@@ -580,12 +556,9 @@ Placement des capitaux disponibles
 
 toute garantie et à porter intérêt aux conditions du marché. Le Conseil fédéral édicte
 des directives pour le placement de capitaux à l’étranger.
-2 L’acquisition d’immeubles ou la prise de participation à des entreprises à but lucra-
+2 L’acquisition d’immeubles ou la prise de participation à des entreprises à but lucratif n’est pas autorisée à des fins de placement.
+3 La Banque nationale suisse garde et gère gratuitement les titres de la Confédération. Elle conseille l’Administration fédérale des finances en matière de placements.
 
-tif n’est pas autorisée à des fins de placement.
-3 La Banque nationale suisse garde et gère gratuitement les titres de la Confédéra-
-
-tion. Elle conseille l’Administration fédérale des finances en matière de placements.
 9
 10
 
@@ -600,7 +573,9 @@ Nouvelle teneur selon le ch. II de la LF du 7 oct. 1994, en vigueur depuis le 1e
 
 Gestion financière
 
-4 Le placement des avoirs de la Caisse fédérale de pensions est régi par les dispositions de la législation sur la prévoyance professionnelle. Les avoirs des fonds spéciaux créés par le biais d’un acte législatif peuvent également être placés conformément à ces dispositions.11
+4 Les avoirs provenant de fonds spéciaux créés par un acte législatif peuvent être
+placés dans les conditions définies par les dispositions en matière de prévoyance
+professionnelle.11
 
 Art. 36a12
 
@@ -625,11 +600,13 @@ les créances ainsi que les résultats d’exploitation soient exposés de mani�
 Art. 3815
 Art. 38a16 Unités administratives exécutant des mandats de prestations
 1 En ce qui concerne les unités administratives chargées d’un mandat de prestations
+en vertu de l’article 44 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration17 et disposant d’une comptabilité d’exploitation adaptée,
+le Conseil fédéral peut soumettre l’établissement des comptes prévu par la présente
+loi à des règles spéciales pour assurer l’efficacité des activités de l’administration. Si
+nécessaire, ces règles peuvent prévoir des dérogations aux principes régissant la te-
 
-en vertu de l’article 44 de la loi sur l’organisation du gouvernement et de l’administration17 et disposant d’une comptabilité d’exploitation adaptée, le Conseil fédéral
-peut soumettre l’établissement des comptes prévu par la présente loi à des règles
-spéciales pour assurer l’efficacité des activités de l’administration. Si nécessaire, ces
 11
+
 12
 13
 14
@@ -639,9 +616,10 @@ spéciales pour assurer l’efficacité des activités de l’administration. Si
 
 10
 
-Introduit par le ch. I de la LF du 18 déc. 1998, en vigueur depuis le 1er juillet 1999
-(RO 1999 2456 2457; FF 1998 2677).
-Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1 er janv. 2000
+Introduit par le ch. I de la LF du 18 déc. 1998 (RO 1999 2456; FF 1998 2677). Nouvelle
+teneur selon l'art. 31 ch. 2 de la loi du 23 juin 2000 sur la CFP, en vigueur depuis le 1er
+mars 2001 (RS 172.222.0 ).
+Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3131 3132; FF 1999 698).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 21 mars 1997 sur l’organisation du
 gouvernement et de l’administration, en vigueur depuis le 1er oct. 1997 (RS 172.010).
@@ -657,11 +635,9 @@ RS 172.010
 
 Loi fédérale
 
-règles peuvent prévoir des dérogations aux principes régissant la tenue des comptes
-énumérés à l’article 3 et à l’obligation de formuler des demandes de crédits supplémentaires conformément à l’article 17.
-2 L’établissement des comptes
-
-selon les règles spéciales fait partie intégrante du
+nue des comptes énumérés à l’article 3 et à l’obligation de formuler des demandes
+de crédits supplémentaires conformément à l’article 17.
+2 L’établissement des comptes selon les règles spéciales fait partie intégrante du
 compte d’Etat et du budget de la Confédération.
 
 Chapitre 8: Dispositions finales
@@ -687,7 +663,7 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 1990 19
+Date de l’entrée en vigueur: 1er juillet 199019
 
 18
 19
