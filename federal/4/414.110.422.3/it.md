@@ -4,15 +4,15 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20040701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.110.422.3
 Ordinanza
 sull’ammissione al Politecnico federale di Losanna
-dell’8 maggio 1995 (Stato 9 settembre 2003)
+dell’8 maggio 1995 (Stato 12 ottobre 2004)
 
 La Direzione del Politecnico federale di Losanna,
 visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19911 sui PF,
@@ -216,7 +216,7 @@ Discipline e materie d’esame, valutazione dei voti
 1 L’esame di ammissione completo verte sulle undici discipline seguenti:
 coefficienti
 
-a. 20 Gruppo 1:
+a.20 Gruppo 1:
 1. matematica (scritto)
 2. matematica (orale)
 3. opzione tecnica
@@ -288,44 +288,45 @@ Passaggio di sezione o di PF
 
 1 Il passaggio da una sezione del PFL a un semestre superiore di un’altra sezione è
 
-permesso solo all’inizio del semestre. Spetta al vicepresidente della formazione
-prendere una decisione in merito dopo aver consultato i due direttori interessati.25
+permesso solo all’inizio del semestre. Spetta al vicepresidente per gli affari accademici25 prendere una decisione in merito dopo aver consultato i due direttori interessati.26
 2 Coloro che soddisfano le condizioni per il passaggio ad un semestre superiore al
 
 PFZ possono passare al semestre superiore corrispondente al PFL.
 3 Coloro che non hanno superato due volte un esame in una sezione sono in linea di
 
 principio esclusi dai PF. L’autorizzazione a passare a un’altra sezione può essere
-concessa in via eccezionale dal vicepresidente della formazione se la maggior parte
-delle discipline d’esame della sezione frequentata fino a quel momento è diversa
-dalle discipline della nuova sezione.26
+concessa in via eccezionale dal vicepresidente per gli affari accademici se la maggior parte delle discipline d’esame della sezione frequentata fino a quel momento è
+diversa dalle discipline della nuova sezione.27
 4 È possibile passare una sola volta ad un’altra sezione dopo un abbandono o dopo
 
-un primo tentativo non riuscito di superare gli esami. Il vicepresidente della formazione decide, dopo aver consultato i direttori delle due sezioni interessate, in quale
-semestre lo studente è autorizzato a riprendere la sua formazione.27
-Art. 1028
+un primo tentativo non riuscito di superare gli esami. Il vicepresidente per gli affari
+accademici decide, dopo aver consultato i direttori delle due sezioni interessate, in
+quale semestre lo studente è autorizzato a riprendere la sua formazione.28
+Art. 1029
 
 Ammissione di studenti provenienti da altre scuole universitarie
 
 1 Gli studenti di un’altra scuola universitaria che desiderano proseguire i loro studi al
 
 PFL devono fornire la prova:
-a.
 
 22
 23
 24
 25
+
 26
 27
 28
-
-che dispongono di sufficienti conoscenze linguistiche;
+29
 
 RS 413.12
 Introdotto dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
+Nuova espr. giusta il n. 1 dell’all. II all’O della Direzione del PFL del 14 giu. 2004 sulla
+formazione al PFL, in vigore dal 1° gen. 2005 (RS 414.132.3). Di detta modificazione é
+stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
@@ -340,6 +341,10 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 
 Scuola universitaria
 
+a.
+
+che dispongono di sufficienti conoscenze linguistiche;
+
 b.
 
 che possiedono le conoscenze richieste secondo il piano di studio e il piano
@@ -350,12 +355,11 @@ c.
 
 che sono autorizzati a proseguire i loro studi nella scuola da cui provengono.
 
-2 Il
+2 Il vicepresidente per gli affari accademici può, dopo aver consultato il direttore
 
-vicepresidente della formazione può, dopo aver consultato il direttore della
-sezione, esigere da questi studenti che sostengano un esame di equivalenza o che
-acquisiscano crediti supplementari entro il termine stabilito.
-Art. 1129
+della sezione, esigere da questi studenti che sostengano un esame di equivalenza o
+che acquisiscano crediti supplementari entro il termine stabilito.
+Art. 1130
 
 Ammissione alla formazione che porta al master
 
@@ -364,22 +368,22 @@ Ammissione alla formazione che porta al master
 ne che porta al master della sezione corrispondente del PFL.
 2 Essi possono essere ammessi alla formazione che porta al master di un’altra sezio-
 
-ne, previa decisione del vicepresidente della formazione.
+ne, previa decisione del vicepresidente per gli affari accademici.
 3 I titolari di un diploma di bachelor di 180 crediti ECTS (European Credit Transfer
 
 and Accumulation System) o le persone che provano di aver acquisito un livello di
 studio equivalente in un’altra scuola universitaria svizzera o estera possono essere
-ammessi alla formazione che porta al master, previa decisione del vicepresidente
-della formazione.
-4 Nei casi contemplati ai capoversi 2 e 3, il vicepresidente della formazione può,
+ammessi alla formazione che porta al master, previa decisione del vicepresidente per
+gli affari accademici.
+4 Nei casi contemplati ai capoversi 2 e 3, il vicepresidente per gli affari accademici
 
-dopo aver consultato i direttori delle sezioni interessate, esigere da questi studenti
-che sostengano un esame di equivalenza o che acquisiscano questi crediti supplementari conformemente ai regolamenti degli studi prima dell’inizio o al più tardi alla
-fine del primo anno della formazione che porta al master.
+può, dopo aver consultato i direttori delle sezioni interessate, esigere da questi studenti che sostengano un esame di equivalenza o che acquisiscano questi crediti
+supplementari conformemente ai regolamenti degli studi prima dell’inizio o al più
+tardi alla fine del primo anno della formazione che porta al master.
 5 L’ammissione dei titolari di un diploma di bachelor rilasciato da una scuola univer-
 
 sitaria con cui il PFL ha stipulato un accordo è disciplinata in tale accordo.
-Art. 1230
+Art. 1231
 
 Sezione 5:
 Ammissione d’uditori, ammissione agli studi di formazione
@@ -390,11 +394,10 @@ Ammissione d’uditori
 
 1 Il decano delle risorse accademiche può ammettere quali uditori persone che desi-
 
-derano seguire alcuni insegnamenti senza voler ottenere un titolo accademico.31
-
-29
+derano seguire alcuni insegnamenti senza voler ottenere un titolo accademico.32
 30
 31
+32
 
 6
 
@@ -412,7 +415,7 @@ Ammissione al PFL
 
 menti o ammetterveli solo se provano di possedere conoscenze sufficienti o se i
 locali e le attrezzature a disposizione e le condizioni d’inquadramento lo consentono.
-Deve indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.32
+Deve indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.33
 3 Se non sono stati posti limiti all’ammissione, gli uditori sono considerati come
 ammessi dopo aver pagato le tasse d’uditore.
 
@@ -420,19 +423,19 @@ Art. 14
 
 Ammissione agli studi di formazione post lauream e al dottorato
 
-L’ordinanza del 14 settembre 198833 sulla formazione post lauream e l’ordinanza del
-26 gennaio 199834 sul dottorato fissano le condizioni di ammissione alla formazione
+L’ordinanza del 14 settembre 198834 sulla formazione post lauream e l’ordinanza del
+26 gennaio 199835 sul dottorato fissano le condizioni di ammissione alla formazione
 post lauream e al dottorato.
 
 Capitolo secondo: Procedura di ammissione e competenze
 Sezione 1: Disposizioni generali
-Art. 1535
+Art. 1536
 
 Periodo di ammissione
 
 Gli studi che si concludono con il diploma di bachelor o il diploma di master possono essere cominciati solo all’inizio di un semestre. L’ammissione al primo semestre
 è possibile solo in autunno.
-Art. 1636
+Art. 1637
 
 Decisioni relative all’ammissione
 
@@ -448,15 +451,15 @@ b.
 
 l’ammissione di uditori a insegnamenti per i quali non vige il libero accesso.
 
-2 Il vicepresidente della formazione prende le decisioni nel quadro degli articoli 1–
+2 Il vicepresidente per gli affari accademici prende le decisioni nel quadro degli
 
-13 in base ai documenti presentati, in particolare per quanto riguarda:
+articoli 1–13 in base ai documenti presentati, in particolare per quanto riguarda:
 
-32
 33
 34
 35
 36
+37
 
 a.
 
@@ -496,7 +499,7 @@ Momento di sostenere l’esame d’ammissione ridotto
 1 Il decano delle risorse accademiche può esigere che il candidato passi l’esame
 
 d’ammissione ridotto prima dell’inizio degli studi, dopo aver seguito un corso di
-preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.37
+preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.38
 2 I candidati che devono passare l’esame nel corso del primo anno di studi, prima di
 
 tale esame hanno gli stessi diritti ed obblighi degli studenti.
@@ -509,16 +512,16 @@ Iscrizione e ritiro dell’iscrizione
 gli esami d’ammissione in collaborazione con il direttore del corso di matematica
 speciale e la Commissione d’ammissione. Gli esami d’ammissione che vertono sulle
 discipline del gruppo 1 si svolgono in estate o in autunno; gli esami d’ammissione
-completi e quelli che vertono sulle discipline del gruppo 2 si svolgono in autunno.38
+completi e quelli che vertono sulle discipline del gruppo 2 si svolgono in autunno.39
 2 L’iscrizione può essere ritirata entro i termini fissati dal decano delle risorse acca-
 
-demiche. In tal caso le tasse d’esame versate sono rimborsate.39
+demiche. In tal caso le tasse d’esame versate sono rimborsate.40
 3 Un ritiro tardivo dell’iscrizione non dà diritto al rimborso delle tasse d’esame ed
 
 equivale a un insuccesso quando il candidato non può provare che non ha potuto
 rispettare il termine a causa di una malattia confermata da un certificato medico o di
 motivi impellenti.
-Art. 1940
+Art. 1941
 
 Svolgimento degli esami
 
@@ -529,10 +532,10 @@ demiche.
 
 anche i lavori scritti. L’esperto è designato dal decano delle risorse accademiche.
 
-37
 38
 39
 40
+41
 
 8
 
@@ -560,7 +563,7 @@ le, calcolatrici, ecc. sono indicati per iscritto ai candidati.
 
 decano delle risorse accademiche può escludere dall’esame i candidati che
 utilizzano strumenti di lavoro non autorizzati; in questo caso l’esame risulta non
-superato.41
+superato.42
 Art. 21
 
 Assenza, abbandono e interruzione dell’esame
@@ -575,8 +578,8 @@ di ripetizione
 
 1 I lavori sono valutati con voti da 1 a 6; la media richiesta è 4. I voti possono essere
 
-espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.42
-2 ... 43
+espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.43
+2 ...44
 3 Se in caso di insuccesso al primo tentativo, la media di tutti i voti ottenuti in uno
 
 dei gruppi di materie di cui all’articolo 8 capoverso 1 raggiunge la media richiesta,
@@ -602,10 +605,10 @@ missione d’ammissione di comune accordo con gli esperti.
 2 In base al rapporto della Commissione d’ammissione, il decano delle risorse acca-
 
 demiche comunica ai candidati mediante decisione se hanno superato l’esame o
-no.44
-41
+no.45
 42
 43
+44
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
@@ -625,25 +628,24 @@ di ammissione
 
 1 I candidati che devono presentarsi a un esame d’ammissione per poter accedere al
 primo semestre della formazione che porta al bachelor possono essere ammessi al
-CMS.45 Il decano delle risorse accademiche si riserva il diritto di fare una selezione
+CMS.46 Il decano delle risorse accademiche si riserva il diritto di fare una selezione
 in funzione del numero di posti disponibili, in base ai certificati presentati o alle
-prove precedenti l’entrata al CMS.46
+prove precedenti l’entrata al CMS.47
 2 I titolari di certificati di maturità stranieri ai sensi dell’articolo 5 lettera c che hanno
 
 superato l’esame annuale di CMS sono dispensati dagli esami di ammissione nelle
-materie matematiche e di scienze naturali.47
+materie matematiche e di scienze naturali.48
 3 I titolari di altri certificati di maturità e i candidati che non posseggono un diploma
 
 di scuola media devono passare un esame d’ammissione nelle materie matematiche e
 di scienze naturali richieste, anche se hanno superato l’esame finale del CMS.
-Art. 2648
+Art. 2649
 
 Commissione d’ammissione
 
-1 Il vicepresidente della formazione stabilisce la composizione e i compiti della
+1 Il vicepresidente per gli affari accademici stabilisce la composizione e i compiti
 
-Commissione incaricata dell’ammissione alle formazioni che portano al bachelor e
-al master.
+della Commissione incaricata dell’ammissione alle formazioni che portano al bachelor e al master.
 2 Egli può delegare alla commissione la competenza di prendere decisioni in virtù
 della presente ordinanza.
 
@@ -655,19 +657,19 @@ Tasse d’esame
 1 Coloro
 
 che si iscrivono a un esame di ammissione devono pagare una tassa
-d’esame menzionata nell’ordinanza del 31 maggio 199549 sulle tasse riscosse nel
+d’esame menzionata nell’ordinanza del 31 maggio 199550 sulle tasse riscosse nel
 settore dei PF.
 2 Le tasse per gli esami di ammissione a un semestre superiore sono fissate in appli-
 
 cazione del capoverso 1 lettere b e c di detta ordinanza.
 3 Il candidato che si ripresenta a un esame paga di nuovo la tassa corrispondente.
 
-44
 45
 46
 47
 48
 49
+50
 
 10
 
@@ -690,19 +692,19 @@ Ammissione al PFL
 4 Il decano delle risorse accademiche può, dietro domanda motivata, esentare dal
 
 pagamento di tale tassa i candidati bisognosi e quelli che studiano grazie a una borsa
-di studio.50
+di studio.51
 Art. 28
 
 Emolumento d’ammissione
 
 1 Coloro che sono ammessi come studenti al PFL sono tenuti a pagare un emolu-
 
-mento d’ammissione conformemente all’ordinanza del 31 maggio 199551 sulle tasse
+mento d’ammissione conformemente all’ordinanza del 31 maggio 199552 sulle tasse
 riscosse nel settore dei PF. L’emolumento non è versato in caso di passaggio da un
 PF all’altro.
 2 Non si accordano esenzioni dal pagamento dell’emolumento.
 
-Art. 28a52
+Art. 28a53
 
 Disposizioni transitorie
 
@@ -722,9 +724,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-50
 51
 52
+53
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
