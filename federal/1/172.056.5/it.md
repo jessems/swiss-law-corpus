@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Concordato intercantonale del 25 novembre 1994/15 marzo 2001 sugli appalti pubblici (CIAP)"
 short: "CIAP"
 lang: "it"
-version: "2004-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040831/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040831-it-pdf-a.pdf"
+version: "2004-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20041130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20041130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli appalti pubblici
 172.056.5
 
 (CIAP)
-dei 25 novembre 1994/15 marzo 2001 (Stato 31 agosto 2004)
+dei 25 novembre 1994/15 marzo 2001 (Stato 30 novembre 2004)
 Conformemente alla decisione dell’Organo intercantonale per gli appalti pubblici (OiAp)
 e con l’approvazione dei membri della Conferenza svizzera dei direttori delle pubbliche
 costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA) del
@@ -71,13 +71,13 @@ concludere convenzioni con le regioni confinanti e gli Stati limitrofi.
 
 RU 2003 196
 1
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 2
 RS 0.632.231.422
 3
 RS 0.172.052.68
 4
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 1
 
@@ -157,9 +157,9 @@ interessate e con la Confederazione.
 
 2
 
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
-Titolo stralciato dalla dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
+Titolo stralciato dalla dec. dell’OiAp del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -230,9 +230,9 @@ secondo le disposizioni applicabili al settore non contemplato dai trattati inte
 11
 
 Abrogato dalla dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 3
 
@@ -313,8 +313,8 @@ c.
 
 ...
 
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -405,7 +405,7 @@ g.
 
 trattamento confidenziale delle informazioni.
 
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 5
 
@@ -467,8 +467,8 @@ valori soglia più bassi per le procedure. Questo fatto non implica il diritto a
 
 6
 
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -559,8 +559,8 @@ c.
 
 la decisione sulla scelta dei partecipanti nella procedura selettiva;
 
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 
 7
 
@@ -690,7 +690,7 @@ recesso acquista efficacia.
 19
 20
 
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OiAp del 15 mar. 2001.
 RS 172.056.4
 
 9
@@ -706,6 +706,7 @@ Adesione
 
 Zurigo
 Berna
+Lucerna
 Obwaldo
 Nidvaldo
 Friburgo
@@ -722,6 +723,7 @@ Neuchâtel
 
 11 dicembre
 1 gennaio
+14 giugno
 20 gennaio
 5 maggio
 1 gennaio
@@ -742,6 +744,7 @@ Entrata in vigore
 2003
 2004
 2004
+2004
 2002
 2004
 2003
@@ -756,6 +759,7 @@ Entrata in vigore
 
 24 febbraio
 28 gennaio
+30 novembre
 24 febbraio
 3 agosto
 28 gennaio
@@ -774,19 +778,20 @@ Entrata in vigore
 2003
 200422
 200423
-2003
 200424
 2003
-200325
-200326
+200425
 2003
-200427
+200326
+200327
+2003
 200428
 200429
-200330
-200431
+200430
+200331
+200432
 
-Allegati32
+Allegati33
 
 21
 22
@@ -800,6 +805,7 @@ Allegati32
 30
 31
 32
+33
 
 10
 
@@ -812,6 +818,7 @@ Valori soglia per il settore dei trattati internazionali
 Valori soglia e procedura per il settore non contemplato dai trattati internazionali
 
 RU 2004 919
+RU 2004 4665
 RU 2004 919
 RU 2004 3555
 RU 2004 2613
@@ -822,7 +829,7 @@ RU 2004 2613
 RU 2004 3935
 RU 2003 2373
 RU 2004 2613
-Nuovo testo giusta la Dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la Dec. dell’OiAp del 15 mar. 2001.
 
 172.056.5
 
@@ -834,7 +841,7 @@ Valori soglia per il settore dei trattati internazionali
 a.
 
 Secondo il "Government Procurement Agreement" GPA (Accordo OMC
-relativo agli appalti pubblici)33
+relativo agli appalti pubblici)34
 
 Committente
 
@@ -874,7 +881,7 @@ di servizio
 (400 000)
 
 Secondo l’Accordo bilaterale tra la Comunità europea e la Confederazione
-svizzera34, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
+svizzera35, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
 
 Committente
 
@@ -939,8 +946,8 @@ esclusivo nel settore delle telecomunicazioni
 
 Comuni/Distretti
 
-33
 34
+35
 
 RS 0.632.231.422
 RS 0.172.052.68

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2004-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040831-fr-pdf-a.pdf"
+version: "2004-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20041130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20041130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 31 août 2004)
+des 25 novembre 1994/15 mars 2001 (Etat le 30 novembre 2004)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -721,6 +721,7 @@ Adhésion
 
 Zurich
 Berne
+Lucerne
 Obwald
 Nidwald
 Fribourg
@@ -737,6 +738,7 @@ Neuchâtel
 
 11 décembre
 1er janvier
+14 juin
 20 janvier
 5 mai
 1er janvier
@@ -757,6 +759,7 @@ Entrée en vigueur
 2003
 2004
 2004
+2004
 2002
 2004
 2003
@@ -767,10 +770,11 @@ Entrée en vigueur
 2004
 2004
 2003
-200331
+200332
 
 24 février
 28 janvier
+30 novembre
 24 février
 3 août
 28 janvier
@@ -789,19 +793,20 @@ Entrée en vigueur
 2003
 200422
 200423
-2003
 200424
 2003
-200325
-200326
+200425
 2003
-200427
+200326
+200327
+2003
 200428
 200429
-200330
-200432
+200430
+200331
+200433
 
-Annexes33
+Annexes34
 
 21
 22
@@ -816,6 +821,7 @@ Annexes33
 31
 32
 33
+34
 
 10
 
@@ -829,6 +835,7 @@ Valeurs seuils et procédures applicables aux marchés non soumis aux traités
 internationaux
 
 RO 2004 919
+RO 2004 4665
 RO 2004 919
 RO 2004 3555
 RO 2004 2613
@@ -851,7 +858,7 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics34 (OMC)
+Accord relatif aux marchés publics35 (OMC)
 
 Adjudicateurs
 
@@ -893,7 +900,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération35,
+En vertu de l’accord entre la Communauté européenne et la Confédération36,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -960,8 +967,8 @@ dans le secteur des télécommunications
 960 000
 (600 000)
 
-34
 35
+36
 
 RS 0.632.231.422
 RS 0.172.052.68
