@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances"
 lang: "fr"
-version: "2004-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20040326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20040326-fr-pdf-a.pdf"
+version: "2005-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20050412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20050412-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Vilnius le 3 mai 2002
 Instrument de ratification déposé par la Suisse le 3 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2003
 
-(Etat le 3 août 2004)
+(Etat le 3 mai 2005)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 convaincus que le droit de toute personne à la vie est une valeur fondamentale dans
@@ -76,9 +76,8 @@ Secrétaire général du Conseil de l’Europe, étendre l’application du pré
 l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de
 trois mois après la date de réception de la déclaration par le Secrétaire général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée ou modifiée, en ce qui concerne tout territoire désigné dans cette déclaration, par
-notification adressée au Secrétaire général. Le retrait ou la modification prendra effet
-le premier jour du mois qui suit l’expiration d’une période de trois mois après la date
-de réception de la notification par le Secrétaire général.
+notification adressée au Secrétaire général. Le retrait ou la modification prendra effet le premier jour du mois qui suit l’expiration d’une période de trois mois après la
+date de réception de la notification par le Secrétaire général.
 Art. 5
 
 Relations avec la Convention
@@ -149,11 +148,12 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application du Protocole, le 13 juillet 2004
+Champ d’application le 12 avril 2005
 Etats parties
 
 Ratification
 
+Allemagne
 Andorre
 Autriche
 Belgique
@@ -165,14 +165,18 @@ Danemark
 Groenland
 Iles Féroé
 Estonie
+Finlande
 Géorgie*
+Grèce
 Hongrie
 Irlande
+Islande
 Liechtenstein
 Lituanie
 Macédoine
 Malte
 Portugal
+République tchèque
 Roumanie
 Royaume-Uni* a
 Saint-Marin
@@ -182,6 +186,7 @@ Suède
 Suisse
 Ukraine
 
+11 octobre
 26 mars
 12 janvier
 23 juin
@@ -193,14 +198,18 @@ Ukraine
 1er mai
 1er novembre
 25 février
+29 novembre
 22 mai
+1er février
 16 juillet
 3 mai
+10 novembre
 5 décembre
 29 janvier
 13 juillet
 3 mai
 3 octobre
+2 juillet
 7 avril
 10 octobre
 25 avril
@@ -218,6 +227,7 @@ a
 
 Entrée en vigueur
 
+2004
 2003
 2004
 2003
@@ -229,14 +239,18 @@ Entrée en vigueur
 2004
 2003
 2004
+2004
 2003
+2005
 2003
 2002
+2004
 2002
 2004
 2004
 2002
 2003
+2004
 2003
 2003
 2003
@@ -246,6 +260,7 @@ Entrée en vigueur
 2002
 2003
 
+1er février
 1er juillet
 1er mai
 1er octobre
@@ -257,14 +272,18 @@ Entrée en vigueur
 1er mai
 1er novembre
 1er juin
+1er mars
 1er septembre
+1er juin
 1er novembre
 1er juillet
+1er mars
 1er juillet
 1er mai
 1er novembre
 1er juillet
 1er février
+1er novembre
 1er août
 1er février
 1er août
@@ -274,6 +293,7 @@ Entrée en vigueur
 1er juillet
 1er juillet
 
+2005
 2003
 2004
 2003
@@ -285,13 +305,17 @@ Entrée en vigueur
 2004
 2003
 2004
+2005
+2003
+2005
 2003
 2003
-2003
+2005
 2003
 2004
 2004
 2003
+2004
 2004
 2003
 2004
@@ -302,8 +326,9 @@ Entrée en vigueur
 2003
 2003
 
-Réserves et déclarations
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
+en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le Protocole s'applique à la zone métropolitaine de la Grande-Bretagne et d'Irlande
