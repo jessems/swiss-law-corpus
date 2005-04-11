@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe"
 lang: "de"
-version: "2004-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20040326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20040326-de-pdf-a.pdf"
+version: "2005-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20050412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20050412-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wilna am 3. Mai 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 2002
 In Kraft getreten für die Schweiz am 1. Juli 2003
 
-(Stand am 3. August 2004)
+(Stand am 3. Mai 2005)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 in der Überzeugung, dass in einer demokratischen Gesellschaft das Recht jedes
@@ -148,155 +148,171 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Protokolls am 13. Juli 2004
+Geltungsbereich am 12. April 2005
 Vertragsstaaten
 
 Ratifikation
 
-Andorra
-26. März
-Belgien
-23. Juni
-Bosnien und Herzegowina29. Juli
-Bulgarien
-13. Februar
-Dänemark
-28. November
-Färöer
-1. November
-Grönland
-1. Mai
-Estland
-25. Februar
-Georgien*
-22. Mai
-Irland
-3. Mai
-Kroatien
-3. Februar
-Liechtenstein
-5. Dezember
-Litauen
-29. Januar
-Malta
-3. Mai
-Mazedonien
-13. Juli
-Österreich
-12. Januar
-Portugal
-3. Oktober
-Rumänien
-7. April
-San Marino
-25. April
-Schweden
-22. April
-Schweiz
-3. Mai
-Serbien und Montenegro 3. März
-Slowenien
-4. Dezember
-Ukraine
-11. März
-Ungarn
-16. Juli
-Vereinigtes Königreicha 10. Oktober
-Zypern
-12. März
-*
-
 In-Kraft-Treten
 
+Andorra
+Belgien
+Bosnien und Herzegowina
+Bulgarien
+Dänemark
+Färöer
+Grönland
+Deutschland
+Estland
+Finnland
+Georgien*
+Griechenland
+Irland
+Island
+Kroatien
+Liechtenstein
+Litauen
+Malta
+Mazedonien
+Österreich
+Portugal
+Rumänien
+San Marino
+Schweden
+Schweiz
+Serbien und Montenegro
+Slowenien
+Tschechische Republik
+Ukraine
+Ungarn
+Vereinigtes Königreich* a
+Zypern
+
+26. März
 2003
+23. Juni
 2003
+29. Juli
 2003
+13. Februar
 2003
+28. November 2002
+1. November 2003
+1. Mai
+2004
+11. Oktober 2004
+25. Februar
+2004
+29. November 2004
+22. Mai
+2003
+1. Februar
+2005
+3. Mai
 2002
+10. November 2004
+3. Februar
 2003
+5. Dezember 2002
+29. Januar
 2004
-2004
-2003
+3. Mai
 2002
+13. Juli
+2004
+12. Januar
+2004
+3. Oktober
 2003
+7. April
+2003
+25. April
+2003
+22. April
+2003
+3. Mai
 2002
+3. März
 2004
-2002
+4. Dezember 2003
+2. Juli
 2004
-2004
+11. März
 2003
+16. Juli
 2003
+10. Oktober
 2003
-2003
-2002
-2004
-2003
-2003
-2003
-2003
+12. März
 2003
 
 1. Juli
-1. Oktober
-1. November
+2003
+1. Oktober 2003
+1. November 2003
 1. Juli
+2003
 1. Juli
-1. November
+2003
+1. November 2003
 1. Mai
+2004
+1. Februar
+2005
 1. Juni
-1. September
+2004
+1. März
+2005
+1. September 2003
+1. Juni
+2005
 1. Juli
+2003
+1. März
+2005
 1. Juli
+2003
 1. Juli
+2003
 1. Mai
+2004
 1. Juli
-1. November
+2003
+1. November 2004
 1. Mai
+2004
 1. Februar
+2004
 1. August
+2003
 1. August
+2003
 1. August
+2003
 1. Juli
+2003
 1. Juli
+2004
 1. April
+2004
+1. November 2004
 1. Juli
-1. November
+2003
+1. November 2003
 1. Februar
+2004
 1. Juli
-
-2003
-2003
-2003
-2003
-2003
-2003
-2004
-2004
-2003
-2003
-2003
-2003
-2004
-2003
-2004
-2004
-2004
-2003
-2003
-2003
-2003
-2004
-2004
-2003
-2003
-2004
 2003
 
-Vorbehalte und Erklärungen siehe hiernach.
+*
+
+a
+
+4
+
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Das Protokoll gilt für das Kerngebiet des Vereinigten Königreichs und Nordirlands.
-
-4
+Das Protokoll gilt für das Kerngebiet des Vereinigten Königreichs und Nordirlands.
