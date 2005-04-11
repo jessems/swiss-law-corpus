@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza"
 lang: "it"
-version: "2004-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20040326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20040326-it-pdf-a.pdf"
+version: "2005-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20050412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20050412-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Vilnius il 3 maggio 2002
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 3 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2003
 
-(Stato 3 agosto 2004)
+(Stato 3 maggio 2005)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 convinti che il diritto di qualsiasi persona alla vita è un valore fondamentale in una
@@ -152,7 +152,7 @@ certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo d'applicazione del protocollo il 13 luglio 2004
+Campo d’applicazione il 12 aprile 2005
 Stati partecipanti
 
 Ratifica
@@ -168,14 +168,19 @@ Danimarca
 Groenlandia
 Isole Färöer
 Estonia
+Finlandia
 Georgia*
+Germania
+Grecia
 Irlanda
+Islanda
 Liechtenstein
 Lituania
 Macedonia
 Malta
 Portogallo
 Regno Unito* a
+Repubblica Ceca
 Romania
 San Marino
 Serbia e Montenegro
@@ -196,14 +201,19 @@ Ungheria
 1° maggio
 1° novembre
 25 febbraio
+29 novembre
 22 maggio
+11 ottobre
+1° febbraio
 3 maggio
+10 novembre
 5 dicembre
 29 gennaio
 13 luglio
 3 maggio
 3 ottobre
 10 ottobre
+2 luglio
 7 aprile
 25 aprile
 3 marzo
@@ -228,14 +238,19 @@ Entrata in vigore
 2004
 2003
 2004
+2004
 2003
+2004
+2005
 2002
+2004
 2002
 2004
 2004
 2002
 2003
 2003
+2004
 2003
 2003
 2004
@@ -256,14 +271,19 @@ Entrata in vigore
 1° maggio
 1° novembre
 1° giugno
+1° marzo
 1° settembre
+1° febbraio
+1° giugno
 1° luglio
+1° marzo
 1° luglio
 1° maggio
 13 luglio
 1° luglio
 1° febbraio
 1° febbraio
+1° novembre
 1° agosto
 1° agosto
 1° luglio
@@ -284,12 +304,17 @@ Entrata in vigore
 2004
 2003
 2004
+2005
 2003
+2005
+2005
 2003
+2005
 2003
 2004
 2004
 2003
+2004
 2004
 2004
 2003
@@ -301,11 +326,11 @@ Entrata in vigore
 2003
 2003
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e le dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet del Consiglio d'Europa:
+possono consultare sul Sito Internet del Consiglio d’Europa:
 http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere alla Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Il prot. s'applica alla zona metropolitana della Gran Bretagna e del'Irlanda del Nord.
+a Il prot. s’applica alla zona metropolitana della Gran Bretagna e dell’Irlanda del Nord.
 
 4
