@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2004-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20040108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20040108-de-pdf-a.pdf"
+version: "2005-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20050413/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20050413-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 1. Juni 2004)
+(Stand am 3. Mai 2005)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -151,9 +151,8 @@ Straftaten. Die Vertragsstaaten verpflichten sich, diese Straftaten als der Ausl
 2. Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags
 abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit
 dem er keinen Auslieferungsvertrag hat, so kann er dieses Übereinkommen als
-Rechtsgrundlage für die Auslieferung in bezug auf solche Straftaten ansehen. Die
-Auslieferung unterliegt im übrigen den im Recht des ersuchten Staates vorgesehenen
-Bedingungen.
+Rechtsgrundlage für die Auslieferung in Bezug auf solche Straftaten ansehen. Die
+Auslieferung unterliegt im Übrigen den im Recht des ersuchten Staates vorgesehenen Bedingungen.
 3. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
 abhängig machen, erkennen unter sich solche Straftaten als der Auslieferung unterliegende Straftaten vorbehaltlich der im Recht des ersuchten Staates vorgesehenen
 Bedingungen an.
@@ -161,7 +160,7 @@ Bedingungen an.
 haben, sondern auch in den Hoheitsgebieten der Staaten begangen worden, die
 verpflichtet sind, ihre Gerichtsbarkeit nach Artikel 5 Absatz 1 zu begründen.
 Art. 9
-1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Strafverfahren, die in bezug auf eine der in Artikel 4 genannten Straftaten
+1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Strafverfahren, die in Bezug auf eine der in Artikel 4 genannten Straftaten
 eingeleitet werden, einschliesslich der Überlassung aller ihnen zur Verfügung stehenden und für das Verfahren erforderlichen Beweismittel.
 2. Die Vertragsstaaten kommen ihren Verpflichtungen aus Absatz 1 im Einklang
 mit allen möglicherweise zwischen ihnen bestehenden Verträgen über gegenseitige
@@ -346,7 +345,8 @@ a)
 
 Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die Bestimmungen dieses Übereinkommens nicht durchführt, so kann er den anderen Staat durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von
 drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat,
-der die Mitteilung übersandt hat, in bezug auf die Sache eine schriftliche Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es
+der die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche
+Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es
 möglich und angebracht ist, einen Hinweis auf die in der Sache durchgeführten, anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren
 und Rechtsbehelfe enthalten soll;
 
@@ -537,7 +537,7 @@ Art. 31
 1. Ein Vertragsstaat kann dieses Übereinkommen durch eine an den Generalsekretär
 der Vereinten Nationen gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generalsekretär wirksam.
 2. Eine solche Kündigung enthebt den Vertragsstaat nicht der Verpflichtungen, die
-er aufgrund dieses Übereinkommens in bezug auf vor dem Wirksamwerden der
+er aufgrund dieses Übereinkommens in Bezug auf vor dem Wirksamwerden der
 Kündigung begangene Handlungen oder Unterlassungen hat; die Kündigung berührt
 auch nicht die weitere Prüfung einer Sache, mit welcher der Ausschuss bereits vor
 dem Wirksamwerden der Kündigung befasst war.
@@ -581,7 +581,7 @@ Abschriften dieses Übereinkommens.
 
 Folter und andere grausame Behandlung
 
-Geltungsbereich des Übereinkommens am 8. Januar 2004
+Geltungsbereich des Übereinkommens am 13. April 2005
 Vertragsstaaten
 
 Ratifikation
@@ -620,7 +620,7 @@ Hongkonga
 Macaub
 Chile*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland* **
 Dschibuti
@@ -657,7 +657,7 @@ Gabun
 18. Februar
 4. Oktober
 6. Juni
-19. Oktober
+13. Dezember
 30. September
 11. November
 18. Dezember
@@ -842,14 +842,14 @@ Kuwait*
 Lesotho
 Lettland
 Libanon
+Liberia
 Libyen
 Liechtenstein
 Litauen
 Luxemburg* **
 Malawi
+Malediven
 Mali
-Malta*
-Marokko*
 
 26. Oktober
 7. September
@@ -885,14 +885,14 @@ Marokko*
 12. November
 14. April
 5. Oktober
+22. September
 16. Mai
 2. November
 1. Februar
 29. September
 11. Juni
+20. April
 26. Februar
-13. September
-21. Juni
 
 16
 
@@ -932,100 +932,87 @@ In-Kraft-Treten
 2001 U
 1992 B
 2000
+2004 B
 1989 B
 1990
 1996 B
 1987
 1996 B
+2004 B
 1999 B
-1990 B
-1993
 
-25. November
+25. November 1994
 7. Oktober
-5. November
+2000
+5. November 1988
 4. Februar
-9. November
+1990
+9. November 1989
 18. Juni
+1988
 26. Juli
+2002
 4. Januar
-27. November
+1997
+27. November 1998
 11. Mai
-22. November
-2. November
+2002
+22. November 1996
+2. November 1991
 11. Februar
+1989
 29. Juli
-5. Dezember
-13. Dezember
-14. November
+1999
+5. Dezember 1991
+13. Dezember 1991
+14. November 1992
 26. Juni
+1987
 24. Juli
+1987
 4. Juli
+1992
 25. Oktober
+1998
 10. Februar
+2000
 23. März
+1997
 5. Oktober
+1997
 7. Januar
+1988
 29. August
-17. April
-8. Februar
-8. Oktober
-16. Juni
-7. April
-12. Dezember
-14. Mai
-4. November
-15. Juni
-2. Dezember
-2. März
-29. Oktober
-11. Juli
-28. März
-13. Oktober
-21. Juli
-
-1994
-2000
-1988
-1990
-1989
-1988
-2002
-1997
-1998
-2002
-1996
-1991
-1989
-1999
-1991
-1991
-1992
-1987
-1987
-1992
-1998
-2000
-1997
-1997
-1988
 2003
+17. April
 1996
+8. Februar
 1995
+8. Oktober
 1991
+16. Juni
 1995
+7. April
 1996
-2001
+12. Dezember 2001
+14. Mai
 1992
-2000
+4. November 2000
+22. Oktober
+2004
+15. Juni
 1989
-1990
+2. Dezember 1990
+2. März
 1996
+29. Oktober
 1987
+11. Juli
 1996
+20. Mai
+2004
+28. März
 1999
-1990
-1993
 
 0.105
 
@@ -1042,6 +1029,9 @@ Ratifikationsvorbehalt
 
 In-Kraft-Treten
 
+Malta*
+Marokko*
+Mauretanien*
 Mauritius
 Mazedonien
 Mexiko
@@ -1081,10 +1071,10 @@ Sierra Leone
 Slowakei
 Slowenien
 Somalia
-Spanien**
-Sri Lanka
-Südafrika*
 
+13. September
+21. Juni
+17. November
 9. Dezember
 12. Dezember
 23. Januar
@@ -1113,6 +1103,9 @@ Südafrika*
 3. März
 7. Oktober
 
+1990 B
+1993
+2004 B
 1992 B
 1994 N
 1986
@@ -1141,61 +1134,59 @@ Südafrika*
 1987
 1998 B
 
-8. Januar
-17. September
-26. Juni
-28. Dezember
-5. Januar
-23. Februar
-14. Oktober
-28. Dezember
-11. Dezember
-13. Juni
-9. Januar
-20. Januar
-20. Januar
-20. Januar
-4. November
-28. Juli
-26. Juni
-28. August
-23. September
-11. April
-6. August
-26. Juni
-25. August
-11. März
-17. Januar
-26. Juni
-6. November
-
+13. Oktober
+1990
+21. Juli
 1993
-1991
+17. Dezember
+2004
+8. Januar
+1993
+17. September 1991
+26. Juni
 1987
-1995
+28. Dezember 1995
+5. Januar
 1992
+23. Februar
 2002
+14. Oktober
 1999
-1994
-2001
+28. Dezember 1994
+11. Dezember 2001
+13. Juni
 1991
+9. Januar
 1990
+20. Januar
 1989
+20. Januar
 1989
+20. Januar
 1989
-1998
+4. November 1998
+28. Juli
 2001
+26. Juni
 1987
+28. August
 1987
-1987
+23. September 1987
+11. April
 1990
+6. August
 1988
+26. Juni
 1987
+25. August
 1989
+11. März
 1989
+17. Januar
 1991
+26. Juni
 1987
-1998
+6. November 1998
 
 1. August
 23. September
@@ -1208,9 +1199,6 @@ Südafrika*
 28. Mai
 16. Juli
 24. Januar
-21. Oktober
-3. Januar
-10. Dezember
 
 2001 B
 1997 B
@@ -1223,9 +1211,6 @@ Südafrika*
 1993 N
 1993 B
 1990 B
-1987
-1994 B
-1998
 
 31. August
 23. Oktober
@@ -1238,9 +1223,6 @@ Südafrika*
 1. Januar
 15. August
 23. Februar
-20. November
-2. Februar
-9. Januar
 
 2001
 1997
@@ -1253,9 +1235,6 @@ Südafrika*
 1993
 1993
 1990
-1987
-1994
-1999
 17
 
 0.105
@@ -1271,6 +1250,11 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Spanien**
+Sri Lanka
+Südafrika*
+Swasiland
+Syrien*
 Tadschikistan
 Timor-Leste
 Togo
@@ -1303,8 +1287,12 @@ Pitcairn)*
 St. Helena und Nebengebiete (Ascension und
 Tristan da Cunha)*
 Turks- und Caicosinseln*
-Zypern
 
+21. Oktober
+3. Januar
+10. Dezember
+26. März
+19. August
 11. Januar
 16. April
 18. November
@@ -1332,6 +1320,11 @@ Zypern
 8. Dezember
 8. Dezember
 
+1987
+1994 B
+1998
+2004 B
+2004 B
 1995 B
 2003 B
 1987
@@ -1359,60 +1352,6 @@ Zypern
 1988
 1988
 
-10. Februar
-16. Mai
-18. Dezember
-9. Juli
-1. Januar
-23. Oktober
-1. September
-25. Juli
-26. Juni
-26. Juni
-26. Juni
-26. Juni
-28. Oktober
-28. August
-20. November
-7. Januar
-7. Januar
-8. Dezember
-7. Januar
-7. Januar
-7. Januar
-8. Dezember
-8. Dezember
-8. Dezember
-7. Januar
-7. Januar
-
-1995
-2003
-1987
-1995
-1993
-1988
-1988
-1999
-1987
-1987
-1987
-1987
-1995
-1991
-1994
-1989
-1989
-1992
-1989
-1989
-1989
-1992
-1988
-1992
-1989
-1989
-
 8. Dezember
 
 1988
@@ -1423,50 +1362,126 @@ Zypern
 
 8. Dezember
 8. Dezember
-18. Juli
 
 1988
 1988
-1991
 
 7. Januar
 7. Januar
-17. August
 
 1989
 1989
-1991
-
-*
-**
 
 18
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-
 In-Kraft-Treten
+
+20. November 1987
+2. Februar
+1994
+9. Januar
+1999
+25. April
+2004
+18. September 2004
+10. Februar
+1995
+16. Mai
+2003
+18. Dezember 1987
+9. Juli
+1995
+1. Januar
+1993
+23. Oktober
+1988
+1. September 1988
+25. Juli
+1999
+26. Juni
+1987
+26. Juni
+1987
+26. Juni
+1987
+26. Juni
+1987
+28. Oktober
+1995
+28. August
+1991
+20. November 1994
+7. Januar
+1989
+7. Januar
+1989
+8. Dezember 1992
+7. Januar
+1989
+7. Januar
+1989
+7. Januar
+1989
+8. Dezember 1992
+8. Dezember 1988
+8. Dezember 1992
+7. Januar
+1989
+7. Januar
+1989
 
 0.105
 
 Folter und andere grausame Behandlung
 
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Zypern
+
+18. Juli
+
+*
+**
+
 a
 
 b
 
+In-Kraft-Treten
+
+1991
+
+17. August
+
+1991
+
+Vorbehalte und Erklärungen.
+Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung ist das Übereinkommen seit dem 20. Dez. 1999 auch in der
-SAR Macau anwendbar.
+Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen
+seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+
+19
+
+0.105
+
+Menschenrechte und Grundfreiheiten
 
 Staaten, die nach Artikel 21 und 22 des Übereinkommens erklärt
 haben, die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
@@ -1478,6 +1493,7 @@ Belgien
 Bosnien und Herzegowina
 Bulgarien
 Burundi
+Chile
 Costa Rica
 Dänemark
 Deutschland
@@ -1497,9 +1513,15 @@ Kanada
 Kroatien
 Liechtenstein
 Luxemburg
+Malta
+Mexiko
+
 4
 
-Neuseland
+20
+
+Monaco
+Neuseeland
 Niederlande
 Norwegen
 Österreich
@@ -1526,19 +1548,7 @@ Ukraine
 Ungarn
 Uruguay
 Venezuela
-
-Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
-
-19
-
-0.105
-Malta
-Mexiko
-Monaco
-
-20
-
-Menschenrechte und Grundfreiheiten
-
 Vereinigte Staaten
 Zypern
+
+Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
