@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Europäisches Übereinkommen vom 5. März 1996 über Personen, welche an Verfahren vor dem europäischen Gerichtshof für Menschenrechte teilnehmen"
 lang: "de"
-version: "2002-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20020722/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20020722-de-pdf-a.pdf"
+version: "2005-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20050413/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20050413-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,15 @@ Abgeschlossen in Strassburg am 5. März 1996
 Von der Schweiz unterzeichnet am 27. August 19982
 In Kraft getreten für die Schweiz am 1. Januar 1999
 
-(Stand am 29. Juli 2003)
+(Stand am 3. Mai 2005)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Übereinkommen unterzeichnen,
 im Hinblick auf die am 4. November 1950 in Rom unterzeichnete Konvention zum
 Schutze der Menschenrechte und Grundfreiheiten3 (im Folgenden als «Konvention»
 bezeichnet);
-im Hinblick auf das am 6. Mai 1969 in London unterzeichnete Europäische Übereinkommen über die an Verfahren vor der Europäischen Kommission und dem Europäischen Gerichtshof für Menschenrechte teilnehmenden Personen4;
+im Hinblick auf das am 6. Mai 1969 in London unterzeichnete Europäische Übereinkommen über die an Verfahren vor der Europäischen Kommission und dem
+Europäischen Gerichtshof für Menschenrechte teilnehmenden Personen4;
 im Hinblick auf das am 11. Mai 1994 in Strassburg unterzeichnete Protokoll Nr. 11
 zur Konvention über die Umgestaltung des durch die Konvention eingeführten
 Kontrollmechanismus5 (im Folgenden als «Protokoll Nr. 11 zur Konvention» bezeichnet), mit dem ein ständiger Europäischer Gerichtshof für Menschenrechte (im
@@ -44,9 +45,10 @@ Art. 1
 einem Verfahren vor dem Gerichtshof teilnehmen;
 AS 2000 1664
 1
-Der französischen Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
-Ohne Ratifikationsvorbehalt.
+Ohne Ratifikationsvorbehalt
 3
 SR 0.101
 4
@@ -69,8 +71,9 @@ gegen einen Vertragsstaat der Konvention.
 auf, vor dem Ministerkomitee zu erscheinen oder ihm schriftliche Äusserungen zu
 übermitteln, so findet dieses Übereinkommen auf diese Person Anwendung.
 Art. 2
-(1) Die in Artikel 1 Absatz 1 genannten Personen geniessen Immunität von der Gerichtsbarkeit in Bezug auf ihre mündlichen oder schriftlichen Äusserungen gegenüber dem Gerichtshof sowie in Bezug auf Urkunden oder andere Beweismittel, die
-sie dem Gerichtshof vorlegen.
+(1) Die in Artikel 1 Absatz 1 genannten Personen geniessen Immunität von der
+Gerichtsbarkeit in Bezug auf ihre mündlichen oder schriftlichen Äusserungen gegenüber dem Gerichtshof sowie in Bezug auf Urkunden oder andere Beweismittel,
+die sie dem Gerichtshof vorlegen.
 (2) Diese Immunität besteht nicht, wenn sie von Äusserungen gegenüber dem Gerichtshof oder von Urkunden oder Beweismitteln, die ihm vorgelegt worden sind,
 ausserhalb des Gerichtshofs Kenntnis geben.
 Art. 3
@@ -114,8 +117,7 @@ danach wieder zurückzukehren.
 b)
 
 Die Ausübung dieser Bewegungs- und Reisefreiheit darf keinen anderen Beschränkungen unterworfen werden als denen, die gesetzlich vorgesehen und
-in einer demokratischen Gesellschaft im Interesse der nationalen oder der
-öffentlichen Sicherheit, zur Aufrechterhaltung der öffentlichen Ordnung, zur
+in einer demokratischen Gesellschaft im Interesse der nationalen oder der öffentlichen Sicherheit, zur Aufrechterhaltung der öffentlichen Ordnung, zur
 Verhütung von Straftaten, zum Schutz der Gesundheit oder der Sittlichkeit
 oder zum Schutz der Rechte der Freiheiten anderer notwendig sind.
 
@@ -201,7 +203,8 @@ mehrere in der Erklärung bezeichnete Hoheitsgebiete erstrecken, für deren inte
 kann.
 (2) Für das oder die in einer Erklärung nach Absatz 1 bezeichneten Hoheitsgebiete
 tritt dieses Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
-(3) Jede nach Absatz 1 abgegebene Erklärung kann in Bezug auf jedes darin genannte Hoheitsgebiet nach Massgabe des in Artikel 10 für die Kündigung vorgesehenen Verfahrens zurückgenommen werden.
+(3) Jede nach Absatz 1 abgegebene Erklärung kann in Bezug auf jedes darin genannte Hoheitsgebiet nach Massgabe des in Artikel 10 für die Kündigung vorgesehenen
+Verfahrens zurückgenommen werden.
 Art. 10
 (1) Dieses Übereinkommen bleibt auf unbegrenzte Zeit in Kraft.
 (2) Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generalsekretär des Europarats gerichtete Notifikation für sich kündigen.
@@ -235,8 +238,8 @@ Menschenrechte und Grundfreiheiten
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Strassburg am 5. März 1996 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt
-allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
+Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 6
@@ -246,7 +249,7 @@ allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
 Personen, welche an Verfahren vor dem europäischen Gerichtshof
 für Menschenrechte teilnehmen - Europäisches Übereinkommen
 
-Geltungsbereich des Übereinkommens am 17. Juli 2003
+Geltungsbereich am 13. April 2005
 Vertragsstaaten
 
 Ratifikation
@@ -264,6 +267,7 @@ Deutschland
 Finnland
 Frankreich*
 Georgien*
+Griechenland*
 Irland
 Island
 Italien*
@@ -284,9 +288,9 @@ Slowakei*
 Slowenien
 Spanien*
 Tschechische Republik*
+Türkei*
+Ukraine
 Ungarn*
-Vereinigtes Königreich
-Zypern
 
 26. Februar
 2003
@@ -302,6 +306,8 @@ Zypern
 17. November 1998
 10. Mai
 2001 U
+7. Februar
+2005
 7. Mai
 1999
 4. November 1998
@@ -336,81 +342,76 @@ Zypern
 2001
 24. Juni
 1998
+6. Oktober
+2004
+4. November 2004
 1. April
 1998
-9. November 2001
-9. Februar
-2000
 
 1. April
+2003
 1. Januar
+1999
 1. August
+2000
 1. Juli
+2001
 1. Januar
-1. November
+1999
+1. November 2001
 1. Februar
+1999
 1. Januar
+1999
 1. Juli
-1. Juli
-1. Januar
-1. Januar
-1. Februar
-1. März
+2001
 1. April
+2005
+1. Juli
+1999
+1. Januar
+1999
+1. Januar
+1999
+1. Februar
+2000
+1. März
+1999
+1. April
+2003
 1. Mai
+1999
 1. Januar
+2002
 1. Januar
+1999
 1. Januar
+1999
 1. Januar
+1999
 1. Februar
+2002
 1. März
+2001
 1. Juni
+1999
 1. Januar
+1999
 1. Januar
+1999
 1. Juli
+2003
 1. Januar
+2002
 1. März
+2001
 1. Januar
+1999
+1. Dezember 2004
 1. Januar
+2005
 1. Januar
-1. April
-
-*
-
-2003
 1999
-2000
-2001
-1999
-2001
-1999
-1999
-2001
-1999
-1999
-1999
-2000
-1999
-2003
-1999
-2002
-1999
-1999
-1999
-2002
-2001
-1999
-1999
-1999
-2003
-2002
-2001
-1999
-1999
-2002
-2000
-
-Vorbehalte und Erklärungen
 
 7
 
@@ -418,81 +419,46 @@ Vorbehalte und Erklärungen
 
 Menschenrechte und Grundfreiheiten
 
+Vertragsstaaten
+
+Ratifikation
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
+
+Vereinigtes Königreich
+Insel Man
+Zypern
+
+9. November 2001
+2. Oktober
+2003
+9. Februar
+2000
+
+1. Januar
+2002
+1. November 2003
+1. April
+2000
+
+*
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
 Vorbehalte und Erklärungen
-Bulgarien
-Die Republik Bulgarien erklärt, dass die Bestimmungen von Artikel 4 Absatz 2
-Buchstabe a des Übereinkommens auf ihre eigenen Staatsangehörigen nicht anwendbar sind.
-Frankreich
-Anlässlich der Ratifizierung des Übereinkommens erklärt die Republik Frankreich,
-dass Artikel 4 Absatz 1 Buchstabe a auf inhaftierte Personen nicht anwendbar ist.
-Für die Anwendung von Artikel 4 Absatz 1 müssen die ausländischen Staatsangehörigen, auf die sich Artikel 1 Absatz 1 des Übereinkommens bezieht, mit den für die
-Einreise nach Frankreich erforderlichen Reisepapieren ausgestattet sein und über die
-allenfalls nötigen Visa verfügen. Ausländer, die von französischem Territorium
-verwiesen wurden, müssen zusätzlich über ein sogenanntes Spezialvisum verfügen.
-Diese Visa werden innert kürzester Frist unter Vorbehalt der Bestimmungen von
-Artikel 4 Absatz 1 Buchstabe b des Übereinkommens von den zuständigen französischen Konsularvertretern ausgestellt.
-Die Republik Frankreich erklärt, dass sie unter Berücksichtigung der Begriffe von
-Artikel 4 Absatz 4 Absatz 2 Buchstabe a dieses Artikels dahingehend interpretiert,
-dass dieser auf französischem Territorium auf Personen, die ihren gewöhnlichen
-Wohnsitz in Frankreich haben, nicht anwendbar ist.
-Georgien
-Gemäss Artikel 4 Absatz 2 Buchstabe b des Europäischen Übereinkommens erklärt
-die Regierung von Georgien, dass die Bestimmungen von Artikel 4 Absatz 2 Buchstabe a auf georgische Staatsbürger nicht anwendbar sind.
-Italien
-Im Sinne von Artikel 4 Absatz 2 Buchstabe b des Übereinkommens erklärt Italien,
-dass die Bestimmungen von Absatz 2 auf seine eigenen Staatsangehörigen nicht
-anwendbar sind.
-Kroatien
-Gemäss Artikel 4 Absatz 4 Buchstabe b des Übereinkommens, erklärt die Republik
-Kroatien, dass die Bestimmungen von Artikel 4 Absatz 2 Buchstabe a auf kroatische
-Staatsangehörige nicht anwendbar sind.
-Liechtenstein
-Das Fürstentum Liechtenstein erklärt, dass die Bestimmungen von Artikel 4
-Absatz 2 Buchstabe a auf liechtensteinische Staatsangehörige nicht anwendbar sind.
-
-8
-
-Personen, welche an Verfahren vor dem europäischen Gerichtshof
-für Menschenrechte teilnehmen - Europäisches Übereinkommen
-
-0.101.3
-
-Moldau
-Auf der Grundlage von Artikel 4 Absatz 2 Buchstabe b erklärt die Republik Moldau,
-dass die Bestimmungen von Artikel 4 Absatz 2 Buchstabe a auf ihre Staatsangehörigen nicht anwendbar sind.
-Die Republik Moldau erklärt, dass das Übereinkommen keine Anwendung findet für
-das Gebiet, das gegenwärtig von den Behörden der selbsternannten Republik Transnistrien kontrolliert wird, bis der Konflikt in dieser Region definitiv geregelt ist.
-Die Republik Moldau behält sich das Recht vor, die Bestimmungen von Artikel 4
-Absatz 1 Buchstabe a auf inhaftierte Personen nicht anzuwenden.
-Niederlande
-Das Niederländische Königreich anerkennt das genannte Übereinkommen für das
-Königreich in Europa, die Niederländischen Antillen und Aruba.
 Schweiz
 Aufgrund eines Übermittlungsfehlers konnte die Unterzeichnung des genannten
 Übereinkommens nicht mit der folgenden Erklärung des Schweizerischen Bundesrates versehen werden, die im Unterzeichnungsprotokoll gebührend berücksichtigt
 sein müsste.
 «Die Bestimmungen von Artikel 4 Absatz 2 Buchstabe a des Übereinkommens
 finden keine Anwendung auf Schweizer Staatsangehörige, die in der Schweiz wegen
-eines schweren Verbrechens gegen den Staat, die Landesverteidigung oder die Verteidigungskraft des Landes verfolgt werden oder verurteilt wurden».
-Slowakei
-Die Slowakische Republik erklärt, dass die Bestimmungen von Artikel 4 Absatz 2
-Buchstabe a hinsichtlich der Staatsbürger der Slowakischen Republik nicht
-anwendbar sind.
-Spanien
-Gemäss Artikel 4 Absatz 2 Buchstabe b des Übereinkommens erklärt das Königreich
-Spanien, dass die Bestimmungen von Artikel 4 Absatz 2 Buchstabe a des Übereinkommens auf seine eigenen Staatsangehörigen nicht anwendbar sind.
-Tschechische Republik
-Die Regierung der Tschechischen Republik erklärt, dass die Bestimmungen von
-Artikel 4 Absatz 2 Buchstabe a des Übereinkommens hinsichtlich der Staatsbürger
-der Tschechischen Republik nicht anwendbar sind.
-Ungarn
-Die Republik Ungarn erklärt hiermit gemäss Artikel 4 Absatz 2 Buchstabe a des
-Übereinkommens, dass sie sich das Recht vorbehält, die Bestimmungen von Absatz 2 Buchstabe a dieses Artikels auf ihre eigenen Staatsangehörigen nicht anzuwenden.
+eines schweren Verbrechens gegen den Staat, die Landesverteidigung oder die
+Verteidigungskraft des Landes verfolgt werden oder verurteilt wurden».
 
-9
-
-0.101.3
-
-10
-
-Menschenrechte und Grundfreiheiten
+8
