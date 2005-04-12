@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2004-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20040108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20040108-it-pdf-a.pdf"
+version: "2005-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20050413/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20050413-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 1° giugno 2004)
+(Stato 3 maggio 2005)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -42,11 +42,6 @@ animati dal desiderio di aumentare l’efficacia della lotta contro la tortura e
 pene o trattamenti crudeli, inumani o degradanti nel mondo intero,
 hanno convenuto quanto segue:
 
-Parte prima
-Art. 1
-1. Ai fini della presente Convenzione, il termine «tortura» designa qualsiasi atto con
-il quale sono inflitti ad una persona dolore o sofferenze acute, fisiche o psichiche,
-segnatamente al fine di ottenere da questa o da una terza persona informazioni o
 RU 1987 1307; FF 1985 III 263
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -62,6 +57,11 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
+Parte prima
+Art. 1
+1. Ai fini della presente Convenzione, il termine «tortura» designa qualsiasi atto con
+il quale sono inflitti ad una persona dolore o sofferenze acute, fisiche o psichiche,
+segnatamente al fine di ottenere da questa o da una terza persona informazioni o
 confessioni, di punirla per un atto che ella o una terza persona ha commesso o è
 sospettata di aver commesso, di intimidirla od esercitare pressioni su di lei o di
 intimidire od esercitare pressioni su una terza persona, o per qualunque altro motivo
@@ -92,19 +92,19 @@ tenore del suo diritto penale. Lo stesso vale per il tentativo di praticare la t
 per qualunque complicità o partecipazione all’atto di tortura.
 2. In ogni Stato Parte tali reati vanno resi passibili di pene adeguate che ne prendano
 in considerazione la gravità.
+2
+
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+
+0.105
+
 Art. 5
 1. Ogni Stato Parte prende i provvedimenti necessari al fine di stabilire la propria
 competenza per conoscere di tutti i reati di cui all’articolo 4, nei seguenti casi:
 a)
 
-2
-
 qualora il reato sia stato commesso in un territorio sotto la sua giurisdizione
 o a bordo di aeromobili o navi immatricolati in tale Stato;
-
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
-
-0.105
 
 b)
 
@@ -143,17 +143,18 @@ Art. 7
 1. Lo Stato Parte sul cui territorio il presunto autore di un reato di cui all’articolo 4 è
 scoperto, qualora non lo estradi, sottopone la causa, nei casi di cui all’articolo 5, alle
 proprie autorità competenti per l’esercizio dell’azione penale.
-2. Tali autorità decidono come se si trattasse di un reato di diritto comune di carattere grave, in virtù del diritto nazionale. Nei casi di cui al paragrafo 2 dell’articolo 5,
-le norme in materia di prove applicabili all’azione e alla condanna non sono in alcun
-modo meno rigorose di quelle applicabili nei casi di cui al paragrafo 1 dell’articolo 5.
-3. Qualsiasi persona perseguita per uno qualunque dei reati di cui all’articolo 4
-fruisce della garanzia di un trattamento equo in ogni stadio del procedimento.
+
 3
 
 0.105
 
 Diritti dell’uomo e libertà fondamentali
 
+2. Tali autorità decidono come se si trattasse di un reato di diritto comune di carattere grave, in virtù del diritto nazionale. Nei casi di cui al paragrafo 2 dell’articolo 5,
+le norme in materia di prove applicabili all’azione e alla condanna non sono in alcun
+modo meno rigorose di quelle applicabili nei casi di cui al paragrafo 1 dell’articolo 5.
+3. Qualsiasi persona perseguita per uno qualunque dei reati di cui all’articolo 4
+fruisce della garanzia di un trattamento equo in ogni stadio del procedimento.
 Art. 8
 1. I reati di cui all’articolo 4 sono inclusi di pieno diritto in ogni trattato di estradizione concluso tra gli Stati Parte. Questi si impegnano ad includere i suddetti reati in
 qualsiasi trattato d’estradizione che concluderanno tra di loro.
@@ -180,10 +181,6 @@ nel trattamento di qualsiasi persona arrestata, detenuta o imprigionata in qualu
 maniera.
 2. Ogni Stato Parte include tale divieto nelle norme o direttive emanate riguardo
 agli obblighi ed ai compiti di tali persone.
-Art. 11
-Ogni Stato Parte esercita una sorveglianza sistematica sulle norme, direttive, metodi
-e pratiche d’interrogatorio e sulle disposizioni concernenti la custodia e il trattamento delle persone arrestate, detenute o imprigionate in qualunque maniera in qualsiasi
-territorio sotto la sua giurisdizione, al fine di evitare qualsiasi caso di tortura.
 
 4
 
@@ -191,6 +188,10 @@ Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
 0.105
 
+Art. 11
+Ogni Stato Parte esercita una sorveglianza sistematica sulle norme, direttive, metodi
+e pratiche d’interrogatorio e sulle disposizioni concernenti la custodia e il trattamento delle persone arrestate, detenute o imprigionate in qualunque maniera in qualsiasi
+territorio sotto la sua giurisdizione, al fine di evitare qualsiasi caso di tortura.
 Art. 12
 Ogni Stato Parte provvede affinché le autorità competenti procedano immediatamente ad un’inchiesta imparziale ogniqualvolta vi siano ragionevoli motivi di credere
 che un atto di tortura sia stato commesso in un territorio sotto la sua giurisdizione.
@@ -219,14 +220,15 @@ atti di tortura quale definita all’articolo 1, qualora siano compiuti da un fu
 pubblico o da qualsiasi altra persona che agisce a titolo ufficiale, o sotto sua istigazione, oppure con il suo consenso espresso a tacito. Gli obblighi enunciati agli
 articoli 10, 11, 12 e 13, in particolare, sono applicabili sostituendo la menzione di
 tortura con quella di altre forme di pene o trattamenti crudeli, inumani o degradanti.
-2. Le disposizioni della presente Convenzione lasciano impregiudicate le disposizioni di qualsiasi altro strumento internazionale o della legge nazionale che proibiscono le pene o i trattamenti crudeli, inumani o degradanti o che concernono
-l’estradizione o l’espulsione.
 
 5
 
 0.105
 
 Diritti dell’uomo e libertà fondamentali
+
+2. Le disposizioni della presente Convenzione lasciano impregiudicate le disposizioni di qualsiasi altro strumento internazionale o della legge nazionale che proibiscono le pene o i trattamenti crudeli, inumani o degradanti o che concernono
+l’estradizione o l’espulsione.
 
 Parte seconda
 Art. 17
@@ -252,8 +254,7 @@ Parte per invitarli a presentare le candidature entro un termine di tre mesi e c
 una lista in ordine alfabetico di tutti i candidati così designati, indicando gli Stati
 Parte che li hanno presentati, e ne dà comunicazione agli Stati Parte.
 5. I membri del Comitato sono eletti per quattro anni e sono rieleggibili se nuovamente designati. Tuttavia, il mandato di cinque membri tra quelli eletti alla prima
-elezione, termina dopo due anni; immediatamente dopo la prima elezione, il
-presidente della riunione menzionata al paragrafo 3 del presente articolo procede
+elezione, termina dopo due anni; immediatamente dopo la prima elezione, il presidente della riunione menzionata al paragrafo 3 del presente articolo procede
 all’estrazione a sorte del nome di questi cinque membri.
 6. Lo Stato Parte che ha designato un membro del Comitato, qualora questi muoia,
 si dimetta o non sia più in grado, per una ragione o per l’altra, di svolgere i suoi
@@ -261,10 +262,6 @@ compiti, nomina tra i suoi cittadini un altro esperto che partecipa al Comitato 
 rimanente durata del mandato, fatta salva l’approvazione della maggioranza degli
 Stati Parte. Tale approvazione si considera acquisita a meno che la metà o più degli
 Stati Parte non pronunci un’opinione sfavorevole entro un termine di sei settimane
-dal momento in cui il Segretario generale dell’Organizzazione delle Nazioni Unite li
-ha informati della nomina proposta.
-7. Gli Stati Parte sostengono le spese dei membri del Comitato per il periodo in cui
-questi adempiono le loro funzioni al Comitato.
 
 6
 
@@ -272,6 +269,10 @@ Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
 0.105
 
+dal momento in cui il Segretario generale dell’Organizzazione delle Nazioni Unite li
+ha informati della nomina proposta.
+7. Gli Stati Parte sostengono le spese dei membri del Comitato per il periodo in cui
+questi adempiono le loro funzioni al Comitato.
 Art. 18
 l. Il Comitato elegge il proprio Ufficio per un periodo di due anni. 1 membri di tale
 Ufficio sono rieleggibili.
@@ -303,6 +304,13 @@ qualsiasi nuovo provvedimento preso e qualunque altro rapporto richiesto dal Com
 3. Ogni rapporto è esaminato dal Comitato che può fare i commenti di carattere
 generale che ritiene opportuni e che trasmette allo Stato Parte interessato.
 Quest’ultimo può comunicare, in risposta al Comitato, qualsiasi osservazione giudicata utile.
+
+7
+
+0.105
+
+Diritti dell’uomo e libertà fondamentali
+
 4. Il Comitato può, a sua discrezione, decidere di riprodurre nel rapporto annuale
 redatto conformemente all’articolo 24 qualsiasi commento formulato in virtù del
 paragrafo 3 del presente articolo, unito alle osservazioni ricevute in proposito dallo
@@ -312,12 +320,6 @@ presente articolo.
 Art. 20
 1. Il Comitato, qualora riceva informazioni credibili che gli sembrano contenere
 indicazioni fondate concernenti la pratica sistematica della tortura sul territorio di
-7
-
-0.105
-
-Diritti dell’uomo e libertà fondamentali
-
 uno Stato Parte, invita tale Stato a collaborare all’esame delle informazioni e, a tal
 fine, a comunicargli le sue osservazioni in proposito.
 2. Il Comitato, tenuto conto di tutte le eventuali osservazioni presentate dallo Stato
@@ -350,6 +352,10 @@ virtù del presente articolo:
 
 8
 
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+
+0.105
+
 a)
 
 uno Stato Parte della presente Convenzione, qualora ritenga che un altro
@@ -368,10 +374,6 @@ comunicazione originale da parte dello Stato destinatario, la questione non
 sia stata composta a soddisfazione di entrambi, uno o l’altro degli Stati Parte
 interessati ha il diritto di sottoporla al Comitato indirizzando una notifica al
 Comitato ed una all’altro Stato interessato;
-
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
-
-0.105
 
 c)
 
@@ -418,6 +420,11 @@ alle disposizioni del capoverso e), si limita, nella redazione del rapporto, ad 
 ed i processi verbali delle osservazioni orali degli Stati Parte interessati
 sono uniti al rapporto.
 Per ogni controversia, il rapporto è comunicato agli Stati Parte interessati.
+9
+
+0.105
+
+Diritti dell’uomo e libertà fondamentali
 
 2. Le disposizioni del presente articolo entreranno in vigore quando cinque Stati
 Parte della presente Convenzione avranno fatto la dichiarazione prevista al paragrafo
@@ -428,13 +435,6 @@ una notifica indirizzata al Segretario generale. Tale ritiro non pregiudica l’
 qualsiasi questione inerente ad una comunicazione già trasmessa in virtù del presente articolo; nessun’altra comunicazione di uno Stato Parte è ricevuta in virtù del
 presente articolo dopo che il Segretario generale avrà ricevuto la notifica del ritiro, a
 meno che lo Stato Parte interessato non abbia fatto una nuova dichiarazione.
-
-9
-
-0.105
-
-Diritti dell’uomo e libertà fondamentali
-
 Art. 22
 1. Ogni Stato Parte della presente Convenzione può, in virtù del presente articolo,
 dichiarare in ogni momento di riconoscere la competenza del Comitato per ricevere
@@ -468,6 +468,13 @@ della presente Convenzione.
 6. Il Comitato, quando esamina le comunicazioni previste nel presente articolo, si
 riunisce a porte chiuse.
 7. Il Comitato comunica le sue constatazioni allo Stato Parte interessato e al privato.
+
+10
+
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+
+0.105
+
 8. Le disposizioni del presente articolo entreranno in vigore quando cinque Stati
 Parte della presente Convenzione avranno fatto la dichiarazione prevista nel paragrafo 1 del presente articolo. Lo Stato Parte deposita la suddetta dichiarazione presso il
 Segretario generale dell’Organizzazione delle Nazioni Unite che ne trasmette copia
@@ -477,13 +484,6 @@ qualsiasi questione inerente ad una comunicazione già trasmessa in virtù del p
 ricevuta in virtù del presente articolo dopo che il Segretario generale abbia ricevuto
 la notifica dei ritiro a meno che lo Stato Parte interessato non abbia fatto una nuova
 dichiarazione.
-
-10
-
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
-
-0.105
-
 Art. 23
 I membri del Comitato e i membri delle commissioni di conciliazione ad hoc, eventualmente nominati conformemente al capoverso a) del paragrafo 1 dell’articolo 21,
 hanno diritto alle facilitazioni, privilegi ed immunità riconosciuti agli esperti in
@@ -505,6 +505,13 @@ strumento d’adesione presso il Segretario generale dell’Organizzazione delle
 Art. 27
 1. La presente Convenzione entrerà in vigore il trentesimo giorno successivo alla
 data del deposito del ventesimo strumento di ratifica o di adesione presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+
+11
+
+0.105
+
+Diritti dell’uomo e libertà fondamentali
+
 2. La Convenzione, per ogni Stato che la ratificherà o vi aderirà dopo il deposito del
 ventesimo strumento di ratifica o di adesione, entrerà in vigore il trentesimo giorno
 successivo alla data di deposito, da parte di questo Stato, dello strumento di ratifica o
@@ -514,13 +521,6 @@ Art. 28
 Comitato ai sensi dell’articolo 20.
 2. Ogni Stato Parte che abbia formulato una riserva conformemente alle disposizioni del paragrafo 1 del presente articolo può, in ogni momento, ritirare tale riserva
 tramite una notifica indirizzata al Segretario generale delle Nazioni Unite.
-
-11
-
-0.105
-
-Diritti dell’uomo e libertà fondamentali
-
 Art. 29
 1. Ogni Stato Parte della presente Convenzione può proporre un emendamento e
 depositare la propria proposta presso il Segretario generale delle Nazioni Unite che
@@ -546,6 +546,13 @@ alla data della richiesta di arbitrato, le parti non siano giunte ad un accordo
 sull’organizzazione dell’arbitrato, ciascuna di esse può sottoporre la controversia
 alla Corte Internazionale di Giustizia tramite deposito di una domanda conforme allo
 Statuto della Corte.
+
+12
+
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
+
+0.105
+
 2. Ogni Stato può, al momento della firma o della ratifica della presente Convenzione, o della sua adesione, dichiarare di non considerarsi vincolato dalle disposizioni
 del paragrafo 1 del presente articolo. Gli altri Stati Parte non sono vincolati da tali
 disposizioni nei confronti di ogni Stato Parte che abbia formulato tale riserva.
@@ -558,13 +565,6 @@ indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite. La
 notifica.
 2. Tale denuncia non svincola lo Stato Parte dagli obblighi che gli incombono in
 virtù della presente Convenzione in ciò che concerne qualsiasi atto o omissione
-
-12
-
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
-
-0.105
-
 compiuto anteriormente alla data in cui la denuncia ha effetto e non pregiudica in
 alcun modo il proseguimento dell’esame di qualsiasi questione di cui il Comitato sia
 già investito alla data in cui la denuncia ha effetto.
@@ -602,19 +602,19 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione della Convenzione l'8 gennaio 2004
+Campo d’applicazione il 13 aprile 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Afghanistan*
 Albania
-Algeria*
+Algeria
 Antigua e Barbuda
 Arabia Saudita*
 Argentina
@@ -637,7 +637,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
+Canada*
 Capo Verde
 Ciad
 Cile*
@@ -646,6 +646,8 @@ Hong Konga
 Macaob
 Cipro
 Colombia
+Congo (Brazzaville)
+Congo (Kinshasa)
 
 1° aprile
 11 maggio
@@ -676,6 +678,17 @@ Colombia
 4 giugno
 9 giugno
 30 settembre
+4 ottobre
+6 giugno
+13 dicembre
+18 luglio
+8 dicembre
+30 luglio
+18 marzo
+
+14
+
+Entrata in vigore
 
 1987
 1994 A
@@ -706,6 +719,13 @@ Colombia
 1992 A
 1995 A
 1988
+1988
+1997
+1999
+1991
+1987
+2003 A
+1996 A
 
 26 giugno
 10 giugno
@@ -736,6 +756,13 @@ Colombia
 4 luglio
 9 luglio
 30 ottobre
+3 novembre
+1° luglio
+20 dicembre
+17 agosto
+7 gennaio
+29 agosto
+17 aprile
 
 1987
 1994
@@ -766,28 +793,13 @@ Colombia
 1992
 1995
 1988
-
-19 ottobre
-18 luglio
-8 dicembre
-
-1999
-1991
-1987
-
-1° luglio
-20 dicembre
-17 agosto
-7 gennaio
-
+1988
 1997
 1999
 1991
 1988
-
-14
-
-Entrata in vigore
+2003
+1996
 
 0.105
 
@@ -799,14 +811,12 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Congo (Brazzaville)
-Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Croazia*
+Croazia
 Cuba*
 Côte d'Ivoire
 Danimarca**
@@ -839,9 +849,10 @@ Italia
 Kazakstan
 Kenya
 Kirghizistan
+Kuwait*
+Lesotho
+Lettonia
 
-30 luglio
-18 marzo
 9 gennaio
 11 novembre
 12 ottobre
@@ -877,11 +888,12 @@ Kirghizistan
 26 agosto
 21 febbraio
 5 settembre
+8 marzo
+12 novembre
+14 aprile
 
 Entrata in vigore
 
-2003 A
-1996 A
 1995 A
 1993
 1992 S
@@ -917,9 +929,10 @@ Entrata in vigore
 1998 A
 1997 A
 1997 A
+1996 A
+2001 F
+1992 A
 
-29 agosto
-17 aprile
 8 febbraio
 11 dicembre
 8 ottobre
@@ -955,9 +968,10 @@ Entrata in vigore
 25 ottobre
 23 marzo
 5 ottobre
+7 aprile
+12 dicembre
+14 maggio
 
-2003
-1996
 1995
 1993
 1991
@@ -993,6 +1007,9 @@ Entrata in vigore
 1998
 1997
 1997
+1996
+2001
+1992
 
 15
 
@@ -1006,22 +1023,22 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Kuwait*
-Lesotho
-Lettonia
 Libano
+Liberia
 Libia
 Liechtenstein
 Lituania
 Lussemburgo* **
 Macedonia
 Malawi
+Maldive
 Mali
 Malta
 Marocco*
+Mauritania*
 Maurizio
 Messico
 Moldova
@@ -1045,22 +1062,22 @@ Polonia
 Portogallo
 Qatar*
 Regno Unito*
-Anguilla*
-Bermuda*
+Anguilla
+Bermuda
 
-8 marzo
-12 novembre
-14 aprile
 5 ottobre
+22 settembre
 16 maggio
 2 novembre
 1° febbraio
 29 settembre
 12 dicembre
 11 giugno
+20 aprile
 26 febbraio
 13 settembre
 21 giugno
+17 novembre
 9 dicembre
 23 gennaio
 28 novembre
@@ -1091,19 +1108,19 @@ Bermuda*
 
 Entrata in vigore
 
-1996 A
-2001 F
-1992 A
 2000
+2004 A
 1989 A
 1990
 1996 A
 1987
 1994 S
 1996 A
+2004 A
 1999 A
 1990 A
 1993
+2004 A
 1992 A
 1986
 1995 A
@@ -1130,19 +1147,19 @@ Entrata in vigore
 1988
 1992
 
-7 aprile
-12 dicembre
-14 maggio
 4 novembre
+22 ottobre
 15 giugno
 2 dicembre
 2 marzo
 29 ottobre
 17 settembre
 11 luglio
+20 maggio
 28 marzo
 13 ottobre
 21 luglio
+17 dicembre
 8 gennaio
 26 giugno
 28 dicembre
@@ -1169,19 +1186,19 @@ Entrata in vigore
 7 gennaio
 8 dicembre
 
-1996
-2001
-1992
 2000
+2004
 1989
 1990
 1996
 1987
 1991
 1996
+2004
 1999
 1990
 1993
+2004
 1993
 1987
 1995
@@ -1218,79 +1235,60 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
-
-Gibilterra*
-8 dicembre
-Guernesey*
-8 dicembre
-8 dicembre
-Isola di Man*
-Isole Caimane*
-8 dicembre
-Isole Falkland*
-8 dicembre
-8 dicembre
-Isole Turche e Caicos*
-Isole Vergini britanniche*
-8 dicembre
-Jersey*
-8 dicembre
-8 dicembre
-Montserrat*
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
-8 dicembre
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn)* 8 dicembre
-Repubblica Ceca
-22 febbraio
-Romania
-18 dicembre
-Russia
-3 marzo
-Saint Vincent e Grenadine
-1° agosto
-Santa Sede*
-26 giugno
-Seicelle
-5 maggio
-Senegal
-21 agosto
-Serbia e Montenegro
-12 marzo
-Sierra Leone
-25 aprile
-Slovacchia
-28 maggio
-Slovenia
-16 luglio
-Somalia
-24 gennaio
-Spagna**
-21 ottobre
-Sri Lanka
-3 gennaio
-Stati Uniti*
-21 ottobre
-Sudafrica*
-10 dicembre
-Svezia**
-8 gennaio
-Svizzera
-2 dicembre
-Tagikistan
-11 gennaio
-Timor-Leste
-16 aprile
-Togo
-18 novembre
-Tunisia
-23 settembre
-Turchia*
-2 agosto
+Firmato senza riserva
+di ratificazione (F)
 
 Entrata in vigore
 
+Gibilterra
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant'Elena e dipendenze
+(Ascension e Tristan
+da Cunha)
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+Repubblica Ceca
+Romania
+Russia
+Saint Vincent e Grenadine
+Santa Sede*
+Seicelle*
+Senegal
+Serbia e Montenegro
+Sierra Leone
+Siria*
+Slovacchia
+Slovenia
+Somalia
+Spagna**
+Sri Lanka
+Stati Uniti*
+Sudafrica*
+Svezia**
+Svizzera
+Swaziland
+Tagikistan
+Timor-Leste
+Togo
+Tunisia
+
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
+
 1988
 1992
 1988
@@ -1321,11 +1319,39 @@ Entrata in vigore
 1992
 1989
 
+8 dicembre
+
 1988
 
 7 gennaio
 
 1989
+
+8 dicembre
+22 febbraio
+18 dicembre
+3 marzo
+1° agosto
+26 giugno
+5 maggio
+21 agosto
+12 marzo
+25 aprile
+19 agosto
+28 maggio
+16 luglio
+24 gennaio
+21 ottobre
+3 gennaio
+21 ottobre
+10 dicembre
+8 gennaio
+2 dicembre
+26 marzo
+11 gennaio
+16 aprile
+18 novembre
+23 settembre
 
 1988
 1993 S
@@ -1337,6 +1363,7 @@ Entrata in vigore
 1986
 2001 S
 2001
+2004 A
 1993 S
 1993 A
 1990 A
@@ -1346,10 +1373,10 @@ Entrata in vigore
 1998
 1986
 1986
+2004 A
 1995 A
 2003 A
 1987
-1988
 1988
 
 7 gennaio
@@ -1362,6 +1389,7 @@ Entrata in vigore
 26 giugno
 27 aprile
 25 maggio
+18 settembre
 1° gennaio
 15 agosto
 23 febbraio
@@ -1371,11 +1399,11 @@ Entrata in vigore
 9 gennaio
 26 giugno
 26 giugno
+25 aprile
 10 febbraio
 16 maggio
 18 dicembre
 23 ottobre
-1° settembre
 
 1989
 1993
@@ -1387,6 +1415,7 @@ Entrata in vigore
 1987
 1992
 2001
+2004
 1993
 1993
 1990
@@ -1396,10 +1425,10 @@ Entrata in vigore
 1999
 1987
 1987
+2004
 1995
 2003
 1987
-1988
 1988
 
 17
@@ -1414,9 +1443,10 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Turchia*
 Turkmenistan
 Ucraina
 Uganda
@@ -1427,6 +1457,7 @@ Venezuela
 Yemen
 Zambia
 
+2 agosto
 25 giugno
 24 febbraio
 3 novembre
@@ -1448,6 +1479,7 @@ b
 
 Entrata in vigore
 
+1988
 1999 A
 1987
 1986 A
@@ -1458,6 +1490,7 @@ Entrata in vigore
 1991 A
 1998 A
 
+1° settembre
 25 luglio
 26 giugno
 26 giugno
@@ -1468,6 +1501,7 @@ Entrata in vigore
 5 dicembre
 6 novembre
 
+1988
 1999
 1987
 1987
@@ -1478,22 +1512,22 @@ Entrata in vigore
 1991
 1998
 
-Riserve e dichiarazioni
-Obiezioni
+Riserve e dichiarazioni.
+Obiezioni.
 Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
 inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
 Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dal 30 ottobre 1995 al 30 giugno 1997, la Convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997,
-Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
-Popolare Cinese. In virtù della dichiarazione cinese del 6 giugno 1997, la Convenzione è
-applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-Dal 28 giugno 1999 al 19 dicembre 1999, la Convenzione era applicabile a Macao in
-base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dicembre 1999,
-Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese, la Convenzione è applicabile anche alla RAS
-Macao dal 20 dicembre 1999.
+Dall'8 ott. 1992 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
+una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
+è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
+Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile
+anche alla RAS Hong Kong dal 1° lug. 1997.
+Dal 28 giu. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese, la Convenzione è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
 
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
@@ -1512,6 +1546,7 @@ Bulgaria
 Burundi
 Camerun
 Canada
+Cile
 Cipro
 Costa Rica
 Croazia
@@ -1530,10 +1565,10 @@ Islanda
 Italia
 Liechtenstein
 Lussemburgo
-Malta
 
 4
 
+Malta
 Messico
 Monaco
 Norvegia
@@ -1564,7 +1599,7 @@ Ungheria
 Uruguay
 Venezuela
 
-Art. 1 cpv. 2 dei DF del 6 ott. 1986 (RU 1987 1306).
+Art. 1 cpv. 2 del DF del 6 ott. 1986 (RU 1987 1306).
 
 19
 

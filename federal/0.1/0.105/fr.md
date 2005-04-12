@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2004-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20040108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20040108-fr-pdf-a.pdf"
+version: "2005-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20050413/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20050413-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 1er juin 2004)
+(Etat le 3 mai 2005)
 
 Les Etats parties à la présente Convention,
 Considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -572,7 +572,7 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application de la convention le 8 janvier 2004
+Champ d’application le 13 avril 2005
 Etats parties
 
 Ratification
@@ -621,7 +621,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 
 1er avril
 10 décembre
@@ -654,6 +654,19 @@ Côte d'Ivoire
 4 juin
 30 septembre
 4 octobre
+6 juin
+13 décembre
+18 juillet
+8 décembre
+30 juillet
+18 mars
+9 janvier
+11 novembre
+18 décembre
+
+14
+
+Entrée en vigueur
 
 1987
 1998
@@ -686,16 +699,7 @@ Côte d'Ivoire
 1992 A
 1988
 1988
-
-19 octobre
-18 juillet
-8 décembre
-30 juillet
-18 mars
-9 janvier
-11 novembre
-18 décembre
-
+1997
 1999
 1991
 1987
@@ -704,10 +708,6 @@ Côte d'Ivoire
 1995 A
 1993
 1995 A
-
-14
-
-Entrée en vigueur
 
 26 juin
 9 janvier
@@ -841,6 +841,7 @@ Koweït*
 Lesotho
 Lettonie
 Liban
+Libéria
 Libye
 Liechtenstein
 Lituanie
@@ -883,6 +884,7 @@ Luxembourg* **
 12 novembre
 14 avril
 5 octobre
+22 septembre
 16 mai
 2 novembre
 1er février
@@ -927,6 +929,7 @@ Entrée en vigueur
 2001 Si
 1992 A
 2000
+2004 A
 1989 A
 1990
 1996 A
@@ -969,6 +972,7 @@ Entrée en vigueur
 12 décembre
 14 mai
 4 novembre
+22 octobre
 15 juin
 2 décembre
 2 mars
@@ -1011,11 +1015,11 @@ Entrée en vigueur
 2001
 1992
 2000
+2004
 1989
 1990
 1996
 1987
-
 15
 
 0.105
@@ -1033,10 +1037,12 @@ de ratification (Si)
 
 Macédoine
 Malawi
+Maldives
 Mali
 Malte
 Maroc*
 Maurice
+Mauritanie*
 Mexique
 Moldova
 Monaco*
@@ -1074,10 +1080,12 @@ Iles Falkland*
 
 12 décembre
 11 juin
+20 avril
 26 février
 13 septembre
 21 juin
 9 décembre
+17 novembre
 23 janvier
 28 novembre
 6 décembre
@@ -1119,10 +1127,12 @@ Entrée en vigueur
 
 1994 S
 1996 A
+2004 A
 1999 A
 1990 A
 1993
 1992 A
+2004 A
 1986
 1995 A
 1991 A
@@ -1160,10 +1170,12 @@ Entrée en vigueur
 
 17 septembre
 11 juillet
+20 mai
 28 mars
 13 octobre
 21 juillet
 8 janvier
+17 décembre
 26 juin
 28 décembre
 5 janvier
@@ -1201,10 +1213,12 @@ Entrée en vigueur
 
 1991
 1996
+2004
 1999
 1990
 1993
 1993
+2004
 1987
 1995
 1992
@@ -1292,6 +1306,10 @@ Suède**
 8 janvier
 Suisse
 2 décembre
+Swaziland
+26 mars
+Syrie*
+19 août
 Tadjikistan
 11 janvier
 Tchad
@@ -1308,16 +1326,6 @@ Turquie*
 2 août
 Ukraine
 24 février
-Uruguay
-24 octobre
-Venezuela
-29 juillet
-Yémen
-5 novembre
-Zambie
-7 octobre
-*
-**
 
 Entrée en vigueur
 
@@ -1353,6 +1361,8 @@ Entrée en vigueur
 1994 A
 1986
 1986
+2004 A
+2004 A
 1995 A
 1995 A
 2003 A
@@ -1361,10 +1371,6 @@ Entrée en vigueur
 1999 A
 1988
 1987
-1986
-1991
-1991 A
-1998 A
 
 7 janvier
 26 juin
@@ -1380,6 +1386,8 @@ Entrée en vigueur
 2 février
 26 juin
 26 juin
+25 avril
+18 septembre
 10 février
 9 juillet
 16 mai
@@ -1388,10 +1396,6 @@ Entrée en vigueur
 25 juillet
 1er septembre
 26 juin
-26 juin
-28 août
-5 décembre
-6 novembre
 
 1989
 1987
@@ -1407,6 +1411,8 @@ Entrée en vigueur
 1994
 1987
 1987
+2004
+2004
 1995
 1995
 2003
@@ -1415,17 +1421,34 @@ Entrée en vigueur
 1999
 1988
 1987
-1987
-1991
-1991
-1998
-
-Réserves et déclarations, voir ci-après.
-Objections, voir ci-après.
 
 17
 
 0.105
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans réserve
+de ratification (Si)
+
+Uruguay
+Venezuela
+Yémen
+Zambie
+
+24 octobre
+29 juillet
+5 novembre
+7 octobre
+
+*
+**
 
 a
 
@@ -1433,22 +1456,39 @@ b
 
 18
 
-Droits de l’homme et libertés fondamentales
+Entrée en vigueur
 
+1986
+1991
+1991 A
+1998 A
+
+26 juin
+28 août
+5 décembre
+6 novembre
+
+1987
+1991
+1991
+1998
+
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Du 8 déc. 1992 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+Du 28 juin 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise, la Convention est également applicable à la RAS
-Macao à partir du 20 déc. 1999.
+En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
 
 Torture et autres peines ou traitements cruels
 
@@ -1469,6 +1509,7 @@ Bulgarie
 Burundi
 Cameroun
 Canada
+Chili
 Chypre
 Costa Rica
 Croatie
