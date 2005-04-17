@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2004-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20040326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20040326-fr-pdf-a.pdf"
+version: "2005-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050418-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 31 août 2004)
+(Etat le 19 juillet 2005)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -122,7 +122,7 @@ se conformer à cet ordre. Chaque Etat contractant rend toute violation de ces
 lois ou règlements applicables passible de sanctions sévères et soumet
 l’affaire à ses autorités compétentes conformément à son droit interne.
 
-Introduit par le prot. du 10 mai 1984, approuvé par l'Ass. féd. le 2 déc. 1985 et en vigueur
+Introduit par le prot. du 10 mai 1984, approuvé par l’Ass. féd. le 2 déc. 1985 et en vigueur
 pour la Suisse depuis le 1er oct. 1998 (RO 2004 4000 3997; FF 1985 II 187).
 RS 0.120
 
@@ -155,8 +155,9 @@ l’Etat survolé d’exiger l’atterrissage. Néanmoins, pour des raisons de s
 chaque Etat contractant se réserve le droit d’exiger que les aéronefs qui désirent survoler des régions inaccessibles ou dépourvues d’installations et services de navigation aérienne adéquats suivent les itinéraires prescrits ou obtiennent une autorisation
 spéciale.
 Si lesdits aéronefs assurent le transport de passagers, de marchandises ou de courrier
-contre rémunération ou en vertu d’un contrat de location en dehors des services aériens internationaux réguliers, ils auront aussi le privilège, sous réserve des dispositions de l’article 7, d’embarquer ou de débarquer des passagers, des marchandises ou
-du courrier, sous réserve du droit pour l’Etat où a lieu l’embarquement ou le débarquement d’imposer telles réglementations, conditions ou restrictions qu’il pourra juger souhaitables.
+contre rémunération ou en vertu d’un contrat de location en dehors des services aériens internationaux réguliers, ils auront aussi le privilège, sous réserve des dispositions de l’art. 7, d’embarquer ou de débarquer des passagers, des marchandises ou du
+courrier, sous réserve du droit pour l’Etat où a lieu l’embarquement ou le débarquement d’imposer telles réglementations, conditions ou restrictions qu’il pourra juger
+souhaitables.
 Art. 6
 
 Services aériens réguliers
@@ -210,9 +211,9 @@ tous les autres Etats.
 
 c)
 
-Chaque Etat contractant peut, selon des règlements qu’il a la faculté d’édicter, exiger que tout aéronef qui pénètre dans les zones visées aux alinéas a) et
-b) ci-dessus, atterrisse dès que possible sur un aéroport désigné à l’intérieur
-de son territoire.
+Chaque Etat contractant peut, selon des règlements qu’il a la faculté d’édicter, exiger que tout aéronef qui pénètre dans les zones visées aux al. a) et b)
+ci-dessus, atterrisse dès que possible sur un aéroport désigné à l’intérieur de
+son territoire.
 
 Art. 10
 
@@ -281,8 +282,8 @@ Aviation
 Redevances d’aéroport et droits similaires
 
 Tout aéroport situé dans un Etat contractant et ouvert aux aéronefs de cet Etat aux
-fins d’usage public est aussi, sous réserve des dispositions de l’article 68, ouvert
-dans des conditions uniformes aux aéronefs de tous les autres Etats contractants. De
+fins d’usage public est aussi, sous réserve des dispositions de l’art. 68, ouvert dans
+des conditions uniformes aux aéronefs de tous les autres Etats contractants. De
 même, des conditions uniformes s’appliquent à l’utilisation, par les aéronefs de chaque Etat contractant, de toutes installations et tous services de navigation aérienne, y
 compris les services radioélectriques et météorologiques, mis en place aux fins
 d’usage public pour la sécurité et la rapidité de la navigation aérienne.
@@ -435,7 +436,7 @@ l’aéronef, étant convenu que, dans cet Etat, il n’est exigé en aucun cas 
 l’aéronef visée ci-dessus.
 b)
 
-Les dispositions du paragraphe a) du présent article s’appliquent aussi à
+Les dispositions du par. a) du présent article s’appliquent aussi à
 l’entreposage des pièces et du matériel de rechange pour les aéronefs, ainsi
 qu’au droit d’utiliser et de monter ces pièces et matériel lors de la réparation
 d’un aéronef d’un Etat contractant sur le territoire d’un autre Etat contractant, aucune pièce ni aucun matériel breveté ainsi entreposé ne pouvant être
@@ -598,9 +599,12 @@ b)
 Chaque Etat contractant se réserve le droit, pour des raisons d’ordre public et
 de sécurité, de réglementer ou d’interdire le transport, à l’intérieur ou
 au-dessus de son territoire, d’articles autres que ceux qui sont mentionnés au
-paragraphe a), à condition qu’il ne soit fait aucune distinction à cet égard entre ses aéronefs nationaux employés à la navigation internationale et les aéronefs des autres Etats employés aux mêmes fins, et à condition aussi qu’il
-ne soit imposé aucune restriction pouvant gêner le transport et l’usage, à
-bord des aéronefs des appareils nécessaires à l’exploitation ou à la navigation desdits aéronefs, ou à la sécurité du personnel ou des passagers.
+par. a), à condition qu’il ne soit fait aucune distinction à cet égard entre ses
+aéronefs nationaux employés à la navigation internationale et les aéronefs
+des autres Etats employés aux mêmes fins, et à condition aussi qu’il ne soit
+imposé aucune restriction pouvant gêner le transport et l’usage, à bord des
+aéronefs des appareils nécessaires à l’exploitation ou à la navigation desdits
+aéronefs, ou à la sécurité du personnel ou des passagers.
 
 Art. 36
 
@@ -969,17 +973,19 @@ b)
 
 agir comme représentant du Conseil;
 
+c)
+
+exercer au nom du Conseil les fonctions que celui-ci lui assigne.
+
 Amendé par le Prot. du 26 oct. 1990, en vigueur pour la Suisse depuis le 28 nov. 2002
 (RO 2004 4002).
 
 Aviation civile international - conv.
 
-c)
 Art. 52
 
 0.748.0
 
-exercer au nom du Conseil les fonctions que celui-ci lui assigne.
 Vote au Conseil
 
 Les décisions du Conseil sont prises à la majorité de ses membres. Le Conseil peut
@@ -1043,19 +1049,18 @@ j)
 signaler aux Etats contractants toute infraction à la présente Convention, ainsi que tout cas de non-application de recommandations ou décisions du
 Conseil;
 
-17
-
-0.748.0
-
-Aviation
-
 k)
 
 rendre compte à l’Assemblée de toute infraction à la présente Convention,
 lorsqu’un Etat contractant n’a pas pris les mesures appropriées dans un délai
 raisonnable après notification de l’infraction;
 
+17
+
+0.748.0
 l)
+
+Aviation
 
 adopter, conformément aux dispositions du Chapitre VI de la présente Convention, des normes et des pratiques recommandées internationales; pour des
 raisons de commodité, les désigner comme Annexes à la présente Convention et notifier à tous les Etats contractants les dispositions prises;
@@ -1115,7 +1120,7 @@ Art. 5610
 
 Nomination de la Commission
 
-La Commission de Navigation aérienne se compose de quinze membres, nommés
+La Commission de Navigation aérienne se compose de dix-neuf membres, nommés
 par le Conseil parmi des personnes proposées par des Etats contractants. Ces personnes doivent posséder les titres et qualités ainsi que l’expérience voulus en matière
 de science et de pratique de l’aéronautique. Le Conseil invite tous les Etats contractants à soumettre des candidatures. Le Président de la Commission de Navigation
 aérienne est nommé par le Conseil.
@@ -1158,8 +1163,8 @@ doivent ni solliciter ni accepter d’instructions, dans l’exécution de leur 
 
 10
 
-Amendé par le Prot. du 7 juillet 1971, approuvé par l’Ass. féd. le 29 juin 1972 et entré
-en vigueur pour la Suisse le 19 déc. 1974 (RO 1975 1551; FF 1971 II 1771).
+Amendé par le Prot. du 6 oct. 1989, en vigueur pour la Suisse depuis le 18 avril 2005
+(RO 2005 3335).
 
 19
 
@@ -1280,8 +1285,8 @@ Art. 70
 
 Financement des installations et services de navigation aérienne
 
-Un Etat contractant peut, dans les circonstances envisagées à l’article 69, conclure
-un arrangement avec le Conseil afin de donner effet à de telles recommandations.
+Un Etat contractant peut, dans les circonstances envisagées à l’art. 69, conclure un
+arrangement avec le Conseil afin de donner effet à de telles recommandations.
 L’Etat peut choisir de prendre à sa charge tous les frais résultant dudit arrangement;
 dans le cas contraire, le Conseil peut accepter, à la demande de l’Etat, de pourvoir à
 la totalité ou à une partie des frais.
@@ -1333,18 +1338,18 @@ Art. 75
 Reprise des installations et services fournis par le Conseil
 
 Un Etat contractant peut à tout moment se dégager de toute obligation contractée par
-lui en vertu de l’article 70 et prendre en charge les aéroports et autres installations et
-services établis par le Conseil sur son territoire en vertu des dispositions des articles
-71 et 72, en versant au Conseil une somme qui, de l’avis du Conseil, est raisonnable
-en l’occurrence. Si l’Etat estime que la somme fixée par le Conseil n’est pas raisonnable, il peut appeler de la décision du Conseil à l’Assemblée et l’Assemblée peut
+lui en vertu de l’art. 70 et prendre en charge les aéroports et autres installations et
+services établis par le Conseil sur son territoire en vertu des dispositions des art. 71
+et 72, en versant au Conseil une somme qui, de l’avis du Conseil, est raisonnable en
+l’occurrence. Si l’Etat estime que la somme fixée par le Conseil n’est pas raisonnable, il peut appeler de la décision du Conseil à l’Assemblée et l’Assemblée peut
 confirmer ou modifier la décision du Conseil.
 Art. 76
 
 Restitution de fonds
 
-Les fonds réunis par le Conseil par voie de remboursement effectué en vertu de l’article 75 et provenant de paiements d’intérêt et d’amortissement en vertu de l’article
-74 sont, dans le cas des avances financées à l’origine par des Etats en vertu de l’article 73, restitués aux Etats pour lesquels des contributions ont été fixées à l’origine,
-proportionnellement à leurs contributions, selon la décision du Conseil.
+Les fonds réunis par le Conseil par voie de remboursement effectué en vertu de l’art.
+75 et provenant de paiements d’intérêt et d’amortissement en vertu de l’art. 74 sont,
+dans le cas des avances financées à l’origine par des Etats en vertu de l’art. 73, restitués aux Etats pour lesquels des contributions ont été fixées à l’origine, proportionnellement à leurs contributions, selon la décision du Conseil.
 
 Chapitre XVI:
 Organisations d’exploitation en commun et services en pool
@@ -1426,13 +1431,11 @@ Transfert de certaines fonctions et obligations
 
 a)
 
-Nonobstant les dispositions des art. 12, 30 31 et 32a, lorsqu’un aéronef immatriculé dans un Etat contractant est exploité en vertu d’un accord de location, d’affrètement ou de banalisation de l’aéronef, ou de tout autre arrangement similaire, par un exploitant qui a le siège principal de son
-exploitation, ou à défaut, sa résidence permanente dans un autre Etat
-contractant, l’Etat d’immatriculation peut, par accord avec cet autre Etat,
-transférer à celui-ci tout ou partie des fonctions et obligations que les art. 12,
-30, 31 et 32a lui confèrent, à l’égard de cet aéronef, en sa qualité d’Etat
-d’immatriculation. L’Etat d’immatriculation sera dégagé de sa responsabilité
-en ce qui concerne les fonctions et obligations transférées.
+Nonobstant les dispositions des art. 12, 30 31 et 32a, lorsqu’un aéronef immatriculé dans un Etat contractant est exploité en vertu d’un accord de location, d’affrètement ou de banalisation de l’aéronef, ou de tout autre arrangement similaire, par un exploitant qui a le siège principal de son exploitation, ou à défaut, sa résidence permanente dans un autre Etat contractant,
+l’Etat d’immatriculation peut, par accord avec cet autre Etat, transférer à celui-ci tout ou partie des fonctions et obligations que les art. 12, 30, 31 et 32a
+lui confèrent, à l’égard de cet aéronef, en sa qualité d’Etat d’immatriculation.
+L’Etat d’immatriculation sera dégagé de sa responsabilité en ce qui concerne
+les fonctions et obligations transférées.
 
 b)
 
@@ -1454,14 +1457,13 @@ Règlement des différends
 
 Si un désaccord entre deux ou plusieurs Etats contractants à propos de l’interprétation ou de l’application de la présente Convention et de ses Annexes ne peut être réglé par voie de négociation, le Conseil statue à la requête de tout Etat impliqué dans
 ce désaccord. Aucun membre du Conseil ne peut voter lors de l’examen par le Conseil d’un différend auquel il est partie. Tout Etat contractant peut, sous réserve de
-l’article 85, appeler de la décision du Conseil à un tribunal d’arbitrage ad hoc établi
-en accord avec les autres parties au différend ou à la Cour permanente de Justice internationale14. Un tel appel doit être notifié au Conseil dans les soixante jours à
-compter de la réception de la notification de la décision du Conseil.
+l’art. 85, appeler de la décision du Conseil à un tribunal d’arbitrage ad hoc établi en
+accord avec les autres parties au différend ou à la Cour permanente de Justice internationale14. Un tel appel doit être notifié au Conseil dans les soixante jours à compter de la réception de la notification de la décision du Conseil.
 
 13
 14
 
-Introduit par le prot. du 6 oct. 1980, approuvé par l'Ass. féd. le 26 nov. 1984 et
+Introduit par le prot. du 6 oct. 1980, approuvé par l’Ass. féd. le 26 nov. 1984 et
 en vigueur pour la Suisse depuis le 20 juin 1997 (RO 2004 3999 3995; FF 1984 I 666).
 Actuellement «Cour internationale de justice» (art. 37 du statut de la Cour internationale
 de justice - RS 0.193.501).
@@ -1537,11 +1539,13 @@ Adoption et amendement des Annexes
 
 a)
 
-L’adoption par le Conseil des Annexes visées à l’alinéa 1) de l’article 54 requiert les voix des deux tiers du Conseil lors d’une réunion convoquée à
-cette fin et lesdites Annexes sont ensuite soumises par le Conseil à chaque
-Etat contractant. Toute Annexe ou tout amendement à une Annexe prend effet dans les trois mois qui suivent sa communication aux Etats contractants
-ou à la fin d’une période plus longue fixée par le Conseil, à moins qu’entre
-temps la majorité des Etats contractants n’ait fait connaître sa désapprobation au Conseil.
+L’adoption par le Conseil des Annexes visées à l’al. 1) de l’art. 54 requiert
+les voix des deux tiers du Conseil lors d’une réunion convoquée à cette fin et
+lesdites Annexes sont ensuite soumises par le Conseil à chaque Etat contractant. Toute Annexe ou tout amendement à une Annexe prend effet dans
+les trois mois qui suivent sa communication aux Etats contractants ou à la fin
+d’une période plus longue fixée par le Conseil, à moins qu’entre temps la
+majorité des Etats contractants n’ait fait connaître sa désapprobation au
+Conseil.
 
 b)
 
@@ -1605,9 +1609,9 @@ Art. 93
 
 Admission d’autres Etats
 
-Les Etats autres que ceux a auxquels s’appliquent les articles 91 et 92 a) peuvent,
-sous réserve de l’approbation de toute organisation internationale générale créée par
-les nations du monde pour préserver la paix, être admis à participer à la présente
+Les Etats autres que ceux auxquels s’appliquent les art. 91 et 92 a) peuvent, sous
+réserve de l’approbation de toute organisation internationale générale créée par les
+nations du monde pour préserver la paix, être admis à participer à la présente
 Convention par un vote des quatre cinquièmes de l’Assemblée dans les conditions
 que l’Assemblée pourra prescrire, étant entendu que dans chaque cas l’assentiment
 de tout Etat envahi ou attaqué au cours de la présente guerre par l’Etat qui demande
@@ -1688,7 +1692,7 @@ présente Convention ou y adhéreront. La présente Convention sera ouverte à l
 
 18
 
-Amendé par le prot. du 30 sept. 1977, approuvé par l'Ass. féd. le 12 déc. 1979 et en
+Amendé par le prot. du 30 sept. 1977, approuvé par l’Ass. féd. le 12 déc. 1979 et en
 vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1).
 
 29
@@ -1697,7 +1701,7 @@ vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1)
 
 Aviation
 
-Champ d’application de la convention le 26 mars 2004
+Champ d’application le 26 mars 2004
 Etats parties
 
 Ratification
@@ -1940,7 +1944,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -2744,8 +2748,8 @@ Entrée en vigueur
 1964
 1981
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiées au
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en anglais pourront être consultés à l’adresse du site Internet des EtatsUnis d’Amérique, dépositaire de cette convention: http://www.state.gov/s/l/c9841.htm ou
 obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
