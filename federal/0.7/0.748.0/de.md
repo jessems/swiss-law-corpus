@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2004-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20040326/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20040326-de-pdf-a.pdf"
+version: "2005-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050418/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050418-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 31. August 2004)
+(Stand am 19. Juli 2005)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -90,7 +90,7 @@ d)
 Die Vertragsstaaten verpflichten sich, beim Erlassen von Vorschriften für
 ihre Staatsluftfahrzeuge auf die Sicherheit des Verkehrs der Privatluftfahrzeuge gebührend Rücksicht zu nehmen.
 
-Art. 3bis 3
+Art. 3bis3
 
 3
 4
@@ -139,7 +139,7 @@ Jeder Vertragsstaat trifft geeignete Massnahmen im Hinblick auf ein Verbot
 der vorsätzlichen Verwendung eines Zivilluftfahrzeuges, das in diesem Staat
 eingetragen ist oder von einem Halter betrieben wird, der seinen Hauptgeschäftssitz oder seinen ständigen Aufenthalt in diesem Staat hat, für Zwecke,
 die mit den Zielen dieses Übereinkommens unvereinbar sind. Diese Bestimmung lässt Absatz a unberührt und schränkt die Absätze b und c dieses
-Artikels nicht ein.»
+Artikels nicht ein.
 
 Art. 4
 
@@ -577,7 +577,7 @@ Funksendegeräte dürfen nur von den Mitgliedern der Flugbesatzung benutzt
 werden, die für diesen Zweck einen besonderen Ausweis besitzen, der von
 den zuständigen Behörden des Staates, in dem das Luftfahrzeug eingetragen
 ist, ausgestellt ist.
-Luffttüchtigkeitszeugnisse
+Lufttüchtigkeitszeugnisse
 
 Jedes in der internationalen Luftfahrt verwendete Luftfahrzeug muss mit einem
 Lufttüchtigkeitszeugnis versehen sein, das von dem Staat, in dem das Luftfahrzeug
@@ -882,7 +882,7 @@ für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
 Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März
 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die
 BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496,
-BBl 1963 II 192)..
+BBl 1963 II 192).
 
 15
 
@@ -1055,8 +1055,7 @@ der Versammlung jährliche Berichte vorzulegen;
 
 b)
 
-die Weisungen der Versammlung auszuführen und die ihm durch dieses
-Übereinkommen auferlegten Aufgaben und Obliegenheiten zu erfüllen;
+die Weisungen der Versammlung auszuführen und die ihm durch dieses Übereinkommen auferlegten Aufgaben und Obliegenheiten zu erfüllen;
 
 c)
 
@@ -1158,14 +1157,13 @@ Luftfahrt
 
 Kapitel X
 Die Luftfahrtkommission
-Art. 56
+Art. 5610
 
 Namhaftmachung und Ernennung der Kommissionsmitglieder
 
-Die Luftfahrtkommission setzt sich aus 15 Mitgliedern zusammen, die vom Rat aus
-den von Vertragsstaaten namhaft gemachten Personen ernannt werden.10 Diese
-Personen müssen über die entsprechende Befähigung und Erfahrung auf den wissenschaftlichen und praktischen Gebieten der Luftfahrt verfügen. Der Rat hat alle
-Vertragsstaaten zu ersuchen, Bewerber namhaft zu machen. Der Präsident der Luftfahrtkommission wird vom Rat ernannt.
+Die Luftfahrtkommission setzt sich aus 19 Mitgliedern zusammen, die vom Rat aus
+den von Vertragsstaaten namhaft gemachten Personen ernannt werden. Diese Personen müssen über die entsprechende Befähigung und Erfahrung auf den wissenschaftlichen und praktischen Gebieten der Luftfahrt verfügen. Der Rat hat alle Vertragsstaaten zu ersuchen, Bewerber namhaft zu machen. Der Präsident der
+Luftfahrtkommission wird vom Rat ernannt.
 Art. 57
 
 Aufgaben der Kommission
@@ -1201,7 +1199,7 @@ Art. 59
 Internationaler Charakter des Personals
 
 Der Präsident des Rates, der Generalsekretär und das andere Personal dürfen bei der
-Erledigung ihrer Aufgaben von einer Stelle ausserhalb der Organisation keine Wiesungen verlangen oder entgegennehmen. Jeder Vertragsstaat verpflichtet sich, den
+Erledigung ihrer Aufgaben von einer Stelle ausserhalb der Organisation keine Weisungen verlangen oder entgegennehmen. Jeder Vertragsstaat verpflichtet sich, den
 internationalen Charakter der Aufgaben des Personals voll zu achten und nicht zu
 versuchen, einen seiner Staatsangehörigen bei der Erledigung seiner Aufgaben zu
 beeinflussen.
@@ -1209,8 +1207,8 @@ beeinflussen.
 
 20
 
-Fassung gemäss Prot. vom 7. Juli 1971, von der BVers genehmigt am 29. Juni 1972, für
-die Schweiz in Kraft seit 19. Dez. 1974 (AS 1975 1552; BBl 1971 II 1754).
+Fassung gemäss Prot. vom 6. Okt. 1989, für die Schweiz in Kraft seit 18. April 2005
+(AS 2005 3335).
 
 Internationale Zivilluftfahrt
 
@@ -1238,7 +1236,7 @@ Der Rat hat der Versammlung jährliche Haushaltspläne, jährliche Rechnungsabsc
 Versammlung hat über die Haushaltspläne mit den ihr zweckmässig erscheinenden
 Änderungen abzustimmen und die Ausgaben der Organisation – mit Ausnahme der
 in Kapitel XV vorgesehenen Beiträge von Staaten, die damit einverstanden sind – in
-dem von ihr jeweils betimmten Verhältnis auf die Vertragsstaaten aufzuteilen.
+dem von ihr jeweils bestimmten Verhältnis auf die Vertragsstaaten aufzuteilen.
 Art. 62
 
 Aufhebung des Stimmrechtes
@@ -1479,7 +1477,7 @@ Registrierung neuer Vereinbarungen
 
 Vorbehaltlich der Bestimmungen des vorhergehenden Artikels kann jeder Vertragsstaat Vereinbarungen treffen, die nicht mit den Bestimmungen dieses Übereinkommens unvereinbar sind. Jede derartige Vereinbarung ist unverzüglich beim
 Rat zu registrieren, der sie so bald wie möglich zu veröffentlichen hat.
-Art. 83bis 13
+Art. 83bis13
 
 13
 
@@ -1690,8 +1688,8 @@ b)
 
 Die Versammlung kann, wenn nach ihrer Ansicht die Art der Änderung eine
 solche Massnahme rechtfertigt, in ihrer Entschliessung, welche die Annahme
-empfiehlt, bestimmen, dass ein Staat, der innerhalb eines festgegesetzten
-Zeitraumes nach Inkrafttreten der Änderung diese nicht ratifiziert hat, aufhört, Mitglied der Organisation und Partei dieses Übereinkommens zu sein.
+empfiehlt, bestimmen, dass ein Staat, der innerhalb eines festgesetzten Zeitraumes nach Inkrafttreten der Änderung diese nicht ratifiziert hat, aufhört,
+Mitglied der Organisation und Partei dieses Übereinkommens zu sein.
 
 Art. 95
 
@@ -1699,10 +1697,9 @@ Kündigung des Übereinkommens
 
 a)
 
-Jeder Vertragsstaat kann dieses Übereinkommen drei Jahre nach seinem
-Inkrafttreten durch eine an die Regierung der Vereinigten Staaten von
-Amerika gerichtete Mitteilung kündigen, die jeden Vertragsstaat
-unverzüglich davon in Kenntnis zu setzen hat.
+Jeder Vertragsstaat kann dieses Übereinkommen drei Jahre nach seinem Inkrafttreten durch eine an die Regierung der Vereinigten Staaten von Amerika
+gerichtete Mitteilung kündigen, die jeden Vertragsstaat unverzüglich davon
+in Kenntnis zu setzen hat.
 
 b)
 
@@ -1762,11 +1759,13 @@ für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999 3993; BBl 1979 II 1).
 
 Luftfahrt
 
-Geltungsbereich des Übereinkommens am am 26. März 2004
+Geltungsbereich am 26. März 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Afghanistan
 Ägypten
@@ -1803,7 +1802,7 @@ China
 Hong-Konga
 Macaub
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -1813,184 +1812,168 @@ El Salvador
 Eritrea
 
 4. April
+1947
 13. März
+1947
 28. März
+1991 B
 7. Mai
+1963 B
 26. Januar
+2001 B
 11. März
-10. November
+1977 B
+10. November 1981 B
 22. Februar
+1972 B
 4. Juni
+1946 B
 18. Juni
+1992 B
 9. Oktober
+1992 B
 1. März
+1947
 1. März
+1947
 27. Mai
+1975 B
 20. August
-22. Dezember
+1971 B
+22. Dezember 1972 B
 21. März
+1967 B
 4. Juni
+1993 B
 5. Mai
-7. Dezember
+1947
+7. Dezember 1990 B
 29. Mai
+1961 B
 17. Mai
+1989 B
 4. April
+1947
 13. Januar
-28. Dezember
+1993
+28. Dezember 1978 B
 8. Juli
-4. Dezember
+1946
+4. Dezember 1984 B
 8. Juni
+1967 B
 21. März
+1962 B
 19. Januar
+1968 B
 11. März
+1947
 20. Februar
+1946
 3. Juni
+1997
 6. Oktober
+1999
 1. Mai
+1958
 31. Oktober
+1960 B
 28. Februar
+1947
 9. Mai
+1956 B
 25. Januar
+1946
 30. Juni
+1978 B
 20. August
+1954
 11. Juni
-17. September
+1947
+17. September 1993 B
+
+4. Mai
+1947
+12. April
+1947
+27. April
+1991
+6. Juni
+1963
+25. Februar
+2001
+10. April
+1977
+10. Dezember 1981
+23. März
+1972
+4. April
+1947
+18. Juli
+1992
+8. November 1992
+4. April
+1947
+4. April
+1947
+26. Juni
+1975
+19. September 1971
+21. Januar
+1973
+20. April
+1967
+4. Juli
+1993
+4. Juni
+1947
+6. Januar
+1991
+28. Juni
+1961
+16. Juni
+1989
+4. Mai
+1947
+12. Februar
+1993
+27. Januar
+1979
+4. April
+1947
+3. Januar
+1985
+8. Juli
+1967
+20. April
+1962
+18. Februar
+1968
+10. April
+1947
+4. April
+1947
+1. Juli
+1997
+20. Dezember 1999
+31. Mai
+1958
+30. November 1960
+4. April
+1947
+8. Juni
+1956
+4. April
+1947
+30. Juli
+1978
+19. September 1954
+11. Juli
+1947
+17. Oktober
+1993
 
 32
-
-In-Kraft-Treten
-
-1947
-1947
-1991 B
-1963 B
-2001 B
-1977 B
-1981 B
-1972 B
-1946 B
-1992 B
-1992 B
-1947
-1947
-1975 B
-1971 B
-1972 B
-1967 B
-1993 B
-1947
-1990 B
-1961 B
-1989 B
-1947
-1993
-1978 B
-1946
-1984 B
-1967 B
-1962 B
-1968 B
-1947
-1946
-1997
-1999
-1958
-1960 B
-1947
-1956 B
-1946
-1978 B
-1954
-1947
-1993 B
-
-4. Mai
-12. April
-27. April
-6. Juni
-25. Februar
-10. April
-10. Dezember
-23. März
-4. April
-18. Juli
-8. November
-4. April
-4. April
-26. Juni
-19. September
-21. Januar
-20. April
-4. Juli
-4. Juni
-6. Januar
-28. Juni
-16. Juni
-4. Mai
-12. Februar
-27. Januar
-4. April
-3. Januar
-8. Juli
-20. April
-18. Februar
-10. April
-4. April
-1. Juli
-20. Dezember
-31. Mai
-30. November
-4. April
-8. Juni
-4. April
-30. Juli
-19. September
-11. Juli
-17. Oktober
-
-1947
-1947
-1991
-1963
-2001
-1977
-1981
-1972
-1947
-1992
-1992
-1947
-1947
-1975
-1971
-1973
-1967
-1993
-1947
-1991
-1961
-1989
-1947
-1993
-1979
-1947
-1985
-1967
-1962
-1968
-1947
-1947
-1997
-1999
-1958
-1960
-1947
-1956
-1947
-1978
-1954
-1947
-1993
 
 0.748.0
 
@@ -2000,6 +1983,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Estland
 Fidschi
@@ -2048,189 +2033,174 @@ Kroatien
 Kuba
 
 24. Januar
+1992 B
 5. März
-30. März
-25. März
-18. Januar
-13. Mai
-21. Januar
-9. Mai
-31. August
-13. März
-28. April
-27. März
-15. Dezember
-3. Februar
-25. März
-7. Mai
-1. März
-27. April
-2. Juni
-19. April
-31. Oktober
-21. März
-24. Mai
-31. Oktober
-26. März
-8. September
-17. April
-18. März
-16. Januar
-15. Januar
-13. Februar
-19. August
-21. August
-5. September
-1. Mai
-25. Februar
-14. April
-31. Oktober
-15. Januar
-26. April
-27. Juli
-16. August
-11. November
-9. April
-11. Mai
-
-In-Kraft-Treten
-
-1992 B
 1973 B
+30. März
 1949 B
+25. März
 1947
+18. Januar
 1962 B
+13. Mai
 1977 B
+21. Januar
 1994 B
+9. Mai
 1957 B
+31. August
 1981 B
+13. März
 1947
+28. April
 1947
+27. März
 1959 B
-1977 B
+15. Dezember 1977 B
+3. Februar
 1967 B
+25. März
 1948
+7. Mai
 1953
+1. März
 1947
+27. April
 1950 B
+2. Juni
 1947
+19. April
 1950
+31. Oktober
 1946
+21. März
 1947
+24. Mai
 1949 B
+31. Oktober
 1947 B
+26. März
 1963 B
-1953 B
+8. September 1953 B
+17. April
 1964 B
+18. März
 1947 B
+16. Januar
 1956 B
+15. Januar
 1960 B
+13. Februar
 1946
+19. August
 1976 B
+21. August
 1992 B
-1971 B
+5. September 1971 B
+1. Mai
 1964 B
+25. Februar
 1993 B
+14. April
 1981 B
+31. Oktober
 1947
+15. Januar
 1985 B
+26. April
 1962 B
+27. Juli
 1961 B
+16. August
 1977 B
-1952 B
+11. November 1952 B
+9. April
 1992 B
+11. Mai
 1949
 
 23. Februar
-4. April
-29. April
-24. April
-17. Februar
-12. Juni
-20. Februar
-8. Juni
-30. September
-12. April
-28. Mai
-26. April
-14. Januar
-5. März
-24. April
-6. Juni
-4. April
-27. Mai
-2. Juli
-19. Mai
-4. April
-20. April
-23. Juni
-30. November
-25. April
-8. Oktober
-17. Mai
-17. April
-15. Februar
-14. Februar
-4. April
-18. September
-20. September
-5. Oktober
-31. Mai
-27. März
-14. Mai
-30. November
-14. Februar
-26. Mai
-26. August
-15. September
-11. Dezember
-9. Mai
-10. Juni
-
 1992
+4. April
 1973
+29. April
 1949
+24. April
 1947
+17. Februar
 1962
+12. Juni
 1977
+20. Februar
 1994
+8. Juni
 1957
-1981
+30. September 1981
+12. April
 1947
+28. Mai
 1947
+26. April
 1959
+14. Januar
 1978
+5. März
 1967
+24. April
 1948
+6. Juni
 1953
+4. April
 1947
+27. Mai
 1950
+2. Juli
 1947
+19. Mai
 1950
+4. April
 1947
+20. April
 1947
+23. Juni
 1949
-1947
+30. November 1947
+25. April
 1963
+8. Oktober
 1953
+17. Mai
 1964
+17. April
 1947
+15. Februar
 1956
+14. Februar
 1960
+4. April
 1947
-1976
-1992
+18. September 1976
+20. September 1992
+5. Oktober
 1971
+31. Mai
 1964
+27. März
 1993
+14. Mai
 1981
-1947
+30. November 1947
+14. Februar
 1985
+26. Mai
 1962
+26. August
 1961
-1977
-1952
+15. September 1977
+11. Dezember 1952
+9. Mai
 1992
+10. Juni
 1949
 33
 
@@ -2242,6 +2212,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Kuwait
 Laos
@@ -2290,192 +2262,170 @@ Papua-Neuguinea
 Paraguay
 
 18. Mai
+1960 B
 13. Juni
-19. Mai
-13. Juli
-19. Juni
-11. Februar
-29. Januar
-8. Januar
-28. April
-14. April
-11. September
-7. April
-12. März
-8. November
-5. Januar
-13. November
-18. März
-13. Januar
-30. Januar
-10. Dezember
-25. Juni
-27. September
-1. Juni
-4. Januar
-7. September
-5. Januar
-8. Juli
-30. April
-25. August
-29. Juni
-7. März
-20. August
-28. Dezember
-26. März
-9. Januar
-29. Mai
-14. November
-5. Mai
-24. Januar
-26. August
-6. November
-4. Oktober
-18. Januar
-15. Dezember
-21. Januar
-
-34
-
-In-Kraft-Treten
-
-1960 B
 1955 B
+19. Mai
 1975 B
+13. Juli
 1992 B
+19. Juni
 1949
+11. Februar
 1947
+29. Januar
 1953 B
+8. Januar
 1992 B
+28. April
 1948
+14. April
 1962 B
-1964 B
+11. September 1964 B
+7. April
 1958 B
+12. März
 1974 B
-1960 B
+8. November 1960 B
+5. Januar
 1965 B
-1956 B
+13. November 1956 B
+18. März
 1988 B
+13. Januar
 1962 B
+30. Januar
 1970 B
-1992 B
+10. Dezember 1992 B
+25. Juni
 1946
-1988 B
+27. September 1988 B
+1. Juni
 1992 B
+4. Januar
 1980 B
-1989 B
+7. September 1989 B
+5. Januar
 1977 B
+8. Juli
 1948 B
+30. April
 1991 B
+25. August
 1975 B
+29. Juni
 1960 B
+7. März
 1947
+20. August
 1986 B
-1945
+28. Dezember 1945
+26. März
 1947
+9. Januar
 1986
+29. Mai
 1961 B
-1960 B
+14. November 1960 B
+5. Mai
 1947
+24. Januar
 1973 B
+26. August
 1948 B
-1947 B
+6. November 1947 B
+4. Oktober
 1995 B
+18. Januar
 1960 B
-1975 B
+15. Dezember 1975 B
+21. Januar
 1946
 
 17. Juni
+1960
 13. Juli
-18. Juni
-12. August
-19. Oktober
-4. April
-28. Februar
-7. Februar
-28. Mai
-14. Mai
-11. Oktober
-7. Mai
-11. April
-8. Dezember
-4. Februar
-13. Dezember
-17. April
-12. Februar
-1. März
-9. Januar
-4. April
-27. Oktober
-1. Juli
-3. Februar
-7. Oktober
-4. Februar
-7. August
-30. Mai
-24. September
-29. Juli
-6. April
-19. September
-4. April
-25. April
-1. Januar
-28. Juni
-14. Dezember
-4. Juni
-23. Februar
-25. September
-6. Dezember
-3. November
-17. Februar
-14. Januar
-4. April
-
-1960
 1955
+18. Juni
 1975
+12. August
 1992
+19. Oktober
 1949
+4. April
 1947
+28. Februar
 1953
+7. Februar
 1992
+28. Mai
 1948
+14. Mai
 1962
+11. Oktober
 1964
+7. Mai
 1958
+11. April
 1974
-1960
+8. Dezember 1960
+4. Februar
 1965
-1956
+13. Dezember 1956
+17. April
 1988
+12. Februar
 1962
+1. März
 1970
+9. Januar
 1993
+4. April
 1947
+27. Oktober
 1988
+1. Juli
 1992
+3. Februar
 1980
+7. Oktober
 1989
+4. Februar
 1977
+7. August
 1948
+30. Mai
 1991
-1975
+24. September 1975
+29. Juli
 1960
+6. April
 1947
+19. September 1986
+4. April
+1947
+25. April
+1947
+1. Januar
 1986
-1947
-1947
-1986
+28. Juni
 1961
-1960
+14. Dezember 1960
+4. Juni
 1947
+23. Februar
 1973
-1948
-1947
-1995
+25. September 1948
+6. Dezember 1947
+3. November 1995
+17. Februar
 1960
+14. Januar
 1976
+4. April
 1947
+
+34
 
 0.748.0
 
@@ -2486,234 +2436,213 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Peru
-8. April
-Philippinen
-1. März
-Polen
-6. April
-Portugal
-27. Februar
-Ruanda
-3. Februar
-Rumänien
-30. April
-Russland
-15. Oktober
-Salomoninseln
-11. April
-Sambia
-30. Oktober
-Samoa
-21. November
-San Marino
-13. Mai
-St. Kitts und Nevis
-21. Mai
-St. Lucia
-20. November
-St. Vincent und die Grenadinen 15. November
-São Tomé und Príncipe
-28. Februar
-Saudi-Arabien
-19. Februar
-Schweden
-7. November
-Schweiz*
-6. Februar
-Senegal
-11. November
-Serbien und Montenegroc
-14. Dezember
-Seychellen
-25. April
-Sierra Leone
-22. November
-Simbabwe
-11. Februar
-Singapur
-20. Mai
-Slowakeid
-15. März
-Slowenien
-9. April
-Somalia
-2. März
-Spanien
-5. März
-Sri Lanka
-1. Juni
-Südafrika
-1. März
-Sudan
-29. Juni
-Suriname
-5. März
-Swasiland
-14. Februar
-Syrien
-21. Dezember
-Tadschikistan
-3. September
-Tansania
-23. April
-Thailand
-4. April
-Togo
-18. Mai
-Tonga
-2. November
-Trinidad und Tobago
-14. März
-Tschad
-3. Juli
-Tschechische Republikd
-4. März
-Tunesien
-18. November
-Türkei
-20. Dezember
-Turkmenistan
-15. März
-
 In-Kraft-Treten
 
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz*
+Senegal
+Serbien und Montenegroc
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakeid
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republikd
+Tunesien
+Türkei
+Turkmenistan
+
+8. April
 1946
+1. März
 1947
+6. April
 1945
+27. Februar
 1947
+3. Februar
 1964 B
+30. April
 1965 B
+15. Oktober
 1970 B
-1985 B
-1964 B
-1996 B
-1988 B
+21. Mai
 2002 B
-1979 B
-1983 B
-1977 B
-1962 B
-1946
-1947
-1960 B
-2000 B
-1977 B
-1961 B
-1981 B
-1966 B
-1993 B
-1992 B
+20. November 1979 B
+15. November 1983 B
+11. April
+1985 B
+30. Oktober
 1964 B
+21. November 1996 B
+13. Mai
+1988 B
+28. Februar
+1977 B
+19. Februar
+1962 B
+7. November 1946
+6. Februar
 1947
+11. November 1960 B
+14. Dezember 2000 B
+25. April
+1977 B
+22. November 1961 B
+11. Februar
+1981 B
+20. Mai
+1966 B
+15. März
+1993 B
+9. April
+1992 B
+2. März
+1964 B
+5. März
+1947
+1. Juni
 1948 B
+1. März
 1947
+29. Juni
 1956 B
+5. März
 1976 B
+14. Februar
 1973 B
-1949
-1993 B
+21. Dezember 1949
+3. September 1993 B
+23. April
 1962 B
+4. April
 1947
+18. Mai
 1965 B
-1984 B
+2. November 1984 B
+14. März
 1963 B
+3. Juli
 1962 B
-1993 B
-1957 B
-1945
-1993 B
-
-4. April
-4. April
-4. April
-4. April
 4. März
-30. Mai
-14. November
-11. Mai
-29. November
-21. Dezember
-12. Juni
-20. Juni
-20. Dezember
-15. Dezember
-30. März
-21. März
-4. April
-4. April
-11. Dezember
-13. Januar
-25. Mai
-22. Dezember
-13. März
-19. Juni
-14. April
-9. Mai
-1. April
-4. April
-1. Juli
-4. April
-29. Juli
-4. April
-16. März
-20. Januar
-3. Oktober
-23. Mai
-4. Mai
-17. Juni
-2. Dezember
-13. April
-2. August
-3. April
-18. Dezember
-4. April
-14. April
+1993 B
+18. November 1957 B
+20. Dezember 1945
+15. März
+1993 B
 
+4. April
 1947
+4. April
 1947
+4. April
 1947
+4. April
 1947
+4. März
 1964
+30. Mai
 1965
-1970
-1985
-1964
-1996
-1988
+14. November 1970
+20. Juni
 2002
-1979
-1983
+20. Dezember 1979
+15. Dezember 1983
+11. Mai
+1985
+29. November 1964
+21. Dezember 1996
+12. Juni
+1988
+30. März
 1977
+21. März
 1962
+4. April
 1947
+4. April
 1947
-1960
+11. Dezember 1960
+13. Januar
 2001
+25. Mai
 1977
-1961
+22. Dezember 1961
+13. März
 1981
+19. Juni
 1966
+14. April
 1993
+9. Mai
 1992
+1. April
 1964
+4. April
 1947
+1. Juli
 1948
+4. April
 1947
+29. Juli
 1956
+4. April
 1976
+16. März
 1973
+20. Januar
 1950
+3. Oktober
 1993
+23. Mai
 1962
+4. Mai
 1947
+17. Juni
 1965
-1984
+2. Dezember 1984
+13. April
 1963
+2. August
 1962
+3. April
 1993
-1957
+18. Dezember 1957
+4. April
 1947
+14. April
 1993
 35
 
@@ -2725,6 +2654,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Uganda
 Ukraine
@@ -2741,18 +2672,54 @@ Zentralafrikanische Republik
 Zypern
 
 10. April
+1967 B
 10. August
-30. September
+1992 B
+30. September 1969 B
 14. Januar
+1954
 13. Oktober
+1992 B
 17. August
+1983 B
 1. April
+1947 B
 25. April
+1972 B
 9. August
+1946
 1. März
+1947
 13. März
+1980 B
 28. Juni
+1961 B
 17. Januar
+1961 B
+
+10. Mai
+1967
+9. September 1992
+30. Oktober
+1969
+13. Februar
+1954
+12. November 1992
+16. September 1983
+1. Mai
+1947
+25. Mai
+1972
+4. April
+1947
+4. April
+1947
+12. April
+1980
+28. Juli
+1961
+16. Februar
+1961
 
 *
 
@@ -2762,75 +2729,33 @@ b
 c
 d
 
-In-Kraft-Treten
-
-1967 B
-1992 B
-1969 B
-1954
-1992 B
-1983 B
-1947 B
-1972 B
-1946
-1947
-1980 B
-1961 B
-1961 B
-
-10. Mai
-9. September
-30. Oktober
-13. Februar
-12. November
-16. September
-1. Mai
-25. Mai
-4. April
-4. April
-12. April
-28. Juli
-16. Februar
-
-1967
-1992
-1969
-1954
-1992
-1983
-1947
-1972
-1947
-1947
-1980
-1961
-1961
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internet-Seite der
-Vereinigten Staaten von Amerika, Depositar für dieses Übereinkommen:
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Vereinigten
+Staaten von Amerika, Depositar für dieses Übereinkommen:
 http://www.state.gov/s/l/c9841.htm eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereinkommen auf Grund der
-Zugehörigkeit zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar.
-Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
+Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit
+zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
-Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 1. März 1947: In-Kraft-Treten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999
-ist das Übereinkommen seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
+ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
 9.März 1960: Ratifikation durch die Sozialistische Föderative Republik Jugoslawien.
 4. Febr. 2003: Die Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
 Tschechoslowakei: 18. April 1945: Unterzeichnung; 1. März 1947: Ratifikation;
 1. April 1947: In-Kraft-Treten.
 
 Vorbehalte und Erklärungen
-Schweiz. Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die
-Schweiz die folgende Erklärung ab:
+Schweiz
+Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die Schweiz
+die folgende Erklärung ab:
 Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerischen Behörden mit den Behörden des Fürstentums Liechtenstein vereinbart haben,
 dass das Abkommen ebenfalls auf das Fürstentum Liechtenstein Anwendung findet,
 solange der Vertrag vom 29. März 192318 über den Anschluss des Fürstentums
 Liechtenstein an das schweizerische Zollgebiet in Kraft steht.
+
 18
 
 36

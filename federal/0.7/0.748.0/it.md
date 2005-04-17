@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2004-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20040326/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20040326-it-pdf-a.pdf"
+version: "2005-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050418/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050418-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,11 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 31 agosto 2004)
+(Stato 19 luglio 2005)
 
 Preambolo
-Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le nazioni ed i popoli e che, per contro, qualsiasi abuso può diventare un pericolo per la
+Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
+nazioni ed i popoli e che, per contro, qualsiasi abuso può diventare un pericolo per la
 sicurezza generale,
 Considerato che è desiderabile evitare qualsiasi attrito e sviluppare, tra le nazioni ed
 i popoli, questa collaborazione da cui dipende la pace universale,
@@ -51,9 +52,10 @@ terrestri e le acque territoriali adiacenti poste sotto la sovranità, la signor
 
 RU 1971 1299; FF 1946 III 583 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
-Il presente testo della Convenzione è sostituito a quello in CS 13 569.
+Il presente testo della Conv. è sostituito a quello in CS 13 569.
 
 1
 
@@ -119,7 +121,7 @@ adotta tutte le misure necessarie nelle sue leggi o nei suoi regolamenti
 nazionali per obbligare ogni aeromobile immatricolato nel detto Stato o utilizzato da un vettore che ha la sede principale della sua azienda o la sua residenza permanente nel detto Stato a conformarsi a tale ordine. Ogni Stato
 contraente rende qualsiasi violazione di queste leggi o di questi regolamenti
 
-Introdotto dal Prot. del 10 mag. 1984, approvato dall'AF il 2 dic. 1985 e in vigore per la
+Introdotto dal Prot. del 10 mag. 1984, approvato dall’AF il 2 dic. 1985 e in vigore per la
 Svizzera dal 1° ott. 1998 (RU 2004 4000 3997; FF 1985 II 174).
 RS 0.120
 
@@ -154,8 +156,9 @@ siano osservate le norme della presente Convenzione e con la riserva del diritto
 Stato sorvolato di esigere un atterramento. Tuttavia, ogni Stato contraente si riserva
 il diritto di esigere, per ragioni di sicurezza di volo, che gli aeromobili coi quali si
 vogliono sorvolare regioni inaccessibili o prive d’impianti e servizi idonei di navigazione aerea, seguano la rotta prestabilita o ottengano un’autorizzazione speciale.
-Allorché detti aeromobili sono adibiti al trasporto di passeggeri, merci o posta, contro rimunerazione o in virtù di un contratto di locazione, all’infuori dei servizi aerei
-internazionali regolari, essi hanno anche il privilegio, riservate le disposizioni
+Allorché detti aeromobili sono adibiti al trasporto di passeggeri, merci o posta,
+contro rimunerazione o in virtù di un contratto di locazione, all’infuori dei servizi
+aerei internazionali regolari, essi hanno anche il privilegio, riservate le disposizioni
 dell’articolo 7, di imbarcare o di sbarcare passeggeri, merci o posta, con riserva del
 diritto dello Stato ove ha luogo l’imbarco o lo sbarco di imporre quelle norme, condizioni o limitazioni che giudicherà utili.
 Art. 6
@@ -170,7 +173,9 @@ Art. 7
 
 Cabotaggio
 
-Ogni Stato contraente ha il diritto di rifiutare agli aeromobili di un altro Stato contraente il permesso di imbarcare sul suo territorio passeggeri, posta o merci per trasportarli, contro rimunerazione o in virtù di un contratto di locazione, in un altro
+Ogni Stato contraente ha il diritto di rifiutare agli aeromobili di un altro Stato
+contraente il permesso di imbarcare sul suo territorio passeggeri, posta o merci per
+trasportarli, contro rimunerazione o in virtù di un contratto di locazione, in un altro
 3
 
 0.748.0
@@ -197,7 +202,10 @@ a)
 Ogni Stato contraente ha il diritto di limitare o vietare in modo uniforme, per
 ragioni d’ordine militare o di sicurezza pubblica, il sorvolo di determinate
 zone del suo territorio da parte di aeromobili di altri Stati, purché non sia fatta alcuna distinzione in proposito tra i suoi aeromobili adibiti ai servizi aerei
-internazionali regolari e quelli degli altri Stati contraenti che esercitano servizi analoghi. Queste zone vietate avranno un’estensione e una posizione ragionevoli in modo da non intralciare inutilmente la navigazione aerea. La definizione delle zone vietate situate sul territorio di uno Stato contraente e
+internazionali regolari e quelli degli altri Stati contraenti che esercitano
+servizi analoghi. Queste zone vietate avranno un’estensione e una posizione
+ragionevoli in modo da non intralciare inutilmente la navigazione aerea. La
+definizione delle zone vietate situate sul territorio di uno Stato contraente e
 tutti i cambiamenti che potessero essere ulteriormente apportati saranno notificati, non appena possibile, agli altri Stati contraenti, come pure
 all’Organizzazione per l’Aviazione civile internazionale.
 
@@ -224,16 +232,17 @@ Atterramento su di un aeroporto doganale
 Salvo il caso in cui, ai sensi della presente Convenzione o in virtù di un’autorizzazione speciale, un aeromobile può attraversare il territorio di uno Stato contraente
 senza atterrarvi, ogni aeromobile che penetra sul territorio di uno Stato contraente
 deve, se i regolamenti di questo Stato lo esigono, atterrare su un aeroporto designato
-dal medesimo per subirvi la visita doganale o altre ispezioni. Detto aeromobile, lasciando il territorio di uno Stato contraente, deve partire da un aeroporto doganale
+dal medesimo per subirvi la visita doganale o altre ispezioni. Detto aeromobile,
+lasciando il territorio di uno Stato contraente, deve partire da un aeroporto doganale
 designato agli stessi fini. Le caratteristiche di tutti gli aeroporti doganali designati
-saranno pubblicate dallo Stato e comunicate all’Organizzazione per l’Aviazione ci4
+saranno pubblicate dallo Stato e comunicate all’Organizzazione per l’Aviazione
+4
 
 Aviazione civile internazionale
 
 0.748.0
 
-vile internazionale, istituita in virtù della parte seconda della presente Convenzione,
-per comunicazione a tutti gli altri Stati contraenti.
+civile internazionale, istituita in virtù della parte seconda della presente Convenzione, per comunicazione a tutti gli altri Stati contraenti.
 Art. 11
 
 Applicazione dei regolamenti aeronautici
@@ -260,15 +269,16 @@ Prescrizioni concernenti l’entrata e la licenza di partire
 
 Le leggi ed i regolamenti di uno Stato contraente che disciplinano, sul suo territorio,
 l’entrata o l’uscita di passeggeri, di equipaggi o di merci mediante aeromobili, come
-per esempio quelli che si applicano all’entrata, alla licenza di partire, all’immigrazione, ai passaporti, alle operazioni doganali e all’igiene, debbono essere osservati dai passeggeri, dagli equipaggi e per le merci, sia personalmente, sia dai terzi incaricati di agire per loro conto, al momento dell’entrata, dell’uscita o all’interno del
-territorio di detto Stato.
+per esempio quelli che si applicano all’entrata, alla licenza di partire, all’immigrazione, ai passaporti, alle operazioni doganali e all’igiene, debbono essere osservati dai passeggeri, dagli equipaggi e per le merci, sia personalmente, sia dai terzi
+incaricati di agire per loro conto, al momento dell’entrata, dell’uscita o all’interno
+del territorio di detto Stato.
 Art. 14
 
 Prevenzione della propagazione delle malattie
 
 Gli Stati contraenti convengono di prendere provvedimenti efficaci per prevenire la
 propagazione, occasionata dalla navigazione aerea, del colera, del tifo epidemico,
-del vaiuolo, della febbre gialla e della peste, come pure di qualsiasi altra malattia
+del vaiolo, della febbre gialla e della peste, come pure di qualsiasi altra malattia
 contagiosa che gli Stati contraenti crederanno utile di designare di volta in volta. A
 questo scopo, gli Stati contraenti si terranno in stretta relazione con le autorità incaricate di elaborare i regolamenti. internazionali sulle misure sanitarie applicabili agli
 aeromobili. Gli scambi di vedute non debbono ostacolare per nulla l’applicazione di
@@ -354,8 +364,11 @@ Rendiconti d’immatricolazione
 Ogni Stato contraente si impegna a fornire, se richiesto, a qualsiasi altro Stato contraente o all’Organizzazione per l’Aviazione civile internazionale, informazioni
 sull’immatricolazione e la proprietà di qualsiasi aeromobile immatricolato in detto
 Stato. Inoltre, ogni Stato contraente presenterà all’Organizzazione per l’Aviazione
-civile internazionale, secondo i regolamenti che questa ha facoltà di emanare, i rendiconti che diano tutte le possibili e precise informazioni sulla proprietà e sul controllo degli aeromobili immatricolati in questo Stato e normalmente adibiti alla navigazione aerea internazionale. L’Organizzazione per l’Aviazione civile internazionale, se richiesta, metterà le informazioni così ottenute a disposizione degli altri Stati
-contraenti.
+civile internazionale, secondo i regolamenti che questa ha facoltà di emanare, i
+rendiconti che diano tutte le possibili e precise informazioni sulla proprietà e sul
+controllo degli aeromobili immatricolati in questo Stato e normalmente adibiti alla
+navigazione aerea internazionale. L’Organizzazione per l’Aviazione civile internazionale, se richiesta, metterà le informazioni così ottenute a disposizione degli
+altri Stati contraenti.
 
 Capo IV: Provvedimenti intesi a facilitare la navigazione aerea
 Art. 22
@@ -391,7 +404,8 @@ bordo che si trovano nell’aeromobile appartenente ad uno Stato contraente al
 momento in cui giungono sul territorio di un altro Stato contraente e restano
 a bordo al momento della partenza da questo territorio, sono esenti da dazio,
 spese di visita o altre tasse del genere, tanto nazionali quanto locali. Questa
-esenzione non si applica ai quantitativi e agli oggetti scaricati, salvo disposizione contraria dei regolamenti doganali di questo Stato, i quali potranno esigere che detti quantitativi ed oggetti siano sottoposti a vigilanza doganale.
+esenzione non si applica ai quantitativi e agli oggetti scaricati, salvo disposizione contraria dei regolamenti doganali di questo Stato, i quali potranno
+esigere che detti quantitativi ed oggetti siano sottoposti a vigilanza doganale.
 b)
 
 Art. 25
@@ -412,9 +426,12 @@ Art. 26
 Inchiesta sugli infortuni
 
 In caso di infortunio sopravvenuto ad un aeromobile di uno Stato contraente, sul
-territorio di un altro Stato contraente, che abbia cagionato morti o feriti gravi, o abbia rivelato l’esistenza di gravi difetti tecnici dell’aeromobile o degli impianti e servizi di navigazione aerea, lo Stato nel quale si è prodotto l’infortunio aprirà
+territorio di un altro Stato contraente, che abbia cagionato morti o feriti gravi, o
+abbia rivelato l’esistenza di gravi difetti tecnici dell’aeromobile o degli impianti e
+servizi di navigazione aerea, lo Stato nel quale si è prodotto l’infortunio aprirà
 un’inchiesta sulle circostanze in cui si è prodotto l’infortunio, attenendosi, per quanto le sue leggi glielo permettano, alla procedura che potrà essere raccomandata
-dall’Organizzazione per l’Aviazione civile internazionale. Lo Stato nel quale l’aeromobile è immatricolato è autorizzato a mandare osservatori che assisteranno all’inchiesta e lo Stato che procederà all’inchiesta gliene comunicherà il rapporto e le conclusioni.
+dall’Organizzazione per l’Aviazione civile internazionale. Lo Stato nel quale l’aeromobile è immatricolato è autorizzato a mandare osservatori che assisteranno all’inchiesta e lo Stato che procederà all’inchiesta gliene comunicherà il rapporto e le
+conclusioni.
 Art. 27
 
 Esenzione da sequestro in caso di contestazione sui brevetti
@@ -441,7 +458,8 @@ b)
 
 Le disposizioni del paragrafo a) del presente articolo si applicano parimente
 all’immagazzinamento dei pezzi e del materiale di ricambio dell’aeromobile,
-come pure al diritto di utilizzare o di montare tali pezzi e materiale per la riparazione degli aeromobili di uno Stato contraente sul territorio di un altro
+come pure al diritto di utilizzare o di montare tali pezzi e materiale per la
+riparazione degli aeromobili di uno Stato contraente sul territorio di un altro
 Stato contraente, purché tutti questi pezzi di ricambio o materiale brevettati,
 in tal modo immagazzinati, non siano venduti o ceduti all’interno dello Stato
 contraente sul territorio del quale è penetrato l’aeromobile, o esportati a scopo commerciale fuori di tale Stato.
@@ -563,7 +581,8 @@ l’aeromobile è immatricolato.
 
 b)
 
-Ogni Stato contraente ha il diritto di non riconoscere, per la circolazione aerea al disopra del suo territorio, le patenti di abilitazione e le licenze conferite a un suo cittadino da un altro Stato contraente.
+Ogni Stato contraente ha il diritto di non riconoscere, per la circolazione
+aerea al disopra del suo territorio, le patenti di abilitazione e le licenze conferite a un suo cittadino da un altro Stato contraente.
 
 Aviazione civile internazionale
 
@@ -574,7 +593,10 @@ Art. 33
 Riconoscimento dei certificati e delle licenze
 
 I certificati di navigabilità le patenti di abilitazione e le licenze, rilasciati o resi validi
-dallo Stato contraente nel quale l’aeromobile è immatricolato, sono riconosciuti validi dagli altri Stati contraenti, purché le condizioni richieste per il rilascio o la convalidazione di queste patenti e licenze siano equivalenti o superiori ai requisiti minimi che potrebbero essere stabiliti in virtù della presente Convenzione.
+dallo Stato contraente nel quale l’aeromobile è immatricolato, sono riconosciuti
+validi dagli altri Stati contraenti, purché le condizioni richieste per il rilascio o la
+convalidazione di queste patenti e licenze siano equivalenti o superiori ai requisiti
+minimi che potrebbero essere stabiliti in virtù della presente Convenzione.
 Art. 34
 
 Libri di bordo
@@ -672,7 +694,8 @@ k)
 
 gli aeromobili in pericolo e le inchieste sugli infortuni;
 
-e, se ciò sembri appropriato, tutte le altre questioni concernenti la sicurezza, la regolarità e il buon funzionamento della navigazione aerea.
+e, se ciò sembri appropriato, tutte le altre questioni concernenti la sicurezza, la
+regolarità e il buon funzionamento della navigazione aerea.
 Art. 38
 
 Deroghe alle norme e ai procedimenti internazionali
@@ -826,8 +849,9 @@ Convenzione, alla data e nel luogo che fisserà il Consiglio interinale.
 
 14
 
-Emendato dal Prot. del 14 giu. 1954, approvato dall'AF il 12 mar. 1956 e entrato in vigore
-il 16 mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e entrato in
+vigore il 16 mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495
+ediz. ted.).
 
 Aviazione civile internazionale
 
@@ -848,18 +872,12 @@ Riunioni e votazioni
 
 a) 7 L’Assemblea si riunisce una volta almeno ogni tre anni ed è convocata dal
 Consiglio in tempo e luogo utili. Essa può tenere una sessione straordinaria
-in qualsiasi momento su convocazione dei Consiglio o su richiesta indirizzata al Segretariato generale da un numero di Stati contraenti pari al quinto almeno del numero totale di detti Stati.
-b)
-
-Tutti gli Stati contraenti hanno eguale diritto di farsi rappresentare alle riunioni dell’Assemblea e ciascuno di essi ha diritto ad un voto. I delegati rappresentanti gli Stati contraenti possono aggregarsi dei consiglieri tecnici, i
+in qualsiasi momento su convocazione dei Consiglio o su richiesta indirizzata al Segretariato generale da un numero di Stati contraenti pari al quinto
+almeno del numero totale di detti Stati.
+b) Tutti gli Stati contraenti hanno eguale diritto di farsi rappresentare alle riunioni dell’Assemblea e ciascuno di essi ha diritto ad un voto. I delegati rappresentanti gli Stati contraenti possono aggregarsi dei consiglieri tecnici, i
 quali possono partecipare alle riunioni, ma non hanno diritto di voto.
-
-c)
-
-Nelle riunioni dell’Assemblea è richiesta la maggioranza degli Stati contraenti per costituire il quorum. Salvo disposizione contraria della presente
-Convenzione, le decisioni dell’Assemblea sono prese alla maggioranza dei
-voti emessi.
-
+c) Nelle riunioni dell’Assemblea è richiesta la maggioranza degli Stati contraenti per costituire il quorum. Salvo disposizione contraria della presente Convenzione, le decisioni dell’Assemblea sono prese alla maggioranza dei voti
+emessi.
 Art. 49
 
 Poteri e obblighi dell’Assemblea
@@ -892,12 +910,12 @@ f)
 8
 
 verificare le spese ed approvare i conti dell’Organizzazione;
-Emendato dai Prot. del 14 giu. 1954, approvato dall'AF il 12 mar. 1956 (RU 1957 216; FF
-1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato dall'AF
-il 19 lug. 1963 ed entrato in vigore per la Svizzera l'11 set. 1975 (RU 1976 496, FF 1963
-II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
-Emendato dal Prot. del 14 giu. 1954, approvato dall'AF il 12 mar. 1956 e in vigore dal 12
-dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
+Emendato dai Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 (RU 1957 216;
+FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato
+dall’AF il 19 lug. 1963 ed entrato in vigore per la Svizzera l’11 set. 1975 (RU 1976 496,
+FF 1963 II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e in vigore dal
+12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
 
 15
 
@@ -955,18 +973,19 @@ Art. 51
 Presidente del Consiglio
 
 Il Consiglio elegge il suo Presidente per un periodo di tre anni. Il presidente è rieleggibile. Non ha diritto di voto. Il Consiglio elegge nel suo seno uno o più Vicepresidenti, i quali conservano il loro diritto di voto quando funzionano come Presidente.
-Il Presidente non è necessariamente scelto tra i rappresentanti dei membri del Consiglio ma, se uno di questi rappresentanti è eletto presidente, il suo, posto è con9
+Il Presidente non è necessariamente scelto tra i rappresentanti dei membri del Consiglio ma, se uno di questi rappresentanti è eletto presidente, il suo, posto è considera9
 
 16
 
-Emendato dal Prot. del 26 ott. 1990 e in vigore per la Svizzera dal 28 nov. 2002 (RU 2004
-4002).
+Emendato dal Prot. del 26 ott. 1990 e in vigore per la Svizzera dal 28 nov. 2002
+(RU 2004 4002).
 
 Aviazione civile internazionale
 
 0.748.0
 
-siderato vacante e lo Stato che egli rappresentava provvederà a sostituirlo. Le funzioni del Presidente sono le seguenti:
+to vacante e lo Stato che egli rappresentava provvederà a sostituirlo. Le funzioni del
+Presidente sono le seguenti:
 a)
 
 convocare il Consiglio, il Comitato dei Trasporti aerei e la Commissione di
@@ -1056,7 +1075,8 @@ nonché di ogni mancanza alle raccomandazioni o alle decisioni del Consiglio;
 k)
 
 render conto all’Assemblea di tutte le infrazioni alla presente Convenzione,
-nel caso in cui uno Stato contraente non prendesse tutti i provvedimenti appropriati, entro un termine ragionevole a contare dal momento in cui gli è
+nel caso in cui uno Stato contraente non prendesse tutti i provvedimenti
+appropriati, entro un termine ragionevole a contare dal momento in cui gli è
 stata segnalata l’infrazione;
 
 l)
@@ -1083,8 +1103,9 @@ Il Consiglio può:
 a)
 
 laddove fosse necessario e qualora l’esperienza ne dimostrasse l’utilità, creare, su base regionale o ad altro livello, delle sottocommissioni di trasporto
-aereo e designare gruppi di Stati o di imprese di trasporti aerei ai quali potrebbe rivolgersi allo scopo di facilitare il raggiungimento degli scopi della
-presente Convenzione;
+aereo e designare gruppi di Stati o di imprese di trasporti aerei ai quali
+potrebbe rivolgersi allo scopo di facilitare il raggiungimento degli scopi
+della presente Convenzione;
 
 b)
 
@@ -1094,8 +1115,9 @@ di potere in qualsiasi momento;
 
 c)
 
-dirigere le ricerche in tutti i campi del trasporto aereo e della navigazione aerea che abbiano un interesse internazionale, comunicare il risultato di queste
-ricerche agli Stati contraenti e facilitare gli scambi, tra questi Stati, delle informazioni in materia di trasporti aerei e di navigazione aerea;
+dirigere le ricerche in tutti i campi del trasporto aereo e della navigazione
+aerea che abbiano un interesse internazionale, comunicare il risultato di queste ricerche agli Stati contraenti e facilitare gli scambi, tra questi Stati, delle
+informazioni in materia di trasporti aerei e di navigazione aerea;
 
 d)
 
@@ -1116,12 +1138,11 @@ Art. 5610
 
 Nomina della Commissione
 
-La Commissione di Navigazione aerea è composta di quindici membri nominati dal
-Consiglio tra le persone proposte dagli Stati contraenti. Queste persone debbono
+La Commissione di Navigazione aerea è composta di diciannove membri nominati
+dal Consiglio tra le persone proposte dagli Stati contraenti. Queste persone debbono
 avere i titoli e le capacità come anche l’esperienza necessari per quanto concerne la
-conoscenza e la pratica delle questioni aeronautiche. Il Consiglio pregherà tutti gli
-Stati contraenti di sottoporgli i loro candidati. Il Presidente della Commissione di
-Navigazione aerea è nominato dal Consiglio.
+conoscenza e la pratica delle questioni aeronautiche. Il Consiglio invita tutti gli Stati
+contraenti a sottoporgli i loro candidati. Il Presidente della Commissione di Navigazione aerea è nominato dal Consiglio.
 Art. 57
 
 Funzioni della Commissione
@@ -1146,7 +1167,9 @@ Art. 58
 Nomina del personale
 
 Con riserva delle norme emanate dall’Assemblea e delle disposizioni della presente
-Convenzione, il Consiglio determina il modo di nomina e di cessazione dell’impiego, la formazione e le retribuzioni, le indennità e le condizioni di servizio del Segretario generale e degli altri membri del personale dell’Organizzazione, e può assumere cittadini di qualsiasi Stato contraente o far capo ai loro servigi.
+Convenzione, il Consiglio determina il modo di nomina e di cessazione dell’impiego, la formazione e le retribuzioni, le indennità e le condizioni di servizio del
+Segretario generale e degli altri membri del personale dell’Organizzazione, e può
+assumere cittadini di qualsiasi Stato contraente o far capo ai loro servigi.
 Art. 59
 
 Carattere internazionale del personale
@@ -1157,8 +1180,8 @@ delle loro funzioni.
 
 10
 
-Emendato dal Prot. del 7 lug. 1971, approvato dall'AF il 29 giu. 1972 e entrato in vigore
-per la Svizzera il 19 dic. 1974 (RU 1975 1551; FF 1971 II 1372).
+Emendato dal Prot. del 6 ott. 1989 e in vigore per la Svizzera il 18 apr. 2005
+(RU 2005 3335).
 
 19
 
@@ -1191,7 +1214,8 @@ Art. 62
 Sospensione dal diritto di voto
 
 L’Assemblea può sospendere dal diritto di voto in seno all’Assemblea o al Consiglio
-quegli Stati che non soddisfano, entro un termine ragionevole, ai loro obblighi finanziari verso l’Organizzazione.
+quegli Stati che non soddisfano, entro un termine ragionevole, ai loro obblighi
+finanziari verso l’Organizzazione.
 Art. 63
 
 Spese per le delegazioni e le altre rappresentanze
@@ -1205,8 +1229,9 @@ dell’Organizzazione.
 
 20
 
-Emendato dal Prot. del 14 giu. 1954, approvato dall'AF il 12 mar. 1956 e entrato in vigore
-dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e entrato in
+vigore dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495
+ediz. ted.).
 
 Aviazione civile internazionale
 
@@ -1224,8 +1249,9 @@ Art. 65
 
 Accordi con altri organismi internazionali
 
-Il Consiglio può, in nome dell’Organizzazione, conchiudere accordi con altri organismi internazionali allo scopo di provvedere a dei servizi comuni, addivenire ad intese circa il personale e, col consenso dell’Assemblea, addivenire ad altri accordi per
-facilitare i lavori dell’Organizzazione.
+Il Consiglio può, in nome dell’Organizzazione, conchiudere accordi con altri organismi internazionali allo scopo di provvedere a dei servizi comuni, addivenire ad
+intese circa il personale e, col consenso dell’Assemblea, addivenire ad altri accordi
+per facilitare i lavori dell’Organizzazione.
 Art. 66
 
 Funzioni relative ad altri accordi
@@ -1269,7 +1295,8 @@ Art. 68
 
 Designazione delle rotte e degli aeroporti
 
-Ogni Stato contraente può, con riserva delle disposizioni della presente Convenzione, designare la rotta da seguire sul suo territorio da qualsiasi servizio aereo internazionale, come pure gli aeroporti utilizzabili da detto servizio.
+Ogni Stato contraente può, con riserva delle disposizioni della presente Convenzione, designare la rotta da seguire sul suo territorio da qualsiasi servizio aereo
+internazionale, come pure gli aeroporti utilizzabili da detto servizio.
 Art. 69
 Miglioramento degli impianti e dei servizi di navigazione aerea
 Il Consiglio, se reputa che gli aeroporti o altri impianti e servizi di navigazione aerea
@@ -1291,7 +1318,8 @@ Art. 71
 
 Fornitura e manutenzione di impianti e servizi da parte del Consiglio
 
-Se uno Stato contraente ne fa domanda, il Consiglio può accettare di fornire, provvedere del personale necessario, mantenere ed amministrare tutti o parte degli aeroporti e degli altri impianti e servizi di navigazione aerea, compresi i servizi delle radiocomunicazioni e meteorologici che, sul territorio di detto Stato, sono necessari
+Se uno Stato contraente ne fa domanda, il Consiglio può accettare di fornire, provvedere del personale necessario, mantenere ed amministrare tutti o parte degli aeroporti e degli altri impianti e servizi di navigazione aerea, compresi i servizi delle
+radiocomunicazioni e meteorologici che, sul territorio di detto Stato, sono necessari
 all’esercizio sicuro, regolare, efficace ed economico dei servizi aerei internazionali
 degli altri Stati contraenti e può fissare delle tasse eque e ragionevoli per l’utilizzazione degli impianti e dei servizi forniti.
 Art. 72
@@ -1355,16 +1383,20 @@ Art. 77
 
 Organizzazioni d’esercizio in comune autorizzate
 
-Giusta la presente Convenzione nulla si oppone a che due o più Stati contraenti costituiscano per il trasporto aereo, delle organizzazioni d’esercizio in comune o degli
-organismi internazionali d’esercizio, né di cumulare i loro servizi aerei lungo qualsiasi rotta o in qualsiasi regione. Tuttavia, tali organizzazioni o organismi e tali servizi cumulativi saranno sottoposti a tutte le disposizioni della presente Convenzione,
-comprese quelle che si riferiscono alla registrazione presso il Consiglio degli accordi
+Giusta la presente Convenzione nulla si oppone a che due o più Stati contraenti
+costituiscano per il trasporto aereo, delle organizzazioni d’esercizio in comune o
+degli organismi internazionali d’esercizio, né di cumulare i loro servizi aerei lungo
+qualsiasi rotta o in qualsiasi regione. Tuttavia, tali organizzazioni o organismi e tali
+servizi cumulativi saranno sottoposti a tutte le disposizioni della presente Convenzione, comprese quelle che si riferiscono alla registrazione presso il Consiglio degli
 23
 
 0.748.0
 
 Aviazione civile internazionale
 
-di cui si tratta. Il Consiglio fissa il modo in cui le disposizioni della presente Convenzione sulla nazionalità degli aeromobili saranno applicate agli aeromobili esercitati da organismi internazionali d’esercizio.
+accordi di cui si tratta. Il Consiglio fissa il modo in cui le disposizioni della presente
+Convenzione sulla nazionalità degli aeromobili saranno applicate agli aeromobili
+esercitati da organismi internazionali d’esercizio.
 Art. 78
 
 Atteggiamento del Consiglio
@@ -1386,7 +1418,9 @@ Art. 80
 
 Convenzioni di Parigi e dell’Avana
 
-Ogni Stato contraente si impegna a denunciare, non appena entrata in vigore la presente Convenzione, quella per il regolamento della navigazione aerea, firmata a Parigi il 13 ottobre 1919 o quella sul traffico aereo commerciale, firmata all’Avana il
+Ogni Stato contraente si impegna a denunciare, non appena entrata in vigore la
+presente Convenzione, quella per il regolamento della navigazione aerea, firmata a
+Parigi il 13 ottobre 1919 o quella sul traffico aereo commerciale, firmata all’Avana il
 20 febbraio 1928, qualora faccia parte dell’una o dell’altra di dette Convenzioni. La
 presente Convenzione sostituisce, per gli Stati contraenti, la Convenzione di Parigi e
 quella dell’Avana.
@@ -1416,7 +1450,8 @@ Aviazione civile internazionale
 
 svincolarsene. Qualora un’impresa di trasporti aerei appartenente ad uno Stato contraente abbia assunto tali obblighi incompatibili, lo Stato di cui ha la nazionalità si
 adopererà per ottenere immediatamente la cessazione di questi obblighi e, in ogni
-caso, li farà cessare non appena sarà giuridicamente possibile, dopo l’entrata in vigore della presente Convenzione.
+caso, li farà cessare non appena sarà giuridicamente possibile, dopo l’entrata in
+vigore della presente Convenzione.
 Art. 83
 
 Registrazione dei nuovi accordi
@@ -1461,7 +1496,7 @@ implicato. Nessun membro del Consiglio può votare quando il Consiglio esamina
 una controversia di cui esso è parte in causa. Con riserva dell’articolo 85, ogni Stato
 13
 
-Introdotto dal Prot. del 6 ott. 1980, approvato dall'AF il 26 nov. 1984 e in vigore per la
+Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
 Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
 
 25
@@ -1604,8 +1639,8 @@ Adesione alla Convenzione
 
 a)
 
-La presente Convenzione è aperta all’adesione degli Stati membri delle Nazioni Unite, degli Stati ad esse associati e degli Stati rimasti neutrali durante
-il presente conflitto mondiale.
+La presente Convenzione è aperta all’adesione degli Stati membri delle
+Nazioni Unite, degli Stati ad esse associati e degli Stati rimasti neutrali durante il presente conflitto mondiale.
 
 b)
 
@@ -1620,7 +1655,8 @@ Ammissione di altri Stati
 Riservata l’approvazione da parte di qualsiasi organizzazione internazionale generale creata dalle nazioni del mondo intero per preservare la pace, altri Stati che non
 siano quelli cui s’applicano gli articoli 91 e 92 a), potranno essere ammessi a partecipare alla presente Convenzione, mediante voto dei quattro quinti dell’Assemblea
 ed alle condizioni che quest’ultima potrà prescrivere, purché per ogni singolo caso
-ogni Stato invaso od aggredito durante la guerra attuale dallo Stato richiedente, abbia dato il suo consenso.
+ogni Stato invaso od aggredito durante la guerra attuale dallo Stato richiedente,
+abbia dato il suo consenso.
 Art. 94
 a)
 
@@ -1694,7 +1730,7 @@ aderiranno. La presente Convenzione sarà aperta alla firma a Washington (D.C.).
 
 18
 
-Emendato dal Prot. del 30 set. 1977, approvato dall'AF il 12 dic. 1979 e in vigore per la
+Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979 e in vigore per la
 Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 
 29
@@ -1703,7 +1739,7 @@ Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 
 Aviazione civile internazionale
 
-Campo di applicazione della convenzione il 26 marzo 2004
+Campo d'applicazione il 26 marzo 2004
 Stati partecipanti
 
 Ratificazione
@@ -2754,18 +2790,16 @@ Entrata in vigore
 1964
 1981
 
-Riserve e dichiarazioni vedi qui appresso
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. Il testo inglese può essere consultato sul sito internet degli Stati Uniti
-d’America, depositari di questa convenzione, http://www.state.gov/s/l/c9841.htm oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-Dal 4 apr. 1947 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong che faceva
-parte del territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997, dal 1° lug. 1997 la Convenzione è applicabile anche alla RAS
-Hong Kong.
-In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal 20 dic.
-1999 la Convenzione è applicabile alla Regione amministrativa speciale (RAS) di Macao.
+Riserve e dichiarazioni..
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. Il testo inglese può essere consultato sul sito internet degli Stati Uniti d’America,
+depositari di questa convenzione, http://www.state.gov/s/l/c9841.htm oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del
+territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong.
+In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal
+20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao.
 Cecoslovacchia: 18 apr. 1945: firma; 1° mar. 1947: ratifica; 1° apr. 1947: entrata in vigore.
 9 mar. 1960: ratifica della Repubblica socialista federale di Jugoslavia.
 4 feb. 2003: la Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
@@ -2773,9 +2807,10 @@ Cecoslovacchia: 18 apr. 1945: firma; 1° mar. 1947: ratifica; 1° apr. 1947: ent
 Riserve e dichiarazioni
 Svizzera. All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
 Svizzera ha fatto la seguente dichiarazione:
-«Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno convenuto con le autorità del Principato del Liechtenstein che la convenzione s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione doganale
-conchiuso il 29 marzo 192319 tra la Confederazione Svizzera e il Principato del
-Liechtenstein».
+«Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno
+convenuto con le autorità del Principato del Liechtenstein che la convenzione
+s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione
+doganale conchiuso il 29 marzo 192319 tra la Confederazione Svizzera e il Principato del Liechtenstein».
 
 19
 
