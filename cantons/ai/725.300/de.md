@@ -3,32 +3,35 @@ jurisdiction: "AI"
 number: "725.300"
 title: "Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege"
 lang: "de"
-version: "2004-04-25"
-source: "https://www.lexfind.ch/tolv/187766/de"
+version: "2005-04-24"
+source: "https://www.lexfind.ch/tolv/4167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1204"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-748
+725.300
 
 Einführungsgesetz
 zum Bundesgesetz
 über Fuss- und Wanderwege (EG FWG)
-vom 28. April 19961
+vom 28. April 1996 1
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 5, 6 und 13 des Bundesgesetzes über Fuss- und Wanderwege vom
 4. Oktober 1985 (FWG) sowie Art. 20 Abs. 1 der Kantonsverfassung vom
-24. Wintermonat 1872,2
+24. Wintermonat 1872, 2
 beschliesst:
+
 l. Planung und Verfahren
 Art. 1
 1
 
 Die Bezirke erlassen für ihr Gebiet einen Netzplan für die öffentlichen Fuss- und
-Wanderwege im Sinne von Art. 2 und 3 FWG und legen ihre Zweckbestimmung fest.
+Wanderwege im Sinne von Art. 2 und 3 FWG und legen ihre Zweckbestimmung
+fest.
 
 Fuss- und Wanderwegnetzpläne
 
@@ -43,24 +46,24 @@ Die Kriterien zur Abgrenzung sowie die Anforderungen bezüglich Ausbau und Unter
 
 Die Bezirke stimmen ihre Fuss- und Wanderwegnetze in Zusammenarbeit mit der
 kantonalen Fachstelle aufeinander ab.
-Art. 23
+Art. 2 3
 Die Fuss- und Wanderwegnetzpläne sind für die Behörden verbindlich und gelten
 durch die Öffentlicherklärung gemäss Art. 5 dieses Gesetzes auch für die Grundeigentümer.
 
-1 Mit Revisionen vom 26. April 1998, 30. April 2000 und 25. April 2004.
+1 Mit Revisionen vom 26. April 1998, 30. April 2000, 25. April 2004 und 24. April 2005.
 2 Ingress abgeändert durch LdsgB vom 25. April 2004.
 3 Abgeändert durch LdsgB vom 25. April 2004.
 
 Rechtswirkung
 der Pläne
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-748
+725.300
 
 2
 
-Art. 31
+Art. 3 1
 Verfahren
 
 1
@@ -74,31 +77,30 @@ zur Vorprüfung einzureichen.
 3
 
 Die Pläne im Sinne von Abs. 1 dieses Artikels sind vor dem Erlass während 30 Tagen öffentlich aufzulegen. Die Auflage ist zweimal öffentlich auszuschreiben. Zudem
-sind die betroffenen Grundeigentümer schriftlich zu benachrichtigen. Einspracheberechtigt ist jede im Kanton wohnhafte natürliche Person.
+sind die betroffenen Grundeigentümer * schriftlich zu benachrichtigen. Einspracheberechtigt ist jede im Kanton wohnhafte natürliche Person.
 4
 
 Der Bezirksrat entscheidet über die eingegangenen Einsprachen, die nicht gütlich
 bereinigt werden konnten.
-Art. 42
+Art. 4 2
 Planänderungen
 
 1
 
-Nachträgliche Änderungen der Fuss- und Wanderwegnetzpläne haben im Verfahren
-gemäss Art. 3 dieses Gesetzes zu erfolgen.
+Nachträgliche Änderungen der Fuss- und Wanderwegnetzpläne haben im Verfahren gemäss Art. 3 dieses Gesetzes zu erfolgen.
+
 2
 
 Bei geringfügigen Planänderungen kann von der öffentlichen Auflage im Sinne von
-Art. 3 Abs. 3 dieses Gesetzes abgesehen werden. Sie sind jedoch genehmigungspflichtig. Zudem sind die betroffenen Grundeigentümer schriftlich zu benachrichtigen.
-Das Einspracherecht gemäss Art. 3 dieses Gesetzes gilt sinngemäss.
+Art. 3 Abs. 3 dieses Gesetzes abgesehen werden. Sie sind jedoch genehmigungspflichtig. Zudem sind die betroffenen Grundeigentümer schriftlich zu benachrichtigen. Das Einspracherecht gemäss Art. 3 dieses Gesetzes gilt sinngemäss.
 II. Rechtliche Sicherung des Zuganges, Ersatz
 Art. 5
 Öffentlicherklärung
 
 1
 
-Der Bezirksrat hat gestützt auf die genehmigten Pläne die bereits bestehenden sowie die von der Bezirksgemeinde zum Bau beschlossenen Fuss- und Wanderwege
-als öffentlich zu erklären. Ebenso kann der Bezirksrat die Öffentlicherklärung von
+Der Bezirksrat hat gestützt auf die genehmigten Pläne die bereits bestehenden
+sowie die von der Bezirksgemeinde zum Bau beschlossenen Fuss- und Wanderwege als öffentlich zu erklären. Ebenso kann der Bezirksrat die Öffentlicherklärung von
 Fuss- und Wanderwegen nachträglich ändern und aufheben.
 2
 
@@ -107,29 +109,30 @@ Die Öffentlicherklärung oder dessen Änderung ist den betroffenen Grundeigent�
 
 Die öffentlichen Fuss- und Wanderwege dürfen im Rahmen ihrer Zweckbestimmung, ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften
 von jedermann unentgeltlich und ohne besondere Bewilligung benützt werden.
-Art. 63
+Art. 6 3
 Entschädigung
 
 1
 
 Für beim Erlass dieses Gesetzes bestehende Fuss- und Wanderwege wird keine
 Entschädigung ausgerichtet.
-1 Abgeändert (Abs. 3) durch VerwVG vom 30. April 2000. Abgeändert (Abs. 3 und 4) durch LdsgB
-vom 25. April 2004.
+1 Abgeändert (Abs. 3) durch VerwVG vom 30. April 2000. Abgeändert (Abs. 3 und 4) durch LdsgB vom
+25. April 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
-748
+725.300
 
 2
 
 Bei neuen Wegen, ausgenommen Bergwege, haben die betroffenen Grundeigentümer Anspruch auf eine einmalige angemessene Entschädigung, welche vom Bezirksrat festgesetzt wird.
 3
 
-Umstrittene Entschädigungsforderungen werden nach kantonalem Enteignungsgesetz beurteilt..
+Umstrittene Entschädigungsforderungen werden nach kantonalem Enteignungsgesetz beurteilt.
 Art. 7
 1
 
@@ -146,7 +149,7 @@ Kosten der Pflichtigen ausführen.
 
 Über die Ersatzpflicht bei Fuss- und Wanderwegen entscheiden die Bezirke.
 III. Erstellung und Unterhalt
-Art. 81
+Art. 8 1
 
 1
 
@@ -162,12 +165,11 @@ Unterhalt
 Fuss- und Wanderwege sind so anzulegen, dass sie die Bewirtschaftung der betroffenen Grundstücke möglichst wenig beeinträchtigen.
 3
 
-Werden an den Unterhalt von mit Fuss- und Wanderwegen belegten Strassen- oder
-Wegstrecken aufgrund anderer gesetzlicher Erlasse Unterhaltsbeiträge ausgerichtet, bleibt die Unterhaltspflicht bei den Beitragsempfängern.
+Werden an den Unterhalt von mit Fuss- und Wanderwegen belegten Strassen- oder Wegstrecken aufgrund anderer gesetzlicher Erlasse Unterhaltsbeiträge ausgerichtet, bleibt die Unterhaltspflicht bei den Beitragsempfängern.
 4
 
 Sind Fuss- und Wanderwege Teile von öffentlichen Strassen, verbleibt die Unterhaltspflicht beim Strasseneigentümer.
-Art. 92
+Art. 9 2
 Die Zuständigkeit für die Erstellung neuer oder den Ausbau bestehender öffentlicher
 Fuss- und Wanderwege obliegt den Bezirken der gelegenen Sache. Das Verfahren
 richtet sich sinngemäss nach der Strassen- und Baugesetzgebung.
@@ -176,15 +178,17 @@ Verfahren
 
 Art. 10
 Die Bezirke sind verpflichtet, die im Netzplan gemäss Art. 1 dieses Gesetzes enthaltenen öffentlichen Fuss- und Wanderwege als solche entsprechend den Weisungen
-des Bundes zu kennzeichnen. Die Eigentümer von Grundstücken haben die Anbringung der notwendigen Kennzeichnungen und Wegweiser zu dulden, wobei die Wünsche der betroffenen Grundeigentümer nach Möglichkeit zu berücksichtigen sind.
+des Bundes zu kennzeichnen. Die Eigentümer von Grundstücken haben die Anbringung der notwendigen Kennzeichnungen und Wegweiser zu dulden, wobei die
+Wünsche der betroffenen Grundeigentümer nach Möglichkeit zu berücksichtigen
+sind.
 1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
 2 Abgeändert durch LdsgB vom 25. April 2004.
 
 Kennzeichnung
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-748
+725.300
 
 4
 
@@ -193,8 +197,7 @@ Art. 11
 Kennzeichnung
 und des Unterhaltes
 
-Die Bezirke können den Unterhalt und die Kennzeichnung der öffentlichen Fuss- und
-Wanderwege Privaten, Fachorganisationen oder Vereinigungen übertragen.
+Die Bezirke können den Unterhalt und die Kennzeichnung der öffentlichen Fussund Wanderwege Privaten, Fachorganisationen oder Vereinigungen übertragen.
 
 Einfriedungen
 
@@ -202,6 +205,7 @@ Einfriedungen
 
 Art. 12
 Die Anstösser sind berechtigt, längs den öffentlichen Fuss- und Wanderwegen Einfriedungen zu erstellen und zu unterhalten.
+
 2
 
 Wo die Sicherheit es erfordert, werden bei Fuss- und Wanderwegen die notwendigen Sicherungen in der Regel durch den Bezirk erstellt und unterhalten.
@@ -216,7 +220,7 @@ Dienen Fuss- und Wanderwege auch anderen Nutzungen oder speziellen Interessen (w
 2
 
 Die Beiträge werden vom Bezirksrat festgesetzt. Das Verfahren wird in der Verordnung geregelt.
-Art. 141
+Art. 14 1
 Kantonsbeiträge
 
 1
@@ -232,7 +236,7 @@ Grossen Rat festgelegt. Die Aufteilung auf die Bezirke erfolgt aufgrund der Wegl
 
 Weitere Einzelheiten werden in der Verordnung geregelt.
 V. Besondere Bestimmungen
-Art. 152
+Art. 15 2
 
 Aufsicht
 
@@ -241,22 +245,22 @@ Die Aufsicht über die Fuss- und Wanderwege obliegt dem Bau- und Umweltdeparteme
 1 Abgeändert durch Strassengesetz vom 26. April 1998 (Inkrafttreten: 1. Januar 1999).
 2 Abgeändert durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 5
 
-748
+725.300
 
-Art. 161
+Art. 16 1
 Die kantonale Fachstelle für Fuss- und Wanderwege im Sinne von Art. 13 FWG wird
 durch das Bau- und Umweltdepartement bezeichnet.
 
 Fachstelle
 
-Art. 172
-Art. 18
+Art. 17 2
+Art. 18 3
 1
 
-Wer gegen dieses Gesetz oder darauf abgestützte Verordnungen oder Verfügungen verstösst, wird mit Haft oder Busse bestraft.
+Wer gegen dieses Gesetz oder darauf abgestützte Verordnungen oder Verfügungen verstösst, wird mit Busse bestraft.
 
 Strafbestimmungen
 
@@ -275,12 +279,13 @@ der 2. Entwurf des Wanderwegnetzplanes (1:25’000) als Übergangsregelung verbi
 
 Übergangsbestimmungen
 
-Art. 213
+Art. 21 4
 Der Grosse Rat bestimmt nach Annahme durch die Landsgemeinde das Inkrafttreten dieses Gesetzes.
 Inkrafttreten: 15. Juli 1996 (Beschluss des Grossen Rates vom 17. Juni 1996)
 
 1 Abgeändert durch LdsgB vom 25. April 2004.
 2 Aufgehoben durch VerwVG vom 30. April 2000.
-3 Abgeändert durch LdsgB vom 25. April 2004.
+3 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007).
+4 Abgeändert durch LdsgB vom 25. April 2004.
 
 Inkrafttreten
