@@ -4,31 +4,30 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convenzione doganale del 6 dicembre 1961 concernente libretti A.T.A. per l'ammissione temporanea delle merci (Convenzione A.T.A.) (con All.)"
 lang: "it"
-version: "2002-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20021218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20021218-it-pdf-a.pdf"
+version: "2005-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20050425/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20050425-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.631.244.57
+
 Convenzione doganale
 concernente libretti A.T.A.
 per l’ammissione temporanea delle merci
-
-0.631.244.57
-
 (convenzione A.T.A.)
 Conchiusa a Bruxelles il 6 dicembre 1961
 Approvata dall’Assemblea federale il 7 marzo 19632
 Istrumento di ratificazione depositato dalla Svizzera il 30 luglio 1963
 Entrata in vigore per la Svizzera il 31 luglio 1963
 
-(Stato 5 agosto 2003)
+(Stato 24 maggio 2005)
 
 Preambolo
 I Governi firmatari della presente Convenzione,
 Riuniti dal Consiglio di Cooperazione Doganale e dalle Parti Contraenti
-dell’«Accordo generale su le Tariffe Doganali e il Commercio»3 (GATT) e col
+dell’«Accordo generale su le Tariffe Doganali e il Commercio» 3 (GATT) e col
 concorso dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la
 Cultura (UNESCO),
 Considerati i desideri dei rappresentanti del commercio internazionale e delle altre
@@ -41,13 +40,13 @@ Capo I
 Definizioni e riconoscimenti
 Art. 1
 Secondo la presente Convenzione, sono considerati:
-(a) «diritti d’importazione» i dazi doganali e tutti gli altri diritti e tasse esigibili
-a cagione dell’importazione, come anche le tasse interne che gravano sulle
-merci importate, escluse però le tasse e le imposizioni che non sono destinate a proteggere indirettamente i prodotti nazionali, oppure le tasse fiscali
+(a) «diritti d’importazione» i dazi doganali e tutti gli altri diritti e tasse esigibili a
+cagione dell’importazione, come anche le tasse interne che gravano sulle
+merci importate, escluse però le tasse e le imposizioni che non sono destinate
+a proteggere indirettamente i prodotti nazionali, oppure le tasse fiscali
 d’importazione;
-
 RU 1963 493; FF 1962 II 1177 ediz. ted. 1161 ediz. franc.
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
 Art. 1 del DF del 7 mar. 1963 (RU 1963 459).
@@ -62,15 +61,15 @@ RS 0.632.21
 Ordinamento generale
 
 (b) «ammissione temporanea» l’importazione temporanea in franchigia secondo
-le condizioni stabilite dalle Convenzioni di cui all’Articolo 3 della presente
-o da leggi e regolamenti del paese d’importazione;
+le condizioni stabilite dalle Convenzioni di cui all’Articolo 3 della presente o
+da leggi e regolamenti del paese d’importazione;
 (c) «transito» il trasporto delle merci da un ufficio doganale all’altro sempre sul
 territorio della medesima Parte Contraente secondo le condizioni, le leggi e i
 regolamenti da essa stabiliti;
 (d) «libretto A.T.A.» (carnet A.T.A.) – (Admission Temporaire – Temporary
 Admission): il documento riprodotto nell’Allegato della presente Convenzione;
-(e) «associazione emittente» un’associazione riconosciuta dalle autorità doganali d’una Parte Contraente che emette i libretti A.T.A. nel territorio di detta
-Parte;
+(e) «associazione emittente» un’associazione riconosciuta dalle autorità doganali
+d’una Parte Contraente che emette i libretti A.T.A. nel territorio di detta Parte;
 (f) «associazione garante», un’associazione riconosciuta dalle autorità doganali
 di una Parte Contraente che fornisce la garanzia nel territorio di detta Parte,
 sulle somme di cui nell’Articolo 6 della presente Convenzione;
@@ -84,36 +83,37 @@ corrisponda a quello dei servizi prestati.
 Capo II
 Campo d’applicazione
 Art. 3
-1. Ciascuna Parte Contraente accetta, invece dei documenti doganali nazionali e
-della garanzia sugl’importi di cui all’Articolo 6, ogni libretto A.T.A., valido per il
-suo territorio e che sia stato rilasciato e impiegato secondo le condizioni stabilite
-nella presente Convenzione per le merci importate temporaneamente in applicazione:
+1. Ciascuna Parte Contraente accetta, invece dei documenti doganali nazionali e della
+garanzia sugl’importi di cui all’Articolo 6, ogni libretto A.T.A., valido per il suo
+territorio e che sia stato rilasciato e impiegato secondo le condizioni stabilite nella
+presente Convenzione per le merci importate temporaneamente in applicazione:
 (a) della Convenzione doganale concernente l’importazione temporanea di
 materiale professionale, conchiusa a Bruxelles l’8 giugno 19615;
-
+(b) della Convenzione concernente le agevolezze doganali per l’importazione di
+merci da esporre o impiegare in esposizioni, fiere, congressi e manifestazioni
+analoghe, conchiusa a Bruxelles l’8 giugno 19616
+semprechè essa faccia parte di dette Convenzioni.
 4
 5
+6
 
 2
 
 RS 0.631.121.2
 RS 0.631.244.54
+RS 0.631.244.56
 
 Conv. A.T.A.
 
 0.631.244.57
 
-(b) della Convenzione concernente le agevolezze doganali per l’importazione di
-merci da esporre o impiegare in esposizioni, fiere, congressi e manifestazioni
-analoghe, conchiusa a Bruxelles l’8 giugno 19616
-semprechè essa faccia parte di dette Convenzioni.
 2. Ciascuna Parte Contraente può, inoltre, accettare ogni libretto A.T.A., rilasciato e
 impiegato alle stesse condizioni, per l’importazione temporanea di merci in applicazione di altre convenzioni internazionali concernenti l’ammissione temporanea o per
 le operazioni d’ammissione temporanea svolte in applicazione di leggi e regolamenti
 nazionali.
 3. Ciascuna Parte Contraente può accettare per il transito ogni libretto A.T.A., rilasciato e impiegato alle stesse condizioni.
-4. Il libretto A.T.A. non può essere impiegato per l’importazione di merce destinata
-ad essere riparata o migliorata.
+4. Il libretto A.T.A. non può essere impiegato per l’importazione di merce destinata ad
+essere riparata o migliorata.
 
 Capo III
 Emissione e impiego dei libretti A.T.A.
@@ -121,9 +121,9 @@ Art. 4
 1. Le associazioni emittenti non possono concedere dei libretti A.T.A. con validità
 superiore ad un anno a contare dalla data di emissione. Esse indicano sulla copertina
 del libretto il nome dei paesi nei quali è valido e le rispettive associazioni garanti.
-2. Dopo la concessione del libretto A.T.A. non può più essere aggiunta nessuna
-merce sull’elenco indicato a tergo della copertina o sui fogli suppletivi allegati
-(elenco generale).
+2. Dopo la concessione del libretto A.T.A. non può più essere aggiunta nessuna merce
+sull’elenco indicato a tergo della copertina o sui fogli suppletivi allegati (elenco
+generale).
 Art. 5
 Il termine previsto per la riesportazione della merce non può superare il limite di
 validità del libretto A.T.A.
@@ -131,30 +131,28 @@ validità del libretto A.T.A.
 Capo IV
 Garanzia
 Art. 6
-1. Ogni associazione garante assicura, alle autorità doganali del territorio nel quale
-ha la sede, il pagamento dell’ammontare dei diritti d’importazione e d’altre somme
+1. Ogni associazione garante assicura, alle autorità doganali del territorio nel quale ha
+la sede, il pagamento dell’ammontare dei diritti d’importazione e d’altre somme
 esigibili in caso di violazione delle condizioni stabilite per l’ammissione temporanea
 o il transito di merci con libretti A.T.A. emessi dall’associazione emittente corrispondente. L’associazione garante risponde solidalmente col debitore per il pagamento di dette somme.
-6
-
-RS 0.631.244.56
-
+2. L’associazione garante non è tenuta al pagamento d’una somma maggiore del
+dieci per cento dell’ammontare dei diritti di importazione.
+3. Quando lo scarico del libretto A.T.A. sia stato concesso senza riserva dalle autorità
+doganali, queste non possono più esigere dall’associazione garante il pagamento delle
+somme menzionate al numero 1, per quanto concernono dette merci. Nondimeno, la
+garanzia dell’associazione può ancora essere fatta valere successivamente, se si
 3
 
 0.631.244.57
 
 Ordinamento generale
 
-2. L’associazione garante non è tenuta al pagamento d’una somma maggiore del
-dieci per cento dell’ammontare dei diritti di importazione.
-3. Quando lo scarico del libretto A.T.A. sia stato concesso senza riserva dalle autorità doganali, queste non possono più esigere dall’associazione garante il pagamento
-delle somme menzionate al numero 1, per quanto concernono dette merci. Nondimeno, la garanzia dell’associazione può ancora essere fatta valere successivamente,
-se si accertasse che lo scarico del libretto sia stato ottenuto per abuso o con frode,
-oppure che siano state violate le condizioni con le quali erano stati accordati
+accertasse che lo scarico del libretto sia stato ottenuto per abuso o con frode, oppure
+che siano state violate le condizioni con le quali erano stati accordati
 l’importazione temporanea o il transito.
-4. In nessun caso l’autorità doganale può esigere dall’associazione il pagamento
-delle somme menzionate al numero 1, quando il reclamo è avvenuto dopo un anno a
-contare dalla scadenza del libretto.
+4. In nessun caso l’autorità doganale può esigere dall’associazione il pagamento delle
+somme menzionate al numero 1, quando il reclamo è avvenuto dopo un anno a contare
+dalla scadenza del libretto.
 
 Capo V
 Sanazione dei libretti A.T.A.
@@ -165,19 +163,26 @@ dall’associazione garante nel termine di sei mesi dalla data in cui l’autori
 reclama il pagamento della somma menzionata all’Articolo 6, numero I.
 2. Se questa prova non è fornita nel termine prescritto, l’associazione garante deve
 depositare senz’indugio, o pagare temporaneamente queste somme. Il deposito o il
-pagamento diverrà definitivo dopo tre mesi dal giorno in cui è stato operato. Durante
-il decorso di questo termine, l’associazione garante può ancora fornire le prove di
-cui al numero precedente allo scopo d’ottenere la restituzione delle somme depositate o pagate.
+pagamento diverrà definitivo dopo tre mesi dal giorno in cui è stato operato. Durante il
+decorso di questo termine, l’associazione garante può ancora fornire le prove di cui al
+numero precedente allo scopo d’ottenere la restituzione delle somme depositate o
+pagate.
 3. Nei paesi in cui la legislazione non preveda l’ordinamento di deposito o di pagamento temporaneo di diritti d’importazione, le riscossioni fatte secondo le disposizioni del numero precedente sono considerate definitive; nondimeno le somme
-riscosse possono essere restituite, qualora nel termine di tre mesi a contare dal giorno del pagamento siano fornite le prove previste al numero 1.
+riscosse possono essere restituite, qualora nel termine di tre mesi a contare dal giorno
+del pagamento siano fornite le prove previste al numero 1.
 Art. 8
 1. La prova della riesportazione delle merci trattate con libretto A.T.A., è fornita dal
 certificato di riesportazione apposto sul libretto dalle autorità doganali del paese che
 ha accordato l’ammissione temporanea.
-2. Se non è certificato che le merci siano state riesportate conformemente al numero 1, le autorità doganali del paese d’importazione possono accettare anche a libretto
+2. Se non è certificato che le merci siano state riesportate conformemente al numero 1,
+le autorità doganali del paese d’importazione possono accettare anche a libretto
 scaduto, come prova di riesportazione:
 (a) le menzioni fatte sul libretto A.T.A. dalle autorità doganali di un’altra Parte
-Contraente per l’importazione o la reimportazione, oppure un certificato
+Contraente per l’importazione o la reimportazione, oppure un certificato delle
+stesse autorità fondato sulle annotazioni fatte su un tagliando staccato dal libretto stesso semprechè dette annotazioni si riferiscano a importazioni o
+reimportazioni che siano accertabilmente avvenute dopo la riesportazione per
+cui si deve fornire la prova;
+(b) qualsiasi altra dimostrazione che le merci si trovano fuori da questo paese.
 
 4
 
@@ -185,18 +190,13 @@ Conv. A.T.A.
 
 0.631.244.57
 
-delle stesse autorità fondato sulle annotazioni fatte su un tagliando staccato
-dal libretto stesso semprechè dette annotazioni si riferiscano a importazioni
-o reimportazioni che siano accertabilmente avvenute dopo la riesportazione
-per cui si deve fornire la prova;
-(b) qualsiasi altra dimostrazione che le merci si trovano fuori da questo paese.
 3. Nel caso che le autorità doganali d’una Parte Contraente dispensino dalla
 riesportazione talune merci ammesse temporaneamente e trattate con libretto A.T.A.,
 l’associazione garante è liberata dai suoi obblighi solo quando dette autorità hanno
 certificato nel libretto stesso l’avvenuta variazione.
 Art. 9
-Nei casi previsti nell’Articolo 8, numero 2, le autorità doganali si riservano il diritto
-di riscuotere una tassa sanatoria.
+Nei casi previsti nell’Articolo 8, numero 2, le autorità doganali si riservano il diritto di
+riscuotere una tassa sanatoria.
 
 Capo VI
 Disposizioni varie
@@ -206,28 +206,30 @@ presente Convenzione sono esenti da tasse, semprechè l’operazione avvenga in 
 ufficio o posto doganale durante le ore d’apertura normale.
 Art. 11
 Nel caso di distruzione, perdita o furto d’un libretto A.T.A. concernente delle merci
-che si trovano nel territorio di una Parte Contraente, le autorità doganali di detta
-Parte, su domanda dell’associazione emittente accettano, con riserva delle loro
+che si trovano nel territorio di una Parte Contraente, le autorità doganali di detta Parte,
+su domanda dell’associazione emittente accettano, con riserva delle loro
 condizioni, la sostituzione del libretto mediante un titolo che abbia la stessa validità.
 Art. 12
 1. L’obbligo di riesportare la merce ammessa temporaneamente è sospeso fin tanto
 che questa può essere riesportata in seguito a pignoramento, non però promosso da
 parte di privati.
 2. Le autorità doganali notificano, secondo le possibilità, all’associazione garante i
-pignoramenti da esse promossi o chiesti, di merci trattate con libretto A.T.A. garantito da questa associazione, e l’avvertono circa i provvedimenti che esse intendono
+pignoramenti da esse promossi o chiesti, di merci trattate con libretto A.T.A. garantito
+da questa associazione, e l’avvertono circa i provvedimenti che esse intendono
 adottare.
 Art. 13
 I libretti A.T.A. o parte di essi spediti alle associazioni garanti dalle associazioni
 corrispondenti straniere, dalle organizzazioni internazionali o dalle autorità doganali
 d’una Parte, sono ammessi in franchigia di diritti e tasse d’importazione, senza
+divieti nè restrizioni d’importazione. Agevolazioni analoghe sono concesse per
+l’esportazione.
+
 5
 
 0.631.244.57
 
 Ordinamento generale
 
-divieti nè restrizioni d’importazione. Agevolazioni analoghe sono concesse per
-l’esportazione.
 Art. 14
 I territori di Parti Contraenti, costituitesi in unione doganale od economica, possono
 essere considerati, per l’applicazione della presente Convenzione, come un solo
@@ -256,6 +258,9 @@ salvo decisione contraria, presso la sede di detto Consiglio.
 3. L’assemblea delle Parti Contraenti adotta il suo ordinamento interno. Le decisioni
 avvengono per maggioranza dei due terzi dei votanti.
 4. L’assemblea è in numero quando la maggioranza delle Parti è rappresentata.
+Art. 19
+1. Ogni controversia tra le Parti Contraenti, concernente l’interpretazione o l’applicazione della presente Convenzione, sarà al possibile composta mediante negoziato
+tra le Parti in litigio.
 
 6
 
@@ -263,10 +268,9 @@ Conv. A.T.A.
 
 0.631.244.57
 
-Art. 19
-1. Ogni controversia tra le Parti Contraenti, concernente l’interpretazione o l’applicazione della presente Convenzione, sarà al possibile composta mediante negoziato
-tra le Parti in litigio.
-2. Ogni controversia che non sia stata accomodata mediante negoziato sarà sottoposta, dalle Parti in causa, alle Parti Contraenti, riunite giusta le condizioni dell’Articolo 18, che l’esamineranno ed esprimeranno i loro pareri alfine di ricomporla.
+2. Ogni controversia che non sia stata accomodata mediante negoziato sarà sottoposta,
+dalle Parti in causa, alle Parti Contraenti, riunite giusta le condizioni dell’Articolo 18,
+che l’esamineranno ed esprimeranno i loro pareri alfine di ricomporla.
 3. Le Parti in litigio possono convenire a priori d’accettare i pareri delle Parti
 Contraenti.
 Art. 20
@@ -286,11 +290,18 @@ vigore.
 5. Gli istrumenti di ratificazione o di adesione saranno depositati presso il Segretario
 del Consiglio.
 Art. 21
-1. La presente Convenzione entra in vigore tre mesi dopo che cinque dei paesi, menzionati nel numero 1 dell’Articolo 20, l’abbiano firmata senza riserva di ratificazione oppure abbiano depositato il loro strumento di ratificazione o d’adesione.
+1. La presente Convenzione entra in vigore tre mesi dopo che cinque dei paesi, menzionati nel numero 1 dell’Articolo 20, l’abbiano firmata senza riserva di ratificazione
+oppure abbiano depositato il loro strumento di ratificazione o d’adesione.
 2. Per ciascun paese che la ratifichi, o vi aderisca, dopo che cinque paesi l’abbiano
 firmata senza riserva di ratificazione, oppure abbiano depositato i loro strumenti di
 ratificazione o di adesione, la presente Convenzione entra in vigore tre mesi dopo il
 deposito dello strumento di ratificazione o d’adesione.
+Art. 22
+1. La presente Convenzione è conchiusa per una durata illimitata. Ciascuna Parte
+Contraente potrà tuttavia disdirla in ogni momento a contare dall’entrata in vigore,
+stabilita conformemente all’Articolo 21.
+2. La disdetta deve essere notificata mediante istrumento, da depositare presso il
+Segretario del Consiglio.
 
 7
 
@@ -298,32 +309,26 @@ deposito dello strumento di ratificazione o d’adesione.
 
 Ordinamento generale
 
-Art. 22
-1. La presente Convenzione è conchiusa per una durata illimitata. Ciascuna Parte
-Contraente potrà tuttavia disdirla in ogni momento a contare dall’entrata in vigore,
-stabilita conformemente all’Articolo 21.
-2. La disdetta deve essere notificata mediante istrumento, da depositare presso il
-Segretario del Consiglio.
 3. La disdetta ha effetto sei mesi dopo che il Segretario del Consiglio ne abbia ricevuto l’istrumento.
 4. Se una Parte Contraente disdice la presente Convenzione giusta il numero 1, o fa
 una notificazione in applicazione degli Articoli 23, numero 2, lettera (b), o 25,
 numero 2, ogni libretto A.T.A. concesso prima dell’entrata in vigore della disdetta o
 notificazione resta valido e l’associazione garante ne risponde.
 Art. 23
-1. All’atto della firma o ratifica della presente Convenzione oppure nell’aderirvi o
-più tardi, ogni Stato che decide d’accettare i libretti A.T.A. nelle condizioni previste
-all’Articolo 3, numeri 2 e 3, lo notifica al Segretario del Consiglio precisando i casi
-in cui esso s’impegna ad accettarli e indicando la data in cui l’accettazione ha
-effetto.
+1. All’atto della firma o ratifica della presente Convenzione oppure nell’aderirvi o più
+tardi, ogni Stato che decide d’accettare i libretti A.T.A. nelle condizioni previste
+all’Articolo 3, numeri 2 e 3, lo notifica al Segretario del Consiglio precisando i casi in
+cui esso s’impegna ad accettarli e indicando la data in cui l’accettazione ha effetto.
 2. Altre notificazioni simili possono essere indirizzate al Segretario del Consiglio:
 (a) per estendere il campo d’applicazione delle notificazioni precedenti;
 (b) per restringere il campo d’applicazione delle notificazioni precedenti o per
 annullarle, tenuto conto delle disposizioni dell’Articolo 22 numero 4.0
 Art. 24
 1. Le Parti Contraenti riunite giusta l’Articolo 18 possono proporre degli emendamenti alla presente Convenzione.
-2. Il testo di ogni disegno d’emendamento è comunicato, dal Segretario del Consiglio, a tutte le Parti Contraenti, ai Governi di tutti gli Stati firmatari o aderenti, al
-Segretario Generale dell’Organizzazione delle Nazioni Unite e alle Parti Contraenti
-del GATT e all’UNESCO.
+2. Il testo di ogni disegno d’emendamento è comunicato, dal Segretario del Consiglio,
+a tutte le Parti Contraenti, ai Governi di tutti gli Stati firmatari o aderenti, al Segretario
+Generale dell’Organizzazione delle Nazioni Unite e alle Parti Contraenti del GATT e
+all’UNESCO.
 3. Nel termine di sei mesi a contare dalla data in cui è stato comunicato il testo del
 disegno d’emendamento, ogni Parte Contraente può far presente al Segretario del
 Consiglio:
@@ -334,20 +339,21 @@ condizioni d’accettazione.
 accettazione valendosi della disposizione del numero 3, lettera (b), essa può, per un
 periodo di nove mesi a contare dalla scadenza del termine di sei mesi previsto allo
 stesso numero, fare obiezione all’emendamento proposto.
-
-8
-
-Conv. A.T.A.
-
-0.631.244.57
-
 5. L’obiezione sollevata conformemente alle disposizioni dei numeri 3 e 4 equivale
 alla non accettazione dell’emendamento.
 6. Ove non fosse stata sollevata nessuna obiezione di cui ai numeri 3 e 4, l’emendamento è considerato accettato:
 (a) alla scadenza del termine indicato al numero 3;
 (b) se invece una o più parti avessero applicato la disposizione del numero 3,
 lettera (b), alla più vicina delle due date seguenti:
-(i) sei mesi dalla data in cui tutte le Parti Contraenti che hanno applicato
+8
+
+Conv. A.T.A.
+
+0.631.244.57
+
+(i)
+
+sei mesi dalla data in cui tutte le Parti Contraenti che hanno applicato
 detta disposizione hanno notificato l’accettazione al Segretario del
 Consiglio, semprechè le notificazioni delle altre Parti siano avvenute
 entro il termine di sei mesi prescritto al numero 3;
@@ -361,21 +367,24 @@ conformemente al numero 3, lettere (a) e (b). Esso comunicherà in seguito la de
 emendamenti in vigore alla data del deposito dell’istrumento.
 Art. 25
 1. Ogni paese, firmando senza riserva la presente Convenzione, depositando lo
-strumento di ratificazione o d’adesione, oppure in qualsiasi momento successivo,
-può dichiarare, mediante notificazione indirizzata al Segretario del Consiglio che la
+strumento di ratificazione o d’adesione, oppure in qualsiasi momento successivo, può
+dichiarare, mediante notificazione indirizzata al Segretario del Consiglio che la
 Convenzione è applicabile all’insieme o ad alcuni dei territori che rappresenta nelle
 faccende internazionali. La Convenzione sarà applicabile al territorio o ai territori
 menzionati nella notificazione, dopo tre mesi a contare dal giorno in cui questa sia
 pervenuta al Segretario del Consiglio, ma non prima dell’entrata in vigore della
 Convenzione per detto paese.
-2. Ogni paese che, in conformità del numero 1, abbia fatto una dichiarazione intesa
-ad estendere a un territorio da esso rappresentato nelle faccende internazionali gli
-effetti della presente Convenzione, potrà disdirla, rispetto a quel territorio, presso il
-Segretario del Consiglio, conformemente all’Articolo 22.
+2. Ogni paese che, in conformità del numero 1, abbia fatto una dichiarazione intesa ad
+estendere a un territorio da esso rappresentato nelle faccende internazionali gli effetti
+della presente Convenzione, potrà disdirla, rispetto a quel territorio, presso il Segretario del Consiglio, conformemente all’Articolo 22.
 Art. 26
-1. Ogni Stato può, nel firmare o ratificare la presente Convenzione oppure nell’aderirvi, o ancora dopo essere divenuto Parte Contraente, dichiarare mediante notificazione al Segretario del Consiglio che non accetta, secondo le condizioni previste
-nella Convenzione, i libretti A.T.A. per il traffico postale. Tale notificazione prende
-effetto dopo novanta giorni dal recapito.
+1. Ogni Stato può, nel firmare o ratificare la presente Convenzione oppure nell’aderirvi, o ancora dopo essere divenuto Parte Contraente, dichiarare mediante notificazione al Segretario del Consiglio che non accetta, secondo le condizioni previste nella
+Convenzione, i libretti A.T.A. per il traffico postale. Tale notificazione prende effetto
+dopo novanta giorni dal recapito.
+2. Ogni Parte Contraente che abbia significato una riserva secondo il numero 1, può
+revocarla, in ogni momento, mediante notificazione indirizzata al Segretario del
+Consiglio.
+3. Non è ammessa alcun’altra riserva circa la presente Convenzione.
 
 9
 
@@ -383,10 +392,6 @@ effetto dopo novanta giorni dal recapito.
 
 Ordinamento generale
 
-2. Ogni Parte Contraente che abbia significato una riserva secondo il numero 1, può
-revocarla, in ogni momento, mediante notificazione indirizzata al Segretario del
-Consiglio.
-3. Non è ammessa alcun’altra riserva circa la presente Convenzione.
 Art. 27
 Il Segretario del Consiglio notifica alle Parti Contraenti come anche a tutti i paesi
 firmatari e aderenti, al Segretario Generale delle Nazioni Unite e alle Parti
@@ -398,17 +403,17 @@ all’Articolo 21;
 (d) le notificazioni secondo l’Articolo 23;
 (e) gli emendamenti accettati e l’entrata in vigore conformemente all’Articolo 24;
 (f) le notificazioni ricevute secondo l’Articolo 25;
-(g) le dichiarazioni e notificazioni ricevute secondo l’Articolo 26 e la data per
-cui le riserve hanno effetto oppure sono levate.
+(g) le dichiarazioni e notificazioni ricevute secondo l’Articolo 26 e la data per cui
+le riserve hanno effetto oppure sono levate.
 Art. 28
 Giusta l’Articolo 102 della Carta delle Nazioni Unite, la presente Convenzione sarà
 registrata presso la Segreteria delle Nazioni Unite, su richiesta del Segretario del
 Consiglio.
 In fede di che, i plenipotenziari sottoscritti hanno firmato la presente Convenzione.
 Fatto a Bruxelles, il sei dicembre millenovecentosessantuno, nelle lingue inglese e
-francese, i cui testi fanno ugualmente fede, e in un solo esemplare depositato presso
-il Segretario del Consiglio, che trasmetterà una copia certificata conforme a tutti i
-paesi di cui all’Articolo 20, numero I.
+francese, i cui testi fanno ugualmente fede, e in un solo esemplare depositato presso il
+Segretario del Consiglio, che trasmetterà una copia certificata conforme a tutti i paesi
+di cui all’Articolo 20, numero I.
 (Seguono le firme)
 
 10
@@ -416,7 +421,6 @@ paesi di cui all’Articolo 20, numero I.
 Conv. A.T.A.
 
 0.631.244.57
-
 Allegato7
 
 7
@@ -433,23 +437,29 @@ doganale e transiti, 3003 Berna.
 
 Ordinamento generale
 
-Campo di applicazione dell’accordo il 1° ottobre 1990
+Campo d'applicazione il 25 aprile 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
 Algeria
+Andorra
 Australia*
 Austria
+Belarus
 Belgio
 Bulgaria
 Canada
-Cecoslovacchia
+Cina
+Hong Konga
 Cipro
 Corea (Sud)
+Croazia
 Cuba
 Côte d'Ivoire
 Danimarca*
@@ -457,7 +467,7 @@ Isole Faeröer
 Egitto
 Finlandia
 Francia
-Germania*
+Germania
 Giappone
 Grecia
 India
@@ -466,32 +476,31 @@ Irlanda*
 Islanda
 Israele
 Italia
+Lesotho
 Libano
+Liechtenstein
 Lussemburgo
+Macedonia
 Malaysia
 Malta
+Marocco
+Maurizio
+Messico
 Niger
-Nigeria
-Norvegia
-Nuova Zelanda*
-Paesi Bassi
-Antille olandesi
-Suriname
-Polonia*
-Portogallo
-Regno Unito*
-Gibilterra*
-Guernesey
 
 2 luglio
+2 settembre
 14 giugno
 20 maggio
+7 maggio
 22 febbraio
 31 luglio
 10 luglio
-21 dicembre
+27 agosto
+1° luglio
 25 ottobre
 4 aprile
+29 settembre
 24 settembre
 14 giugno
 14 aprile
@@ -508,36 +517,35 @@ Guernesey
 16 giugno
 25 agosto
 19 giugno
+10 maggio
 11 dicembre
+30 aprile
 10 giugno
+3 aprile
 13 giugno
 22 novembre
+19 novembre
+22 aprile
+13 novembre
 8 dicembre
-1° ottobre
-29 ottobre
-28 novembre
-17 gennaio
-17 gennaio
-17 gennaio
-19 luglio
-20 aprile
-19 luglio
-2 dicembre
-19 luglio
 
 12
 
 Entrata in vigore
 
 1973 A
+1998 A
 1967
 1963
+1998 A
 1966 A
 1964 A
 1972 A
-1962 A
+1993 A
+1997
 1976 A
 1978 A
+1994 A
 1963
 1962 F
 1965
@@ -554,32 +562,31 @@ Entrata in vigore
 1970 A
 1966 A
 1964
+1983 A
 1979 A
+1963
 1966 A
+1996 A
 1988 A
 1983 A
+1996 A
+1982 A
+2000 A
 1978 A
-1973 A
-1964 A
-1977 A
-1964 A
-1964 A
-1964 A
-1969 A
-1966
-1963
-1968 A
-1963 A
 
 2 ottobre
+1° dicembre
 14 settembre
 21 agosto
+5 agosto
 22 maggio
 1° novembre
 10 ottobre
-30 luglio
+25 novembre
+1° luglio
 25 gennaio
 4 luglio
+29 dicembre
 25 dicembre
 30 luglio
 15 luglio
@@ -596,32 +603,31 @@ Entrata in vigore
 16 settembre
 25 novembre
 20 settembre
+8 agosto
 11 marzo
+30 luglio
 10 settembre
+2 luglio
 13 settembre
 22 febbraio
+17 febbraio
+21 luglio
+14 febbraio
 8 marzo
-1° gennaio
-30 gennaio
-28 febbraio
-18 aprile
-18 aprile
-18 aprile
-19 ottobre
-20 luglio
-20 ottobre
-2 marzo
-20 ottobre
 
 1973
+1998
 1967
 1963
+1998
 1966
 1964
 1972
-1963
+1993
+1997
 1977
 1978
+1994
 1963
 1963
 1965
@@ -638,22 +644,17 @@ Entrata in vigore
 1970
 1966
 1964
+1983
 1980
+1963
 1966
+1996
 1988
 1984
+1997
+1982
+2001
 1979
-1974
-1965
-1978
-1964
-1964
-1964
-1969
-1966
-1963
-1969
-1963
 
 0.631.244.57
 
@@ -663,118 +664,178 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
-Hong Kong
+Nigeria
+Norvegia
+Nuova Zelanda*
+Paesi Bassi
+Antille olandesi
+Arubab
+Polonia*
+Portogallo
+Regno Unito*
+Gibilterra*
+Guernesey
 Isola di Man
 Jersey
+Repubblica Ceca
 Romania
 Senegal
 Serbia e Montenegro
 Singapore
+Slovacchia
+Slovenia
 Spagna
 Sri Lanka
 Stati Uniti*
 Sudafrica*
 Svezia
 Svizzera*
+Thailandia
 Tunisia
 Turchia*
 Ungheria
 
-14 dicembre
+1° ottobre
+29 ottobre
+28 novembre
+17 gennaio
+17 gennaio
+19 dicembre
+19 luglio
+20 aprile
+19 luglio
+2 dicembre
 19 luglio
 19 luglio
+19 luglio
+1° gennaio
 7 marzo
 14 ottobre
-5 marzo
+27 dicembre
 14 novembre
+5 febbraio
+23 novembre
 6 aprile
 14 luglio
 3 dicembre
 18 dicembre
 19 marzo
 30 aprile
+30 settembre
 10 marzo
 23 agosto
 22 novembre
 
-*
-
 Entrata in vigore
 
 1973 A
+1964 A
+1977 A
+1964 A
+1964 A
+1985
+1969 A
+1966
+1963
+1968 A
 1963 A
 1963 A
+1963 A
+1993 S
 1967 A
 1977 A
-1963 A
+2001 A
 1983 A
+1993 S
+1992 A
 1964
 1981 A
 1968 A
 1975 A
 1964
 1963
+1994 A
 1971 A
 1974 A
 1965 A
 
-14 marzo
+1° gennaio
+30 gennaio
+28 febbraio
+18 aprile
+18 aprile
+1° gennaio
+19 ottobre
+20 luglio
+20 ottobre
+2 marzo
 20 ottobre
 20 ottobre
+20 ottobre
+1° gennaio
 7 giugno
 14 gennaio
-30 luglio
+27 marzo
 14 febbraio
+5 febbraio
+23 febbraio
 7 luglio
 14 ottobre
 3 marzo
 18 marzo
 20 giugno
 30 luglio
+30 dicembre
 10 giugno
 23 novembre
 23 febbraio
 
 1974
+1965
+1978
+1964
+1964
+1986
+1969
+1966
+1963
+1969
 1963
 1963
+1963
+1993
 1967
 1978
-1963
+2002
 1984
+1993
+1993
 1964
 1981
 1969
 1976
 1964
 1963
+1994
 1971
 1974
 1966
 
-Riserve e dichiarazioni vedi qui appresso
+*
 
-Riserve e dichiarazioni
-Australia
-In applicazione dell’articolo 26 paragrafo 1, i libretti A.T.A. non saranno accettati,
-alle condizioni previste nella Convenzione per il traffico postale, salvo nei casi ove
-il libretto è accluso all’invio cui si riferisce.
-Danimarca
-1. La Convenzione non s’applica alla Groenlandia.
-2. Riguardo all’articolo 23, la Danimarca s’impegna ad accettare, con effetto al
-1° gennaio 1965, l’articolo 3 numeri 2 e 3 della Convenzione, con tuttavia le seguenti misure in riferimento al detto paragrafo 2:
-(a) per quanto concerne le merci importate temporaneamente in virtù d’altre
-convenzioni sull’ammissione temporanea: la Convenzione internazionale per
-facilitare l’importazione di campioni commerciali e di materiale pubblicitario, conchiusa a Ginevra il 7 novembre 19528;
-(b) per quanto concerne le merci importate temporaneamente in virtù delle leggi
-e prescrizioni danesi relative all’ammissione temporanea:
-l’importazione temporanea di costumi, decorazioni ecc. per riprese cinematografiche;
-8
-
-RS 0.631.244.52
+Riserve e dichiarazioni, vedi qui appresso.
+Dal 20 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
+1° lug. 1997.
+b Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l’autonomia interna in seno al Regno die Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
+a
 
 13
 
@@ -782,64 +843,71 @@ RS 0.631.244.52
 
 Ordinamento generale
 
+Riserve e dichiarazioni
+Australia
+In applicazione dell’articolo 26 paragrafo 1, i libretti A.T.A. non saranno accettati,
+alle condizioni previste nella Convenzione per il traffico postale, salvo nei casi ove il
+libretto è accluso all’invio cui si riferisce.
+Danimarca
+1. La Convenzione non s’applica alla Groenlandia.
+2. Riguardo all’articolo 23, la Danimarca s’impegna ad accettare, con effetto al
+1° gennaio 1965, l’articolo 3 numeri 2 e 3 della Convenzione, con tuttavia le seguenti
+misure in riferimento al detto paragrafo 2:
+(a) per quanto concerne le merci importate temporaneamente in virtù d’altre
+convenzioni sull’ammissione temporanea: la Convenzione internazionale per
+facilitare l’importazione di campioni commerciali e di materiale pubblicitario,
+conchiusa a Ginevra il 7 novembre 19528;
+(b) per quanto concerne le merci importate temporaneamente in virtù delle leggi e
+prescrizioni danesi relative all’ammissione temporanea:
+l’importazione temporanea di costumi, decorazioni ecc. per riprese cinematografiche;
 l’importazione temporanea di automobili da parte di persone domiciliate
 all’estero per uso temporaneo sugli autodromi;
-l’importazione temporanea di merci per prove o dimostrazioni, purchè si
-tratti d’un solo articolo o di merci la cui importazione ai fini della vendita
-appaia esclusa.
-Stati Uniti d’America
-Basandosi sul paragrafo 1 dell’articolo 26, il Governo degli Stati Uniti dichiara di
-non accettare, momentaneamente, i libretti A.T.A. per il traffico postale, alle condizioni previste nella Convenzione.
-In riferimento al paragrafo 1 dell’articolo 25, essi dichiarano altresì che la Convenzione s’estende all’insieme del territorio doganale degli Stati Uniti, comprendente
-anche il distretto di Colombia e Portorico.
+l’importazione temporanea di merci per prove o dimostrazioni, purchè si tratti
+d’un solo articolo o di merci la cui importazione ai fini della vendita appaia
+esclusa.
 Gibilterra
-In applicazione dell’articolo 1 lettere (e) e (f), la Camera del Commercio di Gibilterra è stata riconosciuta quale associazione emittente e garante. Giusta l’articolo 3
-della Convenzione, Gibilterra accetta i libretti A.T.A. per le seguenti operazioni
+In applicazione dell’articolo 1 lettere (e) e (f), la Camera del Commercio di Gibilterra
+è stata riconosciuta quale associazione emittente e garante. Giusta l’articolo 3 della
+Convenzione, Gibilterra accetta i libretti A.T.A. per le seguenti operazioni
 d’importazione temporanea:
-1. materiale professionale, 2. merci destinate ad esposizioni, fiere, congressi o manifestazioni analoghe, 3. campioni commerciali e 4. merci in transito. Il detto Stato
-non accetta l’impiego dei libretti A.T.A. nel traffico postale.
+1. materiale professionale, 2. merci destinate ad esposizioni, fiere, congressi o manifestazioni analoghe, 3. campioni commerciali e 4. merci in transito. Il detto Stato non
+accetta l’impiego dei libretti A.T.A. nel traffico postale.
 Irlanda
 In applicazione dell’articolo 26 paragrafo 1, i libretti A.T.A. non sono accettati nel
 traffico postale alle condizioni previste nella Convenzione.
 Nuova Zelanda
 La Nuova Zelanda s’impegna ad accettare i libretti A.T.A. giusta le disposizioni
 dell’articolo 23 della Convenzione, alle condizioni e nei casi seguenti:
-a)
 
-9
-10
-11
-12
+8
 
 14
 
-Merci importate temporaneamente giusta le Convenzioni seguenti:
-1. Convenzione doganale relativa all’importazione temporanea di materiale professionale9 (Bruxelles, 8 giugno 1961);
-2. Convenzione doganale relativa alle agevolazioni per l’importazione di
-merci da esporre o impiegare in esposizioni, congressi o manifestazioni
-analoghe10 (Bruxelles, 8 giugno 1961);
-3. Convenzione doganale relativa all’importazione temporanea di materiale scientifico11 (Bruxelles, Il giugno 1968);
-4. Convenzione doganale relativa all’importazione temporanea di materiale pedagogico12 (Bruxelles, 8 giugno 1970);
-
-RS 0.631.244.54
-RS 0.631.244.56
-RS 0.631.242.011
-RS 0.631.242.012
-
-0.631.244.57
+RS 0.631.244.52
 
 Conv. A.T.A.
 
-5.
-6.
-7.
+0.631.244.57
 
-Convenzione internazionale per facilitare l’importazione di campioni
+a)
+
+Merci importate temporaneamente giusta le Convenzioni seguenti:
+1. Convenzione doganale relativa all’importazione temporanea di materiale
+professionale9 (Bruxelles, 8 giugno 1961);
+2. Convenzione doganale relativa alle agevolazioni per l’importazione di
+merci da esporre o impiegare in esposizioni, congressi o manifestazioni
+analoghe10 (Bruxelles, 8 giugno 1961);
+3. Convenzione doganale relativa all’importazione temporanea di materiale
+scientifico11 (Bruxelles, Il giugno 1968);
+4. Convenzione doganale relativa all’importazione temporanea di materiale
+pedagogico12 (Bruxelles, 8 giugno 1970);
+5. Convenzione internazionale per facilitare l’importazione di campioni
 commerciali e di materiale pubblicitario13 (Ginevra, 7 novembre 1952);
-Convenzione doganale relativa all’importazione temporanea di veicoli
+6. Convenzione doganale relativa all’importazione temporanea di veicoli
 stradali privati14 (Nuova York, 4 giugno 1954);
-Protocollo addizionale alla Convenzione sulle facilitazioni doganali in
-favore del turismo, relativo all’importazione di documenti e di materiale di propaganda turistica15 (Nuova York, 4 giugno 1954).
+7. Protocollo addizionale alla Convenzione sulle facilitazioni doganali in
+favore del turismo, relativo all’importazione di documenti e di materiale
+di propaganda turistica15 (Nuova York, 4 giugno 1954).
 
 b)
 
@@ -852,27 +920,52 @@ conformemente alle leggi e ai regolamenti vigenti in Nuova Zelanda, eccettuati:
 
 c)
 
-Operazioni di transito, come definite nell’articolo 1 (c) della Convenzione
-sul libretto A.T.A. per l’ammissione temporanea di merci.
+Operazioni di transito, come definite nell’articolo 1 (c) della Convenzione sul
+libretto A.T.A. per l’ammissione temporanea di merci.
 
 Polonia
 Giusta i paragrafi 2 e 3 dell’articolo 3, il Governo polacco dichiara di riconoscere,
 dall’entrata in vigore della Convenzione per la Polonia:
-1. i libretti A.T.A. secondo la Convenzione internazionale per facilitare l’importazione di campioni commerciali e di materiale pubblicitario conchiusa a Ginevra il
-7 novembre 195216;
+1. i libretti A.T.A. secondo la Convenzione internazionale per facilitare l’importazione di campioni commerciali e di materiale pubblicitario conchiusa a Ginevra il 7
+novembre 195216;
 2. i libretti A.T.A. concernenti le merci in transito.
-Regno Unito
-In applicazione dell’articolo 26 paragrafo 1, i libretti A.T.A. non sono accettati nel
-traffico postale.
-Sud Africa
-La Repubblica del Sud Africa s’impegna ad accettare i libretti A.T.A. conformemente alle disposizioni dell’articolo 23 della Convenzione, alle condizioni e nei casi
-seguenti:
 
+9
+10
+11
+12
 13
 14
 15
 16
 
+RS 0.631.244.54
+RS 0.631.244.56
+RS 0.631.242.011
+RS 0.631.242.012
+RS 0.631.244.52
+RS 0.631.251.4
+RS 0.631.250.211
+RS 0.631.244.52
+
+15
+
+0.631.244.57
+
+Ordinamento generale
+
+Regno Unito
+In applicazione dell’articolo 26 paragrafo 1, i libretti A.T.A. non sono accettati nel
+traffico postale.
+Stati Uniti
+Basandosi sul paragrafo 1 dell’articolo 26, il Governo degli Stati Uniti dichiara di non
+accettare, momentaneamente, i libretti A.T.A. per il traffico postale, alle condizioni
+previste nella Convenzione.
+In riferimento al paragrafo 1 dell’articolo 25, essi dichiarano altresì che la Convenzione s’estende all’insieme del territorio doganale degli Stati Uniti, comprendente
+anche il distretto di Colombia e Portorico.
+Sud Africa
+La Repubblica del Sud Africa s’impegna ad accettare i libretti A.T.A. conformemente
+alle disposizioni dell’articolo 23 della Convenzione, alle condizioni e nei casi seguenti:
 a)
 
 I libretti A.T.A. sono accettati dalla Repubblica del Sud Africa a contare dal
@@ -883,37 +976,20 @@ b)
 Poiché l’organismo garante dei libretti A.T.A. nella Repubblica del Sud
 Africa riconosce soltanto talune merci, i libretti A.T.A. sono accettati, giusta
 l’articolo 23 della Convenzione, unicamente per l’ammissione temporanea:
+1. delle merci di cui nella «Convenzione doganale relativa all’importazione
+temporanea di materiale professionale»17 (Bruxelles, 8 giugno 1961);
+2. delle merci di cui nella «Convenzione doganale relativa alle agevolazioni
+per l’importazione di merci da esporre o impiegare in esposizioni, congressi o manifestazioni analoghe»18 (Bruxelles, 8 giugno 1961);
+3. campioni commerciali appartenenti a persone domiciliate all’estero e
+importati per essere esposti o dimostrati nella Repubblica del Sud Africa,
+alfine di ottenere ordinazioni e successivamente riesportati.
+La Repubblica del Sud Africa ha già aderito alle Convenzioni doganali di cui
+nei capoversi b) 1 e 2.
 
-RS 0.631.244.52
-RS 0.631.251.4
-RS 0.631.250.211
-RS 0.631.244.52
-
-15
-
-0.631.244.57
-
-1.
-
-2.
-
-3.
-
-Ordinamento generale
-
-delle merci di cui nella «Convenzione doganale relativa all’importazione temporanea di materiale professionale»17 (Bruxelles, 8 giugno
-1961);
-delle merci di cui nella «Convenzione doganale relativa alle agevolazioni per l’importazione di merci da esporre o impiegare in esposizioni,
-congressi o manifestazioni analoghe»18 (Bruxelles, 8 giugno 1961);
-campioni commerciali appartenenti a persone domiciliate all’estero e
-importati per essere esposti o dimostrati nella Repubblica del Sud Africa, alfine di ottenere ordinazioni e successivamente riesportati.
-
-La Repubblica del Sud Africa ha già aderito alle Convenzioni doganali di
-cui nei capoversi b) 1 e 2.
 c)
 
-L’organismo garante e autorizzato a rilasciare libretti A.T.A. nella Repubblica del Sud Africa è l’Associazione della camera del commercio del Sud
-Africa.
+L’organismo garante e autorizzato a rilasciare libretti A.T.A. nella Repubblica
+del Sud Africa è l’Associazione della camera del commercio del Sud Africa.
 
 d)
 
@@ -924,10 +1000,6 @@ del Lesotho e nel Regno dello Swaziland.
 Svizzera
 La Convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso
 sarà vincolato alla Svizzera da un trattato d’unione doganale.
-Turchia
-Per quanto concerne l’articolo 26 della Convenzione, la Turchia non accetta
-l’impiego dei libretti A.T.A. nel traffico postale.
-
 17
 18
 
@@ -935,3 +1007,19 @@ l’impiego dei libretti A.T.A. nel traffico postale.
 
 RS 0.631.244.54
 RS 0.631.244.56
+
+Conv. A.T.A.
+
+0.631.244.57
+
+Turchia
+Per quanto concerne l’articolo 26 della Convenzione, la Turchia non accetta l’impiego
+dei libretti A.T.A. nel traffico postale.
+
+17
+
+0.631.244.57
+
+18
+
+Ordinamento generale
