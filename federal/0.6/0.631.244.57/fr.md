@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour l'admission temporaire de marchandises (Convention A.T.A.) (avec annexe)"
 lang: "fr"
-version: "2002-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20021218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20021218-fr-pdf-a.pdf"
+version: "2005-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20050425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20050425-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,13 @@ Approuvée par l’Assemblée fédérale le 7 mars 19631
 Instrument de ratification déposé par la Suisse le 30 avril 1963
 Entrée en vigueur pour la Suisse le 30 juillet 1963
 
-(Etat le 5 août 2003)
+(Etat le 24 mai 2005)
 
 Préambule
 Les Etats signataires de la présente Convention,
 Réunis sous les auspices du Conseil de Coopération Douanière et des Parties Contractantes à l’Accord Général sur les Tarifs Douaniers et le Commerce2 (GATT) et
-avec le concours de l’Organisation des Nations Unies pour l’Education, la Science
-et la Culture (UNESCO),
+avec le concours de l’Organisation des Nations Unies pour l’Education, la Science et
+la Culture (UNESCO),
 Considérant les vœux exprimés par les représentants du commerce international et
 par d’autres milieux intéressés qui souhaitent voir faciliter l’accomplissement des
 formalités relatives à l’importation temporaire en franchise de marchandises,
@@ -42,10 +42,9 @@ Pour l’application de la présente Convention on entend:
 (a) par «droits à l’importation»: les droits de douane et tous autres droits et taxes
 perçus à l’importation ou à l’occasion de l’importation, ainsi que tous les
 droits d’accise et taxes intérieures dont sont passibles les marchandises importées, à l’exclusion toutefois des redevances et impositions qui sont limitées au coût approximatif des services rendus et qui ne constituent pas une
-
 RO 1963 476; FF 1962 II 1161
 1
-Art. 1er de l’AF du 7 mars 1963 (RO 1963 439)
+Art. 1 de l’AF du 7 mars 1963 (RO 1963 439)
 2
 RS 0.632.21
 
@@ -92,8 +91,7 @@ Convention A.T.A.
 
 0.631.244.57
 
-(a) la Convention douanière relative à l’importation temporaire de matériel
-professionnel, conclue à Bruxelles, le 8 juin 19614,
+(a) la Convention douanière relative à l’importation temporaire de matériel professionnel, conclue à Bruxelles, le 8 juin 19614,
 (b) la Convention douanière relative aux facilités accordées pour l’importation
 des marchandises destinées à être présentées ou utilisées à une exposition,
 une foire, un congrès ou une manifestation similaire, conclue à Bruxelles, le
@@ -168,22 +166,23 @@ régulière du carnet A.T.A.
 ce versement devient définitif à l’expiration d’un délai de trois mois à compter de la
 date de la consignation ou du versement. Pendant ce dernier délai, l’association garante peut encore, en vue de la restitution des sommes consignées ou versées, fournir
 les preuves prévues au paragraphe précédent.
-3. Pour les pays dont les lois et règlements ne prévoient pas la consignation ou le
-versement provisoire des droits à l’importation, les paiements qui seraient faits dans
-les conditions prévues au paragraphe précédent sont considérés comme définitifs,
+
 4
 
 Convention A.T.A.
 
 0.631.244.57
 
+3. Pour les pays dont les lois et règlements ne prévoient pas la consignation ou le
+versement provisoire des droits à l’importation, les paiements qui seraient faits dans
+les conditions prévues au paragraphe précédent sont considérés comme définitifs,
 mais leur montant est remboursé lorsque les preuves prévues au paragraphe 1 du
 présent Article sont fournies dans un délai de trois mois à partir de la date du paiement.
 Art. 8
 1. La preuve de la réexportation de marchandises importées sous le couvert d’un
 carnet A.T.A. est fourni par le certificat de réexportation apposé sur ce carnet par les
 autorités douanières du pays où les marchandises ont été importées temporairement.
-2. S’il n’a pas été certifié que les marchandises ont été réexportées, conformément.
+2. S’il n’a pas été certifié que les marchandises ont été réexportées, conformément
 au paragraphe 1 du présent Article, les autorités douanières du pays d’importation
 peuvent accepter comme preuve de la réexportation des marchandises, même après
 péremption du carnet:
@@ -205,7 +204,6 @@ Les visas des carnets A.T.A. utilisés dans les conditions prévues par la prés
 Convention, ne donnent pas lieu au paiement d’une rémunération pour les services
 des douanes lorsqu’il est procédé à cette opération dans les bureaux ou postes de
 douane et pendant les heures normales d’ouverture.
-
 5
 
 0.631.244.57
@@ -281,15 +279,16 @@ vue de son règlement.
 Art. 20
 1. Tout Etat membre du Conseil et tout Etat membre de l’Organisation des Nations
 Unies ou de ses institutions spécialisées peut devenir Partie Contractante à la présente Convention:
-(a) en la signant, sans réserve de ratification;
-(b) en déposant un instrument de ratification après l’avoir signée sous réserve de
-ratification; ou
+
 7
 
 0.631.244.57
 
 Régime général
 
+(a) en la signant, sans réserve de ratification;
+(b) en déposant un instrument de ratification après l’avoir signée sous réserve de
+ratification; ou
 (c) en y adhérant.
 2. La présente Convention est ouverte jusqu’au 31 juillet 1962, au siège du Conseil,
 à Bruxelles, à la signature des Etats visés au paragraphe 1 du présent Article. Après
@@ -304,7 +303,8 @@ Art. 21
 réserve de ratification ou ont déposé leur instrument de ratification ou d’adhésion.
 2. A l’égard de tout Etat qui signe la présente Convention sans réserve de ratification, qui la ratifie ou y adhère, après que cinq Etats ont soit signé la Convention sans
 réserve de ratification, soit déposé leur instrument de ratification ou d’adhésion, la
-présente Convention entre en vigueur trois mois après que ledit Etat a signé sans réserve de ratification ou déposé son instrument de ratification ou d’adhésion.
+présente Convention entre en vigueur trois mois après que ledit Etat a signé sans
+réserve de ratification ou déposé son instrument de ratification ou d’adhésion.
 Art. 22
 1. La présente Convention est conclue pour une durée illimitée. Toutefois, toute
 Partie Contractante peut la dénoncer à tout moment après la date de son entrée en
@@ -317,15 +317,16 @@ paragraphe 1 du présent Article ou fait une notification en application du para
 2 (b) de l’article 23 ou du paragraphe 2 de l’article 25 de la Convention, tout carnet
 A.T.A. délivré avant la date où cette dénonciation ou cette notification prend effet
 reste valable et l’association garante reste engagée.
-Art. 23
-1. Au moment de signer la présente Convention, de la ratifier ou d’y adhérer, ou à
-une date ultérieure, tout Etat qui décide d’accepter les carnets A.T.A. dans les conditions prévues aux paragraphes 2 et 3 de l’Article 3 de la présente Convention le
+
 8
 
 Convention A.T.A.
 
 0.631.244.57
 
+Art. 23
+1. Au moment de signer la présente Convention, de la ratifier ou d’y adhérer, ou à
+une date ultérieure, tout Etat qui décide d’accepter les carnets A.T.A. dans les conditions prévues aux paragraphes 2 et 3 de l’Article 3 de la présente Convention le
 notifie au Secrétaire Général du Conseil en précisant les cas dans lesquels il
 s’engage à accepter les carnets A.T.A. et en indiquant la date à laquelle cette acceptation prend effet.
 2. D’autres notifications similaires peuvent être adressées au Secrétaire Général du
@@ -355,28 +356,28 @@ comme n’ayant pas été accepté et reste sans effet.
 accepté à la date suivante:
 (a) lorsque aucune Partie Contractante n’a adressé de communication en application du paragraphe 3 (b) du présent Article, à l’expiration du délai de six
 mois visé à ce paragraphe 3;
-(b) lorsqu’une ou plusieurs Parties Contractantes ont adressé une communication en application du paragraphe 3 (b) du présent Article, à la plus rapprochée des deux dates suivantes:
-
 9
 
 0.631.244.57
 
 Régime général
 
-(i)
-
-date à laquelle toutes les Parties Contractantes ayant adressé une telle
+(b) lorsqu’une ou plusieurs Parties Contractantes ont adressé une communication en application du paragraphe 3 (b) du présent Article, à la plus rapprochée des deux dates suivantes:
+(i) date à laquelle toutes les Parties Contractantes ayant adressé une telle
 communication ont notifié au Secrétaire Général du Conseil qu’elles
-acceptent l’amendement recommandé, cette date étant toutefois reportée
-à l’expiration du délai de six mois visé au paragraphe 3 du présent Article si toutes les acceptations ont été notifiées antérieurement à cette expiration;
+acceptent l’amendement recommandé, cette date étant toutefois reportée à l’expiration du délai de six mois visé au paragraphe 3 du présent
+Article si toutes les acceptations ont été notifiées antérieurement à cette
+expiration;
 (ii) date d’expiration du délai de neuf mois visé au paragraphe 4 du présent
 Article.
 7. Tout amendement réputé accepté entre en vigueur six mois après la date à laquelle
 il est réputé accepté.
 8. Le Secrétaire Général du Conseil notifie le plus tôt possible à toutes les Parties
-Contractantes toute objection formulée conformément au paragraphe 3 (a) du présent Article ainsi que toute communication adressée conformément au paragraphe 3 (b). Il fait savoir ultérieurement à toutes les Parties Contractantes si la ou
-les Parties Contractantes qui ont adressé une telle communication élèvent une
-objection contre l’amendement recommandé ou si elles l’acceptent.
+Contractantes toute objection formulée conformément au paragraphe 3 (a) du présent
+Article ainsi que toute communication adressée conformément au paragraphe 3 (b).
+Il fait savoir ultérieurement à toutes les Parties Contractantes si la ou les Parties
+Contractantes qui ont adressé une telle communication élèvent une objection contre
+l’amendement recommandé ou si elles l’acceptent.
 9. Tout Etat qui ratifie la présente Convention ou y adhère est réputé avoir accepté
 les amendements entrés en vigueur à la date du dépôt de son instrument de ratification ou d’adhésion.
 Art. 25
@@ -395,14 +396,14 @@ ou y adhère, ou bien, après être devenu Partie Contractante à la Convention,
 au Secrétaire Général du Conseil qu’il n’accepte pas, dans les conditions prévues par
 la Convention, les carnets A.T.A. pour le trafic postal. Cette notification prend effet
 le quatre-vingt-dixième jour après qu’elle a été reçue par le Secrétaire Général.
-2. Toute Partie Contractante qui a formulé une réserve conformément au paragraphe
-1 du présent Article, peut à tout moment lever cette réserve par notification au Secrétaire Général du Conseil.
 10
 
 Convention A.T.A.
 
 0.631.244.57
 
+2. Toute Partie Contractante qui a formulé une réserve conformément au paragraphe
+1 du présent Article, peut à tout moment lever cette réserve par notification au Secrétaire Général du Conseil.
 3. Aucune autre réserve à la présente Convention n’est admise.
 Art. 27
 Le Secrétaire Général du Conseil notifie à toutes les Parties Contractantes ainsi
@@ -421,7 +422,7 @@ date de leur entrée en vigueur;
 la date à laquelle les réserves prennent effet ou celle à compter de laquelle
 elles sont levées.
 Art. 28
-Conformément à l’Article 102 de la Charte des Nations Unies, la présente Convention sera enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire Général du Conseil.
+Conformément à l’Article 102 de la Charte des Nations Unies6, la présente Convention sera enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire Général du Conseil.
 En foi de quoi, les plénipotentiaires soussignés ont signé la présente Convention.
 Fait à Bruxelles, le six décembre mil neuf cent soixante et un, en langues française et
 anglaise, les deux textes faisant également foi, en un seul exemplaire qui sera déposé
@@ -429,28 +430,33 @@ auprès du Secrétaire Général du Conseil qui en transmettra des copies certif
 conformes à tous les Etats visés au paragraphe 1 de l’Article 20 de la présente Convention.
 (Suivent les signatures)
 
+6
+
+RS 0.120
+
 11
 
 0.631.244.57
 
 Régime général
 
-Annexe 6
+Annexe 7
 
-6
+7
 
 12
 
 Nouvelle teneur approuvée par le Conseil fédéral le 19 avril 1989 (RO 1989 1812). Mise
-à jour selon la modification approuvée par le Conseil fédéral le 14 juin 2002 et en vigueur depuis le 18 déc. 2002 (RO 2003 2428). Le modèle de carnet A.T.A. peut être
-consulté auprès de la Direction générale des douanes, section Franchises douanières et
-transits, 3003 Berne.
+à jour selon la modification approuvée par le Conseil fédéral le 14 juin 2002 et en vigueur
+depuis le 18 déc. 2002 (RO 2003 2428). Le modèle de carnet A.T.A. peut être consulté
+auprès de la Direction générale des douanes, section Franchises douanières et transits,
+3003 Berne.
 
 0.631.244.57
 
 Convention A.T.A.
 
-Champ d’application de la convention le 7 août 2003
+Champ d’application le 25 avril 2005
 Etats parties
 
 Ratification
@@ -461,11 +467,15 @@ de ratification (Si)
 Afrique du Sud*
 Algérie
 Allemagne
+Andorre
 Australie*
 Autriche
+Bélarus
 Belgique
 Bulgarie
 Canada
+Chine
+Hong Konga
 Chypre
 Corée (Sud)
 Côte d’Ivoire
@@ -487,27 +497,27 @@ Islande
 Israël
 Italie
 Japon
+Lesotho
 Liban
+Liechtenstein
 Luxembourg
+Macédoine
 Malaisie
 Malte
-Mexique
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande*
-Pays-Bas
-Antilles néerlandaises
-Suriname
+Maroc
 
 18 décembre
 2 juillet
 15 octobre
+2 septembre
 14 juin
 20 mai
+7 mai
 22 février
 31 juillet
 10 juillet
+27 août
+1er juillet
 25 octobre
 4 avril
 14 juin
@@ -529,29 +539,29 @@ Suriname
 25 août
 19 juin
 1er août
+10 mai
 11 décembre
+30 avril
 10 juin
+3 avril
 13 juin
 22 novembre
-13 novembre
-8 décembre
-1er octobre
-29 octobre
-28 novembre
-17 janvier
-17 janvier
-17 janvier
+19 novembre
 
 Entrée en vigueur
 
 1975 A
 1973 A
 1965
+1998 A
 1967
 1963
+1998 A
 1966 A
 1964 A
 1972 A
+1993 A
+1997
 1976 A
 1978 A
 1962 Si
@@ -573,27 +583,27 @@ Entrée en vigueur
 1966 A
 1964
 1973 A
+1984 A
 1979 A
+1963
 1966 A
+1996 A
 1988 A
 1983 A
-2000 A
-1978 A
-1973 A
-1964 A
-1977 A
-1964 A
-1964 A
-1964 A
+1996 A
 
 18 mars
 2 octobre
 16 janvier
+1er décembre
 14 septembre
 21 août
+5 août
 22 mai
 1er novembre
 10 octobre
+25 novembre
+1er juillet
 25 janvier
 4 juillet
 30 juillet
@@ -615,27 +625,27 @@ Entrée en vigueur
 25 novembre
 20 septembre
 1er novembre
+8 août
 11 mars
+30 juillet
 10 septembre
+2 juillet
 13 septembre
 22 février
-14 février
-8 mars
-1er janvier
-30 janvier
-28 février
-18 avril
-18 avril
-18 avril
+17 février
 
 1976
 1973
 1966
+1998
 1967
 1963
+1998
 1966
 1964
 1972
+1993
+1997
 1977
 1978
 1963
@@ -657,19 +667,14 @@ Entrée en vigueur
 1966
 1964
 1973
+1983
 1980
+1963
 1966
+1996
 1988
 1984
-2001
-1979
-1974
-1965
-1978
-1964
-1964
-1964
-
+1997
 13
 
 0.631.244.57
@@ -683,126 +688,183 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
+Maurice
+Mexique
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande*
+Pays-Bas
+Antilles néerlandaises
+Arubab
 Pologne*
 Portugal
+République tchèque
 Roumanie
 Royaume-Uni*
 Gibraltar*
 Guernesey
-Hong Kong
 Ile de Man
 Jersey
 Sénégal
 Serbie-et-Monténégro
 Singapour
+Slovaquie
 Slovénie
 Sri Lanka
 Suède
 Suisse*
-Tchécoslovaquie
 Thaïlande
 Tunisie
 Turquie*
 
+22 avril
+13 novembre
+8 décembre
+1er octobre
+29 octobre
+28 novembre
+17 janvier
+17 janvier
+19 décembre
 19 juillet
 20 avril
+1er janvier
 7 mars
 19 juillet
 2 décembre
 19 juillet
-14 décembre
 19 juillet
 19 juillet
 14 octobre
-5 mars
+27 décembre
 14 novembre
+5 février
 23 novembre
 14 juillet
 19 mars
 30 avril
-21 décembre
 30 septembre
 10 mars
 23 août
 
 *
+a
+
+b
+
+14
 
 Entrée en vigueur
 
+1982 A
+2000 A
+1978 A
+1973 A
+1964 A
+1977 A
+1964 A
+1964 A
+1985
 1969 A
 1966
+1993 S
 1967 A
 1963
 1968 A
 1963 A
-1973 A
 1963 A
 1963 A
 1977 A
-1963 A
+2001 A
 1983 A
+1993 S
 1992 A
 1981 A
 1964
 1963
-1962 A
 1994 A
 1971 A
 1974 A
 
+21 juillet
+14 février
+8 mars
+1er janvier
+30 janvier
+28 février
+18 avril
+18 avril
+1er janvier
 19 octobre
 20 juillet
+1er janvier
 7 juin
 20 octobre
 2 mars
 20 octobre
-14 mars
 20 octobre
 20 octobre
 14 janvier
-30 juillet
+27 mars
 14 février
+5 février
 23 février
 14 octobre
 20 juin
-30 juillet
 30 juillet
 30 décembre
 10 juin
 23 novembre
 
+1982
+2001
+1979
+1974
+1965
+1978
+1964
+1964
+1986
 1969
 1966
+1993
 1967
 1963
 1969
 1963
-1974
 1963
 1963
 1978
-1963
+2002
 1984
+1993
 1993
 1981
 1964
-1963
 1963
 1994
 1971
 1974
 
 Réserves et déclarations, voir ci-après.
+Du 20 oct. 1963 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Au 1er janv. 1986, l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
+
+Convention A.T.A.
+
+0.631.244.57
 
 Réserves et déclarations
 Afrique du Sud
 La République d’Afrique du Sud s’engage à accepter les carnets A.T.A. conformément aux dispositions de l’article 23 de la Convention, aux conditions et dans les cas
 ci-après:
-
-7
-
-14
-
 a)
 
 Les carnets A.T.A. seront acceptés par la République d’Afrique du Sud à
@@ -815,31 +877,20 @@ du Sud n’étant disposé à couvrir que certaines marchandises, les carnets
 A.T.A. ne seront acceptés, conformément à l’article 23 de la Convention,
 que pour l’admission temporaire:
 1. des marchandises couvertes par la «Convention douanière relative à
-l’importation temporaire de matériel professionnel7» (Bruxelles, 8 juin
+l’importation temporaire de matériel professionnel8» (Bruxelles, 8 juin
 1961);
-
-RS 0.631.244.54
-
-Convention A.T.A.
-
-2.
-
-3.
-
-0.631.244.57
-
-des marchandises couvertes par la «Convention douanière relative aux
+2. des marchandises couvertes par la «Convention douanière relative aux
 facilités accordées pour l’importation des marchandises destinées à être
 présentées ou utilisées à une exposition, une foire, un congrès ou une
-manifestation similaire8» (Bruxelles, 8 juin 1961);
-des échantillons commerciaux qui appartiennent à une personne établie
+manifestation similaire9» (Bruxelles, 8 juin 1961);
+3. des échantillons commerciaux qui appartiennent à une personne établie
 à l’étranger et qui sont importés pour être présentés ou faire l’objet
 d’une démonstration en République d’Afrique du Sud, en vue de
 rechercher des commandes de marchandises qui seront expédiées de
 l’étranger.
-
 La République d’Afrique du Sud a déjà adhéré aux conventions douanières
 visées aux alinéas b) 1 et 2.
+
 c)
 
 L’organisme agréé à titre de garant et d’émetteur des carnets A.T.A. en République d’Afrique du Sud est l’Association des chambres de commerce
@@ -854,20 +905,29 @@ Royaume du Lesotho et le Royaume du Swaziland.
 Australie
 En application de l’article 26, paragraphe 1, les carnets A.T.A. ne seront pas acceptés dans les conditions prévues par la convention pour le trafic postal, sauf dans les
 cas où le carnet est attaché à l’envoi auquel il se rapporte.
-Danemark
-1. La convention ne s’applique pas au Groenland.
-2. En référence à l’article 23, le Danemark s’engage à accepter, avec effet au 1er janvier 1965, l’article 3, paragraphes 2 et 3 de la convention mais, pour le paragraphe 2
-dudit article 3, dans la mesure suivante:
 
 8
 9
 
+RS 0.631.244.54
+RS 0.631.244.56
+
+15
+
+0.631.244.57
+
+Régime général
+
+Danemark
+1. La convention ne s’applique pas au Groenland.
+2. En référence à l’article 23, le Danemark s’engage à accepter, avec effet au 1er janvier 1965, l’article 3, paragraphes 2 et 3 de la convention mais, pour le paragraphe 2
+dudit article 3, dans la mesure suivante:
 a.
 
 en ce qui concerne les marchandises qui sont importées temporairement en
 vertu d’autres conventions relatives à l’admission temporaire: la convention
 internationale pour faciliter l’importation des échantillons commerciaux et
-du matériel publicitaire, conclue à Genève le 7 novembre 19529;
+du matériel publicitaire, conclue à Genève le 7 novembre 195210;
 
 b.
 
@@ -878,72 +938,64 @@ vue d’un usage temporaire pour des prises de films cinématographiques;
 l’importation temporaire de véhicules automobiles qui sont importés par des
 personnes domiciliées à l’étranger pour être utilisés temporairement sur des
 champs de courses;
-
-RS 0.631.244.56
-RS 0.631.244.52
-
-15
-
-0.631.244.57
-
-Régime général
-
 l’importation temporaire de marchandises qui sont destinées à l’essai ou à la
 démonstration en supposant qu’il s’agit ou d’un seul article ou de marchandises qui ne peuvent être considérées comme étant importées dans un but de
 vente.
+
 Etats-Unis
 Se fondant sur le paragraphe 1 de l’article 26, le Gouvernement des Etats-Unis
 d’Amérique déclare ne pas accepter, pour le moment, les carnets A.T.A. pour le trafic postal, dans les conditions prévues par la convention.
 Se référant au paragraphe 1 de l’article 25, les Etats-Unis déclarent que la convention s’étend à l’ensemble du territoire douanier des Etats-Unis, qui comprend aussi
 le district de Columbia et Porto Rico.
 Gibraltar
-En application de l’article 1er, lettres (e) et (0, la Chambre de Commerce de Gibraltar a été agréée en qualité d’association émettrice et garante. Conformément à
-l’article 3 de la convention, Gibraltar accepte les carnets A.T.A. pour les opérations
-suivantes d’importation temporaire:
+En application de l’article 1, lettres (e) et (0, la Chambre de Commerce de Gibraltar
+a été agréée en qualité d’association émettrice et garante. Conformément à l’article 3
+de la convention, Gibraltar accepte les carnets A.T.A. pour les opérations suivantes
+d’importation temporaire:
 1. matériel professionnel, 2. marchandises destinées à être présentées à une exposition, une foire, un congrès ou une manifestation similaire, 3. échantillons commerciaux et 4. marchandises en transit. Gibraltar n’accepte pas l’utilisation des carnets
 A.T.A. dans le trafic postal.
 Irlande
 En application de l’article 26, paragraphe 1, les carnets A.T.A. ne sont pas acceptés
 dans le trafic postal dans les conditions prévues par la convention.
-Nouvelle-Zélande
-La Nouvelle-Zélande s’engage à accepter les carnets A.T.A. aux termes de l’article 23 de la Convention, aux conditions suivantes et dans les cas ci-après:
-a)
-
 10
-11
-12
 
 16
 
-Marchandises importées temporairement au titre des conventions suivantes:
-1. Convention douanière relative à l’importation temporaire de matériel
-professionnel10 (Bruxelles, 8 juin 1961)
-2. Convention douanière relative aux facilités accordées pour l’importation des marchandises destinées à être présentées ou utilisées à une
-exposition, une foire, un congrès ou une manifestation similaire11
-(Bruxelles, 8 juin 1961)
-3. Convention douanière relative à l’importation temporaire de matériel
-scientifique12 (Bruxelles, 11 juin 1968)
-4. Convention douanière relative à l’importation temporaire de matériel
-pédagogique13 (Bruxelles, 8 juin 1970)
-
-RS 0.631.244.54
-RS 0.631.244.56
-RS 0.631.242.011
+RS 0.631.244.52
 
 Convention A.T.A.
 
-5.
-6.
-7.
-
 0.631.244.57
 
-Convention internationale pour faciliter l’importation des échantillons
-commerciaux et du matériel publicitaire14 (Genève, 7 novembre 1952)
-Convention douanière relative à l’importation temporaire des véhicules
-routiers privés15 (New York, 4 juin 1954)
-Protocole additionnel à la Convention sur les facilités douanières en faveur du tourisme, relatif à l’importation de documents et de matériel de
-propagande touristique16 (New York, 4 juin 1954)
+Nouvelle-Zélande
+La Nouvelle-Zélande s’engage à accepter les carnets A.T.A. aux termes de l’article 23 de la Convention, aux conditions suivantes et dans les cas ci-après:
+
+11
+12
+13
+14
+15
+16
+17
+
+a)
+
+Marchandises importées temporairement au titre des conventions suivantes:
+1. Convention douanière relative à l’importation temporaire de matériel
+professionnel11 (Bruxelles, 8 juin 1961)
+2. Convention douanière relative aux facilités accordées pour l’importation des marchandises destinées à être présentées ou utilisées à une
+exposition, une foire, un congrès ou une manifestation similaire12
+(Bruxelles, 8 juin 1961)
+3. Convention douanière relative à l’importation temporaire de matériel
+scientifique13 (Bruxelles, 11 juin 1968)
+4. Convention douanière relative à l’importation temporaire de matériel
+pédagogique14 (Bruxelles, 8 juin 1970)
+5. Convention internationale pour faciliter l’importation des échantillons
+commerciaux et du matériel publicitaire15 (Genève, 7 novembre 1952)
+6. Convention douanière relative à l’importation temporaire des véhicules
+routiers privés16 (New York, 4 juin 1954)
+7. Protocole additionnel à la Convention sur les facilités douanières en faveur du tourisme, relatif à l’importation de documents et de matériel de
+propagande touristique17 (New York, 4 juin 1954)
 
 b)
 
@@ -959,12 +1011,26 @@ c)
 
 Opérations de transit, telles qu’elles sont définies à l’article 1 c) de la Convention sur le carnet A.T.A. pour l’admission temporaire de marchandises.
 
+RS 0.631.244.54
+RS 0.631.244.56
+RS 0.631.242.011
+RS 0.631.242.012
+RS 0.631.244.52
+RS 0.631.251.4
+RS 0.631.250.211
+
+17
+
+0.631.244.57
+
+Régime général
+
 Pologne
 Conformément aux paragraphes 2 et 3 de l’article 3, le Gouvernement polonais déclare qu’il reconnaîtra dès l’entrée en vigueur de la convention pour la Pologne:
 1.
 
 Les carnets A.T.A. selon la convention internationale pour faciliter l’importation des échantillons commerciaux et du matériel publicitaire conclue à
-Genève le 7 novembre 195217;
+Genève le 7 novembre 195218;
 
 2.
 
@@ -978,22 +1044,8 @@ La convention s’applique également à la Principauté de Liechtenstein, aussi
 Turquie
 En ce qui concerne l’article 26 de la convention, la Turquie n’acceptera pas l’utilisation des carnets A.T.A. dans le trafic postal.
 
-13
-14
-15
-16
-17
-
-RS 0.631.242.012
-RS 0.631.244.52
-RS 0.631.251.4
-RS 0.631.250.211
-RS 0.631.244.52
-
-17
-
-0.631.244.57
+18
 
 18
 
-Régime général
+RS 0.631.244.52
