@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050401-de-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 171.10
 
 (Parlamentsgesetz, ParlG)
-vom 13. Dezember 2002 (Stand am 15. März 2005)
+vom 13. Dezember 2002 (Stand am 1. November 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstabe g der Bundesverfassung1,
@@ -387,8 +387,8 @@ dem das beschuldigte Ratsmitglied angehört.
 genheit zur Stellungnahme.
 4 Wo es nach den Umständen des Falls gerechtfertigt erscheint, kann die Bundesver-
 
-sammlung ein beschuldigtes Ratsmitglied auch dann dem Bundesgericht überweisen, wenn der Fall der kantonalen Gerichtsbarkeit untersteht. In diesem Fall bezeichnet die Vereinigte Bundesversammlung eine ausserordentliche Bundesanwältin
-oder einen ausserordentlichen Bundesanwalt.
+sammlung ein beschuldigtes Ratsmitglied auch dann dem Bundesgericht überweisen, wenn der Fall der kantonalen Gerichtsbarkeit untersteht. In diesem Fall
+bezeichnet die Vereinigte Bundesversammlung eine ausserordentliche Bundesanwältin oder einen ausserordentlichen Bundesanwalt.
 Art. 18
 
 Aufhebung des Post- und Fernmeldegeheimnisses
@@ -708,9 +708,9 @@ Art. 33
 Einberufung
 
 1 Der Nationalrat und der Ständerat werden von ihren Büros einberufen.
-2 Die Vereinigte Bundesversammlung wird von der Koordinationskonferenz einbe-
+2 Die Vereinigte Bundesversammlung wird von der Koordinationskonferenz ein-
 
-rufen.
+berufen.
 3 Die Präsidentin oder der Präsident des Nationalrates oder, im Verhinderungsfall,
 
 die Präsidentin oder der Präsident des Ständerates ist verpflichtet, die Räte einzuberufen, wenn die Sicherheit der Bundesbehörden gefährdet ist oder der Bundesrat
@@ -1038,9 +1038,9 @@ Koordination zwischen den Kommissionen
 
 mit den Kommissionen des anderen Rates, die dieselben oder ähnliche Fragen
 bearbeiten.
-2 Die Informationsbeschaffung oder die Abklärung einer Frage kann in gemeinsa-
+2 Die Informationsbeschaffung oder die Abklärung einer Frage kann in gemein-
 
-men Sitzungen erfolgen oder einer Kommission übertragen werden.
+samen Sitzungen erfolgen oder einer Kommission übertragen werden.
 3 Die Geschäftsprüfungskommissionen und die Finanzkommissionen können den
 
 Geschäftsbericht und die Rechnung gemeinsam vorberaten.
@@ -1226,9 +1226,9 @@ Art. 61
 
 Bildung
 
-1 Die Fraktionen setzen sich zusammen aus den Ratsmitgliedern gleicher Parteizu-
+1 Die Fraktionen setzen sich zusammen aus den Ratsmitgliedern gleicher Partei-
 
-gehörigkeit.
+zugehörigkeit.
 2 Parteilose
 
 und Angehörige unterschiedlicher Parteien können, sofern sie eine
@@ -1271,9 +1271,9 @@ müssen allen Ratsmitgliedern offen stehen.
 2 Die Gruppen melden ihre Konstituierung und ihre Mitglieder den Parlamentsdiens-
 
 ten. Diese führen ein öffentliches Register der parlamentarischen Gruppen.
-3 Die parlamentarischen Gruppen erhalten, soweit möglich, administrative Arbeitser-
+3 Die parlamentarischen Gruppen erhalten, soweit möglich, administrative Arbeits-
 
-leichterungen und Sitzungszimmer.
+erleichterungen und Sitzungszimmer.
 4 Sie können nicht im Namen der Bundesversammlung auftreten.
 
 7. Kapitel: Parlamentsverwaltung
@@ -1535,9 +1535,9 @@ Kommission die Einreichung einer parlamentarischen Initiative oder eines Vorstos
 2 Anträge, die das Verfahren betreffen (Ordnungsanträge), müssen in der Regel
 
 sofort behandelt werden.
-3 Bis zur Gesamtabstimmung über einen Erlassentwurf kann mit einem Ordnungsan-
+3 Bis zur Gesamtabstimmung über einen Erlassentwurf kann mit einem Ordnungs-
 
-trag auf jede behandelte Frage Rückkommen verlangt werden. Auf den Eintretensbeschluss kann nicht zurückgekommen werden.
+antrag auf jede behandelte Frage Rückkommen verlangt werden. Auf den Eintretensbeschluss kann nicht zurückgekommen werden.
 4 Anträge, die von der Kommissionsmehrheit abgelehnt worden sind, können als
 
 Minderheitsanträge eingereicht werden.
@@ -2080,14 +2080,18 @@ Zusammenarbeit mit Bundesrat und Bundesverwaltung
 
 Ausarbeitung eines Erlassentwurfs notwendigen Rechts- und Sachauskünfte zu
 erhalten.
-2 Sie kann den Bundesrat beauftragen, zum Vorentwurf samt erläuterndem Bericht
-ein Vernehmlassungsverfahren durchzuführen.
+2 Sie gibt den Vorentwurf samt erläuterndem Bericht nach den Bestimmungen des
+
+Vernehmlassungsgesetzes vom 18. März 200512 in die Vernehmlassung.13
 3 Sie überweist ihren dem Rat unterbreiteten Bericht und Erlassentwurf gleichzeitig
 
 dem Bundesrat zur Stellungnahme innert einer angemessen gesetzten Frist.
-4 Beantragt der Bundesrat eine Änderung, so berät die Kommission die Stellung-
+12
+13
 
-nahme des Bundesrates vor der Beratung des Erlassentwurfes im Erstrat.
+SR 172.061
+Fassung gemäss Art. 12 Ziff. 1 des Vernehmlassungsgesetzes vom 18. März 2005,
+in Kraft seit 1. Sept. 2005 (SR 172.061).
 
 31
 
@@ -2095,6 +2099,9 @@ nahme des Bundesrates vor der Beratung des Erlassentwurfes im Erstrat.
 
 Bundesversammlung
 
+4 Beantragt der Bundesrat eine Änderung, so berät die Kommission die Stellung-
+
+nahme des Bundesrates vor der Beratung des Erlassentwurfes im Erstrat.
 Art. 113
 
 Fristverlängerung und Abschreibung
@@ -2153,17 +2160,18 @@ Ausarbeitung eines Erlassentwurfs
 1 Wird einer Initiative Folge gegeben, so wird diese gemäss Artikel 84 einem der
 
 Räte zur Erstbehandlung erneut zugewiesen.
-2 Für das weitere Verfahren gelten die Artikel 111–114 sinngemäss. Die Abschrei-
-
-bung einer Initiative bedarf der Zustimmung des anderen Rates. Beschliesst der
-Erstrat, auf den Entwurf der Kommission nicht einzutreten, oder lehnt er diesen in
-der Gesamtabstimmung ab, so kommt dies einer Abschreibung gleich.
 
 32
 
 171.10
 
 Parlamentsgesetz
+
+2 Für das weitere Verfahren gelten die Artikel 111–114 sinngemäss. Die Abschrei-
+
+bung einer Initiative bedarf der Zustimmung des anderen Rates. Beschliesst der
+Erstrat, auf den Entwurf der Kommission nicht einzutreten, oder lehnt er diesen in
+der Gesamtabstimmung ab, so kommt dies einer Abschreibung gleich.
 
 6. Kapitel: Verfahren bei Vorstössen
 1. Abschnitt: Allgemeines
@@ -2223,15 +2231,16 @@ Behandlung abgeschrieben wird.
 
 die Urheberin oder der Urheber aus dem Rat ausscheidet und nicht ein anderes
 Ratsmitglied während der ersten Woche der folgenden Session den Vorstoss aufnimmt.
-6 Interpellationen werden ohne Ratsbeschluss abgeschrieben, wenn der Rat sie nicht
-
-innert zwei Jahren nach ihrer Einreichung abschliessend behandelt hat.
 
 33
 
 171.10
 
 Bundesversammlung
+
+6 Interpellationen werden ohne Ratsbeschluss abgeschrieben, wenn der Rat sie nicht
+
+innert zwei Jahren nach ihrer Einreichung abschliessend behandelt hat.
 
 2. Abschnitt: Motion
 Art. 120
@@ -2290,15 +2299,15 @@ Kommission oder der Bundesrat können die Abschreibung einer Motion
 beantragen, wenn diese erfüllt ist oder in begründeten Fällen nicht aufrechterhalten
 werden soll.
 
-3 Die Abschreibung einer Motion bedarf der Zustimmung beider Räte, ausser sie
-
-bezieht sich auf Fragen der Organisation und des Verfahrens eines einzelnen Rates.
-
 34
 
 171.10
 
 Parlamentsgesetz
+
+3 Die Abschreibung einer Motion bedarf der Zustimmung beider Räte, ausser sie
+
+bezieht sich auf Fragen der Organisation und des Verfahrens eines einzelnen Rates.
 
 3. Abschnitt: Postulat
 Art. 123
@@ -2320,8 +2329,7 @@ Ablehnung des Postulates.
 3 Der
 
 Bundesrat erfüllt ein Postulat, indem er in einem separaten Bericht, im
-Geschäftsbericht oder in einer Botschaft zu einem Erlassentwurf der
-Bundesversammlung Bericht erstattet.
+Geschäftsbericht oder in einer Botschaft zu einem Erlassentwurf der Bundesversammlung Bericht erstattet.
 
 4 Ist ein Postulat nach zwei Jahren noch nicht erfüllt, so berichtet der Bundesrat der
 
@@ -2347,7 +2355,6 @@ abgelehnt hat.
 5 Eine Anfrage wird im Rat nicht behandelt; sie ist mit der Antwort des Bundesrates
 
 erledigt.
-
 35
 
 171.10
@@ -2453,9 +2460,9 @@ Gesamterneuerung
 1 Die Mitglieder des Bundesrates werden von der Vereinigten Bundesversammlung
 
 in der Session nach der Gesamterneuerung des Nationalrates gewählt.
-2 Die Sitze werden einzeln und nacheinander besetzt, in der Reihenfolge des Amtsal-
+2 Die Sitze werden einzeln und nacheinander besetzt, in der Reihenfolge des Amts-
 
-ters der bisherigen Amtsinhaberinnen oder Amtsinhaber. Sitze, für die bisherige
+alters der bisherigen Amtsinhaberinnen oder Amtsinhaber. Sitze, für die bisherige
 Mitglieder des Bundesrates kandidieren, werden zuerst besetzt.
 3 In den beiden ersten Wahlgängen können alle wählbaren Personen gewählt wer-
 
@@ -2720,9 +2727,9 @@ Art. 145
 
 Behandlung des Geschäftsberichts
 
-1 Die Bundespräsidentin oder der Bundespräsident vertritt den Bericht des Bundesra-
+1 Die Bundespräsidentin oder der Bundespräsident vertritt den Bericht des Bundes-
 
-tes über seine Geschäftsführung in den Räten.
+rates über seine Geschäftsführung in den Räten.
 2 Die Bundesversammlung genehmigt diesen Bericht in der Form eines einfachen
 
 Bundesbeschlusses.
@@ -2891,7 +2898,7 @@ wesentlichen Vorhaben sowie zu den Richt- und Leitlinien zum Mandat für bedeute
 informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben
 und über den Fortgang der Verhandlungen.
 3bis Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er einen internationalen Vertrag, für dessen Genehmigung die Bundesversammlung zuständig ist,
-vorläufig anwendet.12
+vorläufig anwendet.14
 4 Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsi-
 
 denten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren
@@ -2914,7 +2921,7 @@ Unterlagen zu erhalten.
 können von Personen und Amtsstellen ausserhalb der Bundesverwaltung
 Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der
 Oberaufsicht notwendig ist. Das Recht zur Zeugnisverweigerung nach Artikel 42 des
-Bundesgesetzes vom 4. Dezember 194713 über den Bundeszivilprozess ist sinngemäss anwendbar.
+Bundesgesetzes vom 4. Dezember 194715 über den Bundeszivilprozess ist sinngemäss anwendbar.
 
 3 Sie orientieren den Bundesrat vorgängig über Befragungen von Personen, die ihm
 
@@ -2923,9 +2930,9 @@ unterstellt sind. Sie hören den Bundesrat auf sein Verlangen vor der Auskunftse
 
 keinen Anspruch auf Einsichtnahme in Unterlagen, die der unmittelbaren Entscheidfindung des Bundesratskollegiums dienen oder die im Interesse des Staatsschutzes
 oder der Nachrichtendienste geheim zu halten sind.
-12
+14
 
-13
+15
 
 44
 
@@ -2964,6 +2971,26 @@ Personen als Zeuginnen oder Zeugen einzuvernehmen.
 3 Die Finanzdelegation erhält laufend und regelmässig sämtliche Beschlüsse des
 
 Bundesrates einschliesslich der Mitberichte.
+Art. 154a16
+
+Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation
+auf andere Verfahren und Abklärungen
+
+1 Disziplinaruntersuchungen
+
+oder Administrativuntersuchungen des Bundes, die
+Sachverhalte oder Personen betreffen, welche Gegenstand einer Untersuchung durch
+die Geschäftsprüfungsdelegation sind, dürfen nur mit Ermächtigung der Geschäftsprüfungsdelegation angehoben oder weitergeführt werden.
+
+2 Die Geschäftsprüfungsdelegation entscheidet über die Ermächtigung nach Anhö-
+
+rung des Bundesrates.
+3 Ist streitig, ob die Ermächtigung erforderlich ist, so bedarf es der Zustimmung von
+
+zwei Dritteln aller Mitglieder der Geschäftsprüfungsdelegation.
+4 Eine Untersuchung durch die Geschäftsprüfungsdelegation hindert die Durchfüh-
+
+rung von zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und Gerichtsverfahren in Strafsachen nicht.
 Art. 155
 
 Befragung und Zeugeneinvernahme durch die Delegationen
@@ -2976,12 +3003,24 @@ als Zeugin oder Zeuge zu äussern hat.
 
 halt auf andere Weise nicht hinreichend abklären lässt. Jede Person ist zur Ablegung
 des Zeugnisses verpflichtet.
+
+16
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
+(AS 2005 4793 4794; BBl 2004 1469 1477)
+
+45
+
+171.10
+
+Bundesversammlung
+
 3 Eine Person, gegen die sich eine Untersuchung ganz oder vorwiegend richtet, darf
 
 nur als Auskunftsperson befragt werden.
 4 Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunfts-
 
-personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 194714 über den Bundeszivilprozess..
+personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 194717 über den Bundeszivilprozess.
 5 Für die Protokollierung wird die Befragung von Personen auf einem Tonträger
 
 aufgenommen. Die Protokolle werden den befragten Personen zur Unterzeichnung
@@ -2997,19 +3036,9 @@ Stellung von Personen im Dienst des Bundes
 1 Personen im Dienst des Bundes sind verpflichtet, vollständig und wahrheitsgemäss
 
 Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
-14
-
-SR 273
-
-45
-
-171.10
-
-Bundesversammlung
-
 2 Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes
 
-vom 4. Dezember 194715 über den Bundeszivilprozess ist sinngemäss anwendbar.
+vom 4. Dezember 194718 über den Bundeszivilprozess ist sinngemäss anwendbar.
 3 Personen im Dienst des Bundes darf auf Grund ihrer wahrheitsgemässen Äusse-
 
 rungen gegenüber einer Kommission keinerlei Nachteil erwachsen. Infolge von
@@ -3041,6 +3070,18 @@ Umsetzung der Empfehlung.
 
 öffentlicht, sofern keine schützenswerten Interessen entgegenstehen.
 
+17
+18
+
+46
+
+SR 273
+SR 273
+
+171.10
+
+Parlamentsgesetz
+
 3. Kapitel: Vertretung des Bundesrates in der Bundesversammlung
 Art. 159
 
@@ -3063,20 +3104,9 @@ Teilnahme des Bundesrates an den Kommissionssitzungen
 
 oder zu welchen er Stellung genommen hat, nimmt in der Regel ein Mitglied des
 Bundesrates an den Kommissionssitzungen teil.
+2 Die Mitglieder des Bundesrates können sich im Einvernehmen mit der Kommis-
 
-15
-
-46
-
-SR 273
-
-171.10
-
-Parlamentsgesetz
-
-2 Die Mitglieder des Bundesrates können sich im Einvernehmen mit der Kommissi-
-
-onspräsidentin oder dem Kommissionspräsidenten durch Personen im Dienste des
+sionspräsidentin oder dem Kommissionspräsidenten durch Personen im Dienste des
 Bundes vertreten lassen.
 3 Die Mitglieder des Bundesrates und ihre Vertreterinnen oder Vertreter sind befugt,
 
@@ -3114,6 +3144,13 @@ Parlamentarische Untersuchungskommission (9. Titel).
 2 Das Bundesgericht bezeichnet ein Mitglied, das die Entwürfe der Voranschläge,
 
 die Rechnungen und die Geschäftsberichte der eidgenössischen Gerichte sowie
+
+47
+
+171.10
+
+Bundesversammlung
+
 deren Stellungnahmen zu Vorstössen, die sich auf ihre Geschäftsführung oder ihr
 Finanzgebaren beziehen, in den Räten und in deren Kommissionen vertritt.
 3 Das Mitglied des Bundesgerichts kann sich in den Kommissionen durch Personen
@@ -3131,15 +3168,7 @@ Aufgabe und Einsetzung
 
 1 Die Bundesversammlung kann im Rahmen der Oberaufsicht zur Ermittlung der
 
-Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine gemein-
-
-47
-
-171.10
-
-Bundesversammlung
-
-same Parlamentarische Untersuchungskommission (PUK) beider Räte einsetzen,
+Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine gemeinsame Parlamentarische Untersuchungskommission (PUK) beider Räte einsetzen,
 wenn Vorkommnisse von grosser Tragweite der Klärung bedürfen.
 2 Die Einsetzung erfolgt nach Anhörung des Bundesrates durch einfachen Bundes-
 
@@ -3177,6 +3206,13 @@ Informationsrechte
 
 suchungskommission die gleichen Informationsrechte wie die Delegationen der
 Aufsichtskommissionen (Art. 150 und 153–156).
+
+48
+
+171.10
+
+Parlamentsgesetz
+
 2 Die Untersuchungskommission kann im Einzelfall Untersuchungsbeauftragte für
 
 die Beweiserhebung einsetzen. Die Untersuchungsbeauftragten arbeiten gemäss
@@ -3192,19 +3228,8 @@ die Personen von der Untersuchungskommission befragt.
 
 5 Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgeset-
 
-zes vom 4. Dezember 194716 über den Bundeszivilprozess sinngemäss Anwendung,
+zes vom 4. Dezember 194719 über den Bundeszivilprozess sinngemäss Anwendung,
 soweit dieses Gesetz nichts anderes regelt.
-
-16
-
-48
-
-SR 273
-
-171.10
-
-Parlamentsgesetz
-
 Art. 167
 
 Stellung des Bundesrates
@@ -3244,7 +3269,17 @@ diese verwendet werden.
 4 Die Untersuchungskommission kann Betroffenen auf deren Antrag gestatten, für
 
 das gesamte Verfahren oder für einzelne Sitzungen eine Anwältin oder einen Anwalt
-beizuziehen, wenn dies zum Schutz berechtigter Interessen der Betroffenen erforderlich erscheint. Die Anwältin oder der Anwalt kann nur Beweisanträge und Ergänzungsfragen stellen.
+beizuziehen, wenn dies zum Schutz berechtigter Interessen der Betroffenen erforder19
+
+SR 273
+
+49
+
+171.10
+
+Bundesversammlung
+
+lich erscheint. Die Anwältin oder der Anwalt kann nur Beweisanträge und Ergänzungsfragen stellen.
 5 Nach Abschluss der Ermittlungen und vor der Berichterstattung an die Räte erhal-
 
 ten die Personen, gegen die Vorwürfe erhoben werden, Einsicht in die entsprechenden Teile des Berichtsentwurfs. Sie erhalten Gelegenheit, sich dazu innert einer
@@ -3261,19 +3296,12 @@ Schweigepflicht
 
 der Schweigepflicht, bis der Bericht an die Bundesversammlung veröffentlicht wird.
 Die befragten Personen sind insbesondere gegenüber ihren Vorgesetzten nicht
-
-49
-
-171.10
-
-Bundesversammlung
-
 befugt, über die Befragungen oder über Dokumentationsbegehren Aussagen zu
 machen.
 2 Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Vertraulichkeit der Kommissionssitzungen.
 3 Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des
 
-Archivierungsgesetzes vom 26. Juni 199817 entscheiden die Präsidentin oder der
+Archivierungsgesetzes vom 26. Juni 199820 entscheiden die Präsidentin oder der
 Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der
 Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 Art. 170
@@ -3283,7 +3311,7 @@ Falsches Zeugnis, falsches Gutachten
 1 Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur
 
 Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen
-Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches18 bestraft.
+Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches21 bestraft.
 2 Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Unterlagen
 
 verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
@@ -3291,28 +3319,15 @@ verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
 
 gemäss Artikel 169 Absatz 1, unterstehen der Bundesgerichtsbarkeit.
 Art. 171
+1 Hat
 
 Wirkung auf andere Verfahren und Abklärungen
-
-1 Hat
 
 die Bundesversammlung die Einsetzung einer Untersuchungskommission
 beschlossen, so sind weitere Abklärungen der im Auftrag an die Untersuchungskommission genannten Vorkommnisse durch andere Kommissionen ausgeschlossen.
 
-2 Die Einsetzung einer Untersuchungskommission hindert die Durchführung von
-
-zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und
-Gerichtsverfahren in Strafsachen nicht.
-3 Personalrechtliche Untersuchungen oder Administrativuntersuchungen des Bun-
-
-des, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen,
-bis die Untersuchungskommission die Fortsetzung bewilligt.
-4 Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden
-die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident
-der Geschäftsprüfungsdelegation.
-
-17
-18
+20
+21
 
 50
 
@@ -3322,6 +3337,19 @@ SR 311.0
 171.10
 
 Parlamentsgesetz
+
+2 Die Einsetzung einer Untersuchungskommission hindert die Durchführung von
+
+zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und
+Gerichtsverfahren in Strafsachen nicht.
+3 Disziplinaruntersuchungen22 oder Administrativuntersuchungen des Bundes, die
+
+Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen
+Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen,
+bis die Untersuchungskommission die Fortsetzung bewilligt.
+4 Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden
+die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident
+der Geschäftsprüfungsdelegation.
 
 10. Titel: Schlussbestimmungen
 Art. 172
@@ -3350,6 +3378,25 @@ Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 einem Rat hängig sind, gilt weiterhin das bisherige Recht.
 4. Übergangsbestimmung zum 9. Titel (Parlamentarische Untersuchungskommission)
 Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
+
+22
+
+Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
+(AS 2005 4793 4794; BBl 2004 1469 1477)
+
+51
+
+171.10
+
+Bundesversammlung
+
+5.23 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
+1 Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilun-
+
+gen des Bundesverwaltungsgerichts.
+2 Bei der Bestellung sind die fachlichen Kenntnisse der Richter und Richterinnen
+
+sowie die Amtssprachen angemessen zu berücksichtigen.
 Art. 174
 
 Inkrafttreten
@@ -3359,25 +3406,29 @@ Inkrafttreten
 3 Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das
 
 Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in
-Kraft.19 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom
-17. Dezember 197620 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
-Datum des Inkrafttretens: 1. Dez. 200321
+Kraft.24 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom
+17. Dezember 197625 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
+Datum des Inkrafttretens: 1. Dez. 200326
 
-19
-20
-21
+23
 
+24
+25
+26
+
+52
+
+Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des
+Bundesverwaltungsgerichts, in Kraft seit 1. Okt. 2005 bis zum Inkrafttreten des
+Verwaltungsgerichtsgesetzes vom 17. Juni 2005 (SR 173.30).
 1. Tag der Wintersession 2007
 SR 161.1
 Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2003
 (AS 2003 3593).
 
-51
+Parlamentsgesetz
 
 171.10
-
-Bundesversammlung
-
 Anhang
 (Art. 172)
 
@@ -3386,40 +3437,38 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Garantiegesetz vom 26. März 193422
+Garantiegesetz vom 26. März 193427
 
 2.
 
-Dekret der Bundesversammlung vom 15. November 184823 betreffend den
+Dekret der Bundesversammlung vom 15. November 184828 betreffend den
 von den obersten Bundesbehörden zu leistenden Amtseid
 
 3.
 
-Geschäftsverkehrsgesetz vom 23. März 196224. Artikel 8septies bleibt in
+Geschäftsverkehrsgesetz vom 23. März 196229. Artikel 8septies bleibt in
 Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174
 Abs. 3).
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 17. Dezember 197625 über die politischen Rechte
+1. Bundesgesetz vom 17. Dezember 197630 über die politischen Rechte
 Art. 18
 Aufgehoben
 Art. 59
 ...
 
-2. Verantwortlichkeitsgesetz vom 14. März 195826
+2. Verantwortlichkeitsgesetz vom 14. März 195831
 Art. 1 Abs. 1 Bst.a
 Aufgehoben
 Art. 2 Abs. 2
 ...
-22
-23
-24
-25
-26
-
-52
+27
+28
+29
+30
+31
 
 [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
 Anhang Ziff. I 414, 2003 2133 Anhang Ziff. 3]
@@ -3428,15 +3477,17 @@ SR 171.11
 SR 161.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 170.32. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-Parlamentsgesetz
+53
 
 171.10
+
+Bundesversammlung
 
 Art. 14 Abs. 1, 3 und 4
 3 Aufgehoben
 
 3. Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 199727
+vom 21. März 199732
 Art. 7a
 ...
 Art. 48a
@@ -3456,22 +3507,22 @@ Gliederungstitel vor Art. 62f
 Art. 62f
 ...
 
-27
+32
+
+54
 
 SR 172.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-53
-
 171.10
 
-Bundesversammlung
+Parlamentsgesetz
 
-4. Bundesrechtspflegegesetz vom 16. Dezember 194328,
-Bundesgerichtsgesetz29 und Strafgerichtsgesetz vom 4. Oktober 200230
-a. Bundesrechtspflegegesetz vom 16. Dezember 194331
+4. Bundesrechtspflegegesetz vom 16. Dezember 194333,
+Bundesgerichtsgesetz34 und Strafgerichtsgesetz vom 4. Oktober 200235
+a. Bundesrechtspflegegesetz vom 16. Dezember 194336
 Art. 5a
 ...
-b. Ersetzt das Bundesgerichtsgesetz32 der Vorlage Totalrevision Bundesrechtspflege33 das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:
+b. Ersetzt das Bundesgerichtsgesetz37 der Vorlage Totalrevision Bundesrechtspflege38 das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:
 Art. 10a
 
 Immunität
@@ -3488,31 +3539,29 @@ oder derjenigen des Gesamtgerichts eingeleitet werden.
 des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
 Verhaftung muss von der anordnenden Behörde innert 24 Stunden direkt beim
 Gesamtgericht um Zustimmung nachgesucht werden, sofern die verhaftete Person
-nicht ihr schriftliches Einverständnis zur Haft gegeben hat.34
+nicht ihr schriftliches Einverständnis zur Haft gegeben hat.39
 3 Ist ein Strafverfahren wegen den in Absatz 1 genannten Straftaten bei Antritt des
 
 Amtes bereits eingeleitet, so hat die Person das Recht, gegen die Fortsetzung der
 bereits angeordneten Haft sowie gegen Vorladungen zu Verhandlungen den Entscheid des Gesamtgerichts zu verlangen. Die Eingabe hat keine aufschiebende
-Wirkung.35
+Wirkung.40
 4 Gegen eine durch rechtskräftiges Urteil verhängte Freiheitsstrafe, deren Vollzug
 
-vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.36
+vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.41
 5 Wird die Zustimmung zur Strafverfolgung eines Richters oder einer Richterin ver-
 
-weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.37
+weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.42
 
-28
-29
-30
-31
-32
 33
 34
 35
 36
 37
-
-54
+38
+39
+40
+41
+42
 
 SR 173.110
 BBl 2001 4480
@@ -3525,37 +3574,41 @@ Entspricht Art. 5a Abs. 3 Bundesrechtspflegegesetz vom 16. Dez. 1943 (SR 173.110
 Entspricht Art. 5a Abs. 4 Bundesrechtspflegegesetz vom 16. Dez. 1943 (SR 173.110).
 Entspricht Art. 5a Abs. 5 Bundesrechtspflegegesetz vom 16. Dez. 1943 (SR 173.110).
 
-Parlamentsgesetz
+55
 
 171.10
 
-c. Strafgerichtsgesetz vom 4. Oktober 200238
+Bundesversammlung
+
+c. Strafgerichtsgesetz vom 4. Oktober 200243
 Art. 11a
 ...
 
-5. Schweizerisches Strafgesetzbuch39
+5. Schweizerisches Strafgesetzbuch44
 Art. 340 Ziff. 1 Abs. 1
 ...
 
-6. Militärstrafprozess vom 23. März 197940
+6. Militärstrafprozess vom 23. März 197945
 Art. 15a
 ...
 
-7. Finanzhaushaltgesetz vom 6. Oktober 198941
+7. Finanzhaushaltgesetz vom 6. Oktober 198946
 Art. 23 Abs. 2–4
 Aufgehoben
 Art. 27
 ...
 
-8. Alkoholgesetz vom 21. Juni 193242
+8. Alkoholgesetz vom 21. Juni 193247
 Art. 71 Abs. 3
 ...
 
-38
-39
-40
-41
-42
+43
+44
+45
+46
+47
+
+56
 
 SR 173.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -3563,18 +3616,22 @@ SR 322.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 611.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 680. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
-55
+Parlamentsgesetz
 
 171.10
 
-Bundesversammlung
-
-9. Alpentransit-Beschluss vom 4. Oktober 199143
+9. Alpentransit-Beschluss vom 4. Oktober 199148
 Art. 20 Abs. 3 zweiter Satz
 ...
 
-43
-
-56
+48
 
 SR 742.104. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+57
+
+171.10
+
+58
+
+Bundesversammlung
