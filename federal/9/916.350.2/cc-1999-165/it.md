@@ -5,20 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040501-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.350.2
 Ordinanza
-concernente i supplementi e gli aiuti nel settore lattiero
-(Ordinanza sul sostegno del prezzo del latte, OSL)1
-del 7 dicembre 1998 (Stato 30 dicembre 2003)
+concernente i supplementi e gli aiuti
+nel settore lattiero1
+
+916.350.2
+
+(Ordinanza sul sostegno del prezzo del latte, OSL)
+del 7 dicembre 1998 (Stato 28 dicembre 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2, 41
-capoverso 3, 43 capoverso 1 e 177 della legge del 29 aprile 19982 sull’agricoltura
+visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2,
+41 capoverso 3, 43 capoverso 1 e 177 della legge del 29 aprile 19982 sull’agricoltura
 (LAgr),3
 ordina:
 
@@ -30,9 +33,9 @@ Art. 2
 
 Supplemento per il latte trasformato in formaggio
 
-1 La Confederazione versa ai produttori un supplemento di 19 centesimi per ogni
+1 La Confederazione versa ai produttori un supplemento di 18 centesimi per ogni
 
-chilogrammo di latte trasformato in formaggio. 5
+chilogrammo di latte trasformato in formaggio.5
 2 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
 
 corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
@@ -53,8 +56,8 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5491).
 5
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
-(RU 2003 5491).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
+(RU 2004 5481).
 6
 Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
@@ -294,7 +297,8 @@ Versamento
 a.
 
 formaggio delle voci di tariffa 0406.10, 0406.20, 0406.30, ex 0406.40 e
-0406.90 della legge sulla tariffa delle dogane15, esportato in Paesi non aderenti all’UE;
+0406.90 della legge sulla tariffa delle dogane15, esportato in Paesi non
+aderenti all’UE;
 
 b.
 
@@ -331,8 +335,7 @@ Domande
 silmente al servizio d’amministrazione.
 2 Prima della presentazione di una domanda di aiuti all’esportazione per altri latticini
 
-non considerati formaggio dev’essere presentata presso l’Ufficio federale dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione
-dell’equivalente composizione e della voce di tariffa.
+non considerati formaggio dev’essere presentata presso l’Ufficio federale dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione dell’equivalente composizione e della voce di tariffa.
 3 L’Ufficio federale calcola l’aiuto all’esportazione per ogni chilogrammo di pro-
 
 dotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1 lettera b e 3.
@@ -362,7 +365,8 @@ bre.
 
 entro il 15 dicembre.
 
-Sezione 5: Amministrazione e pagamento dei supplementi e degli aiuti
+Sezione 5:
+Amministrazione e pagamento dei supplementi e degli aiuti
 Art. 17
 
 Servizio d’amministrazione
