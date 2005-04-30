@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040501-de-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 916.350.2
 
 (Milchpreisstützungsverordnung, MSV)
-vom 7. Dezember 1998 (Stand am 30. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 28. Dezember 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 40 Absatz 2, 41
-Absatz 3, 43 Absatz 1 und 177 des Landwirtschaftsgesetzes vom 29. April 19982
+gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 40 Absatz 2,
+41 Absatz 3, 43 Absatz 1 und 177 des Landwirtschaftsgesetzes vom 29. April 19982
 (LwG),3
 verordnet:
 
@@ -34,16 +34,13 @@ Zulage für verkäste Milch
 
 1 Für Milch, die zu Käse verarbeitet wird, richtet der Bund den Produzenten und
 
-Produzentinnen eine Zulage von 19 Rappen pro Kilogramm aus.5
+Produzentinnen eine Zulage von 18 Rappen pro Kilogramm aus.5
 2 Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels
 
 Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach Anhang 2 multipliziert.6
 3 Die zu Mascarpone und zu Rohziger als Rohstoff für Kräuterkäse verarbeitete
 
 Milch gilt als verkäste Milch.
-4 Die zu Quark, Frischkäsegallerte und Käsezubereitungen verarbeitete Milch gilt
-
-nicht als verkäste Milch.
 
 AS 1999 1226
 1
@@ -58,8 +55,8 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5491).
 5
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
-(AS 2003 5491).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Mai 2005
+(AS 2004 5481).
 6
 Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3050).
@@ -70,6 +67,9 @@ Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
 
 Handel
 
+4 Die zu Quark, Frischkäsegallerte und Käsezubereitungen verarbeitete Milch gilt
+
+nicht als verkäste Milch.
 5 ... 7
 
 Art. 2a8
@@ -112,13 +112,7 @@ Gesuche
 2 Gesuche um Ausrichtung der Zulagen an Sömmerungsbetriebe sind der Adminis-
 
 trationsstelle mindestens jährlich einmal einzureichen.
-Art. 5
 
-Abrechnung und Verwirkung des Anspruchs
-
-1 Über die Zulagen wird für die Periode vom 1. November bis 31. Oktober abge-
-
-rechnet.
 7
 8
 9
@@ -139,8 +133,15 @@ Eingefügt durch Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
 
 Milchpreisstützungsverordnung
 
+Art. 5
+
 916.350.2
 
+Abrechnung und Verwirkung des Anspruchs
+
+1 Über die Zulagen wird für die Periode vom 1. November bis 31. Oktober abge-
+
+rechnet.
 2 Der Anspruch auf die Zulagen erlischt, wenn nicht spätestens am 15. Dezember ein
 
 Gesuch eingereicht wird.
@@ -177,6 +178,9 @@ Beihilfe für verarbeitete Magermilch
 
 1 Der Bund richtet Beihilfen aus für inländische Magermilch, die:
 
+12
+13
+
 a.
 
 zur Herstellung von Säurekasein, Labkasein oder Kaseinaten verwendet
@@ -191,21 +195,6 @@ c.
 in Form von Magermilchpulver oder als Magermilch für die Herstellung von
 Milchersatzfuttermitteln verwendet wird.
 
-2 Anspruch auf die Beihilfe hat, wer:
-
-12
-13
-
-a.
-
-Proteinkonzentrate, Säurekasein, Labkasein und Kaseinat im eigenen Unternehmen herstellt und verkauft oder weiterverwertet;
-
-b.
-
-Milchersatzfuttermittel mit einem Anteil an Magermilchtrockenmasse von
-mindestens 30 Prozent im eigenen Betrieb oder Unternehmen herstellt und
-verkauft oder verwertet.
-
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5491).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -216,6 +205,18 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 916.350.2
 
 Handel
+
+2 Anspruch auf die Beihilfe hat, wer:
+
+a.
+
+Proteinkonzentrate, Säurekasein, Labkasein und Kaseinat im eigenen Unternehmen herstellt und verkauft oder weiterverwertet;
+
+b.
+
+Milchersatzfuttermittel mit einem Anteil an Magermilchtrockenmasse von
+mindestens 30 Prozent im eigenen Betrieb oder Unternehmen herstellt und
+verkauft oder verwertet.
 
 3 Als Proteinkonzentrate gelten Produkte, die ausschliesslich aus Magermilch her-
 
@@ -261,16 +262,6 @@ einzureichen.
 2 Gesuche um Beihilfen an Sömmerungsbetriebe sind mindestens jährlich einmal der
 
 Administrationsstelle einzureichen.
-Art. 11
-
-Abrechnung und Verwirkung des Anspruchs
-
-1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober abge-
-
-rechnet.
-2 Der Anspruch auf die Beihilfen erlischt, wenn nicht spätestens am 15. Dezember
-
-ein Gesuch eingereicht wird.
 
 14
 
@@ -281,7 +272,18 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Mai 2002
 
 Milchpreisstützungsverordnung
 
+Art. 11
+
 916.350.2
+
+Abrechnung und Verwirkung des Anspruchs
+
+1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober abge-
+
+rechnet.
+2 Der Anspruch auf die Beihilfen erlischt, wenn nicht spätestens am 15. Dezember
+
+ein Gesuch eingereicht wird.
 
 4. Abschnitt: Ausfuhrbeihilfen
 Art. 12
@@ -335,6 +337,17 @@ tionsstelle einzureichen.
 
 als Käse ist dem Bundesamt für Landwirtschaft (Bundesamt) die Rezeptur des Produktes zusammen mit der Angabe der Gehaltsäquivalente und der Zolltarifnummer
 einzureichen.
+
+15
+
+SR 632.10; Anhang
+
+5
+
+916.350.2
+
+Handel
+
 3 Das Bundesamt berechnet die Ausfuhrbeihilfe je Kilogramm Produkt und ent-
 
 scheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe b und 13.
@@ -343,18 +356,7 @@ scheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe
 deklaration der Schweizer Zollbehörden beizulegen.
 5 ...16
 
-15
-16
-
-SR 632.10; Anhang
-Aufgehoben durch Ziff. I der V vom 28. Aug. 2002 (AS 2002 3050).
-
-5
-
-916.350.2
 Art. 16
-
-Handel
 
 Abrechnung und Verwirkung des Anspruchs
 
@@ -414,9 +416,19 @@ Leistungsauftrag
 1 Das Bundesamt legt die Aufgaben in einem Leistungsauftrag fest. Umfang, Ver-
 
 fahren, Bedingungen und Abgeltung der verlangten Leistungen sind in einem Vertrag geregelt.
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199417 über
+16
 
+6
+
+Aufgehoben durch Ziff. I der V vom 28. Aug. 2002 (AS 2002 3050).
+
+Milchpreisstützungsverordnung
+
+916.350.2
+
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199417 über
 das öffentliche Beschaffungswesen vergeben.
+
 Art. 19
 
 Entscheid über die Gesuche und Auszahlung
@@ -424,17 +436,7 @@ Entscheid über die Gesuche und Auszahlung
 1 Das Bundesamt entscheidet über die Gesuche.
 2 Es zahlt die Zulagen und Beihilfen aus.
 
-17
-
-6
-
-SR 172.056.1
-
-Milchpreisstützungsverordnung
-
 Art. 20
-
-916.350.2
 
 Auszahlungs- und Buchführungspflicht des Milchverwerters
 
@@ -483,6 +485,10 @@ im Betrieb verarbeitet wurden.18
 
 2bis Für die im Betrieb verarbeitete Rohstoffmenge sind anzugeben:
 
+17
+18
+19
+
 a.
 
 die Menge der verarbeiteten Rohstoffe;
@@ -495,6 +501,18 @@ c.
 
 die Menge der hergestellten Produkte.19
 
+SR 172.056.1
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5491).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5491).
+
+7
+
+916.350.2
+
+Handel
+
 2ter Die Daten sind nach der von der Administrationsstelle vorgegebenen Struktur zu
 
 melden.20
@@ -502,26 +520,7 @@ melden.20
 
 zeichnungen, Rapporte und Belege betreffend Beihilfen und Zulagen mindestens
 drei Jahre aufzubewahren.21
-
-18
-19
-20
-21
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5491).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5491).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5491).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
-
-7
-
-916.350.2
 Art. 21a22
-
-Handel
 
 Verwendungsvermerk
 
@@ -548,10 +547,15 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 2 Sie gilt bis zum 30. April 2009.
 
+20
+21
 22
 
 8
 
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5491).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5491).
 
@@ -559,7 +563,7 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Milchpreisstützungsverordnung
 
-Anhang
+Anhang 1
 (Art. 7 Abs. 4)
 
 Qualitätsanforderungen für Magermilchpulver

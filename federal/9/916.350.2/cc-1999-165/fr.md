@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040501-fr-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine du lait
 916.350.2
 
 (Ordonnance sur le soutien du prix du lait, OSL)1
-du 7 décembre 1998 (Etat le 30 décembre 2003)
+du 7 décembre 1998 (Etat le 28 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 40, al. 2, 41, al. 3, 43, al. 1, et 177 de la loi du
@@ -38,9 +38,9 @@ Art. 2
 
 Supplément versé pour le lait transformé en fromage
 
-1 La Confédération verse aux producteurs un supplément de 19 centimes par kilo-
+1 La Confédération verse aux producteurs un supplément de 18 centimes par kilo-
 
-gramme de lait transformé en fromage. 5
+gramme de lait transformé en fromage.5
 2 Lorsque dans une entreprise de transformation, la totalité du lait est ajustée à une
 
 teneur en matière grasse déterminée par centrifugation avant la transformation en
@@ -62,8 +62,8 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 4
 Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
 5
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er mai 2004
-(RO 2003 5491).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er mai 2005
+(RO 2004 5481).
 6
 Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3050)
@@ -121,7 +121,7 @@ Demandes
 
 1 L’utilisateur de lait adresse tous les mois une demande de versement des supplé-
 
-ments au service administratif (art. 17) .
+ments au service administratif (art. 17).
 2 Les demandes de versement des suppléments aux exploitations d’estivage doivent
 
 être adressées au service administratif au moins une fois par an.
