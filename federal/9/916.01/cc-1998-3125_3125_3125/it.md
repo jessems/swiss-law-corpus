@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050401-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 5 aprile 2005)
+del 7 dicembre 1998 (Stato 10 maggio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -700,9 +700,9 @@ dell’UFAG del 23 set. 2002 (RU 2002 3122), il n. II dell’O del 16 ott. 2002 
 3486), il n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), il n. II cpv. 1 dell’O del 26
 nov. 2003 (RU 2003 5397), il n. II cpv. 1 dell’O del 23 giu. 2004 (RU 2004 3055), il n. 5
 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla
-legge sulla tariffa delle dogane e altri decreti in correlazione con l’Accordo del 26 ottobre
-2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed
-il n. I dell’O dell’UFAG del 23 mar. 2005 (RU 2005 1593).
+L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la
+Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed il n. I dell’O
+dell’UFAG del 25 apr. 2005 (RU 2005 1941).
 
 Importazione di prodotti agricoli
 
@@ -1827,6 +1827,31 @@ e semi oleosi
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -1845,30 +1870,23 @@ tariffa
 0802.3110
 0813.4081
 
-Aliquota
-di dazio
-[1]
-
 16.00
 15.00
-19.00 *
+19.00
 4.85
-19.00 *
+19.00
 0.35
-1.80 *
-18.00 *
+1.80
+18.00
 4.85
-18.00 *
+18.00
 0.35
-1.80 *
-19.00 *
+1.80
+19.00
 4.85
 10.00
 10.00
 8.00
-
-Voce di
-tariffa
 
 0508.0091
 0708.9010
@@ -1888,30 +1906,23 @@ tariffa
 0802.3120
 0813.4092
 
-Aliquota
-di dazio
-[1]
-
 14.00
-19.00 *
-1.90 *
-19.00 *
+19.00
+1.90
+19.00
 4.85
-18.00 *
+18.00
 1.25
-1.80 *
-18.00 *
+1.80
+18.00
 4.85
-18.00 *
+18.00
 0.35
-1.90 *
+1.90
 21.00
-11.40 *
-8.15 *
+11.40
+8.15
 8.00
-
-Voce di
-tariffa
 
 0511.9110
 0709.9091
@@ -1931,30 +1942,23 @@ tariffa
 0802.3210
 0813.5012
 
-Aliquota
-di dazio
-[1]
-
 0.00
-22.00 *
+22.00
 1.25
-1.90 *
-18.00 *
+1.90
+18.00
 4.85
-18.00 *
+18.00
 1.25
-1.80 *
-18.00 *
+1.80
+18.00
 4.85
-18.00 *
+18.00
 0.35
 20.00
 13.00
 13.00
 15.00
-
-Voce di
-tariffa
 
 0511.9911
 0712.9070
@@ -1974,26 +1978,22 @@ tariffa
 0802.3220
 0813.5021
 
-Aliquota
-di dazio
-[1]
-
 15.00
-22.00 *
-19.00 *
+22.00
+19.00
 0.35
-1.80 *
-18.00 *
-4.85
-18.00 *
-1.25
-1.80 *
-18.00 *
-4.85
-19.00 *
+1.80
 18.00
-11.40 *
-8.15 *
+4.85
+18.00
+1.25
+1.80
+18.00
+4.85
+19.00
+18.00
+11.40
+8.15
 15.00
 
 21
@@ -2077,24 +2077,24 @@ di dazio
 0.95
 3.25
 45.90
-10.00
-8.00
-15.00 *
+7.00 *
+12.00 *
+15.00
 0.35
 0.95
 28.35
 25.00
-32.00
-15.00
+35.00 *
+13.00 *
 30.00
-28.00 *
+28.00
+36.00 *
+14.00 *
+28.00
 33.00
-16.00
-28.00 *
-33.00
-28.00 *
+28.00
 37.00
-27.00 *
+27.00
 8.00
 33.00
 96.65
@@ -2105,23 +2105,23 @@ di dazio
 10.35
 10.35
 10.35
-16.00 *
-0.10 *
+16.00
+0.10
 0.10
 0.10
 57.55
 0.10
 0.10
 43.45
-0.10 *
-0.10 *
-53.60 *
-0.10 *
-0.10 *
-53.60 *
-1.10 *
-1.10 *
-60.20 *
+0.10
+0.10
+53.60
+0.10
+0.10
+53.60
+1.10
+1.10
+60.20
 2.40
 2.40
 
@@ -2190,23 +2190,23 @@ di dazio
 [1]
 
 15.00
-23.00 *
-23.00 *
-27.00
-12.00
-24.00
+23.00
+23.00
+30.00 *
+11.00 *
+22.00 *
 2.35
 49.00
-22.00 *
+22.00
 0.95
 3.35
-0.45 *
+0.45
 0.95
 16.00
 28.00
 0.75
-29.00
-15.00
+32.00 *
+13.00 *
 4.85
 4.85
 10.35
@@ -2221,28 +2221,28 @@ di dazio
 31.00
 17.00
 22.00
-18.00 *
-20.00 *
-0.00
+18.00
+20.00
+3.00 *
 3.00
 5.00
-0.10 *
-0.10 *
+0.10
+0.10
 51.70
 19.00
 0.10
 83.95
 0.00
 0.10
-53.60 *
+53.60
 14.00
-0.10 *
-53.60 *
+0.10
+53.60
 14.00
-0.10 *
-60.00 *
+0.10
+60.00
 10.00
-1.10 *
+1.10
 63.25
 6.00
 
@@ -2311,35 +2311,35 @@ di dazio
 [1]
 
 1.00
-2.30 *
-2.30 *
-2.70
-0.70
-3.60
+2.30
+2.30
+3.00 *
+0.65 *
+3.30 *
 45.90
 0.85
-2.20 *
-7.00
-12.00
+2.20
+8.00 *
+10.00 *
 0.95
 3.00
 0.50
 2.80
-28.00 *
-24.00 *
+28.00
+24.00
 31.00
-28.00 *
-27.00 *
+28.00
+27.00
 26.00
 33.00
-33.00
+36.00 *
 29.00
-32.00
+30.00 *
 29.00
-27.00 *
-32.00
+27.00
+30.00 *
 74.10
-33.00 *
+33.00
 18.00
 0.00
 0.00
@@ -2347,23 +2347,23 @@ di dazio
 6.35
 6.35
 10.35
-24.70 *
-1.60 *
+24.70
+1.60
 44.35
 0.10
 0.10
 78.15
 0.10
 0.10
-46.35 *
-0.10 *
-0.10 *
-46.35 *
-0.10 *
-0.10 *
-51.25 *
-1.20 *
-1.20 *
+46.35
+0.10
+0.10
+46.35
+0.10
+0.10
+51.25
+1.20
+1.20
 56.20
 0.10
 
@@ -2435,10 +2435,10 @@ di dazio
 46.00
 61.00
 56.50
-5.50
+5.05 *
 48.00
 13.00
-5.50 *
+5.50
 0.95
 3.35
 0.95
@@ -2446,8 +2446,8 @@ di dazio
 0.10
 62.00
 0.95
-25.00 *
-24.00 *
+25.00
+24.00
 30.00
 38.00
 38.00
@@ -2461,14 +2461,14 @@ di dazio
 10.35
 42.85
 10.35
-21.00 *
-17.00 *
-19.00 *
+21.00
+17.00
+19.00
 0.00
 0.00
 5.00
 6.00
-18.90 *
+18.90
 17.00
 0.10
 62.65
@@ -2476,14 +2476,14 @@ di dazio
 0.10
 50.70
 6.00
-0.10 *
-60.80 *
+0.10
+60.80
 6.00
-0.10 *
-60.80 *
+0.10
+60.80
 4.00
-1.00 *
-67.45 *
+1.00
+67.45
 9.00
 2.20
 29.00
@@ -2494,6 +2494,31 @@ Importazione di prodotti agricoli
 
 Voce di
 tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 1207.2024
 1207.3021
@@ -2541,22 +2566,18 @@ tariffa
 2309.9082
 3809.1010
 
-Aliquota
-di dazio
-[1]
-
 21.80
-0.10 *
-0.10 *
-65.15 *
-0.10 *
-0.10 *
-29.00 *
-0.10 *
-0.10 *
-43.45 *
-0.10 *
-0.10 *
+0.10
+0.10
+65.15
+0.10
+0.10
+29.00
+0.10
+0.10
+43.45
+0.10
+0.10
 14.00
 24.00
 17.00
@@ -2580,19 +2601,16 @@ di dazio
 0.00
 0.00
 18.00
-19.00 *
-19.00 *
+19.00
+19.00
 0.00
-12.00 *
-4.00 *
-10.00 *
+12.00
+4.00
+10.00
 17.00
-8.00 *
+8.00
 20.00
 31.00
-
-Voce di
-tariffa
 
 1207.2026
 1207.3023
@@ -2640,22 +2658,18 @@ tariffa
 2309.9089
 3823.1110
 
-Aliquota
-di dazio
-[1]
-
 0.10
-65.15 *
+65.15
 15.00
-0.10 *
-29.00 *
+0.10
+29.00
 6.00
-0.10 *
-57.90 *
+0.10
+57.90
 13.00
-0.10 *
-72.80 *
-18.00 *
+0.10
+72.80
+18.00
 1.40
 4.00
 19.00
@@ -2680,18 +2694,15 @@ di dazio
 0.00
 27.00
 17.00
-19.00 *
+19.00
 23.00
-13.00 *
-15.00 *
+13.00
+15.00
 17.00
 5.00
 20.00
 20.00
 17.00
-
-Voce di
-tariffa
 
 1207.2027
 1207.3024
@@ -2739,22 +2750,18 @@ tariffa
 3505.1010
 3823.1210
 
-Aliquota
-di dazio
-[1]
-
 0.10
-57.90 *
-0.10 *
-0.10 *
-21.80 *
-0.10 *
-0.10 *
-50.70 *
-0.10 *
-0.10 *
-65.55 *
-18.00 *
+57.90
+0.10
+0.10
+21.80
+0.10
+0.10
+50.70
+0.10
+0.10
+65.55
+18.00
 22.00
 8.00
 0.00
@@ -2779,18 +2786,15 @@ di dazio
 0.00
 27.00
 17.00
-19.00 *
+19.00
 0.00
 10.00
-12.00 *
+12.00
 16.00
 14.00
 0.00
 0.00
 17.00
-
-Voce di
-tariffa
 
 1207.3010
 1207.3026
@@ -2838,21 +2842,17 @@ tariffa
 3505.2010
 3823.1910
 
-Aliquota
-di dazio
-[1]
-
 17.00
-0.10 *
-72.40 *
+0.10
+72.40
 4.00
-0.10 *
-36.25 *
+0.10
+36.25
 13.00
-0.10 *
-50.70 *
+0.10
+50.70
 19.00
-0.10 *
+0.10
 9.00
 2.20
 13.00
@@ -2877,11 +2877,11 @@ di dazio
 0.00
 0.00
 0.00
-19.00 *
-19.00 *
+19.00
+19.00
 18.00
 1.00
-12.00 *
+12.00
 2.00
 14.00
 172.00
@@ -3831,8 +3831,9 @@ per l’alimentazione di animali
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del 10 gen. 2001, in vigore dal 1° lug. 2001
 (RU 2001 299). Aggiornato giusta il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091)
-e il n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla legge sulla tariffa delle dogane e altri decreti in correlazione con l’Accordo del
-26 ottobre 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore dal 1° feb. 2005 (RU 2005 503).
+e il n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del
+26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore
+dal 1° feb. 2005 (RU 2005 503).
 
 31
 
@@ -3986,9 +3987,9 @@ Designazione della merce
 Stabilito dal DFE (cfr. art. 20 cpv. 2 e 4 LAgr –RS 910.1). Nuovo testo giusta il n. I
 dell’O del DFE del 27 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1326). Aggiornato
 giusta il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e il n. 5 dell’all. all’O del 22
-dic. 2004 concernente la modifica della tariffa doganale allegata alla legge sulla tariffa
-delle dogane e altri decreti in correlazione con l’Accordo del 26 ottobre 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore dal 1° feb. 2005 (RU
-2005 503).
+dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle
+dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE
+concernenti i prodotti agricoli trasformati, in vigore dal 1° feb. 2005 (RU 2005 503).
 Nel contempo prezzo soglia.
 
 Importazione di prodotti agricoli
@@ -5351,7 +5352,8 @@ n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell�
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
 26 nov. 2003 (RU 2003 5397), il n. I dell’O del DFE del 2 nov. 2004 (RU 2004 4573) e il
 n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata
-alla legge sulla tariffa delle dogane e altri decreti in correlazione con l’Accordo del 26 ottobre 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore dal
+alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004
+fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore dal
 1° feb. 2005 (RU 2005 503).
 
 41
@@ -6168,14 +6170,13 @@ Altri prodotti di uova
 3502. 1910
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale.
 
-6. Disciplinamento del mercato: fiori recisi
-
 48
 
 916.01
 
 Importazione di prodotti agricoli
 
+6. Disciplinamento del mercato: fiori recisi
 Numero del
 contingente
 doganale
@@ -6280,8 +6281,6 @@ per il 200447
 Prodotti a base di patate
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-
-8. Disciplinamento del mercato: ortaggi e legumi
 45
 46
 47
@@ -6296,6 +6295,7 @@ valido dal 4 novembre 2004
 
 Agricoltura
 
+8. Disciplinamento del mercato: ortaggi e legumi
 Numero del
 contingente
 doganale
@@ -6319,8 +6319,6 @@ Ortaggi o legumi
 0703.
 
 0704.
-
-0705.
 
 50
 
@@ -6382,8 +6380,6 @@ doganale
 9071
 9080
 9081
-1111
-1118
 
 166.076
 [2]
@@ -6406,6 +6402,8 @@ di tariffa
 
 [1]
 
+0705.
+
 0706.
 
 0707.
@@ -6415,6 +6413,8 @@ doganale
 (tonnellate)
 [1]
 
+1111
+1118
 1120
 1121
 1191
@@ -6468,8 +6468,6 @@ doganale
 9090
 0010
 0011
-0020
-0021
 
 51
 
@@ -6502,6 +6500,8 @@ doganale
 (tonnellate)
 [1]
 
+0020
+0021
 0030
 0031
 0040
@@ -6668,46 +6668,47 @@ Albicocche, ciliege, prugne e prugnole, fresche
 4093
 4095
 
-19
-
-Altre frutta fresche
-
-ex 0810. 1010 13 360
-
 53
 
 916.01
+
+Agricoltura
 
 Numero del
 contingente
 doganale
 [1]
 
-Agricoltura
-
 Prodotto
-[1]
 
 Voce/i
 di tariffa
+
+[1]
+
+[1]
+
+19
+
+Altre frutta fresche
+
+ex 0810.
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
 
 Contingente
 doganale
 (tonnellate)
 [1]
 
-[1]
-
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-
+1010 13 360
 1011 [2]
 2010 [3]
 2011
@@ -6794,7 +6795,6 @@ contingente doganale autonomo
 9041
 9051
 9071
-9081
 
 ex
 
@@ -6821,6 +6821,7 @@ doganale
 (tonnellate)
 [1]
 
+9081
 2202. 9021
 9051
 9071
@@ -6912,12 +6913,6 @@ Succo d’uva
 2009.
 2202.
 
-23, 24 e 25
-
-Vino
-
-2204.
-
 Contingente
 doganale
 (hl)
@@ -6931,11 +6926,6 @@ doganale
 9041
 
 [2]
-
-2121
-2131
-
-1 700 000
 
 55
 
@@ -6952,16 +6942,27 @@ Prodotto
 Voce/i di
 tariffa
 
+23, 24 e 25
+
+Vino
+
+2204.
+
 Contingente
 doganale
 (hl)
 [1]
 
+2121
+2131
 2141
 2921
 2922
 2931
 2932
+
+1 700 000
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
