@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050201-de-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 22. Februar 2005)
+vom 27. Januar 2005 (Stand am 7. Juni 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -30,13 +30,13 @@ Art. 2
 
 Ausfuhren nach bestimmten Ländern
 
-Ausfuhren nach Andorra, San Marino, Vatikan, Ceuta und Melilla sowie nach den
-schweizerischen Zollausschlussgebieten werden den Ausfuhren nach EU-Mitgliedsstaaten gleichgestellt.
+Ausfuhren nach San Marino, Vatikan, Ceuta und Melilla sowie nach den schweizerischen Zollausschlussgebieten werden den Ausfuhren nach EU-Mitgliedsstaaten
+gleichgestellt.2
 Art. 3
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 19952 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe wird aufgehoben.
+Die Verordnung vom 26. Oktober 19953 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe wird aufgehoben.
 Art. 4
 
 Inkrafttreten
@@ -47,6 +47,8 @@ AS 2005 1045
 1
 SR 632.111.72
 2
+Fassung gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255).
+3
 [AS 1995 4665, 2004 4267]
 
 1
@@ -55,7 +57,7 @@ SR 632.111.72
 
 Schweizerischer Zolltarif
 
-Anhang
+Anhang4
 (Art. 1)
 
 A
@@ -64,7 +66,7 @@ Die Methoden zur Berechnung
 der Ausfuhrbeitragsansätze für Milchgrundstoffe
 
 1. Zur Berechnung der Ausfuhrbeitragsansätze für Milchgrundstoffe gelten folgende Anteile an Milchfett und Milchprotein:
-Zolltarifnummer
+Zolltarifnummer5
 
 Referenzprodukt (Kurzbezeichnung)
 
@@ -110,7 +112,7 @@ Butter (BUT)
 0.01
 
 2. Zur Berechnung der Ausfuhrbeitragsansätze gelten folgende Preisunterschiede
-und Inlandbeihilfen3:
+und Inlandbeihilfen6:
 
 (c )
 
@@ -175,10 +177,14 @@ BUT
 
 EU
 
-3
+4
+5
+6
 
 2
 
+Bereinigt durch Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255).
+SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
 
@@ -332,9 +338,31 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 632.111.723.1
 
+Schweizerischer Zolltarif
+
+6. In Abweichung der vorstehenden Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach
+EU-Mitgliedstaaten ausgeführt wird:
+Zolltarifnummer
+
+Grundstoffbezeichnung
+
+reduzierter Ansatz
+
+ex 0401.2010/2090
+3010
+ex 0401.3020
+
+Frischmilch, ausgenommen zur
+Herstellung von Speiseeis
+Frischrahm, ausgenommen zur
+Herstellung von Speiseeis
+
+18 Fr. je 100 kg Grundstoff
+
 B
 
-Schweizerischer Zolltarif
+Reduktion der Ansätze gemäss
+Ziffer 3 und 4 um 15 %
 
 Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
 
@@ -379,9 +407,6 @@ ex
 9028
 9031
 9032
-9033
-9034
-9038
 ex
 
 4
@@ -404,9 +429,6 @@ nach anderen Ländern
 66.202
 66.202
 28.80
-0
-0
-0
 0
 0
 0
@@ -465,9 +487,6 @@ nach anderen Ländern
 18.893
 53.553
 33.833
-17.823
-11.003
-11.003
 
 632.111.723.1
 
@@ -479,6 +498,9 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedsstaaten
 
+9033
+9034
+9038
 1703. 1010
 1090
 9010
@@ -488,10 +510,16 @@ nach EU-Mitgliedsstaaten
 0
 0
 0
+0
+0
+0
 
 Für Ausfuhren
 nach anderen Ländern
 
+17.823
+11.003
+11.003
 53.553
 10.503
 53.553
@@ -506,8 +534,8 @@ Ansatz
 4
 
 Zur Herstellung von Produkten der Tarifnummer 2103.9000 1.05
-Der Ausfuhrbeitragsansatz entspricht der Preisdifferenz
-für Weichweizenmehl gemäss Protokoll Nr. 2 über bestimmte
+Der Ausfuhrbeitragsansatz entspricht der Preisdifferenz für
+Weichweizenmehl gemäss Protokoll Nr. 2 über bestimmte
 landwirtschaftliche Verarbeitungserzeugnisse des Abkommens
 vom 22. Juli 1972 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft
 (SR 0.632.401.2; BBl 2004 6303)
