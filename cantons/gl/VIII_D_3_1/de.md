@@ -1,82 +1,55 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/3/1"
-title: "Einführungsgesetz zum Bundesgesetz vom 20. September 1949 über die Militärversicherung"
+title: "Einführungsgesetz zum Bundesgesetz über die Militärversicherung"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/34282/de"
+version: "2005-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/3/1/versions/1149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6936"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-1995
-
 VIII D/3/1
 
-Einführungsgesetz zum Bundesgesetz vom
-20. September 1949 über die Militärversicherung
-(Erlassen von der Landsgemeinde am 7. Mai 1950)
-(Genehmigt vom Bundesrat am 14. Juni 1950)
+Einführungsgesetz zum Bundesgesetz über die Militärversicherung
 
-I. Organisation
-Art. 1*
-Kantonales
-Versicherungsgericht;
-Zuständigkeit
+Vom 01.05.2005 (Stand 01.05.2005)
 
-Zuständige kantonale Instanz für die Beurteilung von Klagen im
-Sinne von Artikel 55 des Bundesgesetzes ist das Verwaltungsgericht.
-Art. 2 **
-......
+(Erlassen von der Landsgemeinde am 1. Mai 2005)
 
-II. Verfahren
-Art. 3 *
-Verfahren
+###### Art. 1 Kantonales Versicherungsgericht
 
-1
+<sup>1</sup> Kantonales Versicherungsgericht im Sinne von Artikel 57 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist das Verwaltungsgericht.
 
-Das Verfahren richtet sich unter Vorbehalt der Bestimmungen
-des Bundesgesetzes nach dem Gesetz über die Verwaltungsrechtspflege1).
-2
-Die Klage ist binnen sechs Monaten seit der Zustellung der
-Verfügung der Militärversicherung zu erheben.
-Art. 4 **
-......
-Art. 5 **
-......
-Art. 6**
-......
-Art. 7 **
-......
-Art. 8 **
-......
-** Art. 2, 4, 5, 6, 7, 8 aufgehoben LG 3. Mai 1987
-1)
-GS III G/1
+###### Art. 2 Kantonales Schiedsgericht
 
-1. 7.1987– 12
+<sup>1</sup> Das Schiedsgericht gemäss Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27 Absatz 3 MVG durch.
 
-1
+<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^1].
 
-VIII D/3/1
+###### Art. 3 Verfahren
 
-Militärversicherung – EG zum BG
+<sup>1</sup> Das Verfahren richtet sich unter Vorbehalt des Bundesrechts nach dem Verwaltungsrechtspflegegesetz[^2].
 
-Art. 9 **
-......
+###### Art. 4 Inkrafttreten; Aufhebung bisherigen Rechts
 
-III. Schlussbestimmungen
-1 Dieser Beschluss tritt am 7. Mai 1950 in Kraft.
-2 Er ist vom Bundesrat am 14. Juni 1950 genehmigt worden.
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Aenderung des Gesetzes:
-LG 3. Mai 1987
-(SBE 3. Bd. Heft 3 S. 229)
-Neuer Titel, Art. 1, 2 (+), 3, 4 (+), 5 (+), 6 (+), 7 (+), 8 (+),
-9 (+) in Kraft ab 1. Januar 1987
-(Genehm. BR 17. November 1987)
+<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Einführungsgesetz vom 7. Mai 1950 zum Bundesgesetz vom 20. September 1949 über die Militärversicherung aufgehoben.
 
-** Art. 9 aufgehoben LG 3. Mai 1987
+SBE IX/4 221
 
-2
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.05.2005 | 01.05.2005 | Erlass | Erstfassung | SBE IX/4 221 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.05.2005 | 01.05.2005 | Erstfassung | SBE IX/4 221 |
+
+[^1]: GS II C/1/2, per 1. Januar 2008 aufgehoben; nun GS II C/1/1
+[^2]: GS III G/1
