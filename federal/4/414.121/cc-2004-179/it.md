@@ -4,8 +4,8 @@ sr: "414.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/179"
 title: "Ordinanza del Consiglio dei PF del 5 febbraio 2004 sull'Audit interno del settore dei PF"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/179/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-179-20040401-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/179/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-179-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’Ispettorato delle finanze del settore dei PF
 
 414.121
 
-del 5 febbraio 2004 (Stato 23 marzo 2004)
+del 5 febbraio 2004 (Stato 26 aprile 2005)
 
 Il Consiglio dei PF,
 visto l’articolo 35a capoverso 2 della legge del 4 ottobre 19911 sui PF;
@@ -39,19 +39,18 @@ Art. 2
 Statuto dell’Ispettorato delle finanze
 
 1 L’Ispettorato delle finanze opera in modo autonomo e indipendente.
-2 Esso è integrato nella segreteria generale del Consiglio dei PF ed è subordinato al
+2 È subordinato al vicepresidente del Consiglio dei PF.3
 
-segretario generale del Consiglio dei PF sul piano amministrativo.
-Art. 3
+Art. 34
 
 Comitato di vigilanza
 
-1 La vigilanza sull’Ispettorato delle finanze è esercitata da un comitato istituito
+1 La vigilanza sull’Ispettorato delle finanze è esercitata da un comitato (comitato di
 
-conformemente all’articolo 18 del regolamento interno del 17 dicembre 20033 del
-Consiglio dei PF.
+vigilanza) istituito ai sensi dell’articolo 18 del regolamento interno del 17 dicembre
+20035 del Consiglio dei PF.
 2 Il responsabile dell’Ispettorato delle finanze partecipa alle sedute del comitato di
-vigilanza del Consiglio dei PF.
+vigilanza.
 
 Art. 4
 
@@ -60,14 +59,18 @@ Diritti e obblighi dell’Ispettorato delle finanze
 1 L’Ispettorato delle finanze gode di un diritto illimitato all’informazione. Esso può
 
 consultare tutti gli atti ed esigere informazioni indispensabili all’adempimento dei
-suoi compiti. Si assicura di disporre di tutte le informazioni riguardanti i fatti, i
-progetti e le istruzioni importanti degli istituti del settore dei PF.
 RU 2004 1421
 1
 RS 414.110
 2
 RS 614.0
 3
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
+4
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
+5
 RS 414.110.2
 
 1
@@ -76,6 +79,8 @@ RS 414.110.2
 
 Scuola universitaria
 
+suoi compiti. Si assicura di disporre di tutte le informazioni riguardanti i fatti, i
+progetti e le istruzioni importanti degli istituti del settore dei PF.
 2 Svolge i suoi compiti con competenza, diligenza e discrezione.
 3 Esso non ha il diritto d’impartire istruzioni. Non gli sono delegati compiti di tipo
 
@@ -92,18 +97,17 @@ la redditività e l’efficacia.
 
 parsimonioso, se il rapporto tra costi e benefici è favorevole e se le uscite finanziarie
 producono gli effetti desiderati.
-Art. 6
+Art. 66
 
 Programma di revisione e verifiche speciali
 
 1 L’Ispettorato delle finanze propone ogni anno un programma di revisione d’intesa
 
-con il Controllo federale delle finanze. Esso è approvato dal comitato di vigilanza
-del Consiglio dei PF in accordo con il segretario generale del Consiglio dei PF.
-2 I PF e gli istituti di ricerca possono richiedere verifiche speciali. Il comitato di
+con il Controllo federale delle finanze. Il programma è approvato dal comitato di
+vigilanza.
+2 Il comitato di vigilanza autorizza le verifiche speciali richieste dai PF e dagli
 
-vigilanza del Consiglio dei PF, d’intesa con il segretario generale del Consiglio dei
-PF, autorizza tali verifiche.
+istituti di ricerca.
 Art. 7
 
 Rapporto
@@ -114,16 +118,13 @@ esso sono contenuti i risultati delle verifiche e le raccomandazioni emanate.
 2 Il
 
 rapporto di revisione è inviato al presidente del PF oppure al direttore
-dell’istituto di ricerca le cui finanze sono state oggetto di verifica. Il segretario
-generale del Consiglio dei PF riceve per conoscenza una copia di ciascun rapporto. I
-rapporti di revisione sono inviati periodicamente per conoscenza al comitato di
-vigilanza del Consiglio dei PF e al Controllo federale delle finanze.
+dell’istituto di ricerca le cui finanze sono state oggetto di verifica. I membri del
+comitato di vigilanza ricevono una copia di ogni rapporto. I rapporti di revisione
+sono inviati periodicamente per conoscenza al Controllo federale delle finanze.7
 
-3 L’Ispettorato
+3 L’Ispettorato delle finanze stende alla fine dell’anno un rapporto d’attività destina-
 
-delle finanze allestisce alla fine dell’anno un rapporto d’attività
-destinato al comitato di vigilanza del Consiglio dei PF, al segretario generale del
-Consiglio dei PF, nonché al Controllo federale delle finanze.
+to al comitato di vigilanza. Il Controllo federale delle finanze ne riceve una copia.8
 Art. 8
 
 Procedura in caso di contestazione
@@ -131,30 +132,44 @@ Procedura in caso di contestazione
 1 I PF e gli istituti di ricerca esprimono per scritto il loro parere sulle raccomanda-
 
 zioni emanate dall’Ispettorato delle finanze entro i termini stabiliti.
-2 Se il parere diverge in modo significativo dalle raccomandazioni, oppure se consta-
 
-ta che importanti raccomandazioni non sono state attuate, l’Ispettorato delle finanze
-sottopone il caso al comitato di vigilanza del Consiglio dei PF unitamente ad una
-proposta scritta. Nel contempo informa il segretario generale del Consiglio dei PF e
-il Controllo federale delle finanze.
+6
+7
+8
 
 2
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
 
 Ispettorato delle finanze del settore dei PF
 
 414.121
 
-3 Se il comitato di vigilanza del Consiglio dei PF non accoglie la proposta, l’insieme
+2 Se il parere diverge in modo significativo dalle raccomandazioni oppure se consta-
 
-degli atti è trasmesso al Controllo federale delle finanze. Questi esamina i fatti e
-fornisce la propria valutazione per scritto al comitato di vigilanza del Consiglio dei
-PF. Nel contempo vengono informati il segretario generale del Consiglio dei PF e
-l’Ispettorato delle finanze.
+ta che importanti raccomandazioni non sono state attuate, l’Ispettorato delle finanze
+sottopone il caso al comitato di vigilanza unitamente ad una proposta scritta.9
+3 Le decisioni del comitato di vigilanza vengono comunicate all’Ispettorato delle
+
+finanze e al Controllo federale delle finanze.10
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2004.
+
+9
+10
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1825).
 
 3
 

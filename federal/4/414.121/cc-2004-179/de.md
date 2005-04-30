@@ -4,8 +4,8 @@ sr: "414.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/179"
 title: "Verordnung des ETH-Rates vom 5. Februar 2004 für das Interne Audit des ETH-Bereichs"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/179/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-179-20040401-de-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/179/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-179-20050501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des ETH-Rates
 
 414.121
 
-vom 5. Februar 2004 (Stand am 23. März 2004)
+vom 5. Februar 2004 (Stand am 26. April 2005)
 
 Der ETH-Rat,
 gestützt auf Artikel 35a Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -34,28 +34,29 @@ bewertet insbesondere die Risikomanagementprozesse, die Steuerungs- und
 Kontrollsysteme sowie die Governanceprozesse und trägt zu deren Verbesserung
 bei.
 
-3 Für
+3 Für die Finanzaufsicht über den ETH-Rat und seinen Stab ist das Finanzinspektorat
 
-die Finanzaufsicht über den ETH-Rat und sein Generalsekretariat ist das
-Finanzinspektorat nicht zuständig.
+nicht zuständig.3
 Art. 2
 
 Stellung des Finanzinspektorats
 
 1 Das Finanzinspektorat nimmt seine Aufgaben unabhängig und selbständig wahr.
-2 Es ist in das Generalsekretariat des ETH-Rates eingegliedert und untersteht admi-
+2 Es untersteht der Vizepräsidentin oder dem Vizepräsidenten des ETH-Rates.4
 
-nistrativ dem Generalsekretär oder der Generalsekretärin des ETH-Rates.
-Art. 3
+Art. 35
 
-Aufsichtsausschuss
+Aufsicht
 
-1 Die Aufsicht über das Finanzinspektorat wird durch einen nach Artikel 18 der
+1 Die
 
-Geschäftsordnung ETH-Rat vom 17. Dezember 20033 eingesetzten Ausschuss wahrgenommen.
-2 Der Leiter oder die Leiterin des Finanzinspektorats nimmt an den Sitzungen des
+Aufsicht über das Finanzinspektorat wird durch den nach Artikel 18 der
+Geschäftsordnung ETH-Rat vom 17. Dezember 20036 eingesetzten Finanzausschuss
+wahrgenommen.
 
-Aufsichtsausschusses des ETH-Rates teil.
+2 Die Leiterin oder der Leiter des Finanzinspektorates nimmt an den Sitzungen des
+
+Finanzausschusses teil.
 
 AS 2004 1421
 1
@@ -63,6 +64,15 @@ SR 414.110
 2
 SR 614.0
 3
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
+4
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
+5
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
+6
 SR 414.110.2
 
 1
@@ -97,20 +107,19 @@ der Finanzaufsicht sind Ordnungsmässigkeit, Rechtmässigkeit, Wirtschaftlichkei
 
 werden, ob Kosten und Nutzen in einem günstigen Verhältnis stehen und ob die
 finanziellen Aufwendungen die erwarteten Wirkungen haben.
-Art. 6
+Art. 67
 
 Revisionsprogramm und Sonderprüfungen
 
 1 Das
 
 Finanzinspektorat schlägt jährlich in Absprache mit der Eidgenössischen
-Finanzkontrolle ein Revisionsprogramm vor. Dieses wird im Einvernehmen mit dem
-Generalsekretär oder der Generalsekretärin des ETH-Rates vom Aufsichtsausschuss
-des ETH-Rates genehmigt.
+Finanzkontrolle ein Revisionsprogramm vor. Dieses bedarf der Genehmigung durch
+den Finanzausschuss.
 
 2 Die ETH und die Forschungsanstalten können Sonderprüfungen beantragen. Diese
 
-müssen vom Aufsichtsausschuss des ETH-Rates im Einvernehmen mit dem Generalsekretär oder der Generalsekretärin des ETH-Rates genehmigt werden.
+bedürfen der Genehmigung durch den Finanzausschuss.
 Art. 7
 
 Berichterstattung
@@ -118,18 +127,28 @@ Berichterstattung
 1 Das Finanzinspektorat verfasst über jede durchgeführte Revision einen Bericht.
 
 Dieser enthält die Prüfungsergebnisse und die abgegebenen Empfehlungen.
-2 Der Revisionsbericht geht an den Präsidenten oder die Präsidentin der geprüften
+2 Der Revisionsbericht geht an die Präsidentin oder den Präsidenten der geprüften
 
-ETH oder den Direktor oder die Direktorin der geprüften Forschungsanstalt. Von
-jedem Revisionsbericht erhält der Generalsekretär oder die Generalsekretärin des
-ETH-Rates eine Kopie zur Kenntnisnahme. Die Revisionsberichte werden dem
-Aufsichtsausschuss des ETH-Rates und der Eidgenössischen Finanzkontrolle periodisch zur Kenntnis gebracht.
+ETH oder die Direktorin oder den Direktor der geprüften Forschungsanstalt. Von
+jedem Revisionsbericht geht eine Kopie an die Mitglieder des Finanzausschusses.
+Die Revisionsberichte werden der Eidgenössischen Finanzkontrolle periodisch zur
+Kenntnis gebracht.8
 3 Das Finanzinspektorat erstattet auf das Jahresende einen Tätigkeitsbericht zuhan-
 
-den des Aufsichtsausschusses des ETH-Rates und des Generalsekretärs oder der
-Generalsekretärin des ETH-Rates sowie der Eidgenössischen Finanzkontrolle.
+den des Finanzausschusses. Eine Kopie geht an die Eidgenössische Finanzkontrolle.9
+
+7
+8
+9
 
 2
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
 
 Finanzinspektorat des ETH-Bereichs
 
@@ -145,17 +164,23 @@ inspektorats schriftlich in der vorgegebenen Frist Stellung.
 2 Zeigt sich in der Stellungnahme eine wesentliche Differenz zu den Empfehlungen
 
 oder stellt das Finanzinspektorat fest, dass wesentliche Empfehlungen nicht umgesetzt werden, so unterbreitet es die Angelegenheit mit einem schriftlichen Antrag
-dem Aufsichtsausschuss des ETH-Rates. Gleichzeitig orientiert es den Generalsekretär oder die Generalsekretärin des ETH-Rates und die Eidgenössische Finanzkontrolle.
-3 Stimmt der Aufsichtsausschuss des ETH-Rates dem Antrag nicht zu, so sind die
+dem Finanzausschuss.10
+3 Der Finanzausschuss teilt seine Entscheide dem Finanzinspektorat und der Eidge-
 
-einschlägigen Akten der Eidgenössischen Finanzkontrolle vorzulegen. Diese prüft
-den Sachverhalt und gibt ihre Beurteilung schriftlich dem Aufsichtsausschuss des
-ETH-Rates bekannt. Gleichzeitig werden der Generalsekretär oder die Generalsekretärin des ETH-Rates und das Finanzinspektorat orientiert.
+nössischen Finanzkontrolle mit.11
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2004 in Kraft.
+
+10
+11
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1825).
 
 3
 
