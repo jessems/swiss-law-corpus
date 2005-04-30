@@ -1,0 +1,362 @@
+---
+jurisdiction: "AG"
+number: "122.363"
+title: "Verordnung über den Vollzug der Bundesvorschriften über die Begrenzung der Zahl der Ausländer"
+lang: "de"
+version: "2005-05-01"
+source: "https://www.lexfind.ch/tolv/579/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/128"
+format: "pdf"
+---
+
+122.363
+
+Verordnung
+über den Vollzug der Bundesvorschriften
+über die Begrenzung der Zahl der Ausländer
+(VBVO)
+Vom 22. Juni 1987
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf Art. 23 Abs. 4 und Art. 44 der bundesrätlichen Verordnung
+über die Begrenzung der Zahl der Ausländer (BVO) vom 6. Oktober
+1986 1) und Art. 12 Abs. 1 lit. b und Abs. 2 lit. l der Verordnung über die
+Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der
+Ausländer (Gebührenverordnung ANAG) vom 20. Mai 1987 2),
+beschliesst:
+§ 1 3)
+Kantonale Arbeitsmarktbehörde und kantonale Fremdenpolizeibehörde im Amtsstellen
+Sinne der BVO ist das Migrationsamt Kanton Aargau (MKA).
+§ 1a 4)
+Die in dieser Verordnung verwendeten Funktions-, Berufs- und Perso- Funktions-,
+Berufs- und
+nenbezeichnungen beziehen sich auf beide Geschlechter.
+Personenbezeichnungen
+
+1) SR 823.21
+2) SR 142.241
+3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 155).
+4) Eingefügt durch Verordnung vom 20. November 1996, in Kraft seit 1. Januar
+
+1997 (AGS 1996 S. 376).
+
+1
+
+122.363
+
+Begrenzung der Zahl der Ausländer (VBVO)
+
+Geltungsbereich
+
+§ 1b 1)
+Der Geltungsbereich dieser Verordnung bestimmt sich nach Art. 2 Abs. 2
+der Verordnung über die Begrenzung der Zahl der Ausländer (BVO) vom
+6. Oktober 1986 2).
+
+Gesuche
+
+Grenzgänger
+
+§ 2 3)
+1
+Sämtliche von kantonalen Behörden zu beurteilenden Gesuche im
+Zusammenhang mit der BVO sind beim Migrationsamt einzureichen. 4)
+2
+Die Einreichung folgender Gesuche obliegt dem Arbeitgeber:
+a) Gesuche um Grenzgängerbewilligungen (Art. 23 BVO);
+b) 5) Gesuche um Zuteilungen aus den kantonalen Höchstzahlen für
+Jahres- (Art. 14 BVO) und Kurzaufenthaltsbewilligungen (Art. 20
+BVO);
+c) 6) Gesuche um Zuteilungen aus den Höchstzahlen des Bundes für
+Jahres- (Art. 15 BVO) und Kurzaufenthaltsbewilligungen (Art. 21
+BVO);
+d) Gesuche um Ersatzbewilligungen (Art. 30 BVO);
+e) sämtliche Gesuche um Bewilligung der Einreise zum Stellenantritt
+(Art. 51 BVO), um Verlängerung und Erneuerung von Bewilligungen
+(Art. 25–27 BVO) und Bewilligung des Stellen-, Berufs- und
+Kantonswechsels (Art. 29 BVO).
+§ 3
+1
+Die Grenzzone (Art. 23 Abs. 3 BVO) umfasst mit Ausnahme des
+Bezirks Muri den ganzen Kanton Aargau.
+2
+In Frankreich wohnhafte Grenzgänger dürfen nur in den Bezirken
+Laufenburg und Rheinfelden arbeiten.
+
+1) Eingefügt durch § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetz-
+
+gebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+2) SR 823.21
+3) Fassung gemäss Verordnung vom 18. Juni 1997, in Kraft seit 1. August 1997
+(AGS 1997 S. 172).
+4) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+2003 S. 155).
+5) Fassung
+gemäss § 15 Abs. 3 der Vollziehungsverordnung zur
+Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002,
+in Kraft seit 1. Juni 2002 (AGS 2002 S. 124).
+6) Fassung
+gemäss § 15 Abs. 3 der Vollziehungsverordnung zur
+Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002,
+in Kraft seit 1. Juni 2002 (AGS 2002 S. 124).
+
+2
+
+Begrenzung der Zahl der Ausländer (VBVO)
+
+122.363
+
+Der Stellenantritt bei einer Firma, die Personalverleih betreibt, wird
+einem Grenzgänger nur bewilligt, wenn die durch ihn bei einer Einsatzfirma zu besetzende Stelle den in § 6 dieser Verordnung und Art. 7 BVO
+festgehaltenen Kriterien entspricht. In der Grenzgängerbewilligung eines
+bei einer Personalverleihfirma tätigen Ausländers ist der Name der Einsatzfirma und die Dauer des Einsatzes zu vermerken. 1)
+3
+
+§ 4
+Der Regierungsrat erlässt die erforderlichen Richtlinien über die für die Richtlinien
+Bewilligung zum Stellenantritt massgebenden arbeitsmarktlichen Kriterien.
+§ 5
+Gesuche um Zuteilungen aus den kantonalen Höchstzahlen für Jah- Jahresaufenthalts2)
+resaufenthaltsbewilligungen sind einzureichen bevor mit der Personal- bewilligungen
+rekrutierung im Ausland begonnen wird. In begründeten Ausnahmefällen
+kann auch auf ein Gesuch eingetreten werden, bei dem zum Vornherein
+feststeht, welcher Ausländer aufgrund der beantragten Zuteilung einreisen
+soll. 3)
+2
+... 4)
+3
+Das Migrationsamt teilt die dem Kanton verfügbaren Höchstzahlen für
+Jahresaufenthaltsbewilligungen unter dem Vorbehalt nicht voraussehbarer
+Bedarfsänderungen auf verschiedene Wirtschaftszweige auf. Es sorgt
+damit für eine angemessene Berücksichtigung aller auf ausländische
+Arbeitskräfte angewiesenen Branchen. 5)
+1
+
+§ 6
+1
+Stellen, die durch einen Ausländer ohne Niederlassungsbewilligung Meldung
+besetzt werden sollen, sind den Regionalen Arbeitsvermittlungszentren offener Stellen
+1) Fassung gemäss Verordnung vom 18. Juni 1997, in Kraft seit 1. August 1997
+
+(AGS 1997 S. 172).
+2) Fassung gemäss § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetz-
+
+gebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+3) Fassung gemäss § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+4) Aufgehoben durch § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+5) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+2003 S. 155).
+
+3
+
+122.363
+
+Begrenzung der Zahl der Ausländer (VBVO)
+
+(RAV) des Amtes für Wirtschaft und Arbeit (AWA) während längstens
+4 Wochen als offen zu melden (Art. 7 Abs. 4 lit. b BVO). Für die
+Meldung ist das offizielle Stellenmeldeformular des Staatssekretariats für
+Wirtschaft (SECO) zu verwenden. 1)
+2
+Unter Berücksichtigung der jeweiligen Arbeitsmarktlage kann das
+Migrationsamt die Meldefrist vorübergehend verkürzen oder auf das
+Erfordernis der vorherigen Stellenmeldung verzichten: 2)
+a) wenn das Gesuch ausgewiesene Berufs- und Fachleute betrifft, von
+denen mit grosser Sicherheit zum vornherein feststeht, dass sie auf
+dem inländischen Arbeitsmarkt nicht rekrutiert werden können,
+b) wenn das Gesuch einen von den Höchstzahlen ausgenommenen
+Ausländer betrifft (Art. 13 BVO),
+c) wenn das Gesuch einen Stellen-, Berufs- oder Kantonswechsel
+betrifft (Art. 29 BVO).
+
+Selbstständige
+Erwerbstätigkeit
+
+Arbeitgeber
+
+§ 7
+1
+Einem Ausländer ohne Niederlassungsbewilligung ist eine selbstständige
+Erwerbstätigkeit (Art. 6 Abs. 1 und Art. 42 Abs. 1 lit. c BVO) nicht
+erlaubt; zulässig ist nur eine von einem Arbeitgeber auf Grund eines
+Arbeitsvertrages entlöhnte Tätigkeit.
+2
+Als selbstständige Erwerbstätigkeit gilt auch die Anstellung bei einer
+Firma, die sich zu einem wesentlichen Teil im Besitze des betreffenden
+Ausländers befindet und von diesem kontrolliert werden kann.
+3
+Die selbstständige Erwerbstätigkeit kann ausnahmsweise bewilligt werden, wenn dies einem besonderen volkswirtschaftlichen oder sonstigen
+öffentlichen Interesse entspricht.
+§ 8
+Als Arbeitgeber gilt diejenige natürliche oder juristische Person, die mit
+dem betreffenden Ausländer einen Arbeitsvertrag abgeschlossen hat bzw.
+abzuschliessen gedenkt.
+2
+Ein Personal entleihender Einsatzbetrieb gilt nicht als Arbeitgeber. Er
+hat sich jedoch zu vergewissern, dass alle bei ihm tätigen Ausländer über
+die dazu erforderlichen Bewilligungen verfügen (Art. 10 BVO).
+1
+
+1) Fassung gemäss § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetz-
+
+gebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+2) Fassung des Einleitungssatzes gemäss Verordnung vom 21. Mai 2003, in Kraft
+seit 1. Juli 2003 (AGS 2003 S. 155).
+
+4
+
+Begrenzung der Zahl der Ausländer (VBVO)
+
+122.363
+
+§ 9
+1
+Bewilligungen an ausländische Arbeitnehmer von Firmen mit Sitz im Firmen
+Sitz im
+Ausland werden nur erteilt, wenn die betreffenden Arbeiten keiner mit
+Ausland
+inländischen Firma unter den orts- und berufsüblichen Bedingungen
+übertragen werden können.
+2
+Während der Dauer ihres Einsatzes im Kanton Aargau haben die von
+ausländischen Firmen angestellten Arbeitnehmer Anspruch auf die in der
+Schweiz orts- und berufsüblichen Arbeitsbedingungen.
+3
+Wer eine Firma mit Sitz im Ausland beauftragt, in der Schweiz Arbeiten
+auszuführen, hat dafür zu sorgen, dass die betreffenden Ausländer die
+dazu erforderlichen fremdenpolizeilichen Bewilligungen erhalten.
+§ 10
+1
+Zusätzlich zu allfälligen fremdenpolizeilichen Gebühren werden für die Gebühren
+arbeitsmarktliche Begutachtung und Bearbeitung folgende Gebühren
+erhoben: 1)
+a) 2) Jahresaufenthalter, pro zugeteilte Bewilligungseinheit
+Fr. 500.–
+b) 3) Kurzaufenthalter, pro zugeteilte Bewilligungseinheit
+Fr. 250.–
+c) 4) Gemäss Art. 13 BVO von Höchstzahlen
+ausgenommene Bewilligungen
+Fr. 250.–
+d) 5)
+e) Grenzgänger
+– erstmalige Bewilligung, pro Gesuch
+Fr. 80.–
+– ... 6)
+f) 7)
+
+1) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 138).
+2) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 138).
+3) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 138).
+4) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 138).
+5) Aufgehoben
+
+durch § 15 Abs. 3 der Vollziehungsverordnung zur
+Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002,
+in Kraft seit 1. Juni 2002 (AGS 2002 S. 124).
+6) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+(AGS 2005 S. 138).
+7) Aufgehoben durch § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+
+5
+
+122.363
+
+Begrenzung der Zahl der Ausländer (VBVO)
+
+g) 1) Androhung oder Anordnung einer Sanktion gemäss
+Art. 55 BVO, je nach Aufwand, maximal
+Fr. 600.–
+2
+... 2)
+3
+... 3)
+4
+Für besonders aufwendige Gesuche kann die Gebühr angemessen erhöht
+werden.
+4bis
+Für Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb
+der normalen Arbeitszeit verrichtet werden, werden Zuschläge bis 50 %
+der ordentlichen Gebühren verrechnet. 4)
+5
+In Härtefällen oder bei Rückzug eines Gesuches kann die Gebühr
+herabgesetzt oder erlassen werden.
+6
+Öffentlichen oder karitativen Institutionen des Gesundheits-, Erziehungs- und Anstaltswesens können die Gebühren ganz oder teilweise
+erlassen werden. 5)
+7
+Die Gebühren sind von der gesuchstellenden arbeit- oder auftraggebenden Person zu bezahlen. Hat diese ihren Sitz im Ausland, so hat die
+schweizerische auftraggebende Person die Gebühr zu bezahlen. 6)
+8
+Für ablehnende Entscheide können Gebühren in der Höhe des effektiv
+verursachten Aufwands erhoben werden, wobei der Stundenansatz maximal Fr. 120.– beträgt. Die Höchstgebühren nach Absatz 1 dürfen in der
+Regel nicht überschritten werden. 7)
+
+Übergangsbestimmung
+
+§ 11
+Früher erteilte Bewilligungen, die auf Grund dieser Verordnung nicht
+mehr erteilt werden könnten, bleiben gültig und können verlängert werden, sofern die Bestimmungen der BVO oder anderer Rechtserlasse dies
+nicht ausschliessen.
+
+1) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 155).
+2) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+3) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+4) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+5) Fassung gemäss Verordnung vom 18. Juni 1997, in Kraft seit 1. August 1997
+
+(AGS 1997 S. 172).
+6) Fassung gemäss Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+7) Fassung gemäss Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+
+6
+
+Begrenzung der Zahl der Ausländer (VBVO)
+
+122.363
+
+§ 12
+Aufhebung
+Es sind aufgehoben:
+geltenden Rechts
+a) §§ 1–4 der Verordnung über die Begrenzung der Zahl der erwerbstätigen und über die Meldung wegziehender Ausländer vom 27.
+August 1973/5. August 1974/23. Februar 1981 1),
+b) § 1 Abs. 3, § 2 Abs. 1 letzter Satz und § 3 Ziff. 4 der Verordnung
+über die Regelung des kleinen Grenzverkehrs im Abschnitt des Kantons Aargau vom 27. August 1970/8. Januar 1973/13. Juni 1983/24.
+Juni 1985 2).
+§ 13
+Diese Verordnung tritt acht Tage nach der Veröffentlichung in der Inkrafttreten
+Gesetzessammlung in Kraft.
+Veröffentlichung: 8. August 1987
+
+1) SAR 122.361
+2) SAR 121.731
+
+7
