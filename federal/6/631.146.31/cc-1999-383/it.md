@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050401-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 26 aprile 2005)
+del 20 settembre 1999 (Stato 17 maggio 2005)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -225,8 +225,8 @@ n. I delle O del DFF del 14 gen. 2004 (RU 2004 453), del 31 mar. 2004 (RU 2004 1
 del 30 apr. 2004 (RU 2004 2351), del 28 mag. 2004 (RU 2004 2965), del 30 giu. 2004
 (RU 2004 3381), del 30 ago. 2004 (RU 2004 4127), del 30 set. 2004 (RU 2004 4349),
 del 30 nov. 2004 (RU 2004 4969), del 28 ott. 2004 (RU 2004 4563), del 20 gen. 2005
-(RU 2005 501), del 28 gen. 2005 (RU 2005 727), del 28 feb. 2005 (RU 2005 1247) e del
-6 apr. 2005 (RU 2005 1827).
+(RU 2005 501), del 28 gen. 2005 (RU 2005 727), del 28 feb. 2005 (RU 2005 1247),
+del 6 apr. 2005 (RU 2005 1827) e del 29 apr. 2005 (RU 2005 2125).
 
 3
 
@@ -632,7 +632,7 @@ Fr. / 100 kg
 peso lordo
 
 2.—
-28.—
+31.—
 28.––
 1.85
 —.50
@@ -750,7 +750,7 @@ peso lordo
 
 10.—
 40.—
-30.––
+33.––
 20.—
 20.—
 40.—
@@ -982,7 +982,7 @@ per usi tecnici
 4.—
 
 10.—
-19.20
+18.—
 
 10.—
 10.—
@@ -2282,8 +2282,8 @@ per la concia
 40 00
 91 00
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 21
 

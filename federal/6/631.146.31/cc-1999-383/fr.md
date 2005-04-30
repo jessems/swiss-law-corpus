@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050401-fr-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 26 avril 2005)
+du 20 septembre 1999 (Etat le 17 mai 2005)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -80,8 +80,7 @@ b.
 Bases de la perception des droits
 
 pour les reproducteurs de volailles de chair, selon le nombre des volailles de
-chair abattues, la consommation d’aliments fourragers admise pour les
-reproducteurs étant de 600 g par pièce de volaille de chair abattue.
+chair abattues, la consommation d’aliments fourragers admise pour les reproducteurs étant de 600 g par pièce de volaille de chair abattue.
 
 4 Ont droit à un remboursement les agriculteurs indigènes engraisseurs de volailles
 
@@ -234,7 +233,7 @@ selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
 du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
 (RO 2004 4349), du 28 oct. 2004 (RO 2004 4563), du 30 nov. 2004 (RO 2004 4969), du
 20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727), du 28 fév. 2005
-(RO 2005 1247) et du 6 avril 2005 (RO 2005 1827).
+(RO 2005 1247), du 6 avril 2005 (RO 2005 1827) et du 29 avril 2005 (RO 2005 2125).
 
 3
 
@@ -617,7 +616,7 @@ l’affouragement
 
 exempt
 2.—
-28.—
+31.—
 28.––
 1.85
 —.50
@@ -721,7 +720,7 @@ pour usages techniques
 
 10.—
 40.—
-30.––
+33.––
 
 pour la fabrication de
 pâtes
@@ -980,7 +979,7 @@ pour l’affouragement
 40.—
 
 10.—
-19.20
+18.––
 
 10.—
 10.—
