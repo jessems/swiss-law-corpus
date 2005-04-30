@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050201-fr-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 22 février 2005)
+du 27 janvier 2005 (Etat le 7 juin 2005)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -28,19 +28,19 @@ Taux des contributions à l’exportation
 
 Les méthodes de calcul des taux des contributions à l’exportation et les taux des
 contributions à l’exportation sont fixés dans l’annexe.
-Art. 2
+Art. 22
 
 Exportations vers des pays déterminés
 
-Les exportations à destination d’Andorre, de Saint-Marin, du Vatican, de Ceuta et
-Melilla ainsi que des enclaves douanières suisses sont assimilées aux exportations
-vers les Etats membres de l’UE.
+Les exportations à destination de Saint-Marin, du Vatican, de Ceuta et Melilla ainsi
+que des enclaves douanières suisses sont assimilées aux exportations vers les Etats
+membres de l’UE.
 Art. 3
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 octobre 1995 sur les taux des contributions à l’exportation de
-produits agricoles de base2 est abrogée.
+produits agricoles de base3 est abrogée.
 Art. 4
 
 Entrée en vigueur
@@ -51,6 +51,8 @@ RO 2005 1045
 1
 RS 632.111.72
 2
+Nouvelle teneur selon le ch. I de l'O du DFF du 9 mai 2005 (RO 2005 2255).
+3
 [RO 1995 4665, 2004 4267]
 
 1
@@ -59,7 +61,7 @@ RS 632.111.72
 
 Tarif douanier suisse
 
-Annexe
+Annexe4
 (art. 1)
 
 A
@@ -70,7 +72,7 @@ Méthodes de calcul des taux des contributions
 1. Les parts suivantes de graisse du lait et de protéine du lait sont applicables pour
 le calcul des taux des contributions à l’exportation pour les matières de base du lait:
 Numéro du tarif des Produit de référence (sigle)
-douanes
+douanes5
 
 Part de
 graisse du lait
@@ -113,7 +115,7 @@ Beurre (BUT)
 
 0,01
 
-2. Les différences de prix et les aides intérieures3 ci-après sont applicables pour le
+2. Les différences de prix et les aides intérieures6 ci-après sont applicables pour le
 calcul des taux des contributions à l’exportation:
 
 (cUE )
@@ -168,7 +170,9 @@ BUT
 385.90
 946.00
 
-3
+4
+5
+6
 
 2
 
@@ -180,6 +184,8 @@ BUT
 
 (e monde = c monde + d )
 
+Mise à jour selon le ch. I de l'O du DFF du 9 mai 2005 (RO 2005 2255).
+RS 632.10 annexe
 Ch. 1 de l’annexe à l’O du DFE du 7 déc. 1998 concernant le montant des aides
 pour les produits laitiers et les dispositions relatives à l’importation de poudre
 de lait entier (RS 916.350.21).
@@ -332,9 +338,33 @@ aides intérieures.
 
 632.111.723.1
 
+Tarif douanier suisse
+
+6. En dérogation aux ch. 3 à 5, les taux suivants sont valables pour les matières de
+base du lait ci-après, pour autant que le produit agricole transformé présente une
+teneur en eau de plus de 60 % en poids et soit exporté vers un Etat membre de l’UE:
+Numéro du tarif
+des douanes
+
+Désignation des produits de base
+
+Taux réduit
+
+ex 0401. 2010/2090
+3010
+ex 0401. 3020
+
+Lait frais, sauf celui pour la
+fabrication de glaces comestibles
+Crème fraîche, sauf celle pour la
+fabrication de glaces comestibles
+
+18 fr. par 100 kg de matière de base
+
 B
 
-Tarif douanier suisse
+Réduction de 15 % des taux selon
+ch. 3 et 4
 
 Taux des contributions à l’exportation pour les matières
 de base autres que celles du lait
@@ -384,10 +414,6 @@ ex
 9023
 9028
 9031
-9032
-9033
-9034
-9038
 ex
 
 4
@@ -403,10 +429,6 @@ ex
 66.202
 66.202
 28.80
-0
-0
-0
-0
 0
 0
 0
@@ -463,10 +485,6 @@ ex
 18.893
 18.893
 53.553
-33.833
-17.823
-11.003
-11.003
 
 632.111.723.1
 
@@ -479,6 +497,10 @@ Pour les exportations vers les Pour les exportations
 Etats membres de l’UE
 vers les autres pays
 
+9032
+9033
+9034
+9038
 1703. 1010
 1090
 9010
@@ -488,7 +510,15 @@ vers les autres pays
 0
 0
 0
+0
+0
+0
+0
 
+33.833
+17.823
+11.003
+11.003
 53.553
 10.503
 53.553
