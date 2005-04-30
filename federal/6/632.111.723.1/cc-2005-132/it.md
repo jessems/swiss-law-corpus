@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050201-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 22 febbraio 2005)
+del 27 gennaio 2005 (Stato 7 giugno 2005)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -28,18 +28,18 @@ Aliquote dei contributi all’esportazione
 
 Le modalità di calcolo delle aliquote dei contributi all’esportazione e le aliquote dei
 contributi all’esportazione sono stabilite nell’Allegato.
-Art. 2
+Art. 22
 
 Esportazioni verso determinati Paesi
 
-Le esportazioni verso Andorra, San Marino, Città del Vaticano, Ceuta e Melilla
-nonché verso le enclavi doganali svizzere sono equiparate alle esportazioni verso gli
-Stati membri dell’UE.
+Le esportazioni verso San Marino, Città del Vaticano, Ceuta e Melilla nonché verso
+le enclavi doganali svizzere sono equiparate alle esportazioni verso gli Stati membri
+dell’UE.
 Art. 3
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 ottobre 19952 sulle aliquote dei contributi all’esportazione dei
+L’ordinanza del 26 ottobre 19953 sulle aliquote dei contributi all’esportazione dei
 prodotti agricoli di base è abrogata.
 Art. 4
 
@@ -51,6 +51,8 @@ RU 2005 1045
 1
 RS 632.111.72
 2
+Nuovo testo giusta il n. I dell’O del DFF del 9 mag. 2005 (RU 2005 2255).
+3
 [RU 1995 4665, 2004 4267]
 
 1
@@ -59,7 +61,7 @@ RS 632.111.72
 
 Tariffa doganale svizzera
 
-Allegato
+Allegato4
 (art. 1)
 
 A
@@ -100,7 +102,7 @@ Burro (BUT)
 0,01
 
 Voce della tariffa
-doganale
+doganale5
 
 Prodotto di riferimento (designazione
 abbreviata)
@@ -118,7 +120,7 @@ latte
 
 82,0%
 
-2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso3:
+2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso6:
 
 (cUE )
 
@@ -175,7 +177,9 @@ BUT
 385.90
 946.00
 
-3
+4
+5
+6
 
 2
 
@@ -183,7 +187,9 @@ BUT
 315.90
 672.00
 
-N. 1 dell’Allegato all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti
+Aggiornato dal n. I dell’O del DFF del 9 mag. 2005 (RU 2005 2255).
+RS 632 916.10 Allegato
+N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti
 per i latticini e le prescrizioni relative all’importazione di latte intero in polvere
 (RS 916.350.21).
 
@@ -332,9 +338,33 @@ interni.
 
 632.111.723.1
 
-B
-
 Tariffa doganale svizzera
+
+6. In deroga alle cifre 3–5 di cui sopra, per le seguenti materie prime del latte sono
+valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
+tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
+dell’UE:
+Voce della tariffa doganale
+
+Designazione dei prodotti di base
+
+Aliquota ridotta
+
+ex 0401. 2010/2090
+3010
+ex 0401. 3020
+
+latte fresco, escluso quello per la
+fabbricazione di gelati commestibili
+crema fresca, esclusa quella per la
+fabbricazione di gelati commestibili
+
+18 fr. per 100 kg prodotti
+di base
+riduzione delle aliquote del
+15 % giusta le cifre 3 e 4
+
+B
 
 Aliquote dei contributi all’esportazione
 delle materie prime diverse da quelle del latte
@@ -379,11 +409,6 @@ ex
 9022
 9023
 9028
-9031
-9032
-9033
-9034
-9038
 ex
 
 4
@@ -406,11 +431,6 @@ verso altri Paesi
 66.202
 66.202
 28.80
-0
-0
-0
-0
-0
 0
 0
 0
@@ -465,11 +485,6 @@ verso altri Paesi
 29.983
 18.893
 18.893
-53.553
-33.833
-17.823
-11.003
-11.003
 
 632.111.723.1
 
@@ -481,6 +496,11 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+9031
+9032
+9033
+9034
+9038
 1703. 1010
 1090
 9010
@@ -490,10 +510,20 @@ gli Stati membri dell’UE
 0
 0
 0
+0
+0
+0
+0
+0
 
 Per le esportazioni
 verso altri Paesi
 
+53.553
+33.833
+17.823
+11.003
+11.003
 53.553
 10.503
 53.553
