@@ -4,27 +4,27 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20040101-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.350.21
 Ordinanza del DFE
-concernente l’importo degli aiuti per i latticini e le prescrizioni relative all’importazione di latte intero in polvere1
-del 7 dicembre 1998 (Stato 30 dicembre 2003)
+concernente l’importo degli aiuti per i latticini e
+le prescrizioni relative all’importazione di
+latte intero in polvere1
+
+916.350.21
+
+del 7 dicembre 1998
 
 Il Dipartimento federale dell’economia,
-visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 concernente
-i supplementi e gli aiuti nel settore lattiero (OSL),
-visto l’articolo 10 capoverso 3 dell’ordinanza del 7 dicembre 19983 concernente la
-transizione al nuovo disciplinamento del mercato lattiero (ordinanza di transizione
-nel settore del latte)
-e visto l’articolo 4 capoverso 2 dell’ordinanza del 7 dicembre 19984
-sull’importazione di latte e latticini, di oli e grassi commestibili, nonché di caseina e
-caseinati (OILOC),5
+visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 sul sostegno del
+prezzo del latte (OSL),
+visto l’articolo 4 capoverso 2 dell’ordinanza del 7 dicembre 19983 sull’importazione
+di latte e oli commestibili (OILOC),4
 ordina.
-Art. 16
+Art. 15
 
 Importo degli aiuti
 
@@ -33,50 +33,42 @@ Importo degli aiuti
 e l’importo degli aiuti all’esportazione per il formaggio sono fissati nell’allegato.
 2 L’aiuto all’esportazione per i latticini secondo l’articolo 12 capoverso 1 lettera b
 
-OSL ammonta, per equivalente-composizione, a:
-a.
+OSL ammonta a 27 centesimi per equivalente-composizione. Un equivalente-composizione corrisponde al contenuto in grasso e proteine di un chilogrammo di latte
+(73 g).6
+3 ...7
 
-31 centesimi dal 1° gennaio 2004 al 30 aprile 2004;
-
-b.
-
-29 centesimi dal 1° maggio 2004.7
-
-3 Un equivalente-composizione corrisponde al contenuto in grasso e proteine di un
-
-chilogrammo di latte (73 g).8
+Art. 2 e 38
 
 RU 1999 1220
 1
-Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5495).
 2
 RS 916.350.2
 3
-RS 916.350.3
-4
 RS 916.355.1
+4
+Nuovo testo giusta il n. I dell’O del DFE del 10 nov. 2004, in vigore dal 1° mag. 2005
+(RU 2004 4979).
 5
-Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5495).
-6
 Nuovo testo giusta il n. I dell’O del DFE del 21 dic. 2001, del 1° mag. 2002
 (RU 2002 1100).
+6
+Nuovo testo giusta il n. I dell’O del DFE del 10 nov. 2004, in vigore dal 1° mag. 2005
+(RU 2004 4979).
 7
-Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5495).
+Introdotto dal n. I dell’O del DFE del 26 nov. 2003 (RU 2003 5495). Abrogato dal
+n. I dell’O del DFE del 10 nov. 2004, con effetto dal 1° mag. 2005 (RU 2004 4979).
 8
-Introdotto dal n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+Abrogati dal n. I dell’O del DFE del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5495).
 
 1
 
 916.350.21
+Art. 4
 
 Agricoltura
-
-Art. 2 e 39
-Art. 4
 
 Prestazione all’interno del Paese per l’importazione di latte intero
 in polvere
@@ -131,47 +123,57 @@ Art. 6
 Esecuzione
 
 L’Ufficio federale dell’agricoltura esegue la presente ordinanza.
-
-9
-
-2
-
-Abrogati dal n. I dell'O del DFE del 26 nov. 2003, con effetto dal 1° gen. 2004
-(RU 2003 5495).
-
-Importo degli aiuti per i latticini nonché prescrizioni relative
-al settore del burro e all’importazione di latte intero in polvere
-
 Art. 7
-
-916.350.21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1999.
 
-3
+2
 
 916.350.21
 
-Agricoltura
+Importo degli aiuti per i latticini nonché prescrizioni relative
+al settore del burro e all’importazione di latte intero in polvere
 
-Allegato10
+Allegato9
 (art. 1 cpv. 1)
 
 Importo degli aiuti
 Designazione del prodotto
 
+Aiuto in franchi
+al chilogrammo
+dal 1° maggio 2005
+
 1
 
-Aiuti per promuovere lo smercio all’interno
-del Paese
+Aiuti per promuovere lo smercio all’interno del Paese
 
 1.1
 
 Burro (per uso artigianale e industriale)
-– grandi imballaggi (a partire da 1 chilogrammo)
-– grandi imballaggi (a partire da 1 chilogrammo)
+– grandi imballaggi da 1 kg (panetti)
+– grandi imballaggi da 1 kg (lastre)
+– grandi imballaggi superiori a 1 kg
+
+1.37
+2.09
+2.09
+
+Burro disidratato
+– burro fuso (BF) e frazioni semplici del grasso
+del latte
+– crema per arrostire
+
+3.30
+3.30
+
+Grasso di latte nel gelato commestibile
+– trasformazione di panna 35 % grasso in gelato
+commestibile
+
+1.15
 
 1.2
 
@@ -179,22 +181,10 @@ Burro (per uso artigianale e industriale)
 
 1.4
 
-10
+1.5
 
-4
+9
 
-Burro disidratato
-– burro fuso (BF) e frazioni semplici del grasso
-del latte
-– burro fuso (BF) e frazioni semplici del grasso
-del latte
-– crema per arrostire
-– crema per arrostire
-Grasso di latte nel gelato commestibile
-– trasformazione di panna 35% grasso in gelato
-commestibile
-– trasformazione di panna 35% grasso in gelato
-commestibile
 Latte scremato
 – Somministrato fresco agli animali
 – Succedanei del latte da foraggio
@@ -202,65 +192,39 @@ Latte scremato
 – per kg di latte scremato in polvere
 – Per kg di latte scremato trasformato in:
 – caseina acida
-– caseina acida
-– caseina al presame
 – caseina al presame
 – caseinati
-– caseinati
-– Promilk®
 – Promilk®
 – Miprotein®
-– Miprotein®
-
-Aiuto in franchi
-al chilogrammo
-dal 1° gennaio 2004
-
-2.95
-2.74 dal 1.5.2004
-
-4.30
-4.06 dal 1.5.2004
-4.30
-4.06 dal 1.5.2004
-
-1.51
-1.42 dal 1.5.2004
-0.08
-0.08
-0.88
-0.115
-0.11 dal 1.5.2004
-0.115
-0.11 dal 1.5.2004
-0.115
-0.11 dal 1.5.2004
-0.115
-0.11 dal 1.5.2004
-0.115
-0.11 dal 1.5.2004
-
-Nuovo testo giusta il n. II dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5495).
-
-916.350.21
-
-Importo degli aiuti per i latticini nonché prescrizioni relative
-al settore del burro e all’importazione di latte intero in polvere
-
-Designazione del prodotto
-
-1.5
-
-Aiuto in franchi
-al chilogrammo
-dal 1° gennaio 2004
-
 Latte intero in polvere e latte condensato
 – Latte intero in polvere 26 % grasso s.s., in caso
 di rinuncia all’importazione
-– Latte intero in polvere 26 % grasso s.s., in caso
-di rinuncia all’importazione
+
+0.07
+0.07
+0.77
+0.10
+0.10
+0.10
+0.10
+0.10
+
+0.67
+
+Nuovo testo giusta il n. II dell’O del DFE del 10 nov. 2004, in vigore dal 1° mag. 2005
+(RU 2004 4979).
+
+3
+
+916.350.21
+
+Agricoltura
+
+Designazione del prodotto
+
+Aiuto in franchi
+al chilogrammo
+dal 1° maggio 2005
 
 2
 
@@ -268,98 +232,41 @@ Aiuti all’esportazione
 
 2.1
 
-Esportazione di formaggio nell’UE
-
-0.80
-0.70 dal 1.5.2004
-
+Esportazione di formaggio in altri Paesi diversi
+da quelli dell’UE
 Voci di tariffa
 
+– Emmentaler
+– Switzerland Swiss
+– Gruyère
 – Sbrinz
-– Sbrinz
+– Formaggio fresco
+– Formaggio grattugiato
+– Formaggio fuso
 – Formaggio a pasta molle
-– Formaggio a pasta molle
-2.2
+– Formaggio a pasta semidura
+– Altri formaggi
+
+4
 
 ex 0406.9099
 ex 0406.9099
+ex 0406.9099
+ex 0406.9099
+0406.10
+0406.20
+0406.30
 0406.4029, 9019
-0406.4029, 9019
+0406.4081, 9091
+0406.4089, 9099
 
+1.30
+1.30
 1.00
-–.— dal 1.5.2004
+1.30
 0.60
-–.— dal 1.5.2004
-
-Esportazione di formaggio in altri Paesi
-(senza i Paesi che aderiranno
-all’UE il 1° maggio 2004)
-– Emmentaler
-ex 0406.9099
-– Emmentaler
-ex 0406.9099
-– Switzerland Swiss
-ex 0406.9099
-– Switzerland Swiss
-ex 0406.9099
-– Gruyère
-ex 0406.9099
-– Gruyère
-ex 0406.9099
-– Sbrinz
-ex 0406.9099
-– Sbrinz
-ex 0406.9099
-– Formaggio fresco
-0406.10
-– Formaggio fresco
-0406.10
-– Formaggio grattugiato
-0406.20
-– Formaggio grattugiato
-0406.20
-– Formaggio fuso
-0406.30
-– Formaggio fuso
-0406.30
-– Formaggio a pasta molle
-0406.4029, 9019
-– Formaggio a pasta molle
-0406.4029, 9019
-– Formaggio a pasta semidura
-0406.4081, 9091
-– Formaggio a pasta semidura
-0406.4081, 9091
-– Altri formaggi
-0406.4089, 9099
-– Altri formaggi
-0406.4089, 9099
-
-2.30
-1.80 dal 1.5.2004
-2.30
-1.80 dal 1.5.2004
-1.50
-1.00 dal 1.5.2004
-2.30
-1.80 dal 1.5.2004
-1.10
-0.60 dal 1.5.2004
-1.10
-0.60 dal 1.5.2004
-2.30
-1.80 dal 1.5.2004
-1.10
-0.60 dal 1.5.2004
-1.10
-0.60 dal 1.5.2004
-1.10
-0.60 dal 1.5.2004
-
-5
-
-916.350.21
-
-6
-
-Agricoltura
+0.60
+1.30
+0.60
+0.60
+0.60
