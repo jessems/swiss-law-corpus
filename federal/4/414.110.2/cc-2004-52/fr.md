@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/52"
 title: "Règlement interne du 17 décembre 2003 du Conseil des Écoles polytechniques fédérales (Règlement du Conseil des EPF)"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20040201-fr-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20050501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du Conseil des Ecoles polytechniques fédérales
 414.110.2
 
 (Règlement du Conseil des EPF)
-du 17 décembre 2003 (Etat le 3 février 2004)
+du 17 décembre 2003 (Etat le 19 avril 2005)
 
 Le Conseil des EPF,
 vu l’art. 25, al. 1, let. h, de la loi du 4 octobre 1991 sur les EPF1,
@@ -53,9 +53,9 @@ c.
 
 les documents nécessaires.
 
-2 Le secrétaire général établit l’ordre du jour sur mandat du président. L’ordre du
+2 Le président établit l’ordre du jour.2 L’ordre du jour comprend les affaires par-
 
-jour comprend les affaires parvenues au stade de la décision et les propositions préalablement soumises.
+venues au stade de la décision et les propositions préalablement soumises.
 3 Reçoivent l’ordre du jour, en plus des participants à la séance:
 
 a.
@@ -66,41 +66,36 @@ b.
 
 les présidents des assemblées d’école.
 
-Art. 3
-
-Participants aux séances
-
-1 Participent aux séances du Conseil des EPF, en plus des membres:
-
-a.
-
-le secrétaire général;
-
-b.
-
-le suppléant du secrétaire général;
-
 RO 2004 633
 1
 RS 414.110
+2
+Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+depuis le 1er mai 2005 (RO 2005 1753).
 
 1
 
 414.110.2
+Art. 33
 
 Haute école
 
-c.
+Participants aux séances
+
+Participent aux séances du Conseil des EPF, en plus des membres:
+a.
+
+la personne qui tient le procès-verbal;
+
+b.
 
 le responsable de la communication;
 
-d.
+c.
 
-la personne qui tient le procès-verbal.
+en fonction du besoin: d’autres collaborateurs de l’état-major du Conseil des
+EPF ou des experts externes.
 
-2 Il peut être fait appel à des collaborateurs du Secrétariat général du Conseil des
-
-EPF et à des experts externes pour traiter certaines affaires.
 Art. 4
 
 Droit de proposition et de vote
@@ -124,7 +119,7 @@ Art. 6
 Approbation et modification de l’ordre du jour
 
 1 L’ordre du jour est approuvé au début de la séance à la majorité simple des votants.
-2 Les modifications quant à la succession des points figurant à l’ordre du jours ainsi
+2 Les modifications quant à la succession des points figurant à l’ordre du jour ainsi
 
 que la suppression de points peuvent être décidées en tout temps à la majorité simple
 des votants.
@@ -144,7 +139,19 @@ la base d’une proposition motivée par écrit et d’un projet écrit de dispo
 3 Le Conseil des EPF prend ses décisions à la majorité simple des voix exprimées.
 
 En cas de parité, la voix du président est déterminante.
+
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+depuis le 1er mai 2005 (RO 2005 1753).
+
+Règlement du Conseil des EPF
+
 Art. 8
+
+414.110.2
 
 Récusation
 
@@ -155,13 +162,7 @@ s’agit d’une affaire de surveillance.
 2 Le Conseil des EPF se prononce sur la récusation d’un membre en l’absence de ce
 
 dernier.
-2
-
-Règlement du Conseil des EPF
-
 Art. 9
-
-414.110.2
 
 Procès verbaux
 
@@ -193,7 +194,8 @@ Décisions prises par voie de circulation
 Art. 10
 1 En cas d’urgence, le président peut, exceptionnellement, demander une décision
 
-par voie de circulation. Font exception les affaires relatives à la législation, à la jurisprudence et à la planification.
+par voie de circulation. Font exception les affaires relatives à la législation, à la
+jurisprudence et à la planification.
 2 Les décisions par voie de circulation doivent être prises à la majorité des membres
 
 du Conseil des EPF. En cas de parité, la voix du président est déterminante.
@@ -204,9 +206,9 @@ Section 3
 Décisions présidentielles
 
 Art. 11
-1 Sont rendues sous la forme d’une décision présidentielle les décisions que le prési-
+1 Sont rendues sous la forme d’une décision présidentielle les décisions que le pré-
 
-dent prend:
+sident prend:
 a.
 
 en vertu d’une compétence qui lui est expressément conférée par le droit en
@@ -216,17 +218,17 @@ b.
 
 en l’absence d’une délégation de compétence en faveur d’un autre organe.
 
-2 Le président informe le Conseil des EPF immédiatement par écrit ou lors de la
-
-séance suivante des décisions présidentielles importantes,
-
 3
 
 414.110.2
 
-Section 4
-
 Haute école
+
+2 Le président informe le Conseil des EPF immédiatement par écrit ou lors de la
+
+séance suivante des décisions présidentielles importantes,
+
+Section 4
 
 Information et communication du Conseil des EPF
 
@@ -266,7 +268,7 @@ les directeurs des établissements de recherche;
 
 c.
 
-le secrétaire général du Conseil des EPF.
+...4
 
 2 La séance de domaine sert à l’échange d’informations et à la coordination.
 3 Elle est dirigée par le président du Conseil des EPF.
@@ -275,22 +277,35 @@ le secrétaire général du Conseil des EPF.
 6 La date des séances de domaine est fixée avec le programme des séances du
 Conseil des EPF.
 
-Art. 14
+Art. 145
 
 Préparation et mise en œuvre des décisions
 
-1 Les institutions et le secrétaire général délèguent des membres au sein d’un groupe
+1 Les institutions et l’état-major du Conseil des EPF délèguent des membres au sein
 
-de travail chargé de coordonner la préparation et la mise en œuvre des décisions du
-Conseil des EPF.
-2 Le secrétaire général règle le mode de travail du groupe et surveille ses travaux.
-3 Au sein de leurs institutions respectives et du Secrétariat général, les membres du
+d’un groupe de travail chargé de coordonner la préparation et la mise en œuvre des
+décisions du Conseil des EPF.
+2 Le président du Conseil des EPF règle le mode de travail du groupe et surveille ses
 
-groupe ont la responsabilité de fournir et d’échanger, dans les délais requis, des informations correctes sur les plans formel et matériel.
+travaux.
+4
+5
 
 4
 
+Abrogée par le ch. I de l'O du Conseil des EPF du 23 mars 2005, avec effet au
+1er mai 2005 (RO 2005 1753).
+Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
+depuis le 1er mai 2005 (RO 2005 1753).
+
 Règlement du Conseil des EPF
+
+414.110.2
+
+3 Au sein de leurs institutions respectives et de l’état-major du Conseil des EPF, les
+
+membres du groupe ont la responsabilité de fournir et d’échanger, dans les délais
+requis, des informations correctes sur les plans formel et matériel.
 
 Section 6
 
@@ -299,8 +314,6 @@ Tâches et compétences
 Art. 15
 
 Président
-
-414.110.2
 
 1 Le président assure que le Conseil des Ecoles polytechniques fédérales peut exer-
 
@@ -332,8 +345,7 @@ des EPF;
 
 f.
 
-est responsable de l’exécution de l’ordonnance du 15 mars 2001 sur le
-personnel du domaine des EPF2 pour les collaborateurs du Conseil des EPF,
+est responsable de l’exécution de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF6 pour les collaborateurs du Conseil des EPF,
 conformément à l’art. 2 de ladite ordonnance;
 
 g.
@@ -361,29 +373,14 @@ c.
 
 exécute les tâches qui lui sont déléguées.
 
-Art. 17
+Art. 177
 
-Secrétaire général
-
-Le secrétaire général:
-
-2
-
-a.
-
-dirige le Secrétariat général, qui est l’état-major du Conseil des EPF;
-
-b.
-
-soutient le président et les autres membres du Conseil des EPF;
-
-c.
-
-exécute des tâches en ce qui concerne les relations avec le Parlement et
-l’administration fédérale ainsi qu’avec les institutions du domaine des EPF,
-si elles lui sont déléguées.
+6
+7
 
 RS 172.220.113
+Abrogé par le ch. I de l'O du Conseil des EPF du 23 mars 2005, avec effet au
+1er mai 2005 (RO 2005 1753).
 
 5
 
@@ -406,14 +403,14 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-Le règlement interne du 25 janvier 2001 du Conseil des EPF3 est abrogé.
+Le règlement interne du 25 janvier 2001 du Conseil des EPF8 est abrogé.
 Art. 20
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er février 2004.
 
-3
+8
 
 6
 
