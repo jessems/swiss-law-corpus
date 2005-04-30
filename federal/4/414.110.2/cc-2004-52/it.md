@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/52"
 title: "Regolamento interno del 17 dicembre 2003 del Consiglio dei politecnici federali (Regolamento interno del Consiglio dei PF)"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20040201-it-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20050501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Consiglio dei politecnici federali
 414.110.2
 
 (Regolamento interno del Consiglio dei PF)
-del 17 dicembre 2003 (Stato 3 febbraio 2004)
+del 17 dicembre 2003 (Stato 19 aprile 2005)
 
 Il Consiglio dei PF,
 visto l’articolo 25 capoverso 1 lettera h della legge del 4 ottobre 19911 sui PF,
@@ -50,11 +50,10 @@ c.
 
 i documenti necessari per la seduta.
 
-2 Su
+2 Il presidente prepara l’ordine del giorno.2 Nell’ordine del giorno sono indicati gli
 
-incarico del presidente, il segretario generale prepara l’ordine del giorno.
-Nell’ordine del giorno sono indicati gli affari pronti per essere sottoposti a discussione e delibera al momento della seduta e le proposte presentate precedentemente.
-
+affari pronti per essere sottoposti a discussione e delibera al momento della seduta e
+le proposte presentate precedentemente.
 3 Oltre ai membri del Consiglio dei PF, ricevono l’ordine del giorno:
 
 a.
@@ -65,41 +64,36 @@ b.
 
 i presidenti delle assemblee universitarie.
 
-Art. 3
-
-Partecipanti alle sedute
-
-1 Oltre ai membri del Consiglio dei PF, prendono parte alle sedute:
-
-a.
-
-il segretario generale;
-
-b.
-
-il supplente del segretario generale;
-
 RU 2004 633
 1
 RS 414.110
+2
+Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1753).
 
 1
 
 414.110.2
+Art. 33
 
 Scuola universitaria
 
-c.
+Partecipanti alle sedute
+
+Oltre ai membri del Consiglio dei PF, prendono parte alle sedute:
+a.
+
+il verbalista;
+
+b.
 
 il responsabile della comunicazione;
 
-d.
+c.
 
-il verbalista.
+all’occorrenza: altri collaboratori dello stato maggiore del Consiglio dei PF o
+esperti esterni.
 
-2 Quando sono trattati determinati affari possono essere convocati collaboratori della
-
-segreteria generale del Consiglio dei PF come pure esperti esterni.
 Art. 4
 
 Diritto di proposta e di voto
@@ -124,12 +118,13 @@ Approvazione e modifica dell’ordine del giorno
 1 L’ordine del giorno è approvato all’inizio della seduta a maggioranza semplice dei
 
 votanti.
-2 Le modifiche dell’ordine del giorno oppure lo stralcio di punti da trattare sono pos-
+2 Le modifiche dell’ordine del giorno oppure lo stralcio di punti da trattare sono
 
-sibili in ogni momento se approvati dalla maggioranza semplice dei votanti.
-3 L’inserimento di un nuovo punto nell’ordine del giorno è possibile in ogni mo-
+possibili in ogni momento se approvati dalla maggioranza semplice dei votanti.
+3 L’inserimento
 
-mento se approvato da due terzi dei membri presenti alla seduta.
+di un nuovo punto nell’ordine del giorno è possibile in ogni
+momento se approvato da due terzi dei membri presenti alla seduta.
 Art. 7
 
 Delibera
@@ -141,26 +136,33 @@ del giorno per essere discussi. La decisione è presa in una seduta successiva.
 
 prese in base a una proposta motivata per scritto e a un progetto scritto di dispositivo di
 decisione. Nel dispositivo di decisione sono anche fornite indicazioni sull’esecuzione.
-3 Il Consiglio dei PF decide a maggioranza semplice dei voti espressi. In caso di pa-
+3 Il Consiglio dei PF decide a maggioranza semplice dei voti espressi. In caso di
 
-rità è decisivo il voto del presidente.
+parità è decisivo il voto del presidente.
+
+3
+
+2
+
+Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1753).
+
+Regolamento interno del Consiglio dei PF
+
 Art. 8
+
+414.110.2
 
 Ricusazione
 
 1 Il membro che potrebbe essere prevenuto in un affare si ricusa, segnatamente quando
 
-sussiste un rapporto di lavoro, una subordinazione diretta oppure una procedura di vigilanza.
+sussiste un rapporto di lavoro, una subordinazione diretta oppure una procedura di
+vigilanza.
 2 Il Consiglio dei PF decide in merito alla ricusazione in assenza della persona in
 
 questione.
-2
-
-Regolamento interno del Consiglio dei PF
-
 Art. 9
-
-414.110.2
 
 Verbale
 
@@ -190,10 +192,14 @@ Sezione 2: Decisione per circolazione degli atti
 Art. 10
 1 In casi urgenti il presidente può eccezionalmente ordinare che una decisione sia
 
-presa mediante circolazione degli atti. Da tale procedura sono esclusi gli affari inerenti alla legislazione, alla giurisdizione e alla pianificazione.
-2 Per essere valide, le decisioni mediante circolazione degli atti devono essere ap-
+presa mediante circolazione degli atti. Da tale procedura sono esclusi gli affari
+inerenti alla legislazione, alla giurisdizione e alla pianificazione.
+2 Per
 
-provate dalla maggioranza dei membri del Consiglio dei PF. In caso di parità è decisivo il voto del presidente.
+essere valide, le decisioni mediante circolazione degli atti devono essere
+approvate dalla maggioranza dei membri del Consiglio dei PF. In caso di parità è
+decisivo il voto del presidente.
+
 3 Le decisioni prese per circolazione degli atti sono formalizzate nella successiva
 
 seduta del Consiglio dei PF.
@@ -210,15 +216,15 @@ b.
 
 in assenza di una norma che deleghi la competenza a un altro organo.
 
-2 Il presidente informa immediatamente per scritto il Consiglio dei PF sulle decisioni
-
-presidenziali importanti o vi provvede nella seduta successiva.
-
 3
 
 414.110.2
 
 Scuola universitaria
+
+2 Il presidente informa immediatamente per scritto il Consiglio dei PF sulle decisioni
+
+presidenziali importanti o vi provvede nella seduta successiva.
 
 Sezione 4: Informazione e comunicazione del Consiglio dei PF
 Art. 12
@@ -233,6 +239,7 @@ b.
 la comunicazione interna e esterna.
 
 2 Tutte le misure di informazione e di comunicazione devono avvenire nel rispetto
+
 della protezione della personalità e dei dati.
 
 Sezione 5: Interfacce con le istituzioni
@@ -253,7 +260,7 @@ i direttori degli istituti di ricerca;
 
 c.
 
-il segretario generale del Consiglio dei PF.
+...4
 
 2 Le riunioni settoriali servono allo scambio di informazioni e al coordinamento.
 3 Esse sono dirette dal presidente del Consiglio dei PF.
@@ -262,26 +269,35 @@ il segretario generale del Consiglio dei PF.
 6 Le date delle riunioni settoriali sono fissate unitamente al piano delle sedute del
 Consiglio dei PF.
 
-Art. 14
+Art. 145
 
 Preparazione e attuazione delle decisioni
 
-1 Gli istituti e il segretario generale nominano dei delegati incaricati di coordinare,
+1 Gli istituti e lo stato maggiore del Consiglio dei PF nominano dei delegati incari-
 
-nel quadro di un gruppo di lavoro, la preparazione e l’attuazione delle decisioni del
-Consiglio dei PF.
-2 Il segretario generale disciplina le modalità di lavoro del gruppo di lavoro e ne sor-
+cati di coordinare la preparazione e l’attuazione delle decisioni del Consiglio dei PF
+nel quadro di un gruppo di lavoro.
+2 Il presidente del Consiglio dei PF disciplina le modalità di lavoro del gruppo di
 
-veglia l’operato.
-3 I membri del gruppo di lavoro sono responsabili in seno ai rispettivi istituti e alla
-
-segreteria generale della fornitura tempestiva di informazioni corrette sul piano materiale e formale e dello scambio d’informazioni.
+lavoro e ne sorveglia l’operato.
+4
+5
 
 4
+
+Abrogata dal n. I dell'O del Consiglio dei PF del 23 mar. 2005, con effetto dal
+1° mag. 2005 (RU 2005 1753).
+Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 23 mar. 2005, in vigore dal
+1° mag. 2005 (RU 2005 1753).
 
 Regolamento interno del Consiglio dei PF
 
 414.110.2
+
+3 I membri del gruppo di lavoro sono responsabili in seno ai rispettivi istituti e allo
+
+stato maggiore del Consiglio dei PF della fornitura tempestiva di informazioni
+corrette sul piano materiale e formale e dello scambio d’informazioni.
 
 Sezione 6: Compiti e competenze
 Art. 15
@@ -316,7 +332,7 @@ e.
 
 f.
 
-è responsabile dell’esecuzione dell’ordinanza del 15 marzo 20012 sul personale del settore dei PF nei confronti dei collaboratori del Consiglio dei PF,
+è responsabile dell’esecuzione dell’ordinanza del 15 marzo 20016 sul personale del settore dei PF nei confronti dei collaboratori del Consiglio dei PF,
 conformemente all’articolo 2 della medesima;
 
 g.
@@ -344,28 +360,14 @@ c.
 
 sbriga gli affari che gli sono assegnati.
 
-Art. 17
+Art. 177
 
-Segretario generale
-
-Il segretario generale:
-
-2
-
-a.
-
-dirige la segreteria generale quale stato maggiore del Consiglio dei PF;
-
-b.
-
-assiste il presidente e gli altri membri del Consiglio dei PF;
-
-c.
-
-adempie i compiti che gli sono stati assegnati nei contatti con il Parlamento e
-l’Amministrazione federale come pure con gli istituti del settore dei PF.
+6
+7
 
 RS 172.220.113
+Abrogato dal n. I dell'O del Consiglio dei PF del 23 mar. 2005, con effetto dal
+1° mag. 2005 (RU 2005 1753).
 
 5
 
@@ -382,14 +384,14 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-Il regolamento interno del Consiglio dei PF del 25 gennaio 20013 è abrogato.
+Il regolamento interno del Consiglio dei PF del 25 gennaio 20018 è abrogato.
 Art. 20
 
 Entrata in vigore
 
 Il presente regolamento interno entra in vigore il 1° febbraio 2004.
 
-3
+8
 
 6
 

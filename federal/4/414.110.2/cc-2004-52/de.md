@@ -4,16 +4,19 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/52"
 title: "Geschäftsordnung vom 17. Dezember 2003 des Rates der Eidgenössischen Technischen Hochschulen (Geschäftsordnung ETH-Rat)"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20040201-de-pdf-a.pdf"
+version: "2005-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20050501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-414.110.2
 Geschäftsordnung
-des Rates der Eidgenössischen Technischen Hochschulen
+des Rates der Eidgenössischen
+Technischen Hochschulen
+
+414.110.2
+
 (Geschäftsordnung ETH-Rat)
-vom 17. Dezember 2003 (Stand am 3. Februar 2004)
+vom 17. Dezember 2003 (Stand am 19. April 2005)
 
 Der ETH-Rat,
 gestützt auf Artikel 25 Absatz 1 Buchstabe h des ETH-Gesetzes
@@ -51,11 +54,9 @@ c.
 
 die für die Sitzung erforderlichen Akten.
 
-2 Der Generalsekretär oder die Generalsekretärin stellt im Auftrag des Präsidenten
+2 Der Präsident oder die Präsidentin stellt die Traktandenliste zusammen.2 In der
 
-oder der Präsidentin die Traktandenliste zusammen. In der Traktandenliste werden
-die im Zeitpunkt der Sitzung diskussions- und beschlussreifen Geschäfte sowie die
-zum Voraus gestellten Anträge festgehalten.
+Traktandenliste werden die im Zeitpunkt der Sitzung diskussions- und beschlussreifen Geschäfte sowie die zum Voraus gestellten Anträge festgehalten.
 3 Die Traktandenliste erhalten über die Sitzungsteilnehmer und -teilnehmerinnen
 hinaus:
 
@@ -70,39 +71,32 @@ die Präsidenten und Präsidentinnen der Hochschulversammlungen.
 AS 2004 633
 1
 SR 414.110
+2
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1753).
 
 1
 
 414.110.2
-Art. 3
+Art. 33
 
 Hochschule
 
 Sitzungsteilnehmer und -teilnehmerinnen
 
-1 An den Sitzungen des ETH-Rates nehmen neben den Mitgliedern teil:
-
+An den Sitzungen des ETH-Rates nehmen neben den Mitgliedern teil:
 a.
 
-der Generalsekretär oder die Generalsekretärin;
+der Protokollführer oder die Protokollführerin;
 
 b.
 
-der Stellvertreter oder die Stellvertreterin des Generalsekretärs oder der
-Generalsekretärin;
+der Kommunikationschef oder die Kommunikationschefin;
 
 c.
 
-der Kommunikationschef oder die Kommunikationschefin;
+gemäss Bedarf: weitere Mitarbeitende des Stabes des ETH-Rates oder aussenstehende Fachleute.
 
-d.
-
-der Protokollführer oder die Protokollführerin.
-
-2 Zur Behandlung von bestimmten Geschäften können Mitarbeiter und Mitarbeite-
-
-rinnen aus dem Generalsekretariat des ETH-Rates sowie externe Fachpersonen
-beigezogen werden.
 Art. 4
 
 Antrags- und Stimmrecht
@@ -145,17 +139,22 @@ diert. Die Beschlussfassung erfolgt an einer folgenden Sitzung.
 
 Antrages und eines schriftlichen Entwurfes zu einem Beschlussdispositiv Beschluss
 gefasst. Das Beschlussdispositiv gibt auch Auskunft über den Vollzug.
-
-2
-
-Geschäftsordnung ETH-Rat
-
-414.110.2
-
 3 Der ETH-Rat fasst seine Beschlüsse mit dem einfachen Mehr der abgegebenen
 
 Stimmen. Bei Stimmengleichheit gibt die Stimme des Präsidenten oder der Präsidentin den Ausschlag.
+
+3
+
+2
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1753).
+
+Geschäftsordnung ETH-Rat
+
 Art. 8
+
+414.110.2
 
 Ausstand
 
@@ -207,12 +206,6 @@ Art. 11
 1 In der Form der Präsidialverfügung ergehen Entscheide, die der Präsident oder die
 
 Präsidentin:
-3
-
-414.110.2
-
-Hochschule
-
 a.
 
 auf Grund einer ihm oder ihr durch das geltende Recht ausdrücklich übertragenen Kompetenz trifft;
@@ -221,6 +214,11 @@ b.
 
 in Ermangelung einer Kompetenznorm zu Gunsten eines anderen Organs
 trifft.
+3
+
+414.110.2
+
+Hochschule
 
 2 Über wichtige Präsidialverfügungen orientiert der Präsident oder die Präsidentin
 
@@ -258,10 +256,7 @@ b.
 
 den Direktoren und Direktorinnen der Forschungsanstalten;
 
-c.
-
-dem Generalsekretär oder der Generalsekretärin des ETH-Rates.
-
+c.4 ...
 2 Die Bereichssitzung dient dem Informationsaustausch und der Koordination.
 3 Sie wird vom Präsidenten oder von der Präsidentin des ETH-Rates geleitet.
 4 Die Sitzungsteilnehmer und -teilnehmerinnen können sich begleiten lassen.
@@ -269,28 +264,33 @@ dem Generalsekretär oder der Generalsekretärin des ETH-Rates.
 6 Die Daten der Bereichssitzungen werden mit dem Sitzungsplan des ETH-Rates
 
 festgelegt.
-Art. 14
+Art. 145
 
 Vorbereitung und Umsetzung der Beschlüsse
 
 1 Zur Koordination der Vorbereitung und Umsetzung der Beschlüsse des ETH-Rates
 
-delegieren die Institutionen und der Generalsekretär oder die Generalsekretärin
-Mitglieder in eine Arbeitsgruppe.
-2 Der
+delegieren die Institutionen und der Stab des ETH-Rates Mitglieder in eine Arbeitsgruppe.
+2 Der Präsident oder die Präsidentin des ETH-Rates regelt die Arbeitsweise der
 
-Generalsekretär oder die Generalsekretärin regelt die Arbeitsweise der
 Arbeitsgruppe und überwacht die Arbeit.
+4
+5
 
 4
+
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 23. März 2005, mit Wirkung seit
+1. Mai 2005 (AS 2005 1753).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. März 2005, in Kraft seit
+1. Mai 2005 (AS 2005 1753).
 
 Geschäftsordnung ETH-Rat
 
 414.110.2
 
-3 Die Mitglieder der Gruppe sind in ihren Institutionen und im Generalsekretariat für
+3 Die Mitglieder der Gruppe sind in ihren Institutionen und im Stab des ETH-Rates
 
-die rechtzeitige, materiell und formell richtige Lieferung und den Austausch von
+für die rechtzeitige, materiell und formell richtige Lieferung und den Austausch von
 Informationen verantwortlich.
 
 6. Abschnitt: Aufgaben und Zuständigkeiten
@@ -327,7 +327,7 @@ ist verantwortlich für die Mittelzuteilung an die Institutionen des ETHBereiche
 f.
 
 ist zuständig für den Vollzug der Personalverordnung ETH-Bereich vom
-15. März 20012 für die Mitarbeiterinnen und Mitarbeiter des ETH-Rates
+15. März 20016 für die Mitarbeiterinnen und Mitarbeiter des ETH-Rates
 (Art. 2 Personalverordnung ETH-Bereich);
 
 g.
@@ -344,7 +344,7 @@ Vizepräsident oder Vizepräsidentin
 
 Der Vizepräsident oder die Vizepräsidentin:
 
-2
+6
 
 a.
 
@@ -364,25 +364,10 @@ SR 172.220.113
 5
 
 414.110.2
-Art. 17
 
 Hochschule
 
-Generalsekretär oder Generalsekretärin
-
-Der Generalsekretär oder die Generalsekretärin:
-a.
-
-leitet das Generalsekretariat als den Stab des ETH-Rates;
-
-b.
-
-unterstützt den Präsidenten oder die Präsidentin sowie die übrigen Mitglieder des ETH-Rates;
-
-c.
-
-übernimmt Aufgaben im Verkehr mit Parlament und Bundesverwaltung
-sowie mit den Institutionen des ETH-Bereichs, soweit sie ihm oder ihr übertragen sind.
+Art. 177
 
 7. Abschnitt: Ausschüsse des ETH-Rates
 Art. 18
@@ -393,15 +378,18 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung ETH-Rat vom 25. Januar 20013 wird aufgehoben.
+Die Geschäftsordnung ETH-Rat vom 25. Januar 20018 wird aufgehoben.
 Art. 20
 
 Inkrafttreten
 
 Diese Geschäftsordnung tritt am 1. Februar 2004 in Kraft.
 
-3
+7
+8
 
 6
 
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 23. März 2005, mit Wirkung seit
+1. Mai 2005 (AS 2005 1753).
 [AS 2001 1073, 2002 205 4000]
