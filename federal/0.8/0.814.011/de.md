@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050216-de-pdf-a.pdf"
+version: "2005-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 21. Dezember 2004)
+(Stand am 31. Mai 2005)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -1149,7 +1149,7 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 Klimaänderungen - Prot. von Kyoto
 
-Geltungsbereich des Protokolls am 22. November 2004
+Geltungsbereich am 3. Mai 2005
 Vertragsstaaten
 
 Ratifikation
@@ -1157,11 +1157,15 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Ägypten
+Albanien
+Algerien
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
+Äthiopien
 Bahamas
 Bangladesch
 Barbados
@@ -1173,14 +1177,16 @@ Bolivien
 Botsuana
 Brasilien
 Bulgarien
+Burkina Faso
 Burundi
 Chile
-Chinaa
+China
 Hongkong
 Cook-Inseln
 Costa Rica
-Dänemarkb
+Dänemark
 Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -1193,14 +1199,13 @@ Finnland
 Frankreich*
 Gambia
 Georgien
-Ghana
-Grenada
-Griechenland
-Guatemala
-Guinea
-Guyana
-Honduras
 
+12. Januar
+2005
+1. April
+2005 B
+16. Februar
+2005 B
 3. November 1998
 16. August
 2000 B
@@ -1208,9 +1213,12 @@ Honduras
 25. April
 2003 B
 28. September 2000 B
+14. April
+2005 B
 9. April
 1999 B
-22. Oktober 2001 B
+22. Oktober
+2001 B
 7. August
 2000 B
 31. Mai
@@ -1227,7 +1235,10 @@ Honduras
 2002
 15. August
 2002
-18. Oktober 2001 B
+31. März
+2005 B
+18. Oktober
+2001 B
 26. August
 2002
 30. August
@@ -1242,6 +1253,8 @@ Honduras
 2002
 31. Mai
 2002
+25. Januar
+2005 B
 12. Februar
 2002 B
 12. März
@@ -1249,8 +1262,18 @@ Honduras
 13. Januar
 2000
 30. November 1998
-14. Oktober 2002
+14. Oktober
+2002
 
+12. April
+30. Juni
+17. Mai
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+31. Juli
 16. Februar
 16. Februar
 16. Februar
@@ -1262,6 +1285,7 @@ Honduras
 16. Februar
 16. Februar
 16. Februar
+29. Juni
 16. Februar
 16. Februar
 16. Februar
@@ -1270,17 +1294,19 @@ Honduras
 16. Februar
 16. Februar
 16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
+25. April
 16. Februar
 16. Februar
 16. Februar
 16. Februar
 16. Februar
 
+2005
+2005
+2005
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1322,26 +1348,7 @@ Honduras
 2001 B
 16. Juni
 1999 B
-30. Mai
-2003 B
-6. August
-2002 B
-31. Mai
-2002
-5. Oktober 1999
-7. September 2000 B
-5. August
-2003 B
-19. Juli
-2000
 
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
 16. Februar
 16. Februar
 16. Februar
@@ -1355,13 +1362,7 @@ Honduras
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+
 27
 
 0.814.011
@@ -1375,7 +1376,15 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Ghana
+Grenada
+Griechenland
+Guatemala
+Guinea
+Guyana
+Honduras
 Indien
+Indonesien
 Irland
 Island
 Israel
@@ -1387,15 +1396,20 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Katar
+Kenia
 Kirgisistan
 Kiribati*
 Kolumbien
+Kongo (Kinshasa)
 Korea (Süd-)
 Kuba
+Kuwait
 Laos
 Lesotho
 Lettland
 Liberia
+Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
@@ -1407,22 +1421,23 @@ Malta
 Marokko
 Marshallinseln
 Mauritius
-Mazedonien
-Mexiko
-Mikronesien
-Moldau
-Mongolei
-Myanmar
-Namibia
-Nauru*
-Neuseelandc
-Nicaragua
-Niederlanded
-Niger
-Niue
 
+30. Mai
+2003 B
+6. August
+2002 B
+31. Mai
+2002
+5. Oktober
+1999
+7. September 2000 B
+5. August
+2003 B
+19. Juli
+2000
 26. August
 2002 B
+3. Dezember 2004
 31. Mai
 2002
 23. Mai
@@ -1443,25 +1458,35 @@ Niue
 28. August
 2002 B
 17. Dezember 2002
+11. Januar
+2005 B
+25. Februar
+2005 B
 13. Mai
 2003 B
 7. September 2000 B
 30. November 2001 B
+23. März
+2005 B
 8. November 2002
 30. April
 2002
+11. März
+2005 B
 6. Februar
 2003 B
 6. September 2000 B
 5. Juli
 2002
 5. November 2002 B
+3. Dezember 2004
 3. Januar
 2003
 31. Mai
 2002
 24. September 2003 B
-26. Oktober 2001 B
+26. Oktober
+2001 B
 4. September 2002
 30. Dezember 1998
 28. März
@@ -1473,25 +1498,6 @@ Niue
 2003
 9. Mai
 2001 B
-18. November 2004 B
-7. September 2000
-21. Juni
-1999
-22. April
-2003 B
-15. Dezember 1999 B
-13. August
-2003 B
-4. September 2003 B
-16. August
-2001 B
-19. Dezember 2002
-18. November 1999
-31. Mai
-2002
-30. September 2004
-6. Mai
-1999
 
 16. Februar
 16. Februar
@@ -1501,6 +1507,7 @@ Niue
 16. Februar
 16. Februar
 16. Februar
+3. März
 16. Februar
 16. Februar
 16. Februar
@@ -1512,21 +1519,20 @@ Niue
 16. Februar
 16. Februar
 16. Februar
+11. April
+26. Mai
+16. Februar
+16. Februar
+16. Februar
+21. Juni
+16. Februar
+16. Februar
+9. Juni
 16. Februar
 16. Februar
 16. Februar
 16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
+3. März
 16. Februar
 16. Februar
 16. Februar
@@ -1598,8 +1604,25 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Mazedonien
+Mexiko
+Mikronesien
+Moldau
+Mongolei
+Mosambik
+Myanmar
+Namibia
+Nauru*
+Neuseeland
+Nicaragua
+Niederlande
+Niger
+Nigeria
+Niue
 Norwegen
+Oman
 Österreich
+Pakistan
 Palau
 Panama
 Papua-Neuguinea
@@ -1610,9 +1633,12 @@ Polen
 Portugal
 Ruanda
 Rumänien
-Russland
+Russland*
+St. Lucia
+St. Vincent und die Grenadinen
 Salomoninseln
 Samoa
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -1621,30 +1647,39 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
-St. Lucia
 Südafrika
 Sudan
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Vereinigtes Königreich
-Vietnam
 
-30. Mai
-2002
+18. November 2004 B
+7. September 2000
+21. Juni
+1999
+22. April
+2003 B
+15. Dezember 1999 B
+18. Januar
+2005 B
+13. August
+2003 B
+4. September 2003 B
+16. August
+2001 B
+19. Dezember 2002
+18. November 1999
 31. Mai
 2002
+30. September 2004
+10. Dezember 2004 B
+6. Mai
+1999
+30. Mai
+2002
+19. Januar
+2005 B
+31. Mai
+2002
+11. Januar
+2005 B
 10. Dezember 1999 B
 5. März
 1999
@@ -1662,9 +1697,14 @@ Vietnam
 19. März
 2001
 18. November 2004
+20. August
+2003
+31. Dezember 2004
 13. März
 2003
 27. November 2000
+31. Januar
+2005 B
 31. Mai
 2002
 9. Juli
@@ -1680,11 +1720,134 @@ Vietnam
 31. Mai
 2002
 3. September 2002 B
-20. August
-2003
 31. Juli
 2002 B
 2. November 2004 B
+
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+18. April
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+10. März
+16. Februar
+16. Februar
+19. April
+16. Februar
+11. April
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+31. März
+16. Februar
+16. Februar
+1. Mai
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+29
+
+0.814.011
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
+Zypern
+
 26. August
 2002 B
 28. August
@@ -1707,137 +1870,66 @@ Vietnam
 2002 B
 5. Februar
 2001
-12. Oktober 1999
+12. Oktober
+1999
 17. Juli
 2001 B
+18. Februar
+2005 B
+26. Januar
+2005 B
 31. Mai
 2002
 25. September 2002
-
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-29
-
-0.814.011
-
-Schutz des ökologischen Gleichgewichts
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Zypern
-
 16. Juli
-
-*
-
-a
-b
-c
-d
-
-30
-
-In-Kraft-Treten
-
 1999 B
 
 16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+19. Mai
+26. April
+16. Februar
+16. Februar
+16. Februar
 
-2005
+*
+
+30
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für Macao, Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Das Protokoll gilt nicht für die Färöer.
-Das Protokoll gilt nicht für Tokelau.
-Das Protokoll findet Anwendung auf das Königreich in Europa.
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
