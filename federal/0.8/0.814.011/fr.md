@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050216-fr-pdf-a.pdf"
+version: "2005-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 21 décembre 2004)
+(Etat le 31 mai 2005)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
@@ -93,8 +93,7 @@ dans tous les secteurs émettant des gaz à effet de serre et application
 d’instruments du marché;
 vi) encouragement de réformes appropriées dans les secteurs pertinents en
 vue de promouvoir les politiques et mesures ayant pour effet de limiter
-ou de réduire les émissions de gaz à effet de serre qui ne sont pas
-réglementés par le Protocole de Montréal;
+ou de réduire les émissions de gaz à effet de serre qui ne sont pas réglementés par le Protocole de Montréal;
 vii) adoption de mesures visant à limiter ou à réduire les émissions de gaz à
 effet de serre non réglementés par le Protocole de Montréal dans le secteur des transports;
 viii) limitation et/ou réduction des émissions de méthane grâce à la récupération et à l’utilisation dans le secteur de la gestion des déchets ainsi que
@@ -161,13 +160,10 @@ l’évolution du climat, des conseils fournis par l’Organe subsidiaire de con
 des Parties. Cette décision vaut pour la deuxième période d’engagement et pour les
 périodes suivantes. Une Partie peut l’appliquer à ces activités anthropiques supplémentaires lors de la première période d’engagement pour autant que ces activités
 aient eu lieu depuis 1990.
-5. Les Parties visées à l’annexe I qui sont en transition vers une économie de marché et dont l’année ou la période de référence a été fixée conformément à la décision 9/CP.2, adoptée par la Conférence des Parties à sa deuxième session, remplissent leurs engagements au titre du présent article en se fondant sur l’année ou la
-période de référence. Toute autre Partie visée à l’annexe I qui est en transition vers
-une économie de marché et qui n’a pas encore établi sa communication initiale en
-application de l’art. 12 de la Convention peut aussi notifier à la Conférence des Parties agissant comme réunion des Parties au présent Protocole son intention de retenir
-une année ou une période de référence historique autre que 1990 pour remplir ses
-engagements au titre du présent article. La Conférence des Parties agissant comme
-réunion des Parties au présent Protocole se prononce sur l’acceptation de cette notification.
+5. Les Parties visées à l’annexe I qui sont en transition vers une économie de marché et dont l’année ou la période de référence a été fixée conformément à la décision 9/CP.2, adoptée par la Conférence des Parties à sa deuxième session, remplissent leurs engagements au titre du présent article en se fondant sur l’année ou la période de référence. Toute autre Partie visée à l’annexe I qui est en transition vers une
+économie de marché et qui n’a pas encore établi sa communication initiale en application de l’art. 12 de la Convention peut aussi notifier à la Conférence des Parties
+agissant comme réunion des Parties au présent Protocole son intention de retenir une
+année ou une période de référence historique autre que 1990 pour remplir ses engagements au titre du présent article. La Conférence des Parties agissant comme réunion des Parties au présent Protocole se prononce sur l’acceptation de cette notification.
 
 4
 
@@ -208,15 +204,16 @@ d’une autre Partie conformément aux dispositions de l’art. 12 est ajoutée 
 13. Si les émissions d’une Partie visée à l’annexe I au cours d’une période d’engagement sont inférieures à la quantité qui lui est attribuée en vertu du présent article, la
 différence est, à la demande de cette Partie, ajoutée à la quantité qui lui est attribuée
 pour les périodes d’engagement suivantes.
-14. Chacune des Parties visées à l’annexe I s’efforce de s’acquitter des engagements
-mentionnés au par. 1 ci-dessus de manière à réduire au minimum les conséquences
-sociales, environnementales et économiques néfastes pour les pays en développement Parties, en particulier ceux qui sont désignés aux par. 8 et 9 de l’art. 4 de la
+
 5
 
 0.814.011
 
 Protection de l'équilibre écologique
 
+14. Chacune des Parties visées à l’annexe I s’efforce de s’acquitter des engagements
+mentionnés au par. 1 ci-dessus de manière à réduire au minimum les conséquences
+sociales, environnementales et économiques néfastes pour les pays en développement Parties, en particulier ceux qui sont désignés aux par. 8 et 9 de l’art. 4 de la
 Convention. Dans le droit fil des décisions pertinentes de la Conférence des Parties
 concernant l’application de ces paragraphes, la Conférence des Parties agissant
 comme réunion des Parties au présent Protocole examine, à sa première session, les
@@ -330,10 +327,8 @@ Art. 7
 de serre non réglementés par le Protocole de Montréal, établi conformément aux décisions pertinentes de la Conférence des Parties, les informations supplémentaires
 qui sont nécessaires pour s’assurer que les dispositions de l’art. 3 sont respectées et
 qui doivent être déterminées conformément au par. 4 ci-après.
-2. Chacune des Parties visées à l’annexe I fait figurer dans la communication
-nationale qu’elle établit conformément à l’art. 12 de la Convention les informations
-supplémentaires qui sont nécessaires pour faire la preuve qu’elle s’acquitte de ses
-engagements au titre du présent Protocole, et qui doivent être déterminées conformément au par. 4 ci-après.
+2. Chacune des Parties visées à l’annexe I fait figurer dans la communication nationale qu’elle établit conformément à l’art. 12 de la Convention les informations supplémentaires qui sont nécessaires pour faire la preuve qu’elle s’acquitte de ses engagements au titre du présent Protocole, et qui doivent être déterminées conformément
+au par. 4 ci-après.
 3. Chacune des Parties visées à l’annexe I communique les informations requises au
 titre du par. 1 ci-dessus chaque année, en commençant par le premier inventaire
 qu’elle est tenue d’établir en vertu de la Convention pour la première année de la
@@ -381,6 +376,7 @@ le secrétariat dresse la liste des questions relatives à la mise en œuvre qui
 être mentionnées dans ce rapport en vue de les soumettre à la Conférence des Parties
 agissant comme réunion des Parties au présent Protocole pour qu’elle les examine
 plus avant.
+4. La Conférence des Parties agissant comme réunion des Parties au présent Protocole adopte à sa première session et réexamine périodiquement par la suite des lignes directrices concernant l’examen de la mise en œuvre du présent Protocole par
 
 9
 
@@ -388,7 +384,6 @@ plus avant.
 
 Protection de l'équilibre écologique
 
-4. La Conférence des Parties agissant comme réunion des Parties au présent Protocole adopte à sa première session et réexamine périodiquement par la suite des lignes directrices concernant l’examen de la mise en œuvre du présent Protocole par
 les équipes d’experts, compte tenu des décisions pertinentes de la Conférence des
 Parties.
 5. La Conférence des Parties agissant comme réunion des Parties au présent Protocole examine, avec le concours de l’Organe subsidiaire de mise en œuvre et de
@@ -429,23 +424,21 @@ a)
 
 élaborent, lorsque cela est pertinent et dans la mesure du possible, des programmes nationaux et, là où il y a lieu, régionaux, efficaces par rapport à
 leur coût pour améliorer la qualité des coefficients d’émission, des données
+sur les activités et/ou des modèles locaux et reflétant la situation économique
+de chaque Partie, dans le but d’établir puis de mettre à jour périodiquement
+des inventaires nationaux des émissions anthropiques par les sources et de
 
 Changements climatiques - Prot. de Kyoto
 
 0.814.011
 
-sur les activités et/ou des modèles locaux et reflétant la situation économique
-de chaque Partie, dans le but d’établir puis de mettre à jour périodiquement
-des inventaires nationaux des émissions anthropiques par les sources et de
 l’absorption par les puits des gaz à effet de serre non réglementés par le Protocole de Montréal, en utilisant des méthodologies comparables qui devront
 être arrêtées par la Conférence des Parties et être conformes aux directives
 pour l’établissement des communications nationales adoptées par cette
 même Conférence;
 b)
 
-élaborent, appliquent, publient et mettent régulièrement à jour des programmes nationaux et, là où il y a lieu, régionaux, contenant des mesures
-destinées à atténuer les changements climatiques et des mesures destinées à
-faciliter une adaptation appropriée à ces changements;
+élaborent, appliquent, publient et mettent régulièrement à jour des programmes nationaux et, là où il y a lieu, régionaux, contenant des mesures destinées à atténuer les changements climatiques et des mesures destinées à faciliter une adaptation appropriée à ces changements;
 i) ces programmes devraient concerner notamment les secteurs de l’énergie, des transports et de l’industrie ainsi que l’agriculture, la foresterie
 et la gestion des déchets. En outre, les technologies d’adaptation et les
 méthodes visant à améliorer l’aménagement de l’espace permettraient
@@ -481,24 +474,24 @@ et la constitution d’archives de données afin de réduire les incertitudes
 concernant le système climatique, les effets néfastes des changements climatiques et les conséquences économiques et sociales des diverses stratégies
 de riposte, et s’emploient à promouvoir la mise en place et le renforcement
 de capacités et moyens endogènes de participation aux efforts, programmes
+et réseaux internationaux et intergouvernementaux concernant la recherche
+et l’observation systématique, compte tenu de l’art. 5 de la Convention;
+
 11
 
 0.814.011
 
 Protection de l'équilibre écologique
 
-et réseaux internationaux et intergouvernementaux concernant la recherche
-et l’observation systématique, compte tenu de l’art. 5 de la Convention;
 e)
 
 Soutiennent par leur coopération et encouragent au niveau international, en
 recourant, s’il y a lieu, aux organismes existants, la mise au point et
 l’exécution de programmes d’éducation et de formation, y compris le renforcement des capacités nationales, en particulier sur le plan humain et institutionnel, et l’échange ou le détachement de personnel chargé de former des
-experts en la matière, notamment pour les pays en développement, et
-facilitent au niveau national la sensibilisation du public aux changements
-climatiques et l’accès de celui-ci aux informations concernant ces changements. Des modalités adaptées devraient être mises au point pour que ces
-activités soient menées à bien par l’intermédiaire des organes pertinents
-relevant de la Convention, compte tenu de l’art. 6 de celle-ci;
+experts en la matière, notamment pour les pays en développement, et facilitent au niveau national la sensibilisation du public aux changements climatiques et l’accès de celui-ci aux informations concernant ces changements.
+Des modalités adaptées devraient être mises au point pour que ces activités
+soient menées à bien par l’intermédiaire des organes pertinents relevant de la
+Convention, compte tenu de l’art. 6 de celle-ci;
 
 f)
 
@@ -515,9 +508,6 @@ Art. 11
 7, 8 et 9 de l’art. 4 de la Convention.
 2. Dans le cadre de l’application du par. 1 de l’art. 4 de la Convention, conformément aux dispositions du par. 3 de l’art. 4 et de l’art. 11 de celle-ci, et par le truchement de l’entité ou des entités chargées d’assurer le fonctionnement du mécanisme
 financier de la Convention, les pays développés Parties et les autres Parties développées figurant à l’annexe II de la Convention.
-
-12
-
 a)
 
 Fournissent des ressources financières nouvelles et additionnelles afin de
@@ -528,22 +518,23 @@ présent Protocole;
 b)
 
 Fournissent également aux pays en développement Parties, notamment aux
-fins de transferts de technologies, les ressources financières dont ils ont
-besoin pour couvrir la totalité des coûts supplémentaires convenus encourus
+fins de transferts de technologies, les ressources financières dont ils ont besoin pour couvrir la totalité des coûts supplémentaires convenus encourus
 pour progresser dans l’exécution des engagements déjà énoncés au par. 1 de
 l’art. 4 de la Convention et visés à l’art. 10 du présent Protocole, sur lesquels
 un pays en développement Partie se sera entendu avec l’entité ou les entités
-internationales visées à l’art. 11 de la Convention, conformément audit
-article.
-
-Changements climatiques - Prot. de Kyoto
-
-0.814.011
+internationales visées à l’art. 11 de la Convention, conformément audit article.
 
 L’exécution de ces engagements tient compte du fait que les apports de fonds doivent être adéquats et prévisibles, ainsi que de l’importance d’un partage approprié de
 la charge entre les pays développés Parties. Les orientations à l’intention de l’entité
 ou des entités chargées d’assurer le fonctionnement du mécanisme financier de la
 Convention figurant dans les décisions pertinentes de la Conférence des Parties, y
+
+12
+
+Changements climatiques - Prot. de Kyoto
+
+0.814.011
+
 compris celles qui ont été approuvées avant l’adoption du présent Protocole,
 s’appliquent mutatis mutandis aux dispositions du présent paragraphe.
 3. Les pays développés Parties et les autres Parties développées figurant à
@@ -564,8 +555,7 @@ dans le cadre de projets, qui se traduisent par des réductions d’émissions c
 b)
 
 Les Parties visées à l’annexe I peuvent utiliser les réductions d’émissions
-certifiées obtenues grâce à ces activités pour remplir une partie de leurs
-engagements chiffrés de limitation et de réduction des émissions prévus à
+certifiées obtenues grâce à ces activités pour remplir une partie de leurs engagements chiffrés de limitation et de réduction des émissions prévus à
 l’art. 3, conformément à ce qui a été déterminé par la Conférence des Parties
 agissant comme réunion des Parties au présent Protocole.
 
@@ -589,21 +579,21 @@ c)
 Réductions d’émissions s’ajoutant à celles qui auraient lieu en l’absence de
 l’activité certifiée.
 
+6. Le mécanisme pour un développement «propre» aide à organiser le financement
+d’activités certifiées, selon que de besoin.
+7. La Conférence des Parties agissant comme réunion des Parties au présent Protocole élabore à sa première session des modalités et des procédures visant à assurer la
+transparence, l’efficacité et la responsabilité grâce à un audit et à une vérification
+indépendants des activités.
+
 13
 
 0.814.011
 
 Protection de l'équilibre écologique
 
-6. Le mécanisme pour un développement «propre» aide à organiser le financement
-d’activités certifiées, selon que de besoin.
-7. La Conférence des Parties agissant comme réunion des Parties au présent Protocole élabore à sa première session des modalités et des procédures visant à assurer la
-transparence, l’efficacité et la responsabilité grâce à un audit et à une vérification
-indépendants des activités.
 8. La Conférence des Parties agissant comme réunion des Parties au présent Protocole veille à ce qu’une part des fonds provenant d’activités certifiées soit utilisée
 pour couvrir les dépenses administratives et aider les pays en développement Parties
-qui sont particulièrement vulnérables aux effets défavorables des changements
-climatiques à financer le coût de l’adaptation.
+qui sont particulièrement vulnérables aux effets défavorables des changements climatiques à financer le coût de l’adaptation.
 9. Peuvent participer au mécanisme pour un développement «propre», notamment
 aux activités mentionnées à l’al. a) du par. 3 ci-dessus et à l’acquisition d’unités de
 réduction certifiée des émissions, des entités aussi bien publiques que privées; la
@@ -623,36 +613,36 @@ décisions prises au titre dudit Protocole le sont uniquement par les Parties à
 4. La Conférence des Parties agissant comme réunion des Parties au présent Protocole fait régulièrement le point de la mise en œuvre dudit Protocole et prend, dans
 les limites de son mandat, les décisions nécessaires pour en promouvoir la mise en
 œuvre effective. Elle exerce les fonctions qui lui sont conférées par le présent Protocole et:
-a)
 
 14
 
+a)
+
 Elle évalue, sur la base de toutes les informations qui lui sont communiquées
 conformément aux dispositions du présent Protocole, la mise en œuvre de
-celui-ci par les Parties, les effets d’ensemble des mesures prises en application du présent Protocole, en particulier les effets environnementaux, éco-
-
-Changements climatiques - Prot. de Kyoto
-
-0.814.011
-
-nomiques et sociaux et leurs incidences cumulées, et les progrès réalisés
+celui-ci par les Parties, les effets d’ensemble des mesures prises en application du présent Protocole, en particulier les effets environnementaux, économiques et sociaux et leurs incidences cumulées, et les progrès réalisés
 pour tendre vers l’objectif de la Convention;
+
 b)
 
 Elle examine périodiquement les obligations des Parties au titre du présent
 Protocole, en prenant dûment en considération tout examen prévu à l’al. d)
 du par. 2 de l’art. 4 et au par. 2 de l’art. 7 de la Convention et en tenant
 compte de l’objectif de la Convention, de l’expérience acquise lors de son
-application et de l’évolution des connaissances scientifiques et technologiques et, à cet égard, elle examine et adopte des rapports périodiques sur la
-mise en œuvre du présent Protocole;
+application et de l’évolution des connaissances scientifiques et technologi-
 
+Changements climatiques - Prot. de Kyoto
+
+0.814.011
+
+ques et, à cet égard, elle examine et adopte des rapports périodiques sur la
+mise en œuvre du présent Protocole;
 c)
 
 Elle encourage et facilite l’échange d’informations sur les mesures adoptées
 par les Parties pour faire face aux changements climatiques et à leurs effets,
 en tenant compte de la diversité de situations, de responsabilités et de
-moyens des Parties ainsi que de leurs engagements respectifs au titre du
-présent Protocole;
+moyens des Parties ainsi que de leurs engagements respectifs au titre du présent Protocole;
 
 d)
 
@@ -683,8 +673,7 @@ présent Protocole;
 
 i)
 
-Le cas échéant, elle sollicite et utilise les services et le concours des organisations internationales et des organismes intergouvernementaux et non
-gouvernementaux compétents, ainsi que les informations qu’ils fournissent;
+Le cas échéant, elle sollicite et utilise les services et le concours des organisations internationales et des organismes intergouvernementaux et non gouvernementaux compétents, ainsi que les informations qu’ils fournissent;
 
 j)
 
@@ -693,9 +682,14 @@ de la mise en œuvre du présent Protocole et examine toute tâche découlant
 d’une décision de la Conférence des Parties.
 
 5. Le règlement intérieur de la Conférence des Parties et les procédures financières
-appliquées au titre de la Convention s’appliquent mutatis mutandis au présent
-Protocole, sauf si la Conférence des Parties agissant comme réunion des Parties au
-présent Protocole en décide autrement par consensus.
+appliquées au titre de la Convention s’appliquent mutatis mutandis au présent Protocole, sauf si la Conférence des Parties agissant comme réunion des Parties au présent
+Protocole en décide autrement par consensus.
+6. Le secrétariat convoque la première session de la Conférence des Parties agissant
+comme réunion des Parties au présent Protocole à l’occasion de la première session
+de la Conférence des Parties prévue après l’entrée en vigueur du présent Protocole.
+Les sessions ordinaires ultérieures de la Conférence des Parties agissant comme réunion des Parties au présent Protocole se tiendront chaque année et coïncideront
+avec les sessions ordinaires de la Conférence des Parties, à moins que la Conférence
+des Parties agissant comme réunion des Parties au présent Protocole n’en décide autrement.
 
 15
 
@@ -703,12 +697,6 @@ présent Protocole en décide autrement par consensus.
 
 Protection de l'équilibre écologique
 
-6. Le secrétariat convoque la première session de la Conférence des Parties agissant
-comme réunion des Parties au présent Protocole à l’occasion de la première session
-de la Conférence des Parties prévue après l’entrée en vigueur du présent Protocole.
-Les sessions ordinaires ultérieures de la Conférence des Parties agissant comme réunion des Parties au présent Protocole se tiendront chaque année et coïncideront
-avec les sessions ordinaires de la Conférence des Parties, à moins que la Conférence
-des Parties agissant comme réunion des Parties au présent Protocole n’en décide autrement.
 7. La Conférence des Parties agissant comme réunion des Parties au présent Protocole tient des sessions extraordinaires à tout autre moment lorsqu’elle le juge nécessaire ou si une Partie en fait la demande par écrit, à condition que cette demande soit
 appuyée par un tiers au moins des Parties dans les six mois qui suivent sa communication aux Parties par le secrétariat.
 8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique ainsi que tout Etat membre d’une de ces organisations ou doté du statut d’observateur auprès de l’une d’elles qui n’est pas Partie à la
@@ -730,6 +718,10 @@ font office, respectivement, d’Organe subsidiaire de conseil scientifique et t
 mutatis mutandis au présent Protocole. Les réunions de l’Organe subsidiaire de
 conseil scientifique et technologique et de l’Organe subsidiaire de mise en œuvre du
 présent Protocole coïncident avec celles de l’Organe subsidiaire de conseil scientifique et technologique et de l’Organe subsidiaire de mise en œuvre de la Convention.
+2. Les Parties à la Convention qui ne sont pas parties au présent Protocole peuvent
+participer en qualité d’observateurs aux travaux de toute session des organes subsidiaires. Lorsque les organes subsidiaires agissent en tant qu’organes subsidiaires du
+présent Protocole, les décisions relevant dudit Protocole sont prises uniquement par
+celles des Parties à la Convention qui sont Parties à cet instrument.
 
 16
 
@@ -737,10 +729,6 @@ Changements climatiques - Prot. de Kyoto
 
 0.814.011
 
-2. Les Parties à la Convention qui ne sont pas parties au présent Protocole peuvent
-participer en qualité d’observateurs aux travaux de toute session des organes subsidiaires. Lorsque les organes subsidiaires agissent en tant qu’organes subsidiaires du
-présent Protocole, les décisions relevant dudit Protocole sont prises uniquement par
-celles des Parties à la Convention qui sont Parties à cet instrument.
 3. Lorsque les organes subsidiaires créés par les art. 9 et 10 de la Convention exercent leurs fonctions dans un domaine qui relève du présent Protocole, tout membre
 de leur bureau représentant une Partie à la Convention qui, à ce moment-là, n’est pas
 partie au présent Protocole est remplacé par un nouveau membre élu par les Parties
@@ -842,11 +830,10 @@ exerce le sien, et inversement.
 Art. 23
 Le Secrétaire général de l’Organisation des Nations Unies est le Dépositaire du présent Protocole.
 Art. 24
-1. Le présent Protocole est ouvert à la signature et soumis à la ratification, l’acceptation ou l’approbation des Etats et des organisations régionales d’intégration
-économique qui sont Parties à la Convention. Il sera ouvert à la signature au Siège
-de l’Organisation des Nations Unies à New York du 16 mars 1998 au 15 mars 1999
-et sera ouvert à l’adhésion dès le lendemain du jour où il cessera d’être ouvert à la
-signature. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du Dépositaire.
+1. Le présent Protocole est ouvert à la signature et soumis à la ratification, l’acceptation ou l’approbation des Etats et des organisations régionales d’intégration économique qui sont Parties à la Convention. Il sera ouvert à la signature au Siège de
+l’Organisation des Nations Unies à New York du 16 mars 1998 au 15 mars 1999 et
+sera ouvert à l’adhésion dès le lendemain du jour où il cessera d’être ouvert à la signature. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
+sont déposés auprès du Dépositaire.
 
 19
 
@@ -885,20 +872,20 @@ d’intégration économique ne s’ajoute pas à ceux qui sont déposés par le
 membres de cette organisation.
 Art. 26
 Aucune réserve ne peut être faite au présent Protocole.
-Art. 27
-1. A l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur du
-présent Protocole à l’égard d’une Partie, cette Partie peut, à tout moment, le dénoncer par notification écrite adressée au Dépositaire.
+
 20
 
 Changements climatiques - Prot. de Kyoto
 
 0.814.011
 
+Art. 27
+1. A l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur du
+présent Protocole à l’égard d’une Partie, cette Partie peut, à tout moment, le dénoncer par notification écrite adressée au Dépositaire.
 2. Cette dénonciation prend effet à l’expiration d’un délai d’un an à compter de la
 date à laquelle le Dépositaire en reçoit notification ou à toute autre date ultérieure
 spécifiée dans ladite notification.
-3. Toute Partie qui dénonce la Convention est réputée dénoncer également le
-présent Protocole.
+3. Toute Partie qui dénonce la Convention est réputée dénoncer également le présent Protocole.
 Art. 28
 L’original du présent Protocole, dont les textes anglais, arabe, chinois, espagnol,
 français et russe font également foi, est déposé auprès du Secrétaire général de
@@ -1144,21 +1131,18 @@ Ukraine*
 
 Pays en transition vers une économie de marché.
 
-25
-
-0.814.011
-
-Protection de l'équilibre écologique
-
-Champ d’application du protocole le 22 novembre 2004
+Champ d’application le 3 mai 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afrique du Sud
+Albanie
+Algérie
 Allemagne
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine
 Arménie
 Autriche
@@ -1174,33 +1158,22 @@ Bolivie
 Botswana
 Brésil
 Bulgarie
+Burkina Faso
 Burundi
 Cambodge
 Cameroun
 Canada
 Chili
-Chinea
+Chine
 Hong Kong
 Chypre
-Colombie
-Communauté européenne
-(CE/UE/CEE)*
-Corée (Sud)
-Costa Rica
-Cuba
-Danemarkb
-Djibouti
-El Salvador
-Equateur
-Espagne
-Estonie
-Fidji
-Finlande
-France*
 
 31 juillet
+1er avril
+16 février
 31 mai
 3 novembre
+31 janvier
 28 septembre
 25 avril
 31 mai
@@ -1216,6 +1189,7 @@ France*
 8 août
 23 août
 15 août
+31 mars
 18 octobre
 22 août
 28 août
@@ -1224,11 +1198,15 @@ France*
 30 août
 8 avril
 16 juillet
-30 novembre
+
+Entrée en vigueur
 
 2002 A
+2005 A
+2005 A
 2002
 1998
+2005 A
 2001
 2003 A
 2002
@@ -1244,6 +1222,7 @@ France*
 2003 A
 2002
 2002
+2005 A
 2001 A
 2002 A
 2002 A
@@ -1252,93 +1231,236 @@ France*
 2002
 2003
 1999 A
+
+16 février
+30 juin
+17 mai
+16 février
+16 février
+1er mai
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+29 juin
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+25
+
+0.814.011
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Colombie
+Communauté européenne
+(CE/UE/CEE)*
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Cuba
+Danemark
+Djibouti
+Dominique
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Espagne
+Estonie
+Ethiopie
+Fidji
+Finlande
+France*
+Gambie
+Ghana
+Grèce
+Grenade
+Guatemala
+Guinée
+Guinée équatoriale
+Guyana
+Géorgie
+Honduras
+Hongrie
+Iles Cook
+Iles Marshall
+Iles Salomon
+Inde
+Indonésie
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kenya
+Kirghizistan
+
+30 novembre
+
 2001 A
 
 16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
 
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
 2005
 
 31 mai
+23 mars
 8 novembre
 9 août
 30 avril
 31 mai
 12 mars
+25 janvier
+12 janvier
 30 novembre
+26 janvier
 13 janvier
 31 mai
 14 octobre
+14 avril
 17 septembre
 31 mai
 31 mai
+1er juin
+30 mai
+31 mai
+6 août
+5 octobre
+7 septembre
+16 août
+5 août
+16 juin
+19 juillet
+21 août
+27 août
+11 août
+13 mars
+26 août
+3 décembre
+31 mai
+23 mai
+15 mars
+31 mai
+28 juin
+4 juin
+17 janvier
+25 février
+13 mai
 
 2002
+2005 A
 2002
 2002
 2002
 2002
 2002 A
+2005 A
+2005
 1998
+2005 A
 2000
 2002
 2002
+2005 A
 1998
 2002
 2002
+2001 A
+2003 A
+2002
+2002 A
+1999
+2000 A
+2000 A
+2003 A
+1999 A
+2000
+2002 A
+2001
+2003
+2003
+2002 A
+2004
+2002
+2002 A
+2004
+2002
+1999 A
+2002
+2003 A
+2005 A
+2003 A
 
 16 février
+21 juin
+16 février
+16 février
+16 février
+16 février
+16 février
+25 avril
+12 avril
+16 février
+26 avril
+16 février
+16 février
+16 février
+31 juillet
 16 février
 16 février
 16 février
@@ -1350,8 +1472,54 @@ France*
 16 février
 16 février
 16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+3 mars
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+26 mai
 16 février
 
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1379,33 +1547,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Gambie
-Géorgie
-Ghana
-Grèce
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guyana
-Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Inde
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kirghizistan
 Kiribati*
+Koweït
 Laos
 Lesotho
 Lettonie
 Libéria
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
@@ -1421,35 +1569,37 @@ Mexique
 Micronésie
 Moldova
 Mongolie
+Mozambique
 Myanmar
+Namibie
+Nauru*
+Nicaragua
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
 
-1er juin
-16 juin
-30 mai
-31 mai
-6 août
-5 octobre
 7 septembre
-16 août
-5 août
-19 juillet
-21 août
-27 août
-11 août
-26 août
-31 mai
-23 mai
-15 mars
-31 mai
-28 juin
-4 juin
-17 janvier
-13 mai
-7 septembre
+11 mars
 6 février
 6 septembre
 5 juillet
 5 novembre
+3 décembre
 3 janvier
 31 mai
 18 novembre
@@ -1465,37 +1615,39 @@ Myanmar
 21 juin
 22 avril
 15 décembre
+18 janvier
 13 août
+4 septembre
+16 août
+18 novembre
+30 septembre
+10 décembre
+6 mai
+30 mai
+19 décembre
+19 janvier
+25 mars
+12 octobre
+11 janvier
+10 décembre
+5 mars
+28 mars
+27 août
+31 mai
+12 septembre
+20 novembre
+13 décembre
+31 mai
 
 Entrée en vigueur
 
-2001 A
-1999 A
-2003 A
-2002
-2002 A
-1999
 2000 A
-2000 A
+2005 A
 2003 A
-2000
-2002 A
-2001
-2003
-2002 A
+2000 A
 2002
 2002 A
 2004
-2002
-1999 A
-2002
-2003 A
-2003 A
-2000 A
-2003 A
-2000 A
-2002
-2002 A
 2003
 2002
 2004 A
@@ -1511,9 +1663,37 @@ Entrée en vigueur
 1999
 2003 A
 1999 A
+2005 A
 2003 A
+2003 A
+2001 A
+1999
+2004
+2004 A
+1999
+2002
+2002
+2005 A
+2002 A
+1999
+2005 A
+1999 A
+1999
+2002
+1999
+2002
+2002
+2003
+2002
+2002
 
 16 février
+9 juin
+16 février
+16 février
+16 février
+16 février
+3 mars
 16 février
 16 février
 16 février
@@ -1529,24 +1709,20 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+18 avril
 16 février
 16 février
 16 février
 16 février
 16 février
+10 mars
 16 février
 16 février
 16 février
+19 avril
 16 février
 16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
+11 avril
 16 février
 16 février
 16 février
@@ -1600,7 +1776,8 @@ Entrée en vigueur
 2005
 2005
 2005
-
+2005
+2005
 27
 
 0.814.011
@@ -1612,32 +1789,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Namibie
-Nauru*
-Nicaragua
-Niger
-Nioué
-Norvège
-Nouvelle-Zélandec
-Ouganda
-Ouzbékistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Basd
-Pérou
-Philippines
-Pologne
-Portugal
+Qatar
 République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
-Russie
+Russie*
 Rwanda
+Saint-Vincent-et-les Grenadines
 Sainte-Lucie
-Salomon, Iles
 Samoa
 Sénégal
 Seychelles
@@ -1655,33 +1815,21 @@ Tunisie
 Turkménistan
 Tuvalu
 Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
 
-4 septembre
-16 août
-18 novembre
-30 septembre
-6 mai
-30 mai
-19 décembre
-25 mars
-12 octobre
-10 décembre
-5 mars
-28 mars
-27 août
-31 mai
-12 septembre
-20 novembre
-13 décembre
-31 mai
+11 janvier
 12 février
 15 novembre
 19 mars
 31 mai
 18 novembre
 22 juillet
+31 décembre
 20 août
-13 mars
 27 novembre
 20 juillet
 22 juillet
@@ -1699,36 +1847,22 @@ Ukraine
 11 janvier
 16 novembre
 12 avril
-
-28
+5 février
+17 juillet
+18 février
+25 septembre
+15 septembre
 
 Entrée en vigueur
 
-2003 A
-2001 A
-1999
-2004
-1999
-2002
-2002
-2002 A
-1999
-1999 A
-1999
-2002
-1999
-2002
-2002
-2003
-2002
-2002
+2005 A
 2002 A
 2001
 2001
 2002
 2004
 2004 A
-2003
+2004
 2003
 2000
 2001 A
@@ -1747,130 +1881,41 @@ Entrée en vigueur
 1999
 1998
 2004
-
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-0.814.011
-
-Changements climatiques - Prot. de Kyoto
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Uruguay
-Vanuatu
-Vietnam
-Yémen
-
-5 février
-17 juillet
-25 septembre
-15 septembre
-
-*
-
-a
-b
-c
-d
-
-Entrée en vigueur
-
 2001
 2001 A
+2005 A
 2002
 2004 A
 
+11 avril
 16 février
 16 février
+16 février
+16 février
+16 février
+16 février
+31 mars
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+19 mai
 16 février
 16 février
 
@@ -1878,22 +1923,38 @@ Entrée en vigueur
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Le Protocole ne s’applique pas à Macao, Région administrative spéciale (RAS) de la
-République populaire de Chine.
-Le Protocole ne s’applique pas aux Iles Féroé.
-Le Protocole ne s’applique pas aux Tokélaou.
-Le Protocole s’applique au Royaume en Europe.
 
-29
-
-0.814.011
-
-30
-
-Protection de l'équilibre écologique
+28

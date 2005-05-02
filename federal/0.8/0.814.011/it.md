@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050216-it-pdf-a.pdf"
+version: "2005-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 21 dicembre 2004)
+(Stato 31 maggio 2005)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -509,11 +509,9 @@ Cambiamenti climatici - Prot. di Kyoto
 0.814.011
 
 favore dei Paesi in via di sviluppo, inclusa l’elaborazione di politiche e
-programmi per l’efficace trasferimento di tecnologie ecologicamente
-compatibili, per quanto esse siano di pubblica proprietà o di pubblico
-dominio, e la creazione, nel settore privato, di un ambiente idoneo che
-permetta la promozione del trasferimento di tecnologie ecologicamente
-compatibili e l’accesso ad esse;
+programmi per l’efficace trasferimento di tecnologie ecologicamente compatibili, per quanto esse siano di pubblica proprietà o di pubblico dominio, e la
+creazione, nel settore privato, di un ambiente idoneo che permetta la promozione del trasferimento di tecnologie ecologicamente compatibili e l’accesso
+ad esse;
 d)
 
 cooperano nella ricerca scientifica e tecnica e promuovono il mantenimento e
@@ -675,7 +673,8 @@ a)
 valuta, sulla base di tutte le informazioni che le sono comunicate conformemente alle disposizioni del presente Protocollo, l’attuazione del Protocollo a
 cura delle Parti, gli effetti generali delle misure adottate in applicazione del
 presente Protocollo, in particolare gli effetti ambientali, economici e sociali,
-così come il loro impatto cumulativo, ed i progressi realizzati al fine del raggiungimento dell’obiettivo primo della Convenzione;
+così come il loro impatto cumulativo, ed i progressi realizzati al fine del
+raggiungimento dell’obiettivo primo della Convenzione;
 
 b)
 
@@ -716,8 +715,8 @@ presente Protocollo;
 
 g)
 
-cerca di mobilitare risorse finanziarie addizionali in conformità all’articolo 11
-paragrafo 2;
+cerca di mobilitare risorse finanziarie addizionali in conformità all’articolo
+11 paragrafo 2;
 
 h)
 
@@ -1215,15 +1214,16 @@ Paesi in transizione verso un’economia di mercato.
 
 Cambiamenti climatici - Prot. di Kyoto
 
-Campo d’applicazione del protocollo il 22 novembre 2004
+Campo d'applicazione il 3 maggio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Albania
+Algeria
 Antigua e Barbuda
+Arabia Saudita
 Argentina
 Armenia
 Austria
@@ -1239,33 +1239,34 @@ Bolivia
 Botswana
 Brasile
 Bulgaria
+Burkina Faso
 Burundi
 Cambogia
 Camerun
 Canada
 Cile
-Cinaa
+Cina
 Hong Kong
 Cipro
 Colombia
-Comunità europea
-(CE/UE/CEE)*
+Comunità europea (CE/UE/CEE)*
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Cuba
-Danimarcab
+Danimarca
+Dominica
 Ecuador
+Egitto
 El Salvador
+Emirati Arabi Uniti
 Estonia
-Figi
-Filippine
-Finlandia
-Francia*
-Gambia
-Georgia
-Germania
+Etiopia
 
+1° aprile
+16 febbraio
 3 novembre
+31 gennaio
 28 settembre
 25 aprile
 31 maggio
@@ -1281,6 +1282,7 @@ Germania
 8 agosto
 23 agosto
 15 agosto
+31 marzo
 18 ottobre
 22 agosto
 28 agosto
@@ -1290,8 +1292,26 @@ Germania
 8 aprile
 16 luglio
 30 novembre
+31 maggio
+23 marzo
+8 novembre
+9 agosto
+30 aprile
+31 maggio
+25 gennaio
+13 gennaio
+12 gennaio
+30 novembre
+26 gennaio
+14 ottobre
+14 aprile
 
+Entrata in vigore
+
+2005 A
+2005 A
 1998
+2005 A
 2001
 2003 A
 2002
@@ -1307,6 +1327,7 @@ Germania
 2003 A
 2002
 2002
+2005 A
 2001 A
 2002 A
 2002 A
@@ -1316,91 +1337,24 @@ Germania
 2003
 1999 A
 2001 A
-
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-31 maggio
-8 novembre
-9 agosto
-30 aprile
-31 maggio
-13 gennaio
-30 novembre
-14 ottobre
-17 settembre
-20 novembre
-31 maggio
-31 maggio
-1° giugno
-16 giugno
-31 maggio
-
+2002
+2005 A
 2002
 2002
 2002
 2002
-2002
+2005 A
 2000
+2005
 1998
+2005 A
 2002
-1998
-2003
-2002
-2002
-2001 A
-1999 A
-2002
+2005 A
 
+30 giugno
+17 maggio
+16 febbraio
+1° maggio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1416,7 +1370,57 @@ Germania
 16 febbraio
 16 febbraio
 16 febbraio
+29 giugno
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+21 giugno
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+25 aprile
+16 febbraio
+12 aprile
+16 febbraio
+26 aprile
+16 febbraio
+31 luglio
 
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1444,6 +1448,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Figi
+Filippine
+Finlandia
+Francia*
+Gambia
+Georgia
+Germania
 Ghana
 Giamaica
 Giappone
@@ -1453,23 +1464,26 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guinea Equatoriale
+Guinea equatoriale
 Guyana
 Honduras
 India
+Indonesia
 Irlanda
 Islanda
 Isole Cook
 Isole Marshall
-Isole Salomon
 Israele
 Italia
+Kenya
 Kirghizistan
 Kiribati*
+Kuwait
 Laos
 Lesotho
 Lettonia
 Liberia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
@@ -1479,15 +1493,14 @@ Malaysia
 Maldive
 Mali
 Malta
-Marocco
-Maurizio
-Messico
-Micronesia
-Moldova
-Mongolia
-Myanmar
-Namibia
 
+17 settembre
+20 novembre
+31 maggio
+31 maggio
+1° giugno
+16 giugno
+31 maggio
 30 maggio
 28 giugno
 4 giugno
@@ -1501,19 +1514,22 @@ Namibia
 5 agosto
 19 luglio
 26 agosto
+3 dicembre
 31 maggio
 23 maggio
 27 agosto
 11 agosto
-13 marzo
 15 marzo
 31 maggio
+25 febbraio
 13 maggio
 7 settembre
+11 marzo
 6 febbraio
 6 settembre
 5 luglio
 5 novembre
+3 dicembre
 3 gennaio
 31 maggio
 18 novembre
@@ -1523,19 +1539,18 @@ Namibia
 30 dicembre
 28 marzo
 11 novembre
-25 gennaio
-9 maggio
-7 settembre
-21 giugno
-22 aprile
-15 dicembre
-13 agosto
-4 settembre
 
 26
 
 Entrata in vigore
 
+1998
+2003
+2002
+2002
+2001 A
+1999 A
+2002
 2003 A
 1999 A
 2002
@@ -1549,19 +1564,22 @@ Entrata in vigore
 2003 A
 2000
 2002 A
+2004
 2002
 2002 A
 2001
 2003
-2003
 2004
 2002
+2005 A
 2003 A
 2000 A
+2005 A
 2003 A
 2000 A
 2002
 2002 A
+2004
 2003
 2002
 2004 A
@@ -1571,14 +1589,6 @@ Entrata in vigore
 1998
 2002
 2001
-2002 A
-2001 A
-2000
-1999
-2003 A
-1999 A
-2003 A
-2003 A
 
 16 febbraio
 16 febbraio
@@ -1600,20 +1610,22 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+3 marzo
 16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
+26 maggio
+16 febbraio
+16 febbraio
+9 giugno
 16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
+3 marzo
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1624,6 +1636,8 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 
+2005
+2005
 2005
 2005
 2005
@@ -1677,13 +1691,25 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Marocco
+Maurizio
+Messico
+Micronesia
+Moldova
+Mongolia
+Mozambico
+Myanmar
+Namibia
 Nauru*
 Nicaragua
 Niger
+Nigeria
 Niue
 Norvegia
-Nuova Zelandac
-Paesi Bassid
+Nuova Zelanda
+Oman
+Paesi Bassi
+Pakistan
 Palau
 Panama
 Papua Nuova Guinea
@@ -1691,43 +1717,45 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar
 Regno Unito
 Repubblica Ceca
 Repubblica Dominicana
 Romania
 Ruanda
-Russia
+Russia*
 Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
+Seicelle
 Senegal
-Seychelles
 Slovacchia
 Slovenia
 Spagna
 Sri Lanka
 Sudafrica
 Sudan
-Svezia
-Svizzera
-Tanzania
-Thailandia
-Togo
-Trinità e Tobago
-Tunisia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
-Ungheria
-Uruguay
 
+25 gennaio
+9 maggio
+7 settembre
+21 giugno
+22 aprile
+15 dicembre
+18 gennaio
+13 agosto
+4 settembre
 16 agosto
 18 novembre
 30 settembre
+10 dicembre
 6 maggio
 30 maggio
 19 dicembre
+19 gennaio
 31 maggio
+11 gennaio
 10 dicembre
 5 marzo
 28 marzo
@@ -1735,6 +1763,7 @@ Uruguay
 12 settembre
 13 dicembre
 31 maggio
+11 gennaio
 31 maggio
 15 novembre
 12 febbraio
@@ -1742,15 +1771,187 @@ Uruguay
 22 luglio
 18 novembre
 20 agosto
+31 dicembre
+13 marzo
 27 novembre
-20 luglio
 22 luglio
+20 luglio
 31 maggio
 2 agosto
 31 maggio
 3 settembre
 31 luglio
 2 novembre
+
+Entrata in vigore
+
+2002 A
+2001 A
+2000
+1999
+2003 A
+1999 A
+2005 A
+2003 A
+2003 A
+2001 A
+1999
+2004
+2004 A
+1999
+2002
+2002
+2005 A
+2002
+2005 A
+1999 A
+1999
+2002
+1999
+2002
+2002
+2002
+2005 A
+2002
+2001
+2002 A
+2001
+2004 A
+2004
+2003
+2004
+2003
+2000
+2002
+2001 A
+2002
+2002
+2002
+2002 A
+2002 A
+2004 A
+
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+18 aprile
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+10 marzo
+16 febbraio
+16 febbraio
+16 febbraio
+19 aprile
+16 febbraio
+11 aprile
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+11 aprile
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+31 marzo
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+27
+
+0.814.011
+
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svezia
+Svizzera
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+
 31 maggio
 9 luglio
 26 agosto
@@ -1764,39 +1965,14 @@ Uruguay
 25 marzo
 21 agosto
 5 febbraio
+12 ottobre
+17 luglio
+18 febbraio
+25 settembre
+15 settembre
 
 Entrata in vigore
 
-2001 A
-1999
-2004
-1999
-2002
-2002
-2002
-1999 A
-1999
-2002
-1999
-2002
-2002
-2002
-2002
-2001
-2002 A
-2001
-2004 A
-2004
-2003
-2000
-2001 A
-2002
-2002
-2002
-2002
-2002 A
-2002 A
-2004 A
 2002
 2003
 2002 A
@@ -1810,129 +1986,9 @@ Entrata in vigore
 2002 A
 2002 A
 2001
-
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-27
-
-0.814.011
-
-Protezione dell'equilibrio ecologico
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Uzbekistan
-Vanuatu
-Vietnam
-Yemen
-
-12 ottobre
-17 luglio
-25 settembre
-15 settembre
-
-*
-
-a
-b
-c
-d
-
-28
-
-Entrata in vigore
-
 1999
 2001 A
+2005 A
 2002
 2004 A
 
@@ -1940,19 +1996,43 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+16 febbraio
+19 maggio
+16 febbraio
+16 febbraio
 
 2005
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 
-Riserve e dichiarazioni..
-Le Riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet delle Nazioni Unite: http://untreaty.un.org/ oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-Il Protocollo non si applica a Macao, Regione amministrativa speciale (RAS) della
-Repubblica popolare di Cina.
-Il Protocollo non si applica alle Isole Färöer.
-Il Protocollo non si applica a Tokelau.
-Il Protocollo si applica al Regno in Europa.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
+essere consultati sul sito internet delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+28
