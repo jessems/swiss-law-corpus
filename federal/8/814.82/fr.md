@@ -5,21 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050101-fr-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050510-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 
-813.132
+814.82
 
 relative à la Convention de Rotterdam
 sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 30 novembre 2004)
+du 10 novembre 2004 (Etat le 3 mai 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -70,9 +70,9 @@ RS 0.916.21
 
 1
 
-813.132
+814.82
 
-Commerce des toxiques
+Protection de l’équilibre écologique
 
 a.
 
@@ -167,7 +167,7 @@ f.
 les propriétés dangereuses ainsi que les symboles et indications de danger
 prévus sur l’étiquette;
 
-813.132
+814.82
 
 Ordonnance PIC
 
@@ -260,9 +260,9 @@ RS 814.013
 
 3
 
-813.132
+814.82
 
-Commerce des toxiques
+Protection de l’équilibre écologique
 
 2 Toute personne qui exporte une substance ou une préparation figurant à l’annexe 1
 
@@ -329,7 +329,7 @@ est l’OFEFP.
 
 RS 946.202.1
 
-813.132
+814.82
 
 Ordonnance PIC
 
@@ -402,9 +402,9 @@ L’OFEFP accuse réception d’une notification d’exportation émanant d’un
 dans les 30 jours auprès de l’autorité désignée par cette Partie.
 5
 
-813.132
+814.82
 
-Commerce des toxiques
+Protection de l’équilibre écologique
 
 Art. 14
 
@@ -479,7 +479,7 @@ La liste des Parties liées par la Convention PIC peut être commandée contre f
 consultée gratuitement auprès de l’OFEFP, 3003 Berne; elle peut également être
 consultée à l’adresse suivante: http://www.umwelt-schweiz.ch.
 
-813.132
+814.82
 
 Ordonnance PIC
 
@@ -501,11 +501,12 @@ RS 814.013
 
 7
 
-813.132
+814.82
 
-Commerce des toxiques
+Protection de l’équilibre écologique
 
-Annexe 1
+Annexe 18
+(art. 2, al. 1, let. a)
 
 Substances et préparations interdites
 ou strictement réglementées en Suisse
@@ -525,29 +526,12 @@ Catégorie
 Produit à usage
 industriel
 
-Dibromo-1,2 éthane
-
-106-93-4
-
-Pesticide
-
-Dichloro-1,2 éthane
-
-107-06-2
-
 2-naphtylamine et ses sels
 
 91-59-8
 
 Produit à usage
 industriel
-
-Acide trichloro-2,4,5 phénoxyacétique
-et ses sels #
-
-93-76-5
-
-Pesticide
 
 4-aminobiphényle et ses sels
 
@@ -563,11 +547,33 @@ industriel
 Produit à usage
 industriel
 
+Acide trichloro-2,4,5 phénoxyacétique et
+ses sels #
+
+93-76-5
+
+Pesticide
+
 Aldrine #
 
 309-00-2
 
 Pesticide
+
+Amiante:
+– Actinolite #
+– Anthophyllite #
+– Amosite #
+– Crocidolite #
+– Trémolite #
+– Chrysotile
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+12001-29-5
 
 Arsenic
 
@@ -587,24 +593,73 @@ Benzène
 Produit à usage
 industriel
 
-Binapacryl
+Composés de trichloro-2,4,5 phénoxyacétyle
+Acide (trichloro-2,4,5 phénoxy)-2
+propionique et ses sels
+Composés de (trichloro-2,4,5 phénoxy)2 propionyle
+
+8
+
+8
+
+Produit à usage
+industriel
+
+Nouvelle teneur selon le ch. I de l’O de l’OFEFP du 10 mai 2005 (RO 2005 1893).
+
+814.82
+
+Ordonnance PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Binapacryl #
 
 485-31-4
 
 Pesticide
 
-Composés de trichloro-2,4,5 phénoxyacétyle
-Acide (trichloro-2,4,5 phénoxy)-2
-propionique et ses sels
-Composés de (trichloro-2,4,5 phénoxy)-2
-propionyle
+Biphényles polybromés (PBB) #
+
+36355-01-8
+(hexa-)
+27858-07-7
+(octa-)
+13654-09-6
+(deca-)
+
+Produit à usage
+industriel
+
+Biphényles polychlorés (PCB) #
+
+1336-36-3
+
+Produit à usage
+industriel
+
+Bromométhane
+
+74-83-9
+
+Produit à usage
+industriel
 
 Cadmium
 
 7440-43-9
 
+CFC: Tous les chlorofluorocarbures totalement halogénés avec au plus 3 atomes de
+carbone
 Chlordane #
 
+Produit à usage
+industriel
 57-74-9
 
 Pesticide
@@ -623,20 +678,7 @@ DDE
 
 72-55-9
 
-8
-
 Pesticide
-
-813.132
-
-Ordonnance PIC
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
 
 DDT #
 
@@ -644,9 +686,25 @@ DDT #
 
 Pesticide
 
-Dicofol avec traces de DDT
+Dibromo-1,2-éthane #
+
+106-93-4
+
+Pesticide
+
+Dichlorure d’éthylène #
+
+107-06-2
+
+Dicofol avec traces de DDT9
 
 115-32-2
+
+Pesticide
+
+Dieldrine #
+
+60-57-1
 
 Pesticide
 
@@ -662,15 +720,9 @@ Dinoterbe
 
 Pesticide
 
-DNOC
+DNOC #
 
 534-52-1
-
-Pesticide
-
-Dieldrine #
-
-60-57-1
 
 Pesticide
 
@@ -680,14 +732,45 @@ Endrine
 
 Pesticide
 
-Oxyde d’éthylène
+Epoxy-heptachlore
 
-75-21-8
+1024-57-3
+
+Halons: tous les fluorocarbures bromés totalement halogénés avec au plus 3 atomes de
+9
 
 Pesticide
+Produit à usage
+industriel
 
-Naphtalines halogénées (C10HnX8-n,
-avec X=halogène et 0 ≤ n ≤ 7)
+Si la teneur en DDT dépasse la valeur qui est spécifiée dans le «Manual on Development
+and Use of FAO Specifications for Plant Protection Products». Le texte de ce document
+peut être obtenu contre facturation auprès de l’Office fédéral de l’environnement, des
+forêts et du paysage, 3003 Berne, ou être consulté gratuitement à l’adresse Internet
+http://www.fao.org/ag/agp/agpp/pesticid/.
+
+9
+
+814.82
+
+Substance/préparation
+
+Protection de l’équilibre écologique
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+carbone
+HBFC: Tous les fluorocarbures bromés partiellement halogénés avec au plus 3 atomes
+de carbone
+
+Produit à usage
+industriel
+
+HCFC: tous les chlorofluorocarbures partiellement halogénés avec au plus 3 atomes de
+carbone
 
 Produit à usage
 industriel
@@ -701,12 +784,6 @@ Pesticide
 Heptachlore #
 
 76-44-8
-
-Pesticide
-
-Epoxy-heptachlore
-
-1024-57-3
 
 Pesticide
 
@@ -733,7 +810,12 @@ Lindane #
 58-89-9
 
 Pesticide
+Pesticide
 
+Mercure: composés du mercure, y compris
+composés inorganiques et composés du
+type alkylmercure, alkyl-oxyalkyle et
+arylmercure #
 Méthoxychlore
 
 72-43-5
@@ -761,20 +843,26 @@ Produit à usage
 industriel
 76253-60-6
 
-Composés du mercure, y compris
-composés inorganiques et
-composés du type alkylmercure,
-alkyl-oxyalkyle et arylmercure #
+Naphtalines halogénées (C10HnX8-n,
+avec X=halogène et 0 ≤ n ≤ 7)
 
 Produit à usage
 industriel
+Produit à usage
+industriel
+
+Oxyde d’éthylène #
+
+75-21-8
+
 Pesticide
 
-Quintozène
+Oxyde de tris(1-aziridinyl)phosphine
 
-82-68-8
+545-55-1
 
-Pesticide
+Produit à usage
+industriel
 
 Pentachlorophénol et ses sels ainsi que
 composés de pentachlorophénoxy #
@@ -790,138 +878,22 @@ Perthane
 
 Pesticide
 
-Strobane
-
-8001-50-1
-
-Pesticide
-9
-
-813.132
-
-Commerce des toxiques
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
-
-Télodrine
-
-297-78-9
-
-Pesticide
-
-Toxaphène (camphechlore)
-
-8001-35-2
-
-Pesticide
-
-Phosphate de tri-2,3 dibromopropyle
+Phosphate de tri-2,3 dibromopropyle #
 
 126-72-7
 
 Produit à usage
 industriel
 
-Oxyde de tris(1-aziridinyl)phosphine
+Quintozène
 
-545-55-1
+82-68-8
 
-Produit à usage
-industriel
-
-Crocidolite #
-
-12001-28-4
-
-Produit à usage
-industriel
-
-Amosite
-
-12172-73-5
-
-Produit à usage
-industriel
-
-Anthophyllite
-
-77536-67-5
-
-Produit à usage
-industriel
-
-Actinolite
-
-77536-66-4
-
-Produit à usage
-industriel
-
-Trémolite
-
-77536-68-6
-
-Produit à usage
-industriel
-
-Chrysotile
-
-12001-29-5
-
-Produit à usage
-industriel
-
-Biphényles polybromés (PBB) #
-
-36355-01-8
-(hexa-)
-
-Produit à usage
-industriel
-
-Tétrachlorophénol et ses sels ainsi que
-composés de tétrachlorophénoxy
-
-27858-07-7
-(octa-)
-13654-09-6
-(deca-)
-Biphényles polychlorés (PCB) #
-
-1336-36-3
-
-Produit à usage
-industriel
-
-Terphényles polychlorés (PCT) #
-
-61788-33-8
-
-Produit à usage
-industriel
-
-Tous les chlorofluorocarbures totalement
-halogénés avec au plus 3 atomes de carbone
-(CFC)
-
-Produit à usage
-industriel
-
-Tous les fluorocarbures bromés totalement
-halogénés avec au plus 3 atomes de carbone
-(halons)
-
-Produit à usage
-industriel
+Pesticide
 
 10
 
-813.132
+814.82
 
 Ordonnance PIC
 
@@ -932,16 +904,21 @@ correspondant(s)
 
 Catégorie
 
-Tous les chlorofluorocarbures partiellement
-halogénés avec au plus 3 atomes de carbone
-(HCFC)
+Strobane
 
-Produit à usage
-industriel
+8001-50-1
 
-Tous les fluorocarbures bromés partiellement
-halogénés avec au plus 3 atomes de carbone
-(HBFC)
+Pesticide
+
+Télodrine
+
+297-78-9
+
+Pesticide
+
+Terphényles polychlorés (PCT) #
+
+61788-33-8
 
 Produit à usage
 industriel
@@ -953,20 +930,23 @@ Tétrachlorure de carbone
 Produit à usage
 industriel
 
-Bromométhane
+Toxaphène (camphechlore) #
 
-74-83-9
+8001-35-2
 
-Produit à usage
-industriel
+Pesticide
+
+Tétrachlorophénol et ses sels ainsi que
+composés de tétrachlorophénoxy
 
 11
 
-813.132
+814.82
 
-Commerce des toxiques
+Protection de l’équilibre écologique
 
-Annexe 2
+Annexe 210
+(art. 2, al. 1, let. b)
 
 Substances et préparations soumises à la procédure PIC
 (Annexe identique à l’annexe III de la Convention PIC)
@@ -977,15 +957,21 @@ correspondant(s)
 
 Catégorie
 
-2,4,5-T
+2,4,5-T et ses sels et esters
 
-93-76-5
+93-76-5*
 
 Pesticide
 
 Aldrine
 
 309-00-2
+
+Pesticide
+
+Binapacryl
+
+485-31-4
 
 Pesticide
 
@@ -1025,15 +1011,35 @@ Dieldrine
 
 Pesticide
 
-Dinoseb et sels de dinoseb
+Dinitro-ortho-crésol (DNOC) et ses sels (tels 534-52-1
+que le sel d’ammonium, le sel de potassium 2980-64-5
+et le sel de sodium)
+5787-96-2
+2312-76-7
 
-88-85-7
+Pesticide
+
+Dinoseb et ses sels et esters
+
+88-85-7*
 
 Pesticide
 
 Dibromo-1,2-éthane (EDB)
 
 106-93-4
+
+Pesticide
+
+Dichlorure d’éthylène
+
+107-06-2
+
+Pesticide
+
+Oxyde d’éthylène
+
+75-21-8
 
 Pesticide
 
@@ -1067,44 +1073,23 @@ Lindane
 
 Pesticide
 
-Composés du mercure, y compris
-composés inorganiques et
-composés du type alkylmercure,
-alkyl-oxyalkyle et arylmercure
-
-Pesticide
-
-Pentachlorophénol
-
-87-86-5
-
-Pesticide
-
+Composés de mercure, y compris composés
+inorganiques et composés du type alkylmercure, alkyl-oxyalkyle et arylmercure
 Monocrotophos
-(formulations liquides solubles
-de la substance qui contiennent plus
-de 600 g de principe actif par litre)
 
-6923-22-4
-
-Préparation pesticide
-extrêmement
-dangereuse
-
-Methamidophos
-(formulations liquides solubles
-de la substance qui contiennent plus
-de 600 g de principe actif par litre)
-
-10265-92-6
-
-Préparation pesticide
-extrêmement
-dangereuse
+10
 
 12
 
-813.132
+Pesticide
+
+6923-22-4
+
+Pesticide
+
+Nouvelle teneur selon le ch. I de l’O de l’OFEFP du 10 mai 2005 (RO 2005 1893).
+
+814.82
 
 Ordonnance PIC
 
@@ -1115,52 +1100,123 @@ correspondant(s)
 
 Catégorie
 
+Parathion
+
+56-38-2
+
+Pesticide
+
+Pentachlorophénol et ses sels et esters
+
+87-86-5*
+
+Pesticide
+
+Toxaphène
+
+8001-35-2
+
+Pesticide
+
+17804-35-2
+
+Préparation pesticide
+extrêmement dangereuse
+
+Formulations de poudres pour poudrage
+contenant un mélange:
+– de bénomyle à une concentration égale
+ou supérieure à 7 %
+– de carbofurane à une concentration égale
+ou supérieure à 10 %
+– de thiram à une concentration égale ou
+supérieure à 15 %
+
+1563-66-2
+137-26-8
+
+Monocrotophos11
+(formulations liquides solubles de la substance qui contiennent plus de 600 g de principe actif par litre)
+
+6923-22-4
+
+Préparation pesticide
+extrêmement dangereuse
+
+Methamidophos
+(formulations liquides solubles de la substance qui contiennent plus de 600 g de principe actif par litre)
+
+10265-92-6
+
+Préparation pesticide
+extrêmement dangereuse
+
 Phosphamidon
-(formulations liquides solubles
-de la substance qui contiennent plus
-de 1000 g de principe actif par litre)
+(formulations liquides solubles de la substance qui contiennent plus de 1000 g de
+principe actif par litre)
 
 Préparation pesticide
 13171-21-6
-extrêmement
-(mélange,
-isomères [E] & dangereuse
-[Z])
-23783-98-4
+extrêmement dange(mélange,
+reuse
+isomères [E]
+&
+[Z]) 23783-98-4
 (isomère [Z])
 297-99-4
 (isomère [E])
 
 Méthyle parathion
-(concentrés émulsifiables comprenant
-19,5 %, 40 %, 50 % et 60 % de principe
-actif et poussières contenant 1,5 %, 2 %
-et 3 % de principe actif)
+(concentrés émulsifiables (CE) comprenant
+19,5 % ou plus de principe actif et poudres
+contenant 1,5 % ou plus de principe actif)
 
 298-00-0
 
-Préparation pesticide
-extrêmement
-dangereuse
+Amiante:
+– Actinolite
+– Anthophyllite
+– Amosite
+– Crocidolite
+– Trémolite
 
-Parathion
-(toutes les présentations – aérosols,
-poudres, concentrés émulsifiables, granulés
-et poudres tensioactives, à l’exception
-des suspensions en capsules)
+11
 
-56-38-2
-
-Préparation pesticide
-extrêmement
-dangereuse
-
-Crocidolite
-
+77536-66-4
+77536-67-5
+12172-73-5
 12001-28-4
+77536-68-6
 
+Préparation pesticide
+extrêmement dangereuse
 Produit à usage
 industriel
+
+Cette rubrique n’existera plus à partir du 1er janv. 2006.
+
+13
+
+814.82
+
+Substance/préparation
+
+Protection de l’équilibre écologique
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+56-38-2
+Parathion12
+(toutes les préparations – aérosols, poudres de
+poudrage, concentrés émulsifiables, granulés
+et poudres mouillables à l’exception des
+suspensions en capsules)
+
+Préparation pesticide
+extrêmement dangereuse
 
 Biphényles polybromés (PBB)
 
@@ -1188,6 +1244,20 @@ Terphényles polychlorés (PCT)
 Produit à usage
 industriel
 
+Plomb tétraéthyle
+
+78-00-2
+
+Produit à usage
+industriel
+
+Plomb tétraméthyle
+
+75-74-1
+
+Produit à usage
+industriel
+
 Phosphate de tri-2,3-dibromopropyle
 
 126-72-7
@@ -1195,10 +1265,19 @@ Phosphate de tri-2,3-dibromopropyle
 Produit à usage
 industriel
 
+*
+
+Seuls les numéros du service des résumés analytiques de chimie des composés parents
+sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
+analytiques de chimie, on pourra se référer au document d’orientation de décision
+pertinent13.
+
+12
 13
 
-813.132
+Cette rubrique n’existera plus à partir du 1er janv. 2006.
+Ces documents peuvent être obtenus contre facturation auprès de l’Office fédéral de
+l’environnement, des forêts et du paysage, 3003 Berne, ou être consultés gratuitement à
+l’adresse Internet http://www.pic.int/en/Table7.htm.
 
 14
-
-Commerce des toxiques
