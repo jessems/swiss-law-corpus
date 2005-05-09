@@ -4,8 +4,8 @@ sr: "916.052"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/159_163_167"
 title: "Landwirtschaftliches Hilfsstoffbuch vom 5. Februar 1955"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/159_163_167/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-159_163_167-20000201-de-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/159_163_167/20050510/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-159_163_167-20050510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,15 @@ Landwirtschaftliches Hilfsstoffbuch
 
 916.052
 
-(Stand am 29. Februar 2000)
+(Stand am 10. Mai 2005)
 
 Abschnitt Düngemittel1
 (Düngemittelbuch)
 
 AS 1955 159
 1
-Aufgehoben durch Art. 31 der Düngerbuch-Verordnung vom 8. Mai 1995 (SR
-916.171.1).
+Aufgehoben durch Art. 31 der Düngerbuch-Verordnung vom 8. Mai 1995
+[AS 1995 2809].
 
 1
 
@@ -37,9 +37,9 @@ Abschnitt Pflanzenschutzmittel2
 2
 
 Aufgehoben durch Anhang 2 Ziff. 2 der Pflanzenschutzmittel-Verordnung vom 23. Juni
-1999 (SR 916.161). Die im Pflanzenschutzmittelbuch vom 29. Aug. 1977 (AS 1977
-1638) aufgeführten Pflanzenschutzmittel dürfen bis zum 31. Dez. 2001 in Verkehr
-gebracht werden (siehe Art. 35 Abs. 1 der genannten Änd.).
+1999 (SR 916.161). Die im Pflanzenschutzmittelbuch vom 29. Aug. 1977 (AS 1977 1638)
+aufgeführten Pflanzenschutzmittel dürfen bis zum 31. Dez. 2001 in Verkehr gebracht
+werden (siehe Art. 35 Abs. 1 der genannten Änd.).
 
 Hilfsstoffbuch – Sämereien
 
@@ -71,12 +71,12 @@ Art. 2
 
 stimmten Art, Unterart oder Sorte entstehen kann. Sofern für den Kulturwert von
 Bedeutung, sind auch Anbaustufe und Herkunft anzugeben.
-2 In der Bezeichnung ist stets anzugeben, wenn Saatgut den allgemeinen oder besonderen Anforderungen dieses Erlasses nicht entspricht. Der Käufer ist dabei über die
+2 In der Bezeichnung ist stets anzugeben, wenn Saatgut den allgemeinen oder beson-
+
+deren Anforderungen dieses Erlasses nicht entspricht. Der Käufer ist dabei über die
 Qualität genau zu informieren.
 3 Mischungen sind als solche zu bezeichnen (Art. 33–37).
-4 Gebeiztes Saatgut ist unter Angabe des verwendeten Wirkstoffes als solches zu be-
-
-zeichnen. Es muss eine auffällige Färbung aufweisen.
+4 Gebeiztes Saatgut ist unter Angabe des verwendeten Wirkstoffes als solches zu bezeichnen. Es muss eine auffällige Färbung aufweisen.
 
 3
 4
@@ -158,7 +158,8 @@ Elite- oder Basissaatgut
 
 1 Die Bezeichnung «Elite- oder Basissaatgut» darf nur für Saatgut, das unter der Auf-
 
-sicht und Verantwortung des Züchters oder Sorteninhabers nach den üblichen Regeln der Reinhaltung für jede Art erzeugt wird, verwendet werden.
+sicht und Verantwortung des Züchters oder Sorteninhabers nach den üblichen Regeln
+der Reinhaltung für jede Art erzeugt wird, verwendet werden.
 2 Elite- oder Basissaatgut stellt innerhalb der züchterischen Reinhaltung diejenige
 
 Vermehrungsstufe dar, die als Ausgangssaatgut für die Weitervermehrung zu Handelssaatgut dient. Der Züchter bestimmt, nach Anhören der Anerkennungsstelle, die
@@ -191,27 +192,24 @@ Hybridsaatgut
 
 das systematisch hergestellte Kreuzungsprodukt von zu diesem Zweck kultivierten
 Eltern mit konstanten Erbeigenschaften.
-
 2 Jegliche andere Verwendung der Bezeichnung «Hybrid», auch im Zusammenhang
 
 mit dem Ausdruck Vermehrung oder Nachbau, ist untersagt. Vorbehalten bleiben
-allgemeine Bezeichnungen für erblich fixierte Bastarde zwischen zwei verschiedenen
-Arten, wie z. B. Hybridraigras (Bastard zwischen Englisch- und Italienisch-Raigras).
+allgemeine Bezeichnungen für erblich fixierte Bastarde zwischen zwei verschiedenen Arten, wie z. B. Hybridraigras (Bastard zwischen Englisch- und ItalienischRaigras).
+
+5
+
+916.052
 Art. 12
+
+Landwirtschaft
 
 Polyploides Saatgut
 
 Polyploides Saatgut stammt von Sorten, deren Chromosomensatz im Vergleich zum
 Chromosomensatz der betreffenden Art durch züchterische Massnahmen um ein bis
 mehrere haploide Sätze vermehrt worden ist.
-
-5
-
-916.052
-
 Art. 13
-
-Landwirtschaft
 
 Kalibriertes Saatgut
 
@@ -227,9 +225,10 @@ Art. 15
 
 Andere Bezeichnung
 
-1 Andere als die in den Artikeln 3–14 erwähnten Bezeichnungen dürfen wie diese
+1 Andere als die in den Artikeln 3–14 erwähnten Bezeichnungen dürfen wie diese nur
 
-nur verwendet werden, wenn sie der Wahrheit entsprechen und nicht zu Täuschungen Anlass geben können.
+verwendet werden, wenn sie der Wahrheit entsprechen und nicht zu Täuschungen
+Anlass geben können.
 2 Wird eine Züchtungs- oder Qualitätsstufe angegeben, so muss dies durch den Ver-
 
 käufer des Saatgutes mit Hilfe von Belegen nachgewiesen werden können.
@@ -247,12 +246,20 @@ Sorte oder Herkunft bestehen; vorbehalten bleiben die Artikel 33–37 für Misch
 bestimmter Toleranzen frei von Krankheiten und ohne dumpfigen oder anomalen
 Geruch sein.
 3 Saatgut muss genügend frei von Unkrautsamen und fremden Kultursamen sein. Die
+
 zuständige Anstalt entscheidet von Fall zu Fall, welche von den artfremden Samen
 als sogenannte andere Kultursamen und welche als Unkräuter zu betrachten sind.
 4 Für Anforderungen, die im Zusammenhang mit der Bezeichnung des Saatgutes nö-
 
 tig werden und die im besonderen Teil dieses Erlasses nicht aufgeführt sind (Kalibrierung, Ploidiestufen, Pillierung, Virusbefall usw.), setzen die Anstalten, nach Anhören der beteiligten Kreise, die Normen für jede Art fest.
+
+6
+
+Hilfsstoffbuch – Sämereien
+
 Art. 17
+
+916.052
 
 Anerkanntes Saatgut
 
@@ -263,23 +270,17 @@ den besonderen Anforderungen des schweizerischen Anerkennungs-systems entspreche
 
 ste nach Absatz 4 aufgeführt sind. Die Vermehrerorganisationen wählen daraus die
 ihnen zusagenden Sorten.
-
-6
-
-Hilfsstoffbuch – Sämereien
-
-916.052
-
 3 Ausserhalb der in Absatz 4 erwähnten Sortenliste können Sorten zur Saatgutaner-
 
 kennung zugelassen werden, sofern das erzeugte Saatgut ausschliesslich zur Ausfuhr
-bestimmt ist. Es muss sich dabei um selbständige, offiziell beschriebene Sorten handeln. Die Abteilung für Landwirtschaft entscheidet auf Antrag der Anstalten über die
-Zulassung der Sorten.
+bestimmt ist. Es muss sich dabei um selbständige, offiziell beschriebene Sorten handeln. Das Bundesamt für Landwirtschaft6 entscheidet auf Antrag der Anstalten über
+die Zulassung der Sorten.
 4 Bei landwirtschaftlichen Kulturpflanzen darf unter der Bezeichnung «anerkannt»
 
 («feldbesichtigt anerkannt», «zertifiziert») nur Saatgut von Sorten vertrieben werden,
 deren Anbaueignung für schweizerische Verhältnisse auf Grund von Versuchen der
-Anstalten oder unter deren Leitung durch Fachorganisationen oder kantonale Fachstellen nachgewiesen ist. Die Abteilung für Landwirtschaft kann auf Antrag der Anstalten und nach Anhören der Fachkreise periodisch eine Liste der zugelassenen
+Anstalten oder unter deren Leitung durch Fachorganisationen oder kantonale Fachstellen nachgewiesen ist. Das Bundesamt für Landwirtschaft kann auf Antrag der
+Anstalten und nach Anhören der Fachkreise periodisch eine Liste der zugelassenen
 Sorten (offizielle Sortenliste) publizieren. Für die Arten nach Artikel 23 ist diese Liste jährlich zu veröffentlichen. Bei Arten, bei denen noch keine Sortenliste besteht,
 gelten die einschränkenden Bestimmungen dieses Absatzes bis zum Zeitpunkt der
 Erstellung einer Liste nicht.
@@ -296,20 +297,13 @@ sich grundsätzlich nach den von der Internationalen Vereinigung für Saatgutpr�
 2 Besonderer Teil
 21 Grundsatz
 Art. 19
-1 Die für den Inlandhandel bestimmte Ware muss den in den Artikeln 20–37 ge-
-
-nannten Anforderungen genügen. Vorbehalten bleiben andere Abreden zwischen
+1 Die für den Inlandhandel bestimmte Ware muss den in den Artikeln 20–37 genannten Anforderungen genügen. Vorbehalten bleiben andere Abreden zwischen
 Lieferant und Abnehmer über die wertbestimmenden Eigenschaften.
-2 Erreicht eine in den Handel gebrachte Ware die in den Artikeln 20–37 genannten
-
-Mindestanforderungen nicht, so kann sie nur beanstandet werden, wenn sich Gebrauchswert und Keimfähigkeit um mehr als 5 Prozent niedriger erweisen.
-
-22 ...
-Art. 20 - 21 6
 
 6
 
-Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 
 7
 
@@ -317,11 +311,17 @@ Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
 
 Landwirtschaft
 
+2 Erreicht eine in den Handel gebrachte Ware die in den Artikeln 20–37 genannten
+Mindestanforderungen nicht, so kann sie nur beanstandet werden, wenn sich Gebrauchswert und Keimfähigkeit um mehr als 5 Prozent niedriger erweisen.
+
+22 ...
+Art. 20 - 217
+
 23 ...
-Art. 227
+Art. 228
 
 24 ...
-Art. 23 – 24 8
+Art. 23 – 249
 
 25 Hülsenfrüchte
 Art. 25
@@ -332,41 +332,52 @@ Allgemeines
 
 Samenart
 
-1. Saaterbsen (Pisum sativum)
+1. ...10
 2. Saatbohnen (Phaseolus vulgaris)
-3. - 4. ... 9
-4. Zottelwicken (Vicia villosa)
-5. ...10
-6. ...11
-7. Ackerbohnen (Pferdebohnen) (Vicia faba)
+3. - 4. ...11
+5. ...12
+6. ...13
+7. ...14
+
+7
+8
+9
+10
+11
+12
+13
+14
+
+8
+
+%
 
 Reinheit
-%
 
 Keimfähigkeit Gebrauchs%
 wert
 %
 
 98
-98
 
-80
 75
 
-78.4
 73.5
 
-90
+Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+Aufgehoben durch Art. 43 Bst.a der Getreidesaatgut-Verordnung vom 23. Dez. 1994
+[AS 1995 623].
+Aufgehoben durch Ziff. III der V des EVD vom 2. Mai 2005 (AS 2005 1945).
+Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
+Fassung vom 22. Dez. 1999 (SR 916.151.1).
+Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+Aufgehoben durch Ziff. III der V des EVD vom 2. Mai 2005 (AS 2005 1945).
 
-85
+916.052
 
-76.5
-
-98
-
-80
-
-78.4
+Hilfsstoffbuch – Sämereien
 
 2 Das Saatgut muss frei sein von Flughafer (Avena fatua, A. ludoviciana).
 3 Der Höchstgehalt an Kornradesamen (Agrostemma githago) ist auf 30 Korn je Ki-
@@ -377,29 +388,7 @@ logramm beschränkt.
 übersteigen.
 5 Der Wassergehalt darf 14 Prozent nicht übersteigen.
 
-Art. 2612
-
-7
-8
-9
-10
-11
-12
-
-8
-
-Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
-Aufgehoben durch Art. 43 Bst.a der Getreidesaatgut-Verordnung vom 23. Dez. 1994 [AS
-1995 623].
-Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
-Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
-Fassung vom 22. Dez. 1999 (SR 916.151.1).
-Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
-Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
-
-916.052
-
-Hilfsstoffbuch – Sämereien
+Art. 2615
 
 26 Verschiedene Futter-, Öl-, Gespinst- und Industriepflanzen
 Art. 27
@@ -410,21 +399,20 @@ Allgemeines
 
 Samenart
 
-Reinheit
-
 1. Schafgarbe (Achillea millefolium)
 2. Serradella (Ornithopus sativus)
 3. Acker- und Riesenspörgel
 (Spergula arvensis und maxima)
-4. ...13
+4. ...16
 5. Mohar (Setaria italica moharia)
-6. - 7. ... 14
-8. ...15
+6. - 7. ...17
+8. ...18
 9. Buchweizen (Fagopyrum esculentum)
-10.-11. ... 16
-12. Mohn (Papaver somniferum)
-13.-14. ... 17
+10.-11. ...19
+12. ...20
+13.-14. ...21
 
+Reinheit
 %
 
 Keimfähigkeit Gebrauchs%
@@ -455,14 +443,38 @@ wert
 
 60.3
 
-98
+2 Das
 
-65
-
-63.7
-
-2 Das Saatgut muss frei sein von Flachsseide (Cuscuta spp.) und von Flughafer
+Saatgut muss frei sein von Flachsseide (Cuscuta spp.) und von Flughafer
 (Avena fatua, A. ludoviciana).
+
+15
+16
+17
+18
+19
+20
+21
+
+Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
+Fassung vom 22. Dez. 1999 (SR 916.151.1).
+Aufgehoben durch Art. 43 Bst.a der Getreidesaatgut-Verordnung vom 23. Dez. 1994
+[AS 1995 623].
+Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
+Fassung vom 22. Dez. 1999 (SR 916.151.1).
+Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
+Fassung vom 22. Dez. 1999 (SR 916.151.1).
+Aufgehoben durch Ziff. III der V des EVD vom 2. Mai 2005 (AS 2005 1945).
+Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
+Fassung vom 22. Dez. 1999 (SR 916.151.1).
+
+9
+
+916.052
+
+Landwirtschaft
+
 3 Der Wassergehalt für Raps und Rübsen darf höchstens 11 Prozent betragen und für
 
 Flachs höchstens 10 Prozent.
@@ -473,29 +485,6 @@ Besondere Bezeichnungen
 Saatflachs muss ausser dem Sortennamen auch einen Hinweis enthalten, ob es sich
 um Öl- oder Faserflachs handelt.
 
-13
-14
-15
-16
-17
-
-Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
-Fassung vom 22. Dez. 1999 (SR 916.151.1).
-Aufgehoben durch Art. 43 Bst.a der Getreidesaatgut-Verordnung vom 23. Dez. 1994 [AS
-1995 623].
-Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
-Fassung vom 22. Dez. 1999 (SR 916.151.1).
-Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
-Fassung vom 22. Dez. 1999 (SR 916.151.1).
-Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
-Fassung vom 22. Dez. 1999 (SR 916.151.1).
-
-9
-
-916.052
-
-Landwirtschaft
-
 27 Wurzelgewächse und Gemüse
 Art. 29
 
@@ -505,17 +494,99 @@ Allgemeines
 
 Samenart
 
-1.-2. ... 18
+Reinheit
+%
+
+Keimfähigkeit Gebrauchs%
+wert
+%
+
+97
+97
+98
+
+68
+68
+80
+
+66.0
+66.0
+78.4
+
+98
+98
+98
+98
+98
+
+75
+75
+75
+70
+80
+
+73.5
+73.5
+73.5
+68.6
+78.4
+
+95
+98
+90
+90
+98
+98
+96
+
+65
+75
+65
+65
+65
+70
+65
+
+61.8
+73.5
+58.5
+58.5
+63.7
+68.6
+62.4
+
+97
+95
+96
+95
+98
+98
+
+70
+65
+65
+60
+65
+65
+
+67.9
+61.8
+62.4
+57.0
+63.7
+63.7
+
+1.-2. ...22
 3. Randen (Beta vulgaris esculenta)
 4. Mangold (Beta vulgaris cicla)
 5. Herbstrüben (Brassica rapa rapa)
-6. Kohlrüben (Brassica napus napobrassica)
+6. ...23
 7. Kabis (Brassica oleracea capitata)
 8. Wirz (Brassica oleracea sabauda)
 9. Blumenkohl (Brassica oleracea botrytis)
 10. Rosenkohl (Brassica oleracea gemmifera)
 11. Kohlrabi (Brassica oleracea gongylodes)
-12. ...19
+12. ...24
 13. Möhren (Daucus carota)
 14. Rettich (Raphanus sativus)
 15. Cichorien (Cichorium intybus)
@@ -530,6 +601,21 @@ Samenart
 23. Petersilie (Petroselinum crispum)
 24. Zwiebeln (Allium cepa)
 25. Lauch (Allium porrum)
+22
+23
+24
+
+10
+
+Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
+Fassung vom 22. Dez. 1999 (SR 916.151.1).
+Aufgehoben durch Ziff. III der V des EVD vom 2. Mai 2005 (AS 2005 1945).
+Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+
+916.052
+
+Hilfsstoffbuch – Sämereien
+
 26. Gurken Cornichon (Cucumis sativus)
 27. Kürbisse (Cucurbita spp.)
 28. Melonen (Cucumis melo)
@@ -541,78 +627,7 @@ Samenart
 34. Schnittlauch (Allium schoenoprasum)
 35. Eierfrucht (Solanum melongena)
 36. Pfeffer (Peperoni) (Capsicum annuum)
-18
-19
 
-10
-
-Reinheit
-%
-
-Keimfähigkeit Gebrauchs%
-wert
-%
-
-97
-97
-98
-98
-98
-98
-98
-98
-98
-
-68
-68
-80
-80
-75
-75
-75
-70
-80
-
-66.0
-66.0
-78.4
-78.4
-73.5
-73.5
-73.5
-68.6
-78.4
-
-95
-98
-90
-90
-98
-98
-96
-
-65
-75
-65
-65
-65
-70
-65
-
-61.8
-73.5
-58.5
-58.5
-63.7
-68.6
-62.4
-
-97
-95
-96
-95
-98
-98
 98
 98
 98
@@ -625,12 +640,6 @@ wert
 95
 96
 
-70
-65
-65
-60
-65
-65
 75
 70
 75
@@ -643,12 +652,6 @@ wert
 60
 70
 
-67.9
-61.8
-62.4
-57.0
-63.7
-63.7
 73.5
 68.6
 73.5
@@ -660,14 +663,6 @@ wert
 58.8
 57.0
 67.2
-
-Aufgehoben durch Art. 50a der Saat- und Pflanzgut-V des EVD vom 7. Dez. 1998, in der
-Fassung vom 22. Dez. 1999 (SR 916.151.1).
-Aufgehoben durch Ziff. I 2 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
-
-Hilfsstoffbuch – Sämereien
-
-916.052
 
 2 Saatgut muss frei sein von Flughafer (Avena fatua, A. ludoviciana).
 
@@ -684,8 +679,9 @@ Bezeichnung «Präzisionssaatgut», «segmentiertes Saatgut» oder «technisch
 aufbereitetes einkeimiges Saatgut» bei Beta-Arten gilt für ursprünglich mehrkeimiges Saatgut, dessen Knäuel mechanisch zu einkeimigen Teilen zerschlagen worden
 sind.
 
-3 Die Bezeichnung «monogermes» Beta-Saatgut darf nur für Saatgut verwendet werden, das genetisch monogerm ist.
+3 Die Bezeichnung «monogermes» Beta-Saatgut darf nur für Saatgut verwendet wer-
 
+den, das genetisch monogerm ist.
 Art. 31
 
 Steckzwiebeln
@@ -698,7 +694,18 @@ bau in der Schweiz geeignet sind. Die Anstalten erstellen, nach Anhören der bet
 obere 22 mm.
 
 28 ...
-Art. 3220
+Art. 3225
+
+25
+
+Aufgehoben durch Art. 41 Abs. 2 der Pflanzkartoffel-Verordnung vom 19. Sept. 1996
+[AS 1996 2612].
+
+11
+
+916.052
+
+Landwirtschaft
 
 29 Mischungen
 Art. 33
@@ -718,19 +725,7 @@ Keimfähigkeit der einzelnen Arten oder Sorten darf die Minimalnormen dieses Buc
 2 Alle Samenarten oder Sorten, die in der Mischung mit mehr als 5 Prozent vertreten
 
 sind, müssen auf den Verpackungsanschriften angegeben sein.
-
-20
-
-Aufgehoben durch Art. 41 Abs. 2 der Pflanzkartoffel-Verordnung vom 19. Sept. 1996
-[AS 1996 2612].
-
-11
-
-916.052
-
 Art. 35
-
-Landwirtschaft
 
 Kleemischungen
 
@@ -752,7 +747,7 @@ Art. 38
 
 Aufhebung bisherigen Rechts
 
-Das Sämereienbuch vom 5. Februar 1955 21 wird aufgehoben.
+Das Sämereienbuch vom 5. Februar 195526 wird aufgehoben.
 Art. 39
 
 Übergangsbestimmung
@@ -765,7 +760,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1974 in Kraft.
 
-21
+26
 
 12
 
@@ -775,13 +770,13 @@ Hilfsstoffbuch – Futtermittel
 
 916.052
 
-Abschnitt Futtermittel und Silierungszusätze22
+Abschnitt Futtermittel und Silierungszusätze27
 (Futtermittelbuch)
 
-22
+27
 
-Aufgehoben durch Art. 28 der Futtermittelbuch-Verordnung vom 1. März 1995 [AS 1995
-1065].
+Aufgehoben durch Art. 28 der Futtermittelbuch-Verordnung vom 1. März 1995
+[AS 1995 1065].
 
 13
 
