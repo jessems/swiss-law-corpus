@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050101-de-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
 
-813.132
+814.82
 
 zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 30. November 2004)
+vom 10. November 2004 (Stand am 3. Mai 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -63,9 +63,9 @@ SR 0.916.21
 
 1
 
-813.132
+814.82
 
-Verkehr mit Giften
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -155,7 +155,7 @@ f.
 
 die gefährlichen Eigenschaften und die vorgesehene Gefahrenkennzeichnung auf der Etikette;
 
-813.132
+814.82
 
 PIC-Verordnung
 
@@ -247,10 +247,10 @@ SR 814.013
 
 3
 
-813.132
+814.82
 c.
 
-Verkehr mit Giften
+Schutz des ökologischen Gleichgewichts
 
 Aufschriften über die Gefahren für Mensch und Umwelt und über die entsprechenden Schutzmassnahmen.
 
@@ -312,7 +312,7 @@ Schweiz das BUWAL.
 
 SR 946.202.1
 
-813.132
+814.82
 
 PIC-Verordnung
 
@@ -378,10 +378,11 @@ durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wied
 
 5
 
-813.132
-Art. 13
+814.82
 
-Verkehr mit Giften
+Schutz des ökologischen Gleichgewichts
+
+Art. 13
 
 Empfangsbestätigung
 
@@ -442,7 +443,7 @@ Die Liste kann beim BUWAL, 3003 Bern, gegen Verrechnung bezogen, kostenlos
 eingesehen oder unter der Internetadresse http://www.umwelt-schweiz.ch. abgerufen
 werden.
 
-813.132
+814.82
 
 PIC-Verordnung
 
@@ -478,11 +479,12 @@ SR 814.013
 
 7
 
-813.132
+814.82
 
-Verkehr mit Giften
+Schutz des ökologischen Gleichgewichts
 
-Anhang 1
+Anhang 18
+(Art. 2 Abs. 1 Bst a)
 
 In der Schweiz verbotene oder strengen Beschränkungen
 unterliegende Stoffe und Zubereitungen
@@ -491,7 +493,8 @@ sind, sind zugleich Stoffe und Zubereitungen, die dem PIC-Verfahren unterliegen
 (Anhang 2).
 Stoff/Zubereitung
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -501,13 +504,13 @@ Kategorie
 
 Industriechemikalie
 
-1,2 Dibromethan
+1,2-Dibromethan #
 
 106-93-4
 
 Pestizid
 
-1,2-Dichlorethan
+1,2-Dichlorethan #
 
 107-06-2
 
@@ -517,17 +520,13 @@ Pestizid
 
 Industriechemikalie
 
-2,4,5-Trichlorphenoxyessigsäure und
-seine Salze #
+2,4,5-Trichlorphenoxyessigsäure und ihre
+Salze #
 
 93-76-5
 
 Pestizid
 
-2,4,5-Trichlorphenoxyacetylverbindungen
-2-(2,4,5-Trichlorphenoxy)-propionsäure
-und ihre Salze
-2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
 4-Aminobiphenyl und seine Salze
 
 92-67-1
@@ -550,6 +549,21 @@ Arsen
 
 7440-38-2
 
+Asbest:
+– Aktinolith #
+– Anthophyllith #
+– Amosit #
+– Krokydolit #
+– Tremolit #
+– Chrysotil
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+12001-29-5
+
 Benzidin und seine Salze
 
 92-87-5
@@ -562,11 +576,41 @@ Benzol
 
 Industriechemikalie
 
-Binapacryl
+Binapacryl #
 
 485-31-4
 
 Pestizid
+
+2,4,5-Trichlorphenoxyacetylverbindungen
+2-(2,4,5-Trichlorphenoxy)-propionsäure und
+ihre Salze
+2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
+
+8
+
+8
+
+Industriechemikalie
+
+Fassung gemäss Ziff. I der V des BUWAL vom 10. Mai 2005 (AS 2005 1893).
+
+814.82
+
+PIC-Verordnung
+
+Stoff/Zubereitung
+
+Relevante
+CAS-Nummer(n)
+
+Kategorie
+
+Brommethan
+
+74-83-9
+
+Industriechemikalie
 
 Cadmium
 
@@ -592,13 +636,15 @@ DDE
 
 72-55-9
 
+Pestizid
+
 DDT #
 
 50-29-3
 
 Pestizid
 
-Dicofol mit DDT Verunreinigung
+Dicofol mit DDT Verunreinigung9
 
 115-32-2
 
@@ -610,27 +656,13 @@ Dinoseb, seine Acetate und Salze#
 
 Pestizid
 
-8
-
-Pestizid
-
-813.132
-
-PIC-Verordnung
-
-Stoff/Zubereitung
-
-Relevante CASNummer(n)
-
-Kategorie
-
 Dinoterb
 
 1420-07-1
 
 Pestizid
 
-DNOC
+DNOC #
 
 534-52-1
 
@@ -648,16 +680,29 @@ Endrin
 
 Pestizid
 
-Ethylenoxid
+Ethylenoxid #
 
 75-21-8
 
+Pestizid
+
+FCKW: Alle vollständig halogenierten
+Fluorchlorkohlenwasserstoffe mit bis zu
+3 C-Atomen
+
+Industriechemikalie
+
 Halogenierte Naphthaline (C10HnX8-n mit
 X=Halogen und 0 ≤ n ≤ 7)
-HCH (gemischte Isomere) #
 
-Pestizid
 Industriechemikalie
+
+Halone: Alle vollständig halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu
+3 C-Atomen
+
+Industriechemikalie
+
+HCH (gemischte Isomere) #
 
 608-73-1
 
@@ -681,6 +726,36 @@ Hexachlorbenzol #
 
 Pestizid
 
+HFBKW: Alle teilweise halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu
+3 C-Atomen
+
+Industriechemikalie
+
+HFCKW: Alle teilweise halogenierten
+
+Industriechemikalie
+
+9
+
+Sofern der DDT-Gehalt den Wert übersteigt, der im «Manual on Development and Use
+of FAO Specifications for Plant Protection Products» spezifiziert ist. Der Text dieses
+Dokumentes kann beim BUWAL, 3003 Bern, gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter der Internetadresse http://www.fao.org/ag/agp/agpp/pesticid/
+abgerufen werden.
+
+9
+
+814.82
+
+Stoff/Zubereitung
+
+Schutz des ökologischen Gleichgewichts
+
+Relevante
+CAS-Nummer(n)
+
+Kategorie
+
 Isodrin
 
 465-73-6
@@ -692,6 +767,9 @@ Kelevan
 4234-79-1
 
 Pestizid
+
+Fluorchlorkohlenwasserstoffe mit bis zu
+3 C-Atomen
 
 Lindan #
 
@@ -718,120 +796,29 @@ Monomethyldibromdiphenylmethan
 
 Industriechemikalie
 
+Monomethyldichlordiphenylmethan
+
+Industriechemikalie
+
+Monomethyltetrachlordiphenylmethan
+
 76253-60-6
 
 Industriechemikalie
-
-Monomethyldichlordiphenylmethan
-Monomethyltetrachlordiphenylmethan
-
-Industriechemikalie
-
-Quecksilberverbindungen, einschliesslich
-Anorganischer Quecksilberverbindungen,
-Alkyl-Quecksilberverbindungen und
-Alkyloxyalkyl- und Arylquecksilberverbindungen #
-
-Pestizid
-
-Quintozen
-
-82-68-8
-
-Pestizid
 
 Pentachlorphenol und seine Salze sowie
 Pentachlorphenoxyverbindungen #
 
 87-86-5
 
-Pestizid, Industriechemikalie
+Pestizid,
+Industriechemikalie
 
 Perthane
 
 72-56-0
 
 Pestizid
-
-Strobane
-
-8001-50-1
-
-Pestizid
-
-Telodrin
-
-297-78-9
-
-Pestizid
-
-8001-35-2
-
-Pestizid
-
-Tetrachlorphenol und seine Salze sowie
-Tetrachlorphenoxyverbindungen
-Toxaphen (Camphechlor)
-
-9
-
-813.132
-
-Verkehr mit Giften
-
-Stoff/Zubereitung
-
-Relevante CASNummer(n)
-
-Kategorie
-
-Tris(2,3-dibrompropyl)phosphat
-
-126-72-7
-
-Industriechemikalie
-
-Tris-azidirinyl-phosphinoxid
-
-545-55-1
-
-Industriechemikalie
-
-Krokydolith #
-
-12001-28-4
-
-Industriechemikalie
-
-Amosit
-
-12172-73-5
-
-Industriechemikalie
-
-Anthophyllit
-
-77536-67-5
-
-Industriechemikalie
-
-Aktinolith
-
-77536-66-4
-
-Industriechemikalie
-
-Tremolit
-
-77536-68-6
-
-Industriechemikalie
-
-Chrysotil
-
-12001-29-5
-
-Industriechemikalie
 
 Polybromierte Biphenyle (PBB) #
 
@@ -856,29 +843,29 @@ Polychlorierte Terphenyle (PCT) #
 
 Industriechemikalie
 
-Alle vollständig halogenierten
-Fluorchlorkohlenwasserstoffe mit
-bis zu 3 C-Atomen (FCKW)
+Quecksilberverbindungen, einschliesslich
+anorganischer Quecksilberverbindungen,
+Alkyl-Quecksilberverbindungen und
+Alkyloxyalkyl- und Arylquecksilberverbindungen #
+Quintozen
 
-Industriechemikalie
+Pestizid
 
-Alle vollständig halogenierten
-bromhaltigen Fluorkohlenwasserstoffe
-mit bis zu 3 C-Atomen (Halone)
+82-68-8
 
-Industriechemikalie
+Pestizid
 
-Alle teilweise halogenierten
-Fluorchlorkohlenwasserstoffe mit
-bis zu 3 C-Atomen (HFCKW)
+Strobane
 
-Industriechemikalie
+8001-50-1
 
-Alle teilweise halogenierten
-bromhaltigen Fluorkohlenwasserstoffe
-mit bis zu 3 C-Atomen (HFBKW)
+Pestizid
 
-Industriechemikalie
+Telodrin
+
+297-78-9
+
+Pestizid
 
 Tetrachlorkohlenstoff
 
@@ -886,22 +873,38 @@ Tetrachlorkohlenstoff
 
 Industriechemikalie
 
-Brommethan
+Toxaphen (Camphechlor) #
 
-74-83-9
+8001-35-2
+
+Pestizid
+
+Tris(2,3-dibrompropyl)phosphat #
+
+126-72-7
 
 Industriechemikalie
 
+Tris-azidirinyl-phosphinoxid
+
+545-55-1
+
+Industriechemikalie
+
+Tetrachlorphenol und seine Salze sowie
+Tetrachlorphenoxyverbindungen
+
 10
 
-813.132
+814.82
 
 PIC-Verordnung
 
-Anhang 2
+Anhang 210
+(Art. 2 Abs. 1 Bst b)
 
 Dem PIC-Verfahren unterliegende Stoffe und Zubereitungen
-(Dieser Anhang ist identisch mit Anlage III der PIC-Konvention)
+(Dieser Anhang ist identisch mit Anlage III der PIC-Konvention.)
 Stoff/Zubereitung
 
 Relevante
@@ -909,15 +912,21 @@ CAS-Nummer(n)
 
 Kategorie
 
-2,4,5-T
+2,4,5-T und seine Salze und Ester
 
-93-76-5
+93-76-5*
 
 Pestizid
 
 Aldrin
 
 309-00-2
+
+Pestizid
+
+Binapacryl
+
+485-31-4
 
 Pestizid
 
@@ -957,15 +966,36 @@ Dieldrin
 
 Pestizid
 
-Dinoseb und Dinoseb-Salze
+Dinitro-ortho-cresol (DNOC) und seine
+534-52-1
+Salze (wie Ammoniumsalz, Kaliumsalz und 2980-64-5
+Natriumsalz)
+5787-96-2
+2312-76-7
 
-88-85-7
+Pestizid
+
+Dinoseb und seine Salze und Ester
+
+88-85-7*
 
 Pestizid
 
 1,2-Dibromethan (EDB)
 
 106-93-4
+
+Pestizid
+
+1,2-Dichlorethan
+
+107-06-2
+
+Pestizid
+
+Ethylenoxid
+
+75-21-8
 
 Pestizid
 
@@ -997,42 +1027,22 @@ Lindan
 
 58-89-9
 
-Pestizid
-Pestizid
-
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen
-Pentachlorphenol
-
-87-86-5
+10
 
 Pestizid
+Pestizid
 
-Monocrotophos (lösliche flüssige
-Formulierungen des Stoffes,
-deren Wirkstoffgehalt 600 g/l übersteigt)
-
-6923-22-4
-
-Sehr gefährliche
-Pestizidformulierung
-
-Methamidophos (lösliche flüssige
-Formulierungen des Stoffes,
-deren Wirkstoffgehalt 600 g/l übersteigt)
-
-10265-92-6
-
-Sehr gefährliche
-Pestizidformulierung
+Fassung gemäss Ziff. I der V des BUWAL vom 10. Mai 2005 (AS 2005 1893).
 
 11
 
-813.132
+814.82
 
-Verkehr mit Giften
+Schutz des ökologischen Gleichgewichts
 
 Stoff/Zubereitung
 
@@ -1041,9 +1051,60 @@ CAS-Nummer(n)
 
 Kategorie
 
-Phosphamidon (lösliche flüssige
-Formulierungen des Stoffes, deren
-Wirkstoffgehalt 1000 g/l übersteigt)
+Monocrotophos
+
+6923-22-4
+
+Pestizid
+
+Parathion
+
+56-38-2
+
+Pestizid
+
+Pentachlorphenol und seine Salze und Ester
+
+87-86-5*
+
+Pestizid
+
+Toxaphen
+
+8001-35-2
+
+Pestizid
+
+Staubformulierungen (DP), die eine Kombination enthalten von:
+– Benomyl 7 % oder mehr
+17804-35-2
+– Carbofuran 10 % oder mehr
+1563-66-2
+– Thiram 15 % oder mehr
+137-26-8
+
+sehr gefährliche
+Pestizidformulierung
+
+Monocrotophos (lösliche flüssige Formulie- 6923-22-4
+rungen des Stoffes,deren Wirkstoffgehalt
+600 g/l übersteigt)11
+
+sehr gefährliche
+Pestizidformulierung
+
+Methamidophos (lösliche flüssige Formulie- 10265-92-6
+rungen des Stoffes,deren Wirkstoffgehalt
+600 g/l übersteigt)
+
+sehr gefährliche
+Pestizidformulierung
+
+Phosphamidon (lösliche flüssige Formulierungen des Stoffes, derenWirkstoffgehalt
+1000 g/l übersteigt)
+
+sehr gefährliche
+Pestizidformulierung
 
 13171-21-6
 (Gemisch, [E]
@@ -1054,37 +1115,57 @@ Wirkstoffgehalt 1000 g/l übersteigt)
 297-99-4
 ([E]-Isomer)
 
-Sehr gefährliche
-Pestizidformulierung
-
 298-00-0
 Methylparathion
-(Emulsionskonzentrate (EC) mit einem
-Wirkstoffgehalt von 19,5 %, 40 %, 50 %,
-60 % und Stäube mit einem Wirkstoffgehalt
-von 1,5 %, 2 % und 3 %)
+(Emulsionskonzentrate (EC) mit einem Wirkstoffgehalt von 19,5 % oder mehr und Stäube
+mit einem Wirkstoffgehalt von 1,5 % oder
+mehr)
 
-Sehr gefährliche
+sehr gefährliche
 Pestizidformulierung
 
-Parathion
-(alle Formulierungen – Aerosole,
-Staub [DP], Emulsionskonzentrat [EC],
-Granulat [GR] und wasserdispergierbares
-Pulver [WP] – dieses Stoffes sind
-eingeschlossen, jedoch keine
-Kapselsuspensionen [CS])
-
-56-38-2
-
-Sehr gefährliche
-Pestizidformulierung
-
-Krokydolith
-
-12001-28-4
+Asbest:
+– Aktinolith
+– Anthophyllith
+– Amosit
+– Krokydolit
+– Tremolit
 
 Industriechemikalie
+
+11
+
+12
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+
+Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
+
+814.82
+
+PIC-Verordnung
+
+Stoff/Zubereitung
+
+Relevante
+CAS-Nummer(n)
+
+Kategorie
+
+56-38-2
+Parathion
+(alle Formulierungen – Aerosole, Staub [DP],
+Emulsionskonzentrat [EC], Granulat [GR]
+und wasserdispergierbares Pulver [WP] –
+dieses Stoffes sind eingeschlossen, jedoch
+keine Kapselsuspensionen [CS])12
+
+sehr gefährliche
+Pestizidformulierung
 
 Polybromierte Biphenyle (PBB)
 
@@ -1109,10 +1190,43 @@ Polychlorierte Terphenyle (PCT)
 
 Industriechemikalie
 
+Tetraethylblei
+
+78-00-2
+
+Industriechemikalie
+
+Tetramethylblei
+
+75-74-1
+
+Industriechemikalie
+
 Tris(2,3-dibrompropyl)phosphat
 
 126-72-7
 
-Industriehemikalie
+Industriechemikalie
+
+*
+
+Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
+entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige
+Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document,
+DGD)13.
 
 12
+13
+
+Dieser Eintrag gilt ab 1. Jan. 2006 als gelöscht.
+Die Texte dieser Dokumente können beim BUWAL, 3003 Bern, gegen Verrechnung
+bezogen, kostenlos eingesehen oder unter der Internetadresse
+http://www.pic.int/en/Table7.htm abgerufen werden.
+
+13
+
+814.82
+
+14
+
+Schutz des ökologischen Gleichgewichts
