@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocollo del 3 dicembre 1982 che modifica la Convenzione sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20040319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20040319-it-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20050510/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20050510-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,12 @@ Conchiuso a Parigi il 3 dicembre 1982
 Firmato dalla Svizzera il 30 maggio 19842
 Entrato in vigore per la Svizzera il 1° ottobre 1986
 
-(Stato 6 luglio 2004)
+(Stato 29 marzo 2005)
 
 Le Parti contraenti,
 considerato che per l’efficacia della Convenzione sulle zone umide d’importanza
-internazionale segnatamente come habitat degli uccelli acquatici e palustri, conchiusa a Ramsar il 2 febbraio 19713 (detta qui di seguito: «Convenzione») è indispensabile aumentare il numero delle Parti contraenti;
+internazionale segnatamente come habitat degli uccelli acquatici e palustri,
+conchiusa a Ramsar il 2 febbraio 19713 (detta qui di seguito: «Convenzione») è indispensabile aumentare il numero delle Parti contraenti;
 coscienti che l’aumento delle versioni considerate autentiche promuoverebbe una
 più ampia partecipazione alla Convenzione;
 considerato inoltre che il testo della Convenzione non prevede una procedura di
@@ -99,7 +100,7 @@ dell’articolo 5, il Protocollo entra in vigore alla data della sua firma senza
 ratificazione, accettazione o approvazione oppure della ratificazione, accettazione,
 approvazione o adesione.
 3. Per quanto concerne qualsiasi Stato che diventa Parte contraente del presente
-Protocollo nel modo descritto nei numeri 1 e 2 dell’articolo 5 durante il periodo in-
+Protocollo nel modo descritto nei numeri 1 e 2 dell’articolo 5 durante il periodo
 
 2
 
@@ -108,7 +109,7 @@ degli uccelli acquatici e palustri – Prot.
 
 0.451.451
 
-tercorrente tra l’apertura alla firma e l’entrata in vigore del presente Protocollo,
+intercorrente tra l’apertura alla firma e l’entrata in vigore del presente Protocollo,
 quest’ultimo entra in vigore alla data stabilita nel numero I.
 Art. 7
 1. Il testo originale del presente Protocollo nelle lingue inglese e francese, ciascuna
@@ -149,7 +150,7 @@ RS 0.120
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione del protocollo 19 marzo 2004
+Campo d'applicazione il 10 marzo 2005
 Stati partecipanti
 
 Ratifica
@@ -176,7 +177,7 @@ Burundi
 Canada
 Cile
 Cina
-Hong Konga
+Hong Kong a
 Cipro
 Colombia
 Comore
@@ -197,6 +198,8 @@ Germania
 Giamaica
 Giappone
 Giordania
+Grecia
+Guinea
 
 31 ottobre
 4 maggio
@@ -236,6 +239,8 @@ Giordania
 7 ottobre
 26 giugno
 15 marzo
+2 giugno
+18 novembre
 
 4
 
@@ -279,6 +284,8 @@ Entrata in vigore
 1997 A
 1987 A
 1984 F
+1988 A
+1992 A
 
 29 febbraio
 4 settembre
@@ -318,6 +325,8 @@ Entrata in vigore
 7 febbraio
 26 giugno
 1° ottobre
+2 giugno
+18 marzo
 
 1996
 1992
@@ -357,6 +366,8 @@ Entrata in vigore
 1998
 1987
 1986
+1988
+1993
 
 0.451.451
 
@@ -374,8 +385,6 @@ ratificazione (F)
 
 Entrata in vigore
 
-Grecia
-Guinea
 Guinea-Bissau
 Honduras
 India
@@ -383,8 +392,10 @@ Indonesia
 Iran
 Irlanda
 Islanda
+Isole Marshall
 Israele
 Italia
+Lesotho
 Lettonia
 Libia
 Liechtenstein
@@ -401,6 +412,8 @@ Messico
 Moldova
 Monaco
 Mongolia
+Mozambico
+Myanmar
 Namibia
 Nicaragua
 Nigeria
@@ -414,8 +427,6 @@ Panama
 Papua Nuova Guinea
 Paraguay
 
-2 giugno
-18 novembre
 14 maggio
 23 giugno
 9 marzo
@@ -423,8 +434,10 @@ Paraguay
 29 aprile
 15 novembre
 11 giugno
+13 luglio
 12 novembre
 27 luglio
+1° luglio
 25 luglio
 5 aprile
 6 agosto
@@ -441,6 +454,8 @@ Paraguay
 20 giugno
 20 agosto
 8 dicembre
+3 agosto
+17 novembre
 23 agosto
 30 luglio
 2 ottobre
@@ -449,8 +464,6 @@ Paraguay
 12 ottobre
 12 ottobre
 
-1988 A
-1992 A
 1990 A
 1993 A
 1984 A
@@ -458,8 +471,10 @@ Paraguay
 1986 A
 1984 F
 1986 F
+2004 A
 1996
 1987
+2004 A
 1995 A
 2000 A
 1991 A
@@ -476,6 +491,8 @@ Paraguay
 2000 A
 1997
 1997 A
+2004 A
+2004 A
 1995 A
 1997 A
 2000 A
@@ -494,8 +511,6 @@ Paraguay
 1993 A
 1995
 
-2 giugno
-18 marzo
 14 maggio
 23 ottobre
 1° ottobre
@@ -503,8 +518,10 @@ Paraguay
 1° ottobre
 1° ottobre
 1° ottobre
+13 novembre
 12 marzo
 27 luglio
+1° novembre
 25 novembre
 5 agosto
 6 dicembre
@@ -521,6 +538,8 @@ Paraguay
 20 ottobre
 20 dicembre
 8 aprile
+3 dicembre
+17 marzo
 23 dicembre
 30 novembre
 2 febbraio
@@ -534,8 +553,6 @@ Paraguay
 16 luglio
 7 ottobre
 
-1988
-1993
 1990
 1993
 1986
@@ -543,8 +560,10 @@ Paraguay
 1986
 1986
 1986
+2004
 1997
 1987
+2004
 1995
 2000
 1991
@@ -561,6 +580,8 @@ Paraguay
 2000
 1997
 1998
+2004
+2005
 1995
 1997
 2001
@@ -573,7 +594,6 @@ Paraguay
 1990
 1993
 1995
-
 5
 
 0.451.451
@@ -617,7 +637,9 @@ Jersey
 19 aprile
 Montserrat
 19 aprile
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant'Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
 19 aprile
 Territorio britannico dell'O8 settembre
 ceano Indiano
@@ -628,6 +650,8 @@ Repubblica Dominicana
 15 maggio
 Russia
 11 febbraio
+Samoa
+6 ottobre
 Senegal
 15 maggio
 Sierra Leone
@@ -636,6 +660,8 @@ Siria
 5 marzo
 Slovacchia
 31 marzo
+Slovenia
+13 aprile
 Spagna
 27 maggio
 Stati Uniti
@@ -658,7 +684,6 @@ Trinidad e Tobago
 21 dicembre
 Tunisia
 15 maggio
-
 6
 
 Entrata in vigore
@@ -724,10 +749,12 @@ Entrata in vigore
 1993 S
 2002 A
 1992 A
+2004 A
 1985
 1999 A
 1998 A
 1993 S
+2004 A
 1987
 1986
 1983 F
@@ -744,10 +771,12 @@ Entrata in vigore
 1° gennaio
 15 settembre
 11 febbraio
+6 febbraio
 1° ottobre
 13 aprile
 5 luglio
 1° gennaio
+13 agosto
 27 maggio
 18 dicembre
 1° ottobre
@@ -764,10 +793,12 @@ Entrata in vigore
 1993
 2002
 1992
+2005
 1986
 2000
 1998
 1993
+2004
 1987
 1986
 1986
@@ -828,9 +859,10 @@ Entrata in vigore
 1988
 1991
 
-Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 9 giu. 1997, il Prot. è applicabile anche alla RAS Hong
-Kong dal 1° lug. 1997.
+Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 9 giu. 1997, il Prot. è applicabile anche alla RAS Hong Kong dal
+1° lug. 1997.
 
 7
 

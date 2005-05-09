@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocole du 3 décembre 1982 en vue d'amender la convention relative aux zones humides d'importance internationale particulièrement comme habitats de la sauvagine (avec annexe)"
 lang: "fr"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20040319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20040319-fr-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20050510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20050510-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Paris le 3 décembre 1982
 Signé par la Suisse le 30 mai 19841
 Entré en vigueur pour la Suisse le 1er octobre 1986
 
-(Etat le 6 juillet 2004)
+(Etat le 29 mars 2005)
 
 Les Parties contractantes,
 Considérant que l’efficacité de la Convention relative aux zones humides d’importance internationale particulièrement comme habitats de la sauvagine adoptée à
@@ -35,7 +35,7 @@ nécessaire;
 sont convenues de ce qui suit:
 Art. 1
 L’article suivant sera inséré entre l’article 10 et l’article 11 de la Convention3:
-Article 10 bis
+Art. 10 bis
 ...
 Art. 2
 Les mots «le texte anglais servant de référence en cas de divergence d’interprétation» contenus dans la clause qui suit l’article 12 de la Convention, sont remplacés par les mots «tous les textes étant également authentiques».
@@ -109,7 +109,7 @@ ci-dessus.
 Art. 7
 1. Le texte original du présent Protocole en langues anglaise et française, chacune
 de ces versions étant également authentique, sera déposé auprès du Dépositaire qui
-en transmettra des copies certifiées conformes à tous les Etats qui l'auront signé ou
+en transmettra des copies certifiées conformes à tous les Etats qui l’auront signé ou
 qui auront déposé un instrument d’adhésion.
 2. Le Dépositaire informera dès que possible toutes les Parties contractantes à la
 Convention et tous les Etats qui ont signé et ont accédé au présent Protocole:
@@ -152,12 +152,13 @@ Texte inséré dans la convention.
 
 Protection de la nature et du paysage
 
-Champ d’application du protocole le 19 mars 2004
+Champ d’application le 10 mars 2005
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 Signature sans réserve
 de ratification (Si)
 
@@ -180,7 +181,7 @@ Burundi
 Canada
 Chili
 Chine
-Hong Kong a
+Hong Konga
 Chypre
 Colombie
 Comores
@@ -199,6 +200,8 @@ Finlande
 France
 Gambie
 Grèce
+Guinée
+Guinée-Bissau
 
 26 mai
 31 octobre
@@ -238,6 +241,8 @@ Grèce
 26 juillet
 16 septembre
 2 juin
+18 novembre
+14 mai
 
 4
 
@@ -281,6 +286,8 @@ Entrée en vigueur
 1984
 1996
 1988 A
+1992 A
+1990 A
 
 1er octobre
 29 février
@@ -320,6 +327,8 @@ Entrée en vigueur
 1er octobre
 16 janvier
 2 juin
+18 mars
+14 mai
 
 1986
 1996
@@ -359,6 +368,8 @@ Entrée en vigueur
 1986
 1997
 1988
+1993
+1990
 
 0.451.451
 
@@ -368,14 +379,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Guinée
-Guinée-Bissau
 Honduras
 Hongrie
+Iles Marshall
 Inde
 Indonésie
 Iran
@@ -386,6 +397,7 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Lesotho
 Lettonie
 Libye
 Liechtenstein
@@ -402,6 +414,8 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Mozambique
+Myanmar
 Namibie
 Nicaragua
 Nigéria
@@ -413,10 +427,9 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 
-18 novembre
-14 mai
 23 juin
 28 août
+13 juillet
 9 mars
 8 avril
 29 avril
@@ -427,6 +440,7 @@ Paraguay
 7 octobre
 26 juin
 15 mars
+1er juillet
 25 juillet
 5 avril
 6 août
@@ -443,6 +457,8 @@ Paraguay
 20 juin
 20 août
 8 décembre
+3 août
+17 novembre
 23 août
 30 juillet
 2 octobre
@@ -456,10 +472,9 @@ Paraguay
 
 Entrée en vigueur
 
-1992 A
-1990 A
 1993 A
 1986 A
+2004 A
 1984 A
 1992 A
 1986 A
@@ -470,6 +485,7 @@ Entrée en vigueur
 1997 A
 1987 A
 1984 Si
+2004 A
 1995 A
 2000 A
 1991 A
@@ -486,6 +502,8 @@ Entrée en vigueur
 2000 A
 1997
 1997 A
+2004 A
+2004 A
 1995 A
 1997 A
 2000 A
@@ -497,10 +515,9 @@ Entrée en vigueur
 1993 A
 1995
 
-18 mars
-14 mai
 23 octobre
 1er octobre
+13 novembre
 1er octobre
 8 août
 1er octobre
@@ -511,6 +528,7 @@ Entrée en vigueur
 7 février
 26 juin
 1er octobre
+1er novembre
 25 novembre
 5 août
 6 décembre
@@ -527,6 +545,8 @@ Entrée en vigueur
 20 octobre
 20 décembre
 8 avril
+3 décembre
+17 mars
 23 décembre
 30 novembre
 2 février
@@ -539,9 +559,8 @@ Entrée en vigueur
 7 octobre
 
 1993
-1990
-1993
 1986
+2004
 1986
 1992
 1986
@@ -552,6 +571,7 @@ Entrée en vigueur
 1998
 1987
 1986
+2004
 1995
 2000
 1991
@@ -568,6 +588,8 @@ Entrée en vigueur
 2000
 1997
 1998
+2004
+2005
 1995
 1997
 2001
@@ -578,7 +600,6 @@ Entrée en vigueur
 1990
 1993
 1995
-
 5
 
 0.451.451
@@ -589,7 +610,8 @@ Protection de la nature et du paysage
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 Signature sans réserve
 de ratification (Si)
 
@@ -643,12 +665,16 @@ l'Océan Indien
 8 septembre
 Russie
 11 février
+Samoa
+6 octobre
 Sénégal
 15 mai
 Sierra Leone
 13 décembre
 Slovaquie
 31 mars
+Slovénie
+13 avril
 Suède
 3 mai
 Suisse
@@ -665,9 +691,6 @@ Togo
 4 juillet
 Trinité-et-Tobago
 21 décembre
-Tunisie
-15 mai
-
 6
 
 Entrée en vigueur
@@ -748,9 +771,11 @@ Entrée en vigueur
 
 1998
 1992 A
+2004 A
 1985
 1999 A
 1993 S
+2004 A
 1984 Si
 1984 Si
 1998 A
@@ -759,13 +784,14 @@ Entrée en vigueur
 1998
 1995 A
 1992 A
-1987 A
 
 8 janvier
 11 février
+6 février
 1er octobre
 13 avril
 1er janvier
+13 août
 1er octobre
 1er octobre
 5 juillet
@@ -774,13 +800,14 @@ Entrée en vigueur
 13 septembre
 4 novembre
 21 avril
-15 mai
 
 1999
 1992
+2005
 1986
 2000
 1993
+2004
 1986
 1986
 1998
@@ -789,7 +816,6 @@ Entrée en vigueur
 1998
 1995
 1993
-1987
 
 0.451.451
 
@@ -799,14 +825,17 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Tunisie
 Turquie
 Venezuela
 Zambie
 
+15 mai
 13 juillet
 23 novembre
 28 août
@@ -815,14 +844,17 @@ a
 
 Entrée en vigueur
 
+1987 A
 1994 A
 1988 A
 1991 A
 
+15 mai
 13 novembre
 23 novembre
 28 décembre
 
+1987
 1994
 1988
 1991
