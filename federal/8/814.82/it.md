@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050101-it-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20050510/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20050510-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-813.132
+814.82
 Ordinanza
 relativa alla Convenzione di Rotterdam sulla procedura di
 assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 30 novembre 2004)
+del 10 novembre 2004 (Stato 3 maggio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -64,9 +64,9 @@ RS 0.916.21
 
 1
 
-813.132
+814.82
 
-Commercio dei veleni
+Protezione dell’equilibrio ecologico
 
 a.
 
@@ -153,7 +153,7 @@ f.
 
 le proprietà pericolose e le previste caratterizzazioni di pericolo sull’etichetta;
 
-813.132
+814.82
 
 Ordinanza PIC
 
@@ -184,7 +184,8 @@ la sostanza o il preparato figura nell’appendice 2;
 b.
 
 per la sostanza o il preparato, la Parte PIC importatrice ha comunicato al
-Segretariato PIC una risposta secondo l’articolo 10 paragrafo 2 della Convenzione PIC; e
+Segretariato PIC una risposta secondo l’articolo 10 paragrafo 2 della
+Convenzione PIC; e
 
 c.
 
@@ -237,9 +238,9 @@ RS 814.013
 
 3
 
-813.132
+814.82
 
-Commercio dei veleni
+Protezione dell’equilibrio ecologico
 
 a.
 
@@ -307,7 +308,7 @@ dell’articolo 14.
 
 RS 946.202.1
 
-813.132
+814.82
 
 Ordinanza PIC
 
@@ -374,9 +375,9 @@ per le esportazioni successive: al più tardi 15 giorni prima della prima esport
 
 5
 
-813.132
+814.82
 
-Commercio dei veleni
+Protezione dell’equilibrio ecologico
 
 3 Se entro 30 giorni dall’invio della notifica d’esportazione non perviene una con-
 
@@ -442,7 +443,7 @@ L’elenco in questione può essere ordinato dietro fattura o consultato gratuit
 l’UFAFP, 3003 Berna; può essere consultato anche nel sito Internet:
 http://www.umwelt-schweiz.ch.
 
-813.132
+814.82
 
 Ordinanza PIC
 
@@ -478,11 +479,12 @@ RS 814.013
 
 7
 
-813.132
+814.82
 
-Commercio dei veleni
+Protezione dell’equilibrio ecologico
 
-Appendice 1
+Appendice 18
+(art. 2 cpv. 1 lett. a)
 
 Sostanze e preparati vietati o soggetti a rigorose restrizioni
 in Svizzera
@@ -495,19 +497,20 @@ rilevante/i
 
 Categoria
 
-1,1,1-Tricloretano
+1,1,1-tricloretano
 
 71-55-6
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-1,2 Dibrometano
+1,2-dibrometano #
 
 106-93-4
 
 Pesticida
 
-1,2-Dicloretano
+1,2-dicloretano #
 
 107-06-2
 
@@ -515,34 +518,77 @@ Pesticida
 
 91-59-8
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-2,4,5-acido tricloro-fenossiacetilico
-e i suoi sali #
+2,4,5-acido tricloro-fenossiacetilico e i
+suoi sali #
 
 93-76-5
 
 Pesticida
 
+Composti 2,4,5-acido tricloro-fenossiacetilici
+Aloni: tutti i clorofluorocarburi bromati completamente alogenati con fino a 3 atomi di C
+
+Prodotto chimico
+industriale
+
+Acido 2-tricloro 2,4,5 fenossipropionico e
+i suoi sali
+Composti 2-tricloro 2,4,5 fenossipropionici
+4-aminobifenile e i suoi sali
+
 92-67-1
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-Composti tricloro-2,4,5 fenossiacetilici
-Acido 2-tricloro 2,4,5 fenossipropionico e i suoi sali
-Composti 2-tricloro 2,4,5 fenossipropionici
-4 Aminobifenile e i suoi sali
-4 Nitrodifenile
+4-nitrodifenile
 
 92-93-3
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
 Aldrina #
 
 309-00-2
 
 Pesticida
+
+Amianto:
+– Actinolite #
+– Antofillite #
+– Amosite #
+– Crocidolite #
+– Tremolite #
+– Chrysotil
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+12001-29-5
+
+8
+
+8
+
+Prodotto chimico
+industriale
+
+Nuovo testo giusta il n. I dell’OPICChim del 10 mag. 2005 (RU 2005 1893).
+
+814.82
+
+Ordinanza PIC
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
 
 Arsenico
 
@@ -552,26 +598,59 @@ Benzidina e i suoi sali
 
 92-87-5
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
 Benzolo
 
 71-43-2
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-Binapacril
+Bifenili polibromurati (PBB) #
 
-485-31-5
+36355-01-8
+(hexa-)
+27858-07-7
+(octa-)
+13654-09-6
+(deca-)
+
+Prodotto chimico
+industriale
+
+Bifenili policlorurati (PCB) #
+
+1336-36-3
+
+Prodotto chimico
+industriale
+
+Binapacril #
+
+485-31-4
 
 Pesticida
+
+Bromuro di metano
+
+74-83-9
+
+Prodotto chimico
+industriale
 
 Cadmio
 
 7440-43-9
 
+CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C
 Clordano #
 
+Categoria
+
+Prodotto chimico
+industriale
 57-74-9
 
 Pesticida
@@ -598,7 +677,7 @@ DDT #
 
 Pesticida
 
-Dicofol con impurezze DDT
+Dicofol con impurezze DDT9
 
 115-32-2
 
@@ -616,20 +695,7 @@ Dinoterb
 
 Pesticida
 
-8
-
-813.132
-
-Ordinanza PIC
-
-Sostanza/preparato
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
-DNOC
+DNOC #
 
 534-52-1
 
@@ -647,27 +713,32 @@ Endrina
 
 Pesticida
 
-Ossido di etilene
-
-75-21-8
-
-Pesticida
-Prodotto chimico industriale
-
-Naftaline alogenate (con formula
-C10HnX8-n in cui X=alogeno
-e 0 ≤ n ≤ 7)
-HCH (isomeri misti) #
-
-608-73-1
-
-Pesticida
-
 Eptacloro #
 
 76-44-8
 
 Pesticida
+
+9
+
+Se la concentrazione di DDT è al di sopra del valore dato nel «Manual on Development
+and Use of FAO Specifications for Plant Protection Products». Il testo di questo
+documento può essere richiesto sotto pagamento presso l’Ufficio federale dell’ambiente,
+della foresta e del paesaggio oppure essere visionato gratuitamente o letto sul sito internet
+http://www.fao.org/ag/agp/agpp/pesticid/Fussnotentext
+
+9
+
+814.82
+
+Sostanza/preparato
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Eptacloroepossido
 
@@ -678,6 +749,25 @@ Pesticida
 Esaclorobenzolo #
 
 118-74-1
+
+Pesticida
+
+HBFC: tutti i clorofluorocarburi bromati
+parzialmente alogenati con fino a 3 atomi
+di C
+
+Prodotto chimico
+industriale
+
+HCFC: tutti i clorofluorocarburi parzialmente
+alogenati con fino a 3 atomi di C
+
+Prodotto chimico
+industriale
+
+HCH (isomeri misti) #
+
+608-73-1
 
 Pesticida
 
@@ -698,7 +788,12 @@ Lindano #
 58-89-9
 
 Pesticida
+Pesticida
 
+Mercurio: composti del mercurio, compresi
+i composti inorganici di mercurio, i composti
+alchilmercurici e i composti alchilossiachilici
+e arilmercurici #
 Metossicloro
 
 72-43-5
@@ -709,44 +804,49 @@ Mirex
 
 2385-85-5
 
-Pesticida, prodotto chimico
-industriale
+Pesticida, Prodotto
+chimico industriale
 
 Monometildibromodifenilmetano
 
 99688-47-8
 
-Prodotto chimico industriale
-
-76253-60-6
-
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
 Monometildiclorodifenilmetano
 Monometiltetraclorodifenilmetano
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
+76253-60-6
+
+Naftaline alogenate (con formula C10HnX8-n
+in cui X=alogeno e 0 ≤ n ≤ 7)
+
+Prodotto chimico
+industriale
+Prodotto chimico
+industriale
+
+Ossido di etilene #
+
+75-21-8
+
 Pesticida
 
-Composti del mercurio,
-compresi i composti inorganici di
-mercurio,
-i composti alchilmercurici e
-i composti alchilossiachilici e
-arilmercurici #
 Quintocene
 
 82-68-8
 
 Pesticida
 
-Pentaclorofenolo e i suoi sali nonché
-i composti di pentaclorofenossici #
+Pentaclorofenolo e i suoi sali nonché i composti di pentaclorofenossici #
 
 87-86-5
 
-Pesticida, prodotto chimico
-industriale
+Pesticida, Prodotto
+chimico industriale
 
 Pertano
 
@@ -766,19 +866,14 @@ Telodrina
 
 Pesticida
 
-8001-35-2
+Tetraclorofenolo e i suoi sali nonché i
+composti tetraclorofenossici
 
-Pesticida
+10
 
-Tetraclorofenolo e i suoi sali nonché
-i composti tetraclorofenossici
-Tossafene (camfecloro)
+814.82
 
-9
-
-813.132
-
-Commercio dei veleni
+Ordinanza PIC
 
 Sostanza/preparato
 
@@ -787,138 +882,73 @@ rilevante/i
 
 Categoria
 
-Tris(2,3-dibrompropile)-fosfato
+Tetracloruro di carbonio
 
-126-72-7
+56-23-5
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-Tris-aziridinile-fosfinossido
+Tossafene (camfecloro) #
 
-545-55-1
+8001-35-2
 
-Prodotto chimico industriale
-
-Crocidolite #
-
-12001-28-4
-
-Prodotto chimico industriale
-
-Amosite
-
-12172-73-5
-
-Prodotto chimico industriale
-
-Antofillite
-
-77536-67-5
-
-Prodotto chimico industriale
-
-Actinolite
-
-77536-66-4
-
-Prodotto chimico industriale
-
-Tremolite
-
-77536-68-6
-
-Prodotto chimico industriale
-
-Crisotilo
-
-12001-29-5
-
-Prodotto chimico industriale
-
-Bifenili polibromurati (PBB) #
-
-36355-01-8
-(esa-)
-27858-07-7
-(otta-)
-13654-09-6
-(deca-)
-
-Prodotto chimico industriale
-
-Bifenili policlorurati (PCB) #
-
-1336-36-3
-
-Prodotto chimico industriale
+Pesticida
 
 Trifenili policlorurati (PCT) #
 
 61788-33-8
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-Tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi
-di C (CFC)
+Tris(2,3-dibrompropile)-fosfato #
 
-Prodotto chimico industriale
+126-72-7
 
-Tutti i clorofluorocarburi bromati
-completamente alogenati con fino
-a 3 atomi di C (aloni)
+Prodotto chimico
+industriale
 
-Prodotto chimico industriale
+Tris-aziridinile-fosfinossido
 
-Tutti i clorofluorocarburi parzialmente
-alogenati con fino a 3 atomi di C
-(HCFC)
+545-55-1
 
-Prodotto chimico industriale
+Prodotto chimico
+industriale
 
-Tutti i clorofluorocarburi bromati
-parzialmente alogenati con fino
-a 3 atomi di C (HBFC)
+11
 
-Prodotto chimico industriale
+814.82
 
-Tetracloruro di carbonio
+Protezione dell’equilibrio ecologico
 
-56-23-5
+Appendice 210
+(art. 2 cpv. 1 lett. b)
 
-Prodotto chimico industriale
-
-Bromuro di metano
-
-74-83-9
-
-Prodotto chimico industriale
-
-10
-
-813.132
-
-Ordinanza PIC
-
-Appendice 2
-
-Sostanze e preparati soggetti alla procedura PIC
+Sostanze e preparati soggeti alla procedura PIC
 (La presente appendice corrisponde all’allegato III della Convenzione PIC)
 Sostanza/preparato
 
-Numero/i CAS rilevante/i
+Numero/i CAS
+rilevante/i
 
 Categoria
 
-2,4,5-T
-e i suoi sali
+2,4,5-T e i suoi sali ed esteri
 
-93-76-5
+93-76-5*
 
 Pesticida
 
-Aldina
+Aldrina
 
 309-00-2
+
+Pesticida
+
+Binapacril
+
+485-31-4
 
 Pesticida
 
@@ -958,15 +988,38 @@ Dieldrina
 
 Pesticida
 
-Dinoseb e i suoi sali
+Dinitro-orto-cresolo (DNOC) e i suoi sali
+(come il sale d’ammonio, il sale di potassio
+et il sale di sodio)
 
-88-85-7
+534-52-1
+2980-64-5
+5787-96-2
+2312-76-7
 
 Pesticida
 
-1,2-dibrometano (EDB)
+Dinoseb e i suoi sali ed esteri
+
+88-85-7*
+
+Pesticida
+
+1,2-dibromoetano (EDB)
 
 106-93-4
+
+Pesticida
+
+1,2-dicloretano
+
+107-06-2
+
+Pesticida
+
+Ossido d’etilene
+
+75-21-8
 
 Pesticida
 
@@ -1001,87 +1054,142 @@ Lindano
 Pesticida
 Pesticida
 
-Composti del mercurio,
-compresi i composti inorganici di
-mercurio, i composti alchilmercurici e i
-composti alchilossiachilici e arilmercurici
-Pentaclorofenolo
+Composti del mercurio, compresi i composti
+inorganici di mercurio, i composti alchilmercurici e i composti alchilossiachilici e arilmercurici
+Monocrotophos
+10
 
-87-86-5
+12
+
+6923-22-4
 
 Pesticida
 
-Monocrotophos
-(formulati liquidi solubili della sostanza
-con oltre 600 g/l di ingrediente attivo)
+Nuovo testo giusta il n. I dell’OPICChim del 10 mag. 2005 (RU 2005 1893).
 
+814.82
+
+Ordinanza PIC
+
+Sostanza/preparato
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Parathion
+
+56-38-2
+
+Pesticida
+
+Pentaclorofenolo e i suoi sali ed esteri
+
+87-86-5*
+
+Pesticida
+
+Toxafene
+
+8001-35-2
+
+Pesticida
+
+Formulati di polveri nebulizzabili che contengono una miscela:
+– di benomile a una concentrazione uguale 17804-35-2
+o superiore a 7 %
+1563-66-2
+– di carbofurano a una concentrazione
+uguale o superiore a 10 %
+137-26-8
+– di tirame a una concentrazione uguale
+o superiore a 15 %
+
+Formulato pesticida
+altamente pericoloso
+
+Monocrotophos11
 6923-22-4
+(formulati liquidi solubili della sostanza con
+oltre 600 g/l di ingrediente attivo)
 
 Formulato pesticida
 altamente pericoloso
 
 Methamidophos
-(formulati liquidi solubili della sostanza
-con oltre 600 g/l di ingrediente attivo)
-
 10265-92-6
+(formulati liquidi solubili della sostanza con
+oltre 600 g/l di ingrediente attivo)
 
 Formulato pesticida
 altamente pericoloso
-
-11
-
-813.132
-
-Commercio dei veleni
-
-Sostanza/preparato
-
-Numero/i CAS rilevante/i
-
-Categoria
 
 Phosphamidon
-(formulati liquidi solubili della sostanza
-con oltre 1000 g/l di ingrediente attivo)
-
 13171-21-6
-(miscela, [E] &
+(formulati liquidi solubili della sostanza con (miscela, [E]
+oltre 1000 g/l di ingrediente attivo)
+&
 [Z]-isomeri)
-
-Formulato pesticida
-altamente pericoloso
-
 23783-98-4
 ([Z]-isomero)
 297-99-4
 ([E]-isomero)
-298-00-0
+
+Formulato pesticida
+altamente pericoloso
+
 Methylparathion
-(alcuni formulati di concentrati emulsionabili (EC) con 19,5 %, 40 %, 50 %, 60 %
-di ingrediente attivo e polveri contenenti
-1,5 %, 2 % e 3 % di ingrediente attivo)
+298-00-0
+(alcuni formulati di concentrati emulsionabili
+(EC) con 19,5 % o più di ingrediente attivo e
+polveri contenenti 1,5 % o più di ingrediente
+attivo)
 
 Formulato pesticida
 altamente pericoloso
 
-56-38-2
-Parathion
-(sono inclusi tutti i formulati della
-sostanza – aerosol, polvere per aspersione
-(DP), concentrato emulsionabile (EC),
-granuli (GR) e polveri bagnabili (WP) –,
-escluse le sospensioni in capsule (CS)
-
-Formulato pesticida
-altamente pericoloso
-
-Crocidolite
-
-12001-28-4
+Amianto:
+– Actinolite
+– Antofillite
+– Amosite
+– Crocidolite
+– Tremolite
 
 Prodotto chimico
 industriale
+
+11
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+
+Questo elemento sarà tolto a partire dal 1° gen. 2006.
+
+13
+
+814.82
+
+Sostanza/preparato
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+56-38-2
+Parathion12
+(sono inclusi tutti i formulati della sostanza –
+aerosol, polvere per aspersione [DP], concentrato emulsionabile [EC], granuli [GR] e
+polveri bagnabili [WP] –, escluse le sospensioni in capsule [CS])
+
+Formulato pesticida
+altamente pericoloso
 
 Bifenili polibromurati (PBB)
 
@@ -1109,11 +1217,39 @@ Trifenili policlorurati (PCT)
 Prodotto chimico
 industriale
 
-Fosfato Tris (2,3-dibrompropil)
+Piombo tetraetile
+
+78-00-2
+
+Prodotto chimico
+industriale
+
+Piombo tetrametile
+
+75-74-1
+
+Prodotto chimico
+industriale
+
+Fosfato Tris (2,3-dibromopropil)
 
 126-72-7
 
 Prodotto chimico
 industriale
 
+*
+
+Solo i numeri CAS dei composti d’origine sono indicati. Per ottenere un elenco degli
+altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione
+pertinente (Decision Guidance Document, DGD)13.
+
 12
+13
+
+Questo elemento sarà tolto a partire dal 1° gen. 2006.
+I testi di questi documenti sono ottenibili a pagamento presso l’Ufficio federale
+dell’ambiente, della foresta e del paesaggio, 3003 Berna, oppure possono essere visionati
+gratuitamente o letti sul sito internet http://www.pic.int/en/Table7.htm.
+
+14
