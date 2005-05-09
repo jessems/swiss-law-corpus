@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20040319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20040319-de-pdf-a.pdf"
+version: "2005-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20050510/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20050510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Paris am 3. Dezember 1982
 Von der Schweiz unterzeichnet am 30. Mai 19842
 In Kraft getreten für die Schweiz am 1. Oktober 1986
 
-(Stand am 6. Juli 2004)
+(Stand am 29. März 2005)
 
 Die Vertragsparteien,
 in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 19713 in Ramsar
@@ -51,7 +51,7 @@ Ohne Ratifikationsvorbehalt.
 3
 SR 0.451.45
 4
-Text eingefügt im genannten Übereinkommen.
+Text eingefügt im genannten Übereink.
 
 1
 
@@ -149,7 +149,7 @@ SR 0.120
 
 Natur- und Heimatschutz
 
-Geltungsbereich des Protokolls am 19. März 2004
+Geltungsbereich am 10. März 2005
 Vertragsstaaten
 
 Ratifikation
@@ -177,7 +177,7 @@ Chile
 China
 Hongkonga
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -198,6 +198,7 @@ Island
 Israel
 Italien
 Jamaika
+Japan
 
 9. September
 31. Oktober
@@ -238,6 +239,7 @@ Jamaika
 12. November
 27. Juli
 7. Oktober
+26. Juni
 
 4
 
@@ -282,6 +284,7 @@ In-Kraft-Treten
 1996
 1987
 1997 B
+1987 B
 
 9. September
 29. Februar
@@ -322,6 +325,7 @@ In-Kraft-Treten
 12. März
 27. Juli
 7. Februar
+26. Juni
 
 1988
 1996
@@ -362,6 +366,7 @@ In-Kraft-Treten
 1997
 1987
 1998
+1987
 
 0.451.451
 
@@ -378,7 +383,6 @@ Ratifikationsvorbehalt
 
 In-Kraft-Treten
 
-Japan
 Jordanien
 Kanada
 Kolumbien
@@ -386,6 +390,7 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Lesotho
 Lettland
 Libyen
 Liechtenstein
@@ -396,12 +401,15 @@ Malawi
 Malaysia
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mexiko
 Moldau
 Monaco
 Mongolei
+Mosambik
+Myanmar
 Namibia
 Neuseeland
 Nicaragua
@@ -417,10 +425,7 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
-Portugal
 
-26. Juni
 15. März
 2. Juni
 18. Juni
@@ -428,6 +433,7 @@ Portugal
 18. Juni
 18. Januar
 28. März
+1. Juli
 25. Juli
 5. April
 6. August
@@ -438,18 +444,20 @@ Portugal
 10. November
 30. September
 3. Oktober
+13. Juli
 31. Mai
 30. Mai
 4. Juli
 20. Juni
 20. August
 8. Dezember
+3. August
+17. November
 23. August
 9. Februar
 30. Juli
 12. Oktober
 
-1987 B
 1984 U
 1983 U
 1998 B
@@ -457,6 +465,7 @@ Portugal
 1998 B
 1996 B
 1997 B
+2004 B
 1995 B
 2000 B
 1991 B
@@ -467,12 +476,15 @@ Portugal
 1994
 1988 B
 1985 U
+2004 B
 1989 B
 2001
 1986 B
 2000 B
 1997
 1997 B
+2004 B
+2004 B
 1995 B
 1987 U
 1997 B
@@ -488,8 +500,6 @@ Portugal
 7. Juni
 30. März
 8. Juli
-8. Februar
-18. Dezember
 
 1983
 2000 B
@@ -501,10 +511,7 @@ Portugal
 1995
 1992
 1994 B
-1984 B
-1984 B
 
-26. Juni
 1. Oktober
 1. Oktober
 18. Oktober
@@ -512,6 +519,7 @@ Portugal
 18. Oktober
 18. Mai
 28. Juli
+1. November
 25. November
 5. August
 6. Dezember
@@ -522,12 +530,15 @@ Portugal
 10. März
 30. September
 1. Oktober
+13. November
 31. Mai
 30. September
 1. Oktober
 20. Oktober
 20. Dezember
 8. April
+3. Dezember
+17. März
 23. Dezember
 9. Februar
 30. November
@@ -543,10 +554,7 @@ Portugal
 7. Oktober
 30. März
 8. November
-1. Oktober
-1. Oktober
 
-1987
 1986
 1986
 1998
@@ -554,6 +562,7 @@ Portugal
 1998
 1996
 1997
+2004
 1995
 2000
 1991
@@ -564,12 +573,15 @@ Portugal
 1995
 1988
 1986
+2004
 1989
 2001
 1986
 2000
 1997
 1998
+2004
+2005
 1995
 1987
 1997
@@ -585,9 +597,6 @@ Portugal
 1995
 1992
 1994
-1986
-1986
-
 5
 
 0.451.451
@@ -603,10 +612,16 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Polen
+8. Februar
+Portugal
+18. Dezember
 Russland
 11. Februar
 Sambia
 28. August
+Samoa
+6. Oktober
 Schweden
 3. Mai
 Schweiz
@@ -617,6 +632,8 @@ Sierra Leone
 13. Dezember
 Slowakei
 31. März
+Slowenien
+13. April
 Spanien
 27. Mai
 Südafrika
@@ -656,9 +673,8 @@ Bermudas
 Britisches Territorium im
 Indischen Ozean
 8. September
-Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
+Falkland-Inseln und abhängige Gebiete (Südgeorgien
+und Südliche SandwichInseln)
 19. April
 Gibraltar
 19. April
@@ -672,23 +688,21 @@ Montserrat
 19. April
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn) 19. April
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-19. April
-Turks- und Caicosinseln
-19. April
 6
 
 In-Kraft-Treten
 
+1984 B
+1984 B
 1992 B
 1991 B
+2004 B
 1984 U
 1984 U
 1985
 1999 B
 1993 N
+2004 B
 1987
 1983 U
 1998 B
@@ -708,13 +722,17 @@ In-Kraft-Treten
 2002 B
 1984
 
+1. Oktober
+1. Oktober
 11. Februar
 28. Dezember
+6. Februar
 1. Oktober
 1. Oktober
 1. Oktober
 13. April
 1. Januar
+13. August
 27. Mai
 1. Oktober
 5. Juli
@@ -734,13 +752,17 @@ In-Kraft-Treten
 28. Oktober
 1. Oktober
 
+1986
+1986
 1992
 1991
+2005
 1986
 1986
 1986
 2000
 1993
+2004
 1987
 1986
 1998
@@ -793,15 +815,6 @@ In-Kraft-Treten
 
 1986
 
-1984
-1984
-
-1. Oktober
-1. Oktober
-
-1986
-1986
-
 0.451.451
 
 Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
@@ -815,18 +828,28 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+19. April
+Turks- und Caicosinseln
+19. April
 Zypern
-
 11. Juli
-
 a
 
 In-Kraft-Treten
 
+1984
+1984
 2001 B
 
+1. Oktober
+1. Oktober
 11. November
 
+1986
+1986
 2001
 
 Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
