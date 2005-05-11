@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convention de Vienne du 22 mars 1985 pour la protection de la couche d'ozone (avec annexes)"
 lang: "fr"
-version: "2001-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20011119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20011119-fr-pdf-a.pdf"
+version: "2005-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20050512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20050512-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,16 +21,17 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19871
 Instrument de ratification déposé par la Suisse le 17 décembre 1987
 Entrée en vigueur pour la Suisse le 22 septembre 1988
 
-(Etat le 20 août 2002)
+(Etat le 7 juin 2005)
 
 Préambule
 Les Parties à la présente Convention,
 Conscientes de l’incidence néfaste que pourrait avoir sur la santé humaine et
 l’environnement toute modification de la couche d’ozone,
-Rappelant les dispositions pertinentes de la Déclaration de la Conférence des Nations Unies sur l’environnement, et en particulier le principe 21, où il est stipulé
-que, conformément à la Charte des Nations Unies et aux principes du droit international, «les Etats ont le droit souverain d’exploiter leurs propres ressources selon
-leur politique d’environnement et qu’ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent
-pas de dommages à l’environnement dans d’autres Etats ou dans des régions ne relevant d’aucune juridiction nationale»,
+Rappelant les dispositions pertinentes de la Déclaration de la Conférence des Nations Unies sur l’environnement, et en particulier le principe 21, où il est stipulé que,
+conformément à la Charte des Nations Unies2 et aux principes du droit international,
+«les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur politique d’environnement et qu’ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de
+dommages à l’environnement dans d’autres Etats ou dans des régions ne relevant
+d’aucune juridiction nationale»,
 Tenant compte de la situation et des besoins particuliers des pays en développement,
 Ayant présents à l’esprit les travaux et les études en cours au sein d’organisations
 tant internationales que nationales et, en particulier, le Plan mondial d’action pour la
@@ -45,12 +46,13 @@ Sont convenues de ce qui suit:
 
 RO 1988 1752; FF 1987 I 721
 1
-Art. 1er al. 1 de l’AF du 30 sept. 1987 (RO 1988 1751)
+Art. 1 al. 1 de l’AF du 30 sept. 1987 (RO 1988 1751)
+2
+RS 0.120
 
 1
 
 0.814.02
-
 Art. 1
 
 Protection de l’équilibre écologique
@@ -88,8 +90,11 @@ texte n’impose une autre interprétation.
 
 6.
 
-Par «organisation régionale d’intégration économique» on entend une organisation constituée par des Etats souverains d’une région donnée qui a compétence dans des domaines régis par la Convention ou ses protocoles et a été
-dûment autorisée, selon ses procédures internes, à signer, à ratifier, à accepter, à approuver la Convention ou ses protocoles ou à y adhérer.
+Par «organisation régionale d’intégration économique» on entend une
+organisation constituée par des Etats souverains d’une région donnée qui a
+compétence dans des domaines régis par la Convention ou ses protocoles et
+a été dûment autorisée, selon ses procédures internes, à signer, à ratifier, à
+accepter, à approuver la Convention ou ses protocoles ou à y adhérer.
 
 7.
 
@@ -111,10 +116,8 @@ modifier la couche d’ozone.
 a)
 
 Coopèrent, au moyen d’observations systématiques, de recherches et
-d’échanges de renseignements afin de mieux comprendre et apprécier les
-effets des activités humaines sur la couche d’ozone et les effets exercés sur
-la santé humaine et l’environnement par la modification de la couche
-d’ozone;
+d’échanges de renseignements afin de mieux comprendre et apprécier les effets des activités humaines sur la couche d’ozone et les effets exercés sur la
+santé humaine et l’environnement par la modification de la couche d’ozone;
 
 b)
 
@@ -135,13 +138,13 @@ annexes;
 
 d)
 
-Coopèrent avec les organes internationaux compétents pour appliquer effectivement la présente Convention et les protocoles auxquels elles sont parties.
+Coopèrent avec les organes internationaux compétents pour appliquer
+effectivement la présente Convention et les protocoles auxquels elles sont
+parties.
 
 3. Les dispositions de la présente Convention sont sans effet sur le droit des Parties
-d’adopter, conformément au droit international, des mesures internes plus rigoureuses que celles visées aux paragraphes 1 et 2 ci-dessus et sont de même sans effet sur
-les mesures internes additionnelles déjà prises par une Partie, sous réserve que ces
-mesures ne soient pas incompatibles avec les obligations desdites Parties en vertu de
-la présente Convention.
+d’adopter, conformément au droit international, des mesures internes plus rigoureuses que celles visées aux par. 1 et 2 ci-dessus et sont de même sans effet sur les mesures internes additionnelles déjà prises par une Partie, sous réserve que ces mesures
+ne soient pas incompatibles avec les obligations desdites Parties en vertu de la présente Convention.
 4. L’application du présent article est fondée sur des considérations scientifiques et
 techniques pertinentes.
 Art. 3
@@ -159,8 +162,7 @@ d’ozone;
 b)
 
 Les effets sur la santé de l’homme et les autres effets biologiques de toute
-modification de la couche d’ozone, en particulier ceux qui résultent de modifications du rayonnement ultraviolet d’origine solaire ayant une action
-biologique (UV-B);
+modification de la couche d’ozone, en particulier ceux qui résultent de modifications du rayonnement ultraviolet d’origine solaire ayant une action biologique (UV-B);
 
 c)
 
@@ -190,14 +192,15 @@ directement ou par l’intermédiaire d’organes internationaux compétents et 
 pleinement compte de leur législation nationale et des activités pertinentes à la fois
 aux niveaux national et international, des programmes communs ou complémentaires aux fins d’observations systématiques de l’état de la couche d’ozone et d’autres
 paramètres pertinents, conformément aux dispositions de l’annexe I.
-3. Les Parties s’engagent à coopérer, directement ou par l’intermédiaire d’organes
-internationaux compétents, pour assurer la collecte, la validation et la transmission
+
 3
 
 0.814.02
 
 Protection de l’équilibre écologique
 
+3. Les Parties s’engagent à coopérer, directement ou par l’intermédiaire d’organes
+internationaux compétents, pour assurer la collecte, la validation et la transmission
 des données obtenues par la recherche et des données observées, par l’intermédiaire
 de centres de données mondiaux appropriés et de façon régulière et sans retard indu.
 Art. 4
@@ -210,7 +213,8 @@ présente Convention et comme précisé à l’annexe II. Ces renseignements son
 considérés comme confidentiels par la Partie qui les fournit veille à ce qu’ils ne
 soient pas divulgués et les agrège afin d’en protéger le caractère confidentiel avant
 de les mettre à la disposition de toutes les Parties.
-2. Les Parties coopèrent, conformément à leur législation, réglementation et pratiques nationales, et en tenant compte, en particulier, des besoins des pays en développement, pour promouvoir, directement ou par l’intermédiaire des organes internationaux compétents, la mise au point et le transfert de technologie et de connaissances. La coopération se fera notamment par les moyens suivants:
+2. Les Parties coopèrent, conformément à leur législation, réglementation et pratiques nationales, et en tenant compte, en particulier, des besoins des pays en développement, pour promouvoir, directement ou par l’intermédiaire des organes internationaux compétents, la mise au point et le transfert de technologie et de
+connaissances. La coopération se fera notamment par les moyens suivants:
 a)
 
 Faciliter l’acquisition de technologies de remplacement par les autres Parties;
@@ -221,7 +225,8 @@ Fournir des renseignements sur les technologies et le matériel de remplacement 
 
 c)
 
-Fournir le matériel et les installations de recherche et d’observations systématiques nécessaires;
+Fournir le matériel et les installations de recherche et d’observations
+systématiques nécessaires;
 
 d)
 
@@ -231,7 +236,7 @@ Art. 5
 
 Communication de renseignements
 
-Les Parties transmettent à la Conférence des Parties instituée par l’article 6, par
+Les Parties transmettent à la Conférence des Parties instituée par l’art. 6, par
 l’intermédiaire du secrétariat, des renseignements sur les mesures qu’elles ont
 adoptées en application de la présente convention et des protocoles auxquels elles
 sont parties, la forme et la fréquence de ces rapports étant déterminées par les réunions des Parties aux instruments considérés.
@@ -241,12 +246,10 @@ Conférence des Parties
 
 1. Le présent article institue une Conférence des Parties. La première réunion de la
 Conférence des Parties sera convoquée par le secrétariat désigné à titre provisoire,
-conformément à l’article 7, un an au plus tard après l’entrée en vigueur de la présente Convention. Par la suite, des réunions ordinaires de la Conférence des Parties
-auront lieu régulièrement, selon la fréquence déterminée par la Conférence à sa première réunion.
-2. Des réunions extraordinaires de la Conférence des Parties pourront avoir lieu à
-tout autre moment si la Conférence le juge nécessaire, ou à la demande écrite d’une
-Partie, sous réserve que cette demande soit appuyée par au moins un tiers des Parties
-dans les six mois suivant sa communication auxdites Parties par le secrétariat.
+conformément à l’art. 7, un an au plus tard après l’entrée en vigueur de la présente
+Convention. Par la suite, des réunions ordinaires de la Conférence des Parties auront
+lieu régulièrement, selon la fréquence déterminée par la Conférence à sa première
+réunion.
 
 4
 
@@ -254,13 +257,17 @@ Protection de la couche d’ozone
 
 0.814.02
 
+2. Des réunions extraordinaires de la Conférence des Parties pourront avoir lieu à
+tout autre moment si la Conférence le juge nécessaire, ou à la demande écrite d’une
+Partie, sous réserve que cette demande soit appuyée par au moins un tiers des Parties
+dans les six mois suivant sa communication auxdites Parties par le secrétariat.
 3. La Conférence des Parties arrêtera et adoptera par consensus son propre règlement intérieur et son propre règlement financier, les règlements intérieurs et les règlements financiers de tout organe subsidiaire qu’elle pourra créer et les dispositions
 financières qui régiront le fonctionnement du secrétariat.
 4. La Conférence des Parties examine en permanence l’application de la présente
 Convention et, en outre:
 a)
 
-Etablit la forme et la fréquence de la communication des renseignements devant être présentés conformément à l’article 5 et examine ces renseignements
+Etablit la forme et la fréquence de la communication des renseignements devant être présentés conformément à l’art. 5 et examine ces renseignements
 ainsi que les rapports présentés par tout organe subsidiaire;
 
 b)
@@ -270,20 +277,21 @@ sa modification possible et sur les effets possibles de cette modification;
 
 c)
 
-Favorise, conformément à l’article 2, l’harmonisation des politiques, stratégies et mesures appropriées pour réduire au minimum les rejets de substances qui modifient ou sont susceptibles de modifier la couche d’ozone, et fait
-des recommandations sur toutes autres mesures en rapport avec la présente
+Favorise, conformément à l’art. 2, l’harmonisation des politiques, stratégies
+et mesures appropriées pour réduire au minimum les rejets de substances qui
+modifient ou sont susceptibles de modifier la couche d’ozone, et fait des recommandations sur toutes autres mesures en rapport avec la présente
 Convention;
 
 d)
 
-Adopte, conformément aux articles 3 et 4, des programmes de recherche,
+Adopte, conformément aux art. 3 et 4, des programmes de recherche,
 d’observations systématiques, de coopération scientifique et technique,
 d’échange de renseignements et de transfert de technologie et de connaissances;
 
 e)
 
 Examine et adopte, selon qu’il convient, les amendements à la présente
-Convention et à ses annexes, conformément aux articles 9 et 10;
+Convention et à ses annexes, conformément aux art. 9 et 10;
 
 f)
 
@@ -294,12 +302,12 @@ pertinent;
 g)
 
 Examine et adopte, selon qu’il convient, les annexes supplémentaires à la
-présente Convention conformément à l’article 10;
+présente Convention conformément à l’art. 10;
 
 h)
 
-Examine et adopte, selon qu’il convient, les protocoles conformément à
-l’article 8;
+Examine et adopte, selon qu’il convient, les protocoles conformément à l’art.
+8;
 
 i)
 
@@ -312,20 +320,20 @@ comités scientifiques compétents et, en particulier, ceux de l’Organisation
 météorologique mondiale, de l’Organisation mondiale de la santé, ainsi que
 du Comité de coordination pour la couche d’ozone, pour des recherches
 scientifiques, des observations systématiques et d’autres activités conformes
-aux objectifs de la présente Convention; elle utilise aussi, selon qu’il convient, les renseignements émanant de ces organes et comités;
+aux objectifs de la présente Convention; elle utilise aussi, selon qu’il
+convient, les renseignements émanant de ces organes et comités;
 
+5
+
+0.814.02
 k)
+
+Protection de l’équilibre écologique
 
 Examine et prend toute autre mesure nécessaire à la poursuite des objectifs
 de la présente Convention.
 
 5. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout Etat qui n’est pas partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des
-5
-
-0.814.02
-
-Protection de l’équilibre écologique
-
 Parties par des observateurs. Tout organe ou organisme national ou international,
 gouvernemental ou non gouvernemental qualifié dans les domaines liés à la protection de la couche d’ozone qui a informé le secrétariat de son désir de se faire représenter à une réunion de la Conférence des Parties en qualité d’observateur peut être
 admis à y prendre part à moins qu’un tiers au moins des Parties présentes n’y fassent
@@ -338,13 +346,14 @@ Le secrétariat
 1. Les fonctions du secrétariat sont les suivantes:
 a)
 
-Organiser les réunions des Parties conformément aux articles 6, 8, 9 et 10 et
-en assurer le service;
+Organiser les réunions des Parties conformément aux art. 6, 8, 9 et 10 et en
+assurer le service;
 
 b)
 
-Etablir et transmettre un rapport fondé sur les renseignements reçus conformément aux articles 4 et 5 ainsi que sur les renseignements obtenus à
-l’occasion des réunions des organes subsidiaires créés en vertu de l’article 6;
+Etablir et transmettre un rapport fondé sur les renseignements reçus
+conformément aux art. 4 et 5 ainsi que sur les renseignements obtenus à
+l’occasion des réunions des organes subsidiaires créés en vertu de l’art. 6;
 
 c)
 
@@ -369,26 +378,26 @@ décider de lui assigner.
 
 2. Les fonctions du secrétariat seront exercées provisoirement par le Programme des
 Nations Unies pour l’environnement jusqu’à la fin de la première réunion ordinaire
-de la Conférence des Parties tenue conformément à l’article 6. A sa première réunion
+de la Conférence des Parties tenue conformément à l’art. 6. A sa première réunion
 ordinaire, la Conférence des Parties désignera le secrétariat parmi les organisations
 internationales compétentes qui se seraient proposées pour assurer les fonctions de
 secrétariat prévues par la présente Convention.
-Art. 8
-
-Adoption de protocoles
-
-1. La Conférence des Parties peut, lors d’une réunion, adopter des protocoles à la
-présente Convention, conformément à l’article 2.
-2. Le texte de tout protocole proposé est communiqué par le secrétariat aux Parties
-au moins six mois avant ladite réunion.
 
 6
 
 Protection de la couche d’ozone
 
-Art. 9
+Art. 8
 
 0.814.02
+
+Adoption de protocoles
+
+1. La Conférence des Parties peut, lors d’une réunion, adopter des protocoles à la
+présente Convention, conformément à l’art. 2.
+2. Le texte de tout protocole proposé est communiqué par le secrétariat aux Parties
+au moins six mois avant ladite réunion.
+Art. 9
 
 Amendements à la Convention ou aux protocoles
 
@@ -406,14 +415,12 @@ amendement proposé à la présente Convention, à un accord par consensus. Si t
 les efforts en vue d’un consensus ont été épuisés et si un accord ne s’est pas dégagé,
 l’amendement est adopté en dernier recours par un vote à la majorité des trois quarts
 des Parties présentes à la réunion et ayant exprimé leur vote, et soumis par le dépositaire à toutes les Parties pour ratification, approbation ou acceptation.
-4. La procédure exposée au paragraphe 3 ci-dessus est applicable aux amendements
-à tout protocole à la Convention, sauf que la majorité des deux tiers des parties au
-protocole considéré présentes à la réunion et ayant exprimé leur vote est suffisante
-pour leur adoption.
+4. La procédure exposée au par. 3 ci-dessus est applicable aux amendements à tout
+protocole à la Convention, sauf que la majorité des deux tiers des parties au protocole considéré présentes à la réunion et ayant exprimé leur vote est suffisante pour
+leur adoption.
 5. La ratification, l’approbation ou l’acceptation des amendements est notifiée par
-écrit au dépositaire. Les amendements adoptés conformément aux paragraphes 3 ou
-4 ci-dessus entrent en vigueur entre les parties les ayant acceptés le quatre-vingtdixième jour après que le dépositaire aura reçu notification de leur ratification,
-approbation ou acceptation par les trois quarts au moins des parties à la présente
+écrit au dépositaire. Les amendements adoptés conformément aux par. 3 ou 4
+ci-dessus entrent en vigueur entre les parties les ayant acceptés le quatre-vingtdixième jour après que le dépositaire aura reçu notification de leur ratification, approbation ou acceptation par les trois quarts au moins des parties à la présente
 Convention ou par les deux tiers au moins des parties au protocole considéré, sauf
 disposition contraire du protocole en question. Par la suite, les amendements entrent
 en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour après le dépôt
@@ -422,7 +429,13 @@ des amendements.
 6. Aux fins du présent article, l’expression «Parties présentes à la réunion et ayant
 exprimé leur vote» s’entend des Parties présentes à la réunion qui ont émis un vote
 affirmatif ou négatif.
+
+7
+
+0.814.02
 Art. 10
+
+Protection de l’équilibre écologique
 
 Adoption des annexes et amendement de ces annexes
 
@@ -430,20 +443,13 @@ Adoption des annexes et amendement de ces annexes
 partie intégrante de la Convention ou dudit protocole, selon le cas, et, sauf disposition contraire expresse, toute référence à la présente Convention ou aux protocoles
 est aussi une référence aux annexes à ces instruments. Lesdites annexes sont limitées
 aux questions scientifiques, techniques et administratives.
-
-7
-
-0.814.02
-
-Protection de l’équilibre écologique
-
 2. Sauf disposition contraire de tout protocole concernant ses propres annexes, la
 proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la présente Convention ou d’annexes à un protocole sont régies par la procédure suivante:
 a)
 
 Les annexes à la présente Convention sont proposées et adoptées selon la
-procédure décrite aux paragraphes 2 et 3 de l’article 9: les annexes à tout
-protocole sont proposées et adoptées selon la procédure décrite aux paragraphes 2 et 4 de l’article 9;
+procédure décrite aux par. 2 et 3 de l’art. 9; les annexes à tout protocole sont
+proposées et adoptées selon la procédure décrite aux par. 2 et 4 de l’art. 9;
 
 b)
 
@@ -459,7 +465,7 @@ c)
 A l’expiration d’un délai de six mois à compter de la date de l’envoi de la
 communication par le dépositaire, l’annexe prend effet à l’égard de toutes les
 parties à la présente Convention ou au protocole considéré qui n’ont pas
-soumis de notification conformément à l’alinéa b) ci-dessus.
+soumis de notification conformément à l’al. b) ci-dessus.
 
 3. La proposition, l’adoption et l’entrée en vigueur d’amendements aux annexes à la
 présente Convention ou à l’un quelconque des protocoles sont soumises à la même
@@ -480,11 +486,6 @@ présente Convention, les parties concernées recherchent une solution par voie 
 négociation.
 2. Si les parties concernées ne peuvent pas parvenir à un accord par voie de négociation, elles peuvent conjointement faire appel aux bons offices d’une troisième
 partie ou lui demander sa médiation.
-3. Lorsqu’il ratifie, accepte, approuve la présente Convention ou y adhère, tout Etat
-ou organisation d’intégration économique régionale peut déclarer par écrit auprès du
-Dépositaire que, dans le cas de différends qui n’ont pas été réglés conformément aux
-paragraphes 1 ou 2 ci-dessus, il accepte de considérer comme obligatoire l’un ou
-l’autre ou les deux modes de règlement ci-après:
 
 8
 
@@ -492,6 +493,11 @@ Protection de la couche d’ozone
 
 0.814.02
 
+3. Lorsqu’il ratifie, accepte, approuve la présente Convention ou y adhère, tout Etat
+ou organisation d’intégration économique régionale peut déclarer par écrit auprès du
+Dépositaire que, dans le cas de différends qui n’ont pas été réglés conformément aux
+par. 1 ou 2 ci-dessus, il accepte de considérer comme obligatoire l’un ou l’autre ou
+les deux modes de règlement ci-après:
 a)
 
 Arbitrage, conformément à la procédure qui sera adoptée par la Conférence
@@ -501,8 +507,8 @@ b)
 
 Soumission du différend à la Cour internationale de justice.
 
-4. Si les Parties n’ont pas, conformément au paragraphe 3 ci-dessus, accepté la
-même procédure ou une procédure, le différend est soumis à la conciliation conformément au paragraphe 5 ci-après, à moins que les Parties n’en conviennent autrement.
+4. Si les Parties n’ont pas, conformément au par. 3 ci-dessus, accepté la même procédure ou une procédure, le différend est soumis à la conciliation conformément au
+par. 5 ci-après, à moins que les Parties n’en conviennent autrement.
 5. Une commission de conciliation est créée à la demande de l’une des parties au
 différend. La commission se compose d’un nombre de membres désignés à part
 égale par chacune des parties concernées, le président étant choisi d’un commun accord par les membres ainsi désignés. La commission rend une sentence qui est sans
@@ -523,47 +529,44 @@ Ratification, acceptation ou approbation
 
 1. La présente Convention et tout protocole sont soumis à la ratification, à l’acceptation ou à l’approbation des Etats et des organisations d’intégration économique
 régionale. Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du dépositaire.
-2. Toute organisation visée au paragraphe 1 ci-dessus qui devient Partie à la présente Convention ou à tout protocole et dont aucun Etat membre n’est lui-même
-Partie est liée par toutes les obligations énoncées dans la Convention ou dans le
-protocole, selon le cas. Lorsqu’un ou plusieurs Etats membres d’une de ces organisations sont Parties à la Convention ou au protocole pertinent, l’organisation et ses
-Etats membres conviennent de leurs responsabilités respectives en ce qui concerne
-l’exécution de leurs obligations en vertu de la Convention ou du protocole, selon le
-cas. Dans de tels cas, l’organisation et les Etats membres ne sont pas habilités à
-exercer simultanément leurs droits au titre de la Convention ou du protocole pertinent.
-3. Dans leurs instruments de ratification, d’acceptation ou d’approbation, les organisations visées au paragraphe 1 ci-dessus indiquent l’étendue de leurs compétences
-dans les domaines régis par la Convention ou par le protocole pertinent. Ces organisations notifient également au dépositaire toute modification importante de l’étendue
-de leurs compétences.
+2. Toute organisation visée au par. 1 ci-dessus qui devient Partie à la présente
+Convention ou à tout protocole et dont aucun Etat membre n’est lui-même Partie est
+liée par toutes les obligations énoncées dans la Convention ou dans le protocole, selon le cas. Lorsqu’un ou plusieurs Etats membres d’une de ces organisations sont
+Parties à la Convention ou au protocole pertinent, l’organisation et ses Etats membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution
+de leurs obligations en vertu de la Convention ou du protocole, selon le cas. Dans de
+tels cas, l’organisation et les Etats membres ne sont pas habilités à exercer simultanément leurs droits au titre de la Convention ou du protocole pertinent.
 
 9
 
 0.814.02
 
-Art. 14
-
 Protection de l’équilibre écologique
+
+3. Dans leurs instruments de ratification, d’acceptation ou d’approbation, les organisations visées au par. 1 ci-dessus indiquent l’étendue de leurs compétences dans les
+domaines régis par la Convention ou par le protocole pertinent. Ces organisations
+notifient également au dépositaire toute modification importante de l’étendue de
+leurs compétences.
+Art. 14
 
 Adhésion
 
 1. La présente Convention et tout protocole seront ouverts à l’adhésion des Etats et
 des organisations d’intégration économique régionale à partir de la date à laquelle la
 Convention ou le protocole considéré ne seront plus ouverts à la signature. Les instruments d’adhésion seront déposés auprès du dépositaire.
-2. Dans leurs instruments d’adhésion, les organisations visées au paragraphe 1
-ci-dessus indiquent l’étendue de leurs compétences dans les domaines régis par la
-Convention ou par le protocole considéré. Elles notifient également au dépositaire
-toute modification importante de l’étendue de leurs compétences.
-3. Les dispositions du paragraphe 2 de l’article 13 s’appliquent aux organisations
-d’intégration économique régionale qui adhèrent à la présente Convention ou à tout
-protocole.
+2. Dans leurs instruments d’adhésion, les organisations visées au par. 1 ci-dessus
+indiquent l’étendue de leurs compétences dans les domaines régis par la Convention
+ou par le protocole considéré. Elles notifient également au dépositaire toute modification importante de l’étendue de leurs compétences.
+3. Les dispositions du par. 2 de l’art. 13 s’appliquent aux organisations d’intégration
+économique régionale qui adhèrent à la présente Convention ou à tout protocole.
 Art. 15
 
 Droit de vote
 
 1. Chaque Partie à la Convention ou à tout protocole dispose d’une voix.
-2. Sous réserve des dispositions du paragraphe 1 ci-dessus, les organisations d’intégration économique régionale disposent, pour exercer leur droit de vote dans les
-domaines qui relèvent de leur compétence, d’un nombre de voix égal au nombre de
-leurs Etats membres qui sont Parties à la Convention ou au protocole pertinent. Ces
-organisations n’exercent pas leur droit de vote si leurs Etats membres exercent le
-leur, et inversement.
+2. Sous réserve des dispositions du par. 1 ci-dessus, les organisations d’intégration
+économique régionale disposent, pour exercer leur droit de vote dans les domaines
+qui relèvent de leur compétence, d’un nombre de voix égal au nombre de leurs Etats
+membres qui sont Parties à la Convention ou au protocole pertinent. Ces organisations n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et inversement.
 Art. 16
 
 Rapports entre la Convention et ses protocoles
@@ -581,23 +584,23 @@ ou d’adhésion.
 2. A moins que le texte du protocole n’en dispose autrement, tout protocole entrera
 en vigueur le quatre-vingt-dixième jour suivant la date du dépôt du onzième instrument de ratification, d’acceptation ou d’approbation dudit protocole ou d’adhésion
 audit protocole.
-3. A l’égard de chacune des Parties qui ratifie, accepte ou approuve la présente
-Convention, ou y adhère, après le dépôt du vingtième instrument de ratification,
-d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur le
-quatre-vingt-dixième jour suivant la date du dépôt, par ladite Partie, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-
 10
 
 Protection de la couche d’ozone
 
 0.814.02
 
-4. Tout protocole, sauf disposition contraire dudit protocole, entrera en vigueur
-pour une Partie qui ratifie, accepte ou approuve ledit protocole ou y adhère après
-son entrée en vigueur conformément au paragraphe 2 ci-dessus le quatre-vingtdixième jour après la date du dépôt par ladite Partie de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à la date à laquelle la Convention entrera en vigueur pour ladite Partie, selon celle de ces dates qui sera la dernière.
-5. Aux fins des paragraphes 1 et 2 ci-dessus, aucun des instruments déposés par une
-organisation d’intégration économique régionale visée à l’article 12 ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les
-Etats membres de ladite organisation.
+3. A l’égard de chacune des Parties qui ratifie, accepte ou approuve la présente
+Convention, ou y adhère, après le dépôt du vingtième instrument de ratification,
+d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur le
+quatre-vingt-dixième jour suivant la date du dépôt, par ladite Partie, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+4. Tout protocole, sauf disposition contraire dudit protocole, entrera en vigueur pour
+une Partie qui ratifie, accepte ou approuve ledit protocole ou y adhère après son entrée en vigueur conformément au par. 2 ci-dessus le quatre-vingt- dixième jour après
+la date du dépôt par ladite Partie de son instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion, ou à la date à laquelle la Convention entrera en vigueur pour ladite Partie, selon celle de ces dates qui sera la dernière.
+5. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation d’intégration économique régionale visée à l’art. 12 ne doit être considéré
+comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats
+membres de ladite organisation.
 Art. 18
 
 Réserves
@@ -629,29 +632,30 @@ a)
 
 De la signature de la présente Convention et de tout protocole, ainsi que du
 dépôt des instruments de ratification, d’acceptation, d’approbation ou
-d’adhésion conformément aux articles 13 et 14;
+d’adhésion conformément aux art. 13 et 14;
 
 b)
 
-De la date d’entrée en vigueur de la Convention et de tout protocole conformément à l’article 17;
-
-c)
-
-Des notifications de dénonciation faites conformément à l’article 19;
-
-d)
-
-Des amendements adoptés en ce qui concerne la Convention et tout protocole, de l’acceptation de ces amendements par les Parties et de leur date
-d’entrée en vigueur conformément à l’article 9;
+De la date d’entrée en vigueur de la Convention et de tout protocole conformément à l’art. 17;
 11
 
 0.814.02
 
 Protection de l’équilibre écologique
 
+c)
+
+Des notifications de dénonciation faites conformément à l’art. 19;
+
+d)
+
+Des amendements adoptés en ce qui concerne la Convention et tout protocole, de l’acceptation de ces amendements par les Parties et de leur date
+d’entrée en vigueur conformément à l’art. 9;
+
 e)
 
-De toutes communications relatives à l’adoption ou à l’approbation d’annexes et à leurs amendements conformément à l’article 10;
+De toutes communications relatives à l’adoption ou à l’approbation
+d’annexes et à leurs amendements conformément à l’art. 10;
 
 f)
 
@@ -661,7 +665,7 @@ Convention et par tout protocole, et de toute modification y relative;
 
 g)
 
-Des déclarations prévues à l’article 11.
+Des déclarations prévues à l’art. 11.
 
 Art. 21
 
@@ -671,14 +675,13 @@ L’original de la présente Convention, dont les textes anglais, arabe, chinois
 de l’Organisation des Nations Unies.
 En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présente Convention.
 Fait à Vienne, le vingt-deux mars mil neuf cent quatre-vingt cinq.
-Suivent les signatures
+(Suivent les signatures)
 
 12
 
 Protection de la couche d’ozone
 
 0.814.02
-
 Annexe I
 
 Recherche et observations systématiques
@@ -695,15 +698,15 @@ Les modifications de la répartition verticale de l’ozone qui changeraient la
 structure thermique de l’atmosphère et les conséquences météorologiques et
 climatiques qu’elles pourraient avoir.
 
-2. Les Parties à la Convention, conformément à l’article 3, coopéreront en faisant
-des recherches, en procédant à des observations systématiques et en formulant des
-recommandations concernant les recherches et les observations futures dans des domaines tels que:
+2. Les Parties à la Convention, conformément à l’art. 3, coopéreront en faisant des
+recherches, en procédant à des observations systématiques et en formulant des recommandations concernant les recherches et les observations futures dans des domaines tels que:
 a)
 
 Les recherches en physique et chimie de l’atmosphère
 i) Etablissement de modèles théoriques globaux: poursuite de la mise au
-point de modèles interactifs des processus radioactifs, chimiques et dynamiques; études des effets simultanés des diverses substances chimiques artificielles ou naturelles sur l’ozone de l’atmosphère, interprétation des séries de mesures recueillies par satellite ou autrement; évaluation des tendances des paramètres atmosphériques et géophysiques et
-mise au point de méthodes permettant d’attribuer à des causes bien déterminées les variations de ces paramètres;
+point de modèles interactifs des processus radioactifs, chimiques et dynamiques; études des effets simultanés des diverses substances chimiques artificielles ou naturelles sur l’ozone de l’atmosphère, interprétation des séries de mesures recueillies par satellite ou autrement;
+évaluation des tendances des paramètres atmosphériques et géophysiques et mise au point de méthodes permettant d’attribuer à des causes
+bien déterminées les variations de ces paramètres;
 ii) Etudes de laboratoire sur les coefficients cinétiques, les sections efficaces d’absorption et les processus chimiques et photochimiques dans la
 troposphère et la stratosphère; les données spectroscopiques nécessaires
 aux mesures effectuées pour toutes les régions utiles du spectre;
@@ -712,7 +715,7 @@ d’origine aussi bien naturelle qu’anthropogène; étude sur la dynamique
 de l’atmosphère; mesures simultanées de substances photochimiquement apparentées, en descendant jusqu’à la couche limite planétaire, au
 moyen d’instruments in situ et de télémesures; comparaison des divers
 détecteurs; mesures coordonnées de corrélation pour les instruments
-placés à bord de satellites; champs tridimensionnels de constituantstraces essentiels, du flux solaire spectral et des paramètres météorologiques;
+placés à bord de satellites; champs tridimensionnels de constituants-traces essentiels, du flux solaire spectral et des paramètres météorologiques;
 iv) Réalisation d’instruments, notamment de détecteurs à bord de satellites
 et autres pour la mesure des constituants-traces de l’atmosphère, du flux
 solaire et des paramètres météorologiques.
@@ -738,7 +741,8 @@ espèces et écosystèmes biologiques, y compris: relation entre la dose, le
 débit de dose et la réponse; photoréparation, adaptation et protection;
 iv) Etudes sur les spectres d’action biologiques et la réponse spectrale à
 l’aide de rayonnements polychromatiques en vue de déterminer les interactions possibles des différentes zones de longueur d’onde;
-v) Influence du rayonnement UV-B sur: la sensibilité et l’activité des espèces biologiques importantes pour l’équilibre de la biosphère; processus primaires tels que la photosynthèse et la biosynthèse;
+v) Influence du rayonnement UV-B sur: la sensibilité et l’activité des
+espèces biologiques importantes pour l’équilibre de la biosphère; processus primaires tels que la photosynthèse et la biosynthèse;
 vi) Influence du rayonnement UV-B sur la photodégradation des polluants,
 des produits chimiques agricoles et autres matières.
 
@@ -755,9 +759,11 @@ d)
 14
 
 Observations systématiques
-i) De l’état de la couche d’ozone (c’est-à-dire variabilité spatiale et temporelle du contenu total de la colonne et répartition verticale), en rendant pleinement opérationnel le Système mondial d’observation de la
-couche d’ozone fondé sur l’intégration des systèmes sur satellite et des
-systèmes au sol;
+i) De l’état de la couche d’ozone (c’est-à-dire variabilité spatiale et
+temporelle du contenu total de la colonne et répartition verticale), en
+rendant pleinement opérationnel le Système mondial d’observation de
+la couche d’ozone fondé sur l’intégration des systèmes sur satellite et
+des systèmes au sol;
 ii) Des concentrations, dans la troposphère et la stratosphère, des gaz donnant naissance aux radicaux HOx, NOx, et CIOx, y compris les dérivés
 du carbone;
 iii) De la température depuis le sol jusqu’à la mésosphère, en utilisant à la
@@ -778,7 +784,8 @@ mésosphère en utilisant à la fois des systèmes au sol et des systèmes sur
 satellite;
 vii) De la poursuite des programmes de mesures météorologiques de haute
 qualité à la sur face pour les variables importantes pour le climat;
-viii) De l’amélioration des méthodes d’analyse des données fournies par observations systématiques à l’échelon mondial sur les corps présents à
+viii) De l’amélioration des méthodes d’analyse des données fournies par
+observations systématiques à l’échelon mondial sur les corps présents à
 l’état de traces, les températures, le flux solaire et les aérosols.
 3. Les Parties à la Convention coopèrent, en tenant compte des besoins particuliers
 des pays en développement, pour promouvoir la formation scientifique et technique
@@ -812,7 +819,6 @@ Dérivés de l’azote
 i) Protoxyde d’azote (N2O)
 La source principale de N2O est naturelle, mais les émissions artificielles deviennent de plus en plus importantes. Ce protoxyde est la source
 primaire des NOx stratosphériques, qui jouent un rôle capital en limitant la concentration de l’ozone dans la stratosphère;
-
 15
 
 0.814.02
@@ -823,12 +829,12 @@ ii)
 
 Peroxydes d’azote (NOx)
 Les sources au sol de NOx ne jouent un rôle primordial, directement,
-que dans les processus photochimiques au sein de la troposphère, et,
-indirectement, dans les processus photochimiques stratosphériques,
-alors que les injections de NOx à proximité de la tropopause peuvent
-modifier directement la quantité d’ozone dans la troposphère et la stratosphère.
+que dans les processus photochimiques au sein de la troposphère, et, indirectement, dans les processus photochimiques stratosphériques, alors
+que les injections de NOx à proximité de la tropopause peuvent modifier directement la quantité d’ozone dans la troposphère et la stratosphère.
 
 c)
+
+d)
 
 Dérivés du chlore
 i) Alcanes entièrement halogénés par exemple CCl4, CFCl3 (CFC–11),
@@ -840,9 +846,6 @@ ii) Alcanes partiellement halogénés
 par exemple CH3Cl, CHF2Cl (CFC–22) CH3CCl3, CHFCl2 (CFC–21)
 La source de CH3Cl est naturelle, alors que les autres alcanes partiellement halogénés mentionnés ci-dessus sont d’origine anthropogène. Ces
 gaz constituent aussi une source de ClOx stratosphériques.
-
-d)
-
 Dérivés du brome
 Alcanes entièrement halogénés
 par exemple CF3Br
@@ -857,14 +860,15 @@ Substances hydrogénées
 i) Hydrogène (H2)
 L’hydrogène est d’origine naturelle et anthropogène; il joue un rôle secondaire dans la photochimie de la stratosphère;
 ii) Eau (H2O)
-L’eau, qui est d’origine naturelle, joue un rôle essentiel dans la photochimie de la troposphère et de la stratosphère. Parmi les causes locales
-de présence de vapeur d’eau dans la stratosphère figurent l’oxydation
-du méthane et, dans une moindre mesure, celle de l’hydrogène.
+L’eau, qui est d’origine naturelle, joue un rôle essentiel dans la
+photochimie de la troposphère et de la stratosphère. Parmi les causes
+locales de présence de vapeur d’eau dans la stratosphère figurent
+l’oxydation du méthane et, dans une moindre mesure, celle de
+l’hydrogène.
 
 Protection de la couche d’ozone
 
 0.814.02
-
 Annexe II
 
 Echange de renseignements
@@ -964,7 +968,7 @@ existants concernant la protection de la couche d’ozone.
 
 Protection de la couche d’ozone
 
-Champ d’application de la Convention le 19 novembre 2001
+Champ d’application le 12 mai 2005
 Etats parties
 
 Ratification
@@ -972,10 +976,11 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
-Allemagne*
+Allemagne
 Angola
 Antigua-et-Barbuda
 Arabie saoudite
@@ -992,6 +997,7 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -1005,18 +1011,17 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine*
-Hong Kong
-Macao
+Chine
+Hong Konga
+Macaob
 Chypre
 Colombie
-Comores
+Communauté économique
 CE/CEE/UE*
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
+Comores
 
+17 juin
+2004 A
 15 janvier
 1990 A
 8 octobre
@@ -1027,19 +1032,19 @@ Corée (Sud)
 17 mai
 2000 A
 3 décembre 1992 A
-1993 A
 1er mars
+1993 A
 18 janvier
 1990
-1999 A
 1er octobre
+1999 A
 16 septembre 1987 A
 19 août
 1987
 12 juin
 1996 A
-1993 A
 1er avril
+1993 A
 27 avril
 1990 A
 2 août
@@ -1052,8 +1057,10 @@ Corée (Sud)
 1988
 6 juin
 1997 A
-1993 A
 1er juillet
+1993 A
+23 août
+2004 A
 3 octobre
 1994 A
 1er septembre 1993 S
@@ -1086,17 +1093,10 @@ Corée (Sud)
 1992 A
 16 juillet
 1990 A
-31 octobre
-1994 A
 17 octobre
 1988
-16 novembre 1994 A
-30 novembre 1994 A
-24 janvier
-1995 A
-27 février
-1992 A
 
+15 septembre
 15 avril
 6 janvier
 18 janvier
@@ -1117,6 +1117,7 @@ Corée (Sud)
 15 janvier
 4 septembre
 29 septembre
+21 novembre
 1er janvier
 6 mars
 3 mars
@@ -1135,13 +1136,9 @@ Corée (Sud)
 20 décembre
 26 août
 14 octobre
-29 janvier
 15 janvier
-14 février
-28 février
-24 avril
-27 mai
 
+2004
 1990
 2000
 1993
@@ -1162,6 +1159,7 @@ Corée (Sud)
 1989
 1997
 1993
+2004
 1995
 1992
 1992
@@ -1180,12 +1178,16 @@ Corée (Sud)
 1999
 1992
 1990
-1995
 1989
+
+31 octobre
+
+29 janvier
+
 1995
-1995
-1995
-1992
+
+1994 A
+
 19
 
 0.814.02
@@ -1197,6 +1199,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -1208,6 +1214,7 @@ Egypte
 El Salvador
 Emirats arabes unis
 Equateur
+Erythrée
 Espagne
 Estonie
 Etats-Unis
@@ -1224,10 +1231,12 @@ Grenade
 Guatemala
 Guinée
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
@@ -1235,14 +1244,11 @@ Indonésie
 Iran
 Irlande
 Islande
-Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kenya
 
+16 novembre
+30 novembre
+24 janvier
+27 février
 30 juillet
 5 avril
 21 septembre
@@ -1254,6 +1260,7 @@ Kenya
 2 octobre
 22 décembre
 10 avril
+10 mars
 25 juillet
 17 octobre
 27 août
@@ -1270,10 +1277,12 @@ Kenya
 11 septembre
 25 juin
 17 août
+12 novembre
 12 août
 29 mars
 14 octobre
 4 mai
+22 décembre
 11 mars
 17 juin
 18 mars
@@ -1281,18 +1290,15 @@ Kenya
 3 octobre
 15 septembre
 29 août
-30 juin
-19 septembre
-31 mars
-30 septembre
-31 mai
-26 août
-9 novembre
 
 20
 
 Entrée en vigueur
 
+1994 A
+1994 A
+1995 A
+1992 A
 1991 A
 1993 A
 1992 S
@@ -1304,6 +1310,7 @@ Entrée en vigueur
 1992 A
 1989 A
 1990 A
+2005 A
 1988 A
 1996 A
 1986
@@ -1320,10 +1327,12 @@ Entrée en vigueur
 1987 A
 1992 A
 1988 A
+2002 A
 1993 A
 2000 A
 1993 A
 1988 A
+2003 A
 1993 A
 1993 A
 1991 A
@@ -1331,14 +1340,11 @@ Entrée en vigueur
 1990 A
 1988 A
 1989 A
-1992 A
-1988
-1993 A
-1988 A
-1989 A
-1998 A
-1988 A
 
+14 février
+28 février
+24 avril
+27 mai
 28 octobre
 4 juillet
 8 octobre
@@ -1350,6 +1356,7 @@ Entrée en vigueur
 31 décembre
 22 mars
 9 juillet
+8 juin
 23 octobre
 15 janvier
 22 septembre
@@ -1366,10 +1373,12 @@ Entrée en vigueur
 22 septembre
 23 septembre
 15 novembre
+10 février
 10 novembre
 27 juin
 12 janvier
 22 septembre
+21 mars
 9 juin
 15 septembre
 16 juin
@@ -1377,14 +1386,11 @@ Entrée en vigueur
 1er janvier
 14 décembre
 27 novembre
-28 septembre
-18 décembre
-29 juin
-29 décembre
-29 août
-24 novembre
-7 février
 
+1995
+1995
+1995
+1992
 1991
 1993
 1991
@@ -1396,6 +1402,7 @@ Entrée en vigueur
 1992
 1990
 1990
+2005
 1988
 1997
 1988
@@ -1412,23 +1419,18 @@ Entrée en vigueur
 1988
 1992
 1988
+2003
 1993
 2000
 1994
 1988
+2004
 1993
 1993
 1991
 1992
 1991
 1988
-1989
-1992
-1988
-1993
-1988
-1989
-1998
 1989
 
 0.814.02
@@ -1440,6 +1442,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kenya
 Kirghizistan
 Kiribati
 Koweït
@@ -1475,17 +1484,17 @@ Népal
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège*
-Nouvelle-Zélande*
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Palaos
+Nouvelle-Zélandec
 
+30 juin
+19 septembre
+31 mars
+30 septembre
+31 mai
+26 août
+9 novembre
 31 mai
 7 janvier
 23 novembre
@@ -1521,19 +1530,19 @@ Palaos
 5 mars
 9 octobre
 31 octobre
+22 décembre
 23 septembre
 2 juin
-30 juin
-24 juin
-18 mai
-18 décembre
-13 février
-27 octobre
-3 décembre
-29 mai
 
 Entrée en vigueur
 
+1992 A
+1988
+1993 A
+1988 A
+1989 A
+1998 A
+1988 A
 2000 A
 1993 A
 1992 A
@@ -1569,17 +1578,20 @@ Entrée en vigueur
 1993 A
 1992 A
 1988 A
+2003 A
 1986
 1987
-1999 A
-1988 A
-1993 A
-1992 A
-1989 A
-1992 A
-1992 A
-2001 A
 
+28 septembre 1992
+18 décembre 1988
+29 juin
+1993
+29 décembre 1988
+29 août
+1989
+24 novembre 1998
+7 février
+1989
 29 août
 2000
 7 avril
@@ -1640,23 +1652,10 @@ Entrée en vigueur
 1993
 29 janvier
 1989
+21 mars
+2004
 22 septembre 1988
 22 septembre 1988
-28 septembre 1999
-22 septembre 1988
-16 août
-1993
-18 mars
-1993
-14 mai
-1989
-25 janvier
-1993
-3 mars
-1993
-27 août
-2001
-
 21
 
 0.814.02
@@ -1668,7 +1667,27 @@ Protection de l’équilibre écologique
 Ratification
 Adhésion (A)
 
+Oman
+30 juin
+Ouganda
+24 juin
+Ouzbékistan
+18 mai
+Pakistan
+18 décembre
+Palaos
+29 mai
+Panama
+13 février
+Papouasie-Nouvelle-Guinée
+27 octobre
+Paraguay
+3 décembre
 Pays-Bas*
+28 septembre
+Antilles néerlandaises
+28 septembre
+Aruba
 28 septembre
 Pérou
 7 avril
@@ -1688,63 +1707,55 @@ République tchèque
 30 septembre
 Roumanie
 27 janvier
-Royaume-Uni
 15 mai
-Jersey, Ile de Man,
+Royaume-Uni
+Akrotiri et Dhekelia,
 Anguilla, Bermudes,
-Territoire de l’Antarctique
+Gibraltar, Iles Cayman,
+Iles Falkland et dépendances,
+Ile de Man, Iles Pitcairn
+(Henderson, Ducie et Oeno),
+Iles Turques et Caïques,
+Iles Vierges britanniques,
+Jersey, Montserrat,
+Sainte-Hélène et dépendances, Territoire antarctique
 britannique, Territoire
 britannique de l’Océan
-indien, Iles Vierges
-britanniques, Iles Cayman,
-Iles Falkland et
-dépendances, Gibraltar,
-Montserrat,
-Iles Pitcairn, Henderson,
-Ducie et Oeno, Sainte-Hélène
-et dépendances, Iles Turques
-et Caïques, zones de
-souveraineté du
-Royaume-Uni
 15 mai
-d’Akrotiri et de Dhekelia
-dans l’Ile de Chypre
+indien,
 Guernesey
 30 août
 Russie
 18 juin
 Rwanda
 11 octobre
-Sainte-Lucie
-28 juillet
 Saint-Kitts-et-Nevis
 10 août
-Saint-Vincent-et-les
-Grenadines
-2 décembre
+Saint-Vincent-et-les Grenadines 2 décembre
+Sainte-Lucie
+28 juillet
 Samoa
 21 décembre
 Sao Tomé-et-Principe
 19 novembre
 Sénégal
 19 mars
-Seychelles
-6 janvier
-Sierra Leone
-29 août
-Singapour
-5 janvier
-Slovaquie
-28 mai
-Slovénie
-6 juillet
-Somalie
-1er août
-
+Serbie-et-Monténégro
+12 mars
 22
 
 Entrée en vigueur
 
+1999 A
+1988 A
+1993 A
+1992 A
+2001 A
+1989 A
+1992 A
+1992 A
+1988
+1988
 1988
 1989
 1991
@@ -1757,6 +1768,16 @@ Entrée en vigueur
 1993 A
 1987
 
+28 septembre
+22 septembre
+16 août
+18 mars
+27 août
+14 mai
+25 janvier
+3 mars
+27 décembre
+27 décembre
 27 décembre
 6 juillet
 15 octobre
@@ -1769,6 +1790,16 @@ Entrée en vigueur
 27 avril
 22 septembre
 
+1999
+1988
+1993
+1993
+2001
+1989
+1993
+1993
+1988
+1988
 1988
 1989
 1991
@@ -1782,61 +1813,40 @@ Entrée en vigueur
 1988
 
 1987
-
-22 septembre
-
-1988
-
 1990
 1986
 2001 A
+1992 A
+1996 A
 1993 A
 1992 A
+2001 A
+1993 A
+2001 S
 
+22 septembre
 30 août
 22 septembre
 9 janvier
-26 octobre
 8 novembre
-
-1990
-1988
-2002
-1993
-1992
-
-1996 A
-1992 A
-2001 A
-1993 A
-1993 A
-2001 A
-1989 A
-1993 S
-1992 S
-2001 A
-
 2 mars
+26 octobre
 21 mars
 17 février
 17 juin
-6 avril
-27 novembre
-5 avril
-1er janvier
-25 juin
-30 octobre
+27 avril
 
+1988
+1990
+1988
+2002
+1992
 1997
+1993
 1993
 2002
 1993
-1993
-2001
-1989
-1993
-1991
-2001
+1992
 
 0.814.02
 
@@ -1849,6 +1859,12 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
 Soudan
 Sri Lanka
 Suède*
@@ -1873,10 +1889,21 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
-Yougoslavie
 Zambie
 Zimbabwe
 
+6 janvier
+1993 A
+29 août
+2001 A
+5 janvier
+1989 A
+28 mai
+1993 S
+6 juillet
+1992 S
+2001 A
+1er août
 29 janvier
 1993 A
 15 décembre 1989 A
@@ -1915,12 +1942,16 @@ Zimbabwe
 1994 A
 21 février
 1996 A
-12 mars
-2001 S
 24 janvier
 1990 A
 3 novembre 1992 A
 
+6 avril
+27 novembre
+5 avril
+1er janvier
+25 juin
+30 octobre
 29 avril
 15 mars
 22 septembre
@@ -1945,12 +1976,22 @@ Zimbabwe
 30 novembre
 26 avril
 21 mai
-27 avril
 24 avril
 1er février
 
 *
+a
 
+b
+
+c
+
+1993
+2001
+1989
+1993
+1991
+2001
 1993
 1990
 1988
@@ -1975,24 +2016,22 @@ Zimbabwe
 1988
 1994
 1996
-1992
 1990
 1993
 
 Déclarations, voir ci-après.
-
-Déclarations
-Chine
-Du 15 mai 1987 au 30 juin 1997, la Convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
-juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de
-la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin
-1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er
-juillet 1997.
-Du 15 février 1994 au 19 décembre 1999, la Convention était applicable à Macao
-sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20
-décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 19 octobre
+Du 15 mai 1987 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 15 fév. 1994 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
+est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la Convention est également
+applicable à la RAS Macao à partir du 20 déc. 1999.
+A la date de l’adhésion de Nioué et des Iles Cook à la Convention, la déclaration
+territoriale de la Nouvelle-Zélande est devenue caduque.
 
 23
 
@@ -2000,32 +2039,25 @@ République populaire de Chine. En vertu de la déclaration chinoise du 19 octob
 
 Protection de l’équilibre écologique
 
-1999, la Convention est également applicable à la RAS Macao à partir du 20
-décembre 1999.
+Déclarations
 Finlande
-En référence à l’article 11, paragraphe 3, de la convention, la Finlande déclare
-qu’elle accepte comme obligatoires les deux modes de règlement des différends qui
-ont été prévus.
+En référence à l’art. 11, par. 3, de la convention, la Finlande déclare qu’elle accepte
+comme obligatoires les deux modes de règlement des différends qui ont été prévus.
 Norvège
 La Norvège accepte de considérer comme obligatoires les modes de règlement des
-différends décrits dans les alinéas a) et b) du paragraphe 3 de l’article 11 de la convention:
+différends décrits dans les al. a) et b) du par. 3 de l’art. 11 de la convention:
 a)
 
-l’arbitrage conformément à la procédure qui sera adoptée per la Conférence
+l’arbitrage conformément à la procédure qui sera adoptée par la Conférence
 des Parties à sa première session ordinaire ou
 
 b)
 
 soumission du différend à la Cour internationale de Justice.
 
-Nouvelle-Zélande
-La convention est applicable également aux Iles Cook et à Nioué.
 Pays-Bas
-La convention est applicable au Royaume en Europe, aux Antilles néerlandaises et à
-Aruba.
-Conformément à l’article 11, paragraphe 3, de la convention, le Royaume des PaysBas accepte de considérer comme obligatoires pour le règlement d’un différend non
-résolu conformément à l’article 11, paragraphe 1 ou paragraphe 2, de la convention
-les deux modes de règlement des différends ci-après:
+Conformément à l’art. 11, par. 3, de la convention, le Royaume des Pays-Bas accepte de considérer comme obligatoires pour le règlement d’un différend non résolu
+conformément à l’art. 11, par. 1 ou par. 2, de la convention les deux modes de règlement des différends ci-après:
 a)
 
 l’arbitrage conformément à la procédure qui sera adoptée par la Conférence
@@ -2037,14 +2069,18 @@ la soumission du différend à la Cour internationale de Justice.
 
 Suède
 La Suède accepte de considérer comme obligatoire le mode de règlement ci-après:
-Soumission du différend à la Cour internationale de Justice (article 11, paragraphe 3
-b).
+Soumission du différend à la Cour internationale de Justice (art. 11, par. 3 b).
 Le Gouvernement suédois a toutefois l’intention de considérer également comme
 obligatoire le mode de règlement ci-après:
-Arbitrage, conformément à la procédure qui sera adoptée par la Conférence des Parties, à sa première session ordinaire (article 11, paragraphe 3 a).
+Arbitrage, conformément à la procédure qui sera adoptée par la Conférence des Parties, à sa première session ordinaire (art. 11, par. 3 a).
 La Suède attendra toutefois pour faire une déclaration sur ce dernier point que la
 procédure d’arbitrage ait été adoptée par la Conférence des Parties, à sa première
 session ordinaire.
+Communauté économique européenne
+1. Au nom de la Communauté économique européenne, il est déclaré, par ces présentes, que ladite Communauté peut accepter l’arbitrage comme un mode de règlement dans les conditions de la Convention de Vienne pour la protection de la couche
+d’ozone.
+Elle ne peut accepter la soumission d’aucun différend à la Cour internationale de
+justice.
 
 24
 
@@ -2052,14 +2088,8 @@ Protection de la couche d’ozone
 
 0.814.02
 
-Communauté économique européenne
-1. Au nom de la Communauté économique européenne, il est déclaré, par ces présentes, que ladite Communauté peut accepter l’arbitrage comme un mode de règlement dans les conditions de la Convention de Vienne pour la protection de la couche
-d’ozone.
-Elle ne peut accepter la soumission d’aucun différend à la Cour internationale de
-justice.
 2. Compte tenu des procédures habituelles de la Communauté européenne, la participation financière de la Communauté à la Convention de Vienne pour la protection
-de la couche d’ozone et au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone ne peut entraîner pour la Communauté des dépenses
-autres que celles relatives aux frais administratifs, ces dépenses ne pouvant dépasser
+de la couche d’ozone et au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone ne peut entraîner pour la Communauté des dépenses autres que celles relatives aux frais administratifs, ces dépenses ne pouvant dépasser
 2,5 pour cent du total des frais administratifs.
 
 25
