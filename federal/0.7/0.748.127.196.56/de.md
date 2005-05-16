@@ -4,8 +4,8 @@ sr: "0.748.127.196.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/34"
 title: "Abkommen vom 11. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Katar über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "2002-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/34/20020530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-34-20020530-de-pdf-a.pdf"
+version: "2005-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/34/20050517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-34-20050517-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ und dem Staat Katar über den Luftlinienverkehr
 Abgeschlossen am 11. Juli 1995
 In Kraft getreten durch Notenaustausch am 30. Mai 2002
 
-(Stand am 18. Januar 2005)
+(Stand am 21. Juni 2005)
 
 Da die Schweiz
 und
@@ -235,9 +235,9 @@ Art. 6
 
 Bezeichnung und Betriebsbewilligung
 
-1. Jede Vertragspartei hat das Recht, ein Luftverkehrsunternehmen für den Betrieb
-der vereinbarten Linien zu bezeichnen. Diese Bezeichnung ist Gegenstand einer
-schriftlichen Anzeige zwischen den Luftfahrtbehörden der beiden Vertragsparteien.
+1.7 Jede Vertragspartei hat das Recht, bis zu zwei Luftverkehrsunternehmen für den
+Betrieb der vereinbarten Linien zu bezeichnen. Diese Bezeichnung ist Gegenstand
+einer schriftlichen Anzeige zwischen den Luftfahrtbehörden der beiden Vertragsparteien.
 2. Die Luftfahrtbehörden, die die Anzeige der Bezeichnung erhalten haben, erteilen
 unter Vorbehalt der Bestimmungen der Absätze 3 und 4 dieses Artikels dem von der
 anderen Vertragspartei bezeichneten Unternehmen ohne Verzug die notwendige
@@ -255,19 +255,23 @@ liegen.
 kann das bezeichnete Unternehmen jederzeit die vereinbarten Linien betreiben,
 vorausgesetzt, dass Tarife in Übereinstimmung mit den Bestimmungen des Artikels
 13 dieses Abkommens aufgestellt und in Kraft sind.
+
+7
+
+Fassung gemäss der Änd. vom 9. Nov. 1998, in Kraft seit 17. Mai 2005
+(AS 2005 2456).
+
+5
+
+0.748.127.196.56
 Art. 7
+
+Luftfahrt
 
 Widerruf und Aufhebung der Betriebsbewilligung
 
 1. Jede Vertragspartei hat das Recht, eine Betriebsbewilligung für die Ausübung der
 in Artikel 2 dieses Abkommens festgelegten Rechte durch das bezeichnete Unternehmen der anderen Vertragspartei zu widerrufen oder vorübergehend aufzuheben
-
-5
-
-0.748.127.196.56
-
-Luftfahrt
-
 oder die Ausübung dieser Rechte Bedingungen zu unterstellen, die sie als nötig
 erachtet,
 a)
@@ -299,7 +303,70 @@ sind, von der anderen Vertragspartei als gültig anerkannt.
 2. Jede Vertragspartei behält sich indessen das Recht vor, für den Verkehr über
 ihrem eigenen Gebiet die von der anderen Vertragspartei oder von einem anderen
 Staat ihren eigenen Staatsangehörigen ausgestellten oder anerkannten Fähigkeitszeugnisse und Ausweise nicht als gültig anzuerkennen.
+Art. 8bis 8
+
+Technische Sicherheit
+
+1. Jede Vertragspartei kann jederzeit Beratungen über die von der anderen Vertragspartei aufrechterhaltenen Sicherheitsnormen bezüglich Besatzungen, Luftfahrzeugen und den Betrieb der Luftfahrzeuge verlangen. Solche Beratungen müssen
+innerhalb von dreissig (30) Tagen nach Erhalt des Gesuchs stattfinden.
+2. Stellt eine Vertragspartei nach solchen Beratungen fest, dass die andere Vertragspartei die Sicherheitsstandards in irgendeinem Bereich, welche den Mindestanforderungen den zu dieser Zeit aufgrund des Übereinkommens festgelegten Standards entsprechen, nicht wirksam aufrechterhält und vollzieht, wird die erste
+Vertragspartei der anderen Vertragspartei diese Feststellungen und die notwendigen
+Schritte zur Erfüllung dieser Mindeststandards bekannt gegeben, und diese andere
+8
+
+6
+
+Eingefügt durch die Änd. vom 9. Nov. 1998, in Kraft seit 17. Mai 2005
+(AS 2005 2456).
+
+Luftlinienverkehr - Abk. mit Katar
+
+0.748.127.196.56
+
+Vertragspartei hat geeignete Massnahmen zu ergreifen. Unterlässt es die andere
+Vertragspartei, geeignete Massnahmen innerhalb von fünfzehn (15) Tagen oder
+einer länger vereinbarter Zeitspanne zu ergreifen, berechtigt dies, Artikel 7 dieses
+Abkommens anzuwenden.
+3. Ungeachtet der in Artikel 33 des Übereinkommens festgelegten Pflichten wird
+vereinbart, dass jedes Luftfahrzeug, das von einem Unternehmen oder von Unternehmen einer Vertragspartei für Dienste von und nach dem Gebiet der anderen
+Vertragspartei betrieben wird, während es sich im Gebiet dieser anderen Vertragspartei aufhält, von den ermächtigten Vertretern dieser anderen Vertragspartei an
+Bord oder um das Luftfahrzeug herum bezüglich der Gültigkeit der Luftfahrzeugdokumente und der Ausweise der Besatzung sowie dem sichtbaren Zustand des
+Luftfahrzeuges und seiner Ausrüstung überprüft werden kann (in diesem Artikel
+«Rampinspektion» genannt), vorausgesetzt, dass die Überprüfung keine ungebührliche Verzögerung mit sich bringt.
+4. Wenn eine solche Rampinspektion oder mehrere solche Rampinspektionen
+Anlass zu ernsten Bedenken geben, dass
+a)
+
+ein Luftfahrzeug oder der Betrieb eines Luftfahrzeuges nicht nach den im
+Übereinkommen aufgestellten Mindestanforderungen betrieben wird, oder
+
+b)
+
+ein Mangel an tatsächlichem Unterhalt und am Vollzug der im Übereinkommen aufgestellten Sicherheitsanforderungen besteht,
+
+steht es der Vertragspartei, welche die Inspektion ausführt, in Übereinstimmung mit
+Artikel 33 des Übereinkommens frei anzunehmen, dass die Anforderungen, unter
+welchen die Zeugnisse oder Ausweise für dieses Luftfahrzeug oder für die Besatzung dieses Luftfahrzeuges ausgestellt oder anerkannt worden sind oder die Anforderungen, unter welchen dieses Luftfahrzeug betrieben wird, nicht den Mindestanforderungen entsprechen oder höher sind als diejenigen, welche in Übereinstimmung mit dem Übereinkommen aufgestellt sind.
+5. Für den Fall, dass der Zutritt für eine Rampinspektion eines Luftfahrzeuges, das
+von einem Unternehmen oder Unternehmen einer Vertragspartei in Übereinstimmung mit dem vorstehenden Absatz 3 hiervor betrieben wird, von Vertretern dieses
+Unternehmens oder von Unternehmen verweigert wird, steht es der anderen Vertragspartei frei anzunehmen, dass ernsthafte Bedenken der im vorstehenden Absatz 4
+hiervor erwähnten Art vorhanden sind und die in diesem Absatz vorgesehenen
+Schlussfolgerungen ziehen.
+6. Jede Vertragspartei behält sich vor, die Betriebsbewilligung eines Unternehmens
+oder von Unternehmen der anderen Vertragspartei sofort vorübergehend aufzuheben
+oder abzuändern, wenn die erste Vertragspartei aufgrund einer Rampinspektion,
+einer Beratung oder anderweitig zum Schluss kommt, dass dringende Massnahmen
+für die Sicherheit des Flugbetriebes erforderlich sind.
+7. Alle in Übereinstimmung mit den vorstehenden Absätzen 2 oder 6 von einer
+Vertragspartei ergriffenen Massnahmen werden aufgehoben, sobald die Gründe,
+welche die Massnahmen ausgelöst haben, nicht mehr gegeben sind.
+
+7
+
+0.748.127.196.56
 Art. 9
+
+Luftfahrt
 
 Befreiung von Abgaben und Gebühren
 
@@ -311,9 +378,6 @@ allen Abgaben oder Gebühren befreit, vorausgesetzt, dass diese Ausrüstung und
 diese Vorräte an Bord der Luftfahrzeuge bleiben, bis sie wieder ausgeführt werden.
 2. Von den gleichen Abgaben und Gebühren, ausgenommen das Entgelt für
 erbrachte Dienstleistungen, sind ebenfalls befreit:
-
-6
-
 a)
 
 die Bordvorräte, die im Gebiet einer Vertragspartei innerhalb der von den
@@ -326,11 +390,7 @@ b)
 die Ersatzteile und die ordentliche Bordausrüstung, die in das Gebiet einer
 der Vertragsparteien für den Unterhalt oder die Instandsetzung der auf internationalen Linien eingesetzten Luftfahrzeuge eingeführt werden;
 
-Luftlinienverkehr - Abk. mit Katar
-
 c)
-
-0.748.127.196.56
 
 die Treib- und Schmierstoffe, die für die Versorgung der Luftfahrzeuge
 bestimmt sind, die durch das Unternehmen der anderen Vertragspartei auf
@@ -361,6 +421,13 @@ Benützungsgebühren
 die sie dem bezeichneten Unternehmen der anderen Vertragspartei auferlegt oder die
 sie durch ihre zuständigen Behörden auferlegen lässt, gerecht und vernünftig sind.
 Sie beruhen auf gesunden Wirtschaftlichkeitsgrundsätzen.
+
+8
+
+Luftlinienverkehr - Abk. mit Katar
+
+0.748.127.196.56
+
 2. Gebühren für die Benützung von Flughäfen, von Flugsicherungseinrichtungen
 oder Dienstleistungen, die eine Vertragspartei dem bezeichneten Unternehmen der
 anderen Vertragspartei zur Verfügung stellt, sind nicht höher als diejenigen, welche
@@ -378,12 +445,6 @@ Behörden jeder Vertragspartei lassen den Vertretungen des bezeichneten Unterneh
 3. In Übereinstimmung mit den nationalen Gesetzen und Verordnungen räumt jede
 Vertragspartei dem bezeichneten Unternehmen der anderen Vertragspartei das Recht
 ein, sich am Verkauf von Beförderungsscheinen in ihrem Gebiet unmittelbar oder
-7
-
-0.748.127.196.56
-
-Luftfahrt
-
 mittels Agenten zu beteiligen. Jedes Unternehmen ist berechtigt, solche Beförderungsscheine zu verkaufen, und jedermann kann solche Beförderungsscheine in der
 Währung jenes Gebietes oder in frei konvertierbaren Währungen anderer Staaten
 erwerben.
@@ -404,6 +465,13 @@ jeder Linie und der Tarife, die von anderen Luftverkehrsunternehmen angewandt
 werden, in Betracht zu ziehen sind.
 2. Die in Absatz 1 dieses Artikels erwähnten Tarife werden wenn möglich in gegenseitigem Einvernehmen von den bezeichneten Unternehmen der beiden Vertragsparteien und nach Beratung mit den anderen Luftverkehrsunternehmen, die ganz
 oder teilweise dieselbe Strecke befliegen, festgesetzt. Die bezeichneten Unternehmen haben dafür soweit als möglich das Tariffestsetzungsverfahren der internationalen Organisation anzuwenden, die in diesem Sachgebiet Vorschläge ausarbeitet.
+
+9
+
+0.748.127.196.56
+
+Luftfahrt
+
 3. Die so festgesetzten Tarife sind den Luftfahrtbehörden der anderen Vertragspartei mindestens sechzig Tage vor dem für ihr Inkrafttreten vorgesehenen Zeitpunkt
 zur Genehmigung zu unterbreiten. In besonderen Fällen kann diese Frist unter
 Vorbehalt der Zustimmung der genannten Behörden verkürzt werden. Wenn weder
@@ -416,13 +484,6 @@ sich die Luftfahrtbehörden der beiden Vertragsparteien bemühen, den Tarif in g
 von dreissig Tagen beginnen, nachdem feststeht, dass sich die bezeichneten Unternehmen über einen Tarif nicht einigen können, oder nachdem die Luftfahrtbehörden
 einer Vertragspartei den Luftfahrtbehörden der anderen Vertragspartei nicht Nichtgenehmigung der Tarife bekannt gegeben haben.
 5. Kommt dieses Einvernehmen nicht zustande, so wird die Meinungsverschiedenheit dem in Artikel 17 dieses Abkommens vorgesehenen Verfahren unterworfen.
-
-8
-
-Luftlinienverkehr - Abk. mit Katar
-
-0.748.127.196.56
-
 6. Ein bereits festgesetzter Tarif bleibt in Kraft, bis ein neuer Tarif in Übereinstimmung mit den Bestimmungen dieses Artikels oder des Artikels 17 dieses Abkommens festgesetzt worden ist, jedoch höchstens während zwölf Monaten von dem Tag
 an, an dem die Luftfahrtbehörden einer Vertragspartei die Genehmigung verweigert
 haben.
@@ -448,7 +509,14 @@ Statistische Angaben
 Die Luftfahrtbehörden der Vertragsparteien übermitteln einander auf Verlangen
 periodische Statistiken oder andere entsprechende Auskünfte über den Verkehr auf
 den vereinbarten Linien.
+
+10
+
+Luftlinienverkehr - Abk. mit Katar
+
 Art. 16
+
+0.748.127.196.56
 
 Beratungen
 
@@ -466,12 +534,6 @@ Verlangen einer Vertragspartei einem Schiedsgericht unterbreitet.
 die beiden Schiedsrichter bezeichnen einen Vorsitzenden, der Angehöriger eines
 dritten Staates sein muss. Wenn nach Ablauf von zwei Monaten, nachdem die eine
 der Vertragsparteien ihren Schiedsrichter bezeichnet hat, die andere Vertragspartei
-9
-
-0.748.127.196.56
-
-Luftfahrt
-
 den ihrigen nicht bezeichnet, oder wenn sich im Laufe des Monats, der der Bezeichnung des zweiten Schiedsrichters folgt, die beiden Schiedsrichter über die Wahl des
 Vorsitzenden nicht einig werden, kann jede Vertragspartei den Präsidenten oder
 Vizepräsidenten des Rates der Internationalen Zivilluftfahrt-Organisation, wer
@@ -494,7 +556,13 @@ der Vertragsparteien vereinbart werden und treten sofort in Kraft.
 abgeschlossen wird, das beide Vertragsparteien bindet, wird dieses Abkommen
 derart geändert, dass es mit den Bestimmungen eines solchen Übereinkommens
 übereinstimmt.
+
+11
+
+0.748.127.196.56
 Art. 19
+
+Luftfahrt
 
 Kündigung
 
@@ -512,14 +580,7 @@ Art. 20
 Hinterlegung bei der Internationalen Zivilluftfahrt-Organisation
 
 Dieses Abkommen und spätere Änderungen werden bei der Internationalen Zivilluftfahrt-Organisation hinterlegt.
-
-10
-
-Luftlinienverkehr - Abk. mit Katar
-
 Art. 21
-
-0.748.127.196.56
 
 Inkrafttreten
 
@@ -541,11 +602,11 @@ Rudolf Staub
 
 Abdallah Saleh al Manee
 
-11
+12
 
 0.748.127.196.56
 
-Luftfahrt
+Luftlinienverkehr - Abk. mit Katar
 
 Anhang
 
@@ -602,4 +663,10 @@ jedes bezeichnete Unternehmen jeden andern Punkt unter der Bedingung bedienen,
 dass zwischen diesen Punkten und dem Gebiet der anderen Vertragspartei keine
 Verkehrsrechte ausgeübt werden.
 
-12
+13
+
+0.748.127.196.56
+
+14
+
+Luftfahrt

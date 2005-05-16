@@ -4,8 +4,8 @@ sr: "0.748.127.196.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/34"
 title: "Accordo dell' 11 luglio 1995 tra la Confederazione Svizzera e lo Stato del Qatar concernente il traffico aereo di linea (con all.)"
 lang: "it"
-version: "2002-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/34/20020530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-34-20020530-it-pdf-a.pdf"
+version: "2005-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/34/20050517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-34-20050517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ concernente il traffico aereo di linea
 Concluso l’11 luglio 1995
 Entrato in vigore mediante scambio di note il 30 maggio 2002
 
-(Stato 18 gennaio 2005)
+(Stato 21 giugno 2005)
 
 Considerando che la Svizzera
 e
@@ -76,7 +76,8 @@ d.
 il termine «tariffa» indica il prezzo per il trasporto dei passeggeri, dei bagagli
 e delle merci e le condizioni di applicazione, comprese le provvigioni e altre
 rimunerazioni supplementari per l’emissione o la vendita di titoli di trasporto,
-eccettuate le rimunerazioni e condizioni inerenti al trasporto degli invii postali.
+eccettuate le rimunerazioni e condizioni inerenti al trasporto degli invii
+postali.
 
 2. L’Allegato è parte integrante del presente Accordo. Salvo che una disposizione
 contraria non lo preveda espressamente, qualsiasi riferimento all’Accordo concerne
@@ -159,7 +160,8 @@ alle esigenze di una gestione economica dei servizi convenuti.
 
 5. Nessuna delle Parti ha il diritto di porre unilateralmente restrizioni all’esercizio
 dell’impresa designata dell’altra Parte, salvo secondo quanto previsto dal presente
-Accordo e dal suo Allegato o a condizioni uniformi quali quelle previste dalla Convenzione.
+Accordo e dal suo Allegato o a condizioni uniformi quali quelle previste dalla
+Convenzione.
 Art. 4
 
 Applicazione di leggi e regolamenti
@@ -247,8 +249,9 @@ Art. 6
 
 Designazione e autorizzazione d’esercizio
 
-1. Ciascuna Parte ha il diritto di designare un’impresa di trasporti aerei per l’esercizio
-dei servizi convenuti. La designazione è notificata per scritto fra le autorità aeronautiche delle due Parti.
+1.7 Ciascuna Parte ha il diritto di designare fino a due imprese di trasporti aerei per
+l’esercizio dei servizi convenuti. La designazione è notificata per scritto fra le autorità
+aeronautiche delle due Parti.
 2. Fatte salve le disposizioni dei numeri 3 e 4 del presente articolo, le autorità
 aeronautiche che hanno ricevuto la notifica accordano senza indugio all’impresa
 designata dall’altra Parte la necessaria autorizzazione d’esercizio.
@@ -291,6 +294,10 @@ prescritte nel presente Accordo.
 presente articolo risultassero necessari per evitare altre infrazioni a leggi e regolamenti, tale diritto può essere esercitato solamente dopo consultazione con l’altra
 Parte.
 
+7
+
+Nuovo testo giusta la mod. del 9 nov. 1998, in vigore dal 17 mag. 2005 (RU 2005 2465).
+
 5
 
 0.748.127.196.56
@@ -305,6 +312,70 @@ da una Parte sono riconosciuti dall’altra Parte durante la loro validità.
 2. Ciascuna Parte si riserva tuttavia il diritto di non riconoscere, per la circolazione
 sopra il proprio territorio, i brevetti di idoneità e le licenze rilasciati o convalidati ai
 suoi cittadini dall’altra Parte o da qualsiasi altro Stato.
+Art. 8bis8
+
+Sicurezza
+
+1. Ciascuna Parte può domandare consultazioni sulle norme di sicurezza nei settori
+relativi ai membri d’equipaggio, agli aeromobili o al loro esercizio tecnico adottate
+dall’altra Parte. Le consultazioni hanno luogo entro i trenta (30) giorni seguenti questa
+richiesta.
+2. Se, dopo siffatte consultazioni, una Parte constata che in uno qualunque di tali
+settori l’altra Parte non mantiene né applica efficacemente le norme di sicurezza
+corrispondenti almeno alle norme stabilite a tal momento in base alla Convenzione, la
+prima Parte deve informare l’altra su queste constatazioni e notificarle i passi ritenuti
+necessari per adempiere queste norme minime e l’altra Parte deve intraprendere
+adeguate misure per rimediarvi. Nel caso in cui l’altra Parte non prenda misure
+adeguate entro quindici (15) giorni o entro un termine più lungo convenuto, si applica
+l’articolo 7 del presente Accordo.
+3. Nonostante gli obblighi menzionati nell’articolo 33 della Convenzione è, convenuto che qualsiasi aeromobile esercitato dalla compagnia aerea o dalle compagnie
+aeree di una delle Parti sulle linee da o verso il territorio dell’altra Parte, durante il
+soggiorno su detto territorio può essere oggetto d’indagine da parte di rappresentanti
+autorizzati di quest’altra Parte. La verifica a bordo e nell’ambito dell’aeromobile
+(nell’articolo detta «ispezione dell’area di traffico») si riferisce alla validità dei
+certificati di navigabilità e delle licenze degli equipaggi nonché allo stato attuale
+dell’aeromobile e delle sue attrezzature e non può causare ritardi esagerati.
+4. Se una simile ispezione dell’area di traffico o una serie di simili ispezioni dà adito:
+a)
+
+a seri motivi di pensare che un aeromobile o l’esercizio di un aeromobile non
+corrisponde alle norme stabilite a tal momento in base alla Convenzione,
+oppure
+
+b)
+
+a seri motivi di temere che sussiste una lacuna nell’adozione e nell’esecuzione
+efficienti delle norme di sicurezza conformi alle esigenze della Convenzione,
+
+la Parte che effettua l’ispezione, in virtù dell’articolo 33 della Convenzione è libera di
+concludere che le esigenze in base alle quali sono stati rilasciati o riconosciuti il
+certificato di navigabilità o i brevetti di idoneità con riferimento all’aeromobile o al
+suo equipaggio, oppure che le esigenze in base alle quali l’aeromobile è esercitato,
+non corrispondono oppure superano le norme stabilite in base alla Convenzione.
+5. Nel caso in cui l’accesso a un aeromobile esercitato dalla compagnia aerea o dalle
+compagnie aeree di una Parte al fine di procedere a un’ispezione dell’area di traffico
+8
+
+6
+
+Introdotto dalla mod. del 9 nov. 1998, in vigore dal 17 mag. 2005 (RU 2005 2465).
+
+Traffico aereo di linea – Acc. con il Qatar
+
+0.748.127.196.56
+
+conformemente al summenzionato numero 3 sia negato da un rappresentante della o
+delle compagnie aeree, l’altra Parte è libera di desumere che sussistono seri motivi di
+preoccupazione, del genere di quelli ai quali è fatto riferimento nel summenzionato
+numero 4 e può trarne le conclusioni menzionate in quel numero.
+6. Ciascuna Parte si riserva di sospendere o di modificare subito temporaneamente
+l’autorizzazione d’esercizio di una compagnia aerea o delle compagnie aeree dell’altra Parte nel caso in cui una Parte giunga alla conclusione che, in seguito a
+un’ispezione dell’area di traffico, a una serie di ispezioni dell’area di traffico, a un
+negato accesso per un’ispezione dell’area di traffico, a una consultazione o altrimenti,
+sono necessarie misure urgenti per la sicurezza dell’esercizio di una compagnia aerea
+o delle compagnie aeree dell’altra Parte.
+7. Ogni misura adottata da una Parte in conformità con i menzionati numeri 2 e 6
+deve essere abolita non appena non sussistano più le ragioni alla base di tali misure.
 Art. 9
 
 Esonero da dazi e tasse
@@ -345,6 +416,13 @@ regolamenti doganali in vigore nel territorio di questa Parte.
 4. Le esenzioni previste dal presente articolo si applicano parimenti quando l’impresa
 designata di una Parte ha concluso accordi con una o più imprese sulla locazione o il
 trasferimento, sul territorio dell’altra Parte, di oggetti specificati nei numeri 1 e 2 del
+
+7
+
+0.748.127.196.56
+
+Aviazione
+
 presente articolo, a condizione che detta impresa o dette imprese beneficino anche di
 tali esenzioni di quest’altra Parte.
 Art. 10
@@ -354,13 +432,6 @@ Tasse di utilizzazione
 1. Ciascuna Parte si adopera affinché le tasse di utilizzazione, imposte o imponibili
 dalle sue autorità competenti all’impresa designata dell’altra Parte, siano eque e
 ragionevoli. Dette tasse si fondano sui principi di una sana economia.
-
-6
-
-Traffico aereo di linea – Acc. con il Qatar
-
-0.748.127.196.56
-
 2. Le tasse pagate per l’utilizzazione degli aeroporti e delle attrezzature e servizi di
 navigazione aerea, offerti da una delle Parti all’impresa designata dell’altra, non
 devono risultare superiori a quelle che devono essere pagate dagli aeromobili nazionali adibiti ad analoghi servizi internazionali regolari.
@@ -400,18 +471,17 @@ intesa fra le imprese designate delle due Parti e dopo consultazione delle altre
 di trasporti aerei che servono la stessa linea. Per quanto possibile, le imprese designate
 devono applicare a tal fine la procedura di fissazione delle tariffe definita
 dall’organismo internazionale che formula proposte in materia.
+8
+
+Traffico aereo di linea – Acc. con il Qatar
+
+0.748.127.196.56
+
 3. Le tariffe così fissate sono sottoposte all’approvazione delle autorità aeronautiche
 dell’altra Parte almeno sessanta giorni prima della data prevista per la loro entrata in
 vigore. Questo termine può essere ridotto in casi speciali, fatto salvo il consenso di
 dette autorità. Se nessuna delle autorità aeronautiche notifica la sua non approvazione
 entro trenta giorni dalla data di sottoposizione, le tariffe sono considerate approvate.
-
-7
-
-0.748.127.196.56
-
-Aviazione
-
 4. Se le imprese designate non sono in grado di giungere a un’intesa o se le autorità
 aeronautiche di una Parte non approvano le tariffe, le autorità aeronautiche delle due
 Parti si adoperano per allestire la tariffa di comune intesa. I negoziati cominciano
@@ -452,14 +522,12 @@ Consultazioni
 Ciascuna Parte può, in ogni momento, chiedere consultazioni in merito alla realizzazione, interpretazione, applicazione o modifica del presente Accordo. Dette consultazioni, che possono farsi tra autorità aeronautiche, devono iniziare entro sessanta
 giorni dalla data di ricezione della domanda da parte dell’altra Parte, salvo diverso
 accordo fra le Parti.
-
-8
-
-Traffico aereo di linea – Acc. con il Qatar
-
-Art. 17
+9
 
 0.748.127.196.56
+Art. 17
+
+Aviazione
 
 Composizione delle controversie
 
@@ -502,19 +570,19 @@ siano trascorsi dodici mesi dalla sua ricezione. Nel frattempo, può essere tutt
 revocata di comune intesa.
 3. Qualora l’altra Parte non attestasse di averla ricevuta, la notifica si reputa pervenuta quattordici giorni dopo che l’Organizzazione dell’aviazione civile internazionale
 ne ha ricevuto comunicazione.
-
-9
-
-0.748.127.196.56
 Art. 20
-
-Aviazione
 
 Registrazione presso l’Organizzazione dell’aviazione civile internazionale
 
 Il presente Accordo, e ogni ulteriore emendamento, saranno registrati presso
 l’Organizzazione dell’aviazione civile internazionale.
+10
+
+Traffico aereo di linea – Acc. con il Qatar
+
 Art. 21
+
+0.748.127.196.56
 
 Entrata in vigore
 
@@ -537,11 +605,11 @@ Rudolf Staub
 
 Abdallah Saleh al Manee
 
-10
+11
 
 0.748.127.196.56
 
-Traffico aereo di linea – Acc. con il Qatar
+Aviazione
 
 Allegato
 
@@ -594,10 +662,4 @@ liberamente e modificati da un periodo d’orario all’altro, ciascuna impresa 
 può servire qualsiasi punto, a condizione che non siano esercitati diritti di traffico fra
 detti punti e il territorio dell’altra Parte.
 
-11
-
-0.748.127.196.56
-
 12
-
-Aviazione
