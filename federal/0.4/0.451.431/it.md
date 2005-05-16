@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2003-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20031209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20031209-it-pdf-a.pdf"
+version: "2005-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20050517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20050517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 17 agosto 2004)
+(Stato 14 giugno 2005)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -706,7 +706,8 @@ e)
 
 i rapporti presentati in virtù dell’articolo 33, compresi i rapporti sull’applicazione della procedura di accordo preliminare dato con cognizione di causa.
 
-4. Le modalità di funzionamento del Centro di scambio d’informazioni sulla biosicurezza, compresi i suoi rapporti di attività, sono esaminate e decise dalla
+4. Le modalità di funzionamento del Centro di scambio d’informazioni sulla
+biosicurezza, compresi i suoi rapporti di attività, sono esaminate e decise dalla
 Conferenza delle Parti operante come riunione delle Parti al Protocollo nel corso
 della sua prima riunione, ed eventualmente sottoposte a ulteriori revisioni.
 Art. 21
@@ -1000,9 +1001,8 @@ Segretariato
 Segretariato del presente Protocollo.
 2. Il comma 1 dell’articolo 24 della Convenzione relativo alle funzioni del Segretariato si applica, mutatis mutandis, al presente Protocollo.
 3. Purché siano riconoscibili in modo distinto, i costi dei servizi del Segretariato
-afferenti al presente Protocollo vengono assunti dalle Parti al Protocollo. La
-Conferenza delle Parti operante come riunione delle parti al Protocollo decide, nel
-corso della sua prima riunione, le disposizioni finanziarie necessarie a tal fine.
+afferenti al presente Protocollo vengono assunti dalle Parti al Protocollo. La Conferenza delle Parti operante come riunione delle parti al Protocollo decide, nel corso
+della sua prima riunione, le disposizioni finanziarie necessarie a tal fine.
 Art. 32
 
 Rapporti con la Convenzione
@@ -1291,12 +1291,13 @@ manifestino;
 
 d)
 
-una valutazione del rischio globale che l’organismo vivente modificato provocherebbe in base alla valutazione delle probabilità che gli effetti negativi
-rilevati e le relative conseguenze si manifestino;
+una valutazione del rischio globale che l’organismo vivente modificato
+provocherebbe in base alla valutazione delle probabilità che gli effetti negativi rilevati e le relative conseguenze si manifestino;
 
 e)
 
-una raccomandazione nella quale si indichi se i rischi sono accettabili o controllabili, compresa, ove necessario, l’identificazione delle strategie per
+una raccomandazione nella quale si indichi se i rischi sono accettabili o
+controllabili, compresa, ove necessario, l’identificazione delle strategie per
 gestire tali rischi;
 
 f)
@@ -1351,33 +1352,41 @@ informazione relativa all’utilizzazione prevista: informazione relativa
 all’utilizzazione prevista dell’organismo vivente modificato, compresa ogni
 nuova utilizzazione diversa da quella dell’organismo ricevente o parentale;
 
-0.451.431
-
 Biosicurezza nella diversità biologica – Prot.
 
 h)
+
+0.451.431
 
 ambiente ricevente: informazione sull’ubicazione e le caratteristiche geografiche, climatiche ed ecologiche dell’ambiente ricevente potenziale, compresa
 l’informazione pertinente sulla diversità biologica ed i centri di origine
 all’interno dell’ambiente stesso.
 
-Campo di applicazione del protocollo il 24 maggio 2004
+25
+
+0.451.431
+
+Protezione della natura e del paesaggio
+
+Campo d'applicazione il 17 maggio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Albania
+Algeria
 Antigua e Barbuda
 Armenia
 Austria
+Azerbaigian
 Bahamas
 Bangladesh
 Barbados
 Belarus
 Belgio
 Belize
+Benin
 Bhutan
 Bolivia
 Botswana
@@ -1390,31 +1399,38 @@ Cipro
 Colombia
 Comunità europea
 (CE/UE/CEE)*
+Congo (Kinshasa)
 Corea (Nord)
 Croazia
 Cuba
-Danimarcaa
+Danimarca
+Dominica
 Ecuador
 Egitto
 El Salvador
+Eritrea
 Estonia
 Etiopia
 Figi
+Finlandia
 Francia
+Gambia
 Germania
 Ghana
-Giappone
-Gibuti
 
+8 febbraio
+5 agosto
 10 settembre
 30 aprile
 27 agosto
+1° aprile
 15 gennaio
 5 febbraio
 6 settembre
 26 agosto
 15 aprile
 12 febbraio
+2 marzo
 26 agosto
 22 aprile
 11 giugno
@@ -1426,15 +1442,19 @@ Gibuti
 5 dicembre
 20 maggio
 
+2005 A
+2004
 2003
 2004 A
 2002
+2005 A
 2004
 2004
 2002 A
 2002 A
 2004
 2004 A
+2005
 2002 A
 2002
 2002
@@ -1446,15 +1466,19 @@ Gibuti
 2003 A
 2003
 
+9 maggio
+3 novembre
 9 dicembre
 29 luglio
 11 settembre
+30 giugno
 14 aprile
 5 maggio
 11 settembre
 11 settembre
 14 luglio
 12 maggio
+31 maggio
 11 settembre
 11 settembre
 11 settembre
@@ -1466,15 +1490,19 @@ Gibuti
 4 marzo
 11 settembre
 
-2003
+2005
 2004
 2003
 2004
+2003
+2005
+2004
 2004
 2003
 2003
 2004
 2004
+2005
 2003
 2003
 2003
@@ -1487,58 +1515,67 @@ Gibuti
 2003
 
 27 agosto
+23 marzo
 29 luglio
 29 agosto
 17 settembre
 27 agosto
+13 luglio
 30 gennaio
 23 dicembre
 26 settembre
+10 marzo
 24 marzo
 9 ottobre
 5 giugno
+9 luglio
 7 aprile
+9 giugno
 20 novembre
 30 maggio
-21 novembre
-8 aprile
 
 2002
+2005 A
 2003
 2002
 2002
 2002
+2004 A
 2003
 2003
 2003
+2005 A
 2004
 2003
 2001
+2004
 2003
+2004
 2003
 2003 A
-2003 A
-2002 A
 
 11 settembre
+21 giugno
 27 ottobre
 11 settembre
 11 settembre
 11 settembre
+11 ottobre
 11 settembre
 22 marzo
 25 dicembre
+8 giugno
 22 giugno
 7 gennaio
 11 settembre
+7 ottobre
 11 settembre
+7 settembre
 18 febbraio
-11 settembre
-19 febbraio
 11 settembre
 
 2003
-2003
+2005
 2003
 2003
 2003
@@ -1546,33 +1583,45 @@ Gibuti
 2004
 2003
 2004
+2003
+2005
+2004
 2004
 2003
-2003
 2004
 2003
 2004
+2004
 2003
-25
+
+26
+
+Entrata in vigore
 
 0.451.431
 
-Protezione della natura e del paesaggio
+Biosicurezza nella diversità biologica – Prot.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Giappone
+Gibuti
 Giordania
+Grecia
 Grenada
+Guatemala
 India
+Indonesia
 Iran
 Irlanda
 Isole Marshall
 Italia
 Kenya
 Kiribati
+Laos
 Lesotho
 Lettonia
 Liberia
@@ -1587,11 +1636,14 @@ Messico
 Moldova
 Mongolia
 Mozambico
+Namibia
 Nauru
 Nicaragua
+Niger
 Nigeria
 Niue
 Norvegia
+Nuova Zelanda
 Oman
 Paesi Bassi
 Palau
@@ -1599,26 +1651,23 @@ Panama
 Paraguay
 Perù
 Polonia
-Regno Unito
-Repubblica Ceca
-Romania
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
-Samoa
-Seicelle
-Senegal
-Siria*
-Slovacchia
+Portogallo
 
+21 novembre
+8 aprile
 11 novembre
+21 maggio
 5 febbraio
+28 ottobre
 17 gennaio
+3 dicembre
 20 novembre
 14 novembre
 27 gennaio
 24 marzo
 24 gennaio
 20 aprile
+3 agosto
 20 settembre
 13 febbraio
 15 febbraio
@@ -1633,11 +1682,14 @@ Slovacchia
 4 marzo
 22 luglio
 21 ottobre
+10 febbraio
 12 novembre
 28 agosto
+30 settembre
 15 luglio
 8 luglio
 10 maggio
+24 febbraio
 11 aprile
 8 gennaio
 13 giugno
@@ -1645,30 +1697,25 @@ Slovacchia
 10 marzo
 14 aprile
 10 dicembre
-19 novembre
-8 ottobre
-30 giugno
-23 maggio
-27 agosto
-30 maggio
-13 maggio
-8 ottobre
-1° aprile
-24 novembre
-
-26
+30 settembre
 
 Entrata in vigore
 
+2003 A
+2002 A
 2003
 2004
+2004
+2004 A
 2003
+2004
 2003
 2003
 2003 A
 2004
 2002
 2004
+2004 A
 2001 A
 2004 A
 2002 A
@@ -1683,11 +1730,14 @@ Entrata in vigore
 2003
 2003 A
 2002
+2005
 2001 A
 2002
+2004
 2003
 2002 A
 2001
+2005
 2003 A
 2002
 2003
@@ -1695,26 +1745,23 @@ Entrata in vigore
 2004
 2004
 2003
-2003
-2001
-2003
-2001 A
-2003 A
-2002
 2004
-2003
-2004 A
-2003
 
-9 febbraio
-5 maggio
+19 febbraio
 11 settembre
+9 febbraio
+19 agosto
+5 maggio
+26 gennaio
+11 settembre
+3 marzo
 18 febbraio
 12 febbraio
 11 settembre
 22 giugno
 11 settembre
 19 luglio
+1° novembre
 11 settembre
 13 maggio
 11 settembre
@@ -1729,11 +1776,14 @@ Entrata in vigore
 11 settembre
 20 ottobre
 11 settembre
+11 maggio
 11 settembre
 11 settembre
+29 dicembre
 13 ottobre
 11 settembre
 11 settembre
+25 maggio
 11 settembre
 11 settembre
 11 settembre
@@ -1741,18 +1791,19 @@ Entrata in vigore
 8 giugno
 13 luglio
 9 marzo
-17 febbraio
-11 settembre
-28 settembre
-11 settembre
-25 novembre
-11 settembre
-11 agosto
-6 gennaio
-30 giugno
-22 febbraio
+29 dicembre
 
 2004
+2003
+2004
+2004
+2004
+2005
+2003
+2005
+2004
+2004
+2003
 2004
 2003
 2004
@@ -1764,9 +1815,6 @@ Entrata in vigore
 2003
 2004
 2003
-2004
-2003
-2004
 2003
 2003
 2003
@@ -1774,21 +1822,14 @@ Entrata in vigore
 2003
 2003
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+2005
 2003
 2003
 2004
-2004
-2004
-2004
 2003
+2003
+2003
+2005
 2003
 2003
 2003
@@ -1797,23 +1838,38 @@ Entrata in vigore
 2004
 2004
 2004
+27
 
 0.451.431
 
-Biosicurezza nella diversità biologica – Prot.
+Protezione della natura e del paesaggio
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Regno Unito
+Repubblica Ceca
+Romania
+Ruanda
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+Seicelle
+Senegal
+Siria*
+Slovacchia
 Slovenia
 Spagna
 Sri Lanka
+Sudafrica
 Svezia
 Svizzera
 Tagikistan
 Tanzania
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
@@ -1824,14 +1880,29 @@ Ungheria
 Venezuela
 Vietnam
 Zambia
+Zimbabwe
 
+19 novembre
+8 ottobre
+30 giugno
+22 luglio
+23 maggio
+27 agosto
+28 luglio
+30 maggio
+13 maggio
+8 ottobre
+1° aprile
+24 novembre
 20 novembre
 16 gennaio
 28 aprile
+14 agosto
 8 agosto
 26 marzo
 12 febbraio
 24 aprile
+2 luglio
 18 settembre
 5 ottobre
 22 gennaio
@@ -1842,20 +1913,31 @@ Zambia
 13 maggio
 21 gennaio
 27 aprile
-
-a
-
-*
+25 febbraio
 
 Entrata in vigore
 
+2003
+2001
+2003
+2004
+2001 A
+2003 A
+2004 A
+2002
+2004
+2003
+2004 A
+2003
 2002
 2002
 2004
+2003 A
 2002
 2002
 2004 A
 2003 A
+2004
 2003 A
 2000 A
 2003
@@ -1866,14 +1948,29 @@ Entrata in vigore
 2002
 2004 A
 2004 A
+2005
 
+17 febbraio
+11 settembre
+28 settembre
+20 ottobre
+11 settembre
+25 novembre
+26 ottobre
+11 settembre
+11 agosto
+6 gennaio
+30 giugno
+22 febbraio
 11 settembre
 11 settembre
 26 luglio
+12 novembre
 11 settembre
 11 settembre
 12 maggio
 11 settembre
+30 settembre
 17 dicembre
 11 settembre
 11 settembre
@@ -1884,15 +1981,9 @@ Entrata in vigore
 11 settembre
 20 aprile
 25 luglio
+26 maggio
 
-2003
-2003
 2004
-2003
-2003
-2004
-2003
-2003
 2003
 2003
 2004
@@ -1902,19 +1993,33 @@ Entrata in vigore
 2003
 2004
 2004
+2004
+2004
+2003
+2003
+2004
+2003
+2003
+2003
+2004
+2003
+2004
+2003
+2003
+2003
+2004
+2003
+2003
+2004
+2003
+2004
+2004
+2005
 
-Il Protocollo non si applica alle Isole Feroe e alla Groenlandia.
-Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francese e inglese possono essere consultati sul sito internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna
-
-27
-
-0.451.431
+* Riserve e dichiarazioni
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 28
-
-Protezione della natura e del paesaggio

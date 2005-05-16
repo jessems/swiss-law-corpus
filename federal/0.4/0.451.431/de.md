@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2003-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20031209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20031209-de-pdf-a.pdf"
+version: "2005-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20050517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20050517-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 17. August 2004)
+(Stand am 14. Juni 2005)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -47,7 +47,8 @@ Zentren genetischer Vielfalt für die Menschheit;
 
 AS 2004 579; BBl 2001 4079
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2004 577
 3
@@ -896,7 +897,11 @@ der Vertragsparteien dieses Protokolls dient
 
 1. Die Konferenz der Vertragsparteien dient als Tagung der Vertragsparteien dieses
 Protokolls.
-2. Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können an den Verhandlungen aller Tagungen der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, als Beobachter teilnehmen. Dient die Konferenz der Vertragsparteien als Tagung der Vertragsparteien dieses Protokolls, so werden Entscheidungen im Rahmen dieses Protokolls nur von seinen Vertragsparteien getroffen.
+2. Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können an den Verhandlungen aller Tagungen der Konferenz der
+Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, als
+Beobachter teilnehmen. Dient die Konferenz der Vertragsparteien als Tagung der
+Vertragsparteien dieses Protokolls, so werden Entscheidungen im Rahmen dieses
+Protokolls nur von seinen Vertragsparteien getroffen.
 3. Dient die Konferenz der Vertragsparteien als Tagung der Vertragsparteien dieses
 Protokolls, so wird jedes Mitglied des Büros der Konferenz der Vertragsparteien,
 das eine Vertragspartei des Übereinkommens, zu dieser Zeit aber nicht eine Vertragspartei dieses Protokolls vertritt, durch ein von den Vertragsparteien dieses Protokolls aus ihrer Mitte gewähltes Mitglied ersetzt.
@@ -1309,8 +1314,9 @@ Zu berücksichtigende Punkte
 9. Abhängig vom Einzelfall ist bei der Risikobeurteilung den einschlägigen technischen und wissenschaftlichen Daten bezüglich der Merkmale der folgenden Elemente Rechnung zu tragen:
 a)
 
-Empfängerorganismus oder Ausgangsorganismen: Die biologischen Merkmale des Empfängerorganismus oder der Ausgangsorganismen, einschliesslich Angaben über den taxonomischen Status, die gebräuchliche Bezeichnung, den Ursprung, die Ursprungszentren und die Zentren genetischer Vielfalt, soweit bekannt, sowie eine Beschreibung des Lebensraums, in dem die
-Organismen fortbestehen oder sich vermehren können;
+Empfängerorganismus oder Ausgangsorganismen: Die biologischen Merkmale des Empfängerorganismus oder der Ausgangsorganismen, einschliesslich Angaben über den taxonomischen Status, die gebräuchliche Bezeichnung, den Ursprung, die Ursprungszentren und die Zentren genetischer
+Vielfalt, soweit bekannt, sowie eine Beschreibung des Lebensraums, in dem
+die Organismen fortbestehen oder sich vermehren können;
 
 b)
 
@@ -1361,7 +1367,7 @@ Angaben über die biologische Vielfalt und die Ursprungszentren der voraussichtl
 
 Biologische Sicherheit - Prot.
 
-Geltungsbereich des Übereinkommens am 24. Mai 2004
+Geltungsbereich am 17. Mai 2004
 Vertragsstaaten
 
 Ratifikation
@@ -1370,8 +1376,11 @@ Beitritt (B)
 In-Kraft-Treten
 
 Ägypten
+Albanien
+Algerien
 Antigua und Barbuda
 Armenien
+Aserbaidschan
 Äthiopien
 Bahamas
 Bangladesch
@@ -1379,28 +1388,193 @@ Barbados
 Belarus
 Belgien
 Belize
+Benin
 Bhutan
 Bolivien
 Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
-Dänemarka
+Dänemark
 Deutschland
+Dominica
 Dschibuti
 Ecuador
 El Salvador
+Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Fidschi
+Finnland
 Frankreich
+Gambia
 Ghana
 Grenada
+Griechenland
+Guatemala
 Indien
+Indonesien
 Iran
 Irland
 Italien
+
+23. Dezember 2003
+8. Februar
+2005 B
+5. August
+2004
+10. September 2003
+30. April
+2004 B
+1. April
+2005 B
+9. Oktober
+2003
+15. Januar
+2004
+5. Februar
+2004
+6. September 2002 B
+26. August
+2002 B
+15. April
+2004
+12. Februar
+2004 B
+2. März
+2005
+26. August
+2002 B
+22. April
+2002
+11. Juni
+2002
+24. November 2003 B
+13. Oktober
+2000
+4. August
+2003
+27. August
+2002
+20. November 2003
+13. Juli
+2004 B
+8. April
+2002 B
+30. Januar
+2003
+26. September 2003
+10. März
+2005 B
+24. März
+2004
+
+22. März
+2004
+9. Mai
+2005
+3. November 2004
+9. Dezember 2003
+29. Juli
+2004
+30. Juni
+2005
+7. Januar
+2004
+14. April
+2004
+5. Mai
+2004
+11. September 2003
+11. September 2003
+14. Juli
+2004
+12. Mai
+2004
+31. Mai
+2005
+11. September 2003
+11. September 2003
+11. September 2003
+22. Februar
+2004
+11. September 2003
+2. November 2003
+11. September 2003
+18. Februar
+2004
+11. Oktober
+2004
+11. September 2003
+11. September 2003
+25. Dezember 2003
+8. Juni
+2005
+22. Juni
+2004
+
+27. August
+2002
+5. Juni
+2001
+9. Juli
+2004
+7. April
+2003
+9. Juni
+2004
+30. Mai
+2003 B
+5. Februar
+2004
+21. Mai
+2004
+28. Oktober
+2004 B
+17. Januar
+2003
+3. Dezember 2004
+20. November 2003
+14. November 2003
+24. März
+2004
+
+11. September 2003
+11. September 2003
+7. Oktober
+2004
+11. September 2003
+7. September 2004
+11. September 2003
+5. Mai
+2004
+19. August
+2004
+26. Januar
+2005
+11. September 2003
+3. März
+2005
+18. Februar
+2004
+12. Februar
+2004
+22. Juni
+2004
+29
+
+0.451.431
+
+Natur- und Heimatschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
 Japan
 Jordanien
 Kambodscha
@@ -1408,423 +1582,186 @@ Kamerun
 Kenia
 Kiribati
 Kolumbien
+Kongo (Kinshasa)
 Korea (Nord-)
 Kroatien
 Kuba
-
-23. Dezember
-10. September
-30. April
-9. Oktober
-15. Januar
-5. Februar
-6. September
-26. August
-15. April
-12. Februar
-26. August
-22. April
-11. Juni
-24. November
-13. Oktober
-4. August
-27. August
-20. November
-8. April
-30. Januar
-26. September
-24. März
-
-2003
-2003
-2004 B
-2003
-2004
-2004
-2002 B
-2002 B
-2004
-2004 B
-2002 B
-2002
-2002
-2003 B
-2000
-2003
-2002
-2003
-2002 B
-2003
-2003
-2004
-
-22. März
-9. Dezember
-29. Juli
-7. Januar
-14. April
-5. Mai
-11. September
-11. September
-14. Juli
-12. Mai
-11. September
-11. September
-11. September
-22. Februar
-11. September
-2. November
-11. September
-18. Februar
-11. September
-11. September
-25. Dezember
-22. Juni
-
-2004
-2003
-2004
-2004
-2004
-2004
-2003
-2003
-2004
-2004
-2003
-2003
-2003
-2004
-2003
-2003
-2003
-2004
-2003
-2003
-2003
-2004
-
-27. August
-5. Juni
-7. April
-30. Mai
-5. Februar
-17. Januar
-20. November
-14. November
-24. März
-21. November
-11. November
-17. September
-20. Februar
-24. Januar
-20. April
-20. Mai
-29. Juli
-29. August
-17. September
-
-2002
-2001
-2003
-2003 B
-2004
-2003
-2003
-2003
-2004
-2003 B
-2003
-2003 B
-2003
-2002
-2004
-2003
-2003
-2002
-2002
-
-11. September
-11. September
-11. September
-11. September
-5. Mai
-11. September
-18. Februar
-12. Februar
-22. Juni
-19. Februar
-9. Februar
-16. Dezember
-11. September
-11. September
-19. Juli
-11. September
-27. Oktober
-11. September
-11. September
-
-2003
-2003
-2003
-2003
-2004
-2003
-2004
-2004
-2004
-2004
-2004
-2003
-2003
-2003
-2004
-2003
-2003
-2003
-2003
-
-29
-
-0.451.431
-
-Vertragsstaaten
-
-Natur- und Heimatschutz
-
-Ratifikation
-Beitritt (B)
-
+Laos
 Lesotho
-20. September
 Lettland
-13. Februar
 Liberia
-15. Februar
 Litauen
-7. November
 Luxemburg
-28. August
 Madagaskar
-24. November
 Malaysia
-9. September
 Malediven
-3. September
 Mali
-28. August
 Marshallinseln
-27. Januar
 Mauritius
-11. April
 Mexiko
-27. August
 Moldau
-4. März
 Mongolei
-22. Juli
 Mosambik
-21. Oktober
+Namibia
 Nauru
-12. November
+Neuseeland
 Nicaragua
-28. August
 Niederlande
-8. Januar
+Niger
 Nigeria
-15. Juli
 Niue
-8. Juli
 Norwegen
-10. Mai
 Oman
-11. April
 Österreich
-27. August
 Palau
-13. Juni
 Panama
-1. Mai
 Paraguay
-10. März
 Peru
-14. April
 Polen
-10. Dezember
-Rumänien
-30. Juni
-Sambia
-27. April
-Samoa
-30. Mai
-Schweden
-8. August
-Schweiz
-26. März
-Senegal
-8. Oktober
-Seychellen
-13. Mai
-Slowakei
-24. November
-Slowenien
-20. November
-Spanien
-16. Januar
-Sri Lanka
-28. April
-St. Kitts und Nevis
-23. Mai
-St. Vincent und die Grenadinen 27. August
-Syrien*
-1. April
-Tadschikistan
-12. Februar
-Tansania
-24. April
-Tonga
-18. September
-30
+Portugal
+Ruanda
 
-In-Kraft-Treten
-
-2001 B
+21. November 2003 B
+11. November 2003
+17. September 2003 B
+20. Februar
+2003
+24. Januar
+2002
+20. April
+2004
+20. Mai
+2003
+23. März
+2005 B
+29. Juli
+2003
+29. August
+2002
+17. September 2002
+3. August
 2004 B
+20. September 2001 B
+13. Februar
+2004 B
+15. Februar
 2002 B
-2003
+7. November 2003
+28. August
 2002
-2003
-2003
-2002 B
+24. November 2003
+9. September 2003
+3. September 2002 B
+28. August
 2002
+27. Januar
 2003 B
+11. April
 2002 B
+27. August
 2002
+4. März
 2003
+22. Juli
 2003 B
+21. Oktober
 2002
-2001 B
+10. Februar
+2005
+12. November 2001 B
+24. Februar
+2005
+28. August
 2002
+8. Januar
 2002
+30. September 2004
+15. Juli
 2003
+8. Juli
 2002 B
+10. Mai
 2001
+11. April
 2003 B
+27. August
 2002
+13. Juni
 2003
+1. Mai
 2002
+10. März
 2004
+14. April
 2004
-2003
-2003
-2004 B
-2002
-2002
-2002
-2003
+10. Dezember 2003
+30. September 2004
+22. Juli
 2004
-2003
-2002
-2002
-2004
-2001 B
-2003 B
-2004 B
-2004 B
-2003 B
-2003 B
 
-11. September
+19. Februar
+2004
+9. Februar
+2004
+16. Dezember 2003
+11. September 2003
+11. September 2003
+19. Juli
+2004
+11. September 2003
+21. Juni
+2005
+27. Oktober
+2003
+11. September 2003
+11. September 2003
+1. November 2004
+11. September 2003
 13. Mai
-11. September
+2004
+11. September 2003
 5. Februar
-11. September
+2004
+11. September 2003
 22. Februar
-2. Dezember
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
+2004
+2. Dezember 2003
+11. September 2003
+11. September 2003
+11. September 2003
+11. September 2003
+11. September 2003
+11. September 2003
 20. Oktober
-11. September
-11. September
-11. September
-11. September
+2003
+11. September 2003
+11. Mai
+2005
+11. September 2003
+25. Mai
+2005
+11. September 2003
+11. September 2003
+29. Dezember 2004
 13. Oktober
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
+2003
+11. September 2003
+11. September 2003
+11. September 2003
+11. September 2003
+11. September 2003
+11. September 2003
 8. Juni
+2004
 13. Juli
+2004
 9. März
-28. September
-25. Juli
-11. September
-11. September
-11. September
-6. Januar
-11. August
-22. Februar
-11. September
-11. September
-26. Juli
-11. September
-25. November
-30. Juni
-12. Mai
-11. September
-17. Dezember
+2004
+29. Dezember 2004
+20. Oktober
+2004
 
-2003
-2004
-2003
-2004
-2003
-2004
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2004
-2004
-2004
-2003
-2004
-2003
-2003
-2003
-2004
-2004
-2004
-2003
-2003
-2004
-2003
-2003
-2004
-2004
-2003
-2003
+30
 
 0.451.431
 
@@ -1835,6 +1772,29 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Rumänien
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+Schweden
+Schweiz
+Senegal
+Seychellen
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Syrien*
+Tadschikistan
+Tansania
+Togo
+Tonga
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
@@ -1847,63 +1807,117 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
-5. Oktober
-8. Oktober
-22. Januar
-24. Oktober
-30. November
-6. Dezember
-13. Januar
-13. Mai
-19. November
-21. Januar
-5. Dezember
-
-In-Kraft-Treten
-
-2000 B
-2001
+30. Juni
 2003
-2003
-2001
-2002 B
-2004
-2002
-2003
-2004 B
+23. Mai
+2001 B
+27. August
 2003 B
+28. Juli
+2004 B
+27. April
+2004 B
+30. Mai
+2002
+8. August
+2002
+26. März
+2002
+8. Oktober
+2003
+13. Mai
+2004
+25. Februar
+2005
+24. November 2003
+20. November 2002
+16. Januar
+2002
+28. April
+2004
+14. August
+2003 B
+1. April
+2004 B
+12. Februar
+2004 B
+24. April
+2003 B
+2. Juli
+2004
+18. September 2003 B
+5. Oktober
+2000 B
+8. Oktober
+2001
+22. Januar
+2003
+24. Oktober
+2003
+30. November 2001
+6. Dezember 2002 B
+13. Januar
+2004
+13. Mai
+2002
+19. November 2003
+21. Januar
+2004 B
+5. Dezember 2003 B
 
-11. September
-11. September
-11. September
+28. September 2003
+11. September 2003
+25. November 2003
+26. Oktober
+2004
+25. Juli
+2004
+11. September 2003
+11. September 2003
+11. September 2003
+6. Januar
+2004
+11. August
+2004
+26. Mai
+2005
+22. Februar
+2004
+11. September 2003
+11. September 2003
+26. Juli
+2004
+12. November 2003
+30. Juni
+2004
+12. Mai
+2004
+11. September 2003
+30. September 2004
+17. Dezember 2003
+11. September 2003
+11. September 2003
+11. September 2003
 24. Januar
-11. September
-11. September
+2004
+11. September 2003
+11. September 2003
 12. April
-11. September
+2004
+11. September 2003
 17. Februar
+2004
 20. April
+2004
 4. März
-
-2003
-2003
-2003
-2004
-2003
-2003
-2004
-2003
-2004
-2004
 2004
 
 *
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 31
 
