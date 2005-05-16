@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2003-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20031209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20031209-fr-pdf-a.pdf"
+version: "2005-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20050517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20050517-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 17 août 2004)
+(Etat le 14 juin 2005)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -46,8 +46,6 @@ centres d’origine et les centres de diversité génétique,
 tenant compte du fait que de nombreux pays, notamment les pays en développement,
 disposent de moyens limités pour faire face à la nature et à l’importance des risques,
 connus et potentiels, que présentent les organismes vivants modifiés,
-estimant que les accords sur le commerce et l’environnement devraient se soutenir
-mutuellement en vue de l’avènement d’un développement durable,
 
 RO 2004 579; FF 2001 3884
 1
@@ -61,6 +59,8 @@ RS 0.451.43
 
 Protection de la nature et du paysage
 
+estimant que les accords sur le commerce et l’environnement devraient se soutenir
+mutuellement en vue de l’avènement d’un développement durable,
 soulignant que le présent Protocole ne sera pas interprété comme impliquant une
 modification des droits et obligations d’une Partie en vertu d’autres accords internationaux en vigueur,
 considérant qu’il est entendu que le présent préambule ne vise pas à subordonner le
@@ -94,7 +94,6 @@ l’utilisation durable de la diversité biologique que celles prévues par le P
 condition qu’elles soient compatibles avec l’objectif et les dispositions du Protocole
 et en accord avec les autres obligations imposées à cette Partie par le droit international.
 5. Les Parties sont encouragées à tenir compte, de manière appropriée, des compétences disponibles, des instruments existants et des travaux entrepris par les instances internationales compétentes s’agissant des risques pour la santé humaine.
-
 2
 
 Prévention des risques biotechnologiques - Prot.
@@ -113,10 +112,7 @@ a.
 b.
 
 «Utilisation en milieu confiné» s’entend de toute opération, entreprise dans
-un dispositif, une installation, ou toute autre structure physique, faisant
-intervenir des organismes vivants modifiés qui sont réglementés par des
-mesures spécifiques qui en limitent effectivement le contact avec le milieu
-extérieur, et l’impact sur ce milieu;
+un dispositif, une installation, ou toute autre structure physique, faisant intervenir des organismes vivants modifiés qui sont réglementés par des mesures spécifiques qui en limitent effectivement le contact avec le milieu extérieur, et l’impact sur ce milieu;
 
 c.
 
@@ -156,11 +152,9 @@ i.
 «Biotechnologie moderne» s’entend:
 a. de l’application de techniques in vitro aux acides nucléiques, y compris
 la recombinaison de l’acide désoxyribonucléique (ADN) et l’introduction directe d’acides nucléiques dans des cellules ou organites,
-b. de la fusion cellulaire d’organismes n’appartenant pas à une même
-famille taxonomique,
+b. de la fusion cellulaire d’organismes n’appartenant pas à une même famille taxonomique,
 qui surmontent les barrières naturelles de la physiologie de la reproduction
-ou de la recombinaison et qui ne sont pas des techniques utilisées pour la
-reproduction et la sélection de type classique.
+ou de la recombinaison et qui ne sont pas des techniques utilisées pour la reproduction et la sélection de type classique.
 
 j.
 
@@ -264,20 +258,19 @@ de la Partie importatrice ou en suivant la procédure prévue à l’art. 10.
 conforme au Protocole.
 4. Le fait, pour la Partie importatrice, de ne pas accuser réception d’une notification,
 ne signifie pas qu’elle consent au mouvement transfrontière intentionnel.
+
+5
+
+0.451.431
 Art. 10
+
+Protection de la nature et du paysage
 
 Procédure de décision
 
 1. Les décisions prises par la Partie importatrice sont conformes à l’art. 15.
 2. La Partie importatrice doit, dans le délai prescrit à l’art. 9, indiquer par écrit à
 l’auteur de la notification si le mouvement transfrontière intentionnel peut avoir lieu:
-
-5
-
-0.451.431
-
-Protection de la nature et du paysage
-
 a.
 
 seulement lorsque la Partie importatrice a donné son consentement par écrit;
@@ -293,8 +286,7 @@ au par. 2, al. a, ci-dessus:
 a.
 
 autorisant l’importation, avec ou sans condition, et indiquant comment la
-décision s’appliquera aux importations ultérieures du même organisme
-vivant modifié;
+décision s’appliquera aux importations ultérieures du même organisme vivant modifié;
 
 b.
 
@@ -327,7 +319,14 @@ effets défavorables potentiels.
 7. La Conférence des Parties siégeant en tant que Réunion des Parties au Protocole
 décide, à sa première réunion, des procédures et mécanismes appropriés pour aider
 les Parties importatrices à prendre une décision.
+
+6
+
+Prévention des risques biotechnologiques - Prot.
+
 Art. 11
+
+0.451.431
 
 Procédure à suivre pour les organismes vivants modifiés destinés
 à être utilisés directement pour l’alimentation humaine ou animale,
@@ -335,12 +334,6 @@ ou à être transformés
 
 1. Toute Partie qui prend une décision définitive concernant l’utilisation sur le territoire national, y compris la mise sur le marché, d’un organisme vivant modifié qui
 peut faire l’objet d’un mouvement transfrontière et qui est destiné à être utilisé directement pour l’alimentation humaine ou animale ou à être transformé, doit, dans
-6
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
 les quinze jours qui suivent, en informer les autres Parties, par l’intermédiaire du
 Centre d’échange pour la prévention des risques biotechnologiques. Cette information doit contenir au minimum les renseignements demandés à l’annexe II. La Partie
 fournit par écrit une copie de cette information aux correspondants nationaux des
@@ -375,6 +368,12 @@ dans un délai prévisible ne dépassant pas deux cent soixante-dix jours.
 7. Le fait qu’une Partie ne communique pas sa décision conformément au par. 6 cidessus ne signifie pas qu’elle consente à importer ou qu’elle refuse d’importer
 l’organisme vivant modifié considéré destiné à être utilisé directement pour
 l’alimentation humaine ou animale ou à être transformé, à moins qu’elle ne l’ait spécifié par ailleurs.
+7
+
+0.451.431
+
+Protection de la nature et du paysage
+
 8. L’absence de certitude scientifique due à l’insuffisance des informations et
 connaissances scientifiques pertinentes concernant l’étendue des effets défavorables
 potentiels d’un organisme vivant modifié sur la conservation et l’utilisation durable
@@ -382,12 +381,6 @@ de la diversité biologique dans la Partie importatrice, compte tenu également 
 risques pour la santé humaine, n’empêche pas cette Partie de prendre comme il
 convient une décision concernant l’importation de cet organisme vivant modifié s’il
 est destiné à être utilisé directement pour l’alimentation humaine ou animale ou à
-7
-
-0.451.431
-
-Protection de la nature et du paysage
-
 être transformé, pour éviter ou réduire au minimum ces effets défavorables potentiels.
 9. Toute Partie peut faire connaître ses besoins en matière d’assistance financière et
 technique et de développement des capacités, s’agissant des organismes vivants modifiés destinés à être utilisés directement pour l’alimentation humaine ou animale ou
@@ -427,6 +420,13 @@ Procédure simplifiée
 1. Une Partie importatrice peut, sous réserve que des mesures adéquates soient appliquées pour assurer le mouvement transfrontière intentionnel sans danger
 d’organismes vivants modifiés, conformément à l’objectif du Protocole, spécifier à
 l’avance au Centre d’échange pour la prévention des risques biotechnologiques:
+
+8
+
+Prévention des risques biotechnologiques - Prot.
+
+0.451.431
+
 a.
 
 les cas où un mouvement transfrontière intentionnel dont elle est la destination peut avoir lieu au moment même où le mouvement lui est notifié;
@@ -437,13 +437,6 @@ les importations d’organismes vivants modifiés exemptés de la procédure
 d’accord préalable en connaissance de cause.
 
 Les notifications visées à l’al. a ci-dessus peuvent valoir pour des mouvements similaires ultérieurs à destination de la même Partie.
-
-8
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
 2. Les renseignements concernant un mouvement transfrontière intentionnel devant
 figurer dans la notification visée au par. 1, al. a, ci-dessus sont ceux indiqués à
 l’annexe I.
@@ -479,20 +472,19 @@ risques pour la santé humaine.
 pour prendre une décision au titre de l’art. 10. Elle peut exiger que l’exportateur
 procède à l’évaluation des risques.
 3. Le coût de l’évaluation des risques est pris en charge par l’auteur de la notification si la Partie importatrice l’exige.
+
+9
+
+0.451.431
 Art. 16
+
+Protection de la nature et du paysage
 
 Gestion des risques
 
 1. En tenant compte de l’art. 8, al. g, de la Convention, les Parties mettent en place
 et appliquent des mécanismes, des mesures et des stratégies appropriés pour réglementer, gérer et maîtriser les risques définis par les dispositions du Protocole relatives à l’évaluation des risques associés à l’utilisation, à la manipulation et aux
 mouvements transfrontières d’organismes vivants modifiés.
-
-9
-
-0.451.431
-
-Protection de la nature et du paysage
-
 2. Des mesures fondées sur l’évaluation des risques sont imposées dans la mesure
 nécessaire pour prévenir les effets défavorables de l’organisme vivant modifié sur la
 conservation et l’utilisation durable de la diversité biologique, y compris les risques
@@ -525,10 +517,14 @@ tenant compte également des risques pour la santé humaine dans ces Etats. La n
 2. Chaque Partie communique au Centre d’échange pour la prévention des risques
 biotechnologiques, au plus tard à la date d’entrée en vigueur du présent Protocole
 pour ce qui la concerne, les coordonnées de la personne habilitée à recevoir les notifications données en vertu du présent article.
-3. Toute notification donnée en vertu du par. 1 ci-dessus devrait comporter les éléments suivants:
 
 10
 
+Prévention des risques biotechnologiques - Prot.
+
+0.451.431
+
+3. Toute notification donnée en vertu du par. 1 ci-dessus devrait comporter les éléments suivants:
 a.
 
 toute information pertinente disponible sur les quantités estimatives et les
@@ -544,13 +540,9 @@ c.
 
 toute information disponible sur les effets défavorables potentiels sur la
 conservation et l’utilisation durable de la diversité biologique, y compris les
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
 risques pour la santé humaine, ainsi que toute information disponible sur les
 mesures possibles de gestion des risques;
+
 d.
 
 tout autre renseignement pertinent;
@@ -570,10 +562,8 @@ Art. 18
 Manipulation, transport, emballage et identification
 
 1. Afin d’éviter des effets défavorables sur la conservation et l’utilisation durable de
-la diversité biologique, en tenant compte également des risques pour la santé
-humaine, chaque Partie prend les mesures nécessaires pour exiger que les organismes vivants modifiés qui font l’objet d’un mouvement transfrontière intentionnel
-relevant du présent Protocole soient manipulés, emballés et transportés dans des
-conditions de sécurité tenant compte des règles et normes internationales pertinentes.
+la diversité biologique, en tenant compte également des risques pour la santé humaine, chaque Partie prend les mesures nécessaires pour exiger que les organismes
+vivants modifiés qui font l’objet d’un mouvement transfrontière intentionnel relevant du présent Protocole soient manipulés, emballés et transportés dans des conditions de sécurité tenant compte des règles et normes internationales pertinentes.
 2. Chaque Partie prend des mesures pour exiger que la documentation accompagnant:
 a.
 
@@ -587,32 +577,31 @@ de cette obligation, en particulier la façon dont il faudra spécifier l’iden
 de ces organismes ainsi que toute identification particulière, au plus tard
 dans les deux ans qui suivent l’entrée en vigueur du Protocole;
 
-b.
-
-les organismes vivants modifiés destinés à être utilisés en milieu confiné
-indique clairement qu’il s’agit d’organismes vivants modifiés, en spécifiant
-les règles de sécurité à observer pour la manipulation, l’entreposage, le
-transport et l’utilisation de ces organismes, et indique les coordonnées à
-contacter pour tout complément d’information, y compris le nom et l’adresse
-de la personne et de l’institution auxquelles les organismes vivants modifiés
-sont expédiés;
-
-c.
-
-les organismes vivants modifiés destinés à être introduits intentionnellement
-dans l’environnement de la Partie importatrice, ainsi que tout autre organisme vivant modifié visé par le Protocole, indique clairement qu’il s’agit
-d’organismes vivants modifiés, spécifie leur identité et leurs traits et caractéristiques pertinents, ainsi que toute règle de sécurité à observer pour la
-manipulation, l’entreposage, le transport et l’utilisation de ces organismes, et
 11
 
 0.451.431
 
 Protection de la nature et du paysage
 
+b.
+
+les organismes vivants modifiés destinés à être utilisés en milieu confiné indique clairement qu’il s’agit d’organismes vivants modifiés, en spécifiant les
+règles de sécurité à observer pour la manipulation, l’entreposage, le transport
+et l’utilisation de ces organismes, et indique les coordonnées à contacter
+pour tout complément d’information, y compris le nom et l’adresse de la
+personne et de l’institution auxquelles les organismes vivants modifiés sont
+expédiés;
+
+c.
+
+les organismes vivants modifiés destinés à être introduits intentionnellement
+dans l’environnement de la Partie importatrice, ainsi que tout autre organisme vivant modifié visé par le Protocole, indique clairement qu’il s’agit
+d’organismes vivants modifiés, spécifie leur identité et leurs traits et caractéristiques pertinents, ainsi que toute règle de sécurité à observer pour la manipulation, l’entreposage, le transport et l’utilisation de ces organismes, et
 indique les coordonnées de la personne à contacter pour tout complément
 d’information, ainsi que, le cas échéant, le nom et l’adresse de l’importateur
 et de l’exportateur; et contienne une déclaration certifiant que le mouvement
 est conforme aux prescriptions du Protocole applicables à l’exportateur.
+
 3. La Conférence des Parties siégeant en tant que Réunion des Parties au Protocole
 détermine s’il est nécessaire d’élaborer des normes d’identification, de manipulation,
 d’emballage et de transport, et fixe les modalités de cette élaboration, en consultant
@@ -632,7 +621,14 @@ national ou du nom, de l’adresse, ou des responsabilités de son ou ses autori
 3. Le Secrétariat porte immédiatement à la connaissance des Parties les notifications
 reçues en vertu du par. 2 ci-dessus et met également cette information à disposition
 par le biais du Centre d’échange pour la prévention des risques biotechnologiques.
+
+12
+
+Prévention des risques biotechnologiques - Prot.
+
 Art. 20
+
+0.451.431
 
 Echange d’informations et Centre d’échange pour la prévention des
 risques biotechnologiques
@@ -640,14 +636,10 @@ risques biotechnologiques
 1. Un Centre d’échange pour la prévention des risques biotechnologiques est créé
 dans le cadre du mécanisme d’échange prévu au par. 3 de l’art. 18 de la Convention,
 pour:
-
-12
-
 a.
 
 faciliter l’échange d’informations scientifiques, techniques, écologiques et
-juridiques, ainsi que de données d’expérience, relatives aux organismes
-vivants modifiés;
+juridiques, ainsi que de données d’expérience, relatives aux organismes vivants modifiés;
 
 b.
 
@@ -655,10 +647,6 @@ aider les Parties à appliquer le Protocole, en tenant compte des besoins spéci
 eux et les petits Etats insulaires en développement, et des pays à économie
 en transition, ainsi que des pays qui sont des centres d’origine et des centres
 de diversité génétique.
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
 
 2. Le Centre d’échange pour la prévention des risques biotechnologiques est un
 moyen de rendre l’information disponible aux fins précisées au par. 1 ci-dessus. Il
@@ -697,7 +685,13 @@ l’application de la procédure d’accord préalable en connaissance de cause.
 
 4. Les modalités de fonctionnement du Centre d’échange pour la prévention des
 risques biotechnologiques, y compris ses rapports d’activité, sont examinées et arrêtées par la Conférence des Parties siégeant en tant que Réunion des Parties au Protocole à sa première réunion et font l’objet d’examens ultérieurs.
+
+13
+
+0.451.431
 Art. 21
+
+Protection de la nature et du paysage
 
 Informations confidentielles
 
@@ -709,13 +703,6 @@ d’accord préalable en connaissance de cause du Protocole, celles qu’il faut
 l’information considérée par celui-ci comme confidentielle ne remplit pas les conditions requises pour être traitée comme telle et, avant de divulguer l’information, elle
 l’informe de sa décision, en indiquant ses raisons sur demande et en ménageant la
 possibilité de consultations et d’un réexamen interne de la décision.
-
-13
-
-0.451.431
-
-Protection de la nature et du paysage
-
 3. Chaque Partie protège les informations confidentielles reçues en vertu du Protocole, y compris les informations confidentielles reçues au titre de la procédure
 d’accord préalable en connaissance de cause du Protocole. Chaque Partie veille à
 disposer de procédures lui permettant de protéger ces informations et protège la
@@ -750,12 +737,18 @@ Art. 22
 
 Création de capacités
 
-1. Les Parties coopèrent au développement et au renforcement des ressources
-humaines et des capacités institutionnelles dans le domaine de la prévention des risques biotechnologiques, y compris la biotechnologie dans la mesure où elle a trait à
+1. Les Parties coopèrent au développement et au renforcement des ressources humaines et des capacités institutionnelles dans le domaine de la prévention des risques biotechnologiques, y compris la biotechnologie dans la mesure où elle a trait à
 la prévention des risques biotechnologiques, en vue de la mise en œuvre effective du
 Protocole dans les pays en développement Parties, en particulier dans les pays les
 moins avancés et dans les petits Etats insulaires en développement, ainsi que dans
 les Parties à économie en transition, y compris par l’intermédiaire des institutions et
+
+14
+
+Prévention des risques biotechnologiques - Prot.
+
+0.451.431
+
 organisations mondiales, régionales, sous-régionales et nationales et, s’il y a lieu, en
 favorisant la participation du secteur privé.
 2. Aux fins d’application du par. 1 ci-dessus, en ce qui concerne la coopération, les
@@ -766,13 +759,7 @@ et de savoir-faire conformément aux dispositions pertinentes de la Convention, 
 pleinement pris en compte dans la création de capacités pour la prévention des risques biotechnologiques. La coopération à la création de capacités comprend, sous
 réserve des différences existant entre les situations, les moyens et les besoins de
 chaque Partie: la formation scientifique et technique à l’utilisation rationnelle et sans
-danger de la biotechnologie et à l’utilisation des évaluations des risques et des tech14
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
-niques de gestion des risques biotechnologiques, ainsi que le renforcement des capacités techniques et institutionnelles en matière de prévention des risques biotechnologiques. Les besoins des Parties à économie en transition sont également pris pleinement en considération dans la création de capacités pour la prévention des risques
+danger de la biotechnologie et à l’utilisation des évaluations des risques et des techniques de gestion des risques biotechnologiques, ainsi que le renforcement des capacités techniques et institutionnelles en matière de prévention des risques biotechnologiques. Les besoins des Parties à économie en transition sont également pris pleinement en considération dans la création de capacités pour la prévention des risques
 biotechnologiques.
 Art. 23
 
@@ -805,6 +792,13 @@ Non-Parties
 1. Les mouvements transfrontières d’organismes vivants modifiés entre Parties et
 non-Parties doivent être compatibles avec l’objectif du Protocole. Les Parties peuvent conclure des accords et arrangements bilatéraux, régionaux ou multilatéraux
 avec des non-Parties au sujet de ces mouvements transfrontières.
+
+15
+
+0.451.431
+
+Protection de la nature et du paysage
+
 2. Les Parties encouragent les non-Parties à adhérer au Protocole et à communiquer
 au Centre d’échange pour la prévention des risques biotechnologiques des renseignements appropriés sur les organismes vivants modifiés libérés sur leur territoire,
 ou faisant l’objet de mouvements à destination ou en provenance de zones relevant
@@ -819,12 +813,6 @@ tels mouvements seront réputés mouvements transfrontières illicites.
 2. En cas de mouvement transfrontière illicite, la Partie touchée peut demander à la
 Partie d’origine d’éliminer à ses propres frais les organismes vivants modifiés
 concernés, en les rapatriant ou en les détruisant, selon qu’il convient.
-15
-
-0.451.431
-
-Protection de la nature et du paysage
-
 3. Chaque Partie met à la disposition du Centre d’échange pour la prévention des
 risques biotechnologiques les renseignements relatifs aux cas de mouvements transfrontières illicites la concernant.
 Art. 26
@@ -848,7 +836,14 @@ pour les dommages résultant de mouvements transfrontières d’organismes vivan
 modifiés, en analysant et en prenant dûment en compte les travaux en cours en droit
 international sur ces questions, et s’efforce d’achever ce processus dans les quatre
 ans.
+
+16
+
+Prévention des risques biotechnologiques - Prot.
+
 Art. 28
+
+0.451.431
 
 Mécanismes de financement et ressources financières
 
@@ -867,12 +862,6 @@ moins avancés et des petits Etats insulaires en développement.
 4. Dans le cadre du par. 1 ci-dessus, les Parties tiennent également compte des besoins des pays en développement Parties, en particulier ceux des pays les moins
 avancés et des petits Etats insulaires en développement, ainsi que ceux des Parties à
 économie en transition, lorsqu’elles s’efforcent de déterminer et satisfaire leurs besoins en matière de création de capacités aux fins de l’application du Protocole.
-16
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
 5. Les directives fournies au mécanisme de financement de la Convention dans les
 décisions pertinentes de la Conférence des Parties, y compris celles qui ont été approuvées avant l’adoption du Protocole, s’appliquent, mutatis mutandis, aux dispositions du présent article.
 6. Les pays développés Parties peuvent aussi fournir des ressources financières et
@@ -889,6 +878,13 @@ des Parties siège en tant que Réunion des Parties au Protocole, les décisions
 prises en vertu du Protocole le sont seulement par les Parties au Protocole.
 3. Lorsque la Conférence des Parties siège en tant que Réunion des Parties au Protocole, tout membre du Bureau de la Conférence des Parties représentant une Partie
 à la Convention qui n’est pas encore Partie au Protocole est remplacé par un nouveau membre qui est élu par les Parties au Protocole parmi elles.
+
+17
+
+0.451.431
+
+Protection de la nature et du paysage
+
 4. La Conférence des Parties siégeant en tant que Réunion des Parties au Protocole
 suit l’application du Protocole et prend, dans le cadre de son mandat, les décisions
 nécessaires pour en favoriser l’application effective. Elle s’acquitte des fonctions qui
@@ -923,12 +919,6 @@ f.
 
 exerce toute autre fonction que pourrait exiger l’application du Protocole.
 
-17
-
-0.451.431
-
-Protection de la nature et du paysage
-
 5. Le règlement intérieur de la Conférence des Parties et les règles de gestion financière de la Convention s’appliquent mutatis mutandis au Protocole, à moins que la
 Conférence des Parties siégeant en tant que Réunion des Parties au Protocole n’en
 décide autrement par consensus.
@@ -945,7 +935,13 @@ Réunion des Parties au Protocole peuvent avoir lieu à tout autre moment si la 
 appuyée par un tiers au moins des Parties dans les six mois suivant sa communication aux Parties par le Secrétariat.
 8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat membre desdites organisations
 ou tout observateur auprès desdites organisations qui n’est pas Partie à la Convention, peuvent être représentés en qualité d’observateur aux réunions de la Conférence des Parties siégeant en tant que Réunion des Parties au Protocole. Tout organe
-ou institution, à caractère national ou international, gouvernemental ou non gouvernemental, compétent dans des domaines visés par le présent Protocole et ayant informé le Secrétariat de son souhait d’être représenté en qualité d’observateur à une
+ou institution, à caractère national ou international, gouvernemental ou non gouvernemental, compétent dans des domaines visés par le présent Protocole et ayant in18
+
+Prévention des risques biotechnologiques - Prot.
+
+0.451.431
+
+formé le Secrétariat de son souhait d’être représenté en qualité d’observateur à une
 réunion de la Conférence des Parties siégeant en tant que Réunion des Parties au
 Protocole, peut être admis en cette qualité à moins qu’un tiers au moins des Parties
 présentes ne s’y opposent. L’admission et la participation d’observateurs sont régies
@@ -962,13 +958,6 @@ Parties spécifie les fonctions exercées par cet organe.
 participer, en qualité d’observateur, aux travaux de toute réunion d’un organe subsidiaire du Protocole. Lorsqu’un organe subsidiaire de la Convention agit en tant
 qu’organe subsidiaire du Protocole, les décisions relevant du Protocole sont prises
 uniquement par les Parties au Protocole.
-
-18
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
 3. Lorsqu’un organe subsidiaire de la Convention exerce ses fonctions en tant
 qu’organe subsidiaire du Protocole, tout membre du Bureau de cet organe subsidiaire représentant une Partie à la Convention qui n’est pas encore Partie au Protocole est remplacé par un nouveau membre qui est élu par les Parties au Protocole
 parmi elles.
@@ -997,7 +986,12 @@ Chaque Partie veille au respect des obligations qui sont les siennes en vertu du
 siégeant en tant que Réunion des Parties au Protocole, fait rapport à la Conférence
 des Parties siégeant en tant que Réunion des Parties au Protocole sur les mesures
 qu’elle a prises pour en appliquer les dispositions.
+19
+
+0.451.431
 Art. 34
+
+Protection de la nature et du paysage
 
 Respect des obligations
 
@@ -1013,13 +1007,7 @@ La Conférence des Parties siégeant en tant que Réunion des Parties au Protoco
 procède, cinq ans après l’entrée en vigueur du Protocole, puis ensuite au moins tous
 les cinq ans, à une évaluation de son efficacité, notamment à une évaluation de ses
 procédures et annexes.
-
-19
-
-0.451.431
 Art. 36
-
-Protection de la nature et du paysage
 
 Signature
 
@@ -1047,7 +1035,14 @@ Art. 38
 Réserves
 
 Aucune réserve ne peut être faite au présent Protocole.
+
+20
+
+Prévention des risques biotechnologiques - Prot.
+
 Art. 39
+
+0.451.431
 
 Dénonciation
 
@@ -1063,13 +1058,6 @@ Textes faisant foi
 L’original du présent Protocole, dont les textes anglais, arabe, chinois, espagnol,
 français et russe font également foi, sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies.
-
-20
-
-Prévention des risques biotechnologiques - Prot.
-
-0.451.431
-
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé le présent Protocole.
 Fait à Montréal le vingt-neuf janvier deux mille.
 (Suivent les signatures)
@@ -1117,14 +1105,12 @@ Nom commun et taxonomie, point de collecte ou d’acquisition, et caractéristiq
 
 h.
 
-Description de l’acide nucléique ou de la modification introduite, de la technique utilisée et des caractéristiques de l’organisme vivant modifié qui en
-résultent.
+Description de l’acide nucléique ou de la modification introduite, de la technique utilisée et des caractéristiques de l’organisme vivant modifié qui en résultent.
 
 i.
 
 Utilisation prévue de l’organisme vivant modifié ou des produits qui en sont
-dérivés, à savoir le matériel transformé ayant pour origine l’organisme
-vivant modifié, qui contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne.
+dérivés, à savoir le matériel transformé ayant pour origine l’organisme vivant modifié, qui contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne.
 
 j.
 
@@ -1230,8 +1216,7 @@ Evaluation des risques
 Objectif
 1. Aux fins du présent Protocole, l’évaluation des risques a pour objet de déterminer
 et d’évaluer les effets défavorables potentiels des organismes vivants modifiés sur la
-conservation et l’utilisation durable de la diversité biologique dans le milieu récepteur potentiel probable, en tenant compte également des risques pour la santé
-humaine.
+conservation et l’utilisation durable de la diversité biologique dans le milieu récepteur potentiel probable, en tenant compte également des risques pour la santé humaine.
 Utilisation des évaluations des risques
 2. L’évaluation des risques est utilisée notamment par les autorités compétentes
 pour prendre une décision en connaissance de cause concernant les organismes vivants modifiés.
@@ -1279,8 +1264,7 @@ l’évaluation des conséquences qu’auraient ces effets défavorables s’ils
 d.
 
 l’estimation du risque global présenté par l’organisme vivant modifié sur la
-base de l’évaluation de la probabilité de survenue des effets défavorables
-repérés et de leurs conséquences;
+base de l’évaluation de la probabilité de survenue des effets défavorables repérés et de leurs conséquences;
 
 e.
 
@@ -1315,9 +1299,7 @@ le vecteur: Les caractéristiques du vecteur, y compris son identité, le cas
 
 d.
 
-l’insert ou les inserts et/ou les caractéristiques de la modification: Les
-caractéristiques génétiques de l’acide nucléique inséré et la fonction qu’il
-détermine, et/ou les caractéristiques de la modification introduite;
+l’insert ou les inserts et/ou les caractéristiques de la modification: Les caractéristiques génétiques de l’acide nucléique inséré et la fonction qu’il détermine, et/ou les caractéristiques de la modification introduite;
 
 e.
 
@@ -1352,7 +1334,7 @@ géographiques, climatiques et écologiques du milieu récepteur potentiel proba
 
 Prévention des risques biotechnologiques - Prot.
 
-Champ d’application du protocole le 24 mai 2004
+Champ d’application le 17 mai 2005
 Etats parties
 
 Ratification
@@ -1360,16 +1342,21 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Afrique du Sud
+Albanie
+Algérie
 Allemagne
 Antigua-et-Barbuda
 Arménie
 Autriche
+Azerbaïdjan
 Bahamas
 Bangladesh
 Barbade
 Bélarus
 Belgique
 Belize
+Bénin
 Bhoutan
 Bolivie
 Botswana
@@ -1382,37 +1369,37 @@ Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
+Congo (Kinshasa)
 Corée (Nord)
 Croatie
 Cuba
-Danemarka
+Danemark
 Djibouti
+Dominique
 Egypte
 El Salvador
 Equateur
+Erythrée
 Espagne
 Estonie
 Ethiopie
 Fidji
-France
-Ghana
-Grenade
-Hongrie
-Iles Marshall
-Inde
-Iran
-Irlande
 
+14 août
+8 février
+5 août
 20 novembre
 10 septembre
 30 avril
 27 août
+1er avril
 15 janvier
 5 février
 6 septembre
 26 août
 15 avril
 12 février
+2 mars
 26 août
 22 avril
 11 juin
@@ -1424,16 +1411,21 @@ Irlande
 5 décembre
 20 mai
 
+2003 A
+2005 A
+2004
 2003
 2003
 2004 A
 2002
+2005 A
 2004
 2004
 2002 A
 2002 A
 2004
 2004 A
+2005
 2002 A
 2002
 2002
@@ -1445,16 +1437,21 @@ Irlande
 2003 A
 2003
 
+12 novembre
+9 mai
+3 novembre
 18 février
 9 décembre
 29 juillet
 11 septembre
+30 juin
 14 avril
 5 mai
 11 septembre
 11 septembre
 14 juillet
 12 mai
+31 mai
 11 septembre
 11 septembre
 11 septembre
@@ -1466,16 +1463,21 @@ Irlande
 4 mars
 11 septembre
 
+2003
+2005
+2004
 2004
 2003
 2004
 2003
+2005
 2004
 2004
 2003
 2003
 2004
 2004
+2005
 2003
 2003
 2003
@@ -1488,83 +1490,60 @@ Irlande
 2003
 
 27 août
+23 mars
 29 juillet
 29 août
 17 septembre
 27 août
 8 avril
+13 juillet
 23 décembre
 26 septembre
 30 janvier
+10 mars
 16 janvier
 24 mars
 9 octobre
 5 juin
-7 avril
-30 mai
-5 février
-13 janvier
-27 janvier
-17 janvier
-20 novembre
-14 novembre
 
 2002
+2005 A
 2003
 2002
 2002
 2002
 2002 A
+2004 A
 2003
 2003
 2003
+2005 A
 2002
 2004
 2003
 2001
-2003
-2003 A
-2004
-2004
-2003 A
-2003
-2003
-2003
 
 11 septembre
+21 juin
 27 octobre
 11 septembre
 11 septembre
 11 septembre
 11 septembre
+11 octobre
 22 mars
 25 décembre
 11 septembre
+8 juin
 11 septembre
 22 juin
 7 janvier
 11 septembre
-11 septembre
-11 septembre
-5 mai
-12 avril
-11 septembre
-11 septembre
-18 février
-12 février
 
 2003
+2005
 2003
 2003
-2003
-2003
-2003
-2004
-2003
-2003
-2003
-2004
-2004
 2003
 2003
 2003
@@ -1572,74 +1551,266 @@ Irlande
 2004
 2003
 2003
+2005
+2003
 2004
 2004
+2003
 
 27
 
 0.451.431
 
-Etats parties
-
 Protection de la nature et du paysage
+
+Etats parties
 
 Ratification
 Adhésion (A)
 
+Finlande
+France
+Gambie
+Ghana
+Grèce
+Grenade
+Guatemala
+Hongrie
+Iles Marshall
+Iles Salomon
+Inde
+Indonésie
+Iran
+Irlande
 Italie
-24 mars
 Japon
-21 novembre
 Jordanie
-11 novembre
 Kenya
-24 janvier
 Kiribati
-20 avril
+Laos
 Lesotho
-20 septembre
 Lettonie
-13 février
 Libéria
-15 février
 Lituanie
-7 novembre
 Luxembourg
-28 août
 Madagascar
-24 novembre
 Malaisie
-9 septembre
 Maldives
-3 septembre
 Mali
-28 août
 Maurice
-11 avril
 Mexique
-27 août
 Moldova
-4 mars
 Mongolie
-22 juillet
 Mozambique
-21 octobre
+Namibie
 Nauru
-12 novembre
 Nicaragua
-28 août
+Niger
 Nigéria
-15 juillet
 Nioué
-8 juillet
 Norvège
-10 mai
+Nouvelle-Zélande
 Oman
-11 avril
 Ouganda
-30 novembre
 Palaos
+
+9 juillet
+7 avril
+9 juin
+30 mai
+21 mai
+5 février
+28 octobre
+13 janvier
+27 janvier
+28 juillet
+17 janvier
+3 décembre
+20 novembre
+14 novembre
+24 mars
+21 novembre
+11 novembre
+24 janvier
+20 avril
+3 août
+20 septembre
+13 février
+15 février
+7 novembre
+28 août
+24 novembre
+9 septembre
+3 septembre
+28 août
+11 avril
+27 août
+4 mars
+22 juillet
+21 octobre
+10 février
+12 novembre
+28 août
+30 septembre
+15 juillet
+8 juillet
+10 mai
+24 février
+11 avril
+30 novembre
 13 juin
+
+28
+
+Entrée en vigueur
+
+2004
+2003
+2004
+2003 A
+2004
+2004
+2004 A
+2004
+2003 A
+2004 A
+2003
+2004
+2003
+2003
+2004
+2003 A
+2003
+2002
+2004
+2004 A
+2001 A
+2004 A
+2002 A
+2003
+2002
+2003
+2003
+2002 A
+2002
+2002 A
+2002
+2003
+2003 A
+2002
+2005
+2001 A
+2002
+2004
+2003
+2002 A
+2001
+2005
+2003 A
+2001
+2003
+
+7 octobre
+11 septembre
+7 septembre
+11 septembre
+19 août
+5 mai
+26 janvier
+12 avril
+11 septembre
+26 octobre
+11 septembre
+3 mars
+18 février
+12 février
+22 juin
+19 février
+9 février
+11 septembre
+19 juillet
+1er novembre
+11 septembre
+13 mai
+11 septembre
+5 février
+11 septembre
+22 février
+2 décembre
+11 septembre
+11 septembre
+11 septembre
+11 septembre
+11 septembre
+20 octobre
+11 septembre
+11 mai
+11 septembre
+11 septembre
+29 décembre
+13 octobre
+11 septembre
+11 septembre
+25 mai
+11 septembre
+11 septembre
+11 septembre
+
+2004
+2003
+2004
+2003
+2004
+2004
+2005
+2004
+2003
+2004
+2003
+2005
+2004
+2004
+2004
+2004
+2004
+2003
+2004
+2004
+2003
+2004
+2003
+2004
+2003
+2004
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2005
+2003
+2003
+2004
+2003
+2003
+2003
+2005
+2003
+2003
+2003
+
+0.451.431
+
+Prévention des risques biotechnologiques - Prot.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Panama
 1er mai
 Paraguay
@@ -1650,12 +1821,16 @@ Pérou
 14 avril
 Pologne
 10 décembre
+Portugal
+30 septembre
 République tchèque
 8 octobre
 Roumanie
 30 juin
 Royaume-Uni
 19 novembre
+Rwanda
+22 juillet
 Saint-Kitts-et-Nevis
 23 mai
 Saint-Vincent-et-les Grenadines27 août
@@ -1675,91 +1850,80 @@ Suède
 8 août
 Suisse
 26 mars
-28
+Syrie*
+1er avril
+Tadjikistan
+12 février
+Tanzanie
+24 avril
+Togo
+2 juillet
+Tonga
+18 septembre
+Trinité-et-Tobago
+5 octobre
+Tunisie
+22 janvier
+Turquie
+24 octobre
+Ukraine
+6 décembre
+Venezuela
+13 mai
+Vietnam
+21 janvier
+Zambie
+27 avril
+Zimbabwe
+25 février
+*
 
 Entrée en vigueur
 
+2002
 2004
+2002
+2004
+2003
+2004
+2001
+2003
+2003
+2004
+2001 A
 2003 A
+2002
+2003
+2004
 2003
 2002
 2004
-2001 A
+2002
+2002
 2004 A
-2002 A
-2003
-2002
-2003
-2003
-2002 A
-2002
-2002 A
-2002
-2003
+2004 A
 2003 A
-2002
-2001 A
-2002
+2004
+2003 A
+2000 A
+2003
 2003
 2002 A
-2001
-2003 A
-2001
-2003
 2002
-2004
-2002
-2004
-2003
-2001
-2003
-2003
-2001 A
-2003 A
-2002
-2003
-2004
-2003
-2002
-2004
-2002
-2002
+2004 A
+2004 A
+2005
 
-22 juin
-19 février
-9 février
-11 septembre
-19 juillet
-11 septembre
-13 mai
-11 septembre
-5 février
-11 septembre
-22 février
-2 décembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-20 octobre
-11 septembre
-11 septembre
-11 septembre
-13 octobre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
 11 septembre
 8 juin
 11 septembre
 13 juillet
 9 mars
+29 décembre
 11 septembre
 28 septembre
 17 février
+20 octobre
 11 septembre
 25 novembre
 11 septembre
@@ -1770,107 +1934,10 @@ Entrée en vigueur
 26 juillet
 11 septembre
 11 septembre
-
-2004
-2004
-2004
-2003
-2004
-2003
-2004
-2003
-2004
-2003
-2004
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2004
-2003
-2004
-2004
-2003
-2003
-2004
-2003
-2003
-2003
-2004
-2004
-2004
-2003
-2004
-2003
-2003
-
-0.451.431
-
-Prévention des risques biotechnologiques - Prot.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Syrie*
-Tadjikistan
-Tanzanie
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
-Venezuela
-Vietnam
-Zambie
-
-1er avril
-12 février
-24 avril
-18 septembre
-5 octobre
-22 janvier
-24 octobre
-6 décembre
-13 mai
-21 janvier
-27 avril
-
-*
-
-a
-
-Entrée en vigueur
-
-2004 A
-2004 A
-2003 A
-2003 A
-2000 A
-2003
-2003
-2002 A
-2002
-2004 A
-2004 A
-
 30 juin
 12 mai
 11 septembre
+30 septembre
 17 décembre
 11 septembre
 11 septembre
@@ -1879,25 +1946,47 @@ Entrée en vigueur
 11 septembre
 20 avril
 25 juillet
+26 mai
 
+2003
+2004
+2003
+2004
+2004
+2004
+2003
+2003
 2004
 2004
 2003
 2003
 2003
+2004
+2004
+2004
 2003
 2004
 2003
 2003
 2004
 2004
+2003
+2004
+2003
+2003
+2003
+2004
+2003
+2003
+2004
+2004
+2005
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux îles Féroé et au Groenland.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 29
 
