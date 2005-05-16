@@ -4,15 +4,15 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2005-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20050120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20050120-it-pdf-a.pdf"
+version: "2005-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20050517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20050517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 25 gennaio 2005)
+del 19 gennaio 2005 (Stato 10 maggio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -60,22 +60,23 @@ la fornitura di indumenti di protezione (ad es. giubbotti antiproiettile) destin
 all’utilizzazione individuale da parte del personale delle Nazioni Unite, di
 rappresentanti dei media e del personale umanitario.
 
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
+
 RU 2005 313
 1
 RS 946.231
 2
 www.un.org (Documentation, Maps/Security Council/Resolutions)
-
-1
+3
+RS 946.202
+4
+RS 514.51
 
 946.231.16
+Art. 2
 
 Commercio con l’estero
-
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
-
-Art. 2
 
 Blocco degli averi e delle risorse economiche
 
@@ -99,8 +100,9 @@ a.
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento
-di finanziamento delle esportazioni;
+accrediti, polizze di carico, contratti di assicurazione, documenti di
+titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro
+strumento di finanziamento delle esportazioni;
 
 b.
 
@@ -126,26 +128,20 @@ Divieto di importazione e di transito di diamanti grezzi
 
 Sono vietati l’importazione e il transito, nonché il magazzinaggio in depositi doganali
 o l’uscita da depositi doganali di diamanti grezzi provenienti direttamente o indirettamente dalla Liberia, a prescindere dal loro Paese d’origine.
-
-3
-4
-
-2
-
-RS 946.202
-RS 514.51
-
-Provvedimenti nei confronti della Liberia
-
 Art. 5
-
-946.231.16
 
 Divieto d’importazione di legname rotondo e prodotti del legno
 
 1 L’importazione di legname rotondo e di prodotti del legno originari della Liberia è
 
 vietata.
+
+2
+
+Provvedimenti nei confronti della Liberia
+
+946.231.16
+
 2 Il divieto di importazione si applica alle merci delle voci 4401–4421, 4701–4705,
 
 9401.6100, 9401.6900, 9403.3000–9403.6000 e 9406.0010 della tariffa doganale5.
@@ -199,7 +195,14 @@ Disposizioni penali
 1 Chiunque viola gli articoli 1, 2, 4, 5 o 6 della presente ordinanza è punito confor-
 
 memente all’articolo 9 LEmb.
+2 Chiunque
 
+viola l’articolo 8 della presente ordinanza è punito conformemente
+all’articolo 10 LEmb.
+
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal Seco;
+
+esso può ordinare sequestri e confische.
 5
 
 RS 632.10 allegato
@@ -209,15 +212,6 @@ RS 632.10 allegato
 946.231.16
 
 Commercio con l’estero
-
-2 Chiunque
-
-viola l’articolo 8 della presente ordinanza è punito conformemente
-all’articolo 10 LEmb.
-
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal Seco;
-
-esso può ordinare sequestri e confische.
 
 Sezione 3: Disposizioni finali
 Art. 10
@@ -611,11 +605,8 @@ Other Information
 
 Commercio con l’estero
 
-Cyril
-
-Ibrahim
-
-Viktor Anatoljevitch
+Viktor
+Anatoljevitch
 
 Charles
 
@@ -624,11 +615,9 @@ M. Moussa
 Gerald
 
 Maurice
-
-ALLEN
-
-BAH (BALDE)
-(BA)
+Randolph
+(Randolf)
+Raphael
 
 BOUT
 
@@ -639,12 +628,21 @@ CISSE
 COOPER
 
 COOPER
+COOPER
 
 9
 
-First Name
+7
 
-Last Name
+Cyril
+Ibrahim
+
+ALLEN
+BAH (BALDE)
+(BA)
+
+Alexander
+GALLEY
 
 BUTT,
 BONT,
@@ -655,28 +653,34 @@ Vitali
 
 BALDE
 
-Alias
+ALIAS
 
-10 JUN 1949
+18 AUG 1960
+
+28 OCT 1950
 
 24 DEC 1946
 (14 DEC 1957)
+10 JUN 1949
 
 29 AUG 1948
 
 13 JAN 1967
 (13 JAN 1970)
 
+26 JUL 1952
 C1950
 (15 JUL 1969)
 
-26 JUL 1952
+DATE OF BIRTH
 
-Date of birth
+Nuovo testo giusta il n. I dell'O del DFE del 26 apr. 2005 (RU 2005 2055).
 
-Persone che sottostanno al divieto di entrata e di transito
+DAGO GNADRE
 
-Provvedimenti nei confronti della Liberia
+FIRST NAME
+
+LAST NAME
 
 Liberian DPL PPT #
 D00154899
@@ -686,105 +690,109 @@ D00154899
 21N0557148
 44N3570350
 
-Passport Number
+PASSPORT
+NUMBER
 
-Former Liberian Maritime Registry
-Liaison to International Maritime
-Organization.
+Elenco delle persone interessate dal divieto di entrata e transito in Svizzera
 
-Former Chief of Presidential
-Protocol.
+Provvedimenti nei confronti della Liberia
+
+Former director of Robertsfield airport.
+
+Former Liberian Maritime Registry Liaison to
+International Maritime Organization.
+
+Former Chief of Presidential Protocol.
 
 Former Minister of Finance.
 
-Former Chairman, National Patriotic
-Party.
+Former Chairman, National Patriotic Party.
 
-Other Information
+OTHER INFORMATION
 
-Allegato 2
+Allegato 27
 (art. 6 cpv. 1)
 
 946.231.16
 
-Randolph
-(Randolf)
-
-Raphael
-
-James
-(Willie Adolphus)
-
+James(Willie
+Adolphus)
+«Sumo»
 Wesseh
 
-Gerard
-
-Gabriel
-
-Adolphus Saye
-(General)
-
-Montgomery
-
-Orhan
-
-Belle
-
-Jenkins
+TENNIS
 
 Duane
-
 Talal
+Khalid
 
-COOPER
+Kia
 
-DAGO GNADRE
+Martin
 
-DENNIS
-
-DENNIS
-
-DESNOES
-
-DOE
-
-DOLO
-
-DOLO
-
-DRAGAS
-
-DUNBAR
-
-DUNBAR
+Myrtle
 
 EGLI
-
 ELDINE
+ELDINE
+
+FARLEY
+
+GEORGE
+
+GIBSON
 
 10
 
-First Name
+DOLO
+DRAGAS
+DUNBAR
+DUNBAR
+DWEH
 
-Last Name
+Gerard
+Gabriel
+Adolphus Saye
+(General)
+Montgomery
+Orhan
+Belle
+Jenkins
+George
+
+DESNOES
+DOE
+DOLO
+
+TENNIS
+TENNIS
+
+FIRST NAME
+
+LAST NAME
 
 946.231.16
 
-General Peanut Butter
+White Flower
+B-50
+
+General Peanut
+Butter
+
+General Mark-1
 
 «Coco» DENNIS
 
-Alexander GALLEY
+ALIAS
 
-Alias
+03 NOV 1952
 
 14 APR 1955
 
-10 JAN 1947
-
-27 OCT 1963
-
 20 DEC 1972
+27 OCT 1963
+10 JAN 1947
+6 MAR 1959
 
 16 JUL 1941
 
@@ -792,93 +800,65 @@ Alias
 
 15 MAR 1948
 
-18 AUG 1960
+DATE OF BIRTH
 
-28 OCT 1950
+Nationality: Liberia
 
-Date of birth
+Nationality: Liberia
 
-Passport Number
+Nationality: Liberia
 
+PASSPORT
+NUMBER
+
+Former Minister of Lands, Mines, and Energy.
+Suspended Speaker of the National Transitional
+Legislative Assembly (NTLA). Founding
+member of LURD.
+Chief Executive Officer of Ducor World Airlines.
 Lebanese businessman.
-
-Chief Executive Officer of Ducor
-World Airlines.
-
-Former Minister of Lands, Mines,
-and Energy.
+Informal Advisor to former Liberian President
+Charles Taylor.
+MODEL’s former Commanding «General» in
+Buchanan and Inspector General in the Ministry of
+Commerce and Industry.
+Ambassador of Liberia to the Federal Republic of
+Nigeria.
 
 Business partner of Slobodan TESIC
 
-Former Consultant to Commissioner
-of the Bureau of Maritime Affairs.
+«General» for the former LURD armed faction.
+Former Consultant to Commissioner of the
+Bureau of Maritime Affairs.
 
-Former director of Robertsfield
-airport.
-
-Other Information
+OTHER INFORMATION
 
 Commercio con l’estero
 
-Khalid
-
-Martin
-
-Myrtle
-
-Reginal B. (Sr.)
-
-Macifierran Momo
-
-Baba
-
-Aleksic
-
-Pasti
-
-Joseph Wong
-
-Ali
-
 Zarr (Zack)
 (General)
-
-ELDINE
-
-GEORGE
-
-GIBSON
-
-GOODRIDGE
-(GOODRICH)
-
-JIBBA
-(JEBBA)
-
-JOBE
-
-JOVAN
-
-KADIMA
-
-KIIA TAI
-
-KLEILAT
+Gus
 
 KOFFI
 (KOFI)
 
 11
 
-First Name
+KOUWENHOVEN
+(KOUENHOVEN)
+(KOUENHAVEN)
 
-Last Name
+Aleksic
+Pasti
+Joseph Wong
+ALI
 
-Provvedimenti nei confronti della Liberia
+JOVAN
+KADIMA
+KIIA TAI
+KLEILAT
 
-Momoh GIBBA
-
-Alias
+15 SEPT 1942
 
 10 JULY 1970
 in Beirut
@@ -889,73 +869,104 @@ in Beirut
 
 4 MAY 1972
 
+Sampson
+Macifierran
+Momo
+Baba
+
+Momoh GIBBA
+
 11 NOV 1952
 
-03 NOV 1952
+Reginal B. (Sr.)
 
-Date of birth
+DATE OF BIRTH
+
+GOODRIDGE
+(GOODRICH)
+GWEN
+JIBBA
+(JEBBA)
+JOBE
+
+ALIAS
+
+FIRST NAME
+
+LAST NAME
+
+Provvedimenti nei confronti della Liberia
 
 D001993-00
 
-Passport Number
+Nationality: Liberia
+
+PASSPORT
+NUMBER
+
+Owner of Hotel Africa and President of the
+Oriental Timber Company.
 
 Lebanese National.
 
-Employee of the Serbian company
-Aviogenex.
+Former Minister for Culture, Information and
+Tourism.
+Former LURD «General».
+Former Senior Aide-de-Camp to ex-President
+Taylor.
+Former Director of the Gambia New Millenium
+Air company. Former member of Parliament of
+the Gambia.
+Employee of the Serbian company Aviogenex.
 
-Former Director of the Gambia New
-Millenium Air company. Former
-member of Parliament of the Gambia.
-
-Former Senior Aide-de-Camp to
-ex-President Taylor.
-
-Former Minister for Culture, Information and Tourism.
-
-Ambassador of Liberia to the
-Federal Republic of Nigeria..
-
-Informal Advisor to former Liberian
-President Charles Taylor.
-
-Other Information
+OTHER INFORMATION
 
 946.231.16
 
-Gus
-
-Leonid
-
 Grace Beatrice
-
 Aziz
 
-KOUWENHOVEN
-(KOUENHOVEN)
-(KOUENHAVEN)
+John T.
 
-MININ
+Simon
+Sanjivan
 
 MINOR
-
 NASSOUR
 (NASR)
+OSSAILY
+REFELL
+(REFFEL)
+RICHARDSON
+
+ROSENBLUM
+RUPRAH
 
 12
 
-First Name
+Leonid
 
-Last Name
+MININ
+
+Samih
+Victoria
+
+FIRST NAME
+
+LAST NAME
 
 946.231.16
 
-18 OCT 1946
+Samir NASR
 
-18 OCT 1946
+Samir HUSSEINI
 
-KERLER, Vladamir
-(Vladimir)
+BLAVSTEIN,
+BLYUVSHTEIN,
+BLYAFSHTEIN,
+BLUVSHTEIN,
+BLYUFSHTEIN
+KERLER, Vladamir (Vladimir)
 Abramovich
 POPILO-VESKI
 (POPELA/
@@ -965,26 +976,28 @@ Abramovich
 BRESLAN, Wulf
 OSOLS, Igor
 
-1961
+ALIAS
+
+10 DEC 1949
+(01 DEC 1949)
+21 SEP 1943
+09 AUG 1966
 
 31 MAY 1942
+1961
 
 10 JUL NK
 14 DEC 1947
 
+18 OCT 1946
+
+18 OCT 1946
+
 14 DEC 1947
 
-15 SEPT 1942
+DATE OF BIRTH
 
-Date of birth
-
-BLAVSTEIN,
-BLYUVSHTEIN,
-BLYAFSHTEIN,
-BLUVSHTEIN,
-BLYUFSHTEIN
-
-Alias
+D-001829-00
 
 Nationality:
 Israeli
@@ -995,80 +1008,80 @@ Forged German Passports:
 18106739D (MININ)
 Greek: no details
 Israeli Passports:
-6019832 (6/11/94-5/11/99)
-9001689 (23/1/97-22/1/02)
+6019832
+(6/11/94-5/11/99)
+9001689
+(23/1/97-22/1/02)
 90109052 (26/11/97)
 Russian Passport:
 KI0861177
 
-Passport Number
+PASSPORT
+NUMBER
 
-Owner of Hotel Africa and President
-of the Oriental Timber Company.
+Businessman
+Former Deputy Commissioner of the Bureau of
+Maritime Affairs.
 
-Other Information
+Former National Security Advisor.
+
+OTHER INFORMATION
 
 Commercio con l’estero
 
-Samih
-
-Victoria
-
-John T.
-
-Simon
-
-Sanjivan
-
-Mohamed Ahmad
-
-Emmanuel (II)
-
-Edwin
-
-Agnes Reeves
+17 DEC 1960
 
 Charles (Jr.)
+Charles Ghankay
+D. Benjamin
+(Jr.)
 
-OSSAILY
+Jewell Howard
 
-REFELL
-(REFFEL)
+Tupee Enid
+Slobodan
 
-RICHARDSON
-
-ROSENBLUM
-
-RUPRAH
-
-SALAMI
-(SALAME)
-
-SHAW
-
-SNOWE
-
+TAYLOR
 TAYLOR
 
 TAYLOR
+(HOWARD
+TAYLOR)
+TAYLOR
+TESIC
+(TEZIC)
 
 13
 
-First Name
+TUAH
+(TOUAH)
 
-Last Name
+Joseph
+(Joachim)
 
-Provvedimenti nei confronti della Liberia
+17 JAN 1963
+
+Agnes Reeves
+
+TAYLOR
+
+TAYLOR
+
+Edwin
+
+SNOWE
 
 Chuckie
 
-REEVES-TAYLOR
+REEVES-TAYL
+OR
 
-Samir NASR
+Emmanuel (II)
 
-Samir HUSSEINI
+SHAW
 
-Alias
+01 SEP 1947
+(28 JAN 1948)
 
 27 SEP 1965
 
@@ -1076,60 +1089,68 @@ Alias
 
 22 SEP 1961
 
-09 AUG 1966
+Mohamed
+Ahmad
 
-21 SEP 1943
+DATE OF BIRTH
 
-10 DEC 1949
-(01 DEC 1949)
+SALAMI
+(SALAME)
 
-Date of birth
+ALIAS
+
+FIRST NAME
+
+LAST NAME
+
+Provvedimenti nei confronti della Liberia
+
+Liberian Diplomatic
+passport #D00353
+
+D/003835-04
+(4/6/04-3/6/06)
+
+Nationality: Liberia
 
 Nationality: Liberia
 
 Nationality: Lebanese
 
-D-001829-00
+PASSPORT
+NUMBER
 
-Passport Number
+Former deputy of Benjamen Yeaten.
 
-Son of ex-President Taylor.
+Serbian national, director of the society
+«TEMEX».
 
-Representative to the International
-Maritime Organization/Former
-Senior Member of the Liberian
+Director of Passports and Visas at the Ministry of
+Foreign Affairs in Liberia. MODEL’s former
+Chief of Staff.
+Spouse of ex-President Taylor
+
+Former economic adviser to ex-President Taylor.
+Director of Lonestar airways.
+Managing Director of the Liberian Petroleum and
+Refining Corporation (LPRC).
+Representative to the
+International Maritime Organization/
+Former Senior Member of the Liberian
 Government.
+Son of ex-President Taylor.
+Ex-President of Liberia.
 
-Managing Director of the Liberian
-Petroleum and Refining Corporation
-(LPRC).
+Owner, Mohamed and Company Logging
+company.
 
-Former economic adviser to
-ex-President Taylor. Director of
-Lonestar airways.
-
-Owner, Mohamed and Company
-Logging company.
-
-Businessman
-Former Deputy Commissioner of the
-Bureau of Maritime Affairs.
-
-Former National Security Advisor.
-
-Other Information
+OTHER INFORMATION
 
 946.231.16
-
-Joseph
-(Joachim)
 
 Benoni
 
 Benjamin
-
-TUAH
-(TOUAH)
 
 UREY
 
@@ -1138,41 +1159,17 @@ YEATEN
 
 14
 
-Slobodan
+FIRST NAME
 
-TESIC
-(TEZIC)
+LAST NAME
+
+946.231.16
+
+ALIAS
 
 22 JUN 1957
 
-17 DEC 1960
-
-Tupee Enid
-
-TAYLOR
-
-01 SEP 1947
-(28 JAN 1948)
-
-Date of birth
-
-17 JAN 1963
-
-Charles Ghankay
-
-TAYLOR
-
-Alias
-
-TAYLOR
-Jewell Howard
-(HOWARD TAYLOR)
-
-First Name
-
-Last Name
-
-946.231.16
+DATE OF BIRTH
 
 Liberian Diplomatic
 passport
@@ -1182,29 +1179,14 @@ D-00148399
 Liberian Diplomatic
 passport
 
-Liberian Diplomatic
-passport #D00353
+PASSPORT
+NUMBER
 
-D/003835-04
-(4/6/04-3/6/06)
+Former head of the Special Security Unit in
+Liberia.
 
-Passport Number
+Ex-Commissioner Maritime Affairs of Liberia.
 
-Former head of the Special Security
-Unit in Liberia.
-
-Ex-Commissioner Maritime Affairs
-of Liberia.
-
-Former deputy of Benjamen Yeaten.
-
-Serbian national, director of the
-society «TEMEX».
-
-Spouse of ex-President Taylor
-
-Ex-President of Liberia.
-
-Other Information
+OTHER INFORMATION
 
 Commercio con l’estero
