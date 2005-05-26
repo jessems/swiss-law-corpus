@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20040614/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20040614-it-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20050527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 24 agosto 2004)
+(Stato 14 giugno 2005)
 
 Art. 1
 
@@ -48,7 +48,8 @@ gruppo I dell’Allegato A;
 
 –
 
-il livello calcolato di produzione nel 1989 delle sostanze controllate appartenenti al gruppo I dell’Allegato C, sommato al 2,8 per cento del livello calcolato di produzione nel 1989 delle sostanze controllate appartenenti al
+il livello calcolato di produzione nel 1989 delle sostanze controllate appartenenti al gruppo I dell’Allegato C, sommato al 2,8 per cento del livello
+calcolato di produzione nel 1989 delle sostanze controllate appartenenti al
 gruppo I dell’Allegato A.
 
 RU 2003 3294; FF 2002 906
@@ -214,26 +215,33 @@ approvazione.
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione dell’emendamento il 14 giugno 2004
+Campo d'applicazione il 27 maggio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
+Austria
+Bahamas
 Barbados
+Bhutan
+Brasile
 Bulgaria
 Burkina Faso
 Burundi
 Canada
 Cile
+Cipro
 Comore
-Comunità europea
-(CE/UE/CEE)
+Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Croazia
-Danimarca*
+Danimarca
+Emirati Arabi Uniti
 Estonia
 Finlandia
 Francia
@@ -250,58 +258,34 @@ Islanda
 Isole Cook
 Isole Marshall
 Israele
+Italia
+Kiribati
+Lettonia
+Liberia
 Liechtenstein
 Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malaysia
-Maldive
-Mali
-Malta
-Maurizio
-Micronesia
-Monaco
-Nigeria
 
+17 giugno
+23 settembre
+16 marzo
 10 dicembre
+23 agosto
+30 giugno
 15 aprile
 11 novembre
 18 ottobre
 9 febbraio
 3 maggio
+2 settembre
 2 dicembre
-
-2002 A
-2002 A
-2002
-2001
-2001
-2000
-2002 A
-
-10 marzo
-14 luglio
-9 febbraio
-25 febbraio
-25 febbraio
-25 febbraio
-2 marzo
-
-2003
-2002
-2003
-2002
-2002
-2002
-2003
-
 25 marzo
 19 ottobre
+23 marzo
 13 dicembre
 9 gennaio
 25 aprile
 24 settembre
+16 febbraio
 22 dicembre
 18 giugno
 25 luglio
@@ -318,26 +302,38 @@ Nigeria
 22 dicembre
 19 maggio
 15 aprile
+22 ottobre
+9 agosto
+9 luglio
+30 novembre
 23 dicembre
 17 marzo
-22 gennaio
-23 maggio
-16 gennaio
-26 ottobre
-3 settembre
-25 marzo
-22 dicembre
-24 marzo
-27 novembre
-3 aprile
-24 maggio
 
+6
+
+Entrata in vigore
+
+2004 A
+2004
+2005
+2002 A
+2004 A
+2004
+2002 A
+2002
+2001
+2001
+2000
+2004
+2002 A
 2002
 2001 A
+2005 A
 2001 A
 2004
 2002
 2003
+2005 A
 2003
 2001
 2003
@@ -354,26 +350,34 @@ Nigeria
 2003 A
 2004 A
 2004
-2003
 2004
-2001
-2002 A
-2002 A
-2001
-2002 A
+2004 A
 2004
-2003
-2003
-2001 A
+2004 A
 2003
 2004
 
+15 settembre
+22 dicembre
+14 giugno
+10 marzo
+21 novembre
+28 settembre
+14 luglio
+9 febbraio
+25 febbraio
+25 febbraio
+25 febbraio
+1° dicembre
+2 marzo
 23 giugno
 25 febbraio
+21 giugno
 13 marzo
 8 aprile
 24 luglio
 23 dicembre
+17 maggio
 21 marzo
 25 febbraio
 23 ottobre
@@ -390,26 +394,34 @@ Nigeria
 21 marzo
 17 agosto
 14 luglio
+20 gennaio
+7 novembre
+7 ottobre
+28 febbraio
 22 marzo
 15 giugno
-25 febbraio
-21 agosto
-16 aprile
-25 febbraio
-2 dicembre
-23 giugno
-21 marzo
-22 giugno
-25 febbraio
-2 luglio
-22 agosto
 
+2004
+2004
+2005
+2003
+2004
+2004
+2002
+2003
 2002
 2002
 2002
 2004
+2003
+2002
+2002
+2005
+2002
+2004
 2002
 2003
+2005
 2004
 2002
 2003
@@ -426,23 +438,12 @@ Nigeria
 2004
 2004
 2004
+2005
 2004
 2004
-2002
-2002
-2002
-2002
-2002
+2005
 2004
 2004
-2003
-2002
-2003
-2004
-
-6
-
-Entrata in vigore
 
 Sostanze che impoveriscono lo strato d’ozono–
 Emendamento al Protocollo di Montreal del 3 dicembre 1999
@@ -452,11 +453,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lussemburgo
+Macedonia
+Madagascar
+Malaysia
+Maldive
+Mali
+Malta
+Maurizio
+Micronesia
+Monaco
+Nauru
+Nigeria
 Niue
 Norvegia
 Nuova Zelanda
 Tokelau
-Paesi Bassia
+Oman
+Paesi Bassi*
 Palau
 Panama
 Regno Unito
@@ -466,6 +480,7 @@ Saint Lucia
 Samoa
 Seicelle
 Senegal
+Serbia e Montenegro
 Sierra Leone
 Slovacchia
 Slovenia
@@ -473,6 +488,7 @@ Somalia
 Spagna
 Sri Lanka
 Stati Uniti
+Sudafrica
 Sudan
 Svezia
 Svizzera
@@ -481,14 +497,24 @@ Tanzania
 Togo
 Tonga
 Trinidad e Tobago
-Turchia
-Ungheria
-Uruguay
 
+22 gennaio
+23 maggio
+16 gennaio
+26 ottobre
+3 settembre
+25 marzo
+22 dicembre
+24 marzo
+27 novembre
+3 aprile
+10 settembre
+24 maggio
 22 dicembre
 29 novembre
 8 giugno
 8 giugno
+19 gennaio
 13 novembre
 29 maggio
 5 dicembre
@@ -499,6 +525,7 @@ Uruguay
 4 ottobre
 26 agosto
 8 ottobre
+22 marzo
 29 agosto
 22 maggio
 23 gennaio
@@ -506,6 +533,7 @@ Uruguay
 19 febbraio
 27 novembre
 1° ottobre
+11 novembre
 18 maggio
 28 marzo
 28 agosto
@@ -514,22 +542,28 @@ Uruguay
 26 novembre
 26 novembre
 29 ottobre
-24 ottobre
-23 aprile
-9 settembre
-
-*
-
-a
 
 0.814.021.4
 
 Entrata in vigore
 
+2001
+2002 A
+2002 A
+2001
+2002 A
+2004
+2003
+2003
+2001 A
+2003
+2004 A
+2004
 2003 A
 2001
 2001
 2001
+2005
 2001
 2001 A
 2001
@@ -540,6 +574,7 @@ Entrata in vigore
 2001
 2002 A
 2003
+2005 A
 2001 A
 2002
 2003
@@ -548,6 +583,7 @@ Entrata in vigore
 2002
 2003
 2004 A
+2004 A
 2002
 2002
 2001 A
@@ -555,14 +591,24 @@ Entrata in vigore
 2001
 2003
 2003
-2003
-2002
-2003 A
 
+25 febbraio
+21 agosto
+16 aprile
+25 febbraio
+2 dicembre
+23 giugno
+21 marzo
+22 giugno
+25 febbraio
+2 luglio
+9 dicembre
+22 agosto
 21 marzo
 27 febbraio
 25 febbraio
 25 febbraio
+19 aprile
 25 febbraio
 25 febbraio
 5 marzo
@@ -573,6 +619,7 @@ Entrata in vigore
 25 febbraio
 24 novembre
 6 gennaio
+20 giugno
 25 febbraio
 20 agosto
 23 aprile
@@ -580,6 +627,7 @@ Entrata in vigore
 20 maggio
 25 febbraio
 30 dicembre
+9 febbraio
 16 agosto
 26 giugno
 26 novembre
@@ -588,24 +636,35 @@ Entrata in vigore
 25 febbraio
 24 febbraio
 27 gennaio
-24 gennaio
-22 luglio
-8 dicembre
 
-2004
-2002
-2002
-2002
 2002
 2002
 2002
 2002
 2002
 2004
+2004
+2003
+2002
+2003
+2004
+2004
+2004
+2002
+2002
+2002
+2005
+2002
+2002
 2002
 2002
 2002
 2004
+2002
+2002
+2002
+2004
+2005
 2002
 2002
 2003
@@ -613,6 +672,7 @@ Entrata in vigore
 2002
 2003
 2003
+2005
 2004
 2002
 2002
@@ -621,21 +681,60 @@ Entrata in vigore
 2002
 2004
 2004
-2004
-2002
-2003
-
-Dichiarazioni, vedi qui appresso.
-Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
-od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
-Per il Regno in Europa
-
 7
 
 0.814.021.4
 
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Tunisia
+Turchia
+Tuvalu
+Ungheria
+Uruguay
+Vietnam
+
+16 maggio
+24 ottobre
+4 ottobre
+23 aprile
+9 settembre
+3 dicembre
+
+*
+
 8
 
-Protezione dell'equilibrio ecologico
+Entrata in vigore
+
+2005 A
+2003
+2004
+2002
+2003 A
+2004
+
+14 agosto
+24 gennaio
+2 gennaio
+22 luglio
+8 dicembre
+3 marzo
+
+2005
+2004
+2005
+2002
+2003
+2005
+
+Dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.

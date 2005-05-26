@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20040614/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20040614-de-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20050527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 24. August 2004)
+(Stand am 14. Juni 2005)
 
 Art. 1
 
@@ -193,7 +193,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich der Änderung am 14. Juni 2004
+Geltungsbereich am 27. Mai 2005
 Vertragsstaaten
 
 Ratifikation
@@ -201,13 +201,17 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Afghanistan
+Bahamas
 Barbados
+Bhutan
+Brasilien
 Bulgarien
 Burkina Faso
 Burundi
 Chile
 Cook-Inseln
-Dänemark*
+Dänemark
 Deutschland
 Estland
 Europäische Gemeinschaft
@@ -221,200 +225,173 @@ Guinea-Bissau
 Indien
 Island
 Israel
+Italien
 Jamaika
 Japan
 Jordanien
 Kanada
+Kiribati
 Komoren
 Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
+Lettland
+Liberia
 Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
-Malaysia
-Malediven
-Mali
-Malta
-Marshallinseln
-Mauritius
-Mazedonien
-Mikronesien
-Monaco
 
-10. Dezember
+17. Juni
+2004 B
+16. März
+2005
+10. Dezember 2002 B
+23. August
+2004 B
+30. Juni
+2004
 15. April
-11. November
+2002 B
+11. November 2002
 18. Oktober
+2001
 3. Mai
-22. Dezember
-24. September
-28. Oktober
-22. Dezember
-
-2002 B
-2002 B
-2002
-2001
 2000
-2003 B
-2003
+22. Dezember 2003 B
+24. September 2003
+28. Oktober
 2002
-2003
+22. Dezember 2003
 
+15. September 2004
+14. Juni
+2005
 10. März
+2003
+21. November 2004
+28. September 2004
 14. Juli
+2002
 9. Februar
+2003
 25. Februar
+2002
 25. Februar
+2002
 21. März
-23. Dezember
+2004
+23. Dezember 2003
 26. Januar
+2003
 21. März
-
-2003
-2002
-2003
-2002
-2002
-2004
-2003
-2003
 2004
 
 25. März
+2002
 18. Juni
+2001
 25. Juli
-4. Dezember
+2003
+4. Dezember 2000 B
 12. Januar
+2004 B
 21. Januar
-12. November
+2002 B
+12. November 2002 B
 3. März
+2003 B
 31. März
+2004
 15. April
-24. September
+2004
+22. Oktober
+2004
+24. September 2003 B
 30. August
+2002
 1. Februar
+2001
 9. Februar
-2. Dezember
+2001
+9. August
+2004 B
+2. Dezember 2002 B
 19. Oktober
-13. Dezember
+2001 B
+23. März
+2005 B
+13. Dezember 2001 B
 9. Januar
+2004
 25. April
-23. Dezember
+2002
+9. Juli
+2004
+30. November 2004 B
+23. Dezember 2003
 17. März
+2004
 22. Januar
+2001
 16. Januar
-26. Oktober
-3. September
-25. März
-22. Dezember
-19. Mai
-24. März
-23. Mai
-27. November
-3. April
-
-2002
-2001
-2003
-2000 B
-2004 B
 2002 B
-2002 B
-2003 B
-2004
-2004
-2003 B
-2002
-2001
-2001
-2002 B
-2001 B
-2001 B
-2004
-2002
-2003
-2004
-2001
-2002 B
-2001
-2002 B
-2004
-2003
-2004 B
-2003
-2002 B
-2001 B
-2003
 
 23. Juni
+2002
 25. Februar
+2002
 23. Oktober
+2003
 25. Februar
+2002
 11. April
+2004
 21. April
+2002
 10. Februar
+2003
 1. Juni
-29. Juni
-14. Juli
-23. Dezember
-28. November
-25. Februar
-25. Februar
-2. März
-25. Februar
-13. März
-8. April
-24. Juli
-22. März
-15. Juni
-25. Februar
-16. April
-25. Februar
-2. Dezember
-23. Juni
-21. März
-17. August
-22. Juni
-21. August
-25. Februar
-2. Juli
-
-2002
-2002
-2003
-2002
-2004
-2002
-2003
 0203
+29. Juni
 2004
+14. Juli
 2004
+20. Januar
+2005
+23. Dezember 2003
+28. November 2002
+25. Februar
+2002
+25. Februar
+2002
+7. November 2004
+2. März
 2003
+25. Februar
 2002
+21. Juni
+2005
+13. März
 2002
-2002
-2003
-2002
-2002
+8. April
 2004
+24. Juli
 2002
+7. Oktober
 2004
+28. Februar
+2005
+22. März
 2004
-2002
-2002
-2002
-2002
+15. Juni
 2004
-2004
-2004
-2003
+25. Februar
 2002
+16. April
 2002
-2003
 
 5
 
@@ -427,21 +404,36 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Malaysia
+Malediven
+Mali
+Malta
+Marshallinseln
+Mauritius
+Mazedonien
+Mikronesien
+Monaco
+Nauru
 Neuseeland
 Tokelau
-Niederlandea
+Niederlande*
 Nigeria
 Niue
 Norwegen
+Oman
+Österreich
 Palau
 Panama
 Ruanda
-Samoa
 St. Lucia
+Samoa
 São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
+Serbien und Montenegro
 Seychellen
 Sierra Leone
 Slowakei
@@ -450,164 +442,234 @@ Somalia
 Spanien
 Sri Lanka
 Sudan
+Südafrika
 Tansania
 Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik
+Tunesien
+Tuvalu
 Türkei
-Ungarn
-Uruguay
-Vereinigte Staaten
-Vereinigtes Königreich
 
+26. Oktober
+2001
+3. September 2002 B
+25. März
+2004
+22. Dezember 2003
+19. Mai
+2004 B
+24. März
+2003
+23. Mai
+2002 B
+27. November 2001 B
+3. April
+2003
+10. September 2004 B
 8. Juni
+2001
 8. Juni
-13. November
+2001
+13. November 2001
 24. Mai
-22. Dezember
-29. November
+2004
+22. Dezember 2003 B
+29. November 2001
+19. Januar
+2005
+23. September 2004
 29. Mai
-5. Dezember
+2001 B
+5. Dezember 2001
 7. Januar
+2004 B
+12. Dezember 2001
 4. Oktober
-12. Dezember
-19. November
+2001
+19. November 2001 B
 28. März
+2002
 28. August
+2002
 8. Oktober
+2003
+22. März
+2005 B
 26. August
+2002 B
 29. August
+2001 B
 22. Mai
+2002
 23. Januar
+2003
 1. August
+2001 B
 19. Februar
-27. November
+2002
+27. November 2002
 18. Mai
-6. Dezember
-26. November
-26. November
+2004 B
+11. November 2004 B
+6. Dezember 2002
+26. November 2001
+26. November 2003
 29. Oktober
+2003
 9. Mai
+2001
+16. Mai
+2005 B
+4. Oktober
+2004
 24. Oktober
+2003
+
+25. Februar
+2002
+2. Dezember 2002
+23. Juni
+2004
+21. März
+2004
+17. August
+2004
+22. Juni
+2003
+21. August
+2002
+25. Februar
+2002
+2. Juli
+2003
+9. Dezember 2004
+25. Februar
+2002
+25. Februar
+2002
+25. Februar
+2002
+22. August
+2004
+21. März
+2004
+27. Februar
+2002
+19. April
+2005
+22. Dezember 2004
+25. Februar
+2002
+5. März
+2002
+6. April
+2004
+12. März
+2002
+25. Februar
+2002
+25. Februar
+2002
+26. Juni
+2002
+26. November 2002
+6. Januar
+2004
+20. Juni
+2005
+24. November 2002
+25. Februar
+2002
+20. August
+2002
 23. April
-9. September
-1. Oktober
-12. Oktober
-
-*
-
-a
+2003
+25. Februar
+2002
+20. Mai
+2002
+25. Februar
+2003
+16. August
+2004
+9. Februar
+2005
+6. März
+2003
+25. Februar
+2002
+24. Februar
+2004
+27. Januar
+2004
+25. Februar
+2002
+14. August
+2005
+2. Januar
+2005
+24. Januar
+2004
 
 6
 
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+
+0.814.021.4
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
 In-Kraft-Treten
 
-2001
-2001
-2001
-2004
-2003 B
-2001
-2001 B
-2001
-2004 B
-2001
-2001
-2001 B
-2002
-2002
-2003
-2002 B
-2001 B
-2002
-2003
-2001 B
-2002
-2002
-2004 B
-2002
-2001
-2003
-2003
-2001
-2003
-2002
-2003 B
-2003
-2001
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zypern
 
-25. Februar
-25. Februar
-25. Februar
-22. August
-21. März
-27. Februar
-25. Februar
-5. März
-6. April
-25. Februar
-12. März
-25. Februar
-26. Juni
-26. November
-6. Januar
-24. November
-25. Februar
-20. August
 23. April
-25. Februar
-20. Mai
-25. Februar
-16. August
-6. März
-25. Februar
-24. Februar
-27. Januar
-25. Februar
-24. Januar
+2002
+9. September 2003 B
+16. Februar
+2005 B
+1. Oktober
+2003
+12. Oktober
+2001
+3. Dezember 2004
+2. September 2004
+
 22. Juli
-8. Dezember
-30. Dezember
+2002
+8. Dezember 2003
+17. Mai
+2005
+30. Dezember 2003
 25. Februar
+2002
+3. März
+2005
+1. Dezember 2004
 
-2002
-2002
-2002
-2004
-2004
-2002
-2002
-2002
-2004
-2002
-2002
-2002
-2002
-2002
-2004
-2002
-2002
-2002
-2003
-2002
-2002
-2003
-2004
-2003
-2002
-2004
-2004
-2002
-2004
-2002
-2003
-2003
-2002
+*
 
-Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
 Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
 bezogen werden.
-Für das Königreich in Europa.
+
+7
+
+0.814.021.4
+
+8
+
+Schutz des ökologischen Gleichgewichts
