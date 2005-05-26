@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 29 giugno 1990"
 lang: "it"
-version: "2004-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20040617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20040617-it-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20050527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 giugno 19922
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1992
 Entrato in vigore per la Svizzera il 15 dicembre 1992
 
-(Stato 31 agosto 2004)
+(Stato 14 giugno 2005)
 
 Art. 1
 
@@ -68,19 +68,18 @@ RS 0.814.021
 
 0.814.021.1
 
-B. Art. 1
-1.
-
 Protezione dell’equilibrio ecologico
 
-Definizioni
+B. Articolo 1 Definizioni
+1.
 
 Sostituire all’articolo 1 paragrafo 4 del protocollo il testo seguente:
-4. Per «sostanza controllata», si intende una sostanza figurante nell’allegato A
-o nell’allegato B al presente protocollo, sia isolata che miscelata. Tale definizione comprende gli isomeri di questa sostanza, tranne che sia diversamente
-specificato nel relativo allegato, ma esclude qualsiasi sostanza controllata o
-miscela presente in un prodotto lavorato, a meno che non si tratti di un
-contenitore utilizzato per il trasporto o l’immagazzinamento di tale sostanza.
+4. Per «sostanza controllata», si intende una sostanza figurante nell’allegato
+A o nell’allegato B al presente protocollo, sia isolata che miscelata. Tale
+definizione comprende gli isomeri di questa sostanza, tranne che sia diversamente specificato nel relativo allegato, ma esclude qualsiasi sostanza
+controllata o miscela presente in un prodotto lavorato, a meno che non si tratti
+di un contenitore utilizzato per il trasporto o l’immagazzinamento di tale
+sostanza.
 
 2.
 
@@ -99,7 +98,7 @@ comprende gli isomeri di questa sostanza, tranne eventuali difformi indicazioni 
 presente in un prodotto lavorato, a meno che non si tratti di un contenitore
 utilizzato per il trasporto o l’immagazzinamento di tale sostanza.
 
-C. Art. 2 paragrafo 5
+C. Articolo 2 paragrafo 5
 Sostituire all’articolo 2 paragrafo 5 del protocollo il testo seguente:
 5. Qualsiasi Parte contraente può, per uno qualunque o più periodi di controllo, trasferire a qualsivoglia Parte contraente una quota del suo livello di
 produzione calcolato indicato agli articoli che vanno da 2A a 2E, purché i
@@ -107,7 +106,7 @@ livelli totali calcolati di produzione delle Parti interessate per un dato grupp
 di sostanze controllate, messi insieme, non vadano al di là dei limiti di produzione stabiliti in tali articoli per quel gruppo. Ognuna delle Parti contraenti
 interessate dovrà notificare al Segretariato tale trasferimento di produzione,
 specificando le condizioni del trasferimento nonché la durata dello stesso.
-D. Art. 2 paragrafo 6
+D. Articolo 2 paragrafo 6
 Inserire, all’articolo 2 paragrafo 6, dopo le parole «sostanze controllate», quando
 appaiono per la prima volta, le parole seguenti:
 Allegato A o Allegato B
@@ -119,18 +118,18 @@ Emendamento al Prot. di Montreal
 
 0.814.021.1
 
-E. Art. 2 paragrafo 8 a
+E. Articolo 2 paragrafo 8 a
 Inserire, nell’articolo 2 paragrafo 8 a del protocollo, dopo le parole «questo articolo»,
 ogniqualvolta compaiono nel testo, le parole seguenti:
 e gli articoli che vanno da 1A a 2E
-F. Art. 2 paragrafo 9 a i)
+F. Articolo 2 paragrafo 9 a i)
 Inserire, all’articolo 2 paragrafo 9 a i) del protocollo, dopo «l’Allegato A», le parole
 seguenti:
 e/o l’Allegato B
-G. Art. 2 paragrafo 9 a ii)
+G. Articolo 2 paragrafo 9 a ii)
 Cancellare, all’articolo 2 paragrafo 9 a ii) del protocollo, le parole seguenti:
 dai livelli del 1986
-H. Art. 2 paragrafo 9 c
+H. Articolo 2 paragrafo 9 c
 Cancellare, all’articolo 2 paragrafo 9 c del protocollo, le parole seguenti:
 che rappresentino almeno il 50 per cento del consumo totale delle sostanze
 controllate delle Parti contraenti
@@ -138,29 +137,25 @@ e sostituirle con:
 che rappresentino la maggioranza delle Parti contraenti di cui all’articolo 5
 paragrafo 1 presenti e votanti, nonché la maggioranza delle Parti contraenti
 non contemplate in detto articolo 5 paragrafo 1, presenti e votanti.
-I. Art. 2 paragrafo 10 b
+I. Articolo 2 paragrafo 10 b
 Il paragrafo 10 b dell’articolo 2 del protocollo è cancellato e il paragrafo 10 a dello
 stesso articolo diventa il paragrafo 10.
-J. Art. 2 paragrafo 11
+J. Articolo 2 paragrafo 11
 Inserire, all’articolo 2 paragrafo 11 del protocollo, dopo le parole «questo articolo»,
 ogniqualvolta compaiono nel testo, le parole seguenti:
 e gli articoli che vanno da 2A a 2E
-K. Art. 2 C
-
-Altri CFC interamente alogenati
-
-Inserire nel protocollo, come articolo 2C, i paragrafi seguenti:
-Articolo 2C 4 Altri CFC interamente alogenati
-4
-
-Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la
-Svizzera il 22 set. 1993 (RU 1994 797).
 
 3
 
 0.814.021.1
 
 Protezione dell’equilibrio ecologico
+
+K. Articolo 2C Altri CFC interamente alogenati
+Inserire nel protocollo, come articolo 2C, i paragrafi seguenti:
+Articolo 2C4
+
+Altri CFC interamente alogenati
 
 1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1993, ciascuna
 delle Parti si accerta che il suo livello calcolato di consumo delle sostanze
@@ -187,23 +182,16 @@ calcolato di produzione per il 1989.
 3. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1996 e, successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti si
 accerta che il suo livello calcolato di consumo delle sostanze regolamentate
 della categoria I dell’Annesso B sia ridotto a zero. Ciascuna Parte che produce
-una o più di queste sostanze si accerta che durante gli stessi periodi il suo livello calcolato di produzione di queste sostanze sia ridotto a zero. Tuttavia,
+una o più di queste sostanze si accerta che durante gli stessi periodi il suo
+livello calcolato di produzione di queste sostanze sia ridotto a zero. Tuttavia,
 per rispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1
 dell’articolo 5, il suo livello calcolato di produzione può superare questo
 limite per un massimo del quindici per cento del suo livello calcolato di
 produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti
 decidono di autorizzare il livello di produzione o di consumo necessario per
 corrispondere ai loro fabbisogni in utilizzazioni essenziali.
-L. Art. 2D
 
-Tetracloruro di carbonio
-
-Inserire nel protocollo, come articolo 2D, i paragrafi seguenti:
-Articolo 2D 5 Tetracloruro di carbonio
-1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1995, ciascuna
-delle Parti si accerta che il suo livello calcolato di consumo delle sostanze
-regolamentate della categoria II dell’Annesso B non superi annualmente il
-5
+4
 
 4
 
@@ -213,8 +201,22 @@ Svizzera il 22 set. 1993 (RU 1994 797).
 Sostanze che riducono lo strato di ozono –
 Emendamento al Prot. di Montreal
 
+L.
+
+Articolo 2D
+
 0.814.021.1
 
+Tetracloruro di carbonio
+
+Inserire nel protocollo, come articolo 2D, i paragrafi seguenti:
+Articolo 2D5
+
+Tetracloruro di carbonio
+
+1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1995, ciascuna
+delle Parti si accerta che il suo livello calcolato di consumo delle sostanze
+regolamentate della categoria II dell’Annesso B non superi annualmente il
 quindici per cento del suo livello calcolato di consumo del 1989. Ogni Parte
 che produce una o più di queste sostanze si accerta durante gli stessi periodi
 che il suo livello calcolato di produzione di queste sostanze non superi
@@ -226,19 +228,23 @@ livello calcolato di produzione per il 1989.
 2. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1996 e,
 successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti
 si accerta che il suo livello calcolato di consumo delle sostanze regolamentate
-della categoria II dell’Annesso B sia ridotto a zero. Ciascuna Parte che
-produce una o più di queste sostanze si accerta che durante gli stessi periodi il
-suo livello calcolato di produzione di queste sostanze sia ridotto a zero. Tuttavia, per rispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare
-questo limite per un massimo del quindici per cento del suo livello calcolato di
+della categoria II dell’Annesso B sia ridotto a zero. Ciascuna Parte che produce una o più di queste sostanze si accerta che durante gli stessi periodi il suo
+livello calcolato di produzione di queste sostanze sia ridotto a zero. Tuttavia,
+per rispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1
+dell’articolo 5, il suo livello calcolato di produzione può superare questo
+limite per un massimo del quindici per cento del suo livello calcolato di
 produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti
 decidono di autorizzare il livello di produzione o di consumo necessario per
 corrispondere ai loro fabbisogni in utilizzazioni essenziali.
-M. Art. 2E
+M.
+
+Articolo 2E 1,1,1-Tricloroetano (metilcloroformio)
+
+Inserire nel protocollo, come articolo 2E, i paragrafi seguenti:
+Articolo 2E6
 
 1,1,1-Tricloroetano (metilcloroformio)
 
-Inserire nel protocollo, come articolo 2E, i paragrafi seguenti:
-Articolo 2E 6 1,1,1-Tricloroetano (metilcloroformio)
 1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1993 ciascuna
 delle Parti si accerta che il suo livello calcolato di consumo delle sostanze
 regolamentate della categoria III dell’Annesso B non superi annualmente il
@@ -247,17 +253,12 @@ si accerta durante lo stesso periodo che il suo livello calcolato di produzione 
 queste sostanze non superi annualmente il livello calcolato di produzione per
 il 1989. Tuttavia per corrispondere ai fabbisogni interni essenziali delle Parti
 di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può
-superare questo limite nella misura di un massimo del dieci per cento del suo
-livello calcolato di produzione per il 1989.
-2. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1994 e,
-successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti
-si accerta che il suo livello calcolato di consumo delle sostanze regolamentate
-della categoria III dell’Annesso B non superi annualmente il cinquanta per
-cento del suo livello calcolato di consumo del 1989. Ogni Parte che produce
-una o più di queste sostanze si accerta durante gli stessi periodi che il suo
-livello calcolato di produzione di queste sostanze non superi annualmente il
+
+5
 6
 
+Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la
+Svizzera il 22 set. 1993 (RU 1994 797).
 Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la
 Svizzera il 22 set. 1993 (RU 1994 797).
 
@@ -267,23 +268,30 @@ Svizzera il 22 set. 1993 (RU 1994 797).
 
 Protezione dell’equilibrio ecologico
 
+superare questo limite nella misura di un massimo del dieci per cento del suo
+livello calcolato di produzione per il 1989.
+2. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1994 e,
+successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti
+si accerta che il suo livello calcolato di consumo delle sostanze regolamentate
+della categoria III dell’Annesso B non superi annualmente il cinquanta per
+cento del suo livello calcolato di consumo del 1989. Ogni Parte che produce
+una o più di queste sostanze si accerta durante gli stessi periodi che il suo
+livello calcolato di produzione di queste sostanze non superi annualmente il
 cinquanta per cento del suo livello calcolato di produzione per il 1989. Tuttavia, per corrispondere ai fabbisogni interni essenziali delle Parti di cui al
 paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare
 questo limite nella misura di un massimo del dieci per cento del suo livello
 calcolato di produzione per il 1989.
-3. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1996 e,
-successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti
-si accerta che il suo livello calcolato di consumo delle sostanze regolamentate
+3. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1996 e, successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti si
+accerta che il suo livello calcolato di consumo delle sostanze regolamentate
 della categoria III dell’Annesso B sia ridotto a zero. Ciascuna Parte che
 produce una o più di queste sostanze si accerta che durante gli stessi periodi il
-suo livello calcolato di produzione di queste sostanze sia ridotto a zero.
-Tuttavia, per corrispondere ai fabbisogni interni essenziali delle Parti di cui al
+suo livello calcolato di produzione di queste sostanze sia ridotto a zero. Tuttavia, per corrispondere ai fabbisogni interni essenziali delle Parti di cui al
 paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare
 questo limite per un massimo del quindici per cento del suo livello calcolato di
 produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti
 decidono di autorizzare il livello di produzione o di consumo necessario per
 corrispondere ai loro fabbisogni in utilizzazioni essenziali.
-N. Art. 3
+N. Articolo 3
 
 Calcolo dei livelli delle sostanze controllate
 
@@ -291,7 +299,9 @@ Calcolo dei livelli delle sostanze controllate
 , da 2A a 2E,
 2. Inserire, all’articolo 3 del protocollo, dopo «allegato A», le parole seguenti:
 o allegato B
-O. Art. 4
+O.
+
+Articiolo 4
 1.
 
 Controllo degli scambi commerciali con Stati che non siano Parti
@@ -303,15 +313,8 @@ delle sostanze controllate dell’allegato A provenienti da qualsiasi Stato che
 non sia Parte contraente al presente protocollo.
 1bis. Ogni Parte contraente vieta, entro un anno dall’entrata in vigore del
 presente paragrafo, l’importazione delle sostanze controllate dell’allegato B
-provenienti da qualsiasi Stato che non sia Parte contraente al presente protocollo.
-2. Ogni Parte contraente vieta, a partire dal 1° gennaio 1993, l’esportazione
-delle sostanze controllate dell’allegato A verso qualsiasi Stato che non sia
-Parte contraente al presente protocollo.
-2bis. Ogni Parte contraente vieta, a partire da un anno dopo l’entrata in vigore
-del presente paragrafo, l’esportazione delle sostanze controllate dell’allegato
-B verso qualsiasi Stato che non sia Parte contraente al presente protocollo.
-3. Entro il 1° gennaio 1992, le Parti contraenti redigono in un allegato un
-elenco di prodotti che contengono sostanze controllate dell’allegato A, nel
+provenienti da qualsiasi Stato che non sia Parte contraente al presente
+protocollo.
 
 6
 
@@ -320,23 +323,31 @@ Emendamento al Prot. di Montreal
 
 0.814.021.1
 
+2. Ogni Parte contraente vieta, a partire dal 1° gennaio 1993, l’esportazione
+delle sostanze controllate dell’allegato A verso qualsiasi Stato che non sia
+Parte contraente al presente protocollo.
+2bis. Ogni Parte contraente vieta, a partire da un anno dopo l’entrata in vigore
+del presente paragrafo, l’esportazione delle sostanze controllate dell’allegato
+B verso qualsiasi Stato che non sia Parte contraente al presente protocollo.
+3. Entro il 1° gennaio 1992, le Parti contraenti redigono in un allegato un
+elenco di prodotti che contengono sostanze controllate dell’allegato A, nel
 rispetto delle procedure di cui all’articolo 10 della convenzione. Le Parti
 contraenti che non si sono opposte all’allegato conformemente a tali procedure vietano, entro un anno dall’entrata in vigore dell’allegato, l’importazione
 di questi prodotti provenienti da qualsiasi Stato che non sia Parte contraente al
 presente protocollo.
-3bis. Entro tre anni dall’entrata in vigore di questo paragrafo, le Parti
-contraenti redigono in un allegato un elenco di prodotti che contengono
-sostanze controllate dell’allegato B, nel rispetto delle procedure di cui
-all’articolo 10 della convenzione. Le Parti contraenti che non si sono opposte
-all’allegato conformemente a tali procedure vietano, entro un anno
-dall’entrata in vigore dell’allegato, l’importazione di questi prodotti provenienti da qualsiasi Stato che non sia Parte contraente al presente protocollo.
+3bis. Entro tre anni dall’entrata in vigore di questo paragrafo, le Parti contraenti redigono in un allegato un elenco di prodotti che contengono sostanze
+controllate dell’allegato B, nel rispetto delle procedure di cui all’articolo 10
+della convenzione. Le Parti contraenti che non si sono opposte all’allegato
+conformemente a tali procedure vietano, entro un anno dall’entrata in vigore
+dell’allegato, l’importazione di questi prodotti provenienti da qualsiasi Stato
+che non sia Parte contraente al presente protocollo.
 4. Entro il 1° gennaio 1994, le Parti contraenti decidono della possibilità di
 vietare o di limitare le importazioni, provenienti da Stati che non siano Parti
 contraenti al presente protocollo, di prodotti fabbricati con sostanze controllate dell’allegato A, ma che non le contengono. Se tale possibilità è accertata,
 le Parti contraenti redigono in un allegato un elenco di questi prodotti, come
-previsto dalle procedure di cui all’articolo 10 della convenzione. Le Parti
-contraenti che non si sono opposte all’allegato conformemente a tali procedure vietano, entro un anno dall’entrata in vigore dell’allegato, l’importazione
-di questi prodotti provenienti da qualsiasi Stato che non sia Parte contraente al
+previsto dalle procedure di cui all’articolo 10 della convenzione. Le Parti contraenti che non si sono opposte all’allegato conformemente a tali procedure
+vietano, entro un anno dall’entrata in vigore dell’allegato, l’importazione di
+questi prodotti provenienti da qualsiasi Stato che non sia Parte contraente al
 presente protocollo.
 4bis. Entro cinque anni dall’entrata in vigore di questo paragrafo, le Parti
 contraenti decidono della possibilità di vietare o di limitare le importazioni,
@@ -350,7 +361,12 @@ dall’entrata in vigore dell’allegato, l’importazione di questi prodotti pr
 5. Ogni Parte contraente si impegna a fare il massimo possibile per scoraggiare le esportazioni, verso qualsiasi Stato che non sia Parte contraente al
 presente protocollo, di tecnologie atte alla produzione o all’utilizzazione di
 sostanze controllate.
+7
+
+0.814.021.1
 2.
+
+Protezione dell’equilibrio ecologico
 
 Sostituire l’articolo 4 paragrafo 8 del protocollo con il paragrafo seguente:
 8. Nonostante le disposizioni del presente articolo, le importazioni di cui ai
@@ -360,36 +376,34 @@ contraente al presente protocollo, purché una riunione delle Parti contraenti
 abbia stabilito che tale Stato rispetta in toto l’articolo 2, gli articoli che vanno
 da 2A a 2E e questo medesimo articolo e che ha fornito dei dati a questo
 scopo, come indicato all’articolo 7.
-7
 
-0.814.021.1
 3.
 
-Protezione dell’equilibrio ecologico
-
 Aggiungere, come paragrafo 9, il paragrafo seguente all’articolo 4 del protocollo:
-9. Ai fini del presente articolo, l’espressione «Stato che non sia Parte
-contraente al presente protocollo» comprende, per quanto riguarda una data
+9. Ai fini del presente articolo, l’espressione «Stato che non sia Parte contraente al presente protocollo» comprende, per quanto riguarda una data
 sostanza controllata, uno Stato o un’organizzazione regionale d’integrazione
 economica che non abbia accettato di essere vincolato dalle misure di
 controllo in vigore per tale sostanza.
 
-P. Art. 5
+P. Articolo 5
 
 Situazione speciale dei Paesi in via di sviluppo
 
 L’articolo 5 del protocollo è sostituito dal seguente:
-1. Ogni Parte contraente che è un Paese in via di sviluppo e il cui livello calcolato annuale di consumo delle sostanze controllate dell’allegato A è inferiore a
-0,3 kg pro capite alla data dell’entrata in vigore del protocollo per detta Parte
-contraente, o in qualsiasi momento in seguito fino al 1° gennaio 1999 è autorizzata, al fine di soddisfare le proprie necessità fondamentali interne, a
+1. Ogni Parte contraente che è un Paese in via di sviluppo e il cui livello
+calcolato annuale di consumo delle sostanze controllate dell’allegato A è inferiore a 0,3 kg pro capite alla data dell’entrata in vigore del protocollo per detta
+Parte contraente, o in qualsiasi momento in seguito fino al 1° gennaio 1999 è
+autorizzata, al fine di soddisfare le proprie necessità fondamentali interne, a
 ritardare per dieci anni la propria osservanza delle misure di controllo indicate
 negli articoli che vanno da 2A a 2E.
 2. Tuttavia, ogni Parte contraente di cui trattasi al paragrafo 1 del presente
-articolo non deve superare un livello annuale calcolato di consumo delle sostanze controllate dell’allegato A di 0,3 kg pro capite, né un livello annuale
+articolo non deve superare un livello annuale calcolato di consumo delle
+sostanze controllate dell’allegato A di 0,3 kg pro capite, né un livello annuale
 calcolato di consumo delle sostanze controllate dell’allegato B di 0,2 kg pro
 capite.
-3. Nell’applicazione delle misure di controllo indicate negli articoli che vanno
-da 2A a 2E, ogni parte contraente cui ci si riferisce al paragrafo 1 di questo
+3. Nell’applicazione delle misure di controllo indicate negli articoli che
+vanno da 2A a 2E, ogni parte contraente cui ci si riferisce al paragrafo 1 di
+questo
 articolo, è autorizzata ad utilizzare:
 a) Per le sostanze controllate dell’allegato A, sia la media del proprio livello
 annuale calcolato di consumo per il periodo che va dal 1995 al 1997
@@ -400,13 +414,6 @@ annuale calcolato di consumo per il periodo che va dal 1998 al 2000
 incluso, o un livello calcolato di consumo di 0,2 kg pro capite, prendendo
 in considerazione solo il più basso dei due valori, come base per stabilire
 la propria osservanza delle misure di controllo.
-4. Nel caso in cui una Parte contraente indicata al paragrafo 1 di questo articolo si trovi nell’incapacità di ottenere delle quantità sufficienti di sostanze
-controllate, in qualsiasi momento prima di essere sottoposta agli obblighi
-contemplati dalle misure di controllo di cui agli articoli che vanno da 2A a 2E,
-essa può notificare tale situazione al Segretariato. Il Segretariato invia
-immediatamente copia di tale notifica alle altre Parti contraenti, le quali
-esaminano la questione alla loro riunione successiva e decidono delle misure
-appropriate da prendere.
 
 8
 
@@ -415,6 +422,14 @@ Emendamento al Prot. di Montreal
 
 0.814.021.1
 
+4. Nel caso in cui una Parte contraente indicata al paragrafo 1 di questo
+articolo si trovi nell’incapacità di ottenere delle quantità sufficienti di sostanze
+controllate, in qualsiasi momento prima di essere sottoposta agli obblighi
+contemplati dalle misure di controllo di cui agli articoli che vanno da 2A a 2E,
+essa può notificare tale situazione al Segretariato. Il Segretariato invia
+immediatamente copia di tale notifica alle altre Parti contraenti, le quali
+esaminano la questione alla loro riunione successiva e decidono delle misure
+appropriate da prendere.
 5. Lo sviluppo della capacità delle Parti contraenti indicate al paragrafo 1 di
 questo articolo di ottemperare agli obblighi contemplati nelle misure di controllo di cui agli articoli che vanno da 2A a 2E, nonché alla loro applicazione,
 dipenderà dalla effettiva realizzazione della cooperazione finanziaria di cui
@@ -436,37 +451,42 @@ delle Parti contraenti indicate al paragrafo 1 di questo articolo, compresa
 l’effettiva realizzazione della cooperazione finanziaria e del trasferimento di
 tecnologia nei loro confronti, e adotta le modifiche che potrebbero rendersi
 necessarie al programma delle misure di controllo applicabili ad esse.
-9. Le decisioni delle parti contraenti di cui ai paragrafi 4, 6 e 7 di questo articolo, vengono prese rispettando la stessa procedura decisionale di cui
+9. Le decisioni delle parti contraenti di cui ai paragrafi 4, 6 e 7 di questo
+articolo, vengono prese rispettando la stessa procedura decisionale di cui
 all’articolo 10.
-Q. Art. 6
+Q.
+
+Articolo 6
 
 Valutazione ed esame delle misure di controllo
 
 Inserire all’articolo 6 del protocollo, dopo «articolo 2», le parole seguenti:
 gli articoli che vanno da 2A e 2E, nonché la situazione relativa alla produzione, alle importazioni e alle esportazioni delle sostanze di transizione del
 Gruppo I dell’allegato C
-R. Art. 7
+
+9
+
+0.814.021.1
+
+R. Articolo 7
+
+Protezione dell’equilibrio ecologico
 
 Comunicazione dei dati
 
 Sostituire l’articolo 7 del protocollo col seguente:
 1. Ogni Parte contraente comunica al Segretariato, entro tre mesi da quando è
-divenuta Parte contraente, dati statistici sulla propria produzione, sulle importazioni e esportazioni, per il 1986, di ognuna delle sostanze controllate
+divenuta Parte contraente, dati statistici sulla propria produzione, sulle
+importazioni e esportazioni, per il 1986, di ognuna delle sostanze controllate
 dell’allegato A, o la migliore stima possibile dei suddetti dati nel caso in cui i
 dati effettivi non siano disponibili.
-2. Ogni Parte contraente comunica al Segretariato, entro tre mesi da quando le
-disposizioni previste dal protocollo per le sostanze dell’allegato B sono
-9
-
-0.814.021.1
-
-Protezione dell’equilibrio ecologico
-
-entrate in vigore per detta Parte contraente, dati statistici sulla propria produzione, sulle importazioni e esportazioni, per il 1989, di ognuna delle
+2. Ogni Parte contraente comunica al Segretariato, entro tre mesi da quando
+le disposizioni previste dal protocollo per le sostanze dell’allegato B sono
+entrate in vigore per detta Parte contraente, dati statistici sulla propria
+produzione, sulle importazioni e esportazioni, per il 1989, di ognuna delle
 sostanze controllate dell’allegato B, nonché di ognuna delle sostanze di transizione del Gruppo I dell’allegato C, o la migliore stima possibile dei suddetti
 dati nel caso in cui i dati effettivi non siano disponibili.
-3. Ogni Parte contraente comunica al Segretariato dati statistici sulla propria
-produzione annua (come definita all’articolo 5 paragrafo 1) e, separatamente,
+3. Ogni Parte contraente comunica al Segretariato dati statistici sulla propria produzione annua (come definita all’articolo 5 paragrafo 1) e, separatamente,
 – sulle quantità distrutte con tecnologie approvate dalle Parti contraenti,
 – sulle importazioni e le esportazioni verso, rispettivamente, Stati Parti
 contraenti e Stati che non lo sono,
@@ -481,20 +501,35 @@ questo articolo sulla comunicazione di dati statistici relativi alle importazion
 e alle esportazioni, se l’organizzazione regionale di integrazione economica di
 cui fanno parte fornisce i dati sulle importazioni ed esportazioni fra
 l’organizzazione e gli Stati che non ne sono membri.
-S. Art. 9
+S.
 
-Ricerca, sviluppo, sensibilizzazione della popolazione
-e scambio di informazioni
+Articolo 9
+
+Ricerca, sviluppo, sensibilizzazione della popolazione e scambio
+di informazioni
 
 Sostituire l’articolo 9 paragrafo 1 a) del protocollo col seguente:
 a) Le migliori tecnologie atte a perfezionare il contenimento, il recupero, il
 riciclaggio o la distruzione delle sostanze controllate e di quelle di transizione o a ridurre con altri mezzi le loro emissioni;
-T. Art. 10
+
+10
+
+Sostanze che riducono lo strato di ozono –
+Emendamento al Prot. di Montreal
+
+T.
+
+Articolo 10
+
+0.814.021.1
 
 Meccanismo di finanziamento
 
 Sostituire l’articolo 10 del protocollo col seguente:
-Articolo 10 Meccanismo di finanziamento
+Articolo 10
+
+Meccanismo di finanziamento
+
 1. Le Parti contraenti istituiscono un meccanismo avente l’obiettivo di fornire
 una cooperazione finanziaria e tecnica, incluso il trasferimento di tecnologie,
 alle Parti contraenti cui si applicano le disposizioni dell’articolo 5 paragrafo 1
@@ -505,20 +540,13 @@ contraenti indicate al suddetto paragrafo, farà fronte a tutti gli aumenti di c
 convenuti di dette Parti contraenti affinché esse possano ottemperare alle
 misure di controllo del protocollo. Un elenco indicativo delle categorie di
 aumento di costi verrà stilato dalla riunione delle Parti contraenti.
-10
-
-Sostanze che riducono lo strato di ozono –
-Emendamento al Prot. di Montreal
-
-0.814.021.1
-
 2. Il meccanismo istituito col paragrafo che precede, comprende un Fondo
 multilaterale. Esso può anche comprendere altri strumenti di cooperazione
 multilaterale, regionale e bilaterale.
 3. Il Fondo multilaterale:
 a) fa fronte, gratuitamente o tramite prestiti secondo il caso, e in funzione di
-criteri che verranno stabiliti dalle Parti contraenti, agli aumenti di
-costi convenuti;
+criteri che verranno stabiliti dalle Parti contraenti, agli aumenti di costi
+convenuti;
 b) finanzia la stanza di compensazione e a questo scopo:
 i) assiste le Parti contraenti indicate all’articolo 5 paragrafo 1, per
 identificare le loro necessità in materia di cooperazione tramite
@@ -538,9 +566,14 @@ determinano la politica globale.
 gli obiettivi del Fondo multilaterale. Il Comitato esecutivo adempie i propri
 compiti e le proprie responsabilità, specificati nel suo statuto adottato dalle
 Parti contraenti, con la cooperazione e l’assistenza della Banca internazionale
+11
+
+0.814.021.1
+
+Protezione dell’equilibrio ecologico
+
 per la ricostruzione e lo sviluppo (Banca mondiale), del Programma delle
-Nazioni Unite per l’ambiente, del Programma delle Nazioni Unite per lo
-sviluppo o di altri appropriati organismi alla luce delle loro rispettive aree di
+Nazioni Unite per l’ambiente, del Programma delle Nazioni Unite per lo sviluppo o di altri appropriati organismi alla luce delle loro rispettive aree di
 competenza. I membri del Comitato esecutivo che sono scelti sulla base di una
 rappresentanza equilibrata delle Parti contraenti cui si applicano le disposizioni dell’articolo 5 paragrafo 1 e delle altre Parti contraenti, sono nominati
 dalle Parti contraenti.
@@ -550,13 +583,8 @@ casi, in natura e/o in moneta nazionale, sulla base della tabella dei contributi
 delle Nazioni Unite. Vengono anche sollecitati contributi da parte di altre
 Parti contraenti. La cooperazione bilaterale e, in casi specifici identificati
 dalle Parti contraenti, la cooperazione regionale possono, fino ad una certa
-percentuale e compatibilmente coi criteri che verranno specificati da una de11
-
-0.814.021.1
-
-Protezione dell’equilibrio ecologico
-
-cisione delle Parti contraenti, essere considerate come contributi al Fondo
+percentuale e compatibilmente coi criteri che verranno specificati da una
+decisione delle Parti contraenti, essere considerate come contributi al Fondo
 multilaterale, purché tale cooperazione come minimo:
 a) osservi scrupolosamente le disposizioni del presente protocollo;
 b) apporti risorse aggiuntive; e
@@ -566,46 +594,53 @@ per ogni esercizio finanziario, nonché la quota contributiva delle singole Part
 contraenti.
 8. Le risorse del Fondo multilaterale vengono erogate con l’accordo della
 Parte contraente che ne beneficia.
-9. Le decisioni delle Parti contraenti, di cui al presente articolo, vengono prese
-consensualmente ogni qualvolta ciò sia possibile. Nel caso in cui siano falliti
-tutti gli sforzi dispiegati per raggiungere tale consenso, e non si è ottenuto alcun accordo, le decisioni vengono adottate con la maggioranza dei due terzi
-dei voti delle Parti contraenti presenti e votanti, purché tale maggioranza
-rappresenti la maggioranza delle Parti contraenti cui si applicano le disposizioni dell’articolo 5 paragrafo 1, presenti e votanti, e la maggioranza delle
-altre Parti contraenti presenti e votanti.
+9. Le decisioni delle Parti contraenti, di cui al presente articolo, vengono
+prese consensualmente ogni qualvolta ciò sia possibile. Nel caso in cui siano
+falliti tutti gli sforzi dispiegati per raggiungere tale consenso, e non si è
+ottenuto alcun accordo, le decisioni vengono adottate con la maggioranza dei
+due terzi dei voti delle Parti contraenti presenti e votanti, purché tale maggioranza rappresenti la maggioranza delle Parti contraenti cui si applicano le
+disposizioni dell’articolo 5 paragrafo 1, presenti e votanti, e la maggioranza
+delle altre Parti contraenti presenti e votanti.
 10. Il meccanismo finanziario esposto in questo articolo non pregiudica le
 disposizioni che potrebbero venir elaborate in futuro per altri problemi
 ambientali.
-U. Art. 10A
+U.
+
+Articolo 10A Trasferimento di tecnologia
+
+Aggiungere al protocollo, come articolo 10A, l’articolo seguente:
+Articolo 10A
 
 Trasferimento di tecnologia
 
-Aggiungere al protocollo, come articolo 10A, l’articolo seguente:
-Articolo 10A Trasferimento di tecnologia
 Ogni Parte contraente prende tutte le misure possibili, compatibili con i programmi sovvenzionati dal meccanismo finanziario, affinché:
 a) i migliori prodotti di sostituzione disponibili, non nocivi per l’ambiente,
 e le relative tecnologie, siano inviati con sollecitudine alle Parti contraenti indicate all’articolo 5 paragrafo 1; e
-b) i trasferimenti di cui al comma a) siano effettuati a condizioni eque e
-quanto più possibile vantaggiose.
-V. Art. 11
-
-Riunioni delle Parti contraenti
-
-Sostituire l’articolo 11 paragrafo 4 g) del protocollo col seguente:
-g) valutare, in applicazione dell’articolo 6, le misure di controllo e la situazione relative alle sostanze di transizione;
-W. Art. 17
-
-Parti contraenti che aderiscono dopo l’entrata in vigore
-
-Inserire all’articolo 17, dopo «come pure agli», le parole seguenti:
-articoli che vanno da 2A a 2E, e
 12
 
 Sostanze che riducono lo strato di ozono –
 Emendamento al Prot. di Montreal
 
-X. Art. 19
+b)
 
 0.814.021.1
+
+i trasferimenti di cui al comma a) siano effettuati a condizioni eque e
+quanto più possibile vantaggiose.
+
+V. Articolo 11
+
+Riunioni delle Parti contraenti
+
+Sostituire l’articolo 11 paragrafo 4 g) del protocollo col seguente:
+g) valutare, in applicazione dell’articolo 6, le misure di controllo e la situazione relative alle sostanze di transizione;
+W.
+
+Articolo 17 Parti contraenti che aderiscono dopo l’entrata in vigore
+
+Inserire all’articolo 17, dopo «come pure agli», le parole seguenti:
+articoli che vanno da 2A a 2E, e
+X. Articolo 19
 
 Denuncia
 
@@ -613,7 +648,8 @@ Sostituire l’articolo 19 del protocollo col paragrafo seguente:
 Ogni Parte contraente può denunciare il presente protocollo per mezzo di notifica scritta al Depositario, in qualsiasi momento dopo quattro anni da quando
 ha accettato gli obblighi di cui all’articolo 2A paragrafo 1. Qualsiasi denuncia
 di questo genere prende effetto allo scadere di un anno dalla data in cui essa è
-stata ricevuta dal Depositario, o a una eventuale data successiva che può essere specificata nella notifica della denuncia.
+stata ricevuta dal Depositario, o a una eventuale data successiva che può
+essere specificata nella notifica della denuncia.
 Y. Allegati
 Aggiungere al protocollo gli allegati seguenti:
 
@@ -628,6 +664,10 @@ Allegato B
 Sostanze controllate
 Gruppo
 
+Sostanza
+
+Potenziale di riduzione dell’ozono
+
 Gruppo I
 CF3Cl
 C2FCl5
@@ -639,14 +679,6 @@ C3F4Cl4
 C3F5Cl3
 C3F6Cl2
 C3F7Cl
-Gruppo II
-CC14
-Gruppo III
-C2H3Cl3*
-
-Sostanza
-
-Potenziale di riduzione dell’ozono
 
 (CFC-13)
 (CFC-111)
@@ -670,6 +702,9 @@ Potenziale di riduzione dell’ozono
 1,0
 1,0
 
+Gruppo II
+CC14
+
 Tetracloruro di carbonio
 
 1,1
@@ -679,9 +714,13 @@ Tricloroetano 1, 1, 1
 
 0,1
 
-* La formula non si riferisce al tricloroetano 1, 1, 2.
+Gruppo III
+C2H3Cl3*
+*
 
 14
+
+La formula non si riferisce al tricloroetano 1, 1, 2.
 
 0.814.021.1
 
@@ -786,9 +825,9 @@ suddetta condizione è stata soddisfatta.
 2. Ai fini del paragrafo 1, gli strumenti depositati da un’organizzazione regionale
 d’integrazione economica non vengono considerati come suppletivi a quelli depositati
 dagli Stati membri di tale organizzazione.
-3. Dopo l’entrata in vigore del presente emendamento, come indicato al paragrafo 1, il
-suddetto emendamento entra in vigore per tutte le altre Parti contraenti al protocollo il
-novantesimo giorno successivo alla data del deposito del loro strumento di ratifica,
+3. Dopo l’entrata in vigore del presente emendamento, come indicato al paragrafo 1,
+il suddetto emendamento entra in vigore per tutte le altre Parti contraenti al protocollo
+il novantesimo giorno successivo alla data del deposito del loro strumento di ratifica,
 accettazione o approvazione.
 
 15
@@ -797,12 +836,13 @@ accettazione o approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione dell’emendamento il 17 giugno 2004
+Campo d'applicazione il 27 maggio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Algeria
 Antigua e Barbuda
 Arabia Saudita
@@ -812,13 +852,14 @@ Australia
 Austria
 Azerbaigian
 Bahamas
-Bahrein
+Bahrein*
 Bangladesh
 Barbados
 Belarus
 Belgio
 Belize
 Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -830,20 +871,21 @@ Camerun
 Canada
 Capo Verde
 Ciad
-Cina
-Hong Kong*
-Macao*
 Cile
+Cina
+Hong Konga
+Macaob
 Cipro
 Colombia
 Comore
-Comunità europea
-(CE/UE/CEE)
+Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
+Costa Rica
 
+17 giugno
 20 ottobre
 23 febbraio
 1° marzo
@@ -860,6 +902,7 @@ Corea (Sud)
 5 ottobre
 9 gennaio
 21 giugno
+23 agosto
 3 ottobre
 11 agosto
 13 maggio
@@ -871,15 +914,25 @@ Corea (Sud)
 5 luglio
 31 luglio
 30 maggio
+9 aprile
 14 giugno
 6 giugno
 19 ottobre
-9 aprile
 11 ottobre
 6 dicembre
 31 ottobre
 20 dicembre
+16 novembre
+30 novembre
+17 giugno
+10 dicembre
+11 novembre
 
+16
+
+Entrata in vigore
+
+2004 A
 1992 A
 1993 A
 1993 A
@@ -896,6 +949,7 @@ Corea (Sud)
 1993
 1998 A
 2000
+2004 A
 1994 A
 2003 A
 1997 A
@@ -907,15 +961,21 @@ Corea (Sud)
 1990
 2001 A
 2001
+1992
 1991 A
 1997
 1999
-1992
 1994
 1993 A
 1994 A
 1991
+1994
+1994 A
+1999 A
+1992 A
+1998
 
+15 settembre
 18 gennaio
 24 maggio
 30 maggio
@@ -932,6 +992,7 @@ Corea (Sud)
 3 gennaio
 9 aprile
 19 settembre
+21 novembre
 1° gennaio
 9 novembre
 11 agosto
@@ -944,14 +1005,20 @@ Corea (Sud)
 29 ottobre
 28 agosto
 10 agosto
+10 agosto
 1° luglio
 20 dicembre
-10 agosto
 9 gennaio
 6 marzo
 29 gennaio
 10 agosto
+14 febbraio
+28 febbraio
+15 settembre
+10 marzo
+9 febbraio
 
+2004
 1993
 1993
 1993
@@ -968,6 +1035,7 @@ Corea (Sud)
 1994
 1998
 2000
+2004
 1995
 2003
 1997
@@ -980,37 +1048,18 @@ Corea (Sud)
 2001
 2001
 1992
+1992
 1997
 1999
-1992
 1995
 1994
 1995
 1992
-
-16 novembre
-30 novembre
-17 giugno
-10 dicembre
-
-1994
-1994 A
-1999 A
-1992 A
-
-14 febbraio
-28 febbraio
-15 settembre
-10 marzo
-
 1995
 1995
 1999
 1993
-
-16
-
-Entrata in vigore
+1999
 
 0.814.021.1
 
@@ -1022,15 +1071,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Costa Rica
 Croazia
 Cuba
 Côte d'Ivoire
-Danimarca
+Danimarca*
 Dominica
 Ecuador
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Estonia
 Figi
 Filippine
@@ -1042,7 +1091,7 @@ Georgia
 Germania
 Ghana
 Giamaica
-Giappone
+Giappone*
 Gibuti
 Giordania
 Grecia
@@ -1064,8 +1113,8 @@ Israele
 Italia
 Kazakstan
 Kenya
+Kirghizistan
 
-11 novembre
 15 ottobre
 19 ottobre
 18 maggio
@@ -1074,6 +1123,7 @@ Kenya
 23 febbraio
 13 gennaio
 8 dicembre
+16 febbraio
 12 aprile
 9 dicembre
 9 agosto
@@ -1107,10 +1157,10 @@ Kenya
 21 febbraio
 26 luglio
 27 settembre
+13 maggio
 
 Entrata in vigore
 
-1998
 1993
 1998
 1994
@@ -1119,6 +1169,7 @@ Entrata in vigore
 1993
 1993
 2000 A
+2005 A
 1999
 1994 A
 1993
@@ -1152,8 +1203,8 @@ Entrata in vigore
 1992
 2001 A
 1994
+2003
 
-9 febbraio
 13 gennaio
 17 gennaio
 16 agosto
@@ -1162,6 +1213,7 @@ Entrata in vigore
 24 maggio
 13 aprile
 8 marzo
+17 maggio
 11 luglio
 9 marzo
 7 novembre
@@ -1195,8 +1247,8 @@ Entrata in vigore
 10 agosto
 24 ottobre
 26 dicembre
+11 agosto
 
-1999
 1994
 1999
 1994
@@ -1205,6 +1257,7 @@ Entrata in vigore
 1993
 1993
 2001
+2005
 1999
 1995
 1993
@@ -1238,6 +1291,7 @@ Entrata in vigore
 1992
 2001
 1994
+2003
 
 17
 
@@ -1250,7 +1304,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Kirghizistan
+Kiribati
 Kuwait
 Lettonia
 Libano
@@ -1276,6 +1330,7 @@ Mongolia
 Mozambico
 Myanmar
 Namibia
+Nauru
 Nepal
 Nicaragua
 Niger
@@ -1284,7 +1339,7 @@ Niue
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi
+Paesi Bassi*
 Aruba
 Pakistan
 Palau
@@ -1294,7 +1349,7 @@ Paraguay
 Perù
 Polonia
 
-13 maggio
+9 agosto
 22 luglio
 2 novembre
 31 marzo
@@ -1320,6 +1375,7 @@ Polonia
 9 settembre
 24 novembre
 6 novembre
+10 settembre
 6 luglio
 13 dicembre
 11 gennaio
@@ -1342,7 +1398,7 @@ Polonia
 
 Entrata in vigore
 
-2003
+2004 A
 1994 A
 1998 A
 1993 A
@@ -1368,6 +1424,7 @@ Entrata in vigore
 1994 A
 1993 A
 1997
+2004 A
 1994 A
 1999
 1996 A
@@ -1386,7 +1443,7 @@ Entrata in vigore
 1993 A
 1996 A
 
-11 agosto
+7 novembre
 20 ottobre
 31 gennaio
 29 giugno
@@ -1412,6 +1469,7 @@ Entrata in vigore
 8 dicembre
 22 febbraio
 4 febbraio
+9 dicembre
 4 ottobre
 12 marzo
 10 aprile
@@ -1430,7 +1488,7 @@ Entrata in vigore
 29 giugno
 31 dicembre
 
-2003
+2004
 1994
 1999
 1993
@@ -1456,6 +1514,7 @@ Entrata in vigore
 1994
 1994
 1998
+2004
 1994
 2000
 1996
@@ -1504,6 +1563,7 @@ Salomone, Isole
 Samoa
 Seicelle
 Senegal
+Serbia e Montenegro
 Sierra Leone
 Singapore
 Siria
@@ -1547,6 +1607,7 @@ Turchia
 4 ottobre
 6 gennaio
 6 maggio
+22 marzo
 29 agosto
 2 marzo
 30 novembre
@@ -1592,6 +1653,7 @@ Entrata in vigore
 2001
 1993 A
 1993
+2005 A
 2001 A
 1993 A
 1999 A
@@ -1635,6 +1697,7 @@ Entrata in vigore
 2 gennaio
 6 aprile
 4 agosto
+20 giugno
 27 novembre
 31 maggio
 28 febbraio
@@ -1678,6 +1741,7 @@ Entrata in vigore
 2002
 1993
 1993
+2005
 2001
 1993
 2000
@@ -1742,6 +1806,12 @@ Zimbabwe
 
 *
 
+a
+
+b
+
+20
+
 Entrata in vigore
 
 1994 A
@@ -1786,23 +1856,18 @@ Entrata in vigore
 1994
 1994
 
-Riserve e dichiarazioni, vedi qui appresso.
-
-Riserve e dichiarazioni
-Cina
-Dall’8 settembre 1993 al 30 giugno 1997, l’emendamento al protocollo di Montreal
-era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del
-Regno Unito. Dal 1° luglio 1997, Hong Kong è diventata una Regione amministrativa
-speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese
-del 6 giugno 1997, l’emendamento è applicabile anche alla RAS Hong Kong dal 1°
-luglio 1997.
-Dal 15 febbraio 1994 al 19 dicembre 1999, l’emendamento al protocollo di Montreal
-era applicabile a Macao in base a una dichiarazione d’estensione territoriale del
-Portogallo. Dal 20 dicembre 1999, Macao è diventata una Regione amministrativa
-speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese
-del 19 ottobre 1999, l’emendamento è applicabile anche alla RAS Macao dal 20
-dicembre 1999.
-Le disposizioni dell’articolo 5 comma 1 dell’Emendamento al Protocollo di Montreal
-non saranno applicabili alla RAS di Macao.
-
-20
+Riserve e dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+Dall’8 set. 1993 al 30 giu. 1997, l’emendamento al prot. di Montreal era applicabile ad
+Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito.
+Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
+Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997,
+l’emendamento è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
+Dal 15 feb. 1994 al 19 dic. 1999, l’emendamento al prot. di Montreal era applicabile a
+Macao in base a una dichiarazione d’estensione territoriale del Portogallo.
+Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della
+Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999,
+l’emendamento è applicabile anche alla RAS Macao dal 20 dic. 1999.
