@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20040614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20040614-fr-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20050527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20050527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 24 août 2004)
+(Etat le 14 juin 2005)
 
 Art. 1
 
@@ -37,7 +37,9 @@ C. Art. 2F, par. 8
 Après le par. 7 de l’art. 2F du Protocole, ajouter le paragraphe suivant:
 8. Pendant la période de douze mois commençant le 1er janvier 2004, et, ensuite
 pendant chaque période de douze mois, chaque Partie produisant une ou plusieurs de
-ces substances veille à ce que son niveau calculé de production des substances réglementées au Groupe I de l’Annexe C n’excède pas, annuellement, la moyenne de:
+ces substances veille à ce que son niveau calculé de production des substances
+réglementées au Groupe I de l’Annexe C n’excède pas, annuellement, la moyenne
+de:
 –
 
 la somme de son niveau calculé de consommation en 1989 des substances
@@ -113,8 +115,8 @@ Aux par. 5 et 6 de l’art. 5 du Protocole, remplacer les mots: Art. 2A à 2E pa
 mots: Art. 2A à 2E et art. 2I
 L. Art. 5, par. 8ter a)
 Ajouter à la fin de l’al. a) du par. 8ter de l’art. 5 du Protocole la phrase ci-après:
-A compter du 1er janvier 2016, chaque Partie visée au par. I du présent article observe les mesures de réglementation stipulées au par. 8 de l’art. 2F, et pour déterminer si elle se conforme à ces mesures de réglementation, elle recourt à la moyenne de
-ses niveaux calculés de production et de consommation en 2015.
+A compter du 1er janvier 2016, chaque Partie visée au par. I du présent article observe les mesures de réglementation stipulées au par. 8 de l’art. 2F, et pour déterminer si elle se conforme à ces mesures de réglementation, elle recourt à la moyenne
+de ses niveaux calculés de production et de consommation en 2015.
 M. Art. 6
 A l’art. 6 du Protocole, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
 N. Art. 7, par. 2
@@ -192,7 +194,7 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application de l’amendement le 14 juin 2004
+Champ d’application le 27 mai 2005
 Etats parties
 
 Ratification
@@ -201,20 +203,29 @@ Adhésion (A)
 Entrée en vigueur
 
 Allemagne
+Afghanistan
+Afrique du Sud
+Autriche
+Bahamas
 Barbade
+Bhoutan
+Brésil
 Bulgarie
 Burkina Faso
 Burundi
 Canada
 Chili
+Chypre
 Communauté européenne
 (CE/UE/CEE)
 Comores
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Croatie
-Danemark*
+Danemark
+Emirats arabes unis
 Espagne
 Estonie
 Etats-Unis
@@ -230,58 +241,79 @@ Iles Marshall
 Inde
 Islande
 Israël
+Italie
 Jamaïque
 Japon
-Jordanie
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Maldives
-Mali
-Malte
 
 28 octobre
+17 juin
+11 novembre
+23 septembre
+16 mars
 10 décembre
+23 août
+30 juin
 15 avril
 11 novembre
 18 octobre
 9 février
 3 mai
+2 septembre
 
 2002
+2004 A
+2004 A
+2004
+2005
 2002 A
+2004 A
+2004
 2002 A
 2002
 2001
 2001
 2000
+2004
 
 26 janvier
+15 septembre
+9 février
+22 décembre
+14 juin
 10 mars
+21 novembre
+28 septembre
 14 juillet
 9 février
 25 février
 25 février
 25 février
+1er décembre
 
 2003
+2004
+2005
+2004
+2005
+2003
+2004
+2004
+2002
 2003
 2002
-2003
 2002
 2002
-2002
+2004
 
 25 mars
 2 décembre
 19 octobre
+23 mars
 13 décembre
 9 janvier
 25 avril
 24 septembre
+16 février
 19 février
 22 décembre
 1er octobre
@@ -297,26 +329,19 @@ Malte
 3 mars
 31 mars
 15 avril
+22 octobre
 24 septembre
 30 août
-1er février
-23 décembre
-17 mars
-22 janvier
-23 mai
-16 janvier
-26 octobre
-3 septembre
-25 mars
-22 décembre
 
 2002
 2002 A
 2001 A
+2005 A
 2001 A
 2004
 2002
 2003
+2005 A
 2002
 2003
 2003
@@ -332,26 +357,19 @@ Malte
 2003 A
 2004
 2004
+2004
 2003 A
 2002
-2001
-2003
-2004
-2001
-2002 A
-2002 A
-2001
-2002 A
-2004
-2003
 
 23 juin
 2 mars
 25 février
+21 juin
 13 mars
 8 avril
 24 juillet
 23 décembre
+17 mai
 20 mai
 21 mars
 30 décembre
@@ -367,26 +385,19 @@ Malte
 1er juin
 29 juin
 14 juillet
+20 janvier
 23 décembre
 28 novembre
-25 février
-22 mars
-15 juin
-25 février
-21 août
-16 avril
-25 février
-2 décembre
-23 juin
-21 mars
 
 2002
 2003
 2002
+2005
 2002
 2004
 2002
 2003
+2005
 2002
 2004
 2003
@@ -402,18 +413,9 @@ Malte
 0203
 2004
 2004
+2005
 2003
 2002
-2002
-2004
-2004
-2002
-2002
-2002
-2002
-2002
-2004
-2004
 5
 
 0.814.021.4
@@ -425,17 +427,32 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jordanie
+Kiribati
+Lettonie
+Libéria
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Maldives
+Mali
+Malte
 Maurice
 Micronésie
 Monaco
+Nauru
 Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
 Tokelau
+Oman
 Palaos
 Panama
-Pays-Basa
+Pays-Bas*
 République tchèque
 Royaume-Uni
 Rwanda
@@ -443,6 +460,7 @@ Sainte-Lucie
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie-et-Monténégro
 Seychelles
 Sierra Leone
 Slovaquie
@@ -454,19 +472,30 @@ Suède
 Suisse
 Tanzanie
 Togo
-Tonga
-Trinité-et-Tobago
-Turquie
-Uruguay
 
+1er février
+9 août
+9 juillet
+30 novembre
+23 décembre
+17 mars
+22 janvier
+23 mai
+16 janvier
+26 octobre
+3 septembre
+25 mars
+22 décembre
 24 mars
 27 novembre
 3 avril
+10 septembre
 24 mai
 22 décembre
 29 novembre
 8 juin
 8 juin
+19 janvier
 29 mai
 5 décembre
 13 novembre
@@ -477,6 +506,7 @@ Uruguay
 4 octobre
 19 novembre
 8 octobre
+22 mars
 26 août
 29 août
 22 mai
@@ -488,27 +518,34 @@ Uruguay
 28 août
 6 décembre
 26 novembre
-26 novembre
-29 octobre
-24 octobre
-9 septembre
-
-*
-
-a
 
 6
 
 Entrée en vigueur
 
+2001
+2004 A
+2004
+2004 A
+2003
+2004
+2001
+2002 A
+2002 A
+2001
+2002 A
+2004
+2003
 2003
 2001 A
 2003
+2004 A
 2004
 2003 A
 2001
 2001
 2001
+2005
 2001 A
 2001
 2001
@@ -519,6 +556,7 @@ Entrée en vigueur
 2001
 2001 A
 2003
+2005 A
 2002 A
 2001 A
 2002
@@ -530,19 +568,30 @@ Entrée en vigueur
 2002
 2002
 2001
-2003
-2003
-2003
-2003 A
 
+25 février
+7 novembre
+7 octobre
+28 février
+22 mars
+15 juin
+25 février
+21 août
+16 avril
+25 février
+2 décembre
+23 juin
+21 mars
 22 juin
 25 février
 2 juillet
+9 décembre
 22 août
 21 mars
 27 février
 25 février
 25 février
+19 avril
 25 février
 5 mars
 25 février
@@ -553,6 +602,7 @@ Entrée en vigueur
 25 février
 25 février
 6 janvier
+20 juin
 24 novembre
 25 février
 20 août
@@ -564,48 +614,116 @@ Entrée en vigueur
 26 novembre
 6 mars
 25 février
+
+2002
+2004
+2004
+2005
+2004
+2004
+2002
+2002
+2002
+2002
+2002
+2004
+2004
+2003
+2002
+2003
+2004
+2004
+2004
+2002
+2002
+2002
+2005
+2002
+2002
+2002
+2002
+2002
+2004
+2002
+2002
+2002
+2004
+2005
+2002
+2002
+2002
+2003
+2002
+2004
+2003
+2002
+2002
+2003
+2002
+
+0.814.021.4
+
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 3 déc. 1999
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie
+Tuvalu
+Uruguay
+Vietnam
+
+26 novembre
+29 octobre
+16 mai
+24 octobre
+4 octobre
+9 septembre
+3 décembre
+
+*
+
+Entrée en vigueur
+
+2003
+2003
+2005 A
+2003
+2004
+2003 A
+2004
+
 24 février
 27 janvier
+14 août
 24 janvier
+2 janvier
 8 décembre
+3 mars
 
+2004
+2004
+2005
+2004
+2005
 2003
-2002
-2003
-2004
-2004
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2004
-2002
-2002
-2002
-2004
-2002
-2002
-2002
-2003
-2002
-2004
-2003
-2002
-2002
-2003
-2002
-2004
-2004
-2004
-2003
+2005
 
-Déclarations, voir ci-après.
+Déclarations.
 Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
 être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+
+7
+
+0.814.021.4
+
+8
+
+Protection de l'équilibre écologique
