@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2004-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20040610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20040610-de-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20050527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 24. August 2004)
+(Stand am 14. Juni 2005)
 
 Art. 1
 
@@ -126,28 +126,35 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich der Änderung am 10. Juni 2004
+Geltungsbereich am 27. Mai 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Afghanistan
 Ägypten
 Antigua und Barbuda
 Argentinien
 Aserbaidschan
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Barbados
+Belgien
+Bhutan
 Bolivien
 Bosnien und Herzegowina
+Brasilien
 Bulgarien
 Burkina Faso
 Burundi
 Chile
 Cook-Inseln
-Dänemark*
+Dänemark
 Deutschland
 Dschibuti
 El Salvador
@@ -170,209 +177,182 @@ Israel
 Italien
 Jamaika
 Japan
-Jemen
-Jordanien
-Kanada
-Kap Verde
-Kenia
 
-20. Juli
-10. Februar
-15. Februar
-28. September
-5. Januar
-13. März
-27. Juli
-10. Dezember
-12. April
-11. August
-24. November
-11. November
-18. Oktober
 17. Juni
-22. Dezember
-24. September
+2004 B
+20. Juli
+2000
+10. Februar
+2000
+15. Februar
+2001
+28. September 2000
 5. Januar
-30. Juli
-8. Dezember
-11. April
-
-2000
-2000
-2001
-2000
 1999
+16. März
+2005
+13. März
 2001
+27. Juli
 2001
-2002 B
-1999 B
-2003 B
-1999
-2002
-2001
-1998
-2003 B
-2003
-1999
-1999 B
-2000 B
-2003 B
-
-18. Oktober
-10. Mai
-16. Mai
-27. Dezember
-10. November
-11. Juni
-25. Oktober
-10. März
-10. November
-9. November
-22. Februar
-9. Februar
-16. Januar
-10. November
-23. März
-23. Dezember
-10. November
-10. November
-8. März
-10. Juli
-
-2000
-2000
-2001
-2000
-1999
-2001
-2001
-2003
-1999
-2003
-2000
-2003
-2002
-1999
+10. Dezember 2002 B
+11. August
 2004
-2003
-1999
-1999
-2001
-2003
-
-17. November
-18. Juni
-25. Juli
-4. Dezember
-12. Juli
-20. Mai
-21. Januar
-12. November
-23. Juli
-29. März
-3. März
-17. Oktober
-8. Februar
-28. Mai
-1. Mai
-24. September
-30. August
-23. April
-3. Februar
-27. März
-31. Juli
-12. Juli
-
-2000
-2001
-2003
-2000 B
-2000 B
+23. August
+2004 B
+12. April
 1999 B
-2002 B
-2002 B
-1999
-2000 B
+11. August
 2003 B
+30. Juni
+2004
+24. November 1999
+11. November 2002
+18. Oktober
 2001
-2000
-2003
-2001
-2003 B
-2002
-2001 B
-1999
+17. Juni
 1998
-2001 B
+22. Dezember 2003 B
+24. September 2003
+5. Januar
+1999
+30. Juli
+1999 B
+8. Dezember 2000 B
+11. April
+2003 B
+
+15. September 2004
+18. Oktober
 2000
+10. Mai
+2000
+16. Mai
+2001
+27. Dezember 2000
+10. November 1999
+14. Juni
+2005
+11. Juni
+2001
+25. Oktober
+2001
+10. März
+2003
+9. November 2004
+21. November 2004
+10. November 1999
+9. November 2003
+28. September 2004
+22. Februar
+2000
+9. Februar
+2003
+16. Januar
+2002
+10. November 1999
+23. März
+2004
+23. Dezember 2003
+10. November 1999
+10. November 1999
+8. März
+2001
+10. Juli
+2003
+
+17. November 2000
+18. Juni
+2001
+25. Juli
+2003
+4. Dezember 2000 B
+12. Juli
+2000 B
+20. Mai
+1999 B
+21. Januar
+2002 B
+12. November 2002 B
+23. Juli
+1999
+29. März
+2000 B
+3. März
+2003 B
+17. Oktober
+2001
+8. Februar
+2000
+28. Mai
+2003
+1. Mai
+2001
+24. September 2003 B
+30. August
+2002
 
 15. Februar
-16. September
+2001
+16. September 2001
 23. Oktober
+2003
 4. März
+2001
 10. Oktober
-10. November
+2000
+10. November 1999
 21. April
+2002
 10. Februar
-10. November
+2003
+10. November 1999
 27. Juni
+2000
 1. Juni
+2003
 15. Januar
+2002
 8. Mai
+2000
 26. August
+2003
 30. Juli
-23. Dezember
-28. November
-22. Juli
-10. November
-10. November
-29. Oktober
-10. Oktober
-
 2001
-2001
-2003
-2001
-2000
-1999
-2002
-2003
-1999
-2000
-2003
-2002
-2000
-2003
-2001
-2003
-2002
-2001
-1999
-1999
-2001
-2000
+23. Dezember 2003
+28. November 2002
 
 4
 
-In-Kraft-Treten
-
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+
+0.814.021.3
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Jemen
+Jordanien
+Kanada
+Kap Verde
+Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuwait
 Lettland
 Libanon
+Liberia
 Liechtenstein
 Litauen
 Luxemburg
@@ -385,8 +365,10 @@ Marshallinseln
 Mauritius
 Mazedonien
 Mikronesien
+Moldau
 Monaco
 Mongolei
+Nauru
 Neuseeland
 Tokelau
 Niederlande
@@ -394,208 +376,162 @@ Niger
 Nigeria
 Niue
 Norwegen
+Oman
 Österreich
 Palau
 Panama
-Paraguay
-Polen
-Portugal
-Ruanda
-Rumänien
-Salomoninseln
-Samoa
-St. Kitts und Nevis
-St. Lucia
-São Tomé und Príncipe
-Schweden
 
-13. Mai
-16. Juni
-2. Dezember
-19. Oktober
-13. Dezember
-19. August
-8. September
-13. Juni
-14. Juni
+23. April
+2001 B
+3. Februar
+1999
+27. März
+1998
 31. Juli
-23. Dezember
-17. März
-8. Februar
-16. Januar
-26. Oktober
-27. September
-7. März
-22. Dezember
-27. Januar
-24. März
-31. August
-27. November
-26. Juli
-28. März
-3. Juni
-3. Juni
-21. Februar
-8. Oktober
-27. September
-22. Dezember
-30. Dezember
-7. August
-29. Mai
-5. März
-27. April
-6. Dezember
-3. Oktober
-7. Januar
-21. Mai
-17. August
-4. Oktober
-25. Februar
-24. August
-19. November
+2001 B
 12. Juli
-
-0.814.021.3
-
-In-Kraft-Treten
-
-2003
-2003 B
-2002 B
-2001 B
-2001 B
-1998
 2000
-2003 B
-2002
-2000 B
+13. Mai
 2003
-2004
-1999
-2002 B
-2001
-2001
-2003
-2003
-2003 B
-2003
-1999 B
-2001 B
-2001
-2002
-1999
-1999
-2000
-1999
-2001
-2003 B
-1998
-2000
-2001 B
-1999
-2001
-1999
-2003
+9. August
 2004 B
-2001
-1999 B
-2001
-1999
-1999 B
+16. Juni
+2003 B
+2. Dezember 2002 B
+19. Oktober
 2001 B
-1999
-
-11. August
-14. September
-2. März
-17. Januar
-13. März
-10. November
-7. Dezember
-11. September
-12. September
-29. Oktober
-22. März
-15. Juni
-10. November
-16. April
-24. Januar
-26. Dezember
-5. Juni
-21. März
-27. April
-22. Juni
-29. November
-25. Februar
-24. Oktober
-26. Juni
-10. November
-10. November
-21. Mai
-6. Januar
-26. Dezember
-21. März
-10. November
-5. November
-27. August
-10. November
-26. Juli
-5. März
-1. Januar
-6. April
+23. März
+2005 B
+13. Dezember 2001 B
 19. August
-15. November
-2. Januar
-10. November
-22. November
-17. Februar
-10. November
+1998
+8. September 2000
+13. Juni
+2003 B
+14. Juni
+2002
+31. Juli
+2000 B
+30. November 2004 B
+23. Dezember 2003
+17. März
+2004
+8. Februar
+1999
+16. Januar
+2002 B
+26. Oktober
+2001
+27. September 2001
+7. März
+2003
+22. Dezember 2003
+27. Januar
+2003 B
+24. März
+2003
+31. August
+1999 B
+27. November 2001 B
+24. Mai
+2005 B
+26. Juli
+2001
+28. März
+2002
+10. September 2004 B
+3. Juni
+1999
+3. Juni
+1999
+21. Februar
+2000
+8. Oktober
+1999
+27. September 2001
+22. Dezember 2003 B
+30. Dezember 1998
+19. Januar
+2005
+7. August
+2000
+29. Mai
+2001 B
+5. März
+1999
 
-2003
-2003
-2003
-2002
-2002
-1999
-2000
-2003
-2002
-2000
-2004
-2004
-1999
-2002
-2002
+22. Juli
 2001
+10. November 1999
+10. November 1999
+29. Oktober
+2001
+10. Oktober
+2000
+11. August
 2003
-2004
+7. November 2004
+14. September 2003
+2. März
 2003
+17. Januar
+2002
+21. Juni
+2005
+13. März
+2002
+10. November 1999
+7. Dezember 2000
+11. September 2003
+12. September 2002
+29. Oktober
+2000
+28. Februar
+2005
+22. März
+2004
+15. Juni
+2004
+10. November 1999
+16. April
+2002
+24. Januar
+2002
+26. Dezember 2001
+5. Juni
 2003
-1999
-2002
-2001
-2002
-1999
-1999
-2000
-2000
-2001
+21. März
 2004
-1999
-2000
-2001
-1999
-2001
-2000
-2004
-2004
-2001
-1999
+27. April
+2003
+22. Juni
+2003
+29. November 1999
+25. Februar
 2002
-1999
-1999
+22. August
+2005
+24. Oktober
+2001
+26. Juni
 2002
-1999
+9. Dezember 2004
+10. November 1999
+10. November 1999
+21. Mai
+2000
+6. Januar
+2000
+26. Dezember 2001
+21. März
+2004
+10. November 1999
+19. April
+2005
+5. November 2000
+27. August
+2001
+10. November 1999
 5
 
 0.814.021.3
@@ -607,8 +543,22 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Paraguay
+Polen
+Portugal
+Ruanda
+Rumänien
+St. Kitts und Nevis
+St. Lucia
+Salomoninseln
+Samoa
+São Tomé und Príncipe
+Schweden
 Schweiz
 Senegal
+Serbien und Montenegro
 Seychellen
 Sierra Leone
 Singapur
@@ -618,6 +568,7 @@ Somalia
 Spanien
 Sri Lanka
 Sudan
+Südafrika
 Syrien
 Tansania
 Thailand
@@ -633,138 +584,182 @@ Uganda
 Ungarn
 Uruguay
 Venezuela
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
-Zypern
 
+27. April
+2001
+6. Dezember 1999
+3. Oktober
+2003
+7. Januar
+2004 B
+21. Mai
+2001
+25. Februar
+1999
+24. August
+1999 B
+17. August
+1999 B
+4. Oktober
+2001
+19. November 2001 B
+12. Juli
+1999
 28. August
+2002
 12. August
+1999 B
+22. März
+2005 B
 26. August
+2002 B
 29. August
-22. September
-3. November
-15. November
+2001 B
+22. September 2000 B
+3. November 1999
+15. November 1999
 1. August
+2001 B
 11. Mai
+1999
 20. August
+1999 B
 18. Mai
-30. November
-6. Dezember
+2004 B
+11. November 2004 B
+30. November 1999 B
+6. Dezember 2002
 23. Juni
-26. November
-26. November
+2003
+26. November 2001
+26. November 2003
 10. Juni
+1999
 30. Mai
-5. November
+2001
+5. November 1999
 19. Oktober
+1999
 31. August
+2000
 24. Oktober
-23. November
+2003
+23. November 1999 B
 26. Juli
+1999
 16. Februar
+2000 B
 13. Mai
+2002
+16. Februar
+2005 B
 1. Oktober
+2003
 12. Oktober
-2. Juni
+2001
 
-*
+26. Juli
+2001
+5. März
+2000
+1. Januar
+2004
+6. April
+2004
+19. August
+2001
+10. November 1999
+22. November 1999
+15. November 1999
+2. Januar
+2002
+17. Februar
+2002
+10. November 1999
+26. November 2002
+10. November 1999
+20. Juni
+2005
+24. November 2002
+27. November 2001
+21. Dezember 2000
+1. Februar
+2000
+13. Februar
+2000
+30. Oktober
+2001
+10. November 1999
+18. November 1999
+16. August
+2004
+9. Februar
+2005
+28. Februar
+2000
+6. März
+2003
+22. September 2003
+24. Februar
+2002
+24. Februar
+2004
+10. November 1999
+28. August
+2001
+3. Februar
+2000
+17. Januar
+2000
+29. November 2000
+24. Januar
+2004
+21. Februar
+2000
+10. November 1999
+16. Mai
+2000
+11. August
+2002
+17. Mai
+2005
+30. Dezember 2003
+10. Januar
+2002
 
 6
 
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+
+0.814.021.3
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
 In-Kraft-Treten
 
-2002
-1999 B
-2002 B
-2001 B
-2000 B
-1999
-1999
-2001 B
-1999
-1999 B
-2004 B
-1999 B
-2002
-2003
-2001
-2003
-1999
-2001
-1999
-1999
-2000
-2003
-1999 B
-1999
-2000 B
-2002
-2003
-2001
+Vietnam
+Zypern
+
+3. Dezember 2004
+2. Juni
 2003
 
-26. November
-10. November
-24. November
-27. November
-21. Dezember
-1. Februar
-13. Februar
-30. Oktober
-10. November
-18. November
-16. August
-28. Februar
-6. März
-22. September
-24. Februar
-24. Februar
-10. November
-28. August
-3. Februar
-17. Januar
-29. November
-24. Januar
-21. Februar
-10. November
-16. Mai
-11. August
-30. Dezember
-10. Januar
+3. März
 31. August
 
-2002
-1999
-2002
-2001
-2000
-2000
-2000
-2001
-1999
-1999
-2004
-2000
-2003
-2003
-2002
-2004
-1999
-2001
-2000
-2000
-2000
-2004
-2000
-1999
-2000
-2002
-2003
-2002
+2005
 2003
 
-Erklärungen siehe hiernach.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+7
+
+0.814.021.3
+
+8
+
+Schutz des ökologischen Gleichgewichts
