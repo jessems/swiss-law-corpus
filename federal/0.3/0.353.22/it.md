@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20031023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20031023-it-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20050527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 18 maggio 2004)
+(Stato 14 giugno 2005)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
@@ -531,7 +531,8 @@ modo la libera circolazione dei capitali.
 3. Gli Stati Parte cooperano inoltre alla prevenzione dei reati di cui all’articolo 2,
 scambiando informazioni esatte e verificate in conformità alla loro legislazione
 interna e coordinando le misure amministrative e gli altri provvedimenti adottati, se
-del caso, al fine di prevenire la perpetrazione dei reati di cui all’articolo 2, in particolare:
+del caso, al fine di prevenire la perpetrazione dei reati di cui all’articolo 2, in
+particolare:
 a)
 
 istituendo e mantenendo canali di comunicazione fra i loro organismi e servizi competenti al fine di agevolare uno scambio rapido e sicuro d’informazioni su tutti gli aspetti dei reati di cui all’articolo 2;
@@ -725,8 +726,8 @@ RS 0.353.21
 
 Repressione del finanziamento del terrorismo
 
-Campo di applicazione della convenzione il 2 marzo 2004
-Stati Parte
+Campo d'applicazione il 27 maggio 2005
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -735,54 +736,59 @@ Afghanistan
 Albania
 Algeria*
 Antigua e Barbuda
+Armenia
 Australia
-Austria
+Austria**
 Azerbaigian
+Bahrein*
 Barbados
+Belarus*
+Belgio* **
+Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
 Brunei
 Bulgaria
 Burkina Faso
-Canada
+Canada**
 Capo Verde
 Cile*
 Cipro*
+Colombia*
 Comore
 Corea (Sud)
 Costa Rica
-Costa d’Avorio
 Cuba*
-Danimarca* a
-Ecuador
+Côte d'Ivoire
+Danimarca* **
+Dominica
+Ecuador*
+Egitto*
 El Salvador*
 Estonia*
 Filippine*
-Finlandia*
+Finlandia**
 Francia* **
+Gabon
 Georgia*
-Ghana
-Giappone
-Giordania*
-Grenada
-Guatemala*
-Guinea
-Guinea equatoriale
-Honduras
-India
-Islanda*
-Israele*
-Italia
+Germania**
 
 24 settembre
 10 aprile
 8 novembre
 11 marzo
+16 marzo
 26 settembre
 15 aprile
 26 ottobre
+21 settembre
 18 settembre
+6 ottobre
+17 maggio
+30 agosto
+22 marzo
 7 gennaio
 10 giugno
 8 settembre
@@ -793,31 +799,24 @@ Italia
 10 maggio
 10 novembre
 30 novembre
+14 settembre
 25 settembre
 17 febbraio
 24 gennaio
-13 marzo
 15 novembre
+13 marzo
 27 agosto
+24 settembre
 9 dicembre
+1° marzo
 15 maggio
 22 maggio
 7 gennaio
 28 giugno
 7 gennaio
+10 marzo
 27 settembre
-6 settembre
-11 giugno
-28 agosto
-13 dicembre
-12 febbraio
-14 luglio
-7 febbraio
-25 marzo
-22 aprile
-15 aprile
-10 febbraio
-27 marzo
+17 giugno
 
 Entrata in vigore
 
@@ -825,10 +824,16 @@ Entrata in vigore
 2002
 2001
 2002 A
+2004
 2002
 2002
 2001
+2004
 2002
+2004
+2004
+2004
+2004
 2002
 2003
 2000
@@ -839,40 +844,39 @@ Entrata in vigore
 2002
 2001
 2001
+2004
 2003
 2004
 2003
-2002 A
 2001
+2002 A
 2002
+2004 A
 2003
+2005
 2003 A
 2002
 2004
 2002
 2002
+2005
 2002
-2002
-2002
-2003
-2001 A
-2002
-2003
-2003 A
-2003
-2003
-2002
-2003
-2003
+2004
 
 24 ottobre
 10 maggio
 10 aprile
 10 aprile
+15 aprile
 26 ottobre
 15 maggio
 10 aprile
+21 ottobre
 18 ottobre
+5 novembre
+16 giugno
+29 settembre
+21 aprile
 10 aprile
 10 luglio
 10 aprile
@@ -883,40 +887,39 @@ Entrata in vigore
 9 giugno
 10 aprile
 10 aprile
+14 ottobre
 25 ottobre
 18 marzo
 23 febbraio
-12 aprile
 10 aprile
+12 aprile
 26 settembre
+24 ottobre
 8 gennaio
+31 marzo
 14 giugno
 21 giugno
 6 febbraio
 28 luglio
 10 aprile
+9 aprile
 27 ottobre
-6 ottobre
-11 luglio
-27 settembre
-10 aprile
-10 aprile
-13 agosto
-9 marzo
-24 aprile
-22 maggio
-15 maggio
-12 marzo
-26 aprile
+17 luglio
 
 2003
 2002
 2002
 2002
+2004
 2002
 2002
 2002
+2004
 2002
+2004
+2004
+2004
+2004
 2002
 2003
 2002
@@ -927,6 +930,7 @@ Entrata in vigore
 2002
 2002
 2002
+2004
 2003
 2004
 2003
@@ -934,35 +938,43 @@ Entrata in vigore
 2002
 2002
 2004
+2004
+2005
 2003
 2002
 2004
 2002
 2002
+2005
 2002
-2002
-2002
-2003
-2002
-2002
-2003
-2003
-2003
-2003
-2002
-2003
-2003
+2004
+
 15
 
 0.353.22
 
 Estradizione
 
-Stati Parte
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Ghana
+Giappone
+Giordania*
+Grecia
+Grenada
+Guatemala*
+Guinea
+Guinea equatoriale
+Honduras
+India
+Islanda*
+Isole Cook*
+Isole Marshall
+Israele*
+Italia**
 Kazakstan
 Kenya
 Kirghizistan
@@ -973,42 +985,42 @@ Libia
 Liechtenstein
 Lituania*
 Lussemburgo*
+Macedonia*
 Madagascar
 Malawi
+Maldive
 Mali
 Malta
 Marocco
-Marshall, Isole
 Mauritania
+Maurizio*
 Messico
 Micronesia
 Moldova*
 Monaco*
 Mongolia
 Mozambico*
+Nauru
 Nicaragua*
+Niger
 Nigeria
 Norvegia* **
-Nuova Zelanda* b
-Paesi Bassi* ** c
-Palau
-Panama
-Papua Nuova Guinea
-Perù
-Polonia
-Portogallo
-Regno Unito**
-Romania*
-Ruanda
-Russia*
-Saint Kitts e Nevis
-Saint Vincent e Grenadine*
-Samoa
-San Marino
-Serbia e Montenegro
-Sierra Leone
-Singapore*
 
+6 settembre
+11 giugno
+28 agosto
+16 aprile
+13 dicembre
+12 febbraio
+14 luglio
+7 febbraio
+25 marzo
+22 aprile
+15 aprile
+4 marzo
+27 gennaio
+10 febbraio
+27 marzo
 24 febbraio
 27 giugno
 2 ottobre
@@ -1019,27 +1031,231 @@ Singapore*
 9 luglio
 20 febbraio
 5 novembre
+30 agosto
 24 settembre
 11 agosto
+20 aprile
 28 marzo
 11 novembre
 19 settembre
-27 gennaio
 30 aprile
+14 dicembre
 20 gennaio
 23 settembre
 10 ottobre
 10 novembre
 25 febbraio
 14 gennaio
+24 maggio
 14 novembre
+30 settembre
 16 giugno
 15 luglio
+
+16
+
+Entrata in vigore
+
+2002
+2002
+2003
+2004
+2001 A
+2002
+2003
+2003 A
+2003
+2003
+2002
+2004
+2003 A
+2003
+2003
+2003 A
+2003
+2003 A
+2001
+2002
+2003 A
+2002
+2003
+2003 A
+2003
+2004
+2003
+2003 A
+2004 A
+2002
+2001
+2002
+2003 A
+2004
+2003
+2002
+2002
+2001
+2004
+2003
+2005
+2002
+2004 A
+2003
+2002
+
+6 ottobre
+11 luglio
+27 settembre
+16 maggio
+10 aprile
+10 aprile
+13 agosto
+9 marzo
+24 aprile
+22 maggio
+15 maggio
+3 aprile
+26 febbraio
+12 marzo
+26 aprile
+26 marzo
+27 luglio
+1° novembre
+10 aprile
+14 dicembre
+4 aprile
+8 agosto
+8 agosto
+22 marzo
+5 dicembre
+29 settembre
+24 ottobre
+10 settembre
+20 maggio
+27 marzo
+10 aprile
+19 ottobre
+30 maggio
+13 gennaio
+19 febbraio
+23 ottobre
+9 novembre
+10 aprile
+26 marzo
+13 febbraio
+23 giugno
+14 dicembre
+30 ottobre
+16 luglio
+14 agosto
+
+2002
+2002
+2003
+2004
+2002
+2002
+2003
+2003
+2003
+2003
+2002
+2004
+2003
+2003
+2003
+2003
+2003
+2003
+2002
+2002
+2003
+2002
+2003
+2003
+2003
+2004
+2003
+2003
+2004
+2002
+2002
+2002
+2003
+2005
+2003
+2002
+2002
+2002
+2004
+2003
+2005
+2002
+2004
+2003
+2002
+
+0.353.22
+
+Repressione del finanziamento del terrorismo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Nuova Zelanda*
+Paesi Bassi* **
+Aruba
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo**
+Regno Unito**
+Romania*
+Ruanda
+Russia*
+Saint Kitts e Nevis
+Saint Vincent e Grenadine*
+Samoa
+San Marino
+Seicelle
+Senegal
+Serbia e Montenegro
+Sierra Leone
+Singapore*
+Siria*
+Slovacchia*
+Slovenia
+Spagna* **
+Sri Lanka
+Stati Uniti* **
+Sudafrica
+Sudan
+Svezia**
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+Togo
+Tonga
+Tunisia*
+Turchia*
+Turkmenistan
+Ucraina
+Uganda
+Ungheria* **
+
 4 novembre
 7 febbraio
+23 marzo
 14 novembre
 3 luglio
 30 settembre
+30 novembre
 10 novembre
 26 settembre
 18 ottobre
@@ -1051,45 +1267,43 @@ Singapore*
 28 marzo
 27 settembre
 12 marzo
+30 marzo
+24 settembre
 10 ottobre
 26 settembre
 30 dicembre
-
-16
+24 aprile
+13 settembre
+23 settembre
+9 aprile
+8 settembre
+26 giugno
+1° maggio
+5 maggio
+6 giugno
+23 settembre
+4 aprile
+16 luglio
+22 gennaio
+29 settembre
+10 marzo
+9 dicembre
+10 giugno
+28 giugno
+7 gennaio
+6 dicembre
+5 novembre
+14 ottobre
 
 Entrata in vigore
 
-2003 A
-2003
-2003 A
-2001
-2002
-2003 A
-2002
-2003
-2003 A
-2003
-2003
-2003 A
-2002
-2001
-2002
-2003 A
-2003 A
-2003
 2002
 2002
-2001
-2004
-2003
-2002
-2003
-2002
-2002
-2002
+2005
 2001 A
 2002
 2003 A
+2004
 2001
 2003
 2002
@@ -1101,41 +1315,41 @@ Entrata in vigore
 2002
 2002
 2002
+2004
+2004 A
+2002
+2003
+2002
+2005 A
+2002
+2004
+2002
+2000
+2002
+2003
+2003
+2002
+2003
+2003 A
+2004
+2003 A
+2004
+2003
+2002 A
+2003
+2002
+2005 A
 2002
 2003
 2002
 
-26 marzo
-27 luglio
-1° novembre
-10 aprile
-14 dicembre
-4 aprile
-8 agosto
-8 agosto
-22 marzo
-5 dicembre
-24 ottobre
-10 settembre
-27 marzo
-10 aprile
-19 ottobre
-26 febbraio
-30 maggio
-19 febbraio
-23 ottobre
-9 novembre
-10 aprile
-26 marzo
-13 febbraio
-14 dicembre
-16 luglio
-14 agosto
 4 dicembre
 10 aprile
+23 marzo
 10 aprile
 2 agosto
 30 ottobre
+30 dicembre
 10 aprile
 26 ottobre
 17 novembre
@@ -1147,141 +1361,14 @@ Entrata in vigore
 27 aprile
 27 ottobre
 11 aprile
+29 aprile
+24 ottobre
 9 novembre
 26 ottobre
 29 gennaio
-
-2003
-2003
-2003
-2002
-2002
-2003
-2002
-2003
-2003
-2003
-2003
-2003
-2002
-2002
-2002
-2003
-2003
-2003
-2002
-2002
-2002
-2004
-2003
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2003
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2003
-
-0.353.22
-
-Repressione del finanziamento del terrorismo
-
-Stati Parte
-
-Ratifica
-Adesione (A)
-
-Slovacchia*
-Spagna* **
-Sri Lanka
-Stati Uniti*
-Sudafrica
-Sudan
-Svezia**
-Svizzera
-Swaziland
-Tanzania
-Togo
-Tonga
-Tunisia*
-Turchia*
-Ucraina
-Uganda
-Ungheria*
-Uruguay
-Uzbekistan
-Venezuela*
-Vietnam*
-
-13 settembre
-9 aprile
-8 settembre
-26 giugno
-1° maggio
-5 maggio
-6 giugno
-23 settembre
-4 aprile
-22 gennaio
-10 marzo
-9 dicembre
-10 giugno
-28 giugno
-6 dicembre
-5 novembre
-14 ottobre
-8 gennaio
-9 luglio
-23 settembre
-25 settembre
-
-*
-**
-
-a
-b
-c
-
-Entrata in vigore
-
-2002
-2002
-2000
-2002
-2003
-2003
-2002
-2003
-2003 A
-2003 A
-2003
-2002 A
-2003
-2002
-2002
-2003
-2002
-2004
-2001
-2003
-2002 A
-
+24 maggio
 13 ottobre
+23 ottobre
 9 maggio
 10 aprile
 26 luglio
@@ -1290,55 +1377,109 @@ Entrata in vigore
 6 luglio
 23 ottobre
 4 maggio
+15 agosto
 21 febbraio
+29 ottobre
 9 aprile
 8 gennaio
 10 luglio
 28 luglio
+6 febbraio
 5 gennaio
 5 dicembre
 13 novembre
+
+2002
+2002
+2005
+2002
+2002
+2003
+2004
+2002
+2003
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2004
+2004
+2002
+2003
+2003
+2005
+2002
+2004
+2002
+2002
+2002
+2003
+2003
+2002
+2003
+2003
+2004
+2003
+2004
+2003
+2003
+2003
+2002
+2005
+2003
+2003
+2002
+17
+
+0.353.22
+
+Estradizione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Uzbekistan
+Venezuela*
+Vietnam*
+
+8 gennaio
+9 luglio
+23 settembre
+25 settembre
+
+*
+**
+
+18
+
+Entrata in vigore
+
+2004
+2001
+2003
+2002 A
+
 7 febbraio
 10 aprile
 23 ottobre
 25 ottobre
 
-2002
-2002
-2002
-2002
-2003
-2003
-2002
-2003
-2003
-2003
-2003
-2003
-2003
-2002
-2003
-2003
-2002
 2004
 2002
 2003
 2002
 
-Riserve e dichiarazioni vedi qui appresso.
-Obiezioni vedi qui appresso.
-Le riserve, dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul Sito Internet della Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna
-La convenzione non vale per le Isole Faeröer e la Groenlandia.
-La convenzione non vale per Tokelau.
-Per il Regno in Europa.
-
-17
-
-0.353.22
-
-18
-
-Estradizione
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francesi e
+inglesi possono essere consultati sul sito internet dell’Organizzazione della Nazioni
+Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
