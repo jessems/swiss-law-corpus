@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20031023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20031023-fr-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20050527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20050527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 18 mai 2004)
+(Etat le 14 juin 2005)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -46,7 +46,7 @@ de terroristes ou d’organisations terroristes, qu’il s’effectue soit de ma
 soit indirectement par l’intermédiaire d’organisations qui ont aussi ou prétendent
 RO 2004 2535; FF 2002 5014
 1
-Art. 1 al. 1 let. a de l'AF du 12 mars 2003 (RO 2004 2519)
+Art. 1 al. 1 let. a de l’AF du 12 mars 2003 (RO 2004 2519)
 2
 RS 0.120
 
@@ -83,10 +83,8 @@ Aux fins de la présente Convention:
 1. «Fonds» s’entend des biens de toute nature, corporels ou incorporels, mobiliers ou
 immobiliers, acquis par quelque moyen que ce soit, et des documents ou instruments
 juridiques sous quelque forme que ce soit, y compris sous forme électronique ou
-numérique, qui attestent un droit de propriété ou un intérêt sur ces biens, et
-notamment les crédits bancaires, les chèques de voyage, les chèques bancaires, les
-mandats, les actions, les titres, les obligations, les traites et les lettres de crédit, sans
-que cette énumération soit limitative.
+numérique, qui attestent un droit de propriété ou un intérêt sur ces biens, et notamment les crédits bancaires, les chèques de voyage, les chèques bancaires, les mandats, les actions, les titres, les obligations, les traites et les lettres de crédit, sans que
+cette énumération soit limitative.
 2. «Installation gouvernementale ou publique» s’entend de toute installation ou de
 tout moyen de transport, de caractère permanent ou temporaire, qui est utilisé ou occupé par des représentants d’un Etat, des membres du gouvernement, du parlement
 ou de la magistrature, ou des agents ou personnels d’un Etat ou de toute autre auto2
@@ -173,8 +171,7 @@ Art. 4
 Chaque Etat partie prend les mesures qui peuvent être nécessaires pour:
 a)
 
-ériger en infractions pénales au regard de son droit interne les infractions
-visées à l’art. 2;
+ériger en infractions pénales au regard de son droit interne les infractions visées à l’art. 2;
 
 b)
 
@@ -192,7 +189,8 @@ ou administratives efficaces, proportionnées et dissuasives. Ces sanctions peuv
 être notamment d’ordre pécuniaire.
 Art. 6
 Chaque Etat partie adopte les mesures qui peuvent être nécessaires, y compris, s’il y
-a lieu, d’ordre législatif, pour que les actes criminels relevant de la présente Convention ne puissent en aucune circonstance être justifiés par des considérations de nature politique, philosophique, idéologique, raciale, ethnique, religieuse ou d’autres
+a lieu, d’ordre législatif, pour que les actes criminels relevant de la présente Convention ne puissent en aucune circonstance être justifiés par des considérations de
+nature politique, philosophique, idéologique, raciale, ethnique, religieuse ou d’autres
 motifs analogues.
 
 4
@@ -336,9 +334,9 @@ toute autre infraction de caractère grave conformément aux lois de cet Etat.
 2. Chaque fois que la législation interne d’un Etat partie ne l’autorise à extrader ou à
 remettre un de ses nationaux qu’à la condition que l’intéressé lui sera rendu pour
 purger la peine à laquelle il aura été condamné à l’issue du procès ou de la procédure
-pour lesquels l’extradition ou la remise est demandée, et que cet Etat et l’Etat
-demandant l’extradition acceptent cette formule et les autres conditions qu’ils peuvent juger appropriées, l’extradition ou la remise conditionnelle vaudra exécution
-par l’Etat partie requis de l’obligation prévue au paragraphe 1 du présent article.
+pour lesquels l’extradition ou la remise est demandée, et que cet Etat et l’Etat demandant l’extradition acceptent cette formule et les autres conditions qu’ils peuvent
+juger appropriées, l’extradition ou la remise conditionnelle vaudra exécution par
+l’Etat partie requis de l’obligation prévue au paragraphe 1 du présent article.
 Art. 11
 1. Les infractions prévues à l’art. 2 sont de plein droit considérées comme cas
 d’extradition dans tout traité d’extradition conclu entre Etats parties avant l’entrée en
@@ -346,9 +344,8 @@ vigueur de la présente Convention. Les Etats parties s’engagent à considére
 conclure entre eux par la suite.
 2. Un Etat partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
 lorsqu’il reçoit une demande d’extradition d’un autre Etat partie avec lequel il n’est
-pas lié par un traité d’extradition, de considérer la présente Convention comme constituant la base juridique de l’extradition en ce qui concerne les infractions prévues à
-l’art. 2. L’extradition est assujettie aux autres conditions prévues par la législation de
-l’Etat requis.
+pas lié par un traité d’extradition, de considérer la présente Convention comme
+constituant la base juridique de l’extradition en ce qui concerne les infractions prévues à l’art. 2. L’extradition est assujettie aux autres conditions prévues par la législation de l’Etat requis.
 3. Les Etats parties qui ne subordonnent pas l’extradition à l’existence d’un traité
 reconnaissent les infractions prévues à l’art. 2 comme cas d’extradition entre eux,
 sans préjudice des conditions prévues par la législation de l’Etat requis.
@@ -385,8 +382,7 @@ Aucune des infractions visées à l’art. 2 ne peut être considérée, aux fin
 Etats parties ne peuvent invoquer uniquement le caractère fiscal de l’infraction pour
 refuser une demande d’entraide judiciaire ou d’extradition.
 Art. 14
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties,
-aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
 ou d’entraide judiciaire fondée sur une telle infraction ne peut être rejetée pour la
 seule raison qu’elle concerne une infraction politique, une infraction connexe à une
 infraction politique, ou une infraction inspirée par des mobiles politiques.
@@ -416,15 +412,13 @@ ladite personne y consent librement et en toute connaissance de cause;
 
 b)
 
-les autorités compétentes des deux Etats concernés y consentent, sous
-réserve des conditions qu’elles peuvent juger appropriées.
+les autorités compétentes des deux Etats concernés y consentent, sous réserve des conditions qu’elles peuvent juger appropriées.
 
 2. Aux fins du présent article:
 a)
 
-l’Etat vers lequel le transfert est effectué a le pouvoir et l’obligation de
-garder l’intéressé en détention, sauf demande ou autorisation contraire de la
-part de l’Etat à partir duquel la personne a été transférée;
+l’Etat vers lequel le transfert est effectué a le pouvoir et l’obligation de garder l’intéressé en détention, sauf demande ou autorisation contraire de la part
+de l’Etat à partir duquel la personne a été transférée;
 
 b)
 
@@ -434,8 +428,7 @@ que les autorités compétentes des deux Etats auront autrement décidé;
 
 c)
 
-l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir
-duquel le transfert est effectué qu’il engage une procédure d’extradition pour
+l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir duquel le transfert est effectué qu’il engage une procédure d’extradition pour
 que l’intéressé lui soit remis;
 
 d)
@@ -463,8 +456,7 @@ procédure engagée en vertu de la présente Convention se voit garantir un trai
 prévus par la législation de l’Etat sur le territoire duquel elle se trouve et les dispositions applicables du droit international, y compris celles qui ont trait aux droits de
 l’homme.
 Art. 18
-1. Les Etats parties coopèrent pour prévenir les infractions visées à l’art. 2 en
-prenant toutes les mesures possibles, notamment en adaptant si nécessaire leur législation interne, afin d’empêcher et de contrecarrer la préparation sur leurs territoires
+1. Les Etats parties coopèrent pour prévenir les infractions visées à l’art. 2 en prenant toutes les mesures possibles, notamment en adaptant si nécessaire leur législation interne, afin d’empêcher et de contrecarrer la préparation sur leurs territoires
 respectifs d’infractions devant être commises à l’intérieur ou à l’extérieur de ceuxci, notamment:
 
 10
@@ -484,11 +476,9 @@ i) d’adopter des réglementations interdisant l’ouverture de comptes dont
 le titulaire ou le bénéficiaire n’est pas identifié ni identifiable et des mesures garantissant que ces institutions vérifient l’identité des véritables
 détenteurs de ces opérations;
 ii) s’agissant de l’identification des personnes morales, d’exiger que les
-institutions financières prennent, si nécessaire, des mesures pour vérifier l’existence et la structure juridiques du client en obtenant d’un
-registre public ou du client, ou des deux, une preuve de la constitution
-en société comprenant notamment des renseignements concernant le
-nom du client, sa forme juridique, son adresse, ses dirigeants et les
-dispositions régissant le pouvoir d’engager la personne morale;
+institutions financières prennent, si nécessaire, des mesures pour vérifier l’existence et la structure juridiques du client en obtenant d’un registre public ou du client, ou des deux, une preuve de la constitution en
+société comprenant notamment des renseignements concernant le nom
+du client, sa forme juridique, son adresse, ses dirigeants et les dispositions régissant le pouvoir d’engager la personne morale;
 iii) d’adopter des réglementations qui imposent aux institutions financières
 l’obligation de signaler promptement aux autorités compétentes toutes
 les opérations complexes, inhabituelles, importantes, et tous les types
@@ -512,10 +502,8 @@ des mesures pour la supervision de tous les organismes de transfert monétaire, 
 b)
 
 des mesures réalistes qui permettent de détecter ou de surveiller le transport
-physique transfrontière d’espèces et d’effets au porteur négociables, sous
-réserve qu’elles soient assujetties à des garanties strictes visant à assurer que
-l’information est utilisée à bon escient et qu’elles n’entravent en aucune
-façon la libre circulation des capitaux.
+physique transfrontière d’espèces et d’effets au porteur négociables, sous réserve qu’elles soient assujetties à des garanties strictes visant à assurer que
+l’information est utilisée à bon escient et qu’elles n’entravent en aucune façon la libre circulation des capitaux.
 
 3. Les Etats parties coopèrent en outre à la prévention des infractions visées à l’art. 2
 en échangeant des renseignements exacts et vérifiés conformément à leur législation
@@ -529,8 +517,8 @@ b)
 
 coopérant entre eux pour mener des enquêtes relatives aux infractions visées
 à l’art. 2 portant sur:
-i) l’identité, les coordonnées et les activités des personnes dont il est
-raisonnable de soupçonner qu’elles ont participé à la commission de telles infractions;
+i) l’identité, les coordonnées et les activités des personnes dont il est raisonnable de soupçonner qu’elles ont participé à la commission de telles
+infractions;
 ii) les mouvements de fonds en rapport avec la commission de ces infractions.
 
 4. Les Etats parties peuvent échanger des informations par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
@@ -611,8 +599,7 @@ York.
 2. La présente Convention est soumise à ratification, acceptation ou approbation.
 Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 3. La présente Convention est ouverte à l’adhésion de tout Etat. Les instruments
-d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des
-Nations Unies.
+d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 26
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date de
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtdeuxième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -636,7 +623,7 @@ les Etats.
 
 Extradition
 
-En foi de quoi les soussignés, dûment autorisés à cet effet par leurs gouvernements
+En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé la présente Convention, qui a été ouverte à la signature au Siège
 de l’Organisation des Nations Unies à New York, le 10 janvier 2000.
 (Suivent les signatures)
@@ -670,10 +657,7 @@ l’aviation civile4 (Montréal, 23 septembre 1971).
 
 3.
 
-Convention sur la prévention et la répression des infractions contre les
-personnes jouissant d’une protection internationale, y compris les agents
-diplomatiques5, adoptée par l’Assemblée générale des Nations Unies le
-14 décembre 1973.
+Convention sur la prévention et la répression des infractions contre les personnes jouissant d’une protection internationale, y compris les agents diplomatiques5, adoptée par l’Assemblée générale des Nations Unies le 14 décembre 1973.
 
 4.
 
@@ -688,8 +672,7 @@ Convention internationale sur la protection physique des matières nucléaires7 
 
 Protocole pour la répression d’actes illicites de violence dans les aéroports
 servant à l’aviation civile internationale8, complémentaire à la Convention
-pour la répression d’actes illicites dirigés contre la sécurité de l’aviation
-civile (Montréal, 24 février 1988).
+pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile (Montréal, 24 février 1988).
 
 7.
 
@@ -721,7 +704,7 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application de la convention le 2 mars 2004
+Champ d’application le 27 mai 2005
 Etats parties
 
 Ratification
@@ -731,55 +714,62 @@ Afghanistan
 Afrique du Sud
 Albanie
 Algérie*
+Allemagne**
 Antigua-et-Barbuda
+Arménie
 Australie
-Autriche
+Autriche**
 Azerbaïdjan
+Bahreïn*
 Barbade
+Bélarus*
+Belgique* **
+Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
 Brunéi
 Bulgarie
 Burkina Faso
-Canada
+Canada**
 Cap-Vert
 Chili*
 Chypre*
+Colombie*
 Comores
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Cuba*
-Danemark* a
+Danemark* **
+Dominique
+Egypte*
 El Salvador*
-Equateur
+Equateur*
 Espagne* **
 Estonie*
-Etats-Unis*
-Finlande*
+Etats-Unis* **
+Finlande**
 France* **
-Géorgie*
-Ghana
-Grenade
-Guatemala*
-Guinée
-Guinée équatoriale
-Honduras
-Hongrie*
-Inde
-Islande*
-Israël*
+Gabon
 
 24 septembre
 1er mai
 10 avril
 8 novembre
+17 juin
 11 mars
+16 mars
 26 septembre
 15 avril
 26 octobre
+21 septembre
 18 septembre
+6 octobre
+17 mai
+30 août
+22 mars
 7 janvier
 10 juin
 8 septembre
@@ -790,12 +780,15 @@ Israël*
 10 mai
 10 novembre
 30 novembre
+14 septembre
 25 septembre
 17 février
 24 janvier
 13 mars
 15 novembre
 27 août
+24 septembre
+1er mars
 15 mai
 9 décembre
 9 avril
@@ -803,17 +796,7 @@ Israël*
 26 juin
 28 juin
 7 janvier
-27 septembre
-6 septembre
-13 décembre
-12 février
-14 juillet
-7 février
-25 mars
-14 octobre
-22 avril
-15 avril
-10 février
+10 mars
 
 16
 
@@ -823,11 +806,18 @@ Entrée en vigueur
 2003
 2002
 2001
+2004
 2002 A
+2004
 2002
 2002
 2001
+2004
 2002
+2004
+2004
+2004
+2004
 2002
 2003
 2000
@@ -838,12 +828,15 @@ Entrée en vigueur
 2002
 2001
 2001
+2004
 2003
 2004
 2003
 2002 A
 2001
 2002
+2004 A
+2005
 2003 A
 2003
 2002
@@ -851,27 +844,24 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2002
-2001 A
-2002
-2003
-2003 A
-2003
-2002
-2003
-2002
-2003
+2005
 
 24 octobre
 31 mai
 10 mai
 10 avril
+17 juillet
 10 avril
+15 avril
 26 octobre
 15 mai
 10 avril
+21 octobre
 18 octobre
+5 novembre
+16 juin
+29 septembre
+21 avril
 10 avril
 10 juillet
 10 avril
@@ -882,12 +872,15 @@ Entrée en vigueur
 9 juin
 10 avril
 10 avril
+14 octobre
 25 octobre
 18 mars
 23 février
 12 avril
 10 avril
 26 septembre
+24 octobre
+31 mars
 14 juin
 8 janvier
 9 mai
@@ -895,27 +888,24 @@ Entrée en vigueur
 26 juillet
 28 juillet
 10 avril
-27 octobre
-6 octobre
-10 avril
-10 avril
-13 août
-9 mars
-24 avril
-13 novembre
-22 mai
-15 mai
-12 mars
+9 avril
 
 2003
 2003
 2002
 2002
+2004
+2002
+2004
 2002
 2002
 2002
+2004
 2002
-2002
+2004
+2004
+2004
+2004
 2002
 2003
 2002
@@ -926,12 +916,15 @@ Entrée en vigueur
 2002
 2002
 2002
+2004
 2003
 2004
 2003
 2002
 2002
 2002
+2004
+2005
 2003
 2004
 2002
@@ -939,17 +932,7 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2003
-2003
-2003
-2002
-2003
-2002
-2003
+2005
 
 0.353.22
 
@@ -960,7 +943,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Italie
+Géorgie*
+Ghana
+Grèce
+Grenade
+Guatemala*
+Guinée
+Guinée équatoriale
+Honduras
+Hongrie* **
+Iles Cook*
+Inde
+Islande*
+Israël*
+Italie**
 Japon
 Jordanie*
 Kazakhstan
@@ -973,12 +969,15 @@ Libye
 Liechtenstein
 Lituanie*
 Luxembourg*
+Macédoine*
 Madagascar
 Malawi
+Maldives
 Mali
 Malte
 Maroc
 Marshall, Iles
+Maurice*
 Mauritanie
 Mexique
 Micronésie
@@ -986,26 +985,23 @@ Moldova*
 Monaco*
 Mongolie
 Mozambique*
+Nauru
 Nicaragua*
-Nigéria
-Norvège* **
-Nouvelle-Zélande* b
-Ouganda
-Ouzbékistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Pays-Bas* ** c
-Pérou
-Philippines*
-Pologne
-Portugal
-Roumanie*
-Royaume-Uni**
-Russie*
-Rwanda
-Saint-Kitts-et-Nevis
+Niger
 
+27 septembre
+6 septembre
+16 avril
+13 décembre
+12 février
+14 juillet
+7 février
+25 mars
+14 octobre
+4 mars
+22 avril
+15 avril
+10 février
 27 mars
 11 juin
 28 août
@@ -1019,12 +1015,15 @@ Saint-Kitts-et-Nevis
 9 juillet
 20 février
 5 novembre
+30 août
 24 septembre
 11 août
+20 avril
 28 mars
 11 novembre
 19 septembre
 27 janvier
+14 décembre
 30 avril
 20 janvier
 23 septembre
@@ -1032,74 +1031,71 @@ Saint-Kitts-et-Nevis
 10 novembre
 25 février
 14 janvier
+24 mai
 14 novembre
-16 juin
-15 juillet
-4 novembre
-5 novembre
-9 juillet
-14 novembre
-3 juillet
 30 septembre
-7 février
-10 novembre
-7 janvier
-26 septembre
-18 octobre
-9 janvier
-7 mars
-27 novembre
-13 mai
-16 novembre
 
 Entrée en vigueur
 
-2003
-2002
-2003
-2003 A
-2003
-2003 A
-2001
-2002
-2003 A
-2002
-2003
-2003 A
-2003
-2003
-2003 A
-2002
-2001
-2002
-2003 A
-2003 A
-2003
 2002
 2002
-2001
 2004
-2003
-2002
-2003
-2002
-2002
-2003
-2001
 2001 A
 2002
+2003
 2003 A
+2003
 2002
-2001
 2004
 2003
 2002
 2003
+2003
+2002
+2003
+2003 A
+2003
+2003 A
 2001
+2002
+2003 A
+2002
+2003
+2003 A
+2003
+2004
+2003
+2003 A
+2004 A
+2002
+2001
+2002
+2003 A
+2004
+2003 A
+2003
 2002
 2002
 2001
+2004
+2003
+2005
+2002
+2004 A
 
+27 octobre
+6 octobre
+16 mai
+10 avril
+10 avril
+13 août
+9 mars
+24 avril
+13 novembre
+3 avril
+22 mai
+15 mai
+12 mars
 26 avril
 11 juillet
 27 septembre
@@ -1113,12 +1109,15 @@ Entrée en vigueur
 8 août
 22 mars
 5 décembre
+29 septembre
 24 octobre
 10 septembre
+20 mai
 27 mars
 10 avril
 19 octobre
 26 février
+13 janvier
 30 mai
 19 février
 23 octobre
@@ -1126,26 +1125,23 @@ Entrée en vigueur
 10 avril
 26 mars
 13 février
+23 juin
 14 décembre
-16 juillet
-14 août
-4 décembre
-5 décembre
-10 avril
-10 avril
-2 août
 30 octobre
-10 avril
-10 avril
-6 février
-26 octobre
-17 novembre
-8 février
-10 avril
-27 décembre
-12 juin
-10 avril
 
+2002
+2002
+2004
+2002
+2002
+2003
+2003
+2003
+2002
+2004
+2003
+2002
+2003
 2003
 2002
 2003
@@ -1159,12 +1155,15 @@ Entrée en vigueur
 2003
 2003
 2003
+2004
 2003
 2003
+2004
 2002
 2002
 2002
 2003
+2005
 2003
 2003
 2002
@@ -1172,25 +1171,9 @@ Entrée en vigueur
 2002
 2004
 2003
-2002
-2003
-2002
-2002
-2003
-2002
-2002
-2002
-2003
-2002
+2005
 2002
 2004
-2003
-2002
-2003
-2002
-2002
-2002
-2002
 17
 
 0.353.22
@@ -1202,133 +1185,282 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nigéria
+Norvège* **
+Nouvelle-Zélande*
+Ouganda
+Ouzbékistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* **
+Aruba
+Pérou
+Philippines*
+Pologne
+Portugal**
+Roumanie*
+Royaume-Uni**
+Russie*
+Rwanda
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines*
 Samoa
+Sénégal
 Serbie-et-Monténégro
+Seychelles
 Sierra Leone
 Singapour*
 Slovaquie*
+Slovénie
 Soudan
 Sri Lanka
 Suède**
 Suisse
 Swaziland
+Syrie*
+Tadjikistan
 Tanzanie
+Thaïlande*
 Togo
 Tonga
 Tunisie*
+Turkménistan
 Turquie*
 Ukraine
-Uruguay
-Venezuela*
-Vietnam*
 
+16 juin
+15 juillet
+4 novembre
+5 novembre
+9 juillet
+14 novembre
+3 juillet
+30 septembre
+30 novembre
+7 février
+23 mars
+10 novembre
+7 janvier
+26 septembre
+18 octobre
+9 janvier
+7 mars
+27 novembre
+13 mai
+16 novembre
 12 mars
 28 mars
 27 septembre
+24 septembre
 10 octobre
+30 mars
 26 septembre
 30 décembre
 13 septembre
+23 septembre
 5 mai
 8 septembre
 6 juin
 23 septembre
 4 avril
+24 avril
+16 juillet
 22 janvier
+29 septembre
 10 mars
 9 décembre
 10 juin
+7 janvier
 28 juin
 6 décembre
-8 janvier
-23 septembre
-25 septembre
-
-*
-**
-
-a
-b
-c
 
 18
 
 Entrée en vigueur
 
-2002
-2002
-2002
-2002
 2003
 2002
 2002
+2003
+2001
+2001 A
+2002
+2003 A
+2004
+2002
+2005
+2001
+2004
+2003
+2002
+2003
+2001
+2002
+2002
+2001
+2002
+2002
+2002
+2004 A
+2002
+2004
+2003
+2002
+2002
+2004
 2003
 2000
 2002
 2003
 2003 A
+2005 A
+2004
 2003 A
-2003
-2002 A
-2003
-2002
-2002
 2004
 2003
 2002 A
+2003
+2005 A
+2002
+2002
 
+16 juillet
+14 août
+4 décembre
+5 décembre
+10 avril
+10 avril
+2 août
+30 octobre
+30 décembre
+10 avril
+23 mars
+10 avril
+6 février
+26 octobre
+17 novembre
+8 février
+10 avril
+27 décembre
+12 juin
+10 avril
 11 avril
 27 avril
 27 octobre
+24 octobre
 9 novembre
+29 avril
 26 octobre
 29 janvier
 13 octobre
+23 octobre
 4 juin
 10 avril
 6 juillet
 23 octobre
 4 mai
+24 mai
+15 août
 21 février
+29 octobre
 9 avril
 8 janvier
 10 juillet
+6 février
 28 juillet
 5 janvier
+
+2003
+2002
+2002
+2003
+2002
+2002
+2002
+2003
+2004
+2002
+2005
+2002
+2004
+2003
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2004
+2002
+2004
+2003
+2003
+2002
+2004
+2003
+2002
+2002
+2003
+2003
+2005
+2004
+2003
+2004
+2003
+2003
+2003
+2005
+2002
+2003
+
+0.353.22
+
+Répression du financement du terrorisme
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Uruguay
+Venezuela*
+Vietnam*
+
+8 janvier
+2004
+23 septembre 2003
+25 septembre 2002 A
+
 7 février
 23 octobre
 25 octobre
 
-2002
-2002
-2002
-2002
-2003
-2003
-2002
-2003
-2002
-2002
-2003
-2003
-2003
-2003
-2003
-2003
-2002
-2003
+*
+**
+
 2004
 2003
 2002
 
-Réserves et déclarations
-Objections
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO.
 Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas aux îles Féroé et au Groënland.
-La convention ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
+
+19
+
+0.353.22
+
+20
+
+Extradition

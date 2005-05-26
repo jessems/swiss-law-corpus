@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20031023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20031023-de-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20050527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 18. Mai 2004)
+(Stand am 14. Juni 2005)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -482,10 +482,12 @@ b)
 0.353.22
 
 Massnahmen, durch die Finanzinstitute und andere mit Finanzgeschäften
-befasste Branchen verpflichtet werden, die wirksamsten zur Verfügung
-stehenden Massnahmen zu ergreifen, um ihre Stamm- und Gelegenheitskunden sowie Kunden, in deren Interesse Konten eröffnet werden, zu identifizieren sowie ihr besonderes Augenmerk auf ungewöhnliche oder verdächtige Geschäfte zu richten und Geschäfte zu melden, bei denen Verdacht
-besteht, dass sie auf eine kriminelle Tätigkeit zurückzuführen sind. Zu
-diesem Zweck erwägen die Vertragsstaaten,
+befasste Branchen verpflichtet werden, die wirksamsten zur Verfügung stehenden Massnahmen zu ergreifen, um ihre Stamm- und Gelegenheitskunden
+sowie Kunden, in deren Interesse Konten eröffnet werden, zu identifizieren
+sowie ihr besonderes Augenmerk auf ungewöhnliche oder verdächtige
+Geschäfte zu richten und Geschäfte zu melden, bei denen Verdacht besteht,
+dass sie auf eine kriminelle Tätigkeit zurückzuführen sind. Zu diesem Zweck
+erwägen die Vertragsstaaten,
 i) Vorschriften zu erlassen, durch welche die Eröffnung von Konten,
 deren Inhaber oder Nutzniesser nicht identifiziert oder nicht identifizierbar sind, verboten wird, sowie Massnahmen zu beschliessen, durch
 die gewährleistet wird, dass diese Institute die Identität der tatsächlichen Träger dieser Geschäfte überprüfen;
@@ -644,6 +646,7 @@ wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittel
 allen Staaten beglaubigte Abschriften.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen, das am 10. Januar 2000 am Sitz der Vereinten
 Nationen in New York zur Unterzeichnung aufgelegt wurde, unterschrieben.
+
 (Es folgen die Unterschriften)
 
 14
@@ -724,7 +727,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich des Übereinkommens am 2. März 2004
+Geltungsbereich am 27. Mai 2005
 Vertragsstaaten
 
 Ratifikation
@@ -733,13 +736,20 @@ Beitritt (B)
 In-Kraft-Treten
 
 Afghanistan
+Ägypten*
 Albanien
 Algerien*
 Antigua und Barbuda
 Äquatorialguinea
+Armenien
 Aserbaidschan
 Australien
+Bahrain*
 Barbados
+Belarus*
+Belgien* **
+Benin
+Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -747,36 +757,31 @@ Brunei
 Bulgarien
 Burkina Faso
 Chile*
+Cook-Inseln*
 Costa Rica
-Côte d’Ivoire
-Dänemark* a
-Ecuador
+Côte d'Ivoire
+Dänemark* **
+Deutschland**
+Dominica
+Ecuador*
 El Salvador*
 Estland*
-Finnland*
+Finnland**
 Frankreich* **
+Gabun
 Georgien*
 Ghana
 Grenada
+Griechenland
 Guatemala*
 Guinea
 Honduras
 Indien
 Island*
-Israel*
-Italien
-Japan
-Jordanien*
-Kanada
-Kap Verde
-Kasachstan
-Kenia
-Kirgisistan
-Komoren
-Korea (Süd-)
-Kuba*
 
 24. September 2003 B
+1. März
+2005
 10. April
 2002
 8. November 2001
@@ -784,10 +789,21 @@ Kuba*
 2002 B
 7. Februar
 2003 B
+16. März
+2004
 26. Oktober
 2001
 26. September 2002
+21. September 2004
 18. September 2002
+6. Oktober
+2004
+17. Mai
+2004
+30. August
+2004
+22. März
+2004
 7. Januar
 2002
 10. Juni
@@ -799,12 +815,17 @@ Kuba*
 1. Oktober
 2003 B
 10. November 2001
+4. März
+2004
 24. Januar
 2003
 13. März
 2002 B
 27. August
 2002
+17. Juni
+2004
+24. September 2004 B
 9. Dezember 2003
 15. Mai
 2003 B
@@ -814,9 +835,13 @@ Kuba*
 2002
 7. Januar
 2002
+10. März
+2005
 27. September 2002
 6. September 2002
 13. Dezember 2001 B
+16. April
+2004
 12. Februar
 2002
 14. Juli
@@ -827,6 +852,150 @@ Kuba*
 2003
 15. April
 2002
+
+24. Oktober
+2003
+31. März
+2005
+10. Mai
+2002
+10. April
+2002
+10. April
+2002
+9. März
+2003
+15. April
+2004
+10. April
+2002
+26. Oktober
+2002
+21. Oktober
+2004
+18. Oktober
+2002
+5. November 2004
+16. Juni
+2004
+29. September 2004
+21. April
+2004
+10. April
+2002
+10. Juli
+2003
+10. April
+2002
+3. Januar
+2003
+15. Mai
+2002
+31. Oktober
+2003
+10. April
+2002
+3. April
+2004
+23. Februar
+2003
+12. April
+2002
+26. September 2002
+17. Juli
+2004
+24. Oktober
+2004
+8. Januar
+2004
+14. Juni
+2003
+21. Juni
+2002
+28. Juli
+2002
+10. April
+2002
+9. April
+2005
+27. Oktober
+2002
+6. Oktober
+2002
+10. April
+2002
+16. Mai
+2004
+10. April
+2002
+13. August
+2003
+24. April
+2003
+22. Mai
+2003
+15. Mai
+2002
+
+16
+
+0.353.22
+
+Bekämpfung der Finanzierung des Terrorismus
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Israel*
+Italien**
+Japan
+Jordanien*
+Kanada**
+Kap Verde
+Kasachstan
+Kenia
+Kirgisistan
+Kolumbien*
+Komoren
+Korea (Süd-)
+Kuba*
+Lesotho
+Lettland*
+Liberia
+Libyen
+Liechtenstein
+Litauen*
+Luxemburg*
+Madagaskar
+Malawi
+Malediven
+Mali
+Malta
+Marokko
+Marshallinseln
+Mauretanien
+Mauritius*
+Mazedonien*
+Mexiko
+Mikronesien
+Moldau*
+Monaco*
+Mongolei
+Mosambik*
+Nauru
+Neuseeland*
+Nicaragua*
+Niederlande* **
+Aruba
+Niger
+Nigeria
+Norwegen* **
+Österreich**
+
 10. Februar
 2003
 27. März
@@ -845,72 +1014,64 @@ Kuba*
 2003
 2. Oktober
 2003 B
+14. September 2004
 25. September 2003
 17. Februar
 2004
 15. November 2001
-
-24. Oktober
+12. November 2001
+14. November 2002
+5. März
+2003 B
+9. Juli
+2002
+9. Juli
 2003
-10. Mai
+20. Februar
+2003 B
+5. November 2003
+24. September 2003
+11. August
+2003 B
+20. April
+2004 B
+28. März
 2002
-10. April
-2002
-10. April
-2002
-9. März
-2003
-10. April
-2002
-26. Oktober
-2002
-18. Oktober
-2002
-10. April
-2002
-10. Juli
-2003
-10. April
-2002
-3. Januar
-2003
-15. Mai
-2002
-31. Oktober
-2003
-10. April
-2002
-23. Februar
-2003
-12. April
-2002
-26. September 2002
-8. Januar
+11. November 2001
+19. September 2002
+27. Januar
+2003 B
+30. April
+2003 B
+14. Dezember 2004
+30. August
 2004
-14. Juni
+20. Januar
 2003
-21. Juni
+23. September 2002
+10. Oktober
 2002
-28. Juli
-2002
-10. April
-2002
-27. Oktober
-2002
-6. Oktober
-2002
-10. April
-2002
-10. April
-2002
-13. August
+10. November 2001
+25. Februar
+2004
+14. Januar
 2003
-24. April
-2003
-22. Mai
-2003
-15. Mai
+24. Mai
+2005
+4. November 2002
+14. November 2002
+7. Februar
 2002
+23. März
+2005
+30. September 2004 B
+16. Juni
+2003
+15. Juli
+2002
+15. April
+2002
+
 12. März
 2003
 26. April
@@ -927,143 +1088,14 @@ Kuba*
 27. Juli
 2003
 1. November 2003
+14. Oktober
+2004
 25. Oktober
 2003
 18. März
 2004
 10. April
 2002
-
-16
-
-0.353.22
-
-Bekämpfung der Finanzierung des Terrorismus
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Lesotho
-Lettland*
-Liberia
-Libyen
-Liechtenstein
-Litauen*
-Luxemburg*
-Madagaskar
-Malawi
-Mali
-Malta
-Marokko
-Marshallinseln
-Mauretanien
-Mexiko
-Mikronesien
-Moldau*
-Monaco*
-Mongolei
-Mosambik*
-Neuseeland* b
-Nicaragua*
-Niederlande* ** c
-Nigeria
-Norwegen* **
-Österreich
-Palau
-Panama
-Papua-Neuguinea
-Peru
-Philippinen*
-Polen
-Portugal
-Ruanda
-Rumänien*
-Russland*
-Samoa
-San Marino
-Schweden**
-Schweiz
-Serbien und Montenegro
-Sierra Leone
-Singapur*
-Slowakei*
-Spanien* **
-
-12. November 2001
-14. November 2002
-5. März
-2003 B
-9. Juli
-2002
-9. Juli
-2003
-20. Februar
-2003 B
-5. November 2003
-24. September 2003
-11. August
-2003 B
-28. März
-2002
-11. November 2001
-19. September 2002
-27. Januar
-2003 B
-30. April
-2003 B
-20. Januar
-2003
-23. September 2002
-10. Oktober
-2002
-10. November 2001
-25. Februar
-2004
-14. Januar
-2003
-4. November 2002
-14. November 2002
-7. Februar
-2002
-16. Juni
-2003
-15. Juli
-2002
-15. April
-2002
-14. November 2001 B
-3. Juli
-2002
-30. September 2003 B
-10. November 2001
-7. Januar
-2004
-26. September 2003
-18. Oktober
-2002
-13. Mai
-2002
-9. Januar
-2003
-27. November 2002
-27. September 2002
-12. März
-2002
-6. Juni
-2002
-23. September 2003
-10. Oktober
-2002
-26. September 2003
-30. Dezember 2002
-13. September 2002
-9. April
-2002
-
 10. April
 2002
 14. Dezember 2002
@@ -1079,6 +1111,8 @@ Spanien* **
 24. Oktober
 2003
 10. September 2003
+20. Mai
+2004
 27. März
 2002
 10. April
@@ -1089,6 +1123,9 @@ Spanien* **
 2003
 30. Mai
 2003
+13. Januar
+2005
+29. September 2004
 19. Februar
 2003
 23. Oktober
@@ -1100,50 +1137,21 @@ Spanien* **
 2004
 13. Februar
 2003
+23. Juni
+2005
 4. Dezember 2002
 14. Dezember 2002
 10. April
 2002
+23. März
+2005
+30. Oktober
+2004
 16. Juli
 2003
 14. August
 2002
 15. Mai
-2002
-10. April
-2002
-2. August
-2002
-30. Oktober
-2003
-10. April
-2002
-6. Februar
-2004
-26. Oktober
-2003
-17. November 2002
-12. Juni
-2002
-8. Februar
-2003
-27. Dezember 2002
-27. Oktober
-2002
-11. April
-2002
-6. Juli
-2002
-23. Oktober
-2003
-9. November 2002
-26. Oktober
-2003
-29. Januar
-2003
-13. Oktober
-2002
-9. Mai
 2002
 17
 
@@ -1158,40 +1166,102 @@ Beitritt (B)
 
 In-Kraft-Treten
 
-Sri Lanka
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen*
+Polen
+Portugal**
+Ruanda
+Rumänien*
+Russland*
 St. Kitts und Nevis
 St. Vincent und die Grenadinen*
+Samoa
+San Marino
+Schweden**
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Sierra Leone
+Singapur*
+Slowakei*
+Slowenien
+Spanien* **
+Sri Lanka
 Südafrika
 Sudan
 Swasiland
+Syrien*
+Tadschikistan
 Tansania
+Thailand*
 Togo
 Tonga
 Tunesien*
 Türkei*
+Turkmenistan
 Uganda
 Ukraine
-Ungarn*
+Ungarn* **
 Uruguay
 Usbekistan
 Venezuela*
-Vereinigte Staaten*
-Vereinigtes Königreich**
-Vietnam*
-Zypern*
+Vereinigte Staaten* **
 
-8. September 2000
+14. November 2001 B
+3. Juli
+2002
+30. September 2003 B
+30. November 2004
+10. November 2001
+7. Januar
+2004
+26. September 2003
+18. Oktober
+2002
+13. Mai
+2002
+9. Januar
+2003
+27. November 2002
 16. November 2001
 28. März
 2002
+27. September 2002
+12. März
+2002
+6. Juni
+2002
+23. September 2003
+24. September 2004 B
+10. Oktober
+2002
+30. März
+2004
+26. September 2003
+30. Dezember 2002
+13. September 2002
+23. September 2004
+9. April
+2002
+8. September 2000
 1. Mai
 2003
 5. Mai
 2003
 4. April
 2003 B
+24. April
+2005 B
+16. Juli
+2004
 22. Januar
 2003 B
+29. September 2004
 10. März
 2003
 9. Dezember 2002 B
@@ -1199,6 +1269,8 @@ Zypern*
 2003
 28. Juni
 2002
+7. Januar
+2005 B
 5. November 2003
 6. Dezember 2002
 14. Oktober
@@ -1210,16 +1282,54 @@ Zypern*
 23. September 2003
 26. Juni
 2002
-7. März
-2001
-25. September 2002 B
-30. November 2001
 
 10. April
 2002
+2. August
+2002
+30. Oktober
+2003
+30. Dezember 2004
+10. April
+2002
+6. Februar
+2004
+26. Oktober
+2003
+17. November 2002
+12. Juni
+2002
+8. Februar
+2003
+27. Dezember 2002
 10. April
 2002
 27. April
+2002
+27. Oktober
+2002
+11. April
+2002
+6. Juli
+2002
+23. Oktober
+2003
+24. Oktober
+2004
+9. November 2002
+29. April
+2004
+26. Oktober
+2003
+29. Januar
+2003
+13. Oktober
+2002
+23. Oktober
+2004
+9. Mai
+2002
+10. April
 2002
 31. Mai
 2003
@@ -1227,8 +1337,14 @@ Zypern*
 2003
 4. Mai
 2003
+24. Mai
+2005
+15. August
+2004
 21. Februar
 2003
+29. Oktober
+2004
 9. April
 2003
 8. Januar
@@ -1237,6 +1353,8 @@ Zypern*
 2003
 28. Juli
 2002
+6. Februar
+2005
 5. Dezember 2003
 5. Januar
 2003
@@ -1249,28 +1367,51 @@ Zypern*
 2003
 26. Juli
 2002
+
+18
+
+0.353.22
+
+Bekämpfung der Finanzierung des Terrorismus
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Vereinigtes Königreich**
+Vietnam*
+Zypern*
+
+7. März
+2001
+25. September 2002 B
+30. November 2001
+
 10. April
-2002
 25. Oktober
-2002
 10. April
-2002
 
 *
 **
 
-a
-b
-c
+2002
+2002
+2002
 
-18
-
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer und für Grönland.
-Das Übereinkommen gilt nicht für Tokelau.
-Für das Königreich in Europa.
+
+19
+
+0.353.22
+
+20
+
+Auslieferung
