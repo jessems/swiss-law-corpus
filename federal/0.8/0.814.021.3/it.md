@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2004-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20040610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20040610-it-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20050527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 24 agosto 2004)
+(Stato 14 giugno 2005)
 
 Art. 1
 
@@ -43,11 +43,7 @@ E
 D. Articolo 4 paragrafo 8
 Nel paragrafo 8 dell’articolo 4 del Protocollo, le parole: l’articolo 2G saranno
 sostituite da: gli articoli 2G e 2H
-E. Articolo 4A
 
-Controllo del commercio con le Parti
-
-Al Protocollo va aggiunto il seguente articolo 4A:
 RU 2003 3288; FF 2002 906
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -60,9 +56,13 @@ RS 0.814.021
 1
 
 0.814.021.3
+E. Articolo 4A
 
 Protezione dell’equilibrio ecologico
 
+Controllo del commercio con le Parti
+
+Al Protocollo va aggiunto il seguente articolo 4A:
 1. Qualora, dopo la data di dismissione ad essa applicabile per una sostanza
 controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare agli obblighi di cui al Protocollo, non sia in grado di sospendere la produzione
 di quella sostanza per consumo interno, diverso dagli usi che le Parti hanno
@@ -106,9 +106,6 @@ Entrata in vigore
 stati depositati almeno venti strumenti di ratifica, accettazione, approvazione o
 adesione da parte di Stati o organizzazioni regionali di integrazione economica che
 sono Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo strato di
-ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
-vigore il novantanovesimo giorno successivo a quello in cui la condizione è
-soddisfatta.
 2
 
 Sostanze che impoveriscono lo strato d’ozono –
@@ -116,6 +113,9 @@ Emendamento al Protocollo di Montreal del 17 settembre 1997
 
 0.814.021.3
 
+ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
+vigore il novantanovesimo giorno successivo a quello in cui la condizione è
+soddisfatta.
 2. Ai fini del paragrafo 1, gli strumenti depositati dalle organizzazioni regionali di
 integrazione economica non sono aggiunti al computo di quelli depositati dagli Stati
 membri di tale organizzazione.
@@ -131,22 +131,27 @@ approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione dell’emendamento il 10 giugno 2004
+Campo d’applicazione il 27 maggio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Antigua e Barbuda
 Argentina
 Australia
 Austria
 Azerbaigian
+Bahamas
 Bahrein
 Bangladesh
 Barbados
+Belgio
+Bhutan
 Bolivia
 Bosnia e Erzegovina
+Brasile
 Bulgaria
 Burkina Faso
 Burundi
@@ -160,36 +165,35 @@ Comore
 Comunità europea
 (CE/ UE/CEE)
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Croazia
-Danimarca*
+Danimarca
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Estonia
 Finlandia
 Francia
 Gabon
 Georgia
-Germania
-Giamaica
-Giappone
-Gibuti
-Giordania
-Grenada
-Guatemala
-Guinea-Bissau
 
+17 giugno
 10 febbraio
 15 febbraio
 5 gennaio
 7 agosto
 28 settembre
+16 marzo
 13 marzo
 27 luglio
 10 dicembre
+11 agosto
+23 agosto
 12 aprile
 11 agosto
+30 giugno
 24 novembre
 11 novembre
 18 ottobre
@@ -201,16 +205,21 @@ Guinea-Bissau
 16 giugno
 2 dicembre
 
+2004 A
 2000
 2001
 1999
 2000
 2000
+2005
 2001
 2001
 2002 A
+2004
+2004 A
 1999 A
 2003 A
+2004
 1999
 2002
 2001
@@ -222,16 +231,21 @@ Guinea-Bissau
 2003 A
 2002 A
 
+15 settembre
 10 maggio
 16 maggio
 10 novembre
 5 novembre
 27 dicembre
+14 giugno
 11 giugno
 25 ottobre
 10 marzo
+9 novembre
+21 novembre
 10 novembre
 9 novembre
+28 settembre
 22 febbraio
 9 febbraio
 16 gennaio
@@ -243,16 +257,21 @@ Guinea-Bissau
 14 settembre
 2 marzo
 
+2004
 2000
 2001
 1999
 2000
 2000
+2005
 2001
 2001
 2003
+2004
+2004
 1999
 2003
+2004
 2000
 2003
 2002
@@ -266,91 +285,67 @@ Guinea-Bissau
 
 17 novembre
 19 ottobre
+23 marzo
 13 dicembre
 19 agosto
 8 settembre
 24 settembre
 20 luglio
 8 dicembre
+16 febbraio
 11 aprile
 18 giugno
 25 luglio
 4 dicembre
 12 luglio
-5 gennaio
-24 settembre
-30 agosto
-30 luglio
-3 febbraio
-20 maggio
-21 gennaio
-12 novembre
 
 2000
 2001 A
+2005 A
 2001 A
 1998
 2000
 2003
 2000
 2000 A
+2005 A
 2003 A
 2001
 2003
 2000 A
 2000 A
-1999
-2003 A
-2002
-1999 A
-1999
-1999 A
-2002 A
-2002 A
 
 15 febbraio
 17 gennaio
+21 giugno
 13 marzo
 10 novembre
 7 dicembre
 23 dicembre
 18 ottobre
 8 marzo
+17 maggio
 10 luglio
 16 settembre
 23 ottobre
 4 marzo
 10 ottobre
-10 novembre
-23 dicembre
-28 novembre
-10 novembre
-10 novembre
-10 novembre
-21 aprile
-10 febbraio
 
 2001
 2002
+2005
 2002
 1999
 2000
 2003
 2000
 2001
+2005
 2003
 2001
 2003
 2001
 2000
-1999
-2003
-2002
-1999
-1999
-1999
-2002
-2003
 
 4
 
@@ -364,6 +359,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Germania
+Giamaica
+Giappone
+Gibuti
+Giordania
+Grenada
+Guatemala
+Guinea-Bissau
 Guyana
 Haiti
 India
@@ -375,9 +378,11 @@ Israele
 Italia
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
 Lettonia
 Libano
+Liberia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -389,26 +394,23 @@ Mali
 Malta
 Maurizio
 Micronesia
+Moldova
 Monaco
 Mongolia
+Nauru
 Niger
 Nigeria
 Niue
 Norvegia
-Nuova Zelanda
-Tokelau
-Paesi Bassi
-Palau
-Panama
-Paraguay
-Polonia
-Portogallo
-Regno Unito
-Repubblica Ceca
-Romania
-Ruanda
-Saint Kitts e Nevis
 
+5 gennaio
+24 settembre
+30 agosto
+30 luglio
+3 febbraio
+20 maggio
+21 gennaio
+12 novembre
 23 luglio
 29 marzo
 3 marzo
@@ -420,9 +422,11 @@ Saint Kitts e Nevis
 1° maggio
 12 luglio
 13 maggio
+9 agosto
 13 giugno
 14 giugno
 31 luglio
+30 novembre
 23 dicembre
 17 marzo
 8 febbraio
@@ -434,30 +438,27 @@ Saint Kitts e Nevis
 22 dicembre
 24 marzo
 27 novembre
+24 maggio
 26 luglio
 28 marzo
+10 settembre
 8 ottobre
 27 settembre
 22 dicembre
 30 dicembre
-3 giugno
-3 giugno
-21 febbraio
-29 maggio
-5 marzo
-27 aprile
-6 dicembre
-3 ottobre
-12 ottobre
-5 novembre
-21 maggio
-7 gennaio
-25 febbraio
 
 0.814.021.3
 
 Entrata in vigore
 
+1999
+2003 A
+2002
+1999 A
+1999
+1999 A
+2002 A
+2002 A
 1999
 2000 A
 2003 A
@@ -469,9 +470,11 @@ Entrata in vigore
 2001
 2000
 2003
+2004 A
 2003 A
 2002
 2000 A
+2004 A
 2003
 2004
 1999
@@ -483,26 +486,23 @@ Entrata in vigore
 2003
 2003
 2001 A
+2005 A
 2001
 2002
+2004 A
 1999
 2001
 2003 A
 1998
-1999
-1999
-2000
-2001 A
-1999
-2001
-1999
-2003
-2001
-1999
-2001
-2004 A
-1999
 
+10 novembre
+23 dicembre
+28 novembre
+10 novembre
+10 novembre
+10 novembre
+21 aprile
+10 febbraio
 10 novembre
 27 giugno
 1° giugno
@@ -514,9 +514,11 @@ Entrata in vigore
 30 luglio
 10 ottobre
 11 agosto
+7 novembre
 11 settembre
 12 settembre
 29 ottobre
+28 febbraio
 22 marzo
 15 giugno
 10 novembre
@@ -528,27 +530,24 @@ Entrata in vigore
 21 marzo
 22 giugno
 25 febbraio
+22 agosto
 24 ottobre
 26 giugno
+9 dicembre
 6 gennaio
 26 dicembre
 21 marzo
 10 novembre
-10 novembre
-10 novembre
-21 maggio
-27 agosto
-10 novembre
-26 luglio
-5 marzo
-1° gennaio
-10 gennaio
-3 febbraio
-19 agosto
-6 aprile
-10 novembre
 
 1999
+2003
+2002
+1999
+1999
+1999
+2002
+2003
+1999
 2000
 2003
 2002
@@ -559,39 +558,31 @@ Entrata in vigore
 2001
 2000
 2003
-2003
-2002
-2000
-2004
-2004
-1999
-1999
-2002
-2002
-2001
-2003
 2004
 2003
 2002
+2000
+2005
+2004
+2004
+1999
+1999
+2002
+2002
+2001
+2003
+2004
+2003
+2002
+2005
 2001
 2002
+2004
 2000
 2001
 2004
 1999
-1999
-1999
-2000
-2001
-1999
-2001
-2000
-2004
-2002
-2000
-2001
-2004
-1999
+
 5
 
 0.814.021.3
@@ -603,11 +594,27 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Nuova Zelanda
+Tokelau
+Oman
+Paesi Bassi
+Palau
+Panama
+Paraguay
+Polonia
+Portogallo
+Regno Unito
+Repubblica Ceca
+Romania
+Ruanda
+Saint Kitts e Nevis
 Saint Lucia
 Salomone, Isole
 Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia e Montenegro
 Sierra Leone
 Singapore
 Siria
@@ -617,10 +624,10 @@ Somalia
 Spagna
 Sri Lanka
 Stati Uniti
+Sudafrica
 Sudan
 Svezia
 Svizzera
-São Tomé e Príncipe
 Tanzania
 Thailandia
 Togo
@@ -631,15 +638,28 @@ Turchia
 Tuvalu
 Uganda
 Ungheria
-Uruguay
-Venezuela
-Yemen
 
+3 giugno
+3 giugno
+19 gennaio
+21 febbraio
+29 maggio
+5 marzo
+27 aprile
+6 dicembre
+3 ottobre
+12 ottobre
+5 novembre
+21 maggio
+7 gennaio
+25 febbraio
 24 agosto
 17 agosto
 4 ottobre
+19 novembre
 26 agosto
 12 agosto
+22 marzo
 29 agosto
 22 settembre
 30 novembre
@@ -649,10 +669,10 @@ Yemen
 11 maggio
 20 agosto
 1° ottobre
+11 novembre
 18 maggio
 12 luglio
 28 agosto
-19 novembre
 6 dicembre
 23 giugno
 26 novembre
@@ -663,21 +683,32 @@ Yemen
 31 agosto
 23 novembre
 26 luglio
-16 febbraio
-13 maggio
-23 aprile
-
-*
 
 6
 
 Entrata in vigore
 
+1999
+1999
+2005
+2000
+2001 A
+1999
+2001
+1999
+2003
+2001
+1999
+2001
+2004 A
+1999
 1999 A
 1999 A
 2001
+2001 A
 2002 A
 1999 A
+2005 A
 2001 A
 2000 A
 1999 A
@@ -688,9 +719,9 @@ Entrata in vigore
 1999 A
 2003
 2004 A
+2004 A
 1999
 2002
-2001 A
 2002
 2003
 2001
@@ -701,15 +732,28 @@ Entrata in vigore
 2000
 1999 A
 1999
-2000 A
-2002
-2001 A
 
+10 novembre
+10 novembre
+19 aprile
+21 maggio
+27 agosto
+10 novembre
+26 luglio
+5 marzo
+1° gennaio
+10 gennaio
+3 febbraio
+19 agosto
+6 aprile
+10 novembre
 22 novembre
 15 novembre
 2 gennaio
+17 febbraio
 24 novembre
 10 novembre
+20 giugno
 27 novembre
 21 dicembre
 28 febbraio
@@ -719,10 +763,10 @@ Entrata in vigore
 10 novembre
 18 novembre
 30 dicembre
+9 febbraio
 16 agosto
 10 novembre
 26 novembre
-17 febbraio
 6 marzo
 22 settembre
 24 febbraio
@@ -733,44 +777,93 @@ Entrata in vigore
 29 novembre
 21 febbraio
 10 novembre
+
+1999
+1999
+2005
+2000
+2001
+1999
+2001
+2000
+2004
+2002
+2000
+2001
+2004
+1999
+1999
+1999
+2002
+2002
+2002
+1999
+2005
+2001
+2000
+2000
+2000
+2000
+2001
+1999
+1999
+2003
+2005
+2004
+1999
+2002
+2003
+2003
+2002
+2004
+1999
+2000
+2004
+2000
+2000
+1999
+
+0.814.021.3
+
+Sostanze che impoveriscono lo strato d’ozono –
+Emendamento al Protocollo di Montreal del 17 settembre 1997
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Venezuela
+Vietnam
+Yemen
+
+16 febbraio
+13 maggio
+3 dicembre
+23 aprile
+
+Entrata in vigore
+
+2000 A
+2002
+2004
+2001 A
+
 16 maggio
 11 agosto
+3 marzo
 22 luglio
 
-1999
-1999
-2002
-2002
-1999
-2001
-2000
-2000
-2000
-2000
-2001
-1999
-1999
-2003
-2004
-1999
-2002
-2002
-2003
-2003
-2002
-2004
-1999
-2000
-2004
-2000
-2000
-1999
 2000
 2002
+2005
 2001
 
-Dichiarazioni, vedi qui appresso.
-Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
-od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna
+7
+
+0.814.021.3
+
+8
+
+Protezione dell’equilibrio ecologico
