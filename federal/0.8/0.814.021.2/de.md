@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20040614/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20040614-de-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20050527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 24. August 2004)
+(Stand am 14. Juni 2005)
 
 Art. 1
 
@@ -478,10 +478,12 @@ C3H2FCl5
 
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
 Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
-Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf
-Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von
+Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
+Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen
+auf Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von
 Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit
-dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
+dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
+Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die
 für die Zwecke des Protokolls verwendet werden sollen.
 
@@ -633,10 +635,12 @@ C3H2F2Br4
 
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
 Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
-Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf
-Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von
+Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
+Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen
+auf Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von
 Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit
-dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
+dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
+Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 
 Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
@@ -695,10 +699,12 @@ Ozonabbaupotential*
 
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
 Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
-Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf
-Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von
+Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
+Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen
+auf Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von
 Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit
-dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
+dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
+Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 
 2. Anlage E
 Folgende Anlage wird dem Protokoll angefügt:
@@ -757,12 +763,15 @@ Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
 
-Geltungsbereich der Änderung am 14. Juni 2004
+Geltungsbereich am 27. Mai 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Afghanistan
 Ägypten
 Algerien
 Antigua und Barbuda
@@ -777,16 +786,17 @@ Barbados
 Belgien
 Belize
 Benin
+Bhutan
 Bolivien
 Bosnien und Herzegowina
-Botswana
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
 Burundi
 Chile
 China*
-Hongkong
+Hongkonga
 Macau
 Cook-Inseln
 Costa Rica
@@ -796,194 +806,157 @@ Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
-EG/EWG/EU
 El Salvador
 Estland
+Europäische Gemeinschaft
+(EG/EWG/EU)
 Fidschi
 Finnland
-Frankreich
-Gabun
-Georgien
-Ghana
-Grenada
 
+17. Juni
+2004 B
 28. Juni
+1994
 31. Mai
+2000
 19. Juli
+1993 B
 20. April
-26. November
-12. Juni
-30. Juni
-4. Mai
-13. März
-27. November
-20. Juli
-7. August
-9. Januar
-21. Juni
-3. Oktober
-11. August
-13. Mai
-25. Juni
-28. April
-12. Dezember
-18. Oktober
-14. Januar
-22. April
-6. Juni
-22. April
-22. Dezember
-11. November
-8. Oktober
-21. Dezember
-28. Dezember
-24. Dezember
-30. Juli
-24. November
-20. November
-8. Dezember
-12. April
-17. Mai
-16. November
-3. Januar
-4. Dezember
-12. Juli
-9. April
-20. Mai
-
-In-Kraft-Treten
-
-1994
-2000
-1993 B
 1995 B
-2003 B
+26. November 2003 B
+12. Juni
 1996 B
+30. Juni
 1994
+4. Mai
 1993 B
+13. März
 2001
-2000
+27. November 2000
+20. Juli
 1994
+7. August
 1997
+9. Januar
 1998 B
+21. Juni
 2000
+23. August
+2004 B
+3. Oktober
 1994 B
-2003 B
-1997 B
-1997
-1999
-1995
-2001
-1994
-2003 B
-1997
-2003 B
-2003 B
-1998
-2003
-1993
-1993
-2001 B
-1999 B
-1993 B
-1995
-2000 B
-1999
-2000 B
-1993
-1996
-2000 B
-2000 B
-2001
-1999 B
-
-26. September
-29. August
-14. Juni
-19. Juli
-24. Februar
-10. September
-28. September
-14. Juni
-11. Juni
-25. Februar
-18. Oktober
-5. November
-9. April
-19. September
-1. Januar
-9. November
 11. August
-23. September
+2003 B
+13. Mai
+1997 B
+25. Juni
+1997
+28. April
+1999
+12. Dezember 1995
+18. Oktober
+2001
+14. Januar
+1994
+22. April
+2003 B
+6. Juni
+1997
+22. April
+2003 B
+22. Dezember 2003 B
+11. November 1998
+8. Oktober
+2003
+21. Dezember 1993
+28. Dezember 1993
+24. Dezember 2001 B
+30. Juli
+1999 B
+24. November 1993 B
+8. Dezember 2000 B
+12. April
+1999
+
+15. September 2004
+26. September 1994
+29. August
+2000
+14. Juni
+1994
+19. Juli
+1995
+24. Februar
+2004
+10. September 1996
+28. September 1994
+14. Juni
+1994
+11. Juni
+2001
+25. Februar
+2001
+18. Oktober
+1994
+5. November 1997
+9. April
+1998
+19. September 2000
+21. November 2004
+1. Januar
+1995
+9. November 2003
+11. August
+1997
+23. September 1997
 27. Juli
+1999
 11. März
+1996
 16. Januar
+2002
 14. Juni
+1994
 21. Juli
+2003
 1. Juli
+1997
 21. Juli
+2003
 21. März
+2004
 9. Februar
+1999
 6. Januar
+2004
 14. Juni
+1994
 14. Juni
+1994
 24. März
+2002
 28. Oktober
+1999
 14. Juni
-18. Februar
+1994
 8. März
+2001
 11. Juli
+1999
+
+20. November 1995
+17. Mai
+2000 B
+16. November 1993
+
+18. Februar
 15. August
 14. Juni
-2. April
-4. März
-10. Oktober
-8. Juli
-18. August
 
-1994
+1996
 2000
 1994
-1995
-2004
-1996
-1994
-1994
-2001
-2001
-1994
-1997
-1998
-2000
-1995
-2003
-1997
-1997
-1999
-1996
-2002
-1994
-2003
-1997
-2003
-2004
-1999
-2004
-1994
-1994
-2002
-1999
-1994
-1996
-2001
-1999
-2000
-1994
-1996
-2001
-2000
-2001
-1999
+
 13
 
 0.814.021.2
@@ -995,6 +968,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Frankreich
+Gabun
+Georgien
+Ghana
+Grenada
 Griechenland
 Guatemala
 Guinea-Bissau
@@ -1014,10 +994,11 @@ Jemen
 Jordanien
 Kamerun
 Kanada
-Kapverden
+Kap Verde
 Katar
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1030,204 +1011,169 @@ Kuwait
 Lettland
 Libanon
 Liberia
+Libyen
 Liechtenstein
 Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Malta
-Marokko
 
+3. Januar
+1996
+4. Dezember 2000 B
+12. Juli
+2000 B
+9. April
+2001
+20. Mai
+1999 B
 30. Januar
+1995
 21. Januar
-12. November
+2002 B
+12. November 2002 B
 23. Juli
+1999 B
 29. März
+2000 B
 24. Januar
+2002
 3. März
-10. Dezember
+2003 B
+10. Dezember 1998 B
 4. August
+1997
 16. April
+1996
 15. März
+1994
 5. April
+1995
 4. Januar
-6. November
-20. Dezember
+1995
+6. November 1997
+20. Dezember 1994
 23. April
+2001 B
 30. Juni
+1995
 25. Juni
+1996
 16. März
+1994
 31. Juli
+2001 B
 22. Januar
-27. September
+1996 B
+27. September 1994
 13. Mai
+2003
+9. August
+2004 B
 5. August
-2. Dezember
+1997
+2. Dezember 2002 B
 19. Oktober
-30. November
+2001 B
+30. November 1994 B
 17. Juni
-2. Dezember
+1999 B
+2. Dezember 1994
 11. Februar
+1997
 19. Oktober
+1998
 22. Juli
-2. November
+1994 B
+2. November 1998 B
 31. Juli
+2000 B
 15. Januar
-22. November
+1996 B
+24. September 2004 B
+22. November 1996 B
 3. Februar
-9. Mai
-16. Januar
+1998
+
+2. April
+1996
+4. März
+2001
+10. Oktober
+2000
+8. Juli
+2001
+18. August
+1999
+30. April
+1995
+21. April
+2002
+10. Februar
+2003
+21. Oktober
+1999
+27. Juni
+2000
+24. April
+2002
+1. Juni
+2003
+10. März
+1999
+2. November 1997
+15. Juli
+1996
+14. Juni
+1994
+4. Juli
+1995
+4. April
+1995
+4. Februar
+1998
+20. März
+1995
+22. Juli
+2001
+28. September 1995
+23. September 1996
+14. Juni
+1994
+29. Oktober
+2001
+21. April
+1996
+26. Dezember 1994
+11. August
+2003
+7. November 2004
+3. November 1997
+2. März
+2003
+17. Januar
+2002
 28. Februar
-5. August
-27. September
-7. März
-22. Dezember
-28. Dezember
+1995
+15. September 1999
+2. März
+1995
+12. Mai
+1997
+17. Januar
+1999
+20. Oktober
+1994
+31. Januar
+1999
+29. Oktober
+2000
+14. April
+1996
+23. Dezember 2004
+20. Februar
+1997
+4. Mai
+1998
 
 14
-
-In-Kraft-Treten
-
-1995
-2002 B
-2002 B
-1999 B
-2000 B
-2002
-2003 B
-1998 B
-1997
-1996
-1994
-1995
-1995
-1997
-1994
-2001 B
-1995
-1996
-1994
-2001 B
-1996 B
-1994
-2003
-1997
-2002 B
-2001 B
-1994 B
-1999 B
-1994
-1997
-1998
-1994 B
-1998 B
-2000 B
-1996 B
-1996 B
-1998
-1994
-2002 B
-1994
-1993 B
-2001
-2003
-2003 B
-1995 B
-
-30. April
-21. April
-10. Februar
-21. Oktober
-27. Juni
-24. April
-1. Juni
-10. März
-2. November
-15. Juli
-14. Juni
-4. Juli
-4. April
-4. Februar
-20. März
-22. Juli
-28. September
-23. September
-14. Juni
-29. Oktober
-21. April
-26. Dezember
-11. August
-3. November
-2. März
-17. Januar
-28. Februar
-15. September
-2. März
-12. Mai
-17. Januar
-20. Oktober
-31. Januar
-29. Oktober
-14. April
-20. Februar
-4. Mai
-7. August
-16. April
-14. Juni
-14. Juni
-26. Dezember
-5. Juni
-21. März
-27. März
-
-1995
-2002
-2003
-1999
-2000
-2002
-2003
-1999
-1997
-1996
-1994
-1995
-1995
-1998
-1995
-2001
-1995
-1996
-1994
-2001
-1996
-1994
-2003
-1997
-2003
-2002
-1995
-1999
-1995
-1997
-1999
-1994
-1999
-2000
-1996
-1997
-1998
-1994
-2002
-1994
-1994
-2001
-2003
-2004
-1996
 
 Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
@@ -1240,16 +1186,25 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Malta
+Marokko
 Marshallinseln
 Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldova
+Moldau
 Monaco
 Mongolei
 Mosambik
 Namibia
+Nauru
 Neuseeland
 Tokelau
 Nicaragua
@@ -1271,204 +1226,155 @@ Polen
 Portugal
 Ruanda
 Rumänien
-Salomon-Inseln
-Samoa
 St. Kitts und Nevis
 St. Lucia
-St. Vincent und die
-Grenadinen
-Sao Tome und Principe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Seychellen
-Sierra Leone
-Simbabwe
+St. Vincent und die Grenadinen
 
-24. Mai
-30. November
-9. November
-16. September
-27. November
-25. Juni
-15. Juni
-7. März
-9. September
-28. Juli
-4. Juni
-4. Juni
-13. Dezember
-25. April
-8. Oktober
-27. September
-22. Dezember
-3. September
+9. Mai
+1994
+16. Januar
+2002 B
+28. Februar
+1994
 5. August
-19. September
-17. Februar
-29. Mai
-4. Oktober
-7. Oktober
-27. April
-7. Juni
+1993 B
+27. September 2001
+7. März
+2003
+22. Dezember 2003 B
+28. Dezember 1995 B
+24. Mai
+1993 B
+30. November 1993
+9. November 1998
+16. September 1994
+27. November 2001 B
+25. Juni
+2001 B
 15. Juni
-2. Oktober
-24. Februar
-7. Januar
-28. November
-17. August
-4. Oktober
-8. Juli
-24. August
-
-1993 B
-1993
-1998
-1994
-2001 B
-2001 B
 1999
+7. März
 1996 B
-1994 B
+9. September 1994 B
+28. Juli
 2003
+10. September 2004 B
+4. Juni
 1993
+4. Juni
 1993
-1999
+13. Dezember 1999
+25. April
 1994
+8. Oktober
 1999
-2001
-2003 B
-1993
+27. September 2001
+22. Dezember 2003 B
+3. September 1993
+5. August
 1999 B
-1996
-1995
-2001 B
-1996 B
-2003 B
-2001
-1999 B
-2001
-1996 B
-1998
-2004 B
-2000
-1999 B
-2001
-1998 B
-1999 B
-
-14. Juni
-14. Juni
-7. Februar
-15. Dezember
-25. Februar
-23. September
-13. September
-5. Juni
-8. Dezember
-26. Oktober
-14. Juni
-14. Juni
-12. März
-24. Juli
-6. Januar
-26. Dezember
-23. März
-14. Juni
-3. November
-18. Dezember
-18. Mai
-27. August
-2. Januar
-5. Januar
-26. Juli
-5. September
-13. September
-31. Dezember
-25. Mai
-6. April
-26. Februar
-15. November
-2. Januar
-6. Oktober
-22. November
-
-1994
-1994
-1999
-1994
-2002
-2001
-1999
-1996
-1994
-2003
-1994
-1994
-2000
-1994
-2000
-2001
-2004
-1994
-1999
-1996
-1995
-2001
-1997
-2004
-2001
-1999
-2001
-1997
-1998
-2004
-2001
-1999
-2002
-1998
-1999
-
-2. Dezember
-19. November
-1. März
-9. August
-16. September
-12. August
-27. Mai
-29. August
-3. Juni
-
-1996 B
-2001 B
-1993 B
-1993
-1996
-1999 B
-1993
-2001 B
-1994
-
-2. März
+19. September 1996
 17. Februar
-14. Juni
-14. Juni
-15. Dezember
-10. November
-14. Juni
-27. November
-1. September
-
-1997
-2002
-1994
-1994
-1996
-1999
-1994
+1995
+29. Mai
+2001 B
+4. Oktober
+1996 B
+7. Oktober
+2003 B
+27. April
 2001
+7. Juni
+1999 B
+15. Juni
+2001
+2. Oktober
+1996 B
+24. Februar
+1998
+7. Januar
+2004 B
+28. November 2000
+8. Juli
+1998 B
+24. August
+1999 B
+2. Dezember 1996 B
+
+7. August
 1994
+16. April
+2002
+14. Juni
+1994
+14. Juni
+1994
+26. Dezember 2001
+5. Juni
+2003
+21. März
+2004
+27. März
+1996
+14. Juni
+1994
+14. Juni
+1994
+7. Februar
+1999
+15. Dezember 1994
+25. Februar
+2002
+23. September 2001
+13. September 1999
+5. Juni
+1996
+8. Dezember 1994
+26. Oktober
+2003
+9. Dezember 2004
+14. Juni
+1994
+14. Juni
+1994
+12. März
+2000
+24. Juli
+1994
+6. Januar
+2000
+26. Dezember 2001
+23. März
+2004
+14. Juni
+1994
+3. November 1999
+18. Dezember 1996
+18. Mai
+1995
+27. August
+2001
+2. Januar
+1997
+5. Januar
+2004
+26. Juli
+2001
+5. September 1999
+13. September 2001
+31. Dezember 1997
+25. Mai
+1998
+6. April
+2004
+26. Februar
+2001
+6. Oktober
+1998
+22. November 1999
+2. März
+1997
+
 15
 
 0.814.021.2
@@ -1480,6 +1386,19 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Salomon-Inseln
+Samoa
+Sao Tome und Principe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -1497,8 +1416,8 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
-Türkei
 Tuvalu
+Türkei
 Uganda
 Ukraine
 Ungarn
@@ -1506,158 +1425,203 @@ Uruguay
 Usbekistan
 Vanuatu
 Venezuela
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich*
 Britische Jungferninseln
 Guernsey
 Jersey
+
+17. August
+1999 B
+4. Oktober
+2001
+19. November 2001 B
+1. März
+1993 B
+9. August
+1993
+16. September 1996
+12. August
+1999 B
+22. März
+2005 B
+27. Mai
+1993
+29. August
+2001 B
+3. Juni
+1994
+22. September 2000 B
+8. Januar
+1998 B
+13. November 1998
+1. August
+2001 B
+5. Juni
+1995
+7. Juli
+1997 B
+13. März
+2001 B
+2. Januar
+2002 B
+30. November 1999 B
+6. Dezember 2002
+1. Dezember 1995
+6. Juli
+1998
+26. November 2003
+10. Juni
+1999
+30. Mai
+2001
+18. Dezember 1996 B
+2. Februar
+1995 B
+31. August
+2000
+10. November 1995
+22. November 1999 B
+4. April
+2002
+17. Mai
+1994 B
+3. Juli
+1997 B
+10. Juni
+1998 B
+21. November 1994
+10. Dezember 1997
+16. Februar
+2005
+2. März
+1994
+4. Januar
+1995
+30. Oktober
+1995
+4. Januar
+1995
+4. Januar
+1995
+
+15. November 1999
+2. Januar
+2002
+17. Februar
+2002
+14. Juni
+1994
+14. Juni
+1994
+15. Dezember 1996
+10. November 1999
+20. Juni
+2005
+14. Juni
+1994
+27. November 2001
+1. September 1994
+21. Dezember 2000
+8. April
+1998
+11. Februar
+1999
+30. Oktober
+2001
+3. September 1995
+5. Oktober
+1997
+11. Juni
+2001
+2. April
+2002
+28. Februar
+2000
+6. März
+2003
+29. Februar
+1996
+4. Oktober
+1998
+24. Februar
+2004
+8. September 1999
+28. August
+2001
+18. März
+1997
+3. Mai
+1995
+29. November 2000
+8. Februar
+1996
+20. Februar
+2000
+3. Juli
+2002
+15. August
+1994
+1. Oktober
+1997
+8. September 1998
+19. Februar
+1995
+10. März
+1998
+17. Mai
+2005
+14. Juni
+1994
+4. April
+1995
+30. Oktober
+1995
+4. April
+1995
+4. April
+1995
+
+16
+
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
 Vietnam
 Zypern
 
-22. September
-8. Januar
-13. November
-1. August
-5. Juni
-7. Juli
-13. März
-2. Januar
-30. November
-6. Dezember
-1. Dezember
-6. Juli
-26. November
-10. Juni
-30. Mai
-18. Dezember
-2. Februar
-10. November
-31. August
-22. November
-4. April
-17. Mai
-3. Juli
-10. Juni
-21. November
-10. Dezember
-2. März
-4. Januar
-30. Oktober
-4. Januar
-4. Januar
 26. Januar
 2. Juni
 
 *
 
-16
+0.814.021.2
 
 In-Kraft-Treten
 
-2000 B
-1998 B
-1998
-2001 B
-1995
-1997 B
-2001 B
-2002 B
-1999 B
-2002
-1995
-1998
-2003
-1999
-2001
-1996 B
-1995 B
-1995
-2000
-1999 B
-2002
-1994 B
-1997 B
-1998 B
-1994
-1997
-1994
-1995
-1995
-1995
-1995
 1994 B
 2003
 
-21. Dezember
-8. April
-11. Februar
-30. Oktober
-3. September
-5. Oktober
-11. Juni
-2. April
-28. Februar
-6. März
-29. Februar
-4. Oktober
-24. Februar
-8. September
-28. August
-18. März
-3. Mai
-8. Februar
-29. November
-20. Februar
-3. Juli
-15. August
-1. Oktober
-8. September
-19. Februar
-10. März
-14. Juni
-4. April
-30. Oktober
-4. April
-4. April
 14. Juni
 31. August
 
-2000
-1998
-1999
-2001
-1995
-1997
-2001
-2002
-2000
-2003
-1996
-1998
-2004
-1999
-2001
-1997
-1995
-1996
-2000
-2000
-2002
-1994
-1997
-1998
-1995
-1998
-1994
-1995
-1995
-1995
-1995
 1994
 2003
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+17
+
+0.814.021.2
+
+18
+
+Schutz des ökologischen Gleichgewichts

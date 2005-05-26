@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20040614/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20040614-it-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20050527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale l’11 giugno 19962
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 24 agosto 2004)
+(Stato 14 giugno 2005)
 
 Art. 1
 
@@ -482,8 +482,8 @@ C3HF6CI
 8
 
 Quando viene indicata una forcella per il PRO (potenziale di riduzione dell’ozono), deve
-essere usato, ai fini del presente protocollo, il valore più alto della forcella. I PRO elencati
-come valore singolo sono stati determinati in base a calcoli fondati su misurazioni
+essere usato, ai fini del presente prot., il valore più alto della forcella. I PRO elencati come
+valore singolo sono stati determinati in base a calcoli fondati su misurazioni
 di laboratorio. Quelli elencati come forcella sono basati su rame e sono meno sicuri. La
 forcella si riferisce ad un gruppo isomerico. II valore superiore è la stima del PRO
 dell’isomero con il PRO più alto e il valore più basso o la stima del PRO dell’isomero con il
@@ -634,12 +634,11 @@ C3HF6Br
 (HBFC-22BI)
 
 Quando viene indicata una forcella per il PRO (potenziale di riduzione dell’ozono), deve
-essere usato, ai fini del presente protocollo, il valore più alto della forcella. I PRO elencati
-come valore singolo sono stati determinati in base a calcoli fondati su misurazioni
-di laboratorio. Quelli elencati come forcella sono basati su rame e sono meno sicuri. La
-forcella si riferisce ad un gruppo isomerico. II valore superiore è la stima del PRO
-dell’isomero con il PRO più alto e il valore più basso o la stima del PRO dell’isomero con il
-PRO più basso.
+essere usato, ai fini del presente prot., il valore più alto della forcella. I PRO elencati come
+valore singolo sono stati determinati in base a calcoli fondati su misurazioni di laboratorio.
+Quelli elencati come forcella sono basati su rame e sono meno sicuri. La forcella si riferisce
+ad un gruppo isomerico. II valore superiore è la stima del PRO dell’isomero con il PRO più
+alto e il valore più basso o la stima del PRO dell’isomero con il PRO più basso.
 
 9
 
@@ -709,12 +708,11 @@ dell’ozono*
 0.02 – 0.7
 
 Quando viene indicata una forcella per il PRO (potenziale di riduzione dell’ozono), deve
-essere usato, ai fini del presente protocollo, il valore più alto della forcella. I PRO elencati
-come valore singolo sono stati determinati in base a calcoli fondati su misurazioni
-di laboratorio. Quelli elencati come forcella sono basati su rame e sono meno sicuri. La
-forcella si riferisce ad un gruppo isomerico. II valore superiore è la stima del PRO
-dell’isomero con il PRO più alto e il valore più basso o la stima del PRO dell’isomero con il
-PRO più basso.
+essere usato, ai fini del presente prot. , il valore più alto della forcella. I PRO elencati come
+valore singolo sono stati determinati in base a calcoli fondati su misurazioni di laboratorio.
+Quelli elencati come forcella sono basati su rame e sono meno sicuri. La forcella si riferisce
+ad un gruppo isomerico. II valore superiore è la stima del PRO dell’isomero con il PRO più
+alto e il valore più basso o la stima del PRO dell’isomero con il PRO più basso.
 
 Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
 
@@ -774,12 +772,13 @@ RS 0.814.021
 
 Protezione dell'equilibrio ecologico
 
-Campo di applicazione dell’emendamento il 14 giugno 2004
+Campo d'applicazione il 27 maggio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Algeria
 Antigua e Barbuda
 Arabia Saudita
@@ -795,6 +794,7 @@ Barbados
 Belgio
 Belize
 Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -820,10 +820,8 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
-Croazia
-Cuba
 
+17 giugno
 31 maggio
 19 luglio
 1° marzo
@@ -839,6 +837,7 @@ Cuba
 7 agosto
 9 gennaio
 21 giugno
+23 agosto
 3 ottobre
 11 agosto
 13 maggio
@@ -858,6 +857,7 @@ Cuba
 5 agosto
 2 dicembre
 
+2004 A
 2000
 1993 A
 1993 A
@@ -873,6 +873,7 @@ Cuba
 1997
 1998 A
 2000
+2004 A
 1994 A
 2003 A
 1997 A
@@ -892,6 +893,7 @@ Cuba
 1997
 2002 A
 
+15 settembre
 29 agosto
 14 giugno
 14 giugno
@@ -907,6 +909,7 @@ Cuba
 5 novembre
 9 aprile
 19 settembre
+21 novembre
 1° gennaio
 9 novembre
 11 agosto
@@ -926,6 +929,7 @@ Cuba
 3 novembre
 2 marzo
 
+2004
 2000
 1994
 1994
@@ -941,6 +945,7 @@ Cuba
 1997
 1998
 2000
+2004
 1995
 2003
 1997
@@ -966,18 +971,12 @@ Cuba
 17 giugno
 2 dicembre
 11 novembre
-8 ottobre
-11 febbraio
-19 ottobre
 
 1995
 2001 A
 1994 A
 1999 A
 1994
-1998
-2003
-1997
 1998
 
 18 febbraio
@@ -986,18 +985,12 @@ Cuba
 15 settembre
 2 marzo
 9 febbraio
-6 gennaio
-12 maggio
-17 gennaio
 
 1996
 2002
 1995
 1999
 1995
-1999
-2004
-1997
 1999
 
 12
@@ -1011,10 +1004,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Côte d’Ivoire
+Croazia
+Cuba
 Danimarca*
 Ecuador
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Estonia
 Figi
 Filippine
@@ -1045,21 +1042,20 @@ Israele
 Italia
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
 Lettonia
 Libano
 Liberia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malawi
 
+8 ottobre
+11 febbraio
+19 ottobre
 21 dicembre
 24 novembre
 28 giugno
 8 dicembre
+16 febbraio
 12 aprile
 17 maggio
 15 giugno
@@ -1090,25 +1086,24 @@ Malawi
 4 gennaio
 27 settembre
 13 maggio
+9 agosto
 22 luglio
 2 novembre
 31 luglio
 15 gennaio
-22 novembre
-3 febbraio
-9 maggio
-9 novembre
-16 gennaio
-28 febbraio
 
 0.814.021.2
 
 Entrata in vigore
 
+2003
+1997
+1998
 1993
 1993 A
 1994
 2000 A
+2005
 1999
 2000 A
 2001
@@ -1139,21 +1134,20 @@ Entrata in vigore
 1995
 1994
 2003
+2004 A
 1994 A
 1998 A
 2000 A
 1996 A
-1996 A
-1998
-1994
-1998
-2002 A
-1994
 
+6 gennaio
+12 maggio
+17 gennaio
 14 giugno
 14 giugno
 26 settembre
 8 marzo
+17 maggio
 11 luglio
 15 agosto
 13 settembre
@@ -1184,21 +1178,20 @@ Entrata in vigore
 4 aprile
 26 dicembre
 11 agosto
+7 novembre
 20 ottobre
 31 gennaio
 29 ottobre
 14 aprile
-20 febbraio
-4 maggio
-7 agosto
-7 febbraio
-16 aprile
-14 giugno
 
+2004
+1997
+1999
 1994
 1994
 1994
 2001
+2005
 1999
 2000
 2001
@@ -1229,16 +1222,12 @@ Entrata in vigore
 1995
 1994
 2003
+2004
 1994
 1999
 2000
 1996
-1997
-1998
-1994
-1999
-2002
-1994
+
 13
 
 0.814.021.2
@@ -1250,6 +1239,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malawi
 Malaysia
 Maldive
 Mali
@@ -1264,6 +1260,7 @@ Monaco
 Mongolia
 Mozambico
 Namibia
+Nauru
 Nicaragua
 Niger
 Nigeria
@@ -1282,20 +1279,18 @@ Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
+Regno Unito*
 Guernesey
 Isole Vergini britanniche
 Jersey
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Saint Kitts e Nevis
-Salomone, Isole
-Samoa
-San Vincenzo e Grenadine
-Santa-Lucia
 
+24 settembre
+22 novembre
+3 febbraio
+9 maggio
+9 novembre
+16 gennaio
+28 febbraio
 5 agosto
 27 settembre
 7 marzo
@@ -1310,6 +1305,7 @@ Santa-Lucia
 7 marzo
 9 settembre
 28 luglio
+10 settembre
 13 dicembre
 8 ottobre
 27 settembre
@@ -1332,20 +1328,18 @@ Santa-Lucia
 4 gennaio
 30 ottobre
 4 gennaio
-18 dicembre
-24 dicembre
-28 novembre
-7 gennaio
-8 luglio
-17 agosto
-4 ottobre
-2 dicembre
-24 agosto
 
 14
 
 Entrata in vigore
 
+2004 A
+1996 A
+1998
+1994
+1998
+2002 A
+1994
 1993 A
 2001
 2003
@@ -1360,6 +1354,7 @@ Entrata in vigore
 1996 A
 1994 A
 2003
+2004 A
 1999
 1999
 2001
@@ -1382,16 +1377,14 @@ Entrata in vigore
 1995
 1995
 1995
-1996 A
-2001 A
-2000
-2004 A
-1998 A
-1999 A
-2001
-1996 A
-1999 A
 
+23 dicembre
+20 febbraio
+4 maggio
+7 agosto
+7 febbraio
+16 aprile
+14 giugno
 14 giugno
 26 dicembre
 5 giugno
@@ -1406,6 +1399,7 @@ Entrata in vigore
 5 giugno
 8 dicembre
 26 ottobre
+9 dicembre
 12 marzo
 6 gennaio
 26 dicembre
@@ -1428,16 +1422,14 @@ Entrata in vigore
 4 aprile
 30 ottobre
 4 aprile
-18 marzo
-24 marzo
-26 febbraio
-6 aprile
-6 ottobre
-15 novembre
-2 gennaio
-2 marzo
-22 novembre
 
+2004
+1997
+1998
+1994
+1999
+2002
+1994
 1994
 2001
 2003
@@ -1452,6 +1444,7 @@ Entrata in vigore
 1996
 1994
 2003
+2004
 2000
 2000
 2001
@@ -1474,15 +1467,6 @@ Entrata in vigore
 1995
 1995
 1995
-1997
-2002
-2001
-2004
-1998
-1999
-2002
-1997
-1999
 
 Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
 
@@ -1491,9 +1475,19 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Repubblica Ceca
+Repubblica Dominicana
+Romania
+Ruanda
+Saint Kitts e Nevis
+Salomone, Isole
+Samoa
+San Vincenzo e Grenadine
+Santa-Lucia
 Sao Tomé e Principe
 Seicelle
 Senegal
+Serbia e Montenegro
 Sierra Leone
 Singapore
 Siria
@@ -1523,12 +1517,20 @@ Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
-Yemen
-Zimbabwe
 
+18 dicembre
+24 dicembre
+28 novembre
+7 gennaio
+8 luglio
+17 agosto
+4 ottobre
+2 dicembre
+24 agosto
 19 novembre
 27 maggio
 12 agosto
+22 marzo
 29 agosto
 22 settembre
 30 novembre
@@ -1558,18 +1560,24 @@ Zimbabwe
 21 novembre
 10 dicembre
 26 gennaio
-23 aprile
-3 giugno
-
-*
 
 0.814.021.2
 
 Entrata in vigore
 
+1996 A
+2001 A
+2000
+2004 A
+1998 A
+1999 A
+2001
+1996 A
+1999 A
 2001 A
 1993
 1999 A
+2005 A
 2001 A
 2000 A
 1999 A
@@ -1599,12 +1607,20 @@ Entrata in vigore
 1994
 1997
 1994 A
-2001 A
-1994
 
+18 marzo
+24 marzo
+26 febbraio
+6 aprile
+6 ottobre
+15 novembre
+2 gennaio
+2 marzo
+22 novembre
 17 febbraio
 14 giugno
 10 novembre
+20 giugno
 27 novembre
 21 dicembre
 28 febbraio
@@ -1634,12 +1650,20 @@ Entrata in vigore
 19 febbraio
 10 marzo
 14 giugno
-22 luglio
-1° settembre
 
+1997
+2002
+2001
+2004
+1998
+1999
+2002
+1997
+1999
 2002
 1994
 1999
+2005
 2001
 2000
 2000
@@ -1669,19 +1693,41 @@ Entrata in vigore
 1995
 1998
 1994
-2001
-1994
-
-Riserve e dichiarazioni, vedi qui appresso.
-Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si pssono consultare
-sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od
-ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
 
 15
 
 0.814.021.2
 
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Yemen
+Zimbabwe
+
+23 aprile
+3 giugno
+
+*
+
 16
 
-Protezione dell'equilibrio ecologico
+Entrata in vigore
+
+2001 A
+1994
+
+22 luglio
+1° settembre
+
+2001
+1994
+
+Riserve e dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.

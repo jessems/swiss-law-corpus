@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20040614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20040614-fr-pdf-a.pdf"
+version: "2005-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20050527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20050527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 24 août 2004)
+(Etat le 14 juin 2005)
 
 Art. 1
 
@@ -760,12 +760,13 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-Champ d’application de l’amendement le 14 juin 2004
+Champ d’application le 27 mai 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Algérie
 Allemagne
@@ -783,6 +784,7 @@ Barbade
 Belgique
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -805,11 +807,8 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
 
+17 juin
 13 mars
 31 mai
 28 décembre
@@ -827,6 +826,7 @@ Croatie
 7 août
 9 janvier
 21 juin
+23 août
 3 octobre
 11 août
 13 mai
@@ -838,6 +838,7 @@ Croatie
 16 mars
 31 juillet
 
+2004 A
 2001 A
 2000
 1993
@@ -855,6 +856,7 @@ Croatie
 1997
 1998 A
 2000
+2004 A
 1994 A
 2003 A
 1997 A
@@ -866,6 +868,7 @@ Croatie
 1994
 2001 A
 
+15 septembre
 11 juin
 29 août
 14 juin
@@ -883,6 +886,7 @@ Croatie
 5 novembre
 9 avril
 19 septembre
+21 novembre
 1er janvier
 9 novembre
 11 août
@@ -894,6 +898,7 @@ Croatie
 14 juin
 29 octobre
 
+2004
 2001
 2000
 1994
@@ -911,6 +916,7 @@ Croatie
 1997
 1998
 2000
+2004
 1995
 2003
 1997
@@ -933,10 +939,6 @@ Croatie
 19 octobre
 30 novembre
 17 juin
-2 décembre
-11 novembre
-8 octobre
-11 février
 
 1995
 1994
@@ -949,10 +951,6 @@ Croatie
 2001 A
 1994 A
 1999 A
-1994
-1998
-2003
-1997
 
 18 février
 14 juin
@@ -965,10 +963,6 @@ Croatie
 17 janvier
 28 février
 15 septembre
-2 mars
-9 février
-6 janvier
-12 mai
 
 1996
 1994
@@ -981,10 +975,6 @@ Croatie
 2002
 1995
 1999
-1995
-1999
-2004
-1997
 
 12
 
@@ -999,11 +989,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
 Cuba
 Danemark*
 Djibouti
 Egypte
 El Salvador
+Emirats arabes unis
 Equateur
 Espagne
 Estonie
@@ -1036,19 +1031,17 @@ Japon
 Jordanie
 Kenya
 Kirghizistan
-Koweït
-Lettonie
-Liban
-Libéria
-Liechtenstein
-Lituanie
-Luxembourg
 
+2 décembre
+11 novembre
+8 octobre
+11 février
 19 octobre
 21 décembre
 30 juillet
 28 juin
 8 décembre
+16 février
 24 novembre
 5 juin
 12 avril
@@ -1081,21 +1074,19 @@ Luxembourg
 30 juin
 27 septembre
 13 mai
-22 juillet
-2 novembre
-31 juillet
-15 janvier
-22 novembre
-3 février
-9 mai
 
 Entrée en vigueur
 
+1994
+1998
+2003
+1997
 1998
 1993
 1999 A
 1994
 2000 A
+2005
 1993 A
 1995
 1999
@@ -1128,19 +1119,17 @@ Entrée en vigueur
 1995
 1994
 2003
-1994 A
-1998 A
-2000 A
-1996 A
-1996 A
-1998
-1994
 
+2 mars
+9 février
+6 janvier
+12 mai
 17 janvier
 14 juin
 28 octobre
 26 septembre
 8 mars
+17 mai
 14 juin
 3 septembre
 11 juillet
@@ -1173,19 +1162,17 @@ Entrée en vigueur
 28 septembre
 26 décembre
 11 août
-20 octobre
-31 janvier
-29 octobre
-14 avril
-20 février
-4 mai
-7 août
 
+1995
+1999
+2004
+1997
 1999
 1994
 1999
 1994
 2001
+2005
 1994
 1995
 1999
@@ -1218,13 +1205,7 @@ Entrée en vigueur
 1995
 1994
 2003
-1994
-1999
-2000
-1996
-1997
-1998
-1994
+
 13
 
 0.814.021.2
@@ -1236,6 +1217,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kiribati
+Koweït
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Luxembourg
 Macédoine
 Madagascar
 Malaisie
@@ -1252,6 +1242,7 @@ Monaco
 Mongolie
 Mozambique
 Namibie
+Nauru
 Nicaragua
 Niger
 Nigéria
@@ -1269,19 +1260,16 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
 Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Guernesey
-Iles Vierges britanniques
-Jersey
-Rwanda
 
+9 août
+22 juillet
+2 novembre
+31 juillet
+15 janvier
+24 septembre
+22 novembre
+3 février
+9 mai
 9 novembre
 16 janvier
 5 août
@@ -1298,6 +1286,7 @@ Rwanda
 7 mars
 9 septembre
 28 juillet
+10 septembre
 13 décembre
 8 octobre
 27 septembre
@@ -1315,23 +1304,20 @@ Rwanda
 27 avril
 25 avril
 7 juin
-15 juin
-2 octobre
-24 février
-22 janvier
-24 décembre
-18 décembre
-28 novembre
-4 janvier
-4 janvier
-30 octobre
-4 janvier
-7 janvier
 
 14
 
 Entrée en vigueur
 
+2004 A
+1994 A
+1998 A
+2000 A
+1996 A
+2004 A
+1996 A
+1998
+1994
 1998
 2002 A
 1993 A
@@ -1348,6 +1334,7 @@ Entrée en vigueur
 1996 A
 1994 A
 2003
+2004 A
 1999
 1999
 2001
@@ -1365,19 +1352,16 @@ Entrée en vigueur
 2001
 1994
 1999 A
-2001
-1996 A
-1998
-1996 A
-2001 A
-1996 A
-2000
-1995
-1995
-1995
-1995
-2004 A
 
+7 novembre
+20 octobre
+31 janvier
+29 octobre
+14 avril
+23 décembre
+20 février
+4 mai
+7 août
 7 février
 16 avril
 14 juin
@@ -1394,6 +1378,7 @@ Entrée en vigueur
 5 juin
 8 décembre
 26 octobre
+9 décembre
 12 mars
 6 janvier
 26 décembre
@@ -1411,19 +1396,16 @@ Entrée en vigueur
 26 juillet
 24 juillet
 5 septembre
-13 septembre
-31 décembre
-25 mai
-21 avril
-24 mars
-18 mars
-26 février
-4 avril
-4 avril
-30 octobre
-4 avril
-6 avril
 
+2004
+1994
+1999
+2000
+1996
+2004
+1997
+1998
+1994
 1999
 2002
 1994
@@ -1440,6 +1422,7 @@ Entrée en vigueur
 1996
 1994
 2003
+2004
 2000
 2000
 2001
@@ -1457,18 +1440,6 @@ Entrée en vigueur
 2001
 1994
 1999
-2001
-1997
-1998
-1996
-2002
-1997
-2001
-1995
-1995
-1995
-1995
-2004
 
 0.814.021.2
 
@@ -1479,6 +1450,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Philippines
+Pologne
+Portugal
+Qatar
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni*
+Guernesey
+Iles Vierges britanniques
+Jersey
+Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les
@@ -1487,6 +1472,7 @@ Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie-et-Monténégro
 Seychelles
 Sierra Leone
 Singapour
@@ -1508,22 +1494,64 @@ Tunisie
 Turquie
 Tuvalu
 Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zimbabwe
 
+15 juin
+2 octobre
+24 février
+22 janvier
+24 décembre
+18 décembre
+28 novembre
+4 janvier
+4 janvier
+30 octobre
+4 janvier
+7 janvier
 24 août
 8 juillet
 
+2001
+1996 A
+1998
+1996 A
+2001 A
+1996 A
+2000
+1995
+1995
+1995
+1995
+2004 A
 1999 A
 1998 A
 
+13 septembre
+31 décembre
+25 mai
+21 avril
+24 mars
+18 mars
+26 février
+4 avril
+4 avril
+30 octobre
+4 avril
+6 avril
 22 novembre
 6 octobre
 
+2001
+1997
+1998
+1996
+2002
+1997
+2001
+1995
+1995
+1995
+1995
+2004
 1999
 1998
 
@@ -1532,6 +1560,7 @@ Zimbabwe
 4 octobre
 19 novembre
 12 août
+22 mars
 27 mai
 29 août
 22 septembre
@@ -1553,18 +1582,13 @@ Zimbabwe
 10 novembre
 31 août
 4 avril
-3 juillet
-21 novembre
-10 décembre
-26 janvier
-23 avril
-3 juin
 
 1996 A
 1999 A
 2001
 2001 A
 1999 A
+2005 A
 1993
 2001 A
 2000 A
@@ -1586,18 +1610,13 @@ Zimbabwe
 1995
 2000
 2002
-1997 A
-1994
-1997
-1994 A
-2001 A
-1994
 
 2 mars
 15 novembre
 2 janvier
 17 février
 10 novembre
+20 juin
 14 juin
 27 novembre
 21 décembre
@@ -1619,18 +1638,13 @@ Zimbabwe
 8 février
 29 novembre
 3 juillet
-1er octobre
-19 février
-10 mars
-14 juin
-22 juillet
-1er septembre
 
 1997
 1999
 2002
 2002
 1999
+2005
 1994
 2001
 2000
@@ -1652,6 +1666,52 @@ Zimbabwe
 1996
 2000
 2002
+
+15
+
+0.814.021.2
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zimbabwe
+
+3 juillet
+21 novembre
+10 décembre
+26 janvier
+23 avril
+3 juin
+
+*
+
+16
+
+Entrée en vigueur
+
+1997 A
+1994
+1997
+1994 A
+2001 A
+1994
+
+1er octobre
+19 février
+10 mars
+14 juin
+22 juillet
+1er septembre
+
 1997
 1995
 1998
@@ -1659,20 +1719,8 @@ Zimbabwe
 2001
 1994
 
-*
-
-Entrée en vigueur
-
-Déclarations, voir ci-après.
+Déclarations.
 Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
 être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-15
-
-0.814.021.2
-
-16
-
-Protection de l'équilibre écologique
