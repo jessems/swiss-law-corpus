@@ -4,14 +4,15 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convenzione del 3 marzo 1973 sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (con All. 1-4)"
 lang: "it"
-version: "2000-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20000719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20000719-it-pdf-a.pdf"
+version: "2005-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20050530/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20050530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.453
+
 Traduzione1
 
-0.453
 Convenzione
 sul commercio internazionale delle specie di fauna e di flora
 selvatiche minacciate di estinzione
@@ -20,10 +21,11 @@ Approvata dall’Assemblea federale l’11 giugno 19742
 Istrumento di ratificazione depositato dalla Svizzera il 9 luglio 1974
 Entrata in vigore per la Svizzera il 1° luglio 1975
 
-(Stato 28 agosto 2001)
+(Stato 5 luglio 2005)
 
 Gli Stati contraenti
-Riconoscendo che la fauna e la flora selvatiche rappresentano per la loro stessa bellezza e varietà un elemento insostituibile dei sistemi naturali, il quale deve essere
+Riconoscendo che la fauna e la flora selvatiche rappresentano per la loro stessa
+bellezza e varietà un elemento insostituibile dei sistemi naturali, il quale deve essere
 protetto dalle generazioni presenti e future;
 Coscienti del valore in costante aumento, dal punto di vista estetico, scientifico,
 culturale, ricreativo ed economico della fauna e della flora selvatiche;
@@ -32,12 +34,12 @@ della loro fauna e della loro flora selvatiche;
 Riconoscendo inoltre che la cooperazione internazionale è essenziale per la protezione di alcune specie di fauna e di flora selvatiche contro uno sfruttamento eccessivo dovuto al commercio internazionale;
 Convinti che debbono venir prese misure d’emergenza a questo riguardo;
 Hanno convenuto quanto segue:
-
 Art. I
 
 Definizioni
 
-Secondo la presente Convenzione e salvo che il contesto non esiga altrimenti, le seguenti espressioni significano:
+Secondo la presente Convenzione e salvo che il contesto non esiga altrimenti, le
+seguenti espressioni significano:
 a)
 
 «Specie»: ogni specie, sottospecie o una delle loro popolazioni geograficamente isolata;
@@ -48,14 +50,15 @@ b)
 i) ogni individuo animale o vegetale vivo o morto;
 ii) nel caso di un animale: per le specie iscritte agli Allegati I e II, ogni
 parte o ogni prodotto derivante dall’animale, facilmente identificabile,
-e, per le specie iscritte all’Allegato III, ogni parte o ogni prodotto derivante dall’animale, facilmente identificabile, se menzionati in detto Allegato;
+e, per le specie iscritte all’Allegato III, ogni parte o ogni prodotto derivante dall’animale, facilmente identificabile, se menzionati in detto
+Allegato;
 
 RU 1975 1136; FF 1973 II 917
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
-(RU 1975 1134)
+RU 1975 1134
 
 1
 
@@ -87,7 +90,8 @@ f)
 
 g)
 
-«Organo di gestione»: un’autorità amministrativa nazionale designata conformemente all’Articolo IX;
+«Organo di gestione»: un’autorità amministrativa nazionale designata
+conformemente all’Articolo IX;
 
 h)
 
@@ -107,7 +111,8 @@ a)
 
 tutte le specie le quali, pur non essendo attualmente necessariamente minacciate di estinzione, potrebbero esserlo se il commercio degli esemplari di tali
 specie non fosse sottoposto ad una severa regolamentazione avente quale
-obiettivo la preservazione da uno sfruttamento incompatibile con la loro sopravvivenza;
+obiettivo la preservazione da uno sfruttamento incompatibile con la loro
+sopravvivenza;
 
 b)
 
@@ -115,8 +120,12 @@ alcune specie necessariamente oggetto d’una regolamentazione, al fine di
 rendere efficace il controllo del commercio degli esemplari delle specie
 iscritte nell’Allegato II in applicazione del capoverso a).
 
-3. L’Allegato III comprende tutte le specie che una Parte dichiara sottoposte, nei limiti della propria competenza, ad una regolamentazione avente come scopo l’impedimento o la restrizione del loro sfruttamento e implicante la cooperazione delle altre Parti per il controllo del commercio.
-4. Le Parti permetteranno il commercio degli esemplari delle specie iscritte agli Allegati I, II e III solo conformemente alle disposizioni della presente Convenzione.
+3. L’Allegato III comprende tutte le specie che una Parte dichiara sottoposte, nei
+limiti della propria competenza, ad una regolamentazione avente come scopo
+l’impedimento o la restrizione del loro sfruttamento e implicante la cooperazione
+delle altre Parti per il controllo del commercio.
+4. Le Parti permetteranno il commercio degli esemplari delle specie iscritte agli
+Allegati I, II e III solo conformemente alle disposizioni della presente Convenzione.
 
 2
 
@@ -133,7 +142,8 @@ iscritte all’Allegato I
 1. Ogni commercio di esemplari di una specie iscritta all’Allegato I deve essere
 conforme alle disposizioni del presente Articolo.
 2. L’esportazione di un esemplare di una specie iscritta all’Allegato I deve essere
-preceduta dal rilascio e dalla presentazione di una licenza d’esportazione. Questa licenza deve soddisfare le seguenti condizioni:
+preceduta dal rilascio e dalla presentazione di una licenza d’esportazione. Questa
+licenza deve soddisfare le seguenti condizioni:
 a)
 
 un’autorità scientifica dello Stato d’esportazione ha espresso l’avviso che
@@ -151,7 +161,8 @@ un organo di gestione dello Stato d’esportazione ha la prova che ogni esemplar
 
 d)
 
-un organo di gestione dello Stato d’esportazione ha la prova che è stata accordata una licenza d’importazione3 per tale esemplare.
+un organo di gestione dello Stato d’esportazione ha la prova che è stata
+accordata una licenza d’importazione3 per tale esemplare.
 
 3. L’importazione di un esemplare di una specie iscritta all’Allegato I deve essere
 preceduta dal rilascio e dalla presentazione d’una licenza d’importazione e sia di una
@@ -159,7 +170,8 @@ licenza d’esportazione sia di un certificato di riesportazione. Una licenza d�
 a)
 
 un’autorità scientifica dello Stato d’importazione ha espresso l’avviso che
-gli obiettivi dell’importazione non nuocciono alla sopravvivenza di tale specie;
+gli obiettivi dell’importazione non nuocciono alla sopravvivenza di tale
+specie;
 
 b)
 
@@ -197,7 +209,8 @@ Protezione della natura e del paesaggio
 
 c)
 
-un organo di gestione dello Stato di riesportazione ha la prova che è stata accordata una licenza d’importazione per ogni esemplare vivo.
+un organo di gestione dello Stato di riesportazione ha la prova che è stata
+accordata una licenza d’importazione per ogni esemplare vivo.
 
 5. L’introduzione via mare di un esemplare di una specie iscritta all’Allegato I deve
 essere preceduta dal rilascio di un certificato da parte dell’organo di gestione dello
@@ -226,7 +239,8 @@ iscritte all’Allegato II
 1. Ogni commercio d’esemplari di una specie iscritta all’Allegato II deve essere
 conforme alle disposizioni del presente Articolo.
 2. L’esportazione di un esemplare di una specie iscritta all’Allegato II deve essere
-preceduta dal rilascio e dalla presentazione d’una licenza d’esportazione. Questa licenza deve soddisfare le seguenti condizioni:
+preceduta dal rilascio e dalla presentazione d’una licenza d’esportazione. Questa
+licenza deve soddisfare le seguenti condizioni:
 a)
 
 un’autorità scientifica dello Stato d’esportazione ha espresso l’avviso che
@@ -271,9 +285,11 @@ presente Convenzione;
 b)
 
 un organo di gestione dello Stato di riesportazione ha la prova che ogni
-esemplare vivo verrà preparato e trasportato in modo da evitare i rischi di ferimento, di malattia o di trattamento duro.
+esemplare vivo verrà preparato e trasportato in modo da evitare i rischi di
+ferimento, di malattia o di trattamento duro.
 
-6. L’introduzione proveniente dal mare di un esemplare di una specie iscritta all’Allegato II deve essere preceduta dal rilascio di una licenza da parte dell’organo di gestione dello Stato in cui l’esemplare venne introdotto. Detto certificato deve soddisfare le condizioni seguenti:
+6. L’introduzione proveniente dal mare di un esemplare di una specie iscritta all’Allegato II deve essere preceduta dal rilascio di una licenza da parte dell’organo di
+gestione dello Stato in cui l’esemplare venne introdotto. Detto certificato deve soddisfare le condizioni seguenti:
 a)
 
 un’autorità scientifica dello Stato in cui l’esemplare venne introdotto ha
@@ -283,10 +299,14 @@ specie;
 b)
 
 un organo di gestione dello Stato in cui l’esemplare venne introdotto ha la
-prova che ogni esemplare vivo verrà trattato in modo da evitare i rischi di ferimento, di malattia o di trattamento duro.
+prova che ogni esemplare vivo verrà trattato in modo da evitare i rischi di
+ferimento, di malattia o di trattamento duro.
 
-7. I certificati citati al paragrafo 6 qui sopra possono venir rilasciati con l’avviso dell’autorità scientifica emesso previa consultazione delle altre autorità scientifiche nazionali e, all’occasione, delle autorità scientifiche internazionali per il numero totale
-degli esemplari la cui introduzione è autorizzata durante periodi non superiori all’anno.
+7. I certificati citati al paragrafo 6 qui sopra possono venir rilasciati con l’avviso
+dell’autorità scientifica emesso previa consultazione delle altre autorità scientifiche
+nazionali e, all’occasione, delle autorità scientifiche internazionali per il numero
+totale degli esemplari la cui introduzione è autorizzata durante periodi non superiori
+all’anno.
 Art. V
 
 Regolamentazione del commercio degli esemplari delle specie
@@ -345,7 +365,9 @@ Art. VII
 
 Deroghe e altre disposizioni particolari concernenti il commercio
 
-1. Le disposizioni degli Articoli III, IV e V non si applicano al transito o al trasbordo di esemplari nel territorio di una Parte, quando essi rimangono sotto controllo doganale.
+1. Le disposizioni degli Articoli III, IV e V non si applicano al transito o al
+trasbordo di esemplari nel territorio di una Parte, quando essi rimangono sotto
+controllo doganale.
 2. Quando un organo di gestione dello Stato d’esportazione o di riesportazione ha la
 prova che l’esemplare è stato acquistato prima che le disposizioni della presente
 Convenzione gli si applicassero, le disposizioni degli Articoli III, IV e V non sono
@@ -364,7 +386,8 @@ oggetti personali o destinati all’uso domestico. Nondimeno tali deroghe non si
 a)
 
 trattandosi di esemplari d’una specie iscritta all’Allegato I, se acquistati dal
-loro proprietario al di fuori del suo Stato di residenza permanente e poi importati in questo Stato;
+loro proprietario al di fuori del suo Stato di residenza permanente e poi
+importati in questo Stato;
 
 b)
 
@@ -419,7 +442,8 @@ Art. VIII
 
 Misure specifiche
 
-1. Le Parti prendono le misure appropriate in vista dell’applicazione delle disposizioni della presente Convenzione nonché per vietare il commercio di esemplari contravvenenti alle sue disposizioni. Queste misure comportano:
+1. Le Parti prendono le misure appropriate in vista dell’applicazione delle disposizioni della presente Convenzione nonché per vietare il commercio di esemplari
+contravvenenti alle sue disposizioni. Queste misure comportano:
 a)
 
 sanzioni penali che colpiscono sia il commercio, sia la detenzione di tali
@@ -438,8 +462,7 @@ della presente Convenzione.
 il commercio di esemplari si sbrighino entro i termini più opportuni. Per facilitare
 tali formalità, ogni Parte potrà designare posti d’uscita e d’entrata per lo sdoganamento. Inoltre le Parti faranno sì che ogni esemplare vivo sia trattato in modo conveniente durante il transito, la manutenzione o il trasporto, affinché si evitino i rischi
 di ferimento, di malattia o di trattamento duro.
-4. In caso di confisca d’un esemplare vivo, derivante dalle disposizioni del paragrafo
-1 del presente Articolo, si applicano le seguenti modalità:
+4. In caso di confisca d’un esemplare vivo, derivante dalle disposizioni del paragrafo 1 del presente Articolo, si applicano le seguenti modalità:
 a)
 
 l’esemplare è affidato ad un organo di gestione dello Stato che ha proceduto
@@ -452,11 +475,12 @@ rinvia l’esemplare a proprie spese, oppure lo rinvia ad un centro di salvaguar
 
 c)
 
-l’organo di gestione può chiedere l’avviso di un’autorità scientifica o consultare la Segreteria ogni qualvolta lo ritenga opportuno, al fine di facilitare
-la decisione citata al capoverso b) qui sopra, compresa la scelta di un centro
-di salvaguardia.
+l’organo di gestione può chiedere l’avviso di un’autorità scientifica o consultare la Segreteria ogni qualvolta lo ritenga opportuno, al fine di facilitare la
+decisione citata al capoverso b) qui sopra, compresa la scelta di un centro di
+salvaguardia.
 
-5. Un centro di salvaguardia, citato al paragrafo 4 del presente Articolo, è una istituzione designata da un organo di gestione per prendersi cura degli esemplari vivi, soprattutto di quelli confiscati.
+5. Un centro di salvaguardia, citato al paragrafo 4 del presente Articolo, è una istituzione designata da un organo di gestione per prendersi cura degli esemplari vivi,
+soprattutto di quelli confiscati.
 6. Ogni Parte tiene un registro sul commercio delle specie iscritte agli Allegati I, II e
 III il quale comprende:
 
@@ -482,14 +506,16 @@ e di flora selvatiche minacciate di estinzione - Conv.
 Convenzione e trasmetterà alla Segreteria:
 a)
 
-un rapporto annuo contenente un sunto delle informazioni menzionate al capoverso b) del paragrafo 6 del presente Articolo;
+un rapporto annuo contenente un sunto delle informazioni menzionate al
+capoverso b) del paragrafo 6 del presente Articolo;
 
 b)
 
 un rapporto biennale sulle misure legislative, regolamentari e amministrative
 prese per l’applicazione della presente Convenzione.
 
-8. Le informazioni citate al paragrafo 7 del presente Articolo saranno tenute alla disposizione del pubblico, nella misura in cui ciò non sia incompatibile con le disposizioni legislative e regolamentari della Parte interessata.
+8. Le informazioni citate al paragrafo 7 del presente Articolo saranno tenute alla
+disposizione del pubblico, nella misura in cui ciò non sia incompatibile con le disposizioni legislative e regolamentari della Parte interessata.
 Art. IX
 
 Organi di gestione e autorità scientifiche
@@ -497,7 +523,8 @@ Organi di gestione e autorità scientifiche
 1. Secondo la presente Convenzione ogni Parte designa:
 a)
 
-uno o più organi di gestione competenti per il rilascio delle licenze e dei certificati a nome di detta Parte;
+uno o più organi di gestione competenti per il rilascio delle licenze e dei
+certificati a nome di detta Parte;
 
 b)
 
@@ -517,9 +544,8 @@ Art. X
 Commercio con gli Stati non contraenti
 
 Nel caso di esportazione o di riesportazione a destinazione di uno Stato che non è
-Parte della presente Convenzione, o d’importazioni provenienti da un simile Stato,
-le Parti possono, in sostituzione alle licenze e ai certificati richiesti dalla presente
-Convenzione, accettare documenti simili, rilasciati dalle autorità competenti di detto
+Parte della presente Convenzione, o d’importazioni provenienti da un simile Stato, le
+Parti possono, in sostituzione alle licenze e ai certificati richiesti dalla presente Convenzione, accettare documenti simili, rilasciati dalle autorità competenti di detto
 Stato; questi documenti devono conformarsi, nei loro punti essenziali, alle condizioni richieste per il rilascio di dette licenze e certificati.
 Art. XI
 
@@ -548,8 +574,7 @@ esaminare i progressi compiuti sulla via della restaurazione e della conservazio
 
 d)
 
-ricevere ed esaminare ogni rapporto presentato dalla Segreteria o da una
-Parte;
+ricevere ed esaminare ogni rapporto presentato dalla Segreteria o da una Parte;
 
 e)
 
@@ -564,7 +589,8 @@ Convenzione possono essere rappresentati alle sessioni della Conferenza da osser
 7. Ogni organismo o ogni istituzione tecnicamente qualificati nel settore della protezione, della conservazione o della gestione della fauna e della flora selvatiche, i
 quali abbiano informato la Segreteria del loro desiderio di farsi rappresentare alle
 sessioni della Conferenza da osservatori, vi sono ammessi - salvo se un terzo almeno
-delle Parti vi si oppone - a condizione che appartengano ad una delle categorie seguenti:
+delle Parti vi si oppone - a condizione che appartengano ad una delle categorie
+seguenti:
 a)
 
 organismi o istituzioni internazionali, sia governativi sia extragovernativi, o
@@ -572,7 +598,8 @@ organismi o istituzioni nazionali governativi;
 
 b)
 
-organismi o istituzioni nazionali extragovernativi approvati a questo riguardo dallo Stato in cui risiedono.
+organismi o istituzioni nazionali extragovernativi approvati a questo
+riguardo dallo Stato in cui risiedono.
 
 Una volta ammessi, questi osservatori sono abilitati a partecipare alle sessioni senza
 diritto di voto.
@@ -581,8 +608,7 @@ Art. XII
 Segreteria
 
 1. Dal momento dell’entrata in vigore della presente Convenzione il Direttore generale del Programma delle Nazioni Unite per l’Ambiente istituirà una Segreteria.
-Nella misura in cui lo giudica opportuno, egli può beneficiare del concorso
-4
+Nella misura in cui lo giudica opportuno, egli può beneficiare del concorso d’organi4
 
 10
 
@@ -595,9 +621,9 @@ e di flora selvatiche minacciate di estinzione - Conv.
 
 0.453
 
-d’organismi internazionali o nazionali appropriati, governativi o extragovernativi,
-competenti in materia di protezione, di conservazione e di gestione della fauna e
-della flora selvatiche.
+smi internazionali o nazionali appropriati, governativi o extragovernativi, competenti
+in materia di protezione, di conservazione e di gestione della fauna e della flora
+selvatiche.
 2. La Segreteria ha le seguenti attribuzioni:
 a)
 
@@ -627,7 +653,8 @@ presente Convenzione;
 
 f)
 
-pubblicare periodicamente e comunicare alle Parti liste aggiornate degli Allegati I, II e III nonché ogni informazione atta a facilitare l’identificazione
+pubblicare periodicamente e comunicare alle Parti liste aggiornate degli
+Allegati I, II e III nonché ogni informazione atta a facilitare l’identificazione
 degli esemplari delle specie iscritte a detti Allegati;
 
 g)
@@ -651,16 +678,18 @@ Misure internazionali
 1. Quando, alla luce delle informazioni ricevute, la Segreteria considera che una
 specie iscritta all’Allegato I o II è minacciata dal commercio degli esemplari di detta
 specie o che le disposizioni della presente Convenzione non sono applicate effettivamente, ne avverte l’organo di gestione competente della Parte o delle Parti interessate.
-2. La Parte che riceve comunicazione riguardo ai fatti indicati al paragrafo 1 del presente Articolo informerà il più rapidamente possibile la Segreteria di tutti i fatti relativi, la sua legislazione permettendolo, e all’occasione proporrà misure correttive.
-Quando la Parte ritiene che si deve procedere ad una inchiesta, questa può essere
+2. La Parte che riceve comunicazione riguardo ai fatti indicati al paragrafo 1 del
+presente Articolo informerà il più rapidamente possibile la Segreteria di tutti i fatti
+relativi, la sua legislazione permettendolo, e all’occasione proporrà misure correttive. Quando la Parte ritiene che si deve procedere ad una inchiesta, questa può essere
 svolta da una o più persone specificatamente approvate da detta Parte.
-3. Le informazioni fornite dalla Parte o risultanti da ogni inchiesta prevista al paragrafo 2 del presente Articolo sono esaminate in occasione della sessione successiva
+
 11
 
 0.453
 
 Protezione della natura e del paesaggio
 
+3. Le informazioni fornite dalla Parte o risultanti da ogni inchiesta prevista al paragrafo 2 del presente Articolo sono esaminate in occasione della sessione successiva
 della Conferenza delle Parti, la quale può esprimere a detta Parte ogni raccomandazione da essa ritenuta opportuna.
 Art. XIV
 
@@ -672,7 +701,8 @@ a)
 
 misure interne più severe per ciò che riguarda le condizioni alle quali sono
 sottomessi il commercio, la cattura o il raccolto, la detenzione o il trasporto
-di esemplari di specie iscritte agli Allegati I, II e III, misure che possono andare fino al divieto totale;
+di esemplari di specie iscritte agli Allegati I, II e III, misure che possono
+andare fino al divieto totale;
 
 b)
 
@@ -694,7 +724,8 @@ convenzione o accordo internazionale, vigente al momento dell’entrata in vigor
 della presente Convenzione e le cui disposizioni accordano una protezione per le
 specie marine iscritte all’Allegato II, verrà svincolato dalle obbligazioni impostegli
 in virtù delle disposizioni della presente Convenzione per ciò che riguarda il commercio di esemplari di specie iscritte all’Allegato II presi da navi immatricolate in
-questo Stato e conformemente alle disposizioni di detto trattato, di detta convenzione o di detto accordo internazionale.
+questo Stato e conformemente alle disposizioni di detto trattato, di detta convenzione
+o di detto accordo internazionale.
 5. Nonostante le disposizioni degli Articoli III, IV e V della presente Convenzione,
 ogni esportazione di un esemplare preso conformemente al paragrafo 4 del presente
 Articolo abbisogna soltanto di un certificato emesso da un organo di gestione dello
@@ -702,8 +733,7 @@ Stato in cui venne introdotto, attestante che l’esemplare venne preso conforme
 alle disposizioni degli altri trattati, convenzioni o accordi internazionali in questione.
 6. Nessuna disposizione della presente Convenzione pregiudica la codificazione e
 l’elaborazione del diritto marittimo da parte della Conferenza delle Nazioni Unite
-sul Diritto marittimo convocata in virtù della Risoluzione N. 2750 C (XXV)
-dell’Assemblea generale delle Nazioni Unite, né le rivendicazioni e le posizioni giuridiche presenti o future di ogni Stato, inerenti al diritto marittimo e alla natura e
+sul Diritto marittimo convocata in virtù della Risoluzione N. 2750 C (XXV) dell’Assemblea generale delle Nazioni Unite, né le rivendicazioni e le posizioni giuridiche
 12
 
 Commercio internazionale delle specie di fauna
@@ -711,8 +741,9 @@ e di flora selvatiche minacciate di estinzione - Conv.
 
 0.453
 
-estensione della sua giurisdizione costiera e della giurisdizione da questi esercitata
-nei confronti delle navi che battono la sua bandiera.
+presenti o future di ogni Stato, inerenti al diritto marittimo e alla natura e estensione
+della sua giurisdizione costiera e della giurisdizione da questi esercitata nei confronti
+delle navi che battono la sua bandiera.
 Art. XV
 
 Emendamenti agli Allegati I e II
@@ -741,7 +772,8 @@ Gli emendamenti adottati in una sessione della Conferenza entrano in vigore
 90 giorni dopo detta sessione per tutte le Parti, eccetto quelle sollevanti una
 riserva conformemente alle disposizioni del paragrafo 3 del presente Articolo.
 
-2. Le disposizioni seguenti si applicano, per ciò che riguarda gli emendamenti apportati agli Allegati I e II nell’intervallo delle sessioni della Conferenza:
+2. Le disposizioni seguenti si applicano, per ciò che riguarda gli emendamenti
+apportati agli Allegati I e II nell’intervallo delle sessioni della Conferenza:
 a)
 
 Ogni Parte può proporre un emendamento agli Allegati I o II per l’esame
@@ -751,8 +783,8 @@ b)
 
 Per le specie marine, la Segreteria, non appena ricevuto il testo della proposta d’emendamento, lo comunica a tutte le Parti. Consulta pure gli organismi
 intergovernativi competenti, particolarmente in vista d’ottenere tutti i dati
-scientifici che tali organismi possono fornire e per assicurare il coordinamento di tutte le misure di salvaguardia applicate da tali organismi. La Segreteria comunica alle Parti, nel termine più opportuno, le opinioni espresse
-e i dati forniti da questi organismi nonché le sue proprie conclusioni e raccomandazioni.
+scientifici che tali organismi possono fornire e per assicurare il coordinamento di tutte le misure di salvaguardia applicate da tali organismi. La
+Segreteria comunica alle Parti, nel termine più opportuno, le opinioni espresse e i dati forniti da questi organismi nonché le sue proprie conclusioni e raccomandazioni.
 
 c)
 
@@ -762,27 +794,31 @@ proprie raccomandazioni nel termine più opportuno.
 
 d)
 
-Ogni Parte, in un termine di 60 giorni a decorrere dalla data in cui la Segreteria trasmette le sue raccomandazioni alle Parti, in applicazione del capoverso b) o c) qui sopra, può trasmettere a detta Segreteria ogni commento riguardo alle proposte d’emendamento nonché tutti i dati e tutte le informazioni scientifiche necessarie.
+Ogni Parte, in un termine di 60 giorni a decorrere dalla data in cui la Segreteria trasmette le sue raccomandazioni alle Parti, in applicazione del capoverso b) o c) qui sopra, può trasmettere a detta Segreteria ogni commento
+
 13
 
 0.453
 
 Protezione della natura e del paesaggio
 
+riguardo alle proposte d’emendamento nonché tutti i dati e tutte le informazioni scientifiche necessarie.
 e)
 
-La Segreteria comunica alle Parti, nel termine più opportuno, le risposte ricevute accompagnate dalle sue proprie raccomandazioni.
+La Segreteria comunica alle Parti, nel termine più opportuno, le risposte
+ricevute accompagnate dalle sue proprie raccomandazioni.
 
 f)
 
 Se la Segreteria non riceve alcuna obiezione riguardo alla proposta
 d’emendamento entro 30 giorni a contare dalla data in cui trasmette le risposte e le raccomandazioni ricevute giusta le disposizioni del capoverso e) del
-presente paragrafo, l’emendamento entra in vigore 90 giorni dopo per tutte
-le Parti eccetto per quelle che sollevano una riserva conformemente alle disposizioni del paragrafo 3 del presente Articolo.
+presente paragrafo, l’emendamento entra in vigore 90 giorni dopo per tutte le
+Parti eccetto per quelle che sollevano una riserva conformemente alle disposizioni del paragrafo 3 del presente Articolo.
 
 g)
 
-Ove la Segreteria riceva una obiezione di una Parte, la proposta d’emendamento deve essere sottoposta ad un voto per corrispondenza conformemente alle disposizioni dei capoversi h), i) e j) del presente paragrafo.
+Ove la Segreteria riceva una obiezione di una Parte, la proposta d’emendamento deve essere sottoposta ad un voto per corrispondenza
+conformemente alle disposizioni dei capoversi h), i) e j) del presente paragrafo.
 
 h)
 
@@ -821,11 +857,11 @@ Art. XVI
 Allegato III e emendamenti a questo Allegato
 
 1. Ogni Parte può sottoporre ad ogni momento alla Segreteria una lista di specie che
-quest’ultima dichiara essere stata oggetto, nei limiti delle sue competenze, d’una regolamentazione secondo gli scopi citati al paragrafo 3 dell’Articolo II. L’Allegato
+quest’ultima dichiara essere stata oggetto, nei limiti delle sue competenze, d’una
+regolamentazione secondo gli scopi citati al paragrafo 3 dell’Articolo II. L’Allegato
 III comprende il nome della Parte che ha fatto iscrivere la specie, i nomi scientifici
-di dette specie, le parti di animali e di piante in questione e i prodotti ottenuti partendo da questi, espressamente menzionati conformemente alle disposizioni del capoverso b) dell’Articolo I.
-2. Ogni lista sottoposta in applicazione delle disposizioni del paragrafo 1 del presente Articolo è comunicata alle Parti subito dopo esser stata ricevuta dalla Segreteria. La lista entrerà in vigore, quale parte integrante dell’Allegato III, 90 giorni dopo
-la data della comunicazione. Dopo la comunicazione di detta lista, ogni Parte può,
+di dette specie, le parti di animali e di piante in questione e i prodotti ottenuti partendo da questi, espressamente menzionati conformemente alle disposizioni del
+capoverso b) dell’Articolo I.
 
 14
 
@@ -834,12 +870,17 @@ e di flora selvatiche minacciate di estinzione - Conv.
 
 0.453
 
-mediante notificazione scritta indirizzata al governo depositario, sollevare una riserva riguardo a ogni specie, a ogni parte o a ogni prodotto ottenuto a partire dagli
-animali o dalle piante in questione e, finché questa riserva non sarà revocata, lo
-Stato è considerato come Stato non Parte della presente Convenzione per ciò che riguarda il commercio della specie, della parte o del prodotto ottenuto a partire dagli
-animali o dalle piante in questione.
-3. Una Parte che abbia iscritto una specie all’Allegato III può ritirarla mediante notificazione scritta alla Segreteria che ne informerà tutte le Parti. Questo ritiro entra in
-vigore 30 giorni a contare dalla data di detta comunicazione.
+2. Ogni lista sottoposta in applicazione delle disposizioni del paragrafo 1 del presente Articolo è comunicata alle Parti subito dopo esser stata ricevuta dalla Segreteria. La lista entrerà in vigore, quale parte integrante dell’Allegato III, 90 giorni dopo
+la data della comunicazione. Dopo la comunicazione di detta lista, ogni Parte può,
+mediante notificazione scritta indirizzata al governo depositario, sollevare una
+riserva riguardo a ogni specie, a ogni parte o a ogni prodotto ottenuto a partire dagli
+animali o dalle piante in questione e, finché questa riserva non sarà revocata, lo Stato
+è considerato come Stato non Parte della presente Convenzione per ciò che riguarda
+il commercio della specie, della parte o del prodotto ottenuto a partire dagli animali
+o dalle piante in questione.
+3. Una Parte che abbia iscritto una specie all’Allegato III può ritirarla mediante
+notificazione scritta alla Segreteria che ne informerà tutte le Parti. Questo ritiro entra
+in vigore 30 giorni a contare dalla data di detta comunicazione.
 4. Ogni Parte la quale sottopone una lista di specie giusta le disposizioni del paragrafo 1 del presente Articolo inoltrerà alla Segreteria una copia di tutte le leggi e di
 tutti i regolamenti interni applicabili alla protezione di queste specie, accompagnata
 da ogni commento che la Parte ritiene necessario o che la Segretaria può richiederle.
@@ -853,7 +894,8 @@ Emendamenti alla Convenzione
 1. Una sessione straordinaria della Conferenza delle Parti è convocata dalla Segreteria se almeno un terzo delle Parti ne fa domanda scritta, per esaminare e adottare
 emendamenti alla presente Convenzione. Questi emendamenti sono adottati alla
 maggioranza dei due terzi delle Parti presenti e votanti. A tal fine, «Parti presenti e
-votanti» significa le Parti presenti che si esprimono affermativamente o negativamente. Nel calcolo della maggioranza dei due terzi richiesta per l’adozione dell’emendamento non si tiene conto delle astensioni.
+votanti» significa le Parti presenti che si esprimono affermativamente o negativamente. Nel calcolo della maggioranza dei due terzi richiesta per l’adozione
+dell’emendamento non si tiene conto delle astensioni.
 2. Il testo di ogni proposta di emendamento è comunicato dalla Segreteria alle Parti
 90 giorni almeno prima della sessione della Conferenza.
 3. Un emendamento entra in vigore per le Parti che lo hanno approvato il sessantesimo giorno dopo che i due terzi delle Parti hanno depositato uno strumento d’approvazione dell’emendamento presso il governo depositario. In seguito l’emendamento entra in vigore per ogni altra Parte 60 giorni dopo il deposito del rispettivo
@@ -862,18 +904,19 @@ Art. XVIII
 
 Composizione delle controversie
 
-1. Ogni controversia tra due o più Parti della presente Convenzione relativa all’interpretazione o all’applicazione delle disposizioni di detta Convenzione sarà composta
-mediante negoziati tra le Parti in litigio.
+1. Ogni controversia tra due o più Parti della presente Convenzione relativa
+all’interpretazione o all’applicazione delle disposizioni di detta Convenzione sarà
+composta mediante negoziati tra le Parti in litigio.
 2. Se tale controversia non può essere composta nel modo previsto al paragrafo 1, le
 Parti possono, di comune accordo, convenire in arbitri, segnatamente adendo la
-Corte permanente d’Arbitrato dell’Aia; le Parti saranno vincolate dalla decisione arbitrale.
-
 15
 
 0.453
 
 Protezione della natura e del paesaggio
 
+Corte permanente d’Arbitrato dell’Aia; le Parti saranno vincolate dalla decisione
+arbitrale.
 Art. XIX
 
 Firma
@@ -884,7 +927,9 @@ Art. XX
 
 Ratificazione, accettazione, approvazione
 
-La presente Convenzione verrà sottoposta a ratificazione, accettazione o approvazione. Gli strumenti di ratificazione, di accettazione o di approvazione saranno depositati presso il governo della Confederazione Svizzera, che funge da governo depositario.
+La presente Convenzione verrà sottoposta a ratificazione, accettazione o approvazione. Gli strumenti di ratificazione, di accettazione o di approvazione saranno
+depositati presso il governo della Confederazione Svizzera, che funge da governo
+depositario.
 Art. XXI
 
 Adesione
@@ -898,8 +943,9 @@ Entrata in vigore
 strumento di ratificazione, accettazione, approvazione o adesione presso il governo
 depositario.
 2. Per ogni Stato che ratificherà, accetterà o approverà la presente Convenzione o vi
-aderirà posteriormente al deposito del decimo strumento di ratificazione, di accettazione, di approvazione o di adesione, la presente Convenzione entra in vigore 90
-giorni dopo il deposito da parte di tale Stato del suo strumento di ratificazione, accettazione, approvazione o adesione.
+aderirà posteriormente al deposito del decimo strumento di ratificazione, di accettazione, di approvazione o di adesione, la presente Convenzione entra in vigore
+90 giorni dopo il deposito da parte di tale Stato del suo strumento di ratificazione,
+accettazione, approvazione o adesione.
 Art. XXIII
 
 Riserve
@@ -914,12 +960,13 @@ ogni specie iscritta agli Allegati I, II o III; oppure
 
 b)
 
-ogni parte o ogni prodotto ottenuto a partire da un animale o da una pianta
-di una specie iscritta all’Allegato III.
+ogni parte o ogni prodotto ottenuto a partire da un animale o da una pianta di
+una specie iscritta all’Allegato III.
 
 3. Finché uno Stato contraente non ritira la sua riserva sollevata in virtù delle disposizioni del presente Articolo, questo Stato è considerato come Stato non Parte della
 presente Convenzione per ciò che riguarda il commercio delle specie, delle parti o
-dei prodotti ottenuti partendo da un animale o da una pianta specificata in detta riserva.
+dei prodotti ottenuti partendo da un animale o da una pianta specificata in detta
+riserva.
 
 16
 
@@ -943,15 +990,20 @@ Depositario
 ne trasmetterà copie certificate conformi agli Stati che l’hanno firmata o che hanno
 depositato gli strumenti di adesione a detta Convenzione.
 2. Il governo depositario informa gli Stati firmatari e aderenti alla presente Convenzione nonché la Segreteria delle firme, del deposito degli strumenti di ratificazione,
-accettazione, approvazione o adesione, della presentazione o della revoca delle riserve, dell’entrata in vigore della presente Convenzione, dei suoi emendamenti e
+accettazione, approvazione o adesione, della presentazione o della revoca delle
+riserve, dell’entrata in vigore della presente Convenzione, dei suoi emendamenti e
 delle notificazioni di denuncia.
 3. Al momento dell’entrata in vigore della presente Convenzione il governo depositario trasmetterà una copia certificata conforme di detta Convenzione alla Segreteria
 delle Nazioni Unite per essere registrata e pubblicata giusta l’Articolo 102 della
-Carta delle Nazioni Unite.
+Carta delle Nazioni Unite5.
 In fede di che, i Plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato la
 presente Convenzione.
 Fatto a Washington il tre marzo millenovecentosettantatre.
 (Seguono le firme)
+
+5
+
+RS 0.120
 
 17
 
@@ -959,7 +1011,7 @@ Fatto a Washington il tre marzo millenovecentosettantatre.
 
 Protezione della natura e del paesaggio
 
-Allegati I e II5
+Allegati I e II6
 
 Spiegazioni
 1. Le specie figuranti nei presenti Allegati sono indicate:
@@ -973,8 +1025,7 @@ con l’insieme delle specie d’un grado tassonomico superiore o d’una parte
 designata del detto grado.
 
 2. L’abbreviazione «spp.» serve per designare tutte le specie di un grado tassonomico superiore.
-3. Gli altri riferimenti ai gradi tassonomici superiori alle specie sono dati unicamente
-a titolo informativo o per fini di classificazione.
+3. Gli altri riferimenti ai gradi tassonomici superiori alle specie sono dati unicamente a titolo informativo o per fini di classificazione.
 4. Le abbreviazioni seguenti sono utilizzate per i gradi tassonomici vegetali inferiori
 alla specie:
 a)
@@ -992,9 +1043,11 @@ c)
 5. L’abbreviazione «p.e.» serve per designare le specie verosimilmente estinte.
 6. Un asterisco (*) dopo il nome di una specie o di un grado tassonomico superiore
 indica che una o più popolazioni geograficamente isolate, sottospecie o specie, della
-detta specie o del detto grado, figurano all’Allegato I e che queste popolazioni, sottospecie o specie sono escluse dall’Allegato II.
-7. Due asterischi (**) dopo il nome di una specie o di un grado tassonomico superiore indicano che una o più popolazioni geograficamente isolate, sottospecie o specie,
-della detta specie o del detto grado, figurano all’Allegato II e che queste popolazioni, sottospecie o specie sono escluse dall’Allegato I.
+detta specie o del detto grado, figurano all’Allegato I e che queste popolazioni,
+sottospecie o specie sono escluse dall’Allegato II.
+7. Due asterischi (**) dopo il nome di una specie o di un grado tassonomico superiore indicano che una o più popolazioni geograficamente isolate, sottospecie o
+specie, della detta specie o del detto grado, figurano all’Allegato II e che queste
+popolazioni, sottospecie o specie sono escluse dall’Allegato I.
 8. Il segno (–) seguito da un numero posto dopo il nome di una specie o di un grado
 tassonomico superiore significa che le popolazioni geograficamente isolate, sottospecie, specie, gruppi di specie o famiglie, della detta specie o del detto grado, sono
 escluse dal pertinente Allegato, come segue:
@@ -1018,12 +1071,12 @@ Non è più applicabile
 
 Popolazione del Tayassu tajacu degli Stati Uniti e del Messico
 
-5
+6
 
 18
 
-Nuovo testo giusta la lett. A della modificazione entrata in vigore il 19 lug. 2000 (RU
-2001 1978).
+Nuovo testo giusta la lett. A della modificazione entrata in vigore il 19 lug. 2000
+(RU 2001 1978).
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
@@ -1035,7 +1088,8 @@ e di flora selvatiche minacciate di estinzione - Conv.
 Argentina: la popolazione della provincia di Jujuy e le popolazioni in
 semi-cattività delle province di Jujuy, Salta Catamarca, La Rioja e San
 Juan
-Bolivia: le popolazioni delle aree di conservazione di MauriDesaguadero, Ulla Ulla e Lipez-Chichas
+Bolivia: le popolazioni delle aree di conservazione di Mauri-Desaguadero,
+Ulla Ulla e Lipez-Chichas
 Cile: una parte della popolazione della provincia di Parinacota (regione di
 Tarapacá)
 Perù: l’insieme della popolazione
@@ -1071,8 +1125,8 @@ unita di Tanzania, della Zambia e dello Zimbabwe (con una quota annuale
 massima di 1600 esemplari selvatici compresi trofei di caccia, in più degli
 esemplari selvatici allevati nei ranch)
 Oltre agli esemplari allevati nei ranch, la Repubblica unita di Tanzania
-autorizza l’esportazione massima di 1100 esemplari selvatici (di cui 100
-trofei di caccia) nel 1998, 1999 e 2000
+autorizza l’esportazione massima di 1100 esemplari selvatici
+(di cui 100 trofei di caccia) nel 1998, 1999 e 2000
 
 –113
 
@@ -1142,17 +1196,18 @@ Popolazione del Sudafrica
 +211
 
 Argentina: la popolazione della provincia di Jujuy e le popolazioni in
-semi-cattività delle province di Jujuy, Salta Catamarca, La Rioja e San
-Juan
-Bolivia: le popolazioni delle aree di conservazione di MauriDesaguadero, Ulla Ulla e Lipez-Chichas
+semi-cattività delle province di Jujuy, Salta Catamarca, La Rioja e
+San Juan
+Bolivia: le popolazioni delle aree di conservazione di Mauri-Desaguadero,
+Ulla Ulla e Lipez-Chichas
 Cile: una parte della popolazione della provincia di Parinacota (regione di
 Tarapacá)
 Perù: l’insieme della popolazione
 
 +212
 
-Popolazione dell’Afghanistan, del Bhutan, dell’India, del Myanmar, del
-Nepal e del Pakistan
+Popolazione dell’Afghanistan, del Bhutan, dell’India, del Myanmar,
+del Nepal e del Pakistan
 
 +213
 
@@ -1160,8 +1215,8 @@ Popolazione del Messico
 
 +214
 
-Popolazioni dell’Algeria, del Burkina Faso, del Camerun, del Malì, del
-Marocco, della Mauritania, del Niger, della Nigeria, della Repubblica
+Popolazioni dell’Algeria, del Burkina Faso, del Camerun, del Malì,
+del Marocco, della Mauritania, del Niger, della Nigeria, della Repubblica
 centroafricana, del Senegal, del Sudan e del Ciad
 
 +215
@@ -1184,7 +1239,8 @@ Popolazione della Federazione Russa
 
 Popolazioni dell’America del Nord e del Sudamerica.
 
-10. Il segno (=) seguito da un numero posto dopo il nome di una specie o di un grado tassonomico superiore significa che la denominazione della detta specie o del
+10. Il segno (=) seguito da un numero posto dopo il nome di una specie o di un
+grado tassonomico superiore significa che la denominazione della detta specie o del
 detto grado deve essere interpretato come segue:
 =301
 
@@ -1222,10 +1278,6 @@ Comprende il sinonimo Cercopithecus roloway
 
 Comprende il sinonimo generico Mandrillus
 
-=310
-
-Comprende il sinonimo Colobus badius kirkii; chiamato anche Procolo-
-
 20
 
 Commercio internazionale delle specie di fauna
@@ -1233,7 +1285,11 @@ e di flora selvatiche minacciate di estinzione - Conv.
 
 0.453
 
-bus pennantii kirkii
+=310
+
+Comprende il sinonimo Colobus badius kirkii; chiamato anche
+Procolobus pennantii kirkii
+
 =311
 
 Comprende il sinonimo Colobus badius rufomitratus; chiamato anche
@@ -1310,7 +1366,8 @@ Comprende il sinonimo generico Lontra
 
 =329
 
-Comprende il sinonimo generico Lontra; comprende i sinonimi Lutra annectens, Lutra enudris, Lutra incarum e Lutra platensis
+Comprende il sinonimo generico Lontra; comprende i sinonimi Lutra
+annectens, Lutra enudris, Lutra incarum e Lutra platensis
 
 =330
 
@@ -1352,15 +1409,15 @@ Comprende il sinonimo generico Leopardus
 =339
 
 Chiamato anche Lynx pardinus o Felis lynx pardina
-
-=340
-
-Comprende il sinonimo generico Prionailurus
 21
 
 0.453
 
 Protezione della natura e del paesaggio
+
+=340
+
+Comprende il sinonimo generico Prionailurus
 
 =341
 
@@ -1441,8 +1498,11 @@ Comprende il sinonimo Ovis aries ophion
 =360
 
 Tupinambis merinae era iscritto come Tupinambis teguizin
-fino al 1° agosto 2000 (Ripartizione: nord dell’Argentina, Uruguay, Paraguay, sud del Brasile). Tupinambis teguizin era iscritto come Tupinambis
-nigropunctatus fino al 1° agosto 2000 (Ripartizione: Colombia, Venezuela, Guyana, bacino ammazzonico dell’Ecuador, Perù, Bolivia e Brasile)
+fino al 1° agosto 2000 (Ripartizione: nord dell’Argentina, Uruguay,
+Paraguay, sud del Brasile). Tupinambis teguizin era iscritto come
+Tupinambis nigropunctatus fino al 1° agosto 2000 (Ripartizione:
+Colombia, Venezuela, Guyana, bacino ammazzonico dell’Ecuador, Perù,
+Bolivia e Brasile)
 
 =361
 
@@ -1480,20 +1540,20 @@ Chiamato anche Aquila heliaca adalberti
 
 Chiamato anche Chondrohierax wilsoni
 
-=370
-
-Chiamato anche Falco babylonicus e Falco peregrinus pelegrinoides
-
 22
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-0.453
+=370
+
+Chiamato anche Falco babylonicus e Falco peregrinus pelegrinoides
 
 =371
 
 Chiamato anche Crax mitu mitu
+
+0.453
 
 =372
 
@@ -1616,15 +1676,15 @@ Precedentemente incluso come Kachuga tecta tecta
 =401
 
 Comprende i sinonimi generici Nicoria e Geoemyda (parzialmente)
-
-=402
-
-Chiamato anche Geochelone nigra; menzionato anche nel genere Testudo
 23
 
 0.453
 
 Protezione della natura e del paesaggio
+
+=402
+
+Chiamato anche Geochelone nigra; menzionato anche nel genere Testudo
 
 =403
 
@@ -1665,7 +1725,8 @@ Comprende i sinonimi generici Calumma e Furcifer
 
 =412
 
-Comprende le famiglie Loxocemidae, Pythonidae, Bolyeriidae e Tropidophiidae quali sottofamiglie
+Comprende le famiglie Loxocemidae, Pythonidae, Bolyeriidae e
+Tropidophiidae quali sottofamiglie
 
 =413
 
@@ -1698,7 +1759,8 @@ Comprende il sinonimo generico Megalobatrachus
 
 =420
 
-Comprende i sinonimi generici Altiphrynoides, Nimbaphrynoides e Spinophrynoides
+Comprende i sinonimi generici Altiphrynoides, Nimbaphrynoides e
+Spinophrynoides
 
 =421
 
@@ -1745,16 +1807,17 @@ Menzionato anche nel genere Carunculina
 
 Chiamato anche Megalonaias nickliana
 
-=432
-
-Chiamato anche Cyrtonaias tampicoensis tecomatensis e Lampsilis tampicoensis tecomatensis
-
 24
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
 0.453
+
+=432
+
+Chiamato anche Cyrtonaias tampicoensis tecomatensis e Lampsilis
+tampicoensis tecomatensis
 
 =433
 
@@ -1783,11 +1846,13 @@ Menzionato anche nel genere Echinocactus
 
 =439
 
-Menzionato anche nel genere Mamillaria: comprende il sinonimo Coryphantha densispina
+Menzionato anche nel genere Mamillaria: comprende il sinonimo
+Coryphantha densispina
 
 =440
 
-Comprende i sinonimi generici Alsophila, Nephelea, Sphaeropteris, Trichipteris
+Comprende i sinonimi generici Alsophila, Nephelea, Sphaeropteris,
+Trichipteris
 
 =441
 
@@ -1813,7 +1878,8 @@ Chiamato anche Solisia pectinata
 
 =446
 
-Chiamato anche Backebergia militaris Cephalocereus militaris e Mitrocereus militaris; comprende il sinonimo Pachycereus chrysomallus
+Chiamato anche Backebergia militaris Cephalocereus militaris e
+Mitrocereus militaris; comprende il sinonimo Pachycereus chrysomallus
 
 =447
 
@@ -1857,17 +1923,18 @@ Menzionato anche nei generi Echinocactus, Echinomastus e Neolloydia
 
 =456
 
-Menzionato anche nei generi Coloradoa, Echinocactus, Ferocactus e Pediocactus
-
-=457
-
-Menzionato anche nei generi Echinocactus, Mammillaria Pediocactus e
-Toumeya
+Menzionato anche nei generi Coloradoa, Echinocactus, Ferocactus e
+Pediocactus
 25
 
 0.453
 
 Protezione della natura e del paesaggio
+
+=457
+
+Menzionato anche nei generi Echinocactus, Mammillaria Pediocactus e
+Toumeya
 
 =458
 
@@ -1891,8 +1958,8 @@ Chiamato anche Euphorbia decaryi var. capsaintemariensis
 
 =463
 
-Comprende Euphorbia cremersii fa. viridifolia e Euphorbia cremersii
-var. rakotozafyi
+Comprende Euphorbia cremersii fa. viridifolia e Euphorbia cremersii var.
+rakotozafyi
 
 =464
 
@@ -1900,11 +1967,13 @@ Comprende Euphorbia cylindrifolia ssp. tubifera
 
 =465
 
-Comprende Euphorbia decaryi vars. ampanihyensis, robinsonii e spirosticha
+Comprende Euphorbia decaryi vars. ampanihyensis, robinsonii e
+spirosticha
 
 =466
 
-Comprende Euphorbia moratiii vars. antsingiensis, bemarahensis e multiflora
+Comprende Euphorbia moratiii vars. antsingiensis, bemarahensis e
+multiflora
 
 =467
 
@@ -1916,7 +1985,8 @@ Chiamato anche Engelhardia pterocarpa
 
 =469
 
-Comprende Aloe compressa var. rugosquamosa schistophila e paucituberculata
+Comprende Aloe compressa var. rugosquamosa schistophila e
+paucituberculata
 
 =470
 
@@ -1928,11 +1998,13 @@ Comprende Aloe laeta var. maniaensis
 
 =472
 
-Comprende le famiglie Apostasiaceae e Cypripediaceae in quanto sottofamiglie Apostasioideae e Cypripedioideae
+Comprende le famiglie Apostasiaceae e Cypripediaceae in quanto
+sottofamiglie Apostasioideae e Cypripedioideae
 
 =473
 
-Anacampseros australiana e Anacampseros kurtzii sono anche menzionati nel genere Grahamia
+Anacampseros australiana e Anacampseros kurtzii sono anche menzionati
+nel genere Grahamia
 
 =474
 
@@ -1966,8 +2038,8 @@ Comprende il sinonimo Welwitschia bainesii.
 
 Precedentemente incluso nella specie Balaenoptera acustorostrata.
 
-11. Il segno (°) seguito da un numero posto dopo il nome di una specie o di un grado
-tassonomico superiore va interpretato come segue:
+11. Il segno (°) seguito da un numero posto dopo il nome di una specie o di un
+grado tassonomico superiore va interpretato come segue:
 °601
 
 26
@@ -1989,11 +2061,11 @@ della Convenzione.
 
 Sono concesse le seguenti quote annuali di esportazione di animali vivi e
 di trofei di caccia:
-Botswana:
+Botswana
 5
-Namibia:
+Namibia
 150
-Zimbabwe:
+Zimbabwe
 50
 Il commercio di queste specie soggiace alle disposizioni dell’articolo III
 della Convenzione.
@@ -2003,22 +2075,24 @@ della Convenzione.
 Popolazioni del Botswana, della Namibia e dello Zimbabwe:
 Esclusivamente allo scopo di permettere l’esportazione di: 1) trofei di
 caccia a scopo non commerciale; 2) animali vivi a destinatari appropriati e
-accettabili (Namibia: unicamente a scopo non commerciale); 3) pelli (unicamente Zimbabwe); 4) articoli in cuoio e sculture di avorio a scopo non
-commerciale (unicamente Zimbabwe).
+accettabili (Namibia: unicamente a scopo non commerciale); 3) pelli
+(unicamente Zimbabwe); 4) articoli in cuoio e sculture di avorio a scopo
+non commerciale (unicamente Zimbabwe).
 Per garantire che:
 a) i destinatari di animali vivi sono appropriati e accettabili e/o che
 b) l’importazione è fatta a «fini non commerciali»; l’organo di gestione
-non consegnerà né il permesso d’esportazione né il permesso di riesportazione senza aver ricevuto dall’organo di gestione del Paese
-d’importazione un certificato attestante che:
+non consegnerà né il permesso d’esportazione né il permesso di riesportazione senza aver ricevuto dall’organo di gestione del Paese d’importazione un certificato attestante che:
 nel caso a), per analogia con l’art. III par. 2b) della Convenzione,
 l’autorità scientifica competente ha ritenuto che il destinatario preposto
-dispone di installazioni adeguate per ospitare e trattare con cura gli animali; e/o nel caso b), per analogia con l’art. III par. 3c) l’organo di gestione ha la prova che le specie non saranno utilizzate a fini principalmente
+dispone di installazioni adeguate per ospitare e trattare con cura gli animali; e/o nel caso b), per analogia con l’art. III par. 3c) l’organo di gestione
+ha la prova che le specie non saranno utilizzate a fini principalmente
 commerciali.
 Popolazione del Sudafrica:
 esclusivamente allo scopo di permettere 1) le transazioni a fini non commerciali di trofei di caccia 2) il commercio di animali vivi a fini di reintroduzione nelle zone protette ufficialmente dichiarate secondo la legislazione del Paese d’importazione 3) il commercio di pelli e articoli di cuoio.
 Il commercio dell’avorio greggio sottoposto a quota zero, verterà sulle
 zanne intere dello stock governativo proveniente dal parco nazionale
-Kruger. Tutti gli altri esemplari sono considerati esemplari di specie incluse nell’Allegato I e il loro commercio è regolamentato di conseguenza.
+Kruger. Tutti gli altri esemplari sono considerati esemplari di specie
+incluse nell’Allegato I e il loro commercio è regolamentato di conseguenza.
 
 °605
 
@@ -2027,23 +2101,25 @@ animali vivi a destinatari appropriati e accettabili e di trofei di caccia.
 Tutti gli altri esemplari sono considerati esemplari di specie incluse
 nell’Allegato I e il loro commercio è regolamentato di conseguenza.
 
-°606
-
-Esclusivamente allo scopo di permettere il commercio internazionale di
-lana ottenuta dalla tosatura di vigogna viva delle popolazioni incluse
-
 27
 
 0.453
 
 Protezione della natura e del paesaggio
 
+°606
+
+Esclusivamente allo scopo di permettere il commercio internazionale di
+lana ottenuta dalla tosatura di vigogna viva delle popolazioni incluse
 nell’Allegato II (vedi +211) e delle scorte di 3249 kg di lana che esistevano in Perù al momento della nona sessione della Conferenza delle Parti
 (novembre 1994), nonché di tessuti e merci derivate, in particolare articoli
-artigianali di lusso e articoli lavorati a maglia. Il retro della stoffa deve recare il marchio autorizzato dagli Stati dell’area di ripartizione della specie, firmatari della Convenio para la Conservación y Manejo de la Vicuña,
-e le cimose, secondo il Paese d’origine, la denominazione «Vicuña Paese
-d’origine». Tutti gli altri esemplari sono considerati esemplari di specie
-incluse nell’Allegato I e il loro commercio è regolamentato di conseguenza.
+artigianali di lusso e articoli lavorati a maglia. Il retro della stoffa deve
+recare il marchio autorizzato dagli Stati dell’area di ripartizione della
+specie, firmatari della Convenio para la Conservación y Manejo de la
+Vicuña, e le cimose, secondo il Paese d’origine, la denominazione
+«Vicuña Paese d’origine». Tutti gli altri esemplari sono considerati esemplari di specie incluse nell’Allegato I e il loro commercio è regolamentato
+di conseguenza.
+
 °607
 
 I fossili non soggiacciono alle disposizioni della CITES.
@@ -2090,25 +2166,22 @@ estratti dalla natura e destinate principalmente a usi commerciali
 Una quota annua di esportazione zero è stata stabilita per gli esemplari
 della specie Geochelone sulcata estratti dalla natura e destinate principalmente a usi commerciali.
 
-12. Conformemente alle disposizioni dell’Articolo I paragrafo b iii) della Convenzione, il segno (#) seguito da un numero posto dopo il nome di una specie o del grado tassonomico superiore figurante nell’Allegato II serve a designare ciascuna parte
-o prodotto ottenuto da detta specie o da detto grado tassonomico e menzionati ai fini
-della Convenzione come segue:
-# 1 Designa tutte le parti e tutti i prodotti, esclusi:
-a) i semi, le spore e i pollini (compresi i pollini);
+12. Conformemente alle disposizioni dell’Articolo I paragrafo b iii) della Convenzione, il segno (#) seguito da un numero posto dopo il nome di una specie o del
+grado tassonomico superiore figurante nell’Allegato II serve a designare ciascuna
+parte o prodotto ottenuto da detta specie o da detto grado tassonomico e menzionati
+ai fini della Convenzione come segue:
 28
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-b)
-c)
-
 0.453
 
-le colture di tessuti e di germogli in vitro, in ambiente solido o liquido,
+# 1 Designa tutte le parti e tutti i prodotti, esclusi:
+a) i semi, le spore e i pollini (compresi i pollini);
+b) le colture di tessuti e di germogli in vitro, in ambiente solido o liquido,
 e trasportati in contenitori sterili; e
-i fiori recisi di piante riprodotte artificialmente.
-
+c) i fiori recisi di piante riprodotte artificialmente.
 # 2 Designa tutte le parti e tutti i prodotti, esclusi:
 a) i semi e i pollini;
 b) le colture di tessuti e di germogli in vitro, in ambiente solido o liquido,
@@ -2134,13 +2207,13 @@ b) le colture di tessuti e di germogli in vitro, in ambiente solido o liquido,
 trasportati in contenitori sterili;
 c) i fiori recisi di piante riprodotte artificialmente; e
 d) i frutti, nonché le loro parti e prodotti, di Vanilla riprodotti artificialmente.
-13. Nessuna specie o nessun grado tassonomico superiore di FLORA incluso nell’Allegato I è indicato in modo che questi ibridi siano trattati conformemente alle disposizioni dell’Articolo III della Convenzione. Di conseguenza, gli ibridi riprodotti
-artificialmente da una o più specie o da uno o più grado tassonomico menzionato,
+13. Nessuna specie o nessun grado tassonomico superiore di FLORA incluso
+nell’Allegato I è indicato in modo che questi ibridi siano trattati conformemente alle
+disposizioni dell’Articolo III della Convenzione. Di conseguenza, gli ibridi riprodotti artificialmente da una o più specie o da uno o più grado tassonomico menzionato,
 possono essere commercializzati sotto la protezione di un certificato di riproduzione
 artificiale. Inoltre, i semi e i pollini, i fiori recisi, le colture di germoglio o di tessuti
 in vitro, in ambiente solido o liquido, trasportati in contenitori sterili di questi ibridi
 non sottostanno alle disposizioni della Convenzione.
-
 29
 
 0.453
@@ -2154,7 +2227,8 @@ significa che la Svizzera tratta il grado tassonomico giusta l’Allegato II;
 
 [[ ]]
 
-significa che la Svizzera non considera applicabile la Convenzione al grado tassonomico di cui si tratta.
+significa che la Svizzera non considera applicabile la Convenzione al
+grado tassonomico di cui si tratta.
 
 30
 
@@ -2193,11 +2267,12 @@ Thylacomyidae
 
 Macrotis lagotis
 Macrotis leucura
-Phalanger maculatus = 301
 
 Phalangeridae
 
+Phalanger maculatus = 301
 Phalanger orientalis
+
 Vombatidae
 
 Lasiorhinus krefftii
@@ -2218,16 +2293,6 @@ Pteropodidae
 
 Acerodon spp.*
 Acerodon jubatus
-31
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
-
 Acerodon lucifer p.e.
 Pteropus spp.*
 Pteropus insularis
@@ -2237,22 +2302,26 @@ Pteropus phaeocephalus
 Pteropus pilosus
 Pteropus samoensis
 Pteropus tonganus
-spp.* - tutte le specie*
-= 302
 
+31
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
 Primates
-Primates (Singes)
 Lemuridae
 
-spp. - tutte le specie = 303
+spp. – tutte le specie = 303
 
 Cheirogaleidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Indriidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Daubentoniidae
 
@@ -2283,17 +2352,6 @@ Chiropotes albinasus
 Lagothrix flavicauda
 Saimiri oerstedii
 
-32
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
-
 Cercopithecidae
 Cercopithecinae
 
@@ -2322,6 +2380,21 @@ Pongidae
 
 spp. - tutte le specie
 
+32
+
+Allegato II
+spp.* - tutte le specie*
+= 302
+
+0.453
+
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
+
+Allegato I
+
+Allegato II
+
 Edentata
 Myrmecophagidae
 
@@ -2339,7 +2412,7 @@ Chaetophractus nationi °601
 Pholidota
 Manidae
 
-spp. - tutte le specie °612
+spp. – tutte le specie °612
 
 Lagomorpha
 Leporidae
@@ -2347,37 +2420,29 @@ Leporidae
 Caprolagus hispidus
 Romerolagus diazi
 
-33
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
-
 Rodentia
 Sciuridae
 
 Cynomys mexicanus
+Ratufa spp.
 
 Muridae
 
 Leporillus conditor
-
-Ratufa spp.
 Pseudomys praeconis
 Xeromys myoides
 Zyzomys pedunculatus
+
 Chinchillidae
 
 Chinchilla spp. °602
 
 Cetacea
+
+spp.* – tutte le specie*
+
 Platanistidae
 
-spp.* - tutte le specie*
 Lipotes vexillifer
 Platanista spp.
 
@@ -2411,27 +2476,27 @@ Balaenoptera acutorostrata**
 – 101
 Balaenoptera bonaerensis
 = 481
-Balaenoptera borealis
-Balaenoptera edeni
-Balaenoptera musculus
-Balaenoptera physalus
-Megaptera novaeangliae
 
-Balaenidae
-34
-
-Balaena spp. = 321
+33
 
 0.453
 
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
+Protezione della natura e del paesaggio
 
 Allegato I
 
 Allegato II
 
+Balaenoptera borealis
+Balaenoptera edeni
+Balaenoptera musculus
+Balaenoptera physalus
+Megaptera novaeangliae
+Balaenidae
+
+Balaena spp. = 321
 Caperea marginata
+
 Carnivora
 Canidae
 
@@ -2475,31 +2540,34 @@ Lutra longicaudis = 329
 Lutra lutra
 Lutra provocax = 328
 Lutrinae spp.*
-35
+- tutte le specie di lontre
+Mustela nigripes
+Pteronura brasiliensis
+
+Viverridae
+
+34
+
+Cryptoprocta ferox
+Cynogale bennettii
 
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
 
 Allegato I
 
 Allegato II
-- tutte le specie di lontre
-
-Mustela nigripes
-Pteronura brasiliensis
-Viverridae
-
-Cryptoprocta ferox
-Cynogale bennettii
 Eupleres goudotii = 330
 Fossa fossana
 Hemigalus derbyanus
 Prionodon linsang
-Prionodon pardicolor
-spp.* - tutte le specie* °602
 
+Prionodon pardicolor
 Felidae
+
+spp.* – tutte le specie* °602
 Acinonyx jubatus °603
 Felis bengalensis
 bengalensis** + 204 = 332
@@ -2523,22 +2591,12 @@ Felis wiedii = 338
 Felis yagouaroundi**
 + 207 = 342
 Neofelis nebulosa
-36
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
-
 Panthera leo persica
 Panthera onca
 Panthera pardus
 Panthera tigris
 Panthera uncia = 343
+
 Pinnipedia
 Otariidae
 
@@ -2549,6 +2607,16 @@ Phocidae
 
 Mirounga leonia
 Monachus spp.
+
+35
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
+
+Allegato II
 
 Proboscidea
 Elephantidae
@@ -2582,34 +2650,25 @@ Equus przewalskii = 347
 Equus zebra hartmannae
 Equus zebra zebra
 
-37
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
 Tapiridae
 
-Allegato II
-
-spp.** - tutte le specie**
-Tapirus terrestris
+spp.** – tutte le specie**
 
 Rhinocerotidae
 
-spp. - tutte le specie
-Ceratotherium simum simum* + 210 °605
+spp. – tutte le specie
 
+Tapirus terrestris
+Ceratotherium simum
+simum* + 210 °605
 Artiodactyla
 Suidae
+Tayassuidae Pécaris
 
 Babyrousa babyrussa
 Sus salvanius
-spp.* - tutte le specie* – 105
-
-Tayassuidae Pécaris
 [Catagonus wagneri]
+
 Hippopotamidae
 
 Choeropsis liberiensis
@@ -2617,34 +2676,22 @@ Choeropsis liberiensis
 Hippopotamus amphibius
 
 Camelidae
-
-Lama guanicoe
 Vicugna vicugna** – 106
-
 Cervidae
 
+spp.* – tutte le specie* – 105
+
+Lama guanicoe
 Vicugna vicugna*
 + 211 °606
 
 Blastocerus dichotomus
-Cervus dama mesopotamicus
-= 349
+Cervus dama mesopotamicus =
+349
 Cervus duvauceli
 Cervus elaphus bactrianus
-Cervus elaphus hanglu
-Cervus eldi
-Cervus porcinus annamiticus
-= 350
-Cervus porcinus calamianensis = 350
-Cervus porcinus kuhli = 350
-Hippocamelus spp.
-Moschus spp.** + 212
-Megamuntiacus
-vuquanghensis
 
-38
-
-Moschus spp.* – 107
+36
 
 0.453
 
@@ -2655,6 +2702,18 @@ Allegato I
 
 Allegato II
 
+Cervus elaphus hanglu
+Cervus eldi
+Cervus porcinus annamiticus =
+350
+Cervus porcinus calamianensis
+= 350
+Cervus porcinus kuhli = 350
+Hippocamelus spp.
+Moschus spp.** + 212
+Moschus spp.* – 107
+Megamuntiacus
+vuquanghensis
 Muntiacus crinifrons
 Ozotoceros bezoarticus
 Pudu mephistophiles
@@ -2695,15 +2754,13 @@ Oryx dammah = 356
 Oryx leucoryx
 
 Antilopinae
-
-Gazella dama
-
 Caprinae
 
+Gazella dama
 Ammotragus lervia
 Budorcas taxicolor
-Capra falconeri
-39
+
+37
 
 0.453
 
@@ -2713,6 +2770,7 @@ Allegato I
 
 Allegato II
 
+Capra falconeri
 Capricornis sumatraensis
 = 375
 Nemorhaedus goral = 358
@@ -2755,17 +2813,6 @@ Spheniscidae
 Spheniscus demersus
 Spheniscus humboldti
 
-40
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
-
 Podicipediformes
 Podicipedidae
 
@@ -2789,6 +2836,17 @@ Fregatidae
 
 Fregata andrewsi
 
+38
+
+0.453
+
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
+
+Allegato I
+
+Allegato II
+
 Ciconiiformes
 Balaenicipitidae
 Ciconiidae
@@ -2809,7 +2867,7 @@ Platalea leucorodia
 
 Phoenicopteridae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Anseriformes
 Anatidae
@@ -2819,16 +2877,6 @@ Anas bernieri
 Anas formosa
 Anas laysanensis = 366
 Anas oustaleti = 367
-41
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
-
 Branta canadensis
 leucopareia
 Branta ruficollis
@@ -2841,12 +2889,15 @@ Oxyura leucocephala
 Rhodonessa caryophyllacea
 p. e.
 Sarkidiornis melanotos
+
 Falconiformes
+
+spp.*– 108 - tutte le specie
+ad eccezione delle
+Cathartidae*
 
 Cathartidae
 
-spp.*– 108 - tutte le specie
-ad eccezione delle Cathartidae*
 Gymnogyps californianus
 Vultur gryphus
 
@@ -2857,10 +2908,19 @@ Aquila heliaca
 Chondrohierax uncinatus
 wilsonii = 368
 Haliaeetus albicilla
+39
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
+
+Allegato II
+
 Haliaeetus leucocephalus
 Harpia harpyja
 Pithecophaga jefferyi
-
 Falconidae
 
 Falco araea
@@ -2870,17 +2930,6 @@ Falco pelegrinoides = 370
 Falco peregrinus
 Falco punctatus
 Falco rusticolus
-
-42
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
 
 Galliformes
 Megapodiidae
@@ -2924,26 +2973,28 @@ schleiermacheri = 375
 Rheinartia ocellata = 376
 Syrmaticus ellioti
 Syrmaticus humiae
-43
+Syrmaticus mikado
+Tetraogallus caspius
+Tetraogallus tibetanus
+
+40
 
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
 
 Allegato I
 
 Allegato II
 
-Syrmaticus mikado
-Tetraogallus caspius
-Tetraogallus tibetanus
 Tragopan blythii
 Tragopan caboti
 Tragopan melanocephalus
 Gruiformes
 Gruidae
 
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 Grus americana
 Grus canadensis nesiotes
 Grus canadensis pulla
@@ -2963,7 +3014,7 @@ Rhynochetos jubatus
 
 Otididae
 
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 Ardeotis nigriceps = 378
 [Chlamydotis undulata]
 Eupodotis bengalensis = 379
@@ -2981,40 +3032,30 @@ Larus relictus
 
 Columbiformes
 Columbidae
-44
 
 [Caloenas nicobarica]
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
-
 Ducula mindorensis
 Gallicolumba luzonica
 Goura spp.
+
 Psittaciformes
 Psittacidae
 
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 – 109 ad eccezione di:
-[[Agapornis spp.]]
-[[Amazona aestiva]]
-[[Amazona ochrocephala]]
-[[Aratinga spp.*]]
-[[Cacatua galerita]]
-[[Cyanoliseas patagonus]]
-[[Eolophus roseicapillus]]
-[[Myiopsitta monachus]]
-[[Nandayus nenday]]
-[[Platycercus eximius]]
-[[Poicephalus senegalus]]
-[[Psittacula cyanocephala]]
-[[Pyrrhura spp.*]]
+Agapornis spp.
+Amazona aestiva
+Amazona ochrocephala
+Aratinga spp.*
+Cacatua galerita
+41
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
+
 Amazona arausiaca
 Amazona barbadensis
 Amazona brasiliensis
@@ -3028,13 +3069,6 @@ Amazona versicolor
 Amazona vinacea
 Amazona viridigenalis
 Amazona vittata
-45
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
 Anodorhynchus spp.
 Ara ambigua
 Ara glaucogularis = 381
@@ -3059,19 +3093,17 @@ Geopsittacus occidentalis
 p.e. = 384
 Neophema chrysogaster
 Ognorhynchus icterotis
-Pezoporus wallicus
-Pionopsitta pileata
-Probosciger aterrimus
-Psephotus chryopterygius
-Psephotus dissimilis = 385
-Psephotus pulcherrimus p.e.
-Psittacula echo = 386
-Pyrrhura cruentata
-Rhychopsitta spp.
-Strigops habroptilus
-46
+42
 
 Allegato II
+Cyanoliseas patagonus
+Eolophus roseicapillus
+Myiopsitta monachus
+Nandayus nenday
+Platycercus eximius
+Poicephalus senegalus
+Psittacula cyanocephala
+Pyrrhura spp.*
 
 0.453
 
@@ -3082,6 +3114,16 @@ Allegato I
 
 Allegato II
 
+Pezoporus wallicus
+Pionopsitta pileata
+Probosciger aterrimus
+Psephotus chryopterygius
+Psephotus dissimilis = 385
+Psephotus pulcherrimus p.e.
+Psittacula echo = 386
+Pyrrhura cruentata
+Rhychopsitta spp.
+Strigops habroptilus
 Vini ultramarina
 Cuculiformes
 Musophagidae
@@ -3092,7 +3134,7 @@ Tauraco spp.
 
 Strigiformes
 
-spp.* - tutte le specie*
+spp.* –tutte le specie*
 
 Tyonidae
 
@@ -3107,7 +3149,7 @@ undulata = 389
 Ninox squampila natalis
 
 Apodiformes
-[[spp* - tutte le specie]]
+[[spp* – tutte le specie]]
 
 Trochilidae
 Ramphodon dohrnii = 390
@@ -3125,11 +3167,11 @@ Aceros subruficollis
 Anorrhinus spp. = 391
 Anthracoceros spp.
 Buceros spp.*
-Calaos - tutte le specie
+Calaos – tutte le specie
 Buceros bicornis
 Buceros vigil = 392
 Penelopides spp.
-47
+43
 
 0.453
 
@@ -3193,19 +3235,10 @@ Liocichla omeiensis
 Picathartes spp.
 
 Zosteropidae
-48
 
 Zosterops albogularis
 
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
 Meliphagidae
-
-Allegato II
 
 Lichenostomus melanops
 cassidix = 396
@@ -3226,8 +3259,17 @@ Fringillidae
 Carduelis cucullata = 398
 Carduelis yarrellii = 398
 
+44
+
+0.453
+
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
+
+Allegato I
 Estrildidae
 
+Allegato II
 Amandava formosa
 Padda oryzivora
 Poephila cincta cincta
@@ -3239,7 +3281,7 @@ Leucopsar rothschildi
 
 Paradisaeidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Reptilia
 Testudinata
@@ -3258,20 +3300,11 @@ Melanochelys tricarinata
 = 401
 Morenia ocellata
 Terrapene spp.*
-49
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
-
 Terrapene coahuila
+
 Testudinidae
 
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 Geochelone elephantopus
 = 402
 Geochelone radiata = 403
@@ -3283,7 +3316,7 @@ Testudo kleinmanni
 
 Cheloniidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Dermochelyidae
 
@@ -3301,16 +3334,27 @@ Pelomedusidae
 
 Erymnochelys
 madagascariensis = 405
-Peltocephalus dumeriliana
-= 405
+45
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
+
+Allegato II
+Peltocephalus dumeriliana =
+405
 Podocnemis spp.
 
 Chelidae
 
 Pseudemydura umbrina
-spp.* - tutte le specie* = 406
 
 Crocodylia
+
+spp.* - tutte le specie* = 406
+
 Alligatoridae
 
 Alligator sinensis
@@ -3323,18 +3367,6 @@ Crocodylidae
 
 Crocodylus acutus
 Crocodylus cataphractus
-
-50
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
-
 Crocodylus intermedius
 Crocodylus moreletii
 Crocodylus niloticus** – 112
@@ -3346,6 +3378,7 @@ Crocodylus rhombifer
 Crocodylus siamensis
 Osteolaemus tetraspis
 Tomistoma schlegelii
+
 Gavialidae
 
 Gavialis gangeticus
@@ -3353,15 +3386,15 @@ Gavialis gangeticus
 Rhynchocephalia
 Sphenodontidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Sauria
-Cyrtodactylus serpensinsula
-= 408
-
 Gekkonidae
 
+Cyrtodactylus serpensinsula
+= 408
 Phelsuma spp. = 409
+
 Agamidae
 
 Uromastyx spp.
@@ -3381,32 +3414,34 @@ Iguana spp.
 Phyrnosoma coronatum
 Sauromalus varius
 
-Lacertidae
-
-Gallotia simonyi
-[[Podarcis lilfordi]]
-51
+46
 
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
 
 Allegato I
+Lacertidae
 
 Allegato II
-[[Podarcis pityusensis]]
+
+Gallotia simonyi
+Podarcis lilfordi
+Podarcis pityusensis
 
 Cordylidae
 
 Cordylus spp.
 Pseudocordylus spp.
-Cnemidophorus hyperythrus
 
 Teiidae
 
+Cnemidophorus hyperythrus
 Crocodilurus lacertinus
 Dracaena spp.
 Tupinambis spp. = 360
+
 Scincidae
 
 Corucia zebrata
@@ -3429,9 +3464,10 @@ Varanus griseus
 Varanus komodoensis
 
 Serpentes
-spp.* - tutte le specie* = 412
-
 Boidae
+
+spp.* – tutte le specie*
+= 412
 Acrantophis spp.
 Boa constrictor occidentalis
 = 413
@@ -3444,30 +3480,29 @@ Python molurus molurus
 = 414
 Sanzinia madagascariensis
 = 415
+
 Colubridae
 
-52
-
 Clelia clelia = 416
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
 Cyclagras gigas = 417
 Elachistodon westermanni
 Ptyas mucosus
-Hoplocephalus bungaroides
 
+47
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
 Elapidae
 
+Viperidae
+
+Allegato II
+Hoplocephalus bungaroides
 Naja naja = 418
 Ophiophagus hannah
-Viperidae
 
 [[Vipera ursinii + 216]]
 Vipera wagneri
@@ -3475,12 +3510,10 @@ Vipera wagneri
 Amphibia
 Caudata
 Ambystomidae
+Cryptobranchidae
 
 Ambystoma dumerilii
 Ambystoma mexicanum
-
-Cryptobranchidae
-
 Andrias spp. = 419
 
 Anura
@@ -3497,8 +3530,8 @@ Rheobatrachus spp.
 
 Dendrobatidae
 
-[[Dendrobates spp. = 421]]
-[[Phyllobates spp. ]]
+Dendrobates spp. = 421
+Phyllobates spp.
 
 Ranidae
 
@@ -3509,16 +3542,6 @@ Rana tigerina = 423
 Microhylidae
 
 [Dyscophus antongilii]
-
-53
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
 
 Pisces
 Ceratodiformes
@@ -3534,7 +3557,7 @@ Latimeria spp.
 Acipenseriformes
 Acipenseridae
 
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 Acipenser brevirostrum
 Acipenser sturio
 
@@ -3544,13 +3567,23 @@ Osteoglossidae
 Arapaima gigas
 Scleropages formosus
 
-Cypriniformes
-[[Caecobarbus geertsi]]
+48
 
+0.453
+
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
+
+Allegato I
+
+Allegato II
+
+Cypriniformes
 Cyprinidae
 Probarbus jullieni
 Catostomidae
 
+[[Caecobarbus geertsi]]
 Chasmistes cujus
 
 Siluriformes
@@ -3570,18 +3603,6 @@ Papilionidae
 Bhutanitis spp.
 Ornithoptera spp.* = 424
 Ornithoptera alexandrae
-
-54
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
-
 Papilio chikae
 Papilio nomerus
 Papilio hospiton
@@ -3609,13 +3630,7 @@ Brachypelma spp.
 Brachypelmides klaasi
 = 426
 
-Annellida
-Arhynchobdellae
-Hirudinidae
-
-Hirudo medicinalis
-
-55
+49
 
 0.453
 
@@ -3625,11 +3640,17 @@ Allegato I
 
 Allegato II
 
+Annellida
+Arhynchobdellae
+Hirudinidae
+
+Hirudo medicinalis
+
 Mollusca
 Veneroidea
 Tridacnidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Unionoida
 Unionidae
@@ -3662,8 +3683,12 @@ Plethobasus cooperianus
 Pleurobema plenum
 Pleurobema clava
 Potamilus capax = 429
+Quadrula intermedia
+Quadrula sparsa
+Toxolasma cylindrella = 430
+Unio nickliniana = 431
 
-56
+50
 
 0.453
 
@@ -3671,21 +3696,19 @@ Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
 Allegato I
-
-Allegato II
-
-Quadrula intermedia
-Quadrula sparsa
-Toxolasma cylindrella = 430
-Unio nickliniana = 431
 Unio tempicoensis
 tecomatensis = 432
 Villosa trabalis = 433
+
+Allegato II
+
 Stylommatophora
 Achatinellidae
-Camaenidae
 
 Achatinella spp.
+
+Camaenidae
+
 Papustyla pulcherrima
 = 434
 
@@ -3697,42 +3720,32 @@ Strombus gigas
 Anthozoa
 Antipatharia
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Scleractinia
 
-spp. - tutte le specie °607
+spp. – tutte le specie °607
 
 Hydrozoa
 Athecata
 Milleporidae
 
-spp. - tutte le specie °607
+spp. – tutte le specie °607
 
 Stylasteridae
 
-spp. - tutte le specie °607
-
-57
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
+spp. – tutte le specie °607
 
 Alcyonaria
 Coenothecalia
 
-spp. - tutte le specie
+spp. – tutte le specie
 = 435 °607
 
 Stolonifera
 Tubiporidae
 
-spp. - tutte le specie °607
+spp. – tutte le specie °607
 
 Flora
 Agavaceae
@@ -3747,21 +3760,27 @@ Amaryllidaceae
 Galanthus spp. # 1
 Sternbergia spp. # 1
 
+51
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
 Apocynaceae
 
+Allegato II
 Pachypodium spp.* # 1
+
 Pachypodium ambogense
 Pachypodium baronii
 Pachypodium decaryi
 Rauvolfia serpentina # 2
-
 Araliaceae
+Araucariaceae
 
 Panax ginseng + 218 # 3
 Panax quinquefolius # 3
-
-Araucariaceae
-
 Araucaria araucana**
 + 217
 
@@ -3777,17 +3796,6 @@ Bromeliaceae
 
 Tillandsia harrisii # 1
 Tillandsia kammii # 1
-
-58
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
 Tillandsia kautskyi # 1
 Tillandsia mauryana # 1
 Tillandsia sprengeliana # 1
@@ -3796,7 +3804,7 @@ Tillandsia xerographica # 1
 
 Cactaceae
 
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 °608 # 4
 Ariocarpus spp. = 437
 Astrophytum asterias = 438
@@ -3812,28 +3820,30 @@ Escobaria minima = 443
 Escobaria sneedii = 444
 Mammillaria pectinifera = 445
 Mammillaria solisioides
-[Melocactus conoideus]
-[Melocactus deinacanthus]
-[Melocactus glaucescens]
-[Melocactus paucispinus]
+Melocactus conoideus
+Melocactus deinacanthus
+Melocactus glaucescens
+Melocactus paucispinus
 Obregonia denegrii
 Pachycereus militaris = 446
 Pediocactus bradyi = 447
 Pediocactus despainii
-Pediocactus knowltonii = 448
-Pediocactus paradinei
-Pediocactus peeblesianus
-= 449
-59
+
+52
 
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
 
 Allegato I
 
 Allegato II
 
+Pediocactus knowltonii = 448
+Pediocactus paradinei
+Pediocactus peeblesianus
+= 449
 Pediocactus sileri = 450
 Pelecyphora spp. = 451
 Sclerocactus brevihamatus
@@ -3872,24 +3882,13 @@ Pilgerodendron uviferum
 
 Cyatheaceae
 
-spp. - tutte le specie
+spp. – tutte le specie
 = 440 # 1
 
 Cycadaceae
 
-spp.* - tutte le specie # 1
+spp.* – tutte le specie # 1
 Cycas beddomei
-
-60
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
-
-Allegato II
 
 Diapensiaceae
 
@@ -3900,9 +3899,19 @@ Dicksoniaceae
 Cibotium barometz # 1
 Dicksonia spp. + 219 # 1
 
+53
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
+
+Allegato II
+
 Didiereaceae
 
-spp. - tutte le specie # 1
+spp. – tutte le specie # 1
 
 Dioscoreaceae
 
@@ -3935,7 +3944,6 @@ Fouquieria fasciculata
 Fouquieria purpusii
 
 Juglandaceae
-
 Leguminosae
 (Fabaceae)
 
@@ -3943,15 +3951,6 @@ Oreomunnea pterocarpa
 = 468 # 1
 Dalbergia nigra
 Pericopsis elata # 5
-61
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
 Platymiscium pleiostachyum
 #1
 Pterocarpus santalinus # 6
@@ -3971,6 +3970,18 @@ Aloe descoingsii
 Aloe fragilis
 Aloe haworthioides = 470
 Aloe helenae
+
+54
+
+0.453
+
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
+
+Allegato I
+
+Allegato II
+
 Aloe laeta = 471
 Aloe parallelifolia
 Aloe parvula
@@ -3981,7 +3992,6 @@ Aloe suzannae
 Aloe thorncroftii
 Aloe versicolor
 Aloe vossii
-
 Meliaceae
 
 Swietenia humilis # 1
@@ -3989,24 +3999,14 @@ Swietenia mahagoni # 5
 
 Nephentaceae
 
-spp.* - tutte le specie* # 1
+spp.* – tutte le specie* # 1
 Nepenthes khasiana
 Nepenthes rajah
 
-62
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-Allegato I
 Orchidaceae
 
-Allegato II
-spp.* - tutte le specie*
+spp.* – tutte le specie*
 = 472 # 7
-
 Cattleya trianaei °610
 Dendrobium cruentum °610
 Laelia jongheana °610
@@ -4017,6 +4017,7 @@ Phragmipedium spp. °610
 [Renanthera imschootiana
 °610]
 [Vanda coerulea °610]
+
 Orobanchaceae
 
 Cistanche deserticola # 3
@@ -4038,10 +4039,20 @@ Podocarpus parlatorei
 
 Portulacaceae
 
-Anacampseros spp. = 473 # 1
+Anacampseros spp.
+= 473 # 1
 Avonia spp. = 474
 Lewisia maguirei # 1
 Lewisia serrata # 1
+55
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Allegato I
+
+Allegato II
 
 Primulaceae
 
@@ -4057,18 +4068,11 @@ Ranunculaceae
 Adonis vernalis # 2
 Hydrastis canadensis # 3
 
-63
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
 Rosaceae
-Rubiaceae
 
-Allegato II
 Prunus africana # 1
+
+Rubiaceae
 
 Balmea stormiae
 
@@ -4100,7 +4104,8 @@ Aquilaria malaccensis # 1
 
 Valerianaceae
 
-Nardostachys grandiflora # 3
+Nardostachys grandiflora
+#3
 
 Welwitschiaceae
 
@@ -4109,7 +4114,7 @@ Welwitschia mirabilis
 
 Zamiaceae
 
-spp.* - tutte le specie* #1
+spp.* – tutte le specie* #1
 Ceratozamia spp.
 Chigua spp.
 Encephalartos spp.
@@ -4117,21 +4122,21 @@ Microcycas calocoma
 
 Zingiberaceae
 
-Hedychium philippinense # 1
+Hedychium philippinense #1
 
 Zygophyllaceae
 
 Guaiacum officinale # 1
 Guaiacum sanctum # 1
 
-64
+56
+
+0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-0.453
-
-Allegato III6
+Allegato III7
 
 Spiegazione
 1. Le specie figuranti nel presente Allegato sono indicate:
@@ -4146,21 +4151,37 @@ designata del detto grado.
 
 2. L’abbreviazione «spp.» serve per designare tutte le specie di un grado tassonomico superiore che si trovano sul territorio della Parte che ha fatto iscrivere detto grado
 tassonomico nel presente allegato.
-3. Gli altri riferimenti ai gradi tassonomici superiori alle specie sono dati unicamente
-a titolo informativo o per fini di classificazione.
+3. Gli altri riferimenti ai gradi tassonomici superiori alle specie sono dati unicamente a titolo informativo o per fini di classificazione.
 4. Un asterisco (*) dopo il nome di una specie o di un grado tassonomico superiore
 indica che una o più popolazioni geograficamente isolate, sottospecie o specie, della
-detta specie o del detto grado, figurano all’Allegato I e che queste popolazioni, sottospecie o specie sono escluse dall’Allegato III.
-5. Due asterischi (**) dopo il nome di una specie o di un grado tassonomico superiore indicano che una o più popolazioni geograficamente isolate, sottospecie o specie,
-della detta specie o del detto grado, figurano all’Allegato II e che queste popolazioni, sottospecie o specie sono escluse dall’Allegato III.
+detta specie o del detto grado, figurano all’Allegato I e che queste popolazioni,
+sottospecie o specie sono escluse dall’Allegato III.
+5. Due asterischi (**) dopo il nome di una specie o di un grado tassonomico superiore indicano che una o più popolazioni geograficamente isolate, sottospecie o
+specie, della detta specie o del detto grado, figurano all’Allegato II e che queste
+popolazioni, sottospecie o specie sono escluse dall’Allegato III.
 6. Il segno (+) seguito da un numero posto dopo il nome di una specie significa che
 solo le popolazioni geograficamente isolate della detta specie sono incluse
 nell’Allegato III come segue:
-+219 La popolazione della Bolivia
-+220 La popolazione del Brasile
-+221 Tutte le popolazioni della specie d’America
-+222 La popolazione del Messico
-+223 La popolazione del Perù.
++219
+
+La popolazione della Bolivia
+
++220
+
+La popolazione del Brasile
+
++221
+
+Tutte le popolazioni della specie d’America
+
++222
+
+La popolazione del Messico
+
++223
+
+La popolazione del Perù.
+
 7. Il segno (=) seguito da un numero posto dopo il nome di una specie significa che
 la denominazione della detta specie deve essere interpretata come segue:
 =482
@@ -4179,20 +4200,20 @@ Comprende il sinonimo Cabassous gymnurus
 
 Comprende il sinonimo generico Coendou
 
-6
+=486
 
-Nuovo testo giusta la lett. B della modificazione entrata in vigore il 19 lug. 2000 (RU
-2001 1978).
+Comprende il sinonimo generico Cuniculus
 
-65
+7
+
+Nuovo testo giusta la lett. B della modificazione entrata in vigore il 19 lug. 2000
+(RU 2001 1978).
+
+57
 
 0.453
 
 Protezione della natura e del paesaggio
-
-=486
-
-Comprende il sinonimo generico Cuniculus
 
 =487
 
@@ -4299,16 +4320,19 @@ Chiamato anche Daboia russellii
 
 Comprende i sinonimi Talauma hodgsonii
 
-8. I nomi dei Paesi accanto ai nomi delle specie o dei gradi tassonomici superiori designano le Parti contraenti che hanno fatto iscrivere nel presente Allegato le specie e
-i gradi di cui si tratta.
-9. Ogni animale vivo o morto, appartenente ad una specie inclusa nel presente Allegato, è protetto dalle disposizioni della Convenzione, nonché le parti e i prodotti derivati facilmente identificabili.
+8. I nomi dei Paesi accanto ai nomi delle specie o dei gradi tassonomici superiori
+designano le Parti contraenti che hanno fatto iscrivere nel presente Allegato le specie
+e i gradi di cui si tratta.
+9. Ogni animale vivo o morto, appartenente ad una specie inclusa nel presente
+Allegato, è protetto dalle disposizioni della Convenzione, nonché le parti e i prodotti
+derivati facilmente identificabili.
 
-66
+58
+
+0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
-
-0.453
 
 10. Conformemente alle disposizioni dell’Articolo I paragrafo b capoverso iii) della
 Convenzione, il segno (#) seguito da un numero posto dopo il nome di una specie
@@ -4326,72 +4350,47 @@ c) i fiori recisi di piante riprodotte artificialmente.
 significa che per la Svizzera la Convenzione non comprende detto grado
 tassonomico.
 
-67
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
+Fauna
+Mammalia
+Chiroptera
+Phyllostomatidae
 
 Vampyrops lineatus =482
 
 Uruguay
 
-Fauna
-Mammalia
-Chiroptera
-Phyllostomatidae
 Edentata
 Myrmecophagidae
-
-Tamandua tetradactyla = 483 Guatemala
-
 Choloepidae
-
-Choloepus hoffmanni
-
-Costa Rica
-
 Dasypodidae
 
+Tamandua tetradactyla = 483 Guatemala
+Choloepus hoffmanni
+Costa Rica
 Cabassous centralis
-
 Costa Rica
-
 Cabassous tatouay = 484
-
 Uruguay
-
-Epixerus ebii
-
-Ghana
-
-Marmota caudata
-
-India
-
-Marmota himalayana
-
-India
-
-Sciurus deppei
-
-Costa Rica
 
 Rodentia
 Sciuridae
 
+Epixerus ebii
+Marmota caudata
+Marmota himalayana
+Sciurus deppei
+
+Ghana
+India
+India
+Costa Rica
+
 Anomaluridae
 
 Anomalurus spp.
-
-Ghana
-
 Idiurus macrotis
 
+Ghana
 Ghana
 
 Hystricidae
@@ -4402,188 +4401,131 @@ Ghana
 
 Erethizontidae
 
-Sphiggurus mexicanus = 485 Honduras
+Sphiggurus mexicanus = 485
+Sphiggurus spinosus = 485
+
+Honduras
+Uruguay
+
+59
+
+0.453
 
 Dasyproctidae
 
-Sphiggurus spinosus = 485
-
-Uruguay
+Protezione della natura e del paesaggio
 
 Agouti paca = 486
-
-Honduras
-
 Dasyprocta punctata
 
 Honduras
+Honduras
 
-[[Canis aureus]]
-
-India
-
+Canis aureus
 Vulpes bengalensis
+Vulpes vulpes griffithi
+Vulpes vulpes montana
+Vulpes vulpes pusilla = 487
+(sottospecie)
 
 India
-
-[[Vulpes vulpes griffithi]]
-
+India
+India
 India
 
-[[Vulpes vulpes montana]]
+Procyonidae
+
+Bassaricyon gabbii
+Bassariscus sumichrasti
+Nasua nasua = 488
+Nasua nasua solitaria
+Potos flavus
+
+Costa Rica
+Costa Rica
+Honduras
+Uruguay
+Honduras
+
+Mustelidae
+
+Eira barbara
+Galictis vittata = 489
+Martes flavigula = 490
+Martes foina intermedia
+sottospecie
+Mellivora capensis
+Mustela altaica
+Mustela erminea
+ferghanae
+Mustela kathiah
+Mustela sibirica
+
+Honduras
+Costa Rica
+India
+India
+
+Viverridae
+
+Arctictis binturong
+Civettictis civetta = 491
+Paguma larvata
+Paradoxurus hermaphroditus
+Paradoxurus jerdoni
+Viverra megaspila = 492
+Viverra zibetha
+Viverricula indica
 
 India
+Botswana
+India
+India
+India
+India
+India
+India
+
+Herpestidae
+
+Herpestes auropunctatus
+= 493
+Herpestes edwardsi
+Herpestes fuscus = 494
+Herpestes smithii
+Herpestes urva
+Herpestes vitticollis
+
+India
+India
+India
+India
+India
+India
+
+Proteles cristatus
+
+Botswana
 
 Carnivora
-Canidae
 
-68
+Protelidae
+
+60
+
+Botswana, Ghana
+India
+India
+India
+India
 
 0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-Allegato I
-
-Allegato II
-
-[[Vulpes vulpes pusilla = 487]]
-[[(sottospecie)]]
-Procyonidae
-
-Mustelidae
-
-Viverridae
-
-Bassaricyon gabbii
-
-Costa Rica
-
-Bassariscus sumichrasti
-
-Costa Rica
-
-Nasua nasua = 488
-
-Honduras
-
-Nasua nasua solitaria
-
-Uruguay
-
-Potos flavus
-
-Honduras
-
-Eira barbara
-
-Honduras
-
-Galictis vittata = 489
-
-Costa Rica
-
-Martes flavigula = 490
-
-India
-
-[[Martes foina intermedia]]
-[[sottospecie]]
-
-India
-
-Mellivora capensis
-
-Botswana, Ghana
-
-[[Mustela altaica]]
-
-India
-
-[[Mustela erminea
-ferghanae]]
-
-India
-
-[[Mustela kathiah]]
-
-India
-
-[[Mustela sibirica]]
-
-India
-
-Arctictis binturong
-
-India
-
-Civettictis civetta = 491
-
-Botswana
-
-Paguma larvata
-
-India
-
-Paradoxurus hermaphroditus India
-
-Herpestidae
-
-Paradoxurus jerdoni
-
-India
-
-Viverra megaspila = 492
-
-India
-
-Viverra zibetha
-
-India
-
-Viverricula indica
-
-India
-
-Herpestes auropunctatus
-= 493
-
-India
-
-Herpestes edwardsi
-
-India
-
-Herpestes fuscus = 494
-
-India
-
-Herpestes smithii
-
-India
-
-Herpestes urva
-
-India
-
-69
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
-
-Herpestes vitticollis
-
-India
-
-Proteles cristatus
-
-Botswana
+Pinnipedia
+Odobenidae
 
 Odobenus rosmarus
 
@@ -4598,234 +4540,140 @@ Ghana
 Cervidae
 
 Cervus elaphus barbarus
-
 Tunisia
-
-Protelidae
-Pinnipedia
-Odobenidae
-Artiodactyla
-
 Mazama americana cerasina Guatemala
+Odocoileus virginianus ma- Guatemala
+yensis
+(sottospecie)
 
 Bovidae
 
-Odocoileus virginianus
-mayensis
-(sottospecie)
-
-Guatemala
-
 Antilope cervicapra
-
-Nepal
-
 Boocercus euryceros = 495
-
-Ghana
-
 Bubalus arnee = 496
-
-Nepal
-
 Damaliscus lunatus
-
-Ghana
-
 Gazella cuvieri
-
-Tunisia
-
 Gazella dorcas
-
-Tunisia
-
 Gazella leptoceros
-
-Tunisia
-
 Tetracerus quadricornis
-
-Nepal
-
 Tragelaphus spekei
-
-Ghana
-
 Tétracère
 
-Aves
-Ciconiiformes
+Nepal
+Ghana
+Nepal
+Ghana
+Tunisia
+Tunisia
+Tunisia
+Nepal
+Ghana
+
 Ardeidae
 
-70
-
 Ardea goliath
-
-Ghana
-
 Bubulcus ibis = 497
-
-Ghana
-
 Casmerodius albus = 498
-
-Ghana
-
 Egretta garzetta
 
 Ghana
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
+Ghana
+Ghana
+Ghana
 
 Ciconiidae
 
-Threskiornithidae
-
-Allegato I
-
-Allegato II
-
 Ephippiorhynchus
 senegalensis
-
-Ghana
-
 Leptoptilos crumeniferus
 
 Ghana
 
+Threskiornithidae
+
 Bostrychia hagedash = 499
-
-Ghana
-
 Bostrychia rara = 500
-
-Ghana
-
 Threskiornis aethiopica
 
 Ghana
+Ghana
+Ghana
 
 spp.* **
+Cairina moschata
+Dendrocygna autumnalis
+Dendrocygna bicolor = 501
+
+Ghana
+Honduras
+Honduras
+Honduras
+
+Artiodactyla
+
+Aves
+Ciconiiformes
 
 Ghana
 
-Cairina moschata
+Anseriformes
+Anatidae
 
-Honduras
+61
 
-Dendrocygna autumnalis
+0.453
 
-Honduras
+Protezione della natura e del paesaggio
 
-Dendrocygna bicolor = 501
-
-Honduras
+Falconiformes
+Cathartidae
 
 Sarcoramphus papa
 
 Honduras
 
 Crax alberti
-
-Colombia
-
 Crax daubentoni
-
-Colombia
-
 Crax globulosa
-
-Colombia
-
 Crax rubra
 
+Colombia
+Colombia
+Colombia
 Costa Rica, Guatemala,
 Honduras, Colombia
+Guatemala, Honduras
+Colombia
+Honduras
+Guatemala
 
-Anseriformes
-Anatidae
-
-Falconiformes
-Cathartidae
 Galliformes
 Cracidae
 
+Ortalis vetula
+Pauxi pauxi = 502
+Penelope purpurascens
+Penelopina nigra
 Phasianidae
 
-Ortalis vetula
-
-Guatemala, Honduras
-
-Pauxi pauxi = 502
-
-Colombia
-
-Penelope purpurascens
-
-Honduras
-
-Penelopina nigra
-
-Guatemala
+Meleagrididae
 
 Agelastes meleagrides
-
-Ghana
-
 Arborophila charltonii
-
-Malaisia
-
 Arborophila orientalis
 = 503
-
-Malaisia
-
 Caloperdix oculea
-
-Malaisia
-
 Lophura erythrophtalma
-
-Malaisia
-
 Lophura ignita
-
-Malaisia
-71
-
-0.453
-
-Protezione della natura e del paesaggio
-
-Allegato I
-
-Allegato II
-
 Melanoperdix nigra
-
-Malaisia
-
 Polyplectron inopinatum
-
-Malaisia
-
 Rhizothera longirostris
-
-Malaisia
-
 Rollulus roulroul
-
-Malaisia
-
 Tragopan satyra
 
-Nepal
+Ghana
+Malaisia
+Malaisia
 
 Agriocharis ocellata
 
@@ -4836,11 +4684,9 @@ Burhinus bistriatus
 Guatemala
 
 spp.* **
-
-Ghana
-
 Columba mayeri = 504
 
+Ghana
 Mauritius
 
 [[Psittacula krameri]]
@@ -4851,91 +4697,86 @@ spp.**
 
 Ghana
 
-Capitonidae
-
 Semnornis ramphastinus
 
 Colombia
 
-Rhamphastidae
+Malaisia
+Malaisia
+Malaisia
+Malaisia
+Malaisia
+Malaisia
+Malaisia
+Nepal
 
-Baillonius bailloni
-
-Argentina
-
-Pteroglossus castanotis
-
-Argentina
-
-Ramphastos dicolorus
-
-Argentina
-
-Selenidera maculirostris
-
-Argentina
-
-Cephalopterus ornatus
-
-Colombia
-
-Cephalopterus penduliger
-
-Colombia
-
-Bebrornis rodericanus
-
-Mauritius
-
-Tersiphone bourbonnensis
-
-Mauritius
-
-Meleagrididae
 Charadriiformes
 Burhinidae
 Columbiformes
 Columbidae
-
 Psittaciformes
 Psittacidae
 Cuculiformes
 Musophagidae
 Piciformes
+Capitonidae
 
-Passeriformes
-Cotingidae
-
-Muscicapidae
-
-72
+62
 
 0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-Allegato I
+Rhamphastidae
 
-Allegato II
+Baillonius bailloni
+Pteroglossus castanotis
+Ramphastos dicolorus
+Selenidera maculirostris
 
+Argentina
+Argentina
+Argentina
+Argentina
+
+Cotingidae
+
+Cephalopterus ornatus
+Cephalopterus penduliger
+
+Colombia
+Colombia
+
+Muscicapidae
+
+Bebrornis rodericanus
+Tersiphone bourbonnensis
 = 505
+
+Mauritius
+Mauritius
+
 Fringillidae
 
-spp.* ** - tutte le specie* ** Ghana
+spp.* ** – tutte le specie* ** Ghana
 
 Estrildidae
 
-spp.** - tutte le specie **
+spp.** – tutte le specie **
 
 Ghana
 
 Ploceidae
 
-spp. - tutte le specie
+spp. – tutte le specie
 
 Ghana
 
+Passeriformes
+
+Reptilia
+Testudinata
 Trionychidae
 
 Trionyx triunguis
@@ -4945,82 +4786,63 @@ Ghana
 Pelomedusidae
 
 Pelomedusa subrufa
-
-Ghana
-
 Pelusios spp.
 
 Ghana
-
-Atretium schistosum
-
-India
-
-Cerberus rhynchops
-
-India
-
-Reptilia
-Testudinata
+Ghana
 
 Serpentes
 Colubridae
 
+Atretium schistosum
+India
+Cerberus rhynchops
+India
 Xenochrophis piscator = 506 India
+
 Elapidae
+
+Micrurus diastema
+Micrurus nigrocinctus
 
 Viperidae
 
-Micrurus diastema
-
-Honduras
-
-Micrurus nigrocinctus
-
-Honduras
-
 Agkistrodon bilineatus
-
 Honduras
-
 Bothrops asper
-
 Honduras
-
 Bothrops nasutus = 507
-
 Honduras
-
 Bothrops nummifer = 508
-
 Honduras
-
 Bothrops ophryomegas = 509 Honduras
 Bothrops schlegelii = 510
-
 Honduras
-
 Crotalus durissus
-
 Honduras
-
 Vipera russellii = 511
-
 India
 
-73
+Honduras
+Honduras
+
+Pisces
+Lamniformes
+Cetorhinidae
+
+Cetorhinus maximus # 3
+
+Regno Unito di
+Gran Bretagna
+63
 
 0.453
 
 Protezione della natura e del paesaggio
 
-Allegato I
-
-Allegato II
-
-Cetorhinus maximus # 3
-
-Regno Unito di Gran Bretagna
+Insecta
+Coleoptera
+Lucanidae
 
 Colophon spp.
 
@@ -5078,17 +4900,9 @@ Gonystylus spp. # 1
 
 Indonesia
 
-Pisces
-Lamniformes
-Cetorhinidae
-
-Insecta
-Coleoptera
-Lucanidae
-
 Flora
 
-74
+64
 
 0.453
 
@@ -5097,51 +4911,55 @@ e di flora selvatiche minacciate di estinzione - Conv.
 
 Allegato IV
 
-Convenzione sul commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione
-Permesso d’esportazione n°: .........................
-Paese esportatore: .........................
+Convenzione sul commercio internazionale delle specie di fauna e
+di flora selvatiche minacciate di estinzione
+Permesso d’esportazione n°:.....................
+Paese esportatore: ................................
 
-Valido sino: (data)
+Valido sino: (data) ...................................
 
 Permesso rilasciato a: ..................................................................................................
-indirizzo: .....................................................................................................................
-che dichiara di conoscere i disposti della Convenzione, per l’esportazione di:
-......................................................................................................................................
-(esemplare(i), o parte(i) o prodotti(i) di esemplare(i)* di una specie iscritta nello
-Allegato I:**
+indirizzo: ........................................................................................................
+che dichiara di conoscere i disposti della Convenzione, per l’esportazione di: ...........
+(esemplare(i), o parte(i) o prodotti(i) di esemplare(i)*
+di una specie iscritta nello Allegato I:**
 Allegato II:**
-Allegato III della Convenzione come precisato qui sotto:**
+Allegato III della Convenzione come precisato
+qui sotto:**
 (allevato in cattività o coltivato in: .........................................................................)**
 Questo(i) esemplare(i) è (sono) spedito(i) a: ...............................................................
-indirizzo: ..................................
+indirizzo: ..............................................
 
-Paese: ...............................................................
+Paese: .......................................................
 
-..................................................
-a: ..............................................
-il:
-......................................................................
-..................................................
+...............................................................
+...............................................................
+a: ...........................................................
+
+il: ..............................................................
+
+...............................................................
 (firma del titolare del permesso)
-a: ...............................................
-il:
-......................................................................
-..........................................................................
-(bollo e firma dell’organo di gestione
-che rilascia il permesso)
+a: ...........................................................
 
-* Indicare il tipo di prodotto
-** Cancellare quanto non fa al caso
+il: ..............................................................
+..................................................................
+(bollo e firma dell’organo di gestione che
+rilascia il permesso)
 
-75
+*
+**
+
+Indicare il tipo di prodotto.
+Cancellare quanto non fa al caso.
+
+65
 
 0.453
 
 Protezione della natura e del paesaggio
 
 Descrizione(i) dell’(degli) esemplare(i) o parte(i) o prodotto(i) dell’(degli) esemplare(i), incluso ogni marchio apposto:
-
 Esemplari vivi
 Specie
 
@@ -5149,9 +4967,12 @@ Numero
 
 Sesso
 
-Dimensioni Marchio
+(nome scientifico e
+volgare)
 
-(nome scientifico e volgare)
+Dimensioni
+
+Marchio
 
 (o volume)
 
@@ -5164,156 +4985,183 @@ Numero
 
 Tipo di merce
 
-(nome scientifico e volgare)
-
 Marchio
+
 (se del caso)
 
+(nome scientifico e
+volgare)
+
 Timbri dell’autorità d’ispezione:
-a) all’esportazione
+a)
+*
 
-b) all’importazione *
+66
 
-* Questo timbro rende inutilizzabili, per ogni ulteriore scopo commerciale, il presente permesso, che va consegnato all’organo di gestione.
+all’esportazione
 
-76
+b)
+
+all’importazione*
+
+Questo timbro rende inutilizzabili, per ogni ulteriore scopo commerciale, il presente
+permesso, che va consegnato all’organo di gestione.
 
 0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-Campo d’applicazione della convenzione il 15 giugno 1995
+Campo d’applicazione della convenzione il 30 maggio 2005
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
 
-Entrata in vigore
-
-Afganistan
+Afghanistan
+Albania
 Algeria
-Argentina
+Antigua e Barbuda
+Arabia Saudita*
+Argentina*
 Australia
-Austria
+Austria*
+Azerbaigian
 Bahamas
 Bangladesh
 Barbados
-Belgio
+Belarus
+Belgio*
 Belize
 Benin
+Bhutan
 Bolivia
-Botswana*
-Brasile
+Botswana
+Brasile*
 Brunei
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
-Canada*
+Canada
 Ciad
-Cile*
+Cile
 Cina
+Hong Konga
+Macaob
 Cipro
-Columbia
+Colombia
 Comore
-Congo
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)*
-Costa d’Avorio
 Costa Rica
-Cuba*
-Danimarca
-Groenlandia, Isole Feroe
-Ecuador
-Egitto
-El Salvador
-Emirati arabi uniti
-Eritrea
-Estonia
-Etiopia
+Croazia
 
 30 ottobre
-1985 A
-23 novembre 1983 A
+27 giugno
+23 novembre
+8 luglio
+12 marzo
 8 gennaio
-1981
 29 luglio
-1976
 27 gennaio
-1982 A
+23 novembre
 20 giugno
-1979 A
-20 novembre 1981
-9 dicembre 1992 A
+20 novembre
+9 dicembre
+10 agosto
 3 ottobre
-1983
 19 agosto
-1986 S
-28 febbraio 1984 A
+28 febbraio
+15 agosto
 6 luglio
-1979
-14 novembre 1977 A
+14 novembre
 6 agosto
-1975
 4 maggio
-1990 A
 16 gennaio
-1991 A
 13 ottobre
-1989 A
 8 agosto
-1988 A
+4 luglio
 5 giugno
-1981 A
 10 aprile
-1975
-2 febbraio 1989 A
-14 febbraio 1975
+2 febbraio
+14 febbraio
 8 gennaio
-1981 A
+9 giugno
+6 dicembre
 18 ottobre
-1974
 31 agosto
-1981
-23.novembre 1994 A
+23 novembre
 31 gennaio
-1983 A
-1993 A
-9.luglio
-21.novembre 1994 A
+20 luglio
+9 luglio
 30 giugno
-1975
-20 aprile
-1990 A
-26 luglio
-1977
-26 luglio
-1977
-11 febbraio 1975
-4 gennaio
-1978
-30 aprile
-1987 A
-8 febbraio 1990 A
-1994 A
-24.ottobre
-22 luglio
+14 marzo
+
+Entrata in vigore
+
+1985 A
+2003 A
+1983 A
+1997 A
+1996 A
+1981
+1976
+1982 A
+1998 A
+1979 A
+1981
 1992 A
-5 aprile
+1995 A
+1983
+1986 S
+1984 A
+2002 A
+1979
+1977 A
+1975
+1990 A
+1991 A
 1989 A
+1988 A
+1997
+1981 A
+1975
+1989 A
+1975
+1981
+1997
+1999
+1974
+1981
+1994 A
+1983 A
+1976 A
+1993 A
+1975
+2000 A
 
 28 gennaio
+25 settembre
 21 febbraio
+6 ottobre
+10 giugno
 8 aprile
 27 ottobre
 27 aprile
+21 febbraio
 18 settembre
 18 febbraio
-9.marzo
+9 marzo
+8 novembre
 1° gennaio
 21 settembre
 28 maggio
+13 novembre
 4 ottobre
 12 febbraio
 4 novembre
@@ -5321,40 +5169,40 @@ Etiopia
 16 aprile
 11 gennaio
 6 novembre
+2 ottobre
 3 settembre
 9 luglio
 3 maggio
 1° luglio
 8 aprile
 1° luglio
-29 novembre
-21.febbraio
-1° maggio
-7.ottobre
-19.febbraio
-28 settembre
-19 luglio
-24 ottobre
-24 ottobre
+20 dicembre
 1° luglio
-4 aprile
-29 luglio
-9 maggio
-22.gennaio
-20 ottobre
-4 luglio
+29 novembre
+21 febbraio
+1° maggio
+18 ottobre
+7 ottobre
+28 settembre
+12 giugno
 
 1986
+2003
 1984
+1997
+1996
 1981
 1976
 1982
+1999
 1979
 1982
 1993
+1995
 1984
 1981
 1984
+2002
 1979
 1978
 1975
@@ -5362,21 +5210,225 @@ Etiopia
 1991
 1990
 1988
+1997
 1981
 1975
 1989
 1975
 1981
+1997
+1999
 1975
 1981
 1995
 1983
+1976
 1993
-1995
 1975
+2000
+67
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Cuba*
+Côte d’Ivoire
+Danimarca*
+Groenlandia*
+Isole Faeröer*
+Dominica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti*
+Eritrea
+Estonia
+Etiopia
+Figi
+Filippine*
+Finlandia*
+Francia*
+Gabon
+Gambia
+Georgia
+Germania*
+Ghana
+Giamaica
+Giappone*
+Gibuti
+Giordania
+Grecia*
+Grenada
+Guatemala
+Guinea
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Honduras
+India
+Indonesia*
+Iran
+Irlanda*
+Islanda*
+Israele
+Italia*
+Kazakstan
+Kenya
+Kuwait*
+
+20 aprile
+21 novembre
+26 luglio
+26 luglio
+26 luglio
+4 agosto
+11 febbraio
+4 gennaio
+30 aprile
+8 febbraio
+24 ottobre
+22 luglio
+5 aprile
+30 settembre
+18 agosto
+10 maggio
+11 maggio
+13 febbraio
+26 agosto
+13 settembre
+22 marzo
+14 novembre
+23 aprile
+6 agosto
+7 febbraio
+14 dicembre
+8 ottobre
+30 agosto
+7 novembre
+21 settembre
+10 marzo
+16 maggio
+27 maggio
+15 marzo
+20 luglio
+28 dicembre
+3 agosto
+8 gennaio
+3 gennaio
+18 dicembre
+2 ottobre
+20 gennaio
+13 dicembre
+12 agosto
+
+68
+
+Entrata in vigore
+
+1990 A
+1994 A
+1977
+1977
+1977
+1995 A
+1975
+1978
+1987 A
+1990 A
+1994 A
+1992 A
+1989 A
+1997 A
+1981
+1976 A
+1978
+1989 A
+1977 A
+1996 A
+1976
+1975
+1997 A
+1980
+1992 A
+1978 A
+1992 A
+1999 A
+1979
+1981 A
+1992 A
+1990 A
+1977 A
+1985 A
+1976
+1978 A
+1976
+2002
+2000 A
+1979
+1979
+2000 A
+1978
+2002
+
+19 luglio
+19 febbraio
+24 ottobre
+24 ottobre
+24 ottobre
+2 novembre
+1° luglio
+4 aprile
+29 luglio
+9 maggio
+22 gennaio
+20 ottobre
+4 luglio
+29 dicembre
+16 novembre
+8 agosto
+9 agosto
+14 maggio
+24 novembre
+12 dicembre
+20 giugno
+12 febbraio
+22 luglio
+4 novembre
+7 maggio
+14 marzo
+6 gennaio
+28 novembre
+5 febbraio
+20 dicembre
+8 giugno
+14 agosto
+25 agosto
+13 giugno
+18 ottobre
+28 marzo
+1° novembre
+8 aprile
+2 aprile
+17 marzo
+31 dicembre
+19 aprile
+13 marzo
+10 novembre
+
 1990
+1995
 1977
 1977
+1977
+1995
 1975
 1978
 1987
@@ -5384,197 +5436,37 @@ Etiopia
 1995
 1992
 1989
-
-* Riserve, vedi qui di seguito
-
-77
-
-0.453
-
-Stati partecipanti
-
-Protezione della natura e del paesaggio
-
-Ratificazione
-Adesione (A)
-Successione (S)
-
-Filippine
-18 agosto
-Finlandia
-10 maggio
-Francia*
-11 maggio
-Gabon
-13 febbraio
-Gambia
-26 agosto
-Germania*
-22 marzo
-Ghana
-4 novembre
-Giappone*
-6 agosto
-Gibuti
-7 febbraio
-Giordania
-14 dicembre
-Gran Bretagna*
-2 agosto
-Guernesey, Man, Bermuda,
-Territori brit. Dell’Oceano
-Indiano, Isole Vergini brit.,
-Isole Falkland e dipendenze
-(South Georgia and the Sandwich Islands), Gibilterra,
-Hong-Kong, Montserrat,
-Pitcairn, Henderson, Ducie e
-Oeno, Sant’Elena e terr. Dipendenti
-2 agosto
-Isole Cajman
-7 febbraio
-Grecia
-8 ottobre
-Guaiana
-27 maggio
-Guatemala
-7 novembre
-Guinea
-21 settembre
-Guinea-Bissau
-16 maggio
-Guinea equatoriale
-10 marzo
-Honduras
-15 marzo
-India
-20 luglio
-Indonesia
-28 dicembre
-Iran
-3 agosto
-Israele
-18 dicembre
-2 ottobre
-Italia*
-Kenya
-13 dicembre
-Liberia
-11 marzo
-Liechtenstein*
-30 novembre
-Lussemburgo*
-13 dicembre
-Madagascar
-20 agosto
-Malaysia
-20 ottobre
-Malawi*
-5 febbraio
-Mali
-18.luglio
-* Riserve, vedi qui di seguito
-
-78
-
-Entrata in vigore
-
-1981
-1976 A
-1978
-1989 A
-1977 A
-1976
-1975
-1980
-1992 A
-1978 A
-1976
-
-16 novembre
-8 agosto
-9 agosto
-14 maggio
-24 novembre
-20 giugno
-12 febbraio
-4 novembre
-7 maggio
-14 marzo
-31 ottobre
-
+1997
 1981
 1976
 1978
 1989
 1977
+1996
 1976
 1976
+1997
 1980
 1992
 1979
-1976
-
-1976 A
-1979 A
-1992 A
-1977 A
-1979
-1981 A
-1990 A
-1992 A
-1985 A
-1976
-1978 A
-1976
-1979
-1979
-1978
-1981 A
-1979 A
-1983
-1975
-1977 A
-1982 A
-1994 A
-
-31 ottobre
-1976
-8 maggio
-1979
-6 gennaio
 1993
-25 agosto
-1977
-5 febbraio 1980
-20 dicembre 1981
-14 agosto
-1990
-8 giugno
-1992
-13 giugno
-1985
-18 ottobre
-1976
-28 marzo
-1979
-1° novembre 1976
-17 marzo
+1999
 1980
-31 dicembre 1979
-13 marzo
-1979
-9 giugno
 1981
-28 febbraio 1980
-12 marzo
-1984
-18 febbraio 1975
-18 gennaio
-1978
-6 maggio
-1982
-16.ottobre
-1994
+1992
+1990
+1977
+1985
+1976
+1979
+1976
+2002
+2000
+1980
+1979
+2000
+1979
+2002
 
 0.453
 
@@ -5583,57 +5475,79 @@ e di flora selvatiche minacciate di estinzione - Conv.
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
 
+Entrata in vigore
+
+Laos
+Lesotho
+Lettonia
+Liberia
+Libia
+Liechtenstein*
+Lituania
+Lussemburgo*
+Macedonia*
+Madagascar
+Malawi*
+Malaysia*
+Mali
 Malta
 Marocco
-Mauritius
+Mauritania
+Maurizio
 Messico
+Moldova
 Monaco
+Mongolia
 Mozambico
+Myanmar
 Namibia*
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia*
-Nuova Zelanda**
-Olanda*
+Nuova Zelanda* c
+Paesi Bassi*
+Antille olandesi
 Aruba
 Pakistan
+Palau*
 Panama
-Papuasia-Nuova Guinea
+Papua Nuova Guinea
 Paraguay
-Perù*
+Perù
 Polonia
 Portogallo*
-Macao
-Repubblica Ceca
-Rep. centrafricana
-Rep. dominicana
-Romania
-Russia*
-Rwanda
-San Kitts e Nevis
-San Vincenzo e Grenadine*
-Santa Lucia
-Senegal
-Seychelles
-Sierra Leone
-Singapore
-Slovacchia
-Somalia
-Spagna*
-Sri Lanka
+Qatar*
 
+1° marzo
+1° ottobre
+11 febbraio
+11 marzo
+28 gennaio
+30 novembre
+10 dicembre
+13 dicembre
+4 luglio
+20 agosto
+5 febbraio
+20 ottobre
+18 luglio
 17 aprile
 16 ottobre
+13 marzo
 28 aprile
 2 luglio
+29 marzo
 19 aprile
+5 gennaio
 25 marzo
+13 giugno
 18 dicembre
 18 giugno
 6 agosto
@@ -5641,42 +5555,30 @@ Sri Lanka
 9 maggio
 27 luglio
 10 maggio
-19 aprile
-29.dicembre
-20 aprile
-17 agosto
-12 dicembre
-15 novembre
-27 giugno
-12 dicembre
-11 dicembre
-22 gennaio
-14.aprile
-27 agosto
-17 dicembre
-18.agosto
-9 settembre
-20 ottobre
-14.febbraio
-30 novembre
-15 dicembre
-5 agosto
-8 febbraio
-28.ottobre
-30 novembre
-2.marzo
-2 dicembre
-30 maggio
-4 maggio
 
-Entrata in vigore
-
+2004 A
+2003
+1997 A
+1981 A
+2003 A
+1979 A
+2001 A
+1983
+2000 A
+1975
+1982 A
+1977 A
+1994 A
 1989 A
 1975
+1998
 1975
 1991 A
+2001 A
 1978 A
+1996 A
 1981 A
+1997 A
 1990 A
 1975 A
 1977 A
@@ -5684,223 +5586,341 @@ Entrata in vigore
 1974
 1976
 1989 A
+
+30 maggio
+30 dicembre
+12 maggio
+9 giugno
+28 aprile
+28 febbraio
+9 marzo
+12 marzo
+2 ottobre
+18 novembre
+6 maggio
+18 gennaio
+16 ottobre
+16 luglio
+14 gennaio
+11 giugno
+27 luglio
+30 settembre
+27 giugno
+18 luglio
+4 aprile
+23 giugno
+11 settembre
+18 marzo
+16 settembre
+4 novembre
+7 dicembre
+1° luglio
+25 ottobre
+8 agosto
+
+2004
+2003
+1997
+1981
+2003
+1980
+2002
 1984
+2000
+1975
+1982
+1978
+1994
+1989
+1976
+1998
+1975
+1991
+2001
+1978
+1996
+1981
+1997
+1991
+1975
+1977
+1975
+1975
+1976
+1989
+
+7 aprile
+29 dicembre
+20 aprile
+16 aprile
+17 agosto
+12 dicembre
+15 novembre
+27 giugno
+12 dicembre
+11 dicembre
+8 maggio
+
+1999
 1994
 1976 A
+2004 A
 1978
 1975 A
 1976
 1975
 1989
 1980
-1987
-1993 S
-1980 A
-1986 A
-1994 A
-1976
-1980 A
-1994 A
-1988 A
-1982 A
-1977 A
-1977 A
-1994 A
-1986 A
-1993 S
-1985 A
-1986 A
-1979 A
+2001 A
 
-16 luglio
-1989
-14 gennaio
-1976
-27 luglio
-1975
-30 settembre 1991
-18 luglio
-1978
-23 giugno
-1981
-18 marzo
-1991
-16 settembre 1975
-4 novembre 1977
-7 dicembre 1975
-1° luglio
-1975
-25 ottobre
-1976
-8 agosto
-1989
-18 luglio
-1984
-29.marzo
-1995
+6 giugno
+29 marzo
 19 luglio
-1976
-15 novembre 1978
-12 marzo
-1976
-13 febbraio 1977
-25 settembre 1975
-12 marzo
-1990
+15 luglio
+15 novembre
 11 marzo
-1981
-22 aprile
-1987
-1° gennaio 1993
-25 novembre 1980
-17 marzo
-1987
-16.novembre 1994
-8 dicembre 1976
-18 gennaio
-1981
-15.maggio
-1994
-28 febbraio 1989
-15 marzo
-1983
-3 novembre 1977
-9 maggio
+13 febbraio
+25 settembre
+12 marzo
+11 marzo
+6 agosto
+
+1999
+1995
+1976
+2004
+1978
+1976
 1977
-26.gennaio 1995
-28 febbraio 1987
-1° gennaio 1993
-2 marzo
-1986
-28 agosto
-1986
-2 agosto
-1979
+1975
+1990
+1981
+2001
 
-* Riserve, vedi qui di seguito
-** La convenzione non si applica a Tokelau
-
-79
+69
 
 0.453
 
-Protezione della natura e del paesaggio
-
 Stati partecipanti
 
-Ratificazione
+Protezione della natura e del paesaggio
+
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
 
-Stati Uniti
-Sud Africa*
-Sudan
-Surinam*
-Svezia
-Svizzera*
-Tailandia
-Tanzania
-Togo
-Trinidad e Tobago
-Tunisia
-Uganda
-Ungheria
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Zaire
-Zambia*
-Zimbabwe*
-
+Regno Unito*
+2 agosto
+Bermuda
+2 agosto
+Gibilterra
+2 agosto
+Guernesey
+2 agosto
+Isola di Man
+2 agosto
+Isole Caimane
+7 febbraio
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
+2 agosto
+Isole Vergini britanniche
+2 agosto
+Jersey
+2 agosto
+Montserrat
+2 agosto
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
+2 agosto
+Territorio britannico
+dell’Oceano Indiano
+2 agosto
+gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 2 agosto
+Rep. Centrafricana
+27 agosto
+Repubblica Ceca*
+14 aprile
+Repubblica Dominicana
+17 dicembre
+Romania
+18 agosto
+Russia*
+9 settembre
+Ruanda
+20 ottobre
+Saint Kitts e Nevis
+14 febbraio
+Saint Lucia
+15 dicembre
+Saint Vincent e Grenadine*
+30 novembre
+Samoa
+9 novembre
+Seicelle
+8 febbraio
+Senegal
+5 agosto
+Serbia e Montenegro
+27 febbraio
+Sierra Leone
+28 ottobre
+Singapore
+30 novembre
+Siria*
+30 aprile
+Slovacchia*
+2 marzo
+Slovenia
+24 gennaio
+Somalia
+2 dicembre
+Spagna*
+30 maggio
+Sri Lanka
+4 maggio
+Stati Uniti*
 14 gennaio
+Sudafrica*
 15 luglio
+Sudan
 26 ottobre
+Suriname*
 17 novembre
-20 agosto
-9 luglio
-21 gennaio
-29 novembre
-23 ottobre
-19 gennaio
-10 luglio
-18 luglio
-29 maggio
-2 aprile
-17 luglio
-27 settembre
-20.gennaio
-20 luglio
-24 novembre
-19 maggio
-
-* Riserve, vedi qui di seguito
-
-80
+70
 
 Entrata in vigore
 
+1976
+1976 A
+1976 A
+1976 A
+1976 A
+1979 A
+
+31 ottobre
+31 ottobre
+31 ottobre
+31 ottobre
+31 ottobre
+8 maggio
+
+1976
+1976
+1976
+1976
+1976
+1979
+
+1976 A
+1976 A
+1976 A
+1976 A
+
+31 ottobre
+31 ottobre
+31 ottobre
+31 ottobre
+
+1976
+1976
+1976
+1976
+
+1976 A
+
+31 ottobre
+
+1976
+
+1976 A
+
+31 ottobre
+
+1976
+
+1976 A
+1980 A
+1993 S
+1986 A
+1994 A
+1976
+1980 A
+1994 A
+1982 A
+1988 A
+2004 A
+1977 A
+1977 A
+2002 A
+1994 A
+1986 A
+2003 A
+1993 S
+2000 A
+1985 A
+1986 A
+1979 A
 1974
 1975
 1982
 1980 A
-1974
-1974
-1983
-1979
-1978
-1984 A
-1974
-1991 A
-1985 A
-1975
-1989 A
-1977
-1994 A
-1976 A
-1980 A
-1981 A
 
+31 ottobre
+25 novembre
+1° gennaio
+17 marzo
+16 novembre
+8 dicembre
+18 gennaio
+15 maggio
+15 marzo
+28 febbraio
+7 febbraio
+9 maggio
+3 novembre
+28 maggio
+26 gennaio
+28 febbraio
+29 luglio
+1° gennaio
+23 aprile
+2 marzo
+28 agosto
+2 agosto
 1° luglio
 13 ottobre
 24 gennaio
 15 febbraio
-1° luglio
-1° luglio
-21 aprile
-27 febbraio
-21 gennaio
-18 aprile
-1° luglio
-16 ottobre
-27 agosto
-1° luglio
-15 ottobre
-26 dicembre
-20.aprile
-18 ottobre
-22 febbraio
-17 agosto
 
-1975
-1975
-1983
-1981
-1975
-1975
-1983
+1976
 1980
-1979
-1984
-1975
-1991
-1985
-1975
-1989
-1977
+1993
+1987
 1994
 1976
 1981
+1994
+1983
+1989
+2005
+1977
+1977
+2002
+1995
+1987
+2003
+1993
+2000
+1986
+1986
+1979
+1975
+1975
+1983
 1981
 
 0.453
@@ -5908,233 +5928,612 @@ Entrata in vigore
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-Campo d’applicazione dell’emendamento il 16 aprile 1993
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Svezia*
+Svizzera*
+Swaziland
+São Tomé e Príncipe
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+20 agosto
+9 luglio
+26 febbraio
+9 agosto
+29 novembre
+21 gennaio
+23 ottobre
+19 gennaio
+10 luglio
+23 settembre
+30 dicembre
+18 luglio
+29 maggio
+2 aprile
+10 luglio
+17 luglio
+24 ottobre
+20 gennaio
+5 maggio
+24 novembre
+19 maggio
+
+Entrata in vigore
+
+1974
+1974
+1997 A
+2001 A
+1979
+1983
+1978
+1984 A
+1974
+1996 A
+1999 A
+1991 A
+1985 A
+1975
+1997 A
+1989 A
+1977
+1994 A
+1997 A
+1980 A
+1981 A
+
+1° luglio
+1° luglio
+27 maggio
+7 novembre
+27 febbraio
+21 aprile
+21 gennaio
+18 aprile
+1° luglio
+22 dicembre
+29 marzo
+16 ottobre
+27 agosto
+1° luglio
+8 ottobre
+15 ottobre
+22 gennaio
+20 aprile
+3 agosto
+22 febbraio
+17 agosto
+
+1975
+1975
+1997
+2001
+1980
+1983
+1979
+1984
+1975
+1996
+2000
+1991
+1985
+1975
+1997
+1989
+1978
+1994
+1997
+1981
+1981
+
+*
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francesi e inglesi possono essere consultati sul sito internet della CITES:
+http:// www.cites.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 31 ott. 1976 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
+1° lug. 1997.
+b Dal 22 apr. 1987 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 22 nov. 1999, la Convenzione è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
+c
+La conv. non si applica a Tokelau.
+
+71
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Campo d’applicazione dell’emendamento il 30 maggio 2005
 Stati partecipanti
 
 Ratificazione
 
 Africa del Sud
+Albania
+Antigua e Barbuda
+Arabia Saudita
+Argentina
 Australia
 Austria
+Azerbaigian
 Barbados
+Belarus
 Belgio
 Benin
+Bhutan
 Botswana
 Brasile
 Brunei
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Canada
 Ciad
 Cile
+Cina
+Hong Kong
+Macao
 Cipro
+Comore
+Corea (Sud)
+Costa d’Avorio
+Croazia
 Cuba
 Danimarca
+Dominica
 Ecuador
 Egitto
 El Salvador
 Emirati arabi uniti
+Eritrea
 Estonia
 Etiopia
+Figi
 Finlandia
-Francia
-Gabon
-Germania
-Giappone
-Gibuti
-Giordania
-Gran Bretagna
-Grecia
-Guinea-Bissau
-Guinea equatoriale
-Guyana
-Iran
-India
-Indonesia
-Italia
-Kenya
-Liechtenstein
-Lussemburgo
 
 1° ottobre
+27 giugno
+8 luglio
+12 marzo
+17 maggio
 1° luglio
 16 marzo
+23 novembre
 9 dicembre
+10 agosto
 3 ottobre
 19 agosto
+15 agosto
 19 novembre
 21 novembre
 4 maggio
 16 gennaio
 13 ottobre
 8 agosto
+4 luglio
 30 gennaio
 2 febbraio
 18 novembre
+5 dicembre
+9 giugno
+6 dicembre
 20 agosto
+23 novembre
+9 luglio
+21 novembre
+14 marzo
 20 aprile
 25 febbraio
+4 agosto
 13 maggio
 28 marzo
 30 aprile
 8 febbraio
+24 ottobrre
 22.luglio
 5 aprile
+30 settembre
 5 aprile
-18 agosto
-13 febbraio
-7 maggio
-6 agosto
-7 febbraio
-15 settembre
-28 novembre
-8 ottobre
-16 maggio
-10 marzo
-22 aprile
-13 settembre
-5 febbraio
-12 febbraio
-18 novembre
-25 novembre
-21 aprile
-29 agosto
+
+72
 
 Entrata in vigore
 
 1982
+2003
+1997
+1996
+2001
 1986
 1984
+1998
 1992
+1995
 1983
 1986
+2002
 1980
 1985
 1990
 1991
 1989
 1988
+1997
 1980
 1989
 1982
+1997
+1997
+1999
 1986
+1994
+1993
+1994
+2000
 1990
 1981
+1995
 1988
 1983
 1987
 1990
+1994
 1992
 1989
+1997
 1983
-1989
-1989
-1980
-1980
-1992
-1982
-1980
-1992
-1990
-1992
-1987
-1988
-1980
-1987
-1982
-1982
-1980
-1989
 
 13 aprile
+25 settembre
+6 ottobre
+10 giugno
+16 luglio
 13 aprile
 13 aprile
+21 febbraio
 9.marzo
+8 novembre
 13 aprile
 13 aprile
+13 novembre
 13 aprile
 13 aprile
 2 agosto
 16 aprile
 11 gennaio
 6 novembre
+2 ottobre
 13 aprile
 3 maggio
 13 aprile
+3 febbraio
+1° luglio
+20 dicembre
 13 aprile
+21 febbraio
+7 ottobre
+19 febbraio
+12 giugno
 19 luglio
 13 aprile
+2 novembre
 12 luglio
 13 aprile
 29 luglio
 9 maggio
+22 gennaio
 20 ottobre
 4 luglio
+29 dicembre
 13 aprile
-17 ottobre
-14 maggio
-13 aprile
-13 aprile
-7 maggio
-13 aprile
-13 aprile
-6 gennaio
-14 agosto
-8.giugno
-21 giugno
-12 novembre
-13 aprile
-13 aprile
-13 aprile
-13 aprile
-13 aprile
-28 ottobre
 
 1987
+2003
+1997
+1996
+2001
 1987
 1987
+1999
 1993
+1995
 1987
 1987
+2002
 1987
 1987
 1990
 1991
 1990
 1988
+1997
 1987
 1989
 1987
+1998
+1997
+1999
 1987
+1995
+1993
+1995
+2000
 1990
 1987
+1995
 1988
 1987
 1987
 1990
+1995
 1992
 1989
+1997
 1987
+
+0.453
+
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione - Conv.
+
+Stati partecipanti
+
+Ratificazione
+
+Francia
+Gabon
+Georgia
+Germania
+Giamaica
+Giappone
+Gibuti
+Giordania
+Grecia
+Grenada
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+India
+Indonesia
+Iran
+Irlanda
+Islanda
+Italia
+Kazakistan
+Kenya
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Mali
+Malta
+Marocco
+Mauritania
+Messico.
+Moldova
+Monaco
+Mongolia
+Myanmar
+Namibia
+Nepal
+Niger
+Nigeria
+
+18 agosto
+13 febbraio
+13 settembre
+7 maggio
+23 aprile
+6 agosto
+7 febbraio
+15 settembre
+8 ottobre
+30 agosto
+10 marzo
+16 maggio
+22 aprile
+5 febbraio
+12 febbraio
+13 settembre
+8 gennaio
+3 gennaio
+18 novembre
+20 gennaio
+25 novembre
+12 agosto
+1° marzo
+1° ottobre
+11 febbraio
+28 gennaio
+21 aprile
+10 dicembre
+29 agosto
+4 luglio
+11 marzo
+18 luglio
+17 aprile
+3 febbraio
+13 marzo
+2 luglio
+29 marzo
+23 marzo
+5 gennaio
+13 giugno
+18 dicembre
+2 ottobre
+8 aprile
+11 marzo
+
+Entrata in vigore
+
 1989
 1989
+1996
+1980
+1997
+1980
+1992
+1982
+1992
+1999
+1992
+1990
 1987
+1980
+1987
+1988
+2002
+2000
+1982
+2000
+1982
+2002
+2004
+2003
+1997
+2003
+1980
+2001
+1989
+2000
+1983
+1994
+1989
+1987
+1998
+1991
+2001
+1987
+1996
+1997
+1990
+1982
+1983
+1985
+
+17 ottobre
+14 maggio
+12 dicembre
+13 aprile
+22 luglio
+13 aprile
+7 maggio
+13 aprile
+6 gennaio
+28 novembre
+8.giugno
+14 agosto
+21 giugno
+13 aprile
+13 aprile
+12 novembre
+8 aprile
+2 aprile
+13 aprile
+19 aprile
+13 aprile
+10 novembre
+30 maggio
+30 dicembre
+12 maggio
+28 aprile
+13 aprile
+9 marzo
+28 ottobre
+2 ottobre
+13 aprile
+16 ottobre
+16 luglio
+13 aprile
+11 giugno
+30 settembre
+27 giugno
+22 maggio
+4 aprile
+11 settembre
+18 marzo
+13 aprile
+13 aprile
+13 aprile
+
+1989
+1989
+1996
+1987
+1997
 1987
 1992
-1987
 1987
 1993
-1990
+1999
 1992
+1990
+1987
+1987
 1987
 1988
+2002
+2000
 1987
+2000
 1987
+2002
+2004
+2003
+1997
+2003
 1987
-1987
-1987
+2002
 1989
-81
+2000
+1987
+1994
+1989
+1987
+1998
+1991
+2001
+1987
+1996
+1997
+1991
+1987
+1987
+1987
+
+73
 
 0.453
 
@@ -6144,252 +6543,291 @@ Stati partecipanti
 
 Ratificazione
 
-Madagascar
-Malta
-Marocco
-Mauritania
-Messico.
-Monaco
-Namibia
-Nepal
-Niger
-Nigeria
 Norvegia
 Nuova Zelanda
 Olanda
+Paesi Bassi
+Antille olandesi
+Aruba
 Pakistan
+Palau
 Panama
 Papuasia-Nuova Guinea
 Paraguay
 Perù
 Polonia
+Qatar
+Regno Unito
+Repubblica Ceca
+Romania
 Russia
 Rwanda
+Saint-Kitts-et-Nevis
+Samoa
 San Vincenzo e Grenadine
+Santa-Lucia
+São Tomé e Príncipe
 Senegal
+Serbia e Montenegro
 Seychelles
-Slovacchia*
+Sierra Leone
+Siria
+Slovacchia
+Slovenia
 Stati Uniti
 Suriname
 Svezia
 Svizzera
+Swaziland
 Togo
 Trinidad e Tobago
 Tunisia
+Turchia
+Ucraina
 Uganda
+Ungheria
 Uruguay
-Vanuatu
-Zimbabwe
+Uzbekistan
 
-11 marzo
-17 aprile
-3 febbraio
-23 settembre
-2 luglio
-23 marzo
-18 dicembre
-2 ottobre
-8 aprile
-11 marzo
 18 dicembre
 10 maggio
 19 aprile
+
+1979
+1989
+1984
+
+13 aprile
+8 agosto
+13 aprile
+
+1987
+1989
+1987
+
+7 aprile
+29 dicembre
 2 luglio
+16 aprile
 28 ottobre
 27 agosto
 1° luglio
 6 ottobre
 12 dicembre
+8 maggio
+28 novembre
+14 aprile
+18 agosto
 5 giugno
 25 giugno
+14 febbraio
+9 novembre
 30 novembre
+9 febbraio
+9 agosto
 29 gennaio
+27 febbraio
 18 novembre
+28 ottobre
+30 aprile
 2 marzo
+24 gennaio
 23 ottobre
 17 agosto
 25 febbraio
 23 febbraio
+26 febbraio
 5 gennaio
 17 maggio
 23 novembre
+23 settembre
+30 dicembre
 18 luglio
+19 aprile
 21 dicembre
-17 luglio
-14 luglio
+10 luglio
 
-Entrata in vigore
-
-1983
-1989
-1987
-1980
-1991
-1987
-1990
-1982
-1983
-1985
-1979
-1989
-1984
+1999
+1994
 1981
+2004
 1983
 1987
 1988
 1982
 1989
-1990
-1987
-1988
-1987
-1982
+2001
+1980
 1993 S
+1994
+1990
+1987
+1994
+2004
+1988
+1999
+2001
+1987
+2002
+1982
+1994
+2003
+1993 S
+2000
 1980
 1981
 1980
 1981
+1997
 1981
 1984
 1982
+1996
+1999
 1991 A
+2005
 1984
-1989
-1981
+1997
 
+6 giugno
+29 marzo
 13 aprile
-16 luglio
-13 aprile
-13 aprile
-30 settembre
-22 maggio
-18 marzo
-13 aprile
-13 aprile
-13 aprile
-13 aprile
-8 agosto
-13 aprile
-13 aprile
+15 luglio
 13 aprile
 26 ottobre
 30 agosto
 13 aprile
 12 marzo
+6 agosto
+13 aprile
+1 gennaio
+16 novembre
 1° gennaio
 24 agosto
+15 maggio
+7 febbraio
 28 febbraio
+10 aprile
+7 novembre
 13 aprile
+28 maggio
 13 aprile
+26 gennaio
+29 luglio
 1° gennaio
+23 aprile
 13 aprile
 13 aprile
 13 aprile
 13 aprile
+27 maggio
 13 aprile
 13 aprile
 13 aprile
+22 dicembre
+29 marzo
 16 ottobre
+18 giugno
 13 aprile
-15 ottobre
-13 aprile
+8 ottobre
 
+1999
+1995
 1987
-1989
-1987
-1987
-1991
-1987
-1991
-1987
-1987
-1987
-1987
-1989
-1987
-1987
+2004
 1987
 1987
 1988
 1987
 1990
-1991
-1987
-1989
-1987
+2001
 1987
 1993
-1987
-1987
-1987
-1987
-1987
-1987
-1987
+1994
 1991
 1987
+1994
+2005
 1989
+1999
+2001
 1987
+2002
+1987
+1995
+2003
+1993
+2000
+1987
+1987
+1987
+1987
+1997
+1987
+1987
+1987
+1996
+2000
+1991
+2005
+1987
+1997
 
-* La Cecoslovacchia aveva approvato l’emendamento il 28 febbraio 1992, con effetto dal 28
-maggio 1992.
+74
 
-82
+Entrata in vigore
 
 0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-Riserve
+Stati partecipanti
+
+Ratificazione
+
+Vanuatu
+Vietnam
+Yemen
+Zimbabwe
+
+17 luglio
+20 gennaio
+5 maggio
+14 luglio
+
+Entrata in vigore
+
+1989
+1994
+1997
+1981
+
+15 ottobre
+20 aprile
+3 agosto
+13 aprile
+
+1989
+1994
+1997
+1987
+
+75
+
+0.453
+
+Protezione della natura e del paesaggio
+
 Allegato I
+
+Riserve
 FAUNA
 Mammalia
-CETACEA
-Phiseteridae
-
-Phiseter macrocephalus = 312
-
-Giappone, Norvegia
-
-Ziphiidae
-
-Berardius bairdii *)
-
-Giappone
-
-Balaenopteridae
-
-Balaenoptera acutorostrata
-– 101*)
-
-Giappone, Norvegia,
-Perù
-
-Balaenoptera borealis *)
-
-Giappone, Norvegia
-
-Balaenoptera edeni *)
-
-Giappone, Perù
-
-Balaenoptera physalus *)
-
-Giappone, Norvegia
-
-Megaptera novaeangliae
-
-San Vincenzo e
-Grenadine
-
-Caperea marginata *)
-
-Perù
-
+CARNIVORA
 Canidae
 
-Canis lupus + 202 *)
+Canis lupus + 202*
 
 Svizzera
 
@@ -6399,55 +6837,21 @@ Ursus arctos isabellinus
 
 Svizzera
 
-Mustelidae
-
-Lutra lutra
-
-Russia
-
 Felidae
 
-Felis caracal + 205 *)
+Felis caracal + 205*
+Felis rubiginosa + 206*
 
 Svizzera
-
-Felis rubiginosa + 206 *)
-
 Svizzera
 
-Acinonyx pibatus
+Catagonus wagneri*
+Pantholops hodgsoni*
 
-Namibia
-
-Loxodonta africana *)
-
-Botswana, Malawi,
-Sudafrica, Zambia,
-Zimbabwe, Namibia
-
-Balaenidae
-CARNIVORA
-
-PROBOSCIDEA
-Elephantidae
-
-83
-
-0.453
-
-Protezione della natura e del paesaggio
-
-ARTIODACTYLA
-Tayassuidae
-Bovidae
-
-Catagonus wagneri *)
-Pantholops hodgsoni *)
-
-Liechtenstein, Svizzera
+Svizzera
 Svizzera
 
-Chlamydotis undulata *)
+Chlamydotis undulata*
 
 Svizzera
 
@@ -6455,32 +6859,33 @@ Caloenas nicobarica
 
 Svizzera
 
-Ara macao *)
+Ara macao*
 
-Liechtenstein, Surinam,
 Svizzera
-
-Chelonia mydas
-
-Cuba, Surinam
-
-Eretmochelys imbricata
-
-Cuba, Giappone, San
-Vincenzo e Grenadine
-
-Dermochelys coriacea
-
-Surinam
 
 Vipera ursinii
 
-Liechtenstein, Svizzera
+Svizzera
 
 Discophus antongilii
 
-Liechtenstein, Svizzera
+Svizzera
 
+Discocactus spp* **
+Melocactus conoideus*
+Melocactus deinacanthus*
+Melocactus glaucescens*
+Melocactus paucispinus*
+
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+
+ARTIODACTYLA
+Tayassuidae
+Bovidae
 Aves
 GRUIFORMES
 Otididae
@@ -6488,141 +6893,112 @@ COLUMBIFORMES
 Columbidae
 Psittaciformes
 Psittacidae
-
 Reptilia
-TESTUDINATA
-Cheloniidae
-
-Dermochelydae
 SERPENTES
 Viperidae
 Amphibia
 ANURA
 Microbylidae
 
-84
+FLORA
+CACTACEA
+
+76
 
 0.453
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
-FLORA
-CACTACEA
-
-Discocactus spp. **)
-
-Liechtenstein, Svizzera
-
-Melocactus conoideus
-Melocactus deinacanthus
-Melocactus glaucescens
-Melocactus paucispinus
-CUPRESSACEAE
-
-Fitz-Roya cupressoidae
-
-Cile
-
 ORCHIDACEAE
 
-Renanthera imschootiana
+*
+**
+
+Renanthera imschootiana*
+Vanda coerulea*
 
 Svizzera
-
-Vanda coerulea
-
 Svizzera
 
-*) Il pertinente grado tassonomico è trattato sul fondamento dell’Allegato II.
-**) Questa riserva non vale tuttavia per la specie Discocactus horstii.
+Il pertinente grado tassonomico è trattato sul fondamento dell’Allegato II.
+Questa riserva non vale tuttavia per la specie Discocactus horstii.
 
-Allegato II
-FAUNA
-Mammalia
-CARNIVORA
-Ursidae
-
-spp.*
-
-Corea (Sud)7
-
-Moschus spp.*- 107
-
-Corea (Sud)8
-
-Pedionomus torquatus
-
-Svizzera
-
-ARTIODACTYLA
-Cervidae
-Aves
-GRUIFORMES
-Pedionomidae
-
-7
-8
-
-Riserva valida per un periodo di tre anni a partire dal 30 giu. 1993.
-Riserva valida per un periodo di tre anni a partire dal 30 giu. 1993.
-
-85
+77
 
 0.453
 
 Protezione della natura e del paesaggio
 
-PSITTACIFORMES
-Psittacidae
+Allegato II
 
-tutte le specie – 110,
-eccettuate:
+Svizezra
+Mediante scritto del 23 dicembre 2004 la Svizzera ha formulato una riserva nei
+confronti della specie Hoodia spp. figurante nell’Allegato II.
+
+FAUNA
+Aves
+GRUIFORMES
+Pedionomidae
+
+Pedionomus torquatus
+
+Svizzera
+
+tutte le specie – 110, eccettuate:
 Agapornis spp.
-
-Liechtenstein, Svizzera
-
 Amazona aestiva
 Amazona ochrocephala
 Aratinga spp.*
 Cacatua galerita
 Cyanoliseus patagonus
-
-Liechtenstein (ad eccezione di byroni), Svizzera
-
 Eolophus roseicapillus
-
-Liechtenstein, Svizzera
-
 Myiopsitta monachus
 Nandayus nenday
 Platycercus eximius
 Poicephalus senegalus
 Psittacula cyanocephala
 Pyrrhura spp.*
-APODIFORMES
-Trochilidae
+
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
+Svizzera
 
 Trochilidae spp.*
 
-Liechtenstein, Svizzera
+Svizzera
 
 Podarcis lilfordi
-
-Liechtenstein, Svizzera
-
 Podarcis pityusensis
 
-Liechtenstein, Svizzera
+Svizzera
+Svizzera
 
 Dendrobates spp.
-
-Liechtenstein, Svizzera
-
 Phillobates spp.
 
-Liechtenstein, Svizzera
+Svizzera
+Svizzera
 
+Caecobarbus geertsi
+
+Svizzera
+
+PSITTACIFORMES
+Psittacidae
+
+APODIFORMES
+Trochilidae
 Reptilia
 SAURIA
 Lacertidae
@@ -6630,137 +7006,34 @@ Lacertidae
 Amphibia
 ANURA
 Denrobatidae
-
-86
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione - Conv.
-
-0.453
-
 Pisces
 CYPRINIFORMES
 Cyprinidae
 
-Caecobarbus geertsi
-
-Liechtenstein, Svizzera
-
-Taxus wallichiana
-= 436 # 8
-
-Liechtenstein, Svizzera
-
-FLORA
-Taxaceae
-
-Allegato III
-Francia
-Con nota del 22 febbraio 1990, il Governo francese ha formulato una riserva riguardo all’inserimento, proposto dall’India, di talune specie nell’Allegato III (RU
-1989 1107):
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Vulpes vulpes pusilla
-Mustela erminea
-Germania
-Il 23 aprile 1990 il Governo della Repubblica federale di Germania ha comunicato
-di ritirare la propria riserva concernente l’inserimento di nuove specie nell’Allegato
-III proposto dall’India ad eccezione delle specie seguenti (RU 1989 1107):
-Vulpes vulpes pusilla
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Mustela erminea
-Gran Bretagna
-Il 25 maggio 1990 il Governo britannico ha comunicato di ritirare la propria riserva
-concernente l’inserimento di nuove specie nell’Allegato III proposto dall’India ad
-eccezione delle specie seguenti (RU 1989 1107):
-
-87
+78
 
 0.453
-
-Protezione della natura e del paesaggio
-
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Vulpes vulpes pusilla
-Mustela erminea
-Italia
-Il 1° marzo e il 2 maggio 1990 il Governo italiano ha comunicato di ritirare la propria riserva concernente l’inserimento di nuove specie nell’Allegato III proposto
-dall’India ad eccezione delle specie seguenti (RU 1989 1107):
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Vulpes vulpes pusilla
-Mustela erminea
-Liechtenstein
-Con nota del 26 febbraio 1987, il Liechtenstein ha formulato una riserva sulla specie
-Psittacula krameri (Allegato III/Ghana). Tale riserva ha effetto dal 20 marzo 1987.
-Con nota del 17 marzo 1989 il Principato del Liechtenstein ha formulato le seguenti
-riserve riguardo all’inserimento, proposto dall’India, di talune specie nell’Allegato
-III:
-Canis aureus
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Vulpes vulpes pusilla
-Martes foina intermedia
-Mustela altaica
-Mustela erminea
-Mustela kathiah
-Mustela sibirica
-Lussemburgo
-Il 18 aprile 1990 il Governo del Lussemburgo ha comunicato di ritirare la propria riserva concernente l’inserimento di nuove specie nell’Allegato III proposto dall’India
-ad eccezione delle specie seguenti (RU 1989 1107):
-Vulpes vulpes pusilla
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Mustela erminea
-
-88
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione - Conv.
 
+FLORA
+Taxaceae
+
+Taxus wallichiana = 436 # 8
+
+Svizzera
+
+79
+
 0.453
 
-Olanda
-Con nota del 9 gennaio 1991, il Governo olandese ha comunicato che ritirerà la sua
-riserva riguardo all’iscrizione di nuove specie all’Allegato III proposta dall’India e
-dalla Colombia (RU 1989 1107), ad eccezione delle specie seguenti:
-Vulpes vulpes pusilla
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Mustela erminea
-Portogallo
-Il 3 agosto 1990 il Portogallo ha comunicato di ritirare la propria riserva concernente l’inserimento di nuove specie nell’Allegato III proposto dall’India e dalla Colombia ad eccezione delle specie seguenti (RU 1989 1107):
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Vulpes vulpes pusilla
-Mustela erminea
-Spagna
-Con nota del 24 maggio 1989, la Spagna ha formulato una riserva riguardo all’inserimento, proposto dall’India e dalla Colombia, di talune specie nell’Allegato III (RU
-1989 1107):
-Vulpes vulpes pusilla
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Mustela erminea
+Protezione della natura e del paesaggio
+
+Allegato III
+
 Svizzera
 Con nota del 26 febbraio 1987, la Svizzera ha formulato una riserva sulla specie
 Psittacula krameri (Allegato III/Ghana). Tale riserva ha effetto dal 20 marzo 1987.
-Con nota del 17 marzo 1989 il Governo svizzero ha formulato le seguenti riserve riguardo all’inserimento, proposto dall’India, di talune specie nell’Allegato III:
-Canis aureus
-Vulpes vulpes griffithi
-Vulpes vulpes montana
-Vulpes vulpes pusilla
-Martes foina intermedia
-Mustela altaica
-89
 
-0.453
-
-Mustela erminea
-Mustela kathiah
-Mustela sibirica
-
-90
-
-Protezione della natura e del paesaggio
+80
