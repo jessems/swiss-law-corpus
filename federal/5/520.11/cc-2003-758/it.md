@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20040101-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione civile
 520.11
 
 (OPCi)
-del 5 dicembre 2003 (Stato 30 dicembre 2003)
+del 5 dicembre 2003 (Stato 17 maggio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -125,9 +125,6 @@ nabile agli importi fissati nell’esercito. Il Dipartimento determina le funzio
 e il soldo.
 3 Un periodo di servizio di almeno otto ore dà diritto al soldo. I militi prosciolti
 anticipatamente dal servizio hanno diritto al soldo fino al giorno del proscioglimento.
-4 Il soldo per prestazioni periodiche di servizio di almeno due ore consecutive è
-
-pagato in occasione dell’ultima prestazione durante l’anno civile. Ogni periodo di
 
 2
 
@@ -135,6 +132,9 @@ pagato in occasione dell’ultima prestazione durante l’anno civile. Ogni peri
 
 Ordinanza
 
+4 Il soldo per prestazioni periodiche di servizio di almeno due ore consecutive è
+
+pagato in occasione dell’ultima prestazione durante l’anno civile. Ogni periodo di
 otto ore o una rimanenza di almeno due ore danno diritto a un soldo giornaliero
 completo.
 5 I militi che beneficiano del congedo secondo l’articolo 10 e quelli congedati per il
@@ -185,16 +185,17 @@ Differimento del servizio
 in servizio, inoltrare all’autorità responsabile della convocazione una domanda
 scritta di differimento della prestazione di servizio. La domanda deve essere motivata. Non vi è diritto al differimento.
 2 L’autorità responsabile della convocazione decide in merito alla domanda.
-3 Fintanto che il differimento non è stato accordato, permane l’obbligo di entrare in
-
-servizio.
 
 3
 
 520.11
-Art. 10
 
 Protezione della popolazione e protezione civile
+
+3 Fintanto che il differimento non è stato accordato, permane l’obbligo di entrare in
+
+servizio.
+Art. 10
 
 Congedo
 
@@ -247,16 +248,17 @@ Esso emana le rispettive istruzioni.
 
 Confederazione.
 3 Il materiale finanziato e fornito dall’Ufficio federale è di proprietà del destinatario.
-4 L’Ufficio
-
-federale può prendere accordi con tutti o alcuni Cantoni in merito
-all’assunzione di compiti di competenza dei Cantoni.
 
 4
 
 520.11
 
 Ordinanza
+
+4 L’Ufficio
+
+federale può prendere accordi con tutti o alcuni Cantoni in merito
+all’assunzione di compiti di competenza dei Cantoni.
 
 5 L’Ufficio federale procura e amministra, giusta l’articolo 43 della legge, il materia-
 
@@ -322,7 +324,6 @@ cinque percento il costo totale della costruzione, il numero dei posti protetti 
 proporzionalmente ridotto. Se, di conseguenza, il loro numero scende al di sotto di
 cinque, il proprietario dell’immobile deve versare contributi sostitutivi secondo
 l’articolo 47 capoverso 2 della legge.
-
 5
 
 520.11
@@ -570,6 +571,10 @@ dali protetti e nei centri sanitari protetti per almeno lo 0,6 % della popolazio
 2 Su richiesta dei Cantoni, la Confederazione può aumentare i sussidi per ospedali
 
 protetti e centri sanitari protetti fino a coprire al massimo lo 0,8 % della popolazione.
+3 In casi debitamente motivati, segnatamente quando è necessario a causa della
+
+suddivisione amministrativa del Cantone oppure della situazione topografica o
+logistica dell’oggetto, la Confederazione può erogare sussidi per un tasso di copertura superiore allo 0,8 % della popolazione.3
 Art. 32
 
 Impianti di protezione combinati per i governi cantonali
@@ -591,6 +596,8 @@ protezione.
 
 3 Esso può rifiutare di assumere una parte o la totalità delle spese suppletive se:
 
+3
+
 a.
 
 la domanda per l’assunzione delle spese suppletive contiene indicazioni errate o incomplete;
@@ -604,7 +611,15 @@ c.
 per lo stesso oggetto è già stato richiesto e approvato un indennizzo in base
 ad un’altra norma di legge;
 
+Introdotto dall’art. 15 dell’O del 27 apr. 2005 sul servizio sanitario coordinato, in vigore
+dal 1° giu. 2005 (RS 501.31).
+
+9
+
+520.11
 d.
+
+Protezione della popolazione e protezione civile
 
 le condizioni non sono state rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
@@ -613,13 +628,6 @@ mediante decisione passata in giudicato.
 
 rale è tenuto a motivare la sua decisione. Contro tale decisione può essere fatta
 opposizione entro trenta giorni dalla notifica.
-
-9
-
-520.11
-
-Protezione della popolazione e protezione civile
-
 5 Se, in caso di opposizione, mantiene il rifiuto di assumere una parte o la totalità
 
 delle spese suppletive, l’Ufficio federale emana una nuova decisione motivata e
@@ -666,6 +674,8 @@ prontezza operativa degli impianti di protezione in caso di conflitto armato.
 forfettario può essere tenuto in sospeso fintanto che non sono stati eliminati.
 3 L’Ufficio federale può rifiutare di versare i sussidi forfettari se:
 
+10
+
 a.
 
 il Cantone non adempie i suoi doveri secondo l’articolo 35;
@@ -679,18 +689,16 @@ c.
 le condizioni non vengono rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
+520.11
+
+Ordinanza
+
 4 Se rifiuta di versare i sussidi forfettari, l’Ufficio federale è tenuto a motivare la sua
 
 decisione. Contro il rifiuto di versare il sussidio forfettario può essere fatta opposizione entro trenta giorni dalla notifica.
 5 Se, in caso di opposizione, mantiene il rifiuto di versare il sussidio forfettario,
 
 l’Ufficio federale emana una nuova decisione motivata e indicante i rimedi giuridici.
-
-10
-
-520.11
-
-Ordinanza
 
 Sezione 3: Disposizioni comuni
 Art. 37
@@ -773,7 +781,6 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-3
 4
 5
 6
@@ -782,51 +789,52 @@ Sono abrogate:
 9
 10
 11
+12
 
 12
 
 a.
 
-l’ordinanza del 19 ottobre 19943 sulla protezione civile;
+l’ordinanza del 19 ottobre 19944 sulla protezione civile;
 
 b.
 
-l’ordinanza del 29 novembre 19964 concernente il personale di riserva della
+l’ordinanza del 29 novembre 19965 concernente il personale di riserva della
 protezione civile;
 
 c.
 
-l’ordinanza del 19 ottobre 19945 concernente il calcolo forfettario dei sussidi
+l’ordinanza del 19 ottobre 19946 concernente il calcolo forfettario dei sussidi
 federali per la protezione civile;
 
 d.
 
-l’ordinanza del 27 novembre 19786 sull’edilizia di protezione civile;
+l’ordinanza del 27 novembre 19787 sull’edilizia di protezione civile;
 
 e.
 
-l’ordinanza del 19 ottobre 19947 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
+l’ordinanza del 19 ottobre 19948 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
 
 f.
 
-l’ordinanza del 19 ottobre 19948 concernente le classi di funzione e il soldo
+l’ordinanza del 19 ottobre 19949 concernente le classi di funzione e il soldo
 nella protezione civile;
 
 g.
 
-l’ordinanza del 19 ottobre 19949 sui controlli nella protezione civile;
+l’ordinanza del 19 ottobre 199410 sui controlli nella protezione civile;
 
 h.
 
-l’ordinanza del 19 ottobre 199410 concernente l’esonero dal servizio di protezione civile;
+l’ordinanza del 19 ottobre 199411 concernente l’esonero dal servizio di protezione civile;
 
 i.
 
-l’ordinanza del 19 ottobre 199411 sull’elenco del materiale della protezione
+l’ordinanza del 19 ottobre 199412 sull’elenco del materiale della protezione
 civile.
 
-[RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1, 2002
-723 all. 2 n. 6]
+[RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,
+2002 723 all. 2 n. 6]
 [RU 1997 199, 1999 1380]
 [RU 1994 2739, 1996 208 art. 3 lett. a, 1998 2831]
 [RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
