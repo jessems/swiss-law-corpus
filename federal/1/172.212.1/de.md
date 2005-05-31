@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050101-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 28. Dezember 2004)
+vom 28. Juni 2000 (Stand am 3. Mai 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -314,10 +314,7 @@ c.
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse im
 Kulturbereich und beaufsichtigt und koordiniert ihren Vollzug.
 
-d.
-
-Es regelt den internationalen Kulturgütertransfer.
-
+d.8 Es regelt den Kulturgütertransfer und führt die Fachstelle.
 e.
 
 Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung,
@@ -327,7 +324,7 @@ Erschliessung und Vermittlung von Kulturgut dienen.
 
 a.
 
-...8
+...9
 
 b.
 
@@ -363,6 +360,7 @@ das Archivwesen auf nationaler und internationaler Ebene fördern.
 3 Zur Verfolgung dieser Ziele nimmt das BAR folgende Funktionen wahr:
 
 8
+9
 
 a.
 
@@ -387,7 +385,8 @@ e.
 
 Es erschliesst das Archivgut, wertet es aus und vermittelt den Benutzerinnen
 und Benutzern den Zugang zu den Archiven.
-
+Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft
+seit 1. Juni 2005 (SR 444.11).
 Aufgehoben durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5255).
 
 5
@@ -449,10 +448,10 @@ Bundesamt für Gesundheit
 
 Gesundheit, für die nationale Gesundheitspolitik, für die Mitarbeit der Schweiz in
 der internationalen Gesundheitspolitik, für die soziale Sicherheit in den Bereichen
-Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.9
+Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.10
 2 Das BAG verfolgt insbesondere folgende Ziele:
 
-9
+10
 
 6
 
@@ -482,9 +481,9 @@ Organisationsverordnung für das EDI
 
 172.212.1
 
-e.10 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall
+e.11 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall
 gewährleisten und nachhaltig weiterentwickeln;
-f.11 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
+f.12 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
 Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
 3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
 
@@ -493,7 +492,7 @@ a.
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
 das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit
 gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und
-koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:12
+koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:13
 1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder
 bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 2. Strahlenschutz,
@@ -501,12 +500,12 @@ bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 4. Umgang mit Lebensmitteln unter Vorbehalt der Zuständigkeit des Bundesamtes für Veterinärwesen (BVET) sowie mit Heilmitteln, Betäubungsmitteln, Organismen, Chemikalien und Gegenständen, welche die
 Gesundheit gefährden können,
 5. Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen,
-6.13 Kranken- und Unfallversicherung.
+6.14 Kranken- und Unfallversicherung.
 
-b.14 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken- und
+b.15 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken- und
 Unfallversicherung und der Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen.
-c.15 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
-d.16 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
+c.16 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
+d.17 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
 e.
 
 Es überprüft die Wirkung Rechtsetzender und anderer Massnahmen auf die
@@ -523,13 +522,13 @@ Bundesamt für Statistik
 1 Das Bundesamt für Statistik (BFS) ist die Fachbehörde für die amtliche Statistik in
 
 der Schweiz.
-10
 11
 12
 13
 14
 15
 16
+17
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
@@ -602,11 +601,11 @@ Bundesamt für Sozialversicherung
 Sicherheit.
 2 Das BSV verfolgt insbesondere folgende Ziele:
 
-a.17 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von
+a.18 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von
 Wehr-, Zivildienst- und Zivilschutzpflichtigen.
 
-17
 18
+19
 
 8
 
@@ -621,7 +620,7 @@ die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen un
 
 d.
 
-...18
+...19
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
@@ -665,7 +664,7 @@ tärversicherungswesen.
 
 a.
 
-den Versicherungsschutz gemäss Bundesgesetz vom 19. Juni 199219 über die
+den Versicherungsschutz gemäss Bundesgesetz vom 19. Juni 199220 über die
 Militärversicherung gewährleisten;
 
 b.
@@ -685,10 +684,10 @@ analysiert deren Auswirkungen regelmässig.
 
 c.
 
-...20
-
 ...21
-Art. 1322
+
+...22
+Art. 1323
 
 Staatssekretariat für Bildung und Forschung (SBF)
 
@@ -697,10 +696,10 @@ Staatssekretariat für Bildung und Forschung (SBF)
 Bundes für national und international ausgerichtete Fragen der allgemeinen und der
 universitären Bildung, der Forschung sowie der Raumfahrt. In seinem Zuständig-
 
-19
 20
 21
 22
+23
 
 SR 833.1
 Aufgehoben durch Ziff. I der V vom 25. Juni 2003 (AS 2003 1879).
@@ -798,17 +797,17 @@ Es besorgt die Anerkennung kantonaler und ausländischer gymnasialer
 Maturitäten, führt die eidgenössischen Maturitätsprüfungen durch und
 gewährt Ausbildungsbeihilfen.
 
-Art. 14–1523
+Art. 14–1524
 
 3. Kapitel:
 Verwaltungseinheiten der dezentralen Bundesverwaltung
-Art. 1624
+Art. 1625
 
 ETH-Bereich
 
 Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt
 bei der Vorbereitung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
-Art. 16a25
+Art. 16a26
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
@@ -817,7 +816,7 @@ Swissmedic, Schweizerisches Heilmittelinstitut
 für die Zulassung, für die Herstellungs- und Qualitätskontrolle sowie für die Marktüberwachung der Heilmittel. Das Institut ist dem Departement unterstellt.
 2 Aufgaben, Leistungsauftrag und -vereinbarung, Organisation und Zuständigkeiten
 
-des Instituts sind im Heilmittelgesetz vom 15. Dezember 200026 und in der Organisationsverordnung vom 28. September 200127 für das Schweizerische Heilmittelinstitut geregelt.
+des Instituts sind im Heilmittelgesetz vom 15. Dezember 200027 und in der Organisationsverordnung vom 28. September 200128 für das Schweizerische Heilmittelinstitut geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 17
@@ -825,11 +824,11 @@ Art. 17
 Geschäftsordnung
 
 Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
-23
 24
 25
 26
 27
+28
 
 Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4123).
@@ -849,22 +848,22 @@ Bundeskanzlei und eidgenössische Departemente
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198828 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198829 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Verordnung vom 9. Mai 197929 über die Aufgaben der Departemente,
+1. Verordnung vom 9. Mai 197930 über die Aufgaben der Departemente,
 Gruppen und Ämter
 3. Abschnitt (Art. 4 und 5)
 Aufgehoben
-2. Delegationsverordnung vom 28. März 199030
+2. Delegationsverordnung vom 28. März 199031
 2. Abschnitt (Art. 5–8)
 Aufgehoben
 3. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199831
+vom 25. November 199832
 Anhang
 ...
 Art. 20
@@ -873,11 +872,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-28
 29
-
 30
+
 31
+32
 
 12
 

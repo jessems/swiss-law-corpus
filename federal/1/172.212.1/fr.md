@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050101-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 28 décembre 2004)
+du 28 juin 2000 (Etat le 3 mai 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -310,17 +310,14 @@ c.
 participer à la préparation et à l’élaboration des actes normatifs relevant du
 domaine culturel, en surveiller et coordonner l’exécution;
 
-d.
-
-réglementer le transfert des biens culturels;
-
 RS 151.1
 
 Organisation du Département fédéral de l’intérieur
 
-e.
-
 172.212.1
+
+d.8 réglementer le transfert des biens culturels et gérer le service spécialisé;
+e.
 
 gérer et encourager les institutions qui ont pour mission de collecter, conserver, exploiter ou rendre accessibles les biens culturels.
 
@@ -328,7 +325,7 @@ gérer et encourager les institutions qui ont pour mission de collecter, conserv
 
 a.
 
-...8
+...9
 
 b.
 
@@ -395,21 +392,25 @@ Office fédéral de météorologie et de climatologie (MétéoSuisse)
 compétente pour les domaines météorologique et climatologique.
 2 Il poursuit notamment les objectifs suivants:
 
-a.
-
 8
+9
 
-saisir en permanence, sur l’ensemble du territoire suisse, les données météorologiques et climatologiques ainsi que les informations climatiques ayant
-trait à la composition de l’atmosphère;
-
-Abrogée par le ch. I de l'O du 10 déc. 2004 (RO 2004 5255).
+Nouvelle teneur selon l’art. 28 de l’O du 13 avril 2005 sur le transfert des biens culturels,
+en vigueur depuis le 1er juin 2005 (RS 444.11).
+Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5255).
 
 5
 
 172.212.1
-b.
 
 Chancellerie fédérale et départements
+
+a.
+
+saisir en permanence, sur l’ensemble du territoire suisse, les données météorologiques et climatologiques ainsi que les informations climatiques ayant
+trait à la composition de l’atmosphère;
+
+b.
 
 fournir des prestations tenant compte des besoins des régions géographiques
 et linguistiques et collaborer avec les autres services fédéraux ainsi qu’avec
@@ -447,8 +448,13 @@ Office fédéral de la santé publique
 1 L’Office fédéral de la santé publique (OFSP) est l’autorité compétente en matière
 
 de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé, de la sécurité sociale dans
-le domaine de la maladie et des accidents et des domaines de la protection des consommateurs qui lui ont été délégués.9
+le domaine de la maladie et des accidents et des domaines de la protection des consommateurs qui lui ont été délégués.10
 2 Il poursuit notamment les objectifs suivants:
+
+10
+11
+
+6
 
 a.
 
@@ -469,25 +475,20 @@ d.
 
 protéger les consommateurs contre les fraudes dans son domaine d’activité;
 
-e.10 garantir et développer durablement la sécurité sociale en ce qui concerne les
+e.11
+
+garantir et développer durablement la sécurité sociale en ce qui concerne les
 conséquences de la maladie et des accidents;
-f.11 garantir à l’ensemble de la population l’accès à des soins médicaux complets
-et de bonne qualité, à des coûts qui restent supportables.
-
-9
-10
-11
-
-6
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 
 Organisation du Département fédéral de l’intérieur
 
 172.212.1
 
+f.12 garantir à l’ensemble de la population l’accès à des soins médicaux complets
+et de bonne qualité, à des coûts qui restent supportables.
 3 Dans ce cadre, l’OFSP exerce les fonctions suivantes:
 
 a.
@@ -495,7 +496,7 @@ a.
 participer à la préparation et à l’élaboration des actes normatifs concernant la
 santé publique et la sécurité sociale pour ce qui est des conséquences de la
 maladie et des accidents; surveiller et coordonner leur exécution, notamment
-dans les domaines suivants:12
+dans les domaines suivants:13
 1. la lutte contre les maladies transmissibles, les maladies très répandues
 ou particulièrement dangereuses, et plus particulièrement la prévention
 des dépendances ainsi que les mesures de surveillance dans ce domaine,
@@ -505,16 +506,16 @@ des dépendances ainsi que les mesures de surveillance dans ce domaine,
 de constituer un danger pour la santé,
 5. la formation, la formation postgrade et la formation continue dans les
 filières médicales universitaires,
-6.13 assurance-maladie et assurance-accidents;
+6.14 assurance-maladie et assurance-accidents;
 
-b.14 piloter la recherche dans le domaine sanitaire, dans les domaines de
+b.15 piloter la recherche dans le domaine sanitaire, dans les domaines de
 l’assurance-maladie et de l’assurance-accidents, et dans les domaines de la
 formation, de la formation postgrade et de la formation continue dans les
 filières médicales universitaires;
-c.15 participer au pilotage de processus importants en matière de politique de la
+c.16 participer au pilotage de processus importants en matière de politique de la
 santé et de politique sociale et à l’élaboration des bases nécessaires à cet
 égard;
-d.16 fournir des informations sur la protection de la santé, des assurés et des consommateurs;
+d.17 fournir des informations sur la protection de la santé, des assurés et des consommateurs;
 e.
 
 étudier les effets des mesures législatives et autres sur la santé;
@@ -533,17 +534,14 @@ tistique officielle suisse.
 2 Il poursuit notamment les objectifs suivants de manière indépendante sur le plan
 
 technique et selon des principes scientifiques:
-a.
-
 12
 13
 14
 15
 16
+17
 
-produire et diffuser des résultats statistiques représentatifs sur l’état et
-l’évolution de la population, de l’économie, de la société, de l’espace et de
-l’environnement en Suisse;
+Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
@@ -555,6 +553,12 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 172.212.1
 
 Chancellerie fédérale et départements
+
+a.
+
+produire et diffuser des résultats statistiques représentatifs sur l’état et
+l’évolution de la population, de l’économie, de la société, de l’espace et de
+l’environnement en Suisse;
 
 b.
 
@@ -605,9 +609,15 @@ matière de sécurité sociale.
 
 2 Il poursuit notamment les objectifs suivants:
 
-a.17 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
+a.18 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
 gain des personnes devant effectuer le service militaire, le service civil ou la
 protection civile.
+
+18
+19
+
+8
+
 b.
 
 développer durablement les assurances sociales en tenant compte de la conjoncture économique et sociale et de son évolution;
@@ -619,23 +629,11 @@ jeunes et de la maternité;
 
 d.
 
-...18
+...19
 
 e.
 
 s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
-
-3 Dans ce cadre, l’OFAS exerce les fonctions suivantes:
-
-a.
-
-17
-18
-
-8
-
-préparer les décisions visant à assurer une politique cohérente des assurances
-sociales dans les domaines relevant de sa compétence et les mettre en œuvre;
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Abrogée par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
@@ -643,6 +641,13 @@ Abrogée par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Organisation du Département fédéral de l’intérieur
 
 172.212.1
+
+3 Dans ce cadre, l’OFAS exerce les fonctions suivantes:
+
+a.
+
+préparer les décisions visant à assurer une politique cohérente des assurances
+sociales dans les domaines relevant de sa compétence et les mettre en œuvre;
 
 b.
 
@@ -673,7 +678,7 @@ matière d’assurance militaire.
 a.
 
 garantir la couverture d’assurance prévue par la loi fédérale du 19 juin 1992
-sur l’assurance militaire19;
+sur l’assurance militaire20;
 
 b.
 
@@ -692,10 +697,10 @@ effets de celle-ci.
 
 c.
 
-...20
-
 ...21
-Art. 1322
+
+...22
+Art. 1323
 
 Secrétariat d’Etat à l’éducation et à la recherche (SER)
 
@@ -706,13 +711,10 @@ l’éducation en général et de la formation universitaire, de la recherche et
 spatial. Dans ses domaines de compétence, il coopère étroitement avec les autres
 services fédéraux, notamment l’Office fédéral de la formation professionnelle et de
 la technologie (OFFT).
-2 Le Secrétariat d’Etat est dirigé par le Secrétaire d’Etat.
-3 Le domaine des EPF (art. 16) est rattaché au SER.
-4 Le SER poursuit notamment les objectifs suivants:
-19
 20
 21
 22
+23
 
 RS 833.1
 Abrogée par le ch. I de l’O du 25 juin 2003 (RO 2003 1879).
@@ -725,6 +727,10 @@ Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1
 172.212.1
 
 Chancellerie fédérale et départements
+
+2 Le Secrétariat d’Etat est dirigé par le Secrétaire d’Etat.
+3 Le domaine des EPF (art. 16) est rattaché au SER.
+4 Le SER poursuit notamment les objectifs suivants:
 
 a.
 
@@ -791,33 +797,33 @@ e.
 il sert d’interlocuteur aux institutions scientifiques nationales pour les questions relevant de sa compétence et entretient, notamment dans le domaine
 spatial, les contacts avec l’industrie et les utilisateurs;
 
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
+
 f.
 
 il soutient les universités cantonales, les instituts et les projets universitaires
 ainsi que les institutions chargées d’encourager la recherche, les établissements de recherche et les services scientifiques auxiliaires;
 
-Organisation du Département fédéral de l’intérieur
-
 g.
-
-172.212.1
 
 il assure la reconnaissance des certificats de maturité gymnasiale cantonaux
 et étrangers, organise les examens fédéraux de maturité et octroie des subsides de formation.
 
-Art. 14 et 1523
+Art. 14 et 1524
 
 Chapitre 3
 
 Unités de l’administration fédérale décentralisée
 
-Art. 1624
+Art. 1625
 
 Domaine des EPF
 
 Le domaine des EPF participe à la politique fédérale de l’enseignement supérieur, de
 la recherche et de la technologie.
-Art. 16a25
+Art. 16a26
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
@@ -830,8 +836,8 @@ est subordonné au département.
 
 2 Les tâches, le mandat et le contrat de prestations, l’organisation et les compétences
 
-de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques26 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
-suisse des produits thérapeutiques27.
+de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques27 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
+suisse des produits thérapeutiques28.
 
 Chapitre 4
 
@@ -847,14 +853,13 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes28 est abrogée.
-
-23
+hommes29 est abrogée.
 24
 25
 26
 27
 28
+29
 
 Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
@@ -876,14 +881,14 @@ Modification du droit en vigueur
 
 Les actes législatifs ci-dessous sont modifiés comme suit:
 1. Ordonnance du 9 mai 1979 réglant les tâches des départements,
-des groupements et des offices29
+des groupements et des offices30
 Section 3 (art. 4 et 5)
 Abrogée
-2. Ordonnance du 28 mars 1990 sur la délégation de compétences30
+2. Ordonnance du 28 mars 1990 sur la délégation de compétences31
 Section 2 (art. 5 à 8)
 Abrogée
 3. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration31
+de l’administration32
 Annexe
 ...
 Art. 20
@@ -892,10 +897,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-29
-
 30
+
 31
+32
 
 12
 
