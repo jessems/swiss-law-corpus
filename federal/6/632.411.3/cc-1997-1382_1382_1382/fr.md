@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20041201-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 30 novembre 2004)
+du 28 mai 1997 (Etat le 7 juin 2005)
 
 Le Conseil fédéral suisse,
-vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1;
+vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1,
 vu les art. 4 et 5 de la loi fédérale du 25 juin 1982
 sur les mesures économiques extérieures2,
 arrête:
@@ -27,8 +27,10 @@ Principe et champ d’application
 
 1 Sur territoire suisse, les preuves d’origine doivent être établies conformément aux
 
-dispositions des accords internationaux cités en annexe et de l’ordonnance du
-17 avril 19963 relative aux règles d’origine.
+dispositions des accords internationaux cités à l’art. 1 de l’ordonnance du 8 mars
+2002 sur le libre-échange3, à l’annexe 1 de l’ordonnance du 27 juin 1995 sur les
+droits de douane applicables aux marchandises dans le trafic avec les Etats ayant
+conclu des accords de libre-échange (excepté la CE et l’AELE)4 et dans l’ordonnance du 17 avril 1996 relative aux règles d’origine5.6
 2 Le territoire suisse comprend le territoire de la Confédération et les enclaves doua-
 
 nières étrangères.
@@ -65,7 +67,13 @@ RS 631.0
 2
 RS 946.201
 3
+RS 632.421.0
+4
+RS 632.319
+5
 RS 946.39
+6
+Nouvelle teneur selon le ch. I de l'O du 11 mai 2005 (RO 2005 2289).
 
 1
 
@@ -167,7 +175,7 @@ Emoluments
 
 1 L’administration des douanes perçoit, pour les tâches effectuées en exécution de la
 
-présente ordonnance, les taxes prévues par l’ordonnance du 22 août 19844 sur les
+présente ordonnance, les taxes prévues par l’ordonnance du 22 août 19847 sur les
 taxes de l’administration des douanes.
 2 Les chambres de commerce perçoivent, pour les prestations fournies en exécution
 
@@ -179,7 +187,7 @@ Infractions
 
 1 Est puni d’une amende de 40 000 francs au plus celui qui:
 
-4
+7
 
 a.
 
@@ -222,7 +230,7 @@ subséquent.
 
 2 Les infractions sont poursuivies et jugées par l’administration des douanes confor-
 
-mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif5.
+mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif8.
 3 La prescription de la poursuite est régie par l’art. 11, al. 2, de la loi fédérale
 
 du 22 mars 1974 sur le droit pénal administratif.
@@ -235,12 +243,12 @@ Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 avril 19736 sur l’établissement des preuves d’origine est abrogée.
+L’ordonnance du 18 avril 19739 sur l’établissement des preuves d’origine est abrogée.
 Art. 14
 
 Modification du droit en vigueur
 
-L’annexe (tarif des taxes) de l’ordonnance du 22 août 19847 sur les taxes de l’administration des douanes est modifiée comme suit:
+L’annexe (tarif des taxes) de l’ordonnance du 22 août 198410 sur les taxes de l’administration des douanes est modifiée comme suit:
 Chiffres 103 et 104
 ...
 Art. 15
@@ -249,10 +257,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997.
 
-5
-6
+8
+9
 
-7
+10
 
 4
 
@@ -265,179 +273,16 @@ RS 631.152.1. La modification mentionnée ci-dessous est insérée dans ladite o
 Etablissement des preuves d'origine
 
 632.411.3
-Annexe8
-(art. 1)
+Annexe11
 
-Listes des accords internationaux
-
-8
-9
-10
 11
-12
-13
-14
-15
-16
-17
-18
-19
 
-a.
-
-Convention du 4 janvier 1960 instituant l’Association Européenne de LibreEchange (AELE); Annexe B à la convention9;
-
-b.
-
-Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté
-économique européenne10; Protocole n° 3 à l’accord11;
-
-c.
-
-Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie; Protocole B à l’accord12;
-
-d.
-
-Accord du 17 septembre 1992 entre les Etats de l’AELE et Israël; Protocole B à l’accord13;
-
-e.
-
-Accord du 10 décembre 1992 entre les Etats de l’AELE et la Roumanie; Protocole B à l’accord14;
-
-f.
-
-Accord du 29 mars 1993 entre les Etats de l’AELE et la République de Bulgarie; Protocole B à l’accord15;
-
-g.
-
-Accord du 12 janvier 1994 entre les Gouvernements de la Suisse, du Danemark et des Iles Féroé, sur le libre-échange entre la Suisse et les Iles Féroé;
-Protocole n° 3 à l’accord16;
-
-h.
-
-Accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du Maroc;
-Protocole B à l’accord17;
-
-i.
-
-Arrangement du 19 juin 1997 sous forme d’un échange de lettres entre la
-Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles; Annexe III à l’arrangement18;
-
-j.
-
-Accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
-l’OLP agissant pour le compte de l’Autorité palestinienne; Protocole B à
-l’accord19;
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er déc. 2004
-(RO 2004 4703).
-RS 0.632.31
-RS 0.632.401
-RS 0.632.401.3
-RS 0.632.317.631
-RS 0.632.314.491
-RS 0.632.316.631
-RS 0.632.312.141
-RS 0.632.313.141
-RS 0.632.315.491
-RS 0.632.315.491
-FF 1999 1144
+Abrogée par le ch. II de l'O du 11 mai 2005 (RO 2005 2289).
 
 5
 
 632.411.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-k.
-
-Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre
-la Confédération suisse et l’Autorité palestinienne relatif au commerce des
-produits agricoles; Annexe III à l’arrangement20;
-
-l.
-
-Accord de libre-échange du 27 novembre 2000 entre les Etats de l’AELE et
-les Etats-Unis du Mexique; Annexe I à l’accord21;
-
-m. Accord agricole du 27 novembre 2000 entre la Confédération suisse et les
-Etats-Unis du Mexique; Annexe III à l’accord22;
-
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-
 6
 
-n.
-
-Accord du 21 juin 2001 entre les Etats de l’AELE et la République de Croatie; Annexe III à l’accord23;
-
-o.
-
-Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
-Confédération suisse et la République de Croatie relatif au commerce des
-produits agricoles; Annexe III à l’arrangement24;
-
-p.
-
-Accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de Jordanie; Protocole B à l’accord25;
-
-q.
-
-Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
-Confédération suisse et le Royaume de Jordanie relatif au commerce des
-produits agricoles; Annexe III à l’arrangement26;
-
-r.
-
-Accord du 19 juin 2000 entre les Etats de l’AELE et la République de
-Macédoine; Protocole B à l’accord27;
-
-s.
-
-Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la
-Confédération suisse et la République de Macédoine relatif au commerce des
-produits agricoles; Annexe III à l’arrangement28;
-
-t.
-
-Accord du 26 juin 2002 entre les Etats de l’AELE et la République de Singapour; Annexe I à l’accord29;
-
-u.
-
-Accord agricole du 26 juin 2002 entre Confédération suisse et la République
-de Singapour; Annexe I à l’accord30;
-
-v.
-
-Accord du 26 juin 2003 entre les Etats de l’AELE et la République du Chili;
-Annexe I à l’accord31;
-
-w
-
-Accord complémentaire du 26 juin 2003 sur le commerce des produits agricoles entre la Confédération suisse et la République du Chili; Annexe 3 à
-l’accord32.
-FF 1999 1182
-RS 0.632.315.631.1
-RS 0.632.315.631.11
-RS 0.632.312.911
-RS 0.632.312.911
-RS 0.632.314.671
-RS 0.632.314.671
-RS 0.632.315.201.1
-RS 0.632.315.201.1
-RS 0.632.316.891.1
-RS 0.632.316.891.11
-FF 2003 6543
-FF 2003 6621
+Régime tarifaire selon les accords avec la CEE et la CECA
