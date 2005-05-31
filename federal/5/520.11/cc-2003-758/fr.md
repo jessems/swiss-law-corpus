@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordonnance du 5 décembre 2003 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20040101-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection civile
 520.11
 
 (OPCi)
-du 5 décembre 2003 (Etat le 30 décembre 2003)
+du 5 décembre 2003 (Etat le 17 mai 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -177,7 +177,8 @@ Art. 8
 Maladies et accidents survenant avant l’entrée en service
 
 Toute personne qui ne peut entrer en service pour des raisons de santé doit avertir,
-dans les plus brefs délais, l’autorité chargée de la convocation et lui envoyer son livret de service et un certificat médical sous pli fermé.
+dans les plus brefs délais, l’autorité chargée de la convocation et lui envoyer son
+livret de service et un certificat médical sous pli fermé.
 Art. 9
 
 Ajournement du service
@@ -204,7 +205,8 @@ Congé
 
 1 Toute personne astreinte peut envoyer une demande de congé écrite à l’autorité
 
-chargée de la convocation au plus tard dix jours avant l’entrée en service. Cette demande doit être motivée. Nul ne peut exiger un congé.
+chargée de la convocation au plus tard dix jours avant l’entrée en service. Cette
+demande doit être motivée. Nul ne peut exiger un congé.
 2 L’autorité chargée de convoquer les personnes astreintes statue sur les demandes.
 3 Le responsable du service de protection civile statue sur les demandes écrites qui
 
@@ -225,9 +227,9 @@ Service dans l’administration de la protection civile
 
 à une surcharge exceptionnelle ou lorsque les activités requièrent des connaissances
 techniques particulières.
-2 En cas de service effectué au sein de l’administration fédérale de la protection ci-
+2 En cas de service effectué au sein de l’administration fédérale de la protection
 
-vile, la Confédération supporte la totalité des coûts.
+civile, la Confédération supporte la totalité des coûts.
 Art. 13
 
 Traitement des données dans PISA
@@ -246,7 +248,8 @@ Acquisition, répartition et propriété
 
 1 L’acquisition et le remplacement du matériel visé à l’art. 43 de la loi et destiné à
 
-servir en cas de catastrophes et lors de situations d’urgence relevant de la responsabilité de la Confédération ou en cas de conflit armé incombe à l’office fédéral. Celui-ci édicte des instructions en la matière.
+servir en cas de catastrophes et lors de situations d’urgence relevant de la responsabilité de la Confédération ou en cas de conflit armé incombe à l’office fédéral.
+Celui-ci édicte des instructions en la matière.
 2 Les cantons règlent la distribution aux communes du matériel acquis par la Confé-
 
 dération.
@@ -310,8 +313,9 @@ ment du nombre de places protégées, il n’est pas tenu compte des fractions d
 protégée.
 3 S’agissant du nombre de places protégées exigées pour les nouvelles constructions
 
-défini à l’al. 1, il est tenu compte des places protégées excédentaires d’abris qui répondent aux exigences minimales et qui sont situés dans les immeubles existants sur
-le terrain du même propriétaire.
+défini à l’al. 1, il est tenu compte des places protégées excédentaires d’abris qui
+répondent aux exigences minimales et qui sont situés dans les immeubles existants
+sur le terrain du même propriétaire.
 4 S’il s’agit d’un terrain appartenant à un seul propriétaire, seront déduites du nom-
 
 bre de places protégées à réaliser obligatoirement:
@@ -332,8 +336,9 @@ Protection de la population et protection civile
 
 5 Si les frais supplémentaires admis pour la réalisation de l’abri prescrit dépassent
 
-5 % des coûts de construction de l’immeuble, le nombre de places protégées est réduit proportionnellement. S’il reste alors moins de cinq places protégées, le propriétaire de l’immeuble doit verser une contribution de remplacement conformément à
-l’art. 47, al. 2, de la loi.
+5 % des coûts de construction de l’immeuble, le nombre de places protégées est
+réduit proportionnellement. S’il reste alors moins de cinq places protégées, le propriétaire de l’immeuble doit verser une contribution de remplacement conformément
+à l’art. 47, al. 2, de la loi.
 Art. 18
 
 Exceptions
@@ -354,9 +359,9 @@ c.
 
 aux maisons construites selon les standards Minergie (norme SIA).
 
-2 Les cantons peuvent en outre ordonner qu’aucun abri ne soit construit dans les bâ-
+2 Les cantons peuvent en outre ordonner qu’aucun abri ne soit construit dans les
 
-timents isolés dans lesquels des personnes ne séjournent que temporairement. Les
+bâtiments isolés dans lesquels des personnes ne séjournent que temporairement. Les
 cantons peuvent libérer les propriétaires de ces bâtiments de l’obligation de construire un abri.
 Art. 19
 
@@ -449,8 +454,7 @@ de remplacement est porté à la connaissance d’une personne tenue au paiement
 
 b.
 
-à chaque fois qu’une personne tenue au paiement de la contribution de
-remplacement reconnaît expressément la créance.
+à chaque fois qu’une personne tenue au paiement de la contribution de remplacement reconnaît expressément la créance.
 
 4 Le droit à la perception de contributions de remplacement se prescrit dans tous les
 
@@ -546,11 +550,9 @@ b.
 
 se situent dans des zones très menacées.
 
-3 Si
+3 Si des abris publics répondant aux exigences minimales sont désaffectés, les con-
 
-des abris publics répondant aux exigences minimales sont désaffectés, les
-contributions fédérales perçues pour leur réalisation doivent être restituées.
-
+tributions fédérales perçues pour leur réalisation doivent être restituées.
 4 L’office fédéral statue sur les désaffectations d’abris situés dans des immeubles
 
 appartenant à la Confédération et d’abris pour biens culturels.
@@ -581,6 +583,10 @@ population.
 
 cières pour les unités d’hôpital protégées et les centres sanitaires protégés de sorte à
 atteindre un taux d’équipement correspondant au maximum à 0,8 % de la population.
+3 Dans des cas dûment motivés, notamment lorsque le fractionnement administratif
+du canton ou la situation topographique ou logistique de l’objet l’exigent, la Confédération peut aussi fournir des contributions financières pour un taux d’équipement
+supérieur à 0,8 % de la population.3
+
 Art. 32
 
 Constructions protégées combinées destinées aux gouvernements
@@ -588,6 +594,18 @@ cantonaux
 
 Les constructions protégées combinées destinées aux gouvernements cantonaux sont
 soumises aux mêmes dispositions techniques et financières que les autres constructions protégées.
+
+3
+
+Introduit par l’art. 15 de l’O du 27 avril 2005 sur le service sanitaire coordonné,
+en vigueur depuis le 1er juin 2005 (RS 501.31).
+
+9
+
+520.11
+
+Protection de la population et protection civile
+
 Art. 33
 
 Approbation des projets
@@ -596,13 +614,6 @@ Approbation des projets
 1 Les cantons examinent les projets et font parvenir à l’office fédéral la demande
 
 d’approbation en même temps que la demande de prise en charge des frais supplémentaires.
-
-9
-
-520.11
-
-Protection de la population et protection civile
-
 2 L’office fédéral approuve les projets de nouvelles constructions, de modernisation,
 de modification, de changement d’affectation ou de désaffection des constructions
 protégées.
@@ -611,8 +622,7 @@ protégées.
 rement la demande de prise en charge:
 a.
 
-si la demande de prise en charge des frais supplémentaires contient des
-indications incorrectes ou incomplètes;
+si la demande de prise en charge des frais supplémentaires contient des indications incorrectes ou incomplètes;
 
 b.
 
@@ -662,10 +672,6 @@ Contrôles périodiques des constructions protégées
 
 l’entretien des constructions protégées conformément aux instructions techniques de
 l’office fédéral qui décrivent la procédure y relative.
-2 Ils se chargent de l’entretien de la construction protégée combinée destinée a leur
-
-gouvernement et assurent son bon fonctionnement. L’office fédéral effectue des
-contrôles périodiques.
 
 10
 
@@ -673,6 +679,10 @@ contrôles périodiques.
 
 Ordonnance
 
+2 Ils se chargent de l’entretien de la construction protégée combinée destinée à leur
+
+gouvernement et assurent son bon fonctionnement. L’office fédéral effectue des
+contrôles périodiques.
 Art. 36
 
 Contribution forfaitaire
@@ -738,13 +748,6 @@ l’al. 1, let. a, peuvent être réduites.
 3 L’office fédéral fixe dans des instructions techniques les exigences minimales
 
 concernant l’équipement des ouvrages de protection.
-Art. 38
-
-Entretien
-(art. 57 LPPCi)
-
-Les propriétaires des ouvrages de protection veillent à l’entretien de ces derniers
-selon les prescriptions de l’office fédéral.
 
 11
 
@@ -752,6 +755,13 @@ selon les prescriptions de l’office fédéral.
 
 Protection de la population et protection civile
 
+Art. 38
+
+Entretien
+(art. 57 LPPCi)
+
+Les propriétaires des ouvrages de protection veillent à l’entretien de ces derniers
+selon les prescriptions de l’office fédéral.
 Art. 39
 
 Utilisation à des fins étrangères à la protection civile
@@ -788,7 +798,8 @@ Exécution, prescriptions et contrôles
 cas où l’exécution des dispositions n’incombe pas aux cantons ou aux communes.
 2 Si l’adoption des dispositions d’exécution n’a pas été confiée au département,
 
-l’office fédéral édicte les dispositions d’exécution nécessaires d’ordre juridique, administratif et technique.
+l’office fédéral édicte les dispositions d’exécution nécessaires d’ordre juridique,
+administratif et technique.
 3 Il exerce une surveillance sur les cantons et les communes dans le domaine de la
 
 protection civile.
@@ -798,7 +809,6 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-3
 4
 5
 
@@ -806,53 +816,51 @@ Sont abrogées:
 
 a.
 
-l’ordonnance du 19 octobre 1994 sur la protection civile3;
+l’ordonnance du 19 octobre 1994 sur la protection civile4;
 
 b.
 
 l’ordonnance du 29 novembre 1996 concernant le personnel de réserve de la
-protection civile4;
+protection civile5;
 
-c.
-
-l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions
-fédérales en matière de protection civile5;
-
-[RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1, 2002
-723 appendice 2 ch. 6]
+[RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1,
+2002 723 appendice 2 ch. 6]
 [RO 1997 199, 1999 1380]
-[RO 1994 2739, 1996 208 art. 3 let. a, 1998 2831]
 
 520.11
 
 Ordonnance
 
+c.
+
+l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions
+fédérales en matière de protection civile6;
+
 d.
 
 l’ordonnance du 27 novembre 1978 sur les constructions de protection
-civile6;
+civile7;
 
 e.
 
-l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile7;
+l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile8;
 
 f.
 
 l’ordonnance du 19 octobre 1994 concernant les degrés de fonction et les
-montants de la solde dans la protection civile8;
+montants de la solde dans la protection civile9;
 
 g.
 
-l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile9;
+l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile10;
 
 h.
 
-l’ordonnance du 19 octobre 1994 concernant l’exemption du service de
-protection civile10;
+l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile11;
 
 i.
 
-l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile11.
+l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile12.
 
 Art. 43
 
@@ -866,7 +874,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 9
 10
 11
+12
 
+[RO 1994 2739, 1996 208 art. 3 let. a, 1998 2831]
 [RO 1978 1896, 1985 1672, 1992 1198, 1994 2671]
 [RO 1994 2676]
 [RO 1994 2683, 1998 2624, 1999 1235]
