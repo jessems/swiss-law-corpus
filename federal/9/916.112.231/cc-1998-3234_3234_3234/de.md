@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20030101-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ und Ölsaaten
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 14. Januar 2003)
+vom 7. Dezember 1998 (Stand am 17. Mai 2005)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes1,
+gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19981,
 verordnet:
-
 Art. 1
 
 Zollbegünstigungen
@@ -48,9 +47,9 @@ Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewese
 durchschnittliche im entsprechenden Kalenderjahr gültig gewesene Zollansatz zur
 Anwendung.3
 2 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
+
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
 in den Verarbeitungsbetrieben.
-
 Art. 4
 
 Vorbehalt für Zollnachzahlung
@@ -68,7 +67,6 @@ Fassung gemäss Ziff. I der V des EVD vom 18. Dez. 2002 (AS 2003 131).
 1
 
 916.112.231
-
 Art. 5
 
 Landwirtschaft
@@ -88,12 +86,12 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Zollbegünstigung für Futtermittel und Ölsaaten
 
-Anhang 1
+Anhang 14
 (Art. 2)
 
 Ausbeuteziffern von ölhaltigen landwirtschaftlichen
 Erzeugnissen
-Zolltarifnummer4
+Zolltarifnummer5
 
 Warenbezeichnung
 
@@ -117,18 +115,19 @@ Raffinat
 3021
 3039
 1201.
+0021
 0023
 0024
 0026
 0027
 1202.
 
+1021
 1023
 1024
-1026
-1027
 
 4
+5
 
 Andere Schalenfrüchte, frisch, getrocknet, auch ohne
 Schalen oder enthäutet:
@@ -147,40 +146,27 @@ gemahlen: zur Herstellung von Ölen oder Fetten zu
 Speisezwecken oder zu technischen Zwecken:
 Maiskeime:
 für Extraktionswerke
-40
 für Presswerke
-35
 Weizenkeime
-3
 andere
-50
 Ölsaaten und ölhaltige Früchte:
 Sojabohnen, auch geschrotet:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
-17
 durch Pressen
-13
 andere:
 durch Extraktion
-17
 durch Pressen
-13
-Erdnüsse, weder geröstet noch auf andere Weise hitzebehandelt, auch geschält oder geschrotet:
+Erdnüsse, weder geröstet noch auf andere Weise
+hitzebehandelt, auch geschält oder geschrotet in der
+Schale:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
-in der Schale:
 durch Extraktion
-35
 durch Pressen
-30
-andere:
-durch Extraktion
-35
-durch Pressen
-30
-geschält oder geschrotet:
 
 Extraktionsschrot/
 Presskuchen
@@ -190,21 +176,33 @@ Presskuchen
 62,5
 62,5
 
+40
+35
+3
+50
+
 55
 60
 92
 45
 
+82
+17
+13
+
 78
 82
 78
 82
 
-50
 55
+35
+30
+
 50
 55
 
+Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2005 (AS 2005 2153).
 SR 632.10 Anhang
 
 3
@@ -213,47 +211,58 @@ SR 632.10 Anhang
 
 Zolltarifnummer
 
+Landwirtschaft
+
+Warenbezeichnung
+
+Belastung beim Import
+Ausbeute pro 100 kg
+Rohware in Prozent
+Öl/Fett
+Basis
+Raffinat
+
+1026
+1027
+2021
 2023
 2024
-1202.
 2026
 2027
 1203.
+0021
 0023
 0024
 0026
 0027
 1204.
+0021
 0023
 0024
-0023
-0024
+0026
+0027
 1205.
-0023
-0024
-0023
-0024
-0053
-0054
-0056
-0057
-1206.
 
-0023
-0024
-0023
-0024
-0053
-0054
-0056
-0057
+1021
+1023
+1024
+1026
+1027
+1051
+1053
+1054
+1056
 
 4
 
-Landwirtschaft
-
-Warenbezeichnung
-
+andere:
+durch Extraktion
+durch Pressen
+geschält oder geschrotet:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+geschält oder geschrotet:
 durch Extraktion
 durch Pressen
 andere:
@@ -261,6 +270,7 @@ durch Extraktion
 durch Pressen
 Kopra:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
@@ -269,6 +279,7 @@ durch Extraktion
 durch Pressen
 Leinsamen, auch geschrotet:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
@@ -276,34 +287,82 @@ andere:
 durch Extraktion
 durch Pressen
 Rübsen- oder Rapssamen, auch geschrotet:
+Rübsen- oder Rapssamen mit einem geringen Gehalt
+an Erucasäure:
+Rübsensamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
 durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
 durch Pressen
 Rapssamen:
-durch Extraktion
-durch Pressen
-Sonnenblumensamen, auch geschrotet:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
-ungeschält:
 durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
-durch Pressen
-geschält:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
-durch Pressen
+
+Extraktionsschrot/
+Presskuchen
+
+50
+55
+55.5
+43
+39,5
+
+52
+55,5
+52
+55.5
+41
+
+58
+54
+
+37
+41
+37
+41
+65
+
+35
+30
+
+60
+65
+60
+65
+
+63
+37
+32
+
+58
+63
+58
+63
+58
+
+42
+37
+
+53
+58
+53
+
+916.112.231
+
+Zollbegünstigung für Futtermittel und Ölsaaten
+
+Zolltarifnummer
+
+Warenbezeichnung
 
 Belastung beim Import
 Ausbeute pro 100 kg
@@ -312,145 +371,189 @@ Rohware in Prozent
 Basis
 Raffinat
 
-Extraktionsschrot/
-Presskuchen
+1057
 
-43
-39,5
-
-52
-55,5
-
-43
-39,5
-
-52
-55,5
-
-58
-54
-
-37
-41
-
-58
-54
-
-37
-41
-
-35
-30
-
-60
-65
-
-35
-30
-
-60
-65
-
-37
-32
-
-58
-63
-
-37
-32
-
-58
-63
-
-42
-37
-
-53
-58
-
-42
-37
-
-53
-58
-
-40
-34
-
-45
-51
-
-40
-34
-
-45
-51
-
-45
-40
-
-50
-55
-
-45
-40
-
-50
-55
-
-916.112.231
-
-Zollbegünstigung für Futtermittel und Ölsaaten
-
-Zolltarifnummer
-
+9021
+9023
+9024
+9026
+9027
+9051
+9053
+9054
+9056
+9057
+1206.
+0021
+0023
+0024
+0026
+0027
+0041
+0053
+0054
+0056
+0057
 1207.
 
+1021
 1023
 1024
 1026
 1027
 
-2023
-2024
-2026
-2027
-
-3023
-3024
-3026
-3027
-
-4023
-4024
-4026
-4027
-
-5023
-5024
-5026
-5027
-
-6023
-6024
-6026
-6027
-
-Warenbezeichnung
-
-Andere Ölsaaten und ölhaltige Früchte, auch
-geschrotet:
-Palmnüsse und Palmkerne:
+durch Pressen
+andere:
+Rübsensamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
 durch Pressen
+Rapssamen:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+Sonnenblumensamen, auch geschrotet:
+ungeschält:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+geschält:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+Andere Ölsaaten und ölhaltige Früchte, auch
+geschrotet:
+Palmnüsse und Palmkerne:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+
+Extraktionsschrot/
+Presskuchen
+
+58
+
+63
+37
+32
+
+58
+63
+58
+63
+58
+
+42
+37
+
+53
+58
+53
+58
+
+51
+40
+34
+
+45
+51
+45
+51
+55
+
+45
+40
+
+50
+55
+50
+55
+
+58
+42
+37
+
+53
+58
+53
+58
+
+5
+
+916.112.231
+
+Zolltarifnummer
+
+Landwirtschaft
+
+Warenbezeichnung
+
+Belastung beim Import
+Ausbeute pro 100 kg
+Rohware in Prozent
+Öl/Fett
+Basis
+Raffinat
+
+2021
+2023
+2024
+2026
+2027
+3021
+3023
+3024
+3026
+3027
+4021
+4023
+4024
+4026
+4027
+5021
+5023
+5024
+5026
+5027
+6021
+6023
+6024
+6026
+6027
+9113
+9114
+9115
+
+6
+
 Baumwollsamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
@@ -459,6 +562,7 @@ durch Extraktion
 durch Pressen
 Rizinussamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
@@ -467,6 +571,7 @@ durch Extraktion
 durch Pressen
 Sesamsamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
@@ -475,6 +580,7 @@ durch Extraktion
 durch Pressen
 Senfsamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
@@ -483,203 +589,159 @@ durch Extraktion
 durch Pressen
 Saflorsamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
 andere:
 durch Extraktion
 durch Pressen
-
-Belastung beim Import
-Ausbeute pro 100 kg
-Rohware in Prozent
-Öl/Fett
-Basis
-Raffinat
-
-Extraktionsschrot/
-Presskuchen
-
-42
-37
-
-53
-58
-
-42
-37
-
-53
-58
-
-20
-15
-
-75
-80
-
-20
-15
-
-75
-80
-
-45
-40
-
-50
-55
-
-45
-40
-
-50
-55
-
-50
-45
-
-45
-50
-
-50
-45
-
-45
-50
-
-20
-15
-
-75
-80
-
-20
-15
-
-75
-80
-
-25
-20
-
-70
-75
-
-25
-20
-
-70
-75
-
-5
-
-916.112.231
-
-Zolltarifnummer
-
-1207.
-9114
-9115
-9116
-9117
-
-9214
-9215
-9216
-9217
-
-9914
-9915
-9916
-9917
-
-6
-
-Landwirtschaft
-
-Warenbezeichnung
-
 Mohnsamen:
 zur Ölgewinnung:
+zu Futterzwecken
 zur Herstellung von Speiseöl:
 durch Extraktion
 durch Pressen
-andere:
-durch Extraktion
-durch Pressen
-Sheanüsse:
-zur Ölgewinnung:
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
-durch Pressen
-andere:
-zur Ölgewinnung:
-zur Herstellung von Speiseöl:
-durch Extraktion
-durch Pressen
-andere:
-durch Extraktion
-durch Pressen
-
-Belastung beim Import
-Ausbeute pro 100 kg
-Rohware in Prozent
-Öl/Fett
-Basis
-Raffinat
 
 Extraktionsschrot/
 Presskuchen
 
+80
+20
+15
+
+75
+80
+75
+80
+55
+
+45
+40
+
+50
+55
+50
+55
+50
+
+50
+45
+
+45
+50
+45
+50
+80
+
+20
+15
+
+75
+80
+75
+80
+75
+
+25
+20
+
+70
+75
+70
+75
+60
+
 40
 35
 
 55
 60
-
-40
-35
-
-55
-60
-
-35
-30
-
-60
-65
-
-35
-30
-
-60
-65
-
-50
-45
-
-45
-50
-
-50
-45
-
-45
-50
 
 916.112.231
 
 Zollbegünstigung für Futtermittel und Ölsaaten
 
-Anhang 25
+Zolltarifnummer
+
+Warenbezeichnung
+
+Belastung beim Import
+Ausbeute pro 100 kg
+Rohware in Prozent
+Öl/Fett
+Basis
+Raffinat
+
+9116
+9117
+9922
+9923
+9924
+9925
+9926
+9993
+9994
+9995
+9996
+9997
+
+andere:
+durch Extraktion
+durch Pressen
+Sheanüsse:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+andere:
+zur Ölgewinnung:
+zu Futterzwecken
+zur Herstellung von Speiseöl:
+durch Extraktion
+durch Pressen
+andere:
+durch Extraktion
+durch Pressen
+
+Extraktionsschrot/
+Presskuchen
+
+55
+60
+65
+35
+30
+
+60
+65
+60
+65
+65
+
+50
+45
+
+45
+50
+45
+50
+
+7
+
+916.112.231
+
+Landwirtschaft
+
+Anhang 26
 (Art. 2 und 3 Abs. 1)
 
 Ausbeuteziffern von Verarbeitungsprodukten
-Zolltarifnummer6
+Zolltarifnummer7
 
 Warenbezeichnung
 
@@ -690,17 +752,16 @@ kg/100 kg zu mit Ansatz von
 in Prozenten
 anderen als
 Zolltarif-Nr. ...
-des Zoll
-zu Futterzwek- belasten
-ansatzes zu
-ken (AusbeuteFutterzwecken ziffer)
+des Zollanzu Futterbelasten
+satzes zu
+zwecken (AusFutterzwecken beuteziffer)
 
 0713.
 
 Hülsenfrüchte, ganz, unbearbeitet:
 1012, 1019 Zu technischen Zwecken
 10
-2012, 2019 Zur Herstellung von Nahrungs05
+2012, 2019 Zur Herstellung von Nahrungs5
 mitteln
 3112, 3119
 3212, 3219
@@ -710,26 +771,31 @@ mitteln
 5013, 5019
 9012, 9019
 1001.
-Weizen und Mengkorn, denaturiert:
+Weizen und Mengkorn,
+denaturiert:
 1050, 9050 Zu technischen Zwecken
 10
 1002.
-0050
 1003.
+
+0050
 0030
 0040
 0061
 0080
 
 1004.
-0031
-0050
 
-5
 6
 7
+8
+
+9
 
 8
+
+0031
+0050
 
 Roggen, denaturiert:
 Zu technischen Zwecken
@@ -773,7 +839,7 @@ Zu technischen Zwecken
 
 1104.2933
 
-03
+3
 
 80
 
@@ -782,7 +848,8 @@ Zu technischen Zwecken
 23
 15
 
-627
+628
+
 75
 
 1003.0070
@@ -791,7 +858,7 @@ Zu technischen Zwecken
 18
 25
 
-508
+509
 60
 
 1004.0040
@@ -808,13 +875,13 @@ Absatz 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
 (SR 916.112.211) der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039
 nachzuzahlen.
 
-7
-
 916.112.231
+
+Zollbegünstigung für Futtermittel und Ölsaaten
 
 Zolltarifnummer
 
-Landwirtschaft
+1005.
 
 Warenbezeichnung
 
@@ -877,6 +944,17 @@ Von Hirse:
 1107.
 Malz, auch geröstet:
 1012, 2012 Zur menschlichen Ernährung
+1201.
+
+10
+
+9021
+9040
+
+0091
+
+Sojabohnen, auch geschrotet:
+Zur Herstellung von Nahrungsmitteln
 
 Belastung
 Mindestabsatz Unterschreitung
@@ -885,27 +963,11 @@ kg/100 kg zu mit Ansatz von
 in Prozenten
 anderen als
 Zolltarif-Nr. ...
-des Zoll
-zu Futterzwek- belasten
-ansatzes zu
-ken (AusbeuteFutterzwecken ziffer)
+des Zollanzu Futterbelasten
+satzes zu
+zwecken (AusFutterzwecken beuteziffer)
 
-1005.
-
-9021
-9040
-
-1201.
-0091
-
-9
-
-8
-
-Sojabohnen, auch geschrotet:
-Zur Herstellung von Nahrungsmitteln
-
-559
+5510
 80
 
 1005.9030
@@ -920,7 +982,7 @@ Zur Herstellung von Nahrungsmitteln
 1006.2020
 
 50
-03
+3
 
 20
 80
@@ -929,7 +991,7 @@ Zur Herstellung von Nahrungsmitteln
 1007.0030
 
 50
-03
+3
 
 20
 80
@@ -938,7 +1000,7 @@ Zur Herstellung von Nahrungsmitteln
 1008.1030
 
 50
-03
+3
 
 20
 80
@@ -947,7 +1009,7 @@ Zur Herstellung von Nahrungsmitteln
 1008.2030
 
 50
-03
+3
 
 20
 80
@@ -965,7 +1027,7 @@ Zur Herstellung von Nahrungsmitteln
 1008.9031
 
 50
-03
+3
 
 20
 80
@@ -1006,9 +1068,11 @@ Absatz 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
 (SR 916.112.211) der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029
 nachzuzahlen.
 
+9
+
 916.112.231
 
-Zollbegünstigung für Futtermittel und Ölsaaten
+Landwirtschaft
 
 Zolltarifnummer
 
@@ -1024,6 +1088,8 @@ Tamarindenkerne
 2912
 9912
 
+10
+
 Belastung
 Mindestabsatz Unterschreitung
 beim Import
@@ -1031,10 +1097,9 @@ kg/100 kg zu mit Ansatz von
 in Prozenten
 anderen als
 Zolltarif-Nr. ...
-des Zoll
-zu Futterzwek- belasten
-ansatzes zu
-ken (AusbeuteFutterzwecken ziffer)
+des Zollanzu Futterbelasten
+satzes zu
+zwecken (AusFutterzwecken beuteziffer)
 
 10
 10
@@ -1044,11 +1109,3 @@ ken (AusbeuteFutterzwecken ziffer)
 
 1209.2911
 1209.9911
-
-9
-
-916.112.231
-
-10
-
-Landwirtschaft
