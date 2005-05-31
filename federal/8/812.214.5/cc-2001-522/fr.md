@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Ordonnance du 9 novembre 2001 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)"
 short: "OEPT"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20040701-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits thérapeutiques
 812.214.5
 
 (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)
-du 9 novembre 2001 (Etat le 16 mars 2004)
+du 9 novembre 2001 (Etat le 17 mai 2005)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 72, let. f, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -382,8 +382,9 @@ de modification d’un médicament soumise à approbation
 
 2 000.–
 
-Mise à jour selon le ch. I des O de l’institut du 12 sept. 2002 (RO 2002 3321) et du
-12 fév. 2004, en vigueur depuis le 1er juillet 2004 (RO 2004 1367).
+Mise à jour selon le ch. I des O de l’institut du 12 sept. 2002 (RO 2002 3321),
+du 12 fév. 2004 (RO 2004 1367) et le ch. II de l’O de l’institut du 31 mars 2005,
+en vigueur depuis le 1er juin 2005 (RO 2005 2129).
 
 5
 
@@ -514,7 +515,6 @@ Emoluments des produits thérapeutiques
 812.214.5
 
 Francs
-
 8 Examen d’une demande de transfert dans une autre catégorie de
 
 remise pour
@@ -558,19 +558,25 @@ posologie
 
 200.–
 
-11 Réception
+11 Réception d’une annonce
 
 a.
 
-d’une modification de médicament soumise à l’obligation
-d’annoncer
+de modification d’un médicament;
 
 b.
 
-d’une annonce d’essai clinique de médicament
+de modification de tout médicament suivant dans le cadre d’une
+annonce groupée;
 
 500.–
-1 000.–
+250.–
+
+c.
+
+d’essais cliniques d’un médicament.
+
+1000.–
 
 12 Etablissement ou confirmation
 
@@ -759,11 +765,19 @@ un médicament
 
 750.–
 
-5 Réception d’une modification de médicament soumise à l’obligation
+5 Réception d’une annonce de modification
 
-d’annoncer
+a.
 
-250.–
+d’un médicament;
+
+125.–
+
+b.
+
+de tout médicament suivant dans le cadre d’une annonce groupée.
+
+50.–
 
 6 Etablissement ou confirmation
 
