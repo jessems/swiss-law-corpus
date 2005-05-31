@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20040101-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.11
 
 (Zivilschutzverordnung, ZSV)
-vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 5. Dezember 2003 (Stand am 17. Mai 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -564,6 +564,10 @@ und Behandlungsmöglichkeiten in geschützten Spitälern und in geschützten San
 
 Spitäler und geschützte Sanitätsstellen bis zu einem Versorgungsgrad von höchstens
 0,8 Prozent der Bevölkerung erbringen.
+3 In begründeten Fällen, namentlich wenn dies auf Grund der verwaltungsmässigen
+
+Gliederung des Kantons oder der topographischen oder logistischen Situation des
+Objekts nötig ist, kann der Bund finanzielle Leistungen auch bei einem Versorgungsgrad von über 0,8 Prozent erbringen.3
 Art. 32
 
 Kombinierte Schutzanlagen für Kantonsregierungen
@@ -585,9 +589,18 @@ gen, Umnutzungen oder Aufhebungen von Schutzanlagen.
 
 verweigern, wenn:
 a.
+3
 
 das Gesuch um Übernahme der Mehrkosten unrichtige oder unvollständige
 Angaben enthält;
+Eingefügt durch Art. 15 der V vom 27. April 2005 über den Koordinierten Sanitätsdienst,
+in Kraft seit 1. Juni 2005 (SR 501.31).
+
+9
+
+520.11
+
+Bevölkerungs- und Zivilschutz
 
 b.
 
@@ -601,12 +614,6 @@ geltend gemacht und genehmigt wurde;
 d.
 
 Bedingungen und Auflagen nicht eingehalten worden sind; die Nichteinhaltung muss mit einem rechtskräftigen Entscheid festgestellt werden.
-
-9
-
-520.11
-
-Bevölkerungs- und Zivilschutz
 
 4 Verweigert das Bundesamt die Übernahme der Mehrkosten ganz oder teilweise, so
 
@@ -657,6 +664,8 @@ Pauschalbeitrags bis zur Behebung der Mängel ausgesetzt werden.
 
 3 Das Bundesamt kann den Pauschalbeitrag verweigern, wenn:
 
+10
+
 a.
 
 der Kanton seinen Verpflichtungen nach Artikel 35 nicht nachkommt;
@@ -666,7 +675,11 @@ b.
 die Eigentümer und Eigentümerinnen ihren Verpflichtungen nach Artikel 38
 nicht nachkommen;
 
+Zivilschutzverordnung
+
 c.
+
+520.11
 
 Bedingungen und Auflagen nicht eingehalten werden; die Nichteinhaltung
 muss mit einem rechtskräftigen Entscheid festgestellt werden.
@@ -675,13 +688,6 @@ muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
 begründen. Gegen eine Verweigerung eines Pauschalbeitrags kann innerhalb von
 30 Tagen nach Eröffnung Einsprache erhoben werden.
-
-10
-
-Zivilschutzverordnung
-
-520.11
-
 5 Wird Einsprache erhoben und hält das Bundesamt an der Verweigerung fest, so
 
 erlässt es eine begründete und mit einer Rechtsmittelbelehrung versehene Verfügung.
@@ -729,6 +735,12 @@ Schutzbauten dürfen nur so weit zivilschutzfremd genutzt werden, als sie späte
 unmittelbar nach einem Entscheid zur Verstärkung des Bevölkerungsschutzes im
 Hinblick auf einen bewaffneten Konflikt betriebsbereit gemacht werden können.
 
+11
+
+520.11
+
+Bevölkerungs- und Zivilschutz
+
 5. Kapitel: Haftung für Schäden
 Art. 40
 
@@ -739,12 +751,6 @@ Kostenverteilung
 
 Absatz 2 des Gesetzes.
 2 Die Kantone regeln die Kostenverteilung zwischen ihnen und den Gemeinden.
-
-11
-
-520.11
-
-Bevölkerungs- und Zivilschutz
 
 6. Kapitel: Schlussbestimmungen
 Art. 41
@@ -768,55 +774,40 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-3
 4
 5
 6
 7
 8
 9
-10
-11
 
 12
 
 a.
 
-die Zivilschutzverordnung vom 19. Oktober 19943;
+die Zivilschutzverordnung vom 19. Oktober 19944;
 
 b.
 
-die Verordnung vom 29. November 19964 über die Personalreserve im
+die Verordnung vom 29. November 19965 über die Personalreserve im
 Zivilschutz;
 
 c.
 
-die Verordnung vom 19. Oktober 19945 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
+die Verordnung vom 19. Oktober 19946 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
 
 d.
 
-die Schutzbautenverordnung vom 27. November 19786;
+die Schutzbautenverordnung vom 27. November 19787;
 
 e.
 
-die Verordnung vom 19. Oktober 19947 über Schutzumfang und Schutzgrad
+die Verordnung vom 19. Oktober 19948 über Schutzumfang und Schutzgrad
 der Zivilschutzbauten;
 
 f.
 
-die Verordnung vom 19. Oktober 19948 über die Funktionsstufen und Soldansätze im Zivilschutz;
-
-g.
-
-die Verordnung vom 19. Oktober 19949 über das Kontrollwesen im Zivilschutz;
-
-h.
-
-die Verordnung vom 19. Oktober 199410 über die Befreiung von der Schutzdienstleistung;
-
-i.
-
-die Verordnung vom 19. Oktober 199411 über die Materialliste des Zivilschutzes.
+die Verordnung vom 19. Oktober 19949 über die Funktionsstufen und Soldansätze im Zivilschutz;
 
 [AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1,
 2002 723 Anhang 2 Ziff. 6]
@@ -825,19 +816,36 @@ die Verordnung vom 19. Oktober 199411 über die Materialliste des Zivilschutzes.
 [AS 1978 1896, 1985 1672, 1992 1198, 1994 2671]
 [AS 1994 2676]
 [AS 1994 2683, 1998 2624, 1999 1235]
-[AS 1994 2688, 1998 2678]
-[AS 1994 2741, 1995 787, 1998 220]
-[AS 1994 2763, 1998 2832, 2001 1899]
 
 Zivilschutzverordnung
 
-Art. 43
-
 520.11
+
+g.
+
+die Verordnung vom 19. Oktober 199410 über das Kontrollwesen im Zivilschutz;
+
+h.
+
+die Verordnung vom 19. Oktober 199411 über die Befreiung von der Schutzdienstleistung;
+
+i.
+
+die Verordnung vom 19. Oktober 199412 über die Materialliste des Zivilschutzes.
+
+Art. 43
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+10
+11
+12
+
+[AS 1994 2688, 1998 2678]
+[AS 1994 2741, 1995 787, 1998 220]
+[AS 1994 2763, 1998 2832, 2001 1899]
 
 13
 
