@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordonnance du 8 mars 2002 sur l'importation et l'exportation de fromage entre la suisse et la Communauté européenne (Ordonnance sur le commerce de fromage avec la CE)"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040601-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ entre la Suisse et la Communauté européenne
 632.110.411
 
 (Ordonnance sur le commerce de fromage avec la CE)
-du 8 mars 2002 (Etat le 30 mars 2004)
+du 8 mars 2002 (Etat le 17 mai 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 41 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -353,7 +353,7 @@ de douane
 
 ex 0406. 10 90 Mozzarella
 
-950 t
+1050 t
 
 exempt
 
@@ -367,7 +367,7 @@ en poudre
 ex 0406. 90 19 Fromages à pâte molle
 (autres que mentionnés à l’annexe 1)
 
-4850 t
+6350 t
 
 exempt
 
@@ -390,7 +390,7 @@ exempt
 
 123
 
-5700 t
+6600 t
 ex 0406. 90 91 Fromages à pâte dure ou mi-dure
 ex 0406. 90 99 (autres que ceux mentionnés à
 l’annexe 1, autres que le fromage à racler
@@ -400,14 +400,17 @@ que Provolone)
 exempt
 
 11
+
+Mise à jour selon le ch. I des O du DFE du 2 mai 2003 (RO 2003 1020), du
+12 mars 2004 (RO 2004 1587) et du 5 avril 2005, en vigueur depuis le 1er juin 2005
+(RO 2005 2127).
+Y compris le contingent de Fontal selon l’annexe 4 ch. 4 de l’O du 7 déc. 1998 sur
+l’importation de produits agricoles (organisation du marché des produits laitiers,
+contingent tarifaire no 07.5 – RS 916.01).
+
 12
 
 6
-
-Mise à jour selon le ch. I des O du DFE du 2 mai 2003 (RO 2003 1020) et du
-12 mars 2004, en vigueur depuis le 1er juin 2004 (RO 2004 1587).
-Y compris le contingent de Fontal selon l’annexe 4 ch. 4 de l’O du 7 déc. 1998 sur
-l’importation de produits agricoles (organisation du marché des produits laitiers, contingent tarifaire no 07.5 – RS 916.01).
 
 315.00
 
@@ -1044,7 +1047,8 @@ ex 0406.90 91
 
 Description
 
-Indication du pays d’origine, p. ex. fromage à racler allemand ou fromage à racler français
+Indication du pays d’origine, p. ex. fromage à racler
+allemand ou fromage à racler français
 
 Zone de production
 

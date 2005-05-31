@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Verordnung vom 8. März 2002 über die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen Gemeinschaft (Verordnung über den Käsehandel mit der EG)"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040601-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Ein- und Ausfuhr von Käse
 zwischen der Schweiz und der Europäischen Gemeinschaft
 (Verordnung über den Käsehandel mit der EG)
-vom 8. März 2002 (Stand am 30. März 2004)
+vom 8. März 2002 (Stand am 17. Mai 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -338,7 +338,7 @@ Zollansatz
 
 ex 0406. 10 90 Mozzarella
 
-950 t
+1050 t
 
 frei
 
@@ -351,7 +351,7 @@ weder gerieben noch in Pulverform
 ex 0406. 90 19 Weichkäse
 (anderer als in Anhang 1 erwähnt)
 
-4850 t
+6350 t
 
 frei
 
@@ -376,7 +376,7 @@ frei
 123
 
 ex 0406. 90 91 Hart- und Halbhartkäse
-5700 t
+6600 t
 ex 0406. 90 99 (anderer als in Anhang 1 erwähnt, als Käse
 zum Schmelzen gemäss der Beschreibung
 in Anhang 5 und als Provolone)
@@ -385,8 +385,9 @@ frei
 
 11
 
-Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2003 (AS 2003 1020) und vom
-12. März 2004, in Kraft seit 1. Juni 2004 (AS 2004 1587).
+Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2003 (AS 2003 1020), vom
+12. März 2004 (AS 2004 1587) und vom 5. April 2005, in Kraft seit 1. Juni 2005
+(AS 2005 2127).
 inkl. Fontalkontingent gemäss Agrareinfuhrverordnung vom 7. Dez. 1998, Anhang 4,
 Marktordnung Milchprodukte, Zollkontingent Nr. 07.5 (SR 916.01)
 
