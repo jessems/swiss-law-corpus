@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050501-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 10. Mai 2005)
+vom 7. Dezember 1998 (Stand am 7. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -706,8 +706,8 @@ der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004
 (AS 2004 3055), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änd. des Zolltarifs im
 Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abk. vom
 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche
-Verarbeitungserzeugnisse (AS 2005 503) und Ziff. I der V des BLW vom 25. April 2005
-(2005 1941).
+Verarbeitungserzeugnisse (AS 2005 503) und Ziff. I der V des BLW vom 24. Mai 2005
+(2005 2295).
 
 916.01
 
@@ -1830,17 +1830,17 @@ Tarif-Nr. Zollansatz
 
 16.00
 15.00
-19.00
+22.00 *
 4.85
-19.00
+22.00 *
 0.35
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 0.35
-1.80
-19.00
+2.10 *
+22.00 *
 4.85
 10.00
 10.00
@@ -1854,15 +1854,15 @@ Tarif-Nr. Zollansatz
 0.95
 3.25
 45.90
-7.00 *
-12.00 *
+7.00
+12.00
 15.00
 0.35
 0.95
 28.35
 25.00
-35.00 *
-13.00 *
+35.00
+13.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1904,18 +1904,18 @@ Tarif-Nr. Zollansatz
 1102.3021
 
 14.00
-19.00
-1.90
-19.00
+22.00 *
+2.20 *
+22.00 *
 4.85
-18.00
+21.00 *
 1.25
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 0.35
-1.90
+2.20 *
 21.00
 11.40
 8.15
@@ -1923,9 +1923,9 @@ Tarif-Nr. Zollansatz
 15.00
 23.00
 23.00
-30.00 *
-11.00 *
-22.00 *
+30.00
+11.00
+22.00
 2.35
 49.00
 22.00
@@ -1936,8 +1936,8 @@ Tarif-Nr. Zollansatz
 16.00
 28.00
 0.75
-32.00 *
-13.00 *
+32.00
+13.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1981,15 +1981,15 @@ Tarif-Nr. Zollansatz
 0.00
 22.00
 1.25
-1.90
-18.00
+2.20 *
+21.00 *
 4.85
-18.00
+21.00 *
 1.25
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 0.35
 20.00
 13.00
@@ -1998,14 +1998,14 @@ Tarif-Nr. Zollansatz
 1.00
 2.30
 2.30
-3.00 *
-0.65 *
-3.30 *
+3.00
+0.65
+3.30
 45.90
 0.85
 2.20
-8.00 *
-10.00 *
+8.00
+10.00
 0.95
 3.00
 0.50
@@ -2055,17 +2055,17 @@ Tarif-Nr. Zollansatz
 
 15.00
 22.00
-19.00
+22.00 *
 0.35
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 1.25
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-19.00
+22.00 *
 18.00
 11.40
 8.15
@@ -2074,7 +2074,7 @@ Tarif-Nr. Zollansatz
 46.00
 61.00
 56.50
-5.05 *
+5.05
 48.00
 13.00
 5.50
@@ -2155,8 +2155,8 @@ Tarif-Nr. Zollansatz
 
 30.00
 28.00
-36.00 *
-14.00 *
+36.00
+14.00
 28.00
 33.00
 28.00
@@ -2206,7 +2206,7 @@ Tarif-Nr. Zollansatz
 14.00
 24.00
 17.00
-12.00
+13.00 *
 0.00
 0.00
 
@@ -2286,7 +2286,7 @@ Tarif-Nr. Zollansatz
 22.00
 18.00
 20.00
-3.00 *
+3.00
 3.00
 5.00
 0.10
@@ -2391,12 +2391,12 @@ Tarif-Nr. Zollansatz
 27.00
 26.00
 33.00
-36.00 *
+36.00
 29.00
-30.00 *
+30.00
 29.00
 27.00
-30.00 *
+30.00
 74.10
 33.00
 18.00
@@ -2516,7 +2516,7 @@ Tarif-Nr. Zollansatz
 10.35
 42.85
 10.35
-21.00
+24.00 *
 17.00
 19.00
 0.00
@@ -2622,7 +2622,7 @@ Tarif-Nr. Zollansatz
 4.00
 10.00
 17.00
-8.00
+11.00 *
 20.00
 31.00
 
@@ -2680,7 +2680,7 @@ Tarif-Nr. Zollansatz
 13.00
 15.00
 17.00
-5.00
+9.00 *
 20.00
 20.00
 17.00
@@ -2827,6 +2827,7 @@ Tarif-Nr. Zollansatz
 1104.1991
 1104.2921
 1107.1011
+1108.1110
 
 24
 
@@ -2851,6 +2852,7 @@ Tarif-Nr. Zollansatz
 1104.2210
 1104.2931
 1107.1091
+1108.1210
 
 0713.1092
 0713.3112
@@ -2873,6 +2875,7 @@ Tarif-Nr. Zollansatz
 1104.2310
 1104.2991
 1107.2011
+1108.1310
 
 0713.2012
 0713.3113
@@ -2895,24 +2898,21 @@ Tarif-Nr. Zollansatz
 1104.2911
 1104.3091
 1107.2091
+1108.1410
 
 916.01
 
 Agrareinfuhrverordnung
 
-1108.1110
 1108.1911
 1209.2912
 
-1108.1210
 1108.1991
 1209.9912
 
-1108.1310
 1108.2010
 1213.0091
 
-1108.1410
 1201.0091
 1214.9011
 
@@ -2964,6 +2964,7 @@ Tarifnummer
 1207. 9119
 1207. 9927
 1207. 9929
+1207. 9998
 
 Zollansatz
 je 100 kg
@@ -3035,7 +3036,9 @@ GEB nur für Saatgut erforderlich
 –.10
 –.10
 –.10
+–.10
 
+Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3065,23 +3068,16 @@ Landwirtschaft
 
 Tarifnummer
 
-1207.
-1207.
-1212.
-1212.
-
 Zollansatz
 je 100 kg
 brutto
 [1]
 (Fr.)
 
-9998
-9999
-9190
-9919
+1207. 9999
+1212. 9190
+1212. 9919
 
-–.10
 –.10
 frei
 frei
@@ -3091,13 +3087,20 @@ Ergänzender Text
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
-Keine GEB erforderlich
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
 15. Marktordnung Speiseöle und -fette
 Tarifnummer
+
+26
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+(Fr.)
 
 1104. 3011
 3012
@@ -3134,14 +3137,6 @@ Tarifnummer
 9091
 9099
 
-26
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-(Fr.)
-
 83.00
 77.10
 39.20
@@ -3177,6 +3172,12 @@ brutto
 101.20
 144.00
 
+1510
+
+134.70
+
+0091
+
 Ergänzender Text
 
 916.01
@@ -3185,7 +3186,6 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
-1510
 1511
 
 1512
@@ -3204,7 +3204,6 @@ brutto
 [1]
 (Fr.)
 
-0091
 0099
 1090
 9018
@@ -3257,10 +3256,10 @@ brutto
 9099
 1091
 1099
+2092
 
 Ergänzender Text
 
-134.70
 144.00
 123.20
 168.00
@@ -3310,6 +3309,7 @@ Ergänzender Text
 155.20
 168.00
 178.20
+168.00
 
 27
 
@@ -3327,7 +3327,6 @@ brutto
 [1]
 (Fr.)
 
-2092
 2093
 2097
 2098
@@ -3351,7 +3350,6 @@ brutto
 
 Ergänzender Text
 
-168.00
 178.20
 156.40
 164.60
@@ -3540,10 +3538,12 @@ Ergänzender Text
 2204. 2129
 2139
 2149
+2150
 
 300.00
 242.00
 245.00
+25.00 keine GEB erforderlich [2]
 
 (je hl)
 
@@ -3566,11 +3566,9 @@ Ergänzender Text
 
 (Fr.)
 
-2150
 2929
 2939
 
-25.00 keine GEB erforderlich [2]
 327.00
 108.00
 (je 100 kg brutto)
