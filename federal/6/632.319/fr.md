@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20050201-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats ayant conclu des accords de libre-échange
 (excepté la CE et l’AELE)
-du 27 juin 1995 (Etat le 1er février 2005)
+du 27 juin 1995 (Etat le 7 juin 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 19821
@@ -31,11 +31,11 @@ Droits de douane à l’importation
 
 Les taux des droits de douane figurant à l’annexe 2 sont applicables aux marchandises provenant de la Turquie, des Iles Féroé, d’Israël, de la Roumanie, de la Bulgarie,
 du Maroc, de la Cisjordanie et de la bande de Gaza, de la Macédoine, du Mexique,
-de la Croatie, de la Jordanie, de Singapour ainsi que du Chili et bénéficiant du
-régime préférentiel au sens des accords et arrangements mentionnés dans le préambule.
+de la Croatie, de la Jordanie, de Singapour, du Chili et de la Tunisie et bénéficiant du
+régime préférentiel au sens des accords et arrangements mentionnés dans l'annexe 1.
 Art. 1a4
 
-Droits de douane à l’importation
+Contingents tarifaires5
 
 1 Lors de l’importation dans le cadre de contingents, les droits de douane figurant
 
@@ -44,7 +44,7 @@ sont perçus sur les importations.
 2 L’Administration fédérale des douanes répartit les parts de contingent tarifaire sur
 
 demande. Est déterminant l’ordre d’arrivée des demandes; pour les numéros du tarif
-des douanes5 2402.2020 et 2403.1000, l’ordre de réception des déclarations d’importation. Le jour où un contingent tarifaire arrive à épuisement, la répartition se fait
+des douanes6 2402.2020 et 2403.1000, l’ordre de réception des déclarations d’importation. Le jour où un contingent tarifaire arrive à épuisement, la répartition se fait
 proportionnellement en fonction de la quantité totale demandée ce jour-là.
 3 Les
 
@@ -58,12 +58,13 @@ RS 946.201
 2
 RS 632.10
 3
-Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er déc. 2004
-(RO 2004 4673).
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2005 (RO 2005 2257).
 4
 Introduit par le ch. I de l’O du 22 août 2001, en vigueur depuis le 1er oct. 2001
 (RO 2001 2130).
 5
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2005 (RO 2005 2257).
+6
 RS 632.10 annexe
 
 1
@@ -92,7 +93,7 @@ Mesures de protection à l’exportation
 
 1 En accord avec le Département fédéral des finances, le Département fédéral de
 
-l’économie6 peut suspendre l’application des taux préférentiels figurant à l’annexe 2
+l’économie7 peut suspendre l’application des taux préférentiels figurant à l’annexe 2
 ou subordonner l’exportation de marchandises à certaines conditions ou charges,
 afin d’empêcher que l’on élude, par la réexportation vers des Etats non membres de
 la CE ou de l’AELE ou avec lesquels aucun accord de libre-échange n’a été conclu,
@@ -108,22 +109,22 @@ Les taux des droits de douane figurant dans les annexes de la présente ordonnan
 s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans
 les protocoles des accords mentionnés dans le préambule et dans les annexes des
 arrangements mentionnés dans le préambule.
-Art. 4a7
+Art. 4a8
 
 Préférences douanières selon l’emploi
 
 Si l’octroi d’une préférence douanière dépend de l’emploi auquel les marchandises
 sont destinées, l’art. 40 de l’ordonnance du 10 juillet 1926 relative à la loi sur les
-douanes8 s’applique.
+douanes9 s’applique.
 Art. 5
 
 Modification de la présente ordonnance
 
 Le Département fédéral de l’économie est habilité à modifier les annexes dans la
 mesure où cette compétence ressort d’une loi ou d’une ordonnance.
-6
 7
 8
+9
 
 2
 
@@ -145,44 +146,45 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 25 mars 19929 sur les droits de douane applicables aux marchandises dans le trafic avec la Turquie;
+l’ordonnance du 25 mars 199210 sur les droits de douane applicables aux
+marchandises dans le trafic avec la Turquie;
 
 b.
 
-l’ordonnance du 24 juin 199210 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
+l’ordonnance du 24 juin 199211 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
 
 c.
 
-l’ordonnance du 14 décembre 199211 sur les droits de douane applicables
+l’ordonnance du 14 décembre 199212 sur les droits de douane applicables
 aux marchandises dans le trafic avec Israël;
 
 d.
 
-l’ordonnance du 31 mars 199312 sur les droits de douane applicables aux
+l’ordonnance du 31 mars 199313 sur les droits de douane applicables aux
 marchandises dans le trafic avec les Etats Baltes (Estonie, Lettonie, Lituanie);
 
 e.
 
-l’ordonnance du 26 avril 199313 sur les droits de douane applicables aux
+l’ordonnance du 26 avril 199314 sur les droits de douane applicables aux
 marchandises dans le trafic avec la Roumanie;
 
 f.
 
-l’ordonnance du 14 juin 199314 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
+l’ordonnance du 14 juin 199315 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
 
 g.
 
-l’ordonnance du 30 septembre 199315 sur les droits de douane applicables
+l’ordonnance du 30 septembre 199316 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Hongrie;
 
 h.
 
-l’ordonnance du 12 novembre 199316 sur les droits de douane applicables
+l’ordonnance du 12 novembre 199317 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Pologne;
 
 i.
 
-l’ordonnance du 14 mars 199417 sur les droits de douane applicables aux
+l’ordonnance du 14 mars 199418 sur les droits de douane applicables aux
 marchandises provenant des Iles Féroé.
 
 Art. 7
@@ -191,7 +193,6 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-9
 10
 11
 12
@@ -200,6 +201,7 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 15
 16
 17
+18
 
 [RO 1992 823 1315 art. 5 ch. 3, 1994 1430 art. 5]
 [RO 1992 1315, 1994 1430 art. 7]
@@ -217,31 +219,55 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 
 Régime tarifaire AELE
 
-Annexe 118
+Annexe 119
 
 Liste des accords ainsi que des arrangements sous forme
 d’un échange de lettres cités au préambule
-Art. 3 à 6 de l’accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie
-(TR) 19,
-Arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la
-Confédération suisse et la Turquie relatif au commerce des produits agricoles20,
-Art. 3 à 6 de l’accord du 17 septembre 1992 entre les Etats de l’AELE et Israël
-(IL)21,
-Arrangement du 17 septembre 1992 sous forme d’un échange de lettres entre la
-Confédération suisse et Israël relatif au commerce des produits agricoles22,
-Art. 3 à 7 de l’accord du 10 décembre 1992 entre les Etats de l’AELE et la Roumanie (RO)23,
-Arrangement du 12 mars 1993 sous forme d’un échange de lettres entre la Confédération suisse et la Roumanie relatif au commerce des produits agricoles24,
-Art. 3 à 7 de l’accord du 29 mars 1993 entre les Etats de l’AELE et la République de
-Bulgarie (BG)25,
-Arrangement du 29 mars 1993 sous forme d’un échange de lettres entre la Confédération suisse et la République de Bulgarie relatif au commerce des produits agricoles26,
-Art. 3 et 4 de l’accord du 12 janvier 1994 entre les Gouvernements de la Suisse, du
-Danemark et des Iles Féroé sur le libre-échange entre la Suisse et les Iles Féroé
-(FO)27,
-Art. 3 à 7 de l’accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du
-Maroc (MA)28,
-Arrangement du 19 juin 1997 sous forme d’un échange de lettres entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles29,
+1.
 
-18
+Art. 3 à 6 de l’accord du 10 décembre 1991 entre les pays de l’AELE et la
+Turquie (TR), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce
+des produits agricoles20,
+
+2.
+
+art. 3 à 6 de l’accord du 17 septembre 1992 entre les Etats de l’AELE et
+Israël (IL), et arrangement du 17 septembre 1992 sous forme d’un échange
+de lettres entre la Confédération suisse et Israël relatif au commerce de produits agricoles21,
+
+3.
+
+art. 3 à 7 de l’accord du 10 décembre 1992 entre les Etats de l’AELE et la
+Roumanie (RO), et arrangement du 12 mars 1993 sous forme d’un échange
+de lettres entre la Confédération suisse et la Roumanie relatif au commerce
+des produits agricoles22,
+
+4.
+
+art. 3 à 7 de l’accord du 29 mars 1993 entre les Etats de l’AELE et la République de Bulgarie (BG), et arrangement du 29 mars 1993 sous forme d’un
+échange de lettres entre la Confédération suisse et la République de Bulgarie
+relatif au commerce des produits agricoles23,
+
+5.
+
+art. 3 et 4 de l’accord du 12 janvier 1994 entre le Gouvernement suisse d’une
+part, et le Gouvernement du Danemark et le Gouvernement autonome des
+Iles Féroé d’autre part, sur le libre-échange entre la Suisse et les Iles Féroé
+(FO)24,
+
+6.
+
+art. 3 à 7 de l’accord du 19 juin 1997 entre les Etats de l’AELE et le
+Royaume du Maroc (MA), et arrangement du 19 juin 1997 sous la forme
+d’un échange de lettres entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles25,
+
+7.
+
+art. 3 à 7 de l’accord intérimaire du 30 novembre 1998 entre les Etats de
+l’AELE et l’OLP agissant pour le compte de l’Autorité palestinienne (PS), et
+arrangement du 30 novembre 1998 sous la forme d’un échange de lettres entre la Confédération suisse et l’Autorité palestinienne relatif au commerce
+des produits agricoles26,
+
 19
 20
 21
@@ -250,85 +276,87 @@ Arrangement du 19 juin 1997 sous forme d’un échange de lettres entre la Conf�
 24
 25
 26
-27
-28
-29
 
 4
 
-Nouvelle teneur selon le ch. II de l’O du 28 avril 2004, en vigueur depuis le 1er déc. 2004
-(RO 2004 4673).
-RS 0.632.317.631
+Nouvelle teneur selon le ch. II de l’O du 11 mai 2005 (RO 2005 2257).
 RS 0.632.317.631
 RS 0.632.314.491
-RS 0.632.314.491
 RS 0.632.316.631
-RS 0.632.316.631
-RS 0.632.312.141
 RS 0.632.312.141
 RS 0.632.313.141
 RS 0.632.315.491
-RS 0.632.315.491
+RS 0.632.316.251
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
 
 632.319
 
-Art. 3 à 7 de l’accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
-l’OLP agissant pour le compte de l’Autorité palestinienne (PS)30,
-Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre la
-Confédération suisse et l’Autorité palestinienne relatif au commerce des produits
-agricoles31,
-Art. 3 à 7 de l’accord du 19 juin 2000 entre les Etats de l’AELE et la République de
-Macédoine (MK)32,
-Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles33,
-Art. 3 à 7 de l’accord du 27 novembre 2000 entre les Etats de l’AELE et le Mexique
-(MX)34,
-Accord agricole du 27 novembre 2000 entre la Confédération suisse et le Mexique35,
-Art. 3 à 7 de l’accord du 21 juin 2001 entre les Etats de l’AELE et la Croatie (HR)36,
-Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la Confédération suisse et la Croatie37,
-Art. 4 à 8 de l’accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de
-Jordanie (JO)38,
-Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la Confédération suisse et le Royaume de Jordanie39,
-Art. 3 à 11 de l’accord du 26 juin 2002 entre les Etats de l’AELE et la République de
-Singapour (SG) 40,
-Accord agricole du 26 juin 2002 entre la Confédération suisse et la République de
-Singapour41,
-Art. 4 à 15 de l’accord du 26 juin 2003 entre les Etats de l’AELE et la République
-du Chili (CL)42,
-Accord agricole du 26 juin 2003 entre la Confédération suisse et la République du
-Chili43.
+8.
 
+art. 3 à 7 de l’accord du 19 juin 2000 entre les Etats membres de l’AELE et
+la République de Macédoine (MK), et arrangement du 19 juin 2000 sous
+forme d’un échange de lettres entre la Confédération suisse et la République
+de Macédoine relatif au commerce des produits agricoles27,
+
+9.
+
+art. 3 à 7 de l’accord de libre-échange du 27 novembre 2000 entre les Etats
+de l’AELE et les Etats-Unis du Mexique (MX)28, et accord agricole du
+27 novembre 2000 entre la Confédération suisse et les Etats-Unis du Mexique29,
+
+10.
+
+art. 3 à 7 de l’accord du 21 juin 2001 entre les Etats de l’AELE et la République de Croatie (HR), et arrangement du 21 juin 2001 sous forme d’un
+échange de lettres entre la Confédération suisse et la République de Croatie
+relatif au commerce des produits agricoles30,
+
+11.
+
+art. 4 à 8 de l’accord du 21 juin 2001 entre les Etats de l’AELE et le
+Royaume hachémite de Jordanie (JO), et arrangement du 21 juin 2001 sous
+forme d’un échange de lettres entre la Confédération suisse et le Royaume
+hachémite de Jordanie relatif au commerce des produits agricoles31,
+
+12.
+
+art. 3 à 11 de l’accord de libre-échange du 26 juin 2002 entre les Etats de
+l’AELE et la République de Singapour (SG)32, et accord agricole du 26 juin
+2002 entre la Confédération suisse et la République de Singapour33,
+
+13.
+
+art. 4 à 15 de l’accord de libre-échange du 26 juin 2003 entre les Etats de
+l’AELE et la République du Chili (CL), et accord complémentaire du 26 juin
+2003 sur le commerce des produits agricoles entre la Confédération suisse et
+la République du Chili34,
+
+14.
+
+art. 2 à 10 de l’accord du 17 décembre 2004 entre les Etats de l’AELE et la
+République tunisienne (TN), et accord du 17 décembre 2004 sous forme
+d’un échange de lettres entre la Confédération suisse et la République tunisienne relatif au commerce des produits agricoles35.
+
+27
+28
+29
 30
 31
 32
 33
 34
 35
-36
-37
-38
-39
-40
-41
-42
-43
 
-FF 1999 1144
-FF 1999 1182
-RS 0.632.315.201.1
 RS 0.632.315.201.1
 RS 0.632.315.631.1
 RS 0.632.315.631.11
 RS 0.632.312.911
-RS 0.632.312.911
-RS 0.632.314.671
 RS 0.632.314.671
 RS 0.632.316.891.1
 RS 0.632.316.891.11
-FF 2003 6543
-FF 2003 6621
+RS 0.632.312.451
+RS 0.632.317.581
 
 5
 
@@ -336,7 +364,7 @@ FF 2003 6621
 
 Régime tarifaire AELE
 
-Annexe 244
+Annexe 236
 N° du tarif
 
 Taux préférentiels
@@ -382,8 +410,11 @@ moins
 11 91
 12 10
 12 91
+19 10
+36
+[37]
 
-44
+6
 
 exempt
 80.—
@@ -420,6 +451,7 @@ exempt
 30.—
 exempt
 40.—
+exempt
 
 9.—
 9.—
@@ -457,7 +489,7 @@ SG, CL
 SG, CL
 BG
 TR, IL, RO, MX, SG, CL
-(TR, IL)[45], RO, MX, SG, CL
+(TR, IL)[37], RO, MX, SG, CL
 TR, IL, RO, MX, SG, CL
 TR, IL, RO, MX, SG, CL
 RO, BG,
@@ -480,12 +512,10 @@ CL
 RO, BG, CL
 RO, BG,
 CL
+RO, BG, CL
 
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2005 541).
-[45] animaux de ce n°, à l’exception des lapins
-
-6
+Nouvelle teneur selon le ch. II de l’O du 11 mai 2005 (RO 2005 2257).
+animaux de ce n°, à l’exception des lapins
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -501,7 +531,6 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
-19 10
 19 81
 21 10
 21 91
@@ -537,7 +566,6 @@ moins
 12 10
 14 81
 
-exempt
 40.—
 exempt
 30.—
@@ -591,7 +619,6 @@ exempt
 15.—
 15.—
 
-RO, BG, CL
 RO, BG,
 CL
 RO, BG, CL
@@ -676,6 +703,7 @@ exempt
 20 00
 40 00
 90 10
+9080
 0210. 11 10
 11 91
 19 10
@@ -691,12 +719,15 @@ exempt
 20 90
 30 90
 0407. 00 10
-0408. 91 10
 
-[46]
-[47]
-[48]
-[49]
+[38]
+[39]
+[40]
+[41]
+[42]
+[43]
+
+8
 
 exempt
 
@@ -722,6 +753,7 @@ exempt
 
 exempt
 exempt
+exempt
 150.—
 exempt
 150.—
@@ -732,7 +764,6 @@ em
 
 47.—
 exempt
-239.—
 
 8.—
 10.—
@@ -740,15 +771,14 @@ exempt
 16.—
 16.—
 3.—
-16.—
 
-TR[46], RO, BG, JO, CL
-(RO, BG,)[46]
+TR[38], RO, BG, JO, CL
+(RO, BG,)[38]
 RO, BG, CL
 RO, BG, CL
 RO, BG, CL
-TR[46], RO, BG,
-(RO, BG,)[46]
+TR[38], RO, BG,
+(RO, BG,)[38]
 CL
 RO, BG, CL
 RO, BG, CL
@@ -757,22 +787,23 @@ RO, BG, CL
 TR, RO, BG, CL
 TR, RO, BG,
 CL
-TR[46], RO, BG,
-(RO, BG)[46]
+TR[38], RO, BG,
+(RO, BG)[38]
 CL
 RO, BG
 TR
-(RO, BG, MA, PS, MK, MX, HR, JO, SG,
-CL)[47]
-BG[48]
+(RO, BG, MA, PS, MK, MX, HR, JO, SG, CL,
+TN)[39]
+BG[40], TN[41]
+TN[42]
 CL
 CL
 CL
 CL
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
+JO, SG, CL,TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
 HR
 HR
 RO, BG, HR
@@ -781,17 +812,14 @@ HR
 HR
 MK, MX
 JO, CL
-MX[49]
-MX[50]
-CL
+MX[43]
 
 foies
 de baleine
 de cerf
-oeufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires
-[50] sans addition de sucre ou d’autres édulcorants
-
-8
+d’autruches
+de chameaux
+œufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -807,8 +835,10 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+0408. 91 10
 99 10
 
+239.—
 71.—
 
 0409. 00 00
@@ -842,9 +872,10 @@ moins
 40 91
 40 99
 
-[51]
-[52]
-[53]
+[44]
+[45]
+[46]
+[47]
 
 38.—
 19.—
@@ -875,6 +906,7 @@ exempt
 exempt
 exempt
 
+16.—
 8.—
 5.—
 12.—
@@ -889,15 +921,17 @@ exempt
 20.—
 20.—
 
-MX[50]
+MX[44]
+CL
+MX[44]
 CL
 TR, IL
 RO, BG, MK
 PS
-MX, CL, PS[51]
-MX[52]
+MX, CL, PS[45]
+MX[46]
 HR
-HR[53]
+HR[47]
 MX, SG, CL
 TR, IL, MX, SG
 TR, IL, MX, SG
@@ -929,8 +963,9 @@ CL
 MK, JO
 MK, JO
 
+sans addition de sucre ou d’autres édulcorants
 en récipients de céramique n’excédant pas 1 kg
-pour la mise en oeuvre industrielle
+pour la mise en œuvre industrielle
 miel d’acacias
 
 9
@@ -1007,6 +1042,7 @@ exempt
 
 4.—
 exempt
+exempt
 
 00 20
 
@@ -1020,21 +1056,12 @@ exempt
 
 exempt
 
-0703. 10 11/10 13
-10 20/10 21
-10 30/10 31
-10 40/10 41
-
-exempt
-exempt
-exempt
-exempt
-
-[54]
-[55]
-[56]
-[57]
-[58]
+[48]
+[49]
+[50]
+[51]
+[52]
+[53]
 
 10
 
@@ -1054,28 +1081,28 @@ exempt
 1.40
 3.—
 
-(TR, IL, MK)[54]
-CL54
+(TR, IL, MK)[48]
+CL[48]
 TR, IL
-CL[55]
+CL[49]
 MK
 TR, IL
 CL
-TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
-TR, IL, RO, BG, MA, PS, MK, MX, JO
+TR, IL, RO, BG, MA, PS, MK, MX, JO, CL, TN
+TR, IL, RO, BG, MA, PS, MK, MX, JO, TN
 CL
-TR, IL, RO, BG, MA, PS, MK, JO, CL
+TR, IL, RO, BG, MA, PS, MK, JO, CL, TN
 MX
-TR, IL, RO, BG, MA, PS, MK, JO, CL
+TR, IL, RO, BG, MA, PS, MK, JO, CL, TN
 MX
-SG[56]
+SG[50]
 MX
 MX
-MX, JO[57]
-SG56
-TR, IL, RO, BG, MA, MX, JO, CL
+MX, JO[51]
+SG[50]
+TR, IL, RO, BG, MA, MX, JO, CL, TN
 TR
-IL, RO, MA, MX, JO, CL
+IL, RO, MA, MX, JO, CL, TN
 MX, CL
 MX
 MX
@@ -1088,24 +1115,22 @@ CL
 MA, MX, JO
 MA, PS, MK, JO, CL
 HR
-(TR, IL, RO, BG)[58], MA, PS, MK, MX, HR,
-JO, CL
-(TR, IL, RO, BG)[58], MA, PS, MK, MX, HR,
-JO, CL
-(TR, IL, RO, BG)[58], MA, PS, MK, MX, HR,
-JO, CL
-(TR, IL, RO, BG)[58], MA, PS, MK, MX, HR,
-JO, CL
-MA, MK, MX, HR, JO, SG, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
+TN[52]
+(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
+JO, CL, TN
+(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
+JO, CL, TN
+(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
+JO, CL, TN
+(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
+JO, CL, TN
 
 plantes d’ornement
 autres que les plantes d’ornement
 orchidées spp. Dendrobiums, Mokaras, Aratheas, Oncidiums
-oeillets
-du 1.11–31.3
+œillets
+dans les limites d’un contingent tarifaire annuel de 1500 t
+1.11–31.3
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -1121,6 +1146,10 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+0703. 10 11/10 13
+10 20/10 21
+10 30/10 31
+10 40/10 41
 10 50/10 51
 10 60/10 61
 10 70/10 71
@@ -1159,14 +1188,15 @@ moins
 21 10/21 11
 0706. 10 10/10 11
 10 20/10 21
-10 30/10 31
-90 11/90 18
-90 21/90 28
-90 30/90 31
-[59]
-[60]
-[61]
 
+[54]
+[55]
+[56]
+
+exempt
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1207,22 +1237,21 @@ exempt
 3.50
 1.90
 1.90
-1.90
-2.—
-3.50
-5.—
 
 5.—
 
 2.10
 2.10
-2.10
 
+MA, MK, MX, HR, JO, SG, CL
 TR, IL, RO, MA, MK, MX, HR, JO, CL
 TR, IL, RO, MA, MK, MX, HR, JO, CL
 TR, IL, RO, MA, MK, MX, HR, JO, CL
 TR, IL, RO, MA, MK, MX, HR, JO, CL
-BG, MA, MX, JO, SG, CL
+TR, IL, RO, MA, MK, MX, HR, JO, CL
+TR, IL, RO, MA, MK, MX, HR, JO, CL
+TR, IL, RO, MA, MK, MX, HR, JO, CL
+BG, MA, MX, JO, SG, CL, TN
 TR, MA, MK, HR, JO, CL
 TR, MA, MK, HR, JO
 TR, MA, MK
@@ -1237,18 +1266,18 @@ RO, BG, MA, MK, MX, HR, JO, CL
 RO, BG, MA, MK, MX, HR, JO, CL
 TR, IL, MA, MX, JO, CL
 RO
-TR, IL[59], MA, MX, JO, CL
+TR, IL[54], MA, MX, JO, CL
 RO
 IL, RO, MA, PS, MK, HR, JO, CL
-IL[60], RO, MA, PS, MK, HR, JO, CL
+IL[55], RO, MA, PS, MK, HR, JO, CL
 RO, MA, JO, CL
 RO, MA, JO, CL
 RO, MA, JO, CL
 RO, MA, MK, HR, JO, CL
 IL, MA, PS, HR, JO, CL
-IL[61], MA, PS, HR, JO, CL
+IL[56], MA, PS, HR, JO, CL
 IL, MA, HR, JO, CL
-IL[61], MA, HR, JO, CL
+IL[56], MA, HR, JO, CL
 MA, PS, HR, JO, CL
 MA, HR, JO, CL
 MA, HR, JO, CL
@@ -1261,15 +1290,10 @@ MA
 JO, CL
 MA
 JO, CL
-MA
-CL
-MA, JO, CL
-MA, JO, CL
-MA, JO, CL
 
-du 1.11–30.11
-du 1.1–1.3/10.4–31.5
-du 1.3–31.3/1.11–31.12
+1.11–30.11
+1.1–1.3/10.4–31.5
+1.3–31.3/1.11–31.12
 
 11
 
@@ -1286,14 +1310,38 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+10 30/10 31
+90 11/90 18
+90 21/90 28
+90 30/90 31
 90 40/90 41
 90 50/90 51
 90 60/90 61
 90 90
 0707. 00 10/00 11
+
+1.90
+2.—
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+
 00 20/00 21
+
+5.—
+
 00 30/00 31
+
+5.—
+
 00 40/00 41
+
+5.—
+
 00 50
 0708. 10 10
 10 11
@@ -1312,28 +1360,15 @@ moins
 90 80
 90 81
 90 90
-0709. 10 10
-10 11
-20 10/20 11
-20 90
-30 10
 
-[62]
-[63]
+[57]
+[58]
 
 12
 
-du 16.11–31.3
-du 1.11–15.11
+16.11–31.3
+1.11–15.11
 
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
 3.50
 exempt
 5.—
@@ -1362,14 +1397,8 @@ exempt
 5.—
 5.—
 exempt
-exempt
-5.—
-5.—
-exempt
-3.50
-2.50
-exempt
-5.—
+
+2.10
 
 5.—
 
@@ -1380,58 +1409,56 @@ exempt
 
 5.—
 
-3.50
-
+MA
+CL
 MA, JO, CL
 MA, JO, CL
 MA, JO, CL
 MA, JO, CL
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO, CL
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO, CL
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO
+MA, JO, CL
+MA, JO, CL
+MA, JO, CL
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+CL, TN
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+CL, TN
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+TN
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+TN
 TR, IL, RO, BG, MA, MK, HR
 JO
-(TR, IL)[58], MA, CL
+(TR, IL)[53], MA, CL
 RO, BG
 RO, BG, MA, CL
-(TR, IL)[58], MA, CL
+(TR, IL)[53], MA, CL, TN
 RO, BG
-RO, BG, MA, CL
+RO, BG, MA, CL, TN
+(TR, IL)[53], MA, PS, MK, JO, CL
+RO, BG
+(TR, IL)[57], MA, PS, MK, JO, CL
+RO, BG
 (TR, IL)[58], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[62], MA, PS, MK, JO, CL
+(TR, IL)[57], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[63], MA, PS, MK, JO, CL
+(TR, IL)[58], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[62], MA, PS, MK, JO, CL
+(TR, IL)[57], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[63], MA, PS, MK, JO, CL
+(TR, IL)[58], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[62], MA, PS, MK, JO, CL
+(TR, IL)[57], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[63], MA, PS, MK, JO, CL
+(TR, IL)[58], MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)[62], MA, PS, MK, JO, CL
-RO, BG
-(TR, IL)[63], MA, PS, MK, JO, CL
-RO, BG
-(TR, IL)[58], MA
+(TR, IL)[53], MA
 RO
-(TR, IL)[58], MA, CL
+(TR, IL)[53], MA, CL, TN
 RO
-RO, MA, CL
-(TR, IL)[58], MA, CL
+RO, MA, CL, TN
+(TR, IL)[53], MA, CL, TN
 RO
-(TR, IL)[58], MA, HR, JO, CL
-RO
-RO, MA, HR, JO, CL
-MA, MX, HR, JO, CL
-MA
-HR
-JO, CL
-(TR, IL)[58], MA, HR, JO, CL
-(TR, IL)[64]
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -1447,6 +1474,11 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+0709. 10 10
+10 11
+20 10/20 11
+20 90
+30 10
 30 11
 40 10/40 11
 40 20/40 21
@@ -1455,26 +1487,10 @@ moins
 52 00
 59 00
 60 11
-
-5.—
-5.—
-5.—
-5.—
-5.—
-exempt
-exempt
-exempt
-exempt
-
 60 12
 60 90
 70 10/70 11
 70 90
-
-5.—
-exempt
-5.—
-
 90 40/90 41
 90 50/90 51
 90 80
@@ -1487,23 +1503,27 @@ exempt
 51 00
 59 00
 90 10
-90 90
-0712. 20 00
-31 00/39 00
-90 21
-90 70
 
-[64]
-[65]
-[66]
-[67]
-[68]
-[69]
-[70]
-[71]
-[72]
-[73]
-
+exempt
+5.—
+5.—
+exempt
+3.50
+2.50
+exempt
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+exempt
+exempt
+exempt
+exempt
+5.—
+exempt
+5.—
 3.50
 5.—
 5.—
@@ -1518,21 +1538,23 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-10.—
+
+3.50
 
 5.—
 
 5.—
 5.—
 
-4.—
-
-10.—
-15.—
-
+(TR, IL)[53], MA, HR, JO, CL, TN
+RO
+RO, MA, HR, JO, CL, TN
+MA, MX, HR, JO, CL
+MA
+HR
+JO, CL
+(TR, IL)[53], MA, HR, JO, CL
+(TR, IL)[59]
 RO, BG, PS
 TR, IL, RO, BG, MA, PS, HR, JO, CL
 IL, MA, PS, HR, JO, CL
@@ -1550,39 +1572,35 @@ MA
 HR, JO, CL
 IL, MA, PS, HR, JO, CL
 TR, IL, MA, HR, CL
-JO[65]
-IL[66], MA
+JO[60]
+IL[61], MA
 HR, CL
-(TR, MA)[67], IL[68], PS[78]
-HR, JO[67] + [69], CL
-JO[70]
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, MA, PS, JO, SG, CL
+(TR, MA, TN)[62], IL[63], PS[74]
+HR, JO[62]+[64], CL
+JO[65]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, MA, PS, JO, SG, CL, TN
 TR, IL, MA, MX, JO, SG, CL
-MA, MX, JO
+MA, MX, JO, TN[66]
 TR
 TR
 TR
-(TR, IL, PS, JO)[71], MA[71] + [72], MX[72],
-SG[73]
-RO
-TR, IL, BG, MA, MK, MX, CL
-TR, IL, RO, BG, MA, MX, SG, CL
-MK, CL
-MA
-IL, MA, MK
 
-du 16.10–31.10/1.4–31.5
+[59]
+[60]
+[61]
+[62]
+[63]
+
+16.10–31.10/1.4–31.5
 de type Baladi
 cresson de fontaine
 olives
 olives, aneth, marjolaine cultivée, oseille, cerfeuil, coriandre, sarriette, livèche, roquette,
 estragon
-coriandre
-okra et molochia
-piments du genre Capsicum ou du genre Pimenta
-oignons
-oignons
+[64] coriandre
+[65] okra et molochia
+[66] concombres
 
 13
 
@@ -1599,15 +1617,13 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+90 90
+0712. 20 00
+31 00/39 00
+90 21
+90 70
 90 81
-
-exempt
-exempt
-
 90 89
-
-exempt
-exempt
 
 0713. 10 11
 10 12
@@ -1636,26 +1652,27 @@ exempt
 33 99
 39 19
 39 99
-40 19
-40 91
-40 92
-40 99
-50 15
-50 18
-50 19
-50 99
-90 19
-90 99
-0714. 10 10
+[67]
+[68]
+[69]
+[70]
+[71]
+[72]
+[73]
 [74]
-[75]
-[76]
-[77]
-[78]
 
 14
 
 exempt
+exempt
+exempt
+10.—
+exempt
+exempt
+exempt
+exempt
+
+exempt
 
 exempt
 exempt
@@ -1671,15 +1688,11 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
+4.—
+
+10.—
+15.—
 10.—
 20.—
 15.—
@@ -1701,26 +1714,29 @@ exempt
 –.90
 –.90
 
-2.25
-2.25
-
-–.15
-
-(TR, IL, MA, MK)[74]
-CL[75]
-IL[76]
-(TR, IL, MA)[74]
-CL[75]
-IL[76], RO[77], MK
-IL[78]
+(TR, IL, PS, JO)[67], MA[67]+[68], MX[68],
+SG[69]
+RO
+TR, IL, BG, MA, MK, MX, CL
+TR, IL, RO, BG, MA, MX, SG, CL
+MK, CL
+MA, TN
+IL, MA, MK
+(TR, IL, MA, MK, TN)[70]
+CL[71]
+IL[72]
+(TR, IL, MA, TN)[70]
+CL[71]
+IL[72], RO[73], MK
+IL[74]
 RO, BG
 RO, BG
 RO, BG,
-RO, BG, MA, MX, SG, CL
+RO, BG, MA, MX, SG, CL, TN
 RO
 RO
 RO
-MA, CL
+MA, CL, TN
 MX, JO, SG, CL
 TR, IL
 TR, IL
@@ -1742,18 +1758,10 @@ IL, RO, BG, MA, MX, JO, CL
 MA, JO, CL
 MA, MX, JO, SG, CL
 MA, JO, CL
-JO, SG, CL
-TR
-TR
-TR, MA, MX, JO, SG, CL
-CL
-CL
-JO, SG, CL
-MA, JO, CL
-MX, JO, SG, CL
-MA, JO, CL
-TR, IL
 
+piments du genre Capsicum ou du genre Pimenta
+oignons
+oignons
 aulx et tomates, non mélangés
 tomates
 cerfeuil, roquette, estragon, persil
@@ -1774,10 +1782,29 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+40 19
+40 91
+40 92
+40 99
+50 15
+50 18
+50 19
+50 99
+90 19
+90 99
+0714. 10 10
 10 90
 20 10
 20 90
 
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 –.60
 exempt
 exempt
@@ -1808,14 +1835,8 @@ exempt
 30 00
 40 00
 50 00
-0805. 10 00
-20 00
-40 00
-50 00
-90 00
-0806. 10 11
-[79]
-[80]
+[75]
+[76]
 
 –.60
 exempt
@@ -1837,15 +1858,11 @@ exempt
 exempt
 exempt
 exempt
-2.—
-exempt
-2.—
-exempt
-exempt
-exempt
-exempt
-10.—
 
+2.25
+2.25
+
+–.15
 –.75
 –.75
 –.75
@@ -1861,10 +1878,17 @@ exempt
 4.—
 4.—
 
-5.—
-5.—
-1.50
-
+JO, SG, CL
+TR
+TR
+TR, MA, MX, JO, SG, CL
+CL
+CL
+JO, SG, CL
+MA, JO, CL, TN
+MX, JO, SG, CL
+MA, JO, CL
+TR, IL
 MA
 TR, IL
 MA
@@ -1878,40 +1902,29 @@ TR, IL
 MA
 CL
 TR, IL, MX, SG, CL
-TR, IL, MA[79], PS, MX, CL
-TR, IL, MA[79], PS, MX, CL
-CL[80]
+TR, IL, MA[75], PS, MX, CL, TN
+TR, IL, MA[75], PS, MX, CL, TN
+CL[76]
 TR
 TR
-TR, (MA, SG)[79], CL[80]
+TR, (MA, SG)[75], CL[76]
 RO, BG
 RO, BG
-RO, BG, (MA, SG)[79], MX, CL
+RO, BG, (MA, SG)[75], MX, CL
 TR, RO, BG
 TR, RO, BG
-TR, RO, BG, (MA, SG)[79], MX, CL
+TR, RO, BG, (MA, SG)[75], MX, CL
 BG, MX, SG, CL
-TR, IL, MA[79], MX, SG, CL
+TR, IL, MA[75], MX, SG, CL
 TR, IL, MX, SG, CL
 MX, CL
 MX
-TR, IL, MA, MX, JO, SG, CL
+TR, IL, MA, MX, JO, SG, CL, TN
 TR, IL, MA, MX, HR, JO, SG, CL
 TR, MA, MX, HR, JO, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MA, MX, SG, CL
 TR, IL, MX, JO, SG, CL
-TR, IL, MA, PS
-JO, CL
-MX
-TR, IL, MA, PS
-HR, JO, CL
-MX
-TR, IL, PS
-MA, MX, JO, SG, CL
-TR, IL, MA, MX, JO, SG, CL
-MX, JO, CL
-PS
 
 pour l’alimentation humaine
 dans les limites d’un contingent tarifaire annuel total de 100 t (positions tarifaires
@@ -1932,13 +1945,24 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
-10 12
+0805. 10 00
+20 00
+40 00
+
+2.—
+exempt
+2.—
+exempt
 
 20 00
 0807. 11 00/19 00
 20 00
 0808. 10 11
 
+exempt
+exempt
+exempt
+10.—
 15.—
 exempt
 exempt
@@ -1955,6 +1979,11 @@ exempt
 10 31/10 32
 
 2.50
+
+50 00
+90 00
+0806. 10 11
+10 12
 
 20 11
 
@@ -1984,9 +2013,6 @@ exempt
 40 00
 50 00
 60 00
-90 92
-90 99
-0811. 10 00
 
 exempt
 exempt
@@ -2004,26 +2030,16 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
 
-20 10
-20 90
-90 10
-90 21/90 29
-[81]
-[82]
-[83]
-[84]
-[85]
+[77]
+[78]
+[79]
 
 16
 
-15.50
-26.—
-15.50
-exempt
-exempt
+5.—
+5.—
+1.50
 
 2.—
 2.—
@@ -2032,16 +2048,23 @@ exempt
 2.—
 2.50
 
-22.50
-8.—
-22.50
-
+TR, IL, MA, PS
+JO, CL
+MX, TN
+TR, IL, MA, PS
+HR, JO, CL
+MX, TN
+TR, IL, PS
+MA, MX, JO, SG, CL
+TR, IL, MA, MX, JO, SG, CL, TN
+MX, JO, CL
 PS
-MX[81]
-JO[82]
-CL[83]
-TR, IL, RO, BG, MA, PS, MX, JO, CL
-TR, IL, RO, BG, MA, MK, MX, JO, CL
+PS
+MX[77]
+JO[78]
+CL[79]
+TR, IL, RO, BG, MA, PS, MX, JO, CL, TN
+TR, IL, RO, BG, MA, MK, MX, JO, CL, TN
 TR, IL, MX, SG, CL
 MA, MK, HR
 CL
@@ -2055,8 +2078,8 @@ MA, MK, HR
 CL
 MA, MK, HR
 CL
-TR, RO, BG, MA, PS, MK, MX, SG, CL
-TR, RO, BG, MA, PS, MK, MX, SG, CL
+TR, RO, BG, MA, PS, MK, MX, SG, CL, TN
+TR, RO, BG, MA, PS, MK, MX, SG, CL, TN
 BG, MA, MK, CL
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
@@ -2071,23 +2094,10 @@ RO, BG, MA, MK, MX
 RO, MA, MX, SG, CL
 MA, MX, HR, CL
 TR, IL, MA, MK, MX, SG, CL
-TR, IL, MA, MK, MX, SG, CL
-IL[84], MA, MK, MX, JO, SG, CL
-(BG, MA, MX)[85]
-CL[85]
-MA, MX
-CL
-(MA, MX)[85]
-CL[85]
-MA, CL
-TR, IL, MA, MX, SG, CL
 
-du 1.5–14.7
-du 1.3–31.5
-du 1.1–30.6 dans les limites d’un contigent tarifaire annuel de 1000 t
-kakis, grenades
-sans addition de sucre ou d’autres édulcorants, non présentées en emballages pour la
-vente au détail, destinées à la mise en oeuvre industrielle
+1.5–14.7
+1.3–31.5
+1.1–30.6 : dans les limites d’un contigent tarifaire annuel de 1000 t
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -2103,6 +2113,13 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+90 92
+90 99
+0811. 10 00
+20 10
+20 90
+90 10
+90 21/90 29
 90 90
 0812. 90 10
 90 80
@@ -2127,67 +2144,50 @@ moins
 90 19
 0902. 10 00/40 00
 0903. 00 00
-0904. 11 00/12 00
-20 10
-20 90
-0905. 00 00
-0906. 10 00
-20 00
-0907. 00 00
-0908. 10 10
-10 90
-20 10
-20 90
-30 10
-30 90
+[80]
+[81]
+[82]
+[83]
+[84]
+[85]
 [86]
 [87]
-[88]
-[89]
-[90]
 
 exempt
 exempt
+15.50
+26.—
+15.50
 exempt
-
-2.—
-5.—
-
+exempt
+exempt
+exempt
+exempt
 6.50
 3.50
 exempt
 exempt
 exempt
+29.—
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+22.50
+8.—
+22.50
+
+2.—
+5.—
 
 9.—
-
-29.—
-
 2.40
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
 8.—
 8.—
 1.20
@@ -2199,14 +2199,24 @@ exempt
 35.—
 35.—
 
-(MA, MK, SG) [85]
+TR, IL, MA, MK, MX, SG, CL, TN
+IL[80], MA, MK, MX, JO, SG, CL, TN[81]
+(BG, MA, MX)[82]
+CL[82]
+MA, MX
+CL
+(MA, MX)[82]
+CL[82]
+MA, CL
+TR, IL, MA, MX, SG, CL
+(MA, MK, SG)[82]
 MX, CL
 TR, IL, MA, MX, SG, CL
-(RO, BG, MA, MX)[86]
-IL[87], MA[87] + [88], MX
+(RO, BG, MA, MX)[83]
+(IL, TN)[84], MA[84]+[85], MX
+CL[83]
 CL[86]
-CL[89]
-TR, IL, RO, BG, MA, MK, MX, SG, CL
+TR, IL, RO, BG, MA, MK, MX, SG, CL, TN
 RO, BG, MA, MX, SG, CL
 RO, BG, MA, MX, SG, CL
 RO, BG, MK
@@ -2214,13 +2224,13 @@ CL
 RO, BG, MK
 RO, BG, MX, SG, CL
 MX, SG, CL
-(TR, IL) [90]
-(TR, IL, MK)[90]
+(TR, IL)[87]
+(TR, IL, MK)[87]
 MK
-(TR, IL)[90]
-(TR, IL)[90]
+(TR, IL)[87]
+(TR, IL)[87]
 MK
-TR, IL, MA, MX, JO, SG, CL
+TR, IL, MA, MX, JO, SG, CL, TN
 MX
 TR, IL
 MX
@@ -2229,20 +2239,11 @@ TR, IL
 MX
 MX, SG, CL
 MX, SG, CL, TR
-TR, IL, MX, JO, SG, CL
-TR, IL, BG, MA, MK, MX, JO, SG, CL
-TR, IL, BG, MA, MK, MX, JO, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, CL
-TR, IL, MX, SG
-TR, IL
-TR, IL, MX, SG
-TR, IL
 
+kakis, grenades
+grenades
+sans addition de sucre ou d’autres édulcorants, non présentées en emballages pour la
+vente au détail, destinées à la mise en œuvre industrielle
 fraises
 agrumes
 framboises, groseilles à grappes
@@ -2264,6 +2265,19 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+0904. 11 00/12 00
+20 10
+20 90
+0905. 00 00
+0906. 10 00
+20 00
+0907. 00 00
+0908. 10 10
+10 90
+20 10
+20 90
+30 10
+30 90
 0909. 10 00
 20 00
 30 00
@@ -2296,24 +2310,10 @@ moins
 1106. 20 10
 20 90
 30 90
-1107. 10 92
-10 93
-10 99
-1108. 11 10
-11 20
-11 90
-12 10
-12 20
-12 90
-13 10
-13 20
-13 90
-14 10
-14 20
-14 90
-[91]
-[92]
-[93]
+
+[88]
+[89]
+[90]
 
 18
 
@@ -2336,12 +2336,20 @@ exempt
 exempt
 exempt
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
-exempt
-exempt
-
-exempt
-exempt
 exempt
 exempt
 
@@ -2361,18 +2369,20 @@ farine de bananes
 –.50
 –.50
 1.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.—
-3.—
-6.—
-6.—
 
+TR, IL, MX, JO, SG, CL
+TR, IL, BG, MA, MK, MX, JO, SG, CL
+TR, IL, BG, MA, MK, MX, JO, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, CL
+TR, IL, MX, SG
+TR, IL
+TR, IL, MX, SG
+TR, IL
 TR, IL, CL
 TR, IL, RO, BG, MA, MX, SG
 TR, IL, MX, SG, CL
@@ -2395,8 +2405,8 @@ TR, IL
 TR, IL
 TR, IL, MK
 TR, IL
-(TR, IL)[91]
-(TR, IL)[91]
+(TR, IL)[88]
+(TR, IL)[88]
 MA
 MA
 MA
@@ -2404,22 +2414,7 @@ TR, IL
 TR, IL
 TR, IL
 TR, IL
-TR[92], IL[93]
-HR
-HR
-HR
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL,
-TR, IL
-TR, IL
-TR, IL
+TR[89], IL[90]
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -2435,6 +2430,21 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+1107. 10 92
+10 93
+10 99
+1108. 11 10
+11 20
+11 90
+12 10
+12 20
+12 90
+13 10
+13 20
+13 90
+14 10
+14 20
+14 90
 19 11
 19 12
 19 19
@@ -2471,21 +2481,11 @@ moins
 29 80
 29 90
 30 00
-91 00
-99 99
-1210. 10 00
-20 00
-1211. 10 00
-20 00
-30 00
-40 00
-90 00
-1212. 10 10
-10 99
-20 10
-20 90
-30 00
 
+exempt
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -2514,20 +2514,18 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.—
+3.—
+6.—
+6.—
 3.—
 3.—
 5.—
@@ -2538,8 +2536,21 @@ exempt
 –.50
 –.50
 
-–.50
-
+HR
+HR
+HR
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
 TR, IL
 TR, IL
 TR, IL
@@ -2576,20 +2587,6 @@ TR, IL, HR
 HR
 TR, IL, MX, HR, CL
 MX, CL
-MX, HR, CL
-MX, HR, SG, CL
-BG, MX
-MX
-TR, IL, MX, HR, SG, CL
-TR, IL, MX, HR, SG, CL
-TR, IL, RO, BG, MA, MX, HR, SG, CL
-TR, IL, RO, BG, MA, MX, HR, SG, CL
-TR, IL, RO, BG, MA, MX, HR, SG, CL
-TR, MA, MX, HR, SG
-TR, MA, MX, HR
-TR, IL, MA
-TR, IL, MA, MX, HR, SG, CL
-TR, BG, MA, MX, HR, CL
 
 19
 
@@ -2606,6 +2603,20 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+91 00
+99 99
+1210. 10 00
+20 00
+1211. 10 00
+20 00
+30 00
+40 00
+90 00
+1212. 10 10
+10 99
+20 10
+20 90
+30 00
 91 90
 99 19
 99 98
@@ -2626,10 +2637,6 @@ moins
 20 90
 31 00/32 90
 
-exempt
-exempt
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -2663,9 +2670,106 @@ exempt
 exempt
 
 90 90
-1504. 10 91
 
 exempt
+
+[91]
+[92]
+[93]
+
+20
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+–.50
+
+26.—
+
+MX, HR, CL
+MX, HR, SG, CL
+BG, MX
+MX
+TR, IL, MX, HR, SG, CL
+TR, IL, MX, HR, SG, CL
+TR, IL, RO, BG, MA, MX, HR, SG, CL
+TR, IL, RO, BG, MA, MX, HR, SG, CL
+TR, IL, RO, BG, MA, MX, HR, SG, CL
+TR, MA, MX, HR, SG
+TR, MA, MX, HR
+TR, IL, MA
+TR, IL, MA, MX, HR, SG, CL
+TR, BG, MA, MX, HR, CL, TN
+MX, HR, CL
+MX, SG, CL
+MX, HR, JO[91], SG, CL
+MX
+MX, CL
+MX, CL
+TR, IL, MX, SG
+MX, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, MA, MX
+TR, IL, MA, MX, CL
+TR, IL, MA, MX, CL
+TR, IL, MA, MX
+TR, IL[92], MX, CL
+MX
+MX
+MX
+TR, IL, MX, SG, CL
+(IL, RO, BG, MA, PS, MK, JO, TN)[93], TR,
+MX, SG, CL
+(IL, RO, BG, MA, PS, MK, JO, TN)[93], TR,
+MX, SG, CL
+TR, IL, MX, SG
+TR, IL, MX, SG
+TR, IL, MX, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, RO, MA, MX, SG, CL
+TR, IL, MX, SG
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+SG, CL, TN
+TR, IL, MX, CL
+
+feuilles de vigne fraîches pour l’alimentation humaine
+pour la préparation de boissons
+modifiés chimiquement
+
+Marchandises dans le trafic avec les Etats ayant conclu
+des accords de libre-échange
+
+N° du tarif
+
+Taux préférentiels
+
+632.319
+
+Pays bénéficiaires (Code ISO 2)
+
+applicable Taux normal
+moins
+
+1504. 10 91
+
 exempt
 
 10 98
@@ -2691,84 +2795,6 @@ exempt
 30 10
 
 exempt
-
-[94]
-[95]
-[96]
-[97]
-
-20
-
-exempt
-exempt
-exempt
-
-26.—
-
-MX, HR, CL
-MX, SG, CL
-MX, HR, JO[94], SG, CL
-MX
-MX, CL
-MX, CL
-TR, IL, MX, SG
-MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MA, MX
-TR, IL, MA, MX, CL
-TR, IL, MA, MX, CL
-TR, IL, MA, MX
-TR, IL[95], MX, CL
-MX
-MX
-MX
-TR, IL, MX, SG, CL
-(IL, RO, BG, MA, PS, MK, JO)[96], TR, MX,
-SG, CL
-(IL, RO, BG, MA, PS, MK, JO)[96], TR, MX,
-SG, CL
-TR, IL, MX, SG
-TR, IL, MX, SG
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, RO, MA, MX, SG, CL
-TR, IL, MX, SG
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL
-TR, IL, MX, CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[97]
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[97]
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[97]
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[97]
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-
-feuilles de vigne fraîches pour l’alimentation humaine
-pour la préparation de boissons
-modifiés chimiquement
-pour usages techniques
-
-Marchandises dans le trafic avec les Etats ayant conclu
-des accords de libre-échange
-
-N° du tarif
-
-Taux préférentiels
-
-632.319
-
-Pays bénéficiaires (Code ISO 2)
-
-applicable Taux normal
-moins
 
 30 91
 
@@ -2819,6 +2845,89 @@ exempt
 
 1510. 00 91
 00 99
+
+86.70
+exempt
+exempt
+
+[94]
+[95]
+[96]
+[97]
+[98]
+
+5.50
+5.50
+5.50
+5.50
+5.50
+5.50
+
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[94]
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[94]
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[94]
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[94]
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[94]
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[94]
+TR, IL
+TR, IL
+(TR, IL)[95]
+(TR, IL)[95]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+TR, IL, MA, PS, HR, JO
+(TR, IL, MA, JO, TN)[94], JO[96], TN[97]
+(TR, IL, MA, JO)[98], PS, HR
+CL
+(TR, IL, MA, JO, TN)[94]
+(TR, IL, MA, JO, TN)[98], PS, HR
+CL
+TR, IL, MA, PS, HR, JO
+(TR, IL, MA, JO, TN)[94]
+(TR, IL, MA, JO, TN)[98], PS, HR
+CL
+(TR, IL, MA, JO, TN)[94]
+(TR, IL, MA, JO, TN)[98], PS, HR
+CL
+(TR, IL, MA, TN)[94]
+(TR, IL, MA, TN)[94]
+
+pour usages techniques
+huile de pied de bœuf, graisses d’os et huiles d’os, pour usages techniques
+pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 200 t
+pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 1000 t
+autre que pour usages techniques
+
+21
+
+632.319
+
+N° du tarif
+
+Régime tarifaire AELE
+
+Taux préférentiels
+
+Pays bénéficiaires (Code ISO 2)
+
+applicable Taux normal
+moins
+
 1511. 10 90
 90 18
 90 19
@@ -2836,101 +2945,6 @@ exempt
 19 18
 19 19
 19 98
-
-86.70
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-5.50
-5.50
-5.50
-5.50
-5.50
-5.50
-
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[97]
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[97]
-TR, IL
-TR, IL
-(TR, IL)[98]
-(TR, IL)[98]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO)[97], JO[99]
-(TR, IL, MA, JO)[100], PS, HR
-CL
-(TR, IL, MA, JO)[97]
-(TR, IL, MA, JO)[100], PS, HR
-CL
-TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO)[97]
-(TR, IL, MA, JO)[100], PS, HR
-CL
-(TR, IL, MA, JO)[97]
-(TR, IL, MA, JO)[100], PS, HR
-CL
-(TR, IL, MA)[97]
-(TR, IL, MA)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-
-[98] huile de pied de bœuf, graisses d’os et huiles d’os, pour usages techniques
-[99] pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 200 t
-[100] autres que pour usages techniques
-
-21
-
-632.319
-
-N° du tarif
-
-Régime tarifaire AELE
-
-Taux préférentiels
-
-Pays bénéficiaires (Code ISO 2)
-
-applicable Taux normal
-moins
-
 19 99
 21 90
 29 18
@@ -2984,6 +2998,23 @@ exempt
 exempt
 exempt
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 90 29
 
@@ -2991,107 +3022,67 @@ exempt
 
 90 98
 90 99
-1516. 10 10
 
 exempt
 exempt
-exempt
-
-10 91
-
-exempt
-
-10 99
-
-exempt
-
-20 10
-
-exempt
-
-20 92
-20 93
-20 97
-20 98
-1518. 00 11
-00 19
-00 81
-00 89
-
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-exempt
-
-12.—
-12.—
-12.—
-
-2.—
-5.—
-
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL)[97]
-IL
-(TR, MA)[97]
-IL
-(TR, MA)[97]
-IL
-(TR, IL)[97]
-(TR, IL)[97]
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)[101]
-(TR, IL, RO, BG, FO)[97], (MA, PS, MK, MX,
-HR, JO, SG, CL)[102]
-(TR, IL, RO, BG, FO)[97], (MA, PS, MK, MX,
-HR, JO, SG, CL)[102]
-(TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL)[103]
-TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL
-(TR, IL)[97]
-TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL
-(TR, IL)[97]
-TR, IL
-(TR, IL, SG)[97]
-TR, IL
-TR, IL
-
-[101] entièrement fabriqués à partir de poissons ou de mammifères marins
-[102] pour usages techniques, entièrement fabriqués à partir de poissons ou de mammifères
-
-marins
-
-[103] huile de ricin hydrogénée (résine opal)
 
 22
+
+exempt
+
+12.—
+12.—
+12.—
+
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+(TR, IL)[94]
+IL
+(TR, MA)[94]
+IL
+(TR, MA)[94]
+IL
+(TR, IL)[94]
+(TR, IL)[94]
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -3107,7 +3098,41 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+1516. 10 10
+
+exempt
+
+10 91
+
+exempt
+
+10 99
+
+exempt
+
+20 10
+
+exempt
+
+20 92
+
+exempt
+
+20 93
+20 97
+
+exempt
+exempt
+
+20 98
+1518. 00 11
+00 19
+00 81
+00 89
 00 92
+
+exempt
+
 00 93
 00 97
 1520. 00 00
@@ -3121,6 +3146,8 @@ moins
 00 31
 00 49
 
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -3149,10 +3176,11 @@ exempt
 25.—
 
 41 11
-1603. 00 00
 
 102.—
-exempt
+
+2.—
+5.—
 
 40.—
 
@@ -3165,40 +3193,26 @@ exempt
 25.—
 25.—
 
-exempt
-1604. 11 00/
-1605.90 00
-
-exempt
-
-1701. 11 00
-12 00
-99 99
-1702. 20 20
-50 00
-
-22.—
-22.—
-22.—
-exempt
-exempt
-
-90 24
-
-exempt
-
-1704. 10 10
-
-em
-
-10 20
-
-em
-
-41.—
-41.—
-
-TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN)[99]
+(TR, IL, RO, BG, FO)[94], (MA, PS, MK, MX,
+HR, JO, SG, CL, TN)[100]
+(TR, IL, RO, BG, FO)[94], (MA, PS, MK, MX,
+HR, JO, SG, CL, TN)[100]
+(TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
+CL, TN)[101]
+TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
+TN
+(TR, IL)[94]
+TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
+TN
+(TR, IL)[94]
+TR, IL
+(TR, IL, SG)[94]
+TR, IL
+TR, IL
+TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
+TN
 TR, IL
 TR, IL
 TR, IL, SG, CL
@@ -3207,7 +3221,7 @@ TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
-(TR, IL)[104], MX, SG
+(TR, IL)[102], MX, SG
 HR
 CL
 HR, CL
@@ -3219,33 +3233,18 @@ TR
 IL, HR
 CL
 CL
-IL[105], HR
+IL[103], HR
 CL
 RO, HR
-TR, IL, (RO, BG, FO, MA, PS, MK, HR, JO,
-SG, CL)[106]
-MX
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, MX
-TR, IL, HR
-(TR, IL, MX)[107], HR
-MX, SG
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, JO,
-SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-MX
 
-[104] dégras
-[105] poitrines d’oies, fumées
-[106] extraits et jus de viande de baleines, de poissons, de crustacés, de mollusques ou d’autres
+[99] entièrement fabriqués à partir de poissons ou de mammifères marins
+[100] pour usages techniques, entièrement fabriqués à partir de poissons ou de mammifères
 
-invertébrés aquatiques
+marins
 
-[107] sucre cristallisé, non travaillé
+[101] huile de ricin hydrogénée «opalwax»
+[102] dégras
+[103] poitrines d’oies, fumées
 
 23
 
@@ -3262,7 +3261,43 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+1603. 00 00
+
+exempt
+
+TR, IL, (RO, BG, FO, MA, PS, MK, HR, JO,
+SG, CL, TN)[104]
+MX
+
+exempt
+1604. 11 00/
+1605.90 00
+
+exempt
+
+1701. 11 00
+12 00
+99 99
+1702. 20 20
+50 00
+90 24
+
+exempt
+exempt
+exempt
+
+1704. 10 10
+
+em
+
+10 20
+
+em
+
 10 30
+
+em
+
 9010/90 31
 90 32
 90 41/90 93
@@ -3288,73 +3323,10 @@ moins
 90 99
 1902. 11 10/40 90
 1903. 00 00
-1904. 10 10
-10 90
-20 00
-30 00
-90 20
-90 90
-1905. 10 10/40 29
-90 25/90 39
-90 40
-90 81/90 89
-2001. 90 11
-90 20
-90 92
 
-em
-
-em
-em
-exempt
-em
-
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, MX, SG
-TR, IL, MX
-TR, IL, MX, SG, CL
-TR, IL, MX, SG
-TR, IL, RO, MX, SG
-TR, IL, MX, SG
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-
-exempt
-exempt
-exempt
-
-TR, IL, MK, MX, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-HR
+22.—
+22.—
+22.—
 
 em
 exempt
@@ -3382,19 +3354,58 @@ exempt
 em
 1.80
 exempt
-em
-18.—
-em
-110.—
-exempt
 
 41.—
+41.—
+41.—
 
-[108]
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, MX
+TR, IL, HR
+(TR, IL, MX)[105], HR
+MX, SG
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, JO,
+SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, MX, SG
+TR, IL, MX
+TR, IL, MX, SG, CL
+TR, IL, MX, SG
+TR, IL, RO, MX, SG
+TR, IL, MX, SG
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR
 
-[108] grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
+[104] extraits et jus de viande de baleines, de poissons, de crustacés, de mollusques ou d’autres
 
-similaires = fr. 4.80; autres = em
+invertébrés aquatiques
+
+[105] sucre cristallisé, non travaillé
 
 24
 
@@ -3412,7 +3423,34 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+1904. 10 10
+10 90
+20 00
+30 00
+90 20
+90 90
+1905. 10 10/40 29
+90 25/90 39
+90 40
+
+em
+18.—
+em
+110.—
+exempt
+
+90 81/90 89
+2001. 90 11
+90 20
+90 92
 90 98
+
+em
+exempt
+exempt
+exempt
+exempt
+
 2002. 10 10
 10 20
 90 10
@@ -3430,16 +3468,11 @@ moins
 90 42
 90 43
 90 49
-90 69
-2005. 20 11/20 12
-40 90
-51 90
-60 90
-70 10/70 90
-80 00
-90 11
-90 39
 
+[106]
+
+em
+em
 exempt
 
 2.50
@@ -3450,6 +3483,7 @@ exempt
 exempt
 exempt
 exempt
+8.40
 20.60
 exempt
 exempt
@@ -3459,14 +3493,6 @@ exempt
 exempt
 exempt
 45.50
-45.50
-em
-
-8.—
-exempt
-exempt
-exempt
-17.50
 
 25.—
 6.50
@@ -3474,24 +3500,29 @@ exempt
 6.50
 11.50
 
-8.40
-
 10.—
 10.—
 6.—
 
 14.—
-14.—
-14.—
-14.—
-6.—
 
-25.—
-25.—
-
-(TR, MA).[109], (IL, PS, JO)[67], MK[110] + [109],
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, MK, MX, JO, SG, CL
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
 HR
-TR[71] + [110], (MA, MX)[71], (IL, PS)[111]
+(TR, MA)[107], (IL, PS, JO)[62], MK[108]+[107],
+HR
+TR[67]+[108], (MA, MX)[67], (IL, PS)[109]
 TR, IL, BG, MA, MK
 JO
 TR, IL, BG, MA, MK
@@ -3507,40 +3538,27 @@ MA, MK, MX, SG, CL
 MA, MX
 HR
 TR, IL, MA, PS, HR, JO
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(MA, MK)[112]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+(MA, MK)[110]
 HR
-(MA)[112], MK[112] + [113]
+(MA)[110], MK[110]+[111]
 HR
 TR, IL, MA, MX
 HR, CL
 TR, IL, MA, PS, HR, JO
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(MA, MK)[112]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+(MA, MK)[110]
 HR
-(MA)[112], MK[112] + [113]
-HR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-MA, MK
-MA, MK, MX
-TR, IL, MA, MX
-CL
-TR, IL, MA, PS, HR, JO, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-MX
-(TR, IL, PS, MK)[114], MA[115], MX[71]
-HR
-(TR, IL)[114], MA[115], MK[113] + [114]
 
-[109] olives et câpres
-[110] champignons
-[111] piments du genre Capsicum
-[112] pois, haricots et oignons
-[113] mélanges de tomates et poivrons “Ajvar”
-[114] piments du genre Capsicum, câpres et artichauts
-[115] piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légu-
+[106] grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
 
-mes)
+similaires = fr. 4.80; autres = em
+
+[107] olives et câpres
+[108] champignons
+[109] piments du genre Capsicum
+[110] pois, haricots et oignons
+[111] mélanges de tomates et poivrons «Ajvar»
 
 25
 
@@ -3557,12 +3575,29 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+90 69
+2005. 20 11/20 12
+40 90
+51 90
+60 90
+70 10/70 90
+80 00
+90 11
+90 39
 90 40
 90 69
 2006. 00 10
 00 20
 00 80
 
+45.50
+em
+
+8.—
+exempt
+exempt
+exempt
+17.50
 17.50
 24.50
 24.50
@@ -3580,12 +3615,6 @@ exempt
 19 90
 20 00
 30 10
-80 00
-91 00
-92 11
-92 99
-99 11
-99 19
 
 exempt
 exempt
@@ -3597,8 +3626,115 @@ exempt
 3.50
 exempt
 5.50
+
+80 00
+91 00
+
 exempt
+
+92 11
+92 99
+
 exempt
+
+14.—
+14.—
+14.—
+6.—
+
+25.—
+25.—
+35.—
+35.—
+22.50
+9.—
+22.50
+9.—
+
+9.—
+44.—
+7.50
+10.—
+12.50
+6.—
+
+20.—
+
+(MA)[110], MK[110]+[111]
+HR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+MA, MK
+MA, MK, MX
+TR, IL, MA, MX
+CL
+TR, IL, MA, PS, HR, JO, CL
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+MX
+(TR, IL, PS, MK)[112], MA[113], MX[67]
+HR
+(TR, IL)[112], MA[113], MK[111]+[112]
+HR
+(TR, IL, PS, MK)[112], MA[113], MX[67]
+HR
+(TR, IL)[112], MA[113], MK[111]+[112], MX[67]
+HR
+TR, IL, MA, MK, MX, SG, CL
+MA, MK
+(TR, IL)[114]
+IL[84], (MA, MK)[115]
+JO[84]
+(TR, IL)[114]
+(TR, IL, CL)[87]
+TR, IL, MK, JO, SG, CL
+TR[116], JO
+TR, IL, MK, JO, SG, CL
+(TR, IL)[114]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+MX
+TR, IL, MA, MK, MX, SG, CL
+TR, IL, MA, MK, MX, SG, CL
+(TR, IL, MA, MK)[117], MX
+CL
+TR, IL, MA, MX
+MK, SG, CL
+IL, MA, MK, MX
+CL
+MA, MK, MX
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN
+TR, IL, MA[118], MK, MX, SG, CL
+TR, IL, MA[118], MK
+
+[112] piments du genre Capsicum, câpres et artichauts
+[113] piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légu-
+
+mes)
+
+[114] ananas
+[115] autres que pommes et poires
+[116] pâtes de châtaigne et de noisette
+[117] noisettes, pistaches
+[118] ne contenant pas de cœurs de palmiers
+
+26
+
+Marchandises dans le trafic avec les Etats ayant conclu
+des accords de libre-échange
+
+N° du tarif
+
+Taux préférentiels
+
+632.319
+
+Pays bénéficiaires (Code ISO 2)
+
+applicable Taux normal
+moins
+
+99 11
+99 19
+
 exempt
 
 99 96
@@ -3617,105 +3753,36 @@ exempt
 12 20
 19 30
 19 40
-
-35.—
-exempt
-exempt
-35.—
-
-35.—
-35.—
-22.50
-9.—
-22.50
-9.—
-
-9.—
-44.—
-7.50
-10.—
-12.50
-6.—
-20.—
-5.—
-6.—
-6.—
-5.—
-14.—
-14.—
-14.—
-
-[116] ananas
-[117] autres que pommes et poires
-[118] pâtes de châtaigne et de noisette
-[119] noisettes, pistaches
-[120] ne contenant pas de cœurs de palmiers
-[121] bananes
-[122] concentrés
-
-26
-
-HR
-(TR, IL, PS, MK)[114], MA[115], MX[71]
-HR
-(TR, IL)[114], MA[115], MK[113] + [114], MX[71]
-HR
-TR, IL, MA, MK, MX, SG, CL
-MA, MK
-(TR, IL)[116]
-IL[87], (MA, MK)[117]
-JO[87]
-(TR, IL)[116]
-(TR, IL, CL)[90]
-TR, IL, MK, JO, SG, CL
-TR[118], JO
-TR, IL, MK, JO, SG, CL
-(TR, IL)[116]
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-MX
-TR, IL, MA, MK, MX, SG, CL
-TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA, MK)[119], MX
-CL
-TR, IL, MA, MX
-MK, SG, CL
-IL, MA, MK, MX
-CL
-MA, MK, MX
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG, CL
-TR, IL, MA[120], MK, MX, SG, CL
-TR, IL, MA[120], MK
-TR, IL, MA, MK, MX, SG, CL
-MA, MK
-(TR, IL)[121]
-TR, IL, MA, MK, MX, SG, CL
-MA
-MK
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, MA, PS, JO, SG)[122], MX, CL
-(IL, MA, PS)[122], MX
-JO[122]
-MX
-MX
-TR, IL, MA, PS, MX, JO, SG, CL
-(IL, MA, PS)[122], MX
-JO[122]
-
-Marchandises dans le trafic avec les Etats ayant conclu
-des accords de libre-échange
-
-N° du tarif
-
-Taux préférentiels
-
-632.319
-
-Pays bénéficiaires (Code ISO 2)
-
-applicable Taux normal
-moins
-
 21 20
+29 10
+29 20
+31 11
+31 19
+39 11
+39 19
+41 10
+41 20
+49 10
+49 20
+50 00
+
+35.—
+exempt
+exempt
+35.—
+35.—
+exempt
+35.—
+exempt
+exempt
+6.—
+exempt
+exempt
+exempt
+exempt
+4.—
+exempt
+50.—
 
 69 10
 80 10
@@ -3734,37 +3801,51 @@ exempt
 90 11
 90 29
 90 61
-90 69
 
 exempt
-exempt
 
-90 98
-90 99
+5.—
+6.—
+6.—
+5.—
+14.—
+14.—
+14.—
+14.—
+14.—
+14.—
+14.—
+11.—
+28.—
+11.—
+28.—
+10.—
 
-exempt
-exempt
+4.—
+5.60
+14.—
+4.—
+4.—
 
-2101. 11 00
-
-12 91
-12 99
-
-exempt
-150.—
-127.50
-150.—
-127.50
-exempt
-150.—
-127.50
-em
-exempt
-
+TR, IL, MA, MK, MX, SG, CL
+MA, MK
+(TR, IL)[119]
+TR, IL, MA, MK, MX, SG, CL
+MA
+MK
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+(TR, IL, MA, PS, JO, SG)[120], MX, CL
+(IL, MA, PS)[120], MX
+JO[120]
+MX
+MX
+TR, IL, MA, PS, MX, JO, SG, CL
+(IL, MA, PS)[120], MX
+JO[120]
 MX
 JO
 TR, IL, MA, MX, JO, SG
-(IL, MA)[122], MX
+(IL, MA)[120], MX
 JO
 MA, MX, SG, CL
 MX
@@ -3785,88 +3866,18 @@ MX
 TR, IL, BG, MA, PS, MK, CL
 MA, MK, MX
 TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA)[123]
+(TR, IL, MA)[121]
 MK, MX
 TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA)[123]
+(TR, IL, MA)[121]
 MK, MX
 MA, MK
 MA, MK, MX
 TR, IL, MK, MX, SG, CL
-(TR, IL)[124] , MX
-MK
-TR, IL, MK, MX, SG, CL
-(TR, IL)[124], MX
-MK
-TR
-IL
-CL
-TR, IL
-CL
-TR
-IL
-CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 
-20 11
-20 19
-
-exempt
-exempt
-
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-
-29 10
-29 20
-31 11
-31 19
-39 11
-39 19
-41 10
-41 20
-49 10
-49 20
-50 00
-
-12 11
-12 19
-
-35.—
-exempt
-35.—
-exempt
-exempt
-6.—
-exempt
-exempt
-exempt
-exempt
-4.—
-exempt
-50.—
-
-14.—
-14.—
-14.—
-14.—
-11.—
-28.—
-11.—
-28.—
-10.—
-
-4.—
-5.60
-14.—
-4.—
-4.—
-5.60
-14.—
-
-[123] de dattes
-[124] à base d’ananas
+[119] bananes
+[120] concentrés
+[121] de dattes
 
 27
 
@@ -3883,19 +3894,49 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
-20 91
-20 99
-30 00
+90 69
 
+exempt
+
+90 98
+90 99
+
+exempt
+exempt
+
+2101. 11 00
+
+exempt
+150. —
+127.50
+150.—
+127.50
+exempt
+150. —
+127.50
+em
+exempt
+exempt
+exempt
 em
 exempt
 exempt
 
+12 11
+12 19
+12 91
+12 99
+20 11
+20 19
+20 91
+20 99
+30 00
 2102. 10 91
 10 99
 20 11
 20 19
 
+exempt
 exempt
 
 20 29
@@ -3911,8 +3952,6 @@ exempt
 90 00
 
 exempt
-exempt
-
 exempt
 
 2104. 10 00
@@ -3931,9 +3970,6 @@ exempt
 10 19
 90 10
 90 21/90 23
-90 24
-90 29
-90 30
 
 exempt
 em
@@ -3947,87 +3983,67 @@ em
 exempt
 exempt
 em
-exempt
-exempt
-20.—
-exempt
-em
-exempt
-em
-exempt
-exempt
-exempt
-2.—
-exempt
-2.—
-exempt
 
-90 40
-90 60/90 96
-90 99
-2201. 10 00
-90 00
-2202. 10 00
-90 90
+5.60
+14.—
 
 10.—
 6.—
 
 5.—
 
-TR, IL, RO, BG, MA,PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA,PS, MK, JO, SG, CL
-TR, (IL, RO, BG, MA, PS, MK, JO, SG,
-CL)[125]
+(TR, IL)[122], MX
+MK
+TR, IL, MK, MX, SG, CL
+(TR, IL)[122], MX
+MK
+TR
+IL
+CL
+TR, IL
+CL
+TR
+IL
+CL
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, MX, SG, CL
+TR, IL, MX, SG, CL
+TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN
+TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
+TN)[123]
 TR, IL, HR
 TR, IL, MK, MX, HR, SG, CL
-(TR, IL, RO, BG)[126]
-TR, (IL, RO, BG, MA, PS, MK, JO, SG,
-CL)[126]
+(TR, IL, RO, BG)[124]
+TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
+TN)[124]
 TR
 TR, MX, CL
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL
+SG, CL, TN
 TR, IL, HR
 TR, IL, MK, HR, SG, CL
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL
+SG, CL, TN
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL
+SG, CL, TN
 MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
 TR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR
-IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG, CL
-TR, IL, FO, MA, MK, MX, SG
-TR, IL, FO, MA, MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR[127], MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR[128]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
 
-[125] autres succédanés torréfiés du café et leurs extraits, essences et concentrés, entiers ou en
-
-morceaux
-
-[126] levures, naturelles, mortes
-[127] dans les limites d’un contingent tarifaire annuel de 1 925 000 litres
-[128] dans les limites d’un contingent tarifaire annuel de 715 000 litres
+[122] à base d’ananas
+[123] autres que chicorée torréfiée et ses extraits, essences et concentrés
+[124] levures, naturelles, mortes
 
 28
 
@@ -4045,6 +4061,16 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+90 24
+90 29
+90 30
+90 40
+90 60/90 96
+90 99
+2201. 10 00
+90 00
+2202. 10 00
+90 90
 2203. 00 10
 00 20
 00 31
@@ -4052,7 +4078,38 @@ moins
 2204. 10 00
 21 50
 29 50
+
+exempt
+exempt
+20.—
+exempt
+em
+exempt
+em
+exempt
+exempt
+exempt
+2.—
+exempt
+2.—
+exempt
+6.—
+exempt
+3.50
+exempt
+6.—
+exempt
+8.—
+exempt
+65.—
+7.50
+
 2205. 10 10/90 20
+
+7.50
+8.—
+exempt
+
 2207. 10 00
 20 00
 2208. 20 11
@@ -4065,20 +4122,7 @@ moins
 50 19
 60 10/60 20
 70 00
-90 10
-90 21
 
-6.—
-exempt
-3.50
-exempt
-6.—
-exempt
-8.—
-exempt
-65.—
-7.50
-7.50
 exempt
 exempt
 exempt
@@ -4090,10 +4134,6 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-22.—
 exempt
 
 26.—
@@ -4101,40 +4141,39 @@ exempt
 15.00
 17.50
 
-29.—
-
-[130]
-
-90 22
-
-30.—
-exempt
-
-40.—
-
-[131]
-
-90 99
-
-exempt
-45.—
-
-IL, RO, BG, MA, PS, MK, SG, CL
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN
+TR, IL, FO, MA, MK, MX, SG
+TR, IL, FO, MA, MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR[125], MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR[126]
+IL, RO, BG, MA, PS, MK, SG, CL, TN
 TR, MX, FO
-IL, RO, BG, MA, PS, MK, SG, CL
+IL, RO, BG, MA, PS, MK, SG, CL, TN
 TR, MX, FO
-IL, RO, BG, MA, PS, MK, SG, CL
+IL, RO, BG, MA, PS, MK, SG, CL, TN
 TR, MX, FO
-IL, RO, BG, MA, PS, MK, SG, CL
+IL, RO, BG, MA, PS, MK, SG, CL, TN
 TR, MX, FO
 TR, IL, BG, MA, MK
-HR
+HR, TN
 IL, RO, BG, MA, MK
-HR
+HR, TN
 TR, IL, RO, BG
 MA, MK
 HR
-TR, IL, RO, BG, MA, PS, MK, MX, SG, CL
+TN
+TR, IL, RO, BG, MA, PS, MK, MX, SG, CL,
+TN
 IL, MA, MX, HR, SG, CL, TR
 IL, MA, MX, HR, SG, CL, TR
 TR, CL
@@ -4146,31 +4185,12 @@ TR, MX
 TR
 TR, CL
 TR, HR, SG, CL
-(IL, RO, BG, MA, PS, MK, SG)[129], HR, TR,
-MX, CL
-MX, HR, SG, CL
-CL
-HR
-MX
-TR
-CL
-HR
-MX
-TR
-TR, CL[132]
-(IL, RO, BG, MA, PS, MK, SG, CL)[133], HR
+(IL, RO, BG, MA, PS, MK, SG, TN)[127], HR,
+TR, MX, CL
 
-[129] sucrées ou contenant des oeufs
-[130] 1. .... 2005 – 31. .... 2006 = fr. 27.30;
-
-1. .... 2006 – 31. .... 2007 = fr. 13.70;
-1. .... 2007 = exempt
-[131] 1. .... 2005 – 31. .... 2006 = fr. 46.70;
-1. .... 2006 – 31. .... 2007 = fr. 23.30;
-1. .... 2007 = exempt
-[132] ne contenant pas de sucre ni d’oeufs
-[133] liqueurs et autres boissons spiritueuses sucrées, même aromatisées: sucrées ou contenant
-des oeufs
+[125] dans les limites d’un contingent tarifaire annuel de 1 925 000 litres
+[126] dans les limites d’un contingent tarifaire annuel de 715 000 litres
+[127] sucrées ou contenant des œufs
 
 29
 
@@ -4187,6 +4207,31 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
+90 10
+90 21
+
+exempt
+22.—
+exempt
+
+29.—
+
+[128]
+
+90 22
+
+30.—
+exempt
+
+40.—
+
+[129]
+
+90 99
+
+exempt
+45.—
+
 2209. 00 00
 2301. 10 90
 
@@ -4194,6 +4239,9 @@ exempt
 exempt
 
 20 90
+
+exempt
+
 2302. 10 90
 20 90
 30 90
@@ -4217,19 +4265,6 @@ exempt
 2308. 00 90
 2309. 10 21
 10 29
-90 20
-90 30
-90 49
-90 90
-2401. 10 10
-20 10
-30 10
-2402. 10 00
-20 20
-2403. 10 00
-99 30
-2501. 00 10/
-2904. 90 90
 
 exempt
 exempt
@@ -4252,38 +4287,29 @@ exempt
 exempt
 exempt
 exempt
-exempt
 
-exempt
-
-2905. 11 10/42 00
-
-exempt
-
-43 00
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+[128] 1.2.2005–31.1.2006 = 27.30;
 
 7.50
 7.50
 
-290.—
-
+MX, HR, SG, CL
+CL
+HR
+MX
 TR
-(TR, IL, RO, BG, FO, MA, PS, MK, HR,
-JO)[47,] MX, SG, CL
-RO, BG, FO, MA, PS, MK, HR, JO, SG, CL
+CL
+HR
+MX
+TR
+TR, CL[130]
+(IL, RO, BG, MA, PS, MK, SG, CL, TN)[131],
+HR
+TR
+(TR, IL, RO, BG, FO, MA, PS, MK, HR, JO,
+TN)[39], MX, SG, CL
+RO, BG, FO, MA, PS, MK, HR, JO, SG, CL,
+TN
 TR, IL, MX
 TR, IL, MX
 TR, IL, MX
@@ -4307,26 +4333,15 @@ MX, CL
 MX
 TR, IL
 TR, IL
-IL, RO, BG, FO, MX, SG
-MX, SG
-MA, PS, MK, MX, HR, JO, SG, CL
-MX, SG, CL
-TR, IL, BG, MX, SG
-TR, IL, BG, MX, SG, CL
-TR, IL, BG, MX, SG
-MX
-TR[134]
-TR[135]
-SG
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
-MX, HR
 
-[134] dans les limites d’un contingent tarifaire annuel de 13 310 kg net
-[135] dans les limites d’un contingent tarifaire annuel de 5445 kg net
+1.2.2006–31.1.2007 = 13.70;
+1.2.2007 = exempt
+[129] 1.2.2005–31.1.2006 = 46.70;
+1.2.2006–31.1.2007 = 23.30;
+1.2.2007 = exempt
+[130] ne contenant pas de sucre ni d’œuf
+[131] liqueurs et autres boissons spiritueuses sucrées, même aromatisées: sucrées ou contenant
+des œufs
 
 30
 
@@ -4344,37 +4359,62 @@ Pays bénéficiaires (Code ISO 2)
 applicable Taux normal
 moins
 
-44 00/59 90
+90 20
+90 30
+90 49
+90 90
+2401. 10 10
+20 10
+30 10
+2402. 10 00
+20 20
+2403. 10 00
+99 30
+2501. 00 10/
+2904. 90 90
 
 exempt
 
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+2905. 11 10/42 00
+
+exempt
+
+43 00
+
+exempt
+
+44 00/59 90
+
+exempt
 
 2906. 11 10/
 3407. 00 00
 
 exempt
 
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, JO
-TR, IL, RO, BG, FO, MA, PS, MK, JO
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[136]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[136]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[136]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[136]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[136], CL
-TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL
-
 3501. 90 11
 90 91
 3502. 11 10
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
+MX, HR, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
 
 4. —
 15.—
@@ -4382,6 +4422,8 @@ TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL
 
 11 90
 19 10
+
+290.—
 
 80.—
 exempt
@@ -4395,11 +4437,76 @@ exempt
 exempt
 
 90 00
+
+exempt
+
 3503. 00 00/
 3504. 00 00
 
 exempt
+
+3505. 1090
+
 exempt
+
+2090
+
+exempt
+
+IL, RO, BG, FO, MX, SG
+MX, SG
+(MA, PS, MK, MX, HR, JO, SG, CL, TN)[132]
+MX, SG, CL
+TR, IL, BG, MX, SG
+TR, IL, BG, MX, SG, CL
+TR, IL, BG, MX, SG
+MX
+TR[133]
+TR[134]
+SG
+
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, JO
+TR, IL, RO, BG, FO, MA, PS, MK, JO
+(TR, IL, RO, BG, FO, MA, PS, MK, JO,
+SG)[135]
+(TR, IL, RO, BG, FO, MA, PS, MK, JO,
+SG)[135]
+(TR, IL, RO, BG, FO, MA, PS, MK, JO,
+SG)[135]
+(TR, IL, RO, BG, FO, MA, PS, MK, JO,
+SG)[135]
+(TR, IL, RO, BG, FO, MA, PS, MK, JO,
+SG)[135], CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
+TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
+CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
+CL, TN
+
+[132] solubles de poissons
+[133] dans les limites d’un contingent tarifaire annuel de 13 310 kg net
+[134] dans les limites d’un contingent tarifaire annuel de 5 445 kg net
+[135] impropre ou rendue impropre à la consommation humaine
+
+31
+
+632.319
+
+N° du tarif
+
+Régime tarifaire AELE
+
+Taux préférentiels
+
+Pays bénéficiaires (Code ISO 2)
+
+applicable Taux normal
+moins
 
 3506. 10 00/91 90
 
@@ -4449,69 +4556,14 @@ exempt
 exempt
 exempt
 
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-
-4.50
-
-1.—
-1.—
-–.50
-
-–.50
-
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL
-TR, IL
-MK, HR, JO, SG, CL
-TR, IL
-TR, IL, MK, HR, JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
-TR, IL
-TR, IL, MK, HR, JO, SG, CL
-TR, IL, MK, HR, JO, SG, CL
-TR, IL, RO, BG, FO, MA, PS
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-
-[136] impropre ou rendue impropre à la consommation humaine
-
-31
-
-632.319
-
-N° du tarif
-
-Régime tarifaire AELE
-
-Taux préférentiels
-
-Pays bénéficiaires (Code ISO 2)
-
-applicable Taux normal
-moins
-
 90 30
 
 exempt
 
 90 91
-
-exempt
-
 90 98
 
+exempt
 exempt
 
 3825. 10 00/69 00
@@ -4527,26 +4579,82 @@ exempt
 exempt
 
 3901. 10 00/
+4421.9000
+4501. 10 00/9090
+
+exempt
+
+4502. 00 00/
+5212.2500
+5301. 10 00/
+5302.9000
+5303. 10 00/
 9706. 00 00
 
 exempt
 
 32
 
-JO, SG, CL
+exempt
+
+exempt
+exempt
+
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+JO, SG, CL, TN
 TR, IL, RO, BG, FO, MA, PS
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+JO, SG, CL, TN
+
+4.50
+
+1.—
+1.—
+–.50
+
+–.50
+
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL
+TR, IL
+MK, HR, JO, SG, CL, TN
+TR, IL
+TR, IL, MK, HR, JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL
+TR, IL, MK, HR, JO, SG, CL, TN
+TR, IL, MK, HR, JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+JO, SG, CL, TN
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+JO, SG, CL, TN
+IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
+SG, CL, TN
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+JO, SG, CL, TN
+IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
+SG, CL, TN
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN
 
 632.319
 
