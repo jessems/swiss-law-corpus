@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050201-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 1. Februar 2005)
+vom 29. Januar 1997 (Stand am 7. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
@@ -105,7 +105,7 @@ Bearbeitung für den Detailverkauf
 bestimmt; bei Verarbeitung nur zur
 Herstellung von Öl zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 nur aus LDC (Anhang 2 Teil 2); nur
-zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter. 6
+zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter.6
 
 2 Wenn die Marktverhältnisse es erfordern, kann das Eidgenössische Volkswirt-
 
@@ -147,7 +147,7 @@ SR 632.10 Anhang
 Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Febr. 2005
 (AS 2005 581).
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Art. 5a7
 
@@ -239,7 +239,7 @@ Aufgehoben durch Ziff. I der V vom 31. Jan. 2001 (AS 2001 720).
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Anhang 116
 (Art. 1)
@@ -472,7 +472,7 @@ LDC: 30.00
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -715,7 +715,7 @@ andere: 5.00
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -966,7 +966,7 @@ minus 50 %; aus den übrigen Entwicklungsländern = frei
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -1209,7 +1209,7 @@ ex 1106.3010: Bananenmehl = Normalansatz minus Fr. 4.50
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -1442,7 +1442,7 @@ LDC: 65.00 / andere: 52.00
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -1495,7 +1495,7 @@ anwendbar
 9020
 9031, 9091
 9092
-9098
+
 35
 
 LDC: frei
@@ -1549,7 +1549,6 @@ LDC: frei
 frei + bT
 LDC: frei
 LDC: frei
-LDC: frei / andere:36
 
 ex 1701.9999: Kristallzucker, unbearbeitet = Normalansatz minus Fr. 22.00
 
@@ -1564,6 +1563,7 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+9098
 2002. 1010/1020
 9010
 9029
@@ -1606,7 +1606,6 @@ anwendbar
 9100/9211
 9299
 9911
-9919
 36
 37
 
@@ -1615,6 +1614,7 @@ anwendbar
 
 16
 
+LDC: frei / andere:36
 LDC: frei
 LDC: frei
 LDC: frei
@@ -1655,7 +1655,6 @@ LDC: frei
 frei
 LDC: frei
 frei
-LDC: frei / andere:40
 
 Normalansatz minus
 
@@ -1677,13 +1676,14 @@ ex 2007.1000: Ananas und tropische Früchte = frei
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
 
+9919
 9991
 9996
 9997
@@ -1731,12 +1731,12 @@ anwendbar
 2019
 2021
 2029/3000
-
 40
 41
 42
 43
 
+LDC: frei / andere:40
 LDC: frei
 frei
 LDC: frei
@@ -1921,7 +1921,7 @@ ex 2402.2010/2020: «Beedies» = frei
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -2137,7 +2137,7 @@ andere: 50 %
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Tarif-Nr.
 
@@ -2197,8 +2197,8 @@ Zollbehandlung zugunsten der Entwicklungsländer
 
 Anhang 251
 
-Teil 2: Liste der in der Entwicklung am wenigsten fortgeschrittenen
-Länder (LDC)
+Teil 1: Liste der Entwicklungsländer und -gebiete, denen
+Zollpräferenzen gewährt werden
 Europa
 Albanien
 Bosnien-Herzegowina
@@ -2241,11 +2241,13 @@ Ghana
 Guinea
 Guinea-Bissau
 Kamerun
-Kap Verde
 51
 
 22
 
+Kap Verde
+Kenia
+Komoren
 Kongo
 Lesotho
 Liberia
@@ -2262,35 +2264,33 @@ Nigeria
 Rwanda
 Sambia
 St. Helena
-Sao Tomé und Principe
 Senegal
 Seychellen
 Sierra Leone
-Somalia
-Südafrika
-Sudan
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom
 14. Juni 1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584), Ziff. II
 der V vom 31. Jan. 2001 (AS 2001 720), Ziff. I der V vom 21. Nov. 2001(AS 2001 3380)
-Ziff. III 2 der V vom 15. Juni 2002 (AS 2002 740), Ziff. II der V vom 5. März 2004
-(AS 2004 1427), Ziff. I der V vom 28. April 2004 (AS 2004 4707) und Ziff. II Abs. 2
-vom 22. Dez. 2004, in Kraft seit 1. Febr. 2005 (AS 2005 581).
+Ziff. III 2 der V vom 15. Juni 2002 (AS 2002 740), Ziff. II Abs. 1 der V vom
+5. März 2004 (AS 2004 1427), Ziff. I der V vom 28. April 2004 (AS 2004 4707),
+Ziff. II Abs. 2 vom 22. Dez. 2004 (AS 2005 581) und Ziff. I der V vom 11. Mai 2005
+(AS 2005 2291).
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
-Kenia
-Komoren
-Togo
-Tschad
-Tunesien
-Uganda
-
+Somalia
+Südafrika
+Sudan
+Sao Tomé und Principe
 Swasiland
 Tansania
+Togo
+Tschad
+Uganda
 Westsahara
+
 Zaïre
 Zentralafrikanische Republik
 Zimbabwe
@@ -2344,10 +2344,6 @@ Ecuador
 El Salvador
 Grenada
 Guatemala
-Guyana
-Haiti
-Honduras
-Jamaika
 52
 
 Jungfern-Inseln, Amerikanische
@@ -2366,17 +2362,22 @@ St. Vincent und Grenadinen
 Südgeorgien und Süd-Sandwich-Inseln
 Surinam
 Trinidad und Tobago
-Turks- und Caicos-Inseln
-Uruguay
-Venezuela
 
 Fussnoten siehe am Schluss dieses Anhangs.
 
 23
 
 632.911
+Guyana
+Haiti
+Honduras
+Jamaika
 
 Zollbehandlung zugunsten der Entwicklungsländer
+
+Turks- und Caicos-Inseln
+Uruguay
+Venezuela
 
 Australien und Ozeanien
 Cook-Inseln
@@ -2401,7 +2402,8 @@ Tuvalu
 Vanuatu
 Wallis und Futuna-Inseln
 
-Teil 2: Liste der ärmsten Entwicklungsländer (LDC)
+Teil 2: Liste der in der Entwicklung am wenigsten fortgeschrittenen
+Länder (LDC)
 Afrika
 Äquatorial-Guinea
 Äthiopien
@@ -2445,8 +2447,6 @@ Bangladesch
 Bhutan
 Jemen
 Kambodscha
-Amerika
-Haiti
 
 24
 
@@ -2457,8 +2457,10 @@ Nepal
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
+Amerika
+Haiti
 Australien und Ozeanien
 Kiribati
 Salomonen
@@ -2620,7 +2622,7 @@ SR 632.10
 
 632.911
 
-Zollpräferenzverordnung
+Zollpräferenzenverordnung
 
 Produkt
 
