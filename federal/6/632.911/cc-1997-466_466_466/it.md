@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050201-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 1° febbraio 2005)
+del 29 gennaio 1997 (Stato 7 giugno 2005)
 
 Il Consiglio federale svizzero,
 visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
@@ -138,7 +138,7 @@ legislazione doganale.
 
 2
 
-RS 632.10 allegato
+RS 632.10 Allegato
 Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
 (RU 2005 581).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
@@ -400,7 +400,6 @@ applicabile
 9990
 0301. 1000
 9200/9910
-0302. 1900, 6600
 
 6
 
@@ -422,7 +421,6 @@ LDC: esente
 LDC: esente
 
 LDC: esente
-esente
 esente
 esente
 
@@ -475,6 +473,7 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
+0302. 1900, 6600
 6910, 7000
 0303. 2900, 7600
 7910, 8000
@@ -514,20 +513,6 @@ applicabile
 9091
 9099
 
-esente
-LDC: esente
-esente
-esente
-LDC: esente
-LDC: esente
-LDC: esente
-LDC: esente / altri:23
-LDC: esente
-
-0603. 1031, 1041
-
-esente
-
 19
 20
 21
@@ -537,6 +522,7 @@ esente
 Aliquota normale
 meno
 
+esente
 esente
 esente
 esente
@@ -574,6 +560,16 @@ esente
 esente
 esente
 10.00
+esente
+LDC: esente
+esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente / altri:23
+LDC: esente
+
 altri: 17.00
 
 altri: 20.00
@@ -597,6 +593,7 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
+0603. 1031, 1041
 1051/1059
 1071
 1091/1099
@@ -648,10 +645,10 @@ applicabile
 1950/1951
 1990/1991
 2110/2111
-2910/2911
 
 8
 
+esente
 LDC: esente / altri: 20.00
 LDC: esente
 LDC: esente
@@ -703,7 +700,6 @@ LDC: esente / altri: 5.00
 LDC: esente / altri: 5.00
 LDC: esente / altri: 5.00
 LDC: esente / altri: 3.50
-LDC: esente
 
 Aliquota normale
 meno
@@ -721,6 +717,7 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
+2910/2911
 2920/2921
 2930/2931
 2940/2941
@@ -773,8 +770,8 @@ applicabile
 9060/9061
 9070/9071
 9080, 9099
-0710. 1010, 2110
 
+LDC: esente
 LDC: esente
 LDC: esente
 LDC: esente
@@ -826,7 +823,6 @@ LDC: esente / altri: 5.00
 LDC: esente
 LDC: esente
 LDC: esente
-LDC: esente
 
 Aliquota normale
 meno
@@ -850,6 +846,7 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
+0710. 1010, 2110
 2210/2291
 2900/3011
 3090
@@ -893,7 +890,7 @@ applicabile
 2290
 3190, 3290
 9010/9090
-0803. 0000
+
 24
 25
 
@@ -902,6 +899,7 @@ applicabile
 Aliquota normale
 meno
 
+LDC: esente
 LDC: esente
 LDC: esente
 LDC: esente
@@ -956,8 +954,6 @@ esente
 LDC: 12.00
 LDC: 12.00
 
-LDC: esente
-
 0712.2000: dalla Cina = aliquota normale meno 50 %; dagli altri Paesi in sviluppo =
 esente
 ex 0712.9081/9089: aglio e pomodori, non mescolati: dalla Cina = aliquota normale
@@ -972,6 +968,7 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
+0803. 0000
 0804. 1000
 2020/5000
 0805. 1000/2000
@@ -1019,8 +1016,8 @@ applicabile
 27
 28
 29
-30
 
+LDC: esente
 esente
 esente
 LDC: esente
@@ -1084,7 +1081,6 @@ Fr. 5.00
 ex 0813.4081: frutta tropicale = aliquota normale meno Fr. 2.00
 ex 0813.4092/4099: frutta tropicale = aliquota normale meno Fr. 8.00
 ex 0813.5012/5019: frutta tropicale = aliquota normale meno Fr. 1.00
-ex 0813.5021/5029: frutta tropicale = aliquota normale meno Fr. 2.00
 
 11
 
@@ -1136,7 +1132,7 @@ Voce di tariffa
 2090
 1201. 0099
 1202. 1099, 2099
-
+30
 31
 32
 
@@ -1205,6 +1201,7 @@ LDC: 6.00 / altri: 3.00
 LDC: 10.00 / altri: 5.00
 LDC: 10.00 / altri: 5.00
 
+ex 0813.5021/5029: frutta tropicale = aliquota normale meno Fr. 2.00
 ex 1006.4020: non denaturato = aliquota normale meno Fr. 3.00
 ex 1106.3010: farina di banane = aliquota normale meno Fr. 4.50
 
@@ -2289,12 +2286,12 @@ São Tomé e Principe
 Senegal
 Seychelles
 
-Aggiornato giusta i n. I dell’O del 28 set. 1998 (RU 1998 2679), del 14 giu. 1999 (RU
-1999 1694), del 5 ott. 1998 (RU 1999 3584), il n. II dell’O del 31 gen. 2001 (RU 2001
-720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III 2 dell’O del 15 giugno 2001
-(RU 2002 740), il n. II dell’O del 5 mar. 2004 (2004 1427), il n. I dell’O del 28 apr. 2004
-(RU 2004 4707) ed il n. II dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005 (RU 2005
-581).
+Aggiornato giusta i n. I dell’O del 28 set. 1998 (RU 1998 2679), del 14 giu. 1999
+(RU 1999 1694), del 5 ott. 1998 (RU 1999 3584), il n. II dell’O del 31 gen. 2001
+(RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III 2 dell’O del
+15 giugno 2001 (RU 2002 740), il n. II dell’O del 5 mar. 2004 (2004 1427), il n. I dell’O
+del 28 apr. 2004 (RU 2004 4707), il n. II dell’O del 22 dic. 2004 (RU 2005 581) ed il n. I
+dell’O dell'11 mag. 2005 (RU 2005 2291).
 
 632.911
 
@@ -2308,7 +2305,6 @@ Tanzania
 Terre australi francesi
 
 Togo
-Tunisia
 Uganda
 Zaire
 Zambia
@@ -2366,6 +2362,7 @@ El Salvador
 Georgia del Sud e Isole Sandwich
 Giamaica
 Grenada
+Guatemala
 52
 
 Guyana
@@ -2396,7 +2393,6 @@ Note a piè di pagina vedi alla fine dell’allegato.
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Guatemala
 Australia e Oceania
 Cook, Isole
 Figi
@@ -2519,7 +2515,7 @@ concentrati di caffè e preparazioni a base di questi estratti, essenze e concen
 tariffa delle dogane svizzere, ammonta a fr. 144.50 per 100 kg peso lordo per i prodotti
 provenienti da questo paese.
 
-RS 632.10 allegato
+RS 632.10 Allegato
 
 25
 
