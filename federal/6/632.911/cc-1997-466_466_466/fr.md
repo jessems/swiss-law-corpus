@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050201-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 29 janvier 1997 (Etat le 1er février 2005)
+du 29 janvier 1997 (Etat le 7 juin 2005)
 
 Le Conseil fédéral suisse,
 vu l’arrêté fédéral du 9 octobre 1981 sur les préférences tarifaires1,
@@ -137,9 +137,6 @@ avec le Département fédéral des finances, les quantités maximales attribuée
 2 Lorsque les quantités requises par les importateurs dépassent le contingent annuel,
 
 les demandes sont prises en compte proportionnellement.
-3 Lorsque le contingent annuel n’est pas entièrement épuisé et qu’un importateur
-
-démontre que son contingent l’est, cet importateur a la possibilité de soumettre une
 
 5
 6
@@ -148,7 +145,7 @@ démontre que son contingent l’est, cet importateur a la possibilité de soume
 2
 
 RS 632.10 annexe
-Nouvelle teneur selon le ch. I de l'O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
 (RO 2005 581).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
@@ -157,6 +154,9 @@ Préférences tarifaires
 
 632.911
 
+3 Lorsque le contingent annuel n’est pas entièrement épuisé et qu’un importateur
+
+démontre que son contingent l’est, cet importateur a la possibilité de soumettre une
 nouvelle demande. Les quantités autorisées doivent être importées avant la fin de
 l’année.
 4 Les parts de contingents non utilisés ne peuvent pas être reportées sur l’année sui-
@@ -349,7 +349,7 @@ exempt
 10.00
 10.00
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 22 déc. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. II al. 1 de l’O du 22 déc. 2004, en vigueur depuis le
 1er fév. 2005 (RO 2005 581).
 RS 632.10 annexe.
 PMA = Pays les moins avancés
@@ -1979,6 +1979,7 @@ applicable
 3809. 1010
 3809. 1090/
 3811. 2900
+
 47
 
 Taux normal moins
@@ -2242,6 +2243,7 @@ Burundi
 Cameroun
 Cap-Vert
 Centrafricaine, République
+Comores
 Congo
 Côte-d’Ivoire
 Djibouti
@@ -2252,14 +2254,18 @@ Gabon
 Gambie
 Ghana
 Guinée
+Guinée équatoriale
 
 51
 
 22
 
-Guinée équatoriale
 Guinée-Bissau
 Kenya
+Lesotho
+Libéria
+Libye
+Madagascar
 Malawi
 Mali
 Maurice
@@ -2269,7 +2275,6 @@ Namibie
 Niger
 Nigéria
 Océan indien, Territoires britanniques
-de l’
 Ouganda
 Rwanda
 Sahara occidental
@@ -2283,8 +2288,8 @@ Somalie
 Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 1999
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
 (RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380), le ch. III de l’O du
-15 juin 2001 (RO 2002 740), le ch. II al. 1 de l’O du 5 mars 2004 (RO 2004 1427) et le
-ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er déc. 2004 (RO 2004 4707).
+15 juin 2001 (RO 2002 740), le ch. II al. 1 de l’O du 5 mars 2004 (RO 2004 1427),
+le ch. I des O du 28 avril 2004 (RO 2004 4707) et du 11 mai 2005 (RO 2005 2291).
 
 632.911
 
@@ -2296,7 +2301,6 @@ Tchad
 Terres australes françaises
 Togo
 
-Tunisie
 Tanzanie
 Zaïre
 Zambie
