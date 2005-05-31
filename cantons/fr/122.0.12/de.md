@@ -1,0 +1,272 @@
+---
+jurisdiction: "FR"
+number: "122.0.12"
+title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
+lang: "de"
+version: "2005-06-01"
+source: "https://www.lexfind.ch/tolv/18735/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
+format: "pdf"
+---
+
+122.0.12
+Verordnung
+vom 12. März 2002
+
+über die Zuständigkeitsbereiche der Direktionen des
+Staatsrats und der Staatskanzlei (ZDirV)
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf die Artikel 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
+2001 über die Organisation des Staatsrates und der Verwaltung (SVOG);
+
+beschliesst:
+1. Namen der Direktionen
+Art. 1
+Die Direktionen des Staatsrates sind:
+a) die Direktion für Erziehung, Kultur und Sport (EKSD);
+b) die Sicherheits- und Justizdirektion (SJD);
+c) die Direktion der Institutionen und der Land- und Forstwirtschaft
+(ILFD);
+d) die Volkswirtschaftsdirektion (VWD);
+e) die Direktion für Gesundheit und Soziales (GSD);
+f) die Finanzdirektion (FIND);
+g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
+2. Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
+Art. 2
+Direktion für Erziehung, Kultur und Sport
+Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
+umfasst:
+a) die Vorschule und die obligatorische Schule;
+
+1
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+b) die Allgemeinbildung auf der Sekundarstufe 2;
+c) den beruflichen Unterricht auf der Sekundarstufe 2 und der Tertiärstufe
+für die Berufe auf dem Gebiet der Gesundheit und der sozialen Arbeit;
+d) die Berufsausbildung der Lehrpersonen;
+e) die Angelegenheiten der Universität;
+f) die Schul- und Berufsberatung;
+g) die Schulbauten;
+h) die Erwachsenenbildung;
+i) die Gewährung der Ausbildungsbeiträge;
+j) die Kulturförderung;
+k) die kulturellen Institutionen des Staates;
+l) die Erhaltung der archäologischen Stätten und der Kulturgüter;
+m) den Sportunterricht und die Sportförderung,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 3
+Sicherheits- und Justizdirektion
+Der Zuständigkeitsbereich der Sicherheits- und Justizdirektion umfasst:
+a) die öffentliche Sicherheit und Ordnung;
+b) die Organisation im Katastrophenfall;
+c) die militärischen Angelegenheiten und den Zivilschutz;
+d) die Einwohnerkontrolle und die Ausweisschriften;
+e) die Fremdenpolizei und die ausländischen Arbeitskräfte;
+f) die Handelspolizei;
+g) die Zulassung von Personen und Fahrzeugen zum Strassenverkehr und
+zur Schifffahrt;
+h) die Fahrzeugsteuer;
+i) die Feuerpolizei und die Brandbekämpfung;
+j) die Gebäudeversicherung;
+k) die Beziehungen zu den Gerichtsbehörden und der Staatsanwaltschaft;
+l) den Strafvollzug und die Haftanstalten;
+lbis) die Schutzaufsicht;
+m) die Advokatur und das Notariat;
+
+2
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
+Stiftungen;
+o) die allgemeine Gesetzgebung;
+p) den Schutz der Personendaten,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 4
+Direktion der Institutionen und der Land- und Forstwirtschaft
+Der Zuständigkeitsbereich der Direktion der Institutionen und der Landund Forstwirtschaft umfasst:
+a) die Verfassung und die Institutionen;
+b) die Sprachenpolitik;
+c) die Beziehungen zwischen den Kirchen und dem Staat;
+d) die politischen Rechte;
+e) die Gleichstellung von Frau und Mann und die Familie;
+f) die Einbürgerungen;
+g) den Zivilstandsdienst;
+h) die Oberämter;
+i) die Gemeinden;
+j) die Landwirtschaft und den Rebbau;
+k) den beruflichen Unterricht auf dem Gebiet der Landwirtschaft, der
+Lebensmitteltechnologie, der Forstwirtschaft und der Hauswirtschaft;
+l) die Bodenverbesserungen;
+m) das Veterinärwesen;
+n) die Nutztierversicherung;
+o) den Tierschutz;
+p) den Wald, die Schutzmassnahmen gegen Naturkatastrophen und das
+Wild;
+q) die Staatsreben,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 5
+Volkswirtschaftsdirektion
+Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
+a) die Wirtschaftsförderung;
+b) die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
+3
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+c)
+d)
+e)
+f)
+g)
+
+die Arbeitsbeziehungen;
+den Arbeitnehmerschutz;
+das Handelsregister;
+die Berufsbildung;
+den beruflichen Unterricht und die Weiterbildung in den gewerblichen,
+industriellen, kaufmännischen und technischen Berufen;
+h) die höhere Berufsbildung und die Nachdiplomstudien in Technik und
+Wirtschaft;
+i) den öffentlichen Verkehr;
+j) die Energie;
+k) die Beziehungen zu den Freiburgischen Elektrizitätswerken;
+l) die Statistik;
+m) das Wohnungswesen;
+n) den Tourismus;
+o) die politischen und wirtschaftlichen Beziehungen zu den Post- und
+Telekommunikationsunternehmen,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 6
+Direktion für Gesundheit und Soziales
+Der Zuständigkeitsbereich der Direktion für Gesundheit und Soziales
+umfasst:
+a) die Gesundheitsförderung und -vorsorge;
+b) die Gesundheitsplanung;
+c) die Institutionen des Gesundheitswesens;
+d) die Berufe des Gesundheitswesens;
+e) die Gesundheitspolizei;
+f) die Schulzahnpflege;
+g) die Schwangerschaftsberatung und die Sexualinformation;
+h) die Lebensmittel-, Gift- und Heilmittelkontrolle;
+i) die Sozialhilfe;
+j) die Sozialversicherungen;
+k) das Wohl betagter Personen;
+l) die Integration behinderter Personen;
+
+4
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+m) die Unterhaltsbeiträge;
+n) den Jugendschutz und die Einrichtungen zur Betreuung von Kindern
+im Vorschulalter;
+o) die Opferhilfe;
+p) …
+q) die Aufnahme und die Betreuung von Asylsuchenden und
+Flüchtlingen,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 7
+Finanzdirektion
+Der Zuständigkeitsbereich der Finanzdirektion umfasst:
+a) die Finanzplanung, den Voranschlag und die Rechnung des Staates;
+b) das Inkasso- und Zahlungswesen sowie die Buchhaltung;
+c) die Verwaltung des Staatsvermögens;
+d) die Finanzkontrolle;
+e) die Beziehungen zur Freiburger Kantonalbank;
+f) die direkten Steuern;
+g) die Handänderungs-, Erbschafts- und Schenkungssteuern;
+h) das Personalwesen;
+i) die Beziehungen zur Pensionskasse des Staatspersonals;
+j) die Versicherung der Vermögenswerte des Staates;
+k) die Katastervermessung;
+l) das Grundbuch;
+m) die Informatik;
+n) die Eintreibung von Forderungen des Staates;
+o) die Grundsätze für die Organisation und Führung der Verwaltung;
+p) die Beziehungen zur Gesellschaft der Loterie de la Suisse Romande;
+q) die
+Kundenbeziehungen
+zu
+den
+Postund
+Telekommunikationsunternehmen,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 8
+Raumplanungs-, Umwelt- und Baudirektion
+Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
+umfasst:
+5
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+a) die Raumplanung;
+b) den Umweltschutz;
+c) den Gewässerschutz;
+d) den Natur- und Landschaftsschutz;
+e) die Koordination der Schutzmassnahmen gegen Naturgefahren;
+f) den Wasserbau;
+g) die öffentlichen Sachen des Kantons;
+h) die Strassen;
+i) die Strassensignalisation und die Reklamen;
+j) die Gebäude und das Mobiliar des Staates;
+k) die Ausführung der Bauprojekte des Staates;
+l) das öffentliche Beschaffungswesen;
+m) die Baupolizei;
+n) die Wahrnehmung der Aktionärsrechte bei den Unternehmen des
+öffentlichen Verkehrs,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 9
+Staatskanzlei
+Der Zuständigkeitsbereich der Staatskanzlei umfasst:
+a) das Sekretariat des Staatsrates;
+b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in
+Zusammenarbeit mit dem Sekretariat des Grossen Rates;
+c) die Information;
+d) die amtlichen Veröffentlichungen;
+e) den Sprachendienst;
+f) die Koordination der Aussenbeziehungen;
+g) die Materialbeschaffung und die Drucksachen;
+h) die Wahlen und Abstimmungen;
+i) die Beglaubigungen;
+j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
+k) den Weibeldienst und den internen Postdienst,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
+
+6
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+3. Schlussbestimmungen
+Art. 10
+Aufhebung bisherigen Rechts
+Der Beschluss vom 11. Dezember 2001 über die provisorische Festlegung
+der Zuständigkeitsbereiche und Benennungen der Direktionen (SGF
+122.0.12) wird aufgehoben.
+Art. 11
+Vollzug
+Die Finanzdirektion wird zusammen mit der Konferenz
+Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
+
+der
+
+Art. 12
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+
+7
