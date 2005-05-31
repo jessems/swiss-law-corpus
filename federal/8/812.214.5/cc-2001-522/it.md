@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Ordinanza del 9 novembre 2001 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (OEAT)"
 short: "OEAT"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20040701-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per gli agenti terapeutici
 812.214.5
 
 (OEAT)
-del 9 novembre 2001 (Stato 16 marzo 2004)
+del 9 novembre 2001 (Stato 17 maggio 2005)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 72 lettera f della legge del 15 dicembre 20001 sugli agenti terapeutici
@@ -379,8 +379,9 @@ autorizzazione
 
 2 000.–
 
-Aggiornato dal n. I delle O dell’Istituto del 12 set. 2002 (RU 2002 3321) e del
-12 feb. 2004, in vigore dal 1° lug. 2004 (RU 2004 1367).
+Aggiornato dai n. I delle O dell’Istituto del 12 set. 2002 (RU 2002 3321), del 12 feb. 2004
+(RU 2004 1367) e dal n. II dell’O dell’Istituto del 31 mar. 2005, in vigore dal 1° giu. 2005
+(RU 2005 2129).
 
 5
 
@@ -537,19 +538,25 @@ di un’autorizzazione per l’importazione o l’esportazione di un
 medicamento, di sangue o di un suo derivato
 10 Notifica di medicamenti tradizionalmente omeopatici o antroposofici senza l’indicazione di un campo di applicazione o della
 posologia raccomandata
-11 Ricezione di
+11 Ricezione di una notificazione
 a.
 
-una modifica di un medicamento soggetta a notifica
+per la modifica di un medicamento
 
-b. un esperimento clinico con un medicamento
+b.
+
+per la modifica di ogni altro medicamento nell’ambito di una
+notificazione collettiva
+
+c. per una sperimentazione clinica con un medicamento
 12 Rilascio o conferma di
 a.
 
 100.–
 200.–
 500.–
-1 000.–
+250.–
+1000.–
 
 un certificato d’esercizio, di liberazione di partite, d’importazione o d’esportazione
 
@@ -583,9 +590,14 @@ d’importazione o d’esportazione
 
 200.–
 
+7
+
+812.214.5
+
+Sostanze terapeutiche
+
 III. Emolumenti per dispositivi medici
 franchi
-
 1 Designazione di un servizio di valutazione della conformità per
 
 dispositivi medici
@@ -598,13 +610,6 @@ conformità per dispositivi medici
 
 1 000.–
 
-7
-
-812.214.5
-
-Sostanze terapeutiche
-
-franchi
 3 Ricezione di una notifica di esperimenti clinici con dispositivi
 
 medici
@@ -641,13 +646,10 @@ un medicamento a base di un principio attivo noto
 
 1 500.–
 
-c.
-
-un medicamento in co-marketing
+c. un medicamento in co-marketing
+2 Esame di una domanda per il riconoscimento di
 
 500.–
-
-2 Esame di una domanda per il riconoscimento di
 
 a.
 
@@ -690,11 +692,20 @@ autorizzazione, senza perizia scientifica
 500.–
 
 c.
+
+8
+
+1 000.–
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
+
+franchi
+
 d.
 
 e.
-
-8
 
 la modifica di un medicamento soggetta all’obbligo di
 autorizzazione, senza perizia scientifica nell’ambito di una
@@ -703,45 +714,42 @@ domanda cumulativa
 – per ogni altro medicamento
 la proroga dell’omologazione di un medicamento
 
-1 000.–
-
-500.–
-250.–
-250.–
-
-812.214.5
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-franchi
-
-f.
-
 la modifica di dati e testi sui contenitori e sul materiale
 d’imballaggio di un medicamento (escluso il foglietto
 illustrativo) soggetta all’obbligo di autorizzazione
 4 Controllo degli oneri e delle condizioni in caso di Monitored
 Release
 
+500.–
+250.–
+250.–
+
+f.
+
 250.–
 750.–
 
-5 Ricezione della modifica di un medicamento soggetta a notifica
-
-250.–
-
-6 Rilascio o conferma di
+5 Ricezione di una notificazione per la modifica
 
 a.
 
-un certificato d’esercizio, di
+di un medicamento;
+
+125.–
+
+b.
+
+di ogni altro medicamento nell’ambito di una notificazione
+collettiva.
+6 Rilascio o conferma di
+
+50.–
+
+a.
+
+un certificato d’esercizio, di liberazione di partite
 d’importazione o d’esportazione
 
-liberazione
-
-di
-
-partite,
 100.–
 
 b.
@@ -778,10 +786,6 @@ in franchi
 9
 10
 11
-12
-13
-14
-15
 
 0– 1.99
 2– 4.99
@@ -794,10 +798,6 @@ in franchi
 56– 90.99
 91–121.99
 122–194.99
-195–364.99
-365–499.99
-500–999.99
-da 1000
 
 –.014
 –.042
@@ -810,16 +810,37 @@ da 1000
 –.56
 –.7
 –.98
-1.4
-2.1
-3.1
-5.–
 
 9
 
 812.214.5
 
 Sostanze terapeutiche
+
+Livello
+
+Prezzo di fabbrica per la consegna
+di un medicamento
+in franchi
+
+Emolumento per
+confezione venduta
+in franchi
+
+12
+13
+14
+15
+
+195–364.99
+365–499.99
+500–999.99
+da 1000
+
+1.4
+2.1
+3.1
+5.–
 
 VI. Emolumenti per autorizzazioni d’esercizio e ispezioni
 franchi
@@ -890,6 +911,9 @@ il commercio di prodotti chimici precursori
 2 Esame di una domanda per la modifica di un’autorizzazione
 
 d’esercizio per
+
+10
+
 a.
 
 la fabbricazione di medicamenti
@@ -939,23 +963,26 @@ la coltivazione di piante o di funghi per l’ottenimento di stupefacenti
 
 200.–
 
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
+
+franchi
+
+i.
+
 il commercio e la fornitura di stupefacenti
 
 200.–
 
-j. il commercio di prodotti chimici precursori
-3 Ispezione, per mezza giornata e per ispettore
+j.
+
+il commercio di prodotti chimici precursori
 
 100.–
 800.–
 
-i.
-
-10
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
+3 Ispezione, per mezza giornata e per ispettore
 
 VII. Emolumenti amministrativi
 franchi

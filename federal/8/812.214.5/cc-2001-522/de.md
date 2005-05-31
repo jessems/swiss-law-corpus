@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Verordnung vom 9. November 2001 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung, HGebV)"
 short: "HGebV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20040701-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Heilmittelinstituts
 (Heilmittel-Gebührenverordnung, HGebV)
-vom 9. November 2001 (Stand am 16. März 2004)
+vom 9. November 2001 (Stand am 17. Mai 2005)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
 gestützt auf Artikel 72 Buchstabe f des Heilmittelgesetzes vom
@@ -312,14 +312,10 @@ für ein Arzneimittel mit bekannten Wirkstoffen im beschleunigten Verfahren
 
 35 000.–
 
-c.
-
 für ein Arzneimittel der Komplementärmedizin mit neuem
 Wirkstoff
 
 6 000.–
-
-d.
 
 für ein Arzneimittel der Komplementärmedizin mit bekannten
 Wirkstoffen
@@ -329,6 +325,8 @@ Wirkstoffen
 e.
 
 für ein Co-Marketing-Arzneimittel
+
+1 000.–
 
 f.
 
@@ -343,7 +341,8 @@ Formularium stützt
 
 3 000.–
 
-1 000.–
+c.
+d.
 
 3 Prüfung eines Gesuchs um Durchführung des beschleunigten
 
@@ -382,8 +381,9 @@ genehmigungspflichtige Änderung eines Arzneimittels
 
 2 000.–
 
-Bereinigt gemäss Ziff. I der V des Instituts vom 12. Sept. 2002 (AS 2002 3321) und vom
-12. Febr. 2004, in Kraft seit 1. Juli 2004 (AS 2004 1367).
+Bereinigt gemäss Ziff. I der V des Instituts vom 12. Sept. 2002 (AS 2002 3321), vom
+12. Febr. 2004 (AS 2004 1367) und Ziff. II der V des Instituts vom 31. März 2005,
+in Kraft seit 1. Juni 2005 (AS 2005 2129).
 
 5
 
@@ -433,22 +433,21 @@ der Komplementärmedizin im Rahmen eines Sammelgesuchs
 1 000.–
 250.–
 
-f.
-g.
-
-h.
-
 Änderung einer Zulassungsbewilligung für ein Herstellungsverfahren
 
-i
+2 000.–
 
 genehmigungspflichtige Änderung der Angaben und Texte
 auf Behälter und Packungsmaterial eines Arzneimittels
 (exkl. Packungsbeilage)
 
-2 000.–
-
 250.–
+
+f.
+g.
+
+h.
+i
 
 6 Prüfung eines Gesuchs um Anerkennung
 
@@ -539,22 +538,30 @@ einer Bewilligung für die Ein- oder Ausfuhr eines Arzneimittels, von Blut oder 
 100.–
 
 10 Notifikation traditioneller homöopathischer oder anthroposophischer
+
 Arzneimittel ohne Angabe eines Anwendungsgebietes oder einer Dosierungsempfehlung
 
 200.–
 
-11 Entgegennahme einer
+11 Entgegennahme einer Meldung
 
 a.
 
-meldepflichtigen Änderung eines Arzneimittels
+für die Änderung eines Arzneimittels;
 
 b.
 
-Meldung für einen klinischen Versuch mit einem Arzneimittel
+für die Änderung jedes weiteren Arzneimittels im Rahmen einer
+Sammelmeldung;
 
 500.–
-1 000.–
+250.–
+
+c.
+
+für einen klinischen Versuch mit einem Arzneimittel.
+
+1000.–
 
 12 Ausstellen oder Bestätigen
 
@@ -568,13 +575,13 @@ b.
 
 eines Produktzertifikats
 
-100.–
+200.–
 
 c.
 
 einer Beilage zu einem Zertifikat
 
-200.–
+100.–
 
 II. Gebühren für Betäubungsmittel, psychotrope Stoffe, Vorläufer
 oder andere Chemikalien, die zur Herstellung von Betäubungsmitteln
@@ -594,9 +601,7 @@ Ausfuhr
 
 III. Gebühren für Medizinprodukte
 Franken
-1 Bezeichnung einer Konformitätsbewertungsstelle für Medizin-
-
-produkte
+1 Bezeichnung einer Konformitätsbewertungsstelle für Medizinprodukte
 
 5 000.–
 
@@ -606,11 +611,6 @@ für Medizinprodukte
 
 1 000.–
 
-3 Entgegennahme einer Meldung für einen klinischen Versuch mit
-
-einem Medizinprodukt
-
-1 000.–
 7
 
 812.214.5
@@ -618,6 +618,12 @@ einem Medizinprodukt
 Heilmittel
 
 Franken
+3 Entgegennahme einer Meldung für einen klinischen Versuch mit
+
+einem Medizinprodukt
+
+1 000.–
+
 4 Prüfung eines Gesuchs um Gewährung einer Ausnahmebewilligung
 
 für das Inverkehrbringen eines nicht konformen Medizinprodukts
@@ -674,6 +680,8 @@ von Änderungen eines Formulariums oder einer PräparateMonografie eines Formula
 
 3 Prüfung eines Gesuchs um
 
+8
+
 a.
 
 genehmigungspflichtige Änderung eines Arzneimittels
@@ -695,6 +703,8 @@ c.
 genehmigungspflichtige Änderung eines Arzneimittels ohne
 wissenschaftliche Begutachtung
 
+500.–
+
 d.
 
 genehmigungspflichtige Änderung eines Arzneimittels ohne
@@ -703,13 +713,12 @@ wissenschaftliche Begutachtung im Rahmen eines Sammelgesuchs
 – für jedes weitere Arzneimittel
 
 500.–
+250.–
 
 e.
 
 Verlängerung einer Zulassung eines Arzneimittels
 
-500.–
-250.–
 250.–
 
 f.
@@ -720,21 +729,30 @@ auf Behälter und Packungsmaterial eines Arzneimittels
 
 250.–
 
-4 Kontrolle der Auflagen und Bedingungen beim Monitored Release
-
-eines Arzneimittels
-8
-
-750.–
-
 812.214.5
 
 Gebühren des Schweizerischen Heilmittelinstituts
 
 Franken
-5 Entgegennahme einer meldepflichtigen Änderung eines Arzneimittels
+4 Kontrolle der Auflagen und Bedingungen beim Monitored Release
 
-250.–
+eines Arzneimittels
+
+750.–
+
+5 Entgegennahme einer Meldung für die Änderung
+
+a.
+
+eines Arzneimittels;
+
+125.–
+
+b.
+
+jedes weiteren Arzneimittels im Rahmen einer Sammelmeldung.
+
+50.–
 
 6 Ausstellen oder Bestätigen
 
@@ -814,6 +832,12 @@ ab 1000
 3.1
 5.–
 
+9
+
+812.214.5
+
+Heilmittel
+
 VI. Gebühren für Betriebsbewilligungen und Inspektionen
 Franken
 1 Prüfung eines Gesuchs um Erteilung oder Verlängerung einer
@@ -836,13 +860,6 @@ c.
 die Einfuhr von verwendungsfertigen Arzneimitteln
 
 500.–
-9
-
-812.214.5
-
-Heilmittel
-
-Franken
 
 d.
 
@@ -855,8 +872,6 @@ e.
 den Handel mit Arzneimitteln von der Schweiz aus im Ausland
 
 500.–
-
-f.
 
 die Entnahme von Blut für Transfusionen oder zur Herstellung
 von Arzneimitteln nach Artikel 34 HMG
@@ -887,6 +902,8 @@ j.
 den Verkehr mit Vorläuferchemikalien
 
 200.–
+
+f.
 
 2 Prüfung eines Gesuchs um Änderung einer Betriebsbewilligung für
 
@@ -920,8 +937,6 @@ den Handel mit Arzneimitteln von der Schweiz aus im Ausland
 
 200.–
 
-f.
-
 die Entnahme von Blut für Transfusionen oder zur Herstellung
 von Arzneimitteln nach Artikel 34 HMG
 
@@ -930,6 +945,8 @@ von Arzneimitteln nach Artikel 34 HMG
 g.
 
 die Herstellung und Verarbeitung von Betäubungsmitteln
+
+200.–
 
 h.
 
@@ -942,32 +959,32 @@ i.
 
 den Handel mit und die Vermittlung von Betäubungsmitteln
 
-100.–
+200.–
 
 j.
 
 den Verkehr mit Vorläuferchemikalien
 
+100.–
+
 3 Inspektion nach Aufwand pro halber Tag und Inspektor
 
-200.–
-
-200.–
-
 800.–
+
+f.
+
+10
+
+Gebühren des Schweizerischen Heilmittelinstituts
+
+812.214.5
 
 VII. Verwaltungsgebühren
 Franken
 
 Verwaltungsgebühr nach Aufwand pro Stunde
 
-10
-
 200.–
-
-Gebühren des Schweizerischen Heilmittelinstituts
-
-812.214.5
 
 VIII. Gebühren für besondere Verwaltungsmassnahmen
 Franken
