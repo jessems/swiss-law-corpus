@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050501-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 10 maggio 2005)
+del 7 dicembre 1998 (Stato 7 giugno 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -77,10 +77,11 @@ Sdoganamento elettronico
 1 Lo sdoganamento dei prodotti agricoli importati deve avvenire mediante elabora-
 
 zione dati elettronica.
-2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può con-
+2 D’intesa
 
-cedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
-importazioni occasionali.
+con l’Ufficio federale, l’Amministrazione federale delle dogane può
+concedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli
+invii e importazioni occasionali.
 Art. 47
 
 Invii
@@ -697,12 +698,12 @@ il n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1
 (RU 2000 2838), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), i n. I dell’O
 dell’8 mar. 2002 (RU 2002 1482), del 26 giu. 2002 (RU 2002 2506), il n. I dell’O
 dell’UFAG del 23 set. 2002 (RU 2002 3122), il n. II dell’O del 16 ott. 2002 (RU 2002
-3486), il n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), il n. II cpv. 1 dell’O del 26
-nov. 2003 (RU 2003 5397), il n. II cpv. 1 dell’O del 23 giu. 2004 (RU 2004 3055), il n. 5
-dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla
-L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la
-Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503) ed il n. I dell’O
-dell’UFAG del 25 apr. 2005 (RU 2005 1941).
+3486), il n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), i n. II cpv. 1 delle O del
+26 nov. 2003 (RU 2003 5397), del 23 giu. 2004 (RU 2004 3055), il n. 5 dell’all. all’O del
+22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa
+delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la
+CE concernenti i prodotti agricoli trasformati (RU 2005 503), il n. I dell' O dell’UFAG
+del 24 mag. 2005 (RU 2005 2295).
 
 Importazione di prodotti agricoli
 
@@ -1827,31 +1828,6 @@ e semi oleosi
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -1870,23 +1846,30 @@ di dazio
 0802.3110
 0813.4081
 
+Aliquota
+di dazio
+[1]
+
 16.00
 15.00
-19.00
+22.00 *
 4.85
-19.00
+22.00 *
 0.35
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 0.35
-1.80
-19.00
+2.10 *
+22.00 *
 4.85
 10.00
 10.00
 8.00
+
+Voce di
+tariffa
 
 0508.0091
 0708.9010
@@ -1906,23 +1889,30 @@ di dazio
 0802.3120
 0813.4092
 
+Aliquota
+di dazio
+[1]
+
 14.00
-19.00
-1.90
-19.00
+22.00 *
+2.20 *
+22.00 *
 4.85
-18.00
+21.00 *
 1.25
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 0.35
-1.90
+2.20 *
 21.00
 11.40
 8.15
 8.00
+
+Voce di
+tariffa
 
 0511.9110
 0709.9091
@@ -1942,23 +1932,30 @@ di dazio
 0802.3210
 0813.5012
 
+Aliquota
+di dazio
+[1]
+
 0.00
 22.00
 1.25
-1.90
-18.00
+2.20 *
+21.00 *
 4.85
-18.00
+21.00 *
 1.25
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 0.35
 20.00
 13.00
 13.00
 15.00
+
+Voce di
+tariffa
 
 0511.9911
 0712.9070
@@ -1978,19 +1975,23 @@ di dazio
 0802.3220
 0813.5021
 
+Aliquota
+di dazio
+[1]
+
 15.00
 22.00
-19.00
+22.00 *
 0.35
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-18.00
+21.00 *
 1.25
-1.80
-18.00
+2.10 *
+21.00 *
 4.85
-19.00
+22.00 *
 18.00
 11.40
 8.15
@@ -1999,6 +2000,29 @@ di dazio
 21
 
 916.01
+
+Agricoltura
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 Voce di
 tariffa
@@ -2060,14 +2084,6 @@ tariffa
 1207.1021
 1207.1027
 
-22
-
-Agricoltura
-
-Aliquota
-di dazio
-[1]
-
 8.00
 3.35
 28.35
@@ -2077,19 +2093,19 @@ di dazio
 0.95
 3.25
 45.90
-7.00 *
-12.00 *
+7.00
+12.00
 15.00
 0.35
 0.95
 28.35
 25.00
-35.00 *
-13.00 *
+35.00
+13.00
 30.00
 28.00
-36.00 *
-14.00 *
+36.00
+14.00
 28.00
 33.00
 28.00
@@ -2124,9 +2140,6 @@ di dazio
 60.20
 2.40
 2.40
-
-Voce di
-tariffa
 
 0813.5092
 1001.1040
@@ -2185,16 +2198,12 @@ tariffa
 1207.1023
 1207.2010
 
-Aliquota
-di dazio
-[1]
-
 15.00
 23.00
 23.00
-30.00 *
-11.00 *
-22.00 *
+30.00
+11.00
+22.00
 2.35
 49.00
 22.00
@@ -2205,8 +2214,8 @@ di dazio
 16.00
 28.00
 0.75
-32.00 *
-13.00 *
+32.00
+13.00
 4.85
 4.85
 10.35
@@ -2223,7 +2232,7 @@ di dazio
 22.00
 18.00
 20.00
-3.00 *
+3.00
 3.00
 5.00
 0.10
@@ -2245,9 +2254,6 @@ di dazio
 1.10
 63.25
 6.00
-
-Voce di
-tariffa
 
 0901.9011
 1001.1050
@@ -2306,21 +2312,17 @@ tariffa
 1207.1024
 1207.2021
 
-Aliquota
-di dazio
-[1]
-
 1.00
 2.30
 2.30
-3.00 *
-0.65 *
-3.30 *
+3.00
+0.65
+3.30
 45.90
 0.85
 2.20
-8.00 *
-10.00 *
+8.00
+10.00
 0.95
 3.00
 0.50
@@ -2332,12 +2334,12 @@ di dazio
 27.00
 26.00
 33.00
-36.00 *
+36.00
 29.00
-30.00 *
+30.00
 29.00
 27.00
-30.00 *
+30.00
 74.10
 33.00
 18.00
@@ -2366,9 +2368,6 @@ di dazio
 1.20
 56.20
 0.10
-
-Voce di
-tariffa
 
 1001.1011
 1001.9011
@@ -2427,6 +2426,8 @@ tariffa
 1207.1026
 1207.2023
 
+22
+
 Aliquota
 di dazio
 [1]
@@ -2435,7 +2436,7 @@ di dazio
 46.00
 61.00
 56.50
-5.05 *
+5.05
 48.00
 13.00
 5.50
@@ -2461,7 +2462,7 @@ di dazio
 10.35
 42.85
 10.35
-21.00
+24.00 *
 17.00
 19.00
 0.00
@@ -2494,31 +2495,6 @@ Importazione di prodotti agricoli
 
 Voce di
 tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
 
 1207.2024
 1207.3021
@@ -2566,6 +2542,10 @@ di dazio
 2309.9082
 3809.1010
 
+Aliquota
+di dazio
+[1]
+
 21.80
 0.10
 0.10
@@ -2581,7 +2561,7 @@ di dazio
 14.00
 24.00
 17.00
-12.00
+13.00 *
 0.00
 0.00
 0.00
@@ -2608,9 +2588,12 @@ di dazio
 4.00
 10.00
 17.00
-8.00
+11.00 *
 20.00
 31.00
+
+Voce di
+tariffa
 
 1207.2026
 1207.3023
@@ -2658,6 +2641,10 @@ di dazio
 2309.9089
 3823.1110
 
+Aliquota
+di dazio
+[1]
+
 0.10
 65.15
 15.00
@@ -2699,10 +2686,24 @@ di dazio
 13.00
 15.00
 17.00
-5.00
+9.00 *
 20.00
 20.00
 17.00
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 1207.2027
 1207.3024
