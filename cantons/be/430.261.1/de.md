@@ -1,0 +1,2024 @@
+---
+jurisdiction: "BE"
+number: "430.261.1"
+title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
+lang: "de"
+version: "2005-06-01"
+source: "https://www.lexfind.ch/tolv/116227/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
+format: "pdf"
+---
+
+430.261.1
+24. August 2005
+
+Verordnung
+für die Wahl der Delegierten der
+Bernischen Lehrerversicherungskasse (BLVK WV)
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 29 Absatz 4 und Artikel 46 Absatz 1 des Gesetzes vom 14. Dezember 2004 über die
+Bernische Lehrerversicherungskasse (BLVKG [BSG 430.261]),
+auf Antrag der Erziehungsdirektion,
+beschliesst:
+1. Allgemeines
+1.1 Wahlkreise und Stimmrecht
+Art. 1
+Wahlkreise
+1 Es werden folgende Wahlkreise festgelegt:
+
+a
+
+Wahlkreis für die Angestellten der BLVK und die Versicherten der angeschlossenen Institutionen,
+
+b
+
+Wahlkreis Berner Jura,
+
+c
+
+Wahlkreis Bern-Nord,
+
+d
+
+Wahlkreis Bern-Stadt,
+
+e
+
+Wahlkreis Bern-Süd,
+
+f
+
+Wahlkreis Emmental,
+
+g
+
+Wahlkreis Oberaargau,
+
+h
+
+Wahlkreis Oberland-Nord,
+
+i
+
+Wahlkreis Oberland-Süd,
+
+k
+
+Wahlkreis Seeland.
+
+2 Der Anhang 1 regelt, welche Gemeinde welchem Wahlkreis nach Absatz 1 Buchstaben b bis k
+
+zugeordnet ist.
+Art. 2
+Stimmrecht
+1 Stimmberechtigt sind die Versicherten der Bernischen Lehrerversicherungskasse (BLVK).
+2 Das Stimmrecht wird persönlich ausgeübt. Stellvertretung und briefliche Stimmabgabe sind nicht
+
+zugelassen.
+Art. 3
+Ausübungsort
+Das Stimmrecht wird ausgeübt
+a
+
+von den aktiven und pensionierten Angestellten der BLVK und von den aktiven und pensionierten
+Angestellten der angeschlossenen Institutionen im Wahlkreis nach Artikel 1 Absatz 1 Buchstabe
+a,
+
+b
+
+von den aktiven Lehrkräften im Wahlkreis ihres hauptsächlichen Arbeitsortes,
+
+c
+
+von den übrigen Rentnerinnen und Rentnern im Wahlkreis ihres letzten hauptsächlichen
+Arbeitsortes.
+
+1.2 Wahlkreisversammlung
+Art. 4
+Zusammensetzung
+Die Stimmberechtigten eines Wahlkreises bilden die Wahlkreisversammlung.
+Art. 5
+Aufgaben
+Die Wahlkreisversammlung wählt die ihrem Wahlkreis zustehende Anzahl Delegierte und den Vorstand
+ihres Wahlkreises.
+1.3 Delegierte
+Art. 6
+Mandate
+1 Die Anzahl der zu wählenden Delegierten richtet sich nach der Anzahl der Stimmberechtigten am 1.
+
+Januar des Jahres, in dem die ordentlichen Erneuerungswahlen stattfinden.
+2 Die BLVK ermittelt die dem Wahlkreis zustehende Anzahl Delegierte folgendermassen:
+
+1. Die Anzahl aller Stimmberechtigten wird durch 250 geteilt. Das auf eine ganze Zahl abgerundete
+Ergebnis ergibt die Gesamtzahl der zu verteilenden Mandate.
+2. Die Anzahl der Stimmberechtigten des Wahlkreises wird durch 250 geteilt. Das auf eine ganze
+Zahl abgerundete Ergebnis ergibt die dem Wahlkreis in der ersten Verteilung zustehende Anzahl
+Mandate.
+3. Mandate, die in der ersten Verteilung nicht zugeteilt worden sind (Restmandate), werden in einer
+zweiten Verteilung den Wahlkreisen mit der höchsten Anzahl Stimmberechtigter zugeteilt, die bei
+der ersten Verteilung unberücksichtigt geblieben sind. Bei gleicher Anzahl unberücksichtigt
+gebliebener Stimmberechtigter entscheidet das Los.
+Art. 7
+Wählbarkeit
+1 Wählbar als Delegierte sind die Stimmberechtigten des Wahlkreises.
+2 Eine angemessene Vertretung von Frauen und Männern sowie eine angemessene Vertretung der
+
+aktiven Angestellten und Lehrkräfte und der Rentnerinnen und Rentner ist anzustreben.
+3 Die Kandidatinnen und Kandidaten müssen ihr Einverständnis mit einer allfälligen Wahl schriftlich
+
+abgeben.
+4 Fallen die Wählbarkeitsvoraussetzungen während der Amtsdauer dahin, muss eine Ersatzwahl
+
+stattfinden.
+Art. 8
+Amtsdauer
+1 Die Amtsdauer der Delegierten (Artikel 29 Absatz 2 BLVKG [BSG 430.261]) beginnt jeweils am 1.
+
+August.
+2 Ersatzwahlen erfolgen für den Rest der Amtsdaur.
+
+1.4 Vorstand
+Art. 9
+Zusammensetzung
+Jeder Wahlkreis verfügt über einen Vorstand, der aus der Präsidentin oder dem Präsidenten, der
+Vizepräsidentin oder dem Vizepräsidenten und der Sekretärin oder dem Sekretär besteht.
+Art. 10
+Wählbarkeit
+1 Wählbar in den Vorstand sind die Delegierten des Wahlkreises.
+
+2 Die Kandidatinnen und Kandidaten müssen ihr Einverständnis mit einer allfälligen Wahl schriftlich
+
+abgeben.
+3 Fallen die Wählbarkeitsvoraussetzungen während der Amtsdauer dahin, muss eine Ersatzwahl
+
+stattfinden.
+Art. 11
+Amtsdauer
+1 Die Amtsdauer der Vorstandsmitglieder beträgt vier Jahre und beginnt am gleichen Tag wie die
+
+Amtsdauer der Delegierten.
+2 Ersatzwahlen erfolgen für den Rest der Amtsdauer.
+
+Art. 12
+Aufgaben
+Der Vorstand ist zuständig für die Organisation und Durchführung der Wahlkreisversammlung und sorgt
+nach Möglichkeit dafür, dass genügend Vorschläge für die Delegiertenwahlen zur Verfügung stehen.
+2. Organisation und Durchführung der Wahlkreisversammlung
+Art. 13
+Zeitpunkt
+1 Der Vorstand lädt die Stimmberechtigten zur Wahlkreisversammlung ein
+
+a
+
+im Frühling des Jahres, in dem die ordentliche Amtsdauer endet,
+
+b
+
+wenn eine Ersatzwahl stattzufinden hat,
+
+c
+
+auf Beschluss des Vorstands,
+
+d
+
+wenn mindestens 250 Stimmberechtigte eine solche verlangen.
+
+2 Der Vorstand setzt die Wahlkreisversammlung so an, dass möglichst viele Stimmberechtigte daran
+
+teilnehmen können.
+Art. 14
+Einberufung
+1 Der Vorstand gibt Ort, Zeit und Traktanden der Wahlkreisversammlung mindestens dreissig Tage im
+
+Voraus im Amtlichen Schulblatt, auf der Website der BLVK und in der von der BLVK jährlich zugestellten
+unaufgeforderten Information an die Stimmberechtigten bekannt.
+2 Er macht gleichzeitig die Wahlvorschläge des Vorstands bekannt und weist darauf hin, dass an der
+
+Wahlkreisversammlung mündlich weitere Wahlvorschläge eingereicht werden können.
+Art. 15
+Öffentlichkeit
+1 Die Wahlkreisversammlung ist öffentlich.
+2 Die Wahlkreisversammlung kann die Anwesenheit von Nichtstimmberechtigten aus Gründen des
+
+Persönlichkeitsschutzes ausschliessen.
+Art. 16<�h3>
+Traktanden
+Die Versammlung darf nur traktandierte Wahlen durchführen.
+Art. 17
+Verletzung von Zuständigkeits- und Verfahrensvorschriften
+Stellt eine stimmberechtigte Person die Verletzung von Zuständigkeits- oder Verfahrensvorschriften fest,
+hat sie die Präsidentin oder den Präsidenten sofort auf diese hinzuweisen.
+Art. 18
+Vorsitz
+
+Die Präsidentin oder der Präsident leitet die Wahlkreisversammlung.
+Art. 19
+Eröffnung
+Die Präsidentin oder der Präsident
+a
+
+eröffnet die Wahlkreisversammlung,
+
+b
+
+stellt fest, welche Anwesenden stimmberechtigt sind und ermittelt deren Zahl,
+
+c
+
+sorgt dafür, dass Nichtstimmberechtigte gesondert sitzen,
+
+d
+
+gibt Gelegenheit, die Reihenfolge der Traktanden zu ändern.
+
+Art. 20
+Stimmenzählerinnen oder Stimmenzähler
+Die Präsidentin oder der Präsident ernennt zwei bis vier Stimmenzählerinnen oder Stimmenzähler.
+Art. 21
+Beratung
+1 Die Stimmberechtigten dürfen sich zu den Traktanden äussern und Anträge stellen. Die Präsidentin oder
+
+der Präsident erteilt ihnen das Wort.
+2 Die Wahlkreisversammlung kann die Redezeit und die Zahl der Äusserungen beschränken.
+3 Die Präsidentin oder der Präsident klärt nach unklaren Äusserungen ab, ob ein Antrag vorliegt.
+
+Art. 22
+Wahlvorschläge
+1 Die Präsidentin oder der Präsident gibt die Wahlvorschläge des Vorstands bekannt. Die anwesenden
+
+Stimmberechtigten können weitere Wahlvorschläge machen.
+2 Die Präsidentin oder der Präsident lässt die Wahlvorschläge gut sichtbar darstellen.
+
+Art. 23
+Zu wenig Wahlvorschläge
+1 Liegen weniger Wahlvorschläge vor als Sitze zu besetzen sind, erklärt die Präsidentin oder der
+
+Präsident die Vorgeschlagenen als gewählt.
+2 Die Sitze, die nicht besetzt werden können, bleiben für höchstens zwölf Monate unbesetzt.
+3 Der Vorstand ist dafür besorgt, dass ein unbesetzter Sitz möglichst rasch besetzt werden kann.
+
+Art. 24
+Stille Wahl
+Liegen genau so viele Wahlvorschläge vor als Sitze zu besetzen sind, erklärt die Präsidentin oder
+derPräsident die Vorgeschlagenen als gewählt.
+Art. 25
+Wahl
+1 Liegen mehr Wahlvorschläge vor, als Sitze zu besetzen sind, wählt die Versammlung geheim.
+2 Die Stimmenzählerinnen oder Stimmenzähler verteilen die Zettel. Sie melden die Zahl der Sekretärin
+
+oder dem Sekretär.
+3 Die Stimmberechtigten dürfen so viele Namen auf den Zettel schreiben, als Sitze zu besetzen sind, und
+
+nur wählen, wer vorgeschlagen ist.
+4 Die Stimmenzählerinnen und Stimmenzähler sammeln die Zettel wieder ein.
+5 Sie prüfen zusammen mit der Sekretärin oder dem Sekretär, ob sie nicht mehr Zettel eingesammelt
+
+haben als verteilt worden sind, scheiden ungültige Zettel von den gültigen und ermitteln das Ergebnis.
+Art. 26
+
+Ungültiger Wahlgang
+Die Präsidentin oder der Präsident lässt den Wahlgang wiederholen, wenn die Zahl der eingesammelten
+Zettel die der ausgeteilten übersteigt.
+Art. 27
+Ungültige Zettel und Namen
+1 Ein Zettel ist ungültig, wenn er keine Namen von Vorgeschlagenen enthält.
+2 Ein Name ist ungültig, wenn
+
+a
+
+er nicht eindeutig einem Wahlvorschlag zugeordnet werden kann,
+
+b
+
+er mehr als ein Mal auf einem Zettel steht oder
+
+c
+
+er überzählig ist, weil der Zettel mehr Namen enthält als Sitze zu vergeben sind.
+
+3 Die Stimmenzählerinnen und Stimmenzähler und die Sekretärin oder der Sekretär streichen zuerst die
+
+Wiederholungen. Sind dann immer noch mehr Namen auf dem Zettel als Sitze zu besetzen sind, werden
+die überzähligen Namen, beginnend vom letztgenannten, gestrichen.
+Art. 28
+Mehrheit
+1 Die Zahl der gültigen Zettel wird halbiert. Die nächst höhere ganze Zahl ist das absolute Mehr.
+2 Wer das absolute Mehr erreicht hat, ist gewählt. Erreichen zu viele Vorgeschlagene das absolute Mehr,
+
+sind diejenigen gewählt, die am meisten Stimmen erhalten haben.
+Art. 29
+Weitere Wahlgänge
+1 Haben im ersten Wahlgang zu wenig Personen das absolute Mehr erreicht, ordnet die Präsidentin oder
+
+der Präsident einen weiteren Wahlgang an.
+2 In diesem Wahlgang bleiben höchstens doppelt so viele Vorgeschlagene als Sitze zu besetzen sind.
+
+Massgebend ist die Stimmenzahl beim vorhergehenden Wahlgang.
+3 Gewählt sind diejenigen Personen, die das absolute Mehr erreichen.
+4 Haben in diesem Wahlgang wiederum zu wenig Personen das absolute Mehr erreicht, ordnet die
+
+Präsidentin oder der Präsident so lange eitere Wahlgänge an, bis alle Sitze besetzt sind. Es gelten jeweils
+die Absätze 2 und 3.
+Art. 30
+Los
+Bei Stimmengleichheit entscheidet das Los.
+Art. 31
+Ersatzwahlen
+1 Wird während der Amtsdauer ein Sitz frei, findet eine Ersatzwahl statt.
+2 Das Verfahren richtet sich nach den gleichen Vorschriften wie für Gesamterneuerungswahlen.
+
+Art. 32
+Publikation des Wahlergebnisses
+Der Vorstand gibt die Ergebnisse der Wahlen im Amtlichen Schulblatt, auf der Website der BLVK oder in
+anderer geeigneter Form bekannt.
+3. Übergangs- und Schlussbestimmungen
+Art. 33
+Erstmalige Wahlkreisversammlungen
+1 Die ersten Wahlen gemäss dieser Verordnung werden von einem Interimsvorstand einberufen und
+
+durchgeführt.
+
+2 Folgende Personen bilden den Interimsvorstand für die erste Versammlung folgender Wahlkreise:
+
+Wahlkreis für die Angestellten der BLVK und die
+Versicherten der angeschlossenen Institutionen
+
+Bisherige Delegierte, die Versicherte einer
+angeschlossenen Institution sind und eine
+Angestellte oder ein Angestellter der BLVK, die
+oder der von den Angestellten der BLVK (die
+Direktorin ausgeschlossen) ernannt werden.
+
+Wahlkreis Berner Jura
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Courtelary, La Neuveville,
+Moutier und Biel-französisch
+
+Wahlkreis Bern-Nord
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Laupen und Fraubrunnen
+
+Wahlkreis Bern-Stadt
+
+Präsidentin oder Präsident sowie Vizepräsidentin
+oder Vizepräsident der Bezirksversammlung Bern
+
+Wahlkreis Bern-Süd
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Bern-Land,
+Schwarzenburg und Seftigen
+
+Wahlkreis Emmental
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Burgdorf, Trachselwald,
+Signau und Konolfingen
+
+Wahlkreis Oberaargau
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Wangen und Aarwangen
+
+Wahlkreis Oberland-Nord
+
+Präsidentin oder Präsident sowie Vizepräsidentin
+oder Vizepräsident der Bezirksversammlung Thun
+
+Wahlkreis Oberland-Süd
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Oberhasli, Interlaken,
+Frutigen, Niedersimmental, Obersimmental und
+Saanen
+
+Wahlkreis Seeland
+
+Präsidentinnen und Präsidenten der
+Bezirksversammlungen Erlach, Aarberg, Nidau,
+Büren und Biel-deutsch
+
+3 Der Interimsvorstand konstituiert sich selbst.
+4 Er organisiert und führt die ersten Wahlen gemäss dieser Verordnung bis spätestens Mitte Januar 2006
+
+durch.
+5 Die Anzahl der zu wählenden Delegierten richtet sich nach der Anzahl der Stimmberechtigten am 1.
+
+August 2005.
+Art. 34
+Erste Amtsdauer
+Die Amtsdauer der erstmals nach dieser Verordnung gewählten Delegierten und Vorstandsmitglieder
+beginnt am 1. Februar 2006 und endet am 31. Juli 2010.
+Art. 35
+Änderung eines Erlasses
+Die Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV) wird wie folgt geändert:
+[BSG 430.251.0]
+
+Art. 36
+Inkrafttreten
+Diese Verordnung tritt rückwirkend am 1. Juni 2005 in Kraft.
+Bern, 24. August 2005
+Im Namen des Regierungsrates
+Der Präsident: Annoni
+Der Staatsschreiber: Nuspliger
+
+Anhang 1
+Emmental
+Gemeinde
+
+Wahlkreis
+
+Belprahon
+
+Berner Jura
+
+Bévilard
+
+Berner Jura
+
+Champoz
+
+Berner Jura
+
+Châtelat
+
+Berner Jura
+
+Corcelles (BE)
+
+Berner Jura
+
+Corgémont
+
+Berner Jura
+
+Cormoret
+
+Berner Jura
+
+Cortébert
+
+Berner Jura
+
+Court
+
+Berner Jura
+
+Courtelary
+
+Berner Jura
+
+Crémines
+
+Berner Jura
+
+Diesse
+
+Berner Jura
+
+Eschert
+
+Berner Jura
+
+Grandval
+
+Berner Jura
+
+La Ferrière
+
+Berner Jura
+
+La Heutte
+
+Berner Jura
+
+La Neuveville
+
+Berner Jura<�p>
+
+Lamboing
+
+Berner Jura
+
+Loveresse
+
+Berner Jura
+
+Malleray
+
+Berner Jura
+
+Monible
+
+Berner Jura
+
+Mont-Tramelan
+
+Berner Jura
+
+Moutier
+
+Berner Jura
+
+Nods
+
+Berner Jura
+
+Orvin
+
+Berner Jura
+
+Perrefitte
+
+Berner Jura
+
+Péry
+
+Berner Jura
+
+Plagne
+
+Berner Jura
+
+Pontenet
+
+Berner Jura
+
+Prêles
+
+Berner Jura
+
+Rebévelier
+
+Berner Jura
+
+Reconvilier
+
+Berner Jura
+
+Renan (BE)
+
+Berner Jura
+
+Roches (BE)
+
+Berner Jura
+
+Romont (BE)
+
+Berner Jura
+
+Saicourt
+
+Berner Jura
+
+Saint-Imier
+
+Berner Jura
+
+Saules (BE)
+
+Berner Jura
+
+Schelten
+
+Berner Jura
+
+Seehof
+
+Berner Jura
+
+Sonceboz-Sombeval
+
+Berner Jura
+
+Sonvilier
+
+Berner Jura
+
+Sornetan
+
+Berner Jura
+
+Sorvilier
+
+Berner Jura
+
+Souboz
+
+Berner Jura
+
+Tavannes
+
+Berner Jura
+
+Tramelan
+
+Berner Jura
+
+Vauffelin
+
+Berner Jura
+
+Villeret
+
+Berner Jura
+
+Ballmoos
+
+Bern–Nord
+
+Bätterkinden
+
+Bern–Nord
+
+Bolligen
+
+Bern–Nord
+
+Bremgarten bei Bern
+
+Bern–Nord
+
+Büren zum Hof
+
+Bern–Nord
+
+Clavaleyres
+
+Bern–Nord
+
+Deisswil bei Münchenbuchsee
+
+Bern–Nord
+
+Diemerswil
+
+Bern–Nord
+
+Etzelkofen
+
+Bern–Nord
+
+Ferenbalm
+
+Bern–Nord
+
+Fraubrunnen
+
+Bern–Nord
+
+Frauenkappelen
+
+Bern–Nord
+
+Golaten
+
+Bern–Nord
+
+Grafenried
+
+Bern–Nord
+
+Gurbrü
+
+Bern–Nord
+
+Iffwil
+
+Bern–Nord
+
+Ittigen
+
+Bern–Nord
+
+Jegenstorf
+
+Bern–Nord
+
+Kirchlindach
+
+Bern–Nord
+
+Kriechenwil
+
+Bern–Nord
+
+Laupen
+
+Bern–Nord
+
+Limpach
+
+Bern–Nord
+
+Mattstetten
+
+Bern–Nord
+
+Meikirch
+
+Bern–Nord
+
+Moosseedorf
+
+Bern–Nord
+
+Mühleberg
+
+Bern–Nord
+
+Mülchi
+
+Bern–Nord
+
+Münchenbuchsee
+
+Bern–Nord
+
+Münchenwiler
+
+Bern–Nord
+
+Münchringen
+
+Bern–Nord
+
+Neuenegg
+
+Bern–Nord
+
+Ostermundigen
+
+Bern–Nord
+
+Schalunen
+
+Bern–Nord
+
+Scheunen
+
+Bern–Nord
+
+Stettlen
+
+Bern–Nord
+
+Urtenen-Schönbühl
+
+Bern–Nord
+
+Utzenstorf
+
+Bern–Nord
+
+Vechigen
+
+Bern–Nord
+
+Wiggiswil
+
+Bern–Nord
+
+Wiler bei Utzenstorf
+
+Bern–Nord
+
+Wileroltigen
+
+Bern–Nord
+
+Wohlen bei Bern
+
+Bern–Nord
+
+Zauggenried
+
+Bern–Nord
+
+Zielebach
+
+Bern–Nord
+
+Zollikofen
+
+Bern–Nord
+
+Zuzwil (BE)
+
+Bern–Nord
+
+Bern
+
+Bern-Stadt
+
+Albligen
+
+Bern–Süd
+
+Allmendingen
+
+Bern–Süd
+
+Belp
+
+Bern–Süd
+
+Belpberg
+
+Bern–Süd
+
+Burgistein
+
+Bern–Süd
+
+Gelterfingen
+
+Bern–Süd
+
+Gerzensee
+
+Bern–Süd
+
+Guggisberg
+
+Bern–Süd
+
+Jaberg
+
+Bern–Süd
+
+Kaufdorf
+
+Bern–Süd
+
+Kehrsatz
+
+Bern–Süd
+
+Kiesen
+
+Bern–Süd
+
+Kirchdorf (BE)
+
+Bern–Süd
+
+Kirchenthurnen
+
+Bern–Süd
+
+Köniz
+
+Bern–Süd
+
+Lohnstorf
+
+Bern–Süd
+
+Mühledorf (BE)
+
+Bern–Süd
+
+Mühlethurnen
+
+Bern–Süd
+
+Münsingen
+
+Bern–Süd
+
+Muri bei Bern
+
+Bern–Süd
+
+Niedermuhlern
+
+Bern–Süd
+
+Noflen
+
+Bern–Süd
+
+Oberbalm
+
+Bern–Süd
+
+Oppligen
+
+Bern–Süd
+
+Riggisberg
+
+Bern–Süd
+
+Rubigen
+
+Bern–Süd
+
+Rüeggisberg
+
+Bern–Süd
+
+Rümligen
+
+Bern–Süd
+
+Rüschegg
+
+Bern–Süd
+
+Rüti bei Riggisberg
+
+Bern–Süd
+
+Tägertschi
+
+Bern–Süd
+
+Toffen
+
+Bern–Süd
+
+Trimstein
+
+Bern–Süd
+
+Wahlern
+
+Bern–Süd
+
+Wald (BE)
+
+Bern–Süd
+
+Wichtrach
+
+Bern–Süd
+
+Worb
+
+Bern–Süd
+
+Aefligen
+
+Emmental
+
+Aeschlen
+
+Emmental
+
+Affoltern im Emmental
+
+Emmental
+
+Arni (BE)
+
+Emmental
+
+Bäriswil
+
+Emmental
+
+Biglen
+
+Emmental
+
+Bleiken bei Oberdiessbach
+
+Emmental
+
+Bowil
+
+Emmental
+
+Brenzikofen
+Burgdorf
+
+Emmental
+
+Eggiwil
+
+Emmental
+
+Ersigen
+
+Emmental
+
+Freimettigen
+
+Emmental
+
+Grosshöchstetten
+
+Emmental
+
+Hasle bei Burgdorf
+
+Emmental
+
+Häutligen
+
+Emmental
+
+Heimiswil
+
+Emmental
+
+Herbligen
+
+Emmental
+
+Hindelbank
+
+Emmental
+
+Kernenried
+
+Emmental
+
+Kirchberg (BE)
+
+Emmental
+
+Konolfingen
+
+Emmental
+
+Krauchthal
+
+Emmental
+
+Landiswil
+
+Emmental
+
+Langnau im Emmental
+
+Emmental
+
+Lauperswil
+
+Emmental
+
+Linden
+
+Emmental
+
+Lützelflüh
+
+Emmental
+
+Lyssach
+
+Emmental
+
+Mirchel
+
+Emmental
+
+Mötschwil
+
+Emmental
+
+Niederhünigen
+
+Emmental
+
+Oberburg
+
+Emmental
+
+Oberdiessbach
+
+Emmental
+
+Oberhünigen
+
+Emmental
+
+Oberthal
+
+Emmental
+
+Röthenbach im Emmental
+
+Emmental
+
+Rüderswil
+
+Emmental
+
+Rüdtligen-Alchenflüh
+
+Emmental
+
+Rüegsau
+
+Emmental
+
+Rüti bei Lyssach
+
+Emmental
+
+Schangnau
+
+Emmental
+
+Schlosswil
+
+Emmental
+
+Signau
+
+Emmental
+
+Sumiswald
+
+Emmental
+
+Trachselwald
+
+Emmental
+
+Trub
+
+Emmental
+
+Trubschachen
+
+Emmental
+
+Walkringen
+
+Emmental
+
+Wynigen
+
+Emmental
+
+Zäziwil
+
+Emmental
+
+Aarwangen
+
+Oberaargau
+
+Alchenstorf
+
+Oberaargau
+
+Attiswil
+
+Oberaargau
+
+Auswil
+
+Oberaargau
+
+Bannwil
+
+Oberaargau
+
+Berken
+
+Oberaargau
+
+Bettenhausen
+
+Oberaargau
+
+Bleienbach
+
+Oberaargau
+
+Bollodingen
+
+Oberaargau
+
+Busswil bei Melchnau
+
+Oberaargau
+
+Dürrenroth
+
+Oberaargau
+
+Eriswil
+
+Oberaargau
+
+Farnern
+
+Oberaargau
+
+Gondiswil
+
+Oberaargau
+
+Graben
+
+Oberaargau
+
+Gutenburg
+
+Oberaargau
+
+Heimenhausen
+
+Oberaargau
+
+Hellsau
+
+Oberaargau
+
+Hermiswil
+
+Oberaargau
+
+Herzogenbuchsee
+
+Oberaargau
+
+Höchstetten
+
+Oberaargau
+
+Huttwil
+
+Oberaargau
+
+Inkwil
+
+Oberaargau
+
+Kleindietwil
+
+Oberaargau
+
+Koppigen
+
+Oberaargau
+
+Langenthal
+
+Oberaargau
+
+Leimiswil
+
+Oberaargau
+
+Lotzwil
+
+Oberaargau
+
+Madiswil
+
+Oberaargau
+
+Melchnau
+
+Oberaargau
+
+Niederbipp
+
+Oberaargau
+
+Niederönz
+
+Oberaargau
+
+Niederösch
+
+Oberaargau
+
+Oberbipp
+
+Oberaargau
+
+Oberönz
+
+Oberaargau
+
+Oberösch
+
+Oberaargau
+
+Obersteckholz
+
+Oberaargau
+
+Ochlenberg
+
+Oberaargau
+
+Oeschenbach
+
+Oberaargau
+
+Reisiswil
+
+Oberaargau
+
+Roggwil (BE)
+
+Oberaargau
+
+Rohrbach
+
+Oberaargau
+
+Rohrbachgraben
+
+Oberaargau
+
+Röthenbach bei Herzogenbuchsee
+
+Oberaargau
+
+Rumendingen
+
+Oberaargau
+
+Rumisberg
+
+Oberaargau
+
+Rütschelen
+
+Oberaargau
+
+Schwarzhäusern
+
+Oberaargau
+
+Seeberg
+
+Oberaargau
+
+Thörigen
+
+Oberaargau
+
+Thunstetten
+
+Oberaargau
+
+Untersteckholz
+
+Oberaargau
+
+Ursenbach
+
+Oberaargau
+
+Walliswil bei Niederbipp
+
+Oberaargau
+
+Walliswil bei Wangen
+
+Oberaargau
+
+Walterswil (BE)
+
+Oberaargau
+
+Wangen an der Aare
+
+Oberaargau
+
+Wangenried
+
+Oberaargau
+
+Wanzwil
+
+Oberaargau
+
+Wiedlisbach
+
+Oberaargau
+
+Willadingen
+
+Oberaargau
+
+Wolfisberg
+
+Oberaargau
+
+Wynau
+
+Oberaargau
+
+Wyssachen
+
+Oberaargau
+
+Amsoldingen
+
+Oberland–Nord
+
+Blumenstein
+
+Oberland–Nord
+
+Buchholterberg
+
+Oberland–Nord
+
+Eriz
+
+Oberland–Nord
+
+Fahrni
+
+Oberland–Nord
+
+Forst
+
+Oberland–Nord
+
+Gurzelen
+
+Oberland–Nord
+
+Heiligenschwendi
+
+Oberland–Nord
+
+Heimberg
+
+Oberland–Nord
+
+Hilterfingen
+
+Oberland–Nord
+
+Höfen
+
+Oberland–Nord
+
+Homberg
+
+Oberland–Nord
+
+Horrenbach-Buchen
+
+Oberland–Nord
+
+Kienersrüti
+
+Oberland–Nord
+
+Längenbühl
+
+Oberland–Nord
+
+Oberhofen am Thunersee
+
+Oberland–Nord
+
+Oberlangenegg
+
+Oberland–Nord
+
+Pohlern
+
+Oberland–Nord
+
+Schwendibach
+
+Oberland–Nord
+
+Seftigen
+
+Oberland–Nord
+
+Sigriswil
+
+Oberland–Nord
+
+Steffisburg
+
+Oberland–Nord
+
+Teuffenthal (BE)
+
+Oberland–Nord
+
+Thierachern
+
+Oberland–Nord
+
+Thun
+
+Oberland–Nord
+
+Uebeschi
+
+Oberland–Nord
+
+Uetendorf
+
+Oberland–Nord
+
+Unterlangenegg
+
+Oberland–Nord
+
+Uttigen
+
+Oberland–Nord
+
+Wachseldorn
+
+Oberland–Nord
+
+Wattenwil
+
+Oberland–Nord
+
+Zwieselberg
+
+Oberland–Nord
+
+Adelboden
+
+Oberland–Süd
+
+Aeschi bei Spiez
+
+Oberland–Süd
+
+Beatenberg
+
+Oberland–Süd
+
+Boltigen
+
+Oberland–Süd
+
+Bönigen
+
+Oberland–Süd
+
+Brienz (BE)
+
+Oberland–Süd
+
+Brienzwiler
+
+Oberland–Süd
+
+Därligen
+
+Oberland–Süd
+
+Därstetten
+
+Oberland–Süd
+
+Diemtigen
+
+Oberland–Süd
+
+Erlenbach im Simmental
+
+Oberland–Süd
+
+Frutigen
+
+Oberland–Süd
+
+Gadmen
+
+Oberland–Süd
+
+Grindelwald
+
+Oberland–Süd
+
+Gsteig
+
+Oberland–Süd
+
+Gsteigwiler
+
+Oberland–Süd
+
+Gündlischwand
+
+Oberland–Süd
+
+Guttannen
+
+Oberland–Süd
+
+Habkern
+
+Oberland–Süd
+
+Hasliberg
+
+Oberland–Süd
+
+Hofstetten bei Brienz
+
+Oberland–Süd
+
+Innertkirchen
+
+Oberland–Süd
+
+Interlaken
+
+Oberland–Süd
+
+Iseltwald
+
+Oberland–Süd
+
+Kandergrund
+
+Oberland–Süd
+
+Kandersteg
+
+Oberland–Süd
+
+Krattigen
+
+Oberland–Süd
+
+Lauenen
+
+Oberland–Süd
+
+Lauterbrunnen
+
+Oberland–Süd
+
+Leissigen
+
+Oberland–Süd
+
+Lenk
+
+Oberland–Süd
+
+Lütschental
+
+Oberland–Süd
+
+Matten bei Interlaken
+
+Oberland–Süd
+
+Meiringen
+
+Oberland–Süd
+
+Niederried bei Interlaken
+
+Oberland–Süd
+
+Niederstocken
+
+Oberland–Süd
+
+Oberried am Brienzersee
+
+Oberland–Süd
+
+Oberstocken
+
+Oberland–Süd
+
+Oberwil im Simmental
+
+Oberland–Süd
+
+Reichenbach im Kandertal
+
+Oberland–Süd
+
+Reutigen
+
+Oberland–Süd
+
+Ringgenberg (BE)
+
+Oberland–Süd
+
+Saanen
+
+Oberland–Süd
+
+Saxeten
+
+Oberland–Süd
+
+Schattenhalb
+
+Oberland–Süd
+
+Schwanden bei Brienz
+
+Oberland–Süd
+
+Spiez
+
+Oberland–Süd
+
+St. Stephan
+
+Oberland–Süd
+
+Unterseen
+
+Oberland–Süd
+
+Wilderswil
+
+Oberland–Süd
+
+Wimmis
+
+Oberland–Süd
+
+Zweisimmen
+
+Oberland–Süd
+
+Aarberg
+
+Seeland
+
+Aegerten
+
+Seeland
+
+Arch
+
+Seeland
+
+Bangerten
+
+Seeland
+
+Bargen (BE)
+
+Seeland
+
+Bellmund
+
+Seeland
+
+Biel/Bienne
+
+Seeland
+
+Brügg
+
+Seeland
+
+Brüttelen
+
+Seeland
+
+Büetigen
+
+Seeland
+
+Bühl
+
+Seeland
+
+Büren an der Aare
+
+Seeland
+
+Busswil bei Büren
+
+Seeland
+
+Diessbach bei Büren
+
+Seeland
+
+Dotzigen
+
+Seeland
+
+Epsach
+
+Seeland
+
+Erlach
+
+Seeland
+
+Evilard
+
+Seeland
+
+Finsterhennen
+
+Seeland
+
+Gals
+
+Seeland
+
+Gampelen
+
+Seeland
+
+Grossaffoltern
+
+Seeland
+
+Hagneck
+
+Seeland
+
+Hermrigen
+
+Seeland
+
+Ins
+
+Seeland
+
+Ipsach
+
+Seeland
+
+Jens
+
+Seeland
+
+Kallnach
+
+Seeland
+
+Kappelen
+
+Seeland
+
+Lengnau (BE)
+
+Seeland
+
+Leuzigen
+
+Seeland
+
+Ligerz
+
+Seeland
+
+Lüscherz
+
+Seeland
+
+Lyss
+
+Seeland
+
+Meienried
+
+Seeland
+
+Meinisberg
+
+Seeland
+
+Merzligen
+
+Seeland
+
+Mörigen
+
+Seeland
+
+Müntschemier
+
+Seeland
+
+Nidau
+
+Seeland
+
+Niederried bei Kallnach
+
+Seeland
+
+Oberwil bei Büren
+
+Seeland
+
+Orpund
+
+Seeland
+
+Pieterlen
+
+Seeland
+
+Port
+
+Seeland
+
+Radelfingen
+
+Seeland
+
+Rapperswil (BE)
+
+Seeland
+
+Ruppoldsried
+
+Seeland
+
+Rüti bei Büren
+
+Seeland
+
+Safnern
+
+Seeland
+
+Scheuren
+
+Seeland
+
+Schüpfen
+
+Seeland
+
+Schwadernau
+
+Seeland
+
+Seedorf (BE)
+
+Seeland
+
+Siselen
+
+Seeland
+
+Studen
+
+Seeland
+
+Sutz-Lattrigen
+
+Seeland
+
+Täuffelen
+
+Seeland
+
+Treiten
+
+Seeland
+
+Tschugg
+
+Seeland
+
+Tüscherz-Alfermée
+
+Seeland
+
+Twann
+
+Seeland
+
+Vinelz
+
+Seeland
+
+Walperswil
+
+Seeland
+
+Wengi
+
+Seeland
+
+Worben
+Anhang 2
+24.8.2005 V
+BAG 05–105, in Kraft am 1. 6. 2005
+
+Seeland
