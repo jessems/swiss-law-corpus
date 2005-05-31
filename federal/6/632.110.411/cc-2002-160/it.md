@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE)"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040601-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente l’importazione e l’esportazione di formaggio
 tra la Svizzera e la Comunità europea
 (Ordinanza sul commercio di formaggio con la CE)
-dell’8 marzo 2002 (Stato 30 marzo 2004)
+dell’8 marzo 2002 (Stato 17 maggio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 della legge del 29 aprile 19981 sull’agricoltura,
@@ -342,7 +342,7 @@ di dazio
 
 ex 0406. 10 90 Mozzarella
 
-950 t
+1050 t
 
 esente
 
@@ -353,11 +353,10 @@ ex 0406. 10 90 Formaggi freschi
 (diversi dalla Mozzarella)
 0406. 30 10 Formaggi fusi, diversi da quelli
 grattugiati o in polvere
-ex 0406. 90 19 Formaggi a pasta molle
-(diversi da quelli menzionati
-nell’allegato 1)
+ex 0406. 90 19 Formaggi a pasta molle (diversi da
+quelli menzionati nell’allegato 1)
 
-4850 t
+6350 t
 
 esente
 
@@ -371,28 +370,35 @@ nell’allegato 5
 122
 
 ex 0406. 90 91 Provolone
-500 t
 ex 0406. 90 99
-ex 0406. 90 91 Formaggi a pasta dura o semidura
-5700 t
-ex 0406. 90 99 (diversi da quelli menzionati
-nell’allegato 1, dal formaggio da
-fondere corrispondente alla descrizione dell’allegato 5 e dal Provolone)
+
+500 t
+
+esente
 
 123
+
+ex 0406. 90 91 Formaggi a pasta dura o semidura
+ex 0406. 90 99 (diversi da quelli menzionati
+nell’allegato 1, dal formaggio da
+fondere corrispondente alla
+descrizione dell’allegato 5 e
+dal Provolone)
+
+6600 t
+
+esente
 
 11
 12
 
 6
 
-esente
-esente
-
-Aggiornato giusta i n. I delle O del DFE del 2 mag. 2003 (RU 2003 1020) e del
-12 mar. 2004, in vigore dal 1° giu. 2004 (RU 2004 1587).
-Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente doganale 07.5
-(RS 916.01).
+Aggiornato dai n. I delle O del DFE del 2 mag. 2003 (RU 2003 1020), del 12 mar. 2004
+(RU 2004 1587) e del 5 apr. 2005, in vigore dal 1° giu. 2005 (RU 2005 2127).
+Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di
+prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente
+doganale 07.5 (RS 916.01).
 
 7
 
@@ -962,6 +968,12 @@ Forme cilindriche a facce pressoché piane. Altezza:
 da 8 a 12 cm. Diametro: da 10 a 30 cm. Peso delle forme:
 da 1 a 3 kg.
 
+11
+
+632.110.411
+
+Tariffe doganali
+
 Caratteristiche
 
 Crosta dura, di colore giallino o marrone scuro, nel caso in
@@ -972,13 +984,8 @@ Formaggio ottenuto esclusivamente con latte crudo delle
 pecore delle razze Lacha e Carranzana, coagulato con caglio
 naturale o con altri enzimi coagulanti autorizzati a una
 temperatura compresa tra 28 e 32oC per un periodo di
-11
-
-632.110.411
-
-Tariffe doganali
-
 20–45 minuti. Stagionatura di almeno 60 giorni.
+
 Tenore di materie
 grasse nella sostanza
 secca
@@ -1051,6 +1058,12 @@ Forme o blocchi. Altezza da 5,5 a 8 cm;
 diametro da 28 a 42 cm o larghezza da 28 a 36 cm.
 Peso delle forme: da 4,5 a 7,5 kg.
 
+12
+
+Commercio di formaggio con la CE
+
+632.110.411
+
 Caratteristiche
 
 Formaggio a pasta semidura e crosta compatta, di colore da
@@ -1061,15 +1074,9 @@ caratterizzata da qualche apertura. Sapore e aroma
 caratteristici, da dolci a decisi. Prodotto con latte vaccino
 pastorizzato, trattato termicamente o crudo, coagulato con
 fermenti lattici o altri prodotti coagulanti. La cagliata viene
-
-12
-
-Commercio di formaggio con la CE
-
-632.110.411
-
 pressata e, in generale, si procede al lavaggio dei grani.
 Durata della stagionatura di almeno 8 settimane.
+
 Tenore di materie
 grasse nella sostanza
 secca
