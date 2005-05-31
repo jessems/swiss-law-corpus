@@ -4,21 +4,21 @@ sr: "0.812.101.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/410"
 title: "Notenaustausch vom 11. Dezember 2001 zwischen der Schweiz und Liechtenstein betreffend die Geltung der schweizerischen Heilmittelgesetzgebung in Liechtenstein"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/410/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-410-20020101-de-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/410/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-410-20050601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Notenaustausch vom 11. Dezember 2001
 zwischen der Schweiz und Liechtenstein
 betreffend die Geltung der schweizerischen
-Heilmittelgesetzgebung in Liechtenstein
+Heilmittelgesetzgebung in Liechtenstein1
 
 0.812.101.951.4
 
 In Kraft getreten am 1. Januar 2002
 
-(Stand am 10. September 2002)
+(Stand am 31. Mai 2005)
 
 Originaltext
 Eidgenössisches Departement
@@ -29,30 +29,32 @@ Botschaft des
 Fürstentums Liechtenstein
 Bern
 
-Das Eidgenössische Departement für auswärtige Angelegenheiten entbietet der Botschaft des Fürstentums Liechtenstein seine Hochachtung und beehrt sich, ihr den
+Das Eidgenössische Departement für auswärtige Angelegenheiten entbietet der
+Botschaft des Fürstentums Liechtenstein seine Hochachtung und beehrt sich, ihr den
 Empfang ihrer Note vom 11. Dezember 2001 anzuzeigen, welche folgenden Wortlaut hat:
 «Die Botschaft des Fürstentums Liechtenstein entbietet dem Eidgenössischen Departement für auswärtige Angelegenheiten ihre Hochachtung und beehrt sich, dem
 Departement die folgende Angelegenheit zu unterbreiten:
-Aufgrund von Artikel 4, 7 und 10 des Vertrages vom 29. März 19231 zwischen der
+Aufgrund von Artikel 4, 7 und 10 des Vertrages vom 29. März 19232 zwischen der
 Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an
 das schweizerische Zollgebiet (Zollvertrag) und der Vereinbarung vom 2. November
-19942 zwischen der Schweiz und Liechtenstein zum Zollvertrag sowie in Anbetracht
+19943 zwischen der Schweiz und Liechtenstein zum Zollvertrag sowie in Anbetracht
 dessen, dass in der Schweiz am 1. Januar 2002 eine neue Heilmittelgesetzgebung in
-Kraft treten wird, durch welche die Interkantonale Vereinbarung vom 3. Juni 19713
+Kraft treten wird, durch welche die Interkantonale Vereinbarung vom 3. Juni 19714
 über die Kontrolle der Heilmittel und damit die liechtensteinische Beteiligung daran
 hinfällig wird, schlägt die Regierung des Fürstentums Liechtenstein – unter Bezugnahme auf die in dieser Angelegenheit geführten Gespräche – dem Schweizerischen
 Bundesrat vor, dass der Notenwechsel zwischen der Schweiz und Liechtenstein vom
-27. Februar 19734 betreffend die Geltung der interkantonalen Vereinbarung über die
+27. Februar 19735 betreffend die Geltung der interkantonalen Vereinbarung über die
 Kontrolle der Heilmittel für das Fürstentum Liechtenstein sowie der Notenaustausch
-
 AS 2002 2788
 1
-SR 0.631.112.514
+Siehe auch die Ergänzungsvereinb. vom 22. April 2005 (SR 0.812.101.951.41).
 2
-SR 0.631.112.514.6
+SR 0.631.112.514
 3
-SR 812.101
+SR 0.631.112.514.6
 4
+AS 1972 1026, 1973 573, 1974 1062, 1979 252, 2005 1241
+5
 [AS 1973 573]
 
 1
@@ -61,15 +63,16 @@ SR 812.101
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-vom 1. Mai 19955 zwischen dem Eidgenössischen Departement für auswärtige
+vom 1. Mai 19956 zwischen dem Eidgenössischen Departement für auswärtige
 Angelegenheiten und der Botschaft des Fürstentums Liechtenstein betreffend die
-Änderung des Notenaustausches vom 27. Februar 1973 aufgehoben und durch nachstehende Regelungen ersetzt werden:
+Änderung des Notenaustausches vom 27. Februar 1973 aufgehoben und durch
+nachstehende Regelungen ersetzt werden:
 1. Anwendbarkeit der schweizerischen Heilmittelgesetzgebung
 Die vorbehaltlich untenstehender Regelungen aufgrund des Zollvertrags anwendbare
 und im Zeitpunkt des Inkrafttretens dieser Vereinbarung im Fürstentum Liechtenstein massgebende schweizerische Heilmittelgesetzgebung ist im Anhang zu dieser
-Vereinbarung aufgeführt. Das Bundesgesetz vom 15. Dezember 20006 über Arzneimittel und Medizinprodukte (Heilmittelgesetz; HMG) ist in dem gemässs Anhang
-festgelegten Umfang anwendbar. Die Prüfung des Umfanges der Anwendbarkeit und
-die Definierung der artikelbezogenen Anwendbarkeit der übrigen angeführten
+Vereinbarung aufgeführt. Das Bundesgesetz vom 15. Dezember 20007 über Arzneimittel und Medizinprodukte (Heilmittelgesetz; HMG) ist in dem gemässs Anhang
+festgelegten Umfang anwendbar. Die Prüfung des Umfanges der Anwendbarkeit
+und die Definierung der artikelbezogenen Anwendbarkeit der übrigen angeführten
 schweizerischen Erlasse sowie bei Änderungen des HMG erfolgen im Rahmen des
 regulären Bereinigungsverfahrens der Anlagen zum Zollvertrag. Der Anhang dieser
 Vereinbarung wird in dessen Anlage I überführt und bestimmt sich daraufhin gemäss Anlage I zum Zollvertrag.
@@ -78,16 +81,18 @@ Betreffend die Zulässigkeit des Verkehrs von Heilmitteln im Fürstentum Liechte
 3. Zuständigkeiten der liechtensteinischen Behörden
 3.1 Bewilligungserteilung
 Die liechtensteinische Kontrollstelle für Arzneimittel ist zuständig für die Erteilung
-von Bewilligungen nach Artikel 5 Absatz 1, Artikel 18 Absatz 1 und Artikel 28 Absatz 1, HMG. Die Bewilligungen werden im Einvernehmen mit Swissmedic,
+von Bewilligungen nach Artikel 5 Absatz 1, Artikel 18 Absatz 1 und Artikel 28
+Absatz 1, HMG. Die Bewilligungen werden im Einvernehmen mit Swissmedic,
 Schweizerisches Heilmittelinstitut, erteilt. Für Bewilligungen nach Artikel 34 Absatz 1 und Artikel 35 Absatz 1 HMG ist die liechtensteinische Kontrollstelle für
 Arzneimittel nur insoweit zuständig, als die Produkte ausschliesslich für den liechtensteinischen Markt bestimmt sind. Die von der liechtensteinischen Kontrollstelle
-für Arzneimittel auf der Grundlage der schweizerischen Heilmittelgesetzgebung erteilten Bewilligungen werden von den schweizerischen Behörden anerkannt.
+für Arzneimittel auf der Grundlage der schweizerischen Heilmittelgesetzgebung
+erteilten Bewilligungen werden von den schweizerischen Behörden anerkannt.
 3.2 Inspektionen und Marktüberwachung
 Die liechtensteinische Kontrollstelle für Arzneimittel ist zuständig für die Durchführung von Inspektionen nach Artikel 6 Absatz 2, Artikel 19 Absatz 3, Artikel 28
 Absatz 4 und Artikel 34 Absatz 3, HMG. Inspektionen werden durch von Swissmedic, Schweizerisches Heilmittelinstitut, anerkannte Inspektorate durchgeführt.
 
-5
 6
+7
 
 2
 
@@ -103,9 +108,10 @@ liegt bei der liechtensteinischen Kontrollstelle für Arzneimittel. Sie arbeitet
 eng mit Swissmedic, Schweizerisches Heilmittelinstitut, zusammen, insbesondere
 was die Meldepflicht nach Artikel 58 Absatz 5 HMG betrifft.
 3.3 Verwaltungsmassnahmen
-Im Rahmen ihrer Zuständigkeit ergreift die liechtensteinische Kontrollstelle für Arzneimittel Massnahmen nach Artikel 66 HMG. Die zuständige schweizerische Behörde informiert die Zollorgane, dass im Fall eines liechtensteinischen Empfängers
-oder Absenders die liechtensteinische Kontrollstelle für Arzneimittel nach Artikel
-66 Absatz 4 HMG beizuziehen ist.
+Im Rahmen ihrer Zuständigkeit ergreift die liechtensteinische Kontrollstelle für
+Arzneimittel Massnahmen nach Artikel 66 HMG. Die zuständige schweizerische
+Behörde informiert die Zollorgane, dass im Fall eines liechtensteinischen Empfängers oder Absenders die liechtensteinische Kontrollstelle für Arzneimittel nach
+Artikel 66 Absatz 4 HMG beizuziehen ist.
 4. Zusammenarbeit zwischen den zuständigen schweizerischen und
 liechtensteinischen Behörden und Datenaustausch
 Die zuständigen Behörden der Schweiz und Liechtensteins geben einander Daten
@@ -121,8 +127,8 @@ Das Eidgenössische Departement für auswärtige Angelegenheiten beehrt sich, de
 Botschaft des Fürstentums Liechtenstein mitzuteilen, dass der Schweizerische Bundesrat mit der vorgeschlagenen Regelung einverstanden ist und dass die Note der
 Botschaft in dieser Angelegenheit und die Antwort des Departements eine Vereinbarung zwischen den beiden Regierungen bilden, welche am 1. Januar 2002 in Kraft
 tritt.
-Das Eidgenössische Departement für auswärtige Angelegenheiten benützt auch diesen Anlass um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten
-Hochachtung zu versichern.
+Das Eidgenössische Departement für auswärtige Angelegenheiten benützt auch
+diesen Anlass um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten Hochachtung zu versichern.
 
 3
 
@@ -146,8 +152,8 @@ Bundesgesetz vom 15. Dezember 2000
 2001 2790
 
 anwendbar mit Ausnahme von Art. 44 erster Halbsatz,
-Art. 64, 68 Abs. 1, 71 Abs. 2 zweiter Satz, 84 Abs. 2,
-91 Abs. 1, 92 und 93 sowie der nachfolgenden Bestimmungen, soweit der Handel im Ausland betroffen ist:
+Art. 64, 68 Abs. 1, 71 Abs. 2 zweiter Satz, 84 Abs. 2, 91
+Abs. 1, 92 und 93 sowie der nachfolgenden Bestimmungen, soweit der Handel im Ausland betroffen ist:
 Art. 18 Abs. 1 Bst. c, Art. 21, Art. 66 Abs. 2 Bst. e,
 Art. 86 Abs. 1 Bst. b, Art. 87 Abs. 1 Bst. a
 812.211
