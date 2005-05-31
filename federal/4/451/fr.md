@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)"
 short: "LPN"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20040101-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,27 +16,31 @@ sur la protection de la nature et du paysage
 451
 
 (LPN)1
-du 1er juillet 1966 (Etat le 22 décembre 2003)
+du 1er juillet 1966 (Etat le 3 mai 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’article 24sexies de la constitution2;3
+vu l’art. 24sexies de la constitution2;3
 vu le message du Conseil fédéral du 12 novembre 19654,
 arrête:
 Art. 15
 But
 
 Dans les limites de la compétence conférée à la Confédération par
-l’article 24sexies, al. 2 à 5, de la constitution6 , la présente loi a pour but:
+l’article 24sexies, al. 2 à 5, de la constitution6 , la présente loi a pour
+but:
 a.
 
 De ménager et de protéger l’aspect caractéristique du paysage
-et des localités, les sites évocateurs du passé, les curiosités naturelles et les monuments du pays, et de promouvoir leur
+et des localités, les sites évocateurs du passé, les curiosités
+naturelles et les monuments du pays, et de promouvoir leur
 conservation et leur entretien;
 
 b.
 
-De soutenir les cantons dans l’accomplissement de leurs tâches de protection de la nature, de protection du paysage et de
-conservation des monuments historiques, et d’assurer la collaboration avec eux;
+De soutenir les cantons dans l’accomplissement de leurs
+tâches de protection de la nature, de protection du paysage et
+de conservation des monuments historiques, et d’assurer la
+collaboration avec eux;
 
 c.
 
@@ -47,26 +51,26 @@ la conservation des monuments historiques;
 d.7 de protéger la faune et la flore indigènes, ainsi que leur diversité biologique et leur habitat naturel;
 
 RO 1966 1694
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+1
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 2
 [RS 1 3; RO 1962 783, 1988 352]. A la disposition mentionnée correspond actuellement
 l’art. 78 de la Constitution du 18 avril 1999 (RS 101).
 3
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 4
 FF 1965 III 93
 5
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 6
-[RS 1 3; RO 1962 783, 1988 352]. Actuellement "l’art. 78, al. 2 à 5 de la Constitution du
-18 avril 1999" (RS 101).
+[RS 1 3; RO 1962 783, 1988 352]. Actuellement «l’art. 78, al. 2 à 5 de la Constitution du
+18 avril 1999» (RS 101).
 7
-Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 21 mars 2003 sur le génie génétique,
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RS 814.91).
-1
 
 1
 
@@ -87,13 +91,13 @@ Art. 2
 Accomplissement de tâches
 de la Confédération
 
-1 Par
+1 Par accomplissement d’une tâche de la Confédération au sens de
 
-accomplissement d’une tâche de la Confédération au sens de
-l’article 24sexies, al. 2, de la constitution9, il faut entendre notamment:10
+l’art. 24sexies, al. 2, de la constitution9, il faut entendre notamment:10
 a.11 L’élaboration de projets, la construction et la modification
 d’ouvrages et d’installations par la Confédération, ses instituts
-et ses établissements, par exemple les bâtiments et les installations de l’administration fédérale, les routes nationales, les bâtiments et installations des Chemins de fer fédéraux;
+et ses établissements, par exemple les bâtiments et les installations de l’administration fédérale, les routes nationales, les
+bâtiments et installations des Chemins de fer fédéraux;
 b.
 
 L’octroi de concessions et d’autorisations, par exemple pour la
@@ -108,7 +112,9 @@ pour des installations et des ouvrages, tels que les améliorations foncières, 
 corrections de cours d’eau, les installations de protection des
 eaux et les installations de communications.
 
-2 Les décisions des autorités cantonales concernant les projets qui, selon toute vraisemblance, ne seront réalisés qu’avec les subventions
+2 Les décisions des autorités cantonales concernant les projets qui,
+
+selon toute vraisemblance, ne seront réalisés qu’avec les subventions
 visées à l’al. 1, let. c, sont assimilées à l’accomplissement de tâches de
 la Confédération.12
 
@@ -120,11 +126,11 @@ la Confédération.12
 
 2
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
-[RS 1 3; RO 1962 783]. Actuellement "l’art. 78, al. 2 de la Constitution du 18 avril 1999"
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+[RS 1 3; RO 1962 783]. Actuellement «l’art. 78, al. 2 de la Constitution du 18 avril 1999»
 (RS 101).
-Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 21 mars 2003 sur le génie génétique,
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RS 814.91).
 Nouvelle teneur selon le ch. 7 de l’appendice à la loi du 30 avril 1997 sur l’entreprise de
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.11).
@@ -147,7 +153,6 @@ les cantons doivent, dans l’accomplissement des tâches de la Confédération,
 des localités, les sites évocateurs du passé, les curiosités naturelles et
 les monuments historiques et, lorsque l’intérêt général prévaut, d’en
 préserver l’intégrité.14
-
 2 Ils s’acquittent de ce devoir:
 
 a.
@@ -169,16 +174,16 @@ En n’allouant des subventions que sous conditions ou en refusant d’en alloue
 
 l’art. 4. Une mesure ne doit cependant pas aller au-delà de ce qu’exige
 la protection de l’objet et de ses environs.
-
 4 Les autorités fédérales consultent les cantons concernés avant de
+
 rendre leur décision. L’Office fédéral de l’environnement, des forêts et
 du paysage (OFEFP), l’Office fédéral de la culture (OFC), l’Office
 fédéral des routes (OFROU)15 et les autres autorités fédérales concernées collaborent à l’exécution de la présente loi conformément aux
 articles 62a et 62b de la loi du 21 mars 1997 sur l’organisation du
 gouvernement et de l’administration16.17
-
 Art. 4
-Catégories d’objets
+Catégories
+d’objets
 
 13
 
@@ -194,19 +199,19 @@ S’agissant des paysages et des localités caractéristiques, des sites évocat
 l’art. 24sexies, al. 2, de la constitution18, il faut distinguer:
 
 Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 La désignation de l’ensemble des unités administratives concernées a été adaptée selon
-l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été
-tenu compte de cette modification dans tout le présent texte.
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette modification dans tout le présent texte.
 RS 172.010
 Introduit par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF 1998
-2221).
-[RS 1 3; RO 1962 783]. Actuellement "l’art. 78, 2e al. de la Constitution du 18 avril 1999"
-(RS 101).
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+FF 1998 2221).
+[RS 1 3; RO 1962 783]. Actuellement «l’art. 78, 2e al. de la Constitution du
+18 avril 1999» (RS 101).
 
 3
 
@@ -223,16 +228,16 @@ b.
 Les objets d’importance régionale et locale.
 
 Art. 5
-Inventaires fédéraux d’objets
+1 Le Conseil fédéral établit, après avoir pris l’avis des cantons, des
+Inventaires
+fédéraux d’objets
+inventaires d’objets d’importance nationale; il peut se fonder à cet
 d’importance
 nationale
+effet sur des inventaires dressés par des institutions d’Etat ou par des
 
-1 Le Conseil fédéral établit, après avoir pris l’avis des cantons, des in-
-
-ventaires d’objets d’importance nationale; il peut se fonder à cet effet
-sur des inventaires dressés par des institutions d’Etat ou par des organisations œuvrant en faveur de la protection de la nature, de la protection du paysage ou de la conservation des monuments historiques.19
-Les critères qui ont déterminé le choix des objets seront indiqués dans
-les inventaires. En outre, ceux-ci contiendront au minimum:
+organisations œuvrant en faveur de la protection de la nature, de la
+protection du paysage ou de la conservation des monuments historiques.19 Les critères qui ont déterminé le choix des objets seront indiqués dans les inventaires. En outre, ceux-ci contiendront au minimum:
 a.
 
 La description exacte des objets;
@@ -257,13 +262,15 @@ f.
 
 Les propositions d’amélioration.
 
-2 Les inventaires ne sont pas exhaustifs. Ils seront régulièrement ré-
+2 Les
 
-examinés et mis à jour; le Conseil fédéral décide de l’inscription, de la
-modification ou de la radiation d’objets, après avoir pris l’avis des
+inventaires ne sont pas exhaustifs. Ils seront régulièrement
+réexaminés et mis à jour; le Conseil fédéral décide de l’inscription, de
+la modification ou de la radiation d’objets, après avoir pris l’avis des
 cantons. Les cantons peuvent, de leur propre chef, proposer un nouvel
 examen.
 Art. 6
+
 Importance de
 l’inventaire
 
@@ -272,7 +279,6 @@ l’inventaire
 fédéral indique que l’objet mérite spécialement d’être conservé intact
 ou en tout cas d’être ménagé le plus possible, y compris au moyen de
 mesures de reconstitution ou de remplacement adéquates.20
-
 2 Lorsqu’il s’agit de l’accomplissement d’une tâche de la Confédéra-
 
 tion, la règle suivant laquelle un objet doit être conservé intact dans les
@@ -285,8 +291,8 @@ s’opposent à cette conservation.
 
 4
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
@@ -299,22 +305,21 @@ Art. 721
 Expertise de la
 commission
 
-1 Si
+1 Si l’accomplissement d’une tâche de la Confédération incombe à la
 
-l’accomplissement d’une tâche de la Confédération incombe à la
 Confédération, L’OFEFP ou l’OFC, ou l’OFROU, selon le domaine
 de compétence, détermine s’il est nécessaire qu’une expertise soit établie par la commission visée à l’art. 25, al. 1. Si le canton est compétent, c’est le service cantonal visé à l’article 25, al. 2, qui détermine la
 nécessité d’une expertise.
-
 2 Si l’accomplissement de la tâche de la Confédération peut altérer
 
 sensiblement un objet inscrit dans un inventaire fédéral en vertu de
 l’article 5 ou soulève des questions de fond, la commission établit une
 expertise à l’intention de l’autorité de décision. Cette expertise indique
-si l’objet doit être conservé intact ou de quelle manière il doit être ménagé.
+si l’objet doit être conservé intact ou de quelle manière il doit être
+ménagé.
 Art. 822
-
-Expertise facultative
+Expertise
+facultative
 
 Dans des cas importants, une commission au sens de l’art. 25, al. 1,
 peut effectuer une expertise de son propre chef à tous les stades de la
@@ -332,8 +337,9 @@ canton, ou encore consulter des organisations œuvrant en faveur de la
 protection de la nature, de la protection du paysage ou de la conservation des monuments historiques.
 Art. 1024
 
-Avis des gouvernements des
-cantons
+Avis des
+gouvernements
+des cantons
 
 21
 
@@ -345,14 +351,14 @@ Dans les cas prévus aux art. 7, 8 et 9, l’avis des gouvernements des
 cantons doit toujours être requis. Ceux-ci invitent les communes concernées à donner leur avis.
 
 Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 
 5
 
@@ -376,38 +382,38 @@ Art. 1227
 Voies de droit
 des communes et
 des organisations lucratif qui existent depuis dix ans au moins et se vouent à la protecreconnues
-tion de la nature, à la protection du paysage, à la conservation des mo-
+tion de la nature, à la protection du paysage, à la conservation des
 
-numents historiques ou à des tâches semblables ont qualité pour recourir contre les décisions du canton ou des autorités fédérales si ces décisions peuvent, en dernière instance, faire l’objet d’un recours au Conseil fédéral ou d’un recours de droit administratif au Tribunal fédéral.
+monuments historiques ou à des tâches semblables ont qualité pour
+recourir contre les décisions du canton ou des autorités fédérales si ces
+décisions peuvent, en dernière instance, faire l’objet d’un recours au
+Conseil fédéral ou d’un recours de droit administratif au Tribunal
+fédéral.
+2 Le Conseil fédéral désigne les organisations qui ont qualité pour
 
-2 Le Conseil fédéral désigne les organisations qui ont qualité pour re-
-
-courir.
-
+recourir.
 3 Les communes et les organisations reconnues sont en outre habili-
 
 tées:
-
 a.
 
 A faire usage des voies de droit cantonales;
 
 b.
 
-A faire opposition et à formuler des demandes en vertu des art.
-9, 35 et 55 de la loi fédérale du 20 juin 1930 sur
-l’expropriation28.
+A faire opposition et à formuler des demandes en vertu des art. 9, 35 et 55 de la loi fédérale du 20 juin 1930 sur l’expropriation28.
 
 4 Le recours contre une décision portant octroi d’une subvention fédé-
 
-rale n’est pas recevable lorsque les mesures de planification, les ouvrages ou les installations ont par ailleurs fait l’objet, dans l’accomplissement d’une tâche de la Confédération, d’une décision au sens du
-1er alinéa.
-
+rale n’est pas recevable lorsque les mesures de planification, les
+ouvrages ou les installations ont par ailleurs fait l’objet, dans l’accomplissement d’une tâche de la Confédération, d’une décision au sens de
+l’al. 1.
 5 Le recours contre une décision portant octroi d’une subvention fédé-
 
 rale n’est en outre pas recevable lorsque les communes et les organisations qui avaient qualité pour recourir n’ont pas formé de recours
-contre la première décision notifiée conformément à l’article 12a, al.
-1, et qui ne répondait pas à leurs demandes dans une procédure cantonale relative aux mesures de planification, aux ouvrages et aux installations.
+contre la première décision notifiée conformément à l’ar. 12a, al. 1, et
+qui ne répondait pas à leurs demandes dans une procédure cantonale
+relative aux mesures de planification, aux ouvrages et aux installations.
 
 25
 26
@@ -419,8 +425,8 @@ contre la première décision notifiée conformément à l’article 12a, al.
 RS 510.10
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
 l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 RS 711
 
 451
@@ -432,25 +438,28 @@ Communication
 de la décision et
 intervention
 
-1 Lorsque la procédure comporte un droit de recours au sens de l’art.
-12, al. 1, l’autorité communique sa décision aux communes et aux organisations reconnues par une notification écrite ou par une publication dans la Feuille fédérale ou dans l’organe officiel du canton. En
-règle générale, la durée de l’enquête publique est de 30 jours.30
+1 Lorsque
+
+la procédure comporte un droit de recours au sens de
+l’art. 12, al. 1, l’autorité communique sa décision aux communes et
+aux organisations reconnues par une notification écrite ou par une
+publication dans la Feuille fédérale ou dans l’organe officiel du canton. En règle générale, la durée de l’enquête publique est de
+30 jours.30
+
 2 Lorsque le droit fédéral ou cantonal prévoit une procédure d’opposi-
 
 tion antérieure à la prise de décision, les communes et les organisations n’ont qualité pour recourir que si elles sont intervenues dans la
 procédure d’opposition à titre de partie. Dans ce cas, la demande doit
 être publiée conformément aux règles énoncées à l’al. 1.
-
 3 Les communes et les organisations qui n’ont pas formé de recours ne
 
 peuvent intervenir comme partie dans la suite de la procédure que si la
 décision est modifiée en faveur d’une autre partie et qu’elle leur porte
 atteinte.
-
 4 Les al. 1 et 3 ne sont pas applicables lorsque la décision sur le projet
+
 est rendue dans la procédure prévue par la loi fédérale du 20 juin 1930
 sur l’expropriation31.
-
 Art. 12b32
 Voies de droit
 des cantons et de
@@ -460,7 +469,6 @@ compétent
 1 Les cantons ont qualité pour recourir contre les décisions d’autorités
 
 fédérales au sens de l’art. 12, al. 1.
-
 2 L’office fédéral compétent a qualité pour recourir contre les déci-
 
 sions cantonales au sens de l’art. 12, al. 1; il peut faire usage des voies
@@ -475,8 +483,8 @@ de droit fédérales et cantonales.
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 214 224; FF 1991 III 1137).
 Phrase introduite par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
 RS 711
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 214 224; FF 1991 III 1137).
@@ -494,36 +502,33 @@ monuments historiques, et mesures de la Confédération33
 Art. 13
 Subventions
 pour la conservation d’objets
-dignes de protection
+dignes de
+protection
 
 1 La Confédération peut soutenir la protection de la nature et du pay-
 
 sage et la conservation des monuments historiques par l’allocation de
-subventions; celles-ci s’élèvent au plus à 35 pour cent des frais imputables à la conservation, à l’acquisition et à l’entretien des paysages,
-des localités caractéristiques, des sites évocateurs du passé, des curiosités naturelles et des monuments dignes de protection, ainsi qu’aux
-travaux d’exploration et de documentation liés à ces activités.34 Ces
-subventions ne sont accordées que si le canton participe aussi aux frais
-dans une mesure équitable. Leurs taux se détermine d’après l’importance de l’objet à protéger; (art. 4), la somme des frais et la capacité
-financière du canton.35
-1bis Le taux de subvention peut s’élever au plus à 45 pour cent des frais
-
-s’il est établi que le taux prévu à l’al. 1 ne permet pas de financer les
-mesures dont l’exécution est indispensable.36
-
+subventions; celles-ci s’élèvent au plus à 35 % des frais imputables à
+la conservation, à l’acquisition et à l’entretien des paysages, des localités caractéristiques, des sites évocateurs du passé, des curiosités naturelles et des monuments dignes de protection, ainsi qu’aux travaux
+d’exploration et de documentation liés à ces activités.34 Ces subventions ne sont accordées que si le canton participe aussi aux frais dans
+une mesure équitable. Leurs taux se détermine d’après l’importance de
+l’objet à protéger; (art. 4), la somme des frais et la capacité financière
+du canton.35
+1bis Le taux de subvention peut s’élever au plus à 45 % des frais s’il est
+établi que le taux prévu à l’al. 1 ne permet pas de financer les mesures
+dont l’exécution est indispensable.36
 2 Les subventions peuvent être liées à des conditions concernant la
 
 conservation et l’entretien de l’objet et de ses environs.
-
 3 Les mesures de protection et d’entretien prescrites constituent des
 
 restrictions de droit public à la propriété (art. 702 CC37). Elles engagent les propriétaires fonciers intéressés; les cantons doivent les faire
 mentionner au registre foncier. Le Conseil fédéral fixe les cas où il
 peut être dérogé à cette obligation.38
-
 4 Les cantons examinent les projets, les évaluent et les échelonnent
+
 dans le temps. Sur cette base, la Confédération et les cantons établissent un plan de financement commun. Le Conseil fédéral règle la procédure et la participation des cantons à l’exécution de mesures qu’il a
 décidées.39
-
 33
 34
 35
@@ -535,8 +540,8 @@ décidées.39
 
 8
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
 1996 (RO 1996 214 224; FF 1991 III 1137).
 Nouvelle teneur selon le ch. I 421 de la LF du 5 mai 1977 instituant des mesures propres à
@@ -555,7 +560,8 @@ Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 
 Loi fédérale
 
 Art. 1440
-Subventions accordées à des
+Subventions
+accordées à des
 organisations
 
 La Confédération peut accorder des subventions à des organisations
@@ -565,7 +571,9 @@ pour les frais occasionnés par les activités d’intérêt public qu’elles
 exercent.
 Art. 14a41
 
-Recherche, formation, relations
+Recherche,
+formation,
+relations
 publiques
 
 1 La Confédération peut allouer des subventions pour promouvoir:
@@ -586,13 +594,14 @@ Les relations publiques.
 
 elle-même ces tâches ou les faire exécuter à ses frais.
 Art. 15
-1 La Confédération peut procéder par voie contractuelle ou, si c’est
 Achat et sauvegarde d’objets
-impossible,
-par voie d’expropriation pour acquérir ou sauvegarder des
-dignes de protection
-sites naturels, des curiosités naturelles, des sites évocateurs du passé
+dignes de
+protection
 
+1 La Confédération peut procéder par voie contractuelle ou, si c’est
+
+impossible, par voie d’expropriation pour acquérir ou sauvegarder des
+sites naturels, des curiosités naturelles, des sites évocateurs du passé
 ou des monuments d’importance nationale. Elle peut en confier l’administration à des cantons, à des communes ou à des organisations.42
 2 La loi fédérale du 20 juin 1930 sur l’expropriation43 est applicable.
 
@@ -606,23 +615,23 @@ Mesures conservatoires
 44
 45
 
-Si un danger imminent menace un site naturel selon l’article 15, un
-site évocateur du passé ou un monument d’importance nationale. le
-Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication ou le Département fédéral de l’intérieur44 peuvent, par des mesures temporaires, placer l’objet sous la protection de
-la Confédération et ordonner que les dispositions nécessaires à sa conservation soient prises. 45
+Si un danger imminent menace un site naturel selon l’art. 15, un site
+évocateur du passé ou un monument d’importance nationale. le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication ou le Département fédéral de l’intérieur44 peuvent, par
+des mesures temporaires, placer l’objet sous la protection de la Confédération et ordonner que les dispositions nécessaires à sa conservation
+soient prises.45
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 214 224; FF 1991 III 1137).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 RS 711
 Nouvelle teneur selon le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
 La désignation de l’ensemble des unités administratives concernées a été adaptée selon
-l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 9
 
@@ -631,7 +640,8 @@ l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RS 170.51
 Protection de la nature et du paysage
 
 Art. 16a46
-Octroi de subventions
+Octroi de
+subventions
 
 L’Assemblée fédérale fixe dans le budget le volume maximal des subventions qui peuvent être allouées durant l’exercice.
 Art. 1747
@@ -643,7 +653,8 @@ Si un objet ne mérite plus d’être protégé, la restitution, tout ou partie,
 de la subvention allouée peut être requise.
 Art. 17a48
 
-Expertises spéciales
+Expertises
+spéciales
 
 Le Conseil fédéral définit les cas dans lesquels une commission peut,
 avec l’accord du canton, procéder à une expertise de son propre chef
@@ -651,24 +662,25 @@ ou à la demande de tiers.
 
 Chapitre 3: Protection de la faune et de la flore du pays
 Art. 18
-Protection d’espèces animales
-et végétales
+Protection
+d’espèces
+animales et
+végétales
 
 1 La disparition d’espèces animales et végétales indigènes doit être
 
 prévenue par le maintien d’un espace vital suffisamment étendu (biotopes), ainsi que par d’autres mesures appropriées. Lors de l’application de ces mesures, il sera tenu compte des intérêts dignes de protection de l’agriculture et de la sylviculture.
-
 1bis Il y a lieu de protéger tout particulièrement les rives, les roselières
-
 et les marais, les associations végétales forestières rares, les haies, les
 bosquets, les pelouses sèches et autres milieux qui jouent un rôle dans
 l’équilibre naturel ou présentent des conditions particulièrement favorables pour les biocénoses.49
+1ter Si,
 
-1ter Si, tous intérêts pris en compte, il est impossible d’éviter des attein-
-
-tes d’ordre technique aux biotopes dignes de protection, l’auteur de
-l’atteinte doit veiller à prendre des mesures particulières pour en assurer la meilleure protection possible, la reconstitution ou, à défaut, le
-remplacement adéquat.50
+tous intérêts pris en compte, il est impossible d’éviter des
+atteintes d’ordre technique aux biotopes dignes de protection, l’auteur
+de l’atteinte doit veiller à prendre des mesures particulières pour en
+assurer la meilleure protection possible, la reconstitution ou, à défaut,
+le remplacement adéquat.50
 
 46
 47
@@ -680,8 +692,8 @@ remplacement adéquat.50
 
 Introduit par le ch. 9 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
 depuis le 1er avril 1991 (RS 616.1).
-Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en
-vigueur depuis le 1er avril 1991 (RS 616.1).
+Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 214 224; FF 1991 III 1137).
 Introduit par l’art. 66 ch. 1 de la loi du 7 oct. 1983 sur la protection de l’environnement,
@@ -694,17 +706,22 @@ en vigueur depuis le 1er janv. 1985 (RS 814.01).
 Loi fédérale
 
 2 Dans la lutte contre les ravageurs, notamment dans la lutte au moyen
+
 de substances toxiques, il faut éviter de mettre en danger des espèces
 animales et végétales dignes de protection.
-3 La Confédération peut favoriser la réacclimatation en des lieux ap-
+3 La
 
-propriés d’espèces ne vivant plus à l’état sauvage en Suisse ou menacées d’extinction.
+Confédération peut favoriser la réacclimatation en des lieux
+appropriés d’espèces ne vivant plus à l’état sauvage en Suisse ou
+menacées d’extinction.
+
 4 La législation fédérale sur la chasse et la protection des oiseaux ainsi
 
 que sur la pêche est réservée.
 Art. 18a51
-
-Biotopes d’importance nationale
+Biotopes
+d’importance
+nationale
 
 1 Le Conseil fédéral, après avoir pris l’avis des cantons, désigne les
 
@@ -712,36 +729,37 @@ biotopes d’importance nationale. Il détermine la situation de ces biotopes et
 2 Les cantons règlent la protection et l’entretien des biotopes d’impor-
 
 tance nationale. Ils prennent à temps les mesures appropriées et veillent à leur exécution.
-
 3 Le Conseil fédéral peut, après avoir pris l’avis des cantons, fixer des
-
 délais pour la mise en place des mesures de protection. Si, malgré les
 avertissements, un canton ne prescrit pas à temps les mesures de protection, le Département fédéral de l’environnement, des transports, de
 l’énergie et de la communication52 peut prendre à sa place les mesures
 nécessaires et mettre à sa charge une part équitable des frais correspondants.
+
 Art. 18b53
-Biotopes d’importance régionale et locale et
+Biotopes
+d’importance
+régionale et
+locale et
 compensation
 écologique
+
+51
+52
+53
 
 1 Les cantons veillent à la protection et à l’entretien des biotopes d’im-
 
 portance régionale et locale.
-
 2 Dans les régions où l’exploitation du sol est intensive à l’intérieur et
 
 à l’extérieur des localités, les cantons veillent à une compensation écologique sous forme de bosquets champêtres, de haies, de rives boisées
 ou de tout autre type de végétation naturelle adaptée à la station. Ce
 faisant, ils tiennent compte des besoins de l’agriculture.
 
-51
-52
-53
-
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
 
@@ -762,7 +780,6 @@ exploitants
 rés sur la base d’accords conclus avec les propriétaires fonciers et les
 exploitants et par l’adaptation des modes d’exploitation agricole et
 sylvicole.
-
 2 Les propriétaires fonciers ou les exploitants qui, par souci de garantir
 
 la protection visée, limitent leur exploitation actuelle ou assurent une
@@ -773,7 +790,6 @@ indemnité.55
 buts visés par la protection, un propriétaire néglige d’exploiter son
 bien-fonds, il doit en tolérer l’exploitation par des tiers ordonnée par
 les autorités.
-
 4 Pour autant que les buts visés par la protection exigent l’acquisition
 
 de terres, les cantons ont la compétence de recourir à l’expropriation.
@@ -786,15 +802,17 @@ cantons.
 Art. 18d57
 Financement
 
-1 La Confédération finance l’inventaire des biotopes d’importance na-
+1 La
 
-tionale et participe au financement des mesures de protection et d’entretien par une indemnité couvrant de 60 à 90 pour cent des frais. Elle
-peut, exceptionnellement, prendre à sa charge la totalité des frais.
+Confédération finance l’inventaire des biotopes d’importance
+nationale et participe au financement des mesures de protection et
+d’entretien par une indemnité couvrant de 60 à % des frais. Elle peut,
+exceptionnellement, prendre à sa charge la totalité des frais.
 
 2 Les cantons supportent les coûts de la protection et de l’entretien des
 
 biotopes d’importance régionale et locale et ceux des mesures de compensation écologique. La Confédération participe à leur couverture
-sous la forme d’indemnités allant jusqu’à 50 pour cent des frais.
+sous la forme d’indemnités allant jusqu’à 50 % des frais.
 3 Pour le calcul des indemnités visées aux al. 1 et 2, la Confédération
 
 tient compte de la capacité financière des cantons et de la charge globale que leur occasionne la protection des sites marécageux et des
@@ -809,8 +827,8 @@ biotopes.
 
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 RS 711
 Introduit par le ch. I de la LF du 19 juin 1987 (RO 1988 254; FF 1985 II 1449). Nouvelle
 teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
@@ -821,8 +839,12 @@ teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1
 Loi fédérale
 
 Art. 19
-Récolte de plantes sauvages et
-capture d’animaux; autorisation obligatoire
+Récolte de
+plantes sauvages
+et capture
+d’animaux;
+autorisation
+obligatoire
 
 Une autorisation de l’autorité cantonale compétente est nécessaire
 pour récolter des plantes sauvages et capturer des animaux vivant en
@@ -833,7 +855,8 @@ et de plantes utilisées en herboristerie, effectuée dans une mesure conforme �
 Art. 20
 
 Protection de
-plantes et d’animaux rares
+plantes et
+d’animaux rares
 
 1 Le
 
@@ -843,14 +866,15 @@ vente, l’achat ou la destruction de plantes rares. Il peut également
 prendre des mesures adéquates pour protéger les espèces animales
 menacées ou dignes de protection.58
 
-2 Les cantons peuvent édicter des interdictions semblables pour d’autres espèces.
+2 Les cantons peuvent édicter des interdictions semblables pour d’au-
+
+tres espèces.
 3 Pour des raisons inhérentes à la protection des espèces, le Conseil
 
 fédéral peut subordonner à certaines conditions, limiter ou interdire la
 production, la mise en circulation, l’importation, l’exportation et le
 transit de plantes ou de produits végétaux.59
 Art. 2160
-
 Végétation des
 rives
 
@@ -858,7 +882,6 @@ rives
 
 et autres formations végétales naturelles riveraines) ne doit pas être
 essartée ni recouverte ou détruite d’une autre manière.
-
 2 Dans la mesure du possible, les cantons veillent à ce que les rives
 
 soient couvertes d’une végétation suffisante ou du moins à ce que
@@ -869,7 +892,7 @@ soient réalisées les conditions nécessaires à son développement.61
 60
 61
 
-Nouvelle teneur de la phrase selon le ch. 2 de l'annexe à la loi du 21 mars 2003 sur le
+Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à la loi du 21 mars 2003 sur le
 génie génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
 Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997
 (RO 1997 1152 1153; FF 1995 IV 621).
@@ -886,12 +909,16 @@ Introduit par l’art. 75 ch. 2 de la LF du 24 janv. 1991 sur la protection des 
 Protection de la nature et du paysage
 
 Art. 22
-Exceptions autorisées
+Exceptions
+autorisées
 
-1 L’autorité cantonale compétente peut, à des fins scientifiques, pédagogiques et thérapeutiques, et sur des territoires déterminés, permettre
+1 L’autorité cantonale compétente peut, à des fins scientifiques, péda-
+
+gogiques et thérapeutiques, et sur des territoires déterminés, permettre
 des exceptions pour la récolte et la déplantation de plantes protégées
 ainsi que pour la capture d’animaux.
 2 Elle peut autoriser la suppression de la végétation existant sur des
+
 rives dans le cas de projets qui ne peuvent être réalisés ailleurs et qui
 ne contreviennent pas à la législation en matière de police des eaux et
 de protection des eaux.62
@@ -899,10 +926,11 @@ de protection des eaux.62
 
 pétence de décider au sujet d’un projet, l’autorisation exceptionnelle
 est octroyée par cette autorité. ...63
-
 Art. 2364
 Espèces animales et végétales
-étrangères; autorisation obligatoire
+étrangères;
+autorisation
+obligatoire
 
 L’acclimatation d’espèces, sous-espèces et races d’animaux et végétaux étrangères au pays ou à certaines régions nécessite une autorisation du Conseil fédéral. Cette disposition ne concerne pas les enclos,
 les jardins et les parcs, ni les exploitations agricoles et forestières.
@@ -916,26 +944,25 @@ marais
 
 Les art. 18a, 18c et 18d s’appliquent à la protection des marais d’une
 beauté particulière et d’importance nationale.
-
-Définition et délimitation des
-sites marécageux
+Art. 23b
 
 1 Par site marécageux, on entend un paysage proche de l’état naturel,
+Définition et
+délimitation des
+sites marécageux caractérisé par la présence de marais. Une étroite relation écologique,
 
-Art. 23b
-caractérisé par la présence de marais. Une étroite relation écologique,
 visuelle, culturelle ou historique unit les marais au reste du site.
-2 Un site marécageux est d’une beauté particulière et d’importance nationale lorsqu’il:
 
-a.
+2 Un site marécageux est d’une beauté particulière et d’importance
+
+nationale lorsqu’il:
+
 62
 63
 64
 65
 
 14
-
-Est unique en son genre ou
 
 Nouvelle teneur selon l’art. 75 ch. 2 de la LF du 24 janv. 1991 sur la protection des eaux,
 en vigueur depuis le 1er nov. 1992 (RS 814.20).
@@ -950,6 +977,10 @@ Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 
 
 Loi fédérale
 
+a.
+
+Est unique en son genre ou
+
 b.
 
 Fait partie des sites marécageux les plus remarquables, dans
@@ -960,39 +991,34 @@ un groupe de sites comparables.
 culière et d’importance nationale et en détermine la situation en tenant
 compte de l’utilisation du sol et des constructions existantes. Ce faisant, il travaille en étroite collaboration avec les cantons qui, pour leur
 part, prennent l’avis des propriétaires fonciers concernés.
+4 La Confédération finance l’inventaire des sites marécageux d’une
 
-4 La Confédération
-
-finance l’inventaire des sites marécageux d’une
 beauté particulière et d’importance nationale.
 Art. 23c
-
+1 La protection a pour but général de sauvegarder les éléments naturels
 Protection des
 sites marécageux
 
-1 La protection a pour but général de sauvegarder les éléments naturels
-
 et culturels des sites marécageux qui leur confèrent leur beauté particulière et leur importance nationale. Le Conseil fédéral fixe des buts
 de protection adaptés aux particularités des sites marécageux.
+
 2 Les cantons veillent à la concrétisation et à la mise en œuvre des buts
 
 de la protection. Ils prennent à temps les mesures de protection et
 d’entretien qui s’imposent. Les art. 18a, al. 3, et 18c sont applicables
 par analogie.
-
 3 La Confédération participe au financement des mesures de protection
+
 et d’entretien par une indemnité couvrant de 60 à 90 pour cent des
-frais. Pour le calcul de l’indemnité, elle tient compte de la capacité financière des cantons et de la charge globale que leur occasionne la
+frais. Pour le calcul de l’indemnité, elle tient compte de la capacité
+financière des cantons et de la charge globale que leur occasionne la
 protection des sites marécageux et des biotopes.
-
 Art. 23d
-Aménagement et
-exploitation des
-sites marécageux
+Aménagement et 1 L’aménagement et l’exploitation des sites marécageux sont admissiexploitation des
+sites marécageux bles, dans la mesure où ils ne portent pas atteinte aux éléments carac-
 
-1 L’aménagement et l’exploitation des sites marécageux sont admissi-
+téristiques des sites marécageux.
 
-bles, dans la mesure où ils ne portent pas atteinte aux éléments caractéristiques des sites marécageux.
 2 Sont en particulier admis à la condition prévue à l’al. 1:
 
 a.
@@ -1025,7 +1051,8 @@ Art. 2466
 
 Délits
 
-100 000 francs celui qui, intentionnellement et sans autorisation, aura:67
+100 000 francs celui qui, intentionnellement et sans autorisation,
+aura:67
 a.68 Détruit ou endommagé sérieusement une curiosité naturelle ou
 un monument protégés en vertu de la présente loi, un site protégé évocateur du passé, un site naturel protégé ou un biotope
 protégé;
@@ -1034,32 +1061,34 @@ b.
 Essarté, recouvert ou anéanti d’une autre manière la végétation
 riveraine au sens de l’art. 21;
 
-c.69 Détruit ou endommagé sérieusement des curiosités naturelles
-ou des antiquités enfouies qui ont une valeur scientifique considérable (art. 724, al. 1, CC70);
-d.71 Importé ou exporté, transporté ou détenu des plantes ou des
+c.69 détruit ou endommagé sérieusement des curiosités naturelles
+ou des antiquités enfouies qui offrent un intérêt scientifique70
+(art. 724, al. 1, CC71);
+d.72 Importé ou exporté, transporté ou détenu des plantes ou des
 produits végétaux au sens des annexes I à III de la Convention
-du 3 mars 197372 sur le commerce international des espèces de
+du 3 mars 197373 sur le commerce international des espèces de
 faune et de flore sauvages menacées d’extinction, en violation
 de ses dispositions.
 2 Si le délinquant agit par négligence, il est passible d’arrêts ou d’une
 
 amende jusqu’à 40 000 francs.
-Art. 24a73
-
+Art. 24a74
 Contraventions
 
-Sera puni d’une amende jusqu’à 20 000 francs celui qui:74
+Sera puni d’une amende jusqu’à 20 000 francs celui qui:75
 a.
 
 66
 67
 68
 69
+
 70
 71
 72
 73
 74
+75
 
 16
 
@@ -1069,26 +1098,28 @@ l’octroi d’une subvention fédérale;
 
 Nouvelle teneur selon le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet
-1997 (RO 1997 1152 1153; FF 1995 IV 621).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
-Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+1er juillet 1997 (RO 1997 1152 1153; FF 1995 IV 621).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+Introduite par le ch. I de la LF du 24 mars 1995 (RO 1996 214; FF 1991 III 1137).
+Nouvelle teneur selon l’art. 32 ch. 4 de la loi du 20 juin 2003 sur le transfert des biens
+culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 RS 210
-Introduite par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997
-(RO 1997 1152 1153; FF 1995 IV 621).
+Introduite par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997 (RO
+1997 1152 1153; FF 1995 IV 621).
 RS 0.453
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet
-1997 (RO 1997 1152 1153; FF 1995 IV 621).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+1er juillet 1997 (RO 1997 1152 1153; FF 1995 IV 621).
 
 451
 
 Loi fédérale
 
-b.75 Aura enfreint une disposition d’exécution édictée en vertu des
+b.76 Aura enfreint une disposition d’exécution édictée en vertu des
 art. 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d, et 25a et dont la
 violation a été déclarée punissable;
 c.
@@ -1096,35 +1127,36 @@ c.
 Se sera livré sans droit à un acte soumis à une autorisation en
 vertu des articles 19, 22, al. 1, ou 23.
 
-Art. 24b76
+Art. 24b77
 Application aux
-personnes morales et aux sociétés commerciales
+personnes
+morales et aux
+sociétés
+commerciales
 
 Les articles 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal
-administratif77 sont applicables.
-Art. 24c78
+administratif78 sont applicables.
+Art. 24c79
 
 Confiscation
 
-L’article 58 du code pénal suisse79 sur la confiscation d’objets et
+L’art. 58 du code pénal suisse80 sur la confiscation d’objets et
 d’avantages pécuniaires obtenus illicitement est applicable.
-Art. 24d80
+Art. 24d81
 
 Poursuite pénale
 
 1 La poursuite pénale incombe aux cantons.
-2 Les infractions visées à l’art. 24, al. 1, let. d, sont poursuivies et ju-
+2 Les infractions visées à l’art. 24, al. 1, let. d, sont poursuivies et
 
-gées par l’Office vétérinaire fédéral81 dans les conditions définies par
-la loi fédérale du 22 mars 1974 sur le droit pénal administratif82. S’il
-s’y ajoute une infraction à la législation douanière, il appartient à
+jugées par l’Office vétérinaire fédéral82 dans les conditions définies
+par la loi fédérale du 22 mars 1974 sur le droit pénal administratif83.
+S’il s’y ajoute une infraction à la législation douanière, il appartient à
 l’Administration des douanes de mener l’enquête et de décerner un
-mandat de répression selon une procédure abrégée.83
-
-Art. 24e84
+mandat de répression selon une procédure abrégée.84
+Art. 24e85
 Remise en état
 
-75
 76
 77
 78
@@ -1134,12 +1166,13 @@ Remise en état
 82
 83
 84
+85
 
 Indépendamment d’une procédure pénale, celui qui porte atteinte à
 une curiosité naturelle ou à un monument protégés en vertu de la présente loi, à un site protégé évocateur du passé, à un site naturel pro-
 
-Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet
-1997 (RO 1997 1152 1153; FF 1995 IV 621).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+1er juillet 1997 (RO 1997 1152 1153; FF 1995 IV 621).
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
 RS 313.0
@@ -1148,8 +1181,8 @@ Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 
 RS 311.0
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 313.0
 Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997
 (RO 1997 1152 1153; FF 1995 IV 621).
@@ -1179,81 +1212,85 @@ c.
 De fournir une compensation appropriée lorsque le dommage
 ne peut être réparé.
 
-Chapitre 5: Organisation et information85
-Art. 2586
-Organisation87
+Chapitre 5: Organisation et information86
+Art. 2587
+Organisation88
 
 1 Le Conseil fédéral nomme une ou plusieurs commissions consultati-
 
 ves pour la protection de la nature, la protection du paysage et la conservation des monuments historiques.
-2 Les cantons désignent des services chargés de la protection de la nature, de la protection du paysage et de la conservation des monuments
-historiques.
+2 Les cantons désignent des services chargés de la protection de la
 
-Art. 25a88
+nature, de la protection du paysage et de la conservation des monuments historiques.
+Art. 25a89
 Information et
 conseils
 
 1 La Confédération et les cantons veillent à informer et à conseiller les
 
 autorités et le public sur l’état et l’importance de la nature et du paysage.
+2 Ils recommandent des mesures de protection et d’entretien appro-
 
-2 Ils recommandent des mesures de protection et d’entretien appropriées
+priées
 
-85
 86
 87
 88
+89
 
 18
 
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
-Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le 1er juillet
-1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le 1er juillet
-1997 (RO 1997 1155 1176; FF 1993 II 1337).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
+Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
 
 451
 
 Loi fédérale
 
-Chapitre 6: Dispositions finales89
-Art. 25b90 91
-Rétablissement
+Chapitre 6: Dispositions finales90
+Art. 25b91 92
+1 Les cantons désignent les installations, les bâtiments et les modificaRétablissement
 de marais et de
-sites marécageux
+er
+sites marécageux tions de la configuration du terrain réalisés après le 1 juin 1983 dans
 
-1 Les cantons désignent les installations, les bâtiments et les modifica-
-
-tions de la configuration du terrain réalisés après le 1er juin 1983 dans
 les marais et les sites marécageux d’une beauté particulière et d’importance nationale, qui sont contraires aux buts visés par la protection
 et qui n’ont pas été autorisés avec force de chose jugée sur la base de
 zones d’affectation conformes à la loi fédérale du 22 juin 1979 sur
-l’aménagement du territoire92.
-
+l’aménagement du territoire93.
 2 Dans le site marécageux de Rothenthurm, les cantons de Schwyz et
+
 de Zoug désignent les installations, les bâtiments et les modifications
 de la configuration du terrain réalisés après le 1er juin 1983 et qui tombent sous le coup de la disposition transitoire de l’art. 24sexies, al. 5, de
-la constitution93.
-3 L’autorité cantonale ou fédérale compétente pour prendre les décisions concernant les autorisations et l’exécution des projets décide du
+la constitution94.
+3 L’autorité cantonale ou fédérale compétente pour prendre les déci-
+
+sions concernant les autorisations et l’exécution des projets décide du
 rétablissement de l’état initial. Lors du rétablissement de l’état initial,
 on tient compte du principe de la proportionnalité.
-
-Art. 25c94
-Voies de droit
+Art. 25c95
+Voes de droit
 
 1 La procédure de recours est régie par la loi fédérale du 20 décembre
-1968 sur la procédure administrative95 et l’organisation judiciaire du
-16 décembre 194396.
+
+1968 sur la procédure administrative96 et l’organisation judiciaire du
+16 décembre 194397.
 2 Un recours peut être formé devant la commission de recours DETEC
+
 contre les décisions prises en application de la présente loi par
 l’OFEFP ou par des tiers assumant des tâches d’exécution incombant à
 l’OFEFP.
-3 Les autorités de recours de première instance consultent l’office fédéral concerné avant de rendre leur décision.
+3 Les
 
-89
+autorités de recours de première instance consultent l’office
+fédéral concerné avant de rendre leur décision.
+
 90
 91
 92
@@ -1261,17 +1298,18 @@ l’OFEFP.
 94
 95
 96
+97
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév.
-1996 (RO 1996 214 224; FF 1991 III 1137).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 Anciennement art. 25a.
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 214 224; FF 1991 III 1137).
 RS 700
-[RS 1 3; RO 1962 783, 1988 352]. Actuellement "l’art. 78 al. 5 de la Constitution du 18
-avril 1999" (RS 101).
-Introduit par le ch. 2 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en
-vigueur depuis le 1er janv. 2004 (RS 814.91).
+[RS 1 3; RO 1962 783, 1988 352]. Actuellement "l’art. 78 al. 5 de la Constitution du
+18 avril 1999" (RS 101).
+Introduit par le ch. 2 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RS 814.91).
 RS 172.021
 RS 173.110
 
@@ -1282,14 +1320,15 @@ RS 173.110
 Protection de la nature et du paysage
 
 Art. 26
-Entrée en vigueur97
+Entrée en
+vigueur98
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 Il édicte les dispositions d’exécution nécessaires.
-Date de l’entrée en vigueur: 1er janvier 196798
+Date de l’entrée en vigueur: 1er janvier 196799
 
-97
 98
+99
 
 20
 
