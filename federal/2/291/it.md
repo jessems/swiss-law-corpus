@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20040701-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto internazionale privato
 291
 
 (LDIP)
-del 18 dicembre 1987 (Stato 21 giugno 2005)
+del 18 dicembre 1987 (Stato 3 maggio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 data la competenza della Confederazione in materia di politica estera1,
@@ -61,11 +61,11 @@ tribunali o le autorità svizzeri del domicilio del convenuto.
 
 RU 1988 1776
 1
-Questa definizione di competenza trova riscontro nell’art. 54 cav. 1 della Costituzione
-federale del 18 apr. 1999 (RS 101).
+Questa definizione di competenza trova riscontro nell’articolo 54 capoverso 1 della
+Costituzione federale del 18 aprile 1999 (RS 101).
 2
-[CS 1 3]. Questa disposizione corrisponde all’art. 122 della Costituzione federale
-del 18 apr. 1999 (RS 101).
+[CS 1 3]. Questa disposizione corrisponde all’articolo 122 della Costituzione federale
+del 18 aprile 1999 (RS 101).
 3
 FF 1983 I 239
 4
@@ -2685,8 +2685,9 @@ svizzera
 1 Se il diritto applicabile alla società straniera lo permette e le condi-
 
 zioni poste da tale diritto sono adempiute, una società svizzera può
-assumere una società straniera (incorporazione mediante immigrazione) o unirsi a essa in una nuova società svizzera (combinazione
-mediante immigrazione).
+assumere una società straniera (incorporazione mediante emigrazione)
+o unirsi a essa in una nuova società svizzera (combinazione mediante
+emigrazione).
 2 Per il rimanente la fusione soggiace al diritto svizzero.
 
 23
@@ -2706,7 +2707,7 @@ Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in
 RS 221.301
 RS 531
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
-(RS 221.301; RU 2005 2477).
+(RS 221.301).
 
 291
 
@@ -2921,8 +2922,8 @@ sull’esecuzione e sul fallimento39.
 
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RS 221.301).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
-1° lug. 2004 (RS 221.301).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug.
+2004 (RS 221.301).
 RS 281.1
 
 43
