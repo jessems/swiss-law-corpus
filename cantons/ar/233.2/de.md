@@ -3,128 +3,116 @@ jurisdiction: "AR"
 number: "233.2"
 title: "Gesetz über die Gebühren in Verwaltungssachen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/8107/de"
+version: "2005-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/233.2/versions/982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2229"
-format: "pdf"
+format: "lexwork"
 ---
 
-789
-
-Ausserrhodische Gesetzessammlung
-
 233.2
 
-Gesetz
-über die Gebühren in Verwaltungssachen
-vom 25. April 1982
+Gesetz<br>über die Gebühren in Verwaltungssachen
+
+vom 25.04.1982 (Stand 01.06.2005)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.
+
 beschliesst:
 
-Art. 11)
-Art. 21)
-Art. 32)
+###### Art. 1–2 \* …
 
-Staatsgebühren
-a) im Verwaltungsverfahren
-Für Verfügungen, Bewilligungen, Genehmigungen und andere Verrichtungen
-werden unter Vorbehalt besonderer Regelungen Staatsgebühren nach folgenden Ansätzen erhoben:
-a) vom Kantonsrat
-Fr. 50.– bis Fr. 1000.–
-b) vom Regierungsrat
-Fr. 50.– bis Fr. 2000.–
-c) von den Direktionen des Regierungsrates,
-von kantonsrätlichen und regierungsrätlichen
-Kommissionen
-Fr. 20.– bis Fr. 1000.–
-d) von den übrigen kantonalen Amtsstellen
-Fr. 10.– bis Fr. 600.–
+###### Art. 3 \* Staatsgebühren a) im Verwaltungsverfahren
 
-Bereinigte Fassung: Stand 1. Januar 2003
-1)
-Aufgehoben am 9. September 2002 (lf. Nr. 788)
-2)
-Geändert am 7. Dezember 1992 (lf. Nr. 417)
+<sup>1</sup> Für Verfügungen, Bewilligungen, Genehmigungen und andere Verrichtungen werden unter Vorbehalt besonderer Regelungen Staatsgebühren nach folgenden Ansätzen erhoben:
 
-1
+- a) \* vom Kantonsrat
+- b) \* vom Regierungsrat
+- c) \* von den Departementen des Regierungsrates, von kantonsrätlichen und regierungsrätlichen Kommissionen sowie von kantonalen Amtsstellen
+- d) \* …
 
-233.2
+###### Art. 4 \* b) im Rechtsmittelverfahren
 
-Verwaltungsgebühren
+<sup>1</sup> Für Verfügungen und Entscheide im Rechtsmittel- und im Wiedererwägungsverfahren betragen die Staatsgebühren:
 
-789
+- a) \* vor dem Kantonsrat
+- b) \* vor dem Regierungsrat, vor den Departementen und anderen Verwaltungsbehörden
+- c) \* …
 
-Art. 41) b) im Rechtsmittelverfahren
-Für Verfügungen und Entscheide im Rechtsmittel- und im Wiedererwägungsverfahren betragen die Staatsgebühren:
-a) vor dem Kantonsrat
-Fr. 50.– bis Fr. 1500.–
-b) vor dem Regierungsrat und den
-Verwaltungsrekurskommissionen
-Fr. 50.– bis Fr. 2400.–
-c) vor Direktionen des Regierungsrates und
-anderen Verwaltungsbehörden
-Fr. 30.– bis Fr. 1000.–
-Art. 4a2)
+###### Art. 4a \* c) vor dem Obergericht
 
-c) vor dem Verwaltungsgericht
+<sup>1</sup> Das Obergericht erhebt für seine Urteile und Beschlüsse Gebühren bis Fr. 5 000.–.
 
-1
+<sup>2</sup> Der Gebührenrahmen erhöht sich bei besonders aufwendigen Fällen oder bei Streitwerten von mehr als Fr. 500 000.– um das Doppelte, bei einem Streitwert von mehr als Fr. 1 000 000.– um das Dreifache.
 
-Das Verwaltungsgericht erhebt für seine Urteile und Beschlüsse Gebühren
-bis Fr. 5000.–.
-2
-Der Gebührenrahmen erhöht sich bei besonders aufwendigen Fällen oder
-bei Streitwerten von mehr als Fr. 500 000.– um das Doppelte, bei einem Streitwert von mehr als Fr. 1 000 000.– um das Dreifache.
-Art. 53)
+###### Art. 5 d) Anpassung an veränderte Verhältnisse \*
 
-d) Anpassung an veränderte Verhältnisse
+<sup>1</sup> Der Kantonsrat ist befugt, die Ansätze gemäss Art. 3, 4 und 4a veränderten Verhältnissen, insbesondere der Teuerung, anzupassen.
 
-Der Kantonsrat ist befugt, die Ansätze gemäss Art. 3, 4 und 4a veränderten
-Verhältnissen, insbesondere der Teuerung, anzupassen.
-Art. 64)
-Art. 74)
-Art. 84)
-Art. 94)
-Art. 104)
-Art. 114)
-Art. 124)
-Geändert am 7. Dezember 1992 (lf. Nr. 417)
-Eingefügt am 25. April 1993 (lf. Nr. 435)
-3)
-Geändert am 25. April 1993 (lf. Nr. 435)
-4)
-Aufgehoben am 9. September 2002 (lf. Nr. 788)
-1)
-2)
+###### Art. 6–12 \* …
 
-2
+###### Art. 13 Kanzleigebühren
 
-789
-Art. 13
+<sup>1</sup> Die Höhe der Kanzleigebühren (Gebühren für Auskünfte, Fotokopien, Legalisationen, Abschriften usw.) wird vom Regierungsrat festgelegt.
 
-Verwaltungsgebühren
+###### Art. 14 Inkrafttreten
 
-233.2
+<sup>1</sup> Dieses Gesetz tritt mit seiner Annahme durch die Landsgemeinde[^1] in Kraft. Es ersetzt das Gesetz vom 25. April 1965[^2] über die Erhebung von Staatsgebührendurch die richterlichen und administrativen Behörden.
 
-Kanzleigebühren
+<sup>2</sup> Es findet auch auf bereits hängige Verfahren Anwendung.
 
-Die Höhe der Kanzleigebühren (Gebühren für Auskünfte, Fotokopien, Legalisationen, Abschriften usw.) wird vom Regierungsrat festgelegt.
-Art. 14
+Lf. Nr. / Abl. 789
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 25.04.1982 | 25.04.1982 | Erlass | Erstfassung | 789 |
+| 07.12.1992 | 07.12.1992 | Art. 3 | totalrevidiert | 417 / 1992, S. 1033 |
+| 07.12.1992 | 07.12.1992 | Art. 4 | totalrevidiert | 417 / 1992, S. 1033 |
+| 25.04.1993 | 01.01.1995 | Art. 4a | eingefügt | 435 / 1993, S. 299 |
+| 25.04.1993 | 01.01.1995 | Art. 5 | Titel geändert | 435 / 1993, S. 299 |
+| 09.09.2002 | 01.01.2003 | Art. 1 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 2 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 6 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 7 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 8 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 9 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 10 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 11 | aufgehoben | 788 / 2002, S. 825 |
+| 09.09.2002 | 01.01.2003 | Art. 12 | aufgehoben | 788 / 2002, S. 825 |
+| 14.03.2005 | 01.06.2005 | Art. 3 Abs. 1, a) | geändert | 907 / 2005, S. 260 |
+| 14.03.2005 | 01.06.2005 | Art. 3 Abs. 1, b) | geändert | 907 / 2005, S. 260 |
+| 14.03.2005 | 01.06.2005 | Art. 3 Abs. 1, c) | geändert | 907 / 2005, S. 260 |
+| 14.03.2005 | 01.06.2005 | Art. 3 Abs. 1, d) | aufgehoben | 907 / 2005, S. 260 |
+| 14.03.2005 | 01.06.2005 | Art. 4 Abs. 1, a) | geändert | 907 / 2005, S. 260 |
+| 14.03.2005 | 01.06.2005 | Art. 4 Abs. 1, b) | geändert | 907 / 2005, S. 260 |
+| 14.03.2005 | 01.06.2005 | Art. 4 Abs. 1, c) | aufgehoben | 907 / 2005, S. 260 |
 
-Dieses Gesetz tritt mit seiner Annahme durch die Landsgemeinde1) in Kraft.
-Es ersetzt das Gesetz vom 25. April 19652) über die Erhebung von Staatsgebühren durch die richterlichen und administrativen Behörden.
-2
-Es findet auch auf bereits hängige Verfahren Anwendung.
+# Änderungstabelle - Nach Artikel
 
-1)
-2)
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 25.04.1982 | 25.04.1982 | Erstfassung | 789 |
+| Art. 1 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 2 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 3 | 07.12.1992 | 07.12.1992 | totalrevidiert | 417 / 1992, S. 1033 |
+| Art. 3 Abs. 1, a) | 14.03.2005 | 01.06.2005 | geändert | 907 / 2005, S. 260 |
+| Art. 3 Abs. 1, b) | 14.03.2005 | 01.06.2005 | geändert | 907 / 2005, S. 260 |
+| Art. 3 Abs. 1, c) | 14.03.2005 | 01.06.2005 | geändert | 907 / 2005, S. 260 |
+| Art. 3 Abs. 1, d) | 14.03.2005 | 01.06.2005 | aufgehoben | 907 / 2005, S. 260 |
+| Art. 4 | 07.12.1992 | 07.12.1992 | totalrevidiert | 417 / 1992, S. 1033 |
+| Art. 4 Abs. 1, a) | 14.03.2005 | 01.06.2005 | geändert | 907 / 2005, S. 260 |
+| Art. 4 Abs. 1, b) | 14.03.2005 | 01.06.2005 | geändert | 907 / 2005, S. 260 |
+| Art. 4 Abs. 1, c) | 14.03.2005 | 01.06.2005 | aufgehoben | 907 / 2005, S. 260 |
+| Art. 4a | 25.04.1993 | 01.01.1995 | eingefügt | 435 / 1993, S. 299 |
+| Art. 5 | 25.04.1993 | 01.01.1995 | Titel geändert | 435 / 1993, S. 299 |
+| Art. 6 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 7 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 8 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 9 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 10 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 11 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
+| Art. 12 | 09.09.2002 | 01.01.2003 | aufgehoben | 788 / 2002, S. 825 |
 
-25. April 1982
-bGS 233.2; aGS III/420
-
-3
+[^1]: 25. April 1982
+[^2]: bGS 233.2; aGS III/420
