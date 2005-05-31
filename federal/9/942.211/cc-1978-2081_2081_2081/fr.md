@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20040601-fr-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20050601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -104,13 +104,16 @@ l’achat.
 selon tout autre mode de vente analogue.
 Art. 4
 
-Taxes publiques, avantages
+Taxes publiques, contributions anticipées à l’élimination, avantages6
 
-1 Les taxes publiques reportées sur le prix de détail doivent être incluses dans ce prix.
+1 Les taxes publiques reportées sur le prix de détail et les contributions anticipées à
+
+l’élimination doivent être incluses dans ce prix.7
 1bis En cas de modification du taux de la taxe sur la valeur ajoutée, le nouveau prix
+
 doit être indiqué dans les trois mois qui suivent l’entrée en vigueur de cette modification. Durant ce délai, les consommateurs doivent être informés, par une mention
 bien visible, que le prix indiqué ne tient pas compte de la modification du taux de la
-taxe sur la valeur ajoutée.6
+taxe sur la valeur ajoutée.8
 2 Des avantages tels que rabais, timbres de rabais ou ristournes, qui ne peuvent être
 
 réalisés qu’après l’achat, seront désignés séparément et indiqués en chiffres.
@@ -132,6 +135,8 @@ détail et le prix unitaire.
 3 Il n’est pas obligatoire d’indiquer le prix unitaire:
 
 6
+7
+8
 
 2
 
@@ -144,6 +149,17 @@ b.
 Lors de ventes par 1, 2 ou 5 litres, kilogrammes, mètres, mètres carrés ou
 mètres cubes, ou par leurs multiples ou sous-multiples décimaux;
 
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2005
+(RO 2004 827).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2005
+(RO 2004 827).
+Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+
+Indication des prix
+
+942.211
+
 c.
 
 Pour les récipients d’une capacité nominale de 25, 35, 37,5, 70, 75 et 150 cl;
@@ -153,13 +169,6 @@ d.
 Pour les emballages de conditionnement d’un poids net ou après égouttage
 de 25, 125, 250 et 2500 g;
 
-Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-
-Indication des prix
-
-942.211
-
 e.
 
 Pour les emballages combinés, les emballages composés et les emballagescadeaux;
@@ -168,7 +177,7 @@ f.
 
 Pour les conserves alimentaires se composant d’un mélange de produits solides, à condition que le poids des constituants soit déclaré;
 
-g.7 Pour les marchandises en emballages de conditionnement dont le prix de
+g.9 Pour les marchandises en emballages de conditionnement dont le prix de
 détail n’excède pas 2 francs;
 h.
 
@@ -192,7 +201,7 @@ litre, kilogramme, mètre, mètre carré, mètre cube ou par multiple ou sous-mu
 décimal de ces unités.
 3 Pour les conserves alimentaires dont le poids après égouttage est indiqué selon
 
-l’art. 18 de l’ordonnance du 15 juillet 1970 sur les déclarations8, le prix unitaire doit
+l’art. 18 de l’ordonnance du 15 juillet 1970 sur les déclarations10, le prix unitaire doit
 se rapporter au poids après égouttage.
 
 Section 3
@@ -213,27 +222,26 @@ grand nombre de produits à prix identique ou pour des raisons d’ordre techniq
 prix peuvent être indiqués sous une autre forme, à condition que les indications
 soient faciles à consulter et aisément lisibles (écriteaux sur le rayonnage, affichage
 de prix courants, présentation de catalogues, etc.).
-3 Il est également loisible de recourir au mode d’indication prévu à l’al. 2 pour les
 
-antiquités, objets d’art, tapis d’orient, fourrures, montres, bijoux et autres objets en
-métal précieux, si leur prix est supérieur à 5000 francs.9
-7
-8
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 241).
 [RO 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924, 1995 1491 art. 440 ch. 3.
 RO 1998 1614 art. 32]. Voir actuellement l’O du 8 juin 1998 (RS 941.281).
-Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
 
 3
 
 942.211
-Art. 8
 
 Commerce
+
+3 Il est également loisible de recourir au mode d’indication prévu à l’al. 2 pour les
+
+antiquités, objets d’art, tapis d’orient, fourrures, montres, bijoux et autres objets en
+métal précieux, si leur prix est supérieur à 5000 francs.11
+Art. 8
 
 Indication visible et lisible
 
@@ -285,7 +293,13 @@ d.
 
 Instituts de beauté et pédicures;
 
-e.10 Centres de culture physique, piscines, patinoires et autres installations sportives;
+e.12 Centres de culture physique, piscines, patinoires et autres installations sportives;
+
+11
+12
+
+4
+
 f.
 
 Taxis;
@@ -302,6 +316,14 @@ Location de véhicules, d’appareils et d’installations;
 i.
 
 Blanchissage et nettoyage chimique (principaux procédés et articles);
+Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+
+Indication des prix
+
+942.211
 
 k.
 
@@ -312,44 +334,28 @@ l.
 Branche de la photographie (services standardisés tels que développements,
 copies, agrandissements);
 
-m.11 offres de cours;
-10
-11
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-
-Indication des prix
-
-942.211
-
-n.12 voyages à forfait;
-o.13 services afférents à la réservation d’un voyage et facturés séparément (réservation, intermédiaires);
-p.14 services de télécommunications au sens de la loi du 30 avril 1997 sur les
-télécommunications15, pour autant que, dans le domaine des télécommunications mobiles, on n’ait pas recours aux services d’autres prestataires de
+m.13 offres de cours;
+n.14 voyages à forfait;
+o.15 services afférents à la réservation d’un voyage et facturés séparément (réservation, intermédiaires);
+p.16 services de télécommunications au sens de la loi du 30 avril 1997 sur les
+télécommunications17, pour autant que, dans le domaine des télécommunications mobiles, on n’ait pas recours aux services d’autres prestataires de
 services de télécommunications à l’étranger (roaming);
-q.16 services à valeur ajoutée rattachés aux services de télécommunications,
+q.18 services à valeur ajoutée rattachés aux services de télécommunications,
 comme les services d’information, de conseil, de commercialisation, de
 répartition des frais de communication, pour autant que, dans le domaine des
 télécommunications mobiles, on n’ait pas recours aux services d’autres prestataires de services de télécommunications à l’étranger (roaming);
-r.17 ouverture, tenue et clôture de comptes, trafic national et international des
+r.19 ouverture, tenue et clôture de comptes, trafic national et international des
 paiements, moyens de paiement (cartes de crédit), achat et vente de monnaies
 étrangères (change);
-s.18 droit d’utilisation à temps partiel de biens immobiliers;
-t.19 prestations de services des médecins-dentistes.
+s.20 droit d’utilisation à temps partiel de biens immobiliers;
+t.21 prestations de services des médecins-dentistes.
 2 Les taxes publiques mises à la charge du client doivent être incluses dans le prix.
 3 En cas de modification du taux de la taxe sur la valeur ajoutée, le nouveau prix doit
 
 être indiqué dans les trois mois qui suivent l’entrée en vigueur de cette modification.
 Durant ce délai, les consommateurs doivent être informés, par une mention bien
 visible, que le prix indiqué ne tient pas compte de la modification du taux de la taxe
-sur la valeur ajoutée.20
-
-12
+sur la valeur ajoutée.22
 13
 14
 15
@@ -358,7 +364,11 @@ sur la valeur ajoutée.20
 18
 19
 20
+21
+22
 
+Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
@@ -389,7 +399,7 @@ Mode d’indication
 1 Les prix affichés, listes de prix, catalogues, etc. doivent être faciles à consulter et
 
 aisément lisibles.
-1bis ...21
+1bis ...23
 2 L’indication doit mettre en évidence le genre et l’unité des prestations de services
 
 ou les tarifs auxquels les prix se rapportent.
@@ -402,7 +412,7 @@ légumes, ainsi que du lait froid et des boissons froides à base de lait, doit 
 
 sans petit déjeuner, de la demi-pension ou de la pension complète sera communiqué
 au client à son arrivée, oralement ou par écrit, et affiché dans les chambres.
-Art. 11a22
+Art. 11a24
 
 Mode d’indication des prix des services à valeur ajoutée payants
 
@@ -439,19 +449,19 @@ données, aucune prestation ne peut être facturée au client sans qu’il en ai
 cumulées doivent être également indiquées en caractères bien visibles et aisément
 lisibles. L’al. 4 s’applique par analogie.
 
-21
-22
+23
+24
 
 6
 
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. I de
-l’O du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
+Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. I de l’O
+du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
 Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 827).
 
 Indication des prix
 
-Art. 11b23
+Art. 11b25
 
 942.211
 
@@ -504,14 +514,14 @@ al. 1, let. q), elle doit également indiquer au consommateur la taxe de base et
 payer par minute. Si un autre mode de tarification est appliqué, il doit être annoncé
 clairement. L’information sur les prix, au sens du présent alinéa, doit être publiée en
 caractères d’imprimerie d’une taille au moins égale à ceux utilisés dans la publicité
-pour indiquer le numéro du service à valeur ajoutée.24
-2 Les producteurs, les importateurs et les grossistes peuvent donner des prix indica-
+pour indiquer le numéro du service à valeur ajoutée. 26
+2 Les producteurs, les importateurs et les grossistes peuvent donner des prix indi-
 
-tifs.25
+catifs.27
 
-23
-24
 25
+26
+27
 
 Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 827).
@@ -535,7 +545,7 @@ l’unité de vente ou le genre et l’unité des prestations de services et les
 le prix se rapporte.
 2 Les marchandises doivent être désignées selon la marque, le type, la qualité et les
 
-caractéristiques.26
+caractéristiques.28
 3 L’indication des prix doit correspondre à l’illustration ou au texte se rapportant à la
 
 marchandise désignée.
@@ -543,7 +553,7 @@ marchandise désignée.
 
 prescriptions plus sévères s’appliquant à la spécification, que contiennent
 d’autres actes législatifs sont réservées.
-Art. 1527
+Art. 1529
 
 Indication fallacieuse de prix
 
@@ -554,7 +564,7 @@ Chapitre 5
 
 Indication fallacieuse de prix
 
-Art. 1628
+Art. 1630
 
 Indication d’autres prix
 
@@ -586,9 +596,9 @@ comparatifs sont remplies.
 période durant laquelle il a été ou sera pratiqué, mais au maximum pendant deux
 mois.
 
-26
-27
 28
+29
+30
 
 8
 
@@ -621,9 +631,9 @@ rés par des campagnes de reprise ou d’échange ainsi que de cadeaux, etc., es
 sente ordonnance, s’applique à de telles mentions. Sont exceptées les indications
 concernant plusieurs produits de même nature, des produits différents, des groupes
 de produits ou des assortiments, à condition que le taux de réduction soit le même.
-3 L’al. 2 s’applique par analogie aux prestations de services.29
+3 L’al. 2 s’applique par analogie aux prestations de services.31
 
-Art. 1830
+Art. 1832
 
 Producteurs, importateurs et grossistes
 
@@ -635,7 +645,7 @@ aux producteurs, aux importateurs et aux grossistes.
 mateurs des prix ou des prix indicatifs ou mettre à leur disposition des listes ou
 catalogues de prix à condition que les prix en question soient effectivement pratiqués
 dans le secteur du marché entrant en considération, et ce, pour une part prépondérante des marchandises ou des prestations de services.
-Art. 1931
+Art. 1933
 
 Chapitre 6
 
@@ -645,9 +655,9 @@ Art. 20
 L’obligation d’indiquer les prix et de faire de la publicité conformément aux prescriptions de la présente ordonnance incombe aux exploitants de fonds de commerce
 de tout genre.
 
-29
-30
 31
+32
+33
 
 Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 241).
@@ -665,7 +675,7 @@ Commerce
 
 Dispositions pénales
 
-Art. 2132
+Art. 2134
 Les infractions à la présente ordonnance seront poursuivies conformément aux dispositions de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale et de
 la loi fédérale du 9 juin 1977 sur la métrologie.
 
@@ -688,7 +698,7 @@ Haute surveillance exercée par la Confédération
 
 1 La Confédération exerce la haute surveillance par l’intermédiaire du Département
 
-fédéral de l’économie33.
+fédéral de l’économie35.
 2 Le Département fédéral de l’économie peut établir des instructions à l’intention des
 
 cantons, leur adresser des circulaires, leur demander des informations et des documents et dénoncer les infractions aux autorités cantonales compétentes.
@@ -699,14 +709,14 @@ Art. 24
 
 Modification du droit en vigueur
 
-1. L’ordonnance générale du 11 avril 196134 sur les marchandises à prix
-protégés est modifiée comme il suit:
+1. L’ordonnance générale du 11 avril 196136 sur les marchandises à prix protégés est
+modifiée comme il suit:
 Art. 4
 ...
 
-32
-33
 34
+35
+36
 
 10
 
@@ -720,8 +730,8 @@ Indication des prix
 
 942.211
 
-2. L’arrêté du Conseil fédéral du 24 juillet 195135 concernant le transfert sur
-l’impôt sur le chiffre d’affaires est modifié comme il suit:
+2. L’arrêté du Conseil fédéral du 24 juillet 195137 concernant le transfert sur l’impôt
+sur le chiffre d’affaires est modifié comme il suit:
 Titre
 ...
 Art. 1
@@ -732,14 +742,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1979.
 
-Dispositions transitoires de la modification du 21 janvier 200436
-Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,37 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
+Dispositions transitoires de la modification du 21 janvier 200438
+Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,39 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
 vitrine que dans la publicité, être indiquées séparément et de manière aisément
 lisible.
 
-35
-36
 37
+38
+39
 
 [RO 1951 706]
 RO 2004 827
