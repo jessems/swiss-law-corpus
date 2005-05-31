@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/16"
 title: "Ordinanza del 7 dicembre 1998 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/16/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-16-20040101-it-pdf-a.pdf"
+version: "2005-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/16/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-16-20050601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,15 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 7 dicembre 1998 (Stato 22 dicembre 2003)
+del 7 dicembre 1998 (Stato 17 maggio 2005)
 
 Il Consiglio federale svizzero,
-visti gli articoli 21 capoverso 2, 60 capoverso 4, 63, 64 capoverso 2 e 65 capoverso 2
-della legge federale del 29 aprile 19981 sull’agricoltura (legge sull'agricoltura),
+visti gli articoli 21 capoverso 2, 60 capoverso 4, 63, 64 capoverso 2,
+65 capoverso 2 e 177 della legge federale del 29 aprile 19981 sull’agricoltura (legge
+sull’agricoltura);
+visto l’articolo 21 della legge del 9 ottobre 19922 sulle derrate alimentari (LDerr);
+visto l’allegato 7 dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera e
+la Comunità europea sul commercio di prodotti agricoli,4
 ordina:
 
 Sezione 1: Impianti viticoli
@@ -30,6 +34,7 @@ Superficie viticola
 1 Per superficie viticola s’intende la superficie piantata e coltivata uniformemente a
 
 vigneto.
+
 2 La superficie è considerata coltivata uniformemente se lo spazio per ogni ceppo è
 
 di 3 m2 al massimo; in casi particolari, quali per esempio la forte declività o le
@@ -41,6 +46,7 @@ Nuovi impianti
 1 Per nuovo impianto si intende l’impianto di vigneti su una superficie che non è
 
 stata coltivata a vite da più di dieci anni.
+
 2 I nuovi impianti per la produzione commerciale di vino sono autorizzati soltanto su
 
 terreni dei quali è provata l’idoneità alla viticoltura. Al riguardo occorre considerare:
@@ -60,6 +66,23 @@ d.
 
 la natura del suolo;
 
+RU 1999 86
+1
+RS 910.1
+2
+RS 817.0
+3
+RS 0.916.026.81
+4
+Par. 2 e 3 introdotti dal n. I dell'O del 13 apr. 2005, in vigore dal 1° giu. 2005
+(RU 2005 2159).
+
+1
+
+916.140
+
+Agricoltura
+
 e.
 
 le condizioni idrologiche del suolo;
@@ -74,19 +97,8 @@ tuire l’obbligo dell’autorizzazione con l’obbligo della notifica.
 4 Non abbisognano di autorizzazione i nuovi impianti unici di superficie inferiore a
 
 400 m2 i cui prodotti servono esclusivamente al consumo privato del gestore,
-
-RU 1999 86
-1
-RS 910.1
-
-1
-
-916.140
-
-Agricoltura
-
 sempreché quest’ultimo non possieda né coltivi nessun’altra vigna. Il Cantone può
-nondimeno fissare una superficie più esigua e prevedere l’obbligo di notifica.2
+nondimeno fissare una superficie più esigua e prevedere l’obbligo di notifica.5
 5 Il Cantone disciplina la procedura di autorizzazione e di notifica. Per la procedura
 
 di autorizzazione prevede che siano sentiti i servizi cantonali per la protezione della
@@ -111,7 +123,9 @@ c.
 la sostituzione di singoli ceppi se questa comporta che le iscrizioni nel
 catasto viticolo non siano più veridiche.
 
-2 La notifica della ricostituzione di una superficie viticola deve contenere le informazioni necessarie per l’iscrizione nel catasto viticolo.
+2 La notifica della ricostituzione di una superficie viticola deve contenere le infor-
+
+mazioni necessarie per l’iscrizione nel catasto viticolo.
 3
 
 Ricostituzioni di superfici viticole inferiori a 400 m2, i cui prodotti servono esclusivamente al consumo privato del gestore, non sottostanno all’obbligo di notifica. Il
@@ -127,6 +141,10 @@ Catasto viticolo
 
 una ricostituzione. Esso indica per ognuna di queste superfici:
 a.
+
+5
+
+2
 
 il nome del gestore o del proprietario;
 
@@ -146,6 +164,13 @@ e.
 
 i vitigni e la quota di superficie destinata a ciascuno di essi;
 
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+
+Vino
+
+916.140
+
 f.
 
 le denominazioni consentite per il vino prodotto con uva della superficie viticola;
@@ -161,17 +186,6 @@ rinunciare a registrare superfici viticole piantate secondo l’articolo
 2 capoverso 4.
 
 4 Il catasto viticolo deve essere aggiornato annualmente.
-
-2
-
-2
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4915).
-
-916.140
-
-Vino
 
 Art. 5
 
@@ -230,27 +244,24 @@ d.
 
 la sensibilità alle malattie.
 
-2 Per
-
-i vitigni che servono alla produzione di vini, sono inoltre esaminate le
-proprietà organolettiche dei vini da essi prodotti.
-
-3 L’Ufficio federale emana le disposizioni d’esecuzione.
-
 3
 
 916.140
 
 Agricoltura
 
-Sezione 1a:3 Riconversione di superfici viticole nel 2004-20114
+2 Per i vitigni che servono alla produzione di vini, sono inoltre esaminate le
+proprietà organolettiche dei vini da essi prodotti.
+3 L’Ufficio federale emana le disposizioni d’esecuzione.
+
+Sezione 1a:6 Riconversione di superfici viticole nel 2004–20117
 Art. 7a
 
 Contributi di riconversione
 
 1 Nei limiti del credito disponibile, possono essere accordati contributi a favore della
 
-riconversione di superfici viticole situate in Cantoni che:5
+riconversione di superfici viticole situate in Cantoni che:8
 a.
 
 fissano, per i vitigni estirpati, un limite di almeno 0,1 kg/m2 (0,08 l/m2) inferiore a quello menzionato nell’articolo 14 capoverso 2;
@@ -275,6 +286,7 @@ dell’anno seguente; anche il sovrainnesto è considerato riconversione.
 3 Le superfici viticole interessate devono essere superfici destinate alla produzione
 
 commerciale di vino.
+
 4 Per le superfici viticole inferiori a 500 m2 non viene versato alcun contributo.
 
 Art. 7b
@@ -294,32 +306,29 @@ Declività inferiore al 30 %
 Declività dal 30 al 50 %
 Declività superiore al 50 % e vigneti in zone terrazzate
 
+6
+7
+8
+
+4
+
 20 000.–
 27 500.–
 35 000.–
 
-2 Per vigneti in zone terrazzate si intendono le superfici viticole giusta l’articolo 37
-
-capoverso 2 dell’ordinanza del 7 dicembre 19986 sui pagamenti diretti.
-
-3
-4
-5
-6
-
-4
-
 Introdotta dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1757).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al 31
-dic. 2011 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al 31
-dic. 2011 (RU 2003 4915).
-RS 910.13
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
 
 916.140
 
 Vino
 
+2 Per vigneti in zone terrazzate si intendono le superfici viticole giusta l’articolo 37
+
+capoverso 2 dell’ordinanza del 7 dicembre 19989 sui pagamenti diretti.
 Art. 7d
 
 Ripartizione dei mezzi finanziari disponibili fra i Cantoni
@@ -328,10 +337,10 @@ Ripartizione dei mezzi finanziari disponibili fra i Cantoni
 
 sulla quale in ciascun Cantone nel 2000 sono stati coltivati i vitigni Chasselas e
 Müller-Thurgau.
-2 Se al 15 maggio un Cantone non ha utilizzato la totalità dei mezzi finanziari attri-
 
-buitigli per l’anno seguente, l’Ufficio federale ripartisce la somma restante fra i
-Cantoni che non hanno potuto soddisfare tutte le domande.7
+2 Se al 15 maggio un Cantone non ha utilizzato la totalità dei mezzi finanziari attribuitigli per l’anno seguente, l’Ufficio federale ripartisce la somma restante fra i
+Cantoni che non hanno potuto soddisfare tutte le domande.10
+
 Art. 7e
 
 Domande
@@ -339,7 +348,7 @@ Domande
 1 La domanda dev’essere presentata al Cantone entro il 15 aprile dell’anno prece-
 
 dente la ricostituzione; può essere presentata al più presto alla data fissata dal
-Cantone.8
+Cantone.11
 2 La domanda deve contenere le indicazioni seguenti:
 
 a.
@@ -381,25 +390,22 @@ Considerazione e trattamento delle domande
 1 Le domande sono prese in considerazione secondo l’ordine d’entrata presso il
 
 Cantone e fino a esaurimento del credito annuale disponibile. Fa stato la data del
-timbro postale o del deposito della domanda presso il Cantone.9
+timbro postale o del deposito della domanda presso il Cantone.12
 2 Il giorno in cui il credito si esaurisce, la somma restante è attribuita in funzione
 
 della superficie, in ordine crescente. Se le ultime domande che possono essere prese
-in considerazione riguardano superfici equivalenti, la somma restante è ripartita in
-parti uguali fra tali superfici.
-3 Il Cantone esamina le domande e determina l’importo totale dei contributi per
-
-domanda.
-7
-8
 9
+10
+11
+12
 
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
+RS 910.13
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
 
 5
 
@@ -407,12 +413,16 @@ Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 
 
 Agricoltura
 
+in considerazione riguardano superfici equivalenti, la somma restante è ripartita in
+parti uguali fra tali superfici.
+3 Il Cantone esamina le domande e determina l’importo totale dei contributi per
+
+domanda.
 4I
 
 Cantoni possono statuire che le domande soprannumerarie siano considerate
 come inoltrate per l’anno seguente.
-
-Art. 7g10
+Art. 7g13
 
 Notifica all’Ufficio federale
 
@@ -434,48 +444,56 @@ un conteggio che indichi, per ciascuna superficie viticola, la varietà sostitut
 
 b.
 
-una copia della fattura del vivaista.11
+una copia della fattura del vivaista.14
 
 2 I Cantoni esaminano i documenti forniti e adeguano, se del caso, l’importo dei
 
 contributi.
-Art. 7i12
+Art. 7i15
 
-Versamento dei contributi
+Versamento dei contributi e conteggio
 
-1 L’Ufficio federale versa i contributi agli aventi diritto prima della fine dell’anno
+1 I Cantoni trasmettono all’Ufficio federale, entro il 15 settembre dell’anno della
 
-della riconversione.
-2 I Cantoni trasmettono all’Ufficio federale, prima della fine del mese di settembre
+riconversione, una lista dei contributi da versare comprendente almeno il cognome,
+il nome e l’indirizzo del richiedente, la data della domanda, la superficie interessata,
+la categoria di declività, il vitigno estirpato e la varietà sostitutiva.
 
-dell’anno della ricostituzione, le decisioni definitive e un elenco ricapitolativo indicante almeno il nome del richiedente, la data della domanda, la superficie interessata
-e la categoria di declività, il vitigno estirpato e la varietà sostitutiva.
-Art. 7j13
+2 L’Ufficio federale versa al Cantone la somma dei contributi richiesti.
+3 Il Cantone versa i contributi agli aventi diritto entro il 31 dicembre dell’anno della
+
+riconversione.
+
+4 Il Cantone trasmette all’Ufficio federale, entro il 1° marzo dell’anno successivo
+
+all’anno della riconversione, il conteggio finale corredato delle liste dei pagamenti.
+
+5 I contributi che non hanno potuto essere versati vengono rimborsati all’Ufficio
+federale.
+
+13
+14
+15
+
+6
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
+Nuovo testo giusta il n. I dell'O del 13 apr. 2005, in vigore dal 1° giu. 2005
+fino al 31 dic. 2011 (RU 2005 2159).
+
+916.140
+
+Vino
+
+Art. 7j16
 
 Sorveglianza
 
 L’Ufficio federale può effettuare controlli presso gli aventi diritto in qualsiasi
 momento. Esso avverte anticipatamente il Cantone.
-
-10
-11
-12
-13
-
-6
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al
-31 dic. 2011 (RU 2003 4915).
-
-916.140
-
-Vino
 
 Sezione 2: Controllo della vendemmia
 Art. 8
@@ -512,7 +530,9 @@ f.
 il tenore naturale in zucchero.
 
 3 Il tenore naturale in zucchero deve essere determinato, prima della trasformazione,
-mediante un rifrattometro ammesso dall’Ufficio federale di metrologia.
+
+mediante un rifrattometro ammesso dall’Ufficio federale di metrologia e di accreditamento17.
+
 4 I Cantoni disciplinano e sorvegliano il controllo della vendemmia. La Confedera-
 
 zione assume, a dipendenza della capacità finanziaria del Cantone, dal 60 all’80 per
@@ -523,15 +543,41 @@ Notifica e rapporto
 
 1 I Cantoni notificano all’Ufficio federale entro la fine di novembre i dati statistici
 
-secondo l’ordinanza del 30 giugno 199314 sull’esecuzione di rilevazioni statistiche
+secondo l’ordinanza del 30 giugno 199318 sull’esecuzione di rilevazioni statistiche
 federali.
 2 L’Ufficio federale pubblica annualmente un rapporto sul volume e la qualità del
 
 raccolto secondo i Cantoni e i principali vitigni.
 
+16
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+fino al 31 dic. 2011 (RU 2003 4915).
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
+RS 431.012.1
+
+7
+
+916.140
+
+Agricoltura
+
 Sezione 3: Designazione e classificazione
-Art. 1015
-Art. 1116
+Art. 1019
+
+Diciture tradizionali
+
+1 Le diciture tradizionali svizzere menzionate nell’allegato possono essere utilizzate
+
+per designare e presentare vini originari della Svizzera soltanto nel rispetto delle loro
+definizioni.
+
+2 Esse sono protette contro qualsiasi usurpazione, imitazione, evocazione o traduzione, anche quando la dicitura tradizionale protetta è accompagnata da un’espressione
+come «genere», «tipo», «metodo», «imitazione», «marchio» o da espressioni analoghe.
+
+Art. 1120
 
 Denominazione d’origine controllata
 
@@ -540,23 +586,8 @@ Denominazione d’origine controllata
 qualità che:
 a.
 
-14
-15
-16
-
 provengono da un’area determinata geograficamente quale un Cantone, una
 regione, un Comune, una località, uno château o un podere;
-
-RS 431.012.1
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4915).
-
-7
-
-916.140
-
-Agricoltura
 
 b.
 
@@ -579,9 +610,9 @@ almeno i criteri seguenti:
 raccolte nell’area geografica interessata che adempiono i requisiti stabiliti per la
 categoria 1.
 3 I Cantoni interessati possono estendere oltre i confini cantonali una denominazione
-
 d’origine controllata, qualora la superficie viticola costituisca un’entità geografica
 ben determinata.
+
 Art. 12
 
 Denominazione di provenienza
@@ -589,6 +620,21 @@ Denominazione di provenienza
 1 La denominazione di provenienza designa uve, mosti d’uva o vini di una determi-
 
 nata regione geografica. Come denominazione di provenienza può essere utilizzato il
+
+19
+20
+
+8
+
+Abrogato dal n. I dell’O del 26 nov. 2003 (RU 2003 4915). Nuovo testo giusta il n. I
+dell'O del 13 apr. 2005, in vigore dal 1° giu. 2005 (RU 2005 2159).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+
+916.140
+
+Vino
+
 nome di un Paese o di parte di esso, di dimensioni maggiori di quella di un Cantone,
 oppure un’indicazione tradizionale che si riferisce a una regione geografica.
 2 I prodotti con denominazione di provenienza possono derivare soltanto da uve
@@ -605,24 +651,14 @@ Registrazione
 
 1 I Cantoni allestiscono un elenco delle loro denominazioni d’origine controllata e di
 
-provenienza. Lo trasmettono all’Ufficio federale.17
+provenienza. Lo trasmettono all’Ufficio federale.21
+
 2 L’Ufficio federale allestisce un elenco delle denominazioni dei vini protette della
+
 Svizzera e lo pubblica periodicamente.
-
-17
-
-8
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4915).
-
-916.140
-
-Vino
+Art. 1422
 
 Classificazione
-
-Art. 1418
 
 1 Le partite d’uva sono classificate in tre categorie:
 
@@ -676,13 +712,27 @@ l/m2 (vino)
 
 0,96
 
-4 I Cantoni possono stabilire valori di resa inferiori per la categoria 1 e limitare le
+21
+22
 
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+
+9
+
+916.140
+
+Agricoltura
+
+4 I Cantoni possono stabilire valori di resa inferiori per la categoria 1 e limitare le
 rese per superficie anche per le categorie 2 e 3.
 5 In caso di limitazione della resa secondo il peso dell’uva, i Cantoni possono preve-
 
 dere una tolleranza del cinque per cento al massimo. Il quantitativo che rientra nel
 margine di tolleranza deve essere declassato, conformemente all’articolo 16.
+
 6 I Cantoni pubblicano le loro norme in materia di classificazione prima del raccolto.
 
 Art. 15
@@ -692,23 +742,12 @@ Trattamento separato secondo le qualità
 1 Uve, mosti d’uva e vini devono essere vendemmiati, lavorati e messi in cantina
 
 separatamente secondo le denominazioni e le categorie.
-2 Sono salve le disposizioni dell’ordinanza del 1° marzo 199519 sulle derrate alimen-
+
+2 Sono salve le disposizioni dell’ordinanza del 1° marzo 199523 sulle derrate alimen-
 
 tari.
 
-18
-19
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4915).
-RS 817.02
-
-9
-
-916.140
 Art. 16
-
-Agricoltura
 
 Declassamento
 
@@ -719,7 +758,9 @@ classificati in una categoria inferiore.
 Sezione 4: Certificazione della qualità per l’esportazione
 Art. 17
 1 L’Ufficio federale è competente per certificare la qualità di mosti d’uva, succhi
+
 d’uva e vini destinati all’esportazione.
+
 2 Esso disciplina la procedura e i metodi di analisi e certificazione della qualità dei vini.
 
 Sezione 5: Importazione
@@ -728,9 +769,15 @@ Art. 18
 Eccezioni all’obbligo del permesso d’importazione
 
 Non abbisognano del permesso generale di importazione:
+
+23
+24
+
+10
+
 a.
 
-... 20
+... 24
 
 b.
 
@@ -741,11 +788,18 @@ c.
 
 le importazioni provenienti dai propri vigneti secondo l’articolo 22;
 
+RS 817.02
+Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
+
+Vino
+
+916.140
+
 d.
 
 le importazioni di vini dolci, di specialità e di mistelle della voce di tariffa
 2204.2150, escluso il Porto, nell’ambito del contingente preferenziale
-n. 115.21
+n. 115.25
 
 Art. 19
 
@@ -757,20 +811,6 @@ I vini naturali rossi e bianchi delle voci di tariffa 2204.2121, 2131, 2141, 292
 tariffa 0806.1021 possono essere importati, in tutti i tipi di traffico escluso quello di
 deposito, all’aliquota di dazio del contingente (ADC) e senza permesso generale
 d’importazione per il fabbisogno privato e per un quantitativo inferiore a 20 kg lordi.
-
-20
-21
-
-10
-
-Abrogata dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
-Introdotta dal n. I dell’O dell’8 mar. 2002 (RU 2002 1097). Nuovo testo giusta il n. I
-dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4915).
-
-916.140
-
-Vino
-
 Art. 20
 
 Condizioni speciali per l’assegnazione di quote del contingente
@@ -786,7 +826,7 @@ effettuano l’importazione a titolo commerciale; e
 b.
 
 adempiono gli obblighi secondo l’articolo 68 della legge del 29 aprile 1998
-sull’agricoltura e dell’ordinanza del 28 maggio 199722 sul controllo del
+sull’agricoltura e dell’ordinanza del 28 maggio 199726 sul controllo del
 commercio dei vini.
 
 2 Le quote del contingente doganale per il «contingent particulier» sono assegnate
@@ -811,10 +851,25 @@ di accettazione delle dichiarazioni doganali.
 2 Si rinuncia a disciplinare la ripartizione del contingente per il succo d’uva.
 3 Le quote del contingente doganale per il «contingent particulier» pari a 10 000 hl
 
-l’anno sono assegnate secondo il protocollo franco-svizzero dell’11 giugno 196523
+l’anno sono assegnate secondo il protocollo franco-svizzero dell’11 giugno 196527
 concernente l’amministrazione di vini francesi destinati alla clientela particolare
 svizzera. Le importazioni non sono computate nel contingente doganale.
+
+25
+26
+27
+
+Introdotta dal n. I dell’O dell’8 mar. 2002 (RU 2002 1097). Nuovo testo giusta il n. I
+dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4915).
+RS 916.146
+RS 0.946.293.492.1
+
+11
+
+916.140
 Art. 22
+
+Agricoltura
 
 Importazioni provenienti dai propri vigneti
 
@@ -833,61 +888,229 @@ competente.
 
 2 Le importazioni non sono computate nel contingente doganale.
 
-Art. 2324
+Art. 2328
 
-22
-23
-24
-
-RS 916.146
-RS 0.946.293.492.1
-Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1097).
-
-11
-
-916.140
-
-Agricoltura
-
-Sezione 6: ... 25
+Sezione 6: ... 29
 Art. 24
 
 Sezione 7: Disposizioni finali
-Art. 25
+Art. 2530
 
 Esecuzione
 
-L’Ufficio federale esegue la presente ordinanza, nella misura in cui altre autorità non
-siano state incaricate della sua esecuzione.
-Art. 2626
+1 L’Ufficio federale esegue la presente ordinanza fatto salvo il capoverso 2.
+2 Gli
+
+organi cantonali di controllo delle derrate alimentari eseguono gli
+articoli 10–12 della presente ordinanza conformemente alla legislazione sulle derrate
+alimentari.
+Art. 2631
 
 Disposizioni transitorie relative alla modifica del 26 settembre 2003
 
 1 I Cantoni devono abrogare le disposizioni relative alle denominazioni d’origine
 
 entro il 1° gennaio 2008.
+
 2 Le
 
 disposizioni particolari stabilite negli articoli 7a–7j della modifica del
-28 maggio 200327 dell’ordinanza del 7 dicembre 1998 sul vino sono applicabili alle
+28 maggio 200332 dell’ordinanza del 7 dicembre 1998 sul vino sono applicabili alle
 riconversioni del 2004.
-Art. 2728
 
+28
+29
+30
+31
+32
+
+12
+
+Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1097).
+Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
+Nuovo testo giusta il n. I dell'O del 13 apr. 2005, in vigore dal 1° giu. 2005
+(RU 2005 2159).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+RU 2003 1757
+
+916.140
+
+Vino
+
+Art. 26a33
+
+Disposizione transitoria della modifica del 13 aprile 2005
+
+I vini svizzeri prodotti prima della vendemmia 2005 possono essere elaborati ed
+etichettati secondo il diritto previgente. Possono essere consegnati ai consumatori
+fino ad esaurimento delle scorte.
+Art. 2734
 Art. 28
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-25
-26
-27
-28
+33
+34
 
-12
+Introdotto dal n. I dell'O del 13 apr. 2005, in vigore dal 1° giu. 2005 (RU 2005 2159).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
 
-Abrogata dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4915).
-RU 2003 1757
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4915).
+13
+
+916.140
+
+Agricoltura
+
+Allegato35
+(art. 10)
+
+Diciture tradizionali svizzere
+Diciture
+
+Definizioni
+
+Auslese/Sélection/
+Selezione
+
+Denominazione per un vino di categoria 1 definita
+dalla legislazione cantonale.
+
+Beerenauslese/Sélection
+de grains nobles
+
+Vino di categoria 1 elaborato con uve colpite da
+marciume nobile. Il tenore naturale minimo di
+zucchero è fissato dai Cantoni. Esso è di almeno
+26,0 % Brix (110 °Oe).
+L’arricchimento e la concentrazione sono vietati.
+
+Beerli/Beerliwein
+
+Vino rosso di categoria 1 vinificato senza i raspi.
+
+Château/Castello/Schloss
+
+Denominazione per un vino di categoria 1 definita
+dalla legislazione cantonale.
+
+Eiswein/Vin de glace
+
+Vino di categoria 1 ottenuto da uve gelate sulla pianta
+al momento della raccolta e pressate prima del loro
+disgelo. La vendemmia deve essere effettuata a una
+temperatura inferiore o uguale a –7 °C.
+L’arricchimento e la concentrazione sono vietati.
+Almeno 15 % di volume di alcol potenziale, ossia
+almeno 25,3 % Brix (110 °Oe).
+
+Federweiss/Weissherbst
+
+Vino di categoria 1 della Svizzera tedesca ottenuto da
+uve di vitigni rossi pressate prima o all’inizio della
+fermentazione.
+
+Flétri, flétri sur souche
+
+Vino dolce di categoria 1 ottenuto da uve appassite
+sulla pianta, di tenore pari almeno a 13 % di volume
+di alcol potenziale, non arricchito con alcol, zucchero
+o succo d’uva concentrato, contenente ancora dello
+zucchero residuo dopo la fermentazione normale.
+L’arricchimento e la concentrazione sono vietati.
+Le denominazioni mezzo appassito, semiappassito,
+ecc. sono vietate.
+
+Gletscherwein/
+Vin des Glaciers
+
+Vino bianco di categoria 1 prodotto in Vallese,
+affinato nella Valle d’Anniviers secondo la tradizione
+locale, elaborato con vini di uno o più vitigni, di
+diverse annate e con tendenza all’ossidazione.
+
+35
+
+14
+
+Introdotto dal n. II dell'O del 13 apr. 2005, in vigore dal 1° giu. 2005 (RU 2005 2159).
+
+916.140
+
+Vino
+
+Diciture
+
+Definizioni
+
+Oeil-de-Perdrix
+
+Vino rosato di categoria 1 ottenuto da uve indigene
+del vitigno Pinot nero.
+
+Passerillé/Strohwein/
+Sforzato
+
+Vino di categoria 1 elaborato a partire da uve bianche
+o rosse essiccate su paglia, graticci, in cassette o
+applicando altri metodi appropriati. L’arricchimento e
+la concentrazione sono vietati.
+
+Pressé doux/Süssdruck
+
+Vino rosato elaborato a partire da uve rosse pressate
+prima o durante la fase iniziale della fermentazione.
+
+Primeur/Novello/
+Vin nouveau
+
+Vino vinificato e imbottigliato prima della fine
+dell’anno di vendemmia.
+
+Riserva
+
+Vino ticinese di categoria 1 messo in commercio dopo
+un periodo d’invecchiamento di almeno 18 mesi a
+partire dal 1° ottobre dell’anno di vendemmia.
+
+Spätlese/Vendange tardive/ Vino di categoria 1 ottenuto da uve raccolte al più
+Vendemmia tardiva
+presto 7 giorni dopo la data di vendemmia abituale per
+la denominazione e per il vitigno considerati e
+prodotto secondo i criteri qualitativi definiti nelle
+legislazioni cantonali. Il tenore naturale di zucchero
+deve essere superiore alla media annuale.
+Sur lie(s)/auf der Hefe
+ausgebaut
+
+Vino affinato sulle fecce almeno per un inverno.
+
+Trockenbeerenauslese
+
+Vino di categoria 1, costituito da uve appassite sulla
+pianta, raccolte e vinificate secondo la tradizione nella
+Svizzera tedesca. Tenore naturale di almeno 34,3 %
+Brix (150 °Oe). L’arricchimento e la concentrazione
+sono vietati.
+
+Village(s)
+
+Denominazione per un vino di categoria 1 definita
+dalla legislazione cantonale.
+
+Vin doux naturel
+
+Sinonimo di un vino liquoroso che corrisponde a una
+definizione cantonale precisa in materia di limitazione
+della produzione e del tenore di zucchero.
+L’arricchimento e la concentrazione sono vietati.
+
+15
+
+916.140
+
+16
+
+Agricoltura
