@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convention internationale du 15 décembre 1997 pour la répression des attentats terroristes à l'explosif"
 lang: "fr"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20031023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20031023-fr-pdf-a.pdf"
+version: "2005-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20050607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20050607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 18 mai 2004)
+(Etat le 14 juin 2005)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -44,7 +44,7 @@ de manière adéquate de ce type d’attentat,
 
 RO 2004 2521; FF 2002 5014
 1
-Art. 1 al. 1 let. b de l'AF du 12 mars 2003 (RO 2004 2519).
+Art. 1 al. 1 let. b de l’AF du 12 mars 2003 (RO 2004 2519).
 2
 RS 0.120
 
@@ -150,8 +150,7 @@ Art. 4
 Chaque Etat partie prend les mesures qui peuvent être nécessaires pour:
 a)
 
-qualifier d’infraction pénale au regard de son droit interne les infractions
-visées à l’art. 2 de la présente Convention;
+qualifier d’infraction pénale au regard de son droit interne les infractions visées à l’art. 2 de la présente Convention;
 
 b)
 
@@ -198,8 +197,7 @@ territoire; ou
 
 d)
 
-l’infraction est commise avec pour objectif de contraindre ledit Etat à
-accomplir un acte quelconque ou à s’en abstenir; ou
+l’infraction est commise avec pour objectif de contraindre ledit Etat à accomplir un acte quelconque ou à s’en abstenir; ou
 
 e)
 
@@ -207,8 +205,8 @@ l’infraction est commise à bord d’un aéronef exploité par le gouvernement
 dudit Etat.
 
 3. Lors de la ratification, de l’acceptation ou de l’approbation de la présente Convention ou de l’adhésion à celle-ci, chaque Etat partie informe le Secrétaire général de
-l’Organisation des Nations Unies de la compétence qu’il a établie en vertu de sa législation interne conformément au par. 2 du présent article. En cas de modification,
-l’Etat partie concerné en informe immédiatement le Secrétaire général.
+l’Organisation des Nations Unies de la compétence qu’il a établie en vertu de sa
+législation interne conformément au par. 2 du présent article. En cas de modification, l’Etat partie concerné en informe immédiatement le Secrétaire général.
 4
 
 Répression des attentats terroristes à l'explosif
@@ -312,8 +310,7 @@ du présent article en conformité avec tout traité ou accord d’entraide judi
 peut exister entre eux. En l’absence d’un tel traité ou accord, les Etats parties
 s’accordent cette entraide en conformité avec leur législation interne.
 Art. 11
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties,
-aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
 ou d’entraide judiciaire fondée sur une telle infraction ne peut être refusée pour la
 seule raison qu’elle concerne une infraction politique, une infraction connexe à une
 infraction politique, ou une infraction inspirée par des mobiles politiques.
@@ -336,8 +333,7 @@ de cause; et
 
 b)
 
-les autorités compétentes des deux Etats concernés y consentent, sous
-réserve des conditions qu’ils peuvent juger appropriées.
+les autorités compétentes des deux Etats concernés y consentent, sous réserve des conditions qu’ils peuvent juger appropriées.
 
 2. Aux fins du présent article:
 a)
@@ -358,8 +354,7 @@ que les autorités compétentes des deux Etats auront autrement décidé;
 
 c)
 
-l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir
-duquel le transfert est effectué qu’il engage une procédure d’extradition
+l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir duquel le transfert est effectué qu’il engage une procédure d’extradition
 concernant l’intéressé;
 
 d)
@@ -422,10 +417,8 @@ Art. 18
 Aucune disposition de la présente Convention n’habilite un Etat partie à exercer sur
 le territoire d’un autre Etat partie une compétence ou des fonctions qui sont exclusivement réservées aux autorités de cet autre Etat partie par son droit interne.
 Art. 19
-1. Aucune disposition de la présente Convention ne modifie les autres droits,
-obligations et responsabilités qui découlent pour les Etats et les individus du droit
-international, en particulier les buts et principes de la Charte des Nations Unies, et
-du droit international humanitaire.
+1. Aucune disposition de la présente Convention ne modifie les autres droits, obligations et responsabilités qui découlent pour les Etats et les individus du droit international, en particulier les buts et principes de la Charte des Nations Unies, et du droit
+international humanitaire.
 2. Les activités des forces armées en période de conflit armé, au sens donné à ces
 termes en droit international humanitaire, qui sont régies par ce droit ne sont pas régies par la présente Convention, et les activités menées par les forces armées d’un
 Etat dans l’exercice de leurs fonctions officielles, en tant qu’elles sont régies par
@@ -458,8 +451,7 @@ York.
 2. La présente Convention sera ratifiée, acceptée ou approuvée. Les instruments de
 ratification, d’acceptation ou d’approbation seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 3. La présente Convention est ouverte à l’adhésion de tout Etat. Les instruments
-d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des
-Nations Unies.
+d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 22
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date de
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtdeuxième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -483,7 +475,7 @@ Répression des attentats terroristes à l'explosif
 
 0.353.21
 
-En foi de quoi les soussignés, dûment autorisés à cet effet par leurs gouvernements
+En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé la présente Convention, qui a été ouverte à la signature au Siège
 de l’Organisation des Nations Unies à New York, le 12 janvier 1998.
 (Suivent les signatures)
@@ -494,7 +486,7 @@ de l’Organisation des Nations Unies à New York, le 12 janvier 1998.
 
 Extradition
 
-Champ d’application de la convention le 5 mars 2004
+Champ d’application le 7 juin 2005
 Etats parties
 
 Ratification
@@ -505,12 +497,17 @@ Afrique du Sud
 Albanie
 Algérie*
 Allemagne* **
+Andorre
 Argentine
+Arménie
 Australie* **
 Autriche**
 Azerbaïdjan
+Bahreïn*
+Bangladesh
 Barbade
 Bélarus
+Belgique*
 Belize
 Bénin
 Bolivie*
@@ -520,6 +517,7 @@ Brésil*
 Brunéi
 Bulgarie
 Burkina Faso
+Cameroun
 Canada* **
 Cap-Vert
 Chili*
@@ -527,34 +525,33 @@ Chine*
 Hong Kong
 Macao
 Chypre*
+Colombie*
 Comores
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
+Croatie
 Cuba*
-Danemark* ** a
-El Salvador*
-Espagne* **
-Estonie*
-Etats-Unis* **
-Ethiopie*
-Finlande**
-France* **
-Ghana
-Grèce
-Grenade
-Guatemala
+Danemark* **
+Djibouti
+Dominique
 
 24 septembre
 1er mai
 22 janvier
 8 novembre
 23 avril
+23 septembre
 25 septembre
+16 mars
 9 août
 6 septembre
 2 avril
+21 septembre
+20 mai
 18 septembre
 1er octobre
+20 mai
 14 novembre
 31 juillet
 22 janvier
@@ -564,6 +561,7 @@ Guatemala
 14 mars
 12 février
 1er octobre
+21 mars
 3 avril
 10 mai
 10 novembre
@@ -571,22 +569,16 @@ Guatemala
 13 novembre
 13 novembre
 24 janvier
+14 septembre
 25 septembre
+17 février
 20 septembre
 13 mars
+2 juin
 15 novembre
 31 août
-15 mai
-30 avril
-10 avril
-26 juin
-16 avril
-28 mai
-19 août
-6 septembre
-27 mai
-13 décembre
-12 février
+1er juin
+24 septembre
 
 12
 
@@ -597,12 +589,17 @@ Entrée en vigueur
 2002 A
 2001
 2003
+2004 A
 2003
+2004 A
 2002 A
 2000
 2001 A
+2004 A
+2005 A
 2002 A
 2001
+2005
 2001 A
 2003 A
 2002 A
@@ -612,6 +609,7 @@ Entrée en vigueur
 2002 A
 2002 A
 2003 A
+2005 A
 2002
 2002 A
 2001 A
@@ -619,34 +617,33 @@ Entrée en vigueur
 2001
 2001
 2001
+2004 A
 2003
+2004
 2001
 2002
+2005 A
 2001 A
 2001
-2003 A
-1999
-2002
-2002
-2003 A
-2002
-1999
-2002 A
-2003
-2001 A
-2002 A
+2004 A
+2004 A
 
 24 octobre
 31 mai
 21 février
 8 décembre
 23 mai
+23 octobre
 25 octobre
+15 avril
 8 septembre
 23 mai
 23 mai
+21 octobre
+19 juin
 18 octobre
 31 octobre
+19 juin
 14 décembre
 30 août
 21 février
@@ -656,6 +653,7 @@ Entrée en vigueur
 13 avril
 14 mars
 31 octobre
+20 avril
 3 mai
 9 juin
 10 décembre
@@ -663,66 +661,60 @@ Entrée en vigueur
 13 décembre
 13 décembre
 23 mai
+14 octobre
 25 octobre
+18 mars
 20 octobre
 12 avril
+2 juillet
 15 décembre
 30 septembre
-14 juin
-23 mai
-10 mai
-26 juillet
-16 mai
-27 juin
-23 mai
-6 octobre
-26 juin
-12 janvier
-14 mars
+1er juillet
+24 octobre
 
 2003
 2003
 2002
 2001
 2003
+2004
+2003
+2004
+2002
+2001
+2001
+2004
+2005
+2002
+2001
+2005
+2001
 2003
 2002
-2001
-2001
-2002
-2001
-2001
-2003
-2002
-2003
-2001
-2002
-2002
-2002
-2003
-2002
-2002
-2001
-2001
-2001
-2001
-2001
-2003
-2001
-2002
-2001
-2001
 2003
 2001
 2002
 2002
+2002
 2003
+2005
+2002
 2002
 2001
-2002
+2001
+2001
+2001
+2001
+2004
 2003
+2004
+2001
 2002
-2002
+2005
+2001
+2001
+2004
+2004
 
 0.353.21
 
@@ -733,6 +725,19 @@ Etats parties
 Ratification
 Adhésion (A)
 
+El Salvador*
+Espagne* **
+Estonie*
+Etats-Unis* **
+Ethiopie*
+Finlande**
+France* **
+Gabon
+Géorgie
+Ghana
+Grèce
+Grenade
+Guatemala
 Guinée
 Guinée équatoriale
 Honduras
@@ -745,12 +750,15 @@ Japon**
 Kazakhstan
 Kenya
 Kirghizistan
+Koweït*
 Laos*
 Lesotho
 Lettonie
 Libéria
 Libye
 Liechtenstein
+Luxembourg
+Macédoine
 Madagascar
 Malaisie*
 Malawi
@@ -762,23 +770,20 @@ Maurice
 Mauritanie
 Mexique
 Micronésie
-Moldova* **
-Monaco*
-Mongolie
-Mozambique*
-Myanmar*
-Nicaragua
-Norvège
-Nouvelle-Zélande** b
-Ouganda
-Ouzbékistan
-Pakistan*
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Pays-Bas* ** c
-Pérou
 
+15 mai
+30 avril
+10 avril
+26 juin
+16 avril
+28 mai
+19 août
+10 mars
+18 février
+6 septembre
+27 mai
+13 décembre
+12 février
 7 septembre
 7 février
 25 mars
@@ -791,12 +796,15 @@ Pérou
 6 novembre
 16 novembre
 1er mai
+19 avril
 22 août
 12 novembre
 25 novembre
 5 mars
 22 septembre
 26 novembre
+6 février
+30 août
 24 septembre
 24 septembre
 11 août
@@ -808,25 +816,22 @@ Pérou
 30 avril
 20 janvier
 23 septembre
-10 octobre
-6 septembre
-7 septembre
-14 janvier
-12 novembre
-17 janvier
-20 septembre
-4 novembre
-5 novembre
-30 novembre
-13 août
-14 novembre
-5 mars
-30 septembre
-7 février
-10 novembre
 
 Entrée en vigueur
 
+2003 A
+1999
+2002
+2002
+2003 A
+2002
+1999
+2005 A
+2004 A
+2002 A
+2003
+2001 A
+2002 A
 2000 A
 2003 A
 2003 A
@@ -839,12 +844,15 @@ Entrée en vigueur
 2002 A
 2001 A
 2001 A
+2004 A
 2002 A
 2001 A
 2002 A
 2003 A
 2000 A
 2002 A
+2004
+2004
 2003
 2003 A
 2003 A
@@ -856,23 +864,20 @@ Entrée en vigueur
 2003 A
 2003 A
 2002 A
-2002 A
-2001
-2000 A
-2003 A
-2001 A
-2003 A
-1999
-2002 A
-2003
-1998
-2002 A
-2001 A
-1999
-2003 A
-2002
-2001 A
 
+14 juin
+23 mai
+10 mai
+26 juillet
+16 mai
+27 juin
+23 mai
+9 avril
+19 mars
+6 octobre
+26 juin
+12 janvier
+14 mars
 23 mai
 9 mars
 24 avril
@@ -885,12 +890,15 @@ Entrée en vigueur
 6 décembre
 16 décembre
 31 mai
+19 mai
 21 septembre
 12 décembre
 25 décembre
 4 avril
 23 mai
 26 décembre
+7 mars
+29 septembre
 24 octobre
 24 octobre
 10 septembre
@@ -902,23 +910,20 @@ Entrée en vigueur
 30 mai
 19 février
 23 octobre
-9 novembre
-6 octobre
-23 mai
-13 février
-12 décembre
-16 février
-23 mai
-4 décembre
-5 décembre
-23 mai
-12 septembre
-14 décembre
-23 mai
-30 octobre
-9 mars
-10 décembre
 
+2003
+2001
+2002
+2002
+2003
+2002
+2001
+2005
+2004
+2002
+2003
+2002
+2002
 2001
 2003
 2003
@@ -931,12 +936,15 @@ Entrée en vigueur
 2002
 2001
 2001
+2004
 2002
 2001
 2002
 2003
 2001
 2002
+2004
+2004
 2003
 2003
 2003
@@ -948,22 +956,6 @@ Entrée en vigueur
 2003
 2003
 2002
-2002
-2001
-2001
-2003
-2001
-2003
-2001
-2002
-2003
-2001
-2002
-2001
-2001
-2003
-2002
-2001
 13
 
 0.353.21
@@ -975,9 +967,30 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Moldova* **
+Monaco*
+Mongolie
+Mozambique*
+Myanmar*
+Nicaragua
+Niger
+Norvège
+Nouvelle-Zélande**
+Ouganda
+Ouzbékistan
+Pakistan*
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* **
+Aruba*
+Pérou
 Philippines
+Pologne**
 Portugal*
 République tchèque
+Roumanie
 Royaume-Uni**
 Russie
 Rwanda
@@ -999,16 +1012,31 @@ Tanzanie
 Togo
 Tonga
 Trinité-et-Tobago
-Turkménistan
-Turquie*
-Ukraine*
-Uruguay*
-Venezuela*
-Yémen
 
+10 octobre
+6 septembre
+7 septembre
+14 janvier
+12 novembre
+17 janvier
+26 octobre
+20 septembre
+4 novembre
+5 novembre
+30 novembre
+13 août
+14 novembre
+5 mars
+30 septembre
+22 septembre
+7 février
+8 février
+10 novembre
 7 janvier
+3 février
 10 novembre
 6 septembre
+29 juillet
 7 mars
 8 mai
 13 mai
@@ -1030,27 +1058,35 @@ Yémen
 10 mars
 9 décembre
 2 avril
-25 juin
-30 mai
-26 mars
-10 novembre
-23 septembre
-23 avril
-
-*
-**
-
-a
-b
-c
 
 14
 
 Entrée en vigueur
 
+2002 A
+2001
+2000 A
+2003 A
+2001 A
+2003 A
+2004 A
+1999
+2002 A
+2003
+1998
+2002 A
+2001 A
+1999
+2003 A
+2004 A
+2002
+2005
+2001 A
+2004
 2004
 2001
 2000
+2004
 2001
 2001
 2002 A
@@ -1071,17 +1107,32 @@ Entrée en vigueur
 2003 A
 2003
 2002 A
-2001 A
-1999
-2002
-2002 A
-2001
-2003
 2001 A
 
+9 novembre
+6 octobre
+23 mai
+13 février
+12 décembre
+16 février
+25 novembre
+23 mai
+4 décembre
+5 décembre
+23 mai
+12 septembre
+14 décembre
+23 mai
+30 octobre
+22 octobre
+9 mars
+8 février
+10 décembre
 6 février
+4 mars
 10 décembre
 23 mai
+28 septembre
 23 mai
 7 juin
 12 juin
@@ -1103,6 +1154,92 @@ Entrée en vigueur
 9 avril
 8 janvier
 23 mai
+
+2002
+2001
+2001
+2003
+2001
+2003
+2004
+2001
+2002
+2003
+2001
+2002
+2001
+2001
+2003
+2004
+2002
+2005
+2001
+2004
+2004
+2001
+2001
+2004
+2001
+2001
+2002
+2001
+2002
+2003
+2003
+2003
+2003
+2001
+2003
+2001
+2001
+2001
+2003
+2003
+2002
+2003
+2003
+2003
+2001
+
+0.353.21
+
+Répression des attentats terroristes à l'explosif
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tunisie*
+Turkménistan
+Turquie*
+Ukraine*
+Uruguay*
+Venezuela*
+Yémen
+
+22 avril
+25 juin
+30 mai
+26 mars
+10 novembre
+23 septembre
+23 avril
+
+*
+**
+
+Entrée en vigueur
+
+2005 A
+1999
+2002
+2002 A
+2001
+2003
+2001 A
+
+22 mai
 23 mai
 29 juin
 25 avril
@@ -1110,30 +1247,7 @@ Entrée en vigueur
 23 octobre
 23 mai
 
-2004
-2001
-2001
-2001
-2001
-2002
-2001
-2002
-2003
-2003
-2003
-2003
-2001
-2003
-2001
-2001
-2001
-2003
-2003
-2002
-2003
-2003
-2003
-2001
+2005
 2001
 2002
 2002
@@ -1141,12 +1255,17 @@ Entrée en vigueur
 2003
 2001
 
-Réserves et déclarations
-Objections
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas aux îles Féroé et à Groënland.
-La convention ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
+
+15
+
+0.353.21
+
+16
+
+Extradition
