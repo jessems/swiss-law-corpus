@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge"
 lang: "de"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20031023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20031023-de-pdf-a.pdf"
+version: "2005-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20050607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20050607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2003
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 18. Mai 2004)
+(Stand am 14. Juni 2005)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
@@ -486,9 +486,9 @@ Staat in Kraft.
 
 10
 
-0.353.21
-
 Bekämpfung terroristischer Bombenanschläge
+
+0.353.21
 
 Art. 23
 1. Jeder Vertragsstaat kann dieses Übereinkommen durch eine an den Generalsekretär der Vereinten Nationen gerichtete schriftliche Notifikation kündigen.
@@ -500,9 +500,16 @@ französischer, russischer und spanischer Wortlaut gleichermassen verbindlich is
 wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt
 allen Staaten beglaubigte Abschriften.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen, das am 12. Januar 1998 in New York zur Unterzeichnung aufgelegt wurde, unterschrieben.
+
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Übereinkommens am 5. März 2004
+11
+
+0.353.21
+
+Auslieferung
+
+Geltungsbereich am 7. Juni 2005
 Vertragsstaaten
 
 Ratifikation
@@ -513,13 +520,18 @@ In-Kraft-Treten
 Afghanistan
 Albanien
 Algerien*
+Andorra
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
 Äthiopien*
 Australien* **
+Bahrain*
+Bangladesch
 Barbados
 Belarus
+Belgien*
 Belize
 Benin
 Bolivien*
@@ -531,23 +543,48 @@ Bulgarien
 Burkina Faso
 Chile*
 China*
+Hongkong
+Macau
+Costa Rica
+Côte d’Ivoire
+Dänemark* **
+Deutschland* **
+Dominica
+Dschibuti
+El Salvador*
+Estland*
+Finnland**
+Frankreich* **
+Gabun
+Georgien
+Ghana
+Grenada
+Griechenland
 
 24. September 2003 B
 22. Januar
 2002 B
 8. November 2001
+23. September 2004 B
 7. Februar
 2003 B
 25. September 2003
+16. März
+2004 B
 2. April
 2001 B
 16. April
 2003 B
 9. August
 2002 B
+21. September 2004 B
+20. Mai
+2005 B
 18. September 2002 B
 1. Oktober
 2001
+20. Mai
+2005
 14. November 2001 B
 31. Juli
 2003 B
@@ -566,25 +603,63 @@ China*
 2003 B
 10. November 2001 B
 13. November 2001 B
+13. November 2001
+13. November 2001
+20. September 2001
+13. März
+2002
+31. August
+2001
+23. April
+2003
+24. September 2004 B
+1. Juni
+2004 B
+15. Mai
+2003 B
+10. April
+2002
+28. Mai
+2002
+19. August
+1999
+10. März
+2005 B
+18. Februar
+2004 B
+6. September 2002 B
+13. Dezember 2001 B
+27. Mai
+2003
 
 24. Oktober
 2003
 21. Februar
 2002
 8. Dezember 2001
+23. Oktober
+2004
 9. März
 2003
 25. Oktober
 2003
+15. April
+2004
 23. Mai
 2001
 16. Mai
 2003
 8. September 2002
+21. Oktober
+2004
+19. Juni
+2005
 18. Oktober
 2002
 31. Oktober
 2001
+19. Juni
+2005
 14. Dezember 2001
 30. August
 2003
@@ -602,11 +677,43 @@ China*
 2003
 10. Dezember 2001
 13. Dezember 2001
-11
+13. Dezember 2001
+13. Dezember 2001
+20. Oktober
+2001
+12. April
+2002
+30. September 2001
+23. Mai
+2003
+24. Oktober
+2004
+1. Juli
+2004
+14. Juni
+2003
+10. Mai
+2002
+27. Juni
+2002
+23. Mai
+2001
+9. April
+2005
+19. März
+2004
+6. Oktober
+2002
+12. Januar
+2002
+26. Juni
+2003
+
+12
 
 0.353.21
 
-Auslieferung
+Bekämpfung terroristischer Bombenanschläge
 
 Vertragsstaaten
 
@@ -615,19 +722,6 @@ Beitritt (B)
 
 In-Kraft-Treten
 
-Hongkong
-Macau
-Costa Rica
-Côte d’Ivoire
-Dänemark* ** a
-Deutschland* **
-El Salvador*
-Estland*
-Finnland**
-Frankreich* **
-Ghana
-Grenada
-Griechenland
 Guatemala
 Guinea
 Honduras
@@ -637,19 +731,25 @@ Israel* **
 Italien**
 Japan**
 Jemen
+Kamerun
 Kanada* **
 Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kolumbien*
 Komoren
+Korea (Süd-)
+Kroatien
 Kuba*
+Kuwait*
 Laos*
 Lesotho
 Lettland
 Liberia
 Libyen
 Liechtenstein
+Luxemburg
 Madagaskar
 Malawi
 Malaysia*
@@ -659,29 +759,15 @@ Malta
 Marshallinseln
 Mauretanien
 Mauritius
+Mazedonien
 Mexiko
+Mikronesien
+Moldau* **
+Monaco*
+Mongolei
+Mosambik*
+Myanmar*
 
-13. November 2001
-13. November 2001
-20. September 2001
-13. März
-2002
-31. August
-2001
-23. April
-2003
-15. Mai
-2003 B
-10. April
-2002
-28. Mai
-2002
-19. August
-1999
-6. September 2002 B
-13. Dezember 2001 B
-27. Mai
-2003
 12. Februar
 2002 B
 7. September 2000 B
@@ -697,6 +783,8 @@ Mexiko
 16. November 2001
 23. April
 2001 B
+21. März
+2005 B
 3. April
 2002
 10. Mai
@@ -705,8 +793,15 @@ Mexiko
 16. November 2001 B
 1. Mai
 2001 B
+14. September 2004 B
 25. September 2003
+17. Februar
+2004
+2. Juni
+2005 B
 15. November 2001 B
+19. April
+2004 B
 22. August
 2002 B
 12. November 2001 B
@@ -715,6 +810,8 @@ Mexiko
 2003 B
 22. September 2000 B
 26. November 2002 B
+6. Februar
+2004
 24. September 2003
 11. August
 2003 B
@@ -729,32 +826,19 @@ Mexiko
 2003 B
 24. Januar
 2003 B
+30. August
+2004
 20. Januar
 2003 B
+23. September 2002 B
+10. Oktober
+2002 B
+6. September 2001
+7. September 2000 B
+14. Januar
+2003 B
+12. November 2001 B
 
-13. Dezember 2001
-13. Dezember 2001
-20. Oktober
-2001
-12. April
-2002
-30. September 2001
-23. Mai
-2003
-14. Juni
-2003
-10. Mai
-2002
-27. Juni
-2002
-23. Mai
-2001
-6. Oktober
-2002
-12. Januar
-2002
-26. Juni
-2003
 14. März
 2002
 23. Mai
@@ -772,6 +856,8 @@ Mexiko
 16. Dezember 2001
 23. Mai
 2001
+20. April
+2005
 3. Mai
 2002
 9. Juni
@@ -780,9 +866,17 @@ Mexiko
 16. Dezember 2001
 31. Mai
 2001
+14. Oktober
+2004
 25. Oktober
 2003
+18. März
+2004
+2. Juli
+2005
 15. Dezember 2001
+19. Mai
+2004
 21. September 2002
 12. Dezember 2001
 25. Dezember 2002
@@ -791,6 +885,8 @@ Mexiko
 23. Mai
 2001
 26. Dezember 2002
+7. März
+2004
 24. Oktober
 2003
 10. September 2003
@@ -807,14 +903,24 @@ Mexiko
 2003
 23. Februar
 2003
+29. September 2004
 19. Februar
 2003
-
-12
+23. Oktober
+2002
+9. November 2002
+6. Oktober
+2001
+23. Mai
+2001
+13. Februar
+2003
+12. Dezember 2001
+13
 
 0.353.21
 
-Bekämpfung terroristischer Bombenanschläge
+Auslieferung
 
 Vertragsstaaten
 
@@ -823,26 +929,26 @@ Beitritt (B)
 
 In-Kraft-Treten
 
-Mikronesien
-Moldau* **
-Monaco*
-Mongolei
-Mosambik*
-Myanmar*
-Neuseeland** b
+Neuseeland**
 Nicaragua
-Niederlande* ** c
+Niederlande
+Aruba*
+Niger
 Norwegen
 Österreich**
 Pakistan*
 Palau
 Panama
 Papua-Neuguinea
+Paraguay
 Peru
 Philippinen
+Polen**
 Portugal*
 Ruanda
+Rumänien
 Russland
+St. Kitts und Nevis
 San Marino
 Schweden**
 Schweiz
@@ -854,7 +960,6 @@ Slowakei
 Slowenien
 Spanien* **
 Sri Lanka
-St. Kitts und Nevis
 Südafrika
 Sudan*
 Swasiland
@@ -864,24 +969,21 @@ Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik
+Tunesien*
 Türkei*
 Turkmenistan
 Uganda
 Ukraine*
 
-23. September 2002 B
-10. Oktober
-2002 B
-6. September 2001
-7. September 2000 B
-14. Januar
-2003 B
-12. November 2001 B
 4. November 2002 B
 17. Januar
 2003 B
 7. Februar
 2002
+8. Februar
+2005
+26. Oktober
+2004 B
 20. September 1999
 6. September 2000
 13. August
@@ -890,14 +992,20 @@ Ukraine*
 5. März
 1999
 30. September 2003 B
+22. September 2004 B
 10. November 2001 B
 7. Januar
+2004
+3. Februar
 2004
 10. November 2001
 13. Mai
 2002 B
+29. Juli
+2004
 8. Mai
 2001
+16. November 2001 B
 12. März
 2002 B
 6. September 2001
@@ -915,7 +1023,6 @@ Ukraine*
 1999
 23. März
 1999
-16. November 2001 B
 1. Mai
 2003
 8. September 2000
@@ -931,6 +1038,8 @@ Ukraine*
 2. April
 2001 B
 6. September 2000
+22. April
+2005 B
 30. Mai
 2002
 25. Juni
@@ -939,21 +1048,14 @@ Ukraine*
 26. März
 2002 B
 
-23. Oktober
-2002
-9. November 2002
-6. Oktober
-2001
-23. Mai
-2001
-13. Februar
-2003
-12. Dezember 2001
 4. Dezember 2002
 16. Februar
 2003
 9. März
 2002
+8. Februar
+2005
+25. November 2004
 23. Mai
 2001
 23. Mai
@@ -964,14 +1066,20 @@ Ukraine*
 2001
 30. Oktober
 2003
+22. Oktober
+2004
 10. Dezember 2001
 6. Februar
+2004
+4. März
 2004
 10. Dezember 2001
 12. Juni
 2002
+28. September 2004
 7. Juni
 2001
+16. Dezember 2001
 11. April
 2002
 6. Oktober
@@ -992,7 +1100,6 @@ Ukraine*
 2001
 23. Mai
 2001
-16. Dezember 2001
 31. Mai
 2003
 23. Mai
@@ -1011,6 +1118,8 @@ Ukraine*
 2001
 23. Mai
 2001
+22. Mai
+2005
 29. Juni
 2002
 23. Mai
@@ -1018,11 +1127,12 @@ Ukraine*
 5. Dezember 2003
 25. April
 2002
-13
+
+14
 
 0.353.21
 
-Auslieferung
+Bekämpfung terroristischer Bombenanschläge
 
 Vertragsstaaten
 
@@ -1066,18 +1176,17 @@ Zypern*
 *
 **
 
-a
-b
-c
-
-14
-
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland.
-Das Übereinkommen gilt nicht für Tokelau.
-Für das Königreich in Europa.
+
+15
+
+0.353.21
+
+16
+
+Auslieferung
