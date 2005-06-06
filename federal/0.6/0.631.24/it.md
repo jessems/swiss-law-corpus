@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2003-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20030618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20030618-it-pdf-a.pdf"
+version: "2005-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20050607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20050607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 11 novembre 2003)
+(Stato 5 luglio 2005)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
@@ -29,7 +29,11 @@ Considerando che questa situazione potrebbe ulteriormente aggravarsi se altri ca
 ammissione temporanea formassero oggetto di normativa internazionale,
 Tenuto conto dei voti espressi dai rappresentanti del commercio e da altri ambienti
 interessati che auspicano l’adozione di facilitazioni per l’espletamento delle formalità relative all’ammissione temporanea,
-Considerando che la semplificazione e l’armonizzazione dei regimi doganali, in particolare l’adozione di uno strumento internazionale unico raggruppante tutte le convenzioni esistenti in materia di ammissione temporanea, possono facilitare agli operatori l’accesso alle disposizioni internazionali vigenti in proposito e contribuire efficacemente allo sviluppo del commercio internazionale e di altre forme di scambi
+Considerando che la semplificazione e l’armonizzazione dei regimi doganali, in
+particolare l’adozione di uno strumento internazionale unico raggruppante tutte le
+convenzioni esistenti in materia di ammissione temporanea, possono facilitare agli
+operatori l’accesso alle disposizioni internazionali vigenti in proposito e contribuire
+efficacemente allo sviluppo del commercio internazionale e di altre forme di scambi
 internazionali,
 Convinte che uno strumento internazionale in cui figurino disposizioni uniformi in
 materia di ammissione temporanea possa arrecare notevoli vantaggi agli scambi internazionali e garantire una maggiore semplificazione e armonizzazione dei regimi
@@ -37,7 +41,9 @@ doganali, che costituisce uno dei principali obiettivi del Consiglio di cooperaz
 doganale,
 Decise a facilitare l’ammissione temporanea semplificando e armonizzando le relative procedure, perseguendo obiettivi di carattere economico, umanitario, culturale,
 sociale o turistico,
-Considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia internazionale, contribuisce a facilitare la procedura di ammissione temporanea quando siano richiesti un documento doganale e una garanzia,
+Considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
+internazionale, contribuisce a facilitare la procedura di ammissione temporanea
+quando siano richiesti un documento doganale e una garanzia,
 RU 1995 4685; FF 1994 II 1
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -59,14 +65,13 @@ Definizioni
 Art. 1
 Ai fini dell’applicazione della presente convenzione si intendono per:
 
-3
-
 2
 
 a)
 
 «ammissione temporanea»:
-il regime doganale che consente di ricevere in un territorio doganale, in esenzione di dazi e tasse all’importazione e senza proibizioni o restrizioni
+il regime doganale che consente di ricevere in un territorio doganale, in
+esenzione di dazi e tasse all’importazione e senza proibizioni o restrizioni
 all’importazione di carattere economico, talune merci (ivi compresi i mezzi
 di trasporto), importate a determinati fini e destinate ad essere riesportate,
 entro un dato termine, senza avere subìto alcuna modifica, se se ne eccettua
@@ -84,7 +89,8 @@ c)
 
 «garanzia»:
 ciò che garantisce, a giudizio dell’amministrazione doganale, l’esecuzione di
-un obbligo nei confronti di questa. La garanzia è detta «globale» quando garantisce l’esecuzione degli obblighi risultanti da più operazioni;
+un obbligo nei confronti di questa. La garanzia è detta «globale» quando
+garantisce l’esecuzione degli obblighi risultanti da più operazioni;
 
 d)
 
@@ -105,19 +111,17 @@ f)
 sia una persona fisica che una persona giuridica, a meno che il contesto non
 disponga diversamente;
 
+Ammissione temporanea
+
+0.631.24
+
 g)
 
 «Consiglio»:
 l’organizzazione istituita dalla convenzione sull’istituzione di un Consiglio
 di cooperazione doganale, adottata a Bruxelles il 15 dicembre 19503;
 
-RS 0.631.121.2
-
-Ammissione temporanea
-
 h)
-
-0.631.24
 
 «ratifica»:
 la ratifica vera e propria, l’accettazione o l’approvazione.
@@ -128,8 +132,8 @@ Art. 2
 1. Ogni Parte contraente s’impegna ad accordare l’ammissione temporanea, alle
 condizioni previste dalla presente convenzione, alle merci (ivi compresi i mezzi di
 trasporto) che formano oggetto degli allegati della presente convenzione.
-2. Senza pregiudizio delle disposizioni proprie dell’allegato E, l’ammissione
-temporanea è accordata in esenzione di dazi e tasse all’importazione e senza proibizioni o restrizioni all’importazione di carattere economico.
+2. Senza pregiudizio delle disposizioni proprie dell’allegato E, l’ammissione temporanea è accordata in esenzione di dazi e tasse all’importazione e senza proibizioni o
+restrizioni all’importazione di carattere economico.
 
 Struttura degli allegati
 Art. 3
@@ -140,7 +144,8 @@ delle definizioni dei principali termini doganali utilizzati nell’allegato;
 
 b)
 
-di disposizioni particolari applicabili alle merci (ivi compresi i mezzi di trasporto), oggetto dell’allegato.
+di disposizioni particolari applicabili alle merci (ivi compresi i mezzi di
+trasporto), oggetto dell’allegato.
 
 Capitolo III
 Disposizioni particolari
@@ -152,17 +157,22 @@ trasporto) alla presentazione di un documento doganale e alla costituzione di un
 garanzia.
 2. Quando, in applicazione delle disposizioni del paragrafo 1, venga richiesta una
 garanzia, le persone che effettuano abitualmente operazioni di ammissione temporanea possono essere autorizzate a costituire una garanzia globale.
-3. Salvo disposizioni contrarie previste in un allegato, l’importo della garanzia non
-supera l’importo dei dazi e delle tasse all’importazione la cui riscossione è sospesa.
-4. Nel caso di merci (ivi compresi i mezzi di trasporto) soggette a proibizioni o a
-restrizioni all’importazione risultanti da leggi e regolamenti nazionali può essere
-richiesta una garanzia complementare alle condizioni stabilite dalla normativa nazionale.
+
+3
+
+RS 0.631.121.2
 
 3
 
 0.631.24
 
 Ordinamento generale
+
+3. Salvo disposizioni contrarie previste in un allegato, l’importo della garanzia non
+supera l’importo dei dazi e delle tasse all’importazione la cui riscossione è sospesa.
+4. Nel caso di merci (ivi compresi i mezzi di trasporto) soggette a proibizioni o a
+restrizioni all’importazione risultanti da leggi e regolamenti nazionali può essere
+richiesta una garanzia complementare alle condizioni stabilite dalla normativa nazionale.
 
 Titoli di ammissione temporanea
 Art. 5
@@ -181,22 +191,26 @@ dell’appuramento dell’ammissione temporanea.
 
 Termine per la riesportazione
 Art. 7
-1. Le merci (ivi compresi i mezzi di trasporto) in regime di ammissione temporanea devono essere riesportate nel termine stabilito, ritenuto sufficiente per raggiungere l’obiettivo dell’ammissione temporanea. Questo termine è stabilito in ciascun
-allegato.
-2. Le autorità doganali possono accordare un termine più lungo di quello previsto
-in ciascun allegato o prorogare il termine iniziale.
+1. Le merci (ivi compresi i mezzi di trasporto) in regime di ammissione temporanea
+devono essere riesportate nel termine stabilito, ritenuto sufficiente per raggiungere
+l’obiettivo dell’ammissione temporanea. Questo termine è stabilito in ciascun allegato.
+2. Le autorità doganali possono accordare un termine più lungo di quello previsto in
+ciascun allegato o prorogare il termine iniziale.
 3. Quando le merci (ivi compresi i mezzi di trasporto) in regime di ammissione
 temporanea non possono essere riesportate in seguito a sequestro e tale sequestro
 non è stato effettuato a richiesta di privati, l’obbligo di riesportazione è sospeso per
 tutta la durata del sequestro.
 
+4
+
+Ammissione temporanea
+
+0.631.24
+
 Trasferimento dell’ammissione temporanea
 Art. 8
 Ogni Parte contraente può, a richiesta, autorizzare il trasferimento del beneficio del
 regime dell’ammissione temporanea ad altra persona, quando questa:
-
-4
-
 a)
 
 soddisfi alle condizioni di cui alla presente convenzione, e
@@ -204,10 +218,6 @@ soddisfi alle condizioni di cui alla presente convenzione, e
 b)
 
 si assuma gli obblighi del beneficiario iniziale dell’ammissione temporanea.
-
-Ammissione temporanea
-
-0.631.24
 
 Appuramento dell’ammissione temporanea
 Art. 9
@@ -229,6 +239,13 @@ vincolo ad altra destinazione ammessa.
 Art. 13
 L’appuramento dell’ammissione temporanea può essere ottenuto con l’immissione
 in consumo, quando le circostanze lo giustifichino e la legislazione nazionale lo autorizzi, sempre che siano soddisfatte le condizioni e le formalità in tal caso applicabili.
+
+5
+
+0.631.24
+
+Ordinamento generale
+
 Art. 14
 1. L’appuramento dell’ammissione temporanea può essere ottenuto se le merci (ivi
 compresi i mezzi di trasporto), gravemente danneggiate in seguito ad incidente o
@@ -243,19 +260,16 @@ b)
 cedute gratuitamente alle autorità competenti del territorio di ammissione
 temporanea; in tal caso, il beneficiario dell’ammissione temporanea è esentato dal pagamento dei dazi e delle tasse all’importazione; oppure
 
-5
-
-0.631.24
 c)
-
-Ordinamento generale
 
 distrutte, sotto controllo ufficiale, a spese degli interessati; i relativi residui e
 pezzi recuperati sono soggetti, in caso di immissione in consumo, ai dazi e
 alle tasse all’importazione esigibili alla data e nello stato in cui sono presentati alla dogana dopo l’incidente o il caso di forza maggiore.
 
-2. L’appuramento dell’ammissione temporanea può essere ottenuto anche se, a richiesta dell’interessato e secondo la decisione delle autorità doganali, alle merci (ivi
-compresi i mezzi di trasporto) è attribuita una delle destinazioni previste al precedente paragrafo 1, lettera b) o c).
+2. L’appuramento dell’ammissione temporanea può essere ottenuto anche se, a
+richiesta dell’interessato e secondo la decisione delle autorità doganali, alle merci
+(ivi compresi i mezzi di trasporto) è attribuita una delle destinazioni previste al
+precedente paragrafo 1, lettera b) o c).
 3. L’appuramento dell’ammissione temporanea può essere ottenuto, a richiesta
 dell’interessato, anche se questi giustifica, a giudizio delle autorità doganali, la distruzione o la perdita totale delle merci (ivi compresi i mezzi di trasporto) in seguito
 a incidente o a cause di forza maggiore. In tal caso, il beneficiario dell’ammissione
@@ -272,18 +286,17 @@ Autorizzazione preliminare
 Art. 16
 1. Quando l’ammissione temporanea sia subordinata ad un’autorizzazione preliminare, questa è concessa quanto prima dall’ufficio doganale competente.
 2. Quando, in casi eccezionali, sia richiesta un’autorizzazione diversa dall’autorizzazione doganale, questa è concessa al più presto.
+6
+
+Ammissione temporanea
+
+0.631.24
 
 Facilitazioni minime
 Art. 17
 Le disposizioni della presente convenzione stabiliscono facilitazioni minime e non
 ostano all’applicazione di facilitazioni maggiori che talune Parti contraenti accordano o accorderanno con disposizioni unilaterali o in virtù di accordi bilaterali o
 multilaterali.
-
-6
-
-Ammissione temporanea
-
-0.631.24
 
 Unioni doganali o economiche
 Art. 18
@@ -305,19 +318,18 @@ Infrazioni
 Art. 20
 1. Qualsiasi infrazione alle disposizioni della presente convenzione rende il trasgressore, nel territorio della Parte contraente in cui l’infrazione è stata commessa,
 passibile delle sanzioni previste dalla normativa di tale Parte contraente.
-2. Quando non sia possibile determinare il territorio in cui è stata commessa
-l’infrazione, si ritiene che essa sia stata commessa nel territorio della Parte contraente in cui è stata accertata.
-
-Scambio d’informazioni
-Art. 21
-Le Parti contraenti si comunicano mutualmente, a richiesta e nella misura autorizzata
-dalla normativa nazionale, le informazioni necessarie all’applicazione delle disposizioni della presente convenzione.
-
+2. Quando non sia possibile determinare il territorio in cui è stata commessa l’infrazione, si ritiene che essa sia stata commessa nel territorio della Parte contraente in
+cui è stata accertata.
 7
 
 0.631.24
 
 Ordinamento generale
+
+Scambio d’informazioni
+Art. 21
+Le Parti contraenti si comunicano mutualmente, a richiesta e nella misura autorizzata
+dalla normativa nazionale, le informazioni necessarie all’applicazione delle disposizioni della presente convenzione.
 
 Capitolo V
 Disposizioni finali
@@ -327,11 +339,9 @@ Art. 22
 della presente convenzione e di predisporre qualsiasi misura atta a garantire l’interpretazione e l’applicazione uniforme e di esaminare qualsiasi emendamento proposto. Esso decide l’incorporazione nella presente convenzione di nuovi allegati.
 2. Le Parti contraenti sono membri del comitato di gestione. Il comitato può decidere che l’amministrazione competente di qualsiasi membro, Stato o territorio doganale di cui all’articolo 24 che non sia Parte contraente o i rappresentanti delle organizzazioni internazionali possano assistere alle riunioni del comitato, per le questioni
 che li interessano, in qualità di osservatori.
-3.
-
-Il Consiglio fornisce al comitato i servizi di segreteria necessari.
-
-4. Il Comitato procede, in occasione di ciascuna sessione, all’elezione del presidente e del vicepresidente.
+3. Il Consiglio fornisce al comitato i servizi di segreteria necessari.
+4. Il Comitato procede, in occasione di ciascuna sessione, all’elezione del presidente
+e del vicepresidente.
 5. Le amministrazioni competenti delle Parti. contraenti comunicano al Consiglio
 proposte motivate di emendamenti alla presente convenzione nonché le domande
 d’iscrizione di questioni all’ordine del giorno delle sessioni del comitato. Il Consiglio informa di tali comunicazioni le autorità competenti delle Parti contraenti e dei
@@ -343,8 +353,17 @@ Parti contraenti, almeno sei settimane prima della sessione del comitato.
 7. Su decisione del comitato, presa a norma delle disposizioni del paragrafo 2 del
 presente articolo, il Consiglio invita le amministrazioni competenti dei membri, Stati
 o territori doganali di cui all’articolo 24 che non sono Parti contraenti, nonché le
-organizzazioni internazionali interessate, a farsi rappresentare alle sessioni del comitato da osservatori.
-8. Le proposte sono messe ai voti. Ogni Parte contraente rappresentata alla riunione dispone di un voto. Le proposte diverse dalle proposte di emendamento della presente convenzione sono adottate dal comitato a maggioranza dei voti espressi dai
+organizzazioni internazionali interessate, a farsi rappresentare alle sessioni del
+comitato da osservatori.
+8. Le proposte sono messe ai voti. Ogni Parte contraente rappresentata alla riunione
+dispone di un voto. Le proposte diverse dalle proposte di emendamento della presente convenzione sono adottate dal comitato a maggioranza dei voti espressi dai
+
+8
+
+Ammissione temporanea
+
+0.631.24
+
 membri presenti e votanti. Le proposte di emendamento della presente convenzione
 sono adottate a maggioranza dei due terzi dei voti espressi dai membri presenti e
 votanti.
@@ -352,22 +371,15 @@ votanti.
 Parti contraenti della convenzione, dispongono, in caso di voto, unicamente di un
 numero di voti eguale al totale dei voti attribuibili ai loro membri che sono Parti
 contraenti della presente convenzione.
-10.
-8
-
-Prima della chiusura della sessione il comitato adotta una relazione.
-
-Ammissione temporanea
-
-0.631.24
-
+10. Prima della chiusura della sessione il comitato adotta una relazione.
 11. In mancanza di disposizioni pertinenti nel presente articolo, nei casi appropriati
 si applica il regolamento interno del Consiglio, salvo decisione contraria del comitato.
 
 Composizione delle controversie
 Art. 23
-1. Qualsiasi controversia tra due o più Parti contraenti in merito all’interpretazione
-o all’applicazione della presente convenzione è composta, per quanto possibile, mediante negoziati diretti fra le Parti.
+1. Qualsiasi controversia tra due o più Parti contraenti in merito all’interpretazione o
+all’applicazione della presente convenzione è composta, per quanto possibile,
+mediante negoziati diretti fra le Parti.
 2. Qualsiasi controversia che non abbia potuto essere composta mediante negoziati
 diretti viene sottoposta dalle parti in causa al comitato di gestione, che la esamina e
 formula raccomandazioni per la sua composizione.
@@ -393,6 +405,13 @@ aderendovi.
 2. La presente convenzione è aperta alla firma dei membri di cui al paragrafo 1 del
 presente articolo, o durante le sessioni del Consiglio nel corso delle quali è stata
 adottata o, successivamente, presso la sede del Consiglio a Bruxelles, fino al 30 giugno 1991. Dopo tale data la convenzione resta aperta alla loro adesione.
+
+9
+
+0.631.24
+
+Ordinamento generale
+
 3. Ogni Stato o governo di un territorio doganale distinto, proposto da una Parte
 contraente ufficialmente incaricata dello svolgimento delle sue relazioni diplomatiche, ma autonomo nel condurre le proprie relazioni commerciali, non membro delle
 organizzazioni di cui al paragrafo 1, che abbia ricevuto in proposito un invito dal
@@ -401,14 +420,8 @@ presente convenzione aderendovi dopo l’entrata in vigore.
 4. Ogni membro, Stato o territorio doganale di cui ai paragrafi 1 o 3 precisa, nel
 momento in cui firma senza riserva di ratifica, di ratificare la presente Convenzione
 o di aderirvi, gli allegati che accetta, rimanendo inteso che è tenuto ad accettare
-
-9
-
-0.631.24
-
-Ordinamento generale
-
-l’allegato A e almeno un altro allegato. Esso può successivamente notificare al depositario di accettare un altro o altri allegati.
+l’allegato A e almeno un altro allegato. Esso può successivamente notificare al
+depositario di accettare un altro o altri allegati.
 5. Le Parti contraenti che accettino un nuovo allegato che il comitato di gestione
 decide di incorporare nella presente convenzione lo notificano al depositario conformemente al paragrafo 4.
 6. Le Parti contraenti notificano al depositario le condizioni d’applicazione o le informazioni richieste a norma dell’articolo 8 dell’articolo 24, paragrafo 7,
@@ -425,11 +438,10 @@ Art. 25
 1. La presente convenzione, tutte le firme con o senza riserva di ratifica e tutti gli
 strumenti di ratifica o di adesione sono depositati presso il Segretario generale del
 Consiglio.
-2.
+2. Il depositario:
 
 10
 
-Il depositario:
 a)
 
 riceve i testi originali della presente convenzione e provvede alla loro custodia;
@@ -438,6 +450,10 @@ b)
 
 predispone copie certificate conformi ai testi originali della presente convenzione e le trasmette ai membri e alle unioni doganali o economiche di cui
 all’articolo 24, paragrafi 1 e 7;
+
+Ammissione temporanea
+
+0.631.24
 
 c)
 
@@ -450,17 +466,14 @@ d)
 controlla che una firma, uno strumento, una notifica o una comunicazione
 relativa alla presente convenzione siano fatti nella debita forma e, all’occorrenza, provvede a farlo presente alla Parte in causa;
 
-Ammissione temporanea
-
 e)
-
-0.631.24
 
 notifica alle Parti contraenti della presente convenzione, agli altri firmatari,
 ai membri del Consiglio che non sono Parti contraenti della presente convenzione e al Segretario generale dell’Organizzazione delle Nazioni Unite:
 – le firme, ratifiche, adesioni e accettazioni di allegati di cui all’articolo 24
 della presente convenzione;
-– i nuovi allegati che il comitato di gestione decide d’incorporare nella convenzione;
+– i nuovi allegati che il comitato di gestione decide d’incorporare nella
+convenzione;
 – la data in cui la presente convenzione e ciascuno dei suoi allegati entrano
 in vigore conformemente all’articolo 26;
 – le notifiche ricevute conformemente agli articoli 24, 29, 30 e 32;
@@ -468,8 +481,9 @@ in vigore conformemente all’articolo 26;
 – gli emendamenti ritenuti accettati conformemente all’articolo 32 e la data
 della loro entrata in vigore.
 
-3. Quando insorga una controversia tra una Parte contraente e il depositario riguardo all’esplicazione delle mansioni di quest’ultimo, il depositario o la Parte in
-causa deve informare le altre Parti contraenti e i firmatari o, all’occorrenza, il Consiglio.
+3. Quando insorga una controversia tra una Parte contraente e il depositario riguardo
+all’esplicazione delle mansioni di quest’ultimo, il depositario o la Parte in causa
+deve informare le altre Parti contraenti e i firmatari o, all’occorrenza, il Consiglio.
 
 Entrata in vigore
 Art. 26
@@ -484,15 +498,18 @@ entra in vigore tre mesi dopo la data in cui tale Parte contraente ha firmato se
 riserva di ratifica o ha depositato il suo strumento di ratifica o di adesione.
 3. Qualsiasi allegato della presente convenzione entra in vigore tre mesi dopo la
 data in cui cinque membri o unioni doganali o economiche lo hanno accettato.
-4. Nei confronti di qualsiasi Parte contraente che accetti un allegato dopo che cinque membri o unioni doganali o economiche l’hanno accettato, tale allegato entra in
-vigore tre mesi dopo la data in cui tale Parte contraente ha notificato la propria accettazione. Tuttavia, nessun allegato entra in vigore nei confronti di una Parte contraente prima che la convenzione stessa sia entrata in vigore nei confronti di tale
-Parte contraente.
 
 11
 
 0.631.24
 
 Ordinamento generale
+
+4. Nei confronti di qualsiasi Parte contraente che accetti un allegato dopo che cinque membri o unioni doganali o economiche l’hanno accettato, tale allegato entra in
+vigore tre mesi dopo la data in cui tale Parte contraente ha notificato la propria
+accettazione. Tuttavia, nessun allegato entra in vigore nei confronti di una Parte
+contraente prima che la convenzione stessa sia entrata in vigore nei confronti di tale
+Parte contraente.
 
 Disposizione abrogativa
 Art. 27
@@ -511,15 +528,14 @@ applica anche, di conseguenza, a tali allegati.
 
 Riserve
 Art. 29
-1. Si ritiene che ogni Parte contraente che accetti un allegato ne accetti tutte le disposizioni, a meno che non notifichi al depositario, al momento dell’accettazione del
-predetto allegato o in un secondo tempo, la disposizione o le disposizioni su cui
+1. Si ritiene che ogni Parte contraente che accetti un allegato ne accetti tutte le
+disposizioni, a meno che non notifichi al depositario, al momento dell’accettazione
+del predetto allegato o in un secondo tempo, la disposizione o le disposizioni su cui
 formula riserve, quando tale possibilità sia prevista nell’allegato in causa, indicando
-le disparità esistenti tra le disposizioni della propria legislazione nazionale e le disposizioni in oggetto.
-2. Ogni Parte contraente esamina, almeno ogni cinque anni, le disposizioni su cui
-ha formulato riserve, raffrontandole alle disposizioni della propria legislazione nazionale, e notifica al depositario i risultati di tale esame.
-3. Ogni Parte contraente che abbia formulato riserve può, in qualsiasi momento,
-scioglierle, in toto o in parte, dandone notifica al depositario e indicando la data in
-cui tali riserve vengono sciolte.
+le disparità esistenti tra le disposizioni della propria legislazione nazionale e le
+disposizioni in oggetto.
+2. Ogni Parte contraente esamina, almeno ogni cinque anni, le disposizioni su cui ha
+formulato riserve, raffrontandole alle disposizioni della propria legislazione nazionale, e notifica al depositario i risultati di tale esame.
 
 12
 
@@ -527,76 +543,91 @@ Ammissione temporanea
 
 0.631.24
 
+3. Ogni Parte contraente che abbia formulato riserve può, in qualsiasi momento,
+scioglierle, in toto o in parte, dandone notifica al depositario e indicando la data in
+cui tali riserve vengono sciolte.
+
 Estensione territoriale
 Art. 30
-1. Ogni Parte contraente può, al momento della firma senza riserva di ratifica,
-della ratifica o dell’adesione, o in un secondo tempo, notificare al depositario che la
+1. Ogni Parte contraente può, al momento della firma senza riserva di ratifica, della
+ratifica o dell’adesione, o in un secondo tempo, notificare al depositario che la
 presente convenzione si estende all’insieme o ad alcuni dei territori le cui relazioni
 internazionali sono soggette alla sua responsabilità. Tale notifica ha efficacia tre
 mesi dopo la data in cui il depositario la riceve. Tuttavia, la convenzione non può
 applicarsi ai territori designati nella notifica prima di essere entrata in vigore nei
 confronti della Parte contraente interessata.
-2. Ogni Parte contraente che abbia notificato, in applicazione del paragrafo 1, che
-la presente convenzione si estende a un territorio le cui relazioni internazionali sono
+2. Ogni Parte contraente che abbia notificato, in applicazione del paragrafo 1, che la
+presente convenzione si estende a un territorio le cui relazioni internazionali sono
 soggette alla sua responsabilità, può notificare al depositario, alle condizioni di cui
 all’articolo 31, che tale territorio cessa di applicare la convenzione.
 
 Denunzia
 Art. 31
-1. La presente convenzione è conclusa per una durata illimitata. Tuttavia, ogni
-Parte contraente può denunciarla in qualsiasi momento dopo la data della sua entrata
-in vigore, quale è stabilita all’articolo 26.
+1. La presente convenzione è conclusa per una durata illimitata. Tuttavia, ogni Parte
+contraente può denunciarla in qualsiasi momento dopo la data della sua entrata in
+vigore, quale è stabilita all’articolo 26.
 2. La denunzia è notificata a mezzo di strumento scritto depositato presso il depositario.
-3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento di denunzia.
+3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento
+di denunzia.
 4. Le disposizioni dei paragrafi 2 e 3 sono applicabili anche per quanto riguarda gli
 allegati della convenzione; ogni Parte contraente può, in qualsiasi momento dopo la
 data della loro entrata in vigore, quale è stabilita all’articolo 26, annullare l’accettazione di uno o più allegati. Si ritiene che la Parte contraente che annulla l’accettazione di tutti gli allegati abbia denunziato la convenzione. Inoltre, si ritiene che la
 Parte contraente che annulla l’accettazione dell’allegato A, pur continuando ad
 accettare gli altri, abbia denunziato la convenzione.
 
-Procedura modificativa
-Art. 32
-1. Il comitato di gestione, riunito alle condizioni di cui all’articolo 22, può raccomandare emendamenti alla presente convenzione e ai suoi allegati.
-2. Il testo di qualsiasi emendamento così raccomandato è comunicato dal depositario alle Parti contraenti della presente convenzione, agli altri firmatari e ai membri
-del Consiglio che non sono Parti contraenti della presente convenzione.
 13
 
 0.631.24
 
 Ordinamento generale
 
-3. Ogni raccomandazione di emendamento comunicata conformemente al paragrafo precedente entra in vigore nei confronti di tutte le Parti contraenti nel termine di
-sei mesi a decorrere dalla scadenza del periodo di dodici mesi che segue la data della
+Procedura modificativa
+Art. 32
+1. Il comitato di gestione, riunito alle condizioni di cui all’articolo 22, può raccomandare emendamenti alla presente convenzione e ai suoi allegati.
+2. Il testo di qualsiasi emendamento così raccomandato è comunicato dal depositario alle Parti contraenti della presente convenzione, agli altri firmatari e ai membri
+del Consiglio che non sono Parti contraenti della presente convenzione.
+3. Ogni raccomandazione di emendamento comunicata conformemente al paragrafo
+precedente entra in vigore nei confronti di tutte le Parti contraenti nel termine di sei
+mesi a decorrere dalla scadenza del periodo di dodici mesi che segue la data della
 comunicazione della raccomandazione di emendamento, qualora in tale periodo una
 Parte contraente non abbia notificato al depositario obiezioni alla predetta raccomandazione di emendamento.
-4. Se un’obiezione alla raccomandazione di emendamento è stata notificata al
-depositario da una Parte contraente prima della scadenza del termine di dodici mesi
-di cui al paragrafo 3, si reputa che l’emendamento non sia stato accettato e rimane
-privo di effetti.
+4. Se un’obiezione alla raccomandazione di emendamento è stata notificata al depositario da una Parte contraente prima della scadenza del termine di dodici mesi di cui
+al paragrafo 3, si reputa che l’emendamento non sia stato accettato e rimane privo di
+effetti.
 5. Ai fini della notifica di un’obiezione, si reputa che ogni allegato costituisca una
 convenzione separata.
 
 Accettazione degli emendamenti
 Art. 33
-1. Si reputa che ogni Parte contraente che ratifichi la presente convenzione o vi
-aderisca abbia accettato gli emendamenti entrati in vigore alla data del deposito del
-suo strumento di ratifica o di adesione.
+1. Si reputa che ogni Parte contraente che ratifichi la presente convenzione o vi aderisca abbia accettato gli emendamenti entrati in vigore alla data del deposito del suo
+strumento di ratifica o di adesione.
 2. Si reputa che ogni Parte contraente che accetti un allegato abbia accettato gli
 emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depositario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
 Art. 34
-Conformemente all’articolo 102 dello Statuto delle Nazioni Unite la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
+Conformemente all’articolo 102 dello Statuto delle Nazioni Unite4 la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
+4
+
+14
+
+RS 0.120
+
+Ammissione temporanea
+
+0.631.24
+
 Fatto a Istanbul, il ventisei giugno millenovecentonovanta in un solo esemplare in
 inglese e in francese, i due testi facenti ugualmente fede. Il depositario è invitato a
 predisporre e a trasmettere traduzioni ufficiali della presente convenzione in arabo,
 cinese, spagnolo e russo.
 (Seguono le firme)
 
-14
-
-Ammissione temporanea
+15
 
 0.631.24
+
+Ordinamento generale
+
 Allegato A
 
 Allegato relativo ai titoli di ammissione temporanea
@@ -605,6 +636,9 @@ Capitolo I
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
+
+16
+
 a)
 
 «titolo di ammissione temporanea»:
@@ -656,32 +690,31 @@ i)
 
 «transito doganale»:
 il regime doganale al quale sono vincolate le merci trasportate sotto controllo doganale da un ufficio doganale ad un altro.
-15
+
+Ammissione temporanea
 
 0.631.24
-
-Ordinamento generale
 
 Capitolo II
 Campo d’applicazione
 Art. 2
 1. Ciascuna Parte contraente accetta, in sostituzione dei propri documenti doganali
-nazionali a garanzia delle somme di cui all’articolo 8 del presente allegato, alle condizioni dell’articolo 5 della presente convenzione, qualsiasi titolo di ammissione
+nazionali a garanzia delle somme di cui all’articolo 8 del presente allegato, alle
+condizioni dell’articolo 5 della presente convenzione, qualsiasi titolo di ammissione
 temporanea valido nel proprio territorio, emesso e utilizzato alle condizioni stabilite
-nel presente allegato, per le merci (ivi compresi i mezzi di trasporto) importate temporaneamente in applicazione degli altri allegati della presente convenzione da essa
-accettati.
-2. Ciascuna Parte contraente può egualmente accettare qualsiasi titolo di ammissione temporanea, rilasciato e utilizzato alle medesime condizioni, per le operazioni
-di ammissione temporanea effettuate in applicazione delle proprie leggi e dei propri
+nel presente allegato, per le merci (ivi compresi i mezzi di trasporto) importate
+temporaneamente in applicazione degli altri allegati della presente convenzione da
+essa accettati.
+2. Ciascuna Parte contraente può egualmente accettare qualsiasi titolo di ammissione temporanea, rilasciato e utilizzato alle medesime condizioni, per le operazioni di
+ammissione temporanea effettuate in applicazione delle proprie leggi e dei propri
 regolamenti nazionali.
-3. Ciascuna Parte contraente può accettare per il transito doganale qualsiasi titolo
-di ammissione temporanea rilasciato e utilizzato alle medesime condizioni.
+3. Ciascuna Parte contraente può accettare per il transito doganale qualsiasi titolo di
+ammissione temporanea rilasciato e utilizzato alle medesime condizioni.
 4. Le merci (ivi compresi i mezzi di trasporto) che devono essere sottoposte a lavorazione o riparazione non possono essere importate a fronte di un titolo di ammissione temporanea.
 Art. 3
-1. I titoli di ammissione temporanea sono conformi ai modelli figuranti nelle appendici del presente allegato: per il carnet ATA vedasi l’appendice I, per il carnet
-CPD l’appendice II.
-2.
-
-Le appendici del presente allegato ne costituiscono parte integrante.
+1. I titoli di ammissione temporanea sono conformi ai modelli figuranti nelle appendici del presente allegato: per il carnet ATA vedasi l’appendice I, per il carnet CPD
+l’appendice II.
+2. Le appendici del presente allegato ne costituiscono parte integrante.
 
 Capitolo III
 Garanzia ed emissione dei titoli di ammissione temporanea
@@ -691,23 +724,25 @@ abilitare talune associazioni garanti a garantire e a rilasciare i titoli di amm
 temporanea direttamente o tramite associazioni emittenti.
 2. Un’associazione garante può essere riconosciuta da una Parte contraente solo se
 la sua garanzia copre le responsabilità che devono essere assunte in questa Parte
-contraente in occasione di operazioni effettuate a fronte di titoli di ammissione temporanea rilasciati dalle associazioni emittenti corrispondenti.
+contraente in occasione di operazioni effettuate a fronte di titoli di ammissione
+temporanea rilasciati dalle associazioni emittenti corrispondenti.
 
-16
-
-Ammissione temporanea
+17
 
 0.631.24
+
+Ordinamento generale
 
 Art. 5
 1. Le associazioni emittenti non possono rilasciare titoli di ammissione temporanea
 la cui validità sia superiore a un anno a decorrere dal giorno del rilascio.
-2. Qualsiasi modifica apportata dalle associazioni emittenti alle indicazioni figuranti nel titolo di ammissione temporanea deve essere debitamente approvata
-dall’associazione emittente o dall’associazione garante. Dopo l’accettazione dei
-titoli da parte dell’autorità doganale del territorio di ammissione temporanea non è
-più permessa alcuna modifica senza il consenso della predetta autorità.
-3. Dopo il rilascio del carnet ATA, alla lista delle merci figurante a tergo della copertina e all’occorrenza sui fogli supplementari allegati (lista generale) non può più
-essere aggiunta alcuna merce.
+2. Qualsiasi modifica apportata dalle associazioni emittenti alle indicazioni figuranti
+nel titolo di ammissione temporanea deve essere debitamente approvata dall’associazione emittente o dall’associazione garante. Dopo l’accettazione dei titoli da parte
+dell’autorità doganale del territorio di ammissione temporanea non è più permessa
+alcuna modifica senza il consenso della predetta autorità.
+3. Dopo il rilascio del carnet ATA, alla lista delle merci figurante a tergo della
+copertina e all’occorrenza sui fogli supplementari allegati (lista generale) non può
+più essere aggiunta alcuna merce.
 Art. 6
 Sul titolo di ammissione temporanea devono figurare:
 – il nome dell’associazione emittente;
@@ -715,8 +750,8 @@ Sul titolo di ammissione temporanea devono figurare:
 – i paesi o i territori doganali in cui il titolo è valido, e
 – il nome delle associazioni garanti di tali paesi o territori doganali.
 Art. 7
-Il termine stabilito per la riesportazione delle merci (ivi compresi i mezzi di trasporto) importate a fronte di un titolo di ammissione temporanea non può, in alcun
-caso, superare il termine di validità del medesimo.
+Il termine stabilito per la riesportazione delle merci (ivi compresi i mezzi di trasporto) importate a fronte di un titolo di ammissione temporanea non può, in alcun caso,
+superare il termine di validità del medesimo.
 
 Capitolo IV
 Garanzia
@@ -732,44 +767,38 @@ somme suindicate, al pagamento delle stesse.
 L’associazione garante non è tenuta al pagamento di una somma che superi di oltre il
 10 per cento l’importo dei dazi e delle tasse all’importazione.
 
-17
+18
+
+Ammissione temporanea
 
 0.631.24
 
-Ordinamento generale
-
 Carnet CPD
-L’associazione garante non è tenuta al pagamento di una somma che superi l’importo dei dazi e delle tasse all’importazione eventualmente maggiorato dei diritti di
-mora.
+L’associazione garante non è tenuta al pagamento di una somma che superi
+l’importo dei dazi e delle tasse all’importazione eventualmente maggiorato dei diritti
+di mora.
 3. Quando l’autorità doganale del territorio di ammissione temporanea abbia scaricato senza riserve un titolo di ammissione temporanea di talune merci (ivi compresi i
-mezzi di trasporto), non può più richiedere all’associazione garante, per quanto riguarda tali merci (ivi compresi i mezzi di trasporto), il pagamento delle somme di
-cui al paragrafo 1 del presente articolo. Tuttavia, una richiesta di pagamento in garanzia può ancora essere presentata all’associazione garante se in un secondo tempo
-si constati che lo scarico è stato ottenuto irregolarmente o fraudolentemente o vi è
-stata violazione delle condizioni alle quali l’ammissione temporanea o il transito
+mezzi di trasporto), non può più richiedere all’associazione garante, per quanto
+riguarda tali merci (ivi compresi i mezzi di trasporto), il pagamento delle somme di
+cui al paragrafo 1 del presente articolo. Tuttavia, una richiesta di pagamento in
+garanzia può ancora essere presentata all’associazione garante se in un secondo
+tempo si constati che lo scarico è stato ottenuto irregolarmente o fraudolentemente o
+vi è stata violazione delle condizioni alle quali l’ammissione temporanea o il transito
 doganale erano subordinati.
-4.
-
-Carnet ATA
-
+4. Carnet ATA
 L’autorità doganale non può mai esigere dall’associazione garante il pagamento
 delle somme di cui al paragrafo 1 se la sua richiesta non è stata presentata entro un
 anno dalla data di scadenza del carnet ATA.
 Carnet CPD
 L’autorità doganale non può mai esigere dall’associazione garante il pagamento
-delle somme di cui al paragrafo 1 se a quest’ultima non è stato comunicato il mancato scarico del carnet CPD entro un anno a decorrere dalla data di scadenza del
-medesimo. L’autorità doganale fornisce all’associazione garante informazioni sul
-calcolo dei dazi e delle tasse all’importazione entro un anno dalla comunicazione del
-mancato scarico. La responsabilità dell’associazione garante in merito a queste
-somme decade se le predette informazioni non vengono fornite nel termine stabilito.
+delle somme di cui al paragrafo 1 se a quest’ultima non è stato comunicato il mancato scarico del carnet CPD entro un anno a decorrere dalla data di scadenza del medesimo. L’autorità doganale fornisce all’associazione garante informazioni sul calcolo
+dei dazi e delle tasse all’importazione entro un anno dalla comunicazione del mancato scarico. La responsabilità dell’associazione garante in merito a queste somme
+decade se le predette informazioni non vengono fornite nel termine stabilito.
 
 Capitolo V
 Regolarizzazione dei titoli di ammissione temporanea
 Art. 9
-I.
-
-18
-
-Carnet ATA
+I. Carnet ATA
 a)
 
 Le associazioni garanti hanno sei mesi di tempo a decorrere dalla data in cui
@@ -784,20 +813,18 @@ Se tale prova non è fornita nel termine stabilito, l’associazione garante dep
 dalla data del deposito o del versamento stesso. In quest’ultimo periodo
 l’associazione garante può ancora, in vista della restituzione delle somme
 depositate o versate, fornire le prove di cui alla lettera a).
-
-Ammissione temporanea
-
-c)
-
-2.
+19
 
 0.631.24
+c)
 
-Per le Parti contraenti le cui leggi e i cui regolamenti non prevedano il deposito o il versamento provvisorio dei dazi e delle tasse all’importazione, i pagamenti che venissero effettuati alle condizioni di cui alla lettera b) sono da
+Ordinamento generale
+
+Per le Parti contraenti le cui leggi e i cui regolamenti’non prevedano il deposito o il versamento provvisorio dei dazi e delle tasse all’importazione, i pagamenti che venissero effettuati alle condizioni di cui alla lettera b) sono da
 considerarsi definitivi, ma il loro ammontare è rimborsato qualora le prove
 di cui alla lettera a) siano fornite in un termine di tre mesi dalla data del pagamento.
 
-Carnet CPD
+2. Carnet CPD
 a)
 
 Le associazioni garanti hanno un anno di tempo a decorrere dalla data della
@@ -820,28 +847,34 @@ cui alla lettera a) siano fornite nel termine di un anno a decorrere dalla data
 del pagamento.
 
 Art. 10
-1. La prova della riesportazione delle merci (ivi compresi i mezzi di trasporto) importate a fronte di un titolo di ammissione temporanea è fornita dalla matrice «riesportazione» di tale titolo, debitamente compilata, su cui è stato apposto il timbro
-dell’autorità doganale del territorio di ammissione temporanea.
+1. La prova della riesportazione delle merci (ivi compresi i mezzi di trasporto)
+importate a fronte di un titolo di ammissione temporanea è fornita dalla matrice
+«riesportazione» di tale titolo, debitamente compilata, su cui è stato apposto il timbro dell’autorità doganale del territorio di ammissione temporanea.
 2. Se non è stato accertato che la riesportazione ha avuto luogo conformemente al
-paragrafo 1, l’autorità doganale del territorio di ammissione temporanea può accettare come prova della riesportazione, anche dopo la scadenza del titolo di ammissione temporanea:
+paragrafo 1, l’autorità doganale del territorio di ammissione temporanea può accettare come prova della riesportazione, anche dopo la scadenza del titolo di ammissione
+temporanea:
 a)
 
-le diciture apposte dall’autorità doganale di un’altra Parte contraente sui titoli di ammissione temporanea, all’atto dell’importazione o della reimportazione, oppure un certificato emesso da detta autorità, che si fonda sulle diciture apposte su un tagliando staccato dal titolo all’atto dell’importazione o
-della reimportazione nel loro territorio, sempre che tali diciture si riferiscano
-a una importazione o a una reimportazione che si possa stabilire essere effettivamente avvenuta dopo la riesportazione di cui si deve fornire la prova;
-19
+20
+
+le diciture apposte dall’autorità doganale di un’altra Parte contraente sui titoli di ammissione temporanea, all’atto dell’importazione o della reimportazione, oppure un certificato emesso da detta autorità, che si fonda sulle
+diciture apposte su un tagliando staccato dal titolo all’atto dell’importazione
+o della reimportazione nel loro territorio, sempre che tali diciture si riferiscano a una importazione o a una reimportazione che si possa stabilire essere
+
+Ammissione temporanea
 
 0.631.24
-b)
 
-Ordinamento generale
+effettivamente avvenuta dopo la riesportazione di cui si deve fornire la prova;
+b)
 
 qualsiasi altra prova che stabilisca che le merci (ivi compresi i mezzi di trasporto) si trovano fuori di detto territorio.
 
 3. Nel caso in cui l’autorità doganale di una Parte contraente dispensi dalla riesportazione talune merci (ivi compresi i mezzi di trasporto) ammesse nel suo territorio a
 fronte di un titolo di ammissione temporanea, l’associazione garante è liberata dai
 suoi obblighi solamente quando l’autorità summenzionata abbia attestato, sul titolo
-in causa, che la posizione delle merci (ivi compresi i mezzi di trasporto) è stata regolarizzata.
+in causa, che la posizione delle merci (ivi compresi i mezzi di trasporto) è stata
+regolarizzata.
 Art. 11
 Nei casi di cui all’articolo 10, paragrafo 2 del presente allegato, l’autorità doganale
 si riserva il diritto di riscuotere una tassa di regolarizzazione.
@@ -849,12 +882,16 @@ si riserva il diritto di riscuotere una tassa di regolarizzazione.
 Capitolo VI
 Disposizioni varie
 Art. 12
-I visti dei titoli di ammissione temporanea utilizzati alle condizioni previste dal presente allegato non danno luogo al pagamento di una rimunerazione a favore dei servizi doganali quando quest’operazione venga effettuata negli uffici doganali e durante l’orario di apertura ordinario.
+I visti dei titoli di ammissione temporanea utilizzati alle condizioni previste dal
+presente allegato non danno luogo al pagamento di una rimunerazione a favore dei
+servizi doganali quando quest’operazione venga effettuata negli uffici doganali e
+durante l’orario di apertura ordinario.
 Art. 13
 In caso di distruzione, perdita o furto di un titolo di ammissione temporanea relativo
 a merci (ivi compresi i mezzi di trasporto) che si trovano nel territorio di una Parte
-contraente, l’autorità doganale di detta Parte contraente accetta, a richiesta dell’associazione emittente e fatta salva l’osservanza delle condizioni che tale autorità ha
-stabilito, un titolo sostitutivo la cui validità scade alla stessa data del titolo sostituito.
+contraente, l’autorità doganale di detta Parte contraente accetta, a richiesta
+dell’associazione emittente e fatta salva l’osservanza delle condizioni che tale autorità ha stabilito, un titolo sostitutivo la cui validità scade alla stessa data del titolo
+sostituito.
 Art. 14
 1. Quando sia previsto che l’operazione di ammissione temporanea oltrepassi il
 termine di validità del titolo di ammissione temporanea e il suo titolare non sia in
@@ -863,53 +900,6 @@ l’associazione che ha emesso il titolo può rilasciare un titolo sostitutivo.
 Quest’ultimo viene sottoposto a controllo da parte delle autorità doganali delle Parti
 contraenti in causa. Al momento dell’accettazione del titolo sostitutivo le autorità
 doganali interessate procedono allo scarico del titolo sostituito.
-2. La validità dei carnet CPD può essere prorogata una sola volta per un periodo
-non superiore a un anno. Dopo tale termine deve essere rilasciato un nuovo carnet, in
-sostituzione del precedente, che deve essere accettato dall’autorità doganale.
-
-20
-
-Ammissione temporanea
-
-0.631.24
-
-Art. 15
-Quando si applichi l’articolo 7, paragrafo 3 della presente convenzione, l’autorità
-doganale notifica, per quanto possibile, all’associazione garante i sequestri effettuati,
-da essa o a sua richiesta, di merci (ivi compresi i mezzi di trasporto) coperte da un
-titolo di ammissione temporanea garantito da tale associazione e le comunica le misure che intende adottare.
-Art. 16
-In caso di frode, d’infrazione o di abuso, le Parti contraenti hanno il diritto, fatte
-salve le disposizioni del presente allegato, di procedere contro le persone che si avvalgono di un titolo di ammissione temporanea per recuperare i dazi e le tasse all’importazione e le altre somme esigibili nonché per esigere il pagamento delle
-penalità di cui tali persone sarebbero passibili. In questo caso, le associazioni devono
-coadiuvare le autorità doganali.
-Art. 17
-Sono ammessi al beneficio della franchigia sui dazi e sulle tasse all’importazione e
-non sono sottoposti ad alcuna proibizione o restrizione all’importazione i titoli di
-ammissione temporanea, o le parti di questi titoli, rilasciati o destinati ad essere rilasciati nel territorio d’importazione dei medesimi, spediti alle associazioni emittenti
-da un’associazione garante, da un’organizzazione internazionale o dall’autorità doganale di una Parte contraente. Agevolazioni analoghe sono concesse all’esportazione.
-Art. 18
-1. Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni
-di cui all’articolo 29 della presente convenzione, in merito all’accettazione dei carnet
-ATA per il traffico postale.
-2.
-
-Sul presente allegato non possono essere formulate altre riserve.
-
-Art. 19
-1. Al momento dell’entrata in vigore il presente allegato, conformemente alle
-disposizioni dell’articolo 27 della presente convenzione, abroga e sostituisce la
-convenzione doganale sul «carnet ATA» per l’ammissione temporanea delle merci
-(Bruxelles, 6 dicembre 19614 negli scambi tra le Parti contraenti che hanno accettato
-tale allegato e che sono Parti contraenti della predetta convenzione.
-2. Nonostante le disposizioni del paragrafo 1, i carnet ATA che sono stati rilasciati
-in applicazione della convenzione doganale sul «carnet ATA» per l’ammissione
-temporanea delle merci del 1961 prima dell’entrata in vigore del presente allegato,
-sono accettati fino al termine delle operazioni per le quali sono stati rilasciati.
-
-4
-
-RS 0.631.244.57
 
 21
 
@@ -917,35 +907,51 @@ RS 0.631.244.57
 
 Ordinamento generale
 
-Appendice I all’Allegato A
-
-Modello di carnet ATA5
-Il carnet ATA è stampato in francese o in inglese e, all’occorrenza, in una seconda
-lingua.
-Le dimensioni del carnet ATA sono 396 × 210 mm e quelle dei tagliandi 297 × 210
-mm.
+2. La validità dei carnet CPD può essere prorogata una sola volta per un periodo
+non superiore a un anno. Dopo tale termine deve essere rilasciato un nuovo carnet, in
+sostituzione del precedente, che deve essere accettato dall’autorità doganale.
+Art. 15
+Quando si applichi l’articolo 7, paragrafo 3 della presente convenzione, l’autorità
+doganale notifica, per quanto possibile, all’associazione garante i sequestri effettuati,
+da essa o a sua richiesta, di merci (ivi compresi i mezzi di trasporto) coperte da un
+titolo di ammissione temporanea garantito da tale associazione e le comunica le
+misure che intende adottare.
+Art. 16
+In caso di frode, d’infrazione o di abuso, le Parti contraenti hanno il diritto, fatte
+salve le disposizioni del presente allegato, di procedere contro le persone che si
+avvalgono di un titolo di ammissione temporanea per recuperare i dazi e le tasse
+all’importazione e le altre somme esigibili nonché per esigere il pagamento delle
+penalità di cui tali persone sarebbero passibili. In questo caso, le associazioni devono
+coadiuvare le autorità doganali.
+Art. 17
+Sono ammessi al beneficio della franchigia sui dazi e sulle tasse all’importazione e
+non sono sottoposti ad alcuna proibizione o restrizione all’importazione i titoli di
+ammissione temporanea, o le parti di questi titoli, rilasciati o destinati ad essere
+rilasciati nel territorio d’importazione dei medesimi, spediti alle associazioni emittenti da un’associazione garante, da un’organizzazione internazionale o dall’autorità
+doganale di una Parte contraente. Agevolazioni analoghe sono concesse all’esportazione.
+Art. 18
+1. Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni di
+cui all’articolo 29 della presente convenzione, in merito all’accettazione dei carnet
+ATA per il traffico postale.
+2. Sul presente allegato non possono essere formulate altre riserve.
+Art. 19
+1. Al momento dell’entrata in vigore il presente allegato, conformemente alle disposizioni dell’articolo 27 della presente convenzione, abroga e sostituisce la convenzione doganale sul «carnet ATA» per l’ammissione temporanea delle merci (Bruxelles, 6 dicembre 19615 negli scambi tra le Parti contraenti che hanno accettato tale
+allegato e che sono Parti contraenti della predetta convenzione.
 
 5
 
 22
 
-II modello di libretto A.T.A. non è pubblicato nella RU, può essere consultato presso la
-Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna (vedi
-RU 2003 3987).
+RS 0.631.244.57
 
 Ammissione temporanea
 
 0.631.24
-Appendice II all’Allegato A
 
-Modello di carnet CPD6
-Il carnet CPD è redatto in francese e in inglese.
-Le dimensioni del carnet CPD sono 21 × 29,7 cm.
-L’associazione emittente deve iscrivere il suo nome in ciascuno dei tagliandi, facendolo seguire dalle iniziali della catena di garanzia cui è affiliata.
-
-6
-
-I modelli, pubblicati nella RU 1995 4685, non sono riprodotti nella presente Raccolta.
+2. Nonostante le disposizioni del paragrafo 1, i carnet ATA che sono stati rilasciati
+in applicazione della convenzione doganale sul «carnet ATA» per l’ammissione
+temporanea delle merci del 1961 prima dell’entrata in vigore del presente allegato,
+sono accettati fino al termine delle operazioni per le quali sono stati rilasciati.
 
 23
 
@@ -953,7 +959,33 @@ I modelli, pubblicati nella RU 1995 4685, non sono riprodotti nella presente Rac
 
 Ordinamento generale
 
-Allegato B. 1.
+Appendice I all’Allegato A
+
+Modello di carnet ATA
+Il carnet ATA è stampato in francese o in inglese e, all’occorrenza, in una seconda
+lingua.
+Le dimensioni del carnet ATA sono 396 × 210 mm e quelle dei tagliandi 297 × 210
+mm.
+
+24
+
+Ammissione temporanea
+
+0.631.24
+Appendice II all’Allegato A
+
+Modello di carnet CPD
+Il carnet CPD è redatto in francese e in inglese.
+Le dimensioni del carnet CPD sono 21 × 29,7 cm.
+L’associazione emittente deve iscrivere il suo nome in ciascuno dei tagliandi, facendolo seguire dalle iniziali della catena di garanzia cui è affiliata.
+
+25
+
+0.631.24
+
+Ordinamento generale
+
+Allegato B.I.
 
 Allegato relativo alle merci destinate ad essere presentate
 o utilizzate in occasione di un’esposizione, una fiera,
@@ -973,8 +1005,8 @@ le esposizioni o manifestazioni organizzate principalmente a scopo filantropico;
 
 3.
 
-le esposizioni o le manifestazioni organizzate principalmente a scopo scientifico, tecnico, artigianale, artistico, educativo o culturale, sportivo, religioso
-o di culto, allo scopo di promuovere il turismo o di coadiuvare la comprensione tra i popoli;
+le esposizioni o le manifestazioni organizzate principalmente a scopo scientifico, tecnico, artigianale, artistico, educativo o culturale, sportivo, religioso o
+di culto, allo scopo di promuovere il turismo o di coadiuvare la comprensione tra i popoli;
 
 4.
 
@@ -994,21 +1026,19 @@ Art. 2
 presente convenzione:
 a)
 
-7
+6
 
-24
+26
 
 le merci destinate ad essere esposte o a formare oggetto di dimostrazione nel
 corso di una manifestazione, compreso il materiale di cui agli allegati
 dell’accordo per l’importazione di oggetti a carattere educativo, scientifico o
-culturale (UNESCO, Nuova York, 22 novembre 19507 e relativo protocollo
+culturale (UNESCO, Nuova York, 22 novembre 19506 e relativo protocollo
 (Nairobi, 26 novembre 1976);
 
 RS 0.631.145.141
 
 Ammissione temporanea
-
-2.
 
 0.631.24
 
@@ -1027,7 +1057,7 @@ il materiale, comprese le apparecchiature per l’interpretazione, gli apparecch
 carattere educativo, scientifico o culturale, destinato ad essere utilizzato in
 occasione di riunioni, conferenze e congressi internazionali.
 
-Per poter beneficiare delle facilitazioni concesse dal presente allegato:
+2. Per poter beneficiare delle facilitazioni concesse dal presente allegato:
 a)
 
 i materiali debbono essere importati in quantità ragionevole tenuto conto della loro destinazione;
@@ -1052,14 +1082,13 @@ b)
 trasportate fuori del luogo della manifestazione.
 
 Art. 4
-1 Il termine per la riesportazione delle merci importate per essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione
-analoga è di almeno sei mesi a decorrere dalla data dell’ammissione temporanea.
-2. Fatte salve le disposizioni del paragrafo 1 del presente articolo, l’autorità doganale autorizza gli interessati a lasciare nel territorio di ammissione temporanea le
-merci destinate ad essere presentate o utilizzate in occasione di una manifestazione
-successiva, sempre che si conformino alle disposizioni legali e regolamentari di questo territorio e le merci vengano riesportate entro un anno a decorrere dalla data della
+1 Il termine per la riesportazione delle merci importate per essere presentate o
+utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga è di almeno sei mesi a decorrere dalla data dell’ammissione temporanea.
+2. Fatte salve le disposizioni del paragrafo 1 del presente articolo, l’autorità doganale autorizza gli interessati a lasciare nel territorio di ammissione temporanea le merci
+destinate ad essere presentate o utilizzate in occasione di una manifestazione successiva, sempre che si conformino alle disposizioni legali e regolamentari di questo
+territorio e le merci vengano riesportate entro un anno a decorrere dalla data della
 loro ammissione temporanea.
-
-25
+27
 
 0.631.24
 
@@ -1070,7 +1099,7 @@ Art. 5
 l’immissione in consumo è ammessa, in franchigia dei dazi e dalle tasse all’importazione e senza che i divieti o le restrizioni all’importazione vengano applicati, per le
 merci seguenti:
 
-26
+28
 
 a)
 
@@ -1094,8 +1123,10 @@ b)
 
 merci importate unicamente per la loro dimostrazione o per la dimostrazione
 di macchine e apparecchi esteri presentati alla manifestazione e consumati o
-distrutti nel corso di dette dimostrazioni, sempre che, stando al parere dell’autorità doganale del territorio di ammissione temporanea, il loro valore
-globale e la loro quantità siano in rapporto con la natura della manifestazione, col numero dei visitatori e con l’entità della partecipazione dell’espositore;
+distrutti nel corso di dette dimostrazioni, sempre che, stando al parere
+dell’autorità doganale del territorio di ammissione temporanea, il loro valore
+globale e la loro quantità siano in rapporto con la natura della manifestazione, col numero dei visitatori e con l’entità della partecipazione
+dell’espositore;
 
 c)
 
@@ -1140,13 +1171,14 @@ Art. 9
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 per l’importazione di merci destinate a esposizioni, fiere e congressi (Bruxelles, 8
-giugno 19618 negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che sono Parti contraenti della predetta convenzione.
+giugno 19617 negli scambi tra le Parti contraenti che hanno accettato il presente
+allegato e che sono Parti contraenti della predetta convenzione.
 
-8
+7
 
 RS 0.631.244.56
 
-27
+29
 
 0.631.24
 
@@ -1173,10 +1205,11 @@ materiale figura nell’appendice II del presente allegato;
 
 3.
 
-ogni altro materiale necessario per l’esercizio del mestiere o della professione a chiunque si rechi nel territorio di un altro Paese per compiervi un lavoro determinato. È escluso il materiale destinato ad essere utilizzato nella
-fabbricazione industriale, per il condizionamento di merci o, sempre che non
-si tratti di un’attrezzatura manuale, nello sfruttamento di risorse naturali, nella costruzione, nella riparazione o nella manutenzione di immobili, per
-l’esecuzione di lavori di terrazzamento o di lavori analoghi. La lista illustrativa di questo materiale figura nell’appendice III del presente allegato;
+ogni altro materiale necessario per l’esercizio del mestiere o della professione a chiunque si rechi nel territorio di un altro Paese per compiervi un lavoro
+determinato. È escluso il materiale destinato ad essere utilizzato nella fabbricazione industriale, per il condizionamento di merci o, sempre che non si
+tratti di un’attrezzatura manuale, nello sfruttamento di risorse naturali, nella
+costruzione, nella riparazione o nella manutenzione di immobili, per l’esecuzione di lavori di terrazzamento o di lavori analoghi. La lista illustrativa di
+questo materiale figura nell’appendice III del presente allegato;
 
 4.
 
@@ -1188,7 +1221,7 @@ Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione:
 
-28
+30
 
 a)
 
@@ -1220,10 +1253,13 @@ c)
 essere utilizzato esclusivamente dalla persona che si rechi nel territorio dì
 ammissione temporanea o sotto la sua direzione.
 
-2. Il paragrafo 1, lettera c) non si applica al materiale importato per la realizzazione di film, di programmi televisivi o di opere audiovisive, in esecuzione di un contratto di coproduzione concluso con una persona stabilita nel territorio di ammissione temporanea e approvato dalle autorità competenti di tale territorio nel quadro di
-un accordo di coproduzione intergovernativo.
-3. Il materiale cinematografico, per la stampa, la radiodiffusione e la televisione
-non deve costituire oggetto di un contratto di locazione o di un contratto analogo del
+2. Il paragrafo 1, lettera c) non si applica al materiale importato per la realizzazione
+di film, di programmi televisivi o di opere audiovisive, in esecuzione di un contratto
+di coproduzione concluso con una persona stabilita nel territorio di ammissione
+temporanea e approvato dalle autorità competenti di tale territorio nel quadro di un
+accordo di coproduzione intergovernativo.
+3. Il materiale cinematografico, per la stampa, la radiodiffusione e la televisione non
+deve costituire oggetto di un contratto di locazione o di un contratto analogo del
 quale sia parte una persona stabilita nel territorio di ammissione temporanea, fermo
 restando che questa condizione non si applica in caso di realizzazione di programmi
 comuni di radiodiffusione o di televisione.
@@ -1232,34 +1268,40 @@ Art. 4
 giornalistici radiofonici o televisivi e dei veicoli appositamente adattati per essere
 utilizzati per la realizzazione di servizi giornalistici radiofonici o televisivi e la loro
 attrezzatura, importati da enti pubblici o privati riconosciuti a tal fine dall’autorità
-doganale del territorio di ammissione temporanea è accordata senza che venga richiesto alcun documento doganale e senza che venga costituita alcuna garanzia.
-2. L’autorità doganale può richiedere la presentazione di una lista o di un inventario particolareggiato del materiale di cui al paragrafo 1, corredato di un impegno
-scritto di riesportazione.
+doganale del territorio di ammissione temporanea è accordata senza che venga
+richiesto alcun documento doganale e senza che venga costituita alcuna garanzia.
+2. L’autorità doganale può richiedere la presentazione di una lista o di un inventario
+particolareggiato del materiale di cui al paragrafo 1, corredato di un impegno scritto
+di riesportazione.
 Art. 5
 Il termine per la riesportazione del materiale professionale è di almeno dodici mesi a
-decorrere dalla data della sua ammissione temporanea. Tuttavia, per i veicoli, il termine per la riesportazione può essere fissato tenendo conto del motivo e della prevedibile durata della loro permanenza nel territorio di ammissione temporanea.
+decorrere dalla data della sua ammissione temporanea. Tuttavia, per i veicoli, il
+termine per la riesportazione può essere fissato tenendo conto del motivo e della
+prevedibile durata della loro permanenza nel territorio di ammissione temporanea.
 
-29
+31
 
 0.631.24
 
 Ordinamento generale
 
 Art. 6
-Ciascuna Parte contraente ha il diritto di rifiutare o di revocare il beneficio dell’ammissione temporanea ai veicoli indicati nelle appendici I, II e III del presente allegato che, anche a titolo occasionale, carichino persone dietro pagamento, o merci, nel
-suo territorio, per scaricarle in un luogo situato nel medesimo territorio.
+Ciascuna Parte contraente ha il diritto di rifiutare o di revocare il beneficio
+dell’ammissione temporanea ai veicoli indicati nelle appendici I, II e III del presente
+allegato che, anche a titolo occasionale, carichino persone dietro pagamento, o
+merci, nel suo territorio, per scaricarle in un luogo situato nel medesimo territorio.
 Art. 7
 Le appendici del presente allegato ne costituiscono parte integrante.
 Art. 8
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea di materiale professionale (Bruxelles, 8 giugno
-19619, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+19618, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti della predetta convenzione.
 
-9
+8
 
-30
+32
 
 RS 0.631.244.54
 
@@ -1270,12 +1312,9 @@ Appendice I
 
 Materiale per la stampa, la radiodiffusione e la televisione
 Lista illustrativa
-A.
-
-Materiale per la stampa, quale:
-
+A. Materiale per la stampa, quale:
 – personal computer:
-– telecopiatrici,
+– telecopiatrici;
 – macchine per scrivere;
 – apparecchi da presa di immagini di qualsiasi genere (cinematografici o elettronici);
 – apparecchi di trasmissione, di registrazione o di riproduzione del suono o delle
@@ -1285,26 +1324,22 @@ immagini (magnetofoni, videoregistratori, lettori di videocassette, microfoni, t
 di controllo dei magnetofoni e dei videoregistratori, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
 – materiale per illuminazione (proiettori, trasformatori, supporti);
 – accessori (cassette, fotometri, obiettivi, supporti, accumulatori, cinghie di trasmissione, carica-batteria, monitor).
-B.
-
-Materiale per la radiodiffusione, quale:
-
+B. Materiale per la radiodiffusione, quale:
 – materiale per telecomunicazioni, quale apparecchi ricetrasmittenti o apparecchi
 trasmittenti per la radiodiffusione, terminali raccordabili a rete o a cavo, collegamenti via satellite;
 – apparecchi di produzione della frequenza audio (apparecchi di registrazione del
 suono, di registrazione e di riproduzione);
 – strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi, sistemi
 di controllo dei magnetofoni e dei videoregistratori, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
-– accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri magnetici per la registrazione del suono, gruppi elettrogeni, trasformatori, pile e accumulatori, carica-batteria, apparecchi di riscaldamento, di condizionamento
+– accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri
+magnetici per la registrazione del suono, gruppi elettrogeni, trasformatori, pile e
+accumulatori, carica-batteria, apparecchi di riscaldamento, di condizionamento
 dell’aria e di ventilazione, ecc.);
 – supporti di suono, registrati o meno.
-C.
-
-Materiale per la televisione, quale:
-
+C. Materiale per la televisione, quale:
 – apparecchi per la ripresa di immagini televisive;
 
-31
+33
 
 0.631.24
 
@@ -1331,7 +1366,7 @@ D. Veicoli progettati o adattati appositamente per essere utilizzati ai fini sop
 – la diffusione di immagini al rallentatore;
 – l’illuminazione.
 
-32
+34
 
 Ammissione temporanea
 
@@ -1340,10 +1375,7 @@ Appendice II
 
 Materiale cinematografico
 Lista illustrativa
-A.
-
-Materiale, quale:
-
+A. Materiale, quale:
 – apparecchi da presa di immagini di qualsiasi genere (cinematografici o elettronici);
 – strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi, sistemi
 di controllo dei magnetofoni, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
@@ -1352,15 +1384,17 @@ di controllo dei magnetofoni, multimetri, cassette per attrezzi e sacche, vettor
 – materiale per il montaggio;
 – apparecchi di registrazione o di riproduzione del suono o delle immagini (magnetofoni, videoregistratori, lettori di videocassette, microfoni, tavoli di dosaggio,
 casse acustiche);
-– supporti di suono o di immagini, registrati o meno (titoli di testa, segnali d’identificazione dell’emittente, stacchi musicali, ecc.);
+– supporti di suono o di immagini, registrati o meno (titoli di testa, segnali
+d’identificazione dell’emittente, stacchi musicali, ecc.);
 – copie rapide;
-– accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri magnetici, gruppi elettrogeni, trasformatori, batterie e accumulatori, caricabatteria,
-apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione, ecc.);
+– accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri
+magnetici, gruppi elettrogeni, trasformatori, batterie e accumulatori, caricabatteria, apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione,
+ecc.);
 – strumenti musicali, costumi, scenari e altri accessori di teatro, palchi, prodotti per
 il trucco, asciugacapelli.
 B. Veicoli progettati o adattati appositamente per essere utilizzati ai fini sopraindicati.
 
-33
+35
 
 0.631.24
 
@@ -1390,32 +1424,26 @@ di prospezione geofisica, quale:
 – strumenti e apparecchi di misurazione;
 – materiale di trivellazione;
 – apparecchi di trasmissione e di comunicazione.
-D.
-
-Materiale necessario agli esperti incaricati di combattere l’inquinamento.
-
+D. Materiale necessario agli esperti incaricati di combattere l’inquinamento.
 E. Strumenti e apparecchi necessari ai medici, ai chirurghi, ai veterinari, alle levatrici, nonché alle persone che esercitano professioni analoghe.
 F. Materiale necessario agli esperti di archeologia, paleontologia, geografia, zoologia, ecc.
 
-34
+36
 
 Ammissione temporanea
 
 0.631.24
 
-G. Materiale necessario agli artisti, alle compagnie teatrali e alle orchestre, quale
-gli oggetti utilizzati per la rappresentazione, gli strumenti musicali, gli scenari e i costumi, ecc.
-H.
-
-Materiale necessario ai conferenzieri per illustrare le conferenze.
-
+G. Materiale necessario agli artisti, alle compagnie teatrali e alle orchestre, quale gli
+oggetti utilizzati per la rappresentazione, gli strumenti musicali, gli scenari e i costumi, ecc.
+H. Materiale necessario ai conferenzieri per illustrare le conferenze.
 I. Materiale necessario in occasione di viaggi effettuati per realizzare fotografie
 (apparecchi fotografici di qualsiasi tipo, cassette, esposimetri, obiettivi, cavalletti,
 accumulatori, cinghie di trasmissione, carica-batteria, monitor, materiale per illuminazione, articoli alla moda e accessori per indossatrici, ecc.).
-J. Veicoli progettati o adattati appositamente per essere utilizzati ai fini di cui
-sopra, quali posti di controllo mobili, veicoli-officina, veicoli-laboratorio, ecc.
+J. Veicoli progettati o adattati appositamente per essere utilizzati ai fini di cui sopra,
+quali posti di controllo mobili, veicoli-officina, veicoli-laboratorio, ecc.
 
-35
+37
 
 0.631.24
 
@@ -1458,11 +1486,10 @@ iii) che è specialmente progettato per facilitare il trasporto delle merci, sen
 iv) che è progettato in modo da poter essere facilmente manipolato, in particolare durante il trasbordo da un modo di trasporto a un altro,
 v) che è progettato in modo da essere facilmente riempito e vuotato, e
 vi) che ha un volume interno di almeno un metro cubo;
-il termine «contenitore» comprende gli accessori e l’attrezzatura del contenitore in base alla sua categoria, a condizione che siano trasportati con il
-contenitore. Il termine «contenitore» non comprende i veicoli, gli accessori o
-i pezzi staccati dei veicoli, gli imballaggi e le palette. Le «carrozzerie amovibili» sono assimilate ai contenitori;
+il termine «contenitore» comprende gli accessori e l’attrezzatura del contenitore in base alla sua categoria, a condizione che siano trasportati con il contenitore. Il termine «contenitore» non comprende i veicoli, gli accessori o i
+pezzi staccati dei veicoli, gli imballaggi e le palette. Le «carrozzerie amovibili» sono assimilate ai contenitori;
 
-36
+38
 
 Ammissione temporanea
 
@@ -1503,7 +1530,8 @@ contraente per essere scaricate all’interno del territorio doganale della mede
 Capitolo II
 Campo d’applicazione
 Art. 2
-Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della presente convenzione, le merci indicate qui di seguito e importate nel quadro di un’operazione commerciale:
+Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della presente convenzione, le merci indicate qui di seguito e importate nel quadro di
+un’operazione commerciale:
 a)
 
 gli imballaggi importati pieni per essere riesportati vuoti o pieni, oppure importati vuoti per essere riesportati pieni;
@@ -1514,7 +1542,7 @@ i contenitori riempiti o meno di merci nonché gli accessori e le attrezzature
 di contenitori ammessi temporaneamente, importati con il contenitore per essere riesportati separatamente o con un altro contenitore, oppure importati
 separatamente per essere riesportati con un contenitore;
 
-37
+39
 
 0.631.24
 
@@ -1545,17 +1573,18 @@ non costituisce, di per sé, un’operazione commerciale.
 
 Art. 3
 Le disposizioni del presente allegato lasciano affatto impregiudicate le legislazioni
-doganali delle Parti contraenti applicabili all’atto dell’importazione delle merci trasportate in contenitori o in imballaggi o su palette.
+doganali delle Parti contraenti applicabili all’atto dell’importazione delle merci
+trasportate in contenitori o in imballaggi o su palette.
 Art. 4
-1.
+I. Per poter beneficiare delle agevolazioni concesse dal presente allegato:
 
-38
+40
 
-Per poter beneficiare delle agevolazioni concesse dal presente allegato:
 a)
 
-gli imballaggi devono essere riesportati unicamente dal beneficiario dell’ammissione temporanea. Essi non possono essere utilizzati nel traffico interno
-neppure occasionalmente;
+gli imballaggi devono essere riesportati unicamente dal beneficiario
+dell’ammissione temporanea. Essi non possono essere utilizzati nel traffico
+interno neppure occasionalmente;
 
 b)
 
@@ -1594,13 +1623,16 @@ Ammissione temporanea
 2. Ogni Parte contraente ha il diritto di rifiutare l’ammissione temporanea ai contenitori, alle palette o agli imballaggi che hanno formato oggetto di acquisto, locazione-vendita, noleggio o di un contratto simile concluso da una persona stabilita o
 residente nel suo territorio.
 Art. 5
-1. L’ammissione temporanea dei contenitori, delle palette e degli imballaggi è concessa senza che venga richiesto alcun documento doganale e senza che venga costituita alcuna garanzia.
-2. In sostituzione del documento doganale e della garanzia per i contenitori, il beneficiario dell’ammissione temporanea può essere tenuto ad impegnarsi per iscritto:
+1. L’ammissione temporanea dei contenitori, delle palette e degli imballaggi è
+concessa senza che venga richiesto alcun documento doganale e senza che venga
+costituita alcuna garanzia.
+2. In sostituzione del documento doganale e della garanzia per i contenitori, il
+beneficiario dell’ammissione temporanea può essere tenuto ad impegnarsi per iscritto:
 i)
 
 a fornire all’autorità doganale, a sua richiesta, le informazioni dettagliate relative ai movimenti di ogni contenitore vincolato al regime dell’ammissione
 temporanea, ivi comprese le date e i luoghi di entrata nel territorio di ammissione temporanea e di uscita da tale territorio, oppure la lista dei contenitori
-accompagnata da un impegno scritto di riesportazione;
+accompagnata da un impegno scritto dì riesportazione;
 
 ii)
 
@@ -1612,7 +1644,8 @@ all’autorità doganale un impegno scritto in merito alla loro riesportazione.
 4. Le persone che si avvalgono regolarmente del regime dell’ammissione temporanea sono autorizzate a sottoscrivere un impegno globale.
 Art. 6
 Il termine per la riesportazione delle merci importate nel quadro di un’operazione
-commerciale è di almeno sei mesi a decorrere dalla data della loro ammissione temporanea.
+commerciale è di almeno sei mesi a decorrere dalla data della loro ammissione
+temporanea.
 Art. 7
 Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni di cui
 all’articolo 29 della presente convenzione, nei confronti:
@@ -1627,7 +1660,7 @@ dell’articolo 5, paragrafo 1, del presente allegato.
 Art. 8
 Le appendici del presente allegato ne costituiscono parte integrante.
 
-39
+41
 
 0.631.24
 
@@ -1636,23 +1669,23 @@ Ordinamento generale
 Art. 9
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, le convenzioni e disposizioni qui di seguito indicate:
-– convenzione europea relativa al regime doganale delle palette utilizzate per trasporti internazionali, Ginevra, 9 dicembre 196010;
+– convenzione europea relativa al regime doganale delle palette utilizzate per trasporti internazionali, Ginevra, 9 dicembre 19609;
 – convenzione doganale relativa all’importazione temporanea degli imballaggi,
-Bruxelles, 6 ottobre 196011;
+Bruxelles, 6 ottobre 196010;
 – articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale
-relativa ai contenitori, Ginevra, 2 dicembre 197212;
+relativa ai contenitori, Ginevra, 2 dicembre 197211;
 – articoli 3, 5 e 6 (1.b e 2) della convenzione internazionale per facilitare
 l’importazione dei campioni commerciali e del materiale pubblicitario, Ginevra, 7
-novembre 195213,
+novembre 195212,
 negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che
 sono Parti contraenti delle predette convenzioni.
 
+9
 10
 11
 12
-13
 
-40
+42
 
 RS 0.631.250.12
 RS 0.631.244.53
@@ -1669,13 +1702,15 @@ Lista delle merci conformemente all’articolo 2, lettera g)
 2. Merci che devono essere impiegate per prove, controlli, esperimenti o dimostrazioni.
 3. Pellicole cinematografiche impressionate e sviluppate, positivi e altri supporti di
 immagini registrati destinati ad essere visionati prima della loro utilizzazione commerciale.
-4. Pellicole cinematografiche, nastri magnetici, pellicole magnetizzate ed altri supporti di suono o di immagini destinati alla sonorizzazione, al doppiaggio o alla riproduzione.
+4. Pellicole cinematografiche, nastri magnetici, pellicole magnetizzate ed altri
+supporti di suono o di immagini destinati alla sonorizzazione, al doppiaggio o alla
+riproduzione.
 5. Supporti d’informazione registrati, inviati gratuitamente e destinati ad essere
 utilizzati nell’elaborazione automatica dei dati.
-6. Oggetti (ivi compresi i veicoli) che, per loro natura, possono servire unicamente
-a propagandare un articolo determinato o a uno scopo determinato.
+6. Oggetti (ivi compresi i veicoli) che, per loro natura, possono servire unicamente a
+propagandare un articolo determinato o a uno scopo determinato.
 
-41
+43
 
 0.631.24
 
@@ -1702,9 +1737,11 @@ tara del contenitore, comprese tutte le attrezzature fisse.
 2. Il paese di appartenenza del contenitore può essere indicato per intero o per
 mezzo del codice di paese ISO alfa-2 previsto nella norma internazionale ISO 3166
 o con la sigla in uso per indicare il paese d’immatricolazione degli autoveicoli per la
-circolazione stradale internazionale. Ogni paese può subordinare l’impiego sui contenitori del suo nome o della sua sigla all’osservanza delle disposizioni della propria
-legislazione nazionale. L’identificazione del proprietario o dell’utilizzatore può essere effettuata indicandone il nome o con una sigla, consacrata dall’uso, esclusi i
-simboli quali emblemi o bandiere.
+circolazione stradale internazionale. Ogni paese può subordinare l’impiego sui
+contenitori del suo nome o della sua sigla all’osservanza delle disposizioni della
+propria legislazione nazionale. L’identificazione del proprietario o dell’utilizzatore
+può essere effettuata indicandone il nome o con una sigla, consacrata dall’uso,
+esclusi i simboli quali emblemi o bandiere.
 3. Affinché i marchi e i numeri d’identificazione figuranti sui contenitori possano
 considerarsi iscritti in modo duraturo, quando venga utilizzato un foglio di plastica
 devono essere soddisfatte le seguenti condizioni:
@@ -1720,11 +1757,11 @@ quando i marchi e i numeri d’identificazione debbano essere modificati, la
 striscia da sostituire deve essere completamente rimossa prima d’incollare la
 nuova. £ vietato apporre la nuova striscia sulla vecchia.
 
-4. Le specifiche relative all’utilizzazione di un foglio di plastica per la marcatura
-dei contenitori di cui al punto 3 della presente appendice non escludono la possibilità
-di avvalersi di altri metodi di marcatura duratura.
+4. Le specifiche relative all’utilizzazione di un foglio di plastica per la marcatura dei
+contenitori di cui al punto 3 della presente appendice non escludono la possibilità di
+avvalersi di altri metodi di marcatura duratura.
 
-42
+44
 
 Ammissione temporanea
 
@@ -1769,14 +1806,15 @@ Art. 3
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
 a)
 
-le merci importate nel quadro di un processo di fabbricazione devono appartenere ad una persona stabilita fuori del territorio di ammissione temporanea ed essere destinate ad una persona stabilita in detto territorio;
+le merci importate nel quadro di un processo di fabbricazione devono appartenere ad una persona stabilita fuori del territorio di ammissione temporanea
+ed essere destinate ad una persona stabilita in detto territorio;
 
 b)
 
 la totalità o parte (secondo le disposizioni della legislazione nazionale) della
 produzione risultante dall’impiego delle merci importate nel quadro di un
 
-43
+45
 
 0.631.24
 
@@ -1792,10 +1830,10 @@ cui consegna subisce un ritardo o che debbono essere riparati.
 Art. 4
 1. Il termine per la riesportazione delle merci di cui all’articolo 1, paragrafo 1 del
 presente allegato è di almeno dodici mesi a decorrere dalla data della loro ammissione temporanea.
-2. Il termine per la riesportazione dei mezzi di produzione sostitutivi è di almeno
-sei mesi a decorrere dalla data della loro ammissione temporanea.
+2. Il termine per la riesportazione dei mezzi di produzione sostitutivi è di almeno sei
+mesi a decorrere dalla data della loro ammissione temporanea.
 
-44
+46
 
 Ammissione temporanea
 
@@ -1810,7 +1848,7 @@ Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
 a)
 
-«merci importate a fini educativi, scientifici o culturali»:
+«merci importate a fini educativi, scientifici o cultirali»:
 il materiale scientifico e didattico, il materiale per il conforto dei marittimi e
 ogni altra merce importata nel quadro di un’attività educativa, scientifica o
 culturale;
@@ -1821,11 +1859,11 @@ alla lettera a):
 i) «materiale scientifico e didattico»:
 i modelli, gli strumenti, gli apparecchi, le macchine e i loro accessori utilizzati per la ricerca scientifica e l’insegnamento o la formazione professionale;
 ii) «materiale per il conforto dei marittimi»:
-il materiale destinato alle attività di carattere culturale, educativo, ricreativo, religioso o sportivo delle persone che svolgono compiti inerenti al funzionamento o al servizio in mare di una nave estera adibita al
-traffico marittimo internazionale.
+il materiale destinato alle attività di carattere culturale, educativo, ricreativo, religioso o sportivo delle persone che svolgono compiti inerenti
+al funzionamento o al servizio in mare di una nave estera adibita al traffico marittimo internazionale.
 Liste illustrative del «materiale didattico», del «materiale per il conforto dei
-marittimi» e di «ogni altra merce importata nel quadro di un’attività educativa, scientifica o culturale» figurano rispettivamente nelle appendici I, II e
-III del presente allegato.
+marittimi» e di «ogni altra merce importata nel quadro di un’attività educativa, scientifica o culturale» figurano rispettivamente nelle appendici I, II e III
+del presente allegato.
 
 Capitolo II
 Campo d’applicazione
@@ -1837,11 +1875,11 @@ le merci importate esclusivamente a fini educativi, scientifici o culturali;
 
 b)
 
-i pezzi di ricambio relativi al materiale scientifico e didattico vincolato al regime dell’ammissione temporanea ai sensi della lettera a), nonché gli utensili
-appositamente progettati per la manutenzione, il controllo, la calibratura o la
-riparazione del predetto materiale.
+i pezzi di ricambio relativi al materiale scientifico e didattico vincolato al
+regime dell’ammissione temporanea ai sensi della lettera a), nonché gli utensili appositamente progettati per la manutenzione, il controllo, la calibratura
+o la riparazione del predetto materiale.
 
-45
+47
 
 0.631.24
 
@@ -1860,14 +1898,16 @@ della loro destinazione. Esse non devono essere utilizzate a fini commerciali;
 b)
 
 il materiale per il conforto dei marittimi deve essere utilizzato a bordo di navi straniere adibite al traffico marittimo internazionale o temporaneamente
-sbarcato da una nave per essere utilizzato a terra dall’equipaggio, o importato per essere utilizzato in luoghi di ritrovo, circoli e locali di ricreazione
-per marittimi gestiti da organismi ufficiali o da organizzazioni religiose o di
-altro genere, senza scopo di lucro, e in luoghi di culto in cui si celebrano regolarmente funzioni religiose per i marittimi.
+sbarcato da una nave per essere utilizzato a terra dall’equipaggio, o importato per essere utilizzato in luoghi di ritrovo, circoli e locali di ricreazione per
+marittimi gestiti da organismi ufficiali o da organizzazioni religiose o di altro genere, senza scopo di lucro, e in luoghi di culto in cui si celebrano regolarmente funzioni religiose per i marittimi.
 
 Art. 4
 L’ammissione temporanea di materiale scientifico e didattico e di materiale per il
-conforto dei marittimi utilizzato a bordo delle navi è accordata senza che venga richiesto alcun documento doganale e senza che venga costituita alcuna garanzia. Per
-quanto riguarda il materiale scientifico e didattico possono essere richiesti, all’occorrenza, l’inventario di detto materiale e un impegno scritto in merito alla sua riesportazione.
+conforto dei marittimi utilizzato a bordo delle navi è accordata senza che venga
+richiesto alcun documento doganale e senza che venga costituita alcuna garanzia.
+Per quanto riguarda il materiale scientifico e didattico possono essere richiesti,
+all’occorrenza, l’inventario di detto materiale e un impegno scritto in merito alla sua
+riesportazione.
 Art. 5
 Il termine per la riesportazione delle merci importate a fini educativi, scientifici o
 culturali è di dodici mesi a decorrere dalla data della loro ammissione temporanea.
@@ -1877,29 +1917,31 @@ all’articolo 29 della presente convenzione, nei confronti delle disposizioni d
 Art. 7
 Le appendici del presente allegato ne costituiscono parte integrante.
 
-46
+48
 
 Ammissione temporanea
 
 0.631.24
 
 Art. 8
-Al momento della sua entrata in vigore il presente allegato, conformemente all’articolo 27 della presente convenzione, abroga e sostituisce la convenzione doganale
-relativa al materiale ricreativo destinato alla gente di mare (Bruxelles, 1° dicembre
-196414, la convenzione doganale relativa all’importazione temporanea di materiale
-scientifico (Bruxelles, Il giugno 196815, e la convenzione doganale relativa all’importazione temporanea di materiale pedagogico (Bruxelles, 8 giugno 197016, negli
-scambi tra le Parti contraenti che hanno accettato il presente allegato e che sono Parti
-contraenti delle predette convenzioni.
+Al momento della sua entrata in vigore il presente allegato, conformemente
+all’articolo 27 della presente convenzione, abroga e sostituisce la convenzione
+doganale relativa al materiale ricreativo destinato alla gente di mare (Bruxelles, 1°
+dicembre 196413, la convenzione doganale relativa all’importazione temporanea di
+materiale scientifico (Bruxelles, Il giugno 196814, e la convenzione doganale relativa
+all’importazione temporanea di materiale pedagogico (Bruxelles, 8 giugno 197015,
+negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che
+sono Parti contraenti delle predette convenzioni.
 
+13
 14
 15
-16
 
 RS 0.631.145.273
 RS 0.631.242.011
 RS 0.631.242.012
 
-47
+49
 
 0.631.24
 
@@ -1909,7 +1951,7 @@ Appendice I
 
 Lista illustrativa
 
-48
+50
 
 a)
 
@@ -1946,7 +1988,7 @@ Altro materiale, quale:
 – strumenti, apparecchi e modelli concepiti per la dimostrazione;
 – collezioni di oggetti corredati di informazioni didattiche, visive o sonore, preparate per l’insegnamento di una materia («study kits»);
 – strumenti, apparecchi, utensileria e macchine utensili per l’apprendimento di tecniche o di mestieri;
-– materiali, compresi i veicoli progettati o adattati appositamente per essere utilizzati da soccorritori, destinati alla formazione di persone chiamate a prestare soccorso.
+– materiali, compresi i veicoli progettati o adattati appositamente per esere utilizzati da soccorritori, destinati alla formazione di persone chiamate a prestare soccorso.
 
 Ammissione temporanea
 
@@ -2002,7 +2044,7 @@ f)
 
 Parti, pezzi staccati e accessori del materiale di conforto.
 
-49
+51
 
 0.631.24
 
@@ -2013,7 +2055,7 @@ Appendice III
 Lista illustrativa
 Merci quali:
 
-50
+52
 
 1.
 
@@ -2039,7 +2081,7 @@ a)
 
 «viaggiatore»:
 chiunque entri temporaneamente nel territorio di una Parte contraente in cui
-non abbia la residenza normale per turismo, sport, affari, riunioni professionali, salute, studi, ecc.;
+non abbia la residenza normale per turismo, sport, affari, riunioni professionali, salute,studi, ecc.;
 
 b)
 
@@ -2060,7 +2102,7 @@ Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della presente convenzione, gli effetti personali e le merci importate a fini sportivi.
 
-51
+53
 
 0.631.24
 
@@ -2084,7 +2126,8 @@ in numero ragionevole tenuto conto della loro destinazione.
 Art. 4
 1. Viene accordata l’ammissione temporanea per gli effetti personali senza che
 venga richiesto un documento doganale e senza che venga costituita alcuna garanzia,
-eccezion fatta per gli articoli soggetti ad un’elevata aliquota di dazi e tasse all’importazione.
+eccezion fatta per gli articoli soggetti ad un’elevata aliquota di dazi e tasse
+all’importazione.
 2. Per le merci importate a fini sportivi, in sostituzione del documento doganale e
 della costituzione di una garanzia può essere richiesto l’inventario di dette merci e,
 per quanto possibile, un impegno scritto in merito alla loro riesportazione.
@@ -2097,12 +2140,13 @@ Art. 6
 Le appendici del presente allegato ne costituiscono parte integrante.
 Art. 7
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
-conformemente all’articolo 27 della presente convenzione, le disposizioni degli articoli da 2 a 5 della convenzione sulle facilitazioni doganali a favore del turismo,
-(Nuova York, 4 giugno 195417, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
+conformemente all’articolo 27 della presente convenzione, le disposizioni degli
+articoli da 2 a 5 della convenzione sulle facilitazioni doganali a favore del turismo,
+(Nuova York, 4 giugno 195416, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
 
-17
+16
 
-52
+54
 
 RS 0.631.250.21
 
@@ -2141,7 +2185,7 @@ inferiore a 5,5 m, sci, racchette da tennis, tavole da surf, tavole a vela, attr
 getta» importati per essere utilizzati con questo materiale.
 20. Altri articoli aventi manifestamente carattere personale.
 
-53
+55
 
 0.631.24
 
@@ -2150,16 +2194,10 @@ Ordinamento generale
 Appendice II
 
 Lista illustrativa
-A.
-
-Materiale per l’atletica leggera, quale:
-
+A. Materiale per l’atletica leggera, quale:
 – ostacoli,
 – giavellotti, dischi, aste, pesi, martelli.
-B.
-
-Materiale per giochi con la palla, quale:
-
+B. Materiale per giochi con la palla, quale:
 – palle di qualsiasi genere,
 – racchette, mazzette, mazze da golf, bastoni, mazze da baseball e articoli affini,
 – reti di qualsiasi tipo,
@@ -2175,14 +2213,8 @@ E. Materiale per gli sport nautici, quale:
 – canoe e kayak,
 – barche a vela e a remi, vele, imbarcazioni leggere per il canottaggio e pagaie,
 – acquaplani e vele.
-F.
-
-Veicoli, quali autovetture, motociclette, natanti.
-
-G.
-
-Materiale destinato a varie manifestazioni, quale:
-
+F. Veicoli, quali autovetture, motociclette, natanti.
+G. Materiale destinato a varie manifestazioni, quale:
 – armi da tiro sportivo e munizioni,
 – cicli senza motore,
 – archi e frecce,
@@ -2196,20 +2228,17 @@ Materiale destinato a varie manifestazioni, quale:
 – materiale per l’alpinismo,
 – cassette musicali per accompagnare le dimostrazioni.
 
-54
+56
 
 Ammissione temporanea
 
-H.
-
 0.631.24
 
-Materiale ausiliario, quale:
-
+H. Materiale ausiliario, quale:
 – materiale di misurazione e affissione dei risultati,
 – apparecchi per l’analisi del sangue e dell’urina.
 
-55
+57
 
 0.631.24
 
@@ -2240,9 +2269,10 @@ propaganda turistica deve appartenere ad una persona stabilita fuori del territo
 ammissione temporanea ed essere importato in quantità ragionevole tenuto conto
 della sua destinazione.
 Art. 4
-Il termine per la riesportazione del materiale di propaganda turistica è di almeno dodici mesi a decorrere dalla data della sua ammissione temporanea.
+Il termine per la riesportazione del materiale di propaganda turistica è di almeno
+dodici mesi a decorrere dalla data della sua ammissione temporanea.
 
-56
+58
 
 Ammissione temporanea
 
@@ -2254,22 +2284,21 @@ materiale di propaganda turistica indicato qui di seguito:
 a)
 
 documenti (opuscoli, stampati, libri, riviste, guide, manifesti incorniciati o
-meno, fotografie e ingrandimenti fotografici non incorniciati, carte geografiche illustrate o meno, vetrofanie) destinati ad essere distribuiti gratuitamente, purché tali documenti non contengano più del 25% di pubblicità
-commerciale privata e purché il loro scopo di propaganda di carattere generale sia evidente;
+meno, fotografie e ingrandimenti fotografici non incorniciati, carte geografiche illustrate o meno, vetrofanie) destinati ad essere distribuiti gratuitamente, purché tali documenti non contengano più del 25% di pubblicità commerciale privata e purché il loro scopo di propaganda di carattere generale sia
+evidente;
 
 b)
 
-gli elenchi e gli annuari di alberghi stranieri, pubblicati dagli enti del turismo
+gli elenchi e gli annuari di alberghi stranieri, pubblicati dagli enti dei turisino
 ufficiali o sotto il loro patrocinio, e gli orari relativi ai servizi di trasporto gestiti all’estero, se tali documenti sono destinati alla distribuzione gratuita e
 non contengono più del 25% di pubblicità commerciale privata;
 
 c)
 
 il materiale tecnico inviato ai rappresentanti accreditati o ai corrispondenti
-designati dagli enti ufficiali del turismo nazionali, non destinato alla distribuzione, cioè gli annuari, gli elenchi degli abbonati del telefono, le liste di
-alberghi, i cataloghi di fiere, i campioni di prodotti dell’artigianato di valore
-trascurabile, la documentazione su musei, università, stazioni termali o altre
-istituzioni analoghe.
+designati dagli enti ufficiali del turismo nazionali, non destinato alla distribuzione, cioè gli annuari, gli elenchi degli abbonati del telefono, le liste
+di alberghi, i cataloghi di fiere, i campioni di prodotti dell’artigianato di valore trascurabile, la documentazione su musei, università, stazioni termali o
+altre istituzioni analoghe.
 
 Art. 6
 L’appendice del presente allegato ne costituisce parte integrante.
@@ -2278,14 +2307,14 @@ Al momento della sua entrata in vigore il presente allegato abroga e sostituisce
 conformemente all’articolo 27 della presente convenzione, il Protocollo aggiuntivo
 alla convenzione sulle facilitazioni doganali a favore del turismo, relativo
 all’importazione di documenti e di materiale di propaganda turistica, (Nuova York, 4
-giugno 195418, negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 195417, negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti del predetto Protocollo.
 
-18
+17
 
 RS 0.631.250.211
 
-57
+59
 
 0.631.24
 
@@ -2299,14 +2328,17 @@ corrispondenti designati da enti del turismo ufficiali nazionali o in altri loca
 autorizzati dall’autorità doganale del territorio di ammissione temporanea: quadri
 e disegni, fotografie e ingrandimenti fotografici incorniciati, libri d’arte, dipinti,
 stampe o litografie, sculture, arazzi e altre opere d’arte simili.
-2. Materiale per esposizione (vetrine, supporti e oggetti simili), ivi compresi gli apparecchi elettrici o meccanici necessari per il loro funzionamento.
-3. Film documentari, dischi, nastri magnetici impressionati e altre registrazioni sonore, destinati a spettacoli gratuiti, ad esclusione di quelli il cui soggetto tende
-alla propaganda commerciale e di quelli correntemente messi in vendita nel territorio di ammissione temporanea.
+2. Materiale per esposizione (vetrine, supporti e oggetti simili), ivi compresi gli
+apparecchi elettrici o meccanici necessari per il loro funzionamento.
+3. Film documentari, dischi, nastri magnetici impressionati e altre registrazioni
+sonore, destinati a spettacoli gratuiti, ad esclusione di quelli il cui soggetto tende
+alla propaganda commerciale e di quelli correntemente messi in vendita nel
+territorio di ammissione temporanea.
 4. Vessilli in numero ragionevole.
 5. Diorama, modelli, diapositive, clichés per la stampa, negativi fotografici.
 6. Esemplari in numero ragionevole di prodotti dell’artigianato nazionale, di costumi regionali e di altri simili di carattere folcloristico.
 
-58
+60
 
 Ammissione temporanea
 
@@ -2347,7 +2379,7 @@ Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione le merci importate in regime di traffico frontaliero.
 
-59
+61
 
 0.631.24
 
@@ -2383,12 +2415,14 @@ costituita alcuna garanzia.
 2. Ciascuna delle Parti contraenti può subordinare il beneficio dell’ammissione
 temporanea delle merci importate in regime di traffico frontaliero alla presentazione
 dell’inventario di dette merci e di un impegno scritto in merito alla loro riesportazione.
-3. Il beneficio dell’ammissione temporanea può essere accordato anche dietro semplice iscrizione in un registro depositato nell’ufficio doganale.
+3. Il beneficio dell’ammissione temporanea può essere accordato anche dietro
+semplice iscrizione in un registro depositato nell’ufficio doganale.
 Art. 5
 1. Il termine per la riesportazione delle merci importate in regime di traffico frontaliero è di almeno dodici mesi a decorrere dalla data della loro ammissione temporanea.
-2. Tuttavia, il materiale destinato alla coltivazione dei terreni deve essere riesportato a lavori ultimati.
+2. Tuttavia, il materiale destinato alla coltivazione dei terreni deve essere riesportato
+a lavori ultimati.
 
-60
+62
 
 Ammissione temporanea
 
@@ -2433,7 +2467,7 @@ c)
 
 le spedizioni aventi carattere di urgenza devono essere destinate a persone
 autorizzate dalle autorità competenti del territorio di ammissione temporanea.
-61
+63
 
 0.631.24
 
@@ -2443,16 +2477,17 @@ Art. 4
 1. Per il materiale medico-chirurgico e di laboratorio devono poter essere accettati,
 in sostituzione del documento doganale e della garanzia, l’inventario di tali merci e
 un impegno scritto in merito alla loro riesportazione.
-2. L’ammissione temporanea delle spedizioni aventi carattere di urgenza è accordata senza che venga richiesto un documento doganale e senza che venga costituita
+2. L’ammissione temporanea delle spedizioni aventi carattere di urgenza è accordata
+senza che venga richiesto un documento doganale e senza che venga costituita
 alcuna garanzia. Tuttavia, l’autorità doganale può chiedere che vengano presentati
 l’inventario di tali merci e un impegno scritto in merito alla loro riesportazione.
 Art. 5
-1. Il termine per la riesportazione del materiale medico-chirurgico e di laboratorio
-è stabilito tenendo conto delle necessità.
+1. Il termine per la riesportazione del materiale medico-chirurgico e di laboratorio è
+stabilito tenendo conto delle necessità.
 2. Il termine per la riesportazione delle spedizioni aventi carattere di urgenza è di
 almeno dodici mesi a decorrere dalla data della loro ammissione temporanea.
 
-62
+64
 
 Ammissione temporanea
 
@@ -2491,14 +2526,14 @@ e)
 
 «serbatoi normali»:
 i serbatoi previsti dal costruttore su tutti i mezzi di trasporto dello stesso tipo
-del mezzo considerato e la cui sistemazione permanente consente l’utilizzazione diretta di un tipo di carburante, sia per la trazione dei mezzi di
+dei mezzo considerato e la cui sistemazione permanente consente l’utilizzazione diretta di un tipo di carburante, sia per la trazione dei mezzi di
 trasporto sia, all’occorrenza, per il funzionamento, durante il trasporto, dei
 sistemi di refrigerazione o di altri sistemi.
 Sono parimenti considerati serbatoi normali i serbatoi installati sui mezzi di
 trasporto che consentono l’utilizzazione diretta di altri tipi di carburante
-nonché i serbatoi adattati ad altri sistemi di cui possono essere muniti i mezzi di trasporto.
+nonché i serbatoi adattati ad altri sistemi di cui possono ess ere muniti i mezzi di trasporto.
 
-63
+65
 
 0.631.24
 
@@ -2515,12 +2550,13 @@ i mezzi di trasporto per uso commerciale o per uso privato;
 b)
 
 i pezzi di ricambio e le attrezzature importate per la riparazione di un mezzo
-di trasporto già importato temporaneamente. I pezzi e le attrezzature sostituiti, non riesportati, sono soggetti ai dazi e alle tasse all’importazione a meno che ad essi non venga attribuita una delle destinazioni previste
-dall’articolo 14 della presente convenzione.
+di trasporto già importato temporaneamente. I pezzi e le attrezzature sostituiti, non riesportati, sono soggetti ai dazi e alle tasse all’importazione a meno
+che ad essi non venga attribuita una delle destinazioni previste dall’articolo
+14 della presente convenzione.
 
 Art. 3
-Le normali operazioni di manutenzione e le riparazioni dei mezzi di trasporto diventate necessarie durante il viaggio, a destinazione o all’interno del territorio di
-ammissione temporanea, e che sono effettuate durante il vincolo al regime dell’ammissione temporanea, non costituiscono una modifica ai sensi dell’articolo 1, lettera a) della presente convenzione.
+Le normali operazioni di manutenzione e le riparazioni dei mezzi di trasporto diventate necessarie durante il viaggio, a destinazione o all’interno del territorio di ammissione temporanea, e che sono effettuate durante il vincolo al regime dell’ammissione temporanea, non costituiscono una modifica ai sensi dell’articolo 1, lettera
+a) della presente convenzione.
 Art. 4
 1. I combustibili e i carburanti contenuti nei serbatoi normali dei mezzi di trasporto
 importati temporaneamente e i lubrificanti destinati alle normali esigenze di detti
@@ -2529,7 +2565,8 @@ senza essere soggetti ad alcuna proibizione o restrizione all’importazione.
 2. Per quanto riguarda i veicoli stradali a motore per uso commerciale, ciascuna
 Parte contraente ha tuttavia il diritto di stabilire massimali per i quantitativi di combustibili e di carburanti che possono essere ammessi in franchigia dei dazi e delle
 tasse all’importazione, senza che siano soggetti ad alcuna proibizione o restrizione
-all’importazione sul suo territorio e che sono contenuti nei serbatoi normali del veicolo stradale a motore importato temporaneamente.
+all’importazione sul suo territorio e che sono contenuti nei serbatoi normali del
+veicolo stradale a motore importato temporaneamente.
 
 Capitolo III
 Disposizioni varie
@@ -2537,16 +2574,16 @@ Art. 5
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
 a)
 
-64
+66
 
 i mezzi di trasporto per uso commerciale devono essere immatricolati in un
-territorio diverso da quello di ammissione temporanea, a nome di una persona stabilita o residente fuori del territorio di ammissione temporanea, ed
+territorio diverso da quello di ammissione temporanea, a nome di una persona stabilita o residente fuori del territorio di ammissione temporanea, ed es-
 
 Ammissione temporanea
 
 0.631.24
 
-essere importati e utilizzati da persone che esercitano la loro attività a partire
+sere importati e utilizzati da persone che esercitano la loro attività a partire
 da tale territorio;
 b)
 
@@ -2590,14 +2627,15 @@ ultimate le operazioni di trasporto per cui erano stati importati.
 temporanea per un periodo consecutivo o meno di sei mesi per periodo di dodici
 mesi.
 
-65
+67
 
 0.631.24
 
 Ordinamento generale
 
 Art. 10
-Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni previste dall’articolo 29 della presente convenzione, nei confronti:
+Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni
+previste dall’articolo 29 della presente convenzione, nei confronti:
 a)
 
 dell’articolo 2, lettera a), per quanto riguarda l’ammissione temporanea, per
@@ -2615,16 +2653,18 @@ del presente allegato.
 Art. 11
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
-relativa all’importazione temporanea dei veicoli stradali privati (Nuova York, 4 giugno 195419), la convenzione doganale relativa all’importazione temporanea dei veicoli stradali commerciali (Ginevra, 18 maggio 195620) e la convenzione doganale
+relativa all’importazione temporanea dei veicoli stradali privati (Nuova York, 4
+giugno 195418), la convenzione doganale relativa all’importazione temporanea dei
+veicoli stradali commerciali (Ginevra, 18 maggio 195619) e la convenzione doganale
 relativa alla temporanea importazione per uso privato di aerei e delle imbarcazioni
-da diporto (Ginevra, 18 maggio 195621), negli scambi tra le Parti contraenti che
+da diporto (Ginevra, 18 maggio 195620), negli scambi tra le Parti contraenti che
 hanno accettato il presente allegato e che sono Parti contraenti delle predette convenzioni.
 
+18
 19
 20
-21
 
-66
+68
 
 RS 0.631.251.4
 RS 0.631.252.52
@@ -2663,7 +2703,8 @@ le importazioni effettuate da frontalieri tra due zone di frontiera attigue.
 Capitolo II
 Campo d’applicazione
 Art. 2
-Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione gli animali importati per i fini elencati nell’appendice del presente allegato.
+Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione gli animali importati per i fini elencati nell’appendice del presente
+allegato.
 
 Capitolo III
 Disposizioni varie
@@ -2680,22 +2721,23 @@ gli animali da tiro utilizzati per la coltivazione di terreni situati nella zona
 frontiera di ammissione temporanea devono essere importati da frontalieri
 della zona di frontiera attigua a quella di ammissione temporanea.
 
-67
+69
 
 0.631.24
 
 Ordinamento generale
 
 Art. 4
-1. L’ammissione temporanea degli animali da tiro di cui all’articolo 3, lettera b)
-del presente allegato o degli animali importati per la transumanza o il pascolo su
-terreni situati nella zona di frontiera è accordata senza che venga richiesto alcun
-documento doganale e senza che venga costituita alcuna garanzia.
+1. L’ammissione temporanea degli animali da tiro di cui all’articolo 3, lettera b) del
+presente allegato o degli animali importati per la transumanza o il pascolo su terreni
+situati nella zona di frontiera è accordata senza che venga richiesto alcun documento
+doganale e senza che venga costituita alcuna garanzia.
 2. Ciascuna Parte contraente può subordinare il beneficio dell’ammissione temporanea degli animali di cui al paragrafo 1 alla presentazione di un inventario e di un
 impegno scritto in merito alla loro riesportazione.
 Art. 5
-1. Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni
-di cui all’articolo 29 della presente convenzione, nei confronti dell’articolo 4, paragrafo 1 del presente allegato.
+1. Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni di
+cui all’articolo 29 della presente convenzione, nei confronti dell’articolo 4, paragrafo
+1 del presente allegato.
 2. Ciascuna Parte contraente ha parimenti il diritto di formulare una riserva, alle
 condizioni di cui all’articolo 29 della presente convenzione, nei confronti dei punti
 12 e 13 dell’appendice del presente allegato.
@@ -2705,7 +2747,7 @@ dalla data della loro ammissione temporanea.
 Art. 7
 L’appendice del presente allegato ne costituisce parte integrante.
 
-68
+70
 
 Ammissione temporanea
 
@@ -2730,7 +2772,7 @@ ciechi, ecc.)
 13. Esecuzione di un lavoro o di un trasporto
 14. Uso medico (produzione di veleno, ecc.)
 
-69
+71
 
 0.631.24
 
@@ -2769,9 +2811,11 @@ presente allegato.
 Capitolo III
 Disposizioni varie
 Art. 3
-Per poter beneficiare delle agevolazioni concesse dal presente allegato le merci importate in sospensione parziale devono appartenere ad una persona stabilita o residente fuori del territorio di ammissione temporanea.
+Per poter beneficiare delle agevolazioni concesse dal presente allegato le merci
+importate in sospensione parziale devono appartenere ad una persona stabilita o
+residente fuori del territorio di ammissione temporanea.
 
-70
+72
 
 Ammissione temporanea
 
@@ -2788,7 +2832,8 @@ merci se queste fossero state immesse in consumo il giorno in cui sono state vin
 Art. 6
 L’importo dei dazi e delle tasse all’importazione da riscuotere non deve, in alcun
 caso, essere superiore a quello che sarebbe stato riscosso in caso di immissione in
-consumo delle merci in causa il giorno in cui sono state vincolate al regime dell’ammissione temporanea.
+consumo delle merci in causa il giorno in cui sono state vincolate al regime
+dell’ammissione temporanea.
 Art. 7
 1. La riscossione dell’importo dei dazi e delle tasse all’importazione esigibili a
 norma del presente allegato è effettuata dall’autorità competente a regime appurato.
@@ -2797,118 +2842,159 @@ merci, l’importo dei dazi e delle tasse all’importazione eventualmente già 
 titolo della sospensione parziale deve essere detratto dall’importo dei dazi e delle
 tasse all’importazione da pagare a titolo di immissione in consumo.
 Art. 8
-Il termine per la riesportazione delle merci importate in sospensione parziale è stabilito tenendo conto delle disposizioni degli articoli 5 e 6 del presente allegato.
+Il termine per la riesportazione delle merci importate in sospensione parziale è
+stabilito tenendo conto delle disposizioni degli articoli 5 e 6 del presente allegato.
 Art. 9
 Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni di cui
 all’articolo 29 della presente convenzione, nei confronti dell’articolo 2 del presente
 allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
-71
+73
 
 0.631.24
 
 Ordinamento generale
 
-Campo d’applicazione il 15 ottobre 1995
+Campo d’applicazione della convenzione il 7 giugno 2005
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
-Australia*
-Austria*
-Cina*
-Giordania*
-Mauritius*
-Nigeria*
-Polonia*
+Algeria
+Australia
+Austria
+Cina
+Danimarca
+Giordania
+Hong Kong
+Lituania
+Maurizio
+Mongolia
+Nigeria
+Polonia
+Repubblica Ceca
+Slovacchia
+Slovenia
+Spagna
 Svizzera*
-Zimbabwe*
-Hong Kong*
-(Amministrazione
-delle dogane)
+Tagikistan
+Zimbabwe
 
+8 maggio
 9 gennaio
 29 settembre
 27 agosto
+18 giugno
 24 giugno
+15 febbraio
+26 febbraio
 7 giugno
+5 giugno
 10 giugno
 12 settembre
+24 novembre
+22 settembre
+23 ottobre
+18 giugno
 11 maggio
+27 agosto
 17 novembre
-15 febbraio
 
 *
 
 Entrata in vigore
 
+1998
 1992 A
 1994 A
 1993 A
+1997
 1992 A
 1995 A
+1998 A
+1995 A
+2003 A
 1993
 1995 A
+1999
+2000 A
+2000 A
+1997
 1995
+1997 A
 1992
-1995 A
 
+8 agosto
 27 novembre
 29 dicembre
 27 novembre
-27 novembre
-7 settembre
-27 novembre
-12 dicembre
-11 agosto
+18 settembre
 27 novembre
 15 maggio
+26 maggio
+7 settembre
+5 settembre
+27 novembre
+12 dicembre
+24 febbraio
+22 dicembre
+23 gennaio
+18 settembre
+11 agosto
+27 novembre
+27 novembre
 
+1998
 1993
 1994
 1993
+1997
 1993
 1995
+1998
+1995
+2003
 1993
 1995
+2000
+2000
+2001
+1997
 1995
+1997
 1993
-1995
 
-Con le riserve e dichiarazioni qui appresso.
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
-Australia
-L’Australia ha accettato gli allegati seguenti:
+Svizzera21
+La Svizzera ha accettato gli allegati seguenti con riserve:
 Allegato A
 
 relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
 CPD).
-Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-Austria
-L’Austria ha accettato gli allegati seguenti con una riserva:
-Allegato A
-Allegato B.1.
-Allegato B.2.
-Allegato B.3.
-Allegato B.4.
+Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in
+occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
+Allegato B.2. relativo al materiale professionale.
+Allegato B.3. relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
+altre merci importate nel quadro di un’operazione commerciale22.
 
-72
+21
+22
 
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-relativo al materiale professionale.
-relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
-altre merci importate nel quadro di un’operazione commerciale.
-relativo alle merci importate nel quadro di un processo di fabbricazione.
+74
+
+Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
+Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
+allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
+maggiore Affari internazionali, 3003 Berna.
 
 Ammissione temporanea
 
 0.631.24
 
-Allegato B.5. relativo alle merci importate a fini educativi, scientifici o culturali22.
+Allegato B.5. relativo alle merci importate a fini educativi, scientifici o culturali23.
 Allegato B.6. relativo agli effetti personali dei viaggiatori e alle merci importate a
 fini sportivi.
 Allegato B.7. relativo al materiale di propaganda turistica.
@@ -2918,157 +3004,27 @@ Allegato C
 concernente i mezzi di trasporto.
 Allegato D
 relativo agli animali.
-Cina
-La Cina ha accettato gli allegati seguenti con una riserva:
-Allegato A
+La convenzione estende i suoi effetti al Principato del Liechtenstein fintanto che
+esso resta legato alla Confederazione Svizzera da un trattato24 di unione doganale.
 
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD)23.
-Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-Giordania
-La Giordania ha accettato gli allegati seguenti:
-Allegato A
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-Mauritius
-Mauritius ha accettato gli allegati seguenti:
-Allegato A
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-Allegato B.2. relativo al materiale professionale.
-Allegato B.5. relativo alle merci importate a fini educativi, scientifici o culturali.
-Nigeria
-La Nigeria ha accettato tutti gli allegati della convenzione.
-
-22
+Campo d’applicazione degli allegati25 il 7 giugno 200526
 
 23
-
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
-
-73
-
-0.631.24
-
-Ordinamento generale
-
-Polonia
-La Polonia ha accettato gli allegati seguenti con riserve:
-Allegato A
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-Svizzera24
-La Svizzera ha accettato gli allegati seguenti con riserve:
-Allegato A
-Allegato B.1.
-Allegato B.2.
-Allegato B.3.
-Allegato B.5.
-Allegato B.6.
-Allegato B.7.
-Allegato B.8.
-Allegato B.9.
-Allegato C
-Allegato D
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-relativo al materiale professionale.
-relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
-altre merci importate nel quadro di un’operazione commerciale25.
-relativo alle merci importate a fini educativi, scientifici o culturali26.
-relativo agli effetti personali dei viaggiatori e alle merci importate a
-fini sportivi.
-relativo al materiale di propaganda turistica.
-relativo alle merci importate in regime di traffico frontaliero.
-relativo alle merci importate a fini umanitari.
-concernente i mezzi di trasporto.
-relativo agli animali.
-
-La convenzione estende i suoi effetti al Principato del Liechtenstein fintanto che
-esso resta legato alla Confederazione Svizzera da un trattato27 di unione doganale.
 
 24
 25
 
 26
 
-27
-
-74
-
-Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
 Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
 allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
 maggiore Affari internazionali, 3003 Berna.
 RS 0.631.112.514
-
-Ammissione temporanea
-
-0.631.24
-
-Zimbabwe
-Lo Zimbabwe ha accettato gli allegati seguenti con riserve:
-Allegato A
-Allegato B.2.
-Allegato B.3.
-Allegato B.5.
-Allegato B.6.
-Allegato B.9.
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-relativo al materiale professionale.
-relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
-altre merci importate nel quadro di un’operazione commerciale.
-relativo alle merci importate a fini educativi, scientifici o culturali28.
-relativo agli effetti personali dei viaggiatori e alle merci importate a
-fini sportivi.
-relativo alle merci importate a fini umanitari.
-
-Hong Kong (Amministrazione delle dogane)
-Hong Kong ha accettato gli allegati seguenti con una riserva:
-Allegato A
-Allegato B.1.
-Allegato B.2.
-Allegato B.6.
-Allegato B.7.
-Allegato C
-
-28
-
-29
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD)29.
-relativo alle merci destinate ad essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una, manifestazione analoga.
-relativo al materiale professionale.
-relativo agli effetti personali dei viaggiatori e alle merci importate a
-fini sportivi.
-relativo al materiale di propaganda turistica.
-concernente i mezzi di trasporto.
-
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
+Il campo d’applicazione degli all. non è pubblicato nella RU. I testi francese e inglese
+possono essere consultati sul sito internet dell’Organizzazione mondiale delle dogane
+http://www.wcoomd.org/ie/fr/Conventions/conventions.html oppure ottenuti presso
+la Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
+La presente pubblicazione sostituisce quella in RU 1995 4778.
 
 75
 
