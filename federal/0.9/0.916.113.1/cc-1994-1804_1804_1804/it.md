@@ -4,24 +4,23 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.)"
 lang: "it"
-version: "2003-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20030624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20030624-it-pdf-a.pdf"
+version: "2005-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20050609/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20050609-it-pdf-a.pdf"
 format: "pdf"
 ---
+
+0.916.113.1
 
 Traduzione1
 
 Accordo internazionale
 sullo zucchero del 1992
-
-0.916.113.1
-
 Fatto a Ginevra il 20 marzo 1992
 Approvato dall’Assemblea federale il 28 settembre 19932
 Applicato a titolo provvisorio dalla Svizzera dal 20 gennaio 1993
 Ratificato dalla Svizzera con strumento depositato il 27 gennaio 1994
 
-(Stato 5 agosto 2003)
+(Stato 5 luglio 2005)
 
 Capitolo I
 Obiettivi
@@ -73,7 +72,8 @@ Per «membro» s’intende una Parte al presente Accordo;
 
 RU 1994 1804 ; FF 1993 II 317
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1994 1803
 
@@ -130,10 +130,10 @@ Art. 3
 Continuazione, sede e struttura dell’Organizzazione internazionale
 dello zucchero
 
-1. L’Organizzazione internazionale dello zucchero, istituita con l’Accordo internazionale sullo zucchero del 1968 e prorogata in virtù degli accordi internazionali
-sullo zucchero del 1973, del 1977, del 1984 e del 19873, continua ad esistere allo
-scopo di garantire l’attuazione del presente Accordo e di sorvegliarne l’applicazione.
-La sua composizione, i suoi poteri e le sue funzioni sono definiti nel presente
+1. L’Organizzazione internazionale dello zucchero, istituita con l’Accordo internazionale sullo zucchero del 1968 e prorogata in virtù degli accordi internazionali sullo
+zucchero del 1973, del 1977, del 1984 e del 19873, continua ad esistere allo scopo di
+garantire l’attuazione del presente Accordo e di sorvegliarne l’applicazione. La sua
+composizione, i suoi poteri e le sue funzioni sono definiti nel presente
 Accordo.
 2. L’Organizzazione ha sede a Londra, salvo diversa decisione del Consiglio adottata con votazione speciale.
 
@@ -235,7 +235,8 @@ conformemente alla delega da parte del Consiglio del predetto Accordo al Consigl
 dell’Accordo internazionale sullo zucchero del 1984 e a quello dell’Accordo internazionale del 1987, in virtù dell’articolo 8 paragrafo 1 di quest’ultimo.
 2. Il Consiglio approva con votazione speciale i regolamenti necessari per
 l’esecuzione delle disposizioni del presente Accordo e con esso compatibili, in particolare il regolamento interno del Consiglio e dei suoi comitati, il regolamento
-finanziario e lo statuto del personale dell’Organizzazione. Il Consiglio può prevedere, nel suo regolamento interno, una procedura che gli consenta di prendere decisioni su questioni specifiche, senza riunirsi.
+finanziario e lo statuto del personale dell’Organizzazione. Il Consiglio può prevedere, nel suo regolamento interno, una procedura che gli consenta di prendere decisioni
+su questioni specifiche, senza riunirsi.
 3. Il Consiglio raccoglie e conserva la documentazione necessaria per l’adempimento delle funzioni conferitegli dal presente Accordo, e qualsiasi altra documentazione ritenuta idonea.
 4. Il Consiglio pubblica una relazione annuale e qualsiasi altra informazione giudicata idonea.
 
@@ -249,7 +250,8 @@ Art. 9
 
 Presidente e vicepresidente del Consiglio
 
-1. Ogni anno il Consiglio elegge fra le delegazioni un presidente e un vicepresidente, che possono essere rieletti e non vengono retribuiti dall’Organizzazione.
+1. Ogni anno il Consiglio elegge fra le delegazioni un presidente e un vicepresidente,
+che possono essere rieletti e non vengono retribuiti dall’Organizzazione.
 2. In assenza del presidente, le funzioni connesse a tale carica sono assunte dal vicepresidente. In caso di assenza temporanea simultanea del presidente e del vicepresidente o di assenza permanente di uno dei due o di entrambi, il Consiglio può eleggere tra le delegazioni nuovi titolari di queste cariche, temporanei o permanenti a
 seconda dei casi.
 3. Né il presidente né alcun altro membro dell’esecutivo che presiede una riunione
@@ -286,7 +288,8 @@ Art. 11
 
 Voti
 
-1. Ai fini dell’esercizio del diritto di voto nel quadro del presente Accordo, i Membri dispongono in totale di 2000 voti ripartiti conformemente alle disposizioni
+1. Ai fini dell’esercizio del diritto di voto nel quadro del presente Accordo, i Membri
+dispongono in totale di 2000 voti ripartiti conformemente alle disposizioni
 dell’articolo 25.
 2. Qualora i diritti di voto siano sospesi in applicazione dell’articolo 26 paragrafo 2
 del presente Accordo, tali voti sono ripartiti tra gli altri Membri, proporzionalmente
@@ -297,7 +300,6 @@ allora incluso nella distribuzione.
 5
 
 0.916.113.1
-
 Art. 12
 
 Agricoltura
@@ -379,8 +381,7 @@ del totale dei voti di tutti i Membri ai sensi dell’articolo 11 e conformement
 disposizioni dell’articolo 25. Se il giorno fissato per l’apertura di una sessione del
 Consiglio non si raggiunge il numero legale o se, nel corso di una sessione del
 Consiglio, non si raggiunge il numero legale in tre riunioni consecutive, il Consiglio
-è convocato sette giorni dopo; a quella data e per il resto della sessione, il numero
-legale è costituito dalla presenza di più della metà dei Membri, purché i Membri
+è convocato sette giorni dopo; a quella data e per il resto della sessione, il numero legale è costituito dalla presenza di più della metà dei Membri, purché i Membri
 presenti rappresentino più della metà del totale dei voti di tutti i Membri ai sensi
 dell’articolo 11 e conformemente alle disposizioni dell’articolo 25. Ogni Membro
 rappresentato giusta l’articolo 12 paragrafo 2 è considerato come presente.
@@ -398,7 +399,6 @@ mentre otto Membri sono eletti fra gli altri Membri del Consiglio.
 importanti non desiderano essere nominati automaticamente in seno al Comitato
 amministrativo, si porrà rimedio a questa lacuna nominando altri importanti contribuenti che accettano di far parte del Comitato. Quando questi dieci Membri del Comitato amministrativo sono stati nominati, gli altri otto Membri del Comitato sono
 eletti tra gli altri Membri del Consiglio.
-
 7
 
 0.916.113.1
@@ -407,34 +407,38 @@ Agricoltura
 
 3. L’elezione degli otto Membri supplementari ha luogo ogni anno sulla base dei
 voti indicati all’articolo 11 e conformemente alle disposizioni dell’articolo 25. I
-Membri nominati in seno al Comitato amministrativo secondo le disposizioni dei paragrafi 1 o 2 del presente articolo non prendono parte a questa elezione.
+Membri nominati in seno al Comitato amministrativo secondo le disposizioni dei
+paragrafi 1 o 2 del presente articolo non prendono parte a questa elezione.
 4. Nessun Membro può far parte del Comitato amministrativo se non ha versato
 completamente i suoi contributi conformemente all’articolo 26.
 5. Ogni Membro del Comitato amministrativo nomina un rappresentante e può
 parimenti nominare uno o più supplenti e consiglieri. Inoltre, tutti i Membri del
-Consiglio possono assistere alle riunioni del Comitato in qualità d’osservatori ed essere invitati a prendere la parola.
+Consiglio possono assistere alle riunioni del Comitato in qualità d’osservatori ed
+essere invitati a prendere la parola.
 6. Il Comitato amministrativo elegge ogni anno il suo presidente e vicepresidente. Il
 presidente non ha diritto di voto e può essere rieletto. In assenza del presidente, le
 sue funzioni sono esercitate dal vicepresidente.
 7. Il Comitato amministrativo si riunisce di regola tre volte all’anno.
 8. Il Comitato amministrativo si riunisce nella sede dell’Organizzazione, sempre che
 non decida altrimenti. Se un Membro invita il Comitato a riunirsi in una sede
-diversa dalla sede dell’Organizzazione e il Comitato acconsente a tale invito, le spese supplementari che ne derivano sono a carico di questo Membro.
+diversa dalla sede dell’Organizzazione e il Comitato acconsente a tale invito, le
+spese supplementari che ne derivano sono a carico di questo Membro.
 Art. 19
 
 Elezione in seno al Comitato amministrativo
 
 1. I Membri scelti tra i Membri che ogni anno versano i contributi finanziari più importanti sono, conformemente alla procedura di cui all’articolo 18 paragrafi 1 o 2,
 nominati in seno al Comitato amministrativo.
-2. L’elezione degli otto Membri supplementari del Comitato amministrativo si svolge in seno al Consiglio. Ogni Membro eleggibile conformemente alle disposizioni
-dell’articolo 18 paragrafi 1, 2 e 3 esprime tutti i voti di cui ha diritto in virtù
-dell’articolo 11 e giusta le disposizioni dell’articolo 25 in favore di un unico candidato. Ogni Membro può esprimere in favore di un altro candidato i voti che è autorizzato ad utilizzare a norma dell’articolo 12 paragrafo 2. Gli otto candidati che hanno ottenuto il maggior numero di voti sono eletti.
+2. L’elezione degli otto Membri supplementari del Comitato amministrativo si
+svolge in seno al Consiglio. Ogni Membro eleggibile conformemente alle disposizioni dell’articolo 18 paragrafi 1, 2 e 3 esprime tutti i voti di cui ha diritto in virtù
+dell’articolo 11 e giusta le disposizioni dell’articolo 25 in favore di un unico candidato. Ogni Membro può esprimere in favore di un altro candidato i voti che è autorizzato ad utilizzare a norma dell’articolo 12 paragrafo 2. Gli otto candidati che
+hanno ottenuto il maggior numero di voti sono eletti.
 3. In caso di sospensione del diritto di voto a carico di un Membro del Comitato
 amministrativo in virtù di una delle disposizioni pertinenti del presente Accordo, i
 Membri che hanno votato a suo favore o che gli hanno attribuito i loro voti conformemente al presente articolo possono, durante il periodo di sospensione, attribuire i
 loro voti a qualsiasi altro Membro del Comitato.
-4. Se un Membro, che è stato nominato nel Comitato conformemente alle disposizioni dell’articolo 18 paragrafo 1 o 2, cessa di essere Membro dell’Organizzazione,
-è sostituito dal successivo contribuente più importante che accetta di far parte del
+4. Se un Membro, che è stato nominato nel Comitato conformemente alle disposizioni dell’articolo 18 paragrafo 1 o 2, cessa di essere Membro dell’Organizzazione, è
+sostituito dal successivo contribuente più importante che accetta di far parte del
 Comitato e, se necessario, una votazione ha luogo per eleggere un membro supplementare del Comitato. Se un Membro eletto in seno al Comitato cessa di essere
 Membro dell’Organizzazione, si procede ad un’elezione per sostituirlo. Ogni Membro, che abbia votato per il Membro che ha cessato di far parte dell’Organizzazione
 o che gli ha abbia attribuito i propri voti, e che non voti a favore del Membro eletto
@@ -505,7 +509,6 @@ quest’ultimo definite nel regolamento interno, contro qualsiasi decisione del 
 9
 
 0.916.113.1
-
 Art. 22
 
 Agricoltura
@@ -631,13 +634,11 @@ parte nel totale delle basi composite di tonnellaggio di tutti i membri supera
 lo 0,3 per cento.
 
 4. In caso di adesione di un Membro o di Membri dopo l’entrata in vigore del
-presente Accordo, i voti di questo Membro o di questi Membri sono determinati
-conformemente all’allegato adeguato in funzione dei paragrafi 2 e 3 qui sopra. Se
-detto Membro o detti Membri non figurano nell’allegato del presente Accordo, il
-Consiglio decide il numero di voti che saranno attribuiti. Dopo l’accettazione, da
-parte del Membro o dei Membri in questione che non figurano nell’allegato, del
-numero di voti attribuiti dal Consiglio, i voti dei membri esistenti sono ricalcolati in
-modo che il totale dei voti sia ancora 2000.
+presente Accordo, i voti di questo Membro o di questi Membri sono determinati conformemente all’allegato adeguato in funzione dei paragrafi 2 e 3 qui sopra. Se detto
+Membro o detti Membri non figurano nell’allegato del presente Accordo, il Consiglio decide il numero di voti che saranno attribuiti. Dopo l’accettazione, da parte del
+Membro o dei Membri in questione che non figurano nell’allegato, del numero di
+voti attribuiti dal Consiglio, i voti dei membri esistenti sono ricalcolati in modo che
+il totale dei voti sia ancora 2000.
 5. Nel caso in cui uno o più Membri si ritirino, i voti di questo o questi Membri
 sono ripartiti tra i Membri rimasti proporzionalmente alla loro parte nel totale dei
 voti, in modo che quest’ultimo sia ancora 2000.
@@ -683,8 +684,7 @@ per coloro che sono Membri al momento dell’adozione definitiva del bilancio am
 
 b)
 
-per coloro che diventano Membri dopo l’adozione del bilancio amministrativo, il numero di voti ad essi attribuito al momento della loro adesione,
-adattato proporzionalmente al rimanente periodo di applicazione del bilancio
+per coloro che diventano Membri dopo l’adozione del bilancio amministrativo, il numero di voti ad essi attribuito al momento della loro adesione, adattato proporzionalmente al rimanente periodo di applicazione del bilancio
 o dei bilanci. I contributi stabiliti per gli altri Membri restano invariati.
 
 10. Se il presente Accordo entra in vigore più di otto mesi prima dell’inizio del
@@ -713,15 +713,14 @@ sono sospesi fino al versamento integrale del contributo.
 3. Il Consiglio può decidere, con votazione speciale, che un Membro che non ha
 pagato il suo contributo da due anni sia privato dei diritti riconosciuti ai Membri e
 cessi di essere considerato ai fini del bilancio. Questo Membro sarà sempre tenuto a
-versare il proprio contributo e a far fronte a qualsiasi altro obbligo finanziario che
-gli incombe in virtù del presente Accordo. Quando procede al pagamento degli
+versare il proprio contributo e a far fronte a qualsiasi altro obbligo finanziario che gli
+incombe in virtù del presente Accordo. Quando procede al pagamento degli
 arretrati, i suoi diritti vengono ripristinati. I versamenti tardivi effettuati dai membri
 sono dedotti anzitutto dai loro arretrati e non dai contributi correnti.
 
 13
 
 0.916.113.1
-
 Art. 27
 
 Agricoltura
@@ -745,9 +744,9 @@ Art. 29
 
 Condizioni di lavoro
 
-I Membri si adoperano affinché l’industria zuccheriera dei rispettivi Paesi offra buone condizioni di lavoro e, per quanto possibile, si sforzano di migliorare il tenore di
-vita dei lavoratori agricoli e industriali nei vari settori della produzione di zucchero,
-nonché dei coltivatori di canna da zucchero e di barbabietola da zucchero.
+I Membri si adoperano affinché l’industria zuccheriera dei rispettivi Paesi offra
+buone condizioni di lavoro e, per quanto possibile, si sforzano di migliorare il tenore
+di vita dei lavoratori agricoli e industriali nei vari settori della produzione di zucchero, nonché dei coltivatori di canna da zucchero e di barbabietola da zucchero.
 Art. 30
 
 Aspetti ecologici
@@ -771,9 +770,7 @@ Informazione e studi
 1. L’Organizzazione funge da centro per la raccolta e la pubblicazione di dati statistici e di studi su produzione, prezzi, esportazioni ed importazioni, consumo e scorte
 di zucchero (sia greggio che raffinato) e di altri edulcoranti, nonché sulle imposte
 gravanti lo zucchero e gli altri edulcoranti su scala mondiale.
-2. I Membri si impegnano a fornire all’Organizzazione, entro i termini eventualmente fissati dal regolamento interno, tutti i dati statistici e le informazioni disponibili che, ai sensi di tale regolamento, sono necessari per svolgere le funzioni attribuite dal presente Accordo. All’occorrenza, l’Organizzazione utilizza le informa-
-
-14
+2. I Membri si impegnano a fornire all’Organizzazione, entro i termini eventualmente fissati dal regolamento interno, tutti i dati statistici e le informazioni disponibili che, ai sensi di tale regolamento, sono necessari per svolgere le funzioni attribuite dal presente Accordo. All’occorrenza, l’Organizzazione utilizza le informa14
 
 Zucchero - Acc. internazionale del 1992
 
@@ -786,8 +783,8 @@ Art. 33
 
 Situazione del mercato, consumo e statistiche
 
-1. Il Consiglio istituisce un Comitato della situazione del mercato dello zucchero,
-del consumo e delle statistiche, composto di tutti i Membri e presieduto dal Direttore
+1. Il Consiglio istituisce un Comitato della situazione del mercato dello zucchero, del
+consumo e delle statistiche, composto di tutti i Membri e presieduto dal Direttore
 esecutivo.
 2. Il Comitato esamina costantemente i problemi che riguardano l’economia mondiale dello zucchero e degli altri edulcoranti e comunica le sue conclusioni ai membri. A tal fine, si riunisce di regola due volte all’anno. Il Comitato tiene conto in tale
 esame delle informazioni pertinenti raccolte dall’Organizzazione conformemente
@@ -857,8 +854,8 @@ Art. 37
 Firma
 
 Il presente Accordo sarà aperto alla firma dei governi invitati alla Conferenza sullo
-zucchero del 1992 delle Nazioni Unite, dal 1° maggio al 31 dicembre 1992, presso
-la sede dell’Organizzazione delle Nazioni Unite.
+zucchero del 1992 delle Nazioni Unite, dal 1° maggio al 31 dicembre 1992, presso la
+sede dell’Organizzazione delle Nazioni Unite.
 Art. 38
 
 Ratifica, accettazione e approvazione
@@ -874,9 +871,9 @@ Notifica di applicazione a titolo provvisorio
 
 1. Un governo firmatario che intende ratificare, accettare o approvare il presente
 Accordo, oppure un governo per il quale il Consiglio ha fissato delle condizioni di
-adesione, ma non è stato in grado di depositare il proprio strumento, può, in qualsiasi momento, notificare al depositario che applicherà il presente Accordo a titolo
-provvisorio al momento della sua entrata in vigore come previsto dall’articolo 40
-oppure, se è già in vigore, ad una data determinata.
+adesione, ma non è stato in grado di depositare il proprio strumento, può, in qualsiasi
+momento, notificare al depositario che applicherà il presente Accordo a titolo provvisorio al momento della sua entrata in vigore come previsto dall’articolo 40 oppure,
+se è già in vigore, ad una data determinata.
 2. Un governo che abbia notificato, ai sensi del paragrafo 1 del presente articolo, che
 applicherà il presente Accordo al momento della sua entrata in vigore o, se è già in
 16
@@ -941,9 +938,9 @@ Art. 43
 
 Liquidazione dei conti
 
-1. Il Consiglio procede, secondo le condizioni che giudica eque, alla liquidazione
-dei conti di un Membro che si è ritirato dal presente Accordo o che, in altro modo,
-ha cessato di essere parte al presente Accordo. L’Organizzazione conserva le somme
+1. Il Consiglio procede, secondo le condizioni che giudica eque, alla liquidazione dei
+conti di un Membro che si è ritirato dal presente Accordo o che, in altro modo, ha
+cessato di essere parte al presente Accordo. L’Organizzazione conserva le somme
 già versate da tale Membro. Quest’ultimo è tenuto a corrispondere le somme dovute
 all’Organizzazione.
 2. Alla fine del presente Accordo, un Membro che si trovi nella condizione di cui al
@@ -976,19 +973,15 @@ Durata, proroga e risoluzione
 1. Il presente Accordo resterà in vigore fino al 31 dicembre 1995, sempre che non
 sia prorogato giusta il paragrafo 2 del presente articolo o non vi si ponga fine prima
 conformemente al paragrafo 3 del presente articolo.
-2. Il Consiglio può, con votazione speciale, prorogare il presente Accordo oltre il 31
-dicembre 1995, per periodi successivi non superiori a due anni.4 I Membri che non
-4
 
 18
-
-Questo Acc. è stato prorogato fino al 31 dic. 1997 dalla Ris. Consiglio internazionale
-dello zucchero del 1° dic. 1995 (RU 1996 1116), fino al 31 dic. 1999 dalla Ris. del Con-
 
 Zucchero - Acc. internazionale del 1992
 
 0.916.113.1
 
+2. Il Consiglio può, con votazione speciale, prorogare il presente Accordo oltre il 31
+dicembre 1995, per periodi successivi non superiori a due anni.4 I Membri che non
 accettino la proroga decisa ne informano il Consiglio per scritto e cessano di essere
 parte al presente Accordo a contare dall’inizio del periodo di proroga.
 3. Il Consiglio può in qualsiasi momento, con votazione speciale, decidere di porre
@@ -1016,11 +1009,15 @@ I testi del presente Accordo in inglese, arabo, cinese, spagnolo, francese e rus
 fanno tutti egualmente fede.
 (Seguono le firme)
 
-siglio internazionale dello zucchero del 29 mag. 1997 (RU 1997 2450), fino al
+4
+
+Questo Acc. è stato prorogato fino al 31 dic. 1997 dalla Ris. Consiglio internazionale
+dello zucchero del 1° dic. 1995 (RU 1996 1116), fino al 31 dic. 1999 dalla Ris. del Consiglio internazionale dello zucchero del 29 mag. 1997 (RU 1997 2450), fino al
 31 dic. 2001 dalla Ris. del Consiglio internazionale dello zucchero del 27 mag. 1999 (RU
-1999 2513), fino al 31 dic. 2003 dalla Ris. del Consiglio internazionale dello zucchero
-del 30 mag. 2001(RU 2001 2746) e fino al 31 dic. 2005 dalla Ris. del Consiglio
-internazionale dello zucchero del 29 mag. 2003 (RU 2003 1451).
+1999 2513), fino al 31 dic. 2003 dalla Ris. del Consiglio internazionale dello zucchero del
+30 mag. 2001(RU 2001 2746), fino al 31 dic. 2005 dalla Ris. del Consiglio internazionale
+dello zucchero del 29 mag. 2003 (RU 2003 1451) e fino al 31 dic. 2007 dalla Ris. del
+Consiglio internazionale dello zucchero del 26 mag. 2005 (RU 2005 2643).
 
 19
 
@@ -1155,7 +1152,7 @@ Totale
 
 * Non partecipa alla Conferenza sullo zucchero 1992 delle Nazioni Unite, ma è incluso nella
 sua qualità di Membro dell’Organizzazione internazionale dello zucchero creata in virtù
-dell’Accordo internazionale sullo zucchero del 1987.
+dell’Acc. internazionale sullo zucchero del 1987.
 
 20
 
@@ -1163,7 +1160,7 @@ dell’Accordo internazionale sullo zucchero del 1987.
 
 Zucchero - Acc. internazionale del 1992
 
-Campo d’applicazione dell’accordo il 24 giugno 2003
+Campo d'applicazione il 9 giugno 2005
 Stati partecipanti
 
 Ratifica
@@ -1174,11 +1171,11 @@ Belarus
 Belize
 Brasile
 Colombia
+Comunità europea (CE/UE/CEE)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Cuba
-Côte d’Ivoire
-EC / EEC / EU
 Ecuador
 Egitto
 Etiopia
@@ -1195,6 +1192,7 @@ Malawi
 Maurizio
 Messico
 Moldova
+Mozambico
 Nigeria
 Pakistan
 Repubblica Dominicana
@@ -1217,11 +1215,11 @@ Vietnam
 24 gennaio
 10 dicembre
 13 dicembre
+20 novembre
 15 aprile
 11 ottobre
-14 ottobre
 23 marzo
-20 novembre
+14 ottobre
 29 dicembre
 20 ottobre
 8 agosto
@@ -1238,6 +1236,7 @@ Vietnam
 18 dicembre
 16 giugno
 9 giugno
+18 gennaio
 19 ottobre
 22 gennaio
 19 marzo
@@ -1262,11 +1261,11 @@ Entrata in vigore
 1994 A
 1996
 1996
+1992
 1993
 1996 A
-1994
 1993 A
-1992
+1994
 1993 A
 1998 A
 2002 A
@@ -1283,7 +1282,8 @@ Entrata in vigore
 1992
 1997 A
 1998 A
-1999A
+2005 A
+1999 A
 2002 A
 1998
 1999 A
@@ -1326,6 +1326,7 @@ Entrata in vigore
 10 dicembre
 16 giugno
 9 giugno
+18 gennaio
 19 ottobre
 22 gennaio
 19 marzo
@@ -1369,6 +1370,7 @@ Entrata in vigore
 1996
 1997
 1998
+2005
 1999
 2002
 1998
@@ -1385,7 +1387,6 @@ Entrata in vigore
 1996
 1996
 2000
-
 21
 
 0.916.113.1
@@ -1417,6 +1418,7 @@ Entrata in vigore
 Gli Stati seguenti applicano l’accordo a titolo provvisorio, secondo l’articolo 39:
 
 Argentina
+
 El Salvador
 Guatemala
 Panama
