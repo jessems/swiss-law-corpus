@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2003-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20030624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20030624-de-pdf-a.pdf"
+version: "2005-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20050609/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20050609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 5. August 2003)
+(Stand am 5. Juli 2005)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -70,7 +70,8 @@ Im Sinne dieses Übereinkommens bedeutet
 
 AS 1994 1804; BBl 1993 II 365
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung
 2
 AS 1994 1803
 
@@ -82,9 +83,10 @@ Landwirtschaft
 
 4.
 
-«Besondere Abstimmung» eine Abstimmung, für die eine Mehrheit von mindestens zwei Dritteln der von den anwesenden und abstimmenden Mitgliedern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl der
-auf diese Weise abgegebenen Stimmen mindestens zwei Dritteln der Zahl
-der anwesenden und abstimmenden Mitglieder entspricht;
+«Besondere Abstimmung» eine Abstimmung, für die eine Mehrheit von
+mindestens zwei Dritteln der von den anwesenden und abstimmenden Mitgliedern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl
+der auf diese Weise abgegebenen Stimmen mindestens zwei Dritteln der
+Zahl der anwesenden und abstimmenden Mitglieder entspricht;
 
 5.
 
@@ -129,7 +131,6 @@ von 1973, 1977, 1984 und 19873 fortgeführt wurde, bleibt zur Anwendung dieses
 Übereinkommen genannten Bestimmungen über Mitgliedschaft, Befugnisse und
 Aufgaben weiterhin tätig.
 2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere Abstimmung nichts anderes beschliesst.
-
 3
 
 2
@@ -151,14 +152,13 @@ Art. 5
 
 Mitgliedschaft zwischenstaatlicher Organisationen
 
-Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Wirtschaftsgemeinschaft und auf jede andere zwischenstaatliche Organisation, die für das Aushandeln,
-den Abschluss und die Anwendung internationaler Übereinkünfte, insbesondere von
-Rohstoffübereinkommen, verantwortlich ist. Entsprechend gilt jede Bezugnahme in
-diesem Übereinkommen auf die Unterzeichnung, die Ratifizierung, die Annahme
-oder die Genehmigung oder die Notifikation der vorläufigen Anwendung oder auf
-den Beitritt hinsichtlich einer solchen zwischenstaatlichen Organisation gleichzeitig
-als Bezugnahme auf die Unterzeichnung, die Ratifizierung, die Annahme oder die
-Genehmigung oder die Notifikation der vorläufigen Anwendung oder auf den Beitritt durch die zwischenstaatliche Organisation.
+Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Wirtschaftsgemeinschaft und auf jede andere zwischenstaatliche Organisation, die für das
+Aushandeln, den Abschluss und die Anwendung internationaler Übereinkünfte,
+insbesondere von Rohstoffübereinkommen, verantwortlich ist. Entsprechend gilt
+jede Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, die Ratifizierung, die Annahme oder die Genehmigung oder die Notifikation der vorläufigen
+Anwendung oder auf den Beitritt hinsichtlich einer solchen zwischenstaatlichen
+Organisation gleichzeitig als Bezugnahme auf die Unterzeichnung, die Ratifizierung,
+die Annahme oder die Genehmigung oder die Notifikation der vorläufigen Anwendung oder auf den Beitritt durch die zwischenstaatliche Organisation.
 Art. 6
 
 Vorrechte und Immunitäten
@@ -251,9 +251,9 @@ Präsident und Vizepräsident des Rates
 1. Der Rat wählt für jedes Jahr aus der Mitte der Delegierten einen Präsidenten und
 einen Vizepräsidenten, die wieder gewählt werden können und nicht von der Organisation besoldet werden.
 2. In Abwesenheit des Präsidenten übernimmt der Vizepräsident die Amtsführung.
-Bei vorübergehender Abwesenheit des Präsidenten und des Vizepräsidenten oder
-bei ständiger Abwesenheit von einem oder beider kann der Rat aus der Mitte der
-Delegierten neue Vorstandsmitglieder wählen, die ihr Amt je nach Bedarf vorübergehend oder ständig ausüben.
+Bei vorübergehender Abwesenheit des Präsidenten und des Vizepräsidenten oder bei
+ständiger Abwesenheit von einem oder beider kann der Rat aus der Mitte der Delegierten neue Vorstandsmitglieder wählen, die ihr Amt je nach Bedarf vorübergehend
+oder ständig ausüben.
 3. Weder der Präsident noch ein anderer Amtsinhaber, der bei Ratstagungen den
 Vorsitz führt, nimmt an der Abstimmung teil. Von ihnen kann aber eine Person bestellt werden, die das Stimmrecht des durch sie vertretenen Mitglieds ausübt.
 Art. 10
@@ -291,11 +291,9 @@ Stimmen
 Stimmrecht entzogen, werden seine Stimmen auf die übrigen Mitglieder verteilt, und
 zwar entsprechend deren nach Artikel 25 festgelegten Anteilen. Dasselbe Verfahren
 gilt, wenn das Mitglied sein Stimmrecht wiedererlangt, wobei es dann in die Verteilung einbezogen wird.
-
 5
 
 0.916.113.1
-
 Art. 12
 
 Landwirtschaft
@@ -307,15 +305,18 @@ zustehenden Stimmen abzugeben. Es kann seine Stimmen nicht teilen.
 2. Durch schriftliche Notifikation an den Präsidenten des Rates kann jedes Mitglied
 ein anderes Mitglied ermächtigen, auf einer Sitzung oder auf Sitzungen des Rates
 seine Interessen zu vertreten und seine Stimmen abzugeben. Eine Kopie dieser Ermächtigung wird von einem Vollmachtenprüfungsausschuss geprüft, der gegebenenfalls nach den Verfahrensregeln des Rates eingesetzt wird.
-3. Ein Mitglied, das von einem anderen Mitglied ermächtigt worden ist, die Stimmen des ermächtigenden Mitglieds nach Artikel 11 abzugeben, gibt diese im Rahmen der Ermächtigung und gemäss Absatz 2 dieses Artikels ab.
+3. Ein Mitglied, das von einem anderen Mitglied ermächtigt worden ist, die Stimmen
+des ermächtigenden Mitglieds nach Artikel 11 abzugeben, gibt diese im Rahmen der
+Ermächtigung und gemäss Absatz 2 dieses Artikels ab.
 Art. 13
 
 Beschlüsse des Rates
 
 1. Alle Beschlüsse und Empfehlungen des Rates werden grundsätzlich einvernehmlich gefasst bzw. abgegeben. Wird kein Einvernehmen erzielt, so kommen die Beschlüsse und Empfehlungen durch Abstimmung mit einfacher Mehrheit zustande,
 sofern dieses Übereinkommen hiefür nicht die besondere Abstimmung vorsieht.
-2. Bei der Berechnung der für einen Beschluss des Rates erforderlichen Stimmenzahl werden die Stimmen der sich enthaltenden Mitglieder nicht berücksichtigt; zudem gelten diese Mitglieder nicht als «abstimmend» im Sinne der Begriffsbestimmungen 4 bzw. 5 des Artikels 2. Nimmt ein Mitglied den Artikel 12 Absatz 2 in Anspruch und werden seine Stimmen auf einer Sitzung des Rates abgegeben, so gilt ein
-solches Mitglied im Hinblick auf Absatz 1 als anwesend und an der Abstimmung
+2. Bei der Berechnung der für einen Beschluss des Rates erforderlichen Stimmenzahl werden die Stimmen der sich enthaltenden Mitglieder nicht berücksichtigt; zudem gelten diese Mitglieder nicht als «abstimmend» im Sinne der Begriffsbestimmungen 4 bzw. 5 des Artikels 2. Nimmt ein Mitglied den Artikel 12 Absatz 2 in
+Anspruch und werden seine Stimmen auf einer Sitzung des Rates abgegeben, so gilt
+ein solches Mitglied im Hinblick auf Absatz 1 als anwesend und an der Abstimmung
 teilnehmend.
 3. Alle aufgrund dieses Übereinkommens vom Rat gefassten Beschlüsse sind für die
 Mitglieder bindend.
@@ -331,18 +332,18 @@ Organisationen.
 2. Der Rat informiert die UNCTAD unter Berücksichtigung ihrer besonderen Bedeutung für den internationalen Handel in angemessener Weise über seine Tätigkeit
 und seine Arbeitsprogramme.
 3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Zuckererzeugern, -händlern und verarbeitern zu unterhalten.
-Art. 15
-
-Verhältnis zum Gemeinsamen Fonds für Rohstoffe
-
-1. Die Organisation nutzt alle Einrichtungen des Gemeinsamen Fonds für Rohstoffe.
 
 6
 
 Internationales Zucker-Übereinkommen von 1992
 
+Art. 15
+
 0.916.113.1
 
+Verhältnis zum Gemeinsamen Fonds für Rohstoffe
+
+1. Die Organisation nutzt alle Einrichtungen des Gemeinsamen Fonds für Rohstoffe.
 2. Bei der Durchführung eines Vorhabens gemäss Absatz 1 dieses Artikels tritt die
 Organisation weder als ausführendes Organ auf, noch haftet sie finanziell für Zusicherungen einzelner Mitglieder oder anderer Stellen. Kein Mitglied ist kraft seiner
 Organisationsmitgliedschaft für Darlehens- oder Kreditverbindlichkeiten anderer
@@ -379,15 +380,14 @@ gewählt.
 werden, die den jeweils nächstkleineren Finanzbeitrag leisten bzw. mit Mitgliedern,
 die sich der Wahl stellen. Nach Benennung dieser zehn Exekutivausschussmitglieder
 werden aus der Mitte der verbleibenden Ratsmitglieder weitere acht Ausschussmitglieder gewählt.
-3. Die Wahl der zusätzlichen acht Mitglieder erfolgt jährlich mit den Stimmen gemäss Artikel 11 und Artikel 25. Die gemäss den Absätzen 1 und 2 dieses Artikels
-bestellten Exekutivausschussmitglieder sind bei dieser Wahl nicht stimmberechtigt.
-
 7
 
 0.916.113.1
 
 Landwirtschaft
 
+3. Die Wahl der zusätzlichen acht Mitglieder erfolgt jährlich mit den Stimmen gemäss Artikel 11 und Artikel 25. Die gemäss den Absätzen 1 und 2 dieses Artikels
+bestellten Exekutivausschussmitglieder sind bei dieser Wahl nicht stimmberechtigt.
 4. Ein Mitglied kann nur dann in den Exekutivausschuss gewählt werden, wenn es
 gemäss Artikel 26 seinen Beitrag entrichtet hat.
 5. Jedes Exekutivausschussmitglied benennt einen Vertreter und gegebenenfalls zusätzlich einen oder mehrere Stellvertreter und Berater. Ferner können alle Ratsmitglieder an den Sitzungen des Exekutivausschusses als Beobachter teilnehmen und
@@ -422,14 +422,15 @@ wird ein zusätzliches Mitglied in den Ausschuss berufen. Gehört ein in den Aus
 durch Neuwahl ersetzt. Jedes Mitglied, das seine Stimme für das nicht mehr der Organisation angehörende Ausschussmitglied abgegeben oder diesem übertragen hat
 und nicht für das zur Besetzung der freien Stelle gewählte Mitglied stimmt, kann
 seine Stimme einem anderen Mitglied des Ausschusses übertragen.
-5. Unter besonderen Umständen kann ein Mitglied nach Konsultierung des Exekutivausschussmitglieds, dem es seine Stimme gegeben oder gemäss diesem Artikel
-übertragen hat, diesem Mitglied für die übrige Zeit des Jahres seine Stimmen entziehen. Es kann diese Stimmen einem anderen Exekutivausschussmitglied übertragen,
+
 8
 
 Internationales Zucker-Übereinkommen von 1992
 
 0.916.113.1
 
+5. Unter besonderen Umständen kann ein Mitglied nach Konsultierung des Exekutivausschussmitglieds, dem es seine Stimme gegeben oder gemäss diesem Artikel
+übertragen hat, diesem Mitglied für die übrige Zeit des Jahres seine Stimmen entziehen. Es kann diese Stimmen einem anderen Exekutivausschussmitglied übertragen,
 dem es sie jedoch für die restliche Zeit des Jahres nicht mehr entziehen kann. Das
 Exekutivausschussmitglied, dem die Stimmen entzogen worden sind, behält für die
 restliche Zeit des betreffenden Jahres seinen Sitz im Exekutivausschuss. Massnahmen aufgrund dieses Absatzes werden wirksam, sobald der Präsident des Exekutivausschusses davon schriftlich unterrichtet worden ist.
@@ -463,8 +464,7 @@ die Empfehlung von Änderungen nach Artikel 44;
 
 f)
 
-die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach
-Artikel 45.
+die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach Artikel 45.
 
 2. Der Rat kann jederzeit eine Übertragung von Befugnissen auf den Exekutivausschuss rückgängig machen.
 Art. 21
@@ -537,8 +537,11 @@ Art. 25
 Genehmigung des Verwaltungsbudgets und die Mitgliedsbeiträge
 
 1. Für die Zwecke dieses Artikels verfügen die Mitglieder über 2000 Stimmen.
-2. a) Jedes Mitglied verfügt über die im Anhang aufgeführte Stimmenzahl, die
+2. a)
+
+Jedes Mitglied verfügt über die im Anhang aufgeführte Stimmenzahl, die
 nach Massgabe von Buchstabe d dieses Artikels angepasst wird.
+
 b)
 
 Kein Mitglied verfügt über weniger als sechs Stimmen.
@@ -550,8 +553,7 @@ vollen Stimmenzahl gerundet werden.
 
 d)
 
-Stimmen gemäss dem Anhang, die zum Zeitpunkt des Inkrafttretens des
-Übereinkommens nicht zugeteilt sind, werden auf die Mitglieder, die über
+Stimmen gemäss dem Anhang, die zum Zeitpunkt des Inkrafttretens des Übereinkommens nicht zugeteilt sind, werden auf die Mitglieder, die über
 mehr als die im Anhang genannten sechs Stimmen verfügen, verteilt. Diese
 nicht zugeteilten Stimmen werden entsprechend dem Anteil der im Anhang
 aufgeführten Stimmen an der Gesamtstimmenzahl an alle Mitglieder mit
@@ -583,7 +585,6 @@ Stimmen jedes Mitglieds alljährlich entsprechend der Veränderung ihres Anteils
 11
 
 0.916.113.1
-
 c)
 
 Landwirtschaft
@@ -662,7 +663,10 @@ Art. 26
 Zahlung von Beiträgen
 
 1. Die Mitglieder entrichten ihre Beiträge zum Verwaltungsbudget für jedes Jahr
-gemäss ihren jeweiligen Verfassungsverfahren. Die Beiträge zum Verwaltungsbudget für jedes Jahr sind in frei konvertierbaren Währungen am ersten Tag des betreffenden Jahres zu entrichten; die Mitgliedsbeiträge für das Jahr, in dem die Mitglieder der Organisation beitreten, werden zu dem Zeitpunkt fällig, zu dem sie Mitglieder werden.
+gemäss ihren jeweiligen Verfassungsverfahren. Die Beiträge zum Verwaltungsbudget für jedes Jahr sind in frei konvertierbaren Währungen am ersten Tag des
+betreffenden Jahres zu entrichten; die Mitgliedsbeiträge für das Jahr, in dem die
+Mitglieder der Organisation beitreten, werden zu dem Zeitpunkt fällig, zu dem sie
+Mitglieder werden.
 2. Hat ein Mitglied seinen vollen Beitrag zum Verwaltungsbudget nicht binnen vier
 Monaten nach Fälligkeit des Betrages gemäss Absatz 1 gezahlt, so ersucht der Exekutivdirektor das Mitglied, die Zahlung so bald wie möglich zu leisten. Hat das Mitglied seinen Beitrag binnen zwei Monaten nach dem Ersuchen des Exekutivdirektors
 noch nicht gezahlt, so wird dem Mitglied sein Stimmrecht im Rat und im Exekutivausschuss so lange entzogen, bis der volle Beitrag entrichtet ist.
@@ -756,8 +760,8 @@ Welthandel;
 
 c)
 
-Analyse der Zuckernachfrage, einschliesslich der Auswirkungen der Verwendung der natürlichen und künstlichen Zuckersubstitutionserzeugnisse
-auf den weltweiten Zuckerhandel und Zuckerverbrauch;
+Analyse der Zuckernachfrage, einschliesslich der Auswirkungen der Verwendung der natürlichen und künstlichen Zuckersubstitutionserzeugnisse auf
+den weltweiten Zuckerhandel und Zuckerverbrauch;
 
 d)
 
@@ -841,14 +845,19 @@ Zeitpunkt in Kraft, sobald Regierungen, die 60 Prozent der Stimmen gemäss der i
 Anhang zu diesem Übereinkommen festgesetzten Verteilung auf sich vereinen, ihre
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben.
 2. Ist dieses Übereinkommen nicht am 1. Januar 1993 nach Absatz 1 in Kraft getreten, so tritt es vorläufig in Kraft, sobald Regierungen, die die erforderlichen Prozentsätze nach Absatz 1 auf sich vereinen, ihre Ratifikations-, Annahme- oder Genehmigungsurkunde oder ihre Notifikation der vorläufigen Anwendung hinterlegt haben.
-3. Sind am 1. Januar 1993 die erforderlichen Prozentsätze für das Inkrafttreten dieses Übereinkommens nach Absatz 1 oder 2 nicht erfüllt, so fordert der Generalsekretär der Vereinten Nationen die Regierungen, die eine Ratifikations-, Annahmeoder Genehmigungsurkunde oder eine Notifikation der vorläufigen Anwendung
-hinterlegt haben, auf, darüber zu entscheiden, ob sie dieses Übereinkommen im
-Verhältnis untereinander ganz oder teilweise vorläufig oder endgültig zu einem von
-ihnen zu bestimmenden Zeitpunkt in Kraft setzen wollen. Ist dieses Übereinkommen
-nach diesem Absatz vorläufig in Kraft getreten, so tritt es nach Erfüllung der Voraussetzungen gemäss Absatz 1 endgültig in Kraft, ohne dass dazu ein weiterer Beschluss notwendig wäre.
+3. Sind am 1. Januar 1993 die erforderlichen Prozentsätze für das Inkrafttreten dieses
+Übereinkommens nach Absatz 1 oder 2 nicht erfüllt, so fordert der Generalsekretär
+der Vereinten Nationen die Regierungen, die eine Ratifikations-, Annahme- oder
+Genehmigungsurkunde oder eine Notifikation der vorläufigen Anwendung hinterlegt
+haben, auf, darüber zu entscheiden, ob sie dieses Übereinkommen im Verhältnis
+untereinander ganz oder teilweise vorläufig oder endgültig zu einem von ihnen zu
+bestimmenden Zeitpunkt in Kraft setzen wollen. Ist dieses Übereinkommen nach
+diesem Absatz vorläufig in Kraft getreten, so tritt es nach Erfüllung der Voraussetzungen gemäss Absatz 1 endgültig in Kraft, ohne dass dazu ein weiterer Beschluss notwendig wäre.
 4. Für eine Regierung, in deren Namen eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder eine Notifikation der vorläufigen Anwendung
 nach Inkrafttreten dieses Übereinkommens gemäss den Absätzen 1, 2 oder 3 dieses
-Artikels hinterlegt worden ist, wird die Urkunde oder die Notifikation zum Zeitpunkt der Hinterlegung und hinsichtlich der Notifikation der vorläufigen Anwendung gemäss Artikel 39 Absatz 1 wirksam.
+Artikels hinterlegt worden ist, wird die Urkunde oder die Notifikation zum Zeitpunkt
+der Hinterlegung und hinsichtlich der Notifikation der vorläufigen Anwendung
+gemäss Artikel 39 Absatz 1 wirksam.
 Art. 41
 
 Beitritt
@@ -942,10 +951,11 @@ Der arabische, englische, französische, russische und spanische Wortlaut dieses
 7
 
 Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom
-1. Dez. 1995 (AS 1996 1116) bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997
+1. Dez. 1995 (AS 1996 1116), bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997
 (AS 1997 2450) , bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999
-2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746) und bis
-31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451).
+2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746), bis 31.
+Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451) und bis 31. Dez. 2007
+mit der Resolution vom 26. Mai 2005 (AS 2005 2643).
 [AS 1991 454]
 
 19
@@ -1069,22 +1079,23 @@ Ungarn
 9
 Uruguay
 6
-Vereinigte Republik Tansania 6
+Vereinigte Republik Tansania
+6
 Vereinigte Staaten v. Amerika 178
 Insgesamt
 
 2000
 
-(*)Nimmt zwar an der Zuckerkonferenz der Vereinten Nationen von 1992 nicht teil,
+(*) Nimmt zwar an der Zuckerkonferenz der Vereinten Nationen von 1992 nicht teil,
 wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen Zucker-Organisation gleichwohl aufgeführt.
 
 20
 
-0.916.113.1
-
 Internationales Zucker-Übereinkommen von 1992
 
-Geltungsbereich des Übereinkommens am 24. Juni 2003
+0.916.113.1
+
+Geltungsbereich am 9. Juni 2005
 Vertragsstaaten
 
 Ratifikation
@@ -1099,7 +1110,7 @@ Belarus
 Belize
 Brasilien
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dominikanische Republik
 Ecuador
 Europäische Gemeinschaft
@@ -1119,6 +1130,7 @@ Malawi
 Mauritius
 Mexiko
 Moldau
+Mosambik
 Nigeria
 Pakistan
 Philippinen
@@ -1134,183 +1146,134 @@ Tansania
 Thailand
 Trinidad und Tobago
 Türkei
-Ukraine
 
 20. Oktober
+1998 B
 8. August
-24. Dezember
-27. September
+2002 B
+24. Dezember 1992
+27. September 1993 B
 24. Januar
-10. Dezember
-11. Oktober
-23. März
-19. März
-29. Dezember
-
-1998 B
-2002 B
-1992
-1993 B
 1994 B
-1996
+10. Dezember 1996
+11. Oktober
 1996 B
+23. März
 1993 B
+19. März
 1998
-1993 B
+29. Dezember 1993 B
 
 20. Oktober
+1998
 8. August
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
+2002
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
 19. März
-10. Dezember
-
 1998
-2002
-1996
-1996
-1996
-1996
-1996
-1996
-1998
-1996
+10. Dezember 1996
 
-20. November
-21. Dezember
-24. Dezember
+20. November 1992
+21. Dezember 1992
+24. Dezember 1992
 27. Oktober
+1998 B
 20. Januar
+1993
 29. April
+2002 B
 23. März
-6. November
-13. Dezember
+1993
+6. November 1995 B
+13. Dezember 1996
 15. April
+1993
 14. Oktober
+1994
 7. Juli
-13. September
-18. Dezember
-16. Juni
-9. Juni
-19. Oktober
-22. Januar
-14. November
-10. Dezember
-7. Januar
-21. Juni
-27. Januar
-14. Mai
-14. Dezember
-22. Dezember
-23. Dezember
-31. Oktober
-8. April
-9. September
-21. Januar
-28. Oktober
-
-1992
-1992
-1992
-1998 B
-1993
-2002 B
-1993
-1995 B
-1996
-1993
-1994
 1994 B
-1993 B
-1992
+13. September 1993 B
+18. Dezember 1992
+16. Juni
 1997 B
-1998 B
-1999 B
-2002 B
-1996 B
-1999 B
-2003 B
-2000
-1994
-2002 B
-1994 B
-1992
-1992
-2002 B
-1993
-1993
-1998 B
-1994 B
-
-10. Dezember
-10. Dezember
-10. Dezember
-27. Oktober
-10. Dezember
-29. April
-10. Dezember
-10. Dezember
-13. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-16. Juni
 9. Juni
+1998 B
+18. Januar
+2005 B
 19. Oktober
+1999 B
 22. Januar
-10. Dezember
-10. Dezember
+2002 B
+14. November 1996 B
+10. Dezember 1999 B
 7. Januar
+2003 B
 21. Juni
-10. Dezember
-14. Mai
-10. Dezember
-10. Dezember
-10. Dezember
-31. Oktober
-10. Dezember
-10. Dezember
-21. Januar
-10. Dezember
-
-1996
-1996
-1996
-1998
-1996
-2002
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1997
-1998
-1999
-2002
-1996
-1999
-2003
 2000
-1996
-2002
-1996
-1996
-1996
-2002
-1996
-1996
+27. Januar
+1994
+14. Mai
+2002 B
+14. Dezember 1994 B
+22. Dezember 1992
+23. Dezember 1992
+31. Oktober
+2002 B
+8. April
+1993
+9. September 1993
+21. Januar
+1998 B
+
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+27. Oktober
 1998
-1996
+10. Dezember 1996
+29. April
+2002
+10. Dezember 1996
+10. Dezember 1996
+13. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+16. Juni
+1997
+9. Juni
+1998
+18. Januar
+2005
+19. Oktober
+1999
+22. Januar
+2002
+10. Dezember 1996
+10. Dezember 1999
+7. Januar
+2003
+21. Juni
+2000
+10. Dezember 1996
+14. Mai
+2002
+10. Dezember 1996
+10. Dezember 1996
+10. Dezember 1996
+31. Oktober
+2002
+10. Dezember 1996
+10. Dezember 1996
+21. Januar
+1998
 21
 
 0.916.113.1
@@ -1322,19 +1285,21 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Ukraine
 Ungarn
 Vietnam
 
+28. Oktober
+1994 B
 19. März
-16. November
-
-In-Kraft-Treten
-
 1993
-2000 B
+16. November 2000 B
 
-10. Dezember
-16. November
+10. Dezember 1996
+10. Dezember 1996
+16. November 2000
 
 Folgende Staaten wenden das Übereinkommen gemäss Artikel 39 vorläufig an:
 Argentinien
@@ -1344,6 +1309,3 @@ Panama
 Sudan
 
 22
-
-1996
-2000
