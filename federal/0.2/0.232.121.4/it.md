@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2003-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20031223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20031223-it-pdf-a.pdf"
+version: "2005-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20050610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20050610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 17 febbraio 2004)
+(Stato 2 agosto 2005)
 
 Disposizioni preliminari
 Art. 1
@@ -105,8 +105,7 @@ xxi) «Atto del 1960», l’Atto firmato all’Aja il 28 novembre 19606 relativo
 all’Accordo dell’Aja;
 xxii) «Atto addizionale del 1961», l’Atto firmato a Monaco il 18 novembre 19617,
 addizionale all’Atto del 1934;
-xxiii) «Atto complementare del 1967», l’Atto complementare firmato a Stoccolma il 14 luglio 19678, nella versione modificata, relativo all’Accordo
-dell’Aja;
+
 5
 6
 7
@@ -122,6 +121,8 @@ e modelli industriali – Atto di Ginevra
 
 0.232.121.4
 
+xxiii) «Atto complementare del 1967», l’Atto complementare firmato a Stoccolma il 14 luglio 19678, nella versione modificata, relativo all’Accordo
+dell’Aja;
 xxiv) «Unione», l’Unione dell’Aja istituita dall’Accordo dell’Aja del 6 novembre
 19259 e mantenuta dagli Atti del 1934 e del 1960, dall’Atto addizionale del
 1961, dall’Atto complementare del 1967 e dal presente Atto;
@@ -164,7 +165,7 @@ contraente.
 
 RS 0.232.121.12
 RS 0.232.01
-RS 0.632.20 allagato 1C
+RS 0.632.20, Allagato 1C
 
 3
 
@@ -844,7 +845,8 @@ x) intraprende qualsiasi altra azione appropriata in vista del raggiungimento de
 nell’ambito del presente Atto.
 b)
 
-In merito alle questioni che interessano anche altre unioni amministrate dall’Organizzazione, l’Assemblea statuisce dopo aver sentito il Comitato di
+In merito alle questioni che interessano anche altre unioni amministrate
+dall’Organizzazione, l’Assemblea statuisce dopo aver sentito il Comitato di
 coordinamento dell’Organizzazione.
 
 3) [Quorum]
@@ -1011,7 +1013,8 @@ amministrate dall’Organizzazione. La parte dell’Unione a tali spese comuni
 2) [Coordinamento con i bilanci preventivi di altre unioni] Il bilancio preventivo
 dell’Unione è allestito tenendo conto delle esigenze di coordinamento con i bilanci
 preventivi di altre unioni amministrate dall’Organizzazione.
-3) [Fonti di finanziamento del bilancio preventivo] Il bilancio preventivo dell’Unione è finanziato con le seguenti entrate:
+3) [Fonti di finanziamento del bilancio preventivo] Il bilancio preventivo
+dell’Unione è finanziato con le seguenti entrate:
 i)
 
 gli emolumenti sulle registrazioni internazionali;
@@ -1027,13 +1030,13 @@ v)
 
 gli affitti, gli interessi e altre entrate diverse.
 
-4) [Emolumenti e somme dovute; ammontare del bilancio preventivo]
 17
 
 0.232.121.4
 
 Proprietà industriale
 
+4) [Emolumenti e somme dovute; ammontare del bilancio preventivo]
 a)
 
 Gli emolumenti di cui al capoverso 3)i) sono fissati dall’Assemblea su proposta del Direttore generale. Le somme dovute di cui al capoverso 3)ii) sono
@@ -1087,18 +1090,18 @@ utili alla loro applicazione;
 
 iii) alle esigenze, questioni o procedure d’ordine amministrativo.
 2) [Modifica di determinate regole del regolamento d’esecuzione]
-a)
 
 18
-
-Il regolamento d’esecuzione può prescrivere che sue singole regole possono
-essere modificate soltanto all’unanimità o soltanto alla maggioranza di
-quattro quinti.
 
 Registrazione internazionale dei disegni
 e modelli industriali – Atto di Ginevra
 
 0.232.121.4
+
+a)
+
+Il regolamento d’esecuzione può prescrivere che sue singole regole possono
+essere modificate soltanto all’unanimità o soltanto alla maggioranza di quattro quinti.
 
 b)
 
@@ -1152,20 +1155,18 @@ membri dell’Assemblea al momento in cui la modifica è stata adottata e che
 avevano il diritto di voto su tale modifica, le notifiche scritte attestanti
 l’accettazione della modifica conformemente alle loro rispettive norme
 costituzionali.
-
-b)
-
-Una modifica dell’articolo 21.3) o 4) o del presente capoverso non entra
-in vigore se, entro i sei mesi che seguono l’adozione da parte dell’Assem-
-
 19
 
 0.232.121.4
 
 Proprietà industriale
 
-blea, una Parte contraente notifica al Direttore generale di non accettare la
+b)
+
+Una modifica dell’articolo 21.3) o 4) o del presente capoverso non entra
+in vigore se, entro i sei mesi che seguono l’adozione da parte dell’Assemblea, una Parte contraente notifica al Direttore generale di non accettare la
 modifica.
+
 c)
 
 Ogni modifica che entra in vigore conformemente alle disposizioni del presente capoverso vincola gli Stati e le organizzazioni intergovernative che
@@ -1190,8 +1191,7 @@ può essere ottenuta la protezione dei disegni o modelli industriali con effetto
 sul territorio sul quale si applica il trattato costitutivo dell’organizzazione
 intergovernativa può firmare il presente Atto e diventare Parte a esso, a
 condizione tuttavia che almeno uno degli Stati membri dell’organizzazione
-intergovernativa sia membro dell’Organizzazione e che l’ufficio non sia
-stato oggetto di una notifica giusta l’articolo 19.
+intergovernativa sia membro dell’Organizzazione e che l’ufficio non sia stato oggetto di una notifica giusta l’articolo 19.
 
 2) [Ratifica o adesione] Ogni Stato o organizzazione intergovernativa di cui al
 capoverso 1) può depositare:
@@ -1224,16 +1224,15 @@ c)
 Il deposito di uno strumento di ratifica o di adesione che contiene una notifica giusta l’articolo 19 o al quale è allegata una tale notifica ha effetto a partire dalla data in cui ha luogo il deposito dello strumento dell’ultimo Stato
 membro del gruppo di Stati che ha presentato la notifica.
 
-d)
-
-Lo strumento di ratifica o di adesione di uno Stato può contenere o essere
-accompagnato da una dichiarazione in base alla quale va considerato depositato soltanto se sono parimenti depositati lo strumento di un altro Stato od
-
 Registrazione internazionale dei disegni
 e modelli industriali – Atto di Ginevra
 
 0.232.121.4
 
+d)
+
+Lo strumento di ratifica o di adesione di uno Stato può contenere o essere
+accompagnato da una dichiarazione in base alla quale va considerato depositato soltanto se sono parimenti depositati lo strumento di un altro Stato od
 organizzazione intergovernativa, o gli strumenti di due altri Stati o quelli di
 uno Stato e di un’organizzazione intergovernativa, i cui nomi sono specificati e che adempiono le condizioni necessarie per diventare Parte al presente
 Atto. Lo strumento che contiene o al quale è allegata una tale dichiarazione è
@@ -1241,6 +1240,7 @@ considerato depositato il giorno in cui la condizione indicata nella dichiarazio
 sua volta accompagnato da una siffatta dichiarazione, detto strumento è
 considerato depositato il giorno in cui la condizione indicata in quest’ultima
 dichiarazione è adempita.
+
 e)
 
 Ogni dichiarazione ai sensi della lettera d) può essere, in ogni momento, ritirata in parte o totalmente. Il ritiro ha effetto alla data in cui la notifica di ritiro perviene al Direttore generale.
@@ -1285,7 +1285,6 @@ Art. 29
 Divieto di riserve
 
 Non sono ammesse riserve al presente Atto.
-
 21
 
 0.232.121.4
@@ -1396,35 +1395,49 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d’applicazione dell’atto il 23 dicembre 2003
-Stati Parte
+Campo d'applicazione il 10 giugno 2005
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Croazia
+Egitto
 Estonia
 Georgia
 Islanda
 Kirghizistan
+Lettonia
 Liechtenstein*
 Moldova*
-Rumania
+Namibia
+Romania
+Singapore
 Slovenia
 Spagna*
 Svizzera
-Ukraina
+Turchia
+Ucraina
+Ungheria
 
+12 gennaio
+27 maggio
 21 marzo
 6 maggio
 6 luglio
 17 febbraio
+26 aprile
 11 agosto
 19 dicembre
+31 marzo
 11 maggio
+17 gennaio
 8 maggio
 23 settembre
 11 settembre
+1° ottobre
 28 maggio
+1° febbraio
 
 *
 
@@ -1432,45 +1445,65 @@ Ukraina
 
 Entrata in vigore
 
+2004
+2004 A
 2002
 2003
 2001 A
 2003 A
+2005
 2003 A
 2001
+2004 A
 2001
+2005 A
 2002
 2003
 2002
+2004
 2002 A
+2004
 
+12 aprile
+27 agosto
 23 dicembre
 23 dicembre
 23 dicembre
 23 dicembre
+26 luglio
+23 dicembre
+23 dicembre
+30 giugno
+23 dicembre
+17 aprile
 23 dicembre
 23 dicembre
 23 dicembre
+1° gennaio
 23 dicembre
-23 dicembre
-23 dicembre
-23 dicembre
+1° maggio
 
+2004
+2004
 2003
 2003
 2003
 2003
+2005
+2003
+2003
+2004
+2003
+2005
 2003
 2003
 2003
+2005
 2003
-2003
-2003
-2003
+2004
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
 possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà
 intellettuale: http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf o ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
