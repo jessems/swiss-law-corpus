@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2003-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20031223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20031223-de-pdf-a.pdf"
+version: "2005-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20050610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20050610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 17. Februar 2004)
+(Stand am 2. August 2005)
 
 Einleitende Bestimmungen
 Art. 1
@@ -144,10 +144,9 @@ der Vertragsparteien und bestimmten internationalen Verträgen
 Bestimmungen dieses Abkommens lassen die Anwendung von umfassenderen
 Schutzvorschriften nach dem Recht einer Vertragspartei unberührt; sie berühren
 auch in keiner Weise den Schutz, der den Werken der Kunst und den Werken der
-angewandten Kunst durch internationale Verträge und Abkommen über das Urheberrecht gewährt wird, und ebensowenig den Schutz, der gewerblichen Mustern oder
-Modellen nach dem Übereinkommen über handelsbezogene Aspekte der Rechte an
-geistigem Eigentum10 (TRIPS) gewährt wird, das dem Übereinkommen über die
-Errichtung der Welthandelsorganisation beigefügt ist.
+angewandten Kunst durch internationale Verträge und Abkommen über das Urheberrecht gewährt wird, und ebenso wenig den Schutz, der gewerblichen Mustern
+oder Modellen nach dem Übereinkommen über handelsbezogene Aspekte der Rechte an geistigem Eigentum10 (TRIPS) gewährt wird, das dem Übereinkommen über
+die Errichtung der Welthandelsorganisation beigefügt ist.
 2) [Verpflichtung zur Erfüllung der Pariser Verbandsübereinkunft] Jede Vertragspartei muss die Bestimmungen der Pariser Verbandsübereinkunft betreffend die
 gewerblichen Muster und Modelle einhalten.
 
@@ -192,8 +191,7 @@ b)
 Unbeschadet des Buchstabens a kann jede Vertragspartei dem Generaldirektor in einer Erklärung mitteilen, dass internationale Anmeldungen nicht
 durch ihr Amt eingereicht werden können.
 
-2) [Übermittlungsgebühr im Falle indirekter Hinterlegung] Das Amt jeder Vertragspartei kann verlangen, dass der Anmelder eine diesem Amt verbleibende
-Übermittlungsgebühr für jede durch dieses Amt eingereichte internationale Anmeldung entrichtet.
+2) [Übermittlungsgebühr im Falle indirekter Hinterlegung] Das Amt jeder Vertragspartei kann verlangen, dass der Anmelder eine diesem Amt verbleibende Übermittlungsgebühr für jede durch dieses Amt eingereichte internationale Anmeldung entrichtet.
 Art. 5
 
 Inhalt der internationalen Anmeldung
@@ -399,8 +397,7 @@ internationalen Eintragung an jedes Bestimmungsamt.
 
 Gewerblicher Rechtsschutz
 
-jede internationale Anmeldung und jede internationale Eintragung bis zur
-Veröffentlichung vertraulich.
+jede internationale Anmeldung und jede internationale Eintragung bis zur Veröffentlichung vertraulich.
 5) [Vertrauliche Kopien]
 a)
 
@@ -470,7 +467,7 @@ innerhalb der vorgeschriebenen Frist schriftlich zurück, so lässt das Internat
 ii)
 
 so lässt das Internationale Büro die Bestimmung dieser Vertragspartei ausser
-acht und unterrichtet den Anmelder hierüber, wenn die internationale Anmeldung anstelle von Abbildungen des gewerblichen Musters oder Modells
+Acht und unterrichtet den Anmelder hierüber, wenn die internationale Anmeldung anstelle von Abbildungen des gewerblichen Musters oder Modells
 Exemplare des Musters enthält.
 
 4) [Gesuch um vorzeitige Veröffentlichung oder auf besondere Einsichtnahme in
@@ -503,8 +500,7 @@ b)
 Beschränkt der Inhaber zu irgendeinem Zeitpunkt innerhalb des nach
 Absatz 2 massgeblichen Zeitraums des Aufschubs die internationale Eintragung hinsichtlich aller bestimmten Vertragsparteien auf ein oder mehrere
 gewerbliche Muster oder Modelle, die Gegenstand der internationalen Eintragung sind, so erfolgt keine Veröffentlichung des oder der anderen
-gewerblichen Muster und Modelle, die Gegenstand der internationalen
-Eintragung sind.
+gewerblichen Muster und Modelle, die Gegenstand der internationalen Eintragung sind.
 9
 
 0.232.121.4
@@ -586,7 +582,7 @@ gewährleistet ist, oder verlangt, dass die Muster oder Modelle, die Gegenstand
 derselben Anmeldung sind, zu derselben Serie oder Zusammensetzung von Gegenständen gehören, oder verlangt, dass nur ein einziges gesondertes und klar zu unterscheidendes Muster oder Modell in einer einzigen Anmeldung beansprucht werden
 kann, so kann die Vertragspartei den Generaldirektor in einer entsprechenden Notifikation hiervon unterrichten. Eine solche Notifikation hat jedoch keine Auswirkung
 auf das Recht des Anmelders, mehr als ein gewerbliches Muster oder Modell in
-Übereinstimmung mit Artikel 5 Absatz 4 in eine internationalen Anmeldung aufzunehmen, selbst wenn die Vertragspartei, die die Erklärung abgegeben hat, in der
+Übereinstimmung mit Artikel 5 Absatz 4 in eine internationale Anmeldung aufzunehmen, selbst wenn die Vertragspartei, die die Erklärung abgegeben hat, in der
 Anmeldung bestimmt wird.
 2) [Wirkung der Erklärung] Eine solche Erklärung berechtigt das Amt der Vertragspartei, die sie abgegeben hat, die Wirkungen der internationalen Eintragung
 nach Artikel 12 Absatz 1 bis zur Erfüllung der Erfordernisse, die von dieser Vertragspartei mitgeteilt worden sind, zu verweigern.
@@ -640,7 +636,7 @@ b)
 
 Wird eine Vertragspartei, die eine in Buchstabe a genannte Erklärung abgegeben hat, in einer internationalen Anmeldung sowohl als Vertragspartei des
 Anmelders als auch als bestimmte Vertragspartei angegeben, so lässt das
-Internationale Büro die Bestimmung dieser Vertragspartei ausser acht.
+Internationale Büro die Bestimmung dieser Vertragspartei ausser Acht.
 
 Art. 15
 
@@ -731,7 +727,7 @@ b)
 
 Wenn nach dem Recht einer bestimmten Vertragspartei für ein gewerbliches
 Muster oder Modell, für das nach diesem Recht Schutz erteilt worden ist,
-eine Schutzdauer von mehr als 15 Jahren vorgesehen ist, so ist die Schutzdauer bei Verlängerung der internationalen Eintragung ebensolang wie die
+eine Schutzdauer von mehr als 15 Jahren vorgesehen ist, so ist die Schutzdauer bei Verlängerung der internationalen Eintragung ebenso lang wie die
 nach dem Recht der Vertragspartei vorgesehene Schutzdauer.
 
 c)
@@ -889,7 +885,7 @@ der Versammlung, bei denen es sich um Staaten mit Stimmrecht in der
 genannten Angelegenheit handelt und die nicht vertreten waren, über diese
 Beschlüsse, und fordert sie auf, innerhalb einer Frist von drei Monaten vom
 Zeitpunkt der Benachrichtigung an ihre Stimmabgabe oder Stimmenthaltung
-schriftlich bekanntzugeben. Entspricht nach Ablauf der Frist die Anzahl der
+schriftlich bekannt zu geben. Entspricht nach Ablauf der Frist die Anzahl der
 Mitglieder, die auf diese Weise ihre Stimmabgabe oder Stimmenthaltung
 bekanntgegeben haben, mindestens der Anzahl der Mitglieder, die für die
 
@@ -1104,8 +1100,7 @@ Der unter Buchstabe a bezeichnete Staat und die Organisation sind berechtigt, di
 Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
 Jahres wirksam, in dem sie notifiziert worden ist.
 
-7) [Rechnungsprüfung] Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem oder mehreren Mitgliedsstaaten der Union oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der
-Versammlung bestimmt werden.
+7) [Rechnungsprüfung] Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem oder mehreren Mitgliedsstaaten der Union oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung bestimmt werden.
 Art. 24
 
 Ausführungsordnung
@@ -1449,79 +1444,98 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich der Akte am 23. Dezember 2003
+Geltungsbereich am 10. Juni 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Ägypten
 Estland
 Georgien
 Island
 Kirgisistan
+Kroatien
+Lettland
 Liechtenstein*
 Moldau*
+Namibia
 Rumänien
 Schweiz
+Singapur
 Slowenien
 Spanien*
+Türkei
 Ukraine
+Ungarn
 
+27. Mai
+2004 B
 21. März
+2002
 6. Mai
+2003
 6. Juli
+2001 B
 17. Februar
+2003 B
+12. Januar
+2004
+26. April
+2005
 11. August
-19. Dezember
+2003 B
+19. Dezember 2001
+31. März
+2004 B
 11. Mai
-11. September
+2001
+11. September 2002
+17. Januar
+2005 B
 8. Mai
-23. September
+2002
+23. September 2003
+1. Oktober
+2004
 28. Mai
+2002 B
+1. Februar
+2004
+
+27. August
+2004
+23. Dezember 2003
+23. Dezember 2003
+23. Dezember 2003
+23. Dezember 2003
+12. April
+2004
+26. Juli
+2005
+23. Dezember 2003
+23. Dezember 2003
+30. Juni
+2004
+23. Dezember 2003
+23. Dezember 2003
+17. April
+2005
+23. Dezember 2003
+23. Dezember 2003
+1. Januar
+2005
+23. Dezember 2003
+1. Mai
+2004
 
 *
 
 26
 
-In-Kraft-Treten
-
-2002
-2003
-2001 B
-2003 B
-2003 B
-2001
-2001
-2002
-2002
-2003
-2002 B
-
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-23. Dezember
-
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
 Eigentum: http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf gesehen oder

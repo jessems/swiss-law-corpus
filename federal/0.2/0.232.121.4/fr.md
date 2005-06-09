@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2003-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20031223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20031223-fr-pdf-a.pdf"
+version: "2005-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20050610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20050610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 17 février 2004)
+(Etat le 2 août 2005)
 
 Dispositions liminaires
 Art. 1
@@ -211,10 +211,9 @@ une indication des Parties contractantes désignées;
 vi) les taxes prescrites;
 vii) toutes autres indications prescrites.
 2) [Contenu supplémentaire obligatoire de la demande internationale]
+a)
 
 4
-
-a)
 
 Toute Partie contractante dont l’office est un office procédant à un examen
 et dont la législation, au moment où elle devient partie au présent Acte,
@@ -223,20 +222,18 @@ contienne un ou plusieurs des éléments spécifiés au sous-al. b) pour
 l’attribution, en vertu de cette législation, d’une date de dépôt à cette
 demande peut notifier ces éléments au Directeur général dans une déclaration.
 
-b)
-
-Les éléments qui peuvent être notifiés en vertu du sous-al. a) sont les suivants:
-
 Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-i)
+b)
 
-des indications concernant l’identité du créateur du dessin ou modèle
+Les éléments qui peuvent être notifiés en vertu du sous-al. a) sont les suivants:
+i) des indications concernant l’identité du créateur du dessin ou modèle
 industriel qui fait l’objet de la demande;
 ii) une brève description de la reproduction ou des éléments caractéristiques du dessin ou modèle industriel qui fait l’objet de la demande;
 iii) une revendication.
+
 c)
 
 Lorsque la demande internationale contient la désignation d’une Partie contractante qui a fait une notification en vertu du sous-al. a), elle doit aussi
@@ -279,14 +276,14 @@ l’al. 2), une taxe de désignation pour chaque Partie contractante désignée.
 2) [Taxe de désignation individuelle] Toute Partie contractante dont l’office est un
 office procédant à un examen et toute Partie contractante qui est une organisation
 intergouvernementale peut, dans une déclaration, notifier au Directeur général que,
-pour toute demande internationale dans laquelle elle est désignée, ainsi que pour le
-renouvellement de tout enregistrement international découlant d’une telle demande
 5
 
 0.232.121.4
 
 Propriété industrielle
 
+pour toute demande internationale dans laquelle elle est désignée, ainsi que pour le
+renouvellement de tout enregistrement international découlant d’une telle demande
 internationale, la taxe de désignation prescrite visée à l’al. 1) est remplacée par une
 taxe de désignation individuelle dont le montant est indiqué dans la déclaration et
 peut être modifié dans des déclarations ultérieures. Ce montant peut être fixé par
@@ -331,7 +328,6 @@ la date de dépôt est déterminée de la manière prescrite.
 laquelle elle est reçue par le Bureau international, la demande internationale comporte une irrégularité qui est prescrite comme une irrégularité entraînant le report de
 la date de dépôt de la demande internationale, la date de dépôt est la date à laquelle
 la correction de cette irrégularité est reçue par le Bureau international.
-
 6
 
 Enregistrement international des dessins et modèles industriels Acte de Genève
@@ -1398,81 +1394,127 @@ Dépositaire
 Le Directeur général est le dépositaire du présent Acte.
 (Suivent les signatures)
 
-Champ d’application de l’acte le 23 décembre 2003
+24
+
+Enregistrement international des dessins et modèles industriels Acte de Genève
+
+0.232.121.4
+
+Champ d’application le 10 juin 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Croatie
+Egypte
 Espagne*
 Estonie
 Géorgie
+Hongrie
 Islande
 Kirghizistan
+Lettonie
 Liechtenstein*
 Moldova*
+Namibie
 Roumanie
+Singapour
 Slovénie
 Suisse
+Turquie
 Ukraine
 
+12 janvier
+27 mai
 23 septembre
 21 mars
 6 mai
+1er février
 6 juillet
 17 février
+26 avril
 11 août
 19 décembre
+31 mars
 11 mai
+17 janvier
 8 mai
 11 septembre
+1er octobre
 28 mai
 
 *
 
-24
-
 Entrée en vigueur
 
+2004
+2004 A
 2003
 2002
 2003
+2004
 2001 A
 2003 A
+2005
 2003 A
 2001
+2004 A
 2001
+2005 A
 2002
 2002
+2004
 2002 A
 
+12 avril
+27 août
 23 décembre
 23 décembre
 23 décembre
+1er mai
 23 décembre
 23 décembre
+26 juillet
 23 décembre
 23 décembre
+30 juin
+23 décembre
+17 avril
 23 décembre
 23 décembre
-23 décembre
+1er janvier
 23 décembre
 
+2004
+2004
 2003
 2003
 2003
+2004
 2003
 2003
+2005
 2003
 2003
+2004
+2003
+2005
 2003
 2003
-2003
+2005
 2003
 
 Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la
-propriété intellectuelle:
-http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
+la propriété intellectuelle ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+25
+
+0.232.121.4
+
+26
+
+Propriété industrielle
