@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050201-de-pdf-a.pdf"
+version: "2005-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Februar 2005)
+vom 14. Juni 2002 (Stand am 31. Mai 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -320,7 +320,7 @@ Fernmeldeverkehr
 Anhang 18
 (Art. 1 Abs. 1)
 
-Im Sinne von Artikel 7 Absatz 3 FAV
+Im Sinne von Artikel 7 Absatz 4 FAV
 anwendbare grundlegende Anforderungen und betroffene
 Fernmeldeanlagen oder Anlagenklassen
 Nr.
@@ -339,12 +339,11 @@ betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
 unterliegen.
 Technische und administrative Anforderungen
-betreffend die Seefunkanlagen, die für die
-Ausrüstung von nicht dem SOLAS-Übereinkommen
+betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die
-Richtlinie 96/98/EG9 des Rates über Schiffsausrüstung fallen.
+(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG9 des Rates über Schiffsausrüstung
+fallen.
 Technische und administrative Anforderungen
 betreffend Lawinenverschüttetensuchgeräte mit
 einer Betriebsfrequenz von 457 kHz.
@@ -353,7 +352,7 @@ betreffend Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS), d
 SOLAS-Übereinkommen unterliegenden Schiffen
 installiert sind.
 
-Funkanlagen für die Binnenschifffahrt/Art. 6 Abs. 3
+Funkanlagen für die Binnenschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
 
 PTA 02
@@ -362,29 +361,28 @@ Ed. 3
 PTA 03
 Ed. 2
 PTA 04
+Ed. 2
 
 8
 9
 
 6
 
-Funkanlagen für die Hochseeschifffahrt/Art. 6 Abs. 3
+Funkanlagen für die Hochseeschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
 
-Lawinenverschüttetensuchgeräte/Art. 6 Abs. 3
-Bst. e FAV
-Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 6 Abs. 3
-Bst. e FAV
+Lawinenverschüttetensuchgeräte/Art. 7 Abs. 4 Bst. e FAV
+Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 7
+Abs. 4 Bst. e FAV
 
-Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
-Bereinigt durch Ziff. I der V des BAKOM vom 20. Jan. 2005 (AS 2005 681).
+Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 19. Mai 2005 (AS 2005 2219).
 Abl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
 Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-Anhang 210
+Anhang 29
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
@@ -455,10 +453,10 @@ Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen (SRD)
 Drahtlose lokale Netze (SRD)
 Hochfrequenz-Identifikationsanlagen (SRD)
-Strassentransport-und Verkehrstelematik (SRD)
+Strassentransport- und Verkehrstelematik (SRD)
 Drahtlose Audioanlagen (SRD)
 
-10
+9
 
 Ausgabe
 
@@ -476,18 +474,19 @@ Ausgabe
 3
 2
 2
-2
-2
-2
-2
-2
-2
 3
+2
+2
+2
+2
+2
+4
 2
 
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
-durch Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193) und Ziff. I
-der V des BAKOM vom 20. Jan. 2005 (AS 2005 681).
+gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
+V des BAKOM vom 20. Jan. 2005 (AS 2005 681) und Ziff. I Abs. 2 der V des BAKOM
+vom 19. Mai 2005 (AS 2005 2219).
 
 7
 
@@ -503,9 +502,14 @@ Leistungen
 RIR1022 Biotelemetrie-Anwendungen (SRD)
 RIR1101 Amateurfunkanlagen
 RIR1102 CB-Funkanlagen
+RIR1108 Funkortung (zivil)
 
 8
 
 Fernmeldeverkehr
 
 Ausgabe
+
+2
+
+2
