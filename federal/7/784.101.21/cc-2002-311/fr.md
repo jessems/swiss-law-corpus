@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050201-fr-pdf-a.pdf"
+version: "2005-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er février 2005)
+du 14 juin 2002 (Etat le 31 mai 2005)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -216,9 +216,6 @@ Remise d’installations de télécommunication
 
 remises contre quittance qu’à des autorités militaires, à des organismes de la protection civile et à d’autres organismes agissant dans des situations extraordinaires (art.
 31, al. 5, LTC).
-2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
-
-neuves ou usagées, peuvent être remises uniquement:
 
 3
 
@@ -226,6 +223,9 @@ neuves ou usagées, peuvent être remises uniquement:
 
 Télécommunications
 
+2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
+
+neuves ou usagées, peuvent être remises uniquement:
 a.
 
 aux titulaires d’une concession de radioamateur au sens de l’art. 23 de
@@ -306,7 +306,7 @@ Télécommunications
 Annexe 18
 (art. 1, al. 1)
 
-Exigences essentielles applicables au sens de l’art. 7, al. 3, OIT
+Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT
 et installations de télécommunication ou catégories concernées
 No
 
@@ -320,28 +320,24 @@ essentielle(s) applicable(s)
 PTA 01
 Ed. 2
 
-Prescriptions techniques et administratives
-concernant les équipements de radiocommunication soumis à l’arrangement régional relatif
-au service radiotéléphonique sur les voies de
-navigation intérieure.
-Prescriptions techniques et administratives
-concernant les équipements de radiocommunication
-marins mis à bord des navires non soumis
-à la SOLAS en vue de participer au système mondial
-de détresse et de sécurité en mer (SMDSM) et non
-visés par la directive 96/98/CE9 du Conseil relative
-aux équipements marins.
-Prescriptions techniques et administratives
-concernant les balises d’avalanche avec une
-fréquence de travail de 457 kHz.
-Prescriptions techniques et administratives
-concernant aux équipements hertziens destinés à
-équiper des navires non-SOLAS et à participer au
-système d’identification automatique (Automatic
-Identification System: AIS).
+Prescriptions techniques et administratives concernant les équipements de radiocommunication soumis
+à l’arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure.
+Prescriptions techniques et administratives concernant les équipements de radiocommunication marins
+mis à bord des navires non soumis à la SOLAS en
+vue de participer au système mondial de détresse et
+de sécurité en mer (SMDSM) et non visés par la
+directive 96/98/CE9 du Conseil relative aux équipements marins.
+Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
+travail de 457 kHz.
+Prescriptions techniques et administratives concernant les équipements hertziens destinés à équiper des
+navires non-SOLAS et à participer au système
+d’identification automatique (AIS).
 
 Installations de radiocommunication pour la navigation
-intérieure/ art. 6, al. 3, let. e,
+intérieure/art. 7, al. 4, let. e,
+OIT
+Installations de radiocommunication pour la navigation en
+haute-mer/art. 7, al. 4, let. e,
 OIT
 
 PTA 02
@@ -350,26 +346,20 @@ Ed. 3
 PTA 03
 Ed. 2
 PTA 04
+Ed. 2
 
 8
-
 9
 
 6
 
-Installations de radiocommunication pour la navigation en
-haute-mer/art. 6, al. 3, let. e,
-OIT
-
-Balises avalanche/
-art. 6, al. 3, let. e, OIT
+Balises avalanche/art. 7, al. 4,
+let. e, OIT
 Equipements du système
 d’identification automatique
-(AIS)/art. 6, al. 3, let. e, OIT
+(AIS)/art. 7, al. 4, let. e, OIT
 
-Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 15 déc. 2003
-(RO 2003 5193). Mise à jour selon le ch. I de l'O de l'OFCOM du 20 janv. 2005
-(RO 2005 681).
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 19 mai 2005 (RO 2005 2219).
 JO no L46 du 17.2.1997. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
@@ -416,7 +406,6 @@ RIR1010
 RIR1011
 RIR1012
 RIR1013
-RIR1020
 
 Guide des prescriptions techniques d’interface
 Communication aéronautique
@@ -450,7 +439,6 @@ Réseaux locaux sans fil (SRD)
 Identification par fréquence radio (SRD)
 Télématique des transports et du trafic routiers (SRD)
 Applications audio sans fil (SRD)
-Transmission vidéo sans fil (SRD)
 
 10
 
@@ -470,18 +458,19 @@ Edition
 3
 2
 2
-2
-2
-2
-2
-2
-2
 3
+2
+2
+2
+2
+2
+4
 2
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
-Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193) et le
-ch. I de l'O de l'OFCOM du 20 janv. 2005 (RO 2005 681).
+Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
+le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681) et le ch. I al. 2 de l’O de
+l’OFCOM du 19 mai 2005 (RO 2005 2219).
 
 7
 
@@ -493,15 +482,20 @@ Nº
 
 Titre du document
 
+RIR1020
 RIR1021
 RIR1022
 RIR1101
 RIR1102
+RIR1108
 
-Télécommande, transmission de données et télémétrie à puissance élevée
+Transmission vidéo sans fil (SRD)
+Télécommande, transmission de données et télémétrie à puissance élevée 2
 Applications de biotélémétrie (SRD)
-Equipements radio amateurs
+Equipements radioamateurs
+2
 Equipements radio CB
+Radiolocalisation (civil)
 
 8
 
