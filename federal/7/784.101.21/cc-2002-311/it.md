@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050201-it-pdf-a.pdf"
+version: "2005-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° febbraio 2005)
+del 14 giugno 2002 (Stato 31 maggio 2005)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -305,14 +305,14 @@ Telecomunicazioni
 Allegato 18
 (art. 1 cpv. 1)
 
-Esigenze fondamentali applicabili giusta l’articolo 7 capoverso 3
+Esigenze fondamentali applicabili giusta l’articolo 7 capoverso 4
 OIT e impianti di telecomunicazione o categorie in questione
 N.
 
 Titolo del documento
 
 Impianti di telecomunicazione o
-categorie d’impianti in questione /
+categorie d’impianti in questione/
 Esigenza(e) fondamentale(i)
 applicabile(i)
 
@@ -334,14 +334,16 @@ Prescrizioni tecniche e amministrative relative agli
 impianti di ricerca in valanga (ARVA) che operano
 sulla frequenza di 457 kHz.
 Prescrizioni tecniche e amministrative relative agli
-impianti di radiocomunicazione del sistema d’identificazione automatico (AIS) installati su imbarcazioni
-che non sottostanno alla convenzione SOLAS.
+impianti di radiocomunicazione del sistema
+d’identificazione automatico (AIS) installati su
+imbarcazioni che non sottostanno alla convenzione
+SOLAS.
 
-Impianti di radiocomunicazione per le vie di navigazione interna/art. 6 cpv. 3 lett. e
+Impianti di radiocomunicazione per le vie di navigazione interna/art. 7 cpv. 4 lett. e
 OIT
-Impianti di radiocomunicazione marittimi per
-navi marittime/art. 6 cpv. 3
-lett. e OIT
+Impianti di radiocomunicazione marittimi per navi
+marittime/art. 7 cpv. 4 lett. e
+OIT
 
 PTA 02
 Ed. 3
@@ -349,22 +351,19 @@ Ed. 3
 PTA 03
 Ed. 2
 PTA 04
+Ed. 2
 
 8
 9
 
 6
 
-Impianti di ricerca in
-valanga/art. 6 cpv. 3 lett. e
-OIT
+Impianti di ricerca in valanga/art. 7 cpv. 4 lett. e OIT
 Impianti del sistema
 d’identificazione automatico
-(AIS)/art. 6 cpv. 3 lett. e
-OIT
+(AIS)/art. 7 cpv. 4 lett. e OIT
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193).
-Aggiornato giusta il n. I dell'O dell'UFCOM del 20 gen. 2005 (RU 2005 681).
+Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
 delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
@@ -372,7 +371,7 @@ delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 Impianti di telecomunicazione - O dell’UFCOM
 
-Allegato 210
+Allegato 29
 (art. 1 cpv. 2)
 
 Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT
@@ -412,7 +411,6 @@ RIR1010
 RIR1011
 RIR1012
 RIR1013
-RIR1020
 
 Guida delle prescrizioni tecniche d’interfaccia
 Comunicazione aeronautica
@@ -446,9 +444,8 @@ Reti locali senza filo (SRD)
 Identificazione per frequenze radio (SRD)
 Telematica dei trasporti e del traffico stradali (SRD)
 Applicazioni audio senza filo (SRD)
-Trasmissione video senza filo (SRD)
 
-10
+9
 
 Edizione
 
@@ -466,18 +463,19 @@ Edizione
 3
 2
 2
-2
-2
-2
-2
-2
-2
 3
+2
+2
+2
+2
+2
+4
 2
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
-Aggiornato giusta il n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193) e il
-n. I dell'O dell'UFCOM del 20 gen. 2005 (RU 2005 681).
+Aggiornato giusta il n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193),
+il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681) e il n. I cpv. 2 dell’O
+dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
 
 7
 
@@ -487,18 +485,25 @@ Numero
 
 Titolo del documento
 
+RIR1020
 RIR1021
 RIR1022
 RIR1101
 RIR1102
+RIR1108
 
+Trasmissione video senza filo (SRD)
 Telecomando, trasmissione di dati e telemetria a potenza elevata
 Applicazioni di bio telemetria (SRD)
 Impianti per radioamatori
 Impianti di radiocomunicazione CB
+Radiolocalizzazione (civile)
 
 8
 
 Telecomunicazioni
 
 Edizione
+
+2
+2
