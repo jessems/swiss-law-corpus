@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) (mit Anhängen)"
 lang: "de"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20040615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20040615-de-pdf-a.pdf"
+version: "2005-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20050617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20050617-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,17 +23,17 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 31. August 2004)
+(Stand am 5. Juli 2005)
 
 Präambel
 Die Hohen Vertragsparteien,
 den ernsthaften Wunsch bekundend, dass unter den Völkern Friede herrschen möge,
-eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
+eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
 gerichtete oder sonst mit den Zielen der Vereinten Nationen, unvereinbare Androhung oder Anwendung von Gewalt zu unterlassen,
 jedoch im Bewusstsein der Notwendigkeit, die Bestimmungen zum Schutz der Opfer
 bewaffneter Konflikte neu zu bestätigen und weiterzuentwickeln und die Massnahmen zu ergänzen, die ihre Anwendung stärken sollen,
 ihrer Überzeugung Ausdruck verleihend, dass weder dieses Protokoll noch die
-Genfer Abkommen vom 12. August 19493 so auszulegen sind, als rechtfertigten oder
+Genfer Abkommen vom 12. August 19494 so auszulegen sind, als rechtfertigten oder
 erlaubten sie eine Angriffshandlung oder sonstige mit der Charta der Vereinten
 Nationen unvereinbare Anwendung von Gewalt,
 und erneut bekräftigend, dass die Bestimmungen der Genfer Abkommen vom
@@ -50,6 +50,8 @@ Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. a des BB vom 9. Okt. 1981 (SR 518.52)
 3
+SR 0.120
+4
 SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 1
@@ -83,20 +85,20 @@ Begriffsbestimmungen
 
 Im Sinne dieses Protokolls
 
-4
 5
 6
 7
+8
 
 2
 
 a)
 
-bedeutet «I. Abkommen», «II. Abkommen», III. Abkommen» und «IV. Abkommen» jeweils das Genfer Abkommen vom 12. August 19494 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte
-im Felde, das Genfer Abkommen vom 12. August 19495 zur Verbesserung
+bedeutet «I. Abkommen», «II. Abkommen», III. Abkommen» und «IV. Abkommen» jeweils das Genfer Abkommen vom 12. August 19495 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte
+im Felde, das Genfer Abkommen vom 12. August 19496 zur Verbesserung
 des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten
-Kräfte zur See, das Genfer Abkommen vom 12. August 19496 über die Behandlung der Kriegsgefangenen und das Genfer Abkommen vom 12. August
-19497 über den Schutz der Zivilpersonen in Kriegszeiten; «die Abkommen»
+Kräfte zur See, das Genfer Abkommen vom 12. August 19497 über die Behandlung der Kriegsgefangenen und das Genfer Abkommen vom 12. August
+19498 über den Schutz der Zivilpersonen in Kriegszeiten; «die Abkommen»
 bedeutet die vier Genfer Abkommen vom 12. August 1949 zum Schutz der
 Kriegsopfer;
 
@@ -280,8 +282,7 @@ e)
 
 bedeutet «Sanitätseinheiten» militärische oder zivile Einrichtungen und
 sonstige Einheiten, die zu sanitätsdienstlichen Zwecken gebildet worden
-sind, nämlich zum Aufsuchen, zur Bergung, Beförderung, Untersuchung
-oder Behandlung – einschliesslich erster Hilfe – der Verwundeten, Kranken
+sind, nämlich zum Aufsuchen, zur Bergung, Beförderung, Untersuchung oder Behandlung – einschliesslich erster Hilfe – der Verwundeten, Kranken
 und Schiffbrüchigen sowie zur Verhütung von Krankheiten. Der Begriff umfasst unter anderem Lazarette und ähnliche Einheiten, Blutspendedienste,
 medizinische Vorsorgezentren und -institute, medizinische Depots sowie
 medizinische und pharmazeutische Vorratslager dieser Einheiten. Die Sanitätseinheiten können ortsfest oder beweglich, ständig oder nichtständig sein;
@@ -1062,7 +1063,7 @@ Art. 37
 Verbot der Heimtücke
 
 1. Es ist verboten, einen Gegner unter Anwendung von Heimtücke zu töten, zu
-verwunden oder gefangenzunehmen. Als Heimtücke gelten Handlungen, durch die
+verwunden oder gefangen zu nehmen. Als Heimtücke gelten Handlungen, durch die
 ein Gegner in der Absicht, sein Vertrauen zu missbrauchen, verleitet wird, darauf zu
 vertrauen, dass er nach den Regeln des in bewaffneten Konflikten anwendbaren
 Völkerrechts Anspruch auf Schutz hat oder verpflichtet ist, Schutz zu gewähren.
@@ -1277,11 +1278,12 @@ Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 Partei, der er angehört, in diesem Gebiet Informationen von militärischem Wert
 beschafft oder zu beschaffen versucht, so gilt dies nicht als Spionage, sofern er nicht
 unter Vorspiegelung falscher Tatsachen oder bewusst heimlich tätig wird. Ferner
-verliert eine solche Person nur dann ihren Anspruch auf den Status eines Kriegsgefangenen und darf nur dann als Spion behandelt werden, wenn sie bei einer Spionagetätigkeit gefangengenommen wird.
+verliert eine solche Person nur dann ihren Anspruch auf den Status eines Kriegsgefangenen und darf nur dann als Spion behandelt werden, wenn sie bei einer Spionagetätigkeit gefangen genommen wird.
 4. Ein Angehöriger der Streitkräfte einer am Konflikt beteiligten Partei, der in
 einem von einer gegnerischen Partei besetzten Gebiet nicht ansässig ist und dort
 Spionage betrieben hat, verliert nur dann seinen Anspruch auf den Status eines
-Kriegsgefangenen und darf nur dann als Spion behandelt werden, wenn er gefangengenommen wird, bevor er zu den Streitkräften, zu denen er gehört, zurückgekehrt ist.
+Kriegsgefangenen und darf nur dann als Spion behandelt werden, wenn er gefangen
+genommen wird, bevor er zu den Streitkräften, zu denen er gehört, zurückgekehrt ist.
 Art. 47
 
 Söldner
@@ -1456,7 +1458,7 @@ Art. 53
 
 Schutz von Kulturgut und Kultstätten
 
-Unbeschadet der Bestimmungen des Haager Abkommens vom 14. Mai 19548 für
+Unbeschadet der Bestimmungen des Haager Abkommens vom 14. Mai 19549 für
 den Schutz von Kulturgut bei bewaffneten Konflikten und anderer einschlägiger
 internationaler Übereinkünfte ist es verboten,
 a)
@@ -1480,7 +1482,7 @@ Schutz der für die Zivilbevölkerung lebensnotwendigen Objekte
 
 1. Das Aushungern von Zivilpersonen als Mittel der Kriegführung ist verboten.
 
-8
+9
 
 28
 
@@ -1540,7 +1542,9 @@ Schutz der Kriegsopfer
 2. Der in Absatz 1 vorgesehene besondere Schutz vor Angriffen endet
 a)
 
-bei Staudämmen oder Deichen nur dann, wenn sie zu anderen als ihren gewöhnlichen Zwecken und zur regelmässigen, bedeutenden und unmittelbaren Unterstützung von Kriegshandlungen benutzt werden und wenn ein solcher Angriff das einzige praktisch mögliche Mittel ist, um diese Unterstützung zu beenden;
+bei Staudämmen oder Deichen nur dann, wenn sie zu anderen als ihren
+gewöhnlichen Zwecken und zur regelmässigen, bedeutenden und unmittelbaren Unterstützung von Kriegshandlungen benutzt werden und wenn ein
+solcher Angriff das einzige praktisch mögliche Mittel ist, um diese Unterstützung zu beenden;
 
 b)
 
@@ -1875,13 +1879,12 @@ nicht am Konflikt beteiligter Staaten und internationale
 Koordinierungsorganisationen
 
 1. Die Artikel 62, 63, 65 und 66 finden auch auf Personal und Material ziviler
-Zivilschutzorganisationen neutraler oder anderer nicht am Konflikt beteiligter Staaten Anwendung, die im Hoheitsgebiet einer am Konflikt beteiligten Partei mit
-Zustimmung und unter der Leitung dieser Partei Zivilschutzaufgaben nach Artikel
-61 wahrnehmen. Einer betroffenen gegnerischen Partei wird so bald wie möglich
-von dieser Hilfe Mitteilung gemacht. Diese Tätigkeit darf unter keinen Umständen
-als Einmischung in den Konflikt angesehen werden. Sie soll jedoch unter
-gebührender Berücksichtigung der Sicherheitsinteressen der betroffenen am Konflikt
-beteiligten Parteien ausgeübt werden.
+Zivilschutzorganisationen neutraler oder anderer nicht am Konflikt beteiligter Staaten Anwendung, die im Hoheitsgebiet einer am Konflikt beteiligten Partei mit Zustimmung und unter der Leitung dieser Partei Zivilschutzaufgaben nach Artikel 61
+wahrnehmen. Einer betroffenen gegnerischen Partei wird so bald wie möglich von
+dieser Hilfe Mitteilung gemacht. Diese Tätigkeit darf unter keinen Umständen als
+Einmischung in den Konflikt angesehen werden. Sie soll jedoch unter gebührender
+Berücksichtigung der Sicherheitsinteressen der betroffenen am Konflikt beteiligten
+Parteien ausgeübt werden.
 2. Am Konflikt beteiligte Parteien, welche die in Absatz 1 genannte Hilfe erhalten,
 und die Hohen Vertragsparteien, die sie gewähren, sollen gegebenenfalls die internationale Koordinierung dieser Zivilschutzmassnahmen erleichtern. In diesem Fall
 findet dieses Kapitel auf die zuständigen internationalen Organisationen Anwendung.
@@ -2463,7 +2466,9 @@ Tätigkeit des Roten Kreuzes und anderer humanitärer
 Organisationen
 
 1. Die am Konflikt beteiligten Parteien gewähren dem Internationalen Komitee vom
-Roten Kreuz alle ihnen zu Gebote stehenden Erleichterungen, damit es die humanitären Aufgaben wahrnehmen kann, die ihm durch die Abkommen und dieses Protokoll übertragen sind, um für den Schutz und die Unterstützung der Opfer von Konflikten zu sorgen; das Internationale Komitee vom Roten Kreuz kann auch vorbehaltlich der Zustimmung der betroffenen am Konflikt beteiligten Parteien alle
+Roten Kreuz alle ihnen zu Gebote stehenden Erleichterungen, damit es die humanitären Aufgaben wahrnehmen kann, die ihm durch die Abkommen und dieses Protokoll übertragen sind, um für den Schutz und die Unterstützung der Opfer von
+Konflikten zu sorgen; das Internationale Komitee vom Roten Kreuz kann auch
+vorbehaltlich der Zustimmung der betroffenen am Konflikt beteiligten Parteien alle
 anderen humanitären Tätigkeiten zugunsten dieser Opfer ausüben.
 2. Die am Konflikt beteiligten Parteien gewähren ihren jeweiligen Organisationen
 des Roten Kreuzes (Roten Halbmonds, Roten Löwen mit Roter Sonne) die Erleichterungen, die sie benötigen, um ihre humanitäre Tätigkeit zugunsten der Opfer des
@@ -2482,8 +2487,9 @@ Art. 82
 
 Rechtsberater in den Streitkräften
 
-Die Hohen Vertragsparteien werden jederzeit und die am Konflikt beteiligten Parteien werden in Zeiten eines bewaffneten Konflikts dafür Sorge tragen, dass Rechtsberater bei Bedarf verfügbar sind, um die militärischen Kommandanten der zuständigen Befehlsebenen hinsichtlich der Anwendung der Abkommen und dieses Protokolls sowie der geeigneten Unterweisungen zu beraten, die den Streitkräften auf
-diesem Gebiet zu erteilen sind.
+Die Hohen Vertragsparteien werden jederzeit und die am Konflikt beteiligten Parteien werden in Zeiten eines bewaffneten Konflikts dafür Sorge tragen, dass Rechtsberater bei Bedarf verfügbar sind, um die militärischen Kommandanten der zuständigen Befehlsebenen hinsichtlich der Anwendung der Abkommen und dieses
+Protokolls sowie der geeigneten Unterweisungen zu beraten, die den Streitkräften
+auf diesem Gebiet zu erteilen sind.
 Art. 83
 
 Verbreitung
@@ -2756,8 +2762,7 @@ Verstoss gegen dieses Protokoll Anwendung.
 3. a)
 
 Sofern die beteiligten Parteien nichts anderes vereinbaren, werden alle
-Ermittlungen von einer Kammer durchgeführt, die aus sieben wie folgt
-ernannten Mitgliedern besteht
+Ermittlungen von einer Kammer durchgeführt, die aus sieben wie folgt ernannten Mitgliedern besteht
 i) fünf Mitglieder der Kommission, die nicht Staatsangehörige einer am
 Konflikt beteiligten Partei sein dürfen, werden nach Konsultierung der
 am Konflikt beteiligten Parteien vom Vorsitzenden der Kommission auf
@@ -2814,7 +2819,8 @@ Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 und dass es im Fall von Ermittlungen von einer Person ausgeübt wird, die nicht
 Staatsangehörige einer am Konflikt beteiligten Partei ist.
 7. Die Verwaltungsausgaben der Kommission werden durch Beiträge der Hohen
-Vertragsparteien, die Erklärungen nach Absatz 2 abgegeben haben, und durch freiwillige Beiträge gedeckt. Am Konflikt beteiligte Parteien, die Ermittlungen beantragen, strecken die nötigen Mittel zur Deckung der einer Kammer entstehenden Kosten vor und erhalten von der Partei oder den Parteien, gegen die sich die Behauptungen richten, einen Betrag in Höhe von 50 vom Hundert der Kosten der
+Vertragsparteien, die Erklärungen nach Absatz 2 abgegeben haben, und durch freiwillige Beiträge gedeckt. Am Konflikt beteiligte Parteien, die Ermittlungen beantragen, strecken die nötigen Mittel zur Deckung der einer Kammer entstehenden Kosten vor und erhalten von der Partei oder den Parteien, gegen die sich die
+Behauptungen richten, einen Betrag in Höhe von 50 vom Hundert der Kosten der
 Kammer zurück. Werden der Kammer Gegendarstellungen vorgetragen, so streckt
 jede Partei 50 vom Hundert der erforderlichen Mittel vor.
 Art. 91
@@ -3007,12 +3013,15 @@ Depositar hinterlegt; dieser übermittelt allen Vertragsparteien der Abkommen be
 
 Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
-Geltungsbereich des Zusatzprotokolls am 15. Juni 2004
+Geltungsbereich am 17. Juni 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
 
 Ägypten*
 Albanien
@@ -3046,7 +3055,7 @@ Hongkong
 Macaud
 Cook-Inselna
 Costa Ricaa c
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark*
 Deutschland*
 Dominica
@@ -3055,181 +3064,146 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Finnland*
 
 9. Oktober
-16. Juli
-16. August
-20. September
-6. Oktober
-24. Juli
-26. November
-7. Juni
-8. April
-21. Juni
-10. April
-30. Oktober
-8. September
-19. Februar
-23. Oktober
-20. Mai
-29. Juni
-28. Mai
-8. Dezember
-31. Dezember
-23. Mai
-5. Mai
-14. Oktober
-26. September
-20. Oktober
-10. Juni
-24. April
-14. September
-14. April
-31. Mai
-7. Mai
-15. Dezember
-20. September
-17. Juni
-14. Februar
-25. April
-26. Mai
-8. April
-10. April
-23. November
-18. Januar
-7. August
-
-In-Kraft-Treten
-
 1992
+16. Juli
 1993 B
+16. August
 1989 B
-1984 B
+20. September 1984 B
+6. Oktober
 1986 B
+24. Juli
 1986 B
-1986 B
+26. November 1986 B
+7. Juni
 1993 B
+8. April
 1994 B
+21. Juni
 1991
+10. April
 1980 B
+30. Oktober
 1986 B
-1980 B
+8. September 1980 B
+19. Februar
 1990 B
+23. Oktober
 1989
+20. Mai
 1986
+29. Juni
 1984 B
+28. Mai
 1986 B
-1983 B
-1992 N
+8. Dezember 1983 B
+31. Dezember 1992 N
+23. Mai
 1979 B
+5. Mai
 1992 B
+14. Oktober
 1991 B
-1989
+26. September 1989
+20. Oktober
 1987
+10. Juni
 1993 B
+24. April
 1991
-1983 B
+14. September 1983 B
+14. April
 1999
+31. Mai
 1999
+7. Mai
 2002 B
-1983 B
-1989
+15. Dezember 1983 B
+20. September 1989
+17. Juni
 1982
+14. Februar
 1991
+25. April
 1996 B
+26. Mai
 1994 B
+8. April
 1991 B
+10. April
 1979
-1978
+23. November 1978
+18. Januar
 1993 B
-1980
 
 9. April
+1993
 16. Januar
+1994
 16. Februar
-20. März
-6. April
-24. Januar
-26. Mai
-7. Dezember
-8. Oktober
-21. Dezember
-10. Oktober
-30. April
-8. März
-19. August
-23. April
-20. November
-29. Dezember
-28. November
-8. Juni
-6. März
-23. November
-5. November
-14. April
-26. März
-20. April
-10. Dezember
-24. Oktober
-14. März
-1. Juli
-20. Dezember
-7. November
-15. Juni
-20. März
-17. Dezember
-14. August
-25. Oktober
-26. November
-8. Oktober
-10. Oktober
-23. Mai
-18. Juli
-7. Februar
-
-1993
-1994
 1990
+20. März
 1985
+6. April
 1987
+24. Januar
 1987
+26. Mai
 1987
-1993
+7. Dezember 1993
+8. Oktober
 1994
-1991
+21. Dezember 1991
+10. Oktober
 1980
+30. April
 1987
+8. März
 1981
+19. August
 1990
+23. April
 1990
-1986
+20. November 1986
+29. Dezember 1984
+28. November 1986
+8. Juni
 1984
-1986
-1984
+6. März
 1992
-1979
+23. November 1979
+5. November 1992
+14. April
 1992
-1992
+26. März
 1990
+20. April
 1988
-1993
-1991
+10. Dezember 1993
+24. Oktober 1991
+14. März
 1984
+1. Juli
 1997
-1999
-2002
+20. Dezember 1999
+7. November 2002
+15. Juni
 1984
+20. März
 1990
-1982
+17. Dezember 1982
+14. August
 1991
-1996
-1994
-1991
+25. Oktober 1996
+26. November 1994
+8. Oktober 1991
+10. Oktober 1979
+23. Mai
 1979
-1979
+18. Juli
 1993
-1981
 57
 
 0.518.521
@@ -3240,8 +3214,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Finnland*
 Frankreich*
 Gabun
 Gambia
@@ -3285,191 +3263,158 @@ Libanon
 Liberia
 Libyen
 Liechtenstein*
-Litauena
 
+7. August
+1980
 11. April
+2001 B
 8. April
+1980 B
 12. Januar
-14. September
+1989 B
+14. September 1993 B
 28. Februar
-23. September
+1978
+23. September 1998 B
 31. März
+1989
 19. Oktober
+1987
 11. Juli
+1984 B
 21. Oktober
+1986 B
 18. Januar
-21. November
+1988 B
+21. November 1985
 16. Februar
+1995
 19. Mai
+1999
 10. April
+1987
 27. Februar
+1986
 29. Juli
+1986 B
 17. April
+1990
 1. Mai
+1979
 14. Januar
+1998 B
 16. März
-20. November
+1984 B
+20. November 1990
 16. März
+1995 B
 5. Mai
+1992 N
 5. April
+1988 B
 23. Februar
-18. September
-1. September
-21. November
-10. November
+1999 B
+18. September 1992 N
+1. September 1993 B
+21. November 1985 B
+10. November 1983 B
 3. Juni
+1982 B
 9. März
+1988 B
 15. Januar
+1982
 11. Mai
-25. November
+1992 N
+25. November 1982 B
 17. Januar
-18. November
+1985 B
+18. November 1980
 20. Mai
-24. Dezember
+1994 B
+24. Dezember 1991 B
 23. Juli
+1997 B
 30. Juni
+1988 B
 7. Juni
+1978 B
 10. August
-13. Juli
+1989
+
+7. Februar
+1981
+11. Oktober 2001
+8. Oktober
+1980
+12. Juli
+1989
+14. März
+1994
+7. Dezember 1978
+23. März
+1999
+30. September 1989
+19. April
+1988
+11. Januar
+1985
+21. April
+1987
+18. Juli
+1988
+21. Mai
+1986
+16. August
+1995
+19. November 1999
+10. Oktober 1987
+27. August
+1986
+29. Januar
+1987
+17. Oktober 1990
+1. November 1979
+14. Juli
+1998
+16. September 1984
+20. Mai
+1991
+16. September 1995
+21. Dezember 1991
+5. Oktober 1988
+23. August
+1999
+21. Dezember 1991
+1. März
+1994
+21. Mai
+1986
+10. Mai
+1984
+3. Dezember 1982
+9. September 1988
+15. Juli
+1982
+8. Oktober
+1991
+25. Mai
+1983
+17. Juli
+1985
+18. Mai
+1981
+20. November 1994
+24. Juni
+1992
+23. Januar
+1998
+30. Dezember 1988
+7. Dezember 1978
+10. Februar
+1990
 
 58
-
-In-Kraft-Treten
-
-2001 B
-1980 B
-1989 B
-1993 B
-1978
-1998 B
-1989
-1987
-1984 B
-1986 B
-1988 B
-1985
-1995
-1999
-1987
-1986
-1986 B
-1990
-1979
-1998 B
-1984 B
-1990
-1995 B
-1992 N
-1988 B
-1999 B
-1992 N
-1993 B
-1985 B
-1983 B
-1982 B
-1988 B
-1982
-1992 N
-1982 B
-1985 B
-1980
-1994 B
-1991 B
-1997 B
-1988 B
-1978 B
-1989
-2000 B
-
-11. Oktober
-8. Oktober
-12. Juli
-14. März
-7. Dezember
-23. März
-30. September
-19. April
-11. Januar
-21. April
-18. Juli
-21. Mai
-16. August
-19. November
-10. Oktober
-27. August
-29. Januar
-17. Oktober
-1. November
-14. Juli
-16. September
-20. Mai
-16. September
-21. Dezember
-5. Oktober
-23. August
-21. Dezember
-1. März
-21. Mai
-10. Mai
-3. Dezember
-9. September
-15. Juli
-8. Oktober
-25. Mai
-17. Juli
-18. Mai
-20. November
-24. Juni
-23. Januar
-30. Dezember
-7. Dezember
-10. Februar
-13. Januar
-
-2001
-1980
-1989
-1994
-1978
-1999
-1989
-1988
-1985
-1987
-1988
-1986
-1995
-1999
-1987
-1986
-1987
-1990
-1979
-1998
-1984
-1991
-1995
-1991
-1988
-1999
-1991
-1994
-1986
-1984
-1982
-1988
-1982
-1991
-1983
-1985
-1981
-1994
-1992
-1998
-1988
-1978
-1990
-2001
 
 0.518.521
 
@@ -3479,441 +3424,401 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
-
-Luxemburga c
-29. August
-Madagaskara
-8. Mai
-Malawi
-7. Oktober
-Malediven
-3. September
-Malia c
-8. Februar
-17. April
-Malta*
-Mauretanien
-14. März
-Mauritiusb
-22. März
-1. September
-Mazedonien* a
-Mexiko
-10. März
-Mikronesien
-19. September
-Moldova
-24. Mai
-Monaco
-7. Januar
-Mongolei* a
-6. Dezember
-Mosambik
-14. März
-18. Oktober
-Namibiaa c
-Neuseeland*
-8. Februar
-Nicaragua
-19. Juli
-26. Juni
-Niederlande*
-Aruba
-26. Juni
-Niederländische Antillen
-26. Juni
-Niger
-8. Juni
-Nigeria
-10. Oktober
-Norwegen*
-14. Dezember
-Oman
-29. März
-Österreich*
-13. August
-Palau
-25. Juni
-Panamaa c
-18. September
-Paraguaya
-30. November
-Peru
-14. Juli
-Polena
-23. Oktober
-Portugala
-27. Mai
-Ruandaa
-19. November
-Rumäniena
-21. Juni
-Russland*
-29. September
-Salomoninseln
-19. September
-Sambia
-4. Mai
-Samoa
-23. August
-San Marino
-5. April
-St. Kitts und Nevis
-14. Februar
-St. Lucia
-7. Oktober
-St. Vincent und die Grenadinen 8. April
-São Tomé und Príncipe
-5. Juli
-Saudi-Arabien*
-21. August
+Nachfolgeerklärung
+(N)
 
 In-Kraft-Treten
 
-1989
-1992
-1991 B
-1991 B
-1989 B
-1989 B
-1980 B
-1982 B
-1993 N
-1983 B
-1995 B
-1993 B
+Litauena
+Luxemburga c
+Madagaskara
+Malawi
+Malediven
+Malia c
+Malta*
+Mauretanien
+Mauritiusb
+Mazedonien* a
+Mexiko
+Mikronesien
+Moldova
+Monaco
+Mongolei* a
+Mosambik
+Namibiaa c
+Neuseeland*
+Nicaragua
+Niederlande*
+Aruba
+Niederländische Antillen
+Niger
+Nigeria
+Norwegen*
+Oman
+Österreich*
+Palau
+Panamaa c
+Paraguaya
+Peru
+Polena
+Portugala
+Ruandaa
+Rumäniena
+Russland*
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+
+13. Juli
 2000 B
-1995
-1983 B
-1983 B
-1988
-1999
-1987
-1987
-1987
-1979
-1988 B
-1981
-1984 B
-1982
-1996 B
-1995
-1990 B
+29. August
 1989
-1991
+8. Mai
 1992
-1984 B
-1990
-1989
-1988 B
-1995 B
-1984 B
-1994
-1986 B
+7. Oktober
+1991 B
+3. September 1991 B
+8. Februar
+1989 B
+17. April
+1989 B
+14. März
+1980 B
+22. März
 1982 B
+1. September 1993 N
+10. März
 1983 B
-1996 B
-1987 B
-
-28. Februar
-8. November
-7. April
-3. März
-8. August
-17. Oktober
-14. September
-22. September
-8. September
-10. September
-19. März
-24. November
-7. Juli
-6. Juni
-14. September
-18. April
-8. August
-19. Januar
-26. Dezember
-26. Dezember
-26. Dezember
-8. Dezember
-10. April
-14. Juni
-29. September
-13. Februar
-25. Dezember
-18. März
-30. Mai
-14. Januar
-23. April
-27. November
-19. Mai
-21. Dezember
-29. März
-19. März
-4. November
-23. Februar
-5. Oktober
-14. August
-7. April
-8. Oktober
-5. Januar
-21. Februar
-
-1990
-1992
-1992
-1992
-1989
-1989
-1980
-1982
-1991
-1983
-1996
-1993
-2000
-1996
-1983
-1984
+19. September 1995 B
+24. Mai
+1993 B
+7. Januar
+2000 B
+6. Dezember 1995
+14. März
+1983 B
+18. Oktober
+1983 B
+8. Februar
 1988
-2000
+19. Juli
+1999
+26. Juni
 1987
+26. Juni
 1987
+26. Juni
 1987
+8. Juni
 1979
-1989
+10. Oktober
+1988 B
+14. Dezember 1981
+29. März
+1984 B
+13. August
 1982
-1984
-1983
-1996
-1996
-1991
-1990
-1992
-1992
-1985
-1990
-1990
+25. Juni
+1996 B
+18. September 1995
+30. November 1990 B
+14. Juli
 1989
-1995
-1985
+23. Oktober
+1991
+27. Mai
+1992
+19. November 1984 B
+21. Juni
+1990
+29. September 1989
+14. Februar
+1986 B
+7. Oktober
+1982 B
+8. April
+1983 B
+19. September 1988 B
+4. Mai
+1995 B
+23. August
+1984 B
+5. April
 1994
-1986
-1983
-1983
-1997
+5. Juli
+1996 B
+
+13. Januar
+2001
+28. Februar
+1990
+8. November 1992
+7. April
+1992
+3. März
+1992
+8. August
+1989
+17. Oktober 1989
+14. September 1980
+22. September 1982
+8. September 1991
+10. September 1983
+19. März
+1996
+24. November 1993
+7. Juli
+2000
+6. Juni
+1996
+14. September 1983
+18. April
+1984
+8. August
 1988
+19. Januar
+2000
+26. Dezember 1987
+26. Dezember 1987
+26. Dezember 1987
+8. Dezember 1979
+10. April
+1989
+14. Juni
+1982
+29. September 1984
+13. Februar
+1983
+25. Dezember 1996
+18. März
+1996
+30. Mai
+1991
+14. Januar
+1990
+23. April
+1992
+27. November 1992
+19. Mai
+1985
+21. Dezember 1990
+29. März
+1990
+14. August
+1986
+7. April
+1983
+8. Oktober 1983
+19. März
+1989
+4. November 1995
+23. Februar
+1985
+5. Oktober 1994
+5. Januar
+1997
 59
 
 0.518.521
 
-Vertragsstaaten
-
 Schutz der Kriegsopfer
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
-
-Schweden*
-31. August
-Schweiz*
-17. Februar
-Senegal
-7. Mai
-16. Oktober
-Serbien und Montenegroa
-Seychellena
-8. November
-Sierra Leone
-21. Oktober
-Simbabwe
-19. Oktober
-Slowakeia
-2. April
-26. März
-Sloweniena
-Spanien*
-21. April
-Südafrika
-21. November
-Suriname
-16. Dezember
-Swasiland
-2. November
-Syrien
-14. November
-Tadschikistana
-13. Januar
-Tansania
-15. Februar
-Togoa c
-21. Juni
-20. Januar
-Tongaa
-Trinidad und Tobagoa
-20. Juli
-Tschad
-17. Januar
-Tschechische Republika
-5. Februar
-Tunesien
-9. August
-Turkmenistan
-10. April
-Uganda
-13. März
-Ukraine*
-25. Januar
-Ungarna
-12. April
-Uruguay*
-13. Dezember
-Usbekistan
-8. Oktober
-Vanuatu
-28. Februar
-Venezuela
-23. Juli
-Vereinigte Arabische Emiratea c 9. März
-Vereinigtes Königreich* a
-28. Januar
-Akrotiri und Dhekelia* a
-2. Juli
-Anguilla* a
-2. Juli
-Bermudas* a
-2. Juli
-Britische Jungferninseln* a
-2. Juli
-Britisches Antarktis2. Juli
-Territorium* a
-Britisches Territorium im
-Indischen Ozean* a
-2. Juli
-Falklandinseln* a
-2. Juli
-Kaimaninseln* a
-2. Juli
-Montserrat* a
-2. Juli
-
-60
+Nachfolgeerklärung
+(N)
 
 In-Kraft-Treten
 
+Saudi-Arabien*
+Schweden*
+Schweiz*
+Senegal
+Serbien und Montenegroa
+Seychellena
+Sierra Leone
+Simbabwe
+Slowakeia
+Sloweniena
+Spanien*
+Südafrika
+Suriname
+Swasiland
+Syrien
+Tadschikistana
+Tansania
+Togoa c
+Tongaa
+Trinidad und Tobagoa
+Tschad
+Tschechische Republika
+Tunesien
+Turkmenistan
+Uganda
+Ukraine*
+Ungarna
+Uruguay*
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emiratea c
+Vereinigtes Königreich* a
+Akrotiri und Dhekelia* a
+Anguilla* a
+Bermudas* a
+Britische Jungferninseln* a
+Britisches AntarktisTerritorium* a
+Britisches Territorium im
+Indischen Ozean* a
+Falklandinseln* a
+Kaimaninseln* a
+Montserrat* a
+
+21. August
+1987 B
+31. August
 1979
+17. Februar
 1982
+7. Mai
 1985
+16. Oktober
 2001 N
-1984 B
-1986 B
-1992 B
-1993 N
-1992 N
-1989
-1995 B
-1985 B
-1995 B
-1983 B
-1993 N
-1983 B
-1984
-2003 B
-2001 B
-1997 B
-1993 N
-1979
-1992 N
-1991 B
-1990
-1989
-1985 B
-1993 B
-1985 B
-1998 B
-1983 B
-1998
-2002
-2002
-2002
-2002
-
-29. Februar
-17. August
-7. November
-27. April
-8. Mai
-21. April
-19. April
-1. Januar
-25. Juni
+8. November 1984 B
 21. Oktober
-21. Mai
-16. Juni
-2. Mai
-14. Mai
-21. Dezember
-15. August
-21. Dezember
-20. Juli
+1986 B
+19. Oktober
+1992 B
+2. April
+1993 N
+26. März
+1992 N
+21. April
+1989
+21. November 1995 B
+16. Dezember 1985 B
+2. November 1995 B
+14. November 1983 B
+13. Januar
+1993 N
+15. Februar
+1983 B
+21. Juni
+1984
 20. Januar
-17. Juli
-1. Januar
-9. Februar
-26. Dezember
-13. September
-25. Juli
-12. Oktober
-13. Juni
-8. April
-28. August
-23. Januar
-9. September
-28. Juli
-2. Januar
-2. Januar
-2. Januar
-2. Januar
-
-1980
-1982
-1985
-1992
-1985
-1987
-1993
-1993
-1991
-1989
-1996
-1986
-1996
-1984
-1991
-1983
-1984
-2003
-2002
-1997
-1993
-1980
-1991
-1991
+2003 B
+20. Juli
+2001 B
+17. Januar
+1997 B
+5. Februar
+1993 N
+9. August
+1979
+10. April
+1992 N
+13. März
+1991 B
+25. Januar
 1990
+12. April
 1989
-1986
-1994
-1985
-1999
-1983
+13. Dezember 1985 B
+8. Oktober
+1993 B
+28. Februar
+1985 B
+23. Juli
+1998 B
+9. März
+1983 B
+28. Januar
 1998
+2. Juli
+2002
+2. Juli
+2002
+2. Juli
+2002
+2. Juli
+2002
+
+21. Februar
+1988
+29. Februar
+1980
+17. August
+1982
+7. November 1985
+27. April
+1992
+8. Mai
+1985
+21. April
+1987
+19. April
+1993
+1. Januar
+1993
+25. Juni
+1991
+21. Oktober
+1989
+21. Mai
+1996
+16. Juni
+1986
+2. Mai
+1996
+14. Mai
+1984
+21. Dezember 1991
+15. August
+1983
+21. Dezember 1984
+20. Juli
 2003
+20. Januar
+2002
+17. Juli
+1997
+1. Januar
+1993
+9. Februar
+1980
+26. Dezember 1991
+13. September 1991
+25. Juli
+1990
+12. Oktober 1989
+13. Juni
+1986
+8. April
+1994
+28. August
+1985
+23. Januar
+1999
+9. September 1983
+28. Juli
+1998
+2. Januar
 2003
+2. Januar
 2003
+2. Januar
 2003
+2. Januar
+2003
+
+2. Juli
 
 2002
 
@@ -3921,6 +3826,11 @@ In-Kraft-Treten
 
 2003
 
+2. Juli
+2. Juli
+2. Juli
+2. Juli
+
 2002
 2002
 2002
@@ -3935,6 +3845,8 @@ In-Kraft-Treten
 2003
 2003
 2003
+
+60
 
 0.518.521
 
@@ -3942,26 +3854,17 @@ Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* a 2. Juli
+Henderson und Pitcairn)* a
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)* a
-2. Juli
 Südgeorgien und Südliche
-2. Juli
 Sandwichinseln* a
 Turks- und Caicosinseln* a
-2. Juli
 Vietnam
-19. Oktober
-Zentralafrikanische Republik 17. Juli
+Zentralafrikanische Republik
 Zyperna c
-1. Juni
 *
 
 a
@@ -3969,19 +3872,34 @@ b
 c
 d
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
 In-Kraft-Treten
 
-2002
-
-2. Januar
-
-2003
+2. Juli
 
 2002
 
 2. Januar
 
 2003
+
+2. Juli
+
+2002
+
+2. Januar
+
+2003
+
+2. Juli
+2. Juli
+19. Oktober
+17. Juli
+1. Juni
 
 2002
 2002
@@ -3990,16 +3908,14 @@ In-Kraft-Treten
 1979
 
 2. Januar
+2003
 2. Januar
+2003
 19. April
-17. Januar
-1. Dezember
-
-2003
-2003
 1982
+17. Januar
 1985
-1979
+1. Dezember 1979
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
@@ -4007,28 +3923,24 @@ jener der Schweiz. Die französischen und englischen Texte können auf der Inter
 des Internationalen Komitees vom Roten Kreuz:
 http://www.icrc.org/dih.nsf/WEB?OpenNavigator eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Vertragsstaat anerkennt die Zuständigkeit der Internationalen Ermittlungskommission gemäss Art. 90 des Protokolls.
-Publikation auf Grund einer Einwendung dieses Staates gegen die HoheitsgebietsErklärung einer anderen Vertragspartei.
+Dieser Vertragsstaat anerkennt die Zuständigkeit der Internationalen
+Ermittlungskommission gemäss Art. 90 des Prot.
+Publikation auf Grund einer Einwendung dieses Staates gegen die
+Hoheitsgebiets-Erklärung einer anderen Vertragspartei.
 Publikation auf Grund der nachträglichen Erklärung dieses Vertragsstaates betreffend
 Art. 90 des Protokolls.
-Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Protokoll
-seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
+Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Prot. seit
+dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
-Vorbehalte und Erklärungen
-Schweiz9
-Vorbehalt zu Artikel 57:
-Die Bestimmungen von Absatz 2 des Artikels 57 schaffen Verpflichtungen nur für
-die Kommandanten auf der Stufe des Bataillons, der Abteilung oder einer höheren
-Stufe. Massgebend sind die Informationen, über welche die Kommandanten im
-Zeitpunkt ihrer Entscheidung verfügen.
-Vorbehalt zu Artikel 58:
-In Anbetracht des in Artikel 58 enthaltenen Ausdruckes «soweit dies praktisch
-irgend möglich ist», werden die Absätze a und b unter Vorbehalt der Erfordernisse
-der Landesverteidigung angewendet.
+Erklärung
+Schweiz10
+Gemäss Artikel 90 Absatz 2 des Protokolls I anerkennt die Schweiz von Rechts
+wegen und ohne besondere Übereinkunft, gegenüber jeder anderen Hohen Vertragspartei, welche dieselbe Verpflichtung übernimmt, die Zuständigkeit der internationalen Ermittlungskommission zur Untersuchung der Behauptungen einer solchen
+anderen Partei.
 
-9
+10
 
-Art. 1 Abs. 1 Bst. a und Art. 2 des BB vom 9. Okt. 1981 (SR 518.52)
+Art. 2 des BB vom 9. Okt. 1981 (SR 518.52)
 
 61
 
@@ -4036,16 +3948,7 @@ Art. 1 Abs. 1 Bst. a und Art. 2 des BB vom 9. Okt. 1981 (SR 518.52)
 
 Schutz der Kriegsopfer
 
-Ferner anerkennt die Schweiz, nach Artikel 90 Absatz 2 des Protokolls I, von Rechts
-wegen und ohne besondere Übereinkunft, gegenüber jeder anderen Hohen Vertragspartei, welche dieselbe Verpflichtung übernimmt, die Zuständigkeit der internationalen Ermittlungskommission zur Untersuchung der Behauptungen einer solchen
-anderen Partei.
-
-62
-
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
-
-0.518.521
-Anhang I 10
+Anhang I 11
 
 Vorschriften über die Kennzeichnung
 Art. 1
@@ -4074,7 +3977,9 @@ Ausweis für das ständige zivile Sanitäts- und Seelsorgepersonal
 1. Der in Artikel 18 Absatz 3 des Protokolls vorgesehene Ausweis für das ständige
 zivile Sanitäts- und Seelsorgepersonal soll
 
-10
+11
+
+62
 
 a)
 
@@ -4105,11 +4010,9 @@ Daumenabdruck oder mit beidem versehen sein;
 Geändert am 30. Nov. 1993, in Kraft getreten für die Schweiz am 1. März 1994
 (AS 1994 786).
 
-63
+Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 0.518.521
-
-Schutz der Kriegsopfer
 
 g)
 
@@ -4147,9 +4050,9 @@ dieses nicht bekannt ist, sein Alter im Zeitpunkt der Ausstellung der Bescheinig
 seine Dienststellung sowie gegebenenfalls seine Kennummer angeben. Sie muss mit
 seiner Unterschrift oder seinem Daumenabdruck oder mit beidem versehen sein.
 
-64
+63
 
-65
+64
 
 Ausweis Nr. ........................
 Unterschrift der
@@ -4184,11 +4087,18 @@ Seelsorge-
 
 AUSWEIS
 
+(Hier Angabe des Landes und der Behörde,
+die diesen Ausweis ausstellen)
+
+VORDERSEITE
+
+Muster eines Ausweises (Format: 74 × 105 mm)
+
+Schutz der Kriegsopfer
+
+Augen ..................
+
 Haare ....................
-
-Abbildung 1
-
-0.518.521
 
 Stempel
 
@@ -4204,23 +4114,17 @@ LICHTBILD DES INHABERS
 
 Besondere Kennzeichen oder Angaben:
 
-Augen ..................
-
-(Hier Angabe des Landes und der Behörde,
-die diesen Ausweis ausstellen)
 Grösse ..................
 
 RÜCKSEITE
 
-VORDERSEITE
+Abbildung 1
 
-Muster eines Ausweises (Format: 74 × 105 mm)
+0.518.521
 
 Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 0.518.521
-
-Schutz der Kriegsopfer
 
 Kapitel II
 Das Schutzzeichen
@@ -4230,7 +4134,7 @@ Form
 
 Das Schutzzeichen (rot auf weissem Grund) muss eine den Umständen angemessene
 Grösse besitzen. Bezüglich der Form des Kreuzes, des Halbmonds oder des Löwen
-mit Sonne11 können sich die Hohen Vertragsparteien an die Muster in Abbildung 2
+mit Sonne12 können sich die Hohen Vertragsparteien an die Muster in Abbildung 2
 halten.
 Abbildung 2
 Schutzzeichen in Rot auf weissem Grund
@@ -4258,15 +4162,15 @@ Verwendung
 
 1. Alle in diesem Kapitel erwähnten Erkennungssignale können von den Sanitätseinheiten und -transportmitteln verwendet werden.
 
-11
-
-66
+12
 
 Seit 1980 verwendet kein Staat mehr das Emblem des Löwen mit Sonne.
 
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
+65
 
 0.518.521
+
+Schutz der Kriegsopfer
 
 2. Diese Signale, die ausschliesslich den Sanitätseinheiten und -transportmitteln zur
 Verfügung stehen, dürfen nicht zu anderen Zwecken, unter Vorbehalt des Lichtsignals, verwendet werden (siehe Absatz 3 unten).
@@ -4311,11 +4215,9 @@ beschrieben sind.
 2. Der Funkspruch, dem die in Absatz 1 erwähnten Not- und Erkennungssignale
 vorangehen, ist in englischer Sprache in angemessenen Zeitabständen auf einer oder
 mehreren der zu diesem Zweck in den Vollzugsordnungen für den Funkdienst vorgesehenen Frequenzen durchzugeben und umfasst folgende Angaben zu den Sanitätstransporten:
-67
+66
 
-0.518.521
-
-Schutz der Kriegsopfer
+Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 a)
 
@@ -4324,6 +4226,8 @@ Rufzeichen oder andere anerkannte Kennzeichnungsmittel;
 b)
 
 Standort;
+
+0.518.521
 
 c)
 
@@ -4346,14 +4250,14 @@ Sprachen sowie Modus und Codes der Rundsicht-Sekundärradarsysteme.
 31 des Protokolls erwähnten Nachrichtenverkehr zu erleichtern, können die Hohen
 Vertragsparteien oder einzelne oder alle an einem Konflikt beteiligten Parteien
 gemeinsam oder einzeln die inländischen Frequenzen, die sie für diesen Nachrichtenverkehr wählen, nach dem Frequenzbereichsplan, der in den Vollzugsordnungen
-für den Funkdienst in der Anlage zum Internationalen Fernmeldevertrag12 enthalten
+für den Funkdienst in der Anlage zum Internationalen Fernmeldevertrag13 enthalten
 ist, festlegen und veröffentlichen. Diese Frequenzen werden der Internationalen
 Fernmeldeunion nach dem von einer weltweiten Funkverwaltungskonferenz gebilligten Verfahren notifiziert.
 Art. 9
 
 Elektronische Kennzeichnung
 
-1. Das Rundsicht-Sekundärradarsystem (SSR), das in der jeweils gültigen Anlage 10 des am 7. Dezember 194413 in Chicago geschlossenen Abkommens über die
+1. Das Rundsicht-Sekundärradarsystem (SSR), das in der jeweils gültigen Anlage 10 des am 7. Dezember 194414 in Chicago geschlossenen Abkommens über die
 Internationale Zivilluftfahrt im einzelnen angegeben ist, kann verwendet werden, um
 den Kurs eines Sanitätsluftfahrzeugs festzustellen und zu verfolgen. Modus und
 Code des zur alleinigen Benutzung durch Sanitätsluftfahrzeuge bestimmten SSRSystems werden von den Hohen Vertragsparteien oder einzelnen oder allen an einem
@@ -4367,17 +4271,18 @@ Der vom Radar-Anrufbeantworter des Sanitätstransports gesendete Code sollte von
 den zuständigen Behörden zugewiesen und den am Konflikt beteiligten Parteien
 notifiziert werden.
 
-12
 13
+14
 
-68
-
-SR 0.784.16. Sowie die Konstitution und die Konvention der Internationalen Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.0l/.02).
+SR 0.784.16. Sowie die Konstitution und die Konvention der Internationalen
+Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.0l/.02).
 SR 0.748.0
 
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
+67
 
 0.518.521
+
+Schutz der Kriegsopfer
 
 3. Die Sanitätstransporte können von den Unterseebooten dank dem Senden angemessener akustischer Unterwassersignale festgestellt werden.
 Das akustische Unterwassersignal muss vom Rufzeichen des Schiffs (oder jedem
@@ -4421,13 +4326,13 @@ Andere Nachrichtenmittel
 Ist kein zweiseitiger Funkverkehr möglich, so können die Signale verwendet werden, die in dem von der Internationalen Seeschiffahrts-Organisation angenommenen
 Internationalen Signalbuch oder in der jeweils gültigen einschlägigen Anlage des am
 
-69
+68
+
+Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 0.518.521
 
-Schutz der Kriegsopfer
-
-7. Dezember 194414 in Chicago geschlossenen Abkommens über die Internationale
+7. Dezember 194415 in Chicago geschlossenen Abkommens über die Internationale
 Zivilluftfahrt vorgesehen sind.
 Art. 13
 
@@ -4440,7 +4345,7 @@ Art. 14
 Signale und Verfahren zur Ansteuerung von Sanitätsluftfahrzeugen
 
 Wird ein Luftfahrzeug eingesetzt, um ein im Flug befindliches Sanitätsluftfahrzeug
-zu identifizieren oder in Anwendung der Artikel 30 und 31 des Protokolls zur Landung aufzufordern, so sollen die in der jeweils gültigen Anlage 2 des am 7. Dezember 194415 in Chicago geschlossenen Abkommens über die Internationale Zivilluftfahrt vorgeschriebenen Standardverfahren über die Ansteuerung nach Sicht und
+zu identifizieren oder in Anwendung der Artikel 30 und 31 des Protokolls zur Landung aufzufordern, so sollen die in der jeweils gültigen Anlage 2 des am 7. Dezember 194416 in Chicago geschlossenen Abkommens über die Internationale Zivilluftfahrt vorgeschriebenen Standardverfahren über die Ansteuerung nach Sicht und
 Funkanweisungen von dem ansteuernden Luftfahrzeug und dem Sanitätsluftfahrzeug
 benutzt werden.
 
@@ -4456,13 +4361,15 @@ Vorschriften.
 3. Ist das Zivilschutzpersonal befugt, leichte Handfeuerwaffen zu tragen, so soll
 dies auf dem Ausweis vermerkt werden.
 
-14
 15
+16
+
+SR 0.748.0
+SR 0.748.0
+
+69
 
 70
-
-SR 0.748.0
-SR 0.748.0
 
 Karte Nr. .............................
 Unterschrift der
@@ -4494,6 +4401,12 @@ für Zivilschutzpersonal
 
 AUSWEIS
 
+Haare ....................
+
+Abbildung 3
+
+Schutz der Kriegsopfer
+
 Stempel
 
 Unterschrift und/
@@ -4501,14 +4414,6 @@ oder Daumenabdruck
 des Inhabers
 
 LICHTBILD DES INHABERS
-
-71
-
-Haare ....................
-
-Abbildung 3
-
-0.518.521
 
 .............................................................................................................
 .............................................................................................................
@@ -4528,12 +4433,13 @@ VORDERSEITE
 
 Muster eines Ausweises für das Zivilschutzpersonal (Format: 74 × 105 mm)
 
+0.518.521
+
 Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
-0.518.521
 Art. 16
 
-Schutz der Kriegsopfer
+0.518.521
 
 Internationales Schutzzeichen
 
@@ -4579,11 +4485,11 @@ Kreisen dem Radius entspricht.
 2. Das Kennzeichen muss eine den Umständen angemessene Grösse besitzen. Wird
 das Kennzeichen auf einer grossen Fläche angebracht, so kann es so oft wiederholt
 werden, wie es den Umständen angemessen ist. Es wird nach Möglichkeit auf einer
-72
-
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
+71
 
 0.518.521
+
+Schutz der Kriegsopfer
 
 glatten Fläche oder auf Fahnen angebracht, um nach möglichst allen Seiten und
 möglichst weithin sichtbar zu sein.
@@ -4596,12 +4502,11 @@ Abbildung 5
 Internationales besonderes Kennzeichen für Anlagen und Einrichtungen,
 die gefährliche Kräfte enthalten
 
-73
+72
+
+Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 0.518.521
-
-Schutz der Kriegsopfer
-
 Anhang II
 
 Ausweis für Journalisten in gefährlichem Auftrag
@@ -4626,7 +4531,7 @@ Innenseite des Ausweises
 Ausgestellt von (zuständige Behörde)
 
 Grösse .................. Augen .........................
-Gewicht ................ Haare ..........................
+Gewicht ............... Haare ..........................
 
 Lichtbild
 des
@@ -4634,9 +4539,9 @@ Inhabers
 
 Ort ...............................
 
-Blutgruppe ............ Rhesusfaktor ..............
+Blutgruppe ........... Rhesusfaktor ...............
 
-Datum .........................
+Datum ..........................
 
 Religion (freigestellt) ..................................
 
@@ -4652,13 +4557,20 @@ Zeigefinger
 Zeigefinger
 
 ......................................................................
-Name ...........................................................
+Name ............................................................
+
+Besondere Kennzeichen ..............................
+
 Vornamen ....................................................
-Geburtsort und -datum ................................
-Berichterstatter für ......................................
+Geburtsort und -datum .................................
+Berichterstatter für .......................................
 Berufsgruppe ...............................................
 gültig bis ......................................................
 
+73
+
+0.518.521
+
 74
 
-Besondere Kennzeichen ..............................
+Schutz der Kriegsopfer
