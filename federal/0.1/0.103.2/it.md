@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2004-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20040123/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20040123-it-pdf-a.pdf"
+version: "2005-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20050617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20050617-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 16 marzo 2004)
+(Stato 5 luglio 2005)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -899,7 +899,7 @@ presente Patto a tutti gli Stati indicati all’articolo 48.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione del patto internazionale il 23 gennaio 2004
+Campo d'applicazione il 17 giugno 2005
 Stati partecipanti
 
 Ratifica
@@ -914,13 +914,13 @@ Angola
 Argentina*
 Armenia
 Australia*
-Austria*
+Austria* **
 Azerbaigian
 Bangladesh*
 Barbados*
 Belarus*
-Belgio*
 Belize*
+Belgio* **
 Benin
 Bolivia
 Bosnia e Erzegovina*
@@ -941,12 +941,11 @@ Cipro**
 Colombia
 Congo (Brazzaville)*
 Congo (Kinshasa)
+Corea (Nord)*
 Corea (Sud)*
 Costa Rica
+Côte d'Ivoire
 Croazia*
-Côte d’Ivoire
-Danimarca**
-Dominica
 
 24 gennaio
 4 ottobre
@@ -960,8 +959,8 @@ Dominica
 6 settembre
 5 gennaio
 12 novembre
-21 aprile
 10 giugno
+21 aprile
 12 marzo
 12 agosto
 1° settembre
@@ -989,8 +988,8 @@ Dominica
 2000 A
 1973 A
 1973
-1983
 1996 A
+1983
 1992 A
 1982 A
 1993 S
@@ -1007,61 +1006,47 @@ Dominica
 1972
 
 24 aprile
+1983
 4 gennaio
-12 dicembre
+1992
+12 dicembre 1989
 10 aprile
-8 novembre
-23 settembre
-13 novembre
-10 dicembre
-13 novembre
-6 dicembre
+1992
+8 novembre 1986
+23 settembre 1993
+13 novembre 1980
+10 dicembre 1978
+13 novembre 1992
+6 dicembre 2000
 23 marzo
+1976
 23 marzo
+1976
+10 settembre 1996
 21 luglio
-10 settembre
+1983
 12 giugno
-12 novembre
+1992
+12 novembre 1982
 6 marzo
-8 dicembre
+1992
+8 dicembre 2000
 24 aprile
+1992
 23 marzo
+1976
 4 aprile
-9 agosto
-26 agosto
-27 settembre
-19 agosto
-6 novembre
-9 settembre
-23 marzo
-
-1983
-1992
-1989
-1992
-1986
-1993
-1980
-1978
-1992
-2000
-1976
-1976
-1983
-1996
-1992
-1982
-1992
-2000
-1992
-1976
 1999
+9 agosto
 1990
+26 agosto
 1992
-1984
+27 settembre 1984
+19 agosto
 1976
-1993
-1995
+6 novembre 1993
+9 settembre 1995
+23 marzo
 1976
 
 3 dicembre
@@ -1069,52 +1054,48 @@ Dominica
 29 ottobre
 5 ottobre
 1° novembre
+14 settembre
 10 aprile
 29 novembre
-12 ottobre
 26 marzo
-6 gennaio
-17 giugno
+12 ottobre
 
 1999
 1969
 1969
 1983 A
 1976 A
+1981 A
 1990 A
 1968
-1992 S
 1992 A
-1972
-1993 A
+1992 S
 
 20 dicembre
 23 marzo
 23 marzo
 5 gennaio
 1° febbraio
+14 dicembre
 10 luglio
 23 marzo
-8 ottobre
 26 giugno
-23 marzo
-17 settembre
+8 ottobre
+
+20
+
+Entrata in vigore
 
 1999
 1976
 1976
 1984
 1977
+1981
 1990
 1976
-1991
 1992
-1976
-1993
-
-20
-
-Entrata in vigore
+1991
 
 0.103.2
 
@@ -1127,6 +1108,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarca* **
+Dominica
 Ecuador*
 Egitto
 El Salvador
@@ -1134,18 +1117,18 @@ Eritrea
 Estonia
 Etiopia
 Filippine*
-Finlandia*
-Francia* *
+Finlandia* **
+Francia* **
 Gabon
 Gambia*
 Georgia
+Germania* **
 Ghana*
-Germania*
 Giamaica
 Giappone*
 Gibuti
 Giordania
-Grecia
+Grecia**
 Grenada
 Guatemala
 Guinea
@@ -1156,19 +1139,20 @@ Honduras
 India*
 Iran
 Iraq
+Irlanda* **
 Islanda*
 Israele*
-Italia* *
+Italia* **
 Kenya
 Kirghizistan
 Kuwait*
 Lesotho
 Lettonia
 Libano
-Libia
-Liechtenstein*
-Lituania
+Liberia
 
+6 gennaio
+17 giugno
 6 marzo
 14 gennaio
 30 novembre
@@ -1181,8 +1165,8 @@ Lituania
 21 gennaio
 22 marzo
 3 maggio
-7 settembre
 17 dicembre
+7 settembre
 3 ottobre
 21 giugno
 5 novembre
@@ -1198,6 +1182,7 @@ Lituania
 10 aprile
 24 giugno
 25 gennaio
+8 dicembre
 22 agosto
 3 ottobre
 15 settembre
@@ -1207,12 +1192,12 @@ Lituania
 9 settembre
 14 aprile
 3 novembre
-15 maggio
-10 dicembre
-20 novembre
+22 setembre
 
 Entrata in vigore
 
+1972
+1993 A
 1969
 1982
 1979
@@ -1225,8 +1210,8 @@ Entrata in vigore
 1983 A
 1979 A
 1994 A
-2000
 1973
+2000
 1975
 1979
 2002 A
@@ -1242,6 +1227,7 @@ Entrata in vigore
 1979 A
 1975
 1971
+1989
 1979
 1991
 1978
@@ -1251,93 +1237,81 @@ Entrata in vigore
 1992 A
 1992 A
 1972 A
-1970 A
-1998 A
-1991 A
+2004
 
 23 marzo
+1976
+17 settembre 1993
+23 marzo
+1976
 14 aprile
-29 febbraio
-22 aprile
-21 gennaio
-11 settembre
-23 gennaio
-23 marzo
-4 febbraio
-21 aprile
-22 giugno
-3 agosto
-7 dicembre
-23 marzo
-23 marzo
-21 settembre
-5 febbraio
-23 marzo
-5 agosto
-6 dicembre
-5 agosto
-24 aprile
-25 dicembre
-15 maggio
-6 maggio
-25 novembre
-10 luglio
-23 marzo
-23 marzo
-22 novembre
-3 gennaio
-15 dicembre
-23 marzo
-7 gennaio
-21 agosto
-9 dicembre
-14 luglio
-23 marzo
-23 marzo
-10 marzo
-20 febbraio
-
-1976
 1982
+29 febbraio
 1980
+22 aprile
 2002
+21 gennaio
 1992
-1993
+11 settembre 1993
+23 gennaio
 1987
+23 marzo
 1976
+4 febbraio
 1981
+21 aprile
 1983
+22 giugno
 1979
+3 agosto
 1994
-2000
+23 marzo
 1976
+7 dicembre 2000
+23 marzo
 1976
-1979
+21 settembre 1979
+5 febbraio
 2003
+23 marzo
 1976
+5 agosto
 1997
-1991
+6 dicembre 1991
+5 agosto
 1992
+24 aprile
 1978
-1987
+25 dicembre 1987
+15 maggio
 1977
+6 maggio
 1991
-1997
+25 novembre 1997
+10 luglio
 1979
+23 marzo
 1976
+23 marzo
 1976
-1979
+8 marzo
+1990
+22 novembre 1979
+3 gennaio
 1992
-1978
+15 dicembre 1978
+23 marzo
 1976
+7 gennaio
 1995
+21 agosto
 1996
+9 dicembre 1992
+14 luglio
 1992
-1992
+23 marzo
 1976
-1976
-1999
-1992
+22 dicembre 2004
 
 21
 
@@ -1352,6 +1326,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libia
+Liechtenstein*
+Lituania
 Lussemburgo*
 Macedonia
 Madagascar
@@ -1359,6 +1336,7 @@ Malawi
 Mali
 Malta*
 Marocco
+Mauritania*
 Maurizio
 Messico*
 Moldova
@@ -1370,16 +1348,16 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia*
+Norvegia* **0
 Nuova Zelanda*
+Paesi Bassi* **
+Antille olandesi* **
 Panama
 Paraguay
-Paesi Bassi*
-Antille olandesi
 Perù*
 Polonia*
-Portogallo* *
-Regno Unito**
+Portogallo* **
+Regno Unito* **
 Bermuda*
 Gibilterra*
 Guernesey*
@@ -1390,13 +1368,10 @@ Isole Turche e Caicos*
 Isole Vergini britanniche*
 Jersey*
 Montserrat*
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)*
-gruppo Pitcairn (Ducie,
-Oeno, Henderson e
-Pitcairn)*
 
+15 maggio
+10 dicembre
+20 novembre
 18 agosto
 18 gennaio
 21 giugno
@@ -1404,6 +1379,7 @@ Pitcairn)*
 16 luglio
 13 settembre
 3 maggio
+17 novembre
 12 dicembre
 23 marzo
 26 gennaio
@@ -1417,10 +1393,10 @@ Pitcairn)*
 29 luglio
 13 settembre
 28 dicembre
+11 dicembre
+11 dicembre
 8 marzo
 10 giugno
-11 dicembre
-11 dicembre
 28 aprile
 18 marzo
 15 giugno
@@ -1436,6 +1412,13 @@ Pitcairn)*
 20 maggio
 20 maggio
 
+22
+
+Entrata in vigore
+
+1970 A
+1998 A
+1991 A
 1983
 1994 S
 1971
@@ -1443,6 +1426,7 @@ Pitcairn)*
 1974 A
 1990 A
 1979
+2004 A
 1973 A
 1981 A
 1993 A
@@ -1456,11 +1440,11 @@ Pitcairn)*
 1993 A
 1972
 1978
+1978
+1978
 1977
 1992 A
 1978
-1978
-1978
 1977
 1978
 1976
@@ -1475,103 +1459,84 @@ Pitcairn)*
 1976
 1976
 
-18 novembre
-17 settembre
 23 marzo
-22 marzo
-23 marzo
-13 dicembre
-3 agosto
-23 marzo
-23 giugno
-26 aprile
-28 novembre
-23 marzo
-21 ottobre
-28 febbraio
-14 agosto
-12 giugno
-7 giugno
-29 ottobre
-23 marzo
-28 marzo
-8 giugno
-10 settembre
-11 marzo
-11 marzo
-28 luglio
-18 giugno
-15 settembre
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-
-1983
-1991
 1976
-1994
-1976
-1990
-1979
-1976
-1981
-1993
-1997
-1976
-1993
-1995
-1991
-1980
-1986
-1993
-1976
-1979
-1977
+10 marzo
+1999
+20 febbraio
 1992
+18 novembre 1983
+17 settembre 1991
+23 marzo
+1976
+22 marzo
+1994
+23 marzo
+1976
+13 dicembre 1990
+3 agosto
 1979
+17 febbraio
+2005
+23 marzo
+1976
+23 giugno
+1981
+26 aprile
+1993
+28 novembre 1997
+23 marzo
+1976
+21 ottobre
+1993
+28 febbraio
+1995
+14 agosto
+1991
+12 giugno
+1980
+7 giugno
+1986
+29 ottobre
+1993
+23 marzo
+1976
+28 marzo
 1979
-1978
+11 marzo
+1979
+11 marzo
+1979
+8 giugno
 1977
+10 settembre 1992
+28 luglio
 1978
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-20 maggio
-
-1976
-
+18 giugno
+1977
+15 settembre 1978
 20 agosto
-
 1976
-
-20 maggio
-
-1976
-
 20 agosto
-
 1976
-
-22
-
-Entrata in vigore
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
+20 agosto
+1976
 
 0.103.2
 
@@ -1584,92 +1549,97 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Russia*
-Saint Vincent e Grenadine
-San Marino
-Seicelle
-Serbia e Montenegro
-Senegal*
-Sierra Leone
-Siria
-Slovacchia*
-Slovenia*
-Somalia
-Spagna
-Srilanka
-Stati Uniti*
-Sudafrica*
-Sudan
-Suriname
-Svezia*
-Svizzera*
-Tagikistan
-Tanzania
-Thailandia*
-Timor Orientale
-Togo
-Trinidad e Tobago*
-Tunisia*
-Turchia*
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria*
-Uruguay
-Uzbekistan
-Venezuela*
-Vietnam*
-Yemen*
-
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
+20 maggio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
+20 maggio
+Repubblica Centrafricana
 8 maggio
+Repubblica Ceca* **
 22 febbraio
+Repubblica Dominicana
 4 gennaio
+Romania
 9 dicembre
+Ruanda
 16 aprile
+Russia*
 16 ottobre
+Saint Vincent e Grenadine
 9 novembre
+San Marino
 18 ottobre
+Seicelle
 5 maggio
-12 marzo
+Senegal*
 13 febbraio
+Serbia e Montenegro
+12 marzo
+Sierra Leone
 23 agosto
+Siria
 21 aprile
+Slovacchia* **
 28 maggio
 6 luglio
+Slovenia*
+Somalia
 24 gennaio
+Spagna* **
 27 aprile
 11 giugno
+Srilanka*
+Stati Uniti*
 8 giugno
+Sudafrica*
 10 dicembre
+Sudan
 18 marzo
+Suriname
 28 dicembre
+Svezia* **
 6 dicembre
+Svizzera*
 18 giugno
+Swaziland
+26 marzo
+Tagikistan
 4 gennaio
+Tanzania
 11 giugno
+Thailandia*
 29 ottobre
+Timor-Leste
 18 settembre
+Togo
 24 maggio
+Trinidad e Tobago*
 21 dicembre
+Tunisia*
 18 marzo
-23 marzo
+23 settembre
+Turchia*
+Turkmenistan
 1° maggio
+Ucraina*
 12 novembre
+Uganda
 21 giugno
+Ungheria*
 17 gennaio
+Uruguay
 1° aprile
-28 settembre
-10 maggio
-24 settembre
-9 febbraio
 
 Entrata in vigore
 
+1976
+
+20 agosto
+
+1976
+
+1976
 1981 A
 1993 S
 1978 A
@@ -1679,8 +1649,8 @@ Entrata in vigore
 1981 A
 1985 A
 1992 A
-2001 S
 1978
+2001 S
 1996 A
 1969 A
 1993 S
@@ -1694,6 +1664,7 @@ Entrata in vigore
 1976 A
 1971
 1992 A
+2004 A
 1999 A
 1976 A
 1996 A
@@ -1707,11 +1678,8 @@ Entrata in vigore
 1995 A
 1974
 1970
-1995 A
-1978
-1982 A
-1987 A
 
+20 agosto
 8 agosto
 1° gennaio
 4 aprile
@@ -1721,8 +1689,8 @@ Entrata in vigore
 9 febbraio
 18 gennaio
 5 agosto
-27 aprile
 13 maggio
+27 aprile
 23 novembre
 23 marzo
 1° gennaio
@@ -1736,6 +1704,7 @@ Entrata in vigore
 28 marzo
 23 marzo
 18 settembre
+26 giugno
 4 aprile
 11 settembre
 29 gennaio
@@ -1749,11 +1718,8 @@ Entrata in vigore
 21 settembre
 23 marzo
 23 marzo
-28 dicembre
-10 agosto
-24 dicembre
-9 maggio
 
+1976
 1981
 1993
 1978
@@ -1763,8 +1729,8 @@ Entrata in vigore
 1982
 1986
 1992
-1992
 1978
+1992
 1996
 1976
 1993
@@ -1778,6 +1744,7 @@ Entrata in vigore
 1977
 1976
 1992
+2004
 1999
 1976
 1997
@@ -1791,10 +1758,6 @@ Entrata in vigore
 1995
 1976
 1976
-1995
-1978
-1982
-1987
 
 23
 
@@ -1809,9 +1772,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uzbekistan
+Venezuela*
+Vietnam
+Yemen*
 Zambia
 Zimbabwe*
 
+28 settembre
+10 maggio
+24 settembre
+9 febbraio
 10 aprile
 13 maggio
 
@@ -1820,18 +1791,30 @@ Zimbabwe*
 
 Entrata in vigore
 
+1995 A
+1978
+1982 A
+1987 A
 1984 A
 1991 A
 
+28 dicembre
+10 agosto
+24 dicembre
+9 maggio
 10 luglio
 13 agosto
 
+1995
+1978
+1982
+1987
 1984
 1991
 
-Riserve e dichiarazioni vedi qui appresso
-Obiezioni vedi qui appresso
-Le Riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
+Riserve e dichiarazioni, vedi qui appresso.
+Obiezioni vedi qui appresso.
+Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
 pubblicate nella RU. I testi francesi e inglesi si potevano consultare sul Sito Internet della
 Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere alla Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
@@ -1840,12 +1823,12 @@ Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
 Svizzera
 La Svizzera dichiara, in virtù dell’articolo 41, di riconoscere, per una durata di
-cinque anni (a decorrere dal 18 giugno 1992), la competenza del Comitato dei diritti
+cinque anni (a decorrere dal 15 giugno 2005)6, la competenza del Comitato dei diritti
 dell’uomo di accogliere e esaminare comunicazioni nelle quali uno Stato parte
 afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Patto.
 
-Altre dichiarazioni e riserve
-Svizzera 6
+Altre riserve e dichiarazioni
+Svizzera 7
 Articolo 10 paragrafo 2 lettera b
 La separazione tra minorenni e adulti non è garantita senza eccezioni.
 Articolo 12 paragrafo 1
@@ -1856,25 +1839,29 @@ concessi.
 Articolo 14 paragrafo 1
 Il principio della pubblicità delle udienze non si applica ai procedimenti vertenti su
 una contestazione relativa a diritti e obblighi di carattere civile o alla fondatezza di
-un’accusa in materia penale e che, in conformità delle leggi cantonali, si svolgono
-dinanzi ad una autorità amministrativa. Il principio della pubblicità della pronuncia
-della sentenza sarà applicato senza pregiudizio delle disposizioni delle leggi cantonali di procedura civile e penale che prevedano che la sentenza non venga resa in
-pubblica udienza, ma comunicata alle parti per scritto.
 6
+7
 
 24
 
+RU 2005 2615
 Art. 1 cpv. 1 del DF del 13 dic. 1991 (RU 1993 747).
 
 Diritti civili e politici
 
 0.103.2
 
+un’accusa in materia penale e che, in conformità delle leggi cantonali, si svolgono
+dinanzi ad una autorità amministrativa. Il principio della pubblicità della pronuncia
+della sentenza sarà applicato senza pregiudizio delle disposizioni delle leggi cantonali di procedura civile e penale che prevedano che la sentenza non venga resa in
+pubblica udienza, ma comunicata alle parti per scritto.
 La garanzia di un processo equo, per ciò che riguarda le contestazioni relative a
 diritti e obblighi di carattere civile, tende unicamente ad assicurare un controllo
 giudiziario finale degli atti e delle decisioni della pubblica autorità che riguardino
 detti obblighi e diritti. Per «controllo giudiziario finale» è da intendersi un controllo
 giudiziario limitato all’applicazione della legge, alla stregua di un controllo cassatorio.
+Articolo 14 paragrafo 3 lettere d e f
+...8
 Articolo 14 paragrafo 5
 12 riservata la legislazione federale in materia di organizzazione giudiziaria sul
 piano penale, che prevede un’eccezione al diritto di fare esaminare da una giurisdizione superiore la dichiarazione di colpevolezza o di condanna, quando l’interessato sia stato giudicato in prima istanza dalla più alta giurisdizione.
@@ -1887,6 +1874,10 @@ assemblee elezioni senza scrutinio segreto.
 Articolo 26
 L’uguaglianza di tutte le persone davanti alla legge ed il loro diritto, senza discriminazione, ad una eguale protezione da parte della stessa saranno garantiti soltanto in
 relazione ad altri diritti contenuti nel presente Patto.
+
+8
+
+RU 2003 4080, 2004 1375
 
 25
 
