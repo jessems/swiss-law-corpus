@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) (avec annexes)"
 lang: "fr"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20040615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20040615-fr-pdf-a.pdf"
+version: "2005-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20050617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20050617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 17 février 1982
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 31 août 2004)
+(Etat le 5 juillet 2005)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -182,7 +182,7 @@ des résultats de ces consultations, d’agir en qualité de substitut. L’exer
 fonctions par un tel substitut est subordonné au consentement des Parties au conflit;
 les Parties au conflit mettront tout en œuvre pour faciliter la tâche du substitut dans
 l’accomplissement de sa mission conformément aux Conventions et au présent Protocole.
-5. Conformément à l’article 4, la désignation et l'acceptation de Puissances protectrices aux fins d’application des Conventions et du présent Protocole n’auront pas
+5. Conformément à l’article 4, la désignation et l’acceptation de Puissances protectrices aux fins d’application des Conventions et du présent Protocole n’auront pas
 d’effet sur le statut juridique des Parties au conflit ni sur celui d’un territoire quelconque, y compris un territoire occupé.
 6. Le maintien des relations diplomatiques entre les Parties au conflit ou le fait de
 confier à un Etat tiers la protection des intérêts d’une Partie et de ceux de ses ressortissants conformément aux règles du droit international concernant les relations diplomatiques ne fait pas obstacle à la désignation de Puissances protectrices aux fins
@@ -209,7 +209,7 @@ Réunions
 Le dépositaire du présent Protocole convoquera, à la demande d’une ou de plusieurs
 des Hautes Parties contractantes et avec l’approbation de la majorité de celles-ci, une
 réunion des Hautes Parties contractantes en vue d’examiner les problèmes généraux
-relatifs à l'application des Conventions et du Protocole.
+relatifs à l’application des Conventions et du Protocole.
 4
 
 Protection des victimes des conflits armés internationaux – Protocole I
@@ -580,7 +580,7 @@ sanitaires seront marqués du signe distinctif. Les navires et embarcations vis�
 l’article 22 du présent Protocole seront marqués conformément aux dispositions de
 la IIe Convention.
 5. En plus du signe distinctif, une Partie au conflit peut, conformément au Chapitre III de l’Annexe I au présent Protocole, autoriser l’usage de signaux distinctifs
-pour permettre l'identification des unités et des moyens de transport sanitaires. A
+pour permettre l’identification des unités et des moyens de transport sanitaires. A
 titre exceptionnel, dans les cas particuliers prévus audit Chapitre, les moyens de
 transport sanitaire peuvent utiliser des signaux distinctifs sans arborer le signe distinctif.
 6. L’exécution des dispositions prévues aux paragraphes 1 à 5 est régie par les Chapitres I à III de l’Annexe 1 au présent Protocole. Les signaux décrits au Chapitre III
@@ -943,7 +943,7 @@ Protection des victimes de la guerre
 
 décédées dans d’autres circonstances en raison des hostilités ou d’une occupation.
 3. Les renseignements sur les personnes dont la disparition a été signalée en application du paragraphe 1 et les demandes relatives à ces renseignements sont transmis
-soit directement, soit par l'intermédiaire de la Puissance protectrice, de l’Agence
+soit directement, soit par l’intermédiaire de la Puissance protectrice, de l’Agence
 centrale de recherches du Comité international de la Croix-Rouge, ou de Sociétés
 nationales de la Croix-Rouge (Croissant-Rouge, Lion-et-Soleil-Rouge). Lorsque ces
 renseignements ne sont pas transmis par l’intermédiaire du Comité international de
@@ -1096,7 +1096,7 @@ Art. 40
 
 Quartier
 
-Il est interdit d’ordonner qu'il n’y ait pas de survivants, d’en menacer l’adversaire ou
+Il est interdit d’ordonner qu’il n’y ait pas de survivants, d’en menacer l’adversaire ou
 de conduire les hostilités en fonction de cette décision.
 
 20
@@ -1171,7 +1171,7 @@ Art. 44
 
 Combattants et prisonniers de guerre
 
-1. Tout combattant, au sens de l'article 43, qui tombe au pouvoir d’une Partie adverse est prisonnier de guerre.
+1. Tout combattant, au sens de l’article 43, qui tombe au pouvoir d’une Partie adverse est prisonnier de guerre.
 2. Bien que tous les combattants soient tenus de respecter les règles du droit international applicable dans les conflits armés, les violations de ces règles ne privent pas
 un combattant de son droit d’être considéré comme combattant ou, s’il tombe au
 pouvoir Partie adverse, de son droit d’être considéré comme prisonnier de guerre,
@@ -1279,7 +1279,7 @@ Mercenaires
 2. Le terme «mercenaire» s’entend de toute personne:
 a)
 
-qui est spécialement recrutée dans le pays ou à l'étranger pour combattre
+qui est spécialement recrutée dans le pays ou à l’étranger pour combattre
 dans un conflit armé;
 
 b)
@@ -2651,7 +2651,7 @@ mandat jusqu’à l’élection des nouveaux membres à la réunion suivante.
 
 d)
 
-Lors de l'élection, les Hautes Parties contractantes s’assureront que chacune
+Lors de l’élection, les Hautes Parties contractantes s’assureront que chacune
 des personnes à élire à la Commission possède les qualifications requises et
 veilleront à ce qu’une représentation géographique équitable soit assurée
 dans l’ensemble de la Commission.
@@ -2797,7 +2797,7 @@ Art. 94
 
 Adhésion
 
-Le présent Protocole sera ouvert à l'adhésion de toute Partie aux Conventions non
+Le présent Protocole sera ouvert à l’adhésion de toute Partie aux Conventions non
 signataire du présent Protocole. Les instruments d’adhésion seront déposés auprès
 du dépositaire.
 Art. 95
@@ -2965,7 +2965,7 @@ Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
 
-Champ d’application du protocole additionnel le 15 juin 2004
+Champ d’application du protocole additionnel le 17 juin 2005
 Etats parties
 
 Ratification
@@ -3199,7 +3199,7 @@ succession (S)
 
 Corée (Sud)*
 Costa Ricaa c
-Côte d'Ivoire
+Côte d’Ivoire
 Croatiea
 Cuba
 Danemark*
@@ -3700,7 +3700,7 @@ Territoire antarctique britannique* a
 2 juillet
 Territoire britannique de
 2 juillet
-l'Océan Indien* a
+l’Océan Indien* a
 29 septembre
 Russie*
 Rwandaa
@@ -3968,8 +3968,8 @@ Entrée en vigueur
 1995
 1993
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de celles de la Suisse ne sont pas publiées au
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 du Comité international de la Croix Rouge:
 http://www.icrc.org/dih.nsf/WEB?OpenNavigator ou obtenus à la Direction du droit
@@ -3984,20 +3984,16 @@ En vertu d’une déclaration de la République populaire de Chine du 31 mai 199
 le protocole est applicable à la Région administrative spéciale (RAS) de Macao à partir
 du 20 déc. 1999.
 
-Réserves et déclarations
+Déclaration
 Suisse 9
-Réserve portant sur l’article 57:
-Les dispositions du paragraphe 2 de l’article 57 ne créent des obligations que pour
-les commandants au niveau du bataillon ou du groupe et aux échelons plus élevés.
-Sont déterminantes les informations dont les commandants disposent au moment de
-leur décision.
-Réserve portant sur l’article 58:
-Etant donné que l’article 58 contient l’expression «dans toute la mesure de ce qui est
-pratiquement possible», les alinéas a et b seront appliqués sous réserve des exigences de la défense du territoire national.
+La Suisse reconnaît, conformément à l’article 90, paragraphe 2, du Protocole I, de
+plein droit et sans accord spécial, à l’égard de toute autre Haute Partie contractante
+qui accepte la même obligation, la compétence de la Commission internationale
+d’établissement des faits pour enquêter sur les allégations d’une telle autre Partie.
 
 9
 
-Art. 1 al. 1 let. a et art. 2 de l’AF du 9 oct. 1981 (RS 518.52)
+Art. 2 de l’AF du 9 oct. 1981 (RS 518.52)
 
 59
 
@@ -4005,14 +4001,6 @@ Art. 1 al. 1 let. a et art. 2 de l’AF du 9 oct. 1981 (RS 518.52)
 
 Protection des victimes de la guerre
 
-De plus, la Suisse reconnaît, conformément à l’article 90, paragraphe 2, du Protocole
-I, de plein droit et sans accord spécial, à l’égard de toute autre Haute Partie contractante qui accepte la même obligation, la compétence de la Commission internationale d’établissement des faits pour enquêter sur les allégations d’une telle autre Partie.
-
-60
-
-Protection des victimes des conflits armés internationaux – Protocole I
-
-0.518.521
 Annexe I 10
 
 Règlement relatif à l’identification
@@ -4045,6 +4033,8 @@ l’Article 18, paragraphe 3, du Protocole, devrait:
 
 10
 
+60
+
 a)
 
 porter le signe distinctif et être de dimensions telles qu’elle puisse être mise
@@ -4076,11 +4066,9 @@ porter la photographie du titulaire, ainsi que sa signature ou l’empreinte de
 son pouce, ou les deux;
 Nouvelle teneur en vigueur depuis le 1er mars 1994 (RO 1994 786).
 
-61
+Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
-
-Protection des victimes de la guerre
 
 g)
 
@@ -4124,6 +4112,8 @@ indiquer le nom et la date de naissance du titulaire (ou, à défaut de cette da
 numéro d’immatriculation s’il en a un. Il doit porter sa signature ou l’empreinte de
 son pouce, ou les deux.
 
+61
+
 62
 
 Carte No ..............................
@@ -4156,6 +4146,8 @@ pour le personnel religieux civil TEMPORAIRE
 
 CARTE D’IDENTITÉ
 
+Cheveux ...............
+
 Timbre
 
 Signature ou empreinte
@@ -4163,14 +4155,6 @@ du pouce du titulaire
 ou les deux
 
 PHOTOGRAPHIE DU TITULAIRE
-
-63
-
-Cheveux ...............
-
-Figure 1
-
-0.518.521
 
 .............................................................................................................
 .............................................................................................................
@@ -4186,15 +4170,19 @@ Taille ....................
 
 VERSO
 
+Figure 1
+
+Protection des victimes de la guerre
+
 RECTO
 
 Modèle de carte d’identité (format: 74 × 105 mm)
 
+0.518.521
+
 Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
-
-Protection des victimes de la guerre
 
 Chapitre II
 Le signe distinctif
@@ -4234,13 +4222,13 @@ sanitaires, ne doivent pas être utilisés à d’autres fins, sous réserve du 
 
 11
 
-64
-
 Depuis 1980, plus aucun Etat n’utilise l’ensemble du lion et du soleil.
 
-Protection des victimes des conflits armés internationaux – Protocole I
+63
 
 0.518.521
+
+Protection des victimes de la guerre
 
 3. En l’absence d’accord spécial entre les Parties au conflit, réservant l’usage des
 feux bleus scintillants à l’identification des véhicules, des navires et embarcations
@@ -4288,6 +4276,9 @@ N 40).
 au paragraphe 1, est émis en anglais à intervalles appropriés, sur une ou plusieurs
 des fréquences prévues à cet effet dans le Règlement des radiocommunications, et
 contient les éléments suivants concernant les transports sanitaires:
+
+64
+
 a)
 
 indicatif d’appel ou autres moyens reconnus d’identification;
@@ -4303,11 +4294,10 @@ nombre et type;
 d)
 
 itinéraire choisi;
-65
+
+Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
-
-Protection des victimes de la guerre
 
 e)
 
@@ -4353,15 +4343,15 @@ exemple 5 kHz.
 12
 13
 
-66
-
 RS 0.784.16. Voir aussi les constitutions et conv. de l’Union internationale
 des télécommunications, du 22 déc. 1992 (RS 0.784.01/.02).
 RS 0.748.0
 
-Protection des victimes des conflits armés internationaux – Protocole I
+65
 
 0.518.521
+
+Protection des victimes de la guerre
 
 Les Parties au conflit qui veulent utiliser le signal d’identification acoustique
 sous-marin décrit ci-dessus l’indiqueront dès que possible aux Parties concernées et
@@ -4387,7 +4377,7 @@ Art. 11
 Utilisation des codes internationaux
 
 Les unités et moyens de transport sanitaire peuvent aussi utiliser les codes et signaux
-établis par l'Union internationale des télécommunications, l’Organisation de
+établis par l’Union internationale des télécommunications, l’Organisation de
 l’Aviation civile internationale et l’Organisation maritime internationale. Ces codes
 et signaux sont alors utilisés conformément aux normes, pratiques et procédures établies par ces Organisations.
 Art. 12
@@ -4409,14 +4399,15 @@ par l’Organisation de l’Aviation civile internationale.
 
 14
 
+66
+
 RS 0.748.0
 
-67
+Protection des victimes des conflits armés internationaux – Protocole I
 
-0.518.521
 Art. 14
 
-Protection des victimes de la guerre
+0.518.521
 
 Signaux et procédures pour l’interception des aéronefs sanitaires
 
@@ -4444,9 +4435,11 @@ Signe distinctif international
 
 15
 
-68
-
 RS 0.748.0
+
+67
+
+68
 
 Carte No ..............................
 Signature de l’autorité
@@ -4481,6 +4474,8 @@ Yeux ....................
 (espace prévu pour le nom du pays
 et de l’autorité délivrant cette carte)
 
+Cheveux ...............
+
 Timbre
 
 Signature ou empreinte
@@ -4488,14 +4483,6 @@ du pouce du titulaire
 ou les deux
 
 PHOTOGRAPHIE DU TITULAIRE
-
-69
-
-Cheveux ...............
-
-Figure 3
-
-0.518.521
 
 .............................................................................................................
 .............................................................................................................
@@ -4507,17 +4494,21 @@ Taille ....................
 
 VERSO
 
+Figure 3
+
+Protection des victimes de la guerre
+
 RECTO
 
 Modèle de carte d’identité du personnel de la protection civile (format: 74 × 105 mm)
 
+0.518.521
+
 Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
-
-Protection des victimes de la guerre
-
 Figure 4
+
 Triangle bleu sur fond orange
 
 2. Il est recommandé:
@@ -4556,30 +4547,30 @@ ou sur des surfaces planes de façon à être rendu visible de toutes les direct
 3. Sur un drapeau, la distance entre les limites extérieures du signe et les côtés adjacents du drapeau sera égale au rayon des cercles. Le drapeau sera rectangulaire et le
 fond blanc.
 
+69
+
+0.518.521
+
+Protection des victimes de la guerre
+
+4. De nuit ou par visibilité réduite, le signe pourra être éclairé ou illuminé; il pourra
+également être fait de matériaux le rendant reconnaissable par des moyens techniques de détection.
+
 70
 
 Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
+Figure 5
 
-4. De nuit ou par visibilité réduite, le signe pourra être éclairé ou illuminé; il pourra
-également être fait de matériaux le rendant reconnaissable par des moyens techniques de détection.
+Signe spécial international pour les ouvrages et installations
+contenant des forces dangereuses
 
 71
 
 0.518.521
 
 Protection des victimes de la guerre
-
-Figure 5
-Signe spécial international pour les ouvrages et installations
-contenant des forces dangereuses
-
-72
-
-0.518.521
-
-Protection des victimes des conflits armés internationaux – Protocole I
 
 Annexe II
 
@@ -4611,7 +4602,7 @@ du porteur
 
 Lieu .............................
 
-Poids ............. Cheveux .............................
+Poids .............. Cheveux ............................
 
 Date .............................
 
@@ -4637,19 +4628,13 @@ Signes particuliers .......................................
 
 Lieu et date de naissance .............................
 
-......................................................................
+.....................................................................
 
 ......................................................................
-Correspondant de .........................................
+Correspondant de ........................................
 ......................................................................
 Catégorie professionnelle ............................
 ......................................................................
-Durée de validité ..........................................
+Durée de validité .........................................
 
-73
-
-0.518.521
-
-74
-
-Protection des victimes de la guerre
+72
