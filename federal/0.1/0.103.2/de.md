@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2004-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20040123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20040123-de-pdf-a.pdf"
+version: "2005-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20050617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20050617-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 16. März 2004)
+(Stand am 5. Juli 2005)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -46,7 +46,8 @@ Art. 1
 
 AS 1993 750; BBl 1991 I 1189
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1993 747
 3
@@ -89,8 +90,7 @@ worden ist, die in amtlicher Eigenschaft gehandelt haben;
 b)
 
 dafür Sorge zu tragen, dass jeder, der eine solche Beschwerde erhebt, sein
-Recht durch das zuständige Gerichts-, Verwaltungs- oder Gesetzgebungsorgan oder durch eine andere, nach den Rechtsvorschriften des Staates zuständige Stelle feststellen lassen kann, und den gerichtlichen Rechtsschutz
-auszubauen;
+Recht durch das zuständige Gerichts-, Verwaltungs- oder Gesetzgebungsorgan oder durch eine andere, nach den Rechtsvorschriften des Staates zuständige Stelle feststellen lassen kann, und den gerichtlichen Rechtsschutz auszubauen;
 
 c)
 
@@ -312,8 +312,7 @@ er die Verhandlungssprache des Gerichts nicht versteht oder spricht;
 
 g)
 
-er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen
-oder sich schuldig zu bekennen.
+er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen oder sich schuldig zu bekennen.
 
 (4) Gegen Jugendliche ist das Verfahren in einer Weise zu führen, die ihrem Alter
 entspricht und ihre Wiedereingliederung in die Gesellschaft fördert.
@@ -859,12 +858,15 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Paktes am 23. Januar 2004
+Geltungsbereich am 17. Juni 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
 
 Afghanistan
 Ägypten
@@ -880,7 +882,7 @@ Australien*
 Bangladesch*
 Barbados*
 Belarus*
-Belgien*
+Belgien* **
 Belize*
 Benin
 Bolivien
@@ -894,9 +896,9 @@ Chile*
 China
 Macau*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark* **
-Deutschland*
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -904,186 +906,143 @@ Ecuador*
 El Salvador
 Eritrea
 Estland
-Finnland*
+Finnland* **
 Frankreich* **
-Gabun
-Gambia*
 
 24. Januar
+1983 B
 14. Januar
-4. Oktober
-12. September
+1982
+4. Oktober 1991 B
+12. September 1989
 10. Januar
-25. September
+1992 B
+25. September 1987 B
 8. August
+1986
 23. Juni
+1993 B
 13. August
+1992 B
 11. Juni
+1993 B
 13. August
-6. September
+1980
+6. September 2000 B
 5. Januar
-12. November
-21. April
-10. Juni
-12. März
-12. August
-1. September
-8. September
-24. Januar
-21. September
-4. Januar
-9. Mai
-10. Februar
-
-1983 B
-1982
-1991 B
-1989
-1992 B
-1987 B
-1986
-1993 B
-1992 B
-1993 B
-1980
-2000 B
 1973 B
-1973
-1983
-1996 B
-1992 B
-1982 B
-1993 N
-2000
-1992 B
-1970
-1999 B
-1990 B
-1972
-
-24. April
-14. April
-4. Januar
-12. Dezember
-10. April
-25. Dezember
-8. November
-23. September
-13. November
-11. September
-13. November
-6. Dezember
-23. März
-23. März
-21. Juni
-10. September
-12. Juni
-12. November
-6. März
-8. Dezember
-24. April
-23. März
-4. April
-9. August
-23. März
-
-1983
-1982
-1992
-1989
-1992
-1987
-1986
-1993
-1992
-1993
-1980
-2000
-1976
-1976
-1983
-1996
-1992
-1982
-1992
-2000
-1992
-1976
-1999
-1990
-1976
-
-3. Dezember
-29. November
-26. März
-6. Januar
-17. Dezember
-17. Juni
-4. Januar
-5. November
-6. März
-30. November
-22. Januar
-21. Oktober
-19. August
-4. November
-21. Januar
-22. März
-
-1999
-1968
-1992 B
-1972
-1973
-1993 B
-1978 B
-2002 B
-1969
-1979
-2002 B
-1991 B
-1975
-1980 B
-1983 B
-1979 B
-
-20. Dezember
-23. März
-26. Juni
-23. März
-23. März
-17. September
-4. April
-5. Februar
-23. März
-29. Februar
-22. April
-21. Januar
-23. März
-4. Februar
+12. November 1973
 21. April
-22. Juni
-
-1999
-1976
-1992
-1976
-1976
-1993
-1978
-2003
-1976
-1980
-2002
-1992
-1976
-1981
 1983
-1979
+10. Juni
+1996 B
+12. März
+1992 B
+12. August
+1982 B
+1. September 1993 N
+8. September 2000
+24. Januar
+1992 B
+21. September 1970
+4. Januar
+1999 B
+9. Mai
+1990 B
+10. Februar
+1972
+
+24. April
+1983
+14. April
+1982
+4. Januar
+1992
+12. Dezember 1989
+10. April
+1992
+25. Dezember 1987
+8. November 1986
+23. September 1993
+13. November 1992
+11. September 1993
+13. November 1980
+6. Dezember 2000
+23. März
+1976
+23. März
+1976
+21. Juni
+1983
+10. September 1996
+12. Juni
+1992
+12. November 1982
+6. März
+1992
+8. Dezember 2000
+24. April
+1992
+23. März
+1976
+4. April
+1999
+9. August
+1990
+23. März
+1976
+
+3. Dezember 1999
+29. November 1968
+26. März
+1992 B
+6. Januar
+1972
+17. Dezember 1973
+17. Juni
+1993 B
+4. Januar
+1978 B
+5. November 2002 B
+6. März
+1969
+30. November 1979
+22. Januar
+2002 B
+21. Oktober
+1991 B
+19. August
+1975
+4. November 1980 B
+
+20. Dezember 1999
+23. März
+1976
+26. Juni
+1992
+23. März
+1976
+23. März
+1976
+17. September 1993
+4. April
+1978
+5. Februar
+2003
+23. März
+1976
+29. Februar
+1980
+22. April
+2002
+21. Januar
+1992
+23. März
+1976
+4. Februar
+1981
 
 20
-
-In-Kraft-Treten
 
 0.103.2
 
@@ -1093,12 +1052,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Gabun
+Gambia*
 Georgien
 Ghana*
 Grenada
-Griechenland
+Griechenland**
 Guatemala
 Guinea
 Guyana*
@@ -1107,13 +1071,13 @@ Honduras
 Indien*
 Irak
 Iran
-Irland*
+Irland**
 Island*
 Israel*
 Italien* **
 Jamaika
 Japan*
-Jemen
+Jemen*
 Jordanien
 Kambodscha
 Kamerun
@@ -1124,440 +1088,372 @@ Kirgisistan
 Kolumbien
 Kongo (Brazzaville)*
 Kongo (Kinshasa)
+Korea (Nord)
 Korea (Süd-)*
 Kroatien*
 Kuwait*
 Lesotho
 Lettland
 Libanon
+Liberia
 Libyen
 Liechtenstein*
 Litauen
+
+21. Januar
+1983 B
+22. März
+1979 B
+3. Mai
+1994 B
+7. September 2000
+6. September 1991 B
+5. Mai
+1997 B
+5. Mai
+1992 B
+24. Januar
+1978
+15. Februar
+1977
+6. Februar
+1991 B
+25. August
+1997
+10. April
+1979 B
+25. Januar
+1971
+24. Juni
+1975
+8. Dezember 1989
+22. August
+1979
+3. Oktober
+1991
+15. September 1978
+3. Oktober
+1975
+21. Juni
+1979
+9. Februar
+1987 B
+28. Mai
+1975
+26. Mai
+1992 B
+27. Juni
+1984 B
+19. Mai
+1976 B
+6. August
+1993 B
+1. Mai
+1972 B
+7. Oktober
+1994 B
+29. Oktober
+1969
+5. Oktober
+1983 B
+1. November 1976 B
+14. September 1981 B
+10. April
+1990 B
+12. Oktober
+1992 N
+21. Mai
+1996 B
+9. September 1992 B
+14. April
+1992 B
+3. November 1972 B
+22. September 2004
+15. Mai
+1970 B
+10. Dezember 1998 B
+20. November 1991 B
+
+21. April
+1983
+22. Juni
+1979
+3. August
+1994
+7. Dezember 2000
+6. Dezember 1991
+5. August
+1997
+5. August
+1992
+24. April
+1978
+15. Mai
+1977
+6. Mai
+1991
+25. November 1997
+10. Juli
+1979
+23. März
+1976
+23. März
+1976
+8. März
+1990
+22. November 1979
+3. Januar
+1992
+15. Dezember 1978
+23. März
+1976
+21. September 1979
+9. Mai
+1987
+23. März
+1976
+26. August
+1992
+27. September 1984
+19. August
+1976
+6. November 1993
+23. März
+1976
+7. Januar
+1995
+23. März
+1976
+5. Januar
+1984
+1. Februar
+1977
+14. Dezember 1981
+10. Juli
+1990
+8. Oktober
+1991
+21. August
+1996
+9. Dezember 1992
+14. Juli
+1992
+23. März
+1976
+22. Dezember 2004
+23. März
+1976
+10. März
+1999
+20. Februar
+1992
+
+21
+
+0.103.2
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
 Luxemburg*
 Madagaskar
 Malawi
 Mali
 Malta*
 Marokko
-
-3. Mai
-7. September
-6. September
-5. Mai
-5. Mai
-24. Januar
-15. Februar
-6. Februar
-25. August
-10. April
-25. Januar
-24. Juni
-8. Dezember
-22. August
-3. Oktober
-15. September
-3. Oktober
-21. Juni
-9. Februar
-28. Mai
-26. Mai
-27. Juni
-19. Mai
-6. August
-1. Mai
-7. Oktober
-29. Oktober
-5. Oktober
-1. November
-10. April
-12. Oktober
-21. Mai
-9. September
-14. April
-3. November
-15. Mai
-10. Dezember
-20. November
-18. August
-21. Juni
-22. Dezember
-16. Juli
-13. September
-3. Mai
-
-In-Kraft-Treten
-
-1994 B
-2000
-1991 B
-1997 B
-1992 B
-1978
-1977
-1991 B
-1997
-1979 B
-1971
-1975
-1989
-1979
-1991
-1978
-1975
-1979
-1987 B
-1975
-1992 B
-1984 B
-1976 B
-1993 B
-1972 B
-1994 B
-1969
-1983 B
-1976 B
-1990 B
-1992 N
-1996 B
-1992 B
-1992 B
-1972 B
-1970 B
-1998 B
-1991 B
-1983
-1971
-1993 B
-1974 B
-1990 B
-1979
-
-3. August
-7. Dezember
-6. Dezember
-5. August
-5. August
-24. April
-15. Mai
-6. Mai
-25. November
-10. Juli
-23. März
-23. März
-8. März
-22. November
-3. Januar
-15. Dezember
-23. März
-21. September
-9. Mai
-23. März
-26. August
-27. September
-19. August
-6. November
-23. März
-7. Januar
-23. März
-5. Januar
-1. Februar
-10. Juli
-8. Oktober
-21. August
-9. Dezember
-14. Juli
-23. März
-23. März
-10. März
-20. Februar
-18. November
-23. März
-22. März
-23. März
-13. Dezember
-3. August
-
-1994
-2000
-1991
-1997
-1992
-1978
-1977
-1991
-1997
-1979
-1976
-1976
-1990
-1979
-1992
-1978
-1976
-1979
-1987
-1976
-1992
-1984
-1976
-1993
-1976
-1995
-1976
-1984
-1977
-1990
-1991
-1996
-1992
-1992
-1976
-1976
-1999
-1992
-1983
-1976
-1994
-1976
-1990
-1979
-21
-
-0.103.2
-
-Vertragsstaaten
-
-Menschenrechte und Grundfreiheiten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
+Mauretanien*
 Mauritius
-12. Dezember
 Mazedonien
-18. Januar
 Mexiko*
-23. März
 Moldau
-26. Januar
 Monaco*
-28. August
 Mongolei
-18. November
 Mosambik
-21. Juli
 Namibia
-28. November
 Nepal
-14. Mai
 Neuseeland*
-28. Dezember
 Nicaragua
-12. März
-Niederlande*
-11. Dezember
-Niederländische Antillen
-11. Dezember
+Niederlande* **
+Niederländische Antillen* **
 Niger
-7. März
 Nigeria
-29. Juli
-Norwegen
-13. September
-Österreich*
-10. September
+Norwegen* **
+Österreich* **
 Panama
-8. März
 Paraguay
-10. Juni
 Peru*
-28. April
-23. Oktober
 Philippinen*
 Polen*
-18. März
 Portugal* **
-15. Juni
 Ruanda
-16. April
-Rumänien
-9. Dezember
+Rumänien*
 Russland*
-16. Oktober
+St. Vincent und die Grenadinen
 Sambia
-10. April
 San Marino
-18. Oktober
-St. Vincent und die Grenadinen 9. November
-Schweden*
-6. Dezember
+Schweden* **
 Schweiz*
-18. Juni
 Senegal*
-13. Februar
 Serbien und Montenegro
-2. Juni
 Seychellen
-5. Mai
 Sierra Leone
-23. August
-Simbabwe*
-13. Mai
-Slowakei* **
-28. Mai
-Slowenien*
-6. Juli
-Somalia
-24. Januar
-Spanien*
-27. April
-Sri Lanka*
-11. Juni
-Südafrika*
-10. Dezember
-Sudan
-18. März
-Suriname
-28. Dezember
-22
 
-In-Kraft-Treten
-
-1973 B
-1994 N
-1981 B
-1993 B
-1997
-1974
-1993 B
-1994 B
-1991 B
-1978
-1980 B
-1978
-1978
-1986 B
-1993 B
-1972 B
-1978
-1977
-1992 B
-1978
-1986
-1977
-1978
-1975 B
-1974
-1973
-1984 B
-1985 B
-1981 B
+18. August
+1983
+21. Juni
 1971
-1992 B
-1978
-1971
-1992 B
-1996 B
-1991 B
-1993 N
-1992 N
-1990 B
-1977
-1980 B
-1998
-1986 B
-1976 B
-
-23. März
-17. September
-23. Juni
-26. April
-28. November
-23. März
-21. Oktober
-28. Februar
-14. August
-28. März
-12. Juni
-11. März
-11. März
-7. Juni
-29. Oktober
-23. März
-10. Dezember
-8. Juni
-10. September
-28. Juli
-23. Januar
-18. Juni
-15. September
-23. März
-23. März
-23. März
-10. Juli
+22. Dezember 1993 B
+16. Juli
+1974 B
+13. September 1990 B
+3. Mai
+1979
+17. November 2004 B
+12. Dezember 1973 B
 18. Januar
-9. Februar
+1994 N
 23. März
-18. September
-13. Mai
-23. März
-5. August
-23. November
-13. August
-1. Januar
-25. Juni
-24. April
-27. Juli
-11. September
-10. März
-18. Juni
-28. März
-
-1976
-1991
-1981
-1993
+1981 B
+26. Januar
+1993 B
+28. August
 1997
-1976
-1993
-1995
-1991
-1979
-1980
+18. November 1974
+21. Juli
+1993 B
+28. November 1994 B
+14. Mai
+1991 B
+28. Dezember 1978
+12. März
+1980 B
+11. Dezember 1978
+11. Dezember 1978
+7. März
+1986 B
+29. Juli
+1993 B
+13. September 1972 B
+10. September 1978
+8. März
+1977
+10. Juni
+1992 B
+28. April
+1978
+23. Oktober
+1986
+18. März
+1977
+15. Juni
+1978
+16. April
+1975 B
+9. Dezember 1974
+16. Oktober
 1973
+9. November 1981 B
+10. April
+1984 B
+18. Oktober
+1985 B
+6. Dezember 1971
+18. Juni
+1992 B
+13. Februar
+1978
+2. Juni
+1971
+5. Mai
+1992 B
+23. August
+1996 B
+
+18. November 1983
+23. März
+1976
+22. März
+1994
+23. März
+1976
+13. Dezember 1990
+3. August
 1979
-1986
+17. Februar
+2005
+23. März
+1976
+17. September 1991
+23. Juni
+1981
+26. April
 1993
+28. November 1997
+23. März
 1976
-1978
-1977
-1992
-1978
-1987
-1977
-1978
-1976
-1976
-1976
-1984
-1986
-1982
-1976
-1992
-1978
-1976
-1992
-1996
-1991
+21. Oktober
 1993
+28. Februar
+1995
+14. August
 1991
-1990
-1977
+28. März
+1979
+12. Juni
 1980
-1999
+11. März
+1979
+11. März
+1979
+7. Juni
 1986
+29. Oktober
+1993
+23. März
+1976
+10. Dezember 1978
+8. Juni
 1977
+10. September 1992
+28. Juli
+1978
+23. Januar
+1987
+18. Juni
+1977
+15. September 1978
+23. März
+1976
+23. März
+1976
+23. März
+1976
+9. Februar
+1982
+10. Juli
+1984
+18. Januar
+1986
+23. März
+1976
+18. September 1992
+13. Mai
+1978
+23. März
+1976
+5. August
+1992
+23. November 1996
+
+22
 
 0.103.2
 
@@ -1567,221 +1463,264 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Simbabwe*
+13. Mai
+1991 B
+Slowakei* **
+28. Mai
+1993 N
+Slowenien*
+6. Juli
+1992 N
+Somalia
+24. Januar
+1990 B
+Spanien* **
+27. April
+1977
+Sri Lanka*
+11. Juni
+1980 B
+Sudan
+18. März
+1986 B
+Südafrika*
+10. Dezember 1998
+Suriname
+28. Dezember 1976 B
+Swasiland
+26. März
+2004 B
 Syrien
 21. April
+1969 B
 Tadschikistan
 4. Januar
+1999 B
 Tansania
 11. Juni
+1976 B
 Thailand*
 29. Oktober
+1996 B
 Timor-Leste
-18. September
+18. September 2003 B
 Togo
 24. Mai
+1984 B
 Trinidad und Tobago*
-21. Dezember
+21. Dezember 1978 B
 Tschad
 9. Juni
-Tschechische Republik
+1995 B
+Tschechische Republik* **
 22. Februar
+1993 N
 Tunesien*
 18. März
-Türkei*
-23. September
+1969
 Turkmenistan
 1. Mai
+1997 B
+Türkei*
+23. September 2003
 Uganda
 21. Juni
+1995 B
 Ukraine*
-12. November
-17. Januar
+12. November 1973
 Ungarn*
+17. Januar
+1974
 Uruguay
 1. April
+1970
 Usbekistan
-28. September
+28. September 1995 B
 Venezuela*
 10. Mai
+1978
 Vereinigte Staaten*
 8. Juni
+1992
 Vereinigtes Königreich* **
 20. Mai
-20. Mai
+1976
 Bermudas*
+20. Mai
+1976
 Britische Jungferninseln*
 20. Mai
+1976
 Falklandinseln*
 20. Mai
-20. Mai
+1976
 Gibraltar*
+20. Mai
+1976
 Guernsey*
 20. Mai
+1976
 Insel Man*
 20. Mai
+1976
 Jersey*
 20. Mai
+1976
 Kaimaninseln*
 20. Mai
+1976
 Montserrat*
 20. Mai
+1976
 Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* 20. Mai
-St. Helena und Nebengebiete
-(Ascension und Tristan da
+Henderson und Pitcairn)*
+20. Mai
+1976
+St. Helena und Nebengebiete (Ascension und Tristan da
 Cunha)*
 20. Mai
-Turks- und Caicosinseln*
-20. Mai
-Vietnam
-24. September
-Zentralafrikanische Republik
-8. Mai
-Zypern**
-2. April
-*
-**
+1976
 
 In-Kraft-Treten
 
-1969 B
-1999 B
-1976 B
-1996 B
-2003 B
-1984 B
-1978 B
-1995 B
-1993 N
-1969
-2003
-1997 B
-1995 B
-1973
-1974
-1970
-1995 B
-1978
-1992
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-23. März
-4. April
-11. September
-29. Januar
-18. Dezember
-24. August
-21. März
-9. September
+13. August
+1991
 1. Januar
-23. März
-23. Dezember
-1. August
-21. September
-23. März
-23. März
-23. März
-28. Dezember
-10. August
-8. September
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-
-1976
-1999
-1976
-1997
-2003
-1984
-1979
-1995
 1993
-1976
-2003
-1997
-1995
-1976
-1976
-1976
-1995
-1978
-1992
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-1976
-
-20. August
-
-1976
-
-1976
-1976
-1982 B
-1981 B
-1969
-
-20. August
-20. August
-24. Dezember
-8. August
+25. Juni
+1991
+24. April
+1990
+27. Juli
+1977
+11. September 1980
+18. Juni
+1986
+10. März
+1999
+28. März
+1977
+26. Juni
+2004
 23. März
+1976
+4. April
+1999
+11. September 1976
+29. Januar
+1997
+18. Dezember 2003
+24. August
+1984
+21. März
+1979
+9. September 1995
+1. Januar
+1993
+23. März
+1976
+1. August
+1997
+23. Dezember 2003
+21. September 1995
+23. März
+1976
+23. März
+1976
+23. März
+1976
+28. Dezember 1995
+10. August
+1978
+8. September 1992
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
 
 1976
-1976
-1982
-1981
-1976
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz, in
-der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+20. August
 
+1976
 23
 
 0.103.2
 
 Menschenrechte und Grundfreiheiten
 
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Turks- und Caicosinseln*
+Vietnam*
+Zentralafrikanische Republik
+Zypern**
+
+20. Mai
+1976
+24. September 1982 B
+8. Mai
+1981 B
+2. April
+1969
+
+20. August
+24. Dezember
+8. August
+23. März
+
+*
+**
+
+1976
+1982
+1981
+1976
+
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
 Erklärung betreffend Anerkennung der Zuständigkeit
 des Ausschusses für Menschenrechte auf Grund des Artikels 41
 Schweiz
 Die Schweiz erklärt auf Grund des Artikels 41, dass sie für einen Zeitraum von fünf
-Jahren (ab dem 18. Juni 1992) die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen
-aus dem Pakt nicht nach.
+Jahren (ab dem 15. Juni 2005)6 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
+Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen aus dem Pakt nicht nach.
 
-Andere Erklärungen und Vorbehalte
-Schweiz6
+Andere Vorbehalte und Erklärungen
+Schweiz7
 Artikel 10 Absatz 2 Buchstabe b:
 Die Trennung zwischen jugendlichen Beschuldigten und Erwachsenen wird nicht
 ausnahmslos gewährleistet.
@@ -1791,6 +1730,18 @@ dem Vorbehalt der Bundesgesetzgebung über die Ausländer, wonach Aufenthaltsund
 Artikel 14 Absatz 1:
 Der Grundsatz der Öffentlichkeit der Verhandlungen ist nicht anwendbar auf Verfahren, die sich auf Streitigkeiten über zivilrechtliche Rechte und Pflichten oder auf
 die Stichhaltigkeit einer strafrechtlichen Anklage beziehen und die nach kantonalen
+6
+7
+
+24
+
+AS 2005 2615
+Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
+
+Bürgerliche und politische Rechte
+
+0.103.2
+
 Gesetzen vor einer Verwaltungsbehörde stattfinden. Der Grundsatz der Öffentlichkeit der Urteilsverkündung ist anwendbar unter Vorbehalt der Bestimmungen der
 kantonalen Gesetze über den Zivil- und Strafprozess, die vorsehen, dass das Urteil
 nicht an einer öffentlichen Verhandlung eröffnet, sondern den Parteien schriftlich
@@ -1800,20 +1751,11 @@ zivilrechtliche Rechte und Pflichten nur, dass eine letztinstanzliche richterlic
 Prüfung der Akte oder Entscheidungen der öffentlichen Gewalt über solche Rechte
 oder Pflichten stattfindet. Unter dem Begriff «letztinstanzliche richterliche Prüfung»
 ist eine auf die Rechtsanwendung beschränkte richterliche Prüfung, die kassatorischer Natur ist, zu verstehen.
+Artikel 14 Absatz 3 Buchstaben d und f:
+...8
 Artikel 14 Absatz 5:
 Vorbehalten bleibt die Bundesgesetzgebung über die Organisation der Rechtspflege
 im Gebiete des Strafrechts, wenn sie im Fall der erstinstanzlichen Beurteilung durch
-
-6
-
-24
-
-Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
-
-Bürgerliche und politische Rechte
-
-0.103.2
-
 das höchste Gericht eine Ausnahme vom Recht vorsieht, einen Schuldspruch oder
 eine Verurteilung von einer höheren Instanz überprüfen zu lassen.
 Artikel 20:
@@ -1825,6 +1767,10 @@ bleiben vorbehalten.
 Artikel 26:
 Die Gleichheit aller Menschen vor dem Gesetz und ihr Anspruch ohne Diskriminierung auf gleichen Schutz durch das Gesetz werden nur in Verbindung mit anderen in
 diesem Pakt enthaltenen Rechten gewährleistet.
+
+8
+
+AS 2003 4080, 2004 1375
 
 25
 
