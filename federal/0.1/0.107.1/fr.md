@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2004-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20040607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20040607-fr-pdf-a.pdf"
+version: "2005-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20050624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20050624-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 24 août 2004)
+(Etat le 2 août 2005)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -36,7 +36,8 @@ les écoles et les hôpitaux,
 prenant acte de l’adoption du Statut de la Cour pénale internationale3, qui inclut en
 particulier parmi les crimes de guerre, dans les conflits armés tant internationaux que
 non internationaux, le fait de procéder à la conscription ou à l’enrôlement d’enfants
-de moins de 15 ans dans les forces armées nationales ou de les faire participer activement à des hostilités,
+de moins de 15 ans dans les forces armées nationales ou de les faire participer
+activement à des hostilités,
 considérant par conséquent que, pour renforcer davantage les droits reconnus dans la
 Convention relative aux droits de l’enfant, il importe d’accroître la protection des
 enfants contre toute implication dans les conflits armés,
@@ -44,9 +45,6 @@ notant que l’art. 1 de la Convention relative aux droits de l’enfant spécif
 sens de ladite Convention, un enfant s’entend de tout être humain âgé de moins de
 18 ans, sauf si la majorité est atteinte plus tôt en vertu de la législation qui lui est
 applicable,
-convaincus que l’adoption d’un protocole facultatif se rapportant à la Convention
-qui relèverait l’âge minimum de l’enrôlement éventuel dans les forces armées et de
-la participation aux hostilités contribuera effectivement à la mise en œuvre du prin-
 
 RO 2002 3579; FF 2001 5977
 1
@@ -62,7 +60,9 @@ RS 0.312.1
 
 Droits de l'homme et libertés fondamentales
 
-cipe selon lequel l’intérêt supérieur de l’enfant doit être une considération primordiale dans toutes les décisions le concernant,
+convaincus que l’adoption d’un protocole facultatif se rapportant à la Convention
+qui relèverait l’âge minimum de l’enrôlement éventuel dans les forces armées et de
+la participation aux hostilités contribuera effectivement à la mise en œuvre du principe selon lequel l’intérêt supérieur de l’enfant doit être une considération primordiale dans toutes les décisions le concernant,
 notant que la vingt-sixième Conférence internationale de la Croix-Rouge et du
 Croissant-Rouge tenue en décembre 1995 a recommandé, notamment, que les parties
 à un conflit prennent toutes les mesures possibles pour éviter que des enfants de
@@ -90,10 +90,6 @@ armés,
 convaincus de la nécessité de renforcer la coopération internationale pour assurer la
 réadaptation physique et psychosociale et la réinsertion sociale des enfants qui sont
 victimes de conflits armés,
-encourageant la participation des communautés et, en particulier, des enfants et des
-enfants victimes, à la diffusion de l’information et aux programmes d’éducation
-concernant l’application du présent Protocole,
-sont convenus de ce qui suit:
 
 4
 5
@@ -107,6 +103,10 @@ Implication d'enfants dans les conflits armés Prot. facultatif à la conv. rela
 
 0.107.1
 
+encourageant la participation des communautés et, en particulier, des enfants et des
+enfants victimes, à la diffusion de l’information et aux programmes d’éducation
+concernant l’application du présent Protocole,
+sont convenus de ce qui suit:
 Art. 1
 Les Etats Parties prennent toutes les mesures possibles dans la pratique pour veiller à
 ce que les membres de leurs forces armées qui n’ont pas atteint l’âge de 18 ans ne
@@ -149,10 +149,6 @@ audit service.
 4. Tout Etat Partie peut, à tout moment, renforcer sa déclaration par voie de notification à cet effet adressée au Secrétaire général de l’Organisation des Nations Unies,
 qui en informe tous les autres Etats Parties. Cette notification prend effet à la date à
 laquelle elle est reçue par le Secrétaire général.
-5. L’obligation de relever l’âge minimum de l’engagement volontaire visée au
-par. 1 du présent article ne s’applique pas aux établissements scolaires placés sous
-l’administration ou le contrôle des forces armées des Etats Parties, conformément
-aux art. 28 et 29 de la Convention relative aux droits de l’enfant.
 
 3
 
@@ -160,6 +156,10 @@ aux art. 28 et 29 de la Convention relative aux droits de l’enfant.
 
 Droits de l'homme et libertés fondamentales
 
+5. L’obligation de relever l’âge minimum de l’engagement volontaire visée au
+par. 1 du présent article ne s’applique pas aux établissements scolaires placés sous
+l’administration ou le contrôle des forces armées des Etats Parties, conformément
+aux art. 28 et 29 de la Convention relative aux droits de l’enfant.
 Art. 4
 1. Les groupes armés qui sont distincts des forces armées d’un Etat ne devraient en
 aucune circonstance enrôler ni utiliser dans les hostilités des personnes âgées de
@@ -177,17 +177,14 @@ Art. 6
 autre – voulues pour assurer l’application et le respect effectifs des dispositions du
 présent Protocole dans les limites de sa compétence.
 2. Les Etats Parties s’engagent à faire largement connaître les principes et dispositions du présent Protocole, aux adultes comme aux enfants, à l’aide de moyens appropriés.
-3. Les Etats Parties prennent toutes les mesures possibles dans la pratique pour veiller à ce que les personnes relevant de leur compétence qui sont enrôlées ou utilisées
-dans des hostilités en violation du présent Protocole soient démobilisées ou de quelque autre manière libérées des obligations militaires. Si nécessaire, les Etats Parties
-accordent à ces personnes toute l’assistance appropriée en vue de leur réadaptation
-physique et psychologique et de leur réinsertion sociale.
+3. Les Etats Parties prennent toutes les mesures possibles dans la pratique pour
+veiller à ce que les personnes relevant de leur compétence qui sont enrôlées ou utilisées dans des hostilités en violation du présent Protocole soient démobilisées ou de
+quelque autre manière libérées des obligations militaires. Si nécessaire, les Etats
+Parties accordent à ces personnes toute l’assistance appropriée en vue de leur réadaptation physique et psychologique et de leur réinsertion sociale.
 Art. 7
 1. Les Etats Parties coopèrent à l’application du présent Protocole, notamment pour
 la prévention de toute activité contraire à ce dernier et pour la réadaptation et la réinsertion sociale des personnes qui sont victimes d’actes contraires au présent Protocole, y compris par une coopération technique et une assistance financière. Cette
 assistance et cette coopération se feront en consultation avec les Etats Parties concernés et les organisations internationales compétentes.
-2. Les Etats Parties qui sont en mesure de le faire fournissent cette assistance par
-l’entremise des programmes multilatéraux, bilatéraux ou autres déjà en place ou, le
-cas échéant, dans le cadre d’un fonds de contributions volontaires constitué conformément aux règles établies par l’Assemblée générale.
 
 4
 
@@ -195,6 +192,9 @@ Implication d'enfants dans les conflits armés Prot. facultatif à la conv. rela
 
 0.107.1
 
+2. Les Etats Parties qui sont en mesure de le faire fournissent cette assistance par
+l’entremise des programmes multilatéraux, bilatéraux ou autres déjà en place ou, le
+cas échéant, dans le cadre d’un fonds de contributions volontaires constitué conformément aux règles établies par l’Assemblée générale.
 Art. 8
 1. Chaque Etat Partie présente, dans les deux années qui suivent l’entrée en vigueur
 du présent Protocole en ce qui le concerne, un rapport au Comité des droits de
@@ -202,7 +202,9 @@ l’enfant contenant des renseignements détaillés sur les mesures qu’il a pr
 donner effet aux dispositions du présent Protocole, notamment celles concernant la
 participation et l’enrôlement.
 2. Après la présentation du rapport détaillé, chaque Etat Partie inclut dans les rapports qu’il présente au Comité des droits de l’enfant, conformément à l’art. 44 de la
-Convention, tout complément d’information concernant l’application du présent Protocole. Les autres Etats Parties au Protocole présentent un rapport tous les cinq ans.
+Convention, tout complément d’information concernant l’application du présent
+Protocole. Les autres Etats Parties au Protocole présentent un rapport tous les cinq
+ans.
 3. Le Comité des droits de l’enfant peut demander aux Etats Parties un complément
 d’information concernant l’application du présent Protocole.
 Art. 9
@@ -223,17 +225,17 @@ Art. 11
 notification écrite adressée au Secrétaire général de l’Organisation des Nations
 Unies, qui en informera les autres Etats Parties à la Convention et tous les Etats qui
 ont signé la Convention. La dénonciation prendra effet un an après la date à laquelle
-le Secrétaire général en aura reçu notification. Toutefois, si à l’expiration de ce délai
-d’un an, l’Etat Partie auteur de la dénonciation est engagé dans un conflit armé,
-celle-ci ne prendra pas effet avant la fin dudit conflit.
-2. Cette dénonciation ne saurait dégager l’Etat Partie de ses obligations en vertu du
-présent Protocole à raison de tout acte accompli avant la date à laquelle la dénonciation prend effet, pas plus qu’elle ne compromet en quelque manière que ce soit la
 5
 
 0.107.1
 
 Droits de l'homme et libertés fondamentales
 
+le Secrétaire général en aura reçu notification. Toutefois, si à l’expiration de ce délai
+d’un an, l’Etat Partie auteur de la dénonciation est engagé dans un conflit armé,
+celle-ci ne prendra pas effet avant la fin dudit conflit.
+2. Cette dénonciation ne saurait dégager l’Etat Partie de ses obligations en vertu du
+présent Protocole à raison de tout acte accompli avant la date à laquelle la dénonciation prend effet, pas plus qu’elle ne compromet en quelque manière que ce soit la
 poursuite de l’examen de toute question dont le Comité serait saisi avant la date de
 prise d’effet de la dénonciation.
 Art. 12
@@ -245,8 +247,9 @@ l’examen de la proposition et de sa mise aux voix. Si, dans les quatre mois qu
 amendement adopté par la majorité des Etats Parties présents et votants à la conférence est soumis à l’Assemblée générale pour approbation.
 2. Tout amendement adopté conformément aux dispositions du par. 1 du présent
 article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des Nations Unies et accepté par une majorité des deux tiers des Etats Parties.
-3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats Parties qui l’ont accepté, les autres Etats Parties demeurant liés par les dispositions du
-présent Protocole et par tous amendements antérieurs acceptés par eux.
+3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats
+Parties qui l’ont accepté, les autres Etats Parties demeurant liés par les dispositions
+du présent Protocole et par tous amendements antérieurs acceptés par eux.
 Art. 13
 1. Le présent Protocole, dont les textes anglais, arabe, chinois, espagnol, français et
 russe font également foi, sera déposé aux archives de l’Organisation des Nations
@@ -254,7 +257,6 @@ Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies fera parvenir une copie
 certifiée conforme du présent Protocole à tous les Etats Parties à la Convention et à
 tous les Etats qui ont signé la Convention.
-
 (Suivent les signatures)
 
 6
@@ -263,32 +265,44 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d’application du protocole le 7 juin 2004
+Champ d’application le 24 juin 2005
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan*
+Allemagne*
 Andorre*
 Argentine*
 Autriche*
 Azerbaïdjan*
+Bahreïn*
 Bangladesh*
 Belgique* a
 Belize*
+Bénin*
+Bolivie*
 Bosnie et Herzégovine*
+Botswana*
 Brésil*
 Bulgarie*
+Cambodge*
 Canada*
 Cap-Vert*
 Chili*
-Congo (Kinshasa)*
+Colombie*
+Congo (Kinshasa) *
+Corée (Sud) *
 Costa Rica*
 Croatie*
-Danemark* b
+Danemark*
+Groenland
+Iles Féroé
 Dominique*
 El Salvador*
+Equateur*
+Erythrée*
 Espagne*
 Etats-Unis*
 Finlande*
@@ -299,39 +313,39 @@ Honduras*
 Irlande*
 Islande*
 Italie*
-Jamaïque*
-Kazakhstan*
-Kenya*
-Kirghizistan*
-Lesotho*
-Lituanie*
-Macédoine*
-Mali*
-Malte*
-Maroc*
-Mexique*
-Moldova*
 
 24 septembre
+13 décembre
 30 avril
 10 septembre
 1er février
 3 juillet
+21 septembre
 6 septembre
 6 mai
 1er décembre
+31 janvier
+22 décembre
 10 octobre
+4 octobre
 27 janvier
 12 février
+16 juillet
 7 juillet
 10 mai
 31 juillet
+25 mai
 11 novembre
+24 septembre
 24 janvier
 13 mai
 27 août
+23 octobre
+23 octobre
 20 septembre
 18 avril
+7 juin
+16 février
 8 mars
 23 décembre
 10 avril
@@ -342,84 +356,84 @@ Moldova*
 18 novembre
 1er octobre
 9 mai
-9 mai
-10 avril
-28 janvier
-13 août
-24 septembre
-20 février
-12 janvier
-16 mai
-9 mai
-22 mai
-15 mars
-7 avril
 
 Entrée en vigueur
 
 2003 A
+2004
 2001
 2002
 2002
 2002
+2004 A
 2000
 2002
 2003
+2005
+2004 A
 2003
 2004
+2004
 2002
+2004
 2000
 2002 A
 2003
+2005
 2001
-2003
-2002
-2002
-2002 A
-2002
-2002
-2002
-2002
-2003
-2003
-2002
-2002 A
-2002
-2001
-2002
-2002
-2003
-2002
-2003 A
-2003
-2003
 2004
-2002
-2002
+2003
 2002
 2002
 2004
+2004
+2002 A
+2002
+2004
+2005 A
+2002
+2002
+2002
+2003
+2003
+2002
+2002 A
+2002
+2001
+2002
 
 24 octobre
+13 janvier
 12 février
 10 octobre
 12 février
 3 août
+21 octobre
 12 février
 6 juin
 1er janvier
+28 février
+22 janvier
 10 novembre
+4 novembre
 26 février
 12 mars
+16 août
 12 février
 10 juin
 31 août
+25 juin
 12 février
+24 octobre
 24 février
 13 juin
 27 septembre
+23 novembre
+23 novembre
 20 octobre
 18 mai
+7 juillet
+16 mars
 8 avril
 23 janvier
 10 mai
@@ -430,61 +444,49 @@ Entrée en vigueur
 18 décembre
 12 février
 9 juin
-9 juin
-10 mai
-12 février
-13 septembre
-24 octobre
-20 mars
-12 février
-16 juin
-9 juin
-22 juin
-15 avril
-7 mai
 
 2003
-2002
-2002
-2002
-2002
-2002
-2002
-2004
-2003
-2004
-2002
-2002
-2002
-2003
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2003
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2003
-2003
-2003
-2004
+2005
 2002
 2002
 2002
 2002
 2004
+2002
+2002
+2004
+2005
+2005
+2003
+2004
+2004
+2002
+2004
+2002
+2002
+2003
+2005
+2002
+2004
+2003
+2002
+2002
+2004
+2004
+2002
+2002
+2004
+2005
+2002
+2003
+2002
+2003
+2003
+2002
+2002
+2002
+2002
+2002
 7
 
 0.107.1
@@ -496,15 +498,39 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jamaïque*
+Japon*
+Kazakhstan*
+Kenya*
+Kirghizistan*
+Koweït*
+Lesotho*
+Libye*
+Liechtenstein*
+Lituanie*
+Luxembourg*
+Macédoine*
+Madagascar*
+Maldives*
+Mali*
+Malte*
+Maroc*
+Mexique*
+Moldova*
 Monaco*
+Mongolie*
+Mozambique*
 Namibie*
+Nicaragua*
 Norvège*
-Nouvelle-Zélande* c
+Nouvelle-Zélande* b
+Oman*
 Ouganda*
 Panama*
 Paraguay*
 Pérou*
 Philippines*
+Pologne*
 Portugal*
 Qatar*
 République tchèque*
@@ -515,27 +541,42 @@ Saint-Siège*
 Sénégal*
 Serbie-et-Monténégro*
 Sierra Leone*
+Slovénie*
 Sri Lanka*
-Suède*
-Suisse*
-Syrie*
-Tadjikistan*
-Tchad*
-Tunisie*
-Turquie*
-Uruguay*
-Venezuela*
-Vietnam*
 
+9 mai
+2 août
+10 avril
+28 janvier
+13 août
+26 août
+24 septembre
+29 octobre
+4 février
+20 février
+4 août
+12 janvier
+22 septembre
+29 décembre
+16 mai
+9 mai
+22 mai
+15 mars
+7 avril
 13 novembre
+6 octobre
+19 octobre
 16 avril
+17 mars
 23 septembre
 12 novembre
+17 septembre
 6 mai
 8 août
 27 septembre
 8 mai
 26 août
+7 avril
 19 août
 25 juillet
 30 novembre
@@ -546,68 +587,92 @@ Vietnam*
 3 mars
 31 janvier
 15 mai
-8 septembre
-20 février
-26 juin
-17 octobre
-5 août
-28 août
-2 janvier
-4 mai
-9 septembre
 23 septembre
-20 décembre
-
-*
-
-a
-b
-c
+8 septembre
 
 8
 
 Entrée en vigueur
 
-2001
 2002
-2003
-2001
-2002 A
-2001
-2002
-2002
-2003
-2003
-2002 A
-2001
-2001
-2003
-2002 A
-2001
 2004
-2003
-2002
-2000
 2003
 2002
 2003 A
-2002 A
-2002
+2004 A
+2003
+2004 A
+2005
 2003
 2004
-2003
+2004
+2004
+2004
+2002
+2002
+2002
+2002
+2004
+2001
+2004
+2004 A
+2002
+2005 A
 2003
 2001
+2004 A
+2002 A
+2001
+2002
+2002
+2003
+2005
+2003
+2002 A
+2001
+2001
+2003
+2002 A
+2001
+2004
+2003
+2002
+2004
+2000
 
+9 juin
+2 septembre
+10 mai
 12 février
+13 septembre
+26 septembre
+24 octobre
+28 novembre
+4 mars
+20 mars
+4 septembre
+12 février
+22 octobre
+29 janvier
+16 juin
+9 juin
+22 juin
+15 avril
+7 mai
+12 février
+6 novembre
+19 novembre
 16 mai
+17 avril
 23 octobre
 12 février
+17 octobre
 6 juin
 12 février
 27 octobre
 8 juin
 26 septembre
+7 mai
 19 septembre
 25 août
 12 février
@@ -618,62 +683,149 @@ Entrée en vigueur
 3 avril
 28 février
 5 juin
+23 octobre
 12 février
+
+2002
+2004
+2003
+2002
+2003
+2004
+2003
+2004
+2005
+2003
+2004
+2004
+2004
+2005
+2002
+2002
+2002
+2002
+2004
+2002
+2004
+2004
+2002
+2005
+2003
+2002
+2004
+2002
+2002
+2002
+2002
+2003
+2005
+2003
+2002
+2002
+2002
+2003
+2002
+2002
+2004
+2003
+2002
+2004
+2002
+
+0.107.1
+
+Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suède*
+Suisse*
+Syrie*
+Tadjikistan*
+Tanzanie*
+Tchad*
+Timor-Leste*
+Tunisie*
+Turkménistan*
+Turquie*
+Uruguay*
+Venezuela*
+Vietnam*
+
+20 février
+26 juin
+17 octobre
+5 août
+11 novembre
+28 août
+2 août
+2 janvier
+29 avril
+4 mai
+9 septembre
+23 septembre
+20 décembre
+
+*
+
+a
+b
+
+Entrée en vigueur
+
+2003
+2002
+2003 A
+2002 A
+2004 A
+2002
+2004 A
+2003
+2005 A
+2004
+2003
+2003
+2001
+
 20 mars
 26 juillet
 17 novembre
 5 septembre
+11 décembre
 28 septembre
+2 septembre
 2 février
+29 mai
 4 juin
 9 octobre
 23 octobre
 12 février
 
-2002
+2003
 2002
 2003
 2002
-2002
-2002
-2002
-2002
-2003
-2003
-2002
-2002
-2002
-2003
-2002
+2004
 2002
 2004
 2003
-2002
-2002
-2003
-2002
-2003
-2002
-2002
-2003
+2005
 2004
 2003
 2003
 2002
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
-Le Protocole ne s'applique pas aux îles Féroé et au Groenland.
 La présente acceptation ne s'appliquera aux Tokélaou que lorsque le Gouvernement néozélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
-
-Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
-
-0.107.1
 
 Réserves et déclarations
 Suisse6
