@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2004-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20040607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20040607-de-pdf-a.pdf"
+version: "2005-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20050624/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20050624-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 24. August 2004)
+(Stand am 2. August 2005)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -30,7 +30,7 @@ Rechte des Kindes3, in der die allgemeine Entschlossenheit zum Ausdruck kommt,
 auf die Förderung und den Schutz der Rechte des Kindes hinzuwirken,
 erneut bekräftigend, dass die Rechte des Kindes eines besonderen Schutzes bedürfen, und dazu aufrufend, die Situation der Kinder ohne jeden Unterschied stetig zu
 verbessern und ihre Entwicklung und Erziehung in Frieden und Sicherheit zu ermöglichen,
-beunruhigt über die schädlichen und weitreichenden Auswirkungen bewaffneter
+beunruhigt über die schädlichen und weit reichenden Auswirkungen bewaffneter
 Konflikte auf Kinder und über die langfristigen Folgen, die diese auf die Erhaltung
 des Friedens sowie auf die dauerhafte Sicherheit und Entwicklung haben,
 unter Verurteilung der Tatsache, dass Kinder in bewaffneten Konflikten zu Zielen
@@ -289,27 +289,38 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Protokolls am 7. Juni 2004
+Geltungsbereich am 24. Juni 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
 Afghanistan*
 Andorra*
 Argentinien*
 Aserbaidschan*
+Bahrain*
 Bangladesch*
 Belgien* a
 Belize*
+Benin*
+Bolivien*
 Bosnien und Herzegowina*
+Botsuana*
 Brasilien*
 Bulgarien*
 Chile*
 Costa Rica*
+Dänemark*
+Färöer
+Grönland
+Deutschland*
 Dominica*
-Dänemark* b
+Ecuador*
 El Salvador*
+Eritrea*
 Finnland*
 Frankreich*
 Griechenland*
@@ -320,199 +331,167 @@ Irland*
 Island*
 Italien*
 Jamaika*
+Japan*
+Kambodscha*
 Kanada*
 Kap Verde*
 Kasachstan*
 Katar*
 Kenia*
 Kirgisistan*
-Kongo (Kinshasa)*
-Kroatien*
-Lesotho*
-Litauen*
-Mali*
-Malta*
-Marokko*
-Mazedonien*
-Mexiko*
-Moldau*
-Monaco*
 
-24. September
+24. September 2003 B
 30. April
-10. September
+2001
+10. September 2002
 3. Juli
-6. September
+2002
+21. September 2004 B
+6. September 2000
 6. Mai
-1. Dezember
+2002
+1. Dezember 2003
+31. Januar
+2005
+22. Dezember 2004 B
 10. Oktober
+2003
+4. Oktober
+2004
 27. Januar
+2004
 12. Februar
+2002
 31. Juli
+2003
 24. Januar
-20. September
+2003
 27. August
+2002
+23. Oktober
+2004
+23. Oktober
+2004
+13. Dezember 2004
+20. September 2002 B
+7. Juni
+2004
 18. April
+2002
+16. Februar
+2005 B
 10. April
+2002
 5. Februar
+2003
 22. Oktober
+2003
 9. Mai
+2002
 24. Oktober
+2001
 14. August
-18. November
+2002 B
+18. November 2002
 1. Oktober
+2001
 9. Mai
+2002
 9. Mai
+2002
+2. August
+2004
+16. Juli
+2004
 7. Juli
+2000
 10. Mai
+2002 B
 10. April
+2003
 25. Juli
+2002 B
 28. Januar
+2002
 13. August
-11. November
-13. Mai
-24. September
-20. Februar
-16. Mai
-9. Mai
-22. Mai
-12. Januar
-15. März
-7. April
-13. November
+2003 B
+
+24. Oktober
+2003
+12. Februar
+2002
+10. Oktober
+2002
+3. August
+2002
+21. Oktober
+2004
+12. Februar
+2002
+6. Juni
+2002
+1. Januar
+2004
+28. Februar
+2005
+22. Januar
+2005
+10. November 2003
+4. November 2004
+26. Februar
+2004
+12. März
+2002
+31. August
+2003
+24. Februar
+2003
+27. September 2002
+23. November 2004
+23. November 2004
+13. Januar
+2005
+20. Oktober
+2002
+7. Juli
+2004
+18. Mai
+2002
+16. März
+2005
+10. Mai
+2002
+5. März
+2003
+22. November 2003
+9. Juni
+2002
+12. Februar
+2002
+14. September 2002
+18. Dezember 2002
+12. Februar
+2002
+9. Juni
+2002
+9. Juni
+2002
+2. September 2004
+16. August
+2004
+12. Februar
+2002
+10. Juni
+2002
+10. Mai
+2003
+25. August
+2002
+12. Februar
+2002
+13. September 2003
 
 8
-
-In-Kraft-Treten
-
-2003 B
-2001
-2002
-2002
-2000
-2002
-2003
-2003
-2004
-2002
-2003
-2003
-2002 B
-2002
-2002
-2002
-2003
-2003
-2002
-2001
-2002 B
-2002
-2001
-2002
-2002
-2000
-2002 B
-2003
-2002 B
-2002
-2003 B
-2001
-2002
-2003
-2003
-2002
-2002
-2002
-2004
-2002
-2004
-2001
-
-24. Oktober
-12. Februar
-10. Oktober
-3. August
-12. Februar
-6. Juni
-1. Januar
-10. November
-26. Februar
-12. März
-31. August
-24. Februar
-20. Oktober
-27. September
-18. Mai
-10. Mai
-5. März
-22. November
-9. Juni
-12. Februar
-14. September
-18. Dezember
-12. Februar
-9. Juni
-9. Juni
-12. Februar
-10. Juni
-10. Mai
-25. August
-12. Februar
-13. September
-12. Februar
-13. Juni
-24. Oktober
-20. März
-16. Juni
-9. Juni
-22. Juni
-12. Februar
-15. April
-7. Mai
-12. Februar
-
-2003
-2002
-2002
-2002
-2002
-2002
-2004
-2003
-2004
-2002
-2003
-2003
-2002
-2002
-2002
-2002
-2003
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2003
-2002
-2002
-2003
-2003
-2002
-2002
-2002
-2004
-2002
-2004
-2002
 
 0.107.1
 
@@ -524,14 +503,40 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Kolumbien*
+Kongo (Kinshasa)*
+Korea (Süd-)*
+Kroatien*
+Kuwait*
+Lesotho*
+Libyen*
+Liechtenstein*
+Litauen*
+Luxemburg*
+Madagaskar*
+Malediven*
+Mali*
+Malta*
+Marokko*
+Mazedonien*
+Mexiko*
+Moldau*
+Monaco*
+Mongolei*
+Mosambik*
 Namibia*
-Neuseeland* c
+Neuseeland* b
+Nicaragua*
 Norwegen*
+Oman*
 Österreich*
 Panama*
 Paraguay*
 Peru*
-Philippinen
+Philippinen*
+Polen*
 Portugal*
 Ruanda*
 Rumänien*
@@ -540,163 +545,251 @@ Schweiz*
 Senegal*
 Serbien und Montenegro*
 Sierra Leone*
+Slowenien*
 Spanien*
 Sri Lanka*
 Syrien*
-Tadschikistan*
-Tschad*
-Tschechische Republik*
-Tunesien*
-Türkei*
-Uganda*
-Uruguay*
-Venezuela
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam*
 
-16. April
-12. November
-23. September
-1. Februar
-8. August
-27. September
-8. Mai
+25. Mai
+2005
+11. November 2001
+24. September 2004
+13. Mai
+2002
 26. August
-19. August
-23. April
-10. November
+2004 B
+24. September 2003
+29. Oktober
+2004 B
+4. Februar
+2005
 20. Februar
-26. Juni
-3. März
-31. Januar
-15. Mai
-8. März
-8. September
-17. Oktober
-5. August
-28. August
-30. November
-2. Januar
-4. Mai
-6. Mai
-9. September
-23. September
-23. Dezember
-24. Juni
-20. Dezember
-
-In-Kraft-Treten
-
-2002
-2001
 2003
-2002
-2001
-2002
-2002
-2003
-2003
-2002 B
-2001
-2003
-2002
+4. August
 2004
-2003
-2002
-2002
-2000
-2003 B
-2002 B
-2002
-2001
-2003
-2004
-2002 B
-2003
-2003
-2002
-2003
-2001
-
+22. September 2004
+29. Dezember 2004
 16. Mai
+2002
+9. Mai
+2002
+22. Mai
+2002
+12. Januar
+2004
+15. März
+2002
+7. April
+2004
+13. November 2001
+6. Oktober
+2004
+19. Oktober
+2004 B
+16. April
+2002
+12. November 2001
+17. März
+2005 B
+23. September 2003
+17. September 2004 B
+1. Februar
+2002
+8. August
+2001
+27. September 2002
+8. Mai
+2002
+26. August
+2003
+7. April
+2005
+19. August
+2003
+23. April
+2002 B
+10. November 2001
+20. Februar
+2003
+26. Juni
+2002
+3. März
+2004
+31. Januar
+2003
+15. Mai
+2002
+23. September 2004
+8. März
+2002
+8. September 2000
+17. Oktober
+2003 B
+
+25. Juni
+2005
 12. Februar
-23. Oktober
-12. Februar
-12. Februar
-27. Oktober
-8. Juni
-26. September
-19. September
-23. Mai
-12. Februar
+2002
+24. Oktober
+2004
+13. Juni
+2002
+26. September 2004
+24. Oktober
+2003
+28. November 2004
+4. März
+2005
 20. März
-26. Juli
-3. April
-28. Februar
-5. Juni
-8. April
+2003
+4. September 2004
+22. Oktober
+2004
+29. Januar
+2005
+16. Juni
+2002
+9. Juni
+2002
+22. Juni
+2002
 12. Februar
-17. November
-5. September
-28. September
+2004
+15. April
+2002
+7. Mai
+2004
 12. Februar
-2. Februar
-4. Juni
-6. Juni
-9. Oktober
+2002
+6. November 2004
+19. November 2004
+16. Mai
+2002
+12. Februar
+2002
+17. April
+2005
 23. Oktober
-23. Januar
-24. Juli
+2003
+17. Oktober
+2004
 12. Februar
-
 2002
+12. Februar
 2002
+27. Oktober
+2002
+8. Juni
+2002
+26. September 2003
+7. Mai
+2005
+19. September 2003
+23. Mai
+2002
+12. Februar
+2002
+20. März
 2003
+26. Juli
 2002
-2002
-2002
-2002
-2003
-2003
-2002
-2002
-2003
-2002
+3. April
 2004
+28. Februar
 2003
+5. Juni
 2002
-2002
-2002
-2003
-2002
-2002
-2002
-2003
+23. Oktober
 2004
+8. April
 2002
-2003
-2003
-2003
-2003
+12. Februar
 2002
-
-*
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der
-Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft.
-b Das Protokoll gilt nicht für die Färöer-Inseln und für Grönland.
-c Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
-beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
-
+17. November 2003
 9
 
 0.107.1
 
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Tadschikistan*
+Tansania*
+Timor-Leste*
+Tschad*
+Tschechische Republik*
+Tunesien*
+Türkei*
+Turkmenistan*
+Uganda*
+Uruguay*
+Venezuela*
+Vereinigtes Königreich*
+Vereinigte Staaten*
+Vietnam*
+
+5. August
+2002 B
+11. November 2004 B
+2. August
+2004 B
+28. August
+2002
+30. November 2001
+2. Januar
+2003
+4. Mai
+2004
+29. April
+2005 B
+6. Mai
+2002 B
+9. September 2003
+23. September 2003
+24. Juni
+2003
+23. Dezember 2002
+20. Dezember 2001
+
+5. September 2002
+11. Dezember 2004
+2. September 2004
+28. September 2002
+12. Februar
+2002
+2. Februar
+2003
+4. Juni
+2004
+29. Mai
+2005
+6. Juni
+2002
+9. Oktober
+2003
+23. Oktober
+2003
+24. Juli
+2003
+23. Januar
+2003
+12. Februar
+2002
+
+* Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der
+Belgischen Regierung: http://www.diplobel.fgov.be/fr/treaties/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft.
+b Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
+beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
 
 Vorbehalte und Erklärungen
 Schweiz8
