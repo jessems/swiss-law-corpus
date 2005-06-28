@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2001-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20010628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20010628-de-pdf-a.pdf"
+version: "2005-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20050629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20050629-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 0.822.724.4
 
-Übereinkommen 144
+Übereinkommen Nr. 144
 über dreigliedrige Beratungen zur Förderung
 der Durchführung internationaler Arbeitsnormen
 Abgeschlossen in Genf am 21. Juni 1976
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 17. Juni 2003)
+(Stand am 6. September 2005)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -31,9 +31,8 @@ Verweist auf die Bestimmungen bestehender internationaler Arbeitsübereinkommen
 und Empfehlungen – insbesondere das Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes3, 1948, das Übereinkommen über das
 Vereinigungsrecht und das Recht zu Kollektivverhandlungen4, 1949, und die Empfehlung betreffend die Beratung in einzelnen Wirtschaftszweigen und im gesamtstaatlichen Rahmen, 1960 –, worin das Recht der Arbeitgeber und der Arbeitnehmer
 auf die Bildung freier und unabhängiger Verbände bekräftigt wird und Massnahmen
-zur Förderung wirksamer Beratungen auf nationaler Ebene zwischen den Staatsorganen und den Verbänden der Arbeitgeber und der Arbeitnehmer gefordert werden, sowie auf die Bestimmungen zahlreicher internationaler Arbeitsübereinkommen
-und Empfehlungen, in denen die Anhörung der Verbände der Arbeitgeber und der
-Arbeitnehmer zu Massnahmen für deren Durchführung vorgesehen ist;
+zur Förderung wirksamer Beratungen auf nationaler Ebene zwischen den Staatsorganen und den Verbänden der Arbeitgeber und der Arbeitnehmer gefordert werden, sowie auf die Bestimmungen zahlreicher internationaler Arbeitsübereinkommen und Empfehlungen, in denen die Anhörung der Verbände der Arbeitgeber und
+der Arbeitnehmer zu Massnahmen für deren Durchführung vorgesehen ist;
 Hat den vierten Gegenstand ihrer Tagesordnung unter dem Titel «Schaffung dreigliedriger Einrichtungen und Verfahren zur Förderung der Durchführung internationaler Arbeitsnormen» geprüft und beschlossen, verschiedene Anträge anzunehmen
 betreffend dreigliedrige Beratungen zur Förderung der Durchführung internationaler
 Arbeitsnormen, und
@@ -77,8 +76,9 @@ solche Verbände bestehen, frei auszuwählen.
 Art. 4
 1. Die zuständige Stelle ist für die verwaltungsmässige Unterstützung der in diesem
 Übereinkommen vorgesehenen Verfahren verantwortlich.
-2. Zwischen der zuständigen Stelle und den massgebenden Verbänden, soweit solche Verbände bestehen, sind geeignete Vereinbarungen zur Finanzierung einer gegebenenfalls erforderlichen Schulung der an diesen Verfahren beteiligten Personen
-zu treffen.
+2. Zwischen der zuständigen Stelle und den massgebenden Verbänden, soweit
+solche Verbände bestehen, sind geeignete Vereinbarungen zur Finanzierung einer
+gegebenenfalls erforderlichen Schulung der an diesen Verfahren beteiligten Personen zu treffen.
 Art. 5
 1. Ziel der in diesem Übereinkommen vorgesehenen Verfahren sind Beratungen
 über
@@ -133,8 +133,9 @@ durch den Generaldirektor eingetragen worden sind.
 der Eintragung seiner Ratifikation in Kraft.
 Art. 9
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf
-von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes kündigen. Die Kündigung wird von diesem eingetragen. Ihre Wirkung tritt erst ein Jahr
-nach der Eintragung ein.
+von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes
+kündigen. Die Kündigung wird von diesem eingetragen. Ihre Wirkung tritt erst ein
+Jahr nach der Eintragung ein.
 5
 
 SR 0.820.1
@@ -153,8 +154,8 @@ dieses Übereinkommen jeweils nach Ablauf eines Zeitraumes von zehn Jahren nach
 Massgabe dieses Artikels kündigen.
 Art. 10
 1. Der Generaldirektor des Internationalen Arbeitsamtes gibt allen Mitgliedern der
-Internationalen Arbeitsorganisation Kenntnis von der Eintragung aller Ratifikationen und Kündigungen, die ihm von den Mitgliedern der Organisation mitgeteilt
-werden.
+Internationalen Arbeitsorganisation Kenntnis von der Eintragung aller Ratifikationen
+und Kündigungen, die ihm von den Mitgliedern der Organisation mitgeteilt werden.
 2. Der Generaldirektor wird die Mitglieder der Organisation, wenn er ihnen von der
 Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf den
 Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
@@ -163,18 +164,11 @@ Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsek
 Vereinten Nationen6 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 12
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses
-Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder
-teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 13
 1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
 Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
 nichts anderes vor, so gelten folgende Bestimmungen:
-
-6
-
-4
-
 a)
 
 die Ratifikation des neu gefassten Übereinkommens durch ein Mitglied
@@ -186,6 +180,13 @@ b)
 vom Zeitpunkt des Inkrafttretens des neu gefassten Übereinkommens an
 kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert werden.
 
+2. Indessen bleibt das vorliegende Übereinkommen nach Form und Inhalt jedenfalls
+in Kraft für die Mitglieder, die dieses, aber nicht das neu gefasste Übereinkommen
+ratifiziert haben.
+6
+
+4
+
 SR 0.120
 
 Dreigliedrige Beratungen zur Förderung der Durchführung
@@ -193,9 +194,6 @@ internationaler Arbeitsnormen
 
 0.822.724.4
 
-2. Indessen bleibt das vorliegende Übereinkommen nach Form und Inhalt jedenfalls
-in Kraft für die Mitglieder, die dieses, aber nicht das neu gefasste Übereinkommen
-ratifiziert haben.
 Art. 14
 Der französische und der englische Wortlaut dieses Übereinkommens sind in
 gleicher Weise massgebend.
@@ -208,7 +206,7 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich des Übereinkommens am 6. März 2003
+Geltungsbereich am 29. Juni 2005
 Vertragsstaaten
 
 Ratifikation
@@ -230,7 +228,7 @@ Belarus
 Belgien
 Belize
 Benin
-Botswana
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
@@ -245,6 +243,7 @@ Dänemark*
 Deutschland
 Dominica
 Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Estland
@@ -258,8 +257,6 @@ Martiniqueb
 Neukaledonienb
 Réunionb
 St. Pierre und Miquelonb
-Gabun
-Grenada
 
 25. März
 1982
@@ -313,6 +310,8 @@ Grenada
 2002
 15. Juni
 1999
+28. Februar
+2005
 23. November 1979
 15. Juni
 1995
@@ -338,9 +337,6 @@ Grenada
 1982
 8. Juni
 1982
-6. Dezember 1988
-25. Oktober
-1994
 
 25. März
 1983
@@ -361,7 +357,8 @@ Grenada
 6. April
 1984
 15. September 1994
-29. Oktober 1983
+29. Oktober
+1983
 6. März
 2001
 11. Juni
@@ -373,7 +370,8 @@ Grenada
 1999
 25. Juli
 2002
-10. Oktober 1998
+10. Oktober
+1998
 29. Juli
 1993
 2. November 1991
@@ -392,6 +390,8 @@ Grenada
 2003
 15. Juni
 2000
+28. Februar
+2006
 23. November 1980
 15. Juni
 1996
@@ -399,7 +399,8 @@ Grenada
 1995
 18. Mai
 1999
-2. Oktober 1979
+2. Oktober
+1979
 8. Juni
 1983
 8. Juni
@@ -416,8 +417,6 @@ Grenada
 1983
 8. Juni
 1983
-6. Dezember 1989
-25. Oktober 1995
 
 6
 
@@ -434,6 +433,8 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Gabun
+Grenada
 Griechenland
 Guatemala
 Guinea
@@ -447,6 +448,7 @@ Italien
 Jamaika
 Japan
 Jemen
+Jordanien
 Kasachstan
 Kenia
 Kolumbien
@@ -456,6 +458,7 @@ Korea (Süd-)
 Kuwait
 Lesotho
 Lettland
+Liberia
 Litauen
 Madagaskar
 Malawi
@@ -473,12 +476,10 @@ Niederlande
 Aruba
 Nigeria
 Norwegen
-Österreich
-Pakistan
-Philippinen
-Polen
-Portugal
 
+6. Dezember 1988
+25. Oktober
+1994
 28. August
 1981
 13. Juni
@@ -504,6 +505,8 @@ Portugal
 2002
 15. Juni
 2000
+5. August
+2003
 13. Dezember 2000
 6. Juni
 1990
@@ -518,6 +521,8 @@ Portugal
 1998
 25. Juli
 1994
+25. März
+2003
 26. September 1994
 22. April
 1997
@@ -550,38 +555,37 @@ Portugal
 1994
 9. August
 1977
-2. März
-1979
-25. Oktober
-1994
-10. Juni
-1991
-15. März
-1993
-9. Januar
-1981
 
+6. Dezember 1989
+25. Oktober
+1995
 28. August
 1982
 13. Juni
 1990
-16. Oktober 1996
+16. Oktober
+1996
 10. Januar
 1983
 27. Februar
 1979
-17. Oktober 1991
+17. Oktober
+1991
 11. September 1979
 22. Juni
 1980
 30. Juni
 1982
-18. Oktober 1980
-23. Oktober 1997
+18. Oktober
+1980
+23. Oktober
+1997
 14. Juni
 2003
 15. Juni
 2001
+5. August
+2004
 13. Dezember 2001
 6. Juni
 1991
@@ -596,10 +600,13 @@ Portugal
 1999
 25. Juli
 1995
+25. März
+2004
 26. September 1995
 22. April
 1998
-1. Oktober 1987
+1. Oktober
+1987
 14. Juni
 2003
 14. Juni
@@ -617,7 +624,8 @@ Portugal
 1996
 5. Juni
 1988
-1. Oktober 1982
+1. Oktober
+1982
 27. Juli
 1979
 6. August
@@ -626,15 +634,6 @@ Portugal
 1995
 9. August
 1978
-2. März
-1980
-25. Oktober 1995
-10. Juni
-1992
-15. März
-1994
-9. Januar
-1982
 7
 
 0.822.724.4
@@ -649,18 +648,27 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Österreich
+Pakistan
+Peru
+Philippinen
+Polen
+Portugal
 Rumänien
 Sambia
 San Marino
-Sao Tome und Principe
+São Tomé und Príncipe
 Schweden
 Schweiz
+Senegal
+Serbien und Montenegro
 Sierra Leone
 Simbabwe
 Slowakei
 Spanien
 Sri Lanka
 St. Kitts und Nevis
+Südafrika
 Suriname
 Swasiland
 Syrien
@@ -683,9 +691,18 @@ Marianenb
 Guamb
 Pazifik-Inseln unter amerikanischer Verwaltungb
 Puerto Ricob
-Vereinigtes Königreich
-Zypern
 
+2. März
+1979
+25. Oktober
+1994
+8. November 2004
+10. Juni
+1991
+15. März
+1993
+9. Januar
+1981
 9. Dezember 1992
 4. Dezember 1978
 23. Mai
@@ -696,6 +713,9 @@ Zypern
 1977
 28. Juni
 2000
+19. November 2004
+13. Mai
+2005
 21. Januar
 1985
 14. Dezember 1989
@@ -707,6 +727,8 @@ Zypern
 1994
 12. Oktober
 2000
+18. Februar
+2003
 16. November 1979
 5. Juni
 1981
@@ -740,6 +762,17 @@ Zypern
 28. Februar
 1989
 
+2. März
+1980
+25. Oktober
+1995
+8. November 2005
+10. Juni
+1992
+15. März
+1994
+9. Januar
+1982
 9. Dezember 1993
 4. Dezember 1979
 23. Mai
@@ -750,6 +783,9 @@ Zypern
 1978
 28. Juni
 2001
+19. November 2005
+13. Mai
+2006
 21. Januar
 1986
 14. Dezember 1990
@@ -759,7 +795,10 @@ Zypern
 1985
 17. März
 1995
-12. Oktober 2001
+12. Oktober
+2001
+18. Februar
+2004
 16. November 1980
 5. Juni
 1982
@@ -772,7 +811,8 @@ Zypern
 1996
 7. Januar
 1999
-9. Oktober 2001
+9. Oktober
+2001
 12. Juli
 1994
 13. Januar
@@ -806,51 +846,69 @@ Zypern
 
 28. Februar
 28. Februar
+
+1989
+1989
+
+15. Juni
+15. Juni
+
+1989
+1989
+
+8
+
+0.822.724.4
+
+Dreigliedrige Beratungen zur Förderung der Durchführung
+internationaler Arbeitsnormen
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+Vereinigtes Königreich
+Zypern
+
 15. Februar
 28. Juni
-
-1989
-1989
-1977
-1977
-
-15. Juni
-15. Juni
-16. Mai
-28. Juni
-
-1989
-1989
-1978
-1978
 
 *
 a
 b
 
-8
+In-Kraft-Treten
+
+1977
+1977
+
+16. Mai
+28. Juni
+
+1978
+1978
 
 Vorbehalte und Erklärungen siehe hiernach.
-Anwendung mit Änderungen
-Anwendung ohne Änderungen
-
-Dreigliedrige Beratungen zur Förderung der Durchführung
-internationaler Arbeitsnormen
-
-0.822.724.4
+Anwendung mit Änderungen.
+Anwendung ohne Änderungen.
 
 Vorbehalte und Erklärungen
 Australien
-Australien erklärt, dass das Abkommen auf die Norfolkinsel nicht anwenbar ist.
+Australien erklärt, dass das Abkommen auf die Norfolkinsel nicht anwendbar ist.
 Dänemark
-Dänemark erklärt, dass das Abkommen auf die Färöerinsel und Grönland nicht anwendbar ist.
+Dänemark erklärt, dass das Abkommen auf die Färöerinsel und Grönland nicht
+anwendbar ist.
 Hongkong
 In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
-Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
-Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
-Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
+Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs
+Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf
+der Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
+Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in
+geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
 Neuseeland
-Neuseeland erklärt, dass das Abkommen auf Tokelo nicht anwendbar ist.
+Neuseeland erklärt, dass das Abkommen auf Tokelau nicht anwendbar ist.
 
 9
 
