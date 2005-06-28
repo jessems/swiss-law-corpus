@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées"
 lang: "fr"
-version: "2002-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20020409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20020409-fr-pdf-a.pdf"
+version: "2005-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20050629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20050629-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 21 mars 19851
 Instrument de ratification déposé par la Suisse le 20 juin 1985
 Entrée en vigueur pour la Suisse le 20 juin 1986
 
-(Etat le 3 septembre 2002)
+(Etat le 6 septembre 2005)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -30,7 +30,8 @@ Travail, et s’y étant réunie le 1er juin 1983 en sa soixante-neuvième sessi
 Notant les normes internationales existantes énoncées dans la recommandation sur
 l’adaptation et la réadaptation professionnelles des invalides, 1955, et dans la recommandation sur la mise en valeur des ressources humaines, 1975;
 Notant que depuis l’adoption de la recommandation sur l’adaptation et la réadaptation professionnelles des invalides, 1955, la manière d’envisager les besoins de réadaptation, le domaine d’intervention et l’organisation des services de réadaptation,
-ainsi que la législation et la pratique de nombreux Membres concernant les questions couvertes par ladite recommandation ont évolué de manière significative;
+ainsi que la législation et la pratique de nombreux Membres concernant les questions
+couvertes par ladite recommandation ont évolué de manière significative;
 Considérant que l’Assemblée générale des Nations Unies a proclamé 1981 Année
 internationale des personnes handicapées, avec pour thème «pleine participation et
 égalité» et qu’un Programme d’action mondial concernant les personnes handicapées, de large portée, doit mettre sur pied des mesures efficaces, aux niveaux international et national, en vue de la réalisation des objectifs de «pleine participation»
@@ -158,14 +159,16 @@ l’Organisation.
 Membres de l’Organisation sur la date à laquelle la présente convention entrera en
 vigueur.
 Art. 14
-Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’article
-102 de la Charte des Nations Unies, des renseignements complets au sujet de toutes
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire
+général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102
+
 4
 
 Réadaptation professionnelle et emploi des personnes handicapées
 
 0.822.725.9
 
+de la Charte des Nations Unies2, des renseignements complets au sujet de toutes
 ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
 aux articles précédents.
 Art. 15
@@ -193,18 +196,24 @@ Les versions française et anglaise du texte de la présente convention font ég
 foi.
 (Suivent les signatures)
 
+2
+
+RS 0.120
+
 5
 
 0.822.725.9
 
 Protection des travailleurs
 
-Champ d’application de la convention le 9 avril 2002
+Champ d’application le 29 juin 2005
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
+
+Entrée en vigueur
 
 Allemagne
 Argentine
@@ -222,7 +231,7 @@ Colombie
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
-Croatie1
+Croatie
 Cuba
 Danemark
 Egypte
@@ -230,6 +239,7 @@ El Salvador
 Equateur
 Espagne
 Ethiopie
+Fidji
 Finlande
 France
 Grèce
@@ -240,190 +250,169 @@ Irlande
 Islande
 Italie
 Japon
+Jordanie
 Kirghizistan
 Koweït
 Liban
 Lituanie
 Luxembourg
 Macédoine
-Madagascar
-Malawi
 
-14 novembre
+14 novembre 1989
 13 avril
+1987
 7 août
+1990
 19 mai
+1992 S
 2 juin
-19 décembre
+1999
+19 décembre 1996
 2 juin
+1993 S
 18 mai
+1990
 26 mai
+1989
 14 octobre
+1994
 2 février
+1988
 13 avril
-7 décembre
-15 novembre
+1987
+7 décembre 1989
+15 novembre 1999
 23 juillet
+1991
 22 octobre
+1999
 8 octobre
+1991 S
 3 octobre
+1996
 1er avril
+1985
 3 août
-19 décembre
+1988
+19 décembre 1986
 20 mai
+1988
 2 août
+1990
 28 janvier
+1991
+1er décembre 2004
 24 avril
+1985
 16 mars
+1989
 31 juillet
+1985
 5 avril
+1994
 16 octobre
+1995
 20 juin
+1984
 6 juin
+1986
 22 juin
+1990
 7 juin
+2000
 12 juin
+1992
+13 mai
+2003
 31 mars
+1992 S
 26 juin
+1998
 23 février
-26 septembre
+2000
+26 septembre 1994
 21 mars
-17 novembre
-3 juin
-1er octobre
+2001
+17 novembre 1991 S
+
+14 novembre 1990
+13 avril
+1988
+7 août
+1991
+19 mai
+1992
+2 juin
+2000
+19 décembre 1997
+2 juin
+1993
+18 mai
+1991
+26 mai
+1990
+14 octobre
+1995
+2 février
+1989
+13 avril
+1988
+7 décembre 1990
+15 novembre 2000
+23 juillet
+1992
+22 octobre
+2000
+8 octobre
+1991
+3 octobre
+1997
+1er avril
+1986
+3 août
+1989
+19 décembre 1987
+20 mai
+1989
+2 août
+1991
+28 janvier
+1992
+1er décembre 2005
+24 avril
+1986
+16 mars
+1990
+31 juillet
+1986
+5 avril
+1995
+16 octobre
+1996
+20 juin
+1985
+6 juin
+1987
+22 juin
+1991
+7 juin
+2001
+12 juin
+1993
+13 mai
+2004
+31 mars
+1992
+26 juin
+1999
+23 février
+2001
+26 septembre 1995
+21 mars
+2002
+17 novembre 1991
 
 6
-
-Entrée en vigueur
-
-1989
-1987
-1990
-1992 S
-1999
-1996
-1993 S
-1990
-1989
-1994
-1988
-1987
-1989
-1999
-1991
-1999
-1991 S
-1996
-1985
-1988
-1986
-1988
-1990
-1991
-1985
-1989
-1985
-1994
-1995
-1984
-1986
-1990
-2000
-1992
-1992 S
-1998
-2000
-1994
-2001
-1991 S
-1998
-1986
-
-14 novembre
-13 avril
-7 août
-19 mai
-2 juin
-19 décembre
-2 juin
-18 mai
-26 mai
-14 octobre
-2 février
-13 avril
-7 décembre
-15 novembre
-23 juillet
-22 octobre
-8 octobre
-3 octobre
-1er avril
-3 août
-19 décembre
-20 mai
-2 août
-28 janvier
-24 avril
-16 mars
-31 juillet
-5 avril
-16 octobre
-20 juin
-6 juin
-22 juin
-7 juin
-12 juin
-31 mars
-26 juin
-23 février
-26 septembre
-21 mars
-17 novembre
-3 juin
-1er octobre
-
-1990
-1988
-1991
-1992
-2000
-1997
-1993
-1991
-1990
-1995
-1989
-1988
-1990
-2000
-1992
-2000
-1991
-1997
-1986
-1989
-1987
-1989
-1991
-1992
-1986
-1990
-1986
-1995
-1996
-1985
-1987
-1991
-2001
-1993
-1992
-1999
-2001
-1995
-2002
-1991
-1999
-1987
 
 Réadaptation professionnelle et emploi des personnes handicapées
 
@@ -433,8 +422,11 @@ Ratification
 Déclaration de
 succession (S)
 
+Madagascar
+Malawi
 Mali
 Malte
+Maurice
 Mexique
 Mongolie
 Norvège
@@ -445,12 +437,14 @@ Paraguay
 Pays-Bas
 Pérou
 Philippines
+Pologne
 Portugal
 République dominicaine
 République tchèque
 Russie
 Saint-Marin
 Sao Tomé-et-Principe
+Serbie et Monténégro
 Slovaquie
 Slovénie
 Suède
@@ -459,13 +453,16 @@ Tadjikistan
 Trinité-et-Tobago
 Tunisie
 Turquie
+Ukraine
 Uruguay
 Yémen
-Yougoslavie
 Zambie
 Zimbabwe
 
+3 juin
+1er octobre
 12 juin
+9 juin
 9 juin
 5 avril
 3 février
@@ -477,23 +474,25 @@ Zimbabwe
 15 février
 16 juin
 23 août
+2 décembre
 3 mai
 20 juin
 1er janvier
 3 juin
 23 mai
 17 juin
+24 novembre
 1er janvier
-9 juin
+29 mai
 12 juin
 20 juin
 26 novembre
 3 juin
 5 septembre
 26 juin
+15 mai
 13 janvier
 18 novembre
-24 novembre
 5 janvier
 27 août
 
@@ -501,8 +500,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+1998
+1986
 1995
 1988
+2004
 2001
 1998
 1984
@@ -513,12 +515,14 @@ Entrée en vigueur
 1988
 1986
 1991
+2004
 1999
 1994
 1993 S
 1988
 1985
 1992
+2000 S
 1993 S
 1992 S
 1984
@@ -527,13 +531,16 @@ Entrée en vigueur
 1999
 1989
 2000
+2003
 1988
 1991
-2000
 1989
 1998
 
+3 juin
+1er octobre
 12 juin
+9 juin
 9 juin
 5 avril
 3 février
@@ -545,28 +552,33 @@ Entrée en vigueur
 15 février
 16 juin
 23 août
+2 décembre
 3 mai
 20 juin
 1er janvier
 3 juin
 23 mai
 17 juin
+20 juin
 1er janvier
-9 juin
+29 mai
 20 juin
 20 juin
 26 novembre
 3 juin
 5 septembre
 26 juin
+15 mai
 13 janvier
 18 novembre
-24 novembre
 5 janvier
 27 août
 
+1999
+1987
 1996
 1989
+2005
 2002
 1999
 1985
@@ -577,12 +589,14 @@ Entrée en vigueur
 1989
 1987
 1992
+2005
 2000
 1995
 1993
 1989
 1986
 1993
+1985
 1993
 1992
 1985
@@ -591,9 +605,9 @@ Entrée en vigueur
 2000
 1990
 2001
+2004
 1989
 1992
-2000
 1990
 1999
 
