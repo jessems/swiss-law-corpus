@@ -4,14 +4,15 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten"
 lang: "de"
-version: "2002-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20020409/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20020409-de-pdf-a.pdf"
+version: "2005-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20050629/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20050629-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.822.725.9
+
 Übereinkommen Nr. 159
 über die berufliche Rehabilitation und die Beschäftigung
 der Behinderten
@@ -20,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. März 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1985
 In Kraft getreten für die Schweiz am 20. Juni 1986
 
-(Stand am 3. September 2002)
+(Stand am 6. September 2005)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -29,7 +30,8 @@ ist,
 verweist auf die bestehenden internationalen Normen in der Empfehlung betreffend
 die berufliche Eingliederung und Wiedereingliederung der Behinderten, 1955, und
 in der Empfehlung betreffend die Erschliessung des Arbeitskräftepotentials, 1975,
-stellt fest, dass seit der Annahme der Empfehlung betreffend die berufliche Eingliederung und Wiedereingliederung der Behinderten, 1955, im Verständnis der Rehabilitationsbedürfnisse, im Umfang und in der Organisation der Rehabilitationsdienste sowie in der Gesetzgebung und Praxis vieler Mitgliedstaaten hinsichtlich der
+stellt fest, dass seit der Annahme der Empfehlung betreffend die berufliche Eingliederung und Wiedereingliederung der Behinderten, 1955, im Verständnis der
+Rehabilitationsbedürfnisse, im Umfang und in der Organisation der Rehabilitationsdienste sowie in der Gesetzgebung und Praxis vieler Mitgliedstaaten hinsichtlich der
 in dieser Empfehlung behandelten Fragen bedeutende Entwicklungen eingetreten
 sind,
 stellt fest, dass das Jahr 1981 von der Generalversammlung der Vereinten Nationen
@@ -43,10 +45,10 @@ die Beschäftigung und die Eingliederung in die Gemeinschaft zu sichern,
 hat beschlossen, verschiedene Anträge anzunehmen betreffend berufliche Rehabilitation, eine Frage, die den vierten Gegenstand ihrer Tagesordnung bildet, und
 dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens
 erhalten sollen.
-
 AS 1986 967; BBl 1984 II 419
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entspechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1986 966
 
@@ -101,10 +103,8 @@ zu wahren. Besondere positive Massnahmen, die auf die tatsächliche Chancengleic
 Arbeitnehmern abzielen, sind nicht als eine Diskriminierung der anderen Arbeitnehmer anzusehen.
 Art. 5
 Die repräsentativen Verbände der Arbeitgeber und der Arbeitnehmer sind zur
-Durchführung der genannten Politik anzuhören, einschliesslich der Massnahmen,
-die zu treffen sind, um die Zusammenarbeit und die Koordinierung zwischen den
-öffentlichen und privaten Stellen, die mit Tätigkeiten der beruflichen Rehabilitation
-befasst sind, zu fördern. Die repräsentativen Verbände, in denen Behinderte zusammengeschlossen sind oder die deren Belange wahrnehmen, sind ebenfalls anzuhören.
+Durchführung der genannten Politik anzuhören, einschliesslich der Massnahmen, die
+zu treffen sind, um die Zusammenarbeit und die Koordinierung zwischen den öffentlichen und privaten Stellen, die mit Tätigkeiten der beruflichen Rehabilitation befasst sind, zu fördern. Die repräsentativen Verbände, in denen Behinderte zusammengeschlossen sind oder die deren Belange wahrnehmen, sind ebenfalls anzuhören.
 
 Teil III.
 Innerstaatliche Massnahmen zur Entwicklung von Diensten
@@ -161,21 +161,20 @@ dieses Übereinkommen jeweils nach Ablauf eines Zeitraumes von zehn Jahren nach
 Massgabe dieses Artikels kündigen.
 Art. 13
 1. Der Generaldirektor des Internationalen Arbeitsamtes gibt allen Mitgliedern der
-Internationalen Arbeitsorganisation Kenntnis von der Eintragung aller Ratifikationen und Kündigungen, die ihm von den Mitgliedern der Organisation mitgeteilt
-werden.
-
+Internationalen Arbeitsorganisation Kenntnis von der Eintragung aller Ratifikationen
+und Kündigungen, die ihm von den Mitgliedern der Organisation mitgeteilt werden.
+2. Der Generaldirektor wird die Mitglieder der Organisation, wenn er ihnen von der
+Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf den
+Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
 4
 
 Berufliche Rehabilitation und Beschäftigung der Behinderten
 
 0.822.725.9
 
-2. Der Generaldirektor wird die Mitglieder der Organisation, wenn er ihnen von der
-Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf den
-Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
 Art. 14
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
-Vereinten Nationen vollständige Auskünfte über alle von ihm nach Massgabe der
+Vereinten Nationen3 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 15
 Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
@@ -204,17 +203,24 @@ Art. 17
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 (Es folgen die Unterschriften)
 
+3
+
+SR 0.120
+
 5
 
 0.822.725.9
 
 Arbeitnehmerschutz
 
-Geltungsbereich des Übereinkommens am 9. April 2002
+Geltungsbereich am 29. Juni 2005
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
 
 Ägypten
 Argentinien
@@ -235,6 +241,7 @@ Deutschland
 Dominikanische Republik
 Ecuador
 El Salvador
+Fidschi
 Finnland
 Frankreich
 Griechenland
@@ -245,7 +252,7 @@ Island
 Italien
 Japan
 Jemen
-Jugoslawien
+Jordanien
 Kirgisistan
 Kolumbien
 Korea (Süd-)
@@ -257,196 +264,178 @@ Litauen
 Luxemburg
 Madagaskar
 Malawi
-Mali
-Malta
 
 3. August
+1988
 13. April
+1987
 19. Mai
+1992 N
 28. Januar
+1991
 7. August
+1990
 2. Juni
-19. Dezember
+1999
+19. Dezember 1996
 2. Juni
+1993 N
 18. Mai
+1990
 26. Mai
+1989
 14. Oktober
+1994
 2. Februar
+1988
 23. Juli
+1991
 22. Oktober
+1999
 1. April
-14. November
+1985
+14. November 1989
 20. Juni
+1994
 20. Mai
-19. Dezember
+1988
+19. Dezember 1986
+1. Dezember 2004
 24. April
+1985
 16. März
+1989
 31. Juli
+1985
 5. April
+1994
 16. Oktober
+1995
 6. Juni
+1986
 22. Juni
+1990
 7. Juni
+2000
 12. Juni
-18. November
-24. November
+1992
+18. November 1991
+13. Mai
+2003
 31. März
-7. Dezember
-15. November
+1992 N
+7. Dezember 1989
+15. November 1999
 8. Oktober
+1991 N
 3. Oktober
+1996
 26. Juni
+1998
 23. Februar
-26. September
+2000
+26. September 1994
 21. März
+2001
 3. Juni
+1998
 1. Oktober
+1986
+
+3. August
+1989
+13. April
+1988
+19. Mai
+1992
+28. Januar
+1992
+7. August
+1991
+2. Juni
+2000
+19. Dezember 1997
+2. Juni
+1993
+18. Mai
+1991
+26. Mai
+1990
+14. Oktober
+1995
+2. Februar
+1989
+23. Juli
+1992
+22. Oktober
+2000
+1. April
+1986
+14. November 1990
+20. Juni
+1995
+20. Mai
+1989
+19. Dezember 1987
+1. Dezember 2005
+24. April
+1986
+16. März
+1990
+31. Juli
+1986
+5. April
+1995
+16. Oktober
+1996
+6. Juni
+1987
+22. Juni
+1991
+7. Juni
+2001
 12. Juni
-9. Juni
+1993
+18. November 1992
+13. Mai
+2004
+31. März
+1992
+7. Dezember 1990
+15. November 2000
+8. Oktober
+1991
+3. Oktober
+1997
+26. Juni
+1999
+23. Februar
+2001
+26. September 1995
+21. März
+2002
+3. Juni
+1999
+1. Oktober
+1987
 
 6
 
-In-Kraft-Treten
-
-1988
-1987
-1992 N
-1991
-1990
-1999
-1996
-1993 N
-1990
-1989
-1994
-1988
-1991
-1999
-1985
-1989
-1994
-1988
-1986
-1985
-1989
-1985
-1994
-1995
-1986
-1990
-2000
-1992
-1991
-2000
-1992 N
-1989
-1999
-1991 N
-1996
-1998
-2000
-1994
-2001
-1998
-1986
-1995
-1988
-
-3. August
-13. April
-19. Mai
-28. Januar
-7. August
-2. Juni
-19. Dezember
-2. Juni
-18. Mai
-26. Mai
-14. Oktober
-2. Februar
-23. Juli
-22. Oktober
-1. April
-14. November
-20. Juni
-20. Mai
-19. Dezember
-24. April
-16. März
-31. Juli
-5. April
-16. Oktober
-6. Juni
-22. Juni
-7. Juni
-12. Juni
-18. November
-24. November
-31. März
-7. Dezember
-15. November
-8. Oktober
-3. Oktober
-26. Juni
-23. Februar
-26. September
-21. März
-3. Juni
-1. Oktober
-12. Juni
-9. Juni
-
-1989
-1988
-1992
-1992
-1991
-2000
-1997
-1993
-1991
-1990
-1995
-1989
-1992
-2000
-1986
-1990
-1995
-1989
-1987
-1986
-1990
-1986
-1995
-1996
-1987
-1991
-2001
-1993
-1992
-2000
-1992
-1990
-2000
-1991
-1997
-1999
-2001
-1995
-2002
-1999
-1987
-1996
-1989
-
 Berufliche Rehabilitation und Beschäftigung der Behinderten
+
+0.822.725.9
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+In-Kraft-Treten
+
+Mali
+Malta
+Mauritius
 Mazedonien
 Mexiko
 Mongolei
@@ -457,13 +446,15 @@ Panama
 Paraguay
 Peru
 Philippinen
+Polen
 Portugal
 Russland
 Sambia
 San Marino
-Sao Tome und Principe
+São Tomé und Príncipe
 Schweden
 Schweiz
+Serbien
 Simbabwe
 Slowakei
 Slowenien
@@ -474,136 +465,146 @@ Tschechische Republik
 Tunesien
 Türkei
 Uganda
+Ukraine
 Ungarn
 Uruguay
 Zypern
 
-17. November
-5. April
-3. Februar
-15. Februar
-13. August
-25. Oktober
-28. Januar
-2. Mai
-16. Juni
-23. August
-3. Mai
-3. Juni
-5. Januar
-23. Mai
-17. Juni
 12. Juni
-20. Juni
-27. August
-1. Januar
+1995
 9. Juni
-2. August
-26. November
-3. Juni
-1. Januar
-5. September
-26. Juni
-27. März
-20. Juni
-13. Januar
-13. April
-
-0.822.725.9
-
-In-Kraft-Treten
-
-1991 N
-2001
-1998
 1988
-1984
-1994
-1994
-1991
-1986
-1991
-1999
-1988
-1989
-1985
-1992
-1984
-1985
-1998
-1993 N
-1992 N
-1990
-1993 N
-1999
-1993 N
-1989
-2000
-1990
-1984
-1988
-1987
-
-17. November
+9. Juni
+2004
+17. November 1991 N
 5. April
-3. Februar
-15. Februar
-13. August
-25. Oktober
-28. Januar
-2. Mai
-16. Juni
-23. August
-3. Mai
-3. Juni
-5. Januar
-23. Mai
-17. Juni
-20. Juni
-20. Juni
-27. August
-1. Januar
-9. Juni
-2. August
-26. November
-3. Juni
-1. Januar
-5. September
-26. Juni
-27. März
-20. Juni
-13. Januar
-13. April
-
-1991
-2002
-1999
-1989
-1985
-1995
-1995
-1992
-1987
-1992
-2000
-1989
-1990
-1986
-1993
-1985
-1986
-1999
-1993
-1992
-1991
-1993
-2000
-1993
-1990
 2001
+3. Februar
+1998
+15. Februar
+1988
+13. August
+1984
+25. Oktober
+1994
+28. Januar
+1994
+2. Mai
 1991
-1985
+16. Juni
+1986
+23. August
+1991
+2. Dezember 2004
+3. Mai
+1999
+3. Juni
+1988
+5. Januar
 1989
+23. Mai
+1985
+17. Juni
+1992
+12. Juni
+1984
+20. Juni
+1985
+24. November 2000 N
+27. August
+1998
+1. Januar
+1993 N
+29. Mai
+1992 N
+2. August
+1990
+26. November 1993 N
+3. Juni
+1999
+1. Januar
+1993 N
+5. September 1989
+26. Juni
+2000
+27. März
+1990
+15. Mai
+2003
+20. Juni
+1984
+13. Januar
+1988
+13. April
+1987
+
+12. Juni
+1996
+9. Juni
+1989
+9. Juni
+2005
+17. November 1991
+5. April
+2002
+3. Februar
+1999
+15. Februar
+1989
+13. August
+1985
+25. Oktober
+1995
+28. Januar
+1995
+2. Mai
+1992
+16. Juni
+1987
+23. August
+1992
+2. Dezember 2005
+3. Mai
+2000
+3. Juni
+1989
+5. Januar
+1990
+23. Mai
+1986
+17. Juni
+1993
+20. Juni
+1985
+20. Juni
+1986
+20. Juni
+1985
+27. August
+1999
+1. Januar
+1993
+29. Mai
+1992
+2. August
+1991
+26. November 1993
+3. Juni
+2000
+1. Januar
+1993
+5. September 1990
+26. Juni
+2001
+27. März
+1991
+15. Mai
+2004
+20. Juni
+1985
+13. Januar
+1989
+13. April
 1988
 
 7
