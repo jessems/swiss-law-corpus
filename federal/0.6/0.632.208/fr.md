@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accord du 9 décembre 2002 instituant l'Agence de coopération et d'information pour le commerce international (ACICI) en tant qu'organisation intergouvernementale (avec annexe)"
 lang: "fr"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20040430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20040430-fr-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20050630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20050630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,14 @@ Approuvé par l’Assemblée fédérale le 21 mars 20031
 Instrument de ratification déposé par la Suisse le 12 mars 2004
 Entré en vigueur pour la Suisse le 30 avril 2004
 
-(Etat le 31 août 2004)
+(Etat le 2 août 2005)
 
 Les Parties au présent Accord,
 prenant note de l’importance grandissante du commerce international en tant que
 moteur de la croissance et du développement et du potentiel qu’il offre pour contribuer à lutter contre la pauvreté,
 prenant note en outre de l’importance du renforcement des capacités et de la coopération technique liés au commerce pour une participation accrue des pays en développement au système commercial multilatéral,
-réaffirmant leur attachement à un système commercial multilatéral équitable et auquel l’ensemble des Etats de l’Organisation mondiale du commerce2 (OMC) participerait,
+réaffirmant leur attachement à un système commercial multilatéral équitable et auquel l’ensemble des Etats de l’Organisation mondiale du commerce2 (OMC)
+participerait,
 reconnaissant qu’il importe de renforcer la capacité des pays en développement et
 des pays dont l’économie est en transition disposant de ressources limitées, y compris les petites économies vulnérables, la priorité étant donnée aux pays les moins
 avancés et aux pays sans représentation à Genève, de participer de manière effective
@@ -84,14 +85,15 @@ politique commerciale et le système commercial multilatéral;
 (b) en aidant les Membres participants, dans la poursuite de leurs objectifs de
 politique commerciale, à se préparer en vue des négociations et des autres
 activités de l’OMC; et
-(c) en diffusant des informations et des analyses à l’intention des Membres participants sur les négociations, les activités en matière de politique commerciale multilatérale et la coopération technique et le renforcement des capacités liés au commerce dans le cadre de l’OMC, compte tenu des
-dispositions de l’art. 4.
+(c) en diffusant des informations et des analyses à l’intention des Membres
+participants sur les négociations, les activités en matière de politique commerciale multilatérale et la coopération technique et le renforcement des capacités liés au commerce dans le cadre de l’OMC, compte tenu des dispositions de l’art. 4.
 Art. 3
 
 Fonctions
 
 1. L’ACICI aura pour fonction:
-(a) d’observer les faits nouveaux intervenant dans l’évolution du système commercial multilatéral, les négociations et les autres travaux de l’OMC de
+(a) d’observer les faits nouveaux intervenant dans l’évolution du système
+commercial multilatéral, les négociations et les autres travaux de l’OMC de
 façon à fournir des renseignements et des conseils à ce sujet aux Membres
 participants;
 
@@ -179,14 +181,15 @@ Membres participants et du Directeur exécutif es qualité. Les membres du Conse
 d’administration y siègeront à titre personnel et les candidats seront proposés en
 fonction de leurs qualifications professionnelles en ce qui concerne les questions
 intéressant l’OMC ou les relations commerciales internationales et questions de développement.
-2. Le Conseil d’administration se réunira aussi souvent que nécessaire, au moins
-une fois par an, pour:
+
 4
 
 Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
+2. Le Conseil d’administration se réunira aussi souvent que nécessaire, au moins
+une fois par an, pour:
 (a) prendre les décisions nécessaires pour assurer le bon fonctionnement de
 l’ACICI conformément au présent Accord;
 (b) examiner régulièrement la situation financière de l’ACICI;
@@ -221,19 +224,18 @@ l’exercice de leurs responsabilités;
 des recettes et des dépenses portant sur le budget de l’exercice précédent et
 vérifié par un tiers;
 (g) représentera l’ACICI à l’extérieur.
+
+5
+
+0.632.208
 Art. 10
+
+Tarifs douaniers
 
 Prise de décisions
 
 1. Le Conseil des représentants adoptera ses décisions par consensus. Une proposition qu’il est envisagé d’examiner à une réunion du Conseil des représentants sera
 réputée adoptée par consensus si, durant la réunion, aucun Membre de l’ACICI ne
-
-5
-
-0.632.208
-
-Tarifs douaniers
-
 s’y oppose formellement. La présente disposition s’appliquera également, mutatis
 mutandis, aux décisions du Conseil d’administration.
 2. Si le Président du Conseil des représentants détermine qu’il n’est pas possible
@@ -273,16 +275,17 @@ Droits et obligations des Membres
 1. Chaque Membre participant est admis à bénéficier des services de l’ACICI
 conformément aux dispositions du présent Accord et aux règlements que le Conseil
 des représentants pourra adopter.
-2. Chaque Membre bailleur de fonds versera dans les moindres délais les contributions convenues conformément au barème des contributions figurant à l’Annexe 1.
-La contribution initiale de chaque Membre bailleur de fonds, équivalant au moins au
-montant de ces contributions convenues et dues au prorata pour une période de
-douze mois, sera versée au plus tard le 90e jour suivant la date à laquelle il sera lié
+
 6
 
 Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
+2. Chaque Membre bailleur de fonds versera dans les moindres délais les contributions convenues conformément au barème des contributions figurant à l’Annexe 1.
+La contribution initiale de chaque Membre bailleur de fonds, équivalant au moins au
+montant de ces contributions convenues et dues au prorata pour une période de
+douze mois, sera versée au plus tard le 90e jour suivant la date à laquelle il sera lié
 par l’Accord. Tout Membre bailleur de fonds qui accède au présent Accord en vertu
 de l’art. 17 versera des contributions initiales conformément aux dispositions de son
 instrument d’accession. Les Membres participants pourront envisager de verser une
@@ -327,15 +330,14 @@ consensus.
 dépositaire par écrit. Le dépositaire informera le Directeur exécutif et les Membres
 de l’ACICI d’un tel avis. Le retrait prendra effet le 30e jour suivant la date à laquelle
 l’avis aura été reçu par le dépositaire. L’obligation pour un Membre bailleur de
-fonds de verser les contributions convenues pour la période quinquennale en cours
-ne sera pas affectée par le retrait de ce membre du présent Accord.
-
 7
 
 0.632.208
 
 Tarifs douaniers
 
+fonds de verser les contributions convenues pour la période quinquennale en cours
+ne sera pas affectée par le retrait de ce membre du présent Accord.
 4. Le Conseil des représentants, dans le contexte de l’examen des besoins financiers
 mentionné au par. 2 de l’art. 11, évaluera également, compte tenu des progrès
 accomplis dans la réalisation des objectifs du présent Accord énoncés à l’art. 2, si les
@@ -373,15 +375,14 @@ Accession
 1. Après la date de son entrée en vigueur, le présent Accord sera ouvert à
 l’accession des Membres de l’OMC et de tous Etats ou territoires douaniers distincts
 accédant à l’OMC qui n’auront pas signé cet Accord durant la période indiquée au
-par. 1 de l’art. 16 ou qui n’auront pas déposé leurs instruments de ratification,
-d’acceptation ou d’approbation avant la date indiquée au par. 1 de l’art. 16.
-
 8
 
 Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
+par. 1 de l’art. 16 ou qui n’auront pas déposé leurs instruments de ratification,
+d’acceptation ou d’approbation avant la date indiquée au par. 1 de l’art. 16.
 2. Tout autre Etat ou territoire douanier distinct pourra accéder au présent Accord à
 des conditions et selon des modalités devant être convenues entre lui et l’ACICI.
 3. Les instruments d’accession seront déposés auprès du dépositaire. L’accession
@@ -407,6 +408,7 @@ Dépôt et enregistrement
 la Charte des Nations Unies3.
 Fait à Genève, le neuf décembre deux mille deux, en un seul exemplaire, en langues
 anglaise, française et espagnole, les trois textes faisant également foi.
+
 (Suivent les signatures)
 
 3
@@ -473,14 +475,18 @@ Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
-Champ d’application de l’accord le 18 mai 2004
+Champ d’application le 30 juin 2005
 Etats parties
 
 Ratification
-Signature sans réserve
-de ratification (Si)
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
 
+Afghanistan
 Algérie
+Barbade
 Bénin
 Bhoutan
 Bolivie
@@ -490,30 +496,39 @@ Cap-Vert
 Congo (Brazzaville)
 Danemark
 Ethiopie
+Finlande
 Gambie
+Guatemala
 Guinée
 Guyana
 Haïti
 Honduras
 Irlande
+Jamaïque
 Jordanie
+Mali
+Maroc
 Maurice
 Mauritanie
-Mozambiquea
+Moldova
+Mongolie
+Monténégro
+Mozambique
 Nicaragua
 Nigéria
+Ouganda
 Pays-Bas
+République centrafricaine
 République dominicaine
+Royaume-Uni
+Rwanda
+Sainte-Lucie
+Samoa
 Sri Lanka
-Suède
-Suisse
-Tchada
-Togo
-Vanuatu
-Yémen
-Zambie
 
+22 décembre
 10 janvier
+31 décembre
 14 février
 9 décembre
 9 décembre
@@ -523,21 +538,185 @@ Zambie
 3 février
 9 décembre
 9 décembre
+4 février
 24 novembre
+13 décembre
 20 octobre
 13 septembre
 9 décembre
 9 décembre
 13 février
+23 décembre
 7 juillet
+13 décembre
+14 juin
 24 mars
 23 juillet
+17 décembre
+18 mars
+2 juin
 11 mars
 10 octobre
 31 janvier
+13 décembre
 22 janvier
+30 mars
 9 décembre
+8 février
+17 décembre
+21 juin
+17 juin
 20 mai
+
+Entrée en vigueur
+
+2004 Si
+2003 Si
+2004 Si
+2003 Si
+2002 Si
+2002 Si
+2003 Si
+2003 Si
+2003 Si
+2003 Si
+2002 Si
+2002 Si
+2005
+2003 Si
+2004 Si
+2003 Si
+2003 Si
+2002 Si
+2002 Si
+2004
+2004 Si
+2003 Si
+2004 Si
+2005 A
+2003 Si
+2003 Si
+2004
+2005
+2005 A
+2004 Si
+2003 Si
+2003 Si
+2004 Si
+2004
+2005 A
+2002 Si
+2005
+2004 Si
+2005 A
+2005 A
+2003 Si
+
+21 janvier
+30 avril
+30 janvier
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
+6 mars
+30 avril
+12 janvier
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
+22 janvier
+30 avril
+12 janvier
+14 juillet
+30 avril
+30 avril
+16 janvier
+17 avril
+2 juillet
+30 avril
+30 avril
+30 avril
+12 janvier
+30 avril
+29 avril
+30 avril
+10 mars
+16 janvier
+21 juillet
+17 juillet
+30 avril
+
+2005
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2005
+2005
+2004
+2004
+2005
+2005
+2005
+2004
+2004
+2004
+2005
+2004
+2005
+2004
+2005
+2005
+2005
+2005
+2004
+11
+
+0.632.208
+
+Tarifs douaniers
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
+
+Suède
+Suisse
+Tchad
+Togo
+Vanuatu
+Yémen
+Zambie
+
 20 décembre
 12 mars
 28 avril
@@ -546,35 +725,10 @@ Zambie
 25 mars
 9 décembre
 
-a
+12
 
 Entrée en vigueur
 
-2003 Si
-2003 Si
-2002 Si
-2002 Si
-2003 Si
-2003 Si
-2003 Si
-2003 Si
-2002 Si
-2002 Si
-2003 Si
-2003 Si
-2003 Si
-2002 Si
-2002 Si
-2004
-2003 Si
-2003 Si
-2003 Si
-2004 Si
-2003 Si
-2003 Si
-2004
-2002 Si
-2003 Si
 2002
 2004
 2004 Si
@@ -583,31 +737,6 @@ Entrée en vigueur
 2003 Si
 2002 Si
 
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
 30 avril
 30 avril
 28 mai
@@ -623,39 +752,3 @@ Entrée en vigueur
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Signature après le 31 déc. 2003, après la fin de la période prévue au par. 1
-de l’art. 16 de l’accord.
-
-11
-
-0.632.208
-
-12
-
-Tarifs douaniers
