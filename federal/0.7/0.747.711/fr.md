@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocole du 10 mars 1988 pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20040301-fr-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20050630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20050630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entré en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 1er juin 2004)
+(Etat le 6 septembre 2005)
 
 Les Etats Parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
@@ -45,7 +45,7 @@ l’exploration ou de l’exploitation de ressources ou à d’autres fins écon
 
 RO 1993 1923; FF 1992 II 1533
 1
-Art. 1 al.1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
+Art. 1 al. 1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
 2
 RS 0.747.71
 
@@ -114,23 +114,22 @@ par un ressortissant de cet Etat.
 
 2. Un Etat Partie peut également établir sa compétence aux fins de connaître de
 l’une quelconque de ces infractions:
+a)
 
 2
 
-a)
-
 lorsqu’elle est commise par une personne apatride qui a sa résidence habituelle dans cet Etat;
+
+Sécurité des plates-formes fixes situées sur le plateau continental – prot.
+
+0.747.711
 
 b)
 
 lorsque, au cours de sa perpétration, un ressortissant de cet Etat est retenu,
 menacé, blessé ou tué; ou
 
-Sécurité des plates-formes fixes situées sur le plateau continental – prot.
-
 c)
-
-0.747.711
 
 lorsqu’elle est commise dans le but de contraindre cet Etat à accomplir un
 acte quelconque ou à s’en abstenir.
@@ -173,9 +172,6 @@ adhésion.
 4. Seul un Etat qui a signé la Convention sans réserve quant à la ratification,
 l’acceptation ou l’approbation ou qui a ratifié, accepté, approuvé la Convention ou y
 a adhéré, peut devenir Partie au présent Protocole.
-Art. 6
-1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à laquelle trois Etats ont, soit signé le Protocole sans réserve quant à la ratification,
-l’acceptation ou l’approbation, soit déposé un instrument de ratification, d’accep-
 
 3
 
@@ -183,7 +179,9 @@ l’acceptation ou l’approbation, soit déposé un instrument de ratification,
 
 Navigation
 
-tation, d’approbation ou d’adhésion. Toutefois, le présent Protocole ne peut entrer en
+Art. 6
+1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à laquelle trois Etats ont, soit signé le Protocole sans réserve quant à la ratification,
+l’acceptation ou l’approbation, soit déposé un instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Toutefois, le présent Protocole ne peut entrer en
 vigueur avant l’entrée en vigueur de la Convention.
 2. Pour un Etat qui dépose un instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou d’adhésion à celui-ci après que les conditions régissant son entrée en vigueur ont été remplies, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet quatre-vingt-dix jours après la date du dépôt.
 Art. 7
@@ -213,14 +211,14 @@ que tous les Membres de l’Organisation:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date;
-ii) de la date d’entrée en vigueur du présent Protocole;
-iii) du dépôt de tout instrument de dénonciation du présent Protocole ainsi
-que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
 
 Sécurité des plates-formes fixes situées sur le plateau continental – prot.
 
 0.747.711
 
+ii) de la date d’entrée en vigueur du présent Protocole;
+iii) du dépôt de tout instrument de dénonciation du présent Protocole ainsi
+que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
 iv) de la réception de toute déclaration ou notification faite en vertu du présent Protocole ou de la Convention, concernant le présent Protocole;
 b)
 
@@ -239,11 +237,23 @@ respectifs, ont apposé leur signature au présent Protocole.
 Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 (Suivent les signatures)
 
-Champ d’application du protocole le 1er mars 2004
+3
+
+RS 0.120
+
+5
+
+0.747.711
+
+Navigation
+
+Champ d’application le 30 juin 2005
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Afghanistan
 Albanie
@@ -254,48 +264,114 @@ Autriche
 Azerbaïdjan
 Barbade
 Bélarus
+Belgique
 Bolivie
 Bosnie et Herzégovine
 Botswana
 Brunéi
 Bulgarie
 Burkina Faso
+Canada
+Cap-Vert
+Chili
+Chine*
+Chypre
+Corée (Sud)
+Costa Rica
+Cuba*
+Danemark*
+Djibouti
+Dominique
+Egypte*
+El Salvador
+Equateur
+Espagne
+Estonie
+Etats-Unis
+Finlande
+France*
+Ghana
+Grèce
+Grenade
+Guinée
+Guinée équatoriale
+Guyana
+Honduras
+Hongrie
 
-23 septembre
+23 septembre 2003 A
 19 juin
-6 novembre
-26 novembre
+2002 A
+6 novembre 1990 A
+26 novembre 2003
 19 février
-28 décembre
-26 janvier
-6 mai
-4 décembre
-13 février
-28 juillet
-14 septembre
-4 décembre
-8 juillet
-15 janvier
-
-3
-
-Entrée en vigueur
-
-2003 A
-2002 A
-1990 A
-2003
 1993 A
-1989 A
+28 décembre 1989 A
+26 janvier
 2004 A
+6 mai
 1994 A
+4 décembre 2002 A
+11 avril
+2005
+13 février
 2002 A
-2002 A
+28 juillet
 2003 A
-2000 A
-2003
+14 septembre 2000 A
+4 décembre 2003
+8 juillet
 1999
+15 janvier
 2004 A
+18 juin
+1993
+3 janvier
+2003 A
+22 avril
+1994
+20 août
+1991
+2 février
+2000 A
+10 juin
+2003
+25 mars
+2003
+20 novembre 2001 A
+25 août
+1995
+9 juin
+2004 A
+12 octobre
+2004 A
+8 janvier
+1993
+7 décembre 2000 A
+10 mars
+2003 A
+7 juillet
+1989
+28 janvier
+2004 A
+6 décembre 1994
+28 avril
+2000 A
+2 décembre 1991
+1er novembre 2002 A
+11 juin
+1993
+9 janvier
+2002 A
+1er février
+2005 A
+14 janvier
+2004 A
+30 janvier
+2003 A
+17 mai
+2005 A
+9 novembre 1989
 
 22 décembre
 17 septembre
@@ -306,12 +382,42 @@ Entrée en vigueur
 25 avril
 4 août
 4 mars
+10 juillet
 14 mai
 26 octobre
 13 décembre
 3 mars
 6 octobre
 14 avril
+16 septembre
+3 avril
+21 juillet
+1er mars
+2 mai
+8 septembre
+23 juin
+18 février
+23 novembre
+7 septembre
+10 janvier
+8 avril
+7 mars
+8 juin
+1er mars
+27 avril
+6 mars
+27 juillet
+1er mars
+30 janvier
+9 septembre
+9 avril
+2 mai
+13 avril
+30 avril
+15 août
+1er mars
+
+6
 
 2003
 2002
@@ -322,16 +428,270 @@ Entrée en vigueur
 2004
 1994
 2003
+2005
 2002
 2003
 2000
 2004
 1999
 2004
+1993
+2003
+1994
+1992
+2000
+2003
+2003
+2002
+1995
+2004
+2005
+1993
+2001
+2003
+1992
+2004
+1995
+2000
+1992
+2003
+1993
+2002
+2005
+2004
+2003
+2005
+1992
 
-RS 0.120
+Sécurité des plates-formes fixes situées sur le plateau continental – prot.
 
-5
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Iles Marshall
+Inde
+Irlande
+Islande
+Italie
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Koweït
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Mali
+Malte
+Maroc
+Maurice
+Mexique*
+Monaco
+Mozambique
+Myanmar
+Norvège
+Nouvelle-Zélande
+Oman
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Paraguay
+Pays-Bas*
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République tchèque
+Roumanie
+Royaume-Uni*
+Ile de Man
+Russie
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+
+16 octobre
+15 octobre
+10 septembre
+28 mai
+26 janvier
+24 avril
+2 juillet
+24 novembre
+21 janvier
+30 juin
+4 décembre
+16 décembre
+5 octobre
+8 août
+8 novembre
+30 janvier
+29 avril
+20 novembre
+8 janvier
+3 août
+13 mai
+25 janvier
+8 janvier
+19 septembre
+18 avril
+10 juin
+24 septembre
+25 septembre
+20 septembre
+4 décembre
+3 juillet
+12 novembre
+5 mars
+19 juillet
+6 janvier
+25 juin
+5 janvier
+18 septembre
+10 décembre
+2 juin
+3 mai
+8 février
+4 mai
+20 mai
+9 octobre
+
+0.747.711
+
+Entrée en vigueur
+
+1995 A
+1999 A
+2004 A
+2002 A
+1990
+1998 A
+2004
+2003 A
+2002 A
+2003 A
+2002 A
+1994 A
+1995
+2002 A
+2002 A
+2003 A
+2002 A
+2001 A
+2002
+2004 A
+1994 A
+2002 A
+2003 A
+2003 A
+1991
+1999
+1990 A
+2000 A
+2000 A
+2001 A
+2002 A
+2004 A
+1992
+2001 A
+2004
+1991
+1996 A
+2003 A
+2004
+1993 A
+1991
+1999
+2001
+2004 A
+2001 A
+
+14 janvier
+1996
+13 janvier
+2000
+9 décembre 2004
+26 août
+2002
+1er mars
+1992
+23 juillet
+1998
+30 septembre 2004
+24 février
+2004
+21 avril
+2002
+28 septembre 2003
+4 mars
+2003
+16 mars
+1995
+3 janvier
+1996
+6 novembre 2002
+6 février
+2003
+30 avril
+2003
+28 juillet
+2002
+18 février
+2002
+8 avril
+2002
+1er novembre 2004
+11 août
+1994
+25 avril
+2002
+8 avril
+2003
+18 décembre 2003
+1er mars
+1992
+8 septembre 1999
+1er mars
+1992
+24 décembre 2000
+19 décembre 2000
+4 mars
+2002
+1er octobre 2002
+10 février
+2005
+3 juin
+1992
+17 octobre
+2001
+5 avril
+2004
+1er mars
+1992
+4 avril
+1996
+17 décembre 2003
+10 mars
+2005
+31 août
+1993
+1er mars
+1992
+7 mai
+1999
+2 août
+2001
+18 août
+2004
+7 janvier
+2002
+7
 
 0.747.711
 
@@ -342,335 +702,61 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Canada
-Cap-Vert
-Chili
-Chine*
-Chypre
-Corée (Sud)
-Costa Rica
-Cuba*
-Danemark*
-Egypte*
-El Salvador
-Equateur
-Espagne
-Estonie
-Etats-Unis
-Finlande
-France*
-Ghana
-Grenade
-Guinée équatoriale
-Guyana
-Hongrie
-Inde
-Islande
-Italie
-Japon
-Kazakhstan
-Kenya
-Lettonie
-Liban
-Libéria
-Libye
-Liechtenstein
-Lituanie
-Mali
-Malte
-Maroc
-Marshall, Iles
-Mexique*
-Monaco
-Mozambique
-Myanmar
-Norvège
-Nouvelle-Zélande
-Oman
-
-18 juin
-3 janvier
-22 avril
-20 août
-2 février
-10 juin
-25 mars
-20 novembre
-25 août
-8 janvier
-7 décembre
-10 mars
-7 juillet
-28 janvier
-6 décembre
-28 avril
-2 décembre
-1er novembre
-9 janvier
-14 janvier
-30 janvier
-9 novembre
-15 octobre
-28 mai
-26 janvier
-24 avril
-24 novembre
-21 janvier
-4 décembre
-16 décembre
-5 octobre
-8 août
-8 novembre
-30 janvier
-29 avril
-20 novembre
-8 janvier
-16 octobre
-13 mai
-25 janvier
-8 janvier
-19 septembre
-18 avril
-10 juin
-24 septembre
-
-6
-
-Entrée en vigueur
-
-1993
-2003 A
-1994
-1991
-2000 A
-2003
-2003
-2001 A
-1995
-1993
-2000 A
-2003 A
-1989
-2004 A
-1994
-2000 A
-1991
-2002 A
-2002 A
-2004 A
-2003 A
-1989
-1999 A
-2002 A
-1990
-1998 A
-2003 A
-2002 A
-2002 A
-1994 A
-1995
-2002 A
-2002 A
-2003 A
-2002 A
-2001 A
-2002
-1995 A
-1994 A
-2002 A
-2003 A
-2003 A
-1991
-1999
-1990 A
-
-16 septembre
-3 avril
-21 juillet
-1er mars
-2 mai
-8 septembre
-23 juin
-18 février
-23 novembre
-8 avril
-7 mars
-8 juin
-1er mars
-27 avril
-6 mars
-27 juillet
-1er mars
-30 janvier
-9 avril
-13 avril
-30 avril
-1er mars
-13 janvier
-26 août
-1er mars
-23 juillet
-24 février
-21 avril
-4 mars
-16 mars
-3 janvier
-6 novembre
-6 février
-30 avril
-28 juillet
-18 février
-8 avril
-14 janvier
-11 août
-25 avril
-8 avril
-18 décembre
-1er mars
-8 septembre
-1er mars
-
-1993
-2003
-1994
-1992
-2000
-2003
-2003
-2002
-1995
-1993
-2001
-2003
-1992
-2004
-1995
-2000
-1992
-2003
-2002
-2004
-2003
-1992
-2000
-2002
-1992
-1998
-2004
-2002
-2003
-1995
-1996
-2002
-2003
-2003
-2002
-2002
-2002
-1996
-1994
-2002
-2003
-2003
-1992
-1999
-1992
-
-Sécurité des plates-formes fixes situées sur le plateau continental – prot.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Ouzbékistan
-25 septembre
-Pakistan
-20 septembre
-Palaos
-4 décembre
-Panama
-3 juillet
-5 mars
-Pays-Bas*
-Pérou
-19 juillet
-Philippines
-6 janvier
-Pologne
-25 juin
-Portugal
-5 janvier
-Qatar
-18 septembre
-Roumanie
-2 juin
-Royaume-Uni
-3 mai
-Ile de Man
-8 février
-Russie
-4 mai
-Saint-Vincent-et-les Grenadines 9 octobre
+Sénégal
+Serbie-et-Monténégro
 Seychelles
-24 janvier
 Slovaquie
-8 décembre
+Slovénie
 Soudan
-22 mai
 Suède
-13 septembre
 Suisse
-12 mars
 Swaziland
-17 avril
 Syrie
-24 mars
 Togo
-10 mars
 Tonga
-6 décembre
 Trinité-et-Tobago
-27 juillet
 Tunisie
-6 mars
 Turkménistan
-8 juin
 Turquie*
-6 mars
 Ukraine
-21 avril
 Uruguay
-10 août
 Vanuatu
-18 février
 Vietnam
-12 juillet
 Yémen
+
+9 août
+2 mars
+24 janvier
+8 décembre
+18 juillet
+22 mai
+13 septembre
+12 mars
+17 avril
+24 mars
+10 mars
+6 décembre
+27 juillet
+6 mars
+8 juin
+6 mars
+21 avril
+10 août
+18 février
+12 juillet
 30 juin
+
 *
 
-0.747.711
+8
 
 Entrée en vigueur
 
-2000 A
-2000 A
-2001 A
-2002 A
-1992
-2001 A
-2004
-1991
-1996 A
-2003 A
-1993 A
-1991
-1999
-2001
-2001 A
+2004 A
+2005 A
 1989
 2000 A
+2003 A
 2000 A
 1990
 1993
@@ -688,23 +774,11 @@ Entrée en vigueur
 2002 A
 2000 A
 
-24 décembre
-19 décembre
-4 mars
-1er octobre
-3 juin
-17 octobre
-5 avril
-1er mars
-4 avril
-17 décembre
-31 août
-1er mars
-7 mai
-2 août
-7 janvier
+7 novembre
+31 mai
 1er mars
 8 mars
+16 octobre
 20 août
 1er mars
 10 juin
@@ -722,23 +796,11 @@ Entrée en vigueur
 10 octobre
 28 septembre
 
-2000
-2000
-2002
-2002
-1992
-2001
 2004
-1992
-1996
-2003
-1993
-1992
-1999
-2001
-2002
+2005
 1992
 2000
+2003
 2000
 1992
 1993
@@ -756,17 +818,9 @@ Entrée en vigueur
 2002
 2000
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
 consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-
-7
-
-0.747.711
-
-8
-
-Navigation
