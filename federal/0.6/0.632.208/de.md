@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Übereinkommen vom 9. Dezember 2002 zur Gründung der Agentur für Internationale Handelsinformation und -kooperation (AITIC) als zwischenstaatliche Organisation (mit Anhang)"
 lang: "de"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20040430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20040430-de-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20050630/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20050630-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. März 2004
 In Kraft getreten für die Schweiz am 30. April 2004
 
-(Stand am 31. August 2004)
+(Stand am 2. August 2005)
 
 Die Parteien an diesem Übereinkommen,
 in Anbetracht der zunehmenden Bedeutung des internationalen Handels als Motor
@@ -427,7 +427,7 @@ Schwed. Kronen
 Schweizer Franken
 Pfund Sterling
 
-Entprechung in
+Entsprechung in
 Schweizer Franken
 
 12 000 000
@@ -452,194 +452,258 @@ Wechselkursen vom 12. Sept. 2002. Es handelt sich ausschliesslich um Richtwerte.
 
 10
 
-Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
-
 0.632.208
 
-Geltungsbereich des Übereinkommens am 18. Mai 2004
+Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
+
+Geltungsbereich am 30. Juni 2005
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+In-Kraft-Treten
+
+Afghanistan
 Algerien
 Äthiopien
+Barbados
 Benin
 Bhutan
 Bolivien
 Burundi
 Dänemark
 Dominikanische Republik
+Finnland
 Gambia
+Guatemala
 Guinea
 Guyana
 Haiti
 Honduras
 Irland
+Jamaika
 Jemen
 Jordanien
 Kambodscha
 Kap Verde
 Kongo (Brazzaville)
+Mali
+Marokko
 Mauretanien
 Mauritius
-Mosambika
+Moldau
+Mongolei
+Montenegro
+Mosambik
 Nicaragua
 Niederlande
 Nigeria
+Ruanda
 Sambia
+Samoa
 Schweden
 Schweiz
 Sri Lanka
-Togo
-Tschada
-Vanuatu
 
+22. Dezember 2004 U
 10. Januar
-9. Dezember
+2003 U
+9. Dezember 2002 U
+31. Dezember 2004 U
 14. Februar
-9. Dezember
-9. Dezember
+2003 U
+9. Dezember 2002 U
+9. Dezember 2002 U
 19. Juni
-9. Dezember
-9. Dezember
-24. November
+2003 U
+9. Dezember 2002 U
+9. Dezember 2002 U
+4. Februar
+2005
+24. November 2003 U
+13. Dezember 2004 U
 20. Oktober
-13. September
-9. Dezember
-9. Dezember
+2003 U
+13. September 2003 U
+9. Dezember 2002 U
+9. Dezember 2002 U
 13. Februar
+2004
+23. Dezember 2004 U
 25. März
+2003 U
 7. Juli
+2003 U
 3. März
-12. November
+2003 U
+12. November 2003 U
 3. Februar
+2003 U
+13. Dezember 2004 U
+14. Juni
+2005 B
 23. Juli
+2003 U
 24. März
+2003 U
+17. Dezember 2004
+18. März
+2005
+2. Juni
+2005 B
 11. März
+2004 U
 10. Oktober
+2003 U
 22. Januar
+2004
 31. Januar
-9. Dezember
-20. Dezember
+2003 U
+17. Dezember 2004 U
+9. Dezember 2002 U
+17. Juni
+2005 B
+20. Dezember 2002
 12. März
+2004
 20. Mai
-9. Dezember
-28. April
-12. September
-
-a
-
-In-Kraft-Treten
-
-2003 U
-2002 U
-2003 U
-2002 U
-2002 U
-2003 U
-2002 U
-2002 U
-2003 U
-2003 U
-2003 U
-2002 U
-2002 U
-2004
-2003 U
-2003 U
-2003 U
-2003 U
-2003 U
-2003 U
-2003 U
-2004 U
-2003 U
-2004
-2003 U
-2002 U
-2002
-2004
-2003 U
-2002 U
-2004 U
 2003 U
 
+21. Januar
+30. April
+30. April
+30. Januar
 30. April
 30. April
 30. April
 30. April
 30. April
 30. April
+6. März
+30. April
+12. Januar
 30. April
 30. April
 30. April
 30. April
 30. April
+22. Januar
 30. April
 30. April
 30. April
 30. April
 30. April
+12. Januar
+14. Juli
+30. April
+30. April
+16. Januar
+17. April
+2. Juli
 30. April
 30. April
 30. April
 30. April
+16. Januar
+30. April
+17. Juli
 30. April
 30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-28. Mai
 30. April
 
+2005
+2004
+2004
+2005
 2004
 2004
 2004
 2004
 2004
 2004
+2005
+2004
+2005
 2004
 2004
 2004
 2004
 2004
+2005
 2004
 2004
 2004
 2004
 2004
+2005
+2005
+2004
+2004
+2005
+2005
+2005
 2004
 2004
 2004
 2004
+2005
+2004
+2005
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Unterschrift nach dem 31. Dez. 2003, nach Abschluss des in Art. 16, Abs. 1 des Abk.
-vorgesehenen Zeitraums.
-
 11
 
 0.632.208
 
+Zolltarife
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
+
+St. Lucia
+Togo
+Tschad
+Uganda
+Vanuatu
+Vereinigtes Königreich
+Zentralafrikanische Republik
+
+21. Juni
+2005 B
+9. Dezember 2002 U
+28. April
+2004 U
+13. Dezember 2004 U
+12. September 2003 U
+8. Februar
+2005
+30. März
+2005 B
+
+21. Juli
+30. April
+28. Mai
+12. Januar
+30. April
+10. März
+29. April
+
 12
 
-Zolltarife
+2005
+2004
+2004
+2005
+2004
+2005
+2005
