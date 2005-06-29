@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocollo del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20040301-it-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20050630/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20050630-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 28 settembre 19922
 Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993
 Entrato in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 1° giugno 2004)
+(Stato 6 settembre 2005)
 
 Gli Stati Parti del presente Protocollo,
 essendo Parti della Convenzione per la repressione di atti illeciti contro la sicurezza
@@ -42,11 +42,11 @@ scoperto nel territorio di uno Stato Parte diverso dallo Stato nelle acque inter
 mare territoriale nel quale è situata la piattaforma fissa.
 3. Ai fini del presente Protocollo, per «piattaforma fissa» si intende un’isola artificiale, una installazione o struttura fissata in permanenza sul fondo del mare ai fini
 della esplorazione o dello sfruttamento di risorse o ad altri fini economici.
+
 RU 1993 1923; FF 1992 II 1313
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente
-Raccolta.
+presente Raccolta.
 2
 Art. 1 lett. b del DF del 28 sett. 1992 (RU 1993 1909)
 3
@@ -77,7 +77,9 @@ pericolo la sua sicurezza; oppure
 
 d)
 
-colloca o fa collocare su una piattaforma fissa, con qualsiasi mezzo, un dispositivo o una sostanza atta a distruggere la piattaforma fissa o di natura tale da mettere in pericolo la sua sicurezza; oppure
+colloca o fa collocare su una piattaforma fissa, con qualsiasi mezzo, un
+dispositivo o una sostanza atta a distruggere la piattaforma fissa o di natura
+tale da mettere in pericolo la sua sicurezza; oppure
 
 e)
 
@@ -137,8 +139,7 @@ Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
 
 3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale dell’Organizzazione marittima internazionale
 (in appresso denominato «Segretario generale»). Se in seguito detto Stato Parte
-elimina la legislazione che istituisce tal caso di giurisdizione, ne dà notifica al
-Segretario generale.
+elimina la legislazione che istituisce tal caso di giurisdizione, ne dà notifica al Segretario generale.
 4. Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
 giurisdizione per giudicare i reati di cui all’articolo 2 nei casi in cui il presunto si
 trova nel suo territorio ed esso non lo estrada verso uno qualsiasi degli Stati Parti che
@@ -253,7 +254,7 @@ RS 0.120
 
 Navigazione
 
-Campo d'applicazione del Protocollo il 1° marzo 2004
+Campo d’applicazione il 30 giugno 2005
 Stati partecipanti
 
 Ratifica
@@ -267,6 +268,7 @@ Austria
 Azerbaigian
 Barbados
 Belarus
+Belgio
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -282,6 +284,7 @@ Corea (Sud)
 Costa Rica
 Cuba*
 Danimarca*
+Dominica
 Ecuador
 Egitto*
 El Salvador
@@ -292,14 +295,14 @@ Francia*
 Germania
 Ghana
 Giappone
+Gibuti
+Giordania
+Grecia
 Grenada
+Guinea
 Guinea equatoriale
 Guyana
-India
-Islanda
-Isole Marshall
-Italia
-Kazakstan
+Honduras
 
 23 settembre
 19 giugno
@@ -309,6 +312,7 @@ Kazakstan
 26 gennaio
 6 maggio
 4 dicembre
+11 aprile
 13 febbraio
 28 luglio
 14 settembre
@@ -324,6 +328,7 @@ Kazakstan
 25 marzo
 20 novembre
 25 agosto
+12 ottobre
 10 marzo
 8 gennaio
 7 dicembre
@@ -334,14 +339,14 @@ Kazakstan
 6 novembre
 1° novembre
 24 aprile
+9 giugno
+2 luglio
+11 giugno
 9 gennaio
+1° febbraio
 14 gennaio
 30 gennaio
-15 ottobre
-28 maggio
-16 ottobre
-26 gennaio
-24 novembre
+17 maggio
 
 6
 
@@ -355,6 +360,7 @@ Entrata in vigore
 2004 A
 1994 A
 2002 A
+2005
 2002 A
 2003 A
 2000 A
@@ -370,6 +376,7 @@ Entrata in vigore
 2003
 2001 A
 1995
+2004 A
 2003 A
 1993
 2000 A
@@ -380,14 +387,14 @@ Entrata in vigore
 1990 A
 2002 A
 1998 A
+2004 A
+2004
+1993
 2002 A
+2005 A
 2004 A
 2003 A
-1999 A
-2002 A
-1995 A
-1990
-2003 A
+2005 A
 
 22 dicembre
 17 settembre
@@ -397,6 +404,7 @@ Entrata in vigore
 25 aprile
 4 agosto
 4 marzo
+10 luglio
 14 maggio
 26 ottobre
 13 dicembre
@@ -412,6 +420,7 @@ Entrata in vigore
 23 giugno
 18 febbraio
 23 novembre
+10 gennaio
 8 giugno
 8 aprile
 7 marzo
@@ -422,14 +431,14 @@ Entrata in vigore
 1° marzo
 30 gennaio
 23 luglio
+7 settembre
+30 settembre
+9 settembre
 9 aprile
+2 maggio
 13 aprile
 30 aprile
-13 gennaio
-26 agosto
-14 gennaio
-1° marzo
-24 febbraio
+15 agosto
 
 2003
 2002
@@ -439,6 +448,7 @@ Entrata in vigore
 2004
 1994
 2003
+2005
 2002
 2003
 2000
@@ -454,6 +464,7 @@ Entrata in vigore
 2003
 2002
 1995
+2005
 2003
 1993
 2001
@@ -464,14 +475,14 @@ Entrata in vigore
 1992
 2003
 1998
+2004
+2004
+1993
 2002
+2005
 2004
 2003
-2000
-2002
-1996
-1992
-2004
+2005
 
 Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
 
@@ -480,7 +491,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+India
+Irlanda
+Islanda
+Isole Marshall
+Italia
+Kazakstan
 Kenya
+Kuwait
 Lettonia
 Libano
 Liberia
@@ -490,6 +508,7 @@ Lituania
 Mali
 Malta
 Marocco
+Maurizio
 Messico*
 Monaco
 Mozambico
@@ -501,18 +520,223 @@ Paesi Bassi*
 Pakistan
 Palau
 Panama
+Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
+Regno Unito*
 Isola di Man
+Repubblica Ceca
 Romania
 Russia
 Saint Vincent e Grenadine
+Santa Lucia
 Seicelle
+Senegal
+Serbia e Montenegro
 Siria
+
+15 ottobre
+10 settembre
+28 maggio
+16 ottobre
+26 gennaio
+24 novembre
+21 gennaio
+30 giugno
+4 dicembre
+16 dicembre
+5 ottobre
+8 agosto
+8 novembre
+30 gennaio
+29 aprile
+20 novembre
+8 gennaio
+3 agosto
+13 maggio
+25 gennaio
+8 gennaio
+19 settembre
+18 aprile
+10 giugno
+24 settembre
+5 marzo
+20 settembre
+4 dicembre
+3 luglio
+12 novembre
+19 luglio
+25 giugno
+5 gennaio
+18 settembre
+3 maggio
+8 febbraio
+10 dicembre
+2 giugno
+4 maggio
+9 ottobre
+20 maggio
+24 gennaio
+9 agosto
+2 marzo
+24 marzo
+
+0.747.711
+
+Entrata in vigore
+
+1999 A
+2004 A
+2002 A
+1995 A
+1990
+2003 A
+2002 A
+2003 A
+2002 A
+1994 A
+1995
+2002 A
+2002 A
+2003 A
+2002 A
+2001 A
+2002
+2004 A
+1994 A
+2002 A
+2003 A
+2003 A
+1991
+1999
+1990 A
+1992
+2000 A
+2001 A
+2002 A
+2004 A
+2001 A
+1991
+1996 A
+2003 A
+1991
+1999
+2004
+1993 A
+2001
+2001 A
+2004 A
+1989
+2004 A
+2005 A
+2003 A
+
+13 gennaio
+9 dicembre
+26 agosto
+14 gennaio
+1° marzo
+24 febbraio
+21 aprile
+28 settembre
+4 marzo
+16 marzo
+3 gennaio
+6 novembre
+6 febbraio
+30 aprile
+28 luglio
+18 febbraio
+8 aprile
+1° novembre
+11 agosto
+25 aprile
+8 aprile
+18 dicembre
+1° marzo
+8 settembre
+1° marzo
+3 giugno
+19 dicembre
+4 marzo
+1° ottobre
+10 febbraio
+17 ottobre
+1° marzo
+4 aprile
+17 dicembre
+1° marzo
+7 maggio
+10 marzo
+31 agosto
+2 agosto
+7 gennaio
+18 agosto
+1° marzo
+7 novembre
+31 maggio
+22 marzo
+
+2000
+2004
+2002
+1996
+1992
+2004
+2002
+2003
+2003
+1995
+1996
+2002
+2003
+2003
+2002
+2002
+2002
+2004
+1994
+2002
+2003
+2003
+1992
+1999
+1992
+1992
+2000
+2002
+2002
+2005
+2001
+1992
+1996
+2003
+1992
+1999
+2005
+1993
+2001
+2002
+2004
+1992
+2004
+2005
+2003
+7
+
+0.747.711
+
+Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Slovacchia
+Slovenia
 Spagna
 Stati Uniti
 Sudan
@@ -525,40 +749,16 @@ Trinidad e Tobago
 Tunisia
 Turchia*
 Turkmenistan
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Vietnam
+Yemen
 
-21 gennaio
-4 dicembre
-16 dicembre
-5 ottobre
-8 agosto
-8 novembre
-30 gennaio
-29 aprile
-20 novembre
-8 gennaio
-13 maggio
-25 gennaio
-8 gennaio
-19 settembre
-18 aprile
-10 giugno
-24 settembre
-5 marzo
-20 settembre
-4 dicembre
-3 luglio
-19 luglio
-25 giugno
-5 gennaio
-18 settembre
-3 maggio
-8 febbraio
-2 giugno
-4 maggio
-9 ottobre
-24 gennaio
-24 marzo
 8 dicembre
+18 luglio
 7 luglio
 6 dicembre
 22 maggio
@@ -571,167 +771,6 @@ Turkmenistan
 6 marzo
 6 marzo
 8 giugno
-
-0.747.711
-
-Entrata in vigore
-
-2002 A
-2002 A
-1994 A
-1995
-2002 A
-2002 A
-2003 A
-2002 A
-2001 A
-2002
-1994 A
-2002 A
-2003 A
-2003 A
-1991
-1999
-1990 A
-1992
-2000 A
-2001 A
-2002 A
-2001 A
-1991
-1996 A
-2003 A
-1991
-1999
-1993 A
-2001
-2001 A
-1989
-2003 A
-2000 A
-1989
-1994
-2000 A
-1990
-1993
-2003 A
-2003 A
-2002 A
-1989 A
-1998 A
-1998
-1999 A
-
-21 aprile
-4 marzo
-16 marzo
-3 gennaio
-6 novembre
-6 febbraio
-30 aprile
-28 luglio
-18 febbraio
-8 aprile
-11 agosto
-25 aprile
-8 aprile
-18 dicembre
-1° marzo
-8 settembre
-1° marzo
-3 giugno
-19 dicembre
-4 marzo
-1° ottobre
-17 ottobre
-1° marzo
-4 aprile
-17 dicembre
-1° marzo
-7 maggio
-31 agosto
-2 agosto
-7 gennaio
-1° marzo
-22 marzo
-8 marzo
-1° marzo
-6 marzo
-20 agosto
-1° marzo
-10 giugno
-16 luglio
-8 giugno
-6 marzo
-1° marzo
-4 giugno
-4 giugno
-6 settembre
-
-2002
-2003
-1995
-1996
-2002
-2003
-2003
-2002
-2002
-2002
-1994
-2002
-2003
-2003
-1992
-1999
-1992
-1992
-2000
-2002
-2002
-2001
-1992
-1996
-2003
-1992
-1999
-1993
-2001
-2002
-1992
-2003
-2000
-1992
-1995
-2000
-1992
-1993
-2003
-2003
-2003
-1992
-1998
-1998
-1999
-7
-
-0.747.711
-
-Navigazione
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Vietnam
-Yemen
-
 21 aprile
 9 novembre
 10 agosto
@@ -746,6 +785,20 @@ Yemen
 
 Entrata in vigore
 
+2000 A
+2003 A
+1989
+1994
+2000 A
+1990
+1993
+2003 A
+2003 A
+2002 A
+1989 A
+1998 A
+1998
+1999 A
 1994
 1989
 2001 A
@@ -754,6 +807,20 @@ Entrata in vigore
 2002 A
 2000 A
 
+8 marzo
+16 ottobre
+1° marzo
+6 marzo
+20 agosto
+1° marzo
+10 giugno
+16 luglio
+8 giugno
+6 marzo
+1° marzo
+4 giugno
+4 giugno
+6 settembre
 20 luglio
 1° marzo
 8 novembre
@@ -762,6 +829,20 @@ Entrata in vigore
 10 ottobre
 28 settembre
 
+2000
+2003
+1992
+1995
+2000
+1992
+1993
+2003
+2003
+2003
+1992
+1998
+1998
+1999
 1994
 1992
 2001
@@ -771,6 +852,6 @@ Entrata in vigore
 2000
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organisazzione internazionale per la navigazione marittima (IMO):
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO):
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
