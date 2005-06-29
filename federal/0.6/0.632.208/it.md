@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accordo del 9 dicembre 2002 che istituisce in organizzazione intergovernativa l'Agenzia di cooperazione e d'informazione per il commercio internazionale (ACICI) (con all.)"
 lang: "it"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20040430/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20040430-it-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20050630/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20050630-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 12 marzo 2004
 Entrato in vigore per la Svizzera il 30 aprile 2004
 
-(Stato 31 agosto 2004)
+(Stato 2 agosto 2005)
 
 Le Parti al presente Accordo
 prendendo atto dell’importanza crescente del commercio internazionale quale motore
@@ -36,8 +36,7 @@ quale partecipi l’insieme degli Stati dell’Organizzazione mondiale del comme
 (OMC),
 riconoscendo che occorre rafforzare la capacità dei Paesi in sviluppo e dei Paesi a
 economia in transizione che dispongono di risorse limitate, incluse le piccole
-economie vulnerabili, con priorità ai Paesi meno avanzati e ai Paesi senza rappresentanza a Ginevra, a partecipare efficacemente ai lavori dell’OMC e al sistema
-commerciale internazionale, e condividendo l’aspirazione di vedere adeguatamente
+economie vulnerabili, con priorità ai Paesi meno avanzati e ai Paesi senza rappresentanza a Ginevra, a partecipare efficacemente ai lavori dell’OMC e al sistema commerciale internazionale, e condividendo l’aspirazione di vedere adeguatamente
 rappresentati a Ginevra tutti i Membri e gli Osservatori dell’OMC,
 riconoscendo inoltre le difficoltà che tali Paesi con risorse limitate incontrano nel
 partecipare effettivamente alle attività dell’OMC, in particolare se non hanno una
@@ -222,8 +221,7 @@ Direttore esecutivo e Segretariato
 
 Il direttore esecutivo:
 (a) gestisce le attività correnti dell’ACICI;
-(b) assume, dirige e licenzia il personale del Segretariato dell’ACICI, conformemente al regolamento del personale adottato dal Consiglio dei
-rappresentanti;
+(b) assume, dirige e licenzia il personale del Segretariato dell’ACICI, conformemente al regolamento del personale adottato dal Consiglio dei rappresentanti;
 (c) assume e controlla i consulenti;
 (d) sottopone per esame al Consiglio d’amministrazione e per approvazione al
 Consiglio dei rappresentanti proposte concernenti il programma di lavoro, il
@@ -485,47 +483,60 @@ Nota: le equivalenze in franchi svizzeri sono basate sui tassi di cambio medi de
 
 Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
 
-Campo d’applicazione dell’Accordo il 18 maggio 2004
+Campo d’applicazione il 30 giugno 2005
 Stati partecipanti
 
 Ratifica
-Firma senza riserva di
-ratificazione (F)
+Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
 
+Afghanistan
 Algeria
+Barbados
 Benin
 Bhutan
 Bolivia
 Burundi
 Cambogia
 Capo Verde
-Ciada
+Ciad
 Congo (Brazzaville)
 Danimarca
 Etiopia
+Finlandia
 Gambia
+Giamaica
 Giordania
+Guatemala
 Guinea
 Guyana
 Haiti
 Honduras
 Irlanda
+Mali
+Marocco
 Mauritania
 Maurizio
+Moldova
+Mongolia
+Montenegro
 Mozambicoa
 Nicaragua
 Nigeria
 Paesi Bassi
-Repubblica dominicana
+Regno Unito
+Rep. Centrafricana
+Repubblica Dominicana
+Ruanda
+Saint Lucia
+Samoa
 Sri Lanka
 Svezia
-Svizzera
-Togo
-Vanuatu
-Yemen
-Zambia
 
+22 dicembre
 10 gennaio
+31 dicembre
 14 febbraio
 9 dicembre
 9 dicembre
@@ -536,33 +547,41 @@ Zambia
 3 febbraio
 9 dicembre
 9 dicembre
+4 febbraio
 24 novembre
+23 dicembre
 7 luglio
+13 dicembre
 20 ottobre
 13 settembre
 9 dicembre
 9 dicembre
 13 febbraio
+13 dicembre
+14 giugno
 23 luglio
 24 marzo
+17 dicembre
+18 marzo
+2 giugno
 11 marzo
 10 ottobre
 31 gennaio
 22 gennaio
+8 febbraio
+30 marzo
 9 dicembre
+17 dicembre
+21 giugno
+17 giugno
 20 maggio
 20 dicembre
-12 marzo
-9 dicembre
-12 settembre
-25 marzo
-9 dicembre
-
-a
 
 Entrata in vigore
 
+2004 F
 2003 F
+2004 F
 2003 F
 2002 F
 2002 F
@@ -573,29 +592,39 @@ Entrata in vigore
 2003 F
 2002 F
 2002 F
-2003 F
-2003 F
-2003 F
-2003 F
-2002 F
-2002 F
-2004
-2003 F
+2005
 2003 F
 2004 F
 2003 F
-2003 Si
-2004
+2004 F
+2003 F
+2003 F
 2002 F
+2002 F
+2004
+2004 F
+2005 A
+2003 F
+2003 F
+2004
+2005
+2005 A
+2004 F
+2003 F
+2003 F
+2004
+2005
+2005 A
+2002 F
+2004 F
+2005 A
+2005 A
 2003 F
 2002
-2004
-2002 F
-2003 F
-2003 F
-2002 F
 
+21 gennaio
 30 aprile
+30 gennaio
 30 aprile
 30 aprile
 30 aprile
@@ -606,28 +635,39 @@ Entrata in vigore
 30 aprile
 30 aprile
 30 aprile
+6 marzo
+30 aprile
+22 gennaio
+30 aprile
+12 gennaio
 30 aprile
 30 aprile
 30 aprile
 30 aprile
 30 aprile
+12 gennaio
+14 luglio
+30 aprile
+30 aprile
+16 gennaio
+17 aprile
+2 luglio
 30 aprile
 30 aprile
 30 aprile
 30 aprile
+10 marzo
+29 aprile
 30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
+16 gennaio
+21 luglio
+17 luglio
 30 aprile
 30 aprile
 
+2005
+2004
+2005
 2004
 2004
 2004
@@ -638,35 +678,83 @@ Entrata in vigore
 2004
 2004
 2004
+2005
+2004
+2005
+2004
+2005
 2004
 2004
 2004
 2004
 2004
+2005
+2005
+2004
+2004
+2005
+2005
+2005
 2004
 2004
 2004
 2004
+2005
+2005
+2004
+2005
+2005
+2005
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-Firma dopo il 31 dic. 2003, dopo la fine del periodo previsto nel par. 1 dell’art. 16 dell’Acc.
-
 11
 
 0.632.208
 
+Tariffe doganali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
+
+Svizzera
+Togo
+Uganda
+Vanuatu
+Yemen
+Zambia
+
+12 marzo
+9 dicembre
+13 dicembre
+12 settembre
+25 marzo
+9 dicembre
+
 12
 
-Tariffe doganali
+Entrata in vigore
+
+2004
+2002 F
+2004 F
+2003 F
+2003 F
+2002 F
+
+30 aprile
+30 aprile
+12 gennaio
+30 aprile
+30 aprile
+30 aprile
+
+2004
+2004
+2005
+2004
+2004
+2004
