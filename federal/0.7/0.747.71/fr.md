@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2004-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20040303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20040303-fr-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20050630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20050630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 1er juin 2004)
+(Etat le 16 août 2005)
 
 Les Etats Parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement de
@@ -83,7 +83,7 @@ engins à portance dynamique, les engins submersibles et tous les autres engins 
 
 2
 
-Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
+Répression d’actes illicites contre la sécurité de la navigation maritime
 
 0.747.71
 
@@ -217,7 +217,7 @@ de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers
 
 4
 
-Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
+Répression d’actes illicites contre la sécurité de la navigation maritime
 
 0.747.71
 
@@ -305,7 +305,7 @@ prévues par le droit de l’Etat Partie requis.
 
 6
 
-Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
+Répression d’actes illicites contre la sécurité de la navigation maritime
 
 0.747.71
 
@@ -401,7 +401,7 @@ lesdites dispositions envers tout Etat Partie qui a formulé une telle réserve.
 
 RS 0.193.501
 
-Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
+Répression d’actes illicites contre la sécurité de la navigation maritime
 
 0.747.71
 
@@ -489,7 +489,7 @@ foi.
 
 10
 
-Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
+Répression d’actes illicites contre la sécurité de la navigation maritime
 
 0.747.71
 
@@ -504,7 +504,7 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application de la convention le 3 mars 2004
+Champ d’application le 30 juin 2005
 Etats parties
 
 Ratification
@@ -520,6 +520,7 @@ Autriche
 Azerbaïdjan
 Barbade
 Bélarus
+Belgique
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -535,6 +536,7 @@ Corée (Sud)
 Costa Rica
 Cuba*
 Danemark*
+Djibouti
 Dominique
 Egypte*
 El Salvador
@@ -548,11 +550,9 @@ Gambie
 Ghana
 Grèce
 Grenade
+Guinée
 Guinée équatoriale
 Guyana
-Hongrie
-Inde*
-Islande
 
 23 septembre
 19 juin
@@ -564,6 +564,7 @@ Islande
 26 janvier
 6 mai
 4 décembre
+11 avril
 13 février
 28 juillet
 14 septembre
@@ -579,6 +580,7 @@ Islande
 25 mars
 20 novembre
 25 août
+9 juin
 31 août
 8 janvier
 7 décembre
@@ -592,11 +594,9 @@ Islande
 1er novembre
 11 juin
 9 janvier
+1er février
 14 janvier
 2 janvier
-9 novembre
-15 octobre
-28 mai
 
 12
 
@@ -612,6 +612,7 @@ Entrée en vigueur
 2004 A
 1994 A
 2002 A
+2005
 2002 A
 2003
 2000 A
@@ -627,6 +628,7 @@ Entrée en vigueur
 2003
 2001 A
 1995
+2004 A
 2001 A
 1993
 2000 A
@@ -640,11 +642,9 @@ Entrée en vigueur
 2002 A
 1993
 2002 A
+2005 A
 2004 A
 2003 A
-1989
-1999 A
-2002 A
 
 22 décembre
 17 septembre
@@ -656,6 +656,7 @@ Entrée en vigueur
 25 avril
 4 août
 4 mars
+10 juillet
 14 mai
 26 octobre
 13 décembre
@@ -671,6 +672,7 @@ Entrée en vigueur
 23 juin
 18 février
 23 novembre
+7 septembre
 29 novembre
 8 avril
 7 mars
@@ -684,11 +686,9 @@ Entrée en vigueur
 30 janvier
 9 septembre
 9 avril
+2 mai
 13 avril
 2 avril
-1er mars
-13 janvier
-26 août
 
 2003
 2002
@@ -700,6 +700,7 @@ Entrée en vigueur
 2004
 1994
 2002
+2005
 2002
 2003
 2000
@@ -715,6 +716,7 @@ Entrée en vigueur
 2003
 2002
 1995
+2004
 2001
 1993
 2001
@@ -728,117 +730,124 @@ Entrée en vigueur
 2003
 1993
 2002
+2005
 2004
 2003
-1992
-2000
-2002
 
-Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
+Répression d’actes illicites contre la sécurité de la navigation maritime
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Honduras
+Hongrie
+Inde*
+Irlande
+Islande
 Italie
-26 janvier
 Japon
-24 avril
+Jordanie
 Kazakhstan
-24 novembre
 Kenya
-21 janvier
+Koweït
 Lettonie
-4 décembre
 Liban
-16 décembre
 Libéria
-5 octobre
 Libye
-8 août
 Liechtenstein
-8 novembre
 Lituanie
-30 janvier
 Mali
-29 avril
 Malte
-20 novembre
 Maroc
-8 janvier
 Marshall, Iles
-29 novembre
+Maurice
 Mexique*
-13 mai
 Micronésie
-10 février
 Monaco
-25 janvier
 Mozambique*
-8 janvier
 Myanmar*
-19 septembre
+Namibie
+Nigéria
 Norvège
-18 avril
 Nouvelle-Zélande
-10 juin
 Oman
-24 septembre
 Ouganda
-11 novembre
 Ouzbékistan
-25 septembre
 Pakistan
-20 septembre
 Palaos
-4 décembre
 Panama
-3 juillet
+Paraguay
 Pays-Bas
-5 mars
 Pérou
-19 juillet
 Philippines
-6 janvier
 Pologne
-25 juin
 Portugal*
-5 janvier
 Qatar*
+République tchèque
+
+17 mai
+9 novembre
+15 octobre
+10 septembre
+28 mai
+26 janvier
+24 avril
+2 juillet
+24 novembre
+21 janvier
+30 juin
+4 décembre
+16 décembre
+5 octobre
+8 août
+8 novembre
+30 janvier
+29 avril
+20 novembre
+8 janvier
+29 novembre
+3 août
+13 mai
+10 février
+25 janvier
+8 janvier
+19 septembre
+20 juillet
+24 février
+18 avril
+10 juin
+24 septembre
+11 novembre
+25 septembre
+20 septembre
+4 décembre
+3 juillet
+12 novembre
+5 mars
+19 juillet
+6 janvier
+25 juin
+5 janvier
 18 septembre
-Roumanie
-2 juin
-Royaume-Uni
-3 mai
-Ile de Man
-8 février
-Russie*
-4 mai
-Saint-Kitts-et-Nevis
-17 janvier
-Saint-Vincent-et-les Grenadines 9 octobre
-Seychelles
-24 janvier
-Slovaquie
-8 décembre
-Soudan
-22 mai
-Sri Lanka
-4 septembre
-Suède
-13 septembre
-Suisse
-12 mars
+10 décembre
 
 0.747.71
 
 Entrée en vigueur
 
+2005 A
+1989
+1999 A
+2004 A
+2002 A
 1990
 1998 A
+2004 A
 2003 A
 2002 A
+2003 A
 2002 A
 1994 A
 1995
@@ -849,11 +858,14 @@ Entrée en vigueur
 2001 A
 2002
 1994 A
+2004 A
 1994 A
 2003 A
 2002 A
 2003 A
 2003 A
+2004 A
+2004
 1991
 1999
 1990 A
@@ -862,29 +874,26 @@ Entrée en vigueur
 2000 A
 2001 A
 2002 A
+2004 A
 1992
 2001 A
 2004
 1991
 1996 A
 2003 A
-1993 A
-1991
-1999
-2001
-2002 A
-2001 A
-1989
-2000 A
-2000 A
-2000 A
-1990
-1993
+2004 A
 
+15 août
+1er mars
+13 janvier
+9 décembre
+26 août
 1er mars
 23 juillet
+30 septembre
 22 février
 21 avril
+28 septembre
 4 mars
 16 mars
 3 janvier
@@ -895,11 +904,14 @@ Entrée en vigueur
 18 février
 8 avril
 27 février
+1er novembre
 11 août
 11 mai
 25 avril
 8 avril
 18 décembre
+18 octobre
+24 mai
 1er mars
 8 septembre
 1er mars
@@ -908,29 +920,26 @@ Entrée en vigueur
 19 décembre
 4 mars
 1er octobre
+10 février
 3 juin
 17 octobre
 5 avril
 1er mars
 4 avril
 17 décembre
-31 août
-1er mars
-7 mai
-2 août
-17 avril
-7 janvier
-1er mars
-8 mars
-20 août
-3 décembre
-1er mars
-10 juin
+10 mars
 
+2005
+1992
+2000
+2004
+2002
 1992
 1998
 2004
+2004
 2002
+2003
 2003
 1995
 1996
@@ -941,11 +950,14 @@ Entrée en vigueur
 2002
 2002
 1995
+2004
 1994
 2003
 2002
 2003
 2003
+2004
+2004
 1992
 1999
 1992
@@ -954,71 +966,115 @@ Entrée en vigueur
 2000
 2002
 2002
+2005
 1992
 2001
 2004
 1992
 1996
 2003
-1993
-1992
-1999
-2001
-2002
-2002
-1992
-2001
-2000
-2000
-1992
-1993
+2005
 13
 
 0.747.71
 
-Navigation
-
 Etats parties
+
+Navigation
 
 Ratification
 Adhésion (A)
 
+Roumanie
+2 juin
+Royaume-Uni
+3 mai
+Ile de Man
+8 février
+Russie*
+4 mai
+Sainte-Lucie
+20 mai
+Saint-Kitts-et-Nevis
+17 janvier
+Saint-Vincent-et-les Grenadines 9 octobre
+Samoa
+18 mai
+Sénégal
+9 août
+Serbie-et-Monténégro
+10 mai
+Seychelles
+24 janvier
+Singapour
+3 février
+Slovaquie
+8 décembre
+Slovénie
+18 juillet
+Soudan
+22 mai
+Sri Lanka
+4 septembre
+Suède
+13 septembre
+Suisse
+12 mars
 Swaziland
-Syrie
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie*
-Ukraine
-Uruguay
-Vanuatu
-Vietnam*
-Yémen
-
 17 avril
+Syrie
 24 mars
+Tanzanie
+11 mai
+Togo
 10 mars
+Tonga
 6 décembre
+Trinité-et-Tobago
 27 juillet
+Tunisie*
 6 mars
+Turkménistan
 8 juin
+Turquie*
 6 mars
+Ukraine
 21 avril
+Uruguay
 10 août
+Vanuatu
 18 février
+Vietnam*
 12 juillet
+Yémen
 30 juin
-
 *
 
 14
 
 Entrée en vigueur
 
+1993 A
+1991
+1999
+2001
+2004 A
+2002 A
+2001 A
+2004 A
+2004 A
+2004 A
+1989
+2004 A
+2000 A
+2003 A
+2000 A
+2000 A
+1990
+1993
 2003
 2003 A
+2005 A
 2003 A
 2002 A
 1989 A
@@ -1031,8 +1087,27 @@ Entrée en vigueur
 2002 A
 2000 A
 
+31 août
+1er mars
+7 mai
+2 août
+18 août
+17 avril
+7 janvier
+16 août
+7 novembre
+8 août
+1er mars
+3 mai
+8 mars
+16 octobre
+20 août
+3 décembre
+1er mars
+10 juin
 16 juillet
 22 juin
+9 août
 8 juin
 6 mars
 1er mars
@@ -1045,8 +1120,27 @@ Entrée en vigueur
 10 octobre
 28 septembre
 
+1993
+1992
+1999
+2001
+2004
+2002
+2002
+2004
+2004
+2004
+1992
+2004
+2001
+2003
+2000
+2000
+1992
+1993
 2003
 2003
+2005
 2003
 2003
 1992
@@ -1059,7 +1153,7 @@ Entrée en vigueur
 2002
 2000
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus à
