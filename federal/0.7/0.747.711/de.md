@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20040301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20040301-de-pdf-a.pdf"
+version: "2005-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20050630/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20050630-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 1. Juni 2004)
+(Stand am 6. September 2005)
 
 Die Vertragsstaaten dieses Protokolls –
 als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt3,
@@ -249,11 +249,13 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich des Protokolls am 1. März 2004
+Geltungsbereich am 30. Juni 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Afghanistan
 Ägypten*
@@ -264,6 +266,7 @@ Aserbaidschan
 Australien
 Barbados
 Belarus
+Belgien
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -275,6 +278,8 @@ China*
 Costa Rica
 Dänemark*
 Deutschland
+Dominica
+Dschibuti
 Ecuador
 El Salvador
 Estland
@@ -282,202 +287,177 @@ Finnland
 Frankreich*
 Ghana
 Grenada
+Griechenland
+Guinea
 Guyana
+Honduras
 Indien
+Irland
 Island
 Italien
 Japan
 Jemen
+Jordanien
 Kanada
 Kap Verde
-Kasachstan
-Katar
-Kenia
-Korea (Süd-)
-Kuba*
-Lettland
-Libanon
-Liberia
 
-23. September
+23. September 2003 B
 8. Januar
+1993
 19. Juni
+2002 B
 14. Januar
-26. November
+2004 B
+26. November 2003
 26. Januar
+2004 B
 19. Februar
+1993 B
 6. Mai
-4. Dezember
+1994 B
+4. Dezember 2002 B
+11. April
+2005
 13. Februar
+2002 B
 28. Juli
-14. September
-4. Dezember
+2003 B
+14. September 2000 B
+4. Dezember 2003
 8. Juli
+1999
 15. Januar
+2004 B
 22. April
+1994
 20. August
+1991
 25. März
+2003
 25. August
-6. November
+1995
+6. November 1990 B
+12. Oktober
+2004 B
+9. Juni
+2004 B
 10. März
-7. Dezember
+2003 B
+7. Dezember 2000 B
 28. Januar
+2004 B
 28. April
-2. Dezember
-1. November
+2000 B
+2. Dezember 1991
+1. November 2002 B
 9. Januar
+2002 B
+11. Juni
+1993
+1. Februar
+2005 B
 30. Januar
+2003 B
+17. Mai
+2005 B
 15. Oktober
+1999 B
+10. September 2004 B
 28. Mai
+2002 B
 26. Januar
+1990
 24. April
+1998 B
 30. Juni
+2000 B
+2. Juli
+2004
 18. Juni
+1993
 3. Januar
-24. November
-18. September
-21. Januar
-10. Juni
-20. November
-4. Dezember
-16. Dezember
-5. Oktober
+2003 B
+
+22. Dezember 2003
+8. April
+1993
+17. September 2002
+13. April
+2004
+24. Februar
+2004
+25. April
+2004
+20. Mai
+1993
+4. August
+1994
+4. März
+2003
+10. Juli
+2005
+14. Mai
+2002
+26. Oktober
+2003
+13. Dezember 2000
+3. März
+2004
+6. Oktober
+1999
+14. April
+2004
+21. Juli
+1994
+1. März
+1992
+23. Juni
+2003
+23. November 1995
+1. März
+1992
+10. Januar
+2005
+7. September 2004
+8. Juni
+2003
+7. März
+2001
+27. April
+2004
+27. Juli
+2000
+1. März
+1992
+30. Januar
+2003
+9. April
+2002
+9. September 1993
+2. Mai
+2005
+30. April
+2003
+15. August
+2005
+13. Januar
+2000
+9. Dezember 2004
+26. August
+2002
+1. März
+1992
+23. Juli
+1998
+28. September 2000
+30. September 2004
+16. September 1993
+3. April
+2003
 
 6
 
-In-Kraft-Treten
-
-2003 B
-1993
-2002 B
-2004 B
-2003
-2004 B
-1993 B
-1994 B
-2002 B
-2002 B
-2003 B
-2000 B
-2003
-1999
-2004 B
-1994
-1991
-2003
-1995
-1990 B
-2003 B
-2000 B
-2004 B
-2000 B
-1991
-2002 B
-2002 B
-2003 B
-1999 B
-2002 B
-1990
-1998 B
-2000 B
-1993
-2003 B
-2003 B
-2003 B
-2002 B
-2003
-2001 B
-2002 B
-1994 B
-1995
-
-22. Dezember
-8. April
-17. September
-13. April
-24. Februar
-25. April
-20. Mai
-4. August
-4. März
-14. Mai
-26. Oktober
-13. Dezember
-3. März
-6. Oktober
-14. April
-21. Juli
-1. März
-23. Juni
-23. November
-1. März
-8. Juni
-7. März
-27. April
-27. Juli
-1. März
-30. Januar
-9. April
-30. April
-13. Januar
-26. August
-1. März
-23. Juli
-28. September
-16. September
-3. April
-24. Februar
-17. Dezember
-21. April
-8. September
-18. Februar
-4. März
-16. März
-3. Januar
-
-2003
-1993
-2002
-2004
-2004
-2004
-1993
-1994
-2003
-2002
-2003
-2000
-2004
-1999
-2004
-1994
-1992
-2003
-1995
-1992
-2003
-2001
-2004
-2000
-1992
-2003
-2002
-2003
-2000
-2002
-1992
-1998
-2000
-1993
-2003
-2004
-2003
-2002
-2003
-2002
-2003
-1995
-1996
+0.747.711
 
 Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
 
@@ -486,237 +466,211 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Libyen
-8. August
-Liechtenstein
-8. November
-Litauen
-30. Januar
-Mali
-29. April
-Malta
-20. November
-Marokko
-8. Januar
-Marshallinseln
-16. Oktober
-Mexiko*
-13. Mai
-Monaco
-25. Januar
-Mosambik
-8. Januar
-Myanmar
-19. September
-Neuseeland
-10. Juni
-Niederlande*
-5. März
-Norwegen
-18. April
-Oman
-24. September
-Österreich
-28. Dezember
-Pakistan
-20. September
-Palau
-4. Dezember
-Panama
-3. Juli
-Peru
-19. Juli
-Philippinen
-6. Januar
-Polen
-25. Juni
-Portugal
-5. Januar
-Rumänien
-2. Juni
-Russland
-4. Mai
-St. Vincent und die Grenadinen 9. Oktober
-Schweden
-13. September
-Schweiz
-12. März
-Seychellen
-24. Januar
-Slowakei
-8. Dezember
-Spanien
-7. Juli
-Sudan
-22. Mai
-Swasiland
-17. April
-Syrien
-24. März
-Togo
-10. März
-Tonga
-6. Dezember
-Trinidad und Tobago
-27. Juli
-Tunesien
-6. März
-Türkei*
-6. März
-Turkmenistan
-8. Juni
-Ukraine
-21. April
-Ungarn
-9. November
-Uruguay
-10. August
-Usbekistan
-25. September
-Vanuatu
-18. Februar
-
-0.747.711
-
 In-Kraft-Treten
 
-2002 B
-2002 B
-2003 B
-2002 B
-2001 B
-2002
-1995 B
-1994 B
-2002 B
-2003 B
-2003 B
-1999
-1992
-1991
-1990 B
-1989 B
-2000 B
-2001 B
-2002 B
-2001 B
-2004
-1991
-1996 B
-1993 B
-2001
-2001 B
-1990
-1993
-1989
-2000 B
-1989
-2000 B
-2003 B
-2003 B
-2003 B
-2002 B
-1989 B
-1998 B
-1998
-1999 B
-1994
-1989
-2001 B
-2000 B
-1999 B
+Kasachstan
+Katar
+Kenia
+Korea (Süd-)
+Kuba*
+Kuwait
+Lettland
+Libanon
+Liberia
+Libyen
+Liechtenstein
+Litauen
+Mali
+Malta
+Marokko
+Marshallinseln
+Mauritius
+Mexiko*
+Monaco
+Mosambik
+Myanmar
+Neuseeland
+Niederlande*
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
+St. Lucia
+St. Vincent und die Grenadinen
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Slowakei
+Slowenien
 
-6. November
-6. Februar
-30. April
-28. Juli
-18. Februar
-8. April
-14. Januar
-11. August
-25. April
-8. April
-18. Dezember
-8. September
-3. Juni
-1. März
-1. März
-1. März
-19. Dezember
-4. März
-1. Oktober
-17. Oktober
-5. April
-1. März
-4. April
-31. August
-2. August
-7. Januar
-1. März
+24. November 2003 B
+18. September 2003 B
+21. Januar
+2002 B
 10. Juni
-1. März
-8. März
-1. März
-20. August
-16. Juli
-22. März
-8. Juni
-6. März
-1. März
-4. Juni
-4. Juni
-6. September
-20. Juli
-1. März
-8. November
-24. Dezember
-19. Mai
-
-2002
 2003
-2003
+20. November 2001 B
+30. Juni
+2003 B
+4. Dezember 2002 B
+16. Dezember 1994 B
+5. Oktober
+1995
+8. August
+2002 B
+8. November 2002 B
+30. Januar
+2003 B
+29. April
+2002 B
+20. November 2001 B
+8. Januar
 2002
-2002
-2002
-1996
-1994
-2002
-2003
-2003
+16. Oktober
+1995 B
+3. August
+2004 B
+13. Mai
+1994 B
+25. Januar
+2002 B
+8. Januar
+2003 B
+19. September 2003 B
+10. Juni
 1999
+5. März
 1992
-1992
-1992
-1992
-2000
-2002
-2002
-2001
+18. April
+1991
+24. September 1990 B
+28. Dezember 1989 B
+20. September 2000 B
+4. Dezember 2001 B
+3. Juli
+2002 B
+12. November 2004 B
+19. Juli
+2001 B
+6. Januar
 2004
-1992
-1996
-1993
+25. Juni
+1991
+5. Januar
+1996 B
+2. Juni
+1993 B
+4. Mai
 2001
+20. Mai
+2004 B
+9. Oktober
+2001 B
+13. September 1990
+12. März
+1993
+9. August
+2004 B
+2. März
+2005 B
+24. Januar
+1989
+8. Dezember 2000 B
+18. Juli
+2003 B
+
+24. Februar
+2004
+17. Dezember 2003
+21. April
 2002
-1992
-1993
-1992
-2000
-1992
-2000
+8. September 2003
+18. Februar
+2002
+28. September 2003
+4. März
 2003
+16. März
+1995
+3. Januar
+1996
+6. November 2002
+6. Februar
 2003
+30. April
 2003
-2003
-1992
-1998
-1998
-1999
+28. Juli
+2002
+18. Februar
+2002
+8. April
+2002
+14. Januar
+1996
+1. November 2004
+11. August
 1994
+25. April
+2002
+8. April
+2003
+18. Dezember 2003
+8. September 1999
+3. Juni
 1992
+1. März
+1992
+1. März
+1992
+1. März
+1992
+19. Dezember 2000
+4. März
+2002
+1. Oktober
+2002
+10. Februar
+2005
+17. Oktober
 2001
+5. April
+2004
+1. März
+1992
+4. April
+1996
+31. August
+1993
+2. August
+2001
+18. August
+2004
+7. Januar
+2002
+1. März
+1992
+10. Juni
+1993
+7. November 2004
+31. Mai
+2005
+1. März
+1992
+8. März
 2000
-1999
+16. Oktober
+2003
 7
 
 0.747.711
@@ -728,45 +682,115 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
+Spanien
+Sudan
+Swasiland
+Syrien
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei*
+Turkmenistan
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
 Vereinigte Staaten
-Vereinigtes Königreich
+Vereinigtes Königreich*
 Insel Man
 Vietnam
 Zypern
 
-6. Dezember
+7. Juli
+1989
+22. Mai
+2000 B
+17. April
+2003 B
+24. März
+2003 B
+10. März
+2003 B
+6. Dezember 2002 B
+27. Juli
+1989 B
+10. Dezember 2004
+6. März
+1998 B
+6. März
+1998
+8. Juni
+1999 B
+21. April
+1994
+9. November 1989
+10. August
+2001 B
+25. September 2000 B
+18. Februar
+1999 B
+6. Dezember 1994
 3. Mai
+1991
 8. Februar
+1999
 12. Juli
+2002 B
 2. Februar
+2000 B
+
+1. März
+1992
+20. August
+2000
+16. Juli
+2003
+22. März
+2003
+8. Juni
+2003
+6. März
+2003
+1. März
+1992
+10. März
+2005
+4. Juni
+1998
+4. Juni
+1998
+6. September 1999
+20. Juli
+1994
+1. März
+1992
+8. November 2001
+24. Dezember 2000
+19. Mai
+1999
+6. März
+1995
+1. März
+1992
+7. Mai
+1999
+10. Oktober
+2002
+2. Mai
+2000
 
 *
 
 8
 
-In-Kraft-Treten
-
-1994
-1991
-1999
-2002 B
-2000 B
-
-6. März
-1. März
-7. Mai
-10. Oktober
-2. Mai
-
-1995
-1992
-1999
-2002
-2000
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
-englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI):
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
+(OMI): http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
