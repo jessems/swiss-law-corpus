@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)"
 short: "OSC"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20040701-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sullo stato civile
 211.112.2
 
 (OSC)
-del 28 aprile 2004 (Stato 22 giugno 2004)
+del 28 aprile 2004 (Stato 26 aprile 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40, 43a, 44 capoverso 2, 45a capoverso 3, 48, 103 e, del titolo finale,
@@ -53,12 +53,6 @@ Uffici dello stato civile speciali
 1 I Cantoni possono istituire uffici dello stato civile speciali il cui circondario dello
 
 stato civile comprende tutto il territorio cantonale.
-2 Essi possono incaricare gli uffici dello stato civile speciali di registrare:
-
-a.
-
-decisioni o documenti esteri concernenti lo stato civile in base a decisioni
-della propria autorità di vigilanza (art. 32 della LF del 18 dic. 19872 sul diritto internazionale privato, LDIP);
 
 RU 2004 2915
 1
@@ -69,6 +63,13 @@ RS 210
 211.112.2
 
 Disposizioni di complemento e d'applicazione del Codice civile
+
+2 Essi possono incaricare gli uffici dello stato civile speciali di registrare:
+
+a.
+
+decisioni o documenti esteri concernenti lo stato civile in base a decisioni
+della propria autorità di vigilanza (art. 32 della LF del 18 dic. 19872 sul diritto internazionale privato, LDIP);
 
 b.
 
@@ -127,17 +128,17 @@ b.
 
 l’esercizio dei diritti civili;
 
-c.
-
-l’attestato professionale federale di ufficiale dello stato civile secondo il
-regolamento concernente l’esame di professione di ufficiale dello stato civile
-o un attestato riconosciuto come equipollente dall’Ufficio federale dello stato civile.
-
 RS 291
 
 211.112.2
 
 Stato civile – O
+
+c.
+
+l’attestato professionale federale di ufficiale dello stato civile secondo il
+regolamento concernente l’esame di professione di ufficiale dello stato civile
+o un attestato riconosciuto come equipollente dall’Ufficio federale dello stato civile.
 
 4 L’attestato ai sensi del capoverso 3 lettera c può essere conseguito anche dopo la
 
@@ -205,9 +206,6 @@ Moduli dello stato civile e la relativa scritta
 1 L’Ufficio federale dello stato civile fissa i moduli utilizzati nelle pratiche dello
 
 stato civile.
-2 Emana istruzioni sulla qualità della carta e sulle esigenze applicabili alle modalità
-
-di scrittura. Al fine di evitare abusi, può prescrivere elementi di sicurezza speciali.
 
 3
 4
@@ -220,6 +218,9 @@ RS 173.110
 211.112.2
 
 Disposizioni di complemento e d'applicazione del Codice civile
+
+2 Emana istruzioni sulla qualità della carta e sulle esigenze applicabili alle modalità
+di scrittura. Al fine di evitare abusi, può prescrivere elementi di sicurezza speciali.
 
 Capitolo 2: Oggetto della documentazione
 Art. 7
@@ -291,9 +292,10 @@ Art. 8
 Dati
 
 I seguenti dati sono tenuti nel registro dello stato civile:
-a.
 
 4
+
+a.
 
 dati del sistema:
 1. numeri del sistema,
@@ -310,14 +312,20 @@ c.
 nomi:
 1. cognome,
 2. cognome prima del matrimonio,
-3. nomi,
-4. altri nomi ufficiali;
+
+Stato civile – O
+
+3.
+4.
+
+211.112.2
+
+nomi,
+altri nomi ufficiali;
 
 d.
 
 sesso;
-
-Stato civile – O
 
 e.
 
@@ -366,8 +374,6 @@ genitori:
 5. nomi del padre,
 6. altri nomi ufficiali del padre;
 
-211.112.2
-
 m. genitori adottivi:
 1. cognome della madre adottiva,
 2. nomi della madre adottiva,
@@ -382,17 +388,21 @@ attinenza / cittadinanza:
 2. motivo dell’acquisto,
 3. annotazione del motivo dell’acquisto,
 4. motivo della perdita,
-5. annotazione del motivo della perdita,
-6. riferimento del registro delle famiglie,
-7. diritto di patriziato o di corporazione;
 5
 
 211.112.2
+5.
+6.
+7.
 o.
 
 Art. 9
 
 Disposizioni di complemento e d'applicazione del Codice civile
+
+annotazione del motivo della perdita,
+riferimento del registro delle famiglie,
+diritto di patriziato o di corporazione;
 
 dati relativi alla relazione:
 1. tipo (vincolo matrimoniale/rapporto di filiazione),
@@ -437,6 +447,12 @@ della competente rappresentanza svizzera all’estero.
 morte, ai discendenti, con la menzione delle disposizioni degli articoli 260a–260c
 CC.
 
+6
+
+211.112.2
+
+Stato civile – O
+
 Art. 12
 
 Dichiarazione concernente il cognome prima del matrimonio
@@ -445,13 +461,6 @@ Dichiarazione concernente il cognome prima del matrimonio
 
 matrimonio, il proprio cognome anteponendolo a quello coniugale (art. 160 cpv. 2 e
 3 CC). Analoga possibilità ha lo sposo, se gli sposi fanno domanda di poter portare,
-
-6
-
-211.112.2
-
-Stato civile – O
-
 dopo la celebrazione del matrimonio, il cognome della moglie come cognome
 coniugale (art. 30 cpv. 2 CC).
 2 Competente ad accogliere la dichiarazione è l’ufficio dello stato civile al quale
@@ -548,8 +557,7 @@ moniale vi è un legame con l’estero, i Cantoni possono prevedere che gli atti
 sottoposti all’esame dell’autorità di vigilanza.
 7 I documenti, per i quali vi è il fondato sospetto che siano stati contraffatti o impie-
 
-gati illecitamente, sono ritirati e sottoposti alle autorità cantonali preposte al
-perseguimento penale.
+gati illecitamente, sono ritirati e sottoposti alle autorità cantonali preposte al perseguimento penale.
 Art. 17
 
 Prova di dati non controversi (art. 41 CC)
@@ -909,9 +917,6 @@ Trovatello
 1 Chi rinviene un infante di filiazione ignota deve avvisarne l’autorità competente
 
 conformemente al diritto cantonale.
-2 L’autorità impone al trovatello il cognome e i nomi, e fa la notificazione all’ufficio
-
-dello stato civile.
 
 13
 
@@ -919,6 +924,9 @@ dello stato civile.
 
 Disposizioni di complemento e d'applicazione del Codice civile
 
+2 L’autorità impone al trovatello il cognome e i nomi, e fa la notificazione all’ufficio
+
+dello stato civile.
 3 Qualora, più tardi, la filiazione o il luogo di nascita del trovatello vengano accerta-
 
 ti, vanno documentati per ordine dell’autorità di vigilanza.
@@ -1000,20 +1008,21 @@ b.
 
 l’acquisto e la perdita della cittadinanza svizzera;
 
-c.
-
-il cambiamento del nome (art. 30 cpv. 1 e 2 CC);
-
 211.112.2
 
 Stato civile – O
 
-d.
+c.
 
-Art. 42
+il cambiamento del nome (art. 30 cpv. 1 e 2 CC);
+
+d.
 
 il cambiamento del cognome con cambiamento del diritto di cittadinanza e
 di attinenza (art. 271 cpv. 3 CC).
+
+Art. 42
+
 Altri casi
 
 1 I tribunali e le autorità amministrative competenti conformemente al diritto canto-
@@ -2128,8 +2137,7 @@ civile stabilisce le eccezioni ed emana istruzioni per la sostituzione di tali m
 informatici.
 7 Il repertorio centrale delle adozioni è chiuso entro l’entrata in vigore degli artico-
 
-li 22 e 43 capoversi 1–3 (art. 100 cpv. 3). L’Ufficio federale dello stato civile
-disciplina nelle sue istruzioni segnatamente la divulgazione dei dati dello stato civile
+li 22 e 43 capoversi 1–3 (art. 100 cpv. 3). L’Ufficio federale dello stato civile disciplina nelle sue istruzioni segnatamente la divulgazione dei dati dello stato civile
 tratti da tale repertorio.
 Art. 93
 
@@ -2225,14 +2233,17 @@ richiesta, a margine del registro delle nascite.
 2 L’autorità di vigilanza in cui è tenuto il registro delle nascite è competente per
 
 ricevere la richiesta.
+
+31
+
+211.112.2
 Art. 99
+
+Disposizioni di complemento e d'applicazione del Codice civile
 
 Abrogazione e modifica del diritto vigente
 
 1 I seguenti atti sono abrogati:
-
-18
-19
 
 1.
 
@@ -2242,19 +2253,10 @@ ordinanza del 22 dicembre 198018 concernente l’atto d’origine;
 
 ordinanza del 1° giugno 195319 sullo stato civile eccettuati gli articoli 130–
 132 (art. 100 cpv. 3). Gli articoli 130–132 dell’ordinanza del 1° giugno 1953
-
-[RU 1981 34, 2000 2028]
-RS 211.112.1
-
-31
-
-211.112.2
-
-Disposizioni di complemento e d'applicazione del Codice civile
-
 sullo stato civile sono abrogati con la messa in vigore degli articoli 22 e 43
 capoversi 1–3 della nuova ordinanza del 28 aprile 2004 sullo stato civile da
 parte del Dipartimento (art. 100 cpv. 3).
+
 2 Il regolamento del 24 novembre 196720 del servizio diplomatico e consolare svizzero è modificato come segue:
 
 Art. 15, 23, 24 e 25
@@ -2267,13 +2269,21 @@ Entrata in vigore
 2 L’articolo 9 capoverso 2 entra in vigore il 1° gennaio 2005.
 3 Il Dipartimento stabilisce la data dell’entrata in vigore degli articoli 22 e 43 capo-
 
-versi 1–3.
+versi 1–3.21
 
+18
+19
 20
+21
 
 32
 
+[RU 1981 34, 2000 2028]
+[RU 1953 645, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480 art. 17 n. 3, 2001 3068, 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
 RS 191.1
+Gli art. 22 et 43 cpv. 1 a 3 entrano in vigore il 1° lug. 2005 (O del DFGP dell’11 apr. 2005
+– RU 2005 1823).
 
 211.112.2
 
@@ -2324,18 +2334,18 @@ Tipo di iscrizione
 D
 Stato dell’iscrizione
 D
-Elenchi (Comuni, circondari dello stato civile, R21
+Elenchi (Comuni, circondari dello stato civile, R22
 Stati, indirizzi)
 
 R
 RE
 RE
-R21
+R23
 
 R
 R
 R
-R22
+R24
 
 R
 R
@@ -2450,9 +2460,11 @@ R
 R
 R
 
-21
 22
+23
+24
 
+RE per indirizzi a livello di USC
 RE per indirizzi a livello di USC
 RE per indirizzi a livello di AS
 
@@ -2685,7 +2697,8 @@ R
 15.1
 
 Dati relativi alla relazione
-Tipo (vincolo matrimoniale/rapporto di filiazione)
+Tipo (vincolo matrimoniale/rapporto di
+filiazione)
 Data (valida a partire da/valida fino a)
 Motivo dello scioglimento
 
