@@ -1,0 +1,66 @@
+---
+jurisdiction: "BE"
+number: "212.141.1"
+title: "Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
+lang: "fr"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/121983/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22029"
+format: "pdf"
+---
+
+212.141.1
+19 octobre 2005
+
+Ordonnance
+portant introduction de la loi fédérale sur les conditions et la
+procédure régissant la stérilisation de personnes (Ordonnance
+d’introduction de la loi sur la stérilisation)
+Le Conseil-exécutif du canton de Berne,
+vu l’article 88, alinéa 3 de la Constitution cantonale [RSB 101.1] et la loi fédérale du 17 décembre 2004 sur
+les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) [RS 211.111.1],
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+arrête:
+
+Art. 1
+Objet
+La présente ordonnance réglemente les compétences des autorités en matière d’exécution de la loi sur la
+stérilisation.
+Art. 2
+Autorités tutélaires de surveillance compétentes
+1 Le préfet ou la préfète est l’autorité tutélaire de surveillance compétente au sens de la loi sur la
+
+stérilisation.
+2 Si des personnes soumises à la tutelle de la commune bourgeoise de Berne sont concernées, c’est la
+
+Chambre des orphelins de la ville de Berne qui est compétente pour assumer la fonction d’autorité tutélaire
+de surveillance.
+Art. 3
+Jugement d’un tribunal
+1 Les décisions rendues par le préfet ou la préfète ainsi que par la Chambre des orphelins de la ville de
+
+Berne peuvent être attaquées dans les 30 jours devant la Cour d’appel de la Cour suprême.
+2 L’article 23a de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) [RSB 211.1]
+
+s’applique par analogie à la procédure.
+Art. 4
+Annonces
+1 Les annonces au sens de l’article 10, alinéa 1 de la loi sur la stérilisation [RS 211.111.1] doivent être
+
+faites au préfet ou à la préfète compétente du lieu où l’intervention prévue par l’article 2, alinéa 2 de la loi
+sur la stérilisation a été réalisée.
+2 Les annonces au sens de l’article 10, alinéa 2 de la loi sur la stérilisation doivent être faites à l'Office du
+
+médecin cantonal.
+Art. 5
+Entrée en vigueur, limitation dans le temps
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er juillet 2005 et reste valable jusqu’au
+30 juin 2009.
+Berne, le 19 octobre 2005
+Au nom du Conseil-exécutif,
+le président: Annoni
+le chancelier: Nuspliger
+
+Appendice
+19.10.2005 Oi
+ROB 05–119; en vigueur dès le 1. 7. 2005
