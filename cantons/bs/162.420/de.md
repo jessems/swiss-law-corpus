@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.420"
 title: "Verordnung über den Schwangerschafts- und Mutterschaftsurlaub"
 lang: "de"
-version: "2005-03-26"
-source: "https://www.lexfind.ch/tolv/18939/de"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/18941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4409"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitar
 nicht verlängert werden.
 
 1
-1. 5. 2005 70
+1. 1. 2006 72
 
 162.420
 
@@ -75,8 +75,8 @@ Mitarbeiterinnen, die sich für einen Schwangerschaftsurlaub entscheiden und kra
 Mutterschaftsurlaubs im Ausmass der ärztlich bescheinigten Absenz in
 den letzten zwei Wochen vor der Niederkunft.
 6
-Der Anspruch auf bezahlten Schwangerschafts- und Mutterschaftsurlaub reduziert sich bei Mitarbeiterinnen, die ihr Arbeitsverhältnis
-auf den Niederkunftstermin hin auflösen bzw. nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufnehmen, auf insgesamt vierzehn Wochen.
+Wird das Arbeitsverhältnis von der Mitarbeiterin auf den Niederkunftstermin hin aufgelöst bzw. auf deren Wunsch nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen fortgesetzt, wird ein
+bezahlter Urlaub von insgesamt vierzehn Wochen gewährt. Dieser beginnt am Tag der Niederkunft. Der Anspruch auf bezahlten Schwangerschaftsurlaub entfällt.
 7
 Die Gewährung von bezahltem Schwangerschafts- und Mutterschaftsurlaub hat keine Kürzung des Ferienanspruchs zur Folge.
 
@@ -84,12 +84,14 @@ Die Gewährung von bezahltem Schwangerschafts- und Mutterschaftsurlaub hat keine
 
 2
 
-§ 2: Abs. 1, 3, 4, 5 und 6 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit
+§ 2: Abs. 1, 3, 4 und 5 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit
 26. 3. 2005, publiziert am 31. 3. 2005). Abschn. II dieses RRB enthält folgende
 Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des
 Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der bzw. den
-Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen kann dadurch aber
-nicht verlängert werden. Abs. 2 in der Fassung des RRB vom 23. 7. 1991 (wirksam seit 28. 7. 1991).
+Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen wurden, gehen den
+Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen kann dadurch aber
+nicht verlängert werden. Abs. 2 in der Fassung des RRB vom 23. 7. 1991 (wirksam seit 28. 7. 1991); Abs. 6 in der Fassung des RRB vom 3. 1. 2006 (wirksam
+seit 1. 7. 2005, publiziert am 18. 1. 2006).
 
 Schwangerschafts- und Mutterschaftsurlaub: V
 
@@ -127,7 +129,7 @@ werden.
 28. 7. 1991).
 
 3
-1. 5. 2005 70
+1. 1. 2006 72
 
 162.420
 
@@ -143,29 +145,25 @@ Mutterschaftsurlaubs erhält die Mitarbeiterin unter Vorbehalt von § 7
 den vollumfänglichen Lohn.
 2
 Wird das Arbeitsverhältnis von der Mitarbeiterin auf die Niederkunft hin aufgelöst bzw. nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufgenommen, so reduziert sich der
-Lohnanspruch auf vierzehn Wochen.
+Lohnanspruch auf vierzehn Wochen ab Niederkunft.
 Berechnung und Ausrichtung des Lohnes
-§ 7.9) Nach Antritt des Schwangerschafts- bzw. des Mutterschaftsurlaubes wird der Lohn für die ersten vierzehn Wochen vorbehaltlos
-ausgerichtet. Sofern die Mitarbeiterin das Arbeitsverhältnis nicht auf
-den Niederkunftstermin hin aufgelöst hat, wird ihr der Lohn für die
-restlichen zwei Wochen des Mutterschaftsurlaubes ausbezahlt unter
-dem Vorbehalt der Rückerstattung, wenn sie die Arbeit nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufnimmt.
+§ 7.9) Der Lohn, welcher über die vierzehn Wochen Mutterschaftsurlaub hinausgeht, steht unter dem Vorbehalt der Rückforderung bzw.
+der Verrechnung mit Lohnguthaben per Austritt, wenn die Mitarbeiterin die Arbeit nach dem Mutterschaftsurlaub nicht für mindestens
+zwölf Wochen wieder aufnimmt.
 2
-Bei wechselndem Beschäftigungsgrad ist der Durchschnitt der sechs
-zuvor bezogenen Monatslöhne, zuzüglich Sozialzulagen, für die Berechnung des Lohnanspruchs der ersten vierzehn Wochen nach Antritt
-des Schwangerschafts- bzw. des Mutterschaftsurlaubes massgebend.
-Der Lohn für die restlichen zwei Wochen bemisst sich nach dem neuen
-Beschäftigungsgrad nach der Wiederaufnahme der Arbeit.
+Bei wechselndem Beschäftigungsgrad vor Antritt des Schwangerschafts- bzw. des Mutterschaftsurlaubs ist der Durchschnitt der sechs
+zuvor bezogenen Monatslöhne, zuzüglich Sozialzulagen, für die Berechnung des Lohnanspruches massgebend.
 
 8)
 
-§ 6 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert
-am 31. 3. 2005). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschaftsund/oder Mutterschaftsurlaubes zwischen der bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die
-vor dem 26. März 2005 getroffen wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen kann dadurch aber nicht verlängert werden.
+§ 6: Abs. 1 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der bzw. den Vorgesetzten
+bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen wurden, gehen den Bestimmungen der
+vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen kann dadurch aber nicht verlängert
+werden. Abs. 2 in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 7. 2005,
+publiziert am 18. 1. 2006).
 9)
-§ 7 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert
-am 31. 3. 2005). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschaftsund/oder Mutterschaftsurlaubes zwischen der bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die
-vor dem 26. März 2005 getroffen wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen kann dadurch aber nicht verlängert werden.
+§ 7 in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 7. 2005, publiziert am
+18. 1. 2006).
 
 4
 
@@ -193,4 +191,4 @@ Nicht publiziert.
 11)
 
 5
-1. 5. 2005 70
+1. 1. 2006 72
