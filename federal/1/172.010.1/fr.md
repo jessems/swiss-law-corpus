@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 28 décembre 2004)
+du 25 novembre 1998 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -1162,7 +1162,8 @@ suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 20
 (RS 172.214.1), l’art. 2 de l’O du 19 déc. 2003 (RO 2004 301), le ch. II 1 de l’annexe
 à l’O du 19 nov. 2003 sur le domaine des EPF ( RS 414.110.3), le ch. II de l’O
 du 18 août 2004 (RO 2004 4123), le ch. 7 de l’annexe à l’O du 3 nov. 2004
-(RO 2004 4813) et le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257).
+(RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257) et selon le ch. 2 de
+l'annexe à l'O du 27 avril 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2885).
 
 17
 
@@ -1253,10 +1254,10 @@ Office fédéral des assurances sociales
 Bundesamt für Sozialversicherung
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
-Office fédéral de l’assurance militaire
-Bundesamt für Militärversicherung
-Ufficio federale dell’assicurazione militare
-Uffizi federal d’assicuranza militara
+Secrétariat d’Etat à l’éducation et à la recherche
+Staatssekretariat für Bildung und Forschung
+Segreteria di Stato per l’educazione e la ricerca
+Secretariat da stadi per furmaziun e perscrutaziun
 
 19
 
@@ -1264,10 +1265,6 @@ Uffizi federal d’assicuranza militara
 
 Organisation de l'administration fédérale
 
-Secrétariat d’Etat à l’éducation et à la recherche
-Staatssekretariat für Bildung und Forschung
-Segreteria di Stato per l’educazione e la ricerca
-Secretariat da stadi per furmaziun e perscrutaziun
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Domaine des écoles polytechniques fédérales

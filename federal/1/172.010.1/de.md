@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 28. Dezember 2004)
+vom 25. November 1998 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -594,20 +594,25 @@ der periodischen Überprüfung besonderer Fachbereiche.
 2 Mit Kontrollen sind in der Regel besondere Stellen befasst, die von der kontrol-
 
 lierten Verwaltungseinheit unabhängig sind.
-
-9
-
-172.010.1
 Art. 2617
-
-Organisation der Bundesverwaltung
 
 Kontrolle durch den Bundesrat
 (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
 
 Der Bundesrat und die Bundespräsidentin oder der Bundespräsident werden bei der
 Ausübung der gesetzlichen Kontrollaufgaben von der Bundeskanzlei unterstützt. Für
-weitergehende departementsübergreifende Abklärungen können Projektorganisationen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
+weitergehende departementsübergreifende Abklärungen können Projektorganisatio17
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 2827).
+
+9
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
+nen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
 eingesetzt werden.
 Art. 2718
 
@@ -648,9 +653,12 @@ Anordnende Stelle
 
 1 Die Departementsvorsteherinnen und Departementsvorsteher sowie die Bundes-
 
-kanzlerin oder der Bundeskanzler ordnen in den ihnen unterstehenden Verwaltungs-
+kanzlerin oder der Bundeskanzler ordnen in den ihnen unterstehenden Verwaltungseinheiten Administrativuntersuchungen an. Sie können diese Zuständigkeit an die
+ihnen unterstellten Verwaltungseinheiten delegieren.
+2 Ist von einer Administrativuntersuchung mehr als ein Departement, einschliesslich
 
-17
+die Bundeskanzlei, betroffen, so ordnet der Bundesrat die Untersuchung an.
+
 18
 19
 20
@@ -659,21 +667,14 @@ kanzlerin oder der Bundeskanzler ordnen in den ihnen unterstehenden Verwaltungs-
 
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 2827).
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5251).
 SR 172.220.111.3
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
-172.010.1
-
-einheiten Administrativuntersuchungen an. Sie können diese Zuständigkeit an die
-ihnen unterstellten Verwaltungseinheiten delegieren.
-2 Ist von einer Administrativuntersuchung mehr als ein Departement, einschliesslich
-
-die Bundeskanzlei, betroffen, so ordnet der Bundesrat die Untersuchung an.
 Art. 27d
+
+172.010.1
 
 Untersuchungsorgane
 
@@ -747,16 +748,7 @@ die Termine.
 
 2 Dem Untersuchungsauftrag werden allfällige Vorakten beigelegt.
 
-21
-
-SR 172.021
-
-11
-
-172.010.1
 Art. 27f
-
-Organisation der Bundesverwaltung
 
 Eröffnung
 
@@ -766,7 +758,17 @@ Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsor
 2 Sie erlässt die erforderlichen Weisungen über Zutritts- und Einsichtsrechte der
 
 Untersuchungsorgane sowie über die Auskunftspflicht der betroffenen Angestellten.
+
+21
+
+SR 172.021
+
+11
+
+172.010.1
 Art. 27g
+
+Organisation der Bundesverwaltung
 
 Durchführung
 
@@ -812,20 +814,7 @@ Schutz von Personendaten
 Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten
 aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199223 über den Datenschutz eingehalten
 werden.
-
-22
-23
-
-12
-
-SR 172.021
-SR 235.1
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
 Art. 27j
-
-172.010.1
 
 Ergebnisse
 
@@ -838,7 +827,19 @@ präsentiert Vorschläge für das weitere Vorgehen.
 3 Die anordnende Stelle informiert die in eine Administrativuntersuchung einbezo-
 
 genen Behörden und Personen über das Ergebnis.
+22
+23
+
+12
+
+SR 172.021
+SR 235.1
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
 4 Über
+
+172.010.1
 
 die Folgen einer Administrativuntersuchung entscheidet die anordnende
 
@@ -890,8 +891,18 @@ c.
 
 die Delegation von Unterschriften;
 
-d.24 der Beizug von externen Beraterinnen und Beratern durch Gruppen und
+d.24
+
+der Beizug von externen Beraterinnen und Beratern durch Gruppen und
 Ämter.
+
+2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
+
+bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
+3 Die Geschäftsordnungen sind öffentlich zugänglich, werden aber nicht in der Amt-
+
+lichen Sammlung des Bundesrechts publiziert.
+
 24
 
 Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
@@ -900,16 +911,9 @@ Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 13
 
 172.010.1
+Art. 30
 
 Organisation der Bundesverwaltung
-
-2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
-
-bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
-3 Die Geschäftsordnungen sind öffentlich zugänglich, werden aber nicht in der Amt-
-
-lichen Sammlung des Bundesrechts publiziert.
-Art. 30
 
 Weisungen und Arbeitshilfen
 
@@ -973,18 +977,6 @@ Anwendung von Artikel 26 Absatz 4 RVOG;
 
 m. die Koordination der Information und Kommunikation.
 
-25
-26
-
-14
-
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
-SR 172.062
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2. Abschnitt:
 Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
 und für internationale Gerichte27
@@ -994,6 +986,24 @@ Art. 31
 Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
 Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches28 zur Vornahme von
 Handlungen für einen fremden Staat.
+
+25
+26
+27
+28
+
+14
+
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
+SR 172.062
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+SR 311.0
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
 199529 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
 von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.30
@@ -1017,34 +1027,11 @@ Art. 33
 bedingungen:
 a.
 
-27
-28
-29
-30
-31
-32
-
 Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente mit jeder FLAG-Einheit eine jährliche Leistungsvereinbarung ab.
 Wird nur ein Teil eines Amtes nach FLAG-Prinzipien geführt, kann das
 Departement den Abschluss der Leistungsvereinbarung dem Amt delegieren;
-
-Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 433).
-SR 311.0
-SR 351.20
-Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 433).
-Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 433).
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
-
-15
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 die Zustimmung des Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
+
 b.
 
 Die FLAG-Einheiten erstatten jährlich Bericht.
@@ -1062,9 +1049,27 @@ rer Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
 können untereinander und mit anderen Verwaltungseinheiten
 besondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
 werden von dem in der Sachfrage federführenden Departement nach Anhörung der
+
+29
+30
+31
+32
+
+SR 351.20
+Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
+
+15
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 andern betroffenen Departemente entschieden. Die Beschlussfassung durch den
 Bundesrat bleibt vorbehalten.
-
 4 Diese Bestimmungen werden spätestens auf Grund des Evaluationsberichtes nach
 
 Artikel 65 RVOG überprüft.
@@ -1127,7 +1132,8 @@ Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (SR 812.216), Ziff. II der 
 7. März 2003 (SR 172.214.1), Art. 2 der V vom 19. Dez. 2003 (AS 2004 301), Anhang
 Ziff. 1 der Verordnung ETH-Bereich vom 19. Nov. 2003 (SR 414.110.3), Ziff. II der
 V vom 18. Aug. 2004 (AS 2004 4123), Anhang Ziff. 7 der V vom 3. Nov. 2004
-(AS 2004 4813) und Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257).
+(AS 2004 4813), Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257) und Anhang Ziff. 2
+der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 
 17
 
@@ -1139,7 +1145,6 @@ B. Die Departemente
 Départements
 Dipartimenti
 Departaments
-
 Eidgenössisches Departement für auswärtige Angelegenheiten
 Département fédéral des affaires étrangères
 Dipartimento federale degli affari esteri
@@ -1219,10 +1224,10 @@ Bundesamt für Sozialversicherung
 Office fédéral des assurances sociales
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
-Bundesamt für Militärversicherung
-Office fédéral de l’assurance militaire
-Ufficio federale dell’assicurazione militare
-Uffizi federal d’assicuranza militara
+Staatssekretariat für Bildung und Forschung
+Secrétariat d’Etat à l’éducation et à la recherche
+Segreteria di Stato per l’educazione e della ricerca
+Secretariat da stadi per furmaziun e perscrutaziun
 
 19
 
@@ -1230,10 +1235,6 @@ Uffizi federal d’assicuranza militara
 
 Organisation der Bundesverwaltung
 
-Staatssekretariat für Bildung und Forschung
-Secrétariat d’Etat à l’éducation et à la recherche
-Segreteria di Stato per l’educazione e della ricerca
-Secretariat da stadi per furmaziun e perscrutaziun
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Bereich der Eidgenössischen Technischen Hochschulen
