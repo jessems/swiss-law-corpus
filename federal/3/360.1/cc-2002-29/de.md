@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20020101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Wahrnehmung kriminalpolizeilicher Aufgaben
 im Bundesamt für Polizei
-vom 30. November 2001 (Stand am 29. Januar 2002)
+vom 30. November 2001 (Stand am 28. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1, 2, 4 Absatz 1, 6 Absatz 2, 11 Absatz 1, 13 Absatz 1 des
@@ -23,7 +23,6 @@ und die Artikel 17, 27 und 100–124 des Bundesgesetzes vom 15. Juni 19342 über
 die Bundesstrafrechtspflege
 sowie die Artikel 264, 322ter–322octies, 340, 340bis, 351ter–351sexies des Strafgesetzbuches3 (StGB),
 verordnet:
-
 Art. 1
 
 Bundeskriminalpolizei im Bundesamt für Polizei
@@ -35,8 +34,7 @@ als gerichtliche Polizei des Bundes;
 
 b.
 
-als Zentralstelle zur Bekämpfung des organisierten Verbrechens nach Artikel
-7 ZentG;
+als Zentralstelle zur Bekämpfung des organisierten Verbrechens nach Artikel 7 ZentG;
 
 c.
 
@@ -45,15 +43,15 @@ vom 3. Oktober 19514;
 
 d.
 
-als Zentralstelle für die Bekämpfung der Falschmünzerei nach Artikel 12
-des Internationalen Abkommens vom 20. April 19295 zur Bekämpfung der
+als Zentralstelle für die Bekämpfung der Falschmünzerei nach Artikel 12 des
+Internationalen Abkommens vom 20. April 19295 zur Bekämpfung der
 Falschmünzerei;
 
 e.
 
 als Zentralstelle für die Bekämpfung des Mädchenhandels nach Artikel 1 des
 Internationalen Übereinkommens vom 18. Mai 19046 zur Gewährleistung
-eines wirksamen Schutzes gegen das unter dem Namen „Mädchenhandel“
+eines wirksamen Schutzes gegen das unter dem Namen “Mädchenhandel”
 bekannte verbrecherische Treiben;
 
 f.
@@ -87,17 +85,18 @@ Art. 2
 
 Aufgaben als Gerichtspolizei
 
-1 Als gerichtliche Polizei
+1 Als
 
-des Bundes führt die Bundeskriminalpolizei unter der
+gerichtliche Polizei des Bundes führt die Bundeskriminalpolizei unter der
 Leitung der Bundesanwaltschaft Vorermittlungs- und Ermittlungsverfahren im Zuständigkeitsbereich des Bundes durch, wenn tatverdachtsbegründende Hinweise und
 Informationen vorliegen.
+
 2 Im Rahmen ihrer gerichtspolizeilichen Tätigkeit führt die Bundeskriminalpolizei
 
 operative Analysen durch, die der laufenden Begleitung und Unterstützung der Bearbeitung komplexer Fälle dienen.
 3 Die Weitergabe von Daten aus gerichtspolizeilichen Ermittlungsverfahren richtet
-sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 19818.
 
+sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 19818.
 Art. 3
 
 Aufgaben als kriminalpolizeiliche Zentralstelle
@@ -110,8 +109,7 @@ ZentG vorgesehenen Informations- und Koordinationsaufgaben wahr.
 
 a.
 
-den Kontakt zu den Strafverfolgungs- und Polizeibehörden des In- und
-Auslandes;
+den Kontakt zu den Strafverfolgungs- und Polizeibehörden des In- und Auslandes;
 
 b.
 
@@ -129,11 +127,8 @@ die Betreuung der ausländischen Polizeiverbindungsleute in der Schweiz.
 
 vom Dienst für Analyse und Prävention im Bundesamt für Polizei ausgeführt. Zu
 dieser Aufgabe gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten und Verbrechensbegehungsmethoden, ferner Lageberichte, welche
-zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch weiteren Behörden und Organisationen zugänglich
-gemacht werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine
-Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität
-der betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine
-Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den
+zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch weiteren Behörden und Organisationen zugänglich gemacht
+werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den
 Artikeln 5–7 bleibt vorbehalten.
 
 8
@@ -220,9 +215,10 @@ SR 120
 Polizeikoordination und Dienstleistungen
 
 gesuches verlangen. Bei Gefahr im Verzug kann die schriftliche Begründung nachgereicht werden.
-5 Die Bundeskriminalpolizei kann Informationsschwerpunkte bestimmen und die
-Auskunftserteilung standardisieren. Dabei werden insbesondere die Anliegen kantonaler Strafverfolgungs- und Polizeibehörden berücksichtigt.
+5 Die
 
+Bundeskriminalpolizei kann Informationsschwerpunkte bestimmen und die
+Auskunftserteilung standardisieren. Dabei werden insbesondere die Anliegen kantonaler Strafverfolgungs- und Polizeibehörden berücksichtigt.
 Art. 5
 
 Weitergabe von Personendaten an auskunftspflichtige Behörden
@@ -390,9 +386,10 @@ Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS betrauten Bundesbehörden f
 3 Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes
 
 und der Kantone sowie dem Eidgenössischen Datenschutzbeauftragten auf Verlangen alle Personendaten bekanntgegeben.
-4 Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterlagen werden gemäss Bundesgesetz vom 26. Juni 199813 über die Archivierung dem
-Bundesarchiv zur Übernahme angeboten.
+4 Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterla-
 
+gen werden gemäss Bundesgesetz vom 26. Juni 199813 über die Archivierung dem
+Bundesarchiv zur Übernahme angeboten.
 Art. 7
 
 Beschränkungen der Datenweitergabe
@@ -404,7 +401,9 @@ Bundesamt an ausländische Staaten weitergeben.
 2 Die Bundeskriminalpolizei verweigert oder beschränkt die Weitergabe von Daten,
 
 wenn überwiegende öffentliche oder private Interessen entgegenstehen.
-3 Im Rahmen eines gerichtspolizeilichen Ermittlungsverfahrens können die Strafverfolgungsorgane und Polizeistellen, die mit der Bundeskriminalpolizei zusammenarbeiten, die ihnen mitgeteilten Personendaten den andern Strafverfolgungs- und
+3 Im Rahmen eines gerichtspolizeilichen Ermittlungsverfahrens können die Straf-
+
+verfolgungsorgane und Polizeistellen, die mit der Bundeskriminalpolizei zusammenarbeiten, die ihnen mitgeteilten Personendaten den andern Strafverfolgungs- und
 Polizeibehörden ihres Kantons weitergeben. Die Bundeskriminalpolizei muss darüber informiert werden.
 4 Bei jeder Weitergabe sind die Empfängerinnen und Empfänger über die Bewertung
 
@@ -458,6 +457,7 @@ Mitarbeit bei allen Rechtshilfe- und Auslieferungsfragen schweizerischer
 Behörden.
 
 3 Zur Erfüllung ihrer Aufgaben arbeiten sie im Rahmen von Artikel 13 Absatz 2
+
 ZentG und Artikel 6 Absatz 2 Buchstaben a und b dieser Verordnung mit ausländischen Behörden zusammen. Für die Zusammenarbeit mit inländischen Behörden
 gelten die Artikel 4–7.
 4 Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss
@@ -482,7 +482,8 @@ um kriminelle Vereinigungen nach Artikel 260ter StGB handelt;
 
 b.
 
-Personen, gegen die hinreichende Verdachtsgründe bestehen, dass sie Straftaten vorbereiten, begehen oder unterstützen, bei denen die Mitwirkung einer Organisation nach Buchstabe a vermutet wird;
+Personen, gegen die hinreichende Verdachtsgründe bestehen, dass sie Straftaten vorbereiten, begehen oder unterstützen, bei denen die Mitwirkung einer
+Organisation nach Buchstabe a vermutet wird;
 
 c.
 
@@ -501,7 +502,6 @@ lassen.
 7
 
 360.1
-
 Art. 10
 
 Polizeikoordination und Dienstleistungen
@@ -511,16 +511,15 @@ Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 1 Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbe-
 
 sondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie
-die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von
-Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195114 befasst
+die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195114 befasst
 sind.
 2 Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das
+
 Betäubungsmittelgesetz vom 3. Oktober 1951 eingeleiteten Ermittlungsverfahren
 und die damit verbundenen technischen Überwachungsmassnahmen. Besteht die
 Widerhandlung ausschliesslich im Konsum oder Handel mit geringfügigen Mengen
 von Betäubungsmitteln, so kann sich die meldende Stelle unter Hinweis auf diesen
 Umstand auf Kurzangaben beschränken.
-
 Art. 11
 
 Aufhebung bisherigen Rechts
@@ -531,13 +530,20 @@ Art. 12
 
 Inkrafttreten
 
+1
+
 Diese Verordnung tritt am 1. Januar 2002 in Kraft und gilt längstens bis zum
 30. Juni 2005.
+2
+
+Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2007 verlängert.16
 
 14
 15
+16
 
 8
 
 SR 812.121
 [AS 1998 34, 2000 766 Art.125 Ziff. 1]
+Eingefügt durch Ziff. I der V vom 22. Juni 2005 (AS 2005 2503).
