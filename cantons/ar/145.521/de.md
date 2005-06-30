@@ -3,139 +3,37 @@ jurisdiction: "AR"
 number: "145.521"
 title: "Verordnung über die Anwaltsprüfung"
 lang: "de"
-version: "1993-08-31"
-source: "https://www.lexfind.ch/tolv/8413/de"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/186909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2317"
 format: "pdf"
 ---
 
-454
+911
 
 Ausserrhodische Gesetzessammlung
 
 145.521
 
-Verordnung
-über die Anwaltsprüfung
-vom 31. August 1993
+Verordnung über die Anwaltsprüfung
+Änderung vom 11. April 20051)
+Der Kantonsrat des Kantons Appenzell A.Rh.
+beschliesst:
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 6 Abs. 3 der Verordnung über den Anwaltsberuf (Anwaltsordnung) vom 29. November 19561),
-verordnet:
-
-Art. 1
-Die Anwaltsprüfung soll ergeben, ob die für die Bewilligung zur Berufsausübung erforderlichen wissenschaftlichen Kenntnisse und praktischen Fähigkeiten vorhanden sind.
-Art. 2
-1
-
-Die Anwaltsprüfung umfasst einen schriftlichen und einen mündlichen Teil.
-
-2
-
-Sie erstreckt sich auf folgende Gebiete des Bundesrechts und des kantonalen Rechts:
-a) Staatsrecht sowie Verwaltungsrecht mit Schwergewicht auf Abgaberecht, Bau-, Planungs-, Enteignungs- und Strassenrecht, Grundzüge des
-Sozialversicherungsrechts und dazugehöriges Verfahrensrecht.
-b) Einleitungsartikel ZGB, Personenrecht, Familienrecht, Erbrecht, Sachenrecht und Nebengesetze dazu.
-c) Allgemeine Bestimmungen des Obligationenrechts, Vertragsverhältnisse,
-Gesellschaftsrecht, Wertpapierrecht, Grundzüge des Immaterialgüterrechts und Nebengesetze zum OR.
-d) Zivilprozessrecht, Schuldbetreibungs- und Konkursrecht, Anwaltsrecht.
-e) Straf- und Strafprozessrecht.
-3
-Internationales Privatrecht wird im Rahmen von Abs. 2 lit. b) bis d) geprüft.
-
-————————————
-1)
-
-bGS 145.52
-
-1
-
-145.521
-
-Anwaltsprüfung
-
-454
-
-Art. 3
-1
-Die schriftliche Prüfung daurt höchstens neun Stunden und findet in Klausur statt.
-2
-
-Die Prüfungskommission bestimmt die Prüfungsaufgabe. Diese umfasst
-einen oder mehrere Rechtsfälle zur Ausarbeitung eines Gutachtens, Urteils,
-Vertrages, Plädoyers oder einer Rechtsschrift.
-3
-Für die Prüfung werden die eidgenössische und die kantonale Gesetzessammlung sowie Literatur nach Ermessen der Prüfungskommission zur
-Verfügung gestellt.
-
-Art. 4
-1
-Aufgrund der schriftlichen Prüfung entscheidet die Prüfungskommission
-über die Zulassung zur mündlichen Prüfung. Ein Mitglied referiert über die
-Examensarbeit und stellt Antrag.
-2
-
-Der Entscheid der Kommission wird schriftlich mitgeteilt.
-
-Art. 5
-Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche bestanden
-hat.
-Art. 6
-1
-
-Die mündliche Prüfung dauert zwei Stunden.
-
-2
-
-Die prüfenden Mitglieder sind während der ganzen Prüfung anwesend.
-
+I.
+Die Verordnung vom 31. August 1993 über die Anwaltsprüfung wird wie folgt
+geändert:
 Art. 7
-1
-Eine Prüfung wird von der Kommission als bestanden oder nicht bestanden erklärt. Noten oder Qualifikationen werden nicht erteilt. Der Beschluss
-wird auf Verlangen mündlich begründet.
-2
-
-Eine freiwillig abgebrochene Prüfung gilt als nicht bestanden.
-
+(Abs. 1 und 2 unverändert)
 3
+Die mündliche und schriftliche Prüfung können höchstens je zweimal wiederholt werden.
 
-Die mündliche und die schriftliche Prüfung können höchstens je einmal
-wiederholt werden.
-Art. 8
-1
+Art. 9a
+Die Entschädigung an die Mitglieder der Prüfungskommission wird vom Regierungsrat nach Antrag des Obergerichtes festgesetzt.
 
-Nach Beendigung der mündlichen Prüfung setzt die Prüfungskommission
-den Antrag an das Obergericht fest und eröffnet ihn mündlich.
-2
+II.
+Die Änderung tritt am 1. Juli 2005 in Kraft.
 
-Die Erteilung der Bewilligung setzt voraus, dass sowohl die schriftliche als
-auch die mündliche Prüfung als bestanden erklärt wurden.
-
-2
-
-454
-
-Anwaltsprüfung
-
-145.521
-
-Art. 9
-Hat ein Kandidat oder eine Kandidatin die schriftliche oder die mündliche
-Prüfung trotz den möglichen Wiederholungen nicht bestanden, so beantragt
-die Prüfungskommission dem Obergericht, es sei eine Frist zu bestimmen,
-innerhalb welcher eine neue Anmeldung zur Prüfung nicht zulässig ist.
-Art. 10
-1
-
-Diese Verordnung ersetzt die Verordnung über die Prüfung der Rechtsanwälte vom 24. Juni 19581) und tritt sofort in Kraft.
-2
-Wer zum Zeitpunkt des Inkrafttretens dieser Verordnung vom Obergericht
-zur Anwaltsprüfung zugelassen ist, kann wählen, ob die Prüfung nach den
-alten oder den neuen Bestimmungen erfolgen soll.
-
-————————————
 1)
 
-bGS 145.521 (aGS III/306)
-
-3
+Vgl. Art. 32 Anwaltsgesetz
