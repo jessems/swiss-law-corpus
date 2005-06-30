@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Ordinanza del 13 marzo 2000 relativa alla legge sull'aiuto alle università (OAU)"
 short: "OAU"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20030201-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge sull’aiuto alle università
 414.201
 
 (OAU)
-del 13 marzo 2000 (Stato 1° gennaio 2010)
+del 13 marzo 2000 (Stato 5 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoversi 1 e 2, 21 capoverso 3 e 23 della legge
@@ -71,8 +71,7 @@ RU 2000 958
 1
 RS 414.20
 2
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2599).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005 (RU 2005 2599).
 
 1
 
@@ -139,7 +138,7 @@ sussidi.
 
 2
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
@@ -284,7 +283,7 @@ essa subite.
 
 4
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 Art. 10
 
@@ -312,16 +311,16 @@ Art. 11
 Sussidi fissi
 (art. 17 LAU)
 
-1 La Segreteria di Stato per l’educazione e la ricerca (Segreteria di Stato) può, sulla
+1 Il Dipartimento può, sulla base del piano pluriennale dell’istituto interessato, fissare
 
-base del piano pluriennale dell’istituto interessato, fissare importi annui massimi per
-l’intero periodo di sussidio.4
+importi annui massimi per l’intero periodo di sussidio.
 2 Il contributo della Confederazione non deve superare il 45 per cento delle spese di
-gestione effettive. Determinanti a tal fine sono i compiti per i quali il Consiglio federale ha riconosciuto l’istituto.
-3 La Segreteria di Stato può concludere con il beneficiario del contributo un contratto
 
-di prestazioni che fissi le prestazioni da fornire e disciplini in particolare il modo in
-cui si deve rendere conto dell’utilizzazione del contributo della Confederazione.5
+gestione effettive. Determinanti a tal fine sono i compiti per i quali il Consiglio federale ha riconosciuto l’istituto.
+3 Il Dipartimento può concludere con il beneficiario del contributo un contratto di
+
+prestazioni che fissi le prestazioni da fornire e disciplini in particolare il modo in cui si
+deve rendere conto dell’utilizzazione del contributo della Confederazione.
 
 Capitolo 2: Calcolo e versamento del sussidio
 Art. 12
@@ -334,30 +333,14 @@ Dati determinanti ai fini del calcolo
 l’insegnamento e la ricerca si fonda sulla media degli ultimi due anni.
 2 Il Fondo nazionale svizzero e la Commissione della tecnologia e dell’innovazione
 
-fanno pervenire alla Segreteria di Stato6 ogni anno entro il 30 giugno, i dati necessari
-per il calcolo dei sussidi di base.
+fanno pervenire alla Segreteria di Stato per l’educazione e la ricerca (Segreteria di
+Stato)4 ogni anno entro il 30 giugno, i dati necessari per il calcolo dei sussidi di base.
 3 I Cantoni universitari e gli istituti sovvenzionati conformemente all’articolo 15 LAU
 
 fanno pervenire alla Segreteria di Stato, ogni anno entro il 30 giugno, i dati relativi ai
 fondi che essi ricevono nell’ambito di progetti dell’Unione europea, nonché il numero
 dei progetti/mese così finanziati sulla base di equivalenti in tempo pieno.
-
-4
-5
-6
-
-RU 2012 3407
-RU 2012 3407
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto conto in
-tutto il presente testo.
-
-5
-
-414.201
 Art. 13
-
-Scuola universitaria
 
 Fissazione e versamento dei sussidi di base
 (art. 14 e 15 LAU)
@@ -365,6 +348,18 @@ Fissazione e versamento dei sussidi di base
 1 La Segreteria di Stato stabilisce, sulla scorta delle informazioni raccolte e dei dati
 
 statistici degli ultimi due anni, i sussidi di base destinati ai singoli aventi diritto.
+4
+
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
+
+5
+
+414.201
+
+Scuola universitaria
+
 2 Il Dipartimento fissa i sussidi di base per via di decisione.
 3 L’80 per cento dell’importo annuo viene versato all’inizio dell’anno in funzione
 
@@ -422,17 +417,17 @@ Singolo caso
 
 che formano un’unità e possono essere chiaramente delimitati nel tempo e nello
 spazio.
-
-6
-
-Aiuto alle università. O
-
-414.201
-
 2 Nel caso di investimenti non immobiliari il diritto ai sussidi si applica all’oggetto da
 
 acquistare. Più oggetti acquistati contemporaneamente possono essere sovvenzionati
 soltanto se è data:
+
+6
+
+Aiuto alle università - O
+
+414.201
+
 a.
 
 un’unità materiale tra un oggetto principale, le sue componenti e i suoi
@@ -457,8 +452,11 @@ dell’università, sulla scorta di un contratto concluso con la corporazione ch
 l’onere principale.
 2 Sono deducibili dalle spese proprie:
 
-a.7 i sussidi versati a un titolo diverso dalla Confederazione o da un istituto da
-essa finanziato;
+a.
+
+gli importi per i quali la Confederazione o un istituto da essa finanziato ha già
+versato un sussidio a un titolo diverso;
+
 b.
 
 gli introiti regolari netti o i redditi commerciali, da capitalizzare, provenienti
@@ -474,25 +472,18 @@ cantonale del Cantone universitario applica alle ipoteche di primo rango.
 costruzione di alloggi, valevole al momento della concessione del sussidio, o un
 indice nazionale riconosciuto dagli organi federali incaricati delle costruzioni. Il
 Dipartimento determina l’indice di riferimento; questo è applicato in modo uniforme.
-Art. 188
+Art. 18
 
 Tassi dei sussidi
 (art. 18 cpv. 4 LAU)
 
 1 Il tasso dei sussidi applicabile a un’università o a un istituto sovvenzionato secondo
 
-l’articolo 10 capoverso 1 lettera a della presente ordinanza ammonta al 30 per cento.
-2 Il tasso applicabile agli altri istituti riconosciuti è determinato in base alla situazione
-
+l’articolo 10 capoverso 1 lettera a della presente ordinanza è determinato in funzione
+della capacità finanziaria del Cantone al momento dell’assegnazione del sussidio.
+2 Il tasso applicabile agli istituti riconosciuti è determinato in base alla situazione
 finanziaria. Esso non deve superare il 45 per cento delle spese che danno diritto al
 sussidio.
-7
-8
-
-RU 2011 1629
-Nuovo testo giusta il n. I 2 dell’O del 7 nov. 2007 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 7
 
@@ -562,7 +553,7 @@ le spese edili accessorie. Ne fanno parte segnatamente permessi e tasse, premi
 assicurativi, interessi di crediti di costruzione, prestazioni del committente,
 accantonamenti e riserve che superino un minimo indispensabile.
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
@@ -699,7 +690,7 @@ calcolato in base al prezzo d’acquisto più conveniente al momento dell’inst
 
 10
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
@@ -829,7 +820,7 @@ recente.
 
 12
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 Art. 33
 
@@ -856,9 +847,9 @@ Art. 34
 Competenze per l’assegnazione di sussidi
 (art. 19 cpv. 3 LAU)
 
-1 Il Dipartimento decide in merito all’assegnazione di sussidi pari o superiori a
+1 Il Dipartimento decide in merito all’assegnazione di sussidi pari o superiori a 5
 
-5 milioni di franchi.
+milioni di franchi.
 2 La Segreteria di Stato decide in merito alla concessione dei sussidi di importo
 
 inferiore.
@@ -870,8 +861,8 @@ Consultazione della Conferenza universitaria svizzera
 Alla Conferenza universitaria sono sottoposti per parere:
 a.
 
-tutti i progetti di costruzione per un importo totale pari o superiore a
-10 milioni di franchi, nella fase di avamprogetto;
+tutti i progetti di costruzione per un importo totale pari o superiore a 10
+milioni di franchi, nella fase di avamprogetto;
 
 b.
 
@@ -983,7 +974,7 @@ proporzionalmente alla loro partecipazione al finanziamento.
 
 14
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
@@ -1125,7 +1116,7 @@ e.
 
 le spese di riunione e di viaggio.
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
@@ -1236,7 +1227,7 @@ riennale nazionale. Questo si fonda sui piani strategici delle università, dei 
 federali e degli istituti riconosciuti.
 2 Il piano pluriennale tiene conto degli obiettivi del Consiglio federale conforme-
 
-mente all’articolo 20 della legge del 7 ottobre 19839 sulla ricerca.
+mente all’articolo 20 della legge del 7 ottobre 19835 sulla ricerca.
 3 Il piano pluriennale presenta gli orientamenti e gli obiettivi cui mirano le scuole
 
 universitarie e gli istituti riconosciuti e calcola i contributi federali necessari.
@@ -1263,13 +1254,13 @@ vedimenti importanti in materia di politica universitaria.
 zera dei rettori e dei presidenti in merito alle decisioni e ai progetti importanti che
 concernono il loro mandato di coordinamento.
 
-9
+5
 
 18
 
 RS 420.1
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
@@ -1287,7 +1278,7 @@ effettuato dal Dipartimento conformemente all’articolo 4 capoverso 1 della pre
 ordinanza:
 a.
 
-…10
+l’Istituto universitario di studi superiori internazionali (IUHEI), a Ginevra;
 
 b.
 
@@ -1296,15 +1287,15 @@ secondario (CPS), a Lucerna;
 
 c.
 
-…11
+...6
 
 d.
 
-…12
+...7
 
 e.
 
-…13
+la Scuola di studi superiori di pedagogia di San Gallo;
 
 f.
 
@@ -1315,8 +1306,9 @@ g.
 l’Istituto di studi superiori in amministrazione pubblica (IDHEAP), a
 Losanna.
 
-2 …14
+2 La Scuola di studi superiori di pedagogia di San Gallo è sussidiata conformemente
 
+all’articolo 15 capoversi 1–5 LAU.8
 Art. 54
 
 Sussidi agli investimenti, domande pendenti presentate
@@ -1326,9 +1318,8 @@ conformemente al diritto previgente
 1 Le domande presentate prima del 31 dicembre 1999 per le quali la decisione di
 
 assegnazione dei sussidi interviene soltanto dopo l’entrata in vigore della nuova LAU
-sono trattate conformemente alle disposizioni della legge federale del 22 marzo
-199115 sull’aiuto alle università e della relativa ordinanza d’esecuzione del 29 aprile
-199216.
+sono trattate conformemente alle disposizioni della legge federale del 22 marzo 19919
+sull’aiuto alle università e della relativa ordinanza d’esecuzione del 29 aprile 199210.
 2 Nel caso di investimenti immobiliari che non si fondano su un decreto di un par-
 
 lamento cantonale, il capoverso 1 si applica soltanto se i lavori avanzano in modo tale
@@ -1336,19 +1327,15 @@ che almeno il 20 per cento dei costi previsti giungono a scadenza prima della fi
 2000. Se detta percentuale non è raggiunta, la decisione viene presa in virtù della
 presente ordinanza.
 
+6
+7
+8
+9
 10
-11
-12
-13
-14
-15
-16
 
-Abrogata dal n. I dell’O del 28 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5555).
-Abrogata dal n. I dell’O del 22 giu. 2005, con effetto dal 1° lug. 2005 (RU 2005 2599).
-Abrogata dal n. I dell’O del 1° nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2730).
-Abrogata dal n. I dell’O del 28 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5555).
-Abrogato dal n. I dell’O del 28 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5555).
+Abrogata dal n. I dell’O del 22 giu. 2005 (RU 2005 2599).
+Abrogata dal n. I dell’O del 1° nov. 2000 (RU 2000 2730).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005 (RU 2005 2599).
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565. RU 2000 948 art. 24]
 [RU 1992 1035, 1993 2911, 1996 569]
 
@@ -1399,8 +1386,8 @@ Conferenza universitaria svizzera
 1 Fintanto che la Conferenza universitaria svizzera non può adempiere i suoi compiti,
 
 la Conferenza universitaria svizzera di cui all’articolo 13 della legge federale del
-22 marzo 199117 sull’aiuto alle università e della relativa ordinanza di esecuzione del
-29 aprile 199218 continua ad esercitare le sue funzioni.
+22 marzo 199111 sull’aiuto alle università e della relativa ordinanza di esecuzione del
+29 aprile 199212 continua ad esercitare le sue funzioni.
 2 Il Consiglio della Conferenza universitaria svizzera, ampliato del presidente del
 
 Consiglio dei PF nonché di due direttori dell’istruzione di Cantoni non universitari
@@ -1410,12 +1397,12 @@ Conferenza universitaria svizzera. Il presidente della Conferenza dei rettori e 
 presidenti partecipa alle sedute con voto consultivo.
 3 L’organizzazione e l’esecuzione dei programmi conformemente al decreto federale
 
-del 27 settembre 199919 relativo ai sussidi subordinati a progetti destinati alle università e agli istituti negli anni 2000-2003 spettano al Consiglio ampliato della
+del 27 settembre 199913 relativo ai sussidi subordinati a progetti destinati alle università e agli istituti negli anni 2000-2003 spettano al Consiglio ampliato della
 Conferenza universitaria svizzera.
 
-17
-18
-19
+11
+12
+13
 
 20
 
@@ -1423,14 +1410,14 @@ Conferenza universitaria svizzera.
 [RU 1992 1035, 1993 2911, 1996 569]
 FF 2000 938
 
-Aiuto alle università. O
+Aiuto alle università - O
 
 414.201
 
 4 Il Dipartimento decide in merito alla concessione di sussidi subordinati a progetti.
 
 Consulta previamente il Consiglio ampliato della Conferenza universitaria svizzera.
-Può delegare questa decisione alla Segreteria di Stato20.
+Può delegare questa decisione alla Segreteria di Stato14.
 5 Le spese d’esercizio del Segretariato della Conferenza universitaria svizzera sono
 
 sussidiate dalla Confederazione fino al 50 per cento al massimo e conformemente alla
@@ -1443,15 +1430,15 @@ Art. 58
 Abrogazione del diritto previgente
 (art. 24 e 29 LAU)
 
-L’ordinanza del 29 aprile 199221 relativa alla legge sull’aiuto alle università è abrogata.
+L’ordinanza del 29 aprile 199215 relativa alla legge sull’aiuto alle università è abrogata.
 Art. 59
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2000.
 
-20
-21
+14
+15
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
