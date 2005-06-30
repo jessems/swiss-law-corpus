@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050601-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 3 mai 2005)
+du 28 juin 2000 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -506,12 +506,11 @@ des dépendances ainsi que les mesures de surveillance dans ce domaine,
 de constituer un danger pour la santé,
 5. la formation, la formation postgrade et la formation continue dans les
 filières médicales universitaires,
-6.14 assurance-maladie et assurance-accidents;
+6.14 l'assurance-maladie, l'assurance-accidents et l'assurance militaire;
 
-b.15 piloter la recherche dans le domaine sanitaire, dans les domaines de
-l’assurance-maladie et de l’assurance-accidents, et dans les domaines de la
-formation, de la formation postgrade et de la formation continue dans les
-filières médicales universitaires;
+b.15 piloter la recherche dans le domaine sanitaire, dans le domaine de
+l’assurance-maladie, de l’assurance-accidents et de l'assurance militaire, et
+dans les domaines de la formation, de la formation postgrade et de la formation continue dans les filières médicales universitaires;
 c.16 participer au pilotage de processus importants en matière de politique de la
 santé et de politique sociale et à l’élaboration des bases nécessaires à cet
 égard;
@@ -531,20 +530,21 @@ Office fédéral de la statistique
 1 L’Office fédéral de la statistique (OFS) est l’autorité compétente en matière de sta-
 
 tistique officielle suisse.
-2 Il poursuit notamment les objectifs suivants de manière indépendante sur le plan
-
-technique et selon des principes scientifiques:
 12
 13
 14
+
 15
 16
 17
 
 Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon
+le ch. 3 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
+(RO 2005 2885).
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 
@@ -554,6 +554,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 
 Chancellerie fédérale et départements
 
+2 Il poursuit notamment les objectifs suivants de manière indépendante sur le plan
+
+technique et selon des principes scientifiques:
 a.
 
 produire et diffuser des résultats statistiques représentatifs sur l’état et
@@ -631,16 +634,16 @@ d.
 
 ...19
 
-e.
-
-s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
-
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 Abrogée par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
 
 Organisation du Département fédéral de l’intérieur
 
+e.
+
 172.212.1
+
+s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
 
 3 Dans ce cadre, l’OFAS exerce les fonctions suivantes:
 
@@ -666,41 +669,10 @@ assurances sociales; coordonner et harmoniser les différentes mesures tant au
 sein de son propre domaine de compétence qu’avec les autres mesures de
 politique sociale de la Confédération, des cantons et des communes.
 
-Art. 12
-
-Office fédéral de l’assurance militaire
-
-1 L’Office fédéral de l’assurance militaire (OFAM) est l’autorité compétente en
-
-matière d’assurance militaire.
-2 Il poursuit notamment les objectifs suivants:
-
-a.
-
-garantir la couverture d’assurance prévue par la loi fédérale du 19 juin 1992
-sur l’assurance militaire20;
-
-b.
-
-encourager la réadaptation des personnes couvertes par l’assurance militaire.
-
-3 Dans ce cadre, l’OFAM exerce les fonctions suivantes:
-
-a.
-
-déterminer et verser les prestations d’assurance;
-
-b.
-
-préparer la législation sur l’assurance militaire et analyser régulièrement les
-effets de celle-ci.
-
-c.
+Art. 1220
 
 ...21
-
-...22
-Art. 1323
+Art. 1322
 
 Secrétariat d’Etat à l’éducation et à la recherche (SER)
 
@@ -711,26 +683,13 @@ l’éducation en général et de la formation universitaire, de la recherche et
 spatial. Dans ses domaines de compétence, il coopère étroitement avec les autres
 services fédéraux, notamment l’Office fédéral de la formation professionnelle et de
 la technologie (OFFT).
-20
-21
-22
-23
-
-RS 833.1
-Abrogée par le ch. I de l’O du 25 juin 2003 (RO 2003 1879).
-Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4123).
-
-9
-
-172.212.1
-
-Chancellerie fédérale et départements
-
 2 Le Secrétariat d’Etat est dirigé par le Secrétaire d’Etat.
 3 Le domaine des EPF (art. 16) est rattaché au SER.
 4 Le SER poursuit notamment les objectifs suivants:
+
+20
+21
+22
 
 a.
 
@@ -743,6 +702,18 @@ b.
 
 renforcer la compétitivité du site suisse d’enseignement supérieur et de
 recherche;
+
+Abrogé par le ch. 3 de l'annexe à l'O du 27 avril 2005, avec effet au 1er juillet 2005
+(RO 2005 2885).
+Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4123).
+
+9
+
+172.212.1
+
+Chancellerie fédérale et départements
 
 c.
 
@@ -797,10 +768,6 @@ e.
 il sert d’interlocuteur aux institutions scientifiques nationales pour les questions relevant de sa compétence et entretient, notamment dans le domaine
 spatial, les contacts avec l’industrie et les utilisateurs;
 
-Organisation du Département fédéral de l’intérieur
-
-172.212.1
-
 f.
 
 il soutient les universités cantonales, les instituts et les projets universitaires
@@ -811,19 +778,23 @@ g.
 il assure la reconnaissance des certificats de maturité gymnasiale cantonaux
 et étrangers, organise les examens fédéraux de maturité et octroie des subsides de formation.
 
-Art. 14 et 1524
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
+
+Art. 14 et 1523
 
 Chapitre 3
 
 Unités de l’administration fédérale décentralisée
 
-Art. 1625
+Art. 1624
 
 Domaine des EPF
 
 Le domaine des EPF participe à la politique fédérale de l’enseignement supérieur, de
 la recherche et de la technologie.
-Art. 16a26
+Art. 16a25
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
@@ -836,8 +807,8 @@ est subordonné au département.
 
 2 Les tâches, le mandat et le contrat de prestations, l’organisation et les compétences
 
-de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques27 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
-suisse des produits thérapeutiques28.
+de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques26 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
+suisse des produits thérapeutiques27.
 
 Chapitre 4
 
@@ -853,13 +824,19 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes29 est abrogée.
+hommes28 est abrogée.
+Art. 19
+
+Modification du droit en vigueur
+
+Les actes législatifs ci-dessous sont modifiés comme suit:
+
+23
 24
 25
 26
 27
 28
-29
 
 Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
@@ -873,22 +850,18 @@ RS 812.216
 11
 
 172.212.1
-Art. 19
 
 Chancellerie fédérale et départements
 
-Modification du droit en vigueur
-
-Les actes législatifs ci-dessous sont modifiés comme suit:
 1. Ordonnance du 9 mai 1979 réglant les tâches des départements,
-des groupements et des offices30
+des groupements et des offices29
 Section 3 (art. 4 et 5)
 Abrogée
-2. Ordonnance du 28 mars 1990 sur la délégation de compétences31
+2. Ordonnance du 28 mars 1990 sur la délégation de compétences30
 Section 2 (art. 5 à 8)
 Abrogée
 3. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration32
+de l’administration31
 Annexe
 ...
 Art. 20
@@ -897,10 +870,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-30
+29
 
+30
 31
-32
 
 12
 

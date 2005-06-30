@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050601-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 3. Mai 2005)
+vom 28. Juni 2000 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -500,12 +500,22 @@ bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 4. Umgang mit Lebensmitteln unter Vorbehalt der Zuständigkeit des Bundesamtes für Veterinärwesen (BVET) sowie mit Heilmitteln, Betäubungsmitteln, Organismen, Chemikalien und Gegenständen, welche die
 Gesundheit gefährden können,
 5. Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen,
-6.14 Kranken- und Unfallversicherung.
+6.14 Kranken-, Unfall- und Militärversicherung;
 
-b.15 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken- und
-Unfallversicherung und der Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen.
+b.15 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-,
+Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in
+den akademischen Medizinalberufen.
 c.16 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
 d.17 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
+
+11
+12
+13
+14
+15
+16
+17
+
 e.
 
 Es überprüft die Wirkung Rechtsetzender und anderer Massnahmen auf die
@@ -515,35 +525,28 @@ f.
 
 Es stellt eine aktive internationale Zusammenarbeit sicher.
 
-Art. 10
-
-Bundesamt für Statistik
-
-1 Das Bundesamt für Statistik (BFS) ist die Fachbehörde für die amtliche Statistik in
-
-der Schweiz.
-11
-12
-13
-14
-15
-16
-17
-
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009). Fassung gemäss
+Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
 
 7
 
 172.212.1
+Art. 10
 
 Bundeskanzlei und eidgenössische Departemente
 
+Bundesamt für Statistik
+
+1 Das Bundesamt für Statistik (BFS) ist die Fachbehörde für die amtliche Statistik in
+
+der Schweiz.
 2 Das BFS verfolgt in fachlich unabhängiger Weise und nach wissenschaftlichen
 
 Prinzipien insbesondere folgende Ziele:
@@ -605,7 +608,6 @@ a.18 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Inva
 Wehr-, Zivildienst- und Zivilschutzpflichtigen.
 
 18
-19
 
 8
 
@@ -617,19 +619,17 @@ wirtschaftlichen Situation und deren Veränderungen nachhaltig weiterentwickeln;
 c.
 
 die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen und fördern;
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
+
+Organisationsverordnung für das EDI
+
+172.212.1
 
 d.
 
 ...19
 
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
-
-Organisationsverordnung für das EDI
-
 e.
-
-172.212.1
 
 auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfähigen Bevölkerungsgruppen hinarbeiten;
 
@@ -653,56 +653,39 @@ d.
 Es fördert im Bereich der Sozialversicherungen die Zusammenarbeit zwischen den interessierten Kreisen. Es koordiniert und harmonisiert die verschiedenen Massnahmen sowohl innerhalb seines Zuständigkeitsbereiches
 wie auch mit den weiteren sozialpolitischen Massnahmen von Bund, Kantonen und Gemeinden.
 
-Art. 12
-
-Bundesamt für Militärversicherung
-
-1 Das Bundesamt für Militärversicherung (BAMV) ist die Fachbehörde für das Mili-
-
-tärversicherungswesen.
-2 Das BAMV verfolgt insbesondere folgende Ziele:
-
-a.
-
-den Versicherungsschutz gemäss Bundesgesetz vom 19. Juni 199220 über die
-Militärversicherung gewährleisten;
-
-b.
-
-die Wiedereingliederung der Militärversicherten fördern.
-
-3 Zur Verfolgung dieser Ziele nimmt das BAMV folgende Funktionen wahr:
-
-a.
-
-Es setzt die Versicherungsleistungen fest und richtet sie aus.
-
-b.
-
-Es bereitet die Gesetzgebung im Bereich der Militärversicherung vor und
-analysiert deren Auswirkungen regelmässig.
-
-c.
+Art. 1220
 
 ...21
-
-...22
-Art. 1323
+Art. 1322
 
 Staatssekretariat für Bildung und Forschung (SBF)
 
 1 Das Staatssekretariat für Bildung und Forschung (SBF) ist die Fachbehörde des
 
 Bundes für national und international ausgerichtete Fragen der allgemeinen und der
-universitären Bildung, der Forschung sowie der Raumfahrt. In seinem Zuständig-
+universitären Bildung, der Forschung sowie der Raumfahrt. In seinem Zuständigkeitsbereich arbeitet es dabei mit den anderen Bundesstellen, namentlich mit dem
+Bundesamt für Berufsbildung und Technologie (BBT) eng zusammen.
+2 Es wird durch die Staatssekretärin oder den Staatssekretär geleitet.
+3 Der ETH-Bereich (Art. 16) ist dem SBF zugeordnet.
+4 Das SBF verfolgt insbesondere folgende Ziele:
 
+19
 20
 21
 22
-23
 
-SR 833.1
-Aufgehoben durch Ziff. I der V vom 25. Juni 2003 (AS 2003 1879).
+a.
+
+eine qualitativ hoch stehende und effiziente Forschung, Lehre und Dienstleistung an den schweizerischen universitären Hochschulen (einschliesslich
+ETH), die Valorisierung des Wissens sowie den Dialog zwischen der Wissenschaft und der Gesellschaft fördern;
+
+b.
+
+die Wettbewerbsfähigkeit des schweizerischen Hochschul- und Forschungsplatzes stärken;
+
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009).
+Aufgehoben durch Anhang Ziff. 3 der V vom 27. April 2005, mit Wirkung
+seit 1. Juli 2005 (AS 2005 2885).
 Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4123).
 Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
@@ -713,21 +696,6 @@ Fassung gemäss Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 172.212.1
 
 Bundeskanzlei und eidgenössische Departemente
-
-keitsbereich arbeitet es dabei mit den anderen Bundesstellen, namentlich mit dem
-Bundesamt für Berufsbildung und Technologie (BBT) eng zusammen.
-2 Es wird durch die Staatssekretärin oder den Staatssekretär geleitet.
-3 Der ETH-Bereich (Art. 16) ist dem SBF zugeordnet.
-4 Das SBF verfolgt insbesondere folgende Ziele:
-
-a.
-
-eine qualitativ hoch stehende und effiziente Forschung, Lehre und Dienstleistung an den schweizerischen universitären Hochschulen (einschliesslich
-ETH), die Valorisierung des Wissens sowie den Dialog zwischen der Wissenschaft und der Gesellschaft fördern;
-
-b.
-
-die Wettbewerbsfähigkeit des schweizerischen Hochschul- und Forschungsplatzes stärken;
 
 c.
 
@@ -777,10 +745,6 @@ sicher und ist dessen Ansprechpartner für alle Geschäfte mit Bedeutung für
 die gesamtschweizerische Wissenschaftspolitik sowie für alle Belange, welche die Führung des ETH-Bereichs durch Departement und Bundesrat
 betreffen.
 
-Organisationsverordnung für das EDI
-
-172.212.1
-
 e.
 
 Es ist Ansprechpartner der nationalen wissenschaftlichen Institutionen für
@@ -797,17 +761,21 @@ Es besorgt die Anerkennung kantonaler und ausländischer gymnasialer
 Maturitäten, führt die eidgenössischen Maturitätsprüfungen durch und
 gewährt Ausbildungsbeihilfen.
 
-Art. 14–1524
+Organisationsverordnung für das EDI
+
+172.212.1
+
+Art. 14–1523
 
 3. Kapitel:
 Verwaltungseinheiten der dezentralen Bundesverwaltung
-Art. 1625
+Art. 1624
 
 ETH-Bereich
 
 Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt
 bei der Vorbereitung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
-Art. 16a26
+Art. 16a25
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
@@ -816,7 +784,7 @@ Swissmedic, Schweizerisches Heilmittelinstitut
 für die Zulassung, für die Herstellungs- und Qualitätskontrolle sowie für die Marktüberwachung der Heilmittel. Das Institut ist dem Departement unterstellt.
 2 Aufgaben, Leistungsauftrag und -vereinbarung, Organisation und Zuständigkeiten
 
-des Instituts sind im Heilmittelgesetz vom 15. Dezember 200027 und in der Organisationsverordnung vom 28. September 200128 für das Schweizerische Heilmittelinstitut geregelt.
+des Instituts sind im Heilmittelgesetz vom 15. Dezember 200026 und in der Organisationsverordnung vom 28. September 200127 für das Schweizerische Heilmittelinstitut geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 17
@@ -824,6 +792,19 @@ Art. 17
 Geschäftsordnung
 
 Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
+Art. 18
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 24. Februar 198828 über das Büro für die Gleichstellung von
+Frau und Mann wird aufgehoben.
+Art. 19
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert:
+
+23
 24
 25
 26
@@ -838,32 +819,23 @@ Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizeri
 Heilmittelinstitut vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (SR 812.216).
 SR 812.21
 SR 812.216
+[AS 1988 408]
 
 11
 
 172.212.1
-Art. 18
 
 Bundeskanzlei und eidgenössische Departemente
 
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 24. Februar 198829 über das Büro für die Gleichstellung von
-Frau und Mann wird aufgehoben.
-Art. 19
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Erlasse werden wie folgt geändert:
-1. Verordnung vom 9. Mai 197930 über die Aufgaben der Departemente,
+1. Verordnung vom 9. Mai 197929 über die Aufgaben der Departemente,
 Gruppen und Ämter
 3. Abschnitt (Art. 4 und 5)
 Aufgehoben
-2. Delegationsverordnung vom 28. März 199031
+2. Delegationsverordnung vom 28. März 199030
 2. Abschnitt (Art. 5–8)
 Aufgehoben
 3. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199832
+vom 25. November 199831
 Anhang
 ...
 Art. 20
@@ -873,14 +845,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
 29
-30
 
+30
 31
-32
 
 12
 
-[AS 1988 408]
 [AS 1979 684,1983 1051, 1990 606 1535 1611, 1992 2 Art. 2 Bst. b 366 Art. 31 Abs. 2,
 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang Ziff. 3 291
 Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 11837 Art. 19 Ziff. 1]

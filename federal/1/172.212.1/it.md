@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050601-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 3 maggio 2005)
+del 28 giugno 2000 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -493,9 +493,9 @@ federale di veterinaria (UFV), e con farmaci, sostanze stupefacenti,
 organismi, prodotti chimici ed oggetti che possono rappresentare una
 minaccia per la salute,
 5. formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche,
-6.14 assicurazione malattie e assicurazione infortuni;
-b.15 indirizza la ricerca in materia di sanità, di assicurazione malattie e assicurazione infortuni e di formazione, perfezionamento ed aggiornamento nelle
-professioni mediche accademiche;
+6.14 assicurazione malattie, assicurazione infortuni e assicurazione militare;
+b.15 indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed
+aggiornamento nelle professioni mediche accademiche;
 c.16 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
 d.17 informa sulla protezione della salute, dei consumatori e degli assicurati;
 e.
@@ -537,8 +537,10 @@ c.
 coordinare ed adeguare tra loro le statistiche ufficiali della Confederazione,
 dei Cantoni e dei Comuni.
 
-Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
+Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. 3
+dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+Nuovo testo giusta il n. 3 dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 
@@ -638,42 +640,12 @@ Abrogata dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 
 Organizzazione del Dipartimento federale dell'interno
 
-Art. 12
-
 172.212.1
 
-Ufficio federale delle assicurazioni militari
+Art. 1220
 
-1 L’Ufficio federale delle assicurazioni militari (UFAM) è l’autorità competente in
-
-materia di assicurazioni militari.
-2 L’UFAM persegue soprattutto gli obiettivi seguenti:
-
-a.
-
-assicurare la copertura assicurativa ai sensi della legge federale del 19 giugno 199220 sull’assicurazione militare;
-
-b.
-
-promuovere la reintegrazione degli assicurati.
-
-3 Al fine di raggiungere questi obiettivi, l’UFAM assume le funzioni seguenti:
-
-a.
-
-stabilisce e versa le prestazioni assicurative;
-
-b.
-
-prepara la legislazione nel settore delle assicurazioni militari e ne analizza le
-ripercussioni ad intervalli regolari;
-
-c.
-
-... 21
-
-...22
-Art. 1323
+...21
+Art. 1322
 
 Segreteria di Stato per l’educazione e la ricerca (SER)
 
@@ -686,11 +658,6 @@ segnatamente con l’Ufficio federale della formazione professionale e della tec
 2 La SER è diretta dal segretario di Stato.
 3 Il settore dei PF (art. 16) è aggregato alla SER.
 4 La SER persegue soprattutto gli obiettivi seguenti:
-
-20
-21
-22
-23
 
 a.
 
@@ -707,18 +674,6 @@ c.
 promuovere la cooperazione scientifica sul piano internazionale, in particolare favorendo l’integrazione delle scuole universitarie svizzere nello spazio
 europeo della ricerca e dell’insegnamento universitario;
 
-RS 833.1
-Abrogata dal n. I dell’O del 25 giu. 2003 (RU 2003 1879).
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4123).
-
-9
-
-172.212.1
-
-Cancelleria federale e Dipartimenti federali
-
 d.
 
 riformare il settore dell’educazione universitaria e della ricerca puntando ad
@@ -734,6 +689,10 @@ coordinare e promuovere l’esplorazione e l’utilizzazione dello spazio extraa
 
 5 Per perseguire questi obiettivi la SER svolge le funzioni seguenti:
 
+20
+21
+22
+
 a.
 
 dirige il settore politico della scienza, della ricerca, delle scuole universitarie
@@ -744,9 +703,21 @@ b.
 
 prepara e mette in atto la politica e le decisioni strategiche nei campi di sua
 competenza. In particolare prepara i mandati e gli accordi di prestazione per
+
+Abrogato dal n. 3 dell'all. all'O del 27 apr. 2005, con effetto dal 1° lug. 2005
+(RU 2005 2885).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4123).
+
+9
+
+172.212.1
+
+Cancelleria federale e Dipartimenti federali
+
 gli istituti gestiti dalla Confederazione o che beneficiano di cospicui sussidi
 federali e ne verifica l’adempimento;
-
 c.
 
 cura gli aspetti legati alla cooperazione internazionale e promuove i contatti
@@ -778,27 +749,17 @@ g.
 si occupa del riconoscimento degli attestati di maturità cantonali ed esteri,
 organizza gli esami federali di maturità e accorda indennità di studio.
 
-Art. 14 e 1524
-
-24
-
-10
-
-Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
-
-Organizzazione del Dipartimento federale dell'interno
-
-172.212.1
+Art. 14 e 1523
 
 Capitolo 3: Unità amministrative dell’amministrazione federale
 decentrata
-Art. 1625
+Art. 1624
 
 Settore dei PF
 
 Il settore dei politecnici federali (settore dei PF) partecipa alla preparazione della
 politica della Confederazione in materia di scuole universitarie, ricerca e tecnologia.
-Art. 16a26
+Art. 16a25
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 
@@ -808,7 +769,27 @@ competente per l’omologazione, la fabbricazione e il controllo della qualità 
 per la sorveglianza del mercato dei medicamenti. L’Istituto è subordinato al Dipartimento.
 2 I compiti, il mandato di prestazioni e l’accordo di prestazione, l’organizzazione e
 
-le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200027 concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200128 sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200026
+23
+24
+25
+26
+
+10
+
+Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
+Nuovo testo giusta il n. II 3 dell’all. all’O del 19 nov. 2003 sul settore dei politecnici
+federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
+Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
+dell’Istituto svizzero per gli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.216).
+RS 812.21
+
+Organizzazione del Dipartimento federale dell'interno
+
+172.212.1
+
+concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200127
+sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
 
 Capitolo 4: Disposizioni finali
 Art. 17
@@ -820,57 +801,34 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198829 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198828 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
-
-25
-26
-27
-28
-29
-
-Nuovo testo giusta il n. II 3 dell’all. all’O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
-Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
-dell’Istituto svizzero per gli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.216).
-RS 812.21
-RS 812.216
-[RU 1988 408]
-
-11
-
-172.212.1
 Art. 19
-
-Cancelleria federale e Dipartimenti federali
 
 Modifica del diritto vigente
 
 Gli atti legislativi qui di seguito sono modificati come segue:
-1. Ordinanza del 9 maggio 197930 sui compiti dei dipartimenti,
+1. Ordinanza del 9 maggio 197929 sui compiti dei dipartimenti,
 dei gruppi e degli uffici
 Sezione 3 (art. 4 e 5)
 Abrogata
-2. Ordinanza del 28 marzo 199031 sulla delega di competenze
+2. Ordinanza del 28 marzo 199030 sulla delega di competenze
 Sezione 2 (art. 5–8)
 Abrogata
-3. Ordinanza del 25 novembre 199832 sull’organizzazione del Governo
+3. Ordinanza del 25 novembre 199831 sull’organizzazione del Governo
 e dell’Amministrazione
 Allegato
 ...
-Art. 20
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° agosto 2000.
+27
+28
+29
 
 30
-
 31
-32
 
-12
-
+RS 812.216
+[RU 1988 408]
 [RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2, 2000 243 all. n. 3 291
 all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32
@@ -878,3 +836,16 @@ lett. a]
 [RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3, 2000 243 all. n. 4 291
 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett.c]
 RS 172.010.1. La modificazione qui appresso è stata inserita nell’O menzionata.
+
+11
+
+172.212.1
+Art. 20
+
+Cancelleria federale e Dipartimenti federali
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° agosto 2000.
+
+12
