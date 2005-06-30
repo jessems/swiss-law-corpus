@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/762"
 title: "Verordnung vom 5. Dezember 2003 über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit (VMBS)"
 short: "VMBS"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20040101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die ärztliche Beurteilung der Schutzdienstpflichtigen
 (VABS)
-vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 5. Dezember 2003 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -55,7 +55,8 @@ AS 2003 5179
 1
 SR 520.1
 2
-SR 511.12
+[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
+vom 24 Nov. 2004 (SR 511.12).
 
 1
 
@@ -130,18 +131,21 @@ Eröffnung des Entscheids
 mit Begründung und Hinweis auf ein allfälliges Leiden und klärt sie über ihre
 Rechtsmittel auf.
 2 Jeder UCR-Entscheid wird zudem schriftlich mittels Formular eröffnet.
-3 Mit dem Zugang des Formulars an die beurteilte Person beginnt die Beschwerde-
 
-frist von 30 Tagen zu laufen.
 3
 
 2
 
-SR 511.12
+[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
+vom 24 Nov. 2004 (SR 511.12).
 
 Ärztliche Beurteilung der Schutzdienstpflichtigen
 
 520.15
+
+3 Mit dem Zugang des Formulars an die beurteilte Person beginnt die Beschwerde-
+
+frist von 30 Tagen zu laufen.
 
 2. Abschnitt:
 Überprüfung der Diensttauglichkeit der Schutzdienstpflichtigen
@@ -171,9 +175,9 @@ e.
 die für den Zivilschutz zuständige Stelle des Kantons in Wahrnehmung ihrer
 Aufsichtspflicht;
 
-f.
+f.4
 
-das Bundesamt für Militärversicherung für seine Versicherten;
+die Militärversicherung für ihre Versicherten;
 
 g.
 
@@ -206,9 +210,11 @@ Person fällen.
 
 Person, dem Antragsteller sowie der für den Zivilschutz zuständigen Stelle des
 Kantons schriftlich mit.
-4 Wird dem Antrag nicht stattgegeben, so teilt der MAD dies der schutzdienstpflich-
 
-tigen Person sowie dem Antragsteller schriftlich mit.
+4
+
+Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
 
 3
 
@@ -216,6 +222,9 @@ tigen Person sowie dem Antragsteller schriftlich mit.
 
 Bevölkerungs- und Zivilschutz
 
+4 Wird dem Antrag nicht stattgegeben, so teilt der MAD dies der schutzdienstpflich-
+
+tigen Person sowie dem Antragsteller schriftlich mit.
 Art. 10
 
 Aufgebot
@@ -238,10 +247,7 @@ a.
 
 die beurteilte Person oder deren gesetzlicher Vertreter;
 
-b.
-
-das Bundesamt für Militärversicherung;
-
+b.5 die Militärversicherung;
 c.
 
 die medizinische Leitung der psychiatrischen Kliniken und Spitäler, der
@@ -251,13 +257,18 @@ d.
 
 die Ärzte des MAD.
 
-3 Das Beschwerdeverfahren richtet sich nach den Artikeln 47–51 VMBDD4.
+3 Das Beschwerdeverfahren richtet sich nach den Artikeln 47–51 VMBDD6.
 
 Art. 12
 
 Revision
 
 1 Die Revision ist jederzeit zulässig, wenn:
+
+5
+6
+
+4
 
 a.
 
@@ -275,20 +286,17 @@ im Verfahren der ärztlichen Beurteilung Vorschriften verletzt wurden, deren
 Beachtung aller Wahrscheinlichkeit nach zu einem anderen Entscheid
 geführt hätte.
 
-2 Zur Einreichung eines Revisionsgesuchs sind alle Beschwerdeberechtigten befugt.
-3 Das Revisionsverfahren richtet sich nach Artikel 53 VMBDD5.
-
-4
-5
-
-4
-
-SR 511.12
-SR 511.12
+Fassung gemäss Anhang Ziff. 6 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
+[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
+vom 24 Nov. 2004 (SR 511.12).
 
 Ärztliche Beurteilung der Schutzdienstpflichtigen
 
 520.15
+
+2 Zur Einreichung eines Revisionsgesuchs sind alle Beschwerdeberechtigten befugt.
+3 Das Revisionsverfahren richtet sich nach Artikel 53 VMBDD7.
 
 3. Kapitel:
 Ärztliche Beurteilung der Dienstfähigkeit im Zusammenhang mit einer
@@ -358,15 +366,20 @@ Spital evakuierte Person nach Abschluss der Behandlung.
 
 Anweisung des zuständigen Arztes oder der zuständigen Ärztin zu betreuen oder
 von einzelnen Tätigkeiten zu dispensieren.
-7 Ist eine Überprüfung der Diensttauglichkeit nötig, so stellen die zuständigen Ärzte
-und Ärztinnen nach Artikel 15 dem MAD einen entsprechenden Antrag und legen
-die ärztlichen Dokumente bei.
+7
+
+[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
+vom 24 Nov. 2004 (SR 511.12).
 
 5
 
 520.15
 
 Bevölkerungs- und Zivilschutz
+
+7 Ist eine Überprüfung der Diensttauglichkeit nötig, so stellen die zuständigen Ärzte
+und Ärztinnen nach Artikel 15 dem MAD einen entsprechenden Antrag und legen
+die ärztlichen Dokumente bei.
 
 Art. 15
 
@@ -427,16 +440,17 @@ Rechte und Pflichten der Schutzdienstpflichtigen
 
 Absatz 1 BZG vertrauens- und fachärztlichen Untersuchungen nach Anordnung der
 für den Zivilschutz zuständigen Stelle des Kantons zu unterziehen. Widerhandlungen sind nach Artikel 68 Absatz 1 Buchstabe a BZG strafbar.
-2 Vertrauens-
-
-und fachärztliche Untersuchungen ausserhalb eines Dienstanlasses
-begründen keinen Anspruch auf Sold, Erwerbsausfallentschädigung oder Rückerstattung von Auslagen; auch sind die Schutzdienstpflichtigen nicht militärversichert.
 
 6
 
 Ärztliche Beurteilung der Schutzdienstpflichtigen
 
 520.15
+
+2 Vertrauens-
+
+und fachärztliche Untersuchungen ausserhalb eines Dienstanlasses
+begründen keinen Anspruch auf Sold, Erwerbsausfallentschädigung oder Rückerstattung von Auslagen; auch sind die Schutzdienstpflichtigen nicht militärversichert.
 
 4. Kapitel: Gemeinsame Bestimmungen
 Art. 20
@@ -462,7 +476,7 @@ von den Vertrauensärzten oder den Vertrauensärztinnen der Kantone archiviert.
 Daten der Kantone dem MAD zur Verfügung zu stellen.
 4 Die Bearbeitung der sanitätsdienstlichen Daten richtet sich nach den Artikeln 14–
 
-20 VMBDD6.
+20 VMBDD8.
 
 5. Kapitel: Schlussbestimmungen
 Art. 22
@@ -475,31 +489,29 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EJPD vom 19. Oktober 19947 über die ärztliche Beurteilung der
+Die Verordnung des EJPD vom 19. Oktober 19949 über die ärztliche Beurteilung der
 Schutzdienstpflichtigen wird aufgehoben.
-Art. 24
 
-Änderung bisherigen Rechts
-
-Die Verordnung vom 10. April 20028 über die Rekrutierung (VREK) wird wie folgt
-geändert:
-Art. 13 Abs. 4
-...
-
-6
-7
 8
+9
 
-SR 511.12
+[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute: die V
+vom 24 Nov. 2004 (SR 511.12).
 [AS 1994 2749]
-SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 7
 
 520.15
+Art. 24
 
 Bevölkerungs- und Zivilschutz
 
+Änderung bisherigen Rechts
+
+Die Verordnung vom 10. April 200210 über die Rekrutierung (VREK) wird wie folgt
+geändert:
+Art. 13 Abs. 4
+...
 Art. 27 Abs. 4
 ...
 Art. 25
@@ -508,4 +520,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+10
+
 8
+
+SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
