@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV)"
 short: "ABBV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20040101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Flächen- und Verarbeitungsbeiträge im Ackerbau
 (Ackerbaubeitragsverordnung, ABBV)
-vom 7. Dezember 1998 (Stand am 30. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 28. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 Absatz 1 und 180 Absatz 3 des Landwirtschaftsgesetzes
@@ -108,8 +108,11 @@ der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis
 7. Dezember 199810 erbringt;
 
 c.11 auf dem Betrieb ein Arbeitsbedarf von mindestens 0,25 Standard-Arbeitskräften besteht;
-d.12 mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des Betriebs erforderlich sind, von betriebseigenen Arbeitskräften ausgeführt werden; der Arbeitsaufwand berechnet sich nach dem Arbeitsvoranschlag, Ausgabe 1996, der Eidgenössischen Forschungsanstalt für Agrarwirtschaft und
-Landtechnik Tänikon.
+d.12 mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des
+Betriebs erforderlich sind, von betriebseigenen Arbeitskräften ausgeführt
+werden; der Arbeitsaufwand berechnet sich nach dem Arbeitsvoranschlag,
+Ausgabe 1996, der Eidgenössischen Forschungsanstalt für Agrarwirtschaft
+und Landtechnik Tänikon.
 2 Für den Anbau von Hanf darf nur zertifiziertes Saatgut nach der Saat- und Pflanzgut-Verordnung des EVD vom 7. Dezember 199813 verwendet werden. Zum Nachweis der Verwendung von zertifiziertem Saatgut sind sämtliche Etiketten der verwendeten Sorten oder sonstige Beweisunterlagen vorzulegen.14
 
 Art. 3
@@ -130,8 +133,8 @@ c.
 Parzellen oder Parzellenteile mit hohem Besatz an Problemunkräutern, insbesondere Blacken, Ackerkratzdisteln, Quecken oder Flughafer;
 
 d.15 Flächen mit Kulturen nach Artikel 1 Absatz 1 Buchstabe a (ausgenommen
-Hanf) und b, die vor ihrem Reifezustand und nicht zur Körnergewinnung geerntet werden;
-e.
+Hanf) und b, die vor ihrem Reifezustand und nicht zur Körnergewinnung
+geerntet werden;
 
 9
 10
@@ -143,8 +146,6 @@ e.
 
 2
 
-Flächen mit Kulturen nach Artikel 1 Absatz 1 Buchstabe c, die vor ihrem
-Reifezustand geerntet werden;
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5345).
 SR 910.13
@@ -158,7 +159,12 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
 
 Ackerbaubeitragsverordnung
 
+e.
+
 910.17
+
+Flächen mit Kulturen nach Artikel 1 Absatz 1 Buchstabe c, die vor ihrem
+Reifezustand geerntet werden;
 
 d.16 Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden.
 Art. 4
@@ -171,9 +177,9 @@ tragsjahres das 65. Altersjahr erreicht haben.
 2 Wird ein Betrieb von einer Personengesellschaft bewirtschaftet, so ist das Alter des
 
 jüngsten Bewirtschafters oder der jüngsten Bewirtschafterin massgebend.
-3 Bei Betriebsgemeinschaften entfällt die Beitragsberechtigung für den Mitgliedsbe-
+3 Bei Betriebsgemeinschaften entfällt die Beitragsberechtigung für den Mitglieds-
 
-trieb, dessen Bewirtschafter oder Bewirtschafterin die Altersgrenze erreicht hat.
+betrieb, dessen Bewirtschafter oder Bewirtschafterin die Altersgrenze erreicht hat.
 
 2. Abschnitt: Verfahren
 Art. 5
@@ -215,9 +221,6 @@ Kontrollen
 
 der Bewirtschafter und Bewirtschafterinnen, kontrolliert die Bewirtschaftungsart und
 beurteilt vor der Ernte den Stand der Kulturen.
-2 Führt die zuständige Behörde der Gemeinde die Kontrollen durch, so übermittelt
-
-sie die Ergebnisse dem Kanton.
 
 16
 17
@@ -231,6 +234,9 @@ SR 919.117.71
 
 Landwirtschaft
 
+2 Führt die zuständige Behörde der Gemeinde die Kontrollen durch, so übermittelt
+
+sie die Ergebnisse dem Kanton.
 3 Die zuständige Behörde des Kantons überprüft die Kontrolltätigkeit der zuständi-
 
 gen Behörde der Gemeinde stichprobenweise.
@@ -264,7 +270,8 @@ Kantonsgebiet;
 
 c.
 
-stellt dem Bundesamt jährlich die Auszahlungslisten auf elektronischen Datenträgern zu;
+stellt dem Bundesamt jährlich die Auszahlungslisten auf elektronischen
+Datenträgern zu;
 
 d.
 
@@ -284,6 +291,12 @@ Ausgestaltung der Datenübernahme fest.
 
 bewilligten Gesamtbetrag.
 
+4
+
+Ackerbaubeitragsverordnung
+
+910.17
+
 2. Kapitel: Verarbeitungsbeiträge
 Art. 918
 
@@ -292,22 +305,11 @@ Verarbeitung von Ölsaaten
 1 Der Bund richtet für die Verarbeitung von Ölsaaten (Raps, Soja und Sonnenblu-
 
 men) Beiträge aus.
-
-18
-
-4
-
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-
-Ackerbaubeitragsverordnung
-
-910.17
-
 2 Für die Jahre 2004 bis 2007 werden für die Beiträge nach Absatz 1 und Artikel 10
 
 Absatz 4 dieser Verordnung sowie Artikel 18a der Saatgutverordnung vom
-7. Dezember 199819 jährlich höchstens 8,5 Millionen Franken zur Verfügung gestellt.20
+7. Dezember 199819 jährlich höchstens 8,5 Millionen Franken zur Verfügung
+gestellt.20
 Art. 1021
 
 Verarbeitung durch Pilot- und Demonstrationsanlagen
@@ -346,24 +348,18 @@ Flächen im Ausland
 Verarbeitungsbeiträge werden auch ausgerichtet für das Erntegut von Kulturen, die
 auf angestammten Flächen in der ausländischen Wirtschaftszone, in der Enklave
 Büsingen und im Fürstentum Liechtenstein angebaut worden sind.
-Art. 11a22
-
-Ernteausgleich
-
-Geben Pilot- und Demonstrationsanlagen zum Ausgleich von kleinen Ernten inländischen Raps für industrielle Zwecke zur Speiseölgewinnung ab, so können sie
-den Verarbeitungsbeitrag für die entsprechende Menge importierten Raps, höchstens
-jedoch für 3000 t, geltend machen.
+18
 19
 20
 21
-22
 
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
 SR 916.151
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5345).
 Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2507).
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
 
 5
 
@@ -371,6 +367,13 @@ Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
 
 Landwirtschaft
 
+Art. 11a22
+
+Ernteausgleich
+
+Geben Pilot- und Demonstrationsanlagen zum Ausgleich von kleinen Ernten inländischen Raps für industrielle Zwecke zur Speiseölgewinnung ab, so können sie den
+Verarbeitungsbeitrag für die entsprechende Menge importierten Raps, höchstens
+jedoch für 3000 t, geltend machen.
 Art. 12
 
 Aufzeichnungen
@@ -399,13 +402,21 @@ der Beiträge nach Absatz 3.
 
 Wertschöpfung und zur effizienten Verarbeitung einzusetzen. Dabei sind folgende
 Bedingungen einzuhalten:
+
+22
+23
+24
+
+6
+
 a.
 
 Es werden höchstens 35 Franken je 100 kg verarbeitete Ölsaaten ausbezahlt.
 
-b.
+b.24
 
-Der Beitrag für die Verarbeitung von nachwachsenden Rohstoffen in Pilotund Demonstrationsanlagen beträgt mindestens 20 Franken je 100 kg Ölsaaten.
+Der Beitrag für die Verarbeitung von nachwachsenden Rohstoffen in Pilotund Demonstrationsanlagen ist für Importraps im Rahmen des Ernteausgleichs so zu bemessen, dass der Einstandspreis von Importware jenen
+von verbilligtem Inlandraps in der Regel nicht unterschreitet.
 
 c.
 
@@ -417,7 +428,17 @@ d.
 Für die Deckung der Kosten, die bei der Durchführung der Leistungsvereinbarung entstehen, kann die beauftragte Organisation angemessene Gebühren
 erheben. Die Gebühren müssen zuvor vom Eidgenössischen Volkswirtschaftsdepartement genehmigt werden.
 
-Art. 1324
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005
+(AS 2004 5471).
+
+Ackerbaubeitragsverordnung
+
+Art. 1325
+
+910.17
 
 Gesuche
 
@@ -429,21 +450,6 @@ vier Monate vor Beginn der Geltendmachung des Beitrages beim Bundesamt eingereic
 spätestens vier Monate nach der Verarbeitung der Ölsaaten bei der beauftragten
 Organisation eingereicht werden. Die Verarbeitungsbetriebe müssen die voraussichtliche Verarbeitungsmenge der nächsten Ernte der beauftragten Organisation bis zum
 1. April mitteilen.
-
-23
-24
-
-6
-
-Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-
-Ackerbaubeitragsverordnung
-
-910.17
-
 3 Gesuche um Beiträge nach Artikel 10 Absatz 5 müssen bis spätestens vier Monate
 
 nach der Verarbeitung des nachwachsenden Rohstoffes beim Bundesamt eingereicht
@@ -488,7 +494,18 @@ festgestellt werden.
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen für zwei bis höchstens fünf Jahre verweigern.
-Art. 1525
+
+25
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+
+7
+
+910.17
+Art. 1526
+
+Landwirtschaft
 
 Eröffnung von Verfügungen
 
@@ -496,40 +513,32 @@ Eröffnung von Verfügungen
 2 Die Kantone eröffnen dem Bundesamt die Beschwerdeentscheide.
 
 4. Kapitel: Schlussbestimmungen
-Art. 1626
+Art. 1627
 
 Vollzug
 
 1 Das Bundesamt vollzieht diese Verordnung, soweit nicht die Kantone oder die
 
 beauftragte Organisation zuständig sind.
-25
-26
-
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-
-7
-
-910.17
-
-Landwirtschaft
-
 2 Das Bundesamt beaufsichtigt den Vollzug durch die Kantone und die beauftragte
 
 Organisation.
-Art. 1727
+Art. 1728
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+26
 27
+28
 
 8
 
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5345).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordonnance du 7 décembre 1998 sur les contributions à la surface et à la transformation dans la culture des champs (Ordonnance sur les contributions à la culture des champs, OCCCh)"
 short: "OCCC"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20040101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et à la transformation dans la culture des champs
 910.17
 
 (Ordonnance sur les contributions à la culture des champs, OCCCh1)
-du 7 décembre 1998 (Etat le 30 décembre 2003)
+du 7 décembre 1998 (Etat le 28 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1 et 180, al. 3, de la loi du 29 avril 1998 sur l’agriculture2,3
@@ -57,16 +57,16 @@ RO 1999 1698
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
 4
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5345).
 5
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
 6
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5345).
 7
 Abrogée par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
@@ -99,7 +99,9 @@ a.
 
 b.
 
-l’exploitant fournit les prestations écologiques requises, conformément au titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements directs versés à l’agriculture11;
+l’exploitant fournit les prestations écologiques requises, conformément au
+titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements
+directs versés à l’agriculture11;
 
 c.12 les besoins en travail de l’exploitation représentent au moins 0,25 unité de
 main-d’oeuvre standard;
@@ -142,13 +144,13 @@ chanvre), et let. b , qui ne sont pas récoltées à maturité pour la graine;
 
 2
 
-Abrogée par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
+Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
 RS 910.13
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5345).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
 RS 916.151.1
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5345).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
 
@@ -167,9 +169,9 @@ Art. 4
 
 Limite d’âge
 
-1 N’ont pas droit aux contributions à la culture les personnes physiques qui ont at-
+1 N’ont pas droit aux contributions à la culture les personnes physiques qui ont
 
-teint l’âge de 65 ans avant le 1er janvier de l’année de contributions.
+atteint l’âge de 65 ans avant le 1er janvier de l’année de contributions.
 2 Si une exploitation est gérée par une société de personnes, l’âge de l’exploitant le
 
 plus jeune est déterminant.
@@ -185,9 +187,11 @@ Art. 5
 
 Demandes
 
-1 Les contributions à la culture ne sont octroyées que sur demande écrite. La de-
+1 Les
 
-mande doit être adressée à l’autorité désignée par le canton de domicile.
+contributions à la culture ne sont octroyées que sur demande écrite. La
+demande doit être adressée à l’autorité désignée par le canton de domicile.
+
 2 Entre le 15 avril et le 15 mai et en complément aux données portant sur les structu-
 
 res des exploitations prévues dans l’ordonnance du 7 décembre 1998 sur les données
@@ -243,7 +247,8 @@ l’autorité communale.
 4 Si l’autorité compétente de la commune ou du canton constate que les indications
 
 concernant la surface sont inexactes, que l’état des cultures n’est pas satisfaisant ou
-que le mode d’exploitation ou d’utilisation indiqué n’est pas appliqué, ou si les acquéreurs lui signalent de tels faits, elle en informe immédiatement l’exploitant.
+que le mode d’exploitation ou d’utilisation indiqué n’est pas appliqué, ou si les
+acquéreurs lui signalent de tels faits, elle en informe immédiatement l’exploitant.
 5 Si l’exploitant conteste les résultats du contrôle, il peut, dans les trois jours ouvra-
 
 bles qui suivent, exiger que le canton procède à un nouveau contrôle de l’exploitation ou des champs dans les 48 heures. La récolte ne peut avoir lieu sur le champ
@@ -264,7 +269,8 @@ fixe le montant des contributions et procède à leur versement;
 
 b.
 
-établit, par mesure, une liste récapitulative (liste de paiements) couvrant l’ensemble du territoire cantonal;
+établit, par mesure, une liste récapitulative (liste de paiements) couvrant
+l’ensemble du territoire cantonal;
 
 c.
 
@@ -272,10 +278,10 @@ remet chaque année à l’office les listes de paiements sur des supports élec
 
 d.
 
-adresse à l’office les décomptes définitifs de toutes les contributions
-jusqu’au 1er mars de l’année suivante.
+adresse à l’office les décomptes définitifs de toutes les contributions jusqu’au 1er mars de l’année suivante.
 
 2 Les contributions qui n’ont pu être versées sont prescrites après cinq ans. Le canton
+
 les rembourse à l’office.
 3 L’office édicte des directives pour l’établissement des listes de paiements et fixe,
 
@@ -295,7 +301,7 @@ Contributions à la transformation
 
 Art. 919
 
-Transformation d'oléagineux
+Transformation d’oléagineux
 
 910.17
 
@@ -304,10 +310,11 @@ Transformation d'oléagineux
 Confédération verse des contributions pour la transformation d’oléagineux
 (colza, soja et tournesol).
 
-2 Un montant annuel maximal de 8,5 millions de francs est alloué au cours des an-
+2 Un montant annuel maximal de 8,5 millions de francs est alloué au cours des
 
-nées 2004 à 2007 pour les contributions visées à l’al. 1 et à l’art. 10, al. 4, de la présente ordonnance ainsi qu’à l’art. 18a de l’ordonnance du 7 décembre 1998 sur les
-semences20.21
+années 2004 à 2007 pour les contributions visées à l’al. 1 et à l’art. 10, al. 4, de la
+présente ordonnance ainsi qu’à l’art. 18a de l’ordonnance du 7 décembre 1998 sur
+les semences20.21
 Art. 1022
 
 Transformation par les installations pilotes et les installations
@@ -332,7 +339,8 @@ lancement de ces systèmes sur le marché se justifie du point de vue économiqu
 
 3 Les matières premières renouvelables servant à l’alimentation des hommes ou des
 
-animaux ne donnent pas droit aux contributions. Celles-ci ne sont toutefois pas limitées si les sous-produits issus de la transformation sont utilisés comme aliments
+animaux ne donnent pas droit aux contributions. Celles-ci ne sont toutefois pas
+limitées si les sous-produits issus de la transformation sont utilisés comme aliments
 pour animaux.
 4 L’organisation mandatée par l’office verse les contributions pour la transformation
 
@@ -347,12 +355,12 @@ pur en résultant, ou de 4 ct. par kWh d’énergie ainsi produite.
 21
 22
 
-Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
 RS 916.151
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5345).
-Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
 
 5
@@ -373,8 +381,8 @@ Art. 11a23
 Compensation de récolte
 
 Si les installations pilotes et de démonstration fournissent, pour compenser les petites récoltes, du colza suisse utilisé à des fins industrielles pour la production d’huiles
-comestibles, elles peuvent faire valoir leur droit à une contribution à la
-transformation pour une quantité de colza importé correspondante, mais au maximum pour 3000 t.
+comestibles, elles peuvent faire valoir leur droit à une contribution à la transformation pour une quantité de colza importé correspondante, mais au maximum pour
+3000 t.
 Art. 12
 
 Enregistrements
@@ -401,21 +409,33 @@ ment le respect des dispositions contractuelles et l’utilisation des fonds con
 3 L’organisation mandatée est tenue d’utiliser les contributions en vue d’une optimi-
 
 sation de la valeur ajoutée et d’une transformation efficace. A cet effet, elle doit respecter les conditions suivantes:
-
-23
-24
-
-6
-
 a.
 
 la contribution maximale est de 35 fr./100 kg d’oléagineux transformés;
 
-b.
+b.25 la contribution à la transformation de matières premières renouvelables dans
+des installations pilotes et des installations de démonstration, versée pour le
+colza importé au titre d’égalisation des récoltes26, doit être fixée de sorte que
+le prix de revient de la marchandise importée ne soit, en règle générale, pas
+inférieur au prix de revient réduit du colza suisse;
 
-la contribution à la transformation de matières premières renouvelables dans
-des installations pilotes et des installations de transformation s’élève au
-moins à 20 fr./100 kg d’oléagineux.
+23
+24
+25
+26
+
+6
+
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er juillet 2005
+(RO 2004 5471).
+Correspond à «compensation de récolte», expression utilisée à l’art. 11a.
+
+Contributions à la culture des champs
+
+910.17
 
 c.
 
@@ -423,21 +443,12 @@ tous les requérants doivent être traités de la même manière; l’organisati
 mandatée statue sur les demandes de contributions par voie de décision,
 après consultation des milieux concernés;
 
-Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-Introduit par le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-
-Contributions à la culture des champs
-
 d.
 
-910.17
-
 l’organisation mandatée peut percevoir des émoluments équitables pour couvrir les frais occasionnés par l’exécution de la convention de prestations; ces
-émoluments doivent être approuvés par le Département fédéral de
-l’économie.
+émoluments doivent être approuvés par le Département fédéral de l’économie.
 
-Art. 1325
+Art. 1327
 
 Demandes
 
@@ -449,10 +460,11 @@ l’octroi de contributions.
 
 sentées à l’organisation mandatée au plus tard quatre mois après la transformation
 des oléagineux. Les entreprises de transformation sont tenues d’annoncer avant le
-1er avril à l’organisation mandatée la quantité de la prochaine récolte qu’elles
-comptent transformer.
+1er avril à l’organisation mandatée la quantité de la prochaine récolte qu’elles comptent transformer.
 3 Les demandes de contributions visées à l’art. 10, al. 5, doivent être présentées à
-l’office au plus tard quatre mois après la transformation des matières premières renouvelables.
+
+l’office au plus tard quatre mois après la transformation des matières premières
+renouvelables.
 4 Si la demande est incomplète ou erronée, l’autorité compétente accorde un délai
 
 supplémentaire de trois jours ouvrables pour la rectifier.
@@ -471,6 +483,8 @@ Réduction et refus des contributions
 
 1 Les cantons réduisent ou refusent les contributions lorsque le requérant:
 
+27
+
 a.
 
 donne, intentionnellement ou par négligence, des indications fausses;
@@ -488,7 +502,15 @@ d.
 ne respecte pas les conditions et les charges de la présente ordonnance ni
 d’autres qui lui ont été imposées;
 
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+
+7
+
+910.17
 e.
+
+Agriculture
 
 ne respecte pas les dispositions de la législation sur la protection des eaux,
 de l’environnement, de la nature et du paysage pertinentes pour l’agriculture,
@@ -498,54 +520,45 @@ exécutoire.
 2 En cas de violation intentionnelle ou répétée des prescriptions, les cantons peuvent
 
 refuser l’octroi de contributions pendant deux à cinq ans au maximum.
-25
-
-Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-
-7
-
-910.17
-Art. 1526
-
-Agriculture
+Art. 1528
 
 Notification des décisions
 
-1 Les décisions relatives à l’octroi de contributions sont notifiées à l’office sur de-
+1 Les
 
-mande uniquement.
+décisions relatives à l’octroi de contributions sont notifiées à l’office sur
+demande uniquement.
 2 Les cantons notifient à l’office leurs décisions sur recours.
 
 Chapitre 4
 
 Dispositions finales
 
-Art. 1627
+Art. 1629
 
 Exécution
 
 1 L’office est chargé d’exécuter la présente ordonnance dans la mesure où cette tâche
 
-n’incombe pas aux cantons ou à l'organisation mandatée.
-2 Il surveille l’exécution de la présente ordonnance par les cantons et par l'organisa-
+n’incombe pas aux cantons ou à l’organisation mandatée.
+2 Il surveille l’exécution de la présente ordonnance par les cantons et par l’organisa-
 
 tion mandatée.
-Art. 1728
+Art. 1730
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-26
-27
 28
+29
+30
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
-Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
-Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
+Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
