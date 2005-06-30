@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20050101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.40
 
 (LPP)
-du 25 juin 1982 (Etat le 23 novembre 2004)
+du 25 juin 1982 (Etat le 22 mars 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution et l’art. 11 des dispositions transitoires
@@ -62,16 +62,21 @@ FF 1976 I 117
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 5
-Actuellement "19 350 francs" (art. 5 de l'O du 18 avril 1984 sur la prévoyance
+Actuellement «19 350 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
 professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 RS 831.441.1).
 
 1
 
 831.40
 
-Art. 3
-
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+4 Le Conseil fédéral règle l’assujettissement à l’assurance des salariés qui exercent
+
+des professions où les engagements changent fréquemment ou sont temporaires. Il
+définit les catégories de salariés qui, pour des motifs particuliers, ne sont pas soumis
+à l’assurance obligatoire.
+Art. 3
 
 Assurance obligatoire des indépendants
 
@@ -110,12 +115,6 @@ que les dispositions relatives à la sécurité financière (art. 65, al. 1 et 2
 al. 1, 2 et 3, let. a, 2e phrase, et b, art. 65e, 67, 69, 71) s’appliquent également aux
 institutions de prévoyance soumises à la loi du 17 décembre 1993 sur le libre
 passage (LFLP)9.10
-Art. 6
-
-Exigences minimales
-
-La deuxième partie de la présente loi fixe des exigences minimales.
-
 6
 7
 8
@@ -137,6 +136,12 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
 831.40
 
 Loi fédérale
+
+Art. 6
+
+Exigences minimales
+
+La deuxième partie de la présente loi fixe des exigences minimales.
 
 Deuxième partie: Assurance
 Titre premier: Assurance obligatoire des salariés
@@ -164,12 +169,11 @@ assurée. Cette partie du salaire est appelée «salaire coordonné».15
 2 Si le salaire coordonné n’atteint pas 3165 francs16 par an, il est arrondi à ce mon-
 
 tant.17
-3 Si le salaire diminue temporairement par suite de maladie, d’accident, de chômage
+3 Si le salaire diminue temporairement par suite de maladie, d’accident, de chômage,
 
-ou d’autres circonstances semblables, le salaire coordonné est maintenu au moins
-pour la durée de l’obligation légale de l’employeur de verser le salaire selon
-l’art. 324a du code des obligations18. L’assuré peut toutefois demander la réduction
-du salaire coordonné.
+de maternité ou d’autres circonstances semblables, le salaire coordonné est maintenu
+au moins pour la durée de l’obligation légale de l’employeur de verser le salaire
+selon l’art. 324a du code des obligations18 ou du congé de maternité selon l’art. 329f
 
 11
 
@@ -183,18 +187,20 @@ du salaire coordonné.
 17
 18
 
-Actuellement "19 350 francs" (art. 5 de l'O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 RS 831.441.1).
+Actuellement «19 350 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 –
+RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 RS 831.10
-Actuellement "entre 22 575 et 77 400 francs" (art. 5 de l'O du 18 avril 1984 sur la
+Actuellement «entre 22 575 et 77 400 francs» (art. 5 de l’O du 18 avril 1984 sur la
 prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur du
-27 oct. 2004 - RS 831.441.1).
+27 oct. 2004 – RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Actuellement "3225 francs" (art. 5 de l'O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 RS 831.441.1).
+Actuellement «3225 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 –
+RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 RS 220
@@ -203,9 +209,11 @@ RS 220
 
 831.40
 
-Art. 9
-
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+du code des obligations. La personne assurée peut toutefois demander la réduction
+du salaire coordonné.19
+Art. 9
 
 Adaptation à l’AVS
 
@@ -218,7 +226,7 @@ Début et fin de l’assurance obligatoire
 
 1 L’assurance obligatoire commence en même temps que les rapports de travail;
 
-pour les bénéficiaires d’indemnités journalières de l’assurance-chômage, elle commence le jour où ils perçoivent pour la première fois une indemnité de chômage.19
+pour les bénéficiaires d’indemnités journalières de l’assurance-chômage, elle commence le jour où ils perçoivent pour la première fois une indemnité de chômage.20
 2 L’obligation d’être assuré cesse, sous réserve de l’art. 8, al. 3:
 
 a.
@@ -236,12 +244,12 @@ lorsque le salaire minimum n’est plus atteint;
 d.
 
 lorsque le droit aux indemnités journalières de l’assurance-chômage s’éteint
-parce que le délai-cadre est écoulé.20
+parce que le délai-cadre est écoulé.21
 
 3 Durant un mois après la fin des rapports avec l’institution de prévoyance, le salarié
 
 demeure assuré auprès de l’ancienne institution de prévoyance pour les risques de
-décès et d’invalidité.21 Si un rapport de prévoyance existait auparavant, c’est la nouvelle institution de prévoyance qui est compétente.22
+décès et d’invalidité.22 Si un rapport de prévoyance existait auparavant, c’est la nouvelle institution de prévoyance qui est compétente.23
 
 Chapitre 2: Obligations de l’employeur en matière de prévoyance
 Art. 11
@@ -251,9 +259,6 @@ Affiliation à une institution de prévoyance
 1 Tout employeur occupant des salariés soumis à l’assurance obligatoire doit être
 
 affilié à une institution de prévoyance inscrite dans le registre de la prévoyance professionnelle.
-2 Si l’employeur n’est pas encore affilié à une institution de prévoyance, il en choisira une après entente avec son personnel, ou, si elle existe, avec la représentation
-des travailleurs.23
-3 L’affiliation a lieu avec effet rétroactif.
 
 19
 20
@@ -263,6 +268,8 @@ des travailleurs.23
 
 4
 
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le
+1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 Nouvelle teneur selon l’art. 117a de la loi du 25 juin 1982 sur l’assurance-chômage,
 en vigueur depuis le 1er juillet 1997 (RS 837.0).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
@@ -270,31 +277,32 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 17 déc. 1993 sur le libre passage,
 en vigueur depuis le 1er janv. 1995 (RS 831.42).
 Nouvelle teneur de la phrase selon l’art. 117a de la loi du 25 juin 1982 sur l’assurancechômage, en vigueur depuis le 1er juillet 1997 (RS 837.0).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
 
 831.40
 
 Loi fédérale
 
+2 Si l’employeur n’est pas encore affilié à une institution de prévoyance, il en choisira une après entente avec son personnel, ou, si elle existe, avec la représentation
+des travailleurs.24
+3 L’affiliation a lieu avec effet rétroactif.
 3bis La résiliation de l’affiliation et la réaffiliation à une nouvelle institution de prévoyance par l’employeur s’effectuent après entente avec son personnel, ou, si elle
 existe, avec la représentation des travailleurs. L’institution de prévoyance doit
 annoncer la résiliation du contrat d’affiliation à la caisse de compensation de l’AVS
-compétente.24
+compétente.25
 3ter Faute d’entente dans les cas cités aux al. 2 et 3bis, la décision sera prise par un
-arbitre neutre désigné soit d’un commun accord, soit, à défaut, par l’autorité de surveillance.25
+arbitre neutre désigné soit d’un commun accord, soit, à défaut, par l’autorité de surveillance.26
 4 La caisse de compensation de l’AVS s’assure que les employeurs qui dépendent
 
-d’elle sont affiliés à une institution de prévoyance enregistrée.26
+d’elle sont affiliés à une institution de prévoyance enregistrée.27
 5 La caisse de compensation de l’AVS somme les employeurs qui ne remplissent pas
-l’obligation prévue à l’al. 1 de s’affilier dans les deux mois à une institution de prévoyance enregistrée.27
+l’obligation prévue à l’al. 1 de s’affilier dans les deux mois à une institution de prévoyance enregistrée.28
 6 Si l’employeur ne se soumet pas à la mise en demeure de la caisse de compensation de l’AVS dans le délai imparti, celle-ci l’annonce à l’institution supplétive
-(art. 60) pour affiliation rétroactive.28
+(art. 60) pour affiliation rétroactive.29
 7 L’institution
 
 supplétive et la caisse de compensation de l’AVS facturent à
 l’employeur retardataire les frais administratifs qu’il a occasionnés. Les frais non
-recouvrables sont pris en charge par le fonds de garantie (art. 56, al. 1, let. d et h).29
+recouvrables sont pris en charge par le fonds de garantie (art. 56, al. 1, let. d et h).30
 Art. 12
 
 Situation avant l’affiliation
@@ -307,14 +315,16 @@ sont servies par l’institution supplétive.
 
 tions arriérées, en principal et intérêts, mais encore une contribution supplémentaire
 à titre de réparation du dommage.
-
 24
 25
 26
 27
 28
 29
+30
 
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
@@ -336,7 +346,7 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Chapitre 3: Prestations d’assurance
 Section 1: Prestations de vieillesse
-Art. 1330
+Art. 1331
 
 Droit aux prestations
 
@@ -348,14 +358,14 @@ les hommes dès qu’ils ont atteint l’âge de 65 ans;
 
 b.
 
-les femmes dès qu’elles ont atteint l’âge de 62 ans.
+les femmes dès qu’elles ont atteint l’âge de 62 ans32.
 
 2 En dérogation à l’al. 1, les dispositions réglementaires de l’institution de pré-
 
 voyance peuvent prévoir que le droit aux prestations de vieillesse prend naissance
 dès le jour où l’activité lucrative prend fin. Le taux de conversion de la rente
 (art. 14) sera adapté en conséquence.
-Art. 1431
+Art. 1433
 
 Montant de la rente de vieillesse
 
@@ -364,15 +374,26 @@ Montant de la rente de vieillesse
 l’assuré au moment où celui-ci atteint l’âge ouvrant le droit à la rente (taux de conversion).
 2 Le taux de conversion minimal s’élève à 6,8 % à l’âge ordinaire de la retraite de
 
-65 ans pour les hommes et les femmes.
+65 ans pour les hommes et les femmes34.
 3 Le Conseil fédéral soumet un rapport pour déterminer le taux de conversion des
 
 années suivantes tous les dix ans au moins, la première fois en 2011.
-Art. 1532
+Art. 1535
 
 Avoir de vieillesse
 
 1 L’avoir de vieillesse comprend:
+
+31
+32
+
+33
+
+34
+
+35
+
+6
 
 a.
 
@@ -384,6 +405,23 @@ b.
 l’avoir de vieillesse versé par les institutions précédentes et porté au crédit
 de l’assuré, avec les intérêts.
 
+Voir aussi les disp. trans. de la modification du 3 oct. 2003, à la fin du présent texte.
+Actuellement «64 ans» (art. 62a al. 1 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 18 août 2004 –
+RS 831.441.1).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. trans.
+de cette modification, à la fin du présent texte.
+Actuellement «64 ans pour les femmes» (art. 62a al. 2 let. a de l’O du 18 avril 1984 sur la
+prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur du
+18 août 2004 – RS 831.441.1).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+
+831.40
+
+Loi fédérale
+
 2 Le Conseil fédéral fixe le taux d’intérêt minimal. Pour ce faire, il tiendra compte de
 
 l’évolution du rendement des placements usuels du marché, en particulier des obligations de la Confédération ainsi que, en complément, des actions, des obligations et
@@ -392,25 +430,7 @@ de l’immobilier.
 
 cet effet, il consulte la Commission fédérale de la prévoyance professionnelle et les
 partenaires sociaux.
-30
-31
-
-32
-
-6
-
-Voir aussi les disp. fin. de la modification du 3 oct. 2003, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. fin. de
-cette modification, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-
-831.40
-
-Loi fédérale
-
-Art. 1633
+Art. 1636
 
 Bonifications de vieillesse
 
@@ -423,7 +443,7 @@ Taux en % du salaire coordonné
 25–34
 35–44
 45–54
-55–65
+55–6537
 
 7
 10
@@ -439,16 +459,17 @@ chaque enfant qui, à leur décès, aurait droit à une rente d’orphelin; le m
 rente pour enfant équivaut à celui de la rente d’orphelin.
 
 Section 2: Prestations pour survivants
-Art. 1834
+Art. 1838
 
 Conditions
 
 Des prestations pour survivants ne sont dues que:
 
-33
+36
 
-34
-35
+37
+
+38
 
 a.
 
@@ -461,10 +482,25 @@ si à la suite d’une infirmité congénitale, le défunt était atteint d’un
 qu’il était assuré lorsque l’incapacité de travail dont la cause est à l’origine
 du décès s’est aggravée pour atteindre 40 % au moins;
 
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. trans.
+de cette modification, à la fin du présent texte.
+Actuellement «entre l’age de 55 à 64 ans pour les femmes» (art. 62a al. 2 let. b de l’O du
+18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la
+teneur du 18 août 2004 – RS 831.441.1).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+
+7
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 c.
 
 si le défunt, étant devenu invalide avant sa majorité (art. 8, al. 2, de la LF du
-6 oct. 2000 sur la partie générale du droit des assurances sociales, LPGA35),
+6 oct. 2000 sur la partie générale du droit des assurances sociales, LPGA39),
 était atteint d’une incapacité de travail comprise entre 20 et 40 % au début de
 l’activité lucrative et était assuré lorsque l’incapacité de travail dont la cause
 est à l’origine du décès s’est aggravée pour atteindre 40 % au moins, ou
@@ -474,20 +510,7 @@ d.
 s’il recevait de l’institution de prévoyance, au moment de son décès, une
 rente de vieillesse ou d’invalidité.
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. fin. de
-cette modification, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-RS 830.1
-
-7
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Art. 1936
+Art. 1940
 
 Conjoint survivant
 
@@ -514,13 +537,20 @@ Orphelins
 
 Les enfants du défunt ont droit à une rente d’orphelin; il en va de même des enfants
 recueillis lorsque le défunt était tenu de pourvoir à leur entretien.
-Art. 20a37
+Art. 20a41
 
 Autres bénéficiaires
 
 1 Outre les ayants droit selon les art. 19 et 20, l’institution de prévoyance peut pré-
 
 voir dans son règlement, les bénéficiaires de prestations pour survivants ci-après:
+
+39
+40
+41
+
+8
+
 a.
 
 les personnes à charge du défunt, ou la personne qui a formé avec ce dernier
@@ -539,35 +569,26 @@ l’exclusion des collectivités publiques, à concurrence:
 1. des cotisations payées par l’assuré ou
 2. de 50 % du capital de prévoyance.
 
+RS 830.1
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+
+831.40
+
+Loi fédérale
+
 2 Aucune prestation pour survivants n’est due selon l’al. 1, let. a, lorsque le bénéfi-
 
 ciaire touche une rente de veuf ou de veuve.
-Art. 2138
+Art. 2142
 
 Montant de la rente
 
 1 Lors du décès d’un assuré, la rente de veuf ou de veuve s’élève à 60 % et celle
 
 d’orphelin à 20 % de la rente d’invalidité entière qu’aurait pu toucher l’assuré.
-
-36
-37
-38
-
-8
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. fin. de
-cette modification, à la fin du présent texte.
-
-831.40
-
-Loi fédérale
-
 2 Lors du décès d’une personne qui a bénéficié d’une rente de vieillesse ou d’in-
 
 validité, la rente de veuf ou de veuve s’élève à 60 % et la rente d’orphelin à 20 % de
@@ -579,9 +600,9 @@ Début et fin du droit aux prestations
 1 Le droit des survivants aux prestations prend naissance au décès de l’assuré, mais
 
 au plus tôt quand cesse le droit au plein salaire.
-2 Le droit aux prestations pour veufs et pour veuves s’éteint au remariage ou au dé-
+2 Le droit aux prestations pour veufs et pour veuves s’éteint au remariage ou au
 
-cès du veuf ou de la veuve.39
+décès du veuf ou de la veuve.43
 3 Le droit aux prestations pour orphelin s’éteint au décès de l’orphelin ou dès que
 
 celui-ci atteint l’âge de 18 ans. Il subsiste, jusqu’à l’âge de 25 ans au plus, dans les
@@ -590,27 +611,43 @@ a.
 
 tant que l’orphelin fait un apprentissage ou des études;
 
-b.40 tant que l’orphelin, invalide à raison de 70 % au moins, n’est pas encore
+b.44 tant que l’orphelin, invalide à raison de 70 % au moins, n’est pas encore
 capable d’exercer une activité lucrative.
 4 Si l’assuré n’était pas affilié à l’institution de prévoyance tenue de lui fournir des
 
 prestations au moment où est né le droit à la prestation, l’institution de prévoyance à
 laquelle il était affilié en dernier est tenue de verser la prestation préalable. Si
 l’institution de prévoyance tenue de verser la prestation est établie, l’institution tenue
-de verser la prestation préalable peut répercuter la prétention sur elle.41
+de verser la prestation préalable peut répercuter la prétention sur elle.45
+
+42
+
+43
+44
+45
+
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. trans.
+de cette modification, à la fin du présent texte.
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+
+9
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Section 3: Prestations d’invalidité
-Art. 2342
+Art. 2346
 
 Droit aux prestations
 
 Ont droit à des prestations d’invalidité les personnes qui:
-
-39
-40
-41
-42
-
 a.
 
 sont invalides à raison de 40 % au moins au sens de l’AI, et qui étaient assurées lorsqu’est survenue l’incapacité de travail dont la cause est à l’origine
@@ -623,30 +660,15 @@ travail comprise entre 20 et 40 % au début de l’activité lucrative et qui
 étaient assurées lorsque l’incapacité de travail dont la cause est à l’origine de
 l’invalidité s’est aggravée pour atteindre 40 % au moins;
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+c.
 
-9
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-étant devenues invalides avant leur majorité (art. 8, al. 2, LPGA43), étaient
+étant devenues invalides avant leur majorité (art. 8, al. 2, LPGA47), étaient
 atteintes d’une incapacité de travail comprise entre 20 et 40 % au début de
 l’activité lucrative et qui étaient assurées lorsque l’incapacité de travail dont
 la cause est à l’origine de l’invalidité s’est aggravée pour atteindre 40 % au
 moins.
 
-c.
-
-Art. 2444
+Art. 2448
 
 Montant de la rente
 
@@ -670,10 +692,18 @@ d.
 
 2 La rente d’invalidité est calculée avec le même taux de conversion que la rente de
 
-vieillesse à 65 ans. Le taux de conversion fixé par le Conseil fédéral selon la let. b
+vieillesse à 65 ans49. Le taux de conversion fixé par le Conseil fédéral selon la let. b
 des dispositions transitoires de la première révision de la LPP du 3 octobre 2003
 s’applique aux assurés de la génération transitoire.
 3 L’avoir de vieillesse déterminant pour le calcul comprend:
+
+46
+47
+48
+
+49
+
+10
 
 a.
 
@@ -683,6 +713,20 @@ d’invalidité;
 b.
 
 la somme des bonifications de vieillesse afférentes aux années futures, jusqu’à l’âge ordinaire de la retraite, sans les intérêts.
+
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+RS 830.1
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. trans.
+de cette modification, à la fin du présent texte.
+Actuellement «64 ans pour les femmes» (art. 62a al. 2 let. c de l’O du 18 avril 1984 sur la
+prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur du
+18 août 2004 – RS 831.441.1).
+
+831.40
+
+Loi fédérale
 
 4 Les bonifications de vieillesse afférentes aux années futures sont calculées sur la
 
@@ -696,52 +740,41 @@ Les bénéficiaires d’une rente d’invalidité ont droit à une rente complé
 chaque enfant qui, à leur décès, aurait droit à une rente d’orphelin; le montant de la
 rente équivaut à celui de la rente d’orphelin. La rente pour enfant est calculée selon
 les mêmes règles que la rente d’invalidité.
-
-43
-44
-
-10
-
-RS 830.1
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. fin. de
-cette modification, à la fin du présent texte.
-
-831.40
-
-Loi fédérale
-
 Art. 26
 
 Début et fin du droit aux prestations
 
-1 Les dispositions de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité45
+1 Les dispositions de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité50
 
 (art. 29 LAI) s’appliquent par analogie à la naissance du droit aux prestations
-d’invalidité.46
+d’invalidité.51
 2 L’institution de prévoyance peut prévoir, dans ses dispositions réglementaires, que
 
-le droit aux prestations est différé aussi longtemps que l’assuré reçoit un salaire entier.
+le droit aux prestations est différé aussi longtemps que l’assuré reçoit un salaire
+entier.
 3 Le droit aux prestations s’éteint au décès du bénéficiaire ou dès la disparition de
 
 l’invalidité. Pour les assurés qui sont astreints à l’assurance obligatoire selon l’art. 2,
-al. 1bis, ou qui poursuivent volontairement leur prévoyance selon l’art. 47, al. 2, la
+al. 1bis 52, ou qui poursuivent volontairement leur prévoyance selon l’art. 47, al. 2, la
 rente-invalidité s’éteint au plus tard lors de la naissance du droit à une prestation de
-vieillesse (art. 13, al. 1).47
+vieillesse (art. 13, al. 1).53
 4 Si l’assuré n’est pas affilié à l’institution de prévoyance tenue de lui fournir des
 
 prestations au moment où est né le droit à la prestation, l’institution de prévoyance à
 laquelle il était affilié en dernier est tenue de verser la prestation préalable. Lorsque
-l’institution de prévoyance tenue de verser la prestation est connue, l’institution tenue de verser la prestation préalable peut répercuter la prétention sur elle.48
+l’institution de prévoyance tenue de verser la prestation est connue, l’institution
+tenue de verser la prestation préalable peut répercuter la prétention sur elle.54
 
-45
-46
-47
-48
+50
+51
+52
+53
+54
 
 RS 831.20
 Nouvelle teneur selon le ch. II 3 de la LF du 9 oct. 1986 (2e revision de l’AI), en vigueur
 depuis le 1er janv. 1988 (RO 1987 447 455; FF 1985 I 21).
+L'art. 2 a actuellement une nouvelle teneur.
 Phrase introduite par l’art. 117a de la loi du 25 juin 1982 sur l’assurance-chômage,
 en vigueur depuis le 1er juillet 1997 (RS 837.0).
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
@@ -755,13 +788,13 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Chapitre 4:
 Prestation de libre passage et encouragement à la propriété
-du logement49
-Section 1:50 Prestation de libre passage
-Art. 2751
-La LFLP52 est applicable pour la prestation de libre passage.
-Art. 28 à 3053
+du logement55
+Section 1:56 Prestation de libre passage
+Art. 2757
+La LFLP58 est applicable pour la prestation de libre passage.
+Art. 28 à 3059
 
-Section 2:54 Encouragement à la propriété du logement
+Section 2:60 Encouragement à la propriété du logement
 Art. 30a
 
 Définition
@@ -769,14 +802,14 @@ Définition
 Par institution de prévoyance au sens de la présente section, on entend toutes les
 institutions qui sont inscrites dans le registre de la prévoyance professionnelle ainsi
 que celles qui assurent le maintien de la prévoyance sous une autre forme, définie à
-l’art. 1 de la LFLP55.
+l’art. 1 de la LFLP61.
 Art. 30b
 
 Mise en gage
 
 L’assuré peut mettre en gage le droit aux prestations de prévoyance ou un montant à
 concurrence de sa prestation de libre passage conformément à l’art. 331d du code
-des obligations56.
+des obligations62.
 Art. 30c
 
 Versement anticipé
@@ -786,17 +819,17 @@ Versement anticipé
 vieillesse, faire valoir auprès de son institution de prévoyance le droit au versement
 d’un montant pour la propriété d’un logement pour ses propres besoins.
 
-49
-
-50
-
-51
-52
-53
-54
-
 55
+
 56
+
+57
+58
+59
+60
+
+61
+62
 
 12
 
@@ -826,10 +859,11 @@ rence de leur prestation de libre passage. Les assurés âgés de plus de 50 ans
 obtenir au maximum la prestation de libre passage à laquelle ils avaient droit à l’âge
 de 50 ans ou la moitié de la prestation de libre passage à laquelle ils ont droit au
 moment du versement.
-3 L’assuré peut également faire valoir le droit au versement de ce montant pour ac-
+3 L’assuré peut également faire valoir le droit au versement de ce montant pour
 
-quérir des parts d’une coopérative de construction et d’habitation ou s’engager dans
-des formes similaires de participation s’il utilise personnellement le logement cofinancé de la sorte.
+acquérir des parts d’une coopérative de construction et d’habitation ou s’engager
+dans des formes similaires de participation s’il utilise personnellement le logement
+cofinancé de la sorte.
 4 Le versement entraîne simultanément une réduction des prestations de prévoyance
 
 calculée d’après les règlements de prévoyance et les bases techniques des institutions de prévoyance respectives. Afin d’éviter que la couverture ne soit restreinte par
@@ -841,8 +875,8 @@ refusé, l’assuré peut en appeler au tribunal.
 6 Lorsque les époux divorcent avant la survenance d’un cas de prévoyance, le verse-
 
 ment anticipé est considéré comme une prestation de libre passage et est partagé
-conformément aux art. 122, 123 et 141 du code civil suisse57, et à l’art. 22 de la
-LFLP58.59
+conformément aux art. 122, 123 et 141 du code civil suisse63, et à l’art. 22 de la
+LFLP64.65
 7 Si le versement anticipé ou la mise en gage remettent en question les liquidités de
 
 l’institution de prévoyance, celle-ci peut différer l’exécution des demandes y relatives. L’institution de prévoyance fixe dans son règlement un ordre de priorités pour
@@ -870,11 +904,10 @@ aucune prestation de prévoyance n’est exigible en cas de décès de l’assur
 2 L’assuré peut rembourser en tout temps le montant perçu, à condition de respecter
 
 les dispositions fixées à l’al. 3.
-3 Le remboursement est autorisé:
 
-57
-58
-59
+63
+64
+65
 
 RS 210
 RS 831.42
@@ -886,6 +919,8 @@ Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 26 juin 1998, en vigueu
 831.40
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+3 Le remboursement est autorisé:
 
 a.
 
@@ -915,9 +950,9 @@ Art. 30e
 
 Garantie du but de la prévoyance
 
-1 L’assuré ou ses héritiers ne peuvent vendre le logement en propriété que sous ré-
+1 L’assuré ou ses héritiers ne peuvent vendre le logement en propriété que sous
 
-serve de l’art. 30d. Est également considérée comme vente la cession de droits qui
+réserve de l’art. 30d. Est également considérée comme vente la cession de droits qui
 équivalent économiquement à une aliénation. N’est en revanche pas une aliénation le
 transfert de propriété du logement à un bénéficiaire au sens du droit de la prévoyance. Celui-ci est cependant soumis à la même restriction du droit d’aliéner que
 l’assuré.
@@ -957,14 +992,13 @@ de la prévoyance professionnelle pour la propriété de son logement.
 6 L’obligation et le droit de rembourser subsistent jusqu’à trois ans avant la nais-
 
 sance du droit à la rente de vieillesse, jusqu’à la survenance d’un autre cas de prévoyance ou jusqu’au paiement en espèces.
-
 14
 
 831.40
 
 Loi fédérale
 
-Art. 30f60
+Art. 30f66
 
 Limitations en cas de découvert
 
@@ -975,7 +1009,7 @@ ou refusés aussi longtemps que cette institution se trouve en situation de déc
 2 Le Conseil fédéral fixe les conditions dans lesquelles les limitations au sens de
 
 l’al. 1 sont admises et en détermine l’étendue.
-Art. 30g61
+Art. 30g67
 
 Dispositions d’exécution
 
@@ -1016,13 +1050,13 @@ Art. 32
 
 Dispositions spéciales des institutions de prévoyance
 
-1 Chaque institution de prévoyance est tenue, dans les limites de ses possibilités fi-
+1 Chaque institution de prévoyance est tenue, dans les limites de ses possibilités
 
-nancières, d’établir des dispositions spéciales pour la génération d’entrée en favorisant notamment les assurés d’un certain âge et plus particulièrement ceux d’entre
+financières, d’établir des dispositions spéciales pour la génération d’entrée en favorisant notamment les assurés d’un certain âge et plus particulièrement ceux d’entre
 eux qui ne disposent que de revenus modestes.
 
-60
-61
+66
+67
 
 Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4635 4638; FF 2003 5835).
@@ -1034,20 +1068,20 @@ Anciennement art. 30f.
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-2 L’institution de prévoyance pourra tenir compte des prestations auxquelles des as-
+2 L’institution de prévoyance pourra tenir compte des prestations auxquelles des
 
-surés ont droit en vertu de mesures de prévoyance prises antérieurement à la présente loi.
+assurés ont droit en vertu de mesures de prévoyance prises antérieurement à la présente loi.
 Art. 33
 
 Prestations minimales pendant la période transitoire
 
 1 Le Conseil fédéral définit les prestations minimales dues dans les cas d’assurance
 
-qui surviennent au cours de la période transitoire. Il fixe la durée de celle-ci, conformément à l’art. 11, al. 2, des dispositions transitoires de la constitution fédérale62
-et prend plus particulièrement en considération les assurés à revenus modestes.63
+qui surviennent au cours de la période transitoire. Il fixe la durée de celle-ci, conformément à l’art. 11, al. 2, des dispositions transitoires de la constitution fédérale68
+et prend plus particulièrement en considération les assurés à revenus modestes.69
 2 L’institution de prévoyance règle le financement des prestations minimales. Elle
 
-doit en rendre compte dans son rapport annuel.64
+doit en rendre compte dans son rapport annuel.70
 
 Chapitre 6: Dispositions communes s’appliquant aux prestations
 Art. 34
@@ -1057,16 +1091,16 @@ Montant des prestations dans les cas spéciaux
 1 Le Conseil fédéral règle le mode de calcul des prestations dans les cas spéciaux,
 
 notamment:
-a.65 lorsque l’année d’assurance déterminante selon l’art. 24, al. 4, n’est pas complète ou que l’assuré n’a pas joui, durant cette période, de sa pleine capacité
+a.71 lorsque l’année d’assurance déterminante selon l’art. 24, al. 4, n’est pas complète ou que l’assuré n’a pas joui, durant cette période, de sa pleine capacité
 de gain;
 b.
 
 lorsqu’en vertu de la présente loi, l’assuré reçoit déjà une rente d’invalidité
 lors de la survenance du nouveau cas d’assurance, ou a déjà touché antérieurement des prestations d’invalidité.
 
-2 ...66
+2 ...72
 
-Art. 34a67
+Art. 34a73
 
 Coordination et prise en charge provisoire des prestations
 
@@ -1075,15 +1109,15 @@ Coordination et prise en charge provisoire des prestations
 tions ne procure un avantage injustifié à l’assuré ou à ses survivants.
 2 En cas de concours de prestations prévues par la présente loi avec des prestations
 
-prévues par d’autres assurances sociales, l’art. 66, al. 2, LPGA68 est applicable. Les
+prévues par d’autres assurances sociales, l’art. 66, al. 2, LPGA74 est applicable. Les
 prestations prévues par la présente loi ne peuvent pas être réduites lorsque
-62
-63
-64
-65
-66
-67
 68
+69
+70
+71
+72
+73
+74
 
 16
 
@@ -1105,10 +1139,10 @@ RS 830.1
 Loi fédérale
 
 l’assurance militaire verse des rentes au conjoint et aux orphelins et que leurs prestations de prévoyance sont insuffisantes au sens de l’art. 54 de la loi fédérale du
-19 juin 1992 sur l’assurance militaire69.
+19 juin 1992 sur l’assurance militaire75.
 3 Les art. 70 et 71 LPGA s’appliquent à la prise en charge provisoire des prestations.
 
-Art. 34b70
+Art. 34b76
 
 Subrogation
 
@@ -1122,7 +1156,7 @@ Réduction des prestations pour faute grave
 
 Lorsque l’AVS/AI réduit, retire ou refuse ses prestations parce que le décès ou l’invalidité de l’assuré a été provoqué par une faute grave de l’ayant droit ou que l’assuré s’oppose à une mesure de réadaptation de l’AI, l’institution de prévoyance peut
 réduire ses prestations dans la même proportion.
-Art. 35a71
+Art. 35a77
 
 Restitution des prestations touchées indûment
 
@@ -1135,7 +1169,7 @@ où l’institution de prévoyance a eu connaissance du fait, mais au plus tard 
 ans après le versement de la prestation. Si le droit de demander restitution naît d’un
 acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long,
 ce délai est déterminant.
-Art. 3672
+Art. 3678
 
 Adaptation à l’évolution des prix
 
@@ -1147,10 +1181,10 @@ sont adaptées à l’évolution des prix, jusqu’à l’âge ordinaire de la r
 l’évolution des prix selon l’al. 1, ainsi que les rentes de vieillesse, sont adaptées à
 l’évolution des prix dans les limites des possibilités financières des institutions de
 
-69
-70
-71
-72
+75
+76
+77
+78
 
 RS 833.1
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
@@ -1158,8 +1192,8 @@ Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur d
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. fin. de
-cette modification, à la fin du présent texte.
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495). Voir aussi les disp. trans.
+de cette modification, à la fin du présent texte.
 
 17
 
@@ -1174,8 +1208,8 @@ décide chaque année si et dans quelle mesure les rentes doivent être adaptée
 port annuel les décisions prises selon l’al. 2.
 4 L’art. 65d, al. 3, let. b, s’applique aux adaptations à l’évolution des prix décidées
 
-par l’organe paritaire de gestion sur la base de son appréciation de la situation financière de l’institution de prévoyance.73
-Art. 3774
+par l’organe paritaire de gestion sur la base de son appréciation de la situation financière de l’institution de prévoyance.79
+Art. 3780
 
 Forme des prestations
 
@@ -1184,7 +1218,7 @@ Forme des prestations
 allouées sous forme de rente.
 2 L’assuré peut demander que le quart de son avoir de vieillesse déterminant pour le
 
-calcul de la prestation de vieillesse (art. 13 et 13a75) effectivement touchée lui soit
+calcul de la prestation de vieillesse (art. 13 et 13a81) effectivement touchée lui soit
 versé sous la forme d’une prestation en capital.
 3 L’institution de prévoyance peut allouer une prestation en capital en lieu et place
 
@@ -1212,9 +1246,9 @@ Paiement de la rente
 En règle générale, la rente est versée mensuellement. Elle est payée entièrement pour
 le mois au cours duquel le droit s’éteint.
 
-73
-74
-75
+79
+80
+81
 
 18
 
@@ -1235,14 +1269,14 @@ Cession, mise en gage et compensation
 
 1 Le droit aux prestations ne peut être ni cédé ni mis en gage aussi longtemps que
 
-celles-ci ne sont pas exigibles. L’art. 30b est réservé.76
+celles-ci ne sont pas exigibles. L’art. 30b est réservé.82
 2 Le droit aux prestations ne peut être compensé avec des créances cédées par l’em-
 
 ployeur à l’institution de prévoyance que si ces créances ont pour objet des cotisations non déduites du salaire.
 3 Tout acte juridique contraire à ces dispositions est nul.
 
-Art. 4077
-Art. 4178
+Art. 4083
+Art. 4184
 
 Prescription des droits et conservation des pièces
 
@@ -1252,11 +1286,11 @@ quitté l’institution de prévoyance lors de la survenance du cas d’assuranc
 2 Les actions en recouvrement de créances se prescrivent par cinq ans quand elles
 
 portent sur des cotisations ou des prestations périodiques, par dix ans dans les autres
-cas. Les art. 129 à 142 du code des obligations79 sont applicables.
+cas. Les art. 129 à 142 du code des obligations85 sont applicables.
 3 Après un délai de dix ans à compter de l’âge ordinaire de la retraite selon l’art. 13,
 
 les avoirs déposés sur des comptes ou des polices de libre passage conformément à
-l’art. 10 de l’ordonnance du 3 octobre 1994 sur le libre passage80 sont transférés au
+l’art. 10 de l’ordonnance du 3 octobre 1994 sur le libre passage86 sont transférés au
 fonds de garantie; celui-ci les affecte au financement de la Centrale du deuxième
 pilier.
 4 Lorsqu’il n’est pas possible d’établir la date de naissance de l’assuré avec exacti-
@@ -1272,12 +1306,12 @@ ou ses héritiers et qui résultent d’avoirs transférés conformément aux al
 
 lorsque l’assuré a eu 100 ans ou aurait eu 100 ans.
 
-76
+82
 
-77
-78
-79
-80
+83
+84
+85
+86
 
 Nouvelle teneur de la phrase selon le ch. I de LF du 17 déc. 1993 sur l’encouragement
 à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis
@@ -1356,9 +1390,9 @@ Activité lucrative au service de plusieurs employeurs
 
 1 Tout salarié au service de plusieurs employeurs, dont le salaire annuel total dépasse
 
-18 990 francs81, peut, s’il n’est pas déjà obligatoirement assuré, se faire assurer à
+18 990 francs87, peut, s’il n’est pas déjà obligatoirement assuré, se faire assurer à
 titre facultatif auprès de l’institution supplétive ou de l’institution de prévoyance à
-laquelle est affilié l’un de ses employeurs, si les dispositions réglementaires de celleci le prévoient.82
+laquelle est affilié l’un de ses employeurs, si les dispositions réglementaires de celleci le prévoient.88
 2 Lorsqu’il est déjà assuré obligatoirement auprès d’une institution de prévoyance, le
 
 salarié peut contracter auprès d’elle, si les dispositions réglementaires ne s’y opposent pas, ou auprès de l’institution supplétive, une assurance complémentaire pour le
@@ -1371,7 +1405,7 @@ montant de la contribution due par l’employeur.
 4 A la demande du salarié, l’institution de prévoyance se chargera de recouvrer les
 
 créances auprès des employeurs.
-Art. 4783
+Art. 4789
 
 Interruption de l’assurance obligatoire
 
@@ -1381,15 +1415,17 @@ voyance professionnelle ou sa seule prévoyance vieillesse, dans la même mesure
 précédemment, soit auprès de la même institution de prévoyance, si les dispositions
 réglementaires le permettent, soit auprès de l’institution supplétive.
 2 L’assuré qui n’est plus soumis à l’assurance obligatoire selon l’art. 2, al. 1bis, peut
-maintenir la prévoyance contre les risques de décès et d’invalidité dans la même mesure que précédemment auprès de l’institution supplétive.
+maintenir la prévoyance contre les risques de décès et d’invalidité dans la même
+mesure que précédemment auprès de l’institution supplétive.
 
-81
+87
 
-82
-83
+88
+89
 
-Actuellement "19 350 francs" (art. 5 de l'O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 RS 831.441.1).
+Actuellement «19 350 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 27 oct. 2004 –
+RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 Nouvelle teneur selon l’art. 117a de la loi du 25 juin 1982 sur l’assurance-chômage,
@@ -1424,9 +1460,9 @@ l’autorité de surveillance;
 
 b.
 
-lorsqu’elle renonce à son enregistrement.84
+lorsqu’elle renonce à son enregistrement.90
 
-Art. 4985
+Art. 4991
 
 Compétence propre
 
@@ -1444,7 +1480,7 @@ le revenu assuré (art. 1),
 
 2.
 
-les versements supplémentaires pour la retraite anticipée (art. 13a, al. 886),
+les versements supplémentaires pour la retraite anticipée (art. 13a, al. 892),
 
 3.
 
@@ -1454,12 +1490,12 @@ les bénéficiaires de prestations de survivants (art. 20a),
 
 la restitution des prestations indûment touchées (art. 35a),
 
-5.87 l’adaptation à l’évolution des prix (art. 36, al. 2 à 4),
-84
-85
+5.93 l’adaptation à l’évolution des prix (art. 36, al. 2 à 4),
+90
+91
 
-86
-87
+92
+93
 
 22
 
@@ -1468,8 +1504,8 @@ Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur d
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er avril 2004 pour l’al. 2 ch. 7 à 9, 12 à 14, 16 (à l’exception de l’art. 66, al. 4),
 17, 19 à 23 et 26, depuis le 1er janv. 2005 pour les al. 1 et 2 ch. 3 à 6, 10, 11, 15, 16
-(art. 66 al. 4), 18, depuis le 1er janv. 2006 pour l’al. 2 ch. 1, 24 et 25 (RO 2004 1677
-1700; FF 2000 2495).
+(art. 66 al. 4), 18, depuis le 1er janv. 2006 pour l’al. 2 ch. 1, 24 et 25
+(RO 2004 1677 1700; FF 2000 2495).
 L’art. 13a entre en vigueur en même temps que la modification de la LAVS du
 3 oct. 2003 (11e révision de l’AVS – FF 2003 6073).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
@@ -1501,7 +1537,7 @@ le contrôle (art. 53),
 13. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56a, 57 et 59),
 14. la surveillance (art. 61, 62 et 64),
 15. les émoluments (art. 63a),
-16.88la sécurité financière (art. 65, 65c, 65d, al. 1, 2 et 3, let. a, 2e phrase, et let. b,
+16.94la sécurité financière (art. 65, 65c, 65d, al. 1, 2 et 3, let. a, 2e phrase, et let. b,
 art. 65e, 66, al. 4, 67 et 69),
 17. la transparence (art. 65a),
 18. les réserves (art. 65b),
@@ -1520,7 +1556,7 @@ Dispositions réglementaires
 
 1 Les institutions de prévoyance établiront des dispositions sur:
 
-88
+94
 
 a.
 
@@ -1551,9 +1587,8 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-2 Ces dispositions peuvent figurer dans l’acte constitutif, dans les statuts, dans le rè-
-
-glement ou, s’il s’agit d’une institution de droit public, être édictées par la Confédération, le canton ou la commune.
+2 Ces dispositions peuvent figurer dans l’acte constitutif, dans les statuts, dans le
+règlement ou, s’il s’agit d’une institution de droit public, être édictées par la Confédération, le canton ou la commune.
 3 Les dispositions de la présente loi priment les dispositions établies par l’institution
 
 de prévoyance. Si toutefois l’institution de prévoyance pouvait admettre de bonne
@@ -1565,7 +1600,7 @@ Gestion paritaire
 
 1 Salariés et employeurs ont le droit de désigner le même nombre de représentants
 
-dans l’organe suprême de l’institution de prévoyance.89
+dans l’organe suprême de l’institution de prévoyance.95
 2 L’institution de prévoyance doit garantir le bon fonctionnement de la gestion pari-
 
 taire. A cet effet, il y a lieu notamment de régler:
@@ -1586,13 +1621,13 @@ d.
 
 la procédure à suivre en cas d’égalité des voix.
 
-3 Les assurés désignent leurs représentants directement ou par l’intermédiaire de dé-
+3 Les assurés désignent leurs représentants directement ou par l’intermédiaire de
 
-légués. Si tel ne peut être le cas en raison de la structure de l’institution de prévoyance, notamment dans les institutions collectives, l’autorité de surveillance peut
+délégués. Si tel ne peut être le cas en raison de la structure de l’institution de prévoyance, notamment dans les institutions collectives, l’autorité de surveillance peut
 admettre un autre mode de représentation. La présidence de l’organe paritaire est
 assurée à tour de rôle par un représentant des salariés et un représentant de
 l’employeur. L’organe paritaire peut toutefois prévoir un autre mode d’attribution de
-la présidence.90
+la présidence.96
 4 Si la procédure à suivre en cas d’égalité des voix n’est pas encore réglée, le diffé-
 
 rend sera tranché par un arbitre neutre, désigné d’un commun accord. A défaut d’entente sur la personne de l’arbitre, celui-ci sera désigné par l’autorité de surveillance.
@@ -1602,11 +1637,11 @@ fédération, le canton ou la commune, conformément à l’art. 50, al. 2, l’
 6 L’institution de prévoyance doit garantir la formation initiale et continue des repré-
 
 sentants des salariés et de l’employeur dans l’organe paritaire suprême, de façon
-qu’ils puissent assumer pleinement leurs tâches de direction.91
+qu’ils puissent assumer pleinement leurs tâches de direction.97
 
-89
-90
-91
+95
+96
+97
 
 24
 
@@ -1624,8 +1659,8 @@ Loi fédérale
 7 L’institution de prévoyance peut être tenue par le membre de son organe paritaire
 
 suprême de verser une indemnité équitable pour la participation à des séances et à
-des cours de formation.92
-Art. 5293
+des cours de formation.98
+Art. 5299
 
 Responsabilité
 
@@ -1634,9 +1669,9 @@ Responsabilité
 personnes chargées de l’administration, de la gestion ou du contrôle de
 l’institution de prévoyance répondent du dommage qu’elles lui causent intentionnellement ou par négligence.
 
-2 Le droit à la réparation du dommage que la personne lésée pourra faire valoir au-
+2 Le droit à la réparation du dommage que la personne lésée pourra faire valoir
 
-près des organes responsables d’après les dispositions ci-dessus, se prescrit à
+auprès des organes responsables d’après les dispositions ci-dessus, se prescrit à
 l’expiration d’un délai de cinq ans à compter du jour où la personne lésée a eu
 connaissance du dommage et de la personne tenue à effectuer le dédommagement,
 en tout état de cause à l’écoulement de la dixième année à partir du jour où le dommage a été commis.
@@ -1654,7 +1689,7 @@ Contrôle
 la gestion, les comptes et les placements.
 1bis Les dispositions du droit de la société anonyme concernant l’organe de révision
 
-s’appliquent par analogie à la responsabilité de l’organe de contrôle.94
+s’appliquent par analogie à la responsabilité de l’organe de contrôle.100
 2 L’institution de prévoyance chargera un expert agréé en matière de prévoyance
 
 professionnelle de déterminer périodiquement:
@@ -1671,15 +1706,14 @@ si les dispositions réglementaires de nature actuarielle et relatives aux prest
 
 veillance des assurances.
 
-92
-93
-94
+98
 
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+99
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+100 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 25
@@ -1694,8 +1728,8 @@ contrôle et les experts agréés, de manière à garantir qu’ils exercent leu
 convenablement.
 5 L’organe de contrôle s’assure que la gestion de fortune se déroule de manière
 
-loyale.95
-Art. 53a96
+loyale.101
+Art. 53a102
 
 Dispositions d’exécution du Conseil fédéral
 
@@ -1714,7 +1748,7 @@ c.
 sur l’obligation de publier les avantages financiers de ces personnes, obtenus
 en relation avec leur activité pour les institutions de prévoyance.
 
-Art. 53b97
+Art. 53b103
 
 Liquidation partielle
 
@@ -1736,7 +1770,7 @@ le contrat d’affiliation est résilié.
 2 Les prescriptions réglementaires concernant les conditions et la procédure de liqui-
 
 dation partielle doivent être approuvées par l’autorité de surveillance.
-Art. 53c98
+Art. 53c104
 
 Liquidation totale
 
@@ -1744,27 +1778,24 @@ Lors de la dissolution d’une institution de prévoyance (liquidation totale), 
 de surveillance décide si les conditions et la procédure sont observées et approuve le
 plan de répartition.
 
-95
-96
-97
-98
+101
+
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+102 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+103 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+104 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 26
-
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 831.40
 
 Loi fédérale
 
-Art. 53d99
+Art. 53d105
 
 Procédure en cas de liquidation partielle ou totale
 
@@ -1806,26 +1837,27 @@ notamment de consulter le plan de répartition.
 de surveillance compétente les conditions, la procédure et le plan de répartition et de
 leur demander de rendre une décision. Un recours contre la décision de l’autorité de
 surveillance n’a d’effet suspensif que si le président de la commission de recours le
-décide, d’office ou sur requête du recourant. En l’absence d’effet suspensif, la décision de la commission de recours n’a d’effet qu’à l’avantage ou au détriment du recourant. L’art. 74 est applicable pour le surplus.
-Art. 53e100
+décide, d’office ou sur requête du recourant. En l’absence d’effet suspensif, la décision de la commission de recours n’a d’effet qu’à l’avantage ou au détriment du
+recourant. L’art. 74 est applicable pour le surplus.
+Art. 53e106
 
 Résiliation des contrats
 
 1 Lors de résiliations de contrats entre des institutions d’assurance et des institutions
 
-de prévoyance soumises à la LFLP101, il existe un droit à la réserve mathématique.
+de prévoyance soumises à la LFLP107, il existe un droit à la réserve mathématique.
 2 Le droit défini à l’al. 1 est augmenté d’une participation proportionnelle aux excédents; les coûts du rachat sont toutefois déduits. L’institution d’assurance doit fournir à l’institution de prévoyance un décompte détaillé et compréhensible.
 3 Par coûts du rachat, on entend le risque d’intérêt. Ils ne peuvent être déduits si le
 contrat a duré cinq ans au moins. Dans tous les cas, l’avoir de vieillesse selon
 l’art. 15 est garanti, même si le contrat a duré moins de cinq ans.
 
-99
+105
 
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-100 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+106 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-101 RS 831.42
+107 RS 831.42
 
 27
 
@@ -1879,9 +1911,9 @@ l’autre d’assumer les attributions de l’institution supplétive.
 instituer ensemble une fondation, le Conseil fédéral en provoquera lui-même la création.
 4 Les fondations sont réputées autorités au sens de l’art. 1, al. 2, let. e, de la loi fédé-
 
-rale du 20 décembre 1968 sur la procédure administrative102.
+rale du 20 décembre 1968 sur la procédure administrative108.
 
-102
+108
 
 28
 
@@ -1895,9 +1927,9 @@ Art. 55
 
 Conseils de fondation
 
-1 Les conseils de fondation se composent d’un nombre égal de représentants des em-
+1 Les conseils de fondation se composent d’un nombre égal de représentants des
 
-ployeurs et des salariés. Le secteur public y sera représenté de manière équitable.
+employeurs et des salariés. Le secteur public y sera représenté de manière équitable.
 Les conseils de fondation pourront faire appel à un président neutre.
 2 Les membres des conseils de fondation seront élus pour une période administrative
 
@@ -1911,7 +1943,7 @@ contrôle un bureau de revision indépendant.
 et la représente.
 
 Chapitre 2: Fonds de garantie
-Art. 56103
+Art. 56109
 
 Tâches
 
@@ -1922,14 +1954,14 @@ a.
 il verse des subsides aux institutions de prévoyance dont la structure d’âge
 est défavorable;
 
-b.104 il garantit les prestations légales dues par des institutions de prévoyance
+b.110 il garantit les prestations légales dues par des institutions de prévoyance
 devenues insolvables ou, lorsqu’il s’agit d’avoirs oubliés, par des institutions
 liquidées;
 c.
 
 il garantit les prestations réglementaires qui vont au-delà des prestations
 légales et qui sont dues par des institutions de prévoyance devenues insolvables, pour autant que ces prestations reposent sur des rapports de prévoyance
-auxquels la LFLP105 est applicable;
+auxquels la LFLP111 est applicable;
 
 d.
 
@@ -1942,17 +1974,17 @@ il couvre, en cas de liquidation totale ou partielle survenant pendant les cinq
 années qui suivent l’entrée en vigueur de la LFLP, le défaut de capital de
 couverture qui résulte de l’application de cette loi;
 
-f.106 il fait office de Centrale du 2e pilier pour la coordination, la transmission et
+f.112 il fait office de Centrale du 2e pilier pour la coordination, la transmission et
 le stockage d’informations relatives aux avoirs de prévoyance, conformément aux art. 24a à 24f LFLP;
-103
+109
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er janv. 1997 (RO 1996 3067 3070; FF 1996 I 516 533). Voir aussi l’al. 1 des disp. fin.
+1er janv. 1997 (RO 1996 3067 3070; FF 1996 I 516 533). Voir aussi l’al. 1 des disp. trans.
 de cette modification, à la fin du présent texte.
-104 Nouvelle teneur selon le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le
+110 Nouvelle teneur selon le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le
 1er mai 1999 (RO 1999 1384 1387; FF 1998 4873).
-105 RS 831.42
-106 Introduite par le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999
+111 RS 831.42
+112 Introduite par le ch. II 1 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999
 (RO 1999 1384 1387; FF 1998 4873).
 
 29
@@ -1961,12 +1993,12 @@ de cette modification, à la fin du présent texte.
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-g.107 il est, pour l’application de l’art. 89a, l’organisme de liaison dans les relations avec les Etats membres de la Communauté européenne et de
+g.113 il est, pour l’application de l’art. 89a, l’organisme de liaison dans les relations avec les Etats membres de la Communauté européenne et de
 l’Association européenne de libre-échange; le Conseil fédéral édicte les dispositions d’exécution;
-h.108 il dédommage la caisse de compensation de l’AVS des frais dus aux activités
+h.114 il dédommage la caisse de compensation de l’AVS des frais dus aux activités
 exercées en vertu de l’art. 11 et qui ne peuvent être répercutés sur l’employeur responsable.
 2 La garantie visée à l’al. 1, let. c, couvre au plus les prestations calculées sur la base
-d’un salaire déterminant au sens de la LAVS109 égal à une fois et demie le montantlimite supérieur prévu à l’art. 8, al. 1, de la présente loi.
+d’un salaire déterminant au sens de la LAVS115 égal à une fois et demie le montantlimite supérieur prévu à l’art. 8, al. 1, de la présente loi.
 3 Lorsque plusieurs employeurs sans lien économique ou financier étroit entre eux
 
 ou plusieurs associations sont affiliés à une institution de prévoyance, le collectif
@@ -1979,14 +2011,14 @@ versement des prestations.
 5 En cas d’abus, le fonds de garantie n’assure aucune garantie des prestations.
 6 Le fonds de garantie tient des comptes séparés pour chacune de ses tâches.
 
-Art. 56a110
+Art. 56a116
 
 Recours et droit au remboursement
 
 1 Le fonds de garantie peut, vis-à-vis des personnes responsables de l’insolvabilité
 
 de l’institution de prévoyance ou du collectif d’assurés, participer aux prétentions de
-l’institution au moment du versement des prestations garanties et jusqu’à concurrence de celles-ci.111
+l’institution au moment du versement des prestations garanties et jusqu’à concurrence de celles-ci.117
 2 Les prestations indûment versées sont remboursées au fonds de garantie.
 3 Le droit au remboursement selon l’al. 2 se prescrit par un an après que le fonds de
 
@@ -1994,12 +2026,12 @@ garantie en a eu connaissance, mais au plus tard par cinq ans après le versemen
 la prestation. Si le droit à restitution découle d’un acte punissable pour lequel le droit
 pénal fixe un délai de prescription plus long, ce délai est applicable.
 
-107
+113
 
-108
-109
-110
-111
+114
+115
+116
+117
 
 30
 
@@ -2021,11 +2053,11 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 Loi fédérale
 
-Art. 57112
+Art. 57118
 
 Affiliation au fonds de garantie
 
-Les institutions de prévoyance soumises à la LFLP113 sont affiliées au fonds de
+Les institutions de prévoyance soumises à la LFLP119 sont affiliées au fonds de
 garantie.
 Art. 58
 
@@ -2033,8 +2065,9 @@ Subsides pour structure d’âge défavorable
 
 1 L’institution de prévoyance a droit à des subsides pour structure d’âge défavorable
 
-(art. 56, al. 1, let. a), dans la mesure où la somme des bonifications de vieillesse dépasse 14 % de la somme des salaires coordonnés correspondants. Les subsides sont
-calculés chaque année sur la base de l’année civile écoulée.
+(art. 56, al. 1, let. a), dans la mesure où la somme des bonifications de vieillesse
+dépasse 14 % de la somme des salaires coordonnés correspondants. Les subsides
+sont calculés chaque année sur la base de l’année civile écoulée.
 2 Le Conseil fédéral peut modifier ce taux si le taux moyen des bonifications de
 
 vieillesse s’écarte notablement de 12 % sur le plan national.
@@ -2058,7 +2091,7 @@ b.
 sitôt après avoir été soumis à l’assurance obligatoire pendant au moins six
 mois.
 
-Art. 59114
+Art. 59120
 
 Financement
 
@@ -2068,17 +2101,17 @@ liées.
 2 Le Conseil fédéral fixe les modalités d’application.
 3 Il règle le financement des tâches assumées par le fonds de garantie conformément
 
-à l’art. 56, al. 1, let. f.115
+à l’art. 56, al. 1, let. f.121
 4 Pour combler des manques de liquidités en relation avec le financement des pres-
 
 tations d’insolvabilité au sens de l’art. 56, al. 1, let. b, c et d, la Confédération peut
 octroyer au fonds de garantie des prêts aux conditions du marché. L’octroi de ces
-prêts peut être soumis à des conditions.116
-112
-113
-114
-115
-116
+prêts peut être soumis à des conditions.122
+118
+119
+120
+121
+122
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 1er janv. 1997 (RO 1996 3067 3070; FF 1996 I 516 533).
@@ -2118,41 +2151,18 @@ d.
 
 de servir les prestations prévues à l’art. 12;
 
-e.117 d’affilier l’assurance-chômage et de réaliser la couverture obligatoire des
-bénéficiaires d’indemnités journalières annoncés par cette assurance.118
+e.123 d’affilier l’assurance-chômage et de réaliser la couverture obligatoire des
+bénéficiaires d’indemnités journalières annoncés par cette assurance.124
 2bis L’institution supplétive peut rendre des décisions afin de remplir les obligations
 prévues à l’al. 2, let. a et b, et à l’art. 12, al. 2. Ces décisions sont assimilables à des
 jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite119.120
+poursuite pour dettes et la faillite125.126
 3 L’institution supplétive ne doit bénéficier d’aucun privilège pouvant entraîner des
 distorsions de la concurrence.
 4 L’institution supplétive crée des agences régionales.
 5 L’institution supplétive gère les comptes de libre passage conformément à l’art. 4,
 
-al. 2, de la LFLP121. Elle tient à cet effet un compte spécial.122
-
-117
-118
-119
-120
-121
-122
-
-32
-
-Introduite par l’art. 117a de la loi du 25 juin 1982 sur l’assurance-chômage, en vigueur
-depuis le 1er juillet 1997 (RS 837.0).
-Voir aussi l’al. 2 des disp. fin. mod. 21.6.1996, à la fin du présent texte.
-RS 281.1
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-RS 831.42
-Introduit par le ch. 3 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur
-depuis le 1er janv. 1995 (RS 831.42).
-
-831.40
-
-Loi fédérale
+al. 2, de la LFLP127. Elle tient à cet effet un compte spécial.128
 
 Titre troisième: Surveillance
 Art. 61
@@ -2162,10 +2172,37 @@ Autorité de surveillance
 1 Chaque canton désigne une autorité qui exerce la surveillance des institutions de
 
 prévoyance ainsi que des institutions qui servent à la prévoyance, ayant leur siège
-sur son territoire.123
+sur son territoire.129
+
+123
+124
+125
+126
+127
+128
+129
+
+32
+
+Introduite par l’art. 117a de la loi du 25 juin 1982 sur l’assurance-chômage, en vigueur
+depuis le 1er juillet 1997 (RS 837.0).
+Voir aussi l’al. 2 des disp. trans. mod. 21.6.1996, à la fin du présent texte.
+RS 281.1
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+RS 831.42
+Introduit par le ch. 3 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur
+depuis le 1er janv. 1995 (RS 831.42).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+
+831.40
+
+Loi fédérale
+
 2 Le Conseil fédéral fixe dans quelles conditions la surveillance des institutions de
 
-prévoyance ainsi que des institutions qui servent à la prévoyance relève de la Confédération.124
+prévoyance ainsi que des institutions qui servent à la prévoyance relève de la Confédération.130
 3 La législation sur la surveillance des assurances est réservée.
 
 Art. 62
@@ -2175,12 +2212,12 @@ Tâches
 1 L’autorité
 
 de surveillance s’assure que l’institution de prévoyance ainsi que
-l’institution qui sert à la prévoyance se conforment aux prescriptions légales; en particulier:125
+l’institution qui sert à la prévoyance se conforment aux prescriptions légales; en particulier:131
 a.
 
 elle vérifie la conformité des dispositions réglementaires avec les prescriptions légales;
 
-b.126 elle exige de l’institution de prévoyance et de l’institution qui sert à la prévoyance un rapport annuel, notamment sur leur activité;
+b.132 elle exige de l’institution de prévoyance et de l’institution qui sert à la prévoyance un rapport annuel, notamment sur leur activité;
 c.
 
 elle prend connaissance des rapports de l’organe de contrôle et de l’expert en
@@ -2190,21 +2227,30 @@ d.
 
 elle prend les mesures propres à éliminer les insuffisances constatées;
 
-e.127 elle connaît des contestations relatives au droit de l’assuré d’être informé
+e.133 elle connaît des contestations relatives au droit de l’assuré d’être informé
 conformément aux art. 65a et 86b, al. 2; cette procédure est en principe gratuite pour les assurés.
 2 Elle exerce aussi pour les fondations les attributions prévues par les art. 84, al. 2,
 
-85 et 86 du code civil suisse128.
+85 et 86 du code civil suisse134.
+3 Le Conseil fédéral peut édicter des dispositions concernant l’approbation, par les
 
-123
-124
-125
-126
-127
-128
+autorités de surveillance, de fusions et de transformations ainsi que l’exercice de la
+surveillance lors de liquidations et de liquidations partielles d’institutions de prévoyance.135
+Art. 63
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+Surveillance du fonds de garantie et de l’institution supplétive
+
+1 Le fonds de garantie et l’institution supplétive sont placés sous la surveillance de la
+
+Confédération.
+
+130
+131
+132
+133
+134
+135
+
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
@@ -2214,6 +2260,8 @@ depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
 Introduite par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
 RS 210
+Introduit par le ch. 10 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis
+le 1er juillet 2004 (RS 221.301).
 
 33
 
@@ -2221,29 +2269,18 @@ RS 210
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-3 Le Conseil fédéral peut édicter des dispositions concernant l’approbation, par les
-
-autorités de surveillance, de fusions et de transformations ainsi que l’exercice de la
-surveillance lors de liquidations et de liquidations partielles d’institutions de prévoyance.129
-Art. 63
-
-Surveillance du fonds de garantie et de l’institution supplétive
-
-1 Le fonds de garantie et l’institution supplétive sont placés sous la surveillance de la
-
-Confédération.
 2 Les actes constitutifs et les dispositions réglementaires seront soumis à l’approba-
 
 tion du Conseil fédéral. Les rapports et comptes annuels seront portés à sa connaissance.
-3 ...130
+3 ...136
 
-Art. 63a131
+Art. 63a137
 
 Emoluments
 
-1 L’autorité de surveillance de la Confédération perçoit, afin de couvrir les coûts en-
+1 L’autorité de surveillance de la Confédération perçoit, afin de couvrir les coûts
 
-traînés par la surveillance des institutions qui lui sont soumises:
+entraînés par la surveillance des institutions qui lui sont soumises:
 a.
 
 un émolument annuel de surveillance;
@@ -2255,7 +2292,7 @@ des émoluments pour les décisions et les prestations de service.
 2 La taxe de surveillance est évaluée, pour les institutions de prévoyance, sur la base
 
 de la somme des prestations de sortie réglementaires de tous les assurés, calculées au
-31 décembre conformément à l’art. 2 LFLP132; pour les institutions annexes, sur la
+31 décembre conformément à l’art. 2 LFLP138; pour les institutions annexes, sur la
 base de la fortune et éventuellement du nombre de compartiments d’investissement.
 3 Le Conseil fédéral détermine les coûts de surveillance imputables et fixe le tarif
 
@@ -2264,25 +2301,10 @@ Art. 64
 
 Haute surveillance
 
-1 Les autorités de surveillance sont placées sous la haute surveillance du Conseil fé-
+1 Les autorités de surveillance sont placées sous la haute surveillance du Conseil
 
-déral.
+fédéral.
 2 Le Conseil fédéral peut leur adresser des directives.
-
-129
-
-Introduit par le ch. 10 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis
-le 1er juillet 2004 (RS 221.301).
-130 Abrogé par le ch. II de la LF du 9 oct. 1987 (RO 1988 414; FF 1986 III 117).
-131 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-132 RS 831.42
-
-34
-
-831.40
-
-Loi fédérale
 
 Quatrième partie: Financement des institutions de prévoyance
 Art. 65
@@ -2297,8 +2319,25 @@ peuvent remplir leurs engagements.
 les prestations prévues par la présente loi puissent être fournies dès qu’elles sont exigibles.
 3 Les frais d’administration des institutions de prévoyance sont portés au compte
 
-d’exploitation. Le Conseil fédéral édicte des dispositions relatives aux frais d’exploitation et fixe de quelle manière ils doivent être pris en compte.133
-Art. 65a134
+d’exploitation. Le Conseil fédéral édicte des dispositions relatives aux frais d’exploitation et fixe de quelle manière ils doivent être pris en compte.139
+
+136
+137
+
+Abrogé par le ch. II de la LF du 9 oct. 1987 (RO 1988 414; FF 1986 III 117).
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+138 RS 831.42
+139 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+
+34
+
+831.40
+
+Loi fédérale
+
+Art. 65a140
 
 Transparence
 
@@ -2334,20 +2373,7 @@ doit être étendue, sans dépenses excessives à la caisse de pensions affilié
 5 Le Conseil fédéral édicte des dispositions concernant la manière dont la transparence doit être appliquée. Il édicte à cet effet des prescriptions comptables et définit
 les exigences pour la transparence des coûts et des rendements.
 
-133
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-134 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-
-35
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Art. 65b135
+Art. 65b141
 
 Dispositions d’exécution du Conseil fédéral
 
@@ -2364,7 +2390,7 @@ c.
 
 les réserves de fluctuation.
 
-Art. 65c136
+Art. 65c142
 
 Découvert limité dans le temps
 
@@ -2382,30 +2408,41 @@ b.
 l’institution de prévoyance prend des mesures pour résorber le découvert
 dans un délai approprié.
 
+140
+
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+141 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+142 Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4635 4638; FF 2003 5835).
+
+35
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 2 En cas de découvert, l’institution de prévoyance doit informer l’autorité de sur-
 
 veillance, l’employeur, les assurés et les bénéficiaires de rente du degré et des causes
 du découvert ainsi que des mesures prises.
-Art. 65d137
+Art. 65d143
 
 Mesures en cas de découvert
 
-1 L’institution de prévoyance doit résorber elle-même le découvert. Le fonds de ga-
+1 L’institution de prévoyance doit résorber elle-même le découvert. Le fonds de
 
-rantie n’intervient que lorsqu’elle est insolvable.
-2 Les mesures destinées à résorber un découvert doivent se fonder sur une base ré-
+garantie n’intervient que lorsqu’elle est insolvable.
+2 Les mesures destinées à résorber un découvert doivent se fonder sur une base
 
-glementaire et tenir compte de la situation particulière de l’institution de prévoyance,
-notamment des structures de sa fortune et de ses engagements, telles que plans de
-prévoyance, structure et évolution probable de l’effectif de ses destinataires de prestations (assurés, bénéficiaires de rente). Ces mesures doivent être proportionnelles et
-adaptées au degré du découvert et s’inscrire dans un concept global équilibré. Elles
-doivent en outre être de nature à résorber le découvert dans un délai approprié.
+réglementaire et tenir compte de la situation particulière de l’institution de prévoyance, notamment des structures de sa fortune et de ses engagements, telles que
+plans de prévoyance, structure et évolution probable de l’effectif de ses destinataires
+de prestations (assurés, bénéficiaires de rente). Ces mesures doivent être proportionnelles et adaptées au degré du découvert et s’inscrire dans un concept global équilibré. Elles doivent en outre être de nature à résorber le découvert dans un délai
+approprié.
 3 Si d’autres mesures ne permettent pas d’atteindre cet objectif, l’institution de pré-
 
 voyance peut décider d’appliquer, tant que dure le découvert:
-
-135
-
 a.
 
 le prélèvement auprès de l’employeur et des salariés de cotisations destinées
@@ -2417,12 +2454,29 @@ b.
 le prélèvement auprès des bénéficiaires de rente d’une contribution destinée
 à résorber le découvert; cette contribution est déduite des rentes en cours;
 elle ne peut être prélevée que sur la partie de la rente en cours qui, durant les
+dix années précédant l’introduction de cette mesure, a résulté d’augmentations qui n’étaient pas prescrites par des dispositions légales ou réglementaires; elle ne peut pas être prélevée sur les prestations d’assurance en cas de
+vieillesse, de décès et d’invalidité de la prévoyance obligatoire; elle ne peut
+être prélevée sur les prestations allant au-delà de la prévoyance obligatoire
+que si le règlement le prévoit; le montant des rentes établi lors de la naissance du droit à la rente est toujours garanti.
 
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-136 Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
+4 Si les mesures prévues à l’al. 3 se révèlent insuffisantes, l’institution de prévoyance
+
+peut décider d’appliquer tant que dure le découvert mais au plus durant 5 ans, une
+rémunération inférieure au taux minimal prévu à l’art. 15, al. 2, celui-ci pouvant être
+réduit de 0,5 % au plus.
+Art. 65e144
+
+Renonciation à l’utilisation des réserves de cotisations
+d’employeur en cas de découvert
+
+1 L’institution de prévoyance peut prévoir dans son règlement qu’en cas de décou-
+
+vert, l’employeur peut verser des contributions sur un compte séparé de réserves de
+143
+
+Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4635 4638; FF 2003 5835).
-137 Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
+144 Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4635 4638; FF 2003 5835).
 
 36
@@ -2431,23 +2485,6 @@ Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur d
 
 Loi fédérale
 
-dix années précédant l’introduction de cette mesure, a résulté d’augmentations qui n’étaient pas prescrites par des dispositions légales ou réglementaires; elle ne peut pas être prélevée sur les prestations d’assurance en cas de
-vieillesse, de décès et d’invalidité de la prévoyance obligatoire; elle ne peut
-être prélevée sur les prestations allant au-delà de la prévoyance obligatoire
-que si le règlement le prévoit; le montant des rentes établi lors de la naissance du droit à la rente est toujours garanti.
-4 Si les mesures prévues à l’al. 3 se révèlent insuffisantes, l’institution de prévoyance
-
-peut décider d’appliquer tant que dure le découvert mais au plus durant 5 ans, une
-rémunération inférieure au taux minimal prévu à l’art. 15, al. 2, celui-ci pouvant être
-réduit de 0,5 % au plus.
-Art. 65e138
-
-Renonciation à l’utilisation des réserves de cotisations
-d’employeur en cas de découvert
-
-1 L’institution de prévoyance peut prévoir dans son règlement qu’en cas de décou-
-
-vert, l’employeur peut verser des contributions sur un compte séparé de réserves de
 cotisations d’employeur incluant une déclaration de renonciation à leur utilisation
 (RCE incluant une déclaration de renonciation) et qu’il peut également transférer sur
 ce compte des avoirs provenant des réserves ordinaires de cotisations d’employeur.
@@ -2484,24 +2521,13 @@ son assentiment.
 2 L’employeur est débiteur de la totalité des cotisations envers l’institution de pré-
 
 voyance. Celle-ci peut majorer d’un intérêt moratoire les cotisations payées tardivement.
-138
-
-Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4635 4638; FF 2003 5835).
-
-37
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 3 L’employeur déduit du salaire les cotisations que les dispositions réglementaires
 
 mettent à la charge du salarié.
 4 Il transfère à l’institution de prévoyance sa contribution ainsi que les cotisations
 
 des salariés au plus tard à la fin du premier mois suivant l’année civile ou l’année
-d’assurance pour laquelle les cotisations sont dues.139
+d’assurance pour laquelle les cotisations sont dues.145
 Art. 67
 
 Couverture des risques
@@ -2513,6 +2539,18 @@ d’assurance de droit public de les couvrir, en tout ou partie.
 2 Elles ne peuvent assumer elles-mêmes la couverture des risques que si elles rem-
 
 plissent les conditions fixées par le Conseil fédéral.
+
+145
+
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+
+37
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 Art. 68
 
 Contrats d’assurance entre institutions de prévoyance et institutions
@@ -2524,16 +2562,14 @@ més par des institutions de prévoyance enregistrées conformément à la prés
 doivent assortir leurs offres de tarifs qui ne couvrent que les risques de décès et d’invalidité légalement prescrits. Le Conseil fédéral édicte des prescriptions de détail.
 2 L’autorité de surveillance compétente pour approuver les tarifs en vertu de l’art. 20
 
-de la loi du 23 juin 1978 sur la surveillance des assurances140 examine si les tarifs
+de la loi du 23 juin 1978 sur la surveillance des assurances146 examine si les tarifs
 applicables à la prévoyance professionnelle légalement prescrite sont équitables du
 point de vue du régime obligatoire.
 3 Les institutions d’assurance donnent aux institutions de prévoyance les indications
 
 nécessaires pour que celles-ci soient en mesure d’appliquer la transparence exigée
-par l’art. 65a.141
+par l’art. 65a.147
 4 Les institutions d’assurance doivent, en particulier:
-
-139
 
 a.
 
@@ -2546,23 +2582,9 @@ b.
 
 élaborer une présentation des coûts administratifs; le Conseil fédéral édicte
 des dispositions sur la manière dont les coûts administratifs doivent être pris
-en compte.142
+en compte.148
 
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-140 RS 961.01
-141 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-142 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-
-38
-
-831.40
-
-Loi fédérale
-
-Art. 68a143
+Art. 68a149
 
 Participation aux excédents résultant des contrats d’assurance
 
@@ -2571,6 +2593,9 @@ Participation aux excédents résultant des contrats d’assurance
 rentes au renchérissement prise conformément à l’art. 36, al. 2 et 3, sont crédités au
 capital-épargne des assurés.
 2 Il ne peut être dérogé à l’al. 1 que:
+
+146
+147
 
 a.
 
@@ -2584,6 +2609,20 @@ pour les institutions de prévoyance qui ne sont pas organisées sous forme de
 fondation collective, lorsque l’organe paritaire a formellement pris une autre
 décision et qu’il l’a communiquée à l’institution d’assurance.
 
+RS 961.01
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+148 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+149 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+
+38
+
+831.40
+
+Loi fédérale
+
 Art. 69
 
 Equilibre financier
@@ -2594,7 +2633,7 @@ des risques, elle ne peut se fonder, pour garantir l’équilibre financier, que
 2 L’autorité de surveillance peut, aux conditions fixées par le Conseil fédéral, autori-
 
 ser les institutions de prévoyance de corporations de droit public à déroger au principe du bilan en caisse fermée.
-Art. 70144
+Art. 70150
 Art. 71
 
 Administration de la fortune
@@ -2606,7 +2645,7 @@ risques et la couverture des besoins prévisibles de liquidités.
 2 Une institution de prévoyance n’a pas le droit de mettre en gage ou de grever d’un
 
 engagement ses droits découlant d’un contrat d’assurance collective sur la vie ou
-d’un contrat de réassurance.145
+d’un contrat de réassurance.151
 Art. 72
 
 Financement de l’institution supplétive
@@ -2617,15 +2656,21 @@ supplétive doit être financée suivant le principe du bilan en caisse fermée.
 2 Les dépenses incombant à l’institution supplétive en vertu de l’art. 12 seront cou-
 
 vertes par le fonds de garantie selon l’art. 56, al. 1, let. b.
+3 Le fonds de garantie assume les coûts de l’institution supplétive dus aux activités
 
-143
+exercées conformément aux art. 60, al. 2, de la présente loi et 4, al. 2, LFLP152,
+lorsqu’ils ne peuvent être répercutés sur l’auteur du dommage.153
 
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-144 Abrogé par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), avec effet au
+150
+
+Abrogé par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), avec effet au
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-145 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+151 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+152 RS 831.42
+153 Introduit par le ch. 3 de l’annexe à la loi du 17 déc. 1993 sur le libre passage
+(RS 831.42). Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+1er janv. 1997 (RO 1996 3067 3070; FF 1996 I 516 533).
 
 39
 
@@ -2633,16 +2678,11 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-3 Le fonds de garantie assume les coûts de l’institution supplétive dus aux activités
-
-exercées conformément aux art. 60, al. 2, de la présente loi et 4, al. 2, LFLP146,
-lorsqu’ils ne peuvent être répercutés sur l’auteur du dommage.147
-
 Cinquième partie: Contentieux et dispositions pénales
 Titre premier: Contentieux
 Art. 73
 
-Contestations et prétentions en matière de responsabilité148
+Contestations et prétentions en matière de responsabilité154
 
 1 Chaque canton désigne un tribunal qui connaît, en dernière instance cantonale, des
 
@@ -2650,7 +2690,7 @@ contestations opposant institutions de prévoyance, employeurs et ayants droit. 
 tribunal est également compétent:
 a.
 
-pour les contestations avec des institutions assurant le maintien de la prévoyance au sens des art. 4, al. 1, et 26, al. 1, LFLP149;
+pour les contestations avec des institutions assurant le maintien de la prévoyance au sens des art. 4, al. 1, et 26, al. 1, LFLP155;
 
 b.
 
@@ -2662,7 +2702,7 @@ pour les prétentions en matière de responsabilité selon l’art. 52;
 
 d.
 
-pour le droit de recours selon l’art. 56a, al. 1.150
+pour le droit de recours selon l’art. 56a, al. 1.156
 
 2 Les cantons doivent prévoir une procédure simple, rapide et, en principe, gratuite;
 le juge constatera les faits d’office.
@@ -2681,22 +2721,24 @@ Commission fédérale de recours
 tration.
 2 Celle-ci connaît des recours formés contre:
 
-a.151 les décisions des autorités de surveillance, y compris celles fondées sur
+a.157 les décisions des autorités de surveillance, y compris celles fondées sur
 l’art. 62, al. 1, let. e;
-146
-147
+b.
 
-148
-149
-150
-151
+les décisions du fonds de garantie;
+
+c.158 les décisions de l’institution supplétive;
+d.159 les décisions du fonds de garantie concernant le droit au remboursement
+prévu à l’art. 56a, al. 2.
+154
+155
+156
+157
+158
+159
 
 40
 
-RS 831.42
-Introduit par le ch. 3 de l’annexe à la loi du 17 déc. 1993 sur le libre passage
-(RS 831.42). Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er janv. 1997 (RO 1996 3067 3070; FF 1996 I 516 533).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 RS 831.42
@@ -2704,23 +2746,20 @@ Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en v
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+Introduite par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3067 3070; FF 1996 I 516 533).
 
 831.40
 
 Loi fédérale
 
-b.
-
-les décisions du fonds de garantie;
-
-c.152 les décisions de l’institution supplétive;
-d.153 les décisions du fonds de garantie concernant le droit au remboursement
-prévu à l’art. 56a, al. 2.
-3 La loi fédérale du 20 décembre 1968 sur la procédure administrative154 s’applique
+3 La loi fédérale du 20 décembre 1968 sur la procédure administrative160 s’applique
 
 à la procédure devant la commission de recours; cependant, en dérogation à l’art. 63
 de ladite loi, la procédure contre les décisions fondées sur l’art. 62, al. 1, let. e de la
-présente loi est en principe gratuite pour les assurés.155
+présente loi est en principe gratuite pour les assurés.161
 4 Les décisions de la commission de recours peuvent être déférées au Tribunal fédé-
 
 ral par la voie du recours de droit administratif.
@@ -2734,7 +2773,7 @@ Contraventions
 celui qui s’oppose à un contrôle ordonné par l’autorité compétente ou le rend impossible de toute autre manière,
 celui qui ne remplit pas les formules nécessaires ou ne les remplit pas de façon véridique,
 sera puni des arrêts ou d’une amende de 10 000 francs au plus, à moins qu’il ne
-s’agisse d’un délit frappé d’une peine plus lourde par le code pénal156.157
+s’agisse d’un délit frappé d’une peine plus lourde par le code pénal162.163
 2. Dans les cas de peu de gravité, l’autorité peut renoncer à la poursuite pénale.
 Art. 76
 
@@ -2746,24 +2785,21 @@ pour autrui, une prestation qui ne lui revient pas,
 celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura
 éludé l’obligation de payer des cotisations ou des contributions à une institution de
 prévoyance ou au fonds de garantie,
+celui qui, en sa qualité d’employeur, aura déduit des cotisations du salaire d’un travailleur sans les affecter au but auquel elles étaient destinées,164
+celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe, fonctionnaire ou
+employé, au détriment de tiers ou à son propre profit,
 
-152
-153
-154
-155
-156
-157
+160
+161
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Introduite par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3067 3070; FF 1996 I 516 533).
 RS 172.021
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-RS 311.0
-Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en
-vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+162 RS 311.0
+163 Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP),
+en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+164 Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP),
+en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 41
 
@@ -2771,13 +2807,11 @@ vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-celui qui, en sa qualité d’employeur, aura déduit des cotisations du salaire d’un travailleur sans les affecter au but auquel elles étaient destinées,158
-celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe, fonctionnaire ou employé, au détriment de tiers ou à son propre profit,
 celui qui, en tant que titulaire ou membre d’un organe de contrôle, ou en tant qu’expert agréé en matière de prévoyance professionnelle, aura gravement enfreint les
 obligations qui lui incombent en vertu de l’art. 53,
 sera puni, à moins qu’il ne s’agisse d’un délit ou d’un crime frappé d’une peine plus
-lourde par le code pénal159, de l’emprisonnement pour six mois au plus ou d’une
-amende de 30 000 francs au plus.160
+lourde par le code pénal165, de l’emprisonnement pour six mois au plus ou d’une
+amende de 30 000 francs au plus.166
 Art. 77
 
 Infractions commises dans la gestion d’une entreprise
@@ -2802,30 +2836,13 @@ l’enquête rendrait nécessaire à l’égard des personnes punissables selon 
 des mesures d’instruction hors de proportion avec la peine encourue, il est possible
 de renoncer à poursuivre ces personnes et de condamner à leur place au paiement de
 l’amende la personne morale, la société en nom collectif ou en commandite ou
-l’entreprise individuelle.161
-
-158
-
-Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en
-vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-159 RS 311.0
-160 Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en
-vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-161 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-
-42
-
-831.40
-
-Loi fédérale
-
+l’entreprise individuelle.167
 Art. 78
 
 Procédure
 
 La poursuite et le jugement des infractions incombent aux cantons. L’art. 258 de la
-loi fédérale du 15 juin 1934 sur la procédure pénale162 est applicable.
+loi fédérale du 15 juin 1934 sur la procédure pénale168 est applicable.
 Art. 79
 
 Inobservation de prescriptions d’ordre
@@ -2833,7 +2850,23 @@ Inobservation de prescriptions d’ordre
 1 Celui qui, après avoir reçu une sommation attirant son attention sur les sanctions
 
 pénales prévues par la présente disposition, ne se conforme pas dans un délai convenable à une décision de l’autorité de surveillance compétente, sera puni par elle
-d’une amende d’ordre de 4000 francs au plus.163 Les inobservations de peu de gravité pourront être sanctionnées par une réprimande.
+165
+166
+
+RS 311.0
+Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP),
+en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+167 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
+depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+168 RS 312.0
+
+42
+
+831.40
+
+Loi fédérale
+
+d’une amende d’ordre de 4000 francs au plus.169 Les inobservations de peu de gravité pourront être sanctionnées par une réprimande.
 2 Les
 
 prononcés d’amendes pourront faire l’objet d’un recours conformément à
@@ -2841,9 +2874,9 @@ l’art. 74.
 
 Sixième partie:
 Etendue des prestations, dispositions d’ordre fiscal
-et dispositions spéciales164
-Titre premier: Etendue des prestations165
-Art. 79a166
+et dispositions spéciales170
+Titre premier: Etendue des prestations171
+Art. 79a172
 
 Rachat
 
@@ -2868,18 +2901,25 @@ b.
 
 au rachat des prestations réglementaires effectué ultérieurement.
 
-162
-163
+5 Les rachats effectués en cas de divorce en vertu de l’art. 22, al. 3, LFLP173 ne sont
 
-RS 312.0
+pas soumis à l’al. 2.
+
+169
+170
+171
+172
+173
+
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-164 Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de
+Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de
 stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
-165 Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de
+Nouvelle teneur selon le ch. I 10 de la LF du 19 mars 1999 sur le programme de
 stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
-166 Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
+Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
 en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
+RS 831.42
 
 43
 
@@ -2887,11 +2927,7 @@ en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-5 Les rachats effectués en cas de divorce en vertu de l’art. 22, al. 3, LFLP167 ne sont
-
-pas soumis à l’al. 2.
-
-Titre deuxième: Dispositions d’ordre fiscal en matière de prévoyance168
+Titre deuxième: Dispositions d’ordre fiscal en matière de prévoyance174
 Art. 80
 
 Institutions de prévoyance
@@ -2905,9 +2941,9 @@ affectés à des fins de prévoyance professionnelle, les institutions de prévo
 droit privé ou de droit public qui ont la personnalité juridique sont exonérées des
 impôts directs de la Confédération, des cantons et des communes, ainsi que d’impôts
 sur les successions et sur les donations perçus par les cantons et les communes.
-3 Les immeubles peuvent être frappés d’impôts fonciers, en particulier d’impôts im-
+3 Les immeubles peuvent être frappés d’impôts fonciers, en particulier d’impôts
 
-mobiliers sur la valeur brute de l’immeuble et de droits de mutation.
+immobiliers sur la valeur brute de l’immeuble et de droits de mutation.
 4 Les bénéfices provenant de l’aliénation d’immeubles peuvent être frappés de l’im-
 
 pôt général sur les bénéfices ou d’un impôt spécial sur les gains immobiliers. Les
@@ -2921,7 +2957,7 @@ Déduction des cotisations
 
 contributions destinées aux réserves de cotisations d’employeur de même que celles
 qui sont prévues à l’art. 65e sont considérées comme des charges d’exploitation en
-matière d’impôts directs perçus par la Confédération, les cantons et les communes.169
+matière d’impôts directs perçus par la Confédération, les cantons et les communes.175
 2 Les cotisations que les salariés et les indépendants versent à des institutions de
 
 prévoyance, conformément à la loi ou aux dispositions réglementaires, sont déductibles en matière d’impôts directs de la Confédération, des cantons et des communes.
@@ -2929,15 +2965,22 @@ prévoyance, conformément à la loi ou aux dispositions réglementaires, sont d
 
 certificat de salaire; les autres cotisations doivent être certifiées par l’institution de
 prévoyance.
+Art. 81a176
 
-167
-168
+Déduction des contributions des bénéficiaires de rente
 
-RS 831.42
+Les contributions des bénéficiaires de rente destinées à résorber un découvert au
+sens de l’art. 65d, al. 3, let. b, sont déductibles des impôts directs perçus par la
+Confédération, les cantons et les communes.
+
+174
+
 Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
 en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
-169 Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
+175 Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
+176 Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4635 4638; FF 2003 5835).
 
 44
 
@@ -2945,13 +2988,6 @@ en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
 
 Loi fédérale
 
-Art. 81a170
-
-Déduction des contributions des bénéficiaires de rente
-
-Les contributions des bénéficiaires de rente destinées à résorber un découvert au
-sens de l’art. 65d, al. 3, let. b, sont déductibles des impôts directs perçus par la
-Confédération, les cantons et les communes.
 Art. 82
 
 Traitement équivalent d’autres formes de prévoyance
@@ -2970,7 +3006,7 @@ Imposition des prestations
 Les prestations fournies par des institutions de prévoyance et selon des formes de
 prévoyance visées aux art. 80 et 82 sont entièrement imposables à titre de revenus en
 matière d’impôts directs de la Confédération, des cantons et des communes.
-Art. 83a171
+Art. 83a177
 
 Traitement fiscal de l’encouragement à la propriété du logement
 
@@ -2993,12 +3029,16 @@ al. 1 à 3.
 5 Les dispositions du présent article s’appliquent aux impôts directs de la Confédé-
 
 ration, des cantons et des communes.
+Art. 84
 
-170
+Prétentions de prévoyance
 
-Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4635 4638; FF 2003 5835).
-171 Introduit par le ch. I de la LF du 17 déc. 1993 sur l’encouragement à la propriété du
+Avant d’être devenues exigibles, les prétentions envers des institutions de prévoyance et d’autres formes de prévoyance visées aux art. 80 et 82 sont exonérées des
+impôts directs de la Confédération, des cantons et des communes.
+
+177
+
+Introduit par le ch. I de la LF du 17 déc. 1993 sur l’encouragement à la propriété du
 logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995
 (RO 1994 2372).
 
@@ -3008,14 +3048,7 @@ logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er ja
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Art. 84
-
-Prétentions de prévoyance
-
-Avant d’être devenues exigibles, les prétentions envers des institutions de prévoyance et d’autres formes de prévoyance visées aux art. 80 et 82 sont exonérées des
-impôts directs de la Confédération, des cantons et des communes.
-
-Titre troisième:172 Dispositions spéciales
+Titre troisième:178 Dispositions spéciales
 Art. 85
 
 Commission fédérale de la prévoyance professionnelle
@@ -3026,12 +3059,13 @@ nelle, qui compte 21 membres au plus. Elle se compose de représentants de la Co
 2 La commission donne son avis au Conseil fédéral sur l’application et le développe-
 
 ment de la prévoyance professionnelle.
-Art. 85a173
+Art. 85a179
 
 Traitement de données personnelles
 
 Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les
-données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne cette loi, notamment pour:
+données sensibles et les profils de la personnalité, qui leur sont nécessaires pour
+accomplir les tâches que leur assigne cette loi, notamment pour:
 a.
 
 calculer et percevoir les cotisations;
@@ -3053,7 +3087,7 @@ e.
 
 établir des statistiques.
 
-Art. 85b174
+Art. 85b180
 
 Consultation du dossier
 
@@ -3061,8 +3095,8 @@ Consultation du dossier
 
 rants sont sauvegardés:
 
-172
-173
+178
+179
 
 a.
 
@@ -3073,18 +3107,6 @@ b.
 les personnes ayant un droit ou une obligation découlant de la présente loi,
 pour les données qui leur sont nécessaires pour exercer ce droit ou remplir
 cette obligation;
-
-Anciennement titre deuxième.
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2689; FF 2000 219).
-174 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2689; FF 2000 219).
-
-46
-
-831.40
-
-Loi fédérale
 
 c.
 
@@ -3097,6 +3119,18 @@ les autorités habilitées à statuer sur les recours contre des décisions fond
 sur la présente loi, pour les données nécessaires à l’accomplissement de cette
 tâche;
 
+Anciennement titre deuxième.
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2689; FF 2000 219).
+180 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2689; FF 2000 219).
+
+46
+
+831.40
+
+Loi fédérale
+
 e.
 
 le tiers responsable et son assureur, pour les données qui leur sont nécessaires pour se déterminer sur une prétention récursoire de la prévoyance professionnelle.
@@ -3105,14 +3139,14 @@ le tiers responsable et son assureur, pour les données qui leur sont nécessair
 
 atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être
 tenue de désigner un médecin qui les lui communiquera.
-Art. 86175
+Art. 86181
 
 Obligation de garder le secret
 
 Les personnes qui participent à l’application de la présente loi, ainsi qu’au contrôle
 ou à la surveillance de son exécution, sont tenues de garder le secret à l’égard des
 tiers.
-Art. 86a176
+Art. 86a182
 
 Communication de données
 
@@ -3138,7 +3172,7 @@ sont nécessaires pour établir les faits en cas de crime ou de délit;
 d.
 
 aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite177;
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite183;
 
 e.
 
@@ -3149,21 +3183,6 @@ des lois fiscales.
 2 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées:
-
-175
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2689; FF 2000 219).
-176 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2689; FF 2000 219).
-177 RS 281.1
-
-47
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 a.
 
 à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
@@ -3174,16 +3193,30 @@ b.
 
 aux organes d’une autre assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
 
+181
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2689; FF 2000 219).
+182 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2689; FF 2000 219).
+183 RS 281.1
+
+47
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
 art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
-direct178 et aux dispositions cantonales correspondantes;
+direct184 et aux dispositions cantonales correspondantes;
 
 d.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale179;
+1992 sur la statistique fédérale185;
 
 e.
 
@@ -3193,7 +3226,7 @@ un crime.
 3 Des données peuvent également être communiquées à l’autorité fiscale compétente
 
 dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du
-13 octobre 1965 sur l’impôt anticipé180.
+13 octobre 1965 sur l’impôt anticipé186.
 4 Les données d’intérêt général qui se rapportent à l’application de la présente loi
 
 peuvent être publiées. L’anonymat des assurés doit être garanti.
@@ -3220,28 +3253,21 @@ personne concernée.
 
 fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
 particulièrement importants.
-
-178
-179
-180
-
-48
-
-RS 642.11
-RS 431.01
-RS 642.21
-
-831.40
-
-Loi fédérale
-
-Art. 86b181
+Art. 86b187
 
 Information des assurés
 
 1 L’institution de prévoyance renseigne chaque année ses assurés de manière adé-
 
 quate sur:
+
+184
+185
+186
+187
+
+48
+
 a.
 
 leurs droits aux prestations, le salaire coordonné, le taux de cotisation et
@@ -3255,11 +3281,23 @@ c.
 
 les membres de l’organe paritaire selon l’art. 51.
 
+RS 642.11
+RS 431.01
+RS 642.21
+Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 et depuis le 1er avril 2004 pour l’al. 2 (RO 2004 1677 1700;
+FF 2000 2495).
+
+831.40
+
+Loi fédérale
+
 2 Les assurés peuvent demander la remise des comptes annuels et du rapport annuel.
 
 L’institution de prévoyance doit en outre informer les assurés qui le demandent sur
 le rendement du capital, l’évolution du risque actuariel, les frais d’administration, les
-principes de calcul du capital de couverture, les provisions supplémentaires et le degré de couverture.
+principes de calcul du capital de couverture, les provisions supplémentaires et le
+degré de couverture.
 3 Les institutions de prévoyance collectives ou communes doivent informer l’organe
 paritaire, sur demande, des cotisations non transférées par l’employeur. L’institution
 de prévoyance doit informer d’office l’organe paritaire lorsque les cotisations
@@ -3267,7 +3305,7 @@ réglementaires n’ont pas été transférées dans les trois mois suivant le t
 d’échéance convenu.
 4 L’art. 75 est applicable.
 
-Art. 87182
+Art. 87188
 
 Entraide administrative
 
@@ -3300,14 +3338,14 @@ Prévoyance professionnelle dans l’agriculture
 
 Le Conseil fédéral peut charger les caisses cantonales de compensation de l’AVS de
 percevoir des cotisations et d’assumer d’autres tâches concernant la prévoyance professionnelle dans l’agriculture, moyennant rétribution.
+Art. 89189
 
-181
+188
 
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 et depuis le 1er avril 2004 pour l’al. 2 (RO 2004 1677 1700;
-FF 2000 2495).
-182 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2689; FF 2000 219).
+189 Abrogé par le ch. 10 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale,
+en vigueur depuis le 1er août 1993 (RS 431.01).
 
 49
 
@@ -3315,9 +3353,7 @@ FF 2000 2495).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Art. 89183
-
-Septième partie:184 Relations avec le droit européen
+Septième partie:190 Relations avec le droit européen
 Art. 89a
 
 Champ d’application
@@ -3330,7 +3366,7 @@ de l’un des Etats de la Communauté européenne, de même que pour les réfugi
 les apatrides qui résident en Suisse ou dans un Etat de la Communauté européenne,
 ainsi que pour les membres de la famille de ces personnes, les dispositions de
 l’accord du 21 juin 1999 entre la Communauté européenne et ses Etats membres,
-d’une part, et la Confédération suisse d’autre part, sur la libre circulation des personnes185 (ci-après: l’accord sur la libre circulation des personnes) relatives à la
+d’une part, et la Confédération suisse d’autre part, sur la libre circulation des personnes191 (ci-après: l’accord sur la libre circulation des personnes) relatives à la
 coordination des régimes de sécurité sociale sont applicables aux prestations comprises dans le champ d’application de la présente loi.
 2 Pour les travailleurs salariés et les indépendants qui sont ou qui ont été soumis à la
 
@@ -3340,7 +3376,7 @@ de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou a
 en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi
 que pour les membres de la famille des ces personnes, les dispositions de l’accord du
 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association
-européenne de libre-échange186 (ci-après: la convention AELE révisée) relatives à la
+européenne de libre-échange192 (ci-après: la convention AELE révisée) relatives à la
 coordination des régimes de sécurité sociale sont applicables aux prestations comprises dans le champ d’application de la présente loi.
 Art. 89b
 
@@ -3349,19 +3385,21 @@ Egalité de traitement
 1 Les personnes qui résident en Suisse ou dans l’un des Etats membres de la Com-
 
 munauté européenne et qui sont visées par l’art. 89a, al. 1, ont, pour autant que
-l’accord sur la libre circulation des personnes187 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+l’accord sur la libre circulation des personnes193 n’en dispose pas autrement, les
+mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+2 Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et
 
-183
-184
+qui sont visées par l’art. 89a, al. 2, ont, pour autant que la convention AELE révisée194 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 
-185
-186
-187
+190
+
+191
+192
+193
+194
 
 50
 
-Abrogé par le ch. 10 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale,
-en vigueur depuis le 1er août 1993 (RS 431.01).
 Introduite par le ch. I 7 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
 des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I de la LF du
@@ -3370,14 +3408,12 @@ FF 2000 2495).
 RS 0.142.112.681
 RS 0.632.31
 RS 0.142.112.681
+RS 0.632.31
 
 831.40
 
 Loi fédérale
 
-2 Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et
-
-qui sont visées par l’art. 89a, al. 2, ont, pour autant que la convention AELE révisée188 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 Art. 89c
 
 Interdiction des clauses de résidence
@@ -3385,12 +3421,12 @@ Interdiction des clauses de résidence
 Le droit aux prestations en espèces fondé sur la présente loi ne peut:
 a.
 
-dans la mesure où l’accord sur la libre circulation des personnes189 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au
+dans la mesure où l’accord sur la libre circulation des personnes195 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au
 motif que l’ayant droit réside dans un Etat membre de la Communauté européenne;
 
 b.
 
-dans la mesure où la convention AELE révisée190 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant
+dans la mesure où la convention AELE révisée196 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant
 droit réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
 
 Art. 89d
@@ -3400,7 +3436,7 @@ Calcul des prestations
 Les prestations dues en application de la présente loi sont calculées exclusivement
 selon les dispositions de celle-ci.
 
-Huitième partie:191 Dispositions finales
+Huitième partie:197 Dispositions finales
 Titre premier: Modification de lois fédérales
 Art. 90
 Le droit fédéral en vigueur est modifié selon les dispositions reproduites en annexe;
@@ -3413,13 +3449,18 @@ Garantie des droits acquis
 
 La présente loi ne porte pas atteinte aux droits acquis par les assurés avant son entrée
 en vigueur.
+Art. 92
 
-188
-189
-190
-191
+Fondations de prévoyance existantes
 
-RS 0.632.31
+Les fondations de prévoyance existant au moment de l’entrée en vigueur de la loi
+sont tenues, sur demande de la moitié au moins des membres du conseil de fondation, de participer à l’application du régime de l’assurance obligatoire, soit en se faisant inscrire dans le registre de la prévoyance professionnelle, soit en transférant leur
+fortune à une institution de prévoyance enregistrée.
+
+195
+196
+197
+
 RS 0.142.112.681
 RS 0.632.31
 Anciennement Septième partie.
@@ -3428,16 +3469,9 @@ Anciennement Septième partie.
 
 831.40
 
-Art. 92
+Art. 93
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Fondations de prévoyance existantes
-
-Les fondations de prévoyance existant au moment de l’entrée en vigueur de la loi
-sont tenues, sur demande de la moitié au moins des membres du conseil de fondation, de participer à l’application du régime de l’assurance obligatoire, soit en se faisant inscrire dans le registre de la prévoyance professionnelle, soit en transférant leur
-fortune à une institution de prévoyance enregistrée.
-Art. 93
 
 Enregistrement provisoire des institutions de prévoyance
 
@@ -3488,13 +3522,22 @@ Assurance facultative des indépendants
 Une réserve pour raison de santé selon l’art. 45, al. 1, n’est pas admissible s’il s’agit
 d’un indépendant qui se fait assurer à titre facultatif moins d’une année après
 l’entrée en vigueur de la loi.
-Art. 96a192
+Art. 96a198
 
 Rentes fondées sur l’ancien droit
 
 Les présentes dispositions ne s’appliquent pas aux rentes vieillesse, survivants et
 invalidité fondées sur un droit antérieur à l’entrée en vigueur de l’art. 79a.
-192
+
+Titre troisième: Exécution et entrée en vigueur
+Art. 97
+
+Exécution
+
+1 Le Conseil fédéral surveille l’application de la présente loi et prend les mesures
+
+propres à assurer la mise en oeuvre de la prévoyance professionnelle.
+198
 
 52
 
@@ -3505,26 +3548,17 @@ en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
 
 Loi fédérale
 
-Titre troisième: Exécution et entrée en vigueur
-Art. 97
-
-Exécution
-
-1 Le Conseil fédéral surveille l’application de la présente loi et prend les mesures
-
-propres à assurer la mise en oeuvre de la prévoyance professionnelle.
 1bis Le Conseil fédéral édicte des prescriptions sur la mise en œuvre de relevés et sur
-
 la publication des informations servant au contrôle de l’application et à l’analyse des
 effets de cette loi. Ces relevés et informations portent notamment sur l’organisation
 et le financement des institutions de prévoyance, sur les prestations et leurs bénéficiaires ainsi que sur la contribution de la prévoyance professionnelle au maintien du
-niveau de vie antérieur.193
+niveau de vie antérieur.199
 2 Les cantons édicteront les dispositions d’exécution. Jusqu’à l’adoption de ces dis-
 
 positions, les gouvernements cantonaux peuvent établir une réglementation provisoire.
 3 Les dispositions cantonales d’exécution sont communiquées au Département fédé-
 
-ral de l’intérieur.194
+ral de l’intérieur.200
 Art. 98
 
 Entrée en vigueur
@@ -3550,13 +3584,20 @@ b.
 commencent à courir ou deviennent exigibles dans un délai de quinze ans à
 compter de l’entrée en vigueur de l’art. 83 et résultent de mesures de prévoyance prises antérieurement à l’entrée en vigueur.
 
-193
+Date de l’entrée en vigueur:201 1er janvier 1985
+Art. 54, 55, 61, 63, 64 et 97: 1er juillet 1983
+Art. 48 et 93: 1er janvier 1984
+Art. 60: 1er juillet 1984
+Art. 81, al. 2 et 3, 82 et 83: 1er janvier 1987
+
+199
 
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-194 Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation
+200 Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation
 d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
+201 Art. 1 de l’O du 29 juin 1983 (RS 831.401)
 
 53
 
@@ -3564,25 +3605,23 @@ d’actes législatifs des cantons par la Confédération, en vigueur depuis le 
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Date de l’entrée en vigueur:195 1er janvier 1985
-Art. 54, 55, 61, 63, 64 et 97: 1er juillet 1983
-Art. 48 et 93: 1er janvier 1984
-Art. 60: 1er juillet 1984
-Art. 81, al. 2 et 3, 82 et 83: 1er janvier 1987
-
-Dispositions finales de la modification du 21 juin 1996196
+Dispositions transitoires de la modification du 21 juin 1996202
 1 Le fonds de garantie verse les prestations prévues à l’art. 56, al. 1, let. c, dues par
 
 des institutions de prévoyance devenues insolvables, pour autant que la procédure de
-liquidation ne soit pas encore exécutoire au moment de l’entrée en vigueur de la modification de la loi. Il verse en outre les prestations selon l’art. 56, al. 1, let. c, en corrélation avec l’art. 56, al. 3197, lorsque l’insolvabilité résulte d’une procédure de faillite ou d’une procédure analogue introduite contre l’employeur après l’entrée en vigueur de la modification de la loi.
+liquidation ne soit pas encore exécutoire au moment de l’entrée en vigueur de la
+modification de la loi. Il verse en outre les prestations selon l’art. 56, al. 1, let. c, en
+corrélation avec l’art. 56, al. 3203, lorsque l’insolvabilité résulte d’une procédure de
+faillite ou d’une procédure analogue introduite contre l’employeur après l’entrée en
+vigueur de la modification de la loi.
 2 Le fonds de garantie dédommage l’institution supplétive des coûts qu’il lui revient
 
 d’assumer à compter du 1er janvier 1995 au titre des obligations qui lui incombent en
 vertu de l’art. 60, al. 2, lorsqu’un tel dédommagement n’est pas effectué par d’autres
 sources.
 
-Dispositions finales de la modification du 3 octobre 2003
-(1re révision LPP)198
+Dispositions transitoires de la modification du 3 octobre 2003
+(1re révision LPP)204
 a. Rentes de vieillesse, de survivants et d’invalidité en cours
 1 Le
 
@@ -3604,27 +3643,16 @@ b. Taux de conversion minimal
 d’âge qui vont atteindre l’âge ordinaire de la retraite dans les dix années suivant
 l’entrée en vigueur de la présente modification. Il abaissera le taux de conversion
 jusqu’à 6,8 % dans ce même laps de temps.
-
-195
-196
-197
-198
-
-54
-
-Art. 1 de l’O du 29 juin 1983 (RS 831.401)
-RO 1996 3067; FF 1996 I 516 533
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-RO 2004 1677; FF 2000 2495
-
-831.40
-
-Loi fédérale
-
 2 Tant que l’âge ordinaire de la retraite sera différent pour les hommes et les fem-
 
 mes, le taux de conversion minimal pourra être également différent par classe d’âge.
 3 S’agissant de la rente d’invalidité, le Conseil fédéral fixe:
+
+202
+203
+204
+
+54
 
 a.
 
@@ -3635,9 +3663,17 @@ b.
 
 le taux de conversion minimal applicable.
 
+RO 1996 3067; FF 1996 I 516 533
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+RO 2004 1677; FF 2000 2495
+
+831.40
+
+Loi fédérale
+
 c. Bonifications de vieillesse
 Pour le calcul des bonifications de vieillesse, le taux de 18 % est applicable aux âges
-suivants de la retraite des femmes:
+suivants de la retraite des femmes205:
 Années dès l’entrée en vigueur
 
 Age de la retraite des femmes
@@ -3652,7 +3688,7 @@ moins de 2 ans
 
 d. Défaut de couverture
 Le fonds de garantie couvre, dans les cinq ans suivant l’entrée en vigueur de la présente modification, le défaut de couverture des institutions de prévoyance selon
-l’art. 1, al. 2, LFLP199 dû à l’application de la présente modification et qui ne peut
+l’art. 1, al. 2, LFLP206 dû à l’application de la présente modification et qui ne peut
 être couvert d’une autre manière en raison de la structure financière particulière de
 l’institution de prévoyance.
 e. Coordination avec la 11e révision de l’AVS
@@ -3667,15 +3703,21 @@ tion sont régies par l’ancien droit.
 2 Pendant une période de deux ans dès l’entrée en vigueur de la présente modifica-
 
 tion les rentes d’invalidité seront fondées sur le droit en vigueur selon l’art. 24 dans
-sa version du 25 juin 1982200.
+sa version du 25 juin 1982207.
 3 Si le degré d’invalidité diminue lors de la révision d’une rente en cours, celle-ci est
 
 prise en considération selon l’ancien droit.
-199
-200
+4 Les trois quarts de rente d’invalidité seront introduits seulement après l’entrée en
 
-RS 831.42
-RO 1983 797
+vigueur de la 4e révision du 21 mars 2003 de la LAI208.
+
+205
+
+Actuellement «64 ans» (art. 62a al. 2 let. b de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 18 août 2004 RS 831.441.1).
+206 RS 831.42
+207 RO 1983 797
+208 RS 831.20
 
 55
 
@@ -3683,20 +3725,13 @@ RO 1983 797
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-4 Les trois quarts de rente d’invalidité seront introduits seulement après l’entrée en
-
-vigueur de la 4e révision du 21 mars 2003 de la LAI201.
 5 Les rentes nées après un délai de deux ans dès l’entrée en vigueur de cette modifi-
 
 cation et qui sont encore des rentes entières sur la base de l’al. 4 seront transformées
 en trois quarts de rente lors de l’entrée en vigueur de la 4e révision de la LAI, s’il y a
 aussi transformation en trois quarts de rente dans l’assurance-invalidité.
 
-201
-
 56
-
-RS 831.20
 
 Loi fédérale
 
@@ -3705,34 +3740,34 @@ Loi fédérale
 Annexe
 
 Modification du droit fédéral
-1. Code civil suisse202
-Art. 89bis, al. 4 et 6203
+1. Code civil suisse209
+Art. 89bis, al. 4 et 6210
 ...
 
-2. Code des obligations204
+2. Code des obligations211
 Art. 331, al. 3
 ...
-Art. 331a, al. 3bis205
+Art. 331a, al. 3bis 212
 ...
-Art. 331b, al. 3bis206
+Art. 331b, al. 3bis 213
 ...
-Art. 331c, al. 1207
+Art. 331c, al. 1214
 ...
 Art. 339d, al. 1
 ...
-Art. 342, al. 1, let. a208
+Art. 342, al. 1, let. a215
 ...
 
-202
-203
-204
-205
-206
-207
-208
+209
+210
+211
+212
+213
+214
+215
 
 RS 210
-L'al. 4 est abrogé et l'al. 6 a actuellement une nouvelle teneur.
+L’al. 4 est abrogé et l’al. 6 a actuellement une nouvelle teneur.
 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 Cet article a actuellement une nouvelle teneur.
 Cet article a actuellement une nouvelle teneur.
@@ -3745,18 +3780,18 @@ Cet article a actuellement une nouvelle teneur.
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-3. Loi fédérale du 2 avril 1908 sur le contrat d’assurance209
+3. Loi fédérale du 2 avril 1908 sur le contrat d’assurance216
 Art. 46, al. 1
 ...
 
 4. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
-la faillite210
-Art. 92, ch. 13211
+la faillite217
+Art. 92, ch. 13218
 ...
 
 5. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants212
-Art. 43quinquies213
+survivants219
+Art. 43quinquies 220
 Abrogé
 Art. 49
 Les termes «institutions d’assurance reconnues» sont supprimés.
@@ -3767,11 +3802,11 @@ Abrogés
 Art. 109, al. 1
 Le terme ((reconnues»est supprimé.
 
-209
-210
-211
-212
-213
+216
+217
+218
+219
+220
 
 58
 
@@ -3785,25 +3820,25 @@ Loi fédérale
 
 831.40
 
-6. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité214
-Art. 68215
+6. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité221
+Art. 68222
 Abrogé
 
 7. Loi fédérale du 19 mars 1965 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité216
-Art. 3, al. 4, let. d217
+à l’assurance-vieillesse, survivants et invalidité223
+Art. 3, al. 4, let. d224
 ...
 
-8. Loi fédérale du 20 mars 1981 sur l’assurance-accidents218
-Art. 40219
+8. Loi fédérale du 20 mars 1981 sur l’assurance-accidents225
+Art. 40226
 ...
 
-214
-215
-216
-217
-218
-219
+221
+222
+223
+224
+225
+226
 
 RS 831.20
 Cet article a actuellement une nouvelle teneur.
