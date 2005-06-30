@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20050201-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° febbraio 2005)
+del 9 dicembre 1997 (Stato 14 giugno 2005)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -69,7 +69,7 @@ Prescrizioni tecniche e amministrative relative alla qualità del servizio unive
 
 3.
 
-Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (6a edizione)
+Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (7a edizione)
 
 4.
 
@@ -97,8 +97,8 @@ servizio pubblico di telefonia vocale (1a edizione)
 
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
 RS. È ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44,
-casella postale, 2501 Bienne (RU 2001 3130, 2002 2673 4226, 2003 3246 4769, 2005
-673).
+casella postale, 2501 Bienne (RU 2001 3130, 2002 2673 4226, 2003 3246 4769,
+2005 673 2327).
 
 Servizi di telecomunicazione e elementi d’indirizzo
 
@@ -167,9 +167,9 @@ di nomi di dominio di secondo livello che dipendono dal dominio «.ch»
 
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
 non è pubblicato né nella RU né nella RS. È ottenibile presso l’Ufficio federale delle
-comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne (vedi RU 1999 600 2470
-3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246,
-2004 1031, 2005 673).
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne
+(vedi RU 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
+2002 2673, 2003 276 368 3246, 2004 1031, 2005 673).
 Approvato dalla Commissione federale delle comunicazioni il 20 ago. 2003.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
