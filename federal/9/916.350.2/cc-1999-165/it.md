@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050501-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore lattiero1
 916.350.2
 
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 7 dicembre 1998 (Stato 28 dicembre 2004)
+del 7 dicembre 1998 (Stato 28 giugno 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2,
@@ -237,14 +237,16 @@ Art. 8
 
 Aiuto per il latte scremato somministrato agli animali
 
-La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
+La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella
+propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
 Art. 8a14
 
 Aiuto per il latte intero in polvere e per il latte condensato
 
 1 La Confederazione versa un aiuto per il latte intero in polvere indigeno trasformato
 
-nella propria azienda, se si rinuncia all’importazione all’aliquota di dazio dei contingenti. L’aiuto è versato anche quando il latte intero in polvere è prodotto nella propria azienda con latte indigeno.
+nella propria azienda, se si rinuncia all’importazione all’aliquota di dazio dei contingenti. L’aiuto è versato anche quando il latte intero in polvere è prodotto nella
+propria azienda con latte indigeno.
 2 L’aiuto è stabilito per ogni chilogrammo netto di latte intero in polvere con un
 
 contenuto in grasso di latte del 26 per cento.
@@ -297,8 +299,8 @@ Versamento
 a.
 
 formaggio delle voci di tariffa 0406.10, 0406.20, 0406.30, ex 0406.40 e
-0406.90 della legge sulla tariffa delle dogane15, esportato in Paesi non
-aderenti all’UE;
+0406.90 della legge del 9 ottobre 198615 sulla tariffa delle dogane, esportato
+in Paesi non aderenti all’UE;
 
 b.
 
@@ -336,12 +338,15 @@ silmente al servizio d’amministrazione.
 2 Prima della presentazione di una domanda di aiuti all’esportazione per altri latticini
 
 non considerati formaggio dev’essere presentata presso l’Ufficio federale dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione dell’equivalente composizione e della voce di tariffa.
-3 L’Ufficio federale calcola l’aiuto all’esportazione per ogni chilogrammo di pro-
+3 L’Ufficio
 
-dotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1 lettera b e 3.
+federale calcola l’aiuto all’esportazione per ogni chilogrammo di
+prodotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1
+lettera b e 3.
+
 15
 
-RS 632.10 allegato
+RS 632.10 all.
 
 5
 
@@ -538,7 +543,12 @@ Art. 22
 
 Esecuzione
 
-L’Ufficio federale esegue la presente ordinanza.
+1 L’Ufficio federale esegue la presente ordinanza.
+2 L’Ufficio federale esegue controlli a campione e apre un’inchiesta se vi è sospetto
+
+di infrazione.23
+3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.24
+
 Art. 23
 
 Entrata in vigore
@@ -549,6 +559,8 @@ Entrata in vigore
 20
 21
 22
+23
+24
 
 8
 
@@ -557,12 +569,14 @@ Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 406).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2545).
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2545).
 
 916.350.2
 
 Sostegno del prezzo del latte
 
-Allegato 123
+Allegato 125
 (art. 7 cpv. 4)
 
 Requisiti di qualità per il latte scremato in polvere
@@ -578,7 +592,7 @@ pH
 Solubilità
 Controllo filtro
 
-23
+25
 
 Requisito
 
@@ -608,7 +622,7 @@ Originario Allegato.
 
 Commercio
 
-Allegato 224
+Allegato 226
 (art. 2 cpv. 2)
 
 Coefficienti di conversione per i supplementi a favore del latte
@@ -654,7 +668,7 @@ Coefficiente
 1.003
 1.000
 
-24
+26
 
 10
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050501-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine du lait
 916.350.2
 
 (Ordonnance sur le soutien du prix du lait, OSL)1
-du 7 décembre 1998 (Etat le 28 décembre 2004)
+du 7 décembre 1998 (Etat le 28 juin 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 40, al. 2, 41, al. 3, 43, al. 1, et 177 de la loi du
@@ -566,7 +566,12 @@ Art. 22
 
 Exécution
 
-L’office est chargé de l’exécution de la présente ordonnance.
+1 L’office est chargé de l’exécution de la présente ordonnance.
+2 L’office effectue des contrôles par sondage et ouvre une enquête s’il soupçonne
+
+des infractions.23
+3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.24
+
 Art. 23
 
 Entrée en vigueur et durée de validité
@@ -576,18 +581,22 @@ Entrée en vigueur et durée de validité
 
 21
 22
+23
+24
 
 8
 
 Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
+Introduit par le ch. I de l'O du 10 juin 2005 (RO 2005 2545).
+Introduit par le ch. I de l'O du 10 juin 2005 (RO 2005 2545).
 
 916.350.2
 
 Soutien du prix du lait
 
-Annexe 123
+Annexe 125
 (art. 7, al. 4)
 
 Exigences qualitatives pour la poudre de lait écrémé servant
@@ -603,7 +612,7 @@ pH
 Solubilité
 Epreuve de filtration
 
-23
+25
 
 Exigence
 
@@ -633,7 +642,7 @@ Anciennement Annexe.
 
 Agriculture
 
-Annexe 224
+Annexe 226
 (art. 2, al. 2)
 
 Facteurs de conversion servant au calcul des suppléments
@@ -679,7 +688,7 @@ Facteur
 1.003
 1.000
 
-24
+26
 
 10
 
