@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050501-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.2
 
 (Milchpreisstützungsverordnung, MSV)
-vom 7. Dezember 1998 (Stand am 28. Dezember 2004)
+vom 7. Dezember 1998 (Stand am 28. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 40 Absatz 2,
@@ -340,7 +340,7 @@ einzureichen.
 
 15
 
-SR 632.10; Anhang
+SR 632.10 Anhang
 
 5
 
@@ -539,7 +539,13 @@ Art. 22
 
 Vollzug
 
-Das Bundesamt vollzieht diese Verordnung.
+1 Das Bundesamt vollzieht diese Verordnung.
+2 Das Bundesamt führt stichprobenweise Kontrollen durch und eröffnet bei Verdacht
+
+auf Widerhandlungen eine Untersuchung.23
+3 Das Bundesamt erlässt die Verwaltungsmassnahmen nach den Artikeln 169–171
+
+LwG. 24
 Art. 23
 
 Inkrafttreten und Geltungsdauer
@@ -550,6 +556,8 @@ Inkrafttreten und Geltungsdauer
 20
 21
 22
+23
+24
 
 8
 
@@ -558,6 +566,8 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5491).
+Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 2545).
+Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 2545).
 
 916.350.2
 
@@ -605,7 +615,7 @@ ml
 
 Handel
 
-Anhang 223
+Anhang 225
 (Art. 2 Abs. 2)
 
 Umrechnungsfaktoren für die Zulagen für Milch, die mittels
@@ -649,7 +659,7 @@ Faktor
 1.003
 1.000
 
-23
+25
 
 10
 
