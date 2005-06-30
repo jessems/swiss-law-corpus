@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères"
 lang: "fr"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20000901-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ au Département fédéral des affaires étrangères
 
 235.2
 
-du 24 mars 2000 (Etat le 2 août 2000)
+du 24 mars 2000 (Etat le 12 juillet 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. e et g, de la Constitution fédérale1,
 vu le message du Conseil fédéral du 25 août 19992,
 arrête:
-
 Art. 1
 
 Objet
@@ -37,14 +36,16 @@ Actions de maintien de la paix et de bons offices
 nes participant à des actions de maintien de la paix et de bons offices, à des fins de
 planification et d’organisation des engagements dans le cadre de ces actions.
 2 Ces fichiers peuvent contenir des données sensibles sous forme d’indications sur la
+
 santé et des profils de la personnalité sous forme d’appréciations. Des données sur
 l’appartenance religieuse peuvent également être traitées si, exceptionnellement, elles sont nécessaires pour un engagement spécifique.
-3 Pour assurer une gestion coordonnée du personnel, les unités administratives investies des compétences opérationnelles en matière d’engagement de personnel dans
+3 Pour assurer une gestion coordonnée du personnel, les unités administratives in-
+
+vesties des compétences opérationnelles en matière d’engagement de personnel dans
 des actions de maintien de la paix et de bons offices peuvent échanger les données
 visées dans le présent article, à l’exception des données sur la santé. Ces dernières
-peuvent être communiquées au service médical ou à l’Office fédéral de l’assurance
-militaire si elles leur sont nécessaires pour accomplir leurs tâches légales.
-
+peuvent être communiquées au service médical ou à l’assurance militaire3 si elles
+leur sont nécessaires pour accomplir leurs tâches légales.
 Art. 3
 
 Famille du personnel du département
@@ -53,14 +54,15 @@ Famille du personnel du département
 
 gnée de membres de sa famille, et afin d’évaluer les risques que comporte leur situation personnelle, les services du personnel du département peuvent traiter des
 données relatives aux membres de sa famille.
-2 Ces services peuvent traiter des données sur l’identité, la formation et la nationalité
-du conjoint. Lorsque cela est nécessaire pour une affectation spécifique, ils peuvent
-
 RO 2000 1915
 1
 RS 101
 2
 FF 1999 8381
+3
+Nouvelle expression selon le ch. II al. 1 let. a de la LF du 18 mars 2005 sur le transfert à
+la CNA de la gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005
+(RO 2005 2881 2883; FF 2004 2659).
 
 1
 
@@ -68,26 +70,30 @@ FF 1999 8381
 
 Protection des données
 
+2 Ces services peuvent traiter des données sur l’identité, la formation et la nationalité
+
+du conjoint. Lorsque cela est nécessaire pour une affectation spécifique, ils peuvent
 également traiter des données sur sa santé, et exceptionnellement, des données sur
 son appartenance religieuse et son activité professionnelle.
 3 Lorsque cela est nécessaire pour une affectation spécifique, ils peuvent également
+
 traiter des données sur la santé et, exceptionnellement, sur l’appartenance religieuse
 des autres membres de la famille.
 4 Les données traitées en vertu du présent article ne peuvent être communiquées à
+
 des tiers, à l’exception des données sur la santé. Ces dernières peuvent être transmises à l’assureur maladie du département si elles lui sont nécessaires pour le paiement des frais médicaux. Les données sur la santé sont conservées dans un dossier
 spécial.
-
 Art. 4
 
 Personnes à l’étranger
 
-1 Les représentations diplomatiques et consulaires suisses à l’étranger
+1 Les représentations diplomatiques et consulaires suisses à l’étranger (représenta-
 
-(représentations) tiennent, pour l’accomplissement des tâches relevant de leurs compétences
+tions) tiennent, pour l’accomplissement des tâches relevant de leurs compétences
 consulaires, un rôle d’immatriculation contenant des données sur les personnes immatriculées auprès de la représentation, sur leurs conjoints et sur leurs enfants.
 2 Les représentations et les services compétents du département traitent en outre des
-données:
 
+données:
 a.
 
 sur les Suisses de l’étranger et sur les Suisses séjournant temporairement à
@@ -111,9 +117,9 @@ des données sensibles portant sur les mesures d’aide sociale et les poursuite
 ou sanctions pénales et administratives.
 
 4 Les représentations et les services compétents du département sont autorisés à
+
 échanger sous forme électronique les données visées à l’al. 3 lorsque les besoins du
 service l’exigent.
-
 Art. 5
 
 Obligations de droit public international de la Suisse
@@ -122,20 +128,19 @@ Obligations de droit public international de la Suisse
 
 internationales à Genève gèrent, pour l’accomplissement des obligations de droit
 international public de la Suisse, des fichiers électroniques concernant:
+a.
 
 2
 
-a.
-
 les membres des représentations diplomatiques et consulaires en Suisse;
-
-b.
-
-les membres des missions permanentes auprès des organisations internationales en Suisse;
 
 Traitement des données personnelles au DFAE
 
 235.2
+
+b.
+
+les membres des missions permanentes auprès des organisations internationales en Suisse;
 
 c.
 
@@ -182,6 +187,7 @@ partement peuvent traiter manuellement des données sensibles, portant en partic
 sur les mesures d’aide sociale et les poursuites ou sanctions pénales et administratives, pour remplir les obligations et les tâches visées aux al. 1 et 2 et pour contribuer
 à régler des litiges dans lesquels sont impliquées les personnes ou les organes mentionnés à l’al. 1.
 4 Les données personnelles nécessaires à l’établissement des cartes de légitimation et
+
 une photographie de la personne concernée peuvent être transmises sous forme
 électronique à l’entreprise qui produit les cartes de légitimation.
 5 Les données sensibles peuvent être communiquées aux autres autorités administra-
@@ -218,11 +224,9 @@ e.
 f.
 
 à l’archivage et à la destruction des données.
-
 3
 
 235.2
-
 Art. 7
 
 Protection des données
@@ -231,12 +235,12 @@ Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur en même temps que la loi fédérale du 24 mars 2000 sur la
-création et l’adaptation de bases légales concernant le traitement de données personnelles3.
 
-Date de l'entrée en vigueur: 1er septembre 20004
+création et l’adaptation de bases légales concernant le traitement de données personnelles4.
+Date de l’entrée en vigueur: 1er septembre 20005
 
-3
 4
+5
 
 4
 
@@ -250,29 +254,26 @@ Traitement des données personnelles au DFAE
 Annexe
 
 Modification du droit en vigueur
-1. Loi fédérale du 19 mars 1976 sur la coopération au développement et
-l’aide humanitaire internationales5
+1. Loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide
+humanitaire internationales6
 Préambule
 Art. 13a
 ...
-
-2. Loi fédérale du 21 mars 1973 sur l’assistance des Suisses de
-l’étranger 6
+2. Loi fédérale du 21 mars 1973 sur l’assistance des Suisses de l’étranger 7
 Préambule
 ...
 Art. 17a
 ...
-
-3. Arrêté fédéral du 24 mars 1995 concernant la coopération avec les
-Etats d’Europe de l’Est 7
+3. Arrêté fédéral du 24 mars 1995 concernant la coopération avec les Etats
+d’Europe de l’Est 8
 Préambule
 ...
 Art. 15a
 ...
 
-5
 6
 7
+8
 
 RS 974.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 852.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.

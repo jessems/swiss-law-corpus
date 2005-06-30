@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20000901-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ in seno al Dipartimento federale degli affari esteri
 
 235.2
 
-del 24 marzo 2000 (Stato 2 agosto 2000)
+del 24 marzo 2000 (Stato 12 luglio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettere e, g della Costituzione federale1;
 visto il messaggio del Consiglio federale del 25 agosto 19992,
 decreta:
-
 Art. 1
 
 Oggetto
@@ -39,13 +38,16 @@ nimento della pace e di buoni uffici, i servizi competenti del Dipartimento poss
 gestire collezioni di dati riguardanti le persone che prendono parte a tali missioni.
 2 Le collezioni di dati possono contenere dati personali degni di particolare prote-
 
-zione relativi alla salute e profili della personalità sotto forma di valutazioni. Se necessari in via eccezionale per una determinata missione, possono essere trattati anche dati relativi all’appartenenza religiosa.
+zione relativi alla salute e profili della personalità sotto forma di valutazioni. Se
+necessari in via eccezionale per una determinata missione, possono essere trattati
+anche dati relativi all’appartenenza religiosa.
 3 I dati di cui nel presente articolo, eccettuati quelli relativi alla salute, possono es-
 
 sere comunicati, allo scopo di coordinare la gestione del personale, ad altre unità
 amministrative competenti a livello operativo per l’impiego di personale per azioni
-di mantenimento della pace e di buoni uffici. Al servizio medico o all’Ufficio federale dell’assicurazione militare possono essere comunicati i dati relativi alla salute
-necessari per adempiere i loro compiti legali.
+di mantenimento della pace e di buoni uffici. Al servizio medico o all’assicurazione
+militare3 possono essere comunicati i dati relativi alla salute necessari per adempiere
+i loro compiti legali.
 Art. 3
 
 Familiari del personale del Dipartimento
@@ -54,14 +56,15 @@ Familiari del personale del Dipartimento
 
 gnata dai familiari e di stimare i rischi legati alla situazione personale, i servizi del
 personale del Dipartimento possono trattare dati relativi ai familiari.
-2 Per quanto concerne i coniugi, possono trattare dati relativi a generalità, forma-
-
-zione e cittadinanza. Se necessario per una determinata missione, i dati possono
 RU 2000 1915
 1
 RS 101
 2
 FF 1999 7979
+3
+Nuova espr. giusta in n. II cpv. 1 lett. a della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
+2883; FF 2004 2493).
 
 1
 
@@ -69,27 +72,33 @@ FF 1999 7979
 
 Protezione dei dati
 
-comprendere anche informazioni relative alla salute e, in via eccezionale,
-all’appartenenza religiosa e all’attività professionale.
-3 Per quanto concerne gli altri familiari, possono trattare, se necessario per una de-
+2 Per quanto concerne i coniugi, possono trattare dati relativi a generalità, forma-
 
-terminata missione, dati relativi alla salute e, in via eccezionale, all’appartenenza
+zione e cittadinanza. Se necessario per una determinata missione, i dati possono
+comprendere anche informazioni relative alla salute e, in via eccezionale, all’appartenenza religiosa e all’attività professionale.
+3 Per quanto concerne gli altri familiari, possono trattare, se necessario per una
+
+determinata missione, dati relativi alla salute e, in via eccezionale, all’appartenenza
 religiosa.
-4 I dati di cui al presente articolo non sono comunicati a terzi, eccettuati i dati relativi alla salute. Questi possono essere trasmessi all’assicuratore malattie del Dipartimento se è necessario ai fini del pagamento delle spese di trattamento. Sono conservati in incarti speciali.
+4 I dati di cui al presente articolo non sono comunicati a terzi, eccettuati i dati rela-
 
+tivi alla salute. Questi possono essere trasmessi all’assicuratore malattie del Dipartimento se è necessario ai fini del pagamento delle spese di trattamento. Sono
+conservati in incarti speciali.
 Art. 4
 
 Persone all’estero
 
 1 Le rappresentanze diplomatiche e consolari svizzere all’estero (rappresentanze)
 
-gestiscono, allo scopo di adempiere i compiti consolari, un registro d’immatricolazione con i dati delle persone immatricolate presso la rappresentanza, dei loro coniugi e dei loro figli.
+gestiscono, allo scopo di adempiere i compiti consolari, un registro d’immatricolazione con i dati delle persone immatricolate presso la rappresentanza, dei loro
+coniugi e dei loro figli.
 2 Le rappresentanze e i servizi competenti del Dipartimento trattano inoltre i dati
-riguardanti:
 
+riguardanti:
 a.
 
-gli Svizzeri all’estero e gli Svizzeri che soggiornano temporaneamente all’estero, eventualmente i loro coniugi e i loro figli, nell’ambito della tutela
+gli Svizzeri all’estero e gli Svizzeri che soggiornano temporaneamente
+all’estero, eventualmente i loro coniugi e i loro figli, nell’ambito della tutela
 degli interessi privati svizzeri;
 
 b.
@@ -110,9 +119,9 @@ i dati personali degni di particolare protezione relativi a misure di assistenza
 sociale e a perseguimenti e sanzioni amministrativi e penali.
 
 4 Le rappresentanze e i servizi competenti del Dipartimento possono trasmettersi i
+
 dati di cui al capoverso 3 in forma elettronica, per quanto necessario per adempiere i
 loro compiti.
-
 Art. 5
 
 Obblighi di diritto internazionale della Svizzera
@@ -133,18 +142,18 @@ b.
 i membri delle missioni permanenti presso le organizzazioni internazionali
 in Svizzera;
 
-c.
-
-i membri delle delegazioni permanenti di organizzazioni internazionali
-presso le organizzazioni internazionali in Svizzera;
-
 Trattamento di dati personali in seno al DFAE
 
 235.2
 
+c.
+
+i membri delle delegazioni permanenti di organizzazioni internazionali presso le organizzazioni internazionali in Svizzera;
+
 d.
 
-i membri delle rappresentanze permanenti presso la Conferenza per il disarmo in Svizzera;
+i membri delle rappresentanze permanenti presso la Conferenza per il
+disarmo in Svizzera;
 
 e.
 
@@ -161,8 +170,7 @@ le persone impiegate dalle organizzazioni internazionali in Svizzera;
 
 h.
 
-le persone autorizzate ad accompagnare in Svizzera le persone di cui alle
-lettere a-g.
+le persone autorizzate ad accompagnare in Svizzera le persone di cui alle lettere a–g.
 
 2 I dati rilevati servono per:
 
@@ -220,7 +228,6 @@ l’archiviazione e la distruzione dei dati.
 3
 
 235.2
-
 Art. 7
 
 Protezione dei dati
@@ -228,13 +235,16 @@ Protezione dei dati
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
-2 Entra in vigore contemporaneamente alla legge federale del 24 marzo 20003 con-
+2 Entra
 
-cernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali.
-Data dell'entrata in vigore: il 1° settembre 20004
+in vigore contemporaneamente alla legge federale del 24 marzo 20004
+concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati
+personali.
 
-3
+Data dell’entrata in vigore: il 1° settembre 20005
+
 4
+5
 
 4
 
@@ -244,33 +254,32 @@ DCF del 13 lug. 2000 (RU 2000 1915).
 Trattamento di dati personali in seno al DFAE
 
 235.2
-
 Allegato
 
 Modifica del diritto vigente
-1. Legge federale del 19 marzo 19765 sulla cooperazione allo sviluppo e l’aiuto
+1. Legge federale del 19 marzo 19766 sulla cooperazione allo sviluppo e l’aiuto
 umanitario internazionali.
 Ingresso
 ...
 Art. 13a
 ...
 
-2. Legge federale del 21 marzo 19736 su prestazioni assistenziali agli Svizzeri
+2. Legge federale del 21 marzo 19737 su prestazioni assistenziali agli Svizzeri
 all’estero.
 Ingresso
 ...
 Art. 17a
 ...
-3. Decreto federale del 24 marzo 19957 concernente la cooperazione con gli Stati
+3. Decreto federale del 24 marzo 19958 concernente la cooperazione con gli Stati
 dell’Europa dell’Est.
 Ingresso
 ...
 Art. 15a
 ...
 
-5
 6
 7
+8
 
 RS 974.0. Le modificazioni qui appresso sono inserite nella L menzionata.
 RS 852.1. Le modificazioni qui appresso sono inserite nella L menzionata.
