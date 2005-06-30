@@ -4,19 +4,17 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050501-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.350.21
 Ordinanza del DFE
 concernente l’importo degli aiuti per i latticini e
 le prescrizioni relative all’importazione di
 latte intero in polvere1
-
-916.350.21
-
-del 7 dicembre 1998
+del 7 dicembre 1998 (Stato 28 giugno 2005)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 sul sostegno del
@@ -144,11 +142,12 @@ Designazione del prodotto
 
 Aiuto in franchi
 al chilogrammo
-dal 1° maggio 2005
+dal 1° luglio 2005
 
 1
 
-Aiuti per promuovere lo smercio all’interno del Paese
+Aiuti per promuovere lo smercio all’interno
+del Paese
 
 1.1
 
@@ -157,8 +156,8 @@ Burro (per uso artigianale e industriale)
 – grandi imballaggi da 1 kg (lastre)
 – grandi imballaggi superiori a 1 kg
 
-1.37
-2.09
+1.60
+1.80
 2.09
 
 Burro disidratato
@@ -186,18 +185,18 @@ commestibile
 9
 
 Latte scremato
-– Somministrato fresco agli animali
-– Succedanei del latte da foraggio
+– somministrato fresco agli animali
+– succedanei del latte da foraggio
 – per kg di latte scremato
 – per kg di latte scremato in polvere
-– Per kg di latte scremato trasformato in:
+– per kg di latte scremato trasformato in:
 – caseina acida
 – caseina al presame
 – caseinati
 – Promilk®
 – Miprotein®
 Latte intero in polvere e latte condensato
-– Latte intero in polvere 26 % grasso s.s., in caso
+– latte intero in polvere 26 % grasso s.s., in caso
 di rinuncia all’importazione
 
 0.07
@@ -211,8 +210,7 @@ di rinuncia all’importazione
 
 0.67
 
-Nuovo testo giusta il n. II dell’O del DFE del 10 nov. 2004, in vigore dal 1° mag. 2005
-(RU 2004 4979).
+Nuovo testo giusta il n. I dell’O del DFE del 10 giu. 2005 (RU 2005 2547).
 
 3
 
@@ -224,7 +222,7 @@ Designazione del prodotto
 
 Aiuto in franchi
 al chilogrammo
-dal 1° maggio 2005
+dal 1° luglio 2005
 
 2
 
@@ -232,8 +230,8 @@ Aiuti all’esportazione
 
 2.1
 
-Esportazione di formaggio in altri Paesi diversi
-da quelli dell’UE
+Esportazione di formaggio in
+altri Paesi diversi da quelli dell’UE
 Voci di tariffa
 
 – Emmentaler

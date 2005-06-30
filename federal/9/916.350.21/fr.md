@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050501-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ l’importation de poudre de lait entier1
 
 916.350.21
 
-du 7 décembre 1998 (Etat le 14 décembre 2004)
+du 7 décembre 1998 (Etat le 28 juin 2005)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 sur le soutien du prix
@@ -142,7 +142,7 @@ Dénomination du produit
 
 Aide
 en fr./kg
-à partir du 1er mai 2005
+à partir du 1er juillet 2005
 
 1
 
@@ -151,12 +151,12 @@ Promotion des ventes dans le pays
 1.1
 
 Beurre (utilisation artisanale et industrielle)
-– emballages de 1 kg [plaque]
-– emballages de 1 kg [beurre en feuille]
+– emballages de 1 kg (plaque)
+– emballages de 1 kg (beurre en feuille)
 – emballages de plus de 1 kg
 
-1.37
-2.09
+1.60
+1.80
 2.09
 
 Beurre déshydraté
@@ -208,8 +208,7 @@ Poudre de lait entier et lait concentré
 0.07
 0.77
 
-Nouvelle teneur selon le ch. II de l’O du DFE du 10 nov. 2004, en vigueur depuis le
-1er mai 2005 (RO 2004 4979).
+Nouvelle teneur selon le ch. I de l’O du DFE du 10 juin 2005 (RO 2005 2547).
 
 3
 
@@ -219,17 +218,19 @@ Agriculture
 
 Dénomination du produit
 
-Aide
-en fr./kg
-à partir du 1er mai 2005
-
 2
 
 Aides à l’exportation
 
 2.1
 
-Fromages exportés vers d’autres pays que ceux de l’UE
+Fromages exportés vers d’autres
+pays que ceux de l’UE
+
+Aide
+en fr./kg
+à partir du 1er juillet 2005
+
 Numéros du tarif
 
 – emmental
