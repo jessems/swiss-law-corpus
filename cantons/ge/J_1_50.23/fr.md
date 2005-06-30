@@ -1,0 +1,94 @@
+---
+jurisdiction: "GE"
+number: "J 1 50.23"
+title: "Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004"
+lang: "fr"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/175330/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31410"
+format: "pdf"
+---
+
+Arrêté étendant le champ d'application de la
+convention collective pour la retraite anticipée
+dans la métallurgie du bâtiment à Genève conclue
+à Genève le 3 mai 2004
+(ArCCRAMB)
+
+J 1 50.23
+
+Tableau historique
+du 13 juin 2005
+(Entrée en vigueur : 1 er juillet 2005)
+
+LE CONSEIL D'ÉTAT,
+vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi d'application du 24 mai 1957 de la loi précitée;
+vu la requête du 29 avril 2005, présentée par la conférence paritaire de la métallurgie du bâtiment, Genève, au nom des parties contractantes, en vue de l'extension du champ
+d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève (CCRAMB), conclue à Genève le 3 mai 2004;
+vu la publication de la requête dans la Feuille d'avis officielle du canton de Genève N o 52 du 9 mai 2005, publication signalée dans la Feuille officielle suisse du commerce N o 88 du 9
+mai 2005;
+considérant qu'aucune opposition n'a été formée contre cette demande dans le délai de 30 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de l'économie, de l'emploi et des affaires extérieures,
+arrête :
+Art. 1
+Le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève (CCRAMB) conclue à Genève le 3 mai 2004, reproduite en
+annexe, est étendu, à l'exception des passages imprimés en caractères italiques.
+Art. 2
+Le présent arrêté s'applique à tout le territoire du canton de Genève.
+Art. 3
+Les clauses étendues s'appliquent
+d'une part à :
+tous les employeurs, les entreprises, les secteurs et parties d'entreprises, qui exécutent des travaux dans les métiers suivants, respectivement :
+- installations électriques, soit :
+- la construction, la pose et la maintenance de tableaux électriques;
+- la pose de luminaires;
+- la pose et la maintenance d'installations de systèmes d'alarme.
+- chauffage et ventilation, climatisation et isolation, soit :
+- la construction, la pose et la maintenance technique d'installations frigorifiques et thermiques;
+- la construction et la pose de tuyauteries industrielles;
+- la construction, la pose et la maintenance technique de brûleurs et citernes;
+- ferblanterie et installations sanitaires, soit :
+- la construction et la pose de conduites de distribution de fluides;
+- la pose d'installations de protection incendie à eau sous pression;
+- et serrurerie, constructions métalliques, soit :
+- la construction et la pose de façades métalliques et de charpentes métalliques;
+- la construction et la pose d'éléments de sécurité métallique;
+- la construction et la pose de stores métalliques;
+- la construction et la pose de parois et faux-plafonds métalliques;
+- la menuiserie métallique;
+ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+d'autre part à :
+l'ensemble du personnel d'exploitation travaillant dans les ateliers ou sur les chantiers des entreprises ou secteurs d'entreprises mentionnés ci-dessus, à l'exception des apprentis, et ce
+quels que soient le mode de rémunération et la qualification professionnelle de ce personnel.
+Art. 4
+Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l'office cantonal de l'inspection et des relations du travail au sujet de la
+contribution aux frais d'exécution (art. 21 CCRAMB). Ces comptes doivent être complétés par le rapport d'une institution de révision reconnue. La gestion doit être conforme aux
+directives établies par la Direction du travail du SECO et doit être poursuivie au-delà de l'échéance de l'extension, dans la mesure où la résolution de cas pendants ou d'autres cas, qui
+se sont produits durant la période de validité de l'extension l'exige. L'office cantonal de l'inspection et des relations du travail peut en outre requérir la consultation d'autres pièces et
+demander des renseignements complémentaires.
+Art. 5
+1 Après approbation par le Département fédéral de l'économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d'avis officielle. Il
+porte effet jusqu'au 30 juin 2009.
+2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l'économie le 27 juin 2005.
+
+RSG
+
+Intitulé
+
+J 1 50.23
+
+Arrêté étendant le champ d’application de la convention collective pour la retraite anticipée dans la
+métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004
+
+Modification : néant
+
+Date
+d'adoption
+13.06.2005
+
+Entrée en
+vigueur
+01.07.2005
