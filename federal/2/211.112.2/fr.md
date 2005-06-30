@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20040701-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’état civil
 211.112.2
 
 (OEC)
-du 28 avril 2004 (Etat le 13 décembre 2005)
+du 28 avril 2004 (Etat le 26 avril 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 40, 43a, 44, al. 2, 45a, al. 3, 48, 103 et l’art. 6a, al. 1, titre final, du code
@@ -161,7 +161,8 @@ informer et conseiller les personnes concernées;
 
 b.
 
-transmettre des décisions et des documents étrangers relatifs à l’état civil accompagnés de leur traduction sommaire et de leur légalisation;
+transmettre des décisions et des documents étrangers relatifs à l’état civil
+accompagnés de leur traduction sommaire et de leur légalisation;
 
 c.
 
@@ -458,12 +459,11 @@ Art. 12
 
 Déclaration concernant le nom avant le mariage
 
-1 La fiancée peut déclarer à l’officier de l’état civil vouloir conserver, après le ma-
+1 La fiancée peut déclarer à l’officier de l’état civil vouloir conserver, après le
 
-riage, le nom qu’elle portait jusqu’alors, suivi du nom de famille (art. 160, al. 2 et 3,
-CC). Le fiancé a la même possibilité lorsque les fiancés font la demande de pouvoir
-porter, dès la célébration du mariage, le nom de la femme comme nom de famille
-(art. 30, al. 2, CC).
+mariage, le nom qu’elle portait jusqu’alors, suivi du nom de famille (art. 160, al. 2 et
+3, CC). Le fiancé a la même possibilité lorsque les fiancés font la demande de pouvoir porter, dès la célébration du mariage, le nom de la femme comme nom de
+famille (art. 30, al. 2, CC).
 2 Est compétent pour recevoir cette déclaration, l’office de l’état civil auprès duquel
 
 la demande en exécution de la procédure préparatoire de mariage doit être présentée
@@ -680,7 +680,8 @@ droit national;
 
 d.
 
-l’art. 17, al. 1, s’agissant des déclarations valant preuves de données non litigieuses.
+l’art. 17, al. 1, s’agissant des déclarations valant preuves de données non
+litigieuses.
 
 Art. 22
 
@@ -842,7 +843,7 @@ Divulgation de données ressortant des pièces justificatives
 
 1 La divulgation de données ressortant des pièces justificatives est régie par les dis-
 
-positions du chap. 4.
+positions du chapitre VI.
 2 Les offices de l’état civil peuvent décider de restituer aux ayants droit les pièces
 
 justificatives. Celles-ci doivent être remplacées par des copies certifiées conformes à
@@ -1103,10 +1104,13 @@ let. c, s’il s’agit d’une personne mariée, et let. d, g, h et i);
 15
 
 211.112.2
+b.
 
 Dispositions complémentaires et d'exécution du CC
 
-b.8 à l’autorité tutélaire du lieu de domicile de la mère au moment de la naissance de l’enfant (art. 40, al. 1, let. f).
+à l’autorité tutélaire du lieu d’origine de la mère au moment de la naissance
+de l’enfant (art. 40, al. 1, let. f).
+
 5 La communication a lieu après l’entrée en force de la décision. Elle se fait sous la
 
 forme d’un extrait qui doit indiquer l’état civil complet des intéressés, établi sur la
@@ -1159,15 +1163,11 @@ b.
 sur la base d’une décision judiciaire entrée en force;
 
 2 Si les conditions de l’opposition ne sont plus données, elle fait procéder à sa levée.
-3 Le droit de l’enfant adopté d’obtenir des données relatives à l’identité de ses pa-
+3 Le droit de l’enfant adopté d’obtenir des données relatives à l’identité de ses
 
-rents biologiques est réservé (art. 268c CC).
-
-8
+parents biologiques est réservé (art. 268c CC).
 
 16
-
-RO 2005 5599
 
 211.112.2
 
@@ -1230,7 +1230,8 @@ si la filiation avec le père n’est pas encore établie à ce moment-là;
 
 b.
 
-la naissance d’un enfant né dans les 300 jours qui suivent le décès ou la déclaration d’absence de l’époux de la mère;
+la naissance d’un enfant né dans les 300 jours qui suivent le décès ou la
+déclaration d’absence de l’époux de la mère;
 
 c.
 
@@ -1291,7 +1292,7 @@ Art. 52
 A l’Office fédéral de la statistique
 
 L’Office fédéral de la statistique reçoit les données statistiques conformément à
-l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux9.
+l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux8.
 Art. 53
 
 Aux organes de l’AVS/AI
@@ -1320,10 +1321,10 @@ Avis de décès aux représentations étrangères
 
 étrangers à la représentation de l’Etat d’origine dans la circonscription de laquelle le
 décès est intervenu (art. 37, let. a, de la conv. de Vienne du 24 avril 1963 sur les
-relations consulaires10).
+relations consulaires9).
 
+8
 9
-10
 
 18
 
@@ -1443,8 +1444,9 @@ de l’ayant droit (art. 59);
 
 b.
 
-que la personne légitimée refuse la divulgation des données, sans motifs valables, notamment en vue de se soustraire à une disposition légale suisse ou
-étrangère;
+que la personne légitimée refuse la divulgation des données, sans motifs
+valables, notamment en vue de se soustraire à une disposition légale suisse
+ou étrangère;
 
 c.
 
@@ -1460,11 +1462,11 @@ qu’elle respecte le principe de la réciprocité.
 de l’état civil compétent lorsque les preuves requises ont été apportées, à moins qu’il
 ne s’agisse d’un acte de décès sollicité par une autorité de l’Etat d’origine du défunt
 et que cet Etat soit partie à la convention de Vienne du 24 avril 1963 sur les relations
-consulaires11. L’office de l’état civil transmet directement le document à l’Office
+consulaires10. L’office de l’état civil transmet directement le document à l’Office
 fédéral à l’intention de la représentation étrangère.
 5 Il n’est pas perçu d’émolument.
 
-11
+10
 
 20
 
@@ -1519,7 +1521,8 @@ un certificat relatif à leur domicile actuel;
 b.
 
 des documents relatifs à la naissance, au sexe, au nom, à la filiation, à l’état
-civil (pour les fiancés qui ont déjà été mariés: date de la dissolution du mariage) ainsi qu’aux lieux d’origine et à la nationalité;
+civil (pour les fiancés qui ont déjà été mariés: date de la dissolution du
+mariage) ainsi qu’aux lieux d’origine et à la nationalité;
 
 c.
 
@@ -1527,11 +1530,12 @@ des documents relatifs à la naissance, au sexe, au nom et à la filiation des
 enfants communs.
 
 2 Les interdits joignent, en outre, le consentement écrit du représentant légal.
-3 Si les deux fiancés sont étrangers et qu’une condition pour la célébration du ma-
+3 Si
 
-riage selon le droit suisse (art. 94 à 96 CC) n’est pas remplie, ils joignent, en outre,
-la déclaration de reconnaissance du mariage de l’Etat d’origine de l’un des deux
-fiancés et l’autorisation de l’autorité de surveillance (art. 74).
+les deux fiancés sont étrangers et qu’une condition pour la célébration du
+mariage selon le droit suisse (art. 94 à 96 CC) n’est pas remplie, ils joignent, en
+outre, la déclaration de reconnaissance du mariage de l’Etat d’origine de l’un des
+deux fiancés et l’autorisation de l’autorité de surveillance (art. 74).
 Art. 65
 
 Déclarations
@@ -1609,12 +1613,13 @@ Délais
 1 Le mariage est célébré dix jours au plus tôt et trois mois au plus tard après la com-
 
 munication de la décision relative au résultat positif de la procédure préparatoire.
-2 Lorsque le respect du délai de dix jours risque d’empêcher la célébration du ma-
+2 Lorsque
 
-riage parce que l’un des deux fiancés est en danger de mort, l’officier de l’état civil
-de l’arrondissement qui a effectué la procédure préparatoire ou qui a été choisi pour
-la célébration du mariage peut, sur présentation d’une attestation médicale, abréger
-le délai ou célébrer le mariage immédiatement.
+le respect du délai de dix jours risque d’empêcher la célébration du
+mariage parce que l’un des deux fiancés est en danger de mort, l’officier de l’état
+civil de l’arrondissement qui a effectué la procédure préparatoire ou qui a été choisi
+pour la célébration du mariage peut, sur présentation d’une attestation médicale,
+abréger le délai ou célébrer le mariage immédiatement.
 Art. 69
 
 Exécution intégrale de la procédure préparatoire en la forme écrite
@@ -1701,7 +1706,7 @@ Domicile à l’étranger
 1 L’autorité de surveillance statue sur les demandes d’autorisation de mariage pré-
 
 sentées par les fiancés étrangers dont aucun n’est domicilié en Suisse (art. 43, al. 2,
-LDIP12).
+LDIP11).
 2 La demande doit être adressée à l’office de l’état civil où le mariage sera célébré,
 
 accompagnée:
@@ -1725,8 +1730,11 @@ Art. 74
 
 Conditions selon le droit étranger
 
-Lorsque les conditions prévues par le droit suisse ne sont pas remplies pour le mariage de deux étrangers (art. 94 à 96 CC), l’autorité de surveillance autorise le mariage s’il peut être célébré conformément aux conditions prévues par le droit national de l’un des deux fiancés (art. 44, al. 2, LDIP13) et s’il est compatible avec l’ordre
-public suisse.
+Lorsque les conditions prévues par le droit suisse ne sont pas remplies pour le
+mariage de deux étrangers (art. 94 à 96 CC), l’autorité de surveillance autorise le
+mariage s’il peut être célébré conformément aux conditions prévues par le droit
+national de l’un des deux fiancés (art. 44, al. 2, LDIP12) et s’il est compatible avec
+l’ordre public suisse.
 
 Section 4
 
@@ -1742,8 +1750,8 @@ citoyenne suisse à l’étranger.
 Suisse (art. 62 à 67 et 69) s’appliquent par analogie à la compétence et à la procédure. A défaut de domicile en Suisse, l’office de l’état civil du lieu d’origine de la
 fiancée ou du fiancé est compétent.
 
+11
 12
-13
 
 24
 
@@ -1862,7 +1870,7 @@ de survenance de l’événement ou de son lieu d’origine sur les données la 
 2 Les renseignements sont fournis sous la forme d’extraits du registre ou de confir-
 
 mations. Les frais sont facturés conformément à l’ordonnance du 27 octobre 1999
-sur les émoluments en matière d’état civil14.
+sur les émoluments en matière d’état civil13.
 Art. 82
 
 Sécurité des données
@@ -1881,7 +1889,7 @@ doit satisfaire la sécurité des données; ce faisant il se fonde sur les presc
 Conseil fédéral et du département en matière de sécurité informatique; il veille à
 assurer la coordination avec les cantons.
 
-14
+13
 
 26
 
@@ -1926,7 +1934,8 @@ des registres et des pièces justificatives;
 
 b.
 
-l’inspection des offices de l’état civil, des autorités de surveillance et des archives cantonales de l’état civil;
+l’inspection des offices de l’état civil, des autorités de surveillance et des
+archives cantonales de l’état civil;
 
 c.
 
@@ -1971,8 +1980,9 @@ la jurisprudence essentielle en matière d’état civil;
 e.
 
 l’accomplissement de tâches pour lesquelles l’obligation d’établir un rapport
-est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc.
-2002 sur l’élimination des inégalités frappant les personnes handicapées15);
+est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux
+mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc.
+2002 sur l’élimination des inégalités frappant les personnes handicapées14);
 
 f.
 
@@ -2014,7 +2024,7 @@ Commission fédérale pour les questions de l’état civil
 fédérales dans l’exercice de leur haute surveillance sur l’état civil.
 2 Elle peut être consultée notamment dans les domaines suivants:
 
-15
+14
 
 28
 
@@ -2075,11 +2085,12 @@ Principes de procédure
 
 1 La procédure devant les offices de l’état civil et les autorités cantonales est régie
 
-par le droit cantonal, pour autant que la Confédération ne règle pas la matière exhaustivement.
+par le droit cantonal, pour autant que la Confédération ne règle pas la matière
+exhaustivement.
 2 La
 
 procédure devant les autorités fédérales est régie par la loi fédérale du
-20 décembre 1968 sur la procédure administrative16 et par la loi fédérale d’organisation judiciaire du 16 décembre 194317.
+20 décembre 1968 sur la procédure administrative15 et par la loi fédérale d’organisation judiciaire du 16 décembre 194316.
 3 Le droit cantonal ou fédéral sur la récusation s’applique aux interprètes qui inter-
 
 viennent lors d’opérations officielles des autorités de l’état civil, aux traducteurs de
@@ -2101,8 +2112,8 @@ de surveillance rendues sur recours.
 
 tance peuvent être attaquées conformément aux dispositions générales de l’organisation judiciaire fédérale; il en va de même des décisions sur recours rendues par ces
 autorités.
+15
 16
-17
 
 RS 172.021
 RS 173.110
@@ -2118,11 +2129,12 @@ Dispositions complémentaires et d'exécution du CC
 domaine de l’état civil devant les instances de recours cantonales et saisir le Tribunal
 fédéral d’un recours de droit administratif contre les décisions rendues en dernière
 instance cantonale.
-5 Lorsqu’elles ont une portée de principe, les décisions cantonales rendues sur re-
+5 Lorsqu’elles
 
-cours ainsi que les décisions d’officiers de l’état civil ou d’autorités de surveillance
-rendues en première instance doivent être communiquées à l’Office fédéral de l’état
-civil à l’intention de l’Office fédéral de la justice. D’autres décisions doivent également être communiquées à ces autorités si elles en font la demande.
+ont une portée de principe, les décisions cantonales rendues sur
+recours ainsi que les décisions d’officiers de l’état civil ou d’autorités de surveillance rendues en première instance doivent être communiquées à l’Office fédéral de
+l’état civil à l’intention de l’Office fédéral de la justice. D’autres décisions doivent
+également être communiquées à ces autorités si elles en font la demande.
 
 Chapitre 12 Disposition pénale
 Art. 91
@@ -2184,7 +2196,7 @@ sûr et approprié et qu’ils puissent être consultés par les personnes inté
 ménagements.
 6 Après la mise en service de la banque de données centrale Infostar, plus aucune
 
-transaction ne devra en principe être accomplie par les moyens informatiques existants pour le traitement électronique de données personnelles18. L’Office fédéral de
+transaction ne devra en principe être accomplie par les moyens informatiques existants pour le traitement électronique de données personnelles17. L’Office fédéral de
 l’état civil fixe les exceptions à ce principe et édicte les instructions relatives à la
 mise hors service de ces moyens informatiques.
 7 Le répertoire central des adoptions sera clos à l’entrée en vigueur des art. 22 et 43,
@@ -2237,7 +2249,7 @@ de l’entrée en vigueur de la présente ordonnance.
 3 L’autorité de surveillance peut prolonger le délai mentionné à l’al. 2 dans des cas
 
 exceptionnels et motivés si l’exacte exécution des tâches est garantie.
-18
+17
 
 Art. 177e ss de l’ancienne ordonnance sur l’état civil, dans sa version du 13 août 1997
 (RO 1997 2006).
@@ -2292,26 +2304,27 @@ Abrogation et modification du droit en vigueur
 
 1.
 
-l’ordonnance du 22 décembre 1980 sur l’acte d’origine19;
+l’ordonnance du 22 décembre 1980 sur l’acte d’origine18;
 
 2.
 
-l’ordonnance du 1er juin 1953 sur l’état civil20 à l’exception des art. 130 à
+l’ordonnance du 1er juin 1953 sur l’état civil19 à l’exception des art. 130 à
 132 (art. 100, al. 3). Les art. 130 à 132 de l’ordonnance du 1er juin 1953 sur
 l’état civil seront abrogés lors de l’entrée en vigueur des art. 22 et 43, al. 1 à
-3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le département (art. 100, al. 3).
+3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le
+département (art. 100, al. 3).
 
 2 Le
 
 règlement du Service diplomatique et consulaire suisse, du 24 novembre
-196721, est modifié comme suit:
+196720, est modifié comme suit:
 
 Art. 15, 23, 24 et 25
 Abrogés
 
+18
 19
 20
-21
 
 32
 
@@ -2332,9 +2345,9 @@ Entrée en vigueur
 
 et 3.
 2 L’art. 9, al. 2, entre en vigueur le 1er janvier 2005.
-3 Le département fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.22
+3 Le département fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.21
 
-22
+21
 
 Les art. 22 et 43 al. 1 à 3 entrent en vigueur le 1er juillet 2005 (O du DFJP
 du 11 avril 2005 – RO 2005 1823).
@@ -2398,17 +2411,17 @@ civil, Etats, adresses)
 A
 U
 U
+A22
+
+A
+E
+E
 A23
 
 A
-E
-E
+A
+A
 A24
-
-A
-A
-A
-A25
 
 A
 A
@@ -2523,9 +2536,9 @@ A
 A
 A
 
+22
 23
 24
-25
 
 34
 

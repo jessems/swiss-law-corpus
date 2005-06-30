@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20040701-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 211.112.2
 
 (ZStV)
-vom 28. April 2004 (Stand am 22. Juni 2004)
+vom 28. April 2004 (Stand am 26. April 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40, 43a, 44 Absatz 2, 45a Absatz 3, 48, 103 und Schlusstitel
@@ -1460,7 +1460,18 @@ beim zuständigen Zivilstandsamt ein.
 2 Verlobte, die sich im Ausland aufhalten, können das Gesuch durch Vermittlung der
 
 zuständigen Vertretung der Schweiz einreichen.
+
+10
+
+20
+
+SR 0.191.02
+
+Zivilstandsverordnung
+
 Art. 64
+
+211.112.2
 
 Dokumente
 
@@ -1468,17 +1479,7 @@ Dokumente
 
 a.
 
-10
-
-20
-
 Ausweise über den aktuellen Wohnsitz;
-
-SR 0.191.02
-
-Zivilstandsverordnung
-
-211.112.2
 
 b.
 
@@ -1551,20 +1552,18 @@ d.
 
 keine Ehehindernisse vorliegen (Art. 95 und 96 ZGB).
 
+21
+
+211.112.2
 Art. 67
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Abschluss des Vorbereitungsverfahrens
 
 1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte stellt das Ergebnis des Vorbe-
 
 reitungsverfahrens fest.
-
-21
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 Sind alle Ehevoraussetzungen erfüllt, so eröffnet das Zivilstandsamt den Verlobten
 
 schriftlich den Entscheid, dass die Trauung stattfinden kann. Es vereinbart die Einzelheiten des Vollzugs oder verweist die Verlobten an das Zivilstandsamt, das sie für
@@ -1614,7 +1613,6 @@ ten gewählt haben (Art. 67 Abs. 2).
 2 Weisen die Verlobten nach, dass es für sie offensichtlich unzumutbar ist, sich in
 
 das Trauungslokal zu begeben, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung in einem andern Lokal durchführen.
-
 22
 
 Zivilstandsverordnung
@@ -1749,9 +1747,9 @@ Zivilstandsverordnung
 
 211.112.2
 
-3 Es ermittelt den jährlichen Bedarf und erstellt die Abrechnung über die tatsächli-
+3 Es ermittelt den jährlichen Bedarf und erstellt die Abrechnung über die tatsäch-
 
-chen Kosten.
+lichen Kosten.
 4 Die Einzelheiten werden in einer Betriebsvereinbarung zwischen dem Bundesamt
 
 für Justiz und der Konferenz der kantonalen Aufsichtsbehörden im Zivilstandsdienst
@@ -1877,10 +1875,6 @@ aus.
 Aufsichtsbehörden sind für den fachlich zuverlässigen Vollzug des Zivilstandswesens in ihrem Kanton besorgt. Mehrere Kantone können eine Aufgabenteilung vorsehen oder ihre Aufsichtsbehörden zusammenlegen. Sie treffen im Einvernehmen mit dem Eidgenössischen Amt für das Zivilstandswesen die nötigen
 Vereinbarungen.
 
-3 Das Eidgenössische Amt für das Zivilstandswesen ist zur selbstständigen Erledi-
-
-gung folgender Geschäfte ermächtigt:
-
 13
 
 26
@@ -1891,6 +1885,9 @@ Zivilstandsverordnung
 
 211.112.2
 
+3 Das Eidgenössische Amt für das Zivilstandswesen ist zur selbstständigen Erledi-
+
+gung folgender Geschäfte ermächtigt:
 a.
 
 Erlass von Weisungen über die Beurkundung des Personenstandes, die Vorbereitung der Eheschliessung und die Trauung sowie die Sicherstellung der
@@ -1963,8 +1960,6 @@ des Kantons.
 2 Die gleichen Befugnisse stehen dem Departement zu, wenn die kantonale Auf-
 
 sichtsbehörde trotz Aufforderung keine oder ungenügende Massnahmen trifft.
-3 Das Verfahren und die Rechtsmittel richten sich nach den Artikeln 89 und 90.
-
 14
 
 SR 151.3
@@ -1972,9 +1967,12 @@ SR 151.3
 27
 
 211.112.2
-Art. 87
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+3 Das Verfahren und die Rechtsmittel richten sich nach den Artikeln 89 und 90.
+
+Art. 87
 
 Entlassung und Nichtwiederwahl einer Zivilstandsbeamtin oder
 eines Zivilstandsbeamten
@@ -2035,6 +2033,12 @@ möglichst repräsentative regionale und sprachliche Vertretung.
 
 Zivilstandswesen. Dieses führt das Sekretariat.
 
+28
+
+Zivilstandsverordnung
+
+211.112.2
+
 11. Kapitel: Verfahren und Rechtsmittel
 Art. 89
 
@@ -2043,12 +2047,6 @@ Verfahrensgrundsätze
 1 Soweit der Bund keine abschliessende Regelung vorsieht, richtet sich das Verfah-
 
 ren vor den Zivilstandsämtern und den kantonalen Aufsichtsbehörden nach kantonalem Recht.
-28
-
-Zivilstandsverordnung
-
-211.112.2
-
 2 Das Verfahren vor den Bundesbehörden richtet sich nach dem Bundesgesetz vom
 
 20. Dezember 196815 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom 16. Dezember 194316.
@@ -2087,8 +2085,6 @@ dieser Behörden sind auch andere Entscheide zu eröffnen.
 Art. 91
 1 Mit Busse bis zu 500 Franken wird bestraft, wer gegen die in den Artikeln 34–39
 genannten Meldepflichten vorsätzlich oder fahrlässig verstösst.
-2 Die Zivilstandsämter zeigen die Verstösse der Aufsichtsbehörde an.
-3 Die Kantone bestimmen die für die Beurteilung der Verstösse zuständigen Behörden.
 
 15
 16
@@ -2101,6 +2097,9 @@ SR 173.110
 211.112.2
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Die Zivilstandsämter zeigen die Verstösse der Aufsichtsbehörde an.
+3 Die Kantone bestimmen die für die Beurteilung der Verstösse zuständigen Behörden.
 
 13. Kapitel: Schlussbestimmungen
 Art. 92
@@ -2153,7 +2152,19 @@ Ablösung dieser Informatikmittel.
 und 43 Absätze 1–3 hin (Art. 100 Abs. 3) geschlossen. Das Eidgenössische Amt für
 das Zivilstandswesen regelt in seinen Weisungen namentlich die Bekanntgabe von
 Personenstandsdaten aus diesem Verzeichnis.
+
+17
+
+30
+
+Art. 177e ff. alt Zivilstandsverordnung in der Fassung vom 13. Aug. 1997
+(AS 1997 2006).
+
+Zivilstandsverordnung
+
 Art. 93
+
+211.112.2
 
 Rückerfassung von Personenstandsdaten
 
@@ -2161,17 +2172,8 @@ Rückerfassung von Personenstandsdaten
 
 Fällen in die zentrale Datenbank Infostar übertragen:
 a.
-17
-
-30
 
 bei aktuellen Ereignissen, Erklärungen und Entscheidungen, die den Personenstand betreffen;
-Art. 177e ff. alt Zivilstandsverordnung in der Fassung vom 13. Aug. 1997
-(AS 1997 2006).
-
-Zivilstandsverordnung
-
-211.112.2
 
 b.
 
@@ -2229,20 +2231,18 @@ Art. 97
 Nachweis von Personenstandsdaten
 
 Die zuständige Zivilstandsbehörde kann verlangen, dass Personen, die zur Mitwirkung verpflichtet sind, ihre vor Inkrafttreten dieser Verordnung beurkundeten Personenstandsdaten in Abweichung von Artikel 16 Absatz 4 nachweisen.
+31
+
+211.112.2
 Art. 98
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Anmerkung von Geschlechtsänderungen
 
 1 Vor dem 1. Januar 2002 erfolgte Geschlechtsänderungen werden auf Verlangen im
 
 Geburtsregister am Rand angemerkt.
-
-31
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 Zuständig für die Entgegennahme des Gesuchs ist die Aufsichtsbehörde des Kan-
 
 tons, in dem das Geburtsregister geführt wird.
@@ -2277,17 +2277,23 @@ Kraft.
 2 Artikel 9 Absatz 2 tritt am 1. Januar 2005 in Kraft.
 3 Das Departement bestimmt das Datum des Inkrafttretens der Artikel 22 und 43
 
-Absätze 1–3.
+Absätze 1–3.21
 
 18
 19
+
 20
+21
 
 32
 
 [AS 1981 34, 2000 2028]
-SR 211.112.1
+[AS 1953 797, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480 Art. 17 Ziff. 3, 2001 3068, 2004 2915 Art. 99 Abs. 1 Ziff. 2.
+AS 2005 1823]
 SR 191.1
+Die Art. 22 und 43 Abs. 1–3 treten am 1. Juli 2005 in Kraft (V des EJPD vom
+11. April 2005 – AS 2005 1823).
 
 211.112.2
 
@@ -2345,17 +2351,17 @@ Staaten, Adressen)
 A
 U
 U
-A21
-
-A
-E
-E
-A21
-
-A
-A
-A
 A22
+
+A
+E
+E
+A23
+
+A
+A
+A
+A24
 
 A
 A
@@ -2470,9 +2476,11 @@ A
 A
 A
 
-21
 22
+23
+24
 
+E für Adressen auf Stufe ZA
 E für Adressen auf Stufe ZA
 E für Adressen auf Stufe KAB
 
