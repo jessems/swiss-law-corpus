@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20031101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 14. Oktober 2003)
+vom 20. Dezember 2000 (Stand am 28. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
 verordnet:
-
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -74,8 +73,8 @@ der V vom 3. Juli 2001 – SR 172.220.111.2 - und vom 21. Nov. 2001 – SR 172.2
 Bundespersonal
 
 2 Sie leiten aus den Zielen konkrete Massnahmen und Instrumente ab, die eine
-nachhaltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
 
+nachhaltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
 Art. 4
 
 Reporting
@@ -127,8 +126,7 @@ der ETH-Rat dem Eidgenössischen Departement des Innern (EDI);
 
 c.
 
-die Einheiten der zentralen und der dezentralen Bundesverwaltung dem
-Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
+die Einheiten der zentralen und der dezentralen Bundesverwaltung dem Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
 
 d.
 
@@ -140,10 +138,10 @@ Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei
 amt die für das Reporting nötigen Angaben. Das Personalamt wertet die Angaben
 strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Gesellschaft, damit der Bundesrat eine vorausschauende Personalpolitik betreiben kann.
 6 Der Bundesrat erstattet der Bundesversammlung im Rahmen der Vereinbarung
+
 nach Artikel 5 Absatz 1 BPG Bericht. Er integriert in diesen Bericht auch die mit
 den parlamentarischen Aufsichtskommissionen vereinbarten Angaben über den
 Personalbereich der eidgenössischen Gerichte und der Parlamentsdienste.3
-
 3
 
 2
@@ -174,7 +172,6 @@ Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in
 seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting
 richtet sich nach Artikel 4.
 3bis Post und SBB können Kaderangehörige bis zur zweiten Hierarchieebene oder
-
 Personen, an die spezielle Anforderungen gestellt werden, nach Artikel 6 Absätze 5
 und 6 BPG anstellen. Sie regeln die Anstellungsbedingungen dieser Angestellten
 unter Berücksichtigung der Verhältnisse auf dem Arbeitsmarkt und in der Bundesverwaltung in einem Reglement. Die Personalverbände sind vor Erlass des Reglements anzuhören.5
@@ -243,23 +240,30 @@ Arbeitszeit und Ferien
 Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
 19716 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
 19647 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20008 zum Arbeitsgesetz.
-2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts9.
+2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga-
 
-Art. 9
+tionenrechts9.
+Art. 910
 
 Mutterschaftsurlaub
 (Art. 17 Abs. 2 BPG)
 
-Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten Urlaub von:
+1 Bei
+
+der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder
+teilweise bezahlten Urlaub von:
 a.
 
-mindestens zwei Monaten, wenn sie am Tag der Niederkunft das erste
-Dienstjahr noch nicht vollendet hat;
+mindestens 98 Tagen, wenn sie am Tag der Geburt das erste Dienstjahr noch
+nicht vollendet hat;
 
 b.
 
-mindestens vier Monaten bei mehr als einem Dienstjahr.
+mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
+2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
+
+tember 195211 oder kantonaler Gesetze.
 Art. 10
 
 Betreuungszulage
@@ -283,14 +287,28 @@ eine Betreuungszulage hat.
 2 Der Arbeitgeber richtet die Zulage mindestens bis zum vollendeten 16. Altersjahr
 
 des Kindes und für in Ausbildung stehende Kinder bis zum vollendeten 25. Altersjahr aus.
-3 Die Zulage beträgt bei Vollzeitbeschäftigung jährlich mindestens:
-
 6
 7
 8
 9
+10
+11
 
 4
+
+SR 822.21
+SR 822.11
+SR 822.111
+SR 220
+Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
+Mutterschaftsentschädigung im Bundespersonalrecht (AS 2005 2479).
+SR 834.1
+
+Rahmenverordnung
+
+172.220.11
+
+3 Die Zulage beträgt bei Vollzeitbeschäftigung jährlich mindestens:
 
 a.
 
@@ -300,16 +318,7 @@ b.
 
 2400 Franken für jedes weitere zulagenberechtigte Kind.
 
-SR 822.21
-SR 822.11
-SR 822.111
-SR 220
-
-Rahmenverordnung
-
 Art. 11
-
-172.220.11
 
 Inkrafttreten
 (Art. 42 BPG)
