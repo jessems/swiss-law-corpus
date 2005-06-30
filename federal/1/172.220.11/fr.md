@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20031101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,12 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 14 octobre 2003)
+du 20 décembre 2000 (Etat le 28 juin 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi fédérale du 24 mars 2000 sur le personnel de la Confédération
 (LPers)1,
 arrête:
-
 Art. 1
 
 Objet et champ d’application
@@ -47,6 +46,7 @@ d’exécution fixant les exigences minimales à remplir en matière de règles 
 de droit du travail. Il peut confier aux directions des EPF et des établissements de
 recherche le soin de fixer les modalités.
 3 Les dispositions d’exécution édictées par le Conseil des EPF en vertu de l’al. 2
+
 doivent être approuvées par le Conseil fédéral pour être valables.
 
 RO 2001 912
@@ -63,7 +63,6 @@ pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001 – RS 172
 1
 
 172.220.11
-
 Art. 3
 
 Personnel fédéral
@@ -86,9 +85,8 @@ Reporting
 
 1 Les employeurs font connaître les objectifs, les mesures et les instruments de leur
 
-politique du personnel qui ont une portée politique, financière ou économique
-majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil
-fédéral et l’Assemblée fédérale puissent vérifier:
+politique du personnel qui ont une portée politique, financière ou économique majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil fédéral
+et l’Assemblée fédérale puissent vérifier:
 a.
 
 si les objectifs fixés dans la LPers peuvent être atteints;
@@ -113,6 +111,7 @@ des changements planifiés et des changements effectifs survenus dans le
 domaine du personnel.
 
 3 Le Département fédéral des finances (DFF) peut demander que d’autres données
+
 concernant la politique du personnel lui soient fournies.
 4 Le rapport est adressé aux autorités suivantes:
 
@@ -135,9 +134,7 @@ d.
 les organisations et les tiers chargés de tâches administratives l’adressent au
 département dont ils dépendent ou à la Chancellerie fédérale.
 
-5 Les départements et la Chancellerie fédérale fournissent à l’Office fédéral du per-
-
-sonnel les indications nécessaires au reporting. L’office évalue ces indications dans
+5 Les départements et la Chancellerie fédérale fournissent à l’Office fédéral du personnel les indications nécessaires au reporting. L’office évalue ces indications dans
 une perspective stratégique et les met en relation avec l’évolution économique et
 sociale afin que le Conseil fédéral dispose d’éléments lui permettant de mener une
 politique prospective en matière de personnel.
@@ -173,14 +170,14 @@ du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces ex
 minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting
 est régi par l’art. 4.
 3bis La Poste et les CFF peuvent engager des cadres jusqu’au deuxième échelon
-
-hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales, conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d’engagement de ces employés en tenant compte de la situation sur le marché
+hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
+conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d’engagement de ces employés en tenant compte de la situation sur le marché
 de l’emploi et dans l’administration fédérale. Les associations du personnel doivent
 être consultées avant l’adoption du règlement.5
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
+
 Confédération et ses entreprises en vertu du droit des obligations est assuré au Conseil fédéral, à l’intention de la Délégation des finances des Chambres fédérales, par
 l’intermédiaire du DFF/DETEC.
-
 Art. 6
 
 Contrats de durée déterminée
@@ -215,7 +212,6 @@ Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240).
 3
 
 172.220.11
-
 Art. 7
 
 Personnel fédéral
@@ -248,27 +244,41 @@ art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail8
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
 tions9.
-Art. 9
+Art. 910
 
 Congé de maternité
 (art. 17, al. 2, LPers)
 
-A la naissance de son enfant, l’employée bénéficie d’un congé payé de:
+1 A la naissance de son enfant, l’employée bénéficie d’un congé payé ou partielle-
+
+ment payé de:
 a.
 
-deux mois au minimum si elle ne peut justifier d’une année de service le jour
+98 jours au minimum si elle ne peut justifier d’une année de service le jour
 de l’accouchement;
 
 b.
 
 quatre mois au minimum si elle justifie de plus d’une année de service.
 
+2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
+
+perte de gain11 ou des lois cantonales sont réservées.
 Art. 10
 
 Allocations pour charges d’assistance
 (art. 31, al. 1, LPers)
 
 1 L’employeur verse à l’employé une allocation pour charge d’assistance:
+
+6
+7
+8
+9
+10
+11
+
+4
 
 a.
 
@@ -278,30 +288,27 @@ b.
 
 pour chaque enfant du conjoint ou chaque enfant recueilli qui dépend financièrement de lui;
 
+RS 822.21
+RS 822.11
+RS 822.111
+RS 220
+Nouvelle teneur selon le ch. I 1 de l'O du 10 juin 2005 portant introduction de l'allocation
+de maternité dans la législation sur le personnel de la Confédération (RO 2005 2479).
+RS 834.1
+
+Loi sur le personnel de la Confédération - Ordonnance-cadre
+
 c.
+
+172.220.11
 
 pour chaque enfant principalement à la charge de l’employé si la personne
 qui a la garde de l’enfant ne peut pas prétendre à une allocation.
 
 2 L’employeur verse l’allocation jusqu’à ce que l’enfant ait 16 ans révolus au moins,
+
 et jusqu’à ce qu’il ait 25 ans révolus au moins s’il est en formation.
 3 L’allocation versée aux employés à plein temps s’élève à:
-
-6
-7
-8
-9
-
-4
-
-RS 822.21
-RS 822.11
-RS 822.111
-RS 220
-
-Loi sur le personnel de la Confédération - Ordonnance-cadre
-
-172.220.11
 
 a.
 
