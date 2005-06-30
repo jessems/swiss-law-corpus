@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordinanza del 24 ottobre 1979 concernente la giustizia penale militare (OGPM)"
 short: "OGPM"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20040101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ concernente la giustizia penale militare
 322.2
 
 (OGPM)
-del 24 ottobre 1979 (Stato 10 febbraio 2004)
+del 24 ottobre 1979 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
-visti gli articoli 81 capoverso 5, 195 capoverso 5, 199 e 214 del Codice penale militare del 13 giugno 19271 (CPM);
+visti gli articoli 81 capoverso 5, 195 capoverso 5, 199 e 214 del Codice penale
+militare del 13 giugno 19271 (CPM);
 visti gli articoli 6, 10, 26 capoverso 2, 27 capoverso 2, 83, 84 capoverso 5, 93 e 218
 della procedura penale militare del 23 marzo 19792 (PPM);
-visti gli articoli 13 capoverso 5 e 42 capoverso 2 della legge militare del 3 febbraio
-19953 (LM);
+visti gli articoli 13 capoverso 5 e 42 capoverso 2 della legge militare
+del 3 febbraio 19953 (LM);
 visto l’articolo 128 capoverso 2 della legge del 1° ottobre 19254 sulle dogane,5
 ordina:
 
@@ -48,7 +49,6 @@ Obbligo di servizio dei membri della giustizia militare
 1 I membri della giustizia militare si tengono costantemente pronti a entrare in servi-
 
 zio, sempre che non siano in congedo o dispensati. Nel quadro del totale obbligatorio
-dei loro giorni di servizio, essi prestano servizio secondo il bisogno per l’intera
 RU 1979 1880
 1
 RS 321.0
@@ -62,7 +62,8 @@ RS 631.0
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
 6
-RS 511.22
+[RU 1999 941 2903 art. 121 n. 1, 2001 190 I art. 121 n. 1. RU 2004 5299 art. 43]. Vedi
+ora l'O del 10 dic. 2004 sui controlli militari (RS 511.22).
 7
 RS 512.21
 8
@@ -78,6 +79,7 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 
 Giustizia penale militare
 
+dei loro giorni di servizio, essi prestano servizio secondo il bisogno per l’intera
 durata dell’obbligo di prestare servizio militare. Essi sono soggetti all’obbligo di
 prestare servizio militare fino alla fine dell’anno in cui compiono 50 anni. L’obbligo
 di prestare servizio militare può essere prorogato su base volontaria.
@@ -127,9 +129,7 @@ Art. 6
 Uniforme
 
 1 I membri della giustizia militare prestano servizio in uniforme.
-2 Eccezionalmente, l’uditore in capo può ordinare che il servizio sia compiuto in abiti
 
-borghesi.
 10
 11
 12
@@ -146,6 +146,9 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 
 Ordinanza
 
+2 Eccezionalmente, l’uditore in capo può ordinare che il servizio sia compiuto in abiti
+
+borghesi.
 Art. 7
 
 Subordinazione amministrativa, potere disciplinare
@@ -155,9 +158,7 @@ Subordinazione amministrativa, potere disciplinare
 in capo. È riservata la facoltà dei presidenti dei tribunali militari di impartire agli
 uditori, ai giudici istruttori e ai segretari assegnati al loro tribunale istruzioni per
 l’andamento degli affari e l’organizzazione del tribunale.
-1bis Se presso un tribunale sono impiegati più presidenti, il primo presidente discipli-
-
-na, se necessario, le facoltà d’impartire istruzioni nell’ordine generale di servizio.13
+1bis Se presso un tribunale sono impiegati più presidenti, il primo presidente disciplina, se necessario, le facoltà d’impartire istruzioni nell’ordine generale di servizio.13
 2 I membri della giustizia militare sottostanno al potere disciplinare dell’uditore in
 
 capo.
@@ -176,8 +177,7 @@ Art. 9
 
 Difesa di fiducia
 
-I membri della giustizia militare non possono fungere da difensori davanti al tribunale nel quale sono incorporati. Davanti agli altri tribunali militari, possono
-intervenire come difensori di fiducia soltanto con il consenso dell’uditore in capo.
+I membri della giustizia militare non possono fungere da difensori davanti al tribunale nel quale sono incorporati. Davanti agli altri tribunali militari, possono intervenire come difensori di fiducia soltanto con il consenso dell’uditore in capo.
 
 Capitolo 2: Tribunali
 Sezione 1: In generale
@@ -187,25 +187,15 @@ Ordine generale di servizio
 
 1 All’inizio dell’anno, i presidenti dei tribunali militari emanano un ordine generale
 
-di servizio che dev’essere approvato dall’uditore in capo. L’ordine contiene le
-prescrizioni generali di servizio per l’attività del tribunale, nonché:
+di servizio che dev’essere approvato dall’uditore in capo. L’ordine contiene le prescrizioni generali di servizio per l’attività del tribunale, nonché:
+a.
 
 13
 14
 15
 
-a.
-
 il nome, il grado, l’indirizzo privato e professionale, i relativi numeri di telefono e di telefax e l’indirizzo di posta elettronica dei membri della giustizia
 militare attribuiti;
-
-b.
-
-l’elenco dei giudici e dei giudici supplenti;
-
-c.
-
-l’elenco dei difensori d’ufficio;
 
 Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
@@ -218,6 +208,14 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 322.2
 
 Giustizia penale militare
+
+b.
+
+l’elenco dei giudici e dei giudici supplenti;
+
+c.
+
+l’elenco dei difensori d’ufficio;
 
 d.
 
@@ -268,11 +266,9 @@ Art. 12
 
 Contabile, firme
 
-1 La
+1 La cancelleria del tribunale tiene la contabilità. In caso di servizio attivo o di ser-
 
-cancelleria del tribunale tiene la contabilità. In caso di servizio attivo o di
-servizio d’assistenza ad ogni tribunale militare è assegnato un contabile.19
-
+vizio d’assistenza ad ogni tribunale militare è assegnato un contabile.19
 2 Il conto generale, i controlli e i giustificativi sono firmati dal presidente del tribuna-
 
 le.20
@@ -290,7 +286,8 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 (RU 2003 4541).
 Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
 
@@ -328,25 +325,23 @@ il paracadutismo.
 3 I giudici istruttori incorporati nello stato maggiore dell’uditore in capo possono
 
 essere attivi come giudici istruttori straordinari per tutti i tribunali militari.
-Art. 1626 Procedimento contro ufficiali superiori
+Art. 1626
+
+Procedimento contro ufficiali superiori
+
 1 L’uditore in capo affida l’inchiesta preparatoria contro un ufficiale superiore ad un
 
 ufficiale superiore della giustizia militare.
 2 Spontaneamente, su richiesta dell’interessato o su richiesta del giudice istruttore,
 
-l’uditore in capo può affidare anche l’assunzione preliminare delle prove ad un
-ufficiale superiore della giustizia militare.
-Art. 16a27 Audizioni giusta la legge concernente l’aiuto alle vittime di reati
-L’uditore in capo può designare giudici istruttori speciali nonché segretari speciali
-per effettuare le audizioni conformemente all’articolo 6 capoverso 3 della legge
-federale del 4 ottobre 199128 concernente l’aiuto alle vittime di reati (LAV).
+l’uditore in capo può affidare anche l’assunzione preliminare delle prove ad un ufficiale superiore della giustizia militare.
+
 21
 22
 23
 24
 25
 26
-27
 
 Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
@@ -357,14 +352,21 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 26 ott. 1994, in vigore dal 1° gen. 1995 (RU 1995 32).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
 
 5
 
 322.2
+Art. 16a27
 
 Giustizia penale militare
+
+Audizioni giusta la legge concernente l’aiuto alle vittime di reati
+
+L’uditore in capo può designare giudici istruttori speciali nonché segretari speciali
+per effettuare le audizioni conformemente all’articolo 6 capoverso 3 della legge
+federale del 4 ottobre 199128 concernente l’aiuto alle vittime di reati (LAV).
 
 Sezione 4: Tribunali militari d’appello
 Art. 1729
@@ -402,6 +404,24 @@ Accusa
 partecipato alla procedura dinnanzi al tribunale militare.
 2 Se questi è impedito, il rappresentante dell’accusa è designato dall’uditore in capo.
 
+27
+28
+29
+30
+
+6
+
+Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+RS 312.5
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+
+322.2
+
+Ordinanza
+
 Capitolo 3: Uditore in capo
 Art. 20
 
@@ -411,27 +431,6 @@ Vigilanza sulla procedura
 
 sotto il profilo organizzativo e può prendere disposizioni in merito.31
 2 Egli consiglia i giudici istruttori e gli uditori sulle questioni tecniche.32
-
-28
-29
-30
-31
-32
-
-6
-
-RS 312.5
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-
-322.2
-
-Ordinanza
 
 Art. 21
 
@@ -444,8 +443,7 @@ dal presidente del tribunale militare:
 1. il giorno della seduta con le trattande,
 2. il dispositivo della sentenza,
 3.33 alla fine di ogni mese, un sommario degli affari pendenti presso il tribunale,
-4.34 annualmente, ad una data stabilita dall’uditore in capo, il rapporto
-d’attività del tribunale;
+4.34 annualmente, ad una data stabilita dall’uditore in capo, il rapporto d’attività del tribunale;
 
 b.
 
@@ -466,9 +464,32 @@ Art. 22
 
 Esame di domande di grazia
 
-L’uditore in capo esamina le domande di grazia in materia penale militare e fa
-rapporto e proposta all’autorità cui spetta il diritto di grazia. Sono eccettuati i casi in
-cui il diritto di grazia spetta all’Assemblea federale.
+L’uditore in capo esamina le domande di grazia in materia penale militare e fa rapporto e proposta all’autorità cui spetta il diritto di grazia. Sono eccettuati i casi in cui
+il diritto di grazia spetta all’Assemblea federale.
+31
+32
+33
+34
+35
+36
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Abrogato dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+
+7
+
+322.2
+
+Giustizia penale militare
 
 Capitolo 4: Assistenza giudiziaria, estradizione
 Art. 23
@@ -479,37 +500,23 @@ Assistenza tra tribunali militari
 
 di inchiesta e essere chiesta soltanto se consente di evitare difficoltà linguistiche,
 notevoli perdite di tempo o spese sproporzionate.
-2 Le domande d’assistenza giudiziaria devono essere indirizzate al presidente del
+2 Le domande d’assistenza giudiziaria devono essere indirizzate al presidente del tri-
 
-tribunale richiesto; questi ne affida il disbrigo a un giudice istruttore.
+bunale richiesto; questi ne affida il disbrigo a un giudice istruttore.
+Art. 2437
 
-33
-34
-35
-36
+Assistenza giudiziaria internazionale
 
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-Abrogato dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-
-7
-
-322.2
-
-Giustizia penale militare
-
-Art. 2437 Assistenza giudiziaria internazionale
 1 Può essere chiesta l’assistenza giudiziaria all’estero soltanto se si tratta di reati di
+
 diritto comune. Le domande d’assistenza devono essere inviate al destinatario per il
 tramite dell’Ufficio dell’uditore in capo38. Gli atti di procedura all’estero necessitano
 del consenso dell’uditore in capo.
 2 Le relazioni dirette con imputati o rappresentanze svizzere all’estero sono vietate.
-
 Se uno svizzero vivente all’estero dev’essere informato di un’imputazione o di una
 sentenza, la pertinente comunicazione dev’essergli inviata per il tramite dell’uditore
 in capo.
+
 Art. 25
 
 Estradizione
@@ -518,7 +525,6 @@ Estradizione
 
 comune e conformemente al diritto d’estradizione. Le proposte d’apertura di procedure d’estradizione devono essere presentate all’Ufficio dell’uditore in capo.
 2 I procedimenti penali militari contro persone estradate alla Svizzera possono essere
-
 proseguiti o ripresi soltanto se le restrizioni al perseguimento penale derivanti dal
 diritto di estradizione non vi si oppongono o sono state eliminate.
 
@@ -533,10 +539,24 @@ Conflitto di giurisdizione tra tribunali militari
 
 adito per primo avvia la procedura di composizione con memoria scritta e motivata
 al tribunale militare di cassazione. Il presidente del tribunale militare di cassazione si
+
+37
+38
+
+8
+
+Nuovo testo giusta il n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997
+(RU 1996 3259).
+Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
+
+322.2
+
+Ordinanza
+
 fa inviare un parere scritto dal presidente dell’altro tribunale militare, dopo di che il
 tribunale militare di cassazione decide.
 2 Se il conflitto di giurisdizione tra tribunali militari trae origine da una decisione
-
 dell’uditore in capo giusta l’articolo 31 della procedura penale militare, anche
 l’uditore in capo deve, dopo i tribunali interessati, dare il suo parere per scritto.
 
@@ -548,22 +568,9 @@ Blocco dei documenti d’identità
 1 In caso di pericolo di fuga, all’indiziato od imputato possono essere tolti il passa-
 
 porto e la carta d’identità e bloccata la possibilità di ottenerne di nuovi.
-37
-38
+2 Le domande di blocco dei documenti d’identità riguardo a Svizzeri all’estero devo-
 
-8
-
-Nuovo testo giusta il n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
-Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
-
-322.2
-
-Ordinanza
-
-2 Le domande di blocco dei documenti d’identità riguardo a Svizzeri all’estero
-devono essere indirizzate all’Ufficio dell’uditore in capo.
-
+no essere indirizzate all’Ufficio dell’uditore in capo.
 Art. 28
 
 Ricerca dell’imputato
@@ -578,12 +585,10 @@ Art. 29
 
 Segnalazioni
 
-1 Segnalazioni
+1 Segnalazioni nel Repertorio svizzero dei segnalamenti39 possono essere fatte pub-
 
-nel Repertorio svizzero dei segnalamenti39 possono essere fatte
-pubblicare dai presidenti dei tribunali militari d’appello e dei tribunali militari, come
+blicare dai presidenti dei tribunali militari d’appello e dei tribunali militari, come
 anche dai giudici istruttori.
-
 2 La cancelleria del tribunale competente provvede alle relazioni con il Repertorio
 svizzero dei segnalamenti.40
 3 Tale cancelleria provvede a tutte le segnalazioni e a tutte le revoche chieste dagli
@@ -599,12 +604,24 @@ Revoca della segnalazione
 segnalazione nel Repertorio svizzero dei segnalamenti dev’essere revocata
 quando non ve ne siano più i motivi (arresto, desistenza dal procedimento, assoluzione ecc.).
 
-2 La revoca è ordinata:
-
 39
 40
 41
-42
+
+Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+
+9
+
+322.2
+
+Giustizia penale militare
+
+2 La revoca è ordinata:
 
 a.
 
@@ -613,30 +630,15 @@ dal giudice istruttore, durante l’istruzione preparatoria;
 b.
 
 dall’uditore, in caso di desistenza dal procedimento giusta l’articolo 116
-della procedura penale militare42 e in caso di liquidazione della causa
-mediante decreto d’accusa;
+PPM e in caso di liquidazione della causa mediante decreto d’accusa;
 
 c.
 
 dal presidente del tribunale presso cui la causa è pendente, nell’ulteriore
 decorso della procedura.
 
-Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-RS 322.1
-
-9
-
-322.2
-
-Giustizia penale militare
-
 Sezione 3: Privazione della libertà
-Art. 3143
+Art. 3142
 
 Controllo della carcerazione
 
@@ -648,7 +650,7 @@ proroga e la fine alla cancelleria del tribunale.
 
 (art. 55a e 59 cpv. 2 PPM) è superata, la cancelleria del tribunale ne informa senza
 indugio l’uditore in capo.
-Art. 3244
+Art. 3243
 
 Primo interrogatorio in caso di carcerazione
 
@@ -669,20 +671,12 @@ Opposizione
 
 1 Se il detentore di documenti o di supporti d’immagine e di suono si oppone alla
 
-perquisizione, gli oggetti sono sigillati e posti sotto custodia (art. 67 cpv. 3 PPM45).
-Il giudice istruttore fa rapporto al presidente del tribunale militare e presenta la sua
+perquisizione, gli oggetti sono sigillati e posti sotto custodia (art. 67 cpv. 3 PPM). Il
+giudice istruttore fa rapporto al presidente del tribunale militare e presenta la sua
 domanda. Il presidente del tribunale militare chiede il parere scritto dell’interessato.
-Notifica per scritto la sua decisione, brevemente motivata, al giudice istruttore e
-all’interessato.46
-2 Se spetta al tribunale decidere sull’ammissibilità della perquisizione, l’interessato
 
-dev’essere udito a verbale o dev’essergli offerta la possibilità di esprimersi per
-scritto.
-
+42
 43
-44
-45
-46
 
 10
 
@@ -690,12 +684,17 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 (RU 2003 4541).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
-RS 322.1
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
 
 322.2
 
 Ordinanza
+
+Notifica per scritto la sua decisione, brevemente motivata, al giudice istruttore e
+all’interessato.44
+2 Se spetta al tribunale decidere sull’ammissibilità della perquisizione, l’interessato
+
+dev’essere udito a verbale o dev’essergli offerta la possibilità di esprimersi per
+scritto.
 
 Sezione 5: Disposizioni diverse
 Art. 35
@@ -705,7 +704,7 @@ Particolari provvedimenti istruttori
 Su proposta del giudice istruttore, l’uditore in capo decide circa speciali misure da
 prendere durante l’istruzione, in particolare circa la promessa di una ricompensa per
 l’identificazione o la cattura dell’autore del reato.
-Art. 35a47
+Art. 35a45
 
 Servizio di picchetto
 
@@ -742,7 +741,7 @@ g.
 
 allo stato maggiore del capo dell’esercito.
 
-Art. 35b48
+Art. 35b46
 
 Atti
 
@@ -753,46 +752,46 @@ la dopo cinque anni dal disbrigo definitivo dell’affare.
 
 custoditi permanentemente per ragioni storiche o giuridiche.
 3 Gli atti concernenti reati militari possono essere distrutti soltanto quando la persona
+
 giudicata è deceduta da almeno 5 anni, e:
-
-47
-48
-49
-
 a.
 
-se è stata assolta o punita soltanto disciplinarmente: non appena è stata
-prosciolta dall’obbligo militare;
+44
+45
+46
+
+se è stata assolta o punita soltanto disciplinarmente: non appena è stata prosciolta dall’obbligo militare;
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I
+dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+
+11
+
+322.2
+
+Giustizia penale militare
 
 b.
 
 se è stata condannata esclusivamente per reati giusta gli articoli 61 a 85 del
-Codice penale militare49 a una multa, agli arresti o all’incarcerazione: non
-appena ha superato i 60 anni d’età;
+CPM a una multa, agli arresti o all’incarcerazione: non appena ha superato i
+60 anni d’età;
 
 c.
 
 in tutti gli altri casi: non appena ha superato i 90 anni d’età.
 
-Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O
-del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-RS 321.0
-
-11
-
-322.2
 Art. 36
-
-Giustizia penale militare
 
 Informazione del pubblico
 
 1 Il giudice istruttore, d’intesa con il servizio dell’informazione dell’Ufficio dell’udi-
 
 tore in capo, informa il pubblico su un procedimento penale in corso, qualora ciò sia
-opportuno per la gravità oggettiva del caso o se vi è una grande esigenza d’informazione del pubblico.50
-1bis L’uditore in capo dev’essere informato al più presto.51
+opportuno per la gravità oggettiva del caso o se vi è una grande esigenza d’informazione del pubblico.47
+1bis L’uditore in capo dev’essere informato al più presto.48
 2 L’informazione non deve compromettere lo scopo dell’inchiesta né dare un giudi-
 
 zio anticipato circa l’esito del dibattimento.
@@ -822,20 +821,11 @@ dev’essere firmato dal sostituto. Il diritto di firma non può essere delegato
 persone.
 2 Gli ordini d’inchiesta contro i comandanti di scuola, di corso di formazione o di
 
-corso sono emanati dall’ufficiale generale superiore.52
-Art. 3953 Ordine d’inchiesta, competenza fuori del servizio
-1 In caso di reati commessi fuori del servizio, l’uditore in capo ordina l’assunzione
+corso sono emanati dall’ufficiale generale superiore.49
 
-preliminare delle prove o l’istruzione preparatoria.
-2 Qualora contrariamente ad una richiesta l’uditore in capo non ordini un’assunzione
-
-preliminare delle prove o un’istruzione preparatoria, il capo del DDPS decide su
-domanda del richiedente.
-
-50
-51
-52
-53
+47
+48
+49
 
 12
 
@@ -844,20 +834,29 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
 
 322.2
 
 Ordinanza
 
+Art. 3950
+
+Ordine d’inchiesta, competenza fuori del servizio
+
+1 In caso di reati commessi fuori del servizio, l’uditore in capo ordina l’assunzione
+
+preliminare delle prove o l’istruzione preparatoria.
+2 Qualora contrariamente ad una richiesta l’uditore in capo non ordini un’assunzione
+
+preliminare delle prove o un’istruzione preparatoria, il capo del DDPS decide su
+domanda del richiedente.
 Art. 40
 
 Revoca di ordini d’inchiesta
 
 1 L’ordine di procedere a un’assunzione preliminare di prove o all’istruzione prepa-
 
-ratoria può essere revocato sintanto che il giudice istruttore non abbia aperto la
-procedura.
+ratoria può essere revocato sintanto che il giudice istruttore non abbia aperto la procedura.
 2 La stessa cosa vale per la trasformazione dell’ordine di procedere all’istruzione
 
 preparatoria in un ordine di procedere all’assunzione preliminare delle prove.
@@ -865,12 +864,10 @@ Art. 41
 
 Decisione d’apertura
 
-1 Immediatamente
+1 Immediatamente dopo aver ricevuto l’ordine d’inchiesta, il giudice istruttore esa-
 
-dopo aver ricevuto l’ordine d’inchiesta, il giudice istruttore
-esamina d’ufficio la competenza di chi ha ordinato l’inchiesta, come anche la competenza per materia e per luogo del suo tribunale. Egli ne indica la risultanza nella
+mina d’ufficio la competenza di chi ha ordinato l’inchiesta, come anche la competenza per materia e per luogo del suo tribunale. Egli ne indica la risultanza nella
 decisione d’apertura.
-
 2 La decisione d’apertura contiene inoltre:
 
 a.
@@ -888,12 +885,33 @@ Obbligo di comunicazione
 L’autorità che ha ordinato un’assunzione preliminare di prove informa le persone
 direttamente interessate sull’esito dell’affare qualora non sia dato altro seguito alla
 procedura.
-Art. 42a54 Diritti della vittima
-Prima della conclusione dell’assunzione preliminare delle prove, alla vittima nel
-senso dell’articolo 2 LAV55 deve essere data la possibilità di chiedere che un tribunale si pronunci. Se la vittima chiede il giudizio del tribunale, il giudice istruttore
-propone che sia ordinata l’istruzione preparatoria. Se la sua proposta è respinta, egli
-sottopone gli atti all’uditore in capo per la decisione (art. 101 cpv. 2 PPM).
-Art. 4356 Difesa in caso di assunzione preliminare delle prove
+Art. 42a51
+
+Diritti della vittima
+
+Prima della conclusione dell’assunzione preliminare delle prove, alla vittima nel senso dell’articolo 2 LAV52 deve essere data la possibilità di chiedere che un tribunale si
+pronunci. Se la vittima chiede il giudizio del tribunale, il giudice istruttore propone
+che sia ordinata l’istruzione preparatoria. Se la sua proposta è respinta, egli sottopone
+gli atti all’uditore in capo per la decisione (art. 101 cpv. 2 PPM).
+
+50
+51
+52
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
+RS 312.5
+
+13
+
+322.2
+Art. 4353
+
+Giustizia penale militare
+
+Difesa in caso di assunzione preliminare delle prove
+
 1 Nell’assunzione preliminare delle prove è ammessa la difesa.
 2 In casi gravi o qualora la fattispecie o le circostanze giuridiche siano particolar-
 
@@ -902,35 +920,19 @@ richiesta di quest’ultimo o su proposta del giudice istruttore.
 3 Il giudice istruttore autorizza il difensore ad assistere a certe operazioni d’inchiesta
 
 e a consultare gli atti, sempre che lo scopo dell’inchiesta non ne risulti pregiudicato.
-
-54
-55
-56
-
-Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
-RS 312.5
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-
-13
-
-322.2
 Art. 44
-
-Giustizia penale militare
 
 Difesa nell’istruzione preparatoria
 
-1 Il
+1 Il più tardi al momento dell’interrogatorio finale, il giudice istruttore consegna
 
-più tardi al momento dell’interrogatorio finale, il giudice istruttore consegna
 all’imputato la lista dei difensori d’ufficio del tribunale e gli comunica che, salvo
 motivi gravi (art. 127 cpv. 3 PPM), beneficia di un diritto di scelta. La consegna
-dell’elenco dev’essere verbalizzata.57
-
+dell’elenco dev’essere verbalizzata.54
 2 All’imputato che verosimilmente sarà tenuto in carcerazione preventiva per più di
-
 cinque giorni si deve di regola assegnare un difensore d’ufficio, sempreché non ne
 abbia già scelto uno di fiducia.
+
 Art. 45
 
 Estensione dell’istruzione preparatoria
@@ -939,10 +941,10 @@ Estensione dell’istruzione preparatoria
 
 conoscenza o che sono stati commessi dall’imputato dal momento d’emissione
 dell’ordine d’inchiesta, sempre che l’imputato debba risponderne dinanzi alla giurisdizione militare. Egli procede nello stesso modo riguardo alle persone che hanno
-partecipato al reato dell’imputato come coautori, istigatori o complici e che sottostanno alla giurisdizione militare.58
-2 La decisione d’estensione dell’istruzione preparatoria (art. 111 PPM59) deve indi-
+partecipato al reato dell’imputato come coautori, istigatori o complici e che sottostanno alla giurisdizione militare.55
+2 La decisione d’estensione dell’istruzione preparatoria (art. 111 PPM) deve indicare
 
-care esattamente la persona in causa ed i fatti.
+esattamente la persona in causa ed i fatti.
 Art. 46
 
 Altri reati
@@ -956,9 +958,25 @@ PPM) emettere un ordine di inchiesta.
 ordinaria o se l’imputato ha commesso anche altri reati il cui giudizio compete alle
 autorità penali ordinarie, il giudice istruttore sottopone gli atti, con la sua proposta,
 all’uditore in capo. Questi prende la decisione devoluta al Consiglio federale in virtù
-degli articoli 220 e 221 del Codice penale militare60. Se il caso è deferito alle autorità
-penali militari, il giudice istruttore estende corrispondentemente l’istruzione
-preparatoria.
+degli articoli 220 e 221 CPM. Se il caso è deferito alle autorità penali militari, il
+giudice istruttore estende corrispondentemente l’istruzione preparatoria.
+53
+54
+55
+
+14
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+
+322.2
+
+Ordinanza
+
 3 Se, oltre al reato dell’imputato il cui giudizio compete alle autorità penali militari,
 
 si accerta che un’infrazione indipendente, sottoposta alla giurisdizione penale ordinaria, è stata commessa da un’altra persona, il giudice istruttore ne fa denuncia alle
@@ -967,25 +985,7 @@ competenti autorità penali ordinarie.
 
 constata che non vi è alcuna fattispecie soggetta alla giurisdizione militare ma un
 reato perseguibile d’ufficio e soggetto alla giurisdizione civile, il giudice istruttore lo
-denuncia all’autorità civile competente.61
-57
-58
-59
-60
-61
-
-14
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-RS 322.1
-RS 321.0
-Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-
-322.2
-
-Ordinanza
-
+denuncia all’autorità civile competente.56
 Art. 47
 
 Indennità in caso di desistenza dal procedimento
@@ -998,7 +998,7 @@ nell’istruzione preparatoria.
 2 La decisione di indennizzo dev’essere brevemente motivata nella decisione di desi-
 
 stenza.
-Art. 4862
+Art. 4857
 Art. 49
 
 Spese
@@ -1008,7 +1008,10 @@ applica per analogia l’articolo 214 della procedura penale militare. L’uffic
 dell’uditore in capo provvede alla riscossione.
 
 Sezione 2: Dibattimento
-Art. 5063 Notificazione dell’atto di accusa
+Art. 5058
+
+Notificazione dell’atto di accusa
+
 1 Una copia dell’atto d’accusa è notificata ad ogni giudice, unitamente alla convoca-
 
 zione per il dibattimento.
@@ -1019,8 +1022,23 @@ Art. 51
 
 Procedura probatoria abbreviata
 
-Se la procedura probatoria è abbreviata (art. 137 PPM), l’accusato dev’essere
-nondimeno accuratamente interrogato sulla sua situazione personale.
+Se la procedura probatoria è abbreviata (art. 137 PPM), l’accusato dev’essere nondimeno accuratamente interrogato sulla sua situazione personale.
+
+56
+57
+58
+
+Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+Abrogato dal n. I dell’O del 29 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+
+15
+
+322.2
+
+Giustizia penale militare
+
 Art. 52
 
 Partecipazione al dibattimento
@@ -1031,27 +1049,13 @@ Partecipazione al dibattimento
 Art. 53
 
 Durata di una pena privativa della libertà e della prestazione di
-lavoro64
+lavoro59
 
 1 La durata di una pena privativa della libertà è espressa:
 
 a.
 
-62
-63
-64
-
 in giorni, per tutte le pene inferiori a un mese o con frazioni di mesi;
-
-Abrogato dal n. I dell’O del 29 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-
-15
-
-322.2
-
-Giustizia penale militare
 
 b.
 
@@ -1064,7 +1068,7 @@ in anni, per tutte le pene di un anno o di più anni interi.
 
 2 La durata della prestazione di lavoro di pubblico interesse deve essere espressa in
 
-giorni.65
+giorni.60
 Art. 54
 
 Calcolo della durata delle pene privative della libertà
@@ -1088,10 +1092,9 @@ Art. 56
 
 Confisca, pretese di risarcimento
 
-1 In caso di confisca di oggetti (art. 41 segg. CPM66), la sentenza indica se essi
+1 In caso di confisca di oggetti (art. 41 segg. CPM), la sentenza indica se essi devono
 
-devono essere resi inservibili o distrutti ovvero se la Confederazione può disporne
-liberamente.
+essere resi inservibili o distrutti ovvero se la Confederazione può disporne liberamente.
 2 Se doni o altri profitti da devolvere alla Confederazione non esistono più, la sen-
 
 tenza stabilisce la somma dovuta da chi li ha ricevuti.
@@ -1102,33 +1105,32 @@ Trasmissione dell’inserto
 Quando un inserto dev’essere trasmesso dopo la chiusura del procedimento penale
 militare a un ufficio o a un comando militare o a un’autorità amministrativa (p. es.
 per punizione disciplinare o per esame dell’idoneità al servizio), la pertinente decisione dev’essere indicata nella sentenza, immediatamente dopo il dispositivo.
-Art. 5867 Informazioni classificate
-1 Se gli atti contengono informazioni classificate come «SEGRETO» o «CONFI-
 
-DENZIALE», l’intero inserto e la sentenza devono essere classificati come
-«SEGRETO» o «CONFIDENZIALE». Eccezionalmente, i documenti classificati
-possono essere tolti dal fascicolo principale e raccolti in un fascicolo speciale. Gli
-atti del fascicolo principale non devono contenere alcuna indicazione relativa al
-contenuto degli atti classificati del fascicolo speciale.68
-2 La competenza di decidere circa l’abrogazione della classificazione spetta, d’intesa
-
-con il depositario del segreto:
-65
-66
-67
-68
+59
+60
 
 16
 
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
 Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-RS 321.0
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
 
 322.2
 
 Ordinanza
 
+Art. 5861
+
+Informazioni classificate
+
+1 Se gli atti contengono informazioni classificate come «SEGRETO» o «CONFI-
+
+DENZIALE», l’intero inserto e la sentenza devono essere classificati come «SEGRETO» o «CONFIDENZIALE». Eccezionalmente, i documenti classificati possono essere tolti dal fascicolo principale e raccolti in un fascicolo speciale. Gli atti del
+fascicolo principale non devono contenere alcuna indicazione relativa al contenuto
+degli atti classificati del fascicolo speciale.62
+2 La competenza di decidere circa l’abrogazione della classificazione spetta, d’intesa
+
+con il depositario del segreto:
 a.
 
 durante l’assunzione preliminare delle prove o l’istruzione preparatoria: al
@@ -1148,7 +1150,7 @@ Menzione della forza di cosa giudicata e ordine d’esecuzione
 
 Il presidente certifica nell’inserto e nell’esemplare della sentenza la forza di cosa
 giudicata e l’ordine d’esecuzione.
-Art. 6069
+Art. 6063
 
 Comunicazione del dispositivo della sentenza
 
@@ -1165,15 +1167,31 @@ b. immediatamente dopo che la sentenza ha acquisito forza di cosa giudicata:
 2. al Cantone d’esecuzione in vista della riscossione delle multe e delle
 spese.
 
-Art. 60a70
+Art. 60a64
 
 Notificazione di esemplari della sentenza
 
 1 La notificazione di esemplari della sentenza incombe alla cancelleria del tribunale.
 2 Esemplari della sentenza sono notificati ai destinatari seguenti:
 
-69
-70
+61
+62
+63
+64
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
+Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I
+dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+
+17
+
+322.2
+
+Giustizia penale militare
 
 a.
 
@@ -1201,22 +1219,12 @@ f.
 
 all’Organo d’esecuzione del servizio civile, nei casi previsti all’articolo 81
 capoversi 3 e 4 CPM;
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O
-del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-
-17
-
-322.2
-
-Giustizia penale militare
 
 g.
 
-al comandante che ha emanato l’ordine per l’istruzione preparatoria o al
-servizio che ha presentato la proposta d’apertura di un procedimento penale,
-per conoscenza e trasmissione al comandante dell’attuale unità di incorporazione della persona condannata;
+al comandante che ha emanato l’ordine per l’istruzione preparatoria o al servizio che ha presentato la proposta d’apertura di un procedimento penale, per
+conoscenza e trasmissione al comandante dell’attuale unità di incorporazione
+della persona condannata;
 
 h.
 
@@ -1234,27 +1242,34 @@ k.
 al Servizio della posta da campo, in caso di reati in materia di posta da
 campo;
 
-l.
-
-all’Ufficio federale dell’assicurazione militare, nei casi in cui sia stata ferita
-o uccisa una persona coperta dall’assicurazione militare;
-
+l.65 all’assicurazione militare, nei casi in cui sia stata ferita o uccisa una persona
+coperta dall’assicurazione militare;
 m. al capo della giustizia militare delle Forze aeree, in caso di infortuni o incidenti nel servizio di volo o nel servizio di lancio con il paracadute;
 n.
 
-al Ministero pubblico della Confederazione, in caso di spionaggio o di
-perturbazione della sicurezza militare.
+al Ministero pubblico della Confederazione, in caso di spionaggio o di perturbazione della sicurezza militare.
 
 3 Se sono state riscontrate carenze nelle prescrizioni o nel materiale, le sentenze sono
 
 inviate in forma anonimizzata al capo dell’esercito e ai comandanti delle due Forze
-armate e dell’Istruzione superiore dei quadri; in vece della notificazione della
-sentenza può eventualmente essere steso un rapporto.
+armate e dell’Istruzione superiore dei quadri; in vece della notificazione della sentenza può eventualmente essere steso un rapporto.
 4 Per la notificazione di sentenze che contengono fatti che debbono essere tenuti
 
 segreti vanno osservati l’articolo 154 capoverso 2 PPM e l’articolo 58 della presente
 ordinanza.
-Art. 6171
+
+65
+
+18
+
+Nuovo testo giusta il n. 4 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
+
+322.2
+
+Ordinanza
+
+Art. 6166
 
 Restituzione di oggetti, di beni e di atti giudiziari
 
@@ -1272,60 +1287,38 @@ Comunicazione di sentenze all’estero
 Le sentenze da notificare all’estero sono trasmesse al destinatario per il tramite
 dell’Ufficio dell’uditore in capo.
 
-71
-
-18
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-
-322.2
-
-Ordinanza
-
-Sezione 3:...72
+Sezione 3:...67
 Art. 63
 
 Sezione 4: Pretese di diritto civile
-Art. 64 e 6573
+Art. 64 e 6568
 
 Capitolo 3: Rimedi giuridici
 Art. 66
 
 Comunicazione
 
-Il segretario del tribunale che ha preso la decisione annuncia senza indugio alla
-controparte il deposito o il ritiro di un rimedio giuridico (appello, ricorso per cassazione, ricorso).
-Art. 6774 Revisione; inchieste
+Il segretario del tribunale che ha preso la decisione annuncia senza indugio alla controparte il deposito o il ritiro di un rimedio giuridico (appello, ricorso per cassazione,
+ricorso).
+Art. 6769
+
+Revisione; inchieste
+
 Se, in caso di domanda di revisione, sono necessarie nuove inchieste da parte di un
 giudice istruttore, questi è designato dall’uditore in capo, previa consultazione del
 presidente competente.
 
-Capitolo 4: Esecuzione di pene e misure
-Art. 68 Esecuzione75
-1 Il
+66
+67
+68
+69
 
-Cantone di domicilio dev’essere designato Cantone d’esecuzione quando il
-condannato o la persona assolta, punita disciplinarmente o condannata a pagare le
-spese, è domiciliato in Svizzera.
-
-2 Se la persona giudicata non è domiciliata in Svizzera o risiede verosimilmente per
-
-lungo tempo all’estero, il Cantone d’origine dev’essere designato Cantone d’esecuzione.
-3 L’uditore in capo è competente per affidare l’esecuzione di una pena privativa della
-
-libertà o di una misura di sicurezza a un Cantone diverso da quello di domicilio (art.
-212 PPM).
-
-72
-73
-74
-75
-
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
 Abrogato dal n. I dell’O del 20 nov. 1996 (RU 1996 3259).
 Abrogati dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
 
 19
 
@@ -1333,10 +1326,29 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 199
 
 Giustizia penale militare
 
+Capitolo 4: Esecuzione di pene e misure
+Art. 68
+
+Esecuzione70
+
+1 Il Cantone di domicilio dev’essere designato Cantone d’esecuzione quando il con-
+
+dannato o la persona assolta, punita disciplinarmente o condannata a pagare le spese,
+è domiciliato in Svizzera.
+2 Se la persona giudicata non è domiciliata in Svizzera o risiede verosimilmente per
+
+lungo tempo all’estero, il Cantone d’origine dev’essere designato Cantone d’esecuzione.
+3 L’uditore in capo è competente per affidare l’esecuzione di una pena privativa della
+
+libertà o di una misura di sicurezza a un Cantone diverso da quello di domicilio
+(art. 212 PPM).
 4 In caso di obbligo di prestare un lavoro di pubblico interesse, l’autorità d’ese-
 
-cuzione è l’Organo d’esecuzione del servizio civile.76
-Art. 6977 Riscossione delle spese e delle multe
+cuzione è l’Organo d’esecuzione del servizio civile.71
+Art. 6972
+
+Riscossione delle spese e delle multe
+
 Le spese e le multe addossate alla persona giudicata sono incassate dai Cantoni. Le
 spese devono essere rimesse alla Confederazione. Le multe sono lasciate al Cantone
 che la incassa.
@@ -1358,16 +1370,32 @@ Esecuzione della sentenza in caso di estradizione
 
 Se il condannato è stato estradato alla Svizzera per l’esecuzione di una sentenza,
 devono essere rispettate le condizioni cui lo Stato richiesto ha subordinato l’estradizione.
+
+70
+71
+72
+
+20
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
+Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I
+dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993
+(RU 1992 2394).
+
+322.2
+
+Ordinanza
+
 Art. 72
 
 Segnalazione in vista dell’esecuzione della sentenza
 
-1 La
+1 La segnalazione in vista dell’esecuzione della sentenza incombe al Cantone d’ese-
 
-segnalazione in vista dell’esecuzione della sentenza incombe al Cantone
-d’esecuzione.
-
-2 ...78
+cuzione.
+2 ...73
 
 Art. 73
 
@@ -1382,35 +1410,22 @@ giudice militare.
 sentenza, il giudice istruttore provvede affinché il Cantone d’esecuzione revochi la
 segnalazione. Se il condannato accetta la sentenza, il Cantone d’esecuzione revoca
 da sé la segnalazione.
-
-76
-77
-78
-
-20
-
-Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O
-del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-Nuovo testo giusta il n. I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993 (RU 1992 2394).
-Abrogato dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
-
-322.2
-
-Ordinanza
-
-Art. 7479
+Art. 7474
 
 Vigilanza sull’esecuzione
 
 Se la segnalazione in vista dell’esecuzione di una sentenza contumaciale non avviene
 entro tre mesi dalla condanna, la cancelleria del tribunale ne informa l’uditore in
 capo.
-Art. 7580
+Art. 7575
 
 Titolo terzo: Codice penale militare
 Capitolo 1: Disposizioni generali
 Sezione 1: Corpo delle guardie di confine
-Art. 7681 Ordine d’inchiesta
+Art. 7676
+
+Ordine d’inchiesta
+
 L’ordine di procedere all’assunzione preliminare delle prove o all’istruzione preparatoria contro un agente del Corpo delle guardie di confine è impartito dall’uditore in
 capo.
 Art. 77
@@ -1421,29 +1436,17 @@ Competenza
 
 e al giudizio dei reati, alla giurisdizione del tribunale militare competente per luogo
 (foro del luogo del reato commesso).
-2 Sono applicabili gli articoli 221 e 222 del Codice penale militare82 e l’articolo 46
+73
+74
+75
+76
 
-della presente ordinanza.
-
-Sezione 2: ...83
-Art. 78 a 8584
-
-79
-80
-81
-82
-83
-84
-
+Abrogato dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
 Abrogato dal n. I dell’O dell’11 nov. 1992 (RU 1992 2394).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-RS 321.0
-Abrogata(i) dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di detta
-modificazione alla fine del presente testo.
-Abrogata(i) dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di detta
-modificazione alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
 
 21
 
@@ -1451,8 +1454,13 @@ modificazione alla fine del presente testo.
 
 Giustizia penale militare
 
+2 Sono applicabili gli articoli 221 e 222 del CPM e l’articolo 46 della presente ordinanza.
+
+Sezione 2: ...77
+Art. 78 a 8578
+
 Sezione 3: Esecuzione della pena per gli obiettori di coscienza
-Art. 86 a 9085
+Art. 86 a 9079
 
 Capitolo 2: Procedura in caso di reati contro l’onore
 Art. 91
@@ -1462,17 +1470,16 @@ Diritto speciale di querela
 1 L’organo
 
 competente ad ordinare l’istruzione preparatoria (art. 101 PPM) può
-presentare o ritirare una querela a tenore degli articoli 145, 146 e 148 del Codice
-penale militare86 indipendentemente dal diritto di querela della parte lesa.
+presentare o ritirare una querela a tenore degli articoli 145, 146 e 148 del CPM
+indipendentemente dal diritto di querela della parte lesa.
 
 2 Prima di ordinare l’istruzione preparatoria, l’organo competente, se presenta lui
 
 solo querela, deve chiarire se l’affare può essere composto in via amichevole o
 liquidato in via disciplinare.
-3 Il
+3 Il termine di querela (art. 148a CPM) vale anche per l’organo autorizzato a pre-
 
-termine di querela (art. 148a CPM) vale anche per l’organo autorizzato a
-presentarla.
+sentarla.
 Art. 92
 
 Querela della parte lesa
@@ -1487,7 +1494,25 @@ zione preparatoria. In queste caso, dev’essere indicato se l’organo che ordi
 3 In occasione del primo interrogatorio, il giudice istruttore informa la parte lesa sulle
 
 prescrizioni formali per la querela e le dà la possibilità, se del caso, di completarla o
-precisarla.87
+precisarla.80
+77
+78
+79
+80
+
+22
+
+Abrogata(i) dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di
+detta modificazione alla fine del presente testo.
+Abrogata(i) dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di
+detta modificazione alla fine del presente testo.
+Abrogati dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
+Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
+
+322.2
+
+Ordinanza
+
 Art. 93
 
 Ritiro della querela
@@ -1496,28 +1521,11 @@ Ritiro della querela
 
 procedimento (art. 116 e 117 PPM). Se il ritiro avviene più tardi, la desistenza dal
 procedimento è decisa dal tribunale.
-2 I documenti a tenore degli articoli 145 numero 6 e 146 numero 3 del Codice penale
-
-militare88 sono stesi dall’autorità che ha desistito dal procedimento.
-
-85
-86
-87
-88
-
-22
-
-Abrogati dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
-RS 321.0
-Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
-RS 321.0
-
-322.2
-
-Ordinanza
+2 I documenti a tenore degli articoli 145 numero 6 e 146 numero 3 del CPM sono
+stesi dall’autorità che ha desistito dal procedimento.
 
 Capitolo 3: Ordinamento disciplinare
-Art. 9489
+Art. 9481
 
 Divieto di delega
 
@@ -1529,7 +1537,7 @@ e al sostituto di quest’ultimo, alle persone direttamente subordinate al capo
 dell’esercito e allo Stato maggiore di condotta dell’esercito (Personale dell’esercito).
 2 Il potere disciplinare delegato non può esserlo oltre.
 
-Art. 9590
+Art. 9582
 
 Potere disciplinare
 
@@ -1538,50 +1546,41 @@ Potere disciplinare
 a.
 
 ai comandanti di truppa per le mancanze disciplinari commesse durante il
-servizio, eccettuate quelle commesse prima dell’arrivo sul luogo di raccolta
-della truppa e dopo il licenziamento;
+servizio;
 
 b.
 
-alle autorità militari cantonali nei casi poco gravi di
+alle autorità militari cantonali competenti nei casi poco gravi di
 1. omissione dell’ispezione obbligatoria, inosservanza di prescrizioni di
-servizio, abuso e sperpero di materiale nell’ambito dell’equipaggiamento della truppa e degli ufficiali;
+servizio, abuso e sperpero di materiale nell’ambito dell’equipaggiamento della truppa e degli ufficiali,
 2. omissione del tiro obbligatorio e violazione delle prescrizioni concernenti il tiro fuori del servizio;
 
 c.
 
-all’Ufficio federale competente in tutti gli altri casi e, per le truppe cantonali,
-all’autorità cantonale competente.
+allo Stato maggiore di condotta dell’esercito (Personale dell’esercito) in tutti
+gli altri casi.
 
-2 Il Dipartimento militare federale disciplina le competenze tra i Cantoni.
+2 Quando il potere disciplinare compete alle autorità militari cantonali, esso è eserci-
 
-Art. 96
+tato:
 
-Attribuzioni penali e competenze
+81
+82
 
-Le attribuzioni penali e le competenze sono determinate nell’allegato 2.
-Art. 97
+a.
 
-Delega del potere disciplinare
+nei confronti delle persone soggette all’obbligo di leva, dal Cantone che deve
+chiamarle al reclutamento;
 
-1 Il potere disciplinare nei confronti dei membri dell’esercito distaccati all’estero
+b.
 
-spetta all’addetto militare cui sono subordinati in virtù dell’ordine di distaccamento.
-Se le sue attribuzioni penali non bastano, l’inserto dev’essere trasmesso per disbrigo
-al capo dell’istruzione. In ogni caso, gli arresti devono essere eseguiti in Svizzera.
-2 Il potere disciplinare nei confronti di persone di condizione civile che contravven-
-
-gono alla legge federale del 23 giugno 195091 concernente la protezione delle opere
-militari o a disposizioni o misure d’applicazione di questa legge, come anche ad
-
-89
-90
-91
+nei confronti degli obbligati all’ispezione, dal Cantone sul cui territorio ha
+luogo l’ispezione;
 
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1990, in vigore dal 1° gen. 1990 (RU 1991 248).
-RS 510.518
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2003 4541, 2004 943).
 
 23
 
@@ -1589,12 +1588,46 @@ RS 510.518
 
 Giustizia penale militare
 
-istruzioni o ordini concernenti la preparazione o l’attuazione della mobilitazione
-dell’esercito (art. 2 n. 8 CPM92) spetta al capo dello stato maggiore generale.
-3 Una
+c.
 
-copia della decisione disciplinare dev’essere notificata al Dipartimento
-militare federale.
+in tutti gli altri casi, dal Cantone di domicilio o dal Cantone dell’ultimo
+domicilio.
+
+Art. 96
+
+Attribuzioni penali e competenze
+
+Le attribuzioni penali e le competenze sono determinate nell’allegato 2.
+Art. 9783
+
+Delega del potere disciplinare
+
+1 Il potere disciplinare nei confronti dei militari distaccati all’estero che non prestano
+
+servizio nei loro corpi di truppa o nelle loro formazioni né un servizio di promovimento della pace, spetta al comando d’invio o all’unità amministrativa d’invio. Se le
+attribuzioni penali non sono sufficienti, l’inserto è trasmesso all’organo superiore
+successivo. In ogni caso, gli arresti devono essere eseguiti in Svizzera.
+2 Il potere disciplinare nei confronti di persone di condizione civile spetta al capo
+
+dell’esercito e al suo sostituto nei casi di:
+a.
+
+infrazione alla legge federale del 23 giugno 195084 concernente la protezione
+delle opere militari o ad atti normativi o misure poggianti sulla medesima;
+
+b.
+
+violazione di segreti militari (art. 106 CPM);
+
+c.
+
+disobbedienza a misure prese dalle autorità militari o civili e finalizzate alla
+preparazione o all’attuazione della mobilitazione dell’esercito o alla tutela di
+segreti militari (art. 107 CPM).
+
+3 Una copia della decisione disciplinare è notificata alla Segreteria generale del
+
+DDPS.
 Art. 98
 
 Ordine di carcerazione
@@ -1612,17 +1645,21 @@ Locali d’arresti
 
 Nelle piazze d’armi dev’essere a disposizione un numero sufficiente di locali d’arresti. Se stazionata altrove, la truppa deve provvedere affinché vi siano a disposizione
 appropriati locali d’arresti.
-Art. 99a93
 
-Esecuzione della pena fuori del servizio
+83
+84
 
-1 Il Cantone di domicilio esegue gli arresti fuori del servizio.
-2 Il Cantone può eseguire le pene d’arresti nella forma della semiprigionia. L’articolo
+24
 
-4 capoverso 3 dell’ordinanza (1) del 13 novembre 197394 sul Codice penale svizzero
-è applicabile per analogia. Se l’arrestato abusa di questa facilitazione, l’autorità competente ordina l’esecuzione ordinaria degli arresti.
-3 Gli arresti fuori del servizio possono essere eseguiti in abiti borghesi.
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2003 4541, 2004 943).
+RS 510.518
 
+322.2
+
+Ordinanza
+
+Art. 99a85
 Art. 100
 
 Procedura disciplinare dinnanzi al tribunale
@@ -1635,22 +1672,8 @@ dell’uditore in capo e, se del caso, al Cantone d’esecuzione.
 
 riscossione.
 
-92
-93
-94
-
-24
-
-RS 321.0
-Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
-RS 311.01
-
-322.2
-
-Ordinanza
-
 Capitolo 4: Giurisdizione
-Art. 10195
+Art. 10186
 
 Giurisdizione in caso di reati in materia di circolazione stradale
 
@@ -1659,57 +1682,32 @@ domicilio al luogo di lavoro o al luogo d’impiego e viceversa, i militari di p
 sottostanno alla giurisdizione militare soltanto se le prescrizioni sulla circolazione
 sono state violate in relazione con un altro reato punibile ai sensi del Codice penale
 militare. Questa disposizione si applica anche nei casi in cui le persone summenzionate utilizzano un veicolo di servizio o indossano l’uniforme.
-Art. 101a96
+Art. 101a87
 
 Autorizzazione a procedere
 
 1 L’autorizzazione per attuare un processo penale ordinario giusta gli articoli 219
 
-capoverso 2 e 222 capoverso 1 CPM è rilasciata dall’Ufficio dell’uditore in capo.97
+capoverso 2 e 222 capoverso 1 CPM è rilasciata dall’Ufficio dell’uditore in capo.88
 2 Sono riservate le attribuzioni del comandante in capo dell’esercito.
-3 L’autorizzazione giusta l’articolo 222 del Codice penale militare non è richiesta
-quando un organo competente applica la legge federale del 24 giugno 197098
-concernente le multe disciplinari inflitte agli utenti della strada o una procedura
-cantonale di multe disciplinari.
+3 L’autorizzazione giusta l’articolo 222 del CPM non è richiesta quando un organo
 
-Titolo quarto: Disposizioni finali
-Art. 102 Abrogazioni
-Sono abrogati:
-1.
+competente applica la legge federale del 24 giugno 197089 concernente le multe
+disciplinari inflitte agli utenti della strada o una procedura cantonale di multe disciplinari.
 
-l’ordinanza del 27 dicembre 192799 concernente la vigilanza, durante il
-servizio, degli obbligati al servizio militare condannati condizionalmente;
+85
+86
+87
+88
+89
 
-2.
-
-il decreto del Consiglio federale del 18 settembre 1933100 concernente le
-disposizioni esecutive dell’articolo 3 numero 3 del Codice penale militare;
-
-3.
-
-il decreto del Consiglio federale del 29 settembre 1947101 su la procedura
-penale per il Corpo delle guardie di confine;
-
-4.
-
-il decreto del Consiglio federale del 15 maggio 1951102 per l’esecuzione del
-Codice penale militare e della legge sull’organizzazione giudiziaria e procedura penale per l’armata federale;
-
-95
-96
-97
-
+Introdotto dal n. I dell’O del 20 nov. 1996 (RU 1996 3259). Abrogato dal n. I dell’O del
+29 ott. 2003, con effetto dal 1° mar. 2004 (RU 2003 4541, 2004 943).
 Introdotto dal n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
 Originario art. 101.
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
-98
 RS 741.03
-99
-[CS 3 476]
-100 [CS 3 429]
-101 [CS 3 466]
-102 [RU 1951 453, 1954 192 art. 76 cpv. 2 lett. c]
 
 25
 
@@ -1717,60 +1715,79 @@ RS 741.03
 
 Giustizia penale militare
 
+Titolo quarto: Disposizioni finali
+Art. 102
+
+Abrogazioni
+
+Sono abrogati:
+1.
+
+l’ordinanza del 27 dicembre 192790 concernente la vigilanza, durante il servizio, degli obbligati al servizio militare condannati condizionalmente;
+
+2.
+
+il decreto del Consiglio federale del 18 settembre 193391 concernente le
+disposizioni esecutive dell’articolo 3 numero 3 del Codice penale militare;
+
+3.
+
+il decreto del Consiglio federale del 29 settembre 194792 su la procedura
+penale per il Corpo delle guardie di confine;
+
+4.
+
+il decreto del Consiglio federale del 15 maggio 195193 per l’esecuzione del
+Codice penale militare e della legge sull’organizzazione giudiziaria e procedura penale per l’armata federale;
+
 5.
 
-l’ordinanza del 29 maggio 1951103 concernente la contabilità della giustizia
+l’ordinanza del 29 maggio 195194 concernente la contabilità della giustizia
 militare;
 
 6.
 
-l’ordinanza del 29 gennaio 1954104 concernente la giustizia penale militare;
+l’ordinanza del 29 gennaio 195495 concernente la giustizia penale militare;
 
 7.
 
-il decreto del Consiglio federale del 14 febbraio 1968105 sull’esecuzione
-degli arresti repressivi per gli obiettori di coscienza;
+il decreto del Consiglio federale del 14 febbraio 196896 sull’esecuzione degli
+arresti repressivi per gli obiettori di coscienza;
 
 8.
 
-l’ordinanza del 15 maggio 1968106 concernente l’esecuzione dell’ordinamento disciplinare;
+l’ordinanza del 15 maggio 196897 concernente l’esecuzione dell’ordinamento
+disciplinare;
 
 9.
 
-l’ordinanza del 24 febbraio 1971107 sull’esecuzione militare della detenzione;
+l’ordinanza del 24 febbraio 197198 sull’esecuzione militare della detenzione;
 
-10. il decreto del Consiglio federale del 3 novembre 1971108 concernente i tribunali militari e i tribunali territoriali;
-11. la decisione del Dipartimento militare federale del 4 agosto 1965109 concernente la delega dei poteri disciplinari riguardo agli ufficiali istruttori distaccati all’estero;
-12. la decisione del Dipartimento militare federale del 20 gennaio 1966110
+10. il decreto del Consiglio federale del 3 novembre 197199 concernente i tribunali militari e i tribunali territoriali;
+11. la decisione del Dipartimento militare federale del 4 agosto 1965100 concernente la delega dei poteri disciplinari riguardo agli ufficiali istruttori distaccati all’estero;
+12. la decisione del Dipartimento militare federale del 20 gennaio 1966101
 concernente la delega dei poteri disciplinari al capo dello stato maggiore
 generale.
-Art. 103 Entrata in vigore
-La presente ordinanza entra in vigore il 1° gennaio 1980.
 
-Disposizioni finali della modificazione del 19 settembre 1988111
-1 I reclutandi e i militari che si trovano in detenzione militare al momento dell’entra-
-
-ta in vigore della presente modificazione scontano la loro pena conformemente alle
-attuali disposizioni fino al 31 dicembre 1988. Dopo questa data, il resto della pena è
-scontato giusta le disposizioni del Codice penale svizzero112.
-2 Se il giudice ha ordinato l’esecuzione militare della detenzione e questa non è
-
-ancora iniziata prima dell’entrata in vigore della presente modificazione, la pena è
-scontata secondo le disposizioni del Codice penale svizzero.
-
-103
-104
-105
-106
-107
-108
-109
-110
-111
-112
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
 
 26
 
+[CS 3 476]
+[CS 3 429]
+[CS 3 466]
+[RU 1951 453, 1954 192 art. 76 cpv. 2 lett. c]
 [RU 1951 499, 1963 622 n. I, II, 1972 709]
 [RU 1954 192, 1968 644 art. 17 cpv. 2 972 n. I, II, 1970 556]
 [RU 1968 239]
@@ -1779,14 +1796,41 @@ scontata secondo le disposizioni del Codice penale svizzero.
 [RU 1972 613]
 Non pubblicata nella RU.
 Non pubblicata nella RU.
-RU 1988 1552
-RS 311.0
 
 322.2
 
 Ordinanza
 
-Allegato 1113
+Art. 103
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1980.
+
+Disposizioni finali della modificazione del 19 settembre 1988102
+1 I reclutandi e i militari che si trovano in detenzione militare al momento dell’entra-
+
+ta in vigore della presente modificazione scontano la loro pena conformemente alle
+attuali disposizioni fino al 31 dicembre 1988. Dopo questa data, il resto della pena è
+scontato giusta le disposizioni del Codice penale svizzero103.
+2 Se il giudice ha ordinato l’esecuzione militare della detenzione e questa non è
+
+ancora iniziata prima dell’entrata in vigore della presente modificazione, la pena è
+scontata secondo le disposizioni del Codice penale svizzero.
+
+102
+103
+
+RU 1988 1552
+RS 311.0
+
+27
+
+322.2
+
+Giustizia penale militare
+
+Allegato 1104
 (art. 14)
 
 Competenza dei tribunali militari
@@ -1842,16 +1886,16 @@ militari germanofoni della br bl 1
 militari germanofoni della br fant 2
 militari germanofoni della FOA fant 3
 
-113
+104
+
+28
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541, 2004 807).
 
-27
-
 322.2
 
-Giustizia penale militare
+Ordinanza
 
 Tribunale militare 5
 
@@ -1894,9 +1938,6 @@ Foro delle scuole, dei corsi di formazione e dei corsi
 1 I partecipanti a scuole, a corsi di formazione e a corsi che prestano servizio fuori
 
 delle formazioni sottostanno, per il perseguimento e il giudizio dei reati:
-
-28
-
 a.
 
 in caso di servizi in una formazione d’addestramento, al tribunale militare
@@ -1913,9 +1954,11 @@ Detto tribunale è competente anche durante la dislocazione temporanea della
 scuola, del corso di formazione o del corso e anche nel caso della ripartizione
 delle truppe su diverse sedi.
 
+29
+
 322.2
 
-Ordinanza
+Giustizia penale militare
 
 2 I militari sono giudicabili come segue:
 militari germanofoni
@@ -2004,11 +2047,11 @@ Basilea Campagna; Cantone di Soletta; Cantone di Argovia;
 Cantone di Lucerna; Cantone di Obvaldo; Cantone di
 Nidvaldo
 
-29
+30
+
+Ordinanza
 
 322.2
-
-Giustizia penale militare
 
 Tribunale militare 6
 
@@ -2028,196 +2071,126 @@ Tribunale militare 8
 Parti del settore della reg ter 3: Cantone Ticino; Cantone dei
 Grigioni: distretto della Moesa
 
-30
-
-322.2
-
-Ordinanza
-
-Allegato 2
-(Art. 96)
-
-Competenza e attribuzioni penali nel diritto penale disciplinare
-N. 1
-
-Comandante d’unità
-
-1 Sono comandanti d’unità (art. 197 CPM114) i capitani, gli ufficiali subalterni e i
-
-complementari incorporati nelle classi di funzione 3 e 2, se comandanti o capi di una
-compagnia, di una colonna, di una batteria, di una squadriglia, di una stazione
-valanghe del servizio valanghe dell’esercito, di un centro collettore di pazienti, di un
-treno sanitario, di centrale emittente del servizio d’avvertimento, di una posta da
-campo, di un distaccamento.
-2 L’istruttore d’unità con grado d’ufficiale subalterno è equiparato al comandante
-
-d’unità.
-N. 2115
-
-Comandante di battaglione
-
-Sono equiparati al comandante di battaglione o di gruppo (art. 198 CPM116 ):
-–
-
-il comandante o capo del quartiere generale di una grande formazione, di una
-squadra, del corpo dei piloti di puntamento, della squadriglia d’aviazione 10,
-del servizio valanghe dell’esercito, di un circondario o di una regione di
-fortificazione, di uno stato maggiore di costruzione, di un gruppo d’esercizio,
-di una formazione ad hoc comprendente almeno due unità;
-
-–
-
-l’istruttore d’unità con il grado di maggiore o di capitano;
-
-–
-
-l comandante di scuola o di corso con il grado di capitano.
-
-N. 3117
-
-Comandante di reggimento
-
-Sono equiparati al comandante di reggimento (art. 199 CPM118 ):
-–
-
-114
-115
-116
-117
-118
-119
-
-il comandante o capo del quartiere generale dell’esercito, della frazione
-506.0 e del gruppo 700 dello stato maggiore dell’esercito, dello stato
-maggiore d’impiego dell’aviazione e della difesa contraerea, di un parco
-d’aviazione e di difesa contraerea, della divisione del corpo delle guardie di
-fortificazione, di una zona di fortificazione, di una piazza di mobilitazione, di
-un comando di città, di un comando d’aerodromo, dello stato maggiore del
-servizio militare delle ferrovie, di un gruppo d’esercizio delle ferrovie, del
-servizio della posta da campo, del laboratorio dell’esercito del servizio di
-protezione AC, di una formazione ad hoc comprendente almeno due corpi di
-truppa;119
-RS 321.0
-Nuovo testo giusta il n. I dell’O del 16 dic. 1985 (RU 1986 16).
-RS 321.0
-Nuovo testo giusta il n. I dell’O del 16 dic. 1985 (RU 1986 16).
-RS 321.0
-Nuovo testo giusta il n. II 21 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-
 31
 
 322.2
 
 Giustizia penale militare
 
-–
+Allegato 2105
+(art. 96)
 
-gli istruttori circondariali, i capi dell’istruzione delle armi e il capo dell’allenamento individuale nei confronti dei piloti nell’allenamento individuale;
+Competenza e attribuzioni penali nel diritto penale disciplinare
+N. 1
 
-–
+Comandante d’unità
 
-il comandante di scuola o di corso con il grado di maggiore, di tenente
-colonnello o di colonnello;
+Sono comandanti d’unità (art. 197 CPM) i comandanti di una compagnia, di una
+batteria, di una squadriglia, di una colonna, di un distaccamento, di uno stato maggiore d’ingegneri.
+N. 2
 
-–
+Organi di comando superiori
 
-l’addetto alla difesa;
-
-–
-
-il medico capo della Croce Rossa e il suo sostituto.
-
-N. 4120
-
-Comandi supremi
-
-Sono equiparati ai comandi supremi (art. 200 CPM121):
-–
-
-il supplente del capo dello stato maggiore generale;
-
-–
-
-il comandante di una zona territoriale;
-
-–
-
-il comandante di scuola o di corso con il grado di alto ufficiale superiore;
-
-–
-
-il direttore delle scuole militari del PFZ;
-
-–
-
-il capo del servizio militare femminile.
-
-N. 5
-
-Altri detentori del potere disciplinare
-
-Indipendentemente dai comandanti e dalle autorità militari menzionati nel l’articolo
-195 del Codice penale militare122 dispongono del potere disciplinare nell’ambito
-delle loro attribuzioni penali:
+Sono organi di comando superiori (art. 198 CPM):
 a.
 
-nello stato maggiore dell’esercito:
-– il comandante in capo;
-– il capo dello stato maggiore generale e il supplente del capo dello stato
-maggiore generale;
-– l’aiutante generale;
-– il capo dell’istruzione
-– i direttori degli uffici federali del Dipartimento militare federale;
-– il comandante della frazione 506.0 dello stato maggiore dell’esercito;
-– il comandate del gruppo 700 dello stato maggiore dell’esercito nei
-confronti dei loro subordinati;
+il capo del DDPS (in tempo di pace);
 
-b.123 il capo dello stato maggiore generale, il capo dell’istruzione, i sottocapi i
-stato maggiore, i direttori degli uffici federali del Dipartimento militare
-federale;
-– gli istruttori circondariali e i capi dell’istruzione delle armi, il capo del
-servizio della posta da campo, il capo del servizio militare femminile e
-il supplente del medico capo della Croce Rossa nei confronti dei militari
-delle scuole, dei corsi e delle truppe d’armata loro subordinati, nonché
-120
-121
-122
-123
+b.
 
-32
-
-Nuovo testo giusta il n. I dell’O del 16 dic. 1985 (RU 1986 16).
-RS 321.0
-Nuovo testo giusta il n. I dell’O del 16 dic. 1985 (RU 1986 16).
-Nuovo testo giusta il n. I dell’O del 16 dic. 1985 (RU 1986 16).
-
-Ordinanza
-
-322.2
-nei confronti dei militari che prestano servizio nell’amministrazione
-militare;
+il comandante in capo dell’esercito;
 
 c.
 
-il medico in capo della Croce Rossa, nei confronti dei membri delle formazione della Croce Rossa in caso di violazione delle disposizioni concernenti
-gli obblighi fuori servizio.
+il capo dell’esercito e il suo sostituto;
 
-N. 6
-Nelle formazioni di truppa il cui comandante non riveste grado d’ufficiale né è
-assegnato a una delle classi di funzioni la-3, il potere disciplinare spetta all’organo di
-comando superiore.
+d.
+
+l’uditore in capo;
+
+e.
+
+i comandanti delle due Forze armate e i rispettivi sostituti;
+
+f.
+
+il comandante dell’Istruzione superiore dei quadri;
+
+g.
+
+il capo dello stato maggiore del capo dell’esercito;
+
+h.
+
+i comandanti degli stati maggiori di pianificazione, di condotta e d’impiego;
+
+i.
+
+i comandanti delle formazioni d’addestramento, delle regioni territoriali, dei
+battaglioni dell’aiuto alla condotta delle brigate d’impiego e delle frazioni
+dello stato maggiore dell’esercito;
+
+j.
+
+il comandante della Base logistica dell’esercito;
+
+k.
+
+i comandanti delle scuole, dei corsi di formazione, dei centri di competenza e
+dei corsi;
+
+l.
+
+il comando dei granatieri;
+
+m. i comandanti dei battaglioni e dei gruppi;
+
+105
+
+32
+
+n.
+
+i comandanti d’aerodromo;
+
+o.
+
+i comandanti delle regioni della sicurezza militare;
+
+p.
+
+il comandante dell’infrastruttura e dell’esercizio;
+
+q.
+
+il comandante della polizia militare;
+
+r.
+
+i comandanti delle squadre d’aviazione e delle formazioni ad hoc;
+
+s.
+
+i militari di professione con grado d’ufficiale che esercitano la funzione di
+istruttori d’unità.
+Nuovo testo giusta il n. II dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2003 4541, 2004 943).
+
+322.2
+
+Ordinanza
+
+Allegato 3106
+
+106
+
+Abrogato dal n. II cpv. 2 dell’O del 29 ott. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4541).
 
 33
 
 322.2
 
-Giustizia penale militare
-
-Allegato 3124
-
-124
-
 34
 
-Abrogato dal n. II cpv. 2 dell’O del 29 ott. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4541).
+Giustizia penale militare
