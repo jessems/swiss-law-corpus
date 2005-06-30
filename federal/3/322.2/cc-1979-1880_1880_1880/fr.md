@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordonnance du 24 octobre 1979 concernant la justice pénale militaire (OJPM)"
 short: "OJPM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20040101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant la justice pénale militaire
 322.2
 
 (OJPM)
-du 24 octobre 1979 (Etat le 10 février 2004)
+du 24 octobre 1979 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 81, al. 5, 195, al. 5, 199 et 214 du code pénal militaire du 13 juin 1927 (CPM)1,
@@ -60,7 +60,8 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3298).
 7
-RS 511.22
+[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1. RO 2004 5299 art. 43].
+Voir actuellement l'O du 10 déc. 2004 (RS 511.22).
 8
 RS 512.21
 9
@@ -82,10 +83,11 @@ vice s’ils ne sont pas en congé ou dispensés. Ils accomplissent leur service
 besoins pendant toute la durée de leurs obligations militaires. Ils sont astreints au
 service militaire jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de
 50 ans. Une prolongation volontaire de l’obligation de servir est possible.
-2 Les soldats, les sous-officiers et les officiers subalternes de la justice militaire ac-
+2 Les soldats, les sous-officiers et les officiers subalternes de la justice militaire
 
-complissent leur service militaire dans le cadre de l’obligation générale de servir
-visée à l’art. 9 de l’ordonnance du 19 novembre 2003 concernant les obligations militaires11.
+accomplissent leur service militaire dans le cadre de l’obligation générale de servir
+visée à l’art. 9 de l’ordonnance du 19 novembre 2003 concernant les obligations
+militaires11.
 3 Les capitaines et les officiers spécialistes de la justice militaire accomplissent
 
 300 jours de service au plus au sein de la justice militaire.
@@ -157,9 +159,8 @@ Subordination administrative, pouvoir disciplinaire
 
 à l’auditeur en chef. Est réservé le pouvoir des présidents des tribunaux militaires de
 donner des instructions aux auditeurs, aux juges d’instruction et aux greffiers incorporés dans leur tribunal, pour la marche des affaires et l’organisation du tribunal.
-1bis Lorsque plusieurs présidents sont engagés auprès d’un tribunal, le premier prési-
-
-dent règle les pouvoirs de donner des instructions, en cas de besoin dans l’ordre général de service.14
+1bis Lorsque plusieurs présidents sont engagés auprès d’un tribunal, le premier président règle les pouvoirs de donner des instructions, en cas de besoin dans l’ordre
+général de service.14
 2 Les membres de la justice militaire sont soumis au pouvoir disciplinaire de l’auditeur en chef.
 
 Art. 8
@@ -171,7 +172,8 @@ Congé, dispense
 atteints à leur adresse professionnelle ou privée pendant plus de quinze jours.15
 2 Le président du tribunal compétent statue sur les demandes de congés jusqu’à un
 
-mois présentées par les auditeurs, les juges d’instruction et les greffiers; tous les autres cas sont tranchés par l’auditeur en chef.
+mois présentées par les auditeurs, les juges d’instruction et les greffiers; tous les
+autres cas sont tranchés par l’auditeur en chef.
 Art. 9
 
 Défenseur choisi
@@ -212,7 +214,8 @@ Justice pénale militaire
 
 a.
 
-le nom, le grade, l’adresse privée et professionnelle avec les numéros de téléphone et du télécopieur, ainsi que l’adresse du courrier électronique des
+le nom, le grade, l’adresse privée et professionnelle avec les numéros de
+téléphone et du télécopieur, ainsi que l’adresse du courrier électronique des
 membres de la justice militaire;
 
 b.
@@ -324,9 +327,9 @@ Art. 1525
 
 Juges d’instruction et auditeurs spéciaux
 
-1 Les affaires extraordinaires peuvent être attribuées par l’auditeur en chef à des ju-
+1 Les affaires extraordinaires peuvent être attribuées par l’auditeur en chef à des
 
-ges d’instruction et à des auditeurs spéciaux.
+juges d’instruction et à des auditeurs spéciaux.
 2 L’auditeur en chef désigne des juges d’instruction et des auditeurs spéciaux pour
 
 instruire des accidents et des affaires concernant l’usage en vol ou au sol d’aéronefs
@@ -342,25 +345,26 @@ Procédure contre des officiers supérieurs
 
 un officier supérieur de la justice militaire.
 2 L’auditeur en chef peut, de son propre chef, sur demande de l’intéressé ou du juge
-
 d’instruction, confier également l’enquête en complément de preuves à un officier
 supérieur de la justice militaire.
 
 21
+
 22
 23
 24
 25
 26
 
-Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv.
-2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le présent texte
+Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le
+présent texte
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
-Introduit par le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995 (RO 1995
-32).
+Introduit par le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 32).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
@@ -369,11 +373,14 @@ Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1e
 5
 
 322.2
+Art. 16a27
 
 Justice pénale militaire
 
-Art. 16a27 Auditions selon la loi sur l’aide aux victimes d’infractions
-L’auditeur en chef peut désigner des juges d’instruction spéciaux ainsi que des greffiers spéciaux pour procéder aux auditions dans le sens de l’art. 6, al. 3, de la loi fédérale du 4 octobre 199128 sur l’aide aux victimes d’infractions (LAVI).
+Auditions selon la loi sur l’aide aux victimes d’infractions
+
+L’auditeur en chef peut désigner des juges d’instruction spéciaux ainsi que des greffiers spéciaux pour procéder aux auditions dans le sens de l’art. 6, al. 3, de la loi
+fédérale du 4 octobre 1991 sur l’aide aux victimes d’infractions (LAVI)28.
 
 Section 4
 
@@ -386,9 +393,9 @@ Nombre; division en sections
 1 Les tribunaux militaires d’appel sont au nombre de trois, avec chacun une section
 
 (art. 12, al. 4, PPM).
-2 Lorsque l’organisation l’exige, le chef du DDPS peut subdiviser les tribunaux mi-
+2 Lorsque l’organisation l’exige, le chef du DDPS peut subdiviser les tribunaux
 
-litaires d’appel en cours indépendantes.
+militaires d’appel en cours indépendantes.
 Art. 1830
 
 Compétence
@@ -409,14 +416,10 @@ Art. 19
 
 Représentant de l’accusation
 
-1 L’auditeur,
+1 L’auditeur, qui a participé à la procédure devant le tribunal militaire, soutient
 
-qui a participé à la procédure devant le tribunal militaire, soutient
 l’accusation devant le tribunal d’appel.
-
-2 Si cet auditeur en est empêché, l’auditeur en chef désigne celui qui soutient l’ac-
-
-cusation.
+2 Si cet auditeur en est empêché, l’auditeur en chef désigne celui qui soutient l’accusation.
 
 27
 28
@@ -472,15 +475,16 @@ Par le président du tribunal militaire et du tribunal militaire d’appel:
 c.
 
 Par l’auditeur:
-1. le renvoi du prévenu devant le tribunal militaire dans les cas graves (p.
-ex., d’espionnage, d’homicide) ainsi que dans les procédures dirigées
-contre des officiers et des sous-officiers supérieurs, avec remise simultanée d’une copie de l’acte d’accusation;
+1. le renvoi du prévenu devant le tribunal militaire dans les cas graves
+(p. ex., d’espionnage, d’homicide) ainsi que dans les procédures dirigées contre des officiers et des sous-officiers supérieurs, avec remise
+simultanée d’une copie de l’acte d’accusation;
 2. ...35;
 
 le dépôt et le retrait des recours en appel et en cassation;
 
 d.36 Par le juge d’instruction:
-l’ouverture et la clôture des enquêtes en complément de preuves et des enquêtes ordinaires qui ont été ordonnées par la troupe.
+l’ouverture et la clôture des enquêtes en complément de preuves et des
+enquêtes ordinaires qui ont été ordonnées par la troupe.
 
 31
 32
@@ -510,8 +514,8 @@ Justice pénale militaire
 
 Examen des recours en grâce
 
-L’auditeur en chef examine les recours en grâce concernant les affaires pénales militaires, fait rapport à l’autorité qui exerce le droit de grâce et lui soumet une proposition. Sont exceptés les cas dans lesquels le droit de grâce appartient à l’Assemblée
-fédérale.
+L’auditeur en chef examine les recours en grâce concernant les affaires pénales
+militaires, fait rapport à l’autorité qui exerce le droit de grâce et lui soumet une proposition. Sont exceptés les cas dans lesquels le droit de grâce appartient à l’Assemblée fédérale.
 
 Chapitre 4
 
@@ -536,19 +540,22 @@ Entraide judiciaire internationale
 
 Elles sont remises à l’Office de l’auditeur en chef38 pour transmission. Les actes de
 procédure à l’étranger nécessitent l’accord de l’Office de l’auditeur en chef.
-2 Les relations directes avec l’inculpé ou avec des représentations suisses à l’étranger
+2 Les
 
-sont interdites. S’il y a lieu d’informer un citoyen suisse vivant à l’étranger d’une
-inculpation ou d’un jugement, la communication y relative est remise à l’Office de
-l’auditeur en chef qui se charge de la transmettre.
+relations directes avec l’inculpé ou avec des représentations suisses à
+l’étranger sont interdites. S’il y a lieu d’informer un citoyen suisse vivant à
+l’étranger d’une inculpation ou d’un jugement, la communication y relative est
+remise à l’Office de l’auditeur en chef qui se charge de la transmettre.
 Art. 25
 
 Extradition
 
-1 Une extradition ne peut être demandée aux autorités étrangères que pour des in-
+1 Une
 
-fractions de droit commun et conformément au droit d’extradition. Les demandes
+extradition ne peut être demandée aux autorités étrangères que pour des
+infractions de droit commun et conformément au droit d’extradition. Les demandes
 d’ouverture de procédures d’extradition doivent être adressées à l’Office de l’auditeur en chef.
+
 2 Les procédures pénales militaires dirigées contre des personnes qui ont été extra-
 
 dées vers la Suisse ne peuvent être poursuivies ou reprises dans la mesure où les
@@ -562,8 +569,9 @@ ou ont été écartées.
 
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3259).
-Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv.
-2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le présent texte
+Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le
+présent texte
 
 322.2
 
@@ -627,12 +635,13 @@ signalements39.
 2 La chancellerie du tribunal compétent se charge des relations avec le Répertoire
 
 suisse des signalements.40
-
 39
+
 40
 
-Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv.
-2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le présent texte
+Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le
+présent texte
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
 
@@ -697,7 +706,6 @@ Détention préventive
 
 1 Le détenu est soumis au règlement de la prison.
 2 La caisse du tribunal verse aux cantons la même indemnité que pour les détenus.
-
 41
 42
 43
@@ -797,13 +805,14 @@ ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 454
 
 Justice pénale militaire
 
-Art. 35b47 Dossiers
-1 L’Office de l’auditeur en chef remet les dossiers des tribunaux militaires aux archi-
+Art. 35b47
 
-ves fédérales, en règle générale à l’expiration de cinq ans à compter du règlement
-définitif de l’affaire.
-2 D’entente avec l’Office de l’auditeur en chef, les archives fédérales décident quels
+Dossiers
 
+1 L’Office de l’auditeur en chef remet les dossiers des tribunaux militaires aux
+
+Archives fédérales, en règle générale à l’expiration de cinq ans à compter du règlement définitif de l’affaire.
+2 D’entente avec l’Office de l’auditeur en chef, les Archives fédérales décident quels
 dossiers doivent être conservés de manière durable pour des raisons d’ordre historique ou juridique.
 3 Les dossiers pénaux militaires peuvent être détruits au plus tôt lorsque la personne
 
@@ -815,9 +824,9 @@ qu’elle est libérée des obligations militaires;
 
 b.
 
-Si elle a été condamnée exclusivement en raison d’infractions selon les art.
-61 à 85 CPM à une amende, aux arrêts répressifs ou à l’emprisonnement: dès
-qu’elle a dépassé l’âge de 60 ans;
+Si elle a été condamnée exclusivement en raison d’infractions selon les
+art. 61 à 85 CPM à une amende, aux arrêts répressifs ou à l’emprisonnement:
+dès qu’elle a dépassé l’âge de 60 ans;
 
 c.
 
@@ -844,6 +853,7 @@ Procédure en cas de peines d’ordre
 et 3, l’art. 81, al. 1 et l’art. 90, al. 1, PPM doivent être communiquées à l’intéressé
 par écrit ou oralement avec confirmation écrite.
 2 On attirera l’attention du condamné sur son droit de plainte conformément aux art.
+
 166 et suivants ou sur son droit de recours selon les art. 195 et suivants PPM.
 
 47
@@ -947,7 +957,7 @@ Droits de la victime
 Avant la clôture de l’enquête en complément de preuves, il est accordé à la victime
 au sens de l’art. 2 de la LAVI53 la possibilité de demander le jugement par un tribunal. Si la victime demande qu’un tribunal statue, le juge d’instruction requiert
 l’ouverture d’une enquête ordinaire. Si sa requête est rejetée, il soumet le dossier à
-l’auditeur en chef pour décision (art. 101, 2e al., PPM).
+l’auditeur en chef pour décision (art. 101, al. 2, PPM).
 Art. 4354
 
 Défense en cas d’enquête en complément de preuves
@@ -969,8 +979,9 @@ Défense en cas d’enquête ordinaire
 
 plus tard lors de l’audition d’avant clôture, le juge d’instruction remet à
 l’inculpé la liste des défenseurs d’office du tribunal et lui signale qu’il a le droit de
-choisir un défenseur sous réserve de motifs graves (art. 127, 3e al., PPM). La remise
+choisir un défenseur sous réserve de motifs graves (art. 127, al. 3, PPM). La remise
 de la liste est consignée dans le procès-verbal.55
+
 2 S’il est à prévoir que l’inculpé sera mis en détention préventive pour plus de cinq
 
 jours, il faut, en règle générale, lui donner un défenseur d’office, s’il n’a pas déjà fait
@@ -1014,16 +1025,17 @@ Autres actes délictueux
 
 bunaux militaires, le juge d’instruction propose à l’autorité compétente (art. 101
 PPM) de rendre une ordonnance d’enquête.
-2 Lorsque des personnes justiciables des tribunaux ordinaires57 ont participé à l’infraction reprochée à l’inculpé ou si celui-ci a commis d’autres actes délictueux relevant des tribunaux ordinaires, le juge d’instruction soumet le dossier, avec sa proposition, à l’auditeur en chef. Celui-ci rend la décision que les art. 220 et 221 CPM attribuent au Conseil fédéral. Si le cas est déféré au tribunal militaire, le juge
+2 Lorsque des personnes justiciables des tribunaux ordinaires57 ont participé à l’infraction reprochée à l’inculpé ou si celui-ci a commis d’autres actes délictueux relevant des tribunaux ordinaires, le juge d’instruction soumet le dossier, avec sa proposition, à l’auditeur en chef. Celui-ci rend la décision que les art. 220 et 221 CPM
+attribuent au Conseil fédéral. Si le cas est déféré au tribunal militaire, le juge
 d’instruction étend l’enquête en conséquence.
 3 Lorsque, outre les cas délictueux de l’inculpé relevant du tribunal militaire, le juge
 
 d’instruction constate qu’une infraction indépendante, soumise à la juridiction ordinaire, a été commise par une autre personne, il la dénonce au tribunal ordinaire compétent.
 4 Si, lors d’une enquête en complément de preuves ou d’une enquête ordinaire, il est
+
 constaté qu’aucun état de fait relevant des tribunaux militaires n’est donné, mais
 qu’il se présente un acte délictueux soumis à la juridiction ordinaire qui doit être
 poursuivi d’office, le juge d’instruction le dénonce à l’autorité civile compétente.58
-
 Art. 47
 
 Indemnité en cas de non-lieu
@@ -1033,8 +1045,8 @@ Indemnité en cas de non-lieu
 l’inculpé un délai pour annoncer ses prétentions d’indemnité, si l’indemnisation n’a
 pas déjà été réglée au cours de l’enquête ordinaire.
 2 La décision sur l’indemnisation doit être brièvement motivée dans l’ordonnance de
-
 non-lieu.
+
 Art. 4859
 Art. 49
 
@@ -1231,8 +1243,11 @@ Sans retard après l’entrée en force:
 2. au canton chargé de l’exécution pour le recouvrement des amendes et
 des frais.
 
-Art. 60a66 Notification des expéditions du jugement
+Art. 60a66
+
+Notification des expéditions du jugement
 (art. 154 PPM)
+
 1 La notification des expéditions du jugement est du ressort de la chancellerie du tri-
 
 bunal.
@@ -1289,24 +1304,25 @@ k.
 au Service de la poste de campagne, en cas d’infraction dans le domaine de
 la poste de campagne;
 
-l.
+l.67 à l’assurance militaire, en cas de lésions corporelles ou d’homicide d’une
+personne assurée par cette assurance;
 
-à l’Office fédéral de l’assurance militaire, en cas de lésions corporelles ou
-d’homicide d’une personne assurée par l’assurance militaire;
-
-m. au Chef de la Justice militaire des Forces aériennes, en cas d’accident ou
-d’incident de vol ou de parachutisme;
 66
+67
 
 18
 
 Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le
 ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
 
 322.2
 
 Ordonnance
 
+m. au Chef de la Justice militaire des Forces aériennes, en cas d’accident ou
+d’incident de vol ou de parachutisme;
 n.
 
 au Ministère public de la Confédération, dans les cas d’espionnage ou
@@ -1316,12 +1332,13 @@ d’atteinte à la sécurité militaire.
 
 du jugement rendu anonyme sera transmise au chef de l’armée et aux commandants
 des composantes des forces armées et de l’instruction supérieure des cadres; le cas
-échéant, un rapport pourra être envoyé en lieu et place de la communication du jugement.
+échéant, un rapport pourra être envoyé en lieu et place de la communication du
+jugement.
 4 Pour la communication et la notification de jugements qui contiennent des faits qui
 
 doivent être tenus secrets, on se conformera à l’art. 154, al. 2, PPM et à l’art. 58 de
 la présente ordonnance.
-Art. 6167
+Art. 6168
 
 Restitution d’objets, de valeurs et de pièces
 
@@ -1338,24 +1355,15 @@ Communication de jugements à l’étranger
 Les jugements à notifier à l’étranger doivent être remis à l’Office de l’auditeur en
 chef qui se charge de les transmettre.
 
-Section 368 ...
+Section 369 ...
 Art. 63
 
-Section 469 ...
+Section 470 ...
 Art. 64 et 65
 
-Chapitre 3
-
-Voies de recours
-
-Art. 66
-
-Communication
-
-Le greffier du tribunal qui a rendu le jugement annonce sans retard à la partie adverse le dépôt ou le retrait d’un recours (appel, cassation, recours).
-67
 68
 69
+70
 
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
@@ -1365,9 +1373,20 @@ Abrogée par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298).
 19
 
 322.2
-Art. 6770
 
 Justice pénale militaire
+
+Chapitre 3
+
+Voies de recours
+
+Art. 66
+
+Communication
+
+Le greffier du tribunal qui a rendu le jugement annonce sans retard à la partie
+adverse le dépôt ou le retrait d’un recours (appel, cassation, recours).
+Art. 6771
 
 Revision; éclaircissements
 
@@ -1381,7 +1400,7 @@ Exécution des peines et mesures
 
 Art. 68
 
-Exécution71
+Exécution72
 
 1 Le canton de domicile doit être désigné comme canton chargé de l’exécution lors-
 
@@ -1393,18 +1412,39 @@ va séjourner à l’étranger pour une assez longue période, le canton d’ori
 désigné comme canton chargé de l’exécution.
 3 L’auditeur en chef est compétent pour charger un canton autre que celui du domi-
 
-cile, de l’exécution d’une peine privative de liberté ou d’une mesure de sûreté (art.
-212 PPM).
+cile, de l’exécution d’une peine privative de liberté ou d’une mesure de sûreté
+(art. 212 PPM).
 4 L’organe d’exécution du service civil est l’autorité chargée de l’exécution en cas
 
-d’astreinte à un travail d’intérêt général.72
-Art. 6973
+d’astreinte à un travail d’intérêt général.73
+Art. 6974
 
 Encaissement des frais et des amendes
 
 Les cantons encaissent les frais mis à la charge de la personne jugée et les amendes
 qui lui sont infligées. Le montant des frais doit être remis à la Confédération. Les
 amendes échoient au canton qui encaisse.
+
+71
+72
+73
+74
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3298).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3298).
+Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon
+le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2394).
+
+322.2
+
+Ordonnance
+
 Art. 70
 
 Début d’une peine ou de l’exécution d’une mesure de sûreté
@@ -1417,27 +1457,6 @@ décidé autrement, la peine ou l’exécution de la mesure de sûreté commence
 assurer l’exécution de la peine, si cette mesure paraît nécessaire. Si le tribunal ne
 rend aucune ordonnance, le canton chargé de l’exécution fixe le moment du début de
 celle-ci.
-
-70
-71
-72
-73
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 3298).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 3298).
-Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le ch.
-I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2394).
-
-322.2
-
-Ordonnance
-
 Art. 71
 
 Exécution du jugement en cas d’extradition
@@ -1446,52 +1465,36 @@ Lorsque le condamné a été extradé vers la Suisse en vue de l’exécution d�
 respectées.
 Art. 72
 
-Signalement en vue de l’exécution du jugement74
+Signalement en vue de l’exécution du jugement75
 
 1 Le signalement en vue de l’exécution du jugement incombe au canton chargé de
 
 l’exécution.
 2
 
-...75
+...76
 
 Art. 73
 
 Révocation de signalements
 
-1 Si
+1 Si le canton chargé de l’exécution signale un condamné par défaut en vue de
 
-le canton chargé de l’exécution signale un condamné par défaut en vue de
 l’exécution du jugement, l’office de contrôle révoque le signalement ordonné par le
 juge militaire.
-
 2 Lorsque le condamné par défaut se présente ou est arrêté et demande le relief du
 
 jugement, le juge d’instruction demande au canton chargé de l’exécution de révoquer le signalement. Si le condamné accepte le jugement, le canton chargé de
 l’exécution révoque de lui-même le signalement.
-Art. 7476
+Art. 7477
 
 Surveillance de l’exécution
 
 Lorsque le signalement en vue de l’exécution d’un jugement par défaut n’est pas
-intervenu dans les trois mois dès la condamnation, la chancellerie du tribunal en informe l’auditeur en chef.
-Art. 7577
+intervenu dans les trois mois dès la condamnation, la chancellerie du tribunal en
+informe l’auditeur en chef.
+Art. 7578
 
-Titre 3
-Chapitre 1
-Section 1
-
-Code pénal militaire
-Dispositions générales
-Corps fédéral des gardes-frontière
-
-Art. 7678
-
-Ordonnance d’enquête
-
-L’ordonnance d’enquête en complément de preuves ou d’enquête ordinaire contre
-des membres du corps des gardes-frontière est rendue par l’auditeur en chef.
-74
 75
 76
 77
@@ -1503,15 +1506,28 @@ Abrogé par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
 Abrogé par le ch. I de l’O du 11 nov. 1992 (RO 1992 2394).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 3298).
 
 21
 
 322.2
-Art. 77
 
 Justice pénale militaire
+
+Titre 3
+Chapitre 1
+Section 1
+
+Code pénal militaire
+Dispositions générales
+Corps fédéral des gardes-frontière
+
+Art. 7679
+
+Ordonnance d’enquête
+
+L’ordonnance d’enquête en complément de preuves ou d’enquête ordinaire contre
+des membres du corps des gardes-frontière est rendue par l’auditeur en chef.
+Art. 77
 
 Compétence
 
@@ -1521,10 +1537,10 @@ militaire compétent en raison du lieu (for du lieu de commission) pour la pours
 le jugement d’actes délictueux.
 2 Les art. 221 et 222 CPM et l’art. 46 de la présente ordonnance sont applicables.
 
-Section 279 ...
+Section 280 ...
 Art. 78 à 85
 
-Section 380 ...
+Section 381 ...
 Art. 86 à 90
 
 Chapitre 2
@@ -1535,19 +1551,34 @@ Art. 91
 
 Droit de plainte spécial
 
-1 Indépendamment
+1 Indépendamment du droit de plainte du lésé, l’organe compétent, pour rendre
 
-du droit de plainte du lésé, l’organe compétent, pour rendre
 l’ordonnance d’enquête (art. 101 PPM) a le droit de déposer une plainte pénale au
 sens des art. 145, 146 et 148 CPM ou de la retirer.
-
 2 Si
 
 l’organe compétent dépose seul plainte pénale, il doit déterminer, avant
 d’ordonner une enquête ordinaire, si l’affaire peut être réglée à l’amiable ou par voie
 disciplinaire.
 
-3 Le délai de plainte (art. 148a CPM) doit également être observé par l’organe habilité à déposer plainte.
+3 Le délai de plainte (art. 148a CPM) doit également être observé par l’organe habi-
+
+lité à déposer plainte.
+79
+80
+81
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3298).
+Abrogée par le ch. I de l’O du 19 sept. 1988 (RO 1988 1552). Voir aussi les disp. fin. de
+cette modification à la fin de la présente ordonnance.
+Abrogée par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298).
+
+322.2
+
+Ordonnance
 
 Art. 92
 
@@ -1562,23 +1593,8 @@ en outre, pour régler l’affaire à l’amiable, avoir un entretien avec les i
 
 née. Il y a lieu, dans ce cas, d’indiquer si l’organe qui rend l’ordonnance d’enquête
 porte également plainte.
+3 Lors de la première audition, le juge d’instruction communique au lésé les exigences quant à la forme de la plainte et lui accorde la possibilité de compléter ou de préciser cette dernière.82
 
-79
-80
-
-22
-
-Abrogée par le ch. I de l’O du 19 sept. 1988 (RO 1988 1552). Voir aussi les disp. fin. de
-cette modification à la fin de la présente ordonnance.
-Abrogée par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298).
-
-322.2
-
-Ordonnance
-
-3 Lors de la première audition, le juge d’instruction communique au lésé les exigen-
-
-ces quant à la forme de la plainte et lui accorde la possibilité de compléter ou de préciser cette dernière.81
 Art. 93
 
 Retrait de la plainte
@@ -1595,7 +1611,7 @@ Chapitre 3
 
 Dispositions concernant les fautes de discipline
 
-Art. 9482
+Art. 9483
 
 Interdiction de délégation
 
@@ -1603,38 +1619,31 @@ Interdiction de délégation
 
 pouvoir de prononcer des sanctions disciplinaires ni leur compétence disciplinaire à
 des organes subordonnés. Est réservée la faculté du chef du DDPS de déléguer son
-pouvoir de prononcer des sanctions au chef de l’armée et à son remplaçant, aux subordonnés directs du chef de l’armée et à l’état-major de conduite de l’armée (Personnel).
+pouvoir de prononcer des sanctions au chef de l’armée et à son remplaçant, aux
+subordonnés directs du chef de l’armée et à l’état-major de conduite de l’armée (Personnel).
 2 Le pouvoir de prononcer des sanctions qui a été délégué ne peut l’être une seconde
 
 fois.
-Art. 9583 Pouvoir disciplinaire
-1 Le pouvoir de prononcer des sanctions disciplinaires appartient:
+Art. 9584
 
-81
-82
-83
+Pouvoir disciplinaire
+
+1 Le pouvoir de prononcer des sanctions disciplinaires appartient:
 
 a.
 
-Aux commandants de troupe pour les fautes de discipline commises pendant
-le service, à l’exclusion de celles qui sont commises avant l’arrivée sur la
-place de rassemblement de la troupe et après son licenciement;
+82
+83
+84
 
-b.
-
-Aux autorités cantonales compétentes pour les fautes de peu de gravité commises dans les cas suivants:
-1. Défaut à l’inspection, inobservation de prescriptions de service, abus et
-dilapidation de matériel dans le domaine de l’équipement personnel et
-de l’équipement d’officier;
-2. Défaut au tir obligatoire, violation des prescriptions concernant les tirs
-hors service;
-
+aux commandants de troupes pour les fautes de discipline commises pendant
+le service;
 Introduit par le ch. I de l’O du 20 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3259).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
-Nouvelle teneur selon le ch. I de l’O du 21 déc. 1990, en vigueur depuis le 1er janv. 1990
-(RO 1991 248).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2003 4541, 2004 943).
 
 23
 
@@ -1642,11 +1651,34 @@ Nouvelle teneur selon le ch. I de l’O du 21 déc. 1990, en vigueur depuis le 1
 
 Justice pénale militaire
 
+b.
+
+aux autorités militaires cantonales compétentes pour les fautes de peu de gravité commises dans les cas suivants:
+1. défaut à l’inspection, inobservation de prescriptions de service, abus et
+dilapidation de matériel dans le domaine de l’équipement personnel et
+de l’équipement d’officier,
+2. défaut au tir obligatoire, violation des prescriptions concernant les tirs
+hors service;
+
 c.
 
-Dans tous les autres cas, à l’office fédéral compétent et, pour les troupes cantonales, à l’autorité cantonale compétente.
+Dans tous les autres cas, à l’état-major de conduite de l’armée (Personnel).
 
-2 Le DDPS règle les compétences entre les cantons.
+2 Lorsque le pouvoir de prononcer des sanctions disciplinaires appartient aux auto-
+
+rités militaires cantonales, il est exercé:
+a.
+
+à l’égard des personnes astreintes à se présenter au recrutement: par le canton chargé de convoquer ces personnes au recrutement;
+
+b.
+
+à l’égard des personnes astreintes à l’inspection: par le canton sur le territoire duquel l’inspection a lieu;
+
+c.
+
+dans tous les autres cas: par le canton de domicile ou le canton du dernier
+domicile.
 
 Art. 96
 
@@ -1654,20 +1686,54 @@ Pouvoir de prononcer des sanctions disciplinaires et compétences
 
 L’annexe 2 détermine le pouvoir de prononcer des sanctions disciplinaires et les
 compétences.
-Art. 97
+Art. 9785
 
 Délégation du pouvoir de prononcer des sanctions disciplinaires
 
-1 Le pouvoir de prononcer des sanctions disciplinaires à l’égard des membres de
+1 Le
 
-l’armée envoyés à l’étranger appartient à l’attaché de défense auquel ils sont subordonnés par leur ordre de mission. Si son pouvoir de prononcer des sanctions disciplinaires est insuffisant, le dossier est transmis au chef de l’instruction pour décision.
-Dans tous les cas, les peines d’arrêts doivent être exécutées en Suisse.
-2 Le droit de prononcer des sanctions disciplinaires à l’égard des civils qui contre-
+pouvoir de prononcer des sanctions disciplinaires à l’égard des militaires
+envoyés à l’étranger qui ne servent pas dans un corps de troupe, dans une formation
+ou dans un service de promotion de la paix appartient au commandement de l’Etat
+d’envoi respectivement à l’unité administrative de l’Etat d’envoi. Si le pouvoir de
+prononcer des sanctions disciplinaires est insuffisant, le dossier est transmis à
+l’autorité supérieure immédiate. Dans tous les cas, les peines d’arrêts doivent être
+exécutées en Suisse.
 
-viennent à la loi fédérale du 23 juin 195084 concernant la protection des ouvrages
-militaires ou aux actes ou mesures d’application de cette loi, ainsi qu’aux instructions et ordres concernant la préparation ou l’exécution de la mobilisation de l’armée
-(art. 2, ch. 8 CPM) appartient au chef de l’Etat-major général.
-3 Un double de la décision disciplinaire doit être communiqué au DDPS.
+2 Le pouvoir de prononcer des sanctions disciplinaires appartient au chef de l’armée
+
+et à son remplaçant pour les cas suivants:
+
+85
+86
+
+24
+
+a.
+
+violation des dispositions de la loi fédérale du 23 juin 1950 concernant la
+protection des ouvrages militaires86, ainsi que les violations des mesures et
+des actes d’application de cette loi;
+
+b.
+
+violation de secrets militaires (art. 106 CPM);
+
+c.
+
+désobéissance à des mesures prises par les autorités militaires et civiles en
+vue de préparer ou d’exécuter la mobilisation de l’armée ou de sauvegarder
+le secret militaire (art. 107 CPM).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2003 4541, 2004 943).
+RS 510.518
+
+322.2
+
+Ordonnance
+
+3 Un double de la décision disciplinaire doit être communiqué au Secrétariat général
+du DDPS.
 
 Art. 98
 
@@ -1687,29 +1753,7 @@ Locaux d’arrêts
 Toutes les places d’armes doivent être pourvues des locaux d’arrêts nécessaires.
 Lorsque la troupe est stationnée dans un autre lieu, elle prend les dispositions utiles
 en vue d’assurer des locaux d’arrêts appropriés.
-
-84
-
-24
-
-RS 510.518
-
-322.2
-
-Ordonnance
-
-Art. 99a85
-
-Exécution de la peine hors du service
-
-1 Le canton de domicile exécute les arrêts hors du service.
-2 Le canton peut exécuter les peines d’arrêts sous forme de semi-détention. L’art. 4,
-
-al. 3, de l’ordonnance (1) du 13 novembre 197386 relative au code pénal suisse est
-applicable par analogie. Si la personne qui subit les arrêts abuse de cette faveur,
-l’autorité compétente ordonne l’exécution des arrêts ordinaires.
-3 Les arrêts hors service peuvent être exécutés en tenue civile.
-
+Art. 99a87
 Art. 100
 
 Procédure de recours disciplinaire au tribunal
@@ -1719,82 +1763,62 @@ Procédure de recours disciplinaire au tribunal
 décision du tribunal doit être communiquée au recourant, à l’autorité de
 l’instance précédente, par la voie hiérarchique au commandant de celui qui est puni,
 à l’Office de l’auditeur en chef, et le cas échéant, au canton chargé de l’exécution.
-2 Si les frais ont été mis à la charge du recourant, l’office de l’auditeur en chef fait
+2 Si les frais ont été mis à la charge du recourant, l’Office de l’auditeur en chef fait
 procéder à l’encaissement.
 
 Chapitre 4
 
 Juridiction
 
-Art. 10187
+Art. 10188
 
 Juridiction en cas d’infraction à la législation routière
 
 Les militaires de métier, les militaires contractuels, ainsi que les personnes faisant
 partie du corps des gardes-frontière ne sont soumis à la juridiction militaire durant le
-trajet entre leur domicile et leur lieu de travail ou lieu d’engagement que si l’infraction à la législation routière a été commise en relation avec une violation d’une disposition du code pénal militaire. Ceci vaut également lors de l’emploi du véhicule de
-service ou si l’infraction a été commise en uniforme.
-Art. 101a88
+trajet entre leur domicile et leur lieu de travail ou lieu d’engagement que si l’infraction à la législation routière a été commise en relation avec une violation d’une disposition du CPM. Ceci vaut également lors de l’emploi du véhicule de service ou si
+l’infraction a été commise en uniforme.
 
-Autorisation de poursuite pénale
-
-1 L’Office de l’auditeur en chef donne l’autorisation de poursuite aux autorités pé-
-
-nales ordinaires visés aux art. 219, al. 2, et 222, al. 1, CPM.89
-2 Les pouvoirs du commandant en chef de l’armée sont réservés.
-3 L’autorisation selon l’art. 222 CPM n’est pas requise lorsqu’un organe compétent
-
-applique la loi fédérale du 24 juin 197090 sur les amendes d’ordre infligées aux usagers de la route ou une procédure cantonale d’amendes d’ordre.
-
-85
-86
 87
 88
-89
-90
 
-Introduit par le ch. I de l’O du 20 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3259).
-RS 311.01
+Introduit par le ch. I de l’O du 20 nov. 1996 (RO 1996 3259). Abrogé par le ch. I de l’O
+du 29 oct. 2003, avec effet au 1er mars 2004 (RO 2003 4541, 2004 943).
 Introduit par le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
-Anciennement art. 101.
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4541).
-RS 741.03
 
 25
 
 322.2
 
-Titre 4
-
 Justice pénale militaire
+
+Art. 101a89
+
+Autorisation de poursuite pénale
+
+1 L’Office
+
+de l’auditeur en chef donne l’autorisation de poursuite aux autorités
+pénales ordinaires visés aux art. 219, al. 2, et 222, al. 1, CPM.90
+
+2 Les pouvoirs du commandant en chef de l’armée sont réservés.
+3 L’autorisation selon l’art. 222 CPM n’est pas requise lorsqu’un organe compétent
+
+applique la loi fédérale du 24 juin 1970 sur les amendes d’ordre infligées aux usagers de la route91 ou une procédure cantonale d’amendes d’ordre.
+
+Titre 4
 
 Dispositions finales
 
-Art. 102 Abrogation du droit en vigueur
-Sont abrogés:
-1. L’ordonnance du 27 décembre 192791 concernant la surveillance, pendant le
-service, des hommes astreints au service personnel condamnés avec sursis;
-2. L’arrêté du Conseil fédéral du 18 septembre 193392 portant exécution de
-l’art. 3, ch. 3, CPM;
-3. L’arrêté du Conseil fédéral du 29 septembre 194793 sur la procédure pénale
-pour le corps fédéral des gardes-frontière;
-4. L’arrêté du Conseil fédéral du 15 mai 195194 assurant l’exécution du CPM et
-de la loi sur l’organisation judiciaire et la procédure pénale pour l’armée fédérale;
-5. L’ordonnance du 29 mai 195195 concernant la comptabilité de la justice militaire;
-6. L’ordonnance du 29 janvier 195496 concernant la justice pénale militaire;
-7. L’arrêté du Conseil fédéral du 14 février 196897 concernant l’exécution des
-arrêts répressifs pour les objecteurs de conscience;
-8. L’ordonnance du 15 mai 196898 sur l’application des dispositions concernant
-les fautes de discipline;
-9. L’ordonnance du 24 février 197199 sur l’exécution militaire de l’emprisonnement;
-10. L’arrêté du Conseil fédéral du 3 novembre 1971100 concernant les tribunaux
-de division et les tribunaux territoriaux;
-11. L’ordonnance du DDPS du 4 août 1965101 concernant la compétence disciplinaire à l’égard des officiers instructeurs en mission à l’étranger;
-12. L’ordonnance du DDPS du 20 janvier 1966102 déléguant la compétence disciplinaire au Chef de l’état-major général.
+Art. 102
 
+Abrogation du droit en vigueur
+
+Sont abrogés:
+
+89
+90
 91
 92
 93
@@ -1804,12 +1828,52 @@ de division et les tribunaux territoriaux;
 97
 98
 99
-100
-101
-102
 
 26
 
+1.
+
+L’ordonnance du 27 décembre 192792 concernant la surveillance, pendant le
+service, des hommes astreints au service personnel condamnés avec sursis;
+
+2.
+
+L’arrêté du Conseil fédéral du 18 septembre 193393 portant exécution de
+l’art. 3, ch. 3, CPM;
+
+3.
+
+L’arrêté du Conseil fédéral du 29 septembre 194794 sur la procédure pénale
+pour le corps fédéral des gardes-frontière;
+
+4.
+
+L’arrêté du Conseil fédéral du 15 mai 195195 assurant l’exécution du CPM et
+de la loi sur l’organisation judiciaire et la procédure pénale pour l’armée
+fédérale;
+
+5.
+
+L’ordonnance du 29 mai 195196 concernant la comptabilité de la justice militaire;
+
+6.
+
+L’ordonnance du 29 janvier 195497 concernant la justice pénale militaire;
+
+7.
+
+L’arrêté du Conseil fédéral du 14 février 196898 concernant l’exécution des
+arrêts répressifs pour les objecteurs de conscience;
+
+8.
+
+L’ordonnance du 15 mai 196899 sur l’application des dispositions concernant
+les fautes de discipline;
+
+Anciennement art. 101.
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4541).
+RS 741.03
 [RS 3 496]
 [RS 3 448]
 [RS 3 487]
@@ -1818,30 +1882,46 @@ de division et les tribunaux territoriaux;
 [RO 1954 308, 1968 652 art. 17 al. 2 1056 ch. I, II]
 [RO 1968 239]
 [RO 1968 652 728]
-[RO 1971 277]
-[RO 1972 689]
-Non publiée au RO.
-Non publiée au RO.
-
-Ordonnance
 
 322.2
 
-Art. 103 Entrée en vigueur
+Ordonnance
+
+9.
+
+L’ordonnance du 24 février 1971100 sur l’exécution militaire de l’emprisonnement;
+
+10. L’arrêté du Conseil fédéral du 3 novembre 1971101 concernant les tribunaux
+de division et les tribunaux territoriaux;
+11. L’ordonnance du DDPS du 4 août 1965102 concernant la compétence disciplinaire à l’égard des officiers instructeurs en mission à l’étranger;
+12. L’ordonnance du DDPS du 20 janvier 1966103 déléguant la compétence disciplinaire au Chef de l’état-major général.
+Art. 103
+
+Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 1980.
 
-Dispositions finales de la modification du 19 septembre 1988103
+Dispositions finales de la modification du 19 septembre 1988104
 1 Les conscrits et les militaires qui purgent une peine d’emprisonnement sous régime
 
 militaire lors de l’entrée en vigueur de la présente modification, continuent de se
 voir appliquer l’ancien régime jusqu’au 31 décembre 1988. Passé cette date, le solde
-des peines sera purgé conformément aux dispositions du code pénal suisse104.
+des peines sera purgé conformément aux dispositions du code pénal suisse105.
 2 Si le juge a ordonné l’exécution militaire de la peine d’emprisonnement et que
+
 cette exécution n’a pas commencé avant l’entrée en vigueur de la présente modification, la peine est purgée conformément aux dispositions du code pénal suisse.
 
+100
+101
+102
 103
 104
+105
 
+[RO 1971 277]
+[RO 1972 689]
+Non publiée au RO.
+Non publiée au RO.
 RO 1988 1552
 RS 311.0
 
@@ -1851,7 +1931,7 @@ RS 311.0
 
 Justice pénale militaire
 
-Annexe 1 105
+Annexe 1 106
 (art. 14)
 
 Compétence des tribunaux militaires
@@ -1905,7 +1985,7 @@ militaires germanophones de la br bl 1
 militaires germanophones de la br inf 2
 militaires germanophones de la FOAP inf 3
 
-105
+106
 
 28
 
@@ -2061,8 +2141,9 @@ de Rarogne oriental, de Rarogne occidental et de Viège
 Partie de la zone de la rég ter 1: canton de Berne
 à l’exception des districts de Courtelary, de Moutier et de
 La Neuveville, canton du Valais: districts de Brigue,
-de Conches, de Loèche, de Rarogne oriental, de Rarogne occidental et de Viège, canton de Fribourg: arrondissements de
-la Singine et du Lac
+de Conches, de Loèche, de Rarogne oriental, de Rarogne
+occidental et de Viège, canton de Fribourg: arrondissements
+de la Singine et du Lac
 Zone de la rég ter 2: canton de Bâle-Ville, canton de BâleCampagne, canton de Soleure, canton d’Argovie, canton de
 Lucerne, canton d’Obwald, canton de Nidwald
 
@@ -2091,137 +2172,108 @@ Grisons: district de Moësa
 
 Justice pénale militaire
 
-Annexe 2
+Annexe 2107
 (art. 96)
 
 Compétence et pouvoir de prononcer des sanctions
 en matière disciplinaire
-Ch. 1 Commandant d’unité
-1 Ont la qualité de commandants d’unité (art. 197 CPM) les capitaines, officiers su-
+Ch. 1
 
-balternes et SC rangés dans les classes de fonction 3 et 2 qui sont commandant ou
-chef d’une compagnie, d’une colonne, d’une batterie, d’une escadrille, d’une station
-avalanche de secteur du service des avalanches de l’armée, d’un poste collecteur de
-patients, d’un train sanitaire, d’une centrale d’émission d’alerte du service d’alerte,
-d’une poste de campagne, d’un détachement.
-2 L’instructeur d’unité du grade d’officier subalterne est assimilé au commandant
+Commandant d’unité
 
-d’unité.
-Ch. 2106 Commandant de bataillon
-Sont assimilés aux commandants de bataillon ou de groupe (art. 198 CPM):
-–
+Ont la qualité de commandant d’unité (art. 197 CPM) les commandants d’une compagnie, d’une batterie, d’une escadrille, d’une colonne, d’un détachement ou d’un
+état-major d’ingénieurs.
+Ch. 2
 
-le commandant ou le chef du quartier général d’une grande unité, d’une escadrille, du corps des pilotes de pointage, de l’escadre d’aviation 10, du service des avalanches de l’armée, d’un arrondissement, d’une région de fortifications, d’un état-major de construction, d’un groupe d’exploitation, d’une
-formation ad hoc comprenant au moins deux unités,
+Commandements supérieurs
 
-–
+Les commandements supérieurs (art. 198 CPM) sont:
+a.
 
-l’instructeur d’unité du grade de major ou de capitaine,
+le chef du DDPS (en temps de paix);
 
-–
+b.
 
-le commandant d’école ou de cours du grade de capitaine.
+le commandant en chef de l’armée;
 
-Ch. 3107
+c.
 
-Commandant de régiment
+le chef de l’armée et son remplaçant;
 
-Sont assimilés aux commandants de régiment (art. 199 CPM):
-–
+d.
 
-106
+l’auditeur en chef;
+
+e.
+
+les commandants des composantes des forces armées et leurs suppléants;
+
+f.
+
+le commandant de l’instruction supérieur des cadres;
+
+g.
+
+le chef de l’Etat-major du chef de l’armée;
+
+h.
+
+les commandants des états-majors d’engagement, de conduite et de planification;
+
+i.
+
+les commandants des formations d’application, des régions territoriales, les
+commandants des bataillons d’aide au commandement des brigades d’engagement et des fractions d’état-major de l’armée;
+
+j.
+
+le commandant de la base logistique de l’armée;
+
+k.
+
+les commandants d’école, de stages formation, de centre de compétences et
+de cours;
+
+l.
+
+le commandement de grenadiers;
+
+m. les commandants de bataillon et de groupe;
+
 107
-108
 
 32
 
-le commandant ou le chef du quartier général de l’armée, de la fraction 506.0
-ou du groupe 700 de l’état-major de l’armée, de l’état-major d’engagement
-de l’aviation et de la défense contre avions, d’un parc d’aviation et de défense contre avions, de la division corps des gardes-fortifications, d’une zone
-de fortifications, d’une place de mobilisation, d’un commandement de ville,
-d’un commandement d’aéroport, de l’état-major du service militaire des
-chemins de fer, d’un groupe d’exploitation des chemins de fer, du service de
-la poste de campagne, du laboratoire de l’armée du service de protection AC,
-d’une formation ad hoc comprenant au moins deux corps de troupe,108
+n.
 
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 1985 (RO 1986 16).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 1985 (RO 1986 16).
-Nouvelle teneur selon le ch. II 21 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv.
-1998 (RO 1997 2779).
+les commandants d’aérodrome;
+
+o.
+
+les commandants des régions de sécurité militaire;
+
+p.
+
+le commandant infrastructure et exploitation;
+
+Nouvelle teneur selon le ch. II de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2003 4541, 2004 943).
 
 Ordonnance
 
 322.2
 
-–
+q.
 
-les instructeurs d’arrondissement, les chefs de l’instruction des armes et le
-chef de l’entraînement individuel dans ses rapports avec les pilotes à
-l’entraînement,
+le commandant de la police militaire;
 
-–
+r.
 
-le commandant d’école ou de cours du grade de major, lieutenant-colonel ou
-colonel,
+les commandants d’escadrille et des formations ad-hoc;
 
-–
+s.
 
-l’attaché de défense,
-
-–
-
-le médecin-chef de la Croix-Rouge et son suppléant.
-
-Ch. 4109 Commandements supérieurs
-Sont assimilés aux titulaires de commandements supérieurs (art. 200 CPM):
-–
-
-le remplaçant du chef de l’Etat-major général,
-
-–
-
-le commandant d’une zone territoriale,
-
-–
-
-le commandant d’école ou de cours du grade d’officier général,
-
-–
-
-le directeur des écoles militaires de l’EPFZ,
-
-–
-
-le chef du Service féminin de l’armée.
-
-Ch. 5 Autres détenteurs du pouvoir disciplinaire
-En plus des commandants et autorités militaires désignés à l’art. 195 CPM sont
-compétents pour prononcer une sanction disciplinaire dans le cadre de leur pouvoir:
-a.
-
-à l’état-major de l’armée:
-– le commandant en chef
-– le chef de l’état-major général et le remplaçant du chef de l’état-major
-général
-– l’adjudant général
-– le chef de l’instruction
-– les directeurs des offices fédéraux du DDPS
-– le commandant de la fraction 506.0 de l’état-major de l’armée
-– le commandant du groupe 700 de l’état-major de l’armée à l’égard de
-leurs subordonnés;
-
-b.110 le chef de l’état-major général, le chef de l’instruction, les sous-chefs d’étatmajor, les directeurs des offices fédéraux du DDPS
-– les instructeurs d’arrondissement, les chefs de l’instruction des armes,
-le chef du service de la poste de campagne, le chef du Service féminin
-de l’armée et le suppléant du médecin-chef de la Croix-Rouge à l’égard
-des militaires appartenant aux écoles, cours et troupes d’armée qui leur
-sont subordonnés, ainsi qu’à l’égard des militaires qui effectuent leur
-service dans l’administration militaire;
-109
-110
-
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 1985 (RO 1986 16).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 1985 (RO 1986 16).
+les militaires de métier avec le grade d’officier en tant qu’instructeur d’unité.
 
 33
 
@@ -2229,33 +2281,11 @@ Nouvelle teneur selon le ch. I de l’O du 16 déc. 1985 (RO 1986 16).
 
 Justice pénale militaire
 
-c.
+Annexe 3108
 
-le médecin en chef de la Croix-Rouge à l’égard des membres des formations
-de la Croix-Rouge, en cas de violation des devoirs en dehors du service.
-
-Ch. 6
-Lorsque le commandant d’une formation ne revêt pas un grade d’officier ou n’est
-pas rangé dans une classe de fonction la à 3, le pouvoir de prononcer une sanction
-disciplinaire appartient à l’organe supérieur de commandement.
+108
 
 34
 
-322.2
-
-Ordonnance
-
-Annexe 3111
-
-111
-
 Abrogée par le ch. II al. 2 de l’O du 29 oct. 2003, avec effet au 1er janv. 2004
 (RO 2003 4541).
-
-35
-
-322.2
-
-36
-
-Justice pénale militaire
