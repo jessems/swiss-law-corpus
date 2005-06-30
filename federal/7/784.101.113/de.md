@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20050201-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 1. Februar 2005)
+vom 9. Dezember 1997 (Stand am 14. Juni 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -68,7 +68,7 @@ Technische und administrative Vorschriften zur Dienstqualität der Grundversorgu
 3.
 
 Technische und administrative Vorschriften für die Leitweglenkung und die
-Standortidentifikation der Notrufe (Ausgabe 6)
+Standortidentifikation der Notrufe (Ausgabe 7)
 
 4.
 
@@ -97,7 +97,7 @@ des öffentlichen Telefondienstes (Ausgabe 1)
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR
 nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel (AS 2001 3130, 2002 2673 4226,
-2003 3246 4769, 2005 673).
+2003 3246 4769, 2005 673 2327).
 
 Fernmeldedienste und Adressierungselemente
 
