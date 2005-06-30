@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20040101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sulla protezione civile
 520.1
 
 (LPPC)
-del 4 ottobre 2002 (Stato 2 dicembre 2003)
+del 4 ottobre 2002 (Stato 12 luglio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 61 della Costituzione federale1;
@@ -1221,7 +1221,7 @@ responsabile della protezione civile può trattare i dati personali riguardanti 
 della protezione civile.
 2 Esso ha accesso mediante procedura di richiamo ai dati del sistema di gestione del
 
-personale dell’esercito (legge militare del 3 febbraio 199512, art. 146 cpv. 3).
+personale dell’esercito (L militare del 3 feb. 199512, art. 146 cpv. 3).
 Art. 73
 
 Comunicazione di dati
@@ -1230,9 +1230,9 @@ Comunicazione di dati
 
 le della protezione civile i dati relativi ai militi della protezione civile, per quanto
 questi siano necessari all’adempimento dei compiti secondo la presente legge.
-2 Essi comunicano inoltre i dati all’Ufficio federale dell’assicurazione militare, il
+2 Essi comunicano inoltre i dati all'assicurazione militare13, il quale li utilizza nello
 
-quale li utilizza nello svolgimento dei suoi compiti secondo la LAM13.
+svolgimento dei suoi compiti secondo la LAM14.
 3 Su richiesta e in casi particolari, l’organo federale responsabile della protezione
 
 civile può comunicare i dati personali concernenti i militi della protezione civile
@@ -1260,41 +1260,42 @@ Art. 76
 Diritto previgente: abrogazione
 
 Le seguenti leggi federali sono abrogate:
-
+1.
 12
 13
+
 14
 
 18
 
-1.
-
-Legge federale del 17 giugno 199414 sulla protezione civile;
-
-2.
-
-Legge federale del 4 ottobre 196315 sull’edilizia di protezione civile.
+Legge federale del 17 giugno 199415 sulla protezione civile;
 
 RS 510.10
+Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
+2883; FF 2004 2493).
 RS 833.1
-[RU 1994 2626, 1995 1227 allegato n. 9, 1996 1445 allegato n. 14]
 
 520.1
 
 Legge federale
 
+2.
 Art. 77
 
+Legge federale del 4 ottobre 196316 sull’edilizia di protezione civile.
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 200416
+Data dell’entrata in vigore: 1° gennaio 200417
 
 15
 16
+17
 
+[RU 1994 2626, 1995 1227 allegato n. 9, 1996 1445 allegato n. 14]
 [RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
 DCF del 30 ott. 2003 (RU 2003 4205).
 

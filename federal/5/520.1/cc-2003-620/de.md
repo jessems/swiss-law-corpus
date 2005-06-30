@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20040101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 520.1
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
-vom 4. Oktober 2002 (Stand am 2. Dezember 2003)
+vom 4. Oktober 2002 (Stand am 12. Juli 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 61 der Bundesverfassung1,
@@ -1198,9 +1198,9 @@ Bekanntgabe von Daten
 
 gen Stelle des Bundes die Daten über Schutzdienstpflichtige weiter, soweit sie zur
 Erfüllung von Aufgaben nach diesem Gesetz benötigt werden.
-2 Sie geben zudem die Daten dem Bundesamt für Militärversicherung weiter, wel-
+2 Sie geben zudem die Daten der Militärversicherung13 weiter, welche diese für die
 
-ches diese für die Erledigung seiner Aufgaben nach dem MVG13 benötigt.
+Erledigung ihrer Aufgaben nach dem MVG14 benötigt.
 3 Auf Verlangen und in besonderen Fällen kann die für den Zivilschutz zuständige
 
 Stelle des Bundes andern Stellen des Bundes sowie den Stellen der Kantone und der
@@ -1226,9 +1226,14 @@ kompetenzen übertragen.
 12
 13
 
+14
+
 18
 
 SR 510.10
+Ausdruck gemäss Ziff. II Abs. 1 Bst. c des BG vom 18. März 2005 über die Übertragung
+der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
+(AS 2005 2881 2883; BBl 2004 2851).
 SR 833.1
 
 520.1
@@ -1242,11 +1247,11 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 17. Juni 199414 über den Zivilschutz;
+Bundesgesetz vom 17. Juni 199415 über den Zivilschutz;
 
 2.
 
-Bundesgesetz vom 4. Oktober 196315 über bauliche Massnahmen im Zivilschutz.
+Bundesgesetz vom 4. Oktober 196316 über bauliche Massnahmen im Zivilschutz.
 
 Art. 77
 
@@ -1255,11 +1260,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200416
+Datum des Inkrafttretens: 1. Januar 200417
 
-14
 15
 16
+17
 
 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14]
 [AS 1964 487, 1978 50 Ziff. II, 1980 1786, 1985 1649 Ziff. II, 1994 2667]
