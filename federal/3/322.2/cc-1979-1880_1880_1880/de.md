@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV)"
 short: "MStV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20040101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Verordnung
 322.2
 
 (MStV)
-vom 24. Oktober 1979 (Stand am 10. Februar 2004)
+vom 24. Oktober 1979 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 81 Absatz 5, 195 Absatz 5, 199 und 214 des Militärstrafgesetzes
 vom 13. Juni 19271 (MStG),
-die Artikel 6, 10, 26 Absatz 2, 27 Absatz 2, 83, 84 Absatz 5, 93 und 218 des
-Militärstrafprozesses vom 23. März 19792 (MStP),
+die Artikel 6, 10, 26 Absatz 2, 27 Absatz 2, 83, 84 Absatz 5, 93 und 218
+des Militärstrafprozesses vom 23. März 19792 (MStP),
 die Artikel 13 Absatz 5, 42 Absatz 2 des Militärgesetzes vom 3. Februar 19953 (MG)
 und Artikel 128 Absatz 2 des Zollgesetzes vom 1. Oktober 19254,5
 verordnet:
@@ -51,18 +51,19 @@ SR 510.10
 4
 SR 631.0
 5
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 6
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 7
-SR 511.22
+[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 I Art. 121 Ziff. 1. AS 2004 5299 Art. 43].
+Heute: die V vom 10 Dez. 2004 (SR 511.22).
 8
 SR 512.21
 9
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 1
 
@@ -80,8 +81,8 @@ sind militärdienstpflichtig bis zum Ende des Jahres, in dem sie das 50. Altersj
 vollenden. Eine freiwillige Verlängerung der Militärdienstpflicht ist möglich.
 2 Soldaten, Unteroffiziere und Subalternoffiziere der Militärjustiz leisten Dienst im
 
-Rahmen ihrer Gesamtdienstleistungspflicht gemäss Artikel 9 der vom 19. November
-200311 über die Militärdienstpflicht.
+Rahmen ihrer Gesamtdienstleistungspflicht gemäss Artikel 9 der Verordnung vom
+19. November 200311 über die Militärdienstpflicht.
 3 Hauptleute und Fachoffiziere der Militärjustiz leisten in der Militärjustiz höchstens
 300 Diensttage.
 4 Stabsoffiziere der Militärjustiz leisten vier bis acht Jahre Dienst in der jeweiligen
@@ -122,13 +123,13 @@ Jede Aufforderung einer zuständigen Dienst- oder Kommandostelle zu einer dienst
 
 2
 
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 SR 512.21
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 322.2
 
@@ -148,11 +149,11 @@ Administrative Unterstellung, Disziplinarstrafgewalt
 1 Die
 
 Angehörigen der Militärjustiz unterstehen administrativ dem Oberauditor.
-Vorbehalten bleibt die Befugnis der Präsidenten der Militärgerichte, den ihrem Gericht zugeteilten Auditoren, Untersuchungsrichtern und Gerichtsschreibern für den
-Geschäftsablauf und die Organisation des Gerichts Weisungen zu erteilen.
+Vorbehalten bleibt die Befugnis der Präsidenten der Militärgerichte, den ihrem
+Gericht zugeteilten Auditoren, Untersuchungsrichtern und Gerichtsschreibern für
+den Geschäftsablauf und die Organisation des Gerichts Weisungen zu erteilen.
 
 1bis Sind an einem Gericht mehrere Präsidenten eingesetzt, so regelt der Präsident I
-
 die Weisungsbefugnisse bei Bedarf im allgemeinen Dienstbefehl.14
 2 Die Angehörigen der Militärjustiz unterstehen der Disziplinarstrafgewalt des Ober-
 
@@ -191,12 +192,12 @@ allgemeinen Dienstvorschriften für die Tätigkeit des Gerichts sowie:
 15
 16
 
-Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 3
 
@@ -275,12 +276,12 @@ Militärgericht ein Rechnungsführer zugeteilt.19
 4
 
 In der AS nicht veröffentlicht.
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 322.2
 
@@ -317,12 +318,13 @@ besondere Untersuchungsrichter und Auditoren.
 3 Im Stab des Oberauditors eingeteilte Untersuchungsrichter können für alle Militär-
 
 gerichte als ausserordentliche Untersuchungsrichter tätig sein.
-Art. 1626 Verfahren gegen Stabsoffiziere
-1 Mit
+Art. 1626
 
-der Durchführung der Voruntersuchung gegen Stabsoffiziere beauftragt der
+Verfahren gegen Stabsoffiziere
+
+1 Mit der Durchführung der Voruntersuchung gegen Stabsoffiziere beauftragt der
+
 Oberauditor einen Stabsoffizier der Militärjustiz.
-
 2 Der Oberauditor kann von sich aus, auf Begehren des Betroffenen oder des Unter-
 
 suchungsrichters auch die vorläufige Beweisaufnahme einem Stabsoffizier der Militärjustiz übertragen.
@@ -334,26 +336,29 @@ suchungsrichters auch die vorläufige Beweisaufnahme einem Stabsoffizier der Mil
 25
 26
 
-Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 Eingefügt durch Ziff. I der V vom 26. Okt. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 32).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 5
 
 322.2
+Art. 16a27
 
 Militärstrafrechtspflege
 
-Art. 16a27 Einvernahmen nach Opferhilfegesetz
-Zur Durchführung von Einvernahmen im Sinne von Artikel 6 Absatz 3 des Bundesgesetzes vom 4. Oktober 199128 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) kann der Oberauditor besondere Untersuchungsrichterinnen und Untersuchungsrichter sowie besondere Gerichtsschreiberinnen und Gerichtsschreiber
+Einvernahmen nach Opferhilfegesetz
+
+Zur Durchführung von Einvernahmen im Sinne von Artikel 6 Absatz 3 des Bundesgesetzes vom 4. Oktober 199128 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) kann der Oberauditor besondere Untersuchungsrichterinnen und
+Untersuchungsrichter sowie besondere Gerichtsschreiberinnen und Gerichtsschreiber
 bezeichnen.
 
 4. Abschnitt: Militärappellationsgerichte
@@ -397,13 +402,13 @@ ren vor Militärgericht tätig war.
 
 6
 
-Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 SR 312.5
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 322.2
 
@@ -431,7 +436,8 @@ vom Präsidenten des Militärgerichts:
 2. der Urteilsspruch (Dispositiv),
 3.33 am Ende jedes Monats eine Zusammenstellung über die beim Gericht
 hängigen Geschäfte,
-4.34 jährlich auf einen vom Oberauditor festzulegenden Zeitpunkt der Bericht über die Tätigkeit des Gerichtes;
+4.34 jährlich auf einen vom Oberauditor festzulegenden Zeitpunkt der
+Bericht über die Tätigkeit des Gerichtes;
 
 b.
 
@@ -441,7 +447,8 @@ Anmeldung und der Rückzug von Appellationen und Kassationsbeschwerden;
 c.
 
 vom Auditor:
-1. die Anklageerhebung in wichtigen Fällen (z.B. Spionage, Tötungsdelikte) sowie in Verfahren gegen Offiziere und höhere Unteroffiziere, unter gleichzeitiger Zustellung einer Kopie der Anklageschrift,
+1. die Anklageerhebung in wichtigen Fällen (z. B. Spionage, Tötungsdelikte) sowie in Verfahren gegen Offiziere und höhere Unteroffiziere,
+unter gleichzeitiger Zustellung einer Kopie der Anklageschrift,
 2. ...35;
 
 d.36 vom Untersuchungsrichter:
@@ -455,17 +462,17 @@ Voruntersuchungen, die von der Truppe angeordnet wurden.
 35
 36
 
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 7
 
@@ -476,8 +483,9 @@ Militärstrafrechtspflege
 
 Prüfung von Begnadigungsgesuchen
 
-Der Oberauditor prüft Begnadigungsgesuche in Militärstrafsachen, erstattet der Begnadigungsinstanz Bericht und stellt ihr Antrag. Ausgenommen sind Fälle, in denen
-das Recht auf Begnadigung der Bundesversammlung zusteht.
+Der Oberauditor prüft Begnadigungsgesuche in Militärstrafsachen, erstattet der
+Begnadigungsinstanz Bericht und stellt ihr Antrag. Ausgenommen sind Fälle, in
+denen das Recht auf Begnadigung der Bundesversammlung zusteht.
 
 Viertes Kapitel: Rechtshilfe, Auslieferung
 Art. 23
@@ -488,9 +496,8 @@ Rechtshilfe unter Militärgerichten
 
 beschränken und nur beansprucht werden, wenn damit sprachliche Schwierigkeiten,
 erheblicher Zeitverlust oder unverhältnismässige Kosten vermieden werden können.
-2 Rechtshilfegesuche sind an den Präsidenten des ersuchten Gerichts zu richten; die-
+2 Rechtshilfegesuche sind an den Präsidenten des ersuchten Gerichts zu richten; dieser beauftragt einen Untersuchungsrichter mit der Erledigung.
 
-ser beauftragt einen Untersuchungsrichter mit der Erledigung.
 Art. 2437
 
 Zwischenstaatliche Rechtshilfe
@@ -510,7 +517,6 @@ Auslieferung
 
 und nach dem Auslieferungsrecht verlangt werden. Anträge auf Einleitung von Auslieferungsverfahren sind dem Oberauditorat einzureichen.
 2 Militärgerichtliche Strafverfahren gegen Personen, die an die Schweiz ausgeliefert
-
 wurden, dürfen nur weitergeführt oder wieder aufgenommen werden, soweit die aus
 dem Auslieferungsrecht fliessenden Beschränkungen der Strafverfolgung nicht entgegenstehen oder beseitigt wurden.
 
@@ -519,10 +525,10 @@ dem Auslieferungsrecht fliessenden Beschränkungen der Strafverfolgung nicht ent
 
 8
 
-Fassung gemäss Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3259).
-Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3259).
+Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 322.2
 
@@ -580,10 +586,10 @@ dungsregister.40
 39
 40
 
-Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 9
 
@@ -651,12 +657,12 @@ gefangene.
 
 10
 
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 322.2
 
@@ -726,8 +732,8 @@ g.
 
 dem Stab des Chefs der Armee.
 
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I
 der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
 
@@ -743,13 +749,13 @@ Akten
 
 1 Die Akten der Militärgerichte werden vom Oberauditorat in der Regel nach Ablauf
 
-von fünf Jahren seit der rechtskräftigen Erledigung der Sache dem Bundesarchiv abgeliefert.
+von fünf Jahren seit der rechtskräftigen Erledigung der Sache dem Bundesarchiv
+abgeliefert.
 2 Das Bundesarchiv entscheidet im Einvernehmen mit dem Oberauditorat, welche
 
 Akten aus historischen oder juristischen Gründen dauernd aufzubewahren sind.
-3 Militärstrafakten
+3 Militärstrafakten können frühestens vernichtet werden, wenn der Beurteilte seit
 
-können frühestens vernichtet werden, wenn der Beurteilte seit
 mindestens fünf Jahren verstorben ist, sowie:
 a.
 
@@ -797,12 +803,12 @@ machen.
 
 12
 
-Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 322.2
 
@@ -824,15 +830,14 @@ Art. 3950
 
 Untersuchungsbefehl, Zuständigkeit ausserhalb des Dienstes
 
-1 Bei
+1 Bei strafbaren Handlungen ausserhalb des Dienstes ordnet der Oberauditor die
 
-strafbaren Handlungen ausserhalb des Dienstes ordnet der Oberauditor die
 vorläufige Beweisaufnahme oder Voruntersuchung an.
+2 Ordnet
 
-2 Ordnet der Oberauditor entgegen einem ihm gestellten Antrag eine vorläufige Be-
-
-weisaufnahme oder eine Voruntersuchung nicht an, so entscheidet auf Begehren des
-Antragstellers der Chef des VBS.
+der Oberauditor entgegen einem ihm gestellten Antrag eine vorläufige
+Beweisaufnahme oder eine Voruntersuchung nicht an, so entscheidet auf Begehren
+des Antragstellers der Chef des VBS.
 Art. 40
 
 Rücknahme von Untersuchungsbefehlen
@@ -841,9 +846,10 @@ Rücknahme von Untersuchungsbefehlen
 
 lange zurückgenommen werden, als der Untersuchungsrichter das Verfahren noch
 nicht eröffnet hat.
-2 Dasselbe gilt für die Umwandlung des Befehls zur Voruntersuchung in einen Be-
+2 Dasselbe
 
-fehl zur vorläufigen Beweisaufnahme.
+gilt für die Umwandlung des Befehls zur Voruntersuchung in einen
+Befehl zur vorläufigen Beweisaufnahme.
 Art. 41
 
 Eröffnungsverfügung
@@ -851,7 +857,8 @@ Eröffnungsverfügung
 1 Unmittelbar nach Eingang des Untersuchungsbefehls prüft der Untersuchungsrich-
 
 ter von Amtes wegen die Befugnis zur Anordnung der Untersuchung sowie die
-sachliche und örtliche Zuständigkeit seines Gerichts. Er hält das Ergebnis in der Eröffnungsverfügung fest.
+sachliche und örtliche Zuständigkeit seines Gerichts. Er hält das Ergebnis in der
+Eröffnungsverfügung fest.
 2 Die Eröffnungsverfügung enthält ferner:
 
 49
@@ -865,10 +872,10 @@ b.
 
 bei Voruntersuchung die Bezeichnung des Beschuldigten und des Sachverhalts.
 
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 13
 
@@ -893,10 +900,10 @@ Art. 4353
 Verteidigung in der vorläufigen Beweisaufnahme
 
 1 Die Verteidigung in der vorläufigen Beweisaufnahme ist zulässig.
-2 In schwerwiegenden Fällen oder in Fällen, in denen die tatsächlichen oder rechtli-
+2 In schwerwiegenden Fällen oder in Fällen, in denen die tatsächlichen oder recht-
 
-chen Verhältnisse besonders verwickelt sind, gibt der Oberauditor dem Verdächtigen
-auf sein Begehren oder auf Antrag des Untersuchungsrichters einen amtlichen Verteidiger bei.
+lichen Verhältnisse besonders verwickelt sind, gibt der Oberauditor dem Verdächtigen auf sein Begehren oder auf Antrag des Untersuchungsrichters einen amtlichen
+Verteidiger bei.
 3 Der Untersuchungsrichter gestattet die Anwesenheit des Verteidigers bei einzelnen
 
 Untersuchungshandlungen sowie die Akteneinsicht, sofern der Untersuchungszweck
@@ -917,11 +924,13 @@ Art. 45
 
 Ausdehnung der Voruntersuchung
 
-1 Der Untersuchungsrichter dehnt die Voruntersuchung auf alle seit Erlass des Be-
+1 Der
 
-fehls zur Voruntersuchung neu bekanntgewordenen oder begangenen strafbaren
+Untersuchungsrichter dehnt die Voruntersuchung auf alle seit Erlass des
+Befehls zur Voruntersuchung neu bekanntgewordenen oder begangenen strafbaren
 Handlungen des Beschuldigten aus, wenn dieser dafür der Militärgerichtsbarkeit
 untersteht. Er dehnt die Voruntersuchung ferner auf Personen aus, die an der Straftat
+
 51
 52
 53
@@ -929,13 +938,13 @@ untersteht. Er dehnt die Voruntersuchung ferner auf Personen aus, die an der Str
 
 14
 
-Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3259).
+Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3259).
 SR 312.5
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 322.2
 
@@ -949,25 +958,27 @@ Art. 46
 
 Weitere strafbare Handlungen
 
-1 Hat neben dem Beschuldigten noch eine andere Person eine der Militärstrafge-
+1 Hat
 
-richtsbarkeit unterstehende strafbare Handlung begangen, so beantragt der Untersuchungsrichter der zur Anordnung einer Untersuchung zuständigen Stelle (Art. 101
+neben dem Beschuldigten noch eine andere Person eine der Militärstrafgerichtsbarkeit unterstehende strafbare Handlung begangen, so beantragt der Untersuchungsrichter der zur Anordnung einer Untersuchung zuständigen Stelle (Art. 101
 MStP ) den Erlass eines Untersuchungsbefehls.
-2 Sind an der Straftat des Beschuldigten Personen beteiligt, die der zivilen Strafge-
 
-richtsbarkeit unterstehen, oder hat der Beschuldigte auch noch strafbare Handlungen
-begangen, für die zivile Strafbehörden zuständig sind, so legt der Untersuchungsrichter die Akten mit seinem Antrag dem Oberauditor vor. Dieser fällt den durch die
-Artikel 220 und 221 MStG dem Bundesrat zugewiesenen Entscheid. Überträgt er den
-Fall den militärischen Strafbehörden, so dehnt der Untersuchungsrichter die Voruntersuchung entsprechend aus.
+2 Sind an der Straftat des Beschuldigten Personen beteiligt, die der zivilen Straf-
+
+gerichtsbarkeit unterstehen, oder hat der Beschuldigte auch noch strafbare Handlungen begangen, für die zivile Strafbehörden zuständig sind, so legt der Untersuchungsrichter die Akten mit seinem Antrag dem Oberauditor vor. Dieser fällt den
+durch die Artikel 220 und 221 MStG dem Bundesrat zugewiesenen Entscheid. Überträgt er den Fall den militärischen Strafbehörden, so dehnt der Untersuchungsrichter
+die Voruntersuchung entsprechend aus.
 3 Wird neben der strafbaren Handlung des Beschuldigten, für die militärische Straf-
 
 behörden zuständig sind, noch eine selbständige, der zivilen Strafgerichtsbarkeit
 unterstehende Widerhandlung einer andern Person festgestellt, so erstattet der Untersuchungsrichter der zuständigen zivilen Strafbehörde Anzeige.
-4 Wird bei einer vorläufigen Beweisaufnahme oder einer Voruntersuchung festge-
+4 Wird
 
-stellt, dass kein der militärgerichtlichen Beurteilung unterliegender Sachverhalt gegeben ist, aber eine von Amtes wegen zu verfolgende strafbare Handlung vorliegt,
+bei einer vorläufigen Beweisaufnahme oder einer Voruntersuchung festgestellt, dass kein der militärgerichtlichen Beurteilung unterliegender Sachverhalt
+gegeben ist, aber eine von Amtes wegen zu verfolgende strafbare Handlung vorliegt,
 die der zivilen Gerichtsbarkeit untersteht, so erstattet der Untersuchungsrichter der
 zuständigen zivilen Behörde Anzeige.56
+
 Art. 47
 
 Entschädigung bei Einstellung des Verfahrens
@@ -975,17 +986,17 @@ Entschädigung bei Einstellung des Verfahrens
 1 Beabsichtigt der Auditor, das Verfahren nach Artikel 116 MStP einzustellen, so
 
 setzt er dem Beschuldigten eine Frist zur Anmeldung von Entschädigungsansprüchen, wenn die Frage der Entschädigung nicht schon in der Voruntersuchung abgeklärt worden ist.
-2 Der Entscheid über die Entschädigung ist in der Einstellungsverfügung kurz zu be-
+2 Der Entscheid über die Entschädigung ist in der Einstellungsverfügung kurz zu
 
-gründen.
+begründen.
 
 55
 56
 
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 15
 
@@ -1005,11 +1016,9 @@ Art. 5058
 
 Zustellung der Anklageschrift
 
-1 Jedem
+1 Jedem Richter wird gleichzeitig mit dem Aufgebot zur Hauptverhandlung eine
 
-Richter wird gleichzeitig mit dem Aufgebot zur Hauptverhandlung eine
 Kopie der Anklageschrift zugestellt.
-
 2 Ausschluss- oder Ausstandsgründe meldet der Richter ohne Verzug dem Präsiden-
 
 ten.
@@ -1057,12 +1066,12 @@ in Tagen anzugeben.60
 
 Aufgehoben durch Ziff. I der V vom 29. Okt. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4541).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 
 322.2
 
@@ -1101,7 +1110,7 @@ Art. 57
 
 Überweisung von Akten
 
-Sollen Akten nach Abschluss des Militärstrafverfahrens einer Dienst- oder Kommandostelle oder einer Administrativbehörde zugestellt werden (z.B. zwecks disziplinarischer Bestrafung, sanitarischer Abklärung), so ist die entsprechende Verfügung im Dispositiv unmittelbar nach dem Urteilsspruch aufzuführen.
+Sollen Akten nach Abschluss des Militärstrafverfahrens einer Dienst- oder Kommandostelle oder einer Administrativbehörde zugestellt werden (z. B. zwecks disziplinarischer Bestrafung, sanitarischer Abklärung), so ist die entsprechende Verfügung im Dispositiv unmittelbar nach dem Urteilsspruch aufzuführen.
 Art. 5861
 
 Klassifizierte Informationen
@@ -1130,10 +1139,10 @@ c.
 
 nach Abschluss des Verfahrens: der Oberauditor.
 
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3259).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3259).
 
 17
 
@@ -1183,7 +1192,8 @@ stellt:
 
 a.
 
-dem Verteidiger (zwei Exemplare, wovon eines für die beurteilte Person; allenfalls ein zusätzliches Exemplar für deren gesetzliche Vertretung);
+dem Verteidiger (zwei Exemplare, wovon eines für die beurteilte Person;
+allenfalls ein zusätzliches Exemplar für deren gesetzliche Vertretung);
 
 b.
 
@@ -1211,7 +1221,8 @@ g.
 
 dem Kommandanten, der den Befehl zur Voruntersuchung erteilt hat oder
 der Dienststelle, die den Antrag auf Einleitung eines Strafverfahrens gestellt
-hat zur Kenntnisnahme und zur Weiterleitung an den Kommandanten der aktuellen Einteilungseinheit der verurteilten Person;
+hat zur Kenntnisnahme und zur Weiterleitung an den Kommandanten der
+aktuellen Einteilungseinheit der verurteilten Person;
 
 h.
 
@@ -1221,8 +1232,8 @@ i.
 
 bei Delikten im Bereich des Rechnungswesens: der Logistikbasis der Armee,
 Sektion Truppenrechnungswesen;
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I
 der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
 
@@ -1234,11 +1245,8 @@ k.
 
 bei Delikten im Bereich der Feldpost: dem Feldpostdienst;
 
-l.
-
-in Fällen, bei denen eine der Militärversicherung unterstellte Person verletzt
-oder getötet worden ist: dem Bundesamt für Militärversicherung;
-
+l.65 in Fällen, bei denen eine der Militärversicherung unterstellte Person verletzt
+oder getötet worden ist: der Militärversicherung;
 m. bei Unfällen oder Zwischenfällen im Flugdienst- oder Fallschirmsprungdienst: dem Chef Militärjustiz der Luftwaffe;
 n.
 
@@ -1251,7 +1259,7 @@ Urteilszustellung ein Bericht erstattet werden.
 4 Für die Zustellung von Urteilen, die geheimzuhaltende Tatsachen enthalten, sind
 
 Artikel 154 Absatz 2 MStP und Artikel 58 dieser Verordnung zu beachten.
-Art. 6165
+Art. 6166
 
 Rückgabe von Gegenständen, Vermögenswerten und Gerichtsakten
 
@@ -1268,18 +1276,21 @@ Zustellung von Urteilen ins Ausland
 Ins Ausland zuzustellende Urteile sind dem Oberauditorat zu übermitteln, der für die
 Weiterleitung besorgt ist.
 
-3. Abschnitt:66...
+3. Abschnitt:67...
 Art. 63
 
 4. Abschnitt: Zivilrechtliche Ansprüche
-Art. 64 und 6567
+Art. 64 und 6568
 
 65
 66
 67
+68
 
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Anhang Ziff. 4 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 Aufgehoben durch Ziff. I der V vom 20. Nov. 1996 (AS 1996 3259).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
 
@@ -1296,7 +1307,7 @@ Mitteilung
 
 Der Gerichtsschreiber des Gerichts, das den Entscheid gefällt hat, meldet das Einreichen oder den Rückzug eines Rechtsmittels (Appellation, Kassationsbeschwerde,
 Rekurs) ohne Verzug der Gegenpartei.
-Art. 6768
+Art. 6769
 
 Revision; Abklärungen
 
@@ -1306,42 +1317,44 @@ Oberauditor bestimmt.
 Viertes Kapitel: Vollzug von Strafen und Massnahmen
 Art. 68
 
-Vollzug69
+Vollzug70
 
 1 Als Vollzugskanton ist der Wohnsitzkanton zu bezeichnen, wenn der Verurteilte
 
 oder der unter disziplinarischer Bestrafung oder Auferlegung von Kosten Freigesprochene Wohnsitz in der Schweiz hat.
 2 Hat der Beurteilte keinen Wohnsitz in der Schweiz oder hält er sich voraussichtlich
-für längere Zeit im Ausland auf, so ist der Heimatkanton als Vollzugskanton zu bezeichnen.
+für längere Zeit im Ausland auf, so ist der Heimatkanton als Vollzugskanton zu
+bezeichnen.
 3 Zur Übertragung des Vollzugs einer Freiheitsstrafe oder einer sichernden Mass-
 
 nahme an einen andern als den Wohnsitzkanton (Art. 212 MStP) ist der Oberauditor
 zuständig.
 4 Vollzugsinstanz bei Verpflichtung zu einer Arbeitsleistung im öffentlichen Interes-
 
-se ist die Vollzugsstelle für den Zivildienst.70
-Art. 6971
+se ist die Vollzugsstelle für den Zivildienst.71
+Art. 6972
 
 Einzug von Kosten und Bussen
 
-Die dem Beurteilten auferlegten Kosten und Bussen ziehen die Kantone ein. Die Erträge aus auferlegten Kosten sind dem Bund abzuliefern. Die Bussen verfallen dem
-einziehenden Kanton.
+Die dem Beurteilten auferlegten Kosten und Bussen ziehen die Kantone ein. Die
+Erträge aus auferlegten Kosten sind dem Bund abzuliefern. Die Bussen verfallen
+dem einziehenden Kanton.
 
-68
 69
 70
 71
+72
 
 20
 
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I
 der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-Fassung gemäss Ziff. I der V vom 11. Nov. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
-2394).
+Fassung gemäss Ziff. I der V vom 11. Nov. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 2394).
 
 322.2
 
@@ -1351,13 +1364,14 @@ Art. 70
 
 Antritt einer Strafe oder sichernden Massnahme
 
-1 Die Strafe oder sichernde Massnahme ist unmittelbar nach der Urteilseröffnung an-
+1 Die Strafe oder sichernde Massnahme ist unmittelbar nach der Urteilseröffnung
 
-zutreten, wenn der Verurteilte sich vor der Verhandlung in Haft befand und das Gericht nicht anders beschlossen hat.
+anzutreten, wenn der Verurteilte sich vor der Verhandlung in Haft befand und das
+Gericht nicht anders beschlossen hat.
 2 Befindet sich der Verurteilte nicht in Haft, so wird er zur Sicherung des Vollzugs
+
 durch besondere Verfügung des Gerichts in Haft gesetzt, wenn sich dies als notwendig erweist. Trifft das Gericht keine Verfügung, so bestimmt der Vollzugskanton den
 Beginn des Vollzugs.
-
 Art. 71
 
 Urteilsvollzug bei Auslieferung
@@ -1370,7 +1384,7 @@ Art. 72
 Ausschreibung zum Vollzug des Urteils
 
 1 Die Ausschreibung zum Vollzug des Urteils ist Sache des Vollzugskantons.
-2 ...72
+2 ...73
 
 Art. 73
 
@@ -1385,21 +1399,21 @@ Aufhebung des Urteils, so veranlasst der Untersuchungsrichter den Vollzugskanton
 zum Widerruf der Ausschreibung. Nimmt der Verurteilte das Urteil an, so widerruft
 der Vollzugskanton die Ausschreibung von sich aus.
 
-Art. 7473
+Art. 7474
 
 Überwachung des Vollzugs
 
 Erfolgt die Ausschreibung zum Vollzug eines Abwesenheitsurteils nicht innert dreier
 Monate seit der Verurteilung, so meldet die Gerichtskanzlei dies dem Oberauditor.
-Art. 7574
+Art. 7575
 
-72
 73
 74
+75
 
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 Aufgehoben durch Ziff. I der V vom 11. Nov. 1992 (AS 1992 2394).
 
 21
@@ -1411,11 +1425,12 @@ Militärstrafrechtspflege
 Dritter Titel: Militärstrafgesetz
 Erstes Kapitel: Allgemeine Bestimmungen
 1. Abschnitt: Eidgenössisches Grenzwachtkorps
-Art. 7675
+Art. 7676
 
 Untersuchungsbefehl
 
-Den Befehl zur vorläufigen Beweisaufnahme oder zur Voruntersuchung gegen Angehörige des Grenzwachtkorps erteilt der Oberauditor.
+Den Befehl zur vorläufigen Beweisaufnahme oder zur Voruntersuchung gegen
+Angehörige des Grenzwachtkorps erteilt der Oberauditor.
 Art. 77
 
 Zuständigkeit
@@ -1424,16 +1439,14 @@ Zuständigkeit
 
 strafbarer Handlungen der Gerichtsbarkeit des örtlich zuständigen Militärgerichts
 (Gerichtsstand des Ortes der Begehung).
-2 Es gelten die Artikel 221 und 222 MStG
+2 Es gelten die Artikel 221 und 222 MStG und Artikel 46 dieser Verordnung.
 
-und Artikel 46 dieser Verordnung.
-
-2. Abschnitt: ...76
-Art. 78–8577
+2. Abschnitt: ...77
+Art. 78–8578
 
 3. Abschnitt:
 Strafvollzug an Dienstverweigerern aus Gewissensgründen
-Art. 86–9078
+Art. 86–9079
 
 Zweites Kapitel: Verfahren bei Ehrverletzungen
 Art. 91
@@ -1444,18 +1457,16 @@ Besonderes Antragsrecht
 
 MStP), im Sinne der Artikel 145, 146 und 148 MStG einen Strafantrag zu stellen
 oder ihn zurückzuziehen, ist vom Antragsrecht des Verletzten unabhängig.
-2 Stellt die zuständige Stelle allein Strafantrag, so hat sie vor der Anordnung einer
 
-Voruntersuchung abzuklären, ob die Sache gütlich beigelegt oder disziplinarisch erledigt werden kann.
-75
 76
 77
 78
+79
 
 22
 
-Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993
-3298).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3298).
 Aufgehoben durch Ziff. I der V vom 19. Sept. 1988 (AS 1988 1552). Siehe auch die
 SchlB dieser Änderung am Schluss des vorliegenden Gesetzes.
 Aufgehoben durch Ziff. I der V vom 19. Sept. 1988 (AS 1988 1552). Siehe auch die
@@ -1466,6 +1477,10 @@ Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
 
 MStV
 
+2 Stellt die zuständige Stelle allein Strafantrag, so hat sie vor der Anordnung einer
+
+Voruntersuchung abzuklären, ob die Sache gütlich beigelegt oder disziplinarisch
+erledigt werden kann.
 3 Die Antragsfrist (Art. 148a MStG) gilt auch für die antragsberechtigte Stelle.
 
 Art. 92
@@ -1478,13 +1493,13 @@ Stelle einzureichen, die zur Anordnung der Voruntersuchung zuständig ist. Diese
 kann zur Abklärung des Sachverhalts eine vorläufige Beweisaufnahme anordnen. Sie
 kann ferner zur gütlichen Beilegung der Sache eine Aussprache mit den Beteiligten
 durchführen.
-2 Kann die Sache nicht gütlich beigelegt werden, so ist der Befehl zur Voruntersu-
+2 Kann die Sache nicht gütlich beigelegt werden, so ist der Befehl zur Vorunter-
 
-chung zu erteilen. Es ist dabei anzugeben, ob die den Befehl erteilende Stelle ihrerseits Strafantrag stellt oder nicht.
+suchung zu erteilen. Es ist dabei anzugeben, ob die den Befehl erteilende Stelle ihrerseits Strafantrag stellt oder nicht.
 3 Der Untersuchungsrichter informiert den Verletzten bei der ersten Einvernahme
 
 über die Formvorschriften des Strafantrages und gibt ihm Gelegenheit, ihn allenfalls
-zu ergänzen oder zu präzisieren.79
+zu ergänzen oder zu präzisieren.80
 Art. 93
 
 Rückzug des Strafantrags
@@ -1494,11 +1509,10 @@ Rückzug des Strafantrags
 Auditor das Verfahren ein (Art. 116 und 117 MStP). Bei einem späteren Rückzug
 erfolgt die Einstellung des Verfahrens durch das Gericht.
 2 Urkunden im Sinne der Artikel 145 Ziffer 6 und 146 Ziffer 3 MStG werden durch
-
 die Instanz ausgefertigt, die das Verfahren eingestellt hat.
 
 Drittes Kapitel: Disziplinarstrafordnung
-Art. 9480
+Art. 9481
 
 Delegationsverbot
 
@@ -1510,13 +1524,13 @@ Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und
 dem Führungsstab der Armee (Personelles) zu übertragen.
 2 Die übertragene Disziplinarstrafgewalt darf nicht weiter übertragen werden.
 
-79
 80
+81
 
-Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3259).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3259).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 23
 
@@ -1524,7 +1538,7 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 
 
 Militärstrafrechtspflege
 
-Art. 9581
+Art. 9582
 
 Disziplinarstrafgewalt
 
@@ -1533,44 +1547,89 @@ Disziplinarstrafgewalt
 a.
 
 den Truppenkommandanten für Disziplinarfehler, die während der Dienstzeit
-begangen werden; ausgenommen sind vor dem Eintreffen auf dem Sammelplatz der Truppe und nach deren Entlassung begangene Disziplinarfehler;
+begangen werden;
 
 b.
 
 den zuständigen kantonalen Militärbehörden in leichten Fällen der
-1. Nichterfüllung der Inspektionspflicht sowie der Nichtbefolgung von
-Dienstvorschriften und des Missbrauchs und der Verschleuderung von
+1. Nichterfüllung der Inspektionspflicht, der Nichtbefolgung von Dienstvorschriften sowie des Missbrauchs und der Verschleuderung von
 Material im Bereich der Mannschafts- und Offiziersausrüstung,
 2. Nichterfüllung der Schiesspflicht und der Zuwiderhandlung gegen die
 Vorschriften des Schiesswesens ausser Dienst;
 
 c.
 
-dem zuständigen Bundesamt, bei kantonalen Truppen den zuständigen kantonalen Militärbehörden in allen andern Fällen.
+dem Führungsstab der Armee (Personelles) in allen andern Fällen.
 
-2 Das BSV regelt die Abgrenzung der Zuständigkeiten zwischen den Kantonen.
+2 Steht die Disziplinarstrafgewalt den kantonalen Militärbehörden zu, so wird sie
+
+ausgeübt:
+a.
+
+gegenüber Stellungspflichtigen: vom Kanton, der diese zur Rekrutierung
+aufzubieten hat;
+
+b.
+
+gegenüber Inspektionspflichtigen: vom Kanton, in dessen Gebiet die Inspektion durchgeführt wird;
+
+c.
+
+in allen anderen Fällen: vom Wohnsitzkanton beziehungsweise vom Kanton
+des letzten Wohnsitzes.
 
 Art. 96
 
 Strafbefugnisse und Zuständigkeiten
 
 Die Strafbefugnisse und Zuständigkeiten bestimmt Anhang 2.
-Art. 97
+Art. 9783
 
 Übertragung der Disziplinarstrafgewalt
 
 1 Die Disziplinarstrafgewalt gegenüber ins Ausland abkommandierten Angehörigen
 
-der Armee steht dem Verteidigungsattaché zu, dem sie durch die Abkommandierung
-unterstellt werden. Reicht seine Strafbefugnis nicht aus, so sind die Akten dem Ausbildungschef zur Erledigung zuzustellen. Arreststrafen müssen auf jeden Fall in der
-Schweiz vollzogen werden.
-2 Die Disziplinarstrafgewalt gegenüber Zivilpersonen, die gegen das Bundesgesetz
+der Armee, die nicht Dienst in ihren Truppenkörpern/Formationen und keinen friedensfördernden Dienst leisten, steht dem entsendenden Kommando beziehungsweise. der entsendenden Verwaltungseinheit zu. Reicht die Strafbefugnis nicht aus, so
+sind die Akten der nächsten vorgesetzten Stelle zuzustellen. Arreststrafen müssen auf
+jeden Fall in der Schweiz vollzogen werden.
+2 Dem Chef der Armee und seinem Stellvertreter steht in folgenden Fällen die Dis-
 
-vom 23. Juni 195082 über den Schutz militärischer Anlagen oder sich darauf stützender Erlasse oder Massnahmen sowie gegen Weisungen und Befehle betreffend die
-Vorbereitung oder Durchführung der Mobilmachung der Armee (Art. 2 Ziff. 8
-MStG) verstossen, steht dem Generalstabschef zu.
-3 Dem VBS ist ein Doppel der Disziplinarstrafverfügung zuzustellen.
+ziplinarstrafgewalt gegenüber Zivilpersonen zu:
 
+82
+83
+84
+
+24
+
+a.
+
+bei Verstössen gegen das Bundesgesetz vom 23. Juni 195084 über den Schutz
+militärischer Anlagen oder gegen sich darauf stützende Erlasse oder Massnahmen;
+
+b.
+
+bei der Verletzung militärischer Geheimnisse (Art. 106 MStG);
+
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2003 4541, 2004 943).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2003 4541, 2004 943).
+SR 510.518
+
+MStV
+
+322.2
+
+c.
+
+bei Ungehorsam gegen militärische und behördliche Massnahmen, die der
+Vorbereitung oder Durchführung der Mobilmachung der Armee oder der
+Wahrung des militärischen Geheimnisses dienen (Art. 107 MStG).
+
+3 Dem Generalsekretariat VBS ist ein Doppel der Disziplinarstrafverfügung zuzustel-
+
+len.
 Art. 98
 
 Arrestbefehl
@@ -1578,22 +1637,9 @@ Arrestbefehl
 1 Der Arrestbefehl wird durch den Kommandanten der Einheit (Stab) des Bestraften
 
 oder durch die zuständige Militärbehörde ausgefertigt, sobald die Arreststrafe vollziehbar geworden ist.
-2 Der Arrestbefehl gibt Strafort, Beginn und Ende der Strafe an sowie allenfalls be-
+2 Der Arrestbefehl gibt Strafort, Beginn und Ende der Strafe an sowie allenfalls
 
-sondere Anordnungen über die Bewachung und Betreuung des Arrestanten.
-
-81
-82
-
-24
-
-Fassung gemäss Ziff. I der V vom 21. Dez. 1990, in Kraft seit 1. Jan. 1990 (AS 1991 248).
-SR 510.518
-
-322.2
-
-MStV
-
+besondere Anordnungen über die Bewachung und Betreuung des Arrestanten.
 Art. 99
 
 Arrestlokale
@@ -1601,17 +1647,7 @@ Arrestlokale
 Auf Waffenplätzen müssen genügend Arrestlokale vorhanden sein. An anderen
 Standorten hat die Truppe rechtzeitig dafür zu sorgen, dass geeignete Arrestlokale
 zur Verfügung stehen.
-Art. 99a83
-
-Strafvollzug ausserhalb des Dienstes
-
-1 Der Wohnsitzkanton vollzieht den Arrest ausserhalb des Dienstes.
-2 Der Kanton kann Arreststrafen in der Form der Halbgefangenschaft vollziehen.
-
-Artikel 4 Absatz 3 der Verordnung (1) vom 13. November 197384 zum Schweizerischen Strafgesetzbuch ist sinngemäss anwendbar. Missbraucht der Arrestant diese
-Vergünstigung, so ordnet die zuständige Behörde den ordentlichen Arrestvollzug an.
-3 Arrest ausserhalb des Dienstes kann in Zivilkleidung vollzogen werden.
-
+Art. 99a85
 Art. 100
 
 Disziplinargerichtsverfahren
@@ -1625,35 +1661,22 @@ dem Vollzugskanton zuzustellen.
 den Bezug.
 
 Viertes Kapitel: Gerichtsbarkeit
-Art. 10185
+Art. 10186
 
 Gerichtsbarkeit bei Strassenverkehrsdelikten
 
 Für Strassenverkehrsdelikte, begangen während Fahrten zwischen Wohnort und
 Arbeits- oder Einsatzort unterstehen die Berufs- und Zeitmilitärs sowie die Angehörigen des Grenzwachtkorps der Militärgerichtsbarkeit nur, wenn Verkehrsvorschriften im Zusammenhang mit einer anderen nach Militärstrafgesetz strafbaren Handlung verletzt werden. Dies gilt auch, wenn diese Personen ein Dienstfahrzeug
 benutzen oder die Uniform tragen.
-Art. 101a86
-
-Ermächtigung zur Strafverfolgung
-
-1 Die Ermächtigung zur Durchführung des zivilen Verfahrens nach den Artikeln 219
-
-Absatz 2 und 222 Absatz 1 MStG erteilt das Oberauditorat.87
-
-83
-84
 85
-86
-87
 
-Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3259).
-SR 311.01
-Eingefügt durch Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
-Urpsrünglich Art. 101.
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4541).
+86
+
+Eingefügt durch Ziff. I der V vom 20. Nov. 1996 (AS 1996 3259). Aufgehoben durch
+Ziff. I der V vom 29. Okt. 2003, mit Wirkung seit 1. März 2004 (AS 2003 4541,
+2004 943).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 
 25
 
@@ -1661,11 +1684,17 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 
 
 Militärstrafrechtspflege
 
-2 Die Befugnisse des Oberbefehlshabers der Armee bleiben vorbehalten.
-3 Die Ermächtigung nach Artikel 222 des Militärstrafgesetzes muss nicht eingeholt
+Art. 101a87
 
-werden, wenn durch ein zuständiges Organ das Bundesgesetz vom 24. Juni 197088
-über Ordnungsbussen im Strassenverkehr oder ein kantonales Ordnungsbussenverfahren angewendet wird.
+Ermächtigung zur Strafverfolgung
+
+1 Die Ermächtigung zur Durchführung des zivilen Verfahrens nach den Artikeln 219
+
+Absatz 2 und 222 Absatz 1 MStG erteilt das Oberauditorat.88
+2 Die Befugnisse des Oberbefehlshabers der Armee bleiben vorbehalten.
+3 Die Ermächtigung nach Artikel 222 MStG muss nicht eingeholt werden, wenn
+
+durch ein zuständiges Organ das Bundesgesetz vom 24. Juni 197089 über Ordnungsbussen im Strassenverkehr oder ein kantonales Ordnungsbussenverfahren angewendet wird.
 
 Vierter Titel: Schlussbestimmungen
 Art. 102
@@ -1673,21 +1702,8 @@ Art. 102
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-1. Verordnung vom 27. Dezember 192789 betreffend die Aufsicht über die mit
-bedingtem Strafvollzug verurteilten Dienstpflichtigen während des Dienstes;
-2. Bundesratsbeschluss vom 18. September 193390 über Ausführungsbestimmungen zu Artikel 3 Ziffer 3 des Militärstrafgesetzes;
-3. Bundesratsbeschluss vom 29. September 194791 über die Strafrechtspflege
-für das eidgenössische Grenzwachtkorps;
-4. Bundesratsbeschluss vom 15. Mai 195192 über Ausführungsbestimmungen
-zum Militärstrafgesetz und zur Militärstrafgerichtsordnung;
-5. Verordnung vom 29. Mai 195193 über das Rechnungswesen der Militärjustiz;
-6. Verordnung vom 29. Januar 195494 über die Militärstrafrechtspflege;
-7. +Bundesratsbeschluss vom 14. Februar 196895 über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
-8. Verordnung vom 15. Mai 196896 über den Vollzug der Disziplinarstrafordnung;
-9. Verordnung vom 24. Februar 197197 über den militärischen Vollzug der Gefängnisstrafe;
-10. Bundesratsbeschluss vom 3. November 197198 über die Divisions- und Territorialgerichte;
-11. Verfügung des Eidgenössischen Militärdepartements vom 4. August 196599
-betreffend Übertragung der Disziplinarstrafgewalt gegenüber ins Ausland abkommandierten Instruktionsoffizieren;
+
+87
 88
 89
 90
@@ -1702,6 +1718,49 @@ betreffend Übertragung der Disziplinarstrafgewalt gegenüber ins Ausland abkomm
 
 26
 
+1.
+
+Verordnung vom 27. Dezember 192790 betreffend die Aufsicht über die mit
+bedingtem Strafvollzug verurteilten Dienstpflichtigen während des Dienstes;
+
+2.
+
+Bundesratsbeschluss vom 18. September 193391 über Ausführungsbestimmungen zu Artikel 3 Ziffer 3 des Militärstrafgesetzes;
+
+3.
+
+Bundesratsbeschluss vom 29. September 194792 über die Strafrechtspflege
+für das eidgenössische Grenzwachtkorps;
+
+4.
+
+Bundesratsbeschluss vom 15. Mai 195193 über Ausführungsbestimmungen
+zum Militärstrafgesetz und zur Militärstrafgerichtsordnung;
+
+5.
+
+Verordnung vom 29. Mai 195194 über das Rechnungswesen der Militärjustiz;
+
+6.
+
+Verordnung vom 29. Januar 195495 über die Militärstrafrechtspflege;
+
+7.
+
++Bundesratsbeschluss vom 14. Februar 196896 über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
+
+8.
+
+Verordnung vom 15. Mai 196897 über den Vollzug der Disziplinarstrafordnung;
+
+9.
+
+Verordnung vom 24. Februar 197198 über den militärischen Vollzug der
+Gefängnisstrafe;
+
+Urpsrünglich Art. 101.
+Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4541).
 SR 741.03. Heute: Ordnungsbussengesetz.
 [BS 3 503]
 [BS 3 452]
@@ -1712,13 +1771,16 @@ SR 741.03. Heute: Ordnungsbussengesetz.
 [AS 1968 223]
 [AS 1968 627 704]
 [AS 1971 273]
-[AS 1972 681]
 
 322.2
 
 MStV
 
-12. Verfügung des Eidgenössischen Militärdepartements vom 20. Januar 1966100
+10. Bundesratsbeschluss vom 3. November 197199 über die Divisions- und Territorialgerichte;
+11. Verfügung des Eidgenössischen Militärdepartements vom 4. August 1965100
+betreffend Übertragung der Disziplinarstrafgewalt gegenüber ins Ausland
+abkommandierten Instruktionsoffizieren;
+12. Verfügung des Eidgenössischen Militärdepartements vom 20. Januar 1966101
 betreffend die Übertragung der Disziplinarstrafgewalt an den Generalstabschef.
 Art. 103
 
@@ -1726,12 +1788,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. September 1988101
+Schlussbestimmung der Änderung vom 19. September 1988102
 1 Stellungspflichtige und Angehörige der Armee, die sich bei Inkrafttreten dieser
-
 Änderung im militärischen Vollzug der Gefängnisstrafe befinden, verbüssen ihre
 Strafe bis zum 31. Dezember 1988 weiterhin nach den bisherigen Bestimmungen.
-Reststrafen werden nach diesem Zeitpunkt nach den Bestimmungen des Strafgesetzbuches102 vollzogen.
+Reststrafen werden nach diesem Zeitpunkt nach den Bestimmungen des Strafgesetzbuches103 vollzogen.
 2 Hat der Richter den militärischen Vollzug der Gefängnisstrafe angeordnet und ist
 
 die Strafe vor Inkrafttreten dieser Änderung noch nicht angetreten worden, wird sie
@@ -1741,7 +1802,9 @@ nach den Bestimmungen des Strafgesetzbuches vollzogen.
 100
 101
 102
+103
 
+[AS 1972 681]
 In der AS nicht veröffentlicht.
 In der AS nicht veröffentlicht.
 AS 1988 1552
@@ -1753,7 +1816,7 @@ SR 311.0
 
 Militärstrafrechtspflege
 
-Anhang 1103
+Anhang 1104
 (Art. 14)
 
 Zuständigkeit der Militärgerichte
@@ -1808,7 +1871,7 @@ deutschsprachige Angehörige der Armee der Pz Br 1
 deutschsprachige Angehörige der Armee der Inf Br 2
 deutschsprachige Angehörige der Armee des LVb Inf 3
 
-103
+104
 
 28
 
@@ -1980,7 +2043,7 @@ Bezirk Moësa
 
 MStV
 
-Anhang 2
+Anhang 2105
 (Art. 96)
 
 Zuständigkeit und Strafbefugnisse im Disziplinarstrafrecht
@@ -1988,57 +2051,90 @@ Ziff. 1
 
 Einheitskommandant
 
-1 Als Einheitskommandanten (Art. 197 MStG) gelten Hauptleute, Subalternoffiziere
+Als Einheitskommandanten (Art. 197 MStG) gelten Kommandanten einer Kompanie, einer Batterie, einer Staffel, einer Kolonne, eines Detachementes und eines
+Ingenieurstabes.
+Ziff. 2
 
-und in den Funktionsstufen 3 und 2 eingeteilte Hilfsdienstpflichtige, die Kommandant oder Chef einer Kompanie, einer Kolonne, einer Batterie, einer Staffel, einer
-Lawinenabschnittstelle des Armeelawinendienstes, einer Patientensammelstelle,
-eines Sanitätseisenbahnzuges, einer Warnsendestelle des Warndienstes, einer Feldpost, eines Detachements sind.
-2 Der Einheitsinstruktor im Grade eines Subalternoffiziers ist dem Einheitskomman-
+Übergeordnete Kommandostellen
 
-danten gleichgestellt.
-Ziff. 2104
+Übergeordnete Kommandostellen (Art. 198 MStG) sind:
+a.
 
-Bataillonskommandant
+der Chef VBS (in Friedenszeiten);
 
-Den Bataillons- oder Abteilungskommandanten (Art. 198 MStG) sind gleichgestellt:
-–
+b.
 
-der Kommandant oder Chef des Hauptquartiers eines grossen Verbandes,
-eines Geschwaders, des Zielfliegerkorps, der Fliegerstaffel 10, des Armeelawinendienstes, eines(r) Festungskreises/-region, eines Baustabs, einer Betriebsgruppe, eines Ad-hoc-Verbands, dem mindestens zwei Einheiten unterstellt sind,
+der Oberbefehlshaber der Armee;
 
-–
+c.
 
-der Einheitsinstruktor im Grade eines Majors oder eines Hauptmanns,
+der Chef der Armee und sein Stellvertreter;
 
-–
+d.
 
-der Schul- und Kurskommandant im Grade eines Hauptmanns.
+der Oberauditor;
 
-Ziff. 3105
+e.
 
-Regimentskommandant
+die Kommandanten der Teilstreitkräfte und die Stellvertreter;
 
-Den Regimentskommandanten (Art. 199 MStG) sind gleichgestellt:
+f.
 
-104
+der Kommandant HKA;
+
+g.
+
+der Chef des Stabes des Chefs der Armee;
+
+h.
+
+die Kommandanten der Planungs-, Führungs- und Einsatzstäbe;
+
+i.
+
+die Kommandanten der Lehrverbände, der Territorialregionen, der Führungsunterstützungsbataillone der Einsatzbrigaden und der Armeestabsteile;
+
+j.
+
+der Kommandant der Logistikbasis der Armee;
+
+k.
+
+Schul-, Lehrgangs-, Kompetenzzentren- und Kurskommandanten;
+
+l.
+
+das Kommando Grenadiere;
+
+m. Bataillons- und Abteilungskommandanten;
+n.
+
 105
-106
 
-–
+Flugplatzkommandanten;
 
-der Kommandant oder Chef des Armeehauptquartiers, des Armeestabsteils
-506.0, der Armeestabsgruppe 700, des Flieger- und Fliegerabwehreinsatzstabs, eines Flieger- und Fliegerabwehrparks, der Abteilung Festungswachtkorps, einer Festungszone, eines Mobilmachungsplatzes, eines Stadtkommandos, eines Flughafenkommandos, des Stabes des Militäreisenbahndienstes, einer Eisenbahnbetriebsgruppe, des Feldpostdienstes, des Armeelaboratoriums AC-Schutzdienst, eines Ad-hoc-Verbands, dem mindestens
-zwei Truppenkörper unterstellt sind,106
+o.
 
-–
+Kommandanten der Regionen Militärische Sicherheit;
 
-die Kreisinstruktoren, Instruktionschefs der Truppengattungen, der Chef des
-individuellen Trainings gegenüber Piloten im individuellen Training,
+p.
 
-Fassung gemäss Ziff. I der V vom 16. Dez. 1985 (AS 1986 16).
-Fassung gemäss Ziff. I der V vom 16. Dez. 1985 (AS 1986 16).
-Fassung gemäss Ziff. II 21 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2779).
+der Kommandant Infrastruktur und Betrieb;
+
+q.
+
+der Kommandant Militärpolizei;
+
+r.
+
+die Kommandanten der Geschwader und der Ad-hoc-Verbände;
+
+s.
+
+Berufsmilitär mit Offiziersgrad als Einheitsinstruktoren.
+
+Fassung gemäss Ziff. II der V vom 29. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2003 4541, 2004 943).
 
 31
 
@@ -2046,94 +2142,12 @@ Fassung gemäss Ziff. II 21 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (
 
 Militärstrafrechtspflege
 
-–
-
-der Schul- und Kurskommandant im Grade eines Majors, eines Oberstleutnants und eines Obersten,
-
-–
-
-der Verteidigungsattaché,
-
-–
-
-der Rotkreuzchefarzt und sein Stellvertreter.
-
-Ziff. 4107
-
-Oberste Kommandostellen
-
-Den obersten Kommandostellen (Art. 200 MStG) sind gleichgestellt:
-–
-
-der Stellvertreter des Chefs des Generalstabs,
-
-–
-
-der Kommandant einer Territorialzone,
-
-–
-
-der Schul- und Kurskommandant im Grade eines höheren Stabsoffiziers,
-
-–
-
-der Direktor der Militärschulen an der ETHZ,
-
-–
-
-der Chef des Militärischen Frauendienstes.
-
-Ziff. 5
-
-Weitere Inhaber der Disziplinarstrafgewalt
-
-Abgesehen von den in Artikel 195 MStG genannten Kommandanten und Militärbehörden verfügen über Disziplinarstrafgewalt innerhalb ihrer Strafbefugnisse:
-
-107
-
-32
-
-a.
-
-im Armeestab:
-– der Oberbefehlshaber
-– der Chef des Generalstabs und der Stellvertreter des Chefs des Generalstabs
-– der Generaladjutant
-– der Ausbildungschef
-– die Direktoren der Bundesämter des VBS
-– der Kommandant des Armeestabsteils 506.0
-– der Kommandant der Armeestabsgruppe 700
-gegenüber ihren Unterstellten;
-– die Kreisinstruktoren und Instruktionschefs der Truppengattungen und
-der Chef des Feldpostdienstes, der Chef des Militärischen Frauendienstes und der Stellvertreter des Rotkreuzchefarztes,
-gegenüber den Angehörigen der unterstellten Schulen, Kurse und Armeetruppen sowie gegenüber Angehörigen der Armee, die in der Militärverwaltung Dienst leisten;
-
-c.
-
-der Rotkreuzchefarzt gegenüber Angehörigen der Rotkreuzformationen bei
-Verletzung ihrer ausserdienstlichen Pflichten.
-
-Fassung gemäss Ziff. I der V vom 16. Dez. 1985 (AS 1986 16).
-
-MStV
-
-322.2
-
-Ziff. 6
-In Truppenformationen, deren Kommandant weder Offizier noch in den Funktionsstufen 1a–3 eingereiht ist, wird die Disziplinarstrafgewalt der übergeordneten Kommandostelle übertragen.
-
-33
-
-322.2
-
-Militärstrafrechtspflege
-
-Anhang 3108
+Anhang 3106
 (Art. 11)
 
-108
+106
 
-34
+32
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Okt. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4541).
