@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050501-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Höhe der Beihilfen für Milchprodukte
 und Vorschriften für die Einfuhr von Vollmilchpulver1
-vom 7. Dezember 1998 (Stand am 14. Dezember 2004)
+vom 7. Dezember 1998 (Stand am 28. Juni 2005)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Milchpreisstützungsverordnung vom
@@ -140,7 +140,7 @@ Produktebezeichnung
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. Mai 2005
+ab 1. Juli 2005
 
 1
 
@@ -153,8 +153,8 @@ Butter (Verwendung in Gewerbe und Industrie)
 – Grosspackungen 1 kg (Platten)
 – Grosspackungen grösser als 1 kg
 
-1.37
-2.09
+1.60
+1.80
 2.09
 
 Entwässerte Butter
@@ -206,8 +206,7 @@ bei Importverzicht
 0.07
 0.77
 
-Fassung gemäss Ziff. II der V des EVD vom 10. Nov. 2004, in Kraft seit 1. Mai 2005
-(AS 2004 4979).
+Fassung gemäss Ziff. I der V des EVD vom 10. Juni 2005 (AS 2005 2547).
 
 3
 
@@ -217,17 +216,19 @@ Landwirtschaft
 
 Produktebezeichnung
 
-Beihilfe
-in Franken je Kilogramm
-ab 1. Mai 2005
-
 2
 
 Ausfuhrbeihilfen
 
 2.1
 
-Käseausfuhren in andere Länder als jene der EU
+Käseausfuhren in andere Länder
+als jene der EU
+
+Beihilfe
+in Franken je Kilogramm
+ab 1. Juli 2005
+
 Tarifnummern
 
 – Emmentaler
