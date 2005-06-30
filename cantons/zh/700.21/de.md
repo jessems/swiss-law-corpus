@@ -1,0 +1,891 @@
+---
+jurisdiction: "ZH"
+number: "700.21"
+title: "Verordnung über die ordentlichen technischen und übrigen Anforderungen an Bauten, Anlagen, Ausstattungen und Ausrüstungen"
+lang: "de"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/125959/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
+format: "pdf"
+---
+
+Besondere Bauverordnung I
+
+700.21
+
+Verordnung
+über die ordentlichen technischen und übrigen
+Anforderungen an Bauten, Anlagen, Ausstattungen
+und Ausrüstungen
+(Besondere Bauverordnung I; BBV I)49
+(vom 6. Mai 1981)1
+Der Regierungsrat,
+gestützt auf § 359 des Planungs- und Baugesetzes (PBG) vom 7. September 19752 und auf § 17 des Energiegesetzes vom 19. Juni 19835,16
+beschliesst:
+
+I. Teil: Allgemeine Bestimmungen
+§ 1. Trifft diese Verordnung keine besondern Regelungen hin- Geltung
+sichtlich der konstruktiven, technischen und hygienischen Beschaffenheit von Bauten, Anlagen, Ausstattungen und Ausrüstungen, bleiben
+die einschlägigen Vorschriften des Planungs- und Baugesetzes (PBG)
+unmittelbar anwendbar.
+Vorbehalten bleiben die Besondere Bauverordnung II3 sowie die
+Vorschriften über den Brandschutz und die Ausführung von Bauarbeiten.
+§ 2. Als fachgerecht gilt, was nach dem jeweiligen Stand der Tech- Fachgerechtheit
+nik möglich ist und auf Grund ausreichender Erfahrungen oder Untersuchungen als geeignet und wirtschaftlich anerkannt wird. Richtlinien,
+Normalien und Empfehlungen staatlicher Stellen und anerkannter
+Fachverbände werden bei der Beurteilung mit berücksichtigt.
+§ 3. Richtlinien, Normalien und Empfehlungen, die als Verord- Richtlinien
+nungsbestimmungen befolgt oder als Richtlinien und Normalien im und Normalien
+Sinne von § 360 PBG beachtet werden müssen, werden im Anhang zur
+Verordnung aufgeführt.
+Als Verordnungsbestimmungen gelten jene, die für verbindlich, als
+Richtlinien und Normalien jene, die für beachtlich erklärt werden.
+Weiterverweisungen in Richtlinien, Normalien und Empfehlungen
+werden von einer Verbindlich- oder Beachtlicherklärung nur erfasst,
+wenn dies ausdrücklich bestimmt wird.
+
+1. 7. 05 - 49
+
+1
+
+700.21
+
+Besondere Bauverordnung I
+
+Abweichungen von beachtlich erklärten Richtlinien und Normalien werden im baurechtlichen Entscheid kurz begründet; sieht der
+Anhang eine Orientierungspflicht vor, wird der bezeichneten Amtsstelle eine Kopie der Bewilligung zugestellt.
+Private
+Kontrolle
+A. Geltungsbereich und
+Grundsatz
+
+§ 4. Im Anhang zur Verordnung werden Bereiche bezeichnet, die
+primär der privaten Kontrolle unterstehen.
+Diese Kontrolle wird durch private Fachleute ausgeübt; sie bestätigen unterschriftlich zuhanden der Bewilligungsbehörde49 auf den Plänen und in einem Bericht, der die Prüfung in nachvollziehbarer Form
+enthalten muss, dass ein Projekt den massgebenden Bestimmungen
+entspricht, nach den bewilligten Plänen ausgeführt worden ist oder
+nach Fertigstellung vorschriftsgemäss betrieben werden kann. Wird in
+einem Fachbereich eines Bauvorhabens die private Kontrolle durchgeführt, müssen sowohl das Projekt als auch die Ausführung in diesem
+Fachbereich von der privaten Kontrolle erfasst werden.27
+Wird eine Ausnahmebewilligung im Sinne von § 220 PBG beansprucht oder wird aus wichtigen Gründen von beachtlich erklärten
+Richtlinien, Normalien und Empfehlungen im Sinne von § 360 Abs. 3
+PBG abgewichen, ist die Bewilligungsbehörde49 auf dem Plan oder im
+Bericht ausdrücklich darauf aufmerksam zu machen.
+Wo die private Kontrolle gilt, ist die zuständige Bewilligungsbehörde49 zu eigenen Sachabklärungen befugt, aber nicht verpflichtet.
+
+B. Erteilung
+der Befugnis
+I. Voraussetzungen
+
+§ 5. Die Befugnis zur privaten Kontrolle wird jenen natürlichen
+oder juristischen Personen erteilt, die oder deren Mitarbeiter über die
+nötigen Fachkenntnisse verfügen und einen guten Leumund besitzen;
+bei Missbrauch, bei grober Unsorgfältigkeit oder bei Wegfall der Eignungsvoraussetzungen kann die Befugnis entzogen werden.
+Die Eignung in fachtechnischer Hinsicht wird jenen Personen zuerkannt, die ihr Fachwissen durch eine ausreichende Fachausbildung
+oder Berufspraxis nachweisen können.42
+Die Erteilung der Befugnis setzt in der Regel den Besuch eines
+Einführungskurses voraus.42
+Zur Deckung des Aufwandes für Administration, Information und
+Vollzugshilfen erhebt die Baudirektion pro Fachbereich eine Aufnahme- und eine Jahresgebühr. Werden die Gebühren nicht bezahlt,
+wird die Erteilung der Befugnis verweigert oder die erteilte Befugnis
+entzogen.33
+
+II. Verfahren
+
+§ 6. Die Befugnis zur privaten Kontrolle wird durch Aufnahme
+des Gesuchstellers in eine Liste erteilt, die ständig nachgeführt wird
+und in die jedermann bei den kantonalen und den kommunalen Bewilligungsbehörden Einblick nehmen kann.49
+2
+
+Besondere Bauverordnung I
+
+700.21
+
+Über die Aufnahme in die Liste entscheidet die Baudirektion auf
+Antrag der Kommisssion.42
+Sofern nötig, überprüft die Kommission Gesuchsteller auf ihre
+fachtechnische Eignung; sie kann damit im Einverständnis mit der
+Baudirektion aussenstehende Experten beauftragen.
+§ 7.42 Die Baudirektion wird in den Belangen der Privaten Kont- C. Kommission
+rolle von einer Kommission beraten, der auch Vertreter von Gemeinden, Berufsverbänden und gewerblichen Fachverbänden angehören.
+Die Baudirektion bestellt die Kommission.
+
+II. Teil: Hygiene
+1. Abschnitt: Anforderungen18
+§ 8. Künstliche Beleuchtung und Belüftung in Arbeitsräumen Beleuchtung
+und Belüftung
+sind insbesondere zulässig, wenn
+a) hiefür eine zwingende Notwendigkeit besteht;
+b) die Arbeit nicht an einem festen Sitz- oder Standort, überwiegend
+in Kontakt mit Publikum und in einem Raum mit den folgenden
+Mindestflächen verrichtet wird:
+100 m2 bei vorwiegendem Aufenthalt des Personals,
+50 m2 in allen anderen Fällen;
+c) ein Verbot wegen besonderer örtlicher Verhältnisse (z. B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z. B. Theater)
+sinnwidrig wäre.
+§ 9. Wohnungen müssen ausser Wohn- und Schlafräumen eigene Ausrüstungen
+Räume mit den üblichen sanitären Einrichtungen enthalten; Wohn- A. Wohnungen
+I. Allgemein
+küchen sind zulässig.
+Für Appartements und Einzimmerwohnungen können unter Berücksichtigung der Bedürfnisse Erleichterungen gewährt werden.
+§ 10. Gemeinschaftsunterkünfte müssen neben Schlafräumen mit II. Gemeineiner der Belegung angemessenen Fläche in hinreichender Zahl, schaftsunterkünfte
+Grösse und Art enthalten:
+a) Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung abgegeben wird;
+b) nach Geschlechtern getrennte Waschgelegenheiten und Abortanlagen;
+c) Aufenthaltsräume.
+
+1. 7. 05 - 49
+
+3
+
+700.21
+
+Besondere Bauverordnung I
+
+Bei besonderen Verhältnissen können Erleichterungen gestattet
+werden.
+B. Arbeitsräume
+
+§ 11. Arbeitsräume oder bauliche Einheiten von solchen müssen
+in hinreichender Zahl, Grösse und Art enthalten:
+a) künstliche Belüftungen oder Klimaanlagen, sofern sonst polizeiwidrige hygienische oder klimatische Bedingungen oder unzumutbare Geruchsbildungen entstünden;
+b) Abortanlagen;
+c) zweckmässige Waschgelegenheiten mit fliessendem kaltem und
+warmem Wasser und überdies Duschen, sofern die Arbeit mit grosser Hitze verbunden ist oder starke Beschmutzung oder Verunreinigung mit schädlichen oder übelriechenden Stoffen mit sich
+bringt.
+
+C. Bauten
+und Anlagen
+mit Publikumsverkehr
+
+§ 12. Für Bauten und Anlagen mit Publikumsverkehr, wie Verwaltungsgebäude, Hotels, Restaurants, Theater, Kinos, Spitäler, Grossläden und Sportanlagen, sind für das Publikum nach Geschlechtern
+getrennte Abortanlagen in hinreichender Zahl, Grösse und Art bereitzustellen.
+
+2. Abschnitt: Bezug neuerstellter Wohn- und Arbeitsräume18
+Grundsatz
+
+§ 12 a.18 Wohn- und Arbeitsräume in Neubauten, An-, Auf- und
+Umbauten dürfen erst bezogen werden, nachdem die Gemeindebehörde sie besichtigt und als bezugsfähig erklärt hat. Das Bauwerk
+muss genügend ausgetrocknet und die sanitären Einrichtungen müssen benützbar sein.
+
+III. Teil: Abschirmung vor äussern und innern Einflüssen
+1. Abschnitt: Lärm
+Einbezug des
+Umweltschutzrechts
+
+§ 13.24 Der Schutz gegen schädlichen oder lästigen Lärm bei der
+Anwendung des PBG richtet sich nach dem Umweltschutzgesetz8 und
+seinen Ausführungsbestimmungen.
+
+Vollzug der
+Schallschutzmassnahmen
+
+§ 13 a.23 Schallschutzmassnahmen an bestehenden Gebäuden
+werden durch die Gemeindebehörde im baurechtlichen Verfahren
+vollzogen.
+
+4
+
+Besondere Bauverordnung I
+
+700.21
+
+§ 14.24 Solange die Empfindlichkeitsstufen den Nutzungszonen Empfindlichim Verfahren der Nutzungsplanung noch nicht zugeordnet worden keitsstufen
+weitere
+sind, werden sie, wenn es im Einzelfall erforderlich ist, durch die Ge- und
+Zuständigkeiten
+meindebehörde bestimmt.
+Erfordern Bau-, Ausbau- oder Sanierungsprojekte für Nationalund Staatsstrassen oder für Anlagen, bei denen eine Bundesbehörde
+für den Vollzug zuständig ist, die Bestimmung von Empfindlichkeitsstufen im Einzelfall, wird diese von der Baudirektion vorgenommen.
+Der Regierungsrat kann die Befugnis, allenfalls unter Genehmigungsvorbehalten oder anderen sichernden Bedingungen, Gemeinden übertragen.
+Sind für den Vollzug der Lärmschutzverordnung11 weitere für
+Grundeigentümer oder andere Betroffene verbindliche Anordnungen
+erforderlich, werden sie, soweit der Vollzug im kommunalen Zuständigkeitsbereich liegt, von der Gemeindebehörde, im übrigen von der
+zuständigen Direktion des Regierungsrates getroffen.
+Der Regierungsrat kann im Projektgenehmigungsverfahren anstelle der Baudirektion beschliessen.
+
+2. Abschnitt: Wärmedämmung
+§ 15. Bauten und Anlagen sind so zu projektieren und auszufüh- Grundsatz
+ren, dass sie hinsichtlich Energieverbrauch möglichst haushälterisch
+genutzt werden können.
+. . .17
+§ 16.27 Die Wärmedämmvorschriften der Baudirektion gelten
+Wärmedämma)44 für Bauten und Anlagen, die beheizte Räume mit einer Raum- vorschriften
+im Besonderen
+lufttemperatur von 10 °C oder mehr in der kalten Jahreszeit ent- A. Allgemein
+halten,
+b) allgemein für Ausrüstungen zur Bereitstellung und zur Verteilung
+von Wärme und Brauchwarmwasser,
+c) für gewerbliche und industrielle Kühlräume von mehr als 5 m3
+Nutzvolumen, die auf weniger als 8 °C gekühlt werden.
+Von den Anforderungen an die Wärmedämmung befreit sind
+Bauten, deren Baubewilligung auf höchstens drei Jahre befristet ist.
+Bei regelmässig für die Heizsaison errichteten Bauten können auf ein
+begründetes Gesuch hin Abweichungen von den Anforderungen
+gewährt werden, wenn deren Einhaltung unverhältnismässig wäre.44
+
+1. 7. 05 - 49
+
+5
+
+700.21
+
+Besondere Bauverordnung I
+
+B. Wärmedämmung von
+Ausrüstungen
+
+§ 17.44 Wärmeerzeuger, Wärmespeicher, Umformer, Wassererwärmer und Brauchwarmwasserleitungen sowie Heizwasserverteilleitungen in unbeheizten Räumen sind wärmegedämmt auszuführen. Fehlen
+energetische Anforderungen des Bundes, gelten die Wärmedämmvorschriften der Baudirektion.
+
+C. Abweichungen
+
+§ 18.19 Andere Vorkehren sind zulässig, wenn mit einer fachgerechten Wärmehaushaltberechnung nachgewiesen wird, dass kein
+erhöhter Energieverbrauch auftritt.
+
+3. Abschnitt: Luftreinhaltung und nichtionisierende Strahlung44
+Einbezug des
+Umweltschutzrechts
+
+§ 19.44 Der Schutz gegen Luftverunreinigungen sowie vor nichtionisierender Strahlung bei der Anwendung von § 226 PBG richtet
+sich nach dem Umweltschutzgesetz8 und seinen Ausführungsbestimmungen.
+
+IV. Teil: Abschrankungen
+Grundsatz
+
+§ 20.19 Zugängliche überhöhte Stellen, wie Terrassen, Balkone,
+Laubengänge, brüstungslose Fenster, Treppen, Stützmauern, Schächte
+und Zugänge oder Zufahrten zu Hofunterkellerungen, sind so zu
+sichern, dass keine Absturzgefahr, insbesondere für Kinder, besteht.
+
+V. Teil: Technische Ausrüstungen
+1. Abschnitt: Heizungsanlagen und Wassererwärmung44
+Begriffe
+
+§ 21.19 Feuerungen sind alle Anlagen, mit denen feste, flüssige
+oder gasförmige Stoffe zur Wärme- bzw. Krafterzeugung oder Abfallbeseitigung verbrannt werden; als solche gelten auch stationäre Verbrennungsmotoren und Gasturbinen, die gleichen Zwecken dienen.
+Grossfeuerungsanlagen sind Feuerungen mit einer Feuerungswärmeleistung von mehr als 1000 kW.49
+
+Betriebskontrolle
+
+§ 22.19 Feuerungen werden kurz nach ihrer Inbetriebnahme und
+hierauf regelmässig kontrolliert.
+
+6
+
+Besondere Bauverordnung I
+
+700.21
+
+Für die Durchführung der Feuerungskontrolle ist die eidgenössische Berufsprüfung als Feuerungskontrolleur erforderlich. Die Baudirektion kann in besonderen Fällen Ausnahmen gewähren.33
+Die Feuerungen werden überdies vom Kaminfeger bei jeder
+Kaminreinigung auf Russ- und Rauchbildung visuell überprüft.34
+§ 23.19 Bei der Erstellung von Bauten und Anlagen ist der Technische
+Anforderungen
+Wärmeleistungsbedarf zu bestimmen.
+Bei Wärmeabgabesystemen, die neu eingebaut oder ersetzt
+werden, darf die Vorlauftemperatur bei der massgebenden Auslegetemperatur höchstens 50 °C betragen. Sofern Hallenheizungen mit
+Bandstrahlern sowie Heizungssysteme für Spezialbauten wie Gewächshäuser nachgewiesenermassen eine höhere Vorlauftemperatur
+benötigen, sind sie ausgenommen.44
+Wird ein Wärmeerzeuger ersetzt, ist der Wärmeleistungsbedarf
+neu festzulegen.
+In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend mittels
+träger Flächenheizungen mit einer Vorlauftemperatur von höchstens
+30 °C beheizt werden.43
+§ 24.44 Grossfeuerungsanlagen für flüssige und gasförmige InstrumentieBrennstoffe müssen mindestens mit einem Mengenzähler für die Er- rung
+fassung des gesamten Brennstoffverbrauchs ausgerüstet sein.
+§ 24 a.45
+§ 25.19 Bei Cheminéeanlagen muss der Rauchgaskanal dicht ab- Cheminéeanlagen
+schliessbar sein.
+§ 26.19 Die Temperatur des Brauchwarmwassers darf 60 °C nicht Brauchübersteigen, ausser wenn höhere Werte aus betrieblichen Gründen un- warmwasser
+erlässlich sind.
+. . .45
+. . .45
+§ 27.32
+§ 28.19 Als Grundlage für die Überprüfung der Lufthygiene und Überprüfungsder energetischen Massnahmen führt die Baudirektion über das ganze grundlagen
+Kantonsgebiet einen Gebäudekataster (Emissions- und Wärmeverbrauchskataster).
+
+1. 7. 05 - 49
+
+7
+
+700.21
+
+Besondere Bauverordnung I
+
+Die Grundeigentümer haben auf Verlangen die erforderlichen Angaben abzugeben. Zur Ermittlung des Wärmeverbrauchs können auch
+die Eintragungen im Hauskontrollheft und die Erfassungen der Energieversorgungsunternehmungen herangezogen werden.
+
+2. Abschnitt: Klima-, Belüftungs- und Beleuchtungsanlagen,
+Anlagen zur Abwärmenutzung27
+Grundsatz
+A. Anforderungen
+
+§ 29. Klima-, Belüftungs- und Beleuchtungsanlagen sind so zu erstellen und zu unterhalten, dass baurechtlich einwandfreie Verhältnisse herrschen.
+Lüftungstechnische Anlagen mit Aussen- und Fortluft sind mit einer
+Wärmerückgewinnung auszurüsten. Lüftungstechnische Anlagen für
+Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen
+oder Betriebszeiten sind mit Einrichtungen auszurüsten, die einen
+individuellen Betrieb ermöglichen.44
+Mechanische Abluftanlagen von beheizten Räumen mit mehr als
+2500 m3/h und einer Betriebsdauer von mehr als 500 Stunden pro Jahr
+bedürfen44
+a) einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder
+b) einer Nutzung der Wärme der Abluft.
+Die Luftgeschwindigkeiten in Lüftungs- und Klimaanlagen von
+Bauten sind nach dem jeweiligen Stand der Technik zu wählen. Sie
+dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und in Kanälen folgende Werte nicht überschreiten:
+bis
+1 000 m3/h 3 m/s,
+bis
+2 000 m3/h 4 m/s,
+bis
+4 000 m3/h 5 m/s,
+bis 10 000 m3/h 6 m/s,
+über 10 000 m3/h 7 m/s.
+Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein
+erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.30
+
+B. Kontrolle
+
+§ 30. Für baurechtlich notwendige Klima- und Belüftungsanlagen können periodische Kontrollen angeordnet werden.
+. . .17
+
+8
+
+Besondere Bauverordnung I
+
+700.21
+
+§ 30 a.26 Im Gebäude anfallende Abwärmemengen sind, soweit Abwärmedies im Einzelfall wirtschaftlich ist, für die Heizung oder Wassererwär- nutzung
+mung zu nutzen.
+Der Betrieb von Wärmekraftkopplungsanlagen mit fossilen
+Brennstoffen ist nur zulässig, wenn die Abwärme fachgerecht und vollständig genutzt werden kann. Ausgenommen sind der Betrieb zur Notstromversorgung bei Netzausfall sowie Probeläufe von höchstens 30
+Stunden pro Jahr.30
+
+3. Abschnitt: Beförderungsanlagen
+§ 31. Als Beförderungsanlagen gelten alle ortsgebundenen För- Begriff
+dereinrichtungen, bei denen ein Fördermittel (Kabine, Fahrstuhl,
+Plattform, Treppenstufen, Fahrbänder oder ähnliche Einrichtungen)
+längs einer oder mehreren Führungen bewegt wird.
+Ausgenommen sind:
+a) Bauaufzüge für den Materialtransport auf Bauplätzen;
+b) Schiffshebewerke;
+c) Automobilheber für Reparatur- und Wartungsarbeiten;
+d) Materialförderanlagen und sonstige Vorrichtungen zur Beschickung von Behältern, Maschinen, Öfen und dergleichen;
+e) Stand- und Luftseilbahnen sowie Skilifte;
+f)33 automatische oder zentral gesteuerte Produktionseinrichtungen;
+g)33 kombinierte Transportsysteme;
+h)33 Hubarbeitsbühnen;
+i)33 Hochregallager mit Regalförderzeugen;
+j)33 Aussen- und Innenbefahreinrichtungen;
+k)33 heb- und versenkbare Podien für ausschliesslich szenische Verwendung in Bühnenbauten.
+§ 32.44 Für die Erstellung, den Ersatz oder den Umbau einer Be- Kontrollen
+förderungsanlage gelten folgende Anforderungen:
+a) Vorgängig sind die technischen Unterlagen sowie eine Erklärung
+beizubringen, welche die gemäss dem Stand der Technik angewendeten technischen Vorschriften, Normen oder Spezifikationen verbindlich aufführt.
+b) Nach Abschluss der Arbeiten ist eine Kopie der Konformitätserklärung oder eine Bestätigung einzureichen, welche die einwandfreie Ausführung gemäss der Erklärung und die sichere Funktion
+der Anlage nachweist.
+
+1. 7. 05 - 49
+
+9
+
+700.21
+
+Besondere Bauverordnung I
+
+c) Die Anlage darf erst in Betrieb genommen werden, wenn zusätzlich die Einhaltung der übrigen Bauvorschriften überprüft worden
+ist.
+Die Anlagen werden periodisch, mindestens alle fünf Jahre, in anlagetechnischer und baurechtlicher Hinsicht kontrolliert. Die Anlageneigentümer haben auf Verlangen zur Mithilfe bei der Kontrolle fachkundige Personen zu stellen.
+Das Hochbauamt führt eine Liste der wichtigsten Normen und
+Richtlinien, die den Stand der Technik wiedergeben. Sie wird in der
+Regel einmal jährlich nachgeführt.
+Anpassung
+bestehender
+Anlagen
+
+§ 33. Anlagen, die den Vorschriften nicht entsprechen, sind diesen anzupassen, soweit die Sicherheit es erfordert; nötigenfalls ist der
+Betrieb zu untersagen.
+Die Anpassungen werden in der Regel auf Grund der Feststellungen bei den periodischen Kontrollen verfügt.
+4. Abschnitt: Hauskontrollheft18
+
+Eintragungen
+
+§ 33 a.18 Die Kontrollen gemäss dieser Verordnung werden im
+Hauskontrollheft eingetragen, in das die Behörden jederzeit Einblick
+nehmen können.
+
+VI. Teil: Behindertengerechtes Bauen49
+Öffentlich
+zugängliche
+Bauten und
+Anlagen; Wohnund Geschäftshäuser
+
+§ 34.49 Das behindertengerechte Bauen richtet sich nach dem
+Behindertengleichstellungsgesetz des Bundes und dessen Ausführungsvorschriften sowie nach den Bestimmungen des kantonalen Rechts.
+Die Richtlinien und Normalien gemäss Anhang 2.5 sind zu beachten,
+insbesondere auch für das Innere der Gebäude.
+§ 35.50
+
+VII. Teil: Besondere Bestimmungen
+Küchen
+
+§ 36. Die Mindestfläche von Küchen beträgt in Einzimmerwohnungen 4 m2 und in Mehrzimmerwohnungen 6 m2.
+In Wohnungen mit mindestens drei Zimmern und in Einfamilienhäusern müssen die Küchen hinsichtlich Belichtung und Belüftung den
+Anforderungen für Wohn- und Schlafräume entsprechen.
+10
+
+Besondere Bauverordnung I
+
+700.21
+
+§ 37. Einstellräume für Motorfahrzeuge sind so zu belüften, dass Räume für
+keine schädlichen Abgaskonzentrationen entstehen können; nötigen- Fahrzeuge
+falls sind künstliche Belüftungen einzurichten.
+. . .45
+§ 38. Anlagen für die Kehrichtabfuhr sind so zu situieren und aus- Kehrichtzuführen, dass Geruchseinwirkungen möglichst vermieden werden beseitigung
+und das Abfuhrgut geordnet deponiert wird.
+Containerräume im Gebäudeinnern und Kehrichtabwurfschächte
+sind geeignet zu entlüften.
+§ 39. Die Einstellgelegenheiten für Vorräte und Hausrat müssen Einstellpro Wohnung eine Grundfläche von wenigstens 8 m2 aufweisen; für gelegenheiten
+Vorräte
+Wohnungen mit höchstens zwei Zimmern kann diese auf 5 m2 redu- für
+und Hausrat
+ziert werden.
+§ 40. Gebäude, die über oder unter dem Eingangsgeschoss mehr Gebäude mit
+als fünf anrechenbare Geschosse aufweisen, sind je nach der vorgese- mehr als sechs
+henen oder gesetzlich erlaubten Bewerbungsart mit einem auch für Geschossen
+Krankentransporte geeigneten und zugänglichen Aufzug auszurüsten.
+Die lichten Innenmasse im geschlossenen Zustand müssen wenigstens
+210×110 cm und die Türbreite mindestens 80 cm betragen.
+Weist ein Gebäude im Sinne von Abs. 1 mehr als neun anrechenbare Geschosse auf, sind diese mit mindestens zwei Aufzügen zu erschliessen.
+§ 41. Gastwirtschaftsräume für die Bewirtung von Gästen, Wirt- Gastwirtschaftsschaftsküchen und bei Bedarf weitere Betriebsräume in Betrieben, die räume
+dem Gastwirtschaftsgesetz unterstehen, sind mit einer künstlichen Belüftung auszurüsten.
+Erleichterungen sind in begründeten Fällen zulässig. Es dürfen dadurch keine hygienischen Missstände auftreten.
+
+VIII. Teil: Energierechtliche Bestimmungen14
+§ 42.38 Als Wärmebezüger gelten
+1. Verbrauchsabhängige
+a) Wohnungen mit eigener Kücheneinrichtung,
+Heiz- und
+b) Betriebe, Büros, Verkaufsläden und dergleichen mit eigenem WarmwasserkostenStromzähler,
+abrechnung
+sofern die Mietdauer in der Regel mehr als ein Jahr beträgt. Alters- a) Installationssiedlungen mit einem überwiegenden Anteil an Gemeinschaftsräumen pflicht
+gelten als ein Wärmebezüger.
+
+1. 7. 05 - 49
+
+11
+
+700.21
+
+Besondere Bauverordnung I
+
+In installationspflichtigen Gebäuden sind Einrichtungen einzubauen, die es ermöglichen, die Temperatur in jedem beheizten Raum
+einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind
+Räume, die überwiegend mittels trägen Flächenheizungen mit einer
+Vorlauftemperatur von höchstens 30 °C beheizt werden.
+§ 42 a.46
+c) Messgeräte38
+
+§ 43. Es dürfen nur Messgeräte (Heizkostenverteiler und
+Wärmezähler) eingebaut werden, welche vom Bund zugelassen sind.
+Fehlen solche Bestimmungen, regelt die Direktion der öffentlichen
+Bauten die Zulassung.
+
+d) Individuelle
+Abrechnung
+
+§ 44.38 Bestehen in zentral beheizten Gebäuden und Gebäudegruppen mit mindestens fünf Wärmebezügern die erforderlichen
+messtechnischen Einrichtungen, werden mindestens 60% der Wärmekosten dem einzelnen Bezüger entsprechend dem tatsächlichen Verbrauch belastet.
+Die Baudirektion kann Ausnahmen von der Abrechnungspflicht
+bewilligen, wenn besondere Verhältnisse dies rechtfertigen.
+Die Wärmekosten umfassen die anrechenbaren Heiz- und Warmwasserkosten gemäss den Bestimmungen über den Mietvertrag im
+Schweizerischen Obligationenrecht.
+
+2. Klimaanlagen
+
+§ 45.38 Anlagen, mit denen die Raumlufttemperatur herabgesetzt
+oder mit denen ausschliesslich oder zusammen mit der Raumlufttemperatur die Raumluftfeuchtigkeit beeinflusst werden kann, gelten als
+Klimaanlagen.
+Ein Gebäude ist auf eine Klimaanlage angewiesen, wenn die besondere Zweckbestimmung eines Raumes sie erfordert oder wenn
+übermässige äussere Einwirkungen auf Wohn- oder Arbeitsräume
+nicht anders abgewendet werden können.
+Im Baugesuch ist nachzuweisen, dass eine Klimaanlage nötig ist.
+Ausgenommen sind Anlagen, deren
+a) Kälteleistung mit erneuerbaren Energien bereitgestellt wird;
+b) vorgesehene elektrische Leistung für die Kälteerzeugung gesamthaft weniger als 8 kW oder deren Wärmeleistung für die Befeuchtung weniger als 20 kW pro Gebäude beträgt;
+c) spezifische elektrische Leistung für Kälteerzeugung und Luftförderung zusammen fünf Watt pro m2 gekühlter Nutzfläche nicht übersteigt.
+
+3. Beheizte
+Freiluftbäder
+
+§ 46.38 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt
+von mehr als 8 m3.
+12
+
+Besondere Bauverordnung I
+
+700.21
+
+§ 47.36
+§ 47 a.37 Der zulässige Energiebedarf für Neubauten ergibt sich 4. Höchstanteil
+aus dem Grenzwert für den Heizenergiebedarf und dem Energie- an nichterneuerbedarf für Warmwasser gemäss den Wärmedämmvorschriften der baren Energien
+Baudirektion. Die Baudirektion kann für einen vereinfachten Nachweis Standardlösungen festlegen.
+§ 48. Bewilligungen für Heizanlagen mit einer Feuerungswärme- 5. Dezentrale
+leistung von 2 Megawatt oder mehr können unter Berücksichtigung Wärmekraftvon Umweltverträglichkeit, Wirtschaftlichkeit und betrieblicher Ge- kopplungsanlagen38
+gebenheiten mit der Auflage zur Erstellung einer Wärmekraftkopplungsanlage verbunden werden.
+§ 48 a.37 Die auf Grund einer Verbrauchsanalyse zu realisieren- 6. Grossden Massnahmen sind für Grossverbraucher zumutbar, wenn sie dem verbraucher
+Stand der Technik entsprechen sowie über die Nutzungsdauer der a) Zumutbare
+Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Massnahmen
+Nachteilen verbunden sind.
+§ 48 b.37 Die Baudirektion kann im Rahmen der vom Regie- b) Vereinrungsrat vorgegebenen Ziele mit einzelnen oder mit Gruppen von barung von
+Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinba- Verbrauchszielen
+ren. Dabei werden die Effizienz des Energieeinsatzes zum Zeitpunkt
+der Zielfestlegung und die absehbare technische und wirtschaftliche
+Entwicklung der Verbraucher mit berücksichtigt. Für die Dauer der
+Vereinbarung sind diese Grossverbraucher von der Einhaltung der
+§§ 29 Abs. 2 bis 4 (ohne die Einbaupflicht für Wärmerückgewinnungseinrichtungen gemäss Abs. 2), 30 a, 45 und 48 sowie des § 10 a und
+Art. II Ziffer 3 der Übergangsbestimmungen des Energiegesetzes entbunden. Die Baudirektion kann die Vereinbarung aufheben, wenn die
+Verbrauchsziele nicht eingehalten werden.
+Grossverbraucher können sich zu Gruppen zusammenschliessen.
+Sie organisieren sich selber und regeln die Aufnahme und den Ausschluss von Mitgliedern.
+§ 48 c.37 Die Baudirektion kann bestimmte Arten von bestehen- 7. Nachrüstung
+den Lüftungsanlagen, bei denen Grösse, Betriebsdauer oder beson- mit Wärmerückdere Verhältnisse die Nachrüstung mit Wärmerückgewinnungseinrich- gewinnungseinrichtungen
+tungen als unverhältnismässig erscheinen lassen, von der Pflicht zur
+Nachrüstung ausnehmen.
+§ 49. Der Vollzug dieser Bestimmungen richtet sich nach §§ 309 8. Vollzug und
+ff. PBG. Die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind Übergangs- 38
+bestimmungen
+sinngemäss anwendbar.
+
+1. 7. 05 - 49
+
+13
+
+700.21
+
+Besondere Bauverordnung I
+
+IX. Teil: Schlussbestimmungen15
+Aufhebung
+bisherigen
+Rechts
+
+§ 50. Die nachstehenden Verordnungen werden aufgehoben:
+a) Übergangsbestimmungen für Mindestflächen für Küchen gemäss
+§ 303 PBG vom 21. Juni 1978;
+b) Verordnung über die Personen- und Warenaufzüge vom 11. Mai
+1967;
+c) Verordnung über die Feuerungsabgase vom 12. April 1972;
+d) Verordnung betreffend Beleuchtungs-, Heiz- und Kocheinrichtungen mit Verwendung von Petroleum-Essenzen und Petroleum
+unter Druck vom 6. April 1905;
+e) Verordnung über den feuerpolizeilichen Schutz im Betrieb von
+Grossladengeschäften vom 17. März 1930;
+f) Verordnung über die Unterbringung von Motorfahrzeugen und
+Maschinen mit Verbrennungsmotoren sowie über die Lagerung
+der für sie bestimmten Treibstoffe (Garagenverordnung) vom
+20. März 1969.
+
+Änderung
+bisherigen
+Rechts
+
+§ 51. Die nachstehenden Verordnungen werden wie folgt geändert: . . .12
+§ 52. Diese Verordnung tritt auf den gleichen Zeitpunkt wie die
+Besondere Bauverordnung II in Kraft13.
+
+Übergangsbestimmung zur Änderung vom 30. März 2005 (OS 60, 135)
+Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis
+31. Dezember 2004 der Bewilligungs- und Kontrollpflicht der Baudirektion unterstanden, werden nach Durchführung und Abschluss
+der Feuerungskontrollen der Baudirektion in den Jahren 2005 und
+2006 den Gemeinden zur Kontrolle und Bewilligung übertragen.
+
+14
+
+Besondere Bauverordnung I
+
+700.21
+
+Anhang zur Besonderen Bauverordnung I
+1. Als Verordnungsbestimmungen gelten19
+1.1
+Wärmedämmung
+Wärmedämmvorschriften der Baudirektion, Ausgabe 2002.
+1.1144
+1.1217
+...
+2. Als Richtlinien und Normalien sind zu beachten19
+2.0
+Hygiene
+2.01
+Richtlinien der Baudirektion über den Bezug neuerstellter
+Wohn- und Arbeitsräume, Ausgabe 1986
+2.122
+...
+2.2
+Feuerungen
+2.21
+Empfehlung SIA 384/2, Ausgabe 1982, Wärmeleistungsbedarf von Gebäuden
+2.2231
+Richtlinien der Baudirektion über die Abgasverluste von
+Feuerungsanlagen mit Prozesstemperaturen über 110 °C,
+Ausgabe 1992
+2.2331
+Empfehlungen zur Messung der Abgase von Feuerungen für
+Heizöl «extra leicht» oder Gas, Bundesamt für Umweltschutz, Wald und Landschaft, Februar 1992
+2.2421
+Richtlinien der Baudirektion über den Wärmeleistungsbedarf beim Neueinbau und Ersatz von Wärmeerzeugern,
+Ausgabe 1987
+2.2528
+Empfehlungen des Bundesamts für Umwelt, Wald und Landschaft über die Mindesthöhe von Kaminen über Dach vom
+15. Dezember 1989
+2.3
+Klima-, Belüftungs- und Beleuchtungsanlagen
+2.3140
+Richtlinie SWKI 96–1, Lüftungsanlagen für Fahrzeug-Einstellhallen, Ausgabe 1997, mit folgender Ergänzung:
+– Fahrzeugeinstellräume, die nichtgewerblichen Zwecken
+dienen, dürfen nur mit Abwärme, die nicht anderweitig
+genutzt werden kann, beheizt werden.
+2.445
+2.534
+Behinderten- und betagtengerechtes Bauen
+34
+2.51
+Norm SN 521 500, Behindertengerechtes Bauen, Ausgabe
+1988
+
+1. 7. 05 - 49
+
+15
+
+700.21
+2.5233
+
+2.635
+2.6135
+
+2.741
+2.7141
+2.7248
+2.7348
+2.847
+2.8147
+
+Besondere Bauverordnung I
+
+Empfehlung Wohnungsbau hindernisfrei – anpassbar,
+Schweizerische Fachstelle für behindertengerechtes Bauen,
+Ausgabe 1992
+Abfallentsorgung
+Empfehlung SIA 430, Ausgabe 1993, Entsorgung von Bauabfällen bei Neubau-, Umbau- und Abbrucharbeiten (Norm
+SN 509 430)
+Abwasserentsorgung
+Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431)
+Norm VSA/SSIV, Planung und Erstellung von Anlagen für die
+Liegenschaftsentwässerung, Ausgabe 2002 (Norm SN 592 000)
+Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit
+Update Nr. 1, 2004
+Luftreinhaltung
+Richtlinie des Bundesamtes für Umwelt, Wald und Landschaft, Luftreinhaltung auf Baustellen, Baurichtlinie Luft,
+Ausgabe 2002
+
+3. Private Kontrolle34
+Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung
+unterstellt:
+3.140
+(im Fachbereich Schutz vor Lärm)
+– die Bestimmungen über die Abschirmung von Gebäuden gegen äusseren und inneren Lärm (§§ 13–14);
+3.249
+(im Fachbereich Wärmedämmung)
+– die Bestimmungen über die Wärmedämmung von Bauten und Anlagen (§§ 15, 16 lit. a und c, 18 und Wärmedämmvorschriften),
+– die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnG5 und Abschnitt II Teil 2 der Wärmedämmvorschriften, sofern die
+Zielerreichung ausschliesslich mittels Massnahmen an
+der Wärmedämmung erfolgt; sind zur Zielerreichung
+auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche);
+
+16
+
+Besondere Bauverordnung I
+
+3.342
+
+3.4.149
+
+3.4.242
+
+1. 7. 05 - 49
+
+700.21
+
+(im Fachbereich Heizungsanlagen)
+– die Bestimmungen über die Luftreinhaltung (§§ 19, 21
+und Anhang Ziffern 2.22, 2.23, 2.25) (ohne Vorhaben,
+die gemäss Anhang zur Bauverfahrensverordnung4 der
+Zuständigkeit des Staates unterstehen),
+–44 die Bestimmungen über Heizungsanlagen und Wassererwärmung (§§ 23–26, 30 a und Anhang Ziffern 2.21,
+2.24),
+–49 die Bestimmungen über die Wärmedämmung von Ausrüstungen (§§ 15, 16 lit. b, 17–18, Wärmedämmvorschriften und Anhang 1.1 der Energieverordnung des Bundes7),
+– die Bestimmungen über die Installationspflicht von
+Messgeräten zur Erfassung des individuellen Wärmeverbrauchs (§ 42, § 43 sowie § 9 EnG5),
+– die Bestimmungen über beheizte Freiluftbäder und Heizungen im Freien (§ 46 sowie § 12 Abs. 2 EnG5),
+49
+– die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnG5 und Abschnitt II Teil 2 der Wärmedämmvorschriften, sofern die
+Zielerreichung ausschliesslich mittels heizungstechnischer Massnahmen erfolgt; sind zur Zielerreichung auch
+andere Massnahmen erforderlich, gilt die Bestätigung
+nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche);
+(im Fachbereich Klima- und Belüftungsanlagen)
+– die Bestimmungen über Klima- und Belüftungsanlagen
+(§§ 29–30, 37 und 48 c sowie Anhang Ziffer 2.3),
+– die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnG5 und Abschnitt II Teil 2 der Wärmedämmvorschriften, sofern die
+Zielerreichung ausschliesslich mittels lüftungstechnischer Massnahmen erfolgt; sind zur Zielerreichung auch
+andere Massnahmen erforderlich, gilt die Bestätigung
+nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche),
+– die Bestimmungen über Abluftanlagen von Wirtschaftsküchen (§ 41 sowie Anhang Ziffer 2.25);
+(im Fachbereich Beleuchtungsanlagen)
+– die Bestimmungen über Beleuchtungsanlagen (§ 29
+Abs. 1);
+
+17
+
+700.21
+3.544
+
+3.648
+
+3.748
+
+3.848
+
+3.948
+
+1
+
+Besondere Bauverordnung I
+
+(im Fachbereich Beförderungsanlagen)
+– die Bestimmungen über Beförderungsanlagen (§§ 31
+und 32 Abs. 1).
+(im Fachbereich Industrieabwasser und Industrieabfall)
+– die Bestimmungen über Behandlung und Ableitung von
+Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz9,
+Art. 6 f. Gewässerschutzverordnung10 sowie Anhang Ziffer 2.4.1 BVV),
+– die Bestimmungen über Entstehung, Lagerung und Entsorgung von Abfällen (Art. 30 ff. Umweltschutzgesetz8
+sowie Anhang Ziffer 5.5 BVV);
+(im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
+– die Bestimmungen über die Löschwasserrückhaltung
+(Art. 16 Gewässerschutzverordnung10 sowie Anhang Ziffer 2.4.3 BVV),
+– die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung10 sowie Anhang Ziffer 2.4.2 BVV);
+(im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
+– die Bestimmungen über Lager- und Betriebsanlagen
+sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz9 sowie Anhang Ziffer 2.8 BVV);
+(im Fachbereich Liegenschaftsentwässerung bei Industrie
+und Gewerbe)
+– die Bestimmungen über Liegenschaftsentwässerung bei
+Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz9
+und Anhang Ziffern 2.1 und 2.2 BVV).
+
+OS 48, 184.
+700.1.
+3 700.22.
+4 700.6.
+5 730.1.
+2
+
+18
+
+Besondere Bauverordnung I
+
+700.21
+
+6
+
+SR 730.0.
+SR 730.01.
+8 SR 814.01.
+9 SR 814.20.
+10 SR 814.201.
+11 SR 814.41.
+12 Text siehe OS 48, 193 und 194.
+13 In Kraft seit 1. Januar 1982 (OS 48, 303).
+14 Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42–
+44 werden §§ 50–52.
+15 Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli
+1986 (OS 49, 557). Bisher VIII. Teil, §§ 42–44.
+16 Fassung gemäss RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli
+1986 (OS 49, 557).
+17 Aufgehoben durch RRB vom 16. April 1986 (OS 49, 590). In Kraft seit 1. Juli
+1986 (OS 49, 596).
+18 Eingefügt durch RRB vom 16. April 1986 (OS 49, 590). In Kraft seit 1. Juli
+1986 (OS 49, 596).
+19 Fassung gemäss RRB vom 16. April 1986 (OS 49, 590). In Kraft seit 1. Juli 1986
+(OS 49, 596).
+20 Fassung gemäss RRB vom 17. Dezember 1986 (OS 50, 80).
+21 Fassung gemäss RRB vom 24. Juni 1987 (OS 50, 168).
+22 Aufgehoben durch RRB vom 24. Februar 1988 (OS 50, 352). In Kraft seit
+1. Mai 1988.
+23 Eingefügt durch RRB vom 24. Februar 1988 (OS 50, 352). In Kraft seit 1. Mai
+1988.
+24 Fassung gemäss RRB vom 24. Februar 1988 (OS 50, 352). In Kraft seit 1. Mai
+1988.
+25 Aufgehoben durch RRB vom 5. Juli 1989 (OS 50, 633).
+26 Eingefügt durch RRB vom 5. Juli 1989 (OS 50, 633).
+27 Fassung gemäss RRB vom 5. Juli 1989 (OS 50, 633).
+28 Eingefügt durch RRB vom 8. August 1990 (OS 51, 208). In Kraft seit 1. Januar
+1991.
+29 Eingefügt durch RRB vom 7. November 1990 (OS 51, 285). In Kraft seit
+1. April 1991.
+30 Fassung gemäss RRB vom 7. November 1990 (OS 51, 285). In Kraft seit
+1. April 1991.
+31 Fassung gemäss RRB vom 4. März 1992 (OS 52, 78). In Kraft seit 1. Juli 1992.
+32 Aufgehoben durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit
+1. Juli 1994.
+33 Eingefügt durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli
+1994.
+34 Fassung gemäss RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli
+1994.
+7
+
+1. 7. 05 - 49
+
+19
+
+700.21
+35
+
+Besondere Bauverordnung I
+
+Eingefügt durch RRB vom 6. Dezember 1995 (OS 53, 307). In Kraft seit
+1. Januar 1996.
+36 Aufgehoben durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
+1997 (OS 54, 120).
+37 Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
+1997 (OS 54, 120).
+38 Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
+1997 (OS 54, 120).
+39 Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober
+1997.
+40 Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober
+1997.
+41 Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August
+1997.
+42 Fassung gemäss RRB vom 3. Februar 1999 (OS 55, 108). In Kraft seit 1. April
+1999.
+43 Eingefügt durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit
+1. März 2002.
+44 Fassung gemäss RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit
+1. März 2002.
+45 Aufgehoben durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit
+1. März 2002.
+46 Aufgehoben durch RRB vom 27. März 2002 (OS 57, 159). In Kraft seit 1. Mai
+2002.
+47 Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
+48 Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli
+2005.
+49 Fassung gemäss RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli
+2005.
+50 Aufgehoben durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli
+2005.
+
+20
