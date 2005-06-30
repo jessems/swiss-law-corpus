@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20020101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 19 décembre 2001 (Etat le 2 avril 2002)
+du 19 décembre 2001 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 19, 21 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures
@@ -60,13 +60,11 @@ rité sont recensées dans l’annexe 1.
 2 Les fonctions au sein de l’armée qui exigent un contrôle de sécurité sont recensées
 
 dans l’annexe 2.
-3 Les accords internationaux approuvés par l’Assemblée fédérale et le Conseil fédé-
-
-ral demeurent réservés.
+3 Les accords internationaux approuvés par l’Assemblée fédérale et le Conseil fédéral demeurent réservés.
 
 RO 2002 377 477
 1
-RS 120.0
+RS 120
 2
 RS 172.010.1
 
@@ -78,7 +76,8 @@ Sécurité de la Confédération
 
 4 Tous les cinq ans au plus tard, le Département fédéral de la défense, de la protec-
 
-tion de la population et des sports (DDPS) propose au Conseil fédéral de réactualiser les listes des annexes 1 et 2.
+tion de la population et des sports (DDPS) propose au Conseil fédéral de réactualiser
+les listes des annexes 1 et 2.
 5 La Chancellerie fédérale et les Départements tiennent à jour des listes détaillées
 
 des fonctions relevant de leur domaine. Ces listes recensent les diverses fonctions
@@ -123,27 +122,29 @@ Militaires
 
 Le contrôle de sécurité s’applique aux militaires qui, de par leur fonction, ont accès
 à des informations, à des matériels ou à des installations classifiés.
+
+3
+
+2
+
+RS 172.220.111.3
+
+Contrôles de sécurité relatifs aux personnes
+
 Art. 6
+
+120.4
 
 Tiers
 
 Les tiers sont soumis à un contrôle de sécurité:
 a.
 
-3
-
-2
-
 lorsqu’en exécution d’un contrat auquel ils sont partie ou auquel est partie
 l’entreprise ou l’organisation qui les emploie, ils sont appelés à collaborer à
-RS 172.220.111.3
-
-Contrôles de sécurité relatifs aux personnes
-
-120.4
-
 des projets relatifs à la sûreté intérieure ou extérieure et ont ainsi accès à ces
 informations, matériels ou installations classifiés;
+
 b.
 
 lorsqu’en vertu d’accords internationaux, ils doivent être soumis à un contrôle.
@@ -170,13 +171,14 @@ Vérification préalable
 la personne concernée n’a pas déjà subi un contrôle de sécurité dans le cadre d’une
 fonction antérieure.
 2 S’il apparaît que la personne concernée a déjà subi un contrôle de sécurité dans les
+
 cinq dernières années, le service spécialisé en informe l’autorité requérante (art. 13);
 en pareil cas, cette dernière peut renoncer au contrôle. L’art. 19 demeure réservé.
 3 S’il apparaît que la personne concernée n’a pas subi de contrôle de sécurité dans
+
 les cinq dernières années, le service spécialisé engage automatiquement la procédure
 de contrôle. Le Département fédéral des affaires étrangères (DFAE) peut, en accord
 avec le DDPS, décréter des dérogations pour son personnel.
-
 Art. 9
 
 Degrés de contrôle
@@ -204,6 +206,11 @@ a.
 
 aux employés de la Confédération et des cantons ayant régulièrement accès à
 des informations classifiées CONFIDENTIEL;
+3
+
+120.4
+
+Sécurité de la Confédération
 
 b.
 
@@ -214,12 +221,6 @@ c.
 
 aux militaires, au sens de l’art. 5, prévus pour une formation de sous-officier
 ou de sous-officier supérieur de l’armée suisse;
-
-3
-
-120.4
-
-Sécurité de la Confédération
 
 d.
 
@@ -241,8 +242,7 @@ Contrôle de sécurité élargi
 
 a.
 
-aux employés de l’administration fédérale et des cantons ayant régulièrement
-accès à des informations classifiées SECRET;
+aux employés de l’administration fédérale et des cantons ayant régulièrement accès à des informations classifiées SECRET;
 
 b.
 
@@ -274,9 +274,10 @@ d’accords internationaux;
 
 h.
 
-aux personnes qui participent à des tâches définies par la LMSI ou à des tâches de type judiciaire ou de police en rapport avec la sécurité intérieure ou
-extérieure, et ont de ce fait régulièrement accès à des données personnelles
-particulièrement sensibles, dont la divulgation pourrait gravement porter atteinte aux droits de la personnalité des individus concernés;
+aux personnes qui participent à des tâches définies par la LMSI ou à des
+tâches de type judiciaire ou de police en rapport avec la sécurité intérieure
+ou extérieure, et ont de ce fait régulièrement accès à des données personnelles particulièrement sensibles, dont la divulgation pourrait gravement porter
+atteinte aux droits de la personnalité des individus concernés;
 
 i.
 
@@ -291,24 +292,26 @@ spécialiste ou d’adjudant d’état-major.
 2 Le contrôle de sécurité élargi consiste en une évaluation de la personne sur la base
 
 des données recueillies conformément à l’art. 20, al. 2, let. a à e, LMSI.
-3 Si une personne est inscrite dans les registres au sens de l’art. 20, al. 2, let. a à e,
-LMSI, et que le service spécialisé envisage pour ce motif de prendre une décision
-négative ou une décision assortie de réserves, il engage un contrôle de sécurité élargi
-avec audition (voir art. 12).
 
 4
 
 Contrôles de sécurité relatifs aux personnes
 
-Art. 12
-
 120.4
+
+3 Si une personne est inscrite dans les registres au sens de l’art. 20, al. 2, let. a à e,
+
+LMSI, et que le service spécialisé envisage pour ce motif de prendre une décision
+négative ou une décision assortie de réserves, il engage un contrôle de sécurité élargi
+avec audition (voir art. 12).
+Art. 12
 
 Contrôle de sécurité élargi avec audition
 
-1 Le contrôle de sécurité élargi avec audition s’applique aux postulants et aux em-
+1 Le
 
-ployés de la Confédération:
+contrôle de sécurité élargi avec audition s’applique aux postulants et aux
+employés de la Confédération:
 a.
 
 lorsque ces personnes ont régulièrement et largement connaissance de
@@ -323,9 +326,11 @@ lorsque ces personnes ont régulièrement accès à des secrets relatifs à la s
 
 des données recueillies conformément à l’art. 20, al. 2, let. a à f, LMSI.
 3 Lorsqu’un contrôle de sécurité élargi avec audition est opéré, l’autorité requérante
+
 doit remettre, outre le formulaire de contrôle proprement dit, le formulaire «données
 personnelles».
 4 L’audition a lieu dans la langue maternelle de la personne entendue, pour autant
+
 qu’il s’agisse d’une des trois langues officielles (allemand, français, italien).
 
 Section 3
@@ -336,10 +341,12 @@ Art. 13
 
 Ouverture de la procédure
 
-Les organes compétents pour l’ouverture d’une procédure de contrôle (autorités requérantes) sont les suivants:
+Les organes compétents pour l’ouverture d’une procédure de contrôle (autorités
+requérantes) sont les suivants:
 a.
 
-pour les employés de l’administration fédérale: l’autorité qui prépare la nomination ou qui attribue de nouvelles tâches;
+pour les employés de l’administration fédérale: l’autorité qui prépare la
+nomination ou qui attribue de nouvelles tâches;
 
 b.
 
@@ -363,27 +370,27 @@ pour les employés des cantons: l’autorité compétente désignée par le cant
 5
 
 120.4
-
 Art. 14
 
 Sécurité de la Confédération
 
 Formulaires de contrôle de sécurité
 
-1 L’autorité requérante énumère dans le formulaire de contrôle de sécurité les ris-
+1 L’autorité requérante énumère dans le formulaire de contrôle de sécurité les risques
 
-ques potentiels pour la sécurité liés à la fonction ou à l’exercice d’un mandat, ainsi
-que le degré de contrôle selon l’art. 9. Elle envoie à la personne concernée le formulaire accompagné de la notice explicative la renseignant sur le déroulement de la
-procédure de contrôle, ainsi que, le cas échéant, le formulaire «données personnelles».
+potentiels pour la sécurité liés à la fonction ou à l’exercice d’un mandat, ainsi que le
+degré de contrôle selon l’art. 9. Elle envoie à la personne concernée le formulaire
+accompagné de la notice explicative la renseignant sur le déroulement de la procédure de contrôle, ainsi que, le cas échéant, le formulaire «données personnelles».
 2 Si la personne concernée consent au contrôle, elle renvoie le formulaire daté et
+
 signé à l’autorité requérante. Si la personne concernée est un tiers, le formulaire est
 renvoyé par l’employeur.
 3 En lui transmettant le formulaire de contrôle sur papier ou par voie électronique
 
 selon la procédure décrite à l’art. 18, l’autorité requérante mandate le service spécialisé pour l’exécution du contrôle.
-4 Si la personne concernée est un tiers associé à un projet militaire classifié, la de-
+4 Si la personne concernée est un tiers associé à un projet militaire classifié, la
 
-mande est transmise à la Section de la protection des informations et de la sécurité
+demande est transmise à la Section de la protection des informations et de la sécurité
 industrielle du DDPS.
 Art. 15
 
@@ -402,14 +409,16 @@ b.
 à faire usage des renseignements figurant dans le formulaire «données personnelles» pour le contrôle de sécurité.
 
 2 L’autorisation portant sur l’audition de tiers aux termes de l’art. 20, al. 2, let. e,
+
 LMSI doit être demandée à la personne concernée pour chacune des personnes à
 auditionner.
 3 L’autorisation de recueillir des données est valable six mois et peut à tout moment
+
 être révoquée par écrit par la personne concernée.
 4 Si la recherche des données ne peut pas être achevée dans les six mois, le service
+
 spécialisé doit demander à la personne concernée une prolongation de six mois du
 délai.
-
 Art. 16
 
 Interruption du contrôle de sécurité
@@ -434,7 +443,8 @@ Recherche des données
 
 1 Pour mener à bien ses recherches, le service spécialisé dispose d’un accès en ligne
 
-aux registres et aux bases de données suivantes, dans la limite prescrite par les ordonnances édictées à cet effet:
+aux registres et aux bases de données suivantes, dans la limite prescrite par les
+ordonnances édictées à cet effet:
 a.
 
 le casier judiciaire informatisé (VOSTRA)4;
@@ -454,8 +464,8 @@ le système informatisé de gestion et d’indexation de dossiers et de personne
 (IPAS)7.
 
 2 S’il a besoin de données supplémentaires pour lesquelles il ne dispose pas d’un
-accès en ligne, le service spécialisé peut les obtenir par l’entremise des organes fédéraux chargés de la sécurité ou des autorités cantonales compétentes.
 
+accès en ligne, le service spécialisé peut les obtenir par l’entremise des organes fédéraux chargés de la sécurité ou des autorités cantonales compétentes.
 Art. 18
 
 Système électronique de gestion des données et d’interrogation
@@ -475,8 +485,9 @@ enregistrer des données pour le contrôle de sécurité, ou pour prendre connai
 des décisions du service spécialisé. Les autorités requérantes ont accès exclusivement aux données de base des personnes soumises au contrôle, dans leur domaine de
 compétence. Le droit de regard sur les appréciations négatives ou les appréciations
 assorties de réserves est réservé exclusivement au service spécialisé.
-4 Le service spécialisé peut, selon l’al. 3, transmettre ses décisions aux autorités requérantes par voie électronique.
+4 Le service spécialisé peut, selon l’al. 3, transmettre ses décisions aux autorités
 
+requérantes par voie électronique.
 Art. 19
 
 Répétition du contrôle
@@ -517,13 +528,16 @@ tition du contrôle avant la fin du délai fixé à l’al. 1 si elle a des rais
 depuis le dernier contrôle de nouveaux risques sont apparus, en particulier lors d’un
 avancement dans l’armée, de la prise en charge de nouvelles tâches ou lors de
 l’engagement de personnel à l’étranger.
-4 Le DFAE peut, en accord avec le DDPS, édicter des disposition dérogatoires quant
+4 Le DFAE peut, en accord avec le DDPS, édicter des dispositions dérogatoires
 
-à la fréquence des contrôles pour le personnel engagé à l’étranger et soumis à la discipline des transferts.
+quant à la fréquence des contrôles pour le personnel engagé à l’étranger et soumis à
+la discipline des transferts.
 5 Les personnes ayant accès à des informations militaires étrangères classifiées doi-
 
-vent être soumis à un nouveau contrôle selon les dispositions prévues par les accords internationaux en cause, mais au plus tard après cinq ans.
+vent être soumis à un nouveau contrôle selon les dispositions prévues par les accords
+internationaux en cause, mais au plus tard après cinq ans.
 6 L’autorité requérante est l’instance responsable de l’ouverture de la procédure de
+
 répétition du contrôle.
 7 La procédure de la répétition correspond généralement à celle du premier contrôle.
 
@@ -641,7 +655,6 @@ de l’armée ou des troupes d’armée (y compris la réserve de personnel):
 le chef de l’Etat-major général;
 2. pour les militaires des autres états-majors ou unités: le commandant du
 corps d’armée concerné ainsi que le commandant des Forces aériennes;
-3. pour les militaires devant suivre une instruction dans les écoles: le directeur/inspecteur des armes de combat, des armes et des services
 
 9
 
@@ -649,11 +662,15 @@ corps d’armée concerné ainsi que le commandant des Forces aériennes;
 
 Sécurité de la Confédération
 
+3.
+
+pour les militaires devant suivre une instruction dans les écoles: le
+directeur/inspecteur des armes de combat, des armes et des services
 d’appui et des armes et des services de la logistique ainsi que le directeur/chef de l’instruction des Forces aériennes;
+
 d.
 
-pour les tiers associés à des projets militaires classifiés: la Section de la
-protection des informations et de la sécurité industrielle du DDPS;
+pour les tiers associés à des projets militaires classifiés: la Section de la protection des informations et de la sécurité industrielle du DDPS;
 
 e.
 
@@ -672,6 +689,7 @@ Conséquences de la décision sur le risque
 
 cialisé.
 2 Après avoir reçu la décision sur le risque, l’instance devant prendre la décision la
+
 communique à la personne concernée et, s’il s’agit d’un tiers, également à l’employeur.
 3 Si la décision prise par l’instance compétente diffère de celle du service spécialisé,
 
@@ -680,10 +698,12 @@ réception de la décision. A défaut, le service spécialisé appose dans le sy
 SIBAD une note confirmant que la décision est conforme à la sienne.
 4 Si, lors d’un contrôle portant sur des militaires, l’autorité devant prendre la déci-
 
-sion se rallie à la décision positive sur le risque prise par le service spécialisé, la décision ne sera plus communiquée séparément au militaire. Les autorités militaires
+sion se rallie à la décision positive sur le risque prise par le service spécialisé, la
+décision ne sera plus communiquée séparément au militaire. Les autorités militaires
 compétentes doivent s’assurer que leur décision est introduite dans le système de
 gestion du personnel de l’armée (PISA).
 5 L’autorité de décision ou, pour des tiers, l’entreprise ou l’organisation peuvent,
+
 après avoir obtenu l’accord écrit de la personne concernée, prendre connaissance des
 pièces du contrôle. Elles peuvent avoir avec la personne concernée un entretien destiné à clarifier les questions en suspens et y associer le service spécialisé.
 
@@ -701,20 +721,20 @@ présomptions ou de purs soupçons, qui ne correspondent pas au but de l’opér
 ou dont le traitement est illicite pour d’autres raisons.
 2 Il fait immédiatement rectifier les données inexactes ou obsolètes.
 
+10
+
+Contrôles de sécurité relatifs aux personnes
+
 Art. 26
+
+120.4
 
 Utilisation des données
 
 1 Les pièces du contrôle de sécurité ne peuvent pas être utilisées à d’autres fins que
 
-celles définies à l’art. 17. Demeure réservée leur utilisation dans une procédure pénale fédérale ouverte contre la personne concernée.
-
-10
-
-Contrôles de sécurité relatifs aux personnes
-
-120.4
-
+celles définies à l’art. 17. Demeure réservée leur utilisation dans une procédure
+pénale fédérale ouverte contre la personne concernée.
 2 Sur message écrit de l’autorité requérante, le service spécialisé propose aux Archi-
 
 ves fédérales les pièces relatives au contrôle de personnes dont la candidature n’a
@@ -729,6 +749,7 @@ Conservation des pièces de la procédure de contrôle
 temps que la personne concernée occupe la fonction considérée ou collabore à
 l’exécution du mandat, mais au maximum durant dix ans. Le service spécialisé propose ensuite les documents aux Archives fédérales.
 2 Si, avant l’expiration de ce délai, le service spécialisé est informé par écrit par
+
 l’autorité requérante que la personne concernée n’occupe plus la fonction en cause
 ou ne collabore plus à l’exécution du mandat, il propose aux Archives fédérales les
 documents relatifs à la procédure de contrôle.
@@ -753,6 +774,7 @@ Dispositions transitoires
 
 qu’un nouveau contrôle n’aura pas été effectué selon la procédure définie par la présente ordonnance.
 2 Les personnes exerçant au sein de l’administration fédérale ou de l’armée une
+
 fonction qui en vertu de l’ancien droit n’impliquait pas l’assujettissement de leur
 titulaire à un contrôle de sécurité, mais figure désormais sur la liste visée à l’art. 2,
 ne feront l’objet d’un contrôle de sécurité que si l’autorité requérante a des raisons
@@ -761,10 +783,6 @@ de présumer l’apparition de nouveaux risques pour la sécurité.
 
 sonnes visées à l’art. 2 au plus tard cinq ans après l’entrée en vigueur de la présente
 ordonnance.
-4 Les procédures de contrôle engagées avant le 31 décembre 2001 sont régies par
-
-l’ancien droit.
-
 10
 
 [RO 1999 655]
@@ -773,9 +791,12 @@ l’ancien droit.
 
 120.4
 
-Art. 30
-
 Sécurité de la Confédération
+
+4 Les procédures de contrôle engagées avant le 31 décembre 2001 sont régies par
+
+l’ancien droit.
+Art. 30
 
 Entrée en vigueur
 
@@ -783,16 +804,16 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 12
 
-Contrôles de sécurité relatifs aux personnes
-
 120.4
 
-Annexe 1
+Contrôles de sécurité relatifs aux personnes
+
+Annexe 111
 (art. 2, al. 1)
 
 Liste de fonctions de l’administration fédérale
 concernant l’ordonnance sur les contrôles de sécurité relatifs
-aux personnes11
+aux personnes12
 (Etat: septembre 2001)
 
 1. Fonctions générales intégrées dans les départements
@@ -812,10 +833,10 @@ Procureur général/Procureure générale de la Confédération ainsi que la pro
 générale suppléante/le procureur général suppléant de la Confédération
 Membres d’états-majors pour des situations extraordinaires
 Directrices et directeurs de groupes et d’offices ainsi que leurs suppléantes et suppléants avec les exceptions suivantes
+–
 
 11
-
-–
+12
 
 Bureau fédéral de l’égalité entre femmes et hommes
 
@@ -830,21 +851,27 @@ Météo Suisse
 –
 
 Office fédéral de la santé publique
-
-–
-
-Office fédéral de la statistique
-
+Mise à jour selon le ch. 1 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
 Selon l’art. 2, al. 5, OCSP, la Chancellerie fédérale et les départements fournissent des
 listes de fonctions détaillées pour leurs domaines respectifs. Ces listes font l’inventaire
-des fonctions devant subir un contrôle et précisent également le genre de contrôle et la
-périodicité du contrôle de la fonction considérée.
+des fonctions devant subir un contrôle et précisent également le genre de contrôle et
+la périodicité du contrôle de la fonction considérée.
 
 13
 
 120.4
 
+13
+14
+
+14
+
 Sécurité de la Confédération
+
+–
+
+Office fédéral de la statistique
 
 –
 
@@ -852,11 +879,7 @@ Office fédéral des assurances sociales
 
 –
 
-Office fédéral de l’assurance militaire
-
-–
-
-Groupement de la science et de la recherche
+Secrétariat d’Etat à l’éducation et à la recherche13
 
 –
 
@@ -864,13 +887,14 @@ EPF et conseil des EPF
 
 –
 
-Exploitations et instituts indépendants suivants: Institut Paul Scherrer; Institut fédéral de recherche sur la forêt, la neige et le paysage; Laboratoire fédéral d’essai des matériaux et de recherches; Institut fédéral pour
+Exploitations et instituts indépendants suivants: Institut Paul Scherrer; Institut fédéral de recherche sur la forêt, la neige et le paysage; Laboratoire
+fédéral d’essai des matériaux et de recherches; Institut fédéral pour
 l’aménagement, l’épuration et la protection des eaux; Institut suisse de droit
 comparé; Institut fédéral de la Propriété Intellectuelle
 
 –
 
-Office fédéral de l’éducation et de la science
+...14
 
 –
 
@@ -894,7 +918,7 @@ Office fédéral des constructions et de la logistique
 
 –
 
-Office fédéral des finances
+Contrôle fédéral des finances
 
 –
 
@@ -932,6 +956,16 @@ Office fédéral de l’environnement, des forêts et du paysage
 
 Office fédéral du développement territorial
 
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Sans objet suite à la fusion du Secrétariat d’Etat du Groupement de la science et de la
+recherche et de l’Office fédéral de l’éducation et de la science en un Secrétariat d’Etat
+à l’éducation et à la recherche.
+
+120.4
+
+Contrôles de sécurité relatifs aux personnes
+
 2. Fonctions supplémentaires au sein des différents départements
 et offices
 Département Unité organisationnelle
@@ -943,17 +977,6 @@ Aucune fonction supplémentaire
 DFAE
 Membres des services diplomatiques
 Membres des services consulaires
-
-14
-
-120.4
-
-Contrôles de sécurité relatifs aux personnes
-
-Département Unité organisationnelle
-
-Fonction
-
 Services généraux,
 selon cahier des charges
 DFI
@@ -979,17 +1002,6 @@ SG DFJP – CSI
 SG DFJP – CSI
 SG DFJP – CSI
 SG DFJP – CSI
-SG DFJP – CSI
-OFP
-OFP État-major de direction
-OFP Politique de l’office/
-conduite
-OFP Politique de l’office/
-conduite
-OFP Planification de l’office
-OFP Planification de l’office
-OFP Communication
-OFP Communication
 
 Cheffe, chef
 Suppl. cheffe/chef
@@ -1013,6 +1025,52 @@ Cheffe/chef de division
 Suppl. cheffe/chef de division
 Cheffe/chef de section
 Suppl. cheffe/chef de section
+
+15
+
+120.4
+
+Sécurité de la Confédération
+
+Département Unité organisationnelle
+
+SG DFJP – CSI
+OFP
+OFP État-major de direction
+OFP Politique de l’office/
+conduite
+OFP Politique de l’office/
+conduite
+OFP Planification de l’office
+OFP Planification de l’office
+OFP Communication
+OFP Communication
+OFP Service juridique
+OFP Service juridique
+OFP Service juridique
+OFP Service juridique
+OFP Centre de compétence
+pour les cas de crise
+et les engagements à l’étranger
+OFP Centre de compétence
+pour les cas de crise
+et les engagements à l’étranger
+OFP Centre de compétence
+pour les cas de crise
+et les engagements à l’étranger
+OFP PJF
+OFP PJF
+OFP PJF
+OFP PJF
+OFP PJF
+OFP PJF
+OFP PJF
+OFP PJF
+
+16
+
+Fonction
+
 Collaboratrice/collaborateur technique
 de toutes les sections d’état-major du
 personnel
@@ -1024,49 +1082,6 @@ Contrôleuse/contrôleur
 Coordinatrice/coordinateur de police
 Cheffe/chef
 Suppl. cheffe/chef
-15
-
-120.4
-
-Sécurité de la Confédération
-
-Département Unité organisationnelle
-
-OFP Service juridique
-OFP Service juridique
-OFP Service juridique
-OFP Service juridique
-OFP Centre de compétence
-pour les cas de crise
-et les engagements à l’étranger
-OFP Centre de compétence
-pour les cas de crise
-et les engagements à l’étranger
-OFP Centre de compétence
-pour les cas de crise
-et les engagements à l’étranger
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF
-OFP PJF Assistance
-d’application pour les systèmes
-de police
-OFP PJF Service de contrôle
-OFP PJF Service de contrôle
-OFP SSF
-OFP SSF
-OFP SSF
-16
-
-Fonction
-
 Cheffe/chef
 Suppl. cheffe/chef
 Collaboratrice/
@@ -1094,18 +1109,6 @@ collaborateurs spécialistes de police,
 scientifiques et juridiques
 Coordinatrices/coordinateurs avec
 fonction de desk-officer et coordinatrices/coordinateurs entre les pays
-Fonctionnaires de liaison pays,
-Interpol, Europol
-Cheffes/chefs d’engagement,
-commissaires
-Assistantes/
-assistants pour les systèmes de police
-Cheffe/chef du service de contrôle
-Suppl. cheffe/
-chef du service de contrôle
-Cheffe/chef de division
-Cheffe/chef d’état-major
-Suppl. cheffe/chef d’état-major
 
 120.4
 
@@ -1113,6 +1116,16 @@ Contrôles de sécurité relatifs aux personnes
 
 Département Unité organisationnelle
 
+OFP PJF
+OFP PJF
+OFP PJF Assistance
+d’application pour les systèmes
+de police
+OFP PJF Service de contrôle
+OFP PJF Service de contrôle
+OFP SSF
+OFP SSF
+OFP SSF
 OFP SSF
 OFP SSF
 OFP SSF
@@ -1139,18 +1152,21 @@ OFP SAP
 OFP Services
 OFP Services
 OFP Services
-OFP Services
-OFP Services
-OFP Services
-OFP Services
-OFP Support
-OFP Support
-OFP Support sécurité
-OFP Support sécurité
-OFJ
 
 Fonction
 
+Fonctionnaires de liaison pays,
+Interpol, Europol
+Cheffes/chefs d’engagement,
+commissaires
+Assistantes/
+assistants pour les systèmes de police
+Cheffe/chef du service de contrôle
+Suppl. cheffe/
+chef du service de contrôle
+Cheffe/chef de division
+Cheffe/chef d’état-major
+Suppl. cheffe/chef d’état-major
 Cheffe/chef de section
 Suppl. cheffe/chef de section
 Commissaires
@@ -1158,7 +1174,8 @@ et inspectrices/inspecteurs
 Cheffe/chef de l’alarme
 Suppl. cheffe/chef de l’alarme
 Cheffes/chefs d’engagement du
-service de jour et de nuit du Parlement, Palais fédéral, loges extérieures
+service de jour et de nuit du Parlement,
+Palais fédéral, loges extérieures
 Personnel (personnel de loges)
 Cheffe/chef,
 suppl. cheffe/chef
@@ -1180,6 +1197,52 @@ scientifiques et juridiques
 Cheffe/chef de division
 Suppl. cheffe/chef de division
 Cheffes/chefs de section
+17
+
+120.4
+
+Sécurité de la Confédération
+
+Département Unité organisationnelle
+
+OFP Services
+OFP Services
+OFP Services
+OFP Services
+OFP Support
+OFP Support
+OFP Support sécurité
+OFP Support sécurité
+OFJ
+OFJ – Division de l’entraide
+judiciaire internationale
+OFJ – Division de l’entraide
+judiciaire internationale
+OFJ – Division de l’entraide
+judiciaire internationale
+OFJ – Division de l’entraide
+judiciaire internationale
+OFJ – Division de l’entraide
+judiciaire internationale
+OFJ – Division de l’entraide
+judiciaire internationale
+MPC
+MPC
+MPC
+MPC
+MPC
+MPC
+MPC Service juridique
+MPC Service juridique
+MPC Service juridique
+MPC
+MPC Exécution de l’entraide
+judiciaire & collaboration internationale/intercantonale
+
+18
+
+Fonction
+
 Suppl. cheffes/chefs de section
 Cheffes/chefs de service +
 directrices/directeurs de service
@@ -1192,53 +1255,6 @@ Cheffe/chef de division
 Suppl. cheffe/chef de division
 Cheffe/chef
 Suppl. cheffe/chef
-
-17
-
-120.4
-
-Sécurité de la Confédération
-
-Département Unité organisationnelle
-
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-OFJ – Division de l’entraide
-judiciaire internationale
-MPC
-MPC
-MPC
-MPC
-MPC
-MPC
-MPC Service juridique
-MPC Service juridique
-MPC Service juridique
-MPC
-MPC Exécution de l’entraide
-judiciaire & collaboration internationale/intercantonale
-MPC Exécution de l’entraide
-judiciaire & collaboration internationale/intercantonale
-MPC Exécution de l’entraide
-judiciaire & collaboration internationale/intercantonale
-MPC Service d’état-major
-MPC Service d’état-major
-MPC Service d’état-major
-MPC Audit interne
-MPC Audit interne
-
-18
-
-Fonction
-
 Cheffe/chef de division
 Suppl. cheffe/chef de division
 Cheffes/chefs de section
@@ -1262,14 +1278,6 @@ Conseillère/conseiller concernant
 la criminalité organisée dans les Etats
 baltes
 Cheffe/chef
-Suppl. cheffe/chef
-Juristes
-Cheffe/chef
-Suppl. cheffe/chef
-Collaboratrices/collaborateurs
-spécialistes
-Cheffe/chef
-Auditrices/auditeurs internes
 
 120.4
 
@@ -1277,6 +1285,15 @@ Contrôles de sécurité relatifs aux personnes
 
 Département Unité organisationnelle
 
+MPC Exécution de l’entraide
+judiciaire & collaboration internationale/intercantonale
+MPC Exécution de l’entraide
+judiciaire & collaboration internationale/intercantonale
+MPC Service d’état-major
+MPC Service d’état-major
+MPC Service d’état-major
+MPC Audit interne
+MPC Audit interne
 MPC
 MPC
 MPC
@@ -1285,6 +1302,14 @@ MPC
 
 Fonction
 
+Suppl. cheffe/chef
+Juristes
+Cheffe/chef
+Suppl. cheffe/chef
+Collaboratrices/collaborateurs
+spécialistes
+Cheffe/chef
+Auditrices/auditeurs internes
 Actuaires/Rédactrices/rédacteurs du
 procès-verbal de la cheffe/du chef de
 l’exécution de l’assistance juridique
@@ -1304,12 +1329,11 @@ Centre pour les affaires
 politiques
 Inspectorat
 Informaticien du département
-Bureau d’appréciation de la situation et de détection précoce
+Bureau d’appréciation de la
+situation et de détection précoce
 Renseignement stratégique
 Division juridique
 Office de l’auditeur en chef
-Office fédéral de la protection
-civile
 
 Collaboratrices/collaborateurs
 Cheffe/chef et suppl.
@@ -1329,14 +1353,23 @@ Collaboratrices/collaborateurs SRS
 Cheffe/chef
 Collaboratrices/collaborateurs
 Collaboratrices/collaborateurs
+
+19
+
+120.4
+
+Sécurité de la Confédération
+
+Département Unité organisationnelle
+
+Fonction
+
+Office fédéral de la protection
+de la population15
+
 Collaboratrices/collaborateurs
 
-– EMG
 Etat-major CEMG
-
-DPIO
-EM cond CEMG
-Bureau AD
 
 Collaboratrices/collaborateurs
 personnels/les d’état-major
@@ -1348,35 +1381,6 @@ Collaboratrices/collaborateurs
 Collaboratrices/collaborateurs
 Collaboratrices/collaborateurs
 Attachés de défense
-
-19
-
-120.4
-
-Sécurité de la Confédération
-
-Département Unité organisationnelle
-
-Scen
-
-Grdio
-Grppcs
-Grac
-
-Grlog
-
-Grop
-
-Grpa
-
-Grplanif
-
-Grasan
-
-20
-
-Fonction
-
 Assistantes/assistants
 Service juridique
 Informatique
@@ -1406,6 +1410,43 @@ Division de l’exploitation
 Division des écoles et des cours et des
 affaires relatives aux officiers
 Division des troupes
+
+– EMG
+
+DPIO
+EM cond CEMG
+Bureau AD
+Scen
+
+Grdio
+Grppcs
+Grac
+
+Grlog
+
+Grop
+
+Grpa
+
+15
+
+20
+
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+120.4
+
+Contrôles de sécurité relatifs aux personnes
+
+Département Unité organisationnelle
+
+Grplanif
+
+Grasan
+
+Fonction
+
 Etat-major
 Section de la planification militaire
 générale
@@ -1422,14 +1463,6 @@ coordonnés
 Division des services médicaux
 Division de la pharmacie de l’armée
 
-120.4
-
-Contrôles de sécurité relatifs aux personnes
-
-Département Unité organisationnelle
-
-Fonction
-
 – Forces
 terrestres
 Chef des Forces terrestres
@@ -1441,9 +1474,6 @@ OFEFT
 
 Gr pers ens
 CGF
-OFARC
-
-OFARSA
 
 Collaboratrices/collaborateurs
 communication
@@ -1471,6 +1501,26 @@ Exploitation B et matériel d’armée
 Exploitation C et infrastructure
 Instructeurs of et sof
 Membres du CGF
+
+21
+
+120.4
+
+Sécurité de la Confédération
+
+Département Unité organisationnelle
+
+OFARC
+
+OFARSA
+
+OFARSL
+
+Commandement des Grandes
+Unités
+
+Fonction
+
 Division de la coordination et de la
 gestion
 Section d’état-major
@@ -1489,21 +1539,6 @@ gestion
 Division de l’artillerie
 Division des troupes de fortification
 Division des troupes du génie
-21
-
-120.4
-
-Sécurité de la Confédération
-
-Département Unité organisationnelle
-
-OFARSL
-
-Commandement des Grandes
-Unités
-
-Fonction
-
 Division des troupes de transmission
 Etat-major
 Division de la coordination et de la
@@ -1522,10 +1557,7 @@ Cdt d’état-major
 
 Service centraux (SCFA)
 
-Grop
-
-Office fédéral de l’instruction
-des Forces aériennes (OFIFA)
+22
 
 Assistance
 Adj cdt FA
@@ -1540,6 +1572,23 @@ Assistance
 Services d’état-major
 Service juridique
 Informatique de l’administration
+
+120.4
+
+Contrôles de sécurité relatifs aux personnes
+
+Département Unité organisationnelle
+
+Grop
+
+Office fédéral de l’instruction
+des Forces aériennes (OFIFA)
+
+Office fédéral des exploitations
+des Forces aériennes (OFEFA)
+
+Fonction
+
 Planification
 Assistance
 Etat-major
@@ -1558,20 +1607,6 @@ Service d’état-major du personnel
 d’instruction
 Section de l’appui à l’instruction
 Chef de l’instruction de l’aviation
-
-22
-
-120.4
-
-Contrôles de sécurité relatifs aux personnes
-
-Département Unité organisationnelle
-
-Office fédéral des exploitations
-des Forces aériennes (OFEFA)
-
-Fonction
-
 Chef de l’instruction des formations
 d’aérodrome et d’informatique
 Chef de l’instruction de la DCA
@@ -1592,8 +1627,8 @@ lateurs; systèmes de transmission et
 d’informations de conduite; systèmes
 de conduite et de GE; électronique et
 optronique
-Office fédéral des systèmes
 Collaboratrice/collaborateur d’appui à
+Office fédéral des systèmes
 d’armes et des munitions
 la direction;
 (OFSARM)
@@ -1601,33 +1636,6 @@ Véhicules de combat et simulateurs;
 armes et munitions d’artillerie;
 armes d’infanterie et munitions;
 systèmes d’armes et munitions
-Office fédéral du matériel
-Collaboratrice/collaborateur d’appui à
-d’armée et des constructions
-la direction; équipement et matériel
-(OFMAC)
-de protection ABC; véhicules, matériel
-du génie et matériel de sauvetage;
-laboratoire de Spiez; ouvrages de défense; constructions d’instruction et
-d’exploitation
-DFF
-SG
-Administration fédérale des
-douanes
-Office fédéral des constructions
-et de la logistique
-Office fédéral de l’informatique
-et de la télécommunication
-
-Cheffe/chef des affaires spéciales
-Cheffe/chef du Corps des gardes-frontières
-Collaboratrice/collaborateur
-achat/vente publications
-Collaboratrice/collaborateur microfilm
-Collaboratrice/collaborateur
-de direction
-Informaticienne/informaticien
-de gestion
 23
 
 120.4
@@ -1638,25 +1646,62 @@ Département Unité organisationnelle
 
 Fonction
 
+Office fédéral du matériel
+d’armée et des constructions
+(OFMAC)
+
+Collaboratrice/collaborateur d’appui à
+la direction; équipement et matériel
+de protection ABC; véhicules, matériel
+du génie et matériel de sauvetage;
+laboratoire de Spiez; ouvrages de
+défense; constructions d’instruction et
+d’exploitation
+
+SG
+Administration fédérale des
+douanes
+Office fédéral des constructions
+et de la logistique
+
+Cheffe/chef des affaires spéciales
+Cheffe/chef du Corps des gardes-frontières
+Collaboratrice/collaborateur
+achat/vente publications
+Collaboratrice/collaborateur microfilm
+Collaboratrice/collaborateur
+de direction
+Informaticienne/informaticien
+de gestion
 Spécialiste de système
 Technicienne/technicien de réseau
 Collaboratrice/collaborateur externe
-Secrétariat de la Commission fé- Présidente/président de la commission
-dérale des banques
+Présidente/président de la commission
 des banques
-Contrôle fédéral des finances
 Collaboratrice/collaborateur
 de secrétariat
 Experte/expert
 Juriste
 Informaticienne/informaticien
+
+DFF
+
+Office fédéral de l’informatique
+et de la télécommunication
+
+Secrétariat de la Commission
+fédérale des banques
+Contrôle fédéral des finances
+
 DFE
 SG
 Seco
 
+24
+
 Cheffe/chef du service droit et sécurité
-Cheffe/chef de l’organe d’exécution
-du service civil
+Cheffe/chef de l’organe d’exécution du
+service civil
 Cheffe/chef direction du travail
 Cheffe/chef commerce mondial
 Cheffe/chef stratégie et contrôle du
@@ -1668,34 +1713,36 @@ l’exportation/produits industriels
 Cheffe/chef Ressort contrôles à
 l’exportation/matériel de guerre
 
+120.4
+
+Contrôles de sécurité relatifs aux personnes
+
+Département Unité organisationnelle
+
+Fonction
+
 DETEC
 SG
 
-Cheffe/chef du service des tâches spéciales
+OFEN
+
+Cheffe/chef du service des tâches
+spéciales
 Collaboratrice/collaborateur
 spécialiste de la centrale
 Collaboratrice/collaborateur
 spécialiste des délégations extérieures
-
-OFEN
-
 Cheffe/chef de section
 Suppl. cheffe/chef de section
 Fonctionnaire scient.
 
 3. Services du Parlement
-Secrétaire général/e et suppléant/e et secrétaire au Conseil des Etats
-Collaboratrices/collaborateurs du secrétariat de la Commission de gestion et de la
+Secrétaire général/e et suppléant/e et secrétaire du Conseil des Etats
+Collaboratrices/collaborateurs du secrétariat des Commissions de gestion et de la
 Délégation des Commissions de gestion
-24
-
-Contrôles de sécurité relatifs aux personnes
-
-120.4
-
 Collaboratrices/collaborateurs du secrétariat des commissions des finances et de la
 délégation des finances
-Secrétaire et rédactrice/rédacteur du procès-verbal de la Commission de la politique
+Secrétaire et rédactrice/rédacteur du procès-verbal des Commissions de la politique
 de sécurité
 Collaboratrice/collaborateur Informatique et technologies nouvelles
 
@@ -1747,11 +1794,12 @@ DPCF
 Toutes
 
 EM zo PM 1, cp EM zo PM 1, dét SSPM 10, dét PM 11
-Toutes
 Stab MP Zo 2, Stabskp MP Zo 2, SDMP Det 20, MP Det 21
 Stab MP Zo 3, Stabskp MP Zo 3, SDMP Det 30,
 MP Det 31, 32, 33
 Stab MP Zo 4, Stabskp MP Zo 4, SDMP Det 40, MP Det 41
+
+Toutes
 
 3. Service militaire des chemins de fer, service de la poste
 de campagne (trp A)
@@ -1789,8 +1837,8 @@ Formations
 
 Fonctions
 
-EM rgt inf 3
 Tous les of/sof sup
+EM rgt inf 3
 EM bat inf 3, cp EM rgt inf 3, cp gren 3, cp lm ld 3,
 cp chass chars 3, cp rens 3, cp gren chars aérop 3
 EM bat aérop 1, cp EM aérop 1, cp interv aérop I/1, II/1, III/1,
@@ -1809,9 +1857,10 @@ L Flab Lwf Bttr I/14, II/14
 
 Tous les of/sof sup
 
+Tous les of/sof sup
 Stab Flhf Rgt 4
-Stab Stabsbat Flhf Rgt 4, Stabskp Flhf Rgt 4, Flhf Si Kp 4,
-Pzj Kp 4, Flhf Na Kp 4, Flhf Fest Mw Kp 4
+Stab Stabsbat Flhf Rgt 4, Stabskp Flhf Rgt 4, Flhf Si Kp 4, Pzj
+Kp 4, Flhf Na Kp 4, Flhf Fest Mw Kp 4
 Stab Flhf Bat 41, Flhf Stabskp 41, Flhf Füs Kp I/41, II/41,
 III/41, Flhf Ber Kp IV/41
 Stab Flhf Bat 42, Flhf Stabskp 42, Flhf Ber Kp I/42,
@@ -1820,8 +1869,6 @@ Stab Flhf Bat 43, Flhf Stabskp 43, Flhf Ber Kp I/43, II/43,
 Flhf Mw Kp III/43, Flhf Pz Gren Kp IV/43
 Stab L Flab Lwf Abt 16, L Flab Lwf Stabsbttr 16,
 L Flab Lwf Bttr I/16, II/16
-
-Tous les of/sof sup
 
 27
 
@@ -1862,7 +1909,7 @@ Formations
 Fonctions
 
 EM OAC
-Trib div 1–12
+Trib div 1–1216
 TMC, trib appel mil
 
 Toutes
@@ -1878,18 +1925,22 @@ Formations d’état-major CA, div et br
 
 Toutes
 
-9. Transmission
-Formations
-
-Tous les soldats incorporés dans les troupes de transmission
+16
 
 28
 
-Fonctions
+Actuellement "TM 1–8".
 
 120.4
 
 Contrôles de sécurité relatifs aux personnes
+
+9. Transmission
+Formations
+
+Fonctions
+
+Tous les soldats incorporés dans les troupes de transmission
 
 10. Service territorial
 Formations
@@ -1938,6 +1989,12 @@ Cp exploit des rgt fort
 
 Toutes
 
+29
+
+120.4
+
+Sécurité de la Confédération
+
 13. Soutien
 Formations
 
@@ -1948,12 +2005,6 @@ Cp carb
 Cp mun
 
 Toutes
-
-29
-
-120.4
-
-Sécurité de la Confédération
 
 13.1 Troupes du matériel
 Formations

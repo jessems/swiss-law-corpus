@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20020101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 19. Dezember 2001 (Stand am 2. April 2002)
+vom 19. Dezember 2001 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19, 21 sowie 30 des Bundesgesetzes vom 21. März 19971
@@ -71,7 +71,7 @@ Anhänge 1 und 2.
 Funktionenlisten. Diese Listen nennen die einzelnen Funktionen, welche geprüft
 AS 2002 377
 1
-SR 120.0
+SR 120
 2
 SR 172.010.1
 
@@ -82,8 +82,7 @@ SR 172.010.1
 Sicherheit der Eidgenossenschaft
 
 werden müssen, und geben Auskunft darüber, nach welchem Prüfverfahren und mit
-welcher Periodizität die entsprechende Funktion geprüft werden muss. Diese
-Detaillisten werden nicht publiziert. Sie sind für die betroffenen Personen sowie die
+welcher Periodizität die entsprechende Funktion geprüft werden muss. Diese Detaillisten werden nicht publiziert. Sie sind für die betroffenen Personen sowie die
 zuständigen Stellen einsehbar.
 Art. 3
 
@@ -105,13 +104,13 @@ Angestellte des Bundes
 die als Stellenbewerber oder als Angestellte des Bundes neu für eine Funktion nach
 Anhang 1 vorgesehen sind.
 2 Die Stelle, die nach Artikel 2 der Bundespersonalverordnung (BPV) vom 3. Juli
+
 20013 für die Begründung oder Änderung des betreffenden Arbeitsverhältnisses
 zuständig ist, macht bei Stellenbesetzungen, bei denen eine Bewerbung vorliegt vor
 der Vertragsunterzeichnung, bei Stellenbesetzungen ohne Bewerbung beim Angebot
 zur Übernahme der neuen Funktion die betreffende Person darauf aufmerksam, dass
 sie für den Fall der Stellenzusage einer Sicherheitsprüfung und allenfalls gemäss
 Artikel 19 regelmässig wiederholten Sicherheitsprüfungen unterzogen wird.
-
 Art. 5
 Angehörige der Armee
 Bei Angehörigen der Armee wird eine Sicherheitsprüfung durchgeführt, wenn sie in
@@ -145,8 +144,7 @@ Personensicherheitsprüfungen
 Art. 7
 Angestellte der Kantone
 Bei Angestellten der Kantone wird eine Sicherheitsprüfung auf Antrag der zuständigen kantonalen Behörde durchgeführt, wenn die betreffende Person eine Funktion
-übernimmt, bei der sie unmittelbar bei Aufgaben des Bundes nach dem BWIS
-mitwirkt.
+übernimmt, bei der sie unmittelbar bei Aufgaben des Bundes nach dem BWIS mitwirkt.
 
 2. Abschnitt: Prüfverfahren
 Art. 8
@@ -164,7 +162,7 @@ Prüfung verzichten. Vorbehalten bleibt Artikel 19.
 3 Stellt die Fachstelle fest, dass die zu prüfende Person innerhalb der letzten fünf
 
 Jahre keiner Prüfung unterzogen wurde, leitet sie direkt die Sicherheitsprüfung ein.
-Das Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) kann im
+Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) kann im
 Einvernehmen mit dem VBS abweichende Bestimmungen für sein Personal erlassen.
 Art. 9
 Abstufungen der Sicherheitsprüfung
@@ -213,15 +211,14 @@ Schutzzone 2 enthalten.
 
 Sicherheit der Eidgenossenschaft
 
-2 Bei Grundsicherheitsprüfungen werden die Daten
+2 Bei Grundsicherheitsprüfungen werden die Daten gemäss Artikel 20 Absatz 2
 
-gemäss Artikel 20 Absatz 2
 Buchstabe a und d BWIS erhoben und die betreffende Person wird auf Grund dieser
 Daten beurteilt.
 3 Ist eine Person in den Registern nach Artikel 20 Absatz 2 Buchstabe a und d BWIS
+
 verzeichnet und beabsichtigt die Fachstelle aus diesem Grund, eine negative Verfügung oder eine Verfügung mit Auflagen zu erlassen, leitet sie eine erweiterte
 Sicherheitsprüfung mit Befragung nach Artikel 12 ein.
-
 Art. 11
 
 Erweiterte Sicherheitsprüfung
@@ -304,13 +301,12 @@ b.
 
 regelmässig Zugang zu Geheimnissen der inneren oder der äusseren Sicherheit oder zu Informationen haben, deren Aufdeckung die Erfüllung wesentlicher Aufgaben des Bundes gefährden könnte.
 
-2 Bei erweiterten Sicherheitsprüfungen mit Befragung werden
+2 Bei erweiterten Sicherheitsprüfungen mit Befragung werden die Daten gemäss
 
-die Daten gemäss
 Artikel 20 Absatz 2 Buchstaben a–f BWIS erhoben und die betreffende Person wird
 auf Grund dieser Daten beurteilt.
-
 3 Bei der Einleitung einer erweiterten Sicherheitsprüfung mit Befragung ist von der
+
 ersuchenden Stelle nebst dem eigentlichen Prüfformular noch das Formular «Angaben zur Person» einzureichen.
 4 Die Befragungen sind in der Muttersprache der zu befragenden Person durchzu-
 
@@ -329,15 +325,15 @@ für Angestellte der Bundesverwaltung: die mit der Vorbereitung der Anstellung b
 
 b.
 
-für Angehörige eidgenössischer Formationen der Armee, der Personalreserve und der Stäbe Bundesrat: die Untergruppe Personelles der Armee (UG
-Pers A) im VBS oder die Truppen- und Schulkommandanten der Schweizer
-Armee über die UG Pers A;
+für Angehörige eidgenössischer Formationen der Armee, der Personalreserve und der Stäbe Bundesrat: die Untergruppe Personelles der Armee
+(UG Pers A) im VBS oder die Truppen- und Schulkommandanten der
+Schweizer Armee über die UG Pers A;
 
 c.
 
 für Angehörige kantonaler Formationen der Armee und für Rekruten: die
-kantonale Militärverwaltung oder die Truppen- und Schulkommandanten
-der Schweizer Armee über die kantonale Militärverwaltung;
+kantonale Militärverwaltung oder die Truppen- und Schulkommandanten der
+Schweizer Armee über die kantonale Militärverwaltung;
 
 d.
 
@@ -345,16 +341,9 @@ für an klassifizierten Projekten beteiligte Dritte: die Stelle, die den betreff
 
 e.
 
-für Angestellte der Kantone: die vom Kanton als zuständig bezeichnete
-Stelle.
-
-5
-
-120.4
+für Angestellte der Kantone: die vom Kanton als zuständig bezeichnete Stelle.
 
 Art. 14
-
-Sicherheit der Eidgenossenschaft
 
 Verwendung der Prüfformulare
 
@@ -362,15 +351,22 @@ Verwendung der Prüfformulare
 
 Prüfformular die möglichen, mit der Funktion oder der Erfüllung eines Auftrages
 verbundenen Sicherheitsrisiken sowie die entsprechende Prüfungsstufe gemäss Artikel 9. Sie sendet das Formular zusammen mit dem Merkblatt über das Prüfverfahren
+
+5
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
 sowie gegebenenfalls dem Formular «Angaben zu Person» der zu prüfenden Person
 zu.
 2 Willigt die zu prüfende Person in die Durchführung der Sicherheitsprüfung ein,
+
 sendet sie die Formulare der ersuchenden Stelle datiert und unterzeichnet zurück.
 Bei Dritten erfolgt die Rücksendung an die ersuchende Stelle über den Arbeitgeber.
 3 Die ersuchende Stelle beauftragt die Fachstelle mit der Durchführung der Prüfung,
 
-indem sie ihr das Prüfformular in Papierform oder mittels dem in Artikel 18
-genannten elektronischen System übermittelt.
+indem sie ihr das Prüfformular in Papierform oder mittels des in Artikel 18 genannten elektronischen Systems übermittelt.
 4 Bei Dritten, welche an militärisch klassifizierten Projekten beteiligt sind, erfolgt
 
 die Einleitung der Sicherheitsprüfung über die für die Industriesicherheit im VBS
@@ -395,10 +391,12 @@ Sicherheitsprüfung verwendet werden.
 
 Buchstabe e BWIS muss bei den betroffenen Personen für jede zu befragende Person einzeln eingeholt werden.
 3 Die Ermächtigung zur Datenerhebung ist während sechs Monaten gültig und kann
-von der betroffenen Person jederzeit schriftlich widerrufen werden.
-4 Kann die Datenerhebung nicht innerhalb von sechs Monaten abgeschlossen werden, muss die Fachstelle bei der betroffenen Person eine Fristverlängerung zur
-Datenerhebung um weitere sechs Monate einholen.
 
+von der betroffenen Person jederzeit schriftlich widerrufen werden.
+4 Kann die Datenerhebung nicht innerhalb von sechs Monaten abgeschlossen wer-
+
+den, muss die Fachstelle bei der betroffenen Person eine Fristverlängerung zur
+Datenerhebung um weitere sechs Monate einholen.
 Art. 16
 
 Abbruch der Sicherheitsprüfung
@@ -411,14 +409,7 @@ Fachstelle schriftlich.
 2 Die Fachstelle stellt die Sicherheitsprüfung ein und vernichtet ihre bereits vorhan-
 
 denen Akten und elektronisch gespeicherten Daten.
-
-6
-
-Personensicherheitsprüfungen
-
 Art. 17
-
-120.4
 
 Datenerhebung
 
@@ -426,6 +417,13 @@ Datenerhebung
 
 Zugriff auf die nachfolgend genannten Register und Datenbanken im Umfang der
 entsprechenden Registerverordnungen:
+
+6
+
+Personensicherheitsprüfungen
+
+120.4
+
 a.
 
 auf das automatisierte Strafregister (VOSTRA)4;
@@ -443,8 +441,8 @@ d.
 auf das informatisierte Personennachweis- Aktennachweis- und Verwaltungssystem (IPAS)7.
 
 2 Für die Erhebung weiterer Daten, für die sie kein direktes Zugriffsrecht hat, kann
-die Fachstelle diese über die Sicherheitsorgane des Bundes oder von den entsprechenden kantonalen Behörden anfordern.
 
+die Fachstelle diese über die Sicherheitsorgane des Bundes oder von den entsprechenden kantonalen Behörden anfordern.
 Art. 18
 
 Elektronisches Datenverwaltungs- und Abfragesystem
@@ -454,34 +452,37 @@ Elektronisches Datenverwaltungs- und Abfragesystem
 den Registern gemäss Artikel 17 ein informatisiertes PersonensicherheitsprüfungsSystem (SIBAD).
 2 Die Fachstelle kann, sofern eine kantonale Norm dies vorsieht, die automatisierte
 
-Abfrage auch in den entsprechenden kantonalen Registern und Datenbanken
-durchführen.
+Abfrage auch in den entsprechenden kantonalen Registern und Datenbanken durchführen.
 3 Von der Fachstelle autorisierte ersuchende Stellen in der Schweiz sowie Schweizer
 
-Vertretungen im Ausland können auf SIBAD zugreifen, um die Grunddaten von geprüften Personen einzusehen, Daten für die Sicherheitsprüfung zu erfassen und
+Vertretungen im Ausland können auf SIBAD zugreifen, um die Grunddaten von
+geprüften Personen einzusehen, Daten für die Sicherheitsprüfung zu erfassen und
 elektronisch einzuleiten sowie Verfügungen der Fachstelle entgegenzunehmen. Die
 ersuchenden Stellen haben lediglich Zugriff auf die Grunddaten der geprüften Personen ihrer Bereiche. Die Einsichtnahme in negative Beurteilungen oder in Beurteilungen mit Auflagen ist ausschliesslich der Fachstelle vorbehalten.
 4 Die Fachstelle kann ihre Verfügungen den Stellen nach Absatz 3 elektronisch
-übermitteln.
 
+übermitteln.
 Art. 19
 
 Wiederholung der Sicherheitsprüfung
 
 1 Die Sicherheitsprüfung wird spätestens nach fünf Jahren wiederholt:
 
-4
-5
-6
-7
-
 a.
 
 bei Personen nach Artikel 11 Absatz 1 Buchstaben a-e;
 
-b.
+b. bei Personen nach Artikel 12 Absatz 1 Buchstaben a und b.
+2 Die Bundeskanzlei sowie die einzelnen Departemente bezeichnen in ihrer detaillierten Funktionenliste die Einzel-Funktionen, für die eine Sicherheitsprüfung periodisch zu wiederholen ist, sowie die betreffenden Zeitabstände für die Prüfung der
+einzelnen Funktionen.
+3 Hat die ersuchende Stelle Grund anzunehmen, dass seit der letzten Prüfung neue
 
-bei Personen nach Artikel 12 Absatz 1 Buchstaben a und b.
+Risiken entstanden sind, insbesondere vor einer militärischen Beförderung, der
+Übernahme neuer Aufgaben sowie bei im Ausland einzusetzendem Personal, so
+4
+5
+6
+7
 
 Vgl. SR 331
 Vgl. SR 172.213.61
@@ -494,16 +495,9 @@ Vgl. SR 361.2
 
 Sicherheit der Eidgenossenschaft
 
-2 Die Bundeskanzlei sowie die einzelnen Departemente bezeichnen in ihrer detail-
-
-lierten Funktionenliste die Einzel-Funktionen, für die eine Sicherheitsprüfung periodisch zu wiederholen ist, sowie die betreffenden Zeitabstände für die Prüfung der
-einzelnen Funktionen.
-3 Hat die ersuchende Stelle Grund anzunehmen, dass seit der letzten Prüfung neue
-
-Risiken entstanden sind, insbesondere vor einer militärischen Beförderung, der
-Übernahme neuer Aufgaben sowie bei im Ausland einzusetzendem Personal, so
 kann sie vor Ablauf der in Absatz 1 genannten Frist bei der Fachstelle eine Prüfungswiederholung einleiten.
 4 Das EDA kann im Einvernehmen mit dem VBS bezüglich der zeitlichen Abstände
+
 der Wiederholung der Prüfungen abweichende Bestimmungen für das versetzungspflichtige und im Ausland eingesetzte Personal erlassen.
 5 Bei Personen mit Zugang zu militärisch klassifizierten ausländischen Informatio-
 
@@ -516,8 +510,8 @@ Stelle.
 7 Das
 
 Verfahren für die Wiederholung der Sicherheitsprüfung entspricht in der
-Regel demjenigen der Erstprüfung. Weichen die Prüfkriterien jedoch von denjenigen der Erstprüfung ab, erfolgt die Prüfung nach dem für die entsprechende Stufe
-geltenden Verfahren.
+Regel demjenigen der Erstprüfung. Weichen die Prüfkriterien jedoch von denjenigen
+der Erstprüfung ab, erfolgt die Prüfung nach dem für die entsprechende Stufe geltenden Verfahren.
 
 3. Kapitel: Abschluss der Sicherheitsprüfung
 Art. 20
@@ -535,20 +529,12 @@ unterlagen nehmen; vorbehalten bleibt Artikel 9 des Bundesgesetzes vom 19. Juni
 19928 über den Datenschutz (DSG) sowie Artikel 27 und 28 des Bundesgesetzes
 vom 20. Dezember 19689 über das Verwaltungsverfahren (VwVG). In der Risikoverfügung darf nur auf solche Daten abgestellt werden, die der betroffenen Person
 bekannt gegeben worden sind.
+3 Die betroffene Person kann von der Fachstelle verlangen, dass:
 
 8
 9
 
 8
-
-SR 235.1
-SR 172.021
-
-Personensicherheitsprüfungen
-
-120.4
-
-3 Die betroffene Person kann von der Fachstelle verlangen, dass:
 
 a.
 
@@ -563,7 +549,14 @@ c.
 
 ein Bestreitungsvermerk angebracht wird.
 
+SR 235.1
+SR 172.021
+
+Personensicherheitsprüfungen
+
 Art. 21
+
+120.4
 
 Verfügung
 
@@ -571,8 +564,7 @@ Verfügung
 
 antrages eine Verfügung über das Ergebnis der Sicherheitsprüfung. Es kann erlassen
 werden eine:
-a. positive Risikoverfügung: die Fachstelle beurteilt die Person als kein
-Sicherheitsrisiko;
+a. positive Risikoverfügung: die Fachstelle beurteilt die Person als kein Sicherheitsrisiko;
 b. Risikoverfügung mit Auflagen: die Fachstelle beurteilt die Person als
 Sicherheitsrisiko mit Vorbehalt;
 c. negative Risikoverfügung: die Fachstelle beurteilt die Person als Sicherheitsrisiko;
@@ -583,7 +575,7 @@ Daten zu erheben.
 
 Artikel 13 zuhanden der entscheidenden Instanz nach Artikel 23 und allfälligen zur
 Beschwerde berechtigten Drittpersonen eröffnet.
-3 Die Fachstelle eröffnet Verfügungen nach Absatz 1 Buchstabe b – d von Dritten
+3 Die Fachstelle eröffnet Verfügungen nach Absatz 1 Buchstabe b–d von Dritten
 
 zusätzlich dem Arbeitgeber oder allfälligen anderen Beschwerdeberechtigten.
 Art. 22
@@ -597,26 +589,22 @@ a. bei Angestellten der Bundesverwaltung: die mit der Anstellung betraute oder
 die für die Aufgabenübertragung zuständige Stelle;
 b. bei Angehörigen der Armee, welchen die Fachstelle eine positive Risikoverfügung erteilt hat: die verwaltende oder die korpskontrollführende Stelle;
 c. bei Angehörigen der Armee, welchen die Fachstelle eine negative Risikoverfügung oder eine Risikoverfügung mit Auflagen erteilt hat:
-1. bei Angehörigen der Stäbe Bundesrat, des Armeestabes oder der Armeetruppen (inkl. Personalreserve): der Generalstabschef;
+1. bei Angehörigen der Stäbe Bundesrat, des Armeestabes oder der
+Armeetruppen (inkl. Personalreserve): der Generalstabschef;
+2. bei in anderen Stäben oder Einheiten Eingeteilten: der zuständige
+Kommandant des Armeekorps sowie der Kommandant der Luftwaffe;
+3. bei in Schulen auszubildenden Angehörigen der Armee: der Direktor/
+Inspektor der Kampftruppen, der Unterstützungstruppen oder der Logistiktruppen sowie der Direktor / Ausbildungschef der Luftwaffe;
+d.
+
+bei an militärisch klassifizierten Projekten beteiligten Dritten: die für die
+Industriesicherheit im VBS zuständige Stelle;
 
 9
 
 120.4
 
 Sicherheit der Eidgenossenschaft
-
-2.
-3.
-
-bei in anderen Stäben oder Einheiten Eingeteilten: der zuständige
-Kommandant des Armeekorps sowie der Kommandant der Luftwaffe;
-bei in Schulen auszubildenden Angehörigen der Armee: der Direktor /
-Inspektor der Kampftruppen, der Unterstützungstruppen oder der Logistiktruppen sowie der Direktor / Ausbildungschef der Luftwaffe;
-
-d.
-
-bei an militärisch klassifizierten Projekten beteiligten Dritten: die für die
-Industriesicherheit im VBS zuständige Stelle;
 
 e.
 
@@ -633,13 +621,17 @@ Folgen der Verfügung
 
 der geprüften Person. Bei Dritten eröffnet sie den Entscheid ebenfalls dem Arbeitgeber.
 3 Die entscheidende Instanz informiert die Fachstelle innert 30 Tagen nach Eingang
+
 der Verfügung schriftlich, wenn sie einen von der Verfügung der Fachstelle abweichenden Entscheid getroffen hat. Andernfalls vermerkt die Fachstelle in SIBAD,
 dass der Entscheid im Sinne ihrer Verfügung ergangen ist.
 4 Schliesst sich bei der Prüfung von Angehörigen der Armee die entscheidende
 
 Instanz der positiven Risikoverfügung der Fachstelle an, wird der Entscheid dem
-Armeeangehörigen nicht mehr separat zugestellt. Die zuständigen militärischen Behörden stellen sicher, dass ihr Entscheid im Personal-Informations-System der Armee (PISA) eingetragen wird.
+Armeeangehörigen nicht mehr separat zugestellt. Die zuständigen militärischen
+Behörden stellen sicher, dass ihr Entscheid im Personal-Informations-System der
+Armee (PISA) eingetragen wird.
 5 Die entscheidende Instanz oder bei Dritten ebenso die Firma oder Organisation,
+
 kann mit dem schriftlichen Einverständnis der betroffenen Person die Prüfungsunterlagen einsehen. Sie kann mit der betroffenen Person ein Gespräch zur Klärung
 offener Fragen führen und dazu die Fachstelle beiziehen.
 
@@ -648,19 +640,13 @@ Art. 25
 
 Behandlung der Daten
 
-1 Die
+1 Die Fachstelle lässt umgehend Daten vernichten, die auf Vermutungen oder blos-
 
-Fachstelle lässt umgehend Daten vernichten, die auf Vermutungen oder
-blossen Verdächtigungen beruhen, die dem Zweck der Bearbeitung nicht entsprechen oder deren Bearbeitung aus anderen Gründen unzulässig ist.
+sen Verdächtigungen beruhen, die dem Zweck der Bearbeitung nicht entsprechen
+oder deren Bearbeitung aus anderen Gründen unzulässig ist.
 2 Sie lässt umgehend Daten berichtigen, die unrichtig oder überholt sind.
 
-10
-
-Personensicherheitsprüfungen
-
 Art. 26
-
-120.4
 
 Verwendung der Daten
 
@@ -673,7 +659,14 @@ in einem Strafverfahren des Bundes gegen die betroffene Person.
 lagen der Sicherheitsprüfung von Personen, deren Kandidaturen nicht berücksichtigt
 worden sind, dem Bundesarchiv zur Übernahme an. Die vom Bundesarchiv als nicht
 archivwürdig bezeichneten Unterlagen werden vernichtet.
+
+10
+
+Personensicherheitsprüfungen
+
 Art. 27
+
+120.4
 
 Aufbewahrung der Prüfungsunterlagen
 
@@ -705,9 +698,9 @@ Art. 29
 
 erteilte Sicherheitserklärungen bleiben gültig, bis eine neue Sicherheitsprüfung nach den Verfahren dieser Verordnung abgeschlossen wurde.
 
-2 Personen, die eine Funktion in der Bundesverwaltung oder in der Armee inneha-
+2 Personen, die eine Funktion in der Bundesverwaltung oder in der Armee inne-
 
-ben, welche nach altem Recht nicht einer Sicherheitsprüfung unterzogen wurden,
+haben, welche nach altem Recht nicht einer Sicherheitsprüfung unterzogen wurden,
 aber neu auf der Liste nach Artikel 2 aufgeführt sind, werden dann geprüft, wenn die
 ersuchende Stelle Gründe hat anzunehmen, dass neue Risiken für die Sicherheit entstanden sein könnten.
 3 Bei Personen nach Absatz 2 ist durch die ersuchende Stelle spätestens fünf Jahre
@@ -716,6 +709,10 @@ nach Inkraftsetzung dieser Verordnung eine Sicherheitsprüfung einzuleiten.
 4 Für die vor dem 31. Dezember 2001 eingeleiteten Sicherheitsprüfungen bleibt das
 
 bisherige Recht anwendbar.
+Art. 30
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
 10
 
 [AS 1999 655]
@@ -724,17 +721,7 @@ bisherige Recht anwendbar.
 
 120.4
 
-Art. 30
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
-12
-
 Sicherheit der Eidgenossenschaft
-
-120.4
-
-Personensicherheitsprüfungen
 
 Anhang 111
 (Art. 2 Abs. 1)
@@ -755,13 +742,14 @@ der Departementsvorsteherinnen und Departementsvorsteher sowie der Bundeskanzler
 Sekretärinnen und Sekretäre der Departementsvorsteherinnen und Departementsvorsteher sowie der Bundeskanzlerin und des Bundeskanzlers
 Referentinnen und Referenten, Beraterinnen und Berater (ausgenommen Fachreferentinnen EDI)
 Staatssekretärinnen und Staatssekretäre
-Bundesanwalt / Bundesanwältin sowie die stellvertretende Bundesanwältin/der
-stellvertretende Bundesanwalt
+Bundesanwalt/Bundesanwältin sowie die stellvertretende Bundesanwältin/der stellvertretende Bundesanwalt
 Mitglieder Stäbe für ausserordentliche Lagen
-Gruppen- und Amtsdirektorinnen bzw. –direktoren sowie deren Stellvertreter und
+Gruppen- und Amtsdirektorinnen bzw. -direktoren sowie deren Stellvertreter und
 Stellvertreterinnen mit Ausnahme von
 
 11
+12
+
 12
 
 –
@@ -787,27 +775,23 @@ Bundesamt für Statistik
 –
 
 Bundesamt für Sozialversicherung
-
-AS 2002 477
+AS 2002 477. Bereinigt durch Anhang Ziff. 1 der V vom 27. April 2005, in Kraft seit
+1. Juli 2005 (AS 2005 2885).
 Gemäss Art. 2 Abs. 5 PSPV führen die Bundeskanzlei und die Departemente für ihre
 Bereiche detailierte Funktionenlisten. Diese Listen nennen die einzelnen Funktionen,
-welche geprüft werden müssen und geben Auskunft darüber, nach welchem Prüfverfahren und mit welcher Periodizität die entsprechende Funktion geprüft werden muss.
+welche geprüft werden müssen und geben Auskunft darüber, nach welchem Prüfverfahren
+und mit welcher Periodizität die entsprechende Funktion geprüft werden muss.
+
+Personensicherheitsprüfungen
 
 13
+14
 
 120.4
 
-14
-
-Sicherheit der Eidgenossenschaft
-
 –
 
-Bundesamt für Militärversicherung
-
-–
-
-Gruppe für Wissenschaft und Forschung
+Staatssekretariat für Bildung und Forschung13
 
 –
 
@@ -816,11 +800,13 @@ ETH und Rat ETH
 –
 
 nachfolgende selbständige Anstalten und Betriebe: Paul Scherrer Institut;
-Eidg. Forschungsanstalt für Wald, Schnee und Landschaft; Eidg. Materialprüfungs- und Forschungsanstalt; Eidg. Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz; Schweizerisches Institut für Rechtsvergleichung; Schweizerisches Institut für Geistiges Eigentum
+Eidg. Forschungsanstalt für Wald, Schnee und Landschaft; Eidg. Materialprüfungs- und Forschungsanstalt; Eidg. Anstalt für Wasserversorgung,
+Abwasserreinigung und Gewässerschutz; Schweizerisches Institut für
+Rechtsvergleichung; Schweizerisches Institut für Geistiges Eigentum
 
 –
 
-Bundesamt für Bildung und Wissenschaft
+...14
 
 –
 
@@ -882,9 +868,17 @@ Bundesamt für Umwelt, Wald und Landschaft
 
 Bundesamt für Raumentwicklung
 
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Gegenstandslos infolge der Zusammenlegung des Staatssekretariats der Gruppe für
+Wissenschaft und Forschung und des Bundesamtes für Bildung und Wissenschaft in das
+Staatssekretariat für Bildung und Forschung.
+
+13
+
 120.4
 
-Personensicherheitsprüfungen
+Sicherheit der Eidgenossenschaft
 
 2. Zusätzliche Funktionen in den einzelnen Departementen und Ämtern
 Departement OE
@@ -903,6 +897,7 @@ keine zusätzlichen Funktionen
 EJPD
 
 GS
+
 GS EJPD – Inspektorat &
 besondere Aufgaben
 GS EJPD – Inspektorat &
@@ -923,10 +918,12 @@ GS EJPD – ISC
 GS EJPD – ISC
 GS EJPD – ISC
 GS EJPD – ISC
+
 BAP
 BAP Direktionsstab
-BAP Amtspolitik / Führung
-BAP Amtspolitik / Führung
+BAP Amtspolitik/Führung
+BAP Amtspolitik/Führung
+14
 
 ChefIn
 stv. ChefIn
@@ -952,11 +949,10 @@ aller Sektionen Stab Personal
 StabschefIn
 ChefIn
 wissenschaftliche MitarbeiterInnen
-15
 
 120.4
 
-Sicherheit der Eidgenossenschaft
+Personensicherheitsprüfungen
 
 Departement OE
 
@@ -1037,22 +1033,22 @@ BAP BSD
 KommissärInnen und InspektorInnen
 BAP BSD Schutzorganisation
 ChefIn Alarmwesen
-BAP BSD Schutzorganisaiton
+BAP BSD Schutzorganisation
 stv. ChefIn Alarmwesen
 BAP BSD Schutzorganisation
 EinsatzleiterInnen Tages- und
 Nachtdienst Parlament, Bundeshaus,
 Aussenlogen
-16
+15
 
 120.4
 
-Personensicherheitsprüfungen
+Sicherheit der Eidgenossenschaft
 
 Departement OE
 
 BAP BSD Schutzorganisation
-BAP BSD Schutzorganisaiton
+BAP BSD Schutzorganisation
 Gruppe Session
 BAP BSD
 BAP DAP
@@ -1091,6 +1087,8 @@ BA
 BA
 BA
 
+16
+
 Funktion
 
 Angehörige (Logenpersonal)
@@ -1126,14 +1124,13 @@ wissenschaftliche MitarbeiterInnen
 (JuristInnen)
 Fachangestellte
 
-Bundesanwalt / Bundesanwältin
-Stellvertretender Bundesanwalt /
+Bundesanwalt/Bundesanwältin
+Stellvertretender Bundesanwalt/
 Stellvertretende Bundesanwältin
-17
 
 120.4
 
-Sicherheit der Eidgenossenschaft
+Personensicherheitsprüfungen
 
 Departement OE
 
@@ -1145,13 +1142,13 @@ BA Rechtsdienst
 BA Rechtsdienst
 BA
 BA Rechtshilfevollzug &
-internationale / interkantonale
+internationale/interkantonale
 Zusammenarbeit
 BA Rechtshilfevollzug &
-internationale / interkantonale
+internationale/interkantonale
 Zusammenarbeit
 BA Rechtshilfevollzug &
-internationale / interkantonale
+internationale/interkantonale
 Zusammenarbeit
 BA Stabsdienst
 BA Stabsdienst
@@ -1183,10 +1180,10 @@ Stellvertretende/r Chef/in
 SachbearbeiterInnen
 ChefIn
 WirtschaftsprüferInnen
-AktuarIn / ProtokollführerIn
+AktuarIn/ProtokollführerIn
 der ChefIn Rechtshilfevollzug
-AktuarInnen / ProtokollführerInnen
-der StaatsanwältInnen des Bundes
+AktuarInnen/ProtokollführerInnen der
+StaatsanwältInnen des Bundes
 DirektionssekretärIn
 MediensprecherIn
 Stellvertretende/r MediensprecherIn
@@ -1211,12 +1208,11 @@ MitarbeiterInnen
 Lage- u. Früherkennungsbüro
 ChefIn
 MitarbeiterInnen LFB
-
-18
+17
 
 120.4
 
-Personensicherheitsprüfungen
+Sicherheit der Eidgenossenschaft
 
 Departement OE
 
@@ -1225,7 +1221,7 @@ Funktion
 Strat. Nachrichtendienst
 Rechtsabteilung
 Oberauditorat
-Bundesamt für Zivilschutz
+Bundesamt für Bevölkerungsschutz15
 
 ChefIn und MitarbeiterInnen SND
 ChefIn und MitarbeiterInnen
@@ -1270,10 +1266,6 @@ Of-wesen
 Abteilung Truppen
 Stab
 Sektion Gesamtplanung
-Abteilung Prospektivplanung
-Abteilung Armeeplanung
-Abteilung Rüstungsplanung
-Abteilung Immobilien Militär
 
 – GST
 
@@ -1293,24 +1285,44 @@ UG Pers A
 
 UG Plan
 
-19
+15
+
+18
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 120.4
 
-Sicherheit der Eidgenossenschaft
+Personensicherheitsprüfungen
 
 Departement OE
 
-Funktion
-
 UG San
 
+Funktion
+
+Abteilung Prospektivplanung
+Abteilung Armeeplanung
+Abteilung Rüstungsplanung
+Abteilung Immobilien Militär
 Stab
 Abteilung Führung und Koordination
 Abteilung Az Dienste
 Abteilung A Apot
 
+– HEER
 Chef Heer
+Stab
+Zentrale D
+
+BABHE
+
+UG Lehrpersonal
+FWK
+BAKT
+
+BAUT
 
 MitarbeiterInnen Kommunikation
 MitarbeiterInnen Office Management
@@ -1336,10 +1348,10 @@ Angehörige des FWK
 Abteilung Koordination
 und Steuerung
 Stabssektion
-Ausbildungszentrum Infantrie
+Ausbildungszentrum Infanterie
 Versuchsstab MLT
 Abteilung MLT
-Abeitlung Einsatzverfahren
+Abteilung Einsatzverfahren
 Ausbildungssteuerung
 Ausrüstung Vollzug
 Sekretariat Direktor
@@ -1348,33 +1360,21 @@ Stab
 Abteilung Koordination
 und Steuerung
 Abteilung Artillerie
-Abteilung Festungstruppen
-Abteilung Genietruppen
-Abteilung Uebermittlungstruppen
-
-– HEER
-Stab
-Zentrale D
-
-BABHE
-
-UG Lehrpersonal
-FWK
-BAKT
-
-BAUT
-
-20
+19
 
 120.4
 
-Personensicherheitsprüfungen
+Sicherheit der Eidgenossenschaft
 
 Departement OE
 
-– LW
-
 Funktion
+
+Abteilung Festungstruppen
+Abteilung Genietruppen
+Abteilung Übermittlungstruppen
+
+– LW
 
 BALOG
 
@@ -1427,27 +1427,27 @@ UG Operationen
 Bundesamt für Ausbildung
 der Luftwaffe (BAALW)
 
-Bundesamt für Betriebe
-der Luftwaffe (BABLW)
-
-Asstistenz
+Assistenz
 Stabsstelle Instruktionspersonal
 Sektion Ausbildungsunterstützung
 Instr Chef Fl
 Instr Chef Flpl/Ik
-Instr Chef Flab
-FAI
-MitarbeiterInnen
-
-21
+20
 
 120.4
 
-Sicherheit der Eidgenossenschaft
+Personensicherheitsprüfungen
 
 Departement OE
 
+Bundesamt für Betriebe
+der Luftwaffe (BABLW)
+
 Funktion
+
+Instr Chef Flab
+FAI
+MitarbeiterInnen
 
 – GR
 Zentralverwaltung
@@ -1470,7 +1470,7 @@ Informatikführung, Materialwirtschaft
 MitarbeiterIn Direktionsunterstützung;
 Flugmaterial; Lenkwaffen, Flab,
 Drohnen, Simulatoren;
-Kommunikations und Führungsinformationssysteme; Führungsund EKF-Systeme; Elektronik und
+Kommunikations- und Führungsinformationssysteme; Führungsund EKF-Systeme; Elektronik und
 Optronik
 MitarbeiterIn Direktionsunterstützung;
 Kampffahrzeuge und Simulatoren;
@@ -1482,8 +1482,7 @@ Ausrüstung und ABC-Schutzmaterial;
 Fahrzeuge Genie und
 Rettungsmaterial;
 Labor Spiez;
-Verteidigungsbauten; Ausbildungs
-und Betriebsbauten
+Verteidigungsbauten; Ausbildungsund Betriebsbauten
 
 EFD
 GS
@@ -1494,13 +1493,10 @@ und Telekommunikation
 
 Sekretariat
 eidg. Bankenkommission
-Eidg. Finanzkontrolle
-
-22
 
 ChefIn Besondere Angelegenheiten
 ChefIn Grenzwachtkorps
-MitarbeiterIn Einkauf /
+MitarbeiterIn Einkauf/
 Verkauf Publikationen
 MitarbeiterIn Mikrofilm
 MitarbeiterIn der Direktion
@@ -1509,22 +1505,25 @@ SystemspezialistIn
 NetzwerktechnikerIn
 externe MitarbeiterIn
 PräsidentIn Bankenkommission
-MitarbeiterIn Sekretariat
-PrüfungsexperteIn
-JuristIn
-InformatikerIn
+
+21
 
 120.4
 
-Personensicherheitsprüfungen
+Sicherheit der Eidgenossenschaft
 
 Departement OE
 
 Funktion
 
-EVD
+Eidg. Finanzkontrolle
+
+MitarbeiterIn Sekretariat
+PrüfungsexperteIn
+JuristIn
+InformatikerIn
+
 GS
-Seco
 
 ChefIn Dienst Recht und Sicherheit
 ChefIn Vollzugsstelle für den
@@ -1535,10 +1534,14 @@ LeiterIn Strategie und Kontrolle
 Welthandel
 LeiterIn Ressort Exportkontrollpolitik
 und Sanktionen
-LeiterIn Ressort Exportkontrollen /
+LeiterIn Ressort Exportkontrollen/
 Industrieprodukte
-LeiterIn Ressort Exportkontrollen /
+LeiterIn Ressort Exportkontrollen/
 Kriegsmaterial
+
+EVD
+
+Seco
 
 UVEK
 GS
@@ -1552,26 +1555,34 @@ Stv SektionschefIn
 Wiss. BeamterIn
 
 3. Parlamentsdienste
-GeneralsekretärIn und StellvertreterIn und SekretärIn Ständerat
-MitarbeiterInnen des Sekretariats der Geschäftsprüfungskommission und der Geschäftsprüfungsdelegation
+GeneralsekretärIn und StellvertreterIn und SekretärIn des Ständerats
+MitarbeiterInnen des Sekretariats der Geschäftsprüfungskommissionen und der
+Geschäftsprüfungsdelegation
 MitarbeiterInnen des Sekretariats der Finanzkommissionen und der Finanzdelegation
-SekretärIn und ProtokollführerIn der Sicherheitspolitischen Kommission
+SekretärIn und ProtokollführerIn der Sicherheitspolitischen Kommissionen
 MitarbeiterInnen DINT
+
+22
+
+Personensicherheitsprüfungen
+
+120.4
 
 4. Funktionen, welche aufgrund von internationalen Abkommen
 geprüft werden müssen
-Zusätzlich zu den oben aufgelisteteten Funktionen muss eine Prüfung durchgeführt
+Zusätzlich zu den oben aufgelisteten Funktionen muss eine Prüfung durchgeführt
 werden, wenn dies internationale Geheimschutzvereinbarungen (vgl. Art. 19 Abs. 1
 Bst. d BWIS) oder andere internationale Abkommen vorsehen. Dies kann z.B. dann
 der Fall sein, wenn die betreffende Person Zugang zu ausländisch klassifizierten
 Informationen oder militärischen Sperrzonen erhalten soll.
+
 23
 
 120.4
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 213
+Anhang 216
 (Art. 2 Abs. 2)
 
 Funktionen in der Armee, für die eine
@@ -1605,11 +1616,12 @@ SDBR
 Sämtliche
 
 EM zo PM 1, Cp EM zo PM 1, Dét SSPM 10, Dét PM 11
-Sämtliche
 Stab MP Zo 2, Stabskp MP Zo 2, SDMP Det 20, MP Det 21
 Stab MP Zo 3, Stabskp MP Zo 3, SDMP Det 30,
 MP Det 31, 32, 33
 Stab MP Zo 4, Stabskp MP Zo 4, SDMP Det 40, MP Det 41
+
+Sämtliche
 
 3. Militäreisenbahndienst, Feldpostdienst (A Trp)
 Formationen
@@ -1624,7 +1636,7 @@ FP Kp
 
 FP Sekr Uof
 
-13
+16
 
 24
 
@@ -1729,7 +1741,7 @@ Formationen
 Funktionen
 
 Stab OA
-Div Ger 1–12
+Div Ger 1–1217
 MKG, Mil Appel Ger
 
 Sämtliche
@@ -1745,17 +1757,22 @@ AK-, Div-, Br Stabsformationen
 
 Sämtliche
 
-9. Übermittlung
-Formationen
+17
 
-Sämtliche bei den Uebermittlungstruppen eingeteilten AdA
 26
 
-Funktionen
+Heute: Militärgerichte 1-8
 
 120.4
 
 Personensicherheitsprüfungen
+
+9. Übermittlung
+Formationen
+
+Funktionen
+
+Sämtliche bei den Uebermittlungstruppen eingeteilten AdA
 
 10. Territorialdienst
 Formationen
@@ -1809,22 +1826,22 @@ Betr Kp der Fest Rgt
 
 Sämtliche
 
-13. Versorgung
-Formationen
-
-Funktionen
-
-Stab Vsg Rgt, Stab Vsg Bat; Stabskp Vsg Bat, Vsg Stabskp
-
-Sämtliche
 27
 
 120.4
 
 Sicherheit der Eidgenossenschaft
 
+13. Versorgung
+Formationen
+
+Funktionen
+
+Stab Vsg Rgt, Stab Vsg Bat; Stabskp Vsg Bat, Vsg Stabskp
 Betrst Kp
 Mun Kp
+
+Sämtliche
 
 13.1 Materialtruppen
 Formationen
@@ -1848,8 +1865,7 @@ Sämtliche
 Dro Abt 7
 
 Sämtliche Of/höh
-Uof sowie alle
-Uof/Sdt der Ei Züge
+Uof sowie alle Uof/Sdt der Ei Züge
 
 Flpl Br 32
 (ausser Uof/Sdt LW Füs Bat und Fl G Kp sowie Spiel)
@@ -1874,7 +1890,7 @@ Sämtliche Of/höh
 Uof sowie Lwf Std
 und Lwf Uof
 
-15. Personalreserve Art. 21a VOA / Art. 22 VOA-VBS
+15. Personalreserve Art. 21a VOA/Art. 22 VOA-VBS
 Formationen
 
 Funktionen
@@ -1896,8 +1912,7 @@ und Stäbe Bundesrat
 Zusätzlich
 
 a. Stellungspflichtige
-Stellungspflichtige, die für die Einteilung/Ausbildung in eine Formation oder
-Funktion dieser Liste in Betracht fallen (gemäss zutreffendem Art.)
+Stellungspflichtige, die für die Einteilung/Ausbildung in eine Formation oder Funktion dieser Liste in Betracht fallen (gemäss zutreffendem Art.)
 PSPV: Art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
 b. Weiterausbildung (ausschliesslich in Verbindung mit Art. 5 PSPV)
 Armeeangehörige, die für eine militärische Weiterausbildung vorgesehen sind
