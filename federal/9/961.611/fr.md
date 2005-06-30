@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230"
 title: "Ordonnance du 29 novembre 1993 sur l'assurance directe sur la vie (Ordonnance sur l'assurance-vie, OAssV)"
 short: "OAssV"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3230_3230_3230-20040401-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3230_3230_3230-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ sur l’assurance directe sur la vie
 961.611
 
 (Ordonnance sur l’assurance-vie, OAssV1)2
-du 29 novembre 1993 (Etat le 30 mars 2004)
+du 29 novembre 1993 (Etat le 21 juin 2005)
 
 Le Conseil fédéral suisse,
-vu les art. 6a, al. 3 et 4, et 18, al. 1, de la loi fédérale du 18 juin 1993 sur l’assurance
-directe sur la vie (loi sur l’assurance-vie)3,
+vu les art. 6a, al. 3 et 4, et 18, al. 1, de la loi fédérale du 18 juin 1993
+sur l’assurance directe sur la vie (loi sur l’assurance-vie)3,
 vu l’art. 42, al. 1, de la loi fédérale du 23 juin 1978 sur la surveillance des
 institutions d’assurance privées (loi sur la surveillance des assurances)4,
-vu l’art. 42 de la loi du 25 juin 1930 sur la garantie d’obligations découlant
-d’assurances sur la vie5 (loi de garantie),6
+vu l’art. 42 de la loi fédérale du 25 juin 1930 sur la garantie des obligations
+découlant d’assurances sur la vie5 (loi de garantie),6
 arrête:
 
 Chapitre 1
@@ -50,9 +50,9 @@ Capital minimum
 
 une institution d’assurance-vie à un montant de 5 à 10 millions de francs, selon le
 volume d’affaires prévisible et selon les branches d’assurance pratiquées.
-2 L’OFAP peut, dans des circonstances particulières, admettre des exceptions au ca-
+2 L’OFAP peut, dans des circonstances particulières, admettre des exceptions au
 
-dre défini à l’al. 1; le capital versé ne peut cependant être inférieur à 1 million de
+cadre défini à l’al. 1; le capital versé ne peut cependant être inférieur à 1 million de
 francs.
 
 RO 1993 3230
@@ -68,7 +68,7 @@ RS 961.01
 5
 RS 961.03
 6
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 
 1
 
@@ -82,39 +82,42 @@ d’assurance 1 et 2 sans assurances complémentaires7
 
 1 La marge de solvabilité exigée est égale à la somme du premier résultat (al. 2) et du
 
-second résultat (al. 3). 8
-2 Le premier résultat s’obtient en multipliant le montant représentant 4 pour cent du
+second résultat (al. 3).8
+2 Le premier résultat s’obtient en multipliant le montant représentant 4 % du total des
 
-total des provisions mathématiques par le rapport existant entre le montant des provisions mathématiques, après déduction des cessions en réassurance et des rétrocessions, et le montant total des provisions mathématiques. Ce rapport ne peut en aucun
-cas être inférieur à 0,85.
+provisions mathématiques par le rapport existant entre le montant des provisions
+mathématiques, après déduction des cessions en réassurance et des rétrocessions, et
+le montant total des provisions mathématiques. Ce rapport ne peut en aucun cas être
+inférieur à 0,85.
 3 Le second résultat est calculé comme il suit:
 
 a.
 
-Le montant total du capital sous risque après déduction des cessions en réassurance et des rétrocessions est divisé par le montant total du capital sous
+le montant total du capital sous risque après déduction des cessions en réassurance et des rétrocessions est divisé par le montant total du capital sous
 risque. Le quotient ainsi obtenu constitue le facteur de réassurance. Celui-ci
 doit être d’au moins 0,5.
 
 b.
 
-Le capital sous risque des assurances en cas de décès d’une durée maximum
-de trois ans est multiplié successivement par le taux de 0,1 pour cent et par le
-facteur de réassurance défini à la let. a.
+le capital sous risque des assurances en cas de décès d’une durée maximum
+de trois ans est multiplié successivement par le taux de 0,1 % et par le facteur
+de réassurance défini à la let. a.
 
 c.
 
-Le capital sous risque des assurances en cas de décès d’une durée supérieure
-à trois ans mais ne dépassant pas cinq ans est multiplié successivement par le
-taux de 0,15 pour cent et par le facteur de réassurance défini à la let. a.
+le capital sous risque des assurances en cas de décès d’une durée supérieure à
+trois ans mais ne dépassant pas cinq ans est multiplié successivement par le
+taux de 0,15 % et par le facteur de réassurance défini à la let. a.
 
 d.
 
-Pour les autres assurances, le capital sous risque est multiplié successivement
-par le taux de 0,3 pour cent et par le facteur de réassurance défini à la let. a.
+pour les autres assurances, le capital sous risque est multiplié successivement
+par le taux de 0,3 % et par le facteur de réassurance défini à la let. a.
 
 e.
 
-La somme des montants calculés selon les let. b, c et d constitue le second résultat.
+la somme des montants calculés selon les let. b, c et d constitue le second
+résultat.
 
 Art. 49
 
@@ -225,7 +228,8 @@ Assurance privée
 Calcul de la marge de solvabilité exigée pour l’ensemble de
 l’exploitation
 
-La marge de solvabilité exigée pour l’ensemble de l’exploitation de l’institution d’assurance est obtenue en additionnant les marges de solvabilité exigées visées aux art. 3 à 6.
+La marge de solvabilité exigée pour l’ensemble de l’exploitation de l’institution d’assurance est obtenue en additionnant les marges de solvabilité exigées visées aux
+art. 3 à 6.
 Art. 814
 
 Fonds de garantie et fonds de garantie minimum
@@ -320,10 +324,9 @@ de solvabilité exigée;
 b.
 
 la différence entre la provision mathématique non zillmérisée ou partiellement zillmérisée et une provision mathématique zillmérisée au taux de zillmérisation égal au chargement d’acquisition contenu dans la prime; pour
-l’ensemble des contrats où la zillmérisation est possible, ce montant ne
-pourra toutefois excéder 3,5 % de la différence entre la somme d’assurance
-et la provision mathématique non zillmérisée, et devra être diminué des
-éventuels frais d’acquisition non amortis inscrits à l’actif;
+l’ensemble des contrats où la zillmérisation est possible, ce montant ne pourra toutefois excéder 3,5 % de la différence entre la somme d’assurance et la
+provision mathématique non zillmérisée, et devra être diminué des éventuels
+frais d’acquisition non amortis inscrits à l’actif;
 
 c.
 
@@ -343,8 +346,7 @@ les emprunts subordonnés, pour autant que les conditions de l’art. 9a, al. 1
 
 f.
 
-les titres à durée indéterminée et autres instruments, pour autant que les
-conditions de l’art. 9a, al. 6, soient remplies.
+les titres à durée indéterminée et autres instruments, pour autant que les conditions de l’art. 9a, al. 6, soient remplies.
 
 4 Sur demande justifiée, l’autorité de surveillance peut autoriser l’institution d’assurance à prendre en compte comme fonds propres 50 % de ses bénéfices futurs, et ce,
 aux conditions suivantes:
@@ -362,14 +364,12 @@ marge de solvabilité disponible ou de la marge de solvabilité exigée;
 c.
 
 le montant des bénéfices futurs sera obtenu en multipliant le bénéfice annuel
-estimé par un facteur correspondant à la durée résiduelle moyenne des
-contrats. Ce facteur ne pourra être supérieur à 6;
+estimé par un facteur correspondant à la durée résiduelle moyenne des contrats. Ce facteur ne pourra être supérieur à 6;
 
 d.
 
-le bénéfice annuel estimé n’excédera pas la moyenne arithmétique des
-bénéfices qui ont été réalisés au cours des cinq dernières années dans les
-branches d’assurance exploitées;
+le bénéfice annuel estimé n’excédera pas la moyenne arithmétique des bénéfices qui ont été réalisés au cours des cinq dernières années dans les branches
+d’assurance exploitées;
 
 e.
 
@@ -382,9 +382,9 @@ latentes nettes selon l’al. 3, let. d.
 
 Assurance privée
 
-5 Les fonds propres pouvant être pris en compte pour la couverture du fonds de ga-
+5 Les fonds propres pouvant être pris en compte pour la couverture du fonds de
 
-rantie minimum sont les fonds propres visés à l’al. 2, et, avec l’accord de l’autorité
+garantie minimum sont les fonds propres visés à l’al. 2, et, avec l’accord de l’autorité
 de surveillance, les fonds propres visés à l’al. 3, let. c à f.
 Art. 9a17
 
@@ -424,10 +424,6 @@ moins six mois avant la date de remboursement prévue, en indiquant le montant d
 marge de solvabilité disponible et de la marge de solvabilité exigée avant et après ce
 remboursement. L’autorité de surveillance n’autorisera le remboursement que si la
 marge de solvabilité disponible de l’institution d’assurance ne risque pas de descendre au-dessous du niveau requis.
-6
-
-Les titres à durée indéterminée et autres instruments peuvent être pris en compte
-jusqu’à concurrence de 50 % du montant le plus bas de la marge de solvabilité dis-
 
 17
 
@@ -440,8 +436,11 @@ Assurance-vie – O
 
 961.611
 
-ponible ou de la marge de solvabilité exigée pour le total de ces titres et instruments
+6
+Les titres à durée indéterminée et autres instruments peuvent être pris en compte
+jusqu’à concurrence de 50 % du montant le plus bas de la marge de solvabilité disponible ou de la marge de solvabilité exigée pour le total de ces titres et instruments
 et des emprunts subordonnés mentionnés aux al. 1 à 5:
+
 a.
 
 s’ils ne peuvent être remboursés à l’initiative du porteur ou sans l’accord préalable de l’autorité de surveillance;
@@ -498,8 +497,6 @@ généraux courants et des commissions,
 2. un plan détaillant les prévisions des recettes et des dépenses, tant pour
 les affaires directes et les acceptations en réassurance que pour les cessions en réassurance,
 3. un bilan prévisionnel,
-4. une estimation des ressources financières devant servir à la couverture
-des engagements et de la marge de solvabilité exigée,
 
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4991).
@@ -509,31 +506,32 @@ Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 
 7
 
 961.611
+4.
 5.
 
 Assurance privée
 
+une estimation des ressources financières devant servir à la couverture
+des engagements et de la marge de solvabilité exigée,
 la politique générale de l’institution d’assurance en matière de réassurance;
 
 b.
 
-augmenter la marge de solvabilité exigée de l’institution d’assurance
-lorsqu’elle peut s’attendre à ce que le minimum de fonds propres requis devienne rapidement insuffisant eu égard à la situation particulière de
+augmenter la marge de solvabilité exigée de l’institution d’assurance lorsqu’elle peut s’attendre à ce que le minimum de fonds propres requis
+devienne rapidement insuffisant eu égard à la situation particulière de
 l’institution d’assurance concernée. Le niveau de la nouvelle marge de solvabilité exigée dépendra des éléments du plan de rétablissement financier
 décrits à la let. a;
 
 c.
 
-revoir à la baisse tous les fonds propres admis à constituer la marge de
-solvabilité disponible selon l’art. 9, notamment si la valeur de marché de ces
+revoir à la baisse tous les fonds propres admis à constituer la marge de solvabilité disponible selon l’art. 9, notamment si la valeur de marché de ces
 éléments s’est sensiblement modifiée depuis la fin du dernier exercice;
 
 d.
 
 diminuer la réduction, fondée sur la réassurance, de la marge de solvabilité
 conformément aux art. 3 à 5:
-1. si le contenu ou la qualité des contrats de réassurance a subi des
-modifications sensibles depuis le dernier exercice,
+1. si le contenu ou la qualité des contrats de réassurance a subi des modifications sensibles depuis le dernier exercice,
 2. si les contrats de réassurance ne prévoient aucun transfert de risques, ou
 un transfert insignifiant.
 
@@ -549,10 +547,9 @@ Fonds d’organisation
 
 minimum. Il tient compte des conditions d’exploitation de l’institution d’assurance.
 2 Le fonds d’organisation doit être constitué par des actifs réalisables à court terme.
-3 Le fonds d’organisation peut être affecté à des fins autres que celles prévues à l’art.
+3 Le fonds d’organisation peut être affecté à des fins autres que celles prévues à
 
-6, al. 1, de la loi sur l’assurance-vie au plus tôt trois ans après avoir été constitué ou
-reconstitué, et seulement avec l’accord de l’OFAP.
+l’art. 6, al. 1, de la loi sur l’assurance-vie au plus tôt trois ans après avoir été constitué ou reconstitué, et seulement avec l’accord de l’OFAP.
 4 L’OFAP
 
 peut, si une perte s’avère probable pour un exercice, exiger
@@ -619,8 +616,8 @@ Conservation des biens à l’étranger
 à l’étranger les biens destinés à l’exécution de ses obligations résultant d’un portefeuille étranger.
 2 En ce qui concerne le mode de conservation de ces biens, l’institution d’assurance
 
-doit remettre à l’OFAP une déclaration faisant partie de son plan d’exploitation (art.
-8, al. 1 de la loi sur la surveillance des assurances).
+doit remettre à l’OFAP une déclaration faisant partie de son plan d’exploitation
+(art. 8, al. 1 de la loi sur la surveillance des assurances).
 
 Section 2
 
@@ -631,13 +628,12 @@ Art. 15
 Garantie supplémentaire
 
 La garantie supplémentaire selon l’art. 3, al. 1, ch. 4 de la loi de garantie s’élève à
-1 pour cent du montant indiqué au ch. 1 dudit alinéa, mais au moins à 100 000
-francs.
+1 % du montant indiqué au ch. 1 dudit alinéa, mais au moins à 100 000 francs.
 
 20
 21
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 Nouvelle teneur selon le ch. I 39 de l’O du 26 juin 1996 sur l’attribution de nouvelles
 compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
 (RO 1996 2243).
@@ -678,9 +674,9 @@ avec l’accord de l’OFAP.
 3 Pour des motifs particuliers, l’OFAP peut ordonner que le débit soit calculé durant
 
 l’exercice, sur la base des obligations en cours, à une date fixée par lui.23
-4 Les institutions d’assurance doivent en outre estimer le débit à la clôture des
+4 Les institutions d’assurance doivent en outre estimer le débit à la clôture des comp-
 
-comptes de l’exercice suivant. Cette disposition n’est pas applicable aux institutions
+tes de l’exercice suivant. Cette disposition n’est pas applicable aux institutions
 d’assurance soumises à la surveillance simplifiée.
 5 L’OFAP peut ordonner en tout temps une estimation du débit du fonds de sûreté.
 
@@ -740,9 +736,9 @@ Art. 22
 
 Excédent du fonds de sûreté
 
-1 Si le calcul du débit prévu à l’art. 17, al. 1 et 2, révèle un excédent du fonds de sû-
+1 Si le calcul du débit prévu à l’art. 17, al. 1 et 2, révèle un excédent du fonds de
 
-reté, l’OFAP autorise l’institution d’assurance à désaffecter des biens jusqu’à
+sûreté, l’OFAP autorise l’institution d’assurance à désaffecter des biens jusqu’à
 concurrence de cet excédent.
 2 L’OFAP
 
@@ -769,20 +765,21 @@ Placements admis
 a.
 
 les créances dont le montant est fixe, notamment les obligations d’emprunts,
-y compris les obligations convertibles ou assorties d’un droit d’option, et autres reconnaissances de dettes, y compris les dépôts à termes;
+y compris les obligations convertibles ou assorties d’un droit d’option, et
+autres reconnaissances de dettes, y compris les dépôts à termes;
 
-b.
-
-les immeubles situés en Suisse qui sont propriété directe de l’institution d’assurance et les sociétés suisses dont le but social vise uniquement l’acquisition
 11
 
 961.611
 
 Assurance privée
 
+b.
+
+les immeubles situés en Suisse qui sont propriété directe de l’institution d’assurance et les sociétés suisses dont le but social vise uniquement l’acquisition
 et la vente d’immeubles, ainsi que la location et l’affermage de leurs propres
-immeubles (sociétés immobilières) et dont plus de 50 pour cent des actions
-appartiennent à l’institution d’assurance;
+immeubles (sociétés immobilières) et dont plus de 50 % des actions appartiennent à l’institution d’assurance;
+
 c.
 
 les actions, bons de jouissance, bons de participation, certificats d’option,
@@ -792,7 +789,8 @@ par des entreprises ayant leur siège en Suisse;
 
 d.
 
-les participations à des entreprises ayant leur siège à l’étranger lorsque les titres représentatifs sont cotés en bourse;
+les participations à des entreprises ayant leur siège à l’étranger lorsque les
+titres représentatifs sont cotés en bourse;
 
 e.
 
@@ -800,16 +798,16 @@ les créances garanties par un gage sur un immeuble situé en Suisse;
 
 f.
 
-les immeubles situés à l’étranger qui sont propriété de l’institution d’assurance, ainsi que les sociétés immobilières étrangères dont plus de 50 pour
-cent des actions appartiennent à l’institution d’assurance;
+les immeubles situés à l’étranger qui sont propriété de l’institution d’assurance, ainsi que les sociétés immobilières étrangères dont plus de 50 % des
+actions appartiennent à l’institution d’assurance;
 
 g.24 espèces sur un compte en banque ou un compte de chèques postal assigné au
 fonds de sûreté.
 2 Le fonds de sûreté pour les assurances sur la vie liées à des participations ne peut
 
 être constitué que par des parts à des fonds de placements existants et soumis à la loi
-fédérale du 1er juillet 196625 sur les fonds de placements ou à l’ordonnance du 13
-janvier 197126 sur les fonds de placements étrangers.
+fédérale du 1er juillet 1966 sur les fonds de placements25 ou à l’ordonnance du
+13 janvier 1971 sur les fonds de placements étrangers26.
 Art. 25
 
 Limites
@@ -817,62 +815,61 @@ Limites
 1 Les biens mentionnés à l’art. 24 peuvent être affectés au fonds de sûreté dans les
 
 limites suivantes:
-a.
-
-pour les créances contre des débiteurs ayant leur siège ou leur domicile à
-l’étranger: 30 pour cent du débit, mais au maximum 5 pour cent par débiteur;
-
-b.
-
-pour les créances libellées en monnaies étrangères, y compris celles qui sont
-convertibles: 20 pour cent du débit, mais au maximum 5 pour cent par débiteur;
-
-c.
-
-pour les participations visées à l’art. 24, al. 1, let. c: 30 pour cent du débit,
-mais au maximum 10 pour cent par entreprise;
-
-d.
-
-pour les participations visées à l’art. 24, al. 1, let. d: 25 pour cent du débit,
-mais au maximum 5 pour cent par entreprise;
-
-e.
-
-pour les placements visés par l’art. 24, al. 1, let. f: 5 pour cent du débit.
-
-2 Pour les assurances garanties par le fonds de sûreté qui sont libellées en monnaie
-
-étrangère, ce fonds doit être constitué pour 80 pour cent au moins en valeurs exprimées dans cette monnaie. L’OFAP peut admettre des exceptions pour des motifs spéciaux.
+a.27 pour les créances contre des débiteurs ayant leur siège ou leur domicile à
+l’étranger: 50 % du débit, mais au maximum 5 % par débiteur; les créances
+qui excèdent 30 % du débit doivent être cotées en bourse;
 
 24
 25
 26
+27
 
 12
 
-Introduite par le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+b.
+
+pour les créances libellées en monnaies étrangères, y compris celles qui sont
+convertibles: 20 % du débit, mais au maximum 5 % par débiteur;
+
+c.
+
+pour les participations visées à l’art. 24, al. 1, let. c: 30 % du débit, mais au
+maximum 10 % par entreprise;
+
+d.
+
+pour les participations visées à l’art. 24, al. 1, let. d: 25 % du débit, mais au
+maximum 5 % par entreprise;
+
+e.
+
+pour les placements visés par l’art. 24, al. 1, let. f: 5 % du débit.
+
+Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 [RO 1967 125, 1971 808 ch. III 3, 1974 1857 annexe ch. 21. RO 1994 2523 art. 73 let. a]
 [RO 1971 145. RO 1994 2523 art. 73 let. b]
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2005, en vigueur depuis le 1er juillet 2005
+(RO 2005 2387).
 
 Assurance-vie – O
 
 961.611
 
+2 Pour les assurances garanties par le fonds de sûreté qui sont libellées en monnaie
+
+étrangère, ce fonds doit être constitué pour 80 % au moins en valeurs exprimées dans
+cette monnaie. L’OFAP peut admettre des exceptions pour des motifs spéciaux.
 3 Les limites globales suivantes sont en outre applicables à l’affectation de biens au
 
 fonds de sûreté:
-a.
-
-placements visés à l’al. 1, let. a et b: 30 pour cent du débit;
-
+a.28 placements visés à l’al. 1, let. a et b: 50 % du débit;
 b.
 
-placements visés à l’al. 1, let. c et d: 50 pour cent du débit;
+placements visés à l’al. 1, let. c et d: 50 % du débit;
 
 c.
 
-placements visés à l’al. 1, let. b et d: 30 pour cent du débit.
+placements visés à l’al. 1, let. b et d: 30 % du débit.
 
 Art. 26
 
@@ -881,13 +878,14 @@ Limites applicables aux fonds de sûreté séparés
 1 Seule la limite fixée à l’art. 25, al. 2, est applicable au fonds de sûreté de la partie
 
 épargne des assurances sur la vie liées à des participations.
-2 Les créances par débiteur et les actions par société ne peuvent pas excéder par ca-
+2 Les créances par débiteur et les actions par société ne peuvent pas excéder par
 
-tégorie 5 pour cent du débit de chaque fonds de sûreté destiné à la garantie du portefeuille suisse en monnaies étrangères; en outre, seules les limites de l’art. 25, al. 2 et
-3, let. b, sont applicables à ces fonds.
+catégorie 5 % du débit de chaque fonds de sûreté destiné à la garantie du portefeuille
+suisse en monnaies étrangères; en outre, seules les limites de l’art. 25, al. 2 et 3,
+let. b, sont applicables à ces fonds.
 3 En outre, les limites mentionnées à l’art. 25 s’appliquent à chacun des fonds de sû-
 
-reté séparés.27
+reté séparés.29
 Art. 27
 
 Dérogations
@@ -914,9 +912,12 @@ conversion fixe.
 en monnaie étrangère à condition que la prime et les prestations soient libellées dans
 la même monnaie.
 
-27
+28
+29
 
-Introduit par le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2005, en vigueur depuis le 1er juillet 2005
+(RO 2005 2387).
+Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 
 13
 
@@ -948,9 +949,10 @@ la méthode scientifique ou la méthode linéaire d’amortissement des coûts
 
 2 L’institution d’assurance évalue les papiers-valeurs convertibles portant un intérêt
 
-fixe au maximum à leur valeur vénale. Le cas échéant, elle tient compte de façon appropriée du caractère incertain d’une créance.
+fixe au maximum à leur valeur vénale. Le cas échéant, elle tient compte de façon
+appropriée du caractère incertain d’une créance.
 3 Elle évalue les créances inscrites dans le livre de la dette de la Confédération selon
-la loi fédérale du 21 septembre 193928 sur le livre de la dette de la Confédération.
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération30.
 4 Les institutions d’assurance soumises à la surveillance simplifiée peuvent affecter
 
 les papiers-valeurs mentionnés à l’al. 1, au maximum à leur valeur nominale. Si
@@ -978,18 +980,19 @@ Autres biens mobiliers
 garanties par un gage immobilier, les créances comptables et les dépôts à terme,
 compte tenu de leur sûreté et de leur rendement, à une somme qui ne peut toutefois
 dépasser leur valeur nominale.
-2 Elle évalue selon les règles de l’al. 1 les papiers-valeurs à intérêt variable, pour au-
+2 Elle évalue selon les règles de l’al. 1 les papiers-valeurs à intérêt variable, pour
 
-tant que le taux d’intérêt offre un rendement supérieur d’un 1/2 pour cent au moins à
-la moyenne pondérée des taux d’intérêt techniques ayant servi l’année précédente au
-calcul des réserves mathématiques; sinon ces papiers seront évalués de telle façon
+autant que le taux d’intérêt offre un rendement supérieur d’un 1/2 pour cent au moins
+à la moyenne pondérée des taux d’intérêt techniques ayant servi l’année précédente
+au calcul des réserves mathématiques; sinon ces papiers seront évalués de telle façon
 que ce rendement minimum soit atteint pour le reste de la période à courir.
 
-28
+30
 
 14
 
-RS 612.1
+[RS 6 10. RO 2004 1985 annexe ch I 1]. Voir actuellement la loi du 3 oct. 2003 sur la
+Banque nationale (RS 951.11).
 
 Assurance-vie – O
 
@@ -1011,12 +1014,12 @@ Immeubles et sociétés immobilières
 
 1 L’institution d’assurance affecte les immeubles qui sont sa propriété jusqu’à con-
 
-currence de 90 pour cent de leur valeur estimative.
-2 L’OFAP fixe la valeur d’affectation des sociétés immobilières dont plus de 50 pour
+currence de 90 % de leur valeur estimative.
+2 L’OFAP fixe la valeur d’affectation des sociétés immobilières dont plus de 50 %
 
-cent des actions appartiennent à l’institution d’assurance. Il se fonde sur la valeur
+des actions appartiennent à l’institution d’assurance. Il se fonde sur la valeur
 d’estimation des immeubles existants et tient compte d’éventuels engagements.
-Art. 33a29
+Art. 33a31
 
 Instruments financiers dérivés
 
@@ -1024,8 +1027,8 @@ Les instruments financiers dérivés dépendant des biens affectés au fonds de 
 peuvent être pris en compte de manière prudente pour l’évaluation de ces biens.
 Art. 34
 
-Fonds de sûreté séparé pour la partie épargne des assurances sur la
-vie liées à des participations
+Fonds de sûreté séparé pour la partie épargne des assurances
+sur la vie liées à des participations
 
 1 Les biens servant à la garantie de la partie épargne des assurances sur la vie liées à
 
@@ -1033,8 +1036,8 @@ des participations sont affectés au fonds de sûreté pour leur valeur au bilan
 2 La
 
 valeur au bilan des papiers-valeurs est estimée selon l’art. 46a, al. 4, de
-l’ordonnance du 11 septembre 1931 sur la surveillance30.
-Art. 34a31
+l’ordonnance du 11 septembre 1931 sur la surveillance32.
+Art. 34a33
 
 Fonds de sûreté séparé pour la prévoyance professionnelle
 
@@ -1047,17 +1050,18 @@ Choix de la méthode d’évaluation
 1 Pour
 
 l’évaluation de l’ensemble des titres visés à l’art. 29, al. 1, l’institution
-d’assurance doit opter soit pour l’évaluation mathématique, soit pour l’évaluation selon la méthode d’amortissement des coûts.
+d’assurance doit opter soit pour l’évaluation mathématique, soit pour l’évaluation
+selon la méthode d’amortissement des coûts.
 
 2 La méthode choisie ne peut être changée qu’avec l’autorisation de l’OFAP.
-29
-30
 31
+32
+33
 
 Introduit par le ch. 2 de l’annexe à l’O du 19 nov. 1997 sur l’utilisation des instruments
 dérivés par les institutions d’assurance, en vigueur depuis le 1er janv. 1998 (RS 961.015).
 RS 961.05
-Introduit par le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 
 15
 
@@ -1076,9 +1080,10 @@ Art. 36
 
 Evaluation selon la méthode mathématique
 
-1 La valeur mathématique est égale à la valeur actuelle du capital et des intérêts fu-
+1 La valeur mathématique est égale à la valeur actuelle du capital et des intérêts
 
-turs. La valeur actuelle et les intérêts sont calculés sur la base du temps restant à courir si celui-ci est fixe ou du plan d’amortissement.
+futurs. La valeur actuelle et les intérêts sont calculés sur la base du temps restant à
+courir si celui-ci est fixe ou du plan d’amortissement.
 2 Pour les créances qui peuvent être remboursées par anticipation ou en tout temps,
 l’institution d’assurance se place dans l’hypothèse qui conduit à la valeur mathématique la plus faible.
 3 Le taux servant au calcul de la valeur actuelle du capital et des intérêts doit dépas-
@@ -1115,7 +1120,8 @@ Admission des biens
 
 1 L’OFAP décide si les biens sont propres à être affectés au fonds et si leur évalua-
 
-tion est correcte. Il peut demander à l’institution d’assurance les renseignements nécessaires à cet effet et prendre l’avis d’experts.
+tion est correcte. Il peut demander à l’institution d’assurance les renseignements
+nécessaires à cet effet et prendre l’avis d’experts.
 2 Les biens impropres à être affectés au fonds doivent être remplacés dans le délai
 
 fixé par l’OFAP.
@@ -1135,7 +1141,8 @@ Evaluation ordonnée par l’OFAP
 évalués.
 2 Si cette évaluation révèle un découvert, l’institution d’assurance doit compléter le
 
-fonds immédiatement. S’il y a des raisons spéciales, l’OFAP peut lui accorder un délai.
+fonds immédiatement. S’il y a des raisons spéciales, l’OFAP peut lui accorder un
+délai.
 
 Section 5
 
@@ -1160,9 +1167,9 @@ Tenue du registre
 1 La disposition du registre des sûretés, y compris la représentation sur des supports
 
 d’images, est soumise à l’approbation de l’OFAP.
-2 L’OFAP édicte des instructions fixant les différents genres de biens du fonds de sû-
+2 L’OFAP édicte des instructions fixant les différents genres de biens du fonds de
 
-reté.
+sûreté.
 3 S’il y a plusieurs fonds, on indiquera à quel fonds les biens sont affectés. Les biens
 
 seront numérotés séparément, pour chaque fonds et pour chaque genre de biens.
@@ -1201,7 +1208,8 @@ si le débit du fonds de sûreté est calculé correctement;
 
 b.
 
-si le registre des sûretés est tenu correctement et si les inscriptions et les retraits de biens lui ont été communiqués conformément à ce qui est prescrit;
+si le registre des sûretés est tenu correctement et si les inscriptions et les
+retraits de biens lui ont été communiqués conformément à ce qui est prescrit;
 
 c.
 
@@ -1254,9 +1262,10 @@ Assurance-vie – O
 
 961.611
 
-3 Pour la conservation par des tiers ou le dépôt collectif en Suisse, les intérêts des as-
+3 Pour la conservation par des tiers ou le dépôt collectif en Suisse, les intérêts des
 
-surés sont réputés sauvegardés lorsque le dépositaire répond envers l’institution d’assurance de l’exécution des obligations de garde.
+assurés sont réputés sauvegardés lorsque le dépositaire répond envers l’institution
+d’assurance de l’exécution des obligations de garde.
 4 S’il existe des raisons importantes, l’OFAP peut exiger en tout temps que le lieu de
 
 dépôt, le dépositaire ou le mode de dépôt soient changés.
@@ -1271,7 +1280,8 @@ Retrait avec avis
 
 1 La société ne peut retirer des biens affectés au fonds de sûreté qu’à condition de les
 
-remplacer immédiatement par d’autres biens équivalents et d’aviser l’OFAP sans délai.
+remplacer immédiatement par d’autres biens équivalents et d’aviser l’OFAP sans
+délai.
 2 Les inscriptions dans le registre et les annulations d’inscription doivent être com-
 
 muniquées à l’OFAP, dans la forme qu’il a prescrite.
@@ -1286,7 +1296,7 @@ Si la gestion du fonds l’exige, l’institution d’assurance peut, sans en av
 retirer des valeurs de l’endroit où elles sont conservées. Ce retrait ne peut avoir lieu
 que pour le temps nécessaire aux opérations administratives.
 
-Chapitre 332
+Chapitre 334
 Dispositions particulières concernant la prévoyance professionnelle
 Section 1
 Comptabilité annuelle et obligation d’informer
@@ -1307,9 +1317,9 @@ prévoyance professionnelle comme profit, respectivement comme perte. Si la vale
 de marché fait défaut, alors l’institution d’assurance détermine une évaluation proche
 du marché. L’OFAP doit approuver la méthode d’évaluation.
 
-32
+34
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 
 19
 
@@ -1345,9 +1355,9 @@ Principes généraux du calcul de la participation aux excédents
 1 La participation aux excédents doit être calculée sur la base de la comptabilité. Les
 
 résultats des processus d’épargne, de risque et de frais doivent être établis séparément, conformément aux art. 49d à 49f.
-2 Le calcul de la participation aux excédents est à effectuer au moins une fois par an-
+2 Le calcul de la participation aux excédents est à effectuer au moins une fois par
 
-née.
+année.
 Art. 49d
 
 Processus d’épargne
@@ -1358,7 +1368,8 @@ sion en rentes de vieillesse ainsi que la liquidation des rentes de vieillesse e
 avec leurs expectatives et les rentes de survivants qui en résultent.
 2 Le produit du processus d’épargne (composante épargne) correspond aux produits
 
-des capitaux comptabilisés, desquels sont déduits les coûts de placement et de gestion des capitaux ainsi que de versement des rentes, et auxquels sont ajoutés les bénéfices de la liquidation des rentes de vieillesse en cours (produit net du capital).
+des capitaux comptabilisés, desquels sont déduits les coûts de placement et de gestion des capitaux ainsi que de versement des rentes, et auxquels sont ajoutés les
+bénéfices de la liquidation des rentes de vieillesse en cours (produit net du capital).
 Art. 49e
 
 Processus de risque
@@ -1400,9 +1411,9 @@ Cas particuliers
 des recettes et des dépenses a été prévu, sont traités de manière séparée dans la
 comptabilité des processus correspondants; ils ne sont pas pris en compte dans le
 calcul des composantes au sens des art. 49d à 49f.
-2 Les contrats d’assurance, pour lesquels un transfert du risque de placement des ca-
+2 Les contrats d’assurance, pour lesquels un transfert du risque de placement des
 
-pitaux au preneur d’assurance a été convenu («Separate Account» ou «Fonds cantonnés»), ne sont pas pris en compte dans le calcul de la composante épargne au sens
+capitaux au preneur d’assurance a été convenu («Separate Account» ou «Fonds cantonnés»), ne sont pas pris en compte dans le calcul de la composante épargne au sens
 de l’art. 49d.
 3 Les contrats de type purement stop-loss (en excédent de pertes) ne sont pas pris en
 
@@ -1426,9 +1437,9 @@ d’assurance.
 
 b.
 
-90 pour cent des résultats au profit des preneurs d’assurance et 10 pour cent
-au profit de l’institution d’assurance. Est à comprendre sous la notion de résultat le solde total positif selon l’art. 49j, al. 1, sous déduction de la constitution de provisions conformément au plan d’exploitation selon l’art. 49j,
-al. 1, let. a.
+90 pour cent des résultats au profit des preneurs d’assurance et 10 % au profit de l’institution d’assurance. Est à comprendre sous la notion de résultat le
+solde total positif selon l’art. 49j, al. 1, sous déduction de la constitution de
+provisions conformément au plan d’exploitation selon l’art. 49j, al. 1, let. a.
 
 3 Au cas où une institution d’assurance se trouve dans une situation particulière, elle
 
@@ -1467,7 +1478,8 @@ b.
 
 composante risque: pour les charges en relation avec les prestations d’assurance, en particulier pour la constitution des provisions mathématiques de
 nouvelles rentes d’invalidité et de survivants, pour la liquidation des rentes
-d’invalidité et de survivants en cours, de même que pour le traitement des sinistres;
+d’invalidité et de survivants en cours, de même que pour le traitement des
+sinistres;
 
 c.
 
@@ -1478,10 +1490,9 @@ Art. 49j
 
 Procédure en cas de solde total positif
 
-1 Le
+1 Le solde total positif après utilisation des composantes selon l’art. 49i sera, con-
 
-solde total positif après utilisation des composantes selon l’art. 49i sera,
-conformément au plan d’exploitation de l’institution d’assurance, affecté de la façon
+formément au plan d’exploitation de l’institution d’assurance, affecté de la façon
 suivante:
 a.
 
@@ -1498,8 +1509,7 @@ survivants,
 b.
 
 couverture des coûts d’un capital risque supplémentaire levé avec l’approbation de l’OFAP; celui-ci peut être employé d’une part pour satisfaire aux
-prescriptions du droit de la surveillance ou d’autre part dans l’intérêt des
-assurés pour l’amélioration des produits de placements de capitaux;
+prescriptions du droit de la surveillance ou d’autre part dans l’intérêt des assurés pour l’amélioration des produits de placements de capitaux;
 
 c.
 
@@ -1571,10 +1581,9 @@ deux tiers du fonds d’excédents au maximum.
 
 s’effectue selon la part aux provisions mathématiques, selon l’évolution des sinistres
 liés aux risques assurés et selon les frais d’administration occasionnés ainsi qu’en
-tenant compte de l’art. 68a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité33.
-3 Le DFF peut édicter des dispositions relatives:
+tenant compte de l’art. 68a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité35.
 
-33
+35
 
 RS 831.40
 
@@ -1583,6 +1592,8 @@ RS 831.40
 961.611
 
 Assurance privée
+
+3 Le DFF peut édicter des dispositions relatives:
 
 a.
 
@@ -1643,12 +1654,11 @@ l’exploitation de la branche 4.
 phrase, 29, al. 4, et 31, al. 3 sont applicables jusqu’au 31 décembre 2003, échéance
 du délai transitoire accordé aux institutions d’assurance soumises à la surveillance
 simplifiée par l’art. 53, al. 3, de la loi sur la surveillance des assurances.
-
 24
 
 Assurance-vie – O
 
-Art. 51a34
+Art. 51a36
 
 961.611
 
@@ -1678,10 +1688,10 @@ sûreté des autres assurances sur la vie.
 4 Les informations prévues à l’art. 49a sont à communiquer pour la première fois en
 
 2006 pour l’exercice 2005.
-5 Les dispositions du chapitre 3, section 2, concernant le calcul, le transfert et la ré-
+5 Les dispositions du chapitre 3, section 2, concernant le calcul, le transfert et la
 
-partition de la participation aux excédents sont à appliquer dès le 1er janvier 2005 au
-vu de l’exercice 2004. L’OFAP peut autoriser des estimations.
+répartition de la participation aux excédents sont à appliquer dès le 1er janvier 2005
+au vu de l’exercice 2004. L’OFAP peut autoriser des estimations.
 6 Le plan relatif à la procédure de constitution du fonds d’excédents séparé pour la
 
 prévoyance professionnelle et le plan relatif au calcul de la participation aux excédents pour l’exercice 2004 sont à soumettre à l’OFAP pour approbation.
@@ -1691,16 +1701,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-Disposition finale de la modification du 26 novembre 200335
+Disposition finale de la modification du 26 novembre 200337
 L’autorité de surveillance peut, sur demande justifiée, accorder aux institutions
 d’assurance un délai de deux ans à compter de l’entrée en vigueur de la modification
 du 26 novembre 2003 relative à la marge de solvabilité et au fonds de garantie pour
 qu’elles s’adaptent aux nouvelles exigences (art. 4 à 9).
 
-34
-35
+36
+37
 
-Introduit par le ch. I de l'O du 24 mars 2004 (RO 2004 1615).
+Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1615).
 RO 2003 4991
 
 25
