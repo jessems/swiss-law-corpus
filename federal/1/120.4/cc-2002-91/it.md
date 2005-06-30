@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20020101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 19 dicembre 2001 (Stato 2 aprile 2002)
+del 19 dicembre 2001 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19, 21 e 30 della legge federale del 21 marzo 19971 sulle misure per
@@ -68,7 +68,7 @@ della popolazione e dello sport (DDPS) propone al Consiglio federale l’aggiorn
 
 RU 2002 377
 1
-RS 120.0
+RS 120
 2
 RS 172.010.1
 
@@ -78,18 +78,20 @@ RS 172.010.1
 
 Sicurezza della Confederazione
 
-5 La Cancelleria federale e i dipartimenti tengono, per i propri settori, elenchi dettagliati delle funzioni. Tali elenchi enumerano le singole funzioni soggette al controllo
+5 La Cancelleria federale e i dipartimenti tengono, per i propri settori, elenchi detta-
+
+gliati delle funzioni. Tali elenchi enumerano le singole funzioni soggette al controllo
 e informano in merito alla procedura di controllo e alla periodicità con la quale dette
 funzioni sono sottoposte al controllo. Questi elenchi dettagliati non sono pubblicati.
 Essi possono essere consultati dalle persone interessate e dalle autorità competenti.
-
 Art. 3
 
 Servizio specializzato per i controlli di sicurezza relativi alle persone
 
 Il servizio specializzato per i controlli di sicurezza relativi alle persone (servizio
-specializzato) in seno alla Divisione della protezione delle informazioni e delle opere del DDPS esegue i controlli di sicurezza in collaborazione con gli organi di sicurezza della Confederazione e dei Cantoni conformemente alla procedura di controllo
-definita nella presente ordinanza.
+specializzato) in seno alla Divisione della protezione delle informazioni e delle
+opere del DDPS esegue i controlli di sicurezza in collaborazione con gli organi di
+sicurezza della Confederazione e dei Cantoni conformemente alla procedura di controllo definita nella presente ordinanza.
 
 Capitolo 2: Modalità della procedura di controllo
 Sezione 1: Persone sottoposte al controllo
@@ -114,7 +116,8 @@ Art. 5
 
 Militari
 
-Nei confronti dei militari è eseguito un controllo di sicurezza se, in ragione della loro funzione, hanno accesso a informazioni, materiali o impianti classificati.
+Nei confronti dei militari è eseguito un controllo di sicurezza se, in ragione della
+loro funzione, hanno accesso a informazioni, materiali o impianti classificati.
 Art. 6
 
 Terzi
@@ -143,7 +146,8 @@ sono soggetti al controllo in virtù di convenzioni internazionali sulla protezi
 Impiegati dei Cantoni
 
 Nei confronti di impiegati dei Cantoni è eseguito un controllo di sicurezza su richiesta dell’autorità cantonale competente se la persona interessata assume una funzione
-nell’ambito della quale collabora direttamente a compiti della Confederazione secondo la LMSI.
+nell’ambito della quale collabora direttamente a compiti della Confederazione
+secondo la LMSI.
 
 Sezione 2: Procedura di controllo
 Art. 8
@@ -197,21 +201,24 @@ c.
 
 militari conformemente all’articolo 5 previsti per un perfezionamento a sottufficiale o a sottufficiale superiore dell’esercito svizzero;
 
-d.
-
-persone che hanno accesso a impianti militari che comprendono esclusivamente una zona protetta 2.
 3
 
 120.4
 
 Sicurezza della Confederazione
 
+d.
+
+persone che hanno accesso a impianti militari che comprendono esclusivamente una zona protetta 2.
+
 2 Nell’ambito dei controlli di sicurezza di base i dati sono rilevati conformemente
+
 all’articolo 20 capoverso 2 lettere a e d LMSI e la persona interessata è valutata in
 base a tali dati.
 3 Se una persona figura nei registri di cui all’articolo 20 capoverso 2 lettere a e d
 
-LMSI e per tale ragione il servizio specializzato intende emanare una decisione negativa o una decisione vincolata, esso avvia un controllo di sicurezza ampliato con
+LMSI e per tale ragione il servizio specializzato intende emanare una decisione
+negativa o una decisione vincolata, esso avvia un controllo di sicurezza ampliato con
 audizione conformemente all’articolo 12.
 Art. 11
 
@@ -265,29 +272,33 @@ militari conformemente all’articolo 5 previsti per una funzione di condotta o
 di stato maggiore nell’esercito svizzero a partire dal livello di capitano oppure come ufficiali specialisti o aiutanti di stato maggiore.
 
 2 Nell’ambito dei controlli di sicurezza ampliati i dati sono rilevati conformemente
-all’articolo 20 capoverso 2 lettere a-e LMSI e la persona interessata è valutata in base a tali dati.
-3 Se una persona figura nei registri di cui all’articolo 20 capoverso 2 lettere a-d
 
-LMSI e per tale ragione il servizio specializzato intende emanare una decisione negativa o una decisione vincolata, esso avvia un controllo di sicurezza ampliato con
+all’articolo 20 capoverso 2 lettere a–e LMSI e la persona interessata è valutata in
+base a tali dati.
+3 Se una persona figura nei registri di cui all’articolo 20 capoverso 2 lettere a–d
+
+LMSI e per tale ragione il servizio specializzato intende emanare una decisione
+negativa o una decisione vincolata, esso avvia un controllo di sicurezza ampliato con
 audizione conformemente all’articolo 12.
+
+4
+
+Controlli di sicurezza relativi alle persone
+
 Art. 12
+
+120.4
 
 Controllo di sicurezza ampliato con audizione
 
 1 È eseguito un controllo di sicurezza ampliato con audizione nei confronti di candi-
 
 dati a un posto federale e nei confronti di impiegati della Confederazione che:
-
-4
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 a.
 
-hanno conoscenza, in modo regolare e approfondito, dell’attività governativa o di importanti affari di politica di sicurezza e possono avere influsso
-sugli stessi;
+hanno conoscenza, in modo regolare e approfondito, dell’attività governativa
+o di importanti affari di politica di sicurezza e possono avere influsso sugli
+stessi;
 
 b.
 
@@ -295,9 +306,12 @@ hanno regolarmente accesso a segreti concernenti la sicurezza interna o
 esterna oppure a informazioni che, se svelate, potrebbero minacciare l’adempimento di compiti importanti della Confederazione.
 
 2 Nell’ambito dei controlli di sicurezza ampliati con audizione i dati sono rilevati
+
 conformemente all’articolo 20 capoverso 2 lettere a-f LMSI e la persona interessata
 è valutata in base a tali dati.
-3 In caso di avvio di un controllo di sicurezza ampliato con audizione, l’autorità richiedente presenta, oltre al modulo vero e proprio relativo ai controlli di sicurezza,
+3 In caso di avvio di un controllo di sicurezza ampliato con audizione, l’autorità
+
+richiedente presenta, oltre al modulo vero e proprio relativo ai controlli di sicurezza,
 anche il modulo «Dati personali».
 4 Le audizioni hanno luogo nella lingua materna della persona interrogata, sempre
 
@@ -323,7 +337,8 @@ svizzero per il tramite del Gruppo del personale dell’esercito;
 
 c.
 
-per i membri di formazioni cantonali dell’esercito e le reclute: l’amministrazione militare cantonale oppure i comandanti di truppa e di scuola dell’esercito svizzero per il tramite dell’amministrazione militare cantonale;
+per i membri di formazioni cantonali dell’esercito e le reclute: l’amministrazione militare cantonale oppure i comandanti di truppa e di scuola
+dell’esercito svizzero per il tramite dell’amministrazione militare cantonale;
 
 d.
 
@@ -341,24 +356,25 @@ Utilizzazione dei moduli relativi ai controlli di sicurezza
 
 ziona i possibili rischi per la sicurezza inerenti alla funzione o all’adempimento del
 mandato nonché il pertinente livello di controllo conformemente all’articolo 9. Essa
-invia alla persona da controllare il modulo, unitamente al promemoria concernente i
-controlli di sicurezza e, eventualmente, al modulo «Dati personali».
-
 5
 
 120.4
 
 Sicurezza della Confederazione
 
+invia alla persona da controllare il modulo, unitamente al promemoria concernente i
+controlli di sicurezza e, eventualmente, al modulo «Dati personali».
 2 Se acconsente all’esecuzione del controllo di sicurezza, la persona da controllare
+
 rinvia all’autorità richiedente i moduli datati e firmati. Nel caso di terzi, il rinvio dei
 moduli all’autorità richiedente ha luogo per il tramite del datore di lavoro.
 3 L’autorità richiedente incarica il servizio specializzato di procedere al controllo di
 
 sicurezza trasmettendogli il modulo relativo ai controlli di sicurezza sotto forma
 cartacea oppure per mezzo del sistema elettronico di cui all’articolo 18.
-4 Nel caso di terzi che partecipano a progetti militari classificati, il controllo di sicurezza è avviato per il tramite del servizio del DDPS competente in materia di sicurezza industriale.
+4 Nel caso di terzi che partecipano a progetti militari classificati, il controllo di sicu-
 
+rezza è avviato per il tramite del servizio del DDPS competente in materia di sicurezza industriale.
 Art. 15
 
 Autorizzazioni
@@ -373,9 +389,12 @@ b.
 
 acconsente che i dati del modulo «Dati personali» siano utilizzati per il controllo di sicurezza.
 
-2 L’autorizzazione per l’interrogazione di terze persone ai sensi dell’articolo 20 capoverso 2 lettera e LMSI è richiesta alle persone interessate singolarmente per
+2 L’autorizzazione per l’interrogazione di terze persone ai sensi dell’articolo 20
+
+capoverso 2 lettera e LMSI è richiesta alle persone interessate singolarmente per
 ognuna delle persone da interrogare.
 3 L’autorizzazione per la raccolta dei dati è valevole sei mesi e può essere revocata
+
 in qualsiasi momento per scritto dalla persona interessata.
 4 Se la raccolta dei dati non può essere conclusa entro sei mesi, il servizio specializ-
 
@@ -384,24 +403,26 @@ Art. 16
 
 Interruzione del controllo di sicurezza
 
-1 Se la persona da controllare ritira la candidatura nel corso della procedura di controllo
+1 Se la persona da controllare ritira la candidatura nel corso della procedura di control-
 
-o, per un altro motivo, non entra più in considerazione per la funzione, i nuovi compiti
-o il mandato, l’autorità richiedente ne informa per scritto il servizio specializzato.
-2 Il servizio specializzato interrompe il controllo di sicurezza e distrugge la documentazione esistente nonché i dati registrati elettronicamente.
+lo o, per un altro motivo, non entra più in considerazione per la funzione, i nuovi
+compiti o il mandato, l’autorità richiedente ne informa per scritto il servizio specializzato.
+2 Il servizio specializzato interrompe il controllo di sicurezza e distrugge la docu-
 
+mentazione esistente nonché i dati registrati elettronicamente.
 Art. 17
 
 Raccolta dei dati
 
-1 Per l’adempimento dei suoi compiti il servizio specializzato ha direttamente ac-
+1 Per l’adempimento dei suoi compiti il servizio specializzato ha direttamente acces-
 
-cesso mediante una procedura di richiamo, nella misura stabilita dalle pertinenti ordinanze concernenti i registri, ai registri e alle banche dati seguenti:
-
-4
-5
+so mediante una procedura di richiamo, nella misura stabilita dalle pertinenti ordinanze concernenti i registri, ai registri e alle banche dati seguenti:
 
 6
+
+Controlli di sicurezza relativi alle persone
+
+120.4
 
 a.
 
@@ -410,13 +431,6 @@ al casellario giudiziale informatizzato (VOSTRA)4;
 b.
 
 al sistema informatizzato di ricerca (RIPOL)5;
-
-Cfr. RS 331
-Cfr. RS 172.213.61
-
-Controlli di sicurezza relativi alle persone
-
-120.4
 
 c.
 
@@ -428,10 +442,9 @@ d.
 al sistema informatizzato di gestione e indice informatizzato delle persone e
 dei fascicoli (IPAS)7.
 
-2 Per rilevare ulteriori dati ai quali non ha il diritto di accedere direttamente, il servi-
-
-zio specializzato può farne richiesta per il tramite degli organi di sicurezza della
+2 Per rilevare ulteriori dati ai quali non ha il diritto di accedere direttamente, il servizio specializzato può farne richiesta per il tramite degli organi di sicurezza della
 Confederazione oppure alle pertinenti autorità cantonali.
+
 Art. 18
 
 Sistema elettronico di gestione e consultazione dei dati
@@ -440,7 +453,6 @@ Sistema elettronico di gestione e consultazione dei dati
 
 all’articolo 17, il servizio specializzato impiega un sistema informatizzato per i controlli di sicurezza relativi alle persone (SIBAD).
 2 Sempreché ciò sia previsto da un norma cantonale, il servizio specializzato può
-
 eseguire anche la consultazione automatizzata dei pertinenti registri e delle pertinenti banche dati cantonali.
 3 Il servizio specializzato può autorizzare autorità richiedenti in Svizzera e rappre-
 
@@ -449,9 +461,9 @@ persone controllate, per registrare e inizializzare elettronicamente dati destin
 controllo di sicurezza nonché per ricevere le decisioni del servizio specializzato. Le
 autorità richiedenti hanno accesso unicamente ai dati di base delle persone controllate del proprio settore. La consultazione di valutazioni negative o di valutazioni
 vincolate è riservata esclusivamente al servizio specializzato.
-4 Il servizio specializzato può trasmettere le sue decisioni alle autorità di cui al ca-
+4 Il servizio specializzato può trasmettere le sue decisioni alle autorità di cui al
 
-poverso 3 per via elettronica.
+capoverso 3 per via elettronica.
 Art. 19
 
 Ripetizione del controllo di sicurezza
@@ -460,7 +472,7 @@ Ripetizione del controllo di sicurezza
 
 a.
 
-nei confronti delle persone di cui all’articolo 11 capoverso 1 lettere a-e;
+nei confronti delle persone di cui all’articolo 11 capoverso 1 lettere a–e;
 
 b.
 
@@ -473,11 +485,13 @@ gliato delle funzioni le singole funzioni per le quali è necessario ripetere pe
 
 nuovi rischi, segnatamente prima di una promozione militare, prima dell’assunzione
 di nuovi compiti nonché per quanto concerne il personale destinato a un impiego
-all’estero, essa può avviare una ripetizione del controllo presso il servizio specializzato prima della scadenza del termine di cui al capoverso 1.
-
+4
+5
 6
 7
 
+Cfr. RS 331
+Cfr. RS 172.213.61
 Cfr. RS 120.3
 Cfr. RS 361.2
 
@@ -487,10 +501,14 @@ Cfr. RS 361.2
 
 Sicurezza della Confederazione
 
+all’estero, essa può avviare una ripetizione del controllo presso il servizio specializzato prima della scadenza del termine di cui al capoverso 1.
 4 Per quanto concerne la frequenza della ripetizione dei controlli di sicurezza, il
+
 DFAE può emanare, d’intesa con il DDPS, disposizioni derogatorie per il proprio
 personale obbligato a trasferirsi e impiegato all’estero.
-5 Nei confronti di persone che hanno accesso a informazioni militari estere classificate, il controllo di sicurezza è ripetuto conformemente alla frequenza stabilita nella
+5 Nei confronti di persone che hanno accesso a informazioni militari estere classifi-
+
+cate, il controllo di sicurezza è ripetuto conformemente alla frequenza stabilita nella
 pertinente convenzione internazionale, al più tardi però dopo cinque anni.
 6 L’autorità richiedente è responsabile dell’avvio della ripetizione del controllo.
 7 La procedura per la ripetizione dei controlli di sicurezza corrisponde di regola a
@@ -512,7 +530,8 @@ degli accertamenti.
 
 trollo presso il servizio specializzato; sono fatti salvi l’articolo 9 della legge federale
 del 19 giugno 19928 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
-legge federale del 20 dicembre 19689 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla persona interessata.
+legge federale del 20 dicembre 19689 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
+persona interessata.
 3 La persona interessata può chiedere al servizio specializzato di procedere:
 
 a.
@@ -522,7 +541,8 @@ alla rettifica o alla distruzione dei dati inesatti o superati;
 b.
 
 alla distruzione immediata dei dati che non corrispondono allo scopo del
-trattamento o il cui trattamento è illecito per altri motivi (supposizioni o meri sospetti);
+trattamento o il cui trattamento è illecito per altri motivi (supposizioni o meri
+sospetti);
 
 c.
 
@@ -535,14 +555,11 @@ Decisione
 1 Di regola il servizio specializzato emette una decisione in merito all’esito del con-
 
 trollo entro tre mesi dal ricevimento della richiesta di controllo. Può essere emanata:
-a.
 
 8
 9
 
 8
-
-una decisione sui rischi positiva: il servizio specializzato ritiene che la persona interessata non rappresenti un rischio per la sicurezza;
 
 RS 235.1
 RS 172.021
@@ -551,13 +568,20 @@ Controlli di sicurezza relativi alle persone
 
 120.4
 
+a.
+
+una decisione sui rischi positiva: il servizio specializzato ritiene che la
+persona interessata non rappresenti un rischio per la sicurezza;
+
 b.
 
-una decisione sui rischi vincolata: il servizio specializzato ritiene che la persona interessata rappresenti un rischio per la sicurezza con riserva;
+una decisione sui rischi vincolata: il servizio specializzato ritiene che la
+persona interessata rappresenti un rischio per la sicurezza con riserva;
 
 c.
 
-una decisione sui rischi negativa: il servizio specializzato ritiene che la persona interessata rappresenti un rischio per la sicurezza;
+una decisione sui rischi negativa: il servizio specializzato ritiene che la
+persona interessata rappresenti un rischio per la sicurezza;
 
 d.
 
@@ -600,8 +624,7 @@ decisione sui rischi negativa o una decisione sui rischi vincolata:
 1. per i membri degli stati maggiori del Consiglio federale, dello stato
 maggiore dell’esercito o delle truppe d’armata (compresa la riserva di
 personale): il capo dello Stato maggiore generale,
-2. per i militari incorporati in altri stati maggiori o in altre unità: il comandante competente del corpo d’armata e il comandante delle Forze
-aeree,
+2. per i militari incorporati in altri stati maggiori o in altre unità: il comandante competente del corpo d’armata e il comandante delle Forze aeree,
 3. per i militari in addestramento presso scuole: il direttore/l’ispettore
 delle truppe da combattimento, delle truppe di supporto o delle truppe
 della logistica nonché il direttore/capo dell’istruzione delle Forze aeree;
@@ -610,6 +633,12 @@ d.
 
 per terzi che partecipano a progetti militari classificati: il servizio del DDPS
 competente in materia di sicurezza industriale;
+
+9
+
+120.4
+
+Sicurezza della Confederazione
 
 e.
 
@@ -620,29 +649,30 @@ f.
 
 per gli impiegati dei Cantoni: l’autorità competente designata dal Cantone.
 
-9
-
-120.4
-
 Art. 24
-
-Sicurezza della Confederazione
 
 Conseguenze della decisione
 
 1 L’istanza decisionale non è vincolata alla decisione del servizio specializzato.
 2 Dopo il ricevimento della decisione del servizio specializzato, l’istanza decisionale
+
 notifica la propria decisione alla persona controllata. Nel caso di terzi, essa comunica tale decisione anche al datore di lavoro.
 3 L’istanza decisionale informa per scritto il servizio specializzato entro 30 giorni
-dal ricevimento della decisione di quest’ultimo se ha preso una decisione che si discosta dalla decisione del servizio specializzato. In caso contrario il servizio specializzato indica nel SIBAD che la decisione finale è stata emanata secondo il tenore
+
+dal ricevimento della decisione di quest’ultimo se ha preso una decisione che si
+discosta dalla decisione del servizio specializzato. In caso contrario il servizio specializzato indica nel SIBAD che la decisione finale è stata emanata secondo il tenore
 della sua decisione.
 4 Se, nell’ambito di un controllo relativo a un militare, l’istanza decisionale aderisce
+
 alla decisione sui rischi positiva del servizio specializzato, la decisione finale non è
 più comunicata separatamente al militare. Le autorità militari competenti assicurano
 che la loro decisione sia immessa nel sistema di gestione del personale dell’esercito
 (PISA).
-5 L’istanza decisionale e, nel caso di terzi, anche l’impresa o l’organizzazione possono, con il consenso scritto della persona interessata, consultarne il fascicolo. Possono avere un colloquio con lei per chiarire le questioni in sospeso e farsi assistere
-dal servizio specializzato.
+5 L’istanza
+
+decisionale e, nel caso di terzi, anche l’impresa o l’organizzazione
+possono, con il consenso scritto della persona interessata, consultarne il fascicolo.
+Possono avere un colloquio con lei per chiarire le questioni in sospeso e farsi assistere dal servizio specializzato.
 
 Capitolo 4: Trattamento, utilizzazione e conservazione dei dati
 Art. 25
@@ -651,46 +681,44 @@ Trattamento dei dati
 
 1 Il servizio specializzato fa distruggere immediatamente i dati basati su supposi-
 
-zioni o meri sospetti, quelli che non corrispondono allo scopo del trattamento o il
-cui trattamento è illecito per altri motivi.
+zioni o meri sospetti, quelli che non corrispondono allo scopo del trattamento o il cui
+trattamento è illecito per altri motivi.
 2 Esso fa rettificare immediatamente i dati inesatti o superati.
 
 Art. 26
 
 Utilizzazione dei dati
 
-1 Il fascicolo relativo al controllo di sicurezza non può essere utilizzato per scopi di-
+1 Il fascicolo relativo al controllo di sicurezza non può essere utilizzato per scopi
 
-versi da quello definito nell’articolo 17; è fatta salva l’utilizzazione nell’ambito di
+diversi da quello definito nell’articolo 17; è fatta salva l’utilizzazione nell’ambito di
 un procedimento penale federale contro la persona interessata.
-2 Su comunicazione scritta dell’autorità richiedente, il servizio
+2 Su comunicazione scritta dell’autorità richiedente, il servizio specializzato trasmet-
 
-specializzato trasmette all’Archivio federale i fascicoli relativi ai controlli di sicurezza concernenti
-persone la cui candidatura non è stata ritenuta. I fascicoli che l’Archivio federale ha
+te all’Archivio federale i fascicoli relativi ai controlli di sicurezza concernenti persone la cui candidatura non è stata ritenuta. I fascicoli che l’Archivio federale ha
 definito privi di valore archivistico sono distrutti.
+
+10
+
+Controlli di sicurezza relativi alle persone
+
 Art. 27
+
+120.4
 
 Conservazione dei fascicoli relativi ai controlli
 
 1 Il servizio specializzato conserva i fascicoli relativi ai controlli fino a quando la
 
 persona interessata occupa il posto o esercita la funzione o collabora all’esecuzione
-
-10
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 del mandato, ma non oltre dieci anni. In seguito il servizio specializzato trasmette i
 fascicoli relativi ai controlli di sicurezza all’Archivio federale.
 2 Se prima della scadenza di questo termine l’autorità richiedente informa per scritto
-
 il servizio specializzato che la persona interessata non esercita più la funzione o non
 collabora più all’esecuzione del mandato, il servizio specializzato trasmette i fascicoli relativi ai controlli di sicurezza all’Archivio federale.
-3 I fascicoli che l’Archivio federale ha definito privi di valore archivistico sono di-
+3 I fascicoli che l’Archivio federale ha definito privi di valore archivistico sono
 
-strutti.
+distrutti.
 
 Capitolo 5: Disposizioni finali
 Art. 28
@@ -711,14 +739,13 @@ presente ordinanza.
 
 funzione che secondo il diritto anteriore non era soggetta al controllo di sicurezza,
 ma che figura ora nell’elenco di cui all’articolo 2, sono sottoposte al controllo se
-l’autorità richiedente ha motivo di presumere che potrebbero sorgere nuovi rischi
-per la sicurezza.
-3 Nel caso delle persone di cui al capoverso 2, l’autorità richiedente avvia un con-
-
-trollo di sicurezza al più tardi cinque anni dopo l’entrata in vigore della presente ordinanza.
+l’autorità richiedente ha motivo di presumere che potrebbero sorgere nuovi rischi per
+la sicurezza.
+3 Nel caso delle persone di cui al capoverso 2, l’autorità richiedente avvia un controllo di sicurezza al più tardi cinque anni dopo l’entrata in vigore della presente
+ordinanza.
 4 Le procedure di controllo avviate prima del 31 dicembre 2001 sono rette dal diritto
-
 previgente.
+
 Art. 30
 
 Entrata in vigore
@@ -741,7 +768,9 @@ Allegato 111
 Funzioni dell’Amministrazione federale per le quali è necessario
 il controllo di sicurezza relativo alle persone12
 (Stato: settembre 2001)
-1. Funzioni generali integrate nei Dipartimenti e nella Cancelleria federale
+
+1. Funzioni generali integrate nei Dipartimenti e nella Cancelleria
+federale
 Funzioni
 Segretari generali nonché loro supplenti, vicecancelliere e vicecancelliera
 Collaboratori personali dei capi dei Dipartimenti e del/della cancelliere/cancelliera
@@ -786,18 +815,8 @@ Ufficio federale di statistica
 
 Ufficio federale delle assicurazioni sociali
 
-–
-
-Ufficio federale dell’assicurazione militare
-
-–
-
-Aggruppamento per la scienza e la ricerca
-
-–
-
-Politecnici federali e Consiglio dei Politecnici federali
-RU 2002 477
+RU 2002 477. Aggiornato dal n. 1 dell’all. all’O del 27 apr. 2005, in vigore dal
+1° lug. 2005 (RU 2005 2885).
 Giusta l’art. 2 cpv. 5 OCSP la Cancelleria federale e i dipartimenti tengono, per i propri
 settori, elenchi dettagliati delle funzioni. Tali elenchi enumerano le singole funzioni
 soggette al controllo e informano in merito alla procedura di controllo e alla periodicità
@@ -805,7 +824,18 @@ con la quale dette funzioni sono sottoposte al controllo.
 
 Controlli di sicurezza relativi alle persone
 
+13
+14
+
 120.4
+
+–
+
+Segreteria di Stato per l’educazione e la ricerca13
+
+–
+
+Politecnici federali e Consiglio dei Politecnici federali
 
 –
 
@@ -816,7 +846,7 @@ comparato; Istituto federale della proprietà intellettuale
 
 –
 
-Ufficio federale dell’educazione e della scienza
+...14
 
 –
 
@@ -878,6 +908,12 @@ Ufficio federale dell’ambiente, delle foreste e del paesaggio
 
 Ufficio federale dello sviluppo territoriale
 
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Senza oggetto a seguito della fusione della Segreteria di Stato dell’Aggruppamento per la
+scienza e la ricerca e dell’Ufficio federale dell’educazione e della scienza in Segreteria di
+Stato per l’educazione e la ricerca.
+
 13
 
 120.4
@@ -901,26 +937,27 @@ Nessuna funzione supplementare
 DFGP
 
 SG
-SG DFGP - Ispettorato &
+
+SG DFGP – Ispettorato &
 compiti speciali
-SG DFGP - Ispettorato &
+SG DFGP – Ispettorato &
 compiti speciali
-SG DFGP - Ispettorato &
+SG DFGP – Ispettorato &
 compiti speciali
-SG DFGP - Risorse
+SG DFGP – Risorse
 SG DFGP
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
-SG DFGP - ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
+SG DFGP – ICS
 
 Capo
 Capo supplente
@@ -946,6 +983,7 @@ dello stato maggiore del personale
 
 UFP
 UFP Stato maggiore di direzione Capo di stato maggiore
+
 14
 
 120.4
@@ -983,7 +1021,8 @@ UFP PGF
 UFP PGF
 UFP PGF
 UFP PGF Assistenza
-nell’applicazione informatica POLSYS
+nell’applicazione informatica
+POLSYS
 UFP PGF Servizio di controllo
 UFP PGF Servizio di controllo
 UFP SFS
@@ -1018,7 +1057,8 @@ Sostituti dei capi dei commissariati
 Inquirenti inchieste preliminari + inquirenti
 Collaboratori specialisti scientifici,
 giuridici e di polizia
-Coordinatori con funzione di desk officer e coordinatori tra i Paesi
+Coordinatori con funzione di desk
+officer e coordinatori tra i Paesi
 Ufficiali di collegamento tra i Paesi,
 Interpol, Europol
 Capi intervento, commissari
@@ -1048,8 +1088,7 @@ protezione
 UFP SFS Organizzazione di
 protezione
 UFP SFS Organizzazione di
-protezione durante le
-sessioni
+protezione durante le sessioni
 UFP SFS
 UFP SAP
 UFP SAP
@@ -1075,7 +1114,8 @@ UFG Divisione dell’assistenza
 giudiziaria internazionale
 UFG Divisione dell’assistenza
 giudiziaria internazionale
-
+UFG Divisione dell’assistenza
+giudiziaria internazionale
 16
 
 Funzione
@@ -1100,7 +1140,8 @@ Sostituti dei capisezione, dei capi dei
 commissariati e dei capi degli Uffici
 centrali
 Commissari
-Collaboratori scientifici, tecnici, giuridici e di polizia
+Collaboratori scientifici, tecnici,
+giuridici e di polizia
 Capodivisione
 Sostituto del capodivisione
 Capisezione
@@ -1115,6 +1156,7 @@ Capo
 Capo supplente
 Capodivisione
 Sostituto del capodivisione
+Capisezione
 
 120.4
 
@@ -1128,8 +1170,6 @@ UFG Divisione dell’assistenza
 giudiziaria internazionale
 UFG Divisione dell’assistenza
 giudiziaria internazionale
-UFG Divisione dell’assistenza
-giudiziaria internazionale
 MPC
 MPC
 MPC
@@ -1141,11 +1181,11 @@ MPC Servizio giuridico
 MPC Servizio giuridico
 MPC
 MPC Assistenza giudiziaria &
-collaborazione internazionale / intercantonale
+collaborazione internazionale/intercantonale
 MPC Assistenza giudiziaria &
-collaborazione internazionale / intercantonale
+collaborazione internazionale/intercantonale
 MPC Assistenza giudiziaria &
-collaborazione internazionale / intercantonale
+collaborazione internazionale/intercantonale
 MPC Servizio di stato maggiore
 MPC Servizio di stato maggiore
 MPC Servizio di stato maggiore
@@ -1161,7 +1201,6 @@ MPC
 
 Funzione
 
-Capisezione
 Sostituti dei capisezione
 Collaboratori specialisti (giuristi)
 Impiegati specialisti
@@ -1185,8 +1224,8 @@ Capo supplente
 Collaboratori specialisti
 Capo
 Esperti finanziari
-Attuario / verbalista del capo Esecuzione dell’assistenza giudiziaria
-Attuari / verbalisti dei procuratori
+Attuario/verbalista del capo Esecuzione dell’assistenza giudiziaria
+Attuari/verbalisti dei procuratori
 pubblici della Confederazione
 Segretario/a di direzione
 Addetto stampa
@@ -1219,10 +1258,12 @@ Collaboratori dell’ispettorato
 Informatico del Dipartimento
 Capo
 Collaboratori
-Ufficio per l’analisi della situa- Capo
-zione e l’identificazione tempe- Collaboratori dell’Ufficio per l’analisi
-stiva
+Ufficio per l’analisi della
+Capo
+situazione e l’identificazione
+Collaboratori dell’Ufficio per l’analisi
 della situazione e l’identificazione
+tempestiva
 tempestiva
 Servizio informazioni strategico Capo
 Collaboratori del Servizio informazioni strategico
@@ -1232,31 +1273,32 @@ Collaboratori
 Ufficio dell’uditore in capo
 Collaboratori
 Ufficio federale della protezione Collaboratori
-civile
+della popolazione15
 – Stato
 maggiore
 generale
 (SMG)
 Stato maggiore del capo dello
-Collaboratori personali di stato magStato maggiore generale (CSMG) giore
+Collaboratori personali di stato
+Stato maggiore generale (CSMG) maggiore
 Informazione
 Controlling dell’esercito
 Ispettorato delle finanze
 Stato maggiore di condotta del CSMG
 Divisione della protezione delle Collaboratori
-informazioni e delle opere
-(DPIO)
-Collaboratori
+informazioni e delle opere (DPIO)
 Stato maggiore di condotta del
+Collaboratori
 CSMG
 Ufficio degli addetti alla difesa Collaboratori
 Addetti alla difesa
-Servizi centrali
-Assistente
-Servizio giuridico
-Informatica
-Servizio informazioni militare
+
+15
+
 18
+
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 120.4
 
@@ -1264,31 +1306,24 @@ Controlli di sicurezza relativi alle persone
 
 Dipartimento Unità organizzativa
 
-Gruppo della dottrina e
-dell’istruzione operativa (Grdio)
-Gruppo per il promovimento
-della pace e la cooperazione in
-materia di sicurezza (Grppcs)
-Gruppo dell’aiuto alla condotta
-(Grac)
-
-Gruppo della logistica (Grlog)
-
-Gruppo operazioni (Grop)
-
-Gruppo del personale
-dell’esercito (GrpEs)
-
-Gruppo della pianificazione
-(Grpian)
-
-Gruppo della sanità (Grsan)
+Servizi centrali
 
 Funzione
 
+Assistente
+Servizio giuridico
+Informatica
+Servizio informazioni militare
 Collaboratori
+
+Gruppo della dottrina e
+dell’istruzione operativa (Grdio)
+Gruppo per il promovimento
 Collaboratori
-Dottrina e coordinamento dei progetti
+della pace e la cooperazione in
+materia di sicurezza (Grppcs)
+Gruppo dell’aiuto alla condotta Dottrina e coordinamento dei progetti
+(Grac)
 Cdo br trm 41
 Servizio delle trasmissioni coordinate
 della difesa integrata e infrastrutture di
@@ -1298,21 +1333,27 @@ Divisione della telematica delle Grandi
 Unità
 Divisione della guerra elettronica
 Divisione del servizio del comando
+Gruppo della logistica (Grlog)
 Stato maggiore
 Divisione della logistica: concezione e
 condotta
-Divisione della circolazione e dei trasporti
+Divisione della circolazione e dei
+trasporti
+Gruppo operazioni (Grop)
 Stato maggiore
 Divisione della condotta e
 dell’impiego
 Divisione della mobilitazione
 Comando della sicurezza militare
-Reclutamento
+Gruppo del personale dell’esercito Reclutamento
+(GrpEs)
 Divisione dell’esercizio
 Divisione delle scuole/dei corsi e degli
 affari relativi agli ufficiali
 Divisione delle truppe
+Gruppo della pianificazione
 Stato maggiore
+(Grpian)
 Sezione della pianificazione generale
 Divisione della pianificazione degli
 studi prospettivi
@@ -1321,11 +1362,7 @@ dell’esercito
 Divisione della pianificazione
 dell’armamento
 Divisione degli immobili militari
-Stato maggiore
-Divisione della condotta e dei servizi
-coordinati
-Divisione dei servizi medici
-Divisione della farmacia dell’esercito
+
 19
 
 120.4
@@ -1334,7 +1371,15 @@ Sicurezza della Confederazione
 
 Dipartimento Unità organizzativa
 
+Gruppo della sanità (Grsan)
+
 Funzione
+
+Stato maggiore
+Divisione della condotta e dei servizi
+coordinati
+Divisione dei servizi medici
+Divisione della farmacia dell’esercito
 
 – Forze
 terrestri
@@ -1348,7 +1393,8 @@ Collaboratori di stato maggiore
 Servizi centrali
 Capo e collaboratori addetti
 all’informatica
-Capo e collaboratori del Servizio giuridico
+Capo e collaboratori del Servizio
+giuridico
 Capo e collaboratori della pianificazione interna e del controlling
 Capo e collaboratori del Servizio di
 traduzione
@@ -1358,15 +1404,17 @@ dell’UFIFT
 Servizi centrali
 Esercizio e manutenzione
 Infrastruttura e ambiente
-Materiale dell’esercito e beni di sostegno
+Materiale dell’esercito e beni di
+sostegno
 Rifornimento
 Esercizio A e infrastruttura
 Esercizio B e materiale dell’esercito
 Esercizio C e infrastruttura
 Gruppo del personale insegnante Uff e suff istruttori
 (Grpins)
-Corpo della guardia delle fortifi- Membri del CGF
-cazioni (CGF)
+Corpo della guardia delle
+Membri del CGF
+fortificazioni (CGF)
 Ufficio federale delle truppe
 Divisione del coordinamento e della
 di combattimento (UFTC)
@@ -1379,10 +1427,6 @@ Divisione delle truppe meccanizzate e
 leggere
 Divisione delle procedure d’impiego
 Gestione dell’istruzione
-Equipaggiamento e realizzazione
-Segretariato del direttore
-Centro d’istruzione per il combattimento in montagna
-
 20
 
 120.4
@@ -1404,6 +1448,9 @@ aeree
 
 Funzione
 
+Equipaggiamento e realizzazione
+Segretariato del direttore
+Centro d’istruzione per il combattimento in montagna
 Stato maggiore
 Divisione del coordinamento e della
 gestione
@@ -1448,12 +1495,6 @@ d’intervento dell’esercito
 Cdo br aerod 32
 Cdo br DCA 33
 Cdo br infm 34
-Ufficio federale dell’istruzione Ufficiale superiore addetto
-delle Forze aeree (UFIFA)
-Assistenti
-Servizio del personale insegnante
-Sezione del supporto all’istruzione
-
 21
 
 120.4
@@ -1462,15 +1503,23 @@ Sicurezza della Confederazione
 
 Dipartimento Unità organizzativa
 
+Ufficio federale dell’istruzione
+delle Forze aeree (UFIFA)
+
 Ufficio federale degli esercizi
 delle Forze aeree (UFEFA)
 
 Funzione
 
+Ufficiale superiore addetto
+Assistenti
+Servizio del personale insegnante
+Sezione del supporto all’istruzione
 Capo dell’istruzione aeronautica
 Capo dell’istruzione degli aerodromi
 militari e dell’informatica
-Capo dell’istruzione della difesa contraerea
+Capo dell’istruzione della difesa
+contraerea
 Istituto di medicina aeronautica (IMA)
 Collaboratori
 
@@ -1481,12 +1530,16 @@ Amministrazione centrale
 
 Collaboratore della direzione;
 informazione e documentazione,
-infrastruttura, diritto/commercio, trasporti e dogana, finanze e controlling,
-tecnologia e qualità, gestione dell’informatica, gestione del materiale
-Ufficio federale dell’aeronautica Collaboratore della direzione; matemilitare e dei sistemi di condotta riale aeronautico; missili, difesa con(UFAMS)
-traerea, ricognitori telecomandati, simulatori;
-sistemi di trasmissione e d’informazione di condotta; sistemi di condotta
-e della guerra elettronica; elettronica e
+infrastruttura, diritto/commercio,
+trasporti e dogana, finanze e controlling, tecnologia e qualità, gestione
+dell’informatica, gestione del materiale
+Ufficio federale dell’aeronautica Collaboratore della direzione;
+militare e dei sistemi di condotta materiale aeronautico; missili, difesa
+(UFAMS)
+contraerea, ricognitori telecomandati,
+simulatori;
+sistemi di trasmissione e d’informazione di condotta; sistemi di condotta e
+della guerra elettronica; elettronica e
 optronica
 Ufficio federale dei sistemi
 Collaboratore della direzione;
@@ -1499,21 +1552,11 @@ munizioni
 Ufficio federale del materiale
 Collaboratore della direzione;
 dell’esercito e delle costruzioni equipaggiamento e materiale di prote(UFMC)
-zione ABC; veicoli, materiale del genio e di salvataggio; Labor Spiez; costruzioni per la difesa; costruzioni per
-l’istruzione e l’esercizio
-DFF
-SG
-Amministrazione federale delle
-dogane
-Ufficio federale delle
-costruzioni e della logistica
+zione ABC; veicoli, materiale del genio e di salvataggio; Labor Spiez;
+costruzioni per la difesa; costruzioni
+per l’istruzione e l’esercizio
 
 22
-
-Capo degli Affari speciali
-Capo del Corpo delle guardie di confine
-Collaboratore addetto
-all’acquisto/vendita di pubblicazioni
 
 120.4
 
@@ -1523,6 +1566,20 @@ Dipartimento Unità organizzativa
 
 Funzione
 
+DFF
+SG
+Amministrazione federale delle
+dogane
+
+Capo degli Affari speciali
+Capo del Corpo delle guardie di
+confine
+
+Ufficio federale delle
+costruzioni e della logistica
+
+Collaboratore addetto
+all’acquisto/vendita di pubblicazioni
 Collaboratore addetto ai microfilm
 Ufficio federale dell’informatica Collaboratore della direzione
 e della telecomunicazione
@@ -1560,15 +1617,10 @@ esportazioni/materiale bellico
 DATEC
 SG
 
-UFE
-
 Capo del Servizio per compiti speciali
 Collaboratori specialisti della centrale
 Collaboratori specialisti delle unità
 esterne
-Caposezione
-Sostituto del caposezione
-Funzionario scientifico
 
 23
 
@@ -1576,29 +1628,46 @@ Funzionario scientifico
 
 Sicurezza della Confederazione
 
-3. Servizi del Parlamento
-Segretario/a generale, segretario/a generale supplente e segretario/a del Consiglio
-degli Stati
-Collaboratori del segretariato della Commissione della gestione e della Delegazione
-delle Commissioni della gestione delle Camere federali
-Collaboratori del segretariato delle Commissioni delle finanze e della Delegazione
-delle finanze delle Camere federali
-Segretario/a e verbalista della Commissione della politica di sicurezza
-Collaboratori del Servizio dell’informatica e delle nuove tecnologie (INT).
-4. Funzioni per le quali sono necessari controlli di sicurezza sulla base di accordi
-internazionali
-Oltre che per le funzioni elencate sopra, sono necessari controlli di sicurezza anche
-per altre funzioni quando tali controlli sono previsti da convenzioni internazionali
-sulla protezione di segreti (cfr. art. 19 cpv. 1 lett. d LMSI) o da altri accordi internazionali. Ciò può essere il caso ad esempio quando la persona interessata deve poter
-accedere a informazioni straniere classificate o a zone militari vietate.
+Dipartimento Unità organizzativa
+
+UFE
 
 24
 
-120.4
+Funzione
+
+Caposezione
+Sostituto del caposezione
+Funzionario scientifico
 
 Controlli di sicurezza relativi alle persone
 
-Allegato 213
+120.4
+
+3. Servizi del Parlamento
+Segretario/a generale, segretario/a generale supplente e segretario/a del Consiglio
+degli Stati
+Collaboratori del segretariato delle Commissioni della gestione e della Delegazione
+delle Commissioni della gestione delle Camere federali
+Collaboratori del segretariato delle Commissioni delle finanze e della Delegazione
+delle finanze delle Camere federali
+Segretario/a e verbalista delle Commissioni della politica di sicurezza
+Collaboratori del Servizio dell’informatica e delle nuove tecnologie (INT).
+
+4. Funzioni per le quali sono necessari controlli di sicurezza sulla base
+di accordi internazionali
+Oltre che per le funzioni elencate sopra, sono necessari controlli di sicurezza anche
+per altre funzioni quando tali controlli sono previsti da convenzioni internazionali
+sulla protezione di segreti (cfr. art. 19 cpv. 1 lett. d LMSI) o da altri accordi internazionali. Ciò può essere il caso ad esempio quando la persona interessata deve
+poter accedere a informazioni straniere classificate o a zone militari vietate.
+
+25
+
+120.4
+
+Sicurezza della Confederazione
+
+Allegato 216
 (art. 2 cpv. 2)
 
 Funzioni dell’esercito per le quali è necessario il controllo
@@ -1632,11 +1701,12 @@ DPCF
 Tutte
 
 EM zo PM 1, Cp EM zo PM 1, Dét SSPM 10, Dét PM 11
-Tutte
 Stab MP Zo 2, Stabskp MP Zo 2, SDMP Det 20, MP Det 21
 Stab MP Zo 3, Stabskp MP Zo 3, SDMP Det 30,
 MP Det 31, 32, 33
 Stab MP Zo 4, Stabskp MP Zo 4, SDMP Det 40, MP Det 41
+
+Tutte
 
 3. Servizio militare delle ferrovie, Servizio della posta da campo (trp A)
 Formazioni
@@ -1651,15 +1721,15 @@ Cp P campo
 
 Suff segr P campo
 
-13
+16
+
+26
 
 RU 2002 477
 
-25
-
 120.4
 
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 4. Mobilitazione (trp A)
 Formazioni
@@ -1716,11 +1786,11 @@ L Flab Lwf Bttr I/16, II/16
 Tutti gli uff /
 suff sup
 
-26
+27
 
 120.4
 
-Controlli di sicurezza relativi alle persone
+Sicurezza della Confederazione
 
 Stab Kata Hi Rgt 1, Tech Kp Kata Hi Rgt 1
 EM bat ACC 1, cp EM ACC 1, cp sap ACC I/1,
@@ -1752,7 +1822,7 @@ Formazioni
 Funzioni
 
 SM UC
-Trib div 1–12
+Trib div 1–1217
 TMC, trib mil appello
 
 Tutte
@@ -1768,18 +1838,22 @@ Fo SM CA, div, br
 
 Tutte
 
+17
+
+28
+
+Attualmente: "TM 1-8"
+
+120.4
+
+Controlli di sicurezza relativi alle persone
+
 9. Trasmissioni
 Formazioni
 
 Funzioni
 
 Tutti i militari incorporati nelle truppe di trasmissione
-
-27
-
-120.4
-
-Sicurezza della Confederazione
 
 10. Servizio territoriale
 Formazioni
@@ -1830,6 +1904,12 @@ cp eser dei rgt fort
 
 Tutte
 
+29
+
+120.4
+
+Sicurezza della Confederazione
+
 13. Sostegno
 Formazioni
 
@@ -1840,12 +1920,6 @@ Cp carb
 Cp mun
 
 Tutte
-
-28
-
-120.4
-
-Controlli di sicurezza relativi alle persone
 
 13.1 Truppe del materiale
 Formazioni
@@ -1895,6 +1969,12 @@ Tutti gli uff/suff sup
 nonché sdt mis e suff
 mis
 
+30
+
+120.4
+
+Controlli di sicurezza relativi alle persone
+
 15. Riserva di personale art. 21a OOE/ art. 22 OOE-DDPS
 Formazioni
 
@@ -1903,12 +1983,6 @@ Funzioni
 Conformemente alle tabelle degli effettivi regolamentari della Uff ris pers SM GU
 riserva di personale o secondo l’organo che assegna il
 compito/che convoca
-
-29
-
-120.4
-
-Sicurezza della Confederazione
 
 16. Tutte le Armi, i servizi ausiliari, la riserva di personale e gli SM
 del Consiglio federale
@@ -1932,4 +2006,10 @@ Titolari di una funzione non figuranti in questo elenco e che ciononostante sono
 soggetti al controllo sulla base degli articoli 10 o 11 OCSP (conformemente al pertinente articolo)
 OCSP: art. 10b, 10d, 11b, 11c, 11d, 11e, 11f, 11g, 11h
 
-30
+31
+
+120.4
+
+32
+
+Sicurezza della Confederazione
