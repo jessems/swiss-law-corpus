@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20040101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur la protection de la population et sur la protection civile
 (LPPCi)
-du 4 octobre 2002 (Etat le 2 décembre 2003)
+du 4 octobre 2002 (Etat le 12 juillet 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 61 de la Constitution1,
@@ -82,8 +82,7 @@ fournir des soins médicaux à la population;
 
 d.
 
-les services techniques, chargés de faire fonctionner les infrastructures
-techniques, en particulier d’assurer l’approvisionnement en eau, en gaz et en
+les services techniques, chargés de faire fonctionner les infrastructures techniques, en particulier d’assurer l’approvisionnement en eau, en gaz et en
 électricité, l’élimination des déchets ainsi que la disponibilité des voies de
 communication et de la télématique;
 
@@ -118,9 +117,7 @@ coordonner les préparatifs et les interventions des organisations partenaires;
 
 e.
 
-garantir, en temps utile et en fonction de la situation, la disponibilité
-opérationnelle et le renforcement des ressources humaines et matérielles de
-la protection de la population dans la perspective de conflits armés.
+garantir, en temps utile et en fonction de la situation, la disponibilité opérationnelle et le renforcement des ressources humaines et matérielles de la protection de la population dans la perspective de conflits armés.
 
 Art. 5
 
@@ -1108,9 +1105,8 @@ Leurs décisions peuvent faire l’objet d’un recours devant l’organe fédé
 mages-intérêts et les actions récursoires liées à des prestations de service de protection civile organisées ou réalisées par la Confédération.
 3 L’organe fédéral dont relève la protection civile statue sur les prétentions pécuniai-
 
-res de la Confédération ou sur celles qui sont dirigées contre cette dernière
-lorsqu’elles sont fondées sur la législation en matière de protection civile et qu’elles
-ne concernent pas la responsabilité en cas de dommages.
+res de la Confédération ou sur celles qui sont dirigées contre cette dernière lorsqu’elles sont fondées sur la législation en matière de protection civile et qu’elles ne
+concernent pas la responsabilité en cas de dommages.
 4 Les décisions de l’organe fédéral dont relève la protection civile peuvent faire
 
 l’objet d’un recours devant la Commission fédérale de recours en matière de protection civile. Les décisions de cette commission peuvent faire l’objet d’un recours de
@@ -1139,11 +1135,10 @@ Infractions à la loi
 nellement:
 a.
 
-en tant que personne astreinte, n’a pas donné suite à une convocation, a
-quitté son service sans autorisation, n’a pas rejoint son lieu de service au
-terme d’une absence autorisée, n’a pas respecté les conditions liées à l’octroi
-d’un congé ou s’est soustrait de toute autre façon à l’obligation de servir
-dans la protection civile;
+en tant que personne astreinte, n’a pas donné suite à une convocation, a quitté son service sans autorisation, n’a pas rejoint son lieu de service au terme
+d’une absence autorisée, n’a pas respecté les conditions liées à l’octroi d’un
+congé ou s’est soustrait de toute autre façon à l’obligation de servir dans la
+protection civile;
 
 b.
 
@@ -1302,7 +1297,7 @@ Traitement de données
 fédéral dont relève la protection civile peut traiter les données personnelles concernant les personnes astreintes.
 2 Il a accès en ligne aux données du système d’information du personnel de l’armée
 
-(LF du 3 fév. 1995 sur l’armée et l'administration militaire12, art. 146, al. 3).
+(LF du 3 fév. 1995 sur l’armée et l’administration militaire12, art. 146, al. 3).
 Art. 73
 
 Communication de données
@@ -1312,9 +1307,9 @@ Communication de données
 dont relève la protection civile les données concernant les personnes astreintes dans
 la mesure où elles lui sont nécessaires pour exécuter les tâches qui lui incombent en
 vertu de la présente loi.
-2 Ils communiquent à l’Office fédéral de l’assurance militaire les données qui lui
+2 Ils communiquent à l’assurance militaire13 les données qui lui sont nécessaires
 
-sont nécessaires pour exécuter les tâches qui lui incombent en vertu de la LAM13.
+pour exécuter les tâches qui lui incombent en vertu de la LAM14.
 3 Sur demande et dans des cas particuliers, l’organe fédéral chargé des questions de
 
 protection civile peut communiquer aux services de la Confédération, des cantons et
@@ -1343,7 +1338,12 @@ tection civile.
 12
 13
 
+14
+
 RS 510.10
+Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
+la CNA de la gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005
+(RO 2005 2881 2883; FF 2004 2659).
 RS 833.1
 
 19
@@ -1359,11 +1359,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-la loi fédérale du 17 juin 1994 sur la protection civile14;
+la loi fédérale du 17 juin 1994 sur la protection civile15;
 
 2.
 
-la loi fédérale du 4 octobre 1963 sur les constructions de protection civile15.
+la loi fédérale du 4 octobre 1963 sur les constructions de protection civile16.
 
 Art. 77
 
@@ -1372,11 +1372,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 200416
+Date de l’entrée en vigueur: 1er janvier 200417
 
-14
 15
 16
+17
 
 20
 
