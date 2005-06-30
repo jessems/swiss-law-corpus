@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620"
 title: "Verordnung vom 8. September 1993 über die Direktversicherung mit Ausnahme der Lebensversicherung (Schadenversicherungsverordnung, SchVV)"
 short: "SchVV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20040101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Ausnahme der Lebensversicherung
 961.711
 
 (Schadenversicherungsverordnung, SchVV)
-vom 8. September 1993 (Stand am 22. Dezember 2003)
+vom 8. September 1993 (Stand am 21. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 31 Absatz 1 des Bundesgesetzes vom 20. März 19921
@@ -30,9 +30,12 @@ verordnet:
 1. Kapitel: Voraussetzungen des Geschäftsbetriebs
 1. Abschnitt: Umfang der Bewilligung
 Art. 1
-1 Das Eidgenössische Justiz- und Polizeidepartement (Departement) erteilt die
+1 Das
+
+Eidgenössische Justiz- und Polizeidepartement (Departement) erteilt die
 Bewilligung zum Geschäftsbetrieb für einen oder mehrere Versicherungszweige
 nach Anhang 1.
+
 2 Eine Versicherungseinrichtung, die zum Betrieb bestimmter Versicherungszweige
 
 ermächtigt ist, darf ohne besondere Bewilligung auch die zu einem anderen Zweig
@@ -52,13 +55,9 @@ durch den gleichen Vertrag gedeckt werden, der das Hauptrisiko deckt.
 3 Die den Versicherungszweigen 14, 15 und 17 zugerechneten Risiken dürfen jedoch
 
 nicht als zusätzliche Risiken anderer Versicherungszweige behandelt werden.
-4 Das dem Versicherungszweig 17 zugerechnete Risiko darf allerdings als zusätzli-
+4 Das dem Versicherungszweig 17 zugerechnete Risiko darf allerdings als zusätz-
 
-ches Risiko des Versicherungszweiges 18 angesehen werden, wenn die Bedingungen
-von Absatz 2 erfüllt sind.
-5 Der Versicherungszweig 17 darf auch als zusätzliches Risiko unter den Bedingun-
-
-gen von Absatz 2 angesehen werden, wenn er sich auf Streitigkeiten oder Ansprüche
+liches Risiko des Versicherungszweiges 18 angesehen werden, wenn die Bedingungen von Absatz 2 erfüllt sind.
 
 AS 1993 2620
 1
@@ -72,6 +71,9 @@ SR 961.01
 
 Privatversicherung
 
+5 Der Versicherungszweig 17 darf auch als zusätzliches Risiko unter den Bedingun-
+
+gen von Absatz 2 angesehen werden, wenn er sich auf Streitigkeiten oder Ansprüche
 bezieht, die aus dem Einsatz von Schiffen auf See entstehen oder mit diesem Einsatz
 verbunden sind.
 
@@ -124,9 +126,6 @@ ten und der verdienten Bruttoprämien.
 bestimmen, so kann ihre Zuweisung mit Zustimmung der Aufsichtsbehörde anhand
 statistischer Verfahren erfolgen. Die Prämien für die Versicherungszweige 11, 12
 und 13 werden in jedem Fall um 50 % erhöht.
-3 Der Prämienindex wird wie folgt ermittelt:
-
-a.
 
 3
 4
@@ -134,18 +133,23 @@ a.
 
 2
 
-Von der Summe der im Direktversicherungsgeschäft und im Rückversicherungsgeschäft im Laufe des letzten Geschäftsjahres eingenommenen BruttoSiehe auch UeB Änd. 26.11.2003 vor Anhang 1.
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
+Siehe auch UeB Änd. 26.11.2003 vor Anhang 1.
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
 
 Schadenversicherungsverordnung
 
 961.711
 
-prämien, einschliesslich Nebeneinnahmen, werden zuerst der Prämienstorno
+3 Der Prämienindex wird wie folgt ermittelt:
+
+a.
+
+Von der Summe der im Direktversicherungsgeschäft und im Rückversicherungsgeschäft im Laufe des letzten Geschäftsjahres eingenommenen Bruttoprämien, einschliesslich Nebeneinnahmen, werden zuerst der Prämienstorno
 und die direkt mit den Prämien überwälzten Steuern und Gebühren abgezogen.
+
 b.
 
 Zu diesem Betrag werden von den ersten 80 Millionen Franken 18 % und
@@ -156,7 +160,8 @@ c.
 
 Dieses Zwischenergebnis wird dann mit dem Quotienten der drei letzten
 Geschäftsjahre aus dem Betrag der Schäden multipliziert, die nach Abzug
-der rückversicherten Schäden zu Lasten der Versicherungseinrichtung gehen, und dem Bruttoschadenbetrag. Dieser Quotient muss mindestens 0,5
+der rückversicherten Schäden zu Lasten der Versicherungseinrichtung
+gehen, und dem Bruttoschadenbetrag. Dieser Quotient muss mindestens 0,5
 betragen.
 
 Art. 56
@@ -196,16 +201,19 @@ c.
 
 Dieses Zwischenergebnis wird dann mit dem Quotienten der drei letzten
 Geschäftsjahre aus dem Betrag der Schäden multipliziert, die nach Abzug
-der rückversicherten Schäden zu Lasten der Versicherungseinrichtung gehen, und dem Bruttoschadenbetrag. Dieser Quotient darf jedoch nicht niedriger als 0,5 sein.
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
 
 3
 
 961.711
-Art. 5a7
 
 Privatversicherung
+
+der rückversicherten Schäden zu Lasten der Versicherungseinrichtung
+gehen, und dem Bruttoschadenbetrag. Dieser Quotient darf jedoch nicht
+niedriger als 0,5 sein.
+Art. 5a7
 
 Fall, in dem die geforderte Solvabilitätsspanne niedriger
 als diejenige des vorherigen Geschäftsjahres ist
@@ -249,7 +257,21 @@ Touristische Beistandsleistung
 
 Beim Versicherungszweig 18 entspricht die Summe der Versicherungsleistungen,
 welche in die Berechnung des Schadenindexes eingeht, den Kosten, die dem Unternehmen aus der erbrachten Beistandsleistung erwachsen.
+
+7
+8
+
+4
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+Heute: der Art. 4 Abs. 3 Bst. b und 5 Abs. 3 Bst. b
+
+Schadenversicherungsverordnung
+
 Art. 89
+
+961.711
 
 Garantiefonds und Mindestgarantiefonds
 
@@ -262,23 +284,7 @@ den, die zu einem der Versicherungszweige 10–15 gehören, muss er mindestens
 
 re Risiken gleichzeitig, so wird für die Festsetzung des Garantiefonds nur der Zweig
 oder das Risiko mit dem höchsten Betrag zugrunde gelegt.
-7
-8
-9
-
-4
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-Heute: der Art. 4 Abs. 3 Bst. b und 5 Abs. 3 Bst. b
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-
-Schadenversicherungsverordnung
-
 Art. 8a10
-
-961.711
 
 Anpassung der Beträge
 
@@ -327,8 +333,22 @@ der Gewinnvortrag, abzüglich der auszuschüttenden Dividenden;
 
 die Anrechnung folgender Elemente als Eigenmittel bewilligen:
 
+9
 10
 11
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+
+5
+
+961.711
+
+Privatversicherung
 
 a.
 
@@ -351,20 +371,9 @@ d.
 
 die stillen Nettoreserven, die sich aus der Unterbewertung von Aktiven
 ergeben und nicht Ausnahmecharakter haben. Allerdings müssen mindestens
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-
-5
-
-961.711
-
-Privatversicherung
-
 50 % der geforderten Solvabilitätsspanne mit anderen Eigenmitteln gedeckt
 sein;
+
 e.
 
 nachrangige Darlehensschulden, sofern die Voraussetzungen nach Artikel 9a
@@ -398,6 +407,18 @@ bindende Vereinbarungen für den Fall des Konkurses oder der Liquidation der
 Versicherungseinrichtung vorliegen, nach denen die nachrangigen Darlehensschulden hinter den Forderungen aller anderen Gläubiger zurückstehen und erst nach
 der Begleichung aller anderen zu diesem Zeitpunkt bestehenden Verpflichtungen
 zurückgezahlt werden.
+
+12
+
+6
+
+Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1286). Fassung gemäss Ziff. I
+der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4999).
+
+Schadenversicherungsverordnung
+
+961.711
+
 2 Die Darlehensvereinbarung darf keine Klauseln enthalten, wonach die Schuld unter
 anderen Umständen als einer Auflösung der Versicherungseinrichtung vor dem
 vereinbarten Rückzahlungstermin rückzahlbar wird. Die Darlehensvereinbarung darf
@@ -412,17 +433,6 @@ zeit mindestens fünf Jahre betragen. Sofern der Umfang, bis zu dem das Darlehen
 die verfügbare Solvabilitätsspanne einbezogen werden kann, nicht innerhalb der
 zumindest fünf letzten Jahre vor Ende der Laufzeit allmählich verringert worden ist,
 legt die Versicherungseinrichtung spätestens ein Jahr vor Ende der Laufzeit der Aufsichtsbehörde einen Plan zur Genehmigung vor, aus dem hervorgeht, wie die verfügbare Solvabilitätsspanne erhalten oder auf das bei Ende der Laufzeit geforderte
-12
-
-6
-
-Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1286). Fassung gemäss Ziff. I
-der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4999).
-
-Schadenversicherungsverordnung
-
-961.711
-
 Niveau gebracht wird. Die Aufsichtsbehörde kann die vorzeitige Rückzahlung dieser
 Darlehen genehmigen, sofern der Antrag hierzu von der emittierenden Versicherungseinrichtung gestellt wird und deren verfügbare Solvabilitätsspanne nicht unter
 das geforderte Niveau sinkt.
@@ -461,9 +471,15 @@ d.
 wenn in den Dokumenten, in denen die Ausgabe der Wertpapiere geregelt
 wird, vorgesehen wird, dass Verluste durch Schulden und nicht gezahlte
 Zinsen ausgeglichen werden können, wobei der Versicherungseinrichtung
+
+7
+
+961.711
+
+Privatversicherung
+
 jedoch gleichzeitig die Fortsetzung ihrer Tätigkeit ermöglicht werden muss;
 und
-
 e.
 
 wenn nur die tatsächlich gezahlten Beträge berücksichtigt werden.
@@ -479,17 +495,6 @@ von drei Monaten.
 2 Der Bericht muss die anrechenbaren Eigenmittel sowie die einzelnen zugewiese-
 
 nen Aktiven mit Angabe des Wertes erwähnen. Für den Bericht des ersten Halbjahres wird die am 31. Dezember des vorherigen Geschäftsjahres errechnete geforderte
-13
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-
-7
-
-961.711
-
-Privatversicherung
-
 Solvabilitätsspanne zugrunde gelegt. Für den Bericht des zweiten Halbjahres wird
 die am 31. Dezember des laufenden Geschäftsjahres errechnete geforderte Solvabilitätsspanne zugrunde gelegt.
 Art. 9c14
@@ -499,6 +504,12 @@ Vorsorgliche Massnahmen
 1 Sind nach Ansicht der Aufsichtsbehörde die Rechte der Versicherten gefährdet, so
 
 ergreift die Aufsichtsbehörde die angemessenen vorsorglichen Massnahmen. Insbesondere kann sie:
+
+13
+14
+
+8
+
 a.
 
 von der Versicherungseinrichtung einen Plan zur Verbesserung der finanziellen Situation fordern. Dieser Plan muss zumindest detaillierte Angaben
@@ -515,6 +526,15 @@ b.
 
 die geforderte Solvabilitätsspanne der Versicherungseinrichtung erhöhen,
 wenn sie damit rechnet, dass der Mindestbetrag der erforderlichen Eigenmittel angesichts der besonderen Situation der betroffenen Versicherungseinrichtung rasch nicht mehr ausreicht. Das Niveau der neuen geforderten Solvabilitätsspanne hängt von den Bestandteilen des Plans nach Buchstabe a ab;
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4999).
+
+Schadenversicherungsverordnung
+
+961.711
 
 c.
 
@@ -533,18 +553,7 @@ dem letzten Geschäftsjahr erheblich geändert hat,
 
 und hat sie von einer Versicherungseinrichtung einen Plan zur Verbesserung der
 finanziellen Situation eingefordert, so darf sie keine Bescheinigung über eine ausreichende Solvabilitätsspanne ausstellen.
-14
-
-8
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4999).
-
-Schadenversicherungsverordnung
-
 Art. 10
-
-961.711
 
 Organisationsfonds
 
@@ -552,12 +561,10 @@ Organisationsfonds
 
 Mindestkapitals fest. Es berücksichtigt dabei die Betriebsverhältnisse der Versicherungseinrichtung.
 2 Der Organisationsfonds ist durch kurzfristig verwertbare Aktiven zu bestellen.
-3 Der
+3 Der Organisationsfonds darf frühestens drei Jahre nach seiner Bestellung oder
 
-Organisationsfonds darf frühestens drei Jahre nach seiner Bestellung oder
 Wiederbestellung und nur mit Zustimmung des BPV für andere als die im Gesetz
 genannten Zwecke verwendet werden.
-
 4 Das BPV kann, wenn sich in der Jahresrechnung ein Verlust abzeichnet, die Erhö-
 
 hung des Organisationsfonds oder seine Wiederbestellung verlangen.
@@ -576,8 +583,16 @@ Kaution
 
 1 Die von Drittland-Versicherungseinrichtungen zu hinterlegende Kaution muss der
 
-Hälfte der in der Schweiz im letzten Rechnungsjahr eingenommenen Prämien, jedoch mindestens einem Achtel des Mindestgarantiefonds nach Artikel 8 Absatz 2
+Hälfte der in der Schweiz im letzten Rechnungsjahr eingenommenen Prämien,
+jedoch mindestens einem Achtel des Mindestgarantiefonds nach Artikel 8 Absatz 2
 entsprechen.
+
+9
+
+961.711
+
+Privatversicherung
+
 2 Diese Bestimmung ist auf die Versicherungszweige 4, 6 und 7 nicht anwendbar.
 
 Bei diesen Zweigen beträgt die Kaution einen Viertel der in der Schweiz im letzten
@@ -598,12 +613,6 @@ dass hervorgeht, welche Werte zum gebundenen Vermögen gehören.
 
 nungsabschluss den Nachweis der Deckung mit einem Verzeichnis erbringen, in
 dem der Sollbetrag des gebundenen Vermögens und die dem gebundenen Vermögen
-9
-
-961.711
-
-Privatversicherung
-
 zugeordneten Vermögensgegenstände einzeln mit ihren Werten aufgeführt sind. Das
 BPV kann zudem jederzeit einen solchen Nachweis verlangen.
 3 Das BPV prüft in der Regel einmal jährlich vollständig oder stichprobenweise die
@@ -614,7 +623,8 @@ Art. 14
 
 Zuschlag zum Sollbetrag
 
-Der Zuschlag nach Artikel 9 Absatz 1 Buchstabe d des Schadenversicherungsgesetzes beträgt 2 Prozent des Betrages, der sich aus den Buchstaben a–c desselben Absatzes ergibt, mindestens aber 100 000 Franken.
+Der Zuschlag nach Artikel 9 Absatz 1 Buchstabe d des Schadenversicherungsgesetzes beträgt 2 Prozent des Betrages, der sich aus den Buchstaben a–c desselben
+Absatzes ergibt, mindestens aber 100 000 Franken.
 
 2. Abschnitt: Bestellung
 Art. 15
@@ -622,6 +632,9 @@ Art. 15
 Zulässige Werte
 
 Zur Bestellung des gebundenen Vermögens sind zugelassen:
+
+10
+
 a.
 
 Forderungen, die auf einen festen Geldbetrag lauten, namentlich Anleihensobligationen, einschliesslich solcher mit Wandel- oder Optionsrechten, und
@@ -635,9 +648,14 @@ Verkauf sowie die Vermietung und die Verpachtung eigener Grundstücke ist
 (Immobiliengesellschaften), sofern diese Beteiligungen mehr als 50 Prozent
 betragen;
 
+Schadenversicherungsverordnung
+
+961.711
+
 c.
 
-Aktien, Genuss-, Partizipations- und Optionsscheine, Anteilscheine von Genossenschaften und Anlagefonds sowie ähnliche Wertschriften und Beteiligungen;
+Aktien, Genuss-, Partizipations- und Optionsscheine, Anteilscheine von
+Genossenschaften und Anlagefonds sowie ähnliche Wertschriften und Beteiligungen;
 
 d.
 
@@ -650,14 +668,9 @@ Begrenzungen
 1 Für die zur Bestellung des gebundenen Vermögens nach Artikel 15 zugelassenen
 
 Werte gelten folgende Begrenzungen:
-
-10
-
-a.
-
-30 Prozent des Sollbetrages für Forderungen gegenüber Schuldnern mit Sitz
-oder Wohnsitz im Ausland, je Schuldner aber höchstens 5 Prozent des Sollbetrages;
-
+a.15 50 Prozent des Sollbetrages für Forderungen gegenüber Schuldnern mit Sitz
+oder Wohnsitz im Ausland, je Schuldner aber höchstens 5 Prozent des Sollbetrages; die Werte, welche 30 Prozent des Sollbetrages übersteigen, müssen
+an einer Börse kotiert sein;
 b.
 
 20 Prozent des Sollbetrages für Forderungen in fremden Währungen, einschliesslich konvertibler Fremdwährungsforderungen und der EG-Währung
@@ -667,10 +680,6 @@ c.
 
 30 Prozent des Sollbetrages für schweizerische Wertschriften nach Artikel 15 Buchstabe c und Beteiligungen an schweizerischen Unternehmungen,
 je Unternehmung aber höchstens 10 Prozent des Sollbetrages;
-
-Schadenversicherungsverordnung
-
-961.711
 
 d.
 
@@ -683,10 +692,7 @@ e.
 
 2 Darüber hinaus gelten folgende Gesamtbegrenzungen:
 
-a.
-
-30 Prozent des Sollbetrages für Anlagen nach Absatz 1 Buchstaben a und b;
-
+a.16 50 Prozent des Sollbetrages für Anlagen nach Absatz 1 Buchstaben a und b;
 b.
 
 50 Prozent des Sollbetrages für Anlagen nach Absatz 1 Buchstaben c und d;
@@ -706,6 +712,21 @@ Ausnahmen
 1 Das BPV kann tiefere Begrenzungen festsetzen als die in Artikel 16 aufgeführten,
 
 wenn es die Sicherheit der Versichertenansprüche erfordert.
+
+15
+16
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2389).
+Fassung gemäss Ziff. I der V vom 18. Mai 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2389).
+
+11
+
+961.711
+
+Privatversicherung
+
 2 Es kann auch andere Werte zur Bestellung des gebundenen Vermögens zulassen
 
 als die in Artikel 15 aufgeführten, wenn sie in bezug auf Risiko, Ertrag und Liquidität den Werten nach Artikel 15 gleichwertig sind.
@@ -721,7 +742,7 @@ Festverzinsliche Wertpapiere
 1 Die Versicherungseinrichtung bestimmt den maximal anrechenbaren Wert für fest-
 
 verzinsliche Wertpapiere, die auf einen bestimmten Zeitpunkt zurückbezahlt oder
-amortisiert werden müssen und die auf eine feste Währung lauten, nach der wissenschaftlichen oder der linearen Amortized Cost-Methode (Kostenamortisations-Methode, Art. 24). Ausgenommen sind die Grundpfandtitel (Art. 20).
+amortisiert werden müssen und die auf eine feste Währung lauten, nach der wissenschaftlichen oder der linearen Amortized Cost-Methode (KostenamortisationsMethode, Art. 24). Ausgenommen sind die Grundpfandtitel (Art. 20).
 2 Die
 
 Versicherungseinrichtung darf festverzinsliche Wertpapiere, die mit einem
@@ -729,18 +750,8 @@ Wandelrecht versehen sind, zum Verkehrswert anrechnen. Sie berücksichtigt die a
 
 3 Sie bewertet im eidgenössischen Schuldbuch eingetragene Forderungen nach dem
 
-Bundesgesetz vom 21. September 193915 über das eidgenössische Schuldbuch.
-
-15
-
-SR 612.1
-
-11
-
-961.711
+Bundesgesetz vom 21. September 193917 über das eidgenössische Schuldbuch.
 Art. 19
-
-Privatversicherung
 
 Beteiligungspapiere
 
@@ -762,16 +773,26 @@ Auf fremde Währung lautende Werte
 
 Die Versicherungseinrichtung darf auf fremde Währung lautende Werte höchstens
 zum Devisen-Mittelkurs im Zeitpunkt der Bewertung in Schweizerfranken umrechnen.
+
+17
+
+12
+
+[BS 6 10. AS 2004 1985 Anhang Ziff. I 1]. Siehe heute das Nationalbankgesetz vom
+3. Oktober 2003 (SR 951.11).
+
+Schadenversicherungsverordnung
+
 Art. 22
+
+961.711
 
 Grundstücke und Immobiliengesellschaften
 
-1 Die
+1 Die Versicherungseinrichtung rechnet die Grundstücke, die ihr Eigentum sind,
 
-Versicherungseinrichtung rechnet die Grundstücke, die ihr Eigentum sind,
 höchstens zu 90 Prozent des Schatzungswertes an. Der von ihr festgelegte Schatzungswert entspricht in der Regel dem gewogenen Durchschnitt aus dem zweifachen
 Ertragswert und dem einfachen Realwert.
-
 2 Für Immobiliengesellschaften, an denen die Versicherungseinrichtung zu mehr als
 
 50 Prozent beteiligt ist, legt das BPV den Anrechnungswert fest. Es geht dabei vom
@@ -784,32 +805,25 @@ Beteiligungen an beaufsichtigten Versicherungseinrichtungen
 1 Die Versicherungseinrichtung darf eine Beteiligung an einer beaufsichtigten Versi-
 
 cherungseinrichtung höchstens zum inneren Wert ihres Anteils anrechnen.
-2 Hat
+2 Hat die gehaltene Versicherungseinrichtung ihren Sitz in der Schweiz oder in
 
-die gehaltene Versicherungseinrichtung ihren Sitz in der Schweiz oder in
 einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft, so wird ihre ganze
 oder der dem Anteil entsprechende Teil der Solvabilitätsspanne von ihrem inneren
 Wert abgezogen.
 Art. 24
 
-1 Bei
-
 Kostenamortisations-Methode
 
-der wissenschaftlichen Kostenamortisations-Methode ist die Differenz zwischen Anschaffungswert und Rückzahlungswert während der Restlaufzeit des Titels
-jeweils am Bilanzstichtag so weit abzuschreiben oder aufzuwerten, dass die Anschaffungswertrendite (anfänglicher interner Zinsfuss, «yield to maturity») beibehalten werden kann.
+1 Bei der wissenschaftlichen Kostenamortisations-Methode ist die Differenz zwi-
 
-12
-
-Schadenversicherungsverordnung
-
-961.711
-
+schen Anschaffungswert und Rückzahlungswert während der Restlaufzeit des Titels
+jeweils am Bilanzstichtag so weit abzuschreiben oder aufzuwerten, dass die
+Anschaffungswertrendite (anfänglicher interner Zinsfuss, «yield to maturity») beibehalten werden kann.
 2 Bei der linearen Kostenamortisations-Methode ist die Differenz zwischen Anschaf-
 
 fungswert und Rückzahlungswert jeweils auf den Bilanzstichtag in gleichmässigen
 Beträgen als Abschreibung oder als Aufwertung über die Restlaufzeit zu verteilen.
-Art. 24a16
+Art. 24a18
 
 Derivative Finanzinstrumente
 
@@ -819,7 +833,20 @@ dieser Werte herangezogen werden.
 4. Abschnitt: Verwahrung der Werte
 Art. 25
 1 Die dem gebundenen Vermögen zugeordneten Vermögenswerte sind, soweit sie
+
 sich dazu eignen, entweder am Sitz der Versicherungseinrichtung oder am Ort der
+18
+
+Eingefügt durch Anhang Ziff. 3 der V vom 19. Nov. 1997 über den Einsatz von
+derivativen Finanzinstrumenten durch die Versicherungseinrichtungen, in Kraft seit
+1. Jan. 1998 (SR 961.015).
+
+13
+
+961.711
+
+Privatversicherung
+
 Geschäftsstelle für das gesamte schweizerische Geschäft zu verwahren (Eigenverwahrung) oder in Fremdverwahrung zu geben.
 2 Die von der Versicherungseinrichtung selbst verwahrten Vermögensgegenstände
 
@@ -842,23 +869,8 @@ rungsbedingungen, welche in der Schweiz verwendet werden bei der Versicherung
 von:
 a.
 
-16
-
-17
-
 sämtlichen Risiken in der Lebensversicherung im Sinne des Anhangs zur
-Lebensversicherungsverordnung vom 29. November 199317;
-
-Eingefügt durch Anhang Ziff. 3 der V vom 19. Nov. 1997 über den Einsatz von
-derivativen Finanzinstrumenten durch die Versicherungseinrichtungen, in Kraft seit
-1. Jan. 1998 (SR 961.015).
-SR 961.611
-
-13
-
-961.711
-
-Privatversicherung
+Lebensversicherungsverordnung vom 29. November 199319;
 
 b.
 
@@ -868,43 +880,55 @@ Ziffer 2 des Anhangs 1;
 c.
 
 Elementarschadenrisiken, die aufgrund der Verordnung vom 18. November
-199218 über die Elementarschadenversicherung versichert werden müssen.19
+199220 über die Elementarschadenversicherung versichert werden müssen.21
 
-3 ...20
+3 ...22
 
 4. Kapitel: Schlussbestimmungen
 Art. 27
 
 Übergangsbestimmung
 
-Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen zum Geschäftsbetrieb gelten für den Betrieb der entsprechenden Versicherungszweige nach Anhang 1. Massgebend ist deren Zuordnung nach Anhang 2.
+Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen zum Geschäftsbetrieb gelten für den Betrieb der entsprechenden Versicherungszweige nach
+Anhang 1. Massgebend ist deren Zuordnung nach Anhang 2.
+
+19
+20
+21
+22
+
+14
+
+SR 961.611
+SR 961.27
+Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5690).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5690).
+
+Schadenversicherungsverordnung
+
 Art. 28
+
+961.711
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
 
-Übergangsbestimmungen der Änderung vom 26. November 200321
+Übergangsbestimmungen der Änderung vom 26. November 200323
 Die Aufsichtsbehörde kann den Versicherungseinrichtungen auf begründeten Antrag
 eine Frist von zwei Jahren ab dem Zeitpunkt des Inkrafttretens der Änderung vom
 26. November 2003 zur Anpassung an die neuen Anforderungen an die Solvabilitätsspanne und den Garantiefonds (Art. 4–9) gewähren.
 
-18
-19
-20
-21
+23
 
-14
-
-SR 961.27
-Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5690).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5690).
 AS 2003 4999
+
+15
 
 961.711
 
-Schadenversicherungsverordnung
+Privatversicherung
 
 Anhang 1
 (Art. 1 Abs. 1 und 27)
@@ -992,13 +1016,13 @@ Güter)
 Sämtliche Schäden an transportierten Gütern, unabhängig von dem
 jeweils verwendeten Transportmittel
 
-15
+16
 
-961.711
+Schadenversicherungsverordnung
 
 8
 
-Privatversicherung
+961.711
 
 Feuer und Elementarschäden
 Sämtliche Sachschäden (soweit sie nicht unter die Zweige 3, 4, 5, 6 oder
@@ -1031,9 +1055,9 @@ Bodensenkungen und Erdrutsch
 
 Sonstige Sachschäden
 Sämtliche Sachschäden (soweit sie nicht unter die Zweige 3, 4, 5, 6 und 7
-fallen), die durch Hagel oder Frost sowie durch Ursachen aller Art (wie
-beispielsweise Diebstahl) hervorgerufen werden, soweit diese Ursachen
-nicht unter Nummer 8 erfasst sind
+fallen), die durch Hagel oder Frost sowie durch Ursachen aller Art
+(wie beispielsweise Diebstahl) hervorgerufen werden, soweit diese
+Ursachen nicht unter Nummer 8 erfasst sind
 
 10
 
@@ -1065,8 +1089,6 @@ Kredit
 
 15
 
-16
-
 –
 
 allgemeine Zahlungsunfähigkeit
@@ -1096,11 +1118,13 @@ direkte Kaution
 
 indirekte Kaution
 
-Schadenversicherungsverordnung
+17
+
+961.711
 
 16
 
-961.711
+Privatversicherung
 
 Verschiedene finanzielle Verluste
 –
@@ -1155,11 +1179,14 @@ Rechtsschutz
 18
 
 Touristische Beistandsleistung
-Beistandsleistungen zugunsten von Personen, die auf Reisen oder während der Abwesenheit von ihrem Wohnsitz oder ständigen Aufenthaltsort
-in Schwierigkeiten geraten
+Beistandsleistungen zugunsten von Personen, die auf Reisen oder
+während der Abwesenheit von ihrem Wohnsitz oder ständigen Aufenthaltsort in Schwierigkeiten geraten
 
 B. Sammelbezeichnungen
 Mehrere Versicherungszweige und Risiken nach Buchstabe A. können unter folgenden Sammelbezeichnungen zusammengefasst werden:
+
+18
+
 –
 
 Unfälle und Krankheit
@@ -1194,11 +1221,10 @@ Zweige 10, 11, 12 und 13
 
 Kredit und Kaution
 Zweige 14 und 15
-17
 
 961.711
 
-Privatversicherung
+Schadenversicherungsverordnung
 
 Anhang 2
 (Art. 27)
@@ -1248,4 +1274,10 @@ Spezielle Versicherungen
 16, 18
 16, 18
 
-18
+19
+
+961.711
+
+20
+
+Privatversicherung
