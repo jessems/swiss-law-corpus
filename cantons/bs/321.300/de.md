@@ -3,40 +3,45 @@ jurisdiction: "BS"
 number: "321.300"
 title: "Beschluss des Regierungsrates betreffend Anzeigepflicht für übertragbare Krankheiten"
 lang: "de"
-version: "2000-11-28"
-source: "https://www.lexfind.ch/tolv/18554/de"
+version: "2005-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.300/versions/3659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4335"
-format: "pdf"
+format: "lexwork"
 ---
-
-Anzeigepflicht für übertragbare Krankheiten: RRB
 
 321.300
 
-Beschluss des Regierungsrates betreffend
-Anzeigepflicht für übertragbare Krankheiten
-Vom 25. Mai 1943
+Beschluss des Regierungsrates betreffend Anzeigepflicht für übertragbare Krankheiten
+
+Vom 25. Mai 1943 (Stand 1. Juli 2005)
+
 Der Regierungsrat des Kantons Basel-Stadt beschliesst:
-In Ausführung des Bundesratsbeschlusses über die Anzeigepflicht
-für übertragbare Krankheiten vom 20. April 19431) wird als zuständige
-kantonale Behörde, welcher die Ärzte die bundesrechtlich vorgeschriebenen Erkrankungs- und Verdachtsfälle anzuzeigen haben, das Gesundheitsamt2) bezeichnet.
-Ferner wird das Sanitätsdepartement ermächtigt:
-a) den Ärzten vorzuschreiben, gewisse Kinderkrankheiten direkt
-dem Schularztamt3) zu melden;
-b) die Anzeigepflicht auf weitere Krankheiten, die bundesrechtlich
-nicht anzeigepflichtig sind, auszudehnen.
-Dieser Beschluss ist zu publizieren; er tritt vom 1. Juni 1943 an in
-Wirksamkeit.
 
-1)
+In Ausführung des Bundesratsbeschlusses über die Anzeigepflicht für übertragbare Krankheiten vom 20. April 1943[^1] wird als zuständige kantonale Behörde, welcher die Ärzte die bundesrechtlich vorgeschriebenen Erkrankungs- und Verdachtsfälle anzuzeigen haben, das Gesundheitsamt[^2] bezeichnet.
 
-Dieser BRB ist aufgehoben und ersetzt durch die eidg. V über die Meldung
-übertragbarer Krankheiten vom 17. 6. 1974 (SR 818.141.1).
-Umbenennung des «Gesundheitsamtes« in «Gesundheitsdienste» gemäss
-RRB vom 28. 11. 2000.
-3)
-Jetzt: Gesundheitsdienste, schulärztlicher Dienst.
-2)
+Ferner wird das Gesundheitsdepartement[^3] ermächtigt:
 
-1
-1. 10. 2001 59
+a) den Ärzten vorzuschreiben, gewisse Kinderkrankheiten direkt dem Schularztamt[^4] zu melden;
+
+b) die Anzeigepflicht auf weitere Krankheiten, die bundesrechtlich nicht anzeigepflichtig sind, auszudehnen.
+
+Dieser Beschluss ist zu publizieren; er tritt vom 1. Juni 1943 an in Wirksamkeit.
+
+KB 29.05.1943
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.05.1943 | 01.06.1943 | Erlass | Erstfassung | KB 29.05.1943 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.05.1943 | 01.06.1943 | Erstfassung | KB 29.05.1943 |
+
+[^1]: Dieser BRB ist aufgehoben und ersetzt durch die eidg. Verordnung über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung) vom 13. 1. 1999 (SR 818.141.1).
+[^2]: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000; erneute Umbenennung in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^3]: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
+[^4]: Jetzt: Kinder- und Jugendgesundheitsdienst (Schulärztlicher Dienst).
