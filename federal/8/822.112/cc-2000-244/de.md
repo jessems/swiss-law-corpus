@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20040701-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Arbeitsgesetz
 (ArGV 2)
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben
 oder Arbeitnehmern und Arbeitnehmerinnen)
-vom 10. Mai 2000 (Stand am 29. Juni 2004)
+vom 10. Mai 2000 (Stand am 28. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Arbeitsgesetzes vom 13. März 19641 (Gesetz),
@@ -46,7 +46,8 @@ unabhängig von ihrem Beschäftigungsgrad, beschäftigt werden.
 
 a.
 
-ein Betrieb zu einer im 3. Abschnitt dieser Verordnung aufgeführten Betriebsart gehört; oder
+ein Betrieb zu einer im 3. Abschnitt dieser Verordnung aufgeführten
+Betriebsart gehört; oder
 
 b.
 
@@ -71,7 +72,8 @@ Art. 3
 Geltung
 
 Die Bestimmungen dieses Abschnitts sind auf die einzelnen Betriebsarten sowie
-Arbeitnehmer und Arbeitnehmerinnen entsprechend den Bestimmungen des 3. Abschnitts anwendbar.
+Arbeitnehmer und Arbeitnehmerinnen entsprechend den Bestimmungen des
+3. Abschnitts anwendbar.
 Art. 4
 
 Befreiung von der Bewilligungspflicht für Nacht- und
@@ -124,8 +126,8 @@ Verordnung 2 zum Arbeitsgesetz
 822.112
 
 2 Überzeitarbeit nach Artikel 12 Absatz 1 des Gesetzes darf am Sonntag geleistet
-werden. Die am Sonntag geleistete Überzeitarbeit ist innert 26 Wochen durch Freizeit von gleicher Dauer auszugleichen.3
 
+werden. Die am Sonntag geleistete Überzeitarbeit ist innert 26 Wochen durch Freizeit von gleicher Dauer auszugleichen.3
 Art. 9
 
 Verkürzung der täglichen Ruhezeit
@@ -160,7 +162,6 @@ muss dabei mindestens 8 Stunden betragen.
 
 den höchstens 11 Stunden betragen, sofern sie im Durchschnitt einer Kalenderwoche
 9 Stunden nicht übersteigt.
-
 5 Nachtarbeit ohne Wechsel mit Tagesarbeit darf in höchstens 6 von 7 aufeinander-
 
 folgenden Nächten geleistet werden, sofern im Durchschnitt des Kalenderjahrs die
@@ -186,16 +187,17 @@ Arbeitnehmerschutz
 
 Anzahl freie Sonntage
 
-1 Im Kalenderjahr sind mindestens 26 freie Sonntage zu gewähren. Sie können un-
+1 Im
 
-regelmässig auf das Jahr verteilt werden. Im Zeitraum eines Kalenderquartals ist jedoch mindestens ein freier Sonntag zu gewähren.
+Kalenderjahr sind mindestens 26 freie Sonntage zu gewähren. Sie können
+unregelmässig auf das Jahr verteilt werden. Im Zeitraum eines Kalenderquartals ist
+jedoch mindestens ein freier Sonntag zu gewähren.
 
 2 Im Kalenderjahr sind mindestens zwölf freie Sonntage zu gewähren. Sie können
 
 unregelmässig auf das Jahr verteilt werden. In den Wochen ohne freien Sonntag ist
 jedoch im Anschluss an die tägliche Ruhezeit eine wöchentliche Ruhezeit von 36
 aufeinanderfolgenden Stunden zu gewähren.
-
 3 Wird im Durchschnitt des Kalenderjahres die Fünf-Tage-Woche gewährt, so kann
 
 die Anzahl freie Sonntage bis auf vier herabgesetzt werden. Die freien Sonntage
@@ -204,22 +206,23 @@ Art. 13
 
 Ersatzruhetag für Feiertagsarbeit
 
-Die Ersatzruhe für Feiertagsarbeit darf für ein Kalenderjahr zusammengefasst gewährt werden.
+Die Ersatzruhe für Feiertagsarbeit darf für ein Kalenderjahr zusammengefasst
+gewährt werden.
 Art. 14
 
 Wöchentlicher freier Halbtag
 
-Der wöchentliche freie Halbtag darf für einen Zeitraum von höchstens acht
-Wochen zusammenhängend gewährt werden.
+1 Der
 
-1
+wöchentliche freie Halbtag darf für einen Zeitraum von höchstens acht
+Wochen zusammenhängend gewährt werden.
 
 2 Der wöchentliche freie Halbtag darf in Betrieben mit erheblichen saisonmässigen
 
 Schwankungen für einen Zeitraum von höchstens zwölf Wochen zusammenhängend
 gewährt werden.
-
 3 Der wöchentliche freie Halbtag kann von 8 bis auf 6 aufeinanderfolgende Stunden
+
 verkürzt werden. Er ist am Vormittag bis 12 Uhr oder am Nachmittag ab 14 Uhr zu
 gewähren. Die durch die Verkürzung ausfallende Ruhezeit ist innerhalb von sechs
 Monaten zusammenhängend nachzugewähren.
@@ -233,7 +236,6 @@ Krankenanstalten und Kliniken
 
 und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
 sowie die Artikel 5, 8 Absatz 2, 9, 10 Absatz 2 und 12 Absatz 2 anwendbar.4
-
 2 Krankenanstalten und Kliniken sind ärztlich betreute Betriebe für Kranke, Wöch-
 
 nerinnen, Säuglinge, Verunfallte und Rekonvaleszente.
@@ -258,7 +260,6 @@ Heime und Internate
 tigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und
 den ganzen Sonntag sowie die Artikel 8 Absatz 1, 9, 10 Absatz 2, 12 Absatz 2 und
 14 Absatz 1 anwendbar.5
-
 2 Heime und Internate sind Kinder-, Erziehungs-, Anlern-, Ausbildungs-, Beschäfti-
 
 gungs-, Alters-, Pflege-, Kranken-, Unterkunfts- und Versorgungsheime.
@@ -266,10 +267,12 @@ Art. 17
 
 Spitex-Betriebe
 
-1 Auf Spitex-Betriebe und die von ihnen mit Pflege- und Betreuungsaufgaben be-
+1 Auf
 
-schäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht
-und den ganzen Sonntag anwendbar.
+Spitex-Betriebe und die von ihnen mit Pflege- und Betreuungsaufgaben
+beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze
+Nacht und den ganzen Sonntag anwendbar.
+
 2 Spitex-Betriebe sind Betriebe, die spitalexterne Aufgaben für pflege- und betreu-
 
 ungsbedürftige Personen erfüllen.
@@ -315,9 +318,9 @@ Bestattungsbetriebe
 
 nehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag und Artikel 8 Abs. 1 anwendbar, soweit Nacht- und Sonntagsarbeit für unaufschiebbare
 Tätigkeiten notwendig sind.7
+2 Bestattungsbetriebe sind Betriebe, die Formalitäten und Verrichtungen bei Todes-
 
-2 Bestattungsbetriebe sind Betriebe, die Formalitäten und Verrichtungen bei Todesfällen besorgen.
-
+fällen besorgen.
 Art. 21
 
 Tierkliniken
@@ -345,16 +348,18 @@ Gastbetriebe
 
 und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
 sowie die Artikel 8 Absatz 1, 11, 12 Absatz 3, 13 und 14 Absätze 2 und 3 anwendbar.9
-Auf Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- und Betreuungspflichten nach Artikel 36 des Gesetzes ist anstelle von Artikel 12 Absatz 3 Artikel 12 Absatz 2 anwendbar.
-2
+2 Auf
+
+Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- und Betreuungspflichten nach Artikel 36 des Gesetzes ist anstelle von Artikel 12 Absatz 3 Artikel 12 Absatz 2 anwendbar.
 
 3 Gastbetriebe sind Betriebe, die gegen Entgelt Personen beherbergen oder Speisen
-
-oder Getränke zum Genuss an Ort und Stelle abgeben.
+oder Getränke zum Genuss an Ort und Stelle abgeben. Gastbetrieben gleichgestellt
+sind Betriebe, die fertig zubereitete Speisen ausliefern.10
 
 7
 8
 9
+10
 
 6
 
@@ -364,6 +369,8 @@ Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2525).
 
 Verordnung 2 zum Arbeitsgesetz
 
@@ -376,10 +383,10 @@ Spielbanken
 1 Auf Spielbanken und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehme-
 
 rinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie Artikel 12
-Absatz 2, 13 und 14 Absätze 2 und 3 anwendbar.10
+Absatz 2, 13 und 14 Absätze 2 und 3 anwendbar.11
 2 Spielbanken sind Betriebe, die über eine Betriebskonzession gemäss Bundesgesetz
 
-vom 18. Dezember 199811 über die Spielbanken verfügen.
+vom 18. Dezember 199812 über die Spielbanken verfügen.
 Art. 25
 
 Betriebe in Fremdenverkehrsgebieten
@@ -388,7 +395,7 @@ Betriebe in Fremdenverkehrsgebieten
 
 Bedürfnisse der Touristen dienen, und auf die in ihnen mit der Bedienung der Kundschaft beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind während der Saison
 die Artikel 4 Absatz 2 für den ganzen Sonntag sowie die Artikel 8 Absatz 1, 12
-Absatz 1 und 14 Absatz 1 anwendbar.12
+Absatz 1 und 14 Absatz 1 anwendbar.13
 2 Betriebe in Fremdenverkehrsgebieten sind Betriebe in Kur-, Sport-, Ausflugs- und
 
 Erholungsorten, in denen der Fremdenverkehr von wesentlicher Bedeutung ist und
@@ -399,27 +406,29 @@ Kioske und Betriebe für Reisende
 
 1 Auf Kioske an öffentlichen Strassen und Plätzen sind Artikel 4 Absatz 2 für den
 
-ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 1 und 14 Absatz 1 anwendbar.13
+ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 1 und 14 Absatz 1 anwendbar.14
 2 Auf Kioske und Betriebe für Reisende und die in ihnen für die Bedienung der
 
 Durchreisenden beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4
 Absatz 1 für die Nacht bis 1 Uhr und Absatz 2 für den ganzen Sonntag sowie die
-Artikel 8 Absatz 1, 12 Absatz 2 und 14 Absatz 1 anwendbar.14
-3 Kioske sind kleinere Verkaufsstände oder Verkaufsstellen, die der Kundschaft
+Artikel 8 Absatz 1, 12 Absatz 2 und 14 Absatz 1 anwendbar.15
+3 Kioske
 
+sind kleinere Verkaufsstände oder Verkaufsstellen, die der Kundschaft
 überwiegend Presseerzeugnisse, Süssigkeiten, Tabak- und Souvenierwaren sowie
 kleine Verpflegungsartikel zum Verzehr an Ort und Stelle oder für unterwegs anbieten.
+
 4 Betriebe für Reisende sind Verkaufsstellen und Dienstleistungsbetriebe an Bahn-
 
 höfen, Flughäfen, an anderen Terminals des öffentlichen Verkehrs und in Grenzorten sowie Tankstellenshops auf Autobahnraststätten und an Hauptverkehrswegen
 mit starkem Reiseverkehr, die ein Waren- und Dienstleistungsangebot führen, das
 überwiegend auf die spezifischen Bedürfnisse der Reisenden ausgerichtet ist.
 
-10
 11
 12
 13
 14
+15
 
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
@@ -444,16 +453,15 @@ Bäckereien, Konditoreien, Confiserien
 
 von Bäckerei-, Konditorei- oder Confiseriewaren beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind die Artikel 4 an zwei Tagen pro Woche für die ganze
-Nacht, für die übrigen Tage ab 1 Uhr sowie für den ganzen Sonntag sowie die Artikel 10 Absätze 4 und 5, 11, 12 Absatz 2 und 13 anwendbar.15
-
+Nacht, für die übrigen Tage ab 1 Uhr sowie für den ganzen Sonntag sowie die Artikel 10 Absätze 4 und 5, 11, 12 Absatz 2 und 13 anwendbar.16
 2 Auf die Verkaufsgeschäfte in Bäckereien, Konditoreien, Confiserien und das in
 
 ihnen beschäftigte Verkaufspersonal sind Artikel 4 Absatz 2 für den ganzen Sonntag
 sowie die Artikel 12 Absatz 2 und 13 anwendbar.
+3 Bäckereien, Konditoreien oder Confiserien sind Betriebe, die Bäckerei-, Kondito-
 
-3 Bäckereien, Konditoreien oder Confiserien sind Betriebe, die Bäckerei-, Konditorei- oder Confiseriewaren herstellen, einschliesslich der dazugehörigen Verkaufsgeschäfte, sofern diese überwiegend selbst hergestellte Produkte verkaufen.
-
-Art. 27a16
+rei- oder Confiseriewaren herstellen, einschliesslich der dazugehörigen Verkaufsgeschäfte, sofern diese überwiegend selbst hergestellte Produkte verkaufen.
+Art. 27a17
 
 Fleischverarbeitende Betriebe
 
@@ -464,17 +472,18 @@ Arbeitnehmerinnen sind der Artikel 4 an zwei Tagen pro Woche ab 2 Uhr und an
 den übrigen Tagen ab 4 Uhr für die Nacht sowie für den Sonntag ab 17 Uhr sowie
 die Artikel 12 Absatz 1, 13 und 14 Absatz 1 anwendbar.
 2 Fleischverarbeitende Betriebe sind Betriebe, die überwiegend Fleisch gewinnen,
-verarbeiten, veredeln und Fleischerzeugnisse herstellen.
 
+verarbeiten, veredeln und Fleischerzeugnisse herstellen.
 Art. 28
 
 Milchverarbeitungsbetriebe
 
-1 Auf Milchverarbeitungsbetriebe und die in ihnen mit der Entgegennahme und Be-
+1 Auf Milchverarbeitungsbetriebe und die in ihnen mit der Entgegennahme und
 
-handlung der Milch beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die Nacht ab 2 Uhr und für den ganzen Sonntag anwendbar, soweit Nachtarbeit und Sonntagsarbeit notwendig sind, um den Verderb der Milch zu verhindern.
-2 Milchverarbeitungsbetriebe sind Betriebe, welche Milch zur Lagerung und Weiterverarbeitung entgegen nehmen.
+Behandlung der Milch beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die Nacht ab 2 Uhr und für den ganzen Sonntag anwendbar, soweit Nachtarbeit und Sonntagsarbeit notwendig sind, um den Verderb der Milch zu verhindern.
+2 Milchverarbeitungsbetriebe sind Betriebe, welche Milch zur Lagerung und Wei-
 
+terverarbeitung entgegen nehmen.
 Art. 29
 
 Blumenläden
@@ -482,8 +491,8 @@ Blumenläden
 Auf Blumenläden des Detailhandels und die in ihnen beschäftigten Arbeitnehmer
 und Arbeitnehmerinnen ist Artikel 4 Absatz 2 für den ganzen Sonntag anwendbar.
 
-15
 16
+17
 
 8
 
@@ -506,11 +515,10 @@ Nachrichten- und Bildagenturen
 und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4
 für die ganze Nacht und für den ganzen Sonntag sowie die Artikel 8 Absatz 1, 11, 12
 Absatz 1 und 13 anwendbar, soweit Nacht- und Sonntagsarbeit zur Wahrung der
-Aktualität notwendig sind.17
+Aktualität notwendig sind.18
 2 Auf Arbeitnehmer und Arbeitnehmerinnen, die in der Sportberichterstattung tätig
 
 sind, ist anstelle von Artikel 12 Absatz 1 Artikel 12 Absatz 2 anwendbar.
-
 3 Zeitungs- und Zeitschriftenredaktionen sowie Nachrichten- und Bildagenturen sind
 
 Betriebe, die Informationen oder Bildmaterial empfangen, verarbeiten, weiterleiten
@@ -524,16 +532,18 @@ Radio- und Fernsehbetriebe
 tion, Aufnahme oder Ausstrahlung der Sendung beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
 sowie die Artikel 5, 6, 7, 8 Absatz 1, 9, 10 Absatz 3, 11, 12 Absatz 1 und 13
-anwendbar.18
+anwendbar.19
 2 Artikel 6, 7 und 8 Absatz 1 sind nur anwendbar auf Arbeitnehmer und Arbeitneh-
 
 merinnen, die bei länger dauernden zusammenhängenden Produktionen zum Einsatz
-gelangen.19
+gelangen.20
 3 Auf Arbeitnehmer und Arbeitnehmerinnen, die bei der Vorbereitung, Produktion,
+
 Aufnahme oder Ausstrahlung von Sportveranstaltungen zum Einsatz kommen, ist
 anstelle von Artikel 12 Absatz 1 Artikel 12 Absatz 2 anwendbar.
-4 Radio- und Fernsehbetriebe sind Betriebe, die Radio- und Fernsehsendungen vorbereiten, produzieren, aufnehmen oder ausstrahlen.
+4 Radio- und Fernsehbetriebe sind Betriebe, die Radio- und Fernsehsendungen vor-
 
+bereiten, produzieren, aufnehmen oder ausstrahlen.
 Art. 32
 
 Telekommunikationsbetriebe
@@ -542,11 +552,14 @@ Telekommunikationsbetriebe
 
 Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und für den ganzen Sonntag
 anwendbar, soweit Nacht- und Sonntagsarbeit für die Aufrechterhaltung der angebotenen Fernmeldedienste notwendig sind.
-2 Telekommunikationsbetriebe sind konzessionierte Betriebe, die Anlagen zur Erbringung von Fernmeldediensten betreiben.
+2 Telekommunikationsbetriebe
 
-17
+sind konzessionierte Betriebe, die Anlagen zur
+Erbringung von Fernmeldediensten betreiben.
+
 18
 19
+20
 
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
@@ -568,14 +581,12 @@ Telefonzentralen
 
 nehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie für
 den ununterbrochenen Betrieb anwendbar.
-
 2 Absatz 1 ist nicht anwendbar auf Arbeitnehmer und Arbeitnehmerinnen, die aus-
 
 serhalb der Erbringung von reinen Telefondiensten mit kommerziellen Dienstleistungen wie namentlich Telefonmarketing und Verkauf von Waren sowie Dienstleistungen beschäftigt sind.
+3 Telefonzentralen sind Betriebe, die in Zentralen telefonisch Auskunft erteilen,
+Anrufe und Aufträge entgegennehmen und weiterleiten.
 
-3 Telefonzentralen sind Betriebe, die in Zentralen telefonisch Auskunft erteilen, An-
-
-rufe und Aufträge entgegennehmen und weiterleiten.
 Art. 34
 
 Banken, Effektenhandel, Börsen und deren Gemeinschaftswerke
@@ -583,8 +594,9 @@ Banken, Effektenhandel, Börsen und deren Gemeinschaftswerke
 Auf Arbeitnehmer und Arbeitnehmerinnen in Banken, im Effektenhandel, in Börsen
 sowie in deren Gemeinschaftswerken ist Artikel 4 für die ganze Nacht und für die
 auf einen Werktag fallenden gesetzlichen Feiertage anwendbar, soweit Nacht- und
-Feiertagsarbeit für die Aufrechterhaltung des ununterbrochenen Funktionierens internationaler Zahlungsverkehrs-, Effektenhandels- und Abwicklungssysteme notwendig sind.
-Art. 3520
+Feiertagsarbeit für die Aufrechterhaltung des ununterbrochenen Funktionierens
+internationaler Zahlungsverkehrs-, Effektenhandels- und Abwicklungssysteme notwendig sind.
+Art. 3521
 
 Berufstheater
 
@@ -598,7 +610,6 @@ bis 1 Uhr und für den ganzen Sonntag sowie die Artikel 11, 12 Absätze 1 oder 2
 Bedienung und Betreuung der Theaterbesucher beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind Artikel 4 für die Nacht bis 1 Uhr und für den ganzen Sonntag sowie die Artikel 10 Absatz 3, 12 Absätze 1 oder 2, 13, 14 Absatz 2 und für die
 Vorbereitung von Premieren Artikel 7 anwendbar.
-
 3 Für die mit der künstlerisch-technischen Gestaltung der Aufführungen beschäftig-
 
 ten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die Nacht bis 1 Uhr und
@@ -606,8 +617,8 @@ für den ganzen Sonntag sowie die Artikel 5, 9, 12 Absätze 1 oder 2, 13, 14 Abs
 und für die Vorbereitung von Premieren Artikel 7 anwendbar. Dabei darf vor oder
 nach einer Verlängerung der Tages- und Abendarbeit gemäss Artikel 5 die tägliche
 Ruhezeit nicht herabgesetzt werden.
-
 4 Für die während Tourneen oder Gastspielen beschäftigten Arbeitnehmerinnen und
+
 Arbeitnehmer nach Absatz 1, 2 und 3 ist Artikel 4 Absatz 1 für die Nacht bis 3 Uhr
 anwendbar.
 5 Berufstheater
@@ -615,7 +626,7 @@ anwendbar.
 sind Betriebe, die Schauspiel-, Opern-, Operetten-, Ballett- und
 Musicalaufführungen durchführen.
 
-20
+21
 
 10
 
@@ -646,23 +657,24 @@ Zirkusbetriebe
 
 1 Auf Zirkusbetriebe und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehme-
 
-rinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 9, 10 Absatz 3, 12 Absatz 2, 13 und 14 Absatz 1 anwendbar.21
+rinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 9, 10 Absatz 3, 12 Absatz 2, 13 und 14 Absatz 1 anwendbar.22
 2 Die Artikel 4 Absatz 1 und 10 Absatz 3 sind nur anwendbar, soweit Nachtarbeit für
 
 den Auf- und Abbau der Zelte, für die Tierpflege und den Weitertransport notwendig ist.
-3 Zirkusbetriebe sind Betriebe, die das Publikum gegen Entgelt mit einem artisti-
+3 Zirkusbetriebe sind Betriebe, die das Publikum gegen Entgelt mit einem artistischen Programm unterhalten und die ihren Standort in der Regel ständig ändern.
 
-schen Programm unterhalten und die ihren Standort in der Regel ständig ändern.
 Art. 39
 
 Schaustellungsbetriebe
 
-Auf Schaustellungsbetriebe und die in ihnen beschäftigten Arbeitnehmer und
+1 Auf
+
+Schaustellungsbetriebe und die in ihnen beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind Artikel 4 Absatz 2 für den ganzen Sonntag sowie die Artikel 12 Absatz 2 und 13 anwendbar.
-1
 
-2 Schaustellungsbetriebe sind Betriebe, die bei Kirchmessen, Märkten oder ähnlichen Anlässen dem Publikum gegen Entgelt Darbietungen vorführen, oder Vergnügungs- oder andere Unterhaltungseinrichtungen zum Gebrauch zur Verfügung stellen.
+2 Schaustellungsbetriebe sind Betriebe, die bei Kirchmessen, Märkten oder ähn-
 
+lichen Anlässen dem Publikum gegen Entgelt Darbietungen vorführen, oder Vergnügungs- oder andere Unterhaltungseinrichtungen zum Gebrauch zur Verfügung stellen.
 Art. 40
 
 Sport- und Freizeitanlagen
@@ -671,13 +683,13 @@ Sport- und Freizeitanlagen
 
 der Kunden sowie mit dem Unterhalt der Anlagen beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
-sowie die Artikel 8 Absatz 1, 10 Absatz 3, 12 Absatz 2 und 14 Absatz 1 anwendbar.22
+sowie die Artikel 8 Absatz 1, 10 Absatz 3, 12 Absatz 2 und 14 Absatz 1 anwendbar.23
 2 Die Artikel 4 Absatz 1 und 10 Absatz 3 sind nur anwendbar, soweit Nachtarbeit für
 
 den Unterhalt der Anlagen notwendig ist.
 
-21
 22
+23
 
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
@@ -697,15 +709,14 @@ Skilifte und Luftseilbahnen
 
 beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze
 Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 2, 13 und 14
-Absatz 1 anwendbar.23
-
+Absatz 1 anwendbar.24
 2 Artikel 4 Absatz 1 ist nur anwendbar, soweit Nachtarbeit für den Unterhalt der
 
 Anlagen notwendig ist.
 3 Skilifte und Luftseilbahnen sind vom Bund nicht konzessionierte Betriebe, die
 
 Anlagen zum Transport von Personen betreiben.
-Art. 4224
+Art. 4225
 
 Campingplätze
 
@@ -721,16 +732,20 @@ Konferenz-, Kongress- und Messebetriebe
 
 der Besucher sowie mit dem Unterhalt beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und für den ganzen Sonntag sowie die
 Artikel 12 Absatz 1 und 13 anwendbar.
-
 2 Auf Messebetriebe und die in ihnen mit dem Auf- und Abbau, der Bedienung der
+
 Stände und Eintrittskassen sowie mit dem Unterhalt beschäftigten Arbeitnehmer und
-Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag, sowie die Artikel 7, 12 Absatz 1 und 13 anwendbar.
+Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag,
+sowie die Artikel 7, 12 Absatz 1 und 13 anwendbar.
 3 Artikel 4 Absatz 1 ist nur anwendbar, soweit Nachtarbeit für den Auf- und Abbau
 
 von Veranstaltungseinrichtungen und Ständen sowie für den Unterhalt notwendig
 ist.
-4 Konferenz- und Kongressbetriebe sind Betriebe, die politische, kulturelle oder
+4 Konferenz-
+
+und Kongressbetriebe sind Betriebe, die politische, kulturelle oder
 wissenschaftliche Informationsveranstaltungen durchführen.
+
 5 Messebetriebe sind Betriebe, die für Aussteller Präsentations- und Verkaufsveran-
 
 staltungen durchführen.
@@ -743,8 +758,8 @@ Museen und Ausstellungsbetriebe
 Eintrittskassen, der Verkaufsstände und der Garderoben, für Führungen und die
 Aufsicht sowie mit dem technischen Unterhalt beschäftigten Arbeitnehmer und
 
-23
 24
+25
 
 12
 
@@ -758,11 +773,11 @@ Verordnung 2 zum Arbeitsgesetz
 822.112
 
 Arbeitnehmerinnen sind Artikel 4 Absatz 2 für den ganzen Sonntag sowie die Artikel 12 Absatz 2 und 13 anwendbar.
-Museen und Ausstellungsbetriebe sind Betriebe, die kulturelle Ausstellungen
-durchführen.
-2
+2 Museen
 
-Art. 4525
+und Ausstellungsbetriebe sind Betriebe, die kulturelle Ausstellungen
+durchführen.
+Art. 4526
 
 Bewachungs- und Überwachungspersonal
 
@@ -775,8 +790,10 @@ Art. 46
 Betriebe des Autogewerbes
 
 Auf Betriebe des Autogewerbes und die in ihnen beschäftigten Arbeitnehmer und
-Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag anwendbar, soweit sie mit der Versorgung von Fahrzeugen mit Betriebsstoffen sowie
-für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen Reparaturdienstes beschäftigt sind.
+Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag
+anwendbar, soweit sie mit der Versorgung von Fahrzeugen mit Betriebsstoffen
+sowie für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen
+Reparaturdienstes beschäftigt sind.
 Art. 47
 
 Bodenpersonal der Luftfahrt
@@ -785,16 +802,13 @@ Bodenpersonal der Luftfahrt
 
 zen Sonntag und für den ununterbrochenen Betrieb sowie die Artikel 5, 10 Absatz 3,
 12 Absatz 1 und 13 anwendbar.
-
 2 Die Artikel 5 und 10 Absatz 3 sind nur anwendbar für Tätigkeiten zur Vermeidung
 
 oder Behebung von Betriebsstörungen im Flugbetrieb.
+3 Bodenpersonal
 
-Bodenpersonal der Luftfahrt sind Arbeitnehmer und Arbeitnehmerinnen, die
+der Luftfahrt sind Arbeitnehmer und Arbeitnehmerinnen, die
 Dienstleistungen erbringen, die der Aufrechterhaltung des ordentlichen Flugbetriebes dienen.
-
-3
-
 Art. 48
 
 Bau- und Unterhaltsbetriebe für Eisenbahnanlagen
@@ -804,12 +818,8 @@ und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag
 anwendbar, soweit Nacht- und Sonntagsarbeit, namentlich an Anlagen der Fahrbahn
 und der Stromversorgung sowie an Anlagen für die Steuerung und Sicherung des
 Zugverkehrs, für die Aufrechterhaltung des Bahnbetriebes notwendig sind.
-Art. 49
 
-Betriebe der Energie- und Wasserversorgung
-
-Auf Betriebe, die die Versorgung mit Elektrizität, Gas, Wärme oder Wasser sicherstellen und die in ihnen mit der Produktion und der Sicherstellung der Verteilung
-25
+26
 
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
@@ -817,24 +827,28 @@ Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 13
 
 822.112
+Art. 49
 
 Arbeitnehmerschutz
 
+Betriebe der Energie- und Wasserversorgung
+
+Auf Betriebe, die die Versorgung mit Elektrizität, Gas, Wärme oder Wasser sicherstellen und die in ihnen mit der Produktion und der Sicherstellung der Verteilung
 beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze
 Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
 Art. 50
 
 Betriebe der Kehricht- und Abwasserentsorgung
 
-Auf Betriebe der Kehricht- und Abwasserentsorgung und die in ihnen mit dem Betrieb und dem Unterhalt der Anlagen beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
+Auf Betriebe der Kehricht- und Abwasserentsorgung und die in ihnen mit dem
+Betrieb und dem Unterhalt der Anlagen beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
 Art. 51
 
 Reinigungsbetriebe
 
-Auf Arbeitnehmer und Arbeitnehmerinnen von Reinigungsbetrieben, die ausschliesslich oder vorwiegend in einem Betrieb eingesetzt werden, der dieser Verordnung unterstellt ist, sind die für die betreffende Betriebsart geltenden Sonderbestimmungen anwendbar, sofern:
+1 Auf
 
-1
-
+Arbeitnehmer und Arbeitnehmerinnen von Reinigungsbetrieben, die ausschliesslich oder vorwiegend in einem Betrieb eingesetzt werden, der dieser Verordnung unterstellt ist, sind die für die betreffende Betriebsart geltenden Sonderbestimmungen anwendbar, sofern:
 a.
 
 der betreffende Einsatzbetrieb die entsprechenden Sonderbestimmungen tatsächlich in Anspruch nimmt; und
@@ -854,20 +868,19 @@ Betriebe für die Verarbeitung landwirtschaftlicher Produkte
 1 Auf die Betriebe für die Verarbeitung landwirtschaftlicher Produkte und die in
 
 ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die
-ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1, 11, 12 Absatz 1, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche
-Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte
-notwendig ist.26
+ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10
+Absatz 1, 11, 12 Absatz 1, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte notwendig ist.27
 2 Die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1 und 11 sind nur während Erntezeiten zur
 
-Vermeidung eines Verderbes der Produkte anwendbar.27
+Vermeidung eines Verderbes der Produkte anwendbar.28
+3 Betriebe
 
-3 Betriebe für die Verarbeitung landwirtschaftlicher Produkte sind Betriebe, die
-
+für die Verarbeitung landwirtschaftlicher Produkte sind Betriebe, die
 pflanzliche Erzeugnisse wie Früchte, Gemüse, Kartoffeln, Obst, Speisepilze oder
 Schnittblumen aufbereiten, lagern, verarbeiten, kommissionieren oder verteilen.
 
-26
 27
+28
 
 14
 
@@ -886,12 +899,12 @@ Art. 53
 Aufhebung bisherigen Rechts
 
 Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen
-von Betrieben oder Arbeitnehmern) vom 14. Januar 196628 wird aufgehoben.
+von Betrieben oder Arbeitnehmern) vom 14. Januar 196629 wird aufgehoben.
 Art. 54
 
 Übergangsbestimmung
 
-1 Betriebe, die für die Einführung der Änderung vom 20. März 199829 des Gesetzes
+1 Betriebe, die für die Einführung der Änderung vom 20. März 199830 des Gesetzes
 
 und dieser Verordnung umfangreiche organisatorische oder vertragliche Anpassungen vornehmen müssen wie namentlich von Gesamtarbeitsverträgen, Betriebshandbüchern oder –reglementen, ISO-Zertifizierungen, Stunden- und Schichtplänen,
 haben ab Inkrafttreten der Änderung vom 20. März 1998 des Gesetzes und dieser
@@ -899,6 +912,7 @@ Verordnung bis zum 31. Januar 2001 Zeit für die betriebliche Umsetzung, sofern
 sich die Anpassung nicht auf den Zeitpunkt des Inkrafttretens hin verwirklichen
 lässt.
 2 Auf den Umsetzungszeitpunkt hin können die Änderungen vom 20. März 1998 des
+
 Gesetzes und dieser Verordnung nur als Ganzes in den Betrieben eingeführt werden.
 3 Während der Übergangsfrist gilt das bisherige Recht weiter.
 
@@ -908,8 +922,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-28
 29
+30
 
 [AS 1966 119]
 AS 2000 1569
