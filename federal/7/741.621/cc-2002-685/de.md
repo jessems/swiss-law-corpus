@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SDR)"
 short: "SDR"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20030101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Beförderung gefährlicher Güter auf der Strasse
 (SDR)
-vom 29. November 2002 (Stand am 24. Dezember 2002)
+vom 29. November 2002 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 103 und 106 des Strassenverkehrsgesetzes
@@ -128,16 +128,17 @@ Ausnahmen und Abweichungen
 1 Ausnahmen und Abweichungen vom ADR9 und weitere Vorschriften, die nur für
 
 nationale Transporte gelten, sind in Anhang 1 geregelt.
-2 Das Bundesamt kann in besonderen Fällen weitere Ausnahmen von einzelnen Be-
+2 Das Bundesamt kann in besonderen Fällen weitere Ausnahmen von einzelnen
 
-stimmungen gestatten, wenn deren Zweck gewahrt bleibt.
+Bestimmungen gestatten, wenn deren Zweck gewahrt bleibt.
 Art. 6
 
 Abweichungen für den Werkverkehr auf öffentlichen Strassen
 
 Die kantonale Behörde kann im Einvernehmen mit dem Bundesamt Bewilligungen
 für Fahrten in einem kleinen Umkreis erteilen, ohne dass dabei alle Bestimmungen
-dieser Verordnung, namentlich über die Verpackungen, die Etikettierung, das Zusammenladeverbot, die Art der Beförderung der Güter und die zu verwendenden
+dieser Verordnung, namentlich über die Verpackungen, die Etikettierung, das
+Zusammenladeverbot, die Art der Beförderung der Güter und die zu verwendenden
 Fahrzeuge, eingehalten werden müssen, sofern der Zweck der jeweiligen Bestimmung gewahrt bleibt.
 Art. 7
 
@@ -176,7 +177,8 @@ Zustand sind und der Empfänger oder Beförderer die Verantwortung für diese Ve
 
 licher Güter rechtmässig transportiert worden, übernimmt der Empfänger oder, wenn
 dieser nicht erreichbar ist, der Beförderer, dieselben Pflichten wie der Absender,
-sofern er das Gut selber abholt oder weitertransportiert. Er muss jedoch nicht vorschriftsgemässe Verpackungen nicht ersetzen, wenn sie in gutem Zustand sind.
+sofern er das Gut selber abholt oder weitertransportiert. Er muss jedoch nicht
+vorschriftsgemässe Verpackungen nicht ersetzen, wenn sie in gutem Zustand sind.
 Art. 8
 
 Ausbildung der Fahrzeugführer
@@ -185,7 +187,7 @@ Ausbildung der Fahrzeugführer
 
 Verbänden die vorgeschriebene Ausbildung der Fahrzeugführer, welche Transporte
 mit gefährlichen Gütern ausführen, sowie die entsprechenden Prüfungen.
-2 Der Bund bildet seine Fahrzeugführer selber aus.
+2 Der Bund bildet die bei ihm angestellten Fahrzeugführer selber aus.10
 
 Art. 9
 
@@ -204,9 +206,11 @@ benen Dokumente zur Kenntnis nehmen.
 
 Getränke während der Arbeitszeit und innert sechs Stunden vor Beginn der Arbeit
 untersagt.
-3 Fahrzeugführern, denen ein Gut zur Beförderung übergeben wird, das ihnen ge-
+3 Fahrzeugführern,
 
-fährlich erscheint, können vom Absender oder vom Beförderer eine schriftliche Bestätigung verlangen, dass das Gut ungefährlich ist.
+denen ein Gut zur Beförderung übergeben wird, das ihnen
+gefährlich erscheint, können vom Absender oder vom Beförderer eine schriftliche
+Bestätigung verlangen, dass das Gut ungefährlich ist.
 Art. 11
 
 Beladen und Entladen ausserhalb öffentlicher Strasse
@@ -217,6 +221,10 @@ Art. 12
 Füllen und Entleeren von Tanks
 
 1 Das Füllen und Entleeren der Tanks muss dauernd überwacht werden.
+
+10
+
+Fassung gemäss Ziff. I der V vom 29. Juni 2005 (AS 2005 2719).
 
 3
 
@@ -237,11 +245,17 @@ Verkehrsbeschränkungen
 
 1 Bestimmte gefährliche Güter dürfen nur unter besonderen Auflagen transportiert
 
-werden. Die Liste dieser Güter und die besonderen Auflagen sind in Anhang 3 dieser Verordnung enthalten.
-2 Bestimmte, entsprechend signalisierte Strassenstrecken (2.10.1, 2.11; Art. 19
-Abs. 1 SSV10) dürfen von Fahrzeugen mit gefährlichen Gütern nicht, nur mit beschränkten Mengen oder nur mit kantonaler Bewilligung befahren werden. Die Liste
-dieser Güter und Strassenstrecken sowie die Mengenangaben sind in Anhang 2 dieser Verordnung enthalten. Die kantonale Behörde kann im Einvernehmen mit dem
-Bundesamt weitere Ausnahmen gestatten.
+werden. Die Liste dieser Güter und die besonderen Auflagen sind in Anhang 3
+dieser Verordnung enthalten.
+2 Bestimmte,
+
+entsprechend signalisierte Strassenstrecken (2.10.1, 2.11; Art. 19
+Abs. 1 SSV11) dürfen von Fahrzeugen mit gefährlichen Gütern nicht, nur mit
+beschränkten Mengen oder nur mit kantonaler Bewilligung befahren werden. Die
+Liste dieser Güter und Strassenstrecken sowie die Mengenangaben sind in Anhang 2
+dieser Verordnung enthalten. Die kantonale Behörde kann im Einvernehmen mit
+dem Bundesamt weitere Ausnahmen gestatten.
+
 3 Kennzeichnungspflichtige Fahrzeuge, die gefährliche Güter befördern, dürfen in
 
 den mit dem Signal «Tunnel» (4.07; Art. 45 Abs. 3 SSV) bezeichneten Tunneln nur
@@ -251,7 +265,7 @@ Art. 14
 Versicherung
 
 Für Transporte nicht freigestellter gefährlicher Güter ist die in Artikel 12 Absatz 1
-VVV11 vorgeschriebene erhöhte Versicherungsdeckung für alle Motorfahrzeuge und
+VVV12 vorgeschriebene erhöhte Versicherungsdeckung für alle Motorfahrzeuge und
 Anhängerzüge erforderlich.
 Art. 15
 
@@ -266,8 +280,8 @@ Die unter den Geltungsbereich dieser Verordnung fallenden Personen haben der
 Vollzugsbehörde alle notwendigen Auskünfte zum Vollzug dieser Verordnung und
 für die Kontrollen zu erteilen; sie haben ihr durch Zutritt zum Betrieb die notwendigen Untersuchungen zu ermöglichen.
 
-10
 11
+12
 
 4
 
@@ -284,10 +298,10 @@ Art. 17
 
 Meldungen von Verstössen und Zusammenarbeit mit der EU
 
-1 Stellt die Polizei bei einer Kontrolle auf der Strasse schwere oder wiederholte Ver-
+1 Stellt die Polizei bei einer Kontrolle auf der Strasse schwere oder wiederholte
 
-stösse gegen die Vorschriften über die Beförderung gefährlicher Güter fest, teilt sie
-dies mit:
+Verstösse gegen die Vorschriften über die Beförderung gefährlicher Güter fest, teilt
+sie dies mit:
 a.
 
 bei einem in der Schweiz zugelassenen Fahrzeug oder einer hier domizilierten Unternehmung: der zuständigen kantonalen Behörde und dem Bundesamt für Verkehr;
@@ -297,18 +311,22 @@ b.
 bei einem in einem EU-Mitgliedstaat zugelassenen Fahrzeug oder einer dort
 domizilierten Unternehmung: der zuständigen Behörde des Zulassungsstaates.
 
-2 Das Bundesamt nimmt Meldungen aus EU-Mitgliedstaaten über schwere oder wiederholte Verstösse von in der Schweiz zugelassenen Fahrzeugen oder hier domizilierten Unternehmungen gegen die Vorschriften über die Beförderung gefährlicher
+2 Das Bundesamt nimmt Meldungen aus EU-Mitgliedstaaten über schwere oder wie-
+
+derholte Verstösse von in der Schweiz zugelassenen Fahrzeugen oder hier domizilierten Unternehmungen gegen die Vorschriften über die Beförderung gefährlicher
 Güter und die in der Folge ergriffenen Massnahmen entgegen und leitet sie an die
 zuständige kantonale Behörde weiter.
-3 Die Polizeiorgane des Kantons, auf dessen Gebiet bei einer Kontrolle auf der Stra-
+3 Die Polizeiorgane des Kantons, auf dessen Gebiet bei einer Kontrolle auf der
 
-sse festgestellt wurde, dass mit einem in einem EU-Mitgliedstaat zugelassenen Fahrzeug oder von einer dort domizilierten Unternehmung in schwerwiegender Weise
-oder wiederholt gegen die Vorschriften über die Beförderung gefährlicher Güter
-verstossen wurde, können den Zulassungsstaat um sachdienliche Auskünfte und die
-Ergreifung von angemessenen Massnahmen ersuchen.
+Strasse festgestellt wurde, dass mit einem in einem EU-Mitgliedstaat zugelassenen
+Fahrzeug oder von einer dort domizilierten Unternehmung in schwerwiegender
+Weise oder wiederholt gegen die Vorschriften über die Beförderung gefährlicher
+Güter verstossen wurde, können den Zulassungsstaat um sachdienliche Auskünfte
+und die Ergreifung von angemessenen Massnahmen ersuchen.
 4 Führt der Zulassungsstaat gestützt auf ein Gesuch nach Absatz 3 eine Kontrolle in
-einer Unternehmung durch, kann ihn die kantonale Zulassungsbehörde um die Bekanntgabe des Resultates ersuchen.
 
+einer Unternehmung durch, kann ihn die kantonale Zulassungsbehörde um die
+Bekanntgabe des Resultates ersuchen.
 Art. 18
 
 Meldungen zu statistischen Zwecken
@@ -386,7 +404,8 @@ dass diesen Pflichten nachgekommen worden ist;
 b.
 
 es als beladende oder entladende Person unterlässt, die zweckmässigen
-Schutzmassnahmen zu treffen, wenn ein freigesetzter Stoff die Umwelt gefährdet.
+Schutzmassnahmen zu treffen, wenn ein freigesetzter Stoff die Umwelt
+gefährdet.
 
 Art. 21
 
@@ -458,10 +477,12 @@ Vollzug
 
 1 Die kantonalen Behörden sorgen für die Durchführung dieser Verordnung.
 2 Sie stellen sicher, dass ein repräsentativer Anteil der Gefahrguttransporte auf der
-Strasse kontrolliert wird.
-3 Für die Genehmigung von Verpackungen, Druckgefässen, Tanks und ihrer Ein-
 
-richtungen sowie des Versands radioaktiver Stoffe sind folgende Behörden, Prüfstellen oder anerkannte Sachverständige zuständig:
+Strasse kontrolliert wird.
+3 Für die Genehmigung von Verpackungen, Druckgefässen, Tanks und ihrer Einrich-
+
+tungen sowie des Versands radioaktiver Stoffe sind folgende Behörden, Prüfstellen
+oder anerkannte Sachverständige zuständig:
 a.
 
 für periodische Prüfungen von Gefässen für Acetylen:
@@ -486,7 +507,8 @@ Strassenverkehr
 
 4 Bei den jährlich vorgeschriebenen Kontrollen für Fahrzeuge, die gefährliche Güter
 
-befördern (vgl. Art. 33 VTS12), werden Tanks, die auf dem Fahrzeug dauerhaft befestigt sind, sowie ihre Ausrüstung einer Sichtkontrolle unterzogen.
+befördern (vgl. Art. 33 VTS13), werden Tanks, die auf dem Fahrzeug dauerhaft
+befestigt sind, sowie ihre Ausrüstung einer Sichtkontrolle unterzogen.
 Art. 26
 
 Meldungen über Ereignisse mit gefährlichen Gütern
@@ -502,20 +524,24 @@ führt die Kontrollen nach Artikel 25 Absatz 2 stichprobenweise und innert angem
 2 Die Kontrollen auf der Strasse werden an Orten durchgeführt, wo Fahrzeuge, bei
 
 denen Verstösse gegen die Vorschriften über die Beförderung gefährlicher Güter
-festgestellt werden, ohne Sicherheitsrisiko in einen vorschriftsgemässen Zustand gebracht oder an Ort und Stelle stillgelegt werden können.
+festgestellt werden, ohne Sicherheitsrisiko in einen vorschriftsgemässen Zustand
+gebracht oder an Ort und Stelle stillgelegt werden können.
 3 Die Polizeibehörden sind verpflichtet, dem Fahrzeugführer oder der Fahrzeugfüh-
 
 rerin eine Kopie der ausgefüllten Prüfliste oder eine Kontrollbescheinigung abzugeben.
-4 Die kantonalen Behörden führen in den Unternehmungen von Absendern, Beför-
+4 Die kantonalen Behörden führen in den Unternehmungen von Absendern, Beförde-
 
-derern und Empfängern Kontrollen durch.
-5 Werden bei einer Kontrolle in einer Unternehmung ein oder mehrere Verstösse ge-
+rern und Empfängern Kontrollen durch.
+5 Werden bei einer Kontrolle in einer Unternehmung ein oder mehrere Verstösse
 
-gen die Vorschriften über die Beförderung gefährlicher Güter festgestellt, muss der
-beabsichtigte Transport in einen vorschriftsgemässen Zustand versetzt werden, bevor das Fahrzeug die Unternehmung verlässt.
-6 Anlässlich von Kontrollen auf der Strasse oder in den Unternehmungen der Absender, Beförderer und Empfänger können Muster von Gütern oder Verpackungen
-verlangt und die Durchführung von Transporten untersagt oder Verpackungen beschlagnahmt werden.
+gegen die Vorschriften über die Beförderung gefährlicher Güter festgestellt, muss
+der beabsichtigte Transport in einen vorschriftsgemässen Zustand versetzt werden,
+bevor das Fahrzeug die Unternehmung verlässt.
+6 Anlässlich
 
+von Kontrollen auf der Strasse oder in den Unternehmungen der
+Absender, Beförderer und Empfänger können Muster von Gütern oder Verpackungen verlangt und die Durchführung von Transporten untersagt oder Verpackungen
+beschlagnahmt werden.
 Art. 28
 
 Anpassungen und Weisungen
@@ -525,7 +551,7 @@ Anpassungen und Weisungen
 Umwelt, Verkehr, Energie und Kommunikation (Departement) erlassen und geändert werden.
 2 Das Departement kann für den Vollzug dieser Verordnung Weisungen erlassen.
 
-12
+13
 
 8
 
@@ -540,33 +566,33 @@ Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 17. April 198513 über die Beförderung gefährlicher Güter auf
+1 Die Verordnung vom 17. April 198514 über die Beförderung gefährlicher Güter auf
 
 der Strasse wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Ordnungsbussenverordnung vom 4. März 199614
+1. Ordnungsbussenverordnung vom 4. März 199615
 Anhang 1 Ziff. 104 und 105
 ...
-2. Verordnung vom 19. Juni 199515 über die technischen Anforderungen
+2. Verordnung vom 19. Juni 199516 über die technischen Anforderungen
 an Strassenfahrzeuge
 Art. 1 Abs. 4
 ...
 Art. 3 Abs. 3 Bst. r
 ...
-3. Verordnung vom 19. Juni 199516 über Gebühren des Bundesamtes
+3. Verordnung vom 19. Juni 199517 über Gebühren des Bundesamtes
 für Strassen im Bereich der Strassenverkehrsgesetzgebung
 Anhang 1 Ziff. 3
 ...
-4. Verkehrsversicherungsverordnung vom 20. November 195917
+4. Verkehrsversicherungsverordnung vom 20. November 195918
 Art. 12 Abs. 1
 ...
 
-13
 14
 15
 16
 17
+18
 
 [AS 1985 620 , 1989 2482, 1994 3006 Art. 36 Ziff. 3, 1995 4425 Anhang 1 Ziff. II 11
 4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II, 2002 1183]
@@ -581,20 +607,19 @@ SR 741.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Strassenverkehr
 
-5. Verordnung vom 19. Juni 199518 über die Typengenehmigung
+5. Verordnung vom 19. Juni 199519 über die Typengenehmigung
 von Strassenfahrzeugen
 Anhang 1, Ziffer 2.3, 7. Lemma
 Aufgehoben
-6. Verordnung vom 15. Juni 200119 über Gefahrgutbeauftragte für
+6. Verordnung vom 15. Juni 200120 über Gefahrgutbeauftragte für
 die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässer
 Art. 3 Bst. b
 ...
-
 Art. 30
 
 Übergangsbestimmung
 
-Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1520 der Verordnung vom 17. April 198521 über die Beförderung gefährlicher Güter auf der Strasse
+Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1521 der Verordnung vom 17. April 198522 über die Beförderung gefährlicher Güter auf der Strasse
 ersetzen bis zum nächsten Halterwechsel oder bis zur nächsten Fahrzeugprüfung die
 gemäss ADR geforderte Zulassungsbescheinigung.
 Art. 31
@@ -603,10 +628,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-18
 19
 20
 21
+22
 
 10
 
@@ -618,14 +643,21 @@ AS 1994 3006
 Beförderung gefährlicher Güter auf der Strasse
 
 741.621
+Anhänge 1 und 223
+Anhang 324
 
-Anhänge 1–322
+23
 
-22
+24
 
-Der Text dieser Anhänge und ihrer Änderungen wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke können beim BBL, Vertrieb Publikationen, 3003 Bern,
-bezogen werden (siehe AS 2002 4224).
+Diese Anhänge und ihre Änderungen werden weder in der AS noch in der SR
+veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
+Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen
+werden (siehe AS 2002 4224, 2005 2351).
+Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
+veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
+Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen
+werden (siehe AS 2002 4224).
 
 11
 
