@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/762"
 title: "Ordonnance du 5 décembre 2003 concernant l'appréciation médicale de l'aptitude au service de protection civile et de l'aptitude à faire du service de protection civile (OAMP)"
 short: "AMP"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20040101-fr-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20050701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ astreintes à servir dans la protection civile
 520.15
 
 (OAMP)
-du 5 décembre 2003 (Etat le 30 décembre 2003)
+du 5 décembre 2003 (Etat le 12 juillet 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la
@@ -63,7 +63,8 @@ RO 2003 5179
 1
 RS 520.1
 2
-RS 511.12
+[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1]. Voir actuellement l'O du 24 nov. 2004 sur l'appréciation médicale de l'aptitude au service et à faire
+service (RS 511.12).
 
 1
 
@@ -136,12 +137,12 @@ Notification de la décision
 
 mise à l’appréciation médicale; il la renseigne sur une affection éventuelle et
 l’informe des possibilités de recours dont elle dispose.
-
 3
 
 2
 
-RS 511.12
+[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1]. Voir actuellement l'O du 24 nov. 2004 sur l'appréciation médicale de l'aptitude au service et à faire
+service (RS 511.12).
 
 Appréciation médicale des personnes astreintes à servir
 
@@ -184,9 +185,9 @@ e.
 le service administratif cantonal compétent en matière de protection civile,
 en vertu de son devoir de surveillance;
 
-f.
+f.4
 
-l’Office fédéral de l’assurance militaire pour ses assurés;
+l’assurance militaire pour ses assurés;
 
 g.
 
@@ -214,9 +215,11 @@ envoyant une convocation. Il désigne la Commission de visite sanitaire (CVS) co
 3 Si la demande est agréée, le SMM communique par écrit la décision à la personne
 astreinte, au demandeur et au service administratif cantonal compétent en matière de
 protection civile.
-4 Si la demande n’est pas agréée, le SMM communique par écrit la décision à la per-
 
-sonne astreinte et au demandeur.
+4
+
+Nouvelle teneur selon le ch. 6 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
 
 3
 
@@ -224,6 +227,9 @@ sonne astreinte et au demandeur.
 
 Protection de la population et protection civile
 
+4 Si la demande n’est pas agréée, le SMM communique par écrit la décision à la per-
+
+sonne astreinte et au demandeur.
 Art. 10
 
 Convocation
@@ -251,9 +257,9 @@ a.
 
 la personne concernée par la décision ou son représentant légal;
 
-b.
+b.5
 
-l’Office fédéral de l’assurance militaire;
+l’assurance militaire;
 
 c.
 
@@ -264,13 +270,18 @@ d.
 
 les médecins du SMM.
 
-3 La procédure de recours est réglée conformément aux art. 47 à 51 OAMAS4.
+3 La procédure de recours est réglée conformément aux art. 47 à 51 OAMAS6.
 
 Art. 12
 
 Révision
 
 1 Une révision est à tout moment possible si:
+
+5
+6
+
+4
 
 a.
 
@@ -286,22 +297,19 @@ c.
 lors de la procédure d’appréciation médicale, des prescriptions qui auraient
 certainement conduit à une autre décision n’ont pas été respectées.
 
-2 Ont qualité pour demander une révision les personnes et les services habilités à
-
-recourir.
-3 La procédure de révision est réglée conformément à l’art. 53 OAMAS5.
-
-4
-5
-
-4
-
-RS 511.12
-RS 511.12
+Nouvelle teneur selon le ch. 6 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+1er juillet 2005 (RO 2005 2885).
+[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1]. Voir actuellement l'O du 24 nov. 2004 sur l'appréciation médicale de l'aptitude au service et à faire
+service (RS 511.12).
 
 Appréciation médicale des personnes astreintes à servir
 
 520.15
+
+2 Ont qualité pour demander une révision les personnes et les services habilités à
+
+recourir.
+3 La procédure de révision est réglée conformément à l’art. 53 OAMAS7.
 
 Chapitre 3
 Appréciation médicale permettant de constater l’aptitude à effectuer
@@ -370,6 +378,17 @@ ou transférée à l’hôpital, une fois le traitement terminé.
 
 service doivent être traitées conformément aux instructions du médecin compétent
 ou dispensées de certaines activités.
+7
+
+[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1]. Voir actuellement l'O du 24 nov. 2004 sur l'appréciation médicale de l'aptitude au service et à faire
+service (RS 511.12).
+
+5
+
+520.15
+
+Protection de la population et protection civile
+
 7 Lorsqu’un contrôle de l’aptitude au service est nécessaire, le médecin compétent
 
 adresse, conformément à l’art. 15, une demande au SMM en y joignant les documents médicaux correspondants.
@@ -382,11 +401,6 @@ a.
 
 pour les décisions aux termes de l’art. 14, al. 1, let. a: au médecin-conseil de
 l’autorité chargée de la convocation;
-5
-
-520.15
-
-Protection de la population et protection civile
 
 b.
 
@@ -435,14 +449,17 @@ Droits et obligations des personnes astreintes
 
 demandée doivent se soumettre aux examens médicaux ordonnés par le service administratif cantonal compétent en matière de protection civile. Toute infraction est
 punissable conformément à l’art. 68, al. 1, LPPCi.
-2 Les examens médicaux effectués par un médecin-conseil ou par un spécialiste en
-dehors du service ne donnent droit ni à la solde, ni à l’allocation pour perte de gain,
-ni au remboursement des dépenses occasionnées; les personnes astreintes ne sont pas
-non plus couvertes par l’assurance militaire.
 
 6
 
 Appréciation médicale des personnes astreintes à servir
+
+520.15
+
+2 Les examens médicaux effectués par un médecin-conseil ou par un spécialiste en
+dehors du service ne donnent droit ni à la solde, ni à l’allocation pour perte de gain,
+ni au remboursement des dépenses occasionnées; les personnes astreintes ne sont pas
+non plus couvertes par l’assurance militaire.
 
 Chapitre 4
 
@@ -451,8 +468,6 @@ Dispositions communes
 Art. 20
 
 Devoir de discrétion
-
-520.15
 
 Les personnes qui collaborent ou assistent à l’examen médical et à l’appréciation
 médicale des intéressés sont tenues de garder le secret de service, le secret de fonction ou le secret professionnel.
@@ -471,7 +486,7 @@ par les médecins-conseils des cantons.
 3 Les données médicales en possession des cantons doivent être mises à la disposi-
 
 tion du SMM s’il s’agit de procéder à un examen de l’aptitude au service.
-4 Le traitement des données médicales est réglé par les art. 14 à 20 de l’OAMAS6.
+4 Le traitement des données médicales est réglé par les art. 14 à 20 de l’OAMAS8.
 
 Chapitre 5
 
@@ -487,30 +502,29 @@ Art. 23
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFJP du 19 octobre 1994 sur l’appréciation médicale des personnes astreintes à servir dans la protection civile7 est abrogée.
-Art. 24
+L’ordonnance du DFJP du 19 octobre 1994 sur l’appréciation médicale des personnes astreintes à servir dans la protection civile9 est abrogée.
 
-Modification du droit en vigueur
-
-L’ordonnance du 10 avril 2002 sur le recrutement (OREC)8 est modifiée comme
-suit:
-Art. 13, al. 4
-...
-
-6
-7
 8
 
-RS 511.12
+9
+
+[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1]. Voir actuellement l'O du 24 nov. 2004 sur l'appréciation médicale de l'aptitude au service et à faire
+service (RS 511.12).
 [RO 1994 2749]
-RS 511.11. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 7
 
 520.15
+Art. 24
 
 Protection de la population et protection civile
 
+Modification du droit en vigueur
+
+L’ordonnance du 10 avril 2002 sur le recrutement (OREC)10 est modifiée comme
+suit:
+Art. 13, al. 4
+...
 Art. 27, al. 4
 ...
 Art. 25
@@ -519,4 +533,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
+10
+
 8
+
+RS 511.11. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
