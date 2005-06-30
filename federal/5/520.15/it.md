@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/762"
 title: "Ordinanza del 5 dicembre 2003 concernente l'apprezzamento medico dell'idoneità al servizio di protezione civile e dell'idoneità a prestare servizio di protezione civile (OAMP)"
 short: "OAMP"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20040101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/762/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-762-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ all’obbligo di prestare servizio di protezione civile
 520.15
 
 (OAMP)
-del 5 dicembre 2003 (Stato 30 dicembre 2003)
+del 5 dicembre 2003 (Stato 12 luglio 2005)
 
 Il Consiglio federale,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -60,7 +60,8 @@ RU 2003 5179
 1
 RS 520.1
 2
-RS 511.12
+[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Vedi l'O del 24 nov.
+2004 (RS 511.12).
 
 1
 
@@ -133,19 +134,22 @@ lo informa su un’eventuale affezione e sulle possibilità di ricorso a sua dis
 2 Ogni decisione della CVSR è inoltre notificata per scritto mediante l’apposito
 
 modulo.
-3 Il termine di ricorso di 30 giorni decorre dal momento in cui la persona interessata
 
-riceve il modulo.
 3
 
 2
 
-RS 511.12
+[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Vedi ora l'O del 24
+nov. 2004 (RS 511.12).
 
 Apprezzamento medico delle persone soggette
 all’obbligo di prestare servizio di protezione civile
 
 520.15
+
+3 Il termine di ricorso di 30 giorni decorre dal momento in cui la persona interessata
+
+riceve il modulo.
 
 Sezione 2:
 Controllo dell’idoneità al servizio dei militi della protezione civile
@@ -176,9 +180,9 @@ e.
 l’organo cantonale responsabile della protezione civile nell’ambito della sua
 funzione di vigilanza;
 
-f.
+f.4
 
-l’Ufficio federale dell’assicurazione militare per i suoi assicurati;
+l’assicurazione militare per i suoi assicurati;
 
 g.
 
@@ -211,15 +215,20 @@ singoli casi, decidere anche in assenza della persona interessata.
 3 Se la domanda è accolta, il SMM informa per scritto il milite della protezione
 
 civile, il richiedente e l’organo cantonale responsabile della protezione civile.
-4 Se la domanda non è accolta, il SMM informa per iscritto il milite della protezione
 
-civile e il richiedente.
+4
+
+Nuovo testo giusta il n. 6 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
 
 3
 
 520.15
 
 Protezione della popolazione e protezione civile
+
+4 Se la domanda non è accolta, il SMM informa per iscritto il milite della protezione
+civile e il richiedente.
 
 Art. 10
 
@@ -245,10 +254,7 @@ a.
 
 la persona oggetto della decisione o il suo rappresentante legale;
 
-b.
-
-l’Ufficio federale dell’assicurazione militare;
-
+b.5 l’assicurazione militare;
 c.
 
 la direzione medica delle cliniche e degli ospedali psichiatrici, degli istituti
@@ -259,7 +265,7 @@ d.
 
 i medici del SMM.
 
-3 La procedura di ricorso è retta dagli articoli 47–51 OAMIS4.
+3 La procedura di ricorso è retta dagli articoli 47–51 OAMIS6.
 
 Art. 12
 
@@ -282,15 +288,20 @@ nella procedura dell’apprezzamento medico sono state violate prescrizioni il
 cui rispetto avrebbe portato, con ogni probabilità, a una decisione diversa.
 
 2 Tutti gli aventi diritto di ricorso possono presentare una domanda di revisione.
-3 La procedura di revisione è retta dall’articolo 53 OAMIS5.
+3 La procedura di revisione è retta dall’articolo 53 OAMIS7.
 
-4
 5
+6
+7
 
 4
 
-RS 511.12
-RS 511.12
+Nuovo testo giusta il n. 6 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
+[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Vedi ora l'O del 24
+nov. 2004 (RS 511.12).
+[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Vedi ora l'O del 24
+nov. 2004 (RS 511.12).
 
 Apprezzamento medico delle persone soggette
 all’obbligo di prestare servizio di protezione civile
@@ -464,7 +475,7 @@ di fiducia dei Cantoni.
 3 In caso di verifica dell’idoneità al servizio, i dati sanitari dei Cantoni sono messi a
 
 disposizione del SMM.
-4 Il trattamento dei dati sanitari è retto dagli articoli 14–20 dell’OAMIS6.
+4 Il trattamento dei dati sanitari è retto dagli articoli 14–20 dell’OAMIS8.
 
 Capitolo 5: Disposizioni finali
 Art. 22
@@ -477,12 +488,12 @@ Art. 23
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFGP del 19 ottobre 19947 sull’apprezzamento medico delle persone obbligate a servire nella protezione civile è abrogata.
+L’ordinanza del DFGP del 19 ottobre 19949 sull’apprezzamento medico delle persone obbligate a servire nella protezione civile è abrogata.
 Art. 24
 
 Modifica del diritto vigente
 
-L’ordinanza del 10 aprile 20028 sul reclutamento (OREC) è modificata come segue:
+L’ordinanza del 10 aprile 200210 sul reclutamento (OREC) è modificata come segue:
 Art. 13 cpv. 4
 ...
 Art. 27 cpv. 4
@@ -493,11 +504,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-6
-7
 8
+9
+10
 
-RS 511.12
+[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Vedi ora l'O del 24
+nov. 2004 (RS 511.12).
 [RU 1994 2749]
 RS 511.11. Le modificazioni qui appresso sono state inserite nell’O menzionata.
 
