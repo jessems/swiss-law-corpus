@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordinanza del 30 novembre 2001 sull'adempimento di compiti di polizia giudiziaria in seno all'Ufficio federale di polizia"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20020101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,17 @@ in seno all’Ufficio federale di polizia
 
 360.1
 
-del 30 novembre 2001 (Stato 29 gennaio 2002)
+del 30 novembre 2001 (Stato 28 giugno 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1, 2, 4 capoverso 1, 6 capoverso 2, 11 capoverso 1, 13 capoverso 1
-della legge federale del 7 ottobre 19941 sugli Uffici centrali di polizia giudiziaria
-della Confederazione (LUC);
-visti gli articoli 17, 27 e 100-124 della legge federale del 15 giugno 19342 sulla procedura penale;
-visti gli articoli 264, 322ter-322octies, 340, 340bis, 351ter-351sexies del Codice penale3
+della legge federale del 7 ottobre 19941 sugli Uffici centrali di polizia giudiziaria della
+Confederazione (LUC);
+visti gli articoli 17, 27 e 100–124 della legge federale del 15 giugno 19342
+sulla procedura penale;
+visti gli articoli 264, 322ter–322octies, 340, 340bis, 351ter–351sexies del Codice penale3
 (CP),
 ordina:
-
 Art. 1
 
 Polizia giudiziaria federale in seno all’Ufficio federale di polizia
@@ -42,8 +42,8 @@ Ufficio centrale per la lotta contro la criminalità organizzata, ai sensi dell�
 c.
 
 Ufficio centrale per la lotta contro il traffico illegale di stupefacenti, ai sensi
-dell’articolo 9 LUC e dell’articolo 29 della legge federale del 3 ottobre
-19514 sugli stupefacenti;
+dell’articolo 9 LUC e dell’articolo 29 della legge federale del 3 ottobre 19514
+sugli stupefacenti;
 
 d.
 
@@ -53,14 +53,15 @@ lotta contro la falsificazione delle monete;
 
 e.
 
-Ufficio centrale per la lotta contro la tratta delle bianche, ai sensi dell’articolo 1 dell’Accordo internazionale del 18 maggio 19046 inteso a garantire
-una protezione efficace contro il traffico criminale conosciuto sotto il nome
-di tratta delle bianche;
+Ufficio centrale per la lotta contro la tratta delle bianche, ai sensi dell’articolo
+1 dell’Accordo internazionale del 18 maggio 19046 inteso a garantire una
+protezione efficace contro il traffico criminale conosciuto sotto il nome di
+tratta delle bianche;
 
 f.
 
-Ufficio centrale per la lotta contro la diffusione delle pubblicazioni oscene,
-ai sensi dell’articolo 1 dell’Accordo internazionale del 4 maggio 19107 per
+Ufficio centrale per la lotta contro la diffusione delle pubblicazioni oscene, ai
+sensi dell’articolo 1 dell’Accordo internazionale del 4 maggio 1910 7 per
 reprimere la diffusione delle pubblicazioni oscene.
 
 RU 2002 163
@@ -89,17 +90,18 @@ Art. 2
 
 Compiti di polizia giudiziaria
 
-1 In qualità di polizia giudiziaria della Confederazione, la Polizia giudiziaria fede-
+1 In qualità di polizia giudiziaria della Confederazione, la Polizia giudiziaria federale
 
-rale esegue, sotto la direzione del Ministero pubblico della Confederazione, indagini
+esegue, sotto la direzione del Ministero pubblico della Confederazione, indagini
 preliminari e investigazioni nella sfera di competenza della Confederazione, se sussistono indizi e informazioni che motivano un sospetto di reato.
 2 Nell’ambito della sua attività di polizia giudiziaria, la Polizia giudiziaria federale
 
-effettua analisi operative tese a fornire aiuto e sostegno nel trattamento di casi complessi.
+effettua analisi operative tese a fornire aiuto e sostegno nel trattamento di casi
+complessi.
 3 La comunicazione di dati provenienti da investigazioni di polizia giudiziaria è retta
 
 dalle prescrizioni della legge federale del 15 giugno 1934 sulla procedura penale
-nonché dalla legge federale del 20 marzo 19818 sull’assistenza internazionale in
+nonché dalla legge federale del 20 marzo 1981 8 sull’assistenza internazionale in
 materia penale.
 Art. 3
 
@@ -107,10 +109,11 @@ Compiti quale Ufficio centrale di polizia giudiziaria
 
 1 In qualità di Ufficio centrale per la lotta contro la criminalità organizzata e attiva a
 
-livello internazionale, la Polizia giudiziaria federale svolge i compiti d’informazione
-e coordinamento previsti nell’articolo 2 lettere a, b, d ed e LUC.
-2 Nell’ambito della sua attività di coordinamento, la Polizia giudiziaria federale garantisce:
+livello internazionale, la Polizia giudiziaria federale svolge i compiti d’informazione e
+coordinamento previsti nell’articolo 2 lettere a, b, d ed e LUC.
+2 Nell’ambito della sua attività di coordinamento, la Polizia giudiziaria federale
 
+garantisce:
 a.
 
 il contatto con le autorità nazionali ed estere di perseguimento penale e di
@@ -135,8 +138,10 @@ l’analisi dei dati relativi a gruppi di autori, segnatamente la loro provenien
 commetterli. I rapporti di situazione sono allestiti a destinazione del Dipartimento
 federale di giustizia e polizia e delle autorità di perseguimento penale della Confederazione e dei Cantoni. Essi possono essere resi accessibili sotto forma anonimizzata
 anche ad altre autorità o organizzazioni sempreché siano necessari all’adempimento
-dei loro compiti. Si può rinunciare ad anonimizzare i dati qualora le autorità di perseguimento penale abbiano già reso noto al pubblico l’identità degli interessati e le
-fattispecie che li concernono. È fatta salva la comunicazione di dati personali ai sensi degli articoli 5-7.
+dei loro compiti. Si può rinunciare ad anonimizzare i dati qualora le autorità di
+perseguimento penale abbiano già reso noto al pubblico l’identità degli interessati e le
+fattispecie che li concernono. È fatta salva la comunicazione di dati personali ai sensi
+degli articoli 5–7.
 
 8
 
@@ -158,12 +163,15 @@ collaborare e a informare ai sensi dell’articolo 4 LUC:
 a.
 
 autorità di perseguimento penale, segnatamente pubblici ministeri, giudici
-istruttori, autorità preposte all’assistenza giudiziaria e organi di polizia giudiziaria della Confederazione e dei Cantoni;
+istruttori, autorità preposte all’assistenza giudiziaria e organi di polizia
+giudiziaria della Confederazione e dei Cantoni;
 
 b.
 
-servizi di polizia, segnatamente organi di polizia di sicurezza e amministrativa della Confederazione e dei Cantoni, nonché autorità della Confederazione incaricate dell’esecuzione della legge federale del 21 marzo 19979
-sulle misure per la salvaguardia della sicurezza interna (LMSI);
+servizi di polizia, segnatamente organi di polizia di sicurezza e amministrativa
+della Confederazione e dei Cantoni, nonché autorità della Confederazione
+incaricate dell’esecuzione della legge federale del 21 marzo 1997 9 sulle
+misure per la salvaguardia della sicurezza interna (LMSI);
 
 c.
 
@@ -176,8 +184,9 @@ degli stranieri e sono competenti in materia d’entrata e soggiorno degli stran
 
 e.
 
-controlli degli abitanti e registri pubblici, segnatamente registri di commercio, di stato civile, fiscale, della circolazione stradale, dell’aviazione civile
-nonché registro fondiario;
+controlli degli abitanti e registri pubblici, segnatamente registri di commercio,
+di stato civile, fiscale, della circolazione stradale, dell’aviazione civile nonché
+registro fondiario;
 
 f.
 
@@ -189,15 +198,16 @@ autorità competenti per il rilascio dei permessi nell’ambito della circolazio
 di determinati beni.
 
 2 Le autorità di cui al capoverso 1 sono tenute a fornire informazioni qualora i dati
-
-personali richiesti siano indispensabili all’adempimento dei compiti legali della Polizia giudiziaria federale. Inoltre esse trasmettono alla Polizia giudiziaria federale
+personali richiesti siano indispensabili all’adempimento dei compiti legali della
+Polizia giudiziaria federale. Inoltre esse trasmettono alla Polizia giudiziaria federale
 tutti i dati, non relativi a persone, che la Polizia giudiziaria federale necessita per
 l’adempimento del mandato legale e le forniscono appoggio logistico.
 3 Le informazioni di cui al capoverso 2 comprendono segnatamente:
 
 a.
 
-informazioni di natura tecnica o statistica, relative a reati, Paesi e popolazioni, nonché indicazioni sui metodi utilizzati per commettere i reati;
+informazioni di natura tecnica o statistica, relative a reati, Paesi e popolazioni,
+nonché indicazioni sui metodi utilizzati per commettere i reati;
 
 b.
 
@@ -206,10 +216,12 @@ reciproca consultazione e nell’ambito delle possibilità d’ordine personale 
 finanziario.
 
 4 Per la domanda d’assistenza amministrativa la Polizia giudiziaria federale fornisce,
-di norma, una motivazione orale sommaria al servizio al quale ha chiesto informazioni. Essa può rifiutare di fornire una motivazione qualora si tratti di informazioni
-di portata minore, oppure qualora i diritti della personalità dell’interessato potessero
+
+di norma, una motivazione orale sommaria al servizio al quale ha chiesto informazioni. Essa può rifiutare di fornire una motivazione qualora si tratti di informazioni di
+portata minore, oppure qualora i diritti della personalità dell’interessato potessero
 risultarne pregiudicati. In caso di informazioni di vasta portata, il servizio richiesto
-può esigere una motivazione scritta della domanda. La motivazione scritta può essere presentata posteriormente quando vi sia pericolo nel ritardo.
+può esigere una motivazione scritta della domanda. La motivazione scritta può essere
+presentata posteriormente quando vi sia pericolo nel ritardo.
 
 9
 
@@ -222,9 +234,9 @@ RS 120
 Coordinamento e prestazioni di servizio della polizia
 
 5 La Polizia giudiziaria federale può fissare temi d’informazione prioritari nonché
+
 standardizzare il rilascio delle informazioni. A questo proposito si tiene conto, in
 particolare, delle richieste delle autorità cantonali di perseguimento penale e di polizia.
-
 Art. 5
 
 Comunicazione di dati personali ad autorità tenute a fornire
@@ -232,9 +244,8 @@ informazioni
 
 1 Per ottenere le informazioni di cui necessita e per motivare le sue domande d’assistenza amministrativa, la Polizia giudiziaria federale può comunicare i dati personali
 alle autorità menzionate nell’articolo 4.
-2 La Polizia giudiziaria federale può inoltre comunicare spontaneamente i dati per-
+2 La Polizia giudiziaria federale può inoltre comunicare spontaneamente i dati personali alle seguenti autorità, a sostegno dell’adempimento dei loro compiti legali:
 
-sonali alle seguenti autorità, a sostegno dell’adempimento dei loro compiti legali:
 a.
 
 autorità di cui all’articolo 4 capoverso 1 lettera a, per i loro procedimenti
@@ -258,7 +269,8 @@ Comunicazione di dati personali ad altri destinatari
 
 1 Per ottenere le informazioni di cui necessita e per motivare le sue domande d’as-
 
-sistenza amministrativa, la Polizia giudiziaria federale può comunicare i dati personali ai seguenti altri destinatari:
+sistenza amministrativa, la Polizia giudiziaria federale può comunicare i dati personali
+ai seguenti altri destinatari:
 
 10
 
@@ -274,8 +286,7 @@ autorità competenti in materia di corrispondenza postale, telefonica e telegraf
 
 c.
 
-autorità di altri Paesi che svolgono funzioni di perseguimento penale e di
-polizia nella misura in cui siano adempiute le premesse di cui all’articolo 13
+autorità di altri Paesi che svolgono funzioni di perseguimento penale e di polizia nella misura in cui siano adempiute le premesse di cui all’articolo 13
 capoverso 2 LUC;
 
 d.
@@ -347,7 +358,8 @@ altri servizi dell’Ufficio federale di polizia;
 b.
 
 autorità di altri Paesi, che svolgono funzioni di perseguimento penale, per le
-loro investigazioni di polizia giudiziaria sempreché siano adempiute le premesse di cui all’articolo 13 capoverso 2 LUC;
+loro investigazioni di polizia giudiziaria sempreché siano adempiute le
+premesse di cui all’articolo 13 capoverso 2 LUC;
 
 c.
 
@@ -364,18 +376,19 @@ Amministrazione federale delle finanze, per i suoi procedimenti penali amministr
 f.
 
 Commissione federale delle banche, a sostegno dell’attività di vigilanza
-svolta nell’ambito della legislazione su banche, borse e fondi d’investimento, sempreché si tratti di informazioni attendibili, necessarie in sede di
-procedimento o atte ad avviare un procedimento;
+svolta nell’ambito della legislazione su banche, borse e fondi d’investimento,
+sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
 
 g.
 
-Commissione federale delle case da gioco, a sostegno dell’attività di vigilanza svolta nell’ambito della legislazione sulle case da gioco;
+Commissione federale delle case da gioco, a sostegno dell’attività di vigilanza
+svolta nell’ambito della legislazione sulle case da gioco;
 
 h.
 
 Servizio di controllo in materia di riciclaggio di denaro, a sostegno dell’attività di vigilanza nell’ambito della legge del 10 ottobre 199712 sul riciclaggio
-di denaro, sempreché si tratti di informazioni attendibili, necessarie in sede
-di procedimento o atte ad avviare un procedimento;
+di denaro, sempreché si tratti di informazioni attendibili, necessarie in sede di
+procedimento o atte ad avviare un procedimento;
 
 RS 120
 RS 955.0
@@ -394,29 +407,37 @@ capoverso 4 lettere c e d LMSI, per i loro accertamenti, sempreché si tratti di
 informazioni attendibili.
 
 3 Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della
+Confederazione e dei Cantoni nonché all’Incaricato federale della protezione dei dati
+per l’adempimento delle loro funzioni di controllo.
+4 La Polizia giudiziaria federale deve offrire all’Archivio federale, per l’archivia-
 
-Confederazione e dei Cantoni nonché all’Incaricato federale della protezione dei
-dati per l’adempimento delle loro funzioni di controllo.
-4 La Polizia giudiziaria federale deve offrire all’Archivio federale, per l’archiviazione, tutti i documenti di cui non ha più bisogno in modo permanente ai sensi della
+zione, tutti i documenti di cui non ha più bisogno in modo permanente ai sensi della
 legge federale del 26 giugno 199813 sull’archiviazione.
-
 Art. 7
 
 Restrizioni della comunicazione di dati
 
 1 In occasione della comunicazione di dati occorre tenere conto dei divieti d’utiliz-
 
-zazione. La Polizia giudiziaria federale può comunicare a Stati esteri dati concernenti richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione e
-persone ammesse provvisoriamente, soltanto previa consultazione dell’ufficio federale competente.
-2 La Polizia giudiziaria federale nega o limita la comunicazione di dati qualora interessi preponderanti pubblici o privati vi si oppongano.
+zazione. La Polizia giudiziaria federale può comunicare a Stati esteri dati concernenti
+richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione e persone
+ammesse provvisoriamente, soltanto previa consultazione dell’ufficio federale
+competente.
+2 La Polizia giudiziaria federale nega o limita la comunicazione di dati qualora inte-
+
+ressi preponderanti pubblici o privati vi si oppongano.
 3 Nell’ambito di una procedura d’investigazione di polizia giudiziaria, gli organi
+
 preposti al perseguimento penale o i servizi di polizia che collaborano con la Polizia
-giudiziaria federale possono comunicare i dati di cui dispongono alle altre autorità
-di perseguimento penale e di polizia del loro Cantone. La Polizia giudiziaria federale deve esserne informata.
+giudiziaria federale possono comunicare i dati di cui dispongono alle altre autorità di
+perseguimento penale e di polizia del loro Cantone. La Polizia giudiziaria federale
+deve esserne informata.
 4 In occasione di ogni comunicazione, i destinatari devono essere informati sull’at-
 
-tendibilità e attualità dei dati. Essi possono utilizzare i dati soltanto per lo scopo per
-il quale sono stati loro comunicati. Devono essere messi a conoscenza delle restrizioni d’uso e del fatto che la Polizia giudiziaria federale si riserva il diritto di informarsi in merito all’impiego dei dati.
+tendibilità e attualità dei dati. Essi possono utilizzare i dati soltanto per lo scopo per il
+quale sono stati loro comunicati. Devono essere messi a conoscenza delle restrizioni
+d’uso e del fatto che la Polizia giudiziaria federale si riserva il diritto di informarsi in
+merito all’impiego dei dati.
 Art. 8
 
 Agenti di collegamento
@@ -433,10 +454,10 @@ subordinati alla Polizia giudiziaria federale.
 
 a.
 
-tutela di tutti gli interessi delle autorità svizzere di perseguimento penale
-nello Stato ospitante nei settori della criminalità organizzata come pure in
-altri casi rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria,
-nonché, a titolo supplementare, nel campo della criminalità economica;
+tutela di tutti gli interessi delle autorità svizzere di perseguimento penale nello
+Stato ospitante nei settori della criminalità organizzata come pure in altri casi
+rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria, nonché, a
+titolo supplementare, nel campo della criminalità economica;
 
 b.
 
@@ -470,10 +491,12 @@ d’estradizione riguardanti autorità svizzere.
 
 3 Per adempiere i loro compiti gli agenti di collegamento collaborano con le autorità
 
-estere ai sensi dell’articolo 13 capoverso 2 LUC e dell’articolo 6 capoverso 2 lettere a e b della presente ordinanza. Per la collaborazione con le autorità svizzere si
-applicano gli articoli 4-7.
-4 La conclusione di accordi con l’estero sullo stazionamento degli agenti di collegamento spetta al Dipartimento federale di giustizia e polizia.
+estere ai sensi dell’articolo 13 capoverso 2 LUC e dell’articolo 6 capoverso 2 lettere a
+e b della presente ordinanza. Per la collaborazione con le autorità svizzere si applicano
+gli articoli 4–7.
+4 La conclusione di accordi con l’estero sullo stazionamento degli agenti di collega-
 
+mento spetta al Dipartimento federale di giustizia e polizia.
 Art. 9
 
 Obbligo d’informazione nel settore della criminalità organizzata
@@ -483,8 +506,9 @@ Obbligo d’informazione nel settore della criminalità organizzata
 dono i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria di Confederazione e Cantoni. Le
 informazioni che tali autorità sono tenute a comunicare alla Polizia giudiziaria federale hanno lo scopo di fornire reciproco sostegno per facilitare l’adempimento dei
 compiti legali.
-2 Vanno comunicate l’apertura e l’archiviazione di procedure d’investigazione nonché le informazioni di polizia giudiziaria in merito a:
+2 Vanno comunicate l’apertura e l’archiviazione di procedure d’investigazione non-
 
+ché le informazioni di polizia giudiziaria in merito a:
 a.
 
 organizzazioni per le quali sussiste un sospetto sufficientemente fondato che
@@ -503,17 +527,16 @@ che appartengano o sostengano un’organizzazione ai sensi della lettera a;
 d.
 
 persone nei riguardi delle quali sussistono sospetti sufficientemente fondati
-che preparino, commettano o sostengano reati ai sensi dell’articolo 340bis
-CP.
+che preparino, commettano o sostengano reati ai sensi dell’articolo 340bis CP.
 
-3 La Polizia giudiziaria federale può informare regolarmente in merito a indicatori
+3 La Polizia giudiziaria federale può informare regolarmente in merito a indicatori che
 
-che facciano supporre l’esistenza di organizzazioni ai sensi dell’articolo 260ter numero 1 capoverso 1 CP.
+facciano supporre l’esistenza di organizzazioni ai sensi dell’articolo 260ter numero 1
+capoverso 1 CP.
 
 7
 
 360.1
-
 Art. 10
 
 Coordinamento e prestazioni di servizio della polizia
@@ -522,28 +545,36 @@ Obbligo d’informazione nel settore del traffico illegale
 di stupefacenti
 
 1 Soggiacciono all’obbligo d’informazione di cui all’articolo 10 LUC le autorità di
+
 perseguimento penale, segnatamente i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria dei
 Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 195114
 sugli stupefacenti.
-2 Conformemente all’articolo 10 LUC vanno comunicate tutte le procedure d’investigazione avviate per infrazioni alla legge federale del 3 ottobre 1951 sugli stupefacenti, nonché le relative misure tecniche di vigilanza. Ove l’infrazione riguardi soltanto il consumo e il traffico di esigue quantità di stupefacenti, ci si può limitare, indicando tale circostanza, a fornire informazioni concise.
+2 Conformemente all’articolo 10 LUC vanno comunicate tutte le procedure d’inve-
 
+stigazione avviate per infrazioni alla legge federale del 3 ottobre 1951 sugli stupefacenti, nonché le relative misure tecniche di vigilanza. Ove l’infrazione riguardi
+soltanto il consumo e il traffico di esigue quantità di stupefacenti, ci si può limitare,
+indicando tale circostanza, a fornire informazioni concise.
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 novembre 199715 sugli Uffici centrali di polizia giudiziaria in
-seno all’Ufficio federale di polizia è abrogata.
+L’ordinanza del 19 novembre 199715 sugli Uffici centrali di polizia giudiziaria in seno
+all’Ufficio federale di polizia è abrogata.
 Art. 12
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° gennaio 2002 con effetto al più tardi sino
+1 La presente ordinanza entra in vigore il 1° gennaio 2002 con effetto al più tardi sino
+
 al 30 giugno 2005.
+2 La sua validità è prorogata fino al 30 giugno 2007.16
 
 14
 15
+16
 
 8
 
 RS 812.121
 [RU 1998 34, 2000 766 art. 125 n. 1]
+Introdotto dal n. I dell’O del 22 giu. 2005 (RU 2005 2503).
