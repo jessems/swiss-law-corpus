@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "372.1"
 title: "Gesetz über Mutterschaftsbeiträge"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/74577/de"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/74578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14777"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ würde;
 c) Kinder- und Familienzulagen;
 d) Unterhalts- und Unterstützungsbeiträge;
 e) Kapitalerträge;
-f) Sozialversicherungsleistungen;
+f) Mutterschaftsentschädigungen und andere Sozialversicherungsleistungen;
 g) Erwerbsersatzleistungen;
 h) ein Zehntel des Reinvermögens, soweit es für ordentliche
 Ergänzungsleistungen anrechenbar ist.
@@ -174,7 +174,8 @@ werden nach bisherigem Recht beurteilt.
 Referendumsfrist rechtsgültig geworden am 5. Dezember 1985; in Vollzug ab
 1. Juli 1986. Geändert durch NG vom 12. November 1992, nGS 27-85; II. NG
 vom 11. November 1999, nGS 34-107; Abschnitt II Ziff. 3 des NG zum GG
-vom 1. Juni 2000, nGS 35-49 (sGS 151.2).
+vom 1. Juni 2000, nGS 35-49 (sGS 151.2); III. Nachtrag vom 30. Mai 2006,
+nGS 41-54.
 2 ABl 1985, 259.
 3 Vgl. Art. 4 und 5 der VV zum GMB vom 28. Mai 1986, sGS 372.11; Art.
 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR
@@ -184,7 +185,7 @@ vom 1. Juni 2000, nGS 35-49 (sGS 151.2).
 6 Fassung gemäss II. NG.
 7 Fassung gemäss II. NG.
 8 Fassung von Abs. 3 gemäss NG.
-9 Fassung gemäss NG.
+9 Fassung gemäss III. Nachtrag.
 10 Eingefügt durch NG; Fassung gemäss II. NG.
 11 eidgV über die Alters- und Hinterlassenenversicherung vom 31. Oktober
 1947, SR 831.101.
@@ -206,6 +207,6 @@ Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 26 Abs. 1 aufgehoben durch NG.
 27 1. Juli 1986; vgl. Art. 6 VV zum GMB, sGS 372.11.
 28 nGS 27-85.
-29 nGS 34-107.
 
+29 nGS 34-107.
 30 1. Januar 1993 bzw. 1. Januar 2000.
