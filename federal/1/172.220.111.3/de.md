@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Bundespersonalverordnung vom 3. Juli 2001 (BPV)"
 short: "BPV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20050101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalverordnung
 172.220.111.3
 
 (BPV)
-vom 3. Juli 2001 (Stand am 11. Januar 2005)
+vom 3. Juli 2001 (Stand am 28. Juni 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -46,8 +46,7 @@ des Eidgenössischen Departementes für auswärtige Angelegenheiten (EDA);
 c.
 
 das Personal der dezentralen Verwaltungseinheiten des Eidgenössischen
-Departementes des Innern (EDI) nach dem Anhang der RVOV und des
-Eidgenössischen Instituts für Geistiges Eigentum;
+Departementes des Innern (EDI) nach dem Anhang der RVOV und des Eidgenössischen Instituts für Geistiges Eigentum;
 
 d.
 
@@ -343,8 +342,7 @@ Verantwortung in Familie und Gesellschaft
 (Art. 4 Abs. 2 Bst. i BPG)
 
 Die Departemente sorgen unter Berücksichtigung der dienstlichen Bedürfnisse
-dafür, dass die Angestellten ihre Verantwortung in Familie und Gesellschaft
-wahrnehmen können.
+dafür, dass die Angestellten ihre Verantwortung in Familie und Gesellschaft wahrnehmen können.
 Art. 13
 
 Schaffung von Lehrstellen und Ausbildungsplätzen
@@ -1900,24 +1898,40 @@ Erwerbsausfallentschädigung übersteigt, zurückgefordert werden, wenn die Anst
 pro Jahr ausgerichtet werden.
 5 Die Sozialzulagen werden ungekürzt ausgerichtet.
 
-Art. 60
+Art. 6029
 
 Lohnfortzahlung bei Mutterschaft
 (Art. 29 Abs. 1 BPG)
 
-1 Bei Arbeitsaussetzung wegen Mutterschaft wird der Lohn ausgerichtet:
+1 Bei
 
-a.
+Arbeitsaussetzung wegen Mutterschaft werden der Angestellten während
+4 Monaten der volle Lohn und die Sozialleistungen ausgerichtet.
 
-während 4 Monaten, wenn am Tag der Niederkunft der sechste Anstellungsmonat vollendet ist;
+2 Die Angestellte kann auf Wunsch maximal 2 Wochen vor der errechneten Geburt
 
-b.
+die Arbeit aussetzen.
+3 Endet der Lohnanspruch nach Absatz 1 vor Ablauf des Anspruchs auf Mutter-
 
-während 2 Monaten in allen übrigen Fällen.
+schaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 195230,
+weil diese Entschädigung aufgeschoben wurde, so wird der Angestellten zwischen
 
-2 Auf Wunsch kann die Arbeit maximal einen Monat vor der errechneten Nieder-
+29
+30
 
-kunft ausgesetzt werden.
+26
+
+Fassung gemäss Ziff. I 2 der V vom 10. Juni 2005 über die Einführung der
+Mutterschaftsentschädigung im Bundespersonalrecht (AS 2005 2479).
+SR 834.1
+
+172.220.111.3
+
+Verordnung
+
+dem Ende des Lohnanspruchs und dem Ablauf des Anspruchs auf Mutterschaftsentschädigung nur diese ausbezahlt.
+4 Kantonale Regelungen bleiben vorbehalten.
+
 Art. 61
 
 Lohnfortzahlung bei Adoption
@@ -1926,15 +1940,11 @@ Lohnfortzahlung bei Adoption
 1 Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erzie-
 
 hung zwecks späterer Adoption wird der Lohn während 2 Monaten ausgerichtet.
-26
-
-172.220.111.3
-
-Verordnung
-
 2 Arbeiten beide Adoptiveltern bei der Bundesverwaltung, so besteht der Anspruch
 
 nur für einen Elternteil. Sie können die zweimonatige Arbeitsaussetzung nach eigenem Ermessen aufteilen.
+3 Kantonale Regelungen bleiben vorbehalten.31
+
 Art. 62
 
 Lohnfortzahlung im Todesfall
@@ -1957,6 +1967,8 @@ richtet der Arbeitgeber der betroffenen Person beziehungsweise deren Hinterblieb
 einmalige Beiträge ausgerichtet werden.
 2 Das EFD hat folgende Aufgaben:
 
+31
+
 a.
 
 Es bestimmt den massgebenden Verdienst für die vom Ereignis betroffene
@@ -1971,13 +1983,24 @@ c.
 Es bezeichnet die für die Ausrichtung der Leistungen des Arbeitgebers
 zuständige Stelle.
 
+Eingefügt durch Ziff. I 2 der V vom 10. Juni 2005 über die Einführung der
+Mutterschaftsentschädigung im Bundespersonalrecht (AS 2005 2479).
+
+27
+
+172.220.111.3
+
+Bundespersonal
+
 5. Abschnitt: Arbeitszeit, Ferien, Urlaub
 Art. 64
 
 Arbeitszeit
 (Art. 17 BPG)
 
-1 Die durchschnittliche Wochenarbeitszeit beträgt 41 Stunden. Für teilzeitbeschäftigte Angestellte reduziert sie sich entsprechend dem Beschäftigungsgrad. Vorbehalten
+1 Die durchschnittliche Wochenarbeitszeit beträgt 41 Stunden. Für teilzeitbeschäftig-
+
+te Angestellte reduziert sie sich entsprechend dem Beschäftigungsgrad. Vorbehalten
 bleiben abweichende Regelungen für das Kader.
 2 Die Angestellten leisten in der Regel, bezogen auf Vollzeitbeschäftigung, eine
 
@@ -1989,13 +2012,6 @@ zuständigen Stelle nach Artikel 2 können die Angestellten auf der Basis von
 
 liche Arbeitszeit vorübergehend auf höchstens 45 Stunden verlängert werden. Der
 entsprechende Ausgleich hat innerhalb eines Jahres zu erfolgen.
-
-27
-
-172.220.111.3
-
-Bundespersonal
-
 4 Soweit es betrieblich möglich ist, werden den Angestellten flexible Arbeitszeiten
 
 angeboten. Diese beruhen in der Regel auf der gleitenden Arbeitszeit.
@@ -2031,6 +2047,13 @@ Vorgesetzten schaffen in ihren Bereichen die entsprechenden Voraussetzungen.
 5 Ist der Ausgleich durch Freizeit nicht möglich, so kann in begründeten Fällen eine
 
 Barvergütung für jährlich höchstens 150 Stunden Mehrarbeit und Überzeit ausgerichtet werden. Diese beträgt:
+
+28
+
+172.220.111.3
+
+Verordnung
+
 a.
 
 für Mehrarbeit und Überzeit bis zur wöchentlichen Höchstarbeitszeit von
@@ -2058,12 +2081,6 @@ den freien Tage nachbezogen werden.
 2 Zählt ein Kalenderjahr mehr als 63 Sonn- und Feiertage, so verringert sich die
 
 Anzahl der Ausgleichstage nach Artikel 64 Absatz 2 entsprechend. Angestellte, die
-28
-
-172.220.111.3
-
-Verordnung
-
 auf der Basis von 41 Stunden pro Woche arbeiten, holen die fehlende Zeit im Verlauf des Jahres vor oder nach oder gleichen sie durch Ferientage aus.
 3 Als
 
@@ -2103,12 +2120,20 @@ und die Erholung gewährleistet wird.
 
 Ist dies aus zwingenden betrieblichen Gründen oder wegen Krankheit oder Unfall
 nicht möglich, so sind sie im Folgejahr zu beziehen.
+
+29
+
+172.220.111.3
 Art. 68
+
+Bundespersonal
 
 Urlaub
 (Art. 17 BPG)
 
-1 Müssen oder wollen Angestellte die Arbeit aussetzen, so haben sie bei der zuständigen Stelle nach Artikel 2 ein begründetes Gesuch um bezahlten, teilweise bezahlten oder unbezahlten Urlaub einzureichen.
+1 Müssen oder wollen Angestellte die Arbeit aussetzen, so haben sie bei der zustän-
+
+digen Stelle nach Artikel 2 ein begründetes Gesuch um bezahlten, teilweise bezahlten oder unbezahlten Urlaub einzureichen.
 2 Die zuständige Stelle berücksichtigt bei ihrem Entscheid in angemessener Weise
 
 den Grund sowie die Arbeitssituation. Sie kann in begründeten Fällen auch die
@@ -2126,13 +2151,6 @@ sie zur Ausführung der Arbeit benötigen.
 2 Verwenden Angestellte im Einvernehmen mit dem Arbeitgeber eigene Arbeits-
 
 geräte und Materialien, so kann ihnen dafür eine Vergütung ausgerichtet werden.
-
-29
-
-172.220.111.3
-
-Bundespersonal
-
 3 Die Bestimmungen nach den Absätzen 1 und 2 gelten auch für Angestellte, die im
 
 Einvernehmen mit dem Arbeitgeber voll- oder teilzeitlich an ihrem Wohnort arbeiten. Nicht vergütet wird die Miete der zu Arbeitszwecken benutzten privaten Räumlichkeiten. Aus wichtigen Gründen kann die zuständige Stelle nach Artikel 2 ausnahmsweise Mieten vergüten.
@@ -2171,6 +2189,12 @@ Dienstkleidern eine Entschädigung ausgerichtet werden, wenn es die Verhältniss
 erfordern.
 3 Die Departemente regeln die Einzelheiten für ihre Bereiche.
 
+30
+
+172.220.111.3
+
+Verordnung
+
 Art. 71
 
 Persönliche Dienstfahrzeuge
@@ -2199,8 +2223,6 @@ Spesen
 Einsätze entstehen.
 2 Das EFD regelt die Vergütungen für:
 
-30
-
 a.
 
 Mahlzeiten, Unterkunft und Reise;
@@ -2208,10 +2230,6 @@ Mahlzeiten, Unterkunft und Reise;
 b.
 
 Dienstreisen ins Ausland;
-
-172.220.111.3
-
-Verordnung
 
 c.
 
@@ -2259,7 +2277,13 @@ Leistungen oder Verhalten nur teilweise genügen, ganz oder teilweise verweigern
 tigungsgrad die Arbeitsverhältnisse, die in den Verwaltungseinheiten nach Artikel 1
 bestanden haben. Die Lehrzeit nach der Gesetzgebung über die Berufsbildung wird
 nicht berücksichtigt.
+
+31
+
+172.220.111.3
 Art. 74
+
+Bundespersonal
 
 Erfindungen, Verbesserungsvorschläge
 (Art. 32 Bst. c BPG)
@@ -2291,12 +2315,6 @@ Erholung des Personals dienenden Einrichtungen;
 c.
 
 die Beschaffung von Wohnraum.
-
-31
-
-172.220.111.3
-
-Bundespersonal
 
 2 Zudem können vorteilhaftere Konditionen auf Sparkapitalien bei der Sparkasse des
 
@@ -2341,6 +2359,12 @@ der Bund ein Interesse an der Führung des Prozesses hat.
 
 Aus wichtigen Gründen können ausnahmsweise Kostenvergütungen ausgerichtet
 werden, bevor der Entscheid vorliegt.
+32
+
+172.220.111.3
+
+Verordnung
+
 Art. 78
 
 Ausrichtung von Entschädigungen
@@ -2365,9 +2389,6 @@ Angestellte, die über 50-jährig sind.
 
 nach Artikel 19 Absatz 5 BPG können bei Auflösung des
 Arbeitsverhältnisses ausgerichtet werden:
-
-32
-
 a.
 
 den Staatssekretären und Staatssekretärinnen;
@@ -2383,10 +2404,6 @@ den höheren Stabsoffizieren;
 d.
 
 den Generalsekretären und Generalsekretärinnen der Departemente;
-
-172.220.111.3
-
-Verordnung
 
 e.
 
@@ -2424,7 +2441,7 @@ a.
 
 die bei einem Arbeitgeber nach Artikel 3 BPG weiterbeschäftigt werden;
 
-b.29 die eine volle Invaliden- oder Altersrente der PUBLICA beziehen;
+b.32 die eine volle Invaliden- oder Altersrente der PUBLICA beziehen;
 c.
 
 deren Arbeitsverhältnis nach Artikel 31 aufgelöst wird.
@@ -2437,9 +2454,19 @@ bei einem Arbeitgeber nach Artikel 3 BPG angestellt werden, müssen die Entschä
 angestellten Personen, die eine Invaliden- oder Altersrente der PUBLICA
 beziehen und die nicht voll bei PUBLICA eingekauft sind, wird die Abgangsentschädigung für den Einkauf in die vollen Leistungen verwendet. Die Abgangsentschädigung darf den Gegenwert des Einkaufs nicht übersteigen. Ist eine angestellte
 Person voll eingekauft, kann sie aber beim Austritt noch keine volle Altersrente
-beziehen, so wird die Abgangsentschädigung für den ganzen oder teilweisen Auskauf der Rentenkürzung verwendet.30
 
-Art. 7931
+32
+
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
+
+33
+
+172.220.111.3
+
+Bundespersonal
+
+beziehen, so wird die Abgangsentschädigung für den ganzen oder teilweisen Auskauf der Rentenkürzung verwendet.33
+Art. 7934
 
 Höhe der Entschädigung
 (Art. 19 Abs. 6 Bst. a BPG)
@@ -2461,20 +2488,6 @@ Angestellten, deren berufliche und persönliche Situation, die gesamte Dauer ihr
 Anstellung bei Verwaltungseinheiten nach Artikel 1 und die Kündigungsfrist
 berücksichtigt.
 
-29
-30
-31
-
-Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-
-33
-
-172.220.111.3
-
-Bundespersonal
-
 5 Über 58-jährigen Angestellten, die seit mindestens 10 Jahren in einer Funktion
 
 nach Artikel 26 Absatz 1 oder als Generalsekretär angestellt sind, kann an Stelle
@@ -2487,7 +2500,7 @@ nicht vom Arbeitgeber finanziert.
 a.
 
 bei Kündigung zur Unzeit nach Artikel 14 Absatz 1 Buchstabe c BPG: dem
-während des Kündigungsschutzes nach Artikel 336c OR32 geschuldeten
+während des Kündigungsschutzes nach Artikel 336c OR35 geschuldeten
 Lohn;
 
 b.
@@ -2508,6 +2521,20 @@ Anrechnung von Erwerbseinkommen
 Absatz 6 werden gekürzt, wenn die betreffende Person vor Vollendung des
 65. Altersjahres ein Erwerbseinkommen erzielt, das zusammen mit den Leistungen
 der PUBLICA den massgebenden Verdienst nach Artikel 33 Absatz 9 übersteigt.
+33
+34
+35
+
+34
+
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
+SR 220
+
+172.220.111.3
+
+Verordnung
+
 2 Das EFD kann Ausnahmen von der Anrechnung von Erwerbseinkommen vor-
 
 sehen.
@@ -2526,17 +2553,6 @@ Abgeltung für die sich aus dem Rotationsprinzip, der Versetzungspflicht und den
 schwierigen Lebensbedingungen im Ausland ergebenden Nachteile, Einschränkungen und Risiken ausgerichtet (Inkonvenienzvergütung). Die Höhe der Vergütung
 richtet sich insbesondere nach der Anzahl Versetzungen, der persönlichen Situation,
 dem Beschäftigungsgrad, dem Alter und der Aufenthaltsdauer am Arbeitsort.
-
-32
-
-34
-
-SR 220
-
-172.220.111.3
-
-Verordnung
-
 2 Ab der dritten Versetzung wird eine Mobilitätsvergütung ausgerichtet. Angestellte,
 
 die der Versetzungspflicht unterstehen, erhalten diese Vergütung auch bei einem
@@ -2587,6 +2603,12 @@ Kaufkraftausgleich
 Konsumgütern und Dienstleistungen am Arbeitsort und dem entsprechenden Preisniveau in Bern ausgeglichen. Bei der Berechnung des Kaufkraftausgleichs wird den
 besonderen Verhältnissen, die sich auf die Lebenshaltungskosten am Arbeitsort
 auswirken, wie auch dem offiziellen Wechselkurs Rechnung getragen.
+35
+
+172.220.111.3
+
+Bundespersonal
+
 2 Dem positiven oder negativen Kaufkraftausgleich unterliegen ganz oder teilweise
 
 der Lohn, die Betreuungszulagen, die Pauschalen für Öffentlichkeitsarbeit und die
@@ -2602,13 +2624,7 @@ freiheit wird bei der Festsetzung der Bezüge berücksichtigt.
 2 Die Minderkosten werden von den in den Artikeln 81 und 82 genannten Vergütun-
 
 gen in Abzug gebracht.
-
-35
-
-172.220.111.3
 Art. 85
-
-Bundespersonal
 
 Gewährung von Darlehen
 (Art. 18 Abs. 2 BPG)
@@ -2648,8 +2664,14 @@ Zur Förderung des Einsatzes von Angestellten in internationalen Organisationen
 kann inbesondere:
 a.
 
+36
+
 Interessierten bezahlter, teilweise bezahlter oder unbezahlter Urlaub von bis
 zu 5 Jahren Dauer gewährt werden;
+
+172.220.111.3
+
+Verordnung
 
 b.
 
@@ -2664,13 +2686,6 @@ Wohnort
 
 Die Departemente können im Einvernehmen mit dem EFD für einzelne Personalkategorien die Pflicht vorsehen, an einem bestimmten Ort zu wohnen, sofern dies
 aus dienstlichen Gründen erforderlich ist.
-
-36
-
-172.220.111.3
-
-Verordnung
-
 Art. 90
 
 Dienstwohnung
@@ -2722,23 +2737,22 @@ Ablieferungspflicht
 1 Üben Angestellte eine Tätigkeit zu Gunsten Dritter auf Grund ihres Arbeitsver-
 
 hältnisses mit dem Bund aus, so müssen sie ein damit erzieltes Einkommen dem
+37
+
+172.220.111.3
+
+Bundespersonal
+
 Bund abliefern, soweit es zusammen mit ihrem Lohn in einem Kalenderjahr
 110 Prozent des Höchstbetrages der Beurteilungsstufe A der Lohnklasse nach
-Arbeitsvertrag übersteigt. Sie haben der zuständigen Stelle nach Artikel 2 alle
-notwendigen Angaben zu machen.
+Arbeitsvertrag übersteigt. Sie haben der zuständigen Stelle nach Artikel 2 alle notwendigen Angaben zu machen.
 2 Hat der Bund an der Ausübung einer Tätigkeit zu Gunsten Dritter ein wesentliches
 
 Interesse, so können die Angestellten von der Ablieferungspflicht ganz oder teilweise befreit werden.
 3 Das EFD regelt die Festsetzung des anrechenbaren Einkommens und die Art und
 
 Weise der Ablieferung.
-
-37
-
-172.220.111.3
 Art. 93
-
-Bundespersonal
 
 Vorteilsannahme
 (Art. 21 Abs. 3 BPG)
@@ -2774,7 +2788,25 @@ dazu ermächtigt hat.
 
 bleibt Artikel 47bis des Geschäftsverkehrsgesetzes vom 23. März
 
-196233.
+196236.
+
+36
+
+38
+
+[AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1,
+1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
+1987 600 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1,
+1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868,
+1997 753 Ziff. II 760 Art. 1 2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8,
+1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119.
+AS 2003 3543 Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002
+(SR 171.10).
+
+172.220.111.3
+
+Verordnung
+
 Art. 95
 
 Besondere Pflichten des im Ausland eingesetzten Personals
@@ -2798,24 +2830,6 @@ Texte veröffentlichen oder öffentliche Erklärungen abgeben.
 2 Am Arbeitsort im Ausland dürfen die Angestellten kein öffentliches Amt beklei-
 
 den.
-
-33
-
-38
-
-[AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1,
-1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868,
-1997 753 Ziff. II 760 Art. 1 2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8,
-1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119.
-AS 2003 3543 Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002
-(SR 171.10).
-
-172.220.111.3
-
-Verordnung
-
 Art. 96
 
 Aufhebung des Streikrechts
@@ -2841,12 +2855,10 @@ d.
 
 dem Grenzwachtkorps und dem zivilen Zollpersonal;
 
-e.34
-
-den Angehörigen des Überwachungsgeschwaders, des militärischen Flugsicherungspersonals und der Berufsformation der Militärischen Sicherheit.
+e.37 den Angehörigen des Überwachungsgeschwaders, des militärischen Flugsicherungspersonals und der Berufsformation der Militärischen Sicherheit.
 
 6. Kapitel: Verletzung der arbeitsrechtlichen Pflichten
-Art. 9735
+Art. 9738
 Art. 98
 
 Disziplinaruntersuchung
@@ -2856,9 +2868,24 @@ Disziplinaruntersuchung
 
 bezeichnet die Person, die mit der Untersuchung beauftragt wird. Mit der Disziplinaruntersuchung können auch Personen ausserhalb der Bundesverwaltung betraut
 werden.
+37
+
+38
+
+Fassung gemäss Ziff. II 1 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals
+(AS 2003 5011).
+Aufgehoben durch Ziff. II der V vom 10. Dez. 2004 (AS 2004 5251).
+
+39
+
+172.220.111.3
+
+Bundespersonal
+
 2 Das erstinstanzliche Disziplinarverfahren wird durch das Verwaltungsverfahrens-
 
-gesetz vom 20. Dezember 196836 geregelt.
+gesetz vom 20. Dezember 196839 geregelt.
 3 Mit
 
 Beendigung des Arbeitsverhältnisses endigt die Disziplinaruntersuchung
@@ -2869,24 +2896,7 @@ automatisch.
 der gleiche Sachverhalt zu einer Disziplinaruntersuchung und zu einem
 Strafverfahren, so wird der Entscheid über Disziplinarmassnahmen bis zur Beendigung des Strafverfahrens aufgeschoben. Aus wichtigen Gründen kann ausnahmsweise vor Beendigung des Strafverfahrens über Disziplinarmassnahmen entschieden
 werden.
-
-34
-
-35
-36
-
-Fassung gemäss Ziff. II 1 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals
-(AS 2003 5011).
-Aufgehoben durch Ziff. II der V vom 10. Dez. 2004 (AS 2004 5251).
-SR 172.021
-
-39
-
-172.220.111.3
 Art. 99
-
-Bundespersonal
 
 Disziplinarmassnahmen
 (Art. 25 BPG)
@@ -2945,6 +2955,17 @@ nach der letzten Verletzung dieser Pflichten.
 
 durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die in
 der Disziplinaruntersuchung ergriffen wurden.
+
+39
+
+40
+
+SR 172.021
+
+172.220.111.3
+
+Verordnung
+
 Art. 101
 
 Haftung der Angestellten
@@ -2952,7 +2973,7 @@ Haftung der Angestellten
 
 Die Haftung der Angestellten für Schaden, den sie dem Bund oder einem Dritten
 zufügen, sowie das Verfahren zur Geltendmachung dieses Schadens richten sich
-nach dem Verantwortlichkeitsgesetz vom 14. März 195837.
+nach dem Verantwortlichkeitsgesetz vom 14. März 195840.
 Art. 102
 
 Strafrechtliche Verantwortlichkeit
@@ -2961,20 +2982,9 @@ Strafrechtliche Verantwortlichkeit
 1 Wenn bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbestand
 einer strafbaren Handlung nach eidgenössischem oder kantonalem Strafrecht in
 Betracht kommt, überweisen die Departemente die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft.
-
-37
-
-40
-
-SR 170.32
-
-172.220.111.3
-
-Verordnung
-
 2 Die Einleitung von Strafverfahren gegen Angestellte richtet sich nach Artikel 7 der
 
-Verordnung vom 30. Dezember 195838 zum Verantwortlichkeitsgesetz.
+Verordnung vom 30. Dezember 195841 zum Verantwortlichkeitsgesetz.
 Art. 103
 
 Freistellung vom Dienst
@@ -3012,6 +3022,10 @@ umzusetzen.
 2 Folgende Massnahmen haben gegenüber der Auflösung des Arbeitsverhältnisses
 
 Vorrang:
+
+40
+41
+
 a.
 
 die Weiterbeschäftigung der Angestellten auf einer andern Stelle bei einem
@@ -3021,6 +3035,15 @@ b.
 
 die Vermittlung von Stellen ausserhalb der Bundesverwaltung an von der
 Entlassung bedrohte Angestellte;
+
+SR 170.32
+SR 170.321
+
+41
+
+172.220.111.3
+
+Bundespersonal
 
 c.
 
@@ -3043,17 +3066,7 @@ aktiv an den eingeleiteten Massnahmen mit und entwickeln Eigeninitiative, insbes
 
 für die Ausarbeitung und Unterzeichnung des Sozialplanes mit den
 Personalverbänden ist der Vorsteher oder die Vorsteherin des EFD.
-
-38
-
-SR 170.321
-
-41
-
-172.220.111.3
 Art. 105
-
-Bundespersonal
 
 Leistungen bei vorzeitiger Pensionierung im Rahmen von
 Umstrukturierungen
@@ -3090,6 +3103,12 @@ Zusätzliche Leistungen des Arbeitgebers
 Zur Verhinderung von Härtefällen können die Departemente im Einvernehmen mit
 dem EFD zusätzliche Leistungen vorsehen.
 
+42
+
+172.220.111.3
+
+Verordnung
+
 8. Kapitel: Mitwirkung und Sozialpartnerschaft
 Art. 107
 
@@ -3111,13 +3130,6 @@ bände wahr, wenn die Bundesverwaltung oder mehrere Teile davon betroffen sind.
 5 Die Departemente sind Sozialpartner der Bundespersonalverbände, wenn einzig ihr
 
 Bereich betroffen ist. Grundsätzliche Fragen sind mit dem EFD zu koordinieren.
-
-42
-
-172.220.111.3
-
-Verordnung
-
 Art. 108
 
 Begleitausschuss der Sozialpartner
@@ -3146,7 +3158,13 @@ Behandlung von Einzelfällen kann der Begleitausschuss einen paritätisch
 zusammengesetzten Ausschuss einsetzen. Diesem können auch Personen angehören,
 die nicht Mitglied des Begleitausschusses sind. Der paritätische Ausschuss gibt seine
 Empfehlungen zu Handen des Begleitausschusses ab.
+
+43
+
+172.220.111.3
 Art. 109
+
+Bundespersonal
 
 Personalkommissionen
 (Art. 33 Abs. 4 BPG)
@@ -3184,12 +3202,8 @@ a.
 
 die Departemente für erstinstanzliche Verfügungen der Ämter, der Gruppen
 und der Oberzolldirektion;
-43
 
-172.220.111.3
 b.
-
-Bundespersonal
 
 die Oberzolldirektion oder die Gruppen für erstinstanzliche Verfügungen
 nachgeordneter Organe.
@@ -3209,10 +3223,23 @@ Verfahren
 1 Das Verfahren vor der internen Beschwerdeinstanz und der eidgenössischen Per-
 
 sonalrekurskommission richtet sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 196839.
+20. Dezember 196842.
 2 Das Verwaltungsgerichtsbeschwerdeverfahren vor dem Bundesgericht richtet sich
 
-nach dem Bundesrechtspflegegesetz vom 16. Dezember 194340.
+nach dem Bundesrechtspflegegesetz vom 16. Dezember 194343.
+
+42
+43
+
+44
+
+SR 172.021
+SR 173.110
+
+172.220.111.3
+
+Verordnung
+
 3 Versetzungsentscheide oder andere dienstliche Anweisungen an das einer Verset-
 
 zungspflicht unterstehende Personal stellen keine beschwerdefähigen Verfügungen
@@ -3223,7 +3250,7 @@ Verjährung
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 OR41.
+den Artikeln 127 und 128 OR44.
 
 10. Kapitel: Ausführungsbestimmungen
 Art. 114
@@ -3239,13 +3266,6 @@ Eidgenössisches Departement für Auswärtige Angelegenheiten
 
 das der Versetzungspflicht unterstehende und das im Ausland eingesetzte Personal
 erlassen im Bereich von:
-
-39
-40
-41
-
-44
-
 a.
 
 Artikel 15–17: Mitarbeitergespräch und Personalbeurteilung;
@@ -3257,13 +3277,6 @@ Artikel 38: Lohn bei Teilzeitbeschäftigung;
 c.
 
 Artikel 39: Lohnentwicklung;
-SR 172.021
-SR 173.110
-SR 220
-
-172.220.111.3
-
-Verordnung
 
 d.
 
@@ -3302,6 +3315,9 @@ l.
 Artikel 65: Mehrarbeit und Überzeit;
 
 m. Artikel 66: Freie Tage;
+
+44
+
 n.
 
 Artikel 67: Ferien;
@@ -3314,11 +3330,18 @@ p.
 
 Artikel 78 Absatz 3 Buchstabe b: Ausrichtung von Entschädigungen an Personal der DEZA;
 
+SR 220
+
+45
+
+172.220.111.3
 q.
+
+Bundespersonal
 
 Artikel 79 Absatz 2: Entschädigungen an Personal der DEZA bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen;
 
-r.42 Artikel 52a: Tieferbewertung einer Funktion.
+r.45 Artikel 52a: Tieferbewertung einer Funktion.
 3 Bei der Festlegung der Abgeltungen und sonstiger Massnahmen zugunsten des
 
 Personals nach den Artikeln 63 und 81–88 wird der persönlichen Situation des
@@ -3333,9 +3356,6 @@ und Sport (VBS)
 
 Das VBS kann im Einvernehmen mit dem EFD abweichende Bestimmungen für das
 militärische Personal erlassen im Bereich von:
-
-42
-
 a.
 
 Artikel 4: Personalentwicklung und Ausbildung;
@@ -3364,14 +3384,6 @@ g.
 
 Artikel 65: Mehrarbeit und Überzeit;
 
-Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-
-45
-
-172.220.111.3
-
-Bundespersonal
-
 h.
 
 Artikel 67: Ferien;
@@ -3396,16 +3408,28 @@ die zum einheitlichen Vollzug dieser Verordnung erforderlichen Bestimmungen.
 
 a.
 
+45
+
+46
+
 für das Personal der Zollämter und des Grenzwachtkorps im Bereich von:
 1. Artikel 5: Kaderförderung und Managemententwicklung,
 2. Artikel 24: Arbeitsort und Mobilität,
 3. Artikel 64: Arbeitszeit,
 4. Artikel 65: Mehrarbeit und Überzeit,
 5. Artikel 69: Bewaffnung,
-6. Artikel 72: Spesen,
-7. Artikel 102: Strafrechtliche Verantwortlichkeit;
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
 
+172.220.111.3
+
+Verordnung
+
+6.
+7.
 b.
+
+Artikel 72: Spesen,
+Artikel 102: Strafrechtliche Verantwortlichkeit;
 
 für die Steuerinspektorinnen und Steuerinspektoren der Eidgenössischen
 Steuerverwaltung in den Bereichen:
@@ -3414,8 +3438,8 @@ Steuerverwaltung in den Bereichen:
 3. Artikel 65: Mehrarbeit und Überzeit,
 4. Artikel 72: Spesen.
 
-11. Kapitel: Schlussbestimmungen43
-Art. 116a 44
+11. Kapitel: Schlussbestimmungen46
+Art. 116a47
 
 Übergangsbestimmung für die vor dem 1. Juni 1948 geborenen
 Angestellten bei Einreihung in eine höhere Lohnklasse
@@ -3436,22 +3460,9 @@ eine in den Lohnklassen 31-38 eingereihte Funktion übernimmt.
 2 Die Sonderzulage darf den Unterschied zwischen dem Höchstbetrag der Beurtei-
 
 lungsstufe A der Lohnklasse für die bisherige Funktion und dem Höchstbetrag der
-
-43
-44
-
-46
-
-Ursprünglich vor Art. 117. Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-
-172.220.111.3
-
-Verordnung
-
 Beurteilungsstufe A der neuen Funktion nicht überschreiten. Für die Entwicklung
 der Zulage gilt Artikel 39 sinngemäss.
-Art. 116b 45
+Art. 116b48
 
 Übergangsbestimmungen über Leistungen bei Kündigungen von
 Personen nach Artikel 26 Absatz 1
@@ -3470,6 +3481,20 @@ Funktion gemäss Artikel 26 Absatz 1 tätig sind, denen aber aufgrund von Artike
 Absatz 1 gekündigt wird, haben Anspruch auf eine Rente der PUBLICA anstelle
 einer Abgangsentschädigung, wenn sie zum Zeitpunkt der Kündigung mindestens
 zehn Jahre in einer Verwaltungseinheit nach Artikel 1 tätig sind. Der Berechnung
+46
+47
+48
+
+Ursprünglich vor Art. 117. Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
+
+47
+
+172.220.111.3
+
+Bundespersonal
+
 der Leistungen wird die Versicherungsdauer zu Grunde gelegt, die die angestellte
 Person bei Vollendung des 65. Altersjahres erreicht hätte. Die Departemente erstatten der PUBLICA den nicht finanzierten Teil der Leistungen im Zeitpunkt der
 Auflösung des Arbeitsverhältnisses zurück. Die Überbrückungsrente wird nicht vom
@@ -3484,14 +3509,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-45
-
-Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
-
-47
-
-172.220.111.3
-
 48
-
-Bundespersonal
