@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 28 dicembre 2004)
+del 25 novembre 1998 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -195,7 +195,9 @@ RS 173.31
 
 Organizzazione dell’Amministrazione federale
 
-2 Sono equiparate a queste unità quelle con altre designazioni ma con le stesse funzioni.
+2 Sono equiparate a queste unità quelle con altre designazioni ma con le stesse
+
+funzioni.
 3 Le unità amministrative secondo il capoverso 1 lettere a-d costituiscono l’Ammi-
 
 nistrazione federale centrale; quelle secondo il capoverso 1 lettere e ed f, l’Amministrazione federale decentralizzata.6
@@ -1115,7 +1117,8 @@ dal n. II 1 dell’O del 25 giu. 2003 (RU 2003 2122), dall’all. all’O del 7 
 sull’Organizzazione del DDPS (RS 172.214.1), dal n. I dell’O del 19 dic. 2003
 (RU 2004 301) dal n. II 1 dell’all. all’O del 19 nov. 2003 sul settore dei PF
 (RS 414.110.3), dal n. II dell’O del 18 ago. 2004 (RU 2004 4123), dal n. 7 dell’all. all’O
-del 3 nov. 2004 (RU 2004 4813) e dal n. I 1 dell’O del 10 dic. 2004 (RU 2004 5257).
+del 3 nov. 2004 (RU 2004 4813), dal n. I 1 dell’O del 10 dic. 2004 (RU 2004 5257) e dal
+n. 2 dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 
 17
 
@@ -1206,10 +1209,10 @@ Ufficio federale delle assicurazioni sociali
 Bundesamt für Sozialversicherung
 Office fédéral des assurances sociales
 Uffizi federal d’assicuranzas socialas
-Ufficio federale dell’assicurazione militare
-Bundesamt für Militärversicherung
-Office fédéral de l’assurance militaire
-Uffizi federal d’assicuranza militara
+Segreteria di Stato per l’educazione e la ricerca
+Staatssekretariat für Bildung und Forschung
+Secrétariat d’Etat à l’éducation et à la recherche
+Secretariat da stadi per furmaziun e perscrutaziun
 
 19
 
@@ -1217,10 +1220,6 @@ Uffizi federal d’assicuranza militara
 
 Organizzazione dell’Amministrazione federale
 
-Segreteria di Stato per l’educazione e la ricerca
-Staatssekretariat für Bildung und Forschung
-Secrétariat d’Etat à l’éducation et à la recherche
-Secretariat da stadi per furmaziun e perscrutaziun
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
 Settore dei politecnici federali
