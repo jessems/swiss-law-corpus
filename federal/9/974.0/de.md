@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20000901-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und humanitäre Hilfe
 
 974.0
 
-vom 19. März 1976 (Stand am 2. August 2000)
+vom 19. März 1976 (Stand am 12. Juli 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8, 85 Ziffern 5 und 6 und 102 Ziffern 8 und 9
@@ -243,7 +243,7 @@ Bundesverwaltung
 
 Der Bundesrat sorgt für die verwaltungsinterne Koordination der internationalen
 Entwicklungszusammenarbeit und humanitären Hilfe. Er setzt ein interdepartementales Komitee ein.
-Art. 13a 6
+Art. 13a6
 
 Datenbearbeitung
 
@@ -259,9 +259,8 @@ Gesundheit sowie Persönlichkeitsprofile in Form von Beurteilungen enthalten.
 Sofern es ausnahmsweise für einen bestimmten Einsatz notwendig ist, können auch
 Daten über die Religionszugehörigkeit bearbeitet werden.
 3 Daten nach diesem Artikel werden Dritten nicht bekannt gegeben; ausgenommen
-sind die Daten über die Gesundheit. Diese dürfen dem ärztlichen Dienst oder dem
-Bundesamt für Militärversicherung übermittelt werden, sofern diese Stellen sie zur
-Erfüllung ihrer gesetzlichen Aufgabe benötigen.
+
+sind die Daten über die Gesundheit. Diese dürfen dem ärztlichen Dienst oder der
 
 5
 
@@ -273,13 +272,15 @@ Erfüllung ihrer gesetzlichen Aufgabe benötigen.
 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141. der BV vom
 18. April 1999 (SR 101).
 Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (SR 235).
+Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (SR 235.2).
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – BG
 
-Art. 14
-
 974.0
+
+Militärversicherung7 übermittelt werden, sofern diese Stellen sie zur Erfüllung ihrer
+gesetzlichen Aufgabe benötigen.
+Art. 14
 
 Beratendes Organ
 
@@ -302,7 +303,7 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 20. Dezember 19627 über den Abschluss von Vereinbarungen über die technische und wissenschaftliche Zusammenarbeit mit den Entwicklungsländern wird aufgehoben.
+Der Bundesbeschluss vom 20. Dezember 19628 über den Abschluss von Vereinbarungen über die technische und wissenschaftliche Zusammenarbeit mit den Entwicklungsländern wird aufgehoben.
 Art. 17
 
 Referendum und Inkrafttreten
@@ -310,11 +311,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Datum des Inkrafttretens: 1. Juli 19778
+Datum des Inkrafttretens: 1. Juli 19779
 
 7
-8
 
+8
+9
+
+Ausdruck gemäss Ziff. II Abs. 1 Bst. f des BG vom 18. März 2005 über die Übertragung
+der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
+(AS 2005 2881 2883; BBl 2004 2851).
 [AS 1963 371]
 BRB vom 29. Juni 1977 (AS 1977 1357)
 
