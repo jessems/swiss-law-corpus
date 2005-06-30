@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20030701-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 2. September 2003)
+(Stand am 28. Juni 2005)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -42,11 +42,11 @@ Verfahren vorgelegt wird.
 
 AS 1996 2642; BBl 1995 IV 1732
 1
-Der französiche Originaltext findet sich unter der gleichen Nummer in der
+Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
-[AS 1949 1624], [AS 1953 767], [AS 1957 535], [AS 1959 644], [AS 1963 70], [AS
-1968 640], [AS 1972 487]
+[AS 1949 1624], [AS 1953 767], [AS 1957 535], [AS 1959 644], [AS 1963 70],
+[AS 1968 640], [AS 1972 487]
 3
 [1987 1361]
 4
@@ -69,12 +69,15 @@ Vorläufig in Kraft getreten für die Schweiz am 1. Juli 1995
 
 Teil I
 Allgemeine Bestimmungen
-Art. 1 Zweck
+Art. 1
+
+Zweck
+
 Zweck dieses Übereinkommens ist es,
 a)
 
-die Internationale Zusammenarbeit in allen Aspekten des Handels mit Getreide zu fördern, insbesondere soweit diese die Lage des Nahrungsgetreides
-berühren;
+die Internationale Zusammenarbeit in allen Aspekten des Handels mit
+Getreide zu fördern, insbesondere soweit diese die Lage des Nahrungsgetreides berühren;
 
 b)
 
@@ -93,20 +96,25 @@ d)
 ein Forum für den Informationsaustausch und die Beratung über Besorgnisse
 der Mitglieder bezüglich des Getreidehandels zu schaffen.
 
-Art. 2 Begriffsbestimmungen
+Art. 2
+
+Begriffsbestimmungen
+
 Im Sinne dieses Übereinkommens bedeuten:
-1. a) «Rat»: den aufgrund des Internationalen Weizen-Übereinkommens von 1949
+1. a)
+
+«Rat»: den aufgrund des Internationalen Weizen-Übereinkommens von 1949
 eingesetzten und nach Artikel 9 beibehaltenen Internationalen Getreiderat;
-
-6
-
-2
 
 b)
 
 i) «Mitglied»: eine Vertragspartei des Übereinkommens;
 ii) «Ausfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
 iii) «Einfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
+
+6
+
+2
 
 c)
 
@@ -152,19 +160,22 @@ i)
 
 «Arbeitstag»: ein Arbeitstag am Sitz des Rates;
 
-2. jeder Verweis im Übereinkommen auf eine «Regierung» oder «Regierungen» oder
-ein «Mitglied» auch einen Verweis auf die Europäische Gemeinschaft (im folgenden
-als «EG» bezeichnet). Entsprechend gilt jede Bezugnahme im Übereinkommen auf
-die «Unterzeichnung», die «Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über die vorläufige Anwendung» durch eine Regierung im Fall der EG auch als Bezugnahme auf
-die Unterzeichnung oder die Erklärung über die vorläufige Anwendung im Namen
-der EG durch deren zuständige Behörde sowie die Hinterlegung der nach den institutionellen Verfahren der EG für den Abschluss einer internationalen Übereinkunft
-zu hinterlegenden Urkunde;
-3. schliesst jede Bezugnahme im Übereinkommen auf eine «Regierung», auf «Regierungen» oder ein «Mitglied» nötigenfalls jedes Gebiet ein, das gemäss dem allgemeinen Zoll- und Handelsabkommen oder dem Abkommen zur Gründung der Welthandelsorganisation ein getrenntes Zollgebiet bildet.
+2. jeder Verweis im Übereinkommen auf eine «Regierung» oder «Regierungen»
+oder ein «Mitglied» auch einen Verweis auf die Europäische Gemeinschaft (im folgenden als «EG» bezeichnet). Entsprechend gilt jede Bezugnahme im Übereinkommen auf die «Unterzeichnung», die «Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über
+die vorläufige Anwendung» durch eine Regierung im Fall der EG auch als
+Bezugnahme auf die Unterzeichnung oder die Erklärung über die vorläufige Anwendung im Namen der EG durch deren zuständige Behörde sowie die Hinterlegung der
+nach den institutionellen Verfahren der EG für den Abschluss einer internationalen
+Übereinkunft zu hinterlegenden Urkunde;
+3. schliesst jede Bezugnahme im Übereinkommen auf eine «Regierung», auf
+«Regierungen» oder ein «Mitglied» nötigenfalls jedes Gebiet ein, das gemäss dem
+allgemeinen Zoll- und Handelsabkommen oder dem Abkommen zur Gründung der
+Welthandelsorganisation ein getrenntes Zollgebiet bildet.
 Art. 3
 
 Informationen, Berichte und Untersuchungen
 
-(1) Um die Verwirklichung des in Artikel 1 bezeichneten Zwecks zu erleichtern, einen umfassenderen Meinungsaustausch auf Ratstagungen zu ermöglichen und im
+(1) Um die Verwirklichung des in Artikel 1 bezeichneten Zwecks zu erleichtern,
+einen umfassenderen Meinungsaustausch auf Ratstagungen zu ermöglichen und im
 allgemeinen Interesse der Mitglieder für einen stetigen Informationsfluss zu sorgen,
 werden Vorkehrungen für eine regelmässige Berichterstattung und einen regelmässigen Informationsaustausch sowie gegebenenfalls für besondere Untersuchungen in
 bezug auf Getreide getroffen, die sich in erster Linie auf folgendes konzentrieren:
@@ -176,11 +187,9 @@ b)
 
 Entwicklungen in der Politik der einzelnen Staaten und ihre Auswirkungen
 auf den internationalen Markt;
-
 3
 
 0.916.111.311
-
 c)
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
@@ -189,28 +198,33 @@ Entwicklungen betreffend der Verbesserung und Ausweitung des Handels,
 der Verwendung, der Lagerung und des Transportes, insbesondere in den
 Entwicklungsländern.
 
-(2) Um die Beschaffung und Aufbereitung der Informationen für die in Absatz 1 bezeichneten Berichte und Untersuchungen zu verbessern, mehr Mitgliedern eine unmittelbare Beteiligung an der Arbeit des Rates zu ermöglichen und die bereits vom
-Rat während seiner Tagungen erteilten Anweisungen zu ergänzen, wird ein Ausschuss für die Marktlage eingesetzt, dessen Sitzungen allen Mitgliedern des Rates
-zugänglich sind. Der Ausschuss nimmt die in Artikel 16 aufgeführten Aufgaben
-wahr.
+(2) Um die Beschaffung und Aufbereitung der Informationen für die in Absatz 1
+bezeichneten Berichte und Untersuchungen zu verbessern, mehr Mitgliedern eine
+unmittelbare Beteiligung an der Arbeit des Rates zu ermöglichen und die bereits
+vom Rat während seiner Tagungen erteilten Anweisungen zu ergänzen, wird ein
+Ausschuss für die Marktlage eingesetzt, dessen Sitzungen allen Mitgliedern des
+Rates zugänglich sind. Der Ausschuss nimmt die in Artikel 16 aufgeführten Aufgaben wahr.
 Art. 4
 
 Konsultationen über Marktentwicklungen
 
 (1) Gelangt der Ausschuss für die Marktlage bei seiner ständigen Überprüfung des
 Marktes nach Artikel 16 zu der Auffassung, dass die Entwicklungen auf dem internationalen Getreidemarkt die Interessen der Mitglieder ernsthaft zu beeinträchtigen
-drohen, oder macht der Exekutivdirektor dem Ausschuss von sich aus oder auf Ersuchen eines Mitglieds des Rates eine entsprechende Mitteilung, so erstattet der
+drohen, oder macht der Exekutivdirektor dem Ausschuss von sich aus oder auf
+Ersuchen eines Mitglieds des Rates eine entsprechende Mitteilung, so erstattet der
 Ausschuss dem Exekutivausschuss umgehend über den Sachverhalt Bericht. Dabei
 berücksichtigt der Ausschuss für die Marktlage insbesondere Umstände, welche die
 Interessen der Mitglieder zu beeinträchtigen drohen.
-(2) Der Exekutivausschuss tritt innerhalb von zehn Arbeitstagen zusammen, um diese Entwicklungen zu überprüfen und, wenn er dies für angezeigt hält, den Vorsitzenden des Rates zu ersuchen, eine Ratstagung zur Prüfung der Lage einzuberufen.
+(2) Der Exekutivausschuss tritt innerhalb von zehn Arbeitstagen zusammen, um
+diese Entwicklungen zu überprüfen und, wenn er dies für angezeigt hält, den Vorsitzenden des Rates zu ersuchen, eine Ratstagung zur Prüfung der Lage einzuberufen.
 Art. 5
 
 Kommerzielle Käufe und Sondergeschäfte
 
 (1) Im Sinne dieses Übereinkommens ist ein kommerzieller Kauf nach der Begriffsbestimmung in Artikel 2 ein Kauf, der den internationalen Handelsusanzen entspricht; die in Absatz 2 bezeichneten Geschäfte fallen jedoch nicht darunter.
-(2) Im Sinne dieses Übereinkommens ist ein Sondergeschäft ein Geschäft, das Bedingungen aufweist, die ihm von der Regierung eines beteiligten Mitglieds auferlegt
-sind und den Handelsusanzen nicht entsprechen. Zu den Sondergeschäften gehören:
+(2) Im Sinne dieses Übereinkommens ist ein Sondergeschäft ein Geschäft, das
+Bedingungen aufweist, die ihm von der Regierung eines beteiligten Mitglieds auferlegt sind und den Handelsusanzen nicht entsprechen. Zu den Sondergeschäften
+gehören:
 
 4
 
@@ -232,13 +246,13 @@ und weder in Zahlungsmittel noch in Waren zur Verwendung im Ausfuhrland konverti
 
 d)
 
-Verkäufe aufgrund von Handelsabkommen mit besonderen Zahlungsvereinbarungen, die Verrechnungskonten zum gegenseitigen Ausgleich von Guthaben durch Warenaustausch vorsehen, sofern nicht das beteiligte Ausfuhr-
+Verkäufe aufgrund von Handelsabkommen mit besonderen Zahlungsvereinbarungen, die Verrechnungskonten zum gegenseitigen Ausgleich von Gut-
 
 Internationales Getreide-Abkommen
 
 0.916.111.311
 
-mitglied und das beteiligte Einfuhrmitglied vereinbaren, dass der Verkauf als
+haben durch Warenaustausch vorsehen, sofern nicht das beteiligte Ausfuhrmitglied und das beteiligte Einfuhrmitglied vereinbaren, dass der Verkauf als
 kommerzieller Verkauf gilt;
 e)
 
@@ -268,17 +282,17 @@ Richtlinien für Vorzugsgeschäfte
 
 (1) Die Mitglieder verpflichten sich, bei der Durchführung von Vorzugsgeschäften
 mit Getreide darauf zu achten, dass schädigende Eingriffe in die normalen Strukturen der Erzeugung und des internationalen kommerziellen Handels vermieden werden.
-(2) Zu diesem Zweck treffen sowohl Liefer- als auch Empfängermitglieder angemessene Massnahmen, um zu gewährleisten, dass die Vorzugsgeschäfte zusätzlich zu
-den kommerziellen Verkäufen getätigt werden, die in Ermangelung von Vorzugsgeschäften normalerweise zu erwarten wären, und den Verbrauch oder die Vorräte im
-Empfängerland erhöhen. Diese Massnahmen müssen bei Ländern, die Mitglieder der
-FAO7 sind, den FAO-Grundsätzen und Leitlinien für die Verwendung von Überschüssen und den Konsultativverpflichtungen von FAO-Mitgliedern entsprechen
-und können vorschreiben, dass das Empfängerland eine mit ihm vereinbarte bestimmte Menge kommerzieller Getreideeinfuhren aus allen anderen Ländern beibehält. Bei der Festsetzung oder Anpassung dieser Menge sind der Umfang der
+(2) Zu diesem Zweck treffen sowohl Liefer- als auch Empfängermitglieder angemessene Massnahmen, um zu gewährleisten, dass die Vorzugsgeschäfte zusätzlich
+zu den kommerziellen Verkäufen getätigt werden, die in Ermangelung von Vorzugsgeschäften normalerweise zu erwarten wären, und den Verbrauch oder die Vorräte im Empfängerland erhöhen. Diese Massnahmen müssen bei Ländern, die Mitglieder der FAO7 sind, den FAO-Grundsätzen und Leitlinien für die Verwendung
+von Überschüssen und den Konsultativverpflichtungen von FAO-Mitgliedern entsprechen und können vorschreiben, dass das Empfängerland eine mit ihm vereinbarte bestimmte Menge kommerzieller Getreideeinfuhren aus allen anderen Ländern
+beibehält. Bei der Festsetzung oder Anpassung dieser Menge sind der Umfang der
 kommerziellen Einfuhren während eines repräsentativen Zeitabschnitts, jüngste
 Trends in bezug auf Verwendung und Einfuhren sowie die Wirtschaftslage des
 Empfängerlandes, insbesondere seine Zahlungsbilanzlage, voll zu berücksichtigen.
-(3) Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen mit
-denjenigen Ausfuhrländern, deren kommerzielle Verkäufe durch diese Geschäfte beeinträchtigt werden könnten.
-(4) Das Sekretariat berichtet dem Rat regelmässig über die Entwicklung der Vorzugsgeschäfte mit Getreide.
+(3) Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen
+mit denjenigen Ausfuhrländern, deren kommerzielle Verkäufe durch diese Geschäfte
+beeinträchtigt werden könnten.
+
 7
 
 Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
@@ -287,9 +301,10 @@ Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
 
 0.916.111.311
 
-Art. 7
-
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+(4) Das Sekretariat berichtet dem Rat regelmässig über die Entwicklung der Vorzugsgeschäfte mit Getreide.
+Art. 7
 
 Meldungen und Unterlagen
 
@@ -317,14 +332,18 @@ b)
 
 c)
 
-erhält der Rat regelmässig Angaben über die jeweils üblichen Transportkosten für Getreide und melden die Mitglieder alle vom Rat benötigten zusätzlichen Angaben.
+erhält der Rat regelmässig Angaben über die jeweils üblichen Transportkosten für Getreide und melden die Mitglieder alle vom Rat benötigten
+zusätzlichen Angaben.
 
 (4) Gelangt Getreide in ein Endbestimmungsland, nachdem es in einem anderen als
 dem Ursprungsland wiederverkauft, durch das andere Land durchgeführt oder in
-dessen Häfen umgeschlagen worden ist, so stellen die Mitglieder im weitestmöglichen Umfang die Angaben zur Verfügung, aufgrund derer die Lieferung in die Unterlagen als Lieferung zwischen dem Ursprungsland und dem Endbestimmungsland
-eingetragen werden kann. Im Fall eines Wiederverkaufs findet der Absatz nur Anwendung, wenn das Getreide während des betreffenden Erntejahres im Ursprungsland erzeugt wurde.
+dessen Häfen umgeschlagen worden ist, so stellen die Mitglieder im weitestmöglichen Umfang die Angaben zur Verfügung, aufgrund derer die Lieferung in die
+Unterlagen als Lieferung zwischen dem Ursprungsland und dem Endbestimmungsland eingetragen werden kann. Im Fall eines Wiederverkaufs findet der Absatz nur
+Anwendung, wenn das Getreide während des betreffenden Erntejahres im
+Ursprungsland erzeugt wurde.
 (5) Der Rat schreibt Verfahrensregeln für die in diesem Artikel erwähnten Meldungen und Unterlagen vor. In diesen Regeln bestimmt er, wie oft und in welcher Weise
-diese Meldungen zu erfolgen haben, und welche Pflichten den Mitgliedern diesbezüglich obliegen. Der Rat sorgt ferner für die Änderung der von ihm geführten Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusammenhang entstehender Streitigkeiten. Versäumt es ein Mitglied wiederholt und ohne
+diese Meldungen zu erfolgen haben, und welche Pflichten den Mitgliedern diesbezüglich obliegen. Der Rat sorgt ferner für die Änderung der von ihm geführten
+Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusammenhang entstehender Streitigkeiten. Versäumt es ein Mitglied wiederholt und ohne
 ausreichenden Grund, die nach diesem Artikel erforderlichen Meldungen zu erstatten, führt der Exekutivausschuss Konsultationen mit dem betreffenden Mitglied, um
 Abhilfe zu schaffen.
 
@@ -340,9 +359,8 @@ Streitigkeiten und Beschwerden
 
 (1) Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens,
 die nicht durch Verhandlungen beigelegt werden kann, wird auf Antrag eines Mitglieds, das in dieser Streitigkeit Partei ist, dem Rat zur Entscheidung vorgelegt.
-(2) Sind nach Auffassung eines Mitglieds dessen Interessen als Vertragspartei dieses
-Übereinkommens durch Massnahmen eines oder mehrerer Mitglieder, welche die
-Wirkungsweise des Übereinkommens berühren, ernstlich geschädigt worden, so
+(2) Sind nach Auffassung eines Mitglieds dessen Interessen als Vertragspartei dieses Übereinkommens durch Massnahmen eines oder mehrerer Mitglieder, welche
+die Wirkungsweise des Übereinkommens berühren, ernstlich geschädigt worden, so
 kann es die Angelegenheit dem Rat vorlegen. In einem solchen Fall führt der Rat
 Konsultationen mit den beteiligten Mitgliedern, um die Angelegenheit zu regeln.
 Wird durch diese Konsultationen die Angelegenheit nicht geregelt, so unterzieht der
@@ -359,22 +377,24 @@ Zusammensetzung des Rates
 Weizen-Übereinkommen von 1949 eingesetzt wurde, nunmehr «der Internationale
 Getreiderat» genannt) bleibt zum Zweck der Handhabung des vorliegenden Übereinkommens mit den darin vorgesehenen Bestimmungen über die Mitgliedschaft,
 Befugnisse und Aufgaben bestehen.
-(2) Die Mitglieder können bei Ratssitzungen durch Delegierte, Stellvertreter und Berater vertreten sein.
+(2) Die Mitglieder können bei Ratssitzungen durch Delegierte, Stellvertreter und
+Berater vertreten sein.
 (3) Der Rat wählt einen Präsidenten und einen Vizepräsidenten, die ihr Amt für die
-Dauer eines Erntejahres bekleiden. Der Präsident oder der den Vorsitz führende Vizepräsident sind nicht stimmberechtigt.
-Art. 10 Befugnisse und Aufgaben des Rates
+Dauer eines Erntejahres bekleiden. Der Präsident oder der den Vorsitz führende
+Vizepräsident sind nicht stimmberechtigt.
+Art. 10
+
+Befugnisse und Aufgaben des Rates
+
 (1) Der Rat gibt sich eine Geschäftsordnung.
 (2) Der Rat führt die in diesem Übereinkommen vorgeschriebenen Unterlagen; er
 kann zusätzlich alle sonstigen Unterlagen führen, die er als erwünscht erachtet.
 (3) Um seine Aufgaben aus diesem Übereinkommen wahrnehmen zu können, kann
 der Rat die für diesen Zweck notwendigen Statistiken und Auskünfte anfordern; die
 Mitglieder verpflichten sich vorbehältlich von Artikel 7 Absatz 2, sie ihm zur Verfügung zu stellen.
-(4) Der Rat kann durch besondere Abstimmung die Ausübung von Befugnissen oder
-Aufgaben mit Ausnahme der folgenden auf einen seiner Ausschüsse oder auf den
-Exekutivdirektor übertragen:
-a)
-
-Beschlüsse über Angelegenheiten nach Artikel 8;
+(4) Der Rat kann durch besondere Abstimmung die Ausübung von Befugnissen
+oder Aufgaben mit Ausnahme der folgenden auf einen seiner Ausschüsse oder auf
+den Exekutivdirektor übertragen:
 
 7
 
@@ -382,10 +402,13 @@ Beschlüsse über Angelegenheiten nach Artikel 8;
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+a)
+
+Beschlüsse über Angelegenheiten nach Artikel 8;
+
 b)
 
-Überprüfung der Stimmen der im Anhang aufgeführten Mitglieder nach
-Artikel 11;
+Überprüfung der Stimmen der im Anhang aufgeführten Mitglieder nach Artikel 11;
 
 c)
 
@@ -430,25 +453,27 @@ jederzeit widerrufen.
 einer vom Rat vorgeschriebenen Frist zu stellen ist, der Überprüfung durch den Rat.
 Beschlüsse, für die ein Antrag auf Überprüfung innerhalb der vorgeschriebenen Frist
 nicht gestellt wird, sind für alle Mitglieder bindend.
-(6) Ausser den in diesem Übereinkommen genannten Befugnissen und Aufgaben hat
-der Rat die Befugnisse und nimmt die Aufgaben wahr, die zur Durchführung des
+(6) Ausser den in diesem Übereinkommen genannten Befugnissen und Aufgaben
+hat der Rat die Befugnisse und nimmt die Aufgaben wahr, die zur Durchführung des
 Übereinkommens notwendig sind.
 Art. 11
 
 Stimmen für das Inkrafttreten und für die Haushaltsverfahren
 
-(1) Für die Zwecke des Inkrafttretens dieses Übereinkommens nach Artikel 28 Absatz 1 hat jede Regierung die ihr in Teil A des Anhangs zugeteilte Stimmenzahl.
+(1) Für die Zwecke des Inkrafttretens dieses Übereinkommens nach Artikel 28
+Absatz 1 hat jede Regierung die ihr in Teil A des Anhangs zugeteilte Stimmenzahl.
 (2) Zum Zwecke der Festsetzung der Beiträge nach Artikel 21 beruhen die Stimmen
-der Mitglieder auf den im Anhang angegebenen Stimmen; jedoch gelten die Bestimmungen dieses Artikels und die diesbezüglichen Verfahrensregeln.
+der Mitglieder auf den im Anhang angegebenen Stimmen; jedoch gelten die
+Bestimmungen dieses Artikels und die diesbezüglichen Verfahrensregeln.
 (3) Sobald das Übereinkommen nach Artikel 33 Absatz 2 verlängert wird, überprüft
 der Rat gemäss diesem Artikel die Stimmen der Mitglieder und passt sie an. Durch
-diese Anpassung soll die Aufteilung der Stimmen den jüngsten Strukturen im Getreidehandel angeglichen werden; sie müssen nach den Methoden der Verfahrensregeln vorgenommen werden.
-
+diese Anpassung soll die Aufteilung der Stimmen den jüngsten Strukturen im
+Getreidehandel angeglichen werden; sie müssen nach den Methoden der Verfahrensregeln vorgenommen werden.
 8
 
 8
 
-Konferenz der Vereinten Nationen für Handel und Entwicklung
+Konferenz der Vereinten Nationen für Handel und Entwicklung.
 
 Internationales Getreide-Abkommen
 
@@ -465,7 +490,8 @@ Veranschlagung der finanziellen Beteiligungen gemäss Artikel 21, richtet sich d
 Zahl der den Mitgliedern zustehenden Stimmen nach Artikel 12.
 Art. 12
 
-Bestimmung der Ausfuhr- und Einfuhrmitglieder und Verteilung ihrer Stimmen
+Bestimmung der Ausfuhr- und Einfuhrmitglieder und Verteilung
+ihrer Stimmen
 
 (1) Auf der ersten aufgrund dieses Übereinkommens abgehaltenen Tagung legt der
 Rat fest, welche Länder Ausfuhrmitglieder und welche Einfuhrmitglieder im Sinne
@@ -483,7 +509,8 @@ Liste der Ausfuhrmitglieder auf die Liste der Einfuhrmitglieder bzw. von der Lis
 der Einfuhrmitglieder auf die Liste der Ausfuhrmitglieder übertragen wird.
 (6) Die Verteilung der Stimmen der Ausfuhr- und Einfuhrmitglieder wird vom Rat
 überprüft, sobald die Listen der Ausfuhr- und Einfuhrmitglieder nach Absatz 4 oder
-5 geändert werden. Eine Neuaufteilung der Stimmen aufgrund dieses Absatzes erfolgt unter den in Absatz 3 festgesetzten Bedingungen.
+5 geändert werden. Eine Neuaufteilung der Stimmen aufgrund dieses Absatzes
+erfolgt unter den in Absatz 3 festgesetzten Bedingungen.
 
 9
 
@@ -498,16 +525,18 @@ Stimmenzahl vorbehältlich der in Absatz 3 festgesetzten Bedingungen neu auf.
 kann ein anderes Einfuhrmitglied ermächtigen, bei einer oder mehreren Sitzungen
 des Rates seine Interessen zu vertreten und sein Stimmrecht auszuüben. Ein ausreichender Nachweis der Ermächtigung ist dem Rat vorzulegen.
 (9) Ist auf einer Ratssitzung ein Mitglied nicht durch einen beglaubigten Delegierten
-vertreten und hat es kein anderes Mitglied ermächtigt, sein Stimmrecht nach Absatz 8 auszuüben, oder hat zum Zeitpunkt einer Sitzung ein Mitglied aufgrund einer
-Bestimmung dieses Übereinkommens sein Stimmrecht verwirkt, verloren oder zurückerhalten, so wird die Gesamtstimmenzahl der an dieser Sitzung ihr Stimmrecht
-ausübenden Ausfuhrmitglieder der Gesamtstimmenzahl der an dieser Sitzung ihr
-Stimmrecht ausübenden Einfuhrmitglieder angeglichen und sodann auf die Ausfuhrmitglieder im Verhältnis ihrer Stimmenzahl neu aufgeteilt.
+vertreten und hat es kein anderes Mitglied ermächtigt, sein Stimmrecht nach
+Absatz 8 auszuüben, oder hat zum Zeitpunkt einer Sitzung ein Mitglied aufgrund
+einer Bestimmung dieses Übereinkommens sein Stimmrecht verwirkt, verloren oder
+zurückerhalten, so wird die Gesamtstimmenzahl der an dieser Sitzung ihr Stimmrecht ausübenden Ausfuhrmitglieder der Gesamtstimmenzahl der an dieser Sitzung
+ihr Stimmrecht ausübenden Einfuhrmitglieder angeglichen und sodann auf die Ausfuhrmitglieder im Verhältnis ihrer Stimmenzahl neu aufgeteilt.
 Art. 13
 
 Sitz, Tagungen und Beschlussfähigkeit
 
 (1) Der Sitz des Rates ist London, sofern der Rat nicht etwas anderes beschliesst.
-(2) Der Rat tritt mindestens einmal in jedem halben Erntejahr und ausserdem zu jedem anderen vom Vorsitzenden bestimmten oder sonst aufgrund dieses Übereinkommens erforderlichen Zeitpunkt zusammen.
+(2) Der Rat tritt mindestens einmal in jedem halben Erntejahr und ausserdem zu
+jedem anderen vom Vorsitzenden bestimmten oder sonst aufgrund dieses Übereinkommens erforderlichen Zeitpunkt zusammen.
 (3) Der Vorsitzende beraumt eine Ratstagung an, wenn dies a) von fünf Mitgliedern
 oder b) von einem oder mehreren Mitgliedern, denen insgesamt mindestens zehn
 Prozent der Gesamtstimmen zustehen, oder c) vom Exekutivausschuss beantragt
@@ -519,8 +548,8 @@ Art. 14
 
 Beschlüsse
 
-(1) Soweit in diesem Übereinkommen nichts anderes bestimmt ist, bedürfen die Beschlüsse des Rates der Mehrheit der von den Ausfuhrmitgliedern und der Mehrheit
-der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen.
+(1) Soweit in diesem Übereinkommen nichts anderes bestimmt ist, bedürfen die
+Beschlüsse des Rates der Mehrheit der von den Ausfuhrmitgliedern und der Mehrheit der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen.
 (2) Ohne Präjudiz für die volle Handlungsfreiheit jedes Mitglieds bei der Festlegung
 und Durchführung seiner Agrar- und Preispolitik verpflichtet sich jedes Mitglied,
 sämtliche aufgrund dieses Übereinkommens vom Rat gefassten Beschlüsse als bindend anzuerkennen.
@@ -539,18 +568,17 @@ Der Exekutivausschuss
 den Ausfuhrmitgliedern zu wählenden Ausfuhrmitgliedern und höchstens acht jährlich von den Einfuhrmitgliedern zu wählenden Einfuhrmitgliedern besteht. Der Rat
 ernennt den Vorsitzenden des Exekutivausschusses und kann einen stellvertretenden
 Vorsitzenden ernennen.
-(2) Der Exkutivausschuss ist dem Rat verantwortlich und arbeitet nach dessen allgemeinen Weisungen. Er hat die Befugnisse und nimmt die Aufgaben wahr, die ihm
+(2) Der Exekutivausschuss ist dem Rat verantwortlich und arbeitet nach dessen allgemeinen Weisungen. Er hat die Befugnisse und nimmt die Aufgaben wahr, die ihm
 in diesem Übereinkommen ausdrücklich zugewiesen sind oder ihm zusätzlich vom
 Rat nach Artikel 10 Absatz 4 übertragen werden.
 (3) Die Ausfuhrmitglieder im Exekutivausschuss haben dieselbe Gesamtstimmenzahl wie die Einfuhrmitglieder. Die Stimmen der Ausfuhrmitglieder im Exekutivausschuss werden so unter diese Mitglieder aufgeteilt, wie sie es beschliessen, mit der
 Massgabe, dass kein Ausfuhrmitglied über mehr als 40 Prozent der Gesamtstimmen
 der Ausfuhrmitglieder verfügen darf. Die Stimmen der Einfuhrmitglieder im Exekutivausschuss werden so unter diese Mitglieder aufgeteilt, wie sie es beschliessen,
 mit der Massgabe, dass kein Einfuhrmitglied über mehr als 40 Prozent der Gesamtstimmen der Einfuhrmitglieder verfügen darf.
-(4) Der Rat setzt die Verfahrensregeln für Abstimmungen im Exekutivausschuss fest
-und kann nach seinem Ermessen sonstige Verfahrensregeln für diesen beschliessen.
-Ein Beschluss des Exekutivausschusses bedarf der gleichen Stimmenmehrheit, die in
-diesem Übereinkommen für den Rat vorgeschrieben ist, wenn er in einer ähnlichen
-Sache einen Beschluss fasst.
+(4) Der Rat setzt die Verfahrensregeln für Abstimmungen im Exekutivausschuss
+fest und kann nach seinem Ermessen sonstige Verfahrensregeln für diesen beschliessen. Ein Beschluss des Exekutivausschusses bedarf der gleichen Stimmenmehrheit,
+die in diesem Übereinkommen für den Rat vorgeschrieben ist, wenn er in einer
+ähnlichen Sache einen Beschluss fasst.
 (5) Jedes Mitglied des Rates, das nicht Mitglied des Exekutivausschusses ist, kann
 ohne Stimmrecht an dessen Beratungen teilnehmen, die nach Ansicht des Exekutivausschusses die Interessen dieses Mitglieds berühren.
 Art. 16
@@ -561,11 +589,13 @@ Der Ausschuss für die Marktlage
 Der Vorsitzende des Ausschusses für die Marktlage ist der Exekutivdirektor, wenn
 der Rat nichts anderes beschliesst.
 (2) Vertreter von Regierungen, die nicht Mitglied des Übereinkommens sind, und
-internationale Organisationen können eingeladen werden, als Beobachter an den Sitzungen des Ausschusses für die Marktlage teilzunehmen, wenn der Vorsitzende des
-Ausschusses dies für angemessen hält.
+internationale Organisationen können eingeladen werden, als Beobachter an den
+Sitzungen des Ausschusses für die Marktlage teilzunehmen, wenn der Vorsitzende
+des Ausschusses dies für angemessen hält.
 (3) Der Ausschuss prüft ständig alle Umstände, welche die Weltgetreidewirtschaft
 beeinflussen, und berichtet den Mitgliedern darüber. Der Ausschuss berücksichtigt
-bei seiner Prüfung alle von einem Mitglied des Rates vorgelegten einschlägigen Angaben.
+bei seiner Prüfung alle von einem Mitglied des Rates vorgelegten einschlägigen
+Angaben.
 (4) Der Ausschuss ergänzt die Anweisungen des Rates zur Unterstützung des
 Sekretariats bei der Ausführung der in Artikel 3 vorgesehenen Arbeiten.
 
@@ -602,11 +632,14 @@ Art. 19
 
 Zusammenarbeit mit anderen zwischenstaatlichen Organisationen
 
-(1) Der Rat kann alle zweckdienlichen Abmachungen zur Konsultation oder Zusammenarbeit mit den Vereinten Nationen und ihren Organen und allen sonstigen
-Sonderorganisationen und zwischenstaatlichen Organisationen treffen, wie es jeweils in Betracht kommt, insbesondere der Konferenz der Vereinten Nationen für
+(1) Der Rat kann alle zweckdienlichen Abmachungen zur Konsultation oder
+Zusammenarbeit mit den Vereinten Nationen und ihren Organen und allen sonstigen
+Sonderorganisationen und zwischenstaatlichen Organisationen treffen, wie es
+jeweils in Betracht kommt, insbesondere der Konferenz der Vereinten Nationen für
 Handel und Entwicklung, der Ernährungs- und Landwirtschaftsorganisation, dem
 Gemeinsamen Rohstoffonds und dem Welternährungsprogramm.
-(2) Eingedenk der besonderen Rolle der Konferenz der Vereinten Nationen für Handel und Entwicklung im internationalen Handel mit Rohstoffen wird der Rat die Organisation der Vereinten Nationen für Handel und Entwicklung über seine Tätigkeiten und Arbeitsprogramme auf dem laufenden halten, soweit er dies für angemessen hält.
+(2) Eingedenk der besonderen Rolle der Konferenz der Vereinten Nationen für Handel und Entwicklung im internationalen Handel mit Rohstoffen wird der Rat die
+Organisation der Vereinten Nationen für Handel und Entwicklung über seine Tätigkeiten und Arbeitsprogramme auf dem laufenden halten, soweit er dies für angemessen hält.
 (3) Stellt der Rat fest, dass eine Bestimmung dieses Übereinkommens sachlich mit
 den Erfordernissen der Vereinten Nationen oder ihrer zuständigen Organe oder ihrer
 Sonderorganisationen in bezug auf zwischenstaatliche Rohstoff-Übereinkünfte nicht
@@ -624,8 +657,8 @@ Art. 20
 
 Vorrechte und Immunitäten
 
-(1) Der Rat besitzt Rechtspersönlichkeit. Er hat insbesondere die Fähigkeit, Verträge
-zu schliessen, bewegliches und unbewegliches Vermögen zu erwerben und zu veräussern sowie gerichtliche Verfahren einzuleiten.
+(1) Der Rat besitzt Rechtspersönlichkeit. Er hat insbesondere die Fähigkeit, Verträge zu schliessen, bewegliches und unbewegliches Vermögen zu erwerben und zu
+veräussern sowie gerichtliche Verfahren einzuleiten.
 (2) Die Rechtsstellung, Vorrechte und Immunitäten des Rates im Hoheitsgebiet des
 Vereinigten Königreichs bestimmen sich weiterhin nach dem am 28. November
 1968 in London unterzeichneten Abkommen über den Sitz zwischen der Regierung
@@ -645,7 +678,8 @@ c)
 wenn der Rat zu bestehen aufhört.
 
 (4) Wird der Sitz des Rates aus dem Vereinigten Königreich verlegt, so schliesst die
-Regierung des Mitglieds, in dem sich der Sitz des Rates befindet, mit diesem ein internationales Abkommen über die Rechtsstellung, Vorrechte und Immunitäten des
+Regierung des Mitglieds, in dem sich der Sitz des Rates befindet, mit diesem ein
+internationales Abkommen über die Rechtsstellung, Vorrechte und Immunitäten des
 Rates, seines Exekutivdirektors, seines Personals sowie der Vertreter der Mitglieder,
 die an den vom Rat anberaumten Sitzungen teilnehmen.
 Art. 21
@@ -661,8 +695,9 @@ der Haushaltsplan für das betreffende Rechnungsjahr angenommen wird, angegliche
 (2) Auf seiner ersten Tagung nach Inkrafttreten dieses Übereinkommens genehmigt
 der Rat den Voranschlag für das am 30. Juni 1996 endende Rechnungsjahr und setzt
 den von jedem Mitglied zu zahlenden Beitrag fest.
-(3) Auf einer in der zweiten Hälfte jedes Rechnungsjahrs stattfindenden Tagung genehmigt der Rat den Voranschlag für das folgende Rechnungsjahr und setzt den von
-jedem Mitglied für das betreffende Rechnungsjahr zu zahlenden Beitrag fest.
+(3) Auf einer in der zweiten Hälfte jedes Rechnungsjahrs stattfindenden Tagung
+genehmigt der Rat den Voranschlag für das folgende Rechnungsjahr und setzt den
+von jedem Mitglied für das betreffende Rechnungsjahr zu zahlenden Beitrag fest.
 (4) Der erste Beitrag eines Mitglieds, das diesem Übereinkommen nach Artikel 27
 Absatz 2 beitritt, wird auf der Grundlage der diesem Mitglied als Bedingung für seinen Beitritt vom Rat zugeteilten Stimmenzahl und dem zum Zeitpunkt des Beitritts
 für das laufende Rechnungsjahr verbleibenden Zeitabschnitt festgesetzt, ohne dass
@@ -686,7 +721,8 @@ ist, geht dadurch seiner sonstigen Rechte nicht verlustig und wird von seinen Ve
 durch besondere Abstimmung beschliesst. Es bleibt zur Zahlung seines Beitrags
 verpflichtet und hat weiterhin alle sonstigen finanziellen Verpflichtungen aus dem
 Übereinkommen zu erfüllen.
-(8) Der Rat veröffentlicht in jedem Rechnungsjahr eine von Rechnungsprüfern beglaubigte Aufstellung über seine Einnahmen und Ausgaben im vorangegangenen
+(8) Der Rat veröffentlicht in jedem Rechnungsjahr eine von Rechnungsprüfern
+beglaubigte Aufstellung über seine Einnahmen und Ausgaben im vorangegangenen
 Rechnungsjahr.
 (9) Bevor der Rat aufgelöst wird, sorgt er für die Regelung seiner Verbindlichkeiten
 und verfügt über seine Unterlagen und Vermögenswerte.
@@ -707,9 +743,9 @@ Depositar
 
 (1) Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses
 Übereinkommens bestimmt.
-(2) Der Depositar notifiziert allen Unterzeichnerregierungen und beitretenden Regierungen jede Unterzeichnung, Ratifikation, Annahme, Genehmigung und vorläufige
-Anwendung dieses Übereinkommens und jeden Beitritt zu demselben sowie alle
-nach den Artikeln 29 und 32 eingegangenen Notifikationen und Anzeigen.
+(2) Der Depositar notifiziert allen Unterzeichnerregierungen und beitretenden
+Regierungen jede Unterzeichnung, Ratifikation, Annahme, Genehmigung und vorläufige Anwendung dieses Übereinkommens und jeden Beitritt zu demselben sowie
+alle nach den Artikeln 29 und 32 eingegangenen Notifikationen und Anzeigen.
 
 14
 
@@ -745,13 +781,15 @@ Art. 27
 Beitritt
 
 (1) Jede im Anhang aufgeführte Regierung kann diesem Übereinkommen bis zum
-30. Juni 1995 beitreten; jedoch kann der Rat einer Regierung, die ihre Urkunde
-nicht bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen
+30. Juni 1995 beitreten; jedoch kann der Rat einer Regierung, die ihre Urkunde nicht
+bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen
 gewähren.
 (2) Dieses Übereinkommen liegt nach dem 30. Juni 1995 für die Regierungen aller
 Staaten zu Bedingungen zum Beitritt auf, die der Rat für angemessen hält. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Depositar. In den Beitrittsurkunden ist darzulegen, dass die Regierung alle vom Rat festgesetzten Bedingungen annimmt.
-(3) Wird zwecks Durchführung dieses Übereinkommens auf Mitglieder Bezug genommen, die im Anhang aufgeführt sind, so gilt jedes Mitglied, dessen Regierung
-dem Übereinkommen unter den vom Rat nach diesem Artikel vorgeschriebenen Bedingungen beigetreten ist, als im Anhang aufgeführt.
+(3) Wird zwecks Durchführung dieses Übereinkommens auf Mitglieder Bezug
+genommen, die im Anhang aufgeführt sind, so gilt jedes Mitglied, dessen Regierung
+dem Übereinkommen unter den vom Rat nach diesem Artikel vorgeschriebenen
+Bedingungen beigetreten ist, als im Anhang aufgeführt.
 Art. 28
 
 Inkrafttreten
@@ -785,18 +823,19 @@ Art. 30
 
 Ausschluss
 
-Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, und beschliesst er ferner, dass diese Verletzung die Durchführung des Übereinkommens erheblich beeinträchtigt, so kann er dieses Mitglied
-durch besondere Abstimmung aus dem Rat ausschliessen. Der Rat notifiziert diesen
+Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, und beschliesst er ferner, dass diese Verletzung die Durchführung des Übereinkommens erheblich beeinträchtigt, so kann er dieses Mitglied durch
+besondere Abstimmung aus dem Rat ausschliessen. Der Rat notifiziert diesen
 Beschluss umgehend dem Depositar. Das Mitglied verliert seine Mitgliedschaft im
 Rat neunzig Tage nach dem Beschluss des Rates.
 Art. 31
 
 Zahlung der Beiträge
 
-(1) Der Rat regelt in einer von ihm für angemessen erachteten Weise die Kostenabrechnung mit einem Mitglied, das von diesem Übereinkommen zurückgetreten oder
-vom Rat ausgeschlossen worden ist oder auf andere Weise aufgehört hat, Vertragspartei des Übereinkommens zu sein. Der Rat behält die von diesem Mitglied bereits
-eingezahlten Beiträge ein. Das Mitglied ist zur Zahlung der an den Rat zu zahlenden
-Beträge verpflichtet.
+(1) Der Rat regelt in einer von ihm für angemessen erachteten Weise die Kostenabrechnung mit einem Mitglied, das von diesem Übereinkommen zurückgetreten
+oder vom Rat ausgeschlossen worden ist oder auf andere Weise aufgehört hat,
+Vertragspartei des Übereinkommens zu sein. Der Rat behält die von diesem Mitglied
+bereits eingezahlten Beiträge ein. Das Mitglied ist zur Zahlung der an den Rat zu
+zahlenden Beträge verpflichtet.
 (2) Bei Ausserkrafttreten dieses Übereinkommens hat ein in Absatz 1 bezeichnetes
 Mitglied keinen Anspruch auf Beteiligung am Liquidationserlös oder an anderen
 Vermögenswerten des Rates; es hat auch etwaige Fehlbeträge des Rates nicht mitzutragen.
@@ -807,13 +846,14 @@ Art. 32
 (1) Der Rat kann durch besondere Abstimmung den Mitgliedern eine Änderung dieses Übereinkommens empfehlen. Die Änderung wird einhundert Tage nach dem
 Zeitpunkt, zu dem die Annahmenotifikationen von Ausfuhrmitgliedern, die über
 zwei Drittel der Stimmen der Ausfuhrmitglieder verfügen, und von Einfuhrmitgliedern, die über zwei Drittel der Stimmen der Einfuhrmitglieder verfügen, beim Depositar eingegangen sind, oder von einem vom Rat durch besondere Abstimmung zu
-beschliessenden späteren Zeitpunkt wirksam. Der Rat kann eine Frist festlegen,
+
 16
 
 Internationales Getreide-Abkommen
 
 0.916.111.311
 
+beschliessenden späteren Zeitpunkt wirksam. Der Rat kann eine Frist festlegen,
 innerhalb derer jedes Mitglied dem Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum Ablauf dieser Frist nicht wirksam geworden, so
 gilt sie als zurückgenommen. Der Rat macht dem Depositar die notwendigen Mitteilungen zu der Feststellung, ob die eingegangenen Annahmenotifikationen ausreichen, um die Änderung wirksam zu machen.
 (2) Ein Mitglied, für das bis zu dem Zeitpunkt, zu dem eine Änderung wirksam
@@ -829,12 +869,14 @@ Geltungsdauer, Verlängerung und Ausserkraftsetzung
 (1) Dieses Übereinkommen bleibt bis zum 30. Juni 19989 in Kraft, sofern es nicht
 nach Absatz 2 verlängert, nach Absatz 3 früher ausser Kraft gesetzt oder nach Artikel 22 vor diesem Zeitpunkt durch eine neue Übereinkunft oder ein neues Übereinkommen ersetzt wird.
 (2) Der Rat kann durch besondere Abstimmung dieses Übereinkommen über den
-30. Juni 1998 hinaus um Zeitabschnitte von jeweils höchstens zwei Jahren verlängern. Ein Mitglied, das eine solche Verlängerung des Übereinkommens nicht annimmt, unterrichtet den Rat spätestens dreissig Tage vor Inkrafttreten der Verlängerung davon. Ein solches Mitglied hört mit Beginn der Verlängerungsfrist auf, Vertragspartei des Übereinkommens zu sein, wird jedoch dadurch nicht von den Verpflichtungen aus dem Übereinkommen befreit, die bis zu diesem Zeitpunkt noch
+30. Juni 1998 hinaus um Zeitabschnitte von jeweils höchstens zwei Jahren verlängern. Ein Mitglied, das eine solche Verlängerung des Übereinkommens nicht
+annimmt, unterrichtet den Rat spätestens dreissig Tage vor Inkrafttreten der Verlängerung davon. Ein solches Mitglied hört mit Beginn der Verlängerungsfrist auf, Vertragspartei des Übereinkommens zu sein, wird jedoch dadurch nicht von den Verpflichtungen aus dem Übereinkommen befreit, die bis zu diesem Zeitpunkt noch
 nicht erfüllt sind.
 (3) Der Rat kann jederzeit durch besondere Abstimmung beschliessen, dieses Übereinkommen von dem Tag an und zu den Bedingungen, die er beschliesst, ausser
 Kraft zu setzen.
-(4) Bei Ausserkrafttreten dieses Übereinkommens bleibt der Rat so lange weiter bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle Befugnisse und nimmt
-alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
+(4) Bei Ausserkrafttreten dieses Übereinkommens bleibt der Rat so lange weiter
+bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle Befugnisse und
+nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
 (5) Der Rat notifiziert dem Depositar alle nach Absatz 2 oder 3 getroffenen Massnahmen.
 Art. 34
 
@@ -844,8 +886,8 @@ Die Präambel des Internationalen Getreideabkommens von 1995 ist Bestandteil die
 
 9
 
-Verlängert bis zum 30. Juni 2005 durch Beschluss des Internationalen Getreiderats vom
-25. Juni 2003 (siehe AS 2003 3232).
+Verlängert bis zum 30. Juni 2007 durch Beschluss des Internationalen Getreiderats vom
+13./14. Juni 2005 (siehe AS 2005 2597).
 
 17
 
@@ -856,7 +898,6 @@ Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an dem jeweils neben ihrer Unterschrift vermerkten Tag unterschrieben.
 Geschehen zu London am 7. Dezember neunzehnhundertundvierundneunzig. Der
 englische, der französische, der russische und der spanische Wortlaut dieses Übereinkommens sind gleichermassen verbindlich.
-
 (Es folgen die Unterschriften)
 
 18
@@ -945,18 +986,15 @@ Vereinigte Staaten von Amerika
 475
 2000
 
-Teil B
-Äthiopien
-Bangladesch
-
-5
-9
 19
 
 0.916.111.311
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+Teil B
+Äthiopien
+Bangladesch
 Belarus
 Brasilien
 Bulgarien
@@ -1000,13 +1038,11 @@ Tschechische Republik
 Ukraine
 Uruguay
 Usbekistan
-Venezuela
-Vietnam
-Zaire
-Zimbabwe
-Zypern
+
 20
 
+5
+9
 5
 32
 7
@@ -1050,15 +1086,22 @@ Zypern
 8
 5
 14
+
+0.916.111.311
+
+Internationales Getreide-Abkommen
+
+Venezuela
+Vietnam
+Zaire
+Zimbabwe
+Zypern
+
 13
 5
 5
 5
 5
-
-Internationales Getreide-Abkommen
-
-0.916.111.311
 
 Geltungsbereich des Übereinkommens am 1. August 199610
 Am 6. Juli 1995 hat die in London tagende Regierungs-Konferenz beschlossen, das
@@ -1088,7 +1131,7 @@ Europäische Gemeinschaft
 10
 
 Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
-Übereinkommens veröffentlicht werden.
+Übereink. veröffentlicht werden.
 
 21
 
@@ -1102,10 +1145,10 @@ Für die Schweiz provisorisch in Kraft getreten am 1. Juli 1999
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens –
-nach Überprüfung des Nahrungsmittelhilfe-Übereinkommens von 199511 und dessen Ziel, mindestens zehn Millionen Tonnen Nahrungsmittelhilfe jährlich in Form
-von Getreide für den menschlichen Verzehr bereitzustellen, und zur Bekräftigung
-ihres Bestrebens, die internationale Zusammenarbeit der Mitglieder im Bereich der
-Nahrungsmittelhilfe aufrechtzuerhalten,
+nach Überprüfung des Nahrungsmittelhilfe-Übereinkommens von 199511 und dessen
+Ziel, mindestens zehn Millionen Tonnen Nahrungsmittelhilfe jährlich in Form von
+Getreide für den menschlichen Verzehr bereitzustellen, und zur Bekräftigung ihres
+Bestrebens, die internationale Zusammenarbeit der Mitglieder im Bereich der Nahrungsmittelhilfe aufrechtzuerhalten,
 unter Hinweis auf die Erklärung über die Welternährungssicherheit und den Aktionsplan, die der Welternährungsgipfel 1996 in Rom angenommen hat, und besonders auf die eingegangene Verpflichtung, die Ernährungssicherheit aller Menschen
 zu erreichen und die Anstrengungen zur Bekämpfung des Hungers fortzusetzen,
 in dem Bestreben, die Fähigkeit der internationalen Gemeinschaft zu stärken, durch
@@ -1121,8 +1164,9 @@ und dass die Nahrungsmittelhilfe letztendlich dazu dient, eine Nahrungsmittelhil
 als solche überflüssig zu machen,
 im Bestreben, die Effizienz und Qualität der Nahrungsmittelhilfe als Instrument zur
 Förderung der Ernährungssicherheit in den Entwicklungsländern und besonders zur
-Bekämpfung von Armut und Hunger der schwächsten Bevölkerungsgruppen zu verbessern und die Koordinierung und Zusammenarbeit der Mitglieder im Bereich der
-Nahrungsmittelhilfe zu verstärken –
+Bekämpfung von Armut und Hunger der schwächsten Bevölkerungsgruppen zu
+verbessern und die Koordinierung und Zusammenarbeit der Mitglieder im Bereich
+der Nahrungsmittelhilfe zu verstärken –
 sind wie folgt übereingekommen:
 
 AS 2002 4110
@@ -1154,13 +1198,13 @@ die Mitglieder aufgefordert werden, dafür zu sorgen, dass die Nahrungsmittelhil
 
 c)
 
-Grundsätze niedergelegt werden, um eine grösstmögliche Wirkung, Effizienz
-und Qualität der Nahrungsmittelhilfe als Instrument zur Förderung der Ernährungssicherheit sicherzustellen, und
+Grundsätze niedergelegt werden, um eine grösstmögliche Wirkung, Effizienz und Qualität der Nahrungsmittelhilfe als Instrument zur Förderung der
+Ernährungssicherheit sicherzustellen, und
 
 d)
 
-ein Rahmen für die Zusammenarbeit, die Koordinierung und den Informationsaustausch der Mitglieder im Bereich der Nahrungsmittelhilfe geschaffen
-wird, um so in allen Bereichen die Effizienz von Nahrungsmittelhilfeaktionen zu steigern und die Nahrungsmittelhilfe besser mit anderen Politikinstrumenten abzustimmen.
+ein Rahmen für die Zusammenarbeit, die Koordinierung und den Informationsaustausch der Mitglieder im Bereich der Nahrungsmittelhilfe geschaffen wird, um so in allen Bereichen die Effizienz von Nahrungsmittelhilfeaktionen zu steigern und die Nahrungsmittelhilfe besser mit anderen
+Politikinstrumenten abzustimmen.
 
 Art. II
 a)
@@ -1169,7 +1213,8 @@ Begriffsbestimmungen
 Unbeschadet andersweitiger Vorschriften gelten im Sinne dieses Übereinkommens folgende Begriffsbestimmungen:
 i) «cif» bedeutet Kosten, Versicherung und Fracht;
 ii) «Verpflichtung» bedeutet die Menge Nahrungsmittelhilfe, die ein Mitglied gemäss Artikel III Buchstabe e) mindestens pro Jahr zur Verfügung stellt;
-iii) «Ausschuss» bedeutet den in Artikel XV des Übereinkommens bezeichneten Nahrungsmittelhilfe-Ausschuss;
+iii) «Ausschuss» bedeutet den in Artikel XV des Übereinkommens
+bezeichneten Nahrungsmittelhilfe-Ausschuss;
 iv) «Beitrag» bedeutet die Menge Nahrungsmittelhilfe, die ein Mitglied
 jährlich gemäss den Bestimmungen dieses Übereinkommens liefert und
 dem Ausschuss anzeigt;
@@ -1178,16 +1223,15 @@ von 1999;
 vi) «DAC» bedeutet den Entwicklungshilfeausschuss der OECD;
 vii) «Entwicklungsland» bedeutet ein Land oder Gebiet, das gemäss Artikel
 VII für Nahrungsmittelhilfemassnahmen in Frage kommt;
-
+viii) «geeignetes Erzeugnis» bedeutet ein in Artikel IV genanntes Erzeugnis,
+das ein Mitglied als seinen Nahrungsmittelhilfe-Beitrag im Rahmen
+dieses Übereinkommens zur Verfügung stellen kann;
 23
 
 0.916.111.311
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-viii) «geeignetes Erzeugnis» bedeutet ein in Artikel IV genanntes Erzeugnis,
-das ein Mitglied als seinen Nahrungsmittelhilfe-Beitrag im Rahmen
-dieses Übereinkommens zur Verfügung stellen kann;
 ix) «Exekutivdirektor» bedeutet den Exekutivdirektor des Internationalen
 Getreiderats;
 x) «fob» bedeutet frei an Bord;
@@ -1198,7 +1242,7 @@ xiii) «Mikronährstoffe» bedeutet Vitamine und Mineralstoffe, die zur Anreiche
 den Beitrag des Mitglieds angerechnet werden;
 xiv) «OECD» bedeutet die Organisation für wirtschaftliche Zusammenarbeit
 und Entwicklung;
-xv) «Erstverabeitungserzeugnisse» umfasst:
+xv) «Erstverarbeitungserzeugnisse» umfasst:
 – Mehl von Getreide,
 – Grobgriess und Feingriess von Getreide,
 – Getreidekörner, anders bearbeitet (z. B. gequetscht, als Flocken,
@@ -1207,7 +1251,8 @@ zubereitet), ausgenommen geschälter, glasierter oder polierter Reis
 oder Bruchreis,
 – Getreidekeime, ganz, gequetscht, als Flocken oder gemahlen,
 – Bulgur und
-– jedes andere ähnliche Getreideerzeugnis, das der Ausschuss bestimmt;
+– jedes andere ähnliche Getreideerzeugnis, das der Ausschuss
+bestimmt;
 xvi) «Zweitverarbeitungserzeugnisse» umfasst:
 – Makkaroni, Spaghetti und ähnliche Erzeugnisse,
 – jedes andere Erzeugnis, das aus einem Erstverarbeitungserzeugnis
@@ -1220,9 +1265,10 @@ bedeuten die über das fob-Stadium bzw. – im Fall lokaler Käufe – die
 über den Kaufpreis hinausgehenden Kosten im Zusammenhang mit der
 Nahrungsmittelhilfe, die ganz oder teilweise auf den Beitrag des Mitglieds angerechnet werden können;
 xxi) «Wert» bedeutet die Verpflichtung eines Mitglieds in einer konvertierbaren Währung;
-xxii) «Weizen-Äquivalent» bedeutet die gemäss Artikel V berechnete Menge
-der Verpflichtung oder des Beitrags eines Mitglieds;
+xxii) «Weizen-Äquivalent» bedeutet die gemäss Artikel V berechnete Menge der Verpflichtung oder des Beitrags eines Mitglieds;
 xxiii) «WTO» bedeutet Welthandelsorganisation;
+xxiv) «Jahr» bedeutet den Zeitraum vom 1. Juli bis 30. Juni, sofern nichts
+anderes bestimmt ist.
 
 24
 
@@ -1230,23 +1276,23 @@ Internationales Getreide-Abkommen
 
 0.916.111.311
 
-xxiv) «Jahr» bedeutet den Zeitraum vom 1. Juli bis 30. Juni, sofern nichts
-anderes bestimmt ist.
 b)
 
-Jede Bezugnahme in dem Übereinkommen auf eine «Regierung», auf «Regierungen» oder auf ein «Mitglied» gilt auch als Bezugnahme auf die Europäische Gemeinschaft (im folgenden als «EG» bezeichnet). Entsprechend
-gilt jede Bezugnahme in dem Übereinkommen auf die «Unterzeichnung»,
-die «Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über die vorläufige Anwendung» durch eine Regierung im Fall der EG auch als Bezugnahme auf
-die Unterzeichnung oder die Erklärung über die vorläufige Anwendung im
-Namen der EG durch deren zuständige Stelle sowie die Hinterlegung der
-nach den institutionellen Verfahren der EG für den Abschluss einer internationalen Übereinkunft zu hinterlegenden Urkunde.
+Jede Bezugnahme in dem Übereinkommen auf eine «Regierung», auf
+«Regierungen» oder auf ein «Mitglied» gilt auch als Bezugnahme auf die
+Europäische Gemeinschaft (im folgenden als «EG» bezeichnet). Entsprechend gilt jede Bezugnahme in dem Übereinkommen auf die «Unterzeichnung», die «Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über die
+vorläufige Anwendung» durch eine Regierung im Fall der EG auch als
+Bezugnahme auf die Unterzeichnung oder die Erklärung über die vorläufige
+Anwendung im Namen der EG durch deren zuständige Stelle sowie die Hinterlegung der nach den institutionellen Verfahren der EG für den Abschluss
+einer internationalen Übereinkunft zu hinterlegenden Urkunde.
 
 c)
 
-Jede Bezugnahme in dem Übereinkommen auf eine «Regierung», auf «Regierungen» oder auf ein «Mitglied» schliesst gegebenenfalls jedes Gebiet
-ein, das gemäss dem Allgemeinen Zoll- und Handelsabkommen12 oder dem
-Abkommen zur Gründung der Welthandelsorganisation13 ein gesondertes
-Zollgebiet bildet.
+Jede Bezugnahme in dem Übereinkommen auf eine «Regierung», auf
+«Regierungen» oder auf ein «Mitglied» schliesst gegebenenfalls jedes
+Gebiet ein, das gemäss dem Allgemeinen Zoll- und Handelsabkommen12
+oder dem Abkommen zur Gründung der Welthandelsorganisation13 ein
+gesondertes Zollgebiet bildet.
 
 Teil II
 Beiträge und Bedarf
@@ -1259,9 +1305,7 @@ Mengen und Qualität
 
 a)
 
-Die Mitglieder erklären sich bereit, Entwicklungsländern Nahrungsmittelhilfe oder ihren Gegenwert in Geld in den unter Buchstabe e) genannten
-jährlichen Mindestmengen zur Verfügung zu stellen (im folgenden als «die
-Verpflichtung» bezeichnet).
+Die Mitglieder erklären sich bereit, Entwicklungsländern Nahrungsmittelhilfe oder ihren Gegenwert in Geld in den unter Buchstabe e) genannten jährlichen Mindestmengen zur Verfügung zu stellen (im folgenden als «die Verpflichtung» bezeichnet).
 
 b)
 
@@ -1287,7 +1331,6 @@ SR 0.632.20
 25
 
 0.916.111.311
-
 e)
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
@@ -1331,7 +1374,7 @@ in Mio
 –
 
 –
-– 90 A$2
+–90 A$2
 
 Euro 130
 –
@@ -1349,15 +1392,15 @@ US$2
 –
 –
 
-Die Mitglieder berichten über ihre Nahrungsmittelhilfe-Massnahmen gemäss
-den einschlägigen Verfahrensregeln.
+Die Mitglieder berichten über ihre Nahrungsmittelhilfe-Massnahmen gemäss den
+einschlägigen Verfahrensregeln.
 Einschliesslich Transportkosten und sonstiger operationeller Kosten.
 
 f)
 
 Transportkosten und sonstige operationelle Kosten können nur dann auf die
-Verpflichtung eines Mitglieds angerechnet werden, wenn sie im Rahmen einer Nahrungsmittelhilfe angefallen sind, die ihrerseits auf die Verpflichtung
-des Mitglieds angerechnet werden kann.
+Verpflichtung eines Mitglieds angerechnet werden, wenn sie im Rahmen
+einer Nahrungsmittelhilfe angefallen sind, die ihrerseits auf die Verpflichtung des Mitglieds angerechnet werden kann.
 
 g)
 
@@ -1380,17 +1423,16 @@ beitretenden Mitglieds schrittweise in einem Zeitraum von höchstens drei
 Jahren erreicht wird, sofern die Verpflichtung im ersten Jahr mindestens
 10 000 Tonnen oder einen entsprechenden Wert beträgt und in jedem Folgejahr um mindestens 5000 Tonnen oder einen entsprechenden Wert angehoben wird.
 
-j)
-
-Sämtliche Erzeugnisse, die als Nahrungsmittelhilfe geliefert werden, genügen internationalen Qualitätsnormen, entsprechen den Ernährungsgewohnheiten und dem Nährstoffbedarf der Empfänger und sind – mit Ausnahme
-von Saatgut – für den menschlichen Verzehr geeignet.
-
 Internationales Getreide-Abkommen
+
+j)
 
 Art. IV
 
 0.916.111.311
 
+Sämtliche Erzeugnisse, die als Nahrungsmittelhilfe geliefert werden, genügen internationalen Qualitätsnormen, entsprechen den Ernährungsgewohnheiten und dem Nährstoffbedarf der Empfänger und sind – mit Ausnahme
+von Saatgut – für den menschlichen Verzehr geeignet.
 Erzeugnisse
 
 a)
@@ -1403,7 +1445,8 @@ ii) Erst- und Zweitverarbeitungserzeugnisse von Getreide und Reis,
 iii) Hülsenfrüchte,
 iv) Speiseöl,
 v) Hackfrüchte (Maniok, Kartoffeln, Süsskartoffeln, Jamswurzel, Taro),
-die über Dreiecksgeschäfte oder durch lokale Käufe zur Verfügung gestellt werden,
+die über Dreiecksgeschäfte oder durch lokale Käufe zur Verfügung
+gestellt werden,
 vi) Magermilchpulver,
 vii) Zucker,
 viii) Saatgut für geeignete Nahrungspflanzen und
@@ -1413,7 +1456,8 @@ die den Anforderungen des Artikels III Buchstabe j) dieses Übereinkommens genü
 
 b)
 
-In einem Jahr darf die Menge Nahrungsmittelhilfe, die ein Mitglied zur Erfüllung seiner Verpflichtung
+In einem Jahr darf die Menge Nahrungsmittelhilfe, die ein Mitglied zur
+Erfüllung seiner Verpflichtung
 i) in Form aller unter Buchstabe a) Ziffern vi) bis viii) genannten Erzeugnisse zur Verfügung stellt, ohne Transportkosten und sonstige operationelle Kosten insgesamt einen Anteil von 15 % seiner Verpflichtung
 nicht überschreiten, wobei keine Erzeugniskategorie einen Anteil von
 7% der Verpflichtung überschreiten darf;
@@ -1428,25 +1472,25 @@ nicht berücksichtigt werden.
 
 c)
 
-Die Mitglieder können Mikronährstoffe in Verbindung mit geeigneten Erzeugnissen zur Verfügung stellen, um ihrer Verpflichtung nachzukommen.
-Ihnen wird anempfohlen, besonders in Notfällen und für gezielte Entwicklungsvorhaben erforderlichenfalls angereicherte Nahrungsmittelhilfeerzeugnisse zu liefern.
+Die Mitglieder können Mikronährstoffe in Verbindung mit geeigneten
+Erzeugnissen zur Verfügung stellen, um ihrer Verpflichtung nachzukom-
 
 27
 
 0.916.111.311
 
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+men. Ihnen wird anempfohlen, besonders in Notfällen und für gezielte Entwicklungsvorhaben erforderlichenfalls angereicherte Nahrungsmittelhilfeerzeugnisse zu liefern.
 Art. V
-
-Äquivalenz
-
-a)
 
 Die Beiträge werden wie folgt in Weizen-Äquivalent umgerechnet:
 i) Getreide für den menschlichen Verzehr wird Weizen gleichgestellt;
 ii) das Weizen-Äquivalent von Reis wird nach den in den Verfahrensregeln festgelegten Methoden anhand des Verhältnisses zwischen den
 Weltmarktpreisen für Reis und für Weizen berechnet;
 iii) das Weizen-Äquivalent von Erst- und Zweitverarbeitungserzeugnissen
-aus Getreide oder aus Reis wird nach den Verfahrensregeln anhand ihres jeweiligen Getreide- oder Reisgehalts berechnet;
+aus Getreide oder aus Reis wird nach den Verfahrensregeln anhand
+ihres jeweiligen Getreide- oder Reisgehalts berechnet;
 iv) das Weizen-Äquivalent von Hülsenfrüchten, Saatgut von Getreide, Reis
 oder anderen Nahrungsmittelpflanzen sowie von allen sonstigen geeigneten Erzeugnissen wird nach den in den Verfahrensregeln festgelegten
 Methoden auf Grundlage der Beschaffungskosten ermittelt.
@@ -1454,7 +1498,8 @@ Methoden auf Grundlage der Beschaffungskosten ermittelt.
 b)
 
 Im Fall von Beiträgen in Form von Erzeugnismengen oder -gemischen wird
-lediglich der Anteil der geeigneten Erzeugnisse des Gemenges oder Gemischs auf den Beitrag des Mitglieds angerechnet.
+lediglich der Anteil der geeigneten Erzeugnisse des Gemenges oder
+Gemischs auf den Beitrag des Mitglieds angerechnet.
 
 c)
 
@@ -1462,20 +1507,29 @@ Der Ausschuss legt eine Verfahrensregel für die Festsetzung des WeizenÄquivale
 
 d)
 
-Geldbeiträge für den Kauf von geeigneten Erzeugnissen, die als Nahrungsmittelhilfe geliefert werden, werden nach den in den Verfahrensregeln festgelegten Methoden entweder anhand des Weizen-Äquivalents dieser Erzeugnisse oder anhand der Weltmarktpreise für Weizen bewertet.
+Geldbeiträge für den Kauf von geeigneten Erzeugnissen, die als Nahrungsmittelhilfe geliefert werden, werden nach den in den Verfahrensregeln festgelegten Methoden entweder anhand des Weizen-Äquivalents dieser
+Erzeugnisse oder anhand der Weltmarktpreise für Weizen bewertet.
 
 Art. VI
+
+28
+
+Äquivalenz
+
+a)
 
 Übertragbarkeit der Verpflichtung
 
 a)
 
 Die Mitglieder tragen dafür Sorge, dass die Massnahmen zur Erfüllung ihrer
-Verpflichtung für ein bestimmtes Jahr möglichst innerhalb dieses Jahres erfolgen.
+Verpflichtung für ein bestimmtes Jahr möglichst innerhalb dieses Jahres
+erfolgen.
 
 b)
 
-Kann ein Mitglied die in Artikel III Buchstabe e) vorgesehene Menge in einem bestimmten Jahr nicht liefern, so muss es den Ausschuss so früh wie
+Kann ein Mitglied die in Artikel III Buchstabe e) vorgesehene Menge in
+einem bestimmten Jahr nicht liefern, so muss es den Ausschuss so früh wie
 möglich, spätestens jedoch bei der ersten Tagung, die nach Ablauf dieses
 Jahres stattfindet, entsprechend unterrichten. Sofern der Ausschuss nicht
 etwas anderes beschliesst, erhöht sich die Verpflichtung des Mitglieds im
@@ -1484,32 +1538,29 @@ folgenden Jahr um die nicht gelieferte Menge.
 c)
 
 Übersteigt der Beitrag eines Mitglieds seine Verpflichtung für ein bestimmtes Jahr, so kann – je nachdem, was weniger ist – entweder ein Anteil von
-bis zu 5% seiner Gesamtverpflichtung oder die Überschussmenge als Teil
+bis zu 5 % seiner Gesamtverpflichtung oder die Überschussmenge als Teil
 der Verpflichtung dieses Mitglieds für das folgende Jahr gerechnet werden.
 
+Internationales Getreide-Abkommen
+
 Art. VII
-a)
 
-28
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+0.916.111.311
 
 Empfängerländer
+
+a)
 
 Die Nahrungsmittelhilfe im Rahmen dieses Übereinkommens kann den in
 Anhang B genannten Entwicklungsländern und -gebieten gewährt werden,
 besonders
 i) den am wenigsten entwickelten Ländern,
-
-Internationales Getreide-Abkommen
-
-0.916.111.311
-
 ii) Ländern der unteren Einkommensgruppe,
 iii) Ländern der mittleren Einkommensgruppe (unterer Bereich) und anderen Ländern, die zum Zeitpunkt der Verhandlungen über dieses Übereinkommen auf der WTO-Liste der Entwicklungsländer stehen, die
 Nettoeinführer von Nahrungsmitteln sind, wenn dort Nahrungsmittelmangel oder eine international anerkannte Finanzkrise herrscht, die zu
 einem Nahrungsmittelmangel führt, oder wenn dort gezielt Nahrungsmittelhilfeaktionen zugunsten der schwächsten Bevölkerungsgruppen
 durchgeführt werden.
+
 b)
 
 Für die Zwecke von Buchstabe a) gelten Änderungen der Buchstaben a) bis
@@ -1553,24 +1604,29 @@ erhalten werden, in ihren Entwicklungsprogrammen berücksichtigen können.
 
 f)
 
-Weist ein bestimmtes Land oder eine bestimmte Region oder weisen bestimmte Regionen infolge eines beträchtlichen Produktionsdefizits bei Nahrungsmitteln oder aus anderen Gründen offensichtlich einen aussergewöhnlichen Bedarf auf, so prüft der Ausschuss die Lage. Der Ausschuss kann
-empfehlen, dass die Mitglieder auf die Situation reagieren, indem sie die
-verfügbare Nahrungsmittelhilfe erhöhen.
-
+Weist ein bestimmtes Land oder eine bestimmte Region oder weisen
+bestimmte Regionen infolge eines beträchtlichen Produktionsdefizits bei
 29
 
 0.916.111.311
 
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+Nahrungsmitteln oder aus anderen Gründen offensichtlich einen aussergewöhnlichen Bedarf auf, so prüft der Ausschuss die Lage. Der Ausschuss
+kann empfehlen, dass die Mitglieder auf die Situation reagieren, indem sie
+die verfügbare Nahrungsmittelhilfe erhöhen.
 g)
 
 Zu dem Zeitpunkt, zu dem sie den Bedarf an Nahrungsmittelhilfe ermitteln,
 konsultieren sich die Mitglieder oder ihre Partner auf regionaler Ebene und
-auf Ebene des Empfängerlandes, um ein gemeinsames Konzept für die Bedarfsanalyse zu entwickeln.
+auf Ebene des Empfängerlandes, um ein gemeinsames Konzept für die
+Bedarfsanalyse zu entwickeln.
 
 h)
 
-Die Mitglieder vereinbaren, gegebenenfalls Länder und Regionen zu bestimmen, die sie im Rahmen ihrer Nahrungsmittelhilfeprogramme vorrangig
-berücksichtigen. Die Mitglieder tragen durch Unterrichtung der übrigen Geber für die Transparenz ihrer Prioritäten, Politiken und Programme Sorge.
+Die Mitglieder vereinbaren, gegebenenfalls Länder und Regionen zu
+bestimmen, die sie im Rahmen ihrer Nahrungsmittelhilfeprogramme vorrangig berücksichtigen. Die Mitglieder tragen durch Unterrichtung der übrigen
+Geber für die Transparenz ihrer Prioritäten, Politiken und Programme Sorge.
 
 i)
 
@@ -1579,8 +1635,6 @@ Die Mitglieder konsultieren sich direkt oder vermittels ihrer jeweiligen Partner
 Art. IX
 
 30
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Formen und Bedingungen der Hilfe
 
@@ -1611,22 +1665,19 @@ Die Mitglieder verpflichten sich, im Rahmen der Nahrungsmittelhilfe aufgrund die
 in die normalen Strukturen der Erzeugung und des internationalen Handels
 vermieden werden.
 
-e)
-
-Die Mitglieder tragen dafür Sorge, dass
-i) die Nahrungsmittelhilfe nicht unmittelbar oder mittelbar, formell oder
-informell, explizit oder implizit an kommerzielle Ausfuhren landwirtschaftlicher Erzeugnisse oder anderer Waren und Dienstleistungen an
-die Empfängerländer geknüpft wird;
-
 Internationales Getreide-Abkommen
 
-ii)
+e)
 
 Art. X
 
 0.916.111.311
 
-die Nahrungsmittelhilfe, einschliesslich der bilateralen Nahrungsmittelhilfe in Form von Geld, im Einklang mit den «Grundsätzen für die
+Die Mitglieder tragen dafür Sorge, dass
+i) die Nahrungsmittelhilfe nicht unmittelbar oder mittelbar, formell oder
+informell, explizit oder implizit an kommerzielle Ausfuhren landwirtschaftlicher Erzeugnisse oder anderer Waren und Dienstleistungen an
+die Empfängerländer geknüpft wird;
+ii) die Nahrungsmittelhilfe, einschliesslich der bilateralen Nahrungsmittelhilfe in Form von Geld, im Einklang mit den «Grundsätzen für die
 Verwendung von Überschüssen und Konsultativverpflichtungen» der
 FAO erfolgt.
 Transport und Lieferung
@@ -1662,8 +1713,7 @@ Verteilung der Hilfe
 
 a)
 
-Die Mitglieder können ihre Nahrungsmittelhilfe bilateral, über Regierungsorganisationen oder sonstige internationale Organisationen oder über
-Nichtregierungsorganisationen leisten.
+Die Mitglieder können ihre Nahrungsmittelhilfe bilateral, über Regierungsorganisationen oder sonstige internationale Organisationen oder über Nichtregierungsorganisationen leisten.
 
 b)
 
@@ -1672,23 +1722,22 @@ das Welternährungsprogramm, verbunden sind.
 
 c)
 
-Bei der Planung und Durchführung ihrer Hilfsmassnahmen nutzen die Mitglieder möglichst die verfügbaren Informationen und Fähigkeiten der entsprechenden im Bereich der Nahrungsmittelhilfe tätigen internationalen Organisationen, ungeachtet dessen, ob es sich um Regierungsorganisationen
-oder um Nichtregierungsorganisationen handelt.
-
-d)
-
-Den Mitgliedern wird anempfohlen, ihre Nahrungsmittelhilfepolitik und
--massnahmen mit den in diesem Bereich tätigen internationalen Organisationen abzustimmen, um die Kohärenz der Nahrungsmittelhilfe zu verbessern.
+Bei der Planung und Durchführung ihrer Hilfsmassnahmen nutzen die Mitglieder möglichst die verfügbaren Informationen und Fähigkeiten der entsprechenden im Bereich der Nahrungsmittelhilfe tätigen internationalen
 
 31
 
 0.916.111.311
 
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+Organisationen, ungeachtet dessen, ob es sich um Regierungsorganisationen
+oder um Nichtregierungsorganisationen handelt.
+d)
+
+Den Mitgliedern wird anempfohlen, ihre Nahrungsmittelhilfepolitik und
+-massnahmen mit den in diesem Bereich tätigen internationalen Organisationen abzustimmen, um die Kohärenz der Nahrungsmittelhilfe zu verbessern.
+
 Art. XII
-
-Lokale Käufe und Dreiecksgeschäfte
-
-a)
 
 Um die lokale Entwicklung der Landwirtschaft zu fördern, regionale und
 örtliche Märkte zu stärken und die langfristige Ernährungssicherheit der
@@ -1720,7 +1769,9 @@ Art. XIII
 
 32
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Lokale Käufe und Dreiecksgeschäfte
+
+a)
 
 Effizienz und Wirkung
 
@@ -1730,8 +1781,9 @@ Die Mitglieder achten bei allen Hilfsgeschäften besonders darauf,
 i) schädigende Eingriffe in die einheimischen Ernte-, Produktions- und
 Vermarktungsstrukturen zu vermeiden, indem sie einen geeigneten
 Zeitpunkt für die Verteilung der Nahrungsmittelhilfe wählen,
-ii) örtlichen Ernährungsgewohnheiten und dem Nährstoffbedarf der Begünstigten Rechnung zu tragen und etwaige negative Auswirkungen auf
-deren Ernährungsgewohnheiten zu verhindern und
+ii) örtlichen Ernährungsgewohnheiten und dem Nährstoffbedarf der
+Begünstigten Rechnung zu tragen und etwaige negative Auswirkungen
+auf deren Ernährungsgewohnheiten zu verhindern und
 iii) Frauen stärker am Entscheidungsfindungsprozess und an der Durchführung von Hilfemassnahmen zu beteiligen und so die Ernährungssicherheit der Haushalte zu verbessern.
 
 b)
@@ -1740,27 +1792,29 @@ Die Mitglieder unterstützen die Regierungen in den Empfängerländern bei
 der Entwicklung und Durchführung von Nahrungsmittelhilfeprogrammen,
 die mit diesem Übereinkommen im Einklang stehen.
 
-c)
-
-Die Mitglieder sollten die begünstigten Regierungen und die jeweilige
-Zivilbevölkerung darin unterstützen, ihre Möglichkeiten zur Planung und
-Verwirklichung von Ernährungssicherungsstrategien zu verbessern, um die
-Wirkung von Nahrungsmittelhilfeprogrammen zu steigern, und erforderlichenfalls einen Beitrag dazu leisten.
-
 Internationales Getreide-Abkommen
 
 0.916.111.311
 
+c)
+
+Die Mitglieder sollten die begünstigten Regierungen und die jeweilige Zivilbevölkerung darin unterstützen, ihre Möglichkeiten zur Planung und
+Verwirklichung von Ernährungssicherungsstrategien zu verbessern, um die
+Wirkung von Nahrungsmittelhilfeprogrammen zu steigern, und erforderlichenfalls einen Beitrag dazu leisten.
+
 d)
 
 Wird die Nahrungsmittelhilfe in einem Empfängerland verkauft, so sollte
-dieser Verkauf nach Möglichkeit durch den Privatsektor erfolgen und auf einer Marktanalyse beruhen. Bei der Verteilung der aus solchen Verkäufen erzielten Einkünfte ist Vorhaben Vorrang einzuräumen, die auf eine bessere
+dieser Verkauf nach Möglichkeit durch den Privatsektor erfolgen und auf
+einer Marktanalyse beruhen. Bei der Verteilung der aus solchen Verkäufen
+erzielten Einkünfte ist Vorhaben Vorrang einzuräumen, die auf eine bessere
 Ernährungssicherheit der Begünstigten abzielen.
 
 e)
 
-Es sollte geprüft werden, durch welche anderen Hilfsinstrumente (Finanzhilfen, technische Hilfe usw.) sich die Nahrungsmittelhilfe verstärken lässt,
-um die Ernährungssicherheit zu fördern und die Möglichkeiten der Regierungen und der Zivilbevölkerung zu verbessern, auf allen Ebenen Ernährungssicherungsstrategien zu entwickeln.
+Es sollte geprüft werden, durch welche anderen Hilfsinstrumente (Finanzhilfen, technische Hilfe usw.) sich die Nahrungsmittelhilfe verstärken lässt, um
+die Ernährungssicherheit zu fördern und die Möglichkeiten der Regierungen
+und der Zivilbevölkerung zu verbessern, auf allen Ebenen Ernährungssicherungsstrategien zu entwickeln.
 
 f)
 
@@ -1782,14 +1836,13 @@ Die Mitglieder nehmen gemeinsame Bewertungen ihrer Nahrungsmittelhilfeprogramme 
 i)
 
 Bei der Bewertung ihrer Nahrungsmittelhilfeprogramme und -massnahmen
-tragen die Mitglieder den Bestimmungen dieses Übereinkommens Rechnung, die die Effizienz und Wirkung dieser Hilfsprogramme und
--massnahmen betreffen.
+tragen die Mitglieder den Bestimmungen dieses Übereinkommens Rechnung, die die Effizienz und Wirkung dieser Hilfsprogramme und -massnahmen betreffen.
 
 j)
 
 Den Mitgliedern wird anempfohlen, die Wirkung ihrer bilateral, multilateral
-oder über Nichtregierungsorganisationen durchgeführten Nahrungsmittelhilfeprogramme anhand geeigneter Indikatoren wie des Ernährungszustands der Begünstigten oder anderer Indikatoren im Zusammenhang mit der
-Welternährungssicherheit zu bewerten.
+oder über Nichtregierungsorganisationen durchgeführten Nahrungsmittelhilfeprogramme anhand geeigneter Indikatoren wie des Ernährungszustands der
+Begünstigten oder anderer Indikatoren im Zusammenhang mit der Welternährungssicherheit zu bewerten.
 
 Art. XIV
 
@@ -1797,16 +1850,13 @@ Information und Koordinierung
 
 a)
 
-Die Mitgliedstaaten übermitteln dem Ausschuss gemäss den Verfahrensregeln regelmässig und rechtzeitig Berichte über die Menge, die Zusammensetzung, die Verteilung, die Kosten einschliesslich Transportkosten und sonstiger operationeller Kosten und die Bedingungen ihrer Beiträge.
+Die Mitgliedstaaten übermitteln dem Ausschuss gemäss den Verfahrensregeln regelmässig und rechtzeitig Berichte über die Menge, die Zusammensetzung, die Verteilung, die Kosten einschliesslich Transportkosten und
+sonstiger operationeller Kosten und die Bedingungen ihrer Beiträge.
 
 b)
 
 Die Mitglieder übermitteln die statistischen und sonstigen Angaben, die zur
 Durchführung dieses Übereinkommens erforderlich sein könnten, insbesondere hinsichtlich
-i) ihrer Hilfelieferungen, einschliesslich des Kaufs von Erzeugnissen aufgrund von Geldbeiträgen, lokaler Käufe oder Dreiecksgeschäften, sowie
-ihrer über internationale Organisationen getätigten Hilfslieferungen;
-ii) der Vereinbarungen, die im Hinblick auf die künftige Lieferung von
-Nahrungsmittelhilfe getroffen wurden;
 
 33
 
@@ -1814,6 +1864,12 @@ Nahrungsmittelhilfe getroffen wurden;
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+i)
+
+ihrer Hilfelieferungen, einschliesslich des Kaufs von Erzeugnissen aufgrund von Geldbeiträgen, lokaler Käufe oder Dreiecksgeschäften, sowie
+ihrer über internationale Organisationen getätigten Hilfslieferungen;
+ii) der Vereinbarungen, die im Hinblick auf die künftige Lieferung von
+Nahrungsmittelhilfe getroffen wurden;
 iii) ihrer Politik für die Bereitstellung und Verteilung von Nahrungsmittelhilfe. Diese Berichte werden dem Exekutivdirektor nach Möglichkeit
 vor jeder ordentlichen Tagung des Ausschusses schriftlich vorgelegt.
 c)
@@ -1836,7 +1892,17 @@ Die Mitglieder teilen dem Ausschuss vorab mit, welchen Anteil ihrer Verpflichtun
 Teil III
 Verwaltungsbestimmungen
 Art. XV
+
+14
+
+34
+
+Nahrungsmittelhilfe-Ausschuss
+
 a)
+
+Der Nahrungsmittelhilfe-Ausschuss, der durch das NahrungsmittelhilfeÜbereinkommen der Internationalen Weizen-Übereinkunft von 196714 eingesetzt wurde, bleibt zum Zweck der Handhabung des vorliegenden Übereinkommens mit den in demselben vorgesehenen Befugnissen und Aufgaben
+bestehen.
 
 b)
 
@@ -1847,26 +1913,23 @@ c)
 Jedes Mitglied benennt einen am Sitz des Ausschusses ansässigen Vertreter,
 dem im Normalfall die Mitteilung des Sekretariats und sonstige Mitteilungen
 im Zusammenhang mit der Tätigkeit des Ausschusses übermittelt werden.
-Jedes Mitglied kann mit Zustimmung des Exekutivdirektors eine davon abweichende Regelung wählen.
+Jedes Mitglied kann mit Zustimmung des Exekutivdirektors eine davon
+abweichende Regelung wählen.
+
+[AS 1968 639]
+
+Internationales Getreide-Abkommen
 
 Art. XVI
 
-14
-
-34
-
-Nahrungsmittelhilfe-Ausschuss
-
-Der Nahrungsmittelhilfe-Ausschuss, der durch das NahrungsmittelhilfeÜbereinkommen der Internationalen Weizen-Übereinkunft von 196714 eingesetzt wurde, bleibt zum Zweck der Handhabung des vorliegenden Übereinkommens mit den in demselben vorgesehenen Befugnissen und Aufgaben
-bestehen.
+0.916.111.311
 
 Befugnisse und Aufgaben
 
 a)
 
 Der Ausschuss trifft die Entscheidungen und nimmt die Aufgaben wahr, die
-zur Durchführung dieses Übereinkommens notwendig sind. Er legt die
-hierfür erforderlichen Verfahrensregeln fest.
+zur Durchführung dieses Übereinkommens notwendig sind. Er legt die hierfür erforderlichen Verfahrensregeln fest.
 
 b)
 
@@ -1876,12 +1939,6 @@ c)
 
 Der Ausschuss prüft regelmässig den Nahrungsmittelhilfebedarf in den Entwicklungsländern und die Möglichkeiten der Mitglieder, diesen Bedarf zu
 decken.
-
-[AS 1968 639]
-
-Internationales Getreide-Abkommen
-
-0.916.111.311
 
 d)
 
@@ -1927,27 +1984,26 @@ d)
 Kann der Vorsitzende – aus welchen Gründen auch immer – das Amt des
 Vorsitzenden nicht mehr ausüben, so nimmt der stellvertretende Vorsitzende
 die Aufgaben des Vorsitzenden wahr, bis der Ausschuss einen neuen Vorsitzenden ernannt hat.
+35
 
+0.916.111.311
 e)
+
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Der als Vorsitzender fungierende stellvertretende Vorsitzende und der vorübergehende Vorsitzende haben dieselben Befugnisse und Aufgaben wie der
 Vorsitzende.
 
 Art. XVIII
-a)
 
 Tagungen
 
+a)
+
 Der Ausschuss tritt mindestens zweimal jährlich in Verbindung mit den satzungsmässigen Tagungen des Internationalen Getreiderats zusammen. Der
 Ausschuss tritt ausserdem zu jedem anderen vom Vorsitzenden bestimmten
-
-35
-
-0.916.111.311
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
-
 Zeitpunkt oder auf Antrag von drei Mitgliedern oder, wenn es sonst aufgrund dieses Übereinkommens erforderlich ist, zusammen.
+
 b)
 
 Der Ausschuss ist beschlussfähig, wenn bei einer Tagung Delegierte anwesend sind, die zwei Drittel der Mitglieder des Ausschusses vertreten.
@@ -1990,7 +2046,8 @@ b)
 
 Die Mitglieder sind bereit, den Empfehlungen und Schlussfolgerungen
 Rechnung zu tragen, über die der Ausschuss im Fall von Streitigkeiten über
-die Auslegung oder Anwendung dieses Übereinkommens eine Einigung erzielt.
+die Auslegung oder Anwendung dieses Übereinkommens eine Einigung
+erzielt.
 
 Teil IV
 Schlussbestimmungen
@@ -2000,9 +2057,13 @@ Verwahrer
 
 Der Generalsekretär der Vereinten Nationen wird hiermit zum Verwahrer dieses
 Übereinkommens bestimmt.
+36
+
+Internationales Getreide-Abkommen
+
 Art. XXII
 
-36
+0.916.111.311
 
 Unterzeichnung und Ratifikation
 
@@ -2014,15 +2075,10 @@ auf.
 
 b)
 
-Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch jede Unterzeichnerregierung nach Massgabe ihrer verfassungsrechtlichen Verfahren. Die Ratifikations-, Annahme- oder Genehmigungs-
-
-Internationales Getreide-Abkommen
-
-0.916.111.311
-
-urkunden werden bis zum 30. Juni 1999 beim Verwahrer hinterlegt; jedoch
+Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch jede Unterzeichnerregierung nach Massgabe ihrer verfassungsrechtlichen Verfahren. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden bis zum 30. Juni 1999 beim Verwahrer hinterlegt; jedoch
 kann der Ausschuss einer Unterzeichnerregierung, die ihre Ratifikations-,
 Annahme- oder Genehmigungsurkunde nicht bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen gewähren.
+
 c)
 
 Jede Unterzeichnerregierung kann beim Verwahrer eine Erklärung über die
@@ -2035,11 +2091,15 @@ Regierungen jede Unterzeichnung, Ratifikation, Annahme, Genehmigung
 und vorläufige Anwendung des Übereinkommens und jeden Beitritt zu demselben.
 
 Art. XXIII
+
+Beitritt
+
 a)
 
 Dieses Übereinkommen liegt für jede in Artikel III Buchstabe e) bezeichnete
 Regierung, die das Übereinkommen nicht unterzeichnet hat, zum Beitritt auf.
-Die Beitrittsurkunden werden bis zum 30. Juni 1999 beim Verwahrer hinterlegt; jedoch kann der Ausschuss einer Regierung, die ihre Beitrittsurkunde nicht bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen gewähren.
+Die Beitrittsurkunden werden bis zum 30. Juni 1999 beim Verwahrer hinterlegt; jedoch kann der Ausschuss einer Regierung, die ihre Beitrittsurkunde
+nicht bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen gewähren.
 
 b)
 
@@ -2051,30 +2111,29 @@ c)
 
 Jede Regierung, die diesem Übereinkommen nach Buchstabe a) beitritt oder
 deren Beitritt der Ausschuss nach Buchstabe b) zugestimmt hat, kann beim
-Verwahrer eine Erklärung über die vorläufige Anwendung des Übereinkommens bis zur Hinterlegung ihrer Beitrittsurkunde hinterlegen. Diese Regierung wendet das Übereinkommen nach Massgabe ihrer Gesetze und sonstigen Vorschriften vorläufig an und gilt als vorläufige Vertragspartei desselben.
+Verwahrer eine Erklärung über die vorläufige Anwendung des Übereinkommens bis zur Hinterlegung ihrer Beitrittsurkunde hinterlegen. Diese
+Regierung wendet das Übereinkommen nach Massgabe ihrer Gesetze und
+sonstigen Vorschriften vorläufig an und gilt als vorläufige Vertragspartei
+desselben.
 
 Art. XXIV
 a)
-
-15
-
-Beitritt
 
 Inkrafttreten
 
 Dieses Übereinkommen tritt am 1. Juli 1999 in Kraft, wenn die Regierungen,
 deren in Artikel III Buchstabe e) aufgeführte Mindestbeiträge insgesamt
-mindestens 75% der Gesamtbeiträge aller in diesem Absatz aufgeführten
-Regierungen entsprechen, bis zum 30. Juni 1999 Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige
-Anwendung hinterlegt haben und sofern das Getreidehandels-Übereinkommen von 199515 in Kraft ist.
-
-AS 1996 2643
 
 37
 
 0.916.111.311
 
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+mindestens 75 % der Gesamtbeiträge aller in diesem Absatz aufgeführten
+Regierungen entsprechen, bis zum 30. Juni 1999 Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige
+Anwendung hinterlegt haben und sofern das Getreidehandels-Übereinkommen von 199515 in Kraft ist.
 b)
 
 Tritt dieses Übereinkommen nicht nach Buchstabe a) in Kraft, so können die
@@ -2084,11 +2143,10 @@ sofern das Getreidehandels-Übereinkommen von 1995 in Kraft ist.
 
 Art. XXV
 
+15
 16
 
 38
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Geltungsdauer und Rücktritt
 
@@ -2116,7 +2174,7 @@ während der Dauer jeder Verlängerung unverändert.
 
 d)
 
-Die Anwendung dieses Übereinkommens wird ständig überprüft, insbesondere im Zusammenhng mit den Ergebnissen etwaiger multilateraler Verhandlungen über die Bereitstellung von Nahrungsmittelhilfe und besonders
+Die Anwendung dieses Übereinkommens wird ständig überprüft, insbesondere im Zusammenhang mit den Ergebnissen etwaiger multilateraler Verhandlungen über die Bereitstellung von Nahrungsmittelhilfe und besonders
 über konzessionäre Kreditbedingungen und dem Erfordernis, diese Ergebnisse anzuwenden.
 
 e)
@@ -2127,23 +2185,27 @@ neues Übereinkommen entschieden wird, wird die Situation aller Nahrungsmittelak
 f)
 
 Bei Ausserkrafttreten dieses Übereinkommens bleibt der Ausschuss so lange
-weiter bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle Befugnisse und nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
+weiter bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle
+Befugnisse und nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
+
+AS 1996 2643
+Verlängert bis zum 30. Juni 2007 durch Beschluss des Nahrungsmittelhilfe-Ausschusses
+vom 13./14. Juni 2005 (AS 2005 2597).
+
+Internationales Getreide-Abkommen
+
+0.916.111.311
 
 g)
 
 Ein Mitglied kann am Ende jedes Jahres durch eine mindestens 90 Tage vor
 Ablauf des Jahres an den Verwahrer gerichtete schriftliche Rücktrittsanzeige
 von diesem Übereinkommen zurücktreten. Es wird dadurch nicht von den
-Verpflichtungen aus dem Übereinkommen befreit, die bis zum Ende des betreffenden Jahres noch nicht erfüllt sind. Das Mitglied unterrichtet den Ausschuss gleichzeitig von der von ihm getroffenen Massnahme.
-
-Verlängert bis zum 30. Juni 2005 durch Beschluss des Nahrungsmittelhilfe-Ausschusses
-vom 24. Juni 2003 (AS 2003 3232).
-
-Internationales Getreide-Abkommen
+Verpflichtungen aus dem Übereinkommen befreit, die bis zum Ende des
+betreffenden Jahres noch nicht erfüllt sind. Das Mitglied unterrichtet den
+Ausschuss gleichzeitig von der von ihm getroffenen Massnahme.
 
 h)
-
-0.916.111.311
 
 Ein Mitglied, das von diesem Übereinkommen zurücktritt, kann später durch
 eine Anzeige an den Ausschuss wieder Vertragspartei werden. Voraussetzung dafür ist, dass das Mitglied sich verpflichtet, seine vollen jährlichen
@@ -2179,7 +2241,8 @@ Anhang A
 
 Transportkosten und sonstige operationelle Kosten
 Folgende Transportkosten und sonstige operationelle Kosten im Zusammenhang mit
-den Nahrungsmittelhilfebeiträgen fallen unter Artikel II Buchstabe a) Ziffer xx), Artikel III, Artikel X und Artikel XIV dieses Übereinkommens:
+den Nahrungsmittelhilfebeiträgen fallen unter Artikel II Buchstabe a) Ziffer xx),
+Artikel III, Artikel X und Artikel XIV dieses Übereinkommens:
 
 40
 
@@ -2216,13 +2279,14 @@ Geräte, landwirtschaftliche Produktionsmittel),
 Internationales Getreide-Abkommen
 
 0.916.111.311
-
 Anhang B
 
 Für eine Nahrungsmittelhilfe in Frage kommende
 Empfängerländer
-Als Empfängerländer gemäss Artikel VII dieses Übereinkommens, die für eine Nahrungsmittelhilfe in Frage kommen, gelten die Entwicklungsländer und -gebiete, die
-der Entwicklungshilfeausschuss (DAC) der OECD in seiner seit 1. Januar 1997 gültigen Liste als Entwicklungshilfeempfänger führt, und die Länder auf der seit
+Als Empfängerländer gemäss Artikel VII dieses Übereinkommens, die für eine
+Nahrungsmittelhilfe in Frage kommen, gelten die Entwicklungsländer und -gebiete,
+die der Entwicklungshilfeausschuss (DAC) der OECD in seiner seit 1. Januar 1997
+gültigen Liste als Entwicklungshilfeempfänger führt, und die Länder auf der seit
 1. März 1999 gültigen WTO-Liste der Entwicklungsländer, die Nettoeinführer von
 Nahrungsmitteln sind.
 a)
@@ -2239,16 +2303,17 @@ b)
 
 Länder der unteren Einkommensgruppe
 Albanien, Armenien, Aserbaidschan, Bosnien und Herzegowina, China,
-Côte d’Ivoire, Georgien, Ghana, Guyana, Honduras, Indien, Kamerun, Kenia, Kirgisistan, Kongo (Republik), Mongolei, Nicaragua, Nigeria, Pakistan,
-Senegal, Simbabwe, Sri Lanka, Tadschikistan, Vietnam.
+Côte d’Ivoire, Georgien, Ghana, Guyana, Honduras, Indien, Kamerun,
+Kenia, Kirgisistan, Kongo (Republik), Mongolei, Nicaragua, Nigeria, Pakistan, Senegal, Simbabwe, Sri Lanka, Tadschikistan, Vietnam.
 
 c)
 
 Länder der mittleren Einkommensgruppe (unterer Bereich)
-Ägypten, Algerien, Belize, Bolivien, Botsuana, Costa Rica, Dominica, Dominikanische Republik, Ecuador, El Salvador, Fidschi, Grenada, Guatemala,
-Indonesien, Iran, Irak, Jamaika, Jordanien, Jugoslawien (Bundesrepublik),
-Kasachstan, Kolumbien, Korea (Demokratische Volksrepublik), Kuba, Libanon, Marokko, Mazedonien (ehemalige jugoslawische Republik), Marshallinseln, Mikronesien, Moldau, Namibia, Niue, Palau, Palästinensische
-Gebiete, Panama, Papua-Neuguinea, Paraguay, Peru, Philippinen, St. Vincent & die Grenadinen, Suriname, Swasiland, Syrien, Thailand, Timor, Tokelau, Tonga, Tunesien, Türkei, Turkmenistan, Usbekistan, Venezuela,
+Ägypten, Algerien, Belize, Bolivien, Botsuana, Costa Rica, Dominica,
+Dominikanische Republik, Ecuador, El Salvador, Fidschi, Grenada, Guatemala, Indonesien, Iran, Irak, Jamaika, Jordanien, Jugoslawien (Bundesrepublik), Kasachstan, Kolumbien, Korea (Demokratische Volksrepublik), Kuba,
+Libanon, Marokko, Mazedonien (ehemalige jugoslawische Republik), Marshallinseln, Mikronesien, Moldau, Namibia, Niue, Palau, Palästinensische
+Gebiete, Panama, Papua-Neuguinea, Paraguay, Peru, Philippinen, St. Vincent & die Grenadinen, Suriname, Swasiland, Syrien, Thailand, Timor,
+Tokelau, Tonga, Tunesien, Türkei, Turkmenistan, Usbekistan, Venezuela,
 Wallis und Futuna.
 
 d)
