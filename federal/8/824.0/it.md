@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC)"
 short: "LSC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20040101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio civile sostitutivo
 824.0
 
 (Legge sul servizio civile, LSC)
-del 6 ottobre 1995 (Stato 20 gennaio 2004)
+del 6 ottobre 1995 (Stato 12 luglio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 18 capoverso 1 della Costituzione federale1;2
@@ -375,8 +375,8 @@ Prestazioni di lavoro di pubblico interesse
 
 2 Il licenziamento dal servizio civile è retto per analogia dalle disposizioni sulla
 
-durata dell’obbligo di prestare servizio militare (art. 13 della legge militare del
-3 febbraio 199520).21
+durata dell’obbligo di prestare servizio militare (art. 13 della L militare del 3 feb.
+199520).21
 2bis In caso di bisogno, in particolare in relazione con impieghi all’estero, le persone
 che devono prestare servizio civile possono essere licenziate dal servizio, con il loro
 consenso, al più tardi dodici anni dopo aver raggiunto il limite d’età ordinario.22
@@ -792,8 +792,7 @@ Art. 25
 Diritti costituzionali e legali
 
 Chi presta servizio civile gode dei diritti sanciti dalla Costituzione e dalla legge
-come nella vita civile. Sono ammissibili restrizioni soltanto se proporzionali e
-necessarie all’adempimento del servizio civile.
+come nella vita civile. Sono ammissibili restrizioni soltanto se proporzionali e necessarie all’adempimento del servizio civile.
 
 40
 41
@@ -1813,7 +1812,7 @@ i procedimenti disciplinari o penali secondo la presente legge.75
 
 a.77 i competenti servizi del DDPS, per la trasmissione di dati relativi alla trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio
 militare;
-b.78 ...
+b.
 
 75
 
@@ -1822,6 +1821,8 @@ b.78 ...
 78
 
 26
+
+... 78
 
 Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
@@ -1839,7 +1840,7 @@ Servizio civile sostitutivo – LF
 
 c.
 
-l’Ufficio federale dell’assicurazione militare, per il disbrigo di casi assicurati;
+l’assicurazione militare79, per il disbrigo di casi assicurati;
 
 d.
 
@@ -1888,9 +1889,9 @@ la sicurezza dei dati;
 
 g.
 
-la durata di conservazione dei dati.79
+la durata di conservazione dei dati.80
 
-Art. 80a80
+Art. 80a81
 
 Gestione di atti
 
@@ -1901,6 +1902,8 @@ gli atti di:
 79
 
 80
+
+81
 
 a.
 
@@ -1927,6 +1930,9 @@ f.
 
 persone che sono state designate in qualità di membro di detta commissione.
 
+Nuova espr. giusta in n. II cpv. 1 lett. e della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
+2883; FF 2004 2493).
 Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
@@ -1942,14 +1948,14 @@ Prestazioni di lavoro di pubblico interesse
 
 1bis Per adempiere i propri compiti la commissione d’ammissione elabora gli atti di
 cui al capoverso 1 lettere a, e ed f. Gli atti relativi alla procedura d’ammissione sono
-gestiti dall’organo d’esecuzione.81
+gestiti dall’organo d’esecuzione.82
 2 Negli atti, l’organo d’esecuzione può trattare dati personali degni di particolare
 
 protezione secondo l’articolo 80 capoverso 1bis. Gli atti relativi alle persone di cui al
 capoverso 1 lettere e ed f contengono in particolare i documenti relativi alle candidature nonché la valutazione del livello di conoscenze.
 2bis Negli atti, la commissione d’ammissione può trattare dati personali degni di
 
-particolare protezione secondo l’articolo 80 capoverso 1bis lettere a e b.82
+particolare protezione secondo l’articolo 80 capoverso 1bis lettere a e b.83
 3 Gli
 
 atti della procedura d’ammissione sono conservati separatamente fino
@@ -1962,14 +1968,14 @@ persone che collaborano all’esecuzione della legge o che adempiono compiti col
 
 d’esecuzione trasmette all’Archivio federale gli atti della procedura
 d’ammissione concernenti:
-a.83 persone che devono prestare servizio civile, dopo il loro licenziamento
+a.84 persone che devono prestare servizio civile, dopo il loro licenziamento
 dall’obbligo di prestare servizio civile o la loro esclusione dal servizio civile;
 b.
 
 persone la cui domanda è stata respinta, dopo il proscioglimento dall’obbligo
 di prestare servizio militare.
 
-Sezione 2:84 Disposizioni transitorie della modifica del 21 marzo 2003
+Sezione 2:85 Disposizioni transitorie della modifica del 21 marzo 2003
 Art. 81
 
 Adeguamento della durata del servizio civile ordinario
@@ -1977,15 +1983,15 @@ Adeguamento della durata del servizio civile ordinario
 1 L’organo d’esecuzione riduce il numero dei giorni di servizio civile che non sono
 
 ancora stati prestati il giorno dell’entrata in vigore della modifica della presente
-legge del 21 marzo 200385 moltiplicando per 1,5 il numero di giorni di servizio
+legge del 21 marzo 200386 moltiplicando per 1,5 il numero di giorni di servizio
 militare che sarà dedotto secondo la legislazione militare riveduta.
 2 Se i numeri ottenuti non sono interi, si arrotonda al numero intero inferiore.
 
-81
 82
 83
 84
 85
+86
 
 28
 
@@ -2009,7 +2015,7 @@ Proscioglimento dal servizio civile
 
 1 Chi, al momento dell’entrata in vigore della modifica della presente legge del
 
-21 marzo 200386, ha raggiunto il limite d’età di cui all’articolo 13 della legge militare del 3 febbraio 199587, nel tenore del 4 ottobre 200288, è prosciolto dal servizio
+21 marzo 200387, ha raggiunto il limite d’età di cui all’articolo 13 della legge militare del 3 febbraio 199588, nel tenore del 4 ottobre 200289, è prosciolto dal servizio
 civile.
 2 Le persone tenute a prestare servizio civile che nel servizio militare avrebbero
 occupato un grado della truppa sono prosciolte senza tener conto se hanno prestato
@@ -2024,7 +2030,7 @@ Persone condannate a una prestazione di lavoro
 prestazione di lavoro dopo il 1° ottobre 1996.
 2 Le prestazioni di lavoro di pubblico interesse inflitte prima dell’entrata in vigore
 
-della modifica della presente legge del 21 marzo 200389 per obiezione di coscienza
+della modifica della presente legge del 21 marzo 200390 per obiezione di coscienza
 vengono eseguite come servizio civile secondo le disposizioni della presente legge.
 3 Il Consiglio federale disciplina la procedura da adottare se la persona interessata ha
 
@@ -2035,18 +2041,17 @@ Art. 83a
 Estinzione del riconoscimento quale istituto d’impiego
 
 I riconoscimenti quali istituti d’impiego in ambito di attività di ricerca si estinguono
-all’entrata in vigore della modifica della presente legge90.
+all’entrata in vigore della modifica della presente legge91.
 
 Sezione 3: Referendum ed entrata in vigore
 Art. 84
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199691
-Articoli 18, 42, 43, 79 e 80: 1° giugno 199692
-Numero 9 dell’allegato: 1° gennaio 199793
+Data dell’entrata in vigore: 1° ottobre 199692
+Articoli 18, 42, 43, 79 e 80: 1° giugno 199693
+Numero 9 dell’allegato: 1° gennaio 199794
 
-86
 87
 88
 89
@@ -2054,6 +2059,7 @@ Numero 9 dell’allegato: 1° gennaio 199793
 91
 92
 93
+94
 
 RU 2003 4843
 RS 510.10
@@ -2073,44 +2079,44 @@ Prestazioni di lavoro di pubblico interesse
 Allegato
 
 Modificazione del diritto vigente
-1. Ordinamento dei funzionari (OF)94
+1. Ordinamento dei funzionari del 30 giugno 192795 (OF)
 Art. 50 cpv. 2 lett. b
 ...
 
-2. Legge federale sull’organizzazione giudiziaria (OG)95
+2. Legge federale del 16 dicembre 194396 sull’organizzazione giudiziaria (OG)
 Art. 100 cpv. 1 lett. d frase introduttiva e n. 4
 ...
 
-3. Codice delle obbligazioni (CO)96
+3. Codice delle obbligazioni (CO)97
 Art. 336 cpv. 1 lett. e
 ...
 Art. 336c cpv. 1 lett. a
 ...
 
-4. Legge federale sulla esecuzione e sul fallimento (LEF)97
+4. Legge federale dell'11 aprile 188998 sulla esecuzione e sul fallimento (LEF)
 Negli articoli 57 marginale e cpv. 1, art. 57a cpv. 1, art. 57b cpv. 1, art. 57c cpv. 1 e
 art. 57e marginale e cpv. 1, l’espressione «servizio militare o di protezione civile» è
 sostituita con ...
 Art. 92 cpv. 1 n. 6
 ...
 
-94
 95
 96
 97
+98
 
 30
 
 RS 172.221.10. La modificazione qui appresso è inserita nell’Ordinamento menzionato.
 RS 173.110. La modificazione qui appresso è inserita nella L menzionata.
-RS 220. Le modificazioni qui appresso sono inserite nel Codice menzionato.
+RS 22173.1100. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 RS 281.1. La modificazione qui appresso è inserita nella L menzionata.
 
 Servizio civile sostitutivo – LF
 
 824.0
 
-5. Codice penale militare (CPM)98
+5. Codice penale militare (CPM)
 Art. 81
 ...
 Art. 81a
@@ -2132,12 +2138,12 @@ Art. 16 cpv. 1
 7. Legge federale del 14 dicembre 1990100 sull’imposta federale diretta (LIFD)
 Art. 24 lett. f
 ...
+Art. 124 cpv. 4
+...
 
-98
 99
 100
 
-RS 321.0. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 RS 510.10. La modificazione qui appresso è inserita nella L menzionata.
 RS 642.11. Le modificazioni qui appresso sono inserite nella L menzionata.
 
@@ -2147,8 +2153,6 @@ RS 642.11. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 Prestazioni di lavoro di pubblico interesse
 
-Art. 124 cpv. 4
-...
 Art. 133 cpv. 3
 ...
 
@@ -2171,6 +2175,8 @@ Art. 4a cpv. 1 lett. b e c e cpv. 3
 ...
 Art. 7 titolo e cpv. 1bis, 2 e 3 frase introduttiva
 ...
+Art. 8 titolo e cpv. 1bis
+...
 
 101
 102
@@ -2184,8 +2190,6 @@ Servizio civile sostitutivo – LF
 
 824.0
 
-Art. 8 titolo e cpv. 1bis
-...
 Art. 15
 ...
 Art. 19 cpv. 2
@@ -2208,6 +2212,8 @@ Art. 38 cpv. 3 lett. a
 ...
 Art. 39 cpv. 1
 ...
+Art. 44 cpv. 2 primo periodo
+...
 
 33
 
@@ -2215,8 +2221,6 @@ Art. 39 cpv. 1
 
 Prestazioni di lavoro di pubblico interesse
 
-Art. 44 cpv. 2 primo periodo
-...
 Art. 45 cpv. 1
 ...
 Art. 47 cpv. 2
@@ -2261,7 +2265,8 @@ Art. 1 cpv. 1bis e 4
 Art. 9 cpv. 2bis
 ...
 
-13. Legge sull’assicurazione contro la disoccupazione (LADI)106
+13. Legge del 25 giugno 1982106 sull’assicurazione contro la disoccupazione
+(LADI)
 Art. 13 cpv. 2 lett. b
 ...
 Art. 26
