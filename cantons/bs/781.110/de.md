@@ -1,150 +1,200 @@
 ---
 jurisdiction: "BS"
 number: "781.110"
-title: "Beschluss des Regierungsrates betreffend Genehmigung der Dienstordnung des Lufthygieneamtes beider Basel"
+title: "Dienstordnung des Lufthygieneamtes beider Basel"
 lang: "de"
-version: "2000-12-05"
-source: "https://www.lexfind.ch/tolv/18632/de"
+version: "2005-07-01"
+source: "https://www.lexfind.ch/tolv/240500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4349"
 format: "pdf"
 ---
 
-Lufthygieneamt beider Basel: Dienstordnung
-
 781.110
 
-Beschluss des Regierungsrates betreffend
-Genehmigung der Dienstordnung des Lufthygieneamtes
-beider Basel
-Vom 6. November 1990
-Der Regierungsrat des Kantons Basel-Stadt beschliesst:
-Die Dienstordnung des Lufthygieneamtes beider Basel vom 22./ 24.
-August 1990 wird genehmigt.
-Dieser Beschluss ist zu publizieren.
+Lufthygieneamt beider Basel: Vereinbarung
 
 Dienstordnung des Lufthygieneamtes beider Basel
-Vom 22./24. August 1990
-Das Baudepartement des Kantons Basel-Stadt und die Bau- und
-Umweltschutzdirektion des Kantons Basel-Landschaft, gestützt auf § 4
-Abs. 1 der Vereinbarung vom 21. Mai 1985 über das Lufthygieneamt
-beider Basel1), beschliessen:
-Unterstellung
-§ 1. Das Lufthygieneamt beider Basel ist fachlich gemeinsam dem
-Vorsteher des Baudepartementes des Kantons Basel-Stadt und dem
-Vorsteher der Bau- und Umweltschutzdirektion des Kantons BaselLandschaft unterstellt.
-2
-Das Lufthygieneamt beider Basel untersteht administrativ der Bauund Umweltschutzdirektion des Kantons Basel-Landschaft.
-Amtsleitung
-§ 2. Der Dienststellenleiter leitet das Lufthygieneamt beider Basel.
-Sein Stellvertreter ist der Leiter des Bereiches Industrie und Gewerbe.
-
-2
 
 1)
 
-SG 781.100.
+2)
+
+Vom 3. Juni 2005 (Stand 1. Juli 2005)
+Das Baudepartement des Kantons Basel-Stadt und die Bau- und Umweltschutzdirektion des Kantons
+Basel-Landschaft,
+gestützt auf § 4 der Vereinbarung vom 21. Mai 1985 über das Lufthygieneamt beider Basel 3),
+beschliessen:
+§ 1
+
+Unterstellung
+
+Das Lufthygieneamt beider Basel (LHA) ist fachlich gemeinsam der Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft und dem Baudepartement 4) des Kantons Basel-Stadt unterstellt.
+2
+Das Lufthygieneamt beider Basel ist administrativ der Bau- und Umweltschutzdirektion des Kantons
+Basel-Landschaft unterstellt.
+1
+
+§ 2
+
+Organisation
 
 1
-1. 10. 2001 59
+
+Das Lufthygieneamt beider Basel gliedert sich in die Bereiche:
+a)
+Industrie und Gewerbe (IG),
+b)
+Luftqualität (LQ),
+c)
+Nichtionisierende Strahlung (NIS),
+d)
+Zentrale Dienste und Sekretariat.
+
+2
+
+Das Organigramm ist Bestandteil der Dienstordnung.
+
+§ 3
+
+Befugnisse
+
+Verantwortlichkeiten und Kompetenzen sind im Managementhandbuch geregelt, soweit sie vom Regierungsrat und der Direktion bzw. dem Departement nicht bereits festgelegt worden sind.
+1
+
+§ 4
+
+Aufgaben
+
+Das Lufthygieneamt ist zuständig für den Vollzug der eidgenössischen Luftreinhalte-Verordnung
+(LRV) und der ergänzenden kantonalen Erlasse bezüglich Luftreinhaltung sowie der eidgenössischen
+Verordnung über den Schutz vor nichtionisierender Strahlung (NISV), soweit er den Kantonen übertragen ist.
+2
+Das Lufthygieneamt unterstützt die Bundesbehörden beim Vollzug der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV).
+3
+Das Lufthygieneamt erfüllt die im Leistungsauftrag bzw. in der Leistungsvereinbarung festgehaltenen Aufgaben.
+4
+Der Aufgabenbereich des Lufthygieneamtes umfasst namentlich
+a)
+Durchführung von Erhebungen und Betriebskontrollen bei stationären Anlagen;
+b)
+Beurteilen von Gesuchen und Verfassen von Stellungnahmen in Bewilligungsverfahren
+owie Beratung von Gesuchstellern;
+c)
+Bearbeitung von Klagen wegen übermässigen Immissionen und Beratung der Gemeinden;
+d)
+Veranlassen von Sanierungsmassnahmen im Bereich Immissionsschutz;
+1
+
+1)
+2)
+3)
+4)
+
+Dieser Erlass trägt ein Doppeldatum und zwar 3. 6./30. 5. 2005. Systembedingt kann nur ein Datum angezeigt werden.
+Vom Regierungsrat genehmigt am 9. 8. 2005.
+SG 781.100.
+Heute Bau- und Verkehrsdepartement (neue Departementsbezeichnung per 1. 1. 2009).
+
+1
+
+Lufthygieneamt beider Basel: Vereinbarung
+
+e)
+f)
+g)
+h)
+i)
+§ 5
 
 781.110
 
-Lufthygiene
+Aufsicht über den Vollzug der Feuerungskontrolle der Gemeinden im Kanton BaselLandschaft;
+Mitwirkung beim Vollzug der VOC-Lenkungsabgabe;
+Messung und Beurteilung der Luftqualität und der Immissionen nichtionisierender Strahlung;
+Erstellen von Massnahmenplänen für übermässig belastete Gebiete und Umsetzung von
+Einzelmassnahmen;
+Durchführung von Informationskampagnen und Information der Öffentlichkeit.
+Schlussbestimmungen
 
-Organisation
-§ 3. Das Lufthygieneamt beider Basel gliedert sich in folgende Bereiche:
-a) Stabsstelle Planung und Grundlagen,
-b) Administration und Sekretariat,
-c) Industrie, Gewerbe und Feuerungen,
-d) Immissionen und Meteorologie.
+Die Dienstordnung des Lufthygieneamtes vom 22. Dezember 1998 5) wird aufgehoben.
 2
-Das Baudepartement des Kantons Basel-Stadt und die Bau- und
-Umweltschutzdirektion des Kantons Basel-Landschaft können die Bereiche weiter unterteilen.
-Organigramm
-§ 4. Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
-Aufgaben
-§ 5. Das Lufthygieneamt beider Basel besorgt insbesondere die Aufgaben, die dem Baudepartement Basel-Stadt sowie der Bau- und Umweltschutzdirektion Basel-Landschaft auf dem Gebiet der Luftreinhaltung übertragen sind.
+Diese Dienstordnung tritt am 1. Juli 2005 in Kraft. Sie bedarf der Genehmigung der Regierungsräte
+der Kantone Basel-Stadt und Basel-Landschaft 6).
+1
+
+Basel, den 3. Juni 2005
+Baudepartement des Kantons Basel-Stadt
+Die Vorsteherin: Barbara Schneider
+Liestal, den 30. Mai 2005
+Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft
+Die Vorsteherin: Elsbeth Schneider-Kenel
+
+5)
+6)
+
+Diese nicht publizierte Dienstordnung wurde vom Regierungsrat des Kantons Basel-Stadt am 19. 1. 1999 genehmigt.
+Vom Regierungsrat des Kantons Basel-Landschaft genehmigt am 30. 8. 2005.
+
 2
-Der Aufgabenbereich des Lufthygieneamtes beider Basel umfasst
-namentlich:
-a) Vollzug der den Kantonen übertragenen Aufgaben der Umweltschutzgesetzgebung betreffend Luftreinhaltung,
-b) Vollzug der ergänzenden kantonalen Gesetze und Vollzugserlasse
-betreffend Luftreinhaltung,
-c) Beratung und Antragstellung in lufthygienischen Sachfragen,
-d) Bearbeitung weiterer Aufträge im Bereich Lufthygiene.
+
+781.110
+
+Lufthygieneamt beider Basel: Vereinbarung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.06.2005
+
+01.07.2005
+
+Erlass
+
+Erstfassung
+
+00.00.0000
+
 3
-Im Rahmen der Vollzugsaufgaben im Bereich Luftreinhaltung sind
-dem Amt folgende Aufgaben übertragen:
-a) Bearbeitung und Erlass von Auflagen bei Bewilligung von Gesuchen für Bauten und industrielle und gewerbliche Anlagen in
-bezug auf die Einhaltung von Mindestanforderungen und von
-Emissionsgrenzwerten,
-b) Beurteilung der Emissionen von Luftfremdstoffen,
-c) Anordnung von Abnahme- und Emissionsmessungen in Industrie
-und Gewerbe,
-d) Einleitung von Sanierungsmassnahmen bei stationären Anlagen,
-e) Inspektion und Kontrollen in Industrie und Gewerbe,
-f) Mitwirkung bei Umweltverträglichkeitsprüfungen (UVP) gemäss
-eidgenössischem Umweltschutzgesetz (USG),
-g) Erarbeitung von Massnahmenplänen für Gebiete mit übermässigen Immissionen (Art. 31–33 der Luftreinhalteverordnung
-[LRV]),
 
-2
+781.110
+
+Lufthygieneamt beider Basel: Vereinbarung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.06.2005
+
+01.07.2005
+
+Erstfassung
+
+00.00.0000
+
+4
 
 Lufthygieneamt beider Basel: Dienstordnung
 
-781.110
+Anhang 781.110
 
-h) Bearbeitung von Immissionsklagen aus der Bevölkerung (soweit
-nicht in Basel-Stadt andere Amtsstellen und in Basel-Landschaft
-die Gemeinden zuständig sind),
-i) Überwachung der Luftqualität: Durchführung und Interpretation
-von Immissionsmessungen und Berichterstattung darüber,
-k) Betrieb der Meteorologischen Station St. Margarethen und die
-Oberaufsicht über den Betrieb des Niederschlagmessnetzes.
-4
-Für den Kanton Basel-Landschaft ergeben sich zusätzlich folgende
-Aufgaben:
-a) Kontrolle der industriellen und gewerblichen Feuerungsanlagen,
-b) Oberaufsicht über die Durchführung der den Gemeinden übertragenen Feuerungskontrollen.
-5
-Im Kanton Basel-Stadt obliegen die Gesuchsbearbeitungen, Abnahmen und Kontrollen der mit definierten Brennstoffen betriebenen
-Feuerungsanlagen dem Amt für Energie und technische Anlagen2). Bei
-der Berechnung der Mindesthöhe von Hochkaminen ist das Lufthygieneamt beizuziehen.
-6
-Das Baudepartement des Kantons Basel-Stadt und die Bau- und
-Umweltschutzdirektion des Kantons Basel-Landschaft regeln im Organisationshandbuch die Verteilung der Aufgaben, Befugnisse und Verantwortlichkeiten im einzelnen.
-Schlussbestimmungen
-§ 6. Die Dienstordnung des Lufthygieneamtes beider Basel vom
-17./20. Januar 1986 wird aufgehoben.
-2
-Diese Dienstordnung tritt am 1. November 1990 in Kraft. Sie bedarf
-der Genehmigung der Regierungsräte beider Kantone.3)
-Basel, den 22. August 1990
+Anhang: Organigramm des Lufthygieneamtes beider Basel
 
-Baudepartement
-des Kantons Basel-Stadt
-Der Vorsteher: E. Keller
-
-Liestal, den 24. August 1990
-
-Bau- und Umweltschutzdirektion
-des Kantons Basel-Landschaft
-Der Vorsteher: E. Belser-Bardill
-
-2)
-
-§ 5 Abs. 5: Neue Dienststellenbezeichnung «Amt für Umwelt und Energie» gemäss RRB vom 21. 7. 1998 und 5. 12. 2000.
-3)
-§ 6 Abs. 2: Genehmigt: Vom RR des Kantons Basel-Landschaft am 23. 10. 1990,
-vom RR des Kantons Basel-Stadt am 6. 11. 1990. Publiziert am 19. 10. 1991.
-
-3
-1. 10. 2001 59
-
-781.110
-Anhang
-Organigramm des Lufthygieneamtes beider Basel
-
-4
-
-Lufthygiene
+1
