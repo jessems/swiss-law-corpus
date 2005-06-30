@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Verordnung vom 24. November 2004 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit (VMBM)"
 short: "VMBM"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050101-de-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Diensttauglichkeit und der Dienstfähigkeit
 511.12
 
 (VMBDD)
-vom 24. November 2004 (Stand am 14. Dezember 2004)
+vom 24. November 2004 (Stand am 12. Juli 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 3, 148h und 150 Absatz 1 des Militärgesetzes vom
@@ -77,8 +77,7 @@ sorgt für den Schutz und die Sicherheit der sanitätsdienstlichen Daten;
 
 c.
 
-ist Beschwerdeinstanz für medizinische Entscheide des Fliegerärztlichen
-Instituts (FAI);
+ist Beschwerdeinstanz für medizinische Entscheide des Fliegerärztlichen Instituts (FAI);
 
 d.
 
@@ -525,11 +524,14 @@ Bezeichnung gemäss Art. 4 der V vom 19. Nov. 2003 über die Militärdienstpflic
 Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
 
 511.12
-Anhang 2
+Anhang 27
 (Art. 12 Abs. 2)
 
 Datenbearbeitung mit MEDISA (Art. 12 Abs. 2)
 A. Herkunft der Daten
+
+7
+
 1.
 
 Von den Stellungspflichtigen:
@@ -571,7 +573,7 @@ Haus- und Spezialärzten und -ärztinnen).
 
 7.
 
-Vom Bundesamt für Militärversicherung (BAMV):
+Von der Militärversicherung:
 – amtliches Schreiben;
 – ärztliche Unterlagen (Austrittsberichte der Klinik, Stellungnahme von
 Haus- und Spezialärzten und -ärztinnen).
@@ -582,6 +584,9 @@ Vom Bundesamt für Bevölkerungsschutz (BABS):
 – amtliches Schreiben;
 – ärztliche Unterlagen (Austrittsberichte der Klinik, Stellungnahme von
 Haus- und Spezialärzten und -ärztinnen).
+
+Bereinigt gemäss Anhang Ziff. 5 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
 
 9
 
@@ -712,7 +717,7 @@ Anhang 3
 (Art. 17 Abs. 2)
 
 Änderung bisherigen Rechts
-Die Verordnung vom 10. April 20027 über die Rekrutierung wird wie folgt geändert:
+Die Verordnung vom 10. April 20028 über die Rekrutierung wird wie folgt geändert:
 Art. 12
 ...
 Art. 12a
@@ -723,7 +728,7 @@ Art. 27 Sachüberschrift
 Art. 27a
 ...
 
-7
+8
 
 12
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050101-it-pdf-a.pdf"
+version: "2005-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20050701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al servizio e dell’idoneità a prestare servizio
 511.12
 
 (OAMIS)
-del 24 novembre 2004 (Stato 14 dicembre 2004)
+del 24 novembre 2004 (Stato 12 luglio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 3, 148h e 150 capoverso 1 della legge militare
@@ -521,14 +521,18 @@ e impiegata soltanto in funzioni differenziate.
 Designazione conformemente all’art. 4 dell’O del 19 nov. 2003 concernente l’obbligo di
 prestare servizio militare (RS 512.21).
 
+511.12
+
 Apprezzamento medico dell’idoneità al servizio e dell’idoneità
 
-511.12
-Allegato 2
+Allegato 27
 (art. 12 cpv. 2)
 
 Trattamento dei dati tramite il MEDISA
 A. Provenienza dei dati
+
+7
+
 1.
 
 Dalle persone soggette all’obbligo di leva:
@@ -572,7 +576,7 @@ famiglia e di medici specialisti).
 
 7.
 
-Dall’Ufficio federale dell’assicurazione militare (UFAM):
+Dall’assicurazione militare:
 – scritti ufficiali,
 – documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
 famiglia e di medici specialisti).
@@ -581,14 +585,20 @@ famiglia e di medici specialisti).
 
 Dall’Ufficio federale della protezione della popolazione (UFPP):
 – scritti ufficiali,
-– documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
-famiglia e di medici specialisti).
+
+Aggiornato dal n. 5 dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
 
 9
 
 511.12
 
 Obbligo militare
+
+–
+
+documenti medici (rapporti d’uscita delle cliniche, pareri dei medici di
+famiglia e di medici specialisti).
 
 B. Contenuto dei dati
 Il MEDISA contiene sempre:
@@ -639,14 +649,18 @@ es. stato medico dettagliato di un organo, ECG sotto sforzo);
 c.
 
 certificati e perizie di medici militari e civili:
-– certificati di medici civili, consegnati dalle persone soggette all’obbligo
-di leva/dai militari oppure richiesti da medici militari o dal Servizio
-medico militare della BLEs,
-– documenti medici di medici militari di scuole o corsi;
 
 Apprezzamento medico dell’idoneità al servizio e dell’idoneità
 
+–
+–
+
 511.12
+
+certificati di medici civili, consegnati dalle persone soggette all’obbligo
+di leva/dai militari oppure richiesti da medici militari o dal Servizio
+medico militare della BLEs,
+documenti medici di medici militari di scuole o corsi;
 
 d.
 
@@ -703,7 +717,6 @@ persone con accesso indiretto ai dati (cfr. art. 13):
 – le assicurazioni,
 – l’organo della tassa d’esenzione dall’obbligo militare,
 – i terzi (datori di lavoro, genitori ecc.).
-
 11
 
 511.12
@@ -714,7 +727,7 @@ Allegato 3
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-L’ordinanza del 10 aprile 20027 sul reclutamento è modificata come segue:
+L’ordinanza del 10 aprile 20028 sul reclutamento è modificata come segue:
 Art. 12
 ...
 Art. 12a
@@ -726,7 +739,7 @@ Art. 27, rubrica
 Art. 27a
 ...
 
-7
+8
 
 12
 
